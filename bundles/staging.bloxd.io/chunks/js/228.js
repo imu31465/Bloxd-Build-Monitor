@@ -1,213 +1,220 @@
 export const id = 228;
 export const ids = [228];
 export const modules = {
-  13173: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      default: () => Gj
+  12967: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      default: () => UP
     });
-    var nU = eU(2051),
-      FU = eU(15),
-      OU = eU(7402),
-      pU = eU(70),
-      KU = eU(1970);
-    var TU = eU(2690),
-      wU = eU(2037),
-      qU = eU(1853),
-      uU = eU(1527),
-      AU = eU(13177),
-      lU = eU(13183),
-      JU = eU(13188),
-      WU = eU(3172),
-      aU = eU(769),
-      zU = eU(1475),
-      fU = eU(1523),
-      tU = eU(22),
-      HU = eU(1580),
-      DU = eU(2427),
-      RU = eU(113),
-      LU = eU(858),
-      SU = eU(3025),
-      cU = eU(1812),
-      NU = eU(1957);
-    const XU = new Set(["Escape", "Shift", "Control", "Alt", "AltGraph", "Meta", "CapsLock", "Fn", "FnLock", "NumLock", "ScrollLock", "Hyper", "Super", "Symbol", "SymbolLock"]);
+    var Me = Ne(2034),
+      qe = Ne(23),
+      ye = Ne(7308),
+      Ye = Ne(64),
+      te = Ne(1966);
+    var le = Ne(2640),
+      se = Ne(2028),
+      Qe = Ne(1834),
+      xe = Ne(1535),
+      Re = Ne(12975),
+      Le = Ne(12978),
+      me = Ne(12983),
+      he = Ne(3112),
+      ue = Ne(742),
+      He = Ne(1464),
+      Xe = Ne(1530),
+      de = Ne(29),
+      Ve = Ne(1583),
+      Fe = Ne(2398),
+      Se = Ne(99),
+      Ze = Ne(846),
+      je = Ne(2991),
+      Ke = Ne(1802),
+      ze = Ne(1955),
+      We = Ne(6161);
 
-    function oU(UU) {
-      return !/^F\d+$/.test(UU.key) && function(UU) {
-        if (XU.has(UU.key) || "Tab" === UU.key || UU.repeat || UU.isComposing || UU.ctrlKey || UU.altKey || UU.metaKey) return !1;
-        const jU = UU.target;
-        return !(jU instanceof Element) || !(jU instanceof HTMLInputElement || jU instanceof HTMLTextAreaElement || jU instanceof HTMLElement && jU.isContentEditable)
-      }(UU)
+    function ke() {
+      (0, ze.f)();
+      const ee = () => {
+          setTimeout(ze.x, 0)
+        },
+        Pe = Pe => {
+          (function(ee) {
+            return !/^F\d+$/.test(ee.key) && (0, We.d)(ee)
+          })(Pe) && ee()
+        };
+      return window.addEventListener("click", ee), window.addEventListener("keydown", Pe), () => {
+        window.removeEventListener("click", ee), window.removeEventListener("keydown", Pe)
+      }
     }
-    var EU = eU(6587),
-      BU = eU(7130),
-      ZU = eU(6942),
-      rU = eU(6865),
-      YU = eU(6368),
-      IU = eU(3185),
-      GU = eU(127),
-      hU = eU(13196),
-      VU = eU(136),
-      yU = eU(457),
-      iU = eU(789),
-      gU = eU(6887),
-      QU = eU(448),
-      CU = eU(2020),
-      mU = eU(1858),
-      kU = eU(13211),
-      sU = eU(6149),
-      bU = eU(1435);
+    var De = Ne(6448),
+      Je = Ne(7016),
+      ve = Ne(6831),
+      pe = Ne(6745),
+      Ae = Ne(6287),
+      ne = Ne(3123),
+      Ue = Ne(120),
+      we = Ne(12989),
+      Ee = Ne(124),
+      Te = Ne(445),
+      oe = Ne(767),
+      ge = Ne(6776),
+      Ge = Ne(437),
+      re = Ne(2006),
+      Be = Ne(1838),
+      Ce = Ne(13003),
+      fe = Ne(6076),
+      Ie = Ne(1411);
 
-    function MU() {
-      (0, pU.useEffect)((() => {
-        sU.g.skipPlayWait()
+    function ie() {
+      (0, Ye.useEffect)((() => {
+        fe.d.skipPlayWait()
       }), [])
     }
 
-    function xU(UU) {
+    function Oe(ee) {
       let {
-        onApply: jU,
-        onSkip: eU
-      } = UU;
+        onApply: Pe,
+        onSkip: Ne
+      } = ee;
       const {
-        t: nU
-      } = (0, uU.P)();
-      return MU(), (0, bU.jsx)(mU.n, {
+        t: Me
+      } = (0, xe.D)();
+      return ie(), (0, Ie.jsx)(Be.m, {
         icon: "download",
         title: "customTexturePack:downloadTitle",
-        subtitle: (0, bU.jsxs)("div", {
+        subtitle: (0, Ie.jsxs)("div", {
           className: "CustomTexturePackDownloaderSubtitleText",
-          children: [nU("customTexturePack:downloadPrompt"), (0, bU.jsx)("div", {
+          children: [Me("customTexturePack:downloadPrompt"), (0, Ie.jsx)("div", {
             className: "CustomTexturePackDownloaderWarningText",
-            children: nU("customTexturePack:authorWarning")
-          }), (0, bU.jsx)("div", {
+            children: Me("customTexturePack:authorWarning")
+          }), (0, Ie.jsx)("div", {
             className: "CustomTexturePackDownloaderSecondaryText",
-            children: nU("customTexturePack:existingPackSaved")
+            children: Me("customTexturePack:existingPackSaved")
           })]
         }),
         confirm: {
           text: "general:apply",
-          onClick: jU
+          onClick: Pe
         },
         cancel: {
           text: "customTexturePack:skip",
-          onClick: eU
+          onClick: Ne
         }
       })
     }
 
-    function vU(UU) {
+    function ce(ee) {
       let {
-        onRetry: jU,
-        onSkip: eU
-      } = UU;
-      return MU(), (0, bU.jsx)(mU.n, {
+        onRetry: Pe,
+        onSkip: Ne
+      } = ee;
+      return ie(), (0, Ie.jsx)(Be.m, {
         icon: "face-worried",
         title: "customTexturePack:errorTitle",
         subtitle: "customTexturePack:checkFailed",
         confirm: {
           text: "general:tryAgain",
-          onClick: jU
+          onClick: Pe
         },
         cancel: {
           text: "customTexturePack:skip",
-          onClick: eU
+          onClick: Ne
         }
       })
     }
-    async function PU(UU, jU) {
-      let eU = !1;
-      const nU = qU.NotificationProvider.showCustomPopup({
-          body: jU => UU((() => {
-            eU = !0, jU()
-          }), jU),
+    async function ae(ee, Pe) {
+      let Ne = !1;
+      const Me = Qe.NotificationProvider.showCustomPopup({
+          body: Pe => ee((() => {
+            Ne = !0, Pe()
+          }), Pe),
           disableExitButton: !0,
           disablePressBackgroundToClose: !0
         }),
-        FU = () => {
-          nU.tearDownNotification()
+        qe = () => {
+          Me.tearDownNotification()
         };
-      return null === jU || void 0 === jU || jU.addEventListener("abort", FU, {
+      return null === Pe || void 0 === Pe || Pe.addEventListener("abort", qe, {
         once: !0
-      }), await nU.getResult(), null === jU || void 0 === jU || jU.removeEventListener("abort", FU), eU && !(null !== jU && void 0 !== jU && jU.aborted)
+      }), await Me.getResult(), null === Pe || void 0 === Pe || Pe.removeEventListener("abort", qe), Ne && !(null !== Pe && void 0 !== Pe && Pe.aborted)
     }
 
-    function dU() {
-      return PU(((UU, jU) => (0, bU.jsx)(xU, {
-        onApply: UU,
-        onSkip: jU
+    function be() {
+      return ae(((ee, Pe) => (0, Ie.jsx)(Oe, {
+        onApply: ee,
+        onSkip: Pe
       })))
     }
-    dU.failed = (UU, jU) => {
-      return (0, CU.f)(jU) ? Promise.resolve(!1) : PU(((UU, jU) => (0, bU.jsx)(vU, {
-        onRetry: UU,
-        onSkip: jU
-      })), eU);
-      var eU
+    be.failed = (ee, Pe) => {
+      return (0, re.e)(Pe) ? Promise.resolve(!1) : ae(((ee, Pe) => (0, Ie.jsx)(ce, {
+        onRetry: ee,
+        onSkip: Pe
+      })), Ne);
+      var Ne
     };
-    let Uj = {
+    let eP = {
       wanted: !1
     };
-    let jj = null;
+    let PP = null;
 
-    function ej(UU) {
-      UU.setGamePackConfirm(dU), jj = UU
+    function NP(ee) {
+      ee.setGamePackConfirm(be), PP = ee
     }
-    var nj = eU(1232),
-      Fj = eU(6874),
-      Oj = eU(6852),
-      pj = eU(2505),
-      Kj = eU(13213),
-      Tj = eU(2471),
-      wj = eU(13221),
-      qj = eU(3087),
-      uj = eU(13225),
-      Aj = eU(6646);
-    class lj extends Error {
+    var MP = Ne(1210),
+      qP = Ne(6766),
+      yP = Ne(6733),
+      YP = Ne(2459),
+      tP = Ne(13010),
+      lP = Ne(2429),
+      sP = Ne(13012),
+      QP = Ne(3044),
+      xP = Ne(13020),
+      RP = Ne(6521);
+    class LP extends Error {
       constructor() {
         super("A later join started before matchmaking ahead could")
       }
     }
-    var Jj = eU(7488),
-      Wj = eU(13228),
-      aj = eU(1679),
-      zj = eU(2418),
-      fj = eU(13235),
-      tj = eU(1171),
-      Hj = eU(13240),
-      Dj = eU(2014),
-      Rj = eU(1187),
-      Lj = eU(3404),
-      Sj = eU(843);
+    var mP = Ne(7378),
+      hP = Ne(13025),
+      uP = Ne(1668),
+      HP = Ne(2393),
+      XP = Ne(13029),
+      dP = Ne(1150),
+      VP = Ne(13033),
+      FP = Ne(2e3),
+      SP = Ne(1167),
+      ZP = Ne(3337),
+      jP = Ne(827);
 
-    function cj() {
-      !(0, Sj.e)("portrait_fov_v1") && (0, Rj.l)() && ((0, Sj.g)("portrait_fov_v1"), (0, Lj.reportAbTestClick)("portrait_fov_v1", "portrait_fov.start"), (0, Dj.flushClientAnalyticsEvents)())
+    function KP() {
+      !(0, jP.h)("portrait_fov_v1") && (0, SP.i)() && ((0, jP.m)("portrait_fov_v1"), (0, ZP.reportAbTestClick)("portrait_fov_v1", "portrait_fov.start"), (0, FP.flushClientAnalyticsEvents)())
     }
-    var Nj = eU(1167);
+    var zP = Ne(1136);
 
-    function Xj(UU, jU, eU) {
-      let nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, hU.j)();
-      const FU = (0, hU.f)((0, GU.e)(UU, jU), nU);
-      return void 0 === eU ? FU : (0, GU.q)(FU, eU)
+    function WP(ee, Pe, Ne) {
+      let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, we.h)();
+      const qe = (0, we.g)((0, Ue.c)(ee, Pe), Me);
+      return void 0 === Ne ? qe : (0, Ue.p)(qe, Ne)
     }
 
-    function oj() {
-      TU.gameBridge.send("setLookSensitivity", (0, Hj.b)())
+    function kP() {
+      le.gameBridge.send("setLookSensitivity", (0, VP.e)())
     }
-    const Ej = 45e3;
+    const DP = 45e3;
 
-    function Bj(UU) {
-      return WU.c.setupDiscordLobby(UU, "classic").then((() => ({
+    function JP(ee) {
+      return he.c.setupDiscordLobby(ee, "classic").then((() => ({
         next: "matchmake",
-        discordContext: UU
-      }))).catch((UU => (console.error("Failed to setup discord lobby", UU), {
+        discordContext: ee
+      }))).catch((ee => (console.error("Failed to setup discord lobby", ee), {
         next: "back"
       })))
     }
 
-    function Zj(UU) {
-      switch (UU.next) {
+    function vP(ee) {
+      switch (ee.next) {
         case "joinWithContext":
-          return Bj(UU.discordContext);
+          return JP(ee.discordContext);
         case "discordLogin":
           return {
             next: "discordLogin"
@@ -219,558 +226,547 @@ export const modules = {
       }
     }
 
-    function rj(UU) {
-      if (null === UU || void 0 === UU || !UU.isError()) return !1;
-      const jU = UU.asError();
-      return jU.code === aU.n.REQUEST_TO_MATCHMAKING && !(0, zj.c)(jU.debugResult.error)
+    function pP(ee) {
+      if (null === ee || void 0 === ee || !ee.isError()) return !1;
+      const Pe = ee.asError();
+      return Pe.code === ue.m.REQUEST_TO_MATCHMAKING && !(0, HP.d)(Pe.debugResult.error)
     }
 
-    function Yj(UU) {
-      return !0 === (null === UU || void 0 === UU ? void 0 : UU.isError()) && !0 === UU.asError().debugResult.serverWaitEnded
+    function AP(ee) {
+      return !0 === (null === ee || void 0 === ee ? void 0 : ee.isError()) && !0 === ee.asError().debugResult.serverWaitEnded
     }
-    async function Ij(UU, jU, eU, nU) {
-      const pU = (0, Jj.M)(jU);
-      async function KU(UU, jU, eU, KU) {
-        if (KU.aborted) return null;
-        null === FU.e.get("gameEntrySource") && (0, FU.m)("directPlayUrl"), (0, kU.loadWasmPlay)().catch((() => {})), FU.e.set({
+    async function nP(ee, Pe, Ne, Me) {
+      const Ye = (0, mP.H)(Pe);
+      async function te(ee, Pe, Ne, te) {
+        if (te.aborted) return null;
+        null === qe.d.get("gameEntrySource") && (0, qe.l)("directPlayUrl"), (0, Ce.loadWasmPlay)().catch((() => {})), qe.d.set({
           gameState: "findingLobby"
-        }), tU.m.Au("loadingScreenState", "loadingPage:findingLobby");
-        const wU = await zU.userContextManager.getCurrentUserContext();
-        wU.markTrafficCodeWanted(), wU.playerHasRank("admin") || TU.gameBridge.send("setRequestedReview", null), TU.gameBridge.send("setRequestedGame", {
-          gameNameWithVariation: jU,
-          discordContext: UU instanceof yU.f ? UU.getSerialisableParams() : null
+        }), de.l.Dx("loadingScreenState", "loadingPage:findingLobby");
+        const se = await He.userContextManager.getCurrentUserContext();
+        se.markTrafficCodeWanted(), se.playerHasRank("admin") || le.gameBridge.send("setRequestedReview", null), le.gameBridge.send("setRequestedGame", {
+          gameNameWithVariation: Pe,
+          discordContext: ee instanceof Te.h ? ee.getSerialisableParams() : null
         });
-        const qU = sU.g.playInputAt();
-        (0, pj.f)(null !== qU && void 0 !== qU ? qU : performance.now()), nU.fromTap = null !== qU, nU.mark("phase_join_started");
-        const uU = await async function(UU, jU, eU, nU, FU, pU, KU) {
+        const Qe = fe.d.playInputAt();
+        (0, YP.h)(null !== Qe && void 0 !== Qe ? Qe : performance.now()), Me.fromTap = null !== Qe, Me.mark("phase_join_started");
+        const xe = await async function(ee, Pe, Ne, Me, qe, Ye, te) {
           try {
-            await (0, Nj.j)(OU.reqLibsLoadedPromise, Ej, "Required libraries timed out")
-          } catch (TU) {
-            const UU = TU instanceof Nj.h ? `Required libraries still loading after ${Ej/1e3} s: ${(0,OU.requiredLibsPending)().join(", ")}` : TU.toString();
-            return HU.e.errorWithCode(UU, aU.n.LOAD_REQUIRED_LIBS, {
-              error: TU,
+            await (0, zP.m)(ye.reqLibsLoadedPromise, DP, "Required libraries timed out")
+          } catch (le) {
+            const ee = le instanceof zP.h ? `Required libraries still loading after ${DP/1e3} s: ${(0,ye.requiredLibsPending)().join(", ")}` : le.toString();
+            return Ve.e.errorWithCode(ee, ue.m.LOAD_REQUIRED_LIBS, {
+              error: le,
               severity: "medium"
             })
           }
-          return tU.m.Au("matchmakeAndPlayStepCompleted", {
-            step: aU.n.LOAD_REQUIRED_LIBS,
+          return de.l.Dx("matchmakeAndPlayStepCompleted", {
+            step: ue.m.LOAD_REQUIRED_LIBS,
             totalSubSteps: 1
-          }), KU.mark("phase_libs"), (0, OU.matchmakeAndPlayMaybeUnloaded)(UU, jU, eU, nU, FU, pU, KU)
-        }(UU, jU, eU, wU, KU, pU, nU), AU = uU.isError() ? uU.asError() : null;
-        if (KU.aborted) return AU && (0, wj.d)(uU), TU.gameBridge.send("leaveGame", {
+          }), te.mark("phase_libs"), (0, ye.matchmakeAndPlayMaybeUnloaded)(ee, Pe, Ne, Me, qe, Ye, te)
+        }(ee, Pe, Ne, se, te, Ye, Me), Re = xe.isError() ? xe.asError() : null;
+        if (te.aborted) return Re && (0, sP.i)(xe), le.gameBridge.send("leaveGame", {
           reloadPath: null
         }), null;
-        if (null !== AU && void 0 !== AU && AU.debugResult.ZU) return console.log("Join cancelled:", AU.message), null;
-        if (AU) return uU;
+        if (null !== Re && void 0 !== Re && Re.debugResult.fN) return console.log("Join cancelled:", Re.message), null;
+        if (Re) return xe;
         const {
-          gameNameWithVariation: lU,
-          lobbyName: JU
-        } = uU.getValue();
-        return oj(), (0, aj._)().setGameViewShown(!0), wU.recordJoin(lU, JU), (0, gU.d)(lU), (0, cU.T)(), uU
+          gameNameWithVariation: Le,
+          lobbyName: me
+        } = xe.getValue();
+        return kP(), (0, uP.eb)().setGameViewShown(!0), se.recordJoin(Le, me), (0, ge.f)(Le), (0, Ke.ab)(), xe
       }
-      return pU && (0, FU.m)("updateRejoin"), (0, qj.l)((async FU => {
-        nU.mark("phase_prepared");
-        const OU = fU.k.waitOnCheckFromPlay();
+      return Ye && (0, qe.l)("updateRejoin"), (0, QP.o)((async qe => {
+        Me.mark("phase_prepared");
+        const ye = Xe.k.waitOnCheckFromPlay();
         try {
-          var wU;
-          let nU = UU,
-            OU = await KU(nU, jU, eU, FU);
-          for (let UU = 0; pU && UU < Jj.k; UU++) {
-            if (Yj(OU)) {
-              if ("string" !== typeof nU || !(0, QU.z)(nU)) break;
-              UU = Jj.k - 1, (0, Wj.m)(FU)
+          var se;
+          let Me = ee,
+            ye = await te(Me, Pe, Ne, qe);
+          for (let ee = 0; Ye && ee < mP.j; ee++) {
+            if (AP(ye)) {
+              if ("string" !== typeof Me || !(0, Ge.z)(Me)) break;
+              ee = mP.j - 1, (0, hP.n)(qe)
             }
-            if (!rj(OU) || !await (0, Jj.O)((0, Jj.s)(UU), FU)) break;
-            nU = (0, Jj.v)(nU, UU + 1, "string" === typeof nU && (0, QU.z)(nU)), OU = await KU(nU, jU, eU, FU)
+            if (!pP(ye) || !await (0, mP.I)((0, mP.o)(ee), qe)) break;
+            Me = (0, mP.q)(Me, ee + 1, "string" === typeof Me && (0, Ge.z)(Me)), ye = await te(Me, Pe, Ne, qe)
           }
-          return null !== (wU = OU) && void 0 !== wU && wU.isError() && (0, wj.d)(OU), OU
-        } catch (qU) {
-          if ((0, Tj.reportClientError)("matchmake_failed", qU, "unexpected"), TU.gameBridge.send("leaveGame", {
-              reloadPath: FU.aborted ? null : "/"
-            }), FU.aborted) return null;
-          throw qU
+          return null !== (se = ye) && void 0 !== se && se.isError() && (0, sP.i)(ye), ye
+        } catch (Qe) {
+          if ((0, lP.reportClientError)("matchmake_failed", Qe, "unexpected"), le.gameBridge.send("leaveGame", {
+              reloadPath: qe.aborted ? null : "/"
+            }), qe.aborted) return null;
+          throw Qe
         } finally {
-          OU()
+          ye()
         }
-      }), (async UU => {
-        var eU;
-        if (pU) return;
-        const nU = (0, cU.I)();
-        null !== nU && (await nU, UU.aborted) || (null !== (eU = VU.b[jU]) && void 0 !== eU && eU.playAdBeforeMatchmaking ? (sU.g.skipPlayWait(), await new Promise((UU => {
-          (0, cU.lb)((() => {
-            UU(!0)
+      }), (async ee => {
+        var Ne;
+        if (Ye) return;
+        const Me = (0, Ke.L)();
+        null !== Me && (await Me, ee.aborted) || (null !== (Ne = Ee.d[Pe]) && void 0 !== Ne && Ne.playAdBeforeMatchmaking ? (fe.d.skipPlayWait(), await new Promise((ee => {
+          (0, Ke.sb)((() => {
+            ee(!0)
           }), "video_start")
-        }))) : (0, cU.lb)((() => {}), "video_start"))
+        }))) : (0, Ke.sb)((() => {}), "video_start"))
       }))
     }
 
-    function Gj() {
+    function UP() {
       const {
-        t: UU
-      } = (0, uU.P)(), jU = (0, wU.useNavigatePreserveSearch)(), eU = (0, nU.u)(), WU = (0, nU.A)(), fU = (0, pU.useRef)({
-        t: UU,
-        navigate: jU
+        t: ee
+      } = (0, xe.D)(), Pe = (0, se.useNavigatePreserveSearch)(), Ne = (0, Me.s)(), he = (0, Me.C)(), Xe = (0, Ye.useRef)({
+        t: ee,
+        navigate: Pe
       });
-      fU.current = {
-        t: UU,
-        navigate: jU
+      Xe.current = {
+        t: ee,
+        navigate: Pe
       };
-      const XU = (0, pU.useRef)("");
-      XU.current = eU.pathname + eU.search;
+      const We = (0, Ye.useRef)("");
+      We.current = Ne.pathname + Ne.search;
       const {
-        gameState: GU,
-        clientEscMenuOptions: yU
-      } = (0, FU.p)(["gameState", "clientEscMenuOptions"]), gU = (0, pU.useRef)(null), CU = (0, pU.useRef)(!1), mU = (0, pU.useRef)(!1), [MU, xU] = (0, pU.useState)(0);
-      (0, KU.f)(aj.c, (() => {
-        mU.current = !0, xU((UU => UU + 1))
-      })), (0, pU.useEffect)((() => () => {
-        tU.m.Au("leftPlayPage")
-      }), []), (0, qj.p)(), (0, qj.t)(), (0, pU.useEffect)((() => {
-        let UU = !0;
-        return (0, kU.loadWasmPlay)().then((jU => {
-          UU && ej(jU)
+        gameState: Ue,
+        clientEscMenuOptions: Te
+      } = (0, qe.m)(["gameState", "clientEscMenuOptions"]), ge = (0, Ye.useRef)(null), re = (0, Ye.useRef)(!1), Be = (0, Ye.useRef)(!1), [ie, Oe] = (0, Ye.useState)(0);
+      (0, te.i)(uP.c, (() => {
+        Be.current = !0, Oe((ee => ee + 1))
+      })), (0, Ye.useEffect)((() => () => {
+        de.l.Dx("leftPlayPage")
+      }), []), (0, QP.q)(), (0, QP.t)(), (0, Ye.useEffect)((() => {
+        let ee = !0;
+        return (0, Ce.loadWasmPlay)().then((Pe => {
+          ee && NP(Pe)
         })).catch((() => {})), () => {
-          var jU;
-          UU = !1, Uj.wanted = !1, null === (jU = jj) || void 0 === jU || jU.setGamePackConfirm(null), jj = null
+          var Pe;
+          ee = !1, eP.wanted = !1, null === (Pe = PP) || void 0 === Pe || Pe.setGamePackConfirm(null), PP = null
         }
-      }), []), (0, pU.useEffect)((() => {
-        var UU, jU, nU, pU;
-        const KU = mU.current;
-        mU.current = !1;
+      }), []), (0, Ye.useEffect)((() => {
+        var ee, Pe, Me, Ye;
+        const te = Be.current;
+        Be.current = !1;
         const {
-          t: uU,
-          navigate: NU
-        } = fU.current, oU = (0, nj.m)(WU, eU.search);
-        if (WU.lobbyName && !new URLSearchParams(eU.search).has("lobby")) return void NU(Xj(oU.gameNameWithVariation, oU.lobbyName, oU.review), {
+          t: xe,
+          navigate: ze
+        } = Xe.current, ke = (0, MP.k)(he, Ne.search);
+        if (he.lobbyName && !new URLSearchParams(Ne.search).has("lobby")) return void ze(WP(ke.gameNameWithVariation, ke.lobbyName, ke.review), {
           replace: !0
         });
-        let EU = Promise.resolve({
+        let De = Promise.resolve({
           next: "matchmake"
         });
-        const GU = (0, nj.d)(eU.pathname, oU.lobbyName, FU.e.get("discordContext"));
-        if (eU.pathname === nj.c) {
-          if (null === GU) return void NU("/")
-        } else if (!oU.gameNameWithVariation || !(0, QU.v)(oU.gameNameWithVariation)) return console.error(`Valid game name with variation is required. Received ${oU.gameNameWithVariation}`), void NU(-1);
-        const yU = gU.current;
-        if (!KU && null !== yU && oU.gameNameWithVariation === yU.gameNameWithVariation && oU.lobbyName === yU.lobbyName) return;
-        if (TU.gameBridge.latest("connectedGame").replay) return void(0, qj.j)(null);
-        if ("releaseCountdown" === (null === (UU = (0, IU.k)(oU.gameNameWithVariation)) || void 0 === UU ? void 0 : UU.type)) return console.error(`Game hasn't been released yet: ${oU.gameNameWithVariation}`), void NU(-1);
-        null !== GU ? EU = Bj(GU) : (0, LU.isDiscordClient)() && (0, nj.g)(oU.lobbyName) && (EU = (0, nj.k)(oU.lobbyName, {
-          getActivitySdk: () => cU.bloxdSdkManager.discordActivity(),
-          getUserContext: () => zU.userContextManager.getCurrentUserContext(),
-          activityDiscordContextWithin: Fj.e
-        }).then(Zj, (() => ({
+        const Ue = (0, MP.f)(Ne.pathname, ke.lobbyName, qe.d.get("discordContext"));
+        if (Ne.pathname === MP.c) {
+          if (null === Ue) return void ze("/")
+        } else if (!ke.gameNameWithVariation || !(0, Ge.x)(ke.gameNameWithVariation)) return console.error(`Valid game name with variation is required. Received ${ke.gameNameWithVariation}`), void ze(-1);
+        const Te = ge.current;
+        if (!te && null !== Te && ke.gameNameWithVariation === Te.gameNameWithVariation && ke.lobbyName === Te.lobbyName) return;
+        if (le.gameBridge.latest("connectedGame").replay) return void(0, QP.k)(null);
+        if ("releaseCountdown" === (null === (ee = (0, ne.h)(ke.gameNameWithVariation)) || void 0 === ee ? void 0 : ee.type)) return console.error(`Game hasn't been released yet: ${ke.gameNameWithVariation}`), void ze(-1);
+        null !== Ue ? De = JP(Ue) : (0, Ze.isDiscordClient)() && (0, MP.g)(ke.lobbyName) && (De = (0, MP.j)(ke.lobbyName, {
+          getActivitySdk: () => Ke.bloxdSdkManager.discordActivity(),
+          getUserContext: () => He.userContextManager.getCurrentUserContext(),
+          activityDiscordContextWithin: qP.c
+        }).then(vP, (() => ({
           next: "matchmake"
         }))));
-        const MU = CU.current;
-        CU.current = !1, (0, cU.Q)(), TU.gameBridge.send("setRequestedReview", null !== (jU = oU.review) && void 0 !== jU ? jU : null), FU.e.set({
+        const ie = re.current;
+        re.current = !1, (0, Ke.W)(), le.gameBridge.send("setRequestedReview", null !== (Pe = ke.review) && void 0 !== Pe ? Pe : null), qe.d.set({
           gameState: "loadingScreen"
         });
-        const xU = function() {
-            Uj.wanted = !1;
-            const UU = {
+        const Oe = function() {
+            eP.wanted = !1;
+            const ee = {
               wanted: !0
             };
-            return Uj = UU, () => UU.wanted
+            return eP = ee, () => ee.wanted
           }(),
-          vU = new Kj.b,
-          PU = oU.gameNameWithVariation,
-          dU = void 0 !== PU && (0, iU.i)(PU);
-        let jj = Promise.resolve();
-        if (PU) {
-          const UU = Promise.all([(0, kU.loadWasmPlay)(), zU.userContextManager.getCurrentUserContext()]).then((UU => {
-            let [jU, eU] = UU;
-            if (vU.mark("phase_pack_begin"), xU()) return (0, fj.j)(), ej(jU), jU.packForGame(PU, eU, xU)
-          })).catch((UU => {
-            console.error("Failed to check for custom texture pack", UU)
+          ce = new tP.c,
+          ae = ke.gameNameWithVariation,
+          be = void 0 !== ae && (0, oe.h)(ae);
+        let PP = Promise.resolve();
+        if (ae) {
+          const ee = Promise.all([(0, Ce.loadWasmPlay)(), He.userContextManager.getCurrentUserContext()]).then((ee => {
+            let [Pe, Ne] = ee;
+            if (ce.mark("phase_pack_begin"), Oe()) return (0, XP.d)(), NP(Pe), Pe.packForGame(ae, Ne, Oe)
+          })).catch((ee => {
+            console.error("Failed to check for custom texture pack", ee)
           })).then((() => {
-            vU.mark("phase_pack")
+            ce.mark("phase_pack")
           }));
-          jj = UU;
-          const jU = dU ? UU : (0, kU.loadWasmPlay)().catch((() => {})),
-            eU = EU;
-          EU = jU.then((() => eU))
-        }(0, fj.n)(jj);
-        const Tj = {
-          game: oU.gameNameWithVariation,
-          custom: dU,
-          lobbyName: null !== (nU = oU.lobbyName) && void 0 !== nU ? nU : null,
-          direct: null !== oU.directJoinVmUrl && void 0 !== oU.directJoinVmUrl,
-          discord: null !== GU || (0, nj.g)(oU.lobbyName),
-          adBeforeMatchmaking: void 0 !== PU && !0 === (null === (pU = VU.b[PU]) || void 0 === pU ? void 0 : pU.playAdBeforeMatchmaking),
-          afterAnother: null !== gU.current || (0, qj.e)()
+          PP = ee;
+          const Pe = be ? ee : (0, Ce.loadWasmPlay)().catch((() => {})),
+            Ne = De;
+          De = Pe.then((() => Ne))
+        }(0, XP.g)(PP);
+        const lP = {
+          game: ke.gameNameWithVariation,
+          custom: be,
+          lobbyName: null !== (Me = ke.lobbyName) && void 0 !== Me ? Me : null,
+          direct: null !== ke.directJoinVmUrl && void 0 !== ke.directJoinVmUrl,
+          discord: null !== Ue || (0, MP.g)(ke.lobbyName),
+          adBeforeMatchmaking: void 0 !== ae && !0 === (null === (Ye = Ee.d[ae]) || void 0 === Ye ? void 0 : Ye.playAdBeforeMatchmaking),
+          afterAnother: null !== ge.current || (0, QP.e)()
         };
-        (0, uj.j)(null), (0, Aj.d)();
-        const wj = void 0 === (Jj = Tj).game || Jj.custom || Jj.direct || Jj.discord || Jj.adBeforeMatchmaking || Jj.afterAnother ? null : () => {
-          (0, pj.d)(function() {
-            var UU;
-            return null !== (UU = sU.g.playInputAt()) && void 0 !== UU ? UU : performance.now()
+        (0, xP.h)(null), (0, RP.c)();
+        const sP = void 0 === (mP = lP).game || mP.custom || mP.direct || mP.discord || mP.adBeforeMatchmaking || mP.afterAnother ? null : () => {
+          (0, YP.f)(function() {
+            var ee;
+            return null !== (ee = fe.d.playInputAt()) && void 0 !== ee ? ee : performance.now()
           }()),
-          function(UU, jU, eU, nU) {
-            const FU = (0, uj.i)();
-            OU.matchmakingLibrariesPromise.then((UU => {
-              UU.loadGameAheadOfCode(jU, nU)
-            })).catch((() => {})), (0, uj.j)({
-              key: (0, uj.g)(UU, jU),
-              settled: Promise.all([OU.matchmakingLibrariesPromise, zU.userContextManager.getCurrentUserContext()]).then((nU => {
-                let [OU, pU] = nU;
-                if ((0, uj.i)() !== FU) throw new lj;
-                return eU.mark("phase_ahead_sent"), OU.matchmakeForAhead(UU, jU, pU).then((UU => (eU.markAnswer("ahead", UU), UU)))
-              })).catch((UU => ({
-                result: UU instanceof lj ? HU.e.errorWithCode(UU.message, aU.n.REQUEST_TO_MATCHMAKING, {
+          function(ee, Pe, Ne, Me) {
+            const qe = (0, xP.g)();
+            ye.matchmakingLibrariesPromise.then((ee => {
+              ee.loadGameAheadOfCode(Pe, Me)
+            })).catch((() => {})), (0, xP.h)({
+              key: (0, xP.e)(ee, Pe),
+              settled: Promise.all([ye.matchmakingLibrariesPromise, He.userContextManager.getCurrentUserContext()]).then((Me => {
+                let [ye, Ye] = Me;
+                if ((0, xP.g)() !== qe) throw new LP;
+                return Ne.mark("phase_ahead_sent"), ye.matchmakeForAhead(ee, Pe, Ye).then((ee => (Ne.markAnswer("ahead", ee), ee)))
+              })).catch((ee => ({
+                result: ee instanceof LP ? Ve.e.errorWithCode(ee.message, ue.m.REQUEST_TO_MATCHMAKING, {
                   severity: "low",
-                  ZU: !0
-                }) : HU.e.errorWithCode(String(UU), aU.n.REQUEST_TO_MATCHMAKING, {
-                  error: UU,
+                  fN: !0
+                }) : Ve.e.errorWithCode(String(ee), ue.m.REQUEST_TO_MATCHMAKING, {
+                  error: ee,
                   severity: "medium"
                 }),
                 at: performance.now()
               })))
             })
-          }(Tj.lobbyName, Tj.game, vU, Dj)
+          }(lP.lobbyName, lP.game, ce, FP)
         };
-        var Jj;
-        const Wj = null !== gU.current;
-        gU.current = null, (0, qj.j)(null);
-        const aj = () => {
-          MU || TU.gameBridge.latest("connectedGame").review ? (0, wU.navigateToHomePage)() : (CU.current = Wj, NU(-1))
+        var mP;
+        const hP = null !== ge.current;
+        ge.current = null, (0, QP.k)(null);
+        const uP = () => {
+          ie || le.gameBridge.latest("connectedGame").review ? (0, se.navigateToHomePage)() : (re.current = hP, ze(-1))
         };
-        let tj = !1;
-        const Hj = eU.pathname + eU.search,
-          Dj = () => !tj && XU.current === Hj;
-        return (0, uj.c)(EU, wj, (UU => {
+        let dP = !1;
+        const VP = Ne.pathname + Ne.search,
+          FP = () => !dP && We.current === VP;
+        return (0, xP.c)(De, sP, (ee => {
           let {
-            next: jU,
-            discordContext: eU
-          } = UU;
-          Dj() && (vU.mark("phase_gate"), "matchmake" === jU ? Ij(null !== eU && void 0 !== eU ? eU : oU.lobbyName, eU ? "classic" : oU.gameNameWithVariation, oU.directJoinVmUrl, vU).then((UU => {
-            if (null !== UU && Dj())
-              if (UU.isError()) {
-                var jU, eU;
-                const nU = UU.asError(),
-                  OU = null !== (jU = nU.debugResult.severity) && void 0 !== jU ? jU : "high";
-                if (tU.m.Au("joinFailed", {
-                    step: null !== (eU = nU.code) && void 0 !== eU ? eU : null,
-                    severity: OU
-                  }), (0, zj.c)(nU.debugResult.error)) return void zj.f.reload();
-                if (nU.code === aU.n.SHADER_PACK) return void(0, Oj.c)(nU.message, NU);
-                const pU = FU.e.get("gameEntrySource"),
-                  KU = (0, hU.j)(),
-                  wU = nU.code === aU.n.INITIALISE_WEBGL ? (0, ZU.d)() : null,
+            next: Pe,
+            discordContext: Ne
+          } = ee;
+          FP() && (ce.mark("phase_gate"), "matchmake" === Pe ? nP(null !== Ne && void 0 !== Ne ? Ne : ke.lobbyName, Ne ? "classic" : ke.gameNameWithVariation, ke.directJoinVmUrl, ce).then((ee => {
+            if (null !== ee && FP())
+              if (ee.isError()) {
+                var Pe, Ne;
+                const Me = ee.asError(),
+                  ye = null !== (Pe = Me.debugResult.severity) && void 0 !== Pe ? Pe : "high";
+                if (de.l.Dx("joinFailed", {
+                    step: null !== (Ne = Me.code) && void 0 !== Ne ? Ne : null,
+                    severity: ye
+                  }), (0, HP.d)(Me.debugResult.error)) return void HP.h.reload();
+                if (Me.code === ue.m.SHADER_PACK) return void(0, yP.b)(Me.message, ze);
+                const Ye = qe.d.get("gameEntrySource"),
+                  te = (0, we.h)(),
+                  se = Me.code === ue.m.INITIALISE_WEBGL ? (0, ve.c)() : null,
                   {
-                    error: WU
-                  } = nU.debugResult;
-                let zU;
-                if ((0, JU.e)(uU, nU)) zU = Promise.resolve(!1);
-                else if (null !== wU) zU = (0, ZU.i)(wU);
-                else if (WU instanceof YU.p) zU = (0, rU.g)(WU);
+                    error: he
+                  } = Me.debugResult;
+                let He;
+                if ((0, me.c)(xe, Me)) He = Promise.resolve(!1);
+                else if (null !== se) He = (0, ve.k)(se);
+                else if (he instanceof Ae.i) He = (0, pe.f)(he);
                 else {
-                  let UU;
-                  switch (OU) {
+                  let ee;
+                  switch (ye) {
                     case "low":
-                      UU = "face-diagonal-mouth";
+                      ee = "face-diagonal-mouth";
                       break;
                     case "medium":
-                      UU = "face-worried";
+                      ee = "face-worried";
                       break;
                     case "high":
-                      UU = "face-dizzy"
+                      ee = "face-dizzy"
                   }
-                  const jU = WU instanceof Nj.h;
-                  let eU = (0, AU.i)(nU.message);
-                  jU ? eU = uU("general:gameFilesStalled") : nU.debugResult.gameServerUnreachable ? eU = uU((0, RU.isMobile)() ? "general:gameServerUnreachableMobile" : "general:gameServerUnreachable") : (0, lU.d)(nU.debugResult.joinFailure) && (eU = uU((0, lU.f)()));
-                  zU = qU.NotificationProvider.showPromptPopup({
-                    icon: UU,
-                    title: aU.H[nU.code],
-                    subtitle: (0, bU.jsxs)(bU.Fragment, {
-                      children: [eU, WU instanceof Error && !jU && (0, bU.jsx)("div", {
+                  const Pe = he instanceof zP.h;
+                  let Ne = (0, Re.g)(Me.message);
+                  Pe ? Ne = xe("general:gameFilesStalled") : Me.debugResult.gameServerUnreachable ? Ne = xe((0, Se.isMobile)() ? "general:gameServerUnreachableMobile" : "general:gameServerUnreachable") : (0, Le.c)(Me.debugResult.joinFailure) && (Ne = xe((0, Le.g)()));
+                  He = Qe.NotificationProvider.showPromptPopup({
+                    icon: ee,
+                    title: ue.F[Me.code],
+                    subtitle: (0, Ie.jsxs)(Ie.Fragment, {
+                      children: [Ne, he instanceof Error && !Pe && (0, Ie.jsx)("div", {
                         style: {
                           fontSize: "0.9rem",
                           paddingTop: "1rem"
                         },
-                        children: (0, bU.jsx)(BU.c, {
-                          errorString: WU.stack
+                        children: (0, Ie.jsx)(Je.b, {
+                          errorString: he.stack
                         })
                       })]
                     }),
-                    confirmText: uU("general:tryAgain"),
-                    cancelText: uU("general:cancel")
-                  }).getResult().then((UU => !0 === UU))
+                    confirmText: xe("general:tryAgain"),
+                    cancelText: xe("general:cancel")
+                  }).getResult().then((ee => !0 === ee))
                 }
-                zU.then((UU => {
-                  if (UU) {
-                    (0, FU.m)(pU);
-                    const UU = Xj(oU.gameNameWithVariation, oU.lobbyName, oU.review, KU);
-                    "low" === OU ? NU(UU) : (0, DU.reloadBloxd)(UU)
+                He.then((ee => {
+                  if (ee) {
+                    (0, qe.l)(Ye);
+                    const ee = WP(ke.gameNameWithVariation, ke.lobbyName, ke.review, te);
+                    "low" === ye ? ze(ee) : (0, Fe.reloadBloxd)(ee)
                   }
-                })), TU.gameBridge.send("leaveGame", {
+                })), le.gameBridge.send("leaveGame", {
                   reloadPath: "/"
-                }), aj()
+                }), uP()
               } else {
                 const {
-                  gameNameWithVariation: jU,
-                  lobbyName: eU
-                } = UU.getValue();
-                gU.current = {
-                  gameNameWithVariation: jU,
-                  lobbyName: eU
+                  gameNameWithVariation: Pe,
+                  lobbyName: Ne
+                } = ee.getValue();
+                ge.current = {
+                  gameNameWithVariation: Pe,
+                  lobbyName: Ne
                 };
-                const nU = Xj(jU, eU, oU.review);
-                NU(nU, {
+                const Me = WP(Pe, Ne, ke.review);
+                ze(Me, {
                   replace: !0
                 })
               }
-          })).catch((UU => {
-            if (!Dj()) return;
-            tU.m.Au("joinFailed", {
+          })).catch((ee => {
+            if (!FP()) return;
+            de.l.Dx("joinFailed", {
               step: null,
               severity: "unexpected"
             });
-            const jU = (0, hU.j)();
-            qU.NotificationProvider.showPromptPopup({
+            const Pe = (0, we.h)();
+            Qe.NotificationProvider.showPromptPopup({
               icon: "face-dizzy",
               title: "Unexpected Error",
-              subtitle: (0, bU.jsxs)(bU.Fragment, {
-                children: [uU("homePage:pleaseCopyError"), (0, bU.jsx)("div", {
+              subtitle: (0, Ie.jsxs)(Ie.Fragment, {
+                children: [xe("homePage:pleaseCopyError"), (0, Ie.jsx)("div", {
                   style: {
                     fontSize: "0.9rem",
                     paddingTop: "1rem"
                   },
-                  children: (0, bU.jsx)(BU.c, {
-                    errorString: UU.stack
+                  children: (0, Ie.jsx)(Je.b, {
+                    errorString: ee.stack
                   })
                 })]
               }),
-              confirmText: uU("general:tryAgain"),
-              cancelText: uU("general:cancel")
-            }).getResult().then((UU => {
-              !0 === UU && (0, DU.reloadBloxd)(Xj(oU.gameNameWithVariation, oU.lobbyName, oU.review, jU))
-            })), aj()
-          })) : "discordLogin" === jU ? ((0, SU.d)(), (0, wU.navigateToHomePage)()) : NU(-1))
-        }), Dj), () => {
-          tj = !0
+              confirmText: xe("general:tryAgain"),
+              cancelText: xe("general:cancel")
+            }).getResult().then((ee => {
+              !0 === ee && (0, Fe.reloadBloxd)(WP(ke.gameNameWithVariation, ke.lobbyName, ke.review, Pe))
+            })), uP()
+          })) : "discordLogin" === Pe ? ((0, je.d)(), (0, se.navigateToHomePage)()) : ze(-1))
+        }), FP), () => {
+          dP = !0
         }
-      }), [WU, eU.search, eU.pathname, MU]), (0, pU.useEffect)((() => {
-        const UU = "inGame" === GU && (0, EU.g)();
-        yU.disableFullscreen && (0, NU.j)() ? (0, NU.o)() : yU.disableFullscreen || !(0, NU.k)() || UU || (0, NU.y)({
+      }), [he, Ne.search, Ne.pathname, ie]), (0, Ye.useEffect)((() => {
+        const ee = "inGame" === Ue && (0, De.n)();
+        Te.disableFullscreen && (0, ze.i)() ? (0, ze.o)() : Te.disableFullscreen || !(0, ze.m)() || ee || (0, ze.z)({
           automatic: !0
         })
-      }), [GU, yU]), (0, pU.useEffect)((() => {
-        if ("inGame" === GU && !yU.disableFullscreen && !(0, RU.isMobile)()) return function() {
-          (0, NU.h)();
-          const UU = () => {
-              setTimeout(NU.v, 0)
-            },
-            jU = jU => {
-              oU(jU) && UU()
-            };
-          return window.addEventListener("click", UU), window.addEventListener("keydown", jU), () => {
-            window.removeEventListener("click", UU), window.removeEventListener("keydown", jU)
-          }
-        }()
-      }), [GU, yU.disableFullscreen]), (0, pU.useEffect)((() => {
-        "inGame" === GU && oj()
-      }), [GU, yU]), (0, pU.useEffect)((() => {
-        if ("inGame" !== GU) return;
-        const UU = (0, tj.s)(oj),
-          jU = (0, tU.q)("appManagerUpdated|isTouchScreen", oj),
-          eU = ((0, tj.o)() && cj(), (0, tj.s)((UU => {
-            UU && cj()
+      }), [Ue, Te]), (0, Ye.useEffect)((() => {
+        if ("inGame" === Ue && !Te.disableFullscreen && !(0, Se.isMobile)()) return ke()
+      }), [Ue, Te.disableFullscreen]), (0, Ye.useEffect)((() => {
+        "inGame" === Ue && kP()
+      }), [Ue, Te]), (0, Ye.useEffect)((() => {
+        if ("inGame" !== Ue) return;
+        const ee = (0, dP.q)(kP),
+          Pe = (0, de.m)("appManagerUpdated|isTouchScreen", kP),
+          Ne = ((0, dP.o)() && KP(), (0, dP.q)((ee => {
+            ee && KP()
           })));
         return () => {
-          UU(), jU(), eU()
+          ee(), Pe(), Ne()
         }
-      }), [GU]);
-      const vU = function(UU) {
-          const jU = (0, FU.j)(UU),
-            [eU, nU] = (0, pU.useState)(0),
-            [OU, TU] = (0, pU.useState)(!1);
-          (0, KU.f)("gameJoined", (() => {
-            (0, FU.j)(FU.e.get("gameState")) && (nU((UU => UU + 1)), TU(!0))
-          })), (0, pU.useEffect)((() => {
-            jU || TU(!1)
-          }), [jU]);
-          const wU = "inGame" === UU;
+      }), [Ue]);
+      const ce = function(ee) {
+          const Pe = (0, qe.k)(ee),
+            [Ne, Me] = (0, Ye.useState)(0),
+            [ye, le] = (0, Ye.useState)(!1);
+          (0, te.i)("gameJoined", (() => {
+            (0, qe.k)(qe.d.get("gameState")) && (Me((ee => ee + 1)), le(!0))
+          })), (0, Ye.useEffect)((() => {
+            Pe || le(!1)
+          }), [Pe]);
+          const se = "inGame" === ee;
           return {
-            mounted: wU || jU && OU,
-            shown: wU,
-            key: eU
+            mounted: se || Pe && ye,
+            shown: se,
+            key: Ne
           }
-        }(GU),
-        PU = function() {
-          const [, UU] = (0, pU.useState)(0);
-          return (0, pU.useEffect)((() => {
-            if (void 0 !== OU.JoinWaitPrewarm) return;
-            let jU = !0;
-            return OU.inGameUiLibrariesPromise.then((() => {
-              jU && UU((UU => UU + 1))
+        }(Ue),
+        ae = function() {
+          const [, ee] = (0, Ye.useState)(0);
+          return (0, Ye.useEffect)((() => {
+            if (void 0 !== ye.JoinWaitPrewarm) return;
+            let Pe = !0;
+            return ye.inGameUiLibrariesPromise.then((() => {
+              Pe && ee((ee => ee + 1))
             }), (() => {})), () => {
-              jU = !1
+              Pe = !1
             }
-          }), []), OU.JoinWaitPrewarm
+          }), []), ye.JoinWaitPrewarm
         }();
-      return (0, bU.jsxs)(bU.Fragment, {
-        children: [(0, FU.j)(GU) && void 0 !== PU && (0, bU.jsx)(PU, {}), vU.mounted && (0, bU.jsx)(OU.InGameUi, {
-          shown: vU.shown
-        }, vU.key)]
+      return (0, Ie.jsxs)(Ie.Fragment, {
+        children: [(0, qe.k)(Ue) && void 0 !== ae && (0, Ie.jsx)(ae, {}), ce.mounted && (0, Ie.jsx)(ye.InGameUi, {
+          shown: ce.shown
+        }, ce.key)]
       })
     }
   },
-  13188: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => aU,
-      i: () => zU
+  12983: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => ue,
+      f: () => He
     });
-    var nU = eU(769),
-      FU = eU(938),
-      OU = eU(789),
-      pU = eU(1383),
-      KU = eU(448),
-      TU = eU(2690),
-      wU = eU(3185),
-      qU = eU(2020),
-      uU = eU(1853),
-      AU = eU(1475),
-      lU = eU(13183),
-      JU = eU(2037),
-      WU = eU(2069);
+    var Me = Ne(742),
+      qe = Ne(923),
+      ye = Ne(767),
+      Ye = Ne(1341),
+      te = Ne(437),
+      le = Ne(2640),
+      se = Ne(3123),
+      Qe = Ne(2006),
+      xe = Ne(1834),
+      Re = Ne(1464),
+      Le = Ne(12978),
+      me = Ne(2028),
+      he = Ne(2058);
 
-    function aU(UU, jU) {
-      const eU = !0 === jU.debugResult.gameRefused,
-        OU = eU || jU.code === nU.n.REQUEST_TO_MATCHMAKING ? (0, lU.h)(jU.message) : null;
-      if (null !== OU) return DU(UU, UU((0, lU.o)(OU)), UU(lU.k[OU])), !0;
-      if (eU) return async function(UU) {
+    function ue(ee, Pe) {
+      const Ne = !0 === Pe.debugResult.gameRefused,
+        ye = Ne || Pe.code === Me.m.REQUEST_TO_MATCHMAKING ? (0, Le.h)(Pe.message) : null;
+      if (null !== ye) return Fe(ee, ee((0, Le.j)(ye)), ee(Le.i[ye])), !0;
+      if (Ne) return async function(ee) {
         const {
-          gameNameWithVariation: jU,
-          lobbyName: eU,
-          shownLobbyName: nU
-        } = TU.gameBridge.latest("connectedGame"), FU = "classic" === jU && (0, KU.u)(eU) ? nU : await (0, wU.g)(UU, jU, eU);
-        return "" !== FU ? UU("general:cantJoinGame", {
-          game: FU
-        }) : UU("general:cantJoinThisGame")
-      }(UU).then((eU => {
-        DU(UU, eU, jU.message)
+          gameNameWithVariation: Pe,
+          lobbyName: Ne,
+          shownLobbyName: Me
+        } = le.gameBridge.latest("connectedGame"), qe = "classic" === Pe && (0, te.t)(Ne) ? Me : await (0, se.g)(ee, Pe, Ne);
+        return "" !== qe ? ee("general:cantJoinGame", {
+          game: qe
+        }) : ee("general:cantJoinThisGame")
+      }(ee).then((Ne => {
+        Fe(ee, Ne, Pe.message)
       })), !0;
       const {
-        joinFailure: pU
-      } = jU.debugResult, qU = "refused" === (null === pU || void 0 === pU ? void 0 : pU.at) ? pU.code : null;
-      return qU === FU.c.reviewLobbyEmpty.code ? (DU(UU, UU("general:cantJoinThisGame"), FU.c.reviewLobbyEmpty.text), !0) : qU === FU.c.schematicNotPublished.code ? (async function(UU, jU) {
-        const eU = fU(),
-          nU = await HU(eU);
-        if (null === nU || nU.gamePublished || !await async function(UU) {
-            const jU = await AU.userContextManager.getCurrentUserContext();
-            return !jU.playerHasRank("developer") || jU.getPlayerName() === UU.owner.name
-          }(nU)) return void DU(UU, UU("general:cantJoinThisGame"), jU);
-        await tU(UU, "rocket-launch", UU("studio:gameNotPublishedTitle", {
-          game: nU.name
-        }), UU("studio:publishInStudio"), eU)
-      }(UU, jU.message), !0) : (qU === FU.c.schematicBanned.code || qU === FU.c.customGameTakenDown.code) && (HU(fU()).then((jU => {
-        zU(UU, jU)
+        joinFailure: Ye
+      } = Pe.debugResult, Qe = "refused" === (null === Ye || void 0 === Ye ? void 0 : Ye.at) ? Ye.code : null;
+      return Qe === qe.c.reviewLobbyEmpty.code ? (Fe(ee, ee("general:cantJoinThisGame"), qe.c.reviewLobbyEmpty.text), !0) : Qe === qe.c.schematicNotPublished.code ? (async function(ee, Pe) {
+        const Ne = Xe(),
+          Me = await Ve(Ne);
+        if (null === Me || Me.gamePublished || !await async function(ee) {
+            const Pe = await Re.userContextManager.getCurrentUserContext();
+            return !Pe.playerHasRank("developer") || Pe.getPlayerName() === ee.owner.name
+          }(Me)) return void Fe(ee, ee("general:cantJoinThisGame"), Pe);
+        await de(ee, "rocket-launch", ee("studio:gameNotPublishedTitle", {
+          game: Me.name
+        }), ee("studio:publishInStudio"), Ne)
+      }(ee, Pe.message), !0) : (Qe === qe.c.schematicBanned.code || Qe === qe.c.customGameTakenDown.code) && (Ve(Xe()).then((Pe => {
+        He(ee, Pe)
       })), !0)
     }
 
-    function zU(UU, jU) {
-      !0 !== (null === jU || void 0 === jU ? void 0 : jU.takenDown) ? DU(UU, UU("general:cantJoinThisGame"), FU.c.customGameTakenDown.text) : tU(UU, "lock", UU("studio:gameTakenDownTitle", {
-        game: jU.name
-      }), UU("studio:viewInStudio"), jU.schematicId)
+    function He(ee, Pe) {
+      !0 !== (null === Pe || void 0 === Pe ? void 0 : Pe.takenDown) ? Fe(ee, ee("general:cantJoinThisGame"), qe.c.customGameTakenDown.text) : de(ee, "lock", ee("studio:gameTakenDownTitle", {
+        game: Pe.name
+      }), ee("studio:viewInStudio"), Pe.schematicId)
     }
 
-    function fU() {
-      return (0, OU.v)(TU.gameBridge.latest("connectedGame").gameNameWithVariation)
+    function Xe() {
+      return (0, ye.w)(le.gameBridge.latest("connectedGame").gameNameWithVariation)
     }
-    async function tU(UU, jU, eU, nU, FU) {
-      !0 === await uU.NotificationProvider.showPromptPopup({
-        icon: jU,
-        title: eU,
-        confirmText: nU,
-        cancelText: UU("general:cancel")
-      }).getResult() && (0, JU.navigatePreserveSearch)((0, WU.q)((0, pU.d)(FU), "manage"))
+    async function de(ee, Pe, Ne, Me, qe) {
+      !0 === await xe.NotificationProvider.showPromptPopup({
+        icon: Pe,
+        title: Ne,
+        confirmText: Me,
+        cancelText: ee("general:cancel")
+      }).getResult() && (0, me.navigatePreserveSearch)((0, he.s)((0, Ye.b)(qe), "manage"))
     }
-    async function HU(UU) {
+    async function Ve(ee) {
       try {
-        return await qU.e.getGame(await AU.userContextManager.getCurrentUserContext(), UU, !0)
-      } catch (jU) {
-        return (0, qU.f)(jU) || console.error(`Failed to get game ${UU}`, jU), null
+        return await Qe.c.getGame(await Re.userContextManager.getCurrentUserContext(), ee, !0)
+      } catch (Pe) {
+        return (0, Qe.e)(Pe) || console.error(`Failed to get game ${ee}`, Pe), null
       }
     }
 
-    function DU(UU, jU, eU) {
-      uU.NotificationProvider.showPromptPopup({
+    function Fe(ee, Pe, Ne) {
+      xe.NotificationProvider.showPromptPopup({
         icon: "lock",
-        title: jU,
-        subtitle: eU,
-        confirmText: UU("general:ok"),
+        title: Pe,
+        subtitle: Ne,
+        confirmText: ee("general:ok"),
         cancelText: ""
       })
     }
   },
-  13196: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => WU,
-      f: () => JU,
-      j: () => lU,
-      k: () => AU
+  12989: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => he,
+      g: () => me,
+      h: () => Le,
+      l: () => Re
     });
-    const nU = {
+    const Me = {
       reason: "matchNotKept"
     };
-    const FU = "replays/m/",
-      OU = "A-Za-z0-9_",
-      pU = new RegExp(`^${FU.replace(/\//g,"\\/")}\\d{8}\\/[${OU}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
-    var KU = eU(769),
-      TU = eU(2020),
-      wU = eU(123),
-      qU = eU(1475),
-      uU = eU(13204);
+    const qe = "replays/m/",
+      ye = "A-Za-z0-9_",
+      Ye = new RegExp(`^${qe.replace(/\//g,"\\/")}\\d{8}\\/[${ye}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    var te = Ne(742),
+      le = Ne(2006),
+      se = Ne(114),
+      Qe = Ne(1464),
+      xe = Ne(12995);
 
-    function AU() {
-      const UU = wU.currentUrl.getSearchParam(wU.MATCH_REPLAY_PARAM);
-      return null === UU ? null : (wU.currentUrl.removeSearchParam(wU.MATCH_REPLAY_PARAM), function(UU) {
-        return "string" === typeof UU && pU.test(UU)
-      }(UU) ? UU : null)
+    function Re() {
+      const ee = se.currentUrl.getSearchParam(se.MATCH_REPLAY_PARAM);
+      return null === ee ? null : (se.currentUrl.removeSearchParam(se.MATCH_REPLAY_PARAM), function(ee) {
+        return "string" === typeof ee && Ye.test(ee)
+      }(ee) ? ee : null)
     }
 
-    function lU() {
-      return wU.currentUrl.getSearchParam(wU.MATCH_REPLAY_PARAM)
+    function Le() {
+      return se.currentUrl.getSearchParam(se.MATCH_REPLAY_PARAM)
     }
 
-    function JU(UU) {
-      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : lU();
-      if (null === jU) return UU;
-      const eU = new URL(UU, window.location.origin);
-      return eU.searchParams.set(wU.MATCH_REPLAY_PARAM, jU), eU.pathname + eU.search + eU.hash
+    function me(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Le();
+      if (null === Pe) return ee;
+      const Ne = new URL(ee, window.location.origin);
+      return Ne.searchParams.set(se.MATCH_REPLAY_PARAM, Pe), Ne.pathname + Ne.search + Ne.hash
     }
-    async function WU(UU) {
-      (0, uU.f)(uU.c.matchDownloading);
+    async function he(ee) {
+      (0, xe.k)(xe.e.matchDownloading);
       try {
         return {
-          bytes: await TU.e.getMatchReplay(await qU.userContextManager.getCurrentUserContext(), UU),
+          bytes: await le.c.getMatchReplay(await Qe.userContextManager.getCurrentUserContext(), ee),
           source: {
-            fileName: UU.slice(UU.lastIndexOf("/") + 1)
+            fileName: ee.slice(ee.lastIndexOf("/") + 1)
           }
         }
-      } catch (eU) {
-        const UU = eU instanceof KU.e && 435 === eU.httpCode && ("object" === typeof(jU = eU.responseBody) && null !== jU && jU.reason === nU.reason) ? uU.c.matchNotKept : uU.c.matchDownloadFailed;
-        throw new Error(UU.text, {
-          cause: eU
+      } catch (Ne) {
+        const ee = Ne instanceof te.b && 435 === Ne.httpCode && ("object" === typeof(Pe = Ne.responseBody) && null !== Pe && Pe.reason === Me.reason) ? xe.e.matchNotKept : xe.e.matchDownloadFailed;
+        throw new Error(ee.text, {
+          cause: Ne
         })
       } finally {
-        (0, uU.e)(uU.c.matchDownloading)
+        (0, xe.g)(xe.e.matchDownloading)
       }
-      var jU
+      var Pe
     }
   },
-  13204: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => pU,
-      e: () => wU,
-      f: () => qU,
-      h: () => TU
+  12995: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Ye,
+      g: () => se,
+      k: () => Qe,
+      m: () => le
     });
-    var nU = eU(22);
-    const FU = 1500,
-      OU = 1e3,
-      pU = {
+    var Me = Ne(29);
+    const qe = 1500,
+      ye = 1e3,
+      Ye = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -879,160 +875,160 @@ export const modules = {
           type: "Error"
         }
       },
-      KU = new Set(Object.values(pU).filter((UU => "Error" === UU.type)).map((UU => UU.text)));
+      te = new Set(Object.values(Ye).filter((ee => "Error" === ee.type)).map((ee => ee.text)));
 
-    function TU(UU) {
-      return UU instanceof Error && KU.has(UU.message) ? UU.message : void 0
+    function le(ee) {
+      return ee instanceof Error && te.has(ee.message) ? ee.message : void 0
     }
 
-    function wU(UU) {
-      nU.m.Au("hideBottomMessage", UU.text)
+    function se(ee) {
+      Me.l.Dx("hideBottomMessage", ee.text)
     }
 
-    function qU(UU) {
-      var jU;
-      const eU = null !== (jU = UU.timeoutMs) && void 0 !== jU ? jU : "Error" === UU.type ? FU : OU;
-      nU.m.Au("showBottomMessage", {
-        message: UU.text,
-        timeoutLength: eU,
-        type: UU.type
+    function Qe(ee) {
+      var Pe;
+      const Ne = null !== (Pe = ee.timeoutMs) && void 0 !== Pe ? Pe : "Error" === ee.type ? qe : ye;
+      Me.l.Dx("showBottomMessage", {
+        message: ee.text,
+        timeoutLength: Ne,
+        type: ee.type
       })
     }
   },
-  13235: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => TU,
-      f: () => pU,
-      j: () => KU,
-      n: () => OU
+  13029: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => le,
+      c: () => Ye,
+      d: () => te,
+      g: () => ye
     });
-    let nU = Promise.resolve(),
-      FU = !1;
+    let Me = Promise.resolve(),
+      qe = !1;
 
-    function OU(UU) {
-      nU = UU, FU = !1;
-      const jU = () => {
-        nU === UU && (FU = !1)
+    function ye(ee) {
+      Me = ee, qe = !1;
+      const Pe = () => {
+        Me === ee && (qe = !1)
       };
-      UU.then(jU, jU)
+      ee.then(Pe, Pe)
     }
 
-    function pU() {
-      return nU
+    function Ye() {
+      return Me
     }
 
-    function KU() {
-      FU = !0
+    function te() {
+      qe = !0
     }
 
-    function TU() {
-      return FU
+    function le() {
+      return qe
     }
   },
-  13183: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => OU,
-      d: () => TU,
-      e: () => pU,
-      f: () => qU,
-      h: () => uU,
-      k: () => lU,
-      o: () => AU
+  12978: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => ye,
+      c: () => le,
+      d: () => Ye,
+      g: () => Qe,
+      h: () => xe,
+      i: () => Le,
+      j: () => Re
     });
-    var nU = eU(938),
-      FU = eU(7241);
+    var Me = Ne(923),
+      qe = Ne(7145);
 
-    function OU(UU) {
-      return pU(UU) === nU.c.gameOrPluginOnPlayerAuthRejected.code
+    function ye(ee) {
+      return Ye(ee) === Me.c.gameOrPluginOnPlayerAuthRejected.code
     }
 
-    function pU(UU) {
-      return "object" === typeof UU && null !== UU ? UU.code : void 0
+    function Ye(ee) {
+      return "object" === typeof ee && null !== ee ? ee.code : void 0
     }
-    const KU = new Set([nU.c.failedConnectionArgs.code, nU.c.failedConnectionArgs2.code, nU.c.failedConnectionArgs4.code, nU.c.failedConnectionArgs5.code]);
+    const te = new Set([Me.c.failedConnectionArgs.code, Me.c.failedConnectionArgs2.code, Me.c.failedConnectionArgs4.code, Me.c.failedConnectionArgs5.code]);
 
-    function TU(UU) {
-      return "refused" === (null === UU || void 0 === UU ? void 0 : UU.at) && KU.has(UU.code)
+    function le(ee) {
+      return "refused" === (null === ee || void 0 === ee ? void 0 : ee.at) && te.has(ee.code)
     }
-    let wU = 0;
+    let se = 0;
 
-    function qU() {
-      return wU++, 1 === wU ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
-    }
-
-    function uU(UU) {
-      var jU;
-      return null !== (jU = Object.keys(FU.d).find((jU => FU.d[jU] === UU))) && void 0 !== jU ? jU : null
+    function Qe() {
+      return se++, 1 === se ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
     }
 
-    function AU(UU) {
-      return "notWhitelisted" === UU ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    function xe(ee) {
+      var Pe;
+      return null !== (Pe = Object.keys(qe.c).find((Pe => qe.c[Pe] === ee))) && void 0 !== Pe ? Pe : null
     }
-    const lU = {
+
+    function Re(ee) {
+      return "notWhitelisted" === ee ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    }
+    const Le = {
       private: "customLobby:cantJoinPrivate",
       notWhitelisted: "customLobby:cantJoinNotWhitelisted",
       banned: "customLobby:cantJoinBanned",
       adminLocked: "customLobby:cantJoinAdminLocked"
     }
   },
-  13240: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => pU
+  13033: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Ye
     });
-    var nU = eU(15),
-      FU = eU(1171),
-      OU = eU(113);
+    var Me = Ne(23),
+      qe = Ne(1150),
+      ye = Ne(99);
 
-    function pU() {
-      const UU = nU.e.get("clientEscMenuOptions");
-      return nU.e.get("isTouchScreen") || (0, OU.isMobile)() ? (0, FU.p)(UU) : UU.mouseSensitivity
+    function Ye() {
+      const ee = Me.d.get("clientEscMenuOptions");
+      return Me.d.get("isTouchScreen") || (0, ye.isMobile)() ? (0, qe.p)(ee) : ee.mouseSensitivity
     }
   },
-  13177: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => wU,
-      i: () => TU
+  12975: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => se,
+      g: () => le
     });
-    var nU = eU(474);
+    var Me = Ne(459);
 
-    function FU(UU) {
-      if (!UU.startsWith("{")) return UU;
-      let jU;
+    function qe(ee) {
+      if (!ee.startsWith("{")) return ee;
+      let Pe;
       try {
-        jU = JSON.parse(UU)
+        Pe = JSON.parse(ee)
       } catch {
-        return UU
+        return ee
       }
-      return function(UU) {
-        if (null === (0, nU.Jd)(UU)) return !1;
+      return function(ee) {
+        if (null === (0, Me.zd)(ee)) return !1;
         const {
-          params: jU
-        } = UU;
-        return void 0 === jU || "object" === typeof jU && null !== jU && Object.values(jU).every((UU => "string" === typeof UU))
-      }(jU) ? jU : UU
+          params: Pe
+        } = ee;
+        return void 0 === Pe || "object" === typeof Pe && null !== Pe && Object.values(Pe).every((ee => "string" === typeof ee))
+      }(Pe) ? Pe : ee
     }
-    var OU = eU(1527),
-      pU = eU(1586);
+    var ye = Ne(1535),
+      Ye = Ne(1590);
 
-    function KU(UU) {
-      return (0, OU.H)(pU.h.get().getCurrentLanguageCode(), UU.translationKey, UU.params)
-    }
-
-    function TU(UU) {
-      const jU = FU(UU);
-      return "string" === typeof jU ? jU : KU(jU)
+    function te(ee) {
+      return (0, ye.z)(Ye.h.get().getCurrentLanguageCode(), ee.translationKey, ee.params)
     }
 
-    function wU(UU) {
-      const jU = FU(UU);
-      return "string" === typeof jU ? jU : KU({
+    function le(ee) {
+      const Pe = qe(ee);
+      return "string" === typeof Pe ? Pe : te(Pe)
+    }
+
+    function se(ee) {
+      const Pe = qe(ee);
+      return "string" === typeof Pe ? Pe : te({
         translationKey: "moderation:kicked",
         params: {
-          reason: KU(jU)
+          reason: te(Pe)
         }
       })
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

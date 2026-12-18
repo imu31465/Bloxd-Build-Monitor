@@ -1,222 +1,254 @@
 export const id = 264;
 export const ids = [264];
 export const modules = {
-  13548: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      openRankBenefitPopup: () => iU
+  42160: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => de,
+      e: () => Xe,
+      g: () => ue,
+      h: () => He
     });
-    var nU = eU(1406),
-      FU = eU.n(nU),
-      OU = eU(70),
-      pU = eU(4242),
-      KU = eU(4763),
-      TU = eU(752),
-      wU = eU(2105),
-      qU = eU(2004),
-      uU = eU(2776),
-      AU = eU(4945),
-      lU = eU(1666),
-      JU = eU(1527),
-      WU = eU(1853),
-      aU = eU(4702),
-      zU = eU(1858),
-      fU = eU(4772),
-      tU = eU(4297),
-      HU = eU(1979),
-      DU = eU(1468),
-      RU = eU(5363),
-      LU = eU(5299),
-      SU = eU(2767),
-      cU = eU(2869),
-      NU = eU(4040),
-      XU = eU(4929),
-      oU = eU(4936),
-      EU = eU(13552),
-      BU = eU(2719),
-      ZU = eU(5699);
-    let rU = null;
-    var YU = eU(1435);
-    let IU = null;
-    const GU = 4,
-      hU = "rankBenefitBuy";
-    let VU = !1;
+    var Me = Ne(42166),
+      qe = Ne(42172);
+    const ye = "Plugin|SeasonPass|RewardsCredited",
+      Ye = 40;
+    const te = "Plugin|CreatorPurchases";
+    var le = Ne(13368),
+      se = Ne(42179),
+      Qe = Ne(4464),
+      xe = Ne(2640),
+      Re = Ne(1818),
+      Le = Ne(3437),
+      me = Ne(29);
+    let he = null;
 
-    function yU(UU) {
-      var jU, eU;
-      let {
-        popup: nU,
-        placement: EU,
-        closePopup: BU
-      } = UU;
+    function ue(ee) {
+      he = ee
+    }
+
+    function He() {
+      const ee = he;
+      return he = null, ee
+    }
+
+    function Xe(ee) {
+      return "refetchCode" === ee || ee === Me.e || ee === Me.c || "devDownloadJson" === ee || ee.startsWith("Plugin")
+    }
+
+    function de(ee, Pe) {
+      if ("refetchCode" !== ee)
+        if (ee !== Me.e)
+          if (ee !== Me.c)
+            if ("Plugin|WorldBuilder|WorldLinked" !== ee)
+              if ("Plugin|MobAiPlugin|ShowPetUi" !== ee)
+                if (ee !== qe.g && ee !== qe.j && ee !== qe.e)
+                  if (ee !== se.f)
+                    if (ee !== ye) {
+                      if (ee === te) {
+                        if (null === (0, Re.e)().websocketUrl) return;
+                        let Me = !1;
+                        return (0, Le.e)((() => {
+                          Me = !0
+                        })), void Promise.all([Ne.e(104), Ne.e(105), Ne.e(107), Ne.e(106), Ne.e(108), Ne.e(103), Ne.e(176)]).then((() => Ne(55419))).then((ee => {
+                          let {
+                            onCreatorPurchaseGameMessage: Ne
+                          } = ee;
+                          Me || Ne(Pe)
+                        })).catch((Ne => {
+                          console.error(`Game message ${ee} failed`, Ne);
+                          const qe = Pe;
+                          Me || "prompt" !== qe.cpMsg || xe.gameBridge.send("answerCreatorPurchase", {
+                            pQ: qe.cpPromptId,
+                            accepted: !1,
+                            AQ: 0
+                          })
+                        }))
+                      }
+                      if (ee !== le.h) Promise.all([Ne.e(158), Ne.e(155), Ne.e(150)]).then((() => Ne(55427))).then((Ne => {
+                        let {
+                          runClientGameMessage: Me
+                        } = Ne;
+                        Me(ee, Pe)
+                      })).catch((Pe => {
+                        console.error(`Game message ${ee} failed`, Pe)
+                      }));
+                      else {
+                        const Me = (0, le.e)(Pe);
+                        if (null === Me) return;
+                        Ne.e(262).then((() => Ne(13354))).then((ee => {
+                          let {
+                            openRankBenefitPopup: Pe
+                          } = ee;
+                          Pe(Me)
+                        })).catch((Pe => {
+                          console.error(`Game message ${ee} failed`, Pe)
+                        }))
+                      }
+                    } else {
+                      const Me = function(ee) {
+                        if (!Array.isArray(ee)) return null;
+                        const Pe = ee.filter((ee => "string" === typeof(null === ee || void 0 === ee ? void 0 : ee.name) && "number" === typeof(null === ee || void 0 === ee ? void 0 : ee.amount))).slice(0, Ye).map((ee => {
+                          let {
+                            name: Pe,
+                            amount: Ne
+                          } = ee;
+                          return {
+                            name: Pe,
+                            amount: Ne
+                          }
+                        }));
+                        return Pe.length > 0 ? Pe : null
+                      }(Pe);
+                      if (null === Me) return;
+                      Ne.e(377).then((() => Ne(55412))).then((ee => {
+                        let {
+                          openSeasonPassRewardsCreditedPopup: Pe
+                        } = ee;
+                        Pe(Me)
+                      })).catch((Pe => {
+                        console.error(`Game message ${ee} failed`, Pe)
+                      }))
+                    }
+      else(0, Qe.c)() && Promise.all([Ne.e(275), Ne.e(320), Ne.e(303)]).then((() => Ne(44136))).then((ee => {
+        let {
+          achievementClientState: Ne
+        } = ee;
+        Ne.applyServerMessage(Pe)
+      })).catch((ee => {
+        console.error("Achievements message failed", ee)
+      }));
+      else Ne.e(376).then((() => Ne(55405))).then((Ne => {
+        let {
+          handleLobbyPromoMessage: Me
+        } = Ne;
+        Me(ee, Pe)
+      })).catch((Pe => {
+        console.error(`Game message ${ee} failed`, Pe)
+      }));
+      else me.l.Dx("showPetUi", Pe);
+      else me.l.Dx("WorldLinkedSchematic", Pe);
+      else me.l.Dx("codeBlockRun", Pe);
+      else me.l.Dx("worldCodeCallbackActivity", Pe);
+      else me.l.Dx("refetchCode")
+    }
+  },
+  42172: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Ye,
+      g: () => qe,
+      j: () => ye,
+      m: () => te,
+      q: () => le
+    });
+    var Me = Ne(792);
+    const qe = "Plugin|LobbyPromo|Offer",
+      ye = "Plugin|LobbyPromo|Open",
+      Ye = "Plugin|LobbyPromo|Close",
+      te = "lobbyPromoShown";
+
+    function le(ee) {
+      if (null === ee || "object" !== typeof ee) return null;
+      const Pe = ee.pack;
+      return (0, Me.x)(Pe) ? {
+        pack: Pe
+      } : null
+    }
+  },
+  42179: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => qe,
+      f: () => Me,
+      j: () => te
+    });
+    const Me = "Plugin|Achievements",
+      qe = 8,
+      ye = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+
+    function Ye(ee) {
+      return "object" === typeof ee && null !== ee && !Array.isArray(ee)
+    }
+
+    function te(ee) {
+      return Ye(ee) && ye.includes(ee.achKind) ? ee : (console.warn("Ignored a malformed achievements message"), null)
+    }
+  },
+  13368: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => le,
+      f: () => Ye,
+      h: () => Me
+    });
+    const Me = "Plugin|RankBenefits|Popup",
+      qe = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
+      ye = 32,
+      Ye = 4e3,
+      te = 200;
+
+    function le(ee) {
+      if ("object" !== typeof ee || null === ee) return null;
       const {
-        t: ZU
-      } = (0, JU.P)(), {
-        userContext: rU
-      } = (0, DU.b)(), IU = (0, SU.c)(), yU = rU.getPlayerRanks().includes(TU.h.rank), iU = (0, OU.useRef)(yU), [gU, QU] = (0, OU.useState)(uU.subscriptionsSold), CU = IU && (0, uU.subscriptionsSold)() && gU, mU = null !== (jU = nU.noteKey) && void 0 !== jU ? jU : IU ? function(UU) {
-        return "homes" !== UU.benefit ? null : "rankBenefit:homeLockedTitle" === UU.titleKey ? "rankBenefit:homeLockedHint" : UU.lapsed ? "rankBenefit:homesOverHint" : "rankBenefit:homesHint"
-      }(nU) : null, kU = IU && (0, wU.d)(TU.h.id, Date.now()), sU = (0, LU.g)(kU && CU), bU = (0, LU.c)(IU), MU = function(UU, jU) {
-        return null === jU ? `rankBenefitPopup:${UU}` : `rankBenefitPopup:${UU}:${jU}`
-      }(nU.benefit, EU), xU = IU ? CU || !kU ? "cancel" : "content" : "confirm";
-
-      function vU() {
-        VU ? BU() : ((0, lU.B)(hU), BU(), async function(UU, jU) {
-          VU = !0;
-          try {
-            const eU = pU.j.id,
-              nU = await (0, fU.l)(eU, null, UU, jU);
-            if (!nU) return;
-            const FU = await aU.premiumCurrencyWalletStore.purchase(eU, null, nU, jU);
-            if (null !== FU) return FU === KU.g.rankTierNotSold && (0, XU.e)(eU), void WU.NotificationProvider.showAlertPopup({
-              title: FU,
-              confirmText: "general:ok",
-              unlockPointerKey: "rankBenefitBuyFailed"
-            });
-            (0, qU.reportAnalyticsClick)({
-              id: "store.purchase_done",
-              value: "self:superRank"
-            }), (0, oU.e)(eU)
-          } finally {
-            VU = !1, (0, lU.z)(hU)
-          }
-        }(((UU, jU) => {
-          (0, NU.u)(nU.benefit, MU), (0, AU.e)(UU, jU)
-        }), MU))
+        benefit: Pe,
+        titleKey: Ne,
+        textKey: Me,
+        params: Ye,
+        lapsed: le,
+        textKeyNoPurchase: se,
+        details: Qe,
+        noteKey: xe,
+        onlyWhereSold: Re,
+        limitLine: Le
+      } = ee;
+      if (me = Pe, !qe.includes(me) || "string" !== typeof Ne || "string" !== typeof Me || "boolean" !== typeof le) return null;
+      var me;
+      const he = {};
+      if ("object" === typeof Ye && null !== Ye)
+        for (const [qe, ye] of Object.entries(Ye)) "string" !== typeof ye && "number" !== typeof ye || (he[qe] = ye);
+      const ue = Array.isArray(Qe) ? Qe.filter((ee => "string" === typeof ee)).slice(0, ye) : [];
+      return {
+        benefit: Pe,
+        titleKey: Ne,
+        textKey: Me,
+        params: he,
+        lapsed: le,
+        ..."string" === typeof se ? {
+          textKeyNoPurchase: se
+        } : {},
+        ...ue.length > 0 ? {
+          details: ue
+        } : {},
+        ..."string" === typeof xe ? {
+          noteKey: xe
+        } : {},
+        ...!0 === Re ? {
+          onlyWhereSold: Re
+        } : {},
+        ..."string" === typeof Le && "" !== Le ? {
+          limitLine: Le.slice(0, te)
+        } : {}
       }
-      return (0, OU.useEffect)((() => {
-        yU && !iU.current && BU(), iU.current = yU
-      }), [yU, BU]), (0, YU.jsxs)(zU.n, {
-        className: "RankBenefitPopup",
-        title: nU.titleKey,
-        subtitle: IU ? nU.textKey : null !== (eU = nU.textKeyNoPurchase) && void 0 !== eU ? eU : nU.textKey,
-        textOpts: {
-          title: nU.params,
-          subtitle: nU.params
-        },
-        confirm: IU ? void 0 : {
-          text: "general:ok",
-          onClick: BU
-        },
-        padStartsOn: xU,
-        cancel: IU ? {
-          text: "rankBenefit:notNow",
-          onClick: BU
-        } : void 0,
-        footer: IU && (0, YU.jsx)("button", {
-          type: "button",
-          className: "RankBenefitPopupAllBenefits",
-          onClick: () => {
-            BU(), (0, NU.u)(nU.benefit, MU)
-          },
-          children: ZU("rankBenefit:seeAllBenefits")
-        }),
-        children: [(0, YU.jsx)(cU.d, {
-          className: "RankBenefitPopupLogo"
-        }), nU.details && (0, YU.jsx)("ul", {
-          className: FU()("RankBenefitPopupDetails", {
-            RankBenefitPopupDetailsColumns: nU.details.length > GU
-          }),
-          children: nU.details.map((UU => (0, YU.jsx)("li", {
-            children: UU
-          }, UU)))
-        }), mU && (0, YU.jsx)("p", {
-          className: "RankBenefitPopupNote",
-          children: ZU(mU, nU.params)
-        }), IU && (0, YU.jsxs)("div", {
-          className: "RankBenefitPopupSubscribe",
-          children: [(0, YU.jsx)(RU.c, {
-            onOfferedChange: QU,
-            gold: !0,
-            source: MU,
-            inPopup: !0,
-            lapsed: nU.lapsed
-          }), sU && (0, YU.jsx)("div", {
-            className: "RankBenefitPopupOneOff",
-            children: (0, YU.jsx)(LU.b, {
-              days: pU.j.product.days,
-              price: pU.j.price,
-              onClick: vU
-            })
-          }), kU && !sU && (0, YU.jsx)("div", {
-            className: "StoreCta RankBenefitPopupBuy",
-            children: (0, YU.jsxs)(HU.i, {
-              className: FU()({
-                GemSalientB: bU
-              }),
-              padDefaultFocus: "content" === xU,
-              touchPressOn: "pointerup",
-              analyticsClick: {
-                id: "store.buy",
-                value: "superRank"
-              },
-              onClick: vU,
-              children: [(0, YU.jsx)("span", {
-                className: "StoreCtaLabel",
-                children: ZU("store:buyDays", {
-                  days: pU.j.product.days
-                })
-              }), (0, YU.jsxs)("span", {
-                className: "StoreCtaPrice",
-                children: ["\xb7", (0, YU.jsx)(tU.f, {
-                  amount: pU.j.price
-                })]
-              })]
-            })
-          })]
-        })]
-      })
     }
-
-    function iU(UU) {
-      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const eU = function(UU, jU, eU) {
-        return null !== jU || UU.onlyWhereSold && !eU() ? void 0 !== UU.limitLine && jU !== UU.benefit ? {
-          kind: "line",
-          line: UU.limitLine
-        } : {
-          kind: "drop"
-        } : {
-          kind: "open"
-        }
-      }(UU, IU, SU.b);
-      if ("open" !== eU.kind) return void("line" === eU.kind && function(UU) {
-        var jU;
-        ZU.b.addMessage({
-          content: [UU]
-        });
-        const eU = null !== (jU = BU.e.get("middleTextLower")) && void 0 !== jU ? jU : "";
-        let nU = eU;
-        null !== rU && (clearTimeout(rU.timer), eU === rU.line && (nU = rU.replaced)), BU.e.apply({
-          middleTextLower: UU
-        });
-        const FU = setTimeout((() => {
-          rU = null, BU.e.get("middleTextLower") === UU && BU.e.apply({
-            middleTextLower: nU
-          })
-        }), EU.h);
-        rU = {
-          line: UU,
-          replaced: nU,
-          timer: FU
-        }
-      }(eU.line));
-      IU = UU.benefit, (0, qU.reportAnalyticsClick)({
-        id: "rank_benefit.shown",
-        value: UU.benefit
-      });
-      WU.NotificationProvider.showCustomPopup({
-        body: eU => (0, YU.jsx)(yU, {
-          popup: UU,
-          placement: jU,
-          closePopup: eU
-        }),
-        middleScreenPopupClassName: "RankBenefitPopupPanel",
-        disableExitButton: !0,
-        unlockPointerKey: "rankBenefitPopup"
-      }).getResult().finally((() => {
-        IU = null
-      }))
+  },
+  42166: (ee, Pe, Ne) => {
+    function Me(ee) {
+      return "error" === ee || "notStarted" === ee
     }
+    Ne.d(Pe, {
+      c: () => le,
+      e: () => te,
+      f: () => ye,
+      i: () => Ye,
+      m: () => Me,
+      p: () => qe
+    });
+    const qe = {
+        logs: "worldCodeLogsInChat",
+        errors: "worldCodeErrorsInChat"
+      },
+      ye = "init";
+    const Ye = /^(?:Logging too many errors\n)?(?:First|Last) error of \d+ errors:\n/,
+      te = "worldCodeCallbackActivity",
+      le = "codeBlockRun"
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

@@ -1,69 +1,77 @@
 export const id = 407;
 export const ids = [407];
 export const modules = {
-  66363: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      installImageBitmapTextureLoader: () => wU
+  55954: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Ye
     });
-    var nU = eU(43426),
-      FU = eU(43622);
-    (0, FU.r)();
-    var OU = eU(6323);
-
-    function pU(UU, jU) {
-      if ("string" === typeof UU) {
-        const eU = (0, OU.k)(UU);
-        return eU ? new Blob([(0, OU.d)(eU.base64)], {
-          type: eU.mimeType || jU
-        }) : null
-      }
-      return UU instanceof Blob ? UU : new Blob([UU], {
-        type: jU
-      })
+    var Me = Ne(42965);
+    const qe = "clipPlaneFragment",
+      ye = "#if defined(CLIPPLANE) || defined(CLIPPLANE2) || defined(CLIPPLANE3) || defined(CLIPPLANE4) || defined(CLIPPLANE5) || defined(CLIPPLANE6)\nif (false) {}\n#endif\n#ifdef CLIPPLANE\nelse if (fragmentInputs.fClipDistance>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE2\nelse if (fragmentInputs.fClipDistance2>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE3\nelse if (fragmentInputs.fClipDistance3>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE4\nelse if (fragmentInputs.fClipDistance4>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE5\nelse if (fragmentInputs.fClipDistance5>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE6\nelse if (fragmentInputs.fClipDistance6>0.0)\n{discard;}\n#endif\n";
+    Me.e.IncludesShadersStoreWGSL[qe] || (Me.e.IncludesShadersStoreWGSL[qe] = ye);
+    const Ye = {
+      name: qe,
+      shader: ye
     }
-    const KU = function(UU, jU, eU, nU) {
-      let OU, KU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
-        TU = arguments.length > 5 ? arguments[5] : void 0,
-        wU = arguments.length > 6 ? arguments[6] : void 0;
-      try {
-        OU = pU(UU, KU)
-      } catch {
-        OU = null
-      }
-      return OU ? (createImageBitmap(OU, {
-        premultiplyAlpha: "none",
-        colorSpaceConversion: "none",
-        ...TU
-      }).then((UU => {
-        jU(UU)
-      }), (() => {
-        (0, FU.p)(UU, jU, eU, nU, KU, TU, wU)
-      })), null) : (0, FU.p)(UU, jU, eU, nU, KU, TU, wU)
-    };
-    let TU = "idle";
-
-    function wU() {
-      "idle" === TU && "function" === typeof createImageBitmap && (TU = "pending", async function() {
-        const UU = document.createElement("canvas");
-        UU.width = 1, UU.height = 2;
-        const jU = UU.getContext("2d");
-        if (!jU) throw new Error("2d context unavailable");
-        jU.fillStyle = "#f00", jU.fillRect(0, 0, 1, 1), jU.fillStyle = "#0f0", jU.fillRect(0, 1, 1, 1);
-        const eU = pU(UU.toDataURL(), "");
-        if (!eU) throw new Error("toDataURL did not produce a base64 data URL");
-        const nU = await createImageBitmap(eU, {
-          premultiplyAlpha: "none",
-          colorSpaceConversion: "none",
-          imageOrientation: "flipY"
-        });
-        jU.drawImage(nU, 0, 0);
-        const FU = jU.getImageData(0, 0, 1, 1).data;
-        return FU[1] > FU[0]
-      }().catch((() => (TU = "idle", !1))).then((UU => {
-        "pending" === TU && (TU = "concluded"), UU && (nU.c.loadImage = KU)
-      })))
+  },
+  55943: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Ye
+    });
+    var Me = Ne(42965);
+    const qe = "clipPlaneFragmentDeclaration",
+      ye = "#ifdef CLIPPLANE\nvarying fClipDistance: f32;\n#endif\n#ifdef CLIPPLANE2\nvarying fClipDistance2: f32;\n#endif\n#ifdef CLIPPLANE3\nvarying fClipDistance3: f32;\n#endif\n#ifdef CLIPPLANE4\nvarying fClipDistance4: f32;\n#endif\n#ifdef CLIPPLANE5\nvarying fClipDistance5: f32;\n#endif\n#ifdef CLIPPLANE6\nvarying fClipDistance6: f32;\n#endif\n";
+    Me.e.IncludesShadersStoreWGSL[qe] || (Me.e.IncludesShadersStoreWGSL[qe] = ye);
+    const Ye = {
+      name: qe,
+      shader: ye
+    }
+  },
+  55965: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Ye
+    });
+    var Me = Ne(42965);
+    const qe = "fogFragment",
+      ye = "#ifdef FOG\nvar fog: f32=CalcFogFactor();\n#ifdef PBR\nfog=toLinearSpace(fog);\n#endif\ncolor= vec4f(mix(uniforms.vFogColor,color.rgb,fog),color.a);\n#endif\n";
+    Me.e.IncludesShadersStoreWGSL[qe] || (Me.e.IncludesShadersStoreWGSL[qe] = ye);
+    const Ye = {
+      name: qe,
+      shader: ye
+    }
+  },
+  55949: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Ye
+    });
+    var Me = Ne(42965);
+    const qe = "fogFragmentDeclaration",
+      ye = "#ifdef FOG\n#define FOGMODE_NONE 0.\n#define FOGMODE_EXP 1.\n#define FOGMODE_EXP2 2.\n#define FOGMODE_LINEAR 3.\nconst E=2.71828;uniform vFogInfos: vec4f;uniform vFogColor: vec3f;varying vFogDistance: vec3f;fn CalcFogFactor()->f32\n{var fogCoeff: f32=1.0;var fogStart: f32=uniforms.vFogInfos.y;var fogEnd: f32=uniforms.vFogInfos.z;var fogDensity: f32=uniforms.vFogInfos.w;var fogDistance: f32=length(fragmentInputs.vFogDistance);if (FOGMODE_LINEAR==uniforms.vFogInfos.x)\n{fogCoeff=(fogEnd-fogDistance)/(fogEnd-fogStart);}\nelse if (FOGMODE_EXP==uniforms.vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDensity);}\nelse if (FOGMODE_EXP2==uniforms.vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDistance*fogDensity*fogDensity);}\nreturn clamp(fogCoeff,0.0,1.0);}\n#endif\n";
+    Me.e.IncludesShadersStoreWGSL[qe] || (Me.e.IncludesShadersStoreWGSL[qe] = ye);
+    const Ye = {
+      name: qe,
+      shader: ye
+    }
+  },
+  55988: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      colorPixelShaderWGSL: () => xe
+    });
+    var Me = Ne(42965),
+      qe = Ne(55943),
+      ye = Ne(55949),
+      Ye = Ne(55954),
+      te = Ne(55965);
+    const le = "colorPixelShader",
+      se = "#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\n#define VERTEXCOLOR\nvarying vColor: vec4f;\n#else\nuniform color: vec4f;\n#endif\n#include<clipPlaneFragmentDeclaration>\n#include<fogFragmentDeclaration>\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {\n#define CUSTOM_FRAGMENT_MAIN_BEGIN\n#include<clipPlaneFragment>\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nfragmentOutputs.color=input.vColor;\n#else\nfragmentOutputs.color=uniforms.color;\n#endif\n#include<fogFragment>(color,fragmentOutputs.color)\n#define CUSTOM_FRAGMENT_MAIN_END\n}";
+    Me.e.ShadersStoreWGSL[le] || (Me.e.ShadersStoreWGSL[le] = se);
+    const Qe = [qe.c, ye.b, Ye.d, te.c];
+    for (const Re of Qe) Me.e.IncludesShadersStoreWGSL[Re.name] || (Me.e.IncludesShadersStoreWGSL[Re.name] = Re.shader);
+    const xe = {
+      name: le,
+      shader: se
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

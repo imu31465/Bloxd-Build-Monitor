@@ -1,514 +1,514 @@
 export const id = 130;
 export const ids = [130];
 export const modules = {
-  9891: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => TU
+  9672: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => le
     });
-    eU(9894);
-    var nU = eU(1527),
-      FU = eU(2359),
-      OU = eU(1435);
-    const pU = "help@bloxd.io";
+    Ne(9676);
+    var Me = Ne(1535),
+      qe = Ne(2345),
+      ye = Ne(1411);
+    const Ye = "help@bloxd.io";
 
-    function KU(UU, jU, eU) {
-      return "deletionPending" === eU.reason ? UU("creatorMonetise:heldDeletionPending") : null === eU.until ? UU("creatorMonetise:heldBanned") : UU("creatorMonetise:heldBannedUntil", {
-        date: (0, nU.h)(jU, "creatorMonetise:heldBannedUntil", eU.until, {
+    function te(ee, Pe, Ne) {
+      return "deletionPending" === Ne.reason ? ee("creatorMonetise:heldDeletionPending") : null === Ne.until ? ee("creatorMonetise:heldBanned") : ee("creatorMonetise:heldBannedUntil", {
+        date: (0, Me.g)(Pe, "creatorMonetise:heldBannedUntil", Ne.until, {
           dateStyle: "medium"
         })
       })
     }
 
-    function TU(UU) {
+    function le(ee) {
       let {
-        status: jU
-      } = UU;
+        status: Pe
+      } = ee;
       const {
-        t: eU,
-        selectedLanguage: TU
-      } = (0, nU.P)();
-      if (null === jU.revokedAt && null !== jU.hold) return (0, OU.jsx)("div", {
+        t: Ne,
+        selectedLanguage: le
+      } = (0, Me.D)();
+      if (null === Pe.revokedAt && null !== Pe.hold) return (0, ye.jsx)("div", {
         className: "StudioPageMessage",
-        children: KU(eU, TU.code, jU.hold)
+        children: te(Ne, le.code, Pe.hold)
       });
-      null === jU.revokedAt && console.warn("Monetise tab off with neither a revoke nor a hold", jU.dbId);
-      const [wU, qU] = (0, FU.e)(eU, "creatorMonetise:revokedLine", "email");
-      return (0, OU.jsxs)("div", {
+      null === Pe.revokedAt && console.warn("Monetise tab off with neither a revoke nor a hold", Pe.dbId);
+      const [se, Qe] = (0, qe.b)(Ne, "creatorMonetise:revokedLine", "email");
+      return (0, ye.jsxs)("div", {
         className: "StudioPageMessage",
-        children: [wU, (0, OU.jsx)("a", {
+        children: [se, (0, ye.jsx)("a", {
           className: "StudioMonetiseLink",
-          href: `mailto:${pU}`,
-          children: pU
-        }), qU]
+          href: `mailto:${Ye}`,
+          children: Ye
+        }), Qe]
       })
     }
   },
-  10164: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => TU
+  9968: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => le
     });
-    var nU = eU(70),
-      FU = eU(9923),
-      OU = eU(1899),
-      pU = eU(2867),
-      KU = eU(1435);
-    const TU = (0, nU.memo)((function(UU) {
-      var jU;
+    var Me = Ne(64),
+      qe = Ne(9709),
+      ye = Ne(1874),
+      Ye = Ne(2838),
+      te = Ne(1411);
+    const le = (0, Me.memo)((function(ee) {
+      var Pe;
       let {
-        name: eU,
-        assets: TU
-      } = UU;
-      const wU = (0, FU.j)(eU),
-        qU = wU ? null : null !== (jU = null === TU || void 0 === TU ? void 0 : TU.getItemIconUrl(eU)) && void 0 !== jU ? jU : null,
-        uU = (0, FU.h)(eU),
-        [AU, lU] = (0, nU.useState)(null),
-        JU = null !== qU && qU !== AU ? qU : null,
-        WU = () => {
-          console.warn(`Creator product icon: could not load ${eU}'s texture`), lU(JU)
+        name: Ne,
+        assets: le
+      } = ee;
+      const se = (0, qe.m)(Ne),
+        Qe = se ? null : null !== (Pe = null === le || void 0 === le ? void 0 : le.getItemIconUrl(Ne)) && void 0 !== Pe ? Pe : null,
+        xe = (0, qe.i)(Ne),
+        [Re, Le] = (0, Me.useState)(null),
+        me = null !== Qe && Qe !== Re ? Qe : null,
+        he = () => {
+          console.warn(`Creator product icon: could not load ${Ne}'s texture`), Le(me)
         };
-      return (0, KU.jsxs)("span", {
+      return (0, te.jsxs)("span", {
         className: "CreatorProductIcon",
-        children: [wU && (0, KU.jsx)(OU.c, {
-          name: eU
-        }), null !== JU && null !== uU && (0, KU.jsx)(pU.d, {
-          url: JU,
-          colour: `rgb(${uU.join(", ")})`,
+        children: [se && (0, te.jsx)(ye.b, {
+          name: Ne
+        }), null !== me && null !== xe && (0, te.jsx)(Ye.c, {
+          url: me,
+          colour: `rgb(${xe.join(", ")})`,
           alt: "",
-          onError: WU
-        }), null !== JU && null === uU && (0, KU.jsx)("img", {
-          src: JU,
+          onError: he
+        }), null !== me && null === xe && (0, te.jsx)("img", {
+          src: me,
           alt: "",
           loading: "lazy",
-          onError: WU
+          onError: he
         })]
       })
     }))
   },
-  10169: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => OU,
-      f: () => pU
+  9976: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => ye,
+      f: () => Ye
     });
-    var nU = eU(4297),
-      FU = eU(1435);
+    var Me = Ne(4217),
+      qe = Ne(1411);
 
-    function OU(UU) {
+    function ye(ee) {
       let {
-        kind: jU
-      } = UU;
-      return "product" === jU ? (0, FU.jsx)(nU.h, {}) : (0, FU.jsx)(nU.d, {})
+        kind: Pe
+      } = ee;
+      return "product" === Pe ? (0, qe.jsx)(Me.h, {}) : (0, qe.jsx)(Me.c, {})
     }
 
-    function pU(UU) {
+    function Ye(ee) {
       let {
-        kind: jU,
-        price: eU
-      } = UU;
-      return (0, FU.jsxs)("span", {
+        kind: Pe,
+        price: Ne
+      } = ee;
+      return (0, qe.jsxs)("span", {
         className: "CreatorProductPrice",
-        children: [(0, FU.jsx)(OU, {
-          kind: jU
-        }), eU.toLocaleString()]
+        children: [(0, qe.jsx)(ye, {
+          kind: Pe
+        }), Ne.toLocaleString()]
       })
     }
   },
-  10149: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => DU
+  9953: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Fe
     });
-    var nU = eU(1406),
-      FU = eU.n(nU),
-      OU = eU(70),
-      pU = eU(9913),
-      KU = eU(1527),
-      TU = eU(1899),
-      wU = eU(1621),
-      qU = eU(1979),
-      uU = eU(1468),
-      AU = eU(10151),
-      lU = eU(10164),
-      JU = eU(10169),
-      WU = eU(10175),
-      aU = eU(10159),
-      zU = eU(10177),
-      fU = eU(1435);
+    var Me = Ne(1373),
+      qe = Ne.n(Me),
+      ye = Ne(64),
+      Ye = Ne(9692),
+      te = Ne(1535),
+      le = Ne(1874),
+      se = Ne(1623),
+      Qe = Ne(1974),
+      xe = Ne(1458),
+      Re = Ne(9956),
+      Le = Ne(9968),
+      me = Ne(9976),
+      he = Ne(9984),
+      ue = Ne(9963),
+      He = Ne(9988),
+      Xe = Ne(1411);
 
-    function tU(UU) {
-      var jU;
+    function de(ee) {
+      var Pe;
       let {
-        listing: eU,
-        sku: nU
-      } = UU;
+        listing: Ne,
+        sku: Me
+      } = ee;
       const {
-        t: FU
-      } = (0, KU.P)();
-      return (0, fU.jsxs)("div", {
+        t: qe
+      } = (0, te.D)();
+      return (0, Xe.jsxs)("div", {
         className: "CreatorProductRowText",
-        children: [(0, fU.jsx)("div", {
+        children: [(0, Xe.jsx)("div", {
           className: "CreatorProductRowName",
-          children: null !== (jU = null === eU || void 0 === eU ? void 0 : eU.name) && void 0 !== jU ? jU : nU
-        }), null !== eU && "" !== eU.description && (0, fU.jsx)("div", {
+          children: null !== (Pe = null === Ne || void 0 === Ne ? void 0 : Ne.name) && void 0 !== Pe ? Pe : Me
+        }), null !== Ne && "" !== Ne.description && (0, Xe.jsx)("div", {
           className: "CreatorProductRowDescription",
-          children: eU.description
-        }), (0, fU.jsx)("div", {
+          children: Ne.description
+        }), (0, Xe.jsx)("div", {
           className: "CreatorProductRowSku",
-          children: FU("creatorMonetise:skuShort", {
-            sku: nU
+          children: qe("creatorMonetise:skuShort", {
+            sku: Me
           })
         })]
       })
     }
 
-    function HU(UU) {
+    function Ve(ee) {
       let {
-        product: jU,
-        assets: eU,
-        withSaleActions: nU,
-        onProduct: FU
-      } = UU;
+        product: Pe,
+        assets: Ne,
+        withSaleActions: Me,
+        onProduct: qe
+      } = ee;
       const {
-        t: wU
-      } = (0, KU.P)(), {
-        userContext: WU
-      } = (0, uU.b)(), [HU, DU] = (0, OU.useState)(!1), [RU, LU] = (0, OU.useState)(!1);
-      if (!(0, zU.h)(jU, nU)) return null;
-      const SU = nU && (0, zU.c)(jU),
-        cU = (0, pU.d)(jU),
-        NU = UU => {
-          DU(!0), UU.then((UU => {
+        t: se
+      } = (0, te.D)(), {
+        userContext: he
+      } = (0, xe.d)(), [Ve, Fe] = (0, ye.useState)(!1), [Se, Ze] = (0, ye.useState)(!1);
+      if (!(0, He.e)(Pe, Me)) return null;
+      const je = Me && (0, He.b)(Pe),
+        Ke = (0, Ye.d)(Pe),
+        ze = ee => {
+          Fe(!0), ee.then((ee => {
             let {
-              product: jU,
-              problemKey: eU
-            } = UU;
-            DU(!1), null !== jU && FU(jU), null !== eU && (0, aU.d)(eU)
+              product: Pe,
+              problemKey: Ne
+            } = ee;
+            Fe(!1), null !== Pe && qe(Pe), null !== Ne && (0, ue.d)(Ne)
           }))
         };
-      return (0, fU.jsxs)("div", {
+      return (0, Xe.jsxs)("div", {
         className: "CreatorProductDev",
-        children: [null !== jU.draft && null !== jU.live && (0, fU.jsxs)("div", {
+        children: [null !== Pe.draft && null !== Pe.live && (0, Xe.jsxs)("div", {
           className: "CreatorProductDevChange",
-          children: [(0, fU.jsx)("span", {
+          children: [(0, Xe.jsx)("span", {
             className: "CreatorProductDevChangeLabel",
-            children: wU("creatorMonetise:devChange")
-          }), (0, fU.jsx)(lU.b, {
-            name: jU.draft.icon,
-            assets: eU
-          }), (0, fU.jsx)(tU, {
-            listing: jU.draft,
-            sku: jU.sku
-          }), (0, fU.jsx)(JU.f, {
-            kind: jU.kind,
-            price: jU.draft.price
+            children: se("creatorMonetise:devChange")
+          }), (0, Xe.jsx)(Le.e, {
+            name: Pe.draft.icon,
+            assets: Ne
+          }), (0, Xe.jsx)(de, {
+            listing: Pe.draft,
+            sku: Pe.sku
+          }), (0, Xe.jsx)(me.f, {
+            kind: Pe.kind,
+            price: Pe.draft.price
           })]
-        }), cU && (0, fU.jsxs)("div", {
+        }), Ke && (0, Xe.jsxs)("div", {
           className: "CreatorProductDevButtons",
-          children: [(0, fU.jsxs)(qU.o, {
-            loading: HU,
-            disabled: RU,
+          children: [(0, Xe.jsxs)(Qe.m, {
+            loading: Ve,
+            disabled: Se,
             onClick: () => {
-              NU((0, aU.l)(WU, jU, "approve"))
+              ze((0, ue.l)(he, Pe, "approve"))
             },
-            children: [(0, fU.jsx)(TU.c, {
+            children: [(0, Xe.jsx)(le.b, {
               name: "check"
-            }), wU("creatorMonetise:approve")]
-          }), (0, fU.jsxs)(qU.T, {
-            disabled: HU || RU,
+            }), se("creatorMonetise:approve")]
+          }), (0, Xe.jsxs)(Qe.R, {
+            disabled: Ve || Se,
             onClick: () => {
-              LU(!0), (0, aU.f)(jU).then((UU => {
-                LU(!1), null !== UU && NU((0, aU.l)(WU, jU, "reject", UU))
+              Ze(!0), (0, ue.e)(Pe).then((ee => {
+                Ze(!1), null !== ee && ze((0, ue.l)(he, Pe, "reject", ee))
               }))
             },
-            children: [(0, fU.jsx)(TU.c, {
+            children: [(0, Xe.jsx)(le.b, {
               name: "xmark"
-            }), wU("creatorMonetise:reject")]
+            }), se("creatorMonetise:reject")]
           })]
-        }), SU && (0, fU.jsx)(AU.d, {
-          product: jU,
-          disabled: HU || RU,
+        }), je && (0, Xe.jsx)(Re.c, {
+          product: Pe,
+          disabled: Ve || Se,
           asDeveloper: !0,
           askStop: () => {
-            LU(!0), (0, aU.g)(jU).then((UU => {
-              LU(!1), UU && NU((0, aU.o)(WU, jU, !1))
+            Ze(!0), (0, ue.f)(Pe).then((ee => {
+              Ze(!1), ee && ze((0, ue.m)(he, Pe, !1))
             }))
           },
-          act: NU
+          act: ze
         })]
       })
     }
-    const DU = (0, OU.memo)((function(UU) {
-      var jU;
+    const Fe = (0, ye.memo)((function(ee) {
+      var Pe;
       let {
-        product: eU,
-        assets: nU,
-        isDeveloper: OU,
-        onEdit: uU,
-        onProduct: AU,
-        inReviewQueue: aU = !1
-      } = UU;
+        product: Ne,
+        assets: Me,
+        isDeveloper: ye,
+        onEdit: xe,
+        onProduct: Re,
+        inReviewQueue: ue = !1
+      } = ee;
       const {
-        t: zU
-      } = (0, KU.P)(), DU = null !== (jU = eU.live) && void 0 !== jU ? jU : eU.draft;
-      return (0, fU.jsxs)(wU.c, {
+        t: He
+      } = (0, te.D)(), Fe = null !== (Pe = Ne.live) && void 0 !== Pe ? Pe : Ne.draft;
+      return (0, Xe.jsxs)(se.e, {
         level: 2,
         surface: "card",
         as: "li",
-        className: FU()("CreatorProductRow", {
-          CreatorProductRowReviewing: OU && (0, pU.d)(eU)
+        className: qe()("CreatorProductRow", {
+          CreatorProductRowReviewing: ye && (0, Ye.d)(Ne)
         }),
-        children: [(0, fU.jsxs)("div", {
+        children: [(0, Xe.jsxs)("div", {
           className: "CreatorProductRowMain",
-          children: [null !== DU && (0, fU.jsx)(lU.b, {
-            name: DU.icon,
-            assets: nU
-          }), (0, fU.jsx)(tU, {
-            listing: DU,
-            sku: eU.sku
-          }), (0, fU.jsxs)("div", {
+          children: [null !== Fe && (0, Xe.jsx)(Le.e, {
+            name: Fe.icon,
+            assets: Me
+          }), (0, Xe.jsx)(de, {
+            listing: Fe,
+            sku: Ne.sku
+          }), (0, Xe.jsxs)("div", {
             className: "CreatorProductRowSide",
-            children: [null !== DU && (0, fU.jsx)(JU.f, {
-              kind: eU.kind,
-              price: DU.price
-            }), (0, fU.jsx)(WU.e, {
-              product: eU,
-              inReviewQueue: aU
+            children: [null !== Fe && (0, Xe.jsx)(me.f, {
+              kind: Ne.kind,
+              price: Fe.price
+            }), (0, Xe.jsx)(he.e, {
+              product: Ne,
+              inReviewQueue: ue
             })]
-          }), void 0 !== uU && (0, fU.jsxs)(qU.Z, {
+          }), void 0 !== xe && (0, Xe.jsxs)(Qe.Z, {
             className: "CreatorProductRowEdit",
             onClick: () => {
-              uU(eU.sku)
+              xe(Ne.sku)
             },
-            children: [(0, fU.jsx)(TU.c, {
+            children: [(0, Xe.jsx)(le.b, {
               name: "pen"
-            }), zU("general:edit")]
+            }), He("general:edit")]
           })]
-        }), (0, fU.jsx)(WU.i, {
-          product: eU
-        }), OU && (0, fU.jsx)(HU, {
-          product: eU,
-          assets: nU,
-          withSaleActions: !aU && (void 0 === uU || eU.disabledByDeveloper),
-          onProduct: AU
+        }), (0, Xe.jsx)(he.h, {
+          product: Ne
+        }), ye && (0, Xe.jsx)(Ve, {
+          product: Ne,
+          assets: Me,
+          withSaleActions: !ue && (void 0 === xe || Ne.disabledByDeveloper),
+          onProduct: Re
         })]
       })
     }))
   },
-  10151: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => wU,
-      h: () => qU
+  9956: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => se,
+      d: () => Qe
     });
-    var nU = eU(1527),
-      FU = eU(1858),
-      OU = eU(1979),
-      pU = eU(1468),
-      KU = eU(10159),
-      TU = eU(1435);
+    var Me = Ne(1535),
+      qe = Ne(1838),
+      ye = Ne(1974),
+      Ye = Ne(1458),
+      te = Ne(9963),
+      le = Ne(1411);
 
-    function wU(UU) {
+    function se(ee) {
       let {
-        product: jU,
-        disabled: eU,
-        asDeveloper: FU,
-        askStop: wU,
-        act: qU
-      } = UU;
+        product: Pe,
+        disabled: Ne,
+        asDeveloper: qe,
+        askStop: se,
+        act: Qe
+      } = ee;
       const {
-        t: uU
-      } = (0, nU.P)(), {
-        userContext: AU
-      } = (0, pU.b)(), lU = "disabled" === jU.status && !jU.disabledByDeveloper;
-      return (0, TU.jsxs)("div", {
+        t: xe
+      } = (0, Me.D)(), {
+        userContext: Re
+      } = (0, Ye.d)(), Le = "disabled" === Pe.status && !Pe.disabledByDeveloper;
+      return (0, le.jsxs)("div", {
         className: "CreatorProductSaleActions",
-        children: ["approved" === jU.status && (0, TU.jsx)(OU.V, {
-          disabled: eU,
+        children: ["approved" === Pe.status && (0, le.jsx)(ye.V, {
+          disabled: Ne,
           padDestructive: !0,
-          onClick: wU,
-          children: uU("creatorMonetise:stop")
-        }), "disabled" === jU.status && (FU || lU) && (0, TU.jsx)(OU.f, {
-          disabled: eU,
+          onClick: se,
+          children: xe("creatorMonetise:stop")
+        }), "disabled" === Pe.status && (qe || Le) && (0, le.jsx)(ye.e, {
+          disabled: Ne,
           onClick: () => {
-            qU((0, KU.o)(AU, jU, !0))
+            Qe((0, te.m)(Re, Pe, !0))
           },
-          children: uU("creatorMonetise:sellAgain")
-        }), FU && lU && (0, TU.jsx)(OU.V, {
-          disabled: eU,
+          children: xe("creatorMonetise:sellAgain")
+        }), qe && Le && (0, le.jsx)(ye.V, {
+          disabled: Ne,
           padDestructive: !0,
           onClick: () => {
-            qU((0, KU.o)(AU, jU, !1))
+            Qe((0, te.m)(Re, Pe, !1))
           },
-          children: uU("creatorMonetise:lockOffSale")
+          children: xe("creatorMonetise:lockOffSale")
         })]
       })
     }
 
-    function qU(UU) {
+    function Qe(ee) {
       let {
-        product: jU,
-        saving: eU,
-        answer: nU,
-        act: OU,
-        onKeep: wU
-      } = UU;
+        product: Pe,
+        saving: Ne,
+        answer: Me,
+        act: ye,
+        onKeep: se
+      } = ee;
       const {
-        userContext: qU
-      } = (0, pU.b)(), {
-        confirmText: uU,
-        cancelText: AU,
-        ...lU
-      } = (0, KU.j)(jU);
-      return (0, TU.jsx)(FU.j, {
-        close: wU,
-        disablePressBackgroundToClose: eU,
+        userContext: Qe
+      } = (0, Ye.d)(), {
+        confirmText: xe,
+        cancelText: Re,
+        ...Le
+      } = (0, te.j)(Pe);
+      return (0, le.jsx)(qe.j, {
+        close: se,
+        disablePressBackgroundToClose: Ne,
         className: "CreatorProductEditorStop",
-        ...lU,
+        ...Le,
         confirm: {
-          text: uU,
-          loading: eU,
+          text: xe,
+          loading: Ne,
           onClick: () => {
-            OU((0, KU.o)(qU, jU, !1))
+            ye((0, te.m)(Qe, Pe, !1))
           }
         },
         cancel: {
-          text: AU,
-          disabled: eU,
-          onClick: wU
+          text: Re,
+          disabled: Ne,
+          onClick: se
         },
-        footer: nU
+        footer: Me
       })
     }
   },
-  10175: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => wU,
-      i: () => uU,
-      j: () => AU
+  9984: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => se,
+      h: () => xe,
+      i: () => Re
     });
-    var nU = eU(1406),
-      FU = eU.n(nU),
-      OU = eU(1527),
-      pU = eU(10177),
-      KU = eU(10169),
-      TU = eU(1435);
+    var Me = Ne(1373),
+      qe = Ne.n(Me),
+      ye = Ne(1535),
+      Ye = Ne(9988),
+      te = Ne(9976),
+      le = Ne(1411);
 
-    function wU(UU) {
+    function se(ee) {
       let {
-        product: jU,
-        inReviewQueue: eU
-      } = UU;
+        product: Pe,
+        inReviewQueue: Ne
+      } = ee;
       const {
-        t: nU
-      } = (0, OU.P)();
-      return (0, TU.jsx)("span", {
+        t: Me
+      } = (0, ye.D)();
+      return (0, le.jsx)("span", {
         className: "CreatorProductBadges",
-        children: (0, pU.g)(jU, eU).map((UU => (0, TU.jsx)("span", {
-          className: FU()("CreatorProductBadge", `CreatorProductBadge_${UU}`),
-          children: nU(`creatorMonetise:badge_${UU}`)
-        }, UU)))
+        children: (0, Ye.c)(Pe, Ne).map((ee => (0, le.jsx)("span", {
+          className: qe()("CreatorProductBadge", `CreatorProductBadge_${ee}`),
+          children: Me(`creatorMonetise:badge_${ee}`)
+        }, ee)))
       })
     }
 
-    function qU(UU) {
-      return "approved" === UU.status ? null === UU.draft ? "creatorMonetise:statusLine_approved" : "creatorMonetise:statusLine_editPending" : "disabled" === UU.status ? UU.disabledByDeveloper ? "creatorMonetise:statusLine_disabledByDeveloper" : "creatorMonetise:statusLine_disabled" : `creatorMonetise:statusLine_${UU.status}`
+    function Qe(ee) {
+      return "approved" === ee.status ? null === ee.draft ? "creatorMonetise:statusLine_approved" : "creatorMonetise:statusLine_editPending" : "disabled" === ee.status ? ee.disabledByDeveloper ? "creatorMonetise:statusLine_disabledByDeveloper" : "creatorMonetise:statusLine_disabled" : `creatorMonetise:statusLine_${ee.status}`
     }
 
-    function uU(UU) {
+    function xe(ee) {
       let {
-        product: jU
-      } = UU;
+        product: Pe
+      } = ee;
       const {
-        t: eU
-      } = (0, OU.P)();
-      return null === jU.rejectionReason ? null : (0, TU.jsx)("div", {
+        t: Ne
+      } = (0, ye.D)();
+      return null === Pe.rejectionReason ? null : (0, le.jsx)("div", {
         className: "CreatorProductRejection",
-        children: "" === jU.rejectionReason ? eU("creatorMonetise:rejectedNoReason") : eU("creatorMonetise:rejectedBecause", {
-          reason: jU.rejectionReason
+        children: "" === Pe.rejectionReason ? Ne("creatorMonetise:rejectedNoReason") : Ne("creatorMonetise:rejectedBecause", {
+          reason: Pe.rejectionReason
         })
       })
     }
 
-    function AU(UU) {
+    function Re(ee) {
       let {
-        product: jU
-      } = UU;
+        product: Pe
+      } = ee;
       const {
-        t: eU
-      } = (0, OU.P)();
-      return (0, TU.jsxs)("div", {
+        t: Ne
+      } = (0, ye.D)();
+      return (0, le.jsxs)("div", {
         className: "CreatorProductStatusLine",
-        children: [(0, TU.jsx)(wU, {
-          product: jU,
+        children: [(0, le.jsx)(se, {
+          product: Pe,
           inReviewQueue: !1
-        }), (0, TU.jsx)("span", {
+        }), (0, le.jsx)("span", {
           className: "CreatorProductStatusLineText",
-          children: eU(qU(jU))
-        }), null !== jU.draft && null !== jU.live && (0, TU.jsxs)("span", {
+          children: Ne(Qe(Pe))
+        }), null !== Pe.draft && null !== Pe.live && (0, le.jsxs)("span", {
           className: "CreatorProductStatusLineLive",
-          children: [eU("creatorMonetise:sellingNow", {
-            name: jU.live.name
-          }), (0, TU.jsx)(KU.f, {
-            kind: jU.kind,
-            price: jU.live.price
+          children: [Ne("creatorMonetise:sellingNow", {
+            name: Pe.live.name
+          }), (0, le.jsx)(te.f, {
+            kind: Pe.kind,
+            price: Pe.live.price
           })]
-        }), (0, TU.jsx)(uU, {
-          product: jU
+        }), (0, le.jsx)(xe, {
+          product: Pe
         })]
       })
     }
   },
-  10159: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => AU,
-      f: () => wU,
-      g: () => uU,
-      j: () => qU,
-      l: () => TU,
-      o: () => KU
+  9963: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Re,
+      e: () => se,
+      f: () => xe,
+      j: () => Qe,
+      l: () => le,
+      m: () => te
     });
-    var nU = eU(1853),
-      FU = eU(9919),
-      OU = eU(9899);
-    async function pU(UU, jU) {
+    var Me = Ne(1834),
+      qe = Ne(9700),
+      ye = Ne(9679);
+    async function Ye(ee, Pe) {
       try {
-        const UU = await jU();
-        return "saved" === UU.outcome ? {
-          product: UU.product,
+        const ee = await Pe();
+        return "saved" === ee.outcome ? {
+          product: ee.product,
           problemKey: null
         } : {
-          product: "conflict" === UU.outcome ? UU.product : null,
-          problemKey: (0, FU.p)(UU)
+          product: "conflict" === ee.outcome ? ee.product : null,
+          problemKey: (0, qe.k)(ee)
         }
-      } catch (eU) {
-        return console.error(`Failed to ${UU} a creator product`, eU), {
+      } catch (Ne) {
+        return console.error(`Failed to ${ee} a creator product`, Ne), {
           product: null,
           problemKey: "creatorMonetise:saveFailed"
         }
       }
     }
-    async function KU(UU, jU, eU) {
-      return await pU("turn on or off", (() => (0, OU.m)(UU, {
-        schematicId: jU.schematicId,
-        sku: jU.sku,
-        enabled: eU,
-        expectedVersion: jU.version
+    async function te(ee, Pe, Ne) {
+      return await Ye("turn on or off", (() => (0, ye.j)(ee, {
+        schematicId: Pe.schematicId,
+        sku: Pe.sku,
+        enabled: Ne,
+        expectedVersion: Pe.version
       })))
     }
-    async function TU(UU, jU, eU, nU) {
-      return await pU(eU, (() => (0, OU.i)(UU, {
-        schematicId: jU.schematicId,
-        sku: jU.sku,
-        decision: eU,
-        reason: nU,
-        expectedVersion: jU.version
+    async function le(ee, Pe, Ne, Me) {
+      return await Ye(Ne, (() => (0, ye.h)(ee, {
+        schematicId: Pe.schematicId,
+        sku: Pe.sku,
+        decision: Ne,
+        reason: Me,
+        expectedVersion: Pe.version
       })))
     }
-    async function wU(UU) {
-      var jU, eU;
-      const FU = await nU.NotificationProvider.showInputPopup({
+    async function se(ee) {
+      var Pe, Ne;
+      const qe = await Me.NotificationProvider.showInputPopup({
         title: "creatorMonetise:rejectTitle",
         subtitle: "creatorMonetise:rejectLine",
         textOpts: {
           title: {
-            name: null !== (jU = null === (eU = UU.draft) || void 0 === eU ? void 0 : eU.name) && void 0 !== jU ? jU : UU.sku
+            name: null !== (Pe = null === (Ne = ee.draft) || void 0 === Ne ? void 0 : Ne.name) && void 0 !== Pe ? Pe : ee.sku
           }
         },
         maxLength: 500,
@@ -518,17 +518,17 @@ export const modules = {
         tone: "destructive",
         disableExitButton: !0
       }).getResult();
-      return "object" === typeof FU && "submit" === (null === FU || void 0 === FU ? void 0 : FU.type) ? FU.value.trim() : null
+      return "object" === typeof qe && "submit" === (null === qe || void 0 === qe ? void 0 : qe.type) ? qe.value.trim() : null
     }
 
-    function qU(UU) {
-      var jU, eU;
+    function Qe(ee) {
+      var Pe, Ne;
       return {
         title: "creatorMonetise:stopTitle",
-        subtitle: `creatorMonetise:stopLine_${UU.kind}`,
+        subtitle: `creatorMonetise:stopLine_${ee.kind}`,
         textOpts: {
           title: {
-            name: null !== (jU = null === (eU = UU.live) || void 0 === eU ? void 0 : eU.name) && void 0 !== jU ? jU : UU.sku
+            name: null !== (Pe = null === (Ne = ee.live) || void 0 === Ne ? void 0 : Ne.name) && void 0 !== Pe ? Pe : ee.sku
           }
         },
         confirmText: "creatorMonetise:stop",
@@ -536,134 +536,134 @@ export const modules = {
         tone: "destructive"
       }
     }
-    async function uU(UU) {
-      return !0 === await nU.NotificationProvider.showPromptPopup(qU(UU)).getResult()
+    async function xe(ee) {
+      return !0 === await Me.NotificationProvider.showPromptPopup(Qe(ee)).getResult()
     }
 
-    function AU(UU) {
-      nU.NotificationProvider.showAlertPopup({
-        title: UU
+    function Re(ee) {
+      Me.NotificationProvider.showAlertPopup({
+        title: ee
       })
     }
   },
-  9919: (UU, jU, eU) => {
-    eU.d(jU, {
-      B: () => KU,
-      e: () => wU,
-      h: () => OU,
-      j: () => lU,
-      n: () => AU,
-      p: () => WU,
-      q: () => qU,
-      t: () => aU,
-      x: () => JU
+  9700: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => se,
+      f: () => ye,
+      h: () => Le,
+      i: () => Re,
+      k: () => he,
+      m: () => Qe,
+      p: () => ue,
+      r: () => me,
+      t: () => te
     });
-    var nU = eU(9913),
-      FU = eU(9923);
-    const OU = {
-        nameMax: nU.o,
-        descriptionMax: nU.e,
-        productMin: nU.p.product.min.toLocaleString(),
-        productMax: nU.p.product.max.toLocaleString(),
-        membershipMin: nU.p.membership.min,
-        membershipMax: nU.p.membership.max,
-        skusMax: nU.l,
-        pendingMax: nU.g
+    var Me = Ne(9692),
+      qe = Ne(9709);
+    const ye = {
+        nameMax: Me.o,
+        descriptionMax: Me.e,
+        productMin: Me.s.product.min.toLocaleString(),
+        productMax: Me.s.product.max.toLocaleString(),
+        membershipMin: Me.s.membership.min,
+        membershipMax: Me.s.membership.max,
+        skusMax: Me.m,
+        pendingMax: Me.g
       },
-      pU = {
+      Ye = {
         product: "Gold Coin",
         membership: "Gold Trophy"
       };
 
-    function KU(UU) {
+    function te(ee) {
       return {
         sku: "",
         name: "",
         description: "",
-        icon: pU[UU],
-        price: String(nU.p[UU].min)
+        icon: Ye[ee],
+        price: String(Me.s[ee].min)
       }
     }
 
-    function TU(UU) {
-      var jU;
-      return null !== (jU = UU.draft) && void 0 !== jU ? jU : UU.live
+    function le(ee) {
+      var Pe;
+      return null !== (Pe = ee.draft) && void 0 !== Pe ? Pe : ee.live
     }
 
-    function wU(UU) {
-      const jU = TU(UU);
-      return null === jU ? {
-        ...KU(UU.kind),
-        sku: UU.sku
+    function se(ee) {
+      const Pe = le(ee);
+      return null === Pe ? {
+        ...te(ee.kind),
+        sku: ee.sku
       } : {
-        sku: UU.sku,
-        name: jU.name,
-        description: jU.description,
-        icon: jU.icon,
-        price: String(jU.price)
+        sku: ee.sku,
+        name: Pe.name,
+        description: Pe.description,
+        icon: Pe.icon,
+        price: String(Pe.price)
       }
     }
 
-    function qU(UU) {
-      return UU.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, "").slice(0, nU.q).replace(/_+$/, "")
+    function Qe(ee) {
+      return ee.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, "").slice(0, Me.w).replace(/_+$/, "")
     }
 
-    function uU(UU) {
-      const jU = UU.replace(/\s/g, "");
-      return /^\d+$|^\d{1,3}([,.']\d{3})+$/.test(jU) ? Number(jU.replace(/[,.']/g, "")) : NaN
+    function xe(ee) {
+      const Pe = ee.replace(/\s/g, "");
+      return /^\d+$|^\d{1,3}([,.']\d{3})+$/.test(Pe) ? Number(Pe.replace(/[,.']/g, "")) : NaN
     }
 
-    function AU(UU) {
+    function Re(ee) {
       return {
-        name: UU.name.trim(),
-        description: UU.description.trim(),
-        icon: UU.icon,
-        price: uU(UU.price)
+        name: ee.name.trim(),
+        description: ee.description.trim(),
+        icon: ee.icon,
+        price: xe(ee.price)
       }
     }
 
-    function lU(UU, jU, eU) {
-      const OU = {};
-      null !== eU && ((0, nU.u)(jU.sku) ? eU.some((UU => UU.sku === jU.sku)) && (OU.sku = "creatorMonetise:skuTaken") : OU.sku = "" === jU.sku ? "creatorMonetise:skuMissing" : "creatorMonetise:skuFormat");
-      const pU = jU.name.trim();
-      "" === pU ? OU.name = "creatorMonetise:nameMissing" : pU.length > nU.o && (OU.name = "creatorMonetise:nameTooLong"), jU.description.trim().length > nU.e && (OU.description = "creatorMonetise:descriptionTooLong");
+    function Le(ee, Pe, Ne) {
+      const ye = {};
+      null !== Ne && ((0, Me.z)(Pe.sku) ? Ne.some((ee => ee.sku === Pe.sku)) && (ye.sku = "creatorMonetise:skuTaken") : ye.sku = "" === Pe.sku ? "creatorMonetise:skuMissing" : "creatorMonetise:skuFormat");
+      const Ye = Pe.name.trim();
+      "" === Ye ? ye.name = "creatorMonetise:nameMissing" : Ye.length > Me.o && (ye.name = "creatorMonetise:nameTooLong"), Pe.description.trim().length > Me.e && (ye.description = "creatorMonetise:descriptionTooLong");
       const {
-        min: KU,
-        max: TU
-      } = nU.p[UU], wU = uU(jU.price);
-      return wU >= KU && wU <= TU || (OU.price = `creatorMonetise:priceRange_${UU}`), (0, FU.k)(jU.icon) || (OU.icon = "creatorMonetise:iconMissing"), OU
+        min: te,
+        max: le
+      } = Me.s[ee], se = xe(Pe.price);
+      return se >= te && se <= le || (ye.price = `creatorMonetise:priceRange_${ee}`), (0, qe.o)(Pe.icon) || (ye.icon = "creatorMonetise:iconMissing"), ye
     }
 
-    function JU(UU, jU) {
-      const eU = UU && TU(UU);
-      if (!eU) return !1;
-      const nU = AU(jU);
-      return nU.name === eU.name && nU.description === eU.description && nU.icon === eU.icon && nU.price === eU.price
+    function me(ee, Pe) {
+      const Ne = ee && le(ee);
+      if (!Ne) return !1;
+      const Me = Re(Pe);
+      return Me.name === Ne.name && Me.description === Ne.description && Me.icon === Ne.icon && Me.price === Ne.price
     }
 
-    function WU(UU) {
-      switch (UU.outcome) {
+    function he(ee) {
+      switch (ee.outcome) {
         case "conflict":
           return "creatorMonetise:saveConflict";
         case "limit":
-          return `creatorMonetise:limit_${UU.limit}`;
+          return `creatorMonetise:limit_${ee.limit}`;
         case "notAllowed":
           return "creatorMonetise:saveNotAllowed";
         case "failed":
           return "creatorMonetise:saveFailed"
       }
-      return console.warn("Unknown creator product write outcome", UU), "creatorMonetise:saveFailed"
+      return console.warn("Unknown creator product write outcome", ee), "creatorMonetise:saveFailed"
     }
 
-    function aU(UU, jU) {
-      if ("invalid" === UU.outcome) switch (UU.problem) {
+    function ue(ee, Pe) {
+      if ("invalid" === ee.outcome) switch (ee.problem) {
         case "name":
         case "description":
         case "price":
         case "icon":
         case "sku":
           return {
-            field: UU.problem, key: `creatorMonetise:invalid_${UU.problem}`
+            field: ee.problem, key: `creatorMonetise:invalid_${ee.problem}`
           };
         case "membershipPrice":
           return {
@@ -674,219 +674,219 @@ export const modules = {
             field: null, key: "creatorMonetise:saveConflict"
           }
       }
-      return "conflict" === UU.outcome && jU ? {
+      return "conflict" === ee.outcome && Pe ? {
         field: "sku",
         key: "creatorMonetise:skuTaken"
       } : {
         field: null,
-        key: WU(UU)
+        key: he(ee)
       }
     }
   },
-  9904: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => OU,
-      e: () => FU
+  9687: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => ye,
+      e: () => qe
     });
-    var nU = eU(9913);
+    var Me = Ne(9692);
 
-    function FU(UU, jU) {
-      return UU.some((UU => UU.sku === jU.sku)) ? UU.map((UU => UU.sku === jU.sku ? jU : UU)) : [...UU, jU]
+    function qe(ee, Pe) {
+      return ee.some((ee => ee.sku === Pe.sku)) ? ee.map((ee => ee.sku === Pe.sku ? Pe : ee)) : [...ee, Pe]
     }
 
-    function OU(UU) {
-      return UU.reduce(((UU, jU) => UU + jU.products.filter(nU.d).length), 0)
+    function ye(ee) {
+      return ee.reduce(((ee, Pe) => ee + Pe.products.filter(Me.d).length), 0)
     }
   },
-  10177: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => OU,
-      g: () => FU,
-      h: () => pU,
-      j: () => TU
+  9988: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => ye,
+      c: () => qe,
+      e: () => Ye,
+      h: () => le
     });
-    var nU = eU(9913);
+    var Me = Ne(9692);
 
-    function FU(UU, jU) {
-      const eU = [];
-      return "disabled" === UU.status ? eU.push(UU.disabledByDeveloper ? "disabledByDeveloper" : "disabled") : ("rejected" === UU.status || "pendingReview" === UU.status && !jU) && eU.push(UU.status), null === UU.draft || null === UU.live || jU || eU.push("editPending"), eU
+    function qe(ee, Pe) {
+      const Ne = [];
+      return "disabled" === ee.status ? Ne.push(ee.disabledByDeveloper ? "disabledByDeveloper" : "disabled") : ("rejected" === ee.status || "pendingReview" === ee.status && !Pe) && Ne.push(ee.status), null === ee.draft || null === ee.live || Pe || Ne.push("editPending"), Ne
     }
 
-    function OU(UU) {
-      return "approved" === UU.status || "disabled" === UU.status
+    function ye(ee) {
+      return "approved" === ee.status || "disabled" === ee.status
     }
 
-    function pU(UU, jU) {
-      return (0, nU.d)(UU) || jU && OU(UU)
+    function Ye(ee, Pe) {
+      return (0, Me.d)(ee) || Pe && ye(ee)
     }
-    const KU = {
+    const te = {
       rejected: 0,
       pendingReview: 1,
       approved: 2,
       disabled: 3
     };
 
-    function TU(UU) {
-      return [...UU].sort(((UU, jU) => {
-        const eU = (0, nU.d)(UU) ? 0 : 1,
-          FU = (0, nU.d)(jU) ? 0 : 1;
-        return KU[UU.status] - KU[jU.status] || eU - FU
+    function le(ee) {
+      return [...ee].sort(((ee, Pe) => {
+        const Ne = (0, Me.d)(ee) ? 0 : 1,
+          qe = (0, Me.d)(Pe) ? 0 : 1;
+        return te[ee.status] - te[Pe.status] || Ne - qe
       }))
     }
   },
-  9899: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => uU,
-      f: () => AU,
-      i: () => qU,
-      m: () => wU,
-      n: () => TU,
-      o: () => lU,
-      p: () => JU
+  9679: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => xe,
+      e: () => Re,
+      h: () => Qe,
+      j: () => se,
+      m: () => le,
+      q: () => Le,
+      r: () => me
     });
-    var nU = eU(70),
-      FU = eU(2020),
-      OU = eU(1468),
-      pU = eU(9728),
-      KU = eU(9904);
-    async function TU(UU, jU) {
-      return await FU.e.makeSocialApiRequest("/social/creator-products/upsert", UU, jU)
+    var Me = Ne(64),
+      qe = Ne(2006),
+      ye = Ne(1458),
+      Ye = Ne(9524),
+      te = Ne(9687);
+    async function le(ee, Pe) {
+      return await qe.c.makeSocialApiRequest("/social/creator-products/upsert", ee, Pe)
     }
-    async function wU(UU, jU) {
-      return await FU.e.makeSocialApiRequest("/social/creator-products/set-enabled", UU, jU)
+    async function se(ee, Pe) {
+      return await qe.c.makeSocialApiRequest("/social/creator-products/set-enabled", ee, Pe)
     }
-    async function qU(UU, jU) {
-      return await FU.e.makeSocialApiRequest("/social/creator-products/review", UU, jU)
+    async function Qe(ee, Pe) {
+      return await qe.c.makeSocialApiRequest("/social/creator-products/review", ee, Pe)
     }
-    async function uU(UU, jU) {
-      const eU = await FU.e.makeSocialApiRequest("/social/creator-products/review-queue", UU, {
-        cursor: jU
+    async function xe(ee, Pe) {
+      const Ne = await qe.c.makeSocialApiRequest("/social/creator-products/review-queue", ee, {
+        cursor: Pe
       }, {
         retries: 2
       });
-      if ("ok" !== eU.outcome) throw new Error(`Creator product review queue answered ${eU.outcome}`);
+      if ("ok" !== Ne.outcome) throw new Error(`Creator product review queue answered ${Ne.outcome}`);
       return {
-        items: eU.items,
-        cursor: eU.cursor
+        items: Ne.items,
+        cursor: Ne.cursor
       }
     }
-    async function AU(UU, jU) {
-      return await FU.e.makeSocialApiRequest("/social/creator-sales/summary", UU, {
-        schematicId: jU
+    async function Re(ee, Pe) {
+      return await qe.c.makeSocialApiRequest("/social/creator-sales/summary", ee, {
+        schematicId: Pe
       }, {
         retries: 2
       })
     }
 
-    function lU(UU) {
+    function Le(ee) {
       const {
-        userContext: jU,
-        isUserContextUpdating: eU
-      } = (0, OU.b)(), [TU, wU] = (0, pU.h)((async () => await async function(UU, jU) {
-        const eU = await FU.e.makeSocialApiRequest("/social/creator-products/list", UU, {
-          schematicId: jU
+        userContext: Pe,
+        isUserContextUpdating: Ne
+      } = (0, ye.d)(), [le, se] = (0, Ye.i)((async () => await async function(ee, Pe) {
+        const Ne = await qe.c.makeSocialApiRequest("/social/creator-products/list", ee, {
+          schematicId: Pe
         }, {
           retries: 2
         });
-        if ("ok" !== eU.outcome) throw new Error(`Creator products answered ${eU.outcome}`);
+        if ("ok" !== Ne.outcome) throw new Error(`Creator products answered ${Ne.outcome}`);
         return {
-          schematicId: jU,
-          ownerDbId: eU.ownerDbId,
-          products: eU.products
+          schematicId: Pe,
+          ownerDbId: Ne.ownerDbId,
+          products: Ne.products
         }
-      }(jU, UU)), [jU, UU], !eU, "Failed to load creator products", {
-        keepOnReload: jU => jU.schematicId === UU
+      }(Pe, ee)), [Pe, ee], !Ne, "Failed to load creator products", {
+        keepOnReload: Pe => Pe.schematicId === ee
       });
       return {
-        state: TU,
-        onProduct: (0, nU.useCallback)((UU => {
-          wU((jU => ({
-            ...jU,
-            products: (0, KU.e)(jU.products, UU)
+        state: le,
+        onProduct: (0, Me.useCallback)((ee => {
+          se((Pe => ({
+            ...Pe,
+            products: (0, te.e)(Pe.products, ee)
           })))
-        }), [wU])
+        }), [se])
       }
     }
 
-    function JU(UU, jU) {
+    function me(ee, Pe) {
       const {
-        userContext: eU,
-        isUserContextUpdating: TU
-      } = (0, OU.b)(), [wU, qU] = (0, pU.h)((async () => await async function(UU, jU) {
-        const eU = await FU.e.makeSocialApiRequest("/social/creator-products/games", UU, void 0 === jU ? {} : {
-          ownerDbId: jU
+        userContext: Ne,
+        isUserContextUpdating: le
+      } = (0, ye.d)(), [se, Qe] = (0, Ye.i)((async () => await async function(ee, Pe) {
+        const Ne = await qe.c.makeSocialApiRequest("/social/creator-products/games", ee, void 0 === Pe ? {} : {
+          ownerDbId: Pe
         }, {
           retries: 2
         });
-        if ("ok" !== eU.outcome) throw new Error(`Creator product games answered ${eU.outcome}`);
-        return eU.games
-      }(eU, UU)), [eU, UU], jU && !TU, "Failed to load creator products");
+        if ("ok" !== Ne.outcome) throw new Error(`Creator product games answered ${Ne.outcome}`);
+        return Ne.games
+      }(Ne, ee)), [Ne, ee], Pe && !le, "Failed to load creator products");
       return {
-        state: wU,
-        onProduct: (0, nU.useCallback)((UU => {
-          qU((jU => jU.map((jU => jU.schematicId !== UU.schematicId ? jU : {
-            ...jU,
-            products: (0, KU.e)(jU.products, UU)
+        state: se,
+        onProduct: (0, Me.useCallback)((ee => {
+          Qe((Pe => Pe.map((Pe => Pe.schematicId !== ee.schematicId ? Pe : {
+            ...Pe,
+            products: (0, te.e)(Pe.products, ee)
           }))))
-        }), [qU])
+        }), [Qe])
       }
     }
   },
-  10146: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => pU,
-      h: () => OU,
-      i: () => KU
+  9945: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Ye,
+      f: () => ye,
+      g: () => te
     });
-    var nU = eU(1383),
-      FU = eU(2069);
+    var Me = Ne(1341),
+      qe = Ne(2058);
 
-    function OU(UU) {
-      return (0, FU.q)((0, nU.d)(UU), "monetise")
+    function ye(ee) {
+      return (0, qe.s)((0, Me.b)(ee), "monetise")
     }
 
-    function pU(UU) {
-      return `${FU.v.monetise}/${encodeURIComponent(UU)}`
+    function Ye(ee) {
+      return `${qe.w.monetise}/${encodeURIComponent(ee)}`
     }
-    const KU = "/docs/how-to-monetise-your-game"
+    const te = "/docs/how-to-monetise-your-game"
   },
-  7990: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => OU
+  7868: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => ye
     });
-    var nU = eU(70);
-    let FU = null;
+    var Me = Ne(64);
+    let qe = null;
 
-    function OU() {
-      const [UU, jU] = (0, nU.useState)(null);
-      return (0, nU.useEffect)((() => {
-        let UU = !1;
-        return FU ??= Promise.all([eU.e(104), eU.e(105), eU.e(107), eU.e(106), eU.e(108), eU.e(103), eU.e(178), eU.e(40), eU.e(181)]).then((() => eU(43080))), FU.then((eU => {
-          UU || jU(eU)
-        }), (UU => {
-          console.error("Could not load the default textures", UU), FU = null
+    function ye() {
+      const [ee, Pe] = (0, Me.useState)(null);
+      return (0, Me.useEffect)((() => {
+        let ee = !1;
+        return qe ??= Promise.all([Ne.e(104), Ne.e(105), Ne.e(107), Ne.e(106), Ne.e(108), Ne.e(103), Ne.e(178), Ne.e(40), Ne.e(181)]).then((() => Ne(42633))), qe.then((Ne => {
+          ee || Pe(Ne)
+        }), (ee => {
+          console.error("Could not load the default textures", ee), qe = null
         })), () => {
-          UU = !0
+          ee = !0
         }
-      }), []), UU
+      }), []), ee
     }
   },
-  9933: (UU, jU, eU) => {
-    function nU(UU) {
-      let jU = OU[UU];
-      const eU = UU.split(" ");
-      if (eU.splice(eU.length - 2, 2), eU.length > 0) {
-        const UU = eU.join(" "),
-          nU = FU[UU];
-        nU && (jU = nU)
+  9722: (ee, Pe, Ne) => {
+    function Me(ee) {
+      let Pe = ye[ee];
+      const Ne = ee.split(" ");
+      if (Ne.splice(Ne.length - 2, 2), Ne.length > 0) {
+        const ee = Ne.join(" "),
+          Me = qe[ee];
+        Me && (Pe = Me)
       }
-      return jU
+      return Pe
     }
-    eU.d(jU, {
-      d: () => OU,
-      e: () => nU
+    Ne.d(Pe, {
+      c: () => ye,
+      g: () => Me
     });
-    const FU = {
+    const qe = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -904,7 +904,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      OU = {
+      ye = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -912,11 +912,11 @@ export const modules = {
         "Wood Gauntlets": [163, 120, 69]
       }
   },
-  10123: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => nU
+  9924: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Me
     });
-    const nU = {
+    const Me = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -1076,65 +1076,65 @@ export const modules = {
       }
     }
   },
-  9923: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => JU,
-      h: () => WU,
-      j: () => uU,
-      k: () => AU
+  9709: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => me,
+      i: () => he,
+      m: () => xe,
+      o: () => Re
     });
-    var nU = eU(9931),
-      FU = eU(9937),
-      OU = eU(9933),
-      pU = eU(144);
-    const KU = new Set(["Air", "Unloaded", "temp"]),
-      TU = /[|_]|^Caught Mob |^Reserved|^UNUSED |Projectile$|placeholder/i,
-      wU = new Set(nU.e);
+    var Me = Ne(9714),
+      qe = Ne(9731),
+      ye = Ne(9722),
+      Ye = Ne(141);
+    const te = new Set(["Air", "Unloaded", "temp"]),
+      le = /[|_]|^Caught Mob |^Reserved|^UNUSED |Projectile$|placeholder/i,
+      se = new Set(Me.h);
 
-    function qU(UU) {
-      var jU;
-      return !KU.has(UU) && !TU.test(UU) && (null === (jU = (0, pU.c)(FU.q, UU)) || void 0 === jU ? void 0 : jU.name) === UU
+    function Qe(ee) {
+      var Pe;
+      return !te.has(ee) && !le.test(ee) && (null === (Pe = (0, Ye.e)(qe.t, ee)) || void 0 === Pe ? void 0 : Pe.name) === ee
     }
 
-    function uU(UU) {
-      return wU.has(UU)
+    function xe(ee) {
+      return se.has(ee)
     }
 
-    function AU(UU) {
-      return qU(UU) || uU(UU)
+    function Re(ee) {
+      return Qe(ee) || xe(ee)
     }
-    let lU = null;
+    let Le = null;
 
-    function JU() {
-      return lU ??= Object.keys(FU.q).filter(qU).sort(((UU, jU) => Number(void 0 === FU.q[UU].type) - Number(void 0 === FU.q[jU].type))), lU
+    function me() {
+      return Le ??= Object.keys(qe.t).filter(Qe).sort(((ee, Pe) => Number(void 0 === qe.t[ee].type) - Number(void 0 === qe.t[Pe].type))), Le
     }
 
-    function WU(UU) {
-      var jU, eU;
-      return ("GrayscaleArmour" === (null === (jU = (0, pU.c)(FU.q, UU)) || void 0 === jU ? void 0 : jU.type) || Object.hasOwn(OU.d, UU)) && null !== (eU = (0, OU.e)(UU)) && void 0 !== eU ? eU : null
+    function he(ee) {
+      var Pe, Ne;
+      return ("GrayscaleArmour" === (null === (Pe = (0, Ye.e)(qe.t, ee)) || void 0 === Pe ? void 0 : Pe.type) || Object.hasOwn(ye.c, ee)) && null !== (Ne = (0, ye.g)(ee)) && void 0 !== Ne ? Ne : null
     }
   },
-  9913: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => AU,
-      e: () => KU,
-      g: () => uU,
-      k: () => wU,
-      l: () => qU,
-      o: () => pU,
-      p: () => TU,
-      q: () => nU,
-      u: () => OU
+  9692: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Re,
+      e: () => te,
+      g: () => xe,
+      i: () => se,
+      m: () => Qe,
+      o: () => Ye,
+      s: () => le,
+      w: () => Me,
+      z: () => ye
     });
-    const nU = 32,
-      FU = new RegExp(`^[a-z0-9_]{1,${nU}}$`);
+    const Me = 32,
+      qe = new RegExp(`^[a-z0-9_]{1,${Me}}$`);
 
-    function OU(UU) {
-      return "string" === typeof UU && FU.test(UU)
+    function ye(ee) {
+      return "string" === typeof ee && qe.test(ee)
     }
-    const pU = 40,
-      KU = 200,
-      TU = {
+    const Ye = 40,
+      te = 200,
+      le = {
         product: {
           min: 250,
           max: 1e4
@@ -1144,35 +1144,35 @@ export const modules = {
           max: 10
         }
       },
-      wU = {
+      se = {
         product: 30,
         membership: 5
       },
-      qU = 100,
-      uU = 20;
+      Qe = 100,
+      xe = 20;
 
-    function AU(UU) {
-      return void 0 !== UU.draft && null !== UU.draft && "rejected" !== UU.status
+    function Re(ee) {
+      return void 0 !== ee.draft && null !== ee.draft && "rejected" !== ee.status
     }
   },
-  9931: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => nU,
-      e: () => FU
+  9714: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Me,
+      h: () => qe
     });
-    const nU = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "minus", "minus-square", "mitten", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
-      FU = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "minus", "mitten", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wifi", "wrench", "x", "xmark"]
+    const Me = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "minus", "minus-square", "mitten", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
+      qe = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "minus", "mitten", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wifi", "wrench", "x", "xmark"]
   },
-  10072: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => FU,
-      d: () => OU
+  9878: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => qe,
+      g: () => ye
     });
-    var nU = eU(9986);
-    const FU = "Air",
-      OU = Object.freeze(new nU.f(FU, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var Me = Ne(9787);
+    const qe = "Air",
+      ye = Object.freeze(new Me.g(qe, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  9894: () => {}
+  9676: () => {}
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

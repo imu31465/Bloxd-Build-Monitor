@@ -1,15 +1,15 @@
 export const id = 267;
 export const ids = [267];
 export const modules = {
-  38843: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      getLatestPublishedUpdateLog: () => KU,
-      updateLogsData: () => pU
+  38373: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      getLatestPublishedUpdateLog: () => te,
+      updateLogsData: () => Ye
     });
-    var nU = eU(200),
-      FU = eU(460);
-    const OU = "\xa0\xa0\xa0\xa0",
-      pU = [{
+    var Me = Ne(193),
+      qe = Ne(449);
+    const ye = "\xa0\xa0\xa0\xa0",
+      Ye = [{
         author: "Slushie",
         date: new Date("2026-12-16T15:45:00Z"),
         title: "SuperGem Gift Cards \ud83c\udf81",
@@ -76,14 +76,14 @@ export const modules = {
         image: "new_characters_december.jpg",
         onClickImage: {
           type: "openMenu",
-          menu: FU.q.COSMETIC_SHOP
+          menu: qe.k.COSMETIC_SHOP
         },
         callToAction: {
           color: "rainbow",
           label: "Go to Store!",
           action: {
             type: "openMenu",
-            menu: FU.q.COSMETIC_SHOP
+            menu: qe.k.COSMETIC_SHOP
           }
         }
       }, {
@@ -172,14 +172,14 @@ export const modules = {
         image: "CosmeticPacks.jpg",
         onClickImage: {
           type: "openMenu",
-          menu: FU.q.COSMETIC_SHOP
+          menu: qe.k.COSMETIC_SHOP
         },
         callToAction: {
           color: "rainbow",
           label: "Go to Store!",
           action: {
             type: "openMenu",
-            menu: FU.q.COSMETIC_SHOP
+            menu: qe.k.COSMETIC_SHOP
           }
         }
       }, {
@@ -246,7 +246,7 @@ export const modules = {
         }
       }, {
         author: "ellie",
-        date: nU.e,
+        date: Me.d,
         title: "Skyblock: Wild Infernos! \ud83d\udd25",
         description: "A fire mage has vanished into the Wild Infernos, and Emberwatch Outpost needs your help!\n\n Climb the Tower of Doom, escape the Shuffling Crypt and earn the Magmaward, the only armour that survives the volcano. Finish Lorenzo's combat lessons in the Hub and he'll show you the way.",
         image: "skyblock_wild_infernos.jpg",
@@ -327,7 +327,7 @@ export const modules = {
         }
       }, {
         author: ["Dirty Flea Sack", "ellie", "Harry"],
-        date: nU.c,
+        date: Me.c,
         title: "Skyblock: Cragrock Mines! \u26cf\ufe0f",
         description: "A meteor has struck Cragrock Mines, and the dwarves need your help!\n\n Ride a cannon over a lava lake, drive a gold-mining drill and earn the trust of the wary Elder Crag. Finish Ruby's mining lessons in the Hub and she'll show you the way.",
         image: "skyblock_cragrock_mines.jpg",
@@ -353,7 +353,7 @@ export const modules = {
           label: "Open Social",
           action: {
             type: "openMenu",
-            menu: FU.q.SOCIAL
+            menu: qe.k.SOCIAL
           }
         },
         showPopupOnLoad: !1
@@ -1021,7 +1021,7 @@ export const modules = {
           label: "Go to Shop!",
           action: {
             type: "openMenu",
-            menu: FU.q.COSMETIC_SHOP
+            menu: qe.k.COSMETIC_SHOP
           }
         }
       }, {
@@ -1035,7 +1035,7 @@ export const modules = {
           label: "Go to Shop!",
           action: {
             type: "openMenu",
-            menu: FU.q.COSMETIC_SHOP
+            menu: qe.k.COSMETIC_SHOP
           }
         }
       }, {
@@ -1111,7 +1111,7 @@ export const modules = {
           label: "Go to Shop!",
           action: {
             type: "openMenu",
-            menu: FU.q.COSMETIC_SHOP
+            menu: qe.k.COSMETIC_SHOP
           }
         }
       }, {
@@ -1291,7 +1291,7 @@ export const modules = {
           label: "Go to Shop!",
           action: {
             type: "openMenu",
-            menu: FU.q.COSMETIC_SHOP
+            menu: qe.k.COSMETIC_SHOP
           }
         }
       }, {
@@ -1583,7 +1583,7 @@ export const modules = {
       }, {
         date: new Date("2026-01-28T14:00:00Z"),
         title: "1v1 Fights Update!",
-        description: `1v1 Fights (previously known as Ranked PvP) has been updated!\n\t${OU}\u2022\tRANKS! What rank will you be?\n\t${OU}\u2022\tNew Mode: Build Fight! Use spikes and nets to win in a whole different way!\n\t${OU}\u2022\tDuels has become Sword Fight! How much can you do with just a sword?\n\t${OU}\u2022\tNew flat map for Sword Fight and Build Fight!\n\t${OU}\u2022\tBridge Fight is now 1v1! Can you score without any extra help?`,
+        description: `1v1 Fights (previously known as Ranked PvP) has been updated!\n\t${ye}\u2022\tRANKS! What rank will you be?\n\t${ye}\u2022\tNew Mode: Build Fight! Use spikes and nets to win in a whole different way!\n\t${ye}\u2022\tDuels has become Sword Fight! How much can you do with just a sword?\n\t${ye}\u2022\tNew flat map for Sword Fight and Build Fight!\n\t${ye}\u2022\tBridge Fight is now 1v1! Can you score without any extra help?`,
         image: "ranked_pvp.jpg",
         author: ["Slushie"],
         callToAction: {
@@ -1611,7 +1611,7 @@ export const modules = {
       }, {
         date: new Date("2026-01-22T14:00:00Z"),
         title: "Ranked PvP is here!",
-        description: `Ranked PvP is here!\n\t${OU}\u2022\tPlay 1v1 Duels or 2v2 Bridge to test your skills!\n\t${OU}\u2022\tPlay your placement games to get an MMR value!\n\t${OU}\u2022\tCan you get a higher MMR than Arthur? (he's cracked)`,
+        description: `Ranked PvP is here!\n\t${ye}\u2022\tPlay 1v1 Duels or 2v2 Bridge to test your skills!\n\t${ye}\u2022\tPlay your placement games to get an MMR value!\n\t${ye}\u2022\tCan you get a higher MMR than Arthur? (he's cracked)`,
         image: "ranked_pvp.jpg",
         author: ["Slushie"],
         callToAction: {
@@ -1707,7 +1707,7 @@ export const modules = {
       }, {
         date: new Date("2025-12-16T11:15:00Z"),
         title: "One Block Cross-Lobby Islands & Portal Skins!",
-        description: `Bunch of new stuff for One Block for you!\n\t\u2022\tCross-Lobby Islands!\n\t${OU}\u2022\tYou can now migrate your island to any lobby you want!\n\t${OU}\u2022\tYou can also freely switch between your different islands at any time.\n\t${OU}\u2022\tUse the Island Manager category in the shop to manage your saved islands.\n\t\u2022\tPortal Skins!\n\t${OU}\u2022\tYou can now change what your portal looks like.\n\t${OU}\u2022\tSelect from a variety of unlockable skins in the shop.\nIs there more to come? Maybe... stay tuned!`,
+        description: `Bunch of new stuff for One Block for you!\n\t\u2022\tCross-Lobby Islands!\n\t${ye}\u2022\tYou can now migrate your island to any lobby you want!\n\t${ye}\u2022\tYou can also freely switch between your different islands at any time.\n\t${ye}\u2022\tUse the Island Manager category in the shop to manage your saved islands.\n\t\u2022\tPortal Skins!\n\t${ye}\u2022\tYou can now change what your portal looks like.\n\t${ye}\u2022\tSelect from a variety of unlockable skins in the shop.\nIs there more to come? Maybe... stay tuned!`,
         image: "ob_portal_skins.jpg",
         author: ["Slushie", "jasninus"],
         callToAction: {
@@ -1939,7 +1939,7 @@ export const modules = {
           label: "Try it now",
           action: {
             type: "openMenu",
-            menu: FU.q.CUSTOMISATION
+            menu: qe.k.CUSTOMISATION
           }
         }
       }, {
@@ -1959,7 +1959,7 @@ export const modules = {
           label: "Try it now",
           action: {
             type: "openMenu",
-            menu: FU.q.CUSTOMISATION
+            menu: qe.k.CUSTOMISATION
           }
         }
       }, {
@@ -2182,16 +2182,18 @@ export const modules = {
         description: "Bloxd.io has landed on the Apple App Store! Download it by clicking the button below or searching bloxd.io on the Apple App Store! Please leave us a review if you enjoy playing bloxd!",
         image: "AppleAppQRCode.jpg",
         onClickImage: {
-          type: "openUrl",
-          url: "https://apps.apple.com/gb/app/bloxd-io/id6720761703"
+          type: "openAppStore",
+          store: "appStore",
+          placement: "update_log"
         },
         author: "Oliver",
         callToAction: {
           color: "blue",
           label: "Get in on the Apple App Store",
           action: {
-            type: "openUrl",
-            url: "https://apps.apple.com/gb/app/bloxd-io/id6720761703"
+            type: "openAppStore",
+            store: "appStore",
+            placement: "update_log"
           }
         }
       }, {
@@ -2246,18 +2248,20 @@ export const modules = {
         date: new Date("2025-06-02T11:59:00Z"),
         title: "\ud83d\udcf2 Android App Update (v1.1)",
         description: "Bloxd.io has been updated on the Play Store! Make sure to get the update if you have already downloaded the app!\n\n- Added Google sign-in\n- Fixed issue where navigation bar wouldn't disappear\n- Fixed issue where hotbar was appearing too far up the screen\n- Fixed issue affecting performance",
-        image: "AndroidAppQRCode.jpg",
+        image: "AndroidAppQRCodeUpdateLog.jpg",
         onClickImage: {
-          type: "openUrl",
-          url: "https://play.google.com/store/apps/details?id=io.bloxd.play"
+          type: "openAppStore",
+          store: "googlePlay",
+          placement: "update_log"
         },
         author: "Oliver",
         callToAction: {
           color: "blue",
           label: "Get in on Play Store",
           action: {
-            type: "openUrl",
-            url: "https://play.google.com/store/apps/details?id=io.bloxd.play"
+            type: "openAppStore",
+            store: "googlePlay",
+            placement: "update_log"
           }
         }
       }, {
@@ -2294,18 +2298,20 @@ export const modules = {
         date: new Date("2025-05-15T12:00:00Z"),
         title: "\ud83d\udcf2 Android Mobile App",
         description: "Bloxd.io has landed on the Play Store! Download it by clicking the button below or searching bloxd.io on the Play Store! Please leave us a review if you enjoy playing bloxd!\n\nWe will be releasing on the Apple App Store soon!",
-        image: "AndroidAppQRCode.jpg",
+        image: "AndroidAppQRCodeUpdateLog.jpg",
         onClickImage: {
-          type: "openUrl",
-          url: "https://play.google.com/store/apps/details?id=io.bloxd.play"
+          type: "openAppStore",
+          store: "googlePlay",
+          placement: "update_log"
         },
         author: "Oliver",
         callToAction: {
           color: "blue",
           label: "Get in on Play Store",
           action: {
-            type: "openUrl",
-            url: "https://play.google.com/store/apps/details?id=io.bloxd.play"
+            type: "openAppStore",
+            store: "googlePlay",
+            placement: "update_log"
           }
         }
       }, {
@@ -2927,13 +2933,13 @@ export const modules = {
         title: "Started Update Log"
       }];
 
-    function KU(UU) {
-      const jU = Date.now();
-      let eU = null;
-      for (const nU of pU) nU.date.getTime() > jU || void 0 !== nU.showIf || UU && !UU(nU) || (!eU || nU.date.getTime() > eU.date.getTime()) && (eU = nU);
-      return eU
+    function te(ee) {
+      const Pe = Date.now();
+      let Ne = null;
+      for (const Me of Ye) Me.date.getTime() > Pe || void 0 !== Me.showIf || ee && !ee(Me) || (!Ne || Me.date.getTime() > Ne.date.getTime()) && (Ne = Me);
+      return Ne
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

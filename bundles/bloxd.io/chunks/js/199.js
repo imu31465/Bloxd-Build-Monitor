@@ -1,566 +1,566 @@
 export const id = 199;
 export const ids = [199];
 export const modules = {
-  44224: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => KU,
-      g: () => TU
+  43788: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => te,
+      f: () => le
     });
-    var nU = eU(41601),
-      FU = eU(44233),
-      OU = eU(6070),
-      pU = eU(3220);
+    var Me = Ne(41106),
+      qe = Ne(43797),
+      ye = Ne(6e3),
+      Ye = Ne(3152);
 
-    function KU() {
-      (0, pU.k)() && (0, nU.i)()
+    function te() {
+      (0, Ye.i)() && (0, Me.p)()
     }
 
-    function TU() {
-      (0, OU.i)() && (0, FU.j)()
+    function le() {
+      (0, ye.g)() && (0, qe.j)()
     }
   },
-  44247: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => wU,
-      d: () => qU
+  43815: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => se,
+      f: () => Qe
     });
-    var nU = eU(44256),
-      FU = eU(44215),
-      OU = eU(7017),
-      pU = eU(1028),
-      KU = eU(41868),
-      TU = eU(44224);
-    async function wU(UU, jU) {
-      return await Promise.all([(0, OU.h)(void 0, !0), (0, pU.o)()]), (0, TU.e)(), (0, TU.g)(), (0, nU.n)(UU, FU.g, {
-        ...jU,
-        memoryMaximumBytes: (0, KU.p)()
+    var Me = Ne(43820),
+      qe = Ne(43766),
+      ye = Ne(6891),
+      Ye = Ne(1014),
+      te = Ne(41374),
+      le = Ne(43788);
+    async function se(ee, Pe) {
+      return await Promise.all([(0, ye.f)(void 0, !0), (0, Ye.n)()]), (0, le.c)(), (0, le.f)(), (0, Me.u)(ee, qe.i, {
+        ...Pe,
+        memoryMaximumBytes: (0, te.k)()
       })
     }
-    async function qU() {
-      return await (0, OU.h)(void 0, !0), (0, nU.t)((0, KU.p)())
+    async function Qe() {
+      return await (0, ye.f)(void 0, !0), (0, Me.A)((0, te.k)())
     }
   },
-  44221: (UU, jU, eU) => {
-    UU.exports = eU.p + "static/media/bloxd_wasm_models_bg.d7109ea1785888109624.wasm"
+  43779: (ee, Pe, Ne) => {
+    ee.exports = Ne.p + "static/media/bloxd_wasm_models_bg.2ef6bb0149c6add17a24.wasm"
   },
-  44217: (UU, jU, eU) => {
-    UU.exports = eU.p + "static/media/bloxd_wasm_workers_bg.3e5574ac022d78f717d9.wasm"
+  43772: (ee, Pe, Ne) => {
+    ee.exports = Ne.p + "static/media/bloxd_wasm_workers_bg.25cf80aace9e4102e934.wasm"
   },
-  44256: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => zU,
-      f: () => DU,
-      j: () => cU,
-      l: () => WU,
-      m: () => LU,
-      n: () => aU,
-      p: () => fU,
-      t: () => HU
+  43820: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      A: () => Ve,
+      d: () => He,
+      g: () => Fe,
+      j: () => Ke,
+      m: () => he,
+      q: () => Ze,
+      u: () => ue,
+      x: () => Xe
     });
-    var nU = eU(3467),
-      FU = eU(3481),
-      OU = eU(41601),
-      pU = eU(10392),
-      KU = eU(7771),
-      TU = eU(44233);
-    let wU = null,
-      qU = !1;
-    const uU = new Map,
-      AU = new Map;
-    let lU = null;
+    var Me = Ne(3393),
+      qe = Ne(3412),
+      ye = Ne(41106),
+      Ye = Ne(10224),
+      te = Ne(7653),
+      le = Ne(43797);
+    let se = null,
+      Qe = !1;
+    const xe = new Map,
+      Re = new Map;
+    let Le = null;
 
-    function JU(UU) {
-      const jU = jU => UU.filter((UU => uU.get(UU)?.state === jU)).length,
-        eU = jU("compiled");
-      return eU > 0 && eU === UU.length ? "compiled" : eU + jU("compiling") > 0 ? "compiling" : "none"
+    function me(ee) {
+      const Pe = Pe => ee.filter((ee => xe.get(ee)?.state === Pe)).length,
+        Ne = Pe("compiled");
+      return Ne > 0 && Ne === ee.length ? "compiled" : Ne + Pe("compiling") > 0 ? "compiling" : "none"
     }
 
-    function WU() {
-      return lU ?? JU([...uU.keys()])
+    function he() {
+      return Le ?? me([...xe.keys()])
     }
 
-    function aU(UU, jU, eU) {
-      if (null === wU) wU = RU(UU, jU, eU?.memoryMaximumBytes);
-      else if (function(UU, jU, eU) {
-          jU !== UU.build ? console.warn(`Bloxd wasm: ${jU.name} was asked for after ${UU.build.name} started loading, which this thread keeps`) : eU.name !== UU.workers.name && console.warn(`Bloxd wasm: ${eU.name} was asked for workers after ${UU.workers.name}, which this thread keeps`)
-        }(wU, UU, jU), wU.recycled && null !== wU.Wu.compiled) return wU = tU(wU.build, wU.workers, wU.Wu.compiled, eU?.memoryMaximumBytes ?? wU.memoryMaximumBytes), wU.loaded;
-      return eU?.reloadFailedDownload && !qU && (0, nU.ab)() && (qU = !0, wU = RU(wU.build, wU.workers, wU.memoryMaximumBytes)), wU.loaded
+    function ue(ee, Pe, Ne) {
+      if (null === se) se = Se(ee, Pe, Ne?.memoryMaximumBytes);
+      else if (function(ee, Pe, Ne) {
+          Pe !== ee.build ? console.warn(`Bloxd wasm: ${Pe.name} was asked for after ${ee.build.name} started loading, which this thread keeps`) : Ne.name !== ee.workers.name && console.warn(`Bloxd wasm: ${Ne.name} was asked for workers after ${ee.workers.name}, which this thread keeps`)
+        }(se, ee, Pe), se.recycled && null !== se.Ax.compiled) return se = de(se.build, se.workers, se.Ax.compiled, Ne?.memoryMaximumBytes ?? se.memoryMaximumBytes), se.loaded;
+      return Ne?.reloadFailedDownload && !Qe && (0, Me.X)() && (Qe = !0, se = Se(se.build, se.workers, se.memoryMaximumBytes)), se.loaded
     }
 
-    function zU() {
-      return null !== wU && !wU.recycled && null !== wU.Wu.compiled && "ready" === (0, nU.A)() && (0, nU.m)() === wU.build && "function" === typeof wU.build.bindings.oA
+    function He() {
+      return null !== se && !se.recycled && null !== se.Ax.compiled && "ready" === (0, Me.w)() && (0, Me.l)() === se.build && "function" === typeof se.build.bindings.iR
     }
 
-    function fU() {
-      return !(null === wU || !zU()) && (wU.build.bindings.oA(), (0, nU.eb)(), AU.clear(), wU = {
-        ...wU,
-        loaded: (0, FU.l)((UU => {
-          UU(!1)
+    function Xe() {
+      return !(null === se || !He()) && (se.build.bindings.iR(), (0, Me.Z)(), Re.clear(), se = {
+        ...se,
+        loaded: (0, qe.i)((ee => {
+          ee(!1)
         })),
         recycled: !0
       }, !0)
     }
 
-    function tU(UU, jU, eU, FU) {
-      const OU = (0, nU.H)((() => ((0, KU.u)(), AU.clear(), AU.set(UU.name, {
-        path: "Wu",
+    function de(ee, Pe, Ne, qe) {
+      const ye = (0, Me.D)((() => ((0, te.p)(), Re.clear(), Re.set(ee.name, {
+        path: "Ax",
         ms: 0
-      }), AU.set(jU.name, {
-        path: "Wu",
+      }), Re.set(Pe.name, {
+        path: "Ax",
         ms: 0
-      }), Promise.resolve(eU))), UU, FU);
+      }), Promise.resolve(Ne))), ee, qe);
       return {
-        build: UU,
-        workers: jU,
-        memoryMaximumBytes: FU,
-        loaded: OU,
-        Wu: {
-          compiled: eU
+        build: ee,
+        workers: Pe,
+        memoryMaximumBytes: qe,
+        loaded: ye,
+        Ax: {
+          compiled: Ne
         },
         recycled: !1
       }
     }
 
-    function HU(UU) {
-      if (null === wU) return (0, FU.l)((UU => {
-        UU(!1)
+    function Ve(ee) {
+      if (null === se) return (0, qe.i)((ee => {
+        ee(!1)
       }));
-      if (!wU.recycled && (0, nU.Z)()) {
+      if (!se.recycled && (0, Me.T)()) {
         const {
-          build: jU,
-          workers: eU,
-          Wu: nU
-        } = wU, FU = UU ?? wU.memoryMaximumBytes;
-        wU = null === nU.compiled ? RU(jU, eU, FU) : tU(jU, eU, nU.compiled, FU)
+          build: Pe,
+          workers: Ne,
+          Ax: Me
+        } = se, qe = ee ?? se.memoryMaximumBytes;
+        se = null === Me.compiled ? Se(Pe, Ne, qe) : de(Pe, Ne, Me.compiled, qe)
       }
-      return wU.loaded
+      return se.loaded
     }
 
-    function DU(UU, jU) {
-      if (null !== wU) return (0, FU.h)([]);
-      const eU = UU.filter((UU => !uU.has(UU.name))).map((UU => {
-        const eU = new AbortController,
-          nU = () => {
-            KU.downloaded = !1, null !== wU && eU.abort()
+    function Fe(ee, Pe) {
+      if (null !== se) return (0, qe.f)([]);
+      const Ne = ee.filter((ee => !xe.has(ee.name))).map((ee => {
+        const Ne = new AbortController,
+          Me = () => {
+            te.downloaded = !1, null !== se && Ne.abort()
           },
-          KU = {
-            compiled: (0, OU.d)((() => (0, TU.d)(UU, (0, pU.e)(UU.name, "ahead"), {
-              priority: jU,
-              ZU: eU.signal,
+          te = {
+            compiled: (0, ye.e)((() => (0, le.d)(ee, (0, Ye.e)(ee.name, "ahead"), {
+              priority: Pe,
+              fN: Ne.signal,
               onDownloaded: () => {
-                KU.downloaded = !0
+                te.downloaded = !0
               },
-              onRefetch: nU,
+              onRefetch: Me,
               retries: {
-                onRetry: nU
+                onRetry: Me
               }
             }))),
-            cancel: eU,
+            cancel: Ne,
             downloaded: !1,
             state: "compiling"
           };
-        return uU.set(UU.name, KU), (0, FU.l)((jU => {
-          (0, FU.r)(KU.compiled, (() => {
-            KU.downloaded = !0, KU.state = "compiled", jU()
-          }), (nU => {
-            KU.state = "failed", eU.signal.aborted || console.warn(`Bloxd wasm: ${UU.name}'s compile ahead of the load failed: the load compiles it afresh`, nU), jU()
+        return xe.set(ee.name, te), (0, qe.i)((Pe => {
+          (0, qe.t)(te.compiled, (() => {
+            te.downloaded = !0, te.state = "compiled", Pe()
+          }), (Me => {
+            te.state = "failed", Ne.signal.aborted || console.warn(`Bloxd wasm: ${ee.name}'s compile ahead of the load failed: the load compiles it afresh`, Me), Pe()
           }))
         }))
       }));
-      return (0, FU.h)(eU)
+      return (0, qe.f)(Ne)
     }
 
-    function RU(UU, jU, eU) {
-      lU ??= JU(jU.name === UU.name ? [UU.name] : [UU.name, jU.name]);
-      const OU = {
+    function Se(ee, Pe, Ne) {
+      Le ??= me(Pe.name === ee.name ? [ee.name] : [ee.name, Pe.name]);
+      const ye = {
           compiled: null
         },
-        pU = (0, nU.H)((async () => {
-          (0, KU.u)(), AU.clear();
-          const eU = SU(UU),
-            nU = jU.name === UU.name ? eU : SU(jU);
+        Ye = (0, Me.D)((async () => {
+          (0, te.p)(), Re.clear();
+          const Ne = je(ee),
+            Me = Pe.name === ee.name ? Ne : je(Pe);
           for (const {
-              cancel: UU
+              cancel: ee
             }
-            of uU.values()) UU.abort();
-          uU.clear(), await (0, FU.h)([eU, nU]);
-          const pU = await eU,
-            TU = await nU;
-          return (0, KU.u)(), OU.compiled = {
-            module: pU,
-            workerModule: TU
-          }, OU.compiled
-        }), UU, eU);
+            of xe.values()) ee.abort();
+          xe.clear(), await (0, qe.f)([Ne, Me]);
+          const Ye = await Ne,
+            le = await Me;
+          return (0, te.p)(), ye.compiled = {
+            module: Ye,
+            workerModule: le
+          }, ye.compiled
+        }), ee, Ne);
       return {
-        build: UU,
-        workers: jU,
-        memoryMaximumBytes: eU,
-        loaded: pU,
-        Wu: OU,
+        build: ee,
+        workers: Pe,
+        memoryMaximumBytes: Ne,
+        loaded: Ye,
+        Ax: ye,
         recycled: !1
       }
     }
 
-    function LU(UU) {
-      return AU.get(UU)
+    function Ze(ee) {
+      return Re.get(ee)
     }
 
-    function SU(UU) {
-      let jU = performance.now();
-      const eU = uU.get(UU.name);
-      uU.delete(UU.name);
-      const nU = !0 === eU?.downloaded ? eU : void 0;
-      return void 0 !== eU && void 0 === nU && eU.cancel.abort(), (0, FU.l)(((eU, pU) => {
-        const KU = (nU, FU) => {
-            AU.set(UU.name, {
-              path: FU,
-              ms: performance.now() - jU
-            }), eU(nU)
+    function je(ee) {
+      let Pe = performance.now();
+      const Ne = xe.get(ee.name);
+      xe.delete(ee.name);
+      const Me = !0 === Ne?.downloaded ? Ne : void 0;
+      return void 0 !== Ne && void 0 === Me && Ne.cancel.abort(), (0, qe.i)(((Ne, Ye) => {
+        const te = (Me, qe) => {
+            Re.set(ee.name, {
+              path: qe,
+              ms: performance.now() - Pe
+            }), Ne(Me)
           },
-          TU = () => {
-            (0, FU.r)(NU(UU, "load", {}, (() => {
-              (0, OU.f)() && (jU = performance.now())
-            })), (UU => {
+          le = () => {
+            (0, qe.t)(ze(ee, "load", {}, (() => {
+              (0, ye.l)() && (Pe = performance.now())
+            })), (ee => {
               let {
-                module: jU,
-                path: eU
-              } = UU;
-              KU(jU, eU)
-            }), pU)
+                module: Pe,
+                path: Ne
+              } = ee;
+              te(Pe, Ne)
+            }), Ye)
           };
-        void 0 === nU ? TU() : (0, FU.r)(nU.compiled, (UU => {
-          KU(UU, "ahead")
-        }), TU)
+        void 0 === Me ? le() : (0, qe.t)(Me.compiled, (ee => {
+          te(ee, "ahead")
+        }), le)
       }))
     }
-    async function cU(UU, jU) {
+    async function Ke(ee, Pe) {
       const {
-        module: eU
-      } = await NU(UU, "optional", {
-        retries: jU
+        module: Ne
+      } = await ze(ee, "optional", {
+        retries: Pe
       });
-      return eU
+      return Ne
     }
-    async function NU(UU, jU) {
-      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        nU = arguments.length > 3 ? arguments[3] : void 0;
-      const FU = () => (nU?.(), (0, TU.f)(UU, (0, pU.e)(UU.name, jU), eU));
-      return await ("optional" === jU ? (0, OU.e)(FU) : (0, OU.d)(FU))
+    async function ze(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        Me = arguments.length > 3 ? arguments[3] : void 0;
+      const qe = () => (Me?.(), (0, le.g)(ee, (0, Ye.e)(ee.name, Pe), Ne));
+      return await ("optional" === Pe ? (0, ye.i)(qe) : (0, ye.e)(qe))
     }
   },
-  44215: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => FU,
-      g: () => nU
+  43766: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => qe,
+      i: () => Me
     });
-    const nU = {
+    const Me = {
       name: "bloxd_wasm_workers",
       url: function() {
-        return new eU.U(eU(44217))
+        return new Ne.U(Ne(43772))
       }
     };
-    const FU = {
+    const qe = {
       name: "bloxd_wasm_models",
       url: function() {
-        return new eU.U(eU(44221))
+        return new Ne.U(Ne(43779))
       }
     }
   },
-  41601: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => TU,
-      e: () => wU,
-      f: () => qU,
-      i: () => OU
+  41106: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => le,
+      i: () => se,
+      l: () => Qe,
+      p: () => ye
     });
-    var nU = eU(3481);
-    let FU = null;
+    var Me = Ne(3412);
+    let qe = null;
 
-    function OU() {
-      if (null === FU) {
-        const UU = (0, nU.l)((UU => {
-          UU()
+    function ye() {
+      if (null === qe) {
+        const ee = (0, Me.i)((ee => {
+          ee()
         }));
-        FU = {
-          core: UU,
-          optional: UU
+        qe = {
+          core: ee,
+          optional: ee
         }
       }
     }
 
-    function pU(UU) {
-      return (0, nU.l)((jU => {
-        const eU = () => {
-          jU()
+    function Ye(ee) {
+      return (0, Me.i)((Pe => {
+        const Ne = () => {
+          Pe()
         };
-        (0, nU.r)(UU, eU, eU)
+        (0, Me.t)(ee, Ne, Ne)
       }))
     }
 
-    function KU(UU, jU) {
-      return (0, nU.l)(((eU, FU) => {
-        const OU = () => {
-          let UU;
+    function te(ee, Pe) {
+      return (0, Me.i)(((Ne, qe) => {
+        const ye = () => {
+          let ee;
           try {
-            UU = jU()
-          } catch (OU) {
-            return void FU(OU)
-          }(0, nU.r)(UU, eU, FU)
+            ee = Pe()
+          } catch (ye) {
+            return void qe(ye)
+          }(0, Me.t)(ee, Ne, qe)
         };
-        (0, nU.r)(UU, OU, OU)
+        (0, Me.t)(ee, ye, ye)
       }))
     }
 
-    function TU(UU) {
-      if (null === FU) return UU();
-      const jU = KU(FU.core, UU);
-      return FU.core = pU(jU), jU
+    function le(ee) {
+      if (null === qe) return ee();
+      const Pe = te(qe.core, ee);
+      return qe.core = Ye(Pe), Pe
     }
 
-    function wU(UU) {
-      if (null === FU) return UU();
-      const jU = FU.optional,
-        eU = KU((0, nU.l)((UU => {
-          const eU = () => {
-              UU()
+    function se(ee) {
+      if (null === qe) return ee();
+      const Pe = qe.optional,
+        Ne = te((0, Me.i)((ee => {
+          const Ne = () => {
+              ee()
             },
-            OU = () => {
-              (0, nU.r)((0, nU.l)((UU => {
-                const jU = () => {
-                  const eU = FU?.core;
-                  if (void 0 === eU) return void UU();
-                  const OU = () => {
-                    FU?.core === eU ? UU() : jU()
+            ye = () => {
+              (0, Me.t)((0, Me.i)((ee => {
+                const Pe = () => {
+                  const Ne = qe?.core;
+                  if (void 0 === Ne) return void ee();
+                  const ye = () => {
+                    qe?.core === Ne ? ee() : Pe()
                   };
-                  (0, nU.r)(eU, OU, OU)
+                  (0, Me.t)(Ne, ye, ye)
                 };
-                jU()
-              })), eU, eU)
+                Pe()
+              })), Ne, Ne)
             };
-          (0, nU.r)(jU, OU, OU)
-        })), UU);
-      return FU.optional = pU(eU), eU
+          (0, Me.t)(Pe, ye, ye)
+        })), ee);
+      return qe.optional = Ye(Ne), Ne
     }
 
-    function qU() {
-      return null !== FU
+    function Qe() {
+      return null !== qe
     }
   },
-  10392: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => pU
+  10224: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Ye
     });
-    var nU = eU(3470);
-    const FU = {
-      bloxd_wasm: () => "04815e65ac6080ff34356203111a85921968b1f1a1f568a227df6fc360fab224",
-      bloxd_wasm_client: () => "4869ee95b7788304d5f6a5ccda6be8ee777b47fc0d717b19726c4889cd4241ae",
-      bloxd_wasm_workers: () => "d1e7f202f860a029489d21387b6f05f2743d9ca7c16b8d5a29cd9c0b21e8a3de",
-      bloxd_wasm_models: () => "2ed043414fcb2711ee39f579e2f517ae97263b93f18c573691a47e983e14da69",
-      bloxd_wasm_webgpu: () => "7f80a44f345e5c96bb26a842b81749a7344aec15ab3a6b9c7aa4519f58e1ff23",
-      bloxd_wasm_webgl: () => "325e49b05ce886ecde2920fdf1034ca75377125db307e6dc2097caaf10f7a1ea",
-      bloxd_wasm_webgl1: () => "ec62be1470314d2b0af726d3a980dbb0a38e472f5f8fab2c077f575e4dee77ab",
-      bloxd_wasm_replay: () => "8307f2e3943cdebd9e6d2266bcd78b6dc2b63a7af1709267b3c3a1b7ba06bb76",
-      bloxd_wasm_recorder: () => "96a6c24ec5ee5e5efc28d2bdee61a14c0f22c2af9f40d86a404521695d8ede1d",
-      bloxd_wasm_anim: () => "23645f9a13f6c2ff1cb908ff842b929fd1286399b585a09b40a5bd076a235c31",
-      bloxd_wasm_textures: () => "fcecd693921f6752d030aa3309fd8d31529deb37b368626b68ea7d9ab07c6249",
-      bloxd_wasm_shader_pack: () => "cde0e35fc1504959a24d3b287604bba92093fdcc34ae3fc5693465c8a5f6fb39"
+    var Me = Ne(3402);
+    const qe = {
+      bloxd_wasm: () => "c29cda870fbf8c68c4256b5ea72c13b2b67e5c4b2c167cb6036a7d371e065595",
+      bloxd_wasm_client: () => "e316433488805d2c497b619a72c7156abb244aa0cbda935575250f61e6eaa7a0",
+      bloxd_wasm_workers: () => "75ca46cf634e7522200aaee11e0b239c751595852561419e0b5d56ef324ede15",
+      bloxd_wasm_models: () => "582077d26572e56e7d3c9e2508b97855fc7be2d66b4c521816999b25488b41f6",
+      bloxd_wasm_webgpu: () => "57b2d91ff87d1aff48dc696717bdcd8d7b7ccb35eb8152b2dde6821631eb8485",
+      bloxd_wasm_webgl: () => "8fe1c74ae90d84f7e5375da766bd11e224e46319ae201902e24cfd85479b9654",
+      bloxd_wasm_webgl1: () => "912866e0401b143afb6a5802dd7ca9929468b4b5719dc50ee5dfea682124d788",
+      bloxd_wasm_replay: () => "55ea8e13478fe8dc94e9e6b85ec53a948345dbe69be24487aad2d226e2922c34",
+      bloxd_wasm_recorder: () => "cdc35545851eb7158cd0db0608dd14827d974fac57bfd0ad96ea36b6da1285d3",
+      bloxd_wasm_anim: () => "28862d2ce78c0e16fd17d8ffad415700c021be7f74cdf5781334f547f3d9dd28",
+      bloxd_wasm_textures: () => "d457f62bb4b60a6db8d02b7fe0bdfaf67d1383190520ce5b200519f9c93caec7",
+      bloxd_wasm_shader_pack: () => "2a1dce98d16f0b33e67c473e7d2d51459807c035552048d268c09d8e34da63b2"
     };
-    var OU = eU(7771);
+    var ye = Ne(7653);
 
-    function pU(UU, jU) {
-      const eU = Object.prototype.hasOwnProperty.call(FU, UU) ? FU[UU]() : void 0;
-      if (void 0 !== eU) return {
-        sha256: eU,
+    function Ye(ee, Pe) {
+      const Ne = Object.prototype.hasOwnProperty.call(qe, ee) ? qe[ee]() : void 0;
+      if (void 0 !== Ne) return {
+        sha256: Ne,
         onMismatch: () => {
-          (0, OU.r)(UU, jU)
+          (0, ye.n)(ee, Pe)
         },
         onReloaded: () => {
-          (0, OU.r)(UU, "reload")
+          (0, ye.n)(ee, "reload")
         }
       };
-      throw new nU.h(`${UU} has no release digest, so this build refuses it`)
+      throw new Me.e(`${ee} has no release digest, so this build refuses it`)
     }
   },
-  44235: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => qU,
-      f: () => uU,
-      j: () => wU,
-      k: () => TU
+  43803: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Qe,
+      g: () => xe,
+      k: () => se,
+      l: () => le
     });
-    var nU = eU(3479),
-      FU = eU(3470),
-      OU = eU(44241);
-    const pU = new Map;
-    let KU = null;
+    var Me = Ne(3408),
+      qe = Ne(3402),
+      ye = Ne(43811);
+    const Ye = new Map;
+    let te = null;
 
-    function TU(UU) {
-      const jU = UU.url();
-      pU.set(jU.href, {
-        url: jU,
-        replace: !0 === pU.get(jU.href)?.replace
+    function le(ee) {
+      const Pe = ee.url();
+      Ye.set(Pe.href, {
+        url: Pe,
+        replace: !0 === Ye.get(Pe.href)?.replace
       })
     }
 
-    function wU(UU) {
-      const jU = UU.url();
-      (0, OU.g)(jU), pU.set(jU.href, {
-        url: jU,
+    function se(ee) {
+      const Pe = ee.url();
+      (0, ye.i)(Pe), Ye.set(Pe.href, {
+        url: Pe,
         replace: !0
       })
     }
 
-    function qU() {
-      let UU = 0;
+    function Qe() {
+      let ee = 0;
       for (const {
-          url: jU,
-          replace: eU
+          url: Pe,
+          replace: Ne
         }
-        of pU.values())(0, OU.f)(jU, eU) && UU++;
+        of Ye.values())(0, ye.f)(Pe, Ne) && ee++;
       return {
-        due: pU.size - UU,
-        filledBefore: UU
+        due: Ye.size - ee,
+        filledBefore: ee
       }
     }
 
-    function uU() {
-      return KU ??= async function() {
-        const UU = {
+    function xe() {
+      return te ??= async function() {
+        const ee = {
           downloaded: 0,
           failed: 0
         };
-        for (const [eU, {
-            url: KU,
-            replace: TU
-          }] of [...pU])
-          if ((0, OU.f)(KU, TU)) pU.delete(eU);
+        for (const [Ne, {
+            url: te,
+            replace: le
+          }] of [...Ye])
+          if ((0, ye.f)(te, le)) Ye.delete(Ne);
           else {
             try {
-              await (0, FU.x)(KU, {
+              await (0, qe.y)(te, {
                 priority: "low",
-                cache: TU ? "reload" : "default",
+                cache: le ? "reload" : "default",
                 keep: !1
               })
-            } catch (jU) {
-              console.warn(`Bloxd wasm: ${eU} didn't download for the HTTP cache: its next load takes its copy again: ${(0,nU.e)(jU)}`), UU.failed++;
+            } catch (Pe) {
+              console.warn(`Bloxd wasm: ${Ne} didn't download for the HTTP cache: its next load takes its copy again: ${(0,Me.g)(Pe)}`), ee.failed++;
               continue
             }
-            pU.delete(eU), (0, OU.l)(KU, TU), UU.downloaded++
-          } return UU
+            Ye.delete(Ne), (0, ye.q)(te, le), ee.downloaded++
+          } return ee
       }().finally((() => {
-        KU = null
-      })), KU
+        te = null
+      })), te
     }
   },
-  44241: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => uU,
-      f: () => WU,
-      g: () => lU,
-      i: () => AU,
-      l: () => aU
+  43811: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => xe,
+      f: () => he,
+      i: () => Le,
+      m: () => Re,
+      q: () => ue
     });
-    const nU = "bloxd-wasmDownloaded",
-      FU = "bloxd-wasmFilled",
-      OU = 12;
+    const Me = "bloxd-wasmDownloaded",
+      qe = "bloxd-wasmFilled",
+      ye = 12;
 
-    function pU(UU) {
-      return UU.pathname.slice(UU.pathname.lastIndexOf("/") + 1)
+    function Ye(ee) {
+      return ee.pathname.slice(ee.pathname.lastIndexOf("/") + 1)
     }
 
-    function KU(UU) {
+    function te(ee) {
       try {
         if ("undefined" === typeof localStorage) return null;
-        const jU = JSON.parse(localStorage.getItem(UU) ?? "[]");
-        return Array.isArray(jU) ? jU.filter((UU => "string" === typeof UU)) : []
-      } catch (jU) {
-        return console.warn(`Bloxd wasm: the record ${UU} could not be read: taking it as empty`, jU), null
+        const Pe = JSON.parse(localStorage.getItem(ee) ?? "[]");
+        return Array.isArray(Pe) ? Pe.filter((ee => "string" === typeof ee)) : []
+      } catch (Pe) {
+        return console.warn(`Bloxd wasm: the record ${ee} could not be read: taking it as empty`, Pe), null
       }
     }
 
-    function TU(UU, jU, eU) {
+    function le(ee, Pe, Ne) {
       try {
-        localStorage.setItem(UU, JSON.stringify(jU.slice(-OU)))
-      } catch (nU) {
-        console.warn(`Bloxd wasm: ${eU}`, nU)
+        localStorage.setItem(ee, JSON.stringify(Pe.slice(-ye)))
+      } catch (Me) {
+        console.warn(`Bloxd wasm: ${Ne}`, Me)
       }
     }
 
-    function wU(UU, jU) {
-      return UU.filter((UU => UU !== jU))
+    function se(ee, Pe) {
+      return ee.filter((ee => ee !== Pe))
     }
 
-    function qU(UU, jU, eU) {
-      const nU = KU(UU);
-      null !== nU && TU(UU, [...wU(nU, jU), jU], eU)
+    function Qe(ee, Pe, Ne) {
+      const Me = te(ee);
+      null !== Me && le(ee, [...se(Me, Pe), Pe], Ne)
     }
 
-    function uU(UU) {
-      return function(UU, jU) {
-        return KU(UU)?.includes(pU(jU)) ?? !1
-      }(nU, UU)
+    function xe(ee) {
+      return function(ee, Pe) {
+        return te(ee)?.includes(Ye(Pe)) ?? !1
+      }(Me, ee)
     }
 
-    function AU(UU) {
-      qU(nU, pU(UU), `${pU(UU)} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`)
+    function Re(ee) {
+      Qe(Me, Ye(ee), `${Ye(ee)} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`)
     }
 
-    function lU(UU) {
-      const jU = KU(nU),
-        eU = pU(UU);
-      !0 === jU?.includes(eU) && TU(nU, wU(jU, eU), `${eU} could not be dropped from the record of downloads: a later join asks the HTTP cache for it`)
+    function Le(ee) {
+      const Pe = te(Me),
+        Ne = Ye(ee);
+      !0 === Pe?.includes(Ne) && le(Me, se(Pe, Ne), `${Ne} could not be dropped from the record of downloads: a later join asks the HTTP cache for it`)
     }
 
-    function JU(UU, jU) {
-      return jU ? `${pU(UU)}#replace` : pU(UU)
+    function me(ee, Pe) {
+      return Pe ? `${Ye(ee)}#replace` : Ye(ee)
     }
 
-    function WU(UU, jU) {
-      return KU(FU)?.includes(JU(UU, jU)) ?? !1
+    function he(ee, Pe) {
+      return te(qe)?.includes(me(ee, Pe)) ?? !1
     }
 
-    function aU(UU, jU) {
-      qU(FU, JU(UU, jU), `${pU(UU)} could not be recorded as downloaded for the HTTP cache: a later session may download it again`), AU(UU)
+    function ue(ee, Pe) {
+      Qe(qe, me(ee, Pe), `${Ye(ee)} could not be recorded as downloaded for the HTTP cache: a later session may download it again`), Re(ee)
     }
   },
-  44233: (UU, jU, eU) => {
-    eU.d(jU, {
-      f: () => hU,
-      d: () => gU,
-      h: () => VU,
-      j: () => YU
+  43797: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      g: () => we,
+      d: () => ge,
+      i: () => Ee,
+      j: () => Ae
     });
-    var nU = eU(3479),
-      FU = eU(3470),
-      OU = eU(3481),
-      pU = eU(44235),
-      KU = eU(44241),
-      TU = eU(7771);
-    const wU = Reflect.apply,
-      qU = "undefined" === typeof Worker ? void 0 : Worker,
-      uU = qU?.prototype.postMessage,
-      AU = qU?.prototype.terminate,
-      lU = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
-      JU = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
-      WU = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
-      aU = function() {
+    var Me = Ne(3408),
+      qe = Ne(3402),
+      ye = Ne(3412),
+      Ye = Ne(43803),
+      te = Ne(43811),
+      le = Ne(7653);
+    const se = Reflect.apply,
+      Qe = "undefined" === typeof Worker ? void 0 : Worker,
+      xe = Qe?.prototype.postMessage,
+      Re = Qe?.prototype.terminate,
+      Le = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
+      me = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
+      he = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
+      ue = function() {
         try {
-          return (0, TU.g)(qU, "Worker", !0) && (0, TU.g)(uU, "postMessage") && (0, TU.g)(AU, "terminate") && (0, TU.g)(WU, "buffer") && void 0 !== lU && void 0 !== JU
+          return (0, le.i)(Qe, "Worker", !0) && (0, le.i)(xe, "postMessage") && (0, le.i)(Re, "terminate") && (0, le.i)(he, "buffer") && void 0 !== Le && void 0 !== me
         } catch {
           return !1
         }
       }();
-    let zU = !1;
+    let He = !1;
 
-    function fU() {
-      return aU && !zU
+    function Xe() {
+      return ue && !He
     }
-    class tU {
+    class de {
       worker = null;
       failed = !1;
       constructor() {
-        if (fU()) try {
-          this.worker = DU(), wU(lU, this.worker, ["error", () => {
+        if (Xe()) try {
+          this.worker = Fe(), se(Le, this.worker, ["error", () => {
             this.failed = !0
           }])
         } catch {
@@ -568,125 +568,125 @@ export const modules = {
         }
       }
       take() {
-        const UU = this.worker;
-        if (this.worker = null, null !== UU && this.failed) throw wU(AU, UU, []), new Error("it did not run");
-        return UU
+        const ee = this.worker;
+        if (this.worker = null, null !== ee && this.failed) throw se(Re, ee, []), new Error("it did not run");
+        return ee
       }
       stop() {
-        const UU = this.worker;
-        this.worker = null, null !== UU && wU(AU, UU, [])
+        const ee = this.worker;
+        this.worker = null, null !== ee && se(Re, ee, [])
       }
     }
-    class HU {
+    class Ve {
       decoded;
       worker;
       reject;
-      constructor(UU, jU, eU, pU, KU) {
+      constructor(ee, Pe, Ne, Ye, te) {
         try {
-          this.worker = KU?.take() ?? DU()
-        } catch (qU) {
-          throw zU = !0, new Error(`The zstd decoder's worker did not start: ${(0,nU.e)(qU)}`)
+          this.worker = te?.take() ?? Fe()
+        } catch (Qe) {
+          throw He = !0, new Error(`The zstd decoder's worker did not start: ${(0,Me.g)(Qe)}`)
         }
-        const TU = this.worker;
-        this.decoded = (0, OU.l)(((jU, OU) => {
-          this.reject = OU;
-          const KU = (UU, jU) => {
-            wU(lU, TU, [UU, jU])
+        const le = this.worker;
+        this.decoded = (0, ye.i)(((Pe, ye) => {
+          this.reject = ye;
+          const te = (ee, Pe) => {
+            se(Le, le, [ee, Pe])
           };
-          KU("message", (UU => {
-            pU();
+          te("message", (ee => {
+            Ye();
             try {
-              const OU = wU(JU, UU, []);
-              if (!0 === OU) jU();
+              const ye = se(me, ee, []);
+              if (!0 === ye) Pe();
               else {
-                if ("string" === typeof OU) throw OU.startsWith(nU.d) && (zU = !0), new Error(OU);
-                eU(OU, wU(FU.l, OU, []))
+                if ("string" === typeof ye) throw ye.startsWith(Me.c) && (He = !0), new Error(ye);
+                Ne(ye, se(qe.j, ye, []))
               }
-            } catch (qU) {
-              OU(qU)
+            } catch (Qe) {
+              ye(Qe)
             }
-          })), KU("error", (() => {
-            zU = !0, OU(new Error("The zstd decoder's worker did not run"))
-          })), KU("messageerror", (() => {
-            OU(new Error(`${UU}'s decoder sent a piece that could not be read`))
+          })), te("error", (() => {
+            He = !0, ye(new Error("The zstd decoder's worker did not run"))
+          })), te("messageerror", (() => {
+            ye(new Error(`${ee}'s decoder sent a piece that could not be read`))
           }))
-        })), (0, FU.M)(this.decoded), wU(uU, TU, [
-          [UU, jU]
+        })), (0, qe.H)(this.decoded), se(xe, le, [
+          [ee, Pe]
         ])
       }
-      push(UU) {
-        wU(uU, this.worker, [UU, [wU(WU, UU, [])]])
+      push(ee) {
+        se(xe, this.worker, [ee, [se(he, ee, [])]])
       }
       end() {
-        wU(uU, this.worker, [null])
+        se(xe, this.worker, [null])
       }
       markWorkerFailed() {
-        zU = !0
+        He = !0
       }
-      fail(UU) {
-        this.reject(UU), this.terminate()
+      fail(ee) {
+        this.reject(ee), this.terminate()
       }
       terminate() {
-        wU(AU, this.worker, [])
+        se(Re, this.worker, [])
       }
     }
 
-    function DU() {
-      if (globalThis.Worker !== qU) throw new Error("Worker is not the one the page loaded with");
-      return new Worker(new URL(eU.p + eU.u(97), eU.b), {
+    function Fe() {
+      if (globalThis.Worker !== Qe) throw new Error("Worker is not the one the page loaded with");
+      return new Worker(new URL(Ne.p + Ne.u(97), Ne.b), {
         name: "wasmZstdDecoder",
         type: "module"
       })
     }
-    const RU = Reflect.apply,
-      LU = ArrayBuffer,
-      SU = "undefined" === typeof Response ? void 0 : Response,
-      cU = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
-      NU = function() {
-        let UU;
-        void 0 !== cU && new cU({
+    const Se = Reflect.apply,
+      Ze = ArrayBuffer,
+      je = "undefined" === typeof Response ? void 0 : Response,
+      Ke = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
+      ze = function() {
+        let ee;
+        void 0 !== Ke && new Ke({
           __proto__: null,
-          start(jU) {
+          start(Pe) {
             const {
-              enqueue: eU,
-              close: nU,
-              error: FU
-            } = Object.getPrototypeOf(jU);
-            UU = {
-              enqueue: eU,
-              close: nU,
-              error: FU
+              enqueue: Ne,
+              close: Me,
+              error: qe
+            } = Object.getPrototypeOf(Pe);
+            ee = {
+              enqueue: Ne,
+              close: Me,
+              error: qe
             }
           }
         }, {
           __proto__: null
         });
-        return UU
+        return ee
       }(),
-      XU = function() {
+      We = function() {
         try {
-          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== NU && (0, TU.g)(SU, "Response", !0) && (0, TU.g)(cU, "ReadableStream", !0) && (0, TU.g)(NU.enqueue, "enqueue") && (0, TU.g)(NU.close, "close") && (0, TU.g)(NU.error, "error") && (0, TU.g)(FU.U, "body") && (0, TU.g)(FU.D, "getReader") && (0, TU.g)(FU.Q, "read")
+          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== ze && (0, le.i)(je, "Response", !0) && (0, le.i)(Ke, "ReadableStream", !0) && (0, le.i)(ze.enqueue, "enqueue") && (0, le.i)(ze.close, "close") && (0, le.i)(ze.error, "error") && (0, le.i)(qe.O, "body") && (0, le.i)(qe.C, "getReader") && (0, le.i)(qe.L, "read")
         } catch {
           return !1
         }
       }();
-    async function oU(UU, jU, eU, pU, KU, TU, wU) {
-      const qU = new LU(jU),
+    async function ke(ee, Pe, Ne, Ye, te, le, se) {
+      const Qe = new Ze(Pe),
         {
-          controller: uU,
-          compiled: AU
-        } = function(UU) {
+          controller: xe,
+          compiled: Re
+        } = function(ee) {
           try {
-            let UU;
-            const jU = new cU({
+            let ee;
+            const Pe = new Ke({
                 __proto__: null,
-                start(jU) {
-                  UU = jU
+                start(Pe) {
+                  ee = Pe
                 }
               }, {
                 __proto__: null
               }),
-              eU = new SU(jU, {
+              Ne = new je(Pe, {
                 __proto__: null,
                 headers: {
                   __proto__: null,
@@ -694,233 +694,233 @@ export const modules = {
                 }
               });
             return {
-              controller: UU,
-              compiled: (0, FU.M)((0, FU.p)((0, FU.$)(eU)))
+              controller: ee,
+              compiled: (0, qe.H)((0, qe.n)((0, qe.Y)(Ne)))
             }
-          } catch (jU) {
-            throw new Error(`${UU} could not be streamed into a compile: ${(0,nU.e)(jU)}`)
+          } catch (Pe) {
+            throw new Error(`${ee} could not be streamed into a compile: ${(0,Me.g)(Pe)}`)
           }
-        }(UU),
+        }(ee),
         {
-          enqueue: lU,
-          close: JU,
-          error: WU
-        } = NU,
-        aU = UU => {
+          enqueue: Le,
+          close: me,
+          error: he
+        } = ze,
+        ue = ee => {
           try {
-            RU(WU, uU, [UU])
+            Se(he, xe, [ee])
           } catch {}
         };
-      let zU = 0;
-      const fU = (eU, nU) => {
-        if (zU + nU > jU) throw new Error(`${UU} decoded past its module's ${jU} bytes`);
-        RU(FU.V, new FU.i(qU), [new FU.i(eU), zU]);
+      let He = 0;
+      const Xe = (Ne, Me) => {
+        if (He + Me > Pe) throw new Error(`${ee} decoded past its module's ${Pe} bytes`);
+        Se(qe.S, new qe.f(Qe), [new qe.f(Ne), He]);
         try {
-          RU(lU, uU, [new FU.i(qU, zU, nU)])
+          Se(Le, xe, [new qe.f(Qe, He, Me)])
         } catch {}
-        zU += nU
+        He += Me
       };
-      let tU, DU;
+      let de, Fe;
       try {
-        tU = new HU(UU, jU, fU, pU, wU)
-      } catch (ZU) {
-        throw aU(ZU), ZU
+        de = new Ve(ee, Pe, Xe, Ye, se)
+      } catch (ve) {
+        throw ue(ve), ve
       }
-      const XU = UU => {
-        tU.fail(UU), void 0 !== DU && EU(DU)
+      const We = ee => {
+        de.fail(ee), void 0 !== Fe && De(Fe)
       };
-      let oU = !1;
-      eU.addEventListener("abort", (() => {
-        oU && tU.markWorkerFailed(), XU(new Error(`${UU} stalled`))
+      let ke = !1;
+      Ne.addEventListener("abort", (() => {
+        ke && de.markWorkerFailed(), We(new Error(`${ee} stalled`))
       }), {
         once: !0
-      }), (0, OU.r)(AU, (() => {}), XU);
+      }), (0, ye.t)(Re, (() => {}), We);
       try {
-        let TU;
+        let le;
         try {
-          TU = await fetch(UU, {
-            signal: eU
+          le = await fetch(ee, {
+            signal: Ne
           })
-        } catch (ZU) {
-          throw new Error(`Fetching ${UU} failed: ${(0,nU.e)(ZU)}`)
+        } catch (ve) {
+          throw new Error(`Fetching ${ee} failed: ${(0,Me.g)(ve)}`)
         }
         const {
-          ok: wU,
-          status: qU,
-          body: uU
-        } = function(UU, jU) {
+          ok: se,
+          status: Qe,
+          body: xe
+        } = function(ee, Pe) {
           try {
             const {
-              ok: UU,
-              status: eU
-            } = jU;
+              ok: ee,
+              status: Ne
+            } = Pe;
             return {
-              ok: UU,
-              status: eU,
-              body: RU(FU.U, jU, [])
+              ok: ee,
+              status: Ne,
+              body: Se(qe.O, Pe, [])
             }
           } catch {
-            throw new Error(`${UU} came in a response a page script made`)
+            throw new Error(`${ee} came in a response a page script made`)
           }
-        }(UU, TU);
-        if (!wU) throw new Error(`Fetching ${UU} failed: HTTP ${qU}`);
-        pU();
-        const AU = RU(FU.D, uU, []);
-        DU = AU;
-        const lU = () => {
-          EU(AU)
+        }(ee, le);
+        if (!se) throw new Error(`Fetching ${ee} failed: HTTP ${Qe}`);
+        Ye();
+        const Re = Se(qe.C, xe, []);
+        Fe = Re;
+        const Le = () => {
+          De(Re)
         };
-        for ((0, OU.r)(tU.decoded, lU, lU);;) {
-          let jU;
+        for ((0, ye.t)(de.decoded, Le, Le);;) {
+          let Pe;
           try {
-            jU = await RU(FU.Q, AU, [])
-          } catch (ZU) {
-            throw new Error(`Downloading ${UU} failed: ${(0,nU.e)(ZU)}`)
+            Pe = await Se(qe.L, Re, [])
+          } catch (ve) {
+            throw new Error(`Downloading ${ee} failed: ${(0,Me.g)(ve)}`)
           }
-          if (jU.done) break;
-          pU(), tU.push(jU.value)
+          if (Pe.done) break;
+          Ye(), de.push(Pe.value)
         }
-        if (oU = !0, tU.end(), await tU.decoded, KU(), zU !== jU) throw new Error(`${UU} ended before its module did`)
-      } catch (ZU) {
-        throw aU(ZU), XU(ZU), ZU
+        if (ke = !0, de.end(), await de.decoded, te(), He !== Pe) throw new Error(`${ee} ended before its module did`)
+      } catch (ve) {
+        throw ue(ve), We(ve), ve
       }
-      tU.terminate();
+      de.terminate();
       try {
-        RU(JU, uU, [])
+        Se(me, xe, [])
       } catch {}
-      const BU = await AU;
-      return void 0 !== TU && await (0, FU.n)(UU, new FU.i(qU), {
-        sha256: TU.sha256,
+      const Je = await Re;
+      return void 0 !== le && await (0, qe.k)(ee, new qe.f(Qe), {
+        sha256: le.sha256,
         onMismatch: () => {}
-      }), BU
+      }), Je
     }
 
-    function EU(UU) {
+    function De(ee) {
       try {
-        (0, FU.M)(UU.cancel())
+        (0, qe.H)(ee.cancel())
       } catch {}
     }
-    const BU = ".zst.bin",
-      ZU = 1e3;
-    let rU = !1;
+    const Je = ".zst.bin",
+      ve = 1e3;
+    let pe = !1;
 
-    function YU() {
-      rU = !0
+    function Ae() {
+      pe = !0
     }
-    let IU = null;
+    let ne = null;
 
-    function GU(UU) {
-      return IU ??= function() {
-        const UU = new Map,
-          jU = "bloxd_wasm_webgpu:6122630,bloxd_wasm_webgl:6594386,bloxd_wasm_webgl1:5305896,bloxd_wasm_workers:222745,bloxd_wasm_models:479530,bloxd_wasm_client:3889548";
-        for (const eU of jU?.split(",") ?? []) {
-          const [jU = "", nU] = eU.split(":"), FU = Number(nU);
-          Number.isInteger(FU) && FU > 0 && UU.set(jU, FU)
+    function Ue(ee) {
+      return ne ??= function() {
+        const ee = new Map,
+          Pe = "bloxd_wasm_webgpu:6132461,bloxd_wasm_webgl:6605639,bloxd_wasm_webgl1:5321678,bloxd_wasm_workers:222745,bloxd_wasm_models:479536,bloxd_wasm_client:3895983";
+        for (const Ne of Pe?.split(",") ?? []) {
+          const [Pe = "", Me] = Ne.split(":"), qe = Number(Me);
+          Number.isInteger(qe) && qe > 0 && ee.set(Pe, qe)
         }
-        return UU
-      }(), IU.get(UU)
+        return ee
+      }(), ne.get(ee)
     }
-    async function hU(UU, jU) {
-      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const TU = GU(UU.name);
-      if (void 0 === TU) return iU(await gU(UU, jU, eU), "cold-wasm");
-      const wU = XU && !rU ? new tU : null;
-      let qU;
+    async function we(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const le = Ue(ee.name);
+      if (void 0 === le) return oe(await ge(ee, Pe, Ne), "cold-wasm");
+      const se = We && !pe ? new de : null;
+      let Qe;
       try {
-        if ((0, KU.e)(UU.url()) && await async function(UU) {
-            const jU = new AbortController;
-            let eU;
-            const nU = (0, OU.l)((UU => {
-              eU = setTimeout((() => {
-                jU.abort(), UU(null)
-              }), ZU)
+        if ((0, te.c)(ee.url()) && await async function(ee) {
+            const Pe = new AbortController;
+            let Ne;
+            const Me = (0, ye.i)((ee => {
+              Ne = setTimeout((() => {
+                Pe.abort(), ee(null)
+              }), ve)
             }));
             try {
-              const eU = fetch(UU.href, {
+              const Ne = fetch(ee.href, {
                   cache: "only-if-cached",
                   mode: "same-origin",
-                  signal: jU.signal
+                  signal: Pe.signal
                 }),
-                pU = await (0, OU.q)([eU, nU]);
-              return !!pU?.ok && ((0, FU.M)(pU.body.cancel()), !0)
+                Ye = await (0, ye.r)([Ne, Me]);
+              return !!Ye?.ok && ((0, qe.H)(Ye.body.cancel()), !0)
             } catch {
               return !1
             } finally {
-              clearTimeout(eU)
+              clearTimeout(Ne)
             }
-          }(UU.url())) return wU?.stop(), await async function(UU, jU, eU, FU) {
-          let OU = !1;
-          const KU = eU && {
-            sha256: eU.sha256,
+          }(ee.url())) return se?.stop(), await async function(ee, Pe, Ne, qe) {
+          let ye = !1;
+          const te = Ne && {
+            sha256: Ne.sha256,
             onMismatch: () => {
-              OU = !0
+              ye = !0
             }
           };
           try {
-            return iU(await gU(UU, KU, {
-              ...FU,
+            return oe(await ge(ee, te, {
+              ...qe,
               reloadOnMismatch: !1
             }), "warm")
-          } catch (TU) {
-            const KU = await QU(UU, jU, eU, null);
-            if (null === KU) {
-              if (!OU) throw TU;
-              console.warn(`${(0,nU.e)(TU)}: downloading it again past the HTTP cache`);
-              const jU = await gU(UU, eU, {
-                ...FU,
+          } catch (le) {
+            const te = await Ge(ee, Pe, Ne, null);
+            if (null === te) {
+              if (!ye) throw le;
+              console.warn(`${(0,Me.g)(le)}: downloading it again past the HTTP cache`);
+              const Pe = await ge(ee, Ne, {
+                ...qe,
                 reload: !0
               });
-              return eU?.onReloaded?.(), iU(jU, "warm-reloaded")
+              return Ne?.onReloaded?.(), oe(Pe, "warm-reloaded")
             }
-            return console.warn(`${UU.url().href} from the HTTP cache failed: ${(0,nU.e)(TU)}: loaded its copy instead`), (0, pU.j)(UU), iU(KU, OU ? "warm-refused" : "warm-broken")
+            return console.warn(`${ee.url().href} from the HTTP cache failed: ${(0,Me.g)(le)}: loaded its copy instead`), (0, Ye.k)(ee), oe(te, ye ? "warm-refused" : "warm-broken")
           }
-        }(UU, TU, jU, eU);
-        qU = await QU(UU, TU, jU, wU)
+        }(ee, le, Pe, Ne);
+        Qe = await Ge(ee, le, Pe, se)
       } finally {
-        wU?.stop()
+        se?.stop()
       }
-      return null !== qU ? ((0, pU.k)(UU), iU(qU, "cold-worker")) : iU(await gU(UU, jU, eU), "cold-wasm")
+      return null !== Qe ? ((0, Ye.l)(ee), oe(Qe, "cold-worker")) : oe(await ge(ee, Pe, Ne), "cold-wasm")
     }
-    async function VU(UU) {
-      const jU = UU.url(),
-        eU = void 0 !== GU(UU.name);
-      eU && (0, KU.e)(jU) || await (0, FU.x)((eU ? yU(UU) : null) ?? jU, {
+    async function Ee(ee) {
+      const Pe = ee.url(),
+        Ne = void 0 !== Ue(ee.name);
+      Ne && (0, te.c)(Pe) || await (0, qe.y)((Ne ? Te(ee) : null) ?? Pe, {
         priority: "low",
         keep: !1
       })
     }
 
-    function yU(UU) {
-      return !rU && XU && fU() ? `${UU.url().href}${BU}` : null
+    function Te(ee) {
+      return !pe && We && Xe() ? `${ee.url().href}${Je}` : null
     }
 
-    function iU(UU, jU) {
+    function oe(ee, Pe) {
       return {
         __proto__: null,
-        module: UU,
-        path: jU
+        module: ee,
+        path: Pe
       }
     }
 
-    function gU(UU, jU, eU) {
-      return void 0 === GU(UU.name) ? (0, FU.w)(UU.url(), jU, eU) : (0, FU.w)(UU.url(), jU, {
-        ...eU,
+    function ge(ee, Pe, Ne) {
+      return void 0 === Ue(ee.name) ? (0, qe.v)(ee.url(), Pe, Ne) : (0, qe.v)(ee.url(), Pe, {
+        ...Ne,
         hideThen: !0,
         onDownloaded: () => {
-          (0, KU.i)(UU.url()), eU.onDownloaded?.()
+          (0, te.m)(ee.url()), Ne.onDownloaded?.()
         }
       })
     }
-    async function QU(UU, jU, eU, OU) {
-      const pU = yU(UU);
-      if (null === pU) return null;
+    async function Ge(ee, Pe, Ne, ye) {
+      const Ye = Te(ee);
+      if (null === Ye) return null;
       try {
-        return await (0, FU.Y)(pU, ((UU, nU, FU) => oU(pU, jU, UU, nU, FU, eU, OU)))
-      } catch (KU) {
-        return console.warn(`${(0,nU.e)(KU)}: loading ${UU.url().href} instead`), null
+        return await (0, qe.W)(Ye, ((ee, Me, qe) => ke(Ye, Pe, ee, Me, qe, Ne, ye)))
+      } catch (te) {
+        return console.warn(`${(0,Me.g)(te)}: loading ${ee.url().href} instead`), null
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

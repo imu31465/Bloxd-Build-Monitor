@@ -1,18 +1,18 @@
 export const id = 107;
 export const ids = [107];
 export const modules = {
-  10117: (UU, jU, eU) => {
-    if (eU.d(jU, {
-        e: () => TU,
-        f: () => FU,
-        h: () => pU,
-        l: () => OU,
-        o: () => DU,
-        r: () => zU
-      }), 57 == eU.j) var nU = eU(10123);
-    const FU = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
-      OU = ["Blade", "Guard", "Handle"],
-      pU = {
+  9917: (ee, Pe, Ne) => {
+    if (Ne.d(Pe, {
+        c: () => le,
+        e: () => qe,
+        g: () => Ye,
+        k: () => ye,
+        m: () => Fe,
+        p: () => He
+      }), 57 == Ne.j) var Me = Ne(9924);
+    const qe = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
+      ye = ["Blade", "Guard", "Handle"],
+      Ye = {
         Wood: {
           material: "Wood",
           baseSword: "Wood Sword",
@@ -131,59 +131,59 @@ export const modules = {
           handleReach: .5
         }
       },
-      KU = 4,
-      TU = "Coal",
-      wU = {
+      te = 4,
+      le = "Coal",
+      se = {
         Blade: 1,
         Guard: .6,
         Handle: .4
       },
-      qU = 1.15,
-      uU = 1.35,
-      AU = .06,
-      lU = {
+      Qe = 1.15,
+      xe = 1.35,
+      Re = .06,
+      Le = {
         defence: {
           name: "Bulwark",
           amount: .06,
-          describe: UU => `${SU(.06*UU)} less damage taken`
+          describe: ee => `${je(.06*ee)} less damage taken`
         },
         coins: {
           name: "Midas",
           amount: 4,
-          describe: UU => `Mobs you slay drop ${Math.round(4*UU)}+ extra coins`
+          describe: ee => `Mobs you slay drop ${Math.round(4*ee)}+ extra coins`
         },
         crit: {
           name: "Keen Edge",
           chance: .12,
           amount: .6,
-          describe: UU => `${SU(.12*UU)} chance to strike for +60% damage`
+          describe: ee => `${je(.12*ee)} chance to strike for +60% damage`
         },
         bossBane: {
           name: "Bossbane",
           amount: .2,
-          describe: UU => `+${SU(.2*UU)} damage to bosses`
+          describe: ee => `+${je(.2*ee)} damage to bosses`
         },
         firePool: {
           name: "Magma Pool",
           chance: .15,
           amount: .12,
           cooldownMs: 3e3,
-          describe: UU => `${SU(.15*UU)} chance to leave a fire pool under the mob that burns for 3s`
+          describe: ee => `${je(.15*ee)} chance to leave a fire pool under the mob that burns for 3s`
         },
         lifesteal: {
           name: "Bloodthirst",
           amount: .06,
-          describe: UU => `Heal ${SU(.06*UU)} of the damage you deal`
+          describe: ee => `Heal ${je(.06*ee)} of the damage you deal`
         },
         starfall: {
           name: "Starfall",
           chance: .1,
           amount: .6,
           cooldownMs: 4e3,
-          describe: UU => `${SU(.1*UU)} chance to call a falling star that hits nearby mobs and slows them`
+          describe: ee => `${je(.1*ee)} chance to call a falling star that hits nearby mobs and slows them`
         }
       },
-      JU = {
+      me = {
         eclipseField: {
           name: "Eclipse Field",
           description: "Right-click: slow every mob within 6 blocks for 3s",
@@ -225,120 +225,120 @@ export const modules = {
           cooldownMs: 25e3
         }
       },
-      WU = 57 == eU.j ? nU.e : null,
-      aU = "skyblock:forged:";
+      he = 57 == Ne.j ? Me.e : null,
+      ue = "skyblock:forged:";
 
-    function zU(UU, jU) {
-      return `${UU} ${jU}`
+    function He(ee, Pe) {
+      return `${ee} ${Pe}`
     }
-    FU.flatMap((UU => OU.map((jU => zU(UU, jU)))));
+    qe.flatMap((ee => ye.map((Pe => He(ee, Pe)))));
 
-    function fU(UU) {
+    function Xe(ee) {
       let {
-        blade: jU,
-        guard: eU,
-        handle: nU
-      } = UU;
-      return `${aU}${jU.toLowerCase()}-${eU.toLowerCase()}-${nU.toLowerCase()}`
+        blade: Pe,
+        guard: Ne,
+        handle: Me
+      } = ee;
+      return `${ue}${Pe.toLowerCase()}-${Ne.toLowerCase()}-${Me.toLowerCase()}`
     }
 
-    function tU(UU) {
-      if (! function(UU) {
-          return "string" === typeof UU && UU.startsWith(aU)
-        }(UU)) return null;
-      const jU = UU.slice(aU.length).split("-").map((UU => FU.find((jU => jU.toLowerCase() === UU))));
-      return 3 !== jU.length || jU.includes(void 0) ? null : {
-        blade: jU[0],
-        guard: jU[1],
-        handle: jU[2]
+    function de(ee) {
+      if (! function(ee) {
+          return "string" === typeof ee && ee.startsWith(ue)
+        }(ee)) return null;
+      const Pe = ee.slice(ue.length).split("-").map((ee => qe.find((Pe => Pe.toLowerCase() === ee))));
+      return 3 !== Pe.length || Pe.includes(void 0) ? null : {
+        blade: Pe[0],
+        guard: Pe[1],
+        handle: Pe[2]
       }
     }
-    const HU = new Map;
+    const Ve = new Map;
 
-    function DU(UU) {
-      var jU;
-      let eU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : WU;
-      const nU = "string" === typeof UU ? tU(UU) : UU;
-      if (null === nU) return null;
-      const FU = fU(nU),
-        TU = eU === WU ? HU.get(FU) : void 0;
-      if (void 0 !== TU) return TU;
-      const aU = function(UU, jU) {
-        var eU, nU, FU, TU, WU, aU, zU, tU, HU;
+    function Fe(ee) {
+      var Pe;
+      let Ne = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : he;
+      const Me = "string" === typeof ee ? de(ee) : ee;
+      if (null === Me) return null;
+      const qe = Xe(Me),
+        le = Ne === he ? Ve.get(qe) : void 0;
+      if (void 0 !== le) return le;
+      const ue = function(ee, Pe) {
+        var Ne, Me, qe, le, he, ue, He, de, Ve;
         const {
-          blade: DU,
-          guard: NU,
-          handle: XU
-        } = UU, oU = pU, EU = DU === NU && NU === XU, BU = LU((1 + oU[DU].bladeDamage) * (EU ? 1 + AU : 1)), ZU = null !== (eU = jU.damageMultiplier) && void 0 !== eU ? eU : BU, rU = null !== (nU = jU.cooldownMultiplier) && void 0 !== nU ? nU : oU[XU].handleCooldown, YU = null !== (FU = jU.knockbackMultiplier) && void 0 !== FU ? FU : LU(1 + oU[XU].handleKnockback), IU = null !== (TU = jU.reachBonus) && void 0 !== TU ? TU : oU[XU].handleReach, GU = null !== (WU = jU.damageReduction) && void 0 !== WU ? WU : oU[NU].guardReduction, hU = null !== (aU = jU.traits) && void 0 !== aU ? aU : function(UU) {
-          const jU = {},
-            eU = {};
-          for (const KU of OU) {
-            var nU, FU;
-            const OU = pU[RU(UU, KU)].trait;
-            null !== OU && (jU[OU] = (null !== (nU = jU[OU]) && void 0 !== nU ? nU : 0) + wU[KU], eU[OU] = (null !== (FU = eU[OU]) && void 0 !== FU ? FU : 0) + 1)
+          blade: Fe,
+          guard: ze,
+          handle: We
+        } = ee, ke = Ye, De = Fe === ze && ze === We, Je = Ze((1 + ke[Fe].bladeDamage) * (De ? 1 + Re : 1)), ve = null !== (Ne = Pe.damageMultiplier) && void 0 !== Ne ? Ne : Je, pe = null !== (Me = Pe.cooldownMultiplier) && void 0 !== Me ? Me : ke[We].handleCooldown, Ae = null !== (qe = Pe.knockbackMultiplier) && void 0 !== qe ? qe : Ze(1 + ke[We].handleKnockback), ne = null !== (le = Pe.reachBonus) && void 0 !== le ? le : ke[We].handleReach, Ue = null !== (he = Pe.damageReduction) && void 0 !== he ? he : ke[ze].guardReduction, we = null !== (ue = Pe.traits) && void 0 !== ue ? ue : function(ee) {
+          const Pe = {},
+            Ne = {};
+          for (const te of ye) {
+            var Me, qe;
+            const ye = Ye[Se(ee, te)].trait;
+            null !== ye && (Pe[ye] = (null !== (Me = Pe[ye]) && void 0 !== Me ? Me : 0) + se[te], Ne[ye] = (null !== (qe = Ne[ye]) && void 0 !== qe ? qe : 0) + 1)
           }
-          for (const OU of Object.keys(jU)) {
-            const UU = 3 === eU[OU] ? uU : 2 === eU[OU] ? qU : 1;
-            jU[OU] = LU(jU[OU] * UU)
+          for (const ye of Object.keys(Pe)) {
+            const ee = 3 === Ne[ye] ? xe : 2 === Ne[ye] ? Qe : 1;
+            Pe[ye] = Ze(Pe[ye] * ee)
           }
-          return jU
-        }(UU), VU = null !== (zU = jU.ability) && void 0 !== zU ? zU : null, yU = void 0 !== jU.name, iU = null !== (tU = jU.name) && void 0 !== tU ? tU : EU ? `Pure ${DU} Sword` : `${oU[NU].epithet} ${DU} Sword`, gU = null !== (HU = jU.lore) && void 0 !== HU ? HU : `Forged by the Forge Mother from a ${DU.toLowerCase()} blade, ${NU.toLowerCase()} guard and ${XU.toLowerCase()} handle.`, QU = function(UU) {
+          return Pe
+        }(ee), Ee = null !== (He = Pe.ability) && void 0 !== He ? He : null, Te = void 0 !== Pe.name, oe = null !== (de = Pe.name) && void 0 !== de ? de : De ? `Pure ${Fe} Sword` : `${ke[ze].epithet} ${Fe} Sword`, ge = null !== (Ve = Pe.lore) && void 0 !== Ve ? Ve : `Forged by the Forge Mother from a ${Fe.toLowerCase()} blade, ${ze.toLowerCase()} guard and ${We.toLowerCase()} handle.`, Ge = function(ee) {
           let {
-            blade: jU,
-            guard: eU,
-            handle: nU
-          } = UU;
-          const FU = pU;
-          return KU * (FU[jU].value + FU[eU].value + FU[nU].value)
-        }(UU), CU = oU[DU].value + oU[NU].value + oU[XU].value, mU = yU ? "Tier 5" : CU <= 4 ? "Tier 1" : CU <= 8 ? "Tier 2" : CU <= 14 ? "Tier 3" : CU <= 22 ? "Tier 4" : "Tier 5", kU = [];
-        1 !== ZU && kU.push(`${cU(ZU-1)} damage`);
-        1 !== rU && kU.push(`${SU(1/rU-1)} faster strikes`);
-        1 !== YU && kU.push(`${cU(YU-1)} knockback`);
-        IU > 0 && kU.push(`+${IU} reach`);
-        GU > 0 && kU.push(`${SU(GU)} less damage taken while held`);
-        const sU = [];
-        for (const OU of Object.keys(hU)) sU.push(`${lU[OU].name}: ${lU[OU].describe(hU[OU])}`);
-        null !== VU && sU.push(`${JU[VU].name}: ${JU[VU].description}`);
-        return kU.push(...sU), {
-          id: fU(UU),
-          parts: UU,
-          baseSword: oU[DU].baseSword,
-          displayName: iU,
-          lore: gU,
-          properties: kU,
-          effects: sU,
-          named: yU,
-          damageMultiplier: ZU,
-          cooldownMultiplier: rU,
-          knockbackMultiplier: YU,
-          reachBonus: IU,
-          damageReduction: GU,
-          traits: hU,
-          ability: VU,
-          coalCost: QU,
-          enchantmentTier: mU,
-          powerMultiplier: LU(ZU / rU)
+            blade: Pe,
+            guard: Ne,
+            handle: Me
+          } = ee;
+          const qe = Ye;
+          return te * (qe[Pe].value + qe[Ne].value + qe[Me].value)
+        }(ee), re = ke[Fe].value + ke[ze].value + ke[We].value, Be = Te ? "Tier 5" : re <= 4 ? "Tier 1" : re <= 8 ? "Tier 2" : re <= 14 ? "Tier 3" : re <= 22 ? "Tier 4" : "Tier 5", Ce = [];
+        1 !== ve && Ce.push(`${Ke(ve-1)} damage`);
+        1 !== pe && Ce.push(`${je(1/pe-1)} faster strikes`);
+        1 !== Ae && Ce.push(`${Ke(Ae-1)} knockback`);
+        ne > 0 && Ce.push(`+${ne} reach`);
+        Ue > 0 && Ce.push(`${je(Ue)} less damage taken while held`);
+        const fe = [];
+        for (const ye of Object.keys(we)) fe.push(`${Le[ye].name}: ${Le[ye].describe(we[ye])}`);
+        null !== Ee && fe.push(`${me[Ee].name}: ${me[Ee].description}`);
+        return Ce.push(...fe), {
+          id: Xe(ee),
+          parts: ee,
+          baseSword: ke[Fe].baseSword,
+          displayName: oe,
+          lore: ge,
+          properties: Ce,
+          effects: fe,
+          named: Te,
+          damageMultiplier: ve,
+          cooldownMultiplier: pe,
+          knockbackMultiplier: Ae,
+          reachBonus: ne,
+          damageReduction: Ue,
+          traits: we,
+          ability: Ee,
+          coalCost: Ge,
+          enchantmentTier: Be,
+          powerMultiplier: Ze(ve / pe)
         }
-      }(nU, null !== (jU = eU[FU]) && void 0 !== jU ? jU : {});
-      return eU === WU && HU.set(FU, aU), aU
+      }(Me, null !== (Pe = Ne[qe]) && void 0 !== Pe ? Pe : {});
+      return Ne === he && Ve.set(qe, ue), ue
     }
 
-    function RU(UU, jU) {
-      return "Blade" === jU ? UU.blade : "Guard" === jU ? UU.guard : UU.handle
+    function Se(ee, Pe) {
+      return "Blade" === Pe ? ee.blade : "Guard" === Pe ? ee.guard : ee.handle
     }
 
-    function LU(UU) {
-      return Math.round(100 * UU) / 100
+    function Ze(ee) {
+      return Math.round(100 * ee) / 100
     }
 
-    function SU(UU) {
-      return `${Math.round(100*UU)}%`
+    function je(ee) {
+      return `${Math.round(100*ee)}%`
     }
 
-    function cU(UU) {
-      return `${UU>=0?"+":""}${SU(UU)}`
+    function Ke(ee) {
+      return `${ee>=0?"+":""}${je(ee)}`
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

@@ -1,11 +1,11 @@
 export const id = 168;
 export const ids = [168];
 export const modules = {
-  9770: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => nU
+  9564: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Me
     });
-    const nU = {
+    const Me = {
       canChange: !0,
       blockReach: 6,
       ezBridging: !0,
@@ -129,6 +129,7 @@ export const modules = {
       groundFrictionScale: 1,
       airAccScale: 1,
       airMomentumConservation: !1,
+      airKeepsSurfaceVelocity: !1,
       gravityMultiplier: 1,
       bounciness: 0,
       canClimbWalls: !1,
@@ -168,7 +169,7 @@ export const modules = {
       _health: null,
       _tasks: null,
       _availableLeaderboards: null,
-      _shopVersion: eU(2723).e,
+      _shopVersion: Ne(2681).d,
       _canSeeWorldCode: !1,
       _pendingSpawn: null,
       _totalMaxHealth: null,
@@ -178,39 +179,39 @@ export const modules = {
       customButtons: null
     }
   },
-  9768: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => pU,
-      f: () => FU,
-      h: () => TU,
-      i: () => OU,
-      m: () => wU,
-      q: () => nU,
-      u: () => KU
+  9560: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Ye,
+      e: () => qe,
+      f: () => le,
+      i: () => ye,
+      j: () => se,
+      n: () => Me,
+      p: () => te
     });
-    let nU = function(UU) {
-        return UU[UU.DEFAULT = 0] = "DEFAULT", UU[UU.BOAT = 1] = "BOAT", UU[UU.GLIDER = 2] = "GLIDER", UU[UU.BALLOON = 3] = "BALLOON", UU[UU.SLEEPING = 4] = "SLEEPING", UU[UU.RIDING_MOB = 5] = "RIDING_MOB", UU[UU.CAR = 6] = "CAR", UU[UU.HOVERCRAFT = 7] = "HOVERCRAFT", UU
+    let Me = function(ee) {
+        return ee[ee.DEFAULT = 0] = "DEFAULT", ee[ee.BOAT = 1] = "BOAT", ee[ee.GLIDER = 2] = "GLIDER", ee[ee.BALLOON = 3] = "BALLOON", ee[ee.SLEEPING = 4] = "SLEEPING", ee[ee.RIDING_MOB = 5] = "RIDING_MOB", ee[ee.CAR = 6] = "CAR", ee[ee.HOVERCRAFT = 7] = "HOVERCRAFT", ee
       }({}),
-      FU = function(UU) {
-        return UU[UU.WOOD = 0] = "WOOD", UU[UU.OBSIDIAN = 1] = "OBSIDIAN", UU[UU.SPEED = 2] = "SPEED", UU
+      qe = function(ee) {
+        return ee[ee.WOOD = 0] = "WOOD", ee[ee.OBSIDIAN = 1] = "OBSIDIAN", ee[ee.SPEED = 2] = "SPEED", ee
       }({}),
-      OU = function(UU) {
-        return UU[UU.WOOD = 0] = "WOOD", UU[UU.IRON = 1] = "IRON", UU[UU.GOLD = 2] = "GOLD", UU[UU.DIAMOND = 3] = "DIAMOND", UU
+      ye = function(ee) {
+        return ee[ee.WOOD = 0] = "WOOD", ee[ee.IRON = 1] = "IRON", ee[ee.GOLD = 2] = "GOLD", ee[ee.DIAMOND = 3] = "DIAMOND", ee
       }({}),
-      pU = function(UU) {
-        return UU[UU.YELLOW = 0] = "YELLOW", UU[UU.WHITE = 1] = "WHITE", UU[UU.RED = 2] = "RED", UU[UU.PURPLE = 3] = "PURPLE", UU[UU.PINK = 4] = "PINK", UU[UU.ORANGE = 5] = "ORANGE", UU[UU.MAGENTA = 6] = "MAGENTA", UU[UU.LIME = 7] = "LIME", UU[UU.LIGHT_GRAY = 8] = "LIGHT_GRAY", UU[UU.LIGHT_BLUE = 9] = "LIGHT_BLUE", UU[UU.GREEN = 10] = "GREEN", UU[UU.GRAY = 11] = "GRAY", UU[UU.CYAN = 12] = "CYAN", UU[UU.BROWN = 13] = "BROWN", UU[UU.BLUE = 14] = "BLUE", UU[UU.BLACK = 15] = "BLACK", UU
+      Ye = function(ee) {
+        return ee[ee.YELLOW = 0] = "YELLOW", ee[ee.WHITE = 1] = "WHITE", ee[ee.RED = 2] = "RED", ee[ee.PURPLE = 3] = "PURPLE", ee[ee.PINK = 4] = "PINK", ee[ee.ORANGE = 5] = "ORANGE", ee[ee.MAGENTA = 6] = "MAGENTA", ee[ee.LIME = 7] = "LIME", ee[ee.LIGHT_GRAY = 8] = "LIGHT_GRAY", ee[ee.LIGHT_BLUE = 9] = "LIGHT_BLUE", ee[ee.GREEN = 10] = "GREEN", ee[ee.GRAY = 11] = "GRAY", ee[ee.CYAN = 12] = "CYAN", ee[ee.BROWN = 13] = "BROWN", ee[ee.BLUE = 14] = "BLUE", ee[ee.BLACK = 15] = "BLACK", ee
       }({}),
-      KU = function(UU) {
-        return UU[UU.ROTATION_1 = 0] = "ROTATION_1", UU[UU.ROTATION_2 = 1] = "ROTATION_2", UU[UU.ROTATION_3 = 2] = "ROTATION_3", UU[UU.ROTATION_4 = 3] = "ROTATION_4", UU
+      te = function(ee) {
+        return ee[ee.ROTATION_1 = 0] = "ROTATION_1", ee[ee.ROTATION_2 = 1] = "ROTATION_2", ee[ee.ROTATION_3 = 2] = "ROTATION_3", ee[ee.ROTATION_4 = 3] = "ROTATION_4", ee
       }({}),
-      TU = function(UU) {
-        return UU[UU.KART = 0] = "KART", UU[UU.OFF_ROADER = 1] = "OFF_ROADER", UU[UU.CAR = 2] = "CAR", UU[UU.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", UU[UU.ARMORED_CAR = 4] = "ARMORED_CAR", UU[UU.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", UU[UU.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", UU[UU.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", UU
+      le = function(ee) {
+        return ee[ee.KART = 0] = "KART", ee[ee.OFF_ROADER = 1] = "OFF_ROADER", ee[ee.CAR = 2] = "CAR", ee[ee.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", ee[ee.ARMORED_CAR = 4] = "ARMORED_CAR", ee[ee.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", ee[ee.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", ee[ee.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", ee
       }({});
-    nU.DEFAULT, nU.BOAT, FU.SPEED, nU.GLIDER, OU.DIAMOND, nU.BALLOON, pU.BLACK, nU.SLEEPING, KU.ROTATION_4, nU.RIDING_MOB, nU.CAR, TU.MOONSTONE_MINING_DRILL, nU.HOVERCRAFT;
-    let wU = function(UU) {
-      return UU[UU.NORMAL = 0] = "NORMAL", UU[UU.GLIDING = 1] = "GLIDING", UU[UU.FLOATING = 2] = "FLOATING", UU
+    Me.DEFAULT, Me.BOAT, qe.SPEED, Me.GLIDER, ye.DIAMOND, Me.BALLOON, Ye.BLACK, Me.SLEEPING, te.ROTATION_4, Me.RIDING_MOB, Me.CAR, le.MOONSTONE_MINING_DRILL, Me.HOVERCRAFT;
+    let se = function(ee) {
+      return ee[ee.NORMAL = 0] = "NORMAL", ee[ee.GLIDING = 1] = "GLIDING", ee[ee.FLOATING = 2] = "FLOATING", ee
     }({})
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

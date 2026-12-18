@@ -1,338 +1,338 @@
 export const id = 323;
 export const ids = [323];
 export const modules = {
-  44193: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => nU,
-      d: () => FU
+  43740: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Me,
+      f: () => qe
     });
-    const nU = "The world isn't loaded, so no blocks can be seen.",
-      FU = "The world isn't loaded, so nothing in it can be seen."
+    const Me = "The world isn't loaded, so no blocks can be seen.",
+      qe = "The world isn't loaded, so nothing in it can be seen."
   },
-  44145: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => WU,
-      f: () => tU,
-      h: () => fU,
-      i: () => aU
+  43681: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => he,
+      g: () => de,
+      i: () => Xe,
+      j: () => ue
     });
-    var nU = eU(22),
-      FU = eU(44149),
-      OU = eU(41950),
-      pU = eU(44153),
-      KU = eU(44141),
-      TU = eU(44155),
-      wU = eU(44174);
+    var Me = Ne(29),
+      qe = Ne(43685),
+      ye = Ne(41496),
+      Ye = Ne(43694),
+      te = Ne(43677),
+      le = Ne(43698),
+      se = Ne(43713);
 
-    function qU(UU) {
-      var jU, eU;
-      const nU = (0, OU.i)();
-      return nU ? null === (jU = (0, FU.b)(nU.api, UU[0], UU[1], UU[2])) || void 0 === jU || null === (eU = jU.persisted) || void 0 === eU ? void 0 : eU.shared : void 0
+    function Qe(ee) {
+      var Pe, Ne;
+      const Me = (0, ye.i)();
+      return Me ? null === (Pe = (0, qe.c)(Me.api, ee[0], ee[1], ee[2])) || void 0 === Pe || null === (Ne = Pe.persisted) || void 0 === Ne ? void 0 : Ne.shared : void 0
     }
 
-    function uU(UU) {
-      return `${UU[0]},${UU[1]},${UU[2]}`
+    function xe(ee) {
+      return `${ee[0]},${ee[1]},${ee[2]}`
     }
-    const AU = new Map;
-    let lU = null,
-      JU = 0;
+    const Re = new Map;
+    let Le = null,
+      me = 0;
 
-    function WU() {
-      return JU
+    function he() {
+      return me
     }
 
-    function aU(UU) {
-      const jU = null !== lU && lU.key === uU(UU.pos) ? lU.type : null;
-      if (null === jU) return UU;
-      let eU = null;
-      if ("Iron" === jU) {
+    function ue(ee) {
+      const Pe = null !== Le && Le.key === xe(ee.pos) ? Le.type : null;
+      if (null === Pe) return ee;
+      let Ne = null;
+      if ("Iron" === Pe) {
         const {
-          cachedPasskey: jU,
-          ...nU
-        } = zU(UU.pos);
-        eU = {
-          Xp: null !== jU && void 0 !== jU ? jU : [0, 0, 0, 0],
-          ...nU
+          cachedPasskey: Pe,
+          ...Me
+        } = He(ee.pos);
+        Ne = {
+          XY: null !== Pe && void 0 !== Pe ? Pe : [0, 0, 0, 0],
+          ...Me
         }
       }
       return {
-        ...UU,
-        type: jU,
-        ironChest: eU
+        ...ee,
+        type: Pe,
+        ironChest: Ne
       }
     }
 
-    function zU(UU) {
-      const jU = qU(UU),
-        eU = null === jU || void 0 === jU ? void 0 : jU.ownerDbId,
-        nU = function(UU) {
-          var jU;
-          let eU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qU(UU);
-          const nU = uU(UU),
-            FU = AU.get(nU);
-          return FU ? FU.lastOpened < (null !== (jU = null === eU || void 0 === eU ? void 0 : eU.passkeyLastUpdated) && void 0 !== jU ? jU : 0) ? (AU.delete(nU), null) : [...FU.Xp] : null
-        }(UU, jU);
-      return void 0 === eU ? {
-        cachedPasskey: nU
+    function He(ee) {
+      const Pe = Qe(ee),
+        Ne = null === Pe || void 0 === Pe ? void 0 : Pe.ownerDbId,
+        Me = function(ee) {
+          var Pe;
+          let Ne = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Qe(ee);
+          const Me = xe(ee),
+            qe = Re.get(Me);
+          return qe ? qe.lastOpened < (null !== (Pe = null === Ne || void 0 === Ne ? void 0 : Ne.passkeyLastUpdated) && void 0 !== Pe ? Pe : 0) ? (Re.delete(Me), null) : [...qe.XY] : null
+        }(ee, Pe);
+      return void 0 === Ne ? {
+        cachedPasskey: Me
       } : {
-        ownerDbId: eU,
-        cachedPasskey: nU
+        ownerDbId: Ne,
+        cachedPasskey: Me
       }
-    }(0, wU.k)(pU.b, (UU => {
-      const jU = (0, TU.f)(pU.b, UU);
-      if (!(0, TU.c)(jU) || jU.Ye) return;
-      if (JU++, !jU.Xe || null === jU.Be) return void(lU = null);
-      const eU = uU(jU.Be);
-      lU = {
-        key: eU,
-        type: jU.Ee
-      }, null !== jU.Ze && AU.set(eU, {
-        Xp: [...jU.Ze],
+    }(0, se.o)(Ye.e, (ee => {
+      const Pe = (0, le.g)(Ye.e, ee);
+      if (!(0, le.e)(Pe) || Pe.zP) return;
+      if (me++, !Pe.FP || null === Pe.jP) return void(Le = null);
+      const Ne = xe(Pe.jP);
+      Le = {
+        key: Ne,
+        type: Pe.ZP
+      }, null !== Pe.KP && Re.set(Ne, {
+        XY: [...Pe.KP],
         lastOpened: Date.now()
       })
-    })), (0, wU.f)((() => {
-      AU.clear(), lU = null, JU++
-    })), (0, wU.h)((() => {
-      nU.m.Au("gameConnectionResumed"), null !== lU && (lU = null, JU++, nU.m.Au("chestToggleFromServer", !1, !0))
+    })), (0, se.h)((() => {
+      Re.clear(), Le = null, me++
+    })), (0, se.k)((() => {
+      Me.l.Dx("gameConnectionResumed"), null !== Le && (Le = null, me++, Me.l.Dx("chestToggleFromServer", !1, !0))
     }));
-    const fU = {
+    const Xe = {
         boardEditRequested: {
-          watch: UU => (0, nU.q)("EditBoard", (jU => {
+          watch: ee => (0, Me.m)("EditBoard", (Pe => {
             let {
-              pos: eU
-            } = jU;
-            if (null === eU) return void UU(null);
-            const nU = (0, OU.i)(),
-              FU = (0, OU.r)();
-            nU && FU && UU(FU.readBoardToEdit(nU.api, nU.chunks, eU))
+              pos: Ne
+            } = Pe;
+            if (null === Ne) return void ee(null);
+            const Me = (0, ye.i)(),
+              qe = (0, ye.n)();
+            Me && qe && ee(qe.readBoardToEdit(Me.api, Me.chunks, Ne))
           }))
         },
         ironChestOpenRequested: {
-          watch: UU => (0, nU.q)("OpenIronChest", (jU => {
+          watch: ee => (0, Me.m)("OpenIronChest", (Pe => {
             let {
-              pos: eU
-            } = jU;
-            UU(function(UU) {
+              pos: Ne
+            } = Pe;
+            ee(function(ee) {
               return {
-                pos: UU,
-                ...zU(UU)
+                pos: ee,
+                ...He(ee)
               }
-            }(eU))
+            }(Ne))
           }))
         }
       },
-      tU = {
-        writeOnBoard(UU) {
-          var jU;
+      de = {
+        writeOnBoard(ee) {
+          var Pe;
           let {
-            pos: eU,
-            text: nU,
-            uK: FU,
-            textSize: pU
-          } = UU;
-          null === (jU = (0, OU.i)()) || void 0 === jU || jU.send(KU.b.UpdateBoard, (0, KU.ib)({
-            wK: eU,
-            qK: nU,
-            uK: FU,
-            AK: pU
+            pos: Ne,
+            text: Me,
+            Ot: qe,
+            textSize: Ye
+          } = ee;
+          null === (Pe = (0, ye.i)()) || void 0 === Pe || Pe.send(te.e.UpdateBoard, (0, te.Y)({
+            Ct: Ne,
+            ft: Me,
+            Ot: qe,
+            ct: Ye
           }))
         },
-        writeBook(UU) {
-          var jU;
+        writeBook(ee) {
+          var Pe;
           let {
-            pages: eU,
-            title: nU,
-            published: FU
-          } = UU;
-          null === (jU = (0, OU.i)()) || void 0 === jU || jU.send(KU.b.UpdateBook, (0, KU.lb)({
-            tp: eU,
-            Hp: nU,
-            Dp: FU
+            pages: Ne,
+            title: Me,
+            published: qe
+          } = ee;
+          null === (Pe = (0, ye.i)()) || void 0 === Pe || Pe.send(te.e.UpdateBook, (0, te.$)({
+            Xx: Ne,
+            Vx: Me,
+            Fx: qe
           }))
         },
-        writeNameTag(UU) {
-          var jU;
-          null === (jU = (0, OU.i)()) || void 0 === jU || jU.send(KU.b.UpdateNameTag, UU)
+        writeNameTag(ee) {
+          var Pe;
+          null === (Pe = (0, ye.i)()) || void 0 === Pe || Pe.send(te.e.UpdateNameTag, ee)
         },
-        setCustomLobbyBlock(UU) {
+        setCustomLobbyBlock(ee) {
           let {
-            pos: jU,
-            blockName: eU
-          } = UU;
-          const nU = (0, OU.r)(),
-            FU = (0, OU.i)();
-          nU && FU && FU.send(KU.b.SetCustomLobbyBlock, (0, KU.W)({
-            Qq: nU.blockIdOf(eU),
-            gq: jU
+            pos: Pe,
+            blockName: Ne
+          } = ee;
+          const Me = (0, ye.n)(),
+            qe = (0, ye.i)();
+          Me && qe && qe.send(te.e.SetCustomLobbyBlock, (0, te.L)({
+            xt: Me.blockIdOf(Ne),
+            Qt: Pe
           }))
         }
       }
   },
-  44180: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => uU,
-      e: () => pU,
-      h: () => qU
+  43727: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => xe,
+      e: () => Ye,
+      g: () => Qe
     });
-    var nU = eU(44134),
-      FU = eU(7950),
-      OU = eU(41950);
+    var Me = Ne(43666),
+      qe = Ne(7832),
+      ye = Ne(41496);
 
-    function pU() {
-      var UU;
-      const jU = null === (UU = (0, OU.i)()) || void 0 === UU ? void 0 : UU.api.localId;
-      return void 0 === jU || jU === nU.cd ? null : String(jU)
+    function Ye() {
+      var ee;
+      const Pe = null === (ee = (0, ye.i)()) || void 0 === ee ? void 0 : ee.api.localId;
+      return void 0 === Pe || Pe === Me.$c ? null : String(Pe)
     }
-    const KU = new Set;
-    let TU = null;
+    const te = new Set;
+    let le = null;
 
-    function wU() {
-      const UU = (0, OU.i)();
-      if (null === UU) return;
-      let jU = null;
-      for (const nU of KU) try {
-        nU.follow(UU)
-      } catch (eU) {
-        jU ??= {
-          error: eU
+    function se() {
+      const ee = (0, ye.i)();
+      if (null === ee) return;
+      let Pe = null;
+      for (const Me of te) try {
+        Me.follow(ee)
+      } catch (Ne) {
+        Pe ??= {
+          error: Ne
         }
       }
-      if (null !== jU) throw jU.error
+      if (null !== Pe) throw Pe.error
     }
 
-    function qU(UU) {
-      let jU = null,
-        eU = null,
-        nU = !1;
-      const pU = {
-        follow(FU) {
-          if (nU || FU === jU) return;
-          const OU = eU;
-          if (jU = FU, eU = null, null === OU || void 0 === OU || OU(), nU) return;
-          const pU = UU(FU);
-          nU ? pU() : eU = pU
+    function Qe(ee) {
+      let Pe = null,
+        Ne = null,
+        Me = !1;
+      const Ye = {
+        follow(qe) {
+          if (Me || qe === Pe) return;
+          const ye = Ne;
+          if (Pe = qe, Ne = null, null === ye || void 0 === ye || ye(), Me) return;
+          const Ye = ee(qe);
+          Me ? Ye() : Ne = Ye
         }
       };
-      KU.add(pU), TU ??= (0, FU.v)(wU);
-      const qU = () => {
-          var UU;
-          (nU = !0, KU.delete(pU), 0 === KU.size) && (null === (UU = TU) || void 0 === UU || UU(), TU = null);
-          const FU = eU;
-          jU = null, eU = null, null === FU || void 0 === FU || FU()
+      te.add(Ye), le ??= (0, qe.s)(se);
+      const Qe = () => {
+          var ee;
+          (Me = !0, te.delete(Ye), 0 === te.size) && (null === (ee = le) || void 0 === ee || ee(), le = null);
+          const qe = Ne;
+          Pe = null, Ne = null, null === qe || void 0 === qe || qe()
         },
-        uU = (0, OU.i)();
-      if (null !== uU) try {
-        pU.follow(uU)
-      } catch (AU) {
-        throw qU(), AU
+        xe = (0, ye.i)();
+      if (null !== xe) try {
+        Ye.follow(xe)
+      } catch (Re) {
+        throw Qe(), Re
       }
-      return qU
+      return Qe
     }
 
-    function uU(UU, jU, eU) {
+    function xe(ee, Pe, Ne) {
       return {
         current: () => {
-          const eU = (0, OU.i)();
-          return null === eU ? jU : UU(eU)()
+          const Ne = (0, ye.i)();
+          return null === Ne ? Pe : ee(Ne)()
         },
-        watch: jU => qU((nU => {
-          const FU = UU(nU);
-          let OU = FU();
-          return jU(OU), eU((() => {
-            const UU = FU();
-            UU !== OU && (OU = UU, jU(UU))
+        watch: Pe => Qe((Me => {
+          const qe = ee(Me);
+          let ye = qe();
+          return Pe(ye), Ne((() => {
+            const ee = qe();
+            ee !== ye && (ye = ee, Pe(ee))
           }))
         }))
       }
     }
   },
-  44178: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => wU
+  43722: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => se
     });
-    var nU = eU(41950),
-      FU = eU(44180),
-      OU = eU(44189);
+    var Me = Ne(41496),
+      qe = Ne(43727),
+      ye = Ne(43731);
 
-    function pU() {
-      var UU, jU;
-      return null !== (UU = null === (jU = (0, nU.i)()) || void 0 === jU ? void 0 : jU.itemBridgeSources) && void 0 !== UU ? UU : OU.e
+    function Ye() {
+      var ee, Pe;
+      return null !== (ee = null === (Pe = (0, Me.i)()) || void 0 === Pe ? void 0 : Pe.itemBridgeSources) && void 0 !== ee ? ee : ye.d
     }
 
-    function KU(UU) {
+    function te(ee) {
       return {
-        current: () => pU().states[UU].current(),
-        watch: jU => (0, FU.h)((eU => {
-          const nU = eU.itemBridgeSources.states[UU];
-          return jU(nU.current()), nU.watch(jU)
+        current: () => Ye().states[ee].current(),
+        watch: Pe => (0, qe.g)((Ne => {
+          const Me = Ne.itemBridgeSources.states[ee];
+          return Pe(Me.current()), Me.watch(Pe)
         }))
       }
     }
 
-    function TU(UU) {
+    function le(ee) {
       return {
-        watch: jU => (0, FU.h)((eU => eU.itemBridgeSources.events[UU].watch(jU)))
+        watch: Pe => (0, qe.g)((Ne => Ne.itemBridgeSources.events[ee].watch(Pe)))
       }
     }
-    const wU = {
+    const se = {
       states: {
-        inventory: KU("inventory"),
-        hotbar: KU("hotbar"),
-        crafting: KU("crafting"),
-        heldItemAim: KU("heldItemAim")
+        inventory: te("inventory"),
+        hotbar: te("hotbar"),
+        crafting: te("crafting"),
+        heldItemAim: te("heldItemAim")
       },
       events: {
-        hotbarSlotRequested: TU("hotbarSlotRequested"),
-        hotbarScrolled: TU("hotbarScrolled"),
-        numberKeyPressed: TU("numberKeyPressed"),
-        inventoryDropRequested: TU("inventoryDropRequested"),
-        chestToggled: TU("chestToggled"),
-        chestRefreshed: TU("chestRefreshed"),
-        inventorySynced: TU("inventorySynced"),
-        enchantingTableOpened: TU("enchantingTableOpened")
+        hotbarSlotRequested: le("hotbarSlotRequested"),
+        hotbarScrolled: le("hotbarScrolled"),
+        numberKeyPressed: le("numberKeyPressed"),
+        inventoryDropRequested: le("inventoryDropRequested"),
+        chestToggled: le("chestToggled"),
+        chestRefreshed: le("chestRefreshed"),
+        inventorySynced: le("inventorySynced"),
+        enchantingTableOpened: le("enchantingTableOpened")
       },
       commands: {
-        selectHotbarSlot: UU => pU().commands.selectHotbarSlot(UU),
-        removeInventoryItem: UU => pU().commands.removeInventoryItem(UU),
-        swapInventorySlots: UU => pU().commands.swapInventorySlots(UU),
-        moveInventoryItem: UU => pU().commands.moveInventoryItem(UU),
-        quickMoveInventoryItem: UU => pU().commands.quickMoveInventoryItem(UU),
-        closeChest: UU => pU().commands.closeChest(UU),
-        focusCrafting: UU => pU().commands.focusCrafting(UU),
-        craftRecipe: UU => pU().commands.craftRecipe(UU),
-        salvageItem: UU => pU().commands.salvageItem(UU),
-        enchantItem: UU => pU().commands.enchantItem(UU)
+        selectHotbarSlot: ee => Ye().commands.selectHotbarSlot(ee),
+        removeInventoryItem: ee => Ye().commands.removeInventoryItem(ee),
+        swapInventorySlots: ee => Ye().commands.swapInventorySlots(ee),
+        moveInventoryItem: ee => Ye().commands.moveInventoryItem(ee),
+        quickMoveInventoryItem: ee => Ye().commands.quickMoveInventoryItem(ee),
+        closeChest: ee => Ye().commands.closeChest(ee),
+        focusCrafting: ee => Ye().commands.focusCrafting(ee),
+        craftRecipe: ee => Ye().commands.craftRecipe(ee),
+        salvageItem: ee => Ye().commands.salvageItem(ee),
+        enchantItem: ee => Ye().commands.enchantItem(ee)
       },
       queries: {
-        enchantingOffer: UU => pU().queries.enchantingOffer(UU)
+        enchantingOffer: ee => Ye().queries.enchantingOffer(ee)
       }
     }
   },
-  44189: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => TU
+  43731: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => le
     });
-    var nU = eU(44193),
-      FU = eU(42548);
+    var Me = Ne(43740),
+      qe = Ne(42115);
 
-    function OU(UU) {
+    function ye(ee) {
       return {
-        current: () => UU,
+        current: () => ee,
         watch: () => () => {}
       }
     }
 
-    function pU() {}
-    const KU = Object.freeze([0, 0, 0]),
-      TU = {
+    function Ye() {}
+    const te = Object.freeze([0, 0, 0]),
+      le = {
         states: {
-          health: OU({
+          health: ye({
             health: null,
             maxHealth: null,
             shield: null,
             maxShield: null
           }),
-          inventory: OU({
+          inventory: ye({
             player: [],
             chestOrCreative: [],
             chest: null,
@@ -340,59 +340,59 @@ export const modules = {
             selectedSlot: 0,
             freeSlots: 0
           }),
-          hotbar: OU({
+          hotbar: ye({
             items: [],
             ammo: 0,
             selectedSlot: null
           }),
-          stationItems: OU({
+          stationItems: ye({
             enchantable: {},
             salvageable: {}
           }),
-          itemInfo: OU({}),
-          creativeVisibility: OU({
+          itemInfo: ye({}),
+          creativeVisibility: ye({
             publicLobby: !1,
             shownInGame: {}
           }),
-          aura: OU(null),
-          heldItemAim: OU({
+          aura: ye(null),
+          heldItemAim: ye({
             gun: !1,
             aimable: !1,
             chargeName: null,
             dashName: null
           }),
-          crouching: OU(!1),
-          gliderBoostFuel: OU(0),
-          flight: OU({
+          crouching: ye(!1),
+          gliderBoostFuel: ye(0),
+          flight: ye({
             canFly: !1,
             flying: !1
           }),
-          crafting: OU({
+          crafting: ye({
             focus: null,
             recipes: [],
             detail: null
           }),
-          players: OU({
+          players: ye({
             ids: [],
             byId: {},
             localId: null
           }),
-          lobbyLeaderboardRows: OU({}),
-          fullInventory: OU(!1),
-          crosshairTarget: OU({
+          lobbyLeaderboardRows: ye({}),
+          fullInventory: ye(!1),
+          crosshairTarget: ye({
             interactPrompt: null,
             blockText: null,
             neededTool: null
           }),
-          localPlayerAlive: OU(!0),
-          freeCamera: OU({
+          localPlayerAlive: ye(!0),
+          freeCamera: ye({
             allowed: !1,
             movesFly: !1
           }),
-          replay: OU(null),
-          replayEdits: OU(null),
-          replayRecorder: OU(FU.c),
-          replayVideoExporting: OU(!1)
+          replay: ye(null),
+          replayEdits: ye(null),
+          replayRecorder: ye(qe.b),
+          replayVideoExporting: ye(!1)
         },
         events: {
           hotbarSlotRequested: {
@@ -457,90 +457,91 @@ export const modules = {
           }
         },
         commands: {
-          selectHotbarSlot: pU,
+          selectHotbarSlot: Ye,
           removeInventoryItem: () => !1,
           swapInventorySlots: () => !1,
           moveInventoryItem: () => !1,
           quickMoveInventoryItem: () => null,
-          closeChest: pU,
-          setInventoryOpen: pU,
-          changeIronChestPasskey: pU,
-          dragReplayCamera: pU,
-          applyTemporaryThirdPerson: pU,
-          holdEmoteWheel: pU,
-          recordFlyingMiddleText: pU,
-          focusCrafting: pU,
+          closeChest: Ye,
+          setInventoryOpen: Ye,
+          changeIronChestPasskey: Ye,
+          dragReplayCamera: Ye,
+          applyTemporaryThirdPerson: Ye,
+          holdEmoteWheel: Ye,
+          recordFlyingMiddleText: Ye,
+          focusCrafting: Ye,
           craftRecipe: () => ({
-            Mp: 0,
-            bw: null,
+            ux: 0,
+            el: null,
             amountAddedToSlot: 0
           }),
           salvageItem: () => !1,
-          enchantItem: pU,
-          setShopOpen: pU,
-          buyShopItem: pU,
-          saveBedwarsQuickBuy: pU,
-          lobbyManage: pU,
+          enchantItem: Ye,
+          setShopOpen: Ye,
+          buyShopItem: Ye,
+          saveBedwarsQuickBuy: Ye,
+          setLobbyPromoShown: Ye,
+          lobbyManage: Ye,
           sendChatMessage: () => !1,
-          ignorePlayer: pU,
-          reportPlayer: pU,
-          reportWorldCodeChat: pU,
-          requestDiscordReportKey: pU,
-          reportLobbyOrGame: pU,
-          playEmote: pU,
-          updateMyCosmetic: pU,
-          writeOnBoard: pU,
-          writeBook: pU,
-          writeNameTag: pU,
-          setCustomLobbyBlock: pU,
-          openIronChest: pU,
-          sendCodeCollab: pU,
-          clickCodeBlock: pU,
-          bindCustomButtonKeys: pU,
-          pressCustomButton: pU,
-          moveReplayFreecam: pU,
-          holdReplayFreecamVertical: pU,
-          respawn: pU,
-          wakeUp: pU,
-          requestLeaderboard: pU,
-          completeTask: pU,
-          setServerCookie: pU,
-          achievementRequest: pU,
-          answerUiRequest: pU,
-          chooseRewardedAd: pU,
-          answerCreatorPurchase: pU,
-          setCameraZoom: pU,
-          setFreeCameraMovesFly: pU,
-          setBlockHighlight: pU,
-          setCrosshairInteractPrompt: pU,
-          setLookSensitivity: pU,
-          replayAction: pU,
-          setReplayPlaying: pU,
-          seekReplay: pU,
-          setReplayCameraMode: pU,
-          syncReplayCameraMode: pU,
-          setReplayCameraKeyframe: pU,
-          moveReplayCameraKeyframe: pU,
-          deleteReplayCameraKeyframes: pU,
-          setReplayPlaybackMark: pU,
+          ignorePlayer: Ye,
+          reportPlayer: Ye,
+          reportWorldCodeChat: Ye,
+          requestDiscordReportKey: Ye,
+          reportLobbyOrGame: Ye,
+          playEmote: Ye,
+          updateMyCosmetic: Ye,
+          writeOnBoard: Ye,
+          writeBook: Ye,
+          writeNameTag: Ye,
+          setCustomLobbyBlock: Ye,
+          openIronChest: Ye,
+          sendCodeCollab: Ye,
+          clickCodeBlock: Ye,
+          bindCustomButtonKeys: Ye,
+          pressCustomButton: Ye,
+          moveReplayFreecam: Ye,
+          holdReplayFreecamVertical: Ye,
+          respawn: Ye,
+          wakeUp: Ye,
+          requestLeaderboard: Ye,
+          completeTask: Ye,
+          setServerCookie: Ye,
+          achievementRequest: Ye,
+          answerUiRequest: Ye,
+          chooseRewardedAd: Ye,
+          answerCreatorPurchase: Ye,
+          setCameraZoom: Ye,
+          setFreeCameraMovesFly: Ye,
+          setBlockHighlight: Ye,
+          setCrosshairInteractPrompt: Ye,
+          setLookSensitivity: Ye,
+          replayAction: Ye,
+          setReplayPlaying: Ye,
+          seekReplay: Ye,
+          setReplayCameraMode: Ye,
+          syncReplayCameraMode: Ye,
+          setReplayCameraKeyframe: Ye,
+          moveReplayCameraKeyframe: Ye,
+          deleteReplayCameraKeyframes: Ye,
+          setReplayPlaybackMark: Ye,
           cropReplay: () => !1,
-          holdReplayForShaderPackFailure: pU,
-          exportReplayVideo: pU,
-          toggleRecording: pU,
-          saveClip: pU,
-          setRecorderPrefs: pU,
-          setReplayViewerOpen: pU
+          holdReplayForShaderPackFailure: Ye,
+          exportReplayVideo: Ye,
+          toggleRecording: Ye,
+          saveClip: Ye,
+          setRecorderPrefs: Ye,
+          setReplayViewerOpen: Ye
         },
         queries: {
           enchantingOffer: () => ({
             perks: [],
             options: []
           }),
-          worldCodeAiChunk: () => nU.c,
-          worldCodeAiGameState: () => nU.d
+          worldCodeAiChunk: () => Me.e,
+          worldCodeAiGameState: () => Me.f
         },
         lookups: {
-          localPos: () => KU,
+          localPos: () => te,
           targetedBlockPos: () => null,
           blockAtViewPoint: () => null,
           momentumFrac: () => 0,
@@ -558,368 +559,368 @@ export const modules = {
         }
       }
   },
-  44139: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => cU,
-      e: () => SU,
-      h: () => NU,
-      i: () => LU,
-      l: () => DU
+  43675: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Ke,
+      g: () => je,
+      h: () => ze,
+      j: () => Ze,
+      k: () => Fe
     });
-    var nU = eU(44195),
-      FU = eU(448),
-      OU = eU(2719),
-      pU = eU(2729),
-      KU = eU(6426),
-      TU = eU(42551),
-      wU = eU(1827),
-      qU = eU(41950),
-      uU = eU(7849),
-      AU = eU(4301),
-      lU = eU(44141),
-      JU = eU(44145),
-      WU = eU(44178);
-    let aU = null;
+    var Me = Ne(43747),
+      qe = Ne(437),
+      ye = Ne(2676),
+      Ye = Ne(2684),
+      te = Ne(6316),
+      le = Ne(42122),
+      se = Ne(1818),
+      Qe = Ne(41496),
+      xe = Ne(7721),
+      Re = Ne(4223),
+      Le = Ne(43677),
+      me = Ne(43681),
+      he = Ne(43722);
+    let ue = null;
 
-    function zU(UU) {
-      const jU = new Map,
-        eU = eU => {
-          if ("string" !== typeof eU) return;
-          let nU = jU.get(eU);
-          return void 0 === nU && (nU = UU(eU), void 0 !== nU && jU.set(eU, nU)), nU
+    function He(ee) {
+      const Pe = new Map,
+        Ne = Ne => {
+          if ("string" !== typeof Ne) return;
+          let Me = Pe.get(Ne);
+          return void 0 === Me && (Me = ee(Ne), void 0 !== Me && Pe.set(Ne, Me)), Me
         };
       return new Proxy({}, {
-        get: (UU, jU) => eU(jU),
-        has: (UU, jU) => void 0 !== eU(jU)
+        get: (ee, Pe) => Ne(Pe),
+        has: (ee, Pe) => void 0 !== Ne(Pe)
       })
     }
 
-    function fU(UU) {
-      const jU = (0, KU.d)(UU);
-      return void 0 !== jU && (0, KU.e)(jU) === UU
+    function Xe(ee) {
+      const Pe = (0, te.c)(ee);
+      return void 0 !== Pe && (0, te.d)(Pe) === ee
     }
 
-    function tU(UU) {
-      var jU;
-      const eU = null === (jU = (0, qU.i)()) || void 0 === jU ? void 0 : jU.tables;
-      if (void 0 === eU || !fU(UU)) return;
-      const nU = {
-          displayName: eU.getDisplayName(UU)
+    function de(ee) {
+      var Pe;
+      const Ne = null === (Pe = (0, Qe.i)()) || void 0 === Pe ? void 0 : Pe.tables;
+      if (void 0 === Ne || !Xe(ee)) return;
+      const Me = {
+          displayName: Ne.getDisplayName(ee)
         },
-        FU = eU.getItemStat(UU, "description");
-      void 0 !== FU && null !== FU && (nU.description = FU);
+        qe = Ne.getItemStat(ee, "description");
+      void 0 !== qe && null !== qe && (Me.description = qe);
       const {
-        rootName: OU
-      } = eU.getMetaInfo(UU);
-      OU !== UU && (nU.rootName = OU);
-      const pU = eU.getItemStat(UU, "armourReduction");
-      return void 0 !== pU && null !== pU && (nU.armourReduction = pU), nU
-    }(0, qU.u)((UU => {
-      aU = UU
+        rootName: ye
+      } = Ne.getMetaInfo(ee);
+      ye !== ee && (Me.rootName = ye);
+      const Ye = Ne.getItemStat(ee, "armourReduction");
+      return void 0 !== Ye && null !== Ye && (Me.armourReduction = Ye), Me
+    }(0, Qe.o)((ee => {
+      ue = ee
     }));
-    const HU = (0, pU.g)("DisplayName", "Description");
+    const Ve = (0, Ye.f)("DisplayName", "Description");
 
-    function DU() {
-      return Boolean(OU.e.get("useInventory") && OU.e.get("useFullInventory"))
+    function Fe() {
+      return Boolean(ye.b.get("useInventory") && ye.b.get("useFullInventory"))
     }
-    let RU = null;
-    const LU = {
+    let Se = null;
+    const Ze = {
         inventory: function() {
-          const UU = WU.c.states.inventory;
-          let jU = null;
-          const eU = UU => {
-            var eU;
-            return null === UU.chest ? UU : ((null === (eU = jU) || void 0 === eU ? void 0 : eU.from) === UU && jU.chestVersion === (0, JU.b)() || (jU = {
-              from: UU,
-              chestVersion: (0, JU.b)(),
+          const ee = he.e.states.inventory;
+          let Pe = null;
+          const Ne = ee => {
+            var Ne;
+            return null === ee.chest ? ee : ((null === (Ne = Pe) || void 0 === Ne ? void 0 : Ne.from) === ee && Pe.chestVersion === (0, me.e)() || (Pe = {
+              from: ee,
+              chestVersion: (0, me.e)(),
               view: {
-                ...UU,
-                chest: (0, JU.i)(UU.chest)
+                ...ee,
+                chest: (0, me.j)(ee.chest)
               }
-            }), jU.view)
+            }), Pe.view)
           };
           return {
-            current: () => eU(UU.current()),
-            watch: jU => UU.watch((UU => {
-              jU(eU(UU))
+            current: () => Ne(ee.current()),
+            watch: Pe => ee.watch((ee => {
+              Pe(Ne(ee))
             }))
           }
         }(),
-        crafting: WU.c.states.crafting,
+        crafting: he.e.states.crafting,
         stationItems: {
           current() {
-            var UU;
-            return (null === (UU = RU) || void 0 === UU ? void 0 : UU.namesVersion) !== (0, KU.g)() && (RU = {
-              namesVersion: (0, KU.g)(),
+            var ee;
+            return (null === (ee = Se) || void 0 === ee ? void 0 : ee.namesVersion) !== (0, te.h)() && (Se = {
+              namesVersion: (0, te.h)(),
               items: {
-                enchantable: zU((UU => {
-                  const jU = (0, KU.d)(UU);
-                  return void 0 !== jU && null !== aU && aU.enchantmentPerksOf(jU).length > 0 || void 0
+                enchantable: He((ee => {
+                  const Pe = (0, te.c)(ee);
+                  return void 0 !== Pe && null !== ue && ue.enchantmentPerksOf(Pe).length > 0 || void 0
                 })),
-                salvageable: zU((UU => !(!fU(UU) || null === (0, TU.c)(UU)) || void 0))
+                salvageable: He((ee => !(!Xe(ee) || null === (0, le.e)(ee)) || void 0))
               }
-            }), RU.items
+            }), Se.items
           },
           watch: () => () => {}
         },
         itemInfo: function() {
-          let UU = null;
-          const jU = () => {
-            var jU;
-            return (null === (jU = UU) || void 0 === jU ? void 0 : jU.namesVersion) !== (0, KU.g)() && (UU = {
-              namesVersion: (0, KU.g)(),
-              infos: zU(tU)
-            }), UU.infos
+          let ee = null;
+          const Pe = () => {
+            var Pe;
+            return (null === (Pe = ee) || void 0 === Pe ? void 0 : Pe.namesVersion) !== (0, te.h)() && (ee = {
+              namesVersion: (0, te.h)(),
+              infos: He(de)
+            }), ee.infos
           };
           return {
-            current: jU,
-            watch: eU => (0, pU.o)((nU => {
-              nU.some(HU) && (UU = null, eU(jU()))
+            current: Pe,
+            watch: Ne => (0, Ye.o)((Me => {
+              Me.some(Ve) && (ee = null, Ne(Pe()))
             }))
           }
         }(),
-        creativeVisibility: (0, pU.l)((function() {
-          const UU = {};
-          for (const FU of null !== (jU = null === (eU = aU) || void 0 === eU ? void 0 : eU.creativeItemIds()) && void 0 !== jU ? jU : []) {
-            var jU, eU, pU, TU;
-            const wU = (0, KU.e)(FU);
-            if (void 0 === wU) continue;
-            const qU = null !== (pU = OU.e.get((0, nU.e)(wU, "showInCreativeInven"))) && void 0 !== pU ? pU : null === (TU = aU) || void 0 === TU ? void 0 : TU.showInCreativeInvenOf(FU);
-            "boolean" === typeof qU && (UU[wU] = qU)
+        creativeVisibility: (0, Ye.h)((function() {
+          const ee = {};
+          for (const qe of null !== (Pe = null === (Ne = ue) || void 0 === Ne ? void 0 : Ne.creativeItemIds()) && void 0 !== Pe ? Pe : []) {
+            var Pe, Ne, Ye, le;
+            const se = (0, te.d)(qe);
+            if (void 0 === se) continue;
+            const Qe = null !== (Ye = ye.b.get((0, Me.h)(se, "showInCreativeInven"))) && void 0 !== Ye ? Ye : null === (le = ue) || void 0 === le ? void 0 : le.showInCreativeInvenOf(qe);
+            "boolean" === typeof Qe && (ee[se] = Qe)
           }
           return {
-            publicLobby: (0, FU.z)((0, wU.d)().lobbyName),
-            shownInGame: UU
+            publicLobby: (0, qe.z)((0, se.e)().lobbyName),
+            shownInGame: ee
           }
-        }), ["connectedGameChanged"], (0, pU.g)("ShowInCreativeInven")),
-        fullInventory: (0, pU.l)(DU, [], (0, pU.h)("useInventory", "useFullInventory"))
+        }), ["connectedGameChanged"], (0, Ye.f)("ShowInCreativeInven")),
+        fullInventory: (0, Ye.h)(Fe, [], (0, Ye.g)("useInventory", "useFullInventory"))
       },
-      SU = {
-        inventoryDropRequested: WU.c.events.inventoryDropRequested,
-        chestToggled: WU.c.events.chestToggled,
-        chestRefreshed: WU.c.events.chestRefreshed,
-        inventorySynced: WU.c.events.inventorySynced,
-        enchantingTableOpened: WU.c.events.enchantingTableOpened
+      je = {
+        inventoryDropRequested: he.e.events.inventoryDropRequested,
+        chestToggled: he.e.events.chestToggled,
+        chestRefreshed: he.e.events.chestRefreshed,
+        inventorySynced: he.e.events.inventorySynced,
+        enchantingTableOpened: he.e.events.enchantingTableOpened
       },
-      cU = {
-        removeInventoryItem: WU.c.commands.removeInventoryItem,
-        swapInventorySlots: WU.c.commands.swapInventorySlots,
-        moveInventoryItem: WU.c.commands.moveInventoryItem,
-        quickMoveInventoryItem: WU.c.commands.quickMoveInventoryItem,
-        closeChest: WU.c.commands.closeChest,
-        setInventoryOpen(UU) {
-          (0, uU.g)(AU.x.InventoryOpen, UU ? AU.x.InventoryOpen : 0)
+      Ke = {
+        removeInventoryItem: he.e.commands.removeInventoryItem,
+        swapInventorySlots: he.e.commands.swapInventorySlots,
+        moveInventoryItem: he.e.commands.moveInventoryItem,
+        quickMoveInventoryItem: he.e.commands.quickMoveInventoryItem,
+        closeChest: he.e.commands.closeChest,
+        setInventoryOpen(ee) {
+          (0, xe.i)(Re.u.InventoryOpen, ee ? Re.u.InventoryOpen : 0)
         },
-        focusCrafting: WU.c.commands.focusCrafting,
-        craftRecipe: WU.c.commands.craftRecipe,
-        salvageItem: WU.c.commands.salvageItem,
-        enchantItem: WU.c.commands.enchantItem,
-        changeIronChestPasskey(UU) {
-          var jU;
+        focusCrafting: he.e.commands.focusCrafting,
+        craftRecipe: he.e.commands.craftRecipe,
+        salvageItem: he.e.commands.salvageItem,
+        enchantItem: he.e.commands.enchantItem,
+        changeIronChestPasskey(ee) {
+          var Pe;
           let {
-            pos: eU,
-            Xp: nU
-          } = UU;
-          null === (jU = (0, qU.i)()) || void 0 === jU || jU.send(lU.b.ChangeIronChestPasskey, (0, lU.k)({
-            Be: eU,
-            Xp: nU
+            pos: Ne,
+            XY: Me
+          } = ee;
+          null === (Pe = (0, Qe.i)()) || void 0 === Pe || Pe.send(Le.e.ChangeIronChestPasskey, (0, Le.m)({
+            jP: Ne,
+            XY: Me
           }))
         },
-        openIronChest(UU) {
-          var jU;
+        openIronChest(ee) {
+          var Pe;
           let {
-            pos: eU,
-            Xp: nU
-          } = UU;
-          null === (jU = (0, qU.i)()) || void 0 === jU || jU.send(lU.b.OpenIronChest, (0, lU.S)({
-            Be: eU,
-            Xp: nU
+            pos: Ne,
+            XY: Me
+          } = ee;
+          null === (Pe = (0, Qe.i)()) || void 0 === Pe || Pe.send(Le.e.OpenIronChest, (0, Le.F)({
+            jP: Ne,
+            XY: Me
           }))
         }
       },
-      NU = {
-        enchantingOffer: WU.c.queries.enchantingOffer
+      ze = {
+        enchantingOffer: he.e.queries.enchantingOffer
       }
   },
-  44149: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => wU,
-      e: () => TU,
-      f: () => KU
+  43685: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => se,
+      f: () => le,
+      g: () => te
     });
-    var nU = eU(1609),
-      FU = eU(44134);
-    const OU = new TextDecoder,
-      pU = new TextEncoder;
+    var Me = Ne(1609),
+      qe = Ne(43666);
+    const ye = new TextDecoder,
+      Ye = new TextEncoder;
 
-    function KU(UU, jU) {
-      const eU = UU.queries.entityName(jU);
-      if (eU === FU.Pc) return;
-      const pU = UU.memoryData(UU.scratch(), 4 + eU, 4, "entity_name's answer");
-      if (!pU) return;
-      const KU = pU.getUint32(0, !0),
-        TU = OU.decode(new Uint8Array(pU.buffer, pU.byteOffset + 4, eU));
-      return (0, nU.d)(TU, !1, KU === FU.Ud ? null : KU)
+    function te(ee, Pe) {
+      const Ne = ee.queries.entityName(Pe);
+      if (Ne === qe.Mc) return;
+      const Ye = ee.memoryData(ee.scratch(), 4 + Ne, 4, "entity_name's answer");
+      if (!Ye) return;
+      const te = Ye.getUint32(0, !0),
+        le = ye.decode(new Uint8Array(Ye.buffer, Ye.byteOffset + 4, Ne));
+      return (0, Me.d)(le, !1, te === qe.Qd ? null : te)
     }
 
-    function TU(UU, jU, eU) {
-      const nU = pU.encode(eU);
-      if (nU.length > FU.Cb) return !1;
-      const OU = UU.memoryView(Uint8Array, UU.scratch(), nU.length, "has_effect's name");
-      return !!OU && (OU.set(nU), 1 === UU.queries.hasEffect(jU, nU.length))
+    function le(ee, Pe, Ne) {
+      const Me = Ye.encode(Ne);
+      if (Me.length > qe.Fb) return !1;
+      const ye = ee.memoryView(Uint8Array, ee.scratch(), Me.length, "has_effect's name");
+      return !!ye && (ye.set(Me), 1 === ee.queries.hasEffect(Pe, Me.length))
     }
 
-    function wU(UU, jU, eU, nU) {
-      const pU = UU.queries.blockData(jU, eU, nU);
-      if (pU === FU.Pc) return;
-      const KU = UU.memoryView(Uint8Array, UU.scratch(), pU, "block_data's answer");
-      return KU ? JSON.parse(OU.decode(KU)) : void 0
+    function se(ee, Pe, Ne, Me) {
+      const Ye = ee.queries.blockData(Pe, Ne, Me);
+      if (Ye === qe.Mc) return;
+      const te = ee.memoryView(Uint8Array, ee.scratch(), Ye, "block_data's answer");
+      return te ? JSON.parse(ye.decode(te)) : void 0
     }
   },
-  41925: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => nU,
-      d: () => qU,
-      f: () => pU,
-      j: () => FU,
-      k: () => KU,
-      m: () => wU
+  41447: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Me,
+      c: () => Qe,
+      e: () => Ye,
+      h: () => qe,
+      k: () => te,
+      m: () => se
     });
-    class nU extends Error {
+    class Me extends Error {
       constructor() {
         super(...arguments), this.name = "CoreCorruption"
       }
     }
 
-    function FU(UU) {
-      return UU instanceof RangeError && /call stack/i.test(UU.message) || UU instanceof Error && "InternalError" === UU.name && /recursion/i.test(UU.message)
+    function qe(ee) {
+      return ee instanceof RangeError && /call stack/i.test(ee.message) || ee instanceof Error && "InternalError" === ee.name && /recursion/i.test(ee.message)
     }
-    const OU = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+    const ye = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
 
-    function pU(UU) {
-      var jU;
-      return UU instanceof WebAssembly.RuntimeError || UU instanceof nU || FU(UU) && OU.test(null !== (jU = UU.stack) && void 0 !== jU ? jU : "")
-    }
-
-    function KU(UU, jU) {
-      if (pU(UU)) throw UU;
-      console.error(jU, UU)
+    function Ye(ee) {
+      var Pe;
+      return ee instanceof WebAssembly.RuntimeError || ee instanceof Me || qe(ee) && ye.test(null !== (Pe = ee.stack) && void 0 !== Pe ? Pe : "")
     }
 
-    function TU(UU, jU, eU, FU, OU) {
-      if (jU % FU !== 0 || jU + eU > UU.byteLength) throw new nU(`${OU}: ${eU} bytes at ${jU}, ${FU}-aligned, outside ${UU.byteLength} bytes of memory`)
+    function te(ee, Pe) {
+      if (Ye(ee)) throw ee;
+      console.error(Pe, ee)
     }
 
-    function wU(UU, jU, eU, nU, FU) {
-      return 0 === eU ? null : (TU(jU, eU, nU * UU.BYTES_PER_ELEMENT, UU.BYTES_PER_ELEMENT, FU), new UU(jU, eU, nU))
+    function le(ee, Pe, Ne, qe, ye) {
+      if (Pe % qe !== 0 || Pe + Ne > ee.byteLength) throw new Me(`${ye}: ${Ne} bytes at ${Pe}, ${qe}-aligned, outside ${ee.byteLength} bytes of memory`)
     }
 
-    function qU(UU, jU, eU, nU, FU) {
-      return 0 === jU ? null : (TU(UU, jU, eU, nU, FU), new DataView(UU, jU, eU))
+    function se(ee, Pe, Ne, Me, qe) {
+      return 0 === Ne ? null : (le(Pe, Ne, Me * ee.BYTES_PER_ELEMENT, ee.BYTES_PER_ELEMENT, qe), new ee(Pe, Ne, Me))
+    }
+
+    function Qe(ee, Pe, Ne, Me, qe) {
+      return 0 === Pe ? null : (le(ee, Pe, Ne, Me, qe), new DataView(ee, Pe, Ne))
     }
   },
-  41950: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => nU,
-      g: () => zU,
-      i: () => WU,
-      m: () => aU,
-      n: () => AU,
-      q: () => lU,
-      r: () => qU,
-      u: () => uU,
-      x: () => JU
+  41496: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Me,
+      f: () => He,
+      i: () => he,
+      j: () => ue,
+      k: () => Re,
+      l: () => Le,
+      n: () => Qe,
+      o: () => xe,
+      r: () => me
     });
-    class nU extends Error {
-      constructor(UU) {
-        super(`the join's code did not load: ${UU instanceof Error?UU.message:String(UU)}`, {
-          cause: UU
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === UU || void 0 === UU ? void 0 : UU.request
+    class Me extends Error {
+      constructor(ee) {
+        super(`the join's code did not load: ${ee instanceof Error?ee.message:String(ee)}`, {
+          cause: ee
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === ee || void 0 === ee ? void 0 : ee.request
       }
     }
-    let FU = null,
-      OU = null,
-      pU = null;
-    const KU = [];
-    let TU = null;
+    let qe = null,
+      ye = null,
+      Ye = null;
+    const te = [];
+    let le = null;
 
-    function wU(UU, jU) {
+    function se(ee, Pe) {
       try {
-        UU(jU)
-      } catch (eU) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", eU)
+        ee(Pe)
+      } catch (Ne) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", Ne)
       }
     }
 
-    function qU() {
-      return TU
+    function Qe() {
+      return le
     }
 
-    function uU(UU) {
-      null === TU ? KU.push(UU) : wU(UU, TU)
+    function xe(ee) {
+      null === le ? te.push(ee) : se(ee, le)
     }
 
-    function AU(UU) {
-      return FU ??= Promise.all([eU.e(104), eU.e(139), eU.e(219), eU.e(110), eU.e(262), eU.e(296), eU.e(137), eU.e(315), eU.e(132), eU.e(350), eU.e(294), eU.e(351), eU.e(115), eU.e(116), eU.e(265), eU.e(61), eU.e(128), eU.e(361), eU.e(337), eU.e(168), eU.e(314), eU.e(353), eU.e(84)]).then((() => eU(46745))).then((jU => {
-        jU.loadAudio(UU), TU = jU;
-        for (const UU of KU.splice(0)) wU(UU, jU);
-        return jU
-      })).catch((UU => {
-        throw FU = null, UU
-      })), FU
+    function Re(ee) {
+      return qe ??= Promise.all([Ne.e(104), Ne.e(139), Ne.e(219), Ne.e(110), Ne.e(260), Ne.e(296), Ne.e(137), Ne.e(315), Ne.e(132), Ne.e(351), Ne.e(294), Ne.e(352), Ne.e(115), Ne.e(116), Ne.e(264), Ne.e(61), Ne.e(128), Ne.e(363), Ne.e(337), Ne.e(354), Ne.e(168), Ne.e(314), Ne.e(355), Ne.e(84)]).then((() => Ne(46231))).then((Pe => {
+        Pe.loadAudio(ee), le = Pe;
+        for (const ee of te.splice(0)) se(ee, Pe);
+        return Pe
+      })).catch((ee => {
+        throw qe = null, ee
+      })), qe
     }
-    async function lU(UU, jU) {
+    async function Le(ee, Pe) {
       try {
-        const eU = await AU(UU);
-        await eU.loadClientGame(jU)
-      } catch (eU) {
-        throw new nU(eU)
+        const Ne = await Re(ee);
+        await Ne.loadClientGame(Pe)
+      } catch (Ne) {
+        throw new Me(Ne)
       }
     }
 
-    function JU(UU, jU) {
-      OU = {
-        running: UU,
-        shell: jU
+    function me(ee, Pe) {
+      ye = {
+        running: ee,
+        shell: Pe
       }
     }
 
-    function WU() {
-      return pU
+    function he() {
+      return Ye
     }
-    async function aU(UU) {
-      const jU = OU;
-      if ((null === jU || void 0 === jU ? void 0 : jU.running) !== UU) throw new Error("the core's session has ended");
-      const eU = await AU(jU.shell.audio).catch((UU => {
-        throw new nU(UU)
+    async function ue(ee) {
+      const Pe = ye;
+      if ((null === Pe || void 0 === Pe ? void 0 : Pe.running) !== ee) throw new Error("the core's session has ended");
+      const Ne = await Re(Pe.shell.audio).catch((ee => {
+        throw new Me(ee)
       }));
-      if (null !== pU) return pU;
-      if (OU !== jU || UU.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (pU = eU.startGameHost(UU, jU.shell), null === pU) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return pU
+      if (null !== Ye) return Ye;
+      if (ye !== Pe || ee.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (Ye = Ne.startGameHost(ee, Pe.shell), null === Ye) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return Ye
     }
 
-    function zU() {
-      null !== pU && (null !== TU ? TU.endGameHost(pU) : pU.closeGame()), pU = null, OU = null
+    function He() {
+      null !== Ye && (null !== le ? le.endGameHost(Ye) : Ye.closeGame()), Ye = null, ye = null
     }
   },
-  44195: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => OU,
-      e: () => KU
+  43747: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => ye,
+      h: () => te
     });
-    var nU = eU(474),
-      FU = eU(10022);
-    const OU = new Set(FU.k),
-      pU = new Map;
+    var Me = Ne(459),
+      qe = Ne(9818);
+    const ye = new Set(qe.l),
+      Ye = new Map;
 
-    function KU(UU, jU) {
-      let eU = pU.get(jU);
-      void 0 === eU && (eU = new Map, pU.set(jU, eU));
-      let FU = eU.get(UU);
-      return void 0 === FU && (FU = `${UU}${(0,nU.v)(jU)}`, eU.set(UU, FU)), FU
+    function te(ee, Pe) {
+      let Ne = Ye.get(Pe);
+      void 0 === Ne && (Ne = new Map, Ye.set(Pe, Ne));
+      let qe = Ne.get(ee);
+      return void 0 === qe && (qe = `${ee}${(0,Me.s)(Pe)}`, Ne.set(ee, qe)), qe
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

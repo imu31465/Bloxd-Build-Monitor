@@ -1,668 +1,668 @@
 export const id = 324;
 export const ids = [324];
 export const modules = {
-  44594: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => TU,
-      d: () => KU
+  44173: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => le,
+      d: () => te
     });
-    var nU = eU(4538),
-      FU = eU(1527),
-      OU = eU(42045),
-      pU = eU(1435);
+    var Me = Ne(4456),
+      qe = Ne(1535),
+      ye = Ne(41614),
+      Ye = Ne(1411);
 
-    function KU(UU) {
-      return `AchievementDifficulty-${UU}`
+    function te(ee) {
+      return `AchievementDifficulty-${ee}`
     }
 
-    function TU(UU) {
+    function le(ee) {
       let {
-        difficulty: jU,
-        labelShown: eU = !0
-      } = UU;
+        difficulty: Pe,
+        labelShown: Ne = !0
+      } = ee;
       const {
-        t: TU
-      } = (0, FU.P)(), wU = nU.h.indexOf(jU) + 1;
-      return (0, pU.jsxs)("span", {
-        className: `AchievementDifficultyPips ${KU(jU)}`,
-        children: [(0, pU.jsx)("span", {
+        t: le
+      } = (0, qe.D)(), se = Me.g.indexOf(Pe) + 1;
+      return (0, Ye.jsxs)("span", {
+        className: `AchievementDifficultyPips ${te(Pe)}`,
+        children: [(0, Ye.jsx)("span", {
           className: "AchievementDifficultyPipRow",
           "aria-hidden": !0,
-          children: nU.h.map(((UU, jU) => (0, pU.jsx)("span", {
-            className: jU < wU ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
-          }, UU)))
-        }), (0, pU.jsx)("span", {
-          className: eU ? "AchievementDifficultyLabel" : "VisuallyHidden",
-          children: (0, OU.k)(TU, jU)
+          children: Me.g.map(((ee, Pe) => (0, Ye.jsx)("span", {
+            className: Pe < se ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
+          }, ee)))
+        }), (0, Ye.jsx)("span", {
+          className: Ne ? "AchievementDifficultyLabel" : "VisuallyHidden",
+          children: (0, ye.j)(le, Pe)
         })]
       })
     }
   },
-  44582: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => KU
+  44157: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => te
     });
-    var nU = eU(1406),
-      FU = eU.n(nU),
-      OU = eU(1527),
-      pU = eU(1435);
+    var Me = Ne(1373),
+      qe = Ne.n(Me),
+      ye = Ne(1535),
+      Ye = Ne(1411);
 
-    function KU(UU) {
+    function te(ee) {
       let {
-        value: jU,
-        target: eU,
-        compact: nU = !1
-      } = UU;
+        value: Pe,
+        target: Ne,
+        compact: Me = !1
+      } = ee;
       const {
-        t: KU,
-        selectedLanguage: TU
-      } = (0, OU.P)(), wU = KU("achievements:progress", {
-        value: jU.toLocaleString(TU.code),
-        target: eU.toLocaleString(TU.code)
+        t: te,
+        selectedLanguage: le
+      } = (0, ye.D)(), se = te("achievements:progress", {
+        value: Pe.toLocaleString(le.code),
+        target: Ne.toLocaleString(le.code)
       });
-      return (0, pU.jsxs)("div", {
-        className: FU()("AchievementProgress", {
-          Compact: nU
+      return (0, Ye.jsxs)("div", {
+        className: qe()("AchievementProgress", {
+          Compact: Me
         }),
-        children: [(0, pU.jsx)("div", {
+        children: [(0, Ye.jsx)("div", {
           className: "AchievementProgressBar",
           role: "progressbar",
           "aria-valuemin": 0,
-          "aria-valuemax": eU,
-          "aria-valuenow": jU,
-          "aria-valuetext": wU,
-          children: (0, pU.jsx)("div", {
+          "aria-valuemax": Ne,
+          "aria-valuenow": Pe,
+          "aria-valuetext": se,
+          children: (0, Ye.jsx)("div", {
             className: "AchievementProgressBarFill",
             style: {
-              width: `${Math.min(100,100*jU/eU)}%`
+              width: `${Math.min(100,100*Pe/Ne)}%`
             }
           })
-        }), (0, pU.jsx)("span", {
+        }), (0, Ye.jsx)("span", {
           className: "AchievementProgressLabel",
-          children: wU
+          children: se
         })]
       })
     }
   },
-  44614: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => wU
+  44197: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => se
     });
-    var nU = eU(1406),
-      FU = eU.n(nU),
-      OU = eU(1527),
-      pU = eU(1899),
-      KU = eU(42045),
-      TU = eU(1435);
+    var Me = Ne(1373),
+      qe = Ne.n(Me),
+      ye = Ne(1535),
+      Ye = Ne(1874),
+      te = Ne(41614),
+      le = Ne(1411);
 
-    function wU(UU) {
+    function se(ee) {
       let {
-        rarity: jU,
-        className: eU
-      } = UU;
+        rarity: Pe,
+        className: Ne
+      } = ee;
       const {
-        t: nU,
-        selectedLanguage: wU
-      } = (0, OU.P)();
-      return (0, TU.jsxs)("span", {
-        className: FU()("AchievementRarityLabel", `AchievementRarity-${jU.tier}`, eU),
-        children: [(0, TU.jsx)(pU.c, {
+        t: Me,
+        selectedLanguage: se
+      } = (0, ye.D)();
+      return (0, le.jsxs)("span", {
+        className: qe()("AchievementRarityLabel", `AchievementRarity-${Pe.tier}`, Ne),
+        children: [(0, le.jsx)(Ye.b, {
           name: "gem"
-        }), (0, KU.q)(nU, wU.code, jU)]
+        }), (0, te.u)(Me, se.code, Pe)]
       })
     }
   },
-  44603: (UU, jU, eU) => {
-    eU.d(jU, {
-      A: () => qU,
-      e: () => lU,
-      i: () => uU,
-      l: () => aU,
-      n: () => KU,
-      p: () => AU,
-      s: () => zU,
-      t: () => fU,
-      u: () => WU,
-      w: () => wU,
-      z: () => JU
+  44186: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      C: () => me,
+      E: () => Qe,
+      d: () => Le,
+      h: () => xe,
+      i: () => ue,
+      m: () => te,
+      q: () => Re,
+      r: () => He,
+      u: () => Xe,
+      v: () => he,
+      y: () => se
     });
-    var nU = eU(4538),
-      FU = eU(44569),
-      OU = eU(44606);
+    var Me = Ne(4456),
+      qe = Ne(44139),
+      ye = Ne(44193);
 
-    function pU(UU) {
-      var jU, eU;
-      const nU = UU.filter((UU => null !== UU.unlockedAt)),
-        FU = null !== (jU = nU.at(-1)) && void 0 !== jU ? jU : UU[0],
-        OU = null !== (eU = UU.slice(null === FU.unlockedAt ? 0 : UU.indexOf(FU) + 1).find((UU => null === UU.unlockedAt))) && void 0 !== eU ? eU : null,
-        pU = nU.filter((UU => UU.toClaim));
+    function Ye(ee) {
+      var Pe, Ne;
+      const Me = ee.filter((ee => null !== ee.unlockedAt)),
+        qe = null !== (Pe = Me.at(-1)) && void 0 !== Pe ? Pe : ee[0],
+        ye = null !== (Ne = ee.slice(null === qe.unlockedAt ? 0 : ee.indexOf(qe) + 1).find((ee => null === ee.unlockedAt))) && void 0 !== Ne ? Ne : null,
+        Ye = Me.filter((ee => ee.toClaim));
       return {
-        key: UU[0].key,
-        tiers: UU,
-        face: FU,
-        next: OU,
-        toClaim: pU
+        key: ee[0].key,
+        tiers: ee,
+        face: qe,
+        next: ye,
+        toClaim: Ye
       }
     }
 
-    function KU(UU) {
-      if (0 === UU.toClaim.length) return null;
-      const jU = UU.toClaim.filter((UU => UU.claimableHere)),
-        eU = jU.length > 0 ? jU : UU.toClaim;
-      let nU = 0;
-      for (const FU of eU) nU += FU.xp;
+    function te(ee) {
+      if (0 === ee.toClaim.length) return null;
+      const Pe = ee.toClaim.filter((ee => ee.claimableHere)),
+        Ne = Pe.length > 0 ? Pe : ee.toClaim;
+      let Me = 0;
+      for (const qe of Ne) Me += qe.xp;
       return {
-        keys: jU.map((UU => UU.key)),
-        xp: nU,
-        rewards: (0, FU.h)(eU.map((UU => UU.reward))),
-        here: jU.length > 0
+        keys: Pe.map((ee => ee.key)),
+        xp: Me,
+        rewards: (0, qe.j)(Ne.map((ee => ee.reward))),
+        here: Pe.length > 0
       }
     }
 
-    function TU(UU) {
-      let jU = null;
-      for (const eU of UU.toClaim) eU.claimableHere && (null === jU || eU.unlockedAt > jU) && (jU = eU.unlockedAt);
-      return jU
+    function le(ee) {
+      let Pe = null;
+      for (const Ne of ee.toClaim) Ne.claimableHere && (null === Pe || Ne.unlockedAt > Pe) && (Pe = Ne.unlockedAt);
+      return Pe
     }
 
-    function wU(UU, jU) {
-      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return uU((0, OU.m)(UU, jU, eU).filter((UU => !(0, nU.rb)(UU.definition, eU))), (0, nU.db)(jU))
+    function se(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      return xe((0, ye.p)(ee, Pe, Ne).filter((ee => !(0, Me.rb)(ee.definition, Ne))), (0, Me.fb)(Pe))
     }
 
-    function qU(UU, jU) {
-      return (0, nU.jb)(UU, jU).length > 0
+    function Qe(ee, Pe) {
+      return (0, Me.lb)(ee, Pe).length > 0
     }
 
-    function uU(UU, jU) {
-      const eU = new Map(UU.map((UU => [UU.id, UU]))),
-        nU = new Map;
-      for (const OU of jU) {
-        const UU = OU.ids.flatMap((UU => {
-          var jU;
-          return null !== (jU = eU.get(UU)) && void 0 !== jU ? jU : []
+    function xe(ee, Pe) {
+      const Ne = new Map(ee.map((ee => [ee.id, ee]))),
+        Me = new Map;
+      for (const ye of Pe) {
+        const ee = ye.ids.flatMap((ee => {
+          var Pe;
+          return null !== (Pe = Ne.get(ee)) && void 0 !== Pe ? Pe : []
         }));
-        for (const jU of OU.ids) nU.set(jU, UU)
+        for (const Pe of ye.ids) Me.set(Pe, ee)
       }
-      const FU = [];
-      for (const OU of UU) {
-        const UU = nU.get(OU.id);
-        UU ? UU[0] === OU && FU.push(pU(UU)) : FU.push(pU([OU]))
+      const qe = [];
+      for (const ye of ee) {
+        const ee = Me.get(ye.id);
+        ee ? ee[0] === ye && qe.push(Ye(ee)) : qe.push(Ye([ye]))
       }
-      return FU
+      return qe
     }
 
-    function AU(UU) {
-      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      const eU = UU.scopes.filter((UU => UU !== nU.nb)),
-        FU = UU => {
-          if (UU.scope === nU.nb) return eU.length;
-          const jU = eU.indexOf(UU.scope);
-          return -1 === jU ? eU.length + 1 : jU
+    function Re(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+      const Ne = ee.scopes.filter((ee => ee !== Me.ob)),
+        qe = ee => {
+          if (ee.scope === Me.ob) return Ne.length;
+          const Pe = Ne.indexOf(ee.scope);
+          return -1 === Pe ? Ne.length + 1 : Pe
         };
-      return UU.shown.sets.filter((UU => qU(UU, jU))).sort(((UU, jU) => FU(UU) - FU(jU)))
+      return ee.shown.sets.filter((ee => Qe(ee, Pe))).sort(((ee, Pe) => qe(ee) - qe(Pe)))
     }
 
-    function lU(UU, jU) {
-      return UU.tiers.some((UU => UU.key === jU))
+    function Le(ee, Pe) {
+      return ee.tiers.some((ee => ee.key === Pe))
     }
 
-    function JU(UU, jU) {
-      var eU;
-      return null !== (eU = UU.tiers.find((UU => UU.key === jU))) && void 0 !== eU ? eU : UU.face
+    function me(ee, Pe) {
+      var Ne;
+      return null !== (Ne = ee.tiers.find((ee => ee.key === Pe))) && void 0 !== Ne ? Ne : ee.face
     }
 
-    function WU(UU, jU) {
-      return UU.tiers.filter((UU => UU !== jU))
+    function he(ee, Pe) {
+      return ee.tiers.filter((ee => ee !== Pe))
     }
 
-    function aU(UU, jU) {
-      var eU;
-      return null !== (eU = UU.find((UU => lU(UU, jU)))) && void 0 !== eU ? eU : null
+    function ue(ee, Pe) {
+      var Ne;
+      return null !== (Ne = ee.find((ee => Le(ee, Pe)))) && void 0 !== Ne ? Ne : null
     }
 
-    function zU(UU) {
-      var jU, eU;
-      let nU = null;
-      for (const pU of UU) {
-        var FU;
+    function He(ee) {
+      var Pe, Ne;
+      let Me = null;
+      for (const Ye of ee) {
+        var qe;
         const {
-          next: UU
-        } = pU;
-        if (!UU || !(0, OU.q)(UU)) continue;
-        const jU = null === (FU = nU) || void 0 === FU ? void 0 : FU.next;
-        (!jU || (0, OU.g)(UU, jU) < 0) && (nU = pU)
+          next: ee
+        } = Ye;
+        if (!ee || !(0, ye.v)(ee)) continue;
+        const Pe = null === (qe = Me) || void 0 === qe ? void 0 : qe.next;
+        (!Pe || (0, ye.e)(ee, Pe) < 0) && (Me = Ye)
       }
-      return null !== (jU = null === (eU = nU) || void 0 === eU ? void 0 : eU.key) && void 0 !== jU ? jU : null
+      return null !== (Pe = null === (Ne = Me) || void 0 === Ne ? void 0 : Ne.key) && void 0 !== Pe ? Pe : null
     }
 
-    function fU(UU, jU) {
-      var eU, nU, FU, pU, KU;
-      let wU = null;
-      for (const OU of jU) {
-        const UU = TU(OU);
-        null !== UU && (null === wU || UU > wU.at) && (wU = {
-          key: OU.key,
-          at: UU
+    function Xe(ee, Pe) {
+      var Ne, Me, qe, Ye, te;
+      let se = null;
+      for (const ye of Pe) {
+        const ee = le(ye);
+        null !== ee && (null === se || ee > se.at) && (se = {
+          key: ye.key,
+          at: ee
         })
       }
-      if (wU) return wU.key;
-      const qU = null === (eU = jU[0]) || void 0 === eU ? void 0 : eU.face.scope,
-        uU = void 0 !== qU && UU.scopes.includes(qU) ? zU(jU) : null;
-      if (null !== uU) return uU;
-      const AU = null !== (nU = null !== (FU = null !== (pU = jU.find((UU => {
+      if (se) return se.key;
+      const Qe = null === (Ne = Pe[0]) || void 0 === Ne ? void 0 : Ne.face.scope,
+        xe = void 0 !== Qe && ee.scopes.includes(Qe) ? He(Pe) : null;
+      if (null !== xe) return xe;
+      const Re = null !== (Me = null !== (qe = null !== (Ye = Pe.find((ee => {
         let {
-          next: jU
-        } = UU;
-        return null !== jU && (0, OU.q)(jU)
-      }))) && void 0 !== pU ? pU : jU.find((UU => {
+          next: Pe
+        } = ee;
+        return null !== Pe && (0, ye.v)(Pe)
+      }))) && void 0 !== Ye ? Ye : Pe.find((ee => {
         let {
-          next: jU
-        } = UU;
-        return null !== jU && !jU.hidden
-      }))) && void 0 !== FU ? FU : jU.find((UU => {
+          next: Pe
+        } = ee;
+        return null !== Pe && !Pe.hidden
+      }))) && void 0 !== qe ? qe : Pe.find((ee => {
         let {
-          next: jU
-        } = UU;
-        return null !== jU
-      }))) && void 0 !== nU ? nU : jU[0];
-      return null !== (KU = null === AU || void 0 === AU ? void 0 : AU.key) && void 0 !== KU ? KU : null
+          next: Pe
+        } = ee;
+        return null !== Pe
+      }))) && void 0 !== Me ? Me : Pe[0];
+      return null !== (te = null === Re || void 0 === Re ? void 0 : Re.key) && void 0 !== te ? te : null
     }
   },
-  44558: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => uU,
-      h: () => wU,
-      l: () => lU
+  44133: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => xe,
+      c: () => se,
+      g: () => Le
     });
-    var nU = eU(70),
-      FU = eU(44560);
+    var Me = Ne(64),
+      qe = Ne(44136);
 
-    function OU(UU) {
+    function ye(ee) {
       let {
-        achRarities: jU
-      } = UU;
-      return new Map(Object.entries(jU).map((UU => {
-        let [jU, {
-          achPercent: eU,
-          achTier: nU
-        }] = UU;
-        return [jU, {
-          percent: eU,
-          tier: nU
+        achRarities: Pe
+      } = ee;
+      return new Map(Object.entries(Pe).map((ee => {
+        let [Pe, {
+          achPercent: Ne,
+          achTier: Me
+        }] = ee;
+        return [Pe, {
+          percent: Ne,
+          tier: Me
         }]
       })))
     }
-    var pU = eU(2020),
-      KU = eU(1475),
-      TU = eU(15);
+    var Ye = Ne(2006),
+      te = Ne(1464),
+      le = Ne(23);
 
-    function wU() {
-      const [UU, jU] = (0, nU.useState)((() => FU.achievementClientState.getSnapshot()));
-      return (0, nU.useEffect)((() => (jU(FU.achievementClientState.getSnapshot()), FU.achievementClientState.subscribe((() => {
-        jU(FU.achievementClientState.getSnapshot())
-      })))), []), UU
+    function se() {
+      const [ee, Pe] = (0, Me.useState)((() => qe.achievementClientState.getSnapshot()));
+      return (0, Me.useEffect)((() => (Pe(qe.achievementClientState.getSnapshot()), qe.achievementClientState.subscribe((() => {
+        Pe(qe.achievementClientState.getSnapshot())
+      })))), []), ee
     }
-    const qU = new class {
-      constructor(UU) {
-        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.fetchRarities = UU, this.now = jU, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
+    const Qe = new class {
+      constructor(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.fetchRarities = ee, this.now = Pe, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
       }
       get() {
         return this.rarities
       }
-      subscribe(UU) {
-        return this.listeners.add(UU), () => {
-          this.listeners.delete(UU)
+      subscribe(ee) {
+        return this.listeners.add(ee), () => {
+          this.listeners.delete(ee)
         }
       }
       load() {
-        const UU = this.now();
-        this.mocked || this.fetching || null !== this.fetchedAtMs && UU - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = UU, this.fetchRarities().then((UU => {
-          this.mocked || this.set(OU(UU))
-        }), (UU => {
-          console.error("Failed to load achievement rarities", UU)
+        const ee = this.now();
+        this.mocked || this.fetching || null !== this.fetchedAtMs && ee - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = ee, this.fetchRarities().then((ee => {
+          this.mocked || this.set(ye(ee))
+        }), (ee => {
+          console.error("Failed to load achievement rarities", ee)
         })).finally((() => {
           this.fetching = !1
         })))
       }
-      setMock(UU) {
-        this.mocked = !0, this.set(OU(UU))
+      setMock(ee) {
+        this.mocked = !0, this.set(ye(ee))
       }
-      set(UU) {
-        this.rarities = UU;
-        for (const jU of this.listeners) jU()
+      set(ee) {
+        this.rarities = ee;
+        for (const Pe of this.listeners) Pe()
       }
-    }((async () => pU.e.makeSocialApiRequest("/social/get-achievement-rarity", await KU.userContextManager.getCurrentUserContext())));
+    }((async () => Ye.c.makeSocialApiRequest("/social/get-achievement-rarity", await te.userContextManager.getCurrentUserContext())));
 
-    function uU() {
-      const [UU, jU] = (0, nU.useState)((() => qU.get()));
-      return (0, nU.useEffect)((() => (qU.load(), jU(qU.get()), qU.subscribe((() => {
-        jU(qU.get())
-      })))), []), UU
+    function xe() {
+      const [ee, Pe] = (0, Me.useState)((() => Qe.get()));
+      return (0, Me.useEffect)((() => (Qe.load(), Pe(Qe.get()), Qe.subscribe((() => {
+        Pe(Qe.get())
+      })))), []), ee
     }
-    const AU = (0, nU.createContext)(null);
+    const Re = (0, Me.createContext)(null);
 
-    function lU() {
-      const UU = (0, nU.useContext)(AU),
+    function Le() {
+      const ee = (0, Me.useContext)(Re),
         {
-          gameState: jU
-        } = (0, TU.p)(["gameState"]),
+          gameState: Pe
+        } = (0, le.m)(["gameState"]),
         {
-          hasRecord: eU
-        } = wU();
-      return null !== UU && void 0 !== UU ? UU : "inGame" === jU && eU
+          hasRecord: Ne
+        } = se();
+      return null !== ee && void 0 !== ee ? ee : "inGame" === Pe && Ne
     }
   },
-  44596: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => uU,
-      f: () => WU,
-      g: () => HU,
-      k: () => fU,
-      o: () => zU,
-      s: () => aU,
-      u: () => DU
+  44180: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => xe,
+      h: () => he,
+      j: () => Ve,
+      m: () => Xe,
+      o: () => He,
+      q: () => ue,
+      r: () => Fe
     });
-    var nU = eU(70),
-      FU = eU(4538),
-      OU = eU(44603),
-      pU = eU(42045),
-      KU = eU(44606);
-    const TU = 6e4,
-      wU = 60 * TU,
-      qU = 24 * wU;
+    var Me = Ne(64),
+      qe = Ne(4456),
+      ye = Ne(44186),
+      Ye = Ne(41614),
+      te = Ne(44193);
+    const le = 6e4,
+      se = 60 * le,
+      Qe = 24 * se;
 
-    function uU(UU, jU) {
-      const eU = UU - jU;
-      return eU <= 0 ? null : eU >= qU ? {
+    function xe(ee, Pe) {
+      const Ne = ee - Pe;
+      return Ne <= 0 ? null : Ne >= Qe ? {
         unit: "days",
-        count: Math.floor(eU / qU)
-      } : eU >= wU ? {
+        count: Math.floor(Ne / Qe)
+      } : Ne >= se ? {
         unit: "hours",
-        count: Math.floor(eU / wU)
+        count: Math.floor(Ne / se)
       } : {
         unit: "minutes",
-        count: Math.max(1, Math.floor(eU / TU))
+        count: Math.max(1, Math.floor(Ne / le))
       }
     }
 
-    function AU(UU) {
+    function Re(ee) {
       let {
-        retiresAt: jU
-      } = UU;
-      return void 0 === jU ? null : Date.parse(jU)
+        retiresAt: Pe
+      } = ee;
+      return void 0 === Pe ? null : Date.parse(Pe)
     }
 
-    function lU(UU) {
-      return UU.hidesCountdown ? null : AU(UU)
+    function Le(ee) {
+      return ee.hidesCountdown ? null : Re(ee)
     }
 
-    function JU(UU, jU) {
-      return (0, FU.rb)(UU, jU) ? null : lU(UU)
+    function me(ee, Pe) {
+      return (0, qe.rb)(ee, Pe) ? null : Le(ee)
     }
 
-    function WU(UU, jU) {
-      let eU = null;
-      for (const nU of UU.tiers) {
-        const UU = null === nU.unlockedAt ? JU(nU.definition, jU) : null;
-        null !== UU && (null === eU || UU < eU) && (eU = UU)
+    function he(ee, Pe) {
+      let Ne = null;
+      for (const Me of ee.tiers) {
+        const ee = null === Me.unlockedAt ? me(Me.definition, Pe) : null;
+        null !== ee && (null === Ne || ee < Ne) && (Ne = ee)
       }
-      return eU
+      return Ne
     }
 
-    function aU(UU) {
-      const jU = Object.values(UU.achievements).map((UU => {
-        var jU;
-        return null !== (jU = lU(UU)) && void 0 !== jU ? jU : Number.NaN
+    function ue(ee) {
+      const Pe = Object.values(ee.achievements).map((ee => {
+        var Pe;
+        return null !== (Pe = Le(ee)) && void 0 !== Pe ? Pe : Number.NaN
       }));
-      return jU.length > 0 && !Number.isNaN(jU[0]) && jU.every((UU => UU === jU[0])) ? jU[0] : null
+      return Pe.length > 0 && !Number.isNaN(Pe[0]) && Pe.every((ee => ee === Pe[0])) ? Pe[0] : null
     }
 
-    function zU(UU) {
-      if (void 0 === UU.retiresAt) return null;
-      const jU = void 0 === UU.addedAt ? Number.NEGATIVE_INFINITY : Date.parse(UU.addedAt);
-      return Math.max(jU, Date.parse(UU.retiresAt) - qU)
+    function He(ee) {
+      if (void 0 === ee.retiresAt) return null;
+      const Pe = void 0 === ee.addedAt ? Number.NEGATIVE_INFINITY : Date.parse(ee.addedAt);
+      return Math.max(Pe, Date.parse(ee.retiresAt) - Qe)
     }
 
-    function fU(UU, jU, eU, nU) {
+    function Xe(ee, Pe, Ne, Me) {
       let {
-        definition: OU,
-        unlockedAt: KU
-      } = eU;
-      const TU = null === KU ? JU(OU, nU) : null,
-        wU = null === TU ? null : uU(TU, nU);
-      if (null !== wU) return (0, pU.m)(UU, jU, wU);
-      if (!(0, FU.rb)(OU, nU)) return null;
-      const qU = zU(OU);
-      return null === qU ? UU("achievements:limitedTime") : UU("achievements:limitedTimeOn", {
-        date: (0, pU.c)(jU, qU)
+        definition: ye,
+        unlockedAt: te
+      } = Ne;
+      const le = null === te ? me(ye, Me) : null,
+        se = null === le ? null : xe(le, Me);
+      if (null !== se) return (0, Ye.n)(ee, Pe, se);
+      if (!(0, qe.rb)(ye, Me)) return null;
+      const Qe = He(ye);
+      return null === Qe ? ee("achievements:limitedTime") : ee("achievements:limitedTimeOn", {
+        date: (0, Ye.f)(Pe, Qe)
       })
     }
 
-    function tU(UU, jU, eU) {
-      const nU = Object.keys(jU.achievements).filter((UU => (0, FU.rb)(jU.achievements[UU], eU))).map((eU => (0, KU.k)(UU, jU, eU))).filter((UU => null !== UU.unlockedAt)),
-        pU = Object.keys(jU.counters).map((UU => ({
-          counter: UU,
-          ids: (0, FU.T)(jU, UU)
+    function de(ee, Pe, Ne) {
+      const Me = Object.keys(Pe.achievements).filter((ee => (0, qe.rb)(Pe.achievements[ee], Ne))).map((Ne => (0, te.k)(ee, Pe, Ne))).filter((ee => null !== ee.unlockedAt)),
+        Ye = Object.keys(Pe.counters).map((ee => ({
+          counter: ee,
+          ids: (0, qe.T)(Pe, ee)
         })));
-      return (0, OU.i)(nU, pU)
+      return (0, ye.h)(Me, Ye)
     }
 
-    function HU(UU, jU) {
-      const eU = [],
-        nU = [];
-      for (const FU of UU.shown.sets) {
-        const pU = tU(UU, FU, jU);
-        0 !== pU.length && ((0, OU.A)(FU, jU) ? eU.push(...pU) : nU.push({
-          set: FU,
-          badges: pU
+    function Ve(ee, Pe) {
+      const Ne = [],
+        Me = [];
+      for (const qe of ee.shown.sets) {
+        const Ye = de(ee, qe, Pe);
+        0 !== Ye.length && ((0, ye.E)(qe, Pe) ? Ne.push(...Ye) : Me.push({
+          set: qe,
+          badges: Ye
         }))
       }
-      return eU.length > 0 ? [{
+      return Ne.length > 0 ? [{
         set: null,
-        badges: eU
-      }, ...nU] : nU
+        badges: Ne
+      }, ...Me] : Me
     }
 
-    function DU(UU) {
-      const [jU, eU] = (0, nU.useState)(Date.now);
-      let OU = Number.POSITIVE_INFINITY;
-      for (const nU of UU)
-        for (const UU of Object.values(nU.achievements)) {
-          const eU = (0, FU.rb)(UU, jU) ? null : AU(UU);
-          OU = Math.min(OU, null !== eU && void 0 !== eU ? eU : Number.POSITIVE_INFINITY)
+    function Fe(ee) {
+      const [Pe, Ne] = (0, Me.useState)(Date.now);
+      let ye = Number.POSITIVE_INFINITY;
+      for (const Me of ee)
+        for (const ee of Object.values(Me.achievements)) {
+          const Ne = (0, qe.rb)(ee, Pe) ? null : Re(ee);
+          ye = Math.min(ye, null !== Ne && void 0 !== Ne ? Ne : Number.POSITIVE_INFINITY)
         }
-      return (0, nU.useEffect)((() => {
-        if (OU === Number.POSITIVE_INFINITY) return;
-        const UU = setTimeout((() => {
-          eU(Date.now())
-        }), Math.min(TU, OU - jU));
+      return (0, Me.useEffect)((() => {
+        if (ye === Number.POSITIVE_INFINITY) return;
+        const ee = setTimeout((() => {
+          Ne(Date.now())
+        }), Math.min(le, ye - Pe));
         return () => {
-          clearTimeout(UU)
+          clearTimeout(ee)
         }
-      }), [jU, OU]), jU
+      }), [Pe, ye]), Pe
     }
   },
-  44606: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => JU,
-      g: () => LU,
-      j: () => zU,
-      k: () => lU,
-      l: () => aU,
-      m: () => tU,
-      o: () => WU,
-      q: () => RU,
-      t: () => HU,
-      u: () => cU
+  44193: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      D: () => Ke,
+      c: () => me,
+      e: () => Ze,
+      g: () => He,
+      k: () => Le,
+      l: () => ue,
+      p: () => de,
+      s: () => he,
+      v: () => Se,
+      z: () => Ve
     });
-    var nU = eU(144),
-      FU = eU(4538),
-      OU = eU(4534),
-      pU = eU(38894),
-      KU = eU(44538),
-      TU = eU(41697),
-      wU = eU(4520);
-    const qU = new Map;
+    var Me = Ne(141),
+      qe = Ne(4456),
+      ye = Ne(4450),
+      Ye = Ne(38434),
+      te = Ne(44118),
+      le = Ne(41202),
+      se = Ne(4434);
+    const Qe = new Map;
 
-    function uU(UU) {
-      let jU = qU.get(UU);
-      if (!jU) {
-        jU = new Map;
-        for (const eU of (0, FU.db)(UU)) eU.ids.forEach(((UU, nU) => {
-          jU.set(UU, {
-            index: nU + 1,
-            count: eU.ids.length
+    function xe(ee) {
+      let Pe = Qe.get(ee);
+      if (!Pe) {
+        Pe = new Map;
+        for (const Ne of (0, qe.fb)(ee)) Ne.ids.forEach(((ee, Me) => {
+          Pe.set(ee, {
+            index: Me + 1,
+            count: Ne.ids.length
           })
         }));
-        qU.set(UU, jU)
+        Qe.set(ee, Pe)
       }
-      return jU
+      return Pe
     }
 
-    function AU(UU, jU) {
-      var eU;
-      const nU = null === (eU = jU.progress) || void 0 === eU ? void 0 : eU.counter;
-      return UU.scope === FU.nb && void 0 !== nU && FU.E.includes(nU)
+    function Re(ee, Pe) {
+      var Ne;
+      const Me = null === (Ne = Pe.progress) || void 0 === Ne ? void 0 : Ne.counter;
+      return ee.scope === qe.ob && void 0 !== Me && qe.E.includes(Me)
     }
 
-    function lU(UU, jU, eU) {
-      var KU, TU, wU, qU;
-      const lU = jU.achievements[eU],
-        JU = (0, OU.f)(jU.scope, eU),
-        WU = Object.hasOwn(UU.unlocks, JU) ? UU.unlocks[JU] : null,
-        aU = UU.unclaimed.includes(JU),
-        zU = null !== (KU = null === (TU = lU.progress) || void 0 === TU ? void 0 : TU.target) && void 0 !== KU ? KU : 0,
-        fU = lU.progress && (0, OU.f)(jU.scope, lU.progress.counter),
-        tU = fU && Object.hasOwn(UU.counters, fU) ? UU.counters[fU] : 0,
-        HU = void 0 !== UU.otherPlayer,
-        DU = !HU && null === WU && void 0 !== lU.progress && zU > 1;
+    function Le(ee, Pe, Ne) {
+      var te, le, se, Qe;
+      const Le = Pe.achievements[Ne],
+        me = (0, ye.h)(Pe.scope, Ne),
+        he = Object.hasOwn(ee.unlocks, me) ? ee.unlocks[me] : null,
+        ue = ee.unclaimed.includes(me),
+        He = null !== (te = null === (le = Le.progress) || void 0 === le ? void 0 : le.target) && void 0 !== te ? te : 0,
+        Xe = Le.progress && (0, ye.h)(Pe.scope, Le.progress.counter),
+        de = Xe && Object.hasOwn(ee.counters, Xe) ? ee.counters[Xe] : 0,
+        Ve = void 0 !== ee.otherPlayer,
+        Fe = !Ve && null === he && void 0 !== Le.progress && He > 1;
       return {
-        key: JU,
-        scope: jU.scope,
-        id: eU,
-        definition: lU,
-        difficulty: (0, FU.R)(lU),
-        xp: (0, FU.gb)(lU),
-        unlockedAt: WU,
-        undated: HU && null !== WU,
-        toClaim: aU,
-        claimableHere: aU && pU.h.isClaimableIn(JU, UU.rewardScopes),
-        reward: pU.h.getReward(JU),
-        progress: DU ? {
-          value: Math.min(tU, zU),
-          target: zU
+        key: me,
+        scope: Pe.scope,
+        id: Ne,
+        definition: Le,
+        difficulty: (0, qe.Q)(Le),
+        xp: (0, qe.jb)(Le),
+        unlockedAt: he,
+        undated: Ve && null !== he,
+        toClaim: ue,
+        claimableHere: ue && Ye.c.isClaimableIn(me, ee.rewardScopes),
+        reward: Ye.c.getReward(me),
+        progress: Fe ? {
+          value: Math.min(de, He),
+          target: He
         } : null,
-        tier: null !== (wU = uU(jU).get(eU)) && void 0 !== wU ? wU : null,
-        hidden: null === WU && !0 === lU.secret,
-        meta: AU(jU, lU),
-        progressLimit: (0, FU.X)(jU, lU),
-        companion: null === WU ? null : null !== (qU = (0, nU.c)(UU.companions, JU)) && void 0 !== qU ? qU : null,
-        countsIn: (0, FU.N)(jU, eU),
-        countsInMaxPerMinute: (0, FU._)(jU, lU)
+        tier: null !== (se = xe(Pe).get(Ne)) && void 0 !== se ? se : null,
+        hidden: null === he && !0 === Le.secret,
+        meta: Re(Pe, Le),
+        progressLimit: (0, qe.X)(Pe, Le),
+        companion: null === he ? null : null !== (Qe = (0, Me.e)(ee.companions, me)) && void 0 !== Qe ? Qe : null,
+        countsIn: (0, qe.N)(Pe, Ne),
+        countsInMaxPerMinute: (0, qe.$)(Pe, Le)
       }
     }
 
-    function JU(UU, jU, eU) {
-      var FU, OU;
-      const wU = (0, nU.h)();
-      for (const nU of jU.achUnlocked) wU[nU] = 0;
+    function me(ee, Pe, Ne) {
+      var qe, ye;
+      const se = (0, Me.k)();
+      for (const Me of Pe.achUnlocked) se[Me] = 0;
       return {
         hasRecord: !0,
-        releasedScopes: eU,
-        shown: (0, KU.c)(pU.h, eU).shown,
+        releasedScopes: Ne,
+        shown: (0, te.e)(Ye.c, Ne).shown,
         scopes: [],
         rewardScopes: [],
-        unlocks: wU,
-        claims: wU,
-        counters: (0, nU.h)(),
-        xp: null !== (FU = UU.achXp) && void 0 !== FU ? FU : 0,
-        level: (0, TU.j)(null !== (OU = UU.achXp) && void 0 !== OU ? OU : 0),
+        unlocks: se,
+        claims: se,
+        counters: (0, Me.k)(),
+        xp: null !== (qe = ee.achXp) && void 0 !== qe ? qe : 0,
+        level: (0, le.n)(null !== (ye = ee.achXp) && void 0 !== ye ? ye : 0),
         unclaimed: [],
         claimable: [],
-        showcase: UU.achShowcase,
+        showcase: ee.achShowcase,
         creatorGames: [],
         creatorSet: null,
-        companions: (0, nU.h)(),
+        companions: (0, Me.k)(),
         otherPlayer: {
-          secrets: jU.achSecrets
+          secrets: Pe.achSecrets
         }
       }
     }
 
-    function WU(UU, jU) {
-      var eU, FU, OU;
-      return null !== (eU = (0, nU.c)(null !== (FU = null === (OU = UU.otherPlayer) || void 0 === OU ? void 0 : OU.secrets) && void 0 !== FU ? FU : {}, jU)) && void 0 !== eU ? eU : 0
+    function he(ee, Pe) {
+      var Ne, qe, ye;
+      return null !== (Ne = (0, Me.e)(null !== (qe = null === (ye = ee.otherPlayer) || void 0 === ye ? void 0 : ye.secrets) && void 0 !== qe ? qe : {}, Pe)) && void 0 !== Ne ? Ne : 0
     }
 
-    function aU(UU) {
-      const jU = new Map;
+    function ue(ee) {
+      const Pe = new Map;
       for (const {
-          definition: nU
+          definition: Me
         }
-        of UU) {
-        var eU;
-        if (nU.hint) jU.set(nU.hint, (null !== (eU = jU.get(nU.hint)) && void 0 !== eU ? eU : 0) + 1)
+        of ee) {
+        var Ne;
+        if (Me.hint) Pe.set(Me.hint, (null !== (Ne = Pe.get(Me.hint)) && void 0 !== Ne ? Ne : 0) + 1)
       }
-      return [...jU]
+      return [...Pe]
     }
 
-    function zU(UU, jU) {
-      const eU = (0, OU.h)(jU),
-        nU = eU && UU.shown.getAchievementSet(eU.scope);
-      return nU && Object.hasOwn(nU.achievements, eU.name) ? lU(UU, nU, eU.name) : null
+    function He(ee, Pe) {
+      const Ne = (0, ye.j)(Pe),
+        Me = Ne && ee.shown.getAchievementSet(Ne.scope);
+      return Me && Object.hasOwn(Me.achievements, Ne.name) ? Le(ee, Me, Ne.name) : null
     }
 
-    function fU(UU, jU) {
-      return (0, wU.d)(jU) || Object.hasOwn(UU.unlocks, jU)
+    function Xe(ee, Pe) {
+      return (0, se.g)(Pe) || Object.hasOwn(ee.unlocks, Pe)
     }
 
-    function tU(UU, jU) {
-      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return Object.keys(jU.achievements).map((eU => lU(UU, jU, eU))).filter((jU => fU(UU, jU.key) && (!(0, FU.rb)(jU.definition, eU) || null !== jU.unlockedAt)))
+    function de(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      return Object.keys(Pe.achievements).map((Ne => Le(ee, Pe, Ne))).filter((Pe => Xe(ee, Pe.key) && (!(0, qe.rb)(Pe.definition, Ne) || null !== Pe.unlockedAt)))
     }
 
-    function HU(UU, jU) {
-      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now(),
-        nU = 0,
-        pU = 0,
-        KU = 0;
-      const TU = [];
-      for (const wU of (0, FU.jb)(jU, eU)) {
-        const eU = (0, OU.f)(jU.scope, wU);
-        if (!fU(UU, eU)) continue;
-        TU.push(wU);
-        const qU = (0, FU.gb)(jU.achievements[wU]);
-        KU += qU, Object.hasOwn(UU.unlocks, eU) && (nU++, pU += Object.hasOwn(UU.claims, eU) ? qU : 0)
+    function Ve(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now(),
+        Me = 0,
+        Ye = 0,
+        te = 0;
+      const le = [];
+      for (const se of (0, qe.lb)(Pe, Ne)) {
+        const Ne = (0, ye.h)(Pe.scope, se);
+        if (!Xe(ee, Ne)) continue;
+        le.push(se);
+        const Qe = (0, qe.jb)(Pe.achievements[se]);
+        te += Qe, Object.hasOwn(ee.unlocks, Ne) && (Me++, Ye += Object.hasOwn(ee.claims, Ne) ? Qe : 0)
       }
-      return nU = Math.min(TU.length, nU + WU(UU, jU.scope)), {
-        scope: jU.scope,
-        unlocked: nU,
-        total: TU.length,
-        toClaim: UU.unclaimed.filter((UU => {
-          const eU = (0, OU.h)(UU);
-          return (null === eU || void 0 === eU ? void 0 : eU.scope) === jU.scope && TU.includes(eU.name)
+      return Me = Math.min(le.length, Me + he(ee, Pe.scope)), {
+        scope: Pe.scope,
+        unlocked: Me,
+        total: le.length,
+        toClaim: ee.unclaimed.filter((ee => {
+          const Ne = (0, ye.j)(ee);
+          return (null === Ne || void 0 === Ne ? void 0 : Ne.scope) === Pe.scope && le.includes(Ne.name)
         })).length,
-        earnedXp: pU,
-        totalXp: KU,
-        fraction: 0 === TU.length ? 0 : nU / TU.length,
-        mastered: TU.length > 0 && nU === TU.length
+        earnedXp: Ye,
+        totalXp: te,
+        fraction: 0 === le.length ? 0 : Me / le.length,
+        mastered: le.length > 0 && Me === le.length
       }
     }
 
-    function DU(UU) {
-      return null === UU.progress ? 0 : UU.progress.value / UU.progress.target
+    function Fe(ee) {
+      return null === ee.progress ? 0 : ee.progress.value / ee.progress.target
     }
 
-    function RU(UU) {
-      return null === UU.unlockedAt && !UU.hidden && !(0, FU.rb)(UU.definition) && null !== UU.progress && UU.progress.value > 0
+    function Se(ee) {
+      return null === ee.unlockedAt && !ee.hidden && !(0, qe.rb)(ee.definition) && null !== ee.progress && ee.progress.value > 0
     }
 
-    function LU(UU, jU) {
-      return DU(jU) - DU(UU) || UU.xp - jU.xp
+    function Ze(ee, Pe) {
+      return Fe(Pe) - Fe(ee) || ee.xp - Pe.xp
     }
-    const SU = [
+    const je = [
       [10, "X"],
       [9, "IX"],
       [5, "V"],
@@ -670,168 +670,168 @@ export const modules = {
       [1, "I"]
     ];
 
-    function cU(UU) {
-      let jU = UU,
-        eU = "";
-      for (const [nU, FU] of SU)
-        for (; jU >= nU;) eU += FU, jU -= nU;
-      return eU
+    function Ke(ee) {
+      let Pe = ee,
+        Ne = "";
+      for (const [Me, qe] of je)
+        for (; Pe >= Me;) Ne += qe, Pe -= Me;
+      return Ne
     }
   },
-  42059: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => DU,
-      e: () => WU,
-      g: () => RU
+  41622: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Fe,
+      g: () => he,
+      h: () => Se
     });
-    var nU = eU(70),
-      FU = eU(2276),
-      OU = eU.n(FU),
-      pU = eU(769),
-      KU = eU(783),
-      TU = eU(2471),
-      wU = eU(2020),
-      qU = eU(2298),
-      uU = eU(2293),
-      AU = eU(1468);
-    const lU = new(OU())({
+    var Me = Ne(64),
+      qe = Ne(2261),
+      ye = Ne.n(qe),
+      Ye = Ne(742),
+      te = Ne(755),
+      le = Ne(2429),
+      se = Ne(2006),
+      Qe = Ne(2281),
+      xe = Ne(2275),
+      Re = Ne(1458);
+    const Le = new(ye())({
         ttl: 6e4,
         max: 100
       }),
-      JU = new Set;
+      me = new Set;
 
-    function WU() {
-      lU.clear();
-      for (const UU of JU) UU()
+    function he() {
+      Le.clear();
+      for (const ee of me) ee()
     }
 
-    function aU(UU) {
-      var jU, eU, nU;
-      return `${null!==(jU=UU.playerUrlId)&&void 0!==jU?jU:""}|${null!==(eU=UU.playerLowerCaseName)&&void 0!==eU?eU:""}|${null!==(nU=UU.achScope)&&void 0!==nU?nU:""}|${!0===UU.achAll}`
+    function ue(ee) {
+      var Pe, Ne, Me;
+      return `${null!==(Pe=ee.playerUrlId)&&void 0!==Pe?Pe:""}|${null!==(Ne=ee.playerLowerCaseName)&&void 0!==Ne?Ne:""}|${null!==(Me=ee.achScope)&&void 0!==Me?Me:""}|${!0===ee.achAll}`
     }
-    const zU = new Set([420, 435]),
-      fU = new WeakSet;
-    const tU = 1500;
+    const He = new Set([420, 435]),
+      Xe = new WeakSet;
+    const de = 1500;
 
-    function HU(UU, jU) {
-      const eU = aU(jU),
-        nU = lU.get(eU);
-      if ((null === nU || void 0 === nU ? void 0 : nU.userContext) === UU) return nU.response;
-      const FU = async function(UU, jU) {
+    function Ve(ee, Pe) {
+      const Ne = ue(Pe),
+        Me = Le.get(Ne);
+      if ((null === Me || void 0 === Me ? void 0 : Me.userContext) === ee) return Me.response;
+      const qe = async function(ee, Pe) {
         try {
-          return await UU()
-        } catch (nU) {
-          var eU;
-          if (!(nU instanceof pU.e) || 429 !== nU.httpCode) throw nU;
-          if (await (0, KU.L)((0, qU.h)(Math.max(tU, null !== (eU = nU.retryAfterMs) && void 0 !== eU ? eU : 0))), !jU()) throw fU.add(nU), nU;
-          return UU()
+          return await ee()
+        } catch (Me) {
+          var Ne;
+          if (!(Me instanceof Ye.b) || 429 !== Me.httpCode) throw Me;
+          if (await (0, te.E)((0, Qe.k)(Math.max(de, null !== (Ne = Me.retryAfterMs) && void 0 !== Ne ? Ne : 0))), !Pe()) throw Xe.add(Me), Me;
+          return ee()
         }
-      }((() => wU.e.makeSocialApiRequest("/social/get-player-achievements", UU, jU)), (() => {
-        var UU;
-        return (null === (UU = lU.get(eU)) || void 0 === UU ? void 0 : UU.response) === FU
-      })).then((UU => function(UU) {
-        var jU, eU;
-        return null === UU.achView ? UU : {
-          ...UU,
-          achReleasedScopes: null !== (jU = UU.achReleasedScopes) && void 0 !== jU ? jU : [],
-          achOwnAll: null !== (eU = UU.achOwnAll) && void 0 !== eU ? eU : null
+      }((() => se.c.makeSocialApiRequest("/social/get-player-achievements", ee, Pe)), (() => {
+        var ee;
+        return (null === (ee = Le.get(Ne)) || void 0 === ee ? void 0 : ee.response) === qe
+      })).then((ee => function(ee) {
+        var Pe, Ne;
+        return null === ee.achView ? ee : {
+          ...ee,
+          achReleasedScopes: null !== (Pe = ee.achReleasedScopes) && void 0 !== Pe ? Pe : [],
+          achOwnAll: null !== (Ne = ee.achOwnAll) && void 0 !== Ne ? Ne : null
         }
-      }(UU)));
-      return lU.set(eU, {
-        userContext: UU,
-        response: FU
-      }), FU.catch((UU => {
-        var jU;
-        ! function(UU) {
-          UU instanceof pU.e && zU.has(UU.httpCode) || UU instanceof Error && fU.has(UU) || (0, TU.reportClientError)("uncaught", UU, `achievements_${(0,uU.h)(UU)}`)
-        }(UU), (null === (jU = lU.get(eU)) || void 0 === jU ? void 0 : jU.response) === FU && lU.delete(eU)
-      })), FU
+      }(ee)));
+      return Le.set(Ne, {
+        userContext: ee,
+        response: qe
+      }), qe.catch((ee => {
+        var Pe;
+        ! function(ee) {
+          ee instanceof Ye.b && He.has(ee.httpCode) || ee instanceof Error && Xe.has(ee) || (0, le.reportClientError)("uncaught", ee, `achievements_${(0,xe.h)(ee)}`)
+        }(ee), (null === (Pe = Le.get(Ne)) || void 0 === Pe ? void 0 : Pe.response) === qe && Le.delete(Ne)
+      })), qe
     }
 
-    function DU(UU) {
-      return UU.urlId ? {
-        playerUrlId: UU.urlId
+    function Fe(ee) {
+      return ee.urlId ? {
+        playerUrlId: ee.urlId
       } : {
-        playerLowerCaseName: UU.name.toLowerCase()
+        playerLowerCaseName: ee.name.toLowerCase()
       }
     }
 
-    function RU(UU) {
+    function Se(ee) {
       const {
-        userContext: jU,
-        isUserContextUpdating: eU
-      } = (0, AU.b)(), FU = null === UU || void 0 === UU ? void 0 : UU.playerUrlId, OU = null === UU || void 0 === UU ? void 0 : UU.playerLowerCaseName, pU = null === UU || void 0 === UU ? void 0 : UU.achScope, KU = null === UU || void 0 === UU ? void 0 : UU.achAll, TU = UU && aU(UU), [wU, qU] = (0, nU.useState)({
+        userContext: Pe,
+        isUserContextUpdating: Ne
+      } = (0, Re.d)(), qe = null === ee || void 0 === ee ? void 0 : ee.playerUrlId, ye = null === ee || void 0 === ee ? void 0 : ee.playerLowerCaseName, Ye = null === ee || void 0 === ee ? void 0 : ee.achScope, te = null === ee || void 0 === ee ? void 0 : ee.achAll, le = ee && ue(ee), [se, Qe] = (0, Me.useState)({
         key: null,
         userContext: null,
         state: {
           status: "loading"
         }
-      }), [uU, lU] = (0, nU.useState)(0);
-      return (0, nU.useEffect)((() => {
-        const UU = () => {
-          lU((UU => UU + 1))
+      }), [xe, Le] = (0, Me.useState)(0);
+      return (0, Me.useEffect)((() => {
+        const ee = () => {
+          Le((ee => ee + 1))
         };
-        return JU.add(UU), () => {
-          JU.delete(UU)
+        return me.add(ee), () => {
+          me.delete(ee)
         }
-      }), []), (0, nU.useEffect)((() => {
-        if (null === TU || eU) return;
-        let UU = !0;
-        return qU((UU => UU.key === TU && UU.userContext === jU && "loaded" === UU.state.status ? UU : {
-          key: TU,
-          userContext: jU,
+      }), []), (0, Me.useEffect)((() => {
+        if (null === le || Ne) return;
+        let ee = !0;
+        return Qe((ee => ee.key === le && ee.userContext === Pe && "loaded" === ee.state.status ? ee : {
+          key: le,
+          userContext: Pe,
           state: {
             status: "loading"
           }
-        })), HU(jU, {
-          playerUrlId: FU,
-          playerLowerCaseName: OU,
-          achScope: pU,
-          achAll: KU
-        }).then((eU => {
-          UU && qU({
-            key: TU,
-            userContext: jU,
+        })), Ve(Pe, {
+          playerUrlId: qe,
+          playerLowerCaseName: ye,
+          achScope: Ye,
+          achAll: te
+        }).then((Ne => {
+          ee && Qe({
+            key: le,
+            userContext: Pe,
             state: {
               status: "loaded",
-              response: eU
+              response: Ne
             }
           })
-        })).catch((eU => {
-          console.error("Failed to load player achievements", eU), UU && qU({
-            key: TU,
-            userContext: jU,
+        })).catch((Ne => {
+          console.error("Failed to load player achievements", Ne), ee && Qe({
+            key: le,
+            userContext: Pe,
             state: {
               status: "failed"
             }
           })
         })), () => {
-          UU = !1
+          ee = !1
         }
-      }), [TU, eU, jU, uU]), wU.key === TU ? wU.state : {
+      }), [le, Ne, Pe, xe]), se.key === le ? se.state : {
         status: "loading"
       }
     }
   },
-  42592: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => FU,
-      e: () => nU,
-      h: () => KU
+  42179: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => qe,
+      f: () => Me,
+      j: () => te
     });
-    const nU = "Plugin|Achievements",
-      FU = 8,
-      OU = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+    const Me = "Plugin|Achievements",
+      qe = 8,
+      ye = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
 
-    function pU(UU) {
-      return "object" === typeof UU && null !== UU && !Array.isArray(UU)
+    function Ye(ee) {
+      return "object" === typeof ee && null !== ee && !Array.isArray(ee)
     }
 
-    function KU(UU) {
-      return pU(UU) && OU.includes(UU.achKind) ? UU : (console.warn("Ignored a malformed achievements message"), null)
+    function te(ee) {
+      return Ye(ee) && ye.includes(ee.achKind) ? ee : (console.warn("Ignored a malformed achievements message"), null)
     }
   },
-  44589: () => {}
+  44164: () => {}
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

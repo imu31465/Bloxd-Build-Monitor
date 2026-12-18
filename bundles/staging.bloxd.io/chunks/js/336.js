@@ -1,44 +1,44 @@
 export const id = 336;
 export const ids = [336];
 export const modules = {
-  42915: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => wU
+  42508: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => se
     });
-    var nU = eU(7448);
-    const FU = ["recordings", "videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"];
+    var Me = Ne(7343);
+    const qe = ["recordings", "videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"];
 
-    function OU(UU) {
-      return new Promise(((jU, eU) => {
-        UU.onsuccess = () => {
-          jU(UU.result)
-        }, UU.onerror = () => {
-          eU(UU.error)
+    function ye(ee) {
+      return new Promise(((Pe, Ne) => {
+        ee.onsuccess = () => {
+          Pe(ee.result)
+        }, ee.onerror = () => {
+          Ne(ee.error)
         }
       }))
     }
 
-    function pU(UU) {
-      return new Promise(((jU, eU) => {
-        UU.oncomplete = () => {
-          jU()
-        }, UU.onerror = () => {
-          eU(UU.error)
-        }, UU.onabort = () => {
-          var jU;
-          eU(null !== (jU = UU.error) && void 0 !== jU ? jU : new Error("IndexedDB transaction aborted"))
+    function Ye(ee) {
+      return new Promise(((Pe, Ne) => {
+        ee.oncomplete = () => {
+          Pe()
+        }, ee.onerror = () => {
+          Ne(ee.error)
+        }, ee.onabort = () => {
+          var Pe;
+          Ne(null !== (Pe = ee.error) && void 0 !== Pe ? Pe : new Error("IndexedDB transaction aborted"))
         }
       }))
     }
 
-    function KU(UU) {
-      return IDBKeyRange.bound([UU], [UU, []])
+    function te(ee) {
+      return IDBKeyRange.bound([ee], [ee, []])
     }
 
-    function TU(UU, jU) {
-      return IDBKeyRange.bound([UU, jU], [UU, jU, []])
+    function le(ee, Pe) {
+      return IDBKeyRange.bound([ee, Pe], [ee, Pe, []])
     }
-    class wU {
+    class se {
       constructor() {
         this.db = null, this.opening = null, this.failed = !1, this.tailRecordings = new Set
       }
@@ -52,419 +52,419 @@ export const modules = {
           return !1
         }
       }
-      putRecording(UU) {
-        this.write(["recordings"], (jU => {
-          jU.objectStore("recordings").put(UU)
+      putRecording(ee) {
+        this.write(["recordings"], (Pe => {
+          Pe.objectStore("recordings").put(ee)
         }))
       }
-      putVideoSequence(UU, jU, eU) {
-        this.write(["recordings", "videoSequences"], (nU => {
-          nU.objectStore("recordings").put(UU), nU.objectStore("videoSequences").put({
-            recordingId: UU.recordingId,
-            segmentId: jU,
-            sequence: eU
+      putVideoSequence(ee, Pe, Ne) {
+        this.write(["recordings", "videoSequences"], (Me => {
+          Me.objectStore("recordings").put(ee), Me.objectStore("videoSequences").put({
+            recordingId: ee.recordingId,
+            segmentId: Pe,
+            sequence: Ne
           })
         }))
       }
-      appendVideo(UU, jU) {
-        this.write(["videoHeaders", "videoChunks"], (eU => {
-          eU.objectStore("videoHeaders").put(UU);
-          const nU = eU.objectStore("videoChunks");
-          for (const UU of jU) nU.put(UU)
+      appendVideo(ee, Pe) {
+        this.write(["videoHeaders", "videoChunks"], (Ne => {
+          Ne.objectStore("videoHeaders").put(ee);
+          const Me = Ne.objectStore("videoChunks");
+          for (const ee of Pe) Me.put(ee)
         }))
       }
-      putVideoProgress(UU, jU) {
-        this.write(["videoProgress", "videoChunks"], (eU => {
-          if (eU.objectStore("videoProgress").put(UU), jU > 0) {
+      putVideoProgress(ee, Pe) {
+        this.write(["videoProgress", "videoChunks"], (Ne => {
+          if (Ne.objectStore("videoProgress").put(ee), Pe > 0) {
             const {
-              recordingId: nU,
-              segmentId: FU
-            } = UU;
-            eU.objectStore("videoChunks").delete(IDBKeyRange.bound([nU, FU, 0], [nU, FU, jU], !1, !0))
+              recordingId: Me,
+              segmentId: qe
+            } = ee;
+            Ne.objectStore("videoChunks").delete(IDBKeyRange.bound([Me, qe, 0], [Me, qe, Pe], !1, !0))
           }
         }))
       }
-      removeVideoChunks(UU, jU) {
-        this.write(["videoChunks"], (eU => {
-          eU.objectStore("videoChunks").delete(TU(UU, jU))
+      removeVideoChunks(ee, Pe) {
+        this.write(["videoChunks"], (Ne => {
+          Ne.objectStore("videoChunks").delete(le(ee, Pe))
         }))
       }
-      removeVideo(UU, jU) {
-        this.write(["videoHeaders", "videoChunks", "videoSequences", "videoProgress"], (eU => {
-          eU.objectStore("videoHeaders").delete([UU, jU]), eU.objectStore("videoChunks").delete(TU(UU, jU)), eU.objectStore("videoSequences").delete([UU, jU]), eU.objectStore("videoProgress").delete([UU, jU])
+      removeVideo(ee, Pe) {
+        this.write(["videoHeaders", "videoChunks", "videoSequences", "videoProgress"], (Ne => {
+          Ne.objectStore("videoHeaders").delete([ee, Pe]), Ne.objectStore("videoChunks").delete(le(ee, Pe)), Ne.objectStore("videoSequences").delete([ee, Pe]), Ne.objectStore("videoProgress").delete([ee, Pe])
         }))
       }
-      putTelemetry(UU) {
-        this.write(["telemetry"], (jU => {
-          jU.objectStore("telemetry").put(UU)
+      putTelemetry(ee) {
+        this.write(["telemetry"], (Pe => {
+          Pe.objectStore("telemetry").put(ee)
         }))
       }
-      removeTelemetry(UU, jU) {
-        this.write(["telemetry"], (eU => {
-          eU.objectStore("telemetry").delete([UU, jU])
+      removeTelemetry(ee, Pe) {
+        this.write(["telemetry"], (Ne => {
+          Ne.objectStore("telemetry").delete([ee, Pe])
         }))
       }
-      putDom(UU) {
-        this.write(["dom"], (jU => {
-          jU.objectStore("dom").put(UU)
+      putDom(ee) {
+        this.write(["dom"], (Pe => {
+          Pe.objectStore("dom").put(ee)
         }))
       }
-      queueDom(UU, jU, eU) {
-        this.write(["recordings", "dom", "domTail"], (nU => {
-          nU.objectStore("recordings").put(UU), nU.objectStore("dom").put(jU), nU.objectStore("domTail").delete(TU(jU.recordingId, eU))
-        }), (nU => {
-          console.warn(`Session replay couldn't journal page recording chunk ${jU.sequence}; a closing tab may lose it.`, nU), this.write(["recordings", "domTail"], (nU => {
-            nU.objectStore("recordings").put(UU), nU.objectStore("domTail").delete(TU(jU.recordingId, eU))
+      queueDom(ee, Pe, Ne) {
+        this.write(["recordings", "dom", "domTail"], (Me => {
+          Me.objectStore("recordings").put(ee), Me.objectStore("dom").put(Pe), Me.objectStore("domTail").delete(le(Pe.recordingId, Ne))
+        }), (Me => {
+          console.warn(`Session replay couldn't journal page recording chunk ${Pe.sequence}; a closing tab may lose it.`, Me), this.write(["recordings", "domTail"], (Me => {
+            Me.objectStore("recordings").put(ee), Me.objectStore("domTail").delete(le(Pe.recordingId, Ne))
           }))
         }))
       }
-      putDomTail(UU) {
-        this.tailRecordings.add(UU.recordingId), this.write(["domTail"], (jU => {
-          jU.objectStore("domTail").put(UU)
+      putDomTail(ee) {
+        this.tailRecordings.add(ee.recordingId), this.write(["domTail"], (Pe => {
+          Pe.objectStore("domTail").put(ee)
         }))
       }
-      removeDomTail(UU, jU) {
-        this.write(["domTail"], (eU => {
-          eU.objectStore("domTail").delete(TU(UU, jU))
+      removeDomTail(ee, Pe) {
+        this.write(["domTail"], (Ne => {
+          Ne.objectStore("domTail").delete(le(ee, Pe))
         }))
       }
-      removeDom(UU, jU) {
-        this.write(["dom"], (eU => {
-          eU.objectStore("dom").delete([UU, jU])
+      removeDom(ee, Pe) {
+        this.write(["dom"], (Ne => {
+          Ne.objectStore("dom").delete([ee, Pe])
         }))
       }
-      putTimeline(UU) {
-        this.write(["timeline"], (jU => {
-          jU.objectStore("timeline").put(UU)
+      putTimeline(ee) {
+        this.write(["timeline"], (Pe => {
+          Pe.objectStore("timeline").put(ee)
         }))
       }
-      removeTimeline(UU, jU) {
-        0 !== jU.length && this.write(["timeline"], (eU => {
-          const nU = eU.objectStore("timeline");
-          for (const FU of jU) nU.delete([UU, FU])
+      removeTimeline(ee, Pe) {
+        0 !== Pe.length && this.write(["timeline"], (Ne => {
+          const Me = Ne.objectStore("timeline");
+          for (const qe of Pe) Me.delete([ee, qe])
         }))
       }
       async listRecordings() {
-        const UU = await this.open();
-        return await OU(UU.transaction("recordings", "readonly").objectStore("recordings").getAll())
+        const ee = await this.open();
+        return await ye(ee.transaction("recordings", "readonly").objectStore("recordings").getAll())
       }
-      async read(UU) {
-        const jU = (await this.open()).transaction(["videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"], "readonly"),
-          eU = KU(UU.recordingId),
-          nU = UU => OU(jU.objectStore(UU).getAll(eU)),
-          [FU, pU, TU, wU, qU, uU, AU, lU] = await Promise.all([nU("videoHeaders"), nU("videoChunks"), nU("videoSequences"), nU("videoProgress"), nU("telemetry"), nU("dom"), nU("domTail"), nU("timeline")]);
+      async read(ee) {
+        const Pe = (await this.open()).transaction(["videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"], "readonly"),
+          Ne = te(ee.recordingId),
+          Me = ee => ye(Pe.objectStore(ee).getAll(Ne)),
+          [qe, Ye, le, se, Qe, xe, Re, Le] = await Promise.all([Me("videoHeaders"), Me("videoChunks"), Me("videoSequences"), Me("videoProgress"), Me("telemetry"), Me("dom"), Me("domTail"), Me("timeline")]);
         return {
-          recording: UU,
-          telemetry: qU,
-          dom: uU,
-          domTails: AU,
-          timeline: lU,
-          video: FU.map((UU => {
-            var jU, eU, nU;
+          recording: ee,
+          telemetry: Qe,
+          dom: xe,
+          domTails: Re,
+          timeline: Le,
+          video: qe.map((ee => {
+            var Pe, Ne, Me;
             return {
-              header: UU,
-              sequence: null !== (jU = null === (eU = TU.find((jU => jU.segmentId === UU.segmentId))) || void 0 === eU ? void 0 : eU.sequence) && void 0 !== jU ? jU : null,
-              progress: null !== (nU = wU.find((jU => jU.segmentId === UU.segmentId))) && void 0 !== nU ? nU : null,
-              chunks: pU.filter((jU => jU.segmentId === UU.segmentId))
+              header: ee,
+              sequence: null !== (Pe = null === (Ne = le.find((Pe => Pe.segmentId === ee.segmentId))) || void 0 === Ne ? void 0 : Ne.sequence) && void 0 !== Pe ? Pe : null,
+              progress: null !== (Me = se.find((Pe => Pe.segmentId === ee.segmentId))) && void 0 !== Me ? Me : null,
+              chunks: Ye.filter((Pe => Pe.segmentId === ee.segmentId))
             }
           }))
         }
       }
-      async deleteRecording(UU) {
-        const jU = (await this.open()).transaction([...FU], "readwrite");
-        jU.objectStore("recordings").delete(UU);
-        for (const eU of FU.slice(1)) jU.objectStore(eU).delete(KU(UU));
-        await pU(jU)
+      async deleteRecording(ee) {
+        const Pe = (await this.open()).transaction([...qe], "readwrite");
+        Pe.objectStore("recordings").delete(ee);
+        for (const Ne of qe.slice(1)) Pe.objectStore(Ne).delete(te(ee));
+        await Ye(Pe)
       }
-      async forgetSent(UU, jU) {
-        const eU = (await this.open()).transaction([...FU], "readwrite"),
+      async forgetSent(ee, Pe) {
+        const Ne = (await this.open()).transaction([...qe], "readwrite"),
           {
-            recordingId: nU
-          } = UU;
-        eU.objectStore("recordings").put(UU);
-        for (const FU of jU.videoSegmentIds) eU.objectStore("videoHeaders").delete([nU, FU]), eU.objectStore("videoChunks").delete(TU(nU, FU)), eU.objectStore("videoSequences").delete([nU, FU]), eU.objectStore("videoProgress").delete([nU, FU]);
-        for (const FU of jU.telemetrySequences) eU.objectStore("telemetry").delete([nU, FU]);
-        for (const FU of jU.domSequences) eU.objectStore("dom").delete([nU, FU]);
-        for (const FU of jU.domTailChunks) eU.objectStore("domTail").delete(TU(nU, FU));
-        for (const FU of jU.timelineUuids) eU.objectStore("timeline").delete([nU, FU]);
-        await pU(eU)
+            recordingId: Me
+          } = ee;
+        Ne.objectStore("recordings").put(ee);
+        for (const qe of Pe.videoSegmentIds) Ne.objectStore("videoHeaders").delete([Me, qe]), Ne.objectStore("videoChunks").delete(le(Me, qe)), Ne.objectStore("videoSequences").delete([Me, qe]), Ne.objectStore("videoProgress").delete([Me, qe]);
+        for (const qe of Pe.telemetrySequences) Ne.objectStore("telemetry").delete([Me, qe]);
+        for (const qe of Pe.domSequences) Ne.objectStore("dom").delete([Me, qe]);
+        for (const qe of Pe.domTailChunks) Ne.objectStore("domTail").delete(le(Me, qe));
+        for (const qe of Pe.timelineUuids) Ne.objectStore("timeline").delete([Me, qe]);
+        await Ye(Ne)
       }
-      write(UU, jU) {
-        let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : UU => {
-          this.fail(UU)
+      write(ee, Pe) {
+        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ee => {
+          this.fail(ee)
         };
         if (this.failed) return;
-        const nU = nU => {
+        const Me = Me => {
           try {
-            var FU;
-            const OU = nU.transaction(UU, "readwrite");
-            jU(OU), null === (FU = OU.commit) || void 0 === FU || FU.call(OU), pU(OU).catch(eU)
-          } catch (OU) {
-            eU(OU)
+            var qe;
+            const ye = Me.transaction(ee, "readwrite");
+            Pe(ye), null === (qe = ye.commit) || void 0 === qe || qe.call(ye), Ye(ye).catch(Ne)
+          } catch (ye) {
+            Ne(ye)
           }
         };
-        null === this.db ? this.open().then(nU, (UU => {
-          this.fail(UU)
-        })) : nU(this.db)
+        null === this.db ? this.open().then(Me, (ee => {
+          this.fail(ee)
+        })) : Me(this.db)
       }
-      fail(UU) {
-        this.failed || (this.failed = !0, console.warn("Session replay can't keep its upload journal; what a closing tab leaves unsent will be lost.", UU), this.dropTails())
+      fail(ee) {
+        this.failed || (this.failed = !0, console.warn("Session replay can't keep its upload journal; what a closing tab leaves unsent will be lost.", ee), this.dropTails())
       }
       dropTails() {
         if (null === this.db || 0 === this.tailRecordings.size) return;
-        const UU = UU => {
-          console.warn("Session replay couldn't drop its page recording tails from its upload journal.", UU)
+        const ee = ee => {
+          console.warn("Session replay couldn't drop its page recording tails from its upload journal.", ee)
         };
         try {
-          const jU = this.db.transaction(["domTail"], "readwrite");
-          for (const UU of this.tailRecordings) jU.objectStore("domTail").delete(KU(UU));
-          pU(jU).catch(UU)
-        } catch (jU) {
-          UU(jU)
+          const Pe = this.db.transaction(["domTail"], "readwrite");
+          for (const ee of this.tailRecordings) Pe.objectStore("domTail").delete(te(ee));
+          Ye(Pe).catch(ee)
+        } catch (Pe) {
+          ee(Pe)
         }
       }
       open() {
-        return this.opening ??= new Promise(((UU, jU) => {
-          const eU = indexedDB.open(nU.k, 5);
-          eU.onupgradeneeded = UU => {
-            const jU = eU.result;
-            UU.oldVersion < 1 && (jU.createObjectStore("recordings", {
+        return this.opening ??= new Promise(((ee, Pe) => {
+          const Ne = indexedDB.open(Me.p, 5);
+          Ne.onupgradeneeded = ee => {
+            const Pe = Ne.result;
+            ee.oldVersion < 1 && (Pe.createObjectStore("recordings", {
               keyPath: "recordingId"
-            }), jU.createObjectStore("videoHeaders", {
+            }), Pe.createObjectStore("videoHeaders", {
               keyPath: ["recordingId", "segmentId"]
-            }), jU.createObjectStore("videoChunks", {
+            }), Pe.createObjectStore("videoChunks", {
               keyPath: ["recordingId", "segmentId", "index"]
-            }), jU.createObjectStore("videoSequences", {
+            }), Pe.createObjectStore("videoSequences", {
               keyPath: ["recordingId", "segmentId"]
-            }), jU.createObjectStore("telemetry", {
+            }), Pe.createObjectStore("telemetry", {
               keyPath: ["recordingId", "sequence"]
-            })), UU.oldVersion < 2 && jU.createObjectStore("videoProgress", {
+            })), ee.oldVersion < 2 && Pe.createObjectStore("videoProgress", {
               keyPath: ["recordingId", "segmentId"]
-            }), UU.oldVersion < 3 && jU.createObjectStore("dom", {
+            }), ee.oldVersion < 3 && Pe.createObjectStore("dom", {
               keyPath: ["recordingId", "sequence"]
-            }), UU.oldVersion < 4 && jU.createObjectStore("domTail", {
+            }), ee.oldVersion < 4 && Pe.createObjectStore("domTail", {
               keyPath: ["recordingId", "chunkIndex", "fromChar"]
-            }), jU.createObjectStore("timeline", {
+            }), Pe.createObjectStore("timeline", {
               keyPath: ["recordingId", "uuid"]
             })
           };
-          let FU = !1;
-          eU.onblocked = () => {
-            FU = !0, jU(new Error("An older tab holds the upload journal at an earlier version"))
-          }, eU.onsuccess = () => {
-            FU ? eU.result.close() : (this.db = eU.result, this.db.onversionchange = () => {
-              var UU;
-              this.dropTails(), null === (UU = this.db) || void 0 === UU || UU.close(), this.db = null, this.opening = null
-            }, UU(eU.result))
-          }, eU.onerror = () => {
-            jU(eU.error)
+          let qe = !1;
+          Ne.onblocked = () => {
+            qe = !0, Pe(new Error("An older tab holds the upload journal at an earlier version"))
+          }, Ne.onsuccess = () => {
+            qe ? Ne.result.close() : (this.db = Ne.result, this.db.onversionchange = () => {
+              var ee;
+              this.dropTails(), null === (ee = this.db) || void 0 === ee || ee.close(), this.db = null, this.opening = null
+            }, ee(Ne.result))
+          }, Ne.onerror = () => {
+            Pe(Ne.error)
           }
         })), this.opening
       }
     }
   },
-  42872: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => TU,
-      g: () => OU,
-      k: () => KU
+  42469: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => le,
+      f: () => ye,
+      i: () => te
     });
-    var nU = eU(42860);
-    const FU = new TextEncoder;
+    var Me = Ne(42452);
+    const qe = new TextEncoder;
 
-    function OU(UU, jU) {
-      return new Blob([FU.encode(`${JSON.stringify(UU)}\n`), jU], {
+    function ye(ee, Pe) {
+      return new Blob([qe.encode(`${JSON.stringify(ee)}\n`), Pe], {
         type: "text/plain"
       })
     }
-    class pU {
-      constructor(UU, jU) {
-        let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
-        this.token = UU, this.relay = jU, this.nowMs = eU, this.refused = !1, this.skipUntilMs = 0
+    class Ye {
+      constructor(ee, Pe) {
+        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
+        this.token = ee, this.relay = Pe, this.nowMs = Ne, this.refused = !1, this.skipUntilMs = 0
       }
-      async send(UU, jU, eU, FU, pU) {
-        if (this.goesDirect(jU, eU)) return null;
-        const KU = OU({
+      async send(ee, Pe, Ne, qe, Ye) {
+        if (this.goesDirect(Pe, Ne)) return null;
+        const te = ye({
             token: this.token,
-            contentType: eU,
-            target: UU
-          }, jU),
-          TU = {
+            contentType: Ne,
+            target: ee
+          }, Pe),
+          le = {
             method: "POST",
             headers: {
               "Content-Type": "text/plain"
             },
-            body: KU,
-            signal: FU
+            body: te,
+            signal: qe
           };
-        let wU;
+        let se;
         try {
-          const UU = jU.byteLength <= nU.b ? await nU.e.fetch(this.relay.url, TU, KU.size, eU) : await fetch(this.relay.url, TU);
-          if (!UU.ok) throw new Error(`HTTP ${UU.status}`);
-          if (wU = await UU.json(), "refused" !== wU.outcome && ("forwarded" !== wU.outcome || !Number.isInteger(wU.status))) throw new Error(`Unexpected relay answer ${JSON.stringify(wU)}`)
-        } catch (qU) {
-          if (!0 === (null === pU || void 0 === pU ? void 0 : pU.aborted)) throw qU;
-          return console.warn("Session replay couldn't relay an upload through the part joiner; uploading straight to storage.", qU), this.skipUntilMs = this.nowMs() + 12e4, null
+          const ee = Pe.byteLength <= Me.b ? await Me.c.fetch(this.relay.url, le, te.size, Ne) : await fetch(this.relay.url, le);
+          if (!ee.ok) throw new Error(`HTTP ${ee.status}`);
+          if (se = await ee.json(), "refused" !== se.outcome && ("forwarded" !== se.outcome || !Number.isInteger(se.status))) throw new Error(`Unexpected relay answer ${JSON.stringify(se)}`)
+        } catch (Qe) {
+          if (!0 === (null === Ye || void 0 === Ye ? void 0 : Ye.aborted)) throw Qe;
+          return console.warn("Session replay couldn't relay an upload through the part joiner; uploading straight to storage.", Qe), this.skipUntilMs = this.nowMs() + 12e4, null
         }
-        return "refused" === wU.outcome ? (console.info(`Session replay's part joiner refused to relay (${wU.reason}); uploading straight to storage.`), this.refused = !0, null) : wU.status
+        return "refused" === se.outcome ? (console.info(`Session replay's part joiner refused to relay (${se.reason}); uploading straight to storage.`), this.refused = !0, null) : se.status
       }
-      beacon(UU, jU, eU, nU) {
-        if (this.goesDirect(jU, eU)) return null;
-        const FU = OU({
+      beacon(ee, Pe, Ne, Me) {
+        if (this.goesDirect(Pe, Ne)) return null;
+        const qe = ye({
           token: this.token,
-          contentType: eU,
-          target: UU
-        }, jU);
-        return nU.sendUploadBeacon(this.relay.url, FU, FU.size)
+          contentType: Ne,
+          target: ee
+        }, Pe);
+        return Me.sendUploadBeacon(this.relay.url, qe, qe.size)
       }
-      goesDirect(UU, jU) {
-        return this.refused || this.nowMs() < this.skipUntilMs || UU.byteLength > this.relay.maxBytes || "video/mp4" === jU
+      goesDirect(ee, Pe) {
+        return this.refused || this.nowMs() < this.skipUntilMs || ee.byteLength > this.relay.maxBytes || "video/mp4" === Pe
       }
     }
 
-    function KU(UU) {
-      return void 0 === (null === UU || void 0 === UU ? void 0 : UU.relay) ? null : new pU(UU.token, UU.relay)
+    function te(ee) {
+      return void 0 === (null === ee || void 0 === ee ? void 0 : ee.relay) ? null : new Ye(ee.token, ee.relay)
     }
-    class TU {
+    class le {
       constructor() {
         this.relays = new Map
       }
-      for (UU) {
-        let jU = this.relays.get(UU.recordingId);
-        return void 0 === jU && (jU = KU(UU.partJoiner), this.relays.set(UU.recordingId, jU)), jU
+      for (ee) {
+        let Pe = this.relays.get(ee.recordingId);
+        return void 0 === Pe && (Pe = te(ee.partJoiner), this.relays.set(ee.recordingId, Pe)), Pe
       }
     }
   },
-  42883: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => JU,
-      g: () => lU,
-      i: () => TU
+  42483: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => me,
+      e: () => Le,
+      h: () => le
     });
-    var nU = eU(42860),
-      FU = eU(1560),
-      OU = eU(42874);
-    const pU = 1024;
+    var Me = Ne(42452),
+      qe = Ne(1565),
+      ye = Ne(42477);
+    const Ye = 1024;
 
-    function KU(UU) {
-      return 6e4 + Math.ceil(UU / 16384 * 1e3)
+    function te(ee) {
+      return 6e4 + Math.ceil(ee / 16384 * 1e3)
     }
 
-    function TU(UU, jU, eU) {
-      const FU = new FormData;
-      let OU = jU.byteLength + pU;
-      for (const [pU, KU] of Object.entries(UU.fields)) FU.append(pU, KU), OU += (0, nU.h)(pU) + (0, nU.h)(KU);
-      return FU.append("file", new Blob([jU], {
-        type: eU
+    function le(ee, Pe, Ne) {
+      const qe = new FormData;
+      let ye = Pe.byteLength + Ye;
+      for (const [Ye, te] of Object.entries(ee.fields)) qe.append(Ye, te), ye += (0, Me.d)(Ye) + (0, Me.d)(te);
+      return qe.append("file", new Blob([Pe], {
+        type: Ne
       })), {
-        form: FU,
-        byteLength: OU
+        form: qe,
+        byteLength: ye
       }
     }
 
-    function wU(UU, jU, eU) {
-      return new OU.e(`Segment ${UU} failed with ${jU}${null===eU?"":` (${eU})`}`, jU, eU)
+    function se(ee, Pe, Ne) {
+      return new ye.c(`Segment ${ee} failed with ${Pe}${null===Ne?"":` (${Ne})`}`, Pe, Ne)
     }
 
-    function qU(UU) {
-      if (UU < 200 || UU > 299) throw wU("POST", UU, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
+    function Qe(ee) {
+      if (ee < 200 || ee > 299) throw se("POST", ee, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
     }
 
-    function uU(UU, jU) {
-      if ((UU < 200 || UU > 299) && (!jU || 412 !== UU)) throw wU("PUT", UU, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
+    function xe(ee, Pe) {
+      if ((ee < 200 || ee > 299) && (!Pe || 412 !== ee)) throw se("PUT", ee, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
     }
-    async function AU(UU) {
-      var jU, eU;
-      if (UU.ok) return null;
-      let nU;
+    async function Re(ee) {
+      var Pe, Ne;
+      if (ee.ok) return null;
+      let Me;
       try {
-        nU = await UU.text()
-      } catch (FU) {
-        return console.warn("Session replay couldn't read storage's error answer", FU), null
+        Me = await ee.text()
+      } catch (qe) {
+        return console.warn("Session replay couldn't read storage's error answer", qe), null
       }
-      return null !== (jU = null === (eU = /<Code>([^<]+)<\/Code>/.exec(nU)) || void 0 === eU ? void 0 : eU[1]) && void 0 !== jU ? jU : null
+      return null !== (Pe = null === (Ne = /<Code>([^<]+)<\/Code>/.exec(Me)) || void 0 === Ne ? void 0 : Ne[1]) && void 0 !== Pe ? Pe : null
     }
-    class lU {
-      constructor(UU) {
-        var jU;
-        let eU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.segmentUploadUrl = UU, this.deadline = void 0, this.relay = void 0, this.deadline = eU.deadline, this.relay = null !== (jU = eU.relay) && void 0 !== jU ? jU : null
+    class Le {
+      constructor(ee) {
+        var Pe;
+        let Ne = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.segmentUploadUrl = ee, this.deadline = void 0, this.relay = void 0, this.deadline = Ne.deadline, this.relay = null !== (Pe = Ne.relay) && void 0 !== Pe ? Pe : null
       }
-      requestPutUrl(UU) {
-        return this.presign(UU)
+      requestPutUrl(ee) {
+        return this.presign(ee)
       }
-      requestPostTargets(UU) {
-        return this.presign(UU)
+      requestPostTargets(ee) {
+        return this.presign(ee)
       }
-      async presign(UU) {
-        const jU = await fetch(this.segmentUploadUrl, {
+      async presign(ee) {
+        const Pe = await fetch(this.segmentUploadUrl, {
           method: "POST",
           headers: {
             "Content-Type": "application/json"
           },
-          body: JSON.stringify(UU),
+          body: JSON.stringify(ee),
           signal: this.signal(6e4)
         });
-        if (!jU.ok) throw new OU.e(`Segment presign failed with ${jU.status}`, jU.status);
-        return await jU.json()
+        if (!Pe.ok) throw new ye.c(`Segment presign failed with ${Pe.status}`, Pe.status);
+        return await Pe.json()
       }
-      async put(UU, jU, eU, FU) {
-        const OU = await this.sendThroughRelay({
+      async put(ee, Pe, Ne, qe) {
+        const ye = await this.sendThroughRelay({
           method: "PUT",
-          url: UU,
-          ifNoneMatch: FU
-        }, jU, eU);
-        if (null !== OU) return void uU(OU, FU);
-        const pU = {
+          url: ee,
+          ifNoneMatch: qe
+        }, Pe, Ne);
+        if (null !== ye) return void xe(ye, qe);
+        const Ye = {
             method: "PUT",
             headers: {
-              "Content-Type": eU,
-              ...FU ? {
+              "Content-Type": Ne,
+              ...qe ? {
                 "If-None-Match": "*"
               } : {}
             },
-            body: jU,
-            signal: this.signal(KU(jU.byteLength))
+            body: Pe,
+            signal: this.signal(te(Pe.byteLength))
           },
-          TU = jU.byteLength <= nU.b ? await nU.e.fetch(UU, pU, jU.byteLength, eU) : await fetch(UU, pU);
-        uU(TU.status, FU, await AU(TU))
+          le = Pe.byteLength <= Me.b ? await Me.c.fetch(ee, Ye, Pe.byteLength, Ne) : await fetch(ee, Ye);
+        xe(le.status, qe, await Re(le))
       }
-      async post(UU, jU, eU) {
-        const FU = await this.sendThroughRelay({
+      async post(ee, Pe, Ne) {
+        const qe = await this.sendThroughRelay({
           method: "POST",
-          url: UU.url,
-          fields: UU.fields
-        }, jU, eU);
-        if (null !== FU) return void qU(FU);
+          url: ee.url,
+          fields: ee.fields
+        }, Pe, Ne);
+        if (null !== qe) return void Qe(qe);
         const {
-          form: OU,
-          byteLength: pU
-        } = TU(UU, jU, eU), wU = {
+          form: ye,
+          byteLength: Ye
+        } = le(ee, Pe, Ne), se = {
           method: "POST",
-          body: OU,
-          signal: this.signal(KU(pU))
-        }, uU = pU <= nU.b ? await nU.e.fetch(UU.url, wU, pU, eU) : await fetch(UU.url, wU);
-        qU(uU.status, await AU(uU))
+          body: ye,
+          signal: this.signal(te(Ye))
+        }, xe = Ye <= Me.b ? await Me.c.fetch(ee.url, se, Ye, Ne) : await fetch(ee.url, se);
+        Qe(xe.status, await Re(xe))
       }
-      async sendThroughRelay(UU, jU, eU) {
-        return null === this.relay ? null : await this.relay.send(UU, jU, eU, this.signal(KU(jU.byteLength)), this.deadline)
+      async sendThroughRelay(ee, Pe, Ne) {
+        return null === this.relay ? null : await this.relay.send(ee, Pe, Ne, this.signal(te(Pe.byteLength)), this.deadline)
       }
-      signal(UU) {
-        const jU = (0, FU.x)(UU);
-        return void 0 === this.deadline ? jU : (0, FU.p)([this.deadline, jU])
+      signal(ee) {
+        const Pe = (0, qe.x)(ee);
+        return void 0 === this.deadline ? Pe : (0, qe.q)([this.deadline, Pe])
       }
     }
-    class JU {
-      async requestPutUrl(UU) {
+    class me {
+      async requestPutUrl(ee) {
         return {
           uploadUrl: "",
           ifNoneMatch: !1
         }
       }
-      async requestPostTargets(UU) {
+      async requestPostTargets(ee) {
         return {
           targets: Array.from({
-            length: UU.parts.count
+            length: ee.parts.count
           }, (() => ({
             url: "",
             fields: {}
@@ -480,36 +480,36 @@ export const modules = {
       }
     }
   },
-  42832: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => pU
+  42420: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Ye
     });
-    var nU = eU(41584),
-      FU = eU.n(nU);
+    var Me = Ne(41092),
+      qe = Ne.n(Me);
 
-    function OU() {
-      return FU()('(()=>{var UU={8:(UU,jU,eU)=>{function nU(){return"object"===typeof process&&"object"===typeof process.versions&&"undefined"!==typeof process.versions.node}function FU(UU){return UU instanceof Uint8Array&&(!nU()||!Buffer.isBuffer(UU))}function OU(UU){return UU instanceof ArrayBuffer}function pU(UU){return!!nU()&&Buffer.isBuffer(UU)}var KU=eU(10).d,TU=eU(12).b,wU="Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";jU.d=function(UU){if(!FU(UU)&&!OU(UU)&&!pU(UU))throw new TypeError(wU);var jU=!1,eU=!1;FU(UU)?jU=!0:OU(UU)&&(eU=!0,UU=new Uint8Array(UU));var nU,KU,qU,uU=new TU(UU),AU=uU.maxCompressedLength();if(jU?(nU=new Uint8Array(AU),qU=uU.compressToBuffer(nU)):eU?(nU=new ArrayBuffer(AU),KU=new Uint8Array(nU),qU=uU.compressToBuffer(KU)):(nU=Buffer.alloc(AU),qU=uU.compressToBuffer(nU)),!nU.slice){var lU=new Uint8Array(Array.prototype.slice.call(nU,0,qU));if(jU)return lU;if(eU)return lU.buffer;throw new Error("Not implemented")}return nU.slice(0,qU)}},12:(UU,jU)=>{var eU=new Array(15);function nU(UU,jU){return 506832829*UU>>>jU}function FU(UU,jU){return UU[jU]+(UU[jU+1]<<8)+(UU[jU+2]<<16)+(UU[jU+3]<<24)}function OU(UU,jU,eU){return UU[jU]===UU[eU]&&UU[jU+1]===UU[eU+1]&&UU[jU+2]===UU[eU+2]&&UU[jU+3]===UU[eU+3]}function pU(UU,jU,eU,nU,FU){return eU<=60?(nU[FU]=eU-1<<2,FU+=1):eU<256?(nU[FU]=240,nU[FU+1]=eU-1,FU+=2):(nU[FU]=244,nU[FU+1]=eU-1&255,nU[FU+2]=eU-1>>>8,FU+=3),function(UU,jU,eU,nU,FU){var OU;for(OU=0;OU<FU;OU++)eU[nU+OU]=UU[jU+OU]}(UU,jU,nU,FU,eU),FU+eU}function KU(UU,jU,eU,nU){return nU<12&&eU<2048?(UU[jU]=1+(nU-4<<2)+(eU>>>8<<5),UU[jU+1]=255&eU,jU+2):(UU[jU]=2+(nU-1<<2),UU[jU+1]=255&eU,UU[jU+2]=eU>>>8,jU+3)}function TU(UU,jU,eU,nU){for(;nU>=68;)jU=KU(UU,jU,eU,64),nU-=64;return nU>64&&(jU=KU(UU,jU,eU,60),nU-=60),KU(UU,jU,eU,nU)}function wU(UU,jU,KU,wU,qU){for(var uU=1;1<<uU<=KU&&uU<=14;)uU+=1;var AU=32-(uU-=1);"undefined"===typeof eU[uU]&&(eU[uU]=new Uint16Array(1<<uU));var lU,JU=eU[uU];for(lU=0;lU<JU.length;lU++)JU[lU]=0;var WU,aU,zU,fU,tU,HU,DU,RU,LU,SU,cU=jU+KU,NU=jU,XU=jU,oU=!0;if(KU>=15)for(WU=cU-15,zU=nU(FU(UU,jU+=1),AU);oU;){HU=32,fU=jU;do{if(aU=zU,DU=HU>>>5,HU+=1,fU=(jU=fU)+DU,jU>WU){oU=!1;break}zU=nU(FU(UU,fU),AU),tU=NU+JU[aU],JU[aU]=jU-NU}while(!OU(UU,jU,tU));if(!oU)break;qU=pU(UU,XU,jU-XU,wU,qU);do{for(RU=jU,LU=4;jU+LU<cU&&UU[jU+LU]===UU[tU+LU];)LU+=1;if(jU+=LU,qU=TU(wU,qU,RU-tU,LU),XU=jU,jU>=WU){oU=!1;break}JU[nU(FU(UU,jU-1),AU)]=jU-1-NU,tU=NU+JU[SU=nU(FU(UU,jU),AU)],JU[SU]=jU-NU}while(OU(UU,jU,tU));if(!oU)break;zU=nU(FU(UU,jU+=1),AU)}return XU<cU&&(qU=pU(UU,XU,cU-XU,wU,qU)),qU}function qU(UU){this.array=UU}qU.prototype.maxCompressedLength=function(){var UU=this.array.length;return 32+UU+Math.floor(UU/6)},qU.prototype.compressToBuffer=function(UU){var jU,eU=this.array,nU=eU.length,FU=0,OU=0;for(OU=function(UU,jU,eU){do{jU[eU]=127&UU,(UU>>>=7)>0&&(jU[eU]+=128),eU+=1}while(UU>0);return eU}(nU,UU,OU);FU<nU;)OU=wU(eU,FU,jU=Math.min(nU-FU,65536),UU,OU),FU+=jU;return OU},jU.b=qU},10:(UU,jU)=>{var eU=[0,255,65535,16777215,4294967295];function nU(UU,jU,eU,nU,FU){var OU;for(OU=0;OU<FU;OU++)eU[nU+OU]=UU[jU+OU]}function FU(UU,jU,eU,nU){var FU;for(FU=0;FU<nU;FU++)UU[jU+FU]=UU[jU-eU+FU]}function OU(UU){this.array=UU,this.pos=0}OU.prototype.readUncompressedLength=function(){for(var UU,jU,eU=0,nU=0;nU<32&&this.pos<this.array.length;){if(UU=this.array[this.pos],this.pos+=1,(jU=127&UU)<<nU>>>nU!==jU)return-1;if(eU|=jU<<nU,UU<128)return eU;nU+=7}return-1},OU.prototype.uncompressToBuffer=function(UU){for(var jU,OU,pU,KU,TU=this.array,wU=TU.length,qU=this.pos,uU=0;qU<TU.length;)if(jU=TU[qU],qU+=1,0===(3&jU)){if((OU=1+(jU>>>2))>60){if(qU+3>=wU)return!1;pU=OU-60,OU=1+((OU=TU[qU]+(TU[qU+1]<<8)+(TU[qU+2]<<16)+(TU[qU+3]<<24))&eU[pU]),qU+=pU}if(qU+OU>wU)return!1;nU(TU,qU,UU,uU,OU),qU+=OU,uU+=OU}else{switch(3&jU){case 1:OU=4+(jU>>>2&7),KU=TU[qU]+(jU>>>5<<8),qU+=1;break;case 2:if(qU+1>=wU)return!1;OU=1+(jU>>>2),KU=TU[qU]+(TU[qU+1]<<8),qU+=2;break;case 3:if(qU+3>=wU)return!1;OU=1+(jU>>>2),KU=TU[qU]+(TU[qU+1]<<8)+(TU[qU+2]<<16)+(TU[qU+3]<<24),qU+=4}if(0===KU||KU>uU)return!1;FU(UU,uU,KU,OU),uU+=OU}return!0},jU.d=OU}},jU={};var eU=function eU(nU){var FU=jU[nU];if(void 0!==FU)return FU.exports;var OU=jU[nU]={exports:{}};return UU[nU](OU,OU.exports,eU),OU.exports}(8);function nU(UU){const jU=(new TextEncoder).encode(UU);return{bytes:(0,eU.d)(jU),inflatedBytes:jU.byteLength}}const FU=self;self.onmessage=UU=>{const{id:jU,text:eU}=UU.data,OU={id:jU,...nU(eU)};FU.postMessage(OU,[OU.bytes.buffer])}})();', "Worker", void 0, eU.p + "replayDomChunk.worker.6e8783b3.worker.js")
+    function ye() {
+      return qe()('(()=>{var ee={9:(ee,Pe,Ne)=>{function Me(){return"object"===typeof process&&"object"===typeof process.versions&&"undefined"!==typeof process.versions.node}function qe(ee){return ee instanceof Uint8Array&&(!Me()||!Buffer.isBuffer(ee))}function ye(ee){return ee instanceof ArrayBuffer}function Ye(ee){return!!Me()&&Buffer.isBuffer(ee)}var te=Ne(12).c,le=Ne(19).b,se="Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";Pe.e=function(ee){if(!qe(ee)&&!ye(ee)&&!Ye(ee))throw new TypeError(se);var Pe=!1,Ne=!1;qe(ee)?Pe=!0:ye(ee)&&(Ne=!0,ee=new Uint8Array(ee));var Me,te,Qe,xe=new le(ee),Re=xe.maxCompressedLength();if(Pe?(Me=new Uint8Array(Re),Qe=xe.compressToBuffer(Me)):Ne?(Me=new ArrayBuffer(Re),te=new Uint8Array(Me),Qe=xe.compressToBuffer(te)):(Me=Buffer.alloc(Re),Qe=xe.compressToBuffer(Me)),!Me.slice){var Le=new Uint8Array(Array.prototype.slice.call(Me,0,Qe));if(Pe)return Le;if(Ne)return Le.buffer;throw new Error("Not implemented")}return Me.slice(0,Qe)}},19:(ee,Pe)=>{var Ne=new Array(15);function Me(ee,Pe){return 506832829*ee>>>Pe}function qe(ee,Pe){return ee[Pe]+(ee[Pe+1]<<8)+(ee[Pe+2]<<16)+(ee[Pe+3]<<24)}function ye(ee,Pe,Ne){return ee[Pe]===ee[Ne]&&ee[Pe+1]===ee[Ne+1]&&ee[Pe+2]===ee[Ne+2]&&ee[Pe+3]===ee[Ne+3]}function Ye(ee,Pe,Ne,Me,qe){return Ne<=60?(Me[qe]=Ne-1<<2,qe+=1):Ne<256?(Me[qe]=240,Me[qe+1]=Ne-1,qe+=2):(Me[qe]=244,Me[qe+1]=Ne-1&255,Me[qe+2]=Ne-1>>>8,qe+=3),function(ee,Pe,Ne,Me,qe){var ye;for(ye=0;ye<qe;ye++)Ne[Me+ye]=ee[Pe+ye]}(ee,Pe,Me,qe,Ne),qe+Ne}function te(ee,Pe,Ne,Me){return Me<12&&Ne<2048?(ee[Pe]=1+(Me-4<<2)+(Ne>>>8<<5),ee[Pe+1]=255&Ne,Pe+2):(ee[Pe]=2+(Me-1<<2),ee[Pe+1]=255&Ne,ee[Pe+2]=Ne>>>8,Pe+3)}function le(ee,Pe,Ne,Me){for(;Me>=68;)Pe=te(ee,Pe,Ne,64),Me-=64;return Me>64&&(Pe=te(ee,Pe,Ne,60),Me-=60),te(ee,Pe,Ne,Me)}function se(ee,Pe,te,se,Qe){for(var xe=1;1<<xe<=te&&xe<=14;)xe+=1;var Re=32-(xe-=1);"undefined"===typeof Ne[xe]&&(Ne[xe]=new Uint16Array(1<<xe));var Le,me=Ne[xe];for(Le=0;Le<me.length;Le++)me[Le]=0;var he,ue,He,Xe,de,Ve,Fe,Se,Ze,je,Ke=Pe+te,ze=Pe,We=Pe,ke=!0;if(te>=15)for(he=Ke-15,He=Me(qe(ee,Pe+=1),Re);ke;){Ve=32,Xe=Pe;do{if(ue=He,Fe=Ve>>>5,Ve+=1,Xe=(Pe=Xe)+Fe,Pe>he){ke=!1;break}He=Me(qe(ee,Xe),Re),de=ze+me[ue],me[ue]=Pe-ze}while(!ye(ee,Pe,de));if(!ke)break;Qe=Ye(ee,We,Pe-We,se,Qe);do{for(Se=Pe,Ze=4;Pe+Ze<Ke&&ee[Pe+Ze]===ee[de+Ze];)Ze+=1;if(Pe+=Ze,Qe=le(se,Qe,Se-de,Ze),We=Pe,Pe>=he){ke=!1;break}me[Me(qe(ee,Pe-1),Re)]=Pe-1-ze,de=ze+me[je=Me(qe(ee,Pe),Re)],me[je]=Pe-ze}while(ye(ee,Pe,de));if(!ke)break;He=Me(qe(ee,Pe+=1),Re)}return We<Ke&&(Qe=Ye(ee,We,Ke-We,se,Qe)),Qe}function Qe(ee){this.array=ee}Qe.prototype.maxCompressedLength=function(){var ee=this.array.length;return 32+ee+Math.floor(ee/6)},Qe.prototype.compressToBuffer=function(ee){var Pe,Ne=this.array,Me=Ne.length,qe=0,ye=0;for(ye=function(ee,Pe,Ne){do{Pe[Ne]=127&ee,(ee>>>=7)>0&&(Pe[Ne]+=128),Ne+=1}while(ee>0);return Ne}(Me,ee,ye);qe<Me;)ye=se(Ne,qe,Pe=Math.min(Me-qe,65536),ee,ye),qe+=Pe;return ye},Pe.b=Qe},12:(ee,Pe)=>{var Ne=[0,255,65535,16777215,4294967295];function Me(ee,Pe,Ne,Me,qe){var ye;for(ye=0;ye<qe;ye++)Ne[Me+ye]=ee[Pe+ye]}function qe(ee,Pe,Ne,Me){var qe;for(qe=0;qe<Me;qe++)ee[Pe+qe]=ee[Pe-Ne+qe]}function ye(ee){this.array=ee,this.pos=0}ye.prototype.readUncompressedLength=function(){for(var ee,Pe,Ne=0,Me=0;Me<32&&this.pos<this.array.length;){if(ee=this.array[this.pos],this.pos+=1,(Pe=127&ee)<<Me>>>Me!==Pe)return-1;if(Ne|=Pe<<Me,ee<128)return Ne;Me+=7}return-1},ye.prototype.uncompressToBuffer=function(ee){for(var Pe,ye,Ye,te,le=this.array,se=le.length,Qe=this.pos,xe=0;Qe<le.length;)if(Pe=le[Qe],Qe+=1,0===(3&Pe)){if((ye=1+(Pe>>>2))>60){if(Qe+3>=se)return!1;Ye=ye-60,ye=1+((ye=le[Qe]+(le[Qe+1]<<8)+(le[Qe+2]<<16)+(le[Qe+3]<<24))&Ne[Ye]),Qe+=Ye}if(Qe+ye>se)return!1;Me(le,Qe,ee,xe,ye),Qe+=ye,xe+=ye}else{switch(3&Pe){case 1:ye=4+(Pe>>>2&7),te=le[Qe]+(Pe>>>5<<8),Qe+=1;break;case 2:if(Qe+1>=se)return!1;ye=1+(Pe>>>2),te=le[Qe]+(le[Qe+1]<<8),Qe+=2;break;case 3:if(Qe+3>=se)return!1;ye=1+(Pe>>>2),te=le[Qe]+(le[Qe+1]<<8)+(le[Qe+2]<<16)+(le[Qe+3]<<24),Qe+=4}if(0===te||te>xe)return!1;qe(ee,xe,te,ye),xe+=ye}return!0},Pe.c=ye}},Pe={};var Ne=function Ne(Me){var qe=Pe[Me];if(void 0!==qe)return qe.exports;var ye=Pe[Me]={exports:{}};return ee[Me](ye,ye.exports,Ne),ye.exports}(9);function Me(ee){const Pe=(new TextEncoder).encode(ee);return{bytes:(0,Ne.e)(Pe),inflatedBytes:Pe.byteLength}}const qe=self;self.onmessage=ee=>{const{id:Pe,text:Ne}=ee.data,ye={id:Pe,...Me(Ne)};qe.postMessage(ye,[ye.bytes.buffer])}})();', "Worker", void 0, Ne.p + "replayDomChunk.worker.f48e5984.worker.js")
     }
-    class pU {
+    class Ye {
       constructor() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1e4;
-        this.quietMs = UU, this.worker = null, this.failure = null, this.nextId = 0, this.waiting = new Map, this.watchdog = null, this.rearmed = !1
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1e4;
+        this.quietMs = ee, this.worker = null, this.failure = null, this.nextId = 0, this.waiting = new Map, this.watchdog = null, this.rearmed = !1
       }
-      pack(UU) {
-        return new Promise(((jU, eU) => {
-          var nU;
-          const FU = null !== (nU = this.worker) && void 0 !== nU ? nU : this.start();
-          if (null === FU) return void eU(this.failure);
-          const OU = this.nextId++;
-          this.waiting.set(OU, {
-            resolve: jU,
-            reject: eU
+      pack(ee) {
+        return new Promise(((Pe, Ne) => {
+          var Me;
+          const qe = null !== (Me = this.worker) && void 0 !== Me ? Me : this.start();
+          if (null === qe) return void Ne(this.failure);
+          const ye = this.nextId++;
+          this.waiting.set(ye, {
+            resolve: Pe,
+            reject: Ne
           });
-          const pU = {
-            id: OU,
-            text: UU
+          const Ye = {
+            id: ye,
+            text: ee
           };
-          FU.postMessage(pU), this.watchdog ??= this.startWatchdog()
+          qe.postMessage(Ye), this.watchdog ??= this.startWatchdog()
         }))
       }
       forgetWaiting() {
@@ -521,305 +521,305 @@ export const modules = {
       start() {
         if (null !== this.failure) return null;
         try {
-          this.worker = new OU
-        } catch (UU) {
-          return this.broke(`didn't start: ${String(UU)}`), null
+          this.worker = new ye
+        } catch (ee) {
+          return this.broke(`didn't start: ${String(ee)}`), null
         }
-        return this.worker.onmessage = UU => {
+        return this.worker.onmessage = ee => {
           const {
-            id: jU,
-            bytes: eU,
-            inflatedBytes: nU
-          } = UU.data, FU = this.waiting.get(jU);
-          this.waiting.delete(jU), this.stopWatchdog(), this.waiting.size > 0 && (this.watchdog = this.startWatchdog()), null === FU || void 0 === FU || FU.resolve({
-            bytes: eU,
-            inflatedBytes: nU
+            id: Pe,
+            bytes: Ne,
+            inflatedBytes: Me
+          } = ee.data, qe = this.waiting.get(Pe);
+          this.waiting.delete(Pe), this.stopWatchdog(), this.waiting.size > 0 && (this.watchdog = this.startWatchdog()), null === qe || void 0 === qe || qe.resolve({
+            bytes: Ne,
+            inflatedBytes: Me
           })
-        }, this.worker.onerror = UU => {
-          this.broke(UU.message || "it didn't load")
+        }, this.worker.onerror = ee => {
+          this.broke(ee.message || "it didn't load")
         }, this.worker.onmessageerror = () => {
           this.broke("a reply couldn't be read")
         }, this.worker
       }
       startWatchdog() {
-        const UU = performance.now();
+        const ee = performance.now();
         return setTimeout((() => {
-          if (!this.rearmed && performance.now() - UU > this.quietMs + 2e3) return this.rearmed = !0, void(this.watchdog = this.startWatchdog());
+          if (!this.rearmed && performance.now() - ee > this.quietMs + 2e3) return this.rearmed = !0, void(this.watchdog = this.startWatchdog());
           this.watchdog = null, this.broke(`no reply in ${this.quietMs} ms`)
         }), this.quietMs)
       }
       stopWatchdog() {
         this.rearmed = !1, null !== this.watchdog && (clearTimeout(this.watchdog), this.watchdog = null)
       }
-      broke(UU) {
-        console.warn(`Session replay: page recording worker failed, packing on the main thread: ${UU}`), this.fail(new Error(`page recording worker failed: ${UU}`))
+      broke(ee) {
+        console.warn(`Session replay: page recording worker failed, packing on the main thread: ${ee}`), this.fail(new Error(`page recording worker failed: ${ee}`))
       }
-      fail(UU) {
-        var jU;
-        this.failure ??= UU, this.stopWatchdog(), null === (jU = this.worker) || void 0 === jU || jU.terminate(), this.worker = null;
+      fail(ee) {
+        var Pe;
+        this.failure ??= ee, this.stopWatchdog(), null === (Pe = this.worker) || void 0 === Pe || Pe.terminate(), this.worker = null;
         for (const {
-            reject: eU
+            reject: Ne
           }
-          of this.waiting.values()) eU(UU);
+          of this.waiting.values()) Ne(ee);
         this.waiting.clear()
       }
     }
   },
-  42816: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => FU
+  42401: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => qe
     });
-    var nU = eU(42818);
+    var Me = Ne(42406);
 
-    function FU(UU) {
-      const jU = (new TextEncoder).encode(UU);
+    function qe(ee) {
+      const Pe = (new TextEncoder).encode(ee);
       return {
-        bytes: (0, nU.c)(jU),
-        inflatedBytes: jU.byteLength
+        bytes: (0, Me.c)(Pe),
+        inflatedBytes: Pe.byteLength
       }
     }
   },
-  42839: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => OU
+  42429: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => ye
     });
-    const nU = 20;
-    let FU = Date.now() - performance.now();
+    const Me = 20;
+    let qe = Date.now() - performance.now();
 
-    function OU() {
-      const UU = performance.now(),
-        jU = Date.now();
-      return Math.abs(jU - (UU + FU)) > nU && (FU = jU - UU), UU + FU
+    function ye() {
+      const ee = performance.now(),
+        Pe = Date.now();
+      return Math.abs(Pe - (ee + qe)) > Me && (qe = Pe - ee), ee + qe
     }
   },
-  42843: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => pU
+  42437: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Ye
     });
-    var nU = eU(42848),
-      FU = eU(42856),
-      OU = eU(1538);
+    var Me = Ne(42439),
+      qe = Ne(42448),
+      ye = Ne(1541);
 
-    function pU() {
+    function Ye() {
       return {
-        segmentUploadUrl: `${OU.clientSideServerUrls.indexUrl}${nU.n}`,
-        manifestUrl: `${OU.clientSideServerUrls.indexUrl}${nU.i}`,
+        segmentUploadUrl: `${ye.clientSideServerUrls.indexUrl}${Me.m}`,
+        manifestUrl: `${ye.clientSideServerUrls.indexUrl}${Me.h}`,
         timeline: {
-          url: `${OU.clientSideServerUrls.indexUrl}${FU.m}`,
-          maxEvents: FU.e,
-          maxBodyBytes: FU.d
+          url: `${ye.clientSideServerUrls.indexUrl}${qe.n}`,
+          maxEvents: qe.e,
+          maxBodyBytes: qe.b
         }
       }
     }
   },
-  42860: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => FU,
-      e: () => pU,
-      h: () => OU
+  42452: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => qe,
+      c: () => Ye,
+      d: () => ye
     });
-    var nU = eU(2305);
-    const FU = 32768;
+    var Me = Ne(2289);
+    const qe = 32768;
 
-    function OU(UU) {
-      return (new TextEncoder).encode(UU).byteLength
+    function ye(ee) {
+      return (new TextEncoder).encode(ee).byteLength
     }
-    const pU = new class {
+    const Ye = new class {
       constructor() {
         this.inFlightBytes = 0, this.inFlightLabels = new Map
       }
-      async fetch(UU, jU, eU, FU, OU) {
-        if (this.inFlightBytes + eU > 49152) return await fetch(UU, jU);
-        this.inFlightBytes += eU, this.countLabel(FU, 1), null === OU || void 0 === OU || OU(!0);
-        const pU = () => {
-          this.inFlightBytes -= eU, this.countLabel(FU, -1)
+      async fetch(ee, Pe, Ne, qe, ye) {
+        if (this.inFlightBytes + Ne > 49152) return await fetch(ee, Pe);
+        this.inFlightBytes += Ne, this.countLabel(qe, 1), null === ye || void 0 === ye || ye(!0);
+        const Ye = () => {
+          this.inFlightBytes -= Ne, this.countLabel(qe, -1)
         };
-        let KU;
+        let te;
         try {
-          KU = await fetch(UU, {
-            ...jU,
+          te = await fetch(ee, {
+            ...Pe,
             keepalive: !0
           })
-        } catch (wU) {
-          var TU;
-          if (pU(), null !== (TU = jU.signal) && void 0 !== TU && TU.aborted || (0, nU.b)()) throw wU;
-          return console.info("Session replay keepalive request failed; retrying without keepalive.", wU), null === OU || void 0 === OU || OU(!1), await fetch(UU, jU)
+        } catch (se) {
+          var le;
+          if (Ye(), null !== (le = Pe.signal) && void 0 !== le && le.aborted || (0, Me.c)()) throw se;
+          return console.info("Session replay keepalive request failed; retrying without keepalive.", se), null === ye || void 0 === ye || ye(!1), await fetch(ee, Pe)
         }
-        return pU(), KU
+        return Ye(), te
       }
-      isInFlight(UU) {
-        var jU;
-        return (null !== (jU = this.inFlightLabels.get(UU)) && void 0 !== jU ? jU : 0) > 0
+      isInFlight(ee) {
+        var Pe;
+        return (null !== (Pe = this.inFlightLabels.get(ee)) && void 0 !== Pe ? Pe : 0) > 0
       }
-      sendBeacon(UU, jU) {
-        const eU = OU(jU);
-        return !(this.inFlightBytes + eU > 57344) && this.beaconSent(navigator.sendBeacon(UU, new Blob([jU], {
+      sendBeacon(ee, Pe) {
+        const Ne = ye(Pe);
+        return !(this.inFlightBytes + Ne > 57344) && this.beaconSent(navigator.sendBeacon(ee, new Blob([Pe], {
           type: "text/plain"
-        })), eU)
+        })), Ne)
       }
-      sendUploadBeacon(UU, jU, eU) {
-        return !(this.inFlightBytes + eU > 40960) && this.beaconSent(navigator.sendBeacon(UU, jU), eU)
+      sendUploadBeacon(ee, Pe, Ne) {
+        return !(this.inFlightBytes + Ne > 40960) && this.beaconSent(navigator.sendBeacon(ee, Pe), Ne)
       }
-      countLabel(UU, jU) {
-        var eU;
-        void 0 !== UU && this.inFlightLabels.set(UU, (null !== (eU = this.inFlightLabels.get(UU)) && void 0 !== eU ? eU : 0) + jU)
+      countLabel(ee, Pe) {
+        var Ne;
+        void 0 !== ee && this.inFlightLabels.set(ee, (null !== (Ne = this.inFlightLabels.get(ee)) && void 0 !== Ne ? Ne : 0) + Pe)
       }
-      beaconSent(UU, jU) {
-        return UU && (this.inFlightBytes += jU, setTimeout((() => {
-          this.inFlightBytes -= jU
-        }), 1e4)), UU
+      beaconSent(ee, Pe) {
+        return ee && (this.inFlightBytes += Pe, setTimeout((() => {
+          this.inFlightBytes -= Pe
+        }), 1e4)), ee
       }
     }
   },
-  42862: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => pU
+  42459: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Ye
     });
-    var nU = eU(42860),
-      FU = eU(1560);
-    const OU = 6e4;
-    async function pU(UU, jU) {
-      const eU = JSON.stringify(jU);
+    var Me = Ne(42452),
+      qe = Ne(1565);
+    const ye = 6e4;
+    async function Ye(ee, Pe) {
+      const Ne = JSON.stringify(Pe);
       try {
-        const jU = await nU.e.fetch(UU, {
+        const Pe = await Me.c.fetch(ee, {
           method: "POST",
           headers: {
             "Content-Type": "text/plain"
           },
-          body: eU,
-          signal: (0, FU.x)(OU)
-        }, (0, nU.h)(eU));
-        return await async function(UU) {
-          if (!UU.ok) return 413 === UU.status ? "refused" : "retryLater";
-          const jU = await UU.json();
-          return "rejected" in jU ? (console.warn(`Session replay manifest refused: ${jU.reason}`), jU.retryable ? "retryLater" : "refused") : "uploaded"
-        }(jU)
-      } catch (pU) {
-        return console.warn("Session replay manifest upload failed.", pU), "retryLater"
+          body: Ne,
+          signal: (0, qe.x)(ye)
+        }, (0, Me.d)(Ne));
+        return await async function(ee) {
+          if (!ee.ok) return 413 === ee.status ? "refused" : "retryLater";
+          const Pe = await ee.json();
+          return "rejected" in Pe ? (console.warn(`Session replay manifest refused: ${Pe.reason}`), Pe.retryable ? "retryLater" : "refused") : "uploaded"
+        }(Pe)
+      } catch (Ye) {
+        return console.warn("Session replay manifest upload failed.", Ye), "retryLater"
       }
     }
   },
-  42865: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => KU,
-      e: () => TU
+  42463: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => te,
+      e: () => le
     });
-    var nU = eU(42860);
-    const FU = 16384,
-      OU = 100,
-      pU = (0, nU.h)(',"domSegments":[]');
+    var Me = Ne(42452);
+    const qe = 16384,
+      ye = 100,
+      Ye = (0, Me.d)(',"domSegments":[]');
 
-    function KU(UU, jU) {
-      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : FU;
+    function te(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : qe;
       const {
-        domSegments: KU,
-        ...TU
-      } = UU.manifest, wU = () => ({
-        ...UU,
+        domSegments: te,
+        ...le
+      } = ee.manifest, se = () => ({
+        ...ee,
         manifest: {
-          ...TU,
+          ...le,
           videoSegments: [],
           telemetrySegments: [],
           games: []
         },
         creatorGrants: []
-      }), qU = (0, nU.h)(JSON.stringify(wU())), uU = [];
-      let AU = {
-          request: wU(),
+      }), Qe = (0, Me.d)(JSON.stringify(se())), xe = [];
+      let Re = {
+          request: se(),
           items: []
         },
-        lU = qU;
-      const JU = (UU, jU) => {
-          var eU;
-          return "domSegments" === jU ? null !== (eU = UU.manifest.domSegments) && void 0 !== eU ? eU : [] : "creatorGrants" === jU ? UU.creatorGrants : UU.manifest[jU]
+        Le = Qe;
+      const me = (ee, Pe) => {
+          var Ne;
+          return "domSegments" === Pe ? null !== (Ne = ee.manifest.domSegments) && void 0 !== Ne ? Ne : [] : "creatorGrants" === Pe ? ee.creatorGrants : ee.manifest[Pe]
         },
-        WU = (UU, jU, eU) => eU + (UU.length > 0 ? 1 : "domSegments" === jU.list ? pU : 0);
-      for (const FU of jU) {
-        const UU = (0, nU.h)(JSON.stringify(FU.value));
-        let jU = JU(AU.request, FU.list);
-        AU.items.length > 0 && (lU + WU(jU, FU, UU) > eU || jU.length >= OU) && (uU.push(AU), AU = {
-          request: wU(),
+        he = (ee, Pe, Ne) => Ne + (ee.length > 0 ? 1 : "domSegments" === Pe.list ? Ye : 0);
+      for (const qe of Pe) {
+        const ee = (0, Me.d)(JSON.stringify(qe.value));
+        let Pe = me(Re.request, qe.list);
+        Re.items.length > 0 && (Le + he(Pe, qe, ee) > Ne || Pe.length >= ye) && (xe.push(Re), Re = {
+          request: se(),
           items: []
-        }, lU = qU, jU = JU(AU.request, FU.list)), lU += WU(jU, FU, UU), "domSegments" === FU.list && (AU.request.manifest.domSegments = jU), jU.push(FU.value), AU.items.push(FU)
+        }, Le = Qe, Pe = me(Re.request, qe.list)), Le += he(Pe, qe, ee), "domSegments" === qe.list && (Re.request.manifest.domSegments = Pe), Pe.push(qe.value), Re.items.push(qe)
       }
-      return uU.push(AU), uU
+      return xe.push(Re), xe
     }
 
-    function TU(UU) {
-      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FU;
-      return KU(UU, function(UU) {
-        var jU;
-        return [...UU.creatorGrants.map((UU => ({
+    function le(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qe;
+      return te(ee, function(ee) {
+        var Pe;
+        return [...ee.creatorGrants.map((ee => ({
           list: "creatorGrants",
-          value: UU
-        }))), ...UU.manifest.games.map((UU => ({
+          value: ee
+        }))), ...ee.manifest.games.map((ee => ({
           list: "games",
-          value: UU
-        }))), ...UU.manifest.videoSegments.map((UU => ({
+          value: ee
+        }))), ...ee.manifest.videoSegments.map((ee => ({
           list: "videoSegments",
-          value: UU
-        }))), ...UU.manifest.telemetrySegments.map((UU => ({
+          value: ee
+        }))), ...ee.manifest.telemetrySegments.map((ee => ({
           list: "telemetrySegments",
-          value: UU
-        }))), ...(null !== (jU = UU.manifest.domSegments) && void 0 !== jU ? jU : []).map((UU => ({
+          value: ee
+        }))), ...(null !== (Pe = ee.manifest.domSegments) && void 0 !== Pe ? Pe : []).map((ee => ({
           list: "domSegments",
-          value: UU
+          value: ee
         })))]
-      }(UU), jU).map((UU => {
+      }(ee), Pe).map((ee => {
         let {
-          request: jU
-        } = UU;
-        return jU
+          request: Pe
+        } = ee;
+        return Pe
       }))
     }
   },
-  42874: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => nU
+  42477: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Me
     });
-    class nU extends Error {
-      constructor(UU, jU) {
-        let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        super(UU), this.status = jU, this.storageCode = eU
+    class Me extends Error {
+      constructor(ee, Pe) {
+        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        super(ee), this.status = Pe, this.storageCode = Ne
       }
     }
   },
-  42856: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => FU,
-      e: () => OU,
-      i: () => pU,
-      k: () => KU,
-      m: () => nU
+  42448: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => qe,
+      e: () => ye,
+      i: () => Ye,
+      m: () => te,
+      n: () => Me
     });
-    const nU = "/index/replay/timeline",
-      FU = 102400,
-      OU = 100,
-      pU = 64,
-      KU = 32768
+    const Me = "/index/replay/timeline",
+      qe = 102400,
+      ye = 100,
+      Ye = 64,
+      te = 32768
   },
-  42848: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => KU,
-      e: () => TU,
-      i: () => FU,
-      k: () => OU,
-      n: () => nU,
-      r: () => pU
+  42439: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => te,
+      d: () => le,
+      h: () => qe,
+      j: () => ye,
+      m: () => Me,
+      o: () => Ye
     });
-    const nU = "/index/replay/segment-upload-url",
-      FU = "/index/replay/manifest";
-    const OU = 65536;
+    const Me = "/index/replay/segment-upload-url",
+      qe = "/index/replay/manifest";
+    const ye = 65536;
 
-    function pU(UU) {
+    function Ye(ee) {
       return {
-        count: Math.ceil(UU.segmentDurationMs / UU.partDurationMs) + 1,
-        maxBytes: Math.ceil(1.5 * UU.bitrate / 8 * (UU.partDurationMs / 1e3)) + 32768
+        count: Math.ceil(ee.segmentDurationMs / ee.partDurationMs) + 1,
+        maxBytes: Math.ceil(1.5 * ee.bitrate / 8 * (ee.partDurationMs / 1e3)) + 32768
       }
     }
-    const KU = 24576,
-      TU = (Math.ceil(KU / 3), 432e5)
+    const te = 24576,
+      le = (Math.ceil(te / 3), 432e5)
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

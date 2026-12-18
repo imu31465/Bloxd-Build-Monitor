@@ -1,26 +1,26 @@
 export const id = 269;
 export const ids = [269];
 export const modules = {
-  38851: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      deviceLogFields: () => pU
+  38380: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      deviceLogFields: () => Ye
     });
-    var nU = eU(3214),
-      FU = eU(977);
+    var Me = Ne(3149),
+      qe = Ne(961);
 
-    function OU(UU) {
-      return "number" === typeof UU && Number.isFinite(UU) && UU > 0 ? String(UU) : "unknown"
+    function ye(ee) {
+      return "number" === typeof ee && Number.isFinite(ee) && ee > 0 ? String(ee) : "unknown"
     }
 
-    function pU() {
-      var UU;
+    function Ye() {
+      var ee;
       return {
-        gpu: null !== (UU = (0, FU.y)()) && void 0 !== UU ? UU : "unknown",
-        deviceMemory: OU((0, nU.p)()),
-        cores: OU(navigator.hardwareConcurrency)
+        gpu: null !== (ee = (0, qe.A)()) && void 0 !== ee ? ee : "unknown",
+        deviceMemory: ye((0, Me.u)()),
+        cores: ye(navigator.hardwareConcurrency)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

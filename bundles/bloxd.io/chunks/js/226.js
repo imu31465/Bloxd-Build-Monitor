@@ -1,48 +1,106 @@
 export const id = 226;
 export const ids = [226];
 export const modules = {
-  46026: (UU, jU, eU) => {
-    function nU(UU) {
-      return void 0 === UU ? void 0 : [UU[0], UU[1], UU[2]]
+  45531: (ee, Pe, Ne) => {
+    var Me = {
+      "./cape_cow_cream.png": 31875,
+      "./cape_cow_normal.png": 31881,
+      "./cape_creator_level1.png": 31885,
+      "./cape_creator_level2.png": 31889,
+      "./cape_creator_level3.png": 31897,
+      "./cape_gift.png": 31900,
+      "./cape_none.png": 31904,
+      "./cape_pig.png": 31911,
+      "./cape_sheep.png": 31915,
+      "./cape_super.png": 31919,
+      "./cape_super_inverted.png": 31924,
+      "./cape_youtuber.png": 31929
+    };
+
+    function qe(ee) {
+      var Pe = ye(ee);
+      return Ne(Pe)
     }
 
-    function FU(UU) {
-      const jU = UU.particles;
+    function ye(ee) {
+      if (!Ne.o(Me, ee)) {
+        var Pe = new Error("Cannot find module '" + ee + "'");
+        throw Pe.code = "MODULE_NOT_FOUND", Pe
+      }
+      return Me[ee]
+    }
+    qe.keys = function() {
+      return Object.keys(Me)
+    }, qe.resolve = ye, ee.exports = qe, qe.id = 45531
+  },
+  45523: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => ye,
+      f: () => Ye
+    });
+    var Me = Ne(3955);
+
+    function qe(ee) {
+      return void 0 === ee ? void 0 : [ee[0], ee[1], ee[2]]
+    }
+
+    function ye(ee) {
+      const Pe = ee.particles;
       return {
         opts: {
-          texture: jU.texture,
-          capacity: jU.capacity,
-          minLifeTime: jU.minLifeTime,
-          maxLifeTime: jU.maxLifeTime,
-          minSize: jU.minSize,
-          maxSize: jU.maxSize,
-          minEmitPower: jU.minEmitPower,
-          maxEmitPower: jU.maxEmitPower,
-          emitRate: jU.emitRate,
-          gravity: nU(jU.gravity),
-          dir1: nU(jU.dir1),
-          dir2: nU(jU.dir2),
-          colorGradients: jU.colorGradients,
-          blendMode: jU.blendMode
+          texture: Pe.texture,
+          capacity: Pe.capacity,
+          minLifeTime: Pe.minLifeTime,
+          maxLifeTime: Pe.maxLifeTime,
+          minSize: Pe.minSize,
+          maxSize: Pe.maxSize,
+          minEmitPower: Pe.minEmitPower,
+          maxEmitPower: Pe.maxEmitPower,
+          emitRate: Pe.emitRate,
+          gravity: qe(Pe.gravity),
+          dir1: qe(Pe.dir1),
+          dir2: qe(Pe.dir2),
+          colorGradients: Pe.colorGradients,
+          blendMode: Pe.blendMode
         },
-        half: [jU.width / 2, jU.height / 2, jU.depth / 2]
+        half: [Pe.width / 2, Pe.height / 2, Pe.depth / 2]
       }
     }
-    eU.d(jU, {
-      e: () => FU
-    })
+
+    function Ye(ee, Pe) {
+      const Ne = Ne => {
+        switch (ee.blendMode) {
+          case Me.i.OneOne:
+            return [Ne[0] * Pe, Ne[1] * Pe, Ne[2] * Pe, Ne[3]];
+          case Me.i.Multiply:
+            return [255 - (255 - Ne[0]) * Pe, 255 - (255 - Ne[1]) * Pe, 255 - (255 - Ne[2]) * Pe, Ne[3]];
+          default:
+            return [Ne[0], Ne[1], Ne[2], Ne[3] * Pe]
+        }
+      };
+      return {
+        ...ee,
+        colorGradients: ee.colorGradients.map((ee => ({
+          ...ee,
+          minColor: Ne(ee.minColor),
+          ...ee.maxColor && {
+            maxColor: Ne(ee.maxColor)
+          }
+        })))
+      }
+    }
   },
-  46024: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => TU,
-      f: () => qU,
-      h: () => wU,
-      k: () => AU
+  45519: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => le,
+      d: () => Qe,
+      g: () => se,
+      h: () => Re
     });
-    var nU = eU(144),
-      FU = eU(3368),
-      OU = eU(4978);
-    const pU = {
+    var Me = Ne(141),
+      qe = Ne(3302),
+      ye = Ne(4896);
+    const Ye = {
         hat: {
           hat_0_0: 132,
           hat_0_1: 132,
@@ -166,698 +224,667 @@ export const modules = {
           head_21_4: 131
         }
       },
-      KU = ["hat", "head"];
-    class TU {
+      te = ["hat", "head"];
+    class le {
       constructor() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = UU, this.pose = {
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = ee, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
           moving: !1,
           clip: void 0
-        }, this.xW = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        }, this.Hu = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(UU) {
-        var jU;
+      step(ee) {
+        var Pe;
         const {
-          feet: eU,
-          heading: nU,
-          tuning: FU
-        } = UU, OU = Math.min(Math.max(UU.dt, 0), .1), {
-          pose: pU,
-          xW: KU,
-          target: TU
+          feet: Ne,
+          heading: Me,
+          tuning: qe
+        } = ee, ye = Math.min(Math.max(ee.dt, 0), .1), {
+          pose: Ye,
+          Hu: te,
+          target: le
         } = this;
-        if (this.started && OU > 0) {
-          const UU = Math.hypot(eU[0] - this.lastFeet[0], eU[1] - this.lastFeet[1], eU[2] - this.lastFeet[2]);
-          this.speed += (UU / OU - this.speed) * Math.min(OU / .15, 1)
+        if (this.started && ye > 0) {
+          const ee = Math.hypot(Ne[0] - this.lastFeet[0], Ne[1] - this.lastFeet[1], Ne[2] - this.lastFeet[2]);
+          this.speed += (ee / ye - this.speed) * Math.min(ye / .15, 1)
         }
-        this.lastFeet[0] = eU[0], this.lastFeet[1] = eU[1], this.lastFeet[2] = eU[2];
-        const qU = this.speed > .3;
-        this.stillS = qU ? 0 : this.stillS + OU;
-        const uU = this.stillS >= .6 && !this.tricking(FU) ? "perched" : "flying";
-        "flying" === uU && "perched" === pU.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += OU, this.stepTrick(FU, "flying" === uU && qU && this.sinceTakeOffS >= .4, OU), pU.mode = uU, pU.moving = qU;
-        const lU = Math.sin(nU),
-          JU = Math.cos(nU);
-        "perched" === uU ? (AU(TU, eU, FU.perchOffset, lU, JU), TU[1] += UU.headTopY - eU[1]) : (AU(TU, eU, FU.followOffset, lU, JU), TU[1] += wU(FU, UU.timeS));
+        this.lastFeet[0] = Ne[0], this.lastFeet[1] = Ne[1], this.lastFeet[2] = Ne[2];
+        const Qe = this.speed > .3;
+        this.stillS = Qe ? 0 : this.stillS + ye;
+        const xe = this.stillS >= .6 && !this.tricking(qe) ? "perched" : "flying";
+        "flying" === xe && "perched" === Ye.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += ye, this.stepTrick(qe, "flying" === xe && Qe && this.sinceTakeOffS >= .4, ye), Ye.mode = xe, Ye.moving = Qe;
+        const Le = Math.sin(Me),
+          me = Math.cos(Me);
+        "perched" === xe ? (Re(le, Ne, qe.perchOffset, Le, me), le[1] += ee.headTopY - Ne[1]) : (Re(le, Ne, qe.followOffset, Le, me), le[1] += se(qe, ee.timeS));
         const {
-          pos: WU
-        } = pU, aU = Math.hypot(TU[0] - WU[0], TU[1] - WU[1], TU[2] - WU[2]);
-        if (!this.started || aU > 8 || "perched" === uU && (this.perchLocked || aU < .05)) this.perchLocked = this.started && "perched" === uU, WU[0] = TU[0], WU[1] = TU[1], WU[2] = TU[2], KU[0] = KU[1] = KU[2] = 0;
+          pos: he
+        } = Ye, ue = Math.hypot(le[0] - he[0], le[1] - he[1], le[2] - he[2]);
+        if (!this.started || ue > 8 || "perched" === xe && (this.perchLocked || ue < .05)) this.perchLocked = this.started && "perched" === xe, he[0] = le[0], he[1] = le[1], he[2] = le[2], te[0] = te[1] = te[2] = 0;
         else {
-          const UU = FU.followStiffness;
-          for (let jU = 0; jU < 3; jU++) KU[jU] += (UU * UU * (TU[jU] - WU[jU]) - 2 * UU * KU[jU]) * OU, WU[jU] += KU[jU] * OU
+          const ee = qe.followStiffness;
+          for (let Pe = 0; Pe < 3; Pe++) te[Pe] += (ee * ee * (le[Pe] - he[Pe]) - 2 * ee * te[Pe]) * ye, he[Pe] += te[Pe] * ye
         }
-        const zU = nU + FU.yawOffset;
-        var fU;
-        return this.started ? pU.yaw += ((fU = zU - pU.yaw) - 2 * Math.PI * Math.round(fU / (2 * Math.PI))) * Math.min(8 * OU, 1) : pU.yaw = zU, this.started = !0, pU.seated = "perched" === uU && this.perchLocked, pU.clip = null === (jU = FU.clips) || void 0 === jU ? void 0 : jU[this.Tn(uU, FU)], pU
+        const He = Me + qe.yawOffset;
+        var Xe;
+        return this.started ? Ye.yaw += ((Xe = He - Ye.yaw) - 2 * Math.PI * Math.round(Xe / (2 * Math.PI))) * Math.min(8 * ye, 1) : Ye.yaw = He, this.started = !0, Ye.seated = "perched" === xe && this.perchLocked, Ye.clip = null === (Pe = qe.clips) || void 0 === Pe ? void 0 : Pe[this.Ey(xe, qe)], Ye
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      tricking(UU) {
-        return void 0 !== UU.trick && this.trickS < UU.trick.lengthS
+      tricking(ee) {
+        return void 0 !== ee.trick && this.trickS < ee.trick.lengthS
       }
-      stepTrick(UU, jU, eU) {
-        var nU;
-        this.trickS += eU;
+      stepTrick(ee, Pe, Ne) {
+        var Me;
+        this.trickS += Ne;
         const {
-          trick: FU
-        } = UU;
-        FU && void 0 !== (null === (nU = UU.clips) || void 0 === nU ? void 0 : nU.trick) && jU && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(FU)), this.untilTrickS -= eU, this.untilTrickS <= 0 && !this.tricking(UU) && (this.trickS = 0, this.untilTrickS = this.trickGap(FU)))
+          trick: qe
+        } = ee;
+        qe && void 0 !== (null === (Me = ee.clips) || void 0 === Me ? void 0 : Me.trick) && Pe && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(qe)), this.untilTrickS -= Ne, this.untilTrickS <= 0 && !this.tricking(ee) && (this.trickS = 0, this.untilTrickS = this.trickGap(qe)))
       }
-      trickGap(UU) {
+      trickGap(ee) {
         let {
-          minGapS: jU,
-          maxGapS: eU
-        } = UU;
-        return jU + (eU - jU) * this.random()
+          minGapS: Pe,
+          maxGapS: Ne
+        } = ee;
+        return Pe + (Ne - Pe) * this.random()
       }
-      Tn(UU, jU) {
-        return "perched" === UU ? this.perchLocked ? "perch" : "land" : this.tricking(jU) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      Ey(ee, Pe) {
+        return "perched" === ee ? this.perchLocked ? "perch" : "land" : this.tricking(Pe) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function wU(UU, jU) {
-      return UU.bobAmplitude * Math.sin(2 * Math.PI * UU.bobHz * jU)
+    function se(ee, Pe) {
+      return ee.bobAmplitude * Math.sin(2 * Math.PI * ee.bobHz * Pe)
     }
 
-    function qU(UU, jU) {
-      let eU = OU.h;
-      for (const OU of KU) {
-        const KU = UU[OU];
-        if (void 0 === KU) continue;
-        const TU = (0, nU.c)(pU[OU], KU);
-        void 0 !== TU && TU > eU && !uU((0, nU.c)(FU.g[OU], KU), jU) && (eU = TU)
+    function Qe(ee, Pe) {
+      let Ne = ye.h;
+      for (const ye of te) {
+        const te = ee[ye];
+        if (void 0 === te) continue;
+        const le = (0, Me.e)(Ye[ye], te);
+        void 0 !== le && le > Ne && !xe((0, Me.e)(qe.f[ye], te), Pe) && (Ne = le)
       }
-      return (eU - OU.h) / 64
+      return (Ne - ye.h) / 64
     }
 
-    function uU(UU, jU) {
-      var eU;
-      const nU = null !== (eU = null === UU || void 0 === UU ? void 0 : UU.attachments) && void 0 !== eU ? eU : [];
-      return nU.length > 0 && nU.every((UU => {
-        var eU, nU;
-        return null !== (eU = null === (nU = UU.hideOnArmourPartsEquip) || void 0 === nU ? void 0 : nU.some(jU)) && void 0 !== eU && eU
+    function xe(ee, Pe) {
+      var Ne;
+      const Me = null !== (Ne = null === ee || void 0 === ee ? void 0 : ee.attachments) && void 0 !== Ne ? Ne : [];
+      return Me.length > 0 && Me.every((ee => {
+        var Ne, Me;
+        return null !== (Ne = null === (Me = ee.hideOnArmourPartsEquip) || void 0 === Me ? void 0 : Me.some(Pe)) && void 0 !== Ne && Ne
       }))
     }
 
-    function AU(UU, jU, eU, nU, FU) {
-      const [OU, pU, KU] = eU;
-      UU[0] = jU[0] + OU * FU + KU * nU, UU[1] = jU[1] + pU, UU[2] = jU[2] - OU * nU + KU * FU
+    function Re(ee, Pe, Ne, Me, qe) {
+      const [ye, Ye, te] = Ne;
+      ee[0] = Pe[0] + ye * qe + te * Me, ee[1] = Pe[1] + Ye, ee[2] = Pe[2] - ye * Me + te * qe
     }
   },
-  44498: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => FU,
-      e: () => pU
+  44089: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => qe,
+      e: () => Ye
     });
-    var nU = eU(8010);
-    const FU = "particle-",
-      OU = new Set(nU.c);
+    var Me = Ne(7881);
+    const qe = "particle-",
+      ye = new Set(Me.b);
 
-    function pU(UU) {
-      return OU.has(UU)
+    function Ye(ee) {
+      return ye.has(ee)
     }
   },
-  13037: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => pU,
-      h: () => TU,
-      l: () => KU
+  12843: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Ye,
+      g: () => le,
+      h: () => te
     });
-    eU(22);
-    var nU = eU(2686),
-      FU = eU(1921),
-      OU = eU(1908);
-    const pU = UU => {
-        var jU, eU;
-        return (0, OU.m)() && null !== (jU = null === (eU = (0, FU.f)()) || void 0 === eU ? void 0 : eU.getGlyphForNoaAction(UU)) && void 0 !== jU ? jU : null
+    Ne(29);
+    var Me = Ne(2638),
+      qe = Ne(1906),
+      ye = Ne(1889);
+    const Ye = ee => {
+        var Pe, Ne;
+        return (0, ye.j)() && null !== (Pe = null === (Ne = (0, qe.d)()) || void 0 === Ne ? void 0 : Ne.getGlyphForNoaAction(ee)) && void 0 !== Pe ? Pe : null
       },
-      KU = "controllerGlyph:",
-      TU = UU => UU.startsWith(KU);
-    OU.d, nU.d, nU.c
+      te = "controllerGlyph:",
+      le = ee => ee.startsWith(te);
+    ye.b, Me.h, Me.d
   },
-  46021: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      openCharacterPreview: () => oj
+  45513: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      openCharacterPreview: () => kP
     });
-    var nU = eU(45122),
-      FU = eU(3454),
-      OU = eU(763),
-      pU = eU(42146),
-      KU = eU(3373),
-      TU = eU(42159),
-      wU = eU(43370),
-      qU = eU(43657),
-      uU = eU(45072),
-      AU = eU(43966),
-      lU = eU(43845),
-      JU = eU(43960),
-      WU = eU(43856),
-      aU = eU(45975),
-      zU = eU(45088),
-      fU = eU(45943),
-      tU = eU(45085),
-      HU = eU(45219);
-    eU(5817), eU(5820);
+    var Me = Ne(44652),
+      qe = Ne(3377),
+      ye = Ne(738),
+      Ye = Ne(41715),
+      te = Ne(3309),
+      le = Ne(41730),
+      se = Ne(42924),
+      Qe = Ne(43232),
+      xe = Ne(44610),
+      Re = Ne(43529),
+      Le = Ne(43409),
+      me = Ne(43520),
+      he = Ne(43418),
+      ue = Ne(45463),
+      He = Ne(44619),
+      Xe = Ne(45432),
+      de = Ne(44614),
+      Ve = Ne(44775);
+    Ne(5753), Ne(5755);
     new Set;
-    eU(15), eU(7073), eU(5974);
-    eU(123), eU(113), eU(32), eU(1028), eU(823);
+    Ne(23), Ne(6943), Ne(5919);
+    Ne(114), Ne(99), Ne(37), Ne(1014), Ne(806);
 
-    function DU() {
-      return Promise.all([eU.e(342), eU.e(406), eU.e(0)]).then((() => eU(66289)))
+    function Fe() {
+      return Promise.all([Ne.e(342), Ne.e(409), Ne.e(0)]).then((() => Ne(65756)))
     }
-    var RU = eU(45227),
-      LU = eU(46024),
-      SU = eU(46026),
-      cU = eU(45540);
-    var NU = eU(6252),
-      XU = eU(45404);
-    const oU = [0, 1, 0];
-    class EU {
-      constructor(UU) {
-        this.node = UU, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
-        for (const jU of UU.getChildTransformNodes()) this.nodesByName.set(jU.name, jU), this.rests.set(jU.name, (0, XU.f)(jU))
+    var Se = Ne(38968),
+      Ze = Ne(45519),
+      je = Ne(45523),
+      Ke = Ne(45045);
+    var ze = Ne(6197),
+      We = Ne(44929);
+    const ke = [0, 1, 0];
+    class De {
+      constructor(ee) {
+        this.node = ee, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
+        for (const Pe of ee.getChildTransformNodes()) this.nodesByName.set(Pe.name, Pe), this.rests.set(Pe.name, (0, We.e)(Pe))
       }
-      play(UU, jU) {
-        const eU = this.clip(UU);
-        eU && (eU.pose.pose(jU), (0, XU.k)(eU.pose, eU.nodes))
+      play(ee, Pe) {
+        const Ne = this.clip(ee);
+        Ne && (Ne.pose.pose(Pe), (0, We.k)(Ne.pose, Ne.nodes))
       }
-      clip(UU) {
-        let jU = this.clips.get(UU);
-        if (void 0 === jU) {
-          const eU = (0, XU.i)(UU, (UU => {
-            var jU;
-            return null !== (jU = this.rests.get(UU)) && void 0 !== jU ? jU : null
+      clip(ee) {
+        let Pe = this.clips.get(ee);
+        if (void 0 === Pe) {
+          const Ne = (0, We.g)(ee, (ee => {
+            var Pe;
+            return null !== (Pe = this.rests.get(ee)) && void 0 !== Pe ? Pe : null
           }));
-          jU = eU && {
-            pose: eU,
-            nodes: eU.boneNames.map((UU => this.nodesByName.get(UU)))
-          }, this.clips.set(UU, jU)
+          Pe = Ne && {
+            pose: Ne,
+            nodes: Ne.boneNames.map((ee => this.nodesByName.get(ee)))
+          }, this.clips.set(ee, Pe)
         }
-        return jU
+        return Pe
       }
     }
 
-    function BU(UU) {
-      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      return new AU.h(UU[0] * jU, UU[1] * jU, UU[2] * jU)
+    function Je(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      return new Re.k(ee[0] * Pe, ee[1] * Pe, ee[2] * Pe)
     }
-    class ZU {
-      constructor(UU, jU) {
-        this.OF = UU, this.scale = jU, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
+    class ve {
+      constructor(ee, Pe) {
+        this.AN = ee, this.scale = Pe, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
       }
-      async setPet(UU) {
-        var jU;
-        this.petName = UU, null === (jU = this.shownPet) || void 0 === jU || jU.node.iL(!1), this.shownPet = null;
-        const eU = (0, RU.h)(UU);
-        if (!eU) return;
-        let nU;
+      async setPet(ee) {
+        var Pe;
+        this.petName = ee, null === (Pe = this.shownPet) || void 0 === Pe || Pe.node.bZ(!1), this.shownPet = null;
+        const Ne = (0, Se.g)(ee);
+        if (!Ne) return;
+        let Me;
         try {
-          nU = await this.petNode(eU.model)
+          Me = await this.petNode(Ne.model)
         } catch {
           return
         }
-        this.petName === UU && (nU.node.iL(!0), this.shownPet = nU)
+        this.petName === ee && (Me.node.bZ(!0), this.shownPet = Me)
       }
-      setAura(UU) {
-        const jU = (0, RU.f)(UU);
-        return UU === this.auraName && jU === this.auraTuning || (this.auraName = UU, this.auraTuning = jU, this.auraDrawn = this.showAura(UU, jU)), this.auraDrawn
+      setAura(ee) {
+        const Pe = (0, Se.d)(ee);
+        return ee === this.auraName && Pe === this.auraTuning || (this.auraName = ee, this.auraTuning = Pe, this.auraDrawn = this.showAura(ee, Pe)), this.auraDrawn
       }
-      async showAura(UU, jU) {
-        var eU, nU, FU;
-        const OU = ++this.auraSeq;
-        if (null === (eU = this.aura) || void 0 === eU || eU.dispose(!1), this.aura = null, !jU) return;
-        const pU = await async function() {
-          return (await DU()).createSceneParticleSystem
-        }().catch((jU => (console.error(`Couldn't load the preview's particles for ${UU}:`, jU), null)));
-        if (!pU || OU !== this.auraSeq) return;
+      async showAura(ee, Pe) {
+        var Ne, Me, qe;
+        const ye = ++this.auraSeq;
+        if (null === (Ne = this.aura) || void 0 === Ne || Ne.dispose(!1), this.aura = null, !Pe) return;
+        const Ye = await async function() {
+          return (await Fe()).createSceneParticleSystem
+        }().catch((Pe => (console.error(`Couldn't load the preview's particles for ${ee}:`, Pe), null)));
+        if (!Ye || ye !== this.auraSeq) return;
         const {
-          scale: KU
+          scale: te
         } = this, {
-          opts: TU,
-          half: wU
-        } = (0, SU.e)(jU), qU = pU(this.OF, `aura|${UU}`, TU.capacity), uU = this.particleTexture(jU.particles.texture);
-        qU.texture = uU,
-          function(UU, jU) {
-            var eU;
-            UU.blendMode = jU.blendMode, UU.minLifeTime = jU.minLifeTime, UU.maxLifeTime = jU.maxLifeTime, UU.minSize = jU.minSize, UU.maxSize = jU.maxSize, UU.minEmitPower = jU.minEmitPower, UU.maxEmitPower = jU.maxEmitPower;
-            const nU = null !== (eU = jU.gravity) && void 0 !== eU ? eU : [0, 0, 0];
-            UU.gravity = new AU.h(nU[0], nU[1], nU[2]);
-            for (const FU of jU.colorGradients) UU.addColorGradient(FU.timeFraction, (0, cU.j)(FU.minColor), FU.maxColor ? (0, cU.j)(FU.maxColor) : void 0)
-          }(qU, {
-            ...TU,
-            minSize: TU.minSize * KU,
-            maxSize: TU.maxSize * KU,
-            minEmitPower: TU.minEmitPower * KU,
-            maxEmitPower: TU.maxEmitPower * KU,
-            gravity: TU.gravity && [TU.gravity[0] * KU, TU.gravity[1] * KU, TU.gravity[2] * KU]
-          }), qU.emitRate = TU.emitRate, qU.createBoxEmitter(BU(null !== (nU = TU.dir1) && void 0 !== nU ? nU : oU), BU(null !== (FU = TU.dir2) && void 0 !== FU ? FU : oU), BU(wU, -KU), BU(wU, KU));
-        const [lU, JU, WU] = jU.offset;
-        qU.emitter = new AU.h(lU * KU, (JU - 1) * KU, WU * KU), qU.start(), this.aura = qU;
-        const aU = uU.mirror;
-        aU.isReady() || aU.loadingError || await new Promise((jU => {
-          aU.onLoadObservable.addOnce((() => {
-            jU()
-          })), aU.getInternalTexture().onErrorObservable.addOnce((eU => {
+          opts: le,
+          half: se
+        } = (0, je.b)(Pe), Qe = Ye(this.AN, `aura|${ee}`, le.capacity), xe = this.particleTexture(Pe.particles.texture);
+        Qe.texture = xe,
+          function(ee, Pe) {
+            var Ne;
+            ee.blendMode = Pe.blendMode, ee.minLifeTime = Pe.minLifeTime, ee.maxLifeTime = Pe.maxLifeTime, ee.minSize = Pe.minSize, ee.maxSize = Pe.maxSize, ee.minEmitPower = Pe.minEmitPower, ee.maxEmitPower = Pe.maxEmitPower;
+            const Me = null !== (Ne = Pe.gravity) && void 0 !== Ne ? Ne : [0, 0, 0];
+            ee.gravity = new Re.k(Me[0], Me[1], Me[2]);
+            for (const qe of Pe.colorGradients) ee.addColorGradient(qe.timeFraction, (0, Ke.i)(qe.minColor), qe.maxColor ? (0, Ke.i)(qe.maxColor) : void 0)
+          }(Qe, {
+            ...le,
+            minSize: le.minSize * te,
+            maxSize: le.maxSize * te,
+            minEmitPower: le.minEmitPower * te,
+            maxEmitPower: le.maxEmitPower * te,
+            gravity: le.gravity && [le.gravity[0] * te, le.gravity[1] * te, le.gravity[2] * te]
+          }), Qe.emitRate = le.emitRate, Qe.createBoxEmitter(Je(null !== (Me = le.dir1) && void 0 !== Me ? Me : ke), Je(null !== (qe = le.dir2) && void 0 !== qe ? qe : ke), Je(se, -te), Je(se, te));
+        const [Le, me, he] = Pe.offset;
+        Qe.emitter = new Re.k(Le * te, (me - 1) * te, he * te), Qe.start(), this.aura = Qe;
+        const ue = xe.mirror;
+        ue.isReady() || ue.loadingError || await new Promise((Pe => {
+          ue.onLoadObservable.addOnce((() => {
+            Pe()
+          })), ue.getInternalTexture().onErrorObservable.addOnce((Ne => {
             let {
-              message: nU
-            } = eU;
-            console.error(`Preview aura ${UU}'s texture failed to load: ${nU}`), jU()
+              message: Me
+            } = Ne;
+            console.error(`Preview aura ${ee}'s texture failed to load: ${Me}`), Pe()
           }))
         }))
       }
-      writePose(UU) {
-        var jU;
+      writePose(ee) {
+        var Pe;
         if (!this.shownPet) return;
-        const eU = (0, RU.h)(this.petName),
+        const Ne = (0, Se.g)(this.petName),
           {
-            scale: nU
+            scale: Me
           } = this;
-        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, eU);
-        const [FU, OU, pU] = eU.followOffset, {
-          node: KU
+        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, Ne);
+        const [qe, ye, Ye] = Ne.followOffset, {
+          node: te
         } = this.shownPet;
-        KU.position.set(FU * nU, (OU + (0, LU.h)(eU, UU) - 1) * nU, pU * nU), KU.rotation.y = eU.yawOffset, KU.Iu.RP(eU.scale * nU), null !== (jU = eU.clips) && void 0 !== jU && jU.fly && this.shownPet.play(eU.clips.fly, UU)
+        te.position.set(qe * Me, (ye + (0, Ze.g)(Ne, ee) - 1) * Me, Ye * Me), te.rotation.y = Ne.yawOffset, te.MR.pC(Ne.scale * Me), null !== (Pe = Ne.clips) && void 0 !== Pe && Pe.fly && this.shownPet.play(Ne.clips.fly, ee)
       }
       isolatePet() {
         this.petIsolated = !0
       }
-      writeIsolatedPose(UU, jU) {
-        var eU, nU, FU;
+      writeIsolatedPose(ee, Pe) {
+        var Ne, Me, qe;
         const {
-          node: OU
-        } = UU;
-        OU.position.RP(0), OU.rotation.y = jU.yawOffset, OU.Iu.RP(1);
-        const pU = null !== (eU = null === (nU = jU.clips) || void 0 === nU ? void 0 : nU.perch) && void 0 !== eU ? eU : null === (FU = jU.clips) || void 0 === FU ? void 0 : FU.fly;
-        pU && UU.play(pU, 0);
+          node: ye
+        } = ee;
+        ye.position.pC(0), ye.rotation.y = Pe.yawOffset, ye.MR.pC(1);
+        const Ye = null !== (Ne = null === (Me = Pe.clips) || void 0 === Me ? void 0 : Me.perch) && void 0 !== Ne ? Ne : null === (qe = Pe.clips) || void 0 === qe ? void 0 : qe.fly;
+        Ye && ee.play(Ye, 0);
         const {
-          min: KU,
-          max: TU
-        } = OU.getHierarchyBoundingVectors(!0), wU = 2 * this.scale / (TU.y - KU.y);
-        OU.Iu.RP(wU), OU.position.set(-(KU.x + TU.x) / 2 * wU, -(KU.y + TU.y) / 2 * wU, -(KU.z + TU.z) / 2 * wU)
+          min: te,
+          max: le
+        } = ye.getHierarchyBoundingVectors(!0), se = 2 * this.scale / (le.y - te.y);
+        ye.MR.pC(se), ye.position.set(-(te.x + le.x) / 2 * se, -(te.y + le.y) / 2 * se, -(te.z + le.z) / 2 * se)
       }
-      petNode(UU) {
-        let jU = this.petNodes.get(UU);
-        return jU || (jU = (0, fU.h)(this.OF, UU, void 0, {
+      petNode(ee) {
+        let Pe = this.petNodes.get(ee);
+        return Pe || (Pe = (0, Xe.h)(this.AN, ee, void 0, {
           keepTransforms: !0,
           backFaceCulling: !0
-        }).then((jU => {
-          const eU = new tU.b(`pet|${UU}`, this.OF);
-          eU.iL(!1);
-          for (const UU of jU.rootNodes) UU.parent = eU, (0, fU.l)(UU, !0);
-          return new EU(eU)
-        }), (jU => {
-          throw this.petNodes.delete(UU), console.error(`Failed to load preview pet ${UU}:`, jU), jU
-        })), this.petNodes.set(UU, jU)), jU
+        }).then((Pe => {
+          const Ne = new de.b(`pet|${ee}`, this.AN);
+          Ne.bZ(!1);
+          for (const ee of Pe.rootNodes) ee.parent = Ne, (0, Xe.o)(ee, !0);
+          return new De(Ne)
+        }), (Pe => {
+          throw this.petNodes.delete(ee), console.error(`Failed to load preview pet ${ee}:`, Pe), Pe
+        })), this.petNodes.set(ee, Pe)), Pe
       }
-      particleTexture(UU) {
-        let jU = this.particleTextures.get(UU);
-        return jU || (jU = (0, HU.i)(this.OF, (0, NU.h)(UU)), this.particleTextures.set(UU, jU)), jU
+      particleTexture(ee) {
+        let Pe = this.particleTextures.get(ee);
+        return Pe || (Pe = (0, Ve.h)(this.AN, (0, ze.g)(ee)), this.particleTextures.set(ee, Pe)), Pe
       }
     }
-    var rU = eU(43974),
-      YU = eU(43990),
-      IU = eU(44015);
+    var pe = Ne(43531),
+      Ae = Ne(43539),
+      ne = Ne(43561);
 
-    function GU(UU) {
-      const jU = [],
-        eU = [],
-        nU = [],
-        FU = [],
-        OU = void 0 !== UU.width ? UU.width : void 0 !== UU.size ? UU.size : 1,
-        pU = void 0 !== UU.height ? UU.height : void 0 !== UU.size ? UU.size : 1,
-        KU = 0 === UU.sideOrientation ? 0 : UU.sideOrientation || YU.e.DEFAULTSIDE,
-        TU = OU / 2,
-        wU = pU / 2;
-      eU.push(-TU, -wU, 0), nU.push(0, 0, -1), FU.push(0, IU.c ? 1 : 0), eU.push(TU, -wU, 0), nU.push(0, 0, -1), FU.push(1, IU.c ? 1 : 0), eU.push(TU, wU, 0), nU.push(0, 0, -1), FU.push(1, IU.c ? 0 : 1), eU.push(-TU, wU, 0), nU.push(0, 0, -1), FU.push(0, IU.c ? 0 : 1), jU.push(0), jU.push(1), jU.push(2), jU.push(0), jU.push(2), jU.push(3), YU.e._ComputeSides(KU, eU, jU, nU, FU, UU.frontUVs, UU.backUVs);
-      const qU = new YU.e;
-      return qU.indices = jU, qU.positions = eU, qU.normals = nU, qU.uvs = FU, qU
+    function Ue(ee) {
+      const Pe = [],
+        Ne = [],
+        Me = [],
+        qe = [],
+        ye = void 0 !== ee.width ? ee.width : void 0 !== ee.size ? ee.size : 1,
+        Ye = void 0 !== ee.height ? ee.height : void 0 !== ee.size ? ee.size : 1,
+        te = 0 === ee.sideOrientation ? 0 : ee.sideOrientation || Ae.d.DEFAULTSIDE,
+        le = ye / 2,
+        se = Ye / 2;
+      Ne.push(-le, -se, 0), Me.push(0, 0, -1), qe.push(0, ne.d ? 1 : 0), Ne.push(le, -se, 0), Me.push(0, 0, -1), qe.push(1, ne.d ? 1 : 0), Ne.push(le, se, 0), Me.push(0, 0, -1), qe.push(1, ne.d ? 0 : 1), Ne.push(-le, se, 0), Me.push(0, 0, -1), qe.push(0, ne.d ? 0 : 1), Pe.push(0), Pe.push(1), Pe.push(2), Pe.push(0), Pe.push(2), Pe.push(3), Ae.d._ComputeSides(te, Ne, Pe, Me, qe, ee.frontUVs, ee.backUVs);
+      const Qe = new Ae.d;
+      return Qe.indices = Pe, Qe.positions = Ne, Qe.normals = Me, Qe.uvs = qe, Qe
     }
 
-    function hU(UU) {
-      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const nU = new rU.c(UU, eU);
-      jU.sideOrientation = rU.c._GetDefaultSideOrientation(jU.sideOrientation), nU._originalBuilderSideOrientation = jU.sideOrientation;
-      return GU(jU).applyToMesh(nU, jU.updatable), jU.sourcePlane && (nU.translate(jU.sourcePlane.normal, -jU.sourcePlane.d), nU.setDirection(jU.sourcePlane.normal.scale(-1))), nU
+    function we(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Me = new pe.d(ee, Ne);
+      Pe.sideOrientation = pe.d._GetDefaultSideOrientation(Pe.sideOrientation), Me._originalBuilderSideOrientation = Pe.sideOrientation;
+      return Ue(Pe).applyToMesh(Me, Pe.updatable), Pe.sourcePlane && (Me.translate(Pe.sourcePlane.normal, -Pe.sourcePlane.d), Me.setDirection(Pe.sourcePlane.normal.scale(-1))), Me
     }
-    let VU = !1;
-    VU || (VU = !0, YU.e.CreatePlane = GU, rU.c.CreatePlane = (UU, jU, eU, nU, FU) => hU(UU, {
-      size: jU,
-      width: jU,
-      height: jU,
-      sideOrientation: FU,
-      updatable: nU
-    }, eU));
-    var yU = eU(46008),
-      iU = eU(45997),
-      gU = eU(41676),
-      QU = eU(41705),
-      CU = eU(41756);
-    eU(1527), eU(1586), eU(2876), eU(2884), eU(486);
+    let Ee = !1;
+    Ee || (Ee = !0, Ae.d.CreatePlane = Ue, pe.d.CreatePlane = (ee, Pe, Ne, Me, qe) => we(ee, {
+      size: Pe,
+      width: Pe,
+      height: Pe,
+      sideOrientation: qe,
+      updatable: Me
+    }, Ne));
+    var Te = Ne(45500),
+      oe = Ne(45485),
+      ge = Ne(41183),
+      Ge = Ne(41211),
+      re = Ne(41278);
+    Ne(1535), Ne(1590), Ne(2844), Ne(2849), Ne(468);
     new WeakMap;
-    eU(45669), eU(46014);
-    eU(45203), eU(1600), eU(2698), eU(6260), eU(2656), eU(13037);
-    eU(44498);
-    eU(41688), eU(41710);
+    Ne(45168), Ne(45507);
+    Ne(44748), Ne(1600), Ne(2645), Ne(6199), Ne(2617), Ne(12843);
+    Ne(44089);
+    Ne(41195), Ne(41220);
     Object.create(null), Object.create(null);
-    const mU = .2 / 64;
-    var kU = eU(6637);
-    class sU {
-      constructor(UU, jU) {
-        this.scale = jU, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new yU.d("previewNametag", this.canvas, UU, !1, aU.e.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
-        const eU = new WU.d("previewNametag", UU);
-        eU.diffuseTexture = this.texture, eU.useAlphaFromDiffuseTexture = !0, eU.emissiveColor = JU.c.White(), eU.disableLighting = !0, this.plane = hU("previewNametag", {
+    const Be = .2 / 64;
+    var Ce = Ne(6513);
+    class fe {
+      constructor(ee, Pe) {
+        this.scale = Pe, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new Te.b("previewNametag", this.canvas, ee, !1, ue.c.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
+        const Ne = new he.c("previewNametag", ee);
+        Ne.diffuseTexture = this.texture, Ne.useAlphaFromDiffuseTexture = !0, Ne.emissiveColor = me.d.White(), Ne.disableLighting = !0, this.plane = we("previewNametag", {
           size: 1
-        }, UU), this.plane.material = eU, this.plane.billboardMode = iU.c.BILLBOARDMODE_ALL, this.plane.renderingGroupId = 1, this.plane.xG = !1, this.plane.iL(!1)
+        }, ee), this.plane.material = Ne, this.plane.billboardMode = oe.d.BILLBOARDMODE_ALL, this.plane.renderingGroupId = 1, this.plane.pU = !1, this.plane.bZ(!1)
       }
-      set(UU) {
-        var jU;
-        if (UU !== this.shown) {
-          if (this.shown = UU, null === (jU = this.stopRedrawing) || void 0 === jU || jU.call(this), this.stopRedrawing = null, null === UU || void 0 === UU || !UU.name) return this.heightPx = 0, void this.plane.iL(!1);
-          CU.l.untilLoadedFor(UU.name).then((() => {
-            this.shown === UU && (this.draw(UU), this.stopRedrawing = (0, CU.h)((() => {
-              this.draw(UU)
+      set(ee) {
+        var Pe;
+        if (ee !== this.shown) {
+          if (this.shown = ee, null === (Pe = this.stopRedrawing) || void 0 === Pe || Pe.call(this), this.stopRedrawing = null, null === ee || void 0 === ee || !ee.name) return this.heightPx = 0, void this.plane.bZ(!1);
+          re.k.untilLoadedFor(ee.name).then((() => {
+            this.shown === ee && (this.draw(ee), this.stopRedrawing = (0, re.h)((() => {
+              this.draw(ee)
             })))
           }))
         }
       }
-      update(UU, jU) {
+      update(ee, Pe) {
         if (0 === this.heightPx) return;
-        const eU = -this.scale,
-          nU = kU.c + jU,
-          FU = nU * this.scale + eU,
-          OU = UU.position,
-          pU = Math.hypot(OU.x, OU.y - FU, OU.z) / this.scale,
-          KU = 2 * pU * Math.tan(UU.fov / 2) * UU.ZH().getAspectRatio(UU),
-          TU = Math.min((0, kU.d)(pU), .9 * KU / (mU * this.widthPx)),
-          wU = TU * mU * this.heightPx;
-        this.plane.position.set(0, eU + (nU + .5 * wU - .05) * this.scale, 0);
-        const qU = TU * mU * this.scale;
-        this.plane.Iu.set(qU * this.widthPx, qU * this.heightPx, 1)
+        const Ne = -this.scale,
+          Me = Ce.d + Pe,
+          qe = Me * this.scale + Ne,
+          ye = ee.position,
+          Ye = Math.hypot(ye.x, ye.y - qe, ye.z) / this.scale,
+          te = 2 * Ye * Math.tan(ee.fov / 2) * ee.IH().getAspectRatio(ee),
+          le = Math.min((0, Ce.h)(Ye), .9 * te / (Be * this.widthPx)),
+          se = le * Be * this.heightPx;
+        this.plane.position.set(0, Ne + (Me + .5 * se - .05) * this.scale, 0);
+        const Qe = le * Be * this.scale;
+        this.plane.MR.set(Qe * this.widthPx, Qe * this.heightPx, 1)
       }
-      draw(UU) {
-        const jU = (0, gU.c)(this.canvas),
-          eU = (0, QU.e)({
-            name: UU.name,
-            ranks: UU.ranks,
-            colour: UU.nameColour,
+      draw(ee) {
+        const Pe = (0, ge.e)(this.canvas),
+          Ne = (0, Ge.d)({
+            name: ee.name,
+            ranks: ee.ranks,
+            colour: ee.nameColour,
             mesh: !0
-          }, jU, CU.t);
-        if (null === eU) return this.heightPx = 0, void this.plane.iL(!1);
-        this.texture.scaleTo(Math.ceil(2 * eU.width), Math.ceil(2 * eU.height)), jU.scale(2, 2), eU.draw(jU), this.texture.update(), this.widthPx = eU.width, this.heightPx = eU.height, this.plane.iL(!0)
+          }, Pe, re.p);
+        if (null === Ne) return this.heightPx = 0, void this.plane.bZ(!1);
+        this.texture.scaleTo(Math.ceil(2 * Ne.width), Math.ceil(2 * Ne.height)), Pe.scale(2, 2), Ne.draw(Pe), this.texture.update(), this.widthPx = Ne.width, this.heightPx = Ne.height, this.plane.bZ(!0)
       }
     }
-    var bU = eU(6635),
-      MU = eU(45930);
-    const xU = (vU = 4, PU = MU.t, vU / (8 * PU));
-    var vU, PU;
-    class dU {
-      constructor(UU, jU) {
-        this.animator = UU, this.attachments = jU, this.walk = null, this.cycle = 0, this.shown = !1
+    var Ie = Ne(6506),
+      ie = Ne(45419);
+    const Oe = (ce = 4, ae = ie.s, ce / (8 * ae));
+    var ce, ae;
+    class be {
+      constructor(ee, Pe) {
+        this.animator = ee, this.attachments = Pe, this.walk = null, this.cycle = 0, this.shown = !1
       }
-      set(UU) {
-        UU !== this.walk && (this.release(), this.walk = UU, this.cycle = 0)
+      set(ee) {
+        ee !== this.walk && (this.release(), this.walk = ee, this.cycle = 0)
       }
-      write(UU) {
+      write(ee) {
         const {
-          walk: jU,
-          animator: eU
+          walk: Pe,
+          animator: Ne
         } = this;
-        null !== jU && (eU.isAnimationPlaying(TU.e.Emote) ? this.release() : (this.cycle = (this.cycle + UU * xU) % 1, jU.bodyPose(eU).apply(eU, jU.clipTime(this.cycle), 1, !0), this.attachments.writeWalk(jU, this.cycle, 1), this.shown = !0))
+        null !== Pe && (Ne.isAnimationPlaying(le.e.Emote) ? this.release() : (this.cycle = (this.cycle + ee * Oe) % 1, Pe.bodyPose(Ne).apply(Ne, Pe.clipTime(this.cycle), 1, !0), this.attachments.writeWalk(Pe, this.cycle, 1), this.shown = !0))
       }
       release() {
         null !== this.walk && this.shown && (this.walk.bodyPose(this.animator).release(this.animator, !0), this.attachments.writeWalk(this.walk, 0, 0), this.shown = !1)
       }
     }
-    var Uj = eU(45565),
-      jj = eU(45941),
-      ej = (eU(45951), eU(44035), eU(45953), eU(4964)),
-      nj = eU(41631),
-      Fj = eU(46033);
-    let Oj, pj, Kj, Tj, wj, qj, uj, Aj, lj, Jj, Wj, aj, zj, fj;
-    const tj = 8.33,
-      Hj = document.createElement("canvas");
-    async function Dj() {
-      await new Promise((UU => {
+    var eP = Ne(45056),
+      PP = Ne(45428),
+      NP = (Ne(45435), Ne(43577), Ne(45439), Ne(4885)),
+      MP = Ne(41137),
+      qP = Ne(45526);
+    let yP, YP, tP, lP, sP, QP, xP, RP, LP, mP, hP, uP, HP, XP;
+    const dP = 8.33,
+      VP = document.createElement("canvas");
+    async function FP() {
+      await new Promise((ee => {
         setTimeout((() => {
-          UU()
+          ee()
         }), 100)
       }))
     }
-    Hj.classList.add("CharCustomisationPreviewCanvas");
-    const Rj = {};
+    VP.classList.add("CharCustomisationPreviewCanvas");
+    const SP = {};
 
-    function Lj(UU, jU) {
-      if (!Tj) return;
-      const pU = (0, FU.h)();
-      if (pU.ZY(!1), nU.c.Player.meshApi.updatePlayerCosmetic(pU.rG, uj, UU, jU, !0), aj.wear(UU, jU), "cape" === UU)
-        if (jU === OU.f) wj.iL(!1);
+    function ZP(ee, Pe) {
+      if (!lP) return;
+      const Ye = (0, qe.g)();
+      if (Ye.QJ(!1), Me.e.Player.meshApi.updatePlayerCosmetic(Ye.Ip, xP, ee, Pe, !0), uP.wear(ee, Pe), "cape" === ee)
+        if (Pe === ye.d) sP.bZ(!1);
         else {
-          wj.iL(!0);
-          wj.material.diffuseTexture = new aU.e(eU(46042)(`./cape_${jU}.png`), wj.j_(), {
+          sP.bZ(!0);
+          sP.material.diffuseTexture = new ue.c(Ne(45531)(`./cape_${Pe}.png`), sP.W4(), {
             invertY: !1,
-            samplingMode: aU.e.NEAREST_NEAREST_MIPLINEAR
+            samplingMode: ue.c.NEAREST_NEAREST_MIPLINEAR
           })
         }
-      "walk" !== UU ? "pet" === UU ? Rj.pet = Jj.setPet(jU) : "aura" === UU ? Rj.aura = Jj.setAura(jU) : Rj[UU] = lj.update(UU, jU) : fj.set((0, Uj.e)(jU))
+      "walk" !== ee ? "pet" === ee ? SP.pet = mP.setPet(Pe) : "aura" === ee ? SP.aura = mP.setAura(Pe) : SP[ee] = LP.update(ee, Pe) : XP.set((0, eP.e)(Pe))
     }
 
-    function Sj(UU, jU) {
-      const [eU, nU] = (0, nj.c)(UU, jU, window.devicePixelRatio);
-      Oj.setSize(Math.max(eU, Math.floor(UU)), Math.max(nU, Math.floor(jU)))
+    function jP(ee, Pe) {
+      const [Ne, Me] = (0, MP.d)(ee, Pe, window.devicePixelRatio);
+      yP.setSize(Math.max(Ne, Math.floor(ee)), Math.max(Me, Math.floor(Pe)))
     }
-    let cj = 0;
-    class Nj {
-      constructor(UU, jU) {
-        var eU;
-        this.framing = jU, this.ready = zj, this.dev = {
-          canvas: () => Hj,
-          captureFrame: UU => (0, Fj.c)((() => this.closed ? null : Hj), (UU => {
-            const jU = Kj.onAfterRenderObservable.addOnce(UU);
+    let KP = 0;
+    class zP {
+      constructor(ee, Pe) {
+        var Ne;
+        this.framing = Pe, this.ready = HP, this.dev = {
+          canvas: () => VP,
+          captureFrame: ee => (0, qP.d)((() => this.closed ? null : VP), (ee => {
+            const Pe = tP.onAfterRenderObservable.addOnce(ee);
             return () => {
-              Kj.onAfterRenderObservable.remove(jU)
+              tP.onAfterRenderObservable.remove(Pe)
             }
-          }), UU),
-          isolateHead(UU) {
-            const jU = qj.getNodeNames(uj);
-            for (let eU = 0; eU < jU.length; eU++) "HeadMesh" !== jU[eU] && "__root__" !== jU[eU] && "TorsoNode" !== jU[eU] && qj.setNodeEnabled(uj, eU, !1);
-            if (UU) {
-              const UU = qj.getNamedNode(uj, "HeadMesh");
-              qj.setNodeDisableColorWrite(uj, UU, !0, (UU => {
-                const jU = new WU.d(`${UU.name}_depthOnly`, UU.j_());
-                return jU.disableColorWrite = !0, jU
+          }), ee),
+          isolateHead(ee) {
+            const Pe = QP.getNodeNames(xP);
+            for (let Ne = 0; Ne < Pe.length; Ne++) "HeadMesh" !== Pe[Ne] && "__root__" !== Pe[Ne] && "TorsoNode" !== Pe[Ne] && QP.setNodeEnabled(xP, Ne, !1);
+            if (ee) {
+              const ee = QP.getNamedNode(xP, "HeadMesh");
+              QP.setNodeDisableColorWrite(xP, ee, !0, (ee => {
+                const Pe = new he.c(`${ee.name}_depthOnly`, ee.W4());
+                return Pe.disableColorWrite = !0, Pe
               }))
             }
-            qj.setPosition(uj, 0, -12, 0), Wj.set(null), Lj("pet", "pet_none"), Lj("aura", "aura_none"), Lj("walk", "walk_none")
+            QP.setPosition(xP, 0, -12, 0), hP.set(null), ZP("pet", "pet_none"), ZP("aura", "aura_none"), ZP("walk", "walk_none")
           },
-          fitOutfit: UU => {
-            aj.setFits(UU && "player" === this.framing)
+          fitOutfit: ee => {
+            uP.setFits(ee && "player" === this.framing)
           },
           drawAt() {
             console.warn("drawAt: the wasm client's character preview only")
           },
           isolatePet() {
-            const UU = qj.getNodeNames(uj).length;
-            for (let jU = 0; jU < UU; jU++) qj.setNodeEnabled(uj, jU, !1);
-            wj.iL(!1), Lj("aura", "aura_none"), Wj.set(null), Jj.isolatePet()
+            const ee = QP.getNodeNames(xP).length;
+            for (let Pe = 0; Pe < ee; Pe++) QP.setNodeEnabled(xP, Pe, !1);
+            sP.bZ(!1), ZP("aura", "aura_none"), hP.set(null), mP.isolatePet()
           }
-        }, this.closed = !1, this.resetCamera(), null === (eU = Wj) || void 0 === eU || eU.set(null);
-        const nU = UU.getBoundingClientRect();
-        Sj(nU.width, nU.height), cj++, Oj.stopRenderLoop(), Oj.runRenderLoop((() => {
-          var UU, jU, eU, nU, FU;
-          const OU = Oj.getDeltaTime();
-          null === (UU = fj) || void 0 === UU || UU.write(OU), null === (jU = Aj) || void 0 === jU || jU.render(OU);
-          const pU = performance.now() / 1e3;
-          null === (eU = lj) || void 0 === eU || eU.writePoses(pU), null === (nU = Jj) || void 0 === nU || nU.writePose(pU), null === (FU = Wj) || void 0 === FU || FU.update(pj, aj.rise), Kj.render()
+        }, this.closed = !1, this.resetCamera(), null === (Ne = hP) || void 0 === Ne || Ne.set(null);
+        const Me = ee.getBoundingClientRect();
+        jP(Me.width, Me.height), KP++, yP.stopRenderLoop(), yP.runRenderLoop((() => {
+          var ee, Pe, Ne, Me, qe;
+          const ye = yP.getDeltaTime();
+          null === (ee = XP) || void 0 === ee || ee.write(ye), null === (Pe = RP) || void 0 === Pe || Pe.render(ye);
+          const Ye = performance.now() / 1e3;
+          null === (Ne = LP) || void 0 === Ne || Ne.writePoses(Ye), null === (Me = mP) || void 0 === Me || Me.writePose(Ye), null === (qe = hP) || void 0 === qe || qe.update(YP, uP.rise), tP.render()
         }))
       }
       isReady() {
-        return !!Tj
+        return !!lP
       }
-      setCosmetic(UU, jU) {
-        Lj(UU, jU)
+      setCosmetic(ee, Pe) {
+        ZP(ee, Pe)
       }
-      setArmour(UU) {}
-      setParked(UU) {}
-      setStill(UU) {}
-      setNametag(UU) {
-        var jU;
-        null === (jU = Wj) || void 0 === jU || jU.set(UU)
+      setArmour(ee) {}
+      showScene(ee) {}
+      setParked(ee) {}
+      setStill(ee) {}
+      setNametag(ee) {
+        var Pe;
+        null === (Pe = hP) || void 0 === Pe || Pe.set(ee)
       }
-      playEmote(UU) {
-        if (!Aj) return;
-        if (!UU) return void Aj.stopAnimation(TU.e.Emote);
-        const jU = (0, pU.f)((0, KU.h)(UU).animation);
-        Aj.startAnimation(jU, TU.e.Emote, 0, KU.b)
+      playEmote(ee) {
+        if (!RP) return;
+        if (!ee) return void RP.stopAnimation(le.e.Emote);
+        const Pe = (0, Ye.d)((0, te.e)(ee).animation);
+        RP.startAnimation(Pe, le.e.Emote, 0, te.c)
       }
-      async untilDrawn(UU) {
-        if (await Dj(), "cape" === UU && wj) {
-          const UU = wj.material,
-            jU = null === UU || void 0 === UU ? void 0 : UU.diffuseTexture;
-          jU && !jU.isReady() && (await new Promise((UU => {
-            jU.onLoadObservable.addOnce((() => {
-              UU()
+      async untilDrawn(ee) {
+        if (await FP(), "cape" === ee && sP) {
+          const ee = sP.material,
+            Pe = null === ee || void 0 === ee ? void 0 : ee.diffuseTexture;
+          Pe && !Pe.isReady() && (await new Promise((ee => {
+            Pe.onLoadObservable.addOnce((() => {
+              ee()
             }))
-          })), await Dj())
+          })), await FP())
         }
-        Rj[UU] && (await Rj[UU], await Dj()), await Kj.whenReadyAsync(), await new Promise((UU => {
-          Kj.onAfterRenderObservable.addOnce((() => {
-            UU()
+        SP[ee] && (await SP[ee], await FP()), await tP.whenReadyAsync(), await new Promise((ee => {
+          tP.onAfterRenderObservable.addOnce((() => {
+            ee()
           }))
         }))
       }
-      setOrbit(UU) {
-        Xj(UU)
+      setOrbit(ee) {
+        WP(ee)
       }
       resetCamera() {
-        pj.inertialAlphaOffset = 0, pj.inertialBetaOffset = 0, pj.inertialRadiusOffset = 0, this.setZoom(null), aj.setFits("player" === this.framing), Xj(ej.b[this.framing])
+        YP.inertialAlphaOffset = 0, YP.inertialBetaOffset = 0, YP.inertialRadiusOffset = 0, this.setZoom(null), uP.setFits("player" === this.framing), WP(NP.d[this.framing])
       }
-      setZoom(UU) {
-        var jU, eU;
-        pj.lowerRadiusLimit = null !== (jU = null === UU || void 0 === UU ? void 0 : UU.min) && void 0 !== jU ? jU : null, pj.upperRadiusLimit = null !== (eU = null === UU || void 0 === UU ? void 0 : UU.max) && void 0 !== eU ? eU : null, null !== UU && Xj({
-          yaw: pj.alpha,
-          pitch: pj.beta,
-          radius: UU.radius
+      setZoom(ee) {
+        var Pe, Ne;
+        YP.lowerRadiusLimit = null !== (Pe = null === ee || void 0 === ee ? void 0 : ee.min) && void 0 !== Pe ? Pe : null, YP.upperRadiusLimit = null !== (Ne = null === ee || void 0 === ee ? void 0 : ee.max) && void 0 !== Ne ? Ne : null, null !== ee && WP({
+          yaw: YP.alpha,
+          pitch: YP.beta,
+          radius: ee.radius
         })
       }
-      resize(UU, jU) {
-        Sj(UU, jU)
+      resize(ee, Pe) {
+        jP(ee, Pe)
       }
       close() {
-        var UU;
-        this.closed || (this.closed = !0, cj--, 0 === cj && (Oj.stopRenderLoop(), null === (UU = Wj) || void 0 === UU || UU.set(null)))
+        var ee;
+        this.closed || (this.closed = !0, KP--, 0 === KP && (yP.stopRenderLoop(), null === (ee = hP) || void 0 === ee || ee.set(null)))
       }
     }
 
-    function Xj(UU) {
+    function WP(ee) {
       let {
-        yaw: jU,
-        pitch: eU,
-        radius: nU,
-        target: FU
-      } = UU;
-      aj.orbit((() => {
-        pj.alpha = jU, pj.beta = eU, nU && (pj.radius = nU), FU && pj.target.set(FU[0], FU[1], FU[2])
+        yaw: Pe,
+        pitch: Ne,
+        radius: Me,
+        target: qe
+      } = ee;
+      uP.orbit((() => {
+        YP.alpha = Pe, YP.beta = Ne, Me && (YP.radius = Me), qe && YP.target.set(qe[0], qe[1], qe[2])
       }))
     }
 
-    function oj(UU, jU) {
-      return UU.appendChild(Hj), Oj || function() {
-        Oj = new wU.b(Hj, !0, {
+    function kP(ee, Pe) {
+      return ee.appendChild(VP), yP || function() {
+        yP = new se.c(VP, !0, {
           preserveDrawingBuffer: !0
         });
-        const UU = (0, FU.h)();
-        Oj.Kx = UU.hu.engine.Kx, Kj = new qU.c(Oj), Kj.clearColor = new JU.e(0, 0, 0, 0), Kj.ambientColor = new JU.c(1, 1, 1), pj = new uU.b("jl", 0, 0, 1, AU.h.Zero(), Kj), pj.attachControl(Hj, !0), pj.panningSensibility = 0, aj = new bU.c(pj, tj, ej.b.player.pitch), zj = (0, nU.k)("Player", Kj, !0).then((jU => {
-          Tj = jU.meshApi, wj = jU.capeMesh, qj = UU.hu.YM, uj = (0, nU.d)("Player", tj, !0, !0), qj.setPosition(uj, 0, -tj, 0);
-          const eU = qj.getNamedNode(uj, "BodyMesh");
-          qj.attachTransformNode(wj, uj, eU), qj.set(uj, "aOpacity", 1), qj.J_(uj, "aOpacity", 1), lj = new fU.d(Kj, qj, uj), Jj = new ZU(Kj, tj), Wj = new sU(Kj, tj), Aj = new zU.d, Aj.sA = UU, Aj.thinInstMgr = qj, Aj.rM = uj, Aj.Cx = qj.sG(uj, 0), Aj.modelLifeformType = "Player", Aj.nodeNameAliases = (0, jj.d)("Player").nodeNameAliases, fj = new dU(Aj, lj);
-          const FU = wj.e_().boundingBox;
-          wj.position.y = ((24 - FU.maximum.y + FU.minimum.y) / 2 - 1 / 32) / tj, wj.position.z = -1 / tj, wj.rotationQuaternion = null;
-          const OU = Math.PI / 18,
-            pU = FU.maximum.y / tj;
-          wj.rotation.x = OU;
-          const KU = Math.cos(OU),
-            TU = Math.sin(OU);
-          wj.position.y += pU * (1 - KU) + 0 * TU, wj.position.z -= pU * TU + 0 * (1 - KU);
-          const wU = new WU.d("capeMaterial", wj.j_());
-          wj.material = wU;
-          const qU = new JU.c(1, 1, 1);
-          wU.diffuseColor = new JU.c, wU.specularColor = new JU.c, wU.emissiveColor = new JU.c, wU.ambientColor = new JU.c, qU.scaleToRef(.43, wU.diffuseColor), qU.scaleToRef(1.75, wU.ambientColor), wU.freeze();
-          const uU = new lU.b("light", new AU.h(-.1, 1, -.3), Kj);
-          uU.diffuse = new JU.c(1, 1, 1), uU.specular = new JU.c(1, 1, 1), uU.groundColor = new JU.c(.5, .5, .5)
+        const ee = (0, qe.g)();
+        yP.mC = ee.yR.engine.mC, tP = new Qe.c(yP), tP.clearColor = new me.g(0, 0, 0, 0), tP.ambientColor = new me.d(1, 1, 1), YP = new xe.d("uL", 0, 0, 1, Re.k.Zero(), tP), YP.attachControl(VP, !0), YP.panningSensibility = 0, uP = new Ie.e(YP, dP, NP.d.player.pitch), HP = (0, Me.p)("Player", tP, !0).then((Pe => {
+          lP = Pe.meshApi, sP = Pe.capeMesh, QP = ee.yR.YC, xP = (0, Me.g)("Player", dP, !0, !0), QP.setPosition(xP, 0, -dP, 0);
+          const Ne = QP.getNamedNode(xP, "BodyMesh");
+          QP.attachTransformNode(sP, xP, Ne), QP.set(xP, "aOpacity", 1), QP.Y5(xP, "aOpacity", 1), LP = new Xe.d(tP, QP, xP), mP = new ve(tP, dP), hP = new fe(tP, dP), RP = new He.b, RP.QL = ee, RP.thinInstMgr = QP, RP.eC = xP, RP.uC = QP.WU(xP, 0), RP.modelLifeformType = "Player", RP.nodeNameAliases = (0, PP.e)("Player").nodeNameAliases, XP = new be(RP, LP);
+          const qe = sP.o4().boundingBox;
+          sP.position.y = ((24 - qe.maximum.y + qe.minimum.y) / 2 - 1 / 32) / dP, sP.position.z = -1 / dP, sP.rotationQuaternion = null;
+          const ye = Math.PI / 18,
+            Ye = qe.maximum.y / dP;
+          sP.rotation.x = ye;
+          const te = Math.cos(ye),
+            le = Math.sin(ye);
+          sP.position.y += Ye * (1 - te) + 0 * le, sP.position.z -= Ye * le + 0 * (1 - te);
+          const se = new he.c("capeMaterial", sP.W4());
+          sP.material = se;
+          const Qe = new me.d(1, 1, 1);
+          se.diffuseColor = new me.d, se.specularColor = new me.d, se.emissiveColor = new me.d, se.ambientColor = new me.d, Qe.scaleToRef(.43, se.diffuseColor), Qe.scaleToRef(1.75, se.ambientColor), se.freeze();
+          const xe = new Le.c("light", new Re.k(-.1, 1, -.3), tP);
+          xe.diffuse = new me.d(1, 1, 1), xe.specular = new me.d(1, 1, 1), xe.groundColor = new me.d(.5, .5, .5)
         }))
-      }(), new Nj(UU, jU)
+      }(), new zP(ee, Pe)
     }
   },
-  41676: (UU, jU, eU) => {
-    function nU(UU, jU, eU) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(UU, jU).getContext("2d", eU);
-      const nU = document.createElement("canvas");
-      return nU.width = UU, nU.height = jU, nU.getContext("2d", eU)
+  41183: (ee, Pe, Ne) => {
+    function Me(ee, Pe, Ne) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(ee, Pe).getContext("2d", Ne);
+      const Me = document.createElement("canvas");
+      return Me.width = ee, Me.height = Pe, Me.getContext("2d", Ne)
     }
 
-    function FU(UU, jU) {
-      return UU.getContext("2d", jU)
+    function qe(ee, Pe) {
+      return ee.getContext("2d", Pe)
     }
-    eU.d(jU, {
-      c: () => FU,
-      g: () => nU
+    Ne.d(Pe, {
+      e: () => qe,
+      h: () => Me
     })
   },
-  46033: (UU, jU, eU) => {
-    function nU(UU, jU, eU) {
-      return new Promise((nU => {
-        const FU = setTimeout((() => {
-            OU(), nU(null)
-          }), eU),
-          OU = jU((() => {
-            clearTimeout(FU);
-            const jU = UU();
-            nU(null === jU ? null : function(UU) {
-              if (0 === UU.width || 0 === UU.height) return null;
-              const jU = document.createElement("canvas");
-              jU.width = UU.width, jU.height = UU.height;
-              const eU = jU.getContext("2d");
-              return eU ? (eU.drawImage(UU, 0, 0), jU) : null
-            }(jU))
+  45526: (ee, Pe, Ne) => {
+    function Me(ee, Pe, Ne) {
+      return new Promise((Me => {
+        const qe = setTimeout((() => {
+            ye(), Me(null)
+          }), Ne),
+          ye = Pe((() => {
+            clearTimeout(qe);
+            const Pe = ee();
+            Me(null === Pe ? null : function(ee) {
+              if (0 === ee.width || 0 === ee.height) return null;
+              const Pe = document.createElement("canvas");
+              Pe.width = ee.width, Pe.height = ee.height;
+              const Ne = Pe.getContext("2d");
+              return Ne ? (Ne.drawImage(ee, 0, 0), Pe) : null
+            }(Pe))
           }))
       }))
     }
-    eU.d(jU, {
-      c: () => nU
+    Ne.d(Pe, {
+      d: () => Me
     })
   },
-  41631: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => nU,
-      c: () => OU
+  41137: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Me,
+      d: () => ye
     });
-    const nU = 4e5,
-      FU = 2;
+    const Me = 4e5,
+      qe = 2;
 
-    function OU(UU, jU, eU) {
-      let [OU, pU] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [UU, jU], KU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : nU, TU = Math.min(Number.isFinite(eU) && eU > 0 ? eU : 1, FU);
-      const wU = Math.max(0, OU, UU) * Math.max(0, pU, jU) * TU * TU;
-      return wU > KU && (TU *= Math.sqrt(KU / wU)), [Math.max(1, Math.floor(Math.max(0, UU) * TU)), Math.max(1, Math.floor(Math.max(0, jU) * TU))]
+    function ye(ee, Pe, Ne) {
+      let [ye, Ye] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [ee, Pe], te = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Me, le = Math.min(Number.isFinite(Ne) && Ne > 0 ? Ne : 1, qe);
+      const se = Math.max(0, ye, ee) * Math.max(0, Ye, Pe) * le * le;
+      return se > te && (le *= Math.sqrt(te / se)), [Math.max(1, Math.floor(Math.max(0, ee) * le)), Math.max(1, Math.floor(Math.max(0, Pe) * le))]
     }
-  },
-  46042: (UU, jU, eU) => {
-    var nU = {
-      "./cape_cow_cream.png": 32116,
-      "./cape_cow_normal.png": 32120,
-      "./cape_creator_level1.png": 32124,
-      "./cape_creator_level2.png": 32130,
-      "./cape_creator_level3.png": 32137,
-      "./cape_gift.png": 32143,
-      "./cape_none.png": 32150,
-      "./cape_pig.png": 32155,
-      "./cape_sheep.png": 32162,
-      "./cape_super.png": 32165,
-      "./cape_super_inverted.png": 32174,
-      "./cape_youtuber.png": 32178
-    };
-
-    function FU(UU) {
-      var jU = OU(UU);
-      return eU(jU)
-    }
-
-    function OU(UU) {
-      if (!eU.o(nU, UU)) {
-        var jU = new Error("Cannot find module '" + UU + "'");
-        throw jU.code = "MODULE_NOT_FOUND", jU
-      }
-      return nU[UU]
-    }
-    FU.keys = function() {
-      return Object.keys(nU)
-    }, FU.resolve = OU, UU.exports = FU, FU.id = 46042
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

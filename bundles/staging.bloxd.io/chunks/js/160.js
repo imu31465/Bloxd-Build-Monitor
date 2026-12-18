@@ -1,89 +1,89 @@
 export const id = 160;
-export const ids = [160, 727];
+export const ids = [160, 730];
 export const modules = {
-  8181: (UU, jU, eU) => {
-    var nU = eU(8187);
+  8075: (ee, Pe, Ne) => {
+    var Me = Ne(8081);
 
-    function FU() {}
+    function qe() {}
 
-    function OU() {}
-    OU.resetWarningCache = FU, UU.exports = function() {
-      function UU(UU, jU, eU, FU, OU, pU) {
-        if (pU !== nU) {
-          var KU = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw KU.name = "Invariant Violation", KU
+    function ye() {}
+    ye.resetWarningCache = qe, ee.exports = function() {
+      function ee(ee, Pe, Ne, qe, ye, Ye) {
+        if (Ye !== Me) {
+          var te = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw te.name = "Invariant Violation", te
         }
       }
 
-      function jU() {
-        return UU
+      function Pe() {
+        return ee
       }
-      UU.isRequired = UU;
-      var eU = {
-        array: UU,
-        bigint: UU,
-        bool: UU,
-        func: UU,
-        number: UU,
-        object: UU,
-        string: UU,
-        symbol: UU,
-        any: UU,
-        arrayOf: jU,
-        element: UU,
-        elementType: UU,
-        instanceOf: jU,
-        node: UU,
-        objectOf: jU,
-        oneOf: jU,
-        oneOfType: jU,
-        shape: jU,
-        exact: jU,
-        checkPropTypes: OU,
-        resetWarningCache: FU
+      ee.isRequired = ee;
+      var Ne = {
+        array: ee,
+        bigint: ee,
+        bool: ee,
+        func: ee,
+        number: ee,
+        object: ee,
+        string: ee,
+        symbol: ee,
+        any: ee,
+        arrayOf: Pe,
+        element: ee,
+        elementType: ee,
+        instanceOf: Pe,
+        node: ee,
+        objectOf: Pe,
+        oneOf: Pe,
+        oneOfType: Pe,
+        shape: Pe,
+        exact: Pe,
+        checkPropTypes: ye,
+        resetWarningCache: qe
       };
-      return eU.PropTypes = eU, eU
+      return Ne.PropTypes = Ne, Ne
     }
   },
-  8179: (UU, jU, eU) => {
-    UU.exports = eU(8181)()
+  8068: (ee, Pe, Ne) => {
+    ee.exports = Ne(8075)()
   },
-  8187: UU => {
-    UU.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  8081: ee => {
+    ee.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  10359: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      default: () => qU
+  10191: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      default: () => Qe
     });
-    var nU = eU(2037),
-      FU = eU(6735),
-      OU = eU(1527),
-      pU = eU(10361),
-      KU = eU(10348),
-      TU = eU(8070),
-      wU = eU(1435);
+    var Me = Ne(2028),
+      qe = Ne(6617),
+      ye = Ne(1535),
+      Ye = Ne(10195),
+      te = Ne(10179),
+      le = Ne(7938),
+      se = Ne(1411);
 
-    function qU() {
+    function Qe() {
       const {
-        t: UU
-      } = (0, OU.P)(), jU = (0, nU.useNavigatePreserveSearch)();
-      return (0, KU.b)(), (0, wU.jsxs)("div", {
+        t: ee
+      } = (0, ye.D)(), Pe = (0, Me.useNavigatePreserveSearch)();
+      return (0, te.b)(), (0, se.jsxs)("div", {
         className: "ShaderPackPublishPage AnimFadeIn",
-        children: [(0, wU.jsx)("div", {
+        children: [(0, se.jsx)("div", {
           className: "ShaderPackPublishBack",
-          children: (0, wU.jsx)(FU.d, {
+          children: (0, se.jsx)(qe.b, {
             onClick: () => {
-              jU(TU.T)
+              Pe(le.Z)
             },
-            children: UU("shaderPackListing:backToPacks")
+            children: ee("shaderPackListing:backToPacks")
           })
-        }), (0, wU.jsx)("h1", {
+        }), (0, se.jsx)("h1", {
           className: "ShaderPackPublishTitle",
-          children: UU("shaderPackListing:publishTitle")
-        }), (0, wU.jsx)(pU.ShaderPackPublishForm, {
+          children: ee("shaderPackListing:publishTitle")
+        }), (0, se.jsx)(Ye.ShaderPackPublishForm, {
           existing: null,
-          onPublished: UU => {
-            jU((0, TU.X)(UU.packId), {
+          onPublished: ee => {
+            Pe((0, le.fb)(ee.packId), {
               replace: !0
             })
           }
@@ -93,4 +93,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

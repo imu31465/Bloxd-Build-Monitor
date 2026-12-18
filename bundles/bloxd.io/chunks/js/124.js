@@ -1,252 +1,252 @@
 export const id = 124;
 export const ids = [124];
 export const modules = {
-  8014: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => aU,
-      g: () => zU
+  7889: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => ue,
+      e: () => He
     });
-    var nU = eU(1406),
-      FU = eU.n(nU),
-      OU = eU(70),
-      pU = eU(1527),
-      KU = eU(8023),
-      TU = eU(2648),
-      wU = eU(4340),
-      qU = eU(8029),
-      uU = eU(1435);
-    const AU = new WeakMap;
-    let lU = 0;
+    var Me = Ne(1373),
+      qe = Ne.n(Me),
+      ye = Ne(64),
+      Ye = Ne(1535),
+      te = Ne(7895),
+      le = Ne(2610),
+      se = Ne(4262),
+      Qe = Ne(7899),
+      xe = Ne(1411);
+    const Re = new WeakMap;
+    let Le = 0;
 
-    function JU(UU) {
-      let jU = AU.get(UU);
-      return void 0 === jU && (jU = lU++, AU.set(UU, jU)), jU
+    function me(ee) {
+      let Pe = Re.get(ee);
+      return void 0 === Pe && (Pe = Le++, Re.set(ee, Pe)), Pe
     }
 
-    function WU(UU) {
+    function he(ee) {
       let {
-        piece: jU
-      } = UU;
-      return "space" === jU.kind ? (0, uU.jsx)(uU.Fragment, {
-        children: jU.text
-      }) : (0, uU.jsx)("span", {
+        piece: Pe
+      } = ee;
+      return "space" === Pe.kind ? (0, xe.jsx)(xe.Fragment, {
+        children: Pe.text
+      }) : (0, xe.jsx)("span", {
         className: "DialogueWord",
         style: {
-          "--word-delay": `${jU.delayMs}ms`
+          "--word-delay": `${Pe.delayMs}ms`
         },
-        children: (0, uU.jsx)(KU.c, {
-          text: "icon" === jU.kind ? `[[${jU.icon}]]` : jU.text
+        children: (0, xe.jsx)(te.c, {
+          text: "icon" === Pe.kind ? `[[${Pe.icon}]]` : Pe.text
         })
       })
     }
 
-    function aU(UU) {
+    function ue(ee) {
       let {
-        display: jU
-      } = UU;
+        display: Pe
+      } = ee;
       const {
-        selectedLanguage: eU
-      } = (0, pU.P)(), nU = (0, OU.useMemo)((() => (0, qU.b)((0, qU.f)(jU).plan.pieces)), [jU, eU.code]);
-      return (0, uU.jsxs)("div", {
-        className: FU()("Dialogue", {
-          DialogueAnimateIn: !1 !== jU.animateIn
+        selectedLanguage: Ne
+      } = (0, Ye.D)(), Me = (0, ye.useMemo)((() => (0, Qe.d)((0, Qe.h)(Pe).plan.pieces)), [Pe, Ne.code]);
+      return (0, xe.jsxs)("div", {
+        className: qe()("Dialogue", {
+          DialogueAnimateIn: !1 !== Pe.animateIn
         }),
-        children: [jU.speakerName && (0, uU.jsx)(TU.c, {
-          text: jU.speakerName,
+        children: [Pe.speakerName && (0, xe.jsx)(le.b, {
+          text: Pe.speakerName,
           className: "DialogueSpeaker"
-        }), (0, uU.jsx)("p", {
+        }), (0, xe.jsx)("p", {
           className: "DialogueLine",
-          children: nU.map(((UU, jU) => 1 === UU.length && "space" === UU[0].kind ? UU[0].text : (0, uU.jsx)("span", {
+          children: Me.map(((ee, Pe) => 1 === ee.length && "space" === ee[0].kind ? ee[0].text : (0, xe.jsx)("span", {
             className: "DialogueGlue",
-            children: UU.map(((UU, jU) => (0, uU.jsx)(WU, {
-              piece: UU
-            }, jU)))
-          }, jU)))
+            children: ee.map(((ee, Pe) => (0, xe.jsx)(he, {
+              piece: ee
+            }, Pe)))
+          }, Pe)))
         })]
       })
     }
-    const zU = (0, OU.memo)((function() {
-      const UU = (0, wU.h)("dialogue");
-      return (0, uU.jsx)("div", {
+    const He = (0, ye.memo)((function() {
+      const ee = (0, se.j)("dialogue");
+      return (0, xe.jsx)("div", {
         className: "DialogueAnchor",
         "data-camera-keeper": "",
         role: "status",
         "aria-live": "polite",
         "aria-atomic": "true",
-        children: UU && (0, uU.jsx)(aU, {
-          display: UU
-        }, JU(UU))
+        children: ee && (0, xe.jsx)(ue, {
+          display: ee
+        }, me(ee))
       })
     }))
   },
-  8023: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => KU
+  7895: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => te
     });
-    var nU = eU(70),
-      FU = eU(460),
-      OU = eU(2841),
-      pU = eU(1435);
+    var Me = Ne(64),
+      qe = Ne(449),
+      ye = Ne(2814),
+      Ye = Ne(1411);
 
-    function KU(UU) {
+    function te(ee) {
       let {
-        text: jU
-      } = UU;
-      const eU = [];
-      let KU = "";
-      return (0, FU.sc)(jU).forEach(((UU, jU) => {
-        if ("string" === typeof UU || !(0, OU.e)(UU.icon)) return void(KU += "string" === typeof UU ? UU : UU.icon);
-        const FU = Math.max(0, KU.trimEnd().search(/\S{1,12}$/));
-        eU.push((0, pU.jsxs)(nU.Fragment, {
-          children: [KU.slice(0, FU), (0, pU.jsxs)("span", {
+        text: Pe
+      } = ee;
+      const Ne = [];
+      let te = "";
+      return (0, qe.dc)(Pe).forEach(((ee, Pe) => {
+        if ("string" === typeof ee || !(0, ye.e)(ee.icon)) return void(te += "string" === typeof ee ? ee : ee.icon);
+        const qe = Math.max(0, te.trimEnd().search(/\S{1,12}$/));
+        Ne.push((0, Ye.jsxs)(Me.Fragment, {
+          children: [te.slice(0, qe), (0, Ye.jsxs)("span", {
             className: "InlineIconTextGlue",
-            children: [KU.slice(FU), (0, pU.jsx)("span", {
+            children: [te.slice(qe), (0, Ye.jsx)("span", {
               className: "InlineIconTextIcon",
               role: "img",
-              "aria-label": UU.icon,
-              children: (0, pU.jsx)(OU.c, {
-                itemName: UU.icon,
+              "aria-label": ee.icon,
+              children: (0, Ye.jsx)(ye.c, {
+                itemName: ee.icon,
                 amount: 0
               })
             })]
           })]
-        }, jU)), KU = ""
-      })), eU.push(KU), (0, pU.jsx)(pU.Fragment, {
-        children: eU
+        }, Pe)), te = ""
+      })), Ne.push(te), (0, Ye.jsx)(Ye.Fragment, {
+        children: Ne
       })
     }
   },
-  7936: (UU, jU, eU) => {
-    eU.d(jU, {
-      f: () => fU,
-      b: () => zU
+  7819: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Xe,
+      b: () => He
     });
-    var nU = eU(70),
-      FU = eU(1970),
-      OU = eU(2648),
-      pU = eU(7940),
-      KU = eU(1435);
-    const TU = (0, nU.memo)((function(UU) {
+    var Me = Ne(64),
+      qe = Ne(1966),
+      ye = Ne(2610),
+      Ye = Ne(7822),
+      te = Ne(1411);
+    const le = (0, Me.memo)((function(ee) {
       let {
-        initialParameters: jU
-      } = UU;
-      const eU = (0, nU.useRef)(null),
-        FU = (0, nU.useRef)(null),
-        TU = (0, nU.useRef)(0),
-        wU = (0, nU.useRef)(null),
-        qU = jU.description,
-        uU = jU.ne,
+        initialParameters: Pe
+      } = ee;
+      const Ne = (0, Me.useRef)(null),
+        qe = (0, Me.useRef)(null),
+        le = (0, Me.useRef)(0),
+        se = (0, Me.useRef)(null),
+        Qe = Pe.description,
+        xe = Pe.Ly,
         {
-          scale: AU,
-          rotation: lU
-        } = null !== jU && void 0 !== jU ? jU : {},
-        JU = (0, pU.h)();
-      return (0, nU.useEffect)((() => {
-        const UU = JU.onFrame((() => {
-          const UU = JU.getState();
-          if (!UU.isActive || !eU.current || !FU.current) return;
-          const jU = UU.state;
-          if (eU.current.value = jU.progress, jU.clickCount > TU.current) {
-            TU.current = jU.clickCount;
-            const UU = FU.current;
-            UU.classList.add("pulse"), wU.current = setTimeout((() => {
-              UU.classList.remove("pulse")
+          scale: Re,
+          rotation: Le
+        } = null !== Pe && void 0 !== Pe ? Pe : {},
+        me = (0, Ye.h)();
+      return (0, Me.useEffect)((() => {
+        const ee = me.onFrame((() => {
+          const ee = me.getState();
+          if (!ee.isActive || !Ne.current || !qe.current) return;
+          const Pe = ee.state;
+          if (Ne.current.value = Pe.progress, Pe.clickCount > le.current) {
+            le.current = Pe.clickCount;
+            const ee = qe.current;
+            ee.classList.add("pulse"), se.current = setTimeout((() => {
+              ee.classList.remove("pulse")
             }), 100)
           }
         }));
         return () => {
-          clearTimeout(wU.current), UU()
+          clearTimeout(se.current), ee()
         }
-      }), [JU]), (0, KU.jsx)(KU.Fragment, {
-        children: (0, KU.jsxs)("div", {
+      }), [me]), (0, te.jsx)(te.Fragment, {
+        children: (0, te.jsxs)("div", {
           className: "QTEProgressBarWrapper",
           style: {
-            ...null !== AU && {
-              "--scale": AU
+            ...null !== Re && {
+              "--scale": Re
             },
-            ...null !== lU && {
-              "--rotation": `${lU}deg`
+            ...null !== Le && {
+              "--rotation": `${Le}deg`
             }
           },
-          children: [(0, KU.jsx)("progress", {
+          children: [(0, te.jsx)("progress", {
             id: "catch",
             max: 100,
             className: "QTEProgressBar",
-            ref: eU
-          }), (0, KU.jsx)("span", {
+            ref: Ne
+          }), (0, te.jsx)("span", {
             className: "QTEProgressBarInteractionIndicator",
-            ref: FU,
-            children: (0, KU.jsx)(OU.c, {
+            ref: qe,
+            children: (0, te.jsx)(ye.b, {
               text: [{
-                icon: uU
+                icon: xe
               }]
             })
-          }), (0, KU.jsx)("div", {
+          }), (0, te.jsx)("div", {
             className: "QTEProgressBarDescription",
-            children: (0, KU.jsx)(OU.c, {
-              text: qU
+            children: (0, te.jsx)(ye.b, {
+              text: Qe
             })
           })]
         })
       })
     }));
-    var wU = eU(1406),
-      qU = eU.n(wU);
-    const uU = 2 * Math.PI * 90,
-      AU = (0, nU.memo)((function(UU) {
+    var se = Ne(1373),
+      Qe = Ne.n(se);
+    const xe = 2 * Math.PI * 90,
+      Re = (0, Me.memo)((function(ee) {
         let {
-          initialParameters: jU
-        } = UU;
-        const eU = (0, nU.useRef)(null),
-          FU = (0, nU.useRef)(null),
-          TU = (0, nU.useRef)(null),
-          wU = jU.label,
-          AU = jU.icon,
-          lU = jU.pe,
+          initialParameters: Pe
+        } = ee;
+        const Ne = (0, Me.useRef)(null),
+          qe = (0, Me.useRef)(null),
+          le = (0, Me.useRef)(null),
+          se = Pe.label,
+          Re = Pe.icon,
+          Le = Pe.uy,
           {
-            scale: JU,
-            rotation: WU,
-            Ke: aU
-          } = null !== jU && void 0 !== jU ? jU : {},
-          zU = (0, pU.h)();
-        return (0, nU.useEffect)((() => {
-          const UU = zU.onFrame((() => {
-            var UU, jU;
-            const nU = zU.getState();
-            if (!nU.isActive || !FU.current) return;
-            const OU = nU.state,
-              pU = null !== (UU = OU.timeRemaining) && void 0 !== UU ? UU : 0,
-              KU = null !== (jU = OU.Oe) && void 0 !== jU ? jU : 1,
-              wU = uU * (1 - pU / KU);
-            FU.current.style.strokeDashoffset = `${wU}`, eU.current && (eU.current.style.opacity = pU > 0 ? "1" : "0"), TU.current && lU && (TU.current.textContent = `${(pU/1e3).toFixed(1)}s`)
+            scale: me,
+            rotation: he,
+            Hy: ue
+          } = null !== Pe && void 0 !== Pe ? Pe : {},
+          He = (0, Ye.h)();
+        return (0, Me.useEffect)((() => {
+          const ee = He.onFrame((() => {
+            var ee, Pe;
+            const Me = He.getState();
+            if (!Me.isActive || !qe.current) return;
+            const ye = Me.state,
+              Ye = null !== (ee = ye.timeRemaining) && void 0 !== ee ? ee : 0,
+              te = null !== (Pe = ye.hy) && void 0 !== Pe ? Pe : 1,
+              se = xe * (1 - Ye / te);
+            qe.current.style.strokeDashoffset = `${se}`, Ne.current && (Ne.current.style.opacity = Ye > 0 ? "1" : "0"), le.current && Le && (le.current.textContent = `${(Ye/1e3).toFixed(1)}s`)
           }));
           return () => {
-            UU()
+            ee()
           }
-        }), [zU, lU]), (0, KU.jsxs)("div", {
+        }), [He, Le]), (0, te.jsxs)("div", {
           className: "QTETimedClick",
-          ref: eU,
+          ref: Ne,
           style: {
-            ...null !== JU && {
-              "--scale": JU
+            ...null !== me && {
+              "--scale": me
             },
-            ...null !== WU && {
-              "--rotation": `${WU}deg`
+            ...null !== he && {
+              "--rotation": `${he}deg`
             }
           },
-          children: [(0, KU.jsxs)("div", {
+          children: [(0, te.jsxs)("div", {
             className: "QTETimedClickCircleContainer",
-            children: [(0, KU.jsxs)("svg", {
+            children: [(0, te.jsxs)("svg", {
               className: "QTETimedClickCircularProgress",
               viewBox: "0 0 200 200",
-              children: [(0, KU.jsx)("circle", {
+              children: [(0, te.jsx)("circle", {
                 className: "QTETimedClickProgressTrack",
                 cx: "100",
                 cy: "100",
                 r: 90,
                 fill: "none",
                 strokeWidth: "12"
-              }), (0, KU.jsx)("circle", {
+              }), (0, te.jsx)("circle", {
                 className: "QTETimedClickProgressArc",
                 cx: "100",
                 cy: "100",
@@ -254,80 +254,80 @@ export const modules = {
                 fill: "none",
                 strokeWidth: "12",
                 strokeLinecap: "square",
-                strokeDasharray: uU,
-                ref: FU
+                strokeDasharray: xe,
+                ref: qe
               })]
-            }), (0, KU.jsx)("div", {
+            }), (0, te.jsx)("div", {
               className: "QTETimedClickCenterContent",
-              children: (0, KU.jsx)(OU.c, {
+              children: (0, te.jsx)(ye.b, {
                 text: [{
-                  icon: AU
+                  icon: Re
                 }],
-                className: qU()("QTETimedClickInnerText", {
-                  QTETimedClickBreathe: aU
+                className: Qe()("QTETimedClickInnerText", {
+                  QTETimedClickBreathe: ue
                 })
               })
             })]
-          }), (0, KU.jsxs)("div", {
+          }), (0, te.jsxs)("div", {
             className: "QTETimedClickRightTextContainer",
-            children: [(0, KU.jsx)(OU.c, {
-              text: wU,
+            children: [(0, te.jsx)(ye.b, {
+              text: se,
               className: "QTETimedClickLabelText"
-            }), lU && (0, KU.jsx)("span", {
+            }), Le && (0, te.jsx)("span", {
               className: "QTETimedClickTimeText",
-              ref: TU
+              ref: le
             })]
           })]
         })
       })),
-      lU = (0, nU.memo)((function(UU) {
+      Le = (0, Me.memo)((function(ee) {
         let {
-          initialParameters: jU
-        } = UU;
-        const eU = (0, nU.useRef)(null),
-          FU = (0, nU.useRef)(null),
-          TU = (0, nU.useRef)(null),
-          wU = (0, nU.useRef)(!1),
-          qU = jU.description,
-          uU = null === jU || void 0 === jU ? void 0 : jU.icon,
-          AU = (0, pU.h)();
-        return (0, nU.useEffect)((() => {
-          const UU = AU.onFrame((() => {
-            const UU = AU.getState();
-            if (!UU.isActive) return;
-            const jU = UU.state;
-            if (eU.current) {
-              const UU = 100 * (jU.catchZonePosition - jU.qe / 2);
-              eU.current.style.left = `${UU}%`, eU.current.style.width = 100 * jU.qe + "%", jU.isCatching !== wU.current && (wU.current = jU.isCatching, jU.isCatching ? eU.current.classList.add("catching") : eU.current.classList.remove("catching"))
+          initialParameters: Pe
+        } = ee;
+        const Ne = (0, Me.useRef)(null),
+          qe = (0, Me.useRef)(null),
+          le = (0, Me.useRef)(null),
+          se = (0, Me.useRef)(!1),
+          Qe = Pe.description,
+          xe = null === Pe || void 0 === Pe ? void 0 : Pe.icon,
+          Re = (0, Ye.h)();
+        return (0, Me.useEffect)((() => {
+          const ee = Re.onFrame((() => {
+            const ee = Re.getState();
+            if (!ee.isActive) return;
+            const Pe = ee.state;
+            if (Ne.current) {
+              const ee = 100 * (Pe.catchZonePosition - Pe.Vy / 2);
+              Ne.current.style.left = `${ee}%`, Ne.current.style.width = 100 * Pe.Vy + "%", Pe.isCatching !== se.current && (se.current = Pe.isCatching, Pe.isCatching ? Ne.current.classList.add("catching") : Ne.current.classList.remove("catching"))
             }
-            FU.current && (FU.current.style.left = 100 * jU.moverPosition + "%"), TU.current && (TU.current.value = jU.progress)
+            qe.current && (qe.current.style.left = 100 * Pe.moverPosition + "%"), le.current && (le.current.value = Pe.progress)
           }));
           return () => {
-            UU()
+            ee()
           }
-        }), [AU]), (0, KU.jsxs)("div", {
+        }), [Re]), (0, te.jsxs)("div", {
           className: "QTEGravityBar",
-          children: [(0, KU.jsx)("div", {
+          children: [(0, te.jsx)("div", {
             className: "QTEGravityBarDescription",
-            children: (0, KU.jsx)(OU.c, {
-              text: qU
+            children: (0, te.jsx)(ye.b, {
+              text: Qe
             })
-          }), (0, KU.jsx)("progress", {
+          }), (0, te.jsx)("progress", {
             max: 100,
             className: "QTEGravityBarProgress",
-            ref: TU
-          }), (0, KU.jsxs)("div", {
+            ref: le
+          }), (0, te.jsxs)("div", {
             className: "QTEGravityBarTrack",
-            children: [(0, KU.jsx)("div", {
+            children: [(0, te.jsx)("div", {
               className: "QTEGravityBarCatchZone",
-              ref: eU
-            }), (0, KU.jsx)("div", {
+              ref: Ne
+            }), (0, te.jsx)("div", {
               className: "QTEGravityBarMover",
-              ref: FU,
-              children: (0, KU.jsx)("span", {
-                children: uU && (0, KU.jsx)(OU.c, {
+              ref: qe,
+              children: (0, te.jsx)("span", {
+                children: xe && (0, te.jsx)(ye.b, {
                   text: [{
-                    icon: uU,
+                    icon: xe,
                     style: {
                       fontSize: "4rem"
                     }
@@ -338,463 +338,463 @@ export const modules = {
           })]
         })
       }));
-    var JU = eU(783);
-    const WU = (0, nU.memo)((function(UU) {
+    var me = Ne(755);
+    const he = (0, Me.memo)((function(ee) {
         let {
-          initialParameters: jU
-        } = UU;
-        const eU = (0, nU.useRef)(null),
-          FU = jU.label,
-          TU = jU.te,
+          initialParameters: Pe
+        } = ee;
+        const Ne = (0, Me.useRef)(null),
+          qe = Pe.label,
+          le = Pe.Wy,
           {
-            icon: wU,
-            scale: qU,
-            rotation: uU
-          } = null !== jU && void 0 !== jU ? jU : {},
-          AU = 100 * (.5 - TU / 2),
-          lU = 100 * TU,
-          WU = (0, pU.h)();
-        return (0, nU.useEffect)((() => {
-          const UU = WU.onFrame((() => {
-            const UU = WU.getState();
-            if (!UU.isActive || !eU.current) return;
-            const jU = UU.state;
-            eU.current.style.left = 100 * jU.markerPosition + "%"
+            icon: se,
+            scale: Qe,
+            rotation: xe
+          } = null !== Pe && void 0 !== Pe ? Pe : {},
+          Re = 100 * (.5 - le / 2),
+          Le = 100 * le,
+          he = (0, Ye.h)();
+        return (0, Me.useEffect)((() => {
+          const ee = he.onFrame((() => {
+            const ee = he.getState();
+            if (!ee.isActive || !Ne.current) return;
+            const Pe = ee.state;
+            Ne.current.style.left = 100 * Pe.markerPosition + "%"
           }));
           return () => {
-            UU()
+            ee()
           }
-        }), [WU]), (0, KU.jsxs)("div", {
+        }), [he]), (0, te.jsxs)("div", {
           className: "QTEPrecisionBarWrapper",
           style: {
-            ...!(0, JU.I)(qU) && {
-              "--scale": qU
+            ...!(0, me.B)(Qe) && {
+              "--scale": Qe
             },
-            ...!(0, JU.I)(uU) && {
-              "--rotation": `${uU}deg`
+            ...!(0, me.B)(xe) && {
+              "--rotation": `${xe}deg`
             }
           },
-          children: [wU && (0, KU.jsx)(OU.c, {
+          children: [se && (0, te.jsx)(ye.b, {
             text: [{
-              icon: wU
+              icon: se
             }],
             className: "QTEPrecisionBarIcon"
-          }), (0, KU.jsxs)("div", {
+          }), (0, te.jsxs)("div", {
             className: "QTEPrecisionBarTrack",
-            children: [(0, KU.jsx)("div", {
+            children: [(0, te.jsx)("div", {
               className: "QTEPrecisionBarSuccessZone",
               style: {
-                left: `${AU}%`,
-                width: `${lU}%`
+                left: `${Re}%`,
+                width: `${Le}%`
               }
-            }), (0, KU.jsx)("div", {
+            }), (0, te.jsx)("div", {
               className: "QTEPrecisionBarMarker",
-              ref: eU
+              ref: Ne
             })]
-          }), (0, KU.jsx)("div", {
+          }), (0, te.jsx)("div", {
             className: "QTEPrecisionBarLabel",
-            children: (0, KU.jsx)(OU.c, {
-              text: FU
+            children: (0, te.jsx)(ye.b, {
+              text: qe
             })
           })]
         })
       })),
-      aU = (0, nU.memo)((function(UU) {
+      ue = (0, Me.memo)((function(ee) {
         let {
-          initialParameters: jU
-        } = UU;
-        const eU = (0, nU.useRef)(null),
-          [FU, TU] = (0, nU.useState)((() => new Array(jU.De).fill("pending"))),
-          [wU, qU] = (0, nU.useState)((() => {
-            const UU = jU.Se;
-            return (0, JU.I)(UU) || UU <= 0 ? [] : new Array(UU).fill("pending")
+          initialParameters: Pe
+        } = ee;
+        const Ne = (0, Me.useRef)(null),
+          [qe, le] = (0, Me.useState)((() => new Array(Pe.Dy).fill("pending"))),
+          [se, Qe] = (0, Me.useState)((() => {
+            const ee = Pe.py;
+            return (0, me.B)(ee) || ee <= 0 ? [] : new Array(ee).fill("pending")
           })),
-          uU = jU.label,
+          xe = Pe.label,
           {
-            icon: AU
-          } = jU,
-          lU = (0, nU.useRef)(0),
-          WU = (0, nU.useRef)(0),
-          aU = (0, nU.useRef)([]),
-          zU = (0, pU.h)();
-        return (0, nU.useEffect)((() => {
-          const UU = zU.onFrame((() => {
-            const UU = zU.getState();
-            if (!UU.isActive || !eU.current) return;
-            const jU = UU.state,
-              nU = 30 + 60 * jU.outerCircleProgress;
-            if (eU.current.setAttribute("r", String(nU)), !0 === jU.lastClickResult && jU.successes > lU.current) {
-              eU.current.classList.remove("QTERhythmClickOuterCircle--miss"), eU.current.classList.add("QTERhythmClickOuterCircle--hit");
-              const UU = setTimeout((() => {
-                var UU;
-                null === (UU = eU.current) || void 0 === UU || UU.classList.remove("QTERhythmClickOuterCircle--hit")
+            icon: Re
+          } = Pe,
+          Le = (0, Me.useRef)(0),
+          he = (0, Me.useRef)(0),
+          ue = (0, Me.useRef)([]),
+          He = (0, Ye.h)();
+        return (0, Me.useEffect)((() => {
+          const ee = He.onFrame((() => {
+            const ee = He.getState();
+            if (!ee.isActive || !Ne.current) return;
+            const Pe = ee.state,
+              Me = 30 + 60 * Pe.outerCircleProgress;
+            if (Ne.current.setAttribute("r", String(Me)), !0 === Pe.lastClickResult && Pe.successes > Le.current) {
+              Ne.current.classList.remove("QTERhythmClickOuterCircle--miss"), Ne.current.classList.add("QTERhythmClickOuterCircle--hit");
+              const ee = setTimeout((() => {
+                var ee;
+                null === (ee = Ne.current) || void 0 === ee || ee.classList.remove("QTERhythmClickOuterCircle--hit")
               }), 200);
-              aU.current.push(UU)
-            } else if (!1 === jU.lastClickResult && jU.misses > WU.current) {
-              eU.current.classList.remove("QTERhythmClickOuterCircle--hit"), eU.current.classList.add("QTERhythmClickOuterCircle--miss");
-              const UU = setTimeout((() => {
-                var UU;
-                null === (UU = eU.current) || void 0 === UU || UU.classList.remove("QTERhythmClickOuterCircle--miss")
+              ue.current.push(ee)
+            } else if (!1 === Pe.lastClickResult && Pe.misses > he.current) {
+              Ne.current.classList.remove("QTERhythmClickOuterCircle--hit"), Ne.current.classList.add("QTERhythmClickOuterCircle--miss");
+              const ee = setTimeout((() => {
+                var ee;
+                null === (ee = Ne.current) || void 0 === ee || ee.classList.remove("QTERhythmClickOuterCircle--miss")
               }), 200);
-              aU.current.push(UU)
+              ue.current.push(ee)
             }
-            jU.successes === lU.current && jU.misses === WU.current || (lU.current = jU.successes, WU.current = jU.misses, TU((UU => {
-              const eU = [...UU];
-              for (let nU = 0; nU < jU.De; nU++) eU[nU] = nU < jU.successes ? "success" : "pending";
-              return eU
-            })), qU((UU => {
-              if (0 === UU.length) return UU;
-              const eU = [...UU];
-              for (let nU = 0; nU < eU.length; nU++) eU[nU] = nU < jU.misses ? "miss" : "pending";
-              return eU
+            Pe.successes === Le.current && Pe.misses === he.current || (Le.current = Pe.successes, he.current = Pe.misses, le((ee => {
+              const Ne = [...ee];
+              for (let Me = 0; Me < Pe.Dy; Me++) Ne[Me] = Me < Pe.successes ? "success" : "pending";
+              return Ne
+            })), Qe((ee => {
+              if (0 === ee.length) return ee;
+              const Ne = [...ee];
+              for (let Me = 0; Me < Ne.length; Me++) Ne[Me] = Me < Pe.misses ? "miss" : "pending";
+              return Ne
             })))
           }));
           return () => {
-            UU();
-            for (const UU of aU.current) clearTimeout(UU);
-            aU.current = []
+            ee();
+            for (const ee of ue.current) clearTimeout(ee);
+            ue.current = []
           }
-        }), [zU]), (0, KU.jsxs)("div", {
+        }), [He]), (0, te.jsxs)("div", {
           className: "QTERhythmClickWrapper",
-          children: [(0, KU.jsx)("div", {
+          children: [(0, te.jsx)("div", {
             className: "QTERhythmClickProgress",
-            children: FU.map(((UU, jU) => (0, KU.jsx)("div", {
-              className: "QTERhythmClickDot" + ("success" === UU ? " QTERhythmClickDot--success" : " QTERhythmClickDot--pendingSuccess")
-            }, jU)))
-          }), (0, KU.jsxs)("div", {
+            children: qe.map(((ee, Pe) => (0, te.jsx)("div", {
+              className: "QTERhythmClickDot" + ("success" === ee ? " QTERhythmClickDot--success" : " QTERhythmClickDot--pendingSuccess")
+            }, Pe)))
+          }), (0, te.jsxs)("div", {
             className: "QTERhythmClickCircleContainer",
-            children: [(0, KU.jsxs)("svg", {
+            children: [(0, te.jsxs)("svg", {
               className: "QTERhythmClickSvg",
               viewBox: "0 0 200 200",
-              children: [(0, KU.jsx)("circle", {
+              children: [(0, te.jsx)("circle", {
                 className: "QTERhythmClickInnerCircle",
                 cx: "100",
                 cy: "100",
                 r: 30
-              }), (0, KU.jsx)("circle", {
+              }), (0, te.jsx)("circle", {
                 className: "QTERhythmClickOuterCircle",
                 cx: "100",
                 cy: "100",
                 r: 90,
-                ref: eU
+                ref: Ne
               })]
-            }), AU && (0, KU.jsx)("div", {
+            }), Re && (0, te.jsx)("div", {
               className: "QTERhythmClickCenterContent",
-              children: (0, KU.jsx)(OU.c, {
+              children: (0, te.jsx)(ye.b, {
                 text: [{
-                  icon: AU
+                  icon: Re
                 }],
                 className: "QTERhythmClickIcon"
               })
             })]
-          }), wU.length > 0 && (0, KU.jsx)("div", {
+          }), se.length > 0 && (0, te.jsx)("div", {
             className: "QTERhythmClickProgress",
-            children: wU.map(((UU, jU) => (0, KU.jsx)("div", {
-              className: "QTERhythmClickDot" + ("miss" === UU ? " QTERhythmClickDot--miss" : " QTERhythmClickDot--pendingMiss")
-            }, jU)))
-          }), (0, KU.jsx)("div", {
+            children: se.map(((ee, Pe) => (0, te.jsx)("div", {
+              className: "QTERhythmClickDot" + ("miss" === ee ? " QTERhythmClickDot--miss" : " QTERhythmClickDot--pendingMiss")
+            }, Pe)))
+          }), (0, te.jsx)("div", {
             className: "QTERhythmClickLabel",
-            children: (0, KU.jsx)(OU.c, {
-              text: uU
+            children: (0, te.jsx)(ye.b, {
+              text: xe
             })
           })]
         })
       }));
 
-    function zU(UU) {
+    function He(ee) {
       let {
-        qte: jU
-      } = UU;
-      switch (jU.type) {
+        qte: Pe
+      } = ee;
+      switch (Pe.type) {
         case "progressBar":
-          return (0, KU.jsx)(TU, {
-            initialParameters: jU.parameters
+          return (0, te.jsx)(le, {
+            initialParameters: Pe.parameters
           });
         case "timedClick":
-          return (0, KU.jsx)(AU, {
-            initialParameters: jU.parameters
+          return (0, te.jsx)(Re, {
+            initialParameters: Pe.parameters
           });
         case "gravityBar":
-          return (0, KU.jsx)(lU, {
-            initialParameters: jU.parameters
+          return (0, te.jsx)(Le, {
+            initialParameters: Pe.parameters
           });
         case "precisionBar":
-          return (0, KU.jsx)(WU, {
-            initialParameters: jU.parameters
+          return (0, te.jsx)(he, {
+            initialParameters: Pe.parameters
           });
         case "rhythmClick":
-          return (0, KU.jsx)(aU, {
-            initialParameters: jU.parameters
+          return (0, te.jsx)(ue, {
+            initialParameters: Pe.parameters
           });
         default:
           return console.warn("Unknown QTE type"), null
       }
     }
-    const fU = (0, nU.memo)((function() {
-      const [UU, jU] = (0, nU.useState)({
+    const Xe = (0, Me.memo)((function() {
+      const [ee, Pe] = (0, Me.useState)({
         type: null,
         parameters: null,
         state: null,
         isActive: !1
       });
-      return (0, FU.f)("qteStateUpdated", (UU => {
-        jU(UU)
-      })), UU.isActive && UU.type ? (0, KU.jsx)("div", {
+      return (0, qe.i)("qteStateUpdated", (ee => {
+        Pe(ee)
+      })), ee.isActive && ee.type ? (0, te.jsx)("div", {
         className: "QTE",
         "data-camera-keeper": "",
-        children: (0, KU.jsx)(zU, {
-          qte: UU
+        children: (0, te.jsx)(He, {
+          qte: ee
         })
       }) : null
     }))
   },
-  7940: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => KU,
-      h: () => TU
+  7822: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => te,
+      h: () => le
     });
-    var nU = eU(70),
-      FU = eU(1679),
-      OU = eU(7942);
-    const pU = {
-        getState: () => OU.d.getCurrentState(),
-        onFrame: FU.N
+    var Me = Ne(64),
+      qe = Ne(1668),
+      ye = Ne(7828);
+    const Ye = {
+        getState: () => ye.d.getCurrentState(),
+        onFrame: qe.X
       },
-      KU = (0, nU.createContext)(pU);
+      te = (0, Me.createContext)(Ye);
 
-    function TU() {
-      return (0, nU.useContext)(KU)
+    function le() {
+      return (0, Me.useContext)(te)
     }
   },
-  8029: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => YU,
-      f: () => rU
+  7899: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Ae,
+      h: () => pe
     });
-    var nU = eU(8038),
-      FU = eU(460);
-    const OU = 120,
-      pU = 260,
-      KU = 1.15,
-      TU = 1.2,
-      wU = 2,
-      qU = 1.08,
-      uU = .8,
-      AU = .95,
-      lU = 8,
-      JU = "[\"')\\]\u300d\u300f\uff09]*",
-      WU = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${JU}$`),
-      aU = new RegExp(`[?\uff1f]${JU}$`),
-      zU = new RegExp(`[!\uff01]${JU}$`),
-      fU = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-      tU = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-      HU = new RegExp(`[${tU}]`),
-      DU = new RegExp(`[${tU}]|[^${tU}]+`, "g"),
-      RU = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+    var Me = Ne(7907),
+      qe = Ne(449);
+    const ye = 120,
+      Ye = 260,
+      te = 1.15,
+      le = 1.2,
+      se = 2,
+      Qe = 1.08,
+      xe = .8,
+      Re = .95,
+      Le = 8,
+      me = "[\"')\\]\u300d\u300f\uff09]*",
+      he = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${me}$`),
+      ue = new RegExp(`[?\uff1f]${me}$`),
+      He = new RegExp(`[!\uff01]${me}$`),
+      Xe = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+      de = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+      Ve = new RegExp(`[${de}]`),
+      Fe = new RegExp(`[${de}]|[^${de}]+`, "g"),
+      Se = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
 
-    function LU(UU) {
-      let jU = 2166136261;
-      for (let eU = 0; eU < UU.length; eU++) jU ^= UU.charCodeAt(eU), jU = Math.imul(jU, 16777619);
-      return (jU >>> 0) / 4294967295 * 2 - 1
+    function Ze(ee) {
+      let Pe = 2166136261;
+      for (let Ne = 0; Ne < ee.length; Ne++) Pe ^= ee.charCodeAt(Ne), Pe = Math.imul(Pe, 16777619);
+      return (Pe >>> 0) / 4294967295 * 2 - 1
     }
 
-    function SU(UU) {
-      var jU;
-      if (HU.test(UU)) return 1;
-      const eU = UU.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-        nU = eU.replace(/[^0-9]/g, "");
-      if (nU.length > 0 && !/\p{L}/u.test(eU)) return Math.min(nU.length, 4);
-      const FU = null !== (jU = eU.match(RU)) && void 0 !== jU ? jU : [];
-      if (0 === FU.length) {
-        var OU, pU;
-        const UU = null !== (OU = null === (pU = eU.match(/\p{L}/gu)) || void 0 === pU ? void 0 : pU.length) && void 0 !== OU ? OU : 0;
-        return 0 === UU ? 0 : Math.min(Math.max(1, Math.round(UU / 2.5)), lU)
+    function je(ee) {
+      var Pe;
+      if (Ve.test(ee)) return 1;
+      const Ne = ee.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+        Me = Ne.replace(/[^0-9]/g, "");
+      if (Me.length > 0 && !/\p{L}/u.test(Ne)) return Math.min(Me.length, 4);
+      const qe = null !== (Pe = Ne.match(Se)) && void 0 !== Pe ? Pe : [];
+      if (0 === qe.length) {
+        var ye, Ye;
+        const ee = null !== (ye = null === (Ye = Ne.match(/\p{L}/gu)) || void 0 === Ye ? void 0 : Ye.length) && void 0 !== ye ? ye : 0;
+        return 0 === ee ? 0 : Math.min(Math.max(1, Math.round(ee / 2.5)), Le)
       }
-      const KU = eU.replace(/[^\p{L}]/gu, ""),
-        TU = FU.length > 1 && "e" === FU.at(-1) && KU.endsWith("e") && !KU.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(UU.replace(/[^\p{L}]/gu, ""));
-      return Math.min(FU.length - (TU ? 1 : 0), lU)
+      const te = Ne.replace(/[^\p{L}]/gu, ""),
+        le = qe.length > 1 && "e" === qe.at(-1) && te.endsWith("e") && !te.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(ee.replace(/[^\p{L}]/gu, ""));
+      return Math.min(qe.length - (le ? 1 : 0), Le)
     }
 
-    function cU(UU) {
-      return UU.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+    function Ke(ee) {
+      return ee.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
     }
 
-    function NU(UU) {
-      const jU = UU.replace(/[^\p{L}]/gu, "");
-      return jU.length >= 2 && jU === jU.toUpperCase() && jU !== jU.toLowerCase()
+    function ze(ee) {
+      const Pe = ee.replace(/[^\p{L}]/gu, "");
+      return Pe.length >= 2 && Pe === Pe.toUpperCase() && Pe !== Pe.toLowerCase()
     }
 
-    function XU(UU, jU) {
-      var eU;
-      const lU = jU && (0, nU.m)(jU),
-        JU = null !== (eU = null === lU || void 0 === lU ? void 0 : lU.syllableMs) && void 0 !== eU ? eU : nU.e,
-        tU = function(UU) {
-          const jU = [];
-          for (const nU of (0, FU.sc)(UU))
-            if ("string" === typeof nU)
-              for (const UU of nU.split(/(\s+)/)) {
-                if ("" === UU) continue;
-                if (/^\s+$/.test(UU)) {
-                  jU.push({
+    function We(ee, Pe) {
+      var Ne;
+      const Le = Pe && (0, Me.n)(Pe),
+        me = null !== (Ne = null === Le || void 0 === Le ? void 0 : Le.syllableMs) && void 0 !== Ne ? Ne : Me.d,
+        de = function(ee) {
+          const Pe = [];
+          for (const Me of (0, qe.dc)(ee))
+            if ("string" === typeof Me)
+              for (const ee of Me.split(/(\s+)/)) {
+                if ("" === ee) continue;
+                if (/^\s+$/.test(ee)) {
+                  Pe.push({
                     kind: "space",
-                    text: UU
+                    text: ee
                   });
                   continue
                 }
-                if (!HU.test(UU)) {
-                  jU.push({
+                if (!Ve.test(ee)) {
+                  Pe.push({
                     kind: "word",
-                    text: UU,
+                    text: ee,
                     delayMs: 0
                   });
                   continue
                 }
-                let nU = !0;
-                for (const FU of null !== (eU = UU.match(DU)) && void 0 !== eU ? eU : []) {
-                  var eU;
-                  const UU = jU.at(-1);
-                  nU || "word" !== (null === UU || void 0 === UU ? void 0 : UU.kind) || HU.test(FU) || /[\p{L}\p{N}]/u.test(FU) ? (nU || jU.push({
+                let Me = !0;
+                for (const qe of null !== (Ne = ee.match(Fe)) && void 0 !== Ne ? Ne : []) {
+                  var Ne;
+                  const ee = Pe.at(-1);
+                  Me || "word" !== (null === ee || void 0 === ee ? void 0 : ee.kind) || Ve.test(qe) || /[\p{L}\p{N}]/u.test(qe) ? (Me || Pe.push({
                     kind: "space",
                     text: "\u200b"
-                  }), jU.push({
+                  }), Pe.push({
                     kind: "word",
-                    text: FU,
+                    text: qe,
                     delayMs: 0
-                  }), nU = !1) : UU.text += FU
+                  }), Me = !1) : ee.text += qe
                 }
-              } else jU.push({
+              } else Pe.push({
                 kind: "icon",
-                text: nU.icon,
+                text: Me.icon,
                 delayMs: 0
               });
-          return jU
-        }(UU),
-        RU = [];
-      let XU = [];
-      for (const nU of tU) "space" !== nU.kind && (XU.push(nU), WU.test(nU.text) && (RU.push(XU), XU = []));
-      RU.push(XU);
-      const oU = [];
-      let EU = 0;
-      for (const nU of RU) {
-        var BU, ZU;
-        const UU = null !== (BU = null === (ZU = nU.at(-1)) || void 0 === ZU ? void 0 : ZU.text) && void 0 !== BU ? BU : "",
-          jU = aU.test(UU),
-          eU = zU.test(UU),
-          FU = nU.map((UU => "word" === UU.kind ? SU(UU.text) : 1)),
-          tU = FU.findLastIndex((UU => UU > 0));
-        for (const [aU, zU] of nU.entries()) {
-          const UU = "word" === zU.kind,
-            nU = FU[aU];
-          zU.delayMs = EU;
-          for (let FU = 0; lU && FU < nU; FU++) {
+          return Pe
+        }(ee),
+        Se = [];
+      let We = [];
+      for (const Me of de) "space" !== Me.kind && (We.push(Me), he.test(Me.text) && (Se.push(We), We = []));
+      Se.push(We);
+      const ke = [];
+      let De = 0;
+      for (const Me of Se) {
+        var Je, ve;
+        const ee = null !== (Je = null === (ve = Me.at(-1)) || void 0 === ve ? void 0 : ve.text) && void 0 !== Je ? Je : "",
+          Pe = ue.test(ee),
+          Ne = He.test(ee),
+          qe = Me.map((ee => "word" === ee.kind ? je(ee.text) : 1)),
+          de = qe.findLastIndex((ee => ee > 0));
+        for (const [ue, He] of Me.entries()) {
+          const ee = "word" === He.kind,
+            Me = qe[ue];
+          He.delayMs = De;
+          for (let qe = 0; Le && qe < Me; qe++) {
             const {
-              intonation: OU
-            } = lU;
-            let pU = tU > 0 ? -OU.declineSemitones * (aU / tU) : 0;
-            pU += LU(`${cU(zU.text)}|${FU}`) * OU.variationSemitones;
-            const WU = Math.min(1, OU.variationSemitones);
-            let fU = lU.glideSemitones,
-              HU = 1;
-            eU && (pU += OU.exclaimLiftSemitones, HU *= KU), jU && aU === tU && (pU += OU.questionRiseSemitones * (nU > 1 ? .5 + .5 * FU / (nU - 1) : 1), FU === nU - 1 && (fU = Math.abs(fU) + OU.questionRiseSemitones / 2)), UU && NU(zU.text) && (pU += wU * WU, HU *= TU), nU > 1 && 0 === FU && (pU += uU * WU, HU *= qU), oU.push({
-              atMs: EU + FU * JU,
-              semitones: pU,
-              glideSemitones: fU,
-              durationMs: FU < nU - 1 ? Math.min(lU.durationMs, JU * AU) : lU.durationMs,
-              level: HU
+              intonation: ye
+            } = Le;
+            let Ye = de > 0 ? -ye.declineSemitones * (ue / de) : 0;
+            Ye += Ze(`${Ke(He.text)}|${qe}`) * ye.variationSemitones;
+            const he = Math.min(1, ye.variationSemitones);
+            let Xe = Le.glideSemitones,
+              Ve = 1;
+            Ne && (Ye += ye.exclaimLiftSemitones, Ve *= te), Pe && ue === de && (Ye += ye.questionRiseSemitones * (Me > 1 ? .5 + .5 * qe / (Me - 1) : 1), qe === Me - 1 && (Xe = Math.abs(Xe) + ye.questionRiseSemitones / 2)), ee && ze(He.text) && (Ye += se * he, Ve *= le), Me > 1 && 0 === qe && (Ye += xe * he, Ve *= Qe), ke.push({
+              atMs: De + qe * me,
+              semitones: Ye,
+              glideSemitones: Xe,
+              durationMs: qe < Me - 1 ? Math.min(Le.durationMs, me * Re) : Le.durationMs,
+              level: Ve
             })
           }
-          EU += nU * JU + (WU.test(zU.text) ? pU : fU.test(zU.text) ? OU : 0)
+          De += Me * me + (he.test(He.text) ? Ye : Xe.test(He.text) ? ye : 0)
         }
       }
       return {
-        pieces: tU.map((UU => "space" === UU.kind ? UU : "icon" === UU.kind ? {
+        pieces: de.map((ee => "space" === ee.kind ? ee : "icon" === ee.kind ? {
           kind: "icon",
-          icon: UU.text,
-          delayMs: UU.delayMs
+          icon: ee.text,
+          delayMs: ee.delayMs
         } : {
           kind: "word",
-          text: UU.text,
-          delayMs: UU.delayMs
+          text: ee.text,
+          delayMs: ee.delayMs
         })),
-        blips: oU
+        blips: ke
       }
     }
-    var oU = eU(1527),
-      EU = eU(1586),
-      BU = eU(2698);
+    var ke = Ne(1535),
+      De = Ne(1590),
+      Je = Ne(2645);
 
-    function ZU(UU) {
-      if ("string" === typeof UU) return UU;
-      const jU = EU.h.get().getCurrentLanguageCode();
-      return (0, oU.A)(jU, UU.translationKey, (0, oU.x)(UU.params, BU.e.shown))
+    function ve(ee) {
+      if ("string" === typeof ee) return ee;
+      const Pe = De.h.get().getCurrentLanguageCode();
+      return (0, ke.u)(Pe, ee.translationKey, (0, ke.t)(ee.params, Je.d.shown))
     }
 
-    function rU(UU) {
-      const jU = void 0 === UU.voice ? null : (0, nU.o)(UU.voice),
-        eU = jU && (0, nU.m)(jU);
+    function pe(ee) {
+      const Pe = void 0 === ee.voice ? null : (0, Me.q)(ee.voice),
+        Ne = Pe && (0, Me.n)(Pe);
       return {
-        plan: XU(ZU(UU.line), eU),
-        synth: eU
+        plan: We(ve(ee.line), Ne),
+        synth: Ne
       }
     }
 
-    function YU(UU) {
-      const jU = [];
-      let eU = [];
-      for (const [FU, OU] of UU.entries()) {
-        var nU;
-        "space" === OU.kind && (" " !== OU.text || "icon" !== (null === (nU = UU[FU + 1]) || void 0 === nU ? void 0 : nU.kind)) ? (eU.length > 0 && jU.push(eU), jU.push([OU]), eU = []) : eU.push(OU)
+    function Ae(ee) {
+      const Pe = [];
+      let Ne = [];
+      for (const [qe, ye] of ee.entries()) {
+        var Me;
+        "space" === ye.kind && (" " !== ye.text || "icon" !== (null === (Me = ee[qe + 1]) || void 0 === Me ? void 0 : Me.kind)) ? (Ne.length > 0 && Pe.push(Ne), Pe.push([ye]), Ne = []) : Ne.push(ye)
       }
-      return eU.length > 0 && jU.push(eU), jU
+      return Ne.length > 0 && Pe.push(Ne), Pe
     }
   },
-  7942: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => HU,
-      g: () => zU
+  7828: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Ve,
+      f: () => He
     });
-    var nU = eU(1805),
-      FU = eU(22);
-    var OU = eU(474);
-    var pU = eU(783);
-    var KU = eU(4301),
-      TU = eU(7950),
-      wU = eU(7974),
-      qU = eU(7849);
-    class uU {
-      constructor(UU, jU, eU, nU, FU, OU) {
-        this.id = UU, this.type = jU, this.parameters = eU, this.tearDownNotification = nU, this.onDonePromise = FU, this.resolveRequest = OU
+    var Me = Ne(1800),
+      qe = Ne(29);
+    var ye = Ne(459);
+    var Ye = Ne(755);
+    var te = Ne(4223),
+      le = Ne(7832),
+      se = Ne(7855),
+      Qe = Ne(7721);
+    class xe {
+      constructor(ee, Pe, Ne, Me, qe, ye) {
+        this.id = ee, this.type = Pe, this.parameters = Ne, this.tearDownNotification = Me, this.onDonePromise = qe, this.resolveRequest = ye
       }
     }
-    const AU = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
-    class lU {
-      constructor(UU, jU, eU, nU, FU, OU) {
-        this.id = UU, this.type = jU, this.parameters = eU, this.resolveRequest = nU, this.onDonePromise = FU, this.tearDownNotification = OU, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
-        const pU = zU[jU];
-        if (!pU) throw console.error(`No QTE implementation registered for type: ${jU}`), new Error(`No QTE implementation registered for type: ${jU}`);
-        this.implementation = new pU(eU, (UU => {
-          this.isCompleted = !0, this.resolveRequest(UU)
+    const Re = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
+    class Le {
+      constructor(ee, Pe, Ne, Me, qe, ye) {
+        this.id = ee, this.type = Pe, this.parameters = Ne, this.resolveRequest = Me, this.onDonePromise = qe, this.tearDownNotification = ye, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
+        const Ye = He[Pe];
+        if (!Ye) throw console.error(`No QTE implementation registered for type: ${Pe}`), new Error(`No QTE implementation registered for type: ${Pe}`);
+        this.implementation = new Ye(Ne, (ee => {
+          this.isCompleted = !0, this.resolveRequest(ee)
         }), this.tearDownNotification), this.setupInputHandlers()
       }
       setupInputHandlers() {
-        this.mouseSub = FU.m.subscribe("QTEMouseState", (UU => {
+        this.mouseSub = qe.l.subscribe("QTEMouseState", (ee => {
           let {
-            isDown: jU
-          } = UU;
-          this.isCompleted || this.implementation.handleMouseInput(jU)
-        })), this.stopInputActions = (0, wU.h)((UU => {
-          this.isCompleted || !AU.has(UU.action) && !(0, wU.g)(UU) || this.implementation.handleMouseInput(UU.down)
-        })), this.tickSub = FU.m.subscribe("noaTick", (UU => {
+            isDown: Pe
+          } = ee;
+          this.isCompleted || this.implementation.handleMouseInput(Pe)
+        })), this.stopInputActions = (0, se.i)((ee => {
+          this.isCompleted || !Re.has(ee.action) && !(0, se.f)(ee) || this.implementation.handleMouseInput(ee.down)
+        })), this.tickSub = qe.l.subscribe("noaTick", (ee => {
           if (this.isCompleted) return;
-          const jU = UU / 1e3;
-          this.implementation.handleTick(jU)
-        })), this.stopShellTicks = (0, TU.x)((() => {
-          this.isCompleted || this.implementation.handleTick(KU.v / 1e3)
+          const Pe = ee / 1e3;
+          this.implementation.handleTick(Pe)
+        })), this.stopShellTicks = (0, le.w)((() => {
+          this.isCompleted || this.implementation.handleTick(te.o / 1e3)
         }))
       }
       cleanup() {
-        var UU, jU;
-        this.mouseSub && (FU.m.unsubscribe(this.mouseSub), this.mouseSub = null), null === (UU = this.stopInputActions) || void 0 === UU || UU.call(this), this.stopInputActions = null, null === (jU = this.stopShellTicks) || void 0 === jU || jU.call(this), this.stopShellTicks = null, this.tickSub && (FU.m.unsubscribe(this.tickSub), this.tickSub = null)
+        var ee, Pe;
+        this.mouseSub && (qe.l.unsubscribe(this.mouseSub), this.mouseSub = null), null === (ee = this.stopInputActions) || void 0 === ee || ee.call(this), this.stopInputActions = null, null === (Pe = this.stopShellTicks) || void 0 === Pe || Pe.call(this), this.stopShellTicks = null, this.tickSub && (qe.l.unsubscribe(this.tickSub), this.tickSub = null)
       }
       async waitUntilDone() {
         await this.onDonePromise
@@ -806,28 +806,28 @@ export const modules = {
         this.isCompleted = !0, this.cleanup(), this.implementation.tearDown()
       }
     }
-    const JU = new nU.b,
-      WU = new Map;
-    let aU = null;
-    const zU = {
+    const me = new Me.d,
+      he = new Map;
+    let ue = null;
+    const He = {
       progressBar: class {
-        constructor(UU, jU, eU) {
-          var nU, FU, OU, pU;
-          this.resolveRequest = jU, this.tearDownNotification = eU, this.progress = 0, this.Ue = void 0, this.je = void 0, this.ee = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
-          const KU = UU;
-          this.Ue = null !== (nU = KU.Ue) && void 0 !== nU ? nU : .075, this.je = null !== (FU = KU.je) && void 0 !== FU ? FU : 1, this.progress = null !== (OU = KU.dj) && void 0 !== OU ? OU : 30, this.ee = null !== (pU = KU.ee) && void 0 !== pU && pU, this.parameters = KU
+        constructor(ee, Pe, Ne) {
+          var Me, qe, ye, Ye;
+          this.resolveRequest = Pe, this.tearDownNotification = Ne, this.progress = 0, this.Qy = void 0, this.xy = void 0, this.Ry = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
+          const te = ee;
+          this.Qy = null !== (Me = te.Qy) && void 0 !== Me ? Me : .075, this.xy = null !== (qe = te.xy) && void 0 !== qe ? qe : 1, this.progress = null !== (ye = te.ly) && void 0 !== ye ? ye : 30, this.Ry = null !== (Ye = te.Ry) && void 0 !== Ye && Ye, this.parameters = te
         }
-        handleMouseInput(UU) {
-          UU && !this.isCompleted && (this.clickCount++, this.progress += this.je, this.progress >= 100 && this.complete(!0))
+        handleMouseInput(ee) {
+          ee && !this.isCompleted && (this.clickCount++, this.progress += this.xy, this.progress >= 100 && this.complete(!0))
         }
         handleTick() {
           if (!this.isCompleted)
-            if (this.progress -= this.Ue, this.ee && this.progress <= 0) this.complete(!1);
+            if (this.progress -= this.Qy, this.Ry && this.progress <= 0) this.complete(!1);
             else if (this.progress <= 0) this.progress = 0;
           else if (this.progress >= 100) return void this.complete(!0)
         }
-        complete(UU) {
-          this.isCompleted = !0, this.resolveRequest(UU)
+        complete(ee) {
+          this.isCompleted = !0, this.resolveRequest(ee)
         }
         getState() {
           return {
@@ -845,30 +845,30 @@ export const modules = {
         }
       },
       timedClick: class {
-        constructor(UU, jU, eU) {
-          var nU;
-          this.resolveRequest = jU, this.tearDownNotification = eU, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = UU, this.timeWindowMs = null !== (nU = this.parameters.Oe) && void 0 !== nU ? nU : 3e3, this.startTime = Date.now()
+        constructor(ee, Pe, Ne) {
+          var Me;
+          this.resolveRequest = Pe, this.tearDownNotification = Ne, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = ee, this.timeWindowMs = null !== (Me = this.parameters.hy) && void 0 !== Me ? Me : 3e3, this.startTime = Date.now()
         }
-        handleMouseInput(UU) {
-          if (!UU || this.isCompleted) return;
+        handleMouseInput(ee) {
+          if (!ee || this.isCompleted) return;
           Date.now() - this.startTime <= this.timeWindowMs && this.complete(!0)
         }
         handleTick() {
           if (this.isCompleted) return;
           Date.now() - this.startTime > this.timeWindowMs && this.complete(!1)
         }
-        complete(UU) {
-          this.isCompleted = !0, this.resolveRequest(UU)
+        complete(ee) {
+          this.isCompleted = !0, this.resolveRequest(ee)
         }
         getState() {
-          const UU = Date.now() - this.startTime,
-            jU = Math.max(0, this.timeWindowMs - UU);
+          const ee = Date.now() - this.startTime,
+            Pe = Math.max(0, this.timeWindowMs - ee);
           return {
             type: this.type,
             parameters: this.parameters,
             state: {
-              timeRemaining: jU,
-              Oe: this.timeWindowMs
+              timeRemaining: Pe,
+              hy: this.timeWindowMs
             },
             isActive: !0
           }
@@ -878,49 +878,49 @@ export const modules = {
         }
       },
       gravityBar: class {
-        constructor(UU, jU, eU) {
-          var nU;
-          this.resolveRequest = jU, this.tearDownNotification = eU, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
-          const FU = UU;
+        constructor(ee, Pe, Ne) {
+          var Me;
+          this.resolveRequest = Pe, this.tearDownNotification = Ne, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
+          const qe = ee;
           this.parameters = {
-            ...FU,
-            qe: OU.e.clamp(FU.qe, .05, 1)
-          }, this.progress = null !== (nU = FU.dj) && void 0 !== nU ? nU : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
+            ...qe,
+            Vy: ye.c.clamp(qe.Vy, .05, 1)
+          }, this.progress = null !== (Me = qe.ly) && void 0 !== Me ? Me : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
         }
-        handleMouseInput(UU) {
-          this.isMouseDown = UU
+        handleMouseInput(ee) {
+          this.isMouseDown = ee
         }
-        handleTick(UU) {
-          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(UU))
+        handleTick(ee) {
+          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(ee))
         }
         updateMover() {
           this.ticksUntilDirectionChange--, (this.ticksUntilDirectionChange <= 0 || Math.abs(this.moverPosition - this.moverTarget) < .02) && this.pickNewMoverTarget();
-          const UU = Math.sign(this.moverTarget - this.moverPosition);
-          this.moverPosition += UU * this.parameters.ue * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
+          const ee = Math.sign(this.moverTarget - this.moverPosition);
+          this.moverPosition += ee * this.parameters.Fy * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
         }
         pickNewMoverTarget() {
           this.moverTarget = Math.random(), this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
         }
         randomNumTicksUntilDirectionChange() {
-          const UU = OU.e.clamp(1 - .7 * this.parameters.Ae, 0, 1.4);
-          return Math.floor(60 * UU + 40 * Math.random())
+          const ee = ye.c.clamp(1 - .7 * this.parameters.Sy, 0, 1.4);
+          return Math.floor(60 * ee + 40 * Math.random())
         }
         updateCatchZone() {
-          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.Je : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = OU.e.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
-          const UU = this.parameters.qe / 2,
-            jU = UU,
-            eU = 1 - UU;
-          this.catchZonePosition <= jU ? (this.catchZonePosition = jU, this.catchZoneVelocity = 0) : this.catchZonePosition >= eU && (this.catchZonePosition = eU, this.catchZoneVelocity = 0)
+          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.Zy : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = ye.c.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
+          const ee = this.parameters.Vy / 2,
+            Pe = ee,
+            Ne = 1 - ee;
+          this.catchZonePosition <= Pe ? (this.catchZonePosition = Pe, this.catchZoneVelocity = 0) : this.catchZonePosition >= Ne && (this.catchZonePosition = Ne, this.catchZoneVelocity = 0)
         }
         isMoverInCatchZone() {
-          const UU = this.parameters.qe / 2;
-          return this.moverPosition >= this.catchZonePosition - UU && this.moverPosition <= this.catchZonePosition + UU
+          const ee = this.parameters.Vy / 2;
+          return this.moverPosition >= this.catchZonePosition - ee && this.moverPosition <= this.catchZonePosition + ee
         }
-        updateProgress(UU) {
-          this.isMoverInCatchZone() ? this.progress += this.parameters.ae * UU : this.progress -= this.parameters.ze * UU, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.ee && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
+        updateProgress(ee) {
+          this.isMoverInCatchZone() ? this.progress += this.parameters.jy * ee : this.progress -= this.parameters.Ky * ee, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.Ry && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
         }
-        complete(UU) {
-          this.isCompleted = !0, this.resolveRequest(UU)
+        complete(ee) {
+          this.isCompleted = !0, this.resolveRequest(ee)
         }
         getState() {
           return {
@@ -928,7 +928,7 @@ export const modules = {
             parameters: this.parameters,
             state: {
               catchZonePosition: this.catchZonePosition,
-              qe: this.parameters.qe,
+              Vy: this.parameters.Vy,
               moverPosition: this.moverPosition,
               progress: this.progress,
               isCatching: this.isMoverInCatchZone()
@@ -941,38 +941,38 @@ export const modules = {
         }
       },
       precisionBar: class {
-        constructor(UU, jU, eU) {
-          var nU, FU, pU, KU, TU;
-          this.resolveRequest = jU, this.tearDownNotification = eU, this.startTime = void 0, this.speed = void 0, this.te = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
-          const wU = UU;
+        constructor(ee, Pe, Ne) {
+          var Me, qe, Ye, te, le;
+          this.resolveRequest = Pe, this.tearDownNotification = Ne, this.startTime = void 0, this.speed = void 0, this.Wy = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
+          const se = ee;
           this.parameters = {
-            ...wU,
-            speed: null !== (nU = wU.speed) && void 0 !== nU ? nU : .5,
-            te: OU.e.clamp(wU.te, .05, 1),
-            label: null !== (FU = wU.label) && void 0 !== FU ? FU : [{
+            ...se,
+            speed: null !== (Me = se.speed) && void 0 !== Me ? Me : .5,
+            Wy: ye.c.clamp(se.Wy, .05, 1),
+            label: null !== (qe = se.label) && void 0 !== qe ? qe : [{
               str: "Click when the marker is within the green zone."
             }],
-            icon: null !== (pU = wU.icon) && void 0 !== pU ? pU : null,
-            scale: null !== (KU = wU.scale) && void 0 !== KU ? KU : 1,
-            rotation: null !== (TU = wU.rotation) && void 0 !== TU ? TU : 0
-          }, this.speed = this.parameters.speed, this.te = this.parameters.te, this.startTime = Date.now()
+            icon: null !== (Ye = se.icon) && void 0 !== Ye ? Ye : null,
+            scale: null !== (te = se.scale) && void 0 !== te ? te : 1,
+            rotation: null !== (le = se.rotation) && void 0 !== le ? le : 0
+          }, this.speed = this.parameters.speed, this.Wy = this.parameters.Wy, this.startTime = Date.now()
         }
-        handleMouseInput(UU) {
-          if (UU) {
+        handleMouseInput(ee) {
+          if (ee) {
             this.updateMarkerPosition();
-            const UU = Math.abs(this.markerPosition - .5) <= this.te / 2;
-            this.complete(UU)
+            const ee = Math.abs(this.markerPosition - .5) <= this.Wy / 2;
+            this.complete(ee)
           }
         }
         handleTick() {
           this.isCompleted || this.updateMarkerPosition()
         }
         updateMarkerPosition() {
-          const UU = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
-          this.markerPosition = UU <= .5 ? 2 * UU : 2 - 2 * UU
+          const ee = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
+          this.markerPosition = ee <= .5 ? 2 * ee : 2 - 2 * ee
         }
-        complete(UU) {
-          this.isCompleted = !0, this.resolveRequest(UU)
+        complete(ee) {
+          this.isCompleted = !0, this.resolveRequest(ee)
         }
         getState() {
           return this.updateMarkerPosition(), {
@@ -989,29 +989,29 @@ export const modules = {
         }
       },
       rhythmClick: class {
-        constructor(UU, jU, eU) {
-          this.resolveRequest = jU, this.tearDownNotification = eU, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = UU, this.shrinkStartTime = Date.now()
+        constructor(ee, Pe, Ne) {
+          this.resolveRequest = Pe, this.tearDownNotification = Ne, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = ee, this.shrinkStartTime = Date.now()
         }
-        handleMouseInput(UU) {
-          if (!UU || this.isCompleted) return;
-          const jU = this.getOuterCircleProgress();
-          if (jU <= this.parameters.Le && jU >= -this.parameters.Le) {
-            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.De) return void this.complete(!0)
+        handleMouseInput(ee) {
+          if (!ee || this.isCompleted) return;
+          const Pe = this.getOuterCircleProgress();
+          if (Pe <= this.parameters.vy && Pe >= -this.parameters.vy) {
+            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.Dy) return void this.complete(!0)
           } else this.handleMiss();
           this.shrinkStartTime = Date.now()
         }
         handleMiss() {
-          this.misses++, this.lastClickResult = !1, !(0, pU.I)(this.parameters.Se) && this.misses > this.parameters.Se ? this.complete(!1) : this.shrinkStartTime = Date.now()
+          this.misses++, this.lastClickResult = !1, !(0, Ye.B)(this.parameters.py) && this.misses > this.parameters.py ? this.complete(!1) : this.shrinkStartTime = Date.now()
         }
         handleTick() {
           if (this.isCompleted) return;
-          this.getOuterCircleProgress() < -this.parameters.Le && this.handleMiss()
+          this.getOuterCircleProgress() < -this.parameters.vy && this.handleMiss()
         }
         getOuterCircleProgress() {
-          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.Re
+          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.Jy
         }
-        complete(UU) {
-          this.isCompleted = !0, this.resolveRequest(UU)
+        complete(ee) {
+          this.isCompleted = !0, this.resolveRequest(ee)
         }
         getState() {
           return {
@@ -1020,7 +1020,7 @@ export const modules = {
             state: {
               outerCircleProgress: this.getOuterCircleProgress(),
               successes: this.successes,
-              De: this.parameters.De,
+              Dy: this.parameters.Dy,
               misses: this.misses,
               lastClickResult: this.lastClickResult
             },
@@ -1033,61 +1033,61 @@ export const modules = {
       }
     };
 
-    function fU() {
-      (0, qU.g)(KU.x.Qte, aU ? KU.x.Qte : 0), aU ? FU.m.Au("qteStateUpdated", aU.getState()) : FU.m.Au("qteStateUpdated", {
+    function Xe() {
+      (0, Qe.i)(te.u.Qte, ue ? te.u.Qte : 0), ue ? qe.l.Dx("qteStateUpdated", ue.getState()) : qe.l.Dx("qteStateUpdated", {
         type: null,
         typeSpecificParameters: null,
         isActive: !1
       })
     }
-    class tU {
-      constructor(UU, jU) {
-        this.resultPromise = UU, this.tearDownQTE = jU
+    class de {
+      constructor(ee, Pe) {
+        this.resultPromise = ee, this.tearDownQTE = Pe
       }
-      static create(UU, jU, eU) {
-        const nU = Promise.race([UU, jU]);
-        return new tU(nU, eU)
+      static create(ee, Pe, Ne) {
+        const Me = Promise.race([ee, Pe]);
+        return new de(Me, Ne)
       }
       async getResult() {
         return await this.resultPromise
       }
     }
-    class HU {
-      static queueQTE(UU, jU, eU) {
-        let nU, FU;
-        const OU = new Promise((UU => {
-            nU = UU
+    class Ve {
+      static queueQTE(ee, Pe, Ne) {
+        let Me, qe;
+        const ye = new Promise((ee => {
+            Me = ee
           })),
-          pU = new Promise((UU => {
-            FU = () => {
-              UU("qteTornDown")
+          Ye = new Promise((ee => {
+            qe = () => {
+              ee("qteTornDown")
             }
           })),
-          KU = Promise.race([OU, pU]).then((() => {})),
-          TU = new uU(UU, jU, eU, FU, KU, nU);
-        return WU.set(UU, TU), JU.enqueue(TU), aU || this.processNextQTE(), tU.create(OU, pU, FU)
+          te = Promise.race([ye, Ye]).then((() => {})),
+          le = new xe(ee, Pe, Ne, qe, te, Me);
+        return he.set(ee, le), me.enqueue(le), ue || this.processNextQTE(), de.create(ye, Ye, qe)
       }
       static async processNextQTE() {
-        if (aU || JU.isEmpty()) return void(JU.isEmpty() && aU && (aU = null, fU()));
-        const UU = await JU.dequeue();
-        if (!WU.has(UU.id)) return void await this.processNextQTE();
-        WU.delete(UU.id);
-        const jU = new lU(UU.id, UU.type, UU.parameters, UU.resolveRequest, UU.onDonePromise, UU.tearDownNotification);
-        aU = jU, fU();
+        if (ue || me.isEmpty()) return void(me.isEmpty() && ue && (ue = null, Xe()));
+        const ee = await me.dequeue();
+        if (!he.has(ee.id)) return void await this.processNextQTE();
+        he.delete(ee.id);
+        const Pe = new Le(ee.id, ee.type, ee.parameters, ee.resolveRequest, ee.onDonePromise, ee.tearDownNotification);
+        ue = Pe, Xe();
         try {
-          await jU.waitUntilDone()
-        } catch (eU) {
-          console.error("Error while waiting for QTE to resolve:", eU.stack)
+          await Pe.waitUntilDone()
+        } catch (Ne) {
+          console.error("Error while waiting for QTE to resolve:", Ne.stack)
         }
-        aU === jU && (aU.cleanup(), aU = null, fU()), await this.processNextQTE()
+        ue === Pe && (ue.cleanup(), ue = null, Xe()), await this.processNextQTE()
       }
-      static cancelQTE(UU) {
-        if (aU && aU.id === UU) return aU.tearDown(), aU = null, fU(), void this.processNextQTE();
-        const jU = WU.get(UU);
-        jU && (WU.delete(UU), jU.tearDownNotification())
+      static cancelQTE(ee) {
+        if (ue && ue.id === ee) return ue.tearDown(), ue = null, Xe(), void this.processNextQTE();
+        const Pe = he.get(ee);
+        Pe && (he.delete(ee), Pe.tearDownNotification())
       }
       static getCurrentState() {
-        return aU ? aU.getState() : {
+        return ue ? ue.getState() : {
           type: null,
           parameters: null,
           state: null,
@@ -1095,36 +1095,36 @@ export const modules = {
         }
       }
       static reset() {
-        aU && (aU.tearDown(), aU = null), WU.forEach(((UU, jU) => {
-          this.cancelQTE(jU)
-        })), JU.emptyQueue(), WU.clear(), fU()
+        ue && (ue.tearDown(), ue = null), he.forEach(((ee, Pe) => {
+          this.cancelQTE(Pe)
+        })), me.emptyQueue(), he.clear(), Xe()
       }
     }
   },
-  8004: (UU, jU, eU) => {
-    function nU(UU) {
-      return `#${[0,1,2].map((jU=>Math.round(Math.min(255,Math.max(0,UU[jU]))).toString(16).padStart(2,"0"))).join("")}`
+  7876: (ee, Pe, Ne) => {
+    function Me(ee) {
+      return `#${[0,1,2].map((Pe=>Math.round(Math.min(255,Math.max(0,ee[Pe]))).toString(16).padStart(2,"0"))).join("")}`
     }
 
-    function FU(UU) {
-      return [parseInt(UU.slice(1, 3), 16), parseInt(UU.slice(3, 5), 16), parseInt(UU.slice(5, 7), 16)]
+    function qe(ee) {
+      return [parseInt(ee.slice(1, 3), 16), parseInt(ee.slice(3, 5), 16), parseInt(ee.slice(5, 7), 16)]
     }
-    eU.d(jU, {
-      b: () => FU,
-      d: () => nU
+    Ne.d(Pe, {
+      c: () => qe,
+      g: () => Me
     })
   },
-  8038: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => FU,
-      h: () => nU,
-      j: () => OU,
-      m: () => TU,
-      o: () => pU
+  7907: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => qe,
+      f: () => Me,
+      j: () => ye,
+      n: () => le,
+      q: () => Ye
     });
-    const nU = ["sine", "triangle", "square", "sawtooth"],
-      FU = 55,
-      OU = {
+    const Me = ["sine", "triangle", "square", "sawtooth"],
+      qe = 55,
+      ye = {
         soft: {
           waveform: "sine",
           pitchHz: 300,
@@ -1263,39 +1263,39 @@ export const modules = {
         }
       };
 
-    function pU(UU) {
-      return "string" !== typeof UU ? UU : Object.hasOwn(OU, UU) ? OU[UU] : null
+    function Ye(ee) {
+      return "string" !== typeof ee ? ee : Object.hasOwn(ye, ee) ? ye[ee] : null
     }
 
-    function KU(UU, jU, eU) {
-      return Math.min(eU, Math.max(jU, UU))
+    function te(ee, Pe, Ne) {
+      return Math.min(Ne, Math.max(Pe, ee))
     }
 
-    function TU(UU) {
-      const jU = KU(UU.durationMs, 10, 500),
-        eU = KU(UU.attackMs, 0, jU),
+    function le(ee) {
+      const Pe = te(ee.durationMs, 10, 500),
+        Ne = te(ee.attackMs, 0, Pe),
         {
-          intonation: FU
-        } = UU;
+          intonation: qe
+        } = ee;
       return {
-        waveform: nU.includes(UU.waveform) ? UU.waveform : "sine",
-        pitchHz: KU(UU.pitchHz, 20, 4e3),
-        glideSemitones: KU(UU.glideSemitones, -24, 24),
-        durationMs: jU,
-        attackMs: eU,
-        releaseMs: KU(UU.releaseMs, 0, jU - eU),
-        lowpassHz: null === UU.lowpassHz ? null : KU(UU.lowpassHz, 20, 2e4),
-        volume: KU(UU.volume, 0, 2),
+        waveform: Me.includes(ee.waveform) ? ee.waveform : "sine",
+        pitchHz: te(ee.pitchHz, 20, 4e3),
+        glideSemitones: te(ee.glideSemitones, -24, 24),
+        durationMs: Pe,
+        attackMs: Ne,
+        releaseMs: te(ee.releaseMs, 0, Pe - Ne),
+        lowpassHz: null === ee.lowpassHz ? null : te(ee.lowpassHz, 20, 2e4),
+        volume: te(ee.volume, 0, 2),
         intonation: {
-          variationSemitones: KU(FU.variationSemitones, 0, 6),
-          declineSemitones: KU(FU.declineSemitones, 0, 12),
-          questionRiseSemitones: KU(FU.questionRiseSemitones, 0, 12),
-          exclaimLiftSemitones: KU(FU.exclaimLiftSemitones, 0, 12)
+          variationSemitones: te(qe.variationSemitones, 0, 6),
+          declineSemitones: te(qe.declineSemitones, 0, 12),
+          questionRiseSemitones: te(qe.questionRiseSemitones, 0, 12),
+          exclaimLiftSemitones: te(qe.exclaimLiftSemitones, 0, 12)
         },
-        syllableMs: KU(UU.syllableMs, 25, 200)
+        syllableMs: te(ee.syllableMs, 25, 200)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

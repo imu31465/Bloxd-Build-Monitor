@@ -1,171 +1,171 @@
 export const id = 327;
 export const ids = [327];
 export const modules = {
-  55736: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      PostMatchWinners: () => lU
+  55044: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      PostMatchWinners: () => Le
     });
-    var nU = eU(70),
-      FU = eU(1406),
-      OU = eU.n(FU),
-      pU = eU(39472),
-      KU = eU(42137),
-      TU = eU(42168),
-      wU = eU(2742),
-      qU = eU(42446),
-      uU = eU(42452),
-      AU = eU(1435);
-    const lU = (0, nU.memo)((function(UU) {
-      var jU, eU;
+    var Me = Ne(64),
+      qe = Ne(1373),
+      ye = Ne.n(qe),
+      Ye = Ne(38992),
+      te = Ne(41703),
+      le = Ne(41735),
+      se = Ne(2705),
+      Qe = Ne(41997),
+      xe = Ne(42006),
+      Re = Ne(1411);
+    const Le = (0, Me.memo)((function(ee) {
+      var Pe, Ne;
       let {
-        view: FU
-      } = UU;
-      const lU = (0, wU.j)("players"),
-        JU = (0, nU.useRef)(null),
-        WU = FU.winners.slice(0, (0, qU.s)(FU)),
-        aU = FU.winners.length - WU.length,
-        zU = (0, nU.useMemo)((() => WU.map((UU => ({
-          cosmetics: (0, qU.c)(UU, lU.byId),
+        view: qe
+      } = ee;
+      const Le = (0, se.m)("players"),
+        me = (0, Me.useRef)(null),
+        he = qe.winners.slice(0, (0, Qe.n)(qe)),
+        ue = qe.winners.length - he.length,
+        He = (0, Me.useMemo)((() => he.map((ee => ({
+          cosmetics: (0, Qe.d)(ee, Le.byId),
           size: 1.15,
-          yN: null,
-          animation: KU.g
-        })))), [FU.Hu]),
-        fU = (0, nU.useMemo)((() => ({
-          figures: zU,
-          shown: zU.map((() => !0))
-        })), [zU]);
-      return (0, TU.e)(JU, pU.d, fU), (0, AU.jsxs)("div", {
+          aK: null,
+          animation: te.i
+        })))), [qe.Tx]),
+        Xe = (0, Me.useMemo)((() => ({
+          figures: He,
+          shown: He.map((() => !0))
+        })), [He]);
+      return (0, le.d)(me, Ye.e, Xe), (0, Re.jsxs)("div", {
         className: "PostMatchWinners",
         style: {
-          "--figures": WU.length,
-          "--teamColour": null !== (jU = null === (eU = WU[0]) || void 0 === eU ? void 0 : eU.colour) && void 0 !== jU ? jU : void 0
+          "--figures": he.length,
+          "--teamColour": null !== (Pe = null === (Ne = he[0]) || void 0 === Ne ? void 0 : Ne.colour) && void 0 !== Pe ? Pe : void 0
         },
-        children: [(0, AU.jsx)("div", {
+        children: [(0, Re.jsx)("div", {
           className: "PostMatchWinnersStage",
-          children: (0, AU.jsx)("div", {
+          children: (0, Re.jsx)("div", {
             className: "PostMatchWinnersFigures MobPreview",
-            ref: JU
+            ref: me
           })
-        }), (0, AU.jsx)("div", {
+        }), (0, Re.jsx)("div", {
           className: "PostMatchWinnersNames",
-          children: WU.map((UU => (0, AU.jsxs)("div", {
-            className: OU()("PostMatchWinnersName", {
-              IsLocal: UU.isLocal
+          children: he.map((ee => (0, Re.jsxs)("div", {
+            className: ye()("PostMatchWinnersName", {
+              IsLocal: ee.isLocal
             }),
-            children: [(0, AU.jsx)("span", {
+            children: [(0, Re.jsx)("span", {
               className: "PostMatchWinnersNameText SmallTextBold",
-              children: UU.name
-            }), (0, AU.jsx)(uU.c, {
-              row: UU
+              children: ee.name
+            }), (0, Re.jsx)(xe.c, {
+              row: ee
             })]
-          }, UU.index)))
-        }), aU > 0 && (0, AU.jsxs)("div", {
+          }, ee.index)))
+        }), ue > 0 && (0, Re.jsxs)("div", {
           className: "PostMatchWinnersMore SmallTextBold",
-          children: ["+", aU]
+          children: ["+", ue]
         })]
       })
     }))
   },
-  42168: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => OU
+  41735: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => ye
     });
-    var nU = eU(70),
-      FU = eU(5792);
+    var Me = Ne(64),
+      qe = Ne(5714);
 
-    function OU(UU, jU, eU) {
-      const OU = (0, nU.useRef)(null),
+    function ye(ee, Pe, Ne) {
+      const ye = (0, Me.useRef)(null),
         {
-          width: pU,
-          height: KU
-        } = (0, FU.e)(UU);
-      (0, nU.useEffect)((() => {
-        const eU = jU(UU.current);
-        return OU.current = eU, () => {
-          eU.close(), OU.current = null
+          width: Ye,
+          height: te
+        } = (0, qe.b)(ee);
+      (0, Me.useEffect)((() => {
+        const Ne = Pe(ee.current);
+        return ye.current = Ne, () => {
+          Ne.close(), ye.current = null
         }
-      }), [UU, jU]), (0, nU.useEffect)((() => {
-        pU <= 0 || KU <= 0 || OU.current.resize(pU, KU)
-      }), [pU, KU]), (0, nU.useEffect)((() => {
-        OU.current.show(eU)
-      }), [eU])
+      }), [ee, Pe]), (0, Me.useEffect)((() => {
+        Ye <= 0 || te <= 0 || ye.current.resize(Ye, te)
+      }), [Ye, te]), (0, Me.useEffect)((() => {
+        ye.current.show(Ne)
+      }), [Ne])
     }
   },
-  42137: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => AU,
-      e: () => uU,
-      g: () => TU
+  41703: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Re,
+      f: () => xe,
+      i: () => le
     });
-    var nU = eU(42146),
-      FU = eU(42143);
+    var Me = Ne(41715),
+      qe = Ne(41709);
 
-    function OU(UU, jU) {
-      let [eU, nU, FU] = UU;
-      return [0, .5, 1].map((UU => ({
-        timeFraction: UU,
+    function ye(ee, Pe) {
+      let [Ne, Me, qe] = ee;
+      return [0, .5, 1].map((ee => ({
+        timeFraction: ee,
         rotation: {
-          tn: "catmull-rom-spline",
-          point: [eU, nU, FU + (.5 === UU ? jU : 0)]
+          iy: "catmull-rom-spline",
+          point: [Ne, Me, qe + (.5 === ee ? Pe : 0)]
         }
       })))
     }
 
-    function pU(UU, jU, eU) {
+    function Ye(ee, Pe, Ne) {
       return {
-        un: 3200,
+        gy: 3200,
         loop: !0,
-        Wn: {
+        By: {
           Root: {
-            timeline: [0, .5, 1].map((UU => ({
-              timeFraction: UU,
+            timeline: [0, .5, 1].map((ee => ({
+              timeFraction: ee,
               position: {
-                tn: "catmull-rom-spline",
-                point: [0, .5 === UU ? .18 : 0, 0]
+                iy: "catmull-rom-spline",
+                point: [0, .5 === ee ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((UU => ({
-              timeFraction: UU,
+            timeline: [0, .25, .75, 1].map((ee => ({
+              timeFraction: ee,
               rotation: {
-                tn: "catmull-rom-spline",
-                point: [0, .25 === UU ? .12 : .75 === UU ? -.12 : 0, 0]
+                iy: "catmull-rom-spline",
+                point: [0, .25 === ee ? .12 : .75 === ee ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: OU(UU, eU)
+            timeline: ye(ee, Ne)
           },
           ArmRightMesh: {
-            timeline: OU(jU, -eU)
+            timeline: ye(Pe, -Ne)
           }
         }
       }
     }
-    const KU = pU([0, 0, 0], [0, 0, 0], .07),
-      TU = (0, FU.c)((0, nU.f)(KU), "mobIdle"),
-      wU = pU([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      qU = pU([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      uU = (0, FU.c)((0, nU.f)(wU), "gunReady"),
-      AU = (0, FU.c)((0, nU.f)(qU), "gunAimed")
+    const te = Ye([0, 0, 0], [0, 0, 0], .07),
+      le = (0, qe.e)((0, Me.d)(te), "mobIdle"),
+      se = Ye([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      Qe = Ye([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      xe = (0, qe.e)((0, Me.d)(se), "gunReady"),
+      Re = (0, qe.e)((0, Me.d)(Qe), "gunAimed")
   },
-  42143: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => FU,
-      g: () => OU
+  41709: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => qe,
+      i: () => ye
     });
-    const nU = new WeakMap;
+    const Me = new WeakMap;
 
-    function FU(UU, jU) {
-      return nU.set(UU, jU), UU
+    function qe(ee, Pe) {
+      return Me.set(ee, Pe), ee
     }
 
-    function OU(UU) {
-      var jU;
-      return null !== (jU = nU.get(UU)) && void 0 !== jU ? jU : null
+    function ye(ee) {
+      var Pe;
+      return null !== (Pe = Me.get(ee)) && void 0 !== Pe ? Pe : null
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

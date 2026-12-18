@@ -1,62 +1,62 @@
 export const id = 125;
 export const ids = [125, 126];
 export const modules = {
-  7970: (UU, jU, eU) => {
-    eU.d(jU, {
-      $b: () => CU,
-      Ab: () => kU,
-      B: () => pU,
-      Bb: () => QU,
-      Db: () => hU,
-      F: () => KU,
-      Fb: () => iU,
-      Ib: () => VU,
-      J: () => nU,
-      Kb: () => zU,
-      Lb: () => fU,
-      N: () => OU,
-      Nb: () => BU,
-      O: () => RU,
-      P: () => Uj,
-      Rb: () => EU,
-      S: () => AU,
-      Sb: () => yU,
-      W: () => lU,
-      Wb: () => sU,
-      X: () => uU,
-      Y: () => qU,
-      Zb: () => gU,
-      _: () => TU,
-      ab: () => LU,
-      bb: () => wU,
-      cc: () => mU,
-      d: () => HU,
-      dc: () => XU,
-      f: () => tU,
-      fb: () => aU,
-      gb: () => WU,
-      gc: () => oU,
-      ic: () => MU,
-      j: () => PU,
-      jb: () => ZU,
-      k: () => DU,
-      kb: () => YU,
-      mc: () => FU,
-      n: () => vU,
-      nb: () => IU,
-      oc: () => dU,
-      p: () => JU,
-      qb: () => rU,
-      t: () => NU,
-      ub: () => GU,
-      w: () => xU,
-      xb: () => bU,
-      y: () => cU,
-      z: () => SU
+  7850: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      B: () => je,
+      Bb: () => Ie,
+      D: () => Ye,
+      F: () => te,
+      Fb: () => Ce,
+      H: () => Me,
+      Ib: () => Ge,
+      Jb: () => we,
+      K: () => ye,
+      Kb: () => oe,
+      Lb: () => Ee,
+      M: () => Se,
+      Ob: () => He,
+      Pb: () => Xe,
+      Q: () => eP,
+      Tb: () => Je,
+      U: () => Re,
+      Ub: () => De,
+      Wb: () => Te,
+      X: () => Le,
+      Y: () => xe,
+      Z: () => Qe,
+      _b: () => fe,
+      ac: () => ge,
+      b: () => Ve,
+      bb: () => le,
+      cb: () => Ze,
+      e: () => de,
+      ec: () => re,
+      fb: () => se,
+      gb: () => ue,
+      h: () => ae,
+      hc: () => Be,
+      j: () => Fe,
+      k: () => ce,
+      kb: () => he,
+      kc: () => We,
+      n: () => me,
+      ob: () => ve,
+      oc: () => ke,
+      pb: () => Ae,
+      pc: () => ie,
+      r: () => ze,
+      rc: () => qe,
+      sc: () => be,
+      tb: () => ne,
+      ub: () => pe,
+      v: () => Oe,
+      x: () => Ke,
+      xb: () => Ue
     });
-    const nU = 32,
-      FU = 33.333333333333336,
-      OU = {
+    const Me = 32,
+      qe = 33.333333333333336,
+      ye = {
         AbiVersion: 0,
         Status: 1,
         LastError: 2,
@@ -90,30 +90,30 @@ export const modules = {
         PacingLagUs: 30,
         LoadSteps: 31
       },
-      pU = {
+      Ye = {
         NotYet: 0,
         Drawn: 1,
         Backstop: 2,
         HeldBackstop: 3
       },
-      KU = {
+      te = {
         NotDrawn: 0,
         Drawn: 1,
         Paced: 2
       },
-      TU = {
+      le = {
         Refused: 0,
         Drawn: 1,
         Paced: 2,
         NotDrawn: 3
       },
-      wU = {
+      se = {
         AheadMask: 15,
         Defaulted: 128,
         LagsShift: 8,
         CountMask: 4095
       },
-      qU = {
+      Qe = {
         TerrainDrawn: 1,
         ChunkRequested: 2,
         ChunkStored: 4,
@@ -122,12 +122,12 @@ export const modules = {
         WorldgenQueued: 128,
         WorldgenGenerated: 256
       },
-      uU = {
+      xe = {
         PlayerBound: 32,
         JoinPreload: 64
       },
-      AU = 14,
-      lU = {
+      Re = 14,
+      Le = {
         ChunksReceived: 0,
         ChunksStored: 1,
         JobsSent: 2,
@@ -143,14 +143,14 @@ export const modules = {
         FirstViewGaps: 12,
         FirstViewGapMs: 13
       },
-      JU = {
+      me = {
         Look: 0,
         Remesh: 1,
         CameraSet: 2
       },
-      WU = 8,
-      aU = 1,
-      zU = {
+      he = 8,
+      ue = 1,
+      He = {
         Edit: 0,
         Sent: 1,
         Done: 2,
@@ -161,22 +161,22 @@ export const modules = {
         Stale: 7,
         Audit: 8
       },
-      fU = {
+      Xe = {
         Empty: 1,
         OldGeneration: 2,
         Waiting: 4,
         KeptLast: 8
       },
-      tU = 6,
-      HU = 1,
-      DU = {
+      de = 6,
+      Ve = 1,
+      Fe = {
         SetCamDir: 0,
         Forced: 1,
         ScriptedTake: 2,
         ScriptedPose: 3,
         ScriptedRelease: 4
       },
-      RU = {
+      Se = {
         KeyDown: 1,
         KeyUp: 2,
         MouseMove: 3,
@@ -204,12 +204,12 @@ export const modules = {
         PadLook: 25,
         EnvPrefs: 32
       },
-      LU = {
+      Ze = {
         Frame: 1,
         Open: 2,
         Close: 3
       },
-      SU = {
+      je = {
         RawMessage: 1,
         CoreErrors: 2,
         LocalHurt: 16,
@@ -263,7 +263,7 @@ export const modules = {
         RenderReload: 3,
         TerrainTexturesWanted: 4
       },
-      cU = {
+      Ke = {
         EntityInfo: 1,
         EntityTable: 2,
         CoreErrors: 4,
@@ -273,10 +273,10 @@ export const modules = {
         PlayerHud: 64,
         GameCalls: 128
       },
-      NU = 4,
-      XU = 4,
-      oU = 65535,
-      EU = {
+      ze = 4,
+      We = 4,
+      ke = 65535,
+      De = {
         Open: 1,
         TooLarge: 2,
         NothingStaged: 3,
@@ -289,7 +289,7 @@ export const modules = {
         ModuleTrap: 10,
         Port: 11
       },
-      BU = {
+      Je = {
         Busy: 0,
         Range: 1,
         OtherBody: 2,
@@ -297,12 +297,12 @@ export const modules = {
         Corrupt: 4,
         Ended: 5
       },
-      ZU = 88,
-      rU = 0,
-      YU = 24,
-      IU = 48,
-      GU = 80,
-      hU = {
+      ve = 88,
+      pe = 0,
+      Ae = 24,
+      ne = 48,
+      Ue = 80,
+      we = {
         FilePartDone: 526,
         FileDone: 527,
         Control: 528,
@@ -313,18 +313,18 @@ export const modules = {
         Killfeed: 533,
         Session: 534
       },
-      VU = {
+      Ee = {
         ToggleRecording: 0,
         SaveClip: 1,
         ViewerOpened: 2,
         ViewerClosed: 3
       },
-      yU = {
+      Te = {
         Clip: 0,
         Recording: 1,
         Edited: 2
       },
-      iU = {
+      oe = {
         RecordingStarted: 0,
         RecordingStopped: 1,
         RecordingDiscarded: 2,
@@ -342,34 +342,34 @@ export const modules = {
         SaveFailed: 14,
         RecordingTurnedOff: 15
       },
-      gU = {
+      ge = {
         Cleared: 0,
         Text: 1,
         Int: 2,
         Double: 3
       },
-      QU = 65535,
-      CU = {
+      Ge = 65535,
+      re = {
         FlyingText: 1,
         PlayerKilled: 2,
         Killfeed: 3
       },
-      mU = {
+      Be = {
         None: 0,
         Paused: 1,
         Playing: 2,
         Cropping: 3,
         Loading: 4
       },
-      kU = 2,
-      sU = {
+      Ce = 2,
+      fe = {
         UiText: 0,
         Environment: 6,
         Hud: 12,
         Count: 19
       },
-      bU = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
-      MU = {
+      Ie = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      ie = {
         SkyTable: 600,
         SkyImagesReady: 601,
         SkyTableHeaderBytes: 8,
@@ -383,7 +383,7 @@ export const modules = {
         CubeFaces: 6,
         Failed: 0
       },
-      xU = {
+      Oe = {
         Bytes: 88,
         Inclination: 0,
         Turbidity: 1,
@@ -410,7 +410,7 @@ export const modules = {
         PresentAt: 80,
         FlagsAt: 84
       },
-      vU = {
+      ce = {
         None: 0,
         InputOverCapacity: 1,
         InputTruncated: 2,
@@ -568,8 +568,8 @@ export const modules = {
         ReplayDrops: 87,
         ReplayRecorderDrops: 304
       },
-      PU = 8,
-      dU = {
+      ae = 8,
+      be = {
         GameCodeMessage: 4,
         NewOtherEntitySettings: 23,
         NewClientOptions: 37,
@@ -595,131 +595,131 @@ export const modules = {
         WorldVariation: 5,
         EditItemCraftingRecipes: 78
       },
-      Uj = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
+      eP = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   },
-  7964: (UU, jU, eU) => {
-    eU.d(jU, {
-      Ae: () => YU,
-      Bc: () => Jj,
-      Bd: () => XU,
-      C: () => EU,
-      Cb: () => nU.O,
-      Cc: () => FU.k,
-      D: () => pU,
-      E: () => rU,
-      Ee: () => TU,
-      Fb: () => mU,
-      Fc: () => fU,
-      Fd: () => nU.dc,
-      Ge: () => hU,
-      H: () => aj,
-      Jb: () => jj,
-      Jc: () => Oj,
-      Jd: () => nU.gc,
-      Je: () => tj,
-      Kd: () => nU.mc,
-      L: () => PU,
-      M: () => nU.n,
-      Mb: () => vU,
-      Me: () => JU,
-      Nb: () => nU.S,
-      Nc: () => nU.jb,
-      Nd: () => OU,
-      Pb: () => ej,
-      Pc: () => nU.kb,
-      Q: () => wU,
-      Qc: () => nU.nb,
-      Qd: () => zU,
-      R: () => nU.p,
-      Sc: () => nU.qb,
-      Tb: () => Fj,
-      Tc: () => nU.ub,
-      Td: () => qj,
-      U: () => Uj,
-      Uc: () => nU.Bb,
-      Ud: () => iU,
-      Vc: () => zj,
-      Vd: () => QU,
-      Wd: () => yU,
-      Xb: () => nU.W,
-      Y: () => nU.t,
-      Yc: () => lj,
-      Z: () => xU,
-      Zb: () => Aj,
-      Zd: () => kU,
-      _: () => nU.z,
-      ad: () => pj,
-      bc: () => nU._,
-      cb: () => nU.B,
-      cc: () => FU.h,
-      cd: () => nU.Db,
-      e: () => nj,
-      ec: () => cU,
-      fb: () => nU.F,
-      fd: () => nU.Fb,
-      fe: () => CU,
-      h: () => aU,
-      hc: () => VU,
-      hd: () => nU.Ib,
-      ib: () => uU,
-      jc: () => BU,
-      jd: () => dU,
-      je: () => bU,
-      k: () => WU,
-      kc: () => oU,
-      lb: () => tU,
-      mb: () => nU.J,
-      mc: () => nU.ab,
-      md: () => nU.Nb,
-      me: () => sU,
-      ne: () => wj,
-      o: () => uj,
-      ob: () => nU.N,
-      oc: () => ZU,
-      oe: () => fj,
-      pd: () => nU.Rb,
-      pe: () => DU,
-      q: () => NU,
-      qe: () => MU,
-      rd: () => nU.Sb,
-      sb: () => gU,
-      sc: () => RU,
-      sd: () => nU.Zb,
-      t: () => SU,
-      td: () => nU.$b,
-      ue: () => GU,
-      vc: () => Tj,
-      vd: () => nU.cc,
-      w: () => nU.j,
-      wb: () => Kj,
-      we: () => IU,
-      xc: () => HU,
-      y: () => Wj,
-      yd: () => AU,
-      zb: () => qU
+  7847: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      $c: () => Me.Jb,
+      $d: () => re,
+      Ad: () => Me.oc,
+      C: () => pe,
+      Cb: () => Be,
+      Cd: () => Me.rc,
+      Ce: () => Ae,
+      Dc: () => qe.i,
+      Dd: () => ye,
+      De: () => le,
+      Ec: () => Xe,
+      F: () => uP,
+      Fd: () => He,
+      Gb: () => PP,
+      Ge: () => we,
+      Hc: () => yP,
+      Ib: () => ce,
+      Ic: () => Me.ob,
+      Id: () => QP,
+      J: () => ae,
+      Je: () => dP,
+      K: () => Me.k,
+      Kc: () => Me.pb,
+      Kd: () => oe,
+      Lc: () => Me.tb,
+      Mb: () => Me.U,
+      Me: () => me,
+      N: () => se,
+      Nb: () => NP,
+      Oc: () => Me.ub,
+      Od: () => Ge,
+      Pc: () => Me.xb,
+      R: () => Me.n,
+      Rb: () => qP,
+      Rd: () => Te,
+      T: () => eP,
+      Tb: () => Me.X,
+      Tc: () => Me.Ib,
+      U: () => Me.r,
+      Uc: () => HP,
+      V: () => Oe,
+      Vd: () => Ce,
+      Wc: () => LP,
+      Xb: () => RP,
+      Yc: () => YP,
+      Z: () => Me.B,
+      _: () => Me.D,
+      _b: () => Me.bb,
+      ab: () => Me.F,
+      bb: () => xe,
+      bd: () => Me.Kb,
+      c: () => MP,
+      cc: () => qe.d,
+      ce: () => Ie,
+      dc: () => Ke,
+      dd: () => Me.Lb,
+      ed: () => be,
+      f: () => ue,
+      fb: () => de,
+      fc: () => Ee,
+      fd: () => Me.Tb,
+      ge: () => fe,
+      h: () => he,
+      hb: () => Me.H,
+      hc: () => Je,
+      i: () => xP,
+      id: () => Me.Ub,
+      jc: () => ke,
+      jd: () => Me.Wb,
+      kb: () => Me.K,
+      ke: () => sP,
+      m: () => ze,
+      md: () => Me.ac,
+      nc: () => Me.cb,
+      ob: () => ge,
+      oe: () => XP,
+      p: () => je,
+      pd: () => Me.ec,
+      qc: () => ve,
+      qd: () => Me.hc,
+      r: () => Me.h,
+      rb: () => tP,
+      sc: () => Se,
+      se: () => Fe,
+      u: () => hP,
+      uc: () => lP,
+      ud: () => Re,
+      ue: () => ie,
+      vb: () => Qe,
+      ve: () => Ue,
+      w: () => De,
+      wc: () => Ve,
+      y: () => Ye,
+      yd: () => We,
+      ye: () => ne,
+      zb: () => Me.M,
+      zc: () => mP,
+      zd: () => Me.kc
     });
-    var nU = eU(7970),
-      FU = eU(4301);
-    const OU = Math.round(1e3 / nU.mc),
-      pU = 4,
-      KU = 2;
+    var Me = Ne(7850),
+      qe = Ne(4223);
+    const ye = Math.round(1e3 / Me.rc),
+      Ye = 4,
+      te = 2;
 
-    function TU() {
-      return crypto.getRandomValues(new Uint32Array(KU))
+    function le() {
+      return crypto.getRandomValues(new Uint32Array(te))
     }
-    const wU = {
+    const se = {
         Ok: 0,
         Errors: 1,
         Fatal: 2
       },
-      qU = 16,
-      uU = {
+      Qe = 16,
+      xe = {
         Draws: 1,
         NetAll: 2,
         StopForSends: 4
       },
-      AU = 3,
-      lU = {
+      Re = 3,
+      Le = {
         ShowFog: 1,
         Lighting: 2,
         ChunkFade: 4,
@@ -727,17 +727,17 @@ export const modules = {
         CellLightUnlit: 16
       };
 
-    function JU(UU) {
-      return (UU.nametagsHidden ? LU.NametagsHidden : 0) | (UU.crouchToggle ? LU.CrouchToggle : 0) | (UU.bhopDisabled ? LU.BhopDisabled : 0) | (UU.disableBobbing ? LU.DisableBobbing : 0) | (UU.ezTowering ? LU.EzTowering | LU.EzTowerJump : 0) | (UU.ezBridging ? LU.EzBridging : 0) | (UU.showChunkBorders ? LU.ShowChunkBorders : 0) | (UU.touchWalk ? LU.TouchWalk : 0) | (UU.edgeGuard ? LU.EdgeGuard : 0) | (UU.plainOthers ? LU.PlainOthers : 0)
+    function me(ee) {
+      return (ee.nametagsHidden ? Ze.NametagsHidden : 0) | (ee.crouchToggle ? Ze.CrouchToggle : 0) | (ee.bhopDisabled ? Ze.BhopDisabled : 0) | (ee.disableBobbing ? Ze.DisableBobbing : 0) | (ee.ezTowering ? Ze.EzTowering | Ze.EzTowerJump : 0) | (ee.ezBridging ? Ze.EzBridging : 0) | (ee.showChunkBorders ? Ze.ShowChunkBorders : 0) | (ee.touchWalk ? Ze.TouchWalk : 0) | (ee.edgeGuard ? Ze.EdgeGuard : 0) | (ee.plainOthers ? Ze.PlainOthers : 0)
     }
-    const WU = {
+    const he = {
         Flags: 0,
         PhysicsVersion: 1,
         InbuiltOverwritten: 2,
         AltComplete: 3,
         ProbeUsedProp: 4
       },
-      aU = {
+      ue = {
         Ready: 1,
         SendFnReplaced: 2,
         Butto: 4,
@@ -745,7 +745,7 @@ export const modules = {
         CheckFuncHit: 128,
         OriginStackHit: 256
       },
-      zU = {
+      He = {
         None: 0,
         Untrusted: 2,
         FewProperties: 3,
@@ -754,7 +754,7 @@ export const modules = {
         En: 6,
         Fr: 7
       },
-      fU = {
+      Xe = {
         StackCheck: 0,
         ConfirmMesh: 1,
         IndexPassReplaced: 2,
@@ -763,25 +763,25 @@ export const modules = {
         Held: 6,
         PlayerKilledSubs: 7
       },
-      tU = 5,
-      HU = 4294967295;
+      de = 5,
+      Ve = 4294967295;
 
-    function DU(UU) {
-      const jU = {
+    function Fe(ee) {
+      const Pe = {
         off: 0,
-        lit: lU.CellLight,
-        all: lU.CellLight | lU.CellLightUnlit
-      } [UU.cellLight];
-      return (UU.showFog ? lU.ShowFog : 0) | (UU.lighting ? lU.Lighting : 0) | (UU.chunkFade ? lU.ChunkFade : 0) | jU
+        lit: Le.CellLight,
+        all: Le.CellLight | Le.CellLightUnlit
+      } [ee.cellLight];
+      return (ee.showFog ? Le.ShowFog : 0) | (ee.lighting ? Le.Lighting : 0) | (ee.chunkFade ? Le.ChunkFade : 0) | Pe
     }
-    const RU = {
+    const Se = {
         ResetFirst: 1,
         AdStart: 2,
         PreventMovement: 4,
         AdEnd: 8,
         PayloadMaxBytes: 1 << 20
       },
-      LU = {
+      Ze = {
         NametagsHidden: 1,
         CrouchToggle: 2,
         BhopDisabled: 4,
@@ -796,50 +796,50 @@ export const modules = {
         PlainOthers: 2048,
         All: 4095
       },
-      SU = {
+      je = {
         Release: 1,
         KeepTouches: 2
       },
-      cU = {
+      Ke = {
         Point: 1,
         Stamped: 2
       },
-      NU = {
+      ze = {
         Add: 1,
         Clear: 2
       },
-      XU = 1,
-      oU = 8,
-      EU = 16777215,
-      BU = 4,
-      ZU = {
+      We = 1,
+      ke = 8,
+      De = 16777215,
+      Je = 4,
+      ve = {
         Resume: 1
       },
-      rU = {
+      pe = {
         Held: 1
       };
 
-    function YU(UU, jU) {
-      return (UU | jU << 8) >>> 0
+    function Ae(ee, Pe) {
+      return (ee | Pe << 8) >>> 0
     }
 
-    function IU(UU) {
-      return 255 & UU
+    function ne(ee) {
+      return 255 & ee
     }
 
-    function GU(UU) {
-      return UU >>> 8
+    function Ue(ee) {
+      return ee >>> 8
     }
 
-    function hU(UU) {
-      return UU + 3 & -4
+    function we(ee) {
+      return ee + 3 & -4
     }
-    const VU = 16777216,
-      yU = 20;
-    const iU = 8,
-      gU = 8,
-      QU = 16777216,
-      CU = {
+    const Ee = 16777216,
+      Te = 20;
+    const oe = 8,
+      ge = 8,
+      Ge = 16777216,
+      re = {
         JobResult: 1,
         WorkerStarted: 2,
         WorkerLost: 3,
@@ -847,19 +847,19 @@ export const modules = {
         WorldgenStarted: 5,
         WorldgenLost: 6
       },
-      mU = {
+      Be = {
         Ok: 0,
         Refused: 1,
         Trapped: 2,
         NotHeld: 3,
         HeapRefused: 4
       },
-      kU = 16,
-      sU = {
+      Ce = 16,
+      fe = {
         Lost: 0,
         Gone: 1
       },
-      bU = {
+      Ie = {
         Init: 1,
         Mesh: 2,
         WorldgenSeed: 3,
@@ -867,18 +867,18 @@ export const modules = {
         Retire: 5
       };
 
-    function MU(UU) {
-      return UU === bU.WorldgenSeed || UU === bU.Generate
+    function ie(ee) {
+      return ee === Ie.WorldgenSeed || ee === Ie.Generate
     }
-    const xU = 4,
-      vU = 99,
-      PU = {
+    const Oe = 4,
+      ce = 99,
+      ae = {
         PAIRS_MAX: 16,
         FIXED_WORDS: 2,
         PAIR_WORDS: 2,
         WORDS_MAX: 34
       },
-      dU = {
+      be = {
         BYTES: 12,
         WEBGPU: 1,
         GL: 2,
@@ -887,7 +887,7 @@ export const modules = {
         PIPELINE_FAILED: 1,
         RESTORE_LOST: 2
       },
-      Uj = {
+      eP = {
         FRAMES: 65535,
         RESTORE_UNHELD: 65536,
         LINKS_RUNNING: 1 << 17,
@@ -897,7 +897,7 @@ export const modules = {
         OLDEST_LINK_MAX: 1023,
         OLDEST_LINK_UNIT_MS: 100
       },
-      jj = {
+      PP = {
         BYTES: 20,
         CHUNKS: 0,
         BYTES_HELD: 1,
@@ -905,45 +905,45 @@ export const modules = {
         REPLACED: 3,
         DROPPED: 4
       },
-      ej = 12,
-      nj = 16,
-      Fj = 4,
-      Oj = 12,
-      pj = {
+      NP = 12,
+      MP = 16,
+      qP = 4,
+      yP = 12,
+      YP = {
         SessionBased: 1,
         ReplayOffer: 2
       },
-      Kj = 4,
-      Tj = 8,
-      wj = 8,
-      qj = {
+      tP = 4,
+      lP = 8,
+      sP = 8,
+      QP = {
         HEAD_BYTES: 28,
         UPDATE: 1,
         REMOVE: 2
       },
-      uj = {
+      xP = {
         Crit: 1,
         HitSelf: 2
       },
-      Aj = {
+      RP = {
         KbParticles: 1,
         Crit: 2,
         Watched: 4
       },
-      lj = {
+      LP = {
         BYTES: 16,
         STRING_TYPE_BYTES: 24,
         STRING_TYPE: 65535,
         ERROR: 65534
       },
-      Jj = {
+      mP = {
         None: 0,
         Bytes: 1,
         Msgpack: 2,
         MsgpackBin: 3
       },
-      Wj = 12,
-      aj = {
+      hP = 12,
+      uP = {
         Activated: 1,
         Error: 2,
         Left: 3,
@@ -952,56 +952,56 @@ export const modules = {
         Resumed: 6,
         ResumeRefused: 7
       },
-      zj = 67108864;
+      HP = 67108864;
 
-    function fj(UU) {
-      for (const [jU, eU] of Object.entries(nU.n))
-        if (eU === UU) return jU;
-      return `Unknown${UU}`
+    function XP(ee) {
+      for (const [Pe, Ne] of Object.entries(Me.k))
+        if (Ne === ee) return Pe;
+      return `Unknown${ee}`
     }
 
-    function tj(UU) {
+    function dP(ee) {
       return {
-        status: UU[nU.N.Status],
-        lastError: UU[nU.N.LastError],
-        lastErrorDetail: UU[nU.N.LastErrorDetail],
-        errorCount: UU[nU.N.ErrorCount],
-        frameIndex: UU[nU.N.FrameIndex],
-        tickIndex: UU[nU.N.TickIndex],
-        renderPending: UU[nU.N.RenderPending],
-        firstView: UU[nU.N.FirstView],
-        chunksCancelled: UU[nU.N.ChunksCancelled]
+        status: ee[Me.K.Status],
+        lastError: ee[Me.K.LastError],
+        lastErrorDetail: ee[Me.K.LastErrorDetail],
+        errorCount: ee[Me.K.ErrorCount],
+        frameIndex: ee[Me.K.FrameIndex],
+        tickIndex: ee[Me.K.TickIndex],
+        renderPending: ee[Me.K.RenderPending],
+        firstView: ee[Me.K.FirstView],
+        chunksCancelled: ee[Me.K.ChunksCancelled]
       }
     }
   },
-  7955: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => pU,
-      e: () => OU,
-      i: () => FU
+  7841: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Ye,
+      h: () => ye,
+      i: () => qe
     });
-    var nU = eU(7964);
+    var Me = Ne(7847);
 
-    function FU(UU) {
-      return "none" !== UU
+    function qe(ee) {
+      return "none" !== ee
     }
 
-    function OU(UU, jU) {
-      if (!UU) return "none";
-      switch (jU) {
-        case nU.fb.Drawn:
+    function ye(ee, Pe) {
+      if (!ee) return "none";
+      switch (Pe) {
+        case Me.ab.Drawn:
           return "drawn";
-        case nU.fb.Paced:
+        case Me.ab.Paced:
           return "paced";
         default:
           return "skipped"
       }
     }
 
-    function pU(UU) {
-      return "drawn" === UU
+    function Ye(ee) {
+      return "drawn" === ee
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

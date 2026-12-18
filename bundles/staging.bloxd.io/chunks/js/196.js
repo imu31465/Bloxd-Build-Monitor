@@ -1,396 +1,396 @@
 export const id = 196;
 export const ids = [196, 204];
 export const modules = {
-  10417: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      SHADER_PACK_PRESETS: () => TU,
-      isShaderPackPreset: () => wU,
-      loadShaderPackPreset: () => uU,
-      shippedPresetOf: () => qU,
-      toStoredPreset: () => AU,
-      turnOffFailedPreset: () => JU,
-      withCurrentPreset: () => lU
+  10251: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      SHADER_PACK_PRESETS: () => le,
+      isShaderPackPreset: () => se,
+      loadShaderPackPreset: () => xe,
+      shippedPresetOf: () => Qe,
+      toStoredPreset: () => Re,
+      turnOffFailedPreset: () => me,
+      withCurrentPreset: () => Le
     });
-    var nU = eU(10383),
-      FU = eU(10423),
-      OU = eU(5877),
-      pU = eU(1254),
-      KU = eU(5835);
-    const TU = ["low", "high", "ultra"];
+    var Me = Ne(10212),
+      qe = Ne(10258),
+      ye = Ne(5822),
+      Ye = Ne(1244),
+      te = Ne(5773);
+    const le = ["low", "high", "ultra"];
 
-    function wU(UU) {
-      return TU.includes(UU)
+    function se(ee) {
+      return le.includes(ee)
     }
 
-    function qU(UU) {
-      return wU(UU.preset) ? UU.preset : void 0
+    function Qe(ee) {
+      return se(ee.preset) ? ee.preset : void 0
     }
-    async function uU(UU) {
+    async function xe(ee) {
       const {
-        PRESET_SOURCES: jU
-      } = await eU.e(284).then((() => eU(39020)));
-      return (0, nU.h)(jU[UU])
+        PRESET_SOURCES: Pe
+      } = await Ne.e(284).then((() => Ne(38555)));
+      return (0, Me.f)(Pe[ee])
     }
 
-    function AU(UU, jU, eU) {
+    function Re(ee, Pe, Ne) {
       return {
-        ...(0, FU.toStoredShaderPack)(UU, jU),
-        preset: eU
+        ...(0, qe.toStoredShaderPack)(ee, Pe),
+        preset: Ne
       }
     }
-    async function lU(UU, jU) {
-      if (!wU(UU.preset)) return UU;
-      const eU = await WU(UU.preset);
-      return null === eU || aU(UU, eU) && !(0, KU.q)(UU.validation) ? UU : await (0, FU.replaceShaderPack)(UU, eU, jU) ? eU : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), UU)
+    async function Le(ee, Pe) {
+      if (!se(ee.preset)) return ee;
+      const Ne = await he(ee.preset);
+      return null === Ne || ue(ee, Ne) && !(0, te.s)(ee.validation) ? ee : await (0, qe.replaceShaderPack)(ee, Ne, Pe) ? Ne : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), ee)
     }
-    async function JU(UU) {
-      var jU, eU;
-      if (!wU(UU.preset)) return;
-      const nU = null !== (0, KU.j)(UU),
-        TU = nU ? await WU(UU.preset) : null,
-        qU = await (0, OU.e)(!0);
-      if ((null === qU || void 0 === qU ? void 0 : qU.preset) !== UU.preset) return;
-      if (!nU && (!0 !== (null === (jU = qU.validation) || void 0 === jU ? void 0 : jU.ok) || !aU(qU, UU))) return;
-      const uU = null !== TU && void 0 !== TU ? TU : qU,
-        AU = {
-          clientBuild: (0, pU.f)()
+    async function me(ee) {
+      var Pe, Ne;
+      if (!se(ee.preset)) return;
+      const Me = null !== (0, te.m)(ee),
+        le = Me ? await he(ee.preset) : null,
+        Qe = await (0, ye.f)(!0);
+      if ((null === Qe || void 0 === Qe ? void 0 : Qe.preset) !== ee.preset) return;
+      if (!Me && (!0 !== (null === (Pe = Qe.validation) || void 0 === Pe ? void 0 : Pe.ok) || !ue(Qe, ee))) return;
+      const xe = null !== le && void 0 !== le ? le : Qe,
+        Re = {
+          clientBuild: (0, Ye.f)()
         };
-      await (0, FU.replaceShaderPack)(qU, {
-        ...uU,
+      await (0, qe.replaceShaderPack)(Qe, {
+        ...xe,
         validation: {
-          ...null !== (eU = qU.validation) && void 0 !== eU ? eU : KU.c,
+          ...null !== (Ne = Qe.validation) && void 0 !== Ne ? Ne : te.e,
           ok: !1,
-          failedInGame: AU
+          failedInGame: Re
         }
       }, null)
     }
-    async function WU(UU) {
+    async function he(ee) {
       try {
-        return AU(await uU(UU), null, UU)
-      } catch (jU) {
-        return console.error(`Failed to load shader pack preset ${UU}`, jU), null
+        return Re(await xe(ee), null, ee)
+      } catch (Pe) {
+        return console.error(`Failed to load shader pack preset ${ee}`, Pe), null
       }
     }
 
-    function aU(UU, jU) {
-      const eU = Object.keys(UU.files);
-      return JSON.stringify(UU.manifest) === JSON.stringify(jU.manifest) && eU.length === Object.keys(jU.files).length && eU.every((eU => Object.hasOwn(jU.files, eU) && UU.files[eU] === jU.files[eU]))
+    function ue(ee, Pe) {
+      const Ne = Object.keys(ee.files);
+      return JSON.stringify(ee.manifest) === JSON.stringify(Pe.manifest) && Ne.length === Object.keys(Pe.files).length && Ne.every((Ne => Object.hasOwn(Pe.files, Ne) && ee.files[Ne] === Pe.files[Ne]))
     }
   },
-  10383: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => wU,
-      h: () => qU
+  10212: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => se,
+      f: () => Qe
     });
-    var nU = eU(5865),
-      FU = eU(5860),
-      OU = eU(6262);
-    const pU = 33554432,
-      KU = 1024,
-      TU = 65536;
-    async function wU(UU) {
-      const jU = (0, OU.p)(UU);
-      if (jU) {
-        if (jU.size > pU) throw new OU.b("shaderPack:loadZipTooBig", {
-          megabytes: String(pU / 1048576)
+    var Me = Ne(5816),
+      qe = Ne(5808),
+      ye = Ne(6202);
+    const Ye = 33554432,
+      te = 1024,
+      le = 65536;
+    async function se(ee) {
+      const Pe = (0, ye.o)(ee);
+      if (Pe) {
+        if (Pe.size > Ye) throw new ye.d("shaderPack:loadZipTooBig", {
+          megabytes: String(Ye / 1048576)
         });
-        return async function(UU) {
-          return uU((0, OU.g)(UU, KU).map((jU => ({
-            path: jU.path,
-            read: eU => (0, OU.l)(UU, jU, eU)
+        return async function(ee) {
+          return xe((0, ye.h)(ee, te).map((Pe => ({
+            path: Pe.path,
+            read: Ne => (0, ye.l)(ee, Pe, Ne)
           }))))
-        }(new Uint8Array(await jU.arrayBuffer()))
+        }(new Uint8Array(await Pe.arrayBuffer()))
       }
-      return uU(UU.map((UU => ({
-        path: (0, OU.i)(UU),
-        read: jU => async function(UU, jU) {
-          return UU.size > jU ? null : new Uint8Array(await UU.arrayBuffer())
-        }(UU, jU)
+      return xe(ee.map((ee => ({
+        path: (0, ye.k)(ee),
+        read: Pe => async function(ee, Pe) {
+          return ee.size > Pe ? null : new Uint8Array(await ee.arrayBuffer())
+        }(ee, Pe)
       }))))
     }
-    async function qU(UU) {
-      return uU(Object.keys(UU).map((jU => {
-        const eU = (new TextEncoder).encode(UU[jU]);
+    async function Qe(ee) {
+      return xe(Object.keys(ee).map((Pe => {
+        const Ne = (new TextEncoder).encode(ee[Pe]);
         return {
-          path: jU,
-          read: async UU => eU.byteLength > UU ? null : eU
+          path: Pe,
+          read: async ee => Ne.byteLength > ee ? null : Ne
         }
       })))
     }
-    async function uU(UU) {
-      const jU = function(UU) {
-          const jU = UU.length > 0 ? UU[0].path.indexOf("/") : -1;
-          if (-1 === jU) return UU;
-          const eU = UU[0].path.slice(0, jU + 1);
-          if (!UU.every((UU => UU.path.startsWith(eU)))) return UU;
-          return UU.map((UU => ({
-            ...UU,
-            path: UU.path.slice(eU.length)
+    async function xe(ee) {
+      const Pe = function(ee) {
+          const Pe = ee.length > 0 ? ee[0].path.indexOf("/") : -1;
+          if (-1 === Pe) return ee;
+          const Ne = ee[0].path.slice(0, Pe + 1);
+          if (!ee.every((ee => ee.path.startsWith(Ne)))) return ee;
+          return ee.map((ee => ({
+            ...ee,
+            path: ee.path.slice(Ne.length)
           })))
-        }(UU.filter((UU => !(0, OU.f)(UU.path)))),
-        eU = jU.filter((UU => "pack.json" === UU.path.toLowerCase()));
-      if (0 === eU.length) throw new OU.b("shaderPack:loadNoManifest");
-      if (eU.length > 1) throw new OU.b("shaderPack:loadDuplicateManifest");
-      const pU = eU[0],
-        KU = await pU.read(TU);
-      if (null === KU) throw new OU.b("shaderPack:loadManifestTooBig", {
-        kilobytes: String(TU / 1024)
+        }(ee.filter((ee => !(0, ye.e)(ee.path)))),
+        Ne = Pe.filter((ee => "pack.json" === ee.path.toLowerCase()));
+      if (0 === Ne.length) throw new ye.d("shaderPack:loadNoManifest");
+      if (Ne.length > 1) throw new ye.d("shaderPack:loadDuplicateManifest");
+      const Ye = Ne[0],
+        te = await Ye.read(le);
+      if (null === te) throw new ye.d("shaderPack:loadManifestTooBig", {
+        kilobytes: String(le / 1024)
       });
-      const wU = function(UU) {
-          let jU;
+      const se = function(ee) {
+          let Pe;
           try {
-            jU = JSON.parse(UU)
-          } catch (wU) {
-            throw new OU.b("shaderPack:loadManifestNotJson", {
-              error: wU.message
+            Pe = JSON.parse(ee)
+          } catch (se) {
+            throw new ye.d("shaderPack:loadManifestNotJson", {
+              error: se.message
             }, {
-              cause: wU
+              cause: se
             })
           }
-          if ("object" !== typeof jU || null === jU || Array.isArray(jU)) throw new OU.b("shaderPack:loadManifestNotObject");
+          if ("object" !== typeof Pe || null === Pe || Array.isArray(Pe)) throw new ye.d("shaderPack:loadManifestNotObject");
           const {
-            apiVersion: eU,
-            name: nU,
-            author: pU,
-            description: KU,
-            keepCircleShadows: TU
-          } = jU;
-          if (void 0 === eU) throw new OU.b("shaderPack:loadNoApiVersion", {
-            version: String(FU.c)
+            apiVersion: Ne,
+            name: Me,
+            author: Ye,
+            description: te,
+            keepCircleShadows: le
+          } = Pe;
+          if (void 0 === Ne) throw new ye.d("shaderPack:loadNoApiVersion", {
+            version: String(qe.e)
           });
-          if (!(0, FU.i)(eU)) throw new OU.b("shaderPack:loadWrongApiVersion", {
-            packVersion: JSON.stringify(eU),
-            version: String(FU.c)
+          if (!(0, qe.i)(Ne)) throw new ye.d("shaderPack:loadWrongApiVersion", {
+            packVersion: JSON.stringify(Ne),
+            version: String(qe.e)
           });
-          if ("string" !== typeof nU || "" === nU.trim()) throw new OU.b("shaderPack:loadNoName");
-          if (void 0 !== pU && null !== pU && "string" !== typeof pU) throw new OU.b("shaderPack:loadAuthorNotString");
-          if (void 0 !== KU && null !== KU && "string" !== typeof KU) throw new OU.b("shaderPack:loadDescriptionNotString");
-          if (void 0 !== TU && "boolean" !== typeof TU) throw new OU.b("shaderPack:loadKeepCircleShadowsNotBoolean");
+          if ("string" !== typeof Me || "" === Me.trim()) throw new ye.d("shaderPack:loadNoName");
+          if (void 0 !== Ye && null !== Ye && "string" !== typeof Ye) throw new ye.d("shaderPack:loadAuthorNotString");
+          if (void 0 !== te && null !== te && "string" !== typeof te) throw new ye.d("shaderPack:loadDescriptionNotString");
+          if (void 0 !== le && "boolean" !== typeof le) throw new ye.d("shaderPack:loadKeepCircleShadowsNotBoolean");
           return {
-            apiVersion: eU,
-            name: nU,
-            author: "string" === typeof pU ? pU : null,
-            description: "string" === typeof KU && "" !== KU.trim() ? KU : null,
-            keepCircleShadows: !0 === TU
+            apiVersion: Ne,
+            name: Me,
+            author: "string" === typeof Ye ? Ye : null,
+            description: "string" === typeof te && "" !== te.trim() ? te : null,
+            keepCircleShadows: !0 === le
           }
-        }(AU(KU, pU.path)),
-        qU = jU.filter((UU => UU.path.toLowerCase().endsWith(".wgsl"))).sort(((UU, jU) => (0, nU.m)(UU.path, jU.path)));
-      if (0 === qU.length) throw new OU.b("shaderPack:loadNoWgsl");
-      if (qU.length > nU.c) throw new OU.b("shaderPack:loadTooManyWgsl", {
-        count: String(nU.c)
+        }(Re(te, Ye.path)),
+        Qe = Pe.filter((ee => ee.path.toLowerCase().endsWith(".wgsl"))).sort(((ee, Pe) => (0, Me.l)(ee.path, Pe.path)));
+      if (0 === Qe.length) throw new ye.d("shaderPack:loadNoWgsl");
+      if (Qe.length > Me.c) throw new ye.d("shaderPack:loadTooManyWgsl", {
+        count: String(Me.c)
       });
-      const uU = qU.find(((UU, jU) => jU > 0 && UU.path === qU[jU - 1].path));
-      if (uU) throw new OU.b("shaderPack:loadDuplicatePath", {
-        path: uU.path
+      const xe = Qe.find(((ee, Pe) => Pe > 0 && ee.path === Qe[Pe - 1].path));
+      if (xe) throw new ye.d("shaderPack:loadDuplicatePath", {
+        path: xe.path
       });
-      const lU = [];
-      let JU = nU.d;
-      for (const FU of qU) {
-        const UU = await FU.read(JU);
-        if (null === UU) throw new OU.b("shaderPack:loadSourceTooBig", {
-          kilobytes: String(nU.d / 1024)
+      const Le = [];
+      let me = Me.e;
+      for (const qe of Qe) {
+        const ee = await qe.read(me);
+        if (null === ee) throw new ye.d("shaderPack:loadSourceTooBig", {
+          kilobytes: String(Me.e / 1024)
         });
-        JU -= UU.byteLength, lU.push({
-          path: FU.path,
-          source: AU(UU, FU.path)
+        me -= ee.byteLength, Le.push({
+          path: qe.path,
+          source: Re(ee, qe.path)
         })
       }
       return {
-        manifest: wU,
-        files: lU
+        manifest: se,
+        files: Le
       }
     }
 
-    function AU(UU, jU) {
+    function Re(ee, Pe) {
       try {
         return new TextDecoder("utf-8", {
           fatal: !0
-        }).decode(UU)
-      } catch (eU) {
-        throw new OU.b("shaderPack:loadNotUtf8", {
-          path: jU
+        }).decode(ee)
+      } catch (Ne) {
+        throw new ye.d("shaderPack:loadNotUtf8", {
+          path: Pe
         }, {
-          cause: eU
+          cause: Ne
         })
       }
     }
   },
-  10423: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      forgetOwnShaderPack: () => DU,
-      forgetShaderPackActiveHint: () => YU,
-      isOtherApiVersion: () => EU,
-      isShaderPackActive: () => XU,
-      loadOwnShaderPack: () => HU,
-      pageShaderPackValidationVersion: () => BU,
-      reconcileStoredShaderPackHint: () => rU,
-      removeShaderPack: () => cU,
-      removeShaderPackIf: () => NU,
-      replaceShaderPack: () => RU,
-      restoreOwnShaderPack: () => tU,
-      saveShaderPack: () => zU,
-      shaderPackNeedsCheck: () => ZU,
-      storedPackOutcome: () => oU,
-      storedShaderPackFiles: () => JU,
-      switchShaderPack: () => fU,
-      toStoredShaderPack: () => lU
+  10258: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      forgetOwnShaderPack: () => Fe,
+      forgetShaderPackActiveHint: () => Ae,
+      isOtherApiVersion: () => De,
+      isShaderPackActive: () => We,
+      loadOwnShaderPack: () => Ve,
+      pageShaderPackValidationVersion: () => Je,
+      reconcileStoredShaderPackHint: () => pe,
+      removeShaderPack: () => Ke,
+      removeShaderPackIf: () => ze,
+      replaceShaderPack: () => Se,
+      restoreOwnShaderPack: () => de,
+      saveShaderPack: () => He,
+      shaderPackNeedsCheck: () => ve,
+      storedPackOutcome: () => ke,
+      storedShaderPackFiles: () => me,
+      switchShaderPack: () => Xe,
+      toStoredShaderPack: () => Le
     });
-    var nU = eU(5865),
-      FU = eU(5860),
-      OU = eU(32),
-      pU = eU(5835),
-      KU = eU(1118),
-      TU = eU(5881),
-      wU = eU(5877),
-      qU = eU(5899);
-    const uU = "shaderPackOwn";
-    let AU = null;
+    var Me = Ne(5816),
+      qe = Ne(5808),
+      ye = Ne(37),
+      Ye = Ne(5773),
+      te = Ne(1091),
+      le = Ne(5829),
+      se = Ne(5822),
+      Qe = Ne(5842);
+    const xe = "shaderPackOwn";
+    let Re = null;
 
-    function lU(UU, jU, eU) {
+    function Le(ee, Pe, Ne) {
       return {
-        manifest: UU.manifest,
-        files: (0, nU.x)(UU.files),
-        validation: jU,
-        ...eU && {
-          listing: eU
+        manifest: ee.manifest,
+        files: (0, Me.v)(ee.files),
+        validation: Pe,
+        ...Ne && {
+          listing: Ne
         }
       }
     }
 
-    function JU(UU) {
-      return Object.keys(UU.files).map((jU => ({
-        path: jU,
-        source: UU.files[jU]
+    function me(ee) {
+      return Object.keys(ee.files).map((Pe => ({
+        path: Pe,
+        source: ee.files[Pe]
       })))
     }
-    let WU = Promise.resolve();
+    let he = Promise.resolve();
 
-    function aU(UU) {
-      const jU = WU.then(UU);
-      return WU = jU.catch((() => {})), jU
+    function ue(ee) {
+      const Pe = he.then(ee);
+      return he = Pe.catch((() => {})), Pe
     }
 
-    function zU(UU, jU) {
-      return aU((async () => {
-        const eU = await LU(UU, jU);
-        return eU && void 0 === UU.preset && await OU.d.removeItem(uU), eU
+    function He(ee, Pe) {
+      return ue((async () => {
+        const Ne = await Ze(ee, Pe);
+        return Ne && void 0 === ee.preset && await ye.i.removeItem(xe), Ne
       }))
     }
 
-    function fU(UU, jU) {
-      return aU((async () => {
-        const eU = await (0, wU.e)(!0);
-        return !(null !== eU && void 0 === eU.preset && !await OU.d.setItem(uU, eU)) && (null === UU ? (await SU(), !0) : LU(UU, jU))
+    function Xe(ee, Pe) {
+      return ue((async () => {
+        const Ne = await (0, se.f)(!0);
+        return !(null !== Ne && void 0 === Ne.preset && !await ye.i.setItem(xe, Ne)) && (null === ee ? (await je(), !0) : Ze(ee, Pe))
       }))
     }
 
-    function tU(UU) {
-      return aU((async () => {
-        var jU;
-        const eU = null !== (jU = await OU.d.getItem(uU)) && void 0 !== jU ? jU : null;
-        return null !== eU && await LU(eU, UU) ? (await OU.d.removeItem(uU), eU) : null
+    function de(ee) {
+      return ue((async () => {
+        var Pe;
+        const Ne = null !== (Pe = await ye.i.getItem(xe)) && void 0 !== Pe ? Pe : null;
+        return null !== Ne && await Ze(Ne, ee) ? (await ye.i.removeItem(xe), Ne) : null
       }))
     }
-    async function HU() {
-      var UU;
-      return null !== (UU = await OU.d.getItem(uU)) && void 0 !== UU ? UU : null
+    async function Ve() {
+      var ee;
+      return null !== (ee = await ye.i.getItem(xe)) && void 0 !== ee ? ee : null
     }
 
-    function DU() {
-      return aU((async () => {
-        await OU.d.removeItem(uU)
-      }))
-    }
-
-    function RU(UU, jU, eU) {
-      return aU((async () => JSON.stringify(await (0, wU.e)()) === JSON.stringify(UU) && (null === jU ? (await SU(), !0) : LU(jU, eU))))
-    }
-    async function LU(UU, jU) {
-      const eU = await OU.d.setItem(wU.c, UU);
-      return eU && IU(UU, jU), eU
-    }
-    async function SU() {
-      await OU.d.removeItem(wU.c), (0, KU.l)(null)
-    }
-
-    function cU() {
-      return aU(SU)
-    }
-
-    function NU(UU) {
-      return aU((async () => {
-        const jU = await (0, wU.e)(!0);
-        return !(null === jU || !UU(jU)) && (await SU(), !0)
+    function Fe() {
+      return ue((async () => {
+        await ye.i.removeItem(xe)
       }))
     }
 
-    function XU(UU, jU) {
-      return "active" === oU(UU, jU).kind
+    function Se(ee, Pe, Ne) {
+      return ue((async () => JSON.stringify(await (0, se.f)()) === JSON.stringify(ee) && (null === Pe ? (await je(), !0) : Ze(Pe, Ne))))
+    }
+    async function Ze(ee, Pe) {
+      const Ne = await ye.i.setItem(se.d, ee);
+      return Ne && ne(ee, Pe), Ne
+    }
+    async function je() {
+      await ye.i.removeItem(se.d), (0, te.l)(null)
     }
 
-    function oU(UU, jU) {
-      var eU;
-      if (null === UU) return {
+    function Ke() {
+      return ue(je)
+    }
+
+    function ze(ee) {
+      return ue((async () => {
+        const Pe = await (0, se.f)(!0);
+        return !(null === Pe || !ee(Pe)) && (await je(), !0)
+      }))
+    }
+
+    function We(ee, Pe) {
+      return "active" === ke(ee, Pe).kind
+    }
+
+    function ke(ee, Pe) {
+      var Ne;
+      if (null === ee) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if ((0, pU.f)(UU)) return {
+      if ((0, Ye.l)(ee)) return {
         kind: "active"
       };
-      if (EU(UU)) return {
+      if (De(ee)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (eU = UU.validation) || void 0 === eU ? void 0 : eU.ok) && (UU.validation.failedInGame || !UU.validation.fromRecheck)) return {
+      if (!1 === (null === (Ne = ee.validation) || void 0 === Ne ? void 0 : Ne.ok) && (ee.validation.failedInGame || !ee.validation.fromRecheck)) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === jU) return {
+      if (null === Pe) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const nU = ZU(UU, jU);
-      return !nU && UU.validation.ok ? {
+      const Me = ve(ee, Pe);
+      return !Me && ee.validation.ok ? {
         kind: "active"
-      } : void 0 !== UU.preset ? {
+      } : void 0 !== ee.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: nU ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: Me ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function EU(UU) {
-      return !(0, FU.i)(UU.manifest.apiVersion)
+    function De(ee) {
+      return !(0, qe.i)(ee.manifest.apiVersion)
     }
 
-    function BU(UU) {
-      return AU ??= UU.QG((0, qU.shaderPackTextures)()), AU
+    function Je(ee) {
+      return Re ??= ee.jU((0, Qe.shaderPackTextures)()), Re
     }
 
-    function ZU(UU, jU) {
-      var eU;
-      return (null === (eU = UU.validation) || void 0 === eU ? void 0 : eU.headerVersion) !== BU(jU)
+    function ve(ee, Pe) {
+      var Ne;
+      return (null === (Ne = ee.validation) || void 0 === Ne ? void 0 : Ne.headerVersion) !== Je(Pe)
     }
 
-    function rU(UU) {
-      return aU((async () => {
-        const jU = await (0, wU.e)(!0);
-        (null !== UU || null !== jU && null !== (0, pU.j)(jU)) && IU(jU, UU)
+    function pe(ee) {
+      return ue((async () => {
+        const Pe = await (0, se.f)(!0);
+        (null !== ee || null !== Pe && null !== (0, Ye.m)(Pe)) && ne(Pe, ee)
       }))
     }
 
-    function YU() {
-      return aU((async () => {
-        (0, KU.l)(null)
+    function Ae() {
+      return ue((async () => {
+        (0, te.l)(null)
       }))
     }
 
-    function IU(UU, jU) {
-      null !== UU && XU(UU, jU) && !(0, TU.shaderPackPresetTestStopsForcing)(UU) ? (0, KU.l)(null !== (0, pU.j)(UU) ? "builtIn" : "active") : (0, KU.l)(null)
+    function ne(ee, Pe) {
+      null !== ee && We(ee, Pe) && !(0, le.shaderPackPresetTestStopsForcing)(ee) ? (0, te.l)(null !== (0, Ye.m)(ee) ? "builtIn" : "active") : (0, te.l)(null)
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

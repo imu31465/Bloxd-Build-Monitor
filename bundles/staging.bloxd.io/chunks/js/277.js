@@ -1,177 +1,177 @@
 export const id = 277;
 export const ids = [277, 278];
 export const modules = {
-  38927: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      GemsBought: () => mU
+  38476: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      GemsBought: () => Be
     });
-    var nU = eU(70),
-      FU = eU(1406),
-      OU = eU.n(FU),
-      pU = eU(1527),
-      KU = eU(4880),
-      TU = eU(38931),
-      wU = eU(7146),
-      qU = eU(4297),
-      uU = eU(5134),
-      AU = eU(3321),
-      lU = eU(6209),
-      JU = eU(4828),
-      WU = eU(4710),
-      aU = eU(4702),
-      zU = eU(4714),
-      fU = eU(1435);
-    const tU = (0, nU.forwardRef)((function(UU, jU) {
-        var eU, nU;
+    var Me = Ne(64),
+      qe = Ne(1373),
+      ye = Ne.n(qe),
+      Ye = Ne(1535),
+      te = Ne(4803),
+      le = Ne(38478),
+      se = Ne(7031),
+      Qe = Ne(4217),
+      xe = Ne(5037),
+      Re = Ne(3237),
+      Le = Ne(6147),
+      me = Ne(4757),
+      he = Ne(4628),
+      ue = Ne(4620),
+      He = Ne(4631),
+      Xe = Ne(1411);
+    const de = (0, Me.forwardRef)((function(ee, Pe) {
+        var Ne, Me;
         let {
-          counting: FU
-        } = UU;
-        const OU = null !== (eU = null === (nU = (0, WU.j)(aU.premiumCurrencyWalletStore, !1).data) || void 0 === nU ? void 0 : nU.balance) && void 0 !== eU ? eU : null,
-          pU = (0, zU.n)(zU.e, null !== OU && void 0 !== OU ? OU : 0, FU);
-        return (0, fU.jsx)("div", {
-          ref: jU,
+          counting: qe
+        } = ee;
+        const ye = null !== (Ne = null === (Me = (0, he.i)(ue.premiumCurrencyWalletStore, !1).data) || void 0 === Me ? void 0 : Me.balance) && void 0 !== Ne ? Ne : null,
+          Ye = (0, He.k)(He.b, null !== ye && void 0 !== ye ? ye : 0, qe);
+        return (0, Xe.jsx)("div", {
+          ref: Pe,
           className: "GemsBoughtWallet",
-          children: (0, fU.jsx)(qU.f, {
+          children: (0, Xe.jsx)(Qe.d, {
             className: "PremiumCurrencyAmountBalance",
-            amount: null === OU ? null : pU
+            amount: null === ye ? null : Ye
           })
         })
       })),
-      HU = 520,
-      DU = 220,
-      RU = 100;
+      Ve = 520,
+      Fe = 220,
+      Se = 100;
 
-    function LU(UU, jU) {
-      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+    function Ze(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
       try {
-        const nU = TU.soundManager.play(UU, jU);
-        1 !== eU && nU.rate(eU)
-      } catch (nU) {
-        console.warn("[gems-bought] a sound failed to play", nU)
+        const Me = le.soundManager.play(ee, Pe);
+        1 !== Ne && Me.rate(Ne)
+      } catch (Me) {
+        console.warn("[gems-bought] a sound failed to play", Me)
       }
     }
 
-    function SU(UU) {
-      const jU = UU.getBoundingClientRect();
-      if (0 === jU.width || 0 === jU.height) return !1;
-      for (const eU of document.elementsFromPoint(jU.left + jU.width / 2, jU.top + jU.height / 2))
-        if (null === eU.closest(".GemsBoughtScreen")) {
-          if (UU.contains(eU)) return !0;
-          if (!NU(eU)) return !1
+    function je(ee) {
+      const Pe = ee.getBoundingClientRect();
+      if (0 === Pe.width || 0 === Pe.height) return !1;
+      for (const Ne of document.elementsFromPoint(Pe.left + Pe.width / 2, Pe.top + Pe.height / 2))
+        if (null === Ne.closest(".GemsBoughtScreen")) {
+          if (ee.contains(Ne)) return !0;
+          if (!ze(Ne)) return !1
         } return !1
     }
-    const cU = .9;
+    const Ke = .9;
 
-    function NU(UU) {
-      return !(UU instanceof HTMLImageElement || UU instanceof HTMLCanvasElement || UU instanceof HTMLVideoElement || UU instanceof HTMLIFrameElement || UU instanceof SVGElement) && [null, "::before", "::after"].every((jU => function(UU) {
-        var jU;
-        if ("none" !== UU.backgroundImage) return !1;
-        const eU = null === (jU = /rgba?\(([^)]*)\)/.exec(UU.backgroundColor)) || void 0 === jU ? void 0 : jU[1].split(/[\s,/]+/).filter(Boolean)[3];
-        return "transparent" === UU.backgroundColor || void 0 !== eU && Number(eU) < cU
-      }(getComputedStyle(UU, jU))))
+    function ze(ee) {
+      return !(ee instanceof HTMLImageElement || ee instanceof HTMLCanvasElement || ee instanceof HTMLVideoElement || ee instanceof HTMLIFrameElement || ee instanceof SVGElement) && [null, "::before", "::after"].every((Pe => function(ee) {
+        var Pe;
+        if ("none" !== ee.backgroundImage) return !1;
+        const Ne = null === (Pe = /rgba?\(([^)]*)\)/.exec(ee.backgroundColor)) || void 0 === Pe ? void 0 : Pe[1].split(/[\s,/]+/).filter(Boolean)[3];
+        return "transparent" === ee.backgroundColor || void 0 !== Ne && Number(Ne) < Ke
+      }(getComputedStyle(ee, Pe))))
     }
 
-    function XU(UU) {
+    function We(ee) {
       let {
-        flight: jU,
-        count: eU,
-        total: FU,
-        endAfterMs: OU = RU,
-        takeHeld: pU,
-        onDone: KU
-      } = UU;
-      const TU = (0, nU.useRef)([]),
-        wU = (0, nU.useRef)(KU);
-      wU.current = KU;
-      const uU = (0, nU.useRef)(pU);
-      uU.current = pU;
-      const AU = (0, nU.useRef)(null);
-      return (0, nU.useEffect)((() => {
-        if (null === jU) return;
+        flight: Pe,
+        count: Ne,
+        total: qe,
+        endAfterMs: ye = Se,
+        takeHeld: Ye,
+        onDone: te
+      } = ee;
+      const le = (0, Me.useRef)([]),
+        se = (0, Me.useRef)(te);
+      se.current = te;
+      const xe = (0, Me.useRef)(Ye);
+      xe.current = Ye;
+      const Re = (0, Me.useRef)(null);
+      return (0, Me.useEffect)((() => {
+        if (null === Pe) return;
         const {
-          landing: UU,
-          fromX: nU,
-          fromY: pU
-        } = jU, KU = UU.getBoundingClientRect(), qU = KU.left + KU.width / 2, lU = KU.top + KU.height / 2, JU = null === AU.current;
-        AU.current ??= uU.current();
-        const WU = AU.current > 0 ? AU.current : FU,
-          aU = Math.floor(WU / eU);
-        let fU, tU = WU;
-        zU.g.addInFlight(zU.e, JU ? WU - AU.current : WU);
-        const RU = TU.current.slice(0, eU).map(((jU, FU) => {
-          const KU = (120 * FU / Math.max(1, eU - 1) - 150) * Math.PI / 180,
-            TU = 70 + 37 * FU % 41,
-            uU = nU + Math.cos(KU) * TU,
-            AU = pU + Math.sin(KU) * TU,
-            JU = FU === eU - 1,
-            WU = jU.animate([{
-              transform: `translate(${nU}px, ${pU}px) scale(0.6)`,
+          landing: ee,
+          fromX: Me,
+          fromY: Ye
+        } = Pe, te = ee.getBoundingClientRect(), Qe = te.left + te.width / 2, Le = te.top + te.height / 2, me = null === Re.current;
+        Re.current ??= xe.current();
+        const he = Re.current > 0 ? Re.current : qe,
+          ue = Math.floor(he / Ne);
+        let Xe, de = he;
+        He.f.addInFlight(He.b, me ? he - Re.current : he);
+        const Se = le.current.slice(0, Ne).map(((Pe, qe) => {
+          const te = (120 * qe / Math.max(1, Ne - 1) - 150) * Math.PI / 180,
+            le = 70 + 37 * qe % 41,
+            xe = Me + Math.cos(te) * le,
+            Re = Ye + Math.sin(te) * le,
+            me = qe === Ne - 1,
+            he = Pe.animate([{
+              transform: `translate(${Me}px, ${Ye}px) scale(0.6)`,
               opacity: 0,
               easing: "ease-out"
             }, {
-              transform: `translate(${uU}px, ${AU}px) scale(1.15)`,
+              transform: `translate(${xe}px, ${Re}px) scale(1.15)`,
               opacity: 1,
               offset: .18,
               easing: "ease-out"
             }, {
-              transform: `translate(${uU}px, ${AU+4}px) scale(1)`,
+              transform: `translate(${xe}px, ${Re+4}px) scale(1)`,
               opacity: 1,
               offset: .4,
               easing: "cubic-bezier(0.55, 0, 1, 0.45)"
             }, {
-              transform: `translate(${qU}px, ${lU}px) scale(0.55)`,
+              transform: `translate(${Qe}px, ${Le}px) scale(0.55)`,
               opacity: 1
             }], {
-              duration: HU,
-              delay: eU > 1 ? DU * FU / (eU - 1) : 0,
+              duration: Ve,
+              delay: Ne > 1 ? Fe * qe / (Ne - 1) : 0,
               fill: "both"
             });
-          return WU.onfinish = () => {
-            jU.style.visibility = "hidden";
-            const nU = JU ? tU : aU;
-            tU -= nU, zU.g.addInFlight(zU.e, -nU), UU.animate([{
-              scale: JU ? "1.22" : "1.12"
+          return he.onfinish = () => {
+            Pe.style.visibility = "hidden";
+            const Me = me ? de : ue;
+            de -= Me, He.f.addInFlight(He.b, -Me), ee.animate([{
+              scale: me ? "1.22" : "1.12"
             }, {
               scale: "1"
             }], {
-              duration: JU ? 380 : 140,
+              duration: me ? 380 : 140,
               easing: "ease-out"
-            }), LU(JU ? "rpgHandleCoins1" : "pickUp", JU ? .45 : .3, JU ? 1 : 1 + .5 * FU / Math.max(1, eU - 1)), JU && (fU = setTimeout((() => {
-              wU.current()
-            }), OU))
-          }, WU
+            }), Ze(me ? "rpgHandleCoins1" : "pickUp", me ? .45 : .3, me ? 1 : 1 + .5 * qe / Math.max(1, Ne - 1)), me && (Xe = setTimeout((() => {
+              se.current()
+            }), ye))
+          }, he
         }));
         return () => {
-          clearTimeout(fU);
-          for (const UU of RU) UU.onfinish = null, UU.cancel();
-          zU.g.addInFlight(zU.e, -tU)
+          clearTimeout(Xe);
+          for (const ee of Se) ee.onfinish = null, ee.cancel();
+          He.f.addInFlight(He.b, -de)
         }
-      }), [jU, eU, FU, OU]), (0, fU.jsx)(fU.Fragment, {
+      }), [Pe, Ne, qe, ye]), (0, Xe.jsx)(Xe.Fragment, {
         children: Array.from({
-          length: eU
-        }, ((UU, jU) => (0, fU.jsx)("div", {
-          ref: UU => {
-            TU.current[jU] = UU
+          length: Ne
+        }, ((ee, Pe) => (0, Xe.jsx)("div", {
+          ref: ee => {
+            le.current[Pe] = ee
           },
           className: "GemsBoughtFlyingGem",
-          children: (0, fU.jsx)(qU.h, {})
-        }, jU)))
+          children: (0, Xe.jsx)(Qe.h, {})
+        }, Pe)))
       })
     }
-    var oU = eU(4820);
-    const EU = 2600,
-      BU = 1900,
-      ZU = 260,
-      rU = 600,
-      YU = 600,
-      IU = 600,
-      GU = new Set(["Escape", "Enter", " "]),
-      hU = 240,
-      VU = 250,
-      yU = 580,
-      iU = 920,
-      gU = 1200,
-      QU = [
+    var ke = Ne(4748);
+    const De = 2600,
+      Je = 1900,
+      ve = 260,
+      pe = 600,
+      Ae = 600,
+      ne = 600,
+      Ue = new Set(["Escape", "Enter", " "]),
+      we = 240,
+      Ee = 250,
+      Te = 580,
+      oe = 920,
+      ge = 1200,
+      Ge = [
         [-90, 1],
         [-150, .9],
         [-30, .9],
@@ -189,7 +189,7 @@ export const modules = {
         [15, .8],
         [-90, .5]
       ],
-      CU = [{
+      re = [{
         shards: 6,
         reach: .8,
         stampFrom: 1.4,
@@ -233,362 +233,363 @@ export const modules = {
         walletGems: 10
       }];
 
-    function mU(UU) {
-      var jU;
+    function Be(ee) {
+      var Pe;
       let {
-        bought: eU
-      } = UU;
+        bought: Ne
+      } = ee;
       const {
-        t: FU
-      } = (0, pU.P)(), [WU, aU] = (0, nU.useState)("load"), [HU, DU] = (0, nU.useState)(null), [RU, cU] = (0, nU.useState)(!1), [NU] = (0, nU.useState)(KU.b), mU = (0, nU.useRef)(null), kU = (0, nU.useRef)(null), sU = (0, nU.useRef)(WU);
-      sU.current = WU;
-      const bU = null !== (jU = CU[eU.tier]) && void 0 !== jU ? jU : CU[0],
-        MU = AU.e[eU.tier],
-        xU = eU.bonus > 0 && null !== eU.bonusTrack,
-        [vU, PU] = (0, nU.useState)(NU);
-      (0, lU.g)(vU ? "unseen" : null), (0, nU.useEffect)((() => {
-        const UU = setTimeout((() => {
-          PU(!0)
-        }), VU + 100);
+        t: qe
+      } = (0, Ye.D)(), [he, ue] = (0, Me.useState)("load"), [Ve, Fe] = (0, Me.useState)(null), [Se, Ke] = (0, Me.useState)(!1), [ze] = (0, Me.useState)(te.b), Be = (0, Me.useRef)(null), Ce = (0, Me.useRef)(null), fe = (0, Me.useRef)(he);
+      fe.current = he;
+      const Ie = null !== (Pe = re[Ne.tier]) && void 0 !== Pe ? Pe : re[0],
+        ie = Re.b[Ne.tier],
+        Oe = Ne.bonus > 0 && null !== Ne.bonusTrack,
+        [ce, ae] = (0, Me.useState)(ze);
+      (0, Le.h)(ce ? "unseen" : null), (0, Me.useEffect)((() => {
+        const ee = setTimeout((() => {
+          ae(!0)
+        }), Ee + 100);
         return () => {
-          clearTimeout(UU)
+          clearTimeout(ee)
         }
       }), []);
-      const dU = !NU && void 0 !== eU.heldInWallet,
-        Uj = (0, nU.useRef)(null),
-        [jj, ej] = (0, nU.useState)(!1);
+      const be = !ze && void 0 !== Ne.heldInWallet,
+        eP = (0, Me.useRef)(null),
+        [PP, NP] = (0, Me.useState)(!1);
 
-      function nj() {
-        var UU;
-        let jU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if ("show" !== sU.current) return;
-        const eU = dU ? function() {
-          for (const UU of zU.g.getLandings(zU.e))
-            if (SU(UU)) return UU;
+      function MP() {
+        var ee;
+        let Pe = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if ("show" !== fe.current) return;
+        const Ne = be ? function() {
+          for (const ee of He.f.getLandings(He.b))
+            if (je(ee)) return ee;
           return null
         }() : null;
-        if (dU && null === eU && null === Uj.current && !jU) return cU(!0), void setTimeout((() => {
-          pj.current(!0)
+        if (be && null === Ne && null === eP.current && !Pe) return Ke(!0), void setTimeout((() => {
+          YP.current(!0)
         }));
-        const nU = null !== eU && void 0 !== eU ? eU : dU ? Uj.current : null,
-          FU = null === (UU = mU.current) || void 0 === UU ? void 0 : UU.getBoundingClientRect();
-        null !== nU && void 0 !== FU ? (ej(null === eU), DU({
-          landing: nU,
-          fromX: FU.left + FU.width / 2,
-          fromY: FU.top + FU.height / 2
-        }), aU("fly")) : aU("exit")
+        const Me = null !== Ne && void 0 !== Ne ? Ne : be ? eP.current : null,
+          qe = null === (ee = Be.current) || void 0 === ee ? void 0 : ee.getBoundingClientRect();
+        null !== Me && void 0 !== qe ? (NP(null === Ne), Fe({
+          landing: Me,
+          fromX: qe.left + qe.width / 2,
+          fromY: qe.top + qe.height / 2
+        }), ue("fly")) : ue("exit")
       }
 
-      function Fj() {
-        const UU = kU.current;
-        "fly" === sU.current ? (0, JU.f)(eU) : "show" === sU.current && null !== UU && performance.now() - UU >= IU && nj()
+      function qP() {
+        const ee = Ce.current;
+        "fly" === fe.current ? (0, me.f)(Ne) : "show" === fe.current && null !== ee && performance.now() - ee >= ne && MP()
       }
-      const Oj = (0, nU.useRef)(Fj);
-      Oj.current = Fj;
-      const pj = (0, nU.useRef)(nj);
-      pj.current = nj, (0, nU.useEffect)((() => {
-        const UU = document.activeElement;
-        UU instanceof HTMLElement && !UU.matches("input, textarea, [contenteditable]") && UU.blur();
-        const jU = UU => {
-          (GU.has(UU.key) || "Tab" === UU.key) && (UU.preventDefault(), UU.stopImmediatePropagation(), GU.has(UU.key) && !UU.repeat && Oj.current())
+      const yP = (0, Me.useRef)(qP);
+      yP.current = qP;
+      const YP = (0, Me.useRef)(MP);
+      YP.current = MP, (0, Me.useEffect)((() => {
+        const ee = document.activeElement;
+        ee instanceof HTMLElement && !ee.matches("input, textarea, [contenteditable]") && ee.blur();
+        const Pe = ee => {
+          (Ue.has(ee.key) || "Tab" === ee.key) && (ee.preventDefault(), ee.stopImmediatePropagation(), Ue.has(ee.key) && !ee.repeat && yP.current())
         };
-        return window.addEventListener("keydown", jU, {
+        return window.addEventListener("keydown", Pe, {
           capture: !0
         }), () => {
-          window.removeEventListener("keydown", jU, {
+          window.removeEventListener("keydown", Pe, {
             capture: !0
           })
         }
       }), []);
-      const [Kj, Tj] = (0, nU.useState)(!1);
-      (0, nU.useEffect)((() => {
-        let UU = !0;
-        const jU = () => {
-            UU && Tj(!0)
+      const [tP, lP] = (0, Me.useState)(!1);
+      (0, Me.useEffect)((() => {
+        let ee = !0;
+        const Pe = () => {
+            ee && lP(!0)
           },
-          eU = setTimeout(jU, YU),
-          nU = mU.current;
-        nU && nU.decode().then(jU, jU);
-        for (const FU of oU.d) TU.soundManager.preload(FU);
+          Ne = setTimeout(Pe, Ae),
+          Me = Be.current;
+        Me && Me.decode().then(Pe, Pe);
+        for (const qe of ke.e) le.soundManager.preload(qe);
         return () => {
-          UU = !1, clearTimeout(eU)
+          ee = !1, clearTimeout(Ne)
         }
-      }), []), (0, nU.useEffect)((() => {
-        Kj && vU && aU((UU => "load" === UU ? "show" : UU))
-      }), [Kj, vU]), (0, nU.useEffect)((() => {
-        if ("show" === WU) {
-          kU.current = performance.now();
-          const UU = [setTimeout((() => {
-            LU(bU.sting, .7)
-          }), hU), setTimeout((() => {
-            LU("exp_collect", .4)
-          }), yU), setTimeout((() => {
-            cU(!0)
-          }), gU), setTimeout((() => {
-            xU && LU("harp_pling", .35)
-          }), iU), setTimeout((() => {
-            dU && pj.current()
-          }), BU), setTimeout((() => {
-            aU("exit")
-          }), EU)];
+      }), []), (0, Me.useEffect)((() => {
+        tP && ce && ue((ee => "load" === ee ? "show" : ee))
+      }), [tP, ce]), (0, Me.useEffect)((() => {
+        if ("show" === he) {
+          Ce.current = performance.now();
+          const ee = [setTimeout((() => {
+            Ze(Ie.sting, .7)
+          }), we), setTimeout((() => {
+            Ze("exp_collect", .4)
+          }), Te), setTimeout((() => {
+            Ke(!0)
+          }), ge), setTimeout((() => {
+            Oe && Ze("harp_pling", .35)
+          }), oe), setTimeout((() => {
+            be && YP.current()
+          }), Je), setTimeout((() => {
+            ue("exit")
+          }), De)];
           return () => {
-            for (const jU of UU) clearTimeout(jU)
+            for (const Pe of ee) clearTimeout(Pe)
           }
         }
-        if ("exit" === WU) {
-          const UU = setTimeout((() => {
-            (0, JU.f)(eU)
-          }), NU ? 0 : ZU);
+        if ("exit" === he) {
+          const ee = setTimeout((() => {
+            (0, me.f)(Ne)
+          }), ze ? 0 : ve);
           return () => {
-            clearTimeout(UU)
+            clearTimeout(ee)
           }
         }
-      }), [WU, bU, xU, eU, NU, dU]);
-      const wj = eU.amount + eU.bonus;
-      return (0, fU.jsx)(wU.d, {
+      }), [he, Ie, Oe, Ne, ze, be]);
+      const sP = Ne.amount + Ne.bonus;
+      return (0, Xe.jsx)(se.c, {
         className: "GemsBoughtScreen",
-        close: Fj,
+        close: qP,
         togglePointerLock: !0,
         forcePointerUnlock: !0,
         globallyUniqueKey: "gemsBought",
         closeOnPressBackground: !1,
         escDoesExit: !1,
-        children: (0, fU.jsxs)("div", {
-          className: OU()("GemsBought", `GemsBought_${WU}`, `GemsBought_tier${eU.tier}`, {
-            GemsBoughtBig: bU.big,
-            GemsBoughtOwnWallet: jj
+        children: (0, Xe.jsxs)("div", {
+          className: ye()("GemsBought", `GemsBought_${he}`, `GemsBought_tier${Ne.tier}`, {
+            GemsBoughtBig: Ie.big,
+            GemsBoughtOwnWallet: PP
           }),
           style: {
-            "--reachScale": bU.reach,
-            "--stampFrom": bU.stampFrom
+            "--reachScale": Ie.reach,
+            "--stampFrom": Ie.stampFrom
           },
           role: "dialog",
           "aria-modal": "true",
-          "aria-label": FU("gemsBought:label", {
-            amount: wj.toLocaleString()
+          "aria-label": qe("gemsBought:label", {
+            amount: sP.toLocaleString()
           }),
-          children: [(0, fU.jsx)("div", {
+          children: [(0, Xe.jsx)("div", {
             className: "GemsBoughtBackdrop",
-            onAnimationEnd: UU => {
-              UU.target === UU.currentTarget && PU(!0)
+            onAnimationEnd: ee => {
+              ee.target === ee.currentTarget && ae(!0)
             }
-          }), (0, fU.jsxs)("div", {
+          }), (0, Xe.jsxs)("div", {
             className: "GemsBoughtStage",
-            children: [(0, fU.jsx)("div", {
+            children: [(0, Xe.jsx)("div", {
               className: "GemsBoughtRays"
-            }), (0, fU.jsx)("div", {
+            }), (0, Xe.jsx)("div", {
               className: "GemsBoughtGlow"
-            }), (0, fU.jsx)("div", {
+            }), (0, Xe.jsx)("div", {
               className: "GemsBoughtRing"
-            }), bU.big && (0, fU.jsx)("div", {
+            }), Ie.big && (0, Xe.jsx)("div", {
               className: "GemsBoughtRing GemsBoughtRingSecond"
-            }), (0, fU.jsx)("div", {
+            }), (0, Xe.jsx)("div", {
               className: "GemsBoughtShards",
-              children: QU.slice(0, bU.shards).map(((UU, jU) => {
-                let [eU, nU] = UU;
-                return (0, fU.jsx)("div", {
+              children: Ge.slice(0, Ie.shards).map(((ee, Pe) => {
+                let [Ne, Me] = ee;
+                return (0, Xe.jsx)("div", {
                   className: "GemsBoughtShard",
                   style: {
-                    "--angle": `${eU}deg`,
-                    "--reach": nU,
-                    "--delay": jU % 4 * 25 + "ms"
+                    "--angle": `${Ne}deg`,
+                    "--reach": Me,
+                    "--delay": Pe % 4 * 25 + "ms"
                   },
-                  children: (0, fU.jsx)(qU.h, {})
-                }, jU)
+                  children: (0, Xe.jsx)(Qe.h, {})
+                }, Pe)
               }))
-            }), (0, fU.jsx)("div", {
+            }), (0, Xe.jsx)("div", {
               className: "GemsBoughtPileDrop",
-              children: (0, fU.jsx)("img", {
-                ref: mU,
+              children: (0, Xe.jsx)("img", {
+                ref: Be,
                 className: "GemsBoughtPile",
-                src: MU,
+                src: ie,
                 alt: "",
                 draggable: !1
               })
             })]
-          }), (0, fU.jsxs)("div", {
+          }), (0, Xe.jsxs)("div", {
             className: "GemsBoughtText",
-            children: [(0, fU.jsx)("div", {
+            children: [(0, Xe.jsx)("div", {
               className: "GemsBoughtTitle SmallTextBold",
-              children: FU("gemsBought:title")
-            }), (0, fU.jsxs)("div", {
+              children: qe("gemsBought:title")
+            }), (0, Xe.jsxs)("div", {
               className: "GemsBoughtAmount",
-              children: [(0, fU.jsx)("div", {
+              children: [(0, Xe.jsx)("div", {
                 className: "GemsBoughtAmountFlash"
-              }), (0, fU.jsx)(qU.h, {}), (0, fU.jsx)("span", {
-                children: eU.amount.toLocaleString()
+              }), (0, Xe.jsx)(Qe.h, {}), (0, Xe.jsx)("span", {
+                children: Ne.amount.toLocaleString()
               })]
-            }), (0, fU.jsx)("div", {
+            }), (0, Xe.jsx)("div", {
               className: "GemsBoughtName SmallTextBold",
-              children: FU("gemsBought:superGems")
-            }), xU && (0, fU.jsx)("div", {
+              children: qe("gemsBought:superGems")
+            }), Oe && (0, Xe.jsx)("div", {
               className: "GemsBoughtBonus",
-              children: (0, fU.jsx)(uU.b, {
-                track: eU.bonusTrack,
+              children: (0, Xe.jsx)(xe.d, {
+                track: Ne.bonusTrack,
                 compact: !0,
-                kicker: FU("seasonPass:title"),
-                name: FU("superGemBonuses:bonus", {
-                  bonus: eU.bonus.toLocaleString()
+                kicker: qe("seasonPass:title"),
+                name: qe("superGemBonuses:bonus", {
+                  bonus: Ne.bonus.toLocaleString()
                 })
               })
             })]
-          }), dU && (RU || null !== HU) && (0, fU.jsxs)(fU.Fragment, {
-            children: [(0, fU.jsx)(tU, {
-              ref: Uj,
-              counting: jj
-            }), (0, fU.jsx)(XU, {
-              flight: HU,
-              count: bU.walletGems,
-              total: wj,
-              endAfterMs: jj ? rU : void 0,
-              takeHeld: () => (0, JU.z)(eU),
+          }), be && (Se || null !== Ve) && (0, Xe.jsxs)(Xe.Fragment, {
+            children: [(0, Xe.jsx)(de, {
+              ref: eP,
+              counting: PP
+            }), (0, Xe.jsx)(We, {
+              flight: Ve,
+              count: Ie.walletGems,
+              total: sP,
+              endAfterMs: PP ? pe : void 0,
+              takeHeld: () => (0, me.F)(Ne),
               onDone: () => {
-                jj ? aU("exit") : (0, JU.f)(eU)
+                PP ? ue("exit") : (0, me.f)(Ne)
               }
             })]
-          }), (0, fU.jsx)("button", {
+          }), (0, Xe.jsx)("button", {
             type: "button",
             className: "GemsBoughtTap",
             "data-pad-default-focus": !0,
-            "aria-label": FU("gemsBought:tapToContinue"),
-            onClick: Fj
+            "aria-label": qe("gemsBought:tapToContinue"),
+            onClick: qP
           })]
         })
       })
     }
   },
-  38943: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => FU
+  38488: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => qe
     });
-    var nU = eU(3454);
+    var Me = Ne(3377);
 
-    function FU(UU) {
-      return UU === (0, nU.h)().WG ? (0, nU.h)().rG : UU
+    function qe(ee) {
+      return ee === (0, Me.g)().Cp ? (0, Me.g)().Ip : ee
     }
   },
-  38931: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      soundManager: () => XU,
-      soundVolumes: () => SU
+  38478: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      soundManager: () => ke,
+      soundVolumes: () => Ke
     });
-    var nU = eU(13544),
-      FU = eU(938),
-      OU = eU(8051),
-      pU = eU(13538),
-      KU = eU(38939),
-      TU = eU(38993),
-      wU = eU(38943),
-      qU = eU(486),
-      uU = eU.n(qU),
-      AU = eU(3454),
-      lU = eU(38984),
-      JU = eU(22),
-      WU = eU(15),
-      aU = eU(38947),
-      zU = eU(38949),
-      fU = eU(38957),
-      tU = eU(38959),
-      HU = eU(38969),
-      DU = eU(38974),
-      RU = eU(38980);
-    const LU = new Set(["note"]),
-      SU = {
+    var Me = Ne(13351),
+      qe = Ne(923),
+      ye = Ne(7918),
+      Ye = Ne(13347),
+      te = Ne(38486),
+      le = Ne(38541),
+      se = Ne(38488),
+      Qe = Ne(468),
+      xe = Ne.n(Qe),
+      Re = Ne(3377),
+      Le = Ne(38536),
+      me = Ne(29),
+      he = Ne(23),
+      ue = Ne(38493),
+      He = Ne(38495),
+      Xe = Ne(38500),
+      de = Ne(38505),
+      Ve = Ne(38507),
+      Fe = Ne(38517),
+      Se = Ne(38526),
+      Ze = Ne(38529);
+    const je = new Set(["note"]),
+      Ke = {
         gunHeadshot: .96,
         bulletShellBounce: .18,
         firstPersonReload: .24,
         thirdPersonReload: .08,
         gunShot: .4
       };
-    const cU = {
-      stop: () => cU,
-      fade: () => cU,
-      rate: () => cU,
+    const ze = {
+      stop: () => ze,
+      fade: () => ze,
+      rate: () => ze,
       stopsAtOnce: () => !1,
       isAlive: () => !1,
       getDurationMs: () => 0,
       getVolume: () => 0,
       getRelativeVolume: () => 0,
-      setRelativeVolume: () => cU,
-      setPannerAttr: () => cU,
-      setPosition: () => cU,
-      setMuffle: () => cU
+      setRelativeVolume: () => ze,
+      setPannerAttr: () => ze,
+      setPosition: () => ze,
+      setMuffle: () => ze
     };
-    class NU {
-      constructor(UU, jU) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new TU.e, this._volumeMultiplier.setMultiplierType("globalVolume", jU), this._howl = (0, KU.countDecodesAs)(new OU.Howl({
-          src: [...(0, nU.r)(UU).src],
+    class We {
+      constructor(ee, Pe) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new le.g, this._volumeMultiplier.setMultiplierType("globalVolume", Pe), this._howl = (0, te.countDecodesAs)(new ye.Howl({
+          src: [...(0, Me.q)(ee).src],
           pool: 15
         }), "sound"), this._howl.once("loaderror", (() => {
           this._loadFailed = !0
         }))
       }
       play() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const jU = this._howl.play(pU.b);
-        UU && this._howl.loop(!0, jU);
-        let eU = 1;
-        (0, pU.c)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), jU);
-        const nU = {
+        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const Pe = this._howl.play(Ye.d);
+        ee && this._howl.loop(!0, Pe);
+        let Ne = 1;
+        (0, Ye.f)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), Pe);
+        const Me = {
           stop: () => {
-            var UU;
-            return null === (UU = this.liveHowl()) || void 0 === UU || UU.stop(jU), nU
+            var ee;
+            return null === (ee = this.liveHowl()) || void 0 === ee || ee.stop(Pe), Me
           },
-          fade: (UU, eU, FU) => {
-            var OU;
-            return null === (OU = this.liveHowl()) || void 0 === OU || OU.fade(UU, eU, FU, jU), nU
+          fade: (ee, Ne, qe) => {
+            var ye;
+            return null === (ye = this.liveHowl()) || void 0 === ye || ye.fade(ee, Ne, qe, Pe), Me
           },
-          rate: UU => {
-            var eU;
-            return null === (eU = this.liveHowl()) || void 0 === eU || eU.rate(UU, jU), nU
+          rate: ee => {
+            var Ne;
+            return null === (Ne = this.liveHowl()) || void 0 === Ne || Ne.rate(ee, Pe), Me
           },
-          stopsAtOnce: () => this._howl.playing(jU) && !this._howl._playLock,
+          stopsAtOnce: () => this._howl.playing(Pe) && !this._howl._playLock,
           isAlive: () => {
-            const UU = this._howl._soundById(jU);
-            return !this._loadFailed && !!UU && !UU._ended
+            const ee = this._howl._soundById(Pe);
+            return !this._loadFailed && !!ee && !ee._ended
           },
-          getDurationMs: () => this._howl._soundById(jU) ? 1e3 * this._howl.duration(jU) / this._howl.rate(jU) : 0,
-          getVolume: () => eU * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => eU,
-          setRelativeVolume: UU => {
-            if (UU > 1) throw new Error("Volume should be <= 1");
-            eU = WU.e.get("soundOnFromAd") ? UU : 0;
-            const FU = this.liveHowl();
-            return FU && (0, pU.c)(FU, Math.min(1, eU * this._volumeMultiplier.getTotalMultipliedVal()), jU), nU
+          getDurationMs: () => this._howl._soundById(Pe) ? 1e3 * this._howl.duration(Pe) / this._howl.rate(Pe) : 0,
+          getVolume: () => Ne * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => Ne,
+          setRelativeVolume: ee => {
+            if (ee > 1) throw new Error("Volume should be <= 1");
+            Ne = he.d.get("soundOnFromAd") ? ee : 0;
+            const qe = this.liveHowl();
+            return qe && (0, Ye.f)(qe, Math.min(1, Ne * this._volumeMultiplier.getTotalMultipliedVal()), Pe), Me
           },
-          setPannerAttr: UU => {
+          setPannerAttr: ee => {
             let {
-              coneInnerAngle: eU,
-              coneOuterAngle: FU = 360,
-              coneOuterGain: OU,
-              distanceModel: pU,
-              maxDistance: KU,
-              panningModel: TU,
-              refDistance: wU,
-              rolloffFactor: qU
-            } = UU;
+              coneInnerAngle: Ne,
+              coneOuterAngle: qe = 360,
+              coneOuterGain: ye,
+              distanceModel: Ye,
+              maxDistance: te,
+              panningModel: le,
+              refDistance: se,
+              rolloffFactor: Qe
+            } = ee;
             return this._setPannerAttr({
-              id: jU,
-              coneInnerAngle: eU,
-              coneOuterAngle: FU,
-              coneOuterGain: OU,
-              distanceModel: pU,
-              maxDistance: KU,
-              panningModel: TU,
-              refDistance: wU,
-              rolloffFactor: qU
-            }), nU
+              id: Pe,
+              coneInnerAngle: Ne,
+              coneOuterAngle: qe,
+              coneOuterGain: ye,
+              distanceModel: Ye,
+              maxDistance: te,
+              panningModel: le,
+              refDistance: se,
+              rolloffFactor: Qe
+            }), Me
           },
-          setPosition: UU => {
-            var eU;
-            return null === (eU = this.liveHowl()) || void 0 === eU || eU.pos(UU[2], UU[1], UU[0], jU), nU
+          setPosition: ee => {
+            var Ne;
+            return null === (Ne = this.liveHowl()) || void 0 === Ne || Ne.pos(ee[2], ee[1], ee[0], Pe), Me
           },
-          setMuffle: UU => {
-            const eU = this.liveHowl();
-            return eU && (0, RU.c)(eU, jU, UU), nU
+          setMuffle: ee => {
+            const Ne = this.liveHowl();
+            return Ne && (0, Ze.c)(Ne, Pe, ee), Me
           }
         };
-        return nU
+        return Me
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -597,143 +598,143 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, pU.f)(this._howl, (() => {
+        (0, Ye.i)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(UU) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", UU), this._howl.volume(UU)
+      setGlobalVolume(ee) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", ee), this._howl.volume(ee)
       }
-      _setPannerAttr(UU) {
+      _setPannerAttr(ee) {
         let {
-          id: jU,
-          coneInnerAngle: eU = 360,
-          coneOuterAngle: nU = 360,
-          coneOuterGain: FU = 0,
-          distanceModel: OU = "inverse",
-          maxDistance: pU = 1e3,
-          panningModel: KU = "HRTF",
-          refDistance: TU = lU.e,
-          rolloffFactor: wU = 1
-        } = UU;
-        const qU = this.liveHowl();
-        if (null === qU) return;
-        qU.pannerAttr({
-          coneOuterAngle: nU
-        }, jU);
-        const uU = {
-          coneInnerAngle: eU,
-          coneOuterAngle: nU,
-          coneOuterGain: FU,
-          distanceModel: OU,
-          maxDistance: pU,
-          panningModel: KU,
-          refDistance: TU,
-          rolloffFactor: wU
+          id: Pe,
+          coneInnerAngle: Ne = 360,
+          coneOuterAngle: Me = 360,
+          coneOuterGain: qe = 0,
+          distanceModel: ye = "inverse",
+          maxDistance: Ye = 1e3,
+          panningModel: te = "HRTF",
+          refDistance: le = Le.f,
+          rolloffFactor: se = 1
+        } = ee;
+        const Qe = this.liveHowl();
+        if (null === Qe) return;
+        Qe.pannerAttr({
+          coneOuterAngle: Me
+        }, Pe);
+        const xe = {
+          coneInnerAngle: Ne,
+          coneOuterAngle: Me,
+          coneOuterGain: qe,
+          distanceModel: ye,
+          maxDistance: Ye,
+          panningModel: te,
+          refDistance: le,
+          rolloffFactor: se
         };
-        qU.pannerAttr(uU, jU)
+        Qe.pannerAttr(xe, Pe)
       }
     }
-    const XU = new class {
+    const ke = new class {
       constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new aU.d, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, JU.m.subscribe("appManagerUpdated|soundVolume", (UU => {
-          const jU = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const eU of jU) eU.setGlobalVolume(UU)
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new ue.e, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, me.l.subscribe("appManagerUpdated|soundVolume", (ee => {
+          const Pe = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const Ne of Pe) Ne.setGlobalVolume(ee)
         }))
       }
-      play(UU, jU) {
-        var eU;
-        let OU, pU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (eU = (0, AU.h)()) || void 0 === eU ? void 0 : eU.rG,
-          KU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : lU.d,
-          TU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : lU.e,
-          qU = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var JU;
-        (0, AU.h)() ? OU = !!Array.isArray(pU) || (0, wU.b)(pU) !== (null === (JU = (0, AU.h)()) || void 0 === JU ? void 0 : JU.rG): OU = !1;
-        const WU = (0, nU.j)(UU),
-          zU = this.loadSound(OU ? this.spatialSounds : this.stereoSounds, UU);
-        if (!OU) {
-          const UU = zU.play(qU);
-          return UU.setRelativeVolume(jU), UU
+      play(ee, Pe) {
+        var Ne;
+        let ye, Ye = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (Ne = (0, Re.g)()) || void 0 === Ne ? void 0 : Ne.Ip,
+          te = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Le.d,
+          le = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Le.f,
+          Qe = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var me;
+        (0, Re.g)() ? ye = !!Array.isArray(Ye) || (0, se.d)(Ye) !== (null === (me = (0, Re.g)()) || void 0 === me ? void 0 : me.Ip): ye = !1;
+        const he = (0, Me.i)(ee),
+          He = this.loadSound(ye ? this.spatialSounds : this.stereoSounds, ee);
+        if (!ye) {
+          const ee = He.play(Qe);
+          return ee.setRelativeVolume(Pe), ee
         }
-        const fU = (0, AU.h)(),
-          tU = Array.isArray(pU) ? pU : fU.OE.jR(pU),
-          HU = fU.OE.jR(fU.rG);
-        if (!tU || uU().sqrDist(tU, HU) > KU * KU) return cU;
-        let RU;
-        if (!qU) {
+        const Xe = (0, Re.g)(),
+          de = Array.isArray(Ye) ? Ye : Xe.pW.oV(Ye),
+          Ve = Xe.pW.oV(Xe.Ip);
+        if (!de || xe().sqrDist(de, Ve) > te * te) return ze;
+        let Fe;
+        if (!Qe) {
           if (!this.spatialVoices.admit({
-              group: LU.has(WU) ? null : (0, aU.h)(UU),
-              loudness: (0, aU.f)(jU, uU().Xq(tU, HU), TU),
+              group: je.has(he) ? null : (0, ue.j)(ee),
+              loudness: (0, ue.h)(Pe, xe().sl(de, Ve), le),
               startMs: performance.now(),
               getDurationMs: () => {
-                var UU, jU;
-                return null !== (UU = null === (jU = RU) || void 0 === jU ? void 0 : jU.getDurationMs()) && void 0 !== UU ? UU : 0
+                var ee, Pe;
+                return null !== (ee = null === (Pe = Fe) || void 0 === Pe ? void 0 : Pe.getDurationMs()) && void 0 !== ee ? ee : 0
               },
               isAlive: () => {
-                var UU, jU;
-                return null !== (UU = null === (jU = RU) || void 0 === jU ? void 0 : jU.isAlive()) && void 0 !== UU && UU
+                var ee, Pe;
+                return null !== (ee = null === (Pe = Fe) || void 0 === Pe ? void 0 : Pe.isAlive()) && void 0 !== ee && ee
               },
               canStop: () => {
-                var UU, jU;
-                return null !== (UU = null === (jU = RU) || void 0 === jU ? void 0 : jU.stopsAtOnce()) && void 0 !== UU && UU
+                var ee, Pe;
+                return null !== (ee = null === (Pe = Fe) || void 0 === Pe ? void 0 : Pe.stopsAtOnce()) && void 0 !== ee && ee
               },
               stop: () => {
-                var UU;
-                null === (UU = RU) || void 0 === UU || UU.stop()
+                var ee;
+                null === (ee = Fe) || void 0 === ee || ee.stop()
               }
-            })) return cU
+            })) return ze
         }
-        return RU = zU.play(qU), RU.setRelativeVolume(jU), RU.setPannerAttr({
-          refDistance: TU
-        }), RU.setPosition([tU[0], tU[1] + FU.g.Tl * FU.g.playerEyeToHeightRatio, tU[2]]), !qU && (0, DU.m)() && (0, DU.i)(WU, UU, tU[0] - HU[0], tU[2] - HU[2]), RU
+        return Fe = He.play(Qe), Fe.setRelativeVolume(Pe), Fe.setPannerAttr({
+          refDistance: le
+        }), Fe.setPosition([de[0], de[1] + qe.d.jL * qe.d.playerEyeToHeightRatio, de[2]]), !Qe && (0, Se.f)() && (0, Se.e)(he, ee, de[0] - Ve[0], de[2] - Ve[2]), Fe
       }
-      preload(UU) {
-        const jU = (0, nU.m)(UU) ? [UU] : (0, nU.t)(UU);
-        if (0 === jU.length) throw new Error(`Invalid sound name ${UU} (no sound has it or starts with it)`);
-        for (const eU of jU) this.loadSound(this.stereoSounds, eU)
+      preload(ee) {
+        const Pe = (0, Me.k)(ee) ? [ee] : (0, Me.s)(ee);
+        if (0 === Pe.length) throw new Error(`Invalid sound name ${ee} (no sound has it or starts with it)`);
+        for (const Ne of Pe) this.loadSound(this.stereoSounds, Ne)
       }
-      preloadAtIdle(UU) {
-        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tU.e;
-        const eU = UU.filter((UU => !this.idlePreloads.has(UU)));
-        for (const FU of eU) this.idlePreloads.add(FU);
-        const nU = this.idlePreloadGeneration;
-        (0, fU.b)(eU, {
-          ...jU,
-          ZU: () => nU !== this.idlePreloadGeneration,
-          fetchFile: UU => {
-            this.idlePreloads.delete(UU);
+      preloadAtIdle(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : de.f;
+        const Ne = ee.filter((ee => !this.idlePreloads.has(ee)));
+        for (const qe of Ne) this.idlePreloads.add(qe);
+        const Me = this.idlePreloadGeneration;
+        (0, Xe.b)(Ne, {
+          ...Pe,
+          fN: () => Me !== this.idlePreloadGeneration,
+          fetchFile: ee => {
+            this.idlePreloads.delete(ee);
             try {
-              return this.preload(UU), Promise.resolve()
-            } catch (jU) {
-              return Promise.reject(jU)
+              return this.preload(ee), Promise.resolve()
+            } catch (Pe) {
+              return Promise.reject(Pe)
             }
           }
         })
       }
-      loadSound(UU, jU) {
-        const eU = UU[jU];
-        if (eU) return eU;
-        const FU = this.makeSound(UU, jU);
-        for (const pU of null !== (OU = (0, nU.q)(jU)) && void 0 !== OU ? OU : []) {
-          var OU;
-          UU[pU] || this.makeSound(UU, pU)
+      loadSound(ee, Pe) {
+        const Ne = ee[Pe];
+        if (Ne) return Ne;
+        const qe = this.makeSound(ee, Pe);
+        for (const Ye of null !== (ye = (0, Me.n)(Pe)) && void 0 !== ye ? ye : []) {
+          var ye;
+          ee[Ye] || this.makeSound(ee, Ye)
         }
-        return FU
+        return qe
       }
-      makeSound(UU, jU) {
-        (0, tU.i)(jU);
-        const eU = new NU(jU, WU.e.get("soundVolume"));
-        return UU[jU] = eU, eU
+      makeSound(ee, Pe) {
+        (0, Ve.b)(Pe);
+        const Ne = new We(Pe, he.d.get("soundVolume"));
+        return ee[Pe] = Ne, Ne
       }
       freeSoundsAfterGame() {
-        (0, HU.d)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, Fe.d)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const UU of [this.stereoSounds, this.spatialSounds])
-          for (const [jU, eU] of Object.entries(UU)) !zU.d.has((0, nU.j)(jU)) && eU.loaded() && (eU.unloadOnceIdle(), delete UU[jU])
+        for (const ee of [this.stereoSounds, this.spatialSounds])
+          for (const [Pe, Ne] of Object.entries(ee)) !He.b.has((0, Me.i)(Pe)) && Ne.loaded() && (Ne.unloadOnceIdle(), delete ee[Pe])
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

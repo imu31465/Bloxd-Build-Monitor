@@ -1,248 +1,248 @@
 export const id = 279;
 export const ids = [278, 279];
 export const modules = {
-  42097: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      GiftOpening: () => pj
+  41666: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      GiftOpening: () => YP
     });
-    var nU = eU(70),
-      FU = eU(1406),
-      OU = eU.n(FU),
-      pU = eU(1527),
-      KU = eU(15),
-      TU = eU(2004),
-      wU = eU(4964),
-      qU = eU(7146),
-      uU = eU(1979),
-      AU = eU(1899),
-      lU = eU(4297),
-      JU = eU(4954),
-      WU = eU(4290),
-      aU = eU(1468),
-      zU = eU(6209),
-      fU = eU(1435);
-    const tU = {
+    var Me = Ne(64),
+      qe = Ne(1373),
+      ye = Ne.n(qe),
+      Ye = Ne(1535),
+      te = Ne(23),
+      le = Ne(1993),
+      se = Ne(4885),
+      Qe = Ne(7031),
+      xe = Ne(1974),
+      Re = Ne(1874),
+      Le = Ne(4217),
+      me = Ne(4875),
+      he = Ne(4205),
+      ue = Ne(1458),
+      He = Ne(6147),
+      Xe = Ne(1411);
+    const de = {
       festive: "\ud83c\udf84 \u26c4 \ud83c\udf81",
       sweater: "\u2744"
     };
 
-    function HU(UU) {
+    function Ve(ee) {
       let {
-        wrap: jU,
-        className: eU,
-        rootRef: nU,
-        bodyRef: FU,
-        lidRef: pU,
-        seamRef: KU
-      } = UU;
-      const TU = tU[jU];
-      return (0, fU.jsxs)("div", {
-        className: OU()("GiftBox", `GiftBoxWrap_${jU}`, eU),
-        ref: nU,
-        children: [(0, fU.jsx)("div", {
+        wrap: Pe,
+        className: Ne,
+        rootRef: Me,
+        bodyRef: qe,
+        lidRef: Ye,
+        seamRef: te
+      } = ee;
+      const le = de[Pe];
+      return (0, Xe.jsxs)("div", {
+        className: ye()("GiftBox", `GiftBoxWrap_${Pe}`, Ne),
+        ref: Me,
+        children: [(0, Xe.jsx)("div", {
           className: "GiftBoxPlinth"
-        }), (0, fU.jsxs)("div", {
+        }), (0, Xe.jsxs)("div", {
           className: "GiftBoxBody",
-          ref: FU,
-          children: [(0, fU.jsxs)("div", {
+          ref: qe,
+          children: [(0, Xe.jsxs)("div", {
             className: "GiftBoxCube",
-            children: [(0, fU.jsxs)("div", {
+            children: [(0, Xe.jsxs)("div", {
               className: "GiftBoxFace GiftBoxFront",
-              children: [TU && (0, fU.jsx)("span", {
+              children: [le && (0, Xe.jsx)("span", {
                 className: "GiftBoxPrint",
-                children: TU
-              }), "blocks" === jU && (0, fU.jsxs)("svg", {
+                children: le
+              }), "blocks" === Pe && (0, Xe.jsxs)("svg", {
                 className: "GiftBoxCracks",
                 viewBox: "0 0 100 80",
                 "aria-hidden": !0,
-                children: [(0, fU.jsx)("polyline", {
+                children: [(0, Xe.jsx)("polyline", {
                   points: "50,0 44,18 56,30 47,48 58,62 52,80"
-                }), (0, fU.jsx)("polyline", {
+                }), (0, Xe.jsx)("polyline", {
                   points: "44,18 24,26 14,44"
-                }), (0, fU.jsx)("polyline", {
+                }), (0, Xe.jsx)("polyline", {
                   points: "56,30 78,36 90,58"
                 })]
               })]
-            }), (0, fU.jsx)("div", {
+            }), (0, Xe.jsx)("div", {
               className: "GiftBoxFace GiftBoxSide"
-            }), (0, fU.jsxs)("div", {
+            }), (0, Xe.jsxs)("div", {
               className: "GiftBoxLid",
-              ref: pU,
-              children: [(0, fU.jsx)("div", {
+              ref: Ye,
+              children: [(0, Xe.jsx)("div", {
                 className: "GiftBoxFace GiftBoxLidFront"
-              }), (0, fU.jsx)("div", {
+              }), (0, Xe.jsx)("div", {
                 className: "GiftBoxFace GiftBoxLidSide"
-              }), (0, fU.jsx)("div", {
+              }), (0, Xe.jsx)("div", {
                 className: "GiftBoxFace GiftBoxLidTop"
-              }), (0, fU.jsxs)("div", {
+              }), (0, Xe.jsxs)("div", {
                 className: "GiftBoxBow",
-                children: [(0, fU.jsx)("div", {
+                children: [(0, Xe.jsx)("div", {
                   className: "GiftBoxBowLoop GiftBoxBowLeft"
-                }), (0, fU.jsx)("div", {
+                }), (0, Xe.jsx)("div", {
                   className: "GiftBoxBowLoop GiftBoxBowRight"
-                }), (0, fU.jsx)("div", {
+                }), (0, Xe.jsx)("div", {
                   className: "GiftBoxBowKnot"
                 })]
               })]
             })]
-          }), (0, fU.jsx)("div", {
+          }), (0, Xe.jsx)("div", {
             className: "GiftBoxSeam",
-            ref: KU
+            ref: te
           })]
         })]
       })
     }
-    var DU = eU(6924),
-      RU = eU(5182),
-      LU = eU(4090);
+    var Fe = Ne(6814),
+      Se = Ne(5072),
+      Ze = Ne(4036);
 
-    function SU(UU, jU) {
-      const [eU] = jU.cosmeticPacks;
-      return void 0 !== eU ? (0, LU.i)(eU) : jU.superDays > 0 ? UU("paymentHistory:superRankDays", {
-        count: jU.superDays
-      }) : jU.hyperDays > 0 ? UU("paymentHistory:hyperRankDays", {
-        count: jU.hyperDays
-      }) : void 0 !== jU.seasonPassLevel ? UU("paymentHistory:seasonPassLevel", {
-        level: jU.seasonPassLevel
-      }) : UU("paymentHistory:premiumCurrency", {
-        count: jU.premiumCurrency
+    function je(ee, Pe) {
+      const [Ne] = Pe.cosmeticPacks;
+      return void 0 !== Ne ? (0, Ze.j)(Ne) : Pe.superDays > 0 ? ee("paymentHistory:superRankDays", {
+        count: Pe.superDays
+      }) : Pe.hyperDays > 0 ? ee("paymentHistory:hyperRankDays", {
+        count: Pe.hyperDays
+      }) : void 0 !== Pe.seasonPassLevel ? ee("paymentHistory:seasonPassLevel", {
+        level: Pe.seasonPassLevel
+      }) : ee("paymentHistory:premiumCurrency", {
+        count: Pe.premiumCurrency
       })
     }
 
-    function cU(UU) {
-      var jU, eU;
+    function Ke(ee) {
+      var Pe, Ne;
       const {
-        t: nU
-      } = (0, pU.P)(), FU = (0, RU.h)(null !== (jU = UU.message) && void 0 !== jU ? jU : "");
-      return null === FU ? null : nU(FU.key, {
-        name: UU.recipientName,
-        tier: null !== (eU = UU.tierLabel) && void 0 !== eU ? eU : ""
+        t: Me
+      } = (0, Ye.D)(), qe = (0, Se.i)(null !== (Pe = ee.message) && void 0 !== Pe ? Pe : "");
+      return null === qe ? null : Me(qe.key, {
+        name: ee.recipientName,
+        tier: null !== (Ne = ee.tierLabel) && void 0 !== Ne ? Ne : ""
       })
     }
 
-    function NU(UU) {
+    function ze(ee) {
       let {
-        gift: jU,
-        shown: eU
-      } = UU;
+        gift: Pe,
+        shown: Ne
+      } = ee;
       const {
-        t: nU
-      } = (0, pU.P)(), FU = cU(jU);
-      return (0, fU.jsxs)("div", {
-        className: OU()("GiftOpeningCard", {
-          GiftOpeningCardShown: eU
+        t: Me
+      } = (0, Ye.D)(), qe = Ke(Pe);
+      return (0, Xe.jsxs)("div", {
+        className: ye()("GiftOpeningCard", {
+          GiftOpeningCardShown: Ne
         }),
-        children: [(0, fU.jsx)("div", {
+        children: [(0, Xe.jsx)("div", {
           className: "GiftOpeningItem SmallTextBold",
-          children: SU(nU, jU.items)
-        }), null !== FU && (0, fU.jsx)("div", {
+          children: je(Me, Pe.items)
+        }), null !== qe && (0, Xe.jsx)("div", {
           className: "GiftOpeningCardMessage SmallTextLight",
-          children: FU
-        }), (0, fU.jsx)("div", {
+          children: qe
+        }), (0, Xe.jsx)("div", {
           className: "GiftOpeningFrom SmallTextLight",
-          children: jU.senderName
+          children: Pe.senderName
         })]
       })
     }
 
-    function XU(UU) {
+    function We(ee) {
       let {
-        gift: jU
-      } = UU;
-      const eU = cU(jU);
-      return null === eU ? null : (0, fU.jsx)("div", {
+        gift: Pe
+      } = ee;
+      const Ne = Ke(Pe);
+      return null === Ne ? null : (0, Xe.jsx)("div", {
         className: "GiftOpeningIntroMessage SmallTextLight",
-        children: `"${eU}"`
+        children: `"${Ne}"`
       })
     }
 
-    function oU(UU) {
+    function ke(ee) {
       let {
-        gift: jU,
-        preview: eU,
-        analyticsValue: nU,
-        onReplay: FU,
-        onClose: OU
-      } = UU;
+        gift: Pe,
+        preview: Ne,
+        analyticsValue: Me,
+        onReplay: qe,
+        onClose: ye
+      } = ee;
       const {
-        t: wU
-      } = (0, pU.P)(), {
-        gameState: qU
-      } = (0, KU.p)(["gameState"]), lU = !eU && jU.items.cosmeticPacks.length > 0 && !(0, KU.h)(qU);
-      return (0, fU.jsxs)("div", {
+        t: se
+      } = (0, Ye.D)(), {
+        gameState: Qe
+      } = (0, te.m)(["gameState"]), Le = !Ne && Pe.items.cosmeticPacks.length > 0 && !(0, te.h)(Qe);
+      return (0, Xe.jsxs)("div", {
         className: "GiftOpeningButtons",
-        children: [eU && (0, fU.jsxs)(uU.f, {
+        children: [Ne && (0, Xe.jsxs)(xe.e, {
           className: "GiftOpeningButton",
           touchPressOn: "pointerup",
-          onClick: FU,
-          children: [(0, fU.jsx)(AU.c, {
+          onClick: qe,
+          children: [(0, Xe.jsx)(Re.b, {
             name: "rotate-right"
-          }), " ", wU("giftOpening:replay")]
-        }), lU && (0, fU.jsx)(uU.f, {
+          }), " ", se("giftOpening:replay")]
+        }), Le && (0, Xe.jsx)(xe.e, {
           className: "GiftOpeningButton",
           padDefaultFocus: !0,
           touchPressOn: "pointerup",
           onClick: () => {
-            (0, TU.reportAnalyticsClick)({
+            (0, le.reportAnalyticsClick)({
               id: "gift.open_customise",
-              value: nU
-            }), (0, LU.p)(), OU()
+              value: Me
+            }), (0, Ze.o)(), ye()
           },
-          children: wU("general:customize")
-        }), (0, fU.jsx)(uU.f, {
+          children: se("general:customize")
+        }), (0, Xe.jsx)(xe.e, {
           className: "GiftOpeningButton",
-          padDefaultFocus: !lU,
+          padDefaultFocus: !Le,
           touchPressOn: "pointerup",
-          onClick: OU,
-          children: wU(eU ? "giftOpening:back" : "giftOpening:done")
+          onClick: ye,
+          children: se(Ne ? "giftOpening:back" : "giftOpening:done")
         })]
       })
     }
-    var EU = eU(38931);
-    const BU = {
+    var De = Ne(38478);
+    const Je = {
         1: "harp_pling",
         2: "exp_levelup",
         3: "trumpetFlare"
       },
-      ZU = {
+      ve = {
         wobble: "chestClose",
         pop: "chestOpen",
         sparkle: "exp_collect"
       },
-      rU = {
+      pe = {
         wobble: .55,
         pop: .8,
         sparkle: .4,
         sting: .7
       };
 
-    function YU(UU, jU) {
-      return "sting" === UU ? BU[jU] : ZU[UU]
+    function Ae(ee, Pe) {
+      return "sting" === ee ? Je[Pe] : ve[ee]
     }
 
-    function IU(UU, jU) {
-      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+    function ne(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
       try {
-        EU.soundManager.play(YU(UU, jU), rU[UU]).rate(Math.pow(2, 2 * eU / 12))
-      } catch (nU) {
-        console.warn("[gift-opening] a sound failed to play", nU)
+        De.soundManager.play(Ae(ee, Pe), pe[ee]).rate(Math.pow(2, 2 * Ne / 12))
+      } catch (Me) {
+        console.warn("[gift-opening] a sound failed to play", Me)
       }
     }
-    const GU = "cubic-bezier(0.22, 1, 0.36, 1)";
-    class hU {
-      constructor(UU, jU) {
-        this.parts = UU, this.options = jU, this.phase = "arrive", this.timers = [], this.animations = [], this.opened = !1, this.popped = !1
+    const Ue = "cubic-bezier(0.22, 1, 0.36, 1)";
+    class we {
+      constructor(ee, Pe) {
+        this.parts = ee, this.options = Pe, this.phase = "arrive", this.timers = [], this.animations = [], this.opened = !1, this.popped = !1
       }
-      setPhase(UU) {
-        this.phase = UU, this.options.onPhase(UU)
+      setPhase(ee) {
+        this.phase = ee, this.options.onPhase(ee)
       }
-      at(UU, jU) {
-        this.timers.push(setTimeout(jU, UU))
+      at(ee, Pe) {
+        this.timers.push(setTimeout(Pe, ee))
       }
-      animate(UU, jU, eU) {
-        this.animations.push(UU.animate(jU, {
+      animate(ee, Pe, Ne) {
+        this.animations.push(ee.animate(Pe, {
           fill: "forwards",
-          ...eU
+          ...Ne
         }))
       }
       markOpened() {
@@ -250,9 +250,9 @@ export const modules = {
       }
       arrive() {
         const {
-          timeline: UU,
-          reducedMotion: jU
-        } = this.options, eU = jU ? [{
+          timeline: ee,
+          reducedMotion: Pe
+        } = this.options, Ne = Pe ? [{
           opacity: 0
         }, {
           opacity: 1
@@ -270,10 +270,10 @@ export const modules = {
         }, {
           transform: "none"
         }];
-        this.animate(this.parts.body, eU, {
-          duration: jU ? 200 : UU.arriveMs,
+        this.animate(this.parts.body, Ne, {
+          duration: Pe ? 200 : ee.arriveMs,
           fill: "none"
-        }), this.at(jU ? 200 : UU.arriveMs, (() => {
+        }), this.at(Pe ? 200 : ee.arriveMs, (() => {
           this.setPhase("wait")
         }))
       }
@@ -303,105 +303,105 @@ export const modules = {
           transform: "none"
         }], {
           duration: 300
-        }), IU("sting", this.options.tier), this.at(300, (() => {
+        }), ne("sting", this.options.tier), this.at(300, (() => {
           this.setPhase("done")
         }))
       }
       charge() {
         const {
-          timeline: UU,
-          tier: jU,
-          fx: eU
+          timeline: ee,
+          tier: Pe,
+          fx: Ne
         } = this.options;
         this.setPhase("charge");
-        const nU = UU.wobbles,
-          FU = UU.burstAt,
-          OU = (UU.chargeMs - 80) / nU.length,
-          pU = [{
+        const Me = ee.wobbles,
+          qe = ee.burstAt,
+          ye = (ee.chargeMs - 80) / Me.length,
+          Ye = [{
             transform: "none",
             offset: 0
           }, {
             transform: "scale(1.06, 0.92)",
-            offset: 80 / FU
+            offset: 80 / qe
           }];
-        nU.forEach(((UU, eU) => {
-          const nU = 80 + eU * OU;
-          pU.push({
-            transform: `rotate(${UU}deg) translateX(${.3*UU}px)`,
-            offset: (nU + .3 * OU) / FU
-          }), pU.push({
-            transform: `rotate(${-UU}deg) translateX(${.3*-UU}px)`,
-            offset: (nU + .75 * OU) / FU
-          }), this.at(nU, (() => {
-            IU("wobble", jU, eU)
+        Me.forEach(((ee, Ne) => {
+          const Me = 80 + Ne * ye;
+          Ye.push({
+            transform: `rotate(${ee}deg) translateX(${.3*ee}px)`,
+            offset: (Me + .3 * ye) / qe
+          }), Ye.push({
+            transform: `rotate(${-ee}deg) translateX(${.3*-ee}px)`,
+            offset: (Me + .75 * ye) / qe
+          }), this.at(Me, (() => {
+            ne("wobble", Pe, Ne)
           }))
-        })), pU.push({
+        })), Ye.push({
           transform: "rotate(0deg)",
-          offset: UU.chargeMs / FU
-        }), pU.push({
+          offset: ee.chargeMs / qe
+        }), Ye.push({
           transform: "scale(1.12, 0.84)",
-          offset: (UU.chargeMs + 40) / FU
-        }), pU.push({
+          offset: (ee.chargeMs + 40) / qe
+        }), Ye.push({
           transform: "scale(1.12, 0.84)",
           offset: 1
-        }), this.animate(this.parts.body, pU, {
-          duration: FU
+        }), this.animate(this.parts.body, Ye, {
+          duration: qe
         });
-        const KU = [{
+        const te = [{
           opacity: 0,
           transform: "translate(-50%, -50%) scale(0.6)"
         }];
-        nU.forEach(((UU, jU) => {
-          const eU = (jU + 1) / (nU.length + .5);
-          KU.push({
-            opacity: eU,
-            transform: `translate(-50%, -50%) scale(${.7+.5*eU})`,
-            offset: (80 + (jU + 1) * OU) / FU
+        Me.forEach(((ee, Pe) => {
+          const Ne = (Pe + 1) / (Me.length + .5);
+          te.push({
+            opacity: Ne,
+            transform: `translate(-50%, -50%) scale(${.7+.5*Ne})`,
+            offset: (80 + (Pe + 1) * ye) / qe
           })
-        })), KU.push({
+        })), te.push({
           opacity: 1,
           transform: "translate(-50%, -50%) scale(1.3)"
-        }), this.animate(this.parts.seam, KU, {
-          duration: FU,
+        }), this.animate(this.parts.seam, te, {
+          duration: qe,
           easing: "linear"
         });
-        const TU = this.parts.box.querySelector(".GiftBoxCracks");
-        TU && this.animate(TU, [{
+        const le = this.parts.box.querySelector(".GiftBoxCracks");
+        le && this.animate(le, [{
           opacity: 0
         }, {
           opacity: 1
         }], {
-          duration: FU,
+          duration: qe,
           easing: "steps(3, end)"
         });
         const {
-          x: wU,
-          y: qU
+          x: se,
+          y: Qe
         } = this.boxCentre();
-        null === eU || void 0 === eU || eU.charge(wU, qU, UU.chargeMs), this.at(FU, (() => {
-          this.burst(FU)
+        null === Ne || void 0 === Ne || Ne.charge(se, Qe, ee.chargeMs), this.at(qe, (() => {
+          this.burst(qe)
         }))
       }
       boxCentre() {
-        const UU = this.parts.box.getBoundingClientRect();
+        const ee = this.parts.box.getBoundingClientRect();
         return {
-          x: UU.left + UU.width / 2,
-          y: UU.top + .45 * UU.height,
-          floorY: UU.bottom
+          x: ee.left + ee.width / 2,
+          y: ee.top + .45 * ee.height,
+          floorY: ee.bottom
         }
       }
-      burst(UU) {
+      burst(ee) {
         const {
-          timeline: jU,
-          tier: eU,
-          fx: nU
+          timeline: Pe,
+          tier: Ne,
+          fx: Me
         } = this.options;
         if (this.popped) return;
         this.popped = !0, this.markOpened();
-        const FU = jU => Math.max(0, jU - UU),
-          OU = {
+        const qe = Pe => Math.max(0, Pe - ee),
+          ye = {
             duration: 620,
-            easing: GU
+            easing: Ue
           };
         this.animate(this.parts.lid, [{
           transform: "translateY(-0.36em)"
@@ -410,15 +410,15 @@ export const modules = {
           offset: .55
         }, {
           transform: "translate(0.6em, -3.2em) rotateZ(40deg) rotateX(40deg)"
-        }], OU);
-        for (const wU of this.parts.lid.querySelectorAll(":scope > *")) this.animate(wU, [{
+        }], ye);
+        for (const se of this.parts.lid.querySelectorAll(":scope > *")) this.animate(se, [{
           opacity: 1
         }, {
           opacity: 1,
           offset: .55
         }, {
           opacity: 0
-        }], OU);
+        }], ye);
         if (this.animate(this.parts.body, [{
             transform: "scale(1.12, 0.84)"
           }, {
@@ -437,11 +437,11 @@ export const modules = {
             transform: "translate(-50%, -50%) scale(3)"
           }], {
             duration: 380,
-            easing: GU
-          }), jU.flashAlpha > 0 && this.animate(this.parts.flash, [{
+            easing: Ue
+          }), Pe.flashAlpha > 0 && this.animate(this.parts.flash, [{
             opacity: 0
           }, {
-            opacity: jU.flashAlpha,
+            opacity: Pe.flashAlpha,
             offset: .2
           }, {
             opacity: 0
@@ -456,7 +456,7 @@ export const modules = {
             transform: "translate(-50%, -50%) scale(3.6)"
           }], {
             duration: 520,
-            easing: GU
+            easing: Ue
           }), this.animate(this.parts.beam, [{
             opacity: 0,
             transform: "translateX(-50%) scaleY(0)"
@@ -469,17 +469,17 @@ export const modules = {
             transform: "translateX(-50%) scaleY(1) scaleX(0.3)"
           }], {
             duration: 900,
-            easing: GU
-          }), jU.kickPx > 0) {
-          const UU = jU.kickPx;
+            easing: Ue
+          }), Pe.kickPx > 0) {
+          const ee = Pe.kickPx;
           this.animate(this.parts.shake, [{
             transform: "none"
           }, {
-            transform: `translate(${UU}px, ${-UU}px)`
+            transform: `translate(${ee}px, ${-ee}px)`
           }, {
-            transform: `translate(${.7*-UU}px, ${.5*UU}px)`
+            transform: `translate(${.7*-ee}px, ${.5*ee}px)`
           }, {
-            transform: `translate(${.4*UU}px, ${.3*UU}px)`
+            transform: `translate(${.4*ee}px, ${.3*ee}px)`
           }, {
             transform: "none"
           }], {
@@ -488,25 +488,25 @@ export const modules = {
             fill: "none"
           })
         }
-        IU("pop", eU), IU("sparkle", eU, 2);
+        ne("pop", Ne), ne("sparkle", Ne, 2);
         const {
-          x: pU,
-          y: KU,
-          floorY: TU
+          x: Ye,
+          y: te,
+          floorY: le
         } = this.boxCentre();
-        null === nU || void 0 === nU || nU.burst(pU, KU, jU.burstParticles, TU), this.at(FU(jU.revealAt), (() => {
+        null === Me || void 0 === Me || Me.burst(Ye, te, Pe.burstParticles, le), this.at(qe(Pe.revealAt), (() => {
           this.reveal()
-        })), this.at(FU(jU.cardAt), (() => {
+        })), this.at(qe(Pe.cardAt), (() => {
           this.setPhase("card")
-        })), this.at(FU(jU.buttonsAt), (() => {
+        })), this.at(qe(Pe.buttonsAt), (() => {
           this.setPhase("done")
         }))
       }
       reveal() {
         const {
-          timeline: UU,
-          tier: jU,
-          fx: eU
+          timeline: ee,
+          tier: Pe,
+          fx: Ne
         } = this.options;
         this.setPhase("reveal"), this.animate(this.parts.character, [{
           opacity: 0,
@@ -520,7 +520,7 @@ export const modules = {
           transform: "none"
         }], {
           duration: 520,
-          easing: GU
+          easing: Ue
         }), this.animate(this.parts.body, [{
           opacity: 1,
           transform: "none"
@@ -531,31 +531,31 @@ export const modules = {
           duration: 420,
           delay: 120,
           easing: "ease-in"
-        }), IU("sting", jU), null === eU || void 0 === eU || eU.linger(this.boxCentre().x, UU.buttonsAt - UU.revealAt + 1500, UU.rain)
+        }), ne("sting", Pe), null === Ne || void 0 === Ne || Ne.linger(this.boxCentre().x, ee.buttonsAt - ee.revealAt + 1500, ee.rain)
       }
       skip() {
-        var UU;
-        (this.clearTimers(), this.cancelAnimations(), this.popped) || (null === (UU = this.options.fx) || void 0 === UU || UU.clear());
+        var ee;
+        (this.clearTimers(), this.cancelAnimations(), this.popped) || (null === (ee = this.options.fx) || void 0 === ee || ee.clear());
         this.markOpened(), this.parts.body.style.opacity = "0", this.parts.character.style.opacity = "1", this.parts.character.style.transform = "none", this.setPhase("done")
       }
       cancelAnimations() {
-        for (const UU of this.animations) UU.cancel();
+        for (const ee of this.animations) ee.cancel();
         this.animations = []
       }
       clearTimers() {
-        for (const UU of this.timers) clearTimeout(UU);
+        for (const ee of this.timers) clearTimeout(ee);
         this.timers = []
       }
       dispose() {
         this.clearTimers(), this.cancelAnimations(), this.parts.body.style.removeProperty("opacity"), this.parts.character.style.removeProperty("opacity"), this.parts.character.style.removeProperty("transform")
       }
     }
-    var VU = eU(5188);
-    const yU = {
+    var Ee = Ne(5079);
+    const Te = {
       2: 500,
       3: 1200
     };
-    const iU = {
+    const oe = {
       1: {
         arriveMs: 450,
         wobbles: [5, 9],
@@ -597,71 +597,71 @@ export const modules = {
       }
     };
 
-    function gU(UU) {
-      const jU = iU[UU];
+    function ge(ee) {
+      const Pe = oe[ee];
       return {
-        ...jU,
-        burstAt: jU.chargeMs + jU.hitStopMs
+        ...Pe,
+        burstAt: Pe.chargeMs + Pe.hitStopMs
       }
     }
-    const QU = {
+    const Ge = {
       1: "#5ab8ff",
       2: "#b673ff",
       3: "#ffc83d"
     };
 
-    function CU(UU, jU, eU) {
-      const nU = document.createElement("canvas"),
-        FU = Math.ceil(UU * jU);
-      nU.width = FU, nU.height = FU;
-      const OU = nU.getContext("2d");
-      return OU && eU(OU, FU), {
-        image: nU
+    function re(ee, Pe, Ne) {
+      const Me = document.createElement("canvas"),
+        qe = Math.ceil(ee * Pe);
+      Me.width = qe, Me.height = qe;
+      const ye = Me.getContext("2d");
+      return ye && Ne(ye, qe), {
+        image: Me
       }
     }
 
-    function mU(UU, jU) {
-      return CU(16, jU, ((jU, eU) => {
-        jU.fillStyle = UU, jU.fillRect(.3 * eU, 0, .4 * eU, eU)
+    function Be(ee, Pe) {
+      return re(16, Pe, ((Pe, Ne) => {
+        Pe.fillStyle = ee, Pe.fillRect(.3 * Ne, 0, .4 * Ne, Ne)
       }))
     }
 
-    function kU(UU, jU, eU) {
-      return CU(14, eU, ((eU, nU) => {
-        eU.fillStyle = jU, eU.fillRect(0, 0, nU, nU), eU.fillStyle = UU, eU.fillRect(0, 0, nU, .35 * nU)
+    function Ce(ee, Pe, Ne) {
+      return re(14, Ne, ((Ne, Me) => {
+        Ne.fillStyle = Pe, Ne.fillRect(0, 0, Me, Me), Ne.fillStyle = ee, Ne.fillRect(0, 0, Me, .35 * Me)
       }))
     }
 
-    function sU(UU, jU) {
-      return CU(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 20, jU, ((jU, eU) => {
-        const nU = eU / 2;
-        jU.fillStyle = UU, jU.beginPath();
-        for (let UU = 0; UU < 10; UU++) {
-          const eU = UU % 2 === 0 ? nU : .45 * nU,
-            FU = -Math.PI / 2 + UU * Math.PI / 5;
-          jU.lineTo(nU + Math.cos(FU) * eU, nU + Math.sin(FU) * eU)
+    function fe(ee, Pe) {
+      return re(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 20, Pe, ((Pe, Ne) => {
+        const Me = Ne / 2;
+        Pe.fillStyle = ee, Pe.beginPath();
+        for (let ee = 0; ee < 10; ee++) {
+          const Ne = ee % 2 === 0 ? Me : .45 * Me,
+            qe = -Math.PI / 2 + ee * Math.PI / 5;
+          Pe.lineTo(Me + Math.cos(qe) * Ne, Me + Math.sin(qe) * Ne)
         }
-        jU.closePath(), jU.fill()
+        Pe.closePath(), Pe.fill()
       }))
     }
 
-    function bU(UU, jU) {
-      return CU(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24, jU, ((jU, eU) => {
-        const nU = jU.createRadialGradient(eU / 2, eU / 2, 0, eU / 2, eU / 2, eU / 2);
-        nU.addColorStop(0, "rgba(255,255,255,1)"), nU.addColorStop(.25, UU), nU.addColorStop(1, "rgba(0,0,0,0)"), jU.fillStyle = nU, jU.fillRect(0, 0, eU, eU)
+    function Ie(ee, Pe) {
+      return re(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24, Pe, ((Pe, Ne) => {
+        const Me = Pe.createRadialGradient(Ne / 2, Ne / 2, 0, Ne / 2, Ne / 2, Ne / 2);
+        Me.addColorStop(0, "rgba(255,255,255,1)"), Me.addColorStop(.25, ee), Me.addColorStop(1, "rgba(0,0,0,0)"), Pe.fillStyle = Me, Pe.fillRect(0, 0, Ne, Ne)
       }))
     }
-    const MU = {
-      classic: UU => [mU("#e63946", UU), mU("#ffffff", UU), mU("#ffd166", UU), mU("#2a9d8f", UU), sU("#ffd166", UU, 14)],
-      blocks: UU => [kU("#6abe30", "#8a5a33", UU), kU("#8a5a33", "#6d4426", UU), kU("#9da3a6", "#7b8083", UU), kU("#7ff3f0", "#3fb7c0", UU)],
-      sweater: UU => [bU("#ffffff", UU, 18), bU("#dff3ff", UU, 12), sU("#ffffff", UU, 12)],
-      festive: UU => ["\ud83c\udf84", "\u26c4", "\ud83c\udf81", "\u2744\ufe0f", "\u2b50"].map((jU => function(UU, jU) {
-        return CU(26, jU, ((jU, eU) => {
-          jU.font = `${Math.round(.8*eU)}px sans-serif`, jU.textAlign = "center", jU.textBaseline = "middle", jU.fillText(UU, eU / 2, eU / 2 + .05 * eU)
+    const ie = {
+      classic: ee => [Be("#e63946", ee), Be("#ffffff", ee), Be("#ffd166", ee), Be("#2a9d8f", ee), fe("#ffd166", ee, 14)],
+      blocks: ee => [Ce("#6abe30", "#8a5a33", ee), Ce("#8a5a33", "#6d4426", ee), Ce("#9da3a6", "#7b8083", ee), Ce("#7ff3f0", "#3fb7c0", ee)],
+      sweater: ee => [Ie("#ffffff", ee, 18), Ie("#dff3ff", ee, 12), fe("#ffffff", ee, 12)],
+      festive: ee => ["\ud83c\udf84", "\u26c4", "\ud83c\udf81", "\u2744\ufe0f", "\u2b50"].map((Pe => function(ee, Pe) {
+        return re(26, Pe, ((Pe, Ne) => {
+          Pe.font = `${Math.round(.8*Ne)}px sans-serif`, Pe.textAlign = "center", Pe.textBaseline = "middle", Pe.fillText(ee, Ne / 2, Ne / 2 + .05 * Ne)
         }))
-      }(jU, UU)))
+      }(Pe, ee)))
     };
-    const xU = {
+    const Oe = {
       classic: {
         gravity: 1e3,
         speed: [380, 760],
@@ -696,587 +696,588 @@ export const modules = {
       }
     };
 
-    function vU(UU) {
-      let [jU, eU] = UU;
-      return jU + Math.random() * (eU - jU)
+    function ce(ee) {
+      let [Pe, Ne] = ee;
+      return Pe + Math.random() * (Ne - Pe)
     }
 
-    function PU(UU) {
-      return UU[Math.floor(Math.random() * UU.length)]
+    function ae(ee) {
+      return ee[Math.floor(Math.random() * ee.length)]
     }
-    class dU {
-      constructor(UU, jU) {
-        var eU, nU, FU;
-        this.canvas = UU, this.options = jU, this.context = void 0, this.sprites = void 0, this.particles = [], this.scale = void 0, this.frame = 0, this.lastAt = 0, this.embersUntil = 0, this.embersX = 0, this.rainUntil = 0, this.spawnCarry = 0, this.stopped = !1, this.frameMs = [], this.yu = UU => {
-          const jU = Math.min(UU - this.lastAt, 50);
-          this.lastAt = UU, this.spawnLingering(jU), this.step(jU), this.draw();
-          const eU = UU < this.embersUntil || UU < this.rainUntil;
-          this.frame = this.particles.length > 0 || eU ? requestAnimationFrame(this.yu) : 0, 0 === this.frame && (this.canvas.style.visibility = "hidden")
-        }, this.context = UU.getContext("2d"), this.scale = Math.min(window.devicePixelRatio || 1, jU.phone ? 1.5 : 2), this.sprites = (eU = jU.wrap, nU = QU[jU.tier], FU = this.scale, {
-          burst: MU[eU](FU),
-          spark: bU(nU, FU),
-          rain: [sU("#ffc83d", FU, 16), mU("#ffc83d", FU), mU("#fff1b8", FU)]
+    class be {
+      constructor(ee, Pe) {
+        var Ne, Me, qe;
+        this.canvas = ee, this.options = Pe, this.context = void 0, this.sprites = void 0, this.particles = [], this.scale = void 0, this.frame = 0, this.lastAt = 0, this.embersUntil = 0, this.embersX = 0, this.rainUntil = 0, this.spawnCarry = 0, this.stopped = !1, this.frameMs = [], this.tR = ee => {
+          const Pe = Math.min(ee - this.lastAt, 50);
+          this.lastAt = ee, this.spawnLingering(Pe), this.step(Pe), this.draw();
+          const Ne = ee < this.embersUntil || ee < this.rainUntil;
+          this.frame = this.particles.length > 0 || Ne ? requestAnimationFrame(this.tR) : 0, 0 === this.frame && (this.canvas.style.visibility = "hidden")
+        }, this.context = ee.getContext("2d"), this.scale = Math.min(window.devicePixelRatio || 1, Pe.phone ? 1.5 : 2), this.sprites = (Ne = Pe.wrap, Me = Ge[Pe.tier], qe = this.scale, {
+          burst: ie[Ne](qe),
+          spark: Ie(Me, qe),
+          rain: [fe("#ffc83d", qe, 16), Be("#ffc83d", qe), Be("#fff1b8", qe)]
         }), this.resize()
       }
       resize() {
         const {
-          clientWidth: UU,
-          clientHeight: jU
+          clientWidth: ee,
+          clientHeight: Pe
         } = this.canvas;
-        this.canvas.width = Math.round(UU * this.scale), this.canvas.height = Math.round(jU * this.scale)
+        this.canvas.width = Math.round(ee * this.scale), this.canvas.height = Math.round(Pe * this.scale)
       }
-      count(UU) {
-        return Math.round(this.options.phone ? UU / 2 : UU)
+      count(ee) {
+        return Math.round(this.options.phone ? ee / 2 : ee)
       }
-      add(UU) {
+      add(ee) {
         this.particles.push({
           motion: "fall",
-          fY: 0,
-          dW: 0,
+          vx: 0,
+          vy: 0,
           gravity: 0,
           drag: 0,
           rotation: Math.random() * Math.PI * 2,
           spin: 0,
           flutterSpeed: 0,
-          fromX: UU.x,
-          fromY: UU.y,
-          toX: UU.x,
-          toY: UU.y,
+          fromX: ee.x,
+          fromY: ee.y,
+          toX: ee.x,
+          toY: ee.y,
           floorY: 1 / 0,
           additive: !1,
-          ...UU,
+          ...ee,
           flutter: Math.random() * Math.PI * 2,
           ageMs: 0
         }), this.wake()
       }
-      charge(UU, jU, eU) {
-        for (let nU = 0; nU < this.count(18 + 8 * this.options.tier); nU++) {
-          const nU = Math.random() * Math.PI * 2,
-            FU = vU([120, 240]);
+      charge(ee, Pe, Ne) {
+        for (let Me = 0; Me < this.count(18 + 8 * this.options.tier); Me++) {
+          const Me = Math.random() * Math.PI * 2,
+            qe = ce([120, 240]);
           this.add({
             sprite: this.sprites.spark,
             motion: "converge",
-            x: UU,
-            y: jU,
-            fromX: UU + Math.cos(nU) * FU,
-            fromY: jU + Math.sin(nU) * FU,
-            size: vU([.5, 1]),
-            lifeMs: eU * vU([.55, 1]),
+            x: ee,
+            y: Pe,
+            fromX: ee + Math.cos(Me) * qe,
+            fromY: Pe + Math.sin(Me) * qe,
+            size: ce([.5, 1]),
+            lifeMs: Ne * ce([.55, 1]),
             additive: !0
           })
         }
       }
-      burst(UU, jU, eU, nU) {
-        const FU = xU[this.options.wrap];
-        for (let OU = 0; OU < this.count(eU); OU++) {
-          const eU = -Math.PI / 2 + (Math.random() - .5) * Math.PI * 1.5,
-            OU = vU(FU.speed);
+      burst(ee, Pe, Ne, Me) {
+        const qe = Oe[this.options.wrap];
+        for (let ye = 0; ye < this.count(Ne); ye++) {
+          const Ne = -Math.PI / 2 + (Math.random() - .5) * Math.PI * 1.5,
+            ye = ce(qe.speed);
           this.add({
-            sprite: PU(this.sprites.burst),
-            x: UU + 30 * (Math.random() - .5),
-            y: jU,
-            fY: Math.cos(eU) * OU,
-            dW: Math.sin(eU) * OU,
-            gravity: FU.gravity,
-            drag: FU.drag,
+            sprite: ae(this.sprites.burst),
+            x: ee + 30 * (Math.random() - .5),
+            y: Pe,
+            vx: Math.cos(Ne) * ye,
+            vy: Math.sin(Ne) * ye,
+            gravity: qe.gravity,
+            drag: qe.drag,
             spin: 14 * (Math.random() - .5),
-            flutterSpeed: FU.flutter ? vU([8, 16]) : 0,
-            size: vU([.7, 1.15]),
-            lifeMs: vU(FU.lifeMs),
-            floorY: FU.bounce ? nU : 1 / 0
+            flutterSpeed: qe.flutter ? ce([8, 16]) : 0,
+            size: ce([.7, 1.15]),
+            lifeMs: ce(qe.lifeMs),
+            floorY: qe.bounce ? Me : 1 / 0
           })
         }
-        for (let OU = 0; OU < this.count(16 + 8 * this.options.tier); OU++) {
-          const eU = Math.random() * Math.PI * 2,
-            nU = vU([300, 900]);
+        for (let ye = 0; ye < this.count(16 + 8 * this.options.tier); ye++) {
+          const Ne = Math.random() * Math.PI * 2,
+            Me = ce([300, 900]);
           this.add({
             sprite: this.sprites.spark,
-            x: UU,
-            y: jU,
-            fY: Math.cos(eU) * nU,
-            dW: Math.sin(eU) * nU,
+            x: ee,
+            y: Pe,
+            vx: Math.cos(Ne) * Me,
+            vy: Math.sin(Ne) * Me,
             gravity: 200,
             drag: .05,
-            size: vU([.4, .9]),
-            lifeMs: vU([350, 700]),
+            size: ce([.4, .9]),
+            lifeMs: ce([350, 700]),
             additive: !0
           })
         }
       }
-      linger(UU, jU, eU) {
-        const nU = performance.now();
-        this.embersX = UU, this.embersUntil = nU + jU, this.rainUntil = eU ? nU + Math.min(jU, 1800) : 0, this.wake()
+      linger(ee, Pe, Ne) {
+        const Me = performance.now();
+        this.embersX = ee, this.embersUntil = Me + Pe, this.rainUntil = Ne ? Me + Math.min(Pe, 1800) : 0, this.wake()
       }
-      spawnLingering(UU) {
+      spawnLingering(ee) {
         const {
-          clientWidth: jU,
-          clientHeight: eU
-        } = this.canvas, nU = performance.now(), FU = (nU < this.embersUntil ? this.count(14) : 0) + (nU < this.rainUntil ? this.count(50) : 0);
-        for (this.spawnCarry += FU * UU / 1e3; this.spawnCarry >= 1;) this.spawnCarry--, nU < this.rainUntil && Math.random() < .75 ? this.add({
-          sprite: PU(this.sprites.rain),
-          x: Math.random() * jU,
+          clientWidth: Pe,
+          clientHeight: Ne
+        } = this.canvas, Me = performance.now(), qe = (Me < this.embersUntil ? this.count(14) : 0) + (Me < this.rainUntil ? this.count(50) : 0);
+        for (this.spawnCarry += qe * ee / 1e3; this.spawnCarry >= 1;) this.spawnCarry--, Me < this.rainUntil && Math.random() < .75 ? this.add({
+          sprite: ae(this.sprites.rain),
+          x: Math.random() * Pe,
           y: -20,
-          fY: 60 * (Math.random() - .5),
-          dW: vU([160, 320]),
+          vx: 60 * (Math.random() - .5),
+          vy: ce([160, 320]),
           gravity: 500,
           drag: .2,
           spin: 8 * (Math.random() - .5),
-          flutterSpeed: vU([6, 12]),
-          size: vU([.6, 1]),
+          flutterSpeed: ce([6, 12]),
+          size: ce([.6, 1]),
           lifeMs: 2200
         }) : this.add({
           sprite: this.sprites.spark,
           motion: "float",
-          x: this.embersX + (Math.random() - .5) * Math.min(jU, 420),
-          y: eU * vU([.55, .8]),
-          fY: 20 * (Math.random() - .5),
-          dW: -vU([30, 70]),
+          x: this.embersX + (Math.random() - .5) * Math.min(Pe, 420),
+          y: Ne * ce([.55, .8]),
+          vx: 20 * (Math.random() - .5),
+          vy: -ce([30, 70]),
           drag: .6,
-          size: vU([.3, .6]),
-          lifeMs: vU([1200, 2e3]),
+          size: ce([.3, .6]),
+          lifeMs: ce([1200, 2e3]),
           additive: !0
         })
       }
       clear() {
-        var UU;
-        this.particles.length = 0, this.embersUntil = 0, this.rainUntil = 0, null === (UU = this.context) || void 0 === UU || UU.clearRect(0, 0, this.canvas.width, this.canvas.height)
+        var ee;
+        this.particles.length = 0, this.embersUntil = 0, this.rainUntil = 0, null === (ee = this.context) || void 0 === ee || ee.clearRect(0, 0, this.canvas.width, this.canvas.height)
       }
       stop() {
         this.stopped = !0, cancelAnimationFrame(this.frame), this.frame = 0, this.clear(), this.canvas.style.visibility = "hidden"
       }
       wake() {
-        0 !== this.frame || this.stopped || (this.lastAt = performance.now(), this.frame = requestAnimationFrame(this.yu), this.canvas.style.visibility = "visible")
+        0 !== this.frame || this.stopped || (this.lastAt = performance.now(), this.frame = requestAnimationFrame(this.tR), this.canvas.style.visibility = "visible")
       }
-      step(UU) {
-        const jU = UU / 1e3;
-        let eU = 0;
-        for (const nU of this.particles)
-          if (nU.ageMs += UU, !(nU.ageMs >= nU.lifeMs)) {
-            if ("converge" === nU.motion) {
-              const UU = nU.ageMs / nU.lifeMs,
-                jU = UU * UU * UU;
-              nU.x = nU.fromX + (nU.toX - nU.fromX) * jU, nU.y = nU.fromY + (nU.toY - nU.fromY) * jU
+      step(ee) {
+        const Pe = ee / 1e3;
+        let Ne = 0;
+        for (const Me of this.particles)
+          if (Me.ageMs += ee, !(Me.ageMs >= Me.lifeMs)) {
+            if ("converge" === Me.motion) {
+              const ee = Me.ageMs / Me.lifeMs,
+                Pe = ee * ee * ee;
+              Me.x = Me.fromX + (Me.toX - Me.fromX) * Pe, Me.y = Me.fromY + (Me.toY - Me.fromY) * Pe
             } else {
-              const UU = Math.pow(1 - nU.drag, jU);
-              nU.fY *= UU, nU.dW = nU.dW * UU + nU.gravity * jU, nU.x += nU.fY * jU, nU.y += nU.dW * jU, nU.y > nU.floorY && nU.dW > 0 && (nU.y = nU.floorY, nU.dW *= -.35, nU.fY *= .6, nU.floorY = 1 / 0)
+              const ee = Math.pow(1 - Me.drag, Pe);
+              Me.vx *= ee, Me.vy = Me.vy * ee + Me.gravity * Pe, Me.x += Me.vx * Pe, Me.y += Me.vy * Pe, Me.y > Me.floorY && Me.vy > 0 && (Me.y = Me.floorY, Me.vy *= -.35, Me.vx *= .6, Me.floorY = 1 / 0)
             }
-            nU.rotation += nU.spin * jU, nU.flutter += nU.flutterSpeed * jU, this.particles[eU++] = nU
-          } this.particles.length = eU
+            Me.rotation += Me.spin * Pe, Me.flutter += Me.flutterSpeed * Pe, this.particles[Ne++] = Me
+          } this.particles.length = Ne
       }
       draw() {
-        const UU = this.context;
-        if (UU) {
-          UU.setTransform(1, 0, 0, 1, 0, 0), UU.clearRect(0, 0, this.canvas.width, this.canvas.height);
-          for (const jU of this.particles) {
-            const eU = jU.ageMs / jU.lifeMs,
-              nU = "converge" === jU.motion ? .35 + .65 * eU : Math.min(1, 4 * (1 - eU)),
-              FU = jU.size,
-              OU = Math.cos(jU.rotation) * FU,
-              pU = Math.sin(jU.rotation) * FU,
-              KU = 0 === jU.flutterSpeed ? 1 : Math.cos(jU.flutter);
-            UU.globalAlpha = nU, UU.globalCompositeOperation = jU.additive ? "lighter" : "source-over", UU.setTransform(OU * KU, pU * KU, -pU, OU, jU.x * this.scale, jU.y * this.scale);
+        const ee = this.context;
+        if (ee) {
+          ee.setTransform(1, 0, 0, 1, 0, 0), ee.clearRect(0, 0, this.canvas.width, this.canvas.height);
+          for (const Pe of this.particles) {
+            const Ne = Pe.ageMs / Pe.lifeMs,
+              Me = "converge" === Pe.motion ? .35 + .65 * Ne : Math.min(1, 4 * (1 - Ne)),
+              qe = Pe.size,
+              ye = Math.cos(Pe.rotation) * qe,
+              Ye = Math.sin(Pe.rotation) * qe,
+              te = 0 === Pe.flutterSpeed ? 1 : Math.cos(Pe.flutter);
+            ee.globalAlpha = Me, ee.globalCompositeOperation = Pe.additive ? "lighter" : "source-over", ee.setTransform(ye * te, Ye * te, -Ye, ye, Pe.x * this.scale, Pe.y * this.scale);
             const {
-              image: TU
-            } = jU.sprite;
-            UU.drawImage(TU, -TU.width / 2, -TU.height / 2)
+              image: le
+            } = Pe.sprite;
+            ee.drawImage(le, -le.width / 2, -le.height / 2)
           }
-          UU.globalAlpha = 1, UU.globalCompositeOperation = "source-over"
+          ee.globalAlpha = 1, ee.globalCompositeOperation = "source-over"
         }
       }
     }
-    var Uj = eU(4247),
-      jj = eU(2089),
-      ej = eU(2098),
-      nj = eU(3361);
-    var Fj = eU(4880);
-    const Oj = 5e3;
+    var eP = Ne(4159),
+      PP = Ne(2077),
+      NP = Ne(2080),
+      MP = Ne(3300);
+    var qP = Ne(4803);
+    const yP = 5e3;
 
-    function pj(UU) {
+    function YP(ee) {
       let {
-        request: jU
-      } = UU;
+        request: Pe
+      } = ee;
       const {
-        t: eU
-      } = (0, pU.P)(), {
-        userContext: FU
-      } = (0, aU.b)(), {
-        gift: tU,
-        preview: RU
-      } = jU, {
-        isTouchScreen: LU
-      } = (0, KU.p)(["isTouchScreen"]), SU = function(UU) {
-        var jU;
-        const eU = VU.h.find((jU => jU.id === UU));
-        return null !== (jU = null === eU || void 0 === eU ? void 0 : eU.id) && void 0 !== jU ? jU : "classic"
-      }(tU.wrap), cU = (BU = tU.gems) >= yU[3] ? 3 : BU >= yU[2] ? 2 : 1;
-      var BU;
-      const ZU = `${SU}:t${cU}`,
-        [rU] = (0, nU.useState)((() => function(UU, jU) {
-          const [eU] = UU.cosmeticPacks;
-          let nU = null;
-          if ((0, Uj.g)(UU) ? nU = "rank" : void 0 === eU && UU.premiumCurrency > 0 && (nU = "gems"), void 0 === eU) return {
-            cosmetics: jU,
-            badge: nU
+        t: Ne
+      } = (0, Ye.D)(), {
+        userContext: qe
+      } = (0, ue.d)(), {
+        gift: de,
+        preview: Se
+      } = Pe, {
+        isTouchScreen: Ze
+      } = (0, te.m)(["isTouchScreen"]), je = function(ee) {
+        var Pe;
+        const Ne = Ee.i.find((Pe => Pe.id === ee));
+        return null !== (Pe = null === Ne || void 0 === Ne ? void 0 : Ne.id) && void 0 !== Pe ? Pe : "classic"
+      }(de.wrap), Ke = (Je = de.gems) >= Te[3] ? 3 : Je >= Te[2] ? 2 : 1;
+      var Je;
+      const ve = `${je}:t${Ke}`,
+        [pe] = (0, Me.useState)((() => function(ee, Pe) {
+          const [Ne] = ee.cosmeticPacks;
+          let Me = null;
+          if ((0, eP.g)(ee) ? Me = "rank" : void 0 === Ne && ee.premiumCurrency > 0 && (Me = "gems"), void 0 === Ne) return {
+            cosmetics: Pe,
+            badge: Me
           };
-          const FU = (0, jj.e)(eU),
-            OU = void 0 === FU ? void 0 : ej.e[FU];
-          if (void 0 !== OU) return {
-            cosmetics: OU.cosmetics,
-            badge: nU
+          const qe = (0, PP.e)(Ne),
+            ye = void 0 === qe ? void 0 : NP.e[qe];
+          if (void 0 !== ye) return {
+            cosmetics: ye.cosmetics,
+            badge: Me
           };
-          const pU = {
-              ...jU
+          const Ye = {
+              ...Pe
             },
-            KU = new Set;
-          for (const TU of (0, nj.h)(eU)) {
-            const [UU, jU] = TU.split("|");
-            KU.has(UU) || (KU.add(UU), pU[UU] = jU)
+            te = new Set;
+          for (const le of (0, MP.h)(Ne)) {
+            const [ee, Pe] = le.split("|");
+            te.has(ee) || (te.add(ee), Ye[ee] = Pe)
           }
           return {
-            cosmetics: pU,
-            badge: nU
+            cosmetics: Ye,
+            badge: Me
           }
-        }(tU.items, {
-          ...FU.getPlayerCosmetics()
+        }(de.items, {
+          ...qe.getPlayerCosmetics()
         }))),
-        [IU, GU] = (0, nU.useState)("arrive"),
-        [iU, CU] = (0, nU.useState)(0),
-        [mU, kU] = (0, nU.useState)(!1),
-        [sU, bU] = (0, nU.useState)(!1),
-        [MU, xU] = (0, nU.useState)(!1),
-        vU = (0, nU.useRef)(null),
-        PU = (0, nU.useRef)(null),
-        pj = {
-          box: (0, nU.useRef)(null),
-          body: (0, nU.useRef)(null),
-          lid: (0, nU.useRef)(null),
-          seam: (0, nU.useRef)(null),
-          character: (0, nU.useRef)(null),
-          ring: (0, nU.useRef)(null),
-          beam: (0, nU.useRef)(null),
-          flash: (0, nU.useRef)(null),
-          shake: (0, nU.useRef)(null),
-          canvas: (0, nU.useRef)(null)
+        [ne, Ue] = (0, Me.useState)("arrive"),
+        [oe, re] = (0, Me.useState)(0),
+        [Be, Ce] = (0, Me.useState)(!1),
+        [fe, Ie] = (0, Me.useState)(!1),
+        [ie, Oe] = (0, Me.useState)(!1),
+        ce = (0, Me.useRef)(null),
+        ae = (0, Me.useRef)(null),
+        YP = {
+          box: (0, Me.useRef)(null),
+          body: (0, Me.useRef)(null),
+          lid: (0, Me.useRef)(null),
+          seam: (0, Me.useRef)(null),
+          character: (0, Me.useRef)(null),
+          ring: (0, Me.useRef)(null),
+          beam: (0, Me.useRef)(null),
+          flash: (0, Me.useRef)(null),
+          shake: (0, Me.useRef)(null),
+          canvas: (0, Me.useRef)(null)
         };
-      (0, zU.g)("paused"), (0, nU.useEffect)((() => {
-        const UU = setTimeout((() => {
-          xU(!0)
-        }), Oj);
+      (0, He.h)("paused"), (0, Me.useEffect)((() => {
+        const ee = setTimeout((() => {
+          Oe(!0)
+        }), yP);
         return () => {
-          clearTimeout(UU)
+          clearTimeout(ee)
         }
-      }), []), (0, nU.useEffect)((() => {
-        const UU = (0, Fj.b)(),
-          eU = pj.canvas.current,
-          nU = eU && !UU ? new dU(eU, {
-            wrap: SU,
-            tier: cU,
-            phone: LU
+      }), []), (0, Me.useEffect)((() => {
+        const ee = (0, qP.b)(),
+          Ne = YP.canvas.current,
+          Me = Ne && !ee ? new be(Ne, {
+            wrap: je,
+            tier: Ke,
+            phone: Ze
           }) : null,
-          FU = () => {
-            null === nU || void 0 === nU || nU.resize()
+          qe = () => {
+            null === Me || void 0 === Me || Me.resize()
           };
-        window.addEventListener("resize", FU),
-          function(UU) {
-            for (const jU of ["wobble", "pop", "sparkle", "sting"]) EU.soundManager.preload(YU(jU, UU))
-          }(cU), GU("arrive");
-        const OU = new hU({
-          box: pj.box.current,
-          body: pj.body.current,
-          lid: pj.lid.current,
-          seam: pj.seam.current,
-          character: pj.character.current,
-          ring: pj.ring.current,
-          beam: pj.beam.current,
-          flash: pj.flash.current,
-          shake: pj.shake.current
+        window.addEventListener("resize", qe),
+          function(ee) {
+            for (const Pe of ["wobble", "pop", "sparkle", "sting"]) De.soundManager.preload(Ae(Pe, ee))
+          }(Ke), Ue("arrive");
+        const ye = new we({
+          box: YP.box.current,
+          body: YP.body.current,
+          lid: YP.lid.current,
+          seam: YP.seam.current,
+          character: YP.character.current,
+          ring: YP.ring.current,
+          beam: YP.beam.current,
+          flash: YP.flash.current,
+          shake: YP.shake.current
         }, {
-          tier: cU,
-          timeline: gU(cU),
-          reducedMotion: UU,
-          fx: nU,
-          onPhase: GU,
+          tier: Ke,
+          timeline: ge(Ke),
+          reducedMotion: ee,
+          fx: Me,
+          onPhase: Ue,
           onOpened: () => {
-            var UU;
-            RU || ((0, TU.reportAnalyticsClick)({
+            var ee;
+            Se || ((0, le.reportAnalyticsClick)({
               id: "gift.open_anim",
-              value: ZU
-            }), null === (UU = jU.onOpened) || void 0 === UU || UU.call(jU))
+              value: ve
+            }), null === (ee = Pe.onOpened) || void 0 === ee || ee.call(Pe))
           }
         });
-        return PU.current = OU, OU.arrive(), () => {
-          window.removeEventListener("resize", FU), OU.dispose(), nU && (! function(UU) {
-            if (UU.frameMs.length < 10) return;
-            const jU = [...UU.frameMs].sort(((UU, jU) => UU - jU)),
-              eU = {
-                frames: jU.length,
-                medianFps: Math.round(1e3 / Math.max(jU[Math.floor(jU.length / 2)], 1)),
-                p95FrameMs: Math.round(jU[Math.floor(.95 * jU.length)])
+        return ae.current = ye, ye.arrive(), () => {
+          window.removeEventListener("resize", qe), ye.dispose(), Me && (! function(ee) {
+            if (ee.frameMs.length < 10) return;
+            const Pe = [...ee.frameMs].sort(((ee, Pe) => ee - Pe)),
+              Ne = {
+                frames: Pe.length,
+                medianFps: Math.round(1e3 / Math.max(Pe[Math.floor(Pe.length / 2)], 1)),
+                p95FrameMs: Math.round(Pe[Math.floor(.95 * Pe.length)])
               };
-            window.giftOpeningFrames = eU, console.info("[gift-opening] frames", eU)
-          }(nU), nU.stop())
+            window.giftOpeningFrames = Ne, console.info("[gift-opening] frames", Ne)
+          }(Me), Me.stop())
         }
-      }), [iU]);
-      const Kj = () => {
-          (0, DU.c)(jU)
+      }), [oe]);
+      const tP = () => {
+          (0, Fe.b)(Pe)
         },
-        Tj = () => {
-          var UU;
-          RU || (0, TU.reportAnalyticsClick)({
+        lP = () => {
+          var ee;
+          Se || (0, le.reportAnalyticsClick)({
             id: "gift.open_skip",
-            value: `${ZU}:${IU}`
-          }), null === (UU = PU.current) || void 0 === UU || UU.skip()
+            value: `${ve}:${ne}`
+          }), null === (ee = ae.current) || void 0 === ee || ee.skip()
         },
-        wj = mU || MU,
-        qj = "arrive" === IU || "wait" === IU || "charge" === IU,
-        uj = "charge" === IU || "reveal" === IU || "card" === IU || "wait" === IU && wj,
-        Aj = {
-          "--gift-tier": QU[cU]
+        sP = Be || ie,
+        QP = "arrive" === ne || "wait" === ne || "charge" === ne,
+        xP = "charge" === ne || "reveal" === ne || "card" === ne || "wait" === ne && sP,
+        RP = {
+          "--gift-tier": Ge[Ke]
         };
-      return (0, fU.jsx)(qU.d, {
+      return (0, Xe.jsx)(Qe.c, {
         className: "GiftOpeningScreen",
-        close: "done" === IU ? Kj : uj ? Tj : () => {},
+        close: "done" === ne ? tP : xP ? lP : () => {},
         togglePointerLock: !0,
         forcePointerUnlock: !0,
         globallyUniqueKey: "giftOpening",
         closeOnPressBackground: !1,
-        children: (0, fU.jsxs)("div", {
-          className: OU()("GiftOpening", `GiftOpeningTier${cU}`, `GiftOpeningPhase_${IU}`),
-          style: Aj,
-          ref: pj.shake,
-          children: [(0, fU.jsx)("div", {
+        children: (0, Xe.jsxs)("div", {
+          className: ye()("GiftOpening", `GiftOpeningTier${Ke}`, `GiftOpeningPhase_${ne}`),
+          style: RP,
+          ref: YP.shake,
+          children: [(0, Xe.jsx)("div", {
             className: "GiftOpeningBackdrop"
-          }), (0, fU.jsx)("div", {
+          }), (0, Xe.jsx)("div", {
             className: "GiftOpeningRays"
-          }), (0, fU.jsxs)("div", {
+          }), (0, Xe.jsxs)("div", {
             className: "GiftOpeningStage",
-            children: [(0, fU.jsx)("div", {
+            children: [(0, Xe.jsx)("div", {
               className: "GiftOpeningBeam",
-              ref: pj.beam
-            }), (0, fU.jsxs)("div", {
+              ref: YP.beam
+            }), (0, Xe.jsxs)("div", {
               className: "GiftOpeningCharacter",
-              ref: pj.character,
-              children: [(0, fU.jsx)(JU.b, {
-                ref: vU,
+              ref: YP.character,
+              children: [(0, Xe.jsx)(me.d, {
+                ref: ce,
                 framing: "store",
                 owner: "other",
-                turntableFromYaw: qj ? null : wU.b.store.yaw,
+                turntableFromYaw: QP ? null : se.d.store.yaw,
                 onReady: () => {
-                  var UU, jU;
-                  null === (UU = vU.current) || void 0 === UU || UU.resetCamera(), null === (jU = vU.current) || void 0 === jU || jU.setAllCosmetics(rU.cosmetics)
+                  var ee, Pe;
+                  null === (ee = ce.current) || void 0 === ee || ee.resetCamera(), null === (Pe = ce.current) || void 0 === Pe || Pe.setAllCosmetics(pe.cosmetics)
                 },
                 onDrawn: () => {
-                  kU(!0)
+                  Ce(!0)
                 },
                 onSetupFailed: () => {
-                  bU(!0)
+                  Ie(!0)
                 }
-              }), !qj && sU && (0, fU.jsx)("div", {
+              }), !QP && fe && (0, Xe.jsx)("div", {
                 className: "GiftOpeningHead",
-                children: (0, fU.jsx)(WU.b, {
-                  cosmetics: rU.cosmetics
+                children: (0, Xe.jsx)(he.e, {
+                  cosmetics: pe.cosmetics
                 })
-              }), rU.badge && (0, fU.jsx)("div", {
+              }), pe.badge && (0, Xe.jsx)("div", {
                 className: "GiftOpeningBadge",
-                children: "gems" === rU.badge ? (0, fU.jsx)(lU.h, {}) : (0, fU.jsx)(AU.c, {
+                children: "gems" === pe.badge ? (0, Xe.jsx)(Le.h, {}) : (0, Xe.jsx)(Re.b, {
                   name: "bolt"
                 })
               })]
-            }), (0, fU.jsx)(HU, {
-              wrap: SU,
-              className: OU()("GiftOpeningBox", {
-                GiftOpeningBoxIdle: "wait" === IU
+            }), (0, Xe.jsx)(Ve, {
+              wrap: je,
+              className: ye()("GiftOpeningBox", {
+                GiftOpeningBoxIdle: "wait" === ne
               }),
-              rootRef: pj.box,
-              bodyRef: pj.body,
-              lidRef: pj.lid,
-              seamRef: pj.seam
-            }), (0, fU.jsx)("div", {
+              rootRef: YP.box,
+              bodyRef: YP.body,
+              lidRef: YP.lid,
+              seamRef: YP.seam
+            }), (0, Xe.jsx)("div", {
               className: "GiftOpeningRing",
-              ref: pj.ring
+              ref: YP.ring
             })]
-          }), (0, fU.jsx)("canvas", {
+          }), (0, Xe.jsx)("canvas", {
             className: "GiftOpeningFx",
-            ref: pj.canvas
-          }), (0, fU.jsx)("div", {
+            ref: YP.canvas
+          }), (0, Xe.jsx)("div", {
             className: "GiftOpeningFlash",
-            ref: pj.flash
-          }), qj && (0, fU.jsxs)("div", {
+            ref: YP.flash
+          }), QP && (0, Xe.jsxs)("div", {
             className: "GiftOpeningTitle",
-            children: [(0, fU.jsx)("div", {
+            children: [(0, Xe.jsx)("div", {
               className: "SmallTextBold",
-              children: eU("giftOpening:sentYou", {
-                name: tU.senderName
+              children: Ne("giftOpening:sentYou", {
+                name: de.senderName
               })
-            }), (0, fU.jsx)(XU, {
-              gift: tU
+            }), (0, Xe.jsx)(We, {
+              gift: de
             })]
-          }), "wait" === IU && wj && (0, fU.jsx)("div", {
+          }), "wait" === ne && sP && (0, Xe.jsx)("div", {
             className: "GiftOpeningHint SmallTextBold",
-            children: eU("giftOpening:tapToOpen")
-          }), (0, fU.jsx)(NU, {
-            gift: tU,
-            shown: "card" === IU || "done" === IU
-          }), "done" !== IU && (0, fU.jsx)("button", {
+            children: Ne("giftOpening:tapToOpen")
+          }), (0, Xe.jsx)(ze, {
+            gift: de,
+            shown: "card" === ne || "done" === ne
+          }), "done" !== ne && (0, Xe.jsx)("button", {
             type: "button",
             className: "GiftOpeningTap",
             "data-pad-default-focus": !0,
-            "aria-label": eU("giftOpening:tapToOpen"),
+            "aria-label": Ne("giftOpening:tapToOpen"),
             onClick: () => {
-              var UU;
-              ("wait" !== IU || wj) && (null === (UU = PU.current) || void 0 === UU || UU.tap())
+              var ee;
+              ("wait" !== ne || sP) && (null === (ee = ae.current) || void 0 === ee || ee.tap())
             }
-          }), uj && (0, fU.jsxs)(uU.i, {
+          }), xP && (0, Xe.jsxs)(xe.i, {
             className: "GiftOpeningSkip",
-            onClick: Tj,
-            children: [eU("giftOpening:skip"), " ", (0, fU.jsx)(AU.c, {
+            onClick: lP,
+            children: [Ne("giftOpening:skip"), " ", (0, Xe.jsx)(Re.b, {
               name: "arrow-right"
             })]
-          }), "done" === IU && (0, fU.jsx)(oU, {
-            gift: tU,
-            preview: RU,
-            analyticsValue: ZU,
+          }), "done" === ne && (0, Xe.jsx)(ke, {
+            gift: de,
+            preview: Se,
+            analyticsValue: ve,
             onReplay: () => {
-              CU(iU + 1)
+              re(oe + 1)
             },
-            onClose: Kj
+            onClose: tP
           })]
         })
       })
     }
   },
-  38943: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => FU
+  38488: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => qe
     });
-    var nU = eU(3454);
+    var Me = Ne(3377);
 
-    function FU(UU) {
-      return UU === (0, nU.h)().WG ? (0, nU.h)().rG : UU
+    function qe(ee) {
+      return ee === (0, Me.g)().Cp ? (0, Me.g)().Ip : ee
     }
   },
-  38931: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      soundManager: () => XU,
-      soundVolumes: () => SU
+  38478: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      soundManager: () => ke,
+      soundVolumes: () => Ke
     });
-    var nU = eU(13544),
-      FU = eU(938),
-      OU = eU(8051),
-      pU = eU(13538),
-      KU = eU(38939),
-      TU = eU(38993),
-      wU = eU(38943),
-      qU = eU(486),
-      uU = eU.n(qU),
-      AU = eU(3454),
-      lU = eU(38984),
-      JU = eU(22),
-      WU = eU(15),
-      aU = eU(38947),
-      zU = eU(38949),
-      fU = eU(38957),
-      tU = eU(38959),
-      HU = eU(38969),
-      DU = eU(38974),
-      RU = eU(38980);
-    const LU = new Set(["note"]),
-      SU = {
+    var Me = Ne(13351),
+      qe = Ne(923),
+      ye = Ne(7918),
+      Ye = Ne(13347),
+      te = Ne(38486),
+      le = Ne(38541),
+      se = Ne(38488),
+      Qe = Ne(468),
+      xe = Ne.n(Qe),
+      Re = Ne(3377),
+      Le = Ne(38536),
+      me = Ne(29),
+      he = Ne(23),
+      ue = Ne(38493),
+      He = Ne(38495),
+      Xe = Ne(38500),
+      de = Ne(38505),
+      Ve = Ne(38507),
+      Fe = Ne(38517),
+      Se = Ne(38526),
+      Ze = Ne(38529);
+    const je = new Set(["note"]),
+      Ke = {
         gunHeadshot: .96,
         bulletShellBounce: .18,
         firstPersonReload: .24,
         thirdPersonReload: .08,
         gunShot: .4
       };
-    const cU = {
-      stop: () => cU,
-      fade: () => cU,
-      rate: () => cU,
+    const ze = {
+      stop: () => ze,
+      fade: () => ze,
+      rate: () => ze,
       stopsAtOnce: () => !1,
       isAlive: () => !1,
       getDurationMs: () => 0,
       getVolume: () => 0,
       getRelativeVolume: () => 0,
-      setRelativeVolume: () => cU,
-      setPannerAttr: () => cU,
-      setPosition: () => cU,
-      setMuffle: () => cU
+      setRelativeVolume: () => ze,
+      setPannerAttr: () => ze,
+      setPosition: () => ze,
+      setMuffle: () => ze
     };
-    class NU {
-      constructor(UU, jU) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new TU.e, this._volumeMultiplier.setMultiplierType("globalVolume", jU), this._howl = (0, KU.countDecodesAs)(new OU.Howl({
-          src: [...(0, nU.r)(UU).src],
+    class We {
+      constructor(ee, Pe) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new le.g, this._volumeMultiplier.setMultiplierType("globalVolume", Pe), this._howl = (0, te.countDecodesAs)(new ye.Howl({
+          src: [...(0, Me.q)(ee).src],
           pool: 15
         }), "sound"), this._howl.once("loaderror", (() => {
           this._loadFailed = !0
         }))
       }
       play() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const jU = this._howl.play(pU.b);
-        UU && this._howl.loop(!0, jU);
-        let eU = 1;
-        (0, pU.c)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), jU);
-        const nU = {
+        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const Pe = this._howl.play(Ye.d);
+        ee && this._howl.loop(!0, Pe);
+        let Ne = 1;
+        (0, Ye.f)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), Pe);
+        const Me = {
           stop: () => {
-            var UU;
-            return null === (UU = this.liveHowl()) || void 0 === UU || UU.stop(jU), nU
+            var ee;
+            return null === (ee = this.liveHowl()) || void 0 === ee || ee.stop(Pe), Me
           },
-          fade: (UU, eU, FU) => {
-            var OU;
-            return null === (OU = this.liveHowl()) || void 0 === OU || OU.fade(UU, eU, FU, jU), nU
+          fade: (ee, Ne, qe) => {
+            var ye;
+            return null === (ye = this.liveHowl()) || void 0 === ye || ye.fade(ee, Ne, qe, Pe), Me
           },
-          rate: UU => {
-            var eU;
-            return null === (eU = this.liveHowl()) || void 0 === eU || eU.rate(UU, jU), nU
+          rate: ee => {
+            var Ne;
+            return null === (Ne = this.liveHowl()) || void 0 === Ne || Ne.rate(ee, Pe), Me
           },
-          stopsAtOnce: () => this._howl.playing(jU) && !this._howl._playLock,
+          stopsAtOnce: () => this._howl.playing(Pe) && !this._howl._playLock,
           isAlive: () => {
-            const UU = this._howl._soundById(jU);
-            return !this._loadFailed && !!UU && !UU._ended
+            const ee = this._howl._soundById(Pe);
+            return !this._loadFailed && !!ee && !ee._ended
           },
-          getDurationMs: () => this._howl._soundById(jU) ? 1e3 * this._howl.duration(jU) / this._howl.rate(jU) : 0,
-          getVolume: () => eU * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => eU,
-          setRelativeVolume: UU => {
-            if (UU > 1) throw new Error("Volume should be <= 1");
-            eU = WU.e.get("soundOnFromAd") ? UU : 0;
-            const FU = this.liveHowl();
-            return FU && (0, pU.c)(FU, Math.min(1, eU * this._volumeMultiplier.getTotalMultipliedVal()), jU), nU
+          getDurationMs: () => this._howl._soundById(Pe) ? 1e3 * this._howl.duration(Pe) / this._howl.rate(Pe) : 0,
+          getVolume: () => Ne * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => Ne,
+          setRelativeVolume: ee => {
+            if (ee > 1) throw new Error("Volume should be <= 1");
+            Ne = he.d.get("soundOnFromAd") ? ee : 0;
+            const qe = this.liveHowl();
+            return qe && (0, Ye.f)(qe, Math.min(1, Ne * this._volumeMultiplier.getTotalMultipliedVal()), Pe), Me
           },
-          setPannerAttr: UU => {
+          setPannerAttr: ee => {
             let {
-              coneInnerAngle: eU,
-              coneOuterAngle: FU = 360,
-              coneOuterGain: OU,
-              distanceModel: pU,
-              maxDistance: KU,
-              panningModel: TU,
-              refDistance: wU,
-              rolloffFactor: qU
-            } = UU;
+              coneInnerAngle: Ne,
+              coneOuterAngle: qe = 360,
+              coneOuterGain: ye,
+              distanceModel: Ye,
+              maxDistance: te,
+              panningModel: le,
+              refDistance: se,
+              rolloffFactor: Qe
+            } = ee;
             return this._setPannerAttr({
-              id: jU,
-              coneInnerAngle: eU,
-              coneOuterAngle: FU,
-              coneOuterGain: OU,
-              distanceModel: pU,
-              maxDistance: KU,
-              panningModel: TU,
-              refDistance: wU,
-              rolloffFactor: qU
-            }), nU
+              id: Pe,
+              coneInnerAngle: Ne,
+              coneOuterAngle: qe,
+              coneOuterGain: ye,
+              distanceModel: Ye,
+              maxDistance: te,
+              panningModel: le,
+              refDistance: se,
+              rolloffFactor: Qe
+            }), Me
           },
-          setPosition: UU => {
-            var eU;
-            return null === (eU = this.liveHowl()) || void 0 === eU || eU.pos(UU[2], UU[1], UU[0], jU), nU
+          setPosition: ee => {
+            var Ne;
+            return null === (Ne = this.liveHowl()) || void 0 === Ne || Ne.pos(ee[2], ee[1], ee[0], Pe), Me
           },
-          setMuffle: UU => {
-            const eU = this.liveHowl();
-            return eU && (0, RU.c)(eU, jU, UU), nU
+          setMuffle: ee => {
+            const Ne = this.liveHowl();
+            return Ne && (0, Ze.c)(Ne, Pe, ee), Me
           }
         };
-        return nU
+        return Me
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -1285,143 +1286,143 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, pU.f)(this._howl, (() => {
+        (0, Ye.i)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(UU) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", UU), this._howl.volume(UU)
+      setGlobalVolume(ee) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", ee), this._howl.volume(ee)
       }
-      _setPannerAttr(UU) {
+      _setPannerAttr(ee) {
         let {
-          id: jU,
-          coneInnerAngle: eU = 360,
-          coneOuterAngle: nU = 360,
-          coneOuterGain: FU = 0,
-          distanceModel: OU = "inverse",
-          maxDistance: pU = 1e3,
-          panningModel: KU = "HRTF",
-          refDistance: TU = lU.e,
-          rolloffFactor: wU = 1
-        } = UU;
-        const qU = this.liveHowl();
-        if (null === qU) return;
-        qU.pannerAttr({
-          coneOuterAngle: nU
-        }, jU);
-        const uU = {
-          coneInnerAngle: eU,
-          coneOuterAngle: nU,
-          coneOuterGain: FU,
-          distanceModel: OU,
-          maxDistance: pU,
-          panningModel: KU,
-          refDistance: TU,
-          rolloffFactor: wU
+          id: Pe,
+          coneInnerAngle: Ne = 360,
+          coneOuterAngle: Me = 360,
+          coneOuterGain: qe = 0,
+          distanceModel: ye = "inverse",
+          maxDistance: Ye = 1e3,
+          panningModel: te = "HRTF",
+          refDistance: le = Le.f,
+          rolloffFactor: se = 1
+        } = ee;
+        const Qe = this.liveHowl();
+        if (null === Qe) return;
+        Qe.pannerAttr({
+          coneOuterAngle: Me
+        }, Pe);
+        const xe = {
+          coneInnerAngle: Ne,
+          coneOuterAngle: Me,
+          coneOuterGain: qe,
+          distanceModel: ye,
+          maxDistance: Ye,
+          panningModel: te,
+          refDistance: le,
+          rolloffFactor: se
         };
-        qU.pannerAttr(uU, jU)
+        Qe.pannerAttr(xe, Pe)
       }
     }
-    const XU = new class {
+    const ke = new class {
       constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new aU.d, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, JU.m.subscribe("appManagerUpdated|soundVolume", (UU => {
-          const jU = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const eU of jU) eU.setGlobalVolume(UU)
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new ue.e, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, me.l.subscribe("appManagerUpdated|soundVolume", (ee => {
+          const Pe = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const Ne of Pe) Ne.setGlobalVolume(ee)
         }))
       }
-      play(UU, jU) {
-        var eU;
-        let OU, pU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (eU = (0, AU.h)()) || void 0 === eU ? void 0 : eU.rG,
-          KU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : lU.d,
-          TU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : lU.e,
-          qU = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var JU;
-        (0, AU.h)() ? OU = !!Array.isArray(pU) || (0, wU.b)(pU) !== (null === (JU = (0, AU.h)()) || void 0 === JU ? void 0 : JU.rG): OU = !1;
-        const WU = (0, nU.j)(UU),
-          zU = this.loadSound(OU ? this.spatialSounds : this.stereoSounds, UU);
-        if (!OU) {
-          const UU = zU.play(qU);
-          return UU.setRelativeVolume(jU), UU
+      play(ee, Pe) {
+        var Ne;
+        let ye, Ye = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (Ne = (0, Re.g)()) || void 0 === Ne ? void 0 : Ne.Ip,
+          te = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Le.d,
+          le = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Le.f,
+          Qe = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var me;
+        (0, Re.g)() ? ye = !!Array.isArray(Ye) || (0, se.d)(Ye) !== (null === (me = (0, Re.g)()) || void 0 === me ? void 0 : me.Ip): ye = !1;
+        const he = (0, Me.i)(ee),
+          He = this.loadSound(ye ? this.spatialSounds : this.stereoSounds, ee);
+        if (!ye) {
+          const ee = He.play(Qe);
+          return ee.setRelativeVolume(Pe), ee
         }
-        const fU = (0, AU.h)(),
-          tU = Array.isArray(pU) ? pU : fU.OE.jR(pU),
-          HU = fU.OE.jR(fU.rG);
-        if (!tU || uU().sqrDist(tU, HU) > KU * KU) return cU;
-        let RU;
-        if (!qU) {
+        const Xe = (0, Re.g)(),
+          de = Array.isArray(Ye) ? Ye : Xe.pW.oV(Ye),
+          Ve = Xe.pW.oV(Xe.Ip);
+        if (!de || xe().sqrDist(de, Ve) > te * te) return ze;
+        let Fe;
+        if (!Qe) {
           if (!this.spatialVoices.admit({
-              group: LU.has(WU) ? null : (0, aU.h)(UU),
-              loudness: (0, aU.f)(jU, uU().Xq(tU, HU), TU),
+              group: je.has(he) ? null : (0, ue.j)(ee),
+              loudness: (0, ue.h)(Pe, xe().sl(de, Ve), le),
               startMs: performance.now(),
               getDurationMs: () => {
-                var UU, jU;
-                return null !== (UU = null === (jU = RU) || void 0 === jU ? void 0 : jU.getDurationMs()) && void 0 !== UU ? UU : 0
+                var ee, Pe;
+                return null !== (ee = null === (Pe = Fe) || void 0 === Pe ? void 0 : Pe.getDurationMs()) && void 0 !== ee ? ee : 0
               },
               isAlive: () => {
-                var UU, jU;
-                return null !== (UU = null === (jU = RU) || void 0 === jU ? void 0 : jU.isAlive()) && void 0 !== UU && UU
+                var ee, Pe;
+                return null !== (ee = null === (Pe = Fe) || void 0 === Pe ? void 0 : Pe.isAlive()) && void 0 !== ee && ee
               },
               canStop: () => {
-                var UU, jU;
-                return null !== (UU = null === (jU = RU) || void 0 === jU ? void 0 : jU.stopsAtOnce()) && void 0 !== UU && UU
+                var ee, Pe;
+                return null !== (ee = null === (Pe = Fe) || void 0 === Pe ? void 0 : Pe.stopsAtOnce()) && void 0 !== ee && ee
               },
               stop: () => {
-                var UU;
-                null === (UU = RU) || void 0 === UU || UU.stop()
+                var ee;
+                null === (ee = Fe) || void 0 === ee || ee.stop()
               }
-            })) return cU
+            })) return ze
         }
-        return RU = zU.play(qU), RU.setRelativeVolume(jU), RU.setPannerAttr({
-          refDistance: TU
-        }), RU.setPosition([tU[0], tU[1] + FU.g.Tl * FU.g.playerEyeToHeightRatio, tU[2]]), !qU && (0, DU.m)() && (0, DU.i)(WU, UU, tU[0] - HU[0], tU[2] - HU[2]), RU
+        return Fe = He.play(Qe), Fe.setRelativeVolume(Pe), Fe.setPannerAttr({
+          refDistance: le
+        }), Fe.setPosition([de[0], de[1] + qe.d.jL * qe.d.playerEyeToHeightRatio, de[2]]), !Qe && (0, Se.f)() && (0, Se.e)(he, ee, de[0] - Ve[0], de[2] - Ve[2]), Fe
       }
-      preload(UU) {
-        const jU = (0, nU.m)(UU) ? [UU] : (0, nU.t)(UU);
-        if (0 === jU.length) throw new Error(`Invalid sound name ${UU} (no sound has it or starts with it)`);
-        for (const eU of jU) this.loadSound(this.stereoSounds, eU)
+      preload(ee) {
+        const Pe = (0, Me.k)(ee) ? [ee] : (0, Me.s)(ee);
+        if (0 === Pe.length) throw new Error(`Invalid sound name ${ee} (no sound has it or starts with it)`);
+        for (const Ne of Pe) this.loadSound(this.stereoSounds, Ne)
       }
-      preloadAtIdle(UU) {
-        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tU.e;
-        const eU = UU.filter((UU => !this.idlePreloads.has(UU)));
-        for (const FU of eU) this.idlePreloads.add(FU);
-        const nU = this.idlePreloadGeneration;
-        (0, fU.b)(eU, {
-          ...jU,
-          ZU: () => nU !== this.idlePreloadGeneration,
-          fetchFile: UU => {
-            this.idlePreloads.delete(UU);
+      preloadAtIdle(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : de.f;
+        const Ne = ee.filter((ee => !this.idlePreloads.has(ee)));
+        for (const qe of Ne) this.idlePreloads.add(qe);
+        const Me = this.idlePreloadGeneration;
+        (0, Xe.b)(Ne, {
+          ...Pe,
+          fN: () => Me !== this.idlePreloadGeneration,
+          fetchFile: ee => {
+            this.idlePreloads.delete(ee);
             try {
-              return this.preload(UU), Promise.resolve()
-            } catch (jU) {
-              return Promise.reject(jU)
+              return this.preload(ee), Promise.resolve()
+            } catch (Pe) {
+              return Promise.reject(Pe)
             }
           }
         })
       }
-      loadSound(UU, jU) {
-        const eU = UU[jU];
-        if (eU) return eU;
-        const FU = this.makeSound(UU, jU);
-        for (const pU of null !== (OU = (0, nU.q)(jU)) && void 0 !== OU ? OU : []) {
-          var OU;
-          UU[pU] || this.makeSound(UU, pU)
+      loadSound(ee, Pe) {
+        const Ne = ee[Pe];
+        if (Ne) return Ne;
+        const qe = this.makeSound(ee, Pe);
+        for (const Ye of null !== (ye = (0, Me.n)(Pe)) && void 0 !== ye ? ye : []) {
+          var ye;
+          ee[Ye] || this.makeSound(ee, Ye)
         }
-        return FU
+        return qe
       }
-      makeSound(UU, jU) {
-        (0, tU.i)(jU);
-        const eU = new NU(jU, WU.e.get("soundVolume"));
-        return UU[jU] = eU, eU
+      makeSound(ee, Pe) {
+        (0, Ve.b)(Pe);
+        const Ne = new We(Pe, he.d.get("soundVolume"));
+        return ee[Pe] = Ne, Ne
       }
       freeSoundsAfterGame() {
-        (0, HU.d)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, Fe.d)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const UU of [this.stereoSounds, this.spatialSounds])
-          for (const [jU, eU] of Object.entries(UU)) !zU.d.has((0, nU.j)(jU)) && eU.loaded() && (eU.unloadOnceIdle(), delete UU[jU])
+        for (const ee of [this.stereoSounds, this.spatialSounds])
+          for (const [Pe, Ne] of Object.entries(ee)) !He.b.has((0, Me.i)(Pe)) && Ne.loaded() && (Ne.unloadOnceIdle(), delete ee[Pe])
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

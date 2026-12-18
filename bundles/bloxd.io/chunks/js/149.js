@@ -1,103 +1,103 @@
 export const id = 149;
 export const ids = [149];
 export const modules = {
-  8181: (UU, jU, eU) => {
-    var nU = eU(8187);
+  8075: (ee, Pe, Ne) => {
+    var Me = Ne(8081);
 
-    function FU() {}
+    function qe() {}
 
-    function OU() {}
-    OU.resetWarningCache = FU, UU.exports = function() {
-      function UU(UU, jU, eU, FU, OU, pU) {
-        if (pU !== nU) {
-          var KU = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw KU.name = "Invariant Violation", KU
+    function ye() {}
+    ye.resetWarningCache = qe, ee.exports = function() {
+      function ee(ee, Pe, Ne, qe, ye, Ye) {
+        if (Ye !== Me) {
+          var te = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw te.name = "Invariant Violation", te
         }
       }
 
-      function jU() {
-        return UU
+      function Pe() {
+        return ee
       }
-      UU.isRequired = UU;
-      var eU = {
-        array: UU,
-        bigint: UU,
-        bool: UU,
-        func: UU,
-        number: UU,
-        object: UU,
-        string: UU,
-        symbol: UU,
-        any: UU,
-        arrayOf: jU,
-        element: UU,
-        elementType: UU,
-        instanceOf: jU,
-        node: UU,
-        objectOf: jU,
-        oneOf: jU,
-        oneOfType: jU,
-        shape: jU,
-        exact: jU,
-        checkPropTypes: OU,
-        resetWarningCache: FU
+      ee.isRequired = ee;
+      var Ne = {
+        array: ee,
+        bigint: ee,
+        bool: ee,
+        func: ee,
+        number: ee,
+        object: ee,
+        string: ee,
+        symbol: ee,
+        any: ee,
+        arrayOf: Pe,
+        element: ee,
+        elementType: ee,
+        instanceOf: Pe,
+        node: ee,
+        objectOf: Pe,
+        oneOf: Pe,
+        oneOfType: Pe,
+        shape: Pe,
+        exact: Pe,
+        checkPropTypes: ye,
+        resetWarningCache: qe
       };
-      return eU.PropTypes = eU, eU
+      return Ne.PropTypes = Ne, Ne
     }
   },
-  8179: (UU, jU, eU) => {
-    UU.exports = eU(8181)()
+  8068: (ee, Pe, Ne) => {
+    ee.exports = Ne(8075)()
   },
-  8187: UU => {
-    UU.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  8081: ee => {
+    ee.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  38808: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      CreateCustomLobby: () => ZU
+  38344: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      CreateCustomLobby: () => ve
     });
-    var nU = eU(1621),
-      FU = (eU(38810), eU(7241)),
-      OU = eU(70),
-      pU = eU(2351),
-      KU = eU(1406),
-      TU = eU.n(KU),
-      wU = eU(5339),
-      qU = eU(1475),
-      uU = eU(1538),
-      AU = eU(3172),
-      lU = eU(1979),
-      JU = eU(38819),
-      WU = eU(1527),
-      aU = eU(127),
-      zU = eU(2037),
-      fU = eU(15),
-      tU = eU(1982),
-      HU = eU(783),
-      DU = eU(8137),
-      RU = eU(136),
-      LU = eU(811),
-      SU = eU(448),
-      cU = eU(8143),
-      NU = eU(1899),
-      XU = eU(38826),
-      oU = eU(38835),
-      EU = eU(1662),
-      BU = eU(1435);
+    var Me = Ne(1623),
+      qe = (Ne(38350), Ne(7145)),
+      ye = Ne(64),
+      Ye = Ne(2327),
+      te = Ne(1373),
+      le = Ne.n(te),
+      se = Ne(5255),
+      Qe = Ne(1464),
+      xe = Ne(1541),
+      Re = Ne(3112),
+      Le = Ne(1974),
+      me = Ne(38352),
+      he = Ne(1535),
+      ue = Ne(120),
+      He = Ne(2028),
+      Xe = Ne(23),
+      de = Ne(1979),
+      Ve = Ne(755),
+      Fe = Ne(8013),
+      Se = Ne(124),
+      Ze = Ne(792),
+      je = Ne(437),
+      Ke = Ne(8028),
+      ze = Ne(1874),
+      We = Ne(38359),
+      ke = Ne(38364),
+      De = Ne(1658),
+      Je = Ne(1411);
 
-    function ZU(UU) {
-      var jU, eU, KU, ZU;
+    function ve(ee) {
+      var Pe, Ne, te, ve;
       let {
-        gameNameWithVariation: rU,
-        close: YU,
-        initialDefaultGamemode: IU
-      } = UU;
+        gameNameWithVariation: pe,
+        close: Ae,
+        initialDefaultGamemode: ne
+      } = ee;
       const {
-        t: GU
-      } = (0, WU.P)(), hU = (0, zU.useNavigatePreserveSearch)(), [VU, yU] = (0, OU.useState)("Enter"), [iU, gU] = (0, OU.useState)(""), QU = OU.useRef(null), CU = null === (jU = RU.b[rU]) || void 0 === jU ? void 0 : jU.showWorldsInsteadOfCustomLobbies, mU = CU ? 1 : null === (eU = RU.b[rU]) || void 0 === eU ? void 0 : eU.customLobbyCustomSchematicLimit, [kU, sU] = (0, OU.useState)(!CU);
-      IU || (IU = "classic_creative" === rU || "classic_creativeFlat" === rU ? "creative" : "classic" === rU ? "peaceful" : "survival");
-      const bU = {
+        t: Ue
+      } = (0, he.D)(), we = (0, He.useNavigatePreserveSearch)(), [Ee, Te] = (0, ye.useState)("Enter"), [oe, ge] = (0, ye.useState)(""), Ge = ye.useRef(null), re = null === (Pe = Se.d[pe]) || void 0 === Pe ? void 0 : Pe.showWorldsInsteadOfCustomLobbies, Be = re ? 1 : null === (Ne = Se.d[pe]) || void 0 === Ne ? void 0 : Ne.customLobbyCustomSchematicLimit, [Ce, fe] = (0, ye.useState)(!re);
+      ne || (ne = "classic_creative" === pe || "classic_creativeFlat" === pe ? "creative" : "classic" === pe ? "peaceful" : "survival");
+      const Ie = {
         baseOptions: {
-          gameNameWithVariation: CU ? "classic" : rU,
+          gameNameWithVariation: re ? "classic" : pe,
           name: "",
           visibility: "unlisted"
         },
@@ -107,13 +107,13 @@ export const modules = {
           emojis: ""
         },
         mapOptions: {
-          mapType: "classic_creativeFlat" === rU ? "flat" : "default",
+          mapType: "classic_creativeFlat" === pe ? "flat" : "default",
           schematicIdList: []
         },
         worldOptions: null
       };
-      CU && (bU.worldOptions = {
-        defaultGamemode: IU,
+      re && (Ie.worldOptions = {
+        defaultGamemode: ne,
         disableProtectors: !1,
         spawnProtection: !0,
         disableTpRequests: !1,
@@ -130,827 +130,827 @@ export const modules = {
         enableSpawnReset: !1,
         enableDayNight: !0
       });
-      const [MU, xU] = (0, OU.useState)(bU), [vU, PU] = (0, OU.useState)(null);
+      const [ie, Oe] = (0, ye.useState)(Ie), [ce, ae] = (0, ye.useState)(null);
 
-      function dU(UU, jU) {
-        xU({
-          ...MU,
+      function be(ee, Pe) {
+        Oe({
+          ...ie,
           baseOptions: {
-            ...MU.baseOptions,
-            [UU]: jU
+            ...ie.baseOptions,
+            [ee]: Pe
           }
         })
       }
 
-      function Uj(UU, jU) {
-        xU({
-          ...MU,
+      function eP(ee, Pe) {
+        Oe({
+          ...ie,
           listedOptions: {
-            ...MU.listedOptions,
-            [UU]: jU
+            ...ie.listedOptions,
+            [ee]: Pe
           }
         })
       }
 
-      function jj(UU, jU) {
-        xU({
-          ...MU,
+      function PP(ee, Pe) {
+        Oe({
+          ...ie,
           worldOptions: {
-            ...MU.worldOptions,
-            [UU]: jU
+            ...ie.worldOptions,
+            [ee]: Pe
           }
         })
       }
 
-      function ej(UU) {
-        xU({
-          ...MU,
+      function NP(ee) {
+        Oe({
+          ...ie,
           mapOptions: {
-            ...MU.mapOptions,
-            ...UU
+            ...ie.mapOptions,
+            ...ee
           }
         })
-      }(0, OU.useEffect)((() => {
-        AU.c.getNewStarterName().then((UU => {
-          xU((jU => "" !== jU.baseOptions.name ? jU : {
-            ...jU,
+      }(0, ye.useEffect)((() => {
+        Re.c.getNewStarterName().then((ee => {
+          Oe((Pe => "" !== Pe.baseOptions.name ? Pe : {
+            ...Pe,
             baseOptions: {
-              ...jU.baseOptions,
-              name: UU
+              ...Pe.baseOptions,
+              name: ee
             }
           }))
-        })).catch((UU => {
-          console.error("Error getting new starter name:", UU)
+        })).catch((ee => {
+          console.error("Error getting new starter name:", ee)
         }))
-      }), []), (0, OU.useEffect)((() => {
-        "customSchematic" === MU.mapOptions.mapType && null === vU && (0, qU.postJsonWithMetricsCookiesAndJsonResponse)(`${uU.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
+      }), []), (0, ye.useEffect)((() => {
+        "customSchematic" === ie.mapOptions.mapType && null === ce && (0, Qe.postJsonWithMetricsCookiesAndJsonResponse)(`${xe.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
           retries: 0,
           minTimeout: 3e3
-        }).then((UU => {
-          PU(UU)
+        }).then((ee => {
+          ae(ee)
         }))
-      }), [MU.mapOptions.mapType, vU]);
-      const nj = {
+      }), [ie.mapOptions.mapType, ce]);
+      const MP = {
           tpRequests: {
-            isEnabled: () => !MU.worldOptions.disableTpRequests,
-            iL: UU => {
-              jj("disableTpRequests", !UU)
+            isEnabled: () => !ie.worldOptions.disableTpRequests,
+            bZ: ee => {
+              PP("disableTpRequests", !ee)
             }
           },
           spawnProtection: {
-            isEnabled: () => MU.worldOptions.spawnProtection,
-            iL: UU => {
-              jj("spawnProtection", UU)
+            isEnabled: () => ie.worldOptions.spawnProtection,
+            bZ: ee => {
+              PP("spawnProtection", ee)
             }
           },
           spawnReset: {
-            isEnabled: () => MU.worldOptions.enableSpawnReset,
-            iL: UU => {
-              jj("enableSpawnReset", UU)
+            isEnabled: () => ie.worldOptions.enableSpawnReset,
+            bZ: ee => {
+              PP("enableSpawnReset", ee)
             }
           },
           smpMarketplace: {
-            isEnabled: () => MU.worldOptions.enableSmpMarketplace,
-            iL: UU => {
-              jj("enableSmpMarketplace", UU)
+            isEnabled: () => ie.worldOptions.enableSmpMarketplace,
+            bZ: ee => {
+              PP("enableSmpMarketplace", ee)
             }
           },
           survivalGuns: {
-            isEnabled: () => MU.worldOptions.enableSurvivalGuns,
-            iL: UU => {
-              jj("enableSurvivalGuns", UU)
+            isEnabled: () => ie.worldOptions.enableSurvivalGuns,
+            bZ: ee => {
+              PP("enableSurvivalGuns", ee)
             }
           },
           fallDamage: {
-            isEnabled: () => !MU.worldOptions.disableFallDamage,
-            iL: UU => {
-              jj("disableFallDamage", !UU)
+            isEnabled: () => !ie.worldOptions.disableFallDamage,
+            bZ: ee => {
+              PP("disableFallDamage", !ee)
             }
           },
           dayNight: {
-            isEnabled: () => MU.worldOptions.enableDayNight,
-            iL: UU => {
-              jj("enableDayNight", UU)
+            isEnabled: () => ie.worldOptions.enableDayNight,
+            bZ: ee => {
+              PP("enableDayNight", ee)
             }
           }
         },
-        Fj = "Enter" !== VU,
-        Oj = (0, BU.jsx)(DU.f, {
+        qP = "Enter" !== Ee,
+        yP = (0, Je.jsx)(Fe.e, {
           className: "NameInput",
           label: "general:name",
-          disabled: "Enter" !== VU,
-          children: (0, BU.jsx)(pU.c, {
-            domRef: QU,
-            onValueChange: (UU, jU) => {
-              const eU = (0, SU.lb)(UU);
-              dU("name", eU), QU.current.value = eU
+          disabled: "Enter" !== Ee,
+          children: (0, Je.jsx)(Ye.b, {
+            domRef: Ge,
+            onValueChange: (ee, Pe) => {
+              const Ne = (0, je.fb)(ee);
+              be("name", Ne), Ge.current.value = Ne
             },
-            maxLength: SU.E,
-            defaultValue: MU.baseOptions.name
+            maxLength: je.G,
+            defaultValue: ie.baseOptions.name
           })
         });
-      return (0, BU.jsxs)("div", {
-        className: TU()("CreateCustomLobby", {
-          CreateCustomLobbySuccess: "Success" === VU,
-          AdvancedMode: kU
+      return (0, Je.jsxs)("div", {
+        className: le()("CreateCustomLobby", {
+          CreateCustomLobbySuccess: "Success" === Ee,
+          AdvancedMode: Ce
         }),
-        children: [(0, BU.jsx)(EU.c, {
-          children: GU(CU ? "homePage:createWorld" : "homePage:createCustomLobby")
-        }), "Success" === VU && (0, BU.jsxs)("div", {
+        children: [(0, Je.jsx)(De.b, {
+          children: Ue(re ? "homePage:createWorld" : "homePage:createCustomLobby")
+        }), "Success" === Ee && (0, Je.jsxs)("div", {
           className: "CreateCustomLobbySuccessOverlay",
-          children: [(0, BU.jsxs)("div", {
+          children: [(0, Je.jsxs)("div", {
             className: "CreateCustomLobbySuccessTitle FullyFancyText AnimFadeInScaleUp",
-            children: [(0, BU.jsx)(NU.c, {
+            children: [(0, Je.jsx)(ze.b, {
               name: "check"
-            }), (0, BU.jsx)(tU.d, {})]
-          }), (0, BU.jsx)("div", {
+            }), (0, Je.jsx)(de.c, {})]
+          }), (0, Je.jsx)("div", {
             className: "CreateCustomLobbySuccessButtons AnimFadeInScaleUp",
-            children: (0, BU.jsx)(lU.o, {
+            children: (0, Je.jsx)(Le.m, {
               padDefaultFocus: !0,
               onClick: () => {
-                (0, fU.m)("worldCreation"), hU((0, aU.e)(rU, MU.baseOptions.name))
+                (0, Xe.l)("worldCreation"), we((0, ue.c)(pe, ie.baseOptions.name))
               },
-              children: GU("homePage:joinLobbyName", {
-                lobbyName: MU.baseOptions.name
+              children: Ue("homePage:joinLobbyName", {
+                lobbyName: ie.baseOptions.name
               })
             })
           })]
-        }), (0, BU.jsx)(oU.e, {
-          locked: Fj,
-          children: (0, BU.jsxs)("div", {
+        }), (0, Je.jsx)(ke.b, {
+          locked: qP,
+          children: (0, Je.jsxs)("div", {
             className: "CreateCustomLobbyFields",
-            children: [!kU && Oj, kU && (0, BU.jsxs)("div", {
+            children: [!Ce && yP, Ce && (0, Je.jsxs)("div", {
               className: "BloxdForm",
-              children: [(0, BU.jsx)("div", {
+              children: [(0, Je.jsx)("div", {
                 className: "SectionTitle",
-                children: GU("customLobby:generalOptions")
-              }), (0, BU.jsxs)(nU.c, {
+                children: Ue("customLobby:generalOptions")
+              }), (0, Je.jsxs)(Me.e, {
                 level: 2,
                 className: "SectionBody",
-                children: [Oj, (0, BU.jsx)(DU.f, {
+                children: [yP, (0, Je.jsx)(Fe.e, {
                   label: "customLobby:visibility",
-                  circleInfoText: GU("customLobby:visibilityDescription"),
-                  disabled: "Enter" !== VU,
-                  children: (0, BU.jsx)(wU.e, {
-                    options: FU.s.map((UU => ({
-                      value: UU,
-                      label: FU.g[UU]
+                  circleInfoText: Ue("customLobby:visibilityDescription"),
+                  disabled: "Enter" !== Ee,
+                  children: (0, Je.jsx)(se.d, {
+                    options: qe.r.map((ee => ({
+                      value: ee,
+                      label: qe.f[ee]
                     }))),
-                    value: MU.baseOptions.visibility,
-                    onChange: UU => {
-                      dU("visibility", UU.value)
+                    value: ie.baseOptions.visibility,
+                    onChange: ee => {
+                      be("visibility", ee.value)
                     }
                   })
                 })]
               })]
-            }), CU && (0, BU.jsx)(XU.d, {
-              value: MU.worldOptions.defaultGamemode,
-              onChange: UU => {
-                jj("defaultGamemode", UU)
+            }), re && (0, Je.jsx)(We.b, {
+              value: ie.worldOptions.defaultGamemode,
+              onChange: ee => {
+                PP("defaultGamemode", ee)
               },
-              showAll: kU,
-              disabled: Fj
-            }), (CU || !(0, HU.I)(mU) && mU > 0) && (0, BU.jsx)(XU.e, {
-              mapTypes: CU ? FU.F : FU.r,
-              value: MU.mapOptions.mapType,
-              onChange: UU => {
-                const jU = {
-                  mapType: UU
+              showAll: Ce,
+              disabled: qP
+            }), (re || !(0, Ve.B)(Be) && Be > 0) && (0, Je.jsx)(We.f, {
+              mapTypes: re ? qe.C : qe.o,
+              value: ie.mapOptions.mapType,
+              onChange: ee => {
+                const Pe = {
+                  mapType: ee
                 };
-                "customSchematic" !== UU && (jU.schematicIdList = []), ej(jU)
+                "customSchematic" !== ee && (Pe.schematicIdList = []), NP(Pe)
               },
-              showAll: kU,
-              disabled: Fj,
-              children: "customSchematic" === MU.mapOptions.mapType && (0, BU.jsxs)(BU.Fragment, {
-                children: [(0, BU.jsxs)("div", {
+              showAll: Ce,
+              disabled: qP,
+              children: "customSchematic" === ie.mapOptions.mapType && (0, Je.jsxs)(Je.Fragment, {
+                children: [(0, Je.jsxs)("div", {
                   className: "SchematicListTitle AnimFadeIn",
-                  children: [CU && GU("customLobby:selectWorldSchematic"), !CU && GU("customLobby:selectCustomLobbySchematics", {
-                    schematicLimit: mU
+                  children: [re && Ue("customLobby:selectWorldSchematic"), !re && Ue("customLobby:selectCustomLobbySchematics", {
+                    schematicLimit: Be
                   })]
-                }), (0, BU.jsx)("div", {
-                  className: TU()("SchematicListContainer AnimFadeIn", {
-                    SchematicListContainerDisabled: "Enter" !== VU
+                }), (0, Je.jsx)("div", {
+                  className: le()("SchematicListContainer AnimFadeIn", {
+                    SchematicListContainerDisabled: "Enter" !== Ee
                   }),
-                  children: (0, BU.jsx)(JU.c, {
-                    loading: null === vU,
-                    schematics: null !== vU && void 0 !== vU ? vU : [],
-                    onSchematicPicked: function(UU) {
-                      const jU = MU.mapOptions.schematicIdList;
-                      if (jU.includes(UU.schematicId)) ej({
-                        schematicIdList: jU.filter((jU => jU !== UU.schematicId))
+                  children: (0, Je.jsx)(me.c, {
+                    loading: null === ce,
+                    schematics: null !== ce && void 0 !== ce ? ce : [],
+                    onSchematicPicked: function(ee) {
+                      const Pe = ie.mapOptions.schematicIdList;
+                      if (Pe.includes(ee.schematicId)) NP({
+                        schematicIdList: Pe.filter((Pe => Pe !== ee.schematicId))
                       });
                       else {
-                        if (mU && MU.mapOptions.schematicIdList.length >= mU) return;
-                        ej({
-                          schematicIdList: [...MU.mapOptions.schematicIdList, UU.schematicId]
+                        if (Be && ie.mapOptions.schematicIdList.length >= Be) return;
+                        NP({
+                          schematicIdList: [...ie.mapOptions.schematicIdList, ee.schematicId]
                         })
                       }
                     },
-                    selectedSchematicIdList: MU.mapOptions.schematicIdList,
+                    selectedSchematicIdList: ie.mapOptions.schematicIdList,
                     disableAutoExport: !0
                   })
                 })]
               })
-            }), kU && (0, BU.jsxs)("div", {
+            }), Ce && (0, Je.jsxs)("div", {
               className: "BloxdForm",
-              children: [(0, BU.jsx)("div", {
+              children: [(0, Je.jsx)("div", {
                 className: "SectionTitle",
-                children: GU("customLobby:listedOptions")
-              }), (0, BU.jsxs)(nU.c, {
+                children: Ue("customLobby:listedOptions")
+              }), (0, Je.jsxs)(Me.e, {
                 level: 2,
                 className: "SectionBody",
-                children: [(0, BU.jsx)(DU.f, {
+                children: [(0, Je.jsx)(Fe.e, {
                   label: "general:description",
                   className: "CustomLobbyDescription",
-                  disabled: "Enter" !== VU,
-                  children: (0, BU.jsx)(pU.c, {
-                    onValueChange: (UU, jU) => {
-                      Uj("description", UU)
+                  disabled: "Enter" !== Ee,
+                  children: (0, Je.jsx)(Ye.b, {
+                    onValueChange: (ee, Pe) => {
+                      eP("description", ee)
                     },
                     maxLength: 100,
-                    defaultValue: MU.listedOptions.description
+                    defaultValue: ie.listedOptions.description
                   })
-                }), (0, BU.jsx)(DU.f, {
+                }), (0, Je.jsx)(Fe.e, {
                   label: "general:color",
                   circleInfoText: "customLobby:lobbyColorDescription",
-                  disabled: "Enter" !== VU,
-                  children: (0, BU.jsx)(nU.c, {
+                  disabled: "Enter" !== Ee,
+                  children: (0, Je.jsx)(Me.e, {
                     level: 2,
                     surface: "panel",
                     className: "OtherInput",
-                    children: (0, BU.jsx)("input", {
+                    children: (0, Je.jsx)("input", {
                       type: "color",
-                      value: MU.listedOptions.color,
-                      onChange: UU => {
-                        Uj("color", UU.target.value)
+                      value: ie.listedOptions.color,
+                      onChange: ee => {
+                        eP("color", ee.target.value)
                       }
                     })
                   })
-                }), (0, BU.jsx)(DU.f, {
+                }), (0, Je.jsx)(Fe.e, {
                   label: "general:emojis",
                   circleInfoText: "customLobby:lobbyEmojisDescription",
-                  disabled: "Enter" !== VU,
-                  children: (0, BU.jsx)(pU.c, {
-                    onValueChange: (UU, jU) => {
-                      Uj("emojis", UU)
+                  disabled: "Enter" !== Ee,
+                  children: (0, Je.jsx)(Ye.b, {
+                    onValueChange: (ee, Pe) => {
+                      eP("emojis", ee)
                     },
                     maxLength: 6,
-                    defaultValue: MU.listedOptions.emojis
+                    defaultValue: ie.listedOptions.emojis
                   })
                 })]
               })]
-            }), kU && CU && (0, BU.jsxs)("div", {
+            }), Ce && re && (0, Je.jsxs)("div", {
               className: "BloxdForm",
-              children: [(0, BU.jsx)("div", {
+              children: [(0, Je.jsx)("div", {
                 className: "SectionTitle",
-                children: GU("customLobby:advancedOptions")
-              }), (0, BU.jsxs)(nU.c, {
+                children: Ue("customLobby:advancedOptions")
+              }), (0, Je.jsxs)(Me.e, {
                 level: 2,
                 className: "SectionBody",
-                children: [(0, BU.jsx)(DU.f, {
+                children: [(0, Je.jsx)(Fe.e, {
                   label: "classic:worldGenSeed",
-                  disabled: "Enter" !== VU,
-                  children: (0, BU.jsx)(pU.c, {
-                    onValueChange: (UU, jU) => {
-                      jj("worldGenSeed", UU)
+                  disabled: "Enter" !== Ee,
+                  children: (0, Je.jsx)(Ye.b, {
+                    onValueChange: (ee, Pe) => {
+                      PP("worldGenSeed", ee)
                     },
-                    maxLength: SU.E
+                    maxLength: je.G
                   })
-                }), (0, BU.jsx)(DU.f, {
+                }), (0, Je.jsx)(Fe.e, {
                   label: "classic:disableProtectors",
-                  disabled: "Enter" !== VU,
-                  children: (0, BU.jsx)(DU.b, {
-                    checked: MU.worldOptions.disableProtectors,
-                    setChecked: UU => {
-                      jj("disableProtectors", UU)
+                  disabled: "Enter" !== Ee,
+                  children: (0, Je.jsx)(Fe.c, {
+                    checked: ie.worldOptions.disableProtectors,
+                    setChecked: ee => {
+                      PP("disableProtectors", ee)
                     }
                   })
-                }), (0, BU.jsx)(DU.f, {
+                }), (0, Je.jsx)(Fe.e, {
                   label: "classic:disableTribeCreation",
-                  disabled: "Enter" !== VU,
-                  children: (0, BU.jsx)(DU.b, {
-                    checked: MU.worldOptions.disableTribeCreation,
-                    setChecked: UU => {
-                      jj("disableTribeCreation", UU)
+                  disabled: "Enter" !== Ee,
+                  children: (0, Je.jsx)(Fe.c, {
+                    checked: ie.worldOptions.disableTribeCreation,
+                    setChecked: ee => {
+                      PP("disableTribeCreation", ee)
                     }
                   })
-                }), (0, BU.jsx)(DU.f, {
+                }), (0, Je.jsx)(Fe.e, {
                   label: "classic:voidDeathHeight",
                   circleInfoText: "classic:voidDeathHeightDescription",
-                  disabled: "Enter" !== VU,
-                  children: (0, BU.jsx)("input", {
+                  disabled: "Enter" !== Ee,
+                  children: (0, Je.jsx)("input", {
                     type: "number",
-                    max: LU.B,
-                    value: null !== (KU = MU.worldOptions.voidDeathHeight) && void 0 !== KU ? KU : "",
-                    onChange: UU => {
-                      const jU = parseInt(UU.target.value);
-                      jj("voidDeathHeight", isNaN(jU) ? null : jU)
+                    max: Ze.A,
+                    value: null !== (te = ie.worldOptions.voidDeathHeight) && void 0 !== te ? te : "",
+                    onChange: ee => {
+                      const Pe = parseInt(ee.target.value);
+                      PP("voidDeathHeight", isNaN(Pe) ? null : Pe)
                     }
                   })
-                }), (0, BU.jsx)(DU.f, {
+                }), (0, Je.jsx)(Fe.e, {
                   label: "classic:disableLobbySpawn",
-                  disabled: "Enter" !== VU,
-                  children: (0, BU.jsx)(DU.b, {
-                    checked: MU.worldOptions.disableLobbySpawn,
-                    setChecked: UU => {
-                      jj("disableLobbySpawn", UU)
+                  disabled: "Enter" !== Ee,
+                  children: (0, Je.jsx)(Fe.c, {
+                    checked: ie.worldOptions.disableLobbySpawn,
+                    setChecked: ee => {
+                      PP("disableLobbySpawn", ee)
                     }
                   })
-                }), (0, BU.jsx)(DU.f, {
+                }), (0, Je.jsx)(Fe.e, {
                   label: "classic:worldBorder",
                   circleInfoText: "classic:worldBorderDescription",
-                  disabled: "Enter" !== VU,
-                  children: (0, BU.jsx)("input", {
+                  disabled: "Enter" !== Ee,
+                  children: (0, Je.jsx)("input", {
                     type: "number",
-                    min: LU.H,
-                    max: LU.E,
-                    value: null !== (ZU = MU.worldOptions.worldBorder) && void 0 !== ZU ? ZU : "",
-                    onChange: UU => {
-                      const jU = parseInt(UU.target.value);
-                      jj("worldBorder", isNaN(jU) ? null : jU)
+                    min: Ze.H,
+                    max: Ze.D,
+                    value: null !== (ve = ie.worldOptions.worldBorder) && void 0 !== ve ? ve : "",
+                    onChange: ee => {
+                      const Pe = parseInt(ee.target.value);
+                      PP("worldBorder", isNaN(Pe) ? null : Pe)
                     }
                   })
-                }), (0, BU.jsx)(DU.f, {
+                }), (0, Je.jsx)(Fe.e, {
                   label: "classic:disableMobs",
-                  disabled: "Enter" !== VU,
-                  children: (0, BU.jsx)(DU.b, {
-                    checked: MU.worldOptions.disableMobs,
-                    setChecked: UU => {
-                      jj("disableMobs", UU)
+                  disabled: "Enter" !== Ee,
+                  children: (0, Je.jsx)(Fe.c, {
+                    checked: ie.worldOptions.disableMobs,
+                    setChecked: ee => {
+                      PP("disableMobs", ee)
                     }
                   })
-                }), (0, BU.jsx)(DU.f, {
+                }), (0, Je.jsx)(Fe.e, {
                   label: "classic:disableReplays",
                   circleInfoText: "classic:disableReplaysDescription",
-                  disabled: "Enter" !== VU,
-                  children: (0, BU.jsx)(DU.b, {
-                    checked: !0 === MU.worldOptions.disableReplays,
-                    setChecked: UU => {
-                      jj("disableReplays", UU)
+                  disabled: "Enter" !== Ee,
+                  children: (0, Je.jsx)(Fe.c, {
+                    checked: !0 === ie.worldOptions.disableReplays,
+                    setChecked: ee => {
+                      PP("disableReplays", ee)
                     }
                   })
                 })]
               })]
-            }), CU && (0, BU.jsx)(cU.e, {
-              callbacks: nj,
-              disabled: "Enter" !== VU,
-              advancedMode: kU
+            }), re && (0, Je.jsx)(Ke.c, {
+              callbacks: MP,
+              disabled: "Enter" !== Ee,
+              advancedMode: Ce
             })]
           })
-        }), (0, BU.jsxs)("div", {
+        }), (0, Je.jsxs)("div", {
           className: "CreateCustomLobbyFooter",
-          children: [(0, BU.jsx)(lU.o, {
+          children: [(0, Je.jsx)(Le.m, {
             className: "CreateCustomLobbyButton",
             padDefaultFocus: !0,
-            loading: "Enter" !== VU,
+            loading: "Enter" !== Ee,
             onClick: () => {
               !async function() {
-                if ("Enter" === VU) {
-                  yU("Loading"), gU("");
+                if ("Enter" === Ee) {
+                  Te("Loading"), ge("");
                   try {
-                    await AU.c.createCustomLobby(MU), yU("Success")
-                  } catch (UU) {
-                    gU(UU.message), console.error(UU.message), yU("Enter")
+                    await Re.c.createCustomLobby(ie), Te("Success")
+                  } catch (ee) {
+                    ge(ee.message), console.error(ee.message), Te("Enter")
                   }
                 }
               }()
             },
-            children: GU("general:create")
-          }), CU && (0, BU.jsx)("div", {
+            children: Ue("general:create")
+          }), re && (0, Je.jsx)("div", {
             className: "CreateCustomLobbyAdvancedToggle",
-            "data-pad-ignore": Fj || void 0,
-            children: (0, BU.jsx)(DU.f, {
+            "data-pad-ignore": qP || void 0,
+            children: (0, Je.jsx)(Fe.e, {
               label: "customLobby:showAdvancedOptions",
-              disabled: Fj,
+              disabled: qP,
               onLabelClick: () => {
-                sU(!kU)
+                fe(!Ce)
               },
-              children: (0, BU.jsx)(DU.b, {
-                checked: kU,
-                setChecked: sU
+              children: (0, Je.jsx)(Fe.c, {
+                checked: Ce,
+                setChecked: fe
               })
             })
-          }), iU && (0, BU.jsx)("div", {
+          }), oe && (0, Je.jsx)("div", {
             className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: iU
+            children: oe
           })]
         })]
       })
     }
   },
-  38835: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => TU
+  38364: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => le
     });
-    var nU = eU(1406),
-      FU = eU.n(nU),
-      OU = eU(70),
-      pU = eU(7195),
-      KU = eU(1435);
+    var Me = Ne(1373),
+      qe = Ne.n(Me),
+      ye = Ne(64),
+      Ye = Ne(7086),
+      te = Ne(1411);
 
-    function TU(UU) {
+    function le(ee) {
       let {
-        locked: jU,
-        children: eU
-      } = UU;
-      const nU = (0, OU.useRef)(null),
-        TU = (0, pU.f)(nU, "y");
-      return (0, KU.jsx)("div", {
-        ref: nU,
-        className: FU()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: TU.before,
-          CreateCustomLobbyBodyMoreBelow: TU.after
+        locked: Pe,
+        children: Ne
+      } = ee;
+      const Me = (0, ye.useRef)(null),
+        le = (0, Ye.e)(Me, "y");
+      return (0, te.jsx)("div", {
+        ref: Me,
+        className: qe()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: le.before,
+          CreateCustomLobbyBodyMoreBelow: le.after
         }),
-        "data-pad-ignore": jU || void 0,
-        children: eU
+        "data-pad-ignore": Pe || void 0,
+        children: Ne
       })
     }
   },
-  38819: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => AU,
-      f: () => JU
+  38352: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Re,
+      d: () => me
     });
-    var nU = eU(70),
-      FU = eU(1853),
-      OU = eU(1527),
-      pU = eU(1985),
-      KU = eU(6668),
-      TU = eU(8131),
-      wU = eU(1621),
-      qU = eU(1662),
-      uU = eU(1435);
+    var Me = Ne(64),
+      qe = Ne(1834),
+      ye = Ne(1535),
+      Ye = Ne(1982),
+      te = Ne(6541),
+      le = Ne(8002),
+      se = Ne(1623),
+      Qe = Ne(1658),
+      xe = Ne(1411);
 
-    function AU(UU) {
+    function Re(ee) {
       let {
-        loading: jU,
-        schematics: eU,
-        onSchematicPicked: nU,
-        selectedSchematicIdList: FU = [],
-        disableAutoExport: TU
-      } = UU;
+        loading: Pe,
+        schematics: Ne,
+        onSchematicPicked: Me,
+        selectedSchematicIdList: qe = [],
+        disableAutoExport: le
+      } = ee;
       const {
-        t: wU
-      } = (0, OU.P)();
-      return (0, uU.jsxs)("div", {
+        t: se
+      } = (0, ye.D)();
+      return (0, xe.jsxs)("div", {
         className: "SchematicList",
-        children: [jU && (0, uU.jsx)(pU.e, {}), !jU && 0 === eU.length && (0, uU.jsx)("div", {
+        children: [Pe && (0, xe.jsx)(Ye.b, {}), !Pe && 0 === Ne.length && (0, xe.jsx)("div", {
           className: "NoSchematicsText",
-          children: wU("worldBuilder:noSavedSchematic")
-        }), !jU && eU.map((UU => (0, uU.jsx)(KU.e, {
+          children: se("worldBuilder:noSavedSchematic")
+        }), !Pe && Ne.map((ee => (0, xe.jsx)(te.h, {
           source: {
             type: "schematic",
-            schematic: UU
+            schematic: ee
           },
           gameWidth: "25%",
           useLongRatio: !0,
           onClick: () => {
-            nU(UU)
+            Me(ee)
           },
-          isSelected: FU.includes(UU.schematicId),
+          isSelected: qe.includes(ee.schematicId),
           hideCcu: !0,
           hideFavourites: !0,
           showPublishedChip: !0,
           hideUnpublishedChip: !0,
-          disabled: UU.isAutoExported && TU,
+          disabled: ee.isAutoExported && le,
           disabledReason: "worldBuilder:autoExportDisabled"
-        }, UU.schematicId)))]
+        }, ee.schematicId)))]
       })
     }
 
-    function lU(UU) {
+    function Le(ee) {
       let {
-        ownedSchematics: jU,
-        currentWorldSchematicId: eU,
-        onClose: FU
-      } = UU;
+        ownedSchematics: Pe,
+        currentWorldSchematicId: Ne,
+        onClose: qe
+      } = ee;
       const {
-        t: pU
-      } = (0, OU.P)(), [KU, lU] = (0, nU.useState)(null);
-      return (0, uU.jsxs)("div", {
+        t: Ye
+      } = (0, ye.D)(), [te, Le] = (0, Me.useState)(null);
+      return (0, xe.jsxs)("div", {
         className: "SchematicListWindow",
-        children: [null === KU && (0, uU.jsxs)(uU.Fragment, {
-          children: [(0, uU.jsx)(qU.c, {
+        children: [null === te && (0, xe.jsxs)(xe.Fragment, {
+          children: [(0, xe.jsx)(Qe.b, {
             role: "heading",
             "aria-level": 1,
-            children: pU("worldBuilder:schematicList")
-          }), (0, uU.jsxs)("div", {
+            children: Ye("worldBuilder:schematicList")
+          }), (0, xe.jsxs)("div", {
             className: "SchematicPopupBody",
-            children: [(0, uU.jsx)("h2", {
+            children: [(0, xe.jsx)("h2", {
               className: "SchematicPopupSubtitle",
-              children: pU("worldBuilder:clickSchematicForOptions")
-            }), (0, uU.jsx)(wU.c, {
+              children: Ye("worldBuilder:clickSchematicForOptions")
+            }), (0, xe.jsx)(se.e, {
               level: 2,
               className: "SchematicPopupSchematicListContainer",
-              children: (0, uU.jsx)(AU, {
+              children: (0, xe.jsx)(Re, {
                 loading: !1,
-                schematics: jU,
-                onSchematicPicked: UU => {
-                  lU(UU)
+                schematics: Pe,
+                onSchematicPicked: ee => {
+                  Le(ee)
                 },
                 disableAutoExport: !1
               })
             })]
           })]
-        }), null !== KU && (0, uU.jsx)(TU.j, {
-          schematic: KU,
-          inSourceWorld: KU.schematicId === eU,
-          onSchematicUpdate: UU => {
-            lU(UU)
+        }), null !== te && (0, xe.jsx)(le.j, {
+          schematic: te,
+          inSourceWorld: te.schematicId === Ne,
+          onSchematicUpdate: ee => {
+            Le(ee)
           },
           onClose: () => {
-            lU(null), FU()
+            Le(null), qe()
           }
         })]
       })
     }
 
-    function JU(UU) {
+    function me(ee) {
       let {
-        ownedSchematics: jU,
-        currentWorldSchematicId: eU,
-        onClose: nU
-      } = UU;
-      FU.NotificationProvider.showCustomPopup({
-        body: UU => (0, uU.jsx)(lU, {
-          ownedSchematics: jU,
-          currentWorldSchematicId: eU,
-          onClose: UU
+        ownedSchematics: Pe,
+        currentWorldSchematicId: Ne,
+        onClose: Me
+      } = ee;
+      qe.NotificationProvider.showCustomPopup({
+        body: ee => (0, xe.jsx)(Le, {
+          ownedSchematics: Pe,
+          currentWorldSchematicId: Ne,
+          onClose: ee
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: nU,
+        onClose: Me,
         unlockPointerKey: "schematicListPopup"
       })
     }
   },
-  8109: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => AU
+  7976: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Re
     });
-    var nU = eU(1406),
-      FU = eU.n(nU),
-      OU = eU(1899),
-      pU = eU(1985),
-      KU = eU(5281),
-      TU = eU(858),
-      wU = eU(5236),
-      qU = eU(6697),
-      uU = eU(1435);
+    var Me = Ne(1373),
+      qe = Ne.n(Me),
+      ye = Ne(1874),
+      Ye = Ne(1982),
+      te = Ne(5186),
+      le = Ne(846),
+      se = Ne(5119),
+      Qe = Ne(6578),
+      xe = Ne(1411);
 
-    function AU(UU) {
+    function Re(ee) {
       let {
-        game: jU
-      } = UU;
-      const eU = (0, TU.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        nU = (0, wU.e)(jU, eU),
-        AU = (0, KU.i)(nU),
-        lU = void 0 !== AU.blurhash;
-      return (0, uU.jsxs)("div", {
+        game: Pe
+      } = ee;
+      const Ne = (0, le.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        Me = (0, se.g)(Pe, Ne),
+        Re = (0, te.f)(Me),
+        Le = void 0 !== Re.blurhash;
+      return (0, xe.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [AU.isLoading && !lU && (0, uU.jsx)(pU.e, {
+        children: [Re.isLoading && !Le && (0, xe.jsx)(Ye.b, {
           loaderType: "Secondary"
-        }), !AU.failed && (null !== AU.src || lU) && (0, uU.jsx)("div", {
-          className: FU()("SchematicImage", qU.i, {
-            SchematicImageFadeIn: AU.fadeIn && !lU
+        }), !Re.failed && (null !== Re.src || Le) && (0, xe.jsx)("div", {
+          className: qe()("SchematicImage", Qe.e, {
+            SchematicImageFadeIn: Re.fadeIn && !Le
           }),
-          style: (0, qU.f)(AU),
-          children: (0, uU.jsx)(qU.c, {
-            image: AU
+          style: (0, Qe.c)(Re),
+          children: (0, xe.jsx)(Qe.b, {
+            image: Re
           })
-        }), AU.failed && (0, uU.jsx)("div", {
+        }), Re.failed && (0, xe.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, uU.jsx)(OU.c, {
+          children: (0, xe.jsx)(ye.b, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  8211: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => aU
+  8110: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => ue
     });
-    var nU = eU(70),
-      FU = eU(1406),
-      OU = eU.n(FU),
-      pU = eU(8174),
-      KU = eU(1985),
-      TU = eU(1527),
-      wU = eU(6260),
-      qU = eU(6443),
-      uU = eU(1899),
-      AU = eU(6262),
-      lU = eU(8219),
-      JU = eU(8228),
-      WU = eU(1435);
+    var Me = Ne(64),
+      qe = Ne(1373),
+      ye = Ne.n(qe),
+      Ye = Ne(8062),
+      te = Ne(1982),
+      le = Ne(1535),
+      se = Ne(6199),
+      Qe = Ne(6324),
+      xe = Ne(1874),
+      Re = Ne(6202),
+      Le = Ne(8114),
+      me = Ne(8117),
+      he = Ne(1411);
 
-    function aU(UU) {
+    function ue(ee) {
       let {
-        folderName: jU,
-        onTexturePackUpdated: FU,
-        disabled: aU = !1,
-        maxFileSizeMb: zU,
-        packOwner: fU
-      } = UU;
+        folderName: Pe,
+        onTexturePackUpdated: qe,
+        disabled: ue = !1,
+        maxFileSizeMb: He,
+        packOwner: Xe
+      } = ee;
       const {
-        t: tU
-      } = (0, TU.P)(), [HU, DU] = (0, nU.useState)(!1), [RU, LU] = (0, nU.useState)(null), [SU, cU] = (0, nU.useState)(null), NU = (0, nU.useRef)(null);
-      async function XU(UU) {
-        DU(!0);
+        t: de
+      } = (0, le.D)(), [Ve, Fe] = (0, Me.useState)(!1), [Se, Ze] = (0, Me.useState)(null), [je, Ke] = (0, Me.useState)(null), ze = (0, Me.useRef)(null);
+      async function We(ee) {
+        Fe(!0);
         try {
-          const jU = await (0, wU.p)(UU);
-          if ("customGame" === fU && (0, qU.g)(jU)) return void LU(tU(qU.b));
-          if (void 0 !== zU) {
-            const UU = JSON.stringify(jU).length / 1048576;
-            if (UU > zU) return void LU(tU("customTexturePack:packTooBig", {
-              size: UU.toFixed(1),
-              max: zU
+          const Pe = await (0, se.l)(ee);
+          if ("customGame" === Xe && (0, Qe.j)(Pe)) return void Ze(de(Qe.d));
+          if (void 0 !== He) {
+            const ee = JSON.stringify(Pe).length / 1048576;
+            if (ee > He) return void Ze(de("customTexturePack:packTooBig", {
+              size: ee.toFixed(1),
+              max: He
             }))
           }
-          LU(null), cU(null), FU(jU), NU.current = jU,
-            function(UU, jU) {
-              const nU = UU.modelOverrides;
-              nU && eU.e(309).then((() => eU(39667))).then((eU => {
+          Ze(null), Ke(null), qe(Pe), ze.current = Pe,
+            function(ee, Pe) {
+              const Me = ee.modelOverrides;
+              Me && Ne.e(309).then((() => Ne(39166))).then((Ne => {
                 let {
-                  packDisplayName: FU,
-                  refusedPackModels: OU,
-                  packModelSummary: pU
-                } = eU;
-                const KU = FU(UU.metaData);
-                jU(pU(KU, OU(KU, nU, !1)))
-              })).catch((UU => {
-                console.error("Checking the texture pack's models failed:", UU)
+                  packDisplayName: qe,
+                  refusedPackModels: ye,
+                  packModelSummary: Ye
+                } = Ne;
+                const te = qe(ee.metaData);
+                Pe(Ye(te, ye(te, Me, !1)))
+              })).catch((ee => {
+                console.error("Checking the texture pack's models failed:", ee)
               }))
-            }(jU, (UU => {
-              NU.current === jU && cU(UU)
+            }(Pe, (ee => {
+              ze.current === Pe && Ke(ee)
             }))
-        } catch (jU) {
-          if (jU instanceof AU.b) {
-            const UU = "customTexturePack:invalidPack" !== jU.translationKey || (0, JU.f)() ? jU.translationKey : "customTexturePack:invalidPackZip";
-            LU((0, lU.f)(tU, UU, jU.params))
-          } else console.error("Couldn't read the texture pack", jU), LU(tU("customTexturePack:errorTitle"))
+        } catch (Pe) {
+          if (Pe instanceof Re.d) {
+            const ee = "customTexturePack:invalidPack" !== Pe.translationKey || (0, me.e)() ? Pe.translationKey : "customTexturePack:invalidPackZip";
+            Ze((0, Le.i)(de, ee, Pe.params))
+          } else console.error("Couldn't read the texture pack", Pe), Ze(de("customTexturePack:errorTitle"))
         } finally {
-          DU(!1)
+          Fe(!1)
         }
       }
       const {
-        getRootProps: oU,
-        getInputProps: EU,
-        isDragActive: BU,
-        open: ZU
-      } = (0, pU.d)({
-        onDrop: XU,
+        getRootProps: ke,
+        getInputProps: De,
+        isDragActive: Je,
+        open: ve
+      } = (0, Ye.e)({
+        onDrop: We,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: aU
+        disabled: ue
       });
-      return (0, WU.jsxs)("div", {
+      return (0, he.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, WU.jsxs)("div", {
+        children: [(0, he.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [tU("settingsMenu:customTextureWarning"), ".", (0, WU.jsx)("br", {}), tU("settingsMenu:viewDocumentation"), ":", " ", (0, WU.jsx)("a", {
+          children: [de("settingsMenu:customTextureWarning"), ".", (0, he.jsx)("br", {}), de("settingsMenu:viewDocumentation"), ":", " ", (0, he.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), RU && (0, WU.jsxs)("div", {
+        }), Se && (0, he.jsxs)("div", {
           className: "CustomTextureError",
-          children: [tU("general:error"), ": ", RU]
-        }), SU && (0, WU.jsx)("div", {
+          children: [de("general:error"), ": ", Se]
+        }), je && (0, he.jsx)("div", {
           className: "CustomTextureError",
-          children: SU
-        }), (0, WU.jsxs)("div", {
-          ...oU({
-            className: OU()("CustomTextureFolderUpload", {
-              ActiveDrag: BU,
-              Disabled: aU
+          children: je
+        }), (0, he.jsxs)("div", {
+          ...ke({
+            className: ye()("CustomTextureFolderUpload", {
+              ActiveDrag: Je,
+              Disabled: ue
             })
           }),
-          children: [(0, WU.jsx)("input", {
-            ...EU({
+          children: [(0, he.jsx)("input", {
+            ...De({
               webkitdirectory: "true"
             })
-          }), HU && (0, WU.jsx)("div", {
+          }), Ve && (0, he.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, WU.jsx)(KU.e, {})
-          }), !HU && !BU && jU && (0, WU.jsxs)(WU.Fragment, {
-            children: [(0, WU.jsx)("div", {
+            children: (0, he.jsx)(te.b, {})
+          }), !Ve && !Je && Pe && (0, he.jsxs)(he.Fragment, {
+            children: [(0, he.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, WU.jsx)(uU.c, {
+              children: (0, he.jsx)(xe.b, {
                 name: "folder-image"
               })
-            }), (0, WU.jsx)("div", {
+            }), (0, he.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: jU
+              children: Pe
             })]
-          }), !HU && (BU || !jU) && (0, WU.jsxs)(WU.Fragment, {
-            children: [(0, WU.jsx)("div", {
+          }), !Ve && (Je || !Pe) && (0, he.jsxs)(he.Fragment, {
+            children: [(0, he.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, WU.jsx)(uU.c, {
+              children: (0, he.jsx)(xe.b, {
                 name: "up-from-bracket"
               })
-            }), (0, WU.jsx)("div", {
+            }), (0, he.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: tU((0, JU.f)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: de((0, me.e)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !HU && (0, WU.jsx)(JU.b, {
-            disabled: aU,
-            openFolderPicker: ZU,
-            onFiles: UU => {
-              XU(UU)
+          }), !Ve && (0, he.jsx)(me.c, {
+            disabled: ue,
+            openFolderPicker: ve,
+            onFiles: ee => {
+              We(ee)
             }
           })]
         })]
       })
     }
   },
-  8228: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => qU,
-      f: () => wU
+  8117: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Qe,
+      e: () => se
     });
-    var nU = eU(70),
-      FU = eU(1979),
-      OU = eU(1527),
-      pU = eU(113),
-      KU = eU(6202),
-      TU = eU(1435);
+    var Me = Ne(64),
+      qe = Ne(1974),
+      ye = Ne(1535),
+      Ye = Ne(99),
+      te = Ne(6143),
+      le = Ne(1411);
 
-    function wU() {
-      return !(0, pU.isMobile)()
+    function se() {
+      return !(0, Ye.isMobile)()
     }
 
-    function qU(UU) {
+    function Qe(ee) {
       let {
-        disabled: jU,
-        openFolderPicker: eU,
-        onFiles: pU
-      } = UU;
+        disabled: Pe,
+        openFolderPicker: Ne,
+        onFiles: Ye
+      } = ee;
       const {
-        t: qU
-      } = (0, OU.P)(), uU = (0, nU.useRef)(null);
-      return (0, TU.jsxs)("div", {
+        t: Qe
+      } = (0, ye.D)(), xe = (0, Me.useRef)(null);
+      return (0, le.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, TU.jsx)("input", {
-          ref: uU,
+        children: [(0, le.jsx)("input", {
+          ref: xe,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(UU) {
-            const jU = Array.from(UU.target.files);
-            UU.target.value = "", pU(jU)
+          onChange: function(ee) {
+            const Pe = Array.from(ee.target.files);
+            ee.target.value = "", Ye(Pe)
           }
-        }), wU() && (0, TU.jsx)(FU.f, {
-          disabled: jU,
-          onClick: eU,
-          children: qU("general:chooseFolder")
-        }), (0, TU.jsx)(FU.f, {
-          disabled: jU,
+        }), se() && (0, le.jsx)(qe.e, {
+          disabled: Pe,
+          onClick: Ne,
+          children: Qe("general:chooseFolder")
+        }), (0, le.jsx)(qe.e, {
+          disabled: Pe,
           onClick: () => {
-            (0, KU.e)(uU.current)
+            (0, te.g)(xe.current)
           },
-          children: qU("general:chooseZip")
+          children: Qe("general:chooseZip")
         })]
       })
     }
   },
-  8207: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => WU,
-      g: () => aU
+  8105: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => he,
+      f: () => ue
     });
-    var nU = eU(6260),
-      FU = eU(3115),
-      OU = eU(70),
-      pU = eU(1406),
-      KU = eU.n(pU),
-      TU = eU(1621),
-      wU = eU(1985),
-      qU = eU(6252),
-      uU = eU(1853),
-      AU = eU(8211),
-      lU = eU(8236),
-      JU = eU(1435);
+    var Me = Ne(6199),
+      qe = Ne(3070),
+      ye = Ne(64),
+      Ye = Ne(1373),
+      te = Ne.n(Ye),
+      le = Ne(1623),
+      se = Ne(1982),
+      Qe = Ne(6197),
+      xe = Ne(1834),
+      Re = Ne(8110),
+      Le = Ne(8119),
+      me = Ne(1411);
 
-    function WU() {
-      var UU;
-      const [, jU] = (0, OU.useReducer)((UU => UU + 1), 0);
+    function he() {
+      var ee;
+      const [, Pe] = (0, ye.useReducer)((ee => ee + 1), 0);
 
-      function eU(UU) {
-        qU.e.setFromJson(UU, "player");
-        const eU = qU.e.saveTexturePack(),
-          nU = qU.e.toJson();
-        eU.then((UU => {
-          UU && (0, lU.e)(nU)
-        })), jU()
+      function Ne(ee) {
+        Qe.d.setFromJson(ee, "player");
+        const Ne = Qe.d.saveTexturePack(),
+          Me = Qe.d.toJson();
+        Ne.then((ee => {
+          ee && (0, Le.e)(Me)
+        })), Pe()
       }
-      async function pU(UU) {
-        if (qU.e.getId() !== UU.metaData.id) {
-          if (qU.e.getId() === FU.r.CUSTOM && qU.e.getFromFolderName()) {
-            const UU = uU.NotificationProvider.showPromptPopup({
+      async function Ye(ee) {
+        if (Qe.d.getId() !== ee.metaData.id) {
+          if (Qe.d.getId() === qe.p.CUSTOM && Qe.d.getFromFolderName()) {
+            const ee = xe.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -959,27 +959,27 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await UU.getResult()) return
+            if (!0 !== await ee.getResult()) return
           }
-          eU(UU)
+          Ne(ee)
         }
       }
-      const KU = nU.c,
-        TU = [KU, ...Object.values(FU.r).filter((UU => UU !== KU))];
-      return (0, JU.jsx)(JU.Fragment, {
-        children: (0, JU.jsxs)("div", {
+      const te = Me.c,
+        le = [te, ...Object.values(qe.p).filter((ee => ee !== te))];
+      return (0, me.jsx)(me.Fragment, {
+        children: (0, me.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, JU.jsx)("div", {
+          children: [(0, me.jsx)("div", {
             className: "TexturePackList",
-            children: TU.map((UU => (0, JU.jsx)(aU, {
-              id: UU,
-              isSelected: UU === qU.e.getId(),
-              setSelected: pU
-            }, UU)))
-          }), qU.e.getId() === FU.r.CUSTOM && (0, JU.jsx)(AU.d, {
-            folderName: null !== (UU = qU.e.getFromFolderName()) && void 0 !== UU ? UU : null,
-            onTexturePackUpdated: function(UU) {
-              eU(UU)
+            children: le.map((ee => (0, me.jsx)(ue, {
+              id: ee,
+              isSelected: ee === Qe.d.getId(),
+              setSelected: Ye
+            }, ee)))
+          }), Qe.d.getId() === qe.p.CUSTOM && (0, me.jsx)(Re.d, {
+            folderName: null !== (ee = Qe.d.getFromFolderName()) && void 0 !== ee ? ee : null,
+            onTexturePackUpdated: function(ee) {
+              Ne(ee)
             },
             packOwner: "player"
           })]
@@ -987,254 +987,254 @@ export const modules = {
       })
     }
 
-    function aU(UU) {
+    function ue(ee) {
       let {
-        id: jU,
-        isSelected: eU,
-        setSelected: pU,
-        disabled: qU = !1
-      } = UU;
-      const [uU, AU] = (0, OU.useState)(!0), [lU, WU] = (0, OU.useState)(""), [aU, zU] = (0, OU.useState)(""), [fU, tU] = (0, OU.useState)(""), HU = (0, OU.useRef)({});
-      return (0, OU.useEffect)((() => {
-        (0, nU.m)(jU).then((UU => {
-          var jU;
-          UU && (HU.current = UU, AU(!1), WU(HU.current.metaData.name), zU(HU.current.metaData.author), tU(null !== (jU = HU.current.metaData.previewImage) && void 0 !== jU ? jU : ""))
-        })).catch((UU => {
-          console.warn(`Failed to fetch texture pack ${jU}`, UU)
+        id: Pe,
+        isSelected: Ne,
+        setSelected: Ye,
+        disabled: Qe = !1
+      } = ee;
+      const [xe, Re] = (0, ye.useState)(!0), [Le, he] = (0, ye.useState)(""), [ue, He] = (0, ye.useState)(""), [Xe, de] = (0, ye.useState)(""), Ve = (0, ye.useRef)({});
+      return (0, ye.useEffect)((() => {
+        (0, Me.k)(Pe).then((ee => {
+          var Pe;
+          ee && (Ve.current = ee, Re(!1), he(Ve.current.metaData.name), He(Ve.current.metaData.author), de(null !== (Pe = Ve.current.metaData.previewImage) && void 0 !== Pe ? Pe : ""))
+        })).catch((ee => {
+          console.warn(`Failed to fetch texture pack ${Pe}`, ee)
         }))
-      }), [jU]), (0, JU.jsxs)(TU.c, {
+      }), [Pe]), (0, me.jsxs)(le.e, {
         level: 3,
         "data-pad-focusable": !0,
-        "aria-disabled": qU || void 0,
-        className: KU()("TexturePack", {
-          Selected: eU,
-          Custom: jU === FU.r.CUSTOM,
-          Disabled: qU
+        "aria-disabled": Qe || void 0,
+        className: te()("TexturePack", {
+          Selected: Ne,
+          Custom: Pe === qe.p.CUSTOM,
+          Disabled: Qe
         }),
         onClick: () => {
-          uU || qU || pU(HU.current)
+          xe || Qe || Ye(Ve.current)
         },
-        children: [(0, JU.jsx)("div", {
+        children: [(0, me.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: fU ? `url(${fU})` : void 0
+            backgroundImage: Xe ? `url(${Xe})` : void 0
           }
-        }), uU && (0, JU.jsx)("div", {
+        }), xe && (0, me.jsx)("div", {
           className: "TexturePackName",
-          children: (0, JU.jsx)(wU.e, {})
-        }), !uU && lU && (0, JU.jsx)("div", {
+          children: (0, me.jsx)(se.b, {})
+        }), !xe && Le && (0, me.jsx)("div", {
           className: "TexturePackName",
-          children: lU
-        }), !uU && aU && (0, JU.jsx)("div", {
+          children: Le
+        }), !xe && ue && (0, me.jsx)("div", {
           className: "TexturePackAuthor",
-          children: aU
+          children: ue
         })]
       })
     }
   },
-  8219: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => KU,
-      c: () => pU,
-      f: () => OU
+  8114: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => te,
+      f: () => Ye,
+      i: () => ye
     });
-    var nU = eU(5860);
-    const FU = [UU => UU.strict ? "strict" : "nonStrict", UU => UU.program];
+    var Me = Ne(5808);
+    const qe = [ee => ee.strict ? "strict" : "nonStrict", ee => ee.program];
 
-    function OU(UU, jU) {
-      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const nU = {};
-      for (const FU in eU) nU[FU] = `\0${FU}\0`;
-      return UU(jU, nU).replace(/\0(\w+)\0/g, ((UU, jU) => eU[jU]))
+    function ye(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const Me = {};
+      for (const qe in Ne) Me[qe] = `\0${qe}\0`;
+      return ee(Pe, Me).replace(/\0(\w+)\0/g, ((ee, Pe) => Ne[Pe]))
     }
 
-    function pU(UU) {
-      return null === UU.file ? null : UU.line > 0 ? `${UU.file}:${UU.line}` : UU.file
+    function Ye(ee) {
+      return null === ee.file ? null : ee.line > 0 ? `${ee.file}:${ee.line}` : ee.file
     }
 
-    function KU(UU) {
-      const jU = new Map(UU.map((UU => [TU(UU).join("."), UU])));
-      if (0 === jU.size) return [];
-      const eU = qU([...jU.values()]);
-      return 0 === eU[0].length ? [] : eU
+    function te(ee) {
+      const Pe = new Map(ee.map((ee => [le(ee).join("."), ee])));
+      if (0 === Pe.size) return [];
+      const Ne = Qe([...Pe.values()]);
+      return 0 === Ne[0].length ? [] : Ne
     }
 
-    function TU(UU) {
-      return FU.map((jU => jU(UU)))
+    function le(ee) {
+      return qe.map((Pe => Pe(ee)))
     }
-    const wU = FU.map((UU => new Set(nU.g.map(UU)).size));
+    const se = qe.map((ee => new Set(Me.g.map(ee)).size));
 
-    function qU(UU) {
-      const jU = FU.map((jU => new Set(UU.map(jU)))),
-        eU = jU.reduce(((UU, jU) => UU * jU.size), 1),
-        nU = jU.every(((UU, jU) => 1 === UU.size || UU.size === wU[jU]));
-      if (eU === UU.length && nU) return [FU.filter(((UU, eU) => 1 === jU[eU].size)).map((jU => jU(UU[0])))];
-      let OU = null;
-      for (let pU = 0; pU < FU.length; pU++) {
-        if (1 === jU[pU].size) continue;
-        const eU = uU(UU, FU[pU]).flatMap(qU);
-        (null === OU || eU.length < OU.length) && (OU = eU)
+    function Qe(ee) {
+      const Pe = qe.map((Pe => new Set(ee.map(Pe)))),
+        Ne = Pe.reduce(((ee, Pe) => ee * Pe.size), 1),
+        Me = Pe.every(((ee, Pe) => 1 === ee.size || ee.size === se[Pe]));
+      if (Ne === ee.length && Me) return [qe.filter(((ee, Ne) => 1 === Pe[Ne].size)).map((Pe => Pe(ee[0])))];
+      let ye = null;
+      for (let Ye = 0; Ye < qe.length; Ye++) {
+        if (1 === Pe[Ye].size) continue;
+        const Ne = xe(ee, qe[Ye]).flatMap(Qe);
+        (null === ye || Ne.length < ye.length) && (ye = Ne)
       }
-      return OU
+      return ye
     }
 
-    function uU(UU, jU) {
-      const eU = new Map;
-      for (const FU of UU) {
-        var nU;
-        const UU = jU(FU);
-        eU.set(UU, [...null !== (nU = eU.get(UU)) && void 0 !== nU ? nU : [], FU])
+    function xe(ee, Pe) {
+      const Ne = new Map;
+      for (const qe of ee) {
+        var Me;
+        const ee = Pe(qe);
+        Ne.set(ee, [...null !== (Me = Ne.get(ee)) && void 0 !== Me ? Me : [], qe])
       }
-      return [...eU.values()]
+      return [...Ne.values()]
     }
   },
-  38826: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => qU,
-      e: () => uU
+  38359: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Qe,
+      f: () => xe
     });
-    var nU = eU(1621),
-      FU = (eU(70), eU(1406)),
-      OU = eU.n(FU),
-      pU = eU(7241),
-      KU = eU(460),
-      TU = eU(1527),
-      wU = eU(1435);
+    var Me = Ne(1623),
+      qe = (Ne(64), Ne(1373)),
+      ye = Ne.n(qe),
+      Ye = Ne(7145),
+      te = Ne(449),
+      le = Ne(1535),
+      se = Ne(1411);
 
-    function qU(UU) {
+    function Qe(ee) {
       let {
-        value: jU,
-        onChange: eU,
-        showAll: FU,
-        disabled: qU = !1
-      } = UU;
+        value: Pe,
+        onChange: Ne,
+        showAll: qe,
+        disabled: Qe = !1
+      } = ee;
       const {
-        t: uU
-      } = (0, TU.P)();
-      return (0, wU.jsxs)("div", {
-        className: OU()("BloxdForm GamemodeForm", {
-          BasicOptions: !FU
+        t: xe
+      } = (0, le.D)();
+      return (0, se.jsxs)("div", {
+        className: ye()("BloxdForm GamemodeForm", {
+          BasicOptions: !qe
         }),
-        children: [(0, wU.jsx)("div", {
+        children: [(0, se.jsx)("div", {
           className: "SectionTitle",
-          children: uU("classic:defaultGamemode")
-        }), (0, wU.jsx)(nU.c, {
+          children: xe("classic:defaultGamemode")
+        }), (0, se.jsx)(Me.e, {
           level: 2,
           className: "SectionBody",
-          children: pU.B.map((UU => FU || (0, pU.u)(UU) ? (0, wU.jsx)("button", {
+          children: Ye.z.map((ee => qe || (0, Ye.t)(ee) ? (0, se.jsx)("button", {
             type: "button",
-            className: OU()("WorldGamemode", {
-              Selected: jU === UU
+            className: ye()("WorldGamemode", {
+              Selected: Pe === ee
             }),
-            disabled: qU,
+            disabled: Qe,
             onClick: () => {
-              eU(UU)
+              Ne(ee)
             },
             style: {
-              "--background-image": `url(${KU.y[UU]})`
+              "--background-image": `url(${te.v[ee]})`
             },
-            children: KU.v[UU]
-          }, UU) : null))
+            children: te.s[ee]
+          }, ee) : null))
         })]
       })
     }
 
-    function uU(UU) {
+    function xe(ee) {
       let {
-        mapTypes: jU,
-        value: eU,
-        onChange: FU,
-        showAll: qU,
-        disabled: uU = !1,
-        children: AU
-      } = UU;
+        mapTypes: Pe,
+        value: Ne,
+        onChange: qe,
+        showAll: Qe,
+        disabled: xe = !1,
+        children: Re
+      } = ee;
       const {
-        t: lU
-      } = (0, TU.P)();
-      return (0, wU.jsxs)("div", {
-        className: OU()("BloxdForm MapTypeForm", {
-          BasicOptions: !qU
+        t: Le
+      } = (0, le.D)();
+      return (0, se.jsxs)("div", {
+        className: ye()("BloxdForm MapTypeForm", {
+          BasicOptions: !Qe
         }),
-        children: [(0, wU.jsx)("div", {
+        children: [(0, se.jsx)("div", {
           className: "SectionTitle",
-          children: lU("customLobby:mapType")
-        }), (0, wU.jsx)(nU.c, {
+          children: Le("customLobby:mapType")
+        }), (0, se.jsx)(Me.e, {
           level: 2,
           className: "SectionBody",
-          children: jU.map((UU => qU || (0, pU.v)(UU) ? (0, wU.jsx)("button", {
+          children: Pe.map((ee => Qe || (0, Ye.u)(ee) ? (0, se.jsx)("button", {
             type: "button",
-            className: OU()("MapType", {
-              Selected: eU === UU
+            className: ye()("MapType", {
+              Selected: Ne === ee
             }),
-            disabled: uU,
+            disabled: xe,
             onClick: () => {
-              FU(UU)
+              qe(ee)
             },
             style: {
-              "--background-image": `url(${KU.n[UU]})`
+              "--background-image": `url(${te.j[ee]})`
             },
-            children: KU.k[UU]
-          }, UU) : null))
-        }), AU]
+            children: te.h[ee]
+          }, ee) : null))
+        }), Re]
       })
     }
   },
-  8245: (UU, jU, eU) => {
-    function nU(UU, jU) {
-      return pU(UU, jU)
+  8125: (ee, Pe, Ne) => {
+    function Me(ee, Pe) {
+      return Ye(ee, Pe)
     }
 
-    function FU(UU, jU) {
-      return pU(OU(UU), OU(jU))
+    function qe(ee, Pe) {
+      return Ye(ye(ee), ye(Pe))
     }
 
-    function OU(UU) {
-      var jU, eU, nU, FU, OU;
+    function ye(ee) {
+      var Pe, Ne, Me, qe, ye;
       return {
-        textureOverrides: null !== (jU = UU.textureOverrides) && void 0 !== jU ? jU : {},
-        modelOverrides: null !== (eU = UU.modelOverrides) && void 0 !== eU ? eU : {},
-        skyBoxes: null !== (nU = UU.skyBoxes) && void 0 !== nU ? nU : {},
-        customCss: null !== (FU = UU.customCss) && void 0 !== FU ? FU : {
+        textureOverrides: null !== (Pe = ee.textureOverrides) && void 0 !== Pe ? Pe : {},
+        modelOverrides: null !== (Ne = ee.modelOverrides) && void 0 !== Ne ? Ne : {},
+        skyBoxes: null !== (Me = ee.skyBoxes) && void 0 !== Me ? Me : {},
+        customCss: null !== (qe = ee.customCss) && void 0 !== qe ? qe : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (OU = UU.animations) && void 0 !== OU ? OU : {}
+        animations: null !== (ye = ee.animations) && void 0 !== ye ? ye : {}
       }
     }
 
-    function pU(UU, jU) {
-      if (UU === jU) return !0;
-      if ("object" !== typeof UU || "object" !== typeof jU || null === UU || null === jU || Array.isArray(UU) !== Array.isArray(jU)) return !1;
-      const eU = UU,
-        nU = jU,
-        FU = Object.keys(eU);
-      return FU.length === Object.keys(nU).length && FU.every((UU => Object.prototype.hasOwnProperty.call(nU, UU) && pU(eU[UU], nU[UU])))
+    function Ye(ee, Pe) {
+      if (ee === Pe) return !0;
+      if ("object" !== typeof ee || "object" !== typeof Pe || null === ee || null === Pe || Array.isArray(ee) !== Array.isArray(Pe)) return !1;
+      const Ne = ee,
+        Me = Pe,
+        qe = Object.keys(Ne);
+      return qe.length === Object.keys(Me).length && qe.every((ee => Object.prototype.hasOwnProperty.call(Me, ee) && Ye(Ne[ee], Me[ee])))
     }
-    eU.d(jU, {
-      e: () => FU,
-      f: () => nU
+    Ne.d(Pe, {
+      e: () => qe,
+      h: () => Me
     })
   },
-  8236: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => pU,
-      f: () => KU
+  8119: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Ye,
+      h: () => te
     });
-    var nU = eU(3115),
-      FU = eU(8245);
-    let OU = null;
+    var Me = Ne(3070),
+      qe = Ne(8125);
+    let ye = null;
 
-    function pU(UU) {
-      OU = {
-        pack: UU.metaData.id === nU.e ? null : UU
+    function Ye(ee) {
+      ye = {
+        pack: ee.metaData.id === Me.e ? null : ee
       }
     }
 
-    function KU(UU) {
-      return !(null === OU || !(0, FU.f)(OU.pack, UU)) && (OU = null, !0)
+    function te(ee) {
+      return !(null === ye || !(0, qe.h)(ye.pack, ee)) && (ye = null, !0)
     }
   },
-  38810: () => {}
+  38350: () => {}
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

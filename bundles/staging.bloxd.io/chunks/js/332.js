@@ -1,226 +1,226 @@
 export const id = 332;
 export const ids = [332];
 export const modules = {
-  42433: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => aU,
-      g: () => fU,
-      i: () => lU,
-      l: () => HU,
-      p: () => AU,
-      r: () => tU,
-      s: () => zU
+  41984: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => ue,
+      f: () => Xe,
+      h: () => Le,
+      l: () => Ve,
+      p: () => Re,
+      q: () => de,
+      r: () => He
     });
-    var nU = eU(39368),
-      FU = eU(4375),
-      OU = eU(4383),
-      pU = eU(12883),
-      KU = eU(1970),
-      TU = eU(6818),
-      wU = eU(70),
-      qU = eU(91),
-      uU = eU(1435);
+    var Me = Ne(38885),
+      qe = Ne(4286),
+      ye = Ne(4295),
+      Ye = Ne(12690),
+      te = Ne(1966),
+      le = Ne(6700),
+      se = Ne(64),
+      Qe = Ne(80),
+      xe = Ne(1411);
 
-    function AU() {
-      var UU;
-      return (0, KU.i)(FU.f, (0, FU.z)()), (0, uU.jsx)(uU.Fragment, {
-        children: null === (UU = (0, FU.z)()) || void 0 === UU ? void 0 : UU.content
+    function Re() {
+      var ee;
+      return (0, te.k)(qe.d, (0, qe.A)()), (0, xe.jsx)(xe.Fragment, {
+        children: null === (ee = (0, qe.A)()) || void 0 === ee ? void 0 : ee.content
       })
     }
 
-    function lU(UU) {
-      var jU;
+    function Le(ee) {
+      var Pe;
       let {
-        show: eU
-      } = UU;
-      (0, KU.i)(FU.f, (0, FU.z)());
-      const TU = null === (jU = (0, FU.z)()) || void 0 === jU ? void 0 : jU.menu;
-      return (0, wU.useEffect)((() => {
-        var UU;
-        eU || (null === TU || void 0 === TU || null === (UU = TU.onClose) || void 0 === UU || UU.call(TU), (0, OU.l)())
-      }), [eU, TU]), (0, wU.useEffect)((() => eU ? (0, pU.f)(OU.t, OU.e) : void 0), [eU]), (0, uU.jsx)(nU.c, {
-        showing: eU,
+        show: Ne
+      } = ee;
+      (0, te.k)(qe.d, (0, qe.A)());
+      const le = null === (Pe = (0, qe.A)()) || void 0 === Pe ? void 0 : Pe.menu;
+      return (0, se.useEffect)((() => {
+        var ee;
+        Ne || (null === le || void 0 === le || null === (ee = le.onClose) || void 0 === ee || ee.call(le), (0, ye.n)())
+      }), [Ne, le]), (0, se.useEffect)((() => Ne ? (0, Ye.f)(ye.v, ye.e) : void 0), [Ne]), (0, xe.jsx)(Me.d, {
+        showing: Ne,
         globallyUniqueKey: "clientGameMenu",
-        children: null === TU || void 0 === TU ? void 0 : TU.content
+        children: null === le || void 0 === le ? void 0 : le.content
       })
     }
-    const JU = new Map;
+    const me = new Map;
 
-    function WU(UU) {
-      let jU = JU.get(UU);
-      return jU || (jU = new TU.d, JU.set(UU, jU)), jU
+    function he(ee) {
+      let Pe = me.get(ee);
+      return Pe || (Pe = new le.e, me.set(ee, Pe)), Pe
     }
 
-    function aU(UU) {
+    function ue(ee) {
       let {
-        placement: jU = "bottom"
-      } = UU;
-      const eU = (0, wU.useRef)(null);
-      return (0, wU.useLayoutEffect)((() => WU(jU).claim(eU.current)), [jU]), (0, uU.jsx)("div", {
-        ref: eU,
-        id: `clientGameHud-${jU}`,
+        placement: Pe = "bottom"
+      } = ee;
+      const Ne = (0, se.useRef)(null);
+      return (0, se.useLayoutEffect)((() => he(Pe).claim(Ne.current)), [Pe]), (0, xe.jsx)("div", {
+        ref: Ne,
+        id: `clientGameHud-${Pe}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function zU(UU) {
-      return (0, TU.f)(WU(UU))
+    function He(ee) {
+      return (0, le.h)(he(ee))
     }
 
-    function fU(UU) {
+    function Xe(ee) {
       let {
-        children: jU,
-        placement: eU = "bottom"
-      } = UU;
-      const nU = zU(eU);
-      return nU ? (0, qU.createPortal)(jU, nU) : null
+        children: Pe,
+        placement: Ne = "bottom"
+      } = ee;
+      const Me = He(Ne);
+      return Me ? (0, Qe.createPortal)(Pe, Me) : null
     }
-    const tU = new TU.d;
+    const de = new le.e;
 
-    function HU() {
-      const UU = (0, TU.f)(tU);
-      return (0, uU.jsx)("div", {
+    function Ve() {
+      const ee = (0, le.h)(de);
+      return (0, xe.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === UU ? void 0 : {
-          "--top-hud-floor": `${UU}px`
+        style: null === ee ? void 0 : {
+          "--top-hud-floor": `${ee}px`
         },
-        children: (0, uU.jsx)(aU, {
+        children: (0, xe.jsx)(ue, {
           placement: "topCentre"
         })
       })
     }
   },
-  42248: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => oU,
-      h: () => cU,
-      k: () => NU,
-      o: () => LU,
-      q: () => SU
+  41811: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => ke,
+      f: () => Ke,
+      i: () => ze,
+      l: () => Ze,
+      p: () => je
     });
-    var nU = eU(70),
-      FU = eU(1406),
-      OU = eU.n(FU),
-      pU = eU(5099),
-      KU = eU(460),
-      TU = eU(4340),
-      wU = eU(6612),
-      qU = eU(22),
-      uU = eU(2719),
-      AU = eU(32),
-      lU = eU(2742),
-      JU = eU(15),
-      WU = eU(2650),
-      aU = eU(1908),
-      zU = eU(13037),
-      fU = eU(2681),
-      tU = eU(1527),
-      HU = eU(42250),
-      DU = eU(1435);
-    const RU = 7e3;
+    var Me = Ne(64),
+      qe = Ne(1373),
+      ye = Ne.n(qe),
+      Ye = Ne(5008),
+      te = Ne(449),
+      le = Ne(4262),
+      se = Ne(6473),
+      Qe = Ne(29),
+      xe = Ne(2676),
+      Re = Ne(37),
+      Le = Ne(2705),
+      me = Ne(23),
+      he = Ne(2614),
+      ue = Ne(1889),
+      He = Ne(12843),
+      Xe = Ne(2632),
+      de = Ne(1535),
+      Ve = Ne(41814),
+      Fe = Ne(1411);
+    const Se = 7e3;
 
-    function LU() {
+    function Ze() {
       const {
-        loadingOverlayVisible: UU,
-        menuStack: jU
-      } = (0, JU.p)(["loadingOverlayVisible", "menuStack"]), eU = (0, wU.g)();
-      return UU || jU.length > 0 || eU
+        loadingOverlayVisible: ee,
+        menuStack: Pe
+      } = (0, me.m)(["loadingOverlayVisible", "menuStack"]), Ne = (0, se.d)();
+      return ee || Pe.length > 0 || Ne
     }
 
-    function SU(UU, jU, eU) {
-      const FU = (0, nU.useRef)(eU);
-      FU.current = eU;
-      const OU = (0, nU.useRef)({
-        card: UU,
+    function je(ee, Pe, Ne) {
+      const qe = (0, Me.useRef)(Ne);
+      qe.current = Ne;
+      const ye = (0, Me.useRef)({
+        card: ee,
         ms: 0
       });
-      (0, nU.useEffect)((() => {
-        if (jU || null === UU) return;
-        OU.current.card !== UU && (OU.current = {
-          card: UU,
+      (0, Me.useEffect)((() => {
+        if (Pe || null === ee) return;
+        ye.current.card !== ee && (ye.current = {
+          card: ee,
           ms: 0
         });
-        const eU = OU.current,
-          nU = performance.now(),
-          pU = setTimeout((() => {
-            FU.current()
-          }), RU - eU.ms);
+        const Ne = ye.current,
+          Me = performance.now(),
+          Ye = setTimeout((() => {
+            qe.current()
+          }), Se - Ne.ms);
         return () => {
-          clearTimeout(pU), eU.ms += performance.now() - nU
+          clearTimeout(Ye), Ne.ms += performance.now() - Me
         }
-      }), [jU, UU])
+      }), [Pe, ee])
     }
-    const cU = (0, nU.memo)((function() {
+    const Ke = (0, Me.memo)((function() {
       const {
-        isTouchScreen: UU
-      } = (0, JU.p)(["isTouchScreen"]), jU = (0, aU.v)();
-      (0, pU.e)();
-      const eU = (0, TU.h)("showBasicMovementControls"),
-        [FU, wU] = (0, nU.useState)("movement"),
-        uU = "movement" === FU,
-        lU = jU && !1 !== eU;
-      (0, nU.useEffect)((() => {
-        "padActions" !== FU || lU || wU("done")
-      }), [FU, lU]);
-      const WU = LU();
-      SU("done" === FU ? null : FU, WU, (() => {
-        wU("movement" === FU && (0, aU.m)() ? "padActions" : "done")
+        isTouchScreen: ee
+      } = (0, me.m)(["isTouchScreen"]), Pe = (0, ue.v)();
+      (0, Ye.d)();
+      const Ne = (0, le.j)("showBasicMovementControls"),
+        [qe, se] = (0, Me.useState)("movement"),
+        xe = "movement" === qe,
+        Le = Pe && !1 !== Ne;
+      (0, Me.useEffect)((() => {
+        "padActions" !== qe || Le || se("done")
+      }), [qe, Le]);
+      const he = Ze();
+      je("done" === qe ? null : qe, he, (() => {
+        se("movement" === qe && (0, ue.j)() ? "padActions" : "done")
       }));
-      const zU = AU.g.getItem(KU.Qb) > 2,
-        fU = (!UU || jU) && uU && !1 !== eU,
-        tU = "padActions" === FU && lU,
-        RU = (0, nU.useRef)(null);
-      (0, HU.g)(!zU && !WU && fU, RU), (0, HU.g)(!zU && !WU && tU);
-      const cU = !zU && fU;
-      return (0, nU.useEffect)((() => {
-        cU && !WU && qU.m.Au("controlsTutorialShown", "movement")
-      }), [cU, WU]), zU ? (0, DU.jsx)(EU, {
+      const He = Re.k.getItem(te.Eb) > 2,
+        Xe = (!ee || Pe) && xe && !1 !== Ne,
+        de = "padActions" === qe && Le,
+        Se = (0, Me.useRef)(null);
+      (0, Ve.f)(!He && !he && Xe, Se), (0, Ve.f)(!He && !he && de);
+      const Ke = !He && Xe;
+      return (0, Me.useEffect)((() => {
+        Ke && !he && Qe.l.Dx("controlsTutorialShown", "movement")
+      }), [Ke, he]), He ? (0, Fe.jsx)(De, {
         showingMovementControls: !1
-      }) : (0, DU.jsxs)(DU.Fragment, {
-        children: [fU ? (0, DU.jsxs)("div", {
-          ref: RU,
-          className: OU()("ControlsTutorialDiv", {
-            Covered: WU
+      }) : (0, Fe.jsxs)(Fe.Fragment, {
+        children: [Xe ? (0, Fe.jsxs)("div", {
+          ref: Se,
+          className: ye()("ControlsTutorialDiv", {
+            Covered: he
           }),
-          children: [(0, DU.jsx)(NU, {}), (0, DU.jsx)(oU, {
+          children: [(0, Fe.jsx)(ze, {}), (0, Fe.jsx)(ke, {
             header: "Sprint",
             noaAction: "sprint"
-          }), (0, DU.jsx)(oU, {
+          }), (0, Fe.jsx)(ke, {
             header: "Jump",
             noaAction: "jump"
           })]
-        }) : null, tU && (0, DU.jsx)(XU, {
-          covered: WU
-        }), (0, DU.jsx)(EU, {
-          showingMovementControls: "done" !== FU
+        }) : null, de && (0, Fe.jsx)(We, {
+          covered: he
+        }), (0, Fe.jsx)(De, {
+          showingMovementControls: "done" !== qe
         })]
       })
     }));
 
-    function NU() {
-      const UU = (0, aU.v)();
-      return (0, DU.jsxs)("div", {
+    function ze() {
+      const ee = (0, ue.v)();
+      return (0, Fe.jsxs)("div", {
         className: "KeyControlDiv",
-        children: [(0, DU.jsx)("div", {
+        children: [(0, Fe.jsx)("div", {
           className: "KeyHeader",
           children: "Move"
-        }), UU && (0, DU.jsx)(WU.d, {
+        }), ee && (0, Fe.jsx)(he.e, {
           noaAction: "forward"
-        }), !UU && (0, DU.jsxs)(DU.Fragment, {
-          children: [(0, DU.jsx)("div", {
+        }), !ee && (0, Fe.jsxs)(Fe.Fragment, {
+          children: [(0, Fe.jsx)("div", {
             className: "WasdKeysTopRow",
-            children: (0, DU.jsx)(WU.d, {
+            children: (0, Fe.jsx)(he.e, {
               noaAction: "forward"
             })
-          }), (0, DU.jsxs)("div", {
+          }), (0, Fe.jsxs)("div", {
             className: "WasdKeysBottomRow",
-            children: [(0, DU.jsx)(WU.d, {
+            children: [(0, Fe.jsx)(he.e, {
               noaAction: "left"
-            }), (0, DU.jsx)(WU.d, {
+            }), (0, Fe.jsx)(he.e, {
               noaAction: "backward"
-            }), (0, DU.jsx)(WU.d, {
+            }), (0, Fe.jsx)(he.e, {
               noaAction: "right"
             })]
           })]
@@ -228,124 +228,124 @@ export const modules = {
       })
     }
 
-    function XU(UU) {
+    function We(ee) {
       let {
-        covered: jU
-      } = UU;
+        covered: Pe
+      } = ee;
       const {
-        t: eU
-      } = (0, tU.P)(), nU = (0, TU.h)("useInventory");
-      return (0, DU.jsxs)("div", {
-        className: OU()("ControlsTutorialDiv", {
-          Covered: jU
+        t: Ne
+      } = (0, de.D)(), Me = (0, le.j)("useInventory");
+      return (0, Fe.jsxs)("div", {
+        className: ye()("ControlsTutorialDiv", {
+          Covered: Pe
         }),
-        children: [(0, DU.jsx)(oU, {
-          header: eU("controller:tutorialMine"),
+        children: [(0, Fe.jsx)(ke, {
+          header: Ne("controller:tutorialMine"),
           noaAction: "primary-fire"
-        }), (0, DU.jsx)(oU, {
-          header: eU("controller:tutorialPlace"),
+        }), (0, Fe.jsx)(ke, {
+          header: Ne("controller:tutorialPlace"),
           noaAction: "alt-fire"
-        }), !1 !== nU && (0, DU.jsx)(oU, {
-          header: eU("controller:tutorialInventory"),
+        }), !1 !== Me && (0, Fe.jsx)(ke, {
+          header: Ne("controller:tutorialInventory"),
           noaAction: "OpenInventory"
-        }), (0, DU.jsx)(oU, {
-          header: eU("controller:tutorialPause"),
+        }), (0, Fe.jsx)(ke, {
+          header: Ne("controller:tutorialPause"),
           noaAction: "OpenSettings"
         })]
       })
     }
 
-    function oU(UU) {
+    function ke(ee) {
       let {
-        header: jU,
-        noaAction: eU
-      } = UU;
-      return (0, DU.jsxs)("div", {
+        header: Pe,
+        noaAction: Ne
+      } = ee;
+      return (0, Fe.jsxs)("div", {
         className: "KeyControlDiv",
-        children: [(0, DU.jsx)("div", {
+        children: [(0, Fe.jsx)("div", {
           className: "KeyHeader",
-          children: jU
-        }), (0, DU.jsx)(WU.d, {
-          noaAction: eU
+          children: Pe
+        }), (0, Fe.jsx)(he.e, {
+          noaAction: Ne
         })]
       })
     }
 
-    function EU(UU) {
+    function De(ee) {
       let {
-        showingMovementControls: jU
-      } = UU;
+        showingMovementControls: Pe
+      } = ee;
       const {
-        isTouchScreen: eU
-      } = (0, JU.p)(["isTouchScreen"]), FU = (0, aU.v)(), OU = (0, fU.c)("OpenShop"), [pU, KU] = (0, nU.useState)(!1), wU = `SeenShopControls|${(0,lU.h)("connectedGame",(UU=>UU.gameNameWithVariation))}`, WU = () => (!(0, aU.m)() || null !== (0, zU.d)("OpenShop")) && !AU.g.getItem(wU) && uU.e.get("shopInfo") && !jU, tU = () => (KU(!0), AU.g.setItem(wU, !0), (0, aU.m)() || qU.m.Au("showShopTouchTutorial"), setTimeout((() => {
-        KU(!1)
+        isTouchScreen: Ne
+      } = (0, me.m)(["isTouchScreen"]), qe = (0, ue.v)(), ye = (0, Xe.c)("OpenShop"), [Ye, te] = (0, Me.useState)(!1), se = `SeenShopControls|${(0,Le.i)("connectedGame",(ee=>ee.gameNameWithVariation))}`, he = () => (!(0, ue.j)() || null !== (0, He.d)("OpenShop")) && !Re.k.getItem(se) && xe.b.get("shopInfo") && !Pe, de = () => (te(!0), Re.k.setItem(se, !0), (0, ue.j)() || Qe.l.Dx("showShopTouchTutorial"), setTimeout((() => {
+        te(!1)
       }), 7e3));
-      (0, nU.useEffect)((() => {
-        let UU;
-        const jU = qU.m.subscribe("showShopTutorial", (() => {
-          WU() && (UU = tU())
+      (0, Me.useEffect)((() => {
+        let ee;
+        const Pe = Qe.l.subscribe("showShopTutorial", (() => {
+          he() && (ee = de())
         }));
         return () => {
-          clearTimeout(UU), qU.m.unsubscribe(jU)
+          clearTimeout(ee), Qe.l.unsubscribe(Pe)
         }
-      }), [jU]);
-      const HU = (0, nU.useRef)();
-      return (0, TU.f)("currencyAmounts", (UU => {
-        if (WU()) {
-          let eU = !1;
-          const nU = uU.e.get("shopInfo");
-          for (const FU in nU) {
-            for (const OU in nU[FU].items) {
-              var jU;
-              const pU = nU[FU].items[OU];
-              if (void 0 !== pU.currency && UU[pU.currency] && pU.cost <= UU[pU.currency].amount && (null === (jU = pU.hidden) || void 0 === jU || !jU)) {
-                eU = !0;
+      }), [Pe]);
+      const Ve = (0, Me.useRef)();
+      return (0, le.h)("currencyAmounts", (ee => {
+        if (he()) {
+          let Ne = !1;
+          const Me = xe.b.get("shopInfo");
+          for (const qe in Me) {
+            for (const ye in Me[qe].items) {
+              var Pe;
+              const Ye = Me[qe].items[ye];
+              if (void 0 !== Ye.currency && ee[Ye.currency] && Ye.cost <= ee[Ye.currency].amount && (null === (Pe = Ye.hidden) || void 0 === Pe || !Pe)) {
+                Ne = !0;
                 break
               }
             }
-            if (eU) break
+            if (Ne) break
           }
-          eU && (HU.current = tU())
+          Ne && (Ve.current = de())
         }
-      })), (0, nU.useEffect)((() => () => {
-        clearTimeout(HU.current)
-      }), [jU]), !pU || FU && !OU ? null : (0, DU.jsx)("div", {
+      })), (0, Me.useEffect)((() => () => {
+        clearTimeout(Ve.current)
+      }), [Pe]), !Ye || qe && !ye ? null : (0, Fe.jsx)("div", {
         className: "ControlsTutorialDiv",
-        children: eU && !FU ? null : (0, DU.jsx)(oU, {
+        children: Ne && !qe ? null : (0, Fe.jsx)(ke, {
           header: "Shop",
           noaAction: "OpenShop"
         })
       })
     }
   },
-  42424: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => WU,
-      d: () => JU,
-      e: () => tU,
-      g: () => zU,
-      j: () => fU,
-      k: () => aU,
-      m: () => lU
+  41970: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => he,
+      c: () => me,
+      f: () => de,
+      h: () => He,
+      i: () => Xe,
+      j: () => ue,
+      k: () => Le
     });
-    var nU = eU(70),
-      FU = eU(1406),
-      OU = eU.n(FU),
-      pU = eU(42421),
-      KU = eU(22),
-      TU = eU(4307),
-      wU = eU(1629),
-      qU = eU(6554),
-      uU = eU(42427),
-      AU = eU(1435);
+    var Me = Ne(64),
+      qe = Ne(1373),
+      ye = Ne.n(qe),
+      Ye = Ne(41968),
+      te = Ne(29),
+      le = Ne(4231),
+      se = Ne(1632),
+      Qe = Ne(6426),
+      xe = Ne(41976),
+      Re = Ne(1411);
 
-    function lU(UU, jU) {
-      const eU = (0, nU.useRef)(null);
-      return (0, nU.useLayoutEffect)((() => (pU.h.set(UU, eU.current, jU), () => {
-        pU.h.set(UU, null)
-      })), [UU, jU]), eU
+    function Le(ee, Pe) {
+      const Ne = (0, Me.useRef)(null);
+      return (0, Me.useLayoutEffect)((() => (Ye.j.set(ee, Ne.current, Pe), () => {
+        Ye.j.set(ee, null)
+      })), [ee, Pe]), Ne
     }
-    const JU = {
+    const me = {
         Crouch: "C",
         Jump: "J",
         Use: "U",
@@ -356,406 +356,406 @@ export const modules = {
         Zoom: "Z",
         Drop: "D"
       },
-      WU = (0, nU.forwardRef)((function(UU, jU) {
+      he = (0, Me.forwardRef)((function(ee, Pe) {
         let {
-          slot: eU,
-          canvasZone: FU = !1,
-          lit: pU = !1,
-          label: TU,
-          className: wU,
-          children: uU,
-          ...lU
-        } = UU;
-        return (0, nU.useEffect)((() => (KU.m.Au(qU.b), () => {
-          KU.m.Au(qU.b)
-        })), []), (0, AU.jsx)("div", {
-          ref: jU,
-          className: OU()("TouchKeyHit", `TouchSlot${eU}`, wU, {
-            CanvasZone: FU
+          slot: Ne,
+          canvasZone: qe = !1,
+          lit: Ye = !1,
+          label: le,
+          className: se,
+          children: xe,
+          ...Le
+        } = ee;
+        return (0, Me.useEffect)((() => (te.l.Dx(Qe.e), () => {
+          te.l.Dx(Qe.e)
+        })), []), (0, Re.jsx)("div", {
+          ref: Pe,
+          className: ye()("TouchKeyHit", `TouchSlot${Ne}`, se, {
+            CanvasZone: qe
           }),
-          ...lU,
-          children: (0, AU.jsxs)("div", {
-            className: OU()("TouchKey", {
-              Lit: pU,
-              Labelled: void 0 !== TU
+          ...Le,
+          children: (0, Re.jsxs)("div", {
+            className: ye()("TouchKey", {
+              Lit: Ye,
+              Labelled: void 0 !== le
             }),
-            children: [uU, void 0 !== TU && (0, AU.jsx)("span", {
+            children: [xe, void 0 !== le && (0, Re.jsx)("span", {
               className: "TouchKeyLabel",
-              children: TU
+              children: le
             })]
           })
         })
       }));
 
-    function aU(UU, jU) {
-      (0, nU.useEffect)((() => () => {
-        jU.current && (jU.current = !1, (0, TU.r)(UU, !1, {
+    function ue(ee, Pe) {
+      (0, Me.useEffect)((() => () => {
+        Pe.current && (Pe.current = !1, (0, le.x)(ee, !1, {
           isTrusted: !0,
           timeStamp: performance.now()
         }))
       }), [])
     }
 
-    function zU(UU) {
-      const jU = jU => eU => {
-        (0, wU.i)(eU.currentTarget, jU), UU(jU, eU.nativeEvent)
+    function He(ee) {
+      const Pe = Pe => Ne => {
+        (0, se.g)(Ne.currentTarget, Pe), ee(Pe, Ne.nativeEvent)
       };
       return {
-        onPointerDown: jU(!0),
-        onPointerUp: jU(!1),
-        onPointerCancel: jU(!1)
+        onPointerDown: Pe(!0),
+        onPointerUp: Pe(!1),
+        onPointerCancel: Pe(!1)
       }
     }
 
-    function fU(UU, jU) {
-      const eU = (0, nU.useRef)(!1);
-      aU(UU, eU);
-      const FU = (0, nU.useRef)(null),
-        OU = (jU, nU) => {
-          jU && eU.current && (0, TU.r)(UU, !1, nU), eU.current = jU, (0, TU.r)(UU, jU, nU)
+    function Xe(ee, Pe) {
+      const Ne = (0, Me.useRef)(!1);
+      ue(ee, Ne);
+      const qe = (0, Me.useRef)(null),
+        ye = (Pe, Me) => {
+          Pe && Ne.current && (0, le.x)(ee, !1, Me), Ne.current = Pe, (0, le.x)(ee, Pe, Me)
         },
-        pU = () => {
-          eU.current && (FU.current && (0, wU.i)(FU.current, !1), OU(!1, {
+        Ye = () => {
+          Ne.current && (qe.current && (0, se.g)(qe.current, !1), ye(!1, {
             isTrusted: !0,
             timeStamp: performance.now()
           }))
         };
-      (0, nU.useEffect)((() => {
-        jU || pU()
-      }), [jU]);
-      const KU = (0, uU.c)(pU, {
+      (0, Me.useEffect)((() => {
+        Pe || Ye()
+      }), [Pe]);
+      const te = (0, xe.b)(Ye, {
         pressesOnPointerDown: !0
       });
       return {
-        keyRef: FU,
+        keyRef: qe,
         handlers: {
-          ...KU,
-          ...zU(OU)
+          ...te,
+          ...He(ye)
         }
       }
     }
 
-    function tU(UU, jU) {
-      return UU.filter((UU => null !== UU)).slice(0, jU.length).map(((UU, eU) => {
-        const FU = jU[eU];
-        return (0, AU.jsx)(nU.Fragment, {
-          children: UU.render(FU)
-        }, `${UU.id}:${FU}`)
+    function de(ee, Pe) {
+      return ee.filter((ee => null !== ee)).slice(0, Pe.length).map(((ee, Ne) => {
+        const qe = Pe[Ne];
+        return (0, Re.jsx)(Me.Fragment, {
+          children: ee.render(qe)
+        }, `${ee.id}:${qe}`)
       }))
     }
   },
-  42250: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => TU,
-      g: () => KU,
-      h: () => wU
+  41814: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => le,
+      f: () => te,
+      g: () => se
     });
-    var nU = eU(70);
-    const FU = new Set,
-      OU = new Set;
+    var Me = Ne(64);
+    const qe = new Set,
+      ye = new Set;
 
-    function pU() {
-      for (const UU of OU) UU()
+    function Ye() {
+      for (const ee of ye) ee()
     }
 
-    function KU(UU) {
-      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-        eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      (0, nU.useEffect)((() => UU ? function() {
-        const UU = {
+    function te(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+        Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      (0, Me.useEffect)((() => ee ? function() {
+        const ee = {
           element: arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null
         };
-        return FU.add(UU), pU(), () => {
-          FU.delete(UU) && pU()
+        return qe.add(ee), Ye(), () => {
+          qe.delete(ee) && Ye()
         }
-      }(jU) : void 0), [UU, jU]), (0, nU.useEffect)((() => {
-        UU && pU()
-      }), [UU, eU])
+      }(Pe) : void 0), [ee, Pe]), (0, Me.useEffect)((() => {
+        ee && Ye()
+      }), [ee, Ne])
     }
 
-    function TU() {
-      const UU = [];
+    function le() {
+      const ee = [];
       for (const {
-          element: eU
+          element: Ne
         }
-        of FU) {
-        var jU;
-        if (null === eU) return {
+        of qe) {
+        var Pe;
+        if (null === Ne) return {
           anywhere: !0,
           boxes: []
         };
-        const nU = null === (jU = eU.current) || void 0 === jU ? void 0 : jU.getBoundingClientRect();
-        nU && nU.width > 0 && UU.push(nU)
+        const Me = null === (Pe = Ne.current) || void 0 === Pe ? void 0 : Pe.getBoundingClientRect();
+        Me && Me.width > 0 && ee.push(Me)
       }
       return {
         anywhere: !1,
-        boxes: UU
+        boxes: ee
       }
     }
 
-    function wU(UU) {
-      return OU.add(UU), () => {
-        OU.delete(UU)
+    function se(ee) {
+      return ye.add(ee), () => {
+        ye.delete(ee)
       }
     }
   },
-  42427: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => pU
+  41976: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Ye
     });
-    var nU = eU(70);
-    const FU = new Set;
+    var Me = Ne(64);
+    const qe = new Set;
 
-    function OU(UU) {
-      const jU = new Set(Array.from(UU.touches, (UU => UU.identifier)));
-      for (const eU of FU) {
-        for (const UU of eU.ids) jU.has(UU) || eU.ids.delete(UU);
-        if (0 === eU.ids.size) {
-          FU.delete(eU);
-          eU.pressesOnPointerDown && "touchstart" === UU.type && Array.from(UU.changedTouches).some((UU => UU.target instanceof Node && eU.element.contains(UU.target))) || eU.release()
+    function ye(ee) {
+      const Pe = new Set(Array.from(ee.touches, (ee => ee.identifier)));
+      for (const Ne of qe) {
+        for (const ee of Ne.ids) Pe.has(ee) || Ne.ids.delete(ee);
+        if (0 === Ne.ids.size) {
+          qe.delete(Ne);
+          Ne.pressesOnPointerDown && "touchstart" === ee.type && Array.from(ee.changedTouches).some((ee => ee.target instanceof Node && Ne.element.contains(ee.target))) || Ne.release()
         }
       }
     }
     if ("undefined" !== typeof window)
-      for (const KU of ["touchstart", "touchmove"]) window.addEventListener(KU, OU, {
+      for (const te of ["touchstart", "touchmove"]) window.addEventListener(te, ye, {
         capture: !0,
         passive: !0
       });
 
-    function pU(UU) {
+    function Ye(ee) {
       let {
-        pressesOnPointerDown: jU = !1
+        pressesOnPointerDown: Pe = !1
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const eU = (0, nU.useRef)(UU);
-      eU.current = UU;
-      const OU = (0, nU.useRef)({
+      const Ne = (0, Me.useRef)(ee);
+      Ne.current = ee;
+      const ye = (0, Me.useRef)({
         ids: new Set,
         element: null,
-        pressesOnPointerDown: jU,
+        pressesOnPointerDown: Pe,
         release: () => {
-          eU.current()
+          Ne.current()
         }
       });
-      (0, nU.useEffect)((() => {
-        const UU = OU.current;
+      (0, Me.useEffect)((() => {
+        const ee = ye.current;
         return () => {
-          FU.delete(UU), UU.ids.clear()
+          qe.delete(ee), ee.ids.clear()
         }
       }), []);
-      const pU = UU => {
-        const jU = OU.current;
-        for (const eU of Array.from(UU.changedTouches)) jU.ids.delete(eU.identifier);
-        0 === jU.ids.size && FU.delete(jU)
+      const Ye = ee => {
+        const Pe = ye.current;
+        for (const Ne of Array.from(ee.changedTouches)) Pe.ids.delete(Ne.identifier);
+        0 === Pe.ids.size && qe.delete(Pe)
       };
       return {
-        onTouchStart: UU => {
-          const jU = OU.current;
-          jU.element = UU.currentTarget;
-          for (const eU of Array.from(UU.changedTouches)) eU.target instanceof Node && UU.currentTarget.contains(eU.target) && jU.ids.add(eU.identifier);
-          jU.ids.size > 0 && FU.add(jU)
+        onTouchStart: ee => {
+          const Pe = ye.current;
+          Pe.element = ee.currentTarget;
+          for (const Ne of Array.from(ee.changedTouches)) Ne.target instanceof Node && ee.currentTarget.contains(Ne.target) && Pe.ids.add(Ne.identifier);
+          Pe.ids.size > 0 && qe.add(Pe)
         },
-        onTouchEnd: pU,
-        onTouchCancel: pU
+        onTouchEnd: Ye,
+        onTouchCancel: Ye
       }
     }
   },
-  42487: (UU, jU, eU) => {
-    eU.d(jU, {
-      C: () => HU,
-      E: () => DU,
-      G: () => AU,
-      K: () => cU,
-      e: () => fU,
-      g: () => zU,
-      i: () => WU,
-      k: () => aU,
-      o: () => TU,
-      s: () => wU,
-      t: () => qU,
-      x: () => uU,
-      y: () => tU
+  42034: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      D: () => Re,
+      E: () => Ke,
+      c: () => Xe,
+      d: () => He,
+      h: () => he,
+      i: () => ue,
+      j: () => le,
+      k: () => se,
+      m: () => Qe,
+      q: () => xe,
+      s: () => de,
+      v: () => Ve,
+      z: () => Fe
     });
-    var nU = eU(70),
-      FU = eU(5099),
-      OU = eU(4478),
-      pU = eU(22),
-      KU = eU(6800);
-    const TU = 8,
-      wU = "InGameHeaderContainer",
-      qU = "TopRightElements",
-      uU = "TopRightAlerts";
+    var Me = Ne(64),
+      qe = Ne(5008),
+      ye = Ne(4402),
+      Ye = Ne(29),
+      te = Ne(6684);
+    const le = 8,
+      se = "InGameHeaderContainer",
+      Qe = "TopRightElements",
+      xe = "TopRightAlerts";
 
-    function AU(UU) {
-      const [jU] = (0, FU.e)(), [eU, OU] = (0, nU.useState)(!1);
-      return (0, nU.useLayoutEffect)((() => {
-        if (!UU) return;
-        const jU = document.querySelector(`.${wU}`),
-          eU = document.querySelector(`.${qU}`),
-          nU = () => {
-            const nU = UU.getBoundingClientRect(),
-              FU = jU ? jU.getBoundingClientRect().right : 0,
-              pU = eU ? eU.getBoundingClientRect().left : window.innerWidth,
-              KU = nU.left < FU + TU,
-              wU = nU.right > pU - TU;
-            OU(KU || wU)
+    function Re(ee) {
+      const [Pe] = (0, qe.d)(), [Ne, ye] = (0, Me.useState)(!1);
+      return (0, Me.useLayoutEffect)((() => {
+        if (!ee) return;
+        const Pe = document.querySelector(`.${se}`),
+          Ne = document.querySelector(`.${Qe}`),
+          Me = () => {
+            const Me = ee.getBoundingClientRect(),
+              qe = Pe ? Pe.getBoundingClientRect().right : 0,
+              Ye = Ne ? Ne.getBoundingClientRect().left : window.innerWidth,
+              te = Me.left < qe + le,
+              se = Me.right > Ye - le;
+            ye(te || se)
           };
-        nU();
-        const FU = new ResizeObserver(nU);
-        return FU.observe(UU), jU && FU.observe(jU), eU && FU.observe(eU), () => {
-          FU.disconnect()
+        Me();
+        const qe = new ResizeObserver(Me);
+        return qe.observe(ee), Pe && qe.observe(Pe), Ne && qe.observe(Ne), () => {
+          qe.disconnect()
         }
-      }), [UU, jU]), eU
+      }), [ee, Pe]), Ne
     }
-    const lU = `.InGameUi .${wU}`,
-      JU = [lU, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      WU = `.InGameUi .${qU}`,
-      aU = `${WU} .${KU.c}`,
-      zU = "cornerPushed",
-      fU = 1e3;
+    const Le = `.InGameUi .${se}`,
+      me = [Le, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      he = `.InGameUi .${Qe}`,
+      ue = `${he} .${te.b}`,
+      He = "cornerPushed",
+      Xe = 1e3;
 
-    function tU(UU, jU, eU) {
-      for (const nU of eU) jU.includes(nU) || UU.observe(nU);
-      for (const nU of jU) eU.includes(nU) || UU.unobserve(nU);
-      return eU
-    }
-
-    function HU(UU, jU) {
-      return RU(UU).some((UU => LU(UU, jU)))
+    function de(ee, Pe, Ne) {
+      for (const Me of Ne) Pe.includes(Me) || ee.observe(Me);
+      for (const Me of Pe) Ne.includes(Me) || ee.unobserve(Me);
+      return Ne
     }
 
-    function DU(UU, jU) {
-      return RU(UU).some((UU => {
-        var eU;
-        return UU.getBoundingClientRect().bottom > jU.top && 0 !== (null === (eU = UU.closest(`.${KU.g}-exit`)) || void 0 === eU ? void 0 : eU.getBoundingClientRect().height) && LU(UU, jU)
+    function Ve(ee, Pe) {
+      return Se(ee).some((ee => Ze(ee, Pe)))
+    }
+
+    function Fe(ee, Pe) {
+      return Se(ee).some((ee => {
+        var Ne;
+        return ee.getBoundingClientRect().bottom > Pe.top && 0 !== (null === (Ne = ee.closest(`.${te.j}-exit`)) || void 0 === Ne ? void 0 : Ne.getBoundingClientRect().height) && Ze(ee, Pe)
       }))
     }
 
-    function RU(UU) {
-      return Array.from(UU.querySelectorAll(`:scope > .${KU.g} .NotificationToast`))
+    function Se(ee) {
+      return Array.from(ee.querySelectorAll(`:scope > .${te.j} .NotificationToast`))
     }
 
-    function LU(UU, jU) {
-      const eU = UU.getBoundingClientRect(),
-        nU = new DOMMatrixReadOnly(getComputedStyle(UU).transform).m41;
-      return eU.width > 0 && jU.left < eU.right - nU + TU && jU.right > eU.left - nU - TU
+    function Ze(ee, Pe) {
+      const Ne = ee.getBoundingClientRect(),
+        Me = new DOMMatrixReadOnly(getComputedStyle(ee).transform).m41;
+      return Ne.width > 0 && Pe.left < Ne.right - Me + le && Pe.right > Ne.left - Me - le
     }
-    const SU = {
+    const je = {
       top: null,
       bottom: null,
       belowToasts: null
     };
 
-    function cU(UU) {
-      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UU,
-        eU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        FU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [KU, wU] = (0, nU.useState)(SU), qU = (0, nU.useRef)(null);
-      return (0, nU.useLayoutEffect)((() => {
-        if (!UU) return;
-        const nU = new ResizeObserver((() => {
-          RU()
+    function Ke(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ee,
+        Ne = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        qe = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [te, se] = (0, Me.useState)(je), Qe = (0, Me.useRef)(null);
+      return (0, Me.useLayoutEffect)((() => {
+        if (!ee) return;
+        const Me = new ResizeObserver((() => {
+          Se()
         }));
-        nU.observe(UU), jU && jU !== UU && nU.observe(jU);
-        let KU = [],
-          AU = null;
+        Me.observe(ee), Pe && Pe !== ee && Me.observe(Pe);
+        let te = [],
+          Re = null;
 
-        function zU(UU, jU, eU) {
-          wU((nU => nU.top === UU && nU.bottom === jU && nU.belowToasts === eU ? nU : {
-            top: UU,
-            bottom: jU,
-            belowToasts: eU
+        function He(ee, Pe, Ne) {
+          se((Me => Me.top === ee && Me.bottom === Pe && Me.belowToasts === Ne ? Me : {
+            top: ee,
+            bottom: Pe,
+            belowToasts: Ne
           }))
         }
 
-        function DU(UU) {
-          var eU, nU;
-          const FU = null !== (eU = null === jU || void 0 === jU || null === (nU = jU.offsetParent) || void 0 === nU ? void 0 : nU.getBoundingClientRect().top) && void 0 !== eU ? eU : 0;
-          return Math.ceil(UU + TU / 2) - Math.round(FU)
+        function Fe(ee) {
+          var Ne, Me;
+          const qe = null !== (Ne = null === Pe || void 0 === Pe || null === (Me = Pe.offsetParent) || void 0 === Me ? void 0 : Me.getBoundingClientRect().top) && void 0 !== Ne ? Ne : 0;
+          return Math.ceil(ee + le / 2) - Math.round(qe)
         }
 
-        function RU() {
-          var jU;
-          const OU = UU.getBoundingClientRect(),
-            pU = Math.ceil(OU.bottom),
-            wU = function() {
-              var UU, jU;
-              const eU = JU.map((UU => document.querySelector(UU))).filter((UU => null !== UU));
-              AU = FU ? document.querySelector(aU) : null;
-              const OU = null === (UU = AU) || void 0 === UU ? void 0 : UU.closest(WU),
-                pU = null === (jU = AU) || void 0 === jU ? void 0 : jU.closest(`.${uU}`);
-              return KU = tU(nU, KU, AU && OU && pU ? [...eU, AU, OU, pU] : eU), eU
+        function Se() {
+          var Pe;
+          const ye = ee.getBoundingClientRect(),
+            Ye = Math.ceil(ye.bottom),
+            se = function() {
+              var ee, Pe;
+              const Ne = me.map((ee => document.querySelector(ee))).filter((ee => null !== ee));
+              Re = qe ? document.querySelector(ue) : null;
+              const ye = null === (ee = Re) || void 0 === ee ? void 0 : ee.closest(he),
+                Ye = null === (Pe = Re) || void 0 === Pe ? void 0 : Pe.closest(`.${xe}`);
+              return te = de(Me, te, Re && ye && Ye ? [...Ne, Re, ye, Ye] : Ne), Ne
             }(),
-            qU = function(UU) {
-              if (!AU) return null;
-              const jU = AU.getBoundingClientRect();
-              return jU.height <= 0 ? null : HU(AU, UU) ? DU(jU.bottom) : null
-            }(OU),
-            fU = wU.filter((UU => {
-              const jU = UU.getBoundingClientRect();
-              return jU.width > 0 && jU.height > 0 && OU.left < jU.right + TU && OU.right > jU.left - TU
+            Qe = function(ee) {
+              if (!Re) return null;
+              const Pe = Re.getBoundingClientRect();
+              return Pe.height <= 0 ? null : Ve(Re, ee) ? Fe(Pe.bottom) : null
+            }(ye),
+            Xe = se.filter((ee => {
+              const Pe = ee.getBoundingClientRect();
+              return Pe.width > 0 && Pe.height > 0 && ye.left < Pe.right + le && ye.right > Pe.left - le
             }));
-          if (0 === fU.length && !eU) return void zU(null, pU, qU);
-          const RU = wU.find((UU => UU.matches(lU)));
-          zU(DU(Math.max(null !== (jU = null === RU || void 0 === RU ? void 0 : RU.getBoundingClientRect().bottom) && void 0 !== jU ? jU : 0, ...fU.map((UU => UU.getBoundingClientRect().bottom)))), pU, qU)
+          if (0 === Xe.length && !Ne) return void He(null, Ye, Qe);
+          const Se = se.find((ee => ee.matches(Le)));
+          He(Fe(Math.max(null !== (Pe = null === Se || void 0 === Se ? void 0 : Se.getBoundingClientRect().bottom) && void 0 !== Pe ? Pe : 0, ...Xe.map((ee => ee.getBoundingClientRect().bottom)))), Ye, Qe)
         }
-        qU.current = RU;
-        const LU = setInterval(RU, fU);
-        RU(), window.addEventListener("resize", RU);
-        const SU = (0, pU.q)(OU.g, RU);
+        Qe.current = Se;
+        const Ze = setInterval(Se, Xe);
+        Se(), window.addEventListener("resize", Se);
+        const je = (0, Ye.m)(ye.f, Se);
         return () => {
-          qU.current = null, nU.disconnect(), clearInterval(LU), window.removeEventListener("resize", RU), SU()
+          Qe.current = null, Me.disconnect(), clearInterval(Ze), window.removeEventListener("resize", Se), je()
         }
-      }), [UU, jU, eU, FU]), (0, nU.useLayoutEffect)((() => {
-        var UU;
-        null === (UU = qU.current) || void 0 === UU || UU.call(qU)
-      }), [KU.top, KU.belowToasts]), KU
+      }), [ee, Pe, Ne, qe]), (0, Me.useLayoutEffect)((() => {
+        var ee;
+        null === (ee = Qe.current) || void 0 === ee || ee.call(Qe)
+      }), [te.top, te.belowToasts]), te
     }
   },
-  42466: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => pU,
-      e: () => FU,
-      g: () => OU
+  42015: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Ye,
+      g: () => qe,
+      j: () => ye
     });
-    var nU = eU(70);
+    var Me = Ne(64);
 
-    function FU(UU) {
-      return KU(UU, TU)
+    function qe(ee) {
+      return te(ee, le)
     }
 
-    function OU(UU) {
-      return KU(UU, wU)
+    function ye(ee) {
+      return te(ee, se)
     }
 
-    function pU(UU) {
-      return `${Math.floor(UU/60)}:${String(UU%60).padStart(2,"0")}`
+    function Ye(ee) {
+      return `${Math.floor(ee/60)}:${String(ee%60).padStart(2,"0")}`
     }
 
-    function KU(UU, jU) {
-      const [, eU] = (0, nU.useState)(null);
-      return (0, nU.useEffect)((() => {
-        if (0 === UU) return;
-        const nU = window.setInterval((() => {
-          const nU = jU(UU);
-          eU((jU => (null === jU || void 0 === jU ? void 0 : jU.endsAt) === UU && jU.value === nU ? jU : {
-            endsAt: UU,
-            value: nU
+    function te(ee, Pe) {
+      const [, Ne] = (0, Me.useState)(null);
+      return (0, Me.useEffect)((() => {
+        if (0 === ee) return;
+        const Me = window.setInterval((() => {
+          const Me = Pe(ee);
+          Ne((Pe => (null === Pe || void 0 === Pe ? void 0 : Pe.endsAt) === ee && Pe.value === Me ? Pe : {
+            endsAt: ee,
+            value: Me
           }))
         }), 250);
         return () => {
-          window.clearInterval(nU)
+          window.clearInterval(Me)
         }
-      }), [UU, jU]), jU(UU)
+      }), [ee, Pe]), Pe(ee)
     }
 
-    function TU(UU) {
-      return (UU - performance.now()) / 1e3
+    function le(ee) {
+      return (ee - performance.now()) / 1e3
     }
 
-    function wU(UU) {
-      return Math.max(0, Math.ceil(TU(UU)))
+    function se(ee) {
+      return Math.max(0, Math.ceil(le(ee)))
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

@@ -1,54 +1,54 @@
 export const id = 314;
 export const ids = [314];
 export const modules = {
-  44504: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => OU,
-      f: () => pU
+  44092: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => ye,
+      h: () => Ye
     });
-    var nU = eU(2700);
-    let FU = !1;
+    var Me = Ne(2653);
+    let qe = !1;
 
-    function OU() {
-      FU = !0
+    function ye() {
+      qe = !0
     }
 
-    function pU() {
-      FU && (FU = !1, (0, nU.e)())
+    function Ye() {
+      qe && (qe = !1, (0, Me.b)())
     }
   },
-  42220: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => OU,
-      e: () => pU,
-      i: () => KU
+  41778: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => ye,
+      d: () => Ye,
+      h: () => te
     });
-    let nU = !1;
-    const FU = [];
+    let Me = !1;
+    const qe = [];
 
-    function OU() {
-      return nU
+    function ye() {
+      return Me
     }
 
-    function pU(UU) {
-      if (nU === UU) return !1;
-      nU = UU;
-      for (const jU of FU) jU();
+    function Ye(ee) {
+      if (Me === ee) return !1;
+      Me = ee;
+      for (const Pe of qe) Pe();
       return !0
     }
 
-    function KU(UU) {
-      FU.push(UU)
+    function te(ee) {
+      qe.push(ee)
     }
   },
-  44491: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => pU,
-      h: () => OU,
-      l: () => KU
+  44083: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Ye,
+      d: () => ye,
+      f: () => te
     });
-    var nU = eU(44134),
-      FU = eU(41950);
+    var Me = Ne(43666),
+      qe = Ne(41496);
     new Set(Object.keys({
       glCalls: !0,
       glDraws: !0,
@@ -64,572 +64,572 @@ export const modules = {
       glTextureBinds: !0
     }));
 
-    function OU(UU) {
-      if (UU.queries.drawCensus() < nU.Ab.BYTES) return null;
-      const jU = UU.memoryData(UU.scratch(), nU.Ab.BYTES, 4, "the draw census");
-      return null === jU ? null : {
-        terrainOpaque: nU.Ab.terrainOpaque(jU, 0),
-        terrainTransparent: nU.Ab.terrainTransparent(jU, 0),
-        terrainPack: nU.Ab.terrainPack(jU, 0),
-        earthSky: nU.Ab.earthSky(jU, 0),
-        skyMeshes: nU.Ab.skyMeshes(jU, 0),
-        regular: nU.Ab.regular(jU, 0),
-        thin: nU.Ab.thin(jU, 0),
-        line: nU.Ab.line(jU, 0),
-        text: nU.Ab.text(jU, 0),
-        particles: nU.Ab.particles(jU, 0),
-        terrainParts: nU.Ab.terrainParts(jU, 0),
-        terrainCompiling: nU.Ab.terrainCompiling(jU, 0),
-        ringCopiesMax: nU.Ab.ringCopiesMax(jU, 0),
-        ringBusyWrites: nU.Ab.ringBusyWrites(jU, 0),
-        glCalls: nU.Ab.glCalls(jU, 0),
-        glDraws: nU.Ab.glDraws(jU, 0),
-        glBufferBinds: nU.Ab.glBufferBinds(jU, 0),
-        glRangeBinds: nU.Ab.glRangeBinds(jU, 0),
-        glAttributes: nU.Ab.glAttributes(jU, 0),
-        glUniforms: nU.Ab.glUniforms(jU, 0),
-        glBufferWrites: nU.Ab.glBufferWrites(jU, 0),
-        glBufferBytes: nU.Ab.glBufferBytes(jU, 0),
-        glTextureUploads: nU.Ab.glTextureUploads(jU, 0),
-        glTextureBytes: nU.Ab.glTextureBytes(jU, 0),
-        glPrograms: nU.Ab.glPrograms(jU, 0),
-        glTextureBinds: nU.Ab.glTextureBinds(jU, 0)
+    function ye(ee) {
+      if (ee.queries.drawCensus() < Me.Bb.BYTES) return null;
+      const Pe = ee.memoryData(ee.scratch(), Me.Bb.BYTES, 4, "the draw census");
+      return null === Pe ? null : {
+        terrainOpaque: Me.Bb.terrainOpaque(Pe, 0),
+        terrainTransparent: Me.Bb.terrainTransparent(Pe, 0),
+        terrainPack: Me.Bb.terrainPack(Pe, 0),
+        earthSky: Me.Bb.earthSky(Pe, 0),
+        skyMeshes: Me.Bb.skyMeshes(Pe, 0),
+        regular: Me.Bb.regular(Pe, 0),
+        thin: Me.Bb.thin(Pe, 0),
+        line: Me.Bb.line(Pe, 0),
+        text: Me.Bb.text(Pe, 0),
+        particles: Me.Bb.particles(Pe, 0),
+        terrainParts: Me.Bb.terrainParts(Pe, 0),
+        terrainCompiling: Me.Bb.terrainCompiling(Pe, 0),
+        ringCopiesMax: Me.Bb.ringCopiesMax(Pe, 0),
+        ringBusyWrites: Me.Bb.ringBusyWrites(Pe, 0),
+        glCalls: Me.Bb.glCalls(Pe, 0),
+        glDraws: Me.Bb.glDraws(Pe, 0),
+        glBufferBinds: Me.Bb.glBufferBinds(Pe, 0),
+        glRangeBinds: Me.Bb.glRangeBinds(Pe, 0),
+        glAttributes: Me.Bb.glAttributes(Pe, 0),
+        glUniforms: Me.Bb.glUniforms(Pe, 0),
+        glBufferWrites: Me.Bb.glBufferWrites(Pe, 0),
+        glBufferBytes: Me.Bb.glBufferBytes(Pe, 0),
+        glTextureUploads: Me.Bb.glTextureUploads(Pe, 0),
+        glTextureBytes: Me.Bb.glTextureBytes(Pe, 0),
+        glPrograms: Me.Bb.glPrograms(Pe, 0),
+        glTextureBinds: Me.Bb.glTextureBinds(Pe, 0)
       }
     }
 
-    function pU(UU) {
+    function Ye(ee) {
       const {
-        terrainOpaque: jU,
-        terrainTransparent: eU,
-        earthSky: nU,
-        skyMeshes: FU,
-        regular: OU,
-        thin: pU,
-        line: KU,
-        text: TU,
-        particles: wU
-      } = UU;
-      return jU + eU + nU + FU + OU + pU + KU + TU + wU
+        terrainOpaque: Pe,
+        terrainTransparent: Ne,
+        earthSky: Me,
+        skyMeshes: qe,
+        regular: ye,
+        thin: Ye,
+        line: te,
+        text: le,
+        particles: se
+      } = ee;
+      return Pe + Ne + Me + qe + ye + Ye + te + le + se
     }
 
-    function KU() {
-      const UU = (0, FU.i)();
-      return !0 === (null === UU || void 0 === UU ? void 0 : UU.isCoreRunning) ? function(UU) {
-        const jU = OU(UU);
-        if (null === jU) return [];
+    function te() {
+      const ee = (0, qe.i)();
+      return !0 === (null === ee || void 0 === ee ? void 0 : ee.isCoreRunning) ? function(ee) {
+        const Pe = ye(ee);
+        if (null === Pe) return [];
         const {
-          terrainOpaque: eU,
-          terrainTransparent: nU,
-          terrainPack: FU,
-          earthSky: KU,
-          skyMeshes: TU,
-          regular: wU,
-          thin: qU,
-          line: uU,
-          text: AU,
-          particles: lU
-        } = jU;
+          terrainOpaque: Ne,
+          terrainTransparent: Me,
+          terrainPack: qe,
+          earthSky: te,
+          skyMeshes: le,
+          regular: se,
+          thin: Qe,
+          line: xe,
+          text: Re,
+          particles: Le
+        } = Pe;
         return [{
           label: "Drawn",
-          value: `${pU(jU)}`
+          value: `${Ye(Pe)}`
         }, {
           label: "Terrain",
-          value: `${eU} opaque / ${nU} transparent (${FU} shader pack)`
+          value: `${Ne} opaque / ${Me} transparent (${qe} shader pack)`
         }, {
           label: "Meshes / Thin bases",
-          value: `${wU} / ${qU}`
+          value: `${se} / ${Qe}`
         }, {
           label: "Text / Lines",
-          value: `${AU} / ${uU}`
+          value: `${Re} / ${xe}`
         }, {
           label: "Sky / Particles",
-          value: `${KU+TU} / ${lU}`
+          value: `${te+le} / ${Le}`
         }]
-      }(UU.api) : []
+      }(ee.api) : []
     }
   },
-  44469: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => WU,
-      e: () => lU,
-      f: () => JU
+  44058: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => he,
+      c: () => Le,
+      e: () => me
     });
-    var nU = eU(2704),
-      FU = eU(12896),
-      OU = eU(1670),
-      pU = eU(41950),
-      KU = eU(44153),
-      TU = eU(44155),
-      wU = eU(44174);
-    const qU = new OU.e;
-    let uU = !1;
+    var Me = Ne(2661),
+      qe = Ne(12713),
+      ye = Ne(1665),
+      Ye = Ne(41496),
+      te = Ne(43694),
+      le = Ne(43698),
+      se = Ne(43713);
+    const Qe = new ye.e;
+    let xe = !1;
 
-    function AU(UU) {
-      const jU = (0, pU.i)();
-      return null !== jU && +UU === jU.api.localId
+    function Re(ee) {
+      const Pe = (0, Ye.i)();
+      return null !== Pe && +ee === Pe.api.localId
     }
 
-    function lU() {
-      uU || (uU = !0, (0, wU.k)(KU.m, (UU => {
-        var jU, eU;
-        const nU = (0, TU.f)(KU.m, UU);
-        if (!(0, TU.c)(nU)) return;
-        const OU = nU;
-        (0, FU.e)(OU.zU, AU) && JU(OU.fU, {
-          icon: OU.HU,
-          level: OU.RU,
-          displayName: null !== (jU = OU.tU) && void 0 !== jU ? jU : null,
-          durationMs: null !== (eU = OU.DU) && void 0 !== eU ? eU : null
+    function Le() {
+      xe || (xe = !0, (0, se.o)(te.n, (ee => {
+        var Pe, Ne;
+        const Me = (0, le.g)(te.n, ee);
+        if (!(0, le.e)(Me)) return;
+        const ye = Me;
+        (0, qe.e)(ye.FM, Re) && me(ye.SM, {
+          icon: ye.jM,
+          level: ye.zM,
+          displayName: null !== (Pe = ye.ZM) && void 0 !== Pe ? Pe : null,
+          durationMs: null !== (Ne = ye.KM) && void 0 !== Ne ? Ne : null
         })
-      })), (0, wU.k)(KU.J, (UU => {
-        const jU = (0, TU.f)(KU.J, UU);
-        if (!(0, TU.c)(jU)) return;
-        const eU = jU;
-        (0, FU.e)(eU.zU, AU) && nU.e.remove(eU.fU)
-      })), (0, wU.f)((() => {
-        nU.e.clear()
-      })), (0, FU.k)((() => {
-        nU.e.clear()
+      })), (0, se.o)(te.W, (ee => {
+        const Pe = (0, le.g)(te.W, ee);
+        if (!(0, le.e)(Pe)) return;
+        const Ne = Pe;
+        (0, qe.e)(Ne.FM, Re) && Me.e.remove(Ne.SM)
+      })), (0, se.h)((() => {
+        Me.e.clear()
+      })), (0, qe.k)((() => {
+        Me.e.clear()
       })))
     }
 
-    function JU(UU, jU) {
-      nU.e.update(UU, jU), qU.forEach((jU => {
-        jU(UU)
+    function me(ee, Pe) {
+      Me.e.update(ee, Pe), Qe.forEach((Pe => {
+        Pe(ee)
       }))
     }
-    const WU = {
+    const he = {
       localEffectUpdated: {
-        watch: UU => qU.add(UU)
+        watch: ee => Qe.add(ee)
       }
     }
   },
-  44473: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => qU
+  44065: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Qe
     });
-    var nU = eU(7970),
-      FU = eU(7964),
-      OU = eU(44159),
-      pU = eU(44174);
-    const KU = new Set(nU.P),
-      TU = nU.P.map((UU => (new TextEncoder).encode(UU))),
-      wU = new Map;
+    var Me = Ne(7850),
+      qe = Ne(7847),
+      ye = Ne(43702),
+      Ye = Ne(43713);
+    const te = new Set(Me.Q),
+      le = Me.Q.map((ee => (new TextEncoder).encode(ee))),
+      se = new Map;
 
-    function qU(UU, jU) {
-      var eU;
-      return null === (eU = wU.get(UU)) || void 0 === eU ? void 0 : eU[jU]
-    }(0, pU.k)(nU.oc.NewOtherEntitySettings, (UU => {
-      UU.payloadKind === FU.Bc.Msgpack && TU.some((jU => function(UU, jU) {
-        const eU = jU[0];
-        for (let nU = UU.indexOf(eU); - 1 !== nU && nU + jU.length <= UU.length; nU = UU.indexOf(eU, nU + 1)) {
-          let eU = 1;
-          for (; eU < jU.length && UU[nU + eU] === jU[eU];) eU++;
-          if (eU === jU.length) return !0
+    function Qe(ee, Pe) {
+      var Ne;
+      return null === (Ne = se.get(ee)) || void 0 === Ne ? void 0 : Ne[Pe]
+    }(0, Ye.o)(Me.sc.NewOtherEntitySettings, (ee => {
+      ee.payloadKind === qe.zc.Msgpack && le.some((Pe => function(ee, Pe) {
+        const Ne = Pe[0];
+        for (let Me = ee.indexOf(Ne); - 1 !== Me && Me + Pe.length <= ee.length; Me = ee.indexOf(Ne, Me + 1)) {
+          let Ne = 1;
+          for (; Ne < Pe.length && ee[Me + Ne] === Pe[Ne];) Ne++;
+          if (Ne === Pe.length) return !0
         }
         return !1
-      }(UU.payload, jU))) && function(UU) {
-        if (null === UU || "object" !== typeof UU || null === UU.settings || "object" !== typeof UU.settings) return;
-        const jU = String(UU.eId),
-          eU = UU.settings;
-        let nU = wU.get(jU);
-        for (const FU in eU) {
-          if (!KU.has(FU)) continue;
-          const UU = eU[FU];
-          null === UU || void 0 === UU ? nU && delete nU[FU] : (nU ??= {}, nU[FU] = UU)
+      }(ee.payload, Pe))) && function(ee) {
+        if (null === ee || "object" !== typeof ee || null === ee.settings || "object" !== typeof ee.settings) return;
+        const Pe = String(ee.eId),
+          Ne = ee.settings;
+        let Me = se.get(Pe);
+        for (const qe in Ne) {
+          if (!te.has(qe)) continue;
+          const ee = Ne[qe];
+          null === ee || void 0 === ee ? Me && delete Me[qe] : (Me ??= {}, Me[qe] = ee)
         }
-        nU && wU.set(jU, nU)
-      }((0, OU.c)(UU.payload))
-    })), (0, pU.f)((() => {
-      wU.clear()
+        Me && se.set(Pe, Me)
+      }((0, ye.b)(ee.payload))
+    })), (0, Ye.h)((() => {
+      se.clear()
     }))
   },
-  44465: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => AU,
-      f: () => TU,
-      g: () => qU
+  44052: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Re,
+      f: () => le,
+      g: () => Qe
     });
-    var nU = eU(2698),
-      FU = eU(1670),
-      OU = eU(44153),
-      pU = eU(44155),
-      KU = eU(44174);
-    const TU = new class {
+    var Me = Ne(2645),
+      qe = Ne(1665),
+      ye = Ne(43694),
+      Ye = Ne(43698),
+      te = Ne(43713);
+    const le = new class {
       constructor() {
         this.members = new Map
       }
-      apply(UU) {
-        const jU = {
+      apply(ee) {
+        const Pe = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const nU of UU.bO) {
-          let UU = this.members.get(nU.MO);
-          if (UU || (UU = {
+        for (const Me of ee.ge) {
+          let ee = this.members.get(Me.Ge);
+          if (ee || (ee = {
               name: null,
               settings: {}
-            }, this.members.set(nU.MO, UU), jU.added.push(nU.MO)), null !== nU.xO && (UU.name = nU.xO), null !== nU.vO || nU.PO.length > 0) {
-            const eU = null === nU.vO ? {} : JSON.parse(nU.vO);
-            Object.assign(UU.settings, eU);
-            for (const jU of nU.PO) delete UU.settings[jU], eU[jU] = void 0;
-            jU.settingChanges.push({
-              playerId: nU.MO,
-              settings: eU
+            }, this.members.set(Me.Ge, ee), Pe.added.push(Me.Ge)), null !== Me.Be && (ee.name = Me.Be), null !== Me.Ce || Me.fe.length > 0) {
+            const Ne = null === Me.Ce ? {} : JSON.parse(Me.Ce);
+            Object.assign(ee.settings, Ne);
+            for (const Pe of Me.fe) delete ee.settings[Pe], Ne[Pe] = void 0;
+            Pe.settingChanges.push({
+              playerId: Me.Ge,
+              settings: Ne
             })
           }
         }
-        for (const nU of UU.dO) {
-          const UU = this.members.get(nU);
-          var eU;
-          if (UU) this.members.delete(nU), jU.removed.push({
-            playerId: nU,
-            name: null !== (eU = UU.name) && void 0 !== eU ? eU : void 0
+        for (const Me of ee.Ie) {
+          const ee = this.members.get(Me);
+          var Ne;
+          if (ee) this.members.delete(Me), Pe.removed.push({
+            playerId: Me,
+            name: null !== (Ne = ee.name) && void 0 !== Ne ? Ne : void 0
           })
         }
-        return jU
+        return Pe
       }
-      has(UU) {
-        return this.members.has(UU)
+      has(ee) {
+        return this.members.has(ee)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(UU) {
-        var jU, eU;
-        return null !== (jU = null === (eU = this.members.get(UU)) || void 0 === eU ? void 0 : eU.name) && void 0 !== jU ? jU : void 0
+      getName(ee) {
+        var Pe, Ne;
+        return null !== (Pe = null === (Ne = this.members.get(ee)) || void 0 === Ne ? void 0 : Ne.name) && void 0 !== Pe ? Pe : void 0
       }
-      getSettings(UU) {
-        var jU;
-        return null === (jU = this.members.get(UU)) || void 0 === jU ? void 0 : jU.settings
+      getSettings(ee) {
+        var Pe;
+        return null === (Pe = this.members.get(ee)) || void 0 === Pe ? void 0 : Pe.settings
       }
-      getSetting(UU, jU) {
-        var eU;
-        return null === (eU = this.members.get(UU)) || void 0 === eU ? void 0 : eU.settings[jU]
+      getSetting(ee, Pe) {
+        var Ne;
+        return null === (Ne = this.members.get(ee)) || void 0 === Ne ? void 0 : Ne.settings[Pe]
       }
       clear() {
         this.members.clear()
       }
     };
-    let wU = {};
+    let se = {};
 
-    function qU(UU) {
-      return wU[UU]
+    function Qe(ee) {
+      return se[ee]
     }
-    const uU = new FU.e;
+    const xe = new qe.e;
 
-    function AU(UU) {
-      return uU.add(UU)
+    function Re(ee) {
+      return xe.add(ee)
     }
 
-    function lU(UU) {
-      uU.callEach(UU, "a roster listener")
-    }(0, KU.k)(OU.V, (UU => {
-      const jU = (0, pU.f)(OU.V, UU);
-      if (void 0 === jU) return;
-      const eU = jU.bO.some((UU => {
+    function Le(ee) {
+      xe.callEach(ee, "a roster listener")
+    }(0, te.o)(ye.bb, (ee => {
+      const Pe = (0, Ye.g)(ye.bb, ee);
+      if (void 0 === Pe) return;
+      const Ne = Pe.ge.some((ee => {
           let {
-            MO: jU,
-            xO: eU
-          } = UU;
-          return null !== eU && TU.has(jU) && TU.getName(jU) !== eU
+            Ge: Pe,
+            Be: Ne
+          } = ee;
+          return null !== Ne && le.has(Pe) && le.getName(Pe) !== Ne
         })),
         {
-          added: FU,
-          removed: KU,
-          settingChanges: wU
-        } = TU.apply(jU),
-        qU = new Set;
-      for (const nU of wU)
-        for (const UU in nU.settings) qU.add(UU);
-      const uU = eU || FU.length > 0 || KU.length > 0;
-      (uU || qU.has("hideNameSeed")) && function() {
-        const UU = new Map;
-        for (const jU of TU.ids()) {
-          const eU = TU.getName(jU),
-            nU = TU.getSetting(jU, "hideNameSeed");
-          void 0 !== eU && void 0 !== nU && null !== nU && UU.set(eU, nU)
+          added: qe,
+          removed: te,
+          settingChanges: se
+        } = le.apply(Pe),
+        Qe = new Set;
+      for (const Me of se)
+        for (const ee in Me.settings) Qe.add(ee);
+      const xe = Ne || qe.length > 0 || te.length > 0;
+      (xe || Qe.has("hideNameSeed")) && function() {
+        const ee = new Map;
+        for (const Pe of le.ids()) {
+          const Ne = le.getName(Pe),
+            Me = le.getSetting(Pe, "hideNameSeed");
+          void 0 !== Ne && void 0 !== Me && null !== Me && ee.set(Ne, Me)
         }
-        nU.e.replaceAll(UU)
-      }(), lU({
+        Me.d.replaceAll(ee)
+      }(), Le({
         kind: "roster",
-        members: uU,
-        settings: qU
+        members: xe,
+        settings: Qe
       })
-    })), (0, KU.k)(OU.I, (UU => {
-      const jU = (0, pU.f)(OU.I, UU);
-      if (void 0 !== jU) {
+    })), (0, te.o)(ye.U, (ee => {
+      const Pe = (0, Ye.g)(ye.U, ee);
+      if (void 0 !== Pe) {
         for (const {
-            Bj: UU,
-            Zj: eU,
-            rj: nU
+            jN: ee,
+            KN: Ne,
+            zN: Me
           }
-          of jU) wU[UU] = {
-          ...wU[UU],
-          [eU]: nU
+          of Pe) se[ee] = {
+          ...se[ee],
+          [Ne]: Me
         };
-        lU({
+        Le({
           kind: "cosmetics",
-          updates: jU
+          updates: Pe
         })
       }
-    })), (0, KU.f)((() => {
-      TU.clear(), wU = {}, nU.e.clear(), lU({
+    })), (0, te.h)((() => {
+      le.clear(), se = {}, Me.d.clear(), Le({
         kind: "reset",
         resume: !1
       })
-    })), (0, KU.h)((() => {
-      TU.clear(), lU({
+    })), (0, te.k)((() => {
+      le.clear(), Le({
         kind: "reset",
         resume: !0
       })
     }))
   },
-  44483: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => XU,
-      e: () => aU,
-      h: () => ZU,
-      l: () => rU
+  44072: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => We,
+      f: () => ue,
+      g: () => ve,
+      k: () => pe
     });
-    var nU = eU(1609),
-      FU = eU(773),
-      OU = eU(113),
-      pU = eU(7970),
-      KU = eU(44134),
-      TU = eU(44149),
-      wU = eU(41950),
-      qU = eU(44473),
-      uU = eU(44465),
-      AU = eU(44155),
-      lU = eU(44174);
+    var Me = Ne(1609),
+      qe = Ne(746),
+      ye = Ne(99),
+      Ye = Ne(7850),
+      te = Ne(43666),
+      le = Ne(43685),
+      se = Ne(41496),
+      Qe = Ne(44065),
+      xe = Ne(44052),
+      Re = Ne(43698),
+      Le = Ne(43713);
 
-    function JU(UU) {
+    function me(ee) {
       let {
-        deadEId: jU,
-        killerEId: eU,
-        killerLifeformType: nU,
-        withItem: FU,
-        killstreak: OU
-      } = UU;
+        deadEId: Pe,
+        killerEId: Ne,
+        killerLifeformType: Me,
+        withItem: qe,
+        killstreak: ye
+      } = ee;
       return {
-        killer: HU({
-          eId: eU,
-          lifeformType: nU
+        killer: Ve({
+          eId: Ne,
+          lifeformType: Me
         }),
-        victim: HU({
-          eId: jU
+        victim: Ve({
+          eId: Pe
         }),
-        withItem: FU,
-        killstreak: OU
+        withItem: qe,
+        killstreak: ye
       }
     }
 
-    function WU(UU) {
+    function he(ee) {
       let {
-        killer: jU,
-        victim: eU,
-        withItem: nU
-      } = UU;
+        killer: Pe,
+        victim: Ne,
+        withItem: Me
+      } = ee;
       return {
-        killer: HU(jU),
-        victim: HU(eU),
-        withItem: nU,
+        killer: Ve(Pe),
+        victim: Ve(Ne),
+        withItem: Me,
         killstreak: 0
       }
     }
 
-    function aU(UU) {
-      SU && NU((() => "killed" === UU.kind ? JU(UU.body) : WU(UU.body)))
+    function ue(ee) {
+      je && ze((() => "killed" === ee.kind ? me(ee.body) : he(ee.body)))
     }
-    const zU = "#2727f1",
-      fU = "#912c2c";
+    const He = "#2727f1",
+      Xe = "#912c2c";
 
-    function tU(UU, jU) {
-      var eU;
-      return uU.f.has(UU) ? null === (eU = uU.f.getSettings(UU)) || void 0 === eU ? void 0 : eU[jU] : (0, qU.b)(UU, jU)
+    function de(ee, Pe) {
+      var Ne;
+      return xe.f.has(ee) ? null === (Ne = xe.f.getSettings(ee)) || void 0 === Ne ? void 0 : Ne[Pe] : (0, Qe.d)(ee, Pe)
     }
 
-    function HU(UU) {
-      var jU, eU, pU, KU, qU;
+    function Ve(ee) {
+      var Pe, Ne, Ye, te, Qe;
       let {
-        eId: AU,
-        name: lU,
-        colour: JU,
-        lifeformType: WU
-      } = UU;
-      if (void 0 === AU || null === AU || "" === AU) {
-        const UU = lU || null;
+        eId: Re,
+        name: Le,
+        colour: me,
+        lifeformType: he
+      } = ee;
+      if (void 0 === Re || null === Re || "" === Re) {
+        const ee = Le || null;
         return {
           id: null,
-          shownName: UU,
-          lifeformType: null === UU && null !== WU && void 0 !== WU ? WU : null,
-          colour: JU || null,
+          shownName: ee,
+          lifeformType: null === ee && null !== he && void 0 !== he ? he : null,
+          colour: me || null,
           local: !1,
           realName: null
         }
       }
-      const aU = String(AU),
-        HU = null === (jU = (0, wU.i)()) || void 0 === jU ? void 0 : jU.api,
-        DU = void 0 !== HU && String(HU.localId) === aU,
-        RU = null !== (eU = uU.f.getName(aU)) && void 0 !== eU ? eU : null,
-        LU = null !== (pU = tU(aU, "hideNameSeed")) && void 0 !== pU ? pU : null;
-      let SU = null === RU ? null : (0, nU.d)(RU, !OU.featureFlags.canSeeRealPlayerNames, LU) || null,
-        cU = null;
-      if (null === SU && void 0 !== HU) {
-        const UU = HU.getEntityType(aU);
-        "Player" !== UU && (SU = (0, TU.f)(HU, +aU) || null), cU = FU.i.includes(UU) ? UU : null
+      const ue = String(Re),
+        Ve = null === (Pe = (0, se.i)()) || void 0 === Pe ? void 0 : Pe.api,
+        Fe = void 0 !== Ve && String(Ve.localId) === ue,
+        Se = null !== (Ne = xe.f.getName(ue)) && void 0 !== Ne ? Ne : null,
+        Ze = null !== (Ye = de(ue, "hideNameSeed")) && void 0 !== Ye ? Ye : null;
+      let je = null === Se ? null : (0, Me.d)(Se, !ye.featureFlags.canSeeRealPlayerNames, Ze) || null,
+        Ke = null;
+      if (null === je && void 0 !== Ve) {
+        const ee = Ve.getEntityType(ue);
+        "Player" !== ee && (je = (0, le.g)(Ve, +ue) || null), Ke = qe.f.includes(ee) ? ee : null
       }
       return {
-        id: aU,
-        shownName: SU,
-        lifeformType: null === SU && null !== (KU = null !== (qU = cU) && void 0 !== qU ? qU : WU) && void 0 !== KU ? KU : null,
-        colour: JU || tU(aU, "killfeedColour") || (DU ? zU : fU),
-        local: DU,
-        realName: RU
+        id: ue,
+        shownName: je,
+        lifeformType: null === je && null !== (te = null !== (Qe = Ke) && void 0 !== Qe ? Qe : he) && void 0 !== te ? te : null,
+        colour: me || de(ue, "killfeedColour") || (Fe ? He : Xe),
+        local: Fe,
+        realName: Se
       }
     }
-    const DU = 32;
-    let RU = [],
-      LU = null,
-      SU = !1,
-      cU = !1;
+    const Fe = 32;
+    let Se = [],
+      Ze = null,
+      je = !1,
+      Ke = !1;
 
-    function NU(UU) {
-      null === LU ? (RU.length === DU && RU.shift(), RU.push(UU)) : LU(UU())
+    function ze(ee) {
+      null === Ze ? (Se.length === Fe && Se.shift(), Se.push(ee)) : Ze(ee())
     }
 
-    function XU() {
-      cU || (cU = !0, (0, lU.k)(pU.oc.PlayerKilled, (UU => {
-        const jU = (0, AU.g)(UU);
-        (0, AU.c)(jU) && NU((() => JU(jU)))
-      })), (0, lU.k)(pU.oc.CustomKillfeed, (UU => {
-        const jU = (0, AU.g)(UU);
-        (0, AU.c)(jU) && (0, AU.c)(jU.killer) && (0, AU.c)(jU.victim) && NU((() => WU(jU)))
-      })), (0, lU.f)((() => {
-        RU = []
+    function We() {
+      Ke || (Ke = !0, (0, Le.o)(Ye.sc.PlayerKilled, (ee => {
+        const Pe = (0, Re.h)(ee);
+        (0, Re.e)(Pe) && ze((() => me(Pe)))
+      })), (0, Le.o)(Ye.sc.CustomKillfeed, (ee => {
+        const Pe = (0, Re.h)(ee);
+        (0, Re.e)(Pe) && (0, Re.e)(Pe.killer) && (0, Re.e)(Pe.victim) && ze((() => he(Pe)))
+      })), (0, Le.h)((() => {
+        Se = []
       })))
     }
-    const oU = Object.freeze([0, 0, 0]),
-      EU = [0, 0, 0],
-      BU = [0, 0, 0],
-      ZU = {
+    const ke = Object.freeze([0, 0, 0]),
+      De = [0, 0, 0],
+      Je = [0, 0, 0],
+      ve = {
         kill: {
-          watch(UU) {
-            if (SU = !0, 0 === RU.length) return LU = UU, () => {
-              SU = !1, LU = null
+          watch(ee) {
+            if (je = !0, 0 === Se.length) return Ze = ee, () => {
+              je = !1, Ze = null
             };
-            const jU = setTimeout((() => {
-              const jU = RU;
-              RU = [], LU = UU;
-              for (const nU of jU) try {
-                UU(nU())
-              } catch (eU) {
-                console.error("[bloxd-wasm-client] a kept kill couldn't be handed on", eU)
+            const Pe = setTimeout((() => {
+              const Pe = Se;
+              Se = [], Ze = ee;
+              for (const Me of Pe) try {
+                ee(Me())
+              } catch (Ne) {
+                console.error("[bloxd-wasm-client] a kept kill couldn't be handed on", Ne)
               }
             }), 0);
             return () => {
-              clearTimeout(jU), SU = !1, LU = null
+              clearTimeout(Pe), je = !1, Ze = null
             }
           }
         }
       },
-      rU = {
+      pe = {
         localPos() {
-          const UU = (0, wU.i)();
-          if (null === UU) return oU;
-          const jU = UU.api.apiView;
-          for (let eU = 0; eU < 3; eU++) EU[eU] = KU.u.localPos(jU, 0, eU);
-          return EU
+          const ee = (0, se.i)();
+          if (null === ee) return ke;
+          const Pe = ee.api.apiView;
+          for (let Ne = 0; Ne < 3; Ne++) De[Ne] = te.u.localPos(Pe, 0, Ne);
+          return De
         },
         targetedBlockPos() {
-          const UU = (0, wU.i)();
-          if (null === UU || KU.u.targetBlockId(UU.api.apiView, 0) === KU.fd) return null;
-          for (let jU = 0; jU < 3; jU++) BU[jU] = KU.u.targetBlock(UU.api.apiView, 0, jU);
-          return BU
+          const ee = (0, se.i)();
+          if (null === ee || te.u.targetBlockId(ee.api.apiView, 0) === te.bd) return null;
+          for (let Pe = 0; Pe < 3; Pe++) Je[Pe] = te.u.targetBlock(ee.api.apiView, 0, Pe);
+          return Je
         }
       }
   },
-  41587: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => nU,
-      g: () => FU,
-      i: () => OU
+  41098: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Me,
+      d: () => qe,
+      f: () => ye
     });
-    const nU = 1024,
-      FU = 1024 * nU;
+    const Me = 1024,
+      qe = 1024 * Me;
 
-    function OU(UU) {
-      return (UU / FU).toFixed(1)
+    function ye(ee) {
+      return (ee / qe).toFixed(1)
     }
   },
-  44476: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => KU,
-      d: () => FU,
-      h: () => pU
+  44070: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => te,
+      d: () => qe,
+      h: () => Ye
     });
-    var nU = eU(44302);
-    const FU = {
+    var Me = Ne(43870);
+    const qe = {
       reason: "none",
       blurToHideMs: NaN,
       lockLossToHideMs: NaN
     };
-    let OU = 0;
+    let ye = 0;
 
-    function pU() {
-      OU++
+    function Ye() {
+      ye++
     }
-    class KU {
+    class te {
       constructor() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => OU;
-        this.menus = UU, this.lastShowMs = -1, this.blurAtMs = -1, this.focusAtMs = -1, this.lockLostAtMs = -1, this.menusSeen = void 0, this.unlisten = null, this.menusSeen = UU()
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => ye;
+        this.menus = ee, this.lastShowMs = -1, this.blurAtMs = -1, this.focusAtMs = -1, this.lockLostAtMs = -1, this.menusSeen = void 0, this.unlisten = null, this.menusSeen = ee()
       }
-      blurred(UU) {
-        this.blurAtMs = UU
+      blurred(ee) {
+        this.blurAtMs = ee
       }
-      focused(UU) {
-        this.focusAtMs = UU
+      focused(ee) {
+        this.focusAtMs = ee
       }
-      lockChanged(UU, jU, eU) {
-        this.lockLostAtMs = !UU && jU ? eU : -1, UU && (this.menusSeen = this.menus())
+      lockChanged(ee, Pe, Ne) {
+        this.lockLostAtMs = !ee && Pe ? Ne : -1, ee && (this.menusSeen = this.menus())
       }
-      shown(UU) {
-        this.lastShowMs = UU, this.menusSeen = this.menus()
+      shown(ee) {
+        this.lastShowMs = ee, this.menusSeen = this.menus()
       }
-      causeAt(UU) {
-        const jU = jU => jU >= 0 && jU >= this.lastShowMs && UU - jU <= 3e3 ? UU - jU : NaN,
-          eU = this.focusAtMs > this.blurAtMs && this.focusAtMs <= UU ? NaN : jU(this.blurAtMs),
-          nU = jU(this.lockLostAtMs);
-        let FU = "none";
-        return Number.isNaN(nU) || this.menus() === this.menusSeen ? !Number.isNaN(nU) && (Number.isNaN(eU) || this.lockLostAtMs <= this.blurAtMs) ? FU = "lock_loss_first" : Number.isNaN(eU) || (FU = "blur") : FU = "lock_loss_menu", {
-          reason: FU,
-          blurToHideMs: eU,
-          lockLossToHideMs: nU
+      causeAt(ee) {
+        const Pe = Pe => Pe >= 0 && Pe >= this.lastShowMs && ee - Pe <= 3e3 ? ee - Pe : NaN,
+          Ne = this.focusAtMs > this.blurAtMs && this.focusAtMs <= ee ? NaN : Pe(this.blurAtMs),
+          Me = Pe(this.lockLostAtMs);
+        let qe = "none";
+        return Number.isNaN(Me) || this.menus() === this.menusSeen ? !Number.isNaN(Me) && (Number.isNaN(Ne) || this.lockLostAtMs <= this.blurAtMs) ? qe = "lock_loss_first" : Number.isNaN(Ne) || (qe = "blur") : qe = "lock_loss_menu", {
+          reason: qe,
+          blurToHideMs: Ne,
+          lockLossToHideMs: Me
         }
       }
       listen() {
-        const UU = UU => {
-            this.blurred(UU.timeStamp)
+        const ee = ee => {
+            this.blurred(ee.timeStamp)
           },
-          jU = UU => {
-            this.focused(UU.timeStamp)
+          Pe = ee => {
+            this.focused(ee.timeStamp)
           };
-        window.addEventListener("blur", UU), window.addEventListener("focus", jU);
-        const eU = (0, nU.x)(((UU, jU) => {
-          this.lockChanged(UU, (0, nU.j)(), jU)
+        window.addEventListener("blur", ee), window.addEventListener("focus", Pe);
+        const Ne = (0, Me.v)(((ee, Pe) => {
+          this.lockChanged(ee, (0, Me.d)(), Pe)
         }));
         this.unlisten = () => {
-          window.removeEventListener("blur", UU), window.removeEventListener("focus", jU), eU()
+          window.removeEventListener("blur", ee), window.removeEventListener("focus", Pe), Ne()
         }
       }
       stop() {
-        var UU;
-        null === (UU = this.unlisten) || void 0 === UU || UU.call(this), this.unlisten = null
+        var ee;
+        null === (ee = this.unlisten) || void 0 === ee || ee.call(this), this.unlisten = null
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

@@ -1,674 +1,674 @@
 export const id = 183;
 export const ids = [183];
 export const modules = {
-  10213: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => KU,
-      f: () => TU
+  10018: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => te,
+      f: () => le
     });
-    var nU = eU(5088),
-      FU = eU(4090),
-      OU = eU(5275),
-      pU = eU(1435);
+    var Me = Ne(4996),
+      qe = Ne(4036),
+      ye = Ne(5174),
+      Ye = Ne(1411);
 
-    function KU(UU) {
+    function te(ee) {
       let {
-        item: jU
-      } = UU;
-      if ("giftVoucher" === jU.kind) {
-        const UU = (0, nU.d)(jU.pack);
-        return null === UU ? null : (0, pU.jsx)("img", {
+        item: Pe
+      } = ee;
+      if ("giftVoucher" === Pe.kind) {
+        const ee = (0, Me.c)(Pe.pack);
+        return null === ee ? null : (0, Ye.jsx)("img", {
           className: "MetaInventoryItemArtPicture",
-          src: UU,
+          src: ee,
           alt: "",
           draggable: !1
         })
       }
-      const eU = function(UU) {
-        switch (UU.kind) {
+      const Ne = function(ee) {
+        switch (ee.kind) {
           case "xpBoost":
             return {
-              kind: "xpBoost", multiplier: UU.multiplier
+              kind: "xpBoost", multiplier: ee.multiplier
             };
           case "gameGold":
             return {
-              kind: "gameCurrency", currency: UU.currency, amount: UU.amount
+              kind: "gameCurrency", currency: ee.currency, amount: ee.amount
             };
           default:
             return null
         }
-      }(jU);
-      return null === eU ? null : (0, pU.jsx)(OU.d, {
-        reward: eU
+      }(Pe);
+      return null === Ne ? null : (0, Ye.jsx)(ye.d, {
+        reward: Ne
       })
     }
 
-    function TU(UU, jU) {
-      switch (UU.kind) {
+    function le(ee, Pe) {
+      switch (ee.kind) {
         case "giftVoucher":
           return {
-            title: (0, FU.i)(UU.pack), detail: jU("metaInventory:voucherDetail")
+            title: (0, qe.j)(ee.pack), detail: Pe("metaInventory:voucherDetail")
           };
         case "xpBoost":
           return {
-            title: jU("metaInventory:xpBoostTitle", {
-              multiplier: UU.multiplier
-            }), detail: jU("metaInventory:xpBoostDetail", {
-              minutes: UU.minutes
+            title: Pe("metaInventory:xpBoostTitle", {
+              multiplier: ee.multiplier
+            }), detail: Pe("metaInventory:xpBoostDetail", {
+              minutes: ee.minutes
             })
           };
         case "gameGold":
           return {
-            title: jU(`metaInventory:goldTitle_${UU.currency}`, {
-              amount: UU.amount
-            }), detail: jU(`metaInventory:goldArrives_${UU.currency}`)
+            title: Pe(`metaInventory:goldTitle_${ee.currency}`, {
+              amount: ee.amount
+            }), detail: Pe(`metaInventory:goldArrives_${ee.currency}`)
           }
       }
     }
   },
-  10219: (UU, jU, eU) => {
-    function nU(UU) {
-      switch (UU.kind) {
+  10026: (ee, Pe, Ne) => {
+    function Me(ee) {
+      switch (ee.kind) {
         case "giftVoucher":
-          return `voucher:${UU.pack}`;
+          return `voucher:${ee.pack}`;
         case "xpBoost":
-          return `boost:${UU.multiplier}:${UU.minutes}`;
+          return `boost:${ee.multiplier}:${ee.minutes}`;
         case "gameGold":
-          return `gold:${UU.currency}:${UU.amount}`
+          return `gold:${ee.currency}:${ee.amount}`
       }
     }
 
-    function FU(UU) {
-      const jU = new Map;
-      for (const FU of UU) {
-        var eU;
-        const UU = nU(FU);
-        jU.set(UU, [...null !== (eU = jU.get(UU)) && void 0 !== eU ? eU : [], FU])
+    function qe(ee) {
+      const Pe = new Map;
+      for (const qe of ee) {
+        var Ne;
+        const ee = Me(qe);
+        Pe.set(ee, [...null !== (Ne = Pe.get(ee)) && void 0 !== Ne ? Ne : [], qe])
       }
-      return [...jU.entries()].map((UU => {
-        let [jU, eU] = UU;
+      return [...Pe.entries()].map((ee => {
+        let [Pe, Ne] = ee;
         return {
-          key: jU,
-          items: [...eU].sort(((UU, jU) => {
-            var eU, nU;
-            return (null !== (eU = UU.expiresAt) && void 0 !== eU ? eU : 1 / 0) - (null !== (nU = jU.expiresAt) && void 0 !== nU ? nU : 1 / 0) || UU.createdAt - jU.createdAt
+          key: Pe,
+          items: [...Ne].sort(((ee, Pe) => {
+            var Ne, Me;
+            return (null !== (Ne = ee.expiresAt) && void 0 !== Ne ? Ne : 1 / 0) - (null !== (Me = Pe.expiresAt) && void 0 !== Me ? Me : 1 / 0) || ee.createdAt - Pe.createdAt
           }))
         }
       }))
     }
-    eU.d(jU, {
-      c: () => FU
+    Ne.d(Pe, {
+      d: () => qe
     })
   },
-  39207: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => lU
+  38733: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Le
     });
-    var nU = eU(70),
-      FU = eU(1609),
-      OU = eU(1527),
-      pU = eU(113),
-      KU = eU(39211),
-      TU = eU(1468),
-      wU = eU(1979),
-      qU = eU(2351),
-      uU = eU(1899),
-      AU = eU(1435);
+    var Me = Ne(64),
+      qe = Ne(1609),
+      ye = Ne(1535),
+      Ye = Ne(99),
+      te = Ne(38740),
+      le = Ne(1458),
+      se = Ne(1974),
+      Qe = Ne(2327),
+      xe = Ne(1874),
+      Re = Ne(1411);
 
-    function lU(UU) {
-      var jU;
+    function Le(ee) {
+      var Pe;
       let {
-        onRenamed: eU,
-        passEscape: lU = !1,
-        autoFocus: JU = !1
-      } = UU;
+        onRenamed: Ne,
+        passEscape: Le = !1,
+        autoFocus: me = !1
+      } = ee;
       const {
-        t: WU
-      } = (0, OU.P)(), {
-        userContext: aU
-      } = (0, TU.b)(), [zU, fU] = (0, nU.useState)(null !== (jU = aU.getPlayerName()) && void 0 !== jU ? jU : ""), [tU, HU] = (0, nU.useState)(null), [DU, RU] = (0, nU.useState)(!1), LU = (0, nU.useRef)(null), SU = (0, nU.useRef)(eU);
-      SU.current = eU;
-      const cU = (0, nU.useRef)(!0);
+        t: he
+      } = (0, ye.D)(), {
+        userContext: ue
+      } = (0, le.d)(), [He, Xe] = (0, Me.useState)(null !== (Pe = ue.getPlayerName()) && void 0 !== Pe ? Pe : ""), [de, Ve] = (0, Me.useState)(null), [Fe, Se] = (0, Me.useState)(!1), Ze = (0, Me.useRef)(null), je = (0, Me.useRef)(Ne);
+      je.current = Ne;
+      const Ke = (0, Me.useRef)(!0);
 
-      function NU(UU) {
-        UU !== zU && ((0, FU.o)(UU) ? (UU = (0, FU.r)(UU), HU(WU("homePage:nameCharacters"))) : HU(null), LU.current && (LU.current.value = UU), fU(UU))
+      function ze(ee) {
+        ee !== He && ((0, qe.m)(ee) ? (ee = (0, qe.o)(ee), Ve(he("homePage:nameCharacters"))) : Ve(null), Ze.current && (Ze.current.value = ee), Xe(ee))
       }
-      return (0, nU.useEffect)((() => (cU.current = !0, () => {
-        cU.current = !1
-      })), []), (0, nU.useEffect)((() => {
-        var UU;
-        fU(null !== (UU = aU.getPlayerName()) && void 0 !== UU ? UU : "")
-      }), [aU]), (0, nU.useEffect)((() => {
-        var UU;
-        JU && (null === (UU = LU.current) || void 0 === UU || UU.focus())
-      }), []), (0, AU.jsxs)(AU.Fragment, {
-        children: [(0, AU.jsxs)("div", {
+      return (0, Me.useEffect)((() => (Ke.current = !0, () => {
+        Ke.current = !1
+      })), []), (0, Me.useEffect)((() => {
+        var ee;
+        Xe(null !== (ee = ue.getPlayerName()) && void 0 !== ee ? ee : "")
+      }), [ue]), (0, Me.useEffect)((() => {
+        var ee;
+        me && (null === (ee = Ze.current) || void 0 === ee || ee.focus())
+      }), []), (0, Re.jsxs)(Re.Fragment, {
+        children: [(0, Re.jsxs)("div", {
           className: "EnterAccNameDivWrapper",
           "data-pad-initial-area": !0,
-          children: [(0, AU.jsxs)("div", {
+          children: [(0, Re.jsxs)("div", {
             className: "EnterAccNameInputRow",
-            children: [pU.featureFlags.canChangeName && (0, AU.jsx)(qU.c, {
+            children: [Ye.featureFlags.canChangeName && (0, Re.jsx)(Qe.b, {
               className: "EnterName",
-              placeholderText: WU("homePage:enterName"),
-              maxLength: FU.i,
-              defaultValue: zU,
-              onValueChange: UU => {
-                NU(UU)
+              placeholderText: he("homePage:enterName"),
+              maxLength: qe.h,
+              defaultValue: He,
+              onValueChange: ee => {
+                ze(ee)
               },
-              forcedText: DU || !pU.featureFlags.canChangeName ? zU : null,
+              forcedText: Fe || !Ye.featureFlags.canChangeName ? He : null,
               blurOnEnter: !0,
-              passEscape: lU,
-              domRef: LU
-            }), (0, AU.jsx)(wU.f, {
+              passEscape: Le,
+              domRef: Ze
+            }), (0, Re.jsx)(se.e, {
               className: "ChooseRandomNameButton",
               onClick: () => {
-                NU((0, FU.h)())
+                ze((0, qe.e)())
               },
-              children: (0, AU.jsx)(uU.c, {
+              children: (0, Re.jsx)(xe.b, {
                 name: "dice",
                 className: "ChooseRandomNameIcon"
               })
-            }), !pU.featureFlags.canChangeName && (0, AU.jsx)("div", {
+            }), !Ye.featureFlags.canChangeName && (0, Re.jsx)("div", {
               className: "EnterName NoInput",
-              children: (0, FU.d)(zU, !pU.featureFlags.canSeeRealPlayerNames)
+              children: (0, qe.d)(He, !Ye.featureFlags.canSeeRealPlayerNames)
             })]
-          }), (0, AU.jsx)(wU.f, {
+          }), (0, Re.jsx)(se.e, {
             className: "ChooseNameButton",
-            disabled: DU || zU === aU.getPlayerName(),
+            disabled: Fe || He === ue.getPlayerName(),
             onClick: () => {
-              zU.length < FU.l ? HU(WU("homePage:changeNameMinLengthError", {
-                length: FU.l
-              })) : zU.length > FU.i ? HU(WU("homePage:changeNameMaxLengthError", {
-                length: FU.i
-              })) : (RU(!0), HU(null), (0, KU.k)(aU, zU).then((UU => {
-                var jU;
-                "changed" === UU.outcome && (null === (jU = SU.current) || void 0 === jU || jU.call(SU, UU.name));
-                cU.current && (RU(!1), "taken" === UU.outcome ? HU(WU("homePage:nameTaken")) : "refused" === UU.outcome ? HU(UU.message) : "failed" === UU.outcome && HU(WU((0, KU.h)(UU.failure))))
+              He.length < qe.j ? Ve(he("homePage:changeNameMinLengthError", {
+                length: qe.j
+              })) : He.length > qe.h ? Ve(he("homePage:changeNameMaxLengthError", {
+                length: qe.h
+              })) : (Se(!0), Ve(null), (0, te.j)(ue, He).then((ee => {
+                var Pe;
+                "changed" === ee.outcome && (null === (Pe = je.current) || void 0 === Pe || Pe.call(je, ee.name));
+                Ke.current && (Se(!1), "taken" === ee.outcome ? Ve(he("homePage:nameTaken")) : "refused" === ee.outcome ? Ve(ee.message) : "failed" === ee.outcome && Ve(he((0, te.g)(ee.failure))))
               })))
             },
-            children: WU("general:choose")
+            children: he("general:choose")
           })]
-        }), tU && (0, AU.jsx)("div", {
+        }), de && (0, Re.jsx)("div", {
           className: "ChooseAccNameError",
-          children: tU
+          children: de
         })]
       })
     }
   },
-  39202: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => uU,
-      d: () => qU
+  38726: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => xe,
+      f: () => Qe
     });
-    var nU = eU(1527),
-      FU = eU(113),
-      OU = eU(7394),
-      pU = eU(1468),
-      KU = eU(1979),
-      TU = eU(1899),
-      wU = eU(1435);
+    var Me = Ne(1535),
+      qe = Ne(99),
+      ye = Ne(7303),
+      Ye = Ne(1458),
+      te = Ne(1974),
+      le = Ne(1874),
+      se = Ne(1411);
 
-    function qU(UU) {
-      return FU.featureFlags.useLogin && (null !== UU.loggedInInfo || UU.isLoggedIn())
+    function Qe(ee) {
+      return qe.featureFlags.useLogin && (null !== ee.loggedInInfo || ee.isLoggedIn())
     }
 
-    function uU(UU) {
+    function xe(ee) {
       let {
-        className: jU
-      } = UU;
+        className: Pe
+      } = ee;
       const {
-        t: eU
-      } = (0, nU.P)(), {
-        userContext: FU
-      } = (0, pU.b)();
-      return qU(FU) ? (0, wU.jsxs)(KU.T, {
+        t: Ne
+      } = (0, Me.D)(), {
+        userContext: qe
+      } = (0, Ye.d)();
+      return Qe(qe) ? (0, se.jsxs)(te.R, {
         onClick: () => {
-          (0, OU.f)(FU.whamm)
+          (0, ye.f)(qe.whamm)
         },
         analyticsClick: {
           id: "auth.sign_out",
-          value: FU.type
+          value: qe.type
         },
-        className: jU,
-        children: [(0, wU.jsx)(TU.c, {
+        className: Pe,
+        children: [(0, se.jsx)(le.b, {
           name: "right-from-bracket"
-        }), eU("auth:signOut")]
+        }), Ne("auth:signOut")]
       }) : null
     }
   },
-  42070: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      default: () => ee
+  41638: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      default: () => NN
     });
-    var nU = eU(70),
-      FU = eU(2051),
-      OU = eU(803),
-      pU = eU(474),
-      KU = eU(2183),
-      TU = eU(1609),
-      wU = eU(2076),
-      qU = eU(2020),
-      uU = eU(5591);
-    const AU = {
+    var Me = Ne(64),
+      qe = Ne(2034),
+      ye = Ne(783),
+      Ye = Ne(459),
+      te = Ne(2162),
+      le = Ne(1609),
+      se = Ne(2066),
+      Qe = Ne(2006),
+      xe = Ne(5510);
+    const Re = {
       retries: 2,
       minTimeout: 2e3
     };
-    var lU = eU(1466),
-      JU = eU(2177),
-      WU = eU(10208),
-      aU = eU(1468),
-      zU = eU(2648),
-      fU = eU(1527),
-      tU = eU(448),
-      HU = eU(4542),
-      DU = eU(1985),
-      RU = eU(6735),
-      LU = eU(2037),
-      SU = eU(4954),
-      cU = eU(5028),
-      NU = eU(10197),
-      XU = eU(4093),
-      oU = eU(1406),
-      EU = eU.n(oU),
-      BU = eU(1899),
-      ZU = eU(1979),
-      rU = eU(1435);
+    var Le = Ne(1449),
+      me = Ne(2156),
+      he = Ne(10010),
+      ue = Ne(1458),
+      He = Ne(2610),
+      Xe = Ne(1535),
+      de = Ne(437),
+      Ve = Ne(4464),
+      Fe = Ne(1982),
+      Se = Ne(6617),
+      Ze = Ne(2028),
+      je = Ne(4875),
+      Ke = Ne(4940),
+      ze = Ne(9998),
+      We = Ne(4045),
+      ke = Ne(1373),
+      De = Ne.n(ke),
+      Je = Ne(1874),
+      ve = Ne(1974),
+      pe = Ne(1411);
 
-    function YU(UU) {
+    function Ae(ee) {
       let {
-        status: jU,
-        shownName: eU,
-        onRetry: nU
-      } = UU;
+        status: Pe,
+        shownName: Ne,
+        onRetry: Me
+      } = ee;
       const {
-        t: FU
-      } = (0, fU.P)();
-      return (0, rU.jsxs)("div", {
+        t: qe
+      } = (0, Xe.D)();
+      return (0, pe.jsxs)("div", {
         className: "PlayerProfileCentredMessage PlayerProfileError",
-        children: [(0, rU.jsx)(BU.c, {
+        children: [(0, pe.jsx)(Je.b, {
           name: "face-dizzy"
-        }), (0, rU.jsx)("div", {
+        }), (0, pe.jsx)("div", {
           className: "PlayerProfileErrorText",
-          children: "notFound" === jU ? FU("socialBar:playerNotFound", {
-            playerName: eU
-          }) : FU("playerProfile:loadFailed")
-        }), "failed" === jU && (0, rU.jsx)(ZU.f, {
-          onClick: nU,
-          children: FU("general:tryAgain")
+          children: "notFound" === Pe ? qe("socialBar:playerNotFound", {
+            playerName: Ne
+          }) : qe("playerProfile:loadFailed")
+        }), "failed" === Pe && (0, pe.jsx)(ve.e, {
+          onClick: Me,
+          children: qe("general:tryAgain")
         })]
       })
     }
-    var IU = eU(1621);
+    var ne = Ne(1623);
 
-    function GU(UU) {
+    function Ue(ee) {
       let {
-        icon: jU,
-        label: eU,
-        value: nU,
-        tone: FU
-      } = UU;
-      return (0, rU.jsxs)(IU.c, {
+        icon: Pe,
+        label: Ne,
+        value: Me,
+        tone: qe
+      } = ee;
+      return (0, pe.jsxs)(ne.e, {
         level: 3,
-        className: `PlayerProfileStat PlayerProfileStat--${FU}`,
-        children: [(0, rU.jsx)(BU.c, {
-          name: jU,
+        className: `PlayerProfileStat PlayerProfileStat--${qe}`,
+        children: [(0, pe.jsx)(Je.b, {
+          name: Pe,
           className: "PlayerProfileStatIcon"
-        }), (0, rU.jsxs)("div", {
+        }), (0, pe.jsxs)("div", {
           className: "PlayerProfileStatText",
-          children: [(0, rU.jsx)("div", {
+          children: [(0, pe.jsx)("div", {
             className: "PlayerProfileStatLabel SmallTextLight",
-            children: eU
-          }), (0, rU.jsx)("div", {
+            children: Ne
+          }), (0, pe.jsx)("div", {
             className: "PlayerProfileStatValue",
-            children: nU
+            children: Me
           })]
         })]
       })
     }
-    var hU = eU(5232);
+    var we = Ne(5113);
 
-    function VU(UU) {
-      var jU;
+    function Ee(ee) {
+      var Pe;
       let {
-        profile: eU
-      } = UU;
+        profile: Ne
+      } = ee;
       const {
-        t: nU,
-        selectedLanguage: FU
-      } = (0, fU.P)();
-      let OU = nU("homePage:profileUnknown");
-      if (eU.lastOnline) {
-        const UU = (0, fU.t)(FU.code, "homePage:profileTimeAgo");
-        OU = nU("homePage:profileTimeAgo", {
-          time: (0, pU.$)(UU, eU.lastOnline, Date.now())
+        t: Me,
+        selectedLanguage: qe
+      } = (0, Xe.D)();
+      let ye = Me("homePage:profileUnknown");
+      if (Ne.lastOnline) {
+        const ee = (0, Xe.s)(qe.code, "homePage:profileTimeAgo");
+        ye = Me("homePage:profileTimeAgo", {
+          time: (0, Ye.db)(ee, Ne.lastOnline, Date.now())
         })
       }
-      let KU = nU("homePage:profileUnknown");
-      eU.accountCreatedAt && (KU = new Date(eU.accountCreatedAt).toLocaleDateString(void 0, {
+      let te = Me("homePage:profileUnknown");
+      Ne.accountCreatedAt && (te = new Date(Ne.accountCreatedAt).toLocaleDateString(void 0, {
         year: "numeric",
         month: "short",
         day: "numeric"
       }));
-      const TU = null !== (jU = eU.matchesPlayed) && void 0 !== jU ? jU : 0;
-      return (0, rU.jsxs)("div", {
+      const le = null !== (Pe = Ne.matchesPlayed) && void 0 !== Pe ? Pe : 0;
+      return (0, pe.jsxs)("div", {
         className: "PlayerProfileStats",
-        children: [!0 !== eU.timePlayedHidden && (0, rU.jsx)(GU, {
+        children: [!0 !== Ne.timePlayedHidden && (0, pe.jsx)(Ue, {
           tone: "indigo",
           icon: "hourglass",
-          label: nU("homePage:profileTimePlayed"),
-          value: (0, hU.c)(eU.totalPlayMinutes)
-        }), (0, rU.jsx)(GU, {
+          label: Me("homePage:profileTimePlayed"),
+          value: (0, we.d)(Ne.totalPlayMinutes)
+        }), (0, pe.jsx)(Ue, {
           tone: "teal",
           icon: "wifi",
-          label: nU("homePage:profileLastOnline"),
-          value: OU
-        }), (0, rU.jsx)(GU, {
+          label: Me("homePage:profileLastOnline"),
+          value: ye
+        }), (0, pe.jsx)(Ue, {
           tone: "pink",
           icon: "calendar",
-          label: nU("homePage:profileJoined"),
-          value: KU
-        }), TU > 0 && (0, rU.jsx)(GU, {
+          label: Me("homePage:profileJoined"),
+          value: te
+        }), le > 0 && (0, pe.jsx)(Ue, {
           tone: "orange",
           icon: "swords",
-          label: nU("homePage:profileMatchesPlayed"),
-          value: TU.toLocaleString()
+          label: Me("homePage:profileMatchesPlayed"),
+          value: le.toLocaleString()
         })]
       })
     }
-    var yU = eU(6668);
+    var Te = Ne(6541);
 
-    function iU(UU) {
+    function oe(ee) {
       let {
-        releasedGames: jU
-      } = UU;
+        releasedGames: Pe
+      } = ee;
       const {
-        t: eU
-      } = (0, fU.P)();
-      return (0, rU.jsxs)("div", {
+        t: Ne
+      } = (0, Xe.D)();
+      return (0, pe.jsxs)("div", {
         className: "PlayerProfileGames",
-        children: [(0, rU.jsx)("div", {
+        children: [(0, pe.jsx)("div", {
           className: "PlayerProfileSectionTitle SmallTextBold",
-          children: eU("homePage:profileReleasedGames")
-        }), 0 === jU.length && (0, rU.jsx)("div", {
+          children: Ne("homePage:profileReleasedGames")
+        }), 0 === Pe.length && (0, pe.jsx)("div", {
           className: "PlayerProfileNoGames",
-          children: eU("homePage:profileNoReleasedGames")
-        }), jU.length > 0 && (0, rU.jsx)("div", {
+          children: Ne("homePage:profileNoReleasedGames")
+        }), Pe.length > 0 && (0, pe.jsx)("div", {
           className: "PlayerProfileGamesGrid",
-          children: jU.map((UU => (0, rU.jsx)(yU.e, {
+          children: Pe.map((ee => (0, pe.jsx)(Te.h, {
             source: {
               type: "preview",
-              preview: UU
+              preview: ee
             },
             gameWidth: "100%",
             useLongRatio: !0,
             hideFavourites: !0,
             entrySource: "other"
-          }, UU.schematicId)))
+          }, ee.schematicId)))
         })]
       })
     }
-    var gU = eU(39217),
-      QU = eU(7082);
-    var CU = eU(5339),
-      mU = eU(1863),
-      kU = eU(7166),
-      sU = eU(7168),
-      bU = eU(7158);
+    var ge = Ne(38744),
+      Ge = Ne(6959);
+    var re = Ne(5255),
+      Be = Ne(1847),
+      Ce = Ne(7052),
+      fe = Ne(7058),
+      Ie = Ne(7045);
 
-    function MU(UU, jU, eU) {
-      const nU = [];
-      for (let FU = eU - (0, QU.l)(eU); FU + QU.b > jU; FU -= QU.b) {
-        const OU = [];
-        for (let nU = FU; nU < FU + QU.b; nU++) OU.push(nU < jU || nU > eU ? null : {
-          day: nU,
-          played: UU.has(nU)
+    function ie(ee, Pe, Ne) {
+      const Me = [];
+      for (let qe = Ne - (0, Ge.s)(Ne); qe + Ge.e > Pe; qe -= Ge.e) {
+        const ye = [];
+        for (let Me = qe; Me < qe + Ge.e; Me++) ye.push(Me < Pe || Me > Ne ? null : {
+          day: Me,
+          played: ee.has(Me)
         });
-        nU.push({
-          start: FU,
-          days: OU
+        Me.push({
+          start: qe,
+          days: ye
         })
       }
-      return nU
+      return Me
     }
-    const xU = {
+    const Oe = {
       anyone: "homePage:profileVisibilityAnyone",
       friends: "homePage:profileVisibilityFriends",
       self: "homePage:profileVisibilitySelf"
     };
 
-    function vU(UU) {
-      return UU instanceof HTMLElement && void 0 !== UU.dataset.day ? {
-        element: UU,
-        day: Number(UU.dataset.day)
+    function ce(ee) {
+      return ee instanceof HTMLElement && void 0 !== ee.dataset.day ? {
+        element: ee,
+        day: Number(ee.dataset.day)
       } : null
     }
-    const PU = (0, nU.memo)((function(UU) {
-        var jU, eU, FU, OU;
+    const ae = (0, Me.memo)((function(ee) {
+        var Pe, Ne, qe, ye;
         let {
-          playDays: KU,
-          hidden: TU,
-          extraPlayedDay: wU,
-          visibility: qU,
-          onVisibilityChange: uU,
-          userContext: AU,
-          ownStreak: lU,
-          streakSaveWaitMs: JU,
-          lastInGameDays: WU,
-          onStreakSaved: aU
-        } = UU;
+          playDays: te,
+          hidden: le,
+          extraPlayedDay: se,
+          visibility: Qe,
+          onVisibilityChange: xe,
+          userContext: Re,
+          ownStreak: Le,
+          streakSaveWaitMs: me,
+          lastInGameDays: he,
+          onStreakSaved: ue
+        } = ee;
         const {
-          t: zU,
-          selectedLanguage: tU
-        } = (0, fU.P)(), [HU, DU] = (0, nU.useState)("last12Months"), [RU, LU] = (0, nU.useState)(null), [SU, cU] = (0, nU.useState)(null), {
-          played: NU,
-          lastDay: XU
-        } = (0, nU.useMemo)((() => {
-          const UU = new Set((0, QU.i)(KU));
-          return null !== wU && UU.add(wU), {
-            played: UU,
-            lastDay: Math.max((0, QU.h)(), ...UU)
+          t: He,
+          selectedLanguage: de
+        } = (0, Xe.D)(), [Ve, Fe] = (0, Me.useState)("last12Months"), [Se, Ze] = (0, Me.useState)(null), [je, Ke] = (0, Me.useState)(null), {
+          played: ze,
+          lastDay: We
+        } = (0, Me.useMemo)((() => {
+          const ee = new Set((0, Ge.q)(te));
+          return null !== se && ee.add(se), {
+            played: ee,
+            lastDay: Math.max((0, Ge.m)(), ...ee)
           }
-        }), [KU, wU]), oU = (0, nU.useMemo)((() => new Set(null === lU || void 0 === lU ? void 0 : lU.savedPlayDays)), [null === lU || void 0 === lU ? void 0 : lU.savedPlayDays]), BU = (0, nU.useMemo)((() => new Set(null === lU || void 0 === lU ? void 0 : lU.frozenPlayDays)), [null === lU || void 0 === lU ? void 0 : lU.frozenPlayDays]), ZU = null !== (jU = null === lU || void 0 === lU ? void 0 : lU.streakSavePrice) && void 0 !== jU ? jU : null, YU = null !== (eU = null === lU || void 0 === lU ? void 0 : lU.streakFreezePrice) && void 0 !== eU ? eU : null, GU = null !== ZU, hU = (0, nU.useMemo)((() => {
-          if (!GU) return null;
-          const UU = function(UU, jU) {
-            let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-            for (let nU = jU - 1; nU >= jU - eU; nU--)
-              if (!UU.has(nU)) return UU.has(nU - 1) ? nU : null;
+        }), [te, se]), ke = (0, Me.useMemo)((() => new Set(null === Le || void 0 === Le ? void 0 : Le.savedPlayDays)), [null === Le || void 0 === Le ? void 0 : Le.savedPlayDays]), Je = (0, Me.useMemo)((() => new Set(null === Le || void 0 === Le ? void 0 : Le.frozenPlayDays)), [null === Le || void 0 === Le ? void 0 : Le.frozenPlayDays]), ve = null !== (Pe = null === Le || void 0 === Le ? void 0 : Le.streakSavePrice) && void 0 !== Pe ? Pe : null, Ae = null !== (Ne = null === Le || void 0 === Le ? void 0 : Le.streakFreezePrice) && void 0 !== Ne ? Ne : null, Ue = null !== ve, we = (0, Me.useMemo)((() => {
+          if (!Ue) return null;
+          const ee = function(ee, Pe) {
+            let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+            for (let Me = Pe - 1; Me >= Pe - Ne; Me--)
+              if (!ee.has(Me)) return ee.has(Me - 1) ? Me : null;
             return null
-          }(new Set((0, QU.i)(KU)), XU);
-          return null !== UU && null !== WU && UU >= WU.first && UU <= WU.last ? null : UU
-        }), [GU, KU, XU, WU]), VU = null !== hU || null !== YU, [yU, iU] = (0, nU.useState)(0), gU = (0, nU.useMemo)((() => {
-          var UU;
-          const jU = null === WU ? null : null !== (UU = WU.endedAt) && void 0 !== UU ? UU : Date.now(),
-            eU = Math.max(Date.now() + JU, null === jU ? 0 : jU + 3e5);
-          return eU > Date.now() ? eU : null
-        }), [JU, WU, KU, yU]);
-        (0, nU.useEffect)((() => {
-          if (null === gU || !VU) return;
-          const UU = setTimeout((() => {
-            aU().finally((() => {
-              iU((UU => UU + 1))
+          }(new Set((0, Ge.q)(te)), We);
+          return null !== ee && null !== he && ee >= he.first && ee <= he.last ? null : ee
+        }), [Ue, te, We, he]), Ee = null !== we || null !== Ae, [Te, oe] = (0, Me.useState)(0), ge = (0, Me.useMemo)((() => {
+          var ee;
+          const Pe = null === he ? null : null !== (ee = he.endedAt) && void 0 !== ee ? ee : Date.now(),
+            Ne = Math.max(Date.now() + me, null === Pe ? 0 : Pe + 3e5);
+          return Ne > Date.now() ? Ne : null
+        }), [me, he, te, Te]);
+        (0, Me.useEffect)((() => {
+          if (null === ge || !Ee) return;
+          const ee = setTimeout((() => {
+            ue().finally((() => {
+              oe((ee => ee + 1))
             }))
-          }), gU - Date.now());
+          }), ge - Date.now());
           return () => {
-            clearTimeout(UU)
+            clearTimeout(ee)
           }
-        }), [gU, VU, aU]);
-        const PU = (0, nU.useCallback)(((UU, jU) => {
-            cU(null === UU ? null : {
-              refusal: UU,
-              day: jU
+        }), [ge, Ee, ue]);
+        const ae = (0, Me.useCallback)(((ee, Pe) => {
+            Ke(null === ee ? null : {
+              refusal: ee,
+              day: Pe
             })
           }), []),
-          [dU, Uj] = (0, nU.useState)(null),
-          jj = null === SU || null === hU || SU.day !== hU && "dayChanged" !== SU.refusal || "inGame" === SU.refusal && null === gU ? null : SU.refusal,
-          ej = (0, QU.o)(XU),
+          [be, eP] = (0, Me.useState)(null),
+          PP = null === je || null === we || je.day !== we && "dayChanged" !== je.refusal || "inGame" === je.refusal && null === ge ? null : je.refusal,
+          NP = (0, Ge.t)(We),
           {
-            weeks: nj,
-            daysPlayed: Fj,
-            streak: Oj
-          } = (0, nU.useMemo)((() => {
+            weeks: MP,
+            daysPlayed: qP,
+            streak: yP
+          } = (0, Me.useMemo)((() => {
             const {
-              first: UU,
-              last: jU
-            } = (0, QU.g)(HU, XU);
-            let eU = 0;
-            for (const nU of NU) nU >= UU && nU <= jU && !BU.has(nU) && eU++;
+              first: ee,
+              last: Pe
+            } = (0, Ge.k)(Ve, We);
+            let Ne = 0;
+            for (const Me of ze) Me >= ee && Me <= Pe && !Je.has(Me) && Ne++;
             return {
-              weeks: MU(NU, UU, jU),
-              daysPlayed: eU,
-              streak: (0, QU.f)(NU, XU)
+              weeks: ie(ze, ee, Pe),
+              daysPlayed: Ne,
+              streak: (0, Ge.j)(ze, We)
             }
-          }), [NU, XU, HU, BU]),
-          pj = (0, nU.useMemo)((() => {
-            const UU = [{
+          }), [ze, We, Ve, Je]),
+          YP = (0, Me.useMemo)((() => {
+            const ee = [{
               value: "last12Months",
-              label: zU("homePage:profileDaysPlayedLast12Months")
+              label: He("homePage:profileDaysPlayedLast12Months")
             }];
-            for (let jU = ej; jU >= QU.c; jU--) UU.push({
-              value: String(jU),
-              label: String(jU)
+            for (let Pe = NP; Pe >= Ge.f; Pe--) ee.push({
+              value: String(Pe),
+              label: String(Pe)
             });
-            return UU
-          }), [ej, zU]),
-          Kj = (0, nU.useMemo)((() => new Intl.DateTimeFormat(tU.code, {
+            return ee
+          }), [NP, He]),
+          tP = (0, Me.useMemo)((() => new Intl.DateTimeFormat(de.code, {
             month: "short",
             timeZone: "UTC"
-          })), [tU.code]),
-          Tj = (0, nU.useMemo)((() => QU.q.map((UU => ({
-            value: UU,
-            label: zU(xU[UU])
-          })))), [zU]),
-          wj = (0, nU.useCallback)((UU => {
-            if ("mouse" !== UU.pointerType) return;
-            const jU = vU(UU.target),
-              eU = UU.target === UU.currentTarget || UU.target instanceof HTMLElement && UU.target.classList.contains("PlayerProfilePlayGraphWeek");
-            null === jU && eU || LU(jU)
+          })), [de.code]),
+          lP = (0, Me.useMemo)((() => Ge.w.map((ee => ({
+            value: ee,
+            label: He(Oe[ee])
+          })))), [He]),
+          sP = (0, Me.useCallback)((ee => {
+            if ("mouse" !== ee.pointerType) return;
+            const Pe = ce(ee.target),
+              Ne = ee.target === ee.currentTarget || ee.target instanceof HTMLElement && ee.target.classList.contains("PlayerProfilePlayGraphWeek");
+            null === Pe && Ne || Ze(Pe)
           }), []),
-          qj = (0, nU.useCallback)((UU => {
-            "mouse" === UU.pointerType && LU(null)
+          QP = (0, Me.useCallback)((ee => {
+            "mouse" === ee.pointerType && Ze(null)
           }), []),
-          uj = (0, nU.useCallback)((UU => {
-            LU(vU(UU.target))
+          xP = (0, Me.useCallback)((ee => {
+            Ze(ce(ee.target))
           }), []),
-          Aj = (0, nU.useCallback)((() => {
-            LU(null)
+          RP = (0, Me.useCallback)((() => {
+            Ze(null)
           }), []);
-        return (0, rU.jsxs)(IU.c, {
+        return (0, pe.jsxs)(ne.e, {
           level: 3,
           className: "PlayerProfilePlayGraph",
-          children: [TU && (0, rU.jsxs)(rU.Fragment, {
-            children: [(0, rU.jsx)("div", {
+          children: [le && (0, pe.jsxs)(pe.Fragment, {
+            children: [(0, pe.jsx)("div", {
               className: "PlayerProfilePlayGraphTitle SmallTextBold",
-              children: zU("homePage:profileDaysPlayed")
-            }), (0, rU.jsx)("div", {
+              children: He("homePage:profileDaysPlayed")
+            }), (0, pe.jsx)("div", {
               className: "PlayerProfilePlayGraphHidden",
-              children: zU("homePage:profileDaysPlayedHidden")
+              children: He("homePage:profileDaysPlayedHidden")
             })]
-          }), !TU && (0, rU.jsxs)(rU.Fragment, {
-            children: [(0, rU.jsxs)("div", {
+          }), !le && (0, pe.jsxs)(pe.Fragment, {
+            children: [(0, pe.jsxs)("div", {
               className: "PlayerProfilePlayGraphHeader",
-              children: [(0, rU.jsx)("div", {
+              children: [(0, pe.jsx)("div", {
                 className: "PlayerProfilePlayGraphTitle SmallTextBold",
-                children: 1 === Fj ? zU("homePage:profileDaysPlayedCountOne") : zU("homePage:profileDaysPlayedCount", {
-                  count: Fj.toLocaleString(tU.code)
+                children: 1 === qP ? He("homePage:profileDaysPlayedCountOne") : He("homePage:profileDaysPlayedCount", {
+                  count: qP.toLocaleString(de.code)
                 })
-              }), Oj > 0 && (0, rU.jsx)("div", {
+              }), yP > 0 && (0, pe.jsx)("div", {
                 className: "PlayerProfilePlayGraphStreak SmallTextLight",
-                children: zU("homePage:profileDaysPlayedStreak", {
-                  count: Oj.toLocaleString(tU.code)
+                children: He("homePage:profileDaysPlayedStreak", {
+                  count: yP.toLocaleString(de.code)
                 })
-              }), (null !== ZU || null !== YU) && (0, rU.jsxs)("div", {
+              }), (null !== ve || null !== Ae) && (0, pe.jsxs)("div", {
                 className: "PlayerProfilePlayGraphStreakActions",
-                children: [null !== hU && null !== ZU && (0, rU.jsx)(sU.d, {
-                  day: hU,
-                  today: XU,
-                  played: NU,
-                  price: ZU,
-                  disabled: null !== gU,
-                  userContext: AU,
-                  onSaved: aU,
-                  onError: PU
-                }), null !== YU && (0, rU.jsx)(bU.c, {
-                  held: null !== (FU = null === lU || void 0 === lU ? void 0 : lU.streakFreezes) && void 0 !== FU ? FU : 0,
-                  price: YU,
-                  disabled: null !== gU,
-                  userContext: AU,
-                  onBought: aU,
-                  onError: Uj
+                children: [null !== we && null !== ve && (0, pe.jsx)(fe.c, {
+                  day: we,
+                  today: We,
+                  played: ze,
+                  price: ve,
+                  disabled: null !== ge,
+                  userContext: Re,
+                  onSaved: ue,
+                  onError: ae
+                }), null !== Ae && (0, pe.jsx)(Ie.d, {
+                  held: null !== (qe = null === Le || void 0 === Le ? void 0 : Le.streakFreezes) && void 0 !== qe ? qe : 0,
+                  price: Ae,
+                  disabled: null !== ge,
+                  userContext: Re,
+                  onBought: ue,
+                  onError: eP
                 })]
-              }), (0, rU.jsxs)("div", {
+              }), (0, pe.jsxs)("div", {
                 className: "PlayerProfilePlayGraphControls",
-                children: [(0, rU.jsx)(CU.e, {
-                  options: pj,
-                  value: null !== (OU = pj.find((UU => UU.value === String(HU)))) && void 0 !== OU ? OU : pj[0],
-                  onChange: UU => {
-                    LU(null), DU("last12Months" === UU.value ? "last12Months" : Number(UU.value))
+                children: [(0, pe.jsx)(re.d, {
+                  options: YP,
+                  value: null !== (ye = YP.find((ee => ee.value === String(Ve)))) && void 0 !== ye ? ye : YP[0],
+                  onChange: ee => {
+                    Ze(null), Fe("last12Months" === ee.value ? "last12Months" : Number(ee.value))
                   },
                   compact: !0,
                   keyboard: !0
-                }), null !== qU && (0, rU.jsx)(CU.e, {
-                  options: Tj,
-                  value: qU,
-                  label: zU("homePage:profileVisibility"),
-                  onChange: UU => {
-                    UU.value !== qU && uU(UU.value)
+                }), null !== Qe && (0, pe.jsx)(re.d, {
+                  options: lP,
+                  value: Qe,
+                  label: He("homePage:profileVisibility"),
+                  onChange: ee => {
+                    ee.value !== Qe && xe(ee.value)
                   },
                   compact: !0,
                   keyboard: !0
                 })]
               })]
-            }), (0, rU.jsx)("div", {
+            }), (0, pe.jsx)("div", {
               className: "PlayerProfilePlayGraphWeeks",
-              onPointerOver: wj,
-              onPointerLeave: qj,
-              onClick: uj,
-              children: nj.map((UU => {
+              onPointerOver: sP,
+              onPointerLeave: QP,
+              onClick: xP,
+              children: MP.map((ee => {
                 let {
-                  start: jU,
-                  days: eU
-                } = UU;
-                const nU = function(UU) {
-                  for (const jU of UU)
-                    if (null !== jU && 1 === new Date(jU.day * pU.i).getUTCDate()) return jU.day;
+                  start: Pe,
+                  days: Ne
+                } = ee;
+                const Me = function(ee) {
+                  for (const Pe of ee)
+                    if (null !== Pe && 1 === new Date(Pe.day * Ye.i).getUTCDate()) return Pe.day;
                   return null
-                }(eU);
-                return (0, rU.jsxs)("div", {
+                }(Ne);
+                return (0, pe.jsxs)("div", {
                   className: "PlayerProfilePlayGraphWeek",
-                  children: [(0, rU.jsx)("div", {
+                  children: [(0, pe.jsx)("div", {
                     className: "PlayerProfilePlayGraphMonth",
-                    children: null === nU ? null : Kj.format(nU * pU.i)
-                  }), eU.map(((UU, jU) => (0, rU.jsx)("div", {
-                    className: EU()("PlayerProfilePlayGraphDay", {
-                      PlayerProfilePlayGraphPlayed: null === UU || void 0 === UU ? void 0 : UU.played,
-                      PlayerProfilePlayGraphSaved: null !== UU && oU.has(UU.day),
-                      PlayerProfilePlayGraphFrozen: null !== UU && BU.has(UU.day),
-                      PlayerProfilePlayGraphOutside: null === UU,
-                      PlayerProfilePlayGraphShown: null !== UU && UU.day === (null === RU || void 0 === RU ? void 0 : RU.day)
+                    children: null === Me ? null : tP.format(Me * Ye.i)
+                  }), Ne.map(((ee, Pe) => (0, pe.jsx)("div", {
+                    className: De()("PlayerProfilePlayGraphDay", {
+                      PlayerProfilePlayGraphPlayed: null === ee || void 0 === ee ? void 0 : ee.played,
+                      PlayerProfilePlayGraphSaved: null !== ee && ke.has(ee.day),
+                      PlayerProfilePlayGraphFrozen: null !== ee && Je.has(ee.day),
+                      PlayerProfilePlayGraphOutside: null === ee,
+                      PlayerProfilePlayGraphShown: null !== ee && ee.day === (null === Se || void 0 === Se ? void 0 : Se.day)
                     }),
-                    "data-day": null === UU ? void 0 : UU.day
-                  }, jU)))]
-                }, jU)
+                    "data-day": null === ee ? void 0 : ee.day
+                  }, Pe)))]
+                }, Pe)
               }))
-            }), null !== RU && (0, rU.jsx)(mU.h, {
-              reference: RU.element,
+            }), null !== Se && (0, pe.jsx)(Be.j, {
+              reference: Se.element,
               placement: "top",
               className: "",
-              onPressOutside: Aj,
-              children: BU.has(RU.day) ? zU("streakSave:frozenDay", {
-                day: (0, kU.b)(tU.code, RU.day)
-              }) : oU.has(RU.day) ? zU("streakSave:savedDay", {
-                day: (0, kU.b)(tU.code, RU.day)
-              }) : (0, kU.b)(tU.code, RU.day)
-            }), null !== jj && (0, rU.jsx)(sU.g, {
-              refusal: jj
-            }), null === jj && null !== dU && (0, rU.jsx)(sU.g, {
-              refusal: dU
-            }), null === jj && null === dU && VU && null !== gU && (0, rU.jsx)(sU.i, {})]
+              onPressOutside: RP,
+              children: Je.has(Se.day) ? He("streakSave:frozenDay", {
+                day: (0, Ce.d)(de.code, Se.day)
+              }) : ke.has(Se.day) ? He("streakSave:savedDay", {
+                day: (0, Ce.d)(de.code, Se.day)
+              }) : (0, Ce.d)(de.code, Se.day)
+            }), null !== PP && (0, pe.jsx)(fe.e, {
+              refusal: PP
+            }), null === PP && null !== be && (0, pe.jsx)(fe.e, {
+              refusal: be
+            }), null === PP && null === be && Ee && null !== ge && (0, pe.jsx)(fe.i, {})]
           })]
         })
       })),
-      dU = {
+      be = {
         teamRaceChampion: {
           nameKey: "homePage:profileTagTeamRaceChampion",
           descriptionKey: "homePage:profileTagTeamRaceChampionDescription",
@@ -704,100 +704,100 @@ export const modules = {
           onePerAccount: !0
         }
       },
-      Uj = (Object.keys(dU), /^(20[2-9]\d)-(0[1-9]|1[0-2])$/);
+      eP = (Object.keys(be), /^(20[2-9]\d)-(0[1-9]|1[0-2])$/);
 
-    function jj(UU) {
-      if ("string" !== typeof UU) return null;
-      const jU = UU.indexOf(":"),
-        eU = UU.slice(0, jU),
-        nU = UU.slice(jU + 1);
-      return jU <= 0 || ! function(UU) {
-        return "string" === typeof UU && Object.prototype.hasOwnProperty.call(dU, UU)
-      }(eU) || ! function(UU) {
-        return "string" === typeof UU && Uj.test(UU)
-      }(nU) ? null : {
-        family: eU,
-        month: nU
+    function PP(ee) {
+      if ("string" !== typeof ee) return null;
+      const Pe = ee.indexOf(":"),
+        Ne = ee.slice(0, Pe),
+        Me = ee.slice(Pe + 1);
+      return Pe <= 0 || ! function(ee) {
+        return "string" === typeof ee && Object.prototype.hasOwnProperty.call(be, ee)
+      }(Ne) || ! function(ee) {
+        return "string" === typeof ee && eP.test(ee)
+      }(Me) ? null : {
+        family: Ne,
+        month: Me
       }
     }
 
-    function ej(UU) {
-      return null !== jj(UU)
+    function NP(ee) {
+      return null !== PP(ee)
     }
 
-    function nj(UU) {
-      return dU[jj(UU).family]
+    function MP(ee) {
+      return be[PP(ee).family]
     }
 
-    function Fj(UU) {
-      const [jU, eU] = UU.split("-").map(Number);
-      return Date.UTC(jU, eU - 1, 1)
+    function qP(ee) {
+      const [Pe, Ne] = ee.split("-").map(Number);
+      return Date.UTC(Pe, Ne - 1, 1)
     }
-    var Oj = eU(1853),
-      pj = eU(5063);
-    const Kj = {
+    var yP = Ne(1834),
+      YP = Ne(4976);
+    const tP = {
       rare: "PlayerProfileTagRare",
       epic: "PlayerProfileTagEpic",
       legendary: "PlayerProfileTagLegendary"
     };
 
-    function Tj() {
+    function lP() {
       const {
-        t: UU,
-        selectedLanguage: jU
-      } = (0, fU.P)(), eU = (0, nU.useMemo)((() => new Intl.DateTimeFormat(jU.code, {
+        t: ee,
+        selectedLanguage: Pe
+      } = (0, Xe.D)(), Ne = (0, Me.useMemo)((() => new Intl.DateTimeFormat(Pe.code, {
         month: "short",
         year: "numeric",
         timeZone: "UTC"
-      })), [jU.code]);
-      return jU => {
+      })), [Pe.code]);
+      return Pe => {
         const {
-          month: nU
-        } = jj(jU);
-        return UU(nj(jU).nameKey, {
-          month: eU.format(Fj(nU))
+          month: Me
+        } = PP(Pe);
+        return ee(MP(Pe).nameKey, {
+          month: Ne.format(qP(Me))
         })
       }
     }
 
-    function wj(UU) {
-      var jU;
+    function sP(ee) {
+      var Pe;
       let {
-        profileTags: eU
-      } = UU;
+        profileTags: Ne
+      } = ee;
       const {
-        t: nU
-      } = (0, fU.P)(), FU = Tj(), OU = null !== (jU = null === eU || void 0 === eU ? void 0 : eU.tags.filter(ej)) && void 0 !== jU ? jU : [];
-      return eU && 0 !== OU.length ? (0, rU.jsxs)("div", {
+        t: Me
+      } = (0, Xe.D)(), qe = lP(), ye = null !== (Pe = null === Ne || void 0 === Ne ? void 0 : Ne.tags.filter(NP)) && void 0 !== Pe ? Pe : [];
+      return Ne && 0 !== ye.length ? (0, pe.jsxs)("div", {
         className: "PlayerProfileTags",
-        children: [(0, rU.jsx)("div", {
+        children: [(0, pe.jsx)("div", {
           className: "PlayerProfileTagsTitle SmallTextBold",
-          children: nU("homePage:profileTagsTitle")
-        }), (0, rU.jsx)("div", {
+          children: Me("homePage:profileTagsTitle")
+        }), (0, pe.jsx)("div", {
           className: "PlayerProfileTagsList",
-          children: OU.map((UU => {
-            const jU = FU(UU);
-            return (0, rU.jsx)("button", {
+          children: ye.map((ee => {
+            const Pe = qe(ee);
+            return (0, pe.jsx)("button", {
               type: "button",
-              className: EU()("PlayerProfileTag", Kj[nj(UU).rarity]),
+              className: De()("PlayerProfileTag", tP[MP(ee).rarity]),
               onClick: () => {
-                var jU;
-                Oj.NotificationProvider.showCustomPopup({
-                  body: (0, rU.jsx)(uj, {
-                    tag: UU,
-                    holders: eU.holders[UU],
-                    detail: null === (jU = eU.details) || void 0 === jU ? void 0 : jU[UU]
+                var Pe;
+                yP.NotificationProvider.showCustomPopup({
+                  body: (0, pe.jsx)(xP, {
+                    tag: ee,
+                    holders: Ne.holders[ee],
+                    detail: null === (Pe = Ne.details) || void 0 === Pe ? void 0 : Pe[ee]
                   }),
                   middleScreenPopupClassName: "PlayerProfileTagPopup"
                 })
               },
-              children: jU
-            }, UU)
+              children: Pe
+            }, ee)
           }))
         })]
       }) : null
     }
-    const qj = {
+    const QP = {
       sun: {
         team: "homePage:profileTagDetailTeamSun",
         won: "homePage:profileTagDetailTeamSunWon",
@@ -810,813 +810,813 @@ export const modules = {
       }
     };
 
-    function uj(UU) {
+    function xP(ee) {
       let {
-        tag: jU,
-        holders: eU,
-        detail: nU
-      } = UU;
+        tag: Pe,
+        holders: Ne,
+        detail: Me
+      } = ee;
       const {
-        t: FU
-      } = (0, fU.P)(), OU = Tj(), {
-        rarity: pU,
-        descriptionKey: KU
-      } = nj(jU), TU = function(UU) {
+        t: qe
+      } = (0, Xe.D)(), ye = lP(), {
+        rarity: Ye,
+        descriptionKey: te
+      } = MP(Pe), le = function(ee) {
         const {
-          t: jU
-        } = (0, fU.P)();
-        if (!UU) return null;
-        const eU = [];
-        void 0 !== UU.place && eU.push(jU("homePage:profileTagDetailPlace", {
-          place: UU.place
+          t: Pe
+        } = (0, Xe.D)();
+        if (!ee) return null;
+        const Ne = [];
+        void 0 !== ee.place && Ne.push(Pe("homePage:profileTagDetailPlace", {
+          place: ee.place
         }));
-        const nU = void 0 !== UU.team ? qj[UU.team] : void 0;
-        return nU && (eU.push(jU(nU.team)), void 0 !== UU.teamWon && eU.push(jU(UU.teamWon ? nU.won : nU.lost))), eU.length > 0 ? eU.join(" \xb7 ") : null
-      }(nU);
-      let wU = null;
-      return 1 === eU ? wU = FU("homePage:profileTagOnlyHolder") : void 0 !== eU && (wU = FU("homePage:profileTagHolders", {
-        count: eU
-      })), (0, rU.jsxs)("div", {
-        className: EU()("PlayerProfileTagDetail", Kj[pU]),
-        children: [(0, rU.jsx)(pj.c, {
-          tier: pU,
+        const Me = void 0 !== ee.team ? QP[ee.team] : void 0;
+        return Me && (Ne.push(Pe(Me.team)), void 0 !== ee.teamWon && Ne.push(Pe(ee.teamWon ? Me.won : Me.lost))), Ne.length > 0 ? Ne.join(" \xb7 ") : null
+      }(Me);
+      let se = null;
+      return 1 === Ne ? se = qe("homePage:profileTagOnlyHolder") : void 0 !== Ne && (se = qe("homePage:profileTagHolders", {
+        count: Ne
+      })), (0, pe.jsxs)("div", {
+        className: De()("PlayerProfileTagDetail", tP[Ye]),
+        children: [(0, pe.jsx)(YP.c, {
+          tier: Ye,
           className: "PlayerProfileTagDetailRarity"
-        }), (0, rU.jsx)("div", {
+        }), (0, pe.jsx)("div", {
           className: "PlayerProfileTagDetailName",
-          children: OU(jU)
-        }), (0, rU.jsx)("div", {
+          children: ye(Pe)
+        }), (0, pe.jsx)("div", {
           className: "PlayerProfileTagDetailDescription",
-          children: FU(KU)
-        }), null !== TU && (0, rU.jsx)("div", {
+          children: qe(te)
+        }), null !== le && (0, pe.jsx)("div", {
           className: "PlayerProfileTagDetailHolder",
-          children: TU
-        }), null !== wU && (0, rU.jsx)("div", {
+          children: le
+        }), null !== se && (0, pe.jsx)("div", {
           className: "PlayerProfileTagDetailHolders",
-          children: wU
+          children: se
         })]
       })
     }
-    var Aj = eU(10308);
-    const lj = ["playDays", "timePlayed", "matchesPlayed"],
-      Jj = QU.q;
-    var Wj = eU(6818),
-      aj = eU(5158),
-      zj = eU(1662);
-    const fj = {
+    var RP = Ne(10120);
+    const LP = ["playDays", "timePlayed", "matchesPlayed"],
+      mP = Ge.w;
+    var hP = Ne(6700),
+      uP = Ne(5060),
+      HP = Ne(1658);
+    const XP = {
         playDays: "homePage:profileDaysPlayed",
         timePlayed: "homePage:profileTimePlayed",
         matchesPlayed: "homePage:profileMatchesPlayed"
       },
-      tj = {
+      dP = {
         gameAndTime: "friendsFeed:playsGameAndTime",
         gameOnly: "friendsFeed:playsGameOnly",
         hidden: "friendsFeed:hidden"
       },
-      Hj = {
+      VP = {
         shown: "friendsFeed:shown",
         hidden: "friendsFeed:hidden"
       };
 
-    function Dj(UU) {
+    function FP(ee) {
       let {
-        labelKey: jU,
-        values: eU,
-        valueLabelKeys: nU,
-        value: FU,
-        onChange: OU,
-        className: pU
-      } = UU;
+        labelKey: Pe,
+        values: Ne,
+        valueLabelKeys: Me,
+        value: qe,
+        onChange: ye,
+        className: Ye
+      } = ee;
       const {
-        t: KU
-      } = (0, fU.P)();
-      return (0, rU.jsxs)("div", {
-        className: void 0 === pU ? "PlayerProfilePrivacySection" : `PlayerProfilePrivacySection ${pU}`,
-        children: [(0, rU.jsx)("div", {
+        t: te
+      } = (0, Xe.D)();
+      return (0, pe.jsxs)("div", {
+        className: void 0 === Ye ? "PlayerProfilePrivacySection" : `PlayerProfilePrivacySection ${Ye}`,
+        children: [(0, pe.jsx)("div", {
           className: "PlayerProfilePrivacySectionLabel SmallTextBold",
-          children: KU(jU)
-        }), (0, rU.jsx)(aj.b, {
-          options: eU.map((UU => ({
-            value: UU,
-            label: KU(nU[UU])
+          children: te(Pe)
+        }), (0, pe.jsx)(uP.d, {
+          options: Ne.map((ee => ({
+            value: ee,
+            label: te(Me[ee])
           }))),
-          value: FU,
-          onChange: OU,
-          ariaLabel: KU(jU)
+          value: qe,
+          onChange: ye,
+          ariaLabel: te(Pe)
         })]
       })
     }
 
-    function Rj(UU) {
+    function SP(ee) {
       let {
-        privacy: jU,
-        setPrivacy: eU
-      } = UU;
+        privacy: Pe,
+        setPrivacy: Ne
+      } = ee;
       const {
-        t: nU
-      } = (0, fU.P)();
-      return (0, rU.jsxs)(rU.Fragment, {
-        children: [(0, rU.jsxs)("div", {
+        t: Me
+      } = (0, Xe.D)();
+      return (0, pe.jsxs)(pe.Fragment, {
+        children: [(0, pe.jsxs)("div", {
           className: "PlayerProfilePrivacyHeading",
-          children: [(0, rU.jsx)("div", {
+          children: [(0, pe.jsx)("div", {
             className: "PlayerProfilePrivacySectionLabel SmallTextBold",
-            children: nU("friendsFeed:privacyTitle")
-          }), (0, rU.jsx)("div", {
+            children: Me("friendsFeed:privacyTitle")
+          }), (0, pe.jsx)("div", {
             className: "PlayerProfilePrivacyHeadingSubtitle SmallTextLight",
-            children: nU("friendsFeed:privacySubtitle")
+            children: Me("friendsFeed:privacySubtitle")
           })]
-        }), (0, rU.jsx)(Dj, {
+        }), (0, pe.jsx)(FP, {
           labelKey: "friendsFeed:privacyPlays",
           className: "PlayerProfilePrivacySectionLongOptions",
-          values: Aj.e,
-          valueLabelKeys: tj,
-          value: jU.ffPlays,
-          onChange: UU => {
-            eU("ffPlays", UU)
+          values: RP.h,
+          valueLabelKeys: dP,
+          value: Pe.ffPlays,
+          onChange: ee => {
+            Ne("ffPlays", ee)
           }
-        }), (0, rU.jsx)(Dj, {
+        }), (0, pe.jsx)(FP, {
           labelKey: "friendsFeed:privacyStreaks",
-          values: Aj.h,
-          valueLabelKeys: Hj,
-          value: jU.ffStreaks,
-          onChange: UU => {
-            eU("ffStreaks", UU)
+          values: RP.l,
+          valueLabelKeys: VP,
+          value: Pe.ffStreaks,
+          onChange: ee => {
+            Ne("ffStreaks", ee)
           }
         })]
       })
     }
 
-    function Lj(UU) {
-      var jU;
+    function ZP(ee) {
+      var Pe;
       let {
-        privacy: eU,
-        setVisibility: nU,
-        setFeedPrivacy: FU
-      } = UU;
+        privacy: Ne,
+        setVisibility: Me,
+        setFeedPrivacy: qe
+      } = ee;
       const {
-        t: OU
-      } = (0, fU.P)(), pU = (0, Wj.f)(eU), KU = null === pU || void 0 === pU ? void 0 : pU.profile, TU = null !== (jU = null === pU || void 0 === pU ? void 0 : pU.feed) && void 0 !== jU ? jU : null;
-      return (0, rU.jsxs)("div", {
+        t: ye
+      } = (0, Xe.D)(), Ye = (0, hP.h)(Ne), te = null === Ye || void 0 === Ye ? void 0 : Ye.profile, le = null !== (Pe = null === Ye || void 0 === Ye ? void 0 : Ye.feed) && void 0 !== Pe ? Pe : null;
+      return (0, pe.jsxs)("div", {
         className: "PromptGenericPopup PlayerProfilePrivacyPopup",
-        children: [(0, rU.jsx)(zj.c, {
-          children: OU("homePage:profilePrivacy")
-        }), (0, rU.jsxs)("div", {
+        children: [(0, pe.jsx)(HP.b, {
+          children: ye("homePage:profilePrivacy")
+        }), (0, pe.jsxs)("div", {
           className: "PlayerProfilePrivacySections",
-          children: [lj.map((UU => {
-            var jU;
-            return (0, rU.jsx)(Dj, {
-              labelKey: fj[UU],
-              values: Jj,
-              valueLabelKeys: xU,
-              value: null !== (jU = null === KU || void 0 === KU ? void 0 : KU[UU]) && void 0 !== jU ? jU : null,
-              onChange: jU => {
-                nU(UU, jU)
+          children: [LP.map((ee => {
+            var Pe;
+            return (0, pe.jsx)(FP, {
+              labelKey: XP[ee],
+              values: mP,
+              valueLabelKeys: Oe,
+              value: null !== (Pe = null === te || void 0 === te ? void 0 : te[ee]) && void 0 !== Pe ? Pe : null,
+              onChange: Pe => {
+                Me(ee, Pe)
               }
-            }, UU)
-          })), TU && (0, rU.jsx)(Rj, {
-            privacy: TU,
-            setPrivacy: FU
+            }, ee)
+          })), le && (0, pe.jsx)(SP, {
+            privacy: le,
+            setPrivacy: qe
           })]
         })]
       })
     }
 
-    function Sj(UU) {
+    function jP(ee) {
       let {
-        privacy: jU,
-        setVisibility: eU,
-        feedPrivacy: FU,
-        setFeedPrivacy: OU
-      } = UU;
+        privacy: Pe,
+        setVisibility: Ne,
+        feedPrivacy: qe,
+        setFeedPrivacy: ye
+      } = ee;
       const {
-        t: pU
-      } = (0, fU.P)(), KU = (0, nU.useMemo)((() => new Wj.d), []);
-      (0, nU.useEffect)((() => {
-        KU.set({
-          profile: jU,
-          feed: FU
+        t: Ye
+      } = (0, Xe.D)(), te = (0, Me.useMemo)((() => new hP.e), []);
+      (0, Me.useEffect)((() => {
+        te.set({
+          profile: Pe,
+          feed: qe
         })
-      }), [KU, jU, FU]);
-      const TU = (0, nU.useRef)(eU);
-      TU.current = eU;
-      const wU = (0, nU.useRef)(OU);
-      wU.current = OU;
-      const qU = (0, nU.useRef)(null);
-      return (0, nU.useEffect)((() => () => {
-        var UU;
-        null === (UU = qU.current) || void 0 === UU || UU.tearDownNotification()
-      }), []), (0, rU.jsxs)(IU.c, {
+      }), [te, Pe, qe]);
+      const le = (0, Me.useRef)(Ne);
+      le.current = Ne;
+      const se = (0, Me.useRef)(ye);
+      se.current = ye;
+      const Qe = (0, Me.useRef)(null);
+      return (0, Me.useEffect)((() => () => {
+        var ee;
+        null === (ee = Qe.current) || void 0 === ee || ee.tearDownNotification()
+      }), []), (0, pe.jsxs)(ne.e, {
         as: "button",
         level: 3,
         surface: "control",
         type: "button",
         className: "PlayerProfilePrivacyRow",
         onClick: () => {
-          var UU;
-          null === (UU = qU.current) || void 0 === UU || UU.tearDownNotification(), qU.current = Oj.NotificationProvider.showCustomPopup({
-            body: (0, rU.jsx)(Lj, {
-              privacy: KU,
-              setVisibility: (UU, jU) => {
-                TU.current(UU, jU)
+          var ee;
+          null === (ee = Qe.current) || void 0 === ee || ee.tearDownNotification(), Qe.current = yP.NotificationProvider.showCustomPopup({
+            body: (0, pe.jsx)(ZP, {
+              privacy: te,
+              setVisibility: (ee, Pe) => {
+                le.current(ee, Pe)
               },
-              setFeedPrivacy: (UU, jU) => {
-                wU.current(UU, jU)
+              setFeedPrivacy: (ee, Pe) => {
+                se.current(ee, Pe)
               }
             })
           })
         },
-        children: [(0, rU.jsx)("span", {
+        children: [(0, pe.jsx)("span", {
           className: "PlayerProfilePrivacyRowIcon",
-          children: (0, rU.jsx)(BU.c, {
+          children: (0, pe.jsx)(Je.b, {
             name: "lock"
           })
-        }), (0, rU.jsxs)("span", {
+        }), (0, pe.jsxs)("span", {
           className: "PlayerProfilePrivacyRowText",
-          children: [(0, rU.jsx)("span", {
+          children: [(0, pe.jsx)("span", {
             className: "PlayerProfilePrivacyRowTitle SmallTextBold",
-            children: pU("homePage:profilePrivacy")
-          }), (0, rU.jsx)("span", {
+            children: Ye("homePage:profilePrivacy")
+          }), (0, pe.jsx)("span", {
             className: "PlayerProfilePrivacyRowSubtitle SmallTextLight",
-            children: pU("homePage:profilePrivacyRowSubtitle")
+            children: Ye("homePage:profilePrivacyRowSubtitle")
           })]
-        }), (0, rU.jsx)(BU.c, {
+        }), (0, pe.jsx)(Je.b, {
           name: "caret-right",
           className: "PlayerProfilePrivacyRowArrow"
         })]
       })
     }
-    eU(10188);
-    var cj = eU(6826),
-      Nj = eU(10213),
-      Xj = eU(10219),
-      oj = eU(7738),
-      Ej = eU(5417);
-    const Bj = 6;
+    Ne(9994);
+    var KP = Ne(6709),
+      zP = Ne(10018),
+      WP = Ne(10026),
+      kP = Ne(7617),
+      DP = Ne(5334);
+    const JP = 6;
 
-    function Zj() {
+    function vP() {
       const {
-        t: UU
-      } = (0, fU.P)(), {
-        userContext: jU
-      } = (0, aU.b)(), eU = (0, Ej.B)(jU);
-      if (null === eU || 0 === eU.items.length) return null;
-      const nU = (0, Xj.c)(eU.items),
-        FU = function(UU) {
-          return UU.items.filter((UU => UU.isNew)).length
-        }(eU) > 0;
-      return (0, rU.jsxs)("section", {
+        t: ee
+      } = (0, Xe.D)(), {
+        userContext: Pe
+      } = (0, ue.d)(), Ne = (0, DP.A)(Pe);
+      if (null === Ne || 0 === Ne.items.length) return null;
+      const Me = (0, WP.d)(Ne.items),
+        qe = function(ee) {
+          return ee.items.filter((ee => ee.isNew)).length
+        }(Ne) > 0;
+      return (0, pe.jsxs)("section", {
         className: "MetaInventoryProfileRow",
-        children: [(0, rU.jsxs)("h2", {
+        children: [(0, pe.jsxs)("h2", {
           className: "MetaInventoryProfileRowTitle SmallTextBold",
-          children: [(0, rU.jsx)(cj.b, {}), UU("metaInventory:title")]
-        }), (0, rU.jsxs)(LU.LinkPreserveSearch, {
+          children: [(0, pe.jsx)(KP.c, {}), ee("metaInventory:title")]
+        }), (0, pe.jsxs)(Ze.LinkPreserveSearch, {
           className: "MetaInventoryProfileRowLink",
-          to: oj.b,
+          to: kP.c,
           "data-meta-inventory-row": !0,
           showPress: !0,
-          children: [(0, rU.jsx)("span", {
+          children: [(0, pe.jsx)("span", {
             className: "MetaInventoryProfileRowItems",
-            children: nU.slice(0, Bj).map((UU => (0, rU.jsxs)("span", {
+            children: Me.slice(0, JP).map((ee => (0, pe.jsxs)("span", {
               className: "MetaInventoryItemArt",
-              children: [(0, rU.jsx)(Nj.d, {
-                item: UU.items[0]
-              }), UU.items.length > 1 && (0, rU.jsxs)("span", {
+              children: [(0, pe.jsx)(zP.d, {
+                item: ee.items[0]
+              }), ee.items.length > 1 && (0, pe.jsxs)("span", {
                 className: "MetaInventoryItemCount SmallTextBold",
-                children: ["\xd7", UU.items.length]
+                children: ["\xd7", ee.items.length]
               })]
-            }, UU.key)))
-          }), (0, rU.jsxs)("span", {
+            }, ee.key)))
+          }), (0, pe.jsxs)("span", {
             className: "MetaInventoryProfileRowMore SmallTextBold",
-            children: [FU && (0, rU.jsx)("span", {
+            children: [qe && (0, pe.jsx)("span", {
               className: "MetaInventoryProfileRowNew",
-              children: UU("metaInventory:new")
-            }), UU("metaInventory:seeAll"), (0, rU.jsx)(BU.c, {
+              children: ee("metaInventory:new")
+            }), ee("metaInventory:seeAll"), (0, pe.jsx)(Je.b, {
               name: "arrow-right"
             })]
           })]
         })]
       })
     }
-    var rj = eU(10318);
+    var pP = Ne(10131);
 
-    function Yj(UU, jU, eU) {
-      return qU.e.setProfileVisibility(UU, jU, eU)
+    function AP(ee, Pe, Ne) {
+      return Qe.c.setProfileVisibility(ee, Pe, Ne)
     }
-    var Ij = eU(10311),
-      Gj = eU(7078),
-      hj = eU(2736),
-      Vj = eU(6756),
-      yj = eU(113),
-      ij = eU(7170),
-      gj = eU(39207);
+    var nP = Ne(10129),
+      UP = Ne(6952),
+      wP = Ne(2699),
+      EP = Ne(6631),
+      TP = Ne(99),
+      oP = Ne(7061),
+      gP = Ne(38733);
 
-    function Qj(UU) {
+    function GP(ee) {
       let {
-        profile: jU,
-        isEditing: eU,
-        onEdit: nU,
-        onClose: FU,
-        onRenamed: OU
-      } = UU;
+        profile: Pe,
+        isEditing: Ne,
+        onEdit: Me,
+        onClose: qe,
+        onRenamed: ye
+      } = ee;
       const {
-        t: pU
-      } = (0, fU.P)();
-      return eU ? (0, rU.jsxs)("div", {
+        t: Ye
+      } = (0, Xe.D)();
+      return Ne ? (0, pe.jsxs)("div", {
         className: "PlayerProfileNameEditor",
-        children: [(0, rU.jsx)(gj.d, {
-          onRenamed: OU,
+        children: [(0, pe.jsx)(gP.b, {
+          onRenamed: ye,
           passEscape: !0,
           autoFocus: !0
-        }), (0, rU.jsx)(ZU.Z, {
+        }), (0, pe.jsx)(ve.Z, {
           className: "PlayerProfileNameEditorCancel",
-          onClick: FU,
-          children: pU("general:cancel")
+          onClick: qe,
+          children: Ye("general:cancel")
         })]
-      }) : (0, rU.jsxs)("button", {
+      }) : (0, pe.jsxs)("button", {
         type: "button",
         className: "PlayerProfileName PlayerProfileOwnName FullyFancyText",
-        title: pU("playerProfile:changeName"),
-        onClick: nU,
-        children: [(0, rU.jsx)(zU.c, {
-          text: (0, tU.m)(jU.player.ranks, jU.player.name, jU.player.nameColour)
-        }), (0, rU.jsx)(BU.c, {
+        title: Ye("playerProfile:changeName"),
+        onClick: Me,
+        children: [(0, pe.jsx)(He.b, {
+          text: (0, de.l)(Pe.player.ranks, Pe.player.name, Pe.player.nameColour)
+        }), (0, pe.jsx)(Je.b, {
           name: "pen",
           className: "PlayerProfileOwnNamePen"
         })]
       })
     }
-    var Cj = eU(1414),
-      mj = eU(4193),
-      kj = eU(39551);
+    var rP = Ne(1381),
+      BP = Ne(4123),
+      CP = Ne(39067);
 
-    function sj(UU) {
+    function fP(ee) {
       let {
-        previewRef: jU,
-        onClosed: eU
-      } = UU;
+        previewRef: Pe,
+        onClosed: Ne
+      } = ee;
       const {
-        t: FU
-      } = (0, fU.P)(), {
-        userContext: OU
-      } = (0, aU.b)(), pU = (0, Cj.h)(), KU = (0, nU.useRef)(!1);
-      return (0, nU.useEffect)((() => {
-        var UU;
-        !pU && KU.current && (KU.current = !1, null !== (UU = jU.current) && void 0 !== UU && UU.isReady() && jU.current.setAllCosmetics(OU.getPlayerCosmetics()), (0, kj.g)().then((UU => {
-          UU && eU()
+        t: qe
+      } = (0, Xe.D)(), {
+        userContext: ye
+      } = (0, ue.d)(), Ye = (0, rP.k)(), te = (0, Me.useRef)(!1);
+      return (0, Me.useEffect)((() => {
+        var ee;
+        !Ye && te.current && (te.current = !1, null !== (ee = Pe.current) && void 0 !== ee && ee.isReady() && Pe.current.setAllCosmetics(ye.getPlayerCosmetics()), (0, CP.f)().then((ee => {
+          ee && Ne()
         })))
-      }), [pU]), (0, rU.jsxs)(ZU.f, {
+      }), [Ye]), (0, pe.jsxs)(ve.e, {
         className: "PlayerProfileCustomise",
         onClick: () => {
-          KU.current = !0, (0, mj.c)("profile")
+          te.current = !0, (0, BP.c)("profile")
         },
-        children: [(0, rU.jsx)(BU.c, {
+        children: [(0, pe.jsx)(Je.b, {
           name: "shirt"
-        }), FU("general:customize")]
+        }), qe("general:customize")]
       })
     }
-    var bj = eU(2895),
-      Mj = eU(3037),
-      xj = eU(39202);
+    var IP = Ne(2855),
+      iP = Ne(3002),
+      OP = Ne(38726);
 
-    function vj(UU) {
+    function cP(ee) {
       let {
-        mode: jU
-      } = UU;
+        mode: Pe
+      } = ee;
       const {
-        t: eU
-      } = (0, fU.P)(), [FU, OU] = (0, nU.useState)(!1);
-      return "prominent" === jU ? (0, rU.jsxs)(IU.c, {
+        t: Ne
+      } = (0, Xe.D)(), [qe, ye] = (0, Me.useState)(!1);
+      return "prominent" === Pe ? (0, pe.jsxs)(ne.e, {
         level: 3,
         size: "medium",
         surface: "panel",
         className: "PlayerProfileLogin PlayerProfileLoginProminent",
-        children: [(0, rU.jsxs)("div", {
+        children: [(0, pe.jsxs)("div", {
           className: "PlayerProfileLoginHeadline",
-          children: [(0, rU.jsx)(BU.c, {
+          children: [(0, pe.jsx)(Je.b, {
             name: "triangle-exclamation",
             className: "PlayerProfileLoginHeadlineIcon"
-          }), eU("socialBar:logInToSaveProgress")]
-        }), (0, rU.jsx)("div", {
+          }), Ne("socialBar:logInToSaveProgress")]
+        }), (0, pe.jsx)("div", {
           className: "PlayerProfileLoginBody SmallTextLight",
-          children: eU("savePrompt:popupBodyNoMinutes")
-        }), (0, rU.jsx)(Mj.d, {
+          children: Ne("savePrompt:popupBodyNoMinutes")
+        }), (0, pe.jsx)(iP.b, {
           showProgressUpdateMessage: !0
-        }), (0, rU.jsx)(xj.b, {
+        }), (0, pe.jsx)(OP.c, {
           className: "PlayerProfileLoginSignOut"
         })]
-      }) : (0, rU.jsxs)("div", {
+      }) : (0, pe.jsxs)("div", {
         className: "PlayerProfileLogin PlayerProfileLoginQuiet",
-        children: [(0, rU.jsxs)(IU.c, {
+        children: [(0, pe.jsxs)(ne.e, {
           as: "button",
           level: 3,
           surface: "control",
           type: "button",
           className: "PlayerProfileLoginRow",
-          "aria-expanded": FU,
+          "aria-expanded": qe,
           onClick: () => {
-            OU(!FU)
+            ye(!qe)
           },
-          children: [(0, rU.jsx)("span", {
+          children: [(0, pe.jsx)("span", {
             className: "PlayerProfileLoginRowIcon",
-            children: (0, rU.jsx)(BU.c, {
+            children: (0, pe.jsx)(Je.b, {
               name: "user"
             })
-          }), (0, rU.jsxs)("span", {
+          }), (0, pe.jsxs)("span", {
             className: "PlayerProfileLoginRowText",
-            children: [(0, rU.jsx)("span", {
+            children: [(0, pe.jsx)("span", {
               className: "PlayerProfileLoginRowTitle SmallTextBold",
-              children: eU("homePage:account")
-            }), (0, rU.jsx)("span", {
+              children: Ne("homePage:account")
+            }), (0, pe.jsx)("span", {
               className: "PlayerProfileLoginRowSubtitle SmallTextLight",
-              children: eU("quietSignOutOnly" === jU ? "auth:signOut" : yj.featureFlags.useLogin ? "playerProfile:accountRowSubtitle" : "playerProfile:accountRowSubtitleNoSignOut")
+              children: Ne("quietSignOutOnly" === Pe ? "auth:signOut" : TP.featureFlags.useLogin ? "playerProfile:accountRowSubtitle" : "playerProfile:accountRowSubtitleNoSignOut")
             })]
-          }), (0, rU.jsx)(BU.c, {
+          }), (0, pe.jsx)(Je.b, {
             name: "angle-down",
             className: "PlayerProfileLoginRowArrow"
           })]
-        }), FU && (0, rU.jsxs)("div", {
+        }), qe && (0, pe.jsxs)("div", {
           className: "PlayerProfileLoginOptions",
-          children: ["quietSignOutOnly" !== jU && (0, rU.jsx)(Mj.d, {
+          children: ["quietSignOutOnly" !== Pe && (0, pe.jsx)(iP.b, {
             showProgressUpdateMessage: !0
-          }), (0, rU.jsx)(xj.b, {
+          }), (0, pe.jsx)(OP.c, {
             className: "PlayerProfileLoginSignOut"
           })]
         })]
       })
     }
-    var Pj = eU(91);
-    const dj = [NU],
-      Ue = (0, HU.d)() ? (0, nU.lazy)((() => Promise.all([eU.e(275), eU.e(320), eU.e(273), eU.e(324), eU.e(358), eU.e(206)]).then((() => eU(55679))))) : null,
-      je = (0, nU.lazy)(Ij.c);
+    var aP = Ne(80);
+    const bP = [ze],
+      eN = (0, Ve.c)() ? (0, Me.lazy)((() => Promise.all([Ne.e(275), Ne.e(320), Ne.e(273), Ne.e(324), Ne.e(360), Ne.e(206)]).then((() => Ne(54997))))) : null,
+      PN = (0, Me.lazy)(nP.b);
 
-    function ee() {
-      var UU, jU, eU, HU, NU;
+    function NN() {
+      var ee, Pe, Ne, Ve, ze;
       const {
-        t: oU
-      } = (0, fU.P)(), BU = (0, lU.t)(), {
-        playerName: ZU,
-        playerUrlName: IU
-      } = (0, FU.A)(), GU = (0, FU.u)(), hU = (0, OU.c)(GU.pathname), yU = hU && ("urlId" in hU ? `urlId:${hU.urlId}` : `name:${hU.lowerCaseName}`), QU = (0, nU.useRef)(yU);
-      QU.current = yU;
+        t: ke
+      } = (0, Xe.D)(), Je = (0, Le.q)(), {
+        playerName: ve,
+        playerUrlName: ne
+      } = (0, qe.C)(), Ue = (0, qe.s)(), we = (0, ye.i)(Ue.pathname), Te = we && ("urlId" in we ? `urlId:${we.urlId}` : `name:${we.lowerCaseName}`), Ge = (0, Me.useRef)(Te);
+      Ge.current = Te;
       const {
-        userContext: CU,
-        isUserContextUpdating: mU
-      } = (0, aU.b)(), kU = (0, nU.useRef)(null), sU = (0, nU.useRef)(null), MU = (0, nU.useRef)(null), xU = (0, nU.useRef)(!1), vU = (0, nU.useRef)(null), dU = (0, nU.useRef)((0, pU.$b)(dj)), [Uj, jj] = (0, nU.useState)((() => {
-        const UU = hU && cU.b.peek(CU, hU);
-        return UU ? {
+        userContext: re,
+        isUserContextUpdating: Be
+      } = (0, ue.d)(), Ce = (0, Me.useRef)(null), fe = (0, Me.useRef)(null), ie = (0, Me.useRef)(null), Oe = (0, Me.useRef)(!1), ce = (0, Me.useRef)(null), be = (0, Me.useRef)((0, Ye.ac)(bP)), [eP, PP] = (0, Me.useState)((() => {
+        const ee = we && Ke.e.peek(re, we);
+        return ee ? {
           status: "loaded",
-          profile: UU,
-          playerKey: yU
+          profile: ee,
+          playerKey: Te
         } : {
           status: "loading"
         }
-      })), [ej, nj] = (0, nU.useState)(0);
-      (0, nU.useEffect)(SU.i, []), (0, WU.b)();
-      const Fj = () => {
-        (0, LU.navigateBackOr)(LU.navigateToHomePage)
+      })), [NP, MP] = (0, Me.useState)(0);
+      (0, Me.useEffect)(je.k, []), (0, he.e)();
+      const qP = () => {
+        (0, Ze.navigateBackOr)(Ze.navigateToHomePage)
       };
-      (0, nU.useEffect)((() => {
-        var UU;
-        if (mU) return;
-        if (!hU) return void jj({
+      (0, Me.useEffect)((() => {
+        var ee;
+        if (Be) return;
+        if (!we) return void PP({
           status: "notFound",
-          playerKey: yU
+          playerKey: Te
         });
-        const jU = "urlId" in hU && (null === (UU = sU.current) || void 0 === UU ? void 0 : UU.urlId) === hU.urlId && MU.current === CU;
-        if (jU && xU.current) return;
-        const eU = jU ? null : cU.b.peek(CU, hU);
-        let nU = !1;
-        const FU = UU => "loaded" === UU.status && (UU.playerKey === yU || "urlId" in hU && UU.profile.urlId === hU.urlId);
-        return eU ? (MU.current = CU, xU.current = !1, jj({
+        const Pe = "urlId" in we && (null === (ee = fe.current) || void 0 === ee ? void 0 : ee.urlId) === we.urlId && ie.current === re;
+        if (Pe && Oe.current) return;
+        const Ne = Pe ? null : Ke.e.peek(re, we);
+        let Me = !1;
+        const qe = ee => "loaded" === ee.status && (ee.playerKey === Te || "urlId" in we && ee.profile.urlId === we.urlId);
+        return Ne ? (ie.current = re, Oe.current = !1, PP({
           status: "loaded",
-          profile: eU,
-          playerKey: yU
-        }), cU.b.invalidate(hU)) : jj((UU => FU(UU) ? UU : {
+          profile: Ne,
+          playerKey: Te
+        }), Ke.e.invalidate(we)) : PP((ee => qe(ee) ? ee : {
           status: "loading"
-        })), async function(UU, jU) {
-          if ("lowerCaseName" in jU && jU.lowerCaseName.length > TU.i) return {
+        })), async function(ee, Pe) {
+          if ("lowerCaseName" in Pe && Pe.lowerCaseName.length > le.h) return {
             status: "notFound"
           };
           try {
             return {
               status: "loaded",
-              profile: await qU.e.getPlayerProfile(UU, jU, AU)
+              profile: await Qe.c.getPlayerProfile(ee, Pe, Re)
             }
-          } catch (eU) {
-            return (0, uU.c)(eU) ? {
+          } catch (Ne) {
+            return (0, xe.d)(Ne) ? {
               status: "notFound"
-            } : (console.error("Failed to load user profile", eU), {
+            } : (console.error("Failed to load user profile", Ne), {
               status: "failed"
             })
           }
-        }(CU, hU).then((UU => {
-          nU || ("loaded" === UU.status && (MU.current = CU, xU.current = !0), jj((jU => "failed" === UU.status && FU(jU) ? jU : {
-            ...UU,
-            playerKey: yU
+        }(re, we).then((ee => {
+          Me || ("loaded" === ee.status && (ie.current = re, Oe.current = !0), PP((Pe => "failed" === ee.status && qe(Pe) ? Pe : {
+            ...ee,
+            playerKey: Te
           })))
         })), () => {
-          nU = !0
+          Me = !0
         }
-      }), [mU, yU, CU, ej]);
-      const Oj = "loading" === Uj.status || Uj.playerKey === yU || "loaded" === Uj.status && !!hU && "urlId" in hU && Uj.profile.urlId === hU.urlId ? Uj : {
+      }), [Be, Te, re, NP]);
+      const yP = "loading" === eP.status || eP.playerKey === Te || "loaded" === eP.status && !!we && "urlId" in we && eP.profile.urlId === we.urlId ? eP : {
           status: "loading"
         },
-        pj = "loaded" === Oj.status ? Oj.profile : null,
-        Kj = "loading" === Oj.status ? null : function(UU) {
-          if ("loaded" === UU.status) {
+        YP = "loaded" === yP.status ? yP.profile : null,
+        tP = "loading" === yP.status ? null : function(ee) {
+          if ("loaded" === ee.status) {
             const {
-              profile: jU
-            } = UU;
-            return (0, wU.V)({
-              urlId: jU.urlId,
-              name: jU.player.name,
-              ranks: jU.player.ranks,
-              socialLinks: jU.socialLinks
+              profile: Pe
+            } = ee;
+            return (0, se.W)({
+              urlId: Pe.urlId,
+              name: Pe.player.name,
+              ranks: Pe.player.ranks,
+              socialLinks: Pe.socialLinks
             })
           }
-          return "notFound" === UU.status ? (0, wU.gb)() : null
-        }(Oj),
-        Tj = null !== pj && void 0 !== pj && pj.urlId ? (0, OU.d)({
-          urlId: pj.urlId,
-          name: pj.player.name
+          return "notFound" === ee.status ? (0, se.hb)() : null
+        }(yP),
+        lP = null !== YP && void 0 !== YP && YP.urlId ? (0, ye.j)({
+          urlId: YP.urlId,
+          name: YP.player.name
         }) : null;
-      (0, JU.f)(Tj);
-      const qj = null !== pj && void 0 !== pj && pj.player.cosmetics.profileEffect ? XU.f[pj.player.cosmetics.profileEffect] : void 0,
-        uj = null !== pj && !mU && CU.getPlayerName().toLowerCase() === pj.player.name.toLowerCase(),
-        Aj = (0, hj.d)(null === pj || void 0 === pj ? void 0 : pj.player.name),
-        lj = uj && CU.playerHasRank("youtuber");
-      sU.current = pj;
-      const Jj = (0, nU.useCallback)((() => {
-          if (!hU) return Promise.resolve(!1);
-          cU.b.invalidate(hU);
-          const UU = cU.b.get(CU, hU).then((jU => {
-            const eU = vU.current;
-            return eU && eU !== UU ? eU : QU.current === yU && (xU.current = !0, jj({
+      (0, me.h)(lP);
+      const QP = null !== YP && void 0 !== YP && YP.player.cosmetics.profileEffect ? We.e[YP.player.cosmetics.profileEffect] : void 0,
+        xP = null !== YP && !Be && re.getPlayerName().toLowerCase() === YP.player.name.toLowerCase(),
+        RP = (0, wP.c)(null === YP || void 0 === YP ? void 0 : YP.player.name),
+        LP = xP && re.playerHasRank("youtuber");
+      fe.current = YP;
+      const mP = (0, Me.useCallback)((() => {
+          if (!we) return Promise.resolve(!1);
+          Ke.e.invalidate(we);
+          const ee = Ke.e.get(re, we).then((Pe => {
+            const Ne = ce.current;
+            return Ne && Ne !== ee ? Ne : Ge.current === Te && (Oe.current = !0, PP({
               status: "loaded",
-              profile: jU,
-              playerKey: yU
+              profile: Pe,
+              playerKey: Te
             }), !0)
-          })).catch((jU => {
-            console.error("Failed to refresh user profile", jU);
-            const eU = vU.current;
-            return !(!eU || eU === UU) && eU
+          })).catch((Pe => {
+            console.error("Failed to refresh user profile", Pe);
+            const Ne = ce.current;
+            return !(!Ne || Ne === ee) && Ne
           }));
-          return vU.current = UU, UU
-        }), [yU, CU]),
-        Wj = (0, nU.useMemo)((() => function(UU) {
-          return null !== UU && void 0 !== UU && UU.privacy ? UU.privacy : void 0 === (null === UU || void 0 === UU ? void 0 : UU.playDaysVisibility) ? null : {
-            playDays: UU.playDaysVisibility
+          return ce.current = ee, ee
+        }), [Te, re]),
+        hP = (0, Me.useMemo)((() => function(ee) {
+          return null !== ee && void 0 !== ee && ee.privacy ? ee.privacy : void 0 === (null === ee || void 0 === ee ? void 0 : ee.playDaysVisibility) ? null : {
+            playDays: ee.playDaysVisibility
           }
-        }(pj)), [pj]),
-        aj = (0, Ij.i)(CU, uj ? Ij.f : Aj && null !== (UU = null === pj || void 0 === pj ? void 0 : pj.urlId) && void 0 !== UU ? UU : null),
-        zj = aj.refetch,
-        fj = (0, nU.useCallback)((UU => ("playDays" !== UU && "timePlayed" !== UU || zj(), Jj())), [Jj, zj]),
+        }(YP)), [YP]),
+        uP = (0, nP.j)(re, xP ? nP.f : RP && null !== (ee = null === YP || void 0 === YP ? void 0 : YP.urlId) && void 0 !== ee ? ee : null),
+        HP = uP.refetch,
+        XP = (0, Me.useCallback)((ee => ("playDays" !== ee && "timePlayed" !== ee || HP(), mP())), [mP, HP]),
         {
-          privacy: tj,
-          setVisibility: Hj
-        } = function(UU, jU, eU, FU) {
+          privacy: dP,
+          setVisibility: VP
+        } = function(ee, Pe, Ne, qe) {
           const {
-            picks: OU,
-            setPick: pU
-          } = (0, rj.d)(UU, jU, Yj, FU, "Failed to set profile visibility");
+            picks: ye,
+            setPick: Ye
+          } = (0, pP.e)(ee, Pe, AP, qe, "Failed to set profile visibility");
           return {
-            privacy: (0, nU.useMemo)((() => null === eU ? null : {
-              ...eU,
-              ...OU
-            }), [eU, OU]),
-            setVisibility: pU
+            privacy: (0, Me.useMemo)((() => null === Ne ? null : {
+              ...Ne,
+              ...ye
+            }), [Ne, ye]),
+            setVisibility: Ye
           }
-        }(CU, null !== (jU = null === pj || void 0 === pj ? void 0 : pj.player.name) && void 0 !== jU ? jU : null, Wj, fj),
-        Dj = (0, nU.useCallback)((UU => {
-          Hj("playDays", UU)
-        }), [Hj]),
-        Rj = function(UU) {
+        }(re, null !== (Pe = null === YP || void 0 === YP ? void 0 : YP.player.name) && void 0 !== Pe ? Pe : null, hP, XP),
+        FP = (0, Me.useCallback)((ee => {
+          VP("playDays", ee)
+        }), [VP]),
+        SP = function(ee) {
           const {
-            userContext: jU,
-            isUserContextUpdating: eU
-          } = (0, aU.b)(), nU = (0, bj.f)({
-            enabled: UU && !eU
+            userContext: Pe,
+            isUserContextUpdating: Ne
+          } = (0, ue.d)(), Me = (0, IP.i)({
+            enabled: ee && !Ne
           });
-          return UU && null !== nU ? jU.isLoggedIn() ? nU.length > 0 ? "quiet" : yj.featureFlags.useLogin ? "quietSignOutOnly" : null : nU.length > 0 ? "prominent" : null : null
-        }(uj),
+          return ee && null !== Me ? Pe.isLoggedIn() ? Me.length > 0 ? "quiet" : TP.featureFlags.useLogin ? "quietSignOutOnly" : null : Me.length > 0 ? "prominent" : null : null
+        }(xP),
         {
-          isEditingName: Lj,
-          startEditingName: cj,
-          stopEditingName: Nj,
-          onOwnNameChanged: Xj
-        } = function(UU, jU, eU, FU) {
-          const pU = (0, LU.useNavigatePreserveSearch)(),
-            [KU, TU] = (0, nU.useState)(!1),
-            wU = (0, nU.useRef)(null);
-          return (0, nU.useEffect)((() => {
-            TU(!1)
-          }), [UU]), {
-            isEditingName: KU,
-            startEditingName: (0, nU.useCallback)((UU => {
-              wU.current = UU, TU(!0)
+          isEditingName: ZP,
+          startEditingName: KP,
+          stopEditingName: zP,
+          onOwnNameChanged: WP
+        } = function(ee, Pe, Ne, qe) {
+          const Ye = (0, Ze.useNavigatePreserveSearch)(),
+            [te, le] = (0, Me.useState)(!1),
+            se = (0, Me.useRef)(null);
+          return (0, Me.useEffect)((() => {
+            le(!1)
+          }), [ee]), {
+            isEditingName: te,
+            startEditingName: (0, Me.useCallback)((ee => {
+              se.current = ee, le(!0)
             }), []),
-            stopEditingName: (0, nU.useCallback)((() => {
-              TU(!1)
+            stopEditingName: (0, Me.useCallback)((() => {
+              le(!1)
             }), []),
-            onOwnNameChanged: (0, nU.useCallback)((UU => {
-              var nU;
-              const KU = wU.current;
-              wU.current = null;
-              const qU = null !== KU && (null === (nU = jU.current) || void 0 === nU ? void 0 : nU.player.name) === KU.player.name && jU.current.urlId === KU.urlId;
-              (0, Pj.unstable_batchedUpdates)((() => {
-                TU(!1), qU && KU.urlId && eU((jU => "loaded" !== jU.status || jU.profile.urlId !== KU.urlId ? jU : {
-                  ...jU,
+            onOwnNameChanged: (0, Me.useCallback)((ee => {
+              var Me;
+              const te = se.current;
+              se.current = null;
+              const Qe = null !== te && (null === (Me = Pe.current) || void 0 === Me ? void 0 : Me.player.name) === te.player.name && Pe.current.urlId === te.urlId;
+              (0, aP.unstable_batchedUpdates)((() => {
+                le(!1), Qe && te.urlId && Ne((Pe => "loaded" !== Pe.status || Pe.profile.urlId !== te.urlId ? Pe : {
+                  ...Pe,
                   profile: {
-                    ...jU.profile,
+                    ...Pe.profile,
                     player: {
-                      ...jU.profile.player,
-                      name: UU
+                      ...Pe.profile.player,
+                      name: ee
                     }
                   }
                 }))
-              })), qU && (KU.urlId ? FU() : pU((0, OU.d)({
-                name: UU
+              })), Qe && (te.urlId ? qe() : Ye((0, ye.j)({
+                name: ee
               }), {
                 replace: !0
               }))
-            }), [FU, jU, eU])
+            }), [qe, Pe, Ne])
           }
-        }(yU, sU, jj, Jj);
-      ! function(UU, jU, eU, FU, pU) {
-        const KU = (0, LU.useNavigatePreserveSearch)(),
-          TU = (0, nU.useRef)(null);
-        (0, nU.useEffect)((() => {
-          if (pU || !UU) return;
-          if (jU) return void(TU.current = {
-            playerKey: eU,
-            userContext: FU
+        }(Te, fe, PP, mP);
+      ! function(ee, Pe, Ne, qe, Ye) {
+        const te = (0, Ze.useNavigatePreserveSearch)(),
+          le = (0, Me.useRef)(null);
+        (0, Me.useEffect)((() => {
+          if (Ye || !ee) return;
+          if (Pe) return void(le.current = {
+            playerKey: Ne,
+            userContext: qe
           });
-          const nU = TU.current;
-          if (TU.current = null, (null === nU || void 0 === nU ? void 0 : nU.playerKey) !== eU || nU.userContext === FU) return;
-          const wU = FU.getPlayerName();
-          wU ? KU((0, OU.d)({
-            name: wU
+          const Me = le.current;
+          if (le.current = null, (null === Me || void 0 === Me ? void 0 : Me.playerKey) !== Ne || Me.userContext === qe) return;
+          const se = qe.getPlayerName();
+          se ? te((0, ye.j)({
+            name: se
           }), {
             replace: !0
-          }) : (0, LU.navigateToHomePage)()
-        }), [pU, UU, jU, eU, FU])
-      }(pj, uj, yU, CU, mU), (0, ij.c)((() => {
-        Lj ? Nj() : Fj()
-      })), (0, bU.i)(uj ? pj : null, CU, Jj);
-      const oj = function(UU, jU, eU) {
-        const FU = (0, nU.useCallback)((() => {
-          var UU;
-          const nU = jU.current;
-          return !(!nU || null === (UU = eU.current) || void 0 === UU || !UU.isReady()) && (eU.current.setAllCosmetics(nU.player.cosmetics), !0)
-        }), [jU, eU]);
-        return (0, nU.useEffect)((() => {
-          if (!UU) return;
-          let jU, eU = !1;
-          const nU = () => {
-            eU || FU() || (jU = setTimeout(nU, 100))
+          }) : (0, Ze.navigateToHomePage)()
+        }), [Ye, ee, Pe, Ne, qe])
+      }(YP, xP, Te, re, Be), (0, oP.c)((() => {
+        ZP ? zP() : qP()
+      })), (0, Ie.k)(xP ? YP : null, re, mP);
+      const kP = function(ee, Pe, Ne) {
+        const qe = (0, Me.useCallback)((() => {
+          var ee;
+          const Me = Pe.current;
+          return !(!Me || null === (ee = Ne.current) || void 0 === ee || !ee.isReady()) && (Ne.current.setAllCosmetics(Me.player.cosmetics), !0)
+        }), [Pe, Ne]);
+        return (0, Me.useEffect)((() => {
+          if (!ee) return;
+          let Pe, Ne = !1;
+          const Me = () => {
+            Ne || qe() || (Pe = setTimeout(Me, 100))
           };
-          return nU(), () => {
-            eU = !0, clearTimeout(jU)
+          return Me(), () => {
+            Ne = !0, clearTimeout(Pe)
           }
-        }), [UU, FU]), FU
-      }(pj, sU, kU);
-      return (0, rU.jsxs)("div", {
-        className: EU()("PlayerProfile", {
-          PlayerProfilePortrait: BU
+        }), [ee, qe]), qe
+      }(YP, fe, Ce);
+      return (0, pe.jsxs)("div", {
+        className: De()("PlayerProfile", {
+          PlayerProfilePortrait: Je
         }),
-        children: [Kj && (0, rU.jsx)(KU.d, {
-          meta: Kj
-        }), (0, rU.jsxs)("div", {
+        children: [tP && (0, pe.jsx)(te.b, {
+          meta: tP
+        }), (0, pe.jsxs)("div", {
           className: "PlayerProfileBackgroundContainer",
-          children: [qj && (0, rU.jsx)(qj, {}), !qj && (0, rU.jsx)("div", {
+          children: [QP && (0, pe.jsx)(QP, {}), !QP && (0, pe.jsx)("div", {
             className: "PlayerProfileBackground",
             style: {
-              backgroundImage: `url(${dU.current})`
+              backgroundImage: `url(${be.current})`
             }
           })]
-        }), (0, rU.jsxs)("div", {
+        }), (0, pe.jsxs)("div", {
           className: "PlayerProfileHeader",
-          children: [(0, rU.jsx)(RU.d, {
-            onClick: Fj,
-            children: oU("general:back")
-          }), pj && !mU && !uj && yj.featureFlags.useSocialFeatures && (0, rU.jsx)("div", {
+          children: [(0, pe.jsx)(Se.b, {
+            onClick: qP,
+            children: ke("general:back")
+          }), YP && !Be && !xP && TP.featureFlags.useSocialFeatures && (0, pe.jsx)("div", {
             className: "PlayerProfileExclusionActions",
-            children: (0, rU.jsx)(Vj.d, {
-              playerName: pj.player.name,
+            children: (0, pe.jsx)(EP.d, {
+              playerName: YP.player.name,
               className: "SmallTextLight"
             })
           })]
-        }), "loading" === Oj.status && (0, rU.jsx)("div", {
+        }), "loading" === yP.status && (0, pe.jsx)("div", {
           className: "PlayerProfileCentredMessage",
-          children: (0, rU.jsx)(DU.e, {})
-        }), ("notFound" === Oj.status || "failed" === Oj.status) && (0, rU.jsx)(YU, {
-          status: Oj.status,
-          shownName: null !== IU && void 0 !== IU ? IU : ZU,
+          children: (0, pe.jsx)(Fe.b, {})
+        }), ("notFound" === yP.status || "failed" === yP.status) && (0, pe.jsx)(Ae, {
+          status: yP.status,
+          shownName: null !== ne && void 0 !== ne ? ne : ve,
           onRetry: () => {
-            nj((UU => UU + 1))
+            MP((ee => ee + 1))
           }
-        }), pj && (0, rU.jsxs)("div", {
-          className: EU()("PlayerProfileContent", {
-            PlayerProfileContentTopAligned: null !== Ue
+        }), YP && (0, pe.jsxs)("div", {
+          className: De()("PlayerProfileContent", {
+            PlayerProfileContentTopAligned: null !== eN
           }),
-          children: [(0, rU.jsxs)("div", {
+          children: [(0, pe.jsxs)("div", {
             className: "PlayerProfileLeft",
-            children: [uj && (0, rU.jsx)(Qj, {
-              profile: pj,
-              isEditing: Lj,
+            children: [xP && (0, pe.jsx)(GP, {
+              profile: YP,
+              isEditing: ZP,
               onEdit: () => {
-                cj(pj)
+                KP(YP)
               },
-              onClose: Nj,
-              onRenamed: Xj
-            }), !uj && (0, rU.jsx)("div", {
+              onClose: zP,
+              onRenamed: WP
+            }), !xP && (0, pe.jsx)("div", {
               className: "PlayerProfileName FullyFancyText",
-              children: (0, rU.jsx)(zU.c, {
-                text: (0, tU.m)(pj.player.ranks, pj.player.name, pj.player.nameColour),
-                friendBadgeFor: Aj ? pj.player.name : void 0
+              children: (0, pe.jsx)(He.b, {
+                text: (0, de.l)(YP.player.ranks, YP.player.name, YP.player.nameColour),
+                friendBadgeFor: RP ? YP.player.name : void 0
               })
-            }), (0, rU.jsx)("div", {
-              className: EU()("PlayerProfileModel", {
-                PlayerProfileModelWide: "back_none" !== (null !== (eU = pj.player.cosmetics.back) && void 0 !== eU ? eU : "back_none")
+            }), (0, pe.jsx)("div", {
+              className: De()("PlayerProfileModel", {
+                PlayerProfileModelWide: "back_none" !== (null !== (Ne = YP.player.cosmetics.back) && void 0 !== Ne ? Ne : "back_none")
               }),
-              children: (0, rU.jsx)(SU.b, {
-                ref: kU,
-                loadingOutfit: pj.player.cosmetics,
+              children: (0, pe.jsx)(je.d, {
+                ref: Ce,
+                loadingOutfit: YP.player.cosmetics,
                 onReady: () => {
-                  oj()
+                  kP()
                 }
               })
-            }), uj && (0, rU.jsx)(sj, {
-              previewRef: kU,
+            }), xP && (0, pe.jsx)(fP, {
+              previewRef: Ce,
               onClosed: () => {
-                Jj()
+                mP()
               }
             })]
-          }), (0, rU.jsxs)("div", {
+          }), (0, pe.jsxs)("div", {
             className: "PlayerProfileRight",
-            children: ["prominent" === Rj && (0, rU.jsx)(vj, {
+            children: ["prominent" === SP && (0, pe.jsx)(cP, {
               mode: "prominent"
-            }), (0, rU.jsx)(VU, {
-              profile: pj
-            }), (0, rU.jsx)(wj, {
-              profileTags: pj.profileTags
-            }), uj && (0, rU.jsx)(Zj, {}), void 0 !== pj.playDays && (0, rU.jsx)(PU, {
-              playDays: pj.playDays,
-              hidden: !0 === pj.playDaysHidden,
-              extraPlayedDay: uj && void 0 !== pj.playDaysVisibility ? (0, Gj.g)(pj.player.name) : null,
-              visibility: null !== (HU = null === tj || void 0 === tj ? void 0 : tj.playDays) && void 0 !== HU ? HU : null,
-              onVisibilityChange: Dj,
-              userContext: CU,
-              ownStreak: uj ? pj : null,
-              streakSaveWaitMs: uj && null !== (NU = pj.streakSaveWaitMs) && void 0 !== NU ? NU : 0,
-              lastInGameDays: uj ? (0, Gj.e)(pj.player.name) : null,
-              onStreakSaved: Jj
-            }, pj.player.name), Ue && (0, rU.jsx)(nU.Suspense, {
+            }), (0, pe.jsx)(Ee, {
+              profile: YP
+            }), (0, pe.jsx)(sP, {
+              profileTags: YP.profileTags
+            }), xP && (0, pe.jsx)(vP, {}), void 0 !== YP.playDays && (0, pe.jsx)(ae, {
+              playDays: YP.playDays,
+              hidden: !0 === YP.playDaysHidden,
+              extraPlayedDay: xP && void 0 !== YP.playDaysVisibility ? (0, UP.e)(YP.player.name) : null,
+              visibility: null !== (Ve = null === dP || void 0 === dP ? void 0 : dP.playDays) && void 0 !== Ve ? Ve : null,
+              onVisibilityChange: FP,
+              userContext: re,
+              ownStreak: xP ? YP : null,
+              streakSaveWaitMs: xP && null !== (ze = YP.streakSaveWaitMs) && void 0 !== ze ? ze : 0,
+              lastInGameDays: xP ? (0, UP.d)(YP.player.name) : null,
+              onStreakSaved: mP
+            }, YP.player.name), eN && (0, pe.jsx)(Me.Suspense, {
               fallback: null,
-              children: (0, rU.jsx)(Ue, {
-                player: pj.player,
-                isOwnProfile: uj
+              children: (0, pe.jsx)(eN, {
+                player: YP.player,
+                isOwnProfile: xP
               })
-            }), (pj.socialLinks.length > 0 || lj) && (0, rU.jsx)(gU.b, {
-              socialLinks: pj.socialLinks,
-              editable: lj,
-              userContext: CU,
-              onLinksUpdated: Jj
-            }), (0, rU.jsx)(iU, {
-              releasedGames: pj.releasedGames
-            }), aj.feed && (0, rU.jsx)(nU.Suspense, {
+            }), (YP.socialLinks.length > 0 || LP) && (0, pe.jsx)(ge.b, {
+              socialLinks: YP.socialLinks,
+              editable: LP,
+              userContext: re,
+              onLinksUpdated: mP
+            }), (0, pe.jsx)(oe, {
+              releasedGames: YP.releasedGames
+            }), uP.feed && (0, pe.jsx)(Me.Suspense, {
               fallback: null,
-              children: (0, rU.jsx)(je, {
-                feed: aj.feed
+              children: (0, pe.jsx)(PN, {
+                feed: uP.feed
               })
-            }), ("quiet" === Rj || "quietSignOutOnly" === Rj) && (0, rU.jsx)(vj, {
-              mode: Rj
-            }), uj && void 0 !== pj.privacy && null !== tj && (0, rU.jsx)(Sj, {
-              privacy: tj,
-              setVisibility: Hj,
-              feedPrivacy: aj.privacy,
-              setFeedPrivacy: aj.setPrivacy
+            }), ("quiet" === SP || "quietSignOutOnly" === SP) && (0, pe.jsx)(cP, {
+              mode: SP
+            }), xP && void 0 !== YP.privacy && null !== dP && (0, pe.jsx)(jP, {
+              privacy: dP,
+              setVisibility: VP,
+              feedPrivacy: uP.privacy,
+              setFeedPrivacy: uP.setPrivacy
             })]
           })]
         })]
       })
     }
   },
-  39217: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => zU
+  38744: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => He
     });
-    var nU = eU(1406),
-      FU = eU.n(nU),
-      OU = eU(7249),
-      pU = eU(1527),
-      KU = eU(1899),
-      TU = eU(1979),
-      wU = eU(2020),
-      qU = eU(1853),
-      uU = eU(4505),
-      AU = eU(1621),
-      lU = eU(1435);
-    const JU = {
+    var Me = Ne(1373),
+      qe = Ne.n(Me),
+      ye = Ne(7151),
+      Ye = Ne(1535),
+      te = Ne(1874),
+      le = Ne(1974),
+      se = Ne(2006),
+      Qe = Ne(1834),
+      xe = Ne(4421),
+      Re = Ne(1623),
+      Le = Ne(1411);
+    const me = {
       youtube: {
         icon: "youtube",
         color: "#FF0033",
@@ -1644,514 +1644,514 @@ export const modules = {
       }
     };
 
-    function WU(UU) {
+    function he(ee) {
       let {
-        platform: jU
-      } = UU;
-      const eU = "youtube" === jU;
-      return (0, lU.jsxs)("span", {
-        className: FU()("PlayerProfileSocialLinkIcon", {
-          PlayerProfileSocialLinkIconYoutube: eU
+        platform: Pe
+      } = ee;
+      const Ne = "youtube" === Pe;
+      return (0, Le.jsxs)("span", {
+        className: qe()("PlayerProfileSocialLinkIcon", {
+          PlayerProfileSocialLinkIconYoutube: Ne
         }),
-        children: [eU && (0, lU.jsx)(uU.b, {
+        children: [Ne && (0, Le.jsx)(xe.c, {
           variant: "white"
-        }), !eU && (0, lU.jsx)(KU.c, {
-          name: JU[jU].icon,
+        }), !Ne && (0, Le.jsx)(te.b, {
+          name: me[Pe].icon,
           kit: "brands"
         })]
       })
     }
 
-    function aU(UU) {
+    function ue(ee) {
       let {
-        platform: jU,
-        link: eU,
-        editable: nU,
-        userContext: FU,
-        onLinksUpdated: uU
-      } = UU;
+        platform: Pe,
+        link: Ne,
+        editable: Me,
+        userContext: qe,
+        onLinksUpdated: xe
+      } = ee;
       const {
-        t: aU
-      } = (0, pU.P)(), zU = JU[jU];
-      if (!eU && !nU) return null;
+        t: ue
+      } = (0, Ye.D)(), He = me[Pe];
+      if (!Ne && !Me) return null;
 
-      function fU() {
-        var UU;
-        if (!FU || !uU) return;
-        qU.NotificationProvider.showInputPopup({
+      function Xe() {
+        var ee;
+        if (!qe || !xe) return;
+        Qe.NotificationProvider.showInputPopup({
           title: "homePage:profileSocialLinkEditTitle",
           textOpts: {
             title: {
-              platform: zU.name
+              platform: He.name
             }
           },
-          prefixText: OU.u[jU],
+          prefixText: ye.w[Pe],
           placeholderText: "playBloxd",
-          initialValue: null !== (UU = null === eU || void 0 === eU ? void 0 : eU.handle) && void 0 !== UU ? UU : "",
+          initialValue: null !== (ee = null === Ne || void 0 === Ne ? void 0 : Ne.handle) && void 0 !== ee ? ee : "",
           maxLength: 30,
           submitText: "general:save",
-          secondaryButtonText: eU ? "general:remove" : void 0
-        }).getResult().then((async UU => {
-          if ("notificationTornDown" !== UU && null !== UU) try {
-            "submit" === UU.type ? await wU.e.setSocialLink(FU, jU, UU.value) : await wU.e.clearSocialLink(FU, jU), uU()
-          } catch (eU) {
-            console.error("Failed to update social link", eU), qU.NotificationProvider.showAlertPopup({
-              title: eU.errorMessageForUser,
+          secondaryButtonText: Ne ? "general:remove" : void 0
+        }).getResult().then((async ee => {
+          if ("notificationTornDown" !== ee && null !== ee) try {
+            "submit" === ee.type ? await se.c.setSocialLink(qe, Pe, ee.value) : await se.c.clearSocialLink(qe, Pe), xe()
+          } catch (Ne) {
+            console.error("Failed to update social link", Ne), Qe.NotificationProvider.showAlertPopup({
+              title: Ne.errorMessageForUser,
               confirmText: "general:ok"
             })
           }
         }))
       }
-      if (eU) {
-        const UU = `@${eU.handle}`;
-        return (0, lU.jsxs)(AU.c, {
+      if (Ne) {
+        const ee = `@${Ne.handle}`;
+        return (0, Le.jsxs)(Re.e, {
           as: "a",
           level: 3,
           interactive: !0,
           className: "PlayerProfileSocialLink",
           style: {
-            "--boxBackground": zU.color
+            "--boxBackground": He.color
           },
-          href: eU.profileUrl,
+          href: Ne.profileUrl,
           target: "_blank",
           rel: "noopener noreferrer",
-          children: [(0, lU.jsxs)("div", {
+          children: [(0, Le.jsxs)("div", {
             className: "PlayerProfileSocialLinkMain",
-            children: [(0, lU.jsx)(WU, {
-              platform: jU
-            }), (0, lU.jsx)("span", {
+            children: [(0, Le.jsx)(he, {
+              platform: Pe
+            }), (0, Le.jsx)("span", {
               className: "PlayerProfileSocialLinkText",
-              children: (0, lU.jsx)("span", {
+              children: (0, Le.jsx)("span", {
                 className: "PlayerProfileSocialLinkName SmallTextBold",
-                children: UU
+                children: ee
               })
             })]
-          }), nU && (0, lU.jsx)(AU.c, {
+          }), Me && (0, Le.jsx)(Re.e, {
             as: "button",
             level: 3,
             type: "button",
             className: "PlayerProfileSocialLinkEditButton",
-            ...(0, TU.jb)({
+            ...(0, le.jb)({
               stopPropagation: !0
             }),
-            onClick: UU => {
-              UU.stopPropagation(), UU.preventDefault(), fU()
+            onClick: ee => {
+              ee.stopPropagation(), ee.preventDefault(), Xe()
             },
-            children: (0, lU.jsx)(KU.c, {
+            children: (0, Le.jsx)(te.b, {
               name: "pen-to-square"
             })
-          }), !nU && (0, lU.jsx)("span", {
+          }), !Me && (0, Le.jsx)("span", {
             className: "PlayerProfileSocialLinkArrow",
-            children: (0, lU.jsx)(KU.c, {
+            children: (0, Le.jsx)(te.b, {
               name: "arrow-up-right-from-square"
             })
           })]
         })
       }
-      return (0, lU.jsxs)(AU.c, {
+      return (0, Le.jsxs)(Re.e, {
         as: "button",
         level: 3,
         interactive: !0,
         type: "button",
         className: "PlayerProfileSocialLink PlayerProfileSocialLinkUnlinked",
         style: {
-          "--boxBackground": zU.color
+          "--boxBackground": He.color
         },
-        ...(0, TU.jb)(),
+        ...(0, le.jb)(),
         onClick: () => {
-          fU()
+          Xe()
         },
-        children: [(0, lU.jsx)(WU, {
-          platform: jU
-        }), (0, lU.jsxs)("span", {
+        children: [(0, Le.jsx)(he, {
+          platform: Pe
+        }), (0, Le.jsxs)("span", {
           className: "PlayerProfileSocialLinkText",
-          children: [(0, lU.jsx)("span", {
+          children: [(0, Le.jsx)("span", {
             className: "PlayerProfileSocialLinkName SmallTextBold",
-            children: zU.name
-          }), (0, lU.jsx)("span", {
+            children: He.name
+          }), (0, Le.jsx)("span", {
             className: "PlayerProfileSocialLinkCount SmallTextLight",
-            children: aU("homePage:profileSocialLinkAdd")
+            children: ue("homePage:profileSocialLinkAdd")
           })]
-        }), (0, lU.jsx)(AU.c, {
+        }), (0, Le.jsx)(Re.e, {
           as: "span",
           level: 3,
           className: "PlayerProfileSocialLinkEditButton",
-          children: (0, lU.jsx)(KU.c, {
+          children: (0, Le.jsx)(te.b, {
             name: "pen-to-square"
           })
         })]
       })
     }
 
-    function zU(UU) {
+    function He(ee) {
       let {
-        socialLinks: jU,
-        editable: eU = !1,
-        userContext: nU,
-        onLinksUpdated: FU
-      } = UU;
-      if (!eU && 0 === jU.length) return null;
-      const pU = new Map(jU.map((UU => [UU.platform, UU]))),
-        KU = eU ? OU.r : jU.map((UU => UU.platform));
-      return (0, lU.jsx)("div", {
+        socialLinks: Pe,
+        editable: Ne = !1,
+        userContext: Me,
+        onLinksUpdated: qe
+      } = ee;
+      if (!Ne && 0 === Pe.length) return null;
+      const Ye = new Map(Pe.map((ee => [ee.platform, ee]))),
+        te = Ne ? ye.s : Pe.map((ee => ee.platform));
+      return (0, Le.jsx)("div", {
         className: "PlayerProfileSocialLinks",
-        children: (0, lU.jsx)("div", {
+        children: (0, Le.jsx)("div", {
           className: "PlayerProfileSocialLinksList",
-          children: KU.map((UU => (0, lU.jsx)(aU, {
-            platform: UU,
-            link: pU.get(UU),
-            editable: eU,
-            userContext: nU,
-            onLinksUpdated: FU
-          }, UU)))
+          children: te.map((ee => (0, Le.jsx)(ue, {
+            platform: ee,
+            link: Ye.get(ee),
+            editable: Ne,
+            userContext: Me,
+            onLinksUpdated: qe
+          }, ee)))
         })
       })
     }
   },
-  10311: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => pU,
-      f: () => KU,
-      i: () => wU
+  10129: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Ye,
+      f: () => te,
+      j: () => se
     });
-    var nU = eU(70),
-      FU = eU(2020),
-      OU = eU(10318);
+    var Me = Ne(64),
+      qe = Ne(2006),
+      ye = Ne(10131);
 
-    function pU() {
-      return eU.e(188).then((() => eU(44073)))
+    function Ye() {
+      return Ne.e(188).then((() => Ne(43600)))
     }
-    const KU = "own";
+    const te = "own";
 
-    function TU(UU, jU, eU) {
-      return FU.e.setFriendsFeedPrivacy(UU, jU, eU)
+    function le(ee, Pe, Ne) {
+      return qe.c.setFriendsFeedPrivacy(ee, Pe, Ne)
     }
 
-    function wU(UU, jU) {
-      var eU;
-      const [wU, qU] = (0, nU.useState)(null), [uU, AU] = (0, nU.useState)(null), lU = (0, nU.useRef)({
-        userContext: UU,
-        target: jU
+    function se(ee, Pe) {
+      var Ne;
+      const [se, Qe] = (0, Me.useState)(null), [xe, Re] = (0, Me.useState)(null), Le = (0, Me.useRef)({
+        userContext: ee,
+        target: Pe
       });
-      lU.current = {
-        userContext: UU,
-        target: jU
+      Le.current = {
+        userContext: ee,
+        target: Pe
       };
-      const JU = (0, nU.useRef)(0),
-        WU = (0, nU.useCallback)(((UU, jU) => {
-          const eU = () => lU.current.userContext === UU && lU.current.target === jU;
-          if (!eU()) return Promise.resolve(!1);
-          const nU = ++JU.current;
-          return AU(null), FU.e.getFriendsFeed(UU, jU === KU ? null : jU).then((FU => {
-            if (nU !== JU.current || !eU()) return !1;
-            const OU = null === FU.ffEntries ? null : {
-              entries: FU.ffEntries,
-              players: FU.ffPlayers,
-              isOwn: jU === KU,
-              viewerName: UU.getPlayerName(),
+      const me = (0, Me.useRef)(0),
+        he = (0, Me.useCallback)(((ee, Pe) => {
+          const Ne = () => Le.current.userContext === ee && Le.current.target === Pe;
+          if (!Ne()) return Promise.resolve(!1);
+          const Me = ++me.current;
+          return Re(null), qe.c.getFriendsFeed(ee, Pe === te ? null : Pe).then((qe => {
+            if (Me !== me.current || !Ne()) return !1;
+            const ye = null === qe.ffEntries ? null : {
+              entries: qe.ffEntries,
+              players: qe.ffPlayers,
+              isOwn: Pe === te,
+              viewerName: ee.getPlayerName(),
               fetchedAt: Date.now()
             };
-            return qU({
-              userContext: UU,
-              target: jU,
-              feed: OU,
-              privacy: FU.ffPrivacy
-            }), AU(null), !0
-          }), (FU => (console.error("Failed to get the friends feed", FU), nU === JU.current && eU() && AU({
-            userContext: UU,
-            target: jU
+            return Qe({
+              userContext: ee,
+              target: Pe,
+              feed: ye,
+              privacy: qe.ffPrivacy
+            }), Re(null), !0
+          }), (qe => (console.error("Failed to get the friends feed", qe), Me === me.current && Ne() && Re({
+            userContext: ee,
+            target: Pe
           }), !1)))
         }), []),
-        aU = (0, nU.useCallback)((() => {
-          JU.current++
+        ue = (0, Me.useCallback)((() => {
+          me.current++
         }), []),
-        zU = (0, nU.useCallback)((() => null === jU ? Promise.resolve(!1) : WU(UU, jU)), [UU, jU, WU]),
+        He = (0, Me.useCallback)((() => null === Pe ? Promise.resolve(!1) : he(ee, Pe)), [ee, Pe, he]),
         {
-          picks: fU,
-          setPick: tU
-        } = (0, OU.d)(UU, jU, TU, zU, "Failed to set friends feed privacy");
-      (0, nU.useEffect)((() => {
-        if (null !== jU) return pU(), WU(UU, jU), aU
-      }), [UU, jU, WU, aU]);
-      const HU = (null === wU || void 0 === wU ? void 0 : wU.target) === jU && wU.userContext === UU ? wU : null,
-        DU = (0, nU.useMemo)((() => null !== HU && void 0 !== HU && HU.privacy ? {
-          ...HU.privacy,
-          ...fU
-        } : null), [HU, fU]);
-      let RU = "waiting";
-      return HU ? RU = "answered" : (null === uU || void 0 === uU ? void 0 : uU.target) === jU && uU.userContext === UU && (RU = "failed"), {
-        feed: null !== (eU = null === HU || void 0 === HU ? void 0 : HU.feed) && void 0 !== eU ? eU : null,
-        privacy: DU,
-        answer: RU,
-        setPrivacy: tU,
-        refetch: zU
+          picks: Xe,
+          setPick: de
+        } = (0, ye.e)(ee, Pe, le, He, "Failed to set friends feed privacy");
+      (0, Me.useEffect)((() => {
+        if (null !== Pe) return Ye(), he(ee, Pe), ue
+      }), [ee, Pe, he, ue]);
+      const Ve = (null === se || void 0 === se ? void 0 : se.target) === Pe && se.userContext === ee ? se : null,
+        Fe = (0, Me.useMemo)((() => null !== Ve && void 0 !== Ve && Ve.privacy ? {
+          ...Ve.privacy,
+          ...Xe
+        } : null), [Ve, Xe]);
+      let Se = "waiting";
+      return Ve ? Se = "answered" : (null === xe || void 0 === xe ? void 0 : xe.target) === Pe && xe.userContext === ee && (Se = "failed"), {
+        feed: null !== (Ne = null === Ve || void 0 === Ve ? void 0 : Ve.feed) && void 0 !== Ne ? Ne : null,
+        privacy: Fe,
+        answer: Se,
+        setPrivacy: de,
+        refetch: He
       }
     }
   },
-  10318: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => pU
+  10131: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Ye
     });
-    var nU = eU(70),
-      FU = eU(1853);
+    var Me = Ne(64),
+      qe = Ne(1834);
 
-    function OU(UU, jU, eU) {
-      const nU = {
-        ...UU
+    function ye(ee, Pe, Ne) {
+      const Me = {
+        ...ee
       };
-      return nU[jU] = eU, nU
+      return Me[Pe] = Ne, Me
     }
 
-    function pU(UU, jU, eU, pU, KU) {
-      const [TU, wU] = (0, nU.useState)(null), [qU, uU] = (0, nU.useState)(jU);
-      qU !== jU && (uU(jU), wU(null));
-      const AU = (0, nU.useRef)({}),
-        lU = (0, nU.useRef)(0),
-        JU = (0, nU.useRef)(null),
-        WU = (0, nU.useRef)({}),
-        aU = (0, nU.useRef)(!0);
-      (0, nU.useEffect)((() => (aU.current = !0, () => {
-        aU.current = !1
+    function Ye(ee, Pe, Ne, Ye, te) {
+      const [le, se] = (0, Me.useState)(null), [Qe, xe] = (0, Me.useState)(Pe);
+      Qe !== Pe && (xe(Pe), se(null));
+      const Re = (0, Me.useRef)({}),
+        Le = (0, Me.useRef)(0),
+        me = (0, Me.useRef)(null),
+        he = (0, Me.useRef)({}),
+        ue = (0, Me.useRef)(!0);
+      (0, Me.useEffect)((() => (ue.current = !0, () => {
+        ue.current = !1
       })), []);
-      const zU = (0, nU.useCallback)(((UU, jU, eU) => {
-          wU((nU => {
-            const FU = (null === nU || void 0 === nU ? void 0 : nU.userContext) === UU ? nU.bySection : {};
+      const He = (0, Me.useCallback)(((ee, Pe, Ne) => {
+          se((Me => {
+            const qe = (null === Me || void 0 === Me ? void 0 : Me.userContext) === ee ? Me.bySection : {};
             return {
-              userContext: UU,
-              bySection: OU(FU, jU, eU)
+              userContext: ee,
+              bySection: ye(qe, Pe, Ne)
             }
           }))
         }), []),
-        fU = (0, nU.useCallback)(((jU, nU) => {
-          var TU;
-          const wU = ++lU.current;
-          AU.current[jU] = wU, zU(UU, jU, nU);
-          const qU = () => AU.current[jU] === wU;
-          WU.current[jU] = (null !== (TU = WU.current[jU]) && void 0 !== TU ? TU : Promise.resolve()).then((() => eU(UU, jU, nU))).then((() => {
-            var eU;
-            const FU = (null === (eU = JU.current) || void 0 === eU ? void 0 : eU.userContext) === UU ? JU.current.bySection : {};
-            JU.current = {
-              userContext: UU,
-              bySection: OU(FU, jU, nU)
-            }, qU() && pU(jU)
-          }), (eU => {
-            if (console.error(KU, jU, eU), qU()) {
-              if (aU.current) {
-                zU(UU, jU, (() => {
-                  var eU;
-                  return (null === (eU = JU.current) || void 0 === eU ? void 0 : eU.userContext) === UU ? JU.current.bySection[jU] : void 0
+        Xe = (0, Me.useCallback)(((Pe, Me) => {
+          var le;
+          const se = ++Le.current;
+          Re.current[Pe] = se, He(ee, Pe, Me);
+          const Qe = () => Re.current[Pe] === se;
+          he.current[Pe] = (null !== (le = he.current[Pe]) && void 0 !== le ? le : Promise.resolve()).then((() => Ne(ee, Pe, Me))).then((() => {
+            var Ne;
+            const qe = (null === (Ne = me.current) || void 0 === Ne ? void 0 : Ne.userContext) === ee ? me.current.bySection : {};
+            me.current = {
+              userContext: ee,
+              bySection: ye(qe, Pe, Me)
+            }, Qe() && Ye(Pe)
+          }), (Ne => {
+            if (console.error(te, Pe, Ne), Qe()) {
+              if (ue.current) {
+                He(ee, Pe, (() => {
+                  var Ne;
+                  return (null === (Ne = me.current) || void 0 === Ne ? void 0 : Ne.userContext) === ee ? me.current.bySection[Pe] : void 0
                 })());
-                const nU = null === eU || void 0 === eU ? void 0 : eU.errorMessageForUser;
-                FU.NotificationProvider.showAlertPopup({
-                  title: null !== nU && void 0 !== nU ? nU : "general:error",
+                const Me = null === Ne || void 0 === Ne ? void 0 : Ne.errorMessageForUser;
+                qe.NotificationProvider.showAlertPopup({
+                  title: null !== Me && void 0 !== Me ? Me : "general:error",
                   confirmText: "general:ok"
                 })
               }
-              pU(jU).then((eU => {
-                eU && aU.current && qU() && zU(UU, jU, void 0)
+              Ye(Pe).then((Ne => {
+                Ne && ue.current && Qe() && He(ee, Pe, void 0)
               }))
             }
           }))
-        }), [UU, eU, pU, KU, zU]);
+        }), [ee, Ne, Ye, te, He]);
       return {
-        picks: (0, nU.useMemo)((() => {
-          const jU = {},
-            eU = (null === TU || void 0 === TU ? void 0 : TU.userContext) === UU ? TU.bySection : {};
-          for (const UU of Object.keys(eU)) {
-            const nU = eU[UU];
-            void 0 !== nU && (jU[UU] = nU)
+        picks: (0, Me.useMemo)((() => {
+          const Pe = {},
+            Ne = (null === le || void 0 === le ? void 0 : le.userContext) === ee ? le.bySection : {};
+          for (const ee of Object.keys(Ne)) {
+            const Me = Ne[ee];
+            void 0 !== Me && (Pe[ee] = Me)
           }
-          return jU
-        }), [TU, UU]),
-        setPick: fU
+          return Pe
+        }), [le, ee]),
+        setPick: Xe
       }
     }
   },
-  10208: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => KU
+  10010: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => te
     });
-    var nU = eU(70),
-      FU = eU(2051),
-      OU = eU(2690),
-      pU = eU(1414);
+    var Me = Ne(64),
+      qe = Ne(2034),
+      ye = Ne(2640),
+      Ye = Ne(1381);
 
-    function KU() {
-      const UU = (0, FU.u)();
-      (0, nU.useEffect)((() => {
-        OU.gameBridge.send("leaveGame", {
+    function te() {
+      const ee = (0, qe.s)();
+      (0, Me.useEffect)((() => {
+        ye.gameBridge.send("leaveGame", {
           reloadPath: null
-        }), pU.d.close({
+        }), Ye.h.close({
           gameState: "landingPage"
         })
-      }), [UU.key])
+      }), [ee.key])
     }
   },
-  39551: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => KU,
-      g: () => pU
+  39067: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => te,
+      f: () => Ye
     });
-    var nU = eU(2690),
-      FU = eU(2020);
-    const OU = new class {
+    var Me = Ne(2640),
+      qe = Ne(2006);
+    const ye = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1, this.inFlight = Promise.resolve(!0), this.sendsInFlight = 0, this.heldWaiters = []
       }
-      save(UU, jU) {
-        UU !== this.userContext && this.sendHeld(), this.userContext = UU;
-        for (const [nU, FU] of jU) this.pending.set(nU, FU);
+      save(ee, Pe) {
+        ee !== this.userContext && this.sendHeld(), this.userContext = ee;
+        for (const [Me, qe] of Pe) this.pending.set(Me, qe);
         if (null !== this.timer) return;
-        const eU = this.lastSentAt + 1100 - Date.now();
-        eU <= 0 ? this.send(UU) : (this.timer = setTimeout((() => {
+        const Ne = this.lastSentAt + 1100 - Date.now();
+        Ne <= 0 ? this.send(ee) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), eU), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), Ne), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(UU) {
-        const jU = Array.from(this.pending, (UU => {
-          let [jU, eU] = UU;
+      send(ee) {
+        const Pe = Array.from(this.pending, (ee => {
+          let [Pe, Ne] = ee;
           return {
-            Zj: jU,
-            rj: eU
+            KN: Pe,
+            zN: Ne
           }
         }));
         this.pending.clear(), this.lastSentAt = Date.now();
-        const eU = this.heldWaiters;
+        const Ne = this.heldWaiters;
         this.heldWaiters = [];
-        const nU = FU.e.updateCosmetics(UU, jU).then((() => !0), (UU => (console.error("Failed to update cosmetics", UU), !1))),
-          OU = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
-        this.sendsInFlight++, this.inFlight = Promise.all([OU, nU]).then((UU => {
-          let [jU, eU] = UU;
-          return this.sendsInFlight--, jU && eU
-        })), this.inFlight.then((UU => {
-          for (const jU of eU) jU(UU)
+        const Me = qe.c.updateCosmetics(ee, Pe).then((() => !0), (ee => (console.error("Failed to update cosmetics", ee), !1))),
+          ye = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
+        this.sendsInFlight++, this.inFlight = Promise.all([ye, Me]).then((ee => {
+          let [Pe, Ne] = ee;
+          return this.sendsInFlight--, Pe && Ne
+        })), this.inFlight.then((ee => {
+          for (const Pe of Ne) Pe(ee)
         }))
       }
       whenSaved() {
-        return null === this.timer ? this.inFlight : new Promise((UU => {
-          this.heldWaiters.push(UU)
+        return null === this.timer ? this.inFlight : new Promise((ee => {
+          this.heldWaiters.push(ee)
         }))
       }
     };
 
-    function pU() {
-      return OU.whenSaved()
+    function Ye() {
+      return ye.whenSaved()
     }
 
-    function KU(UU, jU) {
-      for (const [eU, nU] of jU) UU.setPlayerCosmetics(eU, nU);
-      if (null === nU.gameBridge.latest("connectedGame").websocketUrl) OU.save(UU, jU);
+    function te(ee, Pe) {
+      for (const [Ne, Me] of Pe) ee.setPlayerCosmetics(Ne, Me);
+      if (null === Me.gameBridge.latest("connectedGame").websocketUrl) ye.save(ee, Pe);
       else
-        for (const [eU, FU] of jU) nU.gameBridge.send("updateMyCosmetic", {
-          Zj: eU,
-          rj: FU
+        for (const [Ne, qe] of Pe) Me.gameBridge.send("updateMyCosmetic", {
+          KN: Ne,
+          zN: qe
         })
     }
   },
-  39211: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => fU,
-      h: () => wU,
-      k: () => WU,
-      m: () => JU
+  38740: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Xe,
+      g: () => se,
+      j: () => he,
+      m: () => me
     });
-    var nU = eU(769),
-      FU = eU(1609),
-      OU = eU(1538),
-      pU = eU(1475),
-      KU = eU(2418);
-    const TU = {
+    var Me = Ne(742),
+      qe = Ne(1609),
+      ye = Ne(1541),
+      Ye = Ne(1464),
+      te = Ne(2393);
+    const le = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function wU(UU) {
-      return TU[UU]
+    function se(ee) {
+      return le[ee]
     }
 
-    function qU(UU) {
-      return (0, KU.c)(UU) ? "outdated" : UU instanceof nU.e ? 429 === UU.httpCode ? "busy" : "server" : "offline"
+    function Qe(ee) {
+      return (0, te.d)(ee) ? "outdated" : ee instanceof Me.b ? 429 === ee.httpCode ? "busy" : "server" : "offline"
     }
 
-    function uU(UU, jU, eU) {
-      return (0, pU.postJsonWithMetricsCookiesAndJsonResponse)(`${OU.clientSideServerUrls.indexUrl}${jU}`, eU, {
+    function xe(ee, Pe, Ne) {
+      return (0, Ye.postJsonWithMetricsCookiesAndJsonResponse)(`${ye.clientSideServerUrls.indexUrl}${Pe}`, Ne, {
         retries: 3
-      }, UU.getMetricsCookies()).catch((UU => (console.error("Bad response from the server when trying to change name:", jU, UU), {
+      }, ee.getMetricsCookies()).catch((ee => (console.error("Bad response from the server when trying to change name:", Pe, ee), {
         outcome: "failed",
-        failure: qU(UU)
+        failure: Qe(ee)
       })))
     }
 
-    function AU(UU) {
-      return "outcome" in UU && "failed" === UU.outcome
+    function Re(ee) {
+      return "outcome" in ee && "failed" === ee.outcome
     }
 
-    function lU(UU) {
-      return console.error("Error when trying to get with new name from DB", UU), {
+    function Le(ee) {
+      return console.error("Error when trying to get with new name from DB", ee), {
         outcome: "refused",
-        message: UU
+        message: ee
       }
     }
-    async function JU(UU) {
-      const jU = await uU(UU, "/index/name/random", {});
-      return AU(jU) ? jU : "err" in jU ? lU(jU.err) : (UU.setPlayerName(jU.name), {
+    async function me(ee) {
+      const Pe = await xe(ee, "/index/name/random", {});
+      return Re(Pe) ? Pe : "err" in Pe ? Le(Pe.err) : (ee.setPlayerName(Pe.name), {
         outcome: "changed",
-        name: jU.name
+        name: Pe.name
       })
     }
-    async function WU(UU, jU) {
-      const eU = await uU(UU, "/index/name/update", {
-        name: jU
+    async function he(ee, Pe) {
+      const Ne = await xe(ee, "/index/name/update", {
+        name: Pe
       });
-      return AU(eU) ? eU : "err" in eU ? lU(eU.err) : eU.nameExists ? {
+      return Re(Ne) ? Ne : "err" in Ne ? Le(Ne.err) : Ne.nameExists ? {
         outcome: "taken"
-      } : (UU.setPlayerName(jU), {
+      } : (ee.setPlayerName(Pe), {
         outcome: "changed",
-        name: jU
+        name: Pe
       })
     }
 
-    function aU(UU, jU) {
-      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const nU = 1 === jU ? 1 : 10 ** (jU - 1),
-        OU = String(nU + Math.floor(eU() * (10 ** jU - nU)));
-      return `${UU.slice(0,FU.i-jU)}${OU}`
+    function ue(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const Me = 1 === Pe ? 1 : 10 ** (Pe - 1),
+        ye = String(Me + Math.floor(Ne() * (10 ** Pe - Me)));
+      return `${ee.slice(0,qe.h-Pe)}${ye}`
     }
-    const zU = [1, 2, 3, 4];
-    async function fU(UU, jU) {
-      const eU = await WU(UU, jU);
-      if ("taken" !== eU.outcome) return eU;
-      for (const nU of zU) {
-        const eU = aU(jU, nU),
-          FU = await WU(UU, eU);
-        if ("taken" !== FU.outcome) return FU
+    const He = [1, 2, 3, 4];
+    async function Xe(ee, Pe) {
+      const Ne = await he(ee, Pe);
+      if ("taken" !== Ne.outcome) return Ne;
+      for (const Me of He) {
+        const Ne = ue(Pe, Me),
+          qe = await he(ee, Ne);
+        if ("taken" !== qe.outcome) return qe
       }
       return {
         outcome: "taken"
       }
     }
   },
-  10308: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => nU,
-      e: () => FU,
-      h: () => OU
+  10120: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Me,
+      h: () => qe,
+      l: () => ye
     });
-    const nU = 3,
-      FU = ["gameAndTime", "gameOnly", "hidden"],
-      OU = ["shown", "hidden"]
+    const Me = 3,
+      qe = ["gameAndTime", "gameOnly", "hidden"],
+      ye = ["shown", "hidden"]
   },
-  10188: () => {},
-  10197: UU => {
-    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
+  9994: () => {},
+  9998: ee => {
+    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

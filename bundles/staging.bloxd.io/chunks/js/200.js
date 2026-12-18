@@ -1,259 +1,259 @@
 export const id = 200;
 export const ids = [200];
 export const modules = {
-  39071: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => pU,
-      d: () => OU
+  38596: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Ye,
+      f: () => ye
     });
-    var nU = eU(977),
-      FU = eU(39077);
+    var Me = Ne(961),
+      qe = Ne(38598);
 
-    function OU() {
-      var UU;
-      return null !== (UU = (0, nU.y)()) && void 0 !== UU ? UU : "unknown"
+    function ye() {
+      var ee;
+      return null !== (ee = (0, Me.A)()) && void 0 !== ee ? ee : "unknown"
     }
 
-    function pU(UU, jU, eU, nU, OU) {
-      const pU = null === jU ? "untimed" : `${Math.round(jU)} ms`;
-      return `frames stalled, ${eU}, gpu ${(0,FU.b)(OU)}, blocking ${pU}, drawn ${Math.round(UU)} ms apart, timers ${nU.timers}, timer gap ${Math.round(nU.longestGapMs)} ms`
+    function Ye(ee, Pe, Ne, Me, ye) {
+      const Ye = null === Pe ? "untimed" : `${Math.round(Pe)} ms`;
+      return `frames stalled, ${Ne}, gpu ${(0,qe.e)(ye)}, blocking ${Ye}, drawn ${Math.round(ee)} ms apart, timers ${Me.timers}, timer gap ${Math.round(Me.longestGapMs)} ms`
     }
   },
-  13183: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => OU,
-      d: () => TU,
-      e: () => pU,
-      f: () => qU,
-      h: () => uU,
-      k: () => lU,
-      o: () => AU
+  12978: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => ye,
+      c: () => le,
+      d: () => Ye,
+      g: () => Qe,
+      h: () => xe,
+      i: () => Le,
+      j: () => Re
     });
-    var nU = eU(938),
-      FU = eU(7241);
+    var Me = Ne(923),
+      qe = Ne(7145);
 
-    function OU(UU) {
-      return pU(UU) === nU.c.gameOrPluginOnPlayerAuthRejected.code
+    function ye(ee) {
+      return Ye(ee) === Me.c.gameOrPluginOnPlayerAuthRejected.code
     }
 
-    function pU(UU) {
-      return "object" === typeof UU && null !== UU ? UU.code : void 0
+    function Ye(ee) {
+      return "object" === typeof ee && null !== ee ? ee.code : void 0
     }
-    const KU = new Set([nU.c.failedConnectionArgs.code, nU.c.failedConnectionArgs2.code, nU.c.failedConnectionArgs4.code, nU.c.failedConnectionArgs5.code]);
+    const te = new Set([Me.c.failedConnectionArgs.code, Me.c.failedConnectionArgs2.code, Me.c.failedConnectionArgs4.code, Me.c.failedConnectionArgs5.code]);
 
-    function TU(UU) {
-      return "refused" === (null === UU || void 0 === UU ? void 0 : UU.at) && KU.has(UU.code)
+    function le(ee) {
+      return "refused" === (null === ee || void 0 === ee ? void 0 : ee.at) && te.has(ee.code)
     }
-    let wU = 0;
+    let se = 0;
 
-    function qU() {
-      return wU++, 1 === wU ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
-    }
-
-    function uU(UU) {
-      var jU;
-      return null !== (jU = Object.keys(FU.d).find((jU => FU.d[jU] === UU))) && void 0 !== jU ? jU : null
+    function Qe() {
+      return se++, 1 === se ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
     }
 
-    function AU(UU) {
-      return "notWhitelisted" === UU ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    function xe(ee) {
+      var Pe;
+      return null !== (Pe = Object.keys(qe.c).find((Pe => qe.c[Pe] === ee))) && void 0 !== Pe ? Pe : null
     }
-    const lU = {
+
+    function Re(ee) {
+      return "notWhitelisted" === ee ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    }
+    const Le = {
       private: "customLobby:cantJoinPrivate",
       notWhitelisted: "customLobby:cantJoinNotWhitelisted",
       banned: "customLobby:cantJoinBanned",
       adminLocked: "customLobby:cantJoinAdminLocked"
     }
   },
-  39077: (UU, jU, eU) => {
-    function nU(UU) {
-      return String(UU).replace(/\d/g, (UU => String.fromCharCode(97 + Number(UU))))
+  38598: (ee, Pe, Ne) => {
+    function Me(ee) {
+      return String(ee).replace(/\d/g, (ee => String.fromCharCode(97 + Number(ee))))
     }
-    eU.d(jU, {
-      b: () => nU
+    Ne.d(Pe, {
+      e: () => Me
     })
   },
-  41947: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => OU,
-      d: () => pU
+  41489: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => ye,
+      f: () => Ye
     });
-    var nU = eU(41941);
-    const FU = ["boot", "core_ready", "joined"];
-    class OU {
-      constructor(UU, jU) {
-        let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
-        this.gap = UU, this.frames = jU, this.onOver = eU, this.startMs = null, this.step = "boot", this.stepAtMs = 0, this.visibleFromMs = null, this.visibleMs = 0, this.stepVisibleMs = 0, this.hides = 0, this.frameId = null, this.over = !1, this.onFrame = () => {
+    var Me = Ne(41478);
+    const qe = ["boot", "core_ready", "joined"];
+    class ye {
+      constructor(ee, Pe) {
+        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
+        this.gap = ee, this.frames = Pe, this.onOver = Ne, this.startMs = null, this.step = "boot", this.stepAtMs = 0, this.visibleFromMs = null, this.visibleMs = 0, this.stepVisibleMs = 0, this.hides = 0, this.frameId = null, this.over = !1, this.onFrame = () => {
           this.frameId = null, this.open && null !== this.visibleFromMs && (this.gap.animationFrame(), this.frameId = this.frames.request(this.onFrame))
         }
       }
       get open() {
         return null !== this.startMs && !this.over
       }
-      start(UU, jU) {
-        let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "boot";
-        return null === this.startMs && !this.over && (this.startMs = UU, this.step = eU, this.stepAtMs = UU, jU || this.show(UU), !0)
+      start(ee, Pe) {
+        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "boot";
+        return null === this.startMs && !this.over && (this.startMs = ee, this.step = Ne, this.stepAtMs = ee, Pe || this.show(ee), !0)
       }
-      reach(UU, jU) {
-        !this.open || FU.indexOf(UU) <= FU.indexOf(this.step) || (this.step = UU, this.stepAtMs = jU, this.stepVisibleMs = 0, null !== this.visibleFromMs && (this.visibleMs += Math.max(jU - this.visibleFromMs, 0), this.visibleFromMs = jU, this.gap.restart(jU)))
+      reach(ee, Pe) {
+        !this.open || qe.indexOf(ee) <= qe.indexOf(this.step) || (this.step = ee, this.stepAtMs = Pe, this.stepVisibleMs = 0, null !== this.visibleFromMs && (this.visibleMs += Math.max(Pe - this.visibleFromMs, 0), this.visibleFromMs = Pe, this.gap.restart(Pe)))
       }
-      pageShown(UU) {
-        this.open && null === this.visibleFromMs && this.show(UU)
+      pageShown(ee) {
+        this.open && null === this.visibleFromMs && this.show(ee)
       }
       done() {
         this.over || (this.over = !0, this.stopFrames(), this.gap.stop(), this.onOver())
       }
-      end(UU, jU) {
-        var eU, nU, FU, OU;
-        const pU = this.startMs;
-        if (null === pU || this.over) return null;
-        const KU = null === this.visibleFromMs ? 0 : Math.max(jU - this.visibleFromMs, 0);
-        if (this.visibleMs + KU < 2e3) return "hidden" !== UU ? this.done() : null !== this.visibleFromMs && (this.hide(jU), this.hides++), null;
-        const TU = null === this.visibleFromMs ? null : this.gap.seen(jU),
-          wU = {
-            end: UU,
+      end(ee, Pe) {
+        var Ne, Me, qe, ye;
+        const Ye = this.startMs;
+        if (null === Ye || this.over) return null;
+        const te = null === this.visibleFromMs ? 0 : Math.max(Pe - this.visibleFromMs, 0);
+        if (this.visibleMs + te < 2e3) return "hidden" !== ee ? this.done() : null !== this.visibleFromMs && (this.hide(Pe), this.hides++), null;
+        const le = null === this.visibleFromMs ? null : this.gap.seen(Pe),
+          se = {
+            end: ee,
             step: this.step,
-            stepVisibleMs: this.stepVisibleMs + KU,
-            visibleMs: this.visibleMs + KU,
-            waitedMs: Math.max(jU - pU, 0),
-            stepWaitedMs: Math.max(jU - this.stepAtMs, 0),
+            stepVisibleMs: this.stepVisibleMs + te,
+            visibleMs: this.visibleMs + te,
+            waitedMs: Math.max(Pe - Ye, 0),
+            stepWaitedMs: Math.max(Pe - this.stepAtMs, 0),
             hides: this.hides,
-            page: null === TU ? "" : this.gap.words(!1, jU),
-            seenMs: null !== (eU = null === TU || void 0 === TU ? void 0 : TU.spanMs) && void 0 !== eU ? eU : 0,
-            rafs: null !== (nU = null === TU || void 0 === TU ? void 0 : TU.rafs) && void 0 !== nU ? nU : 0,
-            timers: null !== (FU = null === TU || void 0 === TU ? void 0 : TU.timers) && void 0 !== FU ? FU : 0,
-            timerGapMs: null !== (OU = null === TU || void 0 === TU ? void 0 : TU.longestGapMs) && void 0 !== OU ? OU : 0
+            page: null === le ? "" : this.gap.words(!1, Pe),
+            seenMs: null !== (Ne = null === le || void 0 === le ? void 0 : le.spanMs) && void 0 !== Ne ? Ne : 0,
+            rafs: null !== (Me = null === le || void 0 === le ? void 0 : le.rafs) && void 0 !== Me ? Me : 0,
+            timers: null !== (qe = null === le || void 0 === le ? void 0 : le.timers) && void 0 !== qe ? qe : 0,
+            timerGapMs: null !== (ye = null === le || void 0 === le ? void 0 : le.longestGapMs) && void 0 !== ye ? ye : 0
           };
-        return this.done(), wU
+        return this.done(), se
       }
-      show(UU) {
-        this.visibleFromMs = UU, this.gap.restart(UU), this.frameId ??= this.frames.request(this.onFrame)
+      show(ee) {
+        this.visibleFromMs = ee, this.gap.restart(ee), this.frameId ??= this.frames.request(this.onFrame)
       }
-      hide(UU) {
+      hide(ee) {
         if (null === this.visibleFromMs) return;
-        const jU = Math.max(UU - this.visibleFromMs, 0);
-        this.visibleMs += jU, this.stepVisibleMs += jU, this.visibleFromMs = null, this.stopFrames(), this.gap.pause()
+        const Pe = Math.max(ee - this.visibleFromMs, 0);
+        this.visibleMs += Pe, this.stepVisibleMs += Pe, this.visibleFromMs = null, this.stopFrames(), this.gap.pause()
       }
       stopFrames() {
         null !== this.frameId && (this.frames.cancel(this.frameId), this.frameId = null)
       }
     }
 
-    function pU(UU, jU) {
-      const eU = [
-        ["", `boot unshown, ${UU.step}, ended ${UU.end}`], ...jU.matchmaking ? [
+    function Ye(ee, Pe) {
+      const Ne = [
+        ["", `boot unshown, ${ee.step}, ended ${ee.end}`], ...Pe.matchmaking ? [
           [", ", "matchmaking"]
-        ] : [], ...jU.pack ? [
+        ] : [], ...Pe.pack ? [
           [", ", "pack"]
-        ] : [], ..."none" === jU.videoAd ? [] : [
-          [", ", `ad:${jU.videoAd}`]
+        ] : [], ..."none" === Pe.videoAd ? [] : [
+          [", ", `ad:${Pe.videoAd}`]
         ],
-        [", ", `step visible ${(0,nU.h)(UU.stepVisibleMs)}`],
-        [", ", `visible ${(0,nU.h)(UU.visibleMs)}`], ...UU.page.split(" ").filter((UU => "" !== UU)).map(((UU, jU) => [0 === jU ? ", " : " ", UU])), [", ", `waited ${(0,nU.h)(UU.waitedMs)}`], ...UU.hides > 0 ? [
+        [", ", `step visible ${(0,Me.g)(ee.stepVisibleMs)}`],
+        [", ", `visible ${(0,Me.g)(ee.visibleMs)}`], ...ee.page.split(" ").filter((ee => "" !== ee)).map(((ee, Pe) => [0 === Pe ? ", " : " ", ee])), [", ", `waited ${(0,Me.g)(ee.waitedMs)}`], ...ee.hides > 0 ? [
           [", ", "hid"]
         ] : []
       ];
-      return (0, nU.f)(eU)
+      return (0, Me.d)(Ne)
     }
   },
-  41962: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => pU,
-      f: () => wU,
-      g: () => KU,
-      k: () => OU
+  41517: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Ye,
+      i: () => se,
+      k: () => te,
+      o: () => ye
     });
-    var nU = eU(938),
-      FU = eU(3514);
+    var Me = Ne(923),
+      qe = Ne(3462);
 
-    function OU(UU) {
-      const jU = UU.endsWith(nU.j);
+    function ye(ee) {
+      const Pe = ee.endsWith(Me.f);
       return {
-        text: (jU ? UU.slice(0, -nU.j.length) : UU) || null,
-        dropsCache: jU
+        text: (Pe ? ee.slice(0, -Me.f.length) : ee) || null,
+        dropsCache: Pe
       }
     }
-    const pU = "Either your internet isn't working or this is a bug.";
+    const Ye = "Either your internet isn't working or this is a bug.";
 
-    function KU(UU, jU) {
-      const eU = wU(UU);
-      return null !== eU.name && "" === nU.c[eU.name].text && null !== jU ? jU : eU.reason
+    function te(ee, Pe) {
+      const Ne = se(ee);
+      return null !== Ne.name && "" === Me.c[Ne.name].text && null !== Pe ? Pe : Ne.reason
     }
-    const TU = "You were removed from the game.";
+    const le = "You were removed from the game.";
 
-    function wU(UU) {
-      var jU;
-      let eU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const OU = null !== (jU = Object.keys(nU.c).find((jU => nU.c[jU].code === UU))) && void 0 !== jU ? jU : null;
-      if (null === OU) return {
-        code: UU,
-        name: OU,
-        reason: null !== eU && void 0 !== eU ? eU : `${pU}\nCode: ${UU}`,
+    function se(ee) {
+      var Pe;
+      let Ne = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const ye = null !== (Pe = Object.keys(Me.c).find((Pe => Me.c[Pe].code === ee))) && void 0 !== Pe ? Pe : null;
+      if (null === ye) return {
+        code: ee,
+        name: ye,
+        reason: null !== Ne && void 0 !== Ne ? Ne : `${Ye}\nCode: ${ee}`,
         canReconnect: !1,
         automaticallyReconnect: !1,
         requiresRefresh: !1
       };
       const {
-        text: KU,
-        canReconnect: wU = !1
-      } = nU.c[OU], qU = UU === nU.c.outdatedVersion.code || UU === nU.c.loadRecaptchaError.code;
+        text: te,
+        canReconnect: se = !1
+      } = Me.c[ye], Qe = ee === Me.c.outdatedVersion.code || ee === Me.c.loadRecaptchaError.code;
       return {
-        code: UU,
-        name: OU,
-        reason: "" !== KU ? KU : null !== eU && void 0 !== eU ? eU : UU === nU.c.gameOrPluginKick.code ? TU : `Code: ${UU}`,
-        canReconnect: wU,
-        automaticallyReconnect: (0, FU.w)(UU),
-        requiresRefresh: qU
+        code: ee,
+        name: ye,
+        reason: "" !== te ? te : null !== Ne && void 0 !== Ne ? Ne : ee === Me.c.gameOrPluginKick.code ? le : `Code: ${ee}`,
+        canReconnect: se,
+        automaticallyReconnect: (0, qe.o)(ee),
+        requiresRefresh: Qe
       }
     }
   },
-  41925: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => nU,
-      d: () => qU,
-      f: () => pU,
-      j: () => FU,
-      k: () => KU,
-      m: () => wU
+  41447: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Me,
+      c: () => Qe,
+      e: () => Ye,
+      h: () => qe,
+      k: () => te,
+      m: () => se
     });
-    class nU extends Error {
+    class Me extends Error {
       constructor() {
         super(...arguments), this.name = "CoreCorruption"
       }
     }
 
-    function FU(UU) {
-      return UU instanceof RangeError && /call stack/i.test(UU.message) || UU instanceof Error && "InternalError" === UU.name && /recursion/i.test(UU.message)
+    function qe(ee) {
+      return ee instanceof RangeError && /call stack/i.test(ee.message) || ee instanceof Error && "InternalError" === ee.name && /recursion/i.test(ee.message)
     }
-    const OU = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+    const ye = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
 
-    function pU(UU) {
-      var jU;
-      return UU instanceof WebAssembly.RuntimeError || UU instanceof nU || FU(UU) && OU.test(null !== (jU = UU.stack) && void 0 !== jU ? jU : "")
-    }
-
-    function KU(UU, jU) {
-      if (pU(UU)) throw UU;
-      console.error(jU, UU)
+    function Ye(ee) {
+      var Pe;
+      return ee instanceof WebAssembly.RuntimeError || ee instanceof Me || qe(ee) && ye.test(null !== (Pe = ee.stack) && void 0 !== Pe ? Pe : "")
     }
 
-    function TU(UU, jU, eU, FU, OU) {
-      if (jU % FU !== 0 || jU + eU > UU.byteLength) throw new nU(`${OU}: ${eU} bytes at ${jU}, ${FU}-aligned, outside ${UU.byteLength} bytes of memory`)
+    function te(ee, Pe) {
+      if (Ye(ee)) throw ee;
+      console.error(Pe, ee)
     }
 
-    function wU(UU, jU, eU, nU, FU) {
-      return 0 === eU ? null : (TU(jU, eU, nU * UU.BYTES_PER_ELEMENT, UU.BYTES_PER_ELEMENT, FU), new UU(jU, eU, nU))
+    function le(ee, Pe, Ne, qe, ye) {
+      if (Pe % qe !== 0 || Pe + Ne > ee.byteLength) throw new Me(`${ye}: ${Ne} bytes at ${Pe}, ${qe}-aligned, outside ${ee.byteLength} bytes of memory`)
     }
 
-    function qU(UU, jU, eU, nU, FU) {
-      return 0 === jU ? null : (TU(UU, jU, eU, nU, FU), new DataView(UU, jU, eU))
+    function se(ee, Pe, Ne, Me, qe) {
+      return 0 === Ne ? null : (le(Pe, Ne, Me * ee.BYTES_PER_ELEMENT, ee.BYTES_PER_ELEMENT, qe), new ee(Pe, Ne, Me))
+    }
+
+    function Qe(ee, Pe, Ne, Me, qe) {
+      return 0 === Pe ? null : (le(ee, Pe, Ne, Me, qe), new DataView(ee, Pe, Ne))
     }
   },
-  42013: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => nU
+  41571: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Me
     });
-    const nU = {
+    const Me = {
       destroy_stage_0: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAK0lEQVQYlWP8//8/IwMewIRPknQFjIyM/wmaYGdn9w9FE7IjYSagiFHsCwCM7A/Ccc+NjAAAAABJRU5ErkJggg==",
       destroy_stage_1: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAQklEQVQYlYWPMQ4AIAgDOeO7+v9XWScMOGinpjmgYJt4aKQB/ASqKtwASeuGZxrbAEhyRJxe1JJ1debtRIZt6PfmBqYNG36KBWHbAAAAAElFTkSuQmCC",
       destroy_stage_2: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAARUlEQVQYlYWPwQnAMAwDdaVr2ftPVfWVIBJC9DI6LMvYRpIAjzn1rMaq9wQAbwnd/SWUJNkmb1eVkx07zPK5PaLTu37xA3+wH3UI6vmHAAAAAElFTkSuQmCC",
@@ -266,311 +266,312 @@ export const modules = {
       destroy_stage_9: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAUElEQVQYlW2OyQ3AMAgEhyhtQfF2X9m8IKvIvBDMHkgKSQGQmcJGUtBAZsr3hm6Aqnr4zUBOt4vfJh8gIuTPtdZFK1ztXUbtcXvvz/nU3F1eyBpW2eqlL9QAAAAASUVORK5CYII="
     }
   },
-  41905: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => JU,
-      c: () => WU,
-      f: () => AU,
-      h: () => uU
+  41416: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => me,
+      e: () => he,
+      f: () => Re,
+      g: () => xe
     });
-    const nU = 2e3,
-      FU = "unavailable";
-    let OU = () => Promise.resolve().then((() => eU(2478))),
-      pU = null,
-      KU = null,
-      TU = wU();
+    const Me = 2e3,
+      qe = "unavailable";
+    let ye = () => Promise.resolve().then((() => Ne(2434))),
+      Ye = null,
+      te = null,
+      le = se();
 
-    function wU() {
-      let UU = () => {};
+    function se() {
+      let ee = () => {};
       return {
-        promise: new Promise((jU => {
-          UU = () => {
-            jU(null)
+        promise: new Promise((Pe => {
+          ee = () => {
+            Pe(null)
           }
         })),
-        resolve: UU
+        resolve: ee
       }
     }
 
-    function qU() {
-      if (null === pU) {
-        const UU = OU();
-        pU = UU, UU.then((jU => {
-          pU === UU && (KU = jU)
+    function Qe() {
+      if (null === Ye) {
+        const ee = ye();
+        Ye = ee, ee.then((Pe => {
+          Ye === ee && (te = Pe)
         }), (() => {
-          pU === UU && (pU = null)
+          Ye === ee && (Ye = null)
         }))
       }
-      return pU
+      return Ye
     }
 
-    function uU() {
-      qU().catch((() => {}))
+    function xe() {
+      Qe().catch((() => {}))
     }
 
-    function AU() {
-      TU.resolve()
+    function Re() {
+      le.resolve()
     }
 
-    function lU(UU, jU, eU, nU) {
-      if (null === UU) return {
-        errorKind: jU,
-        fingerprint: FU,
-        dedupe: `${jU}|${nU}`
+    function Le(ee, Pe, Ne, Me) {
+      if (null === ee) return {
+        errorKind: Pe,
+        fingerprint: qe,
+        dedupe: `${Pe}|${Me}`
       };
       const {
-        fingerprint: OU
-      } = UU.clientErrorKey(jU, eU, nU);
+        fingerprint: ye
+      } = ee.clientErrorKey(Pe, Ne, Me);
       return {
-        errorKind: jU,
-        fingerprint: OU,
-        dedupe: OU
+        errorKind: Pe,
+        fingerprint: ye,
+        dedupe: ye
       }
     }
 
-    function JU(UU, jU, eU, nU) {
-      return null === KU ? nU ? (uU(), lU(null, UU, jU, eU)) : null : lU(KU, UU, jU, eU)
+    function me(ee, Pe, Ne, Me) {
+      return null === te ? Me ? (xe(), Le(null, ee, Pe, Ne)) : null : Le(te, ee, Pe, Ne)
     }
-    async function WU(UU, jU, eU) {
-      let FU;
-      const OU = new Promise((UU => {
-        FU = setTimeout((() => {
-          UU(null)
-        }), nU)
+    async function he(ee, Pe, Ne) {
+      let qe;
+      const ye = new Promise((ee => {
+        qe = setTimeout((() => {
+          ee(null)
+        }), Me)
       }));
       try {
-        return lU(await Promise.race([qU(), OU, TU.promise]), UU, jU, eU)
+        return Le(await Promise.race([Qe(), ye, le.promise]), ee, Pe, Ne)
       } catch {
-        return lU(null, UU, jU, eU)
+        return Le(null, ee, Pe, Ne)
       } finally {
-        clearTimeout(FU)
+        clearTimeout(qe)
       }
     }
   },
-  41900: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      BUILT_IN_ANIMATIONS_SITE: () => ej,
-      CAMERA_DIRECTOR_SITE: () => Tj,
-      CORE_ERRORS_SITE: () => kU,
-      EVENT_OVERFLOW_SITE: () => jj,
-      FIRST_VIEW_SITE: () => Oj,
-      GraphicsLostError: () => we,
-      HIDDEN_KILL_RETRY_WORDS: () => On,
-      JOIN_SITE: () => bU,
-      LEAVE_SITE: () => MU,
-      MAIN_THREAD_SITE: () => pj,
-      MODEL_FEED_SITE: () => xU,
-      MODEL_POOL_SITE: () => vU,
-      NON_FATAL_LOKI_REPORTS_PER_PAGE: () => Aj,
-      NON_FATAL_REPORTS_PER_SESSION: () => Yj,
-      PIXEL_N_CHANGE_MEASUREMENT: () => Me,
-      PREVIEW_ANIMATIONS_SITE: () => Uj,
-      QUALITY_STEPS_SITE: () => wj,
-      RENDER_RELOAD_SITE: () => dU,
-      REQUEST_DEVICE_SITE: () => Kj,
-      TEXTURE_NAMES_SITE: () => PU,
-      TEXTURE_PACK_FEED_SITE: () => nj,
-      TEXTURE_PACK_SWAP_SITE: () => Fj,
-      TurnstilePageError: () => De,
-      WASM_LOAD_SITE: () => sU,
-      countRenderLost: () => wn,
-      crashError: () => ij,
-      crashReportsSettled: () => vj,
-      deviceLossFields: () => ee,
-      deviceLossWords: () => Fn,
-      flushCrashReports: () => Mj,
-      joinFailureCode: () => Re,
-      loadRecoveryCode: () => Je,
-      lokiTransport: () => Wj,
-      modelFailureCode: () => Ee,
-      readTrap: () => Oe,
-      renderLoss: () => Tn,
-      renderReloadMessage: () => pn,
-      reportBootUnshown: () => se,
-      reportCameraDirectorFault: () => de,
-      reportCoreErrors: () => Ue,
-      reportCrash: () => gj,
-      reportDataLoadFailure: () => an,
-      reportDisconnect: () => Xe,
-      reportDroppedRequiredLimits: () => ae,
-      reportEventOverflow: () => he,
-      reportFirstViewNoTerrain: () => me,
-      reportFirstViewUnshown: () => ke,
-      reportGlOpenReload: () => ze,
-      reportLightFault: () => ie,
-      reportLoadRecovery: () => We,
-      reportLoadReload: () => te,
-      reportMainStall: () => be,
-      reportMemoryShed: () => Qe,
-      reportModelFailure: () => Be,
-      reportModelPoolFailure: () => Ze,
-      reportModelsModuleRetry: () => re,
-      reportNoBackendRetry: () => Ae,
-      reportPageJoinFailure: () => Se,
-      reportPixelNChange: () => xe,
-      reportReconnectGaveUp: () => oe,
-      reportRenderRecovery: () => kj,
-      reportRenderReload: () => An,
-      reportReplayFault: () => Pe,
-      reportStaleBuildReload: () => fn,
-      reportStoppedCore: () => Ke,
-      reportTerrainTextureFailure: () => Jn,
-      reportTexturePackFeedLoadFailure: () => Ie,
-      reportTexturePackKeptOut: () => Ge,
-      reportUnstreamedCoreLoad: () => He,
-      reportUnusedSeat: () => Ne,
-      reportWorkerLost: () => Ve,
-      reportWorkerStartTimeout: () => ve,
-      reportWorldgenGaveUp: () => ge,
-      reportWorldgenLoadFailure: () => Ye,
-      reportWorldgenWorkerLost: () => ye,
-      resetCrashReports: () => Pj,
-      setCrashAdPreload: () => cj,
-      setCrashBackend: () => Sj,
-      setCrashCoreRecycles: () => Nj,
-      setCrashScreen: () => Hj,
-      setCrashTransport: () => fj,
-      showCrash: () => pe,
-      showJoinFailure: () => Le,
-      showUnsupported: () => qe,
-      unknownSkyWords: () => dj,
-      unsupportedCrashScreen: () => ue,
-      warmCrashCounts: () => Cj
+  41408: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      BUILT_IN_ANIMATIONS_SITE: () => MP,
+      CAMERA_DIRECTOR_SITE: () => sP,
+      CORE_ERRORS_SITE: () => fe,
+      EVENT_OVERFLOW_SITE: () => NP,
+      FIRST_VIEW_SITE: () => YP,
+      GraphicsLostError: () => xN,
+      HIDDEN_KILL_RETRY_WORDS: () => tM,
+      JOIN_SITE: () => ie,
+      LEAVE_SITE: () => Oe,
+      MAIN_THREAD_SITE: () => tP,
+      MODEL_FEED_SITE: () => ce,
+      MODEL_POOL_SITE: () => ae,
+      NON_FATAL_LOKI_REPORTS_PER_PAGE: () => LP,
+      NON_FATAL_REPORTS_PER_SESSION: () => nP,
+      PIXEL_N_CHANGE_MEASUREMENT: () => cN,
+      PREVIEW_ANIMATIONS_SITE: () => PP,
+      QUALITY_STEPS_SITE: () => QP,
+      RENDER_RELOAD_SITE: () => eP,
+      REQUEST_DEVICE_SITE: () => lP,
+      TEXTURE_NAMES_SITE: () => be,
+      TEXTURE_PACK_FEED_SITE: () => qP,
+      TEXTURE_PACK_SWAP_SITE: () => yP,
+      TurnstilePageError: () => ZN,
+      WASM_LOAD_SITE: () => Ie,
+      countRenderLost: () => xM,
+      crashError: () => gP,
+      crashReportsSettled: () => aP,
+      deviceLossFields: () => qN,
+      deviceLossWords: () => YM,
+      flushCrashReports: () => OP,
+      joinFailureCode: () => jN,
+      loadRecoveryCode: () => uN,
+      lokiTransport: () => uP,
+      modelFailureCode: () => vN,
+      readTrap: () => tN,
+      renderLoss: () => QM,
+      renderReloadMessage: () => lM,
+      reportBootUnshown: () => iN,
+      reportCameraDirectorFault: () => PM,
+      reportCoreErrors: () => PN,
+      reportCrash: () => GP,
+      reportDataLoadFailure: () => HM,
+      reportDisconnect: () => DN,
+      reportDroppedRequiredLimits: () => XN,
+      reportEventOverflow: () => TN,
+      reportFirstViewNoTerrain: () => fN,
+      reportFirstViewUnshown: () => IN,
+      reportGlOpenReload: () => dN,
+      reportLightFault: () => GN,
+      reportLoadRecovery: () => HN,
+      reportLoadReload: () => FN,
+      reportMainStall: () => ON,
+      reportMemoryShed: () => BN,
+      reportModelFailure: () => pN,
+      reportModelPoolFailure: () => AN,
+      reportModelsModuleRetry: () => nN,
+      reportNoBackendRetry: () => mN,
+      reportPageJoinFailure: () => zN,
+      reportPixelNChange: () => aN,
+      reportReconnectGaveUp: () => JN,
+      reportRenderRecovery: () => fP,
+      reportRenderReload: () => mM,
+      reportReplayFault: () => eM,
+      reportStaleBuildReload: () => dM,
+      reportStoppedCore: () => sN,
+      reportTerrainTextureFailure: () => hM,
+      reportTexturePackFeedLoadFailure: () => wN,
+      reportTexturePackKeptOut: () => EN,
+      reportUnstreamedCoreLoad: () => SN,
+      reportUnusedSeat: () => kN,
+      reportWorkerLost: () => oN,
+      reportWorkerStartTimeout: () => bN,
+      reportWorldgenGaveUp: () => rN,
+      reportWorldgenLoadFailure: () => UN,
+      reportWorldgenWorkerLost: () => gN,
+      resetCrashReports: () => bP,
+      setCrashAdPreload: () => zP,
+      setCrashBackend: () => KP,
+      setCrashCoreRecycles: () => WP,
+      setCrashScreen: () => FP,
+      setCrashTransport: () => dP,
+      showCrash: () => lN,
+      showJoinFailure: () => KN,
+      showUnsupported: () => RN,
+      unknownSkyWords: () => eN,
+      unsupportedCrashScreen: () => LN,
+      warmCrashCounts: () => BP
     });
-    var nU = eU(789),
-      FU = eU(127),
-      OU = eU(923),
-      pU = eU(1827),
-      KU = eU(1686),
-      TU = eU(2500),
-      wU = eU(977),
-      qU = eU(7094),
-      uU = eU(2493),
-      AU = eU(6856),
-      lU = eU(41905),
-      JU = eU(7964),
-      WU = eU(41909),
-      aU = eU(39077),
-      zU = eU(3514),
-      fU = eU(39071),
-      tU = eU(7025),
-      HU = eU(858),
-      DU = eU(837),
-      RU = eU(3523),
-      LU = eU(9828),
-      SU = eU(1167),
-      cU = eU(41922),
-      NU = eU(41941),
-      XU = eU(41947),
-      oU = eU(41950),
-      EU = eU(41952),
-      BU = eU(41958),
-      ZU = eU(41884),
-      rU = eU(3467),
-      YU = eU(3470),
-      IU = eU(41988),
-      GU = eU(41943),
-      hU = eU(42010),
-      VU = eU(42015),
-      yU = eU(6356),
-      iU = eU(42023),
-      gU = eU(41826),
-      QU = eU(41593),
-      CU = eU(42025);
-    const mU = "[bloxd-wasm-client]",
-      kU = "coreErrors",
-      sU = "wasmLoad",
-      bU = "join",
-      MU = "leave",
-      xU = "modelFeed",
-      vU = "modelWorkerPool",
-      PU = "textureNames",
-      dU = "renderReload",
-      Uj = "previewAnimations",
-      jj = "eventOverflow",
-      ej = "builtInAnimations",
-      nj = "texturePackFeed",
-      Fj = "texturePackSwap",
-      Oj = "firstView",
-      pj = "mainThread",
-      Kj = "requestDevice",
-      Tj = "cameraDirector",
-      wj = "qualitySteps",
-      qj = 300,
-      uj = 64,
-      Aj = 8;
-    let lj = 0;
-    const Jj = new Set,
-      Wj = (UU, jU) => {
-        const eU = Xj[UU.kind],
-          nU = {
-            backend: Dj,
-            adPreload: Rj,
-            coreRecycles: Lj
+    var Me = Ne(767),
+      qe = Ne(120),
+      ye = Ne(913),
+      Ye = Ne(1818),
+      te = Ne(1668),
+      le = Ne(1670),
+      se = Ne(2451),
+      Qe = Ne(961),
+      xe = Ne(6986),
+      Re = Ne(2449),
+      Le = Ne(6738),
+      me = Ne(41416),
+      he = Ne(7847),
+      ue = Ne(41424),
+      He = Ne(38598),
+      Xe = Ne(3462),
+      de = Ne(38596),
+      Ve = Ne(6899),
+      Fe = Ne(846),
+      Se = Ne(818),
+      Ze = Ne(3465),
+      je = Ne(9605),
+      Ke = Ne(1136),
+      ze = Ne(41438),
+      We = Ne(41478),
+      ke = Ne(41489),
+      De = Ne(41496),
+      Je = Ne(41503),
+      ve = Ne(41508),
+      pe = Ne(41396),
+      Ae = Ne(3393),
+      ne = Ne(3402),
+      Ue = Ne(41541),
+      we = Ne(41482),
+      Ee = Ne(41562),
+      Te = Ne(41575),
+      oe = Ne(6280),
+      ge = Ne(41584),
+      Ge = Ne(41330),
+      re = Ne(41100),
+      Be = Ne(41590);
+    const Ce = "[bloxd-wasm-client]",
+      fe = "coreErrors",
+      Ie = "wasmLoad",
+      ie = "join",
+      Oe = "leave",
+      ce = "modelFeed",
+      ae = "modelWorkerPool",
+      be = "textureNames",
+      eP = "renderReload",
+      PP = "previewAnimations",
+      NP = "eventOverflow",
+      MP = "builtInAnimations",
+      qP = "texturePackFeed",
+      yP = "texturePackSwap",
+      YP = "firstView",
+      tP = "mainThread",
+      lP = "requestDevice",
+      sP = "cameraDirector",
+      QP = "qualitySteps",
+      xP = 300,
+      RP = 64,
+      LP = 8;
+    let mP = 0;
+    const hP = new Set,
+      uP = (ee, Pe) => {
+        const Ne = kP[ee.kind],
+          Me = {
+            backend: SP,
+            adPreload: ZP,
+            coreRecycles: jP
           };
-        if (null === eU) return void aj(UU, jU, nU, null);
-        const FU = (0, lU.b)(eU, UU.message, UU.code, UU.fatal);
-        null === FU ? bj("Loki", (async () => {
-          aj(UU, jU, nU, await (0, lU.c)(eU, UU.message, UU.code))
-        })) : aj(UU, jU, nU, FU)
+        if (null === Ne) return void HP(ee, Pe, Me, null);
+        const qe = (0, me.c)(Ne, ee.message, ee.code, ee.fatal);
+        null === qe ? iP("Loki", (async () => {
+          HP(ee, Pe, Me, await (0, me.e)(Ne, ee.message, ee.code))
+        })) : HP(ee, Pe, Me, qe)
       };
 
-    function aj(UU, jU, eU, nU) {
+    function HP(ee, Pe, Ne, Me) {
       let {
-        backend: FU,
-        adPreload: OU,
-        coreRecycles: pU
-      } = eU;
+        backend: qe,
+        adPreload: ye,
+        coreRecycles: Ye
+      } = Ne;
       const {
-        kind: TU,
-        code: wU,
-        site: qU,
-        fatal: AU,
-        details: lU
-      } = UU;
-      if (!AU)
-        if (null === nU || (0, uU.e)(nU.errorKind) || Jj.has(nU.dedupe)) {
-          if (lj >= Aj) return;
-          lj++
-        } else Jj.add(nU.dedupe);
-      const JU = {
-        ...lU,
-        kind: TU,
-        code: wU,
-        site: qU,
-        fatal: String(AU),
-        backend: FU
+        kind: te,
+        code: se,
+        site: Qe,
+        fatal: xe,
+        details: Le
+      } = ee;
+      if (!xe)
+        if (null === Me || (0, Re.d)(Me.errorKind) || hP.has(Me.dedupe)) {
+          if (mP >= LP) return;
+          mP++
+        } else hP.add(Me.dedupe);
+      const me = {
+        ...Le,
+        kind: te,
+        code: se,
+        site: Qe,
+        fatal: String(xe),
+        backend: qe
       };
-      OU && (JU.adPreload = "true"), pU > 0 && (JU.coreRecycles = String(pU)), null !== nU && (JU.errorKind = nU.errorKind, JU.fingerprint = nU.fingerprint), jU instanceof Error && "string" === typeof jU.stack && (JU.causeStack = jU.stack.slice(0, 2e3)), (0, KU.rD)(ij(UU, jU), JU)
+      ye && (me.adPreload = "true"), Ye > 0 && (me.coreRecycles = String(Ye)), null !== Me && (me.errorKind = Me.errorKind, me.fingerprint = Me.fingerprint), Pe instanceof Error && "string" === typeof Pe.stack && (me.causeStack = Pe.stack.slice(0, 2e3)), (0, le.tV)(gP(ee, Pe), me)
     }
-    let zj = Wj;
+    let XP = uP;
 
-    function fj(UU) {
-      const jU = zj;
-      return zj = UU, jU
+    function dP(ee) {
+      const Pe = XP;
+      return XP = ee, Pe
     }
-    let tj = () => {};
+    let VP = () => {};
 
-    function Hj(UU) {
-      const jU = tj;
-      return tj = UU, jU
+    function FP(ee) {
+      const Pe = VP;
+      return VP = ee, Pe
     }
-    let Dj = "unpicked",
-      Rj = !1,
-      Lj = 0;
+    let SP = "unpicked",
+      ZP = !1,
+      jP = 0;
 
-    function Sj(UU) {
-      Dj = UU
-    }
-
-    function cj(UU) {
-      Rj = UU
+    function KP(ee) {
+      SP = ee
     }
 
-    function Nj(UU) {
-      Lj = UU
+    function zP(ee) {
+      ZP = ee
     }
-    const Xj = {
+
+    function WP(ee) {
+      jP = ee
+    }
+    const kP = {
         crash: "wasm_load",
         unsupported: "wasm_load",
         model: "wasm_load",
@@ -598,7 +599,7 @@ export const modules = {
         linksReadAfterView: "wasm_load",
         pixelNChange: "wasm_load"
       },
-      oj = {
+      DP = {
         coreError: "wasm_load",
         recovered: "wasm_load",
         unstreamedLoad: "wasm_load",
@@ -608,508 +609,528 @@ export const modules = {
         mainStall: "wasm_load",
         texturePackKeptOut: "texture_pack"
       },
-      Ej = new Set(["unstreamedLoad"]),
-      Bj = new Set(["linkCensus", "linksReadAfterView", "pixelNChange"]);
+      JP = new Set(["unstreamedLoad"]),
+      vP = new Set(["linkCensus", "linksReadAfterView", "pixelNChange"]);
 
-    function Zj(UU) {
-      return Bj.has(UU) || Ej.has(UU)
+    function pP(ee) {
+      return vP.has(ee) || JP.has(ee)
     }
-    let rj = !1;
-    const Yj = 20,
-      Ij = new Map;
-    let Gj = 0,
-      hj = 0;
-    const Vj = new Set,
-      yj = new Set;
+    let AP = !1;
+    const nP = 20,
+      UP = new Map;
+    let wP = 0,
+      EP = 0;
+    const TP = new Set,
+      oP = new Set;
 
-    function ij(UU, jU) {
-      const eU = Object.assign(new Error(`${UU.code}: ${UU.message}`), {
+    function gP(ee, Pe) {
+      const Ne = Object.assign(new Error(`${ee.code}: ${ee.message}`), {
         name: "WasmClientCrash",
-        cause: null !== jU && void 0 !== jU ? jU : void 0
+        cause: null !== Pe && void 0 !== Pe ? Pe : void 0
       });
-      return jU instanceof Error && jU.stack && (eU.stack = jU.stack), eU
+      return Pe instanceof Error && Pe.stack && (Ne.stack = Pe.stack), Ne
     }
 
-    function gj(UU) {
-      var jU, nU;
+    function GP(ee) {
+      var Pe, Me;
       const {
-        kind: FU,
-        code: OU,
-        site: pU,
-        fatal: KU,
-        message: wU,
-        error: qU
-      } = UU, uU = !1 !== UU.toTransport && !Ej.has(FU), AU = !KU && uU && !Bj.has(FU), lU = {
-        kind: FU,
-        code: OU,
-        site: pU,
-        fatal: KU,
-        message: wU,
-        details: null !== (jU = UU.details) && void 0 !== jU ? jU : {}
-      }, JU = `${OU}@${pU}${void 0===UU.instance?"":`#${UU.instance}`}${KU?"!":""}`, WU = (null !== (nU = Ij.get(JU)) && void 0 !== nU ? nU : 0) + 1;
-      if (Ij.set(JU, WU), 1 === WU && (Zj(FU) || sj((() => {
-          const jU = UU.countAs;
-          void 0 === jU || Vj.has(jU.errorKind) ? (0, TU.m)(FU, OU, wU) : (0, TU.j)(jU.errorKind, jU.code, `${jU.error.name}: ${jU.error.message}`)
-        }))), void 0 !== UU.countAs && 1 === WU && mj(UU.countAs), WU > 1 ? 0 === (WU & WU - 1) && sj((() => {
-          console.warn(`${mU} ${OU} at ${pU} reported ${WU} times`)
-        })) : AU && Gj >= Yj ? sj((() => {
-          console.warn(`${mU} ${FU} ${OU} at ${pU}: ${wU} (not sent: the session's ${Yj} went)`, lU.details, null !== qU && void 0 !== qU ? qU : "")
-        })) : (AU && Gj++, function(UU, jU, nU, FU) {
-          var OU, pU;
+        kind: qe,
+        code: ye,
+        site: Ye,
+        fatal: te,
+        message: le,
+        error: Qe
+      } = ee, xe = !1 !== ee.toTransport && !JP.has(qe), Re = !te && xe && !vP.has(qe), Le = {
+        kind: qe,
+        code: ye,
+        site: Ye,
+        fatal: te,
+        message: le,
+        details: null !== (Pe = ee.details) && void 0 !== Pe ? Pe : {}
+      };
+      void 0 !== ee.countContext && (Le.countContext = ee.countContext);
+      const me = `${ye}@${Ye}${void 0===ee.instance?"":`#${ee.instance}`}${te?"!":""}`,
+        he = (null !== (Me = UP.get(me)) && void 0 !== Me ? Me : 0) + 1;
+      if (UP.set(me, he), 1 === he && (pP(qe) || IP((() => {
+          const Pe = ee.countAs;
+          void 0 === Pe || TP.has(Pe.errorKind) ? (0, se.i)(qe, ye, le) : (0, se.g)(Pe.errorKind, Pe.code, `${Pe.error.name}: ${Pe.error.message}`)
+        }))), void 0 !== ee.countAs && 1 === he && CP(ee.countAs), he > 1 ? 0 === (he & he - 1) && IP((() => {
+          console.warn(`${Ce} ${ye} at ${Ye} reported ${he} times`)
+        })) : Re && wP >= nP ? IP((() => {
+          console.warn(`${Ce} ${qe} ${ye} at ${Ye}: ${le} (not sent: the session's ${nP} went)`, Le.details, null !== Qe && void 0 !== Qe ? Qe : "")
+        })) : (Re && wP++, function(ee, Pe, Me, qe) {
+          var ye, Ye;
           const {
-            kind: KU,
-            code: wU,
-            site: qU,
-            fatal: uU,
-            message: AU,
-            details: lU
-          } = UU;
-          sj((() => {
-            (uU ? console.error : console.warn)(`${mU} ${KU} ${wU} at ${qU}: ${AU}`, lU, null !== jU && void 0 !== jU ? jU : "")
+            kind: te,
+            code: le,
+            site: Qe,
+            fatal: xe,
+            message: Re,
+            details: Le
+          } = ee;
+          IP((() => {
+            (xe ? console.error : console.warn)(`${Ce} ${te} ${le} at ${Qe}: ${Re}`, Le, null !== Pe && void 0 !== Pe ? Pe : "")
           }));
-          const JU = oj[KU],
-            WU = null !== (OU = null !== (pU = Xj[KU]) && void 0 !== pU ? pU : JU) && void 0 !== OU ? OU : null;
-          FU || null === WU || Qj((async () => {
+          const me = DP[te],
+            he = null !== (ye = null !== (Ye = kP[te]) && void 0 !== Ye ? Ye : me) && void 0 !== ye ? ye : null;
+          qe || null === he || rP((async () => {
             const {
-              reportCappedWasmFailure: jU,
-              reportUncappedWasmFailure: nU,
-              reportWasmFailure: FU
-            } = await eU.e(288).then((() => eU(39064))), OU = Bj.has(KU) ? nU : void 0 === JU ? FU : jU, pU = function(UU) {
+              reportCappedWasmFailure: Pe,
+              reportUncappedWasmFailure: Me,
+              reportWasmFailure: qe
+            } = await Ne.e(288).then((() => Ne(38589))), ye = vP.has(te) ? Me : void 0 === me ? qe : Pe, Ye = function(ee) {
               let {
-                kind: jU,
-                site: eU,
-                fatal: nU,
-                details: FU
-              } = UU;
-              if ("crash" !== jU) return;
+                kind: Pe,
+                site: Ne,
+                fatal: Me,
+                details: qe,
+                countContext: ye
+              } = ee;
+              if ("crash" !== Pe) return ye;
               return {
-                ...FU,
-                site: eU,
-                fatal: String(nU)
+                ...qe,
+                site: Ne,
+                fatal: String(Me)
               }
-            }(UU), qU = () => {
-              void 0 === pU ? OU(WU, AU, wU) : OU(WU, AU, wU, pU)
+            }(ee), Qe = () => {
+              void 0 === Ye ? ye(he, Re, le) : ye(he, Re, le, Ye)
             };
-            Zj(KU) ? (0, TU.c)(qU) : qU()
+            pP(te) ? (0, se.d)(Qe) : Qe()
           }));
-          nU && sj((() => {
-            zj(UU, jU)
+          Me && IP((() => {
+            XP(ee, Pe)
           }))
-        }(lU, qU, uU, void 0 !== UU.countAs)), KU) {
-        var aU;
-        const jU = null !== (aU = UU.screen) && void 0 !== aU ? aU : {
-          text: (0, VU.f)(lU, !0),
+        }(Le, Qe, xe, void 0 !== ee.countAs)), te) {
+        var ue;
+        const Pe = null !== (ue = ee.screen) && void 0 !== ue ? ue : {
+          text: (0, Te.h)(Le, !0),
           reload: !0,
           stillBlocked: null
         };
-        sj((() => {
-          tj(jU)
+        IP((() => {
+          VP(Pe)
         }))
       }
-      return lU
+      return Le
     }
 
-    function Qj(UU) {
-      bj("counts", (async () => {
+    function rP(ee) {
+      iP("counts", (async () => {
         const {
-          peekVisitSessionId: jU
-        } = await Promise.resolve().then((() => eU(1246)));
-        null !== jU() && (await UU(), rj = !0)
+          peekVisitSessionId: Pe
+        } = await Promise.resolve().then((() => Ne(1235)));
+        null !== Pe() && (await ee(), AP = !0)
       }))
     }
 
-    function Cj() {
-      Promise.all([Promise.resolve().then((() => eU(1246))), eU.e(288).then((() => eU(39064)))]).catch((UU => {
-        console.warn(`${mU} the counts' modules didn't load ahead`, UU)
+    function BP() {
+      Promise.all([Promise.resolve().then((() => Ne(1235))), Ne.e(288).then((() => Ne(38589)))]).catch((ee => {
+        console.warn(`${Ce} the counts' modules didn't load ahead`, ee)
       }))
     }
 
-    function mj(UU) {
-      Vj.has(UU.errorKind) || (Vj.add(UU.errorKind), Qj((async () => {
+    function CP(ee) {
+      TP.has(ee.errorKind) || (TP.add(ee.errorKind), rP((async () => {
         const {
-          reportClientError: jU
-        } = await Promise.resolve().then((() => eU(2471)));
-        jU(UU.errorKind, UU.error, UU.code, !0, void 0, UU.fields)
+          reportClientError: Pe
+        } = await Promise.resolve().then((() => Ne(2429)));
+        Pe(ee.errorKind, ee.error, ee.code, !0, void 0, ee.fields)
       })))
     }
 
-    function kj(UU, jU) {
-      bj("render_lost", (async () => {
+    function fP(ee, Pe) {
+      iP("render_lost", (async () => {
         const [{
-          reportClientError: nU
+          reportClientError: Me
         }, {
-          CAPPED_COUNTS_VISIT_CAP: FU
-        }] = await Promise.all([Promise.resolve().then((() => eU(2471))), eU.e(288).then((() => eU(39064)))]);
-        nU("render_lost", jU, UU, !0, FU)
+          CAPPED_COUNTS_VISIT_CAP: qe
+        }] = await Promise.all([Promise.resolve().then((() => Ne(2429))), Ne.e(288).then((() => Ne(38589)))]);
+        Me("render_lost", Pe, ee, !0, qe)
       }))
     }
 
-    function sj(UU) {
+    function IP(ee) {
       try {
-        UU()
-      } catch (jU) {
+        ee()
+      } catch (Pe) {
         try {
-          console.warn(`${mU} could not send a report`, jU)
+          console.warn(`${Ce} could not send a report`, Pe)
         } catch {}
       }
     }
 
-    function bj(UU, jU) {
+    function iP(ee, Pe) {
       try {
-        const eU = jU().catch((jU => {
-          console.warn(`${mU} could not send the report to ${UU}`, jU)
+        const Ne = Pe().catch((Pe => {
+          console.warn(`${Ce} could not send the report to ${ee}`, Pe)
         })).finally((() => {
-          yj.delete(eU)
+          oP.delete(Ne)
         }));
-        yj.add(eU)
-      } catch (eU) {
-        console.warn(`${mU} could not send the report to ${UU}`, eU)
+        oP.add(Ne)
+      } catch (Ne) {
+        console.warn(`${Ce} could not send the report to ${ee}`, Ne)
       }
     }
-    async function Mj(UU) {
-      let jU;
-      (0, lU.f)();
-      const eU = new Promise((eU => {
-        jU = setTimeout(eU, UU)
+    async function OP(ee) {
+      let Pe;
+      (0, me.f)();
+      const Ne = new Promise((Ne => {
+        Pe = setTimeout(Ne, ee)
       }));
-      await Promise.race([xj(), eU]), clearTimeout(jU)
+      await Promise.race([cP(), Ne]), clearTimeout(Pe)
     }
-    async function xj() {
-      if (await Promise.allSettled([...yj]), rj) try {
+    async function cP() {
+      if (await Promise.allSettled([...oP]), AP) try {
         const {
-          flushClientAnalyticsEvents: UU
-        } = await Promise.resolve().then((() => eU(2014)));
-        await UU()
-      } catch (UU) {
-        console.warn(`${mU} could not send the counts`, UU)
+          flushClientAnalyticsEvents: ee
+        } = await Promise.resolve().then((() => Ne(2e3)));
+        await ee()
+      } catch (ee) {
+        console.warn(`${Ce} could not send the counts`, ee)
       }
     }
-    async function vj() {
-      for (; yj.size > 0;) await Promise.allSettled([...yj])
+    async function aP() {
+      for (; oP.size > 0;) await Promise.allSettled([...oP])
     }
 
-    function Pj() {
-      Ij.clear(), Gj = 0, rj = !1, lj = 0, Jj.clear(), hj = 0, Vj.clear(), (0, WU.P)()
+    function bP() {
+      UP.clear(), wP = 0, AP = !1, mP = 0, hP.clear(), EP = 0, TP.clear(), (0, ue.T)()
     }
 
-    function dj(UU) {
-      const jU = "object" === typeof UU && null !== UU ? UU.type : UU;
-      return "string" !== typeof jU ? "sky not named" : `sky ${JSON.stringify(Array.from(jU).slice(0,uj).join(""))}`
+    function eN(ee) {
+      const Pe = "object" === typeof ee && null !== ee ? ee.type : ee;
+      return "string" !== typeof Pe ? "sky not named" : `sky ${JSON.stringify(Array.from(Pe).slice(0,RP).join(""))}`
     }
 
-    function Ue(UU, jU, eU, nU, FU) {
-      hj += jU;
+    function PN(ee, Pe, Ne, Me, qe) {
+      EP += Pe;
       for (const {
-          code: TU,
-          detail: wU
+          code: se,
+          detail: Qe
         }
-        of UU) {
-        var OU, pU, KU;
-        const UU = (0, JU.oe)(TU),
-          jU = (0, WU.r)(TU, wU),
-          uU = jU || (0, WU.m)(TU, wU),
-          AU = (0, WU.C)(TU, wU),
-          lU = jU ? "CORE-RenderPreviewLinkPending" : uU ? "CORE-RenderLinkPending" : null !== AU ? (0, WU.B)(AU) : `CORE-${UU}`,
-          zU = (0, WU.i)(TU, wU),
-          fU = null === nU || void 0 === nU ? void 0 : nU(TU, wU),
-          tU = void 0 !== (null === zU || void 0 === zU ? void 0 : zU.gpuDetails),
-          HU = tU ? null === (OU = (0, DU.t)()) || void 0 === OU ? void 0 : OU.renderer : void 0,
-          RU = tU ? ` ${(0,WU.I)()}` : "",
-          LU = Array.from([HU && `gpu ${(0,aU.b)(HU)}`, fU].filter(Boolean).join("; ")).slice(0, qj).join(""),
-          SU = `core error ${UU}${null!==(pU=null===zU||void 0===zU?void 0:zU.words)&&void 0!==pU?pU:""}${RU}${LU?`: ${LU}`:""}`,
-          cU = {
-            errorCode: String(TU),
-            detail: String(wU),
-            droppedBefore: String(hj),
-            wasmBuild: eU.wasm,
-            clientVersion: eU.client,
-            ...null === zU || void 0 === zU ? void 0 : zU.gpuDetails,
-            ...ee(TU, wU)
+        of ee) {
+        var ye, Ye, le;
+        const ee = (0, he.oe)(se),
+          Pe = (0, ue.v)(se, Qe),
+          Re = Pe || (0, ue.p)(se, Qe),
+          Le = (0, ue.G)(se, Qe),
+          me = Pe ? "CORE-RenderPreviewLinkPending" : Re ? "CORE-RenderLinkPending" : null !== Le ? (0, ue.C)(Le) : `CORE-${ee}`,
+          Xe = (0, ue.h)(se, Qe),
+          de = null === Me || void 0 === Me ? void 0 : Me(se, Qe),
+          Ve = void 0 !== (null === Xe || void 0 === Xe ? void 0 : Xe.gpuDetails),
+          Fe = Ve ? null === (ye = (0, Se.v)()) || void 0 === ye ? void 0 : ye.renderer : void 0,
+          Ze = Ve ? ` ${(0,ue.L)()}` : "",
+          je = Array.from([Fe && `gpu ${(0,He.e)(Fe)}`, de].filter(Boolean).join("; ")).slice(0, xP).join(""),
+          Ke = `core error ${ee}${null!==(Ye=null===Xe||void 0===Xe?void 0:Xe.words)&&void 0!==Ye?Ye:""}${Ze}${je?`: ${je}`:""}`,
+          ze = {
+            errorCode: String(se),
+            detail: String(Qe),
+            droppedBefore: String(EP),
+            wasmBuild: Ne.wasm,
+            clientVersion: Ne.client,
+            ...null === Xe || void 0 === Xe ? void 0 : Xe.gpuDetails,
+            ...qN(se, Qe)
           };
-        if ((0, WU.x)(TU, wU) && (0, qU.h)(), (0, WU.v)(TU, wU)) {
-          const UU = (0, WU.R)(TU, wU, WU.c);
-          null !== UU && (0, qU.c)(UU);
-          const jU = (0, WU.R)(TU, wU, WU.e);
-          null !== jU && (0, qU.g)(jU), sj((() => {
-            console.info(`${mU} coreError ${lU}: ${SU} (not sent: a session's underwater twins note, no failure)`, cU)
+        if ((0, ue.B)(se, Qe) && (0, xe.i)(), (0, ue.x)(se, Qe)) {
+          const ee = (0, ue.Z)(se, Qe, ue.d);
+          null !== ee && (0, xe.b)(ee);
+          const Pe = (0, ue.Z)(se, Qe, ue.f);
+          null !== Pe && (0, xe.f)(Pe), IP((() => {
+            console.info(`${Ce} coreError ${me}: ${Ke} (not sent: a session's underwater twins note, no failure)`, ze);
+            const ee = (0, ue.ab)(se, Qe);
+            null !== ee && (0, te.L)({
+              path: ee,
+              atMs: performance.now()
+            })
           }))
-        } else null !== zU && (0, WU.N)(zU) ? sj((() => {
-          console.warn(`${mU} coreError ${lU}: ${SU} (not sent: the session's render warnings of its kind went)`, cU)
-        })) : je(TU) ? sj((() => {
-          console.warn(`${mU} coreError ${lU}: ${SU} (not sent: World Code's own sound or clip name, a warning as in the JS client)`, cU)
-        })) : gj({
-          kind: uU || "recovered" === AU ? "recovered" : Fe(TU, wU),
-          code: lU,
-          site: kU,
+        } else null !== Xe && (0, ue.R)(Xe) ? IP((() => {
+          console.warn(`${Ce} coreError ${me}: ${Ke} (not sent: the session's render warnings of its kind went)`, ze)
+        })) : MN(se) ? IP((() => {
+          console.warn(`${Ce} coreError ${me}: ${Ke} (not sent: World Code's own sound or clip name, a warning as in the JS client)`, ze)
+        })) : GP({
+          kind: Re || "recovered" === Le ? "recovered" : YN(se, Qe),
+          code: me,
+          site: fe,
           fatal: !1,
-          message: SU,
-          details: cU,
-          instance: null !== (KU = null === zU || void 0 === zU ? void 0 : zU.instance) && void 0 !== KU ? KU : ne(TU, wU, FU)
+          message: Ke,
+          details: ze,
+          instance: null !== (le = null === Xe || void 0 === Xe ? void 0 : Xe.instance) && void 0 !== le ? le : yN(se, Qe, qe),
+          countContext: (null === Xe || void 0 === Xe ? void 0 : Xe.countContext) && NN(Xe.countContext, de)
         })
       }
     }
 
-    function je(UU) {
-      if (UU !== JU.M.AudioUnknownSound && UU !== JU.M.PresentationClipUnplayable) return !1;
-      const {
-        gameNameWithVariation: jU,
-        lobbyName: eU
-      } = (0, pU.d)();
-      return null !== jU && (!!(0, nU.i)(jU) || UU === JU.M.AudioUnknownSound && (0, FU.i)(jU, eU))
+    function NN(ee, Pe) {
+      const Ne = {
+          ...ee
+        },
+        Me = "link_read" === ee.twinsCall ? (0, ue.W)(Pe) : null;
+      null !== Me && (Ne.twinsProgram = Me);
+      const qe = (0, Qe.f)();
+      return null !== qe && (Ne.gpuFamily = qe), Ne
     }
 
-    function ee(UU, jU) {
-      if (UU !== JU.M.RenderDeviceLost) return;
-      const eU = jU >>> JU.U.LINKS_IN_FLIGHT_SHIFT & JU.U.LINKS_IN_FLIGHT_MAX,
-        nU = jU >>> JU.U.OLDEST_LINK_SHIFT & JU.U.OLDEST_LINK_MAX;
+    function MN(ee) {
+      if (ee !== he.K.AudioUnknownSound && ee !== he.K.PresentationClipUnplayable) return !1;
+      const {
+        gameNameWithVariation: Pe,
+        lobbyName: Ne
+      } = (0, Ye.e)();
+      return null !== Pe && (!!(0, Me.h)(Pe) || ee === he.K.AudioUnknownSound && (0, qe.j)(Pe, Ne))
+    }
+
+    function qN(ee, Pe) {
+      if (ee !== he.K.RenderDeviceLost) return;
+      const Ne = Pe >>> he.T.LINKS_IN_FLIGHT_SHIFT & he.T.LINKS_IN_FLIGHT_MAX,
+        Me = Pe >>> he.T.OLDEST_LINK_SHIFT & he.T.OLDEST_LINK_MAX;
       return {
-        linksInFlight: String(eU),
-        oldestLinkMs: String(nU * JU.U.OLDEST_LINK_UNIT_MS)
+        linksInFlight: String(Ne),
+        oldestLinkMs: String(Me * he.T.OLDEST_LINK_UNIT_MS)
       }
     }
 
-    function ne(UU, jU, eU) {
-      if (UU === JU.M.RenderDeviceLost) return null !== eU && void 0 !== eU ? eU : 0 !== (jU & JU.U.RESTORE_UNHELD) ? "restoreUnheld" : void 0
+    function yN(ee, Pe, Ne) {
+      if (ee === he.K.RenderDeviceLost) return null !== Ne && void 0 !== Ne ? Ne : 0 !== (Pe & he.T.RESTORE_UNHELD) ? "restoreUnheld" : void 0
     }
 
-    function Fe(UU, jU) {
-      return UU === JU.M.JobsHeapGaveUp ? "meshHeap" : (0, WU.o)(UU, jU) ? "linksReadAfterView" : (0, WU.k)(UU, jU) ? "linkCensus" : "coreError"
+    function YN(ee, Pe) {
+      return ee === he.K.JobsHeapGaveUp ? "meshHeap" : (0, ue.t)(ee, Pe) ? "linksReadAfterView" : (0, ue.l)(ee, Pe) ? "linkCensus" : "coreError"
     }
 
-    function Oe(UU) {
-      return (0, iU.n)(UU instanceof gU.d ? UU.trap : UU, rU.F, rU.gb)
+    function tN(ee) {
+      return (0, ge.l)(ee instanceof Ge.d ? ee.trap : ee, Ae.B, Ae.bb)
     }
 
-    function pe(UU, jU, eU) {
-      return Te(UU, jU, eU, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !0)
+    function lN(ee, Pe, Ne) {
+      return QN(ee, Pe, Ne, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !0)
     }
 
-    function Ke(UU, jU, eU) {
-      return Te(UU, jU, eU, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !1)
+    function sN(ee, Pe, Ne) {
+      return QN(ee, Pe, Ne, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !1)
     }
 
-    function Te(UU, jU, eU, nU, FU) {
+    function QN(ee, Pe, Ne, Me, qe) {
       let {
-        memoryDetails: OU = {},
-        memoryStep: pU
-      } = nU;
+        memoryDetails: ye = {},
+        memoryStep: Ye
+      } = Me;
       const {
-        code: KU,
-        details: TU,
-        message: wU
-      } = (0, cU.E)(UU, jU), qU = [];
-      Object.assign(TU, (0, QU.d)(UU.error)), null !== eU && (TU.trapKind = eU.kind, null !== eU.panic && (TU.panic = (0, iU.k)(eU.panic)), eU.refusedBytes > 0 && (TU.refusedAllocation = String(eU.refusedBytes)), qU.push((0, iU.o)(eU.kind, eU.refusedBytes))), void 0 !== pU && qU.push(`memory=${pU}`);
-      const uU = UU.error instanceof we;
-      return gj({
+        code: te,
+        details: le,
+        message: se
+      } = (0, ze.M)(ee, Pe), Qe = [];
+      Object.assign(le, (0, re.e)(ee.error)), null !== Ne && (le.trapKind = Ne.kind, null !== Ne.panic && (le.panic = (0, ge.k)(Ne.panic)), Ne.refusedBytes > 0 && (le.refusedAllocation = String(Ne.refusedBytes)), Qe.push((0, ge.n)(Ne.kind, Ne.refusedBytes))), void 0 !== Ye && Qe.push(`memory=${Ye}`);
+      const xe = ee.error instanceof xN;
+      return GP({
         kind: "crash",
-        code: KU,
-        site: UU.site,
-        fatal: FU,
-        message: [...qU, wU].join("; "),
+        code: te,
+        site: ee.site,
+        fatal: qe,
+        message: [...Qe, se].join("; "),
         details: {
-          ...TU,
-          ...OU,
-          ...void 0 === pU ? {} : {
-            memoryStep: pU
+          ...le,
+          ...ye,
+          ...void 0 === Ye ? {} : {
+            memoryStep: Ye
           }
         },
-        error: UU.error,
-        screen: uU ? ue("graphicsLost") : void 0 !== pU ? ue("memory") : void 0
+        error: ee.error,
+        screen: xe ? LN("graphicsLost") : void 0 !== Ye ? LN("memory") : void 0
       })
     }
-    class we extends Error {}
+    class xN extends Error {}
 
-    function qe(UU, jU, eU) {
-      return gj({
+    function RN(ee, Pe, Ne) {
+      return GP({
         kind: "unsupported",
-        code: jU,
-        site: sU,
+        code: Pe,
+        site: Ie,
         fatal: !0,
-        message: eU,
+        message: Ne,
         details: {
           ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
-          cause: UU,
-          status: jU
+          cause: ee,
+          status: Pe
         },
-        screen: ue(UU)
+        screen: LN(ee)
       })
     }
 
-    function ue(UU) {
-      const jU = (0, OU.u)(HU.siteUsed),
-        eU = (0, VU.t)(UU, jU),
-        nU = "noContext" === UU || "graphicsLost" === UU ? (0, VU.l)(UU, jU) : null;
+    function LN(ee) {
+      const Pe = (0, ye.x)(Fe.siteUsed),
+        Ne = (0, Te.u)(ee, Pe),
+        Me = "noContext" === ee || "graphicsLost" === ee ? (0, Te.n)(ee, Pe) : null;
       return {
-        text: eU,
-        reload: "general:tryAgain" === eU.confirm,
-        stillBlocked: nU
+        text: Ne,
+        reload: "general:tryAgain" === Ne.confirm,
+        stillBlocked: Me
       }
     }
 
-    function Ae(UU, jU, eU) {
-      return gj({
+    function mN(ee, Pe, Ne) {
+      return GP({
         kind: "recovered",
-        code: "reprobed" === UU ? "no_backend_reprobed" : "no_backend_wasm_reload",
-        site: sU,
+        code: "reprobed" === ee ? "no_backend_reprobed" : "no_backend_wasm_reload",
+        site: Ie,
         fatal: !1,
-        message: eU,
+        message: Ne,
         details: {
           ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
-          decline: jU,
-          step: UU
+          decline: Pe,
+          step: ee
         }
       })
     }
-    const le = 9;
+    const hN = 9;
 
-    function Je(UU) {
-      const jU = "recovered" === UU.outcome ? "recovered" : "gave_up",
-        eU = "load" === UU.step ? `wasm_load_${jU}${UU.oom?"_oom":""}` : `no_context_${jU}`;
-      return "recovered" === UU.outcome ? `${eU}_t${Math.min(UU.tries,le)}` : "load" === UU.step ? `${eU}_${UU.stage}` : eU
+    function uN(ee) {
+      const Pe = "recovered" === ee.outcome ? "recovered" : "gave_up",
+        Ne = "load" === ee.step ? `wasm_load_${Pe}${ee.oom?"_oom":""}` : `no_context_${Pe}`;
+      return "recovered" === ee.outcome ? `${Ne}_t${Math.min(ee.tries,hN)}` : "load" === ee.step ? `${Ne}_${ee.stage}` : Ne
     }
 
-    function We(UU) {
+    function HN(ee) {
       const {
-        step: jU,
-        outcome: eU,
-        tries: nU,
-        detail: FU,
-        details: OU = {}
-      } = UU, pU = "load" === UU.step ? {
-        stage: UU.stage,
-        ...UU.oom ? {
+        step: Pe,
+        outcome: Ne,
+        tries: Me,
+        detail: qe,
+        details: ye = {}
+      } = ee, Ye = "load" === ee.step ? {
+        stage: ee.stage,
+        ...ee.oom ? {
           oom: "true"
         } : {}
       } : {};
-      return gj({
+      return GP({
         kind: "recovered",
-        code: Je(UU),
-        site: sU,
+        code: uN(ee),
+        site: Ie,
         fatal: !1,
-        message: FU,
+        message: qe,
         details: {
-          ...OU,
-          step: jU,
-          outcome: eU,
-          tries: String(nU),
-          ...pU
+          ...ye,
+          step: Pe,
+          outcome: Ne,
+          tries: String(Me),
+          ...Ye
         }
       })
     }
 
-    function ae(UU) {
-      return gj({
+    function XN(ee) {
+      return GP({
         kind: "recovered",
         code: "WEBGPU-unknownLimits",
-        site: Kj,
+        site: lP,
         fatal: !1,
         message: "WebGPU dropped required limits the browser doesn't name",
         details: {
-          limits: UU.join(",")
+          limits: ee.join(",")
         }
       })
     }
 
-    function ze(UU) {
-      return gj({
+    function dN(ee) {
+      return GP({
         kind: "recovered",
         code: "gl_open_wasm_reload",
-        site: sU,
+        site: Ie,
         fatal: !1,
-        message: UU
+        message: ee
       })
     }
-    const fe = "reload=wasm";
+    const VN = "reload=wasm";
 
-    function te(UU, jU, eU) {
-      return gj({
+    function FN(ee, Pe, Ne) {
+      return GP({
         kind: "unsupported",
-        code: jU,
-        site: sU,
+        code: Pe,
+        site: Ie,
         fatal: !1,
-        message: [fe, eU].join("; "),
+        message: [VN, Ne].join("; "),
         details: {
-          cause: UU,
-          status: jU,
+          cause: ee,
+          status: Pe,
           fallback: "wasmReload"
         }
       })
     }
 
-    function He() {
+    function SN() {
       const {
-        code: UU,
-        message: jU
-      } = yU.d;
-      return gj({
+        code: ee,
+        message: Pe
+      } = oe.e;
+      return GP({
         kind: "unstreamedLoad",
-        code: UU,
-        site: sU,
+        code: ee,
+        site: Ie,
         fatal: !1,
-        message: jU
+        message: Pe
       })
     }
-    class De extends Error {
+    class ZN extends Error {
       constructor() {
         super("the shell's page can't run the Turnstile check: join from /play"), this.name = "TurnstilePageError"
       }
     }
 
-    function Re(UU) {
-      return UU instanceof EU.r ? 0 === UU.code ? "JOIN-matchmake" : `JOIN-${UU.code}` : UU instanceof EU.d ? 0 === UU.code ? `JOIN-${UU.stage}` : `JOIN-${UU.stage}-${UU.code}` : UU instanceof oU.d ? "JOIN-gameCode" : UU instanceof De ? "JOIN-turnstilePage" : UU instanceof EU.B ? "JOIN-trafficCheck" : UU instanceof LU.e ? "JOIN-timeout" : "JOIN-network"
+    function jN(ee) {
+      return ee instanceof Je.o ? 0 === ee.code ? "JOIN-matchmake" : `JOIN-${ee.code}` : ee instanceof Je.d ? 0 === ee.code ? `JOIN-${ee.stage}` : `JOIN-${ee.stage}-${ee.code}` : ee instanceof De.d ? "JOIN-gameCode" : ee instanceof ZN ? "JOIN-turnstilePage" : ee instanceof Je.x ? "JOIN-trafficCheck" : ee instanceof je.d ? "JOIN-timeout" : "JOIN-network"
     }
 
-    function Le(UU, jU) {
-      const eU = (0, QU.i)(UU),
-        nU = {
-          wasmBuild: jU.wasm,
-          clientVersion: jU.client
+    function KN(ee, Pe) {
+      const Ne = (0, re.l)(ee),
+        Me = {
+          wasmBuild: Pe.wasm,
+          clientVersion: Pe.client
         },
-        FU = UU instanceof De ? {
-          text: (0, VU.p)(),
+        qe = ee instanceof ZN ? {
+          text: (0, Te.p)(),
           reload: !1,
           stillBlocked: null
         } : void 0,
-        OU = (0, BU.e)(UU),
-        pU = "expected" !== OU;
-      return gj({
+        ye = (0, ve.h)(ee),
+        Ye = "expected" !== ye;
+      return GP({
         kind: "join",
-        code: Re(UU),
-        site: bU,
+        code: jN(ee),
+        site: ie,
         fatal: !0,
-        message: eU,
-        details: nU,
-        error: UU,
-        screen: FU,
-        toTransport: pU,
-        instance: OU
+        message: Ne,
+        details: Me,
+        error: ee,
+        screen: qe,
+        toTransport: Ye,
+        instance: ye
       })
     }
 
-    function Se(UU, jU, eU) {
-      var nU;
-      const FU = (0, BU.e)(UU),
-        OU = {
-          cause: (UU instanceof EU.d || UU instanceof EU.r) && null !== (nU = UU.serverText) && void 0 !== nU ? nU : "",
-          sinceJoinStart: (0, RU.e)(eU.sinceJoinStartMs),
-          game: eU.game,
-          ...(0, RU.k)(),
-          wasmBuild: jU.wasm,
-          clientVersion: jU.client
+    function zN(ee, Pe, Ne) {
+      var Me;
+      const qe = (0, ve.h)(ee),
+        ye = {
+          cause: (ee instanceof Je.d || ee instanceof Je.o) && null !== (Me = ee.serverText) && void 0 !== Me ? Me : "",
+          sinceJoinStart: (0, Ze.e)(Ne.sinceJoinStartMs),
+          game: Ne.game,
+          ...(0, Ze.j)(),
+          wasmBuild: Pe.wasm,
+          clientVersion: Pe.client
         };
-      return gj({
+      return GP({
         kind: "pageJoin",
-        code: Re(UU),
-        site: bU,
+        code: jN(ee),
+        site: ie,
         fatal: !1,
-        message: (0, QU.i)(UU),
-        details: OU,
-        error: UU,
-        toTransport: "unrecognised" === FU,
-        instance: FU
+        message: (0, re.l)(ee),
+        details: ye,
+        error: ee,
+        toTransport: "unrecognised" === qe,
+        instance: qe
       })
     }
-    const ce = {
+    const WN = {
       renewed: {
         code: "CORE-seatRenewed",
         message: "the early seat outlasted the room's hold, so the join reserved another"
@@ -1128,746 +1149,746 @@ export const modules = {
       }
     };
 
-    function Ne(UU, jU) {
+    function kN(ee, Pe) {
       let {
-        unused: eU,
-        answered: nU,
-        pG: FU
-      } = UU;
+        unused: Ne,
+        answered: Me,
+        Qv: qe
+      } = ee;
       const {
-        code: OU,
-        message: pU
-      } = ce[eU], KU = {
-        unused: eU,
-        answered: String(nU),
-        pG: String(FU),
-        wasmBuild: jU.wasm,
-        clientVersion: jU.client
+        code: ye,
+        message: Ye
+      } = WN[Ne], te = {
+        unused: Ne,
+        answered: String(Me),
+        Qv: String(qe),
+        wasmBuild: Pe.wasm,
+        clientVersion: Pe.client
       };
-      return gj({
+      return GP({
         kind: "seat",
-        code: OU,
-        site: bU,
+        code: ye,
+        site: ie,
         fatal: !1,
-        message: pU,
-        details: KU
+        message: Ye,
+        details: te
       })
     }
 
-    function Xe(UU, jU, eU) {
-      var nU;
-      let FU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== (nU = UU.name) && void 0 !== nU ? nU : String(UU.code);
-      const OU = {
-          closeCode: String(UU.code),
-          recognised: String(null !== UU.name),
-          closeReason: eU.closeReason,
-          sinceJoined: (0, RU.e)(eU.sinceJoinedMs),
-          game: eU.game,
-          ...(0, RU.k)(),
-          wasmBuild: jU.wasm,
-          clientVersion: jU.client
+    function DN(ee, Pe, Ne) {
+      var Me;
+      let qe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== (Me = ee.name) && void 0 !== Me ? Me : String(ee.code);
+      const ye = {
+          closeCode: String(ee.code),
+          recognised: String(null !== ee.name),
+          closeReason: Ne.closeReason,
+          sinceJoined: (0, Ze.e)(Ne.sinceJoinedMs),
+          game: Ne.game,
+          ...(0, Ze.j)(),
+          wasmBuild: Pe.wasm,
+          clientVersion: Pe.client
         },
-        pU = null === UU.name && !(0, RU.g)(UU.code);
-      return gj({
+        Ye = null === ee.name && !(0, Ze.f)(ee.code);
+      return GP({
         kind: "disconnect",
-        code: FU,
-        site: MU,
+        code: qe,
+        site: Oe,
         fatal: !1,
         message: "Left room",
-        details: OU,
-        toTransport: pU
+        details: ye,
+        toTransport: Ye
       })
     }
 
-    function oe(UU, jU) {
-      const eU = {
-        ...(0, zU.B)(UU),
-        wasmBuild: jU.wasm,
-        clientVersion: jU.client
+    function JN(ee, Pe) {
+      const Ne = {
+        ...(0, Xe.t)(ee),
+        wasmBuild: Pe.wasm,
+        clientVersion: Pe.client
       };
-      return gj({
+      return GP({
         kind: "disconnect",
-        code: `reconnect-${(0,zU.z)(UU)}`,
-        site: bU,
+        code: `reconnect-${(0,Xe.r)(ee)}`,
+        site: ie,
         fatal: !1,
         message: "Reconnect failed",
-        details: eU
+        details: Ne
       })
     }
 
-    function Ee(UU) {
-      return UU.error instanceof YU.e ? `MODEL-${UU.error.status}` : UU.error instanceof IU.m ? "MODEL-ring" : "MODEL-network"
+    function vN(ee) {
+      return ee.error instanceof ne.c ? `MODEL-${ee.error.status}` : ee.error instanceof Ue.j ? "MODEL-ring" : "MODEL-network"
     }
 
-    function Be(UU, jU) {
-      const eU = Ee(UU),
-        nU = `model file ${UU.file} ${UU.startup?"(startup) ":""}could not load`,
-        FU = {
-          file: String(UU.file),
-          url: UU.url,
-          wasmBuild: jU.wasm,
-          clientVersion: jU.client
+    function pN(ee, Pe) {
+      const Ne = vN(ee),
+        Me = `model file ${ee.file} ${ee.startup?"(startup) ":""}could not load`,
+        qe = {
+          file: String(ee.file),
+          url: ee.url,
+          wasmBuild: Pe.wasm,
+          clientVersion: Pe.client
         };
-      return gj({
-        kind: UU.startup ? "model" : "modelLate",
-        code: eU,
-        site: xU,
-        fatal: UU.startup,
-        message: nU,
-        details: FU,
-        error: UU.error
+      return GP({
+        kind: ee.startup ? "model" : "modelLate",
+        code: Ne,
+        site: ce,
+        fatal: ee.startup,
+        message: Me,
+        details: qe,
+        error: ee.error
       })
     }
 
-    function Ze(UU, jU) {
-      const eU = {
-        wasmBuild: jU.wasm,
-        clientVersion: jU.client
+    function AN(ee, Pe) {
+      const Ne = {
+        wasmBuild: Pe.wasm,
+        clientVersion: Pe.client
       };
-      return gj({
+      return GP({
         kind: "model",
         code: "CORE-modelWorkerPool",
-        site: vU,
+        site: ae,
         fatal: !1,
         message: "the model workers could not start: no model can build",
-        details: eU,
-        error: UU
+        details: Ne,
+        error: ee
       })
     }
 
-    function re(UU, jU, eU) {
-      const nU = {
-        delayMs: String(jU),
-        wasmBuild: eU.wasm,
-        clientVersion: eU.client
+    function nN(ee, Pe, Ne) {
+      const Me = {
+        delayMs: String(Pe),
+        wasmBuild: Ne.wasm,
+        clientVersion: Ne.client
       };
-      UU instanceof YU.e && (nU.status = String(UU.status));
-      return gj({
+      ee instanceof ne.c && (Me.status = String(ee.status));
+      return GP({
         kind: "recovered",
         code: "CORE-modelsModuleRetry",
-        site: vU,
+        site: ae,
         fatal: !1,
         message: "the models module didn't download: fetching it again",
-        details: nU,
-        error: UU
+        details: Me,
+        error: ee
       })
     }
 
-    function Ye(UU, jU) {
-      const eU = {
-        wasmBuild: jU.wasm,
-        clientVersion: jU.client
+    function UN(ee, Pe) {
+      const Ne = {
+        wasmBuild: Pe.wasm,
+        clientVersion: Pe.client
       };
-      return gj({
+      return GP({
         kind: "worldgenLoad",
         code: "CORE-worldgenLoad",
-        site: cU.C,
+        site: ze.F,
         fatal: !1,
         message: "world-gen worker code could not load",
-        details: eU,
-        error: UU
+        details: Ne,
+        error: ee
       })
     }
 
-    function Ie(UU, jU) {
-      const eU = {
-        wasmBuild: jU.wasm,
-        clientVersion: jU.client
+    function wN(ee, Pe) {
+      const Ne = {
+        wasmBuild: Pe.wasm,
+        clientVersion: Pe.client
       };
-      return gj({
+      return GP({
         kind: "texturePackLoad",
         code: "CORE-texturePackLoad",
-        site: nj,
+        site: qP,
         fatal: !1,
         message: "texture pack feed code could not load",
-        details: eU,
-        error: UU
+        details: Ne,
+        error: ee
       })
     }
 
-    function Ge(UU, jU, eU, nU) {
-      const FU = {
-        wasmBuild: nU.wasm,
-        clientVersion: nU.client
+    function EN(ee, Pe, Ne, Me) {
+      const qe = {
+        wasmBuild: Me.wasm,
+        clientVersion: Me.client
       };
-      return gj({
+      return GP({
         kind: "texturePackKeptOut",
-        code: (0, AU.f)("wasm", UU, jU),
-        site: Fj,
+        code: (0, Le.d)("wasm", ee, Pe),
+        site: yP,
         fatal: !1,
-        message: jU.detail,
-        details: FU,
-        error: eU
+        message: Pe.detail,
+        details: qe,
+        error: Ne
       })
     }
 
-    function he(UU, jU) {
+    function TN(ee, Pe) {
       const {
-        frames: eU,
-        acks: nU,
-        mask: FU,
-        outcome: OU
-      } = UU, pU = {
-        frames: String(eU),
-        acks: String(nU),
-        mask: String(FU),
-        outcome: null !== OU && void 0 !== OU ? OU : "resynced",
-        wasmBuild: jU.wasm,
-        clientVersion: jU.client
+        frames: Ne,
+        acks: Me,
+        mask: qe,
+        outcome: ye
+      } = ee, Ye = {
+        frames: String(Ne),
+        acks: String(Me),
+        mask: String(qe),
+        outcome: null !== ye && void 0 !== ye ? ye : "resynced",
+        wasmBuild: Pe.wasm,
+        clientVersion: Pe.client
       };
-      return gj({
+      return GP({
         kind: "recovered",
-        code: "rejoined" === OU ? "CORE-eventOverflowRejoin" : "failed" === OU ? "CORE-eventOverflowFailed" : "CORE-eventOverflow",
-        site: jj,
+        code: "rejoined" === ye ? "CORE-eventOverflowRejoin" : "failed" === ye ? "CORE-eventOverflowFailed" : "CORE-eventOverflow",
+        site: NP,
         fatal: !1,
-        message: `the event buffer refused records in ${eU} frames`,
-        details: pU
+        message: `the event buffer refused records in ${Ne} frames`,
+        details: Ye
       })
     }
 
-    function Ve(UU, jU, eU) {
-      return gj({
+    function oN(ee, Pe, Ne) {
+      return GP({
         kind: "recovered",
         code: "CORE-workerLost",
-        site: UU,
+        site: ee,
         fatal: !1,
-        message: `a ${UU} worker was lost`,
+        message: `a ${ee} worker was lost`,
         details: {
-          reason: jU,
-          wasmBuild: eU.wasm,
-          clientVersion: eU.client
+          reason: Pe,
+          wasmBuild: Ne.wasm,
+          clientVersion: Ne.client
         }
       })
     }
 
-    function ye(UU, jU, eU, nU) {
-      const FU = {
-          reason: UU,
-          pageBuild: nU.build,
-          pageAgeMin: String(Math.floor(nU.ageMs / 6e4)),
-          wasmBuild: eU.wasm,
-          clientVersion: eU.client
+    function gN(ee, Pe, Ne, Me) {
+      const qe = {
+          reason: ee,
+          pageBuild: Me.build,
+          pageAgeMin: String(Math.floor(Me.ageMs / 6e4)),
+          wasmBuild: Ne.wasm,
+          clientVersion: Ne.client
         },
-        OU = jU ? "a world-gen worker's code did not load" : "a world-gen worker was lost";
-      return gj({
+        ye = Pe ? "a world-gen worker's code did not load" : "a world-gen worker was lost";
+      return GP({
         kind: "recovered",
         code: "CORE-worldgenWorkerLost",
-        site: cU.C,
+        site: ze.F,
         fatal: !1,
-        message: OU,
-        details: FU
+        message: ye,
+        details: qe
       })
     }
 
-    function ie(UU, jU, eU) {
-      const nU = {
-        wasmBuild: eU.wasm,
-        clientVersion: eU.client
+    function GN(ee, Pe, Ne) {
+      const Me = {
+        wasmBuild: Ne.wasm,
+        clientVersion: Ne.client
       };
-      return gj({
+      return GP({
         kind: "recovered",
-        code: UU,
-        site: cU.q,
+        code: ee,
+        site: ze.v,
         fatal: !1,
-        message: jU,
-        details: nU
+        message: Pe,
+        details: Me
       })
     }
 
-    function ge(UU, jU) {
-      const eU = {
-        lastReason: UU,
-        wasmBuild: jU.wasm,
-        clientVersion: jU.client
+    function rN(ee, Pe) {
+      const Ne = {
+        lastReason: ee,
+        wasmBuild: Pe.wasm,
+        clientVersion: Pe.client
       };
-      return gj({
+      return GP({
         kind: "recovered",
         code: "CORE-worldgenGaveUp",
-        site: cU.C,
+        site: ze.F,
         fatal: !1,
         message: "no world-gen worker generated: chunks come whole",
-        details: eU
+        details: Ne
       })
     }
 
-    function Qe(UU, jU, eU) {
-      return gj({
+    function BN(ee, Pe, Ne) {
+      return GP({
         kind: "recovered",
         code: "CORE-memoryShed",
-        site: cU.n,
+        site: ze.r,
         fatal: !1,
-        message: `${(0,ZU.r)(UU)}: the session shed load`,
+        message: `${(0,pe.v)(ee)}: the session shed load`,
         details: {
-          cause: UU,
-          ...jU,
-          wasmBuild: eU.wasm,
-          clientVersion: eU.client
+          cause: ee,
+          ...Pe,
+          wasmBuild: Ne.wasm,
+          clientVersion: Ne.client
         }
       })
     }
 
-    function Ce(UU, jU, eU, nU) {
-      var FU, OU;
+    function CN(ee, Pe, Ne, Me) {
+      var qe, ye;
       return {
-        game: UU,
-        cause: jU,
-        census: null === eU ? "none" : JSON.stringify(eU),
-        gpu: null !== (FU = null === (OU = (0, DU.t)()) || void 0 === OU ? void 0 : OU.renderer) && void 0 !== FU ? FU : "",
-        browser: (0, WU.I)(),
-        wasmBuild: nU.wasm,
-        clientVersion: nU.client
+        game: ee,
+        cause: Pe,
+        census: null === Ne ? "none" : JSON.stringify(Ne),
+        gpu: null !== (qe = null === (ye = (0, Se.v)()) || void 0 === ye ? void 0 : ye.renderer) && void 0 !== qe ? qe : "",
+        browser: (0, ue.L)(),
+        wasmBuild: Me.wasm,
+        clientVersion: Me.client
       }
     }
 
-    function me(UU, jU, eU, nU) {
-      const FU = (0, WU.L)(),
-        OU = {
-          ...Ce(UU, jU, eU, nU),
-          renderWarned: String(FU)
+    function fN(ee, Pe, Ne, Me) {
+      const qe = (0, ue.P)(),
+        ye = {
+          ...CN(ee, Pe, Ne, Me),
+          renderWarned: String(qe)
         },
-        pU = `first view drew no whole terrain in ${GU.f/1e3} s, ${jU}${FU?", render warned":""}`;
-      return gj({
+        Ye = `first view drew no whole terrain in ${we.e/1e3} s, ${Pe}${qe?", render warned":""}`;
+      return GP({
         kind: "noTerrain",
         code: "CORE-firstViewNoTerrain",
-        site: Oj,
+        site: YP,
         fatal: !1,
-        message: pU,
-        details: OU
+        message: Ye,
+        details: ye
       })
     }
 
-    function ke(UU, jU, eU, nU, FU) {
-      const OU = {
-          ...Ce(UU, eU.cause, nU, FU),
-          waitedMs: String(Math.round(jU.waitedMs)),
-          visibleMs: String(Math.round(jU.visibleMs)),
-          drawnMs: String(Math.round(jU.drawnMs)),
-          frames: String(jU.frames),
-          renderPending: String(eU.renderPending),
-          viewWait: null === eU.wait ? "none" : eU.wait.slice(0, 6).join(",")
+    function IN(ee, Pe, Ne, Me, qe) {
+      const ye = {
+          ...CN(ee, Ne.cause, Me, qe),
+          waitedMs: String(Math.round(Pe.waitedMs)),
+          visibleMs: String(Math.round(Pe.visibleMs)),
+          drawnMs: String(Math.round(Pe.drawnMs)),
+          frames: String(Pe.frames),
+          renderPending: String(Ne.renderPending),
+          viewWait: null === Ne.wait ? "none" : Ne.wait.slice(0, 6).join(",")
         },
-        pU = (0, NU.g)(jU, eU);
-      return gj({
+        Ye = (0, We.e)(Pe, Ne);
+      return GP({
         kind: "viewUnshown",
         code: "CORE-firstViewUnshown",
-        site: Oj,
+        site: YP,
         fatal: !1,
-        message: pU,
-        details: OU
+        message: Ye,
+        details: ye
       })
     }
 
-    function se(UU, jU, eU, nU) {
-      var FU, OU;
-      const pU = {
-          game: UU,
-          step: jU.step,
-          end: jU.end,
-          matchmaking: String(eU.matchmaking),
-          pack: String(eU.pack),
-          videoAd: eU.videoAd,
-          stepVisibleMs: String(Math.round(jU.stepVisibleMs)),
-          visibleMs: String(Math.round(jU.visibleMs)),
-          stepWaitedMs: String(Math.round(jU.stepWaitedMs)),
-          waitedMs: String(Math.round(jU.waitedMs)),
-          hides: String(jU.hides),
-          seenMs: String(Math.round(jU.seenMs)),
-          rafs: String(jU.rafs),
-          timers: String(jU.timers),
-          timerGapMs: String(Math.round(jU.timerGapMs)),
-          gpu: null !== (FU = null === (OU = (0, DU.t)()) || void 0 === OU ? void 0 : OU.renderer) && void 0 !== FU ? FU : "",
-          browser: (0, WU.I)(),
-          wasmBuild: nU.wasm,
-          clientVersion: nU.client
+    function iN(ee, Pe, Ne, Me) {
+      var qe, ye;
+      const Ye = {
+          game: ee,
+          step: Pe.step,
+          end: Pe.end,
+          matchmaking: String(Ne.matchmaking),
+          pack: String(Ne.pack),
+          videoAd: Ne.videoAd,
+          stepVisibleMs: String(Math.round(Pe.stepVisibleMs)),
+          visibleMs: String(Math.round(Pe.visibleMs)),
+          stepWaitedMs: String(Math.round(Pe.stepWaitedMs)),
+          waitedMs: String(Math.round(Pe.waitedMs)),
+          hides: String(Pe.hides),
+          seenMs: String(Math.round(Pe.seenMs)),
+          rafs: String(Pe.rafs),
+          timers: String(Pe.timers),
+          timerGapMs: String(Math.round(Pe.timerGapMs)),
+          gpu: null !== (qe = null === (ye = (0, Se.v)()) || void 0 === ye ? void 0 : ye.renderer) && void 0 !== qe ? qe : "",
+          browser: (0, ue.L)(),
+          wasmBuild: Me.wasm,
+          clientVersion: Me.client
         },
-        KU = (0, XU.d)(jU, eU);
-      return gj({
+        te = (0, ke.f)(Pe, Ne);
+      return GP({
         kind: "bootUnshown",
         code: "CORE-bootUnshown",
-        site: Oj,
+        site: YP,
         fatal: !1,
-        message: KU,
-        details: pU
+        message: te,
+        details: Ye
       })
     }
 
-    function be(UU, jU, eU, nU, FU) {
-      const OU = (0, fU.d)(),
-        pU = (0, fU.b)(UU, jU, eU, nU, OU),
-        KU = {
-          gpuModel: OU,
-          wasmBuild: FU.wasm,
-          clientVersion: FU.client
+    function ON(ee, Pe, Ne, Me, qe) {
+      const ye = (0, de.f)(),
+        Ye = (0, de.e)(ee, Pe, Ne, Me, ye),
+        te = {
+          gpuModel: ye,
+          wasmBuild: qe.wasm,
+          clientVersion: qe.client
         };
-      return gj({
+      return GP({
         kind: "mainStall",
         code: "CORE-mainStall",
-        site: pj,
+        site: tP,
         fatal: !1,
-        message: pU,
-        details: KU
+        message: Ye,
+        details: te
       })
     }
-    const Me = "pixel_n_change";
+    const cN = "pixel_n_change";
 
-    function xe(UU, jU, eU, nU) {
-      const FU = "CORE-pixelNChange";
-      (0, KU.logClientMeasurement)(Me, nU, {
-        ...eU,
-        code: FU,
-        message: jU
+    function aN(ee, Pe, Ne, Me) {
+      const qe = "CORE-pixelNChange";
+      (0, le.logClientMeasurement)(cN, Me, {
+        ...Ne,
+        code: qe,
+        message: Pe
       });
-      const OU = {
-        ...eU,
-        ...Object.fromEntries(Object.entries(nU).map((UU => {
-          let [jU, eU] = UU;
-          return [jU, String(eU)]
+      const ye = {
+        ...Ne,
+        ...Object.fromEntries(Object.entries(Me).map((ee => {
+          let [Pe, Ne] = ee;
+          return [Pe, String(Ne)]
         })))
       };
-      return gj({
+      return GP({
         kind: "pixelNChange",
-        code: FU,
-        site: wj,
+        code: qe,
+        site: QP,
         fatal: !1,
-        message: jU,
-        details: OU,
-        instance: UU,
+        message: Pe,
+        details: ye,
+        instance: ee,
         toTransport: !1
       })
     }
 
-    function ve(UU, jU, eU) {
-      return gj({
+    function bN(ee, Pe, Ne) {
+      return GP({
         kind: "recovered",
         code: "CORE-workerStartTimeout",
-        site: UU,
+        site: ee,
         fatal: !1,
-        message: `a ${UU} worker did not start`,
+        message: `a ${ee} worker did not start`,
         details: {
-          waitedMs: String(Math.round(jU)),
-          wasmBuild: eU.wasm,
-          clientVersion: eU.client
+          waitedMs: String(Math.round(Pe)),
+          wasmBuild: Ne.wasm,
+          clientVersion: Ne.client
         }
       })
     }
 
-    function Pe(UU, jU, eU) {
-      return gj({
+    function eM(ee, Pe, Ne) {
+      return GP({
         kind: "recovered",
         code: "CORE-replayFault",
-        site: UU,
+        site: ee,
         fatal: !1,
-        message: `the replay's ${UU} failed`,
+        message: `the replay's ${ee} failed`,
         details: {
-          wasmBuild: eU.wasm,
-          clientVersion: eU.client
+          wasmBuild: Ne.wasm,
+          clientVersion: Ne.client
         },
-        error: jU
+        error: Pe
       })
     }
 
-    function de(UU, jU) {
-      const eU = {
-          wasmBuild: jU.wasm,
-          clientVersion: jU.client
+    function PM(ee, Pe) {
+      const Ne = {
+          wasmBuild: Pe.wasm,
+          clientVersion: Pe.client
         },
-        nU = UU instanceof Error ? UU.message : String(UU);
-      return gj({
+        Me = ee instanceof Error ? ee.message : String(ee);
+      return GP({
         kind: "recovered",
         code: "CORE-cameraDirector",
-        site: Tj,
+        site: sP,
         fatal: !1,
         message: "the scripted camera's director threw",
-        details: eU,
-        instance: nU,
-        error: UU
+        details: Ne,
+        instance: Me,
+        error: ee
       })
     }
-    const Un = {
+    const NM = {
       lost: "render device was lost",
       frames_refused: "render device refused a frame",
       start_failed: "renderer couldn't start",
       pipeline_failed: "renderer's pipeline failed"
     };
 
-    function jn(UU) {
-      if (0 === UU) return "none";
-      const jU = [60, 600, 3600].find((jU => UU < jU));
-      return void 0 === jU ? "ge3600" : `lt${jU}`
+    function MM(ee) {
+      if (0 === ee) return "none";
+      const Pe = [60, 600, 3600].find((Pe => ee < Pe));
+      return void 0 === Pe ? "ge3600" : `lt${Pe}`
     }
 
-    function en(UU, jU) {
-      return null === UU ? "unbound" : (0, tU.i)(jU - UU)
+    function qM(ee, Pe) {
+      return null === ee ? "unbound" : (0, Ve.i)(Pe - ee)
     }
-    const nn = ["first", "second", "third"];
+    const yM = ["first", "second", "third"];
 
-    function Fn(UU, jU) {
-      var eU;
-      let nU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : performance.now(),
-        FU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      return [arguments.length > 4 && void 0 !== arguments[4] && arguments[4] ? "light" : "", FU > 0 ? `hidden restore ${null!==(eU=nn[FU-1])&&void 0!==eU?eU:(0,aU.b)(String(FU))}` : "", 0 !== (UU & JU.U.RESTORE_UNHELD) ? "restore unheld" : "", 0 !== (UU & JU.U.LINKS_RUNNING) ? "links running" : "", `frames ${(0,aU.b)(jn(UU&JU.U.FRAMES))}`, `up ${(0,aU.b)(en(jU,nU))}`].filter(Boolean).join(", ")
+    function YM(ee, Pe) {
+      var Ne;
+      let Me = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : performance.now(),
+        qe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      return [arguments.length > 4 && void 0 !== arguments[4] && arguments[4] ? "light" : "", qe > 0 ? `hidden restore ${null!==(Ne=yM[qe-1])&&void 0!==Ne?Ne:(0,He.e)(String(qe))}` : "", 0 !== (ee & he.T.RESTORE_UNHELD) ? "restore unheld" : "", 0 !== (ee & he.T.LINKS_RUNNING) ? "links running" : "", `frames ${(0,He.e)(MM(ee&he.T.FRAMES))}`, `up ${(0,He.e)(qM(Pe,Me))}`].filter(Boolean).join(", ")
     }
-    const On = ", reloading on webgpu after a hidden gpu process kill";
+    const tM = ", reloading on webgpu after a hidden gpu process kill";
 
-    function pn(UU, jU, eU) {
-      const nU = "lost" === jU && void 0 !== eU ? ` (${eU})` : "";
-      return `the ${UU} ${Un[jU]}${nU}`
+    function lM(ee, Pe, Ne) {
+      const Me = "lost" === Pe && void 0 !== Ne ? ` (${Ne})` : "";
+      return `the ${ee} ${NM[Pe]}${Me}`
     }
-    const Kn = {
+    const sM = {
       adapter: null,
       boundAtMs: null,
       indirectHangs: null,
       restoresSkipped: null
     };
 
-    function Tn(UU, jU, eU, nU) {
-      var FU;
+    function QM(ee, Pe, Ne, Me) {
+      var qe;
       let {
-        restoreLost: OU = !1,
-        adapterRemembered: pU = !1,
-        hiddenKillRetry: KU = !1
-      } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {}, TU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : performance.now();
-      const wU = null === eU || void 0 === eU ? void 0 : eU.message,
-        qU = "pipeline_failed" === jU ? jU : eU instanceof SU.h ? "timeout" : (0, tU.r)("frames_refused" === jU, "string" === typeof wU ? wU : "", "destroyed" === un(eU)),
-        uU = null === nU.boundAtMs ? "unbound" : `up${(0,tU.g)(TU-nU.boundAtMs)}`,
-        AU = null === nU.adapter ? "no adapter" : (0, tU.o)(nU.adapter),
-        lU = `${!0===nU.indirectHangs?" ih":""}${!0===nU.restoresSkipped?" nr":""}${OU?" rl":""}${pU?" ar":""}${KU?" hk":""}`,
-        JU = `${qU} ${(0,SU.i)()?"hidden":"visible"} ${uU}${lU} ${AU}`;
-      if ("webgpu" !== UU || "lost" !== jU && "frames_refused" !== jU) return {
-        detail: JU,
+        restoreLost: ye = !1,
+        adapterRemembered: Ye = !1,
+        hiddenKillRetry: te = !1
+      } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {}, le = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : performance.now();
+      const se = null === Ne || void 0 === Ne ? void 0 : Ne.message,
+        Qe = "pipeline_failed" === Pe ? Pe : Ne instanceof Ke.h ? "timeout" : (0, Ve.o)("frames_refused" === Pe, "string" === typeof se ? se : "", "destroyed" === LM(Ne)),
+        xe = null === Me.boundAtMs ? "unbound" : `up${(0,Ve.f)(le-Me.boundAtMs)}`,
+        Re = null === Me.adapter ? "no adapter" : (0, Ve.m)(Me.adapter),
+        Le = `${!0===Me.indirectHangs?" ih":""}${!0===Me.restoresSkipped?" nr":""}${ye?" rl":""}${Ye?" ar":""}${te?" hk":""}`,
+        me = `${Qe} ${(0,Ke.k)()?"hidden":"visible"} ${xe}${Le} ${Re}`;
+      if ("webgpu" !== ee || "lost" !== Pe && "frames_refused" !== Pe) return {
+        detail: me,
         count: void 0
       };
       return {
-        detail: JU,
+        detail: me,
         count: {
           errorKind: "render_lost",
-          error: new Error(JU),
-          code: (0, tU.z)(qU, null !== (FU = nU.boundAtMs) && void 0 !== FU ? FU : TU, TU).code,
+          error: new Error(me),
+          code: (0, Ve.w)(Qe, null !== (qe = Me.boundAtMs) && void 0 !== qe ? qe : le, le).code,
           fields: {
-            renderBackend: CU.c.webgpu
+            renderBackend: Be.d.webgpu
           }
         }
       }
     }
 
-    function wn(UU, jU, eU) {
+    function xM(ee, Pe, Ne) {
       const {
-        count: nU
-      } = Tn("webgpu", UU, jU, eU);
-      void 0 !== nU && mj(nU)
+        count: Me
+      } = QM("webgpu", ee, Pe, Ne);
+      void 0 !== Me && CP(Me)
     }
-    const qn = {
+    const RM = {
       samples: null,
       sunShadows: null,
       renderDistance: null
     };
 
-    function un(UU) {
-      var jU;
-      return null !== (jU = UU instanceof Error ? UU.reason : void 0) && void 0 !== jU ? jU : ""
+    function LM(ee) {
+      var Pe;
+      return null !== (Pe = ee instanceof Error ? ee.reason : void 0) && void 0 !== Pe ? Pe : ""
     }
 
-    function An(UU, jU, nU) {
-      var FU, OU, pU, KU, TU;
+    function mM(ee, Pe, Me) {
+      var qe, ye, Ye, te, le;
       let {
-        from: qU,
-        cause: uU = "lost",
-        restoreLost: AU = !1,
-        adapterRemembered: lU = !1,
-        error: JU,
-        context: zU = Kn,
-        session: fU = qn,
-        hiddenRestores: DU = 0,
-        hiddenKillRetry: RU = !1
-      } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, LU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : performance.now();
+        from: se,
+        cause: xe = "lost",
+        restoreLost: Re = !1,
+        adapterRemembered: Le = !1,
+        error: me,
+        context: he = sM,
+        session: Xe = RM,
+        hiddenRestores: de = 0,
+        hiddenKillRetry: Se = !1
+      } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, Ze = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : performance.now();
       const {
-        detail: SU,
-        count: cU
-      } = Tn(UU, uU, JU, zU, {
-        restoreLost: AU,
-        adapterRemembered: lU,
-        hiddenKillRetry: RU
-      }, LU), NU = {
-        reloadFrom: null !== qU && void 0 !== qU ? qU : "",
-        losses: String(jU),
-        cause: uU,
-        detail: SU,
-        vendor: null !== (FU = null === (OU = zU.adapter) || void 0 === OU ? void 0 : OU.vendor) && void 0 !== FU ? FU : "",
-        architecture: null !== (pU = null === (KU = zU.adapter) || void 0 === KU ? void 0 : KU.architecture) && void 0 !== pU ? pU : "",
-        indirectHangs: String(zU.indirectHangs),
-        restoresSkipped: String(zU.restoresSkipped),
-        restoreLost: String(AU),
-        adapterRemembered: String(lU),
-        lossReason: un(JU),
-        hiddenRestores: String(DU),
-        hiddenKillRetry: String(RU),
-        samples: String(fU.samples),
-        sunShadows: String(fU.sunShadows),
-        renderDistance: String(fU.renderDistance),
-        gpuFamily: null !== (TU = (0, wU.e)()) && void 0 !== TU ? TU : "",
-        browser: (0, WU.I)(),
-        siteUsed: HU.siteUsed,
-        wasmBuild: nU.wasm,
-        clientVersion: nU.client
-      }, XU = "webgpu" !== UU && void 0 !== qU ? function(UU, jU, eU, nU) {
-        return `: ${UU}, ${jU?"restore lost":"not restored"}, up ${(0,aU.b)(en(eU,nU))}`
-      }(qU, AU, zU.boundAtMs, LU) : "", oU = RU ? On : "", EU = `${pn(UU,uU)}${XU}${oU}`, BU = gj({
+        detail: je,
+        count: Ke
+      } = QM(ee, xe, me, he, {
+        restoreLost: Re,
+        adapterRemembered: Le,
+        hiddenKillRetry: Se
+      }, Ze), ze = {
+        reloadFrom: null !== se && void 0 !== se ? se : "",
+        losses: String(Pe),
+        cause: xe,
+        detail: je,
+        vendor: null !== (qe = null === (ye = he.adapter) || void 0 === ye ? void 0 : ye.vendor) && void 0 !== qe ? qe : "",
+        architecture: null !== (Ye = null === (te = he.adapter) || void 0 === te ? void 0 : te.architecture) && void 0 !== Ye ? Ye : "",
+        indirectHangs: String(he.indirectHangs),
+        restoresSkipped: String(he.restoresSkipped),
+        restoreLost: String(Re),
+        adapterRemembered: String(Le),
+        lossReason: LM(me),
+        hiddenRestores: String(de),
+        hiddenKillRetry: String(Se),
+        samples: String(Xe.samples),
+        sunShadows: String(Xe.sunShadows),
+        renderDistance: String(Xe.renderDistance),
+        gpuFamily: null !== (le = (0, Qe.f)()) && void 0 !== le ? le : "",
+        browser: (0, ue.L)(),
+        siteUsed: Fe.siteUsed,
+        wasmBuild: Me.wasm,
+        clientVersion: Me.client
+      }, We = "webgpu" !== ee && void 0 !== se ? function(ee, Pe, Ne, Me) {
+        return `: ${ee}, ${Pe?"restore lost":"not restored"}, up ${(0,He.e)(qM(Ne,Me))}`
+      }(se, Re, he.boundAtMs, Ze) : "", ke = Se ? tM : "", De = `${lM(ee,xe)}${We}${ke}`, Je = GP({
         kind: "recovered",
         code: "CORE-renderLost",
-        site: dU,
+        site: eP,
         fatal: !1,
-        message: EU,
-        details: NU,
-        error: JU,
-        countAs: cU
+        message: De,
+        details: ze,
+        error: me,
+        countAs: Ke
       });
-      return bj("ga", (async () => {
+      return iP("ga", (async () => {
         const {
-          logError: jU
-        } = await Promise.resolve().then((() => eU(5985))), nU = `${tU.d["webgpu"===UU?"WebGPU":"WebGL2"]}\n Error: ${SU}`;
-        jU("warning", nU), jU("error", nU)
-      })), BU
+          logError: Pe
+        } = await Promise.resolve().then((() => Ne(5928))), Me = `${Ve.d["webgpu"===ee?"WebGPU":"WebGL2"]}\n Error: ${je}`;
+        Pe("warning", Me), Pe("error", Me)
+      })), Je
     }
 
-    function Jn(UU, jU) {
-      var eU, nU;
-      const FU = null === UU.name ? "TEXTURE-sources" : null === UU.url ? "TEXTURE-nourl" : UU.error instanceof hU.b ? `TEXTURE-${UU.error.status}` : "TEXTURE-network",
-        OU = null === UU.name ? "terrain textures could not load" : `terrain texture ${UU.name} could not load`,
-        pU = {
-          texture: null !== (eU = UU.name) && void 0 !== eU ? eU : "",
-          url: null !== (nU = UU.url) && void 0 !== nU ? nU : "",
-          wasmBuild: jU.wasm,
-          clientVersion: jU.client
+    function hM(ee, Pe) {
+      var Ne, Me;
+      const qe = null === ee.name ? "TEXTURE-sources" : null === ee.url ? "TEXTURE-nourl" : ee.error instanceof Ee.c ? `TEXTURE-${ee.error.status}` : "TEXTURE-network",
+        ye = null === ee.name ? "terrain textures could not load" : `terrain texture ${ee.name} could not load`,
+        Ye = {
+          texture: null !== (Ne = ee.name) && void 0 !== Ne ? Ne : "",
+          url: null !== (Me = ee.url) && void 0 !== Me ? Me : "",
+          wasmBuild: Pe.wasm,
+          clientVersion: Pe.client
         };
-      return gj({
+      return GP({
         kind: "terrainTexture",
-        code: FU,
-        site: cU.A,
+        code: qe,
+        site: ze.E,
         fatal: !1,
-        message: OU,
-        details: pU,
-        error: UU.error
+        message: ye,
+        details: Ye,
+        error: ee.error
       })
     }
-    const Wn = {
+    const uM = {
       previewAnimations: {
-        site: Uj,
+        site: PP,
         prefix: "ANIMS",
         name: "the previews' animations"
       },
       builtInAnimations: {
-        site: ej,
+        site: MP,
         prefix: "BUILTIN",
         name: "the built-in animations"
       }
     };
 
-    function an(UU, jU, eU, nU) {
+    function HM(ee, Pe, Ne, Me) {
       const {
-        site: FU,
-        prefix: OU,
-        name: pU
-      } = Wn[UU], {
-        stage: KU,
-        error: TU
-      } = eU;
-      return gj({
-        kind: UU,
-        code: "decode" === KU ? null === TU ? `${OU}-decode` : `${OU}-trap` : TU instanceof YU.e ? `${OU}-${TU.status}` : `${OU}-network`,
-        site: FU,
+        site: qe,
+        prefix: ye,
+        name: Ye
+      } = uM[ee], {
+        stage: te,
+        error: le
+      } = Ne;
+      return GP({
+        kind: ee,
+        code: "decode" === te ? null === le ? `${ye}-decode` : `${ye}-trap` : le instanceof ne.c ? `${ye}-${le.status}` : `${ye}-network`,
+        site: qe,
         fatal: !1,
-        message: "decode" === KU ? `${pU} did not decode` : `${pU} could not load`,
+        message: "decode" === te ? `${Ye} did not decode` : `${Ye} could not load`,
         details: {
-          url: jU,
-          wasmBuild: nU.wasm,
-          clientVersion: nU.client
+          url: Pe,
+          wasmBuild: Me.wasm,
+          clientVersion: Me.client
         },
-        error: TU
+        error: le
       })
     }
-    const zn = "staleBuild";
+    const XM = "staleBuild";
 
-    function fn(UU, jU, eU) {
-      const nU = {
-          failedSite: UU.site,
-          url: UU.url,
-          from: UU.from,
-          sameBuild: String(UU.from === jU),
-          reloadMs: String(Math.max(0, Date.now() - UU.at)),
-          wasmBuild: eU.wasm,
-          clientVersion: eU.client
+    function dM(ee, Pe, Ne) {
+      const Me = {
+          failedSite: ee.site,
+          url: ee.url,
+          from: ee.from,
+          sameBuild: String(ee.from === Pe),
+          reloadMs: String(Math.max(0, Date.now() - ee.at)),
+          wasmBuild: Ne.wasm,
+          clientVersion: Ne.client
         },
-        FU = `reloaded into a newer build after ${UU.site} failed to load: ${UU.error}`;
-      return gj({
+        qe = `reloaded into a newer build after ${ee.site} failed to load: ${ee.error}`;
+      return GP({
         kind: "staleBuild",
         code: "CORE-staleBuild",
-        site: zn,
+        site: XM,
         fatal: !1,
-        message: FU,
-        details: nU
+        message: qe,
+        details: Me
       })
     }
   },
-  41996: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => KU,
-      d: () => OU,
-      g: () => pU
+  41545: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => te,
+      f: () => ye,
+      g: () => Ye
     });
-    var nU = eU(41587);
-    const FU = {
+    var Me = Ne(41098);
+    const qe = {
       horizontal: 2,
       vertical: 2
     };
 
-    function OU(UU) {
-      return UU()
+    function ye(ee) {
+      return ee()
     }
 
-    function pU(UU, jU) {
-      return null === jU ? UU : {
-        horizontal: Math.min(UU.horizontal, jU.horizontal),
-        vertical: Math.min(UU.vertical, jU.vertical)
+    function Ye(ee, Pe) {
+      return null === Pe ? ee : {
+        horizontal: Math.min(ee.horizontal, Pe.horizontal),
+        vertical: Math.min(ee.vertical, Pe.vertical)
       }
     }
-    class KU {
-      constructor(UU, jU, eU, nU) {
-        let OU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
-        this.on = UU, this.signals = jU, this.clock = eU, this.onCeiling = nU, this.log = OU, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = UU => this.pacing() || this.held ? new Promise(((jU, eU) => {
+    class te {
+      constructor(ee, Pe, Ne, Me) {
+        let ye = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
+        this.on = ee, this.signals = Pe, this.clock = Ne, this.onCeiling = Me, this.log = ye, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = ee => this.pacing() || this.held ? new Promise(((Pe, Ne) => {
           this.queue.push((() => {
-            let nU;
+            let Me;
             try {
-              nU = UU()
-            } catch (FU) {
-              nU = Promise.reject(FU)
+              Me = ee()
+            } catch (qe) {
+              Me = Promise.reject(qe)
             }
-            return nU.then(jU, eU)
+            return Me.then(Pe, Ne)
           })), this.pump()
-        })) : UU(), this.ceiling = UU ? {
-          ...FU
+        })) : ee(), this.ceiling = ee ? {
+          ...qe
         } : null
       }
       join() {
         if (!this.on) return;
         this.end(), this.joinedAt = this.clock.now(), this.viewed = !1, this.loadsReleased = !1, this.lastStepAt = this.joinedAt, this.rings = 0, this.lastLogAt = this.joinedAt, this.shedsAtJoin = this.signals.sheds(), this.shedLogged = !1, this.signals.resetBaseline();
-        const UU = this.reachableTarget();
-        this.setCeiling(null !== UU && TU(FU, UU) ? null : {
-          ...FU
+        const ee = this.reachableTarget();
+        this.setCeiling(null !== ee && le(qe, ee) ? null : {
+          ...qe
         }), this.scheduleCheck(), this.log("holding the render distance and pacing loads")
       }
       view() {
         null !== this.joinedAt && (this.viewed = !0)
       }
       leave() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        null !== this.joinedAt && (UU ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
+        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        null !== this.joinedAt && (ee ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
       }
       releaseHeld() {
         this.held && this.drainBacklog()
       }
-      setTarget(UU) {
+      setTarget(ee) {
         this.target = {
-          ...UU
+          ...ee
         }
       }
       distanceCeiling() {
@@ -1886,78 +1907,78 @@ export const modules = {
       }
       sessionPace() {
         const {
-          generation: UU
+          generation: ee
         } = this;
-        return jU => UU !== this.generation ? new Promise((() => {})) : this.pace(jU)
+        return Pe => ee !== this.generation ? new Promise((() => {})) : this.pace(Pe)
       }
       check() {
         if (null === this.joinedAt) return;
-        const UU = this.clock.now(),
-          jU = UU - this.joinedAt,
-          eU = jU >= 36e4,
-          nU = eU ? !this.gcHigh() : this.calm();
-        jU >= 3e4 && this.signals.markBaseline(), UU - this.lastLogAt >= 3e4 && (this.lastLogAt = UU, this.logState(jU)), !this.loadsReleased && jU >= 18e4 && nU && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(jU/1e3)} s after the join`), this.drainBacklog());
+        const ee = this.clock.now(),
+          Pe = ee - this.joinedAt,
+          Ne = Pe >= 36e4,
+          Me = Ne ? !this.gcHigh() : this.calm();
+        Pe >= 3e4 && this.signals.markBaseline(), ee - this.lastLogAt >= 3e4 && (this.lastLogAt = ee, this.logState(Pe)), !this.loadsReleased && Pe >= 18e4 && Me && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(Pe/1e3)} s after the join`), this.drainBacklog());
         const {
-          ceiling: FU
-        } = this, OU = this.reachableTarget(), pU = this.signals.sheds() > this.shedsAtJoin;
-        if (pU && null !== FU && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(jU/1e3)} s after the join`)), null !== FU && null !== OU && !pU && nU && jU >= 9e4 && UU - this.lastStepAt >= 3e4) {
-          var KU;
-          const nU = function(UU, jU) {
-            return UU.horizontal < jU.horizontal ? {
-              horizontal: UU.horizontal + 1,
-              vertical: UU.vertical
-            } : UU.vertical < jU.vertical ? {
-              horizontal: UU.horizontal,
-              vertical: UU.vertical + 1
+          ceiling: qe
+        } = this, ye = this.reachableTarget(), Ye = this.signals.sheds() > this.shedsAtJoin;
+        if (Ye && null !== qe && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(Pe/1e3)} s after the join`)), null !== qe && null !== ye && !Ye && Me && Pe >= 9e4 && ee - this.lastStepAt >= 3e4) {
+          var te;
+          const Me = function(ee, Pe) {
+            return ee.horizontal < Pe.horizontal ? {
+              horizontal: ee.horizontal + 1,
+              vertical: ee.vertical
+            } : ee.vertical < Pe.vertical ? {
+              horizontal: ee.horizontal,
+              vertical: ee.vertical + 1
             } : null
-          }(FU, OU);
-          null === nU ? (this.lastStepAt = UU, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(jU/1e3)} s after the join`)) : (eU || (null !== (KU = this.signals.headroomBytes()) && void 0 !== KU ? KU : 1) > 0) && (this.lastStepAt = UU, this.rings++, this.setCeiling(TU(nU, OU) ? null : nU), this.log(`ring ${this.rings} up: render distance [${nU.horizontal}, ${nU.vertical}] of [${OU.horizontal}, ${OU.vertical}], ${Math.round(jU/1e3)} s after the join${eU?" (backstop)":""}`))
+          }(qe, ye);
+          null === Me ? (this.lastStepAt = ee, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(Pe/1e3)} s after the join`)) : (Ne || (null !== (te = this.signals.headroomBytes()) && void 0 !== te ? te : 1) > 0) && (this.lastStepAt = ee, this.rings++, this.setCeiling(le(Me, ye) ? null : Me), this.log(`ring ${this.rings} up: render distance [${Me.horizontal}, ${Me.vertical}] of [${ye.horizontal}, ${ye.vertical}], ${Math.round(Pe/1e3)} s after the join${Ne?" (backstop)":""}`))
         }
-        var wU;
-        if (this.loadsReleased && (null === this.ceiling || pU)) return this.log(`done ${Math.round(jU/1e3)} s after the join: rings ${this.rings}`), null === (wU = this.stopCheck) || void 0 === wU || wU.call(this), void(this.stopCheck = null);
+        var se;
+        if (this.loadsReleased && (null === this.ceiling || Ye)) return this.log(`done ${Math.round(Pe/1e3)} s after the join: rings ${this.rings}`), null === (se = this.stopCheck) || void 0 === se || se.call(this), void(this.stopCheck = null);
         this.scheduleCheck()
       }
       scheduleCheck() {
-        var UU;
-        null === (UU = this.stopCheck) || void 0 === UU || UU.call(this), this.stopCheck = this.clock.after(1e3, (() => {
+        var ee;
+        null === (ee = this.stopCheck) || void 0 === ee || ee.call(this), this.stopCheck = this.clock.after(1e3, (() => {
           this.stopCheck = null, this.check()
         }))
       }
-      logState(UU) {
-        const jU = this.signals.gc(),
-          eU = this.signals.headroomBytes(),
-          FU = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
-        this.log(`${Math.round(UU/1e3)} s: rings ${this.rings}, ceiling ${FU}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===jU?"-":jU.full30s}${!0===(null===jU||void 0===jU?void 0:jU.high)?" high":""}, headroom ` + (null === eU ? "-" : `${Math.round(eU/nU.g)} MiB`))
+      logState(ee) {
+        const Pe = this.signals.gc(),
+          Ne = this.signals.headroomBytes(),
+          qe = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
+        this.log(`${Math.round(ee/1e3)} s: rings ${this.rings}, ceiling ${qe}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===Pe?"-":Pe.full30s}${!0===(null===Pe||void 0===Pe?void 0:Pe.high)?" high":""}, headroom ` + (null === Ne ? "-" : `${Math.round(Ne/Me.d)} MiB`))
       }
       snapshot() {
-        var UU, jU;
+        var ee, Pe;
         return null === this.joinedAt ? {} : {
           rampS: Math.round((this.clock.now() - this.joinedAt) / 1e3),
           rampRings: this.rings,
-          rampCeiling: null !== (UU = null === (jU = this.ceiling) || void 0 === jU ? void 0 : jU.horizontal) && void 0 !== UU ? UU : -1,
+          rampCeiling: null !== (ee = null === (Pe = this.ceiling) || void 0 === Pe ? void 0 : Pe.horizontal) && void 0 !== ee ? ee : -1,
           rampPaced: this.pacing()
         }
       }
       calm() {
-        const UU = this.signals.gc();
-        return null === UU || UU.full30s <= 1 && !UU.high
+        const ee = this.signals.gc();
+        return null === ee || ee.full30s <= 1 && !ee.high
       }
       gcHigh() {
-        var UU;
-        return !0 === (null === (UU = this.signals.gc()) || void 0 === UU ? void 0 : UU.high)
+        var ee;
+        return !0 === (null === (ee = this.signals.gc()) || void 0 === ee ? void 0 : ee.high)
       }
-      setCeiling(UU) {
-        this.ceiling = UU, this.onCeiling(null === UU ? null : {
-          ...UU
+      setCeiling(ee) {
+        this.ceiling = ee, this.onCeiling(null === ee ? null : {
+          ...ee
         })
       }
       end() {
         this.endPacing(), this.drainBacklog()
       }
       endPacing() {
-        var UU, jU, eU;
-        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (UU = this.stopCheck) || void 0 === UU || UU.call(this), this.stopCheck = null, null !== this.ceiling && (jU = this.ceiling, eU = FU, jU.horizontal === eU.horizontal && jU.vertical === eU.vertical) || this.setCeiling({
-          ...FU
+        var ee, Pe, Ne;
+        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (ee = this.stopCheck) || void 0 === ee || ee.call(this), this.stopCheck = null, null !== this.ceiling && (Pe = this.ceiling, Ne = qe, Pe.horizontal === Ne.horizontal && Pe.vertical === Ne.vertical) || this.setCeiling({
+          ...qe
         })
       }
       drainBacklog() {
@@ -1968,105 +1989,105 @@ export const modules = {
       }
       pump() {
         if (this.cancelPump(), this.held) return;
-        const UU = this.pacing() || this.draining;
-        for (; this.queue.length > 0 && (!UU || 0 === this.running);) {
+        const ee = this.pacing() || this.draining;
+        for (; this.queue.length > 0 && (!ee || 0 === this.running);) {
           if (this.pacing() && !this.calm()) {
-            const UU = this.clock.now();
-            if (this.pressureSince ??= UU, UU - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
+            const ee = this.clock.now();
+            if (this.pressureSince ??= ee, ee - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
               this.stopPump = null, this.pump()
             })))
           }
           this.pressureSince = null;
-          const UU = this.queue.shift();
-          if (void 0 === UU) return;
-          this.start(UU)
+          const ee = this.queue.shift();
+          if (void 0 === ee) return;
+          this.start(ee)
         }
         0 === this.queue.length && (this.draining = !1)
       }
       cancelPump() {
-        var UU;
-        null === (UU = this.stopPump) || void 0 === UU || UU.call(this), this.stopPump = null
+        var ee;
+        null === (ee = this.stopPump) || void 0 === ee || ee.call(this), this.stopPump = null
       }
-      start(UU) {
+      start(ee) {
         this.running++;
         const {
-          generation: jU
+          generation: Pe
         } = this;
-        let eU = !1,
-          nU = null;
-        const FU = () => {
-          var UU;
-          eU || (eU = !0, null === (UU = nU) || void 0 === UU || UU(), jU === this.generation && (this.running--, this.pump()))
+        let Ne = !1,
+          Me = null;
+        const qe = () => {
+          var ee;
+          Ne || (Ne = !0, null === (ee = Me) || void 0 === ee || ee(), Pe === this.generation && (this.running--, this.pump()))
         };
-        nU = this.clock.after(1e4, FU), UU().finally(FU)
+        Me = this.clock.after(1e4, qe), ee().finally(qe)
       }
     }
 
-    function TU(UU, jU) {
-      return jU.horizontal <= UU.horizontal && jU.vertical <= UU.vertical
+    function le(ee, Pe) {
+      return Pe.horizontal <= ee.horizontal && Pe.vertical <= ee.vertical
     }
   },
-  41943: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => KU,
-      f: () => FU,
-      i: () => pU,
-      k: () => TU
+  41482: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => te,
+      e: () => qe,
+      f: () => Ye,
+      j: () => le
     });
-    var nU = eU(7970);
-    const FU = 3e4,
-      OU = 900;
+    var Me = Ne(7850);
+    const qe = 3e4,
+      ye = 900;
 
-    function pU(UU, jU) {
-      const eU = null === UU ? 0 : jU - UU;
-      return eU <= OU ? eU : 0
+    function Ye(ee, Pe) {
+      const Ne = null === ee ? 0 : Pe - ee;
+      return Ne <= ye ? Ne : 0
     }
-    class KU {
-      constructor(UU) {
-        this.Hu = UU, this.waitedMs = 0, this.lastMs = null
+    class te {
+      constructor(ee) {
+        this.Tx = ee, this.waitedMs = 0, this.lastMs = null
       }
-      frame(UU, jU) {
-        return !!jU || (this.waitedMs += pU(this.lastMs, UU), this.lastMs = UU, !(this.waitedMs < FU) && (this.Hu(), !0))
+      frame(ee, Pe) {
+        return !!Pe || (this.waitedMs += Ye(this.lastMs, ee), this.lastMs = ee, !(this.waitedMs < qe) && (this.Tx(), !0))
       }
     }
 
-    function TU(UU, jU) {
-      return 0 === (UU & nU.Y.ChunkRequested) ? "no_chunk_request" : 0 === (UU & nU.Y.ChunkStored) ? "chunk_not_stored" : 0 === (UU & nU.Y.MeshLanded) ? "not_meshed" : null === jU ? "no_frame_drawn" : 0 === jU.terrainParts ? "no_terrain_parts" : jU.terrainCompiling > 0 ? "terrain_compiling" : jU.terrainOpaque + jU.terrainTransparent === 0 ? "terrain_not_drawn" : "view_incomplete"
+    function le(ee, Pe) {
+      return 0 === (ee & Me.Z.ChunkRequested) ? "no_chunk_request" : 0 === (ee & Me.Z.ChunkStored) ? "chunk_not_stored" : 0 === (ee & Me.Z.MeshLanded) ? "not_meshed" : null === Pe ? "no_frame_drawn" : 0 === Pe.terrainParts ? "no_terrain_parts" : Pe.terrainCompiling > 0 ? "terrain_compiling" : Pe.terrainOpaque + Pe.terrainTransparent === 0 ? "terrain_not_drawn" : "view_incomplete"
     }
   },
-  41941: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => TU,
-      e: () => pU,
-      f: () => uU,
-      g: () => qU,
-      h: () => wU
+  41478: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => le,
+      c: () => Ye,
+      d: () => xe,
+      e: () => Qe,
+      g: () => se
     });
-    var nU = eU(926),
-      FU = eU(41943);
-    const OU = ["view", "startup", "skipped"];
+    var Me = Ne(916),
+      qe = Ne(41482);
+    const ye = ["view", "startup", "skipped"];
 
-    function pU(UU) {
-      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UU;
-      return 0 === UU.clientWidth || 0 === UU.clientHeight || 0 === jU.width || 0 === jU.height
+    function Ye(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ee;
+      return 0 === ee.clientWidth || 0 === ee.clientHeight || 0 === Pe.width || 0 === Pe.height
     }
 
-    function KU(UU) {
-      if (null === UU) return "none";
-      const [jU, eU, nU, FU] = UU, OU = [
-        ["link", jU],
-        ["terrain", eU],
-        ["held", nU],
-        ["other", FU]
+    function te(ee) {
+      if (null === ee) return "none";
+      const [Pe, Ne, Me, qe] = ee, ye = [
+        ["link", Pe],
+        ["terrain", Ne],
+        ["held", Me],
+        ["other", qe]
       ];
-      let pU = "none",
-        KU = 0;
-      for (const [TU, wU] of OU) wU > KU && (pU = TU, KU = wU);
-      return pU
+      let Ye = "none",
+        te = 0;
+      for (const [le, se] of ye) se > te && (Ye = le, te = se);
+      return Ye
     }
-    class TU {
-      constructor(UU) {
-        this.gap = UU, this.chunkAtMs = null, this.lastFrameMs = null, this.drawnMs = 0, this.frames = 0, this.visibleFromMs = null, this.undrawn = {
+    class le {
+      constructor(ee) {
+        this.gap = ee, this.chunkAtMs = null, this.lastFrameMs = null, this.drawnMs = 0, this.frames = 0, this.visibleFromMs = null, this.undrawn = {
           view: 0,
           startup: 0,
           skipped: 0
@@ -2075,366 +2096,366 @@ export const modules = {
       get open() {
         return null !== this.chunkAtMs && !this.over
       }
-      playerChunk(UU, jU) {
-        null !== this.chunkAtMs || this.over || (this.chunkAtMs = UU, jU || this.pageShown(UU))
+      playerChunk(ee, Pe) {
+        null !== this.chunkAtMs || this.over || (this.chunkAtMs = ee, Pe || this.pageShown(ee))
       }
-      pageShown(UU) {
-        this.open && null === this.visibleFromMs && (this.visibleFromMs = UU, this.gap.restart(UU))
+      pageShown(ee) {
+        this.open && null === this.visibleFromMs && (this.visibleFromMs = ee, this.gap.restart(ee))
       }
-      animationFrame(UU, jU, eU) {
-        !this.open || null === this.visibleFromMs || UU <= this.visibleFromMs || (this.gap.animationFrame(), "paced" === jU ? this.gap.paced() : "skipped" === jU ? this.undrawn.skipped++ : "none" === jU && this.undrawn[eU ? "startup" : "view"]++)
+      animationFrame(ee, Pe, Ne) {
+        !this.open || null === this.visibleFromMs || ee <= this.visibleFromMs || (this.gap.animationFrame(), "paced" === Pe ? this.gap.paced() : "skipped" === Pe ? this.undrawn.skipped++ : "none" === Pe && this.undrawn[Ne ? "startup" : "view"]++)
       }
-      frame(UU) {
-        this.open && (this.drawnMs += (0, FU.i)(this.lastFrameMs, UU), this.lastFrameMs = UU, this.frames++)
+      frame(ee) {
+        this.open && (this.drawnMs += (0, qe.f)(this.lastFrameMs, ee), this.lastFrameMs = ee, this.frames++)
       }
       shown() {
         this.over = !0, this.gap.stop()
       }
-      end(UU, jU) {
+      end(ee, Pe) {
         if (null === this.chunkAtMs || this.over) return null;
-        if (this.over = !0, "ad" === UU) return this.gap.stop(), null;
-        const eU = null === this.visibleFromMs ? null : this.gap.words(!1, jU);
+        if (this.over = !0, "ad" === ee) return this.gap.stop(), null;
+        const Ne = null === this.visibleFromMs ? null : this.gap.words(!1, Pe);
         return this.gap.stop(), {
-          end: UU,
-          waitedMs: Math.max(jU - this.chunkAtMs, 0),
-          visibleMs: null === this.visibleFromMs ? 0 : Math.max(jU - this.visibleFromMs, 0),
+          end: ee,
+          waitedMs: Math.max(Pe - this.chunkAtMs, 0),
+          visibleMs: null === this.visibleFromMs ? 0 : Math.max(Pe - this.visibleFromMs, 0),
           drawnMs: this.drawnMs,
           frames: this.frames,
           undrawn: {
             ...this.undrawn
           },
-          page: eU
+          page: Ne
         }
       }
     }
 
-    function wU(UU) {
-      return UU < 5e3 ? "brief" : UU < 15e3 ? "short" : UU < 6e4 ? "long" : "very_long"
+    function se(ee) {
+      return ee < 5e3 ? "brief" : ee < 15e3 ? "short" : ee < 6e4 ? "long" : "very_long"
     }
 
-    function qU(UU, jU) {
-      var eU, nU;
-      const FU = [...null === UU.page ? [] : UU.page.split(" "), ...OU.filter((jU => UU.undrawn[jU] > 0)).map((UU => `undrawn:${UU}`)), ...jU.canvasEmpty ? ["canvas:empty"] : []];
-      return uU([
-        ["", `first view unshown, ${jU.cause}, ended ${UU.end}`],
-        [", ", 0 === UU.visibleMs ? "visible none" : `visible ${wU(UU.visibleMs)}`],
-        [", ", 0 === UU.frames ? "no frames" : `drew ${wU(UU.drawnMs)}`], ...FU.map(((UU, jU) => [0 === jU ? ", " : " ", UU])), [", ", `waited ${wU(UU.waitedMs)}`],
-        [", ", jU.bound ? "bound" : "unbound"], ...jU.preload ? [
+    function Qe(ee, Pe) {
+      var Ne, Me;
+      const qe = [...null === ee.page ? [] : ee.page.split(" "), ...ye.filter((Pe => ee.undrawn[Pe] > 0)).map((ee => `undrawn:${ee}`)), ...Pe.canvasEmpty ? ["canvas:empty"] : []];
+      return xe([
+        ["", `first view unshown, ${Pe.cause}, ended ${ee.end}`],
+        [", ", 0 === ee.visibleMs ? "visible none" : `visible ${se(ee.visibleMs)}`],
+        [", ", 0 === ee.frames ? "no frames" : `drew ${se(ee.drawnMs)}`], ...qe.map(((ee, Pe) => [0 === Pe ? ", " : " ", ee])), [", ", `waited ${se(ee.waitedMs)}`],
+        [", ", Pe.bound ? "bound" : "unbound"], ...Pe.preload ? [
           [", ", "preload"]
         ] : [],
-        [", ", jU.startupLoaded ? "startup in" : "startup out"],
-        [", ", jU.renderPending > 0 ? "render pending" : "render resolved"],
-        [", ", `lacked ${KU(jU.wait)}${(null!==(eU=null===(nU=jU.wait)||void 0===nU?void 0:nU[4])&&void 0!==eU?eU:0)>0?" gapped":""}`]
+        [", ", Pe.startupLoaded ? "startup in" : "startup out"],
+        [", ", Pe.renderPending > 0 ? "render pending" : "render resolved"],
+        [", ", `lacked ${te(Pe.wait)}${(null!==(Ne=null===(Me=Pe.wait)||void 0===Me?void 0:Me[4])&&void 0!==Ne?Ne:0)>0?" gapped":""}`]
       ])
     }
 
-    function uU(UU) {
-      let jU = "";
-      for (const [eU, FU] of UU) {
-        const UU = jU + eU + FU;
-        if (UU.length > nU.bb) break;
-        jU = UU
+    function xe(ee) {
+      let Pe = "";
+      for (const [Ne, qe] of ee) {
+        const ee = Pe + Ne + qe;
+        if (ee.length > Me.qb) break;
+        Pe = ee
       }
-      return jU
+      return Pe
     }
   },
-  41950: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => nU,
-      g: () => zU,
-      i: () => WU,
-      m: () => aU,
-      n: () => AU,
-      q: () => lU,
-      r: () => qU,
-      u: () => uU,
-      x: () => JU
+  41496: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Me,
+      f: () => He,
+      i: () => he,
+      j: () => ue,
+      k: () => Re,
+      l: () => Le,
+      n: () => Qe,
+      o: () => xe,
+      r: () => me
     });
-    class nU extends Error {
-      constructor(UU) {
-        super(`the join's code did not load: ${UU instanceof Error?UU.message:String(UU)}`, {
-          cause: UU
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === UU || void 0 === UU ? void 0 : UU.request
+    class Me extends Error {
+      constructor(ee) {
+        super(`the join's code did not load: ${ee instanceof Error?ee.message:String(ee)}`, {
+          cause: ee
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === ee || void 0 === ee ? void 0 : ee.request
       }
     }
-    let FU = null,
-      OU = null,
-      pU = null;
-    const KU = [];
-    let TU = null;
+    let qe = null,
+      ye = null,
+      Ye = null;
+    const te = [];
+    let le = null;
 
-    function wU(UU, jU) {
+    function se(ee, Pe) {
       try {
-        UU(jU)
-      } catch (eU) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", eU)
+        ee(Pe)
+      } catch (Ne) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", Ne)
       }
     }
 
-    function qU() {
-      return TU
+    function Qe() {
+      return le
     }
 
-    function uU(UU) {
-      null === TU ? KU.push(UU) : wU(UU, TU)
+    function xe(ee) {
+      null === le ? te.push(ee) : se(ee, le)
     }
 
-    function AU(UU) {
-      return FU ??= Promise.all([eU.e(104), eU.e(139), eU.e(219), eU.e(110), eU.e(262), eU.e(296), eU.e(137), eU.e(315), eU.e(132), eU.e(350), eU.e(294), eU.e(351), eU.e(115), eU.e(116), eU.e(265), eU.e(61), eU.e(128), eU.e(361), eU.e(337), eU.e(168), eU.e(314), eU.e(353), eU.e(84)]).then((() => eU(46745))).then((jU => {
-        jU.loadAudio(UU), TU = jU;
-        for (const UU of KU.splice(0)) wU(UU, jU);
-        return jU
-      })).catch((UU => {
-        throw FU = null, UU
-      })), FU
+    function Re(ee) {
+      return qe ??= Promise.all([Ne.e(104), Ne.e(139), Ne.e(219), Ne.e(110), Ne.e(260), Ne.e(296), Ne.e(137), Ne.e(315), Ne.e(132), Ne.e(351), Ne.e(294), Ne.e(352), Ne.e(115), Ne.e(116), Ne.e(264), Ne.e(61), Ne.e(128), Ne.e(363), Ne.e(337), Ne.e(354), Ne.e(168), Ne.e(314), Ne.e(355), Ne.e(84)]).then((() => Ne(46231))).then((Pe => {
+        Pe.loadAudio(ee), le = Pe;
+        for (const ee of te.splice(0)) se(ee, Pe);
+        return Pe
+      })).catch((ee => {
+        throw qe = null, ee
+      })), qe
     }
-    async function lU(UU, jU) {
+    async function Le(ee, Pe) {
       try {
-        const eU = await AU(UU);
-        await eU.loadClientGame(jU)
-      } catch (eU) {
-        throw new nU(eU)
+        const Ne = await Re(ee);
+        await Ne.loadClientGame(Pe)
+      } catch (Ne) {
+        throw new Me(Ne)
       }
     }
 
-    function JU(UU, jU) {
-      OU = {
-        running: UU,
-        shell: jU
+    function me(ee, Pe) {
+      ye = {
+        running: ee,
+        shell: Pe
       }
     }
 
-    function WU() {
-      return pU
+    function he() {
+      return Ye
     }
-    async function aU(UU) {
-      const jU = OU;
-      if ((null === jU || void 0 === jU ? void 0 : jU.running) !== UU) throw new Error("the core's session has ended");
-      const eU = await AU(jU.shell.audio).catch((UU => {
-        throw new nU(UU)
+    async function ue(ee) {
+      const Pe = ye;
+      if ((null === Pe || void 0 === Pe ? void 0 : Pe.running) !== ee) throw new Error("the core's session has ended");
+      const Ne = await Re(Pe.shell.audio).catch((ee => {
+        throw new Me(ee)
       }));
-      if (null !== pU) return pU;
-      if (OU !== jU || UU.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (pU = eU.startGameHost(UU, jU.shell), null === pU) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return pU
+      if (null !== Ye) return Ye;
+      if (ye !== Pe || ee.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (Ye = Ne.startGameHost(ee, Pe.shell), null === Ye) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return Ye
     }
 
-    function zU() {
-      null !== pU && (null !== TU ? TU.endGameHost(pU) : pU.closeGame()), pU = null, OU = null
+    function He() {
+      null !== Ye && (null !== le ? le.endGameHost(Ye) : Ye.closeGame()), Ye = null, ye = null
     }
   },
-  41952: (UU, jU, eU) => {
-    eU.d(jU, {
-      A: () => AU,
-      B: () => uU,
-      F: () => KU,
-      d: () => wU,
-      h: () => OU,
-      l: () => pU,
-      n: () => FU,
-      r: () => lU,
-      v: () => qU,
-      w: () => TU
+  41503: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => se,
+      f: () => ye,
+      h: () => Ye,
+      k: () => qe,
+      o: () => Le,
+      r: () => Qe,
+      s: () => le,
+      v: () => Re,
+      x: () => xe,
+      y: () => te
     });
-    var nU = eU(2550);
-    const FU = new Uint8Array([12]),
-      OU = 2e3,
-      pU = 257;
+    var Me = Ne(2506);
+    const qe = new Uint8Array([12]),
+      ye = 2e3,
+      Ye = 257;
 
-    function KU(UU) {
-      const jU = new Uint8Array(4);
-      return new DataView(jU.buffer).setUint32(0, UU, !0), jU
+    function te(ee) {
+      const Pe = new Uint8Array(4);
+      return new DataView(Pe.buffer).setUint32(0, ee, !0), Pe
     }
-    class TU extends Error {
+    class le extends Error {
       constructor() {
         super("the game was left while it reconnected"), this.name = "AbortError"
       }
     }
-    class wU extends Error {
-      constructor(UU, jU) {
-        let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          FU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        super(UU), this.stage = jU, this.code = eU, this.serverText = nU, this.socketOpened = FU, this.name = "JoinError"
+    class se extends Error {
+      constructor(ee, Pe) {
+        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          qe = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        super(ee), this.stage = Pe, this.code = Ne, this.serverText = Me, this.socketOpened = qe, this.name = "JoinError"
       }
     }
-    class qU extends Error {
-      constructor(UU) {
-        super(UU), this.final = !0, this.name = "ResumeRefusedError"
+    class Qe extends Error {
+      constructor(ee) {
+        super(ee), this.final = !0, this.name = "ResumeRefusedError"
       }
     }
-    class uU extends Error {
-      constructor(UU) {
-        super((0, nU.f)(UU), {
-          cause: UU
+    class xe extends Error {
+      constructor(ee) {
+        super((0, Me.d)(ee), {
+          cause: ee
         }), this.name = "TrafficCheckError"
       }
     }
-    class AU extends Error {
-      constructor(UU, jU, eU) {
-        let nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        super(UU, {
-          cause: eU
-        }), this.networkLost = jU, this.httpStatus = nU, this.name = "SeatRequestError"
+    class Re extends Error {
+      constructor(ee, Pe, Ne) {
+        let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        super(ee, {
+          cause: Ne
+        }), this.networkLost = Pe, this.httpStatus = Me, this.name = "SeatRequestError"
       }
     }
-    class lU extends Error {
-      constructor(UU, jU) {
-        let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        super(UU), this.code = jU, this.serverText = eU, this.name = "MatchmakeError"
+    class Le extends Error {
+      constructor(ee, Pe) {
+        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        super(ee), this.code = Pe, this.serverText = Ne, this.name = "MatchmakeError"
       }
     }
   },
-  41958: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => aU,
-      h: () => zU,
-      e: () => WU
+  41508: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => ue,
+      i: () => He,
+      h: () => he
     });
-    var nU = eU(4995),
-      FU = eU(3523),
-      OU = eU(13183),
-      pU = eU(9828),
-      KU = eU(41962);
-    const TU = {
+    var Me = Ne(4915),
+      qe = Ne(3465),
+      ye = Ne(12978),
+      Ye = Ne(9605),
+      te = Ne(41517);
+    const le = {
         seat: "seat_timeout",
         socket_unopened: "socket_timeout_unopened",
         socket: "socket_timeout"
       },
-      wU = {
+      se = {
         seat: "seat_lost",
         socket_unopened: "socket_unopened",
         socket: "socket_closed"
       };
 
-    function qU(UU, jU) {
-      if (UU instanceof pU.e) return {
-        at: TU[jU],
+    function Qe(ee, Pe) {
+      if (ee instanceof Ye.d) return {
+        at: le[Pe],
         code: 0
       };
-      const eU = (0, OU.e)(UU),
-        nU = "number" === typeof eU ? eU : 0;
-      return null !== (0, KU.f)(nU).name ? {
+      const Ne = (0, ye.d)(ee),
+        Me = "number" === typeof Ne ? Ne : 0;
+      return null !== (0, te.i)(Me).name ? {
         at: "refused",
-        code: nU
+        code: Me
       } : {
-        at: wU[jU],
-        code: nU
+        at: se[Pe],
+        code: Me
       }
     }
-    var uU = eU(41952),
-      AU = eU(41969);
-    const lU = "seat reservation expired.",
-      JU = "early_leave";
+    var xe = Ne(41503),
+      Re = Ne(41522);
+    const Le = "seat reservation expired.",
+      me = "early_leave";
 
-    function WU(UU) {
-      if (UU instanceof pU.e) return "expected";
-      if (UU instanceof uU.A) return UU.networkLost ? "expected" : "unrecognised";
-      if (UU instanceof uU.d) {
-        if ("closed" === UU.stage && (0 === UU.code || (0, FU.g)(UU.code))) return "expected";
-        if ("roomError" === UU.stage && (UU.serverText === lU || UU.serverText === JU)) return "expected"
+    function he(ee) {
+      if (ee instanceof Ye.d) return "expected";
+      if (ee instanceof xe.v) return ee.networkLost ? "expected" : "unrecognised";
+      if (ee instanceof xe.d) {
+        if ("closed" === ee.stage && (0 === ee.code || (0, qe.f)(ee.code))) return "expected";
+        if ("roomError" === ee.stage && (ee.serverText === Le || ee.serverText === me)) return "expected"
       }
-      return UU instanceof uU.d || UU instanceof uU.r ? null === (0, KU.f)(UU.code).name ? "unrecognised" : "known" : (0, nU.g)(UU) ? "expected" : UU instanceof uU.B || UU instanceof AU.b ? "known" : "unrecognised"
+      return ee instanceof xe.d || ee instanceof xe.o ? null === (0, te.i)(ee.code).name ? "unrecognised" : "known" : (0, Me.g)(ee) ? "expected" : ee instanceof xe.x || ee instanceof Re.b ? "known" : "unrecognised"
     }
 
-    function aU(UU) {
-      return UU instanceof pU.e ? "timedOut" : "expected" !== WU(UU) || (0, nU.g)(UU) || UU instanceof uU.d && 1001 === UU.code ? void 0 : "failed"
+    function ue(ee) {
+      return ee instanceof Ye.d ? "timedOut" : "expected" !== he(ee) || (0, Me.g)(ee) || ee instanceof xe.d && 1001 === ee.code ? void 0 : "failed"
     }
 
-    function zU(UU) {
-      return UU instanceof uU.d && "attach" !== UU.stage ? qU(UU, "closed" !== UU.stage || UU.socketOpened ? "socket" : "socket_unopened") : UU instanceof uU.A ? {
+    function He(ee) {
+      return ee instanceof xe.d && "attach" !== ee.stage ? Qe(ee, "closed" !== ee.stage || ee.socketOpened ? "socket" : "socket_unopened") : ee instanceof xe.v ? {
         at: "seat_lost",
-        code: UU.httpStatus
-      } : UU instanceof uU.r || UU instanceof pU.e ? qU(UU, UU instanceof pU.e ? UU.leg : "seat") : void 0
+        code: ee.httpStatus
+      } : ee instanceof xe.o || ee instanceof Ye.d ? Qe(ee, ee instanceof Ye.d ? ee.leg : "seat") : void 0
     }
   },
-  41973: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => qU,
-      c: () => AU,
-      f: () => uU
+  41530: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Qe,
+      g: () => Re,
+      j: () => xe
     });
-    var nU = eU(32);
-    const FU = "wasmJoinWarm",
-      OU = 8,
-      pU = 64;
+    var Me = Ne(37);
+    const qe = "wasmJoinWarm",
+      ye = 8,
+      Ye = 64;
 
-    function KU(UU) {
-      return "number" === typeof UU && Number.isInteger(UU) && UU >= 0 && UU <= 4294967295
+    function te(ee) {
+      return "number" === typeof ee && Number.isInteger(ee) && ee >= 0 && ee <= 4294967295
     }
 
-    function TU(UU) {
-      if ("object" !== typeof UU || null === UU) return !1;
+    function le(ee) {
+      if ("object" !== typeof ee || null === ee) return !1;
       const {
-        game: jU,
-        codes: eU
-      } = UU;
-      return "string" === typeof jU && "" !== jU && Array.isArray(eU) && eU.every(KU)
+        game: Pe,
+        codes: Ne
+      } = ee;
+      return "string" === typeof Pe && "" !== Pe && Array.isArray(Ne) && Ne.every(te)
     }
 
-    function wU(UU) {
-      const jU = UU.getItem(FU);
-      return Array.isArray(jU) ? jU.filter(TU).slice(0, OU) : []
+    function se(ee) {
+      const Pe = ee.getItem(qe);
+      return Array.isArray(Pe) ? Pe.filter(le).slice(0, ye) : []
     }
 
-    function qU(UU) {
-      var jU;
-      const eU = wU(arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nU.g),
-        FU = null === UU ? eU[0] : eU.find((jU => jU.game === UU));
-      return Uint32Array.from(null !== (jU = null === FU || void 0 === FU ? void 0 : FU.codes.slice(0, pU)) && void 0 !== jU ? jU : [])
+    function Qe(ee) {
+      var Pe;
+      const Ne = se(arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Me.k),
+        qe = null === ee ? Ne[0] : Ne.find((Pe => Pe.game === ee));
+      return Uint32Array.from(null !== (Pe = null === qe || void 0 === qe ? void 0 : qe.codes.slice(0, Ye)) && void 0 !== Pe ? Pe : [])
     }
 
-    function uU() {
-      var UU, jU;
-      return null !== (UU = null === (jU = wU(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nU.g)[0]) || void 0 === jU ? void 0 : jU.game) && void 0 !== UU ? UU : null
+    function xe() {
+      var ee, Pe;
+      return null !== (ee = null === (Pe = se(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Me.k)[0]) || void 0 === Pe ? void 0 : Pe.game) && void 0 !== ee ? ee : null
     }
 
-    function AU(UU, jU) {
-      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : nU.g;
-      const TU = Array.from(jU).filter(KU).slice(0, pU);
-      if ("" === UU || 0 === TU.length) return;
-      const qU = wU(eU).filter((jU => jU.game !== UU));
-      eU.setItem(FU, [{
-        game: UU,
-        codes: TU
-      }, ...qU].slice(0, OU))
+    function Re(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Me.k;
+      const le = Array.from(Pe).filter(te).slice(0, Ye);
+      if ("" === ee || 0 === le.length) return;
+      const Qe = se(Ne).filter((Pe => Pe.game !== ee));
+      Ne.setItem(qe, [{
+        game: ee,
+        codes: le
+      }, ...Qe].slice(0, ye))
     }
   },
-  41988: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => wU,
-      g: () => qU,
-      k: () => JU,
-      m: () => AU
+  41541: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => se,
+      d: () => Qe,
+      h: () => me,
+      j: () => Re
     });
-    var nU = eU(3470),
-      FU = eU(7964),
-      OU = eU(41996),
-      pU = eU(41998),
-      KU = eU(42001),
-      TU = eU(41593);
-    const wU = 395,
-      qU = 2147483648,
-      uU = new Uint8Array(0);
-    class AU extends Error {
+    var Me = Ne(3402),
+      qe = Ne(7847),
+      ye = Ne(41545),
+      Ye = Ne(41553),
+      te = Ne(41555),
+      le = Ne(41100);
+    const se = 395,
+      Qe = 2147483648,
+      xe = new Uint8Array(0);
+    class Re extends Error {
       constructor() {
         super(...arguments), this.name = "ModelRingError"
       }
     }
-    class lU extends Error {
+    class Le extends Error {
       constructor() {
         super(...arguments), this.name = "ModelPackRefusedError"
       }
     }
-    class JU {
-      constructor(UU, jU, eU) {
-        var nU, FU, KU, TU, wU;
-        let qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        this.files = UU, this.onFailure = eU, this.ready = [], this.pending = new Map, this.written = new Map, this.drawn = new Map, this.undrawn = new Set, this.Wu = new Map, this.keptTotal = 0, this.refusedPack = new Map, this.startupLeft = void 0, this.fetchFile = void 0, this.build = void 0, this.onWritten = void 0, this.onTaken = void 0, this.onPackFileFailed = void 0, this.refreshes = 0, this.nextSeq = 1;
-        const uU = null !== (nU = qU.pace) && void 0 !== nU ? nU : OU.d,
-          AU = null !== (FU = qU.fetchFile) && void 0 !== FU ? FU : UU => (0, pU.h)(UU);
-        this.fetchFile = UU => uU((() => AU(UU))), this.build = (UU, eU) => uU((() => jU(UU, eU))), this.onWritten = null !== (KU = qU.onWritten) && void 0 !== KU ? KU : null, this.onTaken = null !== (TU = qU.onTaken) && void 0 !== TU ? TU : null, this.onPackFileFailed = null !== (wU = qU.onPackFileFailed) && void 0 !== wU ? wU : null, this.startupLeft = new Set(UU.startup);
-        for (const OU of UU.startup) this.request(OU)
+    class me {
+      constructor(ee, Pe, Ne) {
+        var Me, qe, te, le, se;
+        let Qe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+        this.files = ee, this.onFailure = Ne, this.ready = [], this.pending = new Map, this.written = new Map, this.drawn = new Map, this.undrawn = new Set, this.Ax = new Map, this.keptTotal = 0, this.refusedPack = new Map, this.startupLeft = void 0, this.fetchFile = void 0, this.build = void 0, this.onWritten = void 0, this.onTaken = void 0, this.onPackFileFailed = void 0, this.refreshes = 0, this.nextSeq = 1;
+        const xe = null !== (Me = Qe.pace) && void 0 !== Me ? Me : ye.f,
+          Re = null !== (qe = Qe.fetchFile) && void 0 !== qe ? qe : ee => (0, Ye.i)(ee);
+        this.fetchFile = ee => xe((() => Re(ee))), this.build = (ee, Ne) => xe((() => Pe(ee, Ne))), this.onWritten = null !== (te = Qe.onWritten) && void 0 !== te ? te : null, this.onTaken = null !== (le = Qe.onTaken) && void 0 !== le ? le : null, this.onPackFileFailed = null !== (se = Qe.onPackFileFailed) && void 0 !== se ? se : null, this.startupLeft = new Set(ee.startup);
+        for (const ye of ee.startup) this.request(ye)
       }
       get startupDone() {
         return 0 === this.startupLeft.size
@@ -2454,440 +2475,443 @@ export const modules = {
       get keptBytes() {
         return this.keptTotal
       }
-      drawnUrl(UU) {
-        return this.drawn.get(UU)
+      drawnUrl(ee) {
+        return this.drawn.get(ee)
       }
-      request(UU) {
-        const jU = this.pending.get(UU);
-        if (!0 === (null === jU || void 0 === jU ? void 0 : jU.ask)) return;
-        const eU = this.Bu(UU, !0);
-        eU.recheck = void 0 !== jU;
-        const nU = this.drawn.get(UU);
-        if (void 0 !== nU) return eU.held = !0, eU.recheck = !0, void this.fetch(UU, eU, nU);
-        this.fetchWanted(UU, eU)
+      request(ee) {
+        const Pe = this.pending.get(ee);
+        if (!0 === (null === Pe || void 0 === Pe ? void 0 : Pe.ask)) return;
+        const Ne = this.bx(ee, !0);
+        Ne.recheck = void 0 !== Pe;
+        const Me = this.drawn.get(ee);
+        if (void 0 !== Me) return Ne.held = !0, Ne.recheck = !0, void this.fetch(ee, Ne, Me);
+        this.fetchWanted(ee, Ne)
       }
       async refresh() {
-        const UU = ++this.refreshes,
-          jU = new Set;
-        for (const OU of [this.drawn.keys(), this.written.keys(), this.pending.keys(), this.undrawn.values()])
-          for (const UU of OU) 0 === (UU & pU.f) && jU.add(UU);
-        const eU = [...jU];
-        let nU;
+        const ee = ++this.refreshes,
+          Pe = new Set;
+        for (const ye of [this.drawn.keys(), this.written.keys(), this.pending.keys(), this.undrawn.values()])
+          for (const ee of ye) 0 === (ee & Ye.e) && Pe.add(ee);
+        const Ne = [...Pe];
+        let Me;
         try {
-          nU = await Promise.all(eU.map((UU => this.wanted(UU))))
+          Me = await Promise.all(Ne.map((ee => this.wanted(ee))))
         } catch {
           return null
         }
-        if (UU !== this.refreshes) return null;
-        const FU = {
+        if (ee !== this.refreshes) return null;
+        const qe = {
           resent: 0,
           refetched: 0,
-          delivered: eU.filter((UU => this.drawn.has(UU))).length
+          delivered: Ne.filter((ee => this.drawn.has(ee))).length
         };
-        return eU.forEach(((UU, jU) => {
+        return Ne.forEach(((ee, Pe) => {
           const {
-            url: eU,
-            inPlaceOf: OU
-          } = nU[jU], pU = this.pending.get(UU);
-          if (void 0 !== pU) {
-            if (pU.held || void 0 === pU.url) return void(pU.recheck = !0);
-            if (pU.url === eU) return;
-            FU.refetched++;
-            const jU = this.Bu(UU, pU.ask);
-            return jU.recheck = pU.recheck, void this.fetch(UU, jU, eU, OU)
+            url: Ne,
+            inPlaceOf: ye
+          } = Me[Pe], Ye = this.pending.get(ee);
+          if (void 0 !== Ye) {
+            if (Ye.held || void 0 === Ye.url) return void(Ye.recheck = !0);
+            if (Ye.url === Ne) return;
+            qe.refetched++;
+            const Pe = this.bx(ee, Ye.ask);
+            return Pe.recheck = Ye.recheck, void this.fetch(ee, Pe, Ne, ye)
           }
-          const KU = this.written.get(UU);
-          void 0 === KU ? this.drawn.get(UU) !== (null !== eU && void 0 !== eU ? eU : void 0) && (FU.resent++, this.fetch(UU, this.Bu(UU, !1), eU, OU)) : KU.url !== (null !== eU && void 0 !== eU ? eU : "") && (KU.attempt.recheck = !0)
-        })), FU
+          const te = this.written.get(ee);
+          void 0 === te ? this.drawn.get(ee) !== (null !== Ne && void 0 !== Ne ? Ne : void 0) && (qe.resent++, this.fetch(ee, this.bx(ee, !1), Ne, ye)) : te.url !== (null !== Ne && void 0 !== Ne ? Ne : "") && (te.attempt.recheck = !0)
+        })), qe
       }
-      taken(UU, jU) {
-        const eU = new Set,
-          nU = new Set;
-        for (const FU of Array.from(jU)) 0 === (FU & qU) ? eU.add(FU) : nU.add((FU & ~qU) >>> 0);
-        for (const [FU, OU] of this.written) OU.seq > UU || (this.written.delete(FU), eU.has(OU.seq) ? this.refusedFile(FU, OU) : this.takenFile(FU, OU, !OU.empty && !nU.has(OU.seq)))
+      taken(ee, Pe) {
+        const Ne = new Set,
+          Me = new Set;
+        for (const qe of Array.from(Pe)) 0 === (qe & Qe) ? Ne.add(qe) : Me.add((qe & ~Qe) >>> 0);
+        for (const [qe, ye] of this.written) ye.seq > ee || (this.written.delete(qe), Ne.has(ye.seq) ? this.refusedFile(qe, ye) : this.takenFile(qe, ye, !ye.empty && !Me.has(ye.seq)))
       }
-      takenFile(UU, jU, eU) {
+      takenFile(ee, Pe, Ne) {
         const {
-          attempt: nU
-        } = jU;
-        if (eU) {
-          var FU;
-          this.drawn.set(UU, jU.url), this.undrawn.delete(UU), void 0 !== nU.inPlaceOf ? this.refusedPack.set(UU, nU.inPlaceOf) : nU.held || this.refusedPack.delete(UU), null === (FU = this.onTaken) || void 0 === FU || FU.call(this, UU, !0);
-          const eU = this.pending.get(UU);
-          if (!0 === (null === eU || void 0 === eU ? void 0 : eU.held) && eU.url !== jU.url) {
-            const eU = this.Bu(UU, !0);
-            eU.held = !0, eU.recheck = !0, this.fetch(UU, eU, jU.url)
+          attempt: Me
+        } = Pe;
+        if (Ne) {
+          var qe;
+          this.drawn.set(ee, Pe.url), this.undrawn.delete(ee), void 0 !== Me.inPlaceOf ? this.refusedPack.set(ee, Me.inPlaceOf) : Me.held || this.refusedPack.delete(ee), null === (qe = this.onTaken) || void 0 === qe || qe.call(this, ee, !0);
+          const Ne = this.pending.get(ee);
+          if (!0 === (null === Ne || void 0 === Ne ? void 0 : Ne.held) && Ne.url !== Pe.url) {
+            const Ne = this.bx(ee, !0);
+            Ne.held = !0, Ne.recheck = !0, this.fetch(ee, Ne, Pe.url)
           }
         } else {
-          var OU;
-          this.drawn.has(UU) || this.undrawn.add(UU), null === (OU = this.onTaken) || void 0 === OU || OU.call(this, UU, !1)
+          var ye;
+          this.drawn.has(ee) || this.undrawn.add(ee), null === (ye = this.onTaken) || void 0 === ye || ye.call(this, ee, !1)
         }
-        nU.recheck && this.resendIfChanged(UU)
+        Me.recheck && this.resendIfChanged(ee)
       }
-      refusedFile(UU, jU) {
-        var eU, nU;
-        if (null === (eU = this.onTaken) || void 0 === eU || eU.call(this, UU, !1), this.refusedPack.set(UU, jU.url), this.pending.has(UU)) return void(null === (nU = this.onPackFileFailed) || void 0 === nU || nU.call(this, UU, WU(jU.url)));
-        const FU = this.Bu(UU, jU.attempt.ask);
-        FU.recheck = jU.attempt.recheck, this.afterRefusal(UU, FU, jU.url)
+      refusedFile(ee, Pe) {
+        var Ne, Me;
+        if (null === (Ne = this.onTaken) || void 0 === Ne || Ne.call(this, ee, !1), this.refusedPack.set(ee, Pe.url), this.pending.has(ee)) return void(null === (Me = this.onPackFileFailed) || void 0 === Me || Me.call(this, ee, he(Pe.url)));
+        const qe = this.bx(ee, Pe.attempt.ask);
+        qe.recheck = Pe.attempt.recheck, this.afterRefusal(ee, qe, Pe.url)
       }
-      async afterRefusal(UU, jU, eU) {
-        var nU;
-        let FU;
+      async afterRefusal(ee, Pe, Ne) {
+        var Me;
+        let qe;
         try {
-          FU = await this.wanted(UU)
-        } catch (OU) {
-          return void(this.pending.get(UU) === jU && this.giveUp(UU, jU, eU, OU))
+          qe = await this.wanted(ee)
+        } catch (ye) {
+          return void(this.pending.get(ee) === Pe && this.giveUp(ee, Pe, Ne, ye))
         }
-        this.pending.get(UU) === jU && (FU.inPlaceOf !== eU ? jU.ask || (null !== (nU = FU.url) && void 0 !== nU ? nU : void 0) !== this.drawn.get(UU) ? this.fetch(UU, jU, FU.url, FU.inPlaceOf) : this.pending.delete(UU) : this.fallBack(UU, jU, eU, WU(eU)))
+        this.pending.get(ee) === Pe && (qe.inPlaceOf !== Ne ? Pe.ask || (null !== (Me = qe.url) && void 0 !== Me ? Me : void 0) !== this.drawn.get(ee) ? this.fetch(ee, Pe, qe.url, qe.inPlaceOf) : this.pending.delete(ee) : this.fallBack(ee, Pe, Ne, he(Ne)))
       }
-      Bu(UU, jU) {
-        const eU = {
+      bx(ee, Pe) {
+        const Ne = {
           url: void 0,
-          ask: jU,
+          ask: Pe,
           held: !1,
           recheck: !1,
           inPlaceOf: void 0
         };
-        this.pending.set(UU, eU);
-        for (let nU = this.ready.length - 1; nU >= 0; nU--) this.ready[nU].file === UU && this.ready.splice(nU, 1);
-        return eU
+        this.pending.set(ee, Ne);
+        for (let Me = this.ready.length - 1; Me >= 0; Me--) this.ready[Me].file === ee && this.ready.splice(Me, 1);
+        return Ne
       }
-      async wanted(UU) {
-        const jU = await this.files.url(UU);
-        return null !== jU && this.refusedPack.get(UU) === jU ? {
-          url: await this.files.shippedUrl(UU),
-          inPlaceOf: jU
+      async wanted(ee) {
+        const Pe = await this.files.url(ee);
+        return null !== Pe && this.refusedPack.get(ee) === Pe ? {
+          url: await this.files.shippedUrl(ee),
+          inPlaceOf: Pe
         } : {
-          url: jU,
+          url: Pe,
           inPlaceOf: void 0
         }
       }
-      fetchWanted(UU, jU) {
-        const eU = this.files.url(UU);
-        eU instanceof Promise ? eU.then((eU => {
-          this.fetchFound(UU, jU, eU)
-        }), (eU => {
-          this.pending.get(UU) === jU && this.giveUp(UU, jU, "", eU)
-        })) : this.fetchFound(UU, jU, eU)
+      fetchWanted(ee, Pe) {
+        const Ne = this.files.url(ee);
+        Ne instanceof Promise ? Ne.then((Ne => {
+          this.fetchFound(ee, Pe, Ne)
+        }), (Ne => {
+          this.pending.get(ee) === Pe && this.giveUp(ee, Pe, "", Ne)
+        })) : this.fetchFound(ee, Pe, Ne)
       }
-      fetchFound(UU, jU, eU) {
-        null !== eU && this.refusedPack.get(UU) === eU ? Promise.resolve(this.files.shippedUrl(UU)).then((nU => {
-          this.fetch(UU, jU, nU, eU)
-        }), (nU => {
-          this.pending.get(UU) === jU && this.giveUp(UU, jU, eU, nU)
-        })) : this.fetch(UU, jU, eU)
+      fetchFound(ee, Pe, Ne) {
+        null !== Ne && this.refusedPack.get(ee) === Ne ? Promise.resolve(this.files.shippedUrl(ee)).then((Me => {
+          this.fetch(ee, Pe, Me, Ne)
+        }), (Me => {
+          this.pending.get(ee) === Pe && this.giveUp(ee, Pe, Ne, Me)
+        })) : this.fetch(ee, Pe, Ne)
       }
-      fetch(UU, jU, eU, nU) {
-        this.pending.get(UU) === jU && (jU.url = eU, jU.inPlaceOf = nU, null !== eU ? this.load(UU, jU, eU) : this.buildFile(UU, jU, "", uU))
+      fetch(ee, Pe, Ne, Me) {
+        this.pending.get(ee) === Pe && (Pe.url = Ne, Pe.inPlaceOf = Me, null !== Ne ? this.load(ee, Pe, Ne) : this.buildFile(ee, Pe, "", xe))
       }
-      load(UU, jU, eU) {
-        const nU = this.Wu.get(UU);
-        (null === nU || void 0 === nU ? void 0 : nU.url) !== eU ? this.fetchFile(eU).then((nU => {
-          var FU, OU;
-          this.pending.get(UU) === jU && (this.keptTotal += nU.byteLength - (null !== (FU = null === (OU = this.Wu.get(UU)) || void 0 === OU ? void 0 : OU.glb.byteLength) && void 0 !== FU ? FU : 0), this.Wu.set(UU, {
-            url: eU,
-            glb: nU
-          }), this.buildFile(UU, jU, eU, nU))
-        }), (nU => {
-          this.pending.get(UU) === jU && this.fallBack(UU, jU, eU, nU)
-        })) : this.buildFile(UU, jU, eU, nU.glb)
+      load(ee, Pe, Ne) {
+        const Me = this.Ax.get(ee);
+        (null === Me || void 0 === Me ? void 0 : Me.url) !== Ne ? this.fetchFile(Ne).then((Me => {
+          var qe, ye;
+          this.pending.get(ee) === Pe && (this.keptTotal += Me.byteLength - (null !== (qe = null === (ye = this.Ax.get(ee)) || void 0 === ye ? void 0 : ye.glb.byteLength) && void 0 !== qe ? qe : 0), this.Ax.set(ee, {
+            url: Ne,
+            glb: Me
+          }), this.buildFile(ee, Pe, Ne, Me))
+        }), (Me => {
+          this.pending.get(ee) === Pe && this.fallBack(ee, Pe, Ne, Me)
+        })) : this.buildFile(ee, Pe, Ne, Me.glb)
       }
-      buildFile(UU, jU, eU, nU) {
-        let FU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const OU = nU.byteLength > 0 && (0, pU.i)(eU) ? (UU | pU.c) >>> 0 : UU;
-        this.queueRecord(UU, jU, eU, nU, this.build(OU, nU), FU)
+      buildFile(ee, Pe, Ne, Me) {
+        let qe = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const ye = Me.byteLength > 0 && (0, Ye.l)(Ne) ? (ee | Ye.c) >>> 0 : ee;
+        this.queueRecord(ee, Pe, Ne, Me, this.build(ye, Me), qe)
       }
-      queueRecord(UU, jU, eU, nU, OU, pU) {
-        OU.then((OU => {
-          if (this.pending.get(UU) !== jU) return;
-          if (FU.w + (0, FU.Ge)(OU.byteLength) > FU.Vc) return void this.ringRefused(UU, jU, eU, new AU(`${aU(eU)}'s record is ${OU.byteLength-KU.d} bytes, past the cmd ring's ${FU.Vc}`), pU);
-          const TU = {
-            file: UU,
-            url: eU,
-            payload: OU,
-            glb: nU,
-            attempt: jU
+      queueRecord(ee, Pe, Ne, Me, ye, Ye) {
+        ye.then((ye => {
+          if (this.pending.get(ee) !== Pe) return;
+          if (qe.r + (0, qe.Ge)(ye.byteLength) > qe.Uc) return void this.ringRefused(ee, Pe, Ne, new Re(`${ue(Ne)}'s record is ${ye.byteLength-te.e} bytes, past the cmd ring's ${qe.Uc}`), Ye);
+          const le = {
+            file: ee,
+            url: Ne,
+            payload: ye,
+            glb: Me,
+            attempt: Pe
           };
-          pU ? this.ready.unshift(TU) : this.ready.push(TU)
+          Ye ? this.ready.unshift(le) : this.ready.push(le)
         }))
       }
-      async fallBack(UU, jU, eU, nU) {
-        var FU;
-        let OU = null,
-          pU = nU;
+      async fallBack(ee, Pe, Ne, Me) {
+        var qe;
+        let ye = null,
+          Ye = Me;
         try {
-          OU = await this.files.shippedUrl(UU)
-        } catch (KU) {
-          pU = KU
+          ye = await this.files.shippedUrl(ee)
+        } catch (te) {
+          Ye = te
         }
-        this.pending.get(UU) === jU && (null !== OU && OU !== eU ? (null === (FU = this.onPackFileFailed) || void 0 === FU || FU.call(this, UU, nU), jU.ask || this.drawn.get(UU) !== OU ? (jU.url = OU, jU.inPlaceOf = eU, this.load(UU, jU, OU)) : this.pending.delete(UU)) : this.giveUp(UU, jU, eU, pU))
+        this.pending.get(ee) === Pe && (null !== ye && ye !== Ne ? (null === (qe = this.onPackFileFailed) || void 0 === qe || qe.call(this, ee, Me), Pe.ask || this.drawn.get(ee) !== ye ? (Pe.url = ye, Pe.inPlaceOf = Ne, this.load(ee, Pe, ye)) : this.pending.delete(ee)) : this.giveUp(ee, Pe, Ne, Ye))
       }
-      ringRefused(UU, jU, eU, nU) {
-        let FU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        (0, pU.i)(eU) ? this.fallBack(UU, jU, eU, nU): this.giveUp(UU, jU, eU, nU, FU)
+      ringRefused(ee, Pe, Ne, Me) {
+        let qe = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        (0, Ye.l)(Ne) ? this.fallBack(ee, Pe, Ne, Me): this.giveUp(ee, Pe, Ne, Me, qe)
       }
-      giveUp(UU, jU, eU, FU) {
-        let OU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      giveUp(ee, Pe, Ne, qe) {
+        let ye = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
         this.onFailure({
-          file: UU,
-          url: aU(eU),
-          error: FU,
-          startup: this.startupLeft.has(UU)
-        }), jU.ask || !this.drawn.has(UU) ? (0, nU.I)(FU) ? this.queueRecord(UU, jU, eU, uU, Promise.resolve((0, KU.k)(UU, (0, TU.i)(FU))), OU) : this.buildFile(UU, jU, eU, uU, OU) : this.pending.delete(UU)
+          file: ee,
+          url: ue(Ne),
+          error: qe,
+          startup: this.startupLeft.has(ee)
+        }), Pe.ask || !this.drawn.has(ee) ? (0, Me.G)(qe) ? this.queueRecord(ee, Pe, Ne, xe, Promise.resolve((0, te.l)(ee, (0, le.l)(qe))), ye) : this.buildFile(ee, Pe, Ne, xe, ye) : this.pending.delete(ee)
       }
-      async resendIfChanged(UU) {
-        var jU;
-        if (0 !== (UU & pU.f)) return;
-        let eU;
+      async resendIfChanged(ee) {
+        var Pe;
+        if (0 !== (ee & Ye.e)) return;
+        let Ne;
         try {
-          eU = await this.wanted(UU)
+          Ne = await this.wanted(ee)
         } catch {
           return
-        }(null !== (jU = eU.url) && void 0 !== jU ? jU : void 0) === this.drawn.get(UU) || this.pending.has(UU) || this.written.has(UU) || this.fetch(UU, this.Bu(UU, !1), eU.url, eU.inPlaceOf)
+        }(null !== (Pe = Ne.url) && void 0 !== Pe ? Pe : void 0) === this.drawn.get(ee) || this.pending.has(ee) || this.written.has(ee) || this.fetch(ee, this.bx(ee, !1), Ne.url, Ne.inPlaceOf)
       }
-      drain(UU) {
-        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        if (null === UU) return;
-        let eU = 0,
-          nU = 0;
-        for (; nU < this.ready.length && eU < 262144;) {
-          const pU = this.ready[nU];
-          if (this.written.has(pU.file)) {
-            nU++;
+      drain(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        if (null === ee) return;
+        let Ne = 0,
+          Me = 0;
+        for (; Me < this.ready.length && Ne < 262144;) {
+          const Ye = this.ready[Me];
+          if (this.written.has(Ye.file)) {
+            Me++;
             continue
           }
-          const TU = this.nextSeq;
-          new DataView(pU.payload.buffer, pU.payload.byteOffset, pU.payload.byteLength).setUint32(KU.e, TU, !0);
-          const uU = pU.attempt.held && pU.glb.byteLength > 0 && this.drawn.get(pU.file) === pU.url;
-          if (UU(wU, uU ? 1 : 0, pU.payload)) {
-            if (this.nextSeq = TU >= qU - 1 ? 1 : TU + 1, this.ready.splice(nU, 1), eU += pU.payload.byteLength, this.pending.delete(pU.file), this.startupLeft.delete(pU.file), this.written.set(pU.file, {
-                seq: TU,
-                url: pU.url,
-                empty: 0 === pU.glb.byteLength,
-                attempt: pU.attempt
-              }), pU.glb.byteLength > 0) try {
-              var FU;
-              null === (FU = this.onWritten) || void 0 === FU || FU.call(this, pU.file, pU.glb)
-            } catch (OU) {
-              console.warn("ModelFeed: reading the file's images failed", OU)
+          const le = this.nextSeq;
+          new DataView(Ye.payload.buffer, Ye.payload.byteOffset, Ye.payload.byteLength).setUint32(te.h, le, !0);
+          const xe = Ye.attempt.held && Ye.glb.byteLength > 0 && this.drawn.get(Ye.file) === Ye.url;
+          if (ee(se, xe ? 1 : 0, Ye.payload)) {
+            if (this.nextSeq = le >= Qe - 1 ? 1 : le + 1, this.ready.splice(Me, 1), Ne += Ye.payload.byteLength, this.pending.delete(Ye.file), this.startupLeft.delete(Ye.file), this.written.set(Ye.file, {
+                seq: le,
+                url: Ye.url,
+                empty: 0 === Ye.glb.byteLength,
+                attempt: Ye.attempt
+              }), Ye.glb.byteLength > 0) try {
+              var qe;
+              null === (qe = this.onWritten) || void 0 === qe || qe.call(this, Ye.file, Ye.glb)
+            } catch (ye) {
+              console.warn("ModelFeed: reading the file's images failed", ye)
             }
           } else {
-            if (null === jU || 0 === pU.glb.byteLength || jU(pU.payload.byteLength)) return;
-            this.ready.splice(nU, 1);
-            const UU = new AU(`${aU(pU.url)}'s record is ${pU.payload.byteLength-KU.d} bytes, more than the cmd ring can grow to take`);
-            this.ringRefused(pU.file, pU.attempt, pU.url, UU, !0)
+            if (null === Pe || 0 === Ye.glb.byteLength || Pe(Ye.payload.byteLength)) return;
+            this.ready.splice(Me, 1);
+            const ee = new Re(`${ue(Ye.url)}'s record is ${Ye.payload.byteLength-te.e} bytes, more than the cmd ring can grow to take`);
+            this.ringRefused(Ye.file, Ye.attempt, Ye.url, ee, !0)
           }
         }
       }
     }
 
-    function WU(UU) {
-      return new lU(`presentation refused ${aU(UU)}`)
+    function he(ee) {
+      return new Le(`presentation refused ${ue(ee)}`)
     }
 
-    function aU(UU) {
-      return UU.startsWith("data:") ? `${UU.slice(0,Math.min(Math.max(UU.indexOf(","),5),64))},...` : UU
+    function ue(ee) {
+      return ee.startsWith("data:") ? `${ee.slice(0,Math.min(Math.max(ee.indexOf(","),5),64))},...` : ee
     }
   },
-  41998: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => pU,
-      f: () => OU,
-      h: () => qU,
-      i: () => KU,
-      l: () => wU,
-      p: () => TU
+  41553: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Ye,
+      e: () => ye,
+      i: () => Qe,
+      l: () => te,
+      p: () => se,
+      s: () => le
     });
-    var nU = eU(3470),
-      FU = eU(6323);
-    const OU = 2147483648,
-      pU = 1073741824;
+    var Me = Ne(3402),
+      qe = Ne(6260);
+    const ye = 2147483648,
+      Ye = 1073741824;
 
-    function KU(UU) {
-      return UU.startsWith("data:")
+    function te(ee) {
+      return ee.startsWith("data:")
     }
 
-    function TU(UU) {
+    function le(ee) {
       let {
-        onTableFailed: jU,
-        packUrl: eU
+        onTableFailed: Pe,
+        packUrl: Ne
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const nU = wU();
-      nU.catch((UU => {
-        null === jU || void 0 === jU || jU(UU)
+      const Me = se();
+      Me.catch((ee => {
+        null === Pe || void 0 === Pe || Pe(ee)
       }));
-      const FU = async jU => (await nU).fileUrl((jU & ~OU) >>> 0, UU);
+      const qe = async Pe => (await Me).fileUrl((Pe & ~ye) >>> 0, ee);
       return {
         startup: [],
-        url: async UU => {
-          if (eU && 0 === (UU & OU)) {
-            const jU = await nU,
-              FU = jU.filePackName(UU),
-              OU = null === FU || "lifeform" === jU.fileSource(UU) ? null : eU(FU);
-            if (null !== OU) return OU
+        url: async ee => {
+          if (Ne && 0 === (ee & ye)) {
+            const Pe = await Me,
+              qe = Pe.filePackName(ee),
+              ye = null === qe || "lifeform" === Pe.fileSource(ee) ? null : Ne(qe);
+            if (null !== ye) return ye
           }
-          return FU(UU)
+          return qe(ee)
         },
-        shippedUrl: FU
+        shippedUrl: qe
       }
     }
 
-    function wU() {
-      return eU.e(61).then((() => eU(46769)))
+    function se() {
+      return Ne.e(61).then((() => Ne(46251)))
     }
-    async function qU(UU) {
-      let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-      return UU.startsWith("data:") ? (0, FU.d)(UU.slice(UU.indexOf(",") + 1), jU) : (0, nU.x)(UU, {
-        spare: jU
+    async function Qe(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+      return ee.startsWith("data:") ? (0, qe.c)(ee.slice(ee.indexOf(",") + 1), Pe) : (0, Me.y)(ee, {
+        spare: Pe
       })
     }
   },
-  42001: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => TU,
-      e: () => wU,
-      i: () => JU,
-      k: () => AU,
-      n: () => uU,
-      p: () => lU
+  41555: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => le,
+      h: () => se,
+      i: () => me,
+      l: () => Re,
+      o: () => xe,
+      r: () => Le
     });
-    const nU = 826427981,
-      FU = 1,
-      OU = 2,
-      pU = 44,
-      KU = 58,
-      TU = 8,
-      wU = 4;
+    const Me = 826427981,
+      qe = 1,
+      ye = 2,
+      Ye = 44,
+      te = 58,
+      le = 8,
+      se = 4;
 
-    function qU(UU, jU, eU) {
-      const FU = (new TextEncoder).encode(eU),
-        OU = TU + 4 * (jU.length + 2),
-        pU = new Uint8Array(OU + (FU.byteLength + 3 & -4)),
-        KU = new DataView(pU.buffer);
-      return KU.setUint32(0, UU, !0), KU.setUint32(TU, nU, !0), jU.forEach(((UU, jU) => {
-        KU.setUint32(TU + 4 * (jU + 1), UU, !0)
-      })), KU.setUint32(OU - 4, FU.byteLength, !0), pU.set(FU, OU), pU
+    function Qe(ee, Pe, Ne) {
+      const qe = (new TextEncoder).encode(Ne),
+        ye = le + 4 * (Pe.length + 2),
+        Ye = new Uint8Array(ye + (qe.byteLength + 3 & -4)),
+        te = new DataView(Ye.buffer);
+      return te.setUint32(0, ee, !0), te.setUint32(le, Me, !0), Pe.forEach(((ee, Pe) => {
+        te.setUint32(le + 4 * (Pe + 1), ee, !0)
+      })), te.setUint32(ye - 4, qe.byteLength, !0), Ye.set(qe, ye), Ye
     }
 
-    function uU(UU, jU) {
-      return qU(UU, [OU], jU)
+    function xe(ee, Pe) {
+      return Qe(ee, [ye], Pe)
     }
 
-    function AU(UU, jU) {
-      return qU(UU, [FU, KU], jU)
+    function Re(ee, Pe) {
+      return Qe(ee, [qe, te], Pe)
     }
 
-    function lU(UU, jU) {
-      return qU(UU, [FU, pU], jU)
+    function Le(ee, Pe) {
+      return Qe(ee, [qe, Ye], Pe)
     }
 
-    function JU(UU) {
-      const jU = TU;
-      if (UU.byteLength < jU + 12) return !1;
-      const eU = new DataView(UU.buffer, UU.byteOffset, UU.byteLength);
-      return eU.getUint32(jU, !0) === nU && eU.getUint32(jU + 4, !0) === FU && eU.getUint32(jU + 8, !0) === pU
+    function me(ee) {
+      const Pe = le;
+      if (ee.byteLength < Pe + 12) return !1;
+      const Ne = new DataView(ee.buffer, ee.byteOffset, ee.byteLength);
+      return Ne.getUint32(Pe, !0) === Me && Ne.getUint32(Pe + 4, !0) === qe && Ne.getUint32(Pe + 8, !0) === Ye
     }
   },
-  41826: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => FU,
-      h: () => qU,
-      i: () => pU,
-      l: () => TU
+  41330: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => qe,
+      g: () => Qe,
+      h: () => Ye,
+      k: () => le
     });
-    var nU = eU(41593);
-    class FU extends Error {
-      constructor(UU, jU) {
-        let eU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        super(`${UU}: the module trapped${eU?" in an earlier call":""}: ${String(jU)}`, {
-          cause: jU
-        }), this.site = UU, this.trap = jU, this.earlier = eU, this.name = "ModuleTrapError", jU instanceof Error && void 0 !== jU.stack && (this.stack = `${this.name}: ${this.message}\n${jU.stack}`)
+    var Me = Ne(41100);
+    class qe extends Error {
+      constructor(ee, Pe) {
+        let Ne = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        super(`${ee}: the module trapped${Ne?" in an earlier call":""}: ${String(Pe)}`, {
+          cause: Pe
+        }), this.site = ee, this.trap = Pe, this.earlier = Ne, this.name = "ModuleTrapError", Pe instanceof Error && void 0 !== Pe.stack && (this.stack = `${this.name}: ${this.message}\n${Pe.stack}`)
       }
     }
-    const OU = new WeakMap;
+    const ye = new WeakMap;
 
-    function pU(UU) {
-      return OU.has(UU)
+    function Ye(ee) {
+      return ye.has(ee)
     }
 
-    function KU(UU, jU) {
-      OU.has(UU) || OU.set(UU, jU)
+    function te(ee, Pe) {
+      ye.has(ee) || ye.set(ee, Pe)
     }
 
-    function TU(UU, jU) {
-      return !!(0, nU.e)(jU) && (KU(UU, jU), !0)
+    function le(ee, Pe) {
+      return !!(0, Me.i)(Pe) && (te(ee, Pe), !0)
     }
-    const wU = [
-      ["error", UU => UU.error],
-      ["unhandledrejection", UU => UU.reason]
+    const se = [
+      ["error", ee => ee.error],
+      ["unhandledrejection", ee => ee.reason]
     ];
 
-    function qU(UU, jU, eU) {
-      let pU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "function" === typeof globalThis.addEventListener ? globalThis : null;
-      return OU.has(UU) ? Promise.reject(new FU(jU, OU.get(UU), !0)) : new Promise(((OU, TU) => {
-        const qU = eU => {
-            KU(UU, eU), lU(), TU(new FU(jU, eU))
+    function Qe(ee, Pe, Ne) {
+      let Ye = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "function" === typeof globalThis.addEventListener ? globalThis : null;
+      return ye.has(ee) ? Promise.reject(new qe(Pe, ye.get(ee), !0)) : new Promise(((ye, le) => {
+        const Qe = Ne => {
+            te(ee, Ne), Le(), le(new qe(Pe, Ne))
           },
-          uU = UU => {
-            UU instanceof WebAssembly.RuntimeError ? qU(UU) : (lU(), TU(UU))
+          xe = ee => {
+            ee instanceof WebAssembly.RuntimeError ? Qe(ee) : (Le(), le(ee))
           },
-          AU = wU.map((UU => {
-            let [jU, eU] = UU;
-            return [jU, UU => {
-              const jU = eU(UU);
-              (0, nU.e)(jU) && qU(jU)
+          Re = se.map((ee => {
+            let [Pe, Ne] = ee;
+            return [Pe, ee => {
+              const Pe = Ne(ee);
+              (0, Me.i)(Pe) && Qe(Pe)
             }]
           })),
-          lU = () => {
-            for (const [UU, jU] of AU) null === pU || void 0 === pU || pU.removeEventListener(UU, jU)
+          Le = () => {
+            for (const [ee, Pe] of Re) null === Ye || void 0 === Ye || Ye.removeEventListener(ee, Pe)
           };
-        for (const [UU, jU] of AU) null === pU || void 0 === pU || pU.addEventListener(UU, jU);
-        let JU;
+        for (const [ee, Pe] of Re) null === Ye || void 0 === Ye || Ye.addEventListener(ee, Pe);
+        let me;
         try {
-          JU = eU()
-        } catch (WU) {
-          return void uU(WU)
+          me = Ne()
+        } catch (he) {
+          return void xe(he)
         }
-        JU.then((UU => {
-          lU(), OU(UU)
-        }), uU)
+        me.then((ee => {
+          Le(), ye(ee)
+        }), xe)
       }))
     }
   },
-  41909: (UU, jU, eU) => {
-    eU.d(jU, {
-      B: () => RU,
-      C: () => HU,
-      G: () => DU,
-      I: () => CU,
-      L: () => MU,
-      N: () => bU,
-      P: () => xU,
-      R: () => rU,
-      c: () => EU,
-      e: () => BU,
-      i: () => mU,
-      k: () => iU,
-      m: () => VU,
-      o: () => hU,
-      r: () => yU,
-      v: () => IU,
-      x: () => YU
+  41424: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      B: () => ge,
+      C: () => Ze,
+      G: () => Fe,
+      K: () => Se,
+      L: () => ce,
+      P: () => NP,
+      R: () => PP,
+      T: () => MP,
+      W: () => Ae,
+      Z: () => oe,
+      ab: () => pe,
+      d: () => we,
+      f: () => Ee,
+      h: () => ae,
+      l: () => Ie,
+      p: () => Ce,
+      t: () => Be,
+      v: () => fe,
+      x: () => Ge
     });
-    var nU = eU(7970),
-      FU = eU(41918),
-      OU = eU(39077);
-    const pU = 1,
-      KU = 18,
-      TU = 19,
-      wU = 20,
-      qU = 21,
-      uU = 22,
-      AU = 25,
-      lU = 23,
-      JU = 24,
-      WU = {
-        [pU]: "link",
+    var Me = Ne(916),
+      qe = Ne(7850),
+      ye = Ne(41431),
+      Ye = Ne(38598);
+    const te = 1,
+      le = 18,
+      se = 19,
+      Qe = 20,
+      xe = 21,
+      Re = 22,
+      Le = 25,
+      me = 23,
+      he = 24,
+      ue = {
+        [te]: "link",
         2: "draw",
         3: "draw base vertex",
         4: "draw no index buffer",
@@ -2901,46 +2925,46 @@ export const modules = {
         15: "draw no zero buffer",
         16: "draw feedback loop",
         17: "draw range past end",
-        [KU]: "retry linked",
-        [TU]: "fallback linked",
-        [wU]: "fallback failed",
-        [qU]: "link stalled",
-        [uU]: "link left pending",
-        [lU]: "moved to general",
-        [JU]: "moved to unlit",
-        [AU]: "preview link left pending",
+        [le]: "retry linked",
+        [se]: "fallback linked",
+        [Qe]: "fallback failed",
+        [xe]: "link stalled",
+        [Re]: "link left pending",
+        [me]: "moved to general",
+        [he]: "moved to unlit",
+        [Le]: "preview link left pending",
         32: "compile validation",
         33: "compile internal",
         34: "compile timeout"
       };
 
-    function aU(UU, jU, eU) {
-      return UU === KU ? "program retry" : UU === pU ? "program link" : UU === qU ? "program link stall" : UU === uU ? "program link pending" : UU === AU ? "program preview link pending" : UU === TU || UU === wU || UU === lU || UU === JU ? `program ${jU} ${eU}` : "program"
+    function He(ee, Pe, Ne) {
+      return ee === le ? "program retry" : ee === te ? "program link" : ee === xe ? "program link stall" : ee === Re ? "program link pending" : ee === Le ? "program preview link pending" : ee === se || ee === Qe || ee === me || ee === he ? `program ${Pe} ${Ne}` : "program"
     }
-    const zU = 6,
-      fU = 7,
-      tU = {
+    const Xe = 6,
+      de = 7,
+      Ve = {
         1: "renderer",
         2: "sky",
         3: "meshes",
         4: "terrain",
         5: "scene warm stuck",
-        [zU]: "meshes pack retry recovered",
-        [fU]: "meshes pack retry failed"
+        [Xe]: "meshes pack retry recovered",
+        [de]: "meshes pack retry failed"
       };
 
-    function HU(UU, jU) {
-      return UU !== nU.n.RenderInternal ? null : jU === zU ? "recovered" : jU === fU ? "failed" : null
+    function Fe(ee, Pe) {
+      return ee !== qe.k.RenderInternal ? null : Pe === Xe ? "recovered" : Pe === de ? "failed" : null
     }
 
-    function DU(UU, jU) {
-      return void 0 !== UU && null !== jU && UU.includes("model code") ? `${jU} pack: ${UU}` : UU
+    function Se(ee, Pe) {
+      return void 0 !== ee && null !== Pe && ee.includes("model code") ? `${Pe} pack: ${ee}` : ee
     }
 
-    function RU(UU) {
-      return "recovered" === UU ? "CORE-ModelPackRetryRecovered" : "CORE-ModelPackRetryFailed"
+    function Ze(ee) {
+      return "recovered" === ee ? "CORE-ModelPackRetryRecovered" : "CORE-ModelPackRetryFailed"
     }
-    const LU = {
+    const je = {
         0: "transform",
         1: "object",
         2: "instance batch",
@@ -2953,23 +2977,48 @@ export const modules = {
         10: "text plane",
         11: "object chunk"
       },
-      SU = {
+      Ke = {
         1: "mesh undecodable",
         2: "part refused",
         3: "terrain ids full",
         4: "unknown terrain id",
         5: "buffer failed"
       },
-      cU = 14,
-      NU = {
-        13: "underwater twins path",
-        15: "underwater twins built"
-      },
-      XU = {
+      ze = 13,
+      We = 14,
+      ke = 15,
+      De = {
+        [ze]: "underwater twins path",
+        [ke]: "underwater twins built"
+      };
+
+    function Je(ee) {
+      return ee >>> 8 & 15
+    }
+
+    function ve(ee) {
+      var Pe;
+      return null !== (Pe = Me._b[ee - 1]) && void 0 !== Pe ? Pe : null
+    }
+
+    function pe(ee, Pe) {
+      if (ee !== qe.k.RenderSerialLinks || (255 & Pe) !== ze) return null;
+      const Ne = Je(Pe);
+      if (0 === Ne) return "twins_on";
+      const Me = ve(Ne);
+      return null === Me ? null : `twins_off_${Me}`
+    }
+
+    function Ae(ee) {
+      var Pe;
+      const Ne = null === (Pe = /\(([A-Za-z0-9_.:+-]{1,64}) \d+ ms\)$/.exec(null !== ee && void 0 !== ee ? ee : "")) || void 0 === Pe ? void 0 : Pe[1];
+      return null !== Ne && void 0 !== Ne ? Ne : null
+    }
+    const ne = {
         11: "none read after view",
         12: "some read after view"
       },
-      oU = {
+      Ue = {
         1: "view waited drained",
         2: "view waited capped",
         3: "none after view",
@@ -2977,47 +3026,47 @@ export const modules = {
         5: "no wait no clock",
         6: "no wait parallel links",
         7: "view shown unheld",
-        ...XU,
-        ...NU,
-        [cU]: "underwater twins tripped"
+        ...ne,
+        ...De,
+        [We]: "underwater twins tripped"
       },
-      EU = 16,
-      BU = 17,
-      ZU = 5;
+      we = 16,
+      Ee = 17,
+      Te = 5;
 
-    function rU(UU, jU, eU) {
-      return UU === nU.n.RenderSerialLinks && (jU & (1 << ZU) - 1) === eU ? jU >>> ZU : null
+    function oe(ee, Pe, Ne) {
+      return ee === qe.k.RenderSerialLinks && (Pe & (1 << Te) - 1) === Ne ? Pe >>> Te : null
     }
 
-    function YU(UU, jU) {
-      return UU === nU.n.RenderSerialLinks && jU === cU
+    function ge(ee, Pe) {
+      return ee === qe.k.RenderSerialLinks && (255 & Pe) === We
     }
 
-    function IU(UU, jU) {
-      return UU === nU.n.RenderSerialLinks && (void 0 !== NU[jU] || null !== rU(UU, jU, EU) || null !== rU(UU, jU, BU))
+    function Ge(ee, Pe) {
+      return ee === qe.k.RenderSerialLinks && (void 0 !== De[255 & Pe] || null !== oe(ee, Pe, we) || null !== oe(ee, Pe, Ee))
     }
-    const GU = {
+    const re = {
       8: "view",
       9: "minute",
       10: "loss"
     };
 
-    function hU(UU, jU) {
-      return UU === nU.n.RenderSerialLinks && void 0 !== XU[jU]
+    function Be(ee, Pe) {
+      return ee === qe.k.RenderSerialLinks && void 0 !== ne[Pe]
     }
 
-    function VU(UU, jU) {
-      return UU === nU.n.RenderInternal && (jU >>> 8 & 255) === uU
+    function Ce(ee, Pe) {
+      return ee === qe.k.RenderInternal && (Pe >>> 8 & 255) === Re
     }
 
-    function yU(UU, jU) {
-      return UU === nU.n.RenderInternal && (jU >>> 8 & 255) === AU
+    function fe(ee, Pe) {
+      return ee === qe.k.RenderInternal && (Pe >>> 8 & 255) === Le
     }
 
-    function iU(UU, jU) {
-      return UU === nU.n.RenderSerialLinks && void 0 !== GU[15 & jU]
+    function Ie(ee, Pe) {
+      return ee === qe.k.RenderSerialLinks && void 0 !== re[15 & Pe]
     }
-    const gU = {
+    const ie = {
       1280: "invalid enum",
       1281: "invalid value",
       1282: "invalid operation",
@@ -3026,101 +3075,124 @@ export const modules = {
       37442: "context lost"
     };
 
-    function QU(UU, jU) {
-      var eU;
-      return null !== (eU = UU[jU]) && void 0 !== eU ? eU : (0, OU.b)(jU)
+    function Oe(ee, Pe) {
+      var Ne;
+      return null !== (Ne = ee[Pe]) && void 0 !== Ne ? Ne : (0, Ye.e)(Pe)
     }
 
-    function CU() {
-      return (0, OU.b)((0, FU.e)())
+    function ce() {
+      return (0, Ye.e)((0, ye.d)())
     }
 
-    function mU(UU, jU) {
-      switch (UU) {
-        case nU.n.RenderSceneRowNotDrawn:
+    function ae(ee, Pe) {
+      switch (ee) {
+        case qe.k.RenderSceneRowNotDrawn:
           return {
-            words: ` ${QU(LU,jU)}`, instance: String(jU), group: String(UU)
+            words: ` ${Oe(je,Pe)}`, instance: String(Pe), group: String(ee)
           };
-        case nU.n.RenderChunkMeshNotDrawn: {
-          const eU = 0 === (128 & jU) ? "" : " shortage",
-            nU = jU >>> 8;
+        case qe.k.RenderChunkMeshNotDrawn: {
+          const Ne = 0 === (128 & Pe) ? "" : " shortage",
+            Me = Pe >>> 8;
           return {
-            words: ` ${QU(SU,127&jU)}${eU}${0===nU?"":` kind ${(0,OU.b)(nU)}`}`,
-            instance: String(jU),
-            group: String(UU)
+            words: ` ${Oe(Ke,127&Pe)}${Ne}${0===Me?"":` kind ${(0,Ye.e)(Me)}`}`,
+            instance: String(Pe),
+            group: String(ee)
           }
         }
-        case nU.n.RenderInternal: {
-          const eU = QU(tU, 255 & jU),
-            nU = jU >>> 8 & 255;
-          if (0 === nU) {
-            const nU = HU(UU, jU);
-            return null !== nU ? {
-              words: ` ${eU}`,
-              instance: String(jU),
+        case qe.k.RenderInternal: {
+          const Ne = Oe(Ve, 255 & Pe),
+            Me = Pe >>> 8 & 255;
+          if (0 === Me) {
+            const Me = Fe(ee, Pe);
+            return null !== Me ? {
+              words: ` ${Ne}`,
+              instance: String(Pe),
               group: "model pack retry",
               gpuDetails: {
-                modelPackRetry: nU
+                modelPackRetry: Me
               }
             } : {
-              words: ` ${eU}`,
-              instance: String(jU),
-              group: String(UU)
+              words: ` ${Ne}`,
+              instance: String(Pe),
+              group: String(ee)
             }
           }
-          const FU = QU(WU, nU),
-            pU = jU >>> 16;
+          const qe = Oe(ue, Me),
+            ye = Pe >>> 16;
           return {
-            words: ` ${eU} ${FU} program ${(0,OU.b)(pU)}`,
-            instance: `${eU} ${FU} ${pU}`,
-            group: aU(nU, FU, eU),
+            words: ` ${Ne} ${qe} program ${(0,Ye.e)(ye)}`,
+            instance: `${Ne} ${qe} ${ye}`,
+            group: He(Me, qe, Ne),
             gpuDetails: {
-              programFailure: FU,
-              program: String(pU)
+              programFailure: qe,
+              program: String(ye)
             }
           }
         }
-        case nU.n.RenderSerialLinks: {
-          if (iU(UU, jU)) {
-            const UU = function(UU) {
-              const jU = (jU, eU) => (0, OU.b)(UU >>> jU & (1 << eU) - 1),
-                eU = UU >>> 30 & 1 ? " restored" : "";
-              return `link census ${GU[15&UU]} linked ${jU(22,8)} failed ${jU(4,6)} retried ${jU(10,6)} fallback ${jU(16,6)}${eU}`
-            }(jU);
+        case qe.k.RenderSerialLinks: {
+          if (Ie(ee, Pe)) {
+            const ee = function(ee) {
+              const Pe = (Pe, Ne) => (0, Ye.e)(ee >>> Pe & (1 << Ne) - 1),
+                Ne = ee >>> 30 & 1 ? " restored" : "";
+              return `link census ${re[15&ee]} linked ${Pe(22,8)} failed ${Pe(4,6)} retried ${Pe(10,6)} fallback ${Pe(16,6)}${Ne}`
+            }(Pe);
             return {
-              words: ` ${UU}`,
-              instance: String(15 & jU),
+              words: ` ${ee}`,
+              instance: String(15 & Pe),
               group: "link census",
               gpuDetails: {
-                linkCensus: UU
+                linkCensus: ee
               }
             }
           }
-          const eU = rU(UU, jU, EU),
-            nU = rU(UU, jU, BU),
-            FU = null !== eU ? `underwater twins ready ${eU} ms after view` : null !== nU ? `underwater twins slowest step ${nU} ms` : QU(oU, jU);
+          const Ne = 255 & Pe;
+          if (Ne === We || void 0 !== De[Ne]) {
+            const qe = Oe(Ue, Ne),
+              ye = Ne === We ? function(ee) {
+                var Pe;
+                const Ne = Je(ee),
+                  qe = {
+                    twinsTrip: null !== (Pe = ve(Ne)) && void 0 !== Pe ? Pe : String(Ne)
+                  },
+                  ye = Me.Zb[(ee >>> 12 & 15) - 1];
+                return void 0 !== ye && (qe.twinsCall = ye, qe.twinsCallMs = String(ee >>> 16)), qe
+              }(Pe) : void 0;
+            return {
+              words: ` ${qe}`,
+              instance: String(Ne),
+              group: String(ee),
+              gpuDetails: {
+                serialLinks: qe,
+                ...ye
+              },
+              countContext: ye
+            }
+          }
+          const qe = oe(ee, Pe, we),
+            ye = oe(ee, Pe, Ee),
+            te = null !== qe ? `underwater twins ready ${qe} ms after view` : null !== ye ? `underwater twins slowest step ${ye} ms` : Oe(Ue, Pe);
           return {
-            words: ` ${FU}`,
-            instance: String(jU),
-            group: String(UU),
+            words: ` ${te}`,
+            instance: String(Pe),
+            group: String(ee),
             gpuDetails: {
-              serialLinks: FU
+              serialLinks: te
             }
           }
         }
-        case nU.n.RenderGlErrorAfterRestore: {
-          const eU = QU(gU, 65535 & jU),
-            nU = jU >>> 16,
-            FU = 65535 !== nU;
+        case qe.k.RenderGlErrorAfterRestore: {
+          const Ne = Oe(ie, 65535 & Pe),
+            Me = Pe >>> 16,
+            qe = 65535 !== Me;
           return {
-            words: ` ${eU}${FU?` program ${(0,OU.b)(nU)}`:""}`,
-            instance: String(jU),
-            group: String(UU),
-            gpuDetails: FU ? {
-              glError: eU,
-              program: String(nU)
+            words: ` ${Ne}${qe?` program ${(0,Ye.e)(Me)}`:""}`,
+            instance: String(Pe),
+            group: String(ee),
+            gpuDetails: qe ? {
+              glError: Ne,
+              program: String(Me)
             } : {
-              glError: eU
+              glError: Ne
             }
           }
         }
@@ -3128,653 +3200,653 @@ export const modules = {
           return null
       }
     }
-    const kU = 2,
-      sU = new Map;
+    const be = 2,
+      eP = new Map;
 
-    function bU(UU) {
+    function PP(ee) {
       let {
-        group: jU,
-        instance: eU
-      } = UU, nU = sU.get(jU);
-      return void 0 === nU && (nU = [], sU.set(jU, nU)), !nU.includes(eU) && (nU.length >= kU || (nU.push(eU), !1))
+        group: Pe,
+        instance: Ne
+      } = ee, Me = eP.get(Pe);
+      return void 0 === Me && (Me = [], eP.set(Pe, Me)), !Me.includes(Ne) && (Me.length >= be || (Me.push(Ne), !1))
     }
 
-    function MU() {
-      return sU.size > 0
+    function NP() {
+      return eP.size > 0
     }
 
-    function xU() {
-      sU.clear()
+    function MP() {
+      eP.clear()
     }
   },
-  41969: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => NU,
-      e: () => YU
+  41522: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => ze,
+      c: () => Ae
     });
-    var nU = eU(5841),
-      FU = eU(5848),
-      OU = eU(2566),
-      pU = eU(22),
-      KU = eU(6847),
-      TU = eU(6010),
-      wU = eU(977),
-      qU = eU(32),
-      uU = (eU(5829), eU(5892));
-    const AU = "lowFullModelDraw";
+    var Me = Ne(5788),
+      qe = Ne(5792),
+      ye = Ne(2527),
+      Ye = Ne(29),
+      te = Ne(6731),
+      le = Ne(5944),
+      se = Ne(961),
+      Qe = Ne(37),
+      xe = (Ne(5766), Ne(5834));
+    const Re = "lowFullModelDraw";
 
-    function lU() {
-      const UU = (0, wU.x)(),
-        jU = null === UU ? void 0 : function(UU) {
-          return "adreno_6" === UU ? (0, uU.d)() ? .1 : 1 : "adreno_7" === UU ? .1 : void 0
-        }(UU);
-      return void 0 !== jU && function() {
-        const UU = qU.g.getItem(AU);
-        if ("number" === typeof UU && UU >= 0 && UU < 1) return UU;
-        const jU = Math.random();
-        return qU.g.setItem(AU, jU), jU
-      }() >= jU
+    function Le() {
+      const ee = (0, se.w)(),
+        Pe = null === ee ? void 0 : function(ee) {
+          return "adreno_6" === ee ? (0, xe.g)() ? .1 : 1 : "adreno_7" === ee ? .1 : void 0
+        }(ee);
+      return void 0 !== Pe && function() {
+        const ee = Qe.k.getItem(Re);
+        if ("number" === typeof ee && ee >= 0 && ee < 1) return ee;
+        const Pe = Math.random();
+        return Qe.k.setItem(Re, Pe), Pe
+      }() >= Pe
     }
-    var JU = eU(7970),
-      WU = eU(41973),
-      aU = eU(41978),
-      zU = eU(10404);
+    var me = Ne(7850),
+      he = Ne(41530),
+      ue = Ne(41532),
+      He = Ne(10236);
 
-    function fU(UU, jU) {
-      const eU = aU.o[jU.policy];
-      if (void 0 !== jU.builtIn) return UU.setShaderPackPreset((0, nU.d)(jU.builtIn, jU.plantless), eU);
-      const FU = (0, zU.b)(jU.variants);
-      return UU.setShaderPack(FU.variantFlags, FU.hooks, FU.moduleCodes, (0, aU.F)(jU.layers), eU, jU.keepCircleShadows)
+    function Xe(ee, Pe) {
+      const Ne = ue.l[Pe.policy];
+      if (void 0 !== Pe.builtIn) return ee.setShaderPackPreset((0, Me.f)(Pe.builtIn, Pe.plantless), Ne);
+      const qe = (0, He.c)(Pe.variants);
+      return ee.setShaderPack(qe.variantFlags, qe.hooks, qe.moduleCodes, (0, ue.I)(Pe.layers), Ne, Pe.keepCircleShadows)
     }
-    var tU = eU(41986);
-    const HU = 0,
-      DU = 1,
-      RU = 2,
-      LU = 3,
-      SU = 4,
-      cU = "shaderPack:failedToCompile";
-    class NU extends Error {
-      constructor(UU) {
-        super(`the shader pack can't run in this game: ${UU}`), this.messageKey = UU, this.name = "ShaderPackJoinError"
+    var de = Ne(41538);
+    const Ve = 0,
+      Fe = 1,
+      Se = 2,
+      Ze = 3,
+      je = 4,
+      Ke = "shaderPack:failedToCompile";
+    class ze extends Error {
+      constructor(ee) {
+        super(`the shader pack can't run in this game: ${ee}`), this.messageKey = ee, this.name = "ShaderPackJoinError"
       }
     }
-    let XU = !1;
-    const oU = "strict";
+    let We = !1;
+    const ke = "strict";
 
-    function EU(UU) {
-      var jU;
-      return null !== (jU = UU.harnessPolicy) && void 0 !== jU ? jU : oU
+    function De(ee) {
+      var Pe;
+      return null !== (Pe = ee.harnessPolicy) && void 0 !== Pe ? Pe : ke
     }
-    class BU {
-      constructor(UU) {
-        this.deps = UU, this.pagePack = void 0, this.loaded = null, this.policy = oU, this.failedPolicies = new Set, this.fallbackPolicies = new Map, this.refused = !1, this.joined = !1, this.playing = !1, this.game = 0, this.replayGame = null, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified = new Set, this.pagePack = UU.load().catch((jU => (UU.warn("the shader pack could not load: the game draws without it", jU), {
+    class Je {
+      constructor(ee) {
+        this.deps = ee, this.pagePack = void 0, this.loaded = null, this.policy = ke, this.failedPolicies = new Set, this.fallbackPolicies = new Map, this.refused = !1, this.joined = !1, this.playing = !1, this.game = 0, this.replayGame = null, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified = new Set, this.pagePack = ee.load().catch((Pe => (ee.warn("the shader pack could not load: the game draws without it", Pe), {
           status: "none"
-        }))).then((async UU => (this.loaded = UU, "active" === UU.status && (this.handOverToPreviews(UU.pack, EU(UU)), this.policy = await this.homePolicy(UU), this.handOver()), UU)))
+        }))).then((async ee => (this.loaded = ee, "active" === ee.status && (this.handOverToPreviews(ee.pack, De(ee)), this.policy = await this.homePolicy(ee), this.handOver()), ee)))
       }
-      async join(UU) {
+      async join(ee) {
         this.leave();
-        const jU = this.game,
-          [eU, OU] = await Promise.all([this.pagePack, this.policyOf(UU)]);
-        if (jU !== this.game || "none" === eU.status || XU) return null;
-        const pU = "active" === eU.status ? (0, nU.t)(eU.pack, OU) : (0, FU.n)(eU.variants, OU);
-        if (pU && "active" === eU.status && null === this.packCore()) return this.joined = !0, this.offInThisGame = !0, this.couldntRun = this.deps.noWebGpu.messageKey, null;
-        if (pU) {
-          const UU = this.cantRun(eU, OU);
-          if (null !== UU) return UU
-        } else if ("blocked" === eU.status || null === this.packCore()) return null;
-        return this.policy = OU, this.handOver(), pU && this.refused ? cU : (this.joined = !0, this.offInThisGame = !pU, null)
+        const Pe = this.game,
+          [Ne, ye] = await Promise.all([this.pagePack, this.policyOf(ee)]);
+        if (Pe !== this.game || "none" === Ne.status || We) return null;
+        const Ye = "active" === Ne.status ? (0, Me.t)(Ne.pack, ye) : (0, qe.p)(Ne.variants, ye);
+        if (Ye && "active" === Ne.status && null === this.packCore()) return this.joined = !0, this.offInThisGame = !0, this.couldntRun = this.deps.noWebGpu.messageKey, null;
+        if (Ye) {
+          const ee = this.cantRun(Ne, ye);
+          if (null !== ee) return ee
+        } else if ("blocked" === Ne.status || null === this.packCore()) return null;
+        return this.policy = ye, this.handOver(), Ye && this.refused ? Ke : (this.joined = !0, this.offInThisGame = !Ye, null)
       }
       async joinWithoutGame() {
         this.leave();
-        const UU = await this.pagePack;
-        if ("active" !== UU.status || XU) return;
-        const jU = EU(UU);
-        jU !== this.policy && (this.policy = jU, this.handOver())
+        const ee = await this.pagePack;
+        if ("active" !== ee.status || We) return;
+        const Pe = De(ee);
+        Pe !== this.policy && (this.policy = Pe, this.handOver())
       }
-      async replay(UU) {
-        var jU;
-        const eU = this.join(UU);
+      async replay(ee) {
+        var Pe;
+        const Ne = this.join(ee);
         this.replayGame = this.game;
-        const nU = await eU;
-        null === nU ? (await (null === (jU = this.deps.looks) || void 0 === jU ? void 0 : jU.ensure(this.joinedGlLook()).catch((UU => {
-          this.deps.warn("the replay's WebGL2 look did not load: terrain waits for it", UU)
-        }))), this.playable()) : this.deps.failInGame(nU, !1)
+        const Me = await Ne;
+        null === Me ? (await (null === (Pe = this.deps.looks) || void 0 === Pe ? void 0 : Pe.ensure(this.joinedGlLook()).catch((ee => {
+          this.deps.warn("the replay's WebGL2 look did not load: terrain waits for it", ee)
+        }))), this.playable()) : this.deps.failInGame(Me, !1)
       }
-      cantRun(UU, jU) {
+      cantRun(ee, Pe) {
         const {
-          noWebGpu: eU
-        } = this.deps, nU = this.packCore();
-        if ("blocked" === UU.status) {
-          return "shaderPack:failedUnchecked" === UU.messageKey && null === nU && eU.noAdapter ? eU.messageKey : UU.messageKey
+          noWebGpu: Ne
+        } = this.deps, Me = this.packCore();
+        if ("blocked" === ee.status) {
+          return "shaderPack:failedUnchecked" === ee.messageKey && null === Me && Ne.noAdapter ? Ne.messageKey : ee.messageKey
         }
-        return this.refused || this.failedPolicies.has(jU) ? cU : null
+        return this.refused || this.failedPolicies.has(Pe) ? Ke : null
       }
       runsInJoinedGame() {
-        return this.joined && !this.offInThisGame && !XU
+        return this.joined && !this.offInThisGame && !We
       }
       joinedGlLook() {
         return this.runsInJoinedGame() ? "low" : "classic"
       }
       reachInJoinedGame() {
-        const UU = this.codeInJoinedGame();
-        return null === UU ? null : (0, tU.f)(UU, this.policy)
+        const ee = this.codeInJoinedGame();
+        return null === ee ? null : (0, de.h)(ee, this.policy)
       }
       implInJoinedGame() {
-        const UU = this.codeInJoinedGame();
-        return null === UU ? null : (0, tU.c)(UU)
+        const ee = this.codeInJoinedGame();
+        return null === ee ? null : (0, de.e)(ee)
       }
       codeInJoinedGame() {
-        var UU;
-        return this.runsInJoinedGame() && "active" === (null === (UU = this.loaded) || void 0 === UU ? void 0 : UU.status) ? this.loaded.pack : null
+        var ee;
+        return this.runsInJoinedGame() && "active" === (null === (ee = this.loaded) || void 0 === ee ? void 0 : ee.status) ? this.loaded.pack : null
       }
       couldntRunInJoinedGame() {
         return this.couldntRun
       }
       playable() {
         if (this.joined && !this.playing)
-          if (this.playing = !0, this.failedWhileJoining) this.fail(cU);
+          if (this.playing = !0, this.failedWhileJoining) this.fail(Ke);
           else {
-            null !== this.couldntRun ? this.notify(KU.b, this.couldntRun) : this.offInThisGame && this.notify("shaderPack:offInThisGame");
-            for (const [UU, jU] of this.fallbackPolicies) jU.has(this.policy) && this.notifyFallback(UU)
+            null !== this.couldntRun ? this.notify(te.d, this.couldntRun) : this.offInThisGame && this.notify("shaderPack:offInThisGame");
+            for (const [ee, Pe] of this.fallbackPolicies) Pe.has(this.policy) && this.notifyFallback(ee)
           }
       }
       leave() {
         this.game++, this.joined = !1, this.playing = !1, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified.clear()
       }
-      coreErrors(UU) {
+      coreErrors(ee) {
         for (const {
-            code: jU,
-            detail: eU
+            code: Pe,
+            detail: Ne
           }
-          of UU) {
-          if (jU !== JU.n.RenderShaderPackNotRun) continue;
-          const UU = 255 & eU;
-          if (null === this.deps.looks || UU === LU) switch (UU) {
-            case HU:
+          of ee) {
+          if (Pe !== me.k.RenderShaderPackNotRun) continue;
+          const ee = 255 & Ne;
+          if (null === this.deps.looks || ee === Ze) switch (ee) {
+            case Ve:
               this.refused = !0, this.failed();
               break;
-            case DU:
+            case Fe:
               this.failedPolicies.add(this.policy), this.failed();
               break;
-            case RU:
-            case SU: {
-              const jU = UU === SU ? "sky" : "model";
-              let eU = this.fallbackPolicies.get(jU);
-              eU || (eU = new Set, this.fallbackPolicies.set(jU, eU)), eU.add(this.policy), this.playing && this.notifyFallback(jU);
+            case Se:
+            case je: {
+              const Pe = ee === je ? "sky" : "model";
+              let Ne = this.fallbackPolicies.get(Pe);
+              Ne || (Ne = new Set, this.fallbackPolicies.set(Pe, Ne)), Ne.add(this.policy), this.playing && this.notifyFallback(Pe);
               break
             }
           } else this.dropToClassic()
         }
       }
       dropToClassic() {
-        if (XU) return;
-        XU = !0, this.deps.droppedToClassic();
+        if (We) return;
+        We = !0, this.deps.droppedToClassic();
         const {
-          looks: UU,
-          core: jU,
-          previews: eU
-        } = this.deps, nU = () => {
-          for (const UU of [jU, eU]) null !== UU && UU.setShaderPack(void 0, new Uint8Array, [], new Uint32Array, 0, !1)
+          looks: ee,
+          core: Pe,
+          previews: Ne
+        } = this.deps, Me = () => {
+          for (const ee of [Pe, Ne]) null !== ee && ee.setShaderPack(void 0, new Uint8Array, [], new Uint32Array, 0, !1)
         };
-        if (null === UU) return void nU();
+        if (null === ee) return void Me();
         (async () => {
-          for (let eU = 1;; eU++) try {
-            return void await UU.ensure("classic")
-          } catch (jU) {
-            if (3 === eU) return void this.deps.warn("the default's WebGL2 look did not load: terrain waits for it", jU);
-            await (0, OU.c)(2e3)
+          for (let Ne = 1;; Ne++) try {
+            return void await ee.ensure("classic")
+          } catch (Pe) {
+            if (3 === Ne) return void this.deps.warn("the default's WebGL2 look did not load: terrain waits for it", Pe);
+            await (0, ye.b)(2e3)
           }
-        })().finally(nU)
+        })().finally(Me)
       }
       failed() {
-        this.runsInJoinedGame() && (this.playing ? this.fail(cU) : this.failedWhileJoining = !0)
+        this.runsInJoinedGame() && (this.playing ? this.fail(Ke) : this.failedWhileJoining = !0)
       }
-      fail(UU) {
-        const jU = this.replayGame !== this.game;
-        this.leave(), this.deps.failInGame(UU, jU)
+      fail(ee) {
+        const Pe = this.replayGame !== this.game;
+        this.leave(), this.deps.failInGame(ee, Pe)
       }
-      notifyFallback(UU) {
-        this.notified.has(UU) || (this.notified.add(UU), this.notify(KU.h[UU].notice))
+      notifyFallback(ee) {
+        this.notified.has(ee) || (this.notified.add(ee), this.notify(te.g[ee].notice))
       }
-      notify(UU, jU) {
-        const eU = this.game;
-        this.deps.notify(UU, (() => eU === this.game && this.joined), jU)
+      notify(ee, Pe) {
+        const Ne = this.game;
+        this.deps.notify(ee, (() => Ne === this.game && this.joined), Pe)
       }
       packCore() {
-        const UU = this.loaded;
-        return null === this.deps.looks || "active" === (null === UU || void 0 === UU ? void 0 : UU.status) && void 0 !== UU.pack.builtIn ? this.deps.core : null
+        const ee = this.loaded;
+        return null === this.deps.looks || "active" === (null === ee || void 0 === ee ? void 0 : ee.status) && void 0 !== ee.pack.builtIn ? this.deps.core : null
       }
       handOver() {
-        var UU;
-        const jU = this.packCore();
-        null !== jU && "active" === (null === (UU = this.loaded) || void 0 === UU ? void 0 : UU.status) && (fU(jU, {
+        var ee;
+        const Pe = this.packCore();
+        null !== Pe && "active" === (null === (ee = this.loaded) || void 0 === ee ? void 0 : ee.status) && (Xe(Pe, {
           ...this.loaded.pack,
           policy: this.policy
         }) || (this.refused = !0, this.deps.warn("the core refused the shader pack: the games it runs in fail", null)))
       }
-      handOverToPreviews(UU, jU) {
+      handOverToPreviews(ee, Pe) {
         const {
-          previews: eU
+          previews: Ne
         } = this.deps;
-        null === eU || null !== this.deps.looks && void 0 === UU.builtIn || fU(eU, {
-          ...UU,
-          policy: jU
+        null === Ne || null !== this.deps.looks && void 0 === ee.builtIn || Xe(Ne, {
+          ...ee,
+          policy: Pe
         })
       }
-      homePolicy(UU) {
-        const jU = this.deps.likelyGame();
-        return null !== UU.harnessPolicy || null === jU ? Promise.resolve(EU(UU)) : this.policyOf(jU)
+      homePolicy(ee) {
+        const Pe = this.deps.likelyGame();
+        return null !== ee.harnessPolicy || null === Pe ? Promise.resolve(De(ee)) : this.policyOf(Pe)
       }
-      policyOf(UU) {
-        return this.deps.policyOf(UU).catch((UU => (this.deps.warn("the game's shader pack policy could not load: the policy of a game without one", UU), oU)))
+      policyOf(ee) {
+        return this.deps.policyOf(ee).catch((ee => (this.deps.warn("the game's shader pack policy could not load: the policy of a game without one", ee), ke)))
       }
     }
-    const ZU = "wasmShaderPackNotice";
-    let rU = !1;
+    const ve = "wasmShaderPackNotice";
+    let pe = !1;
 
-    function YU(UU, jU, FU, OU, wU) {
-      let qU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
-      const uU = Promise.all([Promise.resolve().then((() => eU(5881))), Promise.resolve().then((() => eU(5894)))]).then((jU => {
+    function Ae(ee, Pe, qe, ye, se) {
+      let Qe = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
+      const xe = Promise.all([Promise.resolve().then((() => Ne(5829))), Promise.resolve().then((() => Ne(5839)))]).then((Pe => {
         let [{
-          noteShaderPackPresetRenderer: eU
+          noteShaderPackPresetRenderer: Ne
         }, {
-          noteShaderPackPresetV2Renderer: nU,
-          presetV2RendererOf: FU
-        }] = jU;
-        eU((() => Promise.resolve(null !== UU && "webgpu" === (null === wU || void 0 === wU ? void 0 : wU.backend)))), nU(FU(null !== UU, wU))
-      })).catch((UU => {
-        OU("the shader pack preset test could not load", UU)
+          noteShaderPackPresetV2Renderer: Me,
+          presetV2RendererOf: qe
+        }] = Pe;
+        Ne((() => Promise.resolve(null !== ee && "webgpu" === (null === se || void 0 === se ? void 0 : se.backend)))), Me(qe(null !== ee, se))
+      })).catch((ee => {
+        ye("the shader pack preset test could not load", ee)
       }));
-      return rU || (rU = !0, pU.m.subscribe(ZU, (UU => {
+      return pe || (pe = !0, Ye.l.subscribe(ve, (ee => {
         let {
-          translationKey: jU,
-          stillCurrent: eU,
-          reasonKey: nU
-        } = UU;
-        eU() && pU.m.Au("chat", (0, KU.l)(jU, nU))
-      }))), new BU({
-        load: async () => (await uU, async function(UU, jU) {
+          translationKey: Pe,
+          stillCurrent: Ne,
+          reasonKey: Me
+        } = ee;
+        Ne() && Ye.l.Dx("chat", (0, te.j)(Pe, Me))
+      }))), new Je({
+        load: async () => (await xe, async function(ee, Pe) {
           const {
-            shaderPackPage: FU,
-            harnessShaderPackMode: OU
-          } = await Promise.resolve().then((() => eU(5825))), pU = await FU.load();
-          if ("active" !== pU.status) return pU;
+            shaderPackPage: qe,
+            harnessShaderPackMode: ye
+          } = await Promise.resolve().then((() => Ne(5762))), Ye = await qe.load();
+          if ("active" !== Ye.status) return Ye;
           const {
-            pack: KU
-          } = pU;
-          if (void 0 !== KU.builtIn) {
-            if (null !== UU) {
-              if (XU) return {
+            pack: te
+          } = Ye;
+          if (void 0 !== te.builtIn) {
+            if (null !== ee) {
+              if (We) return {
                 status: "none"
               };
               try {
-                await UU.ensure("low")
-              } catch (wU) {
-                return jU("WebGL2's built-in Low look did not load: the page draws the default's", wU), {
+                await ee.ensure("low")
+              } catch (se) {
+                return Pe("WebGL2's built-in Low look did not load: the page draws the default's", se), {
                   status: "none"
                 }
               }
             }
-            const eU = (0, nU.l)(KU.builtIn) && (null !== UU || lU());
+            const Ne = (0, Me.p)(te.builtIn) && (null !== ee || Le());
             return {
               status: "active",
               pack: {
-                builtIn: KU.builtIn,
-                plantless: eU
+                builtIn: te.builtIn,
+                plantless: Ne
               },
-              harnessPolicy: OU()
+              harnessPolicy: ye()
             }
           }
           const {
-            shaderPackTextures: TU
-          } = await Promise.resolve().then((() => eU(5899)));
+            shaderPackTextures: le
+          } = await Promise.resolve().then((() => Ne(5842)));
           return {
             status: "active",
             pack: {
-              variants: KU.variants,
-              layers: TU().layers,
-              keepCircleShadows: KU.keepCircleShadows
+              variants: te.variants,
+              layers: le().layers,
+              keepCircleShadows: te.keepCircleShadows
             },
-            harnessPolicy: OU()
+            harnessPolicy: ye()
           }
-        }(qU, OU)),
-        policyOf: IU,
-        likelyGame: WU.f,
-        core: UU,
-        previews: jU,
-        noWebGpu: FU,
-        notify: (UU, jU, eU) => {
-          const nU = {
-            translationKey: UU,
-            stillCurrent: jU,
-            reasonKey: eU
+        }(Qe, ye)),
+        policyOf: ne,
+        likelyGame: he.j,
+        core: ee,
+        previews: Pe,
+        noWebGpu: qe,
+        notify: (ee, Pe, Ne) => {
+          const Me = {
+            translationKey: ee,
+            stillCurrent: Pe,
+            reasonKey: Ne
           };
-          pU.m.Au(ZU, nU, !0)
+          Ye.l.Dx(ve, Me, !0)
         },
-        failInGame: (UU, jU) => {
-          jU && eU.e(330).then((() => eU(44277))).then((UU => {
+        failInGame: (ee, Pe) => {
+          Pe && Ne.e(330).then((() => Ne(43839))).then((ee => {
             let {
-              reportShaderPackFailedInGame: jU
-            } = UU;
-            jU()
-          })).catch((UU => {
-            OU("the shader pack's failure could not be reported", UU)
-          })), pU.m.Au(KU.d, UU)
+              reportShaderPackFailedInGame: Pe
+            } = ee;
+            Pe()
+          })).catch((ee => {
+            ye("the shader pack's failure could not be reported", ee)
+          })), Ye.l.Dx(te.f, ee)
         },
-        looks: qU,
+        looks: Qe,
         droppedToClassic: () => {
-          (0, TU.e)(), eU.e(330).then((() => eU(44277))).then((UU => {
+          (0, le.e)(), Ne.e(330).then((() => Ne(43839))).then((ee => {
             let {
-              reportLowDroppedToClassic: jU
-            } = UU;
-            jU()
-          })).catch((UU => {
-            OU("the built-in Low's drop to the default look could not be reported", UU)
+              reportLowDroppedToClassic: Pe
+            } = ee;
+            Pe()
+          })).catch((ee => {
+            ye("the built-in Low's drop to the default look could not be reported", ee)
           }))
         },
-        warn: OU
+        warn: ye
       })
     }
-    async function IU(UU) {
-      var jU;
+    async function ne(ee) {
+      var Pe;
       const [{
-        shaderPackPage: nU,
-        harnessShaderPackMode: FU
+        shaderPackPage: Me,
+        harnessShaderPackMode: qe
       }, {
-        getShaderPackPolicy: OU
-      }] = await Promise.all([Promise.resolve().then((() => eU(5825))), eU.e(331).then((() => eU(55672)))]);
-      return await nU.load(), null !== (jU = FU()) && void 0 !== jU ? jU : OU(UU)
+        getShaderPackPolicy: ye
+      }] = await Promise.all([Promise.resolve().then((() => Ne(5762))), Ne.e(331).then((() => Ne(54993)))]);
+      return await Me.load(), null !== (Pe = qe()) && void 0 !== Pe ? Pe : ye(ee)
     }
   },
-  42010: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => KU,
-      e: () => aU,
-      h: () => TU,
-      l: () => wU,
-      n: () => qU,
-      q: () => AU
+  41562: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => te,
+      f: () => ue,
+      j: () => le,
+      n: () => se,
+      p: () => Qe,
+      t: () => Re
     });
-    var nU = eU(41676),
-      FU = eU(42013);
-    const OU = "atlas:",
-      pU = 3e4;
-    class KU extends Error {
-      constructor(UU, jU) {
-        super(`fetching ${UU} answered HTTP ${jU}`), this.url = UU, this.status = jU, this.name = "TerrainTextureFetchError"
+    var Me = Ne(41183),
+      qe = Ne(41571);
+    const ye = "atlas:",
+      Ye = 3e4;
+    class te extends Error {
+      constructor(ee, Pe) {
+        super(`fetching ${ee} answered HTTP ${Pe}`), this.url = ee, this.status = Pe, this.name = "TerrainTextureFetchError"
       }
     }
 
-    function TU(UU) {
-      if (!UU.startsWith(OU)) return null;
-      const jU = Number(UU.slice(OU.length));
-      return Number.isInteger(jU) && jU >= 0 ? jU : null
+    function le(ee) {
+      if (!ee.startsWith(ye)) return null;
+      const Pe = Number(ee.slice(ye.length));
+      return Number.isInteger(Pe) && Pe >= 0 ? Pe : null
     }
-    async function wU() {
-      const UU = await eU.e(10).then((() => eU(39671)));
+    async function se() {
+      const ee = await Ne.e(10).then((() => Ne(39170)));
       return {
-        atlasSheets: UU.blockAtlasUrls,
-        texture: jU => {
-          var eU, nU, OU;
-          return null !== (eU = null !== (nU = null !== (OU = UU.animatedBlockTextures[jU]) && void 0 !== OU ? OU : UU.rotatedBlockTextures[jU]) && void 0 !== nU ? nU : FU.c[jU]) && void 0 !== eU ? eU : null
+        atlasSheets: ee.blockAtlasUrls,
+        texture: Pe => {
+          var Ne, Me, ye;
+          return null !== (Ne = null !== (Me = null !== (ye = ee.animatedBlockTextures[Pe]) && void 0 !== ye ? ye : ee.rotatedBlockTextures[Pe]) && void 0 !== Me ? Me : qe.b[Pe]) && void 0 !== Ne ? Ne : null
         }
       }
     }
-    async function qU(UU) {
-      const jU = new AbortController,
-        eU = setTimeout((() => {
-          jU.abort(new DOMException(`${UU} took over ${pU} ms`, "TimeoutError"))
-        }), pU);
-      let nU;
+    async function Qe(ee) {
+      const Pe = new AbortController,
+        Ne = setTimeout((() => {
+          Pe.abort(new DOMException(`${ee} took over ${Ye} ms`, "TimeoutError"))
+        }), Ye);
+      let Me;
       try {
-        const eU = await fetch(UU, {
-          signal: jU.signal
+        const Ne = await fetch(ee, {
+          signal: Pe.signal
         });
-        if (!eU.ok) throw new KU(UU, eU.status);
-        nU = await eU.blob()
+        if (!Ne.ok) throw new te(ee, Ne.status);
+        Me = await Ne.blob()
       } finally {
-        clearTimeout(eU)
+        clearTimeout(Ne)
       }
-      const FU = await createImageBitmap(nU, {
+      const qe = await createImageBitmap(Me, {
         premultiplyAlpha: "none",
         colorSpaceConversion: "none"
       });
       try {
-        return AU(FU)
+        return Re(qe)
       } finally {
-        FU.close()
+        qe.close()
       }
     }
-    const uU = 8192;
+    const xe = 8192;
 
-    function AU(UU) {
+    function Re(ee) {
       const {
-        width: jU,
-        height: eU
-      } = UU, FU = Math.max(1, Math.min(eU, uU)), OU = (0, nU.g)(jU, FU, {
+        width: Pe,
+        height: Ne
+      } = ee, qe = Math.max(1, Math.min(Ne, xe)), ye = (0, Me.h)(Pe, qe, {
         willReadFrequently: !0
       });
-      if (!OU) throw new Error("no 2D context to read the texture back");
-      OU.globalCompositeOperation = "copy";
-      const pU = new Uint8Array(jU * eU * 4);
-      for (let nU = 0; nU < eU; nU += FU) {
-        const KU = Math.min(FU, eU - nU);
-        OU.drawImage(UU, 0, nU, jU, KU, 0, 0, jU, KU), pU.set(OU.getImageData(0, 0, jU, KU).data, nU * jU * 4)
+      if (!ye) throw new Error("no 2D context to read the texture back");
+      ye.globalCompositeOperation = "copy";
+      const Ye = new Uint8Array(Pe * Ne * 4);
+      for (let Me = 0; Me < Ne; Me += qe) {
+        const te = Math.min(qe, Ne - Me);
+        ye.drawImage(ee, 0, Me, Pe, te, 0, 0, Pe, te), Ye.set(ye.getImageData(0, 0, Pe, te).data, Me * Pe * 4)
       }
       return {
-        width: jU,
-        height: eU,
-        pixels: pU
+        width: Pe,
+        height: Ne,
+        pixels: Ye
       }
     }
-    async function lU(UU, jU) {
-      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : qU;
-      const nU = [],
-        FU = await Promise.all(UU.map((async UU => {
-          var FU, pU;
-          const KU = null !== (FU = null === (pU = jU.decoded) || void 0 === pU ? void 0 : pU.call(jU, UU)) && void 0 !== FU ? FU : null,
-            wU = null === KU ? function(UU, jU) {
-              if (UU.startsWith(OU)) {
-                var eU;
-                const nU = TU(UU);
-                return null === nU ? null : null !== (eU = jU.atlasSheets[nU]) && void 0 !== eU ? eU : null
+    async function Le(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Qe;
+      const Me = [],
+        qe = await Promise.all(ee.map((async ee => {
+          var qe, Ye;
+          const te = null !== (qe = null === (Ye = Pe.decoded) || void 0 === Ye ? void 0 : Ye.call(Pe, ee)) && void 0 !== qe ? qe : null,
+            se = null === te ? function(ee, Pe) {
+              if (ee.startsWith(ye)) {
+                var Ne;
+                const Me = le(ee);
+                return null === Me ? null : null !== (Ne = Pe.atlasSheets[Me]) && void 0 !== Ne ? Ne : null
               }
-              return jU.texture(UU)
-            }(UU, jU) : null,
-            qU = null !== KU && void 0 !== KU ? KU : null === wU ? null : eU(wU);
-          if (null === qU) return nU.push({
-            name: UU,
-            url: wU,
-            error: new Error(`no URL for terrain texture ${UU}`)
+              return Pe.texture(ee)
+            }(ee, Pe) : null,
+            Qe = null !== te && void 0 !== te ? te : null === se ? null : Ne(se);
+          if (null === Qe) return Me.push({
+            name: ee,
+            url: se,
+            error: new Error(`no URL for terrain texture ${ee}`)
           }), null;
           try {
-            const jU = await qU;
-            if (jU.pixels.byteLength !== jU.width * jU.height * 4) throw new Error(`decoded ${jU.pixels.byteLength} bytes for ${jU.width}x${jU.height} texels`);
+            const Pe = await Qe;
+            if (Pe.pixels.byteLength !== Pe.width * Pe.height * 4) throw new Error(`decoded ${Pe.pixels.byteLength} bytes for ${Pe.width}x${Pe.height} texels`);
             return {
-              name: UU,
-              texture: jU
+              name: ee,
+              texture: Pe
             }
-          } catch (uU) {
-            return nU.push({
-              name: UU,
-              url: wU,
-              error: uU
+          } catch (xe) {
+            return Me.push({
+              name: ee,
+              url: se,
+              error: xe
             }), null
           }
         }))),
-        pU = FU.filter((UU => null !== UU)),
-        KU = new Uint32Array(2 * pU.length);
-      pU.forEach(((UU, jU) => {
+        Ye = qe.filter((ee => null !== ee)),
+        te = new Uint32Array(2 * Ye.length);
+      Ye.forEach(((ee, Pe) => {
         let {
-          texture: eU
-        } = UU;
-        KU[2 * jU] = eU.width, KU[2 * jU + 1] = eU.height
+          texture: Ne
+        } = ee;
+        te[2 * Pe] = Ne.width, te[2 * Pe + 1] = Ne.height
       }));
       return {
         handOver: {
-          names: pU.map((UU => {
+          names: Ye.map((ee => {
             let {
-              name: jU
-            } = UU;
-            return jU
+              name: Pe
+            } = ee;
+            return Pe
           })),
-          textures: pU.map((UU => {
+          textures: Ye.map((ee => {
             let {
-              texture: jU
-            } = UU;
-            return jU.pixels
+              texture: Pe
+            } = ee;
+            return Pe.pixels
           })),
-          sizes: KU
+          sizes: te
         },
-        failures: nU
+        failures: Me
       }
     }
-    const JU = [2e3, 1e4, 3e4, 6e4, 12e4];
+    const me = [2e3, 1e4, 3e4, 6e4, 12e4];
 
-    function WU() {}
-    class aU {
-      constructor(UU) {
-        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : JU,
-          eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1048576;
-        this.core = UU, this.retryMs = jU, this.keepBelow = eU, this.started = 0, this.landed = 0, this.current = null, this.restoring = null
+    function he() {}
+    class ue {
+      constructor(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : me,
+          Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1048576;
+        this.core = ee, this.retryMs = Pe, this.keepBelow = Ne, this.started = 0, this.landed = 0, this.current = null, this.restoring = null
       }
-      async swap(UU) {
-        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wU,
-          eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        const nU = ++this.started,
-          FU = {
-            decode: eU.decode,
-            wholeAtlas: eU.wholeAtlas
+      async swap(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : se,
+          Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        const Me = ++this.started,
+          qe = {
+            decode: Ne.decode,
+            wholeAtlas: Ne.wholeAtlas
           };
-        return this.loadAndHandOver(jU, FU, UU, (() => {
-          var UU;
-          return nU < this.landed || !1 === (null === (UU = eU.wanted) || void 0 === UU ? void 0 : UU.call(eU))
+        return this.loadAndHandOver(Pe, qe, ee, (() => {
+          var ee;
+          return Me < this.landed || !1 === (null === (ee = Ne.wanted) || void 0 === ee ? void 0 : ee.call(Ne))
         }), {
-          onTaken: (UU, eU) => {
-            this.landed = nU, this.current = {
-              mine: nU,
-              sources: jU,
-              load: FU,
-              Wu: UU,
-              failed: eU
+          onTaken: (ee, Ne) => {
+            this.landed = Me, this.current = {
+              mine: Me,
+              sources: Pe,
+              load: qe,
+              Ax: ee,
+              failed: Ne
             }
           }
         })
       }
-      restore(UU) {
-        var jU;
-        const eU = this.current;
-        if (null === eU) return Promise.resolve(null);
-        if ((null === (jU = this.restoring) || void 0 === jU ? void 0 : jU.mine) === eU.mine) return this.restoring.done;
-        const nU = {
-          mine: eU.mine,
-          done: this.restoreLanded(eU, UU).finally((() => {
-            this.restoring === nU && (this.restoring = null)
+      restore(ee) {
+        var Pe;
+        const Ne = this.current;
+        if (null === Ne) return Promise.resolve(null);
+        if ((null === (Pe = this.restoring) || void 0 === Pe ? void 0 : Pe.mine) === Ne.mine) return this.restoring.done;
+        const Me = {
+          mine: Ne.mine,
+          done: this.restoreLanded(Ne, ee).finally((() => {
+            this.restoring === Me && (this.restoring = null)
           }))
         };
-        return this.restoring = nU, nU.done
+        return this.restoring = Me, Me.done
       }
-      async restoreLanded(UU, jU) {
-        const eU = () => this.landed !== UU.mine,
+      async restoreLanded(ee, Pe) {
+        const Ne = () => this.landed !== ee.mine,
           {
-            Wu: nU
-          } = UU;
-        if (null !== nU) return this.stopped() ? null : this.core.setTerrainTextures(nU.names, nU.textures, nU.sizes);
-        let FU = jU;
-        for (let OU = 0;; OU++) {
-          const jU = this.retryMs.at(OU),
-            nU = {
-              allOrNothingExcept: void 0 === jU ? void 0 : UU.failed
+            Ax: Me
+          } = ee;
+        if (null !== Me) return this.stopped() ? null : this.core.setTerrainTextures(Me.names, Me.textures, Me.sizes);
+        let qe = Pe;
+        for (let ye = 0;; ye++) {
+          const Pe = this.retryMs.at(ye),
+            Me = {
+              allOrNothingExcept: void 0 === Pe ? void 0 : ee.failed
             },
-            pU = await this.loadAndHandOver(UU.sources, UU.load, FU, eU, nU);
-          if (!1 !== pU || void 0 === jU || this.stopped()) return pU;
-          if (FU = WU, await new Promise((UU => {
-              setTimeout(UU, jU)
-            })), eU()) return null
+            Ye = await this.loadAndHandOver(ee.sources, ee.load, qe, Ne, Me);
+          if (!1 !== Ye || void 0 === Pe || this.stopped()) return Ye;
+          if (qe = he, await new Promise((ee => {
+              setTimeout(ee, Pe)
+            })), Ne()) return null
         }
       }
       stopped() {
         return !0 === this.core.isStopped
       }
-      async loadAndHandOver(UU, jU, eU, nU) {
-        let FU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      async loadAndHandOver(ee, Pe, Ne, Me) {
+        let qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
         if (this.stopped()) return null;
-        const OU = this.core.terrainTextureNames();
-        var pU;
-        if (0 === OU.length) return null === (pU = FU.onTaken) || void 0 === pU || pU.call(FU, null, new Set), !0;
-        let KU, wU;
+        const ye = this.core.terrainTextureNames();
+        var Ye;
+        if (0 === ye.length) return null === (Ye = qe.onTaken) || void 0 === Ye || Ye.call(qe, null, new Set), !0;
+        let te, se;
         try {
-          KU = await UU(), wU = await lU(OU, KU, jU.decode)
-        } catch (aU) {
-          return nU() ? null : (eU({
+          te = await ee(), se = await Le(ye, te, Pe.decode)
+        } catch (ue) {
+          return Me() ? null : (Ne({
             name: null,
             url: null,
-            error: aU
+            error: ue
           }), !1)
         }
-        if (nU() || this.stopped()) return null;
-        for (const TU of wU.failures) eU(TU);
-        const qU = FU.allOrNothingExcept;
-        if (void 0 !== qU && wU.failures.some((UU => {
+        if (Me() || this.stopped()) return null;
+        for (const le of se.failures) Ne(le);
+        const Qe = qe.allOrNothingExcept;
+        if (void 0 !== Qe && se.failures.some((ee => {
             let {
-              name: jU
-            } = UU;
-            return null === jU || !qU.has(jU)
-          })) || !0 === jU.wholeAtlas && wU.failures.some((UU => {
+              name: Pe
+            } = ee;
+            return null === Pe || !Qe.has(Pe)
+          })) || !0 === Pe.wholeAtlas && se.failures.some((ee => {
             let {
-              name: jU
-            } = UU;
-            return null === jU || null !== TU(jU)
+              name: Pe
+            } = ee;
+            return null === Pe || null !== le(Pe)
           }))) return !1;
         const {
-          handOver: uU
-        } = wU, AU = function(UU) {
-          return UU.textures.reduce(((UU, jU) => UU + jU.byteLength), 0)
-        }(uU) < this.keepBelow, JU = this.core.setTerrainTextures(uU.names, uU.textures, uU.sizes, AU ? void 0 : () => {
-          !async function(UU, jU) {
-            await jU;
+          handOver: xe
+        } = se, Re = function(ee) {
+          return ee.textures.reduce(((ee, Pe) => ee + Pe.byteLength), 0)
+        }(xe) < this.keepBelow, me = this.core.setTerrainTextures(xe.names, xe.textures, xe.sizes, Re ? void 0 : () => {
+          !async function(ee, Pe) {
+            await Pe;
             for (const {
-                buffer: nU
+                buffer: Me
               }
-              of UU) {
-              const UU = nU;
-              var eU;
-              if (!UU.detached) null === (eU = UU.transfer) || void 0 === eU || eU.call(UU, 0)
+              of ee) {
+              const ee = Me;
+              var Ne;
+              if (!ee.detached) null === (Ne = ee.transfer) || void 0 === Ne || Ne.call(ee, 0)
             }
-          }(uU.textures, KU.heldUntil)
+          }(xe.textures, te.heldUntil)
         });
-        if (JU) {
-          var WU;
-          const UU = new Set(wU.failures.flatMap((UU => {
+        if (me) {
+          var he;
+          const ee = new Set(se.failures.flatMap((ee => {
             let {
-              name: jU
-            } = UU;
-            return null === jU ? [] : [jU]
+              name: Pe
+            } = ee;
+            return null === Pe ? [] : [Pe]
           })));
-          null === (WU = FU.onTaken) || void 0 === WU || WU.call(FU, AU ? uU : null, UU)
+          null === (he = qe.onTaken) || void 0 === he || he.call(qe, Re ? xe : null, ee)
         }
-        return JU
+        return me
       }
     }
   },
-  42015: (UU, jU, eU) => {
-    function nU(UU) {
-      return "fetch" === UU || "timeout" === UU || "integrity" === UU ? "download" : "browser"
+  41575: (ee, Pe, Ne) => {
+    function Me(ee) {
+      return "fetch" === ee || "timeout" === ee || "integrity" === ee ? "download" : "browser"
     }
-    eU.d(jU, {
-      d: () => FU,
-      f: () => TU,
-      h: () => qU,
-      k: () => KU,
-      l: () => pU,
-      p: () => wU,
-      s: () => nU,
-      t: () => OU
+    Ne.d(Pe, {
+      d: () => qe,
+      h: () => le,
+      j: () => Qe,
+      k: () => te,
+      n: () => Ye,
+      p: () => se,
+      s: () => Me,
+      u: () => ye
     });
-    const FU = "https://discord.gg/playbloxd";
+    const qe = "https://discord.gg/playbloxd";
 
-    function OU(UU, jU) {
-      return "download" === UU ? {
+    function ye(ee, Pe) {
+      return "download" === ee ? {
         icon: "wifi",
         title: "wasmScreens:downloadFailedTitle",
         help: "wasmScreens:downloadFailedHelp",
@@ -3782,18 +3854,18 @@ export const modules = {
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
-      } : "memory" === UU || "noContext" === UU || "graphicsLost" === UU ? {
+      } : "memory" === ee || "noContext" === ee || "graphicsLost" === ee ? {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${UU}Title`,
-        help: `wasmUnsupported:${UU}Help${jU?"App":""}`,
+        title: `wasmUnsupported:${ee}Title`,
+        help: `wasmUnsupported:${ee}Help${Pe?"App":""}`,
         helpValues: {},
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
       } : {
         icon: "face-dizzy",
-        title: jU ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
-        help: jU ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === UU ? "noWebAssemblyHelp" : "help"),
+        title: Pe ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
+        help: Pe ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === ee ? "noWebAssemblyHelp" : "help"),
         helpValues: {},
         discordLink: !1,
         confirm: "general:ok",
@@ -3801,17 +3873,17 @@ export const modules = {
       }
     }
 
-    function pU(UU, jU) {
+    function Ye(ee, Pe) {
       return {
-        ...OU(UU, jU),
-        help: jU ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${UU}StillHelp`
+        ...ye(ee, Pe),
+        help: Pe ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${ee}StillHelp`
       }
     }
 
-    function KU(UU) {
+    function te(ee) {
       return {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${UU}Title`,
+        title: `wasmUnsupported:${ee}Title`,
         help: "wasmScreens:noContextHelp",
         helpValues: {},
         discordLink: !1,
@@ -3820,21 +3892,21 @@ export const modules = {
       }
     }
 
-    function TU(UU, jU) {
+    function le(ee, Pe) {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:crashTitle",
-        help: jU ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
+        help: Pe ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
         helpValues: {
-          code: UU.code
+          code: ee.code
         },
-        discordLink: jU,
+        discordLink: Pe,
         confirm: "general:reload",
         cancel: "general:back"
       }
     }
 
-    function wU() {
+    function se() {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:turnstilePageTitle",
@@ -3846,259 +3918,259 @@ export const modules = {
       }
     }
 
-    function qU(UU, jU, eU) {
+    function Qe(ee, Pe, Ne) {
       return {
         icon: "wifi",
         title: "wasmScreens:disconnectedTitle",
-        help: eU ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
+        help: Ne ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
         helpValues: {
-          reason: UU.reason
+          reason: ee.reason
         },
-        discordLink: null === UU.name,
-        confirm: jU ? "general:reconnect" : UU.requiresRefresh ? "general:reload" : "general:ok",
+        discordLink: null === ee.name,
+        confirm: Pe ? "general:reconnect" : ee.requiresRefresh ? "general:reload" : "general:ok",
         cancel: null
       }
     }
   },
-  41918: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => TU,
-      h: () => wU
+  41431: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => le,
+      f: () => se
     });
-    var nU = eU(113),
-      FU = eU(7025);
-    const OU = "webgpuPipeline";
+    var Me = Ne(99),
+      qe = Ne(6899);
+    const ye = "webgpuPipeline";
 
-    function pU(UU) {
-      return UU.split(".").slice(0, 2).join("_").replace(/[^0-9_]/g, "")
+    function Ye(ee) {
+      return ee.split(".").slice(0, 2).join("_").replace(/[^0-9_]/g, "")
     }
-    let KU = null;
+    let te = null;
 
-    function TU() {
-      if (null === KU) try {
-        UU = (0, nU.getBrowserName)(), jU = (0, nU.getBrowserVersion)(), eU = (0, nU.getOperatingSystem)(), FU = (0, nU.getOperatingSystemVersion)(), KU = `${UU.toLowerCase().replace(/[^a-z0-9]/g,"")}_${void 0===jU?"unknown":pU(jU)}-${eU}${void 0===FU?"":`_${pU(FU)}`}`
-      } catch (OU) {
-        console.warn("The user agent couldn't be read for its browser code", OU), KU = "unknown"
+    function le() {
+      if (null === te) try {
+        ee = (0, Me.getBrowserName)(), Pe = (0, Me.getBrowserVersion)(), Ne = (0, Me.getOperatingSystem)(), qe = (0, Me.getOperatingSystemVersion)(), te = `${ee.toLowerCase().replace(/[^a-z0-9]/g,"")}_${void 0===Pe?"unknown":Ye(Pe)}-${Ne}${void 0===qe?"":`_${Ye(qe)}`}`
+      } catch (ye) {
+        console.warn("The user agent couldn't be read for its browser code", ye), te = "unknown"
       }
-      var UU, jU, eU, FU;
-      return KU
+      var ee, Pe, Ne, qe;
+      return te
     }
 
-    function wU() {
-      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : GPUDevice.prototype;
-      const jU = `WGPU-${TU()}`,
-        nU = (UU, nU) => {
+    function se() {
+      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : GPUDevice.prototype;
+      const Pe = `WGPU-${le()}`,
+        Me = (ee, Me) => {
           const {
-            reason: pU,
-            message: KU
-          } = nU, TU = String(KU);
-          if ((0, FU.y)(pU, TU)) return;
-          const wU = {
-            pipeline: null !== UU && void 0 !== UU ? UU : "",
-            reason: String(pU),
-            browserMessage: TU
+            reason: Ye,
+            message: te
+          } = Me, le = String(te);
+          if ((0, qe.s)(Ye, le)) return;
+          const se = {
+            pipeline: null !== ee && void 0 !== ee ? ee : "",
+            reason: String(Ye),
+            browserMessage: le
           };
-          Promise.resolve().then((() => eU(41900))).then((UU => {
+          Promise.resolve().then((() => Ne(41408))).then((ee => {
             let {
-              reportCrash: eU
-            } = UU;
-            eU({
+              reportCrash: Ne
+            } = ee;
+            Ne({
               kind: "coreError",
-              code: jU,
-              site: OU,
+              code: Pe,
+              site: ye,
               fatal: !1,
-              message: `${wU.pipeline} ${wU.reason}: ${wU.browserMessage}`,
-              details: wU,
-              error: nU
+              message: `${se.pipeline} ${se.reason}: ${se.browserMessage}`,
+              details: se,
+              error: Me
             })
-          })).catch((UU => {
-            console.warn("A rejected WebGPU pipeline compile couldn't be reported", UU)
+          })).catch((ee => {
+            console.warn("A rejected WebGPU pipeline compile couldn't be reported", ee)
           }))
         },
-        pU = UU.createRenderPipelineAsync;
-      UU.createRenderPipelineAsync = function(UU) {
-        return pU.call(this, UU).catch((jU => {
-          throw nU(UU.label, jU), jU
+        Ye = ee.createRenderPipelineAsync;
+      ee.createRenderPipelineAsync = function(ee) {
+        return Ye.call(this, ee).catch((Pe => {
+          throw Me(ee.label, Pe), Pe
         }))
       };
-      const KU = UU.createComputePipelineAsync;
-      UU.createComputePipelineAsync = function(UU) {
-        return KU.call(this, UU).catch((jU => {
-          throw nU(UU.label, jU), jU
+      const te = ee.createComputePipelineAsync;
+      ee.createComputePipelineAsync = function(ee) {
+        return te.call(this, ee).catch((Pe => {
+          throw Me(ee.label, Pe), Pe
         }))
       }
     }
   },
-  10404: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => XU,
-      f: () => oU,
-      g: () => SU,
-      k: () => LU
+  10236: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => We,
+      d: () => ke,
+      g: () => je,
+      k: () => Ze
     });
-    var nU = eU(5848);
-    const FU = 8,
-      OU = 3,
-      pU = 1,
-      KU = 2,
-      TU = 4,
-      wU = 8,
-      qU = 16,
-      uU = 32,
-      AU = 64,
-      lU = 128,
-      JU = 256,
-      WU = 512,
-      aU = 1024,
-      zU = 2048,
-      fU = 16384,
-      tU = 32768,
-      HU = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", nU.l, nU.i];
+    var Me = Ne(5792);
+    const qe = 8,
+      ye = 3,
+      Ye = 1,
+      te = 2,
+      le = 4,
+      se = 8,
+      Qe = 16,
+      xe = 32,
+      Re = 64,
+      Le = 128,
+      me = 256,
+      he = 512,
+      ue = 1024,
+      He = 2048,
+      Xe = 16384,
+      de = 32768,
+      Ve = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", Me.k, Me.j];
 
-    function DU(UU) {
-      if (!UU) return 0;
-      const jU = HU.indexOf(UU);
-      if (jU <= 0) throw new Error(`"${UU}" is not a shader pack hook function`);
-      return jU
+    function Fe(ee) {
+      if (!ee) return 0;
+      const Pe = Ve.indexOf(ee);
+      if (Pe <= 0) throw new Error(`"${ee}" is not a shader pack hook function`);
+      return Pe
     }
 
-    function RU(UU) {
-      if (0 === UU) return null;
-      const jU = HU[UU];
-      if (void 0 === jU) throw new Error(`${UU} is not a shader pack hook function id`);
-      return jU
+    function Se(ee) {
+      if (0 === ee) return null;
+      const Pe = Ve[ee];
+      if (void 0 === Pe) throw new Error(`${ee} is not a shader pack hook function id`);
+      return Pe
     }
 
-    function LU(UU) {
-      const jU = nU.c.length;
+    function Ze(ee) {
+      const Pe = Me.e.length;
       return {
-        strict: UU >= jU,
-        program: nU.c[UU % jU]
+        strict: ee >= Pe,
+        program: Me.e[ee % Pe]
       }
     }
 
-    function SU(UU) {
-      return Number(UU.strict) * nU.c.length + nU.c.indexOf(UU.program)
+    function je(ee) {
+      return Number(ee.strict) * Me.e.length + Me.e.indexOf(ee.program)
     }
 
-    function cU(UU) {
-      return "" === UU ? [] : UU.split(" ")
+    function Ke(ee) {
+      return "" === ee ? [] : ee.split(" ")
     }
 
-    function NU(UU) {
-      if (null === UU) return 0;
-      if (UU === nU.l) return JU;
-      if (UU === nU.i) return WU;
-      throw new Error(`"${UU}" is not what bloxdSky calls`)
+    function ze(ee) {
+      if (null === ee) return 0;
+      if (ee === Me.k) return me;
+      if (ee === Me.j) return he;
+      throw new Error(`"${ee}" is not what bloxdSky calls`)
     }
 
-    function XU(UU) {
-      const jU = {
-        variantFlags: new Uint16Array(FU),
-        hooks: new Uint8Array(FU * OU),
-        moduleCodes: Array(FU).fill(""),
-        reads: Array(2 * FU).fill("")
+    function We(ee) {
+      const Pe = {
+        variantFlags: new Uint16Array(qe),
+        hooks: new Uint8Array(qe * ye),
+        moduleCodes: Array(qe).fill(""),
+        reads: Array(2 * qe).fill("")
       };
-      for (const eU of UU) {
-        const UU = SU(eU.key),
-          nU = (UU, jU) => null === eU.hooks.surface || eU.reads.fragment.includes(UU) ? 0 : jU;
-        jU.variantFlags[UU] = (eU.sceneDepth ? pU : 0) | (eU.movesVertices ? KU : 0) | (eU.sunShadow ? TU : 0) | (eU.airShadow ? wU : 0) | (eU.discards ? qU : 0) | nU("localPosition", uU) | nU("enchantSpeed", AU) | nU("enchantTier", lU) | NU(eU.sky) | (eU.noise ? aU : 0) | (eU.stars ? zU : 0) | (eU.texel ? fU : 0) | (eU.skyCells ? tU : 0), jU.hooks[UU * OU] = DU(eU.hooks.vertex), jU.hooks[UU * OU + 1] = DU(eU.hooks.surface), jU.hooks[UU * OU + 2] = DU(eU.hooks.light), jU.moduleCodes[UU] = eU.moduleCode, jU.reads[2 * UU] = eU.reads.vertex.join(" "), jU.reads[2 * UU + 1] = eU.reads.fragment.join(" ")
+      for (const Ne of ee) {
+        const ee = je(Ne.key),
+          Me = (ee, Pe) => null === Ne.hooks.surface || Ne.reads.fragment.includes(ee) ? 0 : Pe;
+        Pe.variantFlags[ee] = (Ne.sceneDepth ? Ye : 0) | (Ne.movesVertices ? te : 0) | (Ne.sunShadow ? le : 0) | (Ne.airShadow ? se : 0) | (Ne.discards ? Qe : 0) | Me("localPosition", xe) | Me("enchantSpeed", Re) | Me("enchantTier", Le) | ze(Ne.sky) | (Ne.noise ? ue : 0) | (Ne.stars ? He : 0) | (Ne.texel ? Xe : 0) | (Ne.skyCells ? de : 0), Pe.hooks[ee * ye] = Fe(Ne.hooks.vertex), Pe.hooks[ee * ye + 1] = Fe(Ne.hooks.surface), Pe.hooks[ee * ye + 2] = Fe(Ne.hooks.light), Pe.moduleCodes[ee] = Ne.moduleCode, Pe.reads[2 * ee] = Ne.reads.vertex.join(" "), Pe.reads[2 * ee + 1] = Ne.reads.fragment.join(" ")
       }
-      if (UU.some((UU => void 0 !== UU.retryModuleCode))) {
-        const eU = Array(FU).fill("");
-        for (const jU of UU) eU[SU(jU.key)] = jU.retryModuleCode ?? "";
-        jU.moduleCodes.push(...eU)
+      if (ee.some((ee => void 0 !== ee.retryModuleCode))) {
+        const Ne = Array(qe).fill("");
+        for (const Pe of ee) Ne[je(Pe.key)] = Pe.retryModuleCode ?? "";
+        Pe.moduleCodes.push(...Ne)
       }
-      return jU
+      return Pe
     }
 
-    function oU(UU) {
+    function ke(ee) {
       const {
-        hooks: jU,
-        moduleCodes: eU,
-        reads: uU
-      } = UU;
-      return Array.from(UU.variantFlags, ((UU, AU) => {
-        const lU = AU * OU,
-          HU = eU[FU + AU];
+        hooks: Pe,
+        moduleCodes: Ne,
+        reads: xe
+      } = ee;
+      return Array.from(ee.variantFlags, ((ee, Re) => {
+        const Le = Re * ye,
+          Ve = Ne[qe + Re];
         return {
-          key: LU(AU),
+          key: Ze(Re),
           hooks: {
-            vertex: RU(jU[lU]),
-            surface: RU(jU[lU + 1]),
-            light: RU(jU[lU + 2])
+            vertex: Se(Pe[Le]),
+            surface: Se(Pe[Le + 1]),
+            light: Se(Pe[Le + 2])
           },
-          moduleCode: eU[AU],
-          sceneDepth: 0 !== (UU & pU),
-          sunShadow: 0 !== (UU & TU),
-          airShadow: 0 !== (UU & wU),
-          movesVertices: 0 !== (UU & KU),
-          discards: 0 !== (UU & qU),
-          sky: 0 !== (UU & JU) ? nU.l : 0 !== (UU & WU) ? nU.i : null,
-          noise: 0 !== (UU & aU),
-          stars: 0 !== (UU & zU),
-          texel: 0 !== (UU & fU),
-          skyCells: 0 !== (UU & tU),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(eU[AU]),
+          moduleCode: Ne[Re],
+          sceneDepth: 0 !== (ee & Ye),
+          sunShadow: 0 !== (ee & le),
+          airShadow: 0 !== (ee & se),
+          movesVertices: 0 !== (ee & te),
+          discards: 0 !== (ee & Qe),
+          sky: 0 !== (ee & me) ? Me.k : 0 !== (ee & he) ? Me.j : null,
+          noise: 0 !== (ee & ue),
+          stars: 0 !== (ee & He),
+          texel: 0 !== (ee & Xe),
+          skyCells: 0 !== (ee & de),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(Ne[Re]),
           reads: {
-            vertex: cU(uU[2 * AU]),
-            fragment: cU(uU[2 * AU + 1])
+            vertex: Ke(xe[2 * Re]),
+            fragment: Ke(xe[2 * Re + 1])
           },
-          ...HU ? {
-            retryModuleCode: HU
+          ...Ve ? {
+            retryModuleCode: Ve
           } : {}
         }
       }))
     }
   },
-  41978: (UU, jU, eU) => {
-    eU.d(jU, {
-      B: () => TU,
-      E: () => pU,
-      F: () => tU,
-      J: () => aU,
-      M: () => zU,
-      N: () => fU,
-      d: () => FU,
-      h: () => nU,
-      l: () => WU,
-      m: () => lU,
-      o: () => HU,
-      q: () => qU,
-      s: () => uU,
-      t: () => OU,
-      w: () => wU,
-      y: () => KU
+  41532: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      C: () => te,
+      D: () => le,
+      E: () => Ye,
+      I: () => de,
+      M: () => ue,
+      Q: () => He,
+      U: () => Xe,
+      e: () => qe,
+      g: () => Me,
+      i: () => he,
+      j: () => Le,
+      l: () => Ve,
+      p: () => Qe,
+      q: () => xe,
+      u: () => ye,
+      y: () => se
     });
-    const nU = 3,
-      FU = 0,
-      OU = 1,
-      pU = 2,
-      KU = {
+    const Me = 3,
+      qe = 0,
+      ye = 1,
+      Ye = 2,
+      te = {
         uniform: 3,
-        EA: 4,
+        cR: 4,
         special: 5,
         volume: 6,
         sampler: 7,
         entities: 8,
         entityGrids: 9
       },
-      TU = 10,
-      wU = {
+      le = 10,
+      se = {
         uniform: 11,
         cube: 12,
         sampler: 13,
         lookup: 22,
         lookupSampler: 23
       },
-      qU = {
+      Qe = {
         texture: 14,
         sampler: 15
       },
-      uU = 256,
-      AU = "BloxdPackInputs",
-      lU = "bloxdPackInputs",
-      JU = [{
+      xe = 256,
+      Re = "BloxdPackInputs",
+      Le = "bloxdPackInputs",
+      me = [{
         name: "seconds",
         type: "f32",
         offset: 0
@@ -4123,94 +4195,94 @@ export const modules = {
         type: "vec3f",
         offset: 64
       }],
-      WU = 80;
+      he = 80;
 
-    function aU() {
-      const UU = JU.map((UU => {
+    function ue() {
+      const ee = me.map((ee => {
           let {
-            name: jU,
-            type: eU
-          } = UU;
-          return `    ${jU}: ${eU},\n`
+            name: Pe,
+            type: Ne
+          } = ee;
+          return `    ${Pe}: ${Ne},\n`
         })).join(""),
-        jU = `@group(${nU})`,
-        eU = qU;
-      return `struct ${AU} {\n${UU}}\n${jU} @binding(${FU}) var<uniform> ${lU}: ${AU};\n${jU} @binding(${eU.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${jU} @binding(${eU.sampler}) var bloxdNoiseSampler: sampler;\n`
+        Pe = `@group(${Me})`,
+        Ne = Qe;
+      return `struct ${Re} {\n${ee}}\n${Pe} @binding(${qe}) var<uniform> ${Le}: ${Re};\n${Pe} @binding(${Ne.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${Pe} @binding(${Ne.sampler}) var bloxdNoiseSampler: sampler;\n`
     }
 
-    function zU() {
-      const UU = new Uint8Array(uU * uU * 4);
-      for (let jU = 0; jU < UU.length; jU++) {
-        let eU = jU ^ jU >>> 16;
-        eU = Math.imul(eU, 2146121005), eU ^= eU >>> 15, eU = Math.imul(eU, 2221713035), UU[jU] = (eU ^ eU >>> 16) >>> 24
+    function He() {
+      const ee = new Uint8Array(xe * xe * 4);
+      for (let Pe = 0; Pe < ee.length; Pe++) {
+        let Ne = Pe ^ Pe >>> 16;
+        Ne = Math.imul(Ne, 2146121005), Ne ^= Ne >>> 15, Ne = Math.imul(Ne, 2221713035), ee[Pe] = (Ne ^ Ne >>> 16) >>> 24
       }
-      return UU
+      return ee
     }
 
-    function fU(UU, jU) {
-      const eU = new DataView(UU, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, WU),
-        [nU, FU, OU, pU, KU, TU] = JU;
-      eU.setFloat32(nU.offset, jU.seconds, !0), eU.setUint32(FU.offset, jU.lit ? 1 : 0, !0);
-      for (let wU = 0; wU < 3; wU++) eU.setInt32(OU.offset + 4 * wU, jU.renderOffset[wU], !0), eU.setFloat32(pU.offset + 4 * wU, jU.sunDirection[wU], !0), eU.setFloat32(KU.offset + 4 * wU, jU.eyePosition[wU], !0), eU.setFloat32(TU.offset + 4 * wU, jU.shadowDirection[wU], !0)
+    function Xe(ee, Pe) {
+      const Ne = new DataView(ee, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, he),
+        [Me, qe, ye, Ye, te, le] = me;
+      Ne.setFloat32(Me.offset, Pe.seconds, !0), Ne.setUint32(qe.offset, Pe.lit ? 1 : 0, !0);
+      for (let se = 0; se < 3; se++) Ne.setInt32(ye.offset + 4 * se, Pe.renderOffset[se], !0), Ne.setFloat32(Ye.offset + 4 * se, Pe.sunDirection[se], !0), Ne.setFloat32(te.offset + 4 * se, Pe.eyePosition[se], !0), Ne.setFloat32(le.offset + 4 * se, Pe.shadowDirection[se], !0)
     }
 
-    function tU(UU) {
-      const jU = new Uint32Array(Math.max(1, UU.length));
-      return UU.forEach(((UU, eU) => {
+    function de(ee) {
+      const Pe = new Uint32Array(Math.max(1, ee.length));
+      return ee.forEach(((ee, Ne) => {
         let {
-          id: nU,
-          rotation: FU
-        } = UU;
-        jU[eU] = 65535 & nU | (3 & FU) << 16
-      })), jU
+          id: Me,
+          rotation: qe
+        } = ee;
+        Pe[Ne] = 65535 & Me | (3 & qe) << 16
+      })), Pe
     }
-    const HU = {
+    const Ve = {
       off: 0,
       strict: 1,
       allow: 2
     }
   },
-  42023: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => nU,
-      h: () => OU,
-      k: () => TU,
-      n: () => pU,
-      o: () => FU
+  41584: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Me,
+      g: () => ye,
+      k: () => le,
+      l: () => Ye,
+      n: () => qe
     });
-    const nU = /^alloc_failed (\d+) bytes$/;
+    const Me = /^alloc_failed (\d+) bytes$/;
 
-    function FU(UU, jU) {
-      return OU(UU, jU) ? `trap=alloc_failed ${jU} bytes` : `trap=${UU}`
+    function qe(ee, Pe) {
+      return ye(ee, Pe) ? `trap=alloc_failed ${Pe} bytes` : `trap=${ee}`
     }
 
-    function OU(UU, jU) {
-      return "unreachable" === UU && jU > 0
+    function ye(ee, Pe) {
+      return "unreachable" === ee && Pe > 0
     }
 
-    function pU(UU, jU, eU) {
-      const nU = function(UU) {
-        return UU instanceof WebAssembly.RuntimeError ? /unreachable/i.test(UU.message) ? "unreachable" : /out of bounds/i.test(UU.message) ? "out_of_bounds" : "runtime_error" : (UU instanceof RangeError || UU instanceof Error && "InternalError" === UU.name) && /call stack|recursion/i.test(UU.message) ? "stack_overflow" : "js_error"
-      }(UU);
-      if ("unreachable" !== nU) return {
-        kind: nU,
+    function Ye(ee, Pe, Ne) {
+      const Me = function(ee) {
+        return ee instanceof WebAssembly.RuntimeError ? /unreachable/i.test(ee.message) ? "unreachable" : /out of bounds/i.test(ee.message) ? "out_of_bounds" : "runtime_error" : (ee instanceof RangeError || ee instanceof Error && "InternalError" === ee.name) && /call stack|recursion/i.test(ee.message) ? "stack_overflow" : "js_error"
+      }(ee);
+      if ("unreachable" !== Me) return {
+        kind: Me,
         panic: null,
         refusedBytes: 0
       };
-      const FU = jU(),
-        OU = eU();
+      const qe = Pe(),
+        ye = Ne();
       return {
-        kind: nU,
-        panic: OU > 0 ? null : FU,
-        refusedBytes: OU
+        kind: Me,
+        panic: ye > 0 ? null : qe,
+        refusedBytes: ye
       }
     }
-    const KU = 300;
+    const te = 300;
 
-    function TU(UU) {
-      return UU.replace(/\s*\n\s*/g, " / ").slice(0, KU)
+    function le(ee) {
+      return ee.replace(/\s*\n\s*/g, " / ").slice(0, te)
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

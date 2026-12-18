@@ -1,85 +1,111 @@
 export const id = 37;
 export const ids = [37];
 export const modules = {
-  45863: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => uU,
-      e: () => nU,
-      i: () => wU,
-      l: () => FU,
-      o: () => pU,
-      s: () => KU,
-      u: () => TU
+  45348: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => xe,
+      e: () => Me,
+      i: () => se,
+      l: () => qe,
+      p: () => Ye,
+      r: () => te,
+      u: () => le
     });
-    const nU = 1.001,
-      FU = .501,
-      OU = .025,
-      pU = .75,
-      KU = .375,
-      TU = 1 - (1 - pU) / (1 - KU);
-    const wU = .08,
-      qU = 4;
+    const Me = 1.001,
+      qe = .501,
+      ye = .025,
+      Ye = .75,
+      te = .375,
+      le = 1 - (1 - Ye) / (1 - te);
+    const se = .08,
+      Qe = 4;
 
-    function uU() {
-      const UU = FU,
-        jU = OU,
-        eU = UU - jU / 2,
-        nU = (2 * UU - 2 * jU) / (2 * qU - 1),
-        pU = [];
-      for (const FU of [-eU, eU])
-        for (const OU of [-eU, eU])
-          for (let eU = 0; eU < qU; eU++) {
-            const KU = -UU + jU + nU * (2 * eU + .5);
-            pU.push([nU, jU, jU, KU, FU, OU]), pU.push([jU, nU, jU, FU, KU, OU]), pU.push([jU, jU, nU, FU, OU, KU])
+    function xe() {
+      const ee = qe,
+        Pe = ye,
+        Ne = ee - Pe / 2,
+        Me = (2 * ee - 2 * Pe) / (2 * Qe - 1),
+        Ye = [];
+      for (const qe of [-Ne, Ne])
+        for (const ye of [-Ne, Ne])
+          for (let Ne = 0; Ne < Qe; Ne++) {
+            const te = -ee + Pe + Me * (2 * Ne + .5);
+            Ye.push([Me, Pe, Pe, te, qe, ye]), Ye.push([Pe, Me, Pe, qe, te, ye]), Ye.push([Pe, Pe, Me, qe, ye, te])
           }
-      for (const FU of [-eU, eU])
-        for (const UU of [-eU, eU])
-          for (const nU of [-eU, eU]) pU.push([jU, jU, jU, FU, UU, nU]);
-      return pU
+      for (const qe of [-Ne, Ne])
+        for (const ee of [-Ne, Ne])
+          for (const Me of [-Ne, Ne]) Ye.push([Pe, Pe, Pe, qe, ee, Me]);
+      return Ye
     }
   },
-  46026: (UU, jU, eU) => {
-    function nU(UU) {
-      return void 0 === UU ? void 0 : [UU[0], UU[1], UU[2]]
+  45523: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => ye,
+      f: () => Ye
+    });
+    var Me = Ne(3955);
+
+    function qe(ee) {
+      return void 0 === ee ? void 0 : [ee[0], ee[1], ee[2]]
     }
 
-    function FU(UU) {
-      const jU = UU.particles;
+    function ye(ee) {
+      const Pe = ee.particles;
       return {
         opts: {
-          texture: jU.texture,
-          capacity: jU.capacity,
-          minLifeTime: jU.minLifeTime,
-          maxLifeTime: jU.maxLifeTime,
-          minSize: jU.minSize,
-          maxSize: jU.maxSize,
-          minEmitPower: jU.minEmitPower,
-          maxEmitPower: jU.maxEmitPower,
-          emitRate: jU.emitRate,
-          gravity: nU(jU.gravity),
-          dir1: nU(jU.dir1),
-          dir2: nU(jU.dir2),
-          colorGradients: jU.colorGradients,
-          blendMode: jU.blendMode
+          texture: Pe.texture,
+          capacity: Pe.capacity,
+          minLifeTime: Pe.minLifeTime,
+          maxLifeTime: Pe.maxLifeTime,
+          minSize: Pe.minSize,
+          maxSize: Pe.maxSize,
+          minEmitPower: Pe.minEmitPower,
+          maxEmitPower: Pe.maxEmitPower,
+          emitRate: Pe.emitRate,
+          gravity: qe(Pe.gravity),
+          dir1: qe(Pe.dir1),
+          dir2: qe(Pe.dir2),
+          colorGradients: Pe.colorGradients,
+          blendMode: Pe.blendMode
         },
-        half: [jU.width / 2, jU.height / 2, jU.depth / 2]
+        half: [Pe.width / 2, Pe.height / 2, Pe.depth / 2]
       }
     }
-    eU.d(jU, {
-      e: () => FU
-    })
+
+    function Ye(ee, Pe) {
+      const Ne = Ne => {
+        switch (ee.blendMode) {
+          case Me.i.OneOne:
+            return [Ne[0] * Pe, Ne[1] * Pe, Ne[2] * Pe, Ne[3]];
+          case Me.i.Multiply:
+            return [255 - (255 - Ne[0]) * Pe, 255 - (255 - Ne[1]) * Pe, 255 - (255 - Ne[2]) * Pe, Ne[3]];
+          default:
+            return [Ne[0], Ne[1], Ne[2], Ne[3] * Pe]
+        }
+      };
+      return {
+        ...ee,
+        colorGradients: ee.colorGradients.map((ee => ({
+          ...ee,
+          minColor: Ne(ee.minColor),
+          ...ee.maxColor && {
+            maxColor: Ne(ee.maxColor)
+          }
+        })))
+      }
+    }
   },
-  46024: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => TU,
-      f: () => qU,
-      h: () => wU,
-      k: () => AU
+  45519: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => le,
+      d: () => Qe,
+      g: () => se,
+      h: () => Re
     });
-    var nU = eU(144),
-      FU = eU(3368),
-      OU = eU(4978);
-    const pU = {
+    var Me = Ne(141),
+      qe = Ne(3302),
+      ye = Ne(4896);
+    const Ye = {
         hat: {
           hat_0_0: 132,
           hat_0_1: 132,
@@ -203,224 +229,224 @@ export const modules = {
           head_21_4: 131
         }
       },
-      KU = ["hat", "head"];
-    class TU {
+      te = ["hat", "head"];
+    class le {
       constructor() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = UU, this.pose = {
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = ee, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
           moving: !1,
           clip: void 0
-        }, this.xW = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        }, this.Hu = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(UU) {
-        var jU;
+      step(ee) {
+        var Pe;
         const {
-          feet: eU,
-          heading: nU,
-          tuning: FU
-        } = UU, OU = Math.min(Math.max(UU.dt, 0), .1), {
-          pose: pU,
-          xW: KU,
-          target: TU
+          feet: Ne,
+          heading: Me,
+          tuning: qe
+        } = ee, ye = Math.min(Math.max(ee.dt, 0), .1), {
+          pose: Ye,
+          Hu: te,
+          target: le
         } = this;
-        if (this.started && OU > 0) {
-          const UU = Math.hypot(eU[0] - this.lastFeet[0], eU[1] - this.lastFeet[1], eU[2] - this.lastFeet[2]);
-          this.speed += (UU / OU - this.speed) * Math.min(OU / .15, 1)
+        if (this.started && ye > 0) {
+          const ee = Math.hypot(Ne[0] - this.lastFeet[0], Ne[1] - this.lastFeet[1], Ne[2] - this.lastFeet[2]);
+          this.speed += (ee / ye - this.speed) * Math.min(ye / .15, 1)
         }
-        this.lastFeet[0] = eU[0], this.lastFeet[1] = eU[1], this.lastFeet[2] = eU[2];
-        const qU = this.speed > .3;
-        this.stillS = qU ? 0 : this.stillS + OU;
-        const uU = this.stillS >= .6 && !this.tricking(FU) ? "perched" : "flying";
-        "flying" === uU && "perched" === pU.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += OU, this.stepTrick(FU, "flying" === uU && qU && this.sinceTakeOffS >= .4, OU), pU.mode = uU, pU.moving = qU;
-        const lU = Math.sin(nU),
-          JU = Math.cos(nU);
-        "perched" === uU ? (AU(TU, eU, FU.perchOffset, lU, JU), TU[1] += UU.headTopY - eU[1]) : (AU(TU, eU, FU.followOffset, lU, JU), TU[1] += wU(FU, UU.timeS));
+        this.lastFeet[0] = Ne[0], this.lastFeet[1] = Ne[1], this.lastFeet[2] = Ne[2];
+        const Qe = this.speed > .3;
+        this.stillS = Qe ? 0 : this.stillS + ye;
+        const xe = this.stillS >= .6 && !this.tricking(qe) ? "perched" : "flying";
+        "flying" === xe && "perched" === Ye.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += ye, this.stepTrick(qe, "flying" === xe && Qe && this.sinceTakeOffS >= .4, ye), Ye.mode = xe, Ye.moving = Qe;
+        const Le = Math.sin(Me),
+          me = Math.cos(Me);
+        "perched" === xe ? (Re(le, Ne, qe.perchOffset, Le, me), le[1] += ee.headTopY - Ne[1]) : (Re(le, Ne, qe.followOffset, Le, me), le[1] += se(qe, ee.timeS));
         const {
-          pos: WU
-        } = pU, aU = Math.hypot(TU[0] - WU[0], TU[1] - WU[1], TU[2] - WU[2]);
-        if (!this.started || aU > 8 || "perched" === uU && (this.perchLocked || aU < .05)) this.perchLocked = this.started && "perched" === uU, WU[0] = TU[0], WU[1] = TU[1], WU[2] = TU[2], KU[0] = KU[1] = KU[2] = 0;
+          pos: he
+        } = Ye, ue = Math.hypot(le[0] - he[0], le[1] - he[1], le[2] - he[2]);
+        if (!this.started || ue > 8 || "perched" === xe && (this.perchLocked || ue < .05)) this.perchLocked = this.started && "perched" === xe, he[0] = le[0], he[1] = le[1], he[2] = le[2], te[0] = te[1] = te[2] = 0;
         else {
-          const UU = FU.followStiffness;
-          for (let jU = 0; jU < 3; jU++) KU[jU] += (UU * UU * (TU[jU] - WU[jU]) - 2 * UU * KU[jU]) * OU, WU[jU] += KU[jU] * OU
+          const ee = qe.followStiffness;
+          for (let Pe = 0; Pe < 3; Pe++) te[Pe] += (ee * ee * (le[Pe] - he[Pe]) - 2 * ee * te[Pe]) * ye, he[Pe] += te[Pe] * ye
         }
-        const zU = nU + FU.yawOffset;
-        var fU;
-        return this.started ? pU.yaw += ((fU = zU - pU.yaw) - 2 * Math.PI * Math.round(fU / (2 * Math.PI))) * Math.min(8 * OU, 1) : pU.yaw = zU, this.started = !0, pU.seated = "perched" === uU && this.perchLocked, pU.clip = null === (jU = FU.clips) || void 0 === jU ? void 0 : jU[this.Tn(uU, FU)], pU
+        const He = Me + qe.yawOffset;
+        var Xe;
+        return this.started ? Ye.yaw += ((Xe = He - Ye.yaw) - 2 * Math.PI * Math.round(Xe / (2 * Math.PI))) * Math.min(8 * ye, 1) : Ye.yaw = He, this.started = !0, Ye.seated = "perched" === xe && this.perchLocked, Ye.clip = null === (Pe = qe.clips) || void 0 === Pe ? void 0 : Pe[this.Ey(xe, qe)], Ye
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      tricking(UU) {
-        return void 0 !== UU.trick && this.trickS < UU.trick.lengthS
+      tricking(ee) {
+        return void 0 !== ee.trick && this.trickS < ee.trick.lengthS
       }
-      stepTrick(UU, jU, eU) {
-        var nU;
-        this.trickS += eU;
+      stepTrick(ee, Pe, Ne) {
+        var Me;
+        this.trickS += Ne;
         const {
-          trick: FU
-        } = UU;
-        FU && void 0 !== (null === (nU = UU.clips) || void 0 === nU ? void 0 : nU.trick) && jU && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(FU)), this.untilTrickS -= eU, this.untilTrickS <= 0 && !this.tricking(UU) && (this.trickS = 0, this.untilTrickS = this.trickGap(FU)))
+          trick: qe
+        } = ee;
+        qe && void 0 !== (null === (Me = ee.clips) || void 0 === Me ? void 0 : Me.trick) && Pe && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(qe)), this.untilTrickS -= Ne, this.untilTrickS <= 0 && !this.tricking(ee) && (this.trickS = 0, this.untilTrickS = this.trickGap(qe)))
       }
-      trickGap(UU) {
+      trickGap(ee) {
         let {
-          minGapS: jU,
-          maxGapS: eU
-        } = UU;
-        return jU + (eU - jU) * this.random()
+          minGapS: Pe,
+          maxGapS: Ne
+        } = ee;
+        return Pe + (Ne - Pe) * this.random()
       }
-      Tn(UU, jU) {
-        return "perched" === UU ? this.perchLocked ? "perch" : "land" : this.tricking(jU) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      Ey(ee, Pe) {
+        return "perched" === ee ? this.perchLocked ? "perch" : "land" : this.tricking(Pe) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function wU(UU, jU) {
-      return UU.bobAmplitude * Math.sin(2 * Math.PI * UU.bobHz * jU)
+    function se(ee, Pe) {
+      return ee.bobAmplitude * Math.sin(2 * Math.PI * ee.bobHz * Pe)
     }
 
-    function qU(UU, jU) {
-      let eU = OU.h;
-      for (const OU of KU) {
-        const KU = UU[OU];
-        if (void 0 === KU) continue;
-        const TU = (0, nU.c)(pU[OU], KU);
-        void 0 !== TU && TU > eU && !uU((0, nU.c)(FU.g[OU], KU), jU) && (eU = TU)
+    function Qe(ee, Pe) {
+      let Ne = ye.h;
+      for (const ye of te) {
+        const te = ee[ye];
+        if (void 0 === te) continue;
+        const le = (0, Me.e)(Ye[ye], te);
+        void 0 !== le && le > Ne && !xe((0, Me.e)(qe.f[ye], te), Pe) && (Ne = le)
       }
-      return (eU - OU.h) / 64
+      return (Ne - ye.h) / 64
     }
 
-    function uU(UU, jU) {
-      var eU;
-      const nU = null !== (eU = null === UU || void 0 === UU ? void 0 : UU.attachments) && void 0 !== eU ? eU : [];
-      return nU.length > 0 && nU.every((UU => {
-        var eU, nU;
-        return null !== (eU = null === (nU = UU.hideOnArmourPartsEquip) || void 0 === nU ? void 0 : nU.some(jU)) && void 0 !== eU && eU
+    function xe(ee, Pe) {
+      var Ne;
+      const Me = null !== (Ne = null === ee || void 0 === ee ? void 0 : ee.attachments) && void 0 !== Ne ? Ne : [];
+      return Me.length > 0 && Me.every((ee => {
+        var Ne, Me;
+        return null !== (Ne = null === (Me = ee.hideOnArmourPartsEquip) || void 0 === Me ? void 0 : Me.some(Pe)) && void 0 !== Ne && Ne
       }))
     }
 
-    function AU(UU, jU, eU, nU, FU) {
-      const [OU, pU, KU] = eU;
-      UU[0] = jU[0] + OU * FU + KU * nU, UU[1] = jU[1] + pU, UU[2] = jU[2] - OU * nU + KU * FU
+    function Re(ee, Pe, Ne, Me, qe) {
+      const [ye, Ye, te] = Ne;
+      ee[0] = Pe[0] + ye * qe + te * Me, ee[1] = Pe[1] + Ye, ee[2] = Pe[2] - ye * Me + te * qe
     }
   },
-  8047: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => qU,
-      f: () => uU
+  7912: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Qe,
+      i: () => xe
     });
-    var nU = eU(8051),
-      FU = eU(15);
-    const OU = .25,
-      pU = .85,
-      KU = .02,
-      TU = .01;
+    var Me = Ne(7918),
+      qe = Ne(23);
+    const ye = .25,
+      Ye = .85,
+      te = .02,
+      le = .01;
 
-    function wU(UU, jU, eU, nU, FU, OU, KU) {
+    function se(ee, Pe, Ne, Me, qe, ye, te) {
       const {
-        waveform: TU,
-        pitchHz: wU,
-        attackMs: qU,
-        releaseMs: uU,
-        lowpassHz: AU
-      } = eU, lU = FU + nU.durationMs / 1e3, JU = wU * 2 ** (nU.semitones / 12), WU = UU.createOscillator();
-      WU.type = TU, WU.frequency.setValueAtTime(JU, FU), WU.frequency.exponentialRampToValueAtTime(JU * 2 ** (nU.glideSemitones / 12), lU);
-      const aU = FU + Math.min(qU, nU.durationMs) / 1e3,
-        zU = UU.createGain();
-      zU.gain.setValueAtTime(0, FU), zU.gain.linearRampToValueAtTime(OU, aU), zU.gain.linearRampToValueAtTime(OU * pU, Math.max(aU, lU - uU / 1e3)), zU.gain.linearRampToValueAtTime(0, lU);
-      const fU = [WU];
-      if (null !== AU) {
-        const jU = UU.createBiquadFilter();
-        jU.type = "lowpass", jU.frequency.value = AU, fU.push(jU)
+        waveform: le,
+        pitchHz: se,
+        attackMs: Qe,
+        releaseMs: xe,
+        lowpassHz: Re
+      } = Ne, Le = qe + Me.durationMs / 1e3, me = se * 2 ** (Me.semitones / 12), he = ee.createOscillator();
+      he.type = le, he.frequency.setValueAtTime(me, qe), he.frequency.exponentialRampToValueAtTime(me * 2 ** (Me.glideSemitones / 12), Le);
+      const ue = qe + Math.min(Qe, Me.durationMs) / 1e3,
+        He = ee.createGain();
+      He.gain.setValueAtTime(0, qe), He.gain.linearRampToValueAtTime(ye, ue), He.gain.linearRampToValueAtTime(ye * Ye, Math.max(ue, Le - xe / 1e3)), He.gain.linearRampToValueAtTime(0, Le);
+      const Xe = [he];
+      if (null !== Re) {
+        const Pe = ee.createBiquadFilter();
+        Pe.type = "lowpass", Pe.frequency.value = Re, Xe.push(Pe)
       }
-      fU.push(zU, jU);
-      for (let pU = 1; pU < fU.length; pU++) fU[pU - 1].connect(fU[pU]);
-      return WU.onended = () => {
-        for (const UU of fU.slice(0, -1)) UU.disconnect();
-        KU()
-      }, WU.start(FU), WU.stop(lU), WU
+      Xe.push(He, Pe);
+      for (let Ye = 1; Ye < Xe.length; Ye++) Xe[Ye - 1].connect(Xe[Ye]);
+      return he.onended = () => {
+        for (const ee of Xe.slice(0, -1)) ee.disconnect();
+        te()
+      }, he.start(qe), he.stop(Le), he
     }
 
-    function qU(UU, jU, eU, nU, FU, pU) {
-      if (0 === nU.length) return pU(), () => {};
-      const qU = OU * eU.volume * FU,
-        uU = UU.createGain();
-      uU.connect(jU);
-      const AU = UU.currentTime + KU,
-        lU = new Set;
-      for (const OU of nU) {
-        const jU = wU(UU, uU, eU, OU, AU + OU.atMs / 1e3, qU * OU.level, (() => {
-          lU.delete(jU), 0 === lU.size && (uU.disconnect(), pU())
+    function Qe(ee, Pe, Ne, Me, qe, Ye) {
+      if (0 === Me.length) return Ye(), () => {};
+      const Qe = ye * Ne.volume * qe,
+        xe = ee.createGain();
+      xe.connect(Pe);
+      const Re = ee.currentTime + te,
+        Le = new Set;
+      for (const ye of Me) {
+        const Pe = se(ee, xe, Ne, ye, Re + ye.atMs / 1e3, Qe * ye.level, (() => {
+          Le.delete(Pe), 0 === Le.size && (xe.disconnect(), Ye())
         }));
-        lU.add(jU)
+        Le.add(Pe)
       }
       return () => {
-        const jU = UU.currentTime;
-        uU.gain.setTargetAtTime(0, jU, TU);
-        for (const UU of lU) try {
-          UU.stop(jU + 5 * TU)
+        const Pe = ee.currentTime;
+        xe.gain.setTargetAtTime(0, Pe, le);
+        for (const ee of Le) try {
+          ee.stop(Pe + 5 * le)
         } catch {}
       }
     }
 
-    function uU(UU, jU) {
-      var eU;
-      const OU = nU.Howler.ctx,
-        pU = nU.Howler.masterGain;
-      if (!OU || !pU || !FU.e.get("soundOnFromAd")) return () => {};
-      const KU = nU.Howler;
-      return null === (eU = KU._autoResume) || void 0 === eU || eU.call(KU), qU(OU, pU, UU, jU, FU.e.get("soundVolume"), (() => {
-        var UU;
-        null === (UU = KU._autoSuspend) || void 0 === UU || UU.call(KU)
+    function xe(ee, Pe) {
+      var Ne;
+      const ye = Me.Howler.ctx,
+        Ye = Me.Howler.masterGain;
+      if (!ye || !Ye || !qe.d.get("soundOnFromAd")) return () => {};
+      const te = Me.Howler;
+      return null === (Ne = te._autoResume) || void 0 === Ne || Ne.call(te), Qe(ye, Ye, ee, Pe, qe.d.get("soundVolume"), (() => {
+        var ee;
+        null === (ee = te._autoSuspend) || void 0 === ee || ee.call(te)
       }))
     }
   },
-  66374: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      closeClientGame: () => Xj,
-      createDefaultClientPlugins: () => Nj
+  65834: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      closeClientGame: () => DP,
+      createDefaultClientPlugins: () => kP
     });
-    var nU = eU(474);
+    var Me = Ne(459);
 
-    function FU() {
-      let UU;
+    function qe() {
+      let ee;
       return {
-        onCreate(jU) {
-          UU = jU
+        onCreate(Pe) {
+          ee = Pe
         },
         altVetoBlocks: ["Iron Chest"],
-        onPlayerAttemptAltAction(jU, eU, FU, OU, pU, KU) {
-          var TU, wU;
-          if ("Iron Chest" !== UU.getMetaInfo(pU).rootName) return;
-          if (!UU.hasEffect(jU, "Thief")) return;
-          const qU = UU.getBlockData(eU, FU, OU);
-          return UU.getPlayerDbId(jU) !== (null === qU || void 0 === qU || null === (TU = qU.persisted) || void 0 === TU || null === (wU = TU.shared) || void 0 === wU ? void 0 : wU.ownerDbId) ? (UU.sendMessage(jU, [{
+        onPlayerAttemptAltAction(Pe, Ne, qe, ye, Ye, te) {
+          var le, se;
+          if ("Iron Chest" !== ee.getMetaInfo(Ye).rootName) return;
+          if (!ee.hasEffect(Pe, "Thief")) return;
+          const Qe = ee.getBlockData(Ne, qe, ye);
+          return ee.getPlayerDbId(Pe) !== (null === Qe || void 0 === Qe || null === (le = Qe.persisted) || void 0 === le || null === (se = le.shared) || void 0 === se ? void 0 : se.ownerDbId) ? (ee.sendMessage(Pe, [{
             str: {
               translationKey: "ironChest:thievesCannotOpen"
             },
             style: {
-              color: nU.B.redUiText
+              color: Me.x.redUiText
             }
           }]), "preventAction") : void 0
         }
       }
     }
-    var OU = eU(4005),
-      pU = eU(811);
-    const KU = 8.4,
-      TU = 1e-4,
-      wU = .15,
-      qU = .04,
-      uU = [.12, .04, .12],
-      AU = 26,
-      lU = {
+    var ye = Ne(3955),
+      Ye = Ne(792);
+    const te = 8.4,
+      le = 1e-4,
+      se = .15,
+      Qe = .04,
+      xe = [.12, .04, .12],
+      Re = 26,
+      Le = {
         texture: "fishingFishSilhouette",
         mipmaps: !1,
         capacity: 1,
-        minLifeTime: TU,
-        maxLifeTime: TU,
+        minLifeTime: le,
+        maxLifeTime: le,
         minSize: .55,
         maxSize: .55,
         minEmitPower: 0,
@@ -433,9 +459,9 @@ export const modules = {
           timeFraction: 1,
           minColor: [0, 0, 0, 1]
         }],
-        blendMode: OU.h.Standard
+        blendMode: ye.i.Standard
       },
-      JU = {
+      me = {
         texture: "bubble",
         mipmaps: !1,
         capacity: 96,
@@ -445,7 +471,7 @@ export const modules = {
         maxSize: .19,
         minEmitPower: .2,
         maxEmitPower: .55,
-        emitRate: AU,
+        emitRate: Re,
         gravity: [0, .3, 0],
         dir1: [-.3, .3, -.3],
         dir2: [.3, .7, .3],
@@ -459,159 +485,159 @@ export const modules = {
           timeFraction: 1,
           minColor: [178.5, 229.5, 255, 0]
         }],
-        blendMode: OU.h.Standard
+        blendMode: ye.i.Standard
       },
-      WU = [0, 0, 0],
-      aU = [0, 0, 0];
+      he = [0, 0, 0],
+      ue = [0, 0, 0];
 
-    function zU(UU) {
-      const jU = new Map;
-      let eU = null;
+    function He(ee) {
+      const Pe = new Map;
+      let Ne = null;
 
-      function nU(UU) {
-        var jU, eU;
-        null === (jU = UU.bubbles) || void 0 === jU || jU.stop(), null === (eU = UU.fish) || void 0 === eU || eU.stop()
+      function Me(ee) {
+        var Pe, Ne;
+        null === (Pe = ee.bubbles) || void 0 === Pe || Pe.stop(), null === (Ne = ee.fish) || void 0 === Ne || Ne.stop()
       }
 
-      function FU(eU) {
-        if (!eU.readDrawnPosition(UU, aU)) {
-          for (const UU of jU.values()) {
-            var nU;
-            null === (nU = UU.bubbles) || void 0 === nU || nU.setEmitRate(0)
+      function qe(Ne) {
+        if (!Ne.readDrawnPosition(ee, ue)) {
+          for (const ee of Pe.values()) {
+            var Me;
+            null === (Me = ee.bubbles) || void 0 === Me || Me.setEmitRate(0)
           }
           return
         }
-        const FU = performance.now();
-        for (const [UU, pU] of jU) {
-          var OU;
-          if (null === (OU = pU.bubbles) || void 0 === OU || OU.setEmitRate(0), !eU.readDrawnPosition(UU, WU)) continue;
-          if (!((WU[0] - aU[0]) ** 2 + (WU[1] - aU[1]) ** 2 + (WU[2] - aU[2]) ** 2 < 900)) continue;
-          const jU = Math.max(0, pU.biteAt - FU),
-            nU = pU.approachDurationMs > 0 ? Math.min(1, 1 - jU / pU.approachDurationMs) : 1,
-            TU = (pU.approachDurationMs - jU) / 1e3,
-            zU = pU.phase + .25 * Math.sin(1.7 * TU + pU.phase),
-            fU = Math.min(pU.approachDurationMs / 3e3 * 2.8, KU) * (1 - nU) * (1 + .15 * Math.sin(2.1 * TU + pU.phase)),
-            tU = Math.min(1, 4 * (1 - nU)),
-            HU = (.45 * Math.sin(4.1 * TU + pU.phase) + .18 * Math.sin(9.7 * TU + 2 * pU.phase)) * tU,
-            DU = WU[0] + Math.cos(zU) * fU - Math.sin(zU) * HU,
-            RU = Math.ceil(pU.surfaceY),
-            LU = WU[2] + Math.sin(zU) * fU + Math.cos(zU) * HU,
+        const qe = performance.now();
+        for (const [ee, Ye] of Pe) {
+          var ye;
+          if (null === (ye = Ye.bubbles) || void 0 === ye || ye.setEmitRate(0), !Ne.readDrawnPosition(ee, he)) continue;
+          if (!((he[0] - ue[0]) ** 2 + (he[1] - ue[1]) ** 2 + (he[2] - ue[2]) ** 2 < 900)) continue;
+          const Pe = Math.max(0, Ye.biteAt - qe),
+            Me = Ye.approachDurationMs > 0 ? Math.min(1, 1 - Pe / Ye.approachDurationMs) : 1,
+            le = (Ye.approachDurationMs - Pe) / 1e3,
+            He = Ye.phase + .25 * Math.sin(1.7 * le + Ye.phase),
+            Xe = Math.min(Ye.approachDurationMs / 3e3 * 2.8, te) * (1 - Me) * (1 + .15 * Math.sin(2.1 * le + Ye.phase)),
+            de = Math.min(1, 4 * (1 - Me)),
+            Ve = (.45 * Math.sin(4.1 * le + Ye.phase) + .18 * Math.sin(9.7 * le + 2 * Ye.phase)) * de,
+            Fe = he[0] + Math.cos(He) * Xe - Math.sin(He) * Ve,
+            Se = Math.ceil(Ye.surfaceY),
+            Ze = he[2] + Math.sin(He) * Xe + Math.cos(He) * Ve,
             {
-              fishAt: SU,
-              bubblesAt: cU
-            } = pU;
-          SU[0] = cU[0] = DU, SU[1] = RU + wU, cU[1] = RU + qU, SU[2] = cU[2] = LU, pU.fish ??= eU.createParticles(lU, {
-            pos: SU
-          }), pU.fish.moveTo(SU), pU.fish.emit(1), pU.bubbles ??= eU.createParticles(JU, {
-            pos: cU,
-            half: uU
-          }), pU.bubbles.moveTo(cU), pU.bubbles.setEmitRate(AU + 32 * (.5 + .5 * Math.sin(9 * TU + pU.phase)) ** 4 + 13 * nU)
+              fishAt: je,
+              bubblesAt: Ke
+            } = Ye;
+          je[0] = Ke[0] = Fe, je[1] = Se + se, Ke[1] = Se + Qe, je[2] = Ke[2] = Ze, Ye.fish ??= Ne.createParticles(Le, {
+            pos: je
+          }), Ye.fish.moveTo(je), Ye.fish.emit(1), Ye.bubbles ??= Ne.createParticles(me, {
+            pos: Ke,
+            half: xe
+          }), Ye.bubbles.moveTo(Ke), Ye.bubbles.setEmitRate(Re + 32 * (.5 + .5 * Math.sin(9 * le + Ye.phase)) ** 4 + 13 * Me)
         }
       }
       return {
-        onCreate(UU) {
-          eU = UU
+        onCreate(ee) {
+          Ne = ee
         },
         onAfterRender() {
-          eU && FU(eU)
+          Ne && qe(Ne)
         },
         onClose() {
-          for (const UU of jU.values()) nU(UU);
-          jU.clear(), eU = null
+          for (const ee of Pe.values()) Me(ee);
+          Pe.clear(), Ne = null
         },
-        onReceivedMessageFromServer(UU, eU) {
-          if (UU !== pU.u) return;
+        onReceivedMessageFromServer(ee, Ne) {
+          if (ee !== Ye.u) return;
           const {
-            hookId: FU,
-            waiting: OU
-          } = eU;
-          if (OU) jU.has(FU) || jU.set(FU, {
+            hookId: qe,
+            waiting: ye
+          } = Ne;
+          if (ye) Pe.has(qe) || Pe.set(qe, {
             bubbles: null,
             fish: null,
             fishAt: [0, 0, 0],
             bubblesAt: [0, 0, 0],
-            biteAt: performance.now() + OU.remainingMs,
-            approachDurationMs: OU.durationMs,
-            surfaceY: OU.surfaceY,
+            biteAt: performance.now() + ye.remainingMs,
+            approachDurationMs: ye.durationMs,
+            surfaceY: ye.surfaceY,
             phase: Math.random() * Math.PI * 2
           });
           else {
-            const UU = jU.get(FU);
-            UU && nU(UU), jU.delete(FU)
+            const ee = Pe.get(qe);
+            ee && Me(ee), Pe.delete(qe)
           }
         }
       }
     }
-    var fU = eU(8047),
-      tU = eU(8029);
+    var Xe = Ne(7912),
+      de = Ne(7899);
 
-    function HU(UU) {
-      let jU, eU = null,
-        nU = null;
-      const FU = () => {
-        var UU;
-        null === (UU = nU) || void 0 === UU || UU(), nU = null
+    function Ve(ee) {
+      let Pe, Ne = null,
+        Me = null;
+      const qe = () => {
+        var ee;
+        null === (ee = Me) || void 0 === ee || ee(), Me = null
       };
       return {
-        onCreate(nU) {
-          jU = nU, eU = jU.getClientOption(UU, "dialogue")
+        onCreate(Me) {
+          Pe = Me, Ne = Pe.getClientOption(ee, "dialogue")
         },
         onAfterRender() {
-          if (!jU) return;
-          const OU = jU.getClientOption(UU, "dialogue");
-          if (OU === eU) return;
-          if (eU = OU, FU(), !OU || !1 === OU.animateIn) return;
+          if (!Pe) return;
+          const ye = Pe.getClientOption(ee, "dialogue");
+          if (ye === Ne) return;
+          if (Ne = ye, qe(), !ye || !1 === ye.animateIn) return;
           const {
-            plan: pU,
-            synth: KU
-          } = (0, tU.f)(OU);
-          KU && (nU = (0, fU.f)(KU, pU.blips))
+            plan: Ye,
+            synth: te
+          } = (0, de.h)(ye);
+          te && (Me = (0, Xe.i)(te, Ye.blips))
         },
-        onClose: FU
+        onClose: qe
       }
     }
-    var DU = eU(66381);
-    const RU = [
+    var Fe = Ne(65841);
+    const Se = [
         [-.3125, -.25],
         [.3125, -.25],
         [.3125, .25],
         [-.3125, .25]
       ],
-      LU = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
-      SU = [0, 1, 2, 0, 2, 3];
+      Ze = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
+      je = [0, 1, 2, 0, 2, 3];
 
-    function cU(UU, jU, eU) {
-      var nU;
-      let [FU, OU, pU] = jU;
-      if (UU.hasPackModel("Furnace")) return null;
-      const KU = ((null !== (nU = UU.getMetaInfo(eU).rot) && void 0 !== nU ? nU : 1) - 1) * Math.PI / 2,
-        TU = Math.PI + KU,
-        wU = Math.cos(TU),
-        qU = Math.sin(TU),
-        uU = [];
-      for (const [JU, WU] of RU) uU.push(JU * wU, WU, -JU * qU);
-      const AU = {
-          positions: uU,
-          indices: SU,
-          uvs: LU
+    function Ke(ee, Pe, Ne) {
+      var Me;
+      let [qe, ye, Ye] = Pe;
+      if (ee.hasPackModel("Furnace")) return null;
+      const te = ((null !== (Me = ee.getMetaInfo(Ne).rot) && void 0 !== Me ? Me : 1) - 1) * Math.PI / 2,
+        le = Math.PI + te,
+        se = Math.cos(le),
+        Qe = Math.sin(le),
+        xe = [];
+      for (const [me, he] of Se) xe.push(me * se, he, -me * Qe);
+      const Re = {
+          positions: xe,
+          indices: je,
+          uvs: Ze
         },
-        lU = [FU + .5 + .51 * Math.sin(KU), OU + .375, pU + .5 + .51 * Math.cos(KU)];
-      return UU.createGameMesh(AU, {
+        Le = [qe + .5 + .51 * Math.sin(te), ye + .375, Ye + .5 + .51 * Math.cos(te)];
+      return ee.createGameMesh(Re, {
         kind: "furnaceFire"
-      }, lU)
+      }, Le)
     }
 
-    function NU(UU) {
-      return Math.floor(UU / 200) % 3
+    function ze(ee) {
+      return Math.floor(ee / 200) % 3
     }
 
-    function XU(UU, jU, eU) {
-      UU.setGameMesh(jU, {
-        uvOffset: [0, eU / 3]
+    function We(ee, Pe, Ne) {
+      ee.setGameMesh(Pe, {
+        uvOffset: [0, Ne / 3]
       })
     }
-    const oU = [.12, .025, .12],
-      EU = [{
+    const ke = [.12, .025, .12],
+      De = [{
         style: {
           colours: [
             [176, 176, 182],
@@ -624,7 +650,7 @@ export const modules = {
           lift: .12,
           spread: .12,
           count: 6,
-          blendMode: OU.h.Standard,
+          blendMode: ye.i.Standard,
           soft: !0
         },
         perSecond: 7
@@ -641,145 +667,145 @@ export const modules = {
           lift: -.6,
           spread: .35,
           count: 10,
-          blendMode: OU.h.Add,
+          blendMode: ye.i.Add,
           soft: !1
         },
         perSecond: 6
       }];
-    class BU {
+    class Je {
       constructor() {
         this.puffers = null, this.smokes = [], this.renderFrame = 0, this.shownFireFrame = -1, this.centre = [0, 0, 0]
       }
-      start(UU, jU) {
-        const eU = UU.getBlockId(jU[0], jU[1], jU[2]);
-        if ("Furnace" !== UU.getMetaInfo(eU).rootName) return;
-        const nU = performance.now();
-        let FU = this.smokes.find((UU => UU.pos[0] === jU[0] && UU.pos[1] === jU[1] && UU.pos[2] === jU[2] && UU.Qq === eU));
-        if (FU || (FU = {
-            pos: [jU[0], jU[1], jU[2]],
-            Qq: eU,
-            endMs: nU,
+      start(ee, Pe) {
+        const Ne = ee.getBlockId(Pe[0], Pe[1], Pe[2]);
+        if ("Furnace" !== ee.getMetaInfo(Ne).rootName) return;
+        const Me = performance.now();
+        let qe = this.smokes.find((ee => ee.pos[0] === Pe[0] && ee.pos[1] === Pe[1] && ee.pos[2] === Pe[2] && ee.xt === Ne));
+        if (qe || (qe = {
+            pos: [Pe[0], Pe[1], Pe[2]],
+            xt: Ne,
+            endMs: Me,
             lastBurstMs: -1 / 0,
-            pending: new Array(EU.length).fill(0),
-            fire: cU(UU, jU, eU)
-          }, this.smokes.push(FU), null !== FU.fire && (XU(UU, FU.fire, NU(nU)), this.shownFireFrame = -1)), FU.endMs = nU + 6e3, this.smokes.length > 4) {
-          const jU = this.smokes.reduce(((UU, jU) => jU.endMs < UU.endMs ? jU : UU));
-          ZU(UU, jU), this.smokes.splice(this.smokes.indexOf(jU), 1)
+            pending: new Array(De.length).fill(0),
+            fire: Ke(ee, Pe, Ne)
+          }, this.smokes.push(qe), null !== qe.fire && (We(ee, qe.fire, ze(Me)), this.shownFireFrame = -1)), qe.endMs = Me + 6e3, this.smokes.length > 4) {
+          const Pe = this.smokes.reduce(((ee, Pe) => Pe.endMs < ee.endMs ? Pe : ee));
+          ve(ee, Pe), this.smokes.splice(this.smokes.indexOf(Pe), 1)
         }
-        nU - FU.lastBurstMs >= 300 && (FU.lastBurstMs = nU, EU.forEach(((UU, jU) => {
-          FU.pending[jU] += UU.style.count
+        Me - qe.lastBurstMs >= 300 && (qe.lastBurstMs = Me, De.forEach(((ee, Pe) => {
+          qe.pending[Pe] += ee.style.count
         })))
       }
-      onAfterRender(UU, jU) {
+      onAfterRender(ee, Pe) {
         if (0 === this.smokes.length) return;
         this.renderFrame++;
-        const eU = performance.now();
-        this.smokes = this.smokes.filter((jU => {
-          const [nU, FU, OU] = jU.pos, pU = eU < jU.endMs && UU.getBlockId(nU, FU, OU) === jU.Qq;
-          return pU || ZU(UU, jU), pU
+        const Ne = performance.now();
+        this.smokes = this.smokes.filter((Pe => {
+          const [Me, qe, ye] = Pe.pos, Ye = Ne < Pe.endMs && ee.getBlockId(Me, qe, ye) === Pe.xt;
+          return Ye || ve(ee, Pe), Ye
         }));
-        const nU = NU(eU);
-        if (nU !== this.shownFireFrame) {
-          this.shownFireFrame = nU;
-          for (const jU of this.smokes) null !== jU.fire && XU(UU, jU.fire, nU)
+        const Me = ze(Ne);
+        if (Me !== this.shownFireFrame) {
+          this.shownFireFrame = Me;
+          for (const Pe of this.smokes) null !== Pe.fire && We(ee, Pe.fire, Me)
         }
-        if (!UU.particlesEnabled()) {
-          for (const UU of this.smokes) UU.pending.fill(0);
+        if (!ee.particlesEnabled()) {
+          for (const ee of this.smokes) ee.pending.fill(0);
           return
         }
-        const FU = Math.min(jU, 250) / 1e3;
-        for (const OU of this.smokes) {
-          const [jU, nU, pU] = OU.pos;
-          if (0 !== UU.getBlockId(jU, nU + 1, pU)) {
-            OU.pending.fill(0);
+        const qe = Math.min(Pe, 250) / 1e3;
+        for (const ye of this.smokes) {
+          const [Pe, Me, Ye] = ye.pos;
+          if (0 !== ee.getBlockId(Pe, Me + 1, Ye)) {
+            ye.pending.fill(0);
             continue
           }
-          const KU = (OU.endMs - eU) / 6e3,
-            TU = this.centre;
-          TU[0] = jU + .5, TU[1] = nU + 1.275, TU[2] = pU + .5, EU.forEach(((jU, eU) => {
-            OU.pending[eU] += jU.perSecond * KU * FU;
-            const nU = Math.floor(OU.pending[eU]);
-            nU > 0 && this.emit(UU, eU, TU, nU) && (OU.pending[eU] -= nU)
+          const te = (ye.endMs - Ne) / 6e3,
+            le = this.centre;
+          le[0] = Pe + .5, le[1] = Me + 1.275, le[2] = Ye + .5, De.forEach(((Pe, Ne) => {
+            ye.pending[Ne] += Pe.perSecond * te * qe;
+            const Me = Math.floor(ye.pending[Ne]);
+            Me > 0 && this.emit(ee, Ne, le, Me) && (ye.pending[Ne] -= Me)
           }))
         }
       }
-      dispose(UU) {
-        for (const eU of this.smokes) ZU(UU, eU);
+      dispose(ee) {
+        for (const Ne of this.smokes) ve(ee, Ne);
         this.smokes = [];
-        for (const eU of null !== (jU = this.puffers) && void 0 !== jU ? jU : []) {
-          var jU;
-          eU.dispose()
+        for (const Ne of null !== (Pe = this.puffers) && void 0 !== Pe ? Pe : []) {
+          var Pe;
+          Ne.dispose()
         }
         this.puffers = null
       }
-      emit(UU, jU, eU, nU) {
-        return this.puffers ??= EU.map((UU => {
+      emit(ee, Pe, Ne, Me) {
+        return this.puffers ??= De.map((ee => {
           let {
-            style: jU,
-            perSecond: eU
-          } = UU;
-          const nU = (jU.count / .3 + eU) * jU.life[1];
-          return new DU.g(jU, Math.ceil(4 * nU), oU)
-        })), this.puffers[jU].emit(UU, eU, this.renderFrame, nU)
+            style: Pe,
+            perSecond: Ne
+          } = ee;
+          const Me = (Pe.count / .3 + Ne) * Pe.life[1];
+          return new Fe.f(Pe, Math.ceil(4 * Me), ke)
+        })), this.puffers[Pe].emit(ee, Ne, this.renderFrame, Me)
       }
     }
 
-    function ZU(UU, jU) {
-      null !== jU.fire && (UU.disposeGameMesh(jU.fire), jU.fire = null)
+    function ve(ee, Pe) {
+      null !== Pe.fire && (ee.disposeGameMesh(Pe.fire), Pe.fire = null)
     }
 
-    function rU() {
-      let UU;
-      const jU = new BU;
+    function pe() {
+      let ee;
+      const Pe = new Je;
       return {
-        onCreate(jU) {
-          UU = jU
+        onCreate(Pe) {
+          ee = Pe
         },
-        onReceivedMessageFromServer(eU, nU) {
-          eU === pU.w && jU.start(UU, nU)
+        onReceivedMessageFromServer(Ne, Me) {
+          Ne === Ye.w && Pe.start(ee, Me)
         },
-        onAfterRender(eU) {
-          jU.onAfterRender(UU, eU)
+        onAfterRender(Ne) {
+          Pe.onAfterRender(ee, Ne)
         },
         onClose() {
-          jU.dispose(UU)
+          Pe.dispose(ee)
         }
       }
     }
-    var YU = eU(938),
-      IU = eU(5907),
-      GU = eU(45227),
-      hU = eU(46024),
-      VU = eU(46026);
-    class yU {
-      constructor(UU, jU, eU) {
-        this.api = UU, this.wearer = jU, this.name = eU, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new hU.e, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new iU(UU, {
+    var Ae = Ne(923),
+      ne = Ne(5844),
+      Ue = Ne(38968),
+      we = Ne(45519),
+      Ee = Ne(45523);
+    class Te {
+      constructor(ee, Pe, Ne) {
+        this.api = ee, this.wearer = Pe, this.name = Ne, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new we.b, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new Ge(ee, {
           local: !1
         })
       }
-      update(UU) {
-        var jU;
-        const eU = (0, GU.h)(this.name);
-        if (!eU) return void this.dispose();
-        if (!this.madeFrom || this.madeFrom.model === eU.model && this.madeFrom.scale === eU.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(eU.model, eU.scale), this.madeFrom = eU, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
-        if (!UU.petShown) return this.trail.update(this.trailOf(eU), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
-        const nU = this.motion.step({
-          dt: UU.dt,
-          feet: UU.feet,
-          heading: UU.heading,
-          headTopY: UU.headTopY + this.rise,
-          tuning: eU,
-          timeS: UU.timeS
+      update(ee) {
+        var Pe;
+        const Ne = (0, Ue.g)(this.name);
+        if (!Ne) return void this.dispose();
+        if (!this.madeFrom || this.madeFrom.model === Ne.model && this.madeFrom.scale === Ne.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(Ne.model, Ne.scale), this.madeFrom = Ne, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
+        if (this.model.setOpacity(ee.opacity), !ee.petShown) return this.trail.update(this.trailOf(Ne, ee.opacity), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
+        const Me = this.motion.step({
+          dt: ee.dt,
+          feet: ee.feet,
+          heading: ee.heading,
+          headTopY: ee.headTopY + this.rise,
+          tuning: Ne,
+          timeS: ee.timeS
         });
-        this.model.setPose(nU.pos, nU.yaw + Math.PI), this.model.setClip(null !== (jU = nU.clip) && void 0 !== jU ? jU : null);
-        const FU = nU.seated && UU.onDrawnHead ? eU : null;
-        FU !== this.perchedWith && (this.perchedWith = FU, this.setPerch()), this.setShown(!0), this.raiseNametag(eU.nametagRaise + this.rise), this.trail.update(this.trailOf(eU), "flying" === nU.mode && nU.moving ? nU.pos : null, nU.yaw)
+        this.model.setPose(Me.pos, Me.yaw + Math.PI), this.model.setClip(null !== (Pe = Me.clip) && void 0 !== Pe ? Pe : null);
+        const qe = Me.seated && ee.onDrawnHead ? Ne : null;
+        qe !== this.perchedWith && (this.perchedWith = qe, this.setPerch()), this.setShown(!0), this.raiseNametag(Ne.nametagRaise + this.rise), this.trail.update(this.trailOf(Ne, ee.opacity), "flying" === Me.mode && Me.moving ? Me.pos : null, Me.yaw)
       }
-      allowTrail(UU) {
-        this.trailAllowed = UU
+      allowTrail(ee) {
+        this.trailAllowed = ee
       }
-      wearOver(UU) {
-        UU !== this.rise && (this.rise = UU, this.setPerch())
+      wearOver(ee) {
+        ee !== this.rise && (this.rise = ee, this.setPerch())
       }
       refreshNametag() {
         0 !== this.raised && this.api.setNametagOffset(this.wearer, this.raised)
@@ -787,214 +813,232 @@ export const modules = {
       dispose() {
         this.freeModel(), this.trail.stop(), this.raiseNametag(0)
       }
-      trailOf(UU) {
-        var jU;
-        return this.trailAllowed && null !== (jU = UU.trail) && void 0 !== jU ? jU : null
+      trailOf(ee, Pe) {
+        return this.trailAllowed && ee.trail ? ge(ee.trail, Pe) : null
       }
-      raiseNametag(UU) {
-        UU !== this.raised && (this.raised = UU, this.api.setNametagOffset(this.wearer, UU))
+      raiseNametag(ee) {
+        ee !== this.raised && (this.raised = ee, this.api.setNametagOffset(this.wearer, ee))
       }
       freeModel() {
-        var UU;
-        null === (UU = this.model) || void 0 === UU || UU.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
+        var ee;
+        null === (ee = this.model) || void 0 === ee || ee.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
       }
       setPerch() {
-        var UU;
-        const jU = this.perchedWith;
-        var eU;
-        if (!jU) return void(null === (eU = this.model) || void 0 === eU || eU.setPerch(null));
-        const [nU, FU, OU] = jU.perchOffset;
-        null === (UU = this.model) || void 0 === UU || UU.setPerch({
-          nn: this.wearer,
-          offset: [nU, FU + this.rise, OU],
-          yaw: jU.yawOffset
+        var ee;
+        const Pe = this.perchedWith;
+        var Ne;
+        if (!Pe) return void(null === (Ne = this.model) || void 0 === Ne || Ne.setPerch(null));
+        const [Me, qe, ye] = Pe.perchOffset;
+        null === (ee = this.model) || void 0 === ee || ee.setPerch({
+          Ay: this.wearer,
+          offset: [Me, qe + this.rise, ye],
+          yaw: Pe.yawOffset
         })
       }
-      setShown(UU) {
-        this.model && UU !== this.shown && (this.shown = UU, this.model.setVisible(UU))
+      setShown(ee) {
+        this.model && ee !== this.shown && (this.shown = ee, this.model.setVisible(ee))
       }
     }
-    class iU {
-      constructor(UU, jU) {
-        this.api = UU, this.opts = jU, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
+    const oe = new WeakMap;
+
+    function ge(ee, Pe) {
+      if (Pe >= 1) return ee;
+      let Ne = oe.get(ee);
+      Ne || (Ne = new Map, oe.set(ee, Ne));
+      let Me = Ne.get(Pe);
+      return Me || (Me = {
+        particles: (0, Ee.f)(ee.particles, Pe),
+        offset: ee.offset
+      }, Ne.set(Pe, Me)), Me
+    }
+    class Ge {
+      constructor(ee, Pe) {
+        this.api = ee, this.opts = Pe, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
       }
-      update(UU, jU, eU) {
-        let nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== jU;
-        if (UU !== this.madeFrom && this.stop(), !UU) return;
-        const FU = nU && null !== jU;
-        if (jU) {
+      update(ee, Pe, Ne) {
+        let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== Pe;
+        if (ee !== this.madeFrom && this.stop(), !ee) return;
+        const qe = Me && null !== Pe;
+        if (Pe) {
           const {
-            centre: nU
+            centre: Me
           } = this;
-          if ((0, hU.k)(nU, jU, UU.offset, Math.sin(eU), Math.cos(eU)), this.particles) this.particles.moveTo(nU, this.half);
-          else if (FU) {
-            const jU = (0, VU.e)(UU);
-            this.half = jU.half, this.particles = this.api.createParticles({
-              ...jU.opts,
+          if ((0, we.h)(Me, Pe, ee.offset, Math.sin(Ne), Math.cos(Ne)), this.particles) this.particles.moveTo(Me, this.half);
+          else if (qe) {
+            const Pe = (0, Ee.b)(ee);
+            this.half = Pe.half, this.particles = this.api.createParticles({
+              ...Pe.opts,
               isLocal: this.opts.local
             }, {
-              pos: nU,
-              half: jU.half
-            }), this.madeFrom = UU, this.emitting = !0
+              pos: Me,
+              half: Pe.half
+            }), this.madeFrom = ee, this.emitting = !0
           }
         }
-        this.particles && FU !== this.emitting && (this.emitting = FU, this.particles.setEmitRate(FU ? UU.particles.emitRate : 0))
+        this.particles && qe !== this.emitting && (this.emitting = qe, this.particles.setEmitRate(qe ? ee.particles.emitRate : 0))
       }
       stop() {
-        var UU;
-        null === (UU = this.particles) || void 0 === UU || UU.stop(), this.particles = null, this.madeFrom = null
+        var ee;
+        null === (ee = this.particles) || void 0 === ee || ee.stop(), this.particles = null, this.madeFrom = null
       }
     }
-    class gU {
-      constructor(UU, jU) {
-        this.name = jU, this.particles = void 0, this.particles = new iU(UU, {
+    class re {
+      constructor(ee, Pe) {
+        this.name = Pe, this.particles = void 0, this.particles = new Ge(ee, {
           local: !0
         })
       }
-      update(UU) {
-        const jU = (0, GU.f)(this.name),
-          eU = null !== jU && UU.auraShown;
-        this.particles.update(jU, UU.placed ? UU.feet : null, UU.heading, eU)
+      update(ee) {
+        const Pe = (0, Ue.d)(this.name),
+          Ne = null !== Pe && ee.auraShown;
+        this.particles.update(Pe && ge(Pe, ee.opacity), ee.placed ? ee.feet : null, ee.heading, Ne)
       }
       stop() {
         this.particles.stop()
       }
     }
-    const QU = .25,
-      CU = 48,
-      mU = 4,
-      kU = 24,
-      sU = 12,
-      bU = 12,
-      MU = .6,
-      xU = 1 / YU.g.playerEyeToHeightRatio;
+    const Be = .25,
+      Ce = 48,
+      fe = 4,
+      Ie = 24,
+      ie = 12,
+      Oe = 12,
+      ce = .6,
+      ae = 1 / Ae.d.playerEyeToHeightRatio;
 
-    function vU(UU, jU, eU) {
-      const nU = UU.filter((UU => UU[jU] <= CU));
-      return nU.sort(((UU, eU) => UU[jU] - eU[jU])), new Set(nU.slice(0, eU).map((UU => UU.id)))
+    function be(ee, Pe, Ne) {
+      const Me = ee.filter((ee => ee[Pe] <= Ce));
+      return Me.sort(((ee, Ne) => ee[Pe] - Ne[Pe])), new Set(Me.slice(0, Ne).map((ee => ee.id)))
     }
 
-    function PU() {
-      let UU;
-      const jU = new Map;
-      let eU = 0,
-        nU = 0;
-      const FU = [0, 0, 0],
-        OU = (0, IU.e)();
-      let pU = !1,
-        KU = 0;
-      const TU = {
-        feet: FU,
+    function eP() {
+      let ee;
+      const Pe = new Map;
+      let Ne = 0,
+        Me = 0;
+      const qe = [0, 0, 0],
+        ye = (0, ne.e)();
+      let Ye = !1,
+        te = 0;
+      const le = {
+        feet: qe,
         placed: !1,
         heading: 0,
         headTopY: 0,
         petShown: !1,
         auraShown: !1,
+        opacity: 1,
         onDrawnHead: !0,
         dt: 0,
         timeS: 0
       };
 
-      function wU(UU) {
-        var jU, eU;
-        null === (jU = UU.pet) || void 0 === jU || jU.dispose(), null === (eU = UU.aura) || void 0 === eU || eU.stop()
+      function se(ee) {
+        var Pe, Ne;
+        null === (Pe = ee.pet) || void 0 === Pe || Pe.dispose(), null === (Ne = ee.aura) || void 0 === Ne || Ne.stop()
       }
 
-      function qU(jU, eU) {
-        var nU, OU;
+      function Qe(Pe, Ne) {
+        var Me, ye;
         const {
-          id: pU
-        } = jU, wU = UU.readDrawnPosition(pU, FU) ? UU.getDrawnHeading(pU) : null, qU = null === wU ? null : UU.getDrawnEyeHeight(pU);
-        if (TU.placed = null !== wU && null !== qU, TU.petShown = !1, TU.auraShown = !1, null !== wU && null !== qU) {
-          const nU = eU.cameraPosition;
-          TU.heading = wU, TU.headTopY = FU[1] + qU * xU;
-          const OU = UU.isAlive(pU),
-            KU = OU && UU.isLocalPlayer(pU) && Math.hypot(nU[0] - FU[0], nU[1] - FU[1] - qU, nU[2] - FU[2]) < MU;
-          TU.onDrawnHead = !KU, KU ? (TU.heading = eU.cameraHeading, TU.petShown = null !== jU.pet && UU.showOwnInFirstPerson(jU.pet.name), TU.auraShown = null !== jU.aura && UU.showOwnInFirstPerson(jU.aura.name)) : TU.petShown = TU.auraShown = OU && UU.isEntityDrawn(pU)
+          id: Ye
+        } = Pe, se = ee.readDrawnPosition(Ye, qe) ? ee.getDrawnHeading(Ye) : null, Qe = null === se ? null : ee.getDrawnEyeHeight(Ye);
+        le.placed = null !== se && null !== Qe, le.petShown = !1, le.auraShown = !1;
+        let xe = !1;
+        if (null !== se && null !== Qe) {
+          const Me = Ne.cameraPosition;
+          le.heading = se, le.headTopY = qe[1] + Qe * ae;
+          const ye = ee.isAlive(Ye);
+          if (xe = ye && ee.isLocalPlayer(Ye) && Math.hypot(Me[0] - qe[0], Me[1] - qe[1] - Qe, Me[2] - qe[2]) < ce, le.onDrawnHead = !xe, xe) le.heading = Ne.cameraHeading, le.petShown = null !== Pe.pet && ee.showOwnInFirstPerson(Pe.pet.name), le.auraShown = null !== Pe.aura && ee.showOwnInFirstPerson(Pe.aura.name);
+          else {
+            const Ne = ye && ee.isEntityDrawn(Ye);
+            le.petShown = Ne, le.auraShown = Ne, Ne && (Pe.opacity = ee.getServerOpacity(Ye))
+          }
         }
-        null === (nU = jU.pet) || void 0 === nU || nU.update(TU), null === (OU = jU.aura) || void 0 === OU || OU.update(TU), KU += (jU.pet && TU.petShown ? 1 : 0) + (jU.aura && TU.auraShown ? 1 : 0)
+        le.opacity = xe ? 1 : Pe.opacity, null === (Me = Pe.pet) || void 0 === Me || Me.update(le), null === (ye = Pe.aura) || void 0 === ye || ye.update(le), te += (Pe.pet && le.petShown ? 1 : 0) + (Pe.aura && le.auraShown ? 1 : 0)
       }
       return {
-        onCreate(jU) {
-          UU = jU
+        onCreate(Pe) {
+          ee = Pe
         },
-        onAfterRender(uU, AU) {
-          const lU = uU / 1e3;
-          nU += lU, eU -= lU, eU <= 0 && (eU = QU, function(eU) {
-            const nU = [];
-            (0, IU.b)(OU);
-            for (const pU of UU.getPlayerIds()) {
-              const KU = UU.getPlayerCosmetics(pU);
-              if (!KU || !UU.readDrawnPosition(pU, FU)) continue;
-              const TU = (0, GU.c)(KU, "pet"),
-                wU = (0, GU.c)(KU, "aura"),
-                qU = Math.hypot(FU[0] - eU[0], FU[1] - eU[1], FU[2] - eU[2]);
-              if (qU <= CU && UU.isAlive(pU) && (UU.isLocalPlayer(pU) || UU.isEntityDrawn(pU)) && (0, IU.o)(OU, KU, null !== wU, null !== TU), null === TU && null === wU) continue;
-              const uU = jU.get(pU);
-              nU.push({
-                id: pU,
-                pet: TU,
-                aura: wU,
-                rise: null === TU ? 0 : (0, hU.f)(KU, (jU => UU.isArmourPartWorn(pU, jU))),
-                petDist: null === TU ? 1 / 0 : qU - (null !== uU && void 0 !== uU && uU.pet ? mU : 0),
-                auraDist: null === wU ? 1 / 0 : qU - (null !== uU && void 0 !== uU && uU.aura ? mU : 0)
+        onAfterRender(xe, Re) {
+          const Le = xe / 1e3;
+          Me += Le, Ne -= Le, Ne <= 0 && (Ne = Be, function(Ne) {
+            const Me = [];
+            (0, ne.b)(ye);
+            for (const Ye of ee.getPlayerIds()) {
+              const te = ee.getPlayerCosmetics(Ye);
+              if (!te || !ee.readDrawnPosition(Ye, qe)) continue;
+              const le = (0, Ue.b)(te, "pet"),
+                se = (0, Ue.b)(te, "aura"),
+                Qe = Math.hypot(qe[0] - Ne[0], qe[1] - Ne[1], qe[2] - Ne[2]);
+              if (Qe <= Ce && ee.isAlive(Ye) && (ee.isLocalPlayer(Ye) || ee.isEntityDrawn(Ye)) && (0, ne.o)(ye, te, null !== se, null !== le), null === le && null === se) continue;
+              const xe = Pe.get(Ye);
+              Me.push({
+                id: Ye,
+                pet: le,
+                aura: se,
+                rise: null === le ? 0 : (0, we.d)(te, (Pe => ee.isArmourPartWorn(Ye, Pe))),
+                petDist: null === le ? 1 / 0 : Qe - (null !== xe && void 0 !== xe && xe.pet ? fe : 0),
+                auraDist: null === se ? 1 / 0 : Qe - (null !== xe && void 0 !== xe && xe.aura ? fe : 0)
               })
             }
-            const KU = vU(nU, "petDist", kU),
-              TU = UU.particlesEnabled(),
-              qU = TU ? vU(nU, "auraDist", sU) : new Set,
-              uU = TU ? vU(nU.filter((UU => {
-                var jU;
-                return null !== UU.pet && KU.has(UU.id) && void 0 !== (null === (jU = (0, GU.h)(UU.pet)) || void 0 === jU ? void 0 : jU.trail)
-              })), "petDist", bU) : new Set,
-              AU = new Set;
+            const te = be(Me, "petDist", Ie),
+              le = ee.particlesEnabled(),
+              Qe = le ? be(Me, "auraDist", ie) : new Set,
+              xe = le ? be(Me.filter((ee => {
+                var Pe;
+                return null !== ee.pet && te.has(ee.id) && void 0 !== (null === (Pe = (0, Ue.g)(ee.pet)) || void 0 === Pe ? void 0 : Pe.trail)
+              })), "petDist", Oe) : new Set,
+              Re = new Set;
             for (const {
-                id: FU,
-                pet: OU,
-                aura: pU,
-                rise: wU
+                id: qe,
+                pet: ye,
+                aura: Ye,
+                rise: se
               }
-              of nU) {
-              var lU, JU, WU, aU, zU;
-              const eU = null !== (lU = jU.get(FU)) && void 0 !== lU ? lU : {
-                  id: FU,
+              of Me) {
+              var Le, me, he, ue, He;
+              const Ne = null !== (Le = Pe.get(qe)) && void 0 !== Le ? Le : {
+                  id: qe,
                   pet: null,
-                  aura: null
+                  aura: null,
+                  opacity: 1
                 },
-                nU = KU.has(FU) ? OU : null,
-                TU = qU.has(FU) ? pU : null;
-              var fU, tU, HU;
-              (null === (JU = eU.pet) || void 0 === JU ? void 0 : JU.name) !== nU ? (null === (fU = eU.pet) || void 0 === fU || fU.dispose(), eU.pet = null === nU ? null : new yU(UU, FU, nU)) : null === (tU = eU.pet) || void 0 === tU || tU.refreshNametag(), null === (WU = eU.pet) || void 0 === WU || WU.wearOver(wU), null === (aU = eU.pet) || void 0 === aU || aU.allowTrail(uU.has(FU)), (null === (zU = eU.aura) || void 0 === zU ? void 0 : zU.name) !== TU && (null === (HU = eU.aura) || void 0 === HU || HU.stop(), eU.aura = null === TU ? null : new gU(UU, TU)), (eU.pet || eU.aura) && (jU.set(FU, eU), AU.add(FU))
+                Me = te.has(qe) ? ye : null,
+                le = Qe.has(qe) ? Ye : null;
+              var Xe, de, Ve;
+              (null === (me = Ne.pet) || void 0 === me ? void 0 : me.name) !== Me ? (null === (Xe = Ne.pet) || void 0 === Xe || Xe.dispose(), Ne.pet = null === Me ? null : new Te(ee, qe, Me)) : null === (de = Ne.pet) || void 0 === de || de.refreshNametag(), null === (he = Ne.pet) || void 0 === he || he.wearOver(se), null === (ue = Ne.pet) || void 0 === ue || ue.allowTrail(xe.has(qe)), (null === (He = Ne.aura) || void 0 === He ? void 0 : He.name) !== le && (null === (Ve = Ne.aura) || void 0 === Ve || Ve.stop(), Ne.aura = null === le ? null : new re(ee, le)), (Ne.pet || Ne.aura) && (Pe.set(qe, Ne), Re.add(qe))
             }
-            for (const [UU, FU] of jU) AU.has(UU) || (wU(FU), jU.delete(UU));
-            pU = !0
-          }(AU.cameraPosition)), TU.dt = lU, TU.timeS = nU, KU = 0;
-          for (const UU of jU.values()) qU(UU, AU);
-          pU && (pU = !1, (0, IU.i)(OU, KU))
+            for (const [ee, qe] of Pe) Re.has(ee) || (se(qe), Pe.delete(ee));
+            Ye = !0
+          }(Re.cameraPosition)), le.dt = Le, le.timeS = Me, te = 0;
+          for (const ee of Pe.values()) Qe(ee, Re);
+          Ye && (Ye = !1, (0, ne.g)(ye, te))
         },
         onClose() {
-          for (const UU of jU.values()) wU(UU);
-          jU.clear()
+          for (const ee of Pe.values()) se(ee);
+          Pe.clear()
         }
       }
     }
-    var dU = eU(12898);
-    const Uj = "skyblockLoot",
-      jj = "autoPickupClick";
-    var ej = eU(2323);
+    var PP = Ne(12717);
+    const NP = "skyblockLoot",
+      MP = "autoPickupClick";
+    var qP = Ne(2308);
 
-    function nj(UU, jU) {
+    function yP(ee, Pe) {
       return [{
         timeFraction: 0,
-        minColor: [255 * UU[0], 255 * UU[1], 255 * UU[2], 1],
-        maxColor: [255 * jU[0], 255 * jU[1], 255 * jU[2], 1]
+        minColor: [255 * ee[0], 255 * ee[1], 255 * ee[2], 1],
+        maxColor: [255 * Pe[0], 255 * Pe[1], 255 * Pe[2], 1]
       }, {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }]
     }
-    const Fj = [0, 0, 0],
-      Oj = {
+    const YP = [0, 0, 0],
+      tP = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1005,20 +1049,20 @@ export const modules = {
         minEmitPower: 0,
         maxEmitPower: 0,
         emitRate: 12,
-        dir1: Fj,
-        dir2: Fj,
-        blendMode: OU.h.OneOne
+        dir1: YP,
+        dir2: YP,
+        blendMode: ye.i.OneOne
       },
-      pj = {
-        ...Oj,
-        colorGradients: nj([1, .88, .38], [1, .65, .15])
+      lP = {
+        ...tP,
+        colorGradients: yP([1, .88, .38], [1, .65, .15])
       },
-      Kj = {
-        ...Oj,
-        colorGradients: nj([.55, .95, 1], [.9, 1, 1])
+      sP = {
+        ...tP,
+        colorGradients: yP([.55, .95, 1], [.9, 1, 1])
       },
-      Tj = [.5, .5, .5],
-      wj = {
+      QP = [.5, .5, .5],
+      xP = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1029,24 +1073,24 @@ export const modules = {
         minEmitPower: .5,
         maxEmitPower: 1.5,
         emitRate: 0,
-        colorGradients: nj([1, .12, .12], [1, .35, .2]),
-        blendMode: OU.h.OneOne
+        colorGradients: yP([1, .12, .12], [1, .35, .2]),
+        blendMode: ye.i.OneOne
       };
-    class qj {
+    class RP {
       constructor() {
         this.drops = new Map
       }
-      Gu(UU, jU) {
-        if ("overflowFlash" === jU.kind) {
-          const [eU, nU, FU] = jU.position, OU = UU.createParticles(wj, {
-            pos: [eU, nU, FU],
-            half: Tj
+      qR(ee, Pe) {
+        if ("overflowFlash" === Pe.kind) {
+          const [Ne, Me, qe] = Pe.position, ye = ee.createParticles(xP, {
+            pos: [Ne, Me, qe],
+            half: QP
           });
-          return OU.emit(18), void OU.stop()
+          return ye.emit(18), void ye.stop()
         }
-        this.drops.has(jU.itemId) || this.drops.set(jU.itemId, {
-          owner: jU.owner,
-          cosmetic: jU.cosmetic,
+        this.drops.has(Pe.itemId) || this.drops.set(Pe.itemId, {
+          owner: Pe.owner,
+          cosmetic: Pe.cosmetic,
           pickupDelayCleared: !1,
           seen: !1,
           markedAt: performance.now(),
@@ -1055,280 +1099,280 @@ export const modules = {
           particles: null
         })
       }
-      yu(UU) {
+      tR(ee) {
         if (0 === this.drops.size) return;
-        const jU = performance.now(),
-          eU = UU.getCameraPosition();
-        let nU = 0;
-        for (const OU of this.drops.values()) null !== OU.particles && nU++;
-        for (const [OU, pU] of this.drops) {
-          const KU = UU.getPositionView(OU);
-          if (null === KU) {
-            var FU;
-            if (pU.seen || jU - pU.markedAt > 5e3) null !== pU.particles && nU--, null === (FU = pU.particles) || void 0 === FU || FU.stop(), this.drops.delete(OU);
+        const Pe = performance.now(),
+          Ne = ee.getCameraPosition();
+        let Me = 0;
+        for (const ye of this.drops.values()) null !== ye.particles && Me++;
+        for (const [ye, Ye] of this.drops) {
+          const te = ee.getPositionView(ye);
+          if (null === te) {
+            var qe;
+            if (Ye.seen || Pe - Ye.markedAt > 5e3) null !== Ye.particles && Me--, null === (qe = Ye.particles) || void 0 === qe || qe.stop(), this.drops.delete(ye);
             continue
           }
-          pU.cosmetic || !UU.isLocalPlayer(pU.owner) || pU.pickupDelayCleared || (UU.clearPickupDelay(OU), pU.pickupDelayCleared = !0);
-          const TU = pU.lastPosition,
-            wU = pU.seen && (KU[0] - TU[0]) ** 2 + (KU[1] - TU[1]) ** 2 + (KU[2] - TU[2]) ** 2 > 4e-4,
-            qU = (KU[0] - eU[0]) ** 2 + (KU[1] - eU[1]) ** 2 + (KU[2] - eU[2]) ** 2 < 2025;
-          pU.seen = !0, TU[0] = KU[0], TU[1] = KU[1], TU[2] = KU[2], wU && (pU.lastMovingAt = jU), null !== pU.particles && (!qU || jU - pU.lastMovingAt > 500) && (pU.particles.stop(), pU.particles = null, nU--), wU && qU && null === pU.particles && nU < 32 && (pU.particles = UU.createParticles(pU.cosmetic ? Kj : pj, {
-            pos: KU
-          }), nU++), null !== pU.particles && (pU.particles.moveTo(KU), pU.particles.setEmitRate(wU ? 12 : 0)), !wU && null === pU.particles && jU - Math.max(pU.lastMovingAt, pU.markedAt) > 2e3 && this.drops.delete(OU)
+          Ye.cosmetic || !ee.isLocalPlayer(Ye.owner) || Ye.pickupDelayCleared || (ee.clearPickupDelay(ye), Ye.pickupDelayCleared = !0);
+          const le = Ye.lastPosition,
+            se = Ye.seen && (te[0] - le[0]) ** 2 + (te[1] - le[1]) ** 2 + (te[2] - le[2]) ** 2 > 4e-4,
+            Qe = (te[0] - Ne[0]) ** 2 + (te[1] - Ne[1]) ** 2 + (te[2] - Ne[2]) ** 2 < 2025;
+          Ye.seen = !0, le[0] = te[0], le[1] = te[1], le[2] = te[2], se && (Ye.lastMovingAt = Pe), null !== Ye.particles && (!Qe || Pe - Ye.lastMovingAt > 500) && (Ye.particles.stop(), Ye.particles = null, Me--), se && Qe && null === Ye.particles && Me < 32 && (Ye.particles = ee.createParticles(Ye.cosmetic ? sP : lP, {
+            pos: te
+          }), Me++), null !== Ye.particles && (Ye.particles.moveTo(te), Ye.particles.setEmitRate(se ? 12 : 0)), !se && null === Ye.particles && Pe - Math.max(Ye.lastMovingAt, Ye.markedAt) > 2e3 && this.drops.delete(ye)
         }
       }
       dispose() {
-        for (const jU of this.drops.values()) {
-          var UU;
-          null === (UU = jU.particles) || void 0 === UU || UU.stop()
+        for (const Pe of this.drops.values()) {
+          var ee;
+          null === (ee = Pe.particles) || void 0 === ee || ee.stop()
         }
         this.drops.clear()
       }
     }
-    const uj = new Set;
+    const LP = new Set;
 
-    function Aj() {
-      let UU;
-      const jU = new qj;
+    function mP() {
+      let ee;
+      const Pe = new RP;
       return {
-        onCreate(jU) {
-          UU = jU
+        onCreate(Pe) {
+          ee = Pe
         },
-        onReceivedMessageFromServer(eU, nU) {
-          if (eU === Uj) jU.Gu(UU, nU);
-          else if (eU === jj) {
-            const UU = nU,
-              jU = `${UU.id}|${UU.value}`;
-            uj.has(jU) || (uj.add(jU), (0, ej.e)({
-              id: UU.id,
-              value: UU.value
+        onReceivedMessageFromServer(Ne, Me) {
+          if (Ne === NP) Pe.qR(ee, Me);
+          else if (Ne === MP) {
+            const ee = Me,
+              Pe = `${ee.id}|${ee.value}`;
+            LP.has(Pe) || (LP.add(Pe), (0, qP.h)({
+              id: ee.id,
+              value: ee.value
             }))
           }
         },
-        yu() {
-          jU.yu(UU)
+        tR() {
+          Pe.tR(ee)
         },
         onClose() {
-          jU.dispose()
+          Pe.dispose()
         }
       }
     }
-    var lj = eU(66385),
-      Jj = eU(42672);
-    const Wj = "worldBuilderSelection";
-    var aj = eU(45863),
-      zj = eU(66388);
-    const fj = .06,
-      tj = .02,
-      Hj = {
+    var hP = Ne(65848),
+      uP = Ne(42261);
+    const HP = "worldBuilderSelection";
+    var XP = Ne(45348),
+      dP = Ne(65850);
+    const VP = .06,
+      FP = .02,
+      SP = {
         rgb: [1, 1, 1],
         alpha: .8,
         onTop: !0
       },
-      Dj = {
+      ZP = {
         rgb: [1, 1, 1],
         alpha: .06
       },
-      Rj = (aj.l + tj) / aj.l,
-      Lj = (0, aj.d)().map((UU => {
-        let [jU, eU, nU, FU, OU, pU] = UU;
-        return [jU * Rj, eU * Rj, nU * Rj, FU * Rj, OU * Rj, pU * Rj]
+      jP = (XP.l + FP) / XP.l,
+      KP = (0, XP.d)().map((ee => {
+        let [Pe, Ne, Me, qe, ye, Ye] = ee;
+        return [Pe * jP, Ne * jP, Me * jP, qe * jP, ye * jP, Ye * jP]
       })),
-      Sj = [{
+      zP = [{
         rgb: [1, .45, .35],
-        alpha: aj.o
+        alpha: XP.p
       }, {
         rgb: [.35, .65, 1],
-        alpha: aj.o
+        alpha: XP.p
       }];
 
-    function cj() {
-      let UU, jU = [];
-      const eU = [null, null];
+    function WP() {
+      let ee, Pe = [];
+      const Ne = [null, null];
 
-      function FU(jU, nU) {
-        const FU = eU[jU];
-        null !== FU ? UU.setGameMesh(FU, nU ? {
-          anchor: nU,
+      function qe(Pe, Me) {
+        const qe = Ne[Pe];
+        null !== qe ? ee.setGameMesh(qe, Me ? {
+          anchor: Me,
           visible: !0
         } : {
           visible: !1
-        }) : nU && (eU[jU] = (0, zj.l)(UU, Lj, Sj[jU], nU))
+        }) : Me && (Ne[Pe] = (0, dP.n)(ee, KP, zP[Pe], Me))
       }
       return {
-        onCreate(jU) {
-          UU = jU
+        onCreate(Pe) {
+          ee = Pe
         },
-        onReceivedMessageFromServer(eU, OU) {
-          eU === Wj && function(eU) {
-            let [OU, pU] = eU;
-            for (const nU of jU) UU.disposeGameMesh(nU);
-            if (jU = [], OU && pU) {
+        onReceivedMessageFromServer(Ne, ye) {
+          Ne === HP && function(Ne) {
+            let [ye, Ye] = Ne;
+            for (const Me of Pe) ee.disposeGameMesh(Me);
+            if (Pe = [], ye && Ye) {
               const {
-                low: eU,
-                high: FU
-              } = (0, nU.Rb)(OU, pU), KU = [FU[0] + 1, FU[1] + 1, FU[2] + 1], TU = [(eU[0] + KU[0]) / 2, (eU[1] + KU[1]) / 2, (eU[2] + KU[2]) / 2], wU = [KU[0] - eU[0] + 2 * tj, KU[1] - eU[1] + 2 * tj, KU[2] - eU[2] + 2 * tj];
-              jU = [(0, zj.k)(UU, [
-                [TU, wU]
-              ], Dj), (0, zj.k)(UU, (0, zj.n)(eU, KU, fj), Hj)]
+                low: Ne,
+                high: qe
+              } = (0, Me.Wb)(ye, Ye), te = [qe[0] + 1, qe[1] + 1, qe[2] + 1], le = [(Ne[0] + te[0]) / 2, (Ne[1] + te[1]) / 2, (Ne[2] + te[2]) / 2], se = [te[0] - Ne[0] + 2 * FP, te[1] - Ne[1] + 2 * FP, te[2] - Ne[2] + 2 * FP];
+              Pe = [(0, dP.m)(ee, [
+                [le, se]
+              ], ZP), (0, dP.m)(ee, (0, dP.p)(Ne, te, VP), SP)]
             }
-            FU(0, OU), FU(1, (0, Jj.e)(OU, pU) ? null : pU)
-          }(OU)
+            qe(0, ye), qe(1, (0, uP.i)(ye, Ye) ? null : Ye)
+          }(ye)
         }
       }
     }
 
-    function Nj(UU, jU, eU, nU) {
+    function kP(ee, Pe, Ne, Me) {
       return {
-        cosmeticCompanions: PU(),
-        dialogue: HU(nU.localPlayerId),
-        fishing: zU(nU.localPlayerId),
-        furnaceSmoke: rU(),
-        ironChest: FU(),
-        lavaParticles: (0, lj.d)(nU.localPlayerId),
-        localBlockBroken: (0, dU.c)(),
-        magnetLoot: Aj(),
-        worldBuilderSelection: cj()
+        cosmeticCompanions: eP(),
+        dialogue: Ve(Me.localPlayerId),
+        fishing: He(Me.localPlayerId),
+        furnaceSmoke: pe(),
+        ironChest: qe(),
+        lavaParticles: (0, hP.c)(Me.localPlayerId),
+        localBlockBroken: (0, PP.c)(),
+        magnetLoot: mP(),
+        worldBuilderSelection: WP()
       }
     }
 
-    function Xj(UU, jU) {
-      for (const FU of [UU, ...null !== jU && void 0 !== jU ? jU : []]) try {
-        var eU;
-        null === FU || void 0 === FU || null === (eU = FU.onClose) || void 0 === eU || eU.call(FU)
-      } catch (nU) {
-        console.error("Error in client onClose callback", nU)
+    function DP(ee, Pe) {
+      for (const qe of [ee, ...null !== Pe && void 0 !== Pe ? Pe : []]) try {
+        var Ne;
+        null === qe || void 0 === qe || null === (Ne = qe.onClose) || void 0 === Ne || Ne.call(qe)
+      } catch (Me) {
+        console.error("Error in client onClose callback", Me)
       }
     }
   },
-  66388: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => TU,
-      e: () => pU,
-      h: () => KU,
-      i: () => wU,
-      k: () => uU,
-      l: () => AU,
-      n: () => qU
+  65850: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => le,
+      f: () => Ye,
+      i: () => te,
+      j: () => se,
+      m: () => xe,
+      n: () => Re,
+      p: () => Qe
     });
-    const nU = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      FU = [0, 1, 2, 0, 2, 3],
-      OU = [4, 5];
+    const Me = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      qe = [0, 1, 2, 0, 2, 3],
+      ye = [4, 5];
 
-    function pU(UU, jU, eU, nU, FU) {
-      for (let pU = 0; pU < 6; pU++) OU.includes(pU) === FU && lU(UU, jU, eU, nU, pU)
+    function Ye(ee, Pe, Ne, Me, qe) {
+      for (let Ye = 0; Ye < 6; Ye++) ye.includes(Ye) === qe && Le(ee, Pe, Ne, Me, Ye)
     }
 
-    function KU(UU, jU, eU, nU) {
-      for (let FU = 0; FU < 6; FU++) lU(UU, jU, eU, nU, FU)
+    function te(ee, Pe, Ne, Me) {
+      for (let qe = 0; qe < 6; qe++) Le(ee, Pe, Ne, Me, qe)
     }
 
-    function TU(UU, jU, eU, nU, FU) {
-      for (let OU = 0; OU < 3; OU++) {
-        const [pU, TU] = [(OU + 1) % 3, (OU + 2) % 3];
-        for (const wU of [-1, 1])
-          for (const qU of [-1, 1]) {
-            const uU = [eU[0], eU[1], eU[2]];
-            uU[pU] += wU * nU[pU] / 2, uU[TU] += qU * nU[TU] / 2;
-            const AU = [FU, FU, FU];
-            AU[OU] = nU[OU] + FU, KU(UU, jU, uU, AU)
+    function le(ee, Pe, Ne, Me, qe) {
+      for (let ye = 0; ye < 3; ye++) {
+        const [Ye, le] = [(ye + 1) % 3, (ye + 2) % 3];
+        for (const se of [-1, 1])
+          for (const Qe of [-1, 1]) {
+            const xe = [Ne[0], Ne[1], Ne[2]];
+            xe[Ye] += se * Me[Ye] / 2, xe[le] += Qe * Me[le] / 2;
+            const Re = [qe, qe, qe];
+            Re[ye] = Me[ye] + qe, te(ee, Pe, xe, Re)
           }
       }
     }
 
-    function wU(UU, jU, eU, OU, pU) {
-      for (let KU = 0; KU < 6; KU++)
-        for (const TU of [0, 1]) {
-          const [wU, qU, uU] = [TU + 2, TU + 1, (TU + 3) % 4], AU = UU.length / 3;
-          for (const [jU, FU] of [
-              [TU, qU],
-              [wU, qU],
-              [wU, uU],
-              [TU, uU]
+    function se(ee, Pe, Ne, ye, Ye) {
+      for (let te = 0; te < 6; te++)
+        for (const le of [0, 1]) {
+          const [se, Qe, xe] = [le + 2, le + 1, (le + 3) % 4], Re = ee.length / 3;
+          for (const [Pe, qe] of [
+              [le, Qe],
+              [se, Qe],
+              [se, xe],
+              [le, xe]
             ])
-            for (let TU = 0; TU < 3; TU++) {
-              const wU = nU[3 * (4 * KU + jU) + TU],
-                qU = nU[3 * (4 * KU + FU) + TU];
-              UU.push((wU + (qU - wU) * pU) * OU / 2 + eU[TU])
+            for (let le = 0; le < 3; le++) {
+              const se = Me[3 * (4 * te + Pe) + le],
+                Qe = Me[3 * (4 * te + qe) + le];
+              ee.push((se + (Qe - se) * Ye) * ye / 2 + Ne[le])
             }
-          for (const UU of FU) jU.push(AU + UU)
+          for (const ee of qe) Pe.push(Re + ee)
         }
     }
 
-    function qU(UU, jU, eU) {
-      const nU = [jU[0] - UU[0], jU[1] - UU[1], jU[2] - UU[2]],
-        FU = [(UU[0] + jU[0]) / 2, (UU[1] + jU[1]) / 2, (UU[2] + jU[2]) / 2],
-        OU = [];
-      for (let pU = 0; pU < 3; pU++) {
-        const KU = (pU + 1) % 3,
-          TU = (pU + 2) % 3;
-        for (const wU of [UU[KU], jU[KU]])
-          for (const qU of [UU[TU], jU[TU]]) {
-            const UU = [0, 0, 0],
-              jU = [eU, eU, eU];
-            UU[pU] = FU[pU], jU[pU] = nU[pU] + eU, UU[KU] = wU, UU[TU] = qU, OU.push([UU, jU])
+    function Qe(ee, Pe, Ne) {
+      const Me = [Pe[0] - ee[0], Pe[1] - ee[1], Pe[2] - ee[2]],
+        qe = [(ee[0] + Pe[0]) / 2, (ee[1] + Pe[1]) / 2, (ee[2] + Pe[2]) / 2],
+        ye = [];
+      for (let Ye = 0; Ye < 3; Ye++) {
+        const te = (Ye + 1) % 3,
+          le = (Ye + 2) % 3;
+        for (const se of [ee[te], Pe[te]])
+          for (const Qe of [ee[le], Pe[le]]) {
+            const ee = [0, 0, 0],
+              Pe = [Ne, Ne, Ne];
+            ee[Ye] = qe[Ye], Pe[Ye] = Me[Ye] + Ne, ee[te] = se, ee[le] = Qe, ye.push([ee, Pe])
           }
       }
-      return OU
+      return ye
     }
 
-    function uU(UU, jU, eU) {
-      const nU = jU[0][0],
-        FU = [],
-        OU = [];
-      for (const [pU, TU] of jU) KU(FU, OU, [pU[0] - nU[0], pU[1] - nU[1], pU[2] - nU[2]], TU);
-      return UU.createGameMesh({
-        positions: FU,
-        indices: OU
-      }, eU, nU)
+    function xe(ee, Pe, Ne) {
+      const Me = Pe[0][0],
+        qe = [],
+        ye = [];
+      for (const [Ye, le] of Pe) te(qe, ye, [Ye[0] - Me[0], Ye[1] - Me[1], Ye[2] - Me[2]], le);
+      return ee.createGameMesh({
+        positions: qe,
+        indices: ye
+      }, Ne, Me)
     }
 
-    function AU(UU, jU, eU, nU) {
-      const FU = [],
-        OU = [];
-      for (const [pU, TU, wU, qU, uU, AU] of jU) KU(FU, OU, [qU + .5, uU + .5, AU + .5], [pU, TU, wU]);
-      return UU.createGameMesh({
-        positions: FU,
-        indices: OU
-      }, eU, nU)
+    function Re(ee, Pe, Ne, Me) {
+      const qe = [],
+        ye = [];
+      for (const [Ye, le, se, Qe, xe, Re] of Pe) te(qe, ye, [Qe + .5, xe + .5, Re + .5], [Ye, le, se]);
+      return ee.createGameMesh({
+        positions: qe,
+        indices: ye
+      }, Ne, Me)
     }
 
-    function lU(UU, jU, eU, OU, pU) {
-      let [KU, TU, wU] = eU, [qU, uU, AU] = OU;
-      const lU = UU.length / 3;
-      for (let FU = 4 * pU; FU < 4 * pU + 4; FU++) UU.push(nU[3 * FU] * qU / 2 + KU, nU[3 * FU + 1] * uU / 2 + TU, nU[3 * FU + 2] * AU / 2 + wU);
-      for (const nU of FU) jU.push(lU + nU)
+    function Le(ee, Pe, Ne, ye, Ye) {
+      let [te, le, se] = Ne, [Qe, xe, Re] = ye;
+      const Le = ee.length / 3;
+      for (let qe = 4 * Ye; qe < 4 * Ye + 4; qe++) ee.push(Me[3 * qe] * Qe / 2 + te, Me[3 * qe + 1] * xe / 2 + le, Me[3 * qe + 2] * Re / 2 + se);
+      for (const Me of qe) Pe.push(Le + Me)
     }
   },
-  12898: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => OU,
-      d: () => FU
+  12717: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => ye,
+      g: () => qe
     });
-    var nU = eU(22);
-    const FU = "localBlockBroken";
+    var Me = Ne(29);
+    const qe = "localBlockBroken";
 
-    function OU() {
+    function ye() {
       return {
-        onPlayerChangeBlock(UU, jU, eU, OU, pU, KU) {
-          "Air" === KU && nU.m.Au(FU)
+        onPlayerChangeBlock(ee, Pe, Ne, ye, Ye, te) {
+          "Air" === te && Me.l.Dx(qe)
         }
       }
     }
   },
-  42672: (UU, jU, eU) => {
-    function nU(UU, jU) {
-      return null === UU || null === jU ? UU === jU : UU[0] === jU[0] && UU[1] === jU[1] && UU[2] === jU[2]
+  42261: (ee, Pe, Ne) => {
+    function Me(ee, Pe) {
+      return null === ee || null === Pe ? ee === Pe : ee[0] === Pe[0] && ee[1] === Pe[1] && ee[2] === Pe[2]
     }
 
-    function FU(UU) {
-      return [UU[0] + .5, UU[1] + .5, UU[2] + .5]
+    function qe(ee) {
+      return [ee[0] + .5, ee[1] + .5, ee[2] + .5]
     }
-    eU.d(jU, {
-      c: () => FU,
-      e: () => nU
+    Ne.d(Pe, {
+      e: () => qe,
+      i: () => Me
     })
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

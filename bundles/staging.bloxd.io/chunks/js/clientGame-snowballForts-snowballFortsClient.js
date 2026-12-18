@@ -1,98 +1,98 @@
 export const id = 35;
 export const ids = [35];
 export const modules = {
-  39368: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => OU
+  38885: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => ye
     });
-    var nU = eU(7148),
-      FU = eU(7132);
+    var Me = Ne(7038),
+      qe = Ne(7020);
 
-    function OU(UU) {
+    function ye(ee) {
       let {
-        children: jU,
-        showing: eU,
-        globallyUniqueKey: OU,
-        alwaysMountChildren: pU = !1,
-        doGameplayStartStopOnShow: KU = !0,
-        keepsMovement: TU = !1
-      } = UU;
-      return (0, FU.c)(!0, eU, OU, TU), (0, nU.b)(KU, eU), eU || pU ? jU : null
+        children: Pe,
+        showing: Ne,
+        globallyUniqueKey: ye,
+        alwaysMountChildren: Ye = !1,
+        doGameplayStartStopOnShow: te = !0,
+        keepsMovement: le = !1
+      } = ee;
+      return (0, qe.e)(!0, Ne, ye, le), (0, Me.d)(te, Ne), Ne || Ye ? Pe : null
     }
   },
-  39585: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => FU
+  39101: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => qe
     });
-    var nU = eU(70);
+    var Me = Ne(64);
 
-    function FU(UU, jU) {
-      (0, nU.useLayoutEffect)((() => {
-        if (!jU) return;
-        const eU = document.documentElement.classList;
-        return eU.add(UU), () => {
-          eU.remove(UU)
+    function qe(ee, Pe) {
+      (0, Me.useLayoutEffect)((() => {
+        if (!Pe) return;
+        const Ne = document.documentElement.classList;
+        return Ne.add(ee), () => {
+          Ne.remove(ee)
         }
-      }), [UU, jU])
+      }), [ee, Pe])
     }
   },
-  66822: (UU, jU, eU) => {
-    function nU(UU, jU, eU) {
-      var nU;
+  66257: (ee, Pe, Ne) => {
+    function Me(ee, Pe, Ne) {
+      var Me;
       const {
-        width: FU,
-        height: OU
-      } = eU, pU = null !== (nU = UU.text) && void 0 !== nU ? nU : UU, KU = (pU.x / 100 - .5) * FU, TU = (pU.y / 100 - .5) * OU, wU = FU / 2 - jU.x;
-      if (null !== UU.text && Math.abs(KU) <= wU && TU >= jU.top - OU / 2 && TU <= OU / 2 - jU.bottom) return {
-        x: pU.x,
-        y: pU.y
+        width: qe,
+        height: ye
+      } = Ne, Ye = null !== (Me = ee.text) && void 0 !== Me ? Me : ee, te = (Ye.x / 100 - .5) * qe, le = (Ye.y / 100 - .5) * ye, se = qe / 2 - Pe.x;
+      if (null !== ee.text && Math.abs(te) <= se && le >= Pe.top - ye / 2 && le <= ye / 2 - Pe.bottom) return {
+        x: Ye.x,
+        y: Ye.y
       };
-      const qU = Math.min(0 === KU ? 1 / 0 : wU / Math.abs(KU), TU > 0 ? (OU / 2 - jU.bottom) / TU : TU < 0 ? (jU.top - OU / 2) / TU : 1 / 0);
-      return !Number.isFinite(qU) || qU < 0 ? {
+      const Qe = Math.min(0 === te ? 1 / 0 : se / Math.abs(te), le > 0 ? (ye / 2 - Pe.bottom) / le : le < 0 ? (Pe.top - ye / 2) / le : 1 / 0);
+      return !Number.isFinite(Qe) || Qe < 0 ? {
         x: 50,
         y: 50
       } : {
-        x: 50 + KU * qU / FU * 100,
-        y: 50 + TU * qU / OU * 100
+        x: 50 + te * Qe / qe * 100,
+        y: 50 + le * Qe / ye * 100
       }
     }
-    eU.d(jU, {
-      b: () => nU
+    Ne.d(Pe, {
+      b: () => Me
     })
   },
-  67191: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      default: () => bj
+  66594: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      default: () => IP
     });
-    let nU = function(UU) {
-      return UU[UU.Info = 0] = "Info", UU[UU.Own = 1] = "Own", UU[UU.Present = 2] = "Present", UU[UU.Urgent = 3] = "Urgent", UU
+    let Me = function(ee) {
+      return ee[ee.Info = 0] = "Info", ee[ee.Own = 1] = "Own", ee[ee.Present = 2] = "Present", ee[ee.Urgent = 3] = "Urgent", ee
     }({});
-    const FU = ["buildHint", "hutThrow", "cantCross", "buildOnYourSide", "friendFrozen", "warmGot"],
-      OU = 2.5,
-      pU = 1500,
-      KU = {
+    const qe = ["buildHint", "hutThrow", "cantCross", "buildOnYourSide", "friendFrozen", "warmGot"],
+      ye = 2.5,
+      Ye = 1500,
+      te = {
         jingle: 3,
         scatter: 2,
         reindeer: 0,
         mistletoe: 0
       };
-    var TU = eU(70),
-      wU = eU(4375),
-      qU = eU(66919),
-      uU = eU(66922),
-      AU = eU(1406),
-      lU = eU.n(AU),
-      JU = eU(42433),
-      WU = eU(1527),
-      aU = eU(42487),
-      zU = eU(1970),
-      fU = eU(39585),
-      tU = eU(42466),
-      HU = eU(22),
-      DU = eU(32),
-      RU = eU(66466);
-    const LU = 180,
-      SU = {
+    var le = Ne(64),
+      se = Ne(4286),
+      Qe = Ne(66346),
+      xe = Ne(66349),
+      Re = Ne(1373),
+      Le = Ne.n(Re),
+      me = Ne(41984),
+      he = Ne(1535),
+      ue = Ne(42034),
+      He = Ne(1966),
+      Xe = Ne(39101),
+      de = Ne(42015),
+      Ve = Ne(29),
+      Fe = Ne(37),
+      Se = Ne(65923);
+    const Ze = 180,
+      je = {
         big: null,
         lastBigAt: -1 / 0,
         plate: null,
@@ -100,80 +100,80 @@ export const modules = {
         waiting: []
       };
 
-    function cU(UU, jU, eU) {
-      const [, , ...nU] = UU;
-      return [jU, eU, ...nU]
+    function Ke(ee, Pe, Ne) {
+      const [, , ...Me] = ee;
+      return [Pe, Ne, ...Me]
     }
 
-    function NU(UU, jU, eU) {
-      const nU = JSON.stringify(jU.wire[1]),
-        FU = UU.waiting.filter((UU => JSON.stringify(UU.wire[1]) !== nU)),
-        OU = jU.wire[5],
-        pU = FU.findIndex((UU => UU.wire[5] < OU)),
-        KU = -1 === pU ? [...FU, jU] : [...FU.slice(0, pU), jU, ...FU.slice(pU)];
-      if (KU.length > 4) {
-        const UU = KU[KU.length - 1].wire[5];
-        KU.splice(KU.findIndex((jU => jU.wire[5] === UU)), 1)
+    function ze(ee, Pe, Ne) {
+      const Me = JSON.stringify(Pe.wire[1]),
+        qe = ee.waiting.filter((ee => JSON.stringify(ee.wire[1]) !== Me)),
+        ye = Pe.wire[5],
+        Ye = qe.findIndex((ee => ee.wire[5] < ye)),
+        te = -1 === Ye ? [...qe, Pe] : [...qe.slice(0, Ye), Pe, ...qe.slice(Ye)];
+      if (te.length > 4) {
+        const ee = te[te.length - 1].wire[5];
+        te.splice(te.findIndex((Pe => Pe.wire[5] === ee)), 1)
       }
       const {
-        plate: TU
-      } = UU, wU = null !== TU && TU.until > eU ? {
-        ...TU,
-        until: Math.max(eU, Math.min(TU.until, UU.plateShownAt + 1800))
-      } : TU;
+        plate: le
+      } = ee, se = null !== le && le.until > Ne ? {
+        ...le,
+        until: Math.max(Ne, Math.min(le.until, ee.plateShownAt + 1800))
+      } : le;
       return {
-        ...UU,
-        plate: wU,
-        waiting: KU
+        ...ee,
+        plate: se,
+        waiting: te
       }
     }
 
-    function XU(UU, jU) {
-      let eU = UU;
-      if (eU.big && jU >= eU.big.until + LU && (eU = {
-          ...eU,
+    function We(ee, Pe) {
+      let Ne = ee;
+      if (Ne.big && Pe >= Ne.big.until + Ze && (Ne = {
+          ...Ne,
           big: null
-        }), eU.plate && jU < eU.plate.until + LU) return eU;
-      const nU = eU.waiting.filter((UU => jU - UU.at < 8e3));
-      if (0 === nU.length) return null === eU.plate && 0 === eU.waiting.length ? eU : {
-        ...eU,
+        }), Ne.plate && Pe < Ne.plate.until + Ze) return Ne;
+      const Me = Ne.waiting.filter((ee => Pe - ee.at < 8e3));
+      if (0 === Me.length) return null === Ne.plate && 0 === Ne.waiting.length ? Ne : {
+        ...Ne,
         plate: null,
         waiting: []
       };
-      const [FU, ...OU] = nU, pU = OU.length > 0 ? Math.min(FU.wire[3], 1800) : FU.wire[3];
+      const [qe, ...ye] = Me, Ye = ye.length > 0 ? Math.min(qe.wire[3], 1800) : qe.wire[3];
       return {
-        ...eU,
+        ...Ne,
         plate: {
-          ...FU,
-          until: jU + pU
+          ...qe,
+          until: Pe + Ye
         },
-        plateShownAt: jU,
-        waiting: OU
+        plateShownAt: Pe,
+        waiting: ye
       }
     }
-    const oU = "fortsRoundChanged",
-      EU = "fortsSelfChanged",
-      BU = "fortsToastChanged",
-      ZU = "fortsMarkersChanged",
-      rU = "fortsRoundEndChanged",
-      YU = "fortsFrozenByChanged",
-      IU = "fortsItemChanged",
-      GU = "fortsBoardChanged",
-      hU = "fortsIntroChanged",
-      VU = ["", !1, 0, 0, [], null],
-      yU = "snowballFortsHintsSeen";
+    const ke = "fortsRoundChanged",
+      De = "fortsSelfChanged",
+      Je = "fortsToastChanged",
+      ve = "fortsMarkersChanged",
+      pe = "fortsRoundEndChanged",
+      Ae = "fortsFrozenByChanged",
+      ne = "fortsItemChanged",
+      Ue = "fortsBoardChanged",
+      we = "fortsIntroChanged",
+      Ee = ["", !1, 0, 0, [], null],
+      Te = "snowballFortsHintsSeen";
 
-    function iU() {
-      var UU;
-      return null !== (UU = DU.g.getItem(yU)) && void 0 !== UU ? UU : []
+    function oe() {
+      var ee;
+      return null !== (ee = Fe.k.getItem(Te)) && void 0 !== ee ? ee : []
     }
 
-    function gU(UU) {
-      var jU;
-      const eU = UU[1][0];
-      return null !== (jU = FU.find((UU => UU === eU))) && void 0 !== jU ? jU : null
+    function ge(ee) {
+      var Pe;
+      const Ne = ee[1][0];
+      return null !== (Pe = qe.find((ee => ee === Ne))) && void 0 !== Pe ? Pe : null
     }
-    class QU {
+    class Ge {
       constructor() {
         this.round = {
           wire: ["none"],
@@ -184,7 +184,7 @@ export const modules = {
           frozenMs: 1,
           thawing: !1,
           protectedEndsAt: 0
-        }, this.toasts = SU, this.intro = {
+        }, this.toasts = je, this.intro = {
           map: "",
           isNew: !1,
           modifier: "",
@@ -200,154 +200,154 @@ export const modules = {
           endsAt: 0,
           ms: 1
         }, this.board = {
-          wire: VU,
+          wire: Ee,
           startsAt: 0
         }, this.toastKey = 0, this.moveKey = 0, this.moveAt = 0, this.toastTimer = 0
       }
-      receiveRound(UU) {
-        const jU = "round" === UU[0] && "starting" !== UU[5] ? (0, RU.d)(UU[4], this.round.endsAt) : 0;
+      receiveRound(ee) {
+        const Pe = "round" === ee[0] && "starting" !== ee[5] ? (0, Se.b)(ee[4], this.round.endsAt) : 0;
         this.round = {
-          wire: UU,
-          endsAt: jU,
-          move: this.lineMove(UU)
-        }, "round" === UU[0] && "none" !== this.roundEnd.wire[0] && this.receiveRoundEnd(["none"]), "none" === UU[0] && this.receiveBoard(VU), HU.m.Au(oU, this.round, !0)
+          wire: ee,
+          endsAt: Pe,
+          move: this.lineMove(ee)
+        }, "round" === ee[0] && "none" !== this.roundEnd.wire[0] && this.receiveRoundEnd(["none"]), "none" === ee[0] && this.receiveBoard(Ee), Ve.l.Dx(ke, this.round, !0)
       }
-      lineMove(UU) {
-        const jU = this.round.wire;
-        if ("round" !== UU[0] || "starting" === UU[5]) return null;
-        if ("round" !== jU[0] || "starting" === jU[5] || jU[2] === UU[2]) return this.round.move;
-        const eU = UU[2] - jU[2],
-          nU = eU > 0 ? "Ice" : "Snow",
-          FU = Math.abs(eU),
-          OU = performance.now(),
-          pU = this.round.move,
-          KU = (null === pU || void 0 === pU ? void 0 : pU.gainer) === nU && OU - this.moveAt < 100;
-        return this.moveAt = OU, {
-          gainer: nU,
-          rows: KU ? pU.rows + FU : FU,
+      lineMove(ee) {
+        const Pe = this.round.wire;
+        if ("round" !== ee[0] || "starting" === ee[5]) return null;
+        if ("round" !== Pe[0] || "starting" === Pe[5] || Pe[2] === ee[2]) return this.round.move;
+        const Ne = ee[2] - Pe[2],
+          Me = Ne > 0 ? "Ice" : "Snow",
+          qe = Math.abs(Ne),
+          ye = performance.now(),
+          Ye = this.round.move,
+          te = (null === Ye || void 0 === Ye ? void 0 : Ye.gainer) === Me && ye - this.moveAt < 100;
+        return this.moveAt = ye, {
+          gainer: Me,
+          rows: te ? Ye.rows + qe : qe,
           key: ++this.moveKey
         }
       }
-      receiveSelf(UU) {
-        let [, , jU, eU, nU] = UU;
-        const FU = performance.now(),
-          OU = this.self.frozenEndsAt > FU;
+      receiveSelf(ee) {
+        let [, , Pe, Ne, Me] = ee;
+        const qe = performance.now(),
+          ye = this.self.frozenEndsAt > qe;
         this.self = {
-          frozenEndsAt: jU > 0 ? FU + jU : 0,
-          frozenMs: jU > 0 ? OU ? this.self.frozenMs : jU : 1,
-          thawing: eU,
-          protectedEndsAt: nU > 0 ? FU + nU : 0
-        }, HU.m.Au(EU, this.self, !0)
+          frozenEndsAt: Pe > 0 ? qe + Pe : 0,
+          frozenMs: Pe > 0 ? ye ? this.self.frozenMs : Pe : 1,
+          thawing: Ne,
+          protectedEndsAt: Me > 0 ? qe + Me : 0
+        }, Ve.l.Dx(De, this.self, !0)
       }
-      receiveToast(UU) {
-        const jU = this.unseenOnly(UU);
-        jU && this.setToasts(function(UU, jU, eU, FU) {
-          const OU = {
-            wire: jU,
-            key: eU,
-            at: FU,
-            until: FU + jU[3]
+      receiveToast(ee) {
+        const Pe = this.unseenOnly(ee);
+        Pe && this.setToasts(function(ee, Pe, Ne, qe) {
+          const ye = {
+            wire: Pe,
+            key: Ne,
+            at: qe,
+            until: qe + Pe[3]
           };
-          if ("big" === jU[0]) {
-            if (jU[5] === nU.Urgent || FU - UU.lastBigAt >= 15e3) {
+          if ("big" === Pe[0]) {
+            if (Pe[5] === Me.Urgent || qe - ee.lastBigAt >= 15e3) {
               const {
-                big: jU
-              } = UU;
-              return XU({
-                ...null !== jU && jU.until - FU > jU.wire[3] / 2 && jU.wire[5] !== nU.Urgent ? NU(UU, {
-                  ...jU,
-                  at: FU,
-                  wire: cU(jU.wire, "plate", jU.wire[1])
-                }, FU) : UU,
-                big: OU,
-                lastBigAt: FU
-              }, FU)
+                big: Pe
+              } = ee;
+              return We({
+                ...null !== Pe && Pe.until - qe > Pe.wire[3] / 2 && Pe.wire[5] !== Me.Urgent ? ze(ee, {
+                  ...Pe,
+                  at: qe,
+                  wire: Ke(Pe.wire, "plate", Pe.wire[1])
+                }, qe) : ee,
+                big: ye,
+                lastBigAt: qe
+              }, qe)
             }
-            return XU(NU(UU, {
-              ...OU,
-              wire: cU(jU, "plate", jU[1])
-            }, FU), FU)
+            return We(ze(ee, {
+              ...ye,
+              wire: Ke(Pe, "plate", Pe[1])
+            }, qe), qe)
           }
-          return XU(NU(UU, OU, FU), FU)
-        }(this.toasts, jU, ++this.toastKey, performance.now()))
+          return We(ze(ee, ye, qe), qe)
+        }(this.toasts, Pe, ++this.toastKey, performance.now()))
       }
-      receiveIntro(UU) {
-        let [jU, eU, nU, FU] = UU;
+      receiveIntro(ee) {
+        let [Pe, Ne, Me, qe] = ee;
         this.intro = {
-          map: jU,
-          isNew: eU,
-          modifier: nU,
+          map: Pe,
+          isNew: Ne,
+          modifier: Me,
           key: this.intro.key + 1,
-          until: performance.now() + FU
-        }, HU.m.Au(hU, this.intro, !0)
+          until: performance.now() + qe
+        }, Ve.l.Dx(we, this.intro, !0)
       }
-      receiveMarkers(UU) {
-        this.markers = UU, this.markersAt = performance.now(), HU.m.Au(ZU, this.markers, !0)
+      receiveMarkers(ee) {
+        this.markers = ee, this.markersAt = performance.now(), Ve.l.Dx(ve, this.markers, !0)
       }
-      receiveRoundEnd(UU) {
-        const jU = "roundEnd" === UU[0] ? performance.now() + UU[6] : 0;
+      receiveRoundEnd(ee) {
+        const Pe = "roundEnd" === ee[0] ? performance.now() + ee[6] : 0;
         this.roundEnd = {
-          wire: UU,
+          wire: ee,
           key: this.roundEnd.key + 1,
-          closesAt: jU
-        }, HU.m.Au(rU, this.roundEnd, !0)
+          closesAt: Pe
+        }, Ve.l.Dx(pe, this.roundEnd, !0)
       }
-      receiveItem(UU) {
-        let [jU, eU, nU, FU] = UU;
+      receiveItem(ee) {
+        let [Pe, Ne, Me, qe] = ee;
         this.item = {
-          item: jU,
-          charges: eU,
-          endsAt: performance.now() + nU,
-          ms: Math.max(1, FU)
-        }, HU.m.Au(IU, this.item, !0)
+          item: Pe,
+          charges: Ne,
+          endsAt: performance.now() + Me,
+          ms: Math.max(1, qe)
+        }, Ve.l.Dx(ne, this.item, !0)
       }
-      receiveBoard(UU) {
+      receiveBoard(ee) {
         this.board = {
-          wire: UU,
-          startsAt: (0, RU.d)(UU[2], this.board.startsAt)
-        }, HU.m.Au(GU, this.board, !0)
+          wire: ee,
+          startsAt: (0, Se.b)(ee[2], this.board.startsAt)
+        }, Ve.l.Dx(Ue, this.board, !0)
       }
-      receiveFrozenBy(UU) {
-        this.frozenBy = UU, HU.m.Au(YU, this.frozenBy, !0)
+      receiveFrozenBy(ee) {
+        this.frozenBy = ee, Ve.l.Dx(Ae, this.frozenBy, !0)
       }
-      unseenOnly(UU) {
-        const jU = gU(UU);
-        return jU && iU().includes(jU) ? "warmGot" === jU ? cU(UU, UU[0], ["warmReady"]) : null : UU
+      unseenOnly(ee) {
+        const Pe = ge(ee);
+        return Pe && oe().includes(Pe) ? "warmGot" === Pe ? Ke(ee, ee[0], ["warmReady"]) : null : ee
       }
       dispose() {
         window.clearTimeout(this.toastTimer)
       }
-      setToasts(UU) {
-        var jU;
+      setToasts(ee) {
+        var Pe;
         window.clearTimeout(this.toastTimer);
         const {
-          plate: eU
-        } = UU;
-        eU && eU.key !== (null === (jU = this.toasts.plate) || void 0 === jU ? void 0 : jU.key) && function(UU) {
-          const jU = gU(UU),
-            eU = iU();
-          jU && !eU.includes(jU) && DU.g.setItem(yU, [...eU, jU])
-        }(eU.wire), UU !== this.toasts && (this.toasts = UU, HU.m.Au(BU, this.toasts, !0));
-        const nU = function(UU) {
-          const jU = [UU.big, UU.plate].filter((UU => null !== UU)).map((UU => UU.until + LU));
-          return jU.length > 0 ? Math.min(...jU) : null
-        }(UU);
-        null !== nU && (this.toastTimer = window.setTimeout((() => {
-          this.setToasts(XU(this.toasts, performance.now()))
-        }), Math.max(0, nU - performance.now())))
+          plate: Ne
+        } = ee;
+        Ne && Ne.key !== (null === (Pe = this.toasts.plate) || void 0 === Pe ? void 0 : Pe.key) && function(ee) {
+          const Pe = ge(ee),
+            Ne = oe();
+          Pe && !Ne.includes(Pe) && Fe.k.setItem(Te, [...Ne, Pe])
+        }(Ne.wire), ee !== this.toasts && (this.toasts = ee, Ve.l.Dx(Je, this.toasts, !0));
+        const Me = function(ee) {
+          const Pe = [ee.big, ee.plate].filter((ee => null !== ee)).map((ee => ee.until + Ze));
+          return Pe.length > 0 ? Math.min(...Pe) : null
+        }(ee);
+        null !== Me && (this.toastTimer = window.setTimeout((() => {
+          this.setToasts(We(this.toasts, performance.now()))
+        }), Math.max(0, Me - performance.now())))
       }
     }
-    const CU = {
+    const re = {
         Ice: "snowballFortsHud:teamIce",
         Snow: "snowballFortsHud:teamSnow"
       },
-      mU = {
+      Be = {
         jingle: "snowballFortsHud:itemJingle",
         reindeer: "snowballFortsHud:itemReindeer",
         mistletoe: "snowballFortsHud:itemMistletoe",
         scatter: "snowballFortsHud:itemScatter"
       },
-      kU = {
+      Ce = {
         elfSpeed: {
           name: "snowballFortsHud:modifierElfSpeed",
           detail: "snowballFortsHud:modifierElfSpeedDetail"
@@ -361,7 +361,7 @@ export const modules = {
           detail: "snowballFortsHud:modifierCratePartyDetail"
         }
       },
-      sU = {
+      fe = {
         snowdrift: {
           title: "snowballFortsHud:momentSnowdrift",
           detail: "snowballFortsHud:momentSnowdriftDetail"
@@ -431,7 +431,7 @@ export const modules = {
           detail: "snowballFortsHud:momentIcebergDetail"
         }
       },
-      bU = {
+      Ie = {
         throw: ["snowballFortsHud:toastThrow", ""],
         blizzard: ["snowballFortsHud:toastBlizzard", "snowballFortsHud:toastBlizzardDetail"],
         suddenDeath: ["snowballFortsHud:toastSuddenDeath", "snowballFortsHud:toastSuddenDeathDetail"],
@@ -449,12 +449,12 @@ export const modules = {
         warmWhere: ["snowballFortsHud:toastWarmWhere", "snowballFortsHud:toastWarmWhereDetail"],
         nextRoundSoon: ["snowballFortsHud:toastNextRoundSoon", "snowballFortsHud:toastNextRoundSoonDetail"]
       },
-      MU = {
+      ie = {
         itemRanOut: "snowballFortsHud:toastItemRanOut",
         itemLost: "snowballFortsHud:toastItemLost",
         itemEmpty: "snowballFortsHud:toastItemEmpty"
       },
-      xU = {
+      Oe = {
         thawedYou: ["snowballFortsHud:toastThawedYou", "snowballFortsHud:toastBackInFight"],
         warmThawedYou: ["snowballFortsHud:toastWarmThawedYou", "snowballFortsHud:toastBackInFight"],
         mistletoeThawedYou: ["snowballFortsHud:toastMistletoeThawedYou", "snowballFortsHud:toastBackInFight"],
@@ -462,79 +462,79 @@ export const modules = {
         yourWarmThawed: ["snowballFortsHud:toastYourWarmThawed", "snowballFortsHud:toastTeamwork"]
       };
 
-    function vU(UU) {
-      return UU.length > 12 ? `${UU.slice(0,12)}\u2026` : UU
+    function ce(ee) {
+      return ee.length > 12 ? `${ee.slice(0,12)}\u2026` : ee
     }
-    var PU = eU(1435);
+    var ae = Ne(1411);
 
-    function dU(UU) {
+    function be(ee) {
       let {
-        className: jU
-      } = UU;
-      return (0, PU.jsx)("svg", {
-        className: jU,
+        className: Pe
+      } = ee;
+      return (0, ae.jsx)("svg", {
+        className: Pe,
         viewBox: "-12 -12 24 24",
         "aria-hidden": !0,
-        children: (0, PU.jsx)("g", {
+        children: (0, ae.jsx)("g", {
           stroke: "currentColor",
           strokeWidth: "2.2",
           strokeLinecap: "round",
           fill: "none",
-          children: [0, 60, 120].map((UU => (0, PU.jsxs)("g", {
-            transform: `rotate(${UU})`,
-            children: [(0, PU.jsx)("line", {
+          children: [0, 60, 120].map((ee => (0, ae.jsxs)("g", {
+            transform: `rotate(${ee})`,
+            children: [(0, ae.jsx)("line", {
               x1: "0",
               y1: "-10",
               x2: "0",
               y2: "10"
-            }), (0, PU.jsx)("polyline", {
+            }), (0, ae.jsx)("polyline", {
               points: "-3,-8 0,-5 3,-8"
-            }), (0, PU.jsx)("polyline", {
+            }), (0, ae.jsx)("polyline", {
               points: "-3,8 0,5 3,8"
             })]
-          }, UU)))
+          }, ee)))
         })
       })
     }
 
-    function Uj(UU) {
+    function eP(ee) {
       let {
-        className: jU
-      } = UU;
-      return (0, PU.jsxs)("svg", {
-        className: jU,
+        className: Pe
+      } = ee;
+      return (0, ae.jsxs)("svg", {
+        className: Pe,
         viewBox: "0 0 24 28",
         "aria-hidden": !0,
-        children: [(0, PU.jsx)("circle", {
+        children: [(0, ae.jsx)("circle", {
           cx: "12",
           cy: "19",
           r: "7.5",
           fill: "currentColor"
-        }), (0, PU.jsx)("circle", {
+        }), (0, ae.jsx)("circle", {
           cx: "12",
           cy: "8.5",
           r: "5",
           fill: "currentColor"
-        }), (0, PU.jsx)("rect", {
+        }), (0, ae.jsx)("rect", {
           x: "7",
           y: "1",
           width: "10",
           height: "3",
           fill: "#2b2f3a"
-        }), (0, PU.jsx)("circle", {
+        }), (0, ae.jsx)("circle", {
           cx: "10.2",
           cy: "8",
           r: "0.9",
           fill: "#2b2f3a"
-        }), (0, PU.jsx)("circle", {
+        }), (0, ae.jsx)("circle", {
           cx: "13.8",
           cy: "8",
           r: "0.9",
           fill: "#2b2f3a"
-        }), (0, PU.jsx)("path", {
+        }), (0, ae.jsx)("path", {
           d: "M12 9.5 L16.5 10.6 L12 11.1 Z",
           fill: "#f08a24"
-        }), (0, PU.jsx)("rect", {
+        }), (0, ae.jsx)("rect", {
           x: "6.5",
           y: "12.6",
           width: "11",
@@ -544,48 +544,48 @@ export const modules = {
       })
     }
 
-    function jj(UU) {
+    function PP(ee) {
       let {
-        className: jU
-      } = UU;
-      return (0, PU.jsxs)("svg", {
-        className: jU,
+        className: Pe
+      } = ee;
+      return (0, ae.jsxs)("svg", {
+        className: Pe,
         viewBox: "0 0 24 24",
         "aria-hidden": !0,
-        children: [(0, PU.jsx)("rect", {
+        children: [(0, ae.jsx)("rect", {
           x: "3",
           y: "9",
           width: "18",
           height: "13",
           fill: "#d7263d"
-        }), (0, PU.jsx)("rect", {
+        }), (0, ae.jsx)("rect", {
           x: "2",
           y: "6",
           width: "20",
           height: "4.5",
           fill: "#e63b50"
-        }), (0, PU.jsx)("rect", {
+        }), (0, ae.jsx)("rect", {
           x: "10.5",
           y: "6",
           width: "3",
           height: "16",
           fill: "#ffd34d"
-        }), (0, PU.jsx)("path", {
+        }), (0, ae.jsx)("path", {
           d: "M12 6 C9 1 4.5 3 7 6 Z M12 6 C15 1 19.5 3 17 6 Z",
           fill: "#ffd34d"
         })]
       })
     }
 
-    function ej(UU) {
+    function NP(ee) {
       let {
-        className: jU
-      } = UU;
-      return (0, PU.jsx)("svg", {
-        className: jU,
+        className: Pe
+      } = ee;
+      return (0, ae.jsx)("svg", {
+        className: Pe,
         viewBox: "0 0 24 24",
         "aria-hidden": !0,
-        children: (0, PU.jsx)("path", {
+        children: (0, ae.jsx)("path", {
           d: "M12 2 L14.9 8.6 L22 9.3 L16.6 14 L18.2 21 L12 17.3 L5.8 21 L7.4 14 L2 9.3 L9.1 8.6 Z",
           fill: "#ffd23f",
           stroke: "#12202e",
@@ -594,12 +594,12 @@ export const modules = {
         })
       })
     }
-    const nj = {
+    const MP = {
         victory: "snowballFortsHud:victory",
         defeat: "snowballFortsHud:defeat",
         draw: "snowballFortsHud:draw"
       },
-      Fj = {
+      qP = {
         freezer: {
           title: "snowballFortsHud:topFreezer",
           count: "snowballFortsHud:freezes"
@@ -609,141 +609,141 @@ export const modules = {
           count: "snowballFortsHud:thaws"
         }
       },
-      Oj = (0, TU.memo)((function(UU) {
+      yP = (0, le.memo)((function(ee) {
         let {
-          store: jU
-        } = UU;
+          store: Pe
+        } = ee;
         const {
-          t: eU
-        } = (0, WU.P)(), nU = (0, zU.i)(rU, jU.roundEnd), FU = Math.max(0, Math.ceil((0, tU.e)(nU.closesAt))), {
-          wire: OU
-        } = nU, pU = "roundEnd" === OU[0];
-        if ((0, fU.b)("FortsStateRoundOver", pU), !pU) return null;
-        const [, KU, TU, wU, qU, uU, , AU, JU, aU] = OU, HU = function(UU, jU) {
-          let [, , eU, nU, FU, , , , , , OU] = jU;
-          if (!eU) return "suddenDeathTime" === OU ? UU("snowballFortsHud:decidedLevel") : "";
-          const pU = UU(CU[eU]),
-            KU = UU(CU["Ice" === eU ? "Snow" : "Ice"]),
-            TU = "Ice" === eU ? nU : FU - nU;
-          switch (OU) {
+          t: Ne
+        } = (0, he.D)(), Me = (0, He.k)(pe, Pe.roundEnd), qe = Math.max(0, Math.ceil((0, de.g)(Me.closesAt))), {
+          wire: ye
+        } = Me, Ye = "roundEnd" === ye[0];
+        if ((0, Xe.c)("FortsStateRoundOver", Ye), !Ye) return null;
+        const [, te, le, se, Qe, xe, , Re, me, ue] = ye, Ve = function(ee, Pe) {
+          let [, , Ne, Me, qe, , , , , , ye] = Pe;
+          if (!Ne) return "suddenDeathTime" === ye ? ee("snowballFortsHud:decidedLevel") : "";
+          const Ye = ee(re[Ne]),
+            te = ee(re["Ice" === Ne ? "Snow" : "Ice"]),
+            le = "Ice" === Ne ? Me : qe - Me;
+          switch (ye) {
             case "fort":
-              return UU("snowballFortsHud:decidedFort", {
-                team: pU,
-                loser: KU
+              return ee("snowballFortsHud:decidedFort", {
+                team: Ye,
+                loser: te
               });
             case "ground":
-              return UU("snowballFortsHud:decidedGround", {
-                team: pU,
-                won: TU,
-                lost: FU - TU
+              return ee("snowballFortsHud:decidedGround", {
+                team: Ye,
+                won: le,
+                lost: qe - le
               });
             case "suddenDeath":
-              return UU("snowballFortsHud:decidedSuddenDeath", {
-                team: pU
+              return ee("snowballFortsHud:decidedSuddenDeath", {
+                team: Ye
               });
             case "suddenDeathTime":
-              return UU("snowballFortsHud:decidedSuddenDeathTime", {
-                team: pU
+              return ee("snowballFortsHud:decidedSuddenDeathTime", {
+                team: Ye
               });
             case "teamLeft":
-              return UU("snowballFortsHud:decidedTeamLeft", {
-                team: pU,
-                loser: KU
+              return ee("snowballFortsHud:decidedTeamLeft", {
+                team: Ye,
+                loser: te
               });
             default:
-              return UU("snowballFortsHud:teamWins", {
-                team: pU
+              return ee("snowballFortsHud:teamWins", {
+                team: Ye
               })
           }
-        }(eU, OU);
-        return (0, PU.jsxs)("div", {
-          className: lU()("FortsRoundEnd", `Result-${KU}`, TU && `Winner-${TU}`),
-          children: [(0, PU.jsx)("div", {
+        }(Ne, ye);
+        return (0, ae.jsxs)("div", {
+          className: Le()("FortsRoundEnd", `Result-${te}`, le && `Winner-${le}`),
+          children: [(0, ae.jsx)("div", {
             className: "FortsRibbonWrap",
-            children: (0, PU.jsx)("div", {
+            children: (0, ae.jsx)("div", {
               className: "FortsRibbon",
-              children: (0, PU.jsx)("span", {
-                children: eU(nj[KU])
+              children: (0, ae.jsx)("span", {
+                children: Ne(MP[te])
               })
             })
-          }), HU && (0, PU.jsx)("div", {
+          }), Ve && (0, ae.jsx)("div", {
             className: "FortsRoundEndSub",
-            children: HU
-          }), (0, PU.jsxs)("div", {
+            children: Ve
+          }), (0, ae.jsxs)("div", {
             className: "FortsRoundEndLine",
-            children: [(0, PU.jsx)(dU, {
+            children: [(0, ae.jsx)(be, {
               className: "FortsRoundEndCrest Ice"
-            }), (0, PU.jsxs)("div", {
+            }), (0, ae.jsxs)("div", {
               className: "FortsRoundEndTrack",
-              children: [(0, PU.jsx)("i", {
+              children: [(0, ae.jsx)("i", {
                 style: {
-                  width: wU / qU * 100 + "%"
+                  width: se / Qe * 100 + "%"
                 }
-              }), (0, PU.jsx)("b", {
+              }), (0, ae.jsx)("b", {
                 style: {
-                  left: wU / qU * 100 + "%"
+                  left: se / Qe * 100 + "%"
                 }
               })]
-            }), (0, PU.jsx)(Uj, {
+            }), (0, ae.jsx)(eP, {
               className: "FortsRoundEndCrest Snow"
             })]
-          }), (0, PU.jsx)("div", {
+          }), (0, ae.jsx)("div", {
             className: "FortsRoundEndYou",
-            children: eU("snowballFortsHud:youStats", {
-              freezes: JU,
-              thaws: aU
+            children: Ne("snowballFortsHud:youStats", {
+              freezes: me,
+              thaws: ue
             })
-          }), uU.length > 0 && (0, PU.jsx)("div", {
+          }), xe.length > 0 && (0, ae.jsx)("div", {
             className: "FortsAwards",
-            children: uU.map((UU => {
-              let [jU, nU, FU, OU] = UU;
-              return (0, PU.jsxs)("div", {
-                className: lU()("FortsAward", `Team-${OU}`),
-                children: [(0, PU.jsx)("div", {
+            children: xe.map((ee => {
+              let [Pe, Me, qe, ye] = ee;
+              return (0, ae.jsxs)("div", {
+                className: Le()("FortsAward", `Team-${ye}`),
+                children: [(0, ae.jsx)("div", {
                   className: "FortsAwardTitle",
-                  children: eU(Fj[jU].title)
-                }), (0, PU.jsx)("div", {
-                  className: lU()("FortsAwardName", {
-                    Long: nU.length > 14
+                  children: Ne(qP[Pe].title)
+                }), (0, ae.jsx)("div", {
+                  className: Le()("FortsAwardName", {
+                    Long: Me.length > 14
                   }),
-                  children: nU
-                }), (0, PU.jsx)("div", {
+                  children: Me
+                }), (0, ae.jsx)("div", {
                   className: "FortsAwardValue",
-                  children: eU(Fj[jU].count, {
-                    count: FU
+                  children: Ne(qP[Pe].count, {
+                    count: qe
                   })
                 })]
-              }, jU)
+              }, Pe)
             }))
-          }), (0, PU.jsxs)("div", {
+          }), (0, ae.jsxs)("div", {
             className: "FortsNextRound",
-            children: [eU("snowballFortsHud:toLobby", {
-              seconds: FU
-            }), AU && (0, PU.jsx)("b", {
-              children: eU("snowballFortsHud:nextMap", {
-                map: AU
+            children: [Ne("snowballFortsHud:toLobby", {
+              seconds: qe
+            }), Re && (0, ae.jsx)("b", {
+              children: Ne("snowballFortsHud:nextMap", {
+                map: Re
               })
             })]
           })]
-        }, nU.key)
+        }, Me.key)
       }));
-    var pj = eU(15),
-      Kj = eU(1908);
-    const Tj = {
+    var YP = Ne(23),
+      tP = Ne(1889);
+    const lP = {
       gift: {
-        Icon: jj,
+        Icon: PP,
         fill: "Gold"
       },
       crate: {
-        Icon: function(UU) {
+        Icon: function(ee) {
           let {
-            className: jU
-          } = UU;
-          return (0, PU.jsxs)("svg", {
-            className: jU,
+            className: Pe
+          } = ee;
+          return (0, ae.jsxs)("svg", {
+            className: Pe,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, PU.jsx)("rect", {
+            children: [(0, ae.jsx)("rect", {
               x: "3",
               y: "4",
               width: "18",
@@ -751,11 +751,11 @@ export const modules = {
               fill: "#c98a4b",
               stroke: "#12202e",
               strokeWidth: "1.4"
-            }), (0, PU.jsx)("path", {
+            }), (0, ae.jsx)("path", {
               d: "M3 4 L21 20 M21 4 L3 20",
               stroke: "#8a5428",
               strokeWidth: "2"
-            }), (0, PU.jsx)("rect", {
+            }), (0, ae.jsx)("rect", {
               x: "3",
               y: "4",
               width: "18",
@@ -764,7 +764,7 @@ export const modules = {
               stroke: "#8a5428",
               strokeWidth: "2.6",
               transform: "scale(0.86) translate(1.95 1.95)"
-            }), (0, PU.jsx)("rect", {
+            }), (0, ae.jsx)("rect", {
               x: "10.5",
               y: "4",
               width: "3",
@@ -776,34 +776,34 @@ export const modules = {
         fill: "Gold"
       },
       jingle: {
-        Icon: function(UU) {
+        Icon: function(ee) {
           let {
-            className: jU
-          } = UU;
-          return (0, PU.jsxs)("svg", {
-            className: jU,
+            className: Pe
+          } = ee;
+          return (0, ae.jsxs)("svg", {
+            className: Pe,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, PU.jsx)("path", {
+            children: [(0, ae.jsx)("path", {
               d: "M12 3 C7.5 3 6.5 7 6.5 11 L6 15.5 L4 18 L20 18 L18 15.5 L17.5 11 C17.5 7 16.5 3 12 3 Z",
               fill: "#ffcc4d",
               stroke: "#12202e",
               strokeWidth: "1.4",
               strokeLinejoin: "round"
-            }), (0, PU.jsx)("path", {
+            }), (0, ae.jsx)("path", {
               d: "M9 6.5 C8.4 8 8.3 10 8.3 12",
               stroke: "#fff3c4",
               strokeWidth: "1.4",
               strokeLinecap: "round",
               fill: "none"
-            }), (0, PU.jsx)("circle", {
+            }), (0, ae.jsx)("circle", {
               cx: "12",
               cy: "20",
               r: "2",
               fill: "#c8102e",
               stroke: "#12202e",
               strokeWidth: "1.2"
-            }), (0, PU.jsx)("path", {
+            }), (0, ae.jsx)("path", {
               d: "M8.5 3.5 L12 1.5 L15.5 3.5",
               stroke: "#c8102e",
               strokeWidth: "2",
@@ -815,27 +815,27 @@ export const modules = {
         fill: "Berry"
       },
       scatter: {
-        Icon: function(UU) {
+        Icon: function(ee) {
           let {
-            className: jU
-          } = UU;
-          return (0, PU.jsxs)("svg", {
-            className: jU,
+            className: Pe
+          } = ee;
+          return (0, ae.jsxs)("svg", {
+            className: Pe,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, PU.jsx)("path", {
+            children: [(0, ae.jsx)("path", {
               d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
               stroke: "#12202e",
               strokeWidth: "5.6",
               strokeLinecap: "round",
               fill: "none"
-            }), (0, PU.jsx)("path", {
+            }), (0, ae.jsx)("path", {
               d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
               stroke: "#ffffff",
               strokeWidth: "3.4",
               strokeLinecap: "round",
               fill: "none"
-            }), (0, PU.jsx)("path", {
+            }), (0, ae.jsx)("path", {
               d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
               stroke: "#c8102e",
               strokeWidth: "3.4",
@@ -847,25 +847,25 @@ export const modules = {
         fill: "Candy"
       },
       reindeer: {
-        Icon: function(UU) {
+        Icon: function(ee) {
           let {
-            className: jU
-          } = UU;
-          return (0, PU.jsxs)("svg", {
-            className: jU,
+            className: Pe
+          } = ee;
+          return (0, ae.jsxs)("svg", {
+            className: Pe,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, PU.jsxs)("g", {
+            children: [(0, ae.jsxs)("g", {
               stroke: "#b9773e",
               strokeWidth: "2.2",
               strokeLinecap: "round",
               fill: "none",
-              children: [(0, PU.jsx)("path", {
+              children: [(0, ae.jsx)("path", {
                 d: "M9 13 C7 10 5 8 4 3 M6.2 8.5 L2.5 7.5 M7.8 10.8 L4.5 11.5"
-              }), (0, PU.jsx)("path", {
+              }), (0, ae.jsx)("path", {
                 d: "M15 13 C17 10 19 8 20 3 M17.8 8.5 L21.5 7.5 M16.2 10.8 L19.5 11.5"
               })]
-            }), (0, PU.jsx)("ellipse", {
+            }), (0, ae.jsx)("ellipse", {
               cx: "12",
               cy: "16",
               rx: "4.2",
@@ -873,19 +873,19 @@ export const modules = {
               fill: "#9b5f2e",
               stroke: "#12202e",
               strokeWidth: "1.2"
-            }), (0, PU.jsx)("circle", {
+            }), (0, ae.jsx)("circle", {
               cx: "12",
               cy: "19.6",
               r: "2.1",
               fill: "#e0334d",
               stroke: "#12202e",
               strokeWidth: "1"
-            }), (0, PU.jsx)("circle", {
+            }), (0, ae.jsx)("circle", {
               cx: "10.3",
               cy: "14.8",
               r: "0.9",
               fill: "#12202e"
-            }), (0, PU.jsx)("circle", {
+            }), (0, ae.jsx)("circle", {
               cx: "13.7",
               cy: "14.8",
               r: "0.9",
@@ -896,45 +896,45 @@ export const modules = {
         fill: "Brown"
       },
       mistletoe: {
-        Icon: function(UU) {
+        Icon: function(ee) {
           let {
-            className: jU
-          } = UU;
-          return (0, PU.jsxs)("svg", {
-            className: jU,
+            className: Pe
+          } = ee;
+          return (0, ae.jsxs)("svg", {
+            className: Pe,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, PU.jsx)("path", {
+            children: [(0, ae.jsx)("path", {
               d: "M12 2 L12 8",
               stroke: "#c8102e",
               strokeWidth: "2",
               strokeLinecap: "round"
-            }), (0, PU.jsx)("path", {
+            }), (0, ae.jsx)("path", {
               d: "M12 9 C7 6 3 8 2.5 12 C6.5 13 10 12 12 9 Z",
               fill: "#3fae5a",
               stroke: "#12202e",
               strokeWidth: "1.2",
               strokeLinejoin: "round"
-            }), (0, PU.jsx)("path", {
+            }), (0, ae.jsx)("path", {
               d: "M12 9 C17 6 21 8 21.5 12 C17.5 13 14 12 12 9 Z",
               fill: "#2c8a4f",
               stroke: "#12202e",
               strokeWidth: "1.2",
               strokeLinejoin: "round"
-            }), (0, PU.jsx)("path", {
+            }), (0, ae.jsx)("path", {
               d: "M12 10 C9 13 9 17 11 20 C13.5 17 14 13 12 10 Z",
               fill: "#3fae5a",
               stroke: "#12202e",
               strokeWidth: "1.2",
               strokeLinejoin: "round"
-            }), (0, PU.jsx)("circle", {
+            }), (0, ae.jsx)("circle", {
               cx: "9.5",
               cy: "12.8",
               r: "1.7",
               fill: "#ffffff",
               stroke: "#12202e",
               strokeWidth: "1"
-            }), (0, PU.jsx)("circle", {
+            }), (0, ae.jsx)("circle", {
               cx: "14.5",
               cy: "12.8",
               r: "1.7",
@@ -947,21 +947,21 @@ export const modules = {
         fill: "Pine"
       },
       warm: {
-        Icon: function(UU) {
+        Icon: function(ee) {
           let {
-            className: jU
-          } = UU;
-          return (0, PU.jsxs)("svg", {
-            className: jU,
+            className: Pe
+          } = ee;
+          return (0, ae.jsxs)("svg", {
+            className: Pe,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, PU.jsx)("path", {
+            children: [(0, ae.jsx)("path", {
               d: "M12 2 C13 6 18 8 18 14 C18 18.5 15.3 22 12 22 C8.7 22 6 18.5 6 14 C6 11 7.5 9.5 8.5 8.5 C8.7 10.5 9.5 11.5 10.5 12 C10.5 8 11 5 12 2 Z",
               fill: "#ff7a1a",
               stroke: "#12202e",
               strokeWidth: "1.4",
               strokeLinejoin: "round"
-            }), (0, PU.jsx)("path", {
+            }), (0, ae.jsx)("path", {
               d: "M12 11 C13 13 15 14.5 15 17 C15 19 13.7 20.5 12 20.5 C10.3 20.5 9 19 9 17 C9 15 11 13.5 12 11 Z",
               fill: "#ffd23f"
             })]
@@ -970,27 +970,27 @@ export const modules = {
         fill: "Berry"
       },
       snowflake: {
-        Icon: dU,
+        Icon: be,
         fill: "Ice"
       },
       snowman: {
-        Icon: Uj,
+        Icon: eP,
         fill: "Ice"
       },
       star: {
-        Icon: ej,
+        Icon: NP,
         fill: "Pine"
       },
       wall: {
-        Icon: function(UU) {
+        Icon: function(ee) {
           let {
-            className: jU
-          } = UU;
-          return (0, PU.jsxs)("svg", {
-            className: jU,
+            className: Pe
+          } = ee;
+          return (0, ae.jsxs)("svg", {
+            className: Pe,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, PU.jsx)("rect", {
+            children: [(0, ae.jsx)("rect", {
               x: "2",
               y: "5",
               width: "20",
@@ -998,7 +998,7 @@ export const modules = {
               fill: "#ffffff",
               stroke: "#12202e",
               strokeWidth: "1.4"
-            }), (0, PU.jsx)("path", {
+            }), (0, ae.jsx)("path", {
               d: "M2 10 H22 M2 15 H22 M9 5 V10 M16 5 V10 M5.5 10 V15 M12.5 10 V15 M19 10 V15 M9 15 V20 M16 15 V20",
               stroke: "#8fb4d6",
               strokeWidth: "1.4"
@@ -1009,709 +1009,709 @@ export const modules = {
       }
     };
 
-    function wj(UU) {
+    function sP(ee) {
       let {
-        icon: jU,
-        className: eU
-      } = UU;
-      if (!jU || !(jU in Tj)) return null;
+        icon: Pe,
+        className: Ne
+      } = ee;
+      if (!Pe || !(Pe in lP)) return null;
       const {
-        Icon: nU,
-        fill: FU
-      } = Tj[jU];
-      return (0, PU.jsx)("div", {
-        className: `FortsBadge Fill-${FU}${eU?` ${eU}`:""}`,
-        children: (0, PU.jsx)(nU, {})
+        Icon: Me,
+        fill: qe
+      } = lP[Pe];
+      return (0, ae.jsx)("div", {
+        className: `FortsBadge Fill-${qe}${Ne?` ${Ne}`:""}`,
+        children: (0, ae.jsx)(Me, {})
       })
     }
-    const qj = "snowballFortsIntroShown";
+    const QP = "snowballFortsIntroShown";
 
-    function uj(UU) {
-      var jU;
-      const eU = (0, zU.i)(hU, UU.intro),
-        [nU, FU] = (0, TU.useState)(null);
-      (0, TU.useEffect)((() => {
-        var UU;
-        const jU = performance.now();
-        if (eU.until <= jU) return;
-        const nU = null !== (UU = DU.g.getItem(qj)) && void 0 !== UU ? UU : 0;
-        DU.g.setItem(qj, nU + 1);
-        const OU = nU < 3;
-        FU({
-          view: eU,
-          card: OU,
-          until: OU ? jU + 11e3 : eU.until,
-          closableAt: jU + 1e3
+    function xP(ee) {
+      var Pe;
+      const Ne = (0, He.k)(we, ee.intro),
+        [Me, qe] = (0, le.useState)(null);
+      (0, le.useEffect)((() => {
+        var ee;
+        const Pe = performance.now();
+        if (Ne.until <= Pe) return;
+        const Me = null !== (ee = Fe.k.getItem(QP)) && void 0 !== ee ? ee : 0;
+        Fe.k.setItem(QP, Me + 1);
+        const ye = Me < 3;
+        qe({
+          view: Ne,
+          card: ye,
+          until: ye ? Pe + 11e3 : Ne.until,
+          closableAt: Pe + 1e3
         })
-      }), [eU]);
+      }), [Ne]);
       return {
-        shown: function(UU) {
-          const [, jU] = (0, TU.useState)(0);
-          return (0, TU.useEffect)((() => {
-            const eU = UU - performance.now();
-            if (eU <= 0) return;
-            const nU = window.setTimeout((() => {
-              jU((UU => UU + 1))
-            }), eU);
+        shown: function(ee) {
+          const [, Pe] = (0, le.useState)(0);
+          return (0, le.useEffect)((() => {
+            const Ne = ee - performance.now();
+            if (Ne <= 0) return;
+            const Me = window.setTimeout((() => {
+              Pe((ee => ee + 1))
+            }), Ne);
             return () => {
-              window.clearTimeout(nU)
+              window.clearTimeout(Me)
             }
-          }), [UU]), UU > performance.now()
-        }(null !== (jU = null === nU || void 0 === nU ? void 0 : nU.until) && void 0 !== jU ? jU : 0) ? nU : null,
-        close: (0, TU.useCallback)((() => {
-          FU(null)
+          }), [ee]), ee > performance.now()
+        }(null !== (Pe = null === Me || void 0 === Me ? void 0 : Me.until) && void 0 !== Pe ? Pe : 0) ? Me : null,
+        close: (0, le.useCallback)((() => {
+          qe(null)
         }), [])
       }
     }
 
-    function Aj(UU) {
+    function RP(ee) {
       let {
-        view: jU
-      } = UU;
+        view: Pe
+      } = ee;
       const {
-        t: eU
-      } = (0, WU.P)();
-      return (0, PU.jsxs)(PU.Fragment, {
-        children: [jU.map, jU.isNew && (0, PU.jsx)("span", {
+        t: Ne
+      } = (0, he.D)();
+      return (0, ae.jsxs)(ae.Fragment, {
+        children: [Pe.map, Pe.isNew && (0, ae.jsx)("span", {
           className: "FortsNewMap",
-          children: eU("clientGameLobby:new")
-        }), jU.modifier && `${jU.map?" \xb7 ":""}${eU(kU[jU.modifier].name)}`]
+          children: Ne("clientGameLobby:new")
+        }), Pe.modifier && `${Pe.map?" \xb7 ":""}${Ne(Ce[Pe.modifier].name)}`]
       })
     }
 
-    function lj(UU) {
-      var jU, eU;
+    function LP(ee) {
+      var Pe, Ne;
       let {
-        shown: nU,
-        team: FU,
-        close: OU
-      } = UU;
+        shown: Me,
+        team: qe,
+        close: ye
+      } = ee;
       const {
-        t: pU
-      } = (0, WU.P)(), {
-        isTouchScreen: KU
-      } = (0, pj.p)(["isTouchScreen"]), wU = (0, Kj.v)(), [qU, uU] = (0, TU.useState)(null), {
-        top: AU
-      } = (0, aU.K)(qU), JU = null !== (jU = null === nU || void 0 === nU ? void 0 : nU.card) && void 0 !== jU && jU;
-      (0, fU.b)("FortsStateIntro", JU);
-      const zU = null !== (eU = null === nU || void 0 === nU ? void 0 : nU.closableAt) && void 0 !== eU ? eU : 0;
-      if ((0, TU.useEffect)((() => {
-          if (!JU) return;
-          const UU = () => {
-            performance.now() >= zU && OU()
+        t: Ye
+      } = (0, he.D)(), {
+        isTouchScreen: te
+      } = (0, YP.m)(["isTouchScreen"]), se = (0, tP.v)(), [Qe, xe] = (0, le.useState)(null), {
+        top: Re
+      } = (0, ue.E)(Qe), me = null !== (Pe = null === Me || void 0 === Me ? void 0 : Me.card) && void 0 !== Pe && Pe;
+      (0, Xe.c)("FortsStateIntro", me);
+      const He = null !== (Ne = null === Me || void 0 === Me ? void 0 : Me.closableAt) && void 0 !== Ne ? Ne : 0;
+      if ((0, le.useEffect)((() => {
+          if (!me) return;
+          const ee = () => {
+            performance.now() >= He && ye()
           };
-          return window.addEventListener("pointerdown", UU, !0), () => {
-            window.removeEventListener("pointerdown", UU, !0)
+          return window.addEventListener("pointerdown", ee, !0), () => {
+            window.removeEventListener("pointerdown", ee, !0)
           }
-        }), [JU, zU, OU]), !JU || !nU) return null;
-      const tU = Boolean(nU.view.map || nU.view.modifier);
-      return (0, PU.jsxs)("div", {
-        ref: uU,
-        className: lU()("FortsIntro", `Team-${FU}`),
-        style: null === AU ? void 0 : {
-          top: `max(${AU}px, calc(var(--fortsTopBarBottom, 0px) + 0.75rem))`
+        }), [me, He, ye]), !me || !Me) return null;
+      const de = Boolean(Me.view.map || Me.view.modifier);
+      return (0, ae.jsxs)("div", {
+        ref: xe,
+        className: Le()("FortsIntro", `Team-${qe}`),
+        style: null === Re ? void 0 : {
+          top: `max(${Re}px, calc(var(--fortsTopBarBottom, 0px) + 0.75rem))`
         },
-        children: [tU && (0, PU.jsx)("div", {
+        children: [de && (0, ae.jsx)("div", {
           className: "FortsIntroMap",
-          children: (0, PU.jsx)(Aj, {
-            view: nU.view
+          children: (0, ae.jsx)(RP, {
+            view: Me.view
           })
-        }), (0, PU.jsx)("div", {
+        }), (0, ae.jsx)("div", {
           className: "FortsIntroLead",
-          children: pU("snowballFortsHud:youreOn")
-        }), (0, PU.jsxs)("div", {
+          children: Ye("snowballFortsHud:youreOn")
+        }), (0, ae.jsxs)("div", {
           className: "FortsIntroTeam",
-          children: ["Ice" === FU ? (0, PU.jsx)(dU, {
+          children: ["Ice" === qe ? (0, ae.jsx)(be, {
             className: "FortsIntroCrest"
-          }) : (0, PU.jsx)(Uj, {
+          }) : (0, ae.jsx)(eP, {
             className: "FortsIntroCrest"
-          }), pU(CU[FU])]
-        }), (0, PU.jsx)("div", {
+          }), Ye(re[qe])]
+        }), (0, ae.jsx)("div", {
           className: "FortsIntroGoal",
-          children: pU("snowballFortsHud:introGoal")
-        }), (0, PU.jsxs)("div", {
+          children: Ye("snowballFortsHud:introGoal")
+        }), (0, ae.jsxs)("div", {
           className: "FortsIntroSteps",
-          children: [(0, PU.jsx)(Wj, {
+          children: [(0, ae.jsx)(hP, {
             icon: "snowflake",
-            text: pU("snowballFortsHud:stepThrow")
-          }), (0, PU.jsx)(Wj, {
+            text: Ye("snowballFortsHud:stepThrow")
+          }), (0, ae.jsx)(hP, {
             icon: "wall",
-            text: pU("snowballFortsHud:stepBuild")
-          }), (0, PU.jsx)(Wj, {
+            text: Ye("snowballFortsHud:stepBuild")
+          }), (0, ae.jsx)(hP, {
             icon: "snowman",
-            text: pU("snowballFortsHud:stepThaw")
+            text: Ye("snowballFortsHud:stepThaw")
           })]
-        }), !wU && (0, PU.jsx)("div", {
+        }), !se && (0, ae.jsx)("div", {
           className: "FortsIntroClose",
-          children: pU(KU ? "snowballFortsHud:tapToClose" : "snowballFortsHud:clickToClose")
+          children: Ye(te ? "snowballFortsHud:tapToClose" : "snowballFortsHud:clickToClose")
         })]
-      }, nU.view.key)
+      }, Me.view.key)
     }
 
-    function Jj(UU) {
+    function mP(ee) {
       let {
-        shown: jU,
-        team: eU
-      } = UU;
+        shown: Pe,
+        team: Ne
+      } = ee;
       const {
-        t: nU
-      } = (0, WU.P)();
-      if (!jU || jU.card) return null;
-      const FU = Boolean(jU.view.map || jU.view.modifier);
-      return (0, PU.jsxs)("div", {
-        className: lU()("FortsTeamChip", `Team-${eU}`),
-        children: ["Ice" === eU ? (0, PU.jsx)(dU, {
+        t: Me
+      } = (0, he.D)();
+      if (!Pe || Pe.card) return null;
+      const qe = Boolean(Pe.view.map || Pe.view.modifier);
+      return (0, ae.jsxs)("div", {
+        className: Le()("FortsTeamChip", `Team-${Ne}`),
+        children: ["Ice" === Ne ? (0, ae.jsx)(be, {
           className: "FortsTeamChipCrest"
-        }) : (0, PU.jsx)(Uj, {
+        }) : (0, ae.jsx)(eP, {
           className: "FortsTeamChipCrest"
-        }), (0, PU.jsx)("b", {
-          children: nU(CU[eU])
-        }), FU && (0, PU.jsx)("span", {
-          children: (0, PU.jsx)(Aj, {
-            view: jU.view
+        }), (0, ae.jsx)("b", {
+          children: Me(re[Ne])
+        }), qe && (0, ae.jsx)("span", {
+          children: (0, ae.jsx)(RP, {
+            view: Pe.view
           })
         })]
-      }, jU.view.key)
+      }, Pe.view.key)
     }
 
-    function Wj(UU) {
+    function hP(ee) {
       let {
-        icon: jU,
-        text: eU
-      } = UU;
-      return (0, PU.jsxs)("div", {
+        icon: Pe,
+        text: Ne
+      } = ee;
+      return (0, ae.jsxs)("div", {
         className: "FortsStep",
-        children: [(0, PU.jsx)(wj, {
-          icon: jU,
+        children: [(0, ae.jsx)(sP, {
+          icon: Pe,
           className: "FortsStepBadge"
-        }), (0, PU.jsx)("span", {
-          children: eU
+        }), (0, ae.jsx)("span", {
+          children: Ne
         })]
       })
     }
-    var aj = eU(66474),
-      zj = eU(66479);
+    var uP = Ne(65928),
+      HP = Ne(65935);
 
-    function fj(UU) {
+    function XP(ee) {
       let {
-        store: jU,
-        roundOver: eU
-      } = UU;
+        store: Pe,
+        roundOver: Ne
+      } = ee;
       const {
-        t: nU
-      } = (0, WU.P)(), {
-        wire: FU,
-        startsAt: OU
-      } = (0, zU.i)(GU, jU.board), [pU, KU, , TU, , wU] = FU, qU = TU > 0;
-      return !pU || eU && !qU ? null : (0, PU.jsx)(aj.d, {
-        status: (0, PU.jsx)(zj.h, {
-          waiting: qU,
-          waitingFor: TU,
-          startsAt: OU,
-          lead: (0, PU.jsxs)(PU.Fragment, {
-            children: [pU, KU && (0, PU.jsx)("span", {
+        t: Me
+      } = (0, he.D)(), {
+        wire: qe,
+        startsAt: ye
+      } = (0, He.k)(Ue, Pe.board), [Ye, te, , le, , se] = qe, Qe = le > 0;
+      return !Ye || Ne && !Qe ? null : (0, ae.jsx)(uP.b, {
+        status: (0, ae.jsx)(HP.k, {
+          waiting: Qe,
+          waitingFor: le,
+          startsAt: ye,
+          lead: (0, ae.jsxs)(ae.Fragment, {
+            children: [Ye, te && (0, ae.jsx)("span", {
               className: "FortsNewMap",
-              children: nU("clientGameLobby:new")
+              children: Me("clientGameLobby:new")
             })]
           }),
-          children: wU ? (0, PU.jsx)(Hj, {
-            prize: wU
+          children: se ? (0, ae.jsx)(VP, {
+            prize: se
           }) : void 0
         }),
         cards: null
       })
     }
 
-    function tj(UU) {
+    function dP(ee) {
       let {
-        store: jU
-      } = UU;
+        store: Pe
+      } = ee;
       const {
-        t: eU
-      } = (0, WU.P)(), nU = (0, zU.i)(GU, jU.board).wire[4];
-      return 0 === nU.length ? null : (0, PU.jsxs)("div", {
+        t: Ne
+      } = (0, he.D)(), Me = (0, He.k)(Ue, Pe.board).wire[4];
+      return 0 === Me.length ? null : (0, ae.jsxs)("div", {
         className: "FortsStarBoard",
-        children: [(0, PU.jsxs)("div", {
+        children: [(0, ae.jsxs)("div", {
           className: "FortsStarBoardTitle",
-          children: [(0, PU.jsx)(ej, {
+          children: [(0, ae.jsx)(NP, {
             className: "FortsStarBoardIcon"
-          }), eU("snowballFortsHud:starBoard")]
-        }), nU.map(((UU, jU) => {
-          let [eU, nU] = UU;
-          return (0, PU.jsxs)("div", {
+          }), Ne("snowballFortsHud:starBoard")]
+        }), Me.map(((ee, Pe) => {
+          let [Ne, Me] = ee;
+          return (0, ae.jsxs)("div", {
             className: "FortsStarBoardRow",
-            children: [(0, PU.jsx)("b", {
-              children: jU + 1
-            }), (0, PU.jsx)("span", {
-              children: eU
-            }), (0, PU.jsxs)("em", {
-              children: ["\u2b50 ", nU]
+            children: [(0, ae.jsx)("b", {
+              children: Pe + 1
+            }), (0, ae.jsx)("span", {
+              children: Ne
+            }), (0, ae.jsxs)("em", {
+              children: ["\u2b50 ", Me]
             })]
-          }, eU)
-        })), (0, PU.jsx)("div", {
+          }, Ne)
+        })), (0, ae.jsx)("div", {
           className: "FortsStarBoardHint",
-          children: eU("snowballFortsHud:starBoardHint")
+          children: Ne("snowballFortsHud:starBoardHint")
         })]
       })
     }
 
-    function Hj(UU) {
+    function VP(ee) {
       let {
-        prize: [jU, eU]
-      } = UU;
+        prize: [Pe, Ne]
+      } = ee;
       const {
-        t: nU
-      } = (0, WU.P)();
-      return jU >= eU ? (0, PU.jsxs)("span", {
+        t: Me
+      } = (0, he.D)();
+      return Pe >= Ne ? (0, ae.jsxs)("span", {
         className: "FortsPrize FortsPrizeEarned",
-        children: [(0, PU.jsx)(jj, {
+        children: [(0, ae.jsx)(PP, {
           className: "FortsPrizeIcon"
-        }), nU("snowballFortsHud:prizeEarned")]
-      }) : (0, PU.jsxs)("span", {
+        }), Me("snowballFortsHud:prizeEarned")]
+      }) : (0, ae.jsxs)("span", {
         className: "FortsPrize",
-        children: [(0, PU.jsx)(jj, {
+        children: [(0, ae.jsx)(PP, {
           className: "FortsPrizeIcon"
-        }), (0, PU.jsx)("span", {
-          children: nU("snowballFortsHud:prizeGoal", {
-            target: eU
+        }), (0, ae.jsx)("span", {
+          children: Me("snowballFortsHud:prizeGoal", {
+            target: Ne
           })
-        }), (0, PU.jsxs)("span", {
+        }), (0, ae.jsxs)("span", {
           className: "FortsPrizeProgress",
-          children: [(0, PU.jsx)("span", {
+          children: [(0, ae.jsx)("span", {
             className: "FortsPrizeBar",
-            children: (0, PU.jsx)("span", {
+            children: (0, ae.jsx)("span", {
               className: "FortsPrizeFill",
               style: {
-                width: jU / eU * 100 + "%"
+                width: Pe / Ne * 100 + "%"
               }
             })
-          }), (0, PU.jsxs)("span", {
+          }), (0, ae.jsxs)("span", {
             className: "FortsPrizeCount",
-            children: [jU, "/", eU]
+            children: [Pe, "/", Ne]
           })]
         })]
       })
     }
-    const Dj = {
+    const FP = {
       jingle: "snowballFortsHud:itemJingleHint",
       reindeer: "snowballFortsHud:itemReindeerHint",
       mistletoe: "snowballFortsHud:itemMistletoeHint",
       scatter: "snowballFortsHud:itemScatterHint"
     };
 
-    function Rj(UU) {
+    function SP(ee) {
       let {
-        store: jU
-      } = UU;
+        store: Pe
+      } = ee;
       const {
-        t: eU
-      } = (0, WU.P)(), nU = (0, zU.i)(IU, jU.item), FU = (0, tU.e)(nU.endsAt);
-      if (!nU.item || FU <= 0) return null;
-      const OU = KU[nU.item];
-      return (0, PU.jsxs)("div", {
-        className: lU()("FortsItemChip", `Item-${nU.item}`),
-        children: [(0, PU.jsx)(wj, {
-          icon: nU.item,
+        t: Ne
+      } = (0, he.D)(), Me = (0, He.k)(ne, Pe.item), qe = (0, de.g)(Me.endsAt);
+      if (!Me.item || qe <= 0) return null;
+      const ye = te[Me.item];
+      return (0, ae.jsxs)("div", {
+        className: Le()("FortsItemChip", `Item-${Me.item}`),
+        children: [(0, ae.jsx)(sP, {
+          icon: Me.item,
           className: "FortsItemBadge"
-        }), (0, PU.jsxs)("div", {
+        }), (0, ae.jsxs)("div", {
           className: "FortsItemBody",
-          children: [(0, PU.jsxs)("div", {
+          children: [(0, ae.jsxs)("div", {
             className: "FortsItemName",
-            children: [eU(mU[nU.item]), OU > 0 && (0, PU.jsx)("span", {
+            children: [Ne(Be[Me.item]), ye > 0 && (0, ae.jsx)("span", {
               className: "FortsItemPips",
               children: Array.from({
-                length: OU
-              }, ((UU, jU) => (0, PU.jsx)("i", {
-                className: lU()({
-                  Spent: jU >= nU.charges
+                length: ye
+              }, ((ee, Pe) => (0, ae.jsx)("i", {
+                className: Le()({
+                  Spent: Pe >= Me.charges
                 })
-              }, jU)))
+              }, Pe)))
             })]
-          }), (0, PU.jsx)("div", {
+          }), (0, ae.jsx)("div", {
             className: "FortsItemHint",
-            children: eU(Dj[nU.item])
-          }), (0, PU.jsx)("div", {
+            children: Ne(FP[Me.item])
+          }), (0, ae.jsx)("div", {
             className: "FortsItemTimer",
-            children: (0, PU.jsx)("i", {
+            children: (0, ae.jsx)("i", {
               style: {
-                animationDuration: `${nU.ms}ms`,
-                animationDelay: `${Math.round(1e3*FU-nU.ms)}ms`
+                animationDuration: `${Me.ms}ms`,
+                animationDelay: `${Math.round(1e3*qe-Me.ms)}ms`
               }
             })
           })]
         })]
-      }, `${nU.item}${nU.endsAt}`)
+      }, `${Me.item}${Me.endsAt}`)
     }
-    const Lj = (0, TU.forwardRef)((function(UU, jU) {
+    const ZP = (0, le.forwardRef)((function(ee, Pe) {
         let {
-          item: eU
-        } = UU;
+          item: Ne
+        } = ee;
         const {
-          t: nU
-        } = (0, WU.P)(), {
-          Icon: FU,
-          fill: OU
-        } = Tj[eU && eU in Tj ? eU : "crate"];
-        return (0, PU.jsxs)("div", {
-          ref: jU,
+          t: Me
+        } = (0, he.D)(), {
+          Icon: qe,
+          fill: ye
+        } = lP[Ne && Ne in lP ? Ne : "crate"];
+        return (0, ae.jsxs)("div", {
+          ref: Pe,
           className: "FortsMarker Kind-crate",
-          children: [(0, PU.jsx)("div", {
-            className: `FortsCrateBadge Fill-${OU}`,
-            children: (0, PU.jsx)(FU, {
+          children: [(0, ae.jsx)("div", {
+            className: `FortsCrateBadge Fill-${ye}`,
+            children: (0, ae.jsx)(qe, {
               className: "FortsMarkerIcon"
             })
-          }), (0, PU.jsx)("span", {
-            children: nU(eU && eU in mU ? mU[eU] : "snowballFortsHud:grab")
+          }), (0, ae.jsx)("span", {
+            children: Me(Ne && Ne in Be ? Be[Ne] : "snowballFortsHud:grab")
           })]
         })
       })),
-      Sj = "--fortsTopBarBottom",
-      cj = 2 * Math.PI * 15;
+      jP = "--fortsTopBarBottom",
+      KP = 2 * Math.PI * 15;
 
-    function Nj(UU) {
+    function zP(ee) {
       let {
-        store: jU,
-        reticle: eU,
-        markers: nU
-      } = UU;
-      const FU = (0, zU.i)(oU, jU.round),
-        OU = (0, zU.i)(EU, jU.self),
-        pU = (0, zU.i)(BU, jU.toasts),
-        KU = (0, zU.i)(ZU, jU.markers),
-        TU = (0, zU.i)(YU, jU.frozenBy),
-        wU = "roundEnd" === (0, zU.i)(rU, jU.roundEnd).wire[0],
-        qU = "round" === FU.wire[0] ? FU.wire[1] : null,
-        uU = uj(jU);
-      return (0, PU.jsxs)(PU.Fragment, {
-        children: [(0, PU.jsx)(rj, {
-          wire: KU,
-          markers: nU
-        }), (0, PU.jsx)(Zj, {
-          self: OU,
-          frozenByName: TU[0],
-          markers: nU
-        }), (0, PU.jsx)(Bj, {
-          reticle: eU
-        }), qU && (0, PU.jsx)(lj, {
-          shown: uU.shown,
-          team: qU,
-          close: uU.close
-        }), (0, PU.jsx)(Oj, {
-          store: jU
-        }), (0, PU.jsx)(Yj, {
-          toast: pU.big,
+        store: Pe,
+        reticle: Ne,
+        markers: Me
+      } = ee;
+      const qe = (0, He.k)(ke, Pe.round),
+        ye = (0, He.k)(De, Pe.self),
+        Ye = (0, He.k)(Je, Pe.toasts),
+        te = (0, He.k)(ve, Pe.markers),
+        le = (0, He.k)(Ae, Pe.frozenBy),
+        se = "roundEnd" === (0, He.k)(pe, Pe.roundEnd).wire[0],
+        Qe = "round" === qe.wire[0] ? qe.wire[1] : null,
+        xe = xP(Pe);
+      return (0, ae.jsxs)(ae.Fragment, {
+        children: [(0, ae.jsx)(pP, {
+          wire: te,
+          markers: Me
+        }), (0, ae.jsx)(vP, {
+          self: ye,
+          frozenByName: le[0],
+          markers: Me
+        }), (0, ae.jsx)(JP, {
+          reticle: Ne
+        }), Qe && (0, ae.jsx)(LP, {
+          shown: xe.shown,
+          team: Qe,
+          close: xe.close
+        }), (0, ae.jsx)(yP, {
+          store: Pe
+        }), (0, ae.jsx)(AP, {
+          toast: Ye.big,
           className: "FortsBig"
-        }), !wU && (0, PU.jsx)(Xj, {
-          round: FU,
-          markers: nU,
-          intro: uU.shown
-        }), !qU && (0, PU.jsx)(fj, {
-          store: jU,
-          roundOver: wU
-        }), !qU && !wU && (0, PU.jsx)(tj, {
-          store: jU
-        }), (0, PU.jsxs)(JU.g, {
-          children: [(0, PU.jsx)(Rj, {
-            store: jU
-          }), (0, PU.jsx)(Yj, {
-            toast: pU.plate,
+        }), !se && (0, ae.jsx)(WP, {
+          round: qe,
+          markers: Me,
+          intro: xe.shown
+        }), !Qe && (0, ae.jsx)(XP, {
+          store: Pe,
+          roundOver: se
+        }), !Qe && !se && (0, ae.jsx)(dP, {
+          store: Pe
+        }), (0, ae.jsxs)(me.f, {
+          children: [(0, ae.jsx)(SP, {
+            store: Pe
+          }), (0, ae.jsx)(AP, {
+            toast: Ye.plate,
             className: "FortsPlate"
           })]
         })]
       })
     }
-    const Xj = (0, TU.memo)((function(UU) {
+    const WP = (0, le.memo)((function(ee) {
       let {
-        round: jU,
-        markers: eU,
-        intro: nU
-      } = UU;
+        round: Pe,
+        markers: Ne,
+        intro: Me
+      } = ee;
       const {
-        t: FU
-      } = (0, WU.P)(), [OU, pU] = (0, TU.useState)(null), {
-        top: KU
-      } = (0, aU.K)(OU), wU = "round" === jU.wire[0] ? jU.wire[5] : null;
-      if ((0, TU.useLayoutEffect)((() => {
-          if (!OU) return;
-          const UU = OU.querySelector(".FortsClock"),
-            jU = () => {
-              var jU, nU;
-              const FU = (null !== UU && void 0 !== UU ? UU : OU).getBoundingClientRect().bottom;
-              eU.setTopBarBottom(FU), eU.refreshRootFont();
-              const pU = null !== (jU = null === (nU = OU.offsetParent) || void 0 === nU ? void 0 : nU.getBoundingClientRect().top) && void 0 !== jU ? jU : 0;
-              document.documentElement.style.setProperty(Sj, `${Math.ceil(FU-pU)}px`)
+        t: qe
+      } = (0, he.D)(), [ye, Ye] = (0, le.useState)(null), {
+        top: te
+      } = (0, ue.E)(ye), se = "round" === Pe.wire[0] ? Pe.wire[5] : null;
+      if ((0, le.useLayoutEffect)((() => {
+          if (!ye) return;
+          const ee = ye.querySelector(".FortsClock"),
+            Pe = () => {
+              var Pe, Me;
+              const qe = (null !== ee && void 0 !== ee ? ee : ye).getBoundingClientRect().bottom;
+              Ne.setTopBarBottom(qe), Ne.refreshRootFont();
+              const Ye = null !== (Pe = null === (Me = ye.offsetParent) || void 0 === Me ? void 0 : Me.getBoundingClientRect().top) && void 0 !== Pe ? Pe : 0;
+              document.documentElement.style.setProperty(jP, `${Math.ceil(qe-Ye)}px`)
             };
-          jU();
-          const nU = new ResizeObserver(jU);
-          return nU.observe(OU), null === UU || void 0 === UU || UU.addEventListener("transitionend", jU), UU && nU.observe(UU), () => {
-            nU.disconnect(), null === UU || void 0 === UU || UU.removeEventListener("transitionend", jU), eU.setTopBarBottom(0), document.documentElement.style.removeProperty(Sj)
+          Pe();
+          const Me = new ResizeObserver(Pe);
+          return Me.observe(ye), null === ee || void 0 === ee || ee.addEventListener("transitionend", Pe), ee && Me.observe(ee), () => {
+            Me.disconnect(), null === ee || void 0 === ee || ee.removeEventListener("transitionend", Pe), Ne.setTopBarBottom(0), document.documentElement.style.removeProperty(jP)
           }
-        }), [OU, KU, wU, eU]), "round" !== jU.wire[0]) return null;
-      const [, qU, uU, AU, , JU] = jU.wire, zU = uU / AU * 100;
-      return (0, PU.jsxs)("div", {
-        ref: pU,
-        className: lU()("FortsTopBar", `You-${qU}`, `Phase-${JU}`),
-        style: null === KU ? void 0 : {
-          top: KU
+        }), [ye, te, se, Ne]), "round" !== Pe.wire[0]) return null;
+      const [, Qe, xe, Re, , me] = Pe.wire, He = xe / Re * 100;
+      return (0, ae.jsxs)("div", {
+        ref: Ye,
+        className: Le()("FortsTopBar", `You-${Qe}`, `Phase-${me}`),
+        style: null === te ? void 0 : {
+          top: te
         },
-        children: [(0, PU.jsxs)("div", {
+        children: [(0, ae.jsxs)("div", {
           className: "FortsCrest Ice",
-          children: [(0, PU.jsx)(dU, {
+          children: [(0, ae.jsx)(be, {
             className: "FortsCrestIcon"
-          }), (0, PU.jsx)("span", {
-            children: FU("snowballFortsHud:ice")
-          }), "Ice" === qU && (0, PU.jsx)("em", {
-            children: FU("snowballFortsHud:you")
+          }), (0, ae.jsx)("span", {
+            children: qe("snowballFortsHud:ice")
+          }), "Ice" === Qe && (0, ae.jsx)("em", {
+            children: qe("snowballFortsHud:you")
           })]
-        }), (0, PU.jsx)(oj, {
+        }), (0, ae.jsx)(kP, {
           team: "Ice",
-          rows: uU,
-          leading: 2 * uU > AU,
-          move: jU.move
-        }), (0, PU.jsxs)("div", {
+          rows: xe,
+          leading: 2 * xe > Re,
+          move: Pe.move
+        }), (0, ae.jsxs)("div", {
           className: "FortsTrack",
-          children: [(0, PU.jsx)("div", {
+          children: [(0, ae.jsx)("div", {
             className: "FortsTrackIce",
             style: {
-              width: `${zU}%`
+              width: `${He}%`
             }
-          }), (0, PU.jsx)("div", {
+          }), (0, ae.jsx)("div", {
             className: "FortsTrackLine",
             style: {
-              left: `${zU}%`
+              left: `${He}%`
             }
-          }, uU)]
-        }), (0, PU.jsx)(oj, {
+          }, xe)]
+        }), (0, ae.jsx)(kP, {
           team: "Snow",
-          rows: AU - uU,
-          leading: 2 * uU < AU,
-          move: jU.move
-        }), (0, PU.jsxs)("div", {
+          rows: Re - xe,
+          leading: 2 * xe < Re,
+          move: Pe.move
+        }), (0, ae.jsxs)("div", {
           className: "FortsCrest Snow",
-          children: [(0, PU.jsx)(Uj, {
+          children: [(0, ae.jsx)(eP, {
             className: "FortsCrestIcon"
-          }), (0, PU.jsx)("span", {
-            children: FU("snowballFortsHud:snow")
-          }), "Snow" === qU && (0, PU.jsx)("em", {
-            children: FU("snowballFortsHud:you")
+          }), (0, ae.jsx)("span", {
+            children: qe("snowballFortsHud:snow")
+          }), "Snow" === Qe && (0, ae.jsx)("em", {
+            children: qe("snowballFortsHud:you")
           })]
-        }), (0, PU.jsx)(Ej, {
-          round: jU
-        }), (0, PU.jsx)(Jj, {
-          shown: nU,
-          team: qU
+        }), (0, ae.jsx)(DP, {
+          round: Pe
+        }), (0, ae.jsx)(mP, {
+          shown: Me,
+          team: Qe
         })]
       })
     }));
 
-    function oj(UU) {
-      var jU, eU;
+    function kP(ee) {
+      var Pe, Ne;
       let {
-        team: nU,
-        rows: FU,
-        leading: OU,
-        move: pU
-      } = UU;
-      const KU = (null === pU || void 0 === pU ? void 0 : pU.gainer) === nU ? pU : null,
-        [wU, qU] = (0, TU.useState)(null !== (jU = null === KU || void 0 === KU ? void 0 : KU.key) && void 0 !== jU ? jU : 0),
-        uU = null !== KU && KU.key !== wU;
-      return (0, PU.jsxs)("div", {
-        className: lU()("FortsRowsHeld", nU, {
-          Leading: OU
+        team: Me,
+        rows: qe,
+        leading: ye,
+        move: Ye
+      } = ee;
+      const te = (null === Ye || void 0 === Ye ? void 0 : Ye.gainer) === Me ? Ye : null,
+        [se, Qe] = (0, le.useState)(null !== (Pe = null === te || void 0 === te ? void 0 : te.key) && void 0 !== Pe ? Pe : 0),
+        xe = null !== te && te.key !== se;
+      return (0, ae.jsxs)("div", {
+        className: Le()("FortsRowsHeld", Me, {
+          Leading: ye
         }),
-        children: [(0, PU.jsx)("b", {
-          className: lU()({
-            Gained: uU
+        children: [(0, ae.jsx)("b", {
+          className: Le()({
+            Gained: xe
           }),
-          children: FU
-        }, `rows${null!==(eU=null===KU||void 0===KU?void 0:KU.key)&&void 0!==eU?eU:0}`), uU && (0, PU.jsxs)("span", {
+          children: qe
+        }, `rows${null!==(Ne=null===te||void 0===te?void 0:te.key)&&void 0!==Ne?Ne:0}`), xe && (0, ae.jsxs)("span", {
           className: "FortsRowsGain",
           onAnimationEnd: () => {
-            qU(KU.key)
+            Qe(te.key)
           },
-          children: ["+", KU.rows]
-        }, `gain${KU.key}`)]
+          children: ["+", te.rows]
+        }, `gain${te.key}`)]
       })
     }
 
-    function Ej(UU) {
+    function DP(ee) {
       let {
-        round: jU
-      } = UU;
+        round: Pe
+      } = ee;
       const {
-        t: eU
-      } = (0, WU.P)(), nU = Math.max(0, Math.ceil((0, tU.e)(jU.endsAt)));
-      if ("round" !== jU.wire[0]) return null;
-      const FU = jU.wire[5],
-        OU = "starting" === FU ? Math.ceil(jU.wire[4] / 1e3) : nU,
-        pU = "starting" !== FU && nU <= 10;
-      return (0, PU.jsxs)("div", {
-        className: lU()("FortsClock", {
-          Urgent: pU
+        t: Ne
+      } = (0, he.D)(), Me = Math.max(0, Math.ceil((0, de.g)(Pe.endsAt)));
+      if ("round" !== Pe.wire[0]) return null;
+      const qe = Pe.wire[5],
+        ye = "starting" === qe ? Math.ceil(Pe.wire[4] / 1e3) : Me,
+        Ye = "starting" !== qe && Me <= 10;
+      return (0, ae.jsxs)("div", {
+        className: Le()("FortsClock", {
+          Urgent: Ye
         }),
-        children: ["blizzard" === FU && (0, PU.jsx)("span", {
+        children: ["blizzard" === qe && (0, ae.jsx)("span", {
           className: "FortsClockTag",
-          children: eU("snowballFortsHud:blizzard")
-        }), "suddenDeath" === FU && (0, PU.jsx)("span", {
+          children: Ne("snowballFortsHud:blizzard")
+        }), "suddenDeath" === qe && (0, ae.jsx)("span", {
           className: "FortsClockTag",
-          children: eU("snowballFortsHud:suddenDeath")
-        }), (0, PU.jsxs)("span", {
+          children: Ne("snowballFortsHud:suddenDeath")
+        }), (0, ae.jsxs)("span", {
           className: "FortsClockTime",
-          children: [Math.floor(OU / 60), ":", String(OU % 60).padStart(2, "0")]
-        }, pU ? OU : "time")]
+          children: [Math.floor(ye / 60), ":", String(ye % 60).padStart(2, "0")]
+        }, Ye ? ye : "time")]
       })
     }
-    const Bj = (0, TU.memo)((function(UU) {
+    const JP = (0, le.memo)((function(ee) {
       let {
-        reticle: jU
-      } = UU;
-      return (0, PU.jsxs)("div", {
+        reticle: Pe
+      } = ee;
+      return (0, ae.jsxs)("div", {
         className: "FortsReticle",
-        ref: jU.bindElement,
-        children: [(0, PU.jsxs)("svg", {
+        ref: Pe.bindElement,
+        children: [(0, ae.jsxs)("svg", {
           viewBox: "-20 -20 40 40",
-          children: [(0, PU.jsx)("circle", {
+          children: [(0, ae.jsx)("circle", {
             className: "FortsReticleTrack",
             r: 15
-          }), (0, PU.jsx)("circle", {
+          }), (0, ae.jsx)("circle", {
             className: "FortsReticleFill",
             r: 15,
             style: {
-              strokeDasharray: cj
+              strokeDasharray: KP
             }
-          }), (0, PU.jsx)("circle", {
+          }), (0, ae.jsx)("circle", {
             className: "FortsReticleDot",
             r: "2.6"
-          }), (0, PU.jsx)("path", {
+          }), (0, ae.jsx)("path", {
             className: "FortsReticleTicks",
             d: "M13 13 L20 20 M-13 13 L-20 20 M13 -13 L20 -20 M-13 -13 L-20 -20"
           })]
-        }), (0, PU.jsx)(dU, {
+        }), (0, ae.jsx)(be, {
           className: "FortsReticleHit"
         })]
       })
     }));
 
-    function Zj(UU) {
+    function vP(ee) {
       let {
-        self: jU,
-        frozenByName: eU,
-        markers: nU
-      } = UU;
+        self: Pe,
+        frozenByName: Ne,
+        markers: Me
+      } = ee;
       const {
-        t: FU
-      } = (0, WU.P)(), OU = (0, tU.e)(jU.frozenEndsAt), pU = 0 !== jU.frozenEndsAt && OU > 0, KU = (0, tU.e)(jU.protectedEndsAt) > 0 && 0 !== jU.protectedEndsAt;
-      return (0, fU.b)("FortsStateFrozen", pU), pU ? (0, PU.jsxs)("div", {
-        className: lU()("FortsFrozen", {
-          Thawing: jU.thawing
+        t: qe
+      } = (0, he.D)(), ye = (0, de.g)(Pe.frozenEndsAt), Ye = 0 !== Pe.frozenEndsAt && ye > 0, te = (0, de.g)(Pe.protectedEndsAt) > 0 && 0 !== Pe.protectedEndsAt;
+      return (0, Xe.c)("FortsStateFrozen", Ye), Ye ? (0, ae.jsxs)("div", {
+        className: Le()("FortsFrozen", {
+          Thawing: Pe.thawing
         }),
-        children: [(0, PU.jsx)("div", {
+        children: [(0, ae.jsx)("div", {
           className: "FortsFrost"
-        }), (0, PU.jsxs)("div", {
+        }), (0, ae.jsxs)("div", {
           className: "FortsFrozenCard",
-          children: [(0, PU.jsxs)("div", {
+          children: [(0, ae.jsxs)("div", {
             className: "FortsFrozenTitle",
-            children: [(0, PU.jsx)(dU, {
+            children: [(0, ae.jsx)(be, {
               className: "FortsFrozenIcon"
-            }), FU("snowballFortsHud:frozen")]
-          }), eU && (0, PU.jsxs)("div", {
+            }), qe("snowballFortsHud:frozen")]
+          }), Ne && (0, ae.jsxs)("div", {
             className: "FortsFrozenBy",
-            children: [(0, PU.jsx)("span", {
+            children: [(0, ae.jsx)("span", {
               className: "FortsFrozenArrow",
-              ref: nU.bindArrow,
+              ref: Me.bindArrow,
               children: "\u25b2"
-            }), FU("snowballFortsHud:frozenBy", {
-              name: vU(eU)
+            }), qe("snowballFortsHud:frozenBy", {
+              name: ce(Ne)
             })]
-          }), (0, PU.jsxs)("div", {
+          }), (0, ae.jsxs)("div", {
             className: "FortsFrozenMeterRow",
-            children: [(0, PU.jsx)("div", {
+            children: [(0, ae.jsx)("div", {
               className: "FortsFrozenMeter",
-              children: (0, PU.jsx)("i", {
+              children: (0, ae.jsx)("i", {
                 style: {
-                  animationDuration: `${jU.frozenMs}ms`,
-                  animationDelay: `${Math.round(1e3*OU-jU.frozenMs)}ms`
+                  animationDuration: `${Pe.frozenMs}ms`,
+                  animationDelay: `${Math.round(1e3*ye-Pe.frozenMs)}ms`
                 }
-              }, jU.frozenEndsAt)
-            }), (0, PU.jsx)("b", {
+              }, Pe.frozenEndsAt)
+            }), (0, ae.jsx)("b", {
               className: "FortsFrozenSeconds",
-              children: Math.ceil(OU)
+              children: Math.ceil(ye)
             })]
-          }), (0, PU.jsx)("div", {
+          }), (0, ae.jsx)("div", {
             className: "FortsFrozenHint",
-            children: jU.thawing ? FU("snowballFortsHud:thawing") : FU("snowballFortsHud:friendCanThawFaster")
+            children: Pe.thawing ? qe("snowballFortsHud:thawing") : qe("snowballFortsHud:friendCanThawFaster")
           })]
         })]
-      }) : KU ? (0, PU.jsx)("div", {
+      }) : te ? (0, ae.jsx)("div", {
         className: "FortsSafe",
-        children: FU("snowballFortsHud:safe")
+        children: qe("snowballFortsHud:safe")
       }) : null
     }
-    const rj = (0, TU.memo)((function(UU) {
+    const pP = (0, le.memo)((function(ee) {
       let {
-        wire: jU,
-        markers: eU
-      } = UU;
+        wire: Pe,
+        markers: Ne
+      } = ee;
       const {
-        t: nU
-      } = (0, WU.P)();
-      return (0, PU.jsxs)("div", {
-        ref: eU.bindRoot,
+        t: Me
+      } = (0, he.D)();
+      return (0, ae.jsxs)("div", {
+        ref: Ne.bindRoot,
         className: "FortsMarkers",
-        children: [(0, PU.jsxs)("div", {
-          ref: eU.bindThawBar,
+        children: [(0, ae.jsxs)("div", {
+          ref: Ne.bindThawBar,
           className: "FortsThawBar",
-          children: [(0, PU.jsx)("span", {
-            children: nU("snowballFortsHud:thawingFriend")
-          }), (0, PU.jsx)("div", {
+          children: [(0, ae.jsx)("span", {
+            children: Me("snowballFortsHud:thawingFriend")
+          }), (0, ae.jsx)("div", {
             className: "FortsThawBarTrack",
-            children: (0, PU.jsx)("div", {
+            children: (0, ae.jsx)("div", {
               className: "FortsThawBarFill"
             })
-          }), (0, PU.jsx)("b", {
+          }), (0, ae.jsx)("b", {
             className: "FortsThawBarSeconds"
           })]
-        }), (0, PU.jsx)("svg", {
+        }), (0, ae.jsx)("svg", {
           className: "FortsThawRings",
           viewBox: "0 0 100 100",
           preserveAspectRatio: "none",
-          children: jU.map(((UU, jU) => {
-            let [nU] = UU;
-            return "frozenFriend" === nU ? (0, PU.jsxs)("g", {
-              ref: eU.bindRing(jU),
-              children: [(0, PU.jsx)("path", {
+          children: Pe.map(((ee, Pe) => {
+            let [Me] = ee;
+            return "frozenFriend" === Me ? (0, ae.jsxs)("g", {
+              ref: Ne.bindRing(Pe),
+              children: [(0, ae.jsx)("path", {
                 className: "FortsRingShade",
                 vectorEffect: "non-scaling-stroke"
-              }), (0, PU.jsx)("path", {
+              }), (0, ae.jsx)("path", {
                 className: "FortsRingLine",
                 vectorEffect: "non-scaling-stroke"
               })]
-            }, `${nU}${jU}`) : null
+            }, `${Me}${Pe}`) : null
           }))
-        }), jU.map(((UU, jU) => {
-          let [FU, , , , , , OU] = UU;
-          return "crate" === FU ? (0, PU.jsx)(Lj, {
-            ref: eU.bindMarker(jU),
-            item: null !== OU && void 0 !== OU ? OU : ""
-          }, `${FU}${jU}`) : "present" === FU ? (0, PU.jsxs)("div", {
-            ref: eU.bindMarker(jU),
+        }), Pe.map(((ee, Pe) => {
+          let [qe, , , , , , ye] = ee;
+          return "crate" === qe ? (0, ae.jsx)(ZP, {
+            ref: Ne.bindMarker(Pe),
+            item: null !== ye && void 0 !== ye ? ye : ""
+          }, `${qe}${Pe}`) : "present" === qe ? (0, ae.jsxs)("div", {
+            ref: Ne.bindMarker(Pe),
             className: "FortsMarker Kind-present",
-            children: [(0, PU.jsx)(jj, {
+            children: [(0, ae.jsx)(PP, {
               className: "FortsMarkerIcon"
-            }), (0, PU.jsx)("span", {
-              children: nU("snowballFortsHud:grab")
+            }), (0, ae.jsx)("span", {
+              children: Me("snowballFortsHud:grab")
             })]
-          }, `${FU}${jU}`) : (0, PU.jsxs)("div", {
-            ref: eU.bindMarker(jU),
+          }, `${qe}${Pe}`) : (0, ae.jsxs)("div", {
+            ref: Ne.bindMarker(Pe),
             className: "FortsMarker Kind-frozenFriend",
-            children: [(0, PU.jsxs)("div", {
+            children: [(0, ae.jsxs)("div", {
               className: "FortsThawIcon",
-              children: [(0, PU.jsx)(dU, {
+              children: [(0, ae.jsx)(be, {
                 className: "FortsMarkerIcon"
-              }), (0, PU.jsx)("svg", {
+              }), (0, ae.jsx)("svg", {
                 className: "FortsThawMeter",
                 viewBox: "0 0 40 40",
-                children: (0, PU.jsx)("circle", {
+                children: (0, ae.jsx)("circle", {
                   className: "FortsThawMeterFill",
                   cx: "20",
                   cy: "20",
@@ -1719,144 +1719,144 @@ export const modules = {
                   pathLength: 100
                 })
               })]
-            }), (0, PU.jsx)("span", {
+            }), (0, ae.jsx)("span", {
               className: "FortsThawOut",
-              children: nU("snowballFortsHud:thaw")
-            }), (0, PU.jsx)("span", {
+              children: Me("snowballFortsHud:thaw")
+            }), (0, ae.jsx)("span", {
               className: "FortsThawBlocked",
-              children: nU("snowballFortsHud:thawBlocked")
-            }), (0, PU.jsxs)("span", {
+              children: Me("snowballFortsHud:thawBlocked")
+            }), (0, ae.jsxs)("span", {
               className: "FortsThawIn",
-              children: [nU("snowballFortsHud:thawStay"), " ", (0, PU.jsx)("b", {
+              children: [Me("snowballFortsHud:thawStay"), " ", (0, ae.jsx)("b", {
                 className: "FortsThawSeconds"
               })]
             })]
-          }, `${FU}${jU}`)
+          }, `${qe}${Pe}`)
         }))]
       })
     }));
 
-    function Yj(UU) {
+    function AP(ee) {
       let {
-        toast: jU,
-        className: eU
-      } = UU;
+        toast: Pe,
+        className: Ne
+      } = ee;
       const {
-        t: nU
-      } = (0, WU.P)(), FU = function(UU) {
-        const [, jU] = (0, TU.useState)(0);
-        (0, TU.useEffect)((() => {
-          if (!UU) return;
-          const eU = [UU.until, UU.until + LU].map((UU => window.setTimeout((() => {
-            jU((UU => UU + 1))
-          }), Math.max(0, UU - performance.now()))));
+        t: Me
+      } = (0, he.D)(), qe = function(ee) {
+        const [, Pe] = (0, le.useState)(0);
+        (0, le.useEffect)((() => {
+          if (!ee) return;
+          const Ne = [ee.until, ee.until + Ze].map((ee => window.setTimeout((() => {
+            Pe((ee => ee + 1))
+          }), Math.max(0, ee - performance.now()))));
           return () => {
-            for (const UU of eU) window.clearTimeout(UU)
+            for (const ee of Ne) window.clearTimeout(ee)
           }
-        }), [UU]);
-        const eU = performance.now();
-        if (!UU || eU >= UU.until + LU) return "hidden";
-        return eU >= UU.until ? "leaving" : "shown"
-      }(jU);
-      if ("hidden" === FU || !jU) return null;
-      const [, OU, pU, , KU] = jU.wire, {
-        title: wU,
-        detail: qU
-      } = function(UU, jU) {
-        switch (jU[0]) {
+        }), [ee]);
+        const Ne = performance.now();
+        if (!ee || Ne >= ee.until + Ze) return "hidden";
+        return Ne >= ee.until ? "leaving" : "shown"
+      }(Pe);
+      if ("hidden" === qe || !Pe) return null;
+      const [, ye, Ye, , te] = Pe.wire, {
+        title: se,
+        detail: Qe
+      } = function(ee, Pe) {
+        switch (Pe[0]) {
           case "countdown":
             return {
-              title: String(jU[1]), detail: ""
+              title: String(Pe[1]), detail: ""
             };
           case "momentSoon":
             return {
-              title: UU(sU[jU[1]].title), detail: UU("snowballFortsHud:toastMomentSoon", {
-                seconds: jU[2]
+              title: ee(fe[Pe[1]].title), detail: ee("snowballFortsHud:toastMomentSoon", {
+                seconds: Pe[2]
               })
             };
           case "moment":
             return {
-              title: UU(sU[jU[1]].title), detail: UU(sU[jU[1]].detail)
+              title: ee(fe[Pe[1]].title), detail: ee(fe[Pe[1]].detail)
             };
           case "modifier": {
-            const eU = kU[jU[1]];
+            const Ne = Ce[Pe[1]];
             return {
-              title: UU("snowballFortsHud:toastModifier", {
-                name: UU(eU.name)
+              title: ee("snowballFortsHud:toastModifier", {
+                name: ee(Ne.name)
               }),
-              detail: UU(eU.detail)
+              detail: ee(Ne.detail)
             }
           }
           case "streakLost":
           case "streakStopped":
             return {
-              title: UU("streakLost" === jU[0] ? "snowballFortsHud:toastStreakLost" : "snowballFortsHud:toastStreakStopped"), detail: UU("snowballFortsHud:toastStreakEnded", {
-                by: vU(jU[1]),
-                name: vU(jU[2]),
-                rows: jU[3]
+              title: ee("streakLost" === Pe[0] ? "snowballFortsHud:toastStreakLost" : "snowballFortsHud:toastStreakStopped"), detail: ee("snowballFortsHud:toastStreakEnded", {
+                by: ce(Pe[1]),
+                name: ce(Pe[2]),
+                rows: Pe[3]
               })
             };
           case "streakYou":
             return {
-              title: UU("snowballFortsHud:toastStreakYou", {
-                count: jU[1]
-              }), detail: UU("snowballFortsHud:toastStreakYouDetail")
+              title: ee("snowballFortsHud:toastStreakYou", {
+                count: Pe[1]
+              }), detail: ee("snowballFortsHud:toastStreakYouDetail")
             };
           case "crateDrop":
             return {
-              title: jU[1] ? UU("snowballFortsHud:toastCrateFor", {
-                team: UU(CU[jU[1]])
-              }) : UU("snowballFortsHud:toastCrateDrop"), detail: UU(jU[2] ? "snowballFortsHud:toastCrateFollow" : "snowballFortsHud:toastCrateCatchUp")
+              title: Pe[1] ? ee("snowballFortsHud:toastCrateFor", {
+                team: ee(re[Pe[1]])
+              }) : ee("snowballFortsHud:toastCrateDrop"), detail: ee(Pe[2] ? "snowballFortsHud:toastCrateFollow" : "snowballFortsHud:toastCrateCatchUp")
             };
           case "alreadyHaveItem":
             return {
-              title: UU("snowballFortsHud:toastAlreadyHaveItem", {
-                item: UU(mU[jU[1]])
-              }), detail: UU("snowballFortsHud:toastLeaveForTeammate")
+              title: ee("snowballFortsHud:toastAlreadyHaveItem", {
+                item: ee(Be[Pe[1]])
+              }), detail: ee("snowballFortsHud:toastLeaveForTeammate")
             };
           case "itemRanOut":
           case "itemLost":
           case "itemEmpty":
             return {
-              title: UU(MU[jU[0]], {
-                item: UU(mU[jU[1]])
+              title: ee(ie[Pe[0]], {
+                item: ee(Be[Pe[1]])
               }), detail: ""
             };
           case "enemyHasItem":
             return {
-              title: UU("snowballFortsHud:toastEnemyHasItem", {
-                name: vU(jU[1]),
-                item: UU(mU[jU[2]])
-              }), detail: UU("snowballFortsHud:toastFreezeBeforeUse")
+              title: ee("snowballFortsHud:toastEnemyHasItem", {
+                name: ce(Pe[1]),
+                item: ee(Be[Pe[2]])
+              }), detail: ee("snowballFortsHud:toastFreezeBeforeUse")
             };
           case "mistletoeThawed":
             return {
-              title: 1 === jU[1] ? UU("snowballFortsHud:toastMistletoeThawedOne") : UU("snowballFortsHud:toastMistletoeThawedMany", {
-                count: jU[1]
-              }), detail: UU("snowballFortsHud:toastTeamwork")
+              title: 1 === Pe[1] ? ee("snowballFortsHud:toastMistletoeThawedOne") : ee("snowballFortsHud:toastMistletoeThawedMany", {
+                count: Pe[1]
+              }), detail: ee("snowballFortsHud:toastTeamwork")
             };
           case "presentFor":
-            return jU[2] ? {
-              title: UU("snowballFortsHud:toastPresentForYou"),
-              detail: UU("snowballFortsHud:toastPresentGrab", {
-                rows: jU[3]
+            return Pe[2] ? {
+              title: ee("snowballFortsHud:toastPresentForYou"),
+              detail: ee("snowballFortsHud:toastPresentGrab", {
+                rows: Pe[3]
               })
             } : {
-              title: UU("snowballFortsHud:toastPresentFor", {
-                team: UU(CU[jU[1]])
+              title: ee("snowballFortsHud:toastPresentFor", {
+                team: ee(re[Pe[1]])
               }),
-              detail: UU("snowballFortsHud:toastPresentHeadStart")
+              detail: ee("snowballFortsHud:toastPresentHeadStart")
             };
           case "gotPresent":
             return {
-              title: UU("snowballFortsHud:toastGotPresent"), detail: UU("snowballFortsHud:toastPresentMoves", {
-                rows: jU[1]
+              title: ee("snowballFortsHud:toastGotPresent"), detail: ee("snowballFortsHud:toastPresentMoves", {
+                rows: Pe[1]
               })
             };
           case "almostThere":
             return {
-              title: UU("snowballFortsHud:toastAlmostThere"), detail: UU("snowballFortsHud:toastPushInto", {
-                team: UU(CU[jU[1]])
+              title: ee("snowballFortsHud:toastAlmostThere"), detail: ee("snowballFortsHud:toastPushInto", {
+                team: ee(re[Pe[1]])
               })
             };
           case "thawedYou":
@@ -1864,361 +1864,361 @@ export const modules = {
           case "mistletoeThawedYou":
           case "youThawed":
           case "yourWarmThawed": {
-            const [eU, nU] = xU[jU[0]];
+            const [Ne, Me] = Oe[Pe[0]];
             return {
-              title: UU(eU, {
-                name: vU(jU[1])
+              title: ee(Ne, {
+                name: ce(Pe[1])
               }),
-              detail: UU(nU)
+              detail: ee(Me)
             }
           }
           default: {
-            const [eU, nU] = bU[jU[0]];
+            const [Ne, Me] = Ie[Pe[0]];
             return {
-              title: UU(eU),
-              detail: nU ? UU(nU) : ""
+              title: ee(Ne),
+              detail: Me ? ee(Me) : ""
             }
           }
         }
-      }(nU, OU), uU = (0, PU.jsxs)("div", {
-        className: lU()(eU, `Tone-${pU}`, {
-          Leaving: "leaving" === FU,
-          HasIcon: !!KU
+      }(Me, ye), xe = (0, ae.jsxs)("div", {
+        className: Le()(Ne, `Tone-${Ye}`, {
+          Leaving: "leaving" === qe,
+          HasIcon: !!te
         }),
-        children: [(0, PU.jsx)(wj, {
-          icon: KU,
-          className: `${eU}Badge`
-        }), (0, PU.jsxs)("div", {
-          className: `${eU}Text`,
-          children: [(0, PU.jsx)("div", {
-            className: `${eU}Title`,
-            children: wU
-          }), qU && (0, PU.jsx)("div", {
-            className: `${eU}Detail`,
-            children: qU
+        children: [(0, ae.jsx)(sP, {
+          icon: te,
+          className: `${Ne}Badge`
+        }), (0, ae.jsxs)("div", {
+          className: `${Ne}Text`,
+          children: [(0, ae.jsx)("div", {
+            className: `${Ne}Title`,
+            children: se
+          }), Qe && (0, ae.jsx)("div", {
+            className: `${Ne}Detail`,
+            children: Qe
           })]
         })]
-      }, jU.key);
-      return "FortsPlate" === eU ? (0, PU.jsx)("div", {
-        className: lU()("FortsPlateWrap", {
-          Leaving: "leaving" === FU
+      }, Pe.key);
+      return "FortsPlate" === Ne ? (0, ae.jsx)("div", {
+        className: Le()("FortsPlateWrap", {
+          Leaving: "leaving" === qe
         }),
-        children: uU
-      }, jU.key) : uU
+        children: xe
+      }, Pe.key) : xe
     }
-    var Ij = eU(66576),
-      Gj = eU(66822);
-    const hj = {
+    var nP = Ne(66031),
+      UP = Ne(66257);
+    const wP = {
       frozenFriend: 0,
       crate: 1,
       present: 2
     };
-    class Vj {
-      constructor(UU, jU, eU) {
-        this.api = UU, this.localPlayerId = jU, this.store = eU, this.markers = new Map, this.rings = new Map, this.refs = new Map, this.ringRefs = new Map, this.thaw = new Map, this.arrow = null, this.root = null, this.shownSelfFrozen = !1, this.bar = null, this.barShownPct = -1, this.barSeconds = "", this.shownArrowDeg = NaN, this.viewport = {
+    class EP {
+      constructor(ee, Pe, Ne) {
+        this.api = ee, this.localPlayerId = Pe, this.store = Ne, this.markers = new Map, this.rings = new Map, this.refs = new Map, this.ringRefs = new Map, this.thaw = new Map, this.arrow = null, this.root = null, this.shownSelfFrozen = !1, this.bar = null, this.barShownPct = -1, this.barSeconds = "", this.shownArrowDeg = NaN, this.viewport = {
           width: window.innerWidth,
           height: window.innerHeight
-        }, this.target = [0, 0, 0], this.shownMarkers = null, this.shownCount = 0, this.shownFlags = new Map, this.topBarBottom = 0, this.rootFontPx = yj(), this.touch = window.matchMedia("(pointer: coarse)").matches, this.bindThawBar = UU => {
-          this.bar = UU ? {
-            root: UU,
-            fill: UU.querySelector(".FortsThawBarFill"),
-            seconds: UU.querySelector(".FortsThawBarSeconds")
+        }, this.target = [0, 0, 0], this.shownMarkers = null, this.shownCount = 0, this.shownFlags = new Map, this.topBarBottom = 0, this.rootFontPx = TP(), this.touch = window.matchMedia("(pointer: coarse)").matches, this.bindThawBar = ee => {
+          this.bar = ee ? {
+            root: ee,
+            fill: ee.querySelector(".FortsThawBarFill"),
+            seconds: ee.querySelector(".FortsThawBarSeconds")
           } : null, this.barShownPct = -1
-        }, this.bindRoot = UU => {
-          this.root = UU, this.shownSelfFrozen = !1
-        }, this.bindArrow = UU => {
-          this.arrow = UU, this.shownArrowDeg = NaN
-        }, this.shownMarkerEls = new Map, this.shownEdgeDeg = new Map, this.edgePlaced = [], this.screenPlaced = [], this.nD = () => {
+        }, this.bindRoot = ee => {
+          this.root = ee, this.shownSelfFrozen = !1
+        }, this.bindArrow = ee => {
+          this.arrow = ee, this.shownArrowDeg = NaN
+        }, this.shownMarkerEls = new Map, this.shownEdgeDeg = new Map, this.edgePlaced = [], this.screenPlaced = [], this.cX = () => {
           this.viewport = {
             width: window.innerWidth,
             height: window.innerHeight
-          }, this.rootFontPx = yj()
-        }, window.addEventListener("resize", this.nD)
+          }, this.rootFontPx = TP()
+        }, window.addEventListener("resize", this.cX)
       }
-      bindMarker(UU) {
-        let jU = this.refs.get(UU);
-        return jU || (jU = jU => {
-          this.shownFlags.delete(UU), this.shownEdgeDeg.delete(UU), jU ? this.markers.set(UU, {
-            marker: jU,
-            meter: jU.querySelector(".FortsThawMeterFill"),
-            seconds: jU.querySelector(".FortsThawSeconds")
-          }) : this.markers.delete(UU)
-        }, this.refs.set(UU, jU)), jU
+      bindMarker(ee) {
+        let Pe = this.refs.get(ee);
+        return Pe || (Pe = Pe => {
+          this.shownFlags.delete(ee), this.shownEdgeDeg.delete(ee), Pe ? this.markers.set(ee, {
+            marker: Pe,
+            meter: Pe.querySelector(".FortsThawMeterFill"),
+            seconds: Pe.querySelector(".FortsThawSeconds")
+          }) : this.markers.delete(ee)
+        }, this.refs.set(ee, Pe)), Pe
       }
-      bindRing(UU) {
-        let jU = this.ringRefs.get(UU);
-        return jU || (jU = jU => {
-          jU ? this.rings.set(UU, {
-            group: jU,
-            paths: [...jU.querySelectorAll("path")]
-          }) : this.rings.delete(UU)
-        }, this.ringRefs.set(UU, jU)), jU
+      bindRing(ee) {
+        let Pe = this.ringRefs.get(ee);
+        return Pe || (Pe = Pe => {
+          Pe ? this.rings.set(ee, {
+            group: Pe,
+            paths: [...Pe.querySelectorAll("path")]
+          }) : this.rings.delete(ee)
+        }, this.ringRefs.set(ee, Pe)), Pe
       }
-      setTopBarBottom(UU) {
-        this.topBarBottom = UU
+      setTopBarBottom(ee) {
+        this.topBarBottom = ee
       }
       refreshRootFont() {
-        this.rootFontPx = yj()
+        this.rootFontPx = TP()
       }
-      frame(UU) {
-        const jU = (50 - UU.screenBandPct.y) / 100 * this.viewport.height,
-          eU = {
+      frame(ee) {
+        const Pe = (50 - ee.screenBandPct.y) / 100 * this.viewport.height,
+          Ne = {
             x: 30,
             top: Math.max(30, this.topBarBottom + 22),
-            bottom: 22 + jU
+            bottom: 22 + Pe
           },
-          nU = this.api.checkValid(this.localPlayerId) ? this.api.jR(this.localPlayerId) : null,
-          FU = performance.now(),
-          pU = this.store.self.frozenEndsAt > FU;
-        this.root && pU !== this.shownSelfFrozen && (this.shownSelfFrozen = pU, this.root.classList.toggle("SelfFrozen", pU)), this.shownMarkers !== this.store.markers && (this.shownMarkers = this.store.markers, this.keepThawFor(this.store.markers.filter((UU => {
-          let [jU] = UU;
-          return "frozenFriend" === jU
+          Me = this.api.checkValid(this.localPlayerId) ? this.api.oV(this.localPlayerId) : null,
+          qe = performance.now(),
+          Ye = this.store.self.frozenEndsAt > qe;
+        this.root && Ye !== this.shownSelfFrozen && (this.shownSelfFrozen = Ye, this.root.classList.toggle("SelfFrozen", Ye)), this.shownMarkers !== this.store.markers && (this.shownMarkers = this.store.markers, this.keepThawFor(this.store.markers.filter((ee => {
+          let [Pe] = ee;
+          return "frozenFriend" === Pe
         })).length));
-        let KU = -1;
+        let te = -1;
         this.edgePlaced.length = 0, this.screenPlaced.length = 0;
-        const TU = (this.touch ? 3 : 2.5) * this.rootFontPx,
-          wU = this.store.markers.map(((UU, jU) => jU)).sort(((UU, jU) => {
-            var eU, nU;
-            return (null !== (eU = hj[this.store.markers[UU][0]]) && void 0 !== eU ? eU : 9) - (null !== (nU = hj[this.store.markers[jU][0]]) && void 0 !== nU ? nU : 9)
+        const le = (this.touch ? 3 : 2.5) * this.rootFontPx,
+          se = this.store.markers.map(((ee, Pe) => Pe)).sort(((ee, Pe) => {
+            var Ne, Me;
+            return (null !== (Ne = wP[this.store.markers[ee][0]]) && void 0 !== Ne ? Ne : 9) - (null !== (Me = wP[this.store.markers[Pe][0]]) && void 0 !== Me ? Me : 9)
           }));
-        for (const qU of wU) {
-          const [jU, wU, uU, AU, lU, JU] = this.store.markers[qU], WU = this.markers.get(qU);
-          if (!WU) continue;
-          this.target[0] = wU, this.target[1] = uU + 3.3, this.target[2] = AU;
-          const aU = UU.projectWorldPosToViewport(this.target),
-            zU = null !== aU && void 0 !== aU ? aU : UU.projectWorldPosToScreenPos(this.target),
-            fU = (0, Gj.b)({
-              x: zU.x,
-              y: zU.y,
-              text: aU
-            }, eU, this.viewport),
-            tU = !aU || fU.x !== zU.x || fU.y !== zU.y;
-          if (tU && this.touch && fU.y > 55 && (fU.x = Math.min(fU.x, 78)), tU) {
-            this.spreadOnEdge(fU);
-            const UU = Math.round(180 * Math.atan2((fU.y - 50) / 100 * this.viewport.height, (fU.x - 50) / 100 * this.viewport.width) / Math.PI / 5);
-            this.shownEdgeDeg.get(qU) !== UU && (this.shownEdgeDeg.set(qU, UU), WU.marker.style.setProperty("--edgeDeg", 5 * UU + "deg"))
+        for (const Qe of se) {
+          const [Pe, se, xe, Re, Le, me] = this.store.markers[Qe], he = this.markers.get(Qe);
+          if (!he) continue;
+          this.target[0] = se, this.target[1] = xe + 3.3, this.target[2] = Re;
+          const ue = ee.projectWorldPosToViewport(this.target),
+            He = null !== ue && void 0 !== ue ? ue : ee.projectWorldPosToScreenPos(this.target),
+            Xe = (0, UP.b)({
+              x: He.x,
+              y: He.y,
+              text: ue
+            }, Ne, this.viewport),
+            de = !ue || Xe.x !== He.x || Xe.y !== He.y;
+          if (de && this.touch && Xe.y > 55 && (Xe.x = Math.min(Xe.x, 78)), de) {
+            this.spreadOnEdge(Xe);
+            const ee = Math.round(180 * Math.atan2((Xe.y - 50) / 100 * this.viewport.height, (Xe.x - 50) / 100 * this.viewport.width) / Math.PI / 5);
+            this.shownEdgeDeg.get(Qe) !== ee && (this.shownEdgeDeg.set(Qe, ee), he.marker.style.setProperty("--edgeDeg", 5 * ee + "deg"))
           }
-          tU || this.spreadOnScreen(fU);
-          const HU = !tU && Math.hypot((fU.x - 50) / 100 * this.viewport.width, (fU.y - 50) / 100 * this.viewport.height) < TU;
-          if (this.showFlags(qU, WU.marker, tU, HU), (0, Ij.d)(WU.marker, Math.round(100 * fU.x) / 100, Math.round(100 * fU.y) / 100), "frozenFriend" === jU) {
-            const jU = nU && !pU ? Math.hypot(nU[0] - wU, nU[2] - AU) : 1 / 0,
-              eU = this.runThaw(qU, WU, jU <= OU, lU, JU, FU);
-            jU <= OU && (KU = Math.max(KU, eU)), this.drawRing(qU, UU, wU, uU, AU, jU)
+          de || this.spreadOnScreen(Xe);
+          const Ve = !de && Math.hypot((Xe.x - 50) / 100 * this.viewport.width, (Xe.y - 50) / 100 * this.viewport.height) < le;
+          if (this.showFlags(Qe, he.marker, de, Ve), (0, nP.d)(he.marker, Math.round(100 * Xe.x) / 100, Math.round(100 * Xe.y) / 100), "frozenFriend" === Pe) {
+            const Pe = Me && !Ye ? Math.hypot(Me[0] - se, Me[2] - Re) : 1 / 0,
+              Ne = this.runThaw(Qe, he, Pe <= ye, Le, me, qe);
+            Pe <= ye && (te = Math.max(te, Ne)), this.drawRing(Qe, ee, se, xe, Re, Pe)
           }
         }
-        this.showBar(KU), this.turnArrow(UU.cameraHeading)
+        this.showBar(te), this.turnArrow(ee.cameraHeading)
       }
       dispose() {
-        window.removeEventListener("resize", this.nD), this.markers.clear(), this.rings.clear(), this.refs.clear(), this.ringRefs.clear(), this.thaw.clear(), this.shownFlags.clear(), this.shownMarkerEls.clear(), this.shownEdgeDeg.clear(), this.arrow = null, this.root = null, this.bar = null
+        window.removeEventListener("resize", this.cX), this.markers.clear(), this.rings.clear(), this.refs.clear(), this.ringRefs.clear(), this.thaw.clear(), this.shownFlags.clear(), this.shownMarkerEls.clear(), this.shownEdgeDeg.clear(), this.arrow = null, this.root = null, this.bar = null
       }
-      runThaw(UU, jU, eU, nU, FU, OU) {
-        let KU = this.thaw.get(UU);
-        KU || (KU = {
+      runThaw(ee, Pe, Ne, Me, qe, ye) {
+        let te = this.thaw.get(ee);
+        te || (te = {
           shownPct: 0,
           enteredAt: 0,
           inRange: !1,
           seconds: ""
-        }, this.thaw.set(UU, KU)), eU && !KU.inRange && (KU.enteredAt = OU);
-        let TU = 0;
-        var wU;
-        (FU && (TU = nU + (OU - this.store.markersAt) / pU * 100), eU && (TU = Math.max(TU, (OU - KU.enteredAt) / pU * 100)), TU = eU || FU ? Math.min(100, Math.max(TU, KU.shownPct)) : 0, eU !== KU.inRange && (KU.inRange = eU, jU.marker.classList.toggle("InRange", eU)), Math.round(TU) !== Math.round(KU.shownPct)) && (null === (wU = jU.meter) || void 0 === wU || wU.style.setProperty("stroke-dashoffset", String(100 - Math.round(TU))));
-        KU.shownPct = TU;
-        const qU = ij(TU);
-        return jU.seconds && qU !== KU.seconds && (KU.seconds = qU, jU.seconds.textContent = qU), TU
+        }, this.thaw.set(ee, te)), Ne && !te.inRange && (te.enteredAt = ye);
+        let le = 0;
+        var se;
+        (qe && (le = Me + (ye - this.store.markersAt) / Ye * 100), Ne && (le = Math.max(le, (ye - te.enteredAt) / Ye * 100)), le = Ne || qe ? Math.min(100, Math.max(le, te.shownPct)) : 0, Ne !== te.inRange && (te.inRange = Ne, Pe.marker.classList.toggle("InRange", Ne)), Math.round(le) !== Math.round(te.shownPct)) && (null === (se = Pe.meter) || void 0 === se || se.style.setProperty("stroke-dashoffset", String(100 - Math.round(le))));
+        te.shownPct = le;
+        const Qe = oP(le);
+        return Pe.seconds && Qe !== te.seconds && (te.seconds = Qe, Pe.seconds.textContent = Qe), le
       }
-      showFlags(UU, jU, eU, nU) {
-        const FU = (eU ? 1 : 0) | (nU ? 2 : 0);
-        this.shownFlags.get(UU) === FU && this.shownMarkerEls.get(UU) === jU || (this.shownFlags.set(UU, FU), this.shownMarkerEls.set(UU, jU), jU.classList.toggle("AtEdge", eU), jU.classList.toggle("NearCentre", nU))
+      showFlags(ee, Pe, Ne, Me) {
+        const qe = (Ne ? 1 : 0) | (Me ? 2 : 0);
+        this.shownFlags.get(ee) === qe && this.shownMarkerEls.get(ee) === Pe || (this.shownFlags.set(ee, qe), this.shownMarkerEls.set(ee, Pe), Pe.classList.toggle("AtEdge", Ne), Pe.classList.toggle("NearCentre", Me))
       }
-      spreadOnScreen(UU) {
+      spreadOnScreen(ee) {
         const {
-          width: jU,
-          height: eU
+          width: Pe,
+          height: Ne
         } = this.viewport;
-        for (let nU = 0; nU < 4; nU++) {
-          const nU = this.screenPlaced.find((nU => Math.hypot((nU.x - UU.x) / 100 * jU, (nU.y - UU.y) / 100 * eU) < 52));
-          if (!nU) break;
-          const FU = UU.x >= nU.x ? 1 : -1;
-          UU.x = Math.max(2, Math.min(98, nU.x + FU * (60 / jU) * 100))
+        for (let Me = 0; Me < 4; Me++) {
+          const Me = this.screenPlaced.find((Me => Math.hypot((Me.x - ee.x) / 100 * Pe, (Me.y - ee.y) / 100 * Ne) < 52));
+          if (!Me) break;
+          const qe = ee.x >= Me.x ? 1 : -1;
+          ee.x = Math.max(2, Math.min(98, Me.x + qe * (60 / Pe) * 100))
         }
         this.screenPlaced.push({
-          x: UU.x,
-          y: UU.y
+          x: ee.x,
+          y: ee.y
         })
       }
-      spreadOnEdge(UU) {
+      spreadOnEdge(ee) {
         const {
-          width: jU,
-          height: eU
-        } = this.viewport, nU = Math.abs(UU.x - 50) / 100 >= Math.abs(UU.y - 50) / 100 - .001 && (UU.x < 10 || UU.x > 90);
-        for (let FU = 0; FU < 6; FU++) {
-          if (!this.edgePlaced.some((nU => Math.hypot((nU.x - UU.x) / 100 * jU, (nU.y - UU.y) / 100 * eU) < 48))) break;
-          nU ? UU.y = Math.min(90, UU.y + 48 / eU * 100) : UU.x = Math.min(90, UU.x + 48 / jU * 100)
+          width: Pe,
+          height: Ne
+        } = this.viewport, Me = Math.abs(ee.x - 50) / 100 >= Math.abs(ee.y - 50) / 100 - .001 && (ee.x < 10 || ee.x > 90);
+        for (let qe = 0; qe < 6; qe++) {
+          if (!this.edgePlaced.some((Me => Math.hypot((Me.x - ee.x) / 100 * Pe, (Me.y - ee.y) / 100 * Ne) < 48))) break;
+          Me ? ee.y = Math.min(90, ee.y + 48 / Ne * 100) : ee.x = Math.min(90, ee.x + 48 / Pe * 100)
         }
         this.edgePlaced.push({
-          x: UU.x,
-          y: UU.y
+          x: ee.x,
+          y: ee.y
         })
       }
-      showBar(UU) {
-        var jU;
+      showBar(ee) {
+        var Pe;
         if (!this.bar) return;
-        const eU = Math.round(UU);
-        if (eU === this.barShownPct) return;
-        const nU = eU >= 0;
-        if (nU !== this.barShownPct >= 0 && this.bar.root.classList.toggle("Shown", nU), this.barShownPct = eU, eU < 0) return;
-        null === (jU = this.bar.fill) || void 0 === jU || jU.style.setProperty("transform", `scaleX(${eU/100})`);
-        const FU = ij(UU);
-        this.bar.seconds && FU !== this.barSeconds && (this.barSeconds = FU, this.bar.seconds.textContent = FU)
+        const Ne = Math.round(ee);
+        if (Ne === this.barShownPct) return;
+        const Me = Ne >= 0;
+        if (Me !== this.barShownPct >= 0 && this.bar.root.classList.toggle("Shown", Me), this.barShownPct = Ne, Ne < 0) return;
+        null === (Pe = this.bar.fill) || void 0 === Pe || Pe.style.setProperty("transform", `scaleX(${Ne/100})`);
+        const qe = oP(ee);
+        this.bar.seconds && qe !== this.barSeconds && (this.barSeconds = qe, this.bar.seconds.textContent = qe)
       }
-      keepThawFor(UU) {
-        UU !== this.shownCount && (this.shownCount = UU, this.thaw.clear())
+      keepThawFor(ee) {
+        ee !== this.shownCount && (this.shownCount = ee, this.thaw.clear())
       }
-      drawRing(UU, jU, eU, nU, FU, pU) {
-        var KU;
-        const TU = this.rings.get(UU);
-        if (!TU) return;
-        const wU = pU <= OU;
-        TU.group.classList.contains("InRange") !== wU && TU.group.classList.toggle("InRange", wU);
-        let qU = "";
-        if (pU <= 24) {
-          let UU = !1;
-          for (let pU = 0; pU <= 40; pU++) {
-            const KU = pU / 40 * Math.PI * 2;
-            this.target[0] = eU + Math.cos(KU) * OU, this.target[1] = nU + .06, this.target[2] = FU + Math.sin(KU) * OU;
-            const TU = jU.projectWorldPosToViewport(this.target);
-            TU ? (qU += `${UU?"L":"M"}${TU.x.toFixed(2)} ${TU.y.toFixed(2)}`, UU = !0) : UU = !1
+      drawRing(ee, Pe, Ne, Me, qe, Ye) {
+        var te;
+        const le = this.rings.get(ee);
+        if (!le) return;
+        const se = Ye <= ye;
+        le.group.classList.contains("InRange") !== se && le.group.classList.toggle("InRange", se);
+        let Qe = "";
+        if (Ye <= 24) {
+          let ee = !1;
+          for (let Ye = 0; Ye <= 40; Ye++) {
+            const te = Ye / 40 * Math.PI * 2;
+            this.target[0] = Ne + Math.cos(te) * ye, this.target[1] = Me + .06, this.target[2] = qe + Math.sin(te) * ye;
+            const le = Pe.projectWorldPosToViewport(this.target);
+            le ? (Qe += `${ee?"L":"M"}${le.x.toFixed(2)} ${le.y.toFixed(2)}`, ee = !0) : ee = !1
           }
         }
-        if ((null === (KU = TU.paths[0]) || void 0 === KU ? void 0 : KU.getAttribute("d")) !== qU)
-          for (const OU of TU.paths) OU.setAttribute("d", qU)
+        if ((null === (te = le.paths[0]) || void 0 === te ? void 0 : te.getAttribute("d")) !== Qe)
+          for (const ye of le.paths) ye.setAttribute("d", Qe)
       }
-      turnArrow(UU) {
-        const [jU, eU, nU] = this.store.frozenBy;
-        if (!this.arrow || !jU || !this.api.checkValid(this.localPlayerId)) return;
-        const FU = this.api.jR(this.localPlayerId),
-          OU = Math.round(180 * (Math.atan2(eU - FU[0], nU - FU[2]) - UU) / Math.PI);
-        OU !== this.shownArrowDeg && (this.shownArrowDeg = OU, this.arrow.style.transform = `rotate(${OU}deg)`)
+      turnArrow(ee) {
+        const [Pe, Ne, Me] = this.store.frozenBy;
+        if (!this.arrow || !Pe || !this.api.checkValid(this.localPlayerId)) return;
+        const qe = this.api.oV(this.localPlayerId),
+          ye = Math.round(180 * (Math.atan2(Ne - qe[0], Me - qe[2]) - ee) / Math.PI);
+        ye !== this.shownArrowDeg && (this.shownArrowDeg = ye, this.arrow.style.transform = `rotate(${ye}deg)`)
       }
     }
-    const yj = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
-      ij = UU => `${Math.max(0,(100-UU)/100*1.5).toFixed(1)}s`;
-    var gj = eU(45912),
-      Qj = eU(39323);
-    const Cj = "FortsHudActive";
-    class mj {
-      constructor(UU, jU, eU) {
-        this.api = UU, this.localPlayerId = jU, this.store = eU, this.element = null, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null, this.timers = new Map, this.firedAt = Number.NEGATIVE_INFINITY, this.readyAt = 0, this.fireMs = 1, this.tap = {
+    const TP = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
+      oP = ee => `${Math.max(0,(100-ee)/100*1.5).toFixed(1)}s`;
+    var gP = Ne(45398),
+      GP = Ne(38843);
+    const rP = "FortsHudActive";
+    class BP {
+      constructor(ee, Pe, Ne) {
+        this.api = ee, this.localPlayerId = Pe, this.store = Ne, this.element = null, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null, this.timers = new Map, this.firedAt = Number.NEGATIVE_INFINITY, this.readyAt = 0, this.fireMs = 1, this.tap = {
           x: 0,
           y: 0,
           at: Number.NEGATIVE_INFINITY
-        }, this.tapPlaced = !1, this.tapShownUntil = 0, this.barToken = void 0, this.bindElement = UU => {
-          this.element = UU, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null
-        }, this.onBar = UU => {
+        }, this.tapPlaced = !1, this.tapShownUntil = 0, this.barToken = void 0, this.bindElement = ee => {
+          this.element = ee, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null
+        }, this.onBar = ee => {
           let {
-            duration: jU
-          } = UU;
-          if (!(jU >= 300) || !this.holdsLauncher()) return;
-          const eU = performance.now();
-          this.firedAt = eU, this.readyAt = eU + jU, this.fireMs = jU
-        }, this.onTouchEnd = UU => {
-          const jU = UU.changedTouches[0];
-          jU && UU.target instanceof HTMLCanvasElement && (this.tap = {
-            x: jU.clientX,
-            y: jU.clientY,
+            duration: Pe
+          } = ee;
+          if (!(Pe >= 300) || !this.holdsLauncher()) return;
+          const Ne = performance.now();
+          this.firedAt = Ne, this.readyAt = Ne + Pe, this.fireMs = Pe
+        }, this.onTouchEnd = ee => {
+          const Pe = ee.changedTouches[0];
+          Pe && ee.target instanceof HTMLCanvasElement && (this.tap = {
+            x: Pe.clientX,
+            y: Pe.clientY,
             at: performance.now()
           })
-        }, document.body.classList.add(Cj), this.barToken = HU.m.subscribe("middleScreenBarInitiate", this.onBar), document.addEventListener("touchend", this.onTouchEnd, {
+        }, document.body.classList.add(rP), this.barToken = Ve.l.subscribe("middleScreenBarInitiate", this.onBar), document.addEventListener("touchend", this.onTouchEnd, {
           capture: !0,
           passive: !0
         })
       }
       frame() {
-        const UU = this.element;
-        if (!UU) return;
-        const jU = performance.now(),
-          eU = this.store.self.frozenEndsAt > jU,
-          nU = Math.max(0, this.readyAt - jU),
-          FU = Math.round(48 * (1 - Math.min(1, nU / this.fireMs))) / 48;
-        FU !== this.shownFill && (this.shownFill = FU, UU.style.setProperty("--fortsReload", String(FU)));
-        const OU = 0 === nU;
-        OU !== this.shownReady && (OU && !1 === this.shownReady && !eU && this.api.playSound(this.localPlayerId, "pickUp", .45, 1.6), this.shownReady = OU, UU.classList.toggle("Ready", OU)), eU !== this.shownFrozen && (this.shownFrozen = eU, UU.classList.toggle("Frozen", eU));
-        const pU = (0, Qj.d)();
-        pU !== this.shownTapAim && (this.shownTapAim = pU, UU.classList.toggle("TapAim", pU)), OU || (this.tapShownUntil = Math.max(this.tapShownUntil, this.readyAt + 400));
-        const KU = pU && this.tapPlaced && jU < this.tapShownUntil;
-        KU !== this.shownTapVisible && (this.shownTapVisible = KU, UU.classList.toggle("TapShown", KU))
+        const ee = this.element;
+        if (!ee) return;
+        const Pe = performance.now(),
+          Ne = this.store.self.frozenEndsAt > Pe,
+          Me = Math.max(0, this.readyAt - Pe),
+          qe = Math.round(48 * (1 - Math.min(1, Me / this.fireMs))) / 48;
+        qe !== this.shownFill && (this.shownFill = qe, ee.style.setProperty("--fortsReload", String(qe)));
+        const ye = 0 === Me;
+        ye !== this.shownReady && (ye && !1 === this.shownReady && !Ne && this.api.playSound(this.localPlayerId, "pickUp", .45, 1.6), this.shownReady = ye, ee.classList.toggle("Ready", ye)), Ne !== this.shownFrozen && (this.shownFrozen = Ne, ee.classList.toggle("Frozen", Ne));
+        const Ye = (0, GP.d)();
+        Ye !== this.shownTapAim && (this.shownTapAim = Ye, ee.classList.toggle("TapAim", Ye)), ye || (this.tapShownUntil = Math.max(this.tapShownUntil, this.readyAt + 400));
+        const te = Ye && this.tapPlaced && Pe < this.tapShownUntil;
+        te !== this.shownTapVisible && (this.shownTapVisible = te, ee.classList.toggle("TapShown", te))
       }
       hit() {
         this.flash("Chip", 250), this.flash("Hit", 450)
       }
       clicked() {
-        const UU = performance.now();
-        if (!(this.store.self.frozenEndsAt > UU) && this.holdsLauncher()) {
-          if ((0, Qj.d)()) {
-            if (UU - this.tap.at > 150) return;
+        const ee = performance.now();
+        if (!(this.store.self.frozenEndsAt > ee) && this.holdsLauncher()) {
+          if ((0, GP.d)()) {
+            if (ee - this.tap.at > 150) return;
             this.placeAtTap()
           }
-          UU >= this.readyAt - gj.e || UU - this.firedAt < 100 || (this.flash("Denied", 300), this.api.playSound(this.localPlayerId, "step_snow1", .5, .7))
+          ee >= this.readyAt - gP.d || ee - this.firedAt < 100 || (this.flash("Denied", 300), this.api.playSound(this.localPlayerId, "step_snow1", .5, .7))
         }
       }
       dispose() {
-        for (const UU of this.timers.values()) window.clearTimeout(UU);
-        HU.m.unsubscribe(this.barToken), document.removeEventListener("touchend", this.onTouchEnd, {
+        for (const ee of this.timers.values()) window.clearTimeout(ee);
+        Ve.l.unsubscribe(this.barToken), document.removeEventListener("touchend", this.onTouchEnd, {
           capture: !0
-        }), document.body.classList.remove(Cj), this.element = null
+        }), document.body.classList.remove(rP), this.element = null
       }
       holdsLauncher() {
-        var UU;
-        return "Snowball Launcher" === (null === (UU = this.api.yV(this.localPlayerId)) || void 0 === UU ? void 0 : UU.name)
+        var ee;
+        return "Snowball Launcher" === (null === (ee = this.api.yE(this.localPlayerId)) || void 0 === ee ? void 0 : ee.name)
       }
       placeAtTap() {
-        const UU = this.element;
-        UU && (this.tapPlaced = !0, UU.style.setProperty("--fortsTapX", `${this.tap.x}px`), UU.style.setProperty("--fortsTapY", `${this.tap.y}px`))
+        const ee = this.element;
+        ee && (this.tapPlaced = !0, ee.style.setProperty("--fortsTapX", `${this.tap.x}px`), ee.style.setProperty("--fortsTapY", `${this.tap.y}px`))
       }
-      flash(UU, jU) {
-        const eU = this.element;
-        eU && (this.tapShownUntil = Math.max(this.tapShownUntil, performance.now() + jU), eU.classList.remove(UU), eU.offsetWidth, eU.classList.add(UU), window.clearTimeout(this.timers.get(UU)), this.timers.set(UU, window.setTimeout((() => {
-          eU.classList.remove(UU)
-        }), jU)))
+      flash(ee, Pe) {
+        const Ne = this.element;
+        Ne && (this.tapShownUntil = Math.max(this.tapShownUntil, performance.now() + Pe), Ne.classList.remove(ee), Ne.offsetWidth, Ne.classList.add(ee), window.clearTimeout(this.timers.get(ee)), this.timers.set(ee, window.setTimeout((() => {
+          Ne.classList.remove(ee)
+        }), Pe)))
       }
     }
-    class kj {
-      constructor(UU) {
-        this.api = UU, this.root = document.createElement("div"), this.splats = [], this.target = [0, 0, 0], this.root.className = "FortsSplats", document.body.append(this.root)
+    class CP {
+      constructor(ee) {
+        this.api = ee, this.root = document.createElement("div"), this.splats = [], this.target = [0, 0, 0], this.root.className = "FortsSplats", document.body.append(this.root)
       }
-      add(UU, jU) {
-        const eU = document.createElement("div");
-        eU.className = "FortsSplat Froze", eU.hidden = !0;
-        for (let FU = 0; FU < 8; FU++) {
-          const UU = document.createElement("i");
-          UU.style.rotate = 45 * FU + "deg", eU.append(UU)
+      add(ee, Pe) {
+        const Ne = document.createElement("div");
+        Ne.className = "FortsSplat Froze", Ne.hidden = !0;
+        for (let qe = 0; qe < 8; qe++) {
+          const ee = document.createElement("i");
+          ee.style.rotate = 45 * qe + "deg", Ne.append(ee)
         }
-        const nU = document.createElement("b");
-        nU.textContent = "FROZEN!", eU.append(nU), this.root.append(eU), this.splats.push({
-          element: eU,
-          victimId: UU,
-          feet: jU,
+        const Me = document.createElement("b");
+        Me.textContent = "FROZEN!", Ne.append(Me), this.root.append(Ne), this.splats.push({
+          element: Ne,
+          victimId: ee,
+          feet: Pe,
           until: performance.now() + 800
         })
       }
-      frame(UU) {
+      frame(ee) {
         if (0 === this.splats.length) return;
-        const jU = performance.now();
-        this.splats = this.splats.filter((eU => {
-          var nU;
-          if (jU >= eU.until) return eU.element.remove(), !1;
-          const FU = null !== (nU = this.api.getPositionView(eU.victimId)) && void 0 !== nU ? nU : eU.feet;
-          this.target[0] = FU[0], this.target[1] = FU[1] + 1.1, this.target[2] = FU[2];
-          const OU = UU.projectWorldPosToViewport(this.target);
-          return (0, Ij.h)(eU.element, !OU), OU && (0, Ij.d)(eU.element, OU.x, OU.y), !0
+        const Pe = performance.now();
+        this.splats = this.splats.filter((Ne => {
+          var Me;
+          if (Pe >= Ne.until) return Ne.element.remove(), !1;
+          const qe = null !== (Me = this.api.getPositionView(Ne.victimId)) && void 0 !== Me ? Me : Ne.feet;
+          this.target[0] = qe[0], this.target[1] = qe[1] + 1.1, this.target[2] = qe[2];
+          const ye = ee.projectWorldPosToViewport(this.target);
+          return (0, nP.h)(Ne.element, !ye), ye && (0, nP.d)(Ne.element, ye.x, ye.y), !0
         }))
       }
       dispose() {
         this.root.remove(), this.splats = []
       }
     }
-    const sj = {
-      ...uU.e,
+    const fP = {
+      ...xe.g,
       desktop: {
         capacity: 1400,
         perS: 120
@@ -2229,236 +2229,236 @@ export const modules = {
       },
       roofThickness: 1
     };
-    const bj = function(UU, jU, eU, nU) {
+    const IP = function(ee, Pe, Ne, Me) {
       let {
-        localPlayerId: FU
-      } = nU;
-      const OU = new QU;
-      let pU = null,
-        KU = null,
-        uU = null,
-        AU = null,
-        lU = null;
+        localPlayerId: qe
+      } = Me;
+      const ye = new Ge;
+      let Ye = null,
+        te = null,
+        xe = null,
+        Re = null,
+        Le = null;
       return {
-        onCreate: UU => {
-          pU = new mj(UU, FU, OU), KU = new Vj(UU, FU, OU), uU = new kj(UU), AU = new qU.b(UU, sj), lU = (0, wU.K)((0, TU.createElement)(Nj, {
-            store: OU,
-            reticle: pU,
-            markers: KU
+        onCreate: ee => {
+          Ye = new BP(ee, qe, ye), te = new EP(ee, qe, ye), xe = new CP(ee), Re = new Qe.e(ee, fP), Le = (0, se.P)((0, le.createElement)(zP, {
+            store: ye,
+            reticle: Ye,
+            markers: te
           }))
         },
         onClose: () => {
-          var UU, jU, eU, nU, FU;
-          null === (UU = lU) || void 0 === UU || UU(), null === (jU = pU) || void 0 === jU || jU.dispose(), pU = null, null === (eU = KU) || void 0 === eU || eU.dispose(), KU = null, null === (nU = uU) || void 0 === nU || nU.dispose(), uU = null, null === (FU = AU) || void 0 === FU || FU.dispose(), AU = null, OU.dispose()
+          var ee, Pe, Ne, Me, qe;
+          null === (ee = Le) || void 0 === ee || ee(), null === (Pe = Ye) || void 0 === Pe || Pe.dispose(), Ye = null, null === (Ne = te) || void 0 === Ne || Ne.dispose(), te = null, null === (Me = xe) || void 0 === Me || Me.dispose(), xe = null, null === (qe = Re) || void 0 === qe || qe.dispose(), Re = null, ye.dispose()
         },
-        onAfterRender: (UU, jU) => {
-          var eU, nU, FU, TU;
-          null === (eU = pU) || void 0 === eU || eU.frame(), null === (nU = KU) || void 0 === nU || nU.frame(jU), null === (FU = uU) || void 0 === FU || FU.frame(jU), null === (TU = AU) || void 0 === TU || TU.onAfterRender(jU.cameraPosition, function(UU) {
-            const jU = UU.round.wire;
-            return "round" !== jU[0] ? 0 : "blizzard" === jU[5] || "suddenDeath" === jU[5] ? 1 : .25
-          }(OU))
+        onAfterRender: (ee, Pe) => {
+          var Ne, Me, qe, le;
+          null === (Ne = Ye) || void 0 === Ne || Ne.frame(), null === (Me = te) || void 0 === Me || Me.frame(Pe), null === (qe = xe) || void 0 === qe || qe.frame(Pe), null === (le = Re) || void 0 === le || le.onAfterRender(Pe.cameraPosition, function(ee) {
+            const Pe = ee.round.wire;
+            return "round" !== Pe[0] ? 0 : "blizzard" === Pe[5] || "suddenDeath" === Pe[5] ? 1 : .25
+          }(ye))
         },
-        onPlayerClick: UU => {
-          var jU;
-          UU === FU && (null === (jU = pU) || void 0 === jU || jU.clicked())
+        onPlayerClick: ee => {
+          var Pe;
+          ee === qe && (null === (Pe = Ye) || void 0 === Pe || Pe.clicked())
         },
-        onReceivedMessageFromServer: (UU, jU) => {
-          switch (UU) {
+        onReceivedMessageFromServer: (ee, Pe) => {
+          switch (ee) {
             case "fortsRound":
-              OU.receiveRound(jU);
+              ye.receiveRound(Pe);
               break;
             case "fortsSelf":
-              OU.receiveSelf(jU);
+              ye.receiveSelf(Pe);
               break;
             case "fortsToast":
-              OU.receiveToast(jU);
+              ye.receiveToast(Pe);
               break;
             case "fortsIntro":
-              OU.receiveIntro(jU);
+              ye.receiveIntro(Pe);
               break;
             case "fortsHit": {
-              var eU, nU;
-              const [UU, FU, OU, KU] = jU;
-              null === (eU = pU) || void 0 === eU || eU.hit(), null === (nU = uU) || void 0 === nU || nU.add(UU, [FU, OU, KU]);
+              var Ne, Me;
+              const [ee, qe, ye, te] = Pe;
+              null === (Ne = Ye) || void 0 === Ne || Ne.hit(), null === (Me = xe) || void 0 === Me || Me.add(ee, [qe, ye, te]);
               break
             }
             case "fortsFrozenBy":
-              OU.receiveFrozenBy(jU);
+              ye.receiveFrozenBy(Pe);
               break;
             case "fortsMarkers":
-              OU.receiveMarkers(jU);
+              ye.receiveMarkers(Pe);
               break;
             case "fortsBoard":
-              OU.receiveBoard(jU);
+              ye.receiveBoard(Pe);
               break;
             case "fortsItem":
-              OU.receiveItem(jU);
+              ye.receiveItem(Pe);
               break;
             case "fortsRoundEnd":
-              OU.receiveRoundEnd(jU)
+              ye.receiveRoundEnd(Pe)
           }
         }
       }
     }
   },
-  66381: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => nU,
-      g: () => OU
+  65841: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Me,
+      f: () => ye
     });
-    const nU = 1 / .6,
-      FU = {
+    const Me = 1 / .6,
+      qe = {
         kind: "smokePuff"
       };
-    class OU {
-      constructor(UU, jU, eU) {
-        this.style = UU, this.capacity = jU, this.half = eU, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+    class ye {
+      constructor(ee, Pe, Ne) {
+        this.style = ee, this.capacity = Pe, this.half = Ne, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
       }
-      emit(UU, jU, eU) {
-        var nU;
-        let FU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        if (eU === this.lastFrame) return !1;
-        if (this.lastFrame = eU, this.hidden) return !0;
+      emit(ee, Pe, Ne) {
+        var Me;
+        let qe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (Ne === this.lastFrame) return !1;
+        if (this.lastFrame = Ne, this.hidden) return !0;
         this.particles && !this.particles.isLive() && this.dispose();
-        const OU = null !== (nU = this.particles) && void 0 !== nU ? nU : this.make(UU, jU, eU);
-        return OU && (OU.moveTo(jU, this.half), OU.emit(FU)), !0
+        const ye = null !== (Me = this.particles) && void 0 !== Me ? Me : this.make(ee, Pe, Ne);
+        return ye && (ye.moveTo(Pe, this.half), ye.emit(qe)), !0
       }
-      make(UU, jU, eU) {
-        if (eU - this.failedFrame < this.retryFrames && eU >= this.failedFrame) return null;
-        const OU = UU.createParticles(function(UU, jU) {
-          var eU;
+      make(ee, Pe, Ne) {
+        if (Ne - this.failedFrame < this.retryFrames && Ne >= this.failedFrame) return null;
+        const ye = ee.createParticles(function(ee, Pe) {
+          var Ne;
           const [
-            [OU, pU, KU],
-            [TU, wU, qU]
-          ] = UU.colours, [uU, AU] = "number" === typeof UU.alpha ? [UU.alpha, UU.alpha] : UU.alpha, lU = {
-            minColor: [OU, pU, KU, uU],
-            maxColor: [TU, wU, qU, AU]
-          }, JU = [{
+            [ye, Ye, te],
+            [le, se, Qe]
+          ] = ee.colours, [xe, Re] = "number" === typeof ee.alpha ? [ee.alpha, ee.alpha] : ee.alpha, Le = {
+            minColor: [ye, Ye, te, xe],
+            maxColor: [le, se, Qe, Re]
+          }, me = [{
             timeFraction: 0,
-            ...lU
+            ...Le
           }];
-          return UU.hold && JU.push({
-            timeFraction: UU.hold,
-            ...lU
-          }), JU.push({
+          return ee.hold && me.push({
+            timeFraction: ee.hold,
+            ...Le
+          }), me.push({
             timeFraction: 1,
-            minColor: [OU, pU, KU, 0],
-            maxColor: [TU, wU, qU, 0]
+            minColor: [ye, Ye, te, 0],
+            maxColor: [le, se, Qe, 0]
           }), {
-            texture: null !== (eU = UU.texture) && void 0 !== eU ? eU : UU.soft ? FU : "square_particle",
-            capacity: jU,
-            minLifeTime: UU.life[0] / nU,
-            maxLifeTime: UU.life[1] / nU,
-            minEmitPower: UU.power[0] * nU,
-            maxEmitPower: UU.power[1] * nU,
-            minSize: UU.size[0],
-            maxSize: UU.size[1],
+            texture: null !== (Ne = ee.texture) && void 0 !== Ne ? Ne : ee.soft ? qe : "square_particle",
+            capacity: Pe,
+            minLifeTime: ee.life[0] / Me,
+            maxLifeTime: ee.life[1] / Me,
+            minEmitPower: ee.power[0] * Me,
+            maxEmitPower: ee.power[1] * Me,
+            minSize: ee.size[0],
+            maxSize: ee.size[1],
             emitRate: 0,
-            gravity: [0, UU.lift * nU * nU, 0],
-            dir1: [-UU.spread, 1, -UU.spread],
-            dir2: [UU.spread, 1, UU.spread],
-            colorGradients: JU,
-            blendMode: UU.blendMode
+            gravity: [0, ee.lift * Me * Me, 0],
+            dir1: [-ee.spread, 1, -ee.spread],
+            dir2: [ee.spread, 1, ee.spread],
+            colorGradients: me,
+            blendMode: ee.blendMode
           }
         }(this.style, this.capacity), {
-          pos: jU,
+          pos: Pe,
           half: this.half
         });
-        return OU.isLive() ? (this.retryFrames = 0, this.particles = OU, OU) : (OU.dispose(), this.failedFrame = eU, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+        return ye.isLive() ? (this.retryFrames = 0, this.particles = ye, ye) : (ye.dispose(), this.failedFrame = Ne, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
       hide() {
         this.hidden = !0, this.dispose()
       }
       dispose() {
-        var UU;
-        null === (UU = this.particles) || void 0 === UU || UU.stop(), this.particles = null, this.retryFrames = 0
+        var ee;
+        null === (ee = this.particles) || void 0 === ee || ee.stop(), this.particles = null, this.retryFrames = 0
       }
     }
   },
-  66919: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => FU
+  66346: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => qe
     });
-    var nU = eU(113);
-    class FU {
-      constructor(UU, jU) {
-        this.api = UU, this.style = jU, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, nU.isMobile)() ? jU.touch : jU.desktop;
+    var Me = Ne(99);
+    class qe {
+      constructor(ee, Pe) {
+        this.api = ee, this.style = Pe, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, Me.isMobile)() ? Pe.touch : Pe.desktop;
         const {
-          half: eU,
-          low: FU,
-          high: OU
-        } = jU.box;
-        this.boxHalfExtents = [eU, (OU - FU) / 2, eU]
+          half: Ne,
+          low: qe,
+          high: ye
+        } = Pe.box;
+        this.boxHalfExtents = [Ne, (ye - qe) / 2, Ne]
       }
-      onAfterRender(UU) {
-        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const eU = performance.now(),
-          nU = 0 === this.lastMs ? 0 : Math.min(eU - this.lastMs, 250) / 1e3;
-        this.lastMs = eU;
+      onAfterRender(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const Ne = performance.now(),
+          Me = 0 === this.lastMs ? 0 : Math.min(Ne - this.lastMs, 250) / 1e3;
+        this.lastMs = Ne;
         const {
-          half: FU,
-          low: OU,
-          high: pU
-        } = this.style.box, KU = Math.hypot(UU[0] - this.last[0], UU[1] - this.last[1], UU[2] - this.last[2]) > FU;
-        if (this.last[0] = UU[0], this.last[1] = UU[1], this.last[2] = UU[2], KU && this.dispose(), (KU || eU >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = eU + 250, this.roofed = this.hasRoof(UU)), !this.api.particlesEnabled()) return void this.dispose();
-        const TU = this.tier.perS * jU;
-        if (this.roofed || TU <= 0) return void(this.budget = 0);
-        const wU = this.at;
-        let qU;
-        wU[0] = UU[0], wU[1] = UU[1] + (OU + pU) / 2, wU[2] = UU[2], this.system ? (this.budget = Math.min(this.budget + TU * nU, TU / 4), qU = Math.floor(this.budget), this.budget -= qU) : (this.system = this.api.createParticles({
+          half: qe,
+          low: ye,
+          high: Ye
+        } = this.style.box, te = Math.hypot(ee[0] - this.last[0], ee[1] - this.last[1], ee[2] - this.last[2]) > qe;
+        if (this.last[0] = ee[0], this.last[1] = ee[1], this.last[2] = ee[2], te && this.dispose(), (te || Ne >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = Ne + 250, this.roofed = this.hasRoof(ee)), !this.api.particlesEnabled()) return void this.dispose();
+        const le = this.tier.perS * Pe;
+        if (this.roofed || le <= 0) return void(this.budget = 0);
+        const se = this.at;
+        let Qe;
+        se[0] = ee[0], se[1] = ee[1] + (ye + Ye) / 2, se[2] = ee[2], this.system ? (this.budget = Math.min(this.budget + le * Me, le / 4), Qe = Math.floor(this.budget), this.budget -= Qe) : (this.system = this.api.createParticles({
           ...this.style.particles,
           capacity: this.tier.capacity,
           emitRate: 0
         }, {
-          pos: wU,
+          pos: se,
           half: this.boxHalfExtents
-        }), qU = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), qU > 0 && (this.system.moveTo(wU, this.boxHalfExtents), this.system.emit(qU))
+        }), Qe = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), Qe > 0 && (this.system.moveTo(se, this.boxHalfExtents), this.system.emit(Qe))
       }
       isRoofed() {
         return this.roofed
       }
       dispose() {
-        var UU;
-        null === (UU = this.system) || void 0 === UU || UU.dispose(), this.system = null
+        var ee;
+        null === (ee = this.system) || void 0 === ee || ee.dispose(), this.system = null
       }
-      hasRoof(UU) {
-        let [jU, eU, nU] = UU;
-        const FU = Math.floor(jU),
-          OU = Math.floor(nU);
-        let pU = 0;
-        for (let KU = Math.floor(eU) + 1; KU <= Math.floor(eU) + this.style.box.high; KU++)
-          if (pU = this.api.isSolidToPlayerBlockId(this.api.getBlockId(FU, KU, OU)) ? pU + 1 : 0, pU >= this.style.roofThickness) return !0;
+      hasRoof(ee) {
+        let [Pe, Ne, Me] = ee;
+        const qe = Math.floor(Pe),
+          ye = Math.floor(Me);
+        let Ye = 0;
+        for (let te = Math.floor(Ne) + 1; te <= Math.floor(Ne) + this.style.box.high; te++)
+          if (Ye = this.api.isSolidToPlayerBlockId(this.api.getBlockId(qe, te, ye)) ? Ye + 1 : 0, Ye >= this.style.roofThickness) return !0;
         return !1
       }
     }
   },
-  66922: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => uU,
-      e: () => TU
+  66349: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => xe,
+      g: () => le
     });
-    var nU = eU(4005),
-      FU = eU(66381);
+    var Me = Ne(3955),
+      qe = Ne(65841);
 
-    function OU(UU, jU, eU, nU) {
-      let [FU, OU, pU] = UU;
+    function ye(ee, Pe, Ne, Me) {
+      let [qe, ye, Ye] = ee;
       return [{
         timeFraction: 0,
-        minColor: [FU, OU, pU, 0]
+        minColor: [qe, ye, Ye, 0]
       }, {
-        timeFraction: eU,
-        minColor: [FU, OU, pU, jU]
+        timeFraction: Ne,
+        minColor: [qe, ye, Ye, Pe]
       }, {
-        timeFraction: nU,
-        minColor: [FU, OU, pU, jU]
+        timeFraction: Me,
+        minColor: [qe, ye, Ye, Pe]
       }, {
         timeFraction: 1,
-        minColor: [FU, OU, pU, 0]
+        minColor: [qe, ye, Ye, 0]
       }]
     }
-    const pU = [8, 12],
-      KU = .3,
-      TU = {
+    const Ye = [8, 12],
+      te = .3,
+      le = {
         box: {
           half: 20,
           low: -2,
@@ -2476,24 +2476,24 @@ export const modules = {
           texture: {
             kind: "smokePuff"
           },
-          minLifeTime: pU[0] / FU.c,
-          maxLifeTime: pU[1] / FU.c,
-          minEmitPower: 1.1 * FU.c * .8,
-          maxEmitPower: 1.1 * FU.c * 1.2,
+          minLifeTime: Ye[0] / qe.e,
+          maxLifeTime: Ye[1] / qe.e,
+          minEmitPower: 1.1 * qe.e * .8,
+          maxEmitPower: 1.1 * qe.e * 1.2,
           minSize: .05,
           maxSize: .13,
           gravity: [0, 0, 0],
           dir1: [-.3, -1, -.3],
-          dir2: [KU, -1, KU],
-          colorGradients: OU([245, 250, 255], .9, .12, .85),
-          blendMode: nU.h.Standard
+          dir2: [te, -1, te],
+          colorGradients: ye([245, 250, 255], .9, .12, .85),
+          blendMode: Me.i.Standard
         },
         prefill: !0,
         roofThickness: 4
       },
-      wU = [.9, 1.2],
-      qU = [.04, .1],
-      uU = {
+      se = [.9, 1.2],
+      Qe = [.04, .1],
+      xe = {
         box: {
           half: 16,
           low: -2,
@@ -2509,127 +2509,127 @@ export const modules = {
         },
         particles: {
           texture: "square_particle",
-          minLifeTime: wU[0] / FU.c,
-          maxLifeTime: wU[1] / FU.c,
-          minEmitPower: 14 * FU.c * .9,
-          maxEmitPower: 14 * FU.c * 1.1,
+          minLifeTime: se[0] / qe.e,
+          maxLifeTime: se[1] / qe.e,
+          minEmitPower: 14 * qe.e * .9,
+          maxEmitPower: 14 * qe.e * 1.1,
           minSize: .04,
           maxSize: .07,
           gravity: [0, 0, 0],
-          dir1: [qU[0], -1, qU[0]],
-          dir2: [qU[1], -1, qU[1]],
-          colorGradients: OU([190, 210, 235], .6, .08, .9),
-          blendMode: nU.h.Standard
+          dir1: [Qe[0], -1, Qe[0]],
+          dir2: [Qe[1], -1, Qe[1]],
+          colorGradients: ye([190, 210, 235], .6, .08, .9),
+          blendMode: Me.i.Standard
         },
         prefill: !1,
         roofThickness: 1
       }
   },
-  66576: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => pU,
-      h: () => OU
+  66031: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Ye,
+      h: () => ye
     });
-    const nU = new WeakMap;
+    const Me = new WeakMap;
 
-    function FU(UU) {
-      let jU = nU.get(UU);
-      return jU || (jU = {
-        hidden: UU.hidden,
+    function qe(ee) {
+      let Pe = Me.get(ee);
+      return Pe || (Pe = {
+        hidden: ee.hidden,
         x: NaN,
         y: NaN
-      }, nU.set(UU, jU)), jU
+      }, Me.set(ee, Pe)), Pe
     }
 
-    function OU(UU, jU) {
-      const eU = FU(UU);
-      eU.hidden !== jU && (eU.hidden = jU, UU.hidden = jU)
+    function ye(ee, Pe) {
+      const Ne = qe(ee);
+      Ne.hidden !== Pe && (Ne.hidden = Pe, ee.hidden = Pe)
     }
 
-    function pU(UU, jU, eU) {
-      const nU = FU(UU);
-      nU.x === jU && nU.y === eU || (nU.x = jU, nU.y = eU, UU.style.translate = `${jU}vw ${eU}vh`)
+    function Ye(ee, Pe, Ne) {
+      const Me = qe(ee);
+      Me.x === Pe && Me.y === Ne || (Me.x = Pe, Me.y = Ne, ee.style.translate = `${Pe}vw ${Ne}vh`)
     }
   },
-  45912: (UU, jU, eU) => {
-    function nU(UU) {
-      return void 0 !== UU && null !== UU && UU > 0 ? UU : void 0
+  45398: (ee, Pe, Ne) => {
+    function Me(ee) {
+      return void 0 !== ee && null !== ee && ee > 0 ? ee : void 0
     }
 
-    function FU(UU, jU) {
-      var eU, FU;
-      const OU = UU.msPerRound,
-        pU = nU(jU.fireRate),
-        KU = void 0 === pU ? void 0 : 60 / pU * 1e3,
-        TU = null !== KU && void 0 !== KU ? KU : OU,
-        wU = nU(jU.fireRateWithHeldTouch),
-        qU = void 0 === wU ? TU : 60 / wU * 1e3,
-        uU = nU(jU.cadenceMs),
-        AU = null !== (eU = null !== (FU = null !== uU && void 0 !== uU ? uU : KU) && void 0 !== FU ? FU : UU.cadenceMs) && void 0 !== eU ? eU : OU,
-        lU = void 0 !== (JU = jU.equipDelay) && null !== JU && JU >= 0 ? JU : void 0;
-      var JU;
-      const WU = jU => null !== lU && void 0 !== lU ? lU : jU || void 0 !== uU ? void 0 : UU.equipDelay;
+    function qe(ee, Pe) {
+      var Ne, qe;
+      const ye = ee.msPerRound,
+        Ye = Me(Pe.fireRate),
+        te = void 0 === Ye ? void 0 : 60 / Ye * 1e3,
+        le = null !== te && void 0 !== te ? te : ye,
+        se = Me(Pe.fireRateWithHeldTouch),
+        Qe = void 0 === se ? le : 60 / se * 1e3,
+        xe = Me(Pe.cadenceMs),
+        Re = null !== (Ne = null !== (qe = null !== xe && void 0 !== xe ? xe : te) && void 0 !== qe ? qe : ee.cadenceMs) && void 0 !== Ne ? Ne : ye,
+        Le = void 0 !== (me = Pe.equipDelay) && null !== me && me >= 0 ? me : void 0;
+      var me;
+      const he = Pe => null !== Le && void 0 !== Le ? Le : Pe || void 0 !== xe ? void 0 : ee.equipDelay;
       return {
-        mouseMs: TU,
-        touchMs: qU,
-        cadenceMs: AU,
-        mouseEquipDelay: WU(void 0 !== pU),
-        touchEquipDelay: WU(void 0 !== pU || void 0 !== wU)
+        mouseMs: le,
+        touchMs: Qe,
+        cadenceMs: Re,
+        mouseEquipDelay: he(void 0 !== Ye),
+        touchEquipDelay: he(void 0 !== Ye || void 0 !== se)
       }
     }
 
-    function OU(UU, jU) {
-      return jU ? UU.touchMs : UU.mouseMs
+    function ye(ee, Pe) {
+      return Pe ? ee.touchMs : ee.mouseMs
     }
-    eU.d(jU, {
-      e: () => TU,
-      i: () => KU,
-      l: () => wU,
-      p: () => pU,
-      s: () => qU,
-      v: () => uU,
-      w: () => OU,
-      x: () => FU
+    Ne.d(Pe, {
+      d: () => le,
+      f: () => te,
+      j: () => se,
+      l: () => Ye,
+      m: () => Qe,
+      n: () => xe,
+      o: () => ye,
+      s: () => qe
     });
-    const pU = 1e3 / eU(938).g.clientTicksPerSecond / 2,
-      KU = 70,
-      TU = 50,
-      wU = 1.2;
-    class qU {
-      constructor(UU) {
-        this.catchUpMs = UU, this.next = 0, this.restart = !0
+    const Ye = 1e3 / Ne(923).d.clientTicksPerSecond / 2,
+      te = 70,
+      le = 50,
+      se = 1.2;
+    class Qe {
+      constructor(ee) {
+        this.catchUpMs = ee, this.next = 0, this.restart = !0
       }
-      arm(UU) {
-        this.next = UU, this.restart = !0
+      arm(ee) {
+        this.next = ee, this.restart = !0
       }
       nextDue() {
         return this.next
       }
-      due(UU) {
-        return function(UU, jU) {
-          return jU > UU - pU
-        }(this.next, UU)
+      due(ee) {
+        return function(ee, Pe) {
+          return Pe > ee - Ye
+        }(this.next, ee)
       }
-      fired(UU, jU, eU) {
-        const nU = this.restart ? UU : function(UU, jU, eU, nU, FU) {
-          return !FU || jU - UU > Math.max(eU, nU) ? Math.max(UU, jU) : Math.max(UU, jU - (nU - pU))
-        }(this.next, UU, jU, this.catchUpMs, eU);
-        return this.follow(nU, jU), nU
+      fired(ee, Pe, Ne) {
+        const Me = this.restart ? ee : function(ee, Pe, Ne, Me, qe) {
+          return !qe || Pe - ee > Math.max(Ne, Me) ? Math.max(ee, Pe) : Math.max(ee, Pe - (Me - Ye))
+        }(this.next, ee, Pe, this.catchUpMs, Ne);
+        return this.follow(Me, Pe), Me
       }
-      follow(UU, jU) {
-        this.next = UU + jU, this.restart = !1
+      follow(ee, Pe) {
+        this.next = ee + Pe, this.restart = !1
       }
     }
 
-    function uU(UU, jU, eU) {
-      const nU = eU - .9 * UU.cadenceMs,
-        FU = jU ? UU.touchEquipDelay : UU.mouseEquipDelay;
+    function xe(ee, Pe, Ne) {
+      const Me = Ne - .9 * ee.cadenceMs,
+        qe = Pe ? ee.touchEquipDelay : ee.mouseEquipDelay;
       return {
-        firstShotDue: void 0 === FU ? nU + OU(UU, jU) + pU : eU + Math.max(FU, pU),
-        soundLastRoundFired: nU
+        firstShotDue: void 0 === qe ? Me + ye(ee, Pe) + Ye : Ne + Math.max(qe, Ye),
+        soundLastRoundFired: Me
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

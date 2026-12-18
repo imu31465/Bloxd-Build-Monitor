@@ -1,303 +1,303 @@
 export const id = 83;
 export const ids = [83];
 export const modules = {
-  7816: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      startTouchAudit: () => SU
+  7690: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      startTouchAudit: () => je
     });
-    var nU = eU(15),
-      FU = eU(1666),
-      OU = eU(7824);
+    var Me = Ne(23),
+      qe = Ne(1663),
+      ye = Ne(7697);
 
-    function pU(UU, jU) {
+    function Ye(ee, Pe) {
       return {
-        x: Math.round(.3 * UU),
-        y: Math.round(.2 * jU),
-        w: Math.round(.4 * UU),
-        h: Math.round(.55 * jU)
+        x: Math.round(.3 * ee),
+        y: Math.round(.2 * Pe),
+        w: Math.round(.4 * ee),
+        h: Math.round(.55 * Pe)
       }
     }
 
-    function KU(UU, jU) {
-      const eU = Math.max(UU.x - (jU.x + jU.w), jU.x - (UU.x + UU.w), 0),
-        nU = Math.max(UU.y - (jU.y + jU.h), jU.y - (UU.y + UU.h), 0);
-      return Math.hypot(eU, nU)
+    function te(ee, Pe) {
+      const Ne = Math.max(ee.x - (Pe.x + Pe.w), Pe.x - (ee.x + ee.w), 0),
+        Me = Math.max(ee.y - (Pe.y + Pe.h), Pe.y - (ee.y + ee.h), 0);
+      return Math.hypot(Ne, Me)
     }
 
-    function TU(UU, jU) {
-      const eU = Math.min(UU.x + UU.w, jU.x + jU.w) - Math.max(UU.x, jU.x),
-        nU = Math.min(UU.y + UU.h, jU.y + jU.h) - Math.max(UU.y, jU.y);
-      return eU > 0 && nU > 0 ? eU * nU : 0
+    function le(ee, Pe) {
+      const Ne = Math.min(ee.x + ee.w, Pe.x + Pe.w) - Math.max(ee.x, Pe.x),
+        Me = Math.min(ee.y + ee.h, Pe.y + Pe.h) - Math.max(ee.y, Pe.y);
+      return Ne > 0 && Me > 0 ? Ne * Me : 0
     }
 
-    function wU(UU, jU) {
-      let eU = "ok";
-      for (const nU of jU)
-        if (nU.id === UU) {
-          if ("error" === nU.severity) return "error";
-          eU = "warn"
-        } return eU
+    function se(ee, Pe) {
+      let Ne = "ok";
+      for (const Me of Pe)
+        if (Me.id === ee) {
+          if ("error" === Me.severity) return "error";
+          Ne = "warn"
+        } return Ne
     }
-    var qU = eU(2865);
-    const uU = ["button", "a[href]", "input:not([type=hidden])", "select", "textarea", "[role=button]", "[role=link]", "[role=tab]", "[role=checkbox]", "[role=switch]", "[role=menuitem]", "[data-pad-focusable]", ".TouchKeyHit", ".InvenItem", ".TouchInventoryKey", ".TopRightIcon", ".ChatIconWrapper", ".CustomIcon .UiItemIcon"].join(", "),
-      AU = ".TouchKeyHit.CanvasZone",
-      lU = ".JumpKey, .CrouchKey, .TouchActionKey",
-      JU = "touchAuditLayer",
-      WU = `#${JU}, .HudPreviewInGameUi`;
+    var Qe = Ne(2830);
+    const xe = ["button", "a[href]", "input:not([type=hidden])", "select", "textarea", "[role=button]", "[role=link]", "[role=tab]", "[role=checkbox]", "[role=switch]", "[role=menuitem]", "[data-pad-focusable]", ".TouchKeyHit", ".InvenItem", ".TouchInventoryKey", ".TopRightIcon", ".ChatIconWrapper", ".CustomIcon .UiItemIcon"].join(", "),
+      Re = ".TouchKeyHit.CanvasZone",
+      Le = ".JumpKey, .CrouchKey, .TouchActionKey",
+      me = "touchAuditLayer",
+      he = `#${me}, .HudPreviewInGameUi`;
 
-    function aU(UU) {
-      var jU, eU;
-      const nU = [...UU.classList].slice(0, 2).map((UU => `.${UU}`)).join(""),
-        FU = (null !== (jU = null !== (eU = UU.getAttribute("aria-label")) && void 0 !== eU ? eU : UU.textContent) && void 0 !== jU ? jU : "").trim().replace(/\s+/g, " ").slice(0, 24);
-      return `${UU.tagName.toLowerCase()}${nU}${FU?` "${FU}"`:""}`
+    function ue(ee) {
+      var Pe, Ne;
+      const Me = [...ee.classList].slice(0, 2).map((ee => `.${ee}`)).join(""),
+        qe = (null !== (Pe = null !== (Ne = ee.getAttribute("aria-label")) && void 0 !== Ne ? Ne : ee.textContent) && void 0 !== Pe ? Pe : "").trim().replace(/\s+/g, " ").slice(0, 24);
+      return `${ee.tagName.toLowerCase()}${Me}${qe?` "${qe}"`:""}`
     }
 
-    function zU(UU) {
-      const jU = Math.round(UU.left),
-        eU = Math.round(UU.top);
+    function He(ee) {
+      const Pe = Math.round(ee.left),
+        Ne = Math.round(ee.top);
       return {
-        x: jU,
-        y: eU,
-        w: Math.round(UU.right) - jU,
-        h: Math.round(UU.bottom) - eU
+        x: Pe,
+        y: Ne,
+        w: Math.round(ee.right) - Pe,
+        h: Math.round(ee.bottom) - Ne
       }
     }
 
-    function fU(UU, jU, eU) {
-      if (!(0, qU.e)(UU)) return null;
-      const nU = UU.getBoundingClientRect(),
-        FU = nU.right <= 0 || nU.bottom <= 0 || nU.left >= jU || nU.top >= eU;
-      return nU.width < 1 || nU.height < 1 || FU ? null : function(UU, jU) {
-        const eU = {
-          left: jU.left,
-          top: jU.top,
-          right: jU.right,
-          bottom: jU.bottom
+    function Xe(ee, Pe, Ne) {
+      if (!(0, Qe.b)(ee)) return null;
+      const Me = ee.getBoundingClientRect(),
+        qe = Me.right <= 0 || Me.bottom <= 0 || Me.left >= Pe || Me.top >= Ne;
+      return Me.width < 1 || Me.height < 1 || qe ? null : function(ee, Pe) {
+        const Ne = {
+          left: Pe.left,
+          top: Pe.top,
+          right: Pe.right,
+          bottom: Pe.bottom
         };
-        for (let nU = UU.parentElement; nU && nU !== document.body; nU = nU.parentElement) {
-          const UU = getComputedStyle(nU);
-          if ("visible" === UU.overflowX && "visible" === UU.overflowY) continue;
-          const FU = nU.getBoundingClientRect();
-          if ("auto" !== UU.overflowX && "scroll" !== UU.overflowX && "auto" !== UU.overflowY && "scroll" !== UU.overflowY) {
-            if (eU.left = Math.max(eU.left, FU.left), eU.top = Math.max(eU.top, FU.top), eU.right = Math.min(eU.right, FU.right), eU.bottom = Math.min(eU.bottom, FU.bottom), eU.right - eU.left < 1 || eU.bottom - eU.top < 1) return null
-          } else if (jU.left < FU.left - 1 || jU.top < FU.top - 1 || jU.right > FU.right + 1 || jU.bottom > FU.bottom + 1) return null
+        for (let Me = ee.parentElement; Me && Me !== document.body; Me = Me.parentElement) {
+          const ee = getComputedStyle(Me);
+          if ("visible" === ee.overflowX && "visible" === ee.overflowY) continue;
+          const qe = Me.getBoundingClientRect();
+          if ("auto" !== ee.overflowX && "scroll" !== ee.overflowX && "auto" !== ee.overflowY && "scroll" !== ee.overflowY) {
+            if (Ne.left = Math.max(Ne.left, qe.left), Ne.top = Math.max(Ne.top, qe.top), Ne.right = Math.min(Ne.right, qe.right), Ne.bottom = Math.min(Ne.bottom, qe.bottom), Ne.right - Ne.left < 1 || Ne.bottom - Ne.top < 1) return null
+          } else if (Pe.left < qe.left - 1 || Pe.top < qe.top - 1 || Pe.right > qe.right + 1 || Pe.bottom > qe.bottom + 1) return null
         }
-        return eU
-      }(UU, nU)
+        return Ne
+      }(ee, Me)
     }
 
-    function tU(UU, jU, eU) {
-      return document.elementFromPoint(Math.min(jU - 1, Math.max(0, UU.x + UU.w / 2)), Math.min(eU - 1, Math.max(0, UU.y + UU.h / 2)))
+    function de(ee, Pe, Ne) {
+      return document.elementFromPoint(Math.min(Pe - 1, Math.max(0, ee.x + ee.w / 2)), Math.min(Ne - 1, Math.max(0, ee.y + ee.h / 2)))
     }
 
-    function HU(UU, jU, eU, nU) {
-      for (let FU = UU; FU && !FU.contains(jU); FU = FU.parentElement) {
-        if ("none" === getComputedStyle(FU).pointerEvents) continue;
-        const UU = FU.getBoundingClientRect();
-        if (UU.width * UU.height > eU * nU * .5) return !0
+    function Ve(ee, Pe, Ne, Me) {
+      for (let qe = ee; qe && !qe.contains(Pe); qe = qe.parentElement) {
+        if ("none" === getComputedStyle(qe).pointerEvents) continue;
+        const ee = qe.getBoundingClientRect();
+        if (ee.width * ee.height > Ne * Me * .5) return !0
       }
       return !1
     }
 
-    function DU(UU) {
-      const jU = document.createRange(),
-        eU = [];
-      for (const FU of UU.childNodes) {
-        var nU;
-        if (FU.nodeType === Node.TEXT_NODE && null !== (nU = FU.textContent) && void 0 !== nU && nU.trim()) {
-          jU.selectNodeContents(FU);
-          for (const UU of jU.getClientRects()) UU.width >= 1 && UU.height >= 1 && eU.push(zU(UU))
+    function Fe(ee) {
+      const Pe = document.createRange(),
+        Ne = [];
+      for (const qe of ee.childNodes) {
+        var Me;
+        if (qe.nodeType === Node.TEXT_NODE && null !== (Me = qe.textContent) && void 0 !== Me && Me.trim()) {
+          Pe.selectNodeContents(qe);
+          for (const ee of Pe.getClientRects()) ee.width >= 1 && ee.height >= 1 && Ne.push(He(ee))
         }
       }
-      return eU
+      return Ne
     }
-    var RU = eU(1731);
-    const LU = {
+    var Se = Ne(1723);
+    const Ze = {
       error: "#ff3b30",
       warn: "#ffcc00",
       ok: "#34c759"
     };
 
-    function SU() {
-      const UU = document.createElement("div");
-      UU.id = JU, UU.style.cssText = "position:fixed;inset:0;pointer-events:none;z-index:2147483647;font:bold 10px sans-serif";
-      const jU = document.createElement("div"),
-        eU = document.createElement("pre");
-      eU.id = "touchAuditReport", eU.style.cssText = "position:fixed;left:-10000px;top:0", UU.append(jU, eU), document.body.append(UU);
-      let qU = "";
-      (0, RU.g)("touch", (() => eU.textContent));
-      const SU = () => {
-        const UU = !(0, FU.C)(),
-          JU = function(UU) {
-            const jU = window.innerWidth,
-              eU = window.innerHeight,
-              nU = new Set(document.querySelectorAll(uU)),
-              FU = [],
-              OU = [];
-            for (const uU of document.body.querySelectorAll("*")) {
-              if (uU.closest(WU)) continue;
-              if ([...uU.childNodes].some((UU => {
-                  var jU;
-                  return UU.nodeType === Node.TEXT_NODE && (null === (jU = UU.textContent) || void 0 === jU ? void 0 : jU.trim())
-                })) && !uU.closest("input, textarea, select") && OU.push(uU), uU.matches(AU)) {
-                FU.push(uU);
+    function je() {
+      const ee = document.createElement("div");
+      ee.id = me, ee.style.cssText = "position:fixed;inset:0;pointer-events:none;z-index:2147483647;font:bold 10px sans-serif";
+      const Pe = document.createElement("div"),
+        Ne = document.createElement("pre");
+      Ne.id = "touchAuditReport", Ne.style.cssText = "position:fixed;left:-10000px;top:0", ee.append(Pe, Ne), document.body.append(ee);
+      let Qe = "";
+      (0, Se.h)("touch", (() => Ne.textContent));
+      const je = () => {
+        const ee = !(0, qe.E)(),
+          me = function(ee) {
+            const Pe = window.innerWidth,
+              Ne = window.innerHeight,
+              Me = new Set(document.querySelectorAll(xe)),
+              qe = [],
+              ye = [];
+            for (const xe of document.body.querySelectorAll("*")) {
+              if (xe.closest(he)) continue;
+              if ([...xe.childNodes].some((ee => {
+                  var Pe;
+                  return ee.nodeType === Node.TEXT_NODE && (null === (Pe = ee.textContent) || void 0 === Pe ? void 0 : Pe.trim())
+                })) && !xe.closest("input, textarea, select") && ye.push(xe), xe.matches(Re)) {
+                qe.push(xe);
                 continue
               }
-              const UU = getComputedStyle(uU);
-              if ("none" === UU.pointerEvents) continue;
-              const jU = "pointer" === UU.cursor && (null === uU.parentElement || "pointer" !== getComputedStyle(uU.parentElement).cursor);
-              (nU.has(uU) || jU) && FU.push(uU)
+              const ee = getComputedStyle(xe);
+              if ("none" === ee.pointerEvents) continue;
+              const Pe = "pointer" === ee.cursor && (null === xe.parentElement || "pointer" !== getComputedStyle(xe.parentElement).cursor);
+              (Me.has(xe) || Pe) && qe.push(xe)
             }
-            const pU = [],
-              KU = [],
-              TU = new Map,
-              wU = new Map;
-            for (const uU of FU) {
-              const nU = fU(uU, jU, eU);
-              if (!nU) continue;
-              const OU = zU(nU),
-                qU = tU(OU, jU, eU);
-              let JU = null;
-              const WU = uU.matches(AU) && qU instanceof HTMLCanvasElement;
-              if (qU && !uU.contains(qU) && !WU) {
-                const nU = FU.find((UU => UU !== uU && UU.contains(qU) && !UU.contains(uU)));
-                if (UU && !nU || HU(qU, uU, jU, eU)) {
-                  KU.push(`${aU(uU)} under ${aU(qU)}`);
+            const Ye = [],
+              te = [],
+              le = new Map,
+              se = new Map;
+            for (const xe of qe) {
+              const Me = Xe(xe, Pe, Ne);
+              if (!Me) continue;
+              const ye = He(Me),
+                Qe = de(ye, Pe, Ne);
+              let me = null;
+              const he = xe.matches(Re) && Qe instanceof HTMLCanvasElement;
+              if (Qe && !xe.contains(Qe) && !he) {
+                const Me = qe.find((ee => ee !== xe && ee.contains(Qe) && !ee.contains(xe)));
+                if (ee && !Me || Ve(Qe, xe, Pe, Ne)) {
+                  te.push(`${ue(xe)} under ${ue(Qe)}`);
                   continue
                 }
-                JU = aU(null !== nU && void 0 !== nU ? nU : qU)
+                me = ue(null !== Me && void 0 !== Me ? Me : Qe)
               }
-              let DU = wU.get(uU.parentElement);
-              void 0 === DU && (DU = wU.size, wU.set(uU.parentElement, DU)), TU.set(uU, pU.length), pU.push({
-                id: pU.length,
-                label: aU(uU),
-                ...OU,
-                frequent: uU.matches(lU),
-                parent: DU,
+              let Fe = se.get(xe.parentElement);
+              void 0 === Fe && (Fe = se.size, se.set(xe.parentElement, Fe)), le.set(xe, Ye.length), Ye.push({
+                id: Ye.length,
+                label: ue(xe),
+                ...ye,
+                frequent: xe.matches(Le),
+                parent: Fe,
                 ancestors: [],
-                coveredBy: JU
+                coveredBy: me
               })
             }
-            for (const [uU, AU] of TU)
-              for (let UU = uU.parentElement; UU; UU = UU.parentElement) {
-                const jU = TU.get(UU);
-                void 0 !== jU && pU[AU].ancestors.push(jU)
+            for (const [xe, Re] of le)
+              for (let ee = xe.parentElement; ee; ee = ee.parentElement) {
+                const Pe = le.get(ee);
+                void 0 !== Pe && Ye[Re].ancestors.push(Pe)
               }
-            const qU = [];
-            for (const uU of OU) {
-              if (!fU(uU, jU, eU)) continue;
-              const UU = DU(uU);
-              if (0 === UU.length) continue;
-              const nU = tU(UU[0], jU, eU);
-              if (nU && !uU.contains(nU) && !(nU instanceof HTMLCanvasElement) && HU(nU, uU, jU, eU)) continue;
-              const FU = [];
-              for (let jU = uU; jU; jU = jU.parentElement) {
-                const UU = TU.get(jU);
-                void 0 !== UU && FU.push(UU)
+            const Qe = [];
+            for (const xe of ye) {
+              if (!Xe(xe, Pe, Ne)) continue;
+              const ee = Fe(xe);
+              if (0 === ee.length) continue;
+              const Me = de(ee[0], Pe, Ne);
+              if (Me && !xe.contains(Me) && !(Me instanceof HTMLCanvasElement) && Ve(Me, xe, Pe, Ne)) continue;
+              const qe = [];
+              for (let Pe = xe; Pe; Pe = Pe.parentElement) {
+                const ee = le.get(Pe);
+                void 0 !== ee && qe.push(ee)
               }
-              const OU = "currentCSSZoom" in uU ? uU.currentCSSZoom : 1,
-                pU = Math.round(parseFloat(getComputedStyle(uU).fontSize) * OU * 10) / 10;
-              qU.push({
-                label: aU(uU),
-                size: pU,
-                lines: UU,
-                within: FU
+              const ye = "currentCSSZoom" in xe ? xe.currentCSSZoom : 1,
+                Ye = Math.round(parseFloat(getComputedStyle(xe).fontSize) * ye * 10) / 10;
+              Qe.push({
+                label: ue(xe),
+                size: Ye,
+                lines: ee,
+                within: qe
               })
             }
             return {
-              vw: jU,
-              vh: eU,
-              targets: pU,
-              texts: qU,
-              underOverlay: KU
+              vw: Pe,
+              vh: Ne,
+              targets: Ye,
+              texts: Qe,
+              underOverlay: te
             }
-          }(UU),
+          }(ee),
           {
-            vw: SU,
-            vh: cU,
-            targets: NU
-          } = JU,
-          XU = "inGame" === nU.e.get("gameState") && !UU && SU > cU,
-          oU = function(UU, jU) {
+            vw: je,
+            vh: Ke,
+            targets: ze
+          } = me,
+          We = "inGame" === Me.d.get("gameState") && !ee && je > Ke,
+          ke = function(ee, Pe) {
             let {
-              vw: eU,
-              vh: nU,
-              targets: FU,
-              texts: wU
-            } = UU;
-            const qU = [],
-              uU = (UU, jU, eU, nU) => {
-                qU.push({
-                  rule: UU,
-                  severity: jU,
-                  label: eU.label,
-                  id: eU.id,
-                  detail: nU
+              vw: Ne,
+              vh: Me,
+              targets: qe,
+              texts: se
+            } = ee;
+            const Qe = [],
+              xe = (ee, Pe, Ne, Me) => {
+                Qe.push({
+                  rule: ee,
+                  severity: Pe,
+                  label: Ne.label,
+                  id: Ne.id,
+                  detail: Me
                 })
               },
-              AU = pU(eU, nU);
-            for (const pU of FU) {
-              const UU = Math.min(pU.w, pU.h);
-              if ((pU.x < -1 || pU.y < -1 || pU.x + pU.w > eU + 1 || pU.y + pU.h > nU + 1) && uU("off-screen", "error", pU, `${pU.w}\xd7${pU.h} at ${pU.x},${pU.y} runs off the ${eU}\xd7${nU} screen`), null !== pU.coveredBy && uU("covered", "error", pU, `a tap on its centre lands on ${pU.coveredBy}`), UU < OU.e.minTarget ? uU("too-small", pU.ancestors.length > 0 ? "warn" : "error", pU, `${pU.w}\xd7${pU.h}, under ${OU.e.minTarget} px`) : pU.frequent && UU < OU.e.minFrequent && uU("small-frequent", "warn", pU, `pressed constantly but ${pU.w}\xd7${pU.h}, under ${OU.e.minFrequent} px`), jU && pU.frequent) {
-                const UU = pU.x + pU.w / 2,
-                  jU = pU.y + pU.h / 2,
-                  FU = Math.min(Math.hypot(UU, nU - jU), Math.hypot(eU - UU, nU - jU));
-                FU > OU.e.reachPx && uU("out-of-reach", "warn", pU, `centre ${Math.round(FU)} px from the nearer thumb, beyond ${OU.e.reachPx} px`)
+              Re = Ye(Ne, Me);
+            for (const Ye of qe) {
+              const ee = Math.min(Ye.w, Ye.h);
+              if ((Ye.x < -1 || Ye.y < -1 || Ye.x + Ye.w > Ne + 1 || Ye.y + Ye.h > Me + 1) && xe("off-screen", "error", Ye, `${Ye.w}\xd7${Ye.h} at ${Ye.x},${Ye.y} runs off the ${Ne}\xd7${Me} screen`), null !== Ye.coveredBy && xe("covered", "error", Ye, `a tap on its centre lands on ${Ye.coveredBy}`), ee < ye.d.minTarget ? xe("too-small", Ye.ancestors.length > 0 ? "warn" : "error", Ye, `${Ye.w}\xd7${Ye.h}, under ${ye.d.minTarget} px`) : Ye.frequent && ee < ye.d.minFrequent && xe("small-frequent", "warn", Ye, `pressed constantly but ${Ye.w}\xd7${Ye.h}, under ${ye.d.minFrequent} px`), Pe && Ye.frequent) {
+                const ee = Ye.x + Ye.w / 2,
+                  Pe = Ye.y + Ye.h / 2,
+                  qe = Math.min(Math.hypot(ee, Me - Pe), Math.hypot(Ne - ee, Me - Pe));
+                qe > ye.d.reachPx && xe("out-of-reach", "warn", Ye, `centre ${Math.round(qe)} px from the nearer thumb, beyond ${ye.d.reachPx} px`)
               }
-              jU && TU(pU, AU) > 0 && uU("in-play-area", "warn", pU, "in the middle of the screen, where players look and tap to play")
+              Pe && le(Ye, Re) > 0 && xe("in-play-area", "warn", Ye, "in the middle of the screen, where players look and tap to play")
             }
-            for (let pU = 0; pU < FU.length; pU++)
-              for (let UU = pU + 1; UU < FU.length; UU++) {
-                const jU = FU[pU],
-                  eU = FU[UU];
-                if (jU.ancestors.includes(eU.id) || eU.ancestors.includes(jU.id)) continue;
-                const nU = Math.round(KU(jU, eU)),
-                  wU = jU.parent === eU.parent && (0 === nU || jU.w === eU.w && jU.h === eU.h);
-                TU(jU, eU) > 1 ? (uU("overlap", "error", jU, `overlaps ${eU.label}: a tap there is ambiguous`), uU("overlap", "error", eU, `overlaps ${jU.label}: a tap there is ambiguous`)) : !wU && nU < OU.e.minGap && (uU("crowded", "warn", jU, `${nU} px from ${eU.label}, under ${OU.e.minGap} px`), uU("crowded", "warn", eU, `${nU} px from ${jU.label}, under ${OU.e.minGap} px`))
+            for (let Ye = 0; Ye < qe.length; Ye++)
+              for (let ee = Ye + 1; ee < qe.length; ee++) {
+                const Pe = qe[Ye],
+                  Ne = qe[ee];
+                if (Pe.ancestors.includes(Ne.id) || Ne.ancestors.includes(Pe.id)) continue;
+                const Me = Math.round(te(Pe, Ne)),
+                  se = Pe.parent === Ne.parent && (0 === Me || Pe.w === Ne.w && Pe.h === Ne.h);
+                le(Pe, Ne) > 1 ? (xe("overlap", "error", Pe, `overlaps ${Ne.label}: a tap there is ambiguous`), xe("overlap", "error", Ne, `overlaps ${Pe.label}: a tap there is ambiguous`)) : !se && Me < ye.d.minGap && (xe("crowded", "warn", Pe, `${Me} px from ${Ne.label}, under ${ye.d.minGap} px`), xe("crowded", "warn", Ne, `${Me} px from ${Pe.label}, under ${ye.d.minGap} px`))
               }
-            for (const pU of wU) {
-              pU.size < OU.e.minText && qU.push({
+            for (const Ye of se) {
+              Ye.size < ye.d.minText && Qe.push({
                 rule: "small-text",
                 severity: "warn",
-                label: pU.label,
+                label: Ye.label,
                 id: null,
-                detail: `${pU.size} px text, under ${OU.e.minText} px`
+                detail: `${Ye.size} px text, under ${ye.d.minText} px`
               });
-              for (const UU of FU) {
-                const jU = pU.lines.some((jU => TU(jU, UU) > 1));
-                !pU.within.includes(UU.id) && jU && uU("text-over-target", "warn", UU, `${pU.label} lies over it: a tap there may miss, and the text hides the control`)
+              for (const ee of qe) {
+                const Pe = Ye.lines.some((Pe => le(Pe, ee) > 1));
+                !Ye.within.includes(ee.id) && Pe && xe("text-over-target", "warn", ee, `${Ye.label} lies over it: a tap there may miss, and the text hides the control`)
               }
             }
-            return qU
-          }(JU, XU);
-        let EU = `<svg width="${SU}" height="${cU}" style="position:absolute;inset:0">`;
-        if (XU) {
-          for (const jU of [0, SU]) EU += `<circle cx="${jU}" cy="${cU}" r="${OU.e.reachPx}" fill="rgba(52,199,89,0.1)" stroke="#34c759" stroke-dasharray="6 4"/>`;
-          const UU = pU(SU, cU);
-          EU += `<rect x="${UU.x}" y="${UU.y}" width="${UU.w}" height="${UU.h}" fill="none" stroke="#fff" stroke-dasharray="4 4"/>`
+            return Qe
+          }(me, We);
+        let De = `<svg width="${je}" height="${Ke}" style="position:absolute;inset:0">`;
+        if (We) {
+          for (const Pe of [0, je]) De += `<circle cx="${Pe}" cy="${Ke}" r="${ye.d.reachPx}" fill="rgba(52,199,89,0.1)" stroke="#34c759" stroke-dasharray="6 4"/>`;
+          const ee = Ye(je, Ke);
+          De += `<rect x="${ee.x}" y="${ee.y}" width="${ee.w}" height="${ee.h}" fill="none" stroke="#fff" stroke-dasharray="4 4"/>`
         }
-        jU.innerHTML = `${EU}</svg>`;
-        for (const eU of NU) {
-          const UU = LU[wU(eU.id, oU)],
-            nU = document.createElement("div");
-          nU.style.cssText = `position:absolute;left:${eU.x}px;top:${eU.y}px;width:${eU.w}px;height:${eU.h}px;box-sizing:border-box;border:2px solid ${UU}`;
-          const FU = document.createElement("span");
-          FU.textContent = `${eU.w}\xd7${eU.h}`, FU.style.cssText = `position:absolute;left:0;top:0;padding:0 2px;background:${UU};color:#000`, nU.append(FU), jU.append(nU)
+        Pe.innerHTML = `${De}</svg>`;
+        for (const Ne of ze) {
+          const ee = Ze[se(Ne.id, ke)],
+            Me = document.createElement("div");
+          Me.style.cssText = `position:absolute;left:${Ne.x}px;top:${Ne.y}px;width:${Ne.w}px;height:${Ne.h}px;box-sizing:border-box;border:2px solid ${ee}`;
+          const qe = document.createElement("span");
+          qe.textContent = `${Ne.w}\xd7${Ne.h}`, qe.style.cssText = `position:absolute;left:0;top:0;padding:0 2px;background:${ee};color:#000`, Me.append(qe), Pe.append(Me)
         }
-        const BU = oU.filter((UU => "error" === UU.severity)),
-          ZU = oU.filter((UU => "warn" === UU.severity)),
-          rU = NU.map((UU => Math.min(UU.w, UU.h))),
-          YU = `touch audit ${SU}\xd7${cU}${XU?", game HUD":""}: ${NU.length} targets${rU.length>0?`, smallest ${Math.min(...rU)} px`:""}, ${BU.length} errors, ${ZU.length} warnings`;
-        eU.textContent = [YU, ...[...BU, ...ZU].map((UU => `${UU.severity} ${UU.rule}: ${UU.label}: ${UU.detail}`)), ...JU.underOverlay.map((UU => `left out: ${UU}`)), "targets:", ...NU.map((UU => `${UU.label} ${UU.w}\xd7${UU.h} at ${UU.x},${UU.y}${UU.frequent?" (frequent)":""}`))].join("\n"), YU !== qU && (qU = YU, (0, RU.h)("touch", YU))
+        const Je = ke.filter((ee => "error" === ee.severity)),
+          ve = ke.filter((ee => "warn" === ee.severity)),
+          pe = ze.map((ee => Math.min(ee.w, ee.h))),
+          Ae = `touch audit ${je}\xd7${Ke}${We?", game HUD":""}: ${ze.length} targets${pe.length>0?`, smallest ${Math.min(...pe)} px`:""}, ${Je.length} errors, ${ve.length} warnings`;
+        Ne.textContent = [Ae, ...[...Je, ...ve].map((ee => `${ee.severity} ${ee.rule}: ${ee.label}: ${ee.detail}`)), ...me.underOverlay.map((ee => `left out: ${ee}`)), "targets:", ...ze.map((ee => `${ee.label} ${ee.w}\xd7${ee.h} at ${ee.x},${ee.y}${ee.frequent?" (frequent)":""}`))].join("\n"), Ae !== Qe && (Qe = Ae, (0, Se.l)("touch", Ae))
       };
-      SU(), setInterval(SU, 2e3)
+      je(), setInterval(je, 2e3)
     }
   },
-  7824: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => nU
+  7697: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Me
     });
-    const nU = {
+    const Me = {
       minTarget: 44,
       minFrequent: 60,
       minGap: 8,
@@ -307,4 +307,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

@@ -1,104 +1,104 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var UU = __webpack_require__.u,
-        jU = __webpack_require__.e,
-        eU = {},
-        nU = {};
-      __webpack_require__.u = function(jU) {
-        return UU(jU) + (eU.hasOwnProperty(jU) ? "?" + eU[jU] : "")
-      }, __webpack_require__.e = function(FU) {
-        return jU(FU).catch((function(jU) {
-          var OU = nU.hasOwnProperty(FU) ? nU[FU] : 4;
-          if (OU < 1) {
-            var pU = UU(FU);
-            if (jU.message = "Loading chunk " + FU + " failed after 4 retries.\n(" + pU + ")", jU.request = pU, eU[FU] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete nU[FU]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === jU.code) {
-              var KU = __webpack_require__.miniCssF(FU);
-              jU.message = jU.message.replace("Loading chunk", "Loading CSS chunk").replace(pU, KU), jU.request = KU, "function" === typeof reportError ? reportError(jU) : console.error(jU);
-              var TU = [];
-              return __webpack_require__.f.j(FU, TU), Promise.all(TU)
+      var ee = __webpack_require__.u,
+        Pe = __webpack_require__.e,
+        Ne = {},
+        Me = {};
+      __webpack_require__.u = function(Pe) {
+        return ee(Pe) + (Ne.hasOwnProperty(Pe) ? "?" + Ne[Pe] : "")
+      }, __webpack_require__.e = function(qe) {
+        return Pe(qe).catch((function(Pe) {
+          var ye = Me.hasOwnProperty(qe) ? Me[qe] : 4;
+          if (ye < 1) {
+            var Ye = ee(qe);
+            if (Pe.message = "Loading chunk " + qe + " failed after 4 retries.\n(" + Ye + ")", Pe.request = Ye, Ne[qe] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete Me[qe]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === Pe.code) {
+              var te = __webpack_require__.miniCssF(qe);
+              Pe.message = Pe.message.replace("Loading chunk", "Loading CSS chunk").replace(Ye, te), Pe.request = te, "function" === typeof reportError ? reportError(Pe) : console.error(Pe);
+              var le = [];
+              return __webpack_require__.f.j(qe, le), Promise.all(le)
             }
-            throw jU
+            throw Pe
           }
-          return new Promise((function(UU) {
-            var jU = 4 - OU + 1;
+          return new Promise((function(ee) {
+            var Pe = 4 - ye + 1;
             setTimeout((function() {
-              var jU = "cache-bust=" + Date.now();
-              eU[FU] = jU, nU[FU] = OU - 1, UU(__webpack_require__.e(FU))
-            }), function(UU) {
-              return 500 * Math.pow(2, UU)
-            }(jU))
+              var Pe = "cache-bust=" + Date.now();
+              Ne[qe] = Pe, Me[qe] = ye - 1, ee(__webpack_require__.e(qe))
+            }), function(ee) {
+              return 500 * Math.pow(2, ee)
+            }(Pe))
           }))
         }))
       }
     }
   })();
-  const UU = {
-      draw(UU, jU, eU, nU) {
-        const FU = new OffscreenCanvas(eU, nU),
-          OU = FU.getContext("2d", {
+  const ee = {
+      draw(ee, Pe, Ne, Me) {
+        const qe = new OffscreenCanvas(Ne, Me),
+          ye = qe.getContext("2d", {
             willReadFrequently: !0
           });
-        return OU ? (OU.drawImage(UU, jU.x, 0, jU.width, UU.height, 0, 0, eU, nU), {
-          pixels: OU.getImageData(0, 0, eU, nU).data,
+        return ye ? (ye.drawImage(ee, Pe.x, 0, Pe.width, ee.height, 0, 0, Ne, Me), {
+          pixels: ye.getImageData(0, 0, Ne, Me).data,
           encode: async () => {
-            const UU = await FU.convertToBlob({
+            const ee = await qe.convertToBlob({
               type: "image/webp",
               quality: .85
             });
-            return new Promise(((jU, eU) => {
-              const nU = new FileReader;
-              nU.onload = () => {
-                jU(nU.result)
-              }, nU.onerror = () => {
-                var UU;
-                eU(null !== (UU = nU.error) && void 0 !== UU ? UU : new Error("the picture did not encode"))
-              }, nU.readAsDataURL(UU)
+            return new Promise(((Pe, Ne) => {
+              const Me = new FileReader;
+              Me.onload = () => {
+                Pe(Me.result)
+              }, Me.onerror = () => {
+                var ee;
+                Ne(null !== (ee = Me.error) && void 0 !== ee ? ee : new Error("the picture did not encode"))
+              }, Me.readAsDataURL(ee)
             }))
           }
         }) : null
       }
     },
-    jU = globalThis.WorkerGlobalScope;
-  void 0 !== jU && globalThis instanceof jU && function(UU, jU) {
-    let eU = Promise.resolve();
-    UU.onmessage = nU => {
+    Pe = globalThis.WorkerGlobalScope;
+  void 0 !== Pe && globalThis instanceof Pe && function(ee, Pe) {
+    let Ne = Promise.resolve();
+    ee.onmessage = Me => {
       let {
-        data: FU
-      } = nU;
-      eU = eU.then((async () => {
+        data: qe
+      } = Me;
+      Ne = Ne.then((async () => {
         const {
-          id: eU,
-          bitmap: nU,
-          crop: OU,
-          width: pU,
-          height: KU
-        } = FU;
+          id: Ne,
+          bitmap: Me,
+          crop: ye,
+          width: Ye,
+          height: te
+        } = qe;
         try {
-          const FU = jU.draw(nU, OU, pU, KU),
-            TU = null !== FU && function(UU) {
-              for (let jU = 3; jU < UU.length; jU += 4)
-                if (0 !== UU[jU]) return !0;
+          const qe = Pe.draw(Me, ye, Ye, te),
+            le = null !== qe && function(ee) {
+              for (let Pe = 3; Pe < ee.length; Pe += 4)
+                if (0 !== ee[Pe]) return !0;
               return !1
-            }(FU.pixels) ? await FU.encode() : null;
-          UU.postMessage({
+            }(qe.pixels) ? await qe.encode() : null;
+          ee.postMessage({
             type: "pictured",
-            id: eU,
-            url: TU
+            id: Ne,
+            url: le
           })
-        } catch (TU) {
-          UU.postMessage({
+        } catch (le) {
+          ee.postMessage({
             type: "failed",
-            message: String(TU)
+            message: String(le)
           })
         } finally {
-          nU.close()
+          Me.close()
         }
       }))
-    }, UU.postMessage({
+    }, ee.postMessage({
       type: "started"
     })
-  }(globalThis, UU)
+  }(globalThis, ee)
 })();

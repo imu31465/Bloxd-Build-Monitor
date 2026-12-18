@@ -243,6 +243,10 @@
   white-space: nowrap
 }
 
+.MenuBarTabIcon {
+  display: contents
+}
+
 .MenuPageLeave {
   flex-shrink: 0;
   height: 4rem
@@ -263,9 +267,10 @@
 }
 
 .MenuPageLeave .MenuPageLeaveLabel {
+  --leaveLabelGap: 0.5em;
   align-items: center;
   display: flex;
-  gap: .5em;
+  gap: var(--leaveLabelGap);
   justify-content: center;
   min-width: 0
 }
@@ -278,13 +283,13 @@
   .MenuPageLeave.MenuPageLeaveInBar .LeaveLobbyText {
     border: 0;
     clip-path: inset(50%);
-    height: 1px;
-    margin: -1px;
+    flex-shrink: 0;
+    margin-inline-end: calc(-1px - var(--leaveLabelGap));
+    max-height: 1px;
+    max-width: 1px;
     overflow: hidden;
     padding: 0;
-    position: absolute;
-    white-space: nowrap;
-    width: 1px
+    white-space: nowrap
   }
 }
 
@@ -363,8 +368,8 @@
 }
 
 .MenuSideBarBody .MenuSideBarBodyTab .MenuSideBarBodyTabIcon .svg-inline--fa {
-  font-size: .95em;
-  opacity: .5
+  fill-opacity: .5;
+  font-size: .95em
 }
 
 .MenuSideBarBody .MenuSideBarBodyTab.MenuSideBarLink {

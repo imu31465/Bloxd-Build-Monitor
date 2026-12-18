@@ -1,224 +1,224 @@
 export const id = 143;
 export const ids = [143];
 export const modules = {
-  39041: (UU, jU, eU) => {
-    eU.d(jU, {
-      startHarnessShaderPack: () => uU
+  38568: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      startHarnessShaderPack: () => xe
     });
-    var nU = eU(8079),
-      FU = eU(5865),
-      OU = eU(5848),
-      pU = eU(10387),
-      KU = eU(5860),
-      TU = eU(5825),
-      wU = eU(5899),
-      qU = eU(10410);
-    async function uU(UU, jU) {
+    var Me = Ne(7942),
+      qe = Ne(5816),
+      ye = Ne(5792),
+      Ye = Ne(10217),
+      te = Ne(5808),
+      le = Ne(5762),
+      se = Ne(5842),
+      Qe = Ne(10244);
+    async function xe(ee, Pe) {
       const {
-        stored: eU,
-        info: uU
-      } = await async function(UU, jU) {
-        const eU = await async function(UU) {
-          const jU = await fetch(UU);
-          if (!jU.ok) throw new Error(`Couldn't fetch the shader pack at ${UU}: HTTP ${jU.status}`);
-          const eU = await jU.json();
-          if (!(0, nU.f)(eU)) throw new Error(`The shader pack at ${UU} isn't a shader pack listing source`);
-          return eU
-        }(UU);
-        if (!(0, KU.i)(eU.apiVersion)) throw new Error(`The pack is for shader pack API version ${eU.apiVersion}; this build runs version ${KU.c}`);
-        const TU = {
+        stored: Ne,
+        info: xe
+      } = await async function(ee, Pe) {
+        const Ne = await async function(ee) {
+          const Pe = await fetch(ee);
+          if (!Pe.ok) throw new Error(`Couldn't fetch the shader pack at ${ee}: HTTP ${Pe.status}`);
+          const Ne = await Pe.json();
+          if (!(0, Me.m)(Ne)) throw new Error(`The shader pack at ${ee} isn't a shader pack listing source`);
+          return Ne
+        }(ee);
+        if (!(0, te.i)(Ne.apiVersion)) throw new Error(`The pack is for shader pack API version ${Ne.apiVersion}; this build runs version ${te.e}`);
+        const le = {
             manifest: {
-              apiVersion: eU.apiVersion,
-              name: eU.name,
-              author: eU.author,
+              apiVersion: Ne.apiVersion,
+              name: Ne.name,
+              author: Ne.author,
               description: null,
-              keepCircleShadows: !0 === eU.keepCircleShadows
+              keepCircleShadows: !0 === Ne.keepCircleShadows
             },
-            files: eU.files,
+            files: Ne.files,
             validation: null
           },
-          uU = {
-            url: UU,
-            name: eU.name,
+          xe = {
+            url: ee,
+            name: Ne.name,
             features: [],
             errors: [],
             runsInMode: !1,
             programsInMode: []
           },
-          AU = (0, FU.w)(eU.files);
-        if ("string" === typeof AU) return uU.errors = [{
+          Re = (0, qe.s)(Ne.files);
+        if ("string" === typeof Re) return xe.errors = [{
           file: null,
           line: 0,
-          message: AU
+          message: Re
         }], {
-          stored: TU,
-          info: uU
+          stored: le,
+          info: xe
         };
-        const lU = await (0, pU.loadPageShaderPackCompiler)();
-        if (!lU) throw new Error("The shader pack compiler couldn't load");
-        const JU = await (0, qU.f)(lU, AU);
-        if (!JU) throw new Error("No WebGPU device could validate the shader pack");
-        if (uU.errors = [...JU.errors], JU.ok) {
-          const UU = lU.IG(AU, (0, wU.shaderPackTextures)());
-          uU.features = (0, FU.t)(UU), uU.runsInMode = (0, OU.n)(UU.variants, jU), uU.programsInMode = OU.c.filter((eU => (0, OU.n)(UU.variants.filter((UU => UU.key.program === eU)), jU)))
+        const Le = await (0, Ye.loadPageShaderPackCompiler)();
+        if (!Le) throw new Error("The shader pack compiler couldn't load");
+        const me = await (0, Qe.l)(Le, Re);
+        if (!me) throw new Error("No WebGPU device could validate the shader pack");
+        if (xe.errors = [...me.errors], me.ok) {
+          const ee = Le.fn(Re, (0, se.shaderPackTextures)());
+          xe.features = (0, qe.q)(ee), xe.runsInMode = (0, ye.p)(ee.variants, Pe), xe.programsInMode = ye.e.filter((Ne => (0, ye.p)(ee.variants.filter((ee => ee.key.program === Ne)), Pe)))
         }
         return {
           stored: {
-            ...TU,
-            validation: JU
+            ...le,
+            validation: me
           },
-          info: uU
+          info: xe
         }
-      }(UU, jU), [AU] = uU.errors;
-      if (AU) {
-        const UU = null === AU.file ? "" : `${AU.file}:${AU.line}: `,
-          jU = uU.errors.length > 1 ? ` (${uU.errors.length-1} more)` : "";
+      }(ee, Pe), [Re] = xe.errors;
+      if (Re) {
+        const ee = null === Re.file ? "" : `${Re.file}:${Re.line}: `,
+          Pe = xe.errors.length > 1 ? ` (${xe.errors.length-1} more)` : "";
         return {
-          info: uU,
-          problem: `The shader pack doesn't compile: ${UU}${AU.message}${jU}`
+          info: xe,
+          problem: `The shader pack doesn't compile: ${ee}${Re.message}${Pe}`
         }
       }
-      return uU.runsInMode ? ((0, TU.setHarnessUrlShaderPack)(eU, jU), {
-        info: uU,
+      return xe.runsInMode ? ((0, le.setHarnessUrlShaderPack)(Ne, Pe), {
+        info: xe,
         problem: null
       }) : {
-        info: uU,
-        problem: `The shader pack runs nothing in ${jU} mode`
+        info: xe,
+        problem: `The shader pack runs nothing in ${Pe} mode`
       }
     }
   },
-  10410: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => qU,
-      d: () => lU,
-      f: () => uU
+  10244: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Qe,
+      h: () => Le,
+      l: () => xe
     });
-    var nU = eU(5835),
-      FU = eU(10417),
-      OU = eU(10423),
-      pU = eU(5899),
-      KU = eU(823);
-    const TU = 100,
-      wU = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+    var Me = Ne(5773),
+      qe = Ne(10251),
+      ye = Ne(10258),
+      Ye = Ne(5842),
+      te = Ne(806);
+    const le = 100,
+      se = ["Not implemented as constant expression", "invalid `switch` case selector value"];
 
-    function qU(UU) {
-      var jU;
-      const eU = null !== (jU = UU.warnings) && void 0 !== jU ? jU : [],
-        nU = UU.errors.length > 0 && 0 === UU.moreErrors && UU.errors.every((UU => null !== UU.file && wU.some((jU => UU.message.includes(jU))) && eU.some((jU => jU.file === UU.file && jU.line === UU.line))));
-      return nU ? {
-        forWarnings: nU,
-        errors: eU,
+    function Qe(ee) {
+      var Pe;
+      const Ne = null !== (Pe = ee.warnings) && void 0 !== Pe ? Pe : [],
+        Me = ee.errors.length > 0 && 0 === ee.moreErrors && ee.errors.every((ee => null !== ee.file && se.some((Pe => ee.message.includes(Pe))) && Ne.some((Pe => Pe.file === ee.file && Pe.line === ee.line))));
+      return Me ? {
+        forWarnings: Me,
+        errors: Ne,
         warnings: []
       } : {
-        forWarnings: nU,
-        errors: UU.errors,
-        warnings: eU
+        forWarnings: Me,
+        errors: ee.errors,
+        warnings: Ne
       }
     }
 
-    function uU(UU, jU, eU) {
-      let nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, KU.C)();
-      return AU(UU, UU.IG(jU, (0, pU.shaderPackTextures)()), eU, nU)
+    function xe(ee, Pe, Ne) {
+      let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, te.y)();
+      return Re(ee, ee.fn(Pe, (0, Ye.shaderPackTextures)()), Ne, Me)
     }
-    async function AU(UU, jU, eU, FU) {
-      if (jU.errors.length > 0) return JU(UU, jU.errors, jU);
-      const OU = await
-      function(UU) {
-        return (0, KU.d)(UU, "validate the shader pack")
-      }(FU);
-      if (!OU) return null;
-      if (void 0 !== eU && (0, nU.r)(eU)) return JU(UU, [], jU);
-      const pU = await async function(UU) {
+    async function Re(ee, Pe, Ne, qe) {
+      if (Pe.errors.length > 0) return me(ee, Pe.errors, Pe);
+      const ye = await
+      function(ee) {
+        return (0, te.c)(ee, "validate the shader pack")
+      }(qe);
+      if (!ye) return null;
+      if (void 0 !== Ne && (0, Me.v)(Ne)) return me(ee, [], Pe);
+      const Ye = await async function(ee) {
         try {
-          return await UU.requestDevice()
-        } catch (jU) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", jU), null
+          return await ee.requestDevice()
+        } catch (Pe) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", Pe), null
         }
-      }(OU);
-      if (!pU) return null;
-      let TU = !1;
-      pU.lost.then((() => {
-        TU = !0
+      }(ye);
+      if (!Ye) return null;
+      let le = !1;
+      Ye.lost.then((() => {
+        le = !0
       }));
       try {
-        const eU = await Promise.all(jU.validationModules.map((jU => async function(UU, jU, eU) {
-          jU.pushErrorScope("validation");
-          const nU = jU.createShaderModule({
-              code: eU.code
+        const Ne = await Promise.all(Pe.validationModules.map((Pe => async function(ee, Pe, Ne) {
+          Pe.pushErrorScope("validation");
+          const Me = Pe.createShaderModule({
+              code: Ne.code
             }),
-            FU = jU.popErrorScope(),
+            qe = Pe.popErrorScope(),
             {
-              messages: OU
-            } = await nU.getCompilationInfo(),
-            pU = OU.filter((UU => "error" === UU.type)).map((jU => UU.mapValidationMessage(eU, jU))),
-            KU = await FU;
-          KU && 0 === pU.length && pU.push({
+              messages: ye
+            } = await Me.getCompilationInfo(),
+            Ye = ye.filter((ee => "error" === ee.type)).map((Pe => ee.mapValidationMessage(Ne, Pe))),
+            te = await qe;
+          te && 0 === Ye.length && Ye.push({
             file: null,
             line: 0,
-            message: KU.message,
-            variants: [eU.key]
+            message: te.message,
+            variants: [Ne.key]
           });
-          return pU
-        }(UU, pU, jU))));
-        return TU ? null : JU(UU, UU.iG(eU.flat()), jU)
-      } catch (wU) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", wU), null
+          return Ye
+        }(ee, Ye, Pe))));
+        return le ? null : me(ee, ee.PU(Ne.flat()), Pe)
+      } catch (se) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", se), null
       } finally {
-        pU.destroy()
+        Ye.destroy()
       }
     }
-    async function lU(UU, jU) {
-      var eU, nU;
-      let TU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => jU.IG((0, OU.storedShaderPackFiles)(UU), (0, pU.shaderPackTextures)());
-      if (!(0, OU.shaderPackNeedsCheck)(UU, jU) || (0, OU.isOtherApiVersion)(UU) || null !== (eU = UU.validation) && void 0 !== eU && eU.failedInGame) return UU;
-      const wU = await AU(jU, TU(), (0, FU.shippedPresetOf)(UU), (0, KU.C)());
-      if (!wU) return UU;
-      const qU = !1 === (null === (nU = UU.validation) || void 0 === nU ? void 0 : nU.ok) && !UU.validation.fromRecheck,
-        uU = {
-          ...UU,
-          validation: qU ? wU : {
-            ...wU,
+    async function Le(ee, Pe) {
+      var Ne, Me;
+      let le = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => Pe.fn((0, ye.storedShaderPackFiles)(ee), (0, Ye.shaderPackTextures)());
+      if (!(0, ye.shaderPackNeedsCheck)(ee, Pe) || (0, ye.isOtherApiVersion)(ee) || null !== (Ne = ee.validation) && void 0 !== Ne && Ne.failedInGame) return ee;
+      const se = await Re(Pe, le(), (0, qe.shippedPresetOf)(ee), (0, te.y)());
+      if (!se) return ee;
+      const Qe = !1 === (null === (Me = ee.validation) || void 0 === Me ? void 0 : Me.ok) && !ee.validation.fromRecheck,
+        xe = {
+          ...ee,
+          validation: Qe ? se : {
+            ...se,
             fromRecheck: !0
           }
         };
-      return await (0, OU.replaceShaderPack)(UU, uU, jU) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), uU
+      return await (0, ye.replaceShaderPack)(ee, xe, Pe) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), xe
     }
 
-    function JU(UU, jU, eU) {
+    function me(ee, Pe, Ne) {
       return {
-        headerVersion: (0, OU.pageShaderPackValidationVersion)(UU),
-        ok: 0 === jU.length,
-        errors: jU.slice(0, TU),
-        moreErrors: Math.max(0, jU.length - TU),
-        offInStrict: eU.offInStrict,
-        warnings: eU.warnings
+        headerVersion: (0, ye.pageShaderPackValidationVersion)(ee),
+        ok: 0 === Pe.length,
+        errors: Pe.slice(0, le),
+        moreErrors: Math.max(0, Pe.length - le),
+        offInStrict: Ne.offInStrict,
+        warnings: Ne.warnings
       }
     }
   },
-  8079: (UU, jU, eU) => {
-    eU.d(jU, {
-      A: () => pU,
-      D: () => nU,
-      G: () => AU,
-      K: () => qU,
-      L: () => DU,
-      O: () => uU,
-      S: () => wU,
-      b: () => WU,
-      d: () => zU,
-      e: () => aU,
-      f: () => lU,
-      i: () => HU,
-      k: () => JU,
-      n: () => LU,
-      p: () => TU,
-      s: () => FU,
-      u: () => RU,
-      w: () => OU,
-      x: () => KU
+  7942: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      D: () => ye,
+      E: () => te,
+      F: () => Ye,
+      J: () => Me,
+      L: () => Re,
+      M: () => Qe,
+      Q: () => Fe,
+      R: () => xe,
+      S: () => se,
+      e: () => he,
+      f: () => He,
+      j: () => ue,
+      m: () => Le,
+      p: () => Ve,
+      q: () => me,
+      r: () => Ze,
+      u: () => le,
+      w: () => qe,
+      z: () => Se
     });
-    const nU = ["forest", "desert", "water", "night", "cave"];
-    const FU = {
+    const Me = ["forest", "desert", "water", "night", "cave"];
+    const qe = {
         full: {
           width: 3840,
           height: 2160
@@ -232,59 +232,59 @@ export const modules = {
           height: 360
         }
       },
-      OU = ["popular", "updated", "newest"],
-      pU = 3,
-      KU = 32,
-      TU = 300;
+      ye = ["popular", "updated", "newest"],
+      Ye = 3,
+      te = 32,
+      le = 300;
 
-    function wU(UU, jU) {
-      return UU.slice(0, jU).replace(/[\uD800-\uDBFF]$/, "")
+    function se(ee, Pe) {
+      return ee.slice(0, Pe).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const qU = 64,
-      uU = 512,
-      AU = 18e5;
+    const Qe = 64,
+      xe = 512,
+      Re = 18e5;
 
-    function lU(UU) {
-      const jU = UU,
-        eU = null === jU || void 0 === jU ? void 0 : jU.files;
-      return "number" === typeof(null === jU || void 0 === jU ? void 0 : jU.apiVersion) && "string" === typeof jU.name && (null === jU.author || "string" === typeof jU.author) && (void 0 === jU.keepCircleShadows || "boolean" === typeof jU.keepCircleShadows) && "object" === typeof eU && null !== eU && Object.values(eU).every((UU => "string" === typeof UU))
+    function Le(ee) {
+      const Pe = ee,
+        Ne = null === Pe || void 0 === Pe ? void 0 : Pe.files;
+      return "number" === typeof(null === Pe || void 0 === Pe ? void 0 : Pe.apiVersion) && "string" === typeof Pe.name && (null === Pe.author || "string" === typeof Pe.author) && (void 0 === Pe.keepCircleShadows || "boolean" === typeof Pe.keepCircleShadows) && "object" === typeof Ne && null !== Ne && Object.values(Ne).every((ee => "string" === typeof ee))
     }
 
-    function JU(UU, jU) {
+    function me(ee, Pe) {
       return {
-        apiVersion: jU.apiVersion,
-        name: UU.name,
-        author: UU.ownerName,
-        description: UU.description || null,
-        keepCircleShadows: !0 === jU.keepCircleShadows
+        apiVersion: Pe.apiVersion,
+        name: ee.name,
+        author: ee.ownerName,
+        description: ee.description || null,
+        keepCircleShadows: !0 === Pe.keepCircleShadows
       }
     }
-    const WU = "Bloxdhub",
-      aU = "https://bloxdhub.com/shaders";
+    const he = "Bloxdhub",
+      ue = "https://bloxdhub.com/shaders";
 
-    function zU(UU) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(UU)}`
+    function He(ee) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(ee)}`
     }
-    const fU = "Screenshot generation failed.",
-      tU = "Its screenshots couldn't be generated:";
+    const Xe = "Screenshot generation failed.",
+      de = "Its screenshots couldn't be generated:";
 
-    function HU(UU) {
-      var jU;
-      return UU === fU || null !== (jU = null === UU || void 0 === UU ? void 0 : UU.startsWith(tU)) && void 0 !== jU && jU
-    }
-
-    function DU(UU, jU) {
-      return `shaderPacks/${UU}/${jU}.json`
+    function Ve(ee) {
+      var Pe;
+      return ee === Xe || null !== (Pe = null === ee || void 0 === ee ? void 0 : ee.startsWith(de)) && void 0 !== Pe && Pe
     }
 
-    function RU(UU, jU, eU, nU) {
-      return null === jU.renderId ? LU(UU, jU.baselineVersion, eU, nU) : `${UU}/${function(UU,jU,eU,nU){return`shaderPacks/${UU}/${jU}/${eU}-${nU}.webp`}(jU.packId,jU.renderId,eU,nU)}`
+    function Fe(ee, Pe) {
+      return `shaderPacks/${ee}/${Pe}.json`
     }
 
-    function LU(UU, jU, eU, nU) {
-      return `${UU}/${function(UU,jU,eU){return`shaderPacks/baseline/${UU}/${jU}-${eU}.webp`}(jU,eU,nU)}`
+    function Se(ee, Pe, Ne, Me) {
+      return null === Pe.renderId ? Ze(ee, Pe.baselineVersion, Ne, Me) : `${ee}/${function(ee,Pe,Ne,Me){return`shaderPacks/${ee}/${Pe}/${Ne}-${Me}.webp`}(Pe.packId,Pe.renderId,Ne,Me)}`
+    }
+
+    function Ze(ee, Pe, Ne, Me) {
+      return `${ee}/${function(ee,Pe,Ne){return`shaderPacks/baseline/${ee}/${Pe}-${Ne}.webp`}(Pe,Ne,Me)}`
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

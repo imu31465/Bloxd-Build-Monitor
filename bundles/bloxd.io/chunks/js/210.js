@@ -1,22 +1,22 @@
 export const id = 210;
 export const ids = [210];
 export const modules = {
-  10532: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      BloxdDiscordActivitySdk: () => LU
+  10369: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      BloxdDiscordActivitySdk: () => Ze
     });
-    var nU = eU(10536),
-      FU = eU(457),
-      OU = eU(783),
-      pU = eU(2427),
-      KU = eU(1827),
-      TU = eU(15),
-      wU = eU(1545),
-      qU = eU(136),
-      uU = eU(1527),
-      AU = eU(1586),
-      lU = eU(3185);
-    const JU = {
+    var Me = Ne(10378),
+      qe = Ne(445),
+      ye = Ne(755),
+      Ye = Ne(2398),
+      te = Ne(1818),
+      le = Ne(23),
+      se = Ne(1550),
+      Qe = Ne(124),
+      xe = Ne(1535),
+      Re = Ne(1590),
+      Le = Ne(3123);
+    const me = {
         Minigames: "Playing",
         Puzzle: "Solving",
         Escape: "Escaping",
@@ -48,342 +48,342 @@ export const modules = {
         Adventure: "Adventuring",
         Other: "Being mischievous"
       },
-      WU = {
+      he = {
         goalRush: "Playing",
         heroesvbrainrots: "Battling",
         hideseek: "Playing",
         bingo: "Playing"
       };
-    async function aU() {
-      const UU = (0, KU.d)(),
+    async function ue() {
+      const ee = (0, te.e)(),
         {
-          verb: jU,
-          title: eU
-        } = await async function(UU) {
-          var jU;
-          const eU = "Playing";
-          if ((0, OU.I)(UU)) return {
-            verb: eU,
+          verb: Pe,
+          title: Ne
+        } = await async function(ee) {
+          var Pe;
+          const Ne = "Playing";
+          if ((0, ye.B)(ee)) return {
+            verb: Ne,
             title: "Bloxd"
           };
-          const nU = (0, qU.k)(UU);
-          var FU;
-          if (null !== nU) return {
-            verb: null !== (FU = WU[UU]) && void 0 !== FU ? FU : JU[nU.type],
-            title: await (0, uU.L)(AU.e.ENGLISH, nU.title)
+          const Me = (0, Qe.r)(ee);
+          var qe;
+          if (null !== Me) return {
+            verb: null !== (qe = he[ee]) && void 0 !== qe ? qe : me[Me.type],
+            title: await (0, xe.A)(Re.d.ENGLISH, Me.title)
           };
-          const pU = await (0, lU.d)(UU);
+          const Ye = await (0, Le.d)(ee);
           return {
-            verb: null !== (jU = pU && JU[pU.gameCategory]) && void 0 !== jU ? jU : eU,
-            title: (null === pU || void 0 === pU ? void 0 : pU.name) || "a Custom World"
+            verb: null !== (Pe = Ye && me[Ye.gameCategory]) && void 0 !== Pe ? Pe : Ne,
+            title: (null === Ye || void 0 === Ye ? void 0 : Ye.name) || "a Custom World"
           }
-        }(UU.requestedGameNameWithVariation);
-      if ((0, KU.h)(UU)) return {
-        primary: `${jU} in a Discord World`
+        }(ee.requestedGameNameWithVariation);
+      if ((0, te.h)(ee)) return {
+        primary: `${Pe} in a Discord World`
       };
-      const nU = `${jU} in ${eU}`;
-      return (0, OU.I)(UU.lobbyName) ? {
-        primary: nU
+      const Me = `${Pe} in ${Ne}`;
+      return (0, ye.B)(ee.lobbyName) ? {
+        primary: Me
       } : {
-        primary: nU,
-        secondary: `Lobby ${UU.lobbyName}`
+        primary: Me,
+        secondary: `Lobby ${ee.lobbyName}`
       }
     }
-    var zU = eU(258);
-    class fU {
-      constructor(UU, jU, eU) {
-        this.fetchCount = UU, this.subscribeToCount = jU, this.onChange = eU, this.count = null
+    var He = Ne(264);
+    class Xe {
+      constructor(ee, Pe, Ne) {
+        this.fetchCount = ee, this.subscribeToCount = Pe, this.onChange = Ne, this.count = null
       }
       async start() {
-        this.subscribeToCount((UU => {
-          this.set(UU)
-        })).catch((UU => {
-          console.error("Failed to follow the Discord Activity's participants:", UU)
+        this.subscribeToCount((ee => {
+          this.set(ee)
+        })).catch((ee => {
+          console.error("Failed to follow the Discord Activity's participants:", ee)
         }));
         try {
-          const UU = await this.fetchCount();
-          null === this.count && (this.count = UU)
-        } catch (UU) {
-          console.error("Failed to get the Discord Activity's participants:", UU)
+          const ee = await this.fetchCount();
+          null === this.count && (this.count = ee)
+        } catch (ee) {
+          console.error("Failed to get the Discord Activity's participants:", ee)
         }
       }
       getCount() {
         return this.count
       }
-      set(UU) {
-        UU !== this.count && (this.count = UU, this.onChange())
+      set(ee) {
+        ee !== this.count && (this.count = ee, this.onChange())
       }
     }
-    var tU = eU(2585);
-    class HU {
-      constructor(UU) {
-        this.discordSdk = UU
+    var de = Ne(2547);
+    class Ve {
+      constructor(ee) {
+        this.discordSdk = ee
       }
       async getSkus() {
         const {
-          skus: UU
-        } = await (0, tU.d)("getSkus", this.discordSdk.commands.getSkus()), jU = AU.h.get().getCurrentLanguageCode();
-        return UU.map((UU => {
+          skus: ee
+        } = await (0, de.g)("getSkus", this.discordSdk.commands.getSkus()), Pe = Re.h.get().getCurrentLanguageCode();
+        return ee.map((ee => {
           let {
-            id: eU,
-            price: FU
-          } = UU;
+            id: Ne,
+            price: qe
+          } = ee;
           return {
-            id: eU,
-            displayPrice: nU.g.formatPrice(FU, jU)
+            id: Ne,
+            displayPrice: Me.k.formatPrice(qe, Pe)
           }
         }))
       }
       async getEntitlements() {
-        return (await (0, tU.d)("getEntitlements", this.discordSdk.commands.getEntitlements())).entitlements
+        return (await (0, de.g)("getEntitlements", this.discordSdk.commands.getEntitlements())).entitlements
       }
-      startPurchase(UU) {
-        return (0, tU.d)("startPurchase", this.discordSdk.commands.startPurchase({
-          sku_id: UU
+      startPurchase(ee) {
+        return (0, de.g)("startPurchase", this.discordSdk.commands.startPurchase({
+          sku_id: ee
         }))
       }
-      async onEntitlementCreated(UU) {
-        const jU = jU => {
+      async onEntitlementCreated(ee) {
+        const Pe = Pe => {
           let {
-            entitlement: eU
-          } = jU;
-          UU(eU)
+            entitlement: Ne
+          } = Pe;
+          ee(Ne)
         };
-        return await (0, tU.d)("subscribe", this.discordSdk.subscribe("ENTITLEMENT_CREATE", jU)), () => {
-          (0, tU.d)("unsubscribe", this.discordSdk.unsubscribe("ENTITLEMENT_CREATE", jU)).catch((UU => {
-            console.error("Billing: unsubscribing from Discord's ENTITLEMENT_CREATE failed:", UU)
+        return await (0, de.g)("subscribe", this.discordSdk.subscribe("ENTITLEMENT_CREATE", Pe)), () => {
+          (0, de.g)("unsubscribe", this.discordSdk.unsubscribe("ENTITLEMENT_CREATE", Pe)).catch((ee => {
+            console.error("Billing: unsubscribing from Discord's ENTITLEMENT_CREATE failed:", ee)
           }))
         }
       }
     }
-    var DU = function(UU) {
-        return UU.APPLICATION_COMMANDS = "applications.commands", UU.IDENTIFY = "identify", UU.GUILDS = "guilds", UU.READ_DM_CHANNELS = "dm_channels.read", UU.WRITE_ACTIVITIES = "rpc.activities.write", UU
-      }(DU || {}),
-      RU = function(UU) {
-        return UU[UU.PLAYING = 0] = "PLAYING", UU
-      }(RU || {});
-    class LU {
-      constructor(UU) {
-        this.discordSdk = UU, this.guildNameCache = {}, this.startTime = Date.now(), this.cachedAccessToken = null, this.activityUpdateId = 0, this.authenticatedAccessToken = null, this.presence = null, this.participants = new fU((async () => {
+    var Fe = function(ee) {
+        return ee.APPLICATION_COMMANDS = "applications.commands", ee.IDENTIFY = "identify", ee.GUILDS = "guilds", ee.READ_DM_CHANNELS = "dm_channels.read", ee.WRITE_ACTIVITIES = "rpc.activities.write", ee
+      }(Fe || {}),
+      Se = function(ee) {
+        return ee[ee.PLAYING = 0] = "PLAYING", ee
+      }(Se || {});
+    class Ze {
+      constructor(ee) {
+        this.discordSdk = ee, this.guildNameCache = {}, this.startTime = Date.now(), this.cachedAccessToken = null, this.activityUpdateId = 0, this.authenticatedAccessToken = null, this.presence = null, this.participants = new Xe((async () => {
           const {
-            participants: UU
-          } = await (0, tU.d)("getActivityInstanceConnectedParticipants", this.discordSdk.commands.getActivityInstanceConnectedParticipants());
-          return UU.length
-        }), (UU => (0, tU.d)("subscribe", this.discordSdk.subscribe("ACTIVITY_INSTANCE_PARTICIPANTS_UPDATE", (jU => {
+            participants: ee
+          } = await (0, de.g)("getActivityInstanceConnectedParticipants", this.discordSdk.commands.getActivityInstanceConnectedParticipants());
+          return ee.length
+        }), (ee => (0, de.g)("subscribe", this.discordSdk.subscribe("ACTIVITY_INSTANCE_PARTICIPANTS_UPDATE", (Pe => {
           let {
-            participants: eU
-          } = jU;
-          UU(eU.length)
+            participants: Ne
+          } = Pe;
+          ee(Ne.length)
         })))), (() => {
           null !== this.presence && null !== this.presence.partyCap && this.sendPresence()
-        })), this.store = void 0, this.store = new HU(UU)
+        })), this.store = void 0, this.store = new Ve(ee)
       }
       static async setup() {
-        console.log("Setting up Discord SDK with client id", wU.e.discordClientID);
-        const UU = new nU.c(wU.e.discordClientID, {
+        console.log("Setting up Discord SDK with client id", se.d.discordClientID);
+        const ee = new Me.d(se.d.discordClientID, {
           disableConsoleLogOverride: !0
         });
-        let jU = !1;
+        let Pe = !1;
         setTimeout((() => {
-          jU || (console.warn("Discord SDK took too long to initialize"), (0, pU.reloadBloxd)())
-        }), 15e3), await UU.ready(), jU = !0;
-        const eU = new LU(UU);
-        return eU.isMobilePlatform() ? (eU.applyDiscordSafeAreaNotch(), window.addEventListener("resize", (() => {
-          eU.applyDiscordSafeAreaNotch()
-        }))) : await eU.encourageHardwareAcceleration(), eU
+          Pe || (console.warn("Discord SDK took too long to initialize"), (0, Ye.reloadBloxd)())
+        }), 15e3), await ee.ready(), Pe = !0;
+        const Ne = new Ze(ee);
+        return Ne.isMobilePlatform() ? (Ne.applyDiscordSafeAreaNotch(), window.addEventListener("resize", (() => {
+          Ne.applyDiscordSafeAreaNotch()
+        }))) : await Ne.encourageHardwareAcceleration(), Ne
       }
       async encourageHardwareAcceleration() {
         try {
           const {
-            enabled: UU
-          } = await (0, tU.d)("encourageHardwareAcceleration", this.discordSdk.commands.encourageHardwareAcceleration());
-          UU || console.warn("Hardware acceleration not enabled in the Discord client")
-        } catch (UU) {
-          console.error("Failed to encourage hardware acceleration in the Discord client", UU)
+            enabled: ee
+          } = await (0, de.g)("encourageHardwareAcceleration", this.discordSdk.commands.encourageHardwareAcceleration());
+          ee || console.warn("Hardware acceleration not enabled in the Discord client")
+        } catch (ee) {
+          console.error("Failed to encourage hardware acceleration in the Discord client", ee)
         }
       }
-      async updateActivityDescription(UU) {
-        const jU = ++this.activityUpdateId,
+      async updateActivityDescription(ee) {
+        const Pe = ++this.activityUpdateId,
           {
-            primary: eU,
-            secondary: nU
-          } = "homePage" === UU ? {
+            primary: Ne,
+            secondary: Me
+          } = "homePage" === ee ? {
             primary: "Chilling in the Main Menu",
             secondary: void 0
-          } : await aU();
-        var FU, OU;
-        jU === this.activityUpdateId && (this.presence = {
-          details: eU,
-          state: nU,
-          partyCap: (FU = "homePage" === UU, OU = (0, KU.h)((0, KU.d)()), FU || OU ? zU.d : null)
+          } : await ue();
+        var qe, ye;
+        Pe === this.activityUpdateId && (this.presence = {
+          details: Ne,
+          state: Me,
+          partyCap: (qe = "homePage" === ee, ye = (0, te.h)((0, te.e)()), qe || ye ? He.c : null)
         }, await this.sendPresence())
       }
       async sendPresence() {
         if (null === this.authenticatedAccessToken || null === this.presence) return;
         const {
-          details: UU,
-          state: jU,
-          partyCap: eU
-        } = this.presence, nU = (FU = this.participants.getCount(), OU = eU, null === FU || null === OU ? null : [Math.min(FU, OU), OU]);
-        var FU, OU;
-        await (0, tU.d)("setActivity", this.discordSdk.commands.setActivity({
+          details: ee,
+          state: Pe,
+          partyCap: Ne
+        } = this.presence, Me = (qe = this.participants.getCount(), ye = Ne, null === qe || null === ye ? null : [Math.min(qe, ye), ye]);
+        var qe, ye;
+        await (0, de.g)("setActivity", this.discordSdk.commands.setActivity({
           activity: {
-            type: RU.PLAYING,
-            details: UU,
-            state: jU,
+            type: Se.PLAYING,
+            details: ee,
+            state: Pe,
             assets: {
               large_image: "icon",
-              large_text: UU
+              large_text: ee
             },
             timestamps: {
               start: this.startTime
             },
-            party: null === nU ? void 0 : {
-              size: nU
+            party: null === Me ? void 0 : {
+              size: Me
             }
           }
-        })).catch((jU => {
-          console.error(`Failed to update Discord activity rich presence with description="${UU}":`, jU)
+        })).catch((Pe => {
+          console.error(`Failed to update Discord activity rich presence with description="${ee}":`, Pe)
         }))
       }
-      async invite(UU, jU) {
+      async invite(ee, Pe) {
         try {
-          return await (0, tU.d)("openInviteDialog", this.discordSdk.commands.openInviteDialog()), "dialog"
-        } catch (nU) {
-          console.log("Discord's invite dialog didn't open, so sharing a link instead:", nU)
+          return await (0, de.g)("openInviteDialog", this.discordSdk.commands.openInviteDialog()), "dialog"
+        } catch (Me) {
+          console.log("Discord's invite dialog didn't open, so sharing a link instead:", Me)
         }
         const {
-          success: eU
-        } = await (0, tU.d)("shareLink", this.discordSdk.commands.shareLink({
-          message: jU,
-          custom_id: null !== UU && void 0 !== UU ? UU : void 0
+          success: Ne
+        } = await (0, de.g)("shareLink", this.discordSdk.commands.shareLink({
+          message: Pe,
+          custom_id: null !== ee && void 0 !== ee ? ee : void 0
         }));
-        return eU ? "share_link" : "share_link_closed"
+        return Ne ? "share_link" : "share_link_closed"
       }
       getLaunchCustomId() {
         return this.discordSdk.customId
       }
       getCurrentChannelType() {
         const {
-          channelId: UU,
-          guildId: jU
+          channelId: ee,
+          guildId: Pe
         } = this.getCurrentChannelAndGuild();
-        return null !== jU ? FU.e.GUILD : null !== UU ? FU.e.DM : null
+        return null !== Pe ? qe.e.GUILD : null !== ee ? qe.e.DM : null
       }
       getRequiredScopeForCurrentChannel() {
-        const UU = this.getCurrentChannelType(),
-          jU = [DU.APPLICATION_COMMANDS, DU.IDENTIFY, DU.GUILDS, DU.WRITE_ACTIVITIES];
-        switch (UU) {
-          case FU.e.DM:
-          case FU.e.GUILD:
-            return [...jU];
+        const ee = this.getCurrentChannelType(),
+          Pe = [Fe.APPLICATION_COMMANDS, Fe.IDENTIFY, Fe.GUILDS, Fe.WRITE_ACTIVITIES];
+        switch (ee) {
+          case qe.e.DM:
+          case qe.e.GUILD:
+            return [...Pe];
           default:
-            throw new Error(`Unknown Discord channel type: ${UU}`)
+            throw new Error(`Unknown Discord channel type: ${ee}`)
         }
       }
       getCurrentChannelAndGuild() {
         const {
-          channelId: UU,
-          guildId: jU
+          channelId: ee,
+          guildId: Pe
         } = this.discordSdk;
         return {
-          channelId: null !== UU && void 0 !== UU ? UU : null,
-          guildId: null !== jU && void 0 !== jU ? jU : null
+          channelId: null !== ee && void 0 !== ee ? ee : null,
+          guildId: null !== Pe && void 0 !== Pe ? Pe : null
         }
       }
       async askDiscordUserForAuthorization() {
-        const UU = this.getRequiredScopeForCurrentChannel(),
+        const ee = this.getRequiredScopeForCurrentChannel(),
           {
-            code: jU
-          } = await (0, tU.d)("authorize", this.discordSdk.commands.authorize({
-            client_id: wU.e.discordClientID,
+            code: Pe
+          } = await (0, de.g)("authorize", this.discordSdk.commands.authorize({
+            client_id: se.d.discordClientID,
             response_type: "code",
             state: "",
             prompt: "none",
-            scope: UU
+            scope: ee
           }));
-        return jU
+        return Pe
       }
       getCachedAccessToken() {
         return this.cachedAccessToken
       }
-      setCachedAccessToken(UU) {
-        this.cachedAccessToken = UU
+      setCachedAccessToken(ee) {
+        this.cachedAccessToken = ee
       }
-      isAuthenticatedWith(UU) {
-        return this.authenticatedAccessToken === UU
+      isAuthenticatedWith(ee) {
+        return this.authenticatedAccessToken === ee
       }
-      registerGuild(UU, jU) {
-        this.guildNameCache[UU] = jU
+      registerGuild(ee, Pe) {
+        this.guildNameCache[ee] = Pe
       }
-      async authenticate(UU) {
-        await (0, tU.d)("authenticate", this.discordSdk.commands.authenticate({
-          access_token: UU
+      async authenticate(ee) {
+        await (0, de.g)("authenticate", this.discordSdk.commands.authenticate({
+          access_token: ee
         }));
-        const jU = null === this.authenticatedAccessToken;
-        this.authenticatedAccessToken = UU, jU && this.participants.start().then((() => this.sendPresence()))
+        const Pe = null === this.authenticatedAccessToken;
+        this.authenticatedAccessToken = ee, Pe && this.participants.start().then((() => this.sendPresence()))
       }
       async getUserLocale() {
         try {
           const {
-            locale: UU
-          } = await (0, tU.d)("userSettingsGetLocale", this.discordSdk.commands.userSettingsGetLocale());
-          return UU
-        } catch (UU) {
-          return console.error("Failed to get user locale from Discord:", UU), null
+            locale: ee
+          } = await (0, de.g)("userSettingsGetLocale", this.discordSdk.commands.userSettingsGetLocale());
+          return ee
+        } catch (ee) {
+          return console.error("Failed to get user locale from Discord:", ee), null
         }
       }
-      async getChannelName(UU) {
-        return (0, tU.d)("getChannel", this.discordSdk.commands.getChannel({
-          channel_id: UU
-        })).then((UU => UU.name)).catch((() => "Your Current Discord Chat"))
+      async getChannelName(ee) {
+        return (0, de.g)("getChannel", this.discordSdk.commands.getChannel({
+          channel_id: ee
+        })).then((ee => ee.name)).catch((() => "Your Current Discord Chat"))
       }
-      async getDiscordContextFromChannelId(UU) {
-        const jU = await this.getChannelName(UU);
-        return FU.g.from({
-          type: FU.e.DM,
-          channelId: UU,
-          channelName: jU
+      async getDiscordContextFromChannelId(ee) {
+        const Pe = await this.getChannelName(ee);
+        return qe.k.from({
+          type: qe.e.DM,
+          channelId: ee,
+          channelName: Pe
         })
       }
-      getDiscordContextFromGuildId(UU) {
-        const jU = this.guildNameCache[UU];
-        return (0, OU.I)(jU) ? null : FU.f.from({
-          type: FU.e.GUILD,
-          guildId: UU,
-          guildName: jU
+      getDiscordContextFromGuildId(ee) {
+        const Pe = this.guildNameCache[ee];
+        return (0, ye.B)(Pe) ? null : qe.h.from({
+          type: qe.e.GUILD,
+          guildId: ee,
+          guildName: Pe
         })
       }
       async getCurrentDiscordContext() {
         const {
-          channelId: UU,
-          guildId: jU
+          channelId: ee,
+          guildId: Pe
         } = this.getCurrentChannelAndGuild();
-        return null !== jU ? this.getDiscordContextFromGuildId(jU) : null !== UU ? this.getDiscordContextFromChannelId(UU) : null
+        return null !== Pe ? this.getDiscordContextFromGuildId(Pe) : null !== ee ? this.getDiscordContextFromChannelId(ee) : null
       }
-      async openExternalLink(UU) {
-        await (0, tU.d)("openExternalLink", this.discordSdk.commands.openExternalLink({
-          url: UU
+      async openExternalLink(ee) {
+        await (0, de.g)("openExternalLink", this.discordSdk.commands.openExternalLink({
+          url: ee
         }))
       }
-      exit(UU) {
-        console.log("Exiting Discord Activity:", UU), this.discordSdk.close(nU.i.CLOSE_NORMAL, UU)
+      exit(ee) {
+        console.log("Exiting Discord Activity:", ee), this.discordSdk.close(Me.m.CLOSE_NORMAL, ee)
       }
       isMobilePlatform() {
-        return this.discordSdk.platform === nU.e.MOBILE
+        return this.discordSdk.platform === Me.g.MOBILE
       }
       applyDiscordSafeAreaNotch() {
-        const UU = getComputedStyle(document.documentElement),
-          jU = (jU, eU) => {
-            const nU = parseFloat(UU.getPropertyValue(`--discord-safe-area-inset-${jU}`));
-            return isNaN(nU) || 0 === eU ? 0 : nU / eU * 100
+        const ee = getComputedStyle(document.documentElement),
+          Pe = (Pe, Ne) => {
+            const Me = parseFloat(ee.getPropertyValue(`--discord-safe-area-inset-${Pe}`));
+            return isNaN(Me) || 0 === Ne ? 0 : Me / Ne * 100
           };
-        TU.e.set({
+        le.d.set({
           notchSize: {
-            top: jU("top", window.innerHeight),
-            right: Math.max(jU("right", window.innerWidth), 7),
+            top: Pe("top", window.innerHeight),
+            right: Math.max(Pe("right", window.innerWidth), 7),
             bottom: 0,
-            left: jU("left", window.innerWidth)
+            left: Pe("left", window.innerWidth)
           }
         })
       }
@@ -391,4 +391,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

@@ -1,44 +1,44 @@
 export const id = 268;
 export const ids = [268, 269];
 export const modules = {
-  38845: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      logProfilePictureLayerFailure: () => OU
+  38375: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      logProfilePictureLayerFailure: () => ye
     });
-    var nU = eU(1686),
-      FU = eU(38851);
+    var Me = Ne(1670),
+      qe = Ne(38380);
 
-    function OU(UU, jU, eU, OU) {
-      (0, nU.logClientLineFromEveryPage)("profile picture layer failed to load", {
+    function ye(ee, Pe, Ne, ye) {
+      (0, Me.logClientLineFromEveryPage)("profile picture layer failed to load", {
         site: "profilePicture",
-        layer: UU,
-        src: jU,
-        outcome: eU,
-        failures: String(OU),
-        ...(0, FU.deviceLogFields)()
+        layer: ee,
+        src: Pe,
+        outcome: Ne,
+        failures: String(ye),
+        ...(0, qe.deviceLogFields)()
       })
     }
   },
-  38851: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      deviceLogFields: () => pU
+  38380: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      deviceLogFields: () => Ye
     });
-    var nU = eU(3214),
-      FU = eU(977);
+    var Me = Ne(3149),
+      qe = Ne(961);
 
-    function OU(UU) {
-      return "number" === typeof UU && Number.isFinite(UU) && UU > 0 ? String(UU) : "unknown"
+    function ye(ee) {
+      return "number" === typeof ee && Number.isFinite(ee) && ee > 0 ? String(ee) : "unknown"
     }
 
-    function pU() {
-      var UU;
+    function Ye() {
+      var ee;
       return {
-        gpu: null !== (UU = (0, FU.y)()) && void 0 !== UU ? UU : "unknown",
-        deviceMemory: OU((0, nU.p)()),
-        cores: OU(navigator.hardwareConcurrency)
+        gpu: null !== (ee = (0, qe.A)()) && void 0 !== ee ? ee : "unknown",
+        deviceMemory: ye((0, Me.u)()),
+        cores: ye(navigator.hardwareConcurrency)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

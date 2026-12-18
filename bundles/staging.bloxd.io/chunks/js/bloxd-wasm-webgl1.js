@@ -1,2232 +1,2247 @@
 export const id = 7;
 export const ids = [7];
 export const modules = {
-  46729: (UU, jU, eU) => {
-    UU.exports = eU.p + "static/media/bloxd_wasm_webgl1_bg.0964f1ed09d3a696edcb.wasm"
+  46219: (ee, Pe, Ne) => {
+    ee.exports = Ne.p + "static/media/bloxd_wasm_webgl1_bg.8f5dad91001070ec06ea.wasm"
   },
-  46721: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      bloxdWasmWebgl1: () => mj
+  46210: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      bloxdWasmWebgl1: () => BP
     });
-    var nU = {};
-    eU.r(nU), eU.d(nU, {
-      kA: () => FU,
-      R_: () => OU,
-      Renderer: () => pU,
-      oA: () => Cj,
-      le: () => KU,
-      default: () => Qj,
-      fC: () => TU,
-      initSync: () => gj,
-      We: () => wU,
-      bZ: () => qU,
-      qm: () => uU,
-      JA: () => AU,
-      WA: () => lU,
-      aA: () => JU,
-      zA: () => WU,
-      fA: () => aU,
-      tA: () => zU,
-      HA: () => fU,
-      L_: () => tU,
-      Ol: () => HU,
-      DA: () => DU,
-      S_: () => RU,
-      N_: () => LU,
-      o_: () => SU,
-      E_: () => cU,
-      B_: () => NU,
-      r_: () => XU,
-      Y_: () => oU,
-      YC: () => EU,
-      h_: () => BU,
-      y_: () => ZU,
-      i_: () => rU,
-      Um: () => YU,
-      RA: () => IU,
-      cA: () => GU,
-      Q_: () => hU
+    var Me = {};
+    Ne.r(Me), Ne.d(Me, {
+      sL: () => qe,
+      B5: () => ye,
+      Renderer: () => Ye,
+      iR: () => rP,
+      me: () => te,
+      default: () => GP,
+      YG: () => le,
+      initSync: () => gP,
+      We: () => se,
+      zD: () => Qe,
+      vG: () => xe,
+      DR: () => Re,
+      JR: () => Le,
+      vR: () => me,
+      pR: () => he,
+      nR: () => ue,
+      UR: () => He,
+      wR: () => Xe,
+      I5: () => de,
+      VL: () => Ve,
+      oR: () => Fe,
+      N_: () => Se,
+      q_: () => Ze,
+      y_: () => je,
+      Y_: () => Ke,
+      l_: () => ze,
+      Q_: () => We,
+      R_: () => ke,
+      sG: () => De,
+      L_: () => Je,
+      h_: () => ve,
+      F_: () => pe,
+      uG: () => Ae,
+      gR: () => ne,
+      rR: () => Ue,
+      S_: () => we
     });
-    class FU {
+    class qe {
       __destroy_into_raw() {
-        this.__wbg_generation !== CU && kU("kA");
-        const UU = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, sU.unregister(this), UU
+        this.__wbg_generation !== re && Ce("sL");
+        const ee = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, fe.unregister(this), ee
       }
       free() {
-        if (this.__wbg_generation !== CU) return void(this.__wbg_ptr = 0);
-        const UU = this.__destroy_into_raw();
-        Vj.Vdkk(UU, 0)
+        if (this.__wbg_generation !== re) return void(this.__wbg_ptr = 0);
+        const ee = this.__destroy_into_raw();
+        EP.Zpob(ee, 0)
       }
-      static bC() {
-        return Vj.GwUk() >>> 0
+      static mG() {
+        return EP.LvUo() >>> 0
       }
-      m_() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.QOhX(this.__wbg_ptr)
+      j_() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.gaGU(this.__wbg_ptr)
       }
-      k_() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.tYGF(this.__wbg_ptr) >>> 0
+      J_() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.hkLL(this.__wbg_ptr) >>> 0
       }
-      b_(UU, jU, eU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.uvH8(this.__wbg_ptr, UU, jU, eU) >>> 0
+      v_(ee, Pe, Ne) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.hMZ3(this.__wbg_ptr, ee, Pe, Ne) >>> 0
       }
-      BJ(UU, jU, eU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.ve5U(this.__wbg_ptr, UU, jU, eU) >>> 0
+      Im(ee, Pe, Ne) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.MioG(this.__wbg_ptr, ee, Pe, Ne) >>> 0
       }
-      M_() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.Cab0(this.__wbg_ptr) >>> 0
+      p_() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.gV4g(this.__wbg_ptr) >>> 0
       }
-      v_(UU, jU, eU, nU, FU, OU, pU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.S6X3(this.__wbg_ptr, UU, jU, eU, nU, FU, OU, pU)
+      A_(ee, Pe, Ne, Me, qe, ye, Ye) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.JM7y(this.__wbg_ptr, ee, Pe, Ne, Me, qe, ye, Ye)
       }
-      P_(UU, jU, eU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.jjXJ(this.__wbg_ptr, UU, jU, eU) >>> 0
+      U_(ee, Pe, Ne) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.Pi6m(this.__wbg_ptr, ee, Pe, Ne) >>> 0
       }
-      w6() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.Dxkv(this.__wbg_ptr) >>> 0
+      T_() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.CUnH(this.__wbg_ptr) >>> 0
       }
-      u6() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.apQh(this.__wbg_ptr) >>> 0
+      o_() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.rZ9p(this.__wbg_ptr) >>> 0
+      }
+      B_() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.xe98(this.__wbg_ptr) >>> 0
+      }
+      craft(ee, Pe, Ne) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.oXXI(this.__wbg_ptr, ee, Pe, Ne) >>> 0
+      }
+      f_(ee, Pe, Ne) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.vuYE(this.__wbg_ptr, ee, Pe, Ne) >>> 0
+      }
+      i_() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.OAB4(this.__wbg_ptr) >>> 0
+      }
+      H6(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.J8Is(this.__wbg_ptr, ee) >>> 0
+      }
+      w6(ee, Pe, Ne, Me, qe, ye) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.VkW6(this.__wbg_ptr, ee, Pe, Ne, Me, qe, ye) >>> 0
       }
       I6() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.KJcH(this.__wbg_ptr) >>> 0
-      }
-      craft(UU, jU, eU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.DKj4(this.__wbg_ptr, UU, jU, eU) >>> 0
-      }
-      O4(UU, jU, eU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.LyUF(this.__wbg_ptr, UU, jU, eU) >>> 0
-      }
-      K4() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.TD34(this.__wbg_ptr) >>> 0
-      }
-      W4(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.CCOc(this.__wbg_ptr, UU) >>> 0
-      }
-      o4(UU, jU, eU, nU, FU, OU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.l2Kp(this.__wbg_ptr, UU, jU, eU, nU, FU, OU) >>> 0
-      }
-      H0() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.GgAB(this.__wbg_ptr) >>> 0
-      }
-      E1() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.Xq7c(this.__wbg_ptr) >>> 0
-      }
-      Y1(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.sz6U(this.__wbg_ptr, UU) >>> 0
-      }
-      K8(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.yTK4(this.__wbg_ptr, UU) >>> 0
-      }
-      UUU(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.ktGK(this.__wbg_ptr, UU) >>> 0
-      }
-      jUU(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.hr1n(this.__wbg_ptr, UU) >>> 0
-      }
-      eUU(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.Pu53(this.__wbg_ptr, UU) >>> 0
-      }
-      FUU() {
-        this.__wbg_generation !== CU && kU("kA");
-        const UU = Vj.Zv2X(this.__wbg_ptr);
-        var jU = Fj(UU[0], UU[1]).slice();
-        return Vj.SRfe(UU[0], 4 * UU[1], 4), jU
-      }
-      frame(UU, jU, eU, nU, FU, OU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.sDcC(this.__wbg_ptr, UU, jU, eU, nU, FU, OU) >>> 0
-      }
-      pUU(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return 0 !== Vj.fKCb(this.__wbg_ptr, UU)
-      }
-      nl() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.RKto(this.__wbg_ptr) >>> 0
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.rcPt(this.__wbg_ptr) >>> 0
+      }
+      J9() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.K08W(this.__wbg_ptr) >>> 0
+      }
+      G9(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.UgQ1(this.__wbg_ptr, ee) >>> 0
+      }
+      i9(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.is8O(this.__wbg_ptr, ee) >>> 0
+      }
+      R7(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.Q79u(this.__wbg_ptr, ee) >>> 0
+      }
+      Z2(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.NiTs(this.__wbg_ptr, ee) >>> 0
+      }
+      H0(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.PI9p(this.__wbg_ptr, ee) >>> 0
+      }
+      Nee() {
+        this.__wbg_generation !== re && Ce("sL");
+        const ee = EP.UKCp(this.__wbg_ptr);
+        var Pe = qP(ee[0], ee[1]).slice();
+        return EP.dq8C(ee[0], 4 * ee[1], 4), Pe
+      }
+      frame(ee, Pe, Ne, Me, qe, ye) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.oJTX(this.__wbg_ptr, ee, Pe, Ne, Me, qe, ye) >>> 0
+      }
+      qee(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        return 0 !== EP.ibAS(this.__wbg_ptr, ee)
+      }
+      XL() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.Nd9Y(this.__wbg_ptr) >>> 0
       }
-      KUU(UU, jU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.LSCV(this.__wbg_ptr, UU, jU) >>> 0
+      yee(ee, Pe) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.zQjz(this.__wbg_ptr, ee, Pe) >>> 0
       }
-      TUU(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.RIwV(this.__wbg_ptr, UU) >>> 0
+      Yee(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.JKEd(this.__wbg_ptr, ee) >>> 0
       }
-      qW() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.lGS2(this.__wbg_ptr) >>> 0
+      Jh() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.dt7y(this.__wbg_ptr) >>> 0
       }
-      wUU() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.VEGR(this.__wbg_ptr) >>> 0
+      lee() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.mm6R(this.__wbg_ptr) >>> 0
       }
-      iA() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.yH4C(this.__wbg_ptr) >>> 0
+      YL() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.eWYW(this.__wbg_ptr) >>> 0
       }
-      qUU(UU, jU, eU, nU, FU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.rfL7(this.__wbg_ptr, UU, jU, eU, nU, FU) >>> 0
+      Qee(ee, Pe, Ne, Me, qe) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.S3i2(this.__wbg_ptr, ee, Pe, Ne, Me, qe) >>> 0
       }
-      uUU(UU, jU, eU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.UVgO(this.__wbg_ptr, UU, jU, eU) >>> 0
+      Ree(ee, Pe, Ne) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.CYSH(this.__wbg_ptr, ee, Pe, Ne) >>> 0
       }
-      AUU(UU, jU, eU, nU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.zkTB(this.__wbg_ptr, UU, jU, eU, nU) >>> 0
+      Lee(ee, Pe, Ne, Me) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.Ssnt(this.__wbg_ptr, ee, Pe, Ne, Me) >>> 0
       }
-      lUU(UU, jU, eU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.iiOe(this.__wbg_ptr, UU, jU, eU) >>> 0
+      mee(ee, Pe, Ne) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.O9VM(this.__wbg_ptr, ee, Pe, Ne) >>> 0
       }
-      JUU(UU, jU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.zyaB(this.__wbg_ptr, UU, jU) >>> 0
+      uee(ee, Pe) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.ZKzc(this.__wbg_ptr, ee, Pe) >>> 0
       }
-      WUU(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.elBm(this.__wbg_ptr, UU) >>> 0
+      Xee(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.mZSp(this.__wbg_ptr, ee) >>> 0
       }
-      TY() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.b7aj(this.__wbg_ptr) >>> 0
+      nD() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.k6Wo(this.__wbg_ptr) >>> 0
       }
-      aUU() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.Szrx(this.__wbg_ptr) >>> 0
+      Vee() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.GoUO(this.__wbg_ptr) >>> 0
       }
-      xA() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.IFr5(this.__wbg_ptr) >>> 0
+      RL() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.iI9n(this.__wbg_ptr) >>> 0
       }
-      zUU(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.Xqzv(this.__wbg_ptr, UU) >>> 0
+      Fee(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.nEWW(this.__wbg_ptr, ee) >>> 0
       }
-      fUU() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.AwqH(this.__wbg_ptr) >>> 0
+      Zee() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.K8lN(this.__wbg_ptr) >>> 0
       }
-      tUU() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.kkIR(this.__wbg_ptr) >>> 0
+      jee() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.krxy(this.__wbg_ptr) >>> 0
       }
-      constructor(UU, jU) {
-        const eU = Vj.N2Gm(UU, jU);
-        return this.__wbg_ptr = eU, this.__wbg_generation = CU, sU.register(this, this.__wbg_ptr, this), this
+      constructor(ee, Pe) {
+        const Ne = EP.OFUL(ee, Pe);
+        return this.__wbg_ptr = Ne, this.__wbg_generation = re, fe.register(this, this.__wbg_ptr, this), this
       }
-      HUU(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.hEOJ(this.__wbg_ptr, UU) >>> 0
+      Kee(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.c4mi(this.__wbg_ptr, ee) >>> 0
       }
-      Wl() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.Ztzy(this.__wbg_ptr) >>> 0
+      vL() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.ZLPP(this.__wbg_ptr) >>> 0
       }
-      DUU(UU, jU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.NvSh(this.__wbg_ptr, UU, jU) >>> 0
+      zee(ee, Pe) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.iK4y(this.__wbg_ptr, ee, Pe) >>> 0
       }
-      LUU(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.hP5i(this.__wbg_ptr, UU) >>> 0
+      kee(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.Xs8L(this.__wbg_ptr, ee) >>> 0
       }
-      SUU(UU, jU, eU, nU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.nfTC(this.__wbg_ptr, UU, jU, eU, nU) >>> 0
+      Dee(ee, Pe, Ne, Me) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.vEKM(this.__wbg_ptr, ee, Pe, Ne, Me) >>> 0
       }
-      RUU(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.DDQg(this.__wbg_ptr, UU) >>> 0
+      Wee(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.vSEN(this.__wbg_ptr, ee) >>> 0
       }
-      cUU() {
-        this.__wbg_generation !== CU && kU("kA"), Vj.iR10(this.__wbg_ptr)
+      Jee() {
+        this.__wbg_generation !== re && Ce("sL"), EP.ZZHc(this.__wbg_ptr)
       }
-      NUU() {
-        this.__wbg_generation !== CU && kU("kA"), Vj.AbJS(this.__wbg_ptr)
+      pee() {
+        this.__wbg_generation !== re && Ce("sL"), EP.R2Ut(this.__wbg_ptr)
       }
-      bA(UU, jU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.gxGY(this.__wbg_ptr, UU, jU) >>> 0
+      xL(ee, Pe) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.IKii(this.__wbg_ptr, ee, Pe) >>> 0
       }
-      XUU(UU) {
-        this.__wbg_generation !== CU && kU("kA"), Vj.VS5M(this.__wbg_ptr, UU)
+      Aee(ee) {
+        this.__wbg_generation !== re && Ce("sL"), EP.iHfn(this.__wbg_ptr, ee)
       }
-      oUU(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.E5gF(this.__wbg_ptr, UU)
+      nee(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.vysP(this.__wbg_ptr, ee)
       }
-      EUU() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.IApp(this.__wbg_ptr) >>> 0
+      Uee() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.jU5M(this.__wbg_ptr) >>> 0
       }
-      Ul() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.zui6(this.__wbg_ptr) >>> 0
+      hL() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.EDmi(this.__wbg_ptr) >>> 0
       }
-      ZUU() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.huzn(this.__wbg_ptr) >>> 0
-      }
-      H6(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.k2Xo(this.__wbg_ptr, UU) >>> 0
-      }
-      rUU(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.Dlmx(this.__wbg_ptr, UU) >>> 0
-      }
-      YUU(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.o9bi(this.__wbg_ptr, UU) >>> 0
-      }
-      IUU(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.ewMX(this.__wbg_ptr, UU) >>> 0
-      }
-      salvage(UU, jU, eU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.Hi5w(this.__wbg_ptr, UU, jU, eU) >>> 0
-      }
-      GUU(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.WVbl(this.__wbg_ptr, UU) >>> 0
-      }
-      hUU() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.Bu36(this.__wbg_ptr) >>> 0
-      }
-      VUU(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.l8W3(this.__wbg_ptr, UU) >>> 0
-      }
-      yUU(UU) {
-        this.__wbg_generation !== CU && kU("kA"), Vj.cF1f(this.__wbg_ptr, UU)
-      }
-      iUU(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return 0 !== Vj.ysXw(this.__wbg_ptr, xU(UU))
-      }
-      vJ(UU, jU, eU, nU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.cxTd(this.__wbg_ptr, UU, jU, eU, nU) >>> 0
-      }
-      ZC(UU, jU, eU) {
-        this.__wbg_generation !== CU && kU("kA");
-        const nU = Ej(UU, Vj.U2nj, Vj.uUxS),
-          FU = yj,
-          OU = cj(jU, Vj.U2nj),
-          pU = yj,
-          KU = Xj(eU, Vj.U2nj),
-          TU = yj;
-        return 0 !== Vj.MtKi(this.__wbg_ptr, nU, FU, OU, pU, KU, TU)
-      }
-      gUU(UU) {
-        this.__wbg_generation !== CU && kU("kA"), Vj.IJdP(this.__wbg_ptr, UU)
-      }
-      QUU(UU, jU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return 0 !== Vj.jV2r(this.__wbg_ptr, UU, jU)
-      }
-      CUU(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.MO5w(this.__wbg_ptr, UU) >>> 0
-      }
-      vA(UU, jU) {
-        this.__wbg_generation !== CU && kU("kA"), Vj.WNWP(this.__wbg_ptr, UU, jU)
-      }
-      OUU(UU) {
-        this.__wbg_generation !== CU && kU("kA"), Vj.mBcD(this.__wbg_ptr, xU(UU))
-      }
-      mUU(UU) {
-        this.__wbg_generation !== CU && kU("kA"), Vj.mGPh(this.__wbg_ptr, UU)
-      }
-      kUU(UU, jU, eU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.isCS(this.__wbg_ptr, UU, jU, eU) >>> 0
-      }
-      sUU(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.VvZu(this.__wbg_ptr, UU) >>> 0
-      }
-      bUU(UU) {
-        this.__wbg_generation !== CU && kU("kA"), Vj.GhmK(this.__wbg_ptr, UU)
-      }
-      mC(UU) {
-        this.__wbg_generation !== CU && kU("kA"), Vj.ff7v(this.__wbg_ptr, UU)
-      }
-      MUU(UU) {
-        this.__wbg_generation !== CU && kU("kA"), vU(UU, pU), UU.__wbg_generation !== CU && kU("Renderer");
-        var jU = UU.__destroy_into_raw();
-        Vj.xZvm(this.__wbg_ptr, jU)
-      }
-      xUU(UU, jU, eU, nU, FU, OU) {
-        this.__wbg_generation !== CU && kU("kA");
-        var pU = Rj(UU) ? 0 : Sj(UU, Vj.U2nj),
-          KU = yj;
-        const TU = Nj(jU, Vj.U2nj),
-          wU = yj,
-          qU = oj(eU, Vj.U2nj),
-          uU = yj,
-          AU = cj(nU, Vj.U2nj),
-          lU = yj;
-        return 0 !== Vj.usUr(this.__wbg_ptr, pU, KU, TU, wU, qU, uU, AU, lU, FU, OU)
-      }
-      pB(UU, jU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return 0 !== Vj.Zo1F(this.__wbg_ptr, UU, jU)
-      }
-      vUU(UU, jU, eU, nU, FU) {
-        this.__wbg_generation !== CU && kU("kA");
-        var OU = Rj(FU) ? 0 : Nj(FU, Vj.U2nj),
-          pU = yj;
-        Vj.A6SP(this.__wbg_ptr, UU, jU, eU, nU, OU, pU)
-      }
-      PUU(UU, jU, eU, nU) {
-        this.__wbg_generation !== CU && kU("kA");
-        const FU = oj(UU, Vj.U2nj),
-          OU = yj,
-          pU = cj(jU, Vj.U2nj),
-          KU = yj,
-          TU = oj(eU, Vj.U2nj),
-          wU = yj;
-        return 0 !== Vj.HrXm(this.__wbg_ptr, FU, OU, pU, KU, TU, wU, Rj(nU) ? 0 : xU(nU))
-      }
-      dUU(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        const jU = Ej(UU, Vj.U2nj, Vj.uUxS),
-          eU = yj;
-        return 0 !== Vj.YysS(this.__wbg_ptr, jU, eU)
-      }
-      UjU() {
-        this.__wbg_generation !== CU && kU("kA");
-        const UU = Vj.Xp4U(this.__wbg_ptr);
-        return UU === Number.MAX_SAFE_INTEGER ? void 0 : UU
-      }
-      jjU(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.iqJL(this.__wbg_ptr, UU) >>> 0
-      }
-      Tm() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.j8gH(this.__wbg_ptr) >>> 0
-      }
-      ejU() {
-        this.__wbg_generation !== CU && kU("kA");
-        const UU = Vj.eV24(this.__wbg_ptr);
-        var jU = Fj(UU[0], UU[1]).slice();
-        return Vj.SRfe(UU[0], 4 * UU[1], 4), jU
-      }
-      njU() {
-        this.__wbg_generation !== CU && kU("kA");
-        const UU = Vj.GXs8(this.__wbg_ptr);
-        return 16777215 === UU ? void 0 : 0 !== UU
-      }
-      dA(UU) {
-        this.__wbg_generation !== CU && kU("kA");
-        const jU = Vj.t3bP(this.__wbg_ptr, UU);
-        var eU = jj(jU[0], jU[1]).slice();
-        return Vj.SRfe(jU[0], 8 * jU[1], 8), eU
-      }
-      FjU() {
-        this.__wbg_generation !== CU && kU("kA");
-        const UU = Vj.HnRf(this.__wbg_ptr);
-        var jU = nj(UU[0], UU[1]);
-        return Vj.SRfe(UU[0], 4 * UU[1], 4), jU
-      }
-      OjU(UU, jU, eU, nU, FU) {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.f7n8(this.__wbg_ptr, UU, jU, eU, nU, FU) >>> 0
-      }
-      pjU() {
-        this.__wbg_generation !== CU && kU("kA");
-        const UU = Vj.g5O9(this.__wbg_ptr);
-        var jU = nj(UU[0], UU[1]);
-        return Vj.SRfe(UU[0], 4 * UU[1], 4), jU
-      }
-      nUU(UU, jU) {
-        this.__wbg_generation !== CU && kU("kA");
-        const eU = cj(UU, Vj.U2nj),
-          nU = yj;
-        Vj.OmM6(this.__wbg_ptr, eU, nU, jU)
-      }
-      KjU() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.gsNj(this.__wbg_ptr) >>> 0
-      }
-      TjU() {
-        this.__wbg_generation !== CU && kU("kA");
-        return Vj.Titv(this.__wbg_ptr) >>> 0
+      Eee() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.LkMA(this.__wbg_ptr) >>> 0
+      }
+      r_(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.tT88(this.__wbg_ptr, ee) >>> 0
+      }
+      Tee(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.RAvQ(this.__wbg_ptr, ee) >>> 0
+      }
+      oee(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.z681(this.__wbg_ptr, ee) >>> 0
+      }
+      gee(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.TfmK(this.__wbg_ptr, ee) >>> 0
+      }
+      salvage(ee, Pe, Ne) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.DWao(this.__wbg_ptr, ee, Pe, Ne) >>> 0
+      }
+      Gee(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.HRmR(this.__wbg_ptr, ee) >>> 0
+      }
+      ree() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.nbu0(this.__wbg_ptr) >>> 0
+      }
+      Cee(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.QXZY(this.__wbg_ptr, ee) >>> 0
+      }
+      Iee(ee) {
+        this.__wbg_generation !== re && Ce("sL"), EP.BsE0(this.__wbg_ptr, ee)
+      }
+      iee(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        return 0 !== EP.EdKU(this.__wbg_ptr, Oe(ee))
+      }
+      Hh(ee, Pe, Ne, Me) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.mXIs(this.__wbg_ptr, ee, Pe, Ne, Me) >>> 0
+      }
+      lG(ee, Pe, Ne) {
+        this.__wbg_generation !== re && Ce("sL");
+        const Me = DP(ee, EP.evce, EP.qql7),
+          qe = TP,
+          ye = KP(Pe, EP.evce),
+          Ye = TP,
+          te = WP(Ne, EP.evce),
+          le = TP;
+        return 0 !== EP.Fg8X(this.__wbg_ptr, Me, qe, ye, Ye, te, le)
+      }
+      cee(ee) {
+        this.__wbg_generation !== re && Ce("sL"), EP.GavJ(this.__wbg_ptr, ee)
+      }
+      aee(ee, Pe) {
+        this.__wbg_generation !== re && Ce("sL");
+        return 0 !== EP.v20N(this.__wbg_ptr, ee, Pe)
+      }
+      ePe(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.gXnW(this.__wbg_ptr, ee) >>> 0
+      }
+      LL(ee, Pe) {
+        this.__wbg_generation !== re && Ce("sL"), EP.UyaL(this.__wbg_ptr, ee, Pe)
+      }
+      Mee(ee) {
+        this.__wbg_generation !== re && Ce("sL"), EP.E0RA(this.__wbg_ptr, Oe(ee))
+      }
+      PPe(ee) {
+        this.__wbg_generation !== re && Ce("sL"), EP.yJx1(this.__wbg_ptr, ee)
+      }
+      NPe(ee, Pe, Ne) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.dR85(this.__wbg_ptr, ee, Pe, Ne) >>> 0
+      }
+      MPe(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.HjZL(this.__wbg_ptr, ee) >>> 0
+      }
+      yPe(ee) {
+        this.__wbg_generation !== re && Ce("sL"), EP.D2fc(this.__wbg_ptr, ee)
+      }
+      xG(ee) {
+        this.__wbg_generation !== re && Ce("sL"), EP.Dfhv(this.__wbg_ptr, ee)
+      }
+      YPe(ee) {
+        this.__wbg_generation !== re && Ce("sL"), ce(ee, Ye), ee.__wbg_generation !== re && Ce("Renderer");
+        var Pe = ee.__destroy_into_raw();
+        EP.lssn(this.__wbg_ptr, Pe)
+      }
+      tPe(ee, Pe, Ne, Me, qe, ye) {
+        this.__wbg_generation !== re && Ce("sL");
+        var Ye = SP(ee) ? 0 : jP(ee, EP.evce),
+          te = TP;
+        const le = zP(Pe, EP.evce),
+          se = TP,
+          Qe = kP(Ne, EP.evce),
+          xe = TP,
+          Re = KP(Me, EP.evce),
+          Le = TP;
+        return 0 !== EP.o5z8(this.__wbg_ptr, Ye, te, le, se, Qe, xe, Re, Le, qe, ye)
+      }
+      Zk(ee, Pe) {
+        this.__wbg_generation !== re && Ce("sL");
+        return 0 !== EP.xBta(this.__wbg_ptr, ee, Pe)
+      }
+      lPe(ee, Pe, Ne, Me, qe) {
+        this.__wbg_generation !== re && Ce("sL");
+        var ye = SP(qe) ? 0 : zP(qe, EP.evce),
+          Ye = TP;
+        EP.yxz1(this.__wbg_ptr, ee, Pe, Ne, Me, ye, Ye)
+      }
+      sPe(ee, Pe, Ne, Me) {
+        this.__wbg_generation !== re && Ce("sL");
+        const qe = kP(ee, EP.evce),
+          ye = TP,
+          Ye = KP(Pe, EP.evce),
+          te = TP,
+          le = kP(Ne, EP.evce),
+          se = TP;
+        return 0 !== EP.HH5W(this.__wbg_ptr, qe, ye, Ye, te, le, se, SP(Me) ? 0 : Oe(Me))
+      }
+      QPe(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        const Pe = DP(ee, EP.evce, EP.qql7),
+          Ne = TP;
+        return 0 !== EP.InCi(this.__wbg_ptr, Pe, Ne)
+      }
+      xPe() {
+        this.__wbg_generation !== re && Ce("sL");
+        const ee = EP.TE4X(this.__wbg_ptr);
+        return ee === Number.MAX_SAFE_INTEGER ? void 0 : ee
+      }
+      RPe(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.pTGD(this.__wbg_ptr, ee) >>> 0
+      }
+      JG() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.uBF0(this.__wbg_ptr) >>> 0
+      }
+      LPe() {
+        this.__wbg_generation !== re && Ce("sL");
+        const ee = EP.XLNV(this.__wbg_ptr);
+        var Pe = qP(ee[0], ee[1]).slice();
+        return EP.dq8C(ee[0], 4 * ee[1], 4), Pe
+      }
+      mPe() {
+        this.__wbg_generation !== re && Ce("sL");
+        const ee = EP.awpH(this.__wbg_ptr);
+        return 16777215 === ee ? void 0 : 0 !== ee
+      }
+      mL(ee) {
+        this.__wbg_generation !== re && Ce("sL");
+        const Pe = EP.lixu(this.__wbg_ptr, ee);
+        var Ne = PP(Pe[0], Pe[1]).slice();
+        return EP.dq8C(Pe[0], 8 * Pe[1], 8), Ne
+      }
+      hPe() {
+        this.__wbg_generation !== re && Ce("sL");
+        const ee = EP.edvh(this.__wbg_ptr);
+        var Pe = MP(ee[0], ee[1]);
+        return EP.dq8C(ee[0], 4 * ee[1], 4), Pe
+      }
+      uPe(ee, Pe, Ne, Me, qe) {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.jEjJ(this.__wbg_ptr, ee, Pe, Ne, Me, qe) >>> 0
+      }
+      HPe() {
+        this.__wbg_generation !== re && Ce("sL");
+        const ee = EP.P98q(this.__wbg_ptr);
+        var Pe = MP(ee[0], ee[1]);
+        return EP.dq8C(ee[0], 4 * ee[1], 4), Pe
+      }
+      Pee(ee, Pe) {
+        this.__wbg_generation !== re && Ce("sL");
+        const Ne = KP(ee, EP.evce),
+          Me = TP;
+        EP.MAJT(this.__wbg_ptr, Ne, Me, Pe)
+      }
+      XPe() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.iL8m(this.__wbg_ptr) >>> 0
+      }
+      dPe() {
+        this.__wbg_generation !== re && Ce("sL");
+        return EP.KkI1(this.__wbg_ptr) >>> 0
       }
     }
-    Symbol.dispose && (FU.prototype[Symbol.dispose] = FU.prototype.free);
-    class OU {
+    Symbol.dispose && (qe.prototype[Symbol.dispose] = qe.prototype.free);
+    class ye {
       __destroy_into_raw() {
-        this.__wbg_generation !== CU && kU("R_");
-        const UU = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, bU.unregister(this), UU
+        this.__wbg_generation !== re && Ce("B5");
+        const ee = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, Ie.unregister(this), ee
       }
       free() {
-        if (this.__wbg_generation !== CU) return void(this.__wbg_ptr = 0);
-        const UU = this.__destroy_into_raw();
-        Vj.Xy6k(UU, 0)
+        if (this.__wbg_generation !== re) return void(this.__wbg_ptr = 0);
+        const ee = this.__destroy_into_raw();
+        EP.AoPp(ee, 0)
       }
-      attach(UU) {
-        this.__wbg_generation !== CU && kU("R_"), vU(UU, FU), UU.__wbg_generation !== CU && kU("kA");
-        return 0 !== Vj.WPeE(this.__wbg_ptr, UU.__wbg_ptr)
+      attach(ee) {
+        this.__wbg_generation !== re && Ce("B5"), ce(ee, qe), ee.__wbg_generation !== re && Ce("sL");
+        return 0 !== EP.tG5B(this.__wbg_ptr, ee.__wbg_ptr)
       }
       attached() {
-        this.__wbg_generation !== CU && kU("R_");
-        return 0 !== Vj.a0je(this.__wbg_ptr)
+        this.__wbg_generation !== re && Ce("B5");
+        return 0 !== EP.hNWy(this.__wbg_ptr)
       }
-      close(UU) {
-        this.__wbg_generation !== CU && kU("R_");
-        const jU = Vj.s9aH(this.__wbg_ptr, UU);
-        var eU = Oj(jU[0], jU[1]).slice();
-        return Vj.SRfe(jU[0], 1 * jU[1], 1), eU
+      close(ee) {
+        this.__wbg_generation !== re && Ce("B5");
+        const Pe = EP.ZzFz(this.__wbg_ptr, ee);
+        var Ne = yP(Pe[0], Pe[1]).slice();
+        return EP.dq8C(Pe[0], 1 * Pe[1], 1), Ne
       }
-      wjU() {
-        this.__wbg_generation !== CU && kU("R_");
-        return Vj.ChML(this.__wbg_ptr)
+      VPe() {
+        this.__wbg_generation !== re && Ce("B5");
+        return EP.oAwe(this.__wbg_ptr)
       }
       detach() {
-        this.__wbg_generation !== CU && kU("R_"), Vj.VzgQ(this.__wbg_ptr)
+        this.__wbg_generation !== re && Ce("B5"), EP.H4UW(this.__wbg_ptr)
       }
-      qjU() {
-        this.__wbg_generation !== CU && kU("R_");
-        return Vj.qNQy(this.__wbg_ptr) >>> 0
+      FPe() {
+        this.__wbg_generation !== re && Ce("B5");
+        return EP.IYn0(this.__wbg_ptr) >>> 0
       }
-      ujU() {
-        this.__wbg_generation !== CU && kU("R_");
-        return Vj.Y38I(this.__wbg_ptr) >>> 0
+      SPe() {
+        this.__wbg_generation !== re && Ce("B5");
+        return EP.o1wz(this.__wbg_ptr) >>> 0
       }
-      frame(UU) {
-        this.__wbg_generation !== CU && kU("R_");
-        return Vj.qWD0(this.__wbg_ptr, UU) >>> 0
+      frame(ee) {
+        this.__wbg_generation !== re && Ce("B5");
+        return EP.dBU2(this.__wbg_ptr, ee) >>> 0
       }
-      ljU(UU, jU, eU, nU) {
-        this.__wbg_generation !== CU && kU("R_");
-        const FU = Nj(nU, Vj.U2nj),
-          OU = yj;
-        return Vj.EGcA(this.__wbg_ptr, UU, jU, eU, FU, OU)
+      jPe(ee, Pe, Ne, Me) {
+        this.__wbg_generation !== re && Ce("B5");
+        const qe = zP(Me, EP.evce),
+          ye = TP;
+        return EP.dY8S(this.__wbg_ptr, ee, Pe, Ne, qe, ye)
       }
-      JjU() {
-        this.__wbg_generation !== CU && kU("R_");
-        return 0 !== Vj.eoeY(this.__wbg_ptr)
+      KPe() {
+        this.__wbg_generation !== re && Ce("B5");
+        return 0 !== EP.B0cy(this.__wbg_ptr)
       }
-      WjU(UU, jU) {
-        this.__wbg_generation !== CU && kU("R_");
-        const eU = Nj(jU, Vj.U2nj),
-          nU = yj;
-        Vj.KHaf(this.__wbg_ptr, UU, eU, nU)
+      zPe(ee, Pe) {
+        this.__wbg_generation !== re && Ce("B5");
+        const Ne = zP(Pe, EP.evce),
+          Me = TP;
+        EP.GDrn(this.__wbg_ptr, ee, Ne, Me)
       }
       constructor() {
-        const UU = Vj.paNZ();
-        return this.__wbg_ptr = UU, this.__wbg_generation = CU, bU.register(this, this.__wbg_ptr, this), this
+        const ee = EP.oZn1();
+        return this.__wbg_ptr = ee, this.__wbg_generation = re, Ie.register(this, this.__wbg_ptr, this), this
       }
-      open(UU, jU, eU, nU) {
-        this.__wbg_generation !== CU && kU("R_");
-        return 0 !== Vj.rq7E(this.__wbg_ptr, UU, jU, eU, nU)
+      open(ee, Pe, Ne, Me) {
+        this.__wbg_generation !== re && Ce("B5");
+        return 0 !== EP.yRjy(this.__wbg_ptr, ee, Pe, Ne, Me)
       }
-      orbit(UU) {
-        this.__wbg_generation !== CU && kU("R_");
-        const jU = Vj.k09p(this.__wbg_ptr, UU);
-        var eU = jj(jU[0], jU[1]).slice();
-        return Vj.SRfe(jU[0], 8 * jU[1], 8), eU
+      orbit(ee) {
+        this.__wbg_generation !== re && Ce("B5");
+        const Pe = EP.nvfT(this.__wbg_ptr, ee);
+        var Ne = PP(Pe[0], Pe[1]).slice();
+        return EP.dq8C(Pe[0], 8 * Pe[1], 8), Ne
       }
-      AjU() {
-        this.__wbg_generation !== CU && kU("R_");
-        const UU = Vj.k5hj(this.__wbg_ptr);
-        var jU = Fj(UU[0], UU[1]).slice();
-        return Vj.SRfe(UU[0], 4 * UU[1], 4), jU
+      ZPe() {
+        this.__wbg_generation !== re && Ce("B5");
+        const ee = EP.sPio(this.__wbg_ptr);
+        var Pe = qP(ee[0], ee[1]).slice();
+        return EP.dq8C(ee[0], 4 * ee[1], 4), Pe
       }
-      replay(UU) {
-        this.__wbg_generation !== CU && kU("R_");
-        return Vj.qgl7(this.__wbg_ptr, UU) >>> 0
+      replay(ee) {
+        this.__wbg_generation !== re && Ce("B5");
+        return EP.Nzlp(this.__wbg_ptr, ee) >>> 0
       }
-      resize(UU, jU, eU) {
-        this.__wbg_generation !== CU && kU("R_"), Vj.MwT3(this.__wbg_ptr, UU, jU, eU)
+      resize(ee, Pe, Ne) {
+        this.__wbg_generation !== re && Ce("B5"), EP.XF2F(this.__wbg_ptr, ee, Pe, Ne)
       }
-      ajU(UU) {
-        this.__wbg_generation !== CU && kU("R_");
-        const jU = Nj(UU, Vj.U2nj),
-          eU = yj;
-        return 0 !== Vj.DbjC(this.__wbg_ptr, jU, eU)
+      WPe(ee) {
+        this.__wbg_generation !== re && Ce("B5");
+        const Pe = zP(ee, EP.evce),
+          Ne = TP;
+        return 0 !== EP.LwmX(this.__wbg_ptr, Pe, Ne)
       }
-      zjU(UU, jU, eU, nU, FU, OU) {
-        this.__wbg_generation !== CU && kU("R_");
-        const pU = Xj(eU, Vj.U2nj),
-          KU = yj,
-          TU = Ej(nU, Vj.U2nj, Vj.uUxS),
-          wU = yj,
-          qU = Ej(FU, Vj.U2nj, Vj.uUxS),
-          uU = yj,
-          AU = Xj(OU, Vj.U2nj),
-          lU = yj;
-        Vj.QjgS(this.__wbg_ptr, UU, jU, pU, KU, TU, wU, qU, uU, AU, lU)
+      kPe(ee, Pe, Ne, Me, qe, ye) {
+        this.__wbg_generation !== re && Ce("B5");
+        const Ye = WP(Ne, EP.evce),
+          te = TP,
+          le = DP(Me, EP.evce, EP.qql7),
+          se = TP,
+          Qe = DP(qe, EP.evce, EP.qql7),
+          xe = TP,
+          Re = WP(ye, EP.evce),
+          Le = TP;
+        EP.FE8g(this.__wbg_ptr, ee, Pe, Ye, te, le, se, Qe, xe, Re, Le)
       }
-      tjU(UU, jU, eU, nU, FU) {
-        this.__wbg_generation !== CU && kU("R_");
-        const OU = Ej(jU, Vj.U2nj, Vj.uUxS),
-          pU = yj;
-        return Vj.QKoQ(this.__wbg_ptr, UU, OU, pU, eU, nU, FU) >>> 0
+      JPe(ee, Pe, Ne, Me, qe) {
+        this.__wbg_generation !== re && Ce("B5");
+        const ye = DP(Pe, EP.evce, EP.qql7),
+          Ye = TP;
+        return EP.eC70(this.__wbg_ptr, ee, ye, Ye, Ne, Me, qe) >>> 0
       }
-      HjU(UU) {
-        this.__wbg_generation !== CU && kU("R_"), Vj.ITTk(this.__wbg_ptr, UU)
+      vPe(ee) {
+        this.__wbg_generation !== re && Ce("B5"), EP.hblm(this.__wbg_ptr, ee)
       }
-      DjU(UU, jU, eU, nU, FU) {
-        this.__wbg_generation !== CU && kU("R_");
-        const OU = Ej(eU, Vj.U2nj, Vj.uUxS),
-          pU = yj;
-        return Vj.dNBq(this.__wbg_ptr, UU, jU, OU, pU, nU, FU) >>> 0
+      pPe(ee, Pe, Ne, Me, qe) {
+        this.__wbg_generation !== re && Ce("B5");
+        const ye = DP(Ne, EP.evce, EP.qql7),
+          Ye = TP;
+        return EP.ni78(this.__wbg_ptr, ee, Pe, ye, Ye, Me, qe) >>> 0
       }
-      RjU(UU, jU, eU, nU) {
-        this.__wbg_generation !== CU && kU("R_");
-        const FU = Ej(jU, Vj.U2nj, Vj.uUxS),
-          OU = yj,
-          pU = Ej(eU, Vj.U2nj, Vj.uUxS),
-          KU = yj,
-          TU = Ej(nU, Vj.U2nj, Vj.uUxS),
-          wU = yj;
-        Vj.AUeu(this.__wbg_ptr, UU, FU, OU, pU, KU, TU, wU)
+      nPe(ee, Pe, Ne, Me) {
+        this.__wbg_generation !== re && Ce("B5");
+        const qe = DP(Pe, EP.evce, EP.qql7),
+          ye = TP,
+          Ye = DP(Ne, EP.evce, EP.qql7),
+          te = TP,
+          le = DP(Me, EP.evce, EP.qql7),
+          se = TP;
+        EP.ISA1(this.__wbg_ptr, ee, qe, ye, Ye, te, le, se)
       }
-      LjU(UU, jU, eU, nU) {
-        this.__wbg_generation !== CU && kU("R_"), Vj.uPqg(this.__wbg_ptr, UU, jU, eU, nU)
+      UPe(ee, Pe, Ne, Me) {
+        this.__wbg_generation !== re && Ce("B5"), EP.bdvd(this.__wbg_ptr, ee, Pe, Ne, Me)
       }
-      SjU(UU, jU, eU, nU, FU) {
-        this.__wbg_generation !== CU && kU("R_");
-        const OU = Ej(eU, Vj.U2nj, Vj.uUxS),
-          pU = yj,
-          KU = Ej(nU, Vj.U2nj, Vj.uUxS),
-          TU = yj;
-        return Vj.OTpP(this.__wbg_ptr, UU, jU, OU, pU, KU, TU, FU) >>> 0
+      wPe(ee, Pe, Ne, Me, qe) {
+        this.__wbg_generation !== re && Ce("B5");
+        const ye = DP(Ne, EP.evce, EP.qql7),
+          Ye = TP,
+          te = DP(Me, EP.evce, EP.qql7),
+          le = TP;
+        return EP.ujit(this.__wbg_ptr, ee, Pe, ye, Ye, te, le, qe) >>> 0
       }
-      fjU(UU, jU, eU, nU) {
-        this.__wbg_generation !== CU && kU("R_");
-        const FU = Ej(jU, Vj.U2nj, Vj.uUxS),
-          OU = yj,
-          pU = cj(eU, Vj.U2nj),
-          KU = yj;
-        return Vj.M9uO(this.__wbg_ptr, UU, FU, OU, pU, KU, nU) >>> 0
+      DPe(ee, Pe, Ne, Me) {
+        this.__wbg_generation !== re && Ce("B5");
+        const qe = DP(Pe, EP.evce, EP.qql7),
+          ye = TP,
+          Ye = KP(Ne, EP.evce),
+          te = TP;
+        return EP.rR44(this.__wbg_ptr, ee, qe, ye, Ye, te, Me) >>> 0
       }
-      MUU(UU) {
-        this.__wbg_generation !== CU && kU("R_"), vU(UU, pU), UU.__wbg_generation !== CU && kU("Renderer");
-        var jU = UU.__destroy_into_raw();
-        return 0 !== Vj.WeMP(this.__wbg_ptr, jU)
+      YPe(ee) {
+        this.__wbg_generation !== re && Ce("B5"), ce(ee, Ye), ee.__wbg_generation !== re && Ce("Renderer");
+        var Pe = ee.__destroy_into_raw();
+        return 0 !== EP.ZHis(this.__wbg_ptr, Pe)
       }
-      xUU(UU, jU, eU, nU, FU) {
-        this.__wbg_generation !== CU && kU("R_");
-        var OU = Rj(UU) ? 0 : Sj(UU, Vj.U2nj),
-          pU = yj;
-        const KU = Nj(jU, Vj.U2nj),
-          TU = yj,
-          wU = oj(eU, Vj.U2nj),
-          qU = yj,
-          uU = cj(nU, Vj.U2nj),
-          AU = yj;
-        return 0 !== Vj.zY2I(this.__wbg_ptr, OU, pU, KU, TU, wU, qU, uU, AU, FU)
+      EPe(ee, Pe, Ne) {
+        this.__wbg_generation !== re && Ce("B5");
+        const Me = WP(Ne, EP.evce),
+          qe = TP;
+        EP.j72O(this.__wbg_ptr, ee, Pe, Me, qe)
       }
-      pB(UU, jU) {
-        this.__wbg_generation !== CU && kU("R_");
-        return 0 !== Vj.LFri(this.__wbg_ptr, UU, jU)
+      tPe(ee, Pe, Ne, Me, qe) {
+        this.__wbg_generation !== re && Ce("B5");
+        var ye = SP(ee) ? 0 : jP(ee, EP.evce),
+          Ye = TP;
+        const te = zP(Pe, EP.evce),
+          le = TP,
+          se = kP(Ne, EP.evce),
+          Qe = TP,
+          xe = KP(Me, EP.evce),
+          Re = TP;
+        return 0 !== EP.HB0O(this.__wbg_ptr, ye, Ye, te, le, se, Qe, xe, Re, qe)
       }
-      cjU() {
-        this.__wbg_generation !== CU && kU("R_");
-        const UU = Vj.spXS(this.__wbg_ptr);
-        var jU = Fj(UU[0], UU[1]).slice();
-        return Vj.SRfe(UU[0], 4 * UU[1], 4), jU
+      Zk(ee, Pe) {
+        this.__wbg_generation !== re && Ce("B5");
+        return 0 !== EP.FENy(this.__wbg_ptr, ee, Pe)
       }
-      NjU(UU) {
-        this.__wbg_generation !== CU && kU("R_");
-        const jU = Vj.EHs0(this.__wbg_ptr, UU);
-        var eU = Oj(jU[0], jU[1]).slice();
-        return Vj.SRfe(jU[0], 1 * jU[1], 1), eU
+      TPe() {
+        this.__wbg_generation !== re && Ce("B5");
+        const ee = EP.ShzW(this.__wbg_ptr);
+        var Pe = qP(ee[0], ee[1]).slice();
+        return EP.dq8C(ee[0], 4 * ee[1], 4), Pe
       }
-      XjU(UU) {
-        this.__wbg_generation !== CU && kU("R_");
-        const jU = Vj.D2Lv(this.__wbg_ptr, UU);
-        var eU = Fj(jU[0], jU[1]).slice();
-        return Vj.SRfe(jU[0], 4 * jU[1], 4), eU
+      GPe(ee) {
+        this.__wbg_generation !== re && Ce("B5");
+        const Pe = EP.hutM(this.__wbg_ptr, ee);
+        var Ne = yP(Pe[0], Pe[1]).slice();
+        return EP.dq8C(Pe[0], 1 * Pe[1], 1), Ne
+      }
+      rPe(ee) {
+        this.__wbg_generation !== re && Ce("B5");
+        const Pe = EP.PCax(this.__wbg_ptr, ee);
+        var Ne = qP(Pe[0], Pe[1]).slice();
+        return EP.dq8C(Pe[0], 4 * Pe[1], 4), Ne
+      }
+      turn(ee, Pe) {
+        this.__wbg_generation !== re && Ce("B5"), EP.o1cn(this.__wbg_ptr, ee, Pe)
       }
     }
-    Symbol.dispose && (OU.prototype[Symbol.dispose] = OU.prototype.free);
-    class pU {
-      static __wrap(UU) {
-        const jU = Object.create(pU.prototype);
-        return jU.__wbg_ptr = UU, jU.__wbg_generation = CU, MU.register(jU, jU.__wbg_ptr, jU), jU
+    Symbol.dispose && (ye.prototype[Symbol.dispose] = ye.prototype.free);
+    class Ye {
+      static __wrap(ee) {
+        const Pe = Object.create(Ye.prototype);
+        return Pe.__wbg_ptr = ee, Pe.__wbg_generation = re, ie.register(Pe, Pe.__wbg_ptr, Pe), Pe
       }
       __destroy_into_raw() {
-        this.__wbg_generation !== CU && kU("Renderer");
-        const UU = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, MU.unregister(this), UU
+        this.__wbg_generation !== re && Ce("Renderer");
+        const ee = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, ie.unregister(this), ee
       }
       free() {
-        if (this.__wbg_generation !== CU) return void(this.__wbg_ptr = 0);
-        const UU = this.__destroy_into_raw();
-        Vj.UP5I(UU, 0)
+        if (this.__wbg_generation !== re) return void(this.__wbg_ptr = 0);
+        const ee = this.__destroy_into_raw();
+        EP.cqen(ee, 0)
       }
     }
 
-    function KU(UU, jU) {
-      const eU = Ej(UU, Vj.U2nj, Vj.uUxS),
-        nU = yj,
-        FU = Vj.g7qo(eU, nU, jU);
-      if (FU[1]) throw Bj(FU[0])
+    function te(ee, Pe) {
+      const Ne = DP(ee, EP.evce, EP.qql7),
+        Me = TP,
+        qe = EP.iy3p(Ne, Me, Pe);
+      if (qe[1]) throw JP(qe[0])
     }
 
-    function TU() {
-      return 0 !== Vj.nPDv()
+    function le() {
+      return 0 !== EP.ydER()
     }
 
-    function wU() {
-      Vj.dWKS()
+    function se() {
+      EP.iP6z()
     }
 
-    function qU(UU) {
-      return Vj.WXGp(UU)
+    function Qe(ee) {
+      return EP.kEMJ(ee)
     }
 
-    function uU() {
-      return Vj.Tinc()
+    function xe() {
+      return EP.KY43()
     }
 
-    function AU() {
-      return Vj.jUqm() >>> 0
+    function Re() {
+      return EP.tieL() >>> 0
     }
 
-    function lU(UU) {
-      return 0 !== Vj.ygcv(UU)
+    function Le(ee) {
+      return 0 !== EP.aDB5(ee)
     }
 
-    function JU(UU) {
-      return 0 !== Vj.lelH(UU)
+    function me(ee) {
+      return 0 !== EP.kFZb(ee)
     }
 
-    function WU(UU) {
-      Vj.xFC3(UU)
+    function he(ee) {
+      EP.SbkD(ee)
     }
 
-    function aU() {
-      return Vj.i1Fa() >>> 0
+    function ue() {
+      return EP.E3VO() >>> 0
     }
 
-    function zU() {
-      return Vj.rytU() >>> 0
+    function He() {
+      return EP.WKTY() >>> 0
     }
 
-    function fU() {
-      return 0 !== Vj.Q9Ab()
+    function Xe() {
+      return 0 !== EP.boAv()
     }
 
-    function tU(UU) {
-      Vj.tUSA(Rj(UU) ? 0 : xU(UU))
+    function de(ee) {
+      EP.iV4r(SP(ee) ? 0 : Oe(ee))
     }
 
-    function HU(UU, jU, eU, nU, FU, OU, pU, KU, TU, wU, qU, uU, AU, lU, JU, WU, aU, zU) {
-      return Bj(Vj.Wgur(xU(UU), jU, xU(eU), nU, FU, OU, pU, Rj(KU) ? 16777215 : KU ? 1 : 0, TU, Rj(wU) ? Number.MAX_SAFE_INTEGER : wU >>> 0, Rj(qU) ? 16777215 : qU ? 1 : 0, Rj(uU) ? 16777215 : uU ? 1 : 0, Rj(AU) ? Number.MAX_SAFE_INTEGER : AU >>> 0, Rj(lU) ? Number.MAX_SAFE_INTEGER : lU >>> 0, Rj(JU) ? 16777215 : JU ? 1 : 0, Rj(WU) ? 16777215 : WU ? 1 : 0, Rj(aU) ? 16777215 : aU ? 1 : 0, Rj(zU) ? 16777215 : zU ? 1 : 0))
+    function Ve(ee, Pe, Ne, Me, qe, ye, Ye, te, le, se, Qe, xe, Re, Le, me, he, ue, He) {
+      return JP(EP.WaTQ(Oe(ee), Pe, Oe(Ne), Me, qe, ye, Ye, SP(te) ? 16777215 : te ? 1 : 0, le, SP(se) ? Number.MAX_SAFE_INTEGER : se >>> 0, SP(Qe) ? 16777215 : Qe ? 1 : 0, SP(xe) ? 16777215 : xe ? 1 : 0, SP(Re) ? Number.MAX_SAFE_INTEGER : Re >>> 0, SP(Le) ? Number.MAX_SAFE_INTEGER : Le >>> 0, SP(me) ? 16777215 : me ? 1 : 0, SP(he) ? 16777215 : he ? 1 : 0, SP(ue) ? 16777215 : ue ? 1 : 0, SP(He) ? 16777215 : He ? 1 : 0))
     }
 
-    function DU() {
-      return Vj.VEVZ() >>> 0
+    function Fe() {
+      return EP.tQMu() >>> 0
     }
 
-    function RU(UU, jU) {
-      Vj.hmmU(UU, xU(jU))
+    function Se(ee, Pe) {
+      EP.FGLT(ee, Oe(Pe))
     }
 
-    function LU(UU, jU) {
-      Vj.ChgW(UU, xU(jU))
+    function Ze(ee, Pe) {
+      EP.q4JZ(ee, Oe(Pe))
     }
 
-    function SU(UU, jU) {
-      Vj.Q9Q8(UU, xU(jU))
+    function je(ee, Pe) {
+      EP.XKCl(ee, Oe(Pe))
     }
 
-    function cU(UU) {
-      Vj.MCu7(UU)
+    function Ke(ee) {
+      EP.FRnR(ee)
     }
 
-    function NU(UU) {
-      Vj.Okmq(UU)
+    function ze(ee) {
+      EP.vh86(ee)
     }
 
-    function XU(UU) {
-      const jU = Nj(UU, Vj.U2nj),
-        eU = yj;
-      return 0 !== Vj.pBlG(jU, eU)
+    function We(ee) {
+      const Pe = zP(ee, EP.evce),
+        Ne = TP;
+      return 0 !== EP.R1Re(Pe, Ne)
     }
 
-    function oU(UU) {
-      Vj.WEJP(UU)
+    function ke(ee) {
+      EP.MTyR(ee)
     }
 
-    function EU(UU) {
-      var jU = Rj(UU) ? 0 : Nj(UU, Vj.U2nj),
-        eU = yj;
-      const nU = Vj.KXNC(jU, eU);
-      let FU;
-      return 0 !== nU[0] && (FU = nj(nU[0], nU[1]), Vj.SRfe(nU[0], 4 * nU[1], 4)), FU
+    function De(ee) {
+      var Pe = SP(ee) ? 0 : zP(ee, EP.evce),
+        Ne = TP;
+      const Me = EP.b8Jf(Pe, Ne);
+      let qe;
+      return 0 !== Me[0] && (qe = MP(Me[0], Me[1]), EP.dq8C(Me[0], 4 * Me[1], 4)), qe
     }
 
-    function BU(UU) {
-      Vj.h7Pi(UU)
+    function Je(ee) {
+      EP.m5pC(ee)
     }
 
-    function ZU() {
-      const UU = Vj.lJG5();
-      let jU;
-      return 0 !== UU[0] && (jU = Aj(UU[0], UU[1]), Vj.SRfe(UU[0], 1 * UU[1], 1)), jU
+    function ve() {
+      const ee = EP.qV6O();
+      let Pe;
+      return 0 !== ee[0] && (Pe = RP(ee[0], ee[1]), EP.dq8C(ee[0], 1 * ee[1], 1)), Pe
     }
 
-    function rU() {
-      const UU = Vj.aJS0();
-      let jU;
-      return 0 !== UU[0] && (jU = Aj(UU[0], UU[1]), Vj.SRfe(UU[0], 1 * UU[1], 1)), jU
+    function pe() {
+      const ee = EP.Yh1d();
+      let Pe;
+      return 0 !== ee[0] && (Pe = RP(ee[0], ee[1]), EP.dq8C(ee[0], 1 * ee[1], 1)), Pe
     }
 
-    function YU(UU, jU) {
-      const eU = Vj.i5dn(UU, jU);
-      let nU;
-      return 0 !== eU[0] && (nU = Aj(eU[0], eU[1]), Vj.SRfe(eU[0], 1 * eU[1], 1)), nU
+    function Ae(ee, Pe) {
+      const Ne = EP.aViC(ee, Pe);
+      let Me;
+      return 0 !== Ne[0] && (Me = RP(Ne[0], Ne[1]), EP.dq8C(Ne[0], 1 * Ne[1], 1)), Me
     }
 
-    function IU() {
-      let UU, jU;
+    function ne() {
+      let ee, Pe;
       try {
-        const eU = Vj.b3xv();
-        return UU = eU[0], jU = eU[1], Aj(eU[0], eU[1])
+        const Ne = EP.OJxS();
+        return ee = Ne[0], Pe = Ne[1], RP(Ne[0], Ne[1])
       } finally {
-        Vj.SRfe(UU, jU, 1)
+        EP.dq8C(ee, Pe, 1)
       }
     }
 
-    function GU(UU) {
-      Vj.Torz(xU(UU))
+    function Ue(ee) {
+      EP.bRoc(Oe(ee))
     }
 
-    function hU() {
-      return 0 !== Vj.PiwC()
+    function we() {
+      return 0 !== EP.HkXg()
     }
 
-    function VU(UU) {
-      const jU = {
+    function Ee(ee) {
+      const Pe = {
         __proto__: null,
-        yPNb: function(UU, jU) {
-          return xU(Error(Aj(UU, jU)))
+        rjTo: function(ee, Pe) {
+          return Oe(Error(RP(ee, Pe)))
         },
-        cHp8: function(UU) {
-          const jU = fj(UU),
-            eU = "boolean" === typeof jU ? jU : void 0;
-          return Rj(eU) ? 16777215 : eU ? 1 : 0
+        uORh: function(ee) {
+          const Pe = XP(ee),
+            Ne = "boolean" === typeof Pe ? Pe : void 0;
+          return SP(Ne) ? 16777215 : Ne ? 1 : 0
         },
-        PmOg: function(UU, jU) {
-          const eU = Ej(dU(fj(jU)), Vj.U2nj, Vj.uUxS),
-            nU = yj;
-          Kj().setInt32(UU + 4, nU, !0), Kj().setInt32(UU + 0, eU, !0)
+        RPhV: function(ee, Pe) {
+          const Ne = DP(be(XP(Pe)), EP.evce, EP.qql7),
+            Me = TP;
+          tP().setInt32(ee + 4, Me, !0), tP().setInt32(ee + 0, Ne, !0)
         },
-        VxPD: function(UU) {
-          return "function" === typeof fj(UU)
+        gMFc: function(ee) {
+          return "function" === typeof XP(ee)
         },
-        vmMQ: function(UU) {
-          const jU = fj(UU);
-          return "object" === typeof jU && null !== jU
+        fH83: function(ee) {
+          const Pe = XP(ee);
+          return "object" === typeof Pe && null !== Pe
         },
-        tfDW: function(UU) {
-          return void 0 === fj(UU)
+        dgrX: function(ee) {
+          return void 0 === XP(ee)
         },
-        LOcs: function(UU, jU) {
-          const eU = fj(jU),
-            nU = "number" === typeof eU ? eU : void 0;
-          Kj().setFloat64(UU + 8, Rj(nU) ? 0 : nU, !0), Kj().setInt32(UU + 0, !Rj(nU), !0)
+        nB8e: function(ee, Pe) {
+          const Ne = XP(Pe),
+            Me = "number" === typeof Ne ? Ne : void 0;
+          tP().setFloat64(ee + 8, SP(Me) ? 0 : Me, !0), tP().setInt32(ee + 0, !SP(Me), !0)
         },
-        IFi7: function(UU) {
-          throw Bj(UU)
+        Gci5: function(ee) {
+          throw JP(ee)
         },
-        AuUD: function(UU, jU) {
-          const eU = fj(jU),
-            nU = "string" === typeof eU ? eU : void 0;
-          var FU = Rj(nU) ? 0 : Ej(nU, Vj.U2nj, Vj.uUxS),
-            OU = yj;
-          Kj().setInt32(UU + 4, OU, !0), Kj().setInt32(UU + 0, FU, !0)
+        YeUH: function(ee, Pe) {
+          const Ne = XP(Pe),
+            Me = "string" === typeof Ne ? Ne : void 0;
+          var qe = SP(Me) ? 0 : DP(Me, EP.evce, EP.qql7),
+            ye = TP;
+          tP().setInt32(ee + 4, ye, !0), tP().setInt32(ee + 0, qe, !0)
         },
-        Ebqu: function(UU, jU) {
-          throw new Error(Aj(UU, jU))
+        gpk7: function(ee, Pe) {
+          throw new Error(RP(ee, Pe))
         },
-        SHRT: function(UU) {
-          fj(UU)._wbg_cb_unref()
+        Jr17: function(ee) {
+          XP(ee)._wbg_cb_unref()
         },
-        bJRK: function(UU, jU) {
-          fj(UU).activeTexture(jU >>> 0)
+        F0HF: function(ee, Pe) {
+          XP(ee).activeTexture(Pe >>> 0)
         },
-        TtOo: function(UU, jU) {
-          fj(UU).activeTexture(jU >>> 0)
+        ohPS: function(ee, Pe) {
+          XP(ee).activeTexture(Pe >>> 0)
         },
-        fHfN: function() {
-          return tj((function(UU, jU, eU, nU) {
-            fj(UU).addEventListener(Aj(jU, eU), fj(nU))
+        nKWH: function() {
+          return dP((function(ee, Pe, Ne, Me) {
+            XP(ee).addEventListener(RP(Pe, Ne), XP(Me))
           }), arguments)
         },
-        zlpC: function(UU, jU, eU) {
-          fj(UU).attachShader(fj(jU), fj(eU))
+        RgBX: function(ee, Pe, Ne) {
+          XP(ee).attachShader(XP(Pe), XP(Ne))
         },
-        jvDv: function(UU, jU, eU) {
-          fj(UU).attachShader(fj(jU), fj(eU))
+        WQaH: function(ee, Pe, Ne) {
+          XP(ee).attachShader(XP(Pe), XP(Ne))
         },
-        qJrA: function(UU, jU, eU) {
-          fj(UU).beginQuery(jU >>> 0, fj(eU))
+        j2Lo: function(ee, Pe, Ne) {
+          XP(ee).beginQuery(Pe >>> 0, XP(Ne))
         },
-        YEdO: function(UU, jU, eU, nU, FU) {
-          fj(UU).bindAttribLocation(fj(jU), eU >>> 0, Aj(nU, FU))
+        OOOx: function(ee, Pe, Ne, Me, qe) {
+          XP(ee).bindAttribLocation(XP(Pe), Ne >>> 0, RP(Me, qe))
         },
-        Gtx7: function(UU, jU, eU, nU, FU) {
-          fj(UU).bindAttribLocation(fj(jU), eU >>> 0, Aj(nU, FU))
+        Dhnx: function(ee, Pe, Ne, Me, qe) {
+          XP(ee).bindAttribLocation(XP(Pe), Ne >>> 0, RP(Me, qe))
         },
-        ukKb: function(UU, jU, eU, nU, FU, OU) {
-          fj(UU).bindBufferRange(jU >>> 0, eU >>> 0, fj(nU), FU, OU)
+        qC1m: function(ee, Pe, Ne, Me, qe, ye) {
+          XP(ee).bindBufferRange(Pe >>> 0, Ne >>> 0, XP(Me), qe, ye)
         },
-        qc56: function(UU, jU, eU) {
-          fj(UU).bindBuffer(jU >>> 0, fj(eU))
+        LMrU: function(ee, Pe, Ne) {
+          XP(ee).bindBuffer(Pe >>> 0, XP(Ne))
         },
-        wmA3: function(UU, jU, eU) {
-          fj(UU).bindBuffer(jU >>> 0, fj(eU))
+        NpBE: function(ee, Pe, Ne) {
+          XP(ee).bindBuffer(Pe >>> 0, XP(Ne))
         },
-        suan: function(UU, jU, eU) {
-          fj(UU).bindFramebuffer(jU >>> 0, fj(eU))
+        gYGJ: function(ee, Pe, Ne) {
+          XP(ee).bindFramebuffer(Pe >>> 0, XP(Ne))
         },
-        DGqW: function(UU, jU, eU) {
-          fj(UU).bindFramebuffer(jU >>> 0, fj(eU))
+        p5nn: function(ee, Pe, Ne) {
+          XP(ee).bindFramebuffer(Pe >>> 0, XP(Ne))
         },
-        RPNG: function(UU, jU, eU) {
-          fj(UU).bindRenderbuffer(jU >>> 0, fj(eU))
+        vIHs: function(ee, Pe, Ne) {
+          XP(ee).bindRenderbuffer(Pe >>> 0, XP(Ne))
         },
-        pTXg: function(UU, jU, eU) {
-          fj(UU).bindRenderbuffer(jU >>> 0, fj(eU))
+        Dbyf: function(ee, Pe, Ne) {
+          XP(ee).bindRenderbuffer(Pe >>> 0, XP(Ne))
         },
-        bYbr: function(UU, jU, eU) {
-          fj(UU).bindTexture(jU >>> 0, fj(eU))
+        Hxf2: function(ee, Pe, Ne) {
+          XP(ee).bindTexture(Pe >>> 0, XP(Ne))
         },
-        jFGy: function(UU, jU, eU) {
-          fj(UU).bindTexture(jU >>> 0, fj(eU))
+        mp1X: function(ee, Pe, Ne) {
+          XP(ee).bindTexture(Pe >>> 0, XP(Ne))
         },
-        X6ci: function(UU, jU) {
-          fj(UU).bindVertexArrayOES(fj(jU))
+        jbzp: function(ee, Pe) {
+          XP(ee).bindVertexArrayOES(XP(Pe))
         },
-        y93O: function(UU, jU) {
-          fj(UU).bindVertexArray(fj(jU))
+        zSOw: function(ee, Pe) {
+          XP(ee).bindVertexArray(XP(Pe))
         },
-        dALI: function(UU, jU, eU) {
-          fj(UU).blendEquationSeparate(jU >>> 0, eU >>> 0)
+        Jh73: function(ee, Pe, Ne) {
+          XP(ee).blendEquationSeparate(Pe >>> 0, Ne >>> 0)
         },
-        IW7k: function(UU, jU, eU) {
-          fj(UU).blendEquationSeparate(jU >>> 0, eU >>> 0)
+        VQem: function(ee, Pe, Ne) {
+          XP(ee).blendEquationSeparate(Pe >>> 0, Ne >>> 0)
         },
-        pLnK: function(UU, jU, eU, nU, FU) {
-          fj(UU).blendFuncSeparate(jU >>> 0, eU >>> 0, nU >>> 0, FU >>> 0)
+        LpPk: function(ee, Pe, Ne, Me, qe) {
+          XP(ee).blendFuncSeparate(Pe >>> 0, Ne >>> 0, Me >>> 0, qe >>> 0)
         },
-        g69j: function(UU, jU, eU, nU, FU) {
-          fj(UU).blendFuncSeparate(jU >>> 0, eU >>> 0, nU >>> 0, FU >>> 0)
+        bOxR: function(ee, Pe, Ne, Me, qe) {
+          XP(ee).blendFuncSeparate(Pe >>> 0, Ne >>> 0, Me >>> 0, qe >>> 0)
         },
-        YUaX: function(UU, jU, eU, nU, FU, OU, pU, KU, TU, wU, qU) {
-          fj(UU).blitFramebuffer(jU, eU, nU, FU, OU, pU, KU, TU, wU >>> 0, qU >>> 0)
+        ROEt: function(ee, Pe, Ne, Me, qe, ye, Ye, te, le, se, Qe) {
+          XP(ee).blitFramebuffer(Pe, Ne, Me, qe, ye, Ye, te, le, se >>> 0, Qe >>> 0)
         },
-        ITKh: function(UU, jU, eU, nU) {
-          fj(UU).bufferData(jU >>> 0, eU, nU >>> 0)
+        KdLB: function(ee, Pe, Ne, Me) {
+          XP(ee).bufferData(Pe >>> 0, Ne, Me >>> 0)
         },
-        ZuoT: function(UU, jU, eU, nU) {
-          fj(UU).bufferData(jU >>> 0, fj(eU), nU >>> 0)
+        HLdq: function(ee, Pe, Ne, Me) {
+          XP(ee).bufferData(Pe >>> 0, XP(Ne), Me >>> 0)
         },
-        dsex: function(UU, jU, eU, nU) {
-          fj(UU).bufferData(jU >>> 0, fj(eU), nU >>> 0)
+        innH: function(ee, Pe, Ne, Me) {
+          XP(ee).bufferData(Pe >>> 0, XP(Ne), Me >>> 0)
         },
-        MkFJ: function(UU, jU, eU, nU) {
-          fj(UU).bufferData(jU >>> 0, eU, nU >>> 0)
+        Jq7s: function(ee, Pe, Ne, Me) {
+          XP(ee).bufferData(Pe >>> 0, Ne, Me >>> 0)
         },
-        YxQl: function(UU, jU, eU, nU, FU) {
-          fj(UU).bufferSubData(jU >>> 0, eU, Oj(nU, FU))
+        ocAW: function(ee, Pe, Ne, Me, qe) {
+          XP(ee).bufferSubData(Pe >>> 0, Ne, yP(Me, qe))
         },
-        eS8c: function() {
-          return tj((function(UU, jU, eU, nU, FU, OU) {
-            return xU(fj(UU).call(fj(jU), fj(eU), fj(nU), fj(FU), fj(OU)))
+        lZYc: function() {
+          return dP((function(ee, Pe, Ne, Me, qe, ye) {
+            return Oe(XP(ee).call(XP(Pe), XP(Ne), XP(Me), XP(qe), XP(ye)))
           }), arguments)
         },
-        xjiY: function() {
-          return tj((function(UU, jU, eU) {
-            return xU(fj(UU).call(fj(jU), fj(eU)))
+        qFqg: function() {
+          return dP((function(ee, Pe, Ne) {
+            return Oe(XP(ee).call(XP(Pe), XP(Ne)))
           }), arguments)
         },
-        WUts: function(UU) {
-          fj(UU).call()
+        cxIy: function(ee) {
+          XP(ee).call()
         },
-        ivHg: function() {
-          return tj((function(UU, jU) {
-            return xU(fj(UU).call(fj(jU)))
+        otZt: function() {
+          return dP((function(ee, Pe) {
+            return Oe(XP(ee).call(XP(Pe)))
           }), arguments)
         },
-        vgx7: function(UU, jU, eU, nU, FU) {
-          fj(UU).clearColor(jU, eU, nU, FU)
+        RFfw: function(ee, Pe, Ne, Me, qe) {
+          XP(ee).clearColor(Pe, Ne, Me, qe)
         },
-        wjlv: function(UU, jU, eU, nU, FU) {
-          fj(UU).clearColor(jU, eU, nU, FU)
+        lOpc: function(ee, Pe, Ne, Me, qe) {
+          XP(ee).clearColor(Pe, Ne, Me, qe)
         },
-        LoSR: function(UU, jU) {
-          fj(UU).clearDepth(jU)
+        flMY: function(ee, Pe) {
+          XP(ee).clearDepth(Pe)
         },
-        nRoq: function(UU, jU) {
-          fj(UU).clearDepth(jU)
+        VMNw: function(ee, Pe) {
+          XP(ee).clearDepth(Pe)
         },
-        YG0v: function(UU, jU, eU, nU, FU) {
-          fj(UU).clearRect(jU, eU, nU, FU)
+        GKlm: function(ee, Pe, Ne, Me, qe) {
+          XP(ee).clearRect(Pe, Ne, Me, qe)
         },
-        Nwti: function(UU, jU) {
-          fj(UU).clear(jU >>> 0)
+        DNkv: function(ee, Pe) {
+          XP(ee).clear(Pe >>> 0)
         },
-        IQL6: function(UU, jU) {
-          fj(UU).clear(jU >>> 0)
+        CQgM: function(ee, Pe) {
+          XP(ee).clear(Pe >>> 0)
         },
-        F2FF: function(UU) {
-          fj(UU).close()
+        OqCn: function(ee) {
+          XP(ee).close()
         },
-        kwIz: function(UU, jU, eU, nU, FU) {
-          fj(UU).colorMask(0 !== jU, 0 !== eU, 0 !== nU, 0 !== FU)
+        c9Ez: function(ee, Pe, Ne, Me, qe) {
+          XP(ee).colorMask(0 !== Pe, 0 !== Ne, 0 !== Me, 0 !== qe)
         },
-        RcMV: function(UU, jU, eU, nU, FU) {
-          fj(UU).colorMask(0 !== jU, 0 !== eU, 0 !== nU, 0 !== FU)
+        HdRK: function(ee, Pe, Ne, Me, qe) {
+          XP(ee).colorMask(0 !== Pe, 0 !== Ne, 0 !== Me, 0 !== qe)
         },
-        XB2B: function(UU, jU) {
-          fj(UU).compileShader(fj(jU))
+        kvPt: function(ee, Pe) {
+          XP(ee).compileShader(XP(Pe))
         },
-        aB7N: function(UU, jU) {
-          fj(UU).compileShader(fj(jU))
+        s4Cf: function(ee, Pe) {
+          XP(ee).compileShader(XP(Pe))
         },
-        WHZC: function(UU, jU, eU, nU, FU, OU, pU, KU, TU) {
-          fj(UU).copyTexSubImage2D(jU >>> 0, eU, nU, FU, OU, pU, KU, TU)
+        BGT4: function(ee, Pe, Ne, Me, qe, ye, Ye, te, le) {
+          XP(ee).copyTexSubImage2D(Pe >>> 0, Ne, Me, qe, ye, Ye, te, le)
         },
-        kqLf: function(UU, jU, eU, nU, FU, OU, pU, KU, TU) {
-          fj(UU).copyTexSubImage2D(jU >>> 0, eU, nU, FU, OU, pU, KU, TU)
+        rCEx: function(ee, Pe, Ne, Me, qe, ye, Ye, te, le) {
+          XP(ee).copyTexSubImage2D(Pe >>> 0, Ne, Me, qe, ye, Ye, te, le)
         },
-        RIvZ: function(UU) {
-          const jU = fj(UU).createBuffer();
-          return Rj(jU) ? 0 : xU(jU)
+        n6bB: function(ee) {
+          const Pe = XP(ee).createBuffer();
+          return SP(Pe) ? 0 : Oe(Pe)
         },
-        Tx7U: function(UU) {
-          const jU = fj(UU).createBuffer();
-          return Rj(jU) ? 0 : xU(jU)
+        R4Nt: function(ee) {
+          const Pe = XP(ee).createBuffer();
+          return SP(Pe) ? 0 : Oe(Pe)
         },
-        F9wE: function() {
-          return tj((function(UU, jU, eU) {
-            return xU(fj(UU).createElement(Aj(jU, eU)))
+        OvSg: function() {
+          return dP((function(ee, Pe, Ne) {
+            return Oe(XP(ee).createElement(RP(Pe, Ne)))
           }), arguments)
         },
-        RWrx: function(UU) {
-          const jU = fj(UU).createFramebuffer();
-          return Rj(jU) ? 0 : xU(jU)
+        wmvx: function(ee) {
+          const Pe = XP(ee).createFramebuffer();
+          return SP(Pe) ? 0 : Oe(Pe)
         },
-        w8fz: function(UU) {
-          const jU = fj(UU).createFramebuffer();
-          return Rj(jU) ? 0 : xU(jU)
+        EMSO: function(ee) {
+          const Pe = XP(ee).createFramebuffer();
+          return SP(Pe) ? 0 : Oe(Pe)
         },
-        hMFo: function(UU) {
-          const jU = fj(UU).createProgram();
-          return Rj(jU) ? 0 : xU(jU)
+        HoIO: function(ee) {
+          const Pe = XP(ee).createProgram();
+          return SP(Pe) ? 0 : Oe(Pe)
         },
-        EYPG: function(UU) {
-          const jU = fj(UU).createProgram();
-          return Rj(jU) ? 0 : xU(jU)
+        BSjU: function(ee) {
+          const Pe = XP(ee).createProgram();
+          return SP(Pe) ? 0 : Oe(Pe)
         },
-        F6vF: function(UU) {
-          const jU = fj(UU).createQuery();
-          return Rj(jU) ? 0 : xU(jU)
+        wtD3: function(ee) {
+          const Pe = XP(ee).createQuery();
+          return SP(Pe) ? 0 : Oe(Pe)
         },
-        yJJz: function(UU) {
-          const jU = fj(UU).createRenderbuffer();
-          return Rj(jU) ? 0 : xU(jU)
+        zGqz: function(ee) {
+          const Pe = XP(ee).createRenderbuffer();
+          return SP(Pe) ? 0 : Oe(Pe)
         },
-        uzj5: function(UU) {
-          const jU = fj(UU).createRenderbuffer();
-          return Rj(jU) ? 0 : xU(jU)
+        CIYH: function(ee) {
+          const Pe = XP(ee).createRenderbuffer();
+          return SP(Pe) ? 0 : Oe(Pe)
         },
-        OI4M: function(UU, jU) {
-          const eU = fj(UU).createShader(jU >>> 0);
-          return Rj(eU) ? 0 : xU(eU)
+        JJab: function(ee, Pe) {
+          const Ne = XP(ee).createShader(Pe >>> 0);
+          return SP(Ne) ? 0 : Oe(Ne)
         },
-        vhBQ: function(UU, jU) {
-          const eU = fj(UU).createShader(jU >>> 0);
-          return Rj(eU) ? 0 : xU(eU)
+        VDyc: function(ee, Pe) {
+          const Ne = XP(ee).createShader(Pe >>> 0);
+          return SP(Ne) ? 0 : Oe(Ne)
         },
-        drrQ: function(UU) {
-          const jU = fj(UU).createTexture();
-          return Rj(jU) ? 0 : xU(jU)
+        tkP4: function(ee) {
+          const Pe = XP(ee).createTexture();
+          return SP(Pe) ? 0 : Oe(Pe)
         },
-        iSkq: function(UU) {
-          const jU = fj(UU).createTexture();
-          return Rj(jU) ? 0 : xU(jU)
+        Trq8: function(ee) {
+          const Pe = XP(ee).createTexture();
+          return SP(Pe) ? 0 : Oe(Pe)
         },
-        DyfZ: function(UU) {
-          const jU = fj(UU).createVertexArrayOES();
-          return Rj(jU) ? 0 : xU(jU)
+        Blkh: function(ee) {
+          const Pe = XP(ee).createVertexArrayOES();
+          return SP(Pe) ? 0 : Oe(Pe)
         },
-        fmN6: function(UU) {
-          const jU = fj(UU).createVertexArray();
-          return Rj(jU) ? 0 : xU(jU)
+        gWJm: function(ee) {
+          const Pe = XP(ee).createVertexArray();
+          return SP(Pe) ? 0 : Oe(Pe)
         },
-        fq0W: function(UU, jU) {
-          fj(UU).cullFace(jU >>> 0)
+        YdCv: function(ee, Pe) {
+          XP(ee).cullFace(Pe >>> 0)
         },
-        HDXG: function(UU, jU) {
-          fj(UU).cullFace(jU >>> 0)
+        H1gq: function(ee, Pe) {
+          XP(ee).cullFace(Pe >>> 0)
         },
-        MZ1W: function(UU, jU) {
-          fj(UU).deleteBuffer(fj(jU))
+        zTXz: function(ee, Pe) {
+          XP(ee).deleteBuffer(XP(Pe))
         },
-        qdJR: function(UU, jU) {
-          fj(UU).deleteBuffer(fj(jU))
+        t96v: function(ee, Pe) {
+          XP(ee).deleteBuffer(XP(Pe))
         },
-        jXVW: function(UU, jU) {
-          fj(UU).deleteFramebuffer(fj(jU))
+        U2HB: function(ee, Pe) {
+          XP(ee).deleteFramebuffer(XP(Pe))
         },
-        FlX6: function(UU, jU) {
-          fj(UU).deleteFramebuffer(fj(jU))
+        pmNg: function(ee, Pe) {
+          XP(ee).deleteFramebuffer(XP(Pe))
         },
-        sZL0: function(UU, jU) {
-          fj(UU).deleteProgram(fj(jU))
+        T51Y: function(ee, Pe) {
+          XP(ee).deleteProgram(XP(Pe))
         },
-        rkNo: function(UU, jU) {
-          fj(UU).deleteProgram(fj(jU))
+        FG1i: function(ee, Pe) {
+          XP(ee).deleteProgram(XP(Pe))
         },
-        PYD2: function(UU, jU) {
-          fj(UU).deleteQuery(fj(jU))
+        oKZS: function(ee, Pe) {
+          XP(ee).deleteQuery(XP(Pe))
         },
-        WwDW: function(UU, jU) {
-          fj(UU).deleteRenderbuffer(fj(jU))
+        sPX7: function(ee, Pe) {
+          XP(ee).deleteRenderbuffer(XP(Pe))
         },
-        NvEu: function(UU, jU) {
-          fj(UU).deleteRenderbuffer(fj(jU))
+        xFcj: function(ee, Pe) {
+          XP(ee).deleteRenderbuffer(XP(Pe))
         },
-        AmP2: function(UU, jU) {
-          fj(UU).deleteSampler(fj(jU))
+        XpaL: function(ee, Pe) {
+          XP(ee).deleteSampler(XP(Pe))
         },
-        ku2G: function(UU, jU) {
-          fj(UU).deleteShader(fj(jU))
+        HSYO: function(ee, Pe) {
+          XP(ee).deleteShader(XP(Pe))
         },
-        dRWu: function(UU, jU) {
-          fj(UU).deleteShader(fj(jU))
+        VWmy: function(ee, Pe) {
+          XP(ee).deleteShader(XP(Pe))
         },
-        lZaN: function(UU, jU) {
-          fj(UU).deleteTexture(fj(jU))
+        uw6H: function(ee, Pe) {
+          XP(ee).deleteTexture(XP(Pe))
         },
-        dqTt: function(UU, jU) {
-          fj(UU).deleteTexture(fj(jU))
+        mfnB: function(ee, Pe) {
+          XP(ee).deleteTexture(XP(Pe))
         },
-        W8o7: function(UU, jU) {
-          fj(UU).deleteVertexArrayOES(fj(jU))
+        JrAN: function(ee, Pe) {
+          XP(ee).deleteVertexArrayOES(XP(Pe))
         },
-        GFZm: function(UU, jU) {
-          fj(UU).deleteVertexArray(fj(jU))
+        c6YV: function(ee, Pe) {
+          XP(ee).deleteVertexArray(XP(Pe))
         },
-        xOYa: function(UU, jU) {
-          fj(UU).depthFunc(jU >>> 0)
+        g8Kr: function(ee, Pe) {
+          XP(ee).depthFunc(Pe >>> 0)
         },
-        juu0: function(UU, jU) {
-          fj(UU).depthFunc(jU >>> 0)
+        RfnL: function(ee, Pe) {
+          XP(ee).depthFunc(Pe >>> 0)
         },
-        zdww: function(UU, jU) {
-          fj(UU).depthMask(0 !== jU)
+        QFBl: function(ee, Pe) {
+          XP(ee).depthMask(0 !== Pe)
         },
-        spsg: function(UU, jU) {
-          fj(UU).depthMask(0 !== jU)
+        BMt3: function(ee, Pe) {
+          XP(ee).depthMask(0 !== Pe)
         },
-        XQis: function(UU, jU, eU) {
-          fj(UU).depthRange(jU, eU)
+        rqRN: function(ee, Pe, Ne) {
+          XP(ee).depthRange(Pe, Ne)
         },
-        YBoB: function(UU, jU, eU) {
-          fj(UU).depthRange(jU, eU)
+        dVQY: function(ee, Pe, Ne) {
+          XP(ee).depthRange(Pe, Ne)
         },
-        e4kX: function(UU, jU, eU) {
-          fj(UU).detachShader(fj(jU), fj(eU))
+        Ivri: function(ee, Pe, Ne) {
+          XP(ee).detachShader(XP(Pe), XP(Ne))
         },
-        rZUi: function(UU, jU, eU) {
-          fj(UU).detachShader(fj(jU), fj(eU))
+        DXMJ: function(ee, Pe, Ne) {
+          XP(ee).detachShader(XP(Pe), XP(Ne))
         },
-        qtPV: function(UU, jU) {
-          fj(UU).disable(jU >>> 0)
+        rXdD: function(ee, Pe) {
+          XP(ee).disable(Pe >>> 0)
         },
-        w0bD: function(UU, jU) {
-          fj(UU).disable(jU >>> 0)
+        hzcV: function(ee, Pe) {
+          XP(ee).disable(Pe >>> 0)
         },
-        Hjcr: function(UU) {
-          const jU = fj(UU).document;
-          return Rj(jU) ? 0 : xU(jU)
+        bC3G: function(ee) {
+          const Pe = XP(ee).document;
+          return SP(Pe) ? 0 : Oe(Pe)
         },
-        QaSW: function(UU, jU, eU, nU, FU) {
-          fj(UU).drawArraysInstancedANGLE(jU >>> 0, eU, nU, FU)
+        uSPP: function(ee, Pe, Ne, Me, qe) {
+          XP(ee).drawArraysInstancedANGLE(Pe >>> 0, Ne, Me, qe)
         },
-        NqR4: function(UU, jU, eU, nU, FU) {
-          fj(UU).drawArraysInstanced(jU >>> 0, eU, nU, FU)
+        GDZS: function(ee, Pe, Ne, Me, qe) {
+          XP(ee).drawArraysInstanced(Pe >>> 0, Ne, Me, qe)
         },
-        r1gV: function(UU, jU, eU, nU) {
-          fj(UU).drawArrays(jU >>> 0, eU, nU)
+        poKE: function(ee, Pe, Ne, Me) {
+          XP(ee).drawArrays(Pe >>> 0, Ne, Me)
         },
-        KYak: function(UU, jU, eU, nU) {
-          fj(UU).drawArrays(jU >>> 0, eU, nU)
+        ZVwa: function(ee, Pe, Ne, Me) {
+          XP(ee).drawArrays(Pe >>> 0, Ne, Me)
         },
-        FRbN: function(UU, jU, eU, nU, FU, OU) {
-          fj(UU).drawElementsInstancedANGLE(jU >>> 0, eU, nU >>> 0, FU, OU)
+        AFfy: function(ee, Pe, Ne, Me, qe, ye) {
+          XP(ee).drawElementsInstancedANGLE(Pe >>> 0, Ne, Me >>> 0, qe, ye)
         },
-        TLQP: function(UU, jU, eU, nU, FU, OU) {
-          fj(UU).drawElementsInstanced(jU >>> 0, eU, nU >>> 0, FU, OU)
+        v5lc: function(ee, Pe, Ne, Me, qe, ye) {
+          XP(ee).drawElementsInstanced(Pe >>> 0, Ne, Me >>> 0, qe, ye)
         },
-        BYdw: function(UU, jU, eU, nU, FU) {
-          fj(UU).drawElements(jU >>> 0, eU, nU >>> 0, FU)
+        oaAT: function(ee, Pe, Ne, Me, qe) {
+          XP(ee).drawElements(Pe >>> 0, Ne, Me >>> 0, qe)
         },
-        qZcJ: function(UU, jU, eU, nU, FU) {
-          fj(UU).drawElements(jU >>> 0, eU, nU >>> 0, FU)
+        XiPD: function(ee, Pe, Ne, Me, qe) {
+          XP(ee).drawElements(Pe >>> 0, Ne, Me >>> 0, qe)
         },
-        IvZO: function() {
-          return tj((function(UU, jU, eU, nU, FU, OU, pU, KU, TU, wU) {
-            fj(UU).drawImage(fj(jU), eU, nU, FU, OU, pU, KU, TU, wU)
+        cYMK: function() {
+          return dP((function(ee, Pe, Ne, Me, qe, ye, Ye, te, le, se) {
+            XP(ee).drawImage(XP(Pe), Ne, Me, qe, ye, Ye, te, le, se)
           }), arguments)
         },
-        PMSD: function(UU) {
-          return fj(UU).drawingBufferHeight
+        Td1v: function(ee) {
+          return XP(ee).drawingBufferHeight
         },
-        xnZm: function(UU) {
-          return fj(UU).drawingBufferWidth
+        eewS: function(ee) {
+          return XP(ee).drawingBufferWidth
         },
-        ctAv: function(UU, jU) {
-          fj(UU).enableVertexAttribArray(jU >>> 0)
+        mbqu: function(ee, Pe) {
+          XP(ee).enableVertexAttribArray(Pe >>> 0)
         },
-        sy1M: function(UU, jU) {
-          fj(UU).enableVertexAttribArray(jU >>> 0)
+        d77f: function(ee, Pe) {
+          XP(ee).enableVertexAttribArray(Pe >>> 0)
         },
-        PlUy: function(UU, jU) {
-          fj(UU).enable(jU >>> 0)
+        jeaB: function(ee, Pe) {
+          XP(ee).enable(Pe >>> 0)
         },
-        nKg2: function(UU, jU) {
-          fj(UU).enable(jU >>> 0)
+        X5gm: function(ee, Pe) {
+          XP(ee).enable(Pe >>> 0)
         },
-        Lc65: function(UU, jU) {
-          fj(UU).endQuery(jU >>> 0)
+        v9Tw: function(ee, Pe) {
+          XP(ee).endQuery(Pe >>> 0)
         },
-        vBaQ: function(UU) {
-          console.error(fj(UU))
+        Giaz: function(ee) {
+          console.error(XP(ee))
         },
-        F4za: function(UU, jU) {
-          console.error(Aj(UU, jU))
+        kqs9: function(ee, Pe) {
+          console.error(RP(ee, Pe))
         },
-        pX8S: function(UU, jU, eU, nU, FU) {
-          fj(UU).framebufferRenderbuffer(jU >>> 0, eU >>> 0, nU >>> 0, fj(FU))
+        yyMD: function(ee, Pe, Ne, Me, qe) {
+          XP(ee).framebufferRenderbuffer(Pe >>> 0, Ne >>> 0, Me >>> 0, XP(qe))
         },
-        gLXt: function(UU, jU, eU, nU, FU) {
-          fj(UU).framebufferRenderbuffer(jU >>> 0, eU >>> 0, nU >>> 0, fj(FU))
+        HMYf: function(ee, Pe, Ne, Me, qe) {
+          XP(ee).framebufferRenderbuffer(Pe >>> 0, Ne >>> 0, Me >>> 0, XP(qe))
         },
-        dADa: function(UU, jU, eU, nU, FU, OU) {
-          fj(UU).framebufferTexture2D(jU >>> 0, eU >>> 0, nU >>> 0, fj(FU), OU)
+        dZaT: function(ee, Pe, Ne, Me, qe, ye) {
+          XP(ee).framebufferTexture2D(Pe >>> 0, Ne >>> 0, Me >>> 0, XP(qe), ye)
         },
-        WN79: function(UU, jU, eU, nU, FU, OU) {
-          fj(UU).framebufferTexture2D(jU >>> 0, eU >>> 0, nU >>> 0, fj(FU), OU)
+        wkUw: function(ee, Pe, Ne, Me, qe, ye) {
+          XP(ee).framebufferTexture2D(Pe >>> 0, Ne >>> 0, Me >>> 0, XP(qe), ye)
         },
-        fyi3: function(UU, jU, eU, nU, FU, OU) {
-          fj(UU).framebufferTextureLayer(jU >>> 0, eU >>> 0, fj(nU), FU, OU)
+        b7SE: function(ee, Pe, Ne, Me, qe, ye) {
+          XP(ee).framebufferTextureLayer(Pe >>> 0, Ne >>> 0, XP(Me), qe, ye)
         },
-        kWPT: function(UU, jU) {
-          fj(UU).frontFace(jU >>> 0)
+        xGmH: function(ee, Pe) {
+          XP(ee).frontFace(Pe >>> 0)
         },
-        g11t: function(UU, jU) {
-          fj(UU).frontFace(jU >>> 0)
+        aY60: function(ee, Pe) {
+          XP(ee).frontFace(Pe >>> 0)
         },
-        Dy6Y: function() {
-          return tj((function(UU, jU, eU, nU, FU, OU, pU, KU, TU, wU) {
-            return fj(UU).gameCall(jU >>> 0, eU, nU, FU, OU, pU, KU, TU, wU)
+        DDI3: function() {
+          return dP((function(ee, Pe, Ne, Me, qe, ye, Ye, te, le, se) {
+            return XP(ee).gameCall(Pe >>> 0, Ne, Me, qe, ye, Ye, te, le, se)
           }), arguments)
         },
-        KrDo: function(UU, jU) {
-          fj(UU).generateMipmap(jU >>> 0)
+        ISyE: function(ee, Pe) {
+          XP(ee).generateMipmap(Pe >>> 0)
         },
-        YBTa: function(UU, jU) {
-          fj(UU).generateMipmap(jU >>> 0)
+        HCXS: function(ee, Pe) {
+          XP(ee).generateMipmap(Pe >>> 0)
         },
-        Y1s0: function(UU, jU, eU) {
-          const nU = fj(UU).getActiveUniform(fj(jU), eU >>> 0);
-          return Rj(nU) ? 0 : xU(nU)
+        F0oZ: function(ee, Pe, Ne) {
+          const Me = XP(ee).getActiveUniform(XP(Pe), Ne >>> 0);
+          return SP(Me) ? 0 : Oe(Me)
         },
-        SiU5: function(UU, jU, eU) {
-          const nU = fj(UU).getActiveUniform(fj(jU), eU >>> 0);
-          return Rj(nU) ? 0 : xU(nU)
+        yt9V: function(ee, Pe, Ne) {
+          const Me = XP(ee).getActiveUniform(XP(Pe), Ne >>> 0);
+          return SP(Me) ? 0 : Oe(Me)
         },
-        rRbI: function() {
-          return tj((function(UU, jU, eU, nU) {
-            const FU = fj(UU).getContext(Aj(jU, eU), fj(nU));
-            return Rj(FU) ? 0 : xU(FU)
+        eltX: function() {
+          return dP((function(ee, Pe, Ne, Me) {
+            const qe = XP(ee).getContext(RP(Pe, Ne), XP(Me));
+            return SP(qe) ? 0 : Oe(qe)
           }), arguments)
         },
-        vuWN: function() {
-          return tj((function(UU, jU, eU, nU) {
-            const FU = fj(UU).getContext(Aj(jU, eU), fj(nU));
-            return Rj(FU) ? 0 : xU(FU)
+        Ud1P: function() {
+          return dP((function(ee, Pe, Ne, Me) {
+            const qe = XP(ee).getContext(RP(Pe, Ne), XP(Me));
+            return SP(qe) ? 0 : Oe(qe)
           }), arguments)
         },
-        e7CP: function() {
-          return tj((function(UU, jU, eU) {
-            const nU = fj(UU).getContext(Aj(jU, eU));
-            return Rj(nU) ? 0 : xU(nU)
+        wp2U: function() {
+          return dP((function(ee, Pe, Ne) {
+            const Me = XP(ee).getContext(RP(Pe, Ne));
+            return SP(Me) ? 0 : Oe(Me)
           }), arguments)
         },
-        Lq1l: function(UU) {
-          return fj(UU).getError()
+        N4ls: function(ee) {
+          return XP(ee).getError()
         },
-        cLjU: function(UU) {
-          return fj(UU).getError()
+        RzxR: function(ee) {
+          return XP(ee).getError()
         },
-        HLML: function() {
-          return tj((function(UU, jU, eU) {
-            const nU = fj(UU).getExtension(Aj(jU, eU));
-            return Rj(nU) ? 0 : xU(nU)
+        sWqm: function() {
+          return dP((function(ee, Pe, Ne) {
+            const Me = XP(ee).getExtension(RP(Pe, Ne));
+            return SP(Me) ? 0 : Oe(Me)
           }), arguments)
         },
-        TFcO: function() {
-          return tj((function(UU, jU, eU, nU) {
-            const FU = fj(jU).getItem(Aj(eU, nU));
-            var OU = Rj(FU) ? 0 : Ej(FU, Vj.U2nj, Vj.uUxS),
-              pU = yj;
-            Kj().setInt32(UU + 4, pU, !0), Kj().setInt32(UU + 0, OU, !0)
+        lwjv: function() {
+          return dP((function(ee, Pe, Ne, Me) {
+            const qe = XP(Pe).getItem(RP(Ne, Me));
+            var ye = SP(qe) ? 0 : DP(qe, EP.evce, EP.qql7),
+              Ye = TP;
+            tP().setInt32(ee + 4, Ye, !0), tP().setInt32(ee + 0, ye, !0)
           }), arguments)
         },
-        f6AZ: function() {
-          return tj((function(UU, jU) {
-            return xU(fj(UU).getParameter(jU >>> 0))
+        Y3QA: function() {
+          return dP((function(ee, Pe) {
+            return Oe(XP(ee).getParameter(Pe >>> 0))
           }), arguments)
         },
-        wXrq: function() {
-          return tj((function(UU, jU) {
-            return xU(fj(UU).getParameter(jU >>> 0))
+        mWUJ: function() {
+          return dP((function(ee, Pe) {
+            return Oe(XP(ee).getParameter(Pe >>> 0))
           }), arguments)
         },
-        iGg1: function(UU, jU, eU) {
-          const nU = fj(jU).getProgramInfoLog(fj(eU));
-          var FU = Rj(nU) ? 0 : Ej(nU, Vj.U2nj, Vj.uUxS),
-            OU = yj;
-          Kj().setInt32(UU + 4, OU, !0), Kj().setInt32(UU + 0, FU, !0)
+        onzX: function(ee, Pe, Ne) {
+          const Me = XP(Pe).getProgramInfoLog(XP(Ne));
+          var qe = SP(Me) ? 0 : DP(Me, EP.evce, EP.qql7),
+            ye = TP;
+          tP().setInt32(ee + 4, ye, !0), tP().setInt32(ee + 0, qe, !0)
         },
-        nlIJ: function(UU, jU, eU) {
-          const nU = fj(jU).getProgramInfoLog(fj(eU));
-          var FU = Rj(nU) ? 0 : Ej(nU, Vj.U2nj, Vj.uUxS),
-            OU = yj;
-          Kj().setInt32(UU + 4, OU, !0), Kj().setInt32(UU + 0, FU, !0)
+        QGtP: function(ee, Pe, Ne) {
+          const Me = XP(Pe).getProgramInfoLog(XP(Ne));
+          var qe = SP(Me) ? 0 : DP(Me, EP.evce, EP.qql7),
+            ye = TP;
+          tP().setInt32(ee + 4, ye, !0), tP().setInt32(ee + 0, qe, !0)
         },
-        ZhYA: function(UU, jU, eU) {
-          return xU(fj(UU).getProgramParameter(fj(jU), eU >>> 0))
+        qq3P: function(ee, Pe, Ne) {
+          return Oe(XP(ee).getProgramParameter(XP(Pe), Ne >>> 0))
         },
-        McQd: function(UU, jU, eU) {
-          return xU(fj(UU).getProgramParameter(fj(jU), eU >>> 0))
+        pXSr: function(ee, Pe, Ne) {
+          return Oe(XP(ee).getProgramParameter(XP(Pe), Ne >>> 0))
         },
-        yiwA: function() {
-          return tj((function(UU, jU, eU, nU) {
-            const FU = Ej(fj(jU).getPropertyValue(Aj(eU, nU)), Vj.U2nj, Vj.uUxS),
-              OU = yj;
-            Kj().setInt32(UU + 4, OU, !0), Kj().setInt32(UU + 0, FU, !0)
+        z4tz: function() {
+          return dP((function(ee, Pe, Ne, Me) {
+            const qe = DP(XP(Pe).getPropertyValue(RP(Ne, Me)), EP.evce, EP.qql7),
+              ye = TP;
+            tP().setInt32(ee + 4, ye, !0), tP().setInt32(ee + 0, qe, !0)
           }), arguments)
         },
-        s8kp: function(UU, jU, eU) {
-          return xU(fj(UU).getQueryParameter(fj(jU), eU >>> 0))
+        qrVS: function(ee, Pe, Ne) {
+          return Oe(XP(ee).getQueryParameter(XP(Pe), Ne >>> 0))
         },
-        w5f3: function(UU, jU, eU) {
-          const nU = fj(jU).getShaderInfoLog(fj(eU));
-          var FU = Rj(nU) ? 0 : Ej(nU, Vj.U2nj, Vj.uUxS),
-            OU = yj;
-          Kj().setInt32(UU + 4, OU, !0), Kj().setInt32(UU + 0, FU, !0)
+        CimD: function(ee, Pe, Ne) {
+          const Me = XP(Pe).getShaderInfoLog(XP(Ne));
+          var qe = SP(Me) ? 0 : DP(Me, EP.evce, EP.qql7),
+            ye = TP;
+          tP().setInt32(ee + 4, ye, !0), tP().setInt32(ee + 0, qe, !0)
         },
-        N7qj: function(UU, jU, eU) {
-          const nU = fj(jU).getShaderInfoLog(fj(eU));
-          var FU = Rj(nU) ? 0 : Ej(nU, Vj.U2nj, Vj.uUxS),
-            OU = yj;
-          Kj().setInt32(UU + 4, OU, !0), Kj().setInt32(UU + 0, FU, !0)
+        bAhT: function(ee, Pe, Ne) {
+          const Me = XP(Pe).getShaderInfoLog(XP(Ne));
+          var qe = SP(Me) ? 0 : DP(Me, EP.evce, EP.qql7),
+            ye = TP;
+          tP().setInt32(ee + 4, ye, !0), tP().setInt32(ee + 0, qe, !0)
         },
-        tttm: function(UU, jU, eU) {
-          const nU = fj(UU).getShaderPrecisionFormat(jU >>> 0, eU >>> 0);
-          return Rj(nU) ? 0 : xU(nU)
+        UOzb: function(ee, Pe, Ne) {
+          return Oe(XP(ee).getShaderParameter(XP(Pe), Ne >>> 0))
         },
-        vqDY: function(UU, jU, eU) {
-          const nU = fj(UU).getShaderPrecisionFormat(jU >>> 0, eU >>> 0);
-          return Rj(nU) ? 0 : xU(nU)
+        Hoa8: function(ee, Pe, Ne) {
+          return Oe(XP(ee).getShaderParameter(XP(Pe), Ne >>> 0))
         },
-        W30N: function(UU) {
-          const jU = fj(UU).getSupportedExtensions();
-          return Rj(jU) ? 0 : xU(jU)
+        NiXY: function(ee, Pe, Ne) {
+          const Me = XP(ee).getShaderPrecisionFormat(Pe >>> 0, Ne >>> 0);
+          return SP(Me) ? 0 : Oe(Me)
         },
-        UFKO: function(UU, jU, eU, nU) {
-          const FU = fj(UU).getUniformLocation(fj(jU), Aj(eU, nU));
-          return Rj(FU) ? 0 : xU(FU)
+        raCc: function(ee, Pe, Ne) {
+          const Me = XP(ee).getShaderPrecisionFormat(Pe >>> 0, Ne >>> 0);
+          return SP(Me) ? 0 : Oe(Me)
         },
-        dOMu: function(UU, jU, eU, nU) {
-          const FU = fj(UU).getUniformLocation(fj(jU), Aj(eU, nU));
-          return Rj(FU) ? 0 : xU(FU)
+        FzWg: function(ee) {
+          const Pe = XP(ee).getSupportedExtensions();
+          return SP(Pe) ? 0 : Oe(Pe)
         },
-        OBeU: function() {
-          return tj((function(UU, jU) {
-            return xU(Reflect.get(fj(UU), fj(jU)))
+        pfvO: function(ee, Pe, Ne, Me) {
+          const qe = XP(ee).getUniformLocation(XP(Pe), RP(Ne, Me));
+          return SP(qe) ? 0 : Oe(qe)
+        },
+        iQrH: function(ee, Pe, Ne, Me) {
+          const qe = XP(ee).getUniformLocation(XP(Pe), RP(Ne, Me));
+          return SP(qe) ? 0 : Oe(qe)
+        },
+        wb1R: function() {
+          return dP((function(ee, Pe) {
+            return Oe(Reflect.get(XP(ee), XP(Pe)))
           }), arguments)
         },
-        wAGN: function(UU, jU) {
-          return xU(fj(UU)[jU >>> 0])
+        l7nW: function(ee, Pe) {
+          return Oe(XP(ee)[Pe >>> 0])
         },
-        LfZ4: function(UU, jU, eU, nU) {
-          const FU = fj(jU).get(Aj(eU, nU));
-          var OU = Rj(FU) ? 0 : Ej(FU, Vj.U2nj, Vj.uUxS),
-            pU = yj;
-          Kj().setInt32(UU + 4, pU, !0), Kj().setInt32(UU + 0, OU, !0)
+        PF3L: function(ee, Pe, Ne, Me) {
+          const qe = XP(Pe).get(RP(Ne, Me));
+          var ye = SP(qe) ? 0 : DP(qe, EP.evce, EP.qql7),
+            Ye = TP;
+          tP().setInt32(ee + 4, Ye, !0), tP().setInt32(ee + 0, ye, !0)
         },
-        gLxk: function(UU, jU) {
-          return xU(fj(UU)[jU >>> 0])
+        k4XS: function(ee, Pe) {
+          return Oe(XP(ee)[Pe >>> 0])
         },
-        em0k: function() {
-          return tj((function(UU, jU) {
-            return Reflect.has(fj(UU), fj(jU))
+        sUyv: function() {
+          return dP((function(ee, Pe) {
+            return Reflect.has(XP(ee), XP(Pe))
           }), arguments)
         },
-        mvph: function(UU) {
-          return fj(UU).height
+        FURJ: function(ee) {
+          return XP(ee).height
         },
-        L1qt: function(UU) {
-          return fj(UU).height
+        mCIY: function(ee) {
+          return XP(ee).height
         },
-        X0lP: function(UU) {
-          return fj(UU).height
+        r2Xj: function(ee) {
+          return XP(ee).height
         },
-        Yuzj: function(UU) {
-          console.info(fj(UU))
+        H5uC: function(ee) {
+          console.info(XP(ee))
         },
-        FOmx: function(UU) {
-          let jU;
+        sKpi: function(ee) {
+          let Pe;
           try {
-            jU = fj(UU) instanceof CanvasRenderingContext2D
-          } catch (eU) {
-            jU = !1
+            Pe = XP(ee) instanceof CanvasRenderingContext2D
+          } catch (Ne) {
+            Pe = !1
           }
-          return jU
+          return Pe
         },
-        ZIwj: function(UU) {
-          let jU;
+        lYbr: function(ee) {
+          let Pe;
           try {
-            jU = fj(UU) instanceof Error
-          } catch (eU) {
-            jU = !1
+            Pe = XP(ee) instanceof Error
+          } catch (Ne) {
+            Pe = !1
           }
-          return jU
+          return Pe
         },
-        Fagl: function(UU) {
-          let jU;
+        juZp: function(ee) {
+          let Pe;
           try {
-            jU = fj(UU) instanceof HTMLCanvasElement
-          } catch (eU) {
-            jU = !1
+            Pe = XP(ee) instanceof HTMLCanvasElement
+          } catch (Ne) {
+            Pe = !1
           }
-          return jU
+          return Pe
         },
-        y80T: function(UU) {
-          let jU;
+        Ra1t: function(ee) {
+          let Pe;
           try {
-            jU = fj(UU) instanceof ImageBitmap
-          } catch (eU) {
-            jU = !1
+            Pe = XP(ee) instanceof ImageBitmap
+          } catch (Ne) {
+            Pe = !1
           }
-          return jU
+          return Pe
         },
-        VHvM: function(UU) {
-          let jU;
+        JH9l: function(ee) {
+          let Pe;
           try {
-            jU = fj(UU) instanceof OffscreenCanvas
-          } catch (eU) {
-            jU = !1
+            Pe = XP(ee) instanceof OffscreenCanvas
+          } catch (Ne) {
+            Pe = !1
           }
-          return jU
+          return Pe
         },
-        g1rZ: function(UU) {
-          let jU;
+        U6eX: function(ee) {
+          let Pe;
           try {
-            jU = fj(UU) instanceof Performance
-          } catch (eU) {
-            jU = !1
+            Pe = XP(ee) instanceof Performance
+          } catch (Ne) {
+            Pe = !1
           }
-          return jU
+          return Pe
         },
-        b3xS: function(UU) {
-          let jU;
+        Tuuy: function(ee) {
+          let Pe;
           try {
-            jU = fj(UU) instanceof WebGLRenderingContext
-          } catch (eU) {
-            jU = !1
+            Pe = XP(ee) instanceof WebGLRenderingContext
+          } catch (Ne) {
+            Pe = !1
           }
-          return jU
+          return Pe
         },
-        Hjnx: function(UU) {
-          let jU;
+        I2xu: function(ee) {
+          let Pe;
           try {
-            jU = fj(UU) instanceof Window
-          } catch (eU) {
-            jU = !1
+            Pe = XP(ee) instanceof Window
+          } catch (Ne) {
+            Pe = !1
           }
-          return jU
+          return Pe
         },
-        roAc: function(UU) {
-          return Array.isArray(fj(UU))
+        VnXg: function(ee) {
+          return Array.isArray(XP(ee))
         },
-        Q1no: function(UU) {
-          return fj(UU).isContextLost()
+        KWVC: function(ee) {
+          return XP(ee).isContextLost()
         },
-        E79s: function(UU) {
-          return fj(UU).length
+        AREm: function(ee) {
+          return XP(ee).length
         },
-        egQ3: function(UU) {
-          return fj(UU).length
+        lnw5: function(ee) {
+          return XP(ee).length
         },
-        XQyi: function(UU, jU) {
-          fj(UU).linkProgram(fj(jU))
+        vmaZ: function(ee, Pe) {
+          XP(ee).linkProgram(XP(Pe))
         },
-        rlvo: function(UU, jU) {
-          fj(UU).linkProgram(fj(jU))
+        SqIK: function(ee, Pe) {
+          XP(ee).linkProgram(XP(Pe))
         },
-        d4Te: function() {
-          return tj((function(UU) {
-            const jU = fj(UU).localStorage;
-            return Rj(jU) ? 0 : xU(jU)
+        Qx4e: function() {
+          return dP((function(ee) {
+            const Pe = XP(ee).localStorage;
+            return SP(Pe) ? 0 : Oe(Pe)
           }), arguments)
         },
-        XGIi: function(UU) {
-          return xU(fj(UU).location)
+        bpjO: function(ee) {
+          return Oe(XP(ee).location)
         },
-        rHCw: function(UU) {
-          fj(UU).loseContext()
+        ZeSj: function(ee) {
+          XP(ee).loseContext()
         },
-        msQW: function(UU) {
-          return xU(fj(UU).message)
+        QtEm: function(ee) {
+          return Oe(XP(ee).message)
         },
-        OYUV: function(UU, jU, eU, nU, FU, OU, pU, KU, TU) {
-          fj(UU).multiDrawArraysWEBGL(jU >>> 0, ej(eU, nU), FU >>> 0, ej(OU, pU), KU >>> 0, TU)
+        YlO0: function(ee, Pe, Ne, Me, qe, ye, Ye, te, le) {
+          XP(ee).multiDrawArraysWEBGL(Pe >>> 0, NP(Ne, Me), qe >>> 0, NP(ye, Ye), te >>> 0, le)
         },
-        KWPz: function(UU, jU) {
-          const eU = Ej(fj(jU).name, Vj.U2nj, Vj.uUxS),
-            nU = yj;
-          Kj().setInt32(UU + 4, nU, !0), Kj().setInt32(UU + 0, eU, !0)
+        VyVt: function(ee, Pe) {
+          const Ne = DP(XP(Pe).name, EP.evce, EP.qql7),
+            Me = TP;
+          tP().setInt32(ee + 4, Me, !0), tP().setInt32(ee + 0, Ne, !0)
         },
-        RBo7: function(UU) {
-          return xU(fj(UU).name)
+        MZFu: function(ee) {
+          return Oe(XP(ee).name)
         },
-        ugth: function(UU, jU) {
-          return xU(new Error(Aj(UU, jU)))
+        TBoE: function(ee, Pe) {
+          return Oe(new Error(RP(ee, Pe)))
         },
-        wdN9: function() {
-          return xU(new Object)
+        soqb: function() {
+          return Oe(new Object)
         },
-        TOI9: function() {
-          return tj((function(UU, jU) {
-            return xU(new OffscreenCanvas(UU >>> 0, jU >>> 0))
+        wndf: function() {
+          return dP((function(ee, Pe) {
+            return Oe(new OffscreenCanvas(ee >>> 0, Pe >>> 0))
           }), arguments)
         },
-        d4mc: function(UU, jU) {
-          return xU(new Uint8Array(Oj(UU, jU)))
+        C9No: function(ee, Pe) {
+          return Oe(new Uint8Array(yP(ee, Pe)))
         },
-        aVup: function(UU, jU) {
+        i8FA: function(ee, Pe) {
           try {
-            var eU = {
-              a: UU,
-              b: jU
+            var Ne = {
+              a: ee,
+              b: Pe
             };
-            const nU = new Promise(((UU, jU) => {
-              const nU = eU.a;
-              eU.a = 0;
+            const Me = new Promise(((ee, Pe) => {
+              const Me = Ne.a;
+              Ne.a = 0;
               try {
-                return function(UU, jU, eU, nU) {
-                  Vj.Dx7F(UU, jU, xU(eU), xU(nU))
-                }(nU, eU.b, UU, jU)
+                return function(ee, Pe, Ne, Me) {
+                  EP.gaI4(ee, Pe, Oe(Ne), Oe(Me))
+                }(Me, Ne.b, ee, Pe)
               } finally {
-                eU.a = nU
+                Ne.a = Me
               }
             }));
-            return xU(nU)
+            return Oe(Me)
           } finally {
-            eU.a = 0
+            Ne.a = 0
           }
         },
-        dycV: function() {
-          return tj((function(UU, jU) {
-            return xU(new URLSearchParams(Aj(UU, jU)))
+        cMnT: function() {
+          return dP((function(ee, Pe) {
+            return Oe(new URLSearchParams(RP(ee, Pe)))
           }), arguments)
         },
-        c8zg: function() {
+        mjFt: function() {
           return performance.now()
         },
-        j1qP: function(UU) {
-          return Performance.prototype.now.call(fj(UU))
+        JWp4: function(ee) {
+          return Performance.prototype.now.call(XP(ee))
         },
-        rXb5: function() {
+        h5Qp: function() {
           return Date.now()
         },
-        j8nB: function() {
+        mPaX: function() {
           return Date.now()
         },
-        mpdm: function(UU, jU, eU) {
-          fj(UU).pixelStorei(jU >>> 0, eU)
+        aZa7: function(ee, Pe, Ne) {
+          XP(ee).pixelStorei(Pe >>> 0, Ne)
         },
-        ozA0: function(UU, jU, eU) {
-          fj(UU).pixelStorei(jU >>> 0, eU)
+        MkPC: function(ee, Pe, Ne) {
+          XP(ee).pixelStorei(Pe >>> 0, Ne)
         },
-        Etoe: function(UU, jU, eU) {
-          fj(UU).polygonOffset(jU, eU)
+        IxgO: function(ee, Pe, Ne) {
+          XP(ee).polygonOffset(Pe, Ne)
         },
-        dy5i: function(UU, jU, eU) {
-          fj(UU).polygonOffset(jU, eU)
+        H1Dq: function(ee, Pe, Ne) {
+          XP(ee).polygonOffset(Pe, Ne)
         },
-        vbY9: function(UU) {
-          return fj(UU).precision
+        AKyH: function(ee) {
+          return XP(ee).precision
         },
-        yBoY: function(UU) {
-          fj(UU).preventDefault()
+        UNIi: function(ee) {
+          XP(ee).preventDefault()
         },
-        PeIt: function(UU, jU, eU, nU) {
-          return fj(UU).probe(jU >>> 0, eU >>> 0, nU >>> 0)
+        TGU6: function(ee, Pe, Ne, Me) {
+          return XP(ee).probe(Pe >>> 0, Ne >>> 0, Me >>> 0)
         },
-        P926: function(UU, jU, eU) {
-          Uint8Array.prototype.set.call(Oj(UU, jU), fj(eU))
+        P8cf: function(ee, Pe, Ne) {
+          Uint8Array.prototype.set.call(yP(ee, Pe), XP(Ne))
         },
-        TyUT: function(UU) {
-          return xU(fj(UU).queueMicrotask)
+        QXv1: function(ee) {
+          return Oe(XP(ee).queueMicrotask)
         },
-        ipiV: function(UU) {
-          queueMicrotask(fj(UU))
+        T3cG: function(ee) {
+          queueMicrotask(XP(ee))
         },
-        O09I: function(UU) {
-          return fj(UU).rangeMax
+        QYez: function(ee) {
+          return XP(ee).rangeMax
         },
-        uqbm: function(UU) {
-          return fj(UU).rangeMin
+        RNxB: function(ee) {
+          return XP(ee).rangeMin
         },
-        vqF4: function() {
-          return tj((function(UU, jU, eU, nU, FU, OU, pU, KU) {
-            fj(UU).readPixels(jU, eU, nU, FU, OU >>> 0, pU >>> 0, fj(KU))
+        QUHh: function() {
+          return dP((function(ee, Pe, Ne, Me, qe, ye, Ye, te) {
+            XP(ee).readPixels(Pe, Ne, Me, qe, ye >>> 0, Ye >>> 0, XP(te))
           }), arguments)
         },
-        PRR4: function() {
-          return tj((function(UU, jU, eU, nU, FU, OU, pU, KU) {
-            fj(UU).readPixels(jU, eU, nU, FU, OU >>> 0, pU >>> 0, fj(KU))
+        mxjd: function() {
+          return dP((function(ee, Pe, Ne, Me, qe, ye, Ye, te) {
+            XP(ee).readPixels(Pe, Ne, Me, qe, ye >>> 0, Ye >>> 0, XP(te))
           }), arguments)
         },
-        GM18: function() {
-          return tj((function(UU, jU, eU, nU, FU, OU, pU, KU) {
-            fj(UU).readPixels(jU, eU, nU, FU, OU >>> 0, pU >>> 0, KU)
+        VAqA: function() {
+          return dP((function(ee, Pe, Ne, Me, qe, ye, Ye, te) {
+            XP(ee).readPixels(Pe, Ne, Me, qe, ye >>> 0, Ye >>> 0, te)
           }), arguments)
         },
-        LqTd: function() {
-          return tj((function(UU, jU, eU, nU) {
-            fj(UU).removeEventListener(Aj(jU, eU), fj(nU))
+        jqGK: function() {
+          return dP((function(ee, Pe, Ne, Me) {
+            XP(ee).removeEventListener(RP(Pe, Ne), XP(Me))
           }), arguments)
         },
-        mBQT: function(UU, jU, eU, nU, FU) {
-          fj(UU).renderbufferStorage(jU >>> 0, eU >>> 0, nU, FU)
+        RNLv: function(ee, Pe, Ne, Me, qe) {
+          XP(ee).renderbufferStorage(Pe >>> 0, Ne >>> 0, Me, qe)
         },
-        KorX: function(UU, jU, eU, nU, FU) {
-          fj(UU).renderbufferStorage(jU >>> 0, eU >>> 0, nU, FU)
+        KoK6: function(ee, Pe, Ne, Me, qe) {
+          XP(ee).renderbufferStorage(Pe >>> 0, Ne >>> 0, Me, qe)
         },
-        jX2o: function(UU) {
-          return xU(pU.__wrap(UU))
+        ljgn: function(ee) {
+          return Oe(Ye.__wrap(ee))
         },
-        IZuC: function(UU) {
-          return xU(Promise.resolve(fj(UU)))
+        JnAm: function(ee) {
+          return Oe(Promise.resolve(XP(ee)))
         },
-        JjYi: function(UU) {
-          fj(UU).restoreContext()
+        KQzb: function(ee) {
+          XP(ee).restoreContext()
         },
-        kE6d: function() {
-          return tj((function(UU, jU) {
-            const eU = Ej(fj(jU).search, Vj.U2nj, Vj.uUxS),
-              nU = yj;
-            Kj().setInt32(UU + 4, nU, !0), Kj().setInt32(UU + 0, eU, !0)
+        oWQ2: function() {
+          return dP((function(ee, Pe) {
+            const Ne = DP(XP(Pe).search, EP.evce, EP.qql7),
+              Me = TP;
+            tP().setInt32(ee + 4, Me, !0), tP().setInt32(ee + 0, Ne, !0)
           }), arguments)
         },
-        c00P: function() {
-          return tj((function(UU, jU, eU) {
-            return fj(UU).setTimeout(fj(jU), eU)
+        bvmB: function() {
+          return dP((function(ee, Pe, Ne) {
+            return XP(ee).setTimeout(XP(Pe), Ne)
           }), arguments)
         },
-        YYln: function() {
-          return tj((function(UU, jU, eU) {
-            return Reflect.set(fj(UU), fj(jU), fj(eU))
+        j7O3: function() {
+          return dP((function(ee, Pe, Ne) {
+            return Reflect.set(XP(ee), XP(Pe), XP(Ne))
           }), arguments)
         },
-        axyM: function(UU, jU) {
-          fj(UU).alpha = 0 !== jU
+        A7Uk: function(ee, Pe) {
+          XP(ee).alpha = 0 !== Pe
         },
-        DDg8: function(UU, jU) {
-          fj(UU).antialias = 0 !== jU
+        OsKT: function(ee, Pe) {
+          XP(ee).antialias = 0 !== Pe
         },
-        LYo1: function(UU, jU) {
-          fj(UU).depth = 0 !== jU
+        YWKr: function(ee, Pe) {
+          XP(ee).depth = 0 !== Pe
         },
-        Q3kI: function(UU, jU) {
-          fj(UU).height = jU >>> 0
+        a2s0: function(ee, Pe) {
+          XP(ee).height = Pe >>> 0
         },
-        wWiV: function(UU, jU) {
-          fj(UU).height = jU >>> 0
+        pWQk: function(ee, Pe) {
+          XP(ee).height = Pe >>> 0
         },
-        dqsh: function(UU, jU) {
-          fj(UU).powerPreference = QU[jU]
+        Iy9r: function(ee, Pe) {
+          XP(ee).powerPreference = Ge[Pe]
         },
-        ZISP: function(UU, jU) {
-          fj(UU).premultipliedAlpha = 0 !== jU
+        hC2O: function(ee, Pe) {
+          XP(ee).premultipliedAlpha = 0 !== Pe
         },
-        G0ws: function(UU, jU) {
-          fj(UU).preserveDrawingBuffer = 0 !== jU
+        w1b3: function(ee, Pe) {
+          XP(ee).preserveDrawingBuffer = 0 !== Pe
         },
-        vbq5: function(UU, jU) {
-          fj(UU).stencil = 0 !== jU
+        qNvO: function(ee, Pe) {
+          XP(ee).stencil = 0 !== Pe
         },
-        QvaI: function(UU, jU) {
-          fj(UU).width = jU >>> 0
+        NFRX: function(ee, Pe) {
+          XP(ee).width = Pe >>> 0
         },
-        MM7i: function(UU, jU) {
-          fj(UU).width = jU >>> 0
+        mEwq: function(ee, Pe) {
+          XP(ee).width = Pe >>> 0
         },
-        dDOJ: function(UU, jU, eU, nU) {
-          fj(UU).shaderSource(fj(jU), Aj(eU, nU))
+        tDzc: function(ee, Pe, Ne, Me) {
+          XP(ee).shaderSource(XP(Pe), RP(Ne, Me))
         },
-        liaq: function(UU, jU, eU, nU) {
-          fj(UU).shaderSource(fj(jU), Aj(eU, nU))
+        gupE: function(ee, Pe, Ne, Me) {
+          XP(ee).shaderSource(XP(Pe), RP(Ne, Me))
         },
-        SCYm: function(UU) {
-          return fj(UU).size
+        Jldo: function(ee) {
+          return XP(ee).size
         },
-        SeXd: function() {
-          const UU = "undefined" === typeof global ? null : global;
-          return Rj(UU) ? 0 : xU(UU)
+        ibUa: function() {
+          const ee = "undefined" === typeof global ? null : global;
+          return SP(ee) ? 0 : Oe(ee)
         },
-        oNdd: function() {
-          const UU = "undefined" === typeof globalThis ? null : globalThis;
-          return Rj(UU) ? 0 : xU(UU)
+        cJVW: function() {
+          const ee = "undefined" === typeof globalThis ? null : globalThis;
+          return SP(ee) ? 0 : Oe(ee)
         },
-        Be3W: function() {
-          const UU = "undefined" === typeof self ? null : self;
-          return Rj(UU) ? 0 : xU(UU)
+        yLOV: function() {
+          const ee = "undefined" === typeof self ? null : self;
+          return SP(ee) ? 0 : Oe(ee)
         },
-        VTBS: function() {
-          const UU = "undefined" === typeof window ? null : window;
-          return Rj(UU) ? 0 : xU(UU)
+        qc2x: function() {
+          const ee = "undefined" === typeof window ? null : window;
+          return SP(ee) ? 0 : Oe(ee)
         },
-        xqDz: function(UU) {
-          return xU(fj(UU).style)
+        zNPT: function(ee) {
+          return Oe(XP(ee).style)
         },
-        ayui: function(UU, jU, eU) {
-          return xU(fj(UU).subarray(jU >>> 0, eU >>> 0))
+        AQWo: function(ee, Pe, Ne) {
+          return Oe(XP(ee).subarray(Pe >>> 0, Ne >>> 0))
         },
-        kQeJ: function() {
-          return tj((function(UU, jU, eU, nU, FU, OU, pU, KU, TU, wU) {
-            fj(UU).texImage2D(jU >>> 0, eU, nU, FU, OU, pU, KU >>> 0, TU >>> 0, fj(wU))
+        ffQs: function() {
+          return dP((function(ee, Pe, Ne, Me, qe, ye, Ye, te, le, se) {
+            XP(ee).texImage2D(Pe >>> 0, Ne, Me, qe, ye, Ye, te >>> 0, le >>> 0, XP(se))
           }), arguments)
         },
-        ZgJg: function(UU, jU, eU, nU) {
-          fj(UU).texParameterf(jU >>> 0, eU >>> 0, nU)
+        LcJe: function(ee, Pe, Ne, Me) {
+          XP(ee).texParameterf(Pe >>> 0, Ne >>> 0, Me)
         },
-        rJ7w: function(UU, jU, eU, nU) {
-          fj(UU).texParameterf(jU >>> 0, eU >>> 0, nU)
+        deYa: function(ee, Pe, Ne, Me) {
+          XP(ee).texParameterf(Pe >>> 0, Ne >>> 0, Me)
         },
-        Qisq: function(UU, jU, eU, nU) {
-          fj(UU).texParameteri(jU >>> 0, eU >>> 0, nU)
+        qogu: function(ee, Pe, Ne, Me) {
+          XP(ee).texParameteri(Pe >>> 0, Ne >>> 0, Me)
         },
-        aqmz: function(UU, jU, eU, nU) {
-          fj(UU).texParameteri(jU >>> 0, eU >>> 0, nU)
+        swYY: function(ee, Pe, Ne, Me) {
+          XP(ee).texParameteri(Pe >>> 0, Ne >>> 0, Me)
         },
-        gRvR: function() {
-          return tj((function(UU, jU, eU, nU, FU, OU, pU, KU) {
-            fj(UU).texSubImage2D(jU >>> 0, eU, nU, FU, OU >>> 0, pU >>> 0, fj(KU))
+        lGFH: function() {
+          return dP((function(ee, Pe, Ne, Me, qe, ye, Ye, te) {
+            XP(ee).texSubImage2D(Pe >>> 0, Ne, Me, qe, ye >>> 0, Ye >>> 0, XP(te))
           }), arguments)
         },
-        um3b: function() {
-          return tj((function(UU, jU, eU, nU, FU, OU, pU, KU) {
-            fj(UU).texSubImage2D(jU >>> 0, eU, nU, FU, OU >>> 0, pU >>> 0, fj(KU))
+        LtPs: function() {
+          return dP((function(ee, Pe, Ne, Me, qe, ye, Ye, te) {
+            XP(ee).texSubImage2D(Pe >>> 0, Ne, Me, qe, ye >>> 0, Ye >>> 0, XP(te))
           }), arguments)
         },
-        Zrzu: function() {
-          return tj((function(UU, jU, eU, nU, FU, OU, pU, KU) {
-            fj(UU).texSubImage2D(jU >>> 0, eU, nU, FU, OU >>> 0, pU >>> 0, fj(KU))
+        fvTC: function() {
+          return dP((function(ee, Pe, Ne, Me, qe, ye, Ye, te) {
+            XP(ee).texSubImage2D(Pe >>> 0, Ne, Me, qe, ye >>> 0, Ye >>> 0, XP(te))
           }), arguments)
         },
-        VTSQ: function() {
-          return tj((function(UU, jU, eU, nU, FU, OU, pU, KU, TU, wU) {
-            fj(UU).texSubImage2D(jU >>> 0, eU, nU, FU, OU, pU, KU >>> 0, TU >>> 0, fj(wU))
+        eJen: function() {
+          return dP((function(ee, Pe, Ne, Me, qe, ye, Ye, te, le, se) {
+            XP(ee).texSubImage2D(Pe >>> 0, Ne, Me, qe, ye, Ye, te >>> 0, le >>> 0, XP(se))
           }), arguments)
         },
-        Fuh0: function(UU, jU) {
-          return xU(fj(UU).then(fj(jU)))
+        ENyZ: function(ee, Pe) {
+          return Oe(XP(ee).then(XP(Pe)))
         },
-        h8NP: function(UU) {
-          return fj(UU).type
+        g7oo: function(ee) {
+          return XP(ee).type
         },
-        bopi: function(UU, jU, eU) {
-          fj(UU).uniform1f(fj(jU), eU)
+        HcHW: function(ee, Pe, Ne) {
+          XP(ee).uniform1f(XP(Pe), Ne)
         },
-        Ay1G: function(UU, jU, eU) {
-          fj(UU).uniform1f(fj(jU), eU)
+        lfac: function(ee, Pe, Ne) {
+          XP(ee).uniform1f(XP(Pe), Ne)
         },
-        G1s2: function(UU, jU, eU) {
-          fj(UU).uniform1i(fj(jU), eU)
+        aYca: function(ee, Pe, Ne) {
+          XP(ee).uniform1i(XP(Pe), Ne)
         },
-        yg7E: function(UU, jU, eU) {
-          fj(UU).uniform1i(fj(jU), eU)
+        Q27m: function(ee, Pe, Ne) {
+          XP(ee).uniform1i(XP(Pe), Ne)
         },
-        Bkby: function(UU, jU, eU) {
-          fj(UU).uniform1ui(fj(jU), eU >>> 0)
+        hErW: function(ee, Pe, Ne) {
+          XP(ee).uniform1ui(XP(Pe), Ne >>> 0)
         },
-        bPtA: function(UU, jU, eU, nU) {
-          fj(UU).uniform2f(fj(jU), eU, nU)
+        P8x2: function(ee, Pe, Ne, Me) {
+          XP(ee).uniform2f(XP(Pe), Ne, Me)
         },
-        EhTN: function(UU, jU, eU, nU) {
-          fj(UU).uniform2f(fj(jU), eU, nU)
+        cNjo: function(ee, Pe, Ne, Me) {
+          XP(ee).uniform2f(XP(Pe), Ne, Me)
         },
-        SEiX: function(UU, jU, eU, nU, FU, OU) {
-          fj(UU).uniform4f(fj(jU), eU, nU, FU, OU)
+        EaKT: function(ee, Pe, Ne, Me, qe, ye) {
+          XP(ee).uniform4f(XP(Pe), Ne, Me, qe, ye)
         },
-        Ca20: function(UU, jU, eU, nU, FU, OU) {
-          fj(UU).uniform4f(fj(jU), eU, nU, FU, OU)
+        prP6: function(ee, Pe, Ne, Me, qe, ye) {
+          XP(ee).uniform4f(XP(Pe), Ne, Me, qe, ye)
         },
-        TZB7: function(UU, jU, eU, nU) {
-          fj(UU).uniform4fv(fj(jU), Uj(eU, nU))
+        vbRI: function(ee, Pe, Ne, Me) {
+          XP(ee).uniform4fv(XP(Pe), eP(Ne, Me))
         },
-        khl6: function(UU, jU, eU, nU) {
-          fj(UU).uniform4fv(fj(jU), Uj(eU, nU))
+        C91a: function(ee, Pe, Ne, Me) {
+          XP(ee).uniform4fv(XP(Pe), eP(Ne, Me))
         },
-        AtlE: function(UU, jU) {
-          fj(UU).useProgram(fj(jU))
+        IaRB: function(ee, Pe) {
+          XP(ee).useProgram(XP(Pe))
         },
-        PZDo: function(UU, jU) {
-          fj(UU).useProgram(fj(jU))
+        ICda: function(ee, Pe) {
+          XP(ee).useProgram(XP(Pe))
         },
-        c7nj: function(UU, jU, eU, nU, FU, OU) {
-          fj(UU).vertexAttrib4f(jU >>> 0, eU, nU, FU, OU)
+        vlHK: function(ee, Pe, Ne, Me, qe, ye) {
+          XP(ee).vertexAttrib4f(Pe >>> 0, Ne, Me, qe, ye)
         },
-        pueC: function(UU, jU, eU, nU, FU, OU) {
-          fj(UU).vertexAttrib4f(jU >>> 0, eU, nU, FU, OU)
+        GCFk: function(ee, Pe, Ne, Me, qe, ye) {
+          XP(ee).vertexAttrib4f(Pe >>> 0, Ne, Me, qe, ye)
         },
-        XfLU: function(UU, jU, eU) {
-          fj(UU).vertexAttribDivisorANGLE(jU >>> 0, eU >>> 0)
+        BrCr: function(ee, Pe, Ne) {
+          XP(ee).vertexAttribDivisorANGLE(Pe >>> 0, Ne >>> 0)
         },
-        HKZT: function(UU, jU, eU) {
-          fj(UU).vertexAttribDivisor(jU >>> 0, eU >>> 0)
+        QAyV: function(ee, Pe, Ne) {
+          XP(ee).vertexAttribDivisor(Pe >>> 0, Ne >>> 0)
         },
-        bJ3k: function(UU, jU, eU, nU, FU, OU) {
-          fj(UU).vertexAttribI4i(jU >>> 0, eU, nU, FU, OU)
+        BwaI: function(ee, Pe, Ne, Me, qe, ye) {
+          XP(ee).vertexAttribI4i(Pe >>> 0, Ne, Me, qe, ye)
         },
-        WnhG: function(UU, jU, eU, nU, FU, OU) {
-          fj(UU).vertexAttribI4ui(jU >>> 0, eU >>> 0, nU >>> 0, FU >>> 0, OU >>> 0)
+        FCbj: function(ee, Pe, Ne, Me, qe, ye) {
+          XP(ee).vertexAttribI4ui(Pe >>> 0, Ne >>> 0, Me >>> 0, qe >>> 0, ye >>> 0)
         },
-        qmnH: function(UU, jU, eU, nU, FU, OU) {
-          fj(UU).vertexAttribIPointer(jU >>> 0, eU, nU >>> 0, FU, OU)
+        KMXa: function(ee, Pe, Ne, Me, qe, ye) {
+          XP(ee).vertexAttribIPointer(Pe >>> 0, Ne, Me >>> 0, qe, ye)
         },
-        Fran: function(UU, jU, eU, nU, FU, OU, pU) {
-          fj(UU).vertexAttribPointer(jU >>> 0, eU, nU >>> 0, 0 !== FU, OU, pU)
+        Qp5f: function(ee, Pe, Ne, Me, qe, ye, Ye) {
+          XP(ee).vertexAttribPointer(Pe >>> 0, Ne, Me >>> 0, 0 !== qe, ye, Ye)
         },
-        riD4: function(UU, jU, eU, nU, FU, OU, pU) {
-          fj(UU).vertexAttribPointer(jU >>> 0, eU, nU >>> 0, 0 !== FU, OU, pU)
+        fNn2: function(ee, Pe, Ne, Me, qe, ye, Ye) {
+          XP(ee).vertexAttribPointer(Pe >>> 0, Ne, Me >>> 0, 0 !== qe, ye, Ye)
         },
-        qHnc: function(UU, jU, eU, nU, FU) {
-          fj(UU).viewport(jU, eU, nU, FU)
+        zkZm: function(ee, Pe, Ne, Me, qe) {
+          XP(ee).viewport(Pe, Ne, Me, qe)
         },
-        WuIZ: function(UU, jU, eU, nU, FU) {
-          fj(UU).viewport(jU, eU, nU, FU)
+        PtJD: function(ee, Pe, Ne, Me, qe) {
+          XP(ee).viewport(Pe, Ne, Me, qe)
         },
-        pSCI: function(UU, jU) {
-          console.warn(Aj(UU, jU))
+        JH83: function(ee, Pe) {
+          console.warn(RP(ee, Pe))
         },
-        WpAF: function(UU) {
-          return fj(UU).width
+        VjER: function(ee) {
+          return XP(ee).width
         },
-        LK0f: function(UU) {
-          return fj(UU).width
+        misW: function(ee) {
+          return XP(ee).width
         },
-        r2sb: function(UU) {
-          return fj(UU).width
+        Cqvw: function(ee) {
+          return XP(ee).width
         },
-        zqDM: function(UU, jU) {
-          return xU(Lj(UU, jU, gU))
+        dAeZ: function(ee, Pe) {
+          return Oe(ZP(ee, Pe, ge))
         },
-        jKZP: function(UU, jU) {
-          return xU(Lj(UU, jU, iU))
+        ksLG: function(ee, Pe) {
+          return Oe(ZP(ee, Pe, oe))
         },
-        im0f: function(UU, jU) {
-          return xU(Lj(UU, jU, yU))
+        OLfX: function(ee, Pe) {
+          return Oe(ZP(ee, Pe, Te))
         },
-        LklW: function(UU) {
-          return xU(UU)
+        Cb4D: function(ee) {
+          return Oe(ee)
         },
-        kFLT: function(UU, jU) {
-          return xU(Oj(UU, jU))
+        p2Av: function(ee, Pe) {
+          return Oe(yP(ee, Pe))
         },
-        aLLM: function(UU, jU) {
-          return xU(Aj(UU, jU))
+        yV4y: function(ee, Pe) {
+          return Oe(RP(ee, Pe))
         },
-        MiUw: function(UU) {
-          return xU(fj(UU))
+        HU4Z: function(ee) {
+          return Oe(XP(ee))
         },
-        RuXn: function(UU) {
-          Bj(UU)
+        Xpcz: function(ee) {
+          JP(ee)
         },
-        A6AO: UU || new WebAssembly.Memory({
+        M3Gi: ee || new WebAssembly.Memory({
           initial: 128,
           maximum: 14648
         })
       };
       return {
         __proto__: null,
-        L1dd: jU
+        edYe: Pe
       }
     }
 
-    function yU(UU, jU) {
-      Vj.Ql61(UU, jU)
+    function Te(ee, Pe) {
+      EP.irLD(ee, Pe)
     }
 
-    function iU(UU, jU, eU) {
-      Vj.FQnW(UU, jU, xU(eU))
+    function oe(ee, Pe, Ne) {
+      EP.AYHF(ee, Pe, Oe(Ne))
     }
 
-    function gU(UU, jU, eU) {
-      const nU = Vj.Clbx(UU, jU, xU(eU));
-      if (nU[1]) throw Bj(nU[0])
+    function ge(ee, Pe, Ne) {
+      const Me = EP.zPgR(ee, Pe, Oe(Ne));
+      if (Me[1]) throw JP(Me[0])
     }
-    Symbol.dispose && (pU.prototype[Symbol.dispose] = pU.prototype.free);
-    const QU = ["default", "low-power", "high-performance"];
-    let CU = 0;
+    Symbol.dispose && (Ye.prototype[Symbol.dispose] = Ye.prototype.free);
+    const Ge = ["default", "low-power", "high-performance"];
+    let re = 0;
 
-    function mU(UU) {
+    function Be(ee) {
       if ("undefined" === typeof FinalizationRegistry) return {
         register: () => {},
         unregister: () => {}
       };
-      const jU = CU;
-      return new FinalizationRegistry((eU => {
-        jU === CU && void 0 !== Vj && UU(eU)
+      const Pe = re;
+      return new FinalizationRegistry((Ne => {
+        Pe === re && void 0 !== EP && ee(Ne)
       }))
     }
 
-    function kU(UU) {
-      throw new Error(`@bloxd/wasm: bloxd_wasm_webgl1's ${UU} was used after its instance was recycled (__wbg_reset)`)
+    function Ce(ee) {
+      throw new Error(`@bloxd/wasm: bloxd_wasm_webgl1's ${ee} was used after its instance was recycled (__wbg_reset)`)
     }
-    let sU = mU((UU => Vj.Vdkk(UU, 1))),
-      bU = mU((UU => Vj.Xy6k(UU, 1))),
-      MU = mU((UU => Vj.UP5I(UU, 1)));
+    let fe = Be((ee => EP.Zpob(ee, 1))),
+      Ie = Be((ee => EP.AoPp(ee, 1))),
+      ie = Be((ee => EP.cqen(ee, 1)));
 
-    function xU(UU) {
-      Dj === Hj.length && Hj.push(Hj.length + 1);
-      const jU = Dj;
-      return Dj = Hj[jU], Hj[jU] = UU, jU
+    function Oe(ee) {
+      FP === VP.length && VP.push(VP.length + 1);
+      const Pe = FP;
+      return FP = VP[Pe], VP[Pe] = ee, Pe
     }
 
-    function vU(UU, jU) {
-      if (!(UU instanceof jU)) throw new Error(`expected instance of ${jU.name}`)
+    function ce(ee, Pe) {
+      if (!(ee instanceof Pe)) throw new Error(`expected instance of ${Pe.name}`)
     }
-    let PU = mU((UU => Vj.KIbF(UU.a, UU.b)));
+    let ae = Be((ee => EP.GN5M(ee.a, ee.b)));
 
-    function dU(UU) {
-      const jU = typeof UU;
-      if ("number" == jU || "boolean" == jU || null == UU) return `${UU}`;
-      if ("string" == jU) return `"${UU}"`;
-      if ("symbol" == jU) {
-        const jU = UU.description;
-        return null == jU ? "Symbol" : `Symbol(${jU})`
+    function be(ee) {
+      const Pe = typeof ee;
+      if ("number" == Pe || "boolean" == Pe || null == ee) return `${ee}`;
+      if ("string" == Pe) return `"${ee}"`;
+      if ("symbol" == Pe) {
+        const Pe = ee.description;
+        return null == Pe ? "Symbol" : `Symbol(${Pe})`
       }
-      if ("function" == jU) {
-        const jU = UU.name;
-        return "string" == typeof jU && jU.length > 0 ? `Function(${jU})` : "Function"
+      if ("function" == Pe) {
+        const Pe = ee.name;
+        return "string" == typeof Pe && Pe.length > 0 ? `Function(${Pe})` : "Function"
       }
-      if (Array.isArray(UU)) {
-        const jU = UU.length;
-        let eU = "[";
-        jU > 0 && (eU += dU(UU[0]));
-        for (let nU = 1; nU < jU; nU++) eU += ", " + dU(UU[nU]);
-        return eU += "]", eU
+      if (Array.isArray(ee)) {
+        const Pe = ee.length;
+        let Ne = "[";
+        Pe > 0 && (Ne += be(ee[0]));
+        for (let Me = 1; Me < Pe; Me++) Ne += ", " + be(ee[Me]);
+        return Ne += "]", Ne
       }
-      const eU = /\[object ([^\]]+)\]/.exec(toString.call(UU));
-      let nU;
-      if (!(eU && eU.length > 1)) return toString.call(UU);
-      if (nU = eU[1], "Object" == nU) try {
-        return "Object(" + JSON.stringify(UU) + ")"
-      } catch (FU) {
+      const Ne = /\[object ([^\]]+)\]/.exec(toString.call(ee));
+      let Me;
+      if (!(Ne && Ne.length > 1)) return toString.call(ee);
+      if (Me = Ne[1], "Object" == Me) try {
+        return "Object(" + JSON.stringify(ee) + ")"
+      } catch (qe) {
         return "Object"
       }
-      return UU instanceof Error ? `${UU.name}: ${UU.message}\n${UU.stack}` : nU
+      return ee instanceof Error ? `${ee.name}: ${ee.message}\n${ee.stack}` : Me
     }
 
-    function Uj(UU, jU) {
-      return UU >>>= 0,
+    function eP(ee, Pe) {
+      return ee >>>= 0,
         function() {
-          null !== Tj && 0 !== Tj.byteLength || (Tj = new Float32Array(Vj.memory.buffer));
-          return Tj
-        }().subarray(UU / 4, UU / 4 + jU)
+          null !== lP && 0 !== lP.byteLength || (lP = new Float32Array(EP.memory.buffer));
+          return lP
+        }().subarray(ee / 4, ee / 4 + Pe)
     }
 
-    function jj(UU, jU) {
-      return UU >>>= 0, qj().subarray(UU / 8, UU / 8 + jU)
+    function PP(ee, Pe) {
+      return ee >>>= 0, QP().subarray(ee / 8, ee / 8 + Pe)
     }
 
-    function ej(UU, jU) {
-      return UU >>>= 0,
+    function NP(ee, Pe) {
+      return ee >>>= 0,
         function() {
-          null !== uj && 0 !== uj.byteLength || (uj = new Int32Array(Vj.memory.buffer));
-          return uj
-        }().subarray(UU / 4, UU / 4 + jU)
+          null !== xP && 0 !== xP.byteLength || (xP = new Int32Array(EP.memory.buffer));
+          return xP
+        }().subarray(ee / 4, ee / 4 + Pe)
     }
 
-    function nj(UU, jU) {
-      UU >>>= 0;
-      const eU = Kj(),
-        nU = [];
-      for (let FU = UU; FU < UU + 4 * jU; FU += 4) nU.push(Bj(eU.getUint32(FU, !0)));
-      return nU
+    function MP(ee, Pe) {
+      ee >>>= 0;
+      const Ne = tP(),
+        Me = [];
+      for (let qe = ee; qe < ee + 4 * Pe; qe += 4) Me.push(JP(Ne.getUint32(qe, !0)));
+      return Me
     }
 
-    function Fj(UU, jU) {
-      return UU >>>= 0, Wj().subarray(UU / 4, UU / 4 + jU)
+    function qP(ee, Pe) {
+      return ee >>>= 0, hP().subarray(ee / 4, ee / 4 + Pe)
     }
 
-    function Oj(UU, jU) {
-      return UU >>>= 0, zj().subarray(UU / 1, UU / 1 + jU)
+    function yP(ee, Pe) {
+      return ee >>>= 0, HP().subarray(ee / 1, ee / 1 + Pe)
     }
-    let pj = null;
+    let YP = null;
 
-    function Kj() {
-      return null !== pj && pj.buffer === Vj.memory.buffer || (pj = new DataView(Vj.memory.buffer)), pj
+    function tP() {
+      return null !== YP && YP.buffer === EP.memory.buffer || (YP = new DataView(EP.memory.buffer)), YP
     }
-    let Tj = null;
-    let wj = null;
+    let lP = null;
+    let sP = null;
 
-    function qj() {
-      return null !== wj && 0 !== wj.byteLength || (wj = new Float64Array(Vj.memory.buffer)), wj
+    function QP() {
+      return null !== sP && 0 !== sP.byteLength || (sP = new Float64Array(EP.memory.buffer)), sP
     }
-    let uj = null;
+    let xP = null;
 
-    function Aj(UU, jU) {
-      return function(UU, jU) {
-        Yj += jU, Yj >= rj && (Zj = new TextDecoder("utf-8", {
+    function RP(ee, Pe) {
+      return function(ee, Pe) {
+        AP += Pe, AP >= pP && (vP = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), Zj.decode(), Yj = jU);
-        return Zj.decode(zj().subarray(UU, UU + jU))
-      }(UU >>> 0, jU)
+        }), vP.decode(), AP = Pe);
+        return vP.decode(HP().subarray(ee, ee + Pe))
+      }(ee >>> 0, Pe)
     }
-    let lj = null;
-    let Jj = null;
+    let LP = null;
+    let mP = null;
 
-    function Wj() {
-      return null !== Jj && 0 !== Jj.byteLength || (Jj = new Uint32Array(Vj.memory.buffer)), Jj
+    function hP() {
+      return null !== mP && 0 !== mP.byteLength || (mP = new Uint32Array(EP.memory.buffer)), mP
     }
-    let aj = null;
+    let uP = null;
 
-    function zj() {
-      return null !== aj && 0 !== aj.byteLength || (aj = new Uint8Array(Vj.memory.buffer)), aj
-    }
-
-    function fj(UU) {
-      return Hj[UU]
+    function HP() {
+      return null !== uP && 0 !== uP.byteLength || (uP = new Uint8Array(EP.memory.buffer)), uP
     }
 
-    function tj(UU, jU) {
+    function XP(ee) {
+      return VP[ee]
+    }
+
+    function dP(ee, Pe) {
       try {
-        return UU.apply(this, jU)
-      } catch (eU) {
-        Vj.TSdq(xU(eU))
+        return ee.apply(this, Pe)
+      } catch (Ne) {
+        EP.hBgD(Oe(Ne))
       }
     }
-    let Hj = new Array(1024).fill(void 0);
-    Hj.push(void 0, null, !0, !1);
-    let Dj = Hj.length;
+    let VP = new Array(1024).fill(void 0);
+    VP.push(void 0, null, !0, !1);
+    let FP = VP.length;
 
-    function Rj(UU) {
-      return void 0 === UU || null === UU
+    function SP(ee) {
+      return void 0 === ee || null === ee
     }
 
-    function Lj(UU, jU, eU) {
-      const nU = {
-          a: UU,
-          b: jU,
+    function ZP(ee, Pe, Ne) {
+      const Me = {
+          a: ee,
+          b: Pe,
           cnt: 1
         },
-        FU = CU,
-        OU = function() {
-          if (FU !== CU) return;
-          nU.cnt++;
-          const UU = nU.a;
-          nU.a = 0;
+        qe = re,
+        ye = function() {
+          if (qe !== re) return;
+          Me.cnt++;
+          const ee = Me.a;
+          Me.a = 0;
           try {
-            for (var jU = arguments.length, pU = new Array(jU), KU = 0; KU < jU; KU++) pU[KU] = arguments[KU];
-            return eU(UU, nU.b, ...pU)
+            for (var Pe = arguments.length, Ye = new Array(Pe), te = 0; te < Pe; te++) Ye[te] = arguments[te];
+            return Ne(ee, Me.b, ...Ye)
           } finally {
-            nU.a = UU, OU._wbg_cb_unref()
+            Me.a = ee, ye._wbg_cb_unref()
           }
         };
-      return OU._wbg_cb_unref = () => {
-        FU === CU && 0 === --nU.cnt && (Vj.KIbF(nU.a, nU.b), nU.a = 0, PU.unregister(nU))
-      }, PU.register(OU, nU, nU), OU
+      return ye._wbg_cb_unref = () => {
+        qe === re && 0 === --Me.cnt && (EP.GN5M(Me.a, Me.b), Me.a = 0, ae.unregister(Me))
+      }, ae.register(ye, Me, Me), ye
     }
 
-    function Sj(UU, jU) {
-      const eU = jU(2 * UU.length, 2) >>> 0;
-      return (null !== lj && 0 !== lj.byteLength || (lj = new Uint16Array(Vj.memory.buffer)), lj).set(UU, eU / 2), yj = UU.length, eU
+    function jP(ee, Pe) {
+      const Ne = Pe(2 * ee.length, 2) >>> 0;
+      return (null !== LP && 0 !== LP.byteLength || (LP = new Uint16Array(EP.memory.buffer)), LP).set(ee, Ne / 2), TP = ee.length, Ne
     }
 
-    function cj(UU, jU) {
-      const eU = jU(4 * UU.length, 4) >>> 0;
-      return Wj().set(UU, eU / 4), yj = UU.length, eU
+    function KP(ee, Pe) {
+      const Ne = Pe(4 * ee.length, 4) >>> 0;
+      return hP().set(ee, Ne / 4), TP = ee.length, Ne
     }
 
-    function Nj(UU, jU) {
-      const eU = jU(1 * UU.length, 1) >>> 0;
-      return zj().set(UU, eU / 1), yj = UU.length, eU
+    function zP(ee, Pe) {
+      const Ne = Pe(1 * ee.length, 1) >>> 0;
+      return HP().set(ee, Ne / 1), TP = ee.length, Ne
     }
 
-    function Xj(UU, jU) {
-      const eU = jU(8 * UU.length, 8) >>> 0;
-      return qj().set(UU, eU / 8), yj = UU.length, eU
+    function WP(ee, Pe) {
+      const Ne = Pe(8 * ee.length, 8) >>> 0;
+      return QP().set(ee, Ne / 8), TP = ee.length, Ne
     }
 
-    function oj(UU, jU) {
-      const eU = jU(4 * UU.length, 4) >>> 0,
-        nU = Kj();
-      for (let FU = 0; FU < UU.length; FU++) nU.setUint32(eU + 4 * FU, xU(UU[FU]), !0);
-      return yj = UU.length, eU
+    function kP(ee, Pe) {
+      const Ne = Pe(4 * ee.length, 4) >>> 0,
+        Me = tP();
+      for (let qe = 0; qe < ee.length; qe++) Me.setUint32(Ne + 4 * qe, Oe(ee[qe]), !0);
+      return TP = ee.length, Ne
     }
 
-    function Ej(UU, jU, eU) {
-      if (void 0 === eU) {
-        const eU = Ij.encode(UU),
-          nU = jU(eU.length, 1) >>> 0;
-        return zj().subarray(nU, nU + eU.length).set(eU), yj = eU.length, nU
+    function DP(ee, Pe, Ne) {
+      if (void 0 === Ne) {
+        const Ne = nP.encode(ee),
+          Me = Pe(Ne.length, 1) >>> 0;
+        return HP().subarray(Me, Me + Ne.length).set(Ne), TP = Ne.length, Me
       }
-      let nU = UU.length,
-        FU = jU(nU, 1) >>> 0;
-      const OU = zj();
-      let pU = 0;
-      for (; pU < nU; pU++) {
-        const jU = UU.charCodeAt(pU);
-        if (jU > 127) break;
-        OU[FU + pU] = jU
+      let Me = ee.length,
+        qe = Pe(Me, 1) >>> 0;
+      const ye = HP();
+      let Ye = 0;
+      for (; Ye < Me; Ye++) {
+        const Pe = ee.charCodeAt(Ye);
+        if (Pe > 127) break;
+        ye[qe + Ye] = Pe
       }
-      if (pU !== nU) {
-        0 !== pU && (UU = UU.slice(pU)), FU = eU(FU, nU, nU = pU + 3 * UU.length, 1) >>> 0;
-        const jU = zj().subarray(FU + pU, FU + nU);
-        pU += Ij.encodeInto(UU, jU).written, FU = eU(FU, nU, pU, 1) >>> 0
+      if (Ye !== Me) {
+        0 !== Ye && (ee = ee.slice(Ye)), qe = Ne(qe, Me, Me = Ye + 3 * ee.length, 1) >>> 0;
+        const Pe = HP().subarray(qe + Ye, qe + Me);
+        Ye += nP.encodeInto(ee, Pe).written, qe = Ne(qe, Me, Ye, 1) >>> 0
       }
-      return yj = pU, FU
+      return TP = Ye, qe
     }
 
-    function Bj(UU) {
-      const jU = fj(UU);
-      return function(UU) {
-        UU < 1028 || (Hj[UU] = Dj, Dj = UU)
-      }(UU), jU
+    function JP(ee) {
+      const Pe = XP(ee);
+      return function(ee) {
+        ee < 1028 || (VP[ee] = FP, FP = ee)
+      }(ee), Pe
     }
-    let Zj = new TextDecoder("utf-8", {
+    let vP = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    Zj.decode();
-    const rj = 2146435072;
-    let Yj = 0;
-    const Ij = new TextEncoder;
-    "encodeInto" in Ij || (Ij.encodeInto = function(UU, jU) {
-      const eU = Ij.encode(UU);
-      return jU.set(eU), {
-        read: UU.length,
-        written: eU.length
+    vP.decode();
+    const pP = 2146435072;
+    let AP = 0;
+    const nP = new TextEncoder;
+    "encodeInto" in nP || (nP.encodeInto = function(ee, Pe) {
+      const Ne = nP.encode(ee);
+      return Pe.set(Ne), {
+        read: ee.length,
+        written: Ne.length
       }
     });
-    let Gj, hj, Vj, yj = 0;
+    let UP, wP, EP, TP = 0;
 
-    function ij(UU, jU) {
-      return hj = UU, Vj = UU.exports, Gj = jU, pj = null, Tj = null, wj = null, uj = null, lj = null, Jj = null, aj = null, Vj.UuZA(), Vj
+    function oP(ee, Pe) {
+      return wP = ee, EP = ee.exports, UP = Pe, YP = null, lP = null, sP = null, xP = null, LP = null, mP = null, uP = null, EP.mtIP(), EP
     }
 
-    function gj(UU, jU) {
-      if (void 0 !== Vj) return Vj;
-      void 0 !== UU && (Object.getPrototypeOf(UU) === Object.prototype ? ({
-        module: UU,
-        memory: jU
-      } = UU) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const eU = VU(jU);
-      UU instanceof WebAssembly.Module || (UU = new WebAssembly.Module(UU));
-      return ij(new WebAssembly.Instance(UU, eU), UU)
+    function gP(ee, Pe) {
+      if (void 0 !== EP) return EP;
+      void 0 !== ee && (Object.getPrototypeOf(ee) === Object.prototype ? ({
+        module: ee,
+        memory: Pe
+      } = ee) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const Ne = Ee(Pe);
+      ee instanceof WebAssembly.Module || (ee = new WebAssembly.Module(ee));
+      return oP(new WebAssembly.Instance(ee, Ne), ee)
     }
-    async function Qj(UU, jU) {
-      if (void 0 !== Vj) return Vj;
-      void 0 !== UU && (Object.getPrototypeOf(UU) === Object.prototype ? ({
-        module_or_path: UU,
-        memory: jU
-      } = UU) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const eU = VU(jU);
-      ("string" === typeof UU || "function" === typeof Request && UU instanceof Request || "function" === typeof URL && UU instanceof URL) && (UU = fetch(UU));
+    async function GP(ee, Pe) {
+      if (void 0 !== EP) return EP;
+      void 0 !== ee && (Object.getPrototypeOf(ee) === Object.prototype ? ({
+        module_or_path: ee,
+        memory: Pe
+      } = ee) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const Ne = Ee(Pe);
+      ("string" === typeof ee || "function" === typeof Request && ee instanceof Request || "function" === typeof URL && ee instanceof URL) && (ee = fetch(ee));
       const {
-        instance: nU,
-        module: FU
-      } = await async function(UU, jU) {
-        if ("function" === typeof Response && UU instanceof Response) {
-          if (!UU.ok) throw new Error(`failed to fetch Wasm: ${UU.status} ${UU.statusText} fetching '${UU.url}'`);
+        instance: Me,
+        module: qe
+      } = await async function(ee, Pe) {
+        if ("function" === typeof Response && ee instanceof Response) {
+          if (!ee.ok) throw new Error(`failed to fetch Wasm: ${ee.status} ${ee.statusText} fetching '${ee.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(UU, jU)
-          } catch (eU) {
-            if (! function(UU) {
-                switch (UU) {
+            return await WebAssembly.instantiateStreaming(ee, Pe)
+          } catch (Ne) {
+            if (! function(ee) {
+                switch (ee) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(UU.type) || "application/wasm" === UU.headers.get("Content-Type")) throw eU;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", eU)
+              }(ee.type) || "application/wasm" === ee.headers.get("Content-Type")) throw Ne;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", Ne)
           }
-          const nU = await UU.arrayBuffer();
-          return await WebAssembly.instantiate(nU, jU)
+          const Me = await ee.arrayBuffer();
+          return await WebAssembly.instantiate(Me, Pe)
         } {
-          const eU = await WebAssembly.instantiate(UU, jU);
-          return eU instanceof WebAssembly.Instance ? {
-            instance: eU,
-            module: UU
-          } : eU
+          const Ne = await WebAssembly.instantiate(ee, Pe);
+          return Ne instanceof WebAssembly.Instance ? {
+            instance: Ne,
+            module: ee
+          } : Ne
         }
-      }(await UU, eU);
-      return ij(nU, FU)
+      }(await ee, Ne);
+      return oP(Me, qe)
     }
 
-    function Cj() {
-      Vj = void 0, hj = void 0, pj = null, Tj = null, wj = null, uj = null, lj = null, Jj = null, aj = null, Hj = new Array(1024).fill(void 0), Hj.push(void 0, null, !0, !1), Dj = Hj.length, CU++, sU = mU((UU => Vj.Vdkk(UU, 1))), bU = mU((UU => Vj.Xy6k(UU, 1))), MU = mU((UU => Vj.UP5I(UU, 1))), PU = mU((UU => Vj.KIbF(UU.a, UU.b)))
+    function rP() {
+      EP = void 0, wP = void 0, YP = null, lP = null, sP = null, xP = null, LP = null, mP = null, uP = null, VP = new Array(1024).fill(void 0), VP.push(void 0, null, !0, !1), FP = VP.length, re++, fe = Be((ee => EP.Zpob(ee, 1))), Ie = Be((ee => EP.AoPp(ee, 1))), ie = Be((ee => EP.cqen(ee, 1))), ae = Be((ee => EP.GN5M(ee.a, ee.b)))
     }
-    const mj = {
+    const BP = {
       name: "bloxd_wasm_webgl1",
-      url: () => new eU.U(eU(46729)),
-      init: Qj,
-      bindings: nU
+      url: () => new Ne.U(Ne(46219)),
+      init: GP,
+      bindings: Me
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

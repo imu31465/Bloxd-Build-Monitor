@@ -1,130 +1,130 @@
 export const id = 229;
 export const ids = [229];
 export const modules = {
-  13213: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => OU,
-      f: () => KU
+  13010: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => ye,
+      d: () => te
     });
-    var nU = eU(926),
-      FU = eU(2311);
-    class OU {
+    var Me = Ne(916),
+      qe = Ne(2293);
+    class ye {
       constructor() {
         this.marks = new Map, this.asks = new Map, this.fromTap = !1
       }
-      mark(UU) {
-        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        this.marks.has(UU) || this.marks.set(UU, jU)
+      mark(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        this.marks.has(ee) || this.marks.set(ee, Pe)
       }
-      markAnswer(UU, jU) {
-        this.mark("ahead" === UU ? "phase_ahead_answered" : "phase_own_answered", jU.at);
-        const eU = "ahead" === UU ? "phase_ahead_arrived" : "phase_own_arrived";
-        void 0 === jU.askedAt || this.asks.has(eU) || this.asks.set(eU, {
-          sentAtMs: jU.askedAt,
-          readAtMs: jU.at
+      markAnswer(ee, Pe) {
+        this.mark("ahead" === ee ? "phase_ahead_answered" : "phase_own_answered", Pe.at);
+        const Ne = "ahead" === ee ? "phase_ahead_arrived" : "phase_own_arrived";
+        void 0 === Pe.askedAt || this.asks.has(Ne) || this.asks.set(Ne, {
+          sentAtMs: Pe.askedAt,
+          readAtMs: Pe.at
         })
       }
       arrivals() {
-        return nU.N.flatMap((UU => {
-          const jU = this.asks.get(UU),
-            eU = void 0 === jU ? void 0 : (0, FU.f)(jU.sentAtMs, jU.readAtMs);
-          return void 0 === eU ? [] : [
-            [UU, eU]
+        return Me.$.flatMap((ee => {
+          const Pe = this.asks.get(ee),
+            Ne = void 0 === Pe ? void 0 : (0, qe.h)(Pe.sentAtMs, Pe.readAtMs);
+          return void 0 === Ne ? [] : [
+            [ee, Ne]
           ]
         }))
       }
       marked() {
-        return nU.N.flatMap((UU => {
-          var jU;
-          const eU = null !== (jU = this.marks.get(UU)) && void 0 !== jU ? jU : pU.marks.get(UU);
-          return void 0 === eU ? [] : [
-            [UU, eU]
+        return Me.$.flatMap((ee => {
+          var Pe;
+          const Ne = null !== (Pe = this.marks.get(ee)) && void 0 !== Pe ? Pe : Ye.marks.get(ee);
+          return void 0 === Ne ? [] : [
+            [ee, Ne]
           ]
         }))
       }
     }
-    const pU = new OU;
+    const Ye = new ye;
 
-    function KU(UU) {
-      pU.mark(UU)
+    function te(ee) {
+      Ye.mark(ee)
     }
   },
-  13211: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      importClientLoad: () => lU,
-      loadWasmPlay: () => tU,
-      loadWasmPlayAhead: () => HU,
-      loadWasmPreviews: () => DU
+  13003: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      importClientLoad: () => Le,
+      loadWasmPlay: () => de,
+      loadWasmPlayAhead: () => Ve,
+      loadWasmPreviews: () => Fe
     });
-    var nU = eU(6252),
-      FU = eU(3332),
-      OU = eU(3094),
-      pU = eU(7363),
-      KU = eU(5281),
-      TU = eU(7406),
-      wU = eU(13213),
-      qU = eU(6075),
-      uU = eU(22);
-    let AU = null;
+    var Me = Ne(6197),
+      qe = Ne(3258),
+      ye = Ne(3053),
+      Ye = Ne(7269),
+      te = Ne(5186),
+      le = Ne(7310),
+      se = Ne(13010),
+      Qe = Ne(6005),
+      xe = Ne(29);
+    let Re = null;
 
-    function lU() {
-      return Promise.all([eU.e(110), eU.e(125), eU.e(315), eU.e(200), eU.e(172), eU.e(295), eU.e(322), eU.e(199), eU.e(321), eU.e(86)]).then((() => eU(44210)))
+    function Le() {
+      return Promise.all([Ne.e(110), Ne.e(125), Ne.e(315), Ne.e(200), Ne.e(172), Ne.e(295), Ne.e(322), Ne.e(199), Ne.e(321), Ne.e(86)]).then((() => Ne(43759)))
     }
 
-    function JU() {
-      return Promise.all([eU.e(106), eU.e(110), eU.e(125), eU.e(315), eU.e(200), eU.e(172), eU.e(295), eU.e(322), eU.e(294), eU.e(199), eU.e(109), eU.e(337), eU.e(318), eU.e(352), eU.e(325), eU.e(321), eU.e(129), eU.e(353), eU.e(93)]).then((() => eU(44262)))
+    function me() {
+      return Promise.all([Ne.e(106), Ne.e(110), Ne.e(125), Ne.e(315), Ne.e(200), Ne.e(172), Ne.e(295), Ne.e(322), Ne.e(294), Ne.e(199), Ne.e(109), Ne.e(337), Ne.e(318), Ne.e(354), Ne.e(353), Ne.e(325), Ne.e(321), Ne.e(129), Ne.e(355), Ne.e(93)]).then((() => Ne(43827)))
     }
 
-    function WU() {
-      Promise.all([eU.e(104), eU.e(105), eU.e(107), eU.e(106), eU.e(108), eU.e(103), eU.e(125), eU.e(350), eU.e(351), eU.e(115), eU.e(337), eU.e(323), eU.e(314), eU.e(129), eU.e(66)]).then((() => eU(44461))).catch((() => {}))
+    function he() {
+      Promise.all([Ne.e(104), Ne.e(105), Ne.e(107), Ne.e(106), Ne.e(108), Ne.e(103), Ne.e(125), Ne.e(351), Ne.e(352), Ne.e(115), Ne.e(337), Ne.e(323), Ne.e(314), Ne.e(129), Ne.e(66)]).then((() => Ne(44045))).catch((() => {}))
     }
-    let aU = null,
-      zU = !1;
+    let ue = null,
+      He = !1;
 
-    function fU() {
-      eU.e(355).then((() => eU(44514))).then((UU => {
-        UU.loadIconPack()
-      }), (UU => {
-        console.warn("[bloxd-wasm-client] the packed icon files did not load", UU)
+    function Xe() {
+      Ne.e(357).then((() => Ne(44098))).then((ee => {
+        ee.loadIconPack()
+      }), (ee => {
+        console.warn("[bloxd-wasm-client] the packed icon files did not load", ee)
       }))
     }
 
-    function tU() {
-      return pU.b.cancelDownloadForJoin(), (0, KU.e)(), (0, FU.g)(), (0, TU.e)(), (0, OU.h)(), aU = null, (0, qU.k)() && (0, OU.t)(fU), (0, qU.i)() && (zU || (zU = !0, uU.m.subscribe("gameJoined", (() => {
-        aU = null
-      })), uU.m.subscribe("gamePlayable", (() => {
-        aU = performance.now()
-      }))), eU.e(55).then((() => eU(44520))).then((UU => {
+    function de() {
+      return Ye.e.cancelDownloadForJoin(), (0, te.d)(), (0, qe.f)(), (0, le.g)(), (0, ye.j)(), ue = null, (0, Qe.m)() && (0, ye.s)(Xe), (0, Qe.l)() && (He || (He = !0, xe.l.subscribe("gameJoined", (() => {
+        ue = null
+      })), xe.l.subscribe("gamePlayable", (() => {
+        ue = performance.now()
+      }))), Ne.e(55).then((() => Ne(44106))).then((ee => {
         let {
-          startJsHeapCutReport: jU
-        } = UU;
-        jU(aU)
-      })).catch((UU => {
-        console.warn("[bloxd-wasm-client] ios_jsheap_cut_v1's MiB did not start", UU)
-      }))), WU(), lU().then((UU => {
+          startJsHeapCutReport: Pe
+        } = ee;
+        Pe(ue)
+      })).catch((ee => {
+        console.warn("[bloxd-wasm-client] ios_jsheap_cut_v1's MiB did not start", ee)
+      }))), he(), Le().then((ee => {
         let {
-          startJoinLoad: jU
-        } = UU;
-        jU()
-      }), (() => {})), AU ??= JU().then((UU => ((0, wU.f)("phase_chunk"), UU.startWasmPlay(), (0, wU.f)("phase_start"), UU.followPageUiPack((UU => {
-        nU.e.showGamePack(UU)
-      })), UU)), (UU => {
-        throw AU = null, UU
-      })), AU
+          startJoinLoad: Pe
+        } = ee;
+        Pe()
+      }), (() => {})), Re ??= me().then((ee => ((0, se.d)("phase_chunk"), ee.startWasmPlay(), (0, se.d)("phase_start"), ee.followPageUiPack((ee => {
+        Me.d.showGamePack(ee)
+      })), ee)), (ee => {
+        throw Re = null, ee
+      })), Re
     }
 
-    function HU() {
-      return WU(), eU.e(164).then((() => eU(44522))).catch((() => {})), JU().then((() => {
-        (0, wU.f)("phase_chunk")
+    function Ve() {
+      return he(), Ne.e(164).then((() => Ne(44108))).catch((() => {})), me().then((() => {
+        (0, se.d)("phase_chunk")
       }))
     }
 
-    function DU() {
-      return JU().then((UU => {
-        UU.startWasmPreviews(), UU.prefetchWasmPreviews()
+    function Fe() {
+      return me().then((ee => {
+        ee.startWasmPreviews(), ee.prefetchWasmPreviews()
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

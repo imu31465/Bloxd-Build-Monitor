@@ -1,164 +1,152 @@
 export const id = 215;
 export const ids = [215];
 export const modules = {
-  10561: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      AdMobSdkAdaptor: () => YU
+  10400: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      AdMobSdkAdaptor: () => Ae
     });
-    var nU = eU(1818),
-      FU = eU(15),
-      OU = eU(7363),
-      pU = eU(2367),
-      KU = eU(2401),
-      TU = eU(926),
-      wU = eU(10569),
-      qU = eU(2008),
-      uU = eU(2014),
-      AU = eU(2011);
+    var Me = Ne(1811),
+      qe = Ne(23),
+      ye = Ne(7269),
+      Ye = Ne(2351),
+      te = Ne(2375),
+      le = Ne(916),
+      se = Ne(10403),
+      Qe = Ne(1995),
+      xe = Ne(2e3),
+      Re = Ne(1998);
 
-    function lU(UU, jU, eU) {
+    function Le(ee, Pe, Ne) {
       try {
-        (0, uU.reportClientAnalyticsEvent)({
+        (0, xe.reportClientAnalyticsEvent)({
           type: "milestone",
-          milestone: UU,
-          durationMs: (0, AU.b)(jU, TU.Y),
-          ...void 0 !== eU && {
-            elementValue: eU
+          milestone: ee,
+          durationMs: (0, Re.b)(Pe, le.nb),
+          ...void 0 !== Ne && {
+            elementValue: Ne
           },
-          ...(0, qU.e)()
+          ...(0, Qe.e)()
         })
-      } catch (nU) {
-        console.error("App ad milestones failed:", nU)
+      } catch (Me) {
+        console.error("App ad milestones failed:", Me)
       }
     }
-    const JU = new Set(["busy", "unsupported", "notInApp"]);
-    const WU = [];
-    let aU = !1;
+    const me = new Set(["busy", "unsupported", "notInApp"]);
+    const he = [];
+    let ue = !1;
 
-    function zU(UU) {
-      const jU = WU.find((jU => jU.requestName === UU));
-      void 0 === jU || jU.opened || (jU.opened = !0, lU("app_ad_opened", performance.now() - jU.requestedAtMs))
+    function He(ee) {
+      const Pe = he.find((Pe => Pe.requestName === ee));
+      void 0 === Pe || Pe.opened || (Pe.opened = !0, Le("app_ad_opened", performance.now() - Pe.requestedAtMs))
     }
 
-    function fU(UU, jU, eU, nU, FU) {
-      const OU = performance.now();
+    function Xe(ee, Pe, Ne, Me, qe) {
+      const ye = performance.now();
       queueMicrotask((() => {
-        ! function(UU, jU, eU, nU, FU, OU) {
-          lU("app_ad_requested", eU, UU), aU || (aU = !0, (0, pU.observeAppRequestProgress)(zU));
-          const TU = {
-            requestName: jU,
-            requestedAtMs: eU,
+        ! function(ee, Pe, Ne, Me, qe, ye) {
+          Le("app_ad_requested", Ne, ee), ue || (ue = !0, (0, Ye.observeAppRequestProgress)(He));
+          const le = {
+            requestName: Pe,
+            requestedAtMs: Ne,
             opened: !1
           };
-          WU.push(TU);
-          let wU = !1;
-          const qU = () => {
-            !wU && document.hidden && (wU = !0, lU("app_ad_hidden_proxy", performance.now() - eU))
+          he.push(le);
+          let se = !1;
+          const Qe = () => {
+            !se && document.hidden && (se = !0, Le("app_ad_hidden_proxy", performance.now() - Ne))
           };
-          document.addEventListener("visibilitychange", qU);
-          let uU = "error";
-          nU.then((UU => {
-            uU = OU(UU), tU(TU, qU)
-          }), (UU => {
-            uU = function(UU) {
-              return UU instanceof KU.d ? "timeout" === UU.code ? "timeout" : JU.has(UU.code) ? "refused" : "error" : "error"
-            }(UU), tU(TU, qU)
-          })), FU.finally((() => {
-            lU("app_ad_closed", performance.now() - eU, uU)
+          document.addEventListener("visibilitychange", Qe);
+          let xe = "error";
+          Me.then((ee => {
+            xe = ye(ee), de(le, Qe)
+          }), (ee => {
+            xe = function(ee) {
+              return ee instanceof te.b ? "timeout" === ee.code ? "timeout" : me.has(ee.code) ? "refused" : "error" : "error"
+            }(ee), de(le, Qe)
+          })), qe.finally((() => {
+            Le("app_ad_closed", performance.now() - Ne, xe)
           }))
-        }(UU, jU, OU, eU, nU, FU)
+        }(ee, Pe, ye, Ne, Me, qe)
       }))
     }
 
-    function tU(UU, jU) {
-      document.removeEventListener("visibilitychange", jU), WU.splice(WU.indexOf(UU), 1)
-    }(0, wU.e)((function(UU) {
-      return WU.some((jU => jU.opened || UU - jU.requestedAtMs < 15e3))
+    function de(ee, Pe) {
+      document.removeEventListener("visibilitychange", Pe), he.splice(he.indexOf(ee), 1)
+    }(0, se.f)((function(ee) {
+      return he.some((Pe => Pe.opened || ee - Pe.requestedAtMs < 15e3))
     }));
-    var HU = eU(858),
-      DU = eU(6657),
-      RU = eU(474),
-      LU = eU(2416);
-    const SU = Math.random() < .25,
-      cU = new Set(["banner not loaded when kept", "kept banner expired", "kept banner reloaded"]),
-      NU = /^\[googleMobileAds\/(?:error-code-)?([a-z-]+)\]/,
-      XU = new Set(TU.b);
-    class oU {
-      constructor(UU) {
+    var Ve = Ne(846),
+      Fe = Ne(6528),
+      Se = Ne(2391);
+    const Ze = Math.random() < .25,
+      je = new Set(["banner not loaded when kept", "kept banner expired", "kept banner reloaded"]),
+      Ke = /^\[googleMobileAds\/(?:error-code-)?([a-z-]+)\]/,
+      ze = new Set(le.e);
+    class We {
+      constructor(ee) {
         this.slotByPlacement = new Map, this.lastEventAtMs = new Map;
-        for (const [jU, eU] of Object.entries(UU)) void 0 !== eU && this.slotByPlacement.set(eU, jU)
+        for (const [Pe, Ne] of Object.entries(ee)) void 0 !== Ne && this.slotByPlacement.set(Ne, Pe)
       }
-      requested(UU, jU) {
-        jU ? this.Hu(UU, "load", "superseded", null) : this.lastEventAtMs.set(UU, performance.now())
+      requested(ee, Pe) {
+        Pe ? this.Tx(ee, "load", "superseded", null) : this.lastEventAtMs.set(ee, performance.now())
       }
-      closed(UU, jU) {
-        jU && this.Hu(UU, "load", "closed", null)
+      closed(ee, Pe) {
+        Pe && this.Tx(ee, "load", "closed", null)
       }
-      answered(UU, jU, eU, nU) {
+      answered(ee, Pe, Ne, Me) {
         let {
-          answersLoad: FU,
-          up: OU,
-          Wu: pU
-        } = jU;
-        if (!OU && !FU) return;
-        let KU = "refresh";
-        OU ? FU ? KU = "load" : pU && (KU = "hidden") : KU = "late";
-        const TU = function(UU, jU) {
-          var eU, nU;
-          if (UU) return "filled";
-          if (null === jU) return "other";
-          if (cU.has(jU)) return "kept_dropped";
-          const FU = null === (eU = NU.exec(jU)) || void 0 === eU || null === (nU = eU[1]) || void 0 === nU ? void 0 : nU.replaceAll("-", "_");
-          return void 0 !== FU && XU.has(FU) ? FU : "other"
-        }(eU, nU);
-        this.Hu(UU, KU, TU, nU), this.lastEventAtMs.set(UU, performance.now())
+          answersLoad: qe,
+          up: ye,
+          Ax: Ye
+        } = Pe;
+        if (!ye && !qe) return;
+        let te = "refresh";
+        ye ? qe ? te = "load" : Ye && (te = "hidden") : te = "late";
+        const le = function(ee, Pe) {
+          var Ne, Me;
+          if (ee) return "filled";
+          if (null === Pe) return "other";
+          if (je.has(Pe)) return "kept_dropped";
+          const qe = null === (Ne = Ke.exec(Pe)) || void 0 === Ne || null === (Me = Ne[1]) || void 0 === Me ? void 0 : Me.replaceAll("-", "_");
+          return void 0 !== qe && ze.has(qe) ? qe : "other"
+        }(Ne, Me);
+        this.Tx(ee, te, le, Me), this.lastEventAtMs.set(ee, performance.now())
       }
-      Hu(UU, jU, nU, FU) {
-        const OU = this.slotByPlacement.get(UU);
-        var pU, KU;
-        if (SU && void 0 !== OU) try {
-          var wU;
-          const lU = performance.now();
-          (0, uU.reportClientAnalyticsEvent)({
+      Tx(ee, Pe, Me, qe) {
+        const ye = this.slotByPlacement.get(ee);
+        var Ye, te;
+        if (Ze && void 0 !== ye) try {
+          var se;
+          const Le = performance.now();
+          (0, xe.reportClientAnalyticsEvent)({
             type: "milestone",
             milestone: "app_banner_answer",
-            durationMs: (0, AU.b)(lU - (null !== (wU = this.lastEventAtMs.get(UU)) && void 0 !== wU ? wU : lU), TU.Y),
-            elementValue: `${OU}:${jU}:${nU}`,
-            ...(0, qU.e)()
-          }), null !== FU && "kept_dropped" !== nU && (pU = `${OU}_${nU}`, KU = FU, Promise.resolve().then((() => eU(2471))).then((UU => {
+            durationMs: (0, Re.b)(Le - (null !== (se = this.lastEventAtMs.get(ee)) && void 0 !== se ? se : Le), le.nb),
+            elementValue: `${ye}:${Pe}:${Me}`,
+            ...(0, Qe.e)()
+          }), null !== qe && "kept_dropped" !== Me && (Ye = `${ye}_${Me}`, te = qe, Promise.resolve().then((() => Ne(2429))).then((ee => {
             let {
-              reportClientError: jU
-            } = UU;
-            jU("app_banner", KU, pU, !1, 3)
-          }), (UU => {
-            console.warn("App banner answers: couldn't load the error reporter", UU)
+              reportClientError: Pe
+            } = ee;
+            Pe("app_banner", te, Ye, !1, 3)
+          }), (ee => {
+            console.warn("App banner answers: couldn't load the error reporter", ee)
           })))
-        } catch (lU) {
-          console.warn("App banner answers failed:", lU)
+        } catch (Le) {
+          console.warn("App banner answers failed:", Le)
         }
       }
     }
-    var EU = eU(5803);
-    const BU = [{
-        width: 300,
-        height: 250
-      }, {
-        width: 728,
-        height: 90
-      }, {
-        width: 320,
-        height: 100
-      }, {
-        width: 468,
-        height: 60
-      }, {
-        width: 320,
-        height: 50
-      }],
-      ZU = new Map([
-        ["leaderboard_3", .01]
-      ]);
-    const rU = {
+    var ke = Ne(5735),
+      De = Ne(459),
+      Je = Ne(6119);
+
+    function ve(ee, Pe, Ne, Me) {
+      const qe = (ee + Pe - Ne) / 2,
+        ye = Ne >= Me ? (Me - Ne) / 2 : De.c.clamp(qe, 0, Me - Ne);
+      return De.c.clamp(ye, Math.min(ee, Pe - Ne), Math.max(ee, Pe - Ne))
+    }
+    const pe = {
       mobileAndroid: {
         banners: {
           leaderboard_1: "ca-app-pub-5991928098122027/7081016880",
@@ -184,181 +172,200 @@ export const modules = {
         interstitial: "ca-app-pub-5991928098122027/4405533493"
       }
     };
-    class YU extends nU.c {
-      constructor(UU) {
-        super(), this.name = "admob", this.bannerAutoRefresh = "alwaysOn", this.adUnitIds = void 0, this.bannerPlacementByBloxdId = new Map, this.renderedDivByBloxdId = new Map, this.filledPlacements = new Set, this.keptBloxdIds = new Set, this.bannerFirstResponseSeen = new Set, this.loadsAwaitingAnswer = new Set, this.answers = void 0, this.fullScreenAdsInFlight = 0, this.skipAdPopupDelayMs = 1e4, this.unsettledInterstitials = [], this.adUnitIds = rU[UU], this.answers = new oU(this.adUnitIds.banners), (0, pU.observeAppRequestProgress)((UU => {
-          const jU = this.unsettledInterstitials[0];
-          var eU;
-          "ads.showInterstitial" !== UU || void 0 === jU || jU.opened || (jU.opened = !0, null === (eU = jU.onCovers) || void 0 === eU || eU.call(jU))
-        })), pU.appBridge.on("ads.bannerStatus", (UU => {
+    class Ae extends Me.e {
+      constructor(ee) {
+        super(), this.name = "admob", this.bannerAutoRefresh = "alwaysOn", this.adUnitIds = void 0, this.bannerPlacementByBloxdId = new Map, this.renderedDivByBloxdId = new Map, this.loadedUnitByBloxdId = new Map, this.filledPlacements = new Set, this.keptBloxdIds = new Set, this.bannerFirstResponseSeen = new Set, this.loadsAwaitingAnswer = new Set, this.answers = void 0, this.fullScreenAdsInFlight = 0, this.skipAdPopupDelayMs = 1e4, this.unsettledInterstitials = [], this.adUnitIds = pe[ee], this.answers = new We(this.adUnitIds.banners), (0, Ye.observeAppRequestProgress)((ee => {
+          const Pe = this.unsettledInterstitials[0];
+          var Ne;
+          "ads.showInterstitial" !== ee || void 0 === Pe || Pe.opened || (Pe.opened = !0, null === (Ne = Pe.onCovers) || void 0 === Ne || Ne.call(Pe))
+        })), Ye.appBridge.on("ads.bannerStatus", (ee => {
           let {
-            placementId: jU,
-            shown: eU,
-            error: nU
-          } = UU;
-          const FU = this.loadsAwaitingAnswer.delete(jU),
-            OU = this.isPlacementUp(jU);
-          if (this.answers.answered(jU, {
-              answersLoad: FU,
-              up: OU,
-              Wu: this.isPlacementKept(jU)
-            }, eU, nU), !this.isPlacementUp(jU)) return FU && (0, LU.l)(eU), void console.debug(`AD ${jU}: AdMob banner report for a banner no longer up, ignored: shown=${eU} ${nU}`);
-          const pU = !this.bannerFirstResponseSeen.has(jU);
-          this.bannerFirstResponseSeen.add(jU), eU ? this.filledPlacements.add(jU) : (this.filledPlacements.delete(jU), this.dropKeptAdsOf(jU, nU)), pU ? ((0, LU.l)(eU), eU ? console.log(`AD ${jU}: AdMob banner loaded`) : console.warn(`AD ${jU}: AdMob banner failed to load: ${nU}`)) : eU || console.warn(`AD ${jU}: AdMob banner not shown after its first load: ${nU}`)
+            placementId: Pe,
+            shown: Ne,
+            error: Me
+          } = ee;
+          const qe = this.loadsAwaitingAnswer.delete(Pe),
+            ye = this.isPlacementUp(Pe);
+          if (this.answers.answered(Pe, {
+              answersLoad: qe,
+              up: ye,
+              Ax: this.isPlacementKept(Pe)
+            }, Ne, Me), !this.isPlacementUp(Pe)) return qe && (0, Se.j)(Ne), void console.debug(`AD ${Pe}: AdMob banner report for a banner no longer up, ignored: shown=${Ne} ${Me}`);
+          const Ye = !this.bannerFirstResponseSeen.has(Pe);
+          this.bannerFirstResponseSeen.add(Pe), Ne ? this.filledPlacements.add(Pe) : (this.filledPlacements.delete(Pe), this.dropKeptAdsOf(Pe, Me)), Ye ? ((0, Se.j)(Ne), Ne ? console.log(`AD ${Pe}: AdMob banner loaded`) : console.warn(`AD ${Pe}: AdMob banner failed to load: ${Me}`)) : Ne || console.warn(`AD ${Pe}: AdMob banner not shown after its first load: ${Me}`)
         }))
       }
       static async setup() {
-        const UU = "mobileIos" === HU.siteUsed ? "mobileIos" : "mobileAndroid";
-        return console.log(`AD: AdMobSDK initialised for ${UU}`), new YU(UU)
+        const ee = "mobileIos" === Ve.siteUsed ? "mobileIos" : "mobileAndroid";
+        return console.log(`AD: AdMobSDK initialised for ${ee}`), new Ae(ee)
       }
-      muteGameDuring(UU) {
-        return this.fullScreenAdsInFlight++, FU.e.set({
+      muteGameDuring(ee) {
+        return this.fullScreenAdsInFlight++, qe.d.set({
           soundOnFromAd: !1
-        }), UU.finally((() => {
-          this.fullScreenAdsInFlight--, 0 === this.fullScreenAdsInFlight && (FU.e.set({
+        }), ee.finally((() => {
+          this.fullScreenAdsInFlight--, 0 === this.fullScreenAdsInFlight && (qe.d.set({
             soundOnFromAd: !0
-          }), OU.b.recoverAudio())
+          }), ye.e.recoverAudio())
         }))
       }
-      playRewarded(UU, jU) {
-        const eU = this.adUnitIds.rewarded,
-          nU = pU.appBridge.request("ads.showRewarded", {
-            placementId: eU
+      playRewarded(ee, Pe) {
+        const Ne = this.adUnitIds.rewarded,
+          Me = Ye.appBridge.request("ads.showRewarded", {
+            placementId: Ne
           });
-        fU("rewarded", "ads.showRewarded", nU, this.muteGameDuring(nU).then((eU => {
+        Xe("rewarded", "ads.showRewarded", Me, this.muteGameDuring(Me).then((Ne => {
           let {
-            rewarded: nU
-          } = eU;
-          nU ? UU() : jU()
-        }), (UU => {
-          console.warn(`AD ${eU}: AdMob rewarded failed:`, UU), jU()
-        })), (UU => {
+            rewarded: Me
+          } = Ne;
+          Me ? ee() : Pe()
+        }), (ee => {
+          console.warn(`AD ${Ne}: AdMob rewarded failed:`, ee), Pe()
+        })), (ee => {
           let {
-            rewarded: jU
-          } = UU;
-          return jU ? "rewarded" : "not_rewarded"
+            rewarded: Pe
+          } = ee;
+          return Pe ? "rewarded" : "not_rewarded"
         }))
       }
-      playVideoAd(UU, jU, eU) {
-        const nU = this.adUnitIds.interstitial,
-          FU = {
-            onCovers: eU,
+      playVideoAd(ee, Pe, Ne) {
+        const Me = this.adUnitIds.interstitial,
+          qe = {
+            onCovers: Ne,
             opened: !1
           };
-        this.unsettledInterstitials.push(FU);
-        const OU = pU.appBridge.request("ads.showInterstitial", {
-            placementId: nU
+        this.unsettledInterstitials.push(qe);
+        const ye = Ye.appBridge.request("ads.showInterstitial", {
+            placementId: Me
           }),
-          KU = () => {
-            this.unsettledInterstitials.splice(this.unsettledInterstitials.indexOf(FU), 1)
+          te = () => {
+            this.unsettledInterstitials.splice(this.unsettledInterstitials.indexOf(qe), 1)
           };
-        OU.then(KU, KU);
-        fU(jU, "ads.showInterstitial", OU, this.muteGameDuring(OU).then((() => {
-          UU()
-        }), (jU => {
-          console.warn(`AD ${nU}: AdMob interstitial failed:`, jU), UU()
-        })), (UU => {
+        ye.then(te, te);
+        Xe(Pe, "ads.showInterstitial", ye, this.muteGameDuring(ye).then((() => {
+          ee()
+        }), (Pe => {
+          console.warn(`AD ${Me}: AdMob interstitial failed:`, Pe), ee()
+        })), (ee => {
           let {
-            shown: jU
-          } = UU;
-          return jU ? "shown" : "not_shown"
+            shown: Pe
+          } = ee;
+          return Pe ? "shown" : "not_shown"
         }))
       }
-      renderBanner(UU) {
-        const jU = (0, DU.b)(UU),
-          eU = this.adUnitIds.banners[jU];
-        if (void 0 === eU) return;
-        const nU = document.getElementById(UU.divId);
-        if (!nU) return console.warn(`AD ${jU}: AdMob renderBanner called but div ${UU.divId} is not in DOM`), void this.clearKeptBanner(UU);
-        const FU = nU.getBoundingClientRect(),
-          OU = window.innerWidth,
-          KU = window.innerHeight;
-        if (0 === OU || 0 === KU) return console.warn(`AD ${jU}: AdMob renderBanner skipped \u2014 viewport has zero dimension`), void this.clearKeptBanner(UU);
-        const TU = function(UU, jU, eU) {
-          var nU;
-          const FU = 1 + (null !== (nU = ZU.get(UU)) && void 0 !== nU ? nU : 0);
-          return BU.filter((UU => (0, EU.e)(UU, jU * FU, eU * FU)))
-        }(jU, FU.width, FU.height);
-        if (0 === TU.length) {
-          console.log(`AD ${jU}: AdMob renderBanner skipped \u2014 no AdMob size fits its ${FU.width}x${FU.height} slot`);
-          const UU = this.bannerPlacementByBloxdId.get(jU);
-          return void(void 0 !== UU && this.dropBanner(jU, UU))
+      renderBanner(ee) {
+        var Pe;
+        const Ne = (0, Fe.c)(ee),
+          Me = this.adUnitIds.banners[Ne];
+        if (void 0 === Me) return;
+        const qe = document.getElementById(ee.divId);
+        if (!qe) return console.warn(`AD ${Ne}: AdMob renderBanner called but div ${ee.divId} is not in DOM`), void this.clearKeptBanner(ee);
+        const ye = qe.getBoundingClientRect(),
+          te = window.innerWidth,
+          le = window.innerHeight;
+        if (0 === te || 0 === le) return console.warn(`AD ${Ne}: AdMob renderBanner skipped \u2014 viewport has zero dimension`), void this.clearKeptBanner(ee);
+        const se = (0, ke.i)(ee.alias, ye.width, ye.height);
+        if (0 === se.length) {
+          console.log(`AD ${Ne}: AdMob renderBanner skipped \u2014 no AdMob size fits its ${ye.width}x${ye.height} slot`);
+          const ee = this.bannerPlacementByBloxdId.get(Ne);
+          return void(void 0 !== ee && this.dropBanner(Ne, ee))
         }
-        const wU = {
-            x1: RU.e.clamp(FU.left / OU * 100, 0, 100),
-            y1: RU.e.clamp(FU.top / KU * 100, 0, 100),
-            x2: RU.e.clamp(FU.right / OU * 100, 0, 100),
-            y2: RU.e.clamp(FU.bottom / KU * 100, 0, 100)
-          },
-          qU = this.bannerPlacementByBloxdId.get(jU) === eU,
-          uU = this.keptBloxdIds.has(jU) && qU;
-        this.keptBloxdIds.delete(jU), this.bannerPlacementByBloxdId.set(jU, eU), this.renderedDivByBloxdId.set(jU, UU.divId), console.log(`AD ${jU}: AdMob renderBanner placementId=${eU}${uU?" (kept ad)":""} box=`, wU, "sizes=", TU), uU || (this.filledPlacements.delete(eU), this.answers.requested(eU, qU && this.loadsAwaitingAnswer.has(eU)), this.loadsAwaitingAnswer.add(eU), (0, LU.k)("site_sdk")), pU.appBridge.emit("ads.showBanner", {
-          placementId: eU,
-          ...wU,
-          sizes: TU
+        const Qe = this.bannerPlacementByBloxdId.get(Ne) === Me,
+          xe = this.keptBloxdIds.has(Ne) && Qe,
+          Re = xe ? this.loadedUnitByBloxdId.get(Ne) : void 0,
+          Le = null !== (Pe = se.find((ee => ee.width === (null === Re || void 0 === Re ? void 0 : Re.width) && ee.height === Re.height))) && void 0 !== Pe ? Pe : se[0],
+          me = function(ee, Pe, Ne) {
+            let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+            const qe = ve(ee.left, ee.right, Pe.width, Ne.width),
+              ye = ve(ee.top, ee.bottom, Pe.height, Ne.height),
+              Ye = {
+                left: qe,
+                top: ye,
+                right: qe + Pe.width,
+                bottom: ye + Pe.height
+              };
+            return Ye.left >= -1 && Ye.top >= -1 && Ye.right <= Ne.width + 1 && Ye.bottom <= Ne.height + 1 ? (0, Je.k)(Ye, Pe.width * Me / 2, Pe.height * Me / 2) : {
+              left: De.c.clamp(ee.left, 0, Ne.width),
+              top: De.c.clamp(ee.top, 0, Ne.height),
+              right: De.c.clamp(ee.right, 0, Ne.width),
+              bottom: De.c.clamp(ee.bottom, 0, Ne.height)
+            }
+          }(ye, Le, {
+            width: te,
+            height: le
+          }, ke.e),
+          he = {
+            x1: me.left / te * 100,
+            y1: me.top / le * 100,
+            x2: me.right / te * 100,
+            y2: me.bottom / le * 100
+          };
+        this.keptBloxdIds.delete(Ne), this.bannerPlacementByBloxdId.set(Ne, Me), this.renderedDivByBloxdId.set(Ne, ee.divId), this.loadedUnitByBloxdId.set(Ne, Le), console.log(`AD ${Ne}: AdMob renderBanner placementId=${Me}${xe?" (kept ad)":""} unit=${Le.width}x${Le.height} box=`, he, "sizes=", se), xe || (this.filledPlacements.delete(Me), this.answers.requested(Me, Qe && this.loadsAwaitingAnswer.has(Me)), this.loadsAwaitingAnswer.add(Me), (0, Se.f)("site_sdk")), Ye.appBridge.emit("ads.showBanner", {
+          placementId: Me,
+          ...he,
+          sizes: se
         })
       }
-      clearBanner(UU) {
-        const jU = (0, DU.b)(UU),
-          eU = this.bannerPlacementByBloxdId.get(jU);
-        if (void 0 === eU) return;
-        const nU = this.renderedDivByBloxdId.get(jU);
-        nU === UU.divId ? (console.log(`AD ${jU}: AdMob clearBanner placementId=${eU}`), this.dropBanner(jU, eU)) : console.log(`AD ${jU}: AdMob clearBanner for ${UU.divId} ignored: the slot's banner is ${nU}'s`)
+      clearBanner(ee) {
+        const Pe = (0, Fe.c)(ee),
+          Ne = this.bannerPlacementByBloxdId.get(Pe);
+        if (void 0 === Ne) return;
+        const Me = this.renderedDivByBloxdId.get(Pe);
+        Me === ee.divId ? (console.log(`AD ${Pe}: AdMob clearBanner placementId=${Ne}`), this.dropBanner(Pe, Ne)) : console.log(`AD ${Pe}: AdMob clearBanner for ${ee.divId} ignored: the slot's banner is ${Me}'s`)
       }
-      dropBanner(UU, jU) {
-        this.answers.closed(jU, this.loadsAwaitingAnswer.has(jU)), this.bannerPlacementByBloxdId.delete(UU), this.renderedDivByBloxdId.delete(UU), this.keptBloxdIds.delete(UU), this.bannerFirstResponseSeen.delete(jU), this.filledPlacements.delete(jU), pU.appBridge.emit("ads.hideBanner", {
-          placementId: jU
+      dropBanner(ee, Pe) {
+        this.answers.closed(Pe, this.loadsAwaitingAnswer.has(Pe)), this.bannerPlacementByBloxdId.delete(ee), this.renderedDivByBloxdId.delete(ee), this.loadedUnitByBloxdId.delete(ee), this.keptBloxdIds.delete(ee), this.bannerFirstResponseSeen.delete(Pe), this.filledPlacements.delete(Pe), Ye.appBridge.emit("ads.hideBanner", {
+          placementId: Pe
         })
       }
-      isBannerKept(UU) {
-        return this.keptBloxdIds.has((0, DU.b)(UU))
+      isBannerKept(ee) {
+        return this.keptBloxdIds.has((0, Fe.c)(ee))
       }
-      hideKeepingBanner(UU) {
-        const jU = (0, DU.b)(UU),
-          eU = this.bannerPlacementByBloxdId.get(jU);
-        return !(void 0 === eU || !this.filledPlacements.has(eU) || !pU.appBridge.supports("ads", 2)) && (this.keptBloxdIds.add(jU), console.log(`AD ${jU}: AdMob hides its banner, keeping the ad, placementId=${eU}`), pU.appBridge.emit("ads.hideBanner", {
-          placementId: eU,
+      hideKeepingBanner(ee) {
+        const Pe = (0, Fe.c)(ee),
+          Ne = this.bannerPlacementByBloxdId.get(Pe);
+        return !(void 0 === Ne || !this.filledPlacements.has(Ne) || !Ye.appBridge.supports("ads", 2)) && (this.keptBloxdIds.add(Pe), console.log(`AD ${Pe}: AdMob hides its banner, keeping the ad, placementId=${Ne}`), Ye.appBridge.emit("ads.hideBanner", {
+          placementId: Ne,
           keep: !0
         }), !0)
       }
-      clearKeptBanner(UU) {
-        const jU = (0, DU.b)(UU),
-          eU = this.bannerPlacementByBloxdId.get(jU);
-        this.keptBloxdIds.has(jU) && void 0 !== eU && (console.log(`AD ${jU}: AdMob drops its kept ad, placementId=${eU}`), this.dropBanner(jU, eU))
+      clearKeptBanner(ee) {
+        const Pe = (0, Fe.c)(ee),
+          Ne = this.bannerPlacementByBloxdId.get(Pe);
+        this.keptBloxdIds.has(Pe) && void 0 !== Ne && (console.log(`AD ${Pe}: AdMob drops its kept ad, placementId=${Ne}`), this.dropBanner(Pe, Ne))
       }
-      isPlacementKept(UU) {
-        for (const jU of this.keptBloxdIds)
-          if (this.bannerPlacementByBloxdId.get(jU) === UU) return !0;
+      isPlacementKept(ee) {
+        for (const Pe of this.keptBloxdIds)
+          if (this.bannerPlacementByBloxdId.get(Pe) === ee) return !0;
         return !1
       }
-      isPlacementUp(UU) {
-        for (const jU of this.bannerPlacementByBloxdId.values())
-          if (jU === UU) return !0;
+      isPlacementUp(ee) {
+        for (const Pe of this.bannerPlacementByBloxdId.values())
+          if (Pe === ee) return !0;
         return !1
       }
-      dropKeptAdsOf(UU, jU) {
-        for (const eU of this.keptBloxdIds) this.bannerPlacementByBloxdId.get(eU) === UU && (console.log(`AD ${eU}: AdMob drops its kept ad (${jU}), placementId=${UU}`), this.dropBanner(eU, UU))
+      dropKeptAdsOf(ee, Pe) {
+        for (const Ne of this.keptBloxdIds) this.bannerPlacementByBloxdId.get(Ne) === ee && (console.log(`AD ${Ne}: AdMob drops its kept ad (${Pe}), placementId=${ee}`), this.dropBanner(Ne, ee))
       }
-      canShowBloxdAd(UU) {
+      canShowBloxdAd(ee) {
         return !1
       }
     }
   },
-  10569: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => OU,
-      e: () => FU
+  10403: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => ye,
+      f: () => qe
     });
-    let nU = null;
+    let Me = null;
 
-    function FU(UU) {
-      nU = UU
+    function qe(ee) {
+      Me = ee
     }
 
-    function OU(UU) {
-      return null !== nU && nU(UU)
+    function ye(ee) {
+      return null !== Me && Me(ee)
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

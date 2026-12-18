@@ -1,96 +1,96 @@
 export const id = 132;
-export const ids = [132, 302, 321];
+export const ids = [132, 303, 321];
 export const modules = {
-  41795: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => KU,
-      g: () => pU
+  41301: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => te,
+      e: () => Ye
     });
-    var nU = eU(6434);
-    let FU = null,
-      OU = null;
+    var Me = Ne(6318);
+    let qe = null,
+      ye = null;
 
-    function pU() {
-      return OU ??= eU.e(316).then((() => eU(41614))).then((UU => {
+    function Ye() {
+      return ye ??= Ne.e(316).then((() => Ne(41117))).then((ee => {
         let {
-          ITEM_SPRITES: jU,
-          ITEM_SPRITES_WITHOUT_FILE: eU,
-          ITEM_FILES_WITHOUT_SPRITE: OU
-        } = UU;
-        FU = function(UU, jU, eU) {
-          const FU = new Set,
-            OU = (0, nU.r)(jU);
-          let pU = 0;
-          for (const [nU, KU] of UU.entries()) nU === OU[pU] ? pU++ : FU.add(KU);
-          if ("" !== eU)
-            for (const KU of eU.split(nU.n)) FU.add(KU);
-          return FU
-        }(jU.split(nU.n), eU, OU)
-      }), (UU => {
-        throw OU = null, UU
-      })), OU
+          ITEM_SPRITES: Pe,
+          ITEM_SPRITES_WITHOUT_FILE: Ne,
+          ITEM_FILES_WITHOUT_SPRITE: ye
+        } = ee;
+        qe = function(ee, Pe, Ne) {
+          const qe = new Set,
+            ye = (0, Me.s)(Pe);
+          let Ye = 0;
+          for (const [Me, te] of ee.entries()) Me === ye[Ye] ? Ye++ : qe.add(te);
+          if ("" !== Ne)
+            for (const te of Ne.split(Me.o)) qe.add(te);
+          return qe
+        }(Pe.split(Me.o), Ne, ye)
+      }), (ee => {
+        throw ye = null, ee
+      })), ye
     }
 
-    function KU(UU) {
-      var jU, eU;
-      return null !== (jU = null === (eU = FU) || void 0 === eU ? void 0 : eU.has(UU)) && void 0 !== jU && jU
+    function te(ee) {
+      var Pe, Ne;
+      return null !== (Pe = null === (Ne = qe) || void 0 === Ne ? void 0 : Ne.has(ee)) && void 0 !== Pe && Pe
     }
   },
-  41710: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => RU,
-      f: () => XU,
-      j: () => oU,
-      n: () => EU
+  41220: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Se,
+      h: () => We,
+      k: () => ke,
+      n: () => De
     });
-    var nU = eU(41712),
-      FU = eU(10743),
-      OU = eU(10826),
-      pU = eU(41717),
-      KU = eU(41719),
-      TU = eU(41722),
-      wU = eU(11212),
-      qU = eU(11331),
-      uU = eU(41726),
-      AU = eU(11550),
-      lU = eU(10607),
-      JU = eU(11809),
-      WU = eU(41735),
-      aU = eU(41743),
-      zU = eU(11842),
-      fU = eU(41745),
-      tU = eU(41747),
-      HU = eU(474);
-    const DU = {
-        redTeam: OU.f,
-        blueTeam: aU.f,
-        greenTeam: tU.f,
-        yellowTeam: zU.h,
-        cyanTeam: TU.i,
-        whiteTeam: lU.faPlus,
-        pinkTeam: qU.f,
-        grayTeam: uU.f,
-        blackTeam: WU.f,
-        orangeTeam: fU.h,
-        lilacTeam: pU.e,
-        purpleTeam: AU.h,
-        magentaTeam: KU.f,
-        brownTeam: nU.g,
-        limeTeam: FU.faBolt,
-        lightGrayTeam: wU.f,
-        lightBlueTeam: JU.e
+    var Me = Ne(41225),
+      qe = Ne(10578),
+      ye = Ne(10673),
+      Ye = Ne(41232),
+      te = Ne(41238),
+      le = Ne(41246),
+      se = Ne(11007),
+      Qe = Ne(11142),
+      xe = Ne(41250),
+      Re = Ne(11367),
+      Le = Ne(10440),
+      me = Ne(11607),
+      he = Ne(41256),
+      ue = Ne(41263),
+      He = Ne(11639),
+      Xe = Ne(41265),
+      de = Ne(41273),
+      Ve = Ne(459);
+    const Fe = {
+        redTeam: ye.h,
+        blueTeam: ue.h,
+        greenTeam: de.d,
+        yellowTeam: He.e,
+        cyanTeam: le.f,
+        whiteTeam: Le.faPlus,
+        pinkTeam: Qe.e,
+        grayTeam: xe.e,
+        blackTeam: he.c,
+        orangeTeam: Xe.d,
+        lilacTeam: Ye.e,
+        purpleTeam: Re.f,
+        magentaTeam: te.e,
+        brownTeam: Me.g,
+        limeTeam: qe.faBolt,
+        lightGrayTeam: se.e,
+        lightBlueTeam: me.d
       },
-      RU = Object.fromEntries(Object.values(DU).map((UU => [LU(UU), UU])));
+      Se = Object.fromEntries(Object.values(Fe).map((ee => [Ze(ee), ee])));
 
-    function LU(UU) {
-      return `team-${UU.iconName}`
+    function Ze(ee) {
+      return `team-${ee.iconName}`
     }
-    const SU = new Map;
-    for (const [BU, ZU] of Object.entries(DU)) {
-      const UU = LU(ZU),
-        jU = HU.B[BU];
-      jU && SU.set(jU.toLowerCase(), {
-        icon: UU,
+    const je = new Map;
+    for (const [Je, ve] of Object.entries(Fe)) {
+      const ee = Ze(ve),
+        Pe = Ve.x[Je];
+      Pe && je.set(Pe.toLowerCase(), {
+        icon: ee,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -100,142 +100,142 @@ export const modules = {
         visible: !0
       })
     }
-    let cU = !1;
-    const NU = new Set;
+    let Ke = !1;
+    const ze = new Set;
 
-    function XU(UU) {
-      if (UU !== cU) {
-        cU = UU;
-        for (const UU of NU) UU()
+    function We(ee) {
+      if (ee !== Ke) {
+        Ke = ee;
+        for (const ee of ze) ee()
       }
     }
 
-    function oU(UU) {
-      var jU;
-      return "string" === typeof UU && cU && null !== (jU = SU.get(UU.toLowerCase())) && void 0 !== jU ? jU : null
+    function ke(ee) {
+      var Pe;
+      return "string" === typeof ee && Ke && null !== (Pe = je.get(ee.toLowerCase())) && void 0 !== Pe ? Pe : null
     }
 
-    function EU(UU) {
-      return NU.add(UU), () => {
-        NU.delete(UU)
+    function De(ee) {
+      return ze.add(ee), () => {
+        ze.delete(ee)
       }
     }
   },
-  41688: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => KU,
-      e: () => wU,
-      h: () => AU,
-      l: () => uU,
-      o: () => lU
+  41195: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => te,
+      i: () => se,
+      j: () => Re,
+      k: () => xe,
+      n: () => Le
     });
-    var nU = eU(11936),
-      FU = eU(9931),
-      OU = eU(41697),
-      pU = eU(1906);
+    var Me = Ne(11750),
+      qe = Ne(9714),
+      ye = Ne(41202),
+      Ye = Ne(1886);
 
-    function KU(UU) {
-      const [jU, eU, , , nU] = UU.icon;
+    function te(ee) {
+      const [Pe, Ne, , , Me] = ee.icon;
       return {
-        width: jU,
-        height: eU,
-        path: "string" === typeof nU ? nU : nU.join(" ")
+        width: Pe,
+        height: Ne,
+        path: "string" === typeof Me ? Me : Me.join(" ")
       }
     }
-    const TU = new Map([
-      ["trophy", KU(nU.h)]
+    const le = new Map([
+      ["trophy", te(Me.c)]
     ]);
 
-    function wU(UU) {
-      var jU;
-      return null !== (jU = TU.get(UU)) && void 0 !== jU ? jU : null
+    function se(ee) {
+      var Pe;
+      return null !== (Pe = le.get(ee)) && void 0 !== Pe ? Pe : null
     }
-    const qU = new Set(FU.c.filter((UU => UU !== OU.e)));
+    const Qe = new Set(qe.e.filter((ee => ee !== ye.g)));
 
-    function uU(UU, jU) {
-      return qU.has(UU) && !jU(UU)
-    }
-
-    function AU() {
-      return void 0 !== (0, pU.i)("brands") && void 0 !== (0, pU.i)("solid")
+    function xe(ee, Pe) {
+      return Qe.has(ee) && !Pe(ee)
     }
 
-    function lU(UU) {
-      const jU = (0, pU.e)(UU, (0, pU.j)(UU));
-      return jU ? KU(jU) : null
+    function Re() {
+      return void 0 !== (0, Ye.g)("brands") && void 0 !== (0, Ye.g)("solid")
+    }
+
+    function Le(ee) {
+      const Pe = (0, Ye.c)(ee, (0, Ye.h)(ee));
+      return Pe ? te(Pe) : null
     }
   },
-  41762: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => qU,
-      h: () => TU,
-      j: () => KU,
-      n: () => wU
+  41280: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Qe,
+      h: () => le,
+      l: () => te,
+      p: () => se
     });
-    var nU = eU(2700);
-    let FU = null,
-      OU = 0;
-    const pU = new Set;
+    var Me = Ne(2653);
+    let qe = null,
+      ye = 0;
+    const Ye = new Set;
 
-    function KU() {
-      return FU
+    function te() {
+      return qe
     }
 
-    function TU() {
-      return OU
+    function le() {
+      return ye
     }
 
-    function wU(UU) {
-      FU = UU, OU++, (0, nU.e)();
-      for (const jU of pU) jU()
+    function se(ee) {
+      qe = ee, ye++, (0, Me.b)();
+      for (const Pe of Ye) Pe()
     }
 
-    function qU(UU) {
-      pU.add(UU)
+    function Qe(ee) {
+      Ye.add(ee)
     }
   },
-  41789: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => pU,
-      g: () => KU
+  41297: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Ye,
+      h: () => te
     });
-    var nU = eU(41795);
-    let FU = null,
-      OU = null;
+    var Me = Ne(41301);
+    let qe = null,
+      ye = null;
 
-    function pU() {
-      return FU ??= eU.e(89).then((() => eU(46054))).catch((UU => {
-        throw FU = null, UU
-      })), FU
+    function Ye() {
+      return qe ??= Ne.e(89).then((() => Ne(45541))).catch((ee => {
+        throw qe = null, ee
+      })), qe
     }
 
-    function KU() {
-      return OU ??= Promise.all([pU(), (0, nU.g)()]).then((UU => {
-        let [jU] = UU;
-        return jU
-      }), (UU => {
-        throw OU = null, UU
-      })), OU
+    function te() {
+      return ye ??= Promise.all([Ye(), (0, Me.e)()]).then((ee => {
+        let [Pe] = ee;
+        return Pe
+      }), (ee => {
+        throw ye = null, ee
+      })), ye
     }
   },
-  41705: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => cU
+  41211: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Ke
     });
-    var nU = eU(8010),
-      FU = eU(1609),
-      OU = eU(763),
-      pU = eU(2888),
-      KU = eU(2884);
-    const TU = "#22283b",
-      wU = "#1a1e2d",
-      qU = 10,
-      uU = 3,
-      AU = 3;
-    var lU = eU(2754),
-      JU = eU(41710),
-      WU = eU(41685);
-    const aU = [{
+    var Me = Ne(7881),
+      qe = Ne(1609),
+      ye = Ne(738),
+      Ye = Ne(2851),
+      te = Ne(2849);
+    const le = "#22283b",
+      se = "#1a1e2d",
+      Qe = 10,
+      xe = 3,
+      Re = 3;
+    var Le = Ne(2714),
+      me = Ne(41220),
+      he = Ne(41192);
+    const ue = [{
         healthFraction: .25,
         colour: "#ff0000"
       }, {
@@ -245,207 +245,207 @@ export const modules = {
         healthFraction: 1,
         colour: "#00ff00"
       }],
-      zU = 64,
-      fU = 69;
+      He = 64,
+      Xe = 69;
 
-    function tU(UU) {
-      return "object" !== typeof UU || null === UU || Array.isArray(UU) ? void 0 : UU
+    function de(ee) {
+      return "object" !== typeof ee || null === ee || Array.isArray(ee) ? void 0 : ee
     }
-    const HU = new Set(nU.c);
+    const Ve = new Set(Me.b);
 
-    function DU(UU, jU) {
-      return "string" === typeof UU ? (0, WU.l)(UU, jU) : jU
-    }
-
-    function RU(UU) {
-      return DU(UU.width, uU)
+    function Fe(ee, Pe) {
+      return "string" === typeof ee ? (0, he.p)(ee, Pe) : Pe
     }
 
-    function LU(UU, jU) {
-      var eU;
-      const nU = null !== (eU = UU.applyTo) && void 0 !== eU ? eU : "both";
-      return "both" === nU || nU === jU
+    function Se(ee) {
+      return Fe(ee.width, xe)
     }
 
-    function SU(UU) {
-      const jU = RU(UU);
-      return "glow" === UU.style ? jU * AU : Math.ceil(jU / 2) + 1
+    function Ze(ee, Pe) {
+      var Ne;
+      const Me = null !== (Ne = ee.applyTo) && void 0 !== Ne ? Ne : "both";
+      return "both" === Me || Me === Pe
     }
 
-    function cU(UU, jU, eU) {
-      var nU, uU;
-      const cU = null !== (nU = tU(UU.info)) && void 0 !== nU ? nU : {},
-        NU = "string" === typeof UU.name ? UU.name : "",
-        XU = cU.subtitle;
-      if (Array.isArray(cU.content) && 0 === cU.content.length && !(Array.isArray(XU) && XU.length > 0)) return null;
-      const oU = "number" === typeof UU.hideNameSeed ? UU.hideNameSeed : null,
-        EU = "" === NU || !0 === UU.mesh ? NU : (0, FU.d)(NU, !eU.canSeeRealPlayerNames, oU);
-      if (!EU && !cU.content) return null;
-      const BU = "string" === typeof UU.colour ? UU.colour : "default",
-        ZU = Object.hasOwn(OU.y, BU) ? OU.y[BU] : void 0,
-        rU = cU.content ? (0, WU.h)(cU.content, WU.d.DEFAULT_FONT_SIZE, eU, ZU) : [{
+    function je(ee) {
+      const Pe = Se(ee);
+      return "glow" === ee.style ? Pe * Re : Math.ceil(Pe / 2) + 1
+    }
+
+    function Ke(ee, Pe, Ne) {
+      var Me, xe;
+      const Ke = null !== (Me = de(ee.info)) && void 0 !== Me ? Me : {},
+        ze = "string" === typeof ee.name ? ee.name : "",
+        We = Ke.subtitle;
+      if (Array.isArray(Ke.content) && 0 === Ke.content.length && !(Array.isArray(We) && We.length > 0)) return null;
+      const ke = "number" === typeof ee.hideNameSeed ? ee.hideNameSeed : null,
+        De = "" === ze || !0 === ee.mesh ? ze : (0, qe.d)(ze, !Ne.canSeeRealPlayerNames, ke);
+      if (!De && !Ke.content) return null;
+      const Je = "string" === typeof ee.colour ? ee.colour : "default",
+        ve = Object.hasOwn(ye.u, Je) ? ye.u[Je] : void 0,
+        pe = Ke.content ? (0, he.h)(Ke.content, he.d.DEFAULT_FONT_SIZE, Ne, ve) : [{
           kind: "text",
-          text: EU,
-          size: WU.d.DEFAULT_FONT_SIZE,
-          colour: ZU
+          text: De,
+          size: he.d.DEFAULT_FONT_SIZE,
+          colour: ve
         }],
-        YU = [],
-        IU = "boolean" === typeof UU.player ? UU.player : Array.isArray(UU.ranks),
-        GU = IU ? (0, JU.j)(cU.backgroundColor) : null;
-      GU && YU.push({
+        Ae = [],
+        ne = "boolean" === typeof ee.player ? ee.player : Array.isArray(ee.ranks),
+        Ue = ne ? (0, me.k)(Ke.backgroundColor) : null;
+      Ue && Ae.push({
         kind: "rank",
-        rank: GU
+        rank: Ue
       });
-      for (const FU of Array.isArray(UU.ranks) ? UU.ranks : []) {
-        const UU = (0, WU.m)(FU);
-        null !== UU && void 0 !== UU && UU.nameTag && UU.visible && YU.push({
+      for (const qe of Array.isArray(ee.ranks) ? ee.ranks : []) {
+        const ee = (0, he.t)(qe);
+        null !== ee && void 0 !== ee && ee.nameTag && ee.visible && Ae.push({
           kind: "rank",
-          rank: UU
+          rank: ee
         })
       }
-      YU.push(...rU);
-      const hU = IU && "" !== NU ? eU.socialBadge(NU) : null;
-      null !== hU && YU.push({
+      Ae.push(...pe);
+      const we = ne && "" !== ze ? Ne.socialBadge(ze) : null;
+      null !== we && Ae.push({
         kind: "rank",
-        rank: lU.g[hU]
-      }), "number" === typeof UU.Xq && YU.push({
+        rank: Le.h[we]
+      }), "number" === typeof ee.sl && Ae.push({
         kind: "text",
-        text: ` ${UU.Xq}m`,
-        size: WU.d.DEFAULT_FONT_SIZE,
+        text: ` ${ee.sl}m`,
+        size: he.d.DEFAULT_FONT_SIZE,
         colour: "#cef3ff"
       });
-      const VU = XU ? (0, WU.h)(XU, WU.d.DEFAULT_SUBTITLE_FONT_SIZE, eU) : null,
-        yU = tU(cU.healthbar),
-        iU = tU(cU.border),
-        gU = Array.isArray(UU.effects) ? UU.effects.filter((UU => "string" === typeof UU && HU.has(UU))) : [],
-        QU = "number" === typeof UU.health ? Math.max(0, Math.min(1, UU.health)) : null,
-        CU = (0, WU.f)(YU, jU, eU),
-        mU = (0, WU.f)(null !== VU && void 0 !== VU ? VU : [], jU, eU),
-        kU = {
-          width: WU.d.EFFECT_ICON_SIZE * gU.length,
-          height: gU.length > 0 ? WU.d.EFFECT_ICON_SIZE : 0
+      const Ee = We ? (0, he.h)(We, he.d.DEFAULT_SUBTITLE_FONT_SIZE, Ne) : null,
+        Te = de(Ke.healthbar),
+        oe = de(Ke.border),
+        ge = Array.isArray(ee.effects) ? ee.effects.filter((ee => "string" === typeof ee && Ve.has(ee))) : [],
+        Ge = "number" === typeof ee.health ? Math.max(0, Math.min(1, ee.health)) : null,
+        re = (0, he.f)(Ae, Pe, Ne),
+        Be = (0, he.f)(null !== Ee && void 0 !== Ee ? Ee : [], Pe, Ne),
+        Ce = {
+          width: he.d.EFFECT_ICON_SIZE * ge.length,
+          height: ge.length > 0 ? he.d.EFFECT_ICON_SIZE : 0
         },
-        sU = iU && LU(iU, "nametag") ? SU(iU) : 0,
-        bU = DU(null === yU || void 0 === yU ? void 0 : yU.height, qU),
-        MU = iU && LU(iU, "healthbar") ? SU(iU) : 0,
-        xU = "never" === (null !== (uU = null === yU || void 0 === yU ? void 0 : yU.display) && void 0 !== uU ? uU : "onDamage") ? 0 : bU + MU,
-        vU = Math.max(kU.height, sU),
-        PU = Math.max(WU.d.VERTICAL_PADDING, xU, sU);
-      let dU = Math.max(CU.width, mU.width, kU.width);
-      if (iU) {
-        const UU = SU(iU) + WU.d.HORIZONTAL_PADDING / 2;
-        dU = Math.max(dU, Math.max(CU.width, mU.width) + WU.d.HORIZONTAL_PADDING + 2 * UU)
+        fe = oe && Ze(oe, "nametag") ? je(oe) : 0,
+        Ie = Fe(null === Te || void 0 === Te ? void 0 : Te.height, Qe),
+        ie = oe && Ze(oe, "healthbar") ? je(oe) : 0,
+        Oe = "never" === (null !== (xe = null === Te || void 0 === Te ? void 0 : Te.display) && void 0 !== xe ? xe : "onDamage") ? 0 : Ie + ie,
+        ce = Math.max(Ce.height, fe),
+        ae = Math.max(he.d.VERTICAL_PADDING, Oe, fe);
+      let be = Math.max(re.width, Be.width, Ce.width);
+      if (oe) {
+        const ee = je(oe) + he.d.HORIZONTAL_PADDING / 2;
+        be = Math.max(be, Math.max(re.width, Be.width) + he.d.HORIZONTAL_PADDING + 2 * ee)
       }
-      const Uj = CU.height + mU.height + vU + PU,
-        jj = CU.width + WU.d.HORIZONTAL_PADDING,
-        ej = mU.width + WU.d.HORIZONTAL_PADDING,
-        nj = Math.max(jj, ej),
-        Fj = (dU - nj) / 2,
-        Oj = Math.max(kU.height, sU);
+      const eP = re.height + Be.height + ce + ae,
+        PP = re.width + he.d.HORIZONTAL_PADDING,
+        NP = Be.width + he.d.HORIZONTAL_PADDING,
+        MP = Math.max(PP, NP),
+        qP = (be - MP) / 2,
+        yP = Math.max(Ce.height, fe);
       return {
-        width: dU,
-        height: Uj,
-        draw: UU => {
-          const jU = [],
-            nU = {
-              x: Fj,
-              y: Oj,
-              width: nj,
-              height: CU.height
+        width: be,
+        height: eP,
+        draw: ee => {
+          const Pe = [],
+            Me = {
+              x: qP,
+              y: yP,
+              width: MP,
+              height: re.height
             };
-          if ((0, KU.v)(UU, cU.backgroundColor, nU, TU), (0, WU.k)(YU, (dU - jj) / 2 + WU.d.HORIZONTAL_PADDING / 2, Oj, CU.height, UU, eU, jU), VU) {
-            const nU = Oj + CU.height,
-              FU = {
-                x: Fj,
-                y: nU,
-                width: nj,
-                height: mU.height
+          if ((0, te.v)(ee, Ke.backgroundColor, Me, le), (0, he.n)(Ae, (be - PP) / 2 + he.d.HORIZONTAL_PADDING / 2, yP, re.height, ee, Ne, Pe), Ee) {
+            const Me = yP + re.height,
+              qe = {
+                x: qP,
+                y: Me,
+                width: MP,
+                height: Be.height
               };
-            (0, KU.v)(UU, cU.subtitleBackgroundColor, FU, wU), (0, WU.k)(VU, (dU - ej) / 2 + WU.d.HORIZONTAL_PADDING / 2, nU, mU.height, UU, eU, jU)
+            (0, te.v)(ee, Ke.subtitleBackgroundColor, qe, se), (0, he.n)(Ee, (be - NP) / 2 + he.d.HORIZONTAL_PADDING / 2, Me, Be.height, ee, Ne, Pe)
           }
-          let FU = null;
-          if (null !== QU) {
-            const jU = Uj - bU - MU;
-            null !== yU && void 0 !== yU && yU.backgroundColour && (UU.fillStyle = yU.backgroundColour, UU.fillRect(Fj, jU, nj, bU)), UU.fillStyle = function(UU, jU) {
-              const eU = null === UU || void 0 === UU ? void 0 : UU.foregroundColour;
-              if ("string" === typeof eU) return eU;
-              const nU = [...Array.isArray(eU) && eU.length > 0 ? eU : aU].sort(((UU, jU) => UU.healthFraction - jU.healthFraction)),
-                FU = nU.find((UU => jU <= UU.healthFraction));
-              return (null !== FU && void 0 !== FU ? FU : nU[nU.length - 1]).colour
-            }(yU, QU), UU.fillRect(Fj, jU, Math.round(nj * QU), bU), FU = {
-              x: Fj,
-              y: jU,
-              width: nj,
-              height: bU
+          let qe = null;
+          if (null !== Ge) {
+            const Pe = eP - Ie - ie;
+            null !== Te && void 0 !== Te && Te.backgroundColour && (ee.fillStyle = Te.backgroundColour, ee.fillRect(qP, Pe, MP, Ie)), ee.fillStyle = function(ee, Pe) {
+              const Ne = null === ee || void 0 === ee ? void 0 : ee.foregroundColour;
+              if ("string" === typeof Ne) return Ne;
+              const Me = [...Array.isArray(Ne) && Ne.length > 0 ? Ne : ue].sort(((ee, Pe) => ee.healthFraction - Pe.healthFraction)),
+                qe = Me.find((ee => Pe <= ee.healthFraction));
+              return (null !== qe && void 0 !== qe ? qe : Me[Me.length - 1]).colour
+            }(Te, Ge), ee.fillRect(qP, Pe, Math.round(MP * Ge), Ie), qe = {
+              x: qP,
+              y: Pe,
+              width: MP,
+              height: Ie
             }
           }
-          if (iU) {
-            const jU = [];
-            LU(iU, "nametag") && jU.push({
-              x: Fj,
-              y: Oj,
-              width: nj,
-              height: CU.height + (VU ? mU.height : 0)
-            }), FU && LU(iU, "healthbar") && jU.push(FU), jU.length > 0 && function(UU, jU, eU) {
-              const nU = RU(jU),
-                FU = nU / 2,
-                OU = UU => UU.width > 0 && UU.height > 0,
-                TU = eU.map((UU => ({
-                  x: UU.x + FU,
-                  y: UU.y + FU,
-                  width: UU.width - nU,
-                  height: UU.height - nU
-                }))).filter(OU);
-              if (0 === TU.length) return;
-              const wU = jU => {
-                const eU = jU.filter(OU);
-                if (0 !== eU.length) {
-                  UU.beginPath();
-                  for (const jU of eU) UU.rect(jU.x, jU.y, jU.width, jU.height);
-                  UU.stroke()
+          if (oe) {
+            const Pe = [];
+            Ze(oe, "nametag") && Pe.push({
+              x: qP,
+              y: yP,
+              width: MP,
+              height: re.height + (Ee ? Be.height : 0)
+            }), qe && Ze(oe, "healthbar") && Pe.push(qe), Pe.length > 0 && function(ee, Pe, Ne) {
+              const Me = Se(Pe),
+                qe = Me / 2,
+                ye = ee => ee.width > 0 && ee.height > 0,
+                le = Ne.map((ee => ({
+                  x: ee.x + qe,
+                  y: ee.y + qe,
+                  width: ee.width - Me,
+                  height: ee.height - Me
+                }))).filter(ye);
+              if (0 === le.length) return;
+              const se = Pe => {
+                const Ne = Pe.filter(ye);
+                if (0 !== Ne.length) {
+                  ee.beginPath();
+                  for (const Pe of Ne) ee.rect(Pe.x, Pe.y, Pe.width, Pe.height);
+                  ee.stroke()
                 }
               };
-              if (UU.save(), (0, KU.A)(UU, "strokeStyle", (0, KU.l)(UU, jU.colour, (0, KU.e)(TU), "black"), "black"), UU.lineWidth = nU, UU.lineJoin = "round", "glow" === jU.style) {
-                var qU;
-                (0, KU.A)(UU, "shadowColor", null !== (qU = (0, pU.g)(jU.colour)) && void 0 !== qU ? qU : "black", "black"), UU.shadowBlur = nU * AU, wU(TU), wU(TU)
-              } else if ("double" === jU.style) {
-                wU(TU);
-                const UU = nU + 2;
-                wU(TU.map((jU => ({
-                  x: jU.x + UU,
-                  y: jU.y + UU,
-                  width: jU.width - 2 * UU,
-                  height: jU.height - 2 * UU
+              if (ee.save(), (0, te.A)(ee, "strokeStyle", (0, te.n)(ee, Pe.colour, (0, te.h)(le), "black"), "black"), ee.lineWidth = Me, ee.lineJoin = "round", "glow" === Pe.style) {
+                var Qe;
+                (0, te.A)(ee, "shadowColor", null !== (Qe = (0, Ye.f)(Pe.colour)) && void 0 !== Qe ? Qe : "black", "black"), ee.shadowBlur = Me * Re, se(le), se(le)
+              } else if ("double" === Pe.style) {
+                se(le);
+                const ee = Me + 2;
+                se(le.map((Pe => ({
+                  x: Pe.x + ee,
+                  y: Pe.y + ee,
+                  width: Pe.width - 2 * ee,
+                  height: Pe.height - 2 * ee
                 }))))
-              } else wU(TU);
-              UU.restore()
-            }(UU, iU, jU)
-          }(0, WU.i)(jU, UU);
-          for (let OU = 0; OU < gU.length; OU++) {
-            const jU = eU.effectImage(gU[OU]);
-            jU && (UU.imageSmoothingEnabled = !1, UU.drawImage(jU, 5 + fU * OU, 5, zU, zU))
+              } else se(le);
+              ee.restore()
+            }(ee, oe, Pe)
+          }(0, he.j)(Pe, ee);
+          for (let ye = 0; ye < ge.length; ye++) {
+            const Pe = Ne.effectImage(ge[ye]);
+            Pe && (ee.imageSmoothingEnabled = !1, ee.drawImage(Pe, 5 + Xe * ye, 5, He, He))
           }
         }
       }
     }
   },
-  41685: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => TU,
-      f: () => DU,
-      h: () => aU,
-      i: () => SU,
-      j: () => LU,
-      k: () => RU,
-      l: () => AU,
-      m: () => JU
+  41192: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => le,
+      f: () => Fe,
+      h: () => ue,
+      j: () => je,
+      m: () => Ze,
+      n: () => Se,
+      p: () => Re,
+      t: () => me
     });
-    var nU = eU(763),
-      FU = eU(460),
-      OU = eU(2884),
-      pU = eU(2876),
-      KU = eU(41688);
-    const TU = {
+    var Me = Ne(738),
+      qe = Ne(449),
+      ye = Ne(2849),
+      Ye = Ne(2844),
+      te = Ne(41195);
+    const le = {
         DEFAULT_FONT_SIZE: 47,
         DEFAULT_SUBTITLE_FONT_SIZE: 30,
         HORIZONTAL_PADDING: 30,
@@ -454,581 +454,581 @@ export const modules = {
         LINE_SPACING: 8,
         EFFECT_ICON_SIZE: 70
       },
-      wU = 41;
+      se = 41;
 
-    function qU(UU) {
-      return (0, OU.p)(UU.size, UU.face)
+    function Qe(ee) {
+      return (0, ye.q)(ee.size, ee.face)
     }
 
-    function uU(UU) {
-      return "object" === typeof UU && null !== UU
+    function xe(ee) {
+      return "object" === typeof ee && null !== ee
     }
 
-    function AU(UU, jU) {
-      const eU = "number" === typeof UU ? UU : "string" === typeof UU ? Number(UU.replace("px", "")) : NaN;
-      return Number.isFinite(eU) && eU > 0 ? eU : jU
+    function Re(ee, Pe) {
+      const Ne = "number" === typeof ee ? ee : "string" === typeof ee ? Number(ee.replace("px", "")) : NaN;
+      return Number.isFinite(Ne) && Ne > 0 ? Ne : Pe
     }
 
-    function lU(UU) {
-      return uU(UU) ? UU : void 0
+    function Le(ee) {
+      return xe(ee) ? ee : void 0
     }
 
-    function JU(UU) {
-      const jU = "number" === typeof UU ? nU.B[UU] : UU;
-      return "string" === typeof jU && Object.hasOwn(nU.k, jU) ? nU.k[jU] : void 0
+    function me(ee) {
+      const Pe = "number" === typeof ee ? Me.y[ee] : ee;
+      return "string" === typeof Pe && Object.hasOwn(Me.g, Pe) ? Me.g[Pe] : void 0
     }
 
-    function WU(UU, jU) {
-      return "string" === typeof UU ? UU : uU(UU) ? "string" === typeof UU.translationKey ? jU.translate(UU.translationKey, UU.params).map((UU => "string" === typeof UU ? UU : UU.icon)).join("") : "string" === typeof UU.entityName ? jU.shownPlayerName(UU.entityName) : "" : void 0 === UU || null === UU ? "" : String(UU)
+    function he(ee, Pe) {
+      return "string" === typeof ee ? ee : xe(ee) ? "string" === typeof ee.translationKey ? Pe.translate(ee.translationKey, ee.params).map((ee => "string" === typeof ee ? ee : ee.icon)).join("") : "string" === typeof ee.entityName ? Pe.shownPlayerName(ee.entityName) : "" : void 0 === ee || null === ee ? "" : String(ee)
     }
 
-    function aU(UU, jU, eU, nU) {
-      if (!Array.isArray(UU)) return [];
-      const pU = [];
-      for (const zU of UU) {
-        var KU, wU, qU, JU, aU;
-        if (uU(zU) && "chatTag" in zU) {
-          pU.push({
+    function ue(ee, Pe, Ne, Me) {
+      if (!Array.isArray(ee)) return [];
+      const Ye = [];
+      for (const He of ee) {
+        var te, se, Qe, me, ue;
+        if (xe(He) && "chatTag" in He) {
+          Ye.push({
             kind: "rank",
-            rank: zU
+            rank: He
           });
           continue
         }
-        if (uU(zU) && "icon" in zU && !("mainRGB" in zU)) {
-          const UU = lU(zU.style);
-          pU.push({
+        if (xe(He) && "icon" in He && !("mainRGB" in He)) {
+          const ee = Le(He.style);
+          Ye.push({
             kind: "icon",
-            icon: String(zU.icon),
-            size: AU(null === UU || void 0 === UU ? void 0 : UU.fontSize, TU.DEFAULT_FONT_SIZE),
-            colour: (0, FU.kc)(UU),
-            opacity: (0, OU.h)(null === UU || void 0 === UU ? void 0 : UU.opacity)
+            icon: String(He.icon),
+            size: Re(null === ee || void 0 === ee ? void 0 : ee.fontSize, le.DEFAULT_FONT_SIZE),
+            colour: (0, qe.Yb)(ee),
+            opacity: (0, ye.j)(null === ee || void 0 === ee ? void 0 : ee.opacity)
           });
           continue
         }
-        if (uU(zU) && (0, FU.Eb)(zU)) {
-          const UU = zU;
-          pU.push({
+        if (xe(He) && (0, qe.tb)(He)) {
+          const ee = He;
+          Ye.push({
             kind: "bar",
-            bar: UU,
-            ...(0, OU.y)(UU, jU)
+            bar: ee,
+            ...(0, ye.w)(ee, Pe)
           });
           continue
         }
-        let UU, fU;
-        uU(zU) && (0, FU.Bb)(zU) ? (UU = eU.keyBindingText(String(zU.action)), fU = lU(zU.style)) : uU(zU) && "str" in zU ? (UU = zU.str, fU = lU(zU.style)) : (UU = zU, fU = uU(zU) && "entityName" in zU ? {
-          color: (0, FU.kc)(lU(zU.style))
+        let ee, Xe;
+        xe(He) && (0, qe.qb)(He) ? (ee = Ne.keyBindingText(String(He.action)), Xe = Le(He.style)) : xe(He) && "str" in He ? (ee = He.str, Xe = Le(He.style)) : (ee = He, Xe = xe(He) && "entityName" in He ? {
+          color: (0, qe.Yb)(Le(He.style))
         } : void 0);
-        const tU = AU(null === (KU = fU) || void 0 === KU ? void 0 : KU.fontSize, jU),
-          HU = null !== (wU = (0, FU.kc)(fU)) && void 0 !== wU ? wU : nU,
-          DU = {
-            fontWeight: null === (qU = fU) || void 0 === qU ? void 0 : qU.fontWeight,
-            fontStyle: null === (JU = fU) || void 0 === JU ? void 0 : JU.fontStyle
+        const de = Re(null === (te = Xe) || void 0 === te ? void 0 : te.fontSize, Pe),
+          Ve = null !== (se = (0, qe.Yb)(Xe)) && void 0 !== se ? se : Me,
+          Fe = {
+            fontWeight: null === (Qe = Xe) || void 0 === Qe ? void 0 : Qe.fontWeight,
+            fontStyle: null === (me = Xe) || void 0 === me ? void 0 : me.fontStyle
           },
-          RU = (0, OU.h)(null === (aU = fU) || void 0 === aU ? void 0 : aU.opacity);
-        if (uU(UU) && "string" === typeof UU.translationKey) {
-          const jU = eU.translate(UU.translationKey, UU.params);
-          if (jU.some((UU => "string" !== typeof UU))) {
-            for (const UU of jU) pU.push("string" === typeof UU ? {
+          Se = (0, ye.j)(null === (ue = Xe) || void 0 === ue ? void 0 : ue.opacity);
+        if (xe(ee) && "string" === typeof ee.translationKey) {
+          const Pe = Ne.translate(ee.translationKey, ee.params);
+          if (Pe.some((ee => "string" !== typeof ee))) {
+            for (const ee of Pe) Ye.push("string" === typeof ee ? {
               kind: "text",
-              text: UU,
-              size: tU,
-              colour: HU,
-              face: DU,
-              opacity: RU
+              text: ee,
+              size: de,
+              colour: Ve,
+              face: Fe,
+              opacity: Se
             } : {
               kind: "icon",
-              icon: UU.icon,
-              size: tU,
-              opacity: RU
+              icon: ee.icon,
+              size: de,
+              opacity: Se
             });
             continue
           }
         }
-        pU.push({
+        Ye.push({
           kind: "text",
-          text: WU(UU, eU),
-          size: tU,
-          colour: HU,
-          face: DU,
-          opacity: RU
+          text: he(ee, Ne),
+          size: de,
+          colour: Ve,
+          face: Fe,
+          opacity: Se
         })
       }
-      return pU
+      return Ye
     }
 
-    function zU(UU) {
-      return void 0 !== UU && "rank" !== UU.kind
+    function He(ee) {
+      return void 0 !== ee && "rank" !== ee.kind
     }
 
-    function fU(UU, jU) {
-      const eU = zU(UU),
-        nU = zU(jU);
-      return void 0 === UU && !nU || !eU && void 0 === jU ? 0 : eU !== nU ? .5 * TU.HORIZONTAL_PADDING : 0
+    function Xe(ee, Pe) {
+      const Ne = He(ee),
+        Me = He(Pe);
+      return void 0 === ee && !Me || !Ne && void 0 === Pe ? 0 : Ne !== Me ? .5 * le.HORIZONTAL_PADDING : 0
     }
 
-    function tU(UU) {
-      return "bar" === UU.kind ? UU.height : "rank" === UU.kind ? TU.DEFAULT_FONT_SIZE : UU.size
+    function de(ee) {
+      return "bar" === ee.kind ? ee.height : "rank" === ee.kind ? le.DEFAULT_FONT_SIZE : ee.size
     }
 
-    function HU(UU, jU, eU) {
-      return "icon" === UU.kind ? UU.size : "bar" === UU.kind ? UU.width : "rank" === UU.kind ? UU.rank.icon === nU.o ? pU.b + TU.HORIZONTAL_PADDING : function(UU, jU) {
-        const eU = jU.rankIcon(UU.rank.icon);
-        return eU ? wU * (eU.width / eU.height) : wU
-      }(UU, eU) + TU.HORIZONTAL_PADDING : (eU.glyphsShown(UU.text), jU.font = qU(UU), jU.measureText(UU.text).width)
+    function Ve(ee, Pe, Ne) {
+      return "icon" === ee.kind ? ee.size : "bar" === ee.kind ? ee.width : "rank" === ee.kind ? ee.rank.icon === Me.k ? Ye.e + le.HORIZONTAL_PADDING : function(ee, Pe) {
+        const Ne = Pe.rankIcon(ee.rank.icon);
+        return Ne ? se * (Ne.width / Ne.height) : se
+      }(ee, Ne) + le.HORIZONTAL_PADDING : (Ne.glyphsShown(ee.text), Pe.font = Qe(ee), Pe.measureText(ee.text).width)
     }
 
-    function DU(UU, jU, eU) {
-      if (0 === UU.length) return {
+    function Fe(ee, Pe, Ne) {
+      if (0 === ee.length) return {
         width: 0,
         height: 0,
         sizes: []
       };
-      let nU = 0;
-      for (const pU of UU) nU = Math.max(nU, tU(pU));
-      const FU = [];
-      let OU = fU(void 0, UU[0]);
-      for (let pU = 0; pU < UU.length; pU++) {
-        const nU = OU;
-        OU += HU(UU[pU], jU, eU), OU += fU(UU[pU], UU[pU + 1]), FU.push({
-          x: nU,
-          width: OU - nU
+      let Me = 0;
+      for (const Ye of ee) Me = Math.max(Me, de(Ye));
+      const qe = [];
+      let ye = Xe(void 0, ee[0]);
+      for (let Ye = 0; Ye < ee.length; Ye++) {
+        const Me = ye;
+        ye += Ve(ee[Ye], Pe, Ne), ye += Xe(ee[Ye], ee[Ye + 1]), qe.push({
+          x: Me,
+          width: ye - Me
         })
       }
       return {
-        width: OU,
-        height: nU + TU.VERTICAL_PADDING,
-        sizes: FU
+        width: ye,
+        height: Me + le.VERTICAL_PADDING,
+        sizes: qe
       }
     }
 
-    function RU(UU, jU, eU, nU, FU, OU, pU) {
-      jU += fU(void 0, UU[0]);
-      for (let KU = 0; KU < UU.length; KU++) {
-        const TU = LU(UU[KU], jU, eU, nU, FU, OU, pU);
-        jU += 0 === TU ? 0 : TU + fU(UU[KU], UU[KU + 1])
+    function Se(ee, Pe, Ne, Me, qe, ye, Ye) {
+      Pe += Xe(void 0, ee[0]);
+      for (let te = 0; te < ee.length; te++) {
+        const le = Ze(ee[te], Pe, Ne, Me, qe, ye, Ye);
+        Pe += 0 === le ? 0 : le + Xe(ee[te], ee[te + 1])
       }
     }
 
-    function LU(UU, jU, eU, FU, uU, AU, lU, JU) {
-      var WU;
-      if ("icon" === UU.kind) {
-        var aU;
-        const nU = eU + TU.VERTICAL_PADDING / 2,
-          FU = null !== (aU = UU.opacity) && void 0 !== aU ? aU : 1,
-          OU = (0, KU.e)(UU.icon);
-        var zU;
-        if (OU) return cU(OU, jU, nU, UU.size, null !== (zU = UU.colour) && void 0 !== zU ? zU : "white", FU, uU), UU.size;
-        if ((0, KU.l)(UU.icon, AU.isItemName)) {
-          const eU = AU.rankIcon(UU.icon);
-          var fU;
-          if (eU) cU(eU, jU, nU, UU.size, null !== (fU = UU.colour) && void 0 !== fU ? fU : "white", FU, uU);
-          return UU.size
+    function Ze(ee, Pe, Ne, qe, xe, Re, Le, me) {
+      var he;
+      if ("icon" === ee.kind) {
+        var ue;
+        const Me = Ne + le.VERTICAL_PADDING / 2,
+          qe = null !== (ue = ee.opacity) && void 0 !== ue ? ue : 1,
+          ye = (0, te.i)(ee.icon);
+        var He;
+        if (ye) return Ke(ye, Pe, Me, ee.size, null !== (He = ee.colour) && void 0 !== He ? He : "white", qe, xe), ee.size;
+        if ((0, te.k)(ee.icon, Re.isItemName)) {
+          const Ne = Re.rankIcon(ee.icon);
+          var Xe;
+          if (Ne) Ke(Ne, Pe, Me, ee.size, null !== (Xe = ee.colour) && void 0 !== Xe ? Xe : "white", qe, xe);
+          return ee.size
         }
-        const pU = AU.iconImage(UU.icon);
-        return pU && lU.push({
-          image: pU,
-          x: jU,
-          y: nU,
-          size: UU.size,
-          opacity: FU
-        }), UU.size
+        const Ye = Re.iconImage(ee.icon);
+        return Ye && Le.push({
+          image: Ye,
+          x: Pe,
+          y: Me,
+          size: ee.size,
+          opacity: qe
+        }), ee.size
       }
-      if ("bar" === UU.kind) return (0, OU.r)(uU, UU.bar, {
-        x: jU,
-        y: eU + (FU - UU.height) / 2,
-        width: UU.width,
-        height: UU.height
-      }), UU.width;
-      if ("rank" === UU.kind) {
-        const OU = null !== JU && void 0 !== JU ? JU : HU(UU, uU, AU);
-        return function(UU, jU, eU, FU, OU, KU, TU) {
-          var qU, uU;
+      if ("bar" === ee.kind) return (0, ye.u)(xe, ee.bar, {
+        x: Pe,
+        y: Ne + (qe - ee.height) / 2,
+        width: ee.width,
+        height: ee.height
+      }), ee.width;
+      if ("rank" === ee.kind) {
+        const ye = null !== me && void 0 !== me ? me : Ve(ee, xe, Re);
+        return function(ee, Pe, Ne, qe, ye, te, le) {
+          var Qe, xe;
           const {
-            rank: AU
-          } = UU;
-          if (AU.icon === nU.o) return void(0, pU.e)(KU, jU, eU, FU, OU, ((UU, jU, eU, nU, FU, OU) => {
-            NU(KU, UU, jU, eU, nU, FU, OU)
+            rank: Re
+          } = ee;
+          if (Re.icon === Me.k) return void(0, Ye.i)(te, Pe, Ne, qe, ye, ((ee, Pe, Ne, Me, qe, ye) => {
+            ze(te, ee, Pe, Ne, Me, qe, ye)
           }));
-          KU.fillStyle = AU.mainRGB, KU.fillRect(jU, eU, FU, OU);
-          const lU = TU.rankIcon(AU.icon);
-          if (!lU) return;
-          const JU = wU / lU.height,
-            WU = jU + (FU - lU.width * JU) / 2,
-            aU = eU + (OU - wU) / 2;
-          NU(KU, new Path2D(lU.path), WU, aU, JU, (null === (qU = AU.nameTag) || void 0 === qU ? void 0 : qU.iconRGB) || "white", (null === (uU = AU.nameTag) || void 0 === uU ? void 0 : uU.iconShadowRGB) || "black")
-        }(UU, jU, eU, OU, FU, uU, AU), OU
+          te.fillStyle = Re.mainRGB, te.fillRect(Pe, Ne, qe, ye);
+          const Le = le.rankIcon(Re.icon);
+          if (!Le) return;
+          const me = se / Le.height,
+            he = Pe + (qe - Le.width * me) / 2,
+            ue = Ne + (ye - se) / 2;
+          ze(te, new Path2D(Le.path), he, ue, me, (null === (Qe = Re.nameTag) || void 0 === Qe ? void 0 : Qe.iconRGB) || "white", (null === (xe = Re.nameTag) || void 0 === xe ? void 0 : xe.iconShadowRGB) || "black")
+        }(ee, Pe, Ne, ye, qe, xe, Re), ye
       }
-      if (0 === UU.text.length) return 0;
-      const tU = qU(UU);
-      uU.font = tU;
-      const DU = null !== JU && void 0 !== JU ? JU : uU.measureText(UU.text).width;
-      return (0, OU.C)(uU, null !== (WU = UU.opacity) && void 0 !== WU ? WU : 1, (() => {
-        var nU;
-        ! function(UU, jU, eU, nU, FU, OU) {
-          const pU = TU.TEXT_SHADOW_WIDTH;
-          OU.font = nU, OU.fillStyle = "black";
-          for (const KU of [-1, 1])
-            for (const nU of [-1, 1]) OU.fillText(UU, jU + pU * KU, eU + pU * nU);
-          OU.fillStyle = FU, OU.fillText(UU, jU, eU)
-        }(UU.text, jU, eU + FU - TU.VERTICAL_PADDING + 5, tU, null !== (nU = UU.colour) && void 0 !== nU ? nU : "white", uU)
-      })), DU
+      if (0 === ee.text.length) return 0;
+      const de = Qe(ee);
+      xe.font = de;
+      const Fe = null !== me && void 0 !== me ? me : xe.measureText(ee.text).width;
+      return (0, ye.D)(xe, null !== (he = ee.opacity) && void 0 !== he ? he : 1, (() => {
+        var Me;
+        ! function(ee, Pe, Ne, Me, qe, ye) {
+          const Ye = le.TEXT_SHADOW_WIDTH;
+          ye.font = Me, ye.fillStyle = "black";
+          for (const te of [-1, 1])
+            for (const Me of [-1, 1]) ye.fillText(ee, Pe + Ye * te, Ne + Ye * Me);
+          ye.fillStyle = qe, ye.fillText(ee, Pe, Ne)
+        }(ee.text, Pe, Ne + qe - le.VERTICAL_PADDING + 5, de, null !== (Me = ee.colour) && void 0 !== Me ? Me : "white", xe)
+      })), Fe
     }
 
-    function SU(UU, jU) {
+    function je(ee, Pe) {
       for (const {
-          image: eU,
-          x: nU,
-          y: FU,
-          size: pU,
-          opacity: KU
+          image: Ne,
+          x: Me,
+          y: qe,
+          size: Ye,
+          opacity: te
         }
-        of UU) jU.imageSmoothingEnabled = !1, (0, OU.C)(jU, KU, (() => {
-        jU.drawImage(eU, nU, FU, pU, pU)
+        of ee) Pe.imageSmoothingEnabled = !1, (0, ye.D)(Pe, te, (() => {
+        Pe.drawImage(Ne, Me, qe, Ye, Ye)
       }))
     }
 
-    function cU(UU, jU, eU, nU, FU, pU, KU) {
-      const TU = nU / Math.max(UU.width, UU.height);
-      (0, OU.C)(KU, pU, (() => {
-        NU(KU, new Path2D(UU.path), jU + (nU - UU.width * TU) / 2, eU + (nU - UU.height * TU) / 2, TU, FU, "black")
+    function Ke(ee, Pe, Ne, Me, qe, Ye, te) {
+      const le = Me / Math.max(ee.width, ee.height);
+      (0, ye.D)(te, Ye, (() => {
+        ze(te, new Path2D(ee.path), Pe + (Me - ee.width * le) / 2, Ne + (Me - ee.height * le) / 2, le, qe, "black")
       }))
     }
 
-    function NU(UU, jU, eU, nU, FU, OU, pU) {
-      const KU = TU.TEXT_SHADOW_WIDTH;
-      for (const TU of [-1, 1])
-        for (const OU of [-1, 1]) XU(UU, jU, eU + KU * TU, nU + KU * OU, FU, pU);
-      XU(UU, jU, eU, nU, FU, OU)
+    function ze(ee, Pe, Ne, Me, qe, ye, Ye) {
+      const te = le.TEXT_SHADOW_WIDTH;
+      for (const le of [-1, 1])
+        for (const ye of [-1, 1]) We(ee, Pe, Ne + te * le, Me + te * ye, qe, Ye);
+      We(ee, Pe, Ne, Me, qe, ye)
     }
 
-    function XU(UU, jU, eU, nU, FU, OU) {
-      UU.save(), UU.translate(eU, nU), UU.scale(FU, FU), UU.fillStyle = OU, UU.fill(jU), UU.restore()
+    function We(ee, Pe, Ne, Me, qe, ye) {
+      ee.save(), ee.translate(Ne, Me), ee.scale(qe, qe), ee.fillStyle = ye, ee.fill(Pe), ee.restore()
     }
   },
-  41756: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => jj,
-      g: () => Kj,
-      h: () => xU,
-      l: () => PU,
-      p: () => dU,
-      r: () => Uj,
-      t: () => qj,
-      v: () => vU,
-      y: () => bU
+  41278: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => PP,
+      f: () => tP,
+      h: () => Oe,
+      k: () => ae,
+      l: () => be,
+      o: () => eP,
+      p: () => QP,
+      q: () => ce,
+      r: () => Ie
     });
-    var nU = eU(8010),
-      FU = eU(9933),
-      OU = eU(39407),
-      pU = eU(6426),
-      KU = eU(6417),
-      TU = eU(1906),
-      wU = eU(41676),
-      qU = eU(113),
-      uU = eU(1600),
-      AU = eU(41710),
-      lU = eU(41762),
-      JU = eU(474),
-      WU = eU(41764);
-    const aU = "Jetbrains Mono",
-      zU = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
-      fU = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
+    var Me = Ne(7881),
+      qe = Ne(9722),
+      ye = Ne(38923),
+      Ye = Ne(6316),
+      te = Ne(6314),
+      le = Ne(1886),
+      se = Ne(41183),
+      Qe = Ne(99),
+      xe = Ne(1600),
+      Re = Ne(41220),
+      Le = Ne(41280),
+      me = Ne(459),
+      he = Ne(41282);
+    const ue = "Jetbrains Mono",
+      He = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
+      Xe = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
 
-    function tU(UU) {
-      return UU.split(",").map((UU => {
-        const [jU, eU = jU] = UU.slice(2).split("-");
-        return [parseInt(jU, 16), parseInt(eU, 16)]
+    function de(ee) {
+      return ee.split(",").map((ee => {
+        const [Pe, Ne = Pe] = ee.slice(2).split("-");
+        return [parseInt(Pe, 16), parseInt(Ne, 16)]
       }))
     }
-    const HU = {
-        latin: tU(zU),
-        rest: tU(fU)
+    const Ve = {
+        latin: de(He),
+        rest: de(Xe)
       },
-      DU = new RegExp(`[${HU.rest.map((UU=>{let[jU,eU]=UU;return`\\u{${jU.toString(16)}}-\\u{${eU.toString(16)}}`})).join("")}]`, "u");
+      Fe = new RegExp(`[${Ve.rest.map((ee=>{let[Pe,Ne]=ee;return`\\u{${Pe.toString(16)}}-\\u{${Ne.toString(16)}}`})).join("")}]`, "u");
 
-    function RU(UU) {
-      return jU => {
-        console.warn(`[bloxd-wasm-client] the text font's ${UU} file did not load`, jU)
+    function Se(ee) {
+      return Pe => {
+        console.warn(`[bloxd-wasm-client] the text font's ${ee} file did not load`, Pe)
       }
     }
-    const LU = ["latin", "rest"];
-    const SU = new Set,
-      cU = new Set;
-    let NU = !1;
-    var XU = eU(41789),
-      oU = eU(12250),
-      EU = eU(11647),
-      BU = eU(11822),
-      ZU = eU(11958),
-      rU = eU(12099),
-      YU = eU(12112),
-      IU = eU(12125),
-      GU = eU(41688);
-    const hU = {
-        youtube: oU.f,
-        "person-military-pointing": EU.f,
-        sparkle: BU.e,
-        user: ZU.e,
-        wifi: rU.faWifi,
-        wrench: YU.f,
-        zap: IU.h,
-        ...AU.c
+    const Ze = ["latin", "rest"];
+    const je = new Set,
+      Ke = new Set;
+    let ze = !1;
+    var We = Ne(41297),
+      ke = Ne(12094),
+      De = Ne(11457),
+      Je = Ne(11619),
+      ve = Ne(11778),
+      pe = Ne(11915),
+      Ae = Ne(11925),
+      ne = Ne(11947),
+      Ue = Ne(41195);
+    const we = {
+        youtube: ke.g,
+        "person-military-pointing": De.e,
+        sparkle: Je.h,
+        user: ve.e,
+        wifi: pe.faWifi,
+        wrench: Ae.e,
+        zap: ne.g,
+        ...Re.e
       },
-      VU = new Map(Object.entries(hU).map((UU => {
-        let [jU, eU] = UU;
-        return [jU, (0, GU.d)(eU)]
+      Ee = new Map(Object.entries(we).map((ee => {
+        let [Pe, Ne] = ee;
+        return [Pe, (0, Ue.e)(Ne)]
       })));
-    let yU = !1;
-    const iU = new Set;
-    const gU = 397,
-      QU = 1,
-      CU = {
-        translate: UU => [UU],
-        keyBindingText: UU => UU,
+    let Te = !1;
+    const oe = new Set;
+    const ge = 397,
+      Ge = 1,
+      re = {
+        translate: ee => [ee],
+        keyBindingText: ee => ee,
         socialBadge: () => null,
         hiddenNames: {},
         loadsFontRest: !1
       };
-    let mU = null,
-      kU = 0,
-      sU = "none";
+    let Be = null,
+      Ce = 0,
+      fe = "none";
 
-    function bU() {
-      return kU
+    function Ie() {
+      return Ce
     }
-    const MU = new Set;
+    const ie = new Set;
 
-    function xU(UU) {
-      return MU.add(UU), () => {
-        MU.delete(UU)
+    function Oe(ee) {
+      return ie.add(ee), () => {
+        ie.delete(ee)
       }
     }
 
-    function vU() {
-      kU++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? (SU.clear(), cU.clear(), NU = !1, sU = "all") : "none" === sU && (sU = "notBoards");
-      for (const UU of MU) UU()
-    }(0, AU.n)((() => {
-      vU(!1)
-    })), (0, TU.r)((() => {
+    function ce() {
+      Ce++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? (je.clear(), Ke.clear(), ze = !1, fe = "all") : "none" === fe && (fe = "notBoards");
+      for (const ee of ie) ee()
+    }(0, Re.n)((() => {
+      ce(!1)
+    })), (0, le.q)((() => {
       (function() {
-        const UU = yU;
-        return yU = !1, UU
-      })() && vU(!1)
+        const ee = Te;
+        return Te = !1, ee
+      })() && ce(!1)
     }));
-    const PU = new class {
-      constructor(UU) {
-        this.loaded = UU, this.latin = null, this.landed = new Set, this.rest = null, this.restWanted = !1
+    const ae = new class {
+      constructor(ee) {
+        this.loaded = ee, this.latin = null, this.landed = new Set, this.rest = null, this.restWanted = !1
       }
       load() {
         if (null === this.latin) {
-          this.latin = new FontFace(aU, `url(${(0,WU.e)()}) format("woff2")`, {
-            unicodeRange: zU
-          }).load().then((UU => {
-            document.fonts.add(UU), this.land("latin")
-          }), RU("Latin"));
-          const UU = new FontFace(aU, `url(${(0,WU.f)()}) format("woff2")`, {
-            unicodeRange: fU,
+          this.latin = new FontFace(ue, `url(${(0,he.e)()}) format("woff2")`, {
+            unicodeRange: He
+          }).load().then((ee => {
+            document.fonts.add(ee), this.land("latin")
+          }), Se("Latin"));
+          const ee = new FontFace(ue, `url(${(0,he.f)()}) format("woff2")`, {
+            unicodeRange: Xe,
             display: "swap"
           });
-          document.fonts.add(UU), UU.loaded.then((() => {
+          document.fonts.add(ee), ee.loaded.then((() => {
             this.land("rest")
-          }), RU("rest")), this.rest = UU, this.restWanted && UU.load()
+          }), Se("rest")), this.rest = ee, this.restWanted && ee.load()
         }
         return this.latin
       }
-      land(UU) {
-        this.landed.add(UU), this.loaded(UU)
+      land(ee) {
+        this.landed.add(ee), this.loaded(ee)
       }
-      drawsWithout(UU, jU) {
-        return !this.landed.has(UU) && ("latin" === UU || DU.test(jU) || jU.includes("\\u"))
+      drawsWithout(ee, Pe) {
+        return !this.landed.has(ee) && ("latin" === ee || Fe.test(Pe) || Pe.includes("\\u"))
       }
       loadRest() {
-        var UU;
-        this.restWanted || (this.restWanted = !0, null === (UU = this.rest) || void 0 === UU || UU.load())
+        var ee;
+        this.restWanted || (this.restWanted = !0, null === (ee = this.rest) || void 0 === ee || ee.load())
       }
-      async untilLoadedFor(UU) {
-        await this.load(), this.loadFor(UU), await document.fonts.load(`16px '${aU}'`, UU).catch((jU => {
-          console.warn("[bloxd-wasm-client] the text font did not load for", UU, jU)
+      async untilLoadedFor(ee) {
+        await this.load(), this.loadFor(ee), await document.fonts.load(`16px '${ue}'`, ee).catch((Pe => {
+          console.warn("[bloxd-wasm-client] the text font did not load for", ee, Pe)
         }))
       }
-      loadFor(UU) {
-        !this.restWanted && DU.test(UU) && this.loadRest()
+      loadFor(ee) {
+        !this.restWanted && Fe.test(ee) && this.loadRest()
       }
-    }((UU => {
-      vU(function(UU) {
-        return SU.has(UU)
-      }(UU))
+    }((ee => {
+      ce(function(ee) {
+        return je.has(ee)
+      }(ee))
     }));
 
-    function dU(UU) {
-      Object.assign(CU, UU), CU.loadsFontRest && PU.loadRest(), vU(!1)
+    function be(ee) {
+      Object.assign(re, ee), re.loadsFontRest && ae.loadRest(), ce(!1)
     }
 
-    function Uj(UU) {
-      if (UU === mU) return;
-      const jU = mU;
-      mU = UU,
-        function(UU) {
-          if (NU) return !0;
-          const jU = UU.flatMap((UU => null === UU ? [] : [(0, JU.nc)(UU)]));
-          for (const eU of cU)
-            for (const UU of jU)
-              if (eU.includes(UU)) return !0;
+    function eP(ee) {
+      if (ee === Be) return;
+      const Pe = Be;
+      Be = ee,
+        function(ee) {
+          if (ze) return !0;
+          const Pe = ee.flatMap((ee => null === ee ? [] : [(0, me.gc)(ee)]));
+          for (const Ne of Ke)
+            for (const ee of Pe)
+              if (Ne.includes(ee)) return !0;
           return !1
-        }([jU, UU]) && vU()
+        }([Pe, ee]) && ce()
     }
 
-    function jj(UU) {
-      if ("none" === sU || null === UU) return;
-      UU(gU, "all" === sU ? 0 : QU, new Uint8Array(0)) && (sU = "none")
+    function PP(ee) {
+      if ("none" === fe || null === ee) return;
+      ee(ge, "all" === fe ? 0 : Ge, new Uint8Array(0)) && (fe = "none")
     }
-    const ej = new Map,
-      nj = new Map;
+    const NP = new Map,
+      MP = new Map;
 
-    function Fj(UU, jU, eU) {
-      var nU;
-      const FU = eU ? `${UU}#${eU.join(",")}` : UU,
-        OU = ej.get(FU);
-      if (OU) return OU.image;
-      const pU = {
-        image: null !== (nU = nj.get(FU)) && void 0 !== nU ? nU : null
+    function qP(ee, Pe, Ne) {
+      var Me;
+      const qe = Ne ? `${ee}#${Ne.join(",")}` : ee,
+        ye = NP.get(qe);
+      if (ye) return ye.image;
+      const Ye = {
+        image: null !== (Me = MP.get(qe)) && void 0 !== Me ? Me : null
       };
-      return ej.set(FU, pU), jU().then((async UU => {
-        if (null === UU) return null;
-        const jU = new Image;
-        jU.crossOrigin = "anonymous", jU.src = UU, await jU.decode();
-        const nU = await createImageBitmap(jU);
-        if (!eU) return nU;
+      return NP.set(qe, Ye), Pe().then((async ee => {
+        if (null === ee) return null;
+        const Pe = new Image;
+        Pe.crossOrigin = "anonymous", Pe.src = ee, await Pe.decode();
+        const Me = await createImageBitmap(Pe);
+        if (!Ne) return Me;
         try {
-          return function(UU, jU) {
-            let [eU, nU, FU] = jU;
-            const OU = (0, wU.g)(UU.width, UU.height),
+          return function(ee, Pe) {
+            let [Ne, Me, qe] = Pe;
+            const ye = (0, se.h)(ee.width, ee.height),
               {
-                canvas: pU
-              } = OU;
-            return OU.drawImage(UU, 0, 0), OU.globalCompositeOperation = "multiply", OU.fillStyle = `rgb(${eU}, ${nU}, ${FU})`, OU.fillRect(0, 0, pU.width, pU.height), OU.globalCompositeOperation = "destination-in", OU.drawImage(UU, 0, 0), pU
-          }(nU, eU)
+                canvas: Ye
+              } = ye;
+            return ye.drawImage(ee, 0, 0), ye.globalCompositeOperation = "multiply", ye.fillStyle = `rgb(${Ne}, ${Me}, ${qe})`, ye.fillRect(0, 0, Ye.width, Ye.height), ye.globalCompositeOperation = "destination-in", ye.drawImage(ee, 0, 0), Ye
+          }(Me, Ne)
         } finally {
-          nU.close()
+          Me.close()
         }
-      })).then((UU => {
-        ej.get(FU) === pU && nj.delete(FU), UU !== pU.image && (pU.image = UU, vU(!1))
-      }), (jU => {
-        console.warn(`[bloxd-wasm-client] text icon ${UU} did not load`, jU), ej.get(FU) === pU && (ej.delete(FU), nj.delete(FU), null !== pU.image && vU(!1))
-      })), pU.image
-    }(0, lU.e)((() => {
-      nj.clear();
-      for (const [UU, {
-          image: jU
-        }] of ej) null !== jU && nj.set(UU, jU);
-      ej.clear(), vU(!1)
+      })).then((ee => {
+        NP.get(qe) === Ye && MP.delete(qe), ee !== Ye.image && (Ye.image = ee, ce(!1))
+      }), (Pe => {
+        console.warn(`[bloxd-wasm-client] text icon ${ee} did not load`, Pe), NP.get(qe) === Ye && (NP.delete(qe), MP.delete(qe), null !== Ye.image && ce(!1))
+      })), Ye.image
+    }(0, Le.e)((() => {
+      MP.clear();
+      for (const [ee, {
+          image: Pe
+        }] of NP) null !== Pe && MP.set(ee, Pe);
+      NP.clear(), ce(!1)
     }));
-    const Oj = new Set(nU.c),
-      pj = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
+    const yP = new Set(Me.b),
+      YP = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
 
-    function Kj() {
-      (0, XU.g)().catch((() => {}))
+    function tP() {
+      (0, We.h)().catch((() => {}))
     }
 
-    function Tj(UU) {
-      return Oj.has(UU) ? Fj(`icon:${UU}`, (async () => {
-        var jU, eU;
-        return null !== (jU = null === (eU = (0, lU.j)()) || void 0 === eU ? void 0 : eU.textureUrl(UU)) && void 0 !== jU ? jU : (await (0, XU.e)()).ingameIconUrl(UU)
+    function lP(ee) {
+      return yP.has(ee) ? qP(`icon:${ee}`, (async () => {
+        var Pe, Ne;
+        return null !== (Pe = null === (Ne = (0, Le.l)()) || void 0 === Ne ? void 0 : Ne.textureUrl(ee)) && void 0 !== Pe ? Pe : (await (0, We.d)()).ingameIconUrl(ee)
       })) : null
     }
-    let wj = "unasked";
-    const qj = {
+    let sP = "unasked";
+    const QP = {
       get canSeeRealPlayerNames() {
-        return qU.featureFlags.canSeeRealPlayerNames
+        return Qe.featureFlags.canSeeRealPlayerNames
       },
       get canSeePlayerWrittenText() {
-        return qU.featureFlags.canSeePlayerWrittenText
+        return Qe.featureFlags.canSeePlayerWrittenText
       },
       get localPlayerDbId() {
-        return mU
+        return Be
       },
-      shownPlayerName: UU => (0, uU.d)(UU, CU.hiddenNames),
-      translate: (UU, jU) => {
-        const eU = "object" === typeof jU && null !== jU ? jU : void 0;
-        return CU.translate(UU, (0, uU.f)(eU, CU.hiddenNames))
+      shownPlayerName: ee => (0, xe.g)(ee, re.hiddenNames),
+      translate: (ee, Pe) => {
+        const Ne = "object" === typeof Pe && null !== Pe ? Pe : void 0;
+        return re.translate(ee, (0, xe.i)(Ne, re.hiddenNames))
       },
-      keyBindingText: UU => CU.keyBindingText(UU),
-      socialBadge: UU => CU.socialBadge(UU, CU.hiddenNames),
-      iconImage: function(UU) {
-        if (Oj.has(UU)) return Tj(UU);
-        if ("unasked" === wj && (wj = "loading", (0, KU.e)().then((() => {
-            wj = "in", vU(!1)
-          }), (UU => {
-            wj = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", UU)
-          }))), "in" !== wj) return null;
-        const jU = (0, pU.d)(UU),
-          eU = void 0 === jU ? void 0 : (0, OU.itemTypeNameOf)(jU);
-        if ("Gun" === eU) return null;
-        const nU = (0, KU.b)(UU),
-          TU = void 0 !== eU && pj.has(eU);
-        if (TU && void 0 === nU) return null;
-        const wU = void 0 !== jU && "GrayscaleArmour" === (0, OU.itemTypeOf)(jU) || Object.hasOwn(FU.d, UU),
-          qU = null !== nU && void 0 !== nU ? nU : UU;
-        return Fj(TU ? `block:${qU}` : `item:${qU}`, (async () => {
-          var UU, jU;
-          const eU = (0, lU.j)(),
-            nU = await (0, XU.g)();
-          return null !== (UU = null !== (jU = null === eU || void 0 === eU ? void 0 : eU.textureUrl(qU)) && void 0 !== jU ? jU : nU.itemSpriteUrl(qU)) && void 0 !== UU ? UU : TU ? null : nU.notFoundUrl()
-        }), wU ? (0, FU.e)(UU) : void 0)
+      keyBindingText: ee => re.keyBindingText(ee),
+      socialBadge: ee => re.socialBadge(ee, re.hiddenNames),
+      iconImage: function(ee) {
+        if (yP.has(ee)) return lP(ee);
+        if ("unasked" === sP && (sP = "loading", (0, te.d)().then((() => {
+            sP = "in", ce(!1)
+          }), (ee => {
+            sP = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", ee)
+          }))), "in" !== sP) return null;
+        const Pe = (0, Ye.c)(ee),
+          Ne = void 0 === Pe ? void 0 : (0, ye.itemTypeNameOf)(Pe);
+        if ("Gun" === Ne) return null;
+        const Me = (0, te.b)(ee),
+          le = void 0 !== Ne && YP.has(Ne);
+        if (le && void 0 === Me) return null;
+        const se = void 0 !== Pe && "GrayscaleArmour" === (0, ye.itemTypeOf)(Pe) || Object.hasOwn(qe.c, ee),
+          Qe = null !== Me && void 0 !== Me ? Me : ee;
+        return qP(le ? `block:${Qe}` : `item:${Qe}`, (async () => {
+          var ee, Pe;
+          const Ne = (0, Le.l)(),
+            Me = await (0, We.h)();
+          return null !== (ee = null !== (Pe = null === Ne || void 0 === Ne ? void 0 : Ne.textureUrl(Qe)) && void 0 !== Pe ? Pe : Me.itemSpriteUrl(Qe)) && void 0 !== ee ? ee : le ? null : Me.notFoundUrl()
+        }), se ? (0, qe.g)(ee) : void 0)
       },
-      effectImage: Tj,
-      rankIcon: function(UU) {
-        const jU = VU.get(UU);
-        if (jU) return jU;
-        const eU = (0, GU.o)(UU);
-        return eU ? (VU.set(UU, eU), eU) : ((0, GU.h)() ? iU.has(UU) || (iU.add(UU), console.warn(`[bloxd-wasm-client] unknown rank icon "${UU}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : yU = !0, null)
+      effectImage: lP,
+      rankIcon: function(ee) {
+        const Pe = Ee.get(ee);
+        if (Pe) return Pe;
+        const Ne = (0, Ue.n)(ee);
+        return Ne ? (Ee.set(ee, Ne), Ne) : ((0, Ue.j)() ? oe.has(ee) || (oe.add(ee), console.warn(`[bloxd-wasm-client] unknown rank icon "${ee}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : Te = !0, null)
       },
-      isItemName: UU => void 0 !== (0, pU.d)(UU),
-      glyphsShown: UU => {
-        PU.loadFor(UU)
+      isItemName: ee => void 0 !== (0, Ye.c)(ee),
+      glyphsShown: ee => {
+        ae.loadFor(ee)
       },
-      boardDrawn: (UU, jU) => {
-        ! function(UU, jU, eU) {
-          for (const nU of LU) eU.drawsWithout(nU, UU) && SU.add(nU);
-          !jU || NU || cU.has(UU) || (cU.add(UU), cU.size > 64 && (cU.clear(), NU = !0))
-        }(UU, jU, PU)
+      boardDrawn: (ee, Pe) => {
+        ! function(ee, Pe, Ne) {
+          for (const Me of Ze) Ne.drawsWithout(Me, ee) && je.add(Me);
+          !Pe || ze || Ke.has(ee) || (Ke.add(ee), Ke.size > 64 && (Ke.clear(), ze = !0))
+        }(ee, Pe, ae)
       }
     }
   },
-  41764: (UU, jU, eU) => {
-    function nU() {
-      return eU(41773)
+  41282: (ee, Pe, Ne) => {
+    function Me() {
+      return Ne(41290)
     }
 
-    function FU() {
-      return eU(41780)
+    function qe() {
+      return Ne(41292)
     }
 
-    function OU(UU) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(UU)
+    function ye(ee) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(ee)
     }
-    eU.d(jU, {
-      d: () => OU,
-      e: () => nU,
-      f: () => FU
+    Ne.d(Pe, {
+      b: () => ye,
+      e: () => Me,
+      f: () => qe
     })
   },
-  9933: (UU, jU, eU) => {
-    function nU(UU) {
-      let jU = OU[UU];
-      const eU = UU.split(" ");
-      if (eU.splice(eU.length - 2, 2), eU.length > 0) {
-        const UU = eU.join(" "),
-          nU = FU[UU];
-        nU && (jU = nU)
+  9722: (ee, Pe, Ne) => {
+    function Me(ee) {
+      let Pe = ye[ee];
+      const Ne = ee.split(" ");
+      if (Ne.splice(Ne.length - 2, 2), Ne.length > 0) {
+        const ee = Ne.join(" "),
+          Me = qe[ee];
+        Me && (Pe = Me)
       }
-      return jU
+      return Pe
     }
-    eU.d(jU, {
-      d: () => OU,
-      e: () => nU
+    Ne.d(Pe, {
+      c: () => ye,
+      g: () => Me
     });
-    const FU = {
+    const qe = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -1046,7 +1046,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      OU = {
+      ye = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -1054,46 +1054,46 @@ export const modules = {
         "Wood Gauntlets": [163, 120, 69]
       }
   },
-  41697: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => FU,
-      e: () => WU,
-      i: () => JU,
-      j: () => uU
+  41202: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => qe,
+      g: () => he,
+      k: () => me,
+      n: () => xe
     });
-    var nU = eU(39538);
-    const FU = !1,
-      OU = 12e3,
-      pU = 101,
-      KU = nU.d,
-      TU = (() => {
-        const UU = (OU / 1e3) ** (1 / (pU - 2)),
-          jU = 1e3 / KU,
-          eU = [0, 0];
-        for (let nU = 2; nU <= pU; nU++) eU.push(eU[nU - 1] + Math.round(jU * UU ** (nU - 2)) * KU);
-        return eU
+    var Me = Ne(39051);
+    const qe = !1,
+      ye = 12e3,
+      Ye = 101,
+      te = Me.c,
+      le = (() => {
+        const ee = (ye / 1e3) ** (1 / (Ye - 2)),
+          Pe = 1e3 / te,
+          Ne = [0, 0];
+        for (let Me = 2; Me <= Ye; Me++) Ne.push(Ne[Me - 1] + Math.round(Pe * ee ** (Me - 2)) * te);
+        return Ne
       })();
 
-    function wU(UU) {
-      return UU < pU ? TU[UU + 1] - TU[UU] : OU
+    function se(ee) {
+      return ee < Ye ? le[ee + 1] - le[ee] : ye
     }
 
-    function qU(UU) {
-      return UU <= pU ? TU[Math.max(UU, 1)] : TU[pU] + (UU - pU) * OU
+    function Qe(ee) {
+      return ee <= Ye ? le[Math.max(ee, 1)] : le[Ye] + (ee - Ye) * ye
     }
 
-    function uU(UU) {
-      let jU;
-      if (UU >= TU[pU]) jU = pU + Math.floor((UU - TU[pU]) / OU);
+    function xe(ee) {
+      let Pe;
+      if (ee >= le[Ye]) Pe = Ye + Math.floor((ee - le[Ye]) / ye);
       else
-        for (jU = 1; TU[jU + 1] <= UU;) jU++;
+        for (Pe = 1; le[Pe + 1] <= ee;) Pe++;
       return {
-        level: jU,
-        xpIntoLevel: UU - qU(jU),
-        xpForNextLevel: wU(jU)
+        level: Pe,
+        xpIntoLevel: ee - Qe(Pe),
+        xpForNextLevel: se(Pe)
       }
     }
-    const AU = [
+    const Re = [
         ["plain", 1],
         ["bronze", 10],
         ["silver", 20],
@@ -1103,7 +1103,7 @@ export const modules = {
         ["amethyst", 80],
         ["ruby", 100]
       ],
-      lU = {
+      Le = {
         plain: "#959eab",
         bronze: "#e3965a",
         silver: "#aac6ea",
@@ -1114,43 +1114,43 @@ export const modules = {
         ruby: "#ff6b81"
       };
 
-    function JU(UU) {
-      return lU[function(UU) {
-        var jU;
-        return (null !== (jU = AU.findLast((jU => {
-          let [, eU] = jU;
-          return UU >= eU
-        }))) && void 0 !== jU ? jU : AU[0])[0]
-      }(UU)]
+    function me(ee) {
+      return Le[function(ee) {
+        var Pe;
+        return (null !== (Pe = Re.findLast((Pe => {
+          let [, Ne] = Pe;
+          return ee >= Ne
+        }))) && void 0 !== Pe ? Pe : Re[0])[0]
+      }(ee)]
     }
-    const WU = "trophy"
+    const he = "trophy"
   },
-  9931: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => nU,
-      e: () => FU
+  9714: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Me,
+      h: () => qe
     });
-    const nU = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "minus", "minus-square", "mitten", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
-      FU = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "minus", "mitten", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wifi", "wrench", "x", "xmark"]
+    const Me = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "minus", "minus-square", "mitten", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
+      qe = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "minus", "mitten", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wifi", "wrench", "x", "xmark"]
   },
-  39538: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => nU
+  39051: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Me
     });
-    const nU = 10
+    const Me = 10
   },
-  8010: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => nU
+  7881: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Me
     });
-    const nU = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
+    const Me = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
   },
-  41773: (UU, jU, eU) => {
-    UU.exports = eU.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  41290: (ee, Pe, Ne) => {
+    ee.exports = Ne.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
   },
-  41780: (UU, jU, eU) => {
-    UU.exports = eU.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
+  41292: (ee, Pe, Ne) => {
+    ee.exports = Ne.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

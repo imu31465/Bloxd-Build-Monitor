@@ -1,743 +1,743 @@
 export const id = 280;
 export const ids = [278, 280];
 export const modules = {
-  42120: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      openTeamRace: () => tj,
-      showTeamRaceResult: () => Hj
+  41695: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      openTeamRace: () => dP,
+      showTeamRaceResult: () => VP
     });
-    eU(4745), eU(39565), eU(39567);
-    var nU = eU(1406),
-      FU = eU.n(nU),
-      OU = eU(70),
-      pU = eU(1527),
-      KU = eU(1853),
-      TU = eU(38931),
-      wU = eU(4193),
-      qU = eU(1899),
-      uU = eU(3319),
-      AU = eU(1979),
-      lU = (eU(5305), eU(2776)),
-      JU = eU(4040),
-      WU = eU(4929),
-      aU = eU(3039),
-      zU = eU(2098),
-      fU = eU(5088),
-      tU = eU(5228),
-      HU = eU(4297),
-      DU = eU(4090),
-      RU = eU(39542),
-      LU = eU(3321),
-      SU = eU(4691),
-      cU = eU(1988),
-      NU = eU(7296),
-      XU = eU(1435);
+    Ne(4672), Ne(39082), Ne(39089);
+    var Me = Ne(1373),
+      qe = Ne.n(Me),
+      ye = Ne(64),
+      Ye = Ne(1535),
+      te = Ne(1834),
+      le = Ne(38478),
+      se = Ne(4123),
+      Qe = Ne(1874),
+      xe = Ne(3235),
+      Re = Ne(1974),
+      Le = (Ne(5214), Ne(2742)),
+      me = Ne(3988),
+      he = Ne(4857),
+      ue = Ne(3005),
+      He = Ne(2080),
+      Xe = Ne(4996),
+      de = Ne(5111),
+      Ve = Ne(4217),
+      Fe = Ne(4036),
+      Se = Ne(39058),
+      Ze = Ne(3237),
+      je = Ne(4609),
+      Ke = Ne(1986),
+      ze = Ne(7197),
+      We = Ne(1411);
 
-    function oU(UU, jU) {
-      return UU(`teamRace:team_${jU}`)
+    function ke(ee, Pe) {
+      return ee(`teamRace:team_${Pe}`)
     }
 
-    function EU(UU) {
-      return `TeamRaceTeam-${UU}`
+    function De(ee) {
+      return `TeamRaceTeam-${ee}`
     }
 
-    function BU(UU) {
+    function Je(ee) {
       let {
-        team: jU
-      } = UU;
+        team: Pe
+      } = ee;
       const {
-        t: eU
-      } = (0, pU.P)();
-      return (0, XU.jsxs)("span", {
-        className: FU()("TeamRaceTeamName", EU(jU)),
-        children: [(0, XU.jsx)(NU.d, {
-          team: jU
-        }), " ", oU(eU, jU)]
+        t: Ne
+      } = (0, Ye.D)();
+      return (0, We.jsxs)("span", {
+        className: qe()("TeamRaceTeamName", De(Pe)),
+        children: [(0, We.jsx)(ze.e, {
+          team: Pe
+        }), " ", ke(Ne, Pe)]
       })
     }
 
-    function ZU(UU) {
-      const [jU, eU] = UU.teams, nU = jU.superGems + eU.superGems;
-      if (nU <= 0 || jU.superGems === eU.superGems) return [50, 50];
-      const FU = jU.superGems > eU.superGems,
-        [OU, pU] = FU ? [jU.superGems, eU.superGems] : [eU.superGems, jU.superGems],
-        KU = pU > 0 ? Math.min(Math.ceil(100 * OU / nU), 99) : 100;
-      return FU ? [KU, 100 - KU] : [100 - KU, KU]
+    function ve(ee) {
+      const [Pe, Ne] = ee.teams, Me = Pe.superGems + Ne.superGems;
+      if (Me <= 0 || Pe.superGems === Ne.superGems) return [50, 50];
+      const qe = Pe.superGems > Ne.superGems,
+        [ye, Ye] = qe ? [Pe.superGems, Ne.superGems] : [Ne.superGems, Pe.superGems],
+        te = Ye > 0 ? Math.min(Math.ceil(100 * ye / Me), 99) : 100;
+      return qe ? [te, 100 - te] : [100 - te, te]
     }
 
-    function rU(UU) {
+    function pe(ee) {
       let {
-        race: jU
-      } = UU;
+        race: Pe
+      } = ee;
       const {
-        t: eU
-      } = (0, pU.P)(), [nU, KU] = jU.teams, TU = ZU(jU), wU = TU[0], [qU, uU] = (0, OU.useState)(50);
-      return (0, OU.useEffect)((() => {
-        const UU = requestAnimationFrame((() => {
-          uU(wU)
+        t: Ne
+      } = (0, Ye.D)(), [Me, te] = Pe.teams, le = ve(Pe), se = le[0], [Qe, xe] = (0, ye.useState)(50);
+      return (0, ye.useEffect)((() => {
+        const ee = requestAnimationFrame((() => {
+          xe(se)
         }));
         return () => {
-          cancelAnimationFrame(UU)
+          cancelAnimationFrame(ee)
         }
-      }), [wU]), (0, XU.jsxs)("div", {
+      }), [se]), (0, We.jsxs)("div", {
         className: "TeamRaceVersus",
-        children: [(0, XU.jsx)("div", {
+        children: [(0, We.jsx)("div", {
           className: "TeamRaceVersusTeams",
-          children: jU.teams.map(((UU, nU) => {
+          children: Pe.teams.map(((ee, Me) => {
             let {
-              team: pU
-            } = UU;
-            return (0, XU.jsxs)(OU.Fragment, {
-              children: [1 === nU && (0, XU.jsx)("div", {
+              team: Ye
+            } = ee;
+            return (0, We.jsxs)(ye.Fragment, {
+              children: [1 === Me && (0, We.jsx)("div", {
                 className: "TeamRaceVs",
-                children: eU("teamRace:vs")
-              }), (0, XU.jsxs)("div", {
-                className: FU()("TeamRaceCrest", EU(pU), {
-                  TeamRaceCrestOwn: pU === jU.own.team
+                children: Ne("teamRace:vs")
+              }), (0, We.jsxs)("div", {
+                className: qe()("TeamRaceCrest", De(Ye), {
+                  TeamRaceCrestOwn: Ye === Pe.own.team
                 }),
-                children: [(0, XU.jsx)("div", {
+                children: [(0, We.jsx)("div", {
                   className: "TeamRaceCrestEmblem",
-                  children: (0, XU.jsx)(NU.d, {
-                    team: pU,
+                  children: (0, We.jsx)(ze.e, {
+                    team: Ye,
                     large: !0
                   })
-                }), (0, XU.jsxs)("div", {
+                }), (0, We.jsxs)("div", {
                   className: "TeamRaceCrestText",
-                  children: [(0, XU.jsx)("span", {
+                  children: [(0, We.jsx)("span", {
                     className: "TeamRaceTeamName",
-                    children: oU(eU, pU)
-                  }), (0, XU.jsx)("span", {
+                    children: ke(Ne, Ye)
+                  }), (0, We.jsx)("span", {
                     className: "TeamRaceShare",
-                    children: eU("teamRace:share", {
-                      share: TU[nU]
+                    children: Ne("teamRace:share", {
+                      share: le[Me]
                     })
                   })]
                 })]
               })]
-            }, pU)
+            }, Ye)
           }))
-        }), (0, XU.jsxs)("div", {
-          className: FU()("TeamRaceTugBar", EU(KU.team)),
+        }), (0, We.jsxs)("div", {
+          className: qe()("TeamRaceTugBar", De(te.team)),
           role: "img",
-          "aria-label": eU("teamRace:sharesA11y", {
-            first: oU(eU, nU.team),
-            firstShare: TU[0],
-            second: oU(eU, KU.team),
-            secondShare: TU[1]
+          "aria-label": Ne("teamRace:sharesA11y", {
+            first: ke(Ne, Me.team),
+            firstShare: le[0],
+            second: ke(Ne, te.team),
+            secondShare: le[1]
           }),
-          children: [(0, XU.jsx)("div", {
-            className: FU()("TeamRaceTugFill", EU(nU.team)),
+          children: [(0, We.jsx)("div", {
+            className: qe()("TeamRaceTugFill", De(Me.team)),
             style: {
-              transform: `scaleX(${qU/100})`
+              transform: `scaleX(${Qe/100})`
             }
-          }), (0, XU.jsx)("div", {
+          }), (0, We.jsx)("div", {
             className: "TeamRaceTugEdge",
             style: {
-              transform: `translateX(${qU}%)`
+              transform: `translateX(${Qe}%)`
             }
           })]
         })]
       })
     }
 
-    function YU(UU) {
+    function Ae(ee) {
       let {
-        race: jU
-      } = UU;
+        race: Pe
+      } = ee;
       const {
-        t: eU,
-        selectedLanguage: nU
-      } = (0, pU.P)();
-      if (Date.now() >= jU.endsAtMs) {
-        const UU = (0, pU.h)(nU.code, "teamRace:raceOver", jU.fixAtMs, {
+        t: Ne,
+        selectedLanguage: Me
+      } = (0, Ye.D)();
+      if (Date.now() >= Pe.endsAtMs) {
+        const ee = (0, Ye.g)(Me.code, "teamRace:raceOver", Pe.fixAtMs, {
           day: "numeric",
           month: "short"
         });
-        return (0, XU.jsx)("span", {
+        return (0, We.jsx)("span", {
           className: "TeamRaceOver SmallTextBold",
-          children: eU("teamRace:raceOver", {
-            date: UU
+          children: Ne("teamRace:raceOver", {
+            date: ee
           })
         })
       }
-      return (0, XU.jsxs)("span", {
+      return (0, We.jsxs)("span", {
         className: "TeamRaceClock",
-        children: [(0, XU.jsx)(qU.c, {
+        children: [(0, We.jsx)(Qe.b, {
           name: "hourglass"
-        }), (0, XU.jsx)(SU.d, {
-          toTime: jU.endsAtMs,
+        }), (0, We.jsx)(je.e, {
+          toTime: Pe.endsAtMs,
           short: !0
         })]
       })
     }
-    const IU = "nova",
-      GU = "hands_0";
+    const ne = "nova",
+      Ue = "hands_0";
 
-    function hU(UU) {
-      var jU;
-      return null !== (jU = UU.hyperPack) && void 0 !== jU ? jU : null
+    function we(ee) {
+      var Pe;
+      return null !== (Pe = ee.hyperPack) && void 0 !== Pe ? Pe : null
     }
 
-    function VU(UU, jU) {
-      return "gloves" === jU ? {
-        pack: hU(UU),
+    function Ee(ee, Pe) {
+      return "gloves" === Pe ? {
+        pack: we(ee),
         cut: !1
-      } : "boots" === jU && null !== UU.restPack ? {
-        pack: UU.restPack,
+      } : "boots" === Pe && null !== ee.restPack ? {
+        pack: ee.restPack,
         cut: !1
       } : {
-        pack: UU.topPack,
-        cut: "boots" === jU
+        pack: ee.topPack,
+        cut: "boots" === Pe
       }
     }
 
-    function yU(UU, jU) {
-      return null === VU(UU, jU).pack
+    function Te(ee, Pe) {
+      return null === Ee(ee, Pe).pack
     }
 
-    function iU(UU, jU) {
-      var eU, nU;
-      if ("gloves" === jU) {
-        var FU, OU;
-        const jU = hU(UU);
-        return null !== (FU = null === jU ? null : null === (OU = (0, tU.j)(jU)) || void 0 === OU ? void 0 : OU.cosmetics) && void 0 !== FU ? FU : {
-          hands: GU
+    function oe(ee, Pe) {
+      var Ne, Me;
+      if ("gloves" === Pe) {
+        var qe, ye;
+        const Pe = we(ee);
+        return null !== (qe = null === Pe ? null : null === (ye = (0, de.l)(Pe)) || void 0 === ye ? void 0 : ye.cosmetics) && void 0 !== qe ? qe : {
+          hands: Ue
         }
       }
       const {
-        pack: pU,
-        cut: KU
-      } = VU(UU, jU), TU = null !== (eU = null === pU ? null : null === (nU = (0, tU.j)(pU)) || void 0 === nU ? void 0 : nU.cosmetics) && void 0 !== eU ? eU : zU.e[IU].cosmetics;
-      return KU ? {
-        shoes: TU.shoes
-      } : TU
+        pack: Ye,
+        cut: te
+      } = Ee(ee, Pe), le = null !== (Ne = null === Ye ? null : null === (Me = (0, de.l)(Ye)) || void 0 === Me ? void 0 : Me.cosmetics) && void 0 !== Ne ? Ne : He.e[ne].cosmetics;
+      return te ? {
+        shoes: le.shoes
+      } : le
     }
 
-    function gU(UU) {
-      var jU;
+    function ge(ee) {
+      var Pe;
       let {
-        prizes: eU,
-        piece: nU,
-        className: OU,
-        onOpen: KU
-      } = UU;
+        prizes: Ne,
+        piece: Me,
+        className: ye,
+        onOpen: te
+      } = ee;
       const {
-        t: TU
-      } = (0, pU.P)(), {
-        pack: wU,
-        cut: uU
-      } = VU(eU, nU), AU = "gloves" === nU ? function(UU) {
-        var jU, eU;
-        const nU = hU(UU);
-        return null !== (jU = null !== (eU = null === nU ? null : (0, fU.d)(nU)) && void 0 !== eU ? eU : (0, fU.g)("hands", GU)) && void 0 !== jU ? jU : (0, LU.k)(IU)
-      }(eU) : null !== (jU = null === wU ? null : (0, fU.d)(wU)) && void 0 !== jU ? jU : (0, LU.k)(IU), lU = FU()("TeamRaceArt", OU, {
-        TeamRaceArtFeet: uU
-      }), JU = (0, XU.jsx)("img", {
-        src: AU,
+        t: le
+      } = (0, Ye.D)(), {
+        pack: se,
+        cut: xe
+      } = Ee(Ne, Me), Re = "gloves" === Me ? function(ee) {
+        var Pe, Ne;
+        const Me = we(ee);
+        return null !== (Pe = null !== (Ne = null === Me ? null : (0, Xe.c)(Me)) && void 0 !== Ne ? Ne : (0, Xe.g)("hands", Ue)) && void 0 !== Pe ? Pe : (0, Ze.h)(ne)
+      }(Ne) : null !== (Pe = null === se ? null : (0, Xe.c)(se)) && void 0 !== Pe ? Pe : (0, Ze.h)(ne), Le = qe()("TeamRaceArt", ye, {
+        TeamRaceArtFeet: xe
+      }), me = (0, We.jsx)("img", {
+        src: Re,
         alt: "",
         draggable: !1
       });
-      return void 0 === KU ? (0, XU.jsx)("div", {
-        className: lU,
-        children: JU
-      }) : (0, XU.jsxs)("button", {
+      return void 0 === te ? (0, We.jsx)("div", {
+        className: Le,
+        children: me
+      }) : (0, We.jsxs)("button", {
         type: "button",
-        className: FU()(lU, "TeamRaceArtButton"),
-        "aria-label": TU("teamRace:seePrize"),
-        onClick: KU,
-        children: [JU, (0, XU.jsx)(qU.c, {
+        className: qe()(Le, "TeamRaceArtButton"),
+        "aria-label": le("teamRace:seePrize"),
+        onClick: te,
+        children: [me, (0, We.jsx)(Qe.b, {
           className: "TeamRaceArtZoom",
           name: "magnifying-glass-plus"
         })]
       })
     }
 
-    function QU(UU, jU) {
+    function Ge(ee, Pe) {
       const {
-        topPack: eU,
-        restPack: nU
-      } = UU, FU = hU(UU);
-      return (0, OU.useMemo)((() => ({
-        cosmetics: iU({
-          topPack: eU,
-          restPack: nU,
-          hyperPack: FU
-        }, jU),
+        topPack: Ne,
+        restPack: Me
+      } = ee, qe = we(ee);
+      return (0, ye.useMemo)((() => ({
+        cosmetics: oe({
+          topPack: Ne,
+          restPack: Me,
+          hyperPack: qe
+        }, Pe),
         emote: null
-      })), [eU, nU, FU, jU])
+      })), [Ne, Me, qe, Pe])
     }
 
-    function CU(UU) {
+    function re(ee) {
       let {
-        prizes: jU,
-        piece: eU,
-        name: nU
-      } = UU;
-      const FU = QU(jU, eU);
-      return (0, XU.jsx)("div", {
+        prizes: Pe,
+        piece: Ne,
+        name: Me
+      } = ee;
+      const qe = Ge(Pe, Ne);
+      return (0, We.jsx)("div", {
         className: "TeamRaceArt TeamRaceHeroArt TeamRaceHeroWorn",
         role: "img",
-        "aria-label": nU,
-        children: (0, XU.jsx)(RU.d, {
-          outfit: FU,
-          fallback: (0, XU.jsx)(gU, {
-            prizes: jU,
-            piece: eU,
+        "aria-label": Me,
+        children: (0, We.jsx)(Se.c, {
+          outfit: qe,
+          fallback: (0, We.jsx)(ge, {
+            prizes: Pe,
+            piece: Ne,
             className: "TeamRaceHeroWornFallback"
           })
         })
       })
     }
 
-    function mU(UU, jU) {
-      return "gloves" === jU || "boots" === jU && (null !== UU.restPack || null === UU.topPack)
+    function Be(ee, Pe) {
+      return "gloves" === Pe || "boots" === Pe && (null !== ee.restPack || null === ee.topPack)
     }
 
-    function kU(UU) {
+    function Ce(ee) {
       let {
-        prizes: jU,
-        piece: eU,
-        reveal: nU = !1,
-        onOpen: KU,
-        name: TU = "",
-        children: wU
-      } = UU;
+        prizes: Pe,
+        piece: Ne,
+        reveal: Me = !1,
+        onOpen: te,
+        name: le = "",
+        children: se
+      } = ee;
       const {
-        t: qU
-      } = (0, pU.P)(), uU = (0, OU.useRef)(null);
-      return (0, cU.d)(uU), (0, XU.jsxs)("div", {
-        className: FU()("TeamRaceHero", {
-          TeamRaceHeroReveal: nU
+        t: Qe
+      } = (0, Ye.D)(), xe = (0, ye.useRef)(null);
+      return (0, Ke.e)(xe), (0, We.jsxs)("div", {
+        className: qe()("TeamRaceHero", {
+          TeamRaceHeroReveal: Me
         }),
-        children: [(0, XU.jsx)("div", {
-          ref: uU,
+        children: [(0, We.jsx)("div", {
+          ref: xe,
           className: "TeamRaceRays",
           "aria-hidden": !0
-        }), nU && (0, XU.jsx)(sU, {}), nU && mU(jU, eU) ? (0, XU.jsx)(CU, {
-          prizes: jU,
-          piece: eU,
-          name: TU
-        }) : (0, XU.jsx)(gU, {
-          prizes: jU,
-          piece: eU,
+        }), Me && (0, We.jsx)(fe, {}), Me && Be(Pe, Ne) ? (0, We.jsx)(re, {
+          prizes: Pe,
+          piece: Ne,
+          name: le
+        }) : (0, We.jsx)(ge, {
+          prizes: Pe,
+          piece: Ne,
           className: "TeamRaceHeroArt",
-          onOpen: KU
-        }), yU(jU, eU) && (0, XU.jsx)("div", {
+          onOpen: te
+        }), Te(Pe, Ne) && (0, We.jsx)("div", {
           className: "TeamRaceArtComing SmallTextBold",
-          children: qU("teamRace:artComingSoon")
-        }), wU]
+          children: Qe("teamRace:artComingSoon")
+        }), se]
       })
     }
 
-    function sU() {
-      return (0, XU.jsx)("div", {
+    function fe() {
+      return (0, We.jsx)("div", {
         className: "TeamRaceBurst",
         "aria-hidden": !0,
         children: Array.from({
           length: 8
-        }, ((UU, jU) => (0, XU.jsx)("span", {
+        }, ((ee, Pe) => (0, We.jsx)("span", {
           style: {
-            transform: `rotate(${45*jU}deg)`
+            transform: `rotate(${45*Pe}deg)`
           }
-        }, jU)))
+        }, Pe)))
       })
     }
 
-    function bU(UU) {
+    function Ie(ee) {
       let {
-        team: jU
-      } = UU;
+        team: Pe
+      } = ee;
       const {
-        t: eU
-      } = (0, pU.P)();
-      return (0, XU.jsxs)("span", {
-        className: FU()("TeamRaceBadge", EU(jU)),
-        children: [(0, XU.jsx)(qU.c, {
+        t: Ne
+      } = (0, Ye.D)();
+      return (0, We.jsxs)("span", {
+        className: qe()("TeamRaceBadge", De(Pe)),
+        children: [(0, We.jsx)(Qe.b, {
           name: "award"
-        }), eU("teamRace:profileBadge")]
+        }), Ne("teamRace:profileBadge")]
       })
     }
 
-    function MU(UU) {
-      return "rest" === UU ? "boots" : "skin"
+    function ie(ee) {
+      return "rest" === ee ? "boots" : "skin"
     }
 
-    function xU(UU, jU, eU) {
-      return "gloves" === eU ? function(UU, jU) {
-        return null === jU ? UU("teamRace:skinGloves") : (0, DU.i)(jU)
-      }(UU, hU(jU)) : "boots" === eU ? function(UU, jU) {
-        return null === jU ? UU("teamRace:skinBoots") : (0, DU.i)(jU)
-      }(UU, jU.restPack) : function(UU, jU) {
-        return null === jU ? UU("teamRace:fullSkin") : (0, DU.i)(jU)
-      }(UU, jU.topPack)
+    function Oe(ee, Pe, Ne) {
+      return "gloves" === Ne ? function(ee, Pe) {
+        return null === Pe ? ee("teamRace:skinGloves") : (0, Fe.j)(Pe)
+      }(ee, we(Pe)) : "boots" === Ne ? function(ee, Pe) {
+        return null === Pe ? ee("teamRace:skinBoots") : (0, Fe.j)(Pe)
+      }(ee, Pe.restPack) : function(ee, Pe) {
+        return null === Pe ? ee("teamRace:fullSkin") : (0, Fe.j)(Pe)
+      }(ee, Pe.topPack)
     }
-    const vU = "\0";
+    const ce = "\0";
 
-    function PU(UU) {
+    function ae(ee) {
       let {
-        labelKey: jU,
-        gems: eU,
-        options: nU
-      } = UU;
+        labelKey: Pe,
+        gems: Ne,
+        options: Me
+      } = ee;
       const {
-        t: FU
-      } = (0, pU.P)(), [OU, KU = ""] = FU(jU, {
-        ...nU,
-        gems: vU
-      }).split(vU).map((UU => UU.replace(/^ | $/g, "\xa0")));
-      return (0, XU.jsxs)(XU.Fragment, {
-        children: [OU, void 0 === eU ? (0, XU.jsx)(HU.h, {}) : (0, XU.jsx)(HU.f, {
-          amount: eU
-        }), KU]
+        t: qe
+      } = (0, Ye.D)(), [ye, te = ""] = qe(Pe, {
+        ...Me,
+        gems: ce
+      }).split(ce).map((ee => ee.replace(/^ | $/g, "\xa0")));
+      return (0, We.jsxs)(We.Fragment, {
+        children: [ye, void 0 === Ne ? (0, We.jsx)(Ve.h, {}) : (0, We.jsx)(Ve.d, {
+          amount: Ne
+        }), te]
       })
     }
 
-    function dU(UU, jU) {
-      return null !== jU && jU <= UU.topPlaces ? "top" : null !== jU && jU <= UU.prizePlaces ? "skin" : "rest"
+    function be(ee, Pe) {
+      return null !== Pe && Pe <= ee.topPlaces ? "top" : null !== Pe && Pe <= ee.prizePlaces ? "skin" : "rest"
     }
 
-    function Uj(UU) {
+    function eP(ee) {
       let {
-        race: jU,
-        team: eU,
-        openPrize: nU
-      } = UU;
+        race: Pe,
+        team: Ne,
+        openPrize: Me
+      } = ee;
       const {
-        t: FU
-      } = (0, pU.P)(), OU = jU.prizes[eU], KU = oU(FU, eU), TU = null === jU.result && jU.own.team === eU && jU.own.superGems > 0 ? MU(dU(jU, jU.own.place)) : null, wU = [{
+        t: qe
+      } = (0, Ye.D)(), ye = Pe.prizes[Ne], te = ke(qe, Ne), le = null === Pe.result && Pe.own.team === Ne && Pe.own.superGems > 0 ? ie(be(Pe, Pe.own.place)) : null, se = [{
         piece: "skin",
-        title: FU("teamRace:topPlayers", {
-          places: jU.prizePlaces,
-          team: KU
+        title: qe("teamRace:topPlayers", {
+          places: Pe.prizePlaces,
+          team: te
         })
       }, {
         piece: "boots",
-        title: FU("teamRace:everyoneElse")
+        title: qe("teamRace:everyoneElse")
       }];
-      return (0, XU.jsxs)("div", {
+      return (0, We.jsxs)("div", {
         className: "TeamRacePrizeShow",
-        children: [(0, XU.jsx)(kU, {
-          prizes: OU,
+        children: [(0, We.jsx)(Ce, {
+          prizes: ye,
           piece: "skin",
           onOpen: () => {
-            nU("skin")
+            Me("skin")
           },
-          children: (0, XU.jsxs)("div", {
+          children: (0, We.jsxs)("div", {
             className: "TeamRaceHeroLabel SmallTextBold",
-            children: [(0, XU.jsx)(NU.d, {
-              team: eU
-            }), " ", FU("teamRace:ifTeamWins", {
-              team: KU
+            children: [(0, We.jsx)(ze.e, {
+              team: Ne
+            }), " ", qe("teamRace:ifTeamWins", {
+              team: te
             })]
           })
-        }), (0, XU.jsx)("div", {
+        }), (0, We.jsx)("div", {
           className: "TeamRaceTiers",
-          children: wU.map((UU => {
+          children: se.map((ee => {
             let {
-              piece: jU,
-              title: eU
-            } = UU;
-            return (0, XU.jsx)(jj, {
-              prizes: OU,
-              piece: jU,
-              title: eU,
-              own: TU === jU,
-              onOpen: nU
-            }, jU)
+              piece: Pe,
+              title: Ne
+            } = ee;
+            return (0, We.jsx)(PP, {
+              prizes: ye,
+              piece: Pe,
+              title: Ne,
+              own: le === Pe,
+              onOpen: Me
+            }, Pe)
           }))
         })]
       })
     }
 
-    function jj(UU) {
+    function PP(ee) {
       let {
-        prizes: jU,
-        piece: eU,
-        title: nU,
-        own: OU = !1,
-        className: KU,
-        onOpen: TU
-      } = UU;
+        prizes: Pe,
+        piece: Ne,
+        title: Me,
+        own: ye = !1,
+        className: te,
+        onOpen: le
+      } = ee;
       const {
-        t: wU
-      } = (0, pU.P)(), uU = xU(wU, jU, eU);
-      return (0, XU.jsxs)("button", {
+        t: se
+      } = (0, Ye.D)(), xe = Oe(se, Pe, Ne);
+      return (0, We.jsxs)("button", {
         type: "button",
-        className: FU()("TeamRaceTier", `TeamRaceTier-${eU}`, KU, {
-          TeamRaceTierOwn: OU
+        className: qe()("TeamRaceTier", `TeamRaceTier-${Ne}`, te, {
+          TeamRaceTierOwn: ye
         }),
-        "aria-label": `${nU}: ${uU}. ${wU("teamRace:seePrize")}`,
+        "aria-label": `${Me}: ${xe}. ${se("teamRace:seePrize")}`,
         onClick: () => {
-          TU(eU)
+          le(Ne)
         },
-        children: [(0, XU.jsx)(gU, {
-          prizes: jU,
-          piece: eU
-        }), (0, XU.jsxs)("div", {
+        children: [(0, We.jsx)(ge, {
+          prizes: Pe,
+          piece: Ne
+        }), (0, We.jsxs)("div", {
           className: "TeamRaceTierText",
-          children: [(0, XU.jsx)("span", {
+          children: [(0, We.jsx)("span", {
             className: "TeamRaceTierRank SmallTextBold",
-            children: nU
-          }), (0, XU.jsx)("span", {
+            children: Me
+          }), (0, We.jsx)("span", {
             className: "TeamRaceTierPrize",
-            children: uU
+            children: xe
           })]
-        }), (0, XU.jsx)(qU.c, {
+        }), (0, We.jsx)(Qe.b, {
           className: "TeamRaceTierZoom",
           name: "magnifying-glass-plus"
-        }), OU && (0, XU.jsx)("span", {
+        }), ye && (0, We.jsx)("span", {
           className: "TeamRaceTierYou SmallTextBold",
-          children: wU("teamRace:you")
+          children: se("teamRace:you")
         })]
       })
     }
 
-    function ej(UU) {
-      var jU;
+    function NP(ee) {
+      var Pe;
       let {
-        race: eU,
-        close: nU
-      } = UU;
-      (0, lU.usePurchasesAllowed)(), (0, WU.k)();
-      const FU = null !== (jU = eU.hyperBonus) && void 0 !== jU ? jU : null;
-      return null === FU || Date.now() >= eU.endsAtMs ? null : FU.subscribed ? (0, XU.jsx)("div", {
+        race: Ne,
+        close: Me
+      } = ee;
+      (0, Le.usePurchasesAllowed)(), (0, he.h)();
+      const qe = null !== (Pe = Ne.hyperBonus) && void 0 !== Pe ? Pe : null;
+      return null === qe || Date.now() >= Ne.endsAtMs ? null : qe.subscribed ? (0, We.jsx)("div", {
         className: "TeamRaceHyperLine",
-        children: (0, XU.jsx)(PU, {
+        children: (0, We.jsx)(ae, {
           labelKey: "teamRace:hyperYours",
-          gems: FU.dailySuperGems
+          gems: qe.dailySuperGems
         })
-      }) : (0, JU.l)() && (0, lU.subscriptionsSold)() ? (0, XU.jsx)(aU.e, {
+      }) : (0, me.j)() && (0, Le.subscriptionsSold)() ? (0, We.jsx)(ue.d, {
         className: "HyperRankOneOff TeamRaceHyperLine",
         analyticsClick: {
           id: "team_race.hyper_rank_subscribe"
         },
         onClick: () => {
-          nU(), (0, JU.u)(void 0, "teamRaceHyperRank")
+          Me(), (0, me.q)(void 0, "teamRaceHyperRank")
         },
-        children: (0, XU.jsx)(PU, {
+        children: (0, We.jsx)(ae, {
           labelKey: "teamRace:hyperAdds",
-          gems: FU.dailySuperGems
+          gems: qe.dailySuperGems
         })
       }) : null
     }
 
-    function nj(UU) {
+    function MP(ee) {
       let {
-        prizes: jU,
-        openPrize: eU
-      } = UU;
+        prizes: Pe,
+        openPrize: Ne
+      } = ee;
       const {
-        t: nU
-      } = (0, pU.P)();
-      return (0, XU.jsx)(jj, {
-        prizes: jU,
+        t: Me
+      } = (0, Ye.D)();
+      return (0, We.jsx)(PP, {
+        prizes: Pe,
         piece: "gloves",
-        title: nU("teamRace:hyperPiece"),
+        title: Me("teamRace:hyperPiece"),
         className: "TeamRaceHyperPiece",
-        onOpen: eU
+        onOpen: Ne
       })
     }
-    var Fj = eU(1985),
-      Oj = eU(5005),
-      pj = eU(5158);
+    var qP = Ne(1982),
+      yP = Ne(4928),
+      YP = Ne(5060);
 
-    function Kj(UU) {
+    function tP(ee) {
       let {
-        race: jU,
-        team: eU,
-        piece: nU,
-        back: OU
-      } = UU;
+        race: Pe,
+        team: Ne,
+        piece: Me,
+        back: ye
+      } = ee;
       const {
-        t: KU
-      } = (0, pU.P)(), TU = jU.prizes[eU], wU = oU(KU, eU), uU = QU(TU, nU);
-      return (0, XU.jsxs)("div", {
+        t: te
+      } = (0, Ye.D)(), le = Pe.prizes[Ne], se = ke(te, Ne), xe = Ge(le, Me);
+      return (0, We.jsxs)("div", {
         className: "PremiumCurrencyPurchase TeamRace TeamRacePrizeDetail",
-        children: [(0, XU.jsx)("div", {
+        children: [(0, We.jsx)("div", {
           className: "PremiumCurrencyPurchaseTitle SmallTextBold",
-          children: xU(KU, TU, nU)
-        }), (0, XU.jsxs)("div", {
+          children: Oe(te, le, Me)
+        }), (0, We.jsxs)("div", {
           className: "TeamRacePrizeDetailStage",
-          children: [(0, XU.jsx)(RU.d, {
-            outfit: uU
-          }), yU(TU, nU) && (0, XU.jsx)("div", {
+          children: [(0, We.jsx)(Se.c, {
+            outfit: xe
+          }), Te(le, Me) && (0, We.jsx)("div", {
             className: "TeamRaceArtComing SmallTextBold",
-            children: KU("teamRace:artComingSoon")
+            children: te("teamRace:artComingSoon")
           })]
-        }), null === jU.result && (0, XU.jsxs)("div", {
+        }), null === Pe.result && (0, We.jsxs)("div", {
           className: "TeamRacePrizeDetailWho SmallTextBold",
-          children: ["boots" === nU && KU("teamRace:bootsGoTo", {
-            team: wU
-          }), "skin" === nU && KU("teamRace:skinGoesTo", {
-            team: wU,
-            places: jU.prizePlaces
-          }), "skin" === nU && (0, XU.jsxs)("span", {
-            className: FU()("TeamRacePrizeDetailBadge", EU(eU)),
-            children: [(0, XU.jsx)(qU.c, {
+          children: ["boots" === Me && te("teamRace:bootsGoTo", {
+            team: se
+          }), "skin" === Me && te("teamRace:skinGoesTo", {
+            team: se,
+            places: Pe.prizePlaces
+          }), "skin" === Me && (0, We.jsxs)("span", {
+            className: qe()("TeamRacePrizeDetailBadge", De(Ne)),
+            children: [(0, We.jsx)(Qe.b, {
               className: "TeamRacePrizeDetailBadgeIcon",
               name: "award"
-            }), (0, XU.jsxs)("span", {
+            }), (0, We.jsxs)("span", {
               className: "TeamRacePrizeDetailBadgeText",
-              children: [(0, XU.jsx)("span", {
+              children: [(0, We.jsx)("span", {
                 className: "TeamRacePrizeDetailBadgeName",
-                children: KU("teamRace:profileBadge")
-              }), KU("teamRace:badgeGoesTo", {
-                team: wU,
-                places: jU.topPlaces
+                children: te("teamRace:profileBadge")
+              }), te("teamRace:badgeGoesTo", {
+                team: se,
+                places: Pe.topPlaces
               })]
             })]
           })]
-        }), (0, XU.jsx)(AU.Z, {
+        }), (0, We.jsx)(Re.Z, {
           className: "TeamRaceAction",
-          onClick: OU,
-          children: KU("teamRace:back")
+          onClick: ye,
+          children: te("teamRace:back")
         })]
       })
     }
 
-    function Tj(UU, jU) {
-      const [eU, nU] = (0, OU.useState)(null);
-      return [null === eU ? null : (0, XU.jsx)(Kj, {
-        race: UU,
-        team: eU.team,
-        piece: eU.piece,
+    function lP(ee, Pe) {
+      const [Ne, Me] = (0, ye.useState)(null);
+      return [null === Ne ? null : (0, We.jsx)(tP, {
+        race: ee,
+        team: Ne.team,
+        piece: Ne.piece,
         back: () => {
-          nU(null)
+          Me(null)
         }
-      }), function(UU) {
-        nU({
-          team: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : jU,
-          piece: UU
+      }), function(ee) {
+        Me({
+          team: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Pe,
+          piece: ee
         })
       }]
     }
 
-    function wj(UU) {
+    function sP(ee) {
       let {
-        race: jU
-      } = UU;
+        race: Pe
+      } = ee;
       const {
-        t: eU
-      } = (0, pU.P)(), {
-        team: nU,
-        place: FU,
-        prizeCutoff: OU,
-        superGems: KU
-      } = jU.own, TU = oU(eU, nU);
-      if (null !== jU.result) return null;
-      if (KU > 0 && "rest" !== dU(jU, FU) || null === OU) return null;
-      const wU = Math.max(OU - KU + 1, 1);
-      return (0, XU.jsx)("span", {
+        t: Ne
+      } = (0, Ye.D)(), {
+        team: Me,
+        place: qe,
+        prizeCutoff: ye,
+        superGems: te
+      } = Pe.own, le = ke(Ne, Me);
+      if (null !== Pe.result) return null;
+      if (te > 0 && "rest" !== be(Pe, qe) || null === ye) return null;
+      const se = Math.max(ye - te + 1, 1);
+      return (0, We.jsx)("span", {
         className: "TeamRaceStanding",
-        children: (0, XU.jsx)(PU, {
+        children: (0, We.jsx)(ae, {
           labelKey: "teamRace:gemsToTopPlayers",
-          gems: wU,
+          gems: se,
           options: {
-            team: TU,
-            places: jU.prizePlaces
+            team: le,
+            places: Pe.prizePlaces
           }
         })
       })
     }
-    const qj = -1,
-      uj = ["gold", "silver", "bronze"];
+    const QP = -1,
+      xP = ["gold", "silver", "bronze"];
 
-    function Aj(UU) {
+    function RP(ee) {
       let {
-        race: jU,
-        team: eU,
-        row: nU,
-        rowKey: OU,
-        open: KU,
-        toggle: TU,
-        openPrize: wU,
-        rowRef: uU
-      } = UU;
+        race: Pe,
+        team: Ne,
+        row: Me,
+        rowKey: ye,
+        open: te,
+        toggle: le,
+        openPrize: se,
+        rowRef: xe
+      } = ee;
       const {
-        t: AU
-      } = (0, pU.P)(), {
-        place: lU,
-        superGems: JU,
-        isOwn: WU,
-        player: aU
-      } = nU, zU = dU(jU, lU), fU = null !== lU && lU <= uj.length ? uj[lU - 1] : null, tU = null === jU.result, DU = MU(zU), RU = jU.prizes[eU], LU = oU(AU, eU), SU = FU()("SeasonGiftingRow", {
-        SeasonGiftingRowOwn: WU,
-        SeasonGiftingOwnRow: null === aU
-      }), cU = (0, XU.jsxs)(XU.Fragment, {
-        children: [(0, XU.jsx)("span", {
-          className: FU()("SeasonGiftingRank", {
-            TeamRaceMedal: null !== fU
-          }, null !== fU && `TeamRaceMedal-${fU}`),
-          children: null === lU ? "-" : lU.toLocaleString()
-        }), null === aU ? (0, XU.jsx)("span", {
+        t: Re
+      } = (0, Ye.D)(), {
+        place: Le,
+        superGems: me,
+        isOwn: he,
+        player: ue
+      } = Me, He = be(Pe, Le), Xe = null !== Le && Le <= xP.length ? xP[Le - 1] : null, de = null === Pe.result, Fe = ie(He), Se = Pe.prizes[Ne], Ze = ke(Re, Ne), je = qe()("SeasonGiftingRow", {
+        SeasonGiftingRowOwn: he,
+        SeasonGiftingOwnRow: null === ue
+      }), Ke = (0, We.jsxs)(We.Fragment, {
+        children: [(0, We.jsx)("span", {
+          className: qe()("SeasonGiftingRank", {
+            TeamRaceMedal: null !== Xe
+          }, null !== Xe && `TeamRaceMedal-${Xe}`),
+          children: null === Le ? "-" : Le.toLocaleString()
+        }), null === ue ? (0, We.jsx)("span", {
           className: "SeasonGiftingPlayer",
-          children: AU("teamRace:you")
-        }) : (0, XU.jsx)("div", {
+          children: Re("teamRace:you")
+        }) : (0, We.jsx)("div", {
           className: "SeasonGiftingPlayer",
-          children: (0, XU.jsx)(Oj.f, {
+          children: (0, We.jsx)(yP.f, {
             playerSocialPreview: {
-              ...aU,
+              ...ue,
               location: {
                 status: "offline"
               }
             },
             showLocation: !1,
-            opensProfileCard: !tU
+            opensProfileCard: !de
           })
-        }), (0, XU.jsx)(HU.f, {
+        }), (0, We.jsx)(Ve.d, {
           className: "SeasonGiftingRowGems SmallTextBold",
-          amount: JU
+          amount: me
         })]
       });
-      return (0, XU.jsxs)("li", {
-        ref: uU,
-        className: FU()("TeamRaceRow", {
-          TeamRaceRowOpen: KU,
-          TeamRaceRowBadgePlace: "top" === zU,
-          TeamRaceRowLastBadgePlace: lU === jU.topPlaces
+      return (0, We.jsxs)("li", {
+        ref: xe,
+        className: qe()("TeamRaceRow", {
+          TeamRaceRowOpen: te,
+          TeamRaceRowBadgePlace: "top" === He,
+          TeamRaceRowLastBadgePlace: Le === Pe.topPlaces
         }),
-        children: [tU ? (0, XU.jsx)("button", {
+        children: [de ? (0, We.jsx)("button", {
           type: "button",
-          className: FU()(SU, "TeamRaceRowButton"),
-          "aria-expanded": KU,
+          className: qe()(je, "TeamRaceRowButton"),
+          "aria-expanded": te,
           onClick: () => {
-            TU(OU)
+            le(ye)
           },
-          children: cU
-        }) : (0, XU.jsx)("div", {
-          className: SU,
-          children: cU
-        }), tU && KU && (0, XU.jsxs)("div", {
+          children: Ke
+        }) : (0, We.jsx)("div", {
+          className: je,
+          children: Ke
+        }), de && te && (0, We.jsxs)("div", {
           className: "TeamRaceRowPrize",
-          children: [(0, XU.jsx)(gU, {
-            prizes: RU,
-            piece: DU,
+          children: [(0, We.jsx)(ge, {
+            prizes: Se,
+            piece: Fe,
             onOpen: () => {
-              wU(DU, eU)
+              se(Fe, Ne)
             }
-          }), (0, XU.jsxs)("div", {
+          }), (0, We.jsxs)("div", {
             className: "TeamRaceRowPrizeText",
-            children: [(0, XU.jsx)("span", {
+            children: [(0, We.jsx)("span", {
               className: "TeamRaceRowPrizeName SmallTextBold",
-              children: xU(AU, RU, DU)
-            }), "top" === zU && (0, XU.jsxs)("span", {
+              children: Oe(Re, Se, Fe)
+            }), "top" === He && (0, We.jsxs)("span", {
               className: "TeamRaceRowPrizeBadge SmallTextBold",
-              children: [(0, XU.jsx)(qU.c, {
+              children: [(0, We.jsx)(Qe.b, {
                 name: "award"
-              }), " ", AU("teamRace:profileBadge")]
-            }), (0, XU.jsx)("span", {
+              }), " ", Re("teamRace:profileBadge")]
+            }), (0, We.jsx)("span", {
               className: "TeamRaceRowPrizeWho",
-              children: "rest" === zU ? AU("teamRace:bootsGoTo", {
-                team: LU
-              }) : AU("teamRace:skinGoesTo", {
-                team: LU,
-                places: "top" === zU ? jU.topPlaces : jU.prizePlaces
+              children: "rest" === He ? Re("teamRace:bootsGoTo", {
+                team: Ze
+              }) : Re("teamRace:skinGoesTo", {
+                team: Ze,
+                places: "top" === He ? Pe.topPlaces : Pe.prizePlaces
               })
-            }), "top" === zU && (0, XU.jsx)("span", {
+            }), "top" === He && (0, We.jsx)("span", {
               className: "TeamRaceRowPrizeWho",
-              children: AU("teamRace:badgeEitherWay", {
-                team: LU,
-                places: jU.topPlaces
+              children: Re("teamRace:badgeEitherWay", {
+                team: Ze,
+                places: Pe.topPlaces
               })
             })]
           })]
@@ -745,678 +745,679 @@ export const modules = {
       })
     }
 
-    function lj(UU) {
+    function LP(ee) {
       let {
-        race: jU,
-        teamState: eU,
-        share: nU,
-        lists: KU,
-        shown: TU,
-        openPrize: wU,
-        openKey: qU,
-        setOpenKey: uU,
-        scrollMemory: AU
-      } = UU;
+        race: Pe,
+        teamState: Ne,
+        share: Me,
+        lists: te,
+        shown: le,
+        openPrize: se,
+        openKey: Qe,
+        setOpenKey: xe,
+        scrollMemory: Re
+      } = ee;
       const {
-        t: lU
-      } = (0, pU.P)(), {
-        team: JU,
-        top: WU
-      } = eU, aU = UU => {
-        uU(JU, qU === UU ? null : UU)
-      }, zU = "loaded" === KU, fU = zU && WU.some((UU => UU.isOwn)), tU = zU && jU.own.team === JU && !fU && jU.own.superGems > 0, HU = (0, OU.useRef)(null), DU = (0, OU.useRef)(null), RU = (0, OU.useRef)(!1);
-      return (0, OU.useEffect)((() => {
-        const UU = HU.current,
-          jU = DU.current;
-        if (RU.current || null === UU || 0 === UU.clientHeight) return;
-        const eU = AU[JU];
-        null !== eU ? (UU.scrollTop = eU, RU.current = !0) : null !== jU && (UU.scrollTop = jU.offsetTop - UU.offsetTop - UU.clientHeight / 2, RU.current = !0)
-      }), [fU, TU, zU, AU, JU]), (0, XU.jsxs)("section", {
-        className: FU()("SeasonGiftingCard SeasonGiftingLeaderboard TeamRaceList", EU(JU)),
-        children: [(0, XU.jsxs)("h2", {
+        t: Le
+      } = (0, Ye.D)(), {
+        team: me,
+        top: he
+      } = Ne, ue = ee => {
+        xe(me, Qe === ee ? null : ee)
+      }, He = "loaded" === te, Xe = He && he.some((ee => ee.isOwn)), de = He && Pe.own.team === me && !Xe && Pe.own.superGems > 0, Ve = (0, ye.useRef)(null), Fe = (0, ye.useRef)(null), Se = (0, ye.useRef)(!1);
+      return (0, ye.useEffect)((() => {
+        const ee = Ve.current,
+          Pe = Fe.current;
+        if (Se.current || null === ee || 0 === ee.clientHeight) return;
+        const Ne = Re[me];
+        null !== Ne ? (ee.scrollTop = Ne, Se.current = !0) : null !== Pe && (ee.scrollTop = Pe.offsetTop - ee.offsetTop - ee.clientHeight / 2, Se.current = !0)
+      }), [Xe, le, He, Re, me]), (0, We.jsxs)("section", {
+        className: qe()("SeasonGiftingCard SeasonGiftingLeaderboard TeamRaceList", De(me)),
+        children: [(0, We.jsxs)("h2", {
           className: "SeasonGiftingCardTitle",
-          children: [(0, XU.jsx)(BU, {
-            team: JU
-          }), (0, XU.jsx)("span", {
+          children: [(0, We.jsx)(Je, {
+            team: me
+          }), (0, We.jsx)("span", {
             className: "TeamRaceListShare",
-            children: lU("teamRace:share", {
-              share: nU
+            children: Le("teamRace:share", {
+              share: Me
             })
           })]
-        }), !zU && (0, XU.jsx)("div", {
+        }), !He && (0, We.jsx)("div", {
           className: "SeasonGiftingStatus",
-          children: "error" === KU ? lU("teamRace:leaderboardError") : (0, XU.jsx)(Fj.e, {})
-        }), zU && 0 === WU.length && !tU && (0, XU.jsx)("p", {
+          children: "error" === te ? Le("teamRace:leaderboardError") : (0, We.jsx)(qP.b, {})
+        }), He && 0 === he.length && !de && (0, We.jsx)("p", {
           className: "SeasonGiftingLeaderboardEmpty",
-          children: lU("teamRace:noScoreYet")
-        }), zU && WU.length > 0 && (0, XU.jsx)("ol", {
-          ref: HU,
+          children: Le("teamRace:noScoreYet")
+        }), He && he.length > 0 && (0, We.jsx)("ol", {
+          ref: Ve,
           className: "SeasonGiftingRows",
-          onScroll: UU => {
-            AU[JU] = UU.currentTarget.scrollTop
+          onScroll: ee => {
+            Re[me] = ee.currentTarget.scrollTop
           },
-          children: WU.map((UU => (0, XU.jsx)(Aj, {
-            race: jU,
-            team: JU,
+          children: he.map((ee => (0, We.jsx)(RP, {
+            race: Pe,
+            team: me,
             row: {
-              place: UU.place,
-              superGems: UU.superGems,
-              isOwn: UU.isOwn,
-              player: UU.player
+              place: ee.place,
+              superGems: ee.superGems,
+              isOwn: ee.isOwn,
+              player: ee.player
             },
-            rowKey: UU.place,
-            open: qU === UU.place,
-            toggle: aU,
-            openPrize: wU,
-            rowRef: UU.isOwn ? DU : void 0
-          }, UU.place)))
-        }), tU && (0, XU.jsxs)("div", {
+            rowKey: ee.place,
+            open: Qe === ee.place,
+            toggle: ue,
+            openPrize: se,
+            rowRef: ee.isOwn ? Fe : void 0
+          }, ee.place)))
+        }), de && (0, We.jsxs)("div", {
           className: "TeamRaceOwnStanding",
-          children: [(0, XU.jsx)("ol", {
+          children: [(0, We.jsx)("ol", {
             className: "SeasonGiftingRows TeamRaceOwnRows",
-            children: (0, XU.jsx)(Aj, {
-              race: jU,
-              team: JU,
+            children: (0, We.jsx)(RP, {
+              race: Pe,
+              team: me,
               row: {
-                place: jU.own.place,
-                superGems: jU.own.superGems,
+                place: Pe.own.place,
+                superGems: Pe.own.superGems,
                 isOwn: !0,
                 player: null
               },
-              rowKey: qj,
-              open: qU === qj,
-              toggle: aU,
-              openPrize: wU
+              rowKey: QP,
+              open: Qe === QP,
+              toggle: ue,
+              openPrize: se
             })
-          }), (0, XU.jsx)(wj, {
-            race: jU
+          }), (0, We.jsx)(sP, {
+            race: Pe
           })]
         })]
       })
     }
 
-    function Jj(UU) {
+    function mP(ee) {
       let {
-        race: jU,
-        lists: eU
-      } = UU;
+        race: Pe,
+        lists: Ne
+      } = ee;
       const {
-        t: nU
-      } = (0, pU.P)(), [KU, TU] = (0, OU.useState)(jU.own.team), [wU, qU] = Tj(jU, jU.own.team), [uU, AU] = (0, OU.useState)({
+        t: Me
+      } = (0, Ye.D)(), [te, le] = (0, ye.useState)(Pe.own.team), [se, Qe] = lP(Pe, Pe.own.team), [xe, Re] = (0, ye.useState)({
         sun: null,
         moon: null
-      }), lU = (UU, jU) => {
-        AU((eU => ({
-          ...eU,
-          [UU]: jU
+      }), Le = (ee, Pe) => {
+        Re((Ne => ({
+          ...Ne,
+          [ee]: Pe
         })))
-      }, JU = (0, OU.useRef)({
+      }, me = (0, ye.useRef)({
         sun: null,
         moon: null
-      }), WU = ZU(jU);
-      return null !== wU ? wU : (0, XU.jsxs)("div", {
+      }), he = ve(Pe);
+      return null !== se ? se : (0, We.jsxs)("div", {
         className: "PremiumCurrencyPurchase TeamRace TeamRaceLeaderboard",
-        children: [(0, XU.jsxs)("div", {
+        children: [(0, We.jsxs)("div", {
           className: "TeamRaceHead",
-          children: [(0, XU.jsx)("div", {
+          children: [(0, We.jsx)("div", {
             className: "PremiumCurrencyPurchaseTitle SmallTextBold",
-            children: nU("teamRace:leaderboard")
-          }), null === jU.result && (0, XU.jsx)(YU, {
-            race: jU
+            children: Me("teamRace:leaderboard")
+          }), null === Pe.result && (0, We.jsx)(Ae, {
+            race: Pe
           })]
-        }), (0, XU.jsx)(pj.b, {
+        }), (0, We.jsx)(YP.d, {
           className: "TeamRaceTabs",
-          ariaLabel: nU("teamRace:teamTabs"),
-          value: KU,
-          onChange: TU,
-          options: jU.teams.map(((UU, jU) => {
+          ariaLabel: Me("teamRace:teamTabs"),
+          value: te,
+          onChange: le,
+          options: Pe.teams.map(((ee, Pe) => {
             let {
-              team: eU
-            } = UU;
+              team: Ne
+            } = ee;
             return {
-              value: eU,
-              label: (0, XU.jsxs)(XU.Fragment, {
-                children: [(0, XU.jsx)(BU, {
-                  team: eU
-                }), " ", nU("teamRace:share", {
-                  share: WU[jU]
+              value: Ne,
+              label: (0, We.jsxs)(We.Fragment, {
+                children: [(0, We.jsx)(Je, {
+                  team: Ne
+                }), " ", Me("teamRace:share", {
+                  share: he[Pe]
                 })]
               })
             }
           }))
-        }), (0, XU.jsx)("div", {
+        }), (0, We.jsx)("div", {
           className: "SeasonGifting TeamRaceLists",
-          children: jU.teams.map(((UU, nU) => (0, XU.jsx)("div", {
-            className: FU()("TeamRaceListSlot", {
-              TeamRaceListShown: UU.team === KU
+          children: Pe.teams.map(((ee, Me) => (0, We.jsx)("div", {
+            className: qe()("TeamRaceListSlot", {
+              TeamRaceListShown: ee.team === te
             }),
-            children: (0, XU.jsx)(lj, {
-              race: jU,
-              teamState: UU,
-              share: WU[nU],
-              lists: eU,
-              shown: UU.team === KU,
-              openPrize: qU,
-              openKey: uU[UU.team],
-              setOpenKey: lU,
-              scrollMemory: JU.current
+            children: (0, We.jsx)(LP, {
+              race: Pe,
+              teamState: ee,
+              share: he[Me],
+              lists: Ne,
+              shown: ee.team === te,
+              openPrize: Qe,
+              openKey: xe[ee.team],
+              setOpenKey: Le,
+              scrollMemory: me.current
             })
-          }, UU.team)))
+          }, ee.team)))
         })]
       })
     }
-    var Wj = eU(7300),
-      aj = eU(7307);
+    var hP = Ne(7199),
+      uP = Ne(7203);
 
-    function zj(UU) {
-      (0, OU.useEffect)((() => {
-        UU && TU.soundManager.play("exp_levelup", .6)
-      }), [UU])
+    function HP(ee) {
+      (0, ye.useEffect)((() => {
+        ee && le.soundManager.play("exp_levelup", .6)
+      }), [ee])
     }
 
-    function fj(UU) {
-      let jU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      KU.NotificationProvider.showCustomPopup({
-        body: UU,
-        middleScreenPopupClassName: FU()("PremiumCurrencyPurchasePopup TeamRacePopup", {
-          TeamRacePopupWide: jU
+    function XP(ee) {
+      let Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      te.NotificationProvider.showCustomPopup({
+        body: ee,
+        middleScreenPopupClassName: qe()("PremiumCurrencyPurchasePopup TeamRacePopup", {
+          TeamRacePopupWide: Pe
         }),
         unlockPointerKey: "teamRace"
       })
     }
 
-    function tj(UU, jU) {
-      null !== UU.result ? ((0, Wj.d)("result", UU.raceId, jU), Hj(UU, UU.result, !0)) : (0, Wj.b)("intro", UU.raceId, jU) ? Dj(UU) : ((0, Wj.d)("intro", UU.raceId, jU), fj((jU => (0, XU.jsx)(Lj, {
-        race: UU,
-        close: jU
+    function dP(ee, Pe) {
+      null !== ee.result ? ((0, hP.i)("result", ee.raceId, Pe), VP(ee, ee.result, !0)) : (0, hP.e)("intro", ee.raceId, Pe) ? FP(ee) : ((0, hP.i)("intro", ee.raceId, Pe), XP((Pe => (0, We.jsx)(ZP, {
+        race: ee,
+        close: Pe
       }))))
     }
 
-    function Hj(UU, jU) {
-      let eU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      fj((nU => (0, XU.jsx)(oj, {
-        race: UU,
-        result: jU,
-        close: nU,
-        sting: eU
+    function VP(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      XP((Me => (0, We.jsx)(kP, {
+        race: ee,
+        result: Pe,
+        close: Me,
+        sting: Ne
       })))
     }
 
-    function Dj(UU) {
-      fj((jU => (0, XU.jsx)(Nj, {
-        opened: UU,
-        close: jU
+    function FP(ee) {
+      XP((Pe => (0, We.jsx)(zP, {
+        opened: ee,
+        close: Pe
       })))
     }
 
-    function Rj(UU) {
+    function SP(ee) {
       let {
-        opened: jU
-      } = UU;
-      const eU = (0, aj.c)(!0, !0),
-        nU = "loaded" === eU.status && eU.race.raceId === jU.raceId;
-      return (0, XU.jsx)(Jj, {
-        race: nU ? eU.race : jU,
-        lists: nU ? "loaded" : "loading" === eU.status ? "loading" : "error"
+        opened: Pe
+      } = ee;
+      const Ne = (0, uP.d)(!0, !0),
+        Me = "loaded" === Ne.status && Ne.race.raceId === Pe.raceId;
+      return (0, We.jsx)(mP, {
+        race: Me ? Ne.race : Pe,
+        lists: Me ? "loaded" : "loading" === Ne.status ? "loading" : "error"
       })
     }
 
-    function Lj(UU) {
+    function ZP(ee) {
       let {
-        race: jU,
-        close: eU
-      } = UU;
+        race: Pe,
+        close: Ne
+      } = ee;
       const {
-        t: nU,
-        selectedLanguage: OU
-      } = (0, pU.P)(), KU = jU.own.team, TU = oU(nU, KU), [wU, qU] = Tj(jU, KU);
-      if (zj(!0), null !== wU) return wU;
-      const uU = UU => (0, pU.h)(OU.code, "teamRace:dates", UU, {
+        t: Me,
+        selectedLanguage: ye
+      } = (0, Ye.D)(), te = Pe.own.team, le = ke(Me, te), [se, Qe] = lP(Pe, te);
+      if (HP(!0), null !== se) return se;
+      const xe = ee => (0, Ye.g)(ye.code, "teamRace:dates", ee, {
         day: "numeric",
         month: "short"
       });
-      return (0, XU.jsxs)("div", {
+      return (0, We.jsxs)("div", {
         className: "PremiumCurrencyPurchase TeamRace",
-        children: [(0, XU.jsx)("div", {
+        children: [(0, We.jsx)("div", {
           className: "TeamRaceKicker SmallTextBold",
-          children: nU("teamRace:dates", {
-            from: uU(jU.startsAtMs),
-            to: uU(jU.endsAtMs)
+          children: Me("teamRace:dates", {
+            from: xe(Pe.startsAtMs),
+            to: xe(Pe.endsAtMs)
           })
-        }), (0, XU.jsxs)("div", {
-          className: FU()("TeamRaceReveal", EU(KU)),
-          children: [(0, XU.jsxs)("div", {
+        }), (0, We.jsxs)("div", {
+          className: qe()("TeamRaceReveal", De(te)),
+          children: [(0, We.jsxs)("div", {
             className: "TeamRaceRevealEmblem",
-            children: [(0, XU.jsx)(sU, {}), (0, XU.jsx)(NU.d, {
-              team: KU,
+            children: [(0, We.jsx)(fe, {}), (0, We.jsx)(ze.e, {
+              team: te,
               large: !0
             })]
-          }), (0, XU.jsx)("div", {
+          }), (0, We.jsx)("div", {
             className: "PremiumCurrencyPurchaseTitle SmallTextBold TeamRaceOwnTeam",
-            children: nU("teamRace:yourTeam", {
-              team: TU
+            children: Me("teamRace:yourTeam", {
+              team: le
             })
           })]
-        }), (0, XU.jsx)(rU, {
-          race: jU
-        }), (0, XU.jsx)("div", {
+        }), (0, We.jsx)(pe, {
+          race: Pe
+        }), (0, We.jsx)("div", {
           className: "TeamRaceLine TeamRaceMostWins SmallTextBold",
-          children: (0, XU.jsx)(PU, {
+          children: (0, We.jsx)(ae, {
             labelKey: "teamRace:mostWins"
           })
-        }), (0, XU.jsx)("div", {
+        }), (0, We.jsx)("div", {
           className: "TeamRaceLine",
-          children: nU("teamRace:howItScores", {
-            team: TU
+          children: Me("teamRace:howItScores", {
+            team: le
           })
-        }), (0, XU.jsx)(Uj, {
-          race: jU,
-          team: KU,
-          openPrize: qU
-        }), (0, XU.jsx)(AU.o, {
+        }), (0, We.jsx)(eP, {
+          race: Pe,
+          team: te,
+          openPrize: Qe
+        }), (0, We.jsx)(Re.m, {
           className: "TeamRaceAction",
           onClick: () => {
-            eU(), Dj(jU)
+            Ne(), FP(Pe)
           },
-          children: nU("teamRace:letsGo")
+          children: Me("teamRace:letsGo")
         })]
       })
     }
 
-    function Sj(UU) {
+    function jP(ee) {
       let {
-        race: jU,
-        close: eU,
-        from: nU
-      } = UU;
+        race: Pe,
+        close: Ne,
+        from: Me
+      } = ee;
       const {
-        t: FU
-      } = (0, pU.P)();
-      return (0, XU.jsxs)(AU.Z, {
+        t: qe
+      } = (0, Ye.D)();
+      return (0, We.jsxs)(Re.Z, {
         className: "TeamRaceLeaderboardLink",
         analyticsClick: {
           id: "team_race.leaderboard",
-          value: nU
+          value: Me
         },
         onClick: () => {
-          eU(),
-            function(UU) {
-              fj((() => (0, XU.jsx)(Rj, {
-                opened: UU
+          Ne(),
+            function(ee) {
+              XP((() => (0, We.jsx)(SP, {
+                opened: ee
               })), !0)
-            }(jU)
+            }(Pe)
         },
-        children: [(0, XU.jsx)(qU.c, {
+        children: [(0, We.jsx)(Qe.b, {
           name: "ranking-star"
-        }), " ", FU("teamRace:leaderboard")]
+        }), " ", qe("teamRace:leaderboard")]
       })
     }
 
-    function cj(UU) {
+    function KP(ee) {
       let {
-        race: jU,
-        close: eU
-      } = UU;
+        race: Pe,
+        close: Ne
+      } = ee;
       const {
-        t: nU
-      } = (0, pU.P)(), {
-        team: OU,
-        superGems: KU,
-        place: TU
-      } = jU.own, wU = oU(nU, OU);
-      return (0, XU.jsxs)("div", {
-        className: FU()("TeamRaceYou SmallTextBold", EU(OU)),
-        children: [(0, XU.jsxs)("span", {
+        t: Me
+      } = (0, Ye.D)(), {
+        team: ye,
+        superGems: te,
+        place: le
+      } = Pe.own, se = ke(Me, ye);
+      return (0, We.jsxs)("div", {
+        className: qe()("TeamRaceYou SmallTextBold", De(ye)),
+        children: [(0, We.jsxs)("span", {
           className: "TeamRaceYouScore",
-          children: [(0, XU.jsx)(NU.d, {
-            team: OU
-          }), 0 === KU && nU("teamRace:yourTeam", {
-            team: wU
-          }), KU > 0 && (0, XU.jsxs)(XU.Fragment, {
-            children: [(0, XU.jsx)(PU, {
+          children: [(0, We.jsx)(ze.e, {
+            team: ye
+          }), 0 === te && Me("teamRace:yourTeam", {
+            team: se
+          }), te > 0 && (0, We.jsxs)(We.Fragment, {
+            children: [(0, We.jsx)(ae, {
               labelKey: "teamRace:yourScore",
-              gems: KU
-            }), null !== TU && (0, XU.jsx)("span", {
+              gems: te
+            }), null !== le && (0, We.jsx)("span", {
               className: "TeamRacePlace",
-              children: nU("teamRace:placeOnTeam", {
-                place: TU.toLocaleString(),
-                team: wU
+              children: Me("teamRace:placeOnTeam", {
+                place: le.toLocaleString(),
+                team: se
               })
             })]
           })]
-        }), (0, XU.jsx)(Sj, {
-          race: jU,
-          close: eU,
+        }), (0, We.jsx)(jP, {
+          race: Pe,
+          close: Ne,
           from: "panel"
-        }), (0, XU.jsx)(wj, {
-          race: jU
+        }), (0, We.jsx)(sP, {
+          race: Pe
         })]
       })
     }
 
-    function Nj(UU) {
+    function zP(ee) {
       let {
-        opened: jU,
-        close: eU
-      } = UU;
+        opened: Pe,
+        close: Ne
+      } = ee;
       const {
-        t: nU
-      } = (0, pU.P)(), FU = function(UU) {
-        const jU = (0, aj.c)(!0);
-        return "loaded" === jU.status && jU.race.raceId === UU.raceId ? jU.race : UU
-      }(jU), [OU, KU] = Tj(FU, FU.own.team);
-      return null !== OU ? OU : (0, XU.jsxs)("div", {
+        t: Me
+      } = (0, Ye.D)(), qe = function(ee) {
+        const Pe = (0, uP.d)(!0);
+        return "loaded" === Pe.status && Pe.race.raceId === ee.raceId ? Pe.race : ee
+      }(Pe), [ye, te] = lP(qe, qe.own.team);
+      return null !== ye ? ye : (0, We.jsxs)("div", {
         className: "PremiumCurrencyPurchase TeamRace",
-        children: [(0, XU.jsxs)("div", {
+        children: [(0, We.jsxs)("div", {
           className: "TeamRaceHead",
-          children: [(0, XU.jsx)("div", {
+          children: [(0, We.jsx)("div", {
             className: "PremiumCurrencyPurchaseTitle SmallTextBold",
-            children: nU("teamRace:title")
-          }), (0, XU.jsx)(YU, {
-            race: FU
+            children: Me("teamRace:title")
+          }), (0, We.jsx)(Ae, {
+            race: qe
           })]
-        }), (0, XU.jsx)(rU, {
-          race: FU
-        }), (0, XU.jsx)("div", {
+        }), (0, We.jsx)(pe, {
+          race: qe
+        }), (0, We.jsx)("div", {
           className: "TeamRaceLine TeamRaceMostWins SmallTextBold",
-          children: (0, XU.jsx)(PU, {
+          children: (0, We.jsx)(ae, {
             labelKey: "teamRace:mostWins"
           })
-        }), (0, XU.jsx)(cj, {
-          race: FU,
-          close: eU
-        }), (0, XU.jsx)(Uj, {
-          race: FU,
-          team: FU.own.team,
-          openPrize: KU
-        }), Date.now() < FU.endsAtMs && (0, XU.jsx)(AU.o, {
+        }), (0, We.jsx)(KP, {
+          race: qe,
+          close: Ne
+        }), (0, We.jsx)(eP, {
+          race: qe,
+          team: qe.own.team,
+          openPrize: te
+        }), Date.now() < qe.endsAtMs && (0, We.jsx)(Re.m, {
           className: "TeamRaceAction",
           analyticsClick: {
             id: "team_race.open_store"
           },
           onClick: () => {
-            eU(), (0, uU.s)({
+            Ne(), (0, xe.o)({
               mode: "self",
               source: "teamRace"
             })
           },
-          children: nU("teamRace:openStore")
-        }), (0, XU.jsx)(ej, {
-          race: FU,
-          close: eU
+          children: Me("teamRace:openStore")
+        }), (0, We.jsx)(NP, {
+          race: qe,
+          close: Ne
         })]
       })
     }
 
-    function Xj(UU) {
+    function WP(ee) {
       let {
-        race: jU,
-        result: eU,
-        className: nU
-      } = UU;
+        race: Pe,
+        result: Ne,
+        className: Me
+      } = ee;
       const {
-        t: OU
-      } = (0, pU.P)(), {
-        team: KU,
-        superGems: TU,
-        place: wU
-      } = jU.own, qU = eU.winningTeam === KU && "top" !== eU.ownPrize && "skin" !== eU.ownPrize && null !== wU && wU <= jU.prizePlaces, uU = null !== wU && !qU;
-      return (0, XU.jsxs)("span", {
-        className: FU()("TeamRaceFinalScore", nU, EU(KU)),
-        children: [(0, XU.jsx)(PU, {
+        t: ye
+      } = (0, Ye.D)(), {
+        team: te,
+        superGems: le,
+        place: se
+      } = Pe.own, Qe = Ne.winningTeam === te && "top" !== Ne.ownPrize && "skin" !== Ne.ownPrize && null !== se && se <= Pe.prizePlaces, xe = null !== se && !Qe;
+      return (0, We.jsxs)("span", {
+        className: qe()("TeamRaceFinalScore", Me, De(te)),
+        children: [(0, We.jsx)(ae, {
           labelKey: "teamRace:yourScore",
-          gems: TU
-        }), uU && (0, XU.jsx)("span", {
+          gems: le
+        }), xe && (0, We.jsx)("span", {
           className: "TeamRacePlace",
-          children: OU("teamRace:placeOnTeam", {
-            place: wU.toLocaleString(),
-            team: oU(OU, KU)
+          children: ye("teamRace:placeOnTeam", {
+            place: se.toLocaleString(),
+            team: ke(ye, te)
           })
         })]
       })
     }
 
-    function oj(UU) {
+    function kP(ee) {
       let {
-        race: jU,
-        result: eU,
-        close: nU,
-        sting: OU
-      } = UU;
+        race: Pe,
+        result: Ne,
+        close: Me,
+        sting: ye
+      } = ee;
       const {
-        t: KU
-      } = (0, pU.P)(), {
-        winningTeam: TU,
-        ownPrize: uU,
-        restPrizeTo: lU
-      } = eU, {
-        team: JU,
-        superGems: WU
-      } = jU.own, aU = TU === JU, zU = jU.prizes[JU], fU = oU(KU, JU), tU = MU(null !== uU && void 0 !== uU ? uU : "skin"), HU = xU(KU, zU, tU), DU = null === uU ? null : "rest" === uU ? zU.restPack : zU.topPack, RU = "rest" === uU && !0 === eU.ownHyperPiece, [LU, SU] = Tj(jU, JU);
-      return zj(OU && null !== uU), null !== LU ? LU : (0, XU.jsxs)("div", {
-        className: FU()("PremiumCurrencyPurchase TeamRace", {
-          TeamRaceLost: !aU,
-          TeamRaceWithHyperPiece: RU
+        t: te
+      } = (0, Ye.D)(), {
+        winningTeam: le,
+        ownPrize: xe,
+        restPrizeTo: Le
+      } = Ne, {
+        team: me,
+        superGems: he
+      } = Pe.own, ue = le === me, He = Pe.prizes[me], Xe = ke(te, me), de = ie(null !== xe && void 0 !== xe ? xe : "skin"), Ve = Oe(te, He, de), Fe = null === xe ? null : "rest" === xe ? He.restPack : He.topPack, Se = "rest" === xe && !0 === Ne.ownHyperPiece, [Ze, je] = lP(Pe, me);
+      return HP(ye && null !== xe), null !== Ze ? Ze : (0, We.jsxs)("div", {
+        className: qe()("PremiumCurrencyPurchase TeamRace", {
+          TeamRaceLost: !ue,
+          TeamRaceWithHyperPiece: Se
         }),
-        children: [(0, XU.jsxs)("div", {
-          className: FU()("PremiumCurrencyPurchaseTitle SmallTextBold TeamRaceOwnTeam TeamRaceResultTitle", EU(TU)),
-          children: [aU && (0, XU.jsxs)(XU.Fragment, {
-            children: [(0, XU.jsx)(qU.c, {
+        children: [(0, We.jsxs)("div", {
+          className: qe()("PremiumCurrencyPurchaseTitle SmallTextBold TeamRaceOwnTeam TeamRaceResultTitle", De(le)),
+          children: [ue && (0, We.jsxs)(We.Fragment, {
+            children: [(0, We.jsx)(Qe.b, {
               name: "trophy"
-            }), " ", KU("teamRace:won", {
-              team: fU
+            }), " ", te("teamRace:won", {
+              team: Xe
             })]
-          }), !aU && (0, XU.jsxs)(XU.Fragment, {
-            children: [(0, XU.jsx)(NU.d, {
-              team: TU
-            }), " ", KU("teamRace:otherTeamWon", {
-              team: oU(KU, TU)
+          }), !ue && (0, We.jsxs)(We.Fragment, {
+            children: [(0, We.jsx)(ze.e, {
+              team: le
+            }), " ", te("teamRace:otherTeamWon", {
+              team: ke(te, le)
             })]
           })]
-        }), null !== uU && (0, XU.jsxs)(kU, {
-          prizes: zU,
-          piece: tU,
+        }), null !== xe && (0, We.jsxs)(Ce, {
+          prizes: He,
+          piece: de,
           reveal: !0,
-          name: HU,
+          name: Ve,
           onOpen: () => {
-            SU(tU)
+            je(de)
           },
-          children: [(0, XU.jsx)("div", {
+          children: [(0, We.jsx)("div", {
             className: "TeamRaceHeroLabel SmallTextBold",
-            children: KU("teamRace:youGot")
-          }), (0, XU.jsx)("div", {
+            children: te("teamRace:youGot")
+          }), (0, We.jsx)("div", {
             className: "TeamRaceHeroName",
-            children: HU
-          }), "top" === uU && (0, XU.jsx)(bU, {
-            team: JU
-          }), WU > 0 && (0, XU.jsx)(Xj, {
+            children: Ve
+          }), "top" === xe && (0, We.jsx)(Ie, {
+            team: me
+          }), he > 0 && (0, We.jsx)(WP, {
             className: "TeamRaceHeroScore",
-            race: jU,
-            result: eU
+            race: Pe,
+            result: Ne
           })]
-        }), RU && (0, XU.jsx)(nj, {
-          prizes: zU,
-          openPrize: SU
-        }), (0, XU.jsx)(rU, {
-          race: jU
-        }), aU && null === uU && (0, XU.jsx)("div", {
+        }), Se && (0, We.jsx)(MP, {
+          prizes: He,
+          openPrize: je
+        }), (0, We.jsx)(pe, {
+          race: Pe
+        }), ue && null === xe && (0, We.jsx)("div", {
           className: "TeamRaceLine",
-          children: KU("spentDuringRace" === lU ? "teamRace:notQualifiedScored" : "teamRace:notQualifiedOpened", {
-            team: fU
+          children: te("spentDuringRace" === Le ? "teamRace:notQualifiedScored" : "teamRace:notQualifiedOpened", {
+            team: Xe
           })
-        }), !aU && (0, XU.jsx)("div", {
+        }), !ue && (0, We.jsx)("div", {
           className: "TeamRaceLine",
-          children: KU("teamRace:lostThanks", {
-            team: fU
+          children: te("teamRace:lostThanks", {
+            team: Xe
           })
-        }), !aU && WU > 0 && (0, XU.jsx)(Xj, {
+        }), !ue && he > 0 && (0, We.jsx)(WP, {
           className: "TeamRaceLine",
-          race: jU,
-          result: eU
-        }), !aU && (0, XU.jsx)("div", {
+          race: Pe,
+          result: Ne
+        }), !ue && (0, We.jsx)("div", {
           className: "TeamRaceLine TeamRaceMuted",
-          children: KU("teamRace:lostNoPrize")
-        }), !aU && eU.ownBadge && (0, XU.jsxs)("div", {
+          children: te("teamRace:lostNoPrize")
+        }), !ue && Ne.ownBadge && (0, We.jsxs)("div", {
           className: "TeamRaceLine TeamRaceLostBadge",
-          children: [(0, XU.jsx)(bU, {
-            team: JU
-          }), KU("teamRace:lostBadge", {
-            team: fU,
-            places: jU.topPlaces
+          children: [(0, We.jsx)(Ie, {
+            team: me
+          }), te("teamRace:lostBadge", {
+            team: Xe,
+            places: Pe.topPlaces
           })]
-        }), (0, XU.jsxs)("div", {
+        }), (0, We.jsxs)("div", {
           className: "TeamRaceActions",
-          children: [(0, XU.jsx)(Sj, {
-            race: jU,
-            close: nU,
+          children: [(0, We.jsx)(jP, {
+            race: Pe,
+            close: Me,
             from: "result"
-          }), (0, XU.jsx)(AU.o, {
+          }), (0, We.jsx)(Re.m, {
             className: "TeamRaceAction",
-            analyticsClick: null !== DU ? {
+            analyticsClick: null !== Fe ? {
               id: "team_race.wear_it",
-              value: null !== uU && void 0 !== uU ? uU : void 0
+              value: null !== xe && void 0 !== xe ? xe : void 0
             } : void 0,
             onClick: () => {
-              nU(), null !== DU && (0, wU.c)("packGranted")
+              Me(), null !== Fe && (0, se.c)("packGranted")
             },
-            children: KU(null !== DU ? "teamRace:wearIt" : "general:ok")
+            children: te(null !== Fe ? "teamRace:wearIt" : "general:ok")
           })]
         })]
       })
     }
   },
-  38943: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => FU
+  38488: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => qe
     });
-    var nU = eU(3454);
+    var Me = Ne(3377);
 
-    function FU(UU) {
-      return UU === (0, nU.h)().WG ? (0, nU.h)().rG : UU
+    function qe(ee) {
+      return ee === (0, Me.g)().Cp ? (0, Me.g)().Ip : ee
     }
   },
-  38931: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      soundManager: () => XU,
-      soundVolumes: () => SU
+  38478: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      soundManager: () => ke,
+      soundVolumes: () => Ke
     });
-    var nU = eU(13544),
-      FU = eU(938),
-      OU = eU(8051),
-      pU = eU(13538),
-      KU = eU(38939),
-      TU = eU(38993),
-      wU = eU(38943),
-      qU = eU(486),
-      uU = eU.n(qU),
-      AU = eU(3454),
-      lU = eU(38984),
-      JU = eU(22),
-      WU = eU(15),
-      aU = eU(38947),
-      zU = eU(38949),
-      fU = eU(38957),
-      tU = eU(38959),
-      HU = eU(38969),
-      DU = eU(38974),
-      RU = eU(38980);
-    const LU = new Set(["note"]),
-      SU = {
+    var Me = Ne(13351),
+      qe = Ne(923),
+      ye = Ne(7918),
+      Ye = Ne(13347),
+      te = Ne(38486),
+      le = Ne(38541),
+      se = Ne(38488),
+      Qe = Ne(468),
+      xe = Ne.n(Qe),
+      Re = Ne(3377),
+      Le = Ne(38536),
+      me = Ne(29),
+      he = Ne(23),
+      ue = Ne(38493),
+      He = Ne(38495),
+      Xe = Ne(38500),
+      de = Ne(38505),
+      Ve = Ne(38507),
+      Fe = Ne(38517),
+      Se = Ne(38526),
+      Ze = Ne(38529);
+    const je = new Set(["note"]),
+      Ke = {
         gunHeadshot: .96,
         bulletShellBounce: .18,
         firstPersonReload: .24,
         thirdPersonReload: .08,
         gunShot: .4
       };
-    const cU = {
-      stop: () => cU,
-      fade: () => cU,
-      rate: () => cU,
+    const ze = {
+      stop: () => ze,
+      fade: () => ze,
+      rate: () => ze,
       stopsAtOnce: () => !1,
       isAlive: () => !1,
       getDurationMs: () => 0,
       getVolume: () => 0,
       getRelativeVolume: () => 0,
-      setRelativeVolume: () => cU,
-      setPannerAttr: () => cU,
-      setPosition: () => cU,
-      setMuffle: () => cU
+      setRelativeVolume: () => ze,
+      setPannerAttr: () => ze,
+      setPosition: () => ze,
+      setMuffle: () => ze
     };
-    class NU {
-      constructor(UU, jU) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new TU.e, this._volumeMultiplier.setMultiplierType("globalVolume", jU), this._howl = (0, KU.countDecodesAs)(new OU.Howl({
-          src: [...(0, nU.r)(UU).src],
+    class We {
+      constructor(ee, Pe) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new le.g, this._volumeMultiplier.setMultiplierType("globalVolume", Pe), this._howl = (0, te.countDecodesAs)(new ye.Howl({
+          src: [...(0, Me.q)(ee).src],
           pool: 15
         }), "sound"), this._howl.once("loaderror", (() => {
           this._loadFailed = !0
         }))
       }
       play() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const jU = this._howl.play(pU.b);
-        UU && this._howl.loop(!0, jU);
-        let eU = 1;
-        (0, pU.c)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), jU);
-        const nU = {
+        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const Pe = this._howl.play(Ye.d);
+        ee && this._howl.loop(!0, Pe);
+        let Ne = 1;
+        (0, Ye.f)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), Pe);
+        const Me = {
           stop: () => {
-            var UU;
-            return null === (UU = this.liveHowl()) || void 0 === UU || UU.stop(jU), nU
+            var ee;
+            return null === (ee = this.liveHowl()) || void 0 === ee || ee.stop(Pe), Me
           },
-          fade: (UU, eU, FU) => {
-            var OU;
-            return null === (OU = this.liveHowl()) || void 0 === OU || OU.fade(UU, eU, FU, jU), nU
+          fade: (ee, Ne, qe) => {
+            var ye;
+            return null === (ye = this.liveHowl()) || void 0 === ye || ye.fade(ee, Ne, qe, Pe), Me
           },
-          rate: UU => {
-            var eU;
-            return null === (eU = this.liveHowl()) || void 0 === eU || eU.rate(UU, jU), nU
+          rate: ee => {
+            var Ne;
+            return null === (Ne = this.liveHowl()) || void 0 === Ne || Ne.rate(ee, Pe), Me
           },
-          stopsAtOnce: () => this._howl.playing(jU) && !this._howl._playLock,
+          stopsAtOnce: () => this._howl.playing(Pe) && !this._howl._playLock,
           isAlive: () => {
-            const UU = this._howl._soundById(jU);
-            return !this._loadFailed && !!UU && !UU._ended
+            const ee = this._howl._soundById(Pe);
+            return !this._loadFailed && !!ee && !ee._ended
           },
-          getDurationMs: () => this._howl._soundById(jU) ? 1e3 * this._howl.duration(jU) / this._howl.rate(jU) : 0,
-          getVolume: () => eU * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => eU,
-          setRelativeVolume: UU => {
-            if (UU > 1) throw new Error("Volume should be <= 1");
-            eU = WU.e.get("soundOnFromAd") ? UU : 0;
-            const FU = this.liveHowl();
-            return FU && (0, pU.c)(FU, Math.min(1, eU * this._volumeMultiplier.getTotalMultipliedVal()), jU), nU
+          getDurationMs: () => this._howl._soundById(Pe) ? 1e3 * this._howl.duration(Pe) / this._howl.rate(Pe) : 0,
+          getVolume: () => Ne * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => Ne,
+          setRelativeVolume: ee => {
+            if (ee > 1) throw new Error("Volume should be <= 1");
+            Ne = he.d.get("soundOnFromAd") ? ee : 0;
+            const qe = this.liveHowl();
+            return qe && (0, Ye.f)(qe, Math.min(1, Ne * this._volumeMultiplier.getTotalMultipliedVal()), Pe), Me
           },
-          setPannerAttr: UU => {
+          setPannerAttr: ee => {
             let {
-              coneInnerAngle: eU,
-              coneOuterAngle: FU = 360,
-              coneOuterGain: OU,
-              distanceModel: pU,
-              maxDistance: KU,
-              panningModel: TU,
-              refDistance: wU,
-              rolloffFactor: qU
-            } = UU;
+              coneInnerAngle: Ne,
+              coneOuterAngle: qe = 360,
+              coneOuterGain: ye,
+              distanceModel: Ye,
+              maxDistance: te,
+              panningModel: le,
+              refDistance: se,
+              rolloffFactor: Qe
+            } = ee;
             return this._setPannerAttr({
-              id: jU,
-              coneInnerAngle: eU,
-              coneOuterAngle: FU,
-              coneOuterGain: OU,
-              distanceModel: pU,
-              maxDistance: KU,
-              panningModel: TU,
-              refDistance: wU,
-              rolloffFactor: qU
-            }), nU
+              id: Pe,
+              coneInnerAngle: Ne,
+              coneOuterAngle: qe,
+              coneOuterGain: ye,
+              distanceModel: Ye,
+              maxDistance: te,
+              panningModel: le,
+              refDistance: se,
+              rolloffFactor: Qe
+            }), Me
           },
-          setPosition: UU => {
-            var eU;
-            return null === (eU = this.liveHowl()) || void 0 === eU || eU.pos(UU[2], UU[1], UU[0], jU), nU
+          setPosition: ee => {
+            var Ne;
+            return null === (Ne = this.liveHowl()) || void 0 === Ne || Ne.pos(ee[2], ee[1], ee[0], Pe), Me
           },
-          setMuffle: UU => {
-            const eU = this.liveHowl();
-            return eU && (0, RU.c)(eU, jU, UU), nU
+          setMuffle: ee => {
+            const Ne = this.liveHowl();
+            return Ne && (0, Ze.c)(Ne, Pe, ee), Me
           }
         };
-        return nU
+        return Me
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -1425,143 +1426,143 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, pU.f)(this._howl, (() => {
+        (0, Ye.i)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(UU) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", UU), this._howl.volume(UU)
+      setGlobalVolume(ee) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", ee), this._howl.volume(ee)
       }
-      _setPannerAttr(UU) {
+      _setPannerAttr(ee) {
         let {
-          id: jU,
-          coneInnerAngle: eU = 360,
-          coneOuterAngle: nU = 360,
-          coneOuterGain: FU = 0,
-          distanceModel: OU = "inverse",
-          maxDistance: pU = 1e3,
-          panningModel: KU = "HRTF",
-          refDistance: TU = lU.e,
-          rolloffFactor: wU = 1
-        } = UU;
-        const qU = this.liveHowl();
-        if (null === qU) return;
-        qU.pannerAttr({
-          coneOuterAngle: nU
-        }, jU);
-        const uU = {
-          coneInnerAngle: eU,
-          coneOuterAngle: nU,
-          coneOuterGain: FU,
-          distanceModel: OU,
-          maxDistance: pU,
-          panningModel: KU,
-          refDistance: TU,
-          rolloffFactor: wU
+          id: Pe,
+          coneInnerAngle: Ne = 360,
+          coneOuterAngle: Me = 360,
+          coneOuterGain: qe = 0,
+          distanceModel: ye = "inverse",
+          maxDistance: Ye = 1e3,
+          panningModel: te = "HRTF",
+          refDistance: le = Le.f,
+          rolloffFactor: se = 1
+        } = ee;
+        const Qe = this.liveHowl();
+        if (null === Qe) return;
+        Qe.pannerAttr({
+          coneOuterAngle: Me
+        }, Pe);
+        const xe = {
+          coneInnerAngle: Ne,
+          coneOuterAngle: Me,
+          coneOuterGain: qe,
+          distanceModel: ye,
+          maxDistance: Ye,
+          panningModel: te,
+          refDistance: le,
+          rolloffFactor: se
         };
-        qU.pannerAttr(uU, jU)
+        Qe.pannerAttr(xe, Pe)
       }
     }
-    const XU = new class {
+    const ke = new class {
       constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new aU.d, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, JU.m.subscribe("appManagerUpdated|soundVolume", (UU => {
-          const jU = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const eU of jU) eU.setGlobalVolume(UU)
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new ue.e, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, me.l.subscribe("appManagerUpdated|soundVolume", (ee => {
+          const Pe = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const Ne of Pe) Ne.setGlobalVolume(ee)
         }))
       }
-      play(UU, jU) {
-        var eU;
-        let OU, pU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (eU = (0, AU.h)()) || void 0 === eU ? void 0 : eU.rG,
-          KU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : lU.d,
-          TU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : lU.e,
-          qU = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var JU;
-        (0, AU.h)() ? OU = !!Array.isArray(pU) || (0, wU.b)(pU) !== (null === (JU = (0, AU.h)()) || void 0 === JU ? void 0 : JU.rG): OU = !1;
-        const WU = (0, nU.j)(UU),
-          zU = this.loadSound(OU ? this.spatialSounds : this.stereoSounds, UU);
-        if (!OU) {
-          const UU = zU.play(qU);
-          return UU.setRelativeVolume(jU), UU
+      play(ee, Pe) {
+        var Ne;
+        let ye, Ye = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (Ne = (0, Re.g)()) || void 0 === Ne ? void 0 : Ne.Ip,
+          te = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Le.d,
+          le = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Le.f,
+          Qe = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var me;
+        (0, Re.g)() ? ye = !!Array.isArray(Ye) || (0, se.d)(Ye) !== (null === (me = (0, Re.g)()) || void 0 === me ? void 0 : me.Ip): ye = !1;
+        const he = (0, Me.i)(ee),
+          He = this.loadSound(ye ? this.spatialSounds : this.stereoSounds, ee);
+        if (!ye) {
+          const ee = He.play(Qe);
+          return ee.setRelativeVolume(Pe), ee
         }
-        const fU = (0, AU.h)(),
-          tU = Array.isArray(pU) ? pU : fU.OE.jR(pU),
-          HU = fU.OE.jR(fU.rG);
-        if (!tU || uU().sqrDist(tU, HU) > KU * KU) return cU;
-        let RU;
-        if (!qU) {
+        const Xe = (0, Re.g)(),
+          de = Array.isArray(Ye) ? Ye : Xe.pW.oV(Ye),
+          Ve = Xe.pW.oV(Xe.Ip);
+        if (!de || xe().sqrDist(de, Ve) > te * te) return ze;
+        let Fe;
+        if (!Qe) {
           if (!this.spatialVoices.admit({
-              group: LU.has(WU) ? null : (0, aU.h)(UU),
-              loudness: (0, aU.f)(jU, uU().Xq(tU, HU), TU),
+              group: je.has(he) ? null : (0, ue.j)(ee),
+              loudness: (0, ue.h)(Pe, xe().sl(de, Ve), le),
               startMs: performance.now(),
               getDurationMs: () => {
-                var UU, jU;
-                return null !== (UU = null === (jU = RU) || void 0 === jU ? void 0 : jU.getDurationMs()) && void 0 !== UU ? UU : 0
+                var ee, Pe;
+                return null !== (ee = null === (Pe = Fe) || void 0 === Pe ? void 0 : Pe.getDurationMs()) && void 0 !== ee ? ee : 0
               },
               isAlive: () => {
-                var UU, jU;
-                return null !== (UU = null === (jU = RU) || void 0 === jU ? void 0 : jU.isAlive()) && void 0 !== UU && UU
+                var ee, Pe;
+                return null !== (ee = null === (Pe = Fe) || void 0 === Pe ? void 0 : Pe.isAlive()) && void 0 !== ee && ee
               },
               canStop: () => {
-                var UU, jU;
-                return null !== (UU = null === (jU = RU) || void 0 === jU ? void 0 : jU.stopsAtOnce()) && void 0 !== UU && UU
+                var ee, Pe;
+                return null !== (ee = null === (Pe = Fe) || void 0 === Pe ? void 0 : Pe.stopsAtOnce()) && void 0 !== ee && ee
               },
               stop: () => {
-                var UU;
-                null === (UU = RU) || void 0 === UU || UU.stop()
+                var ee;
+                null === (ee = Fe) || void 0 === ee || ee.stop()
               }
-            })) return cU
+            })) return ze
         }
-        return RU = zU.play(qU), RU.setRelativeVolume(jU), RU.setPannerAttr({
-          refDistance: TU
-        }), RU.setPosition([tU[0], tU[1] + FU.g.Tl * FU.g.playerEyeToHeightRatio, tU[2]]), !qU && (0, DU.m)() && (0, DU.i)(WU, UU, tU[0] - HU[0], tU[2] - HU[2]), RU
+        return Fe = He.play(Qe), Fe.setRelativeVolume(Pe), Fe.setPannerAttr({
+          refDistance: le
+        }), Fe.setPosition([de[0], de[1] + qe.d.jL * qe.d.playerEyeToHeightRatio, de[2]]), !Qe && (0, Se.f)() && (0, Se.e)(he, ee, de[0] - Ve[0], de[2] - Ve[2]), Fe
       }
-      preload(UU) {
-        const jU = (0, nU.m)(UU) ? [UU] : (0, nU.t)(UU);
-        if (0 === jU.length) throw new Error(`Invalid sound name ${UU} (no sound has it or starts with it)`);
-        for (const eU of jU) this.loadSound(this.stereoSounds, eU)
+      preload(ee) {
+        const Pe = (0, Me.k)(ee) ? [ee] : (0, Me.s)(ee);
+        if (0 === Pe.length) throw new Error(`Invalid sound name ${ee} (no sound has it or starts with it)`);
+        for (const Ne of Pe) this.loadSound(this.stereoSounds, Ne)
       }
-      preloadAtIdle(UU) {
-        let jU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tU.e;
-        const eU = UU.filter((UU => !this.idlePreloads.has(UU)));
-        for (const FU of eU) this.idlePreloads.add(FU);
-        const nU = this.idlePreloadGeneration;
-        (0, fU.b)(eU, {
-          ...jU,
-          ZU: () => nU !== this.idlePreloadGeneration,
-          fetchFile: UU => {
-            this.idlePreloads.delete(UU);
+      preloadAtIdle(ee) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : de.f;
+        const Ne = ee.filter((ee => !this.idlePreloads.has(ee)));
+        for (const qe of Ne) this.idlePreloads.add(qe);
+        const Me = this.idlePreloadGeneration;
+        (0, Xe.b)(Ne, {
+          ...Pe,
+          fN: () => Me !== this.idlePreloadGeneration,
+          fetchFile: ee => {
+            this.idlePreloads.delete(ee);
             try {
-              return this.preload(UU), Promise.resolve()
-            } catch (jU) {
-              return Promise.reject(jU)
+              return this.preload(ee), Promise.resolve()
+            } catch (Pe) {
+              return Promise.reject(Pe)
             }
           }
         })
       }
-      loadSound(UU, jU) {
-        const eU = UU[jU];
-        if (eU) return eU;
-        const FU = this.makeSound(UU, jU);
-        for (const pU of null !== (OU = (0, nU.q)(jU)) && void 0 !== OU ? OU : []) {
-          var OU;
-          UU[pU] || this.makeSound(UU, pU)
+      loadSound(ee, Pe) {
+        const Ne = ee[Pe];
+        if (Ne) return Ne;
+        const qe = this.makeSound(ee, Pe);
+        for (const Ye of null !== (ye = (0, Me.n)(Pe)) && void 0 !== ye ? ye : []) {
+          var ye;
+          ee[Ye] || this.makeSound(ee, Ye)
         }
-        return FU
+        return qe
       }
-      makeSound(UU, jU) {
-        (0, tU.i)(jU);
-        const eU = new NU(jU, WU.e.get("soundVolume"));
-        return UU[jU] = eU, eU
+      makeSound(ee, Pe) {
+        (0, Ve.b)(Pe);
+        const Ne = new We(Pe, he.d.get("soundVolume"));
+        return ee[Pe] = Ne, Ne
       }
       freeSoundsAfterGame() {
-        (0, HU.d)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, Fe.d)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const UU of [this.stereoSounds, this.spatialSounds])
-          for (const [jU, eU] of Object.entries(UU)) !zU.d.has((0, nU.j)(jU)) && eU.loaded() && (eU.unloadOnceIdle(), delete UU[jU])
+        for (const ee of [this.stereoSounds, this.spatialSounds])
+          for (const [Pe, Ne] of Object.entries(ee)) !He.b.has((0, Me.i)(Pe)) && Ne.loaded() && (Ne.unloadOnceIdle(), delete ee[Pe])
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

@@ -1,111 +1,162 @@
 export const id = 272;
 export const ids = [272];
 export const modules = {
-  38882: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => wU
+  38416: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => se
     });
-    var nU = eU(1527),
-      FU = eU(1899),
-      OU = eU(5462),
-      pU = eU(5716),
-      KU = eU(5611),
-      TU = eU(1435);
+    var Me = Ne(1535),
+      qe = Ne(1874),
+      ye = Ne(5379),
+      Ye = Ne(5643),
+      te = Ne(5531),
+      le = Ne(1411);
 
-    function wU(UU) {
+    function se(ee) {
       let {
-        children: jU
-      } = UU;
+        children: Pe
+      } = ee;
       const {
-        t: eU
-      } = (0, nU.P)();
-      return (0, TU.jsxs)(pU.b, {
+        t: Ne
+      } = (0, Me.D)();
+      return (0, le.jsxs)(Ye.b, {
         className: "SocialMenuBox SocialMenuParty",
-        children: [(0, TU.jsx)(KU.g, {
-          label: (0, TU.jsxs)(TU.Fragment, {
-            children: [(0, TU.jsx)(FU.c, {
+        children: [(0, le.jsx)(te.f, {
+          label: (0, le.jsxs)(le.Fragment, {
+            children: [(0, le.jsx)(qe.b, {
               name: "user-group"
-            }), " ", eU("socialBar:party")]
+            }), " ", Ne("socialBar:party")]
           })
-        }), (0, TU.jsx)(OU.c, {}), jU]
+        }), (0, le.jsx)(ye.c, {}), Pe]
       })
     }
   },
-  38922: (UU, jU, eU) => {
-    eU.d(jU, {
-      c: () => TU,
-      d: () => wU,
-      f: () => qU
+  38462: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => le,
+      h: () => se,
+      l: () => Qe
     });
-    var nU = eU(2083),
-      FU = eU(460),
-      OU = eU(1414);
-    const pU = 60;
-    let KU = !1;
+    var Me = Ne(2072),
+      qe = Ne(449),
+      ye = Ne(1381);
+    const Ye = 60;
+    let te = !1;
 
-    function TU(UU) {
-      if (!(0, nU.g)(window.location.pathname)) return void UU();
-      let jU = 0;
-      const eU = () => {
-        jU++, (0, nU.g)(window.location.pathname) && jU < pU ? requestAnimationFrame(eU) : ((0, nU.g)(window.location.pathname) && console.warn("Store: its URL stayed after it closed"), requestAnimationFrame(UU))
+    function le(ee) {
+      if (!(0, Me.g)(window.location.pathname)) return void ee();
+      let Pe = 0;
+      const Ne = () => {
+        Pe++, (0, Me.g)(window.location.pathname) && Pe < Ye ? requestAnimationFrame(Ne) : ((0, Me.g)(window.location.pathname) && console.warn("Store: its URL stayed after it closed"), requestAnimationFrame(ee))
       };
-      requestAnimationFrame(eU)
+      requestAnimationFrame(Ne)
     }
 
-    function wU(UU, jU) {
-      let {
-        forPage: eU
-      } = jU;
-      KU = eU, OU.d.closePage(FU.q.COSMETIC_SHOP), TU(UU)
+    function se() {
+      te = !0, ye.h.closePage(qe.k.COSMETIC_SHOP)
     }
 
-    function qU() {
-      const UU = KU;
-      return KU = !1, UU
+    function Qe() {
+      const ee = te;
+      return te = !1, ee
     }
   },
-  38871: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => wU
+  38471: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => xe
     });
-    var nU = eU(70),
-      FU = eU(15),
-      OU = eU(1527),
-      pU = eU(5122),
-      KU = eU(4599),
-      TU = eU(1435);
+    var Me = Ne(64),
+      qe = Ne(7312),
+      ye = Ne(948),
+      Ye = Ne(4724),
+      te = Ne(1889);
+    const le = 2e3,
+      se = 5e3,
+      Qe = ["pointerdown", "pointermove", "keydown", "wheel", "touchstart", "scroll", "blur", "focus"];
 
-    function wU(UU) {
-      var jU, eU;
+    function xe(ee) {
+      const Pe = (0, te.v)(),
+        xe = ee && !Pe;
+      (0, Me.useEffect)((() => {
+        if (!xe) return;
+        let ee = null,
+          Pe = null,
+          Me = null;
+        const te = () => !document.hasFocus() || document.activeElement instanceof HTMLIFrameElement || (0, Ye.getBillingClient)().purchaseUnderWay,
+          Re = () => {
+            var Ne;
+            null === (Ne = Me) || void 0 === Ne || Ne(), Me = null, null !== ee && (clearTimeout(ee), ee = null), null !== Pe && (clearTimeout(Pe), Pe = null)
+          },
+          Le = () => {
+            (0, qe.k)(!1), (0, qe.j)(!1), Re(), ee = setTimeout((() => {
+              ee = null, Me = (0, ye.d)((() => {
+                Me = null, te() ? Le() : ((0, qe.k)(!0), Pe = setTimeout((() => {
+                  Pe = null, Me = (0, ye.d)((() => {
+                    Me = null, te() ? Le() : (0, qe.j)(!0)
+                  }))
+                }), se - le), Promise.resolve().then((() => Ne(7308))).then((ee => {
+                  ee.startBackgroundGameSetup()
+                }), (ee => {
+                  console.warn("Background game setup: its chunk failed to load", ee)
+                })))
+              }))
+            }), le)
+          };
+        for (const Ne of Qe) window.addEventListener(Ne, Le, {
+          capture: !0,
+          passive: !0
+        });
+        return Le(), () => {
+          for (const ee of Qe) window.removeEventListener(ee, Le, {
+            capture: !0
+          });
+          Re(), (0, qe.k)(!1), (0, qe.j)(!1)
+        }
+      }), [xe])
+    }
+  },
+  38399: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => se
+    });
+    var Me = Ne(64),
+      qe = Ne(23),
+      ye = Ne(1535),
+      Ye = Ne(5023),
+      te = Ne(4525),
+      le = Ne(1411);
+
+    function se(ee) {
+      var Pe, Ne;
       let {
-        page: nU
-      } = UU;
+        page: Me
+      } = ee;
       const {
-        t: pU
-      } = (0, OU.P)(), {
-        gameState: wU
-      } = (0, FU.p)(["gameState"]), uU = null === (jU = (0, KU.n)()) || void 0 === jU || null === (eU = jU.pageTitles) || void 0 === eU ? void 0 : eU[nU];
-      return void 0 === uU || "inGame" === wU ? null : (0, TU.jsx)(qU, {
-        text: pU(uU)
+        t: Ye
+      } = (0, ye.D)(), {
+        gameState: se
+      } = (0, qe.m)(["gameState"]), xe = null === (Pe = (0, te.p)()) || void 0 === Pe || null === (Ne = Pe.pageTitles) || void 0 === Ne ? void 0 : Ne[Me];
+      return void 0 === xe || "inGame" === se ? null : (0, le.jsx)(Qe, {
+        text: Ye(xe)
       })
     }
 
-    function qU(UU) {
+    function Qe(ee) {
       let {
-        text: jU
-      } = UU;
-      const eU = (0, nU.useRef)(null);
-      return (0, pU.d)(eU, {
+        text: Pe
+      } = ee;
+      const Ne = (0, Me.useRef)(null);
+      return (0, Ye.b)(Ne, {
         minScale: .7,
         tooLong: "hide"
-      }), (0, TU.jsx)("h1", {
-        ref: eU,
+      }), (0, le.jsx)("h1", {
+        ref: Ne,
         className: "HomeDesignPageTitle",
-        children: jU
+        children: Pe
       })
     }
   },
-  38877: () => {}
+  38408: () => {}
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

@@ -1,176 +1,158 @@
 export const id = 300;
 export const ids = [300];
 export const modules = {
-  69091: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      MobPreview: () => uU
+  41735: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => ye
     });
-    var nU = eU(70),
-      FU = eU(1406),
-      OU = eU.n(FU),
-      pU = eU(42168),
-      KU = eU(39472),
-      TU = eU(42137),
-      wU = eU(1435);
+    var Me = Ne(64),
+      qe = Ne(5714);
 
-    function qU(UU) {
-      return KU.g.openMob(UU)
-    }
-    const uU = (0, nU.memo)((function(UU) {
-      let {
-        mobType: jU,
-        variation: eU = null,
-        animation: FU = TU.g,
-        className: KU
-      } = UU;
-      const uU = (0, nU.useRef)(null),
-        AU = (0, nU.useMemo)((() => ({
-          mobType: jU,
-          variation: eU,
-          animation: FU
-        })), [jU, eU, FU]);
-      return (0, pU.e)(uU, qU, AU), (0, wU.jsx)("div", {
-        className: OU()("MobPreview", KU),
-        ref: uU
-      })
-    }))
-  },
-  42168: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => OU
-    });
-    var nU = eU(70),
-      FU = eU(5792);
-
-    function OU(UU, jU, eU) {
-      const OU = (0, nU.useRef)(null),
+    function ye(ee, Pe, Ne) {
+      const ye = (0, Me.useRef)(null),
         {
-          width: pU,
-          height: KU
-        } = (0, FU.e)(UU);
-      (0, nU.useEffect)((() => {
-        const eU = jU(UU.current);
-        return OU.current = eU, () => {
-          eU.close(), OU.current = null
+          width: Ye,
+          height: te
+        } = (0, qe.b)(ee);
+      (0, Me.useEffect)((() => {
+        const Ne = Pe(ee.current);
+        return ye.current = Ne, () => {
+          Ne.close(), ye.current = null
         }
-      }), [UU, jU]), (0, nU.useEffect)((() => {
-        pU <= 0 || KU <= 0 || OU.current.resize(pU, KU)
-      }), [pU, KU]), (0, nU.useEffect)((() => {
-        OU.current.show(eU)
-      }), [eU])
+      }), [ee, Pe]), (0, Me.useEffect)((() => {
+        Ye <= 0 || te <= 0 || ye.current.resize(Ye, te)
+      }), [Ye, te]), (0, Me.useEffect)((() => {
+        ye.current.show(Ne)
+      }), [Ne])
     }
   },
-  42137: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => AU,
-      e: () => uU,
-      g: () => TU
+  41703: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => Re,
+      f: () => xe,
+      i: () => le
     });
-    var nU = eU(42146),
-      FU = eU(42143);
+    var Me = Ne(41715),
+      qe = Ne(41709);
 
-    function OU(UU, jU) {
-      let [eU, nU, FU] = UU;
-      return [0, .5, 1].map((UU => ({
-        timeFraction: UU,
+    function ye(ee, Pe) {
+      let [Ne, Me, qe] = ee;
+      return [0, .5, 1].map((ee => ({
+        timeFraction: ee,
         rotation: {
-          tn: "catmull-rom-spline",
-          point: [eU, nU, FU + (.5 === UU ? jU : 0)]
+          iy: "catmull-rom-spline",
+          point: [Ne, Me, qe + (.5 === ee ? Pe : 0)]
         }
       })))
     }
 
-    function pU(UU, jU, eU) {
+    function Ye(ee, Pe, Ne) {
       return {
-        un: 3200,
+        gy: 3200,
         loop: !0,
-        Wn: {
+        By: {
           Root: {
-            timeline: [0, .5, 1].map((UU => ({
-              timeFraction: UU,
+            timeline: [0, .5, 1].map((ee => ({
+              timeFraction: ee,
               position: {
-                tn: "catmull-rom-spline",
-                point: [0, .5 === UU ? .18 : 0, 0]
+                iy: "catmull-rom-spline",
+                point: [0, .5 === ee ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((UU => ({
-              timeFraction: UU,
+            timeline: [0, .25, .75, 1].map((ee => ({
+              timeFraction: ee,
               rotation: {
-                tn: "catmull-rom-spline",
-                point: [0, .25 === UU ? .12 : .75 === UU ? -.12 : 0, 0]
+                iy: "catmull-rom-spline",
+                point: [0, .25 === ee ? .12 : .75 === ee ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: OU(UU, eU)
+            timeline: ye(ee, Ne)
           },
           ArmRightMesh: {
-            timeline: OU(jU, -eU)
+            timeline: ye(Pe, -Ne)
           }
         }
       }
     }
-    const KU = pU([0, 0, 0], [0, 0, 0], .07),
-      TU = (0, FU.c)((0, nU.f)(KU), "mobIdle"),
-      wU = pU([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      qU = pU([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      uU = (0, FU.c)((0, nU.f)(wU), "gunReady"),
-      AU = (0, FU.c)((0, nU.f)(qU), "gunAimed")
+    const te = Ye([0, 0, 0], [0, 0, 0], .07),
+      le = (0, qe.e)((0, Me.d)(te), "mobIdle"),
+      se = Ye([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      Qe = Ye([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      xe = (0, qe.e)((0, Me.d)(se), "gunReady"),
+      Re = (0, qe.e)((0, Me.d)(Qe), "gunAimed")
   },
-  39477: (UU, jU, eU) => {
-    eU.d(jU, {
-      e: () => pU,
-      i: () => qU
+  41709: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => qe,
+      i: () => ye
     });
-    var nU = eU(2098),
-      FU = eU(4964),
-      OU = eU(4985);
+    const Me = new WeakMap;
 
-    function pU(UU) {
-      var jU;
+    function qe(ee, Pe) {
+      return Me.set(ee, Pe), ee
+    }
+
+    function ye(ee) {
+      var Pe;
+      return null !== (Pe = Me.get(ee)) && void 0 !== Pe ? Pe : null
+    }
+  },
+  39e3: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Ye,
+      f: () => Qe
+    });
+    var Me = Ne(2080),
+      qe = Ne(4885),
+      ye = Ne(4900);
+
+    function Ye(ee) {
+      var Pe;
       return {
-        ...FU.b.store,
-        yaw: FU.b.store.yaw + (null !== (jU = nU.e[UU].previewYaw) && void 0 !== jU ? jU : 0)
+        ...qe.d.store,
+        yaw: qe.d.store.yaw + (null !== (Pe = Me.e[ee].previewYaw) && void 0 !== Pe ? Pe : 0)
       }
     }
 
-    function KU(UU, jU) {
-      UU instanceof Promise ? UU.then(jU).catch((UU => {
-        console.error("Couldn't open the preview", UU)
-      })) : jU(UU)
+    function te(ee, Pe) {
+      ee instanceof Promise ? ee.then(Pe).catch((ee => {
+        console.error("Couldn't open the preview", ee)
+      })) : Pe(ee)
     }
-    class TU {
-      constructor(UU) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, KU(UU, (UU => {
-          this.closed ? UU.close() : (this.opened = UU, null !== this.size && UU.resize(this.size.width, this.size.height), null !== this.view && UU.show(this.view))
+    class le {
+      constructor(ee) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, te(ee, (ee => {
+          this.closed ? ee.close() : (this.opened = ee, null !== this.size && ee.resize(this.size.width, this.size.height), null !== this.view && ee.show(this.view))
         }))
       }
-      show(UU) {
-        var jU;
-        this.view = UU, null === (jU = this.opened) || void 0 === jU || jU.show(UU)
+      show(ee) {
+        var Pe;
+        this.view = ee, null === (Pe = this.opened) || void 0 === Pe || Pe.show(ee)
       }
-      resize(UU, jU) {
-        var eU;
+      resize(ee, Pe) {
+        var Ne;
         this.size = {
-          width: UU,
-          height: jU
-        }, null === (eU = this.opened) || void 0 === eU || eU.resize(UU, jU)
+          width: ee,
+          height: Pe
+        }, null === (Ne = this.opened) || void 0 === Ne || Ne.resize(ee, Pe)
       }
       close() {
-        var UU;
-        this.closed = !0, null === (UU = this.opened) || void 0 === UU || UU.close(), this.opened = null
+        var ee;
+        this.closed = !0, null === (ee = this.opened) || void 0 === ee || ee.close(), this.opened = null
       }
     }
-    class wU {
-      constructor(UU) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(UU).then((UU => UU.ready)), KU(UU, (UU => {
-          if (this.closed) UU.close();
+    class se {
+      constructor(ee) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(ee).then((ee => ee.ready)), te(ee, (ee => {
+          if (this.closed) ee.close();
           else {
-            this.opened = UU, null !== this.size && UU.resize(...this.size);
-            for (const [jU, eU] of this.cosmetics) UU.setCosmetic(jU, eU);
-            null !== this.armour && UU.setArmour(this.armour), this.still && UU.setStill(!0), this.parked && UU.setParked(!0)
+            this.opened = ee, null !== this.size && ee.resize(...this.size);
+            for (const [Pe, Ne] of this.cosmetics) ee.setCosmetic(Pe, Ne);
+            null !== this.armour && ee.setArmour(this.armour), this.still && ee.setStill(!0), this.sceneShown && ee.showScene(!0), this.parked && ee.setParked(!0)
           }
         }))
       }
@@ -178,77 +160,81 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var UU, jU;
-        return null !== (UU = null === (jU = this.opened) || void 0 === jU ? void 0 : jU.isReady()) && void 0 !== UU && UU
+        var ee, Pe;
+        return null !== (ee = null === (Pe = this.opened) || void 0 === Pe ? void 0 : Pe.isReady()) && void 0 !== ee && ee
       }
-      setCosmetic(UU, jU) {
-        var eU;
-        this.cosmetics.set(UU, jU), null === (eU = this.opened) || void 0 === eU || eU.setCosmetic(UU, jU)
+      setCosmetic(ee, Pe) {
+        var Ne;
+        this.cosmetics.set(ee, Pe), null === (Ne = this.opened) || void 0 === Ne || Ne.setCosmetic(ee, Pe)
       }
-      setNametag(UU) {
-        var jU;
-        null === (jU = this.opened) || void 0 === jU || jU.setNametag(UU)
+      setNametag(ee) {
+        var Pe;
+        null === (Pe = this.opened) || void 0 === Pe || Pe.setNametag(ee)
       }
-      playEmote(UU) {
-        var jU;
-        null === (jU = this.opened) || void 0 === jU || jU.playEmote(UU)
+      playEmote(ee) {
+        var Pe;
+        null === (Pe = this.opened) || void 0 === Pe || Pe.playEmote(ee)
       }
-      setArmour(UU) {
-        var jU;
-        this.armour = UU, null === (jU = this.opened) || void 0 === jU || jU.setArmour(UU)
+      setArmour(ee) {
+        var Pe;
+        this.armour = ee, null === (Pe = this.opened) || void 0 === Pe || Pe.setArmour(ee)
       }
-      setParked(UU) {
-        var jU;
-        this.parked = UU, null === (jU = this.opened) || void 0 === jU || jU.setParked(UU)
+      showScene(ee) {
+        var Pe;
+        this.sceneShown = ee, null === (Pe = this.opened) || void 0 === Pe || Pe.showScene(ee)
       }
-      setStill(UU) {
-        var jU;
-        this.still = UU, null === (jU = this.opened) || void 0 === jU || jU.setStill(UU)
+      setParked(ee) {
+        var Pe;
+        this.parked = ee, null === (Pe = this.opened) || void 0 === Pe || Pe.setParked(ee)
       }
-      setOrbit(UU) {
-        var jU;
-        null === (jU = this.opened) || void 0 === jU || jU.setOrbit(UU)
+      setStill(ee) {
+        var Pe;
+        this.still = ee, null === (Pe = this.opened) || void 0 === Pe || Pe.setStill(ee)
+      }
+      setOrbit(ee) {
+        var Pe;
+        null === (Pe = this.opened) || void 0 === Pe || Pe.setOrbit(ee)
       }
       resetCamera() {
-        var UU;
-        null === (UU = this.opened) || void 0 === UU || UU.resetCamera()
+        var ee;
+        null === (ee = this.opened) || void 0 === ee || ee.resetCamera()
       }
-      setZoom(UU) {
-        var jU;
-        null === (jU = this.opened) || void 0 === jU || jU.setZoom(UU)
+      setZoom(ee) {
+        var Pe;
+        null === (Pe = this.opened) || void 0 === Pe || Pe.setZoom(ee)
       }
-      async untilDrawn(UU) {
-        var jU;
-        await this.ready, await (null === (jU = this.opened) || void 0 === jU ? void 0 : jU.untilDrawn(UU))
+      async untilDrawn(ee) {
+        var Pe;
+        await this.ready, await (null === (Pe = this.opened) || void 0 === Pe ? void 0 : Pe.untilDrawn(ee))
       }
       drawWaitState() {
-        var UU, jU, eU;
+        var ee, Pe, Ne;
         return null === this.opened ? {
           opened: "false"
-        } : null !== (UU = null === (jU = (eU = this.opened).drawWaitState) || void 0 === jU ? void 0 : jU.call(eU)) && void 0 !== UU ? UU : {}
+        } : null !== (ee = null === (Pe = (Ne = this.opened).drawWaitState) || void 0 === Pe ? void 0 : Pe.call(Ne)) && void 0 !== ee ? ee : {}
       }
       cantDraw() {
-        var UU, jU, eU;
-        return null !== (UU = null === (jU = this.opened) || void 0 === jU || null === (eU = jU.cantDraw) || void 0 === eU ? void 0 : eU.call(jU)) && void 0 !== UU && UU
+        var ee, Pe, Ne;
+        return null !== (ee = null === (Pe = this.opened) || void 0 === Pe || null === (Ne = Pe.cantDraw) || void 0 === Ne ? void 0 : Ne.call(Pe)) && void 0 !== ee && ee
       }
       resize() {
-        for (var UU, jU = arguments.length, eU = new Array(jU), nU = 0; nU < jU; nU++) eU[nU] = arguments[nU];
-        this.size = eU, null === (UU = this.opened) || void 0 === UU || UU.resize(...eU)
+        for (var ee, Pe = arguments.length, Ne = new Array(Pe), Me = 0; Me < Pe; Me++) Ne[Me] = arguments[Me];
+        this.size = Ne, null === (ee = this.opened) || void 0 === ee || ee.resize(...Ne)
       }
       close() {
-        var UU;
-        this.closed = !0, null === (UU = this.opened) || void 0 === UU || UU.close(), this.opened = null
+        var ee;
+        this.closed = !0, null === (ee = this.opened) || void 0 === ee || ee.close(), this.opened = null
       }
     }
-    const qU = new class {
+    const Qe = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(UU) {
-        this.host = UU
+      setHost(ee) {
+        this.host = ee
       }
-      setDefaultHost(UU) {
-        this.makeDefault = UU
+      setDefaultHost(ee) {
+        this.makeDefault = ee
       }
       current() {
         if (null === this.host) {
@@ -257,14 +243,14 @@ export const modules = {
         }
         return this.host
       }
-      openMob(UU) {
-        return new TU(this.current().openMob(UU))
+      openMob(ee) {
+        return new le(this.current().openMob(ee))
       }
-      openPet(UU) {
-        return new TU(this.current().openPet(UU))
+      openPet(ee) {
+        return new le(this.current().openPet(ee))
       }
-      openMobLineup(UU) {
-        return new TU(this.current().openMobLineup(UU))
+      openMobLineup(ee) {
+        return new le(this.current().openMobLineup(ee))
       }
       client() {
         return this.current().client
@@ -272,52 +258,109 @@ export const modules = {
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(UU, jU) {
-        return new wU(this.current().openCharacter(UU, jU))
+      openCharacter(ee, Pe) {
+        return new se(this.current().openCharacter(ee, Pe))
       }
     };
-    (0, OU.e)((() => qU.client()))
+    (0, ye.f)((() => Qe.client()))
   },
-  39472: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => nU.e,
-      d: () => pU,
-      g: () => nU.i
+  38992: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Me.d,
+      e: () => Ye,
+      f: () => Me.f
     });
-    var nU = eU(39477);
-    class FU {
-      constructor(UU) {
-        this.load = UU, this.loaded = null, this.loading = null
+    var Me = Ne(39e3);
+    class qe {
+      constructor(ee) {
+        this.load = ee, this.loaded = null, this.loading = null
       }
-      run(UU) {
-        return null !== this.loaded ? UU(this.loaded) : (this.loading ??= this.load().then((UU => (this.loaded = UU, UU)), (UU => {
-          throw this.loading = null, UU
-        })), this.loading.then(UU))
+      run(ee) {
+        return null !== this.loaded ? ee(this.loaded) : (this.loading ??= this.load().then((ee => (this.loaded = ee, ee)), (ee => {
+          throw this.loading = null, ee
+        })), this.loading.then(ee))
       }
     }
-    class OU {
+    class ye {
       constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new FU((() => Promise.all([eU.e(104), eU.e(139), eU.e(105), eU.e(107), eU.e(106), eU.e(108), eU.e(103), eU.e(364), eU.e(341), eU.e(340), eU.e(110), eU.e(262), eU.e(137), eU.e(328), eU.e(227), eU.e(178), eU.e(169), eU.e(363), eU.e(361), eU.e(109), eU.e(362), eU.e(127), eU.e(177)]).then((() => eU(45066))))), this.characterScene = new FU((() => Promise.all([eU.e(104), eU.e(139), eU.e(105), eU.e(107), eU.e(106), eU.e(108), eU.e(103), eU.e(219), eU.e(364), eU.e(341), eU.e(340), eU.e(110), eU.e(262), eU.e(296), eU.e(137), eU.e(328), eU.e(227), eU.e(132), eU.e(178), eU.e(169), eU.e(363), eU.e(361), eU.e(109), eU.e(362), eU.e(127), eU.e(226)]).then((() => eU(46021)))))
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new qe((() => Promise.all([Ne.e(104), Ne.e(139), Ne.e(105), Ne.e(107), Ne.e(106), Ne.e(108), Ne.e(103), Ne.e(366), Ne.e(341), Ne.e(340), Ne.e(110), Ne.e(260), Ne.e(137), Ne.e(227), Ne.e(328), Ne.e(178), Ne.e(169), Ne.e(365), Ne.e(363), Ne.e(109), Ne.e(364), Ne.e(127), Ne.e(177)]).then((() => Ne(44603))))), this.characterScene = new qe((() => Promise.all([Ne.e(104), Ne.e(139), Ne.e(105), Ne.e(107), Ne.e(106), Ne.e(108), Ne.e(103), Ne.e(219), Ne.e(366), Ne.e(341), Ne.e(340), Ne.e(110), Ne.e(260), Ne.e(296), Ne.e(137), Ne.e(227), Ne.e(328), Ne.e(132), Ne.e(178), Ne.e(169), Ne.e(365), Ne.e(363), Ne.e(109), Ne.e(364), Ne.e(127), Ne.e(226)]).then((() => Ne(45513)))))
       }
-      openMob(UU) {
-        return this.mobScene.run((jU => jU.openMobPreview(UU)))
+      openMob(ee) {
+        return this.mobScene.run((Pe => Pe.openMobPreview(ee)))
       }
-      openPet(UU) {
-        return this.mobScene.run((jU => jU.openPetPreview(UU)))
+      openPet(ee) {
+        return this.mobScene.run((Pe => Pe.openPetPreview(ee)))
       }
-      openMobLineup(UU) {
-        return this.mobScene.run((jU => jU.openMobLineupPreview(UU)))
+      openMobLineup(ee) {
+        return this.mobScene.run((Pe => Pe.openMobLineupPreview(ee)))
       }
-      openCharacter(UU, jU) {
-        return this.characterScene.run((eU => eU.openCharacterPreview(UU, jU)))
+      openCharacter(ee, Pe) {
+        return this.characterScene.run((Ne => Ne.openCharacterPreview(ee, Pe)))
       }
     }
 
-    function pU(UU) {
-      return nU.i.openMobLineup(UU)
+    function Ye(ee) {
+      return Me.f.openMobLineup(ee)
     }
-    nU.i.setDefaultHost((() => new OU))
+    Me.f.setDefaultHost((() => new ye))
+  },
+  68517: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      FrontlineMvpLineup: () => Qe
+    });
+    var Me = Ne(64),
+      qe = Ne(1373),
+      ye = Ne.n(qe),
+      Ye = Ne(38992),
+      te = Ne(41703),
+      le = Ne(41735),
+      se = Ne(1411);
+    const Qe = (0, Me.memo)((function(ee) {
+      let {
+        players: Pe,
+        className: Ne
+      } = ee;
+      const qe = (0, Me.useRef)(null),
+        Qe = (0, Me.useMemo)((() => Pe.map((ee => {
+          let {
+            cosmetics: Pe,
+            size: Ne,
+            heldGun: Me
+          } = ee;
+          return {
+            cosmetics: Pe,
+            size: Ne,
+            aK: Me.name,
+            animation: Me.aimed ? te.e : te.f
+          }
+        }))), [Pe]),
+        xe = function(ee) {
+          const [Pe, Ne] = (0, Me.useState)([]);
+          return (0, Me.useEffect)((() => {
+            Ne(ee.map((() => !1)));
+            const Pe = ee.map(((ee, Pe) => {
+              let {
+                showAfterMs: Me
+              } = ee;
+              return window.setTimeout((() => {
+                Ne((ee => ee.map(((ee, Ne) => ee || Ne === Pe))))
+              }), Me)
+            }));
+            return () => {
+              for (const ee of Pe) window.clearTimeout(ee)
+            }
+          }), [ee]), Pe
+        }(Pe),
+        Re = (0, Me.useMemo)((() => ({
+          figures: Qe,
+          shown: xe
+        })), [Qe, xe]);
+      return (0, le.d)(qe, Ye.e, Re), (0, se.jsx)("div", {
+        className: ye()("MobPreview", Ne),
+        ref: qe
+      })
+    }))
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

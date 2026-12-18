@@ -1,19 +1,19 @@
 export const id = 414;
 export const ids = [414];
 export const modules = {
-  67268: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      lodPixelShader: () => pU
+  66644: (ee, Pe, Ne) => {
+    Ne.r(Pe), Ne.d(Pe, {
+      postprocessVertexShader: () => Ye
     });
-    var nU = eU(43404);
-    const FU = "lodPixelShader",
-      OU = "precision highp float;const float GammaEncodePowerApprox=1.0/2.2;varying vec2 vUV;uniform sampler2D textureSampler;uniform float lod;uniform vec2 texSize;uniform int gamma;void main(void)\n{ivec2 textureDimensions=textureSize(textureSampler,0);gl_FragColor=texelFetch(textureSampler,ivec2(vUV*vec2(textureDimensions)),int(lod));if (gamma==0) {gl_FragColor.rgb=pow(gl_FragColor.rgb,vec3(GammaEncodePowerApprox));}}\n";
-    nU.e.ShadersStore[FU] || (nU.e.ShadersStore[FU] = OU);
-    const pU = {
-      name: FU,
-      shader: OU
+    var Me = Ne(42965);
+    const qe = "postprocessVertexShader",
+      ye = "attribute vec2 position;uniform vec2 scale;varying vec2 vUV;const vec2 madd=vec2(0.5,0.5);\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvUV=(position*madd+madd)*scale;gl_Position=vec4(position,0.0,1.0);\n#define CUSTOM_VERTEX_MAIN_END\n}";
+    Me.e.ShadersStore[qe] || (Me.e.ShadersStore[qe] = ye);
+    const Ye = {
+      name: qe,
+      shader: ye
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

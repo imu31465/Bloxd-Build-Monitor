@@ -1,88 +1,88 @@
 export const id = 70;
 export const ids = [70];
 export const modules = {
-  56717: (UU, jU, eU) => {
-    eU.d(jU, {
-      startRenderLite: () => CU
+  56021: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      startRenderLite: () => re
     });
-    var nU = eU(3467),
-      FU = eU(2534),
-      OU = eU(6040),
-      pU = eU(837),
-      KU = eU(7970),
-      TU = eU(44491),
-      wU = eU(7964),
-      qU = eU(41807),
-      uU = eU(41950),
-      AU = eU(41909),
-      lU = eU(44370),
-      JU = eU(1731);
-    var WU = eU(7101),
-      aU = eU(39104);
-    const zU = new Map([
+    var Me = Ne(3393),
+      qe = Ne(2488),
+      ye = Ne(5975),
+      Ye = Ne(818),
+      te = Ne(7850),
+      le = Ne(44083),
+      se = Ne(7847),
+      Qe = Ne(41311),
+      xe = Ne(41496),
+      Re = Ne(41424),
+      Le = Ne(43960),
+      me = Ne(1723);
+    var he = Ne(6993),
+      ue = Ne(38623);
+    const He = new Map([
       ["r", " retry"],
       ["f", " fallback"]
     ]);
-    class fU {
-      constructor(UU) {
-        this.label = void 0, this.noted = void 0, this.lines = 0, this.atMs = -1 / 0, this.label = UU
+    class Xe {
+      constructor(ee) {
+        this.label = void 0, this.noted = void 0, this.lines = 0, this.atMs = -1 / 0, this.label = ee
       }
-      line(UU, jU) {
-        const eU = this.lines < 10 ? 6e4 : 6e5;
-        return void 0 === UU || UU === this.noted || jU - this.atMs < eU ? null : (this.noted = UU, this.lines++, this.atMs = jU, `${this.label}: ${UU}`)
+      line(ee, Pe) {
+        const Ne = this.lines < 10 ? 6e4 : 6e5;
+        return void 0 === ee || ee === this.noted || Pe - this.atMs < Ne ? null : (this.noted = ee, this.lines++, this.atMs = Pe, `${this.label}: ${ee}`)
       }
     }
-    class tU {
+    class de {
       constructor() {
-        this.failuresLogged = 0, this.linkLinesLogged = 0, this.heldLogged = !1, this.links = new fU("gl links"), this.programUse = new fU("gl programs")
+        this.failuresLogged = 0, this.linkLinesLogged = 0, this.heldLogged = !1, this.links = new Xe("gl links"), this.programUse = new Xe("gl programs")
       }
-      linkLines(UU) {
-        if (!UU) return [];
-        const [jU, ...eU] = UU.split("\n"), nU = Number(jU), FU = nU - this.linkLinesLogged, OU = eU.slice(Math.max(0, -FU));
-        return this.linkLinesLogged = nU + eU.length, FU > 0 ? [`gl link lines: ${FU} not logged`, ...OU] : OU
+      linkLines(ee) {
+        if (!ee) return [];
+        const [Pe, ...Ne] = ee.split("\n"), Me = Number(Pe), qe = Me - this.linkLinesLogged, ye = Ne.slice(Math.max(0, -qe));
+        return this.linkLinesLogged = Me + Ne.length, qe > 0 ? [`gl link lines: ${qe} not logged`, ...ye] : ye
       }
-      failures(UU) {
-        const jU = UU ? UU.split(" ") : [],
-          eU = jU.slice(this.failuresLogged).map((UU => {
-            var jU;
-            const [eU, nU] = UU.split(":"), FU = null !== (jU = zU.get(eU.slice(-1))) && void 0 !== jU ? jU : "";
-            return `gl link failed: program row ${parseInt(eU)}${FU}, read ${nU} ms after issue`
+      failures(ee) {
+        const Pe = ee ? ee.split(" ") : [],
+          Ne = Pe.slice(this.failuresLogged).map((ee => {
+            var Pe;
+            const [Ne, Me] = ee.split(":"), qe = null !== (Pe = He.get(Ne.slice(-1))) && void 0 !== Pe ? Pe : "";
+            return `gl link failed: program row ${parseInt(Ne)}${qe}, read ${Me} ms after issue`
           }));
-        return this.failuresLogged = jU.length, eU
+        return this.failuresLogged = Pe.length, Ne
       }
-      heldAtBackstop(UU) {
-        return this.heldLogged || void 0 === UU ? null : (this.heldLogged = !0, `first view by the backstop, draws held for programs ${UU}`)
+      heldAtBackstop(ee) {
+        return this.heldLogged || void 0 === ee ? null : (this.heldLogged = !0, `first view by the backstop, draws held for programs ${ee}`)
       }
-      summaryLines(UU, jU, eU, nU) {
-        const FU = this.links.line(UU, eU);
-        return [FU && `${FU}; tab ${(0,aU.g)(nU)}`, this.programUse.line(jU, eU)].filter((UU => null !== UU))
+      summaryLines(ee, Pe, Ne, Me) {
+        const qe = this.links.line(ee, Ne);
+        return [qe && `${qe}; tab ${(0,ue.e)(Me)}`, this.programUse.line(Pe, Ne)].filter((ee => null !== ee))
       }
     }
-    var HU = eU(7779),
-      DU = eU(13028);
-    class RU {
+    var Ve = Ne(7661),
+      Fe = Ne(12838);
+    class Se {
       constructor() {
         this.lastEndMs = -1, this.afterVisibility = !1
       }
       restart() {
         this.lastEndMs = -1, this.afterVisibility = !1
       }
-      visibilityChanged(UU) {
-        this.lastEndMs = -1, this.afterVisibility = UU
+      visibilityChanged(ee) {
+        this.lastEndMs = -1, this.afterVisibility = ee
       }
-      frame(UU) {
-        if (UU.nested) return "nested";
-        const jU = this.lastEndMs >= 0 ? UU.enteredMs - this.lastEndMs : this.afterVisibility ? "visibility" : "first";
-        return this.lastEndMs = UU.coreEndMs, this.afterVisibility = !1, jU
+      frame(ee) {
+        if (ee.nested) return "nested";
+        const Pe = this.lastEndMs >= 0 ? ee.enteredMs - this.lastEndMs : this.afterVisibility ? "visibility" : "first";
+        return this.lastEndMs = ee.coreEndMs, this.afterVisibility = !1, Pe
       }
     }
 
-    function LU(UU, jU) {
-      return "first" === UU ? "the first frame" : "visibility" === UU ? "the first frame since the tab was hidden or shown" : "nested" === UU ? "inside another frame's call" : `${(0,DU.c)(UU)} ms since the last frame's call${jU>0?` (${jU} animation frames skipped)`:""}`
+    function Ze(ee, Pe) {
+      return "first" === ee ? "the first frame" : "visibility" === ee ? "the first frame since the tab was hidden or shown" : "nested" === ee ? "inside another frame's call" : `${(0,Fe.d)(ee)} ms since the last frame's call${Pe>0?` (${Pe} animation frames skipped)`:""}`
     }
-    class SU {
+    class je {
       constructor() {
-        this.firstMs = -1, this.gap = new RU, this.lines = 0, this.hiddenAtFirstMs = 0
+        this.firstMs = -1, this.gap = new Se, this.lines = 0, this.hiddenAtFirstMs = 0
       }
       restart() {
         this.firstMs = -1, this.gap.restart(), this.lines = 0
@@ -90,52 +90,52 @@ export const modules = {
       visibilityChanged() {
         this.gap.visibilityChanged(this.firstMs >= 0)
       }
-      frame(UU, jU) {
-        this.firstMs < 0 && (this.firstMs = UU.enteredMs, this.hiddenAtFirstMs = jU.hiddenMs);
-        const eU = this.gap.frame(UU),
-          nU = UU.enteredMs - this.firstMs - (jU.hiddenMs - this.hiddenAtFirstMs);
-        if (jU.hidden || nU > 6e4 || this.lines >= 30) return null;
-        if (UU.coreEndMs - UU.enteredMs < 100 && ("number" !== typeof eU || eU < 150)) return null;
+      frame(ee, Pe) {
+        this.firstMs < 0 && (this.firstMs = ee.enteredMs, this.hiddenAtFirstMs = Pe.hiddenMs);
+        const Ne = this.gap.frame(ee),
+          Me = ee.enteredMs - this.firstMs - (Pe.hiddenMs - this.hiddenAtFirstMs);
+        if (Pe.hidden || Me > 6e4 || this.lines >= 30) return null;
+        if (ee.coreEndMs - ee.enteredMs < 100 && ("number" !== typeof Ne || Ne < 150)) return null;
         this.lines++;
-        const FU = function(UU, jU) {
-          const eU = UU.coreReturnedMs - UU.coreStartMs,
-            nU = UU.tickUs / 1e3,
-            FU = UU.renderUs / 1e3;
-          return `slow frame +${Math.round(UU.enteredMs)} (${UU.raf?"animation frame":"event's frame"}, ${UU.kind}): ${LU(jU,UU.skippedAnimationFrames)}; feeds ${(0,DU.c)(UU.coreStartMs-UU.enteredMs)} ms, core ${(0,DU.c)(eU)} ms (before ticks ${(0,DU.c)(Math.max(0,eU-nU-FU))}, ${UU.ticks} ticks ${(0,DU.c)(nU)}, render ${(0,DU.c)(FU)}), events ${(0,DU.c)(UU.coreEndMs-UU.coreReturnedMs)} ms`
-        }(UU, eU);
-        return 30 === this.lines ? `${FU}; later slow frames unlogged` : FU
+        const qe = function(ee, Pe) {
+          const Ne = ee.coreReturnedMs - ee.coreStartMs,
+            Me = ee.tickUs / 1e3,
+            qe = ee.renderUs / 1e3;
+          return `slow frame +${Math.round(ee.enteredMs)} (${ee.raf?"animation frame":"event's frame"}, ${ee.kind}): ${Ze(Pe,ee.skippedAnimationFrames)}; feeds ${(0,Fe.d)(ee.coreStartMs-ee.enteredMs)} ms, core ${(0,Fe.d)(Ne)} ms (before ticks ${(0,Fe.d)(Math.max(0,Ne-Me-qe))}, ${ee.ticks} ticks ${(0,Fe.d)(Me)}, render ${(0,Fe.d)(qe)}), events ${(0,Fe.d)(ee.coreEndMs-ee.coreReturnedMs)} ms`
+        }(ee, Ne);
+        return 30 === this.lines ? `${qe}; later slow frames unlogged` : qe
       }
     }
-    const cU = ["glCalls", "glBufferWrites", "glBufferBytes", "glTextureUploads", "glTextureBytes", "glPrograms"],
-      NU = 2 ** 31;
+    const Ke = ["glCalls", "glBufferWrites", "glBufferBytes", "glTextureUploads", "glTextureBytes", "glPrograms"],
+      ze = 2 ** 31;
 
-    function XU(UU, jU) {
-      const eU = {};
-      for (const nU of cU) {
-        if (void 0 === jU) {
-          eU[nU] = UU[nU];
+    function We(ee, Pe) {
+      const Ne = {};
+      for (const Me of Ke) {
+        if (void 0 === Pe) {
+          Ne[Me] = ee[Me];
           continue
         }
-        const FU = UU[nU] - jU[nU] >>> 0;
-        if (FU >= NU) return null;
-        eU[nU] = FU
+        const qe = ee[Me] - Pe[Me] >>> 0;
+        if (qe >= ze) return null;
+        Ne[Me] = qe
       }
-      return eU
+      return Ne
     }
 
-    function oU(UU) {
-      return `${Math.round(UU/1024)} KB`
+    function ke(ee) {
+      return `${Math.round(ee/1024)} KB`
     }
 
-    function EU(UU) {
-      const jU = null === UU.draws ? "draws unread" : `${UU.draws} draws`;
-      if (null === UU.gl) return `${UU.kind} ${jU}, GL counts unread`;
-      const eU = UU.gl;
-      return 0 === eU.glCalls && null !== UU.draws && UU.draws > 0 ? `${UU.kind} ${jU}` : `${UU.kind} ${jU}, ${eU.glCalls} GL calls, ${eU.glBufferWrites} buffer writes ${oU(eU.glBufferBytes)}, ${eU.glTextureUploads} texture uploads ${oU(eU.glTextureBytes)}, ${eU.glPrograms} program switches`
+    function De(ee) {
+      const Pe = null === ee.draws ? "draws unread" : `${ee.draws} draws`;
+      if (null === ee.gl) return `${ee.kind} ${Pe}, GL counts unread`;
+      const Ne = ee.gl;
+      return 0 === Ne.glCalls && null !== ee.draws && ee.draws > 0 ? `${ee.kind} ${Pe}` : `${ee.kind} ${Pe}, ${Ne.glCalls} GL calls, ${Ne.glBufferWrites} buffer writes ${ke(Ne.glBufferBytes)}, ${Ne.glTextureUploads} texture uploads ${ke(Ne.glTextureBytes)}, ${Ne.glPrograms} program switches`
     }
-    class BU {
+    class Je {
       constructor() {
-        this.gap = new RU, this.framesSeen = !1, this.lines = 0, this.lastGl = null, this.lastGpuTimed = null, this.lastGpuUs = 0, this.before = []
+        this.gap = new Se, this.framesSeen = !1, this.lines = 0, this.lastGl = null, this.lastGpuTimed = null, this.lastGpuUs = 0, this.before = []
       }
       restart() {
         this.gap.restart(), this.framesSeen = !1, this.lines = 0, this.lastGl = null, this.lastGpuTimed = null, this.before.length = 0
@@ -143,55 +143,55 @@ export const modules = {
       visibilityChanged() {
         this.gap.visibilityChanged(this.framesSeen)
       }
-      frame(UU, jU) {
-        const eU = this.work(UU),
-          nU = this.gap.frame(UU);
+      frame(ee, Pe) {
+        const Ne = this.work(ee),
+          Me = this.gap.frame(ee);
         this.framesSeen = !0;
-        let FU = null;
-        return ("number" === typeof nU && nU >= 1e3 || UU.coreEndMs - UU.enteredMs >= 1e3) && !jU.hidden && this.lines < 10 && (this.lines++, FU = function(UU, jU, eU, nU) {
-          const FU = LU(jU, UU.skippedAnimationFrames),
-            OU = 0 === eU.length ? "no frames before it seen" : eU.map(EU).join(" | ");
-          return `stalled frame +${Math.round(UU.enteredMs)} (${UU.kind}): ${FU}, call ${(0,DU.c)(UU.coreEndMs-UU.enteredMs)} ms; the ${eU.length} frames before, oldest first: ${OU}; itself: ${EU(nU)}; ${function(UU){let jU=0,eU=0;for(const nU of UU)jU+=nU.gpuTimed,eU+=nU.gpuUs;return 0===jU?"gpu timer read none back":`gpu timer read ${jU} back, mean ${(0,DU.c)(eU/jU/1e3)} ms`}([...eU,nU])}`
-        }(UU, nU, this.before, eU), 10 === this.lines && (FU += "; later stalled frames unlogged")), this.before.push(eU), this.before.length > 4 && this.before.shift(), FU
+        let qe = null;
+        return ("number" === typeof Me && Me >= 1e3 || ee.coreEndMs - ee.enteredMs >= 1e3) && !Pe.hidden && this.lines < 10 && (this.lines++, qe = function(ee, Pe, Ne, Me) {
+          const qe = Ze(Pe, ee.skippedAnimationFrames),
+            ye = 0 === Ne.length ? "no frames before it seen" : Ne.map(De).join(" | ");
+          return `stalled frame +${Math.round(ee.enteredMs)} (${ee.kind}): ${qe}, call ${(0,Fe.d)(ee.coreEndMs-ee.enteredMs)} ms; the ${Ne.length} frames before, oldest first: ${ye}; itself: ${De(Me)}; ${function(ee){let Pe=0,Ne=0;for(const Me of ee)Pe+=Me.gpuTimed,Ne+=Me.gpuUs;return 0===Pe?"gpu timer read none back":`gpu timer read ${Pe} back, mean ${(0,Fe.d)(Ne/Pe/1e3)} ms`}([...Ne,Me])}`
+        }(ee, Me, this.before, Ne), 10 === this.lines && (qe += "; later stalled frames unlogged")), this.before.push(Ne), this.before.length > 4 && this.before.shift(), qe
       }
-      work(UU) {
-        const jU = null === UU.census ? null : XU(UU.census),
-          eU = null !== UU.census && null !== this.lastGl ? XU(UU.census, this.lastGl) : null,
-          nU = null === this.lastGpuTimed ? 0 : UU.gpuTimed - this.lastGpuTimed >>> 0,
-          FU = null === this.lastGpuTimed ? 0 : UU.gpuUs - this.lastGpuUs >>> 0,
-          OU = nU >= NU || FU >= NU ? {
+      work(ee) {
+        const Pe = null === ee.census ? null : We(ee.census),
+          Ne = null !== ee.census && null !== this.lastGl ? We(ee.census, this.lastGl) : null,
+          Me = null === this.lastGpuTimed ? 0 : ee.gpuTimed - this.lastGpuTimed >>> 0,
+          qe = null === this.lastGpuTimed ? 0 : ee.gpuUs - this.lastGpuUs >>> 0,
+          ye = Me >= ze || qe >= ze ? {
             gpuTimed: 0,
             gpuUs: 0
           } : {
-            gpuTimed: nU,
-            gpuUs: FU
+            gpuTimed: Me,
+            gpuUs: qe
           };
-        return this.lastGl = jU, this.lastGpuTimed = UU.gpuTimed, this.lastGpuUs = UU.gpuUs, {
-          kind: UU.kind,
-          draws: null === UU.census ? null : "drawn" === UU.kind ? (0, TU.d)(UU.census) : 0,
-          gl: eU,
-          ...OU
+        return this.lastGl = Pe, this.lastGpuTimed = ee.gpuTimed, this.lastGpuUs = ee.gpuUs, {
+          kind: ee.kind,
+          draws: null === ee.census ? null : "drawn" === ee.kind ? (0, le.b)(ee.census) : 0,
+          gl: Ne,
+          ...ye
         }
       }
     }
-    class ZU {
+    class ve {
       constructor() {
         this.frames = 0, this.drawn = 0, this.paced = 0, this.gapMaxMs = 0, this.longGaps = 0, this.renderUs = 0, this.renderUsMax = 0, this.lastDrawnMs = null
       }
-      frame(UU, jU, eU) {
-        if ("none" !== jU && (this.frames++, "paced" === jU && this.paced++, "drawn" === jU)) {
-          if (this.drawn++, this.renderUs += eU, this.renderUsMax = Math.max(this.renderUsMax, eU), null !== this.lastDrawnMs) {
-            const jU = UU - this.lastDrawnMs;
-            this.gapMaxMs = Math.max(this.gapMaxMs, jU), jU >= 50 && this.longGaps++
+      frame(ee, Pe, Ne) {
+        if ("none" !== Pe && (this.frames++, "paced" === Pe && this.paced++, "drawn" === Pe)) {
+          if (this.drawn++, this.renderUs += Ne, this.renderUsMax = Math.max(this.renderUsMax, Ne), null !== this.lastDrawnMs) {
+            const Pe = ee - this.lastDrawnMs;
+            this.gapMaxMs = Math.max(this.gapMaxMs, Pe), Pe >= 50 && this.longGaps++
           }
-          this.lastDrawnMs = UU
+          this.lastDrawnMs = ee
         }
       }
       restart() {
         this.take(), this.lastDrawnMs = null
       }
       take() {
-        const UU = {
+        const ee = {
           frames: this.frames,
           drawn: this.drawn,
           paced: this.paced,
@@ -200,23 +200,23 @@ export const modules = {
           renderUs: this.renderUs,
           renderUsMax: this.renderUsMax
         };
-        return this.frames = 0, this.drawn = 0, this.paced = 0, this.gapMaxMs = 0, this.longGaps = 0, this.renderUs = 0, this.renderUsMax = 0, UU
+        return this.frames = 0, this.drawn = 0, this.paced = 0, this.gapMaxMs = 0, this.longGaps = 0, this.renderUs = 0, this.renderUsMax = 0, ee
       }
     }
 
-    function rU(UU) {
-      return (UU / 1048576).toFixed(1)
+    function pe(ee) {
+      return (ee / 1048576).toFixed(1)
     }
 
-    function YU(UU, jU) {
-      const eU = UU / jU;
-      return eU >= 10 ? `${Math.round(eU)}` : eU.toFixed(1).replace(/\.0$/, "")
+    function Ae(ee, Pe) {
+      const Ne = ee / Pe;
+      return Ne >= 10 ? `${Math.round(Ne)}` : Ne.toFixed(1).replace(/\.0$/, "")
     }
 
-    function IU(UU, jU) {
-      return `${(UU/jU/1024).toFixed(1)} KiB`
+    function ne(ee, Pe) {
+      return `${(ee/Pe/1024).toFixed(1)} KiB`
     }
-    const GU = [
+    const Ue = [
         ["glDraws", "draws"],
         ["glBufferBinds", "bindBuffer"],
         ["glRangeBinds", "bindBufferRange"],
@@ -227,256 +227,256 @@ export const modules = {
         ["glPrograms", "useProgram"],
         ["glTextureBinds", "texture binds"]
       ],
-      hU = 2 ** 31;
+      we = 2 ** 31;
 
-    function VU(UU, jU) {
-      const eU = jU.windowMs / 1e3,
-        nU = [`${Math.round(eU)}s: ${UU.drawn} drawn (${(UU.drawn/eU).toFixed(1)}/s), ${UU.paced} paced, ${UU.frames-UU.drawn-UU.paced} skipped`, `gap max ${Math.round(UU.gapMaxMs)} ms, ${UU.longGaps} over 50 ms`, `render cpu ${UU.drawn?(UU.renderUs/UU.drawn/1e3).toFixed(2):"-"} ms mean, ${(UU.renderUsMax/1e3).toFixed(1)} max`];
-      null !== jU.gpu && nU.push(`gpu ${jU.gpu.timed?(jU.gpu.us/jU.gpu.timed/1e3).toFixed(2):"-"} ms mean of ${jU.gpu.timed} timed`);
-      const FU = jU.census;
-      nU.push(null === FU ? "draws none yet" : `draws ${(0,TU.d)(FU)} (terrain ${FU.terrainOpaque}+${FU.terrainTransparent}, pack ${FU.terrainPack}, meshes ${FU.regular+FU.thin+FU.line+FU.text} (${FU.text} text, ${FU.thin} thin, ${FU.line} line), sky ${FU.earthSky+FU.skyMeshes}, particles ${FU.particles})`), null !== FU && FU.ringCopiesMax > 0 && nU.push(`frame rings ${FU.ringCopiesMax} copies max, ${FU.ringBusyWrites} busy writes so far`);
-      const OU = null !== FU && null !== jU.censusBefore ? function(UU, jU, eU) {
-        const nU = eU => jU[eU] - UU[eU] >>> 0,
-          FU = nU("glCalls");
-        if (eU <= 0 || 0 === FU || FU >= hU) return null;
-        let OU = FU;
-        const pU = [];
-        for (const [KU, TU, wU] of GU) {
-          const UU = nU(KU),
-            jU = void 0 === wU ? 0 : nU(wU);
-          if (OU -= UU, OU < 0 || jU >= hU) return null;
-          pU.push(`${TU} ${YU(UU,eU)}${void 0===wU?"":` of ${IU(jU,eU)}`}`)
+    function Ee(ee, Pe) {
+      const Ne = Pe.windowMs / 1e3,
+        Me = [`${Math.round(Ne)}s: ${ee.drawn} drawn (${(ee.drawn/Ne).toFixed(1)}/s), ${ee.paced} paced, ${ee.frames-ee.drawn-ee.paced} skipped`, `gap max ${Math.round(ee.gapMaxMs)} ms, ${ee.longGaps} over 50 ms`, `render cpu ${ee.drawn?(ee.renderUs/ee.drawn/1e3).toFixed(2):"-"} ms mean, ${(ee.renderUsMax/1e3).toFixed(1)} max`];
+      null !== Pe.gpu && Me.push(`gpu ${Pe.gpu.timed?(Pe.gpu.us/Pe.gpu.timed/1e3).toFixed(2):"-"} ms mean of ${Pe.gpu.timed} timed`);
+      const qe = Pe.census;
+      Me.push(null === qe ? "draws none yet" : `draws ${(0,le.b)(qe)} (terrain ${qe.terrainOpaque}+${qe.terrainTransparent}, pack ${qe.terrainPack}, meshes ${qe.regular+qe.thin+qe.line+qe.text} (${qe.text} text, ${qe.thin} thin, ${qe.line} line), sky ${qe.earthSky+qe.skyMeshes}, particles ${qe.particles})`), null !== qe && qe.ringCopiesMax > 0 && Me.push(`frame rings ${qe.ringCopiesMax} copies max, ${qe.ringBusyWrites} busy writes so far`);
+      const ye = null !== qe && null !== Pe.censusBefore ? function(ee, Pe, Ne) {
+        const Me = Ne => Pe[Ne] - ee[Ne] >>> 0,
+          qe = Me("glCalls");
+        if (Ne <= 0 || 0 === qe || qe >= we) return null;
+        let ye = qe;
+        const Ye = [];
+        for (const [te, le, se] of Ue) {
+          const ee = Me(te),
+            Pe = void 0 === se ? 0 : Me(se);
+          if (ye -= ee, ye < 0 || Pe >= we) return null;
+          Ye.push(`${le} ${Ae(ee,Ne)}${void 0===se?"":` of ${ne(Pe,Ne)}`}`)
         }
-        return `gl calls ${YU(FU,eU)} a drawn frame (${pU.join(", ")}, other ${YU(OU,eU)})`
-      }(jU.censusBefore, FU, UU.drawn) : null;
-      null !== OU && nU.push(OU);
-      const pU = null === jU.gpuBytesBefore ? "" : ` (${jU.gpuBytes>=jU.gpuBytesBefore?"+":"-"}${rU(Math.abs(jU.gpuBytes-jU.gpuBytesBefore))})`;
-      return nU.push(`gpu mem ${rU(jU.gpuBytes)} MiB${pU}`), nU.push(`pending ${jU.pending}`, "terrain " + (jU.terrainDrawn ? "drawn" : "not drawn yet")), jU.eventsUnlogged > 0 && nU.push(`${jU.eventsUnlogged} events unlogged`), nU.join("; ")
+        return `gl calls ${Ae(qe,Ne)} a drawn frame (${Ye.join(", ")}, other ${Ae(ye,Ne)})`
+      }(Pe.censusBefore, qe, ee.drawn) : null;
+      null !== ye && Me.push(ye);
+      const Ye = null === Pe.gpuBytesBefore ? "" : ` (${Pe.gpuBytes>=Pe.gpuBytesBefore?"+":"-"}${pe(Math.abs(Pe.gpuBytes-Pe.gpuBytesBefore))})`;
+      return Me.push(`gpu mem ${pe(Pe.gpuBytes)} MiB${Ye}`), Me.push(`pending ${Pe.pending}`, "terrain " + (Pe.terrainDrawn ? "drawn" : "not drawn yet")), Pe.eventsUnlogged > 0 && Me.push(`${Pe.eventsUnlogged} events unlogged`), Me.join("; ")
     }
-    class yU {
+    class Te {
       constructor() {
         this.logged = 0, this.seen = new Set, this.unlogged = 0
       }
-      admit(UU) {
-        return this.logged >= 20 || this.seen.has(UU) ? (this.unlogged++, null) : (this.seen.add(UU), this.logged++, 20 === this.logged ? `(the last event line: later ones are counted in the summaries) ${UU}` : UU)
+      admit(ee) {
+        return this.logged >= 20 || this.seen.has(ee) ? (this.unlogged++, null) : (this.seen.add(ee), this.logged++, 20 === this.logged ? `(the last event line: later ones are counted in the summaries) ${ee}` : ee)
       }
       takeUnlogged() {
-        const UU = this.unlogged;
-        return this.unlogged = 0, UU
+        const ee = this.unlogged;
+        return this.unlogged = 0, ee
       }
     }
 
-    function iU(UU) {
-      (0, JU.h)("renderlite", UU)
+    function oe(ee) {
+      (0, me.l)("renderlite", ee)
     }
-    class gU {
-      constructor(UU) {
-        this.frames = new ZU, this.slowFrames = new SU, this.stalls = new BU, this.decodeLines = 0, this.events = new yU, this.programLines = new tU, this.compileSummary = new fU("webgpu compiles"), this.hidden = new aU.d, this.session = null, this.sampled = null, this.gpuTimed = 0, this.gpuUs = 0, this.gpuBytes = null, this.censusAtStart = null, this.windowStart = performance.now(), this.windows = 0, this.rendererLogged = !1, this.gridLogged = !1, this.prejoinLogged = null, this.underwaterPrewarmLogged = null, this.webGpu = void 0, this.decoded = UU => {
-          const jU = this.decodeLines < 20 ? function(UU) {
-            var jU;
-            const eU = UU.returnedMs - UU.startMs;
-            return eU < 20 && UU.width * UU.height * 4 < 1048576 ? null : `image decode ${null===UU.url?"bytes":null!==(jU=UU.url.split("?")[0].split("/").pop())&&void 0!==jU?jU:UU.url} ${UU.width}x${UU.height} (${Math.round(UU.bytes/1024)} KB PNG) +${Math.round(UU.startMs)}: call ${(0,DU.c)(eU)} ms, bitmap ${(0,DU.c)(UU.resolvedMs-UU.returnedMs)} ms after`
-          }(UU) : null;
-          null !== jU && (this.decodeLines++, iU(jU))
+    class ge {
+      constructor(ee) {
+        this.frames = new ve, this.slowFrames = new je, this.stalls = new Je, this.decodeLines = 0, this.events = new Te, this.programLines = new de, this.compileSummary = new Xe("webgpu compiles"), this.hidden = new ue.d, this.session = null, this.sampled = null, this.gpuTimed = 0, this.gpuUs = 0, this.gpuBytes = null, this.censusAtStart = null, this.windowStart = performance.now(), this.windows = 0, this.rendererLogged = !1, this.gridLogged = !1, this.prejoinLogged = null, this.underwaterPrewarmLogged = null, this.webGpu = void 0, this.decoded = ee => {
+          const Pe = this.decodeLines < 20 ? function(ee) {
+            var Pe;
+            const Ne = ee.returnedMs - ee.startMs;
+            return Ne < 20 && ee.width * ee.height * 4 < 1048576 ? null : `image decode ${null===ee.url?"bytes":null!==(Pe=ee.url.split("?")[0].split("/").pop())&&void 0!==Pe?Pe:ee.url} ${ee.width}x${ee.height} (${Math.round(ee.bytes/1024)} KB PNG) +${Math.round(ee.startMs)}: call ${(0,Fe.d)(Ne)} ms, bitmap ${(0,Fe.d)(ee.resolvedMs-ee.returnedMs)} ms after`
+          }(ee) : null;
+          null !== Pe && (this.decodeLines++, oe(Pe))
         }, this.visibilityChanged = () => {
-          const UU = performance.now();
-          this.hidden.changed(UU), this.slowFrames.visibilityChanged(), this.stalls.visibilityChanged(), this.restartWindow(UU)
-        }, this.yu = () => {
-          var UU, jU;
-          const eU = this.session,
-            FU = (0, uU.i)(),
-            OU = performance.now();
-          var pU;
-          if (this.logLinks(OU), this.logGrid(), null === eU || eU.isStopped || !0 !== (null === FU || void 0 === FU ? void 0 : FU.isCoreRunning)) return null === (pU = window.bloxdRenderDebug) || void 0 === pU || delete pU.meshMaterials, void this.restartWindow(OU);
+          const ee = performance.now();
+          this.hidden.changed(ee), this.slowFrames.visibilityChanged(), this.stalls.visibilityChanged(), this.restartWindow(ee)
+        }, this.tR = () => {
+          var ee, Pe;
+          const Ne = this.session,
+            qe = (0, xe.i)(),
+            ye = performance.now();
+          var Ye;
+          if (this.logLinks(ye), this.logGrid(), null === Ne || Ne.isStopped || !0 !== (null === qe || void 0 === qe ? void 0 : qe.isCoreRunning)) return null === (Ye = window.bloxdRenderDebug) || void 0 === Ye || delete Ye.meshMaterials, void this.restartWindow(ye);
           if (document.hidden) return;
-          if (OU - this.windowStart < 2500) return;
-          if (! function(UU) {
-              return UU < 12 || (UU - 12) % 3 === 2
+          if (ye - this.windowStart < 2500) return;
+          if (! function(ee) {
+              return ee < 12 || (ee - 12) % 3 === 2
             }(this.windows++)) return;
           this.logRenderer();
-          const wU = eU.headerWord(KU.N.GpuTimed),
-            AU = eU.headerWord(KU.N.GpuFrameUs),
-            lU = this.sampled === eU ? {
-              timed: wU - this.gpuTimed >>> 0,
-              us: AU - this.gpuUs >>> 0
+          const se = Ne.headerWord(te.K.GpuTimed),
+            Re = Ne.headerWord(te.K.GpuFrameUs),
+            Le = this.sampled === Ne ? {
+              timed: se - this.gpuTimed >>> 0,
+              us: Re - this.gpuUs >>> 0
             } : null,
-            JU = (0, TU.h)(FU.api),
-            WU = this.sampled === eU ? this.censusAtStart : null;
-          this.censusAtStart = JU, this.sampled = eU, this.gpuTimed = wU, this.gpuUs = AU;
-          const aU = null !== (UU = null === (jU = (0, qU.lb)((0, nU.D)())) || void 0 === jU ? void 0 : jU.qm()) && void 0 !== UU ? UU : 0;
-          iU(VU(this.frames.take(), {
-            windowMs: OU - this.windowStart,
-            gpu: lU,
-            census: JU,
-            censusBefore: WU,
-            gpuBytes: aU,
+            me = (0, le.d)(qe.api),
+            he = this.sampled === Ne ? this.censusAtStart : null;
+          this.censusAtStart = me, this.sampled = Ne, this.gpuTimed = se, this.gpuUs = Re;
+          const ue = null !== (ee = null === (Pe = (0, Qe.gb)((0, Me.A)())) || void 0 === Pe ? void 0 : Pe.vG()) && void 0 !== ee ? ee : 0;
+          oe(Ee(this.frames.take(), {
+            windowMs: ye - this.windowStart,
+            gpu: Le,
+            census: me,
+            censusBefore: he,
+            gpuBytes: ue,
             gpuBytesBefore: this.gpuBytes,
-            pending: eU.headerWord(KU.N.RenderPending),
-            terrainDrawn: 0 !== (eU.headerWord(KU.N.LoadSteps) & KU.Y.TerrainDrawn),
+            pending: Ne.headerWord(te.K.RenderPending),
+            terrainDrawn: 0 !== (Ne.headerWord(te.K.LoadSteps) & te.Z.TerrainDrawn),
             eventsUnlogged: this.events.takeUnlogged()
           }));
-          const zU = window.bloxdRenderDebug;
-          void 0 !== (null === zU || void 0 === zU ? void 0 : zU.meshMaterials) && (iU(`mesh materials ${zU.meshMaterials}`), delete zU.meshMaterials), this.gpuBytes = aU, this.windowStart = OU
-        }, this.webGpu = "webgpu" === (null === UU || void 0 === UU ? void 0 : UU.backend), iU(`${(0,HU.b)(UU)}; client ${FU.p.client} (${FU.p.reason})`), setInterval(this.yu, 5e3), document.addEventListener("visibilitychange", this.visibilityChanged), (0, lU.o)(this.decoded)
+          const He = window.bloxdRenderDebug;
+          void 0 !== (null === He || void 0 === He ? void 0 : He.meshMaterials) && (oe(`mesh materials ${He.meshMaterials}`), delete He.meshMaterials), this.gpuBytes = ue, this.windowStart = ye
+        }, this.webGpu = "webgpu" === (null === ee || void 0 === ee ? void 0 : ee.backend), oe(`${(0,Ve.d)(ee)}; client ${qe.r.client} (${qe.r.reason})`), setInterval(this.tR, 5e3), document.addEventListener("visibilitychange", this.visibilityChanged), (0, Le.k)(this.decoded)
       }
-      frame(UU, jU, eU) {
-        const nU = performance.now();
-        var FU;
-        this.session !== UU && (null === (FU = window.bloxdRenderDebug) || void 0 === FU || delete FU.meshMaterials, this.slowFrames.restart(), this.stalls.restart());
-        this.session = UU;
-        const OU = UU.headerWord(KU.N.RenderUs);
-        this.frames.frame(eU.coreStartMs, jU, "drawn" === jU ? OU : 0);
-        const pU = {
+      frame(ee, Pe, Ne) {
+        const Me = performance.now();
+        var qe;
+        this.session !== ee && (null === (qe = window.bloxdRenderDebug) || void 0 === qe || delete qe.meshMaterials, this.slowFrames.restart(), this.stalls.restart());
+        this.session = ee;
+        const ye = ee.headerWord(te.K.RenderUs);
+        this.frames.frame(Ne.coreStartMs, Pe, "drawn" === Pe ? ye : 0);
+        const Ye = {
             hidden: document.hidden,
-            hiddenMs: this.hidden.totals(nU).hiddenMs
+            hiddenMs: this.hidden.totals(Me).hiddenMs
           },
-          wU = this.slowFrames.frame({
-            ...eU,
-            coreReturnedMs: UU.coreReturnedMs,
-            coreEndMs: nU,
-            tickUs: UU.headerWord(KU.N.TickUs),
-            renderUs: OU,
-            ticks: UU.headerWord(KU.N.TicksRun),
-            kind: jU
-          }, pU);
-        null !== wU && iU(wU);
-        const qU = (0, uU.i)(),
-          AU = this.stalls.frame({
-            ...eU,
-            coreEndMs: nU,
-            kind: jU,
-            census: !0 === (null === qU || void 0 === qU ? void 0 : qU.isCoreRunning) ? (0, TU.h)(qU.api) : null,
-            gpuTimed: UU.headerWord(KU.N.GpuTimed),
-            gpuUs: UU.headerWord(KU.N.GpuFrameUs)
-          }, pU);
-        null !== AU && iU(AU)
+          se = this.slowFrames.frame({
+            ...Ne,
+            coreReturnedMs: ee.coreReturnedMs,
+            coreEndMs: Me,
+            tickUs: ee.headerWord(te.K.TickUs),
+            renderUs: ye,
+            ticks: ee.headerWord(te.K.TicksRun),
+            kind: Pe
+          }, Ye);
+        null !== se && oe(se);
+        const Qe = (0, xe.i)(),
+          Re = this.stalls.frame({
+            ...Ne,
+            coreEndMs: Me,
+            kind: Pe,
+            census: !0 === (null === Qe || void 0 === Qe ? void 0 : Qe.isCoreRunning) ? (0, le.d)(Qe.api) : null,
+            gpuTimed: ee.headerWord(te.K.GpuTimed),
+            gpuUs: ee.headerWord(te.K.GpuFrameUs)
+          }, Ye);
+        null !== Re && oe(Re)
       }
-      coreErrors(UU) {
+      coreErrors(ee) {
         for (const {
-            code: nU,
-            detail: FU
+            code: Me,
+            detail: qe
           }
-          of UU) {
-          var jU, eU;
-          if (nU >= KU.n.RenderDeviceLost && nU <= KU.n.RenderSerialLinks) this.event(`render error ${(0,wU.oe)(nU)}${null!==(jU=null===(eU=(0,AU.i)(nU,FU))||void 0===eU?void 0:eU.words)&&void 0!==jU?jU:""} (detail ${FU})`)
+          of ee) {
+          var Pe, Ne;
+          if (Me >= te.k.RenderDeviceLost && Me <= te.k.RenderSerialLinks) this.event(`render error ${(0,se.oe)(Me)}${null!==(Pe=null===(Ne=(0,Re.h)(Me,qe))||void 0===Ne?void 0:Ne.words)&&void 0!==Pe?Pe:""} (detail ${qe})`)
         }
       }
-      reload(UU, jU, eU, nU) {
-        this.censusAtStart = null, this.event(`render reload: ${UU?"webgpu":"gl"} ${eU}, losses ${jU}${void 0===nU?"":`: ${nU}`}`)
+      reload(ee, Pe, Ne, Me) {
+        this.censusAtStart = null, this.event(`render reload: ${ee?"webgpu":"gl"} ${Ne}, losses ${Pe}${void 0===Me?"":`: ${Me}`}`)
       }
-      glContextLost(UU, jU, eU) {
-        const nU = null === jU || void 0 === jU ? void 0 : jU.split(" "),
-          FU = 3 === (null === nU || void 0 === nU ? void 0 : nU.length) ? `vertex arrays ${nU[0]}, keyed draws peak ${nU[1]} (sweep floor ${nU[2]})` : "vertex arrays unnoted";
-        this.censusAtStart = null, this.event(`gl context lost ${UU?"in game":"at home"}: ${FU}, render distance ${null!==eU&&void 0!==eU?eU:"none"}`)
+      glContextLost(ee, Pe, Ne) {
+        const Me = null === Pe || void 0 === Pe ? void 0 : Pe.split(" "),
+          qe = 3 === (null === Me || void 0 === Me ? void 0 : Me.length) ? `vertex arrays ${Me[0]}, keyed draws peak ${Me[1]} (sweep floor ${Me[2]})` : "vertex arrays unnoted";
+        this.censusAtStart = null, this.event(`gl context lost ${ee?"in game":"at home"}: ${qe}, render distance ${null!==Ne&&void 0!==Ne?Ne:"none"}`)
       }
-      playable(UU) {
-        iU(function(UU) {
+      playable(ee) {
+        oe(function(ee) {
           let {
-            at: jU,
-            sinceBoundMs: eU,
-            rendererBound: nU,
-            shownBy: FU
-          } = UU;
-          return `first view playable at ${jU} ms, ${null===eU?"player never bound":`${Math.round(eU)} ms since the player was bound`}, ${null!==FU?`by the ${FU.backstop} backstop, ${FU.cause}`:nU?"drawn whole":"no renderer"}`
-        }(UU))
+            at: Pe,
+            sinceBoundMs: Ne,
+            rendererBound: Me,
+            shownBy: qe
+          } = ee;
+          return `first view playable at ${Pe} ms, ${null===Ne?"player never bound":`${Math.round(Ne)} ms since the player was bound`}, ${null!==qe?`by the ${qe.backstop} backstop, ${qe.cause}`:Me?"drawn whole":"no renderer"}`
+        }(ee))
       }
-      crashed(UU) {
+      crashed(ee) {
         let {
-          site: jU,
-          error: eU,
-          header: nU
-        } = UU;
-        const FU = null !== nU && 0 !== nU.lastError ? `, last error ${(0,wU.oe)(nU.lastError)} (detail ${nU.lastErrorDetail})` : "",
-          OU = eU instanceof Error ? `${eU.name}: ${eU.message}` : null === eU || void 0 === eU ? "" : String(eU);
-        this.event(`core stopped at ${jU}${FU}${OU&&`: ${OU}`}`)
+          site: Pe,
+          error: Ne,
+          header: Me
+        } = ee;
+        const qe = null !== Me && 0 !== Me.lastError ? `, last error ${(0,se.oe)(Me.lastError)} (detail ${Me.lastErrorDetail})` : "",
+          ye = Ne instanceof Error ? `${Ne.name}: ${Ne.message}` : null === Ne || void 0 === Ne ? "" : String(Ne);
+        this.event(`core stopped at ${Pe}${qe}${ye&&`: ${ye}`}`)
       }
-      event(UU) {
-        const jU = this.events.admit(UU);
-        null !== jU && iU(jU)
+      event(ee) {
+        const Pe = this.events.admit(ee);
+        null !== Pe && oe(Pe)
       }
-      restartWindow(UU) {
-        this.frames.restart(), this.windowStart = UU;
-        const jU = this.session,
-          eU = (0, uU.i)();
-        this.censusAtStart = null === jU || jU.isStopped || !0 !== (null === eU || void 0 === eU ? void 0 : eU.isCoreRunning) ? null : (0, TU.h)(eU.api), null === jU || jU.isStopped ? this.sampled = null : (this.sampled = jU, this.gpuTimed = jU.headerWord(KU.N.GpuTimed), this.gpuUs = jU.headerWord(KU.N.GpuFrameUs))
+      restartWindow(ee) {
+        this.frames.restart(), this.windowStart = ee;
+        const Pe = this.session,
+          Ne = (0, xe.i)();
+        this.censusAtStart = null === Pe || Pe.isStopped || !0 !== (null === Ne || void 0 === Ne ? void 0 : Ne.isCoreRunning) ? null : (0, le.d)(Ne.api), null === Pe || Pe.isStopped ? this.sampled = null : (this.sampled = Pe, this.gpuTimed = Pe.headerWord(te.K.GpuTimed), this.gpuUs = Pe.headerWord(te.K.GpuFrameUs))
       }
-      logLinks(UU) {
-        const jU = window.bloxdRenderDebug;
-        for (const FU of this.programLines.failures(null === jU || void 0 === jU ? void 0 : jU.linkFailures)) this.event(FU);
-        for (const FU of this.programLines.linkLines(null === jU || void 0 === jU ? void 0 : jU.linkLines)) iU(FU);
-        const eU = this.programLines.heldAtBackstop(null === jU || void 0 === jU ? void 0 : jU.heldAtBackstop);
-        null !== eU && iU(eU);
-        for (const FU of this.programLines.summaryLines(null === jU || void 0 === jU ? void 0 : jU.links, null === jU || void 0 === jU ? void 0 : jU.programUse, UU, this.hidden.totals(UU))) iU(FU);
-        const nU = this.compileSummary.line(null === jU || void 0 === jU ? void 0 : jU.compiles, UU);
-        if (null !== nU && iU(nU), void 0 !== (null === jU || void 0 === jU ? void 0 : jU.prejoin) && jU.prejoin !== this.prejoinLogged) {
-          this.prejoinLogged = jU.prejoin;
-          const UU = (0, OU.j)();
-          iU(`prejoin ${jU.prejoin}${null===UU?"":`; ${UU}`}`)
+      logLinks(ee) {
+        const Pe = window.bloxdRenderDebug;
+        for (const qe of this.programLines.failures(null === Pe || void 0 === Pe ? void 0 : Pe.linkFailures)) this.event(qe);
+        for (const qe of this.programLines.linkLines(null === Pe || void 0 === Pe ? void 0 : Pe.linkLines)) oe(qe);
+        const Ne = this.programLines.heldAtBackstop(null === Pe || void 0 === Pe ? void 0 : Pe.heldAtBackstop);
+        null !== Ne && oe(Ne);
+        for (const qe of this.programLines.summaryLines(null === Pe || void 0 === Pe ? void 0 : Pe.links, null === Pe || void 0 === Pe ? void 0 : Pe.programUse, ee, this.hidden.totals(ee))) oe(qe);
+        const Me = this.compileSummary.line(null === Pe || void 0 === Pe ? void 0 : Pe.compiles, ee);
+        if (null !== Me && oe(Me), void 0 !== (null === Pe || void 0 === Pe ? void 0 : Pe.prejoin) && Pe.prejoin !== this.prejoinLogged) {
+          this.prejoinLogged = Pe.prejoin;
+          const ee = (0, ye.h)();
+          oe(`prejoin ${Pe.prejoin}${null===ee?"":`; ${ee}`}`)
         }
-        void 0 !== (null === jU || void 0 === jU ? void 0 : jU.underwaterPrewarm) && jU.underwaterPrewarm !== this.underwaterPrewarmLogged && (this.underwaterPrewarmLogged = jU.underwaterPrewarm, iU(`underwater ${jU.underwaterPrewarm}`))
+        void 0 !== (null === Pe || void 0 === Pe ? void 0 : Pe.underwaterPrewarm) && Pe.underwaterPrewarm !== this.underwaterPrewarmLogged && (this.underwaterPrewarmLogged = Pe.underwaterPrewarm, oe(`underwater ${Pe.underwaterPrewarm}`))
       }
       logGrid() {
-        var UU;
-        const jU = null === (UU = window.bloxdRenderDebug) || void 0 === UU ? void 0 : UU.gridFaces;
-        this.gridLogged || void 0 === jU || (this.gridLogged = !0, iU(`gl1 grid ${jU}`))
+        var ee;
+        const Pe = null === (ee = window.bloxdRenderDebug) || void 0 === ee ? void 0 : ee.gridFaces;
+        this.gridLogged || void 0 === Pe || (this.gridLogged = !0, oe(`gl1 grid ${Pe}`))
       }
       logRenderer() {
-        var UU, jU;
+        var ee, Pe;
         if (this.rendererLogged) return;
         this.rendererLogged = !0;
-        const eU = window.bloxdRenderDebug,
-          nU = (0, pU.t)(),
-          FU = void 0 === (null === eU || void 0 === eU ? void 0 : eU.parallelCompile) ? "" : `; parallel compile ${eU.parallelCompile}`;
-        iU(`renderer gl ${nU?`${nU.vendor} / ${nU.renderer}`:"(not read)"}; terrain fetch ${null!==(UU=null===eU||void 0===eU?void 0:eU.fetch)&&void 0!==UU?UU:"(not noted)"}${FU}`), iU(`renderer caps ${null!==(jU=null===eU||void 0===eU?void 0:eU.caps)&&void 0!==jU?jU:"(not noted)"}`), (0, OU.f)(this.webGpu) && iU("prejoin held back: android_prejoin_warm_v1 off asked no stage before the join")
+        const Ne = window.bloxdRenderDebug,
+          Me = (0, Ye.v)(),
+          qe = void 0 === (null === Ne || void 0 === Ne ? void 0 : Ne.parallelCompile) ? "" : `; parallel compile ${Ne.parallelCompile}`;
+        oe(`renderer gl ${Me?`${Me.vendor} / ${Me.renderer}`:"(not read)"}; terrain fetch ${null!==(ee=null===Ne||void 0===Ne?void 0:Ne.fetch)&&void 0!==ee?ee:"(not noted)"}${qe}`), oe(`renderer caps ${null!==(Pe=null===Ne||void 0===Ne?void 0:Ne.caps)&&void 0!==Pe?Pe:"(not noted)"}`), (0, ye.f)(this.webGpu) && oe("prejoin held back: android_prejoin_warm_v1 off asked no stage before the join")
       }
     }
-    let QU = null;
+    let Ge = null;
 
-    function CU(UU) {
-      return (0, WU.d)(), QU ??= new gU(UU), QU
+    function re(ee) {
+      return (0, he.f)(), Ge ??= new ge(ee), Ge
     }
   },
-  7779: (UU, jU, eU) => {
-    function nU(UU) {
-      if (null === UU) return "backend: none picked (no renderer build)";
-      const jU = UU.adapter ? `${UU.adapter.vendor}/${UU.adapter.architecture}` : "none";
-      return `backend ${UU.backend}: reason ${UU.reason}, source ${UU.source}, adapter ${jU}`
+  7661: (ee, Pe, Ne) => {
+    function Me(ee) {
+      if (null === ee) return "backend: none picked (no renderer build)";
+      const Pe = ee.adapter ? `${ee.adapter.vendor}/${ee.adapter.architecture}` : "none";
+      return `backend ${ee.backend}: reason ${ee.reason}, source ${ee.source}, adapter ${Pe}`
     }
-    eU.d(jU, {
-      b: () => nU
+    Ne.d(Pe, {
+      d: () => Me
     })
   },
-  39104: (UU, jU, eU) => {
-    function nU(UU) {
-      return `hidden ${UU.changes} changes, ${Math.round(UU.hiddenMs)} ms`
+  38623: (ee, Pe, Ne) => {
+    function Me(ee) {
+      return `hidden ${ee.changes} changes, ${Math.round(ee.hiddenMs)} ms`
     }
-    eU.d(jU, {
-      d: () => FU,
-      g: () => nU
+    Ne.d(Pe, {
+      d: () => qe,
+      e: () => Me
     });
-    class FU {
+    class qe {
       constructor() {
         this.changes = 0, this.hiddenMs = 0, this.hiddenSinceMs = document.hidden ? performance.now() : -1
       }
-      changed(UU) {
-        this.changes++, document.hidden ? this.hiddenSinceMs = UU : this.hiddenSinceMs >= 0 && (this.hiddenMs += UU - this.hiddenSinceMs, this.hiddenSinceMs = -1)
+      changed(ee) {
+        this.changes++, document.hidden ? this.hiddenSinceMs = ee : this.hiddenSinceMs >= 0 && (this.hiddenMs += ee - this.hiddenSinceMs, this.hiddenSinceMs = -1)
       }
-      totals(UU) {
+      totals(ee) {
         return {
           changes: this.changes,
-          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? UU - this.hiddenSinceMs : 0)
+          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? ee - this.hiddenSinceMs : 0)
         }
       }
     }
   },
-  44491: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => pU,
-      h: () => OU,
-      l: () => KU
+  44083: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Ye,
+      d: () => ye,
+      f: () => te
     });
-    var nU = eU(44134),
-      FU = eU(41950);
+    var Me = Ne(43666),
+      qe = Ne(41496);
     new Set(Object.keys({
       glCalls: !0,
       glDraws: !0,
@@ -492,90 +492,90 @@ export const modules = {
       glTextureBinds: !0
     }));
 
-    function OU(UU) {
-      if (UU.queries.drawCensus() < nU.Ab.BYTES) return null;
-      const jU = UU.memoryData(UU.scratch(), nU.Ab.BYTES, 4, "the draw census");
-      return null === jU ? null : {
-        terrainOpaque: nU.Ab.terrainOpaque(jU, 0),
-        terrainTransparent: nU.Ab.terrainTransparent(jU, 0),
-        terrainPack: nU.Ab.terrainPack(jU, 0),
-        earthSky: nU.Ab.earthSky(jU, 0),
-        skyMeshes: nU.Ab.skyMeshes(jU, 0),
-        regular: nU.Ab.regular(jU, 0),
-        thin: nU.Ab.thin(jU, 0),
-        line: nU.Ab.line(jU, 0),
-        text: nU.Ab.text(jU, 0),
-        particles: nU.Ab.particles(jU, 0),
-        terrainParts: nU.Ab.terrainParts(jU, 0),
-        terrainCompiling: nU.Ab.terrainCompiling(jU, 0),
-        ringCopiesMax: nU.Ab.ringCopiesMax(jU, 0),
-        ringBusyWrites: nU.Ab.ringBusyWrites(jU, 0),
-        glCalls: nU.Ab.glCalls(jU, 0),
-        glDraws: nU.Ab.glDraws(jU, 0),
-        glBufferBinds: nU.Ab.glBufferBinds(jU, 0),
-        glRangeBinds: nU.Ab.glRangeBinds(jU, 0),
-        glAttributes: nU.Ab.glAttributes(jU, 0),
-        glUniforms: nU.Ab.glUniforms(jU, 0),
-        glBufferWrites: nU.Ab.glBufferWrites(jU, 0),
-        glBufferBytes: nU.Ab.glBufferBytes(jU, 0),
-        glTextureUploads: nU.Ab.glTextureUploads(jU, 0),
-        glTextureBytes: nU.Ab.glTextureBytes(jU, 0),
-        glPrograms: nU.Ab.glPrograms(jU, 0),
-        glTextureBinds: nU.Ab.glTextureBinds(jU, 0)
+    function ye(ee) {
+      if (ee.queries.drawCensus() < Me.Bb.BYTES) return null;
+      const Pe = ee.memoryData(ee.scratch(), Me.Bb.BYTES, 4, "the draw census");
+      return null === Pe ? null : {
+        terrainOpaque: Me.Bb.terrainOpaque(Pe, 0),
+        terrainTransparent: Me.Bb.terrainTransparent(Pe, 0),
+        terrainPack: Me.Bb.terrainPack(Pe, 0),
+        earthSky: Me.Bb.earthSky(Pe, 0),
+        skyMeshes: Me.Bb.skyMeshes(Pe, 0),
+        regular: Me.Bb.regular(Pe, 0),
+        thin: Me.Bb.thin(Pe, 0),
+        line: Me.Bb.line(Pe, 0),
+        text: Me.Bb.text(Pe, 0),
+        particles: Me.Bb.particles(Pe, 0),
+        terrainParts: Me.Bb.terrainParts(Pe, 0),
+        terrainCompiling: Me.Bb.terrainCompiling(Pe, 0),
+        ringCopiesMax: Me.Bb.ringCopiesMax(Pe, 0),
+        ringBusyWrites: Me.Bb.ringBusyWrites(Pe, 0),
+        glCalls: Me.Bb.glCalls(Pe, 0),
+        glDraws: Me.Bb.glDraws(Pe, 0),
+        glBufferBinds: Me.Bb.glBufferBinds(Pe, 0),
+        glRangeBinds: Me.Bb.glRangeBinds(Pe, 0),
+        glAttributes: Me.Bb.glAttributes(Pe, 0),
+        glUniforms: Me.Bb.glUniforms(Pe, 0),
+        glBufferWrites: Me.Bb.glBufferWrites(Pe, 0),
+        glBufferBytes: Me.Bb.glBufferBytes(Pe, 0),
+        glTextureUploads: Me.Bb.glTextureUploads(Pe, 0),
+        glTextureBytes: Me.Bb.glTextureBytes(Pe, 0),
+        glPrograms: Me.Bb.glPrograms(Pe, 0),
+        glTextureBinds: Me.Bb.glTextureBinds(Pe, 0)
       }
     }
 
-    function pU(UU) {
+    function Ye(ee) {
       const {
-        terrainOpaque: jU,
-        terrainTransparent: eU,
-        earthSky: nU,
-        skyMeshes: FU,
-        regular: OU,
-        thin: pU,
-        line: KU,
-        text: TU,
-        particles: wU
-      } = UU;
-      return jU + eU + nU + FU + OU + pU + KU + TU + wU
+        terrainOpaque: Pe,
+        terrainTransparent: Ne,
+        earthSky: Me,
+        skyMeshes: qe,
+        regular: ye,
+        thin: Ye,
+        line: te,
+        text: le,
+        particles: se
+      } = ee;
+      return Pe + Ne + Me + qe + ye + Ye + te + le + se
     }
 
-    function KU() {
-      const UU = (0, FU.i)();
-      return !0 === (null === UU || void 0 === UU ? void 0 : UU.isCoreRunning) ? function(UU) {
-        const jU = OU(UU);
-        if (null === jU) return [];
+    function te() {
+      const ee = (0, qe.i)();
+      return !0 === (null === ee || void 0 === ee ? void 0 : ee.isCoreRunning) ? function(ee) {
+        const Pe = ye(ee);
+        if (null === Pe) return [];
         const {
-          terrainOpaque: eU,
-          terrainTransparent: nU,
-          terrainPack: FU,
-          earthSky: KU,
-          skyMeshes: TU,
-          regular: wU,
-          thin: qU,
-          line: uU,
-          text: AU,
-          particles: lU
-        } = jU;
+          terrainOpaque: Ne,
+          terrainTransparent: Me,
+          terrainPack: qe,
+          earthSky: te,
+          skyMeshes: le,
+          regular: se,
+          thin: Qe,
+          line: xe,
+          text: Re,
+          particles: Le
+        } = Pe;
         return [{
           label: "Drawn",
-          value: `${pU(jU)}`
+          value: `${Ye(Pe)}`
         }, {
           label: "Terrain",
-          value: `${eU} opaque / ${nU} transparent (${FU} shader pack)`
+          value: `${Ne} opaque / ${Me} transparent (${qe} shader pack)`
         }, {
           label: "Meshes / Thin bases",
-          value: `${wU} / ${qU}`
+          value: `${se} / ${Qe}`
         }, {
           label: "Text / Lines",
-          value: `${AU} / ${uU}`
+          value: `${Re} / ${xe}`
         }, {
           label: "Sky / Particles",
-          value: `${KU+TU} / ${lU}`
+          value: `${te+le} / ${Le}`
         }]
-      }(UU.api) : []
+      }(ee.api) : []
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

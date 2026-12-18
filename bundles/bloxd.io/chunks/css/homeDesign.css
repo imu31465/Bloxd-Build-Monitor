@@ -262,6 +262,22 @@ html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.
   max-height: calc(100% - var(--popupPadding)*2 - .7rem)
 }
 
+@media(orientation:landscape)and (max-height:500px) {
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17:is(.H16NavOnLeft, .H16NavOnRight, .H16NavOnBottom) .PremiumCurrencyPurchase.BuyOrGift:has(.BuyOrGiftSubscribe) {
+    gap: .6rem
+  }
+
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17:is(.H16NavOnLeft, .H16NavOnRight, .H16NavOnBottom) .PremiumCurrencyPurchase.BuyOrGift:has(.BuyOrGiftSubscribe)>.PremiumCurrencyPurchaseCard:not(.PremiumCurrencyPurchaseTopUp, .PremiumCurrencyPurchaseTopUpLoading) {
+    min-height: 0;
+    padding: .4rem .8rem
+  }
+
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17:is(.H16NavOnLeft, .H16NavOnRight, .H16NavOnBottom) .PremiumCurrencyPurchase.BuyOrGift:has(.BuyOrGiftSubscribe)>.PremiumCurrencyPurchaseCard>.PremiumCurrencyPurchaseArt {
+    height: 3.2rem;
+    width: 3.2rem
+  }
+}
+
 html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17:is(.H16NavOnLeft, .H16NavOnRight, .H16NavOnBottom) .HomeSearchBackdrop {
   padding-bottom: var(--home-design-nav-bottom, 0);
   padding-left: var(--home-design-nav-left, 0);
@@ -595,7 +611,7 @@ html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.
 }
 
 @media(orientation:portrait)and (max-width:600px) {
-  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .EverythingMenuBar:has(.HomeDesignPageTitle) .MenuBarTabsDropdown .BloxdDropdownControl .MenuBarTab>:not(.MenuBarTabLabel) {
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .EverythingMenuBar:has(.HomeDesignPageTitle) .MenuBarTabsDropdown .BloxdDropdownControl .MenuBarTab>.MenuBarTabIcon {
     display: none
   }
 }

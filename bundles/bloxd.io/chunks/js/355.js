@@ -1,72 +1,128 @@
 export const id = 355;
 export const ids = [355];
 export const modules = {
-  44514: (UU, jU, eU) => {
-    eU.r(jU), eU.d(jU, {
-      iconPackKib: () => AU,
-      loadIconPack: () => TU,
-      packedBlockTexture: () => qU,
-      packedItemSprite: () => uU
+  43930: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      e: () => qe,
+      h: () => ye
     });
-    let nU = null,
-      FU = null,
-      OU = null;
-    const pU = new Map,
-      KU = new Set;
+    let Me = Number.NEGATIVE_INFINITY;
 
-    function TU() {
-      const UU = "static/media/iconpack.d2e34e1b24e7103e.bin";
-      return OU ??= (async () => {
-        const jU = await fetch(`${eU.p}${UU}`, {
-          priority: "low"
-        });
-        if (!jU.ok) throw new Error(`HTTP ${jU.status}`);
-        const OU = await jU.blob(),
-          pU = new DataView(await OU.slice(0, 4).arrayBuffer()).getUint32(0, !0),
-          KU = JSON.parse(await OU.slice(4, 4 + pU).text());
-        let TU = 4 + pU;
-        const wU = UU => {
-            const jU = new Map;
-            for (const [eU, nU] of UU) jU.set(eU, {
-              start: TU,
-              end: TU + nU
-            }), TU += nU;
-            return jU
-          },
-          qU = wU(KU.blocks),
-          uU = wU(KU.items);
-        if (TU !== OU.size) throw new Error(`its header lists ${TU} bytes of its ${OU.size}`);
-        return nU = OU, FU = {
-          blocks: qU,
-          items: uU
-        }, !0
-      })().catch((UU => (OU = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", UU), !1))), OU
+    function qe() {
+      Me = performance.now()
     }
 
-    function wU(UU, jU, eU) {
-      if (null === eU) return null;
-      const OU = `${UU}/${jU}`;
-      if (null === nU || null === FU) return KU.add(OU), eU;
-      const TU = pU.get(OU);
-      if (void 0 !== TU) return TU;
-      const wU = FU[UU].get(jU);
-      if (void 0 === wU || KU.has(OU)) return eU;
-      const qU = URL.createObjectURL(nU.slice(wU.start, wU.end, "image/png"));
-      return pU.set(OU, qU), qU
+    function ye(ee, Pe) {
+      return Pe - Me <= ee
+    }
+  },
+  43897: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Me
+    });
+    const Me = {
+      stop: () => Me,
+      fade: () => Me,
+      rate: () => Me,
+      getVolume: () => 0,
+      getRelativeVolume: () => 0,
+      setRelativeVolume: () => Me,
+      setPannerAttr: () => Me,
+      setPosition: () => Me,
+      setMuffle: () => Me
+    }
+  },
+  43936: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Qe,
+      d: () => se,
+      f: () => le
+    });
+    var Me = Ne(7850),
+      qe = Ne(4223),
+      ye = Ne(7721);
+    let Ye = !1,
+      te = !1;
+
+    function le(ee) {
+      Ye = !0;
+      try {
+        ee()
+      } finally {
+        Ye = !1
+      }
     }
 
-    function qU(UU, jU) {
-      return wU("blocks", UU, jU)
+    function se(ee, Pe) {
+      if (Ye) return !1;
+      switch (ee) {
+        case Me.M.MouseDown:
+        case Me.M.MouseUp:
+        case Me.M.TouchStart:
+        case Me.M.TouchEnd:
+        case Me.M.TouchCancel:
+        case Me.M.TouchButton:
+          return !0;
+        case Me.M.KeyDown:
+        case Me.M.KeyUp:
+          return 0 === (Pe & qe.d.Repeat) && !(0, ye.g)(document.activeElement);
+        default:
+          return !1
+      }
     }
 
-    function uU(UU, jU) {
-      return wU("items", UU, jU)
+    function Qe(ee) {
+      te || (te = !0, queueMicrotask((() => {
+        te = !1, ee()
+      })))
+    }
+  },
+  44022: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      d: () => Me
+    });
+    const Me = 2e3
+  },
+  44032: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => Ye,
+      f: () => ye,
+      g: () => qe
+    });
+    let Me = null;
+
+    function qe(ee) {
+      Me = ee
     }
 
-    function AU() {
-      return null === nU ? 0 : Math.round(nU.size / 1024)
+    function ye(ee) {
+      Me === ee && (Me = null)
+    }
+
+    function Ye() {
+      var ee;
+      null === (ee = Me) || void 0 === ee || ee()
+    }
+  },
+  43904: (ee, Pe, Ne) => {
+    function Me(ee, Pe) {
+      if (!Object.prototype.hasOwnProperty.call(ee, Pe)) throw new TypeError("attempted to use private field on non-instance");
+      return ee
+    }
+    Ne.d(Pe, {
+      c: () => Me
+    })
+  },
+  43913: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => qe
+    });
+    var Me = 0;
+
+    function qe(ee) {
+      return "__private_" + Me++ + "_" + ee
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);

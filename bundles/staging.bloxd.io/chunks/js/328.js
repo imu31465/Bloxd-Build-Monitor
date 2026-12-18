@@ -1,394 +1,394 @@
 export const id = 328;
 export const ids = [328];
 export const modules = {
-  42150: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => KU,
-      d: () => pU,
-      f: () => FU
+  41723: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => te,
+      f: () => Ye,
+      i: () => qe
     });
-    const nU = 1024,
-      FU = 16,
-      OU = 36e4;
-    class pU {
-      constructor(UU) {
-        this.boneCount = UU, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * UU), this.position = new Float64Array(3 * UU), this.scale = new Float64Array(3 * UU).fill(1), this.touched = new Uint8Array(UU)
+    const Me = 1024,
+      qe = 16,
+      ye = 36e4;
+    class Ye {
+      constructor(ee) {
+        this.boneCount = ee, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * ee), this.position = new Float64Array(3 * ee), this.scale = new Float64Array(3 * ee).fill(1), this.touched = new Uint8Array(ee)
       }
       clampToLimits() {
-        for (let UU = 0; UU < this.boneCount; UU++)
-          if (0 !== this.touched[UU])
-            for (let jU = 3 * UU; jU < 3 * UU + 3; jU++) {
-              const UU = this.rotation[jU],
-                eU = this.position[jU],
-                pU = this.scale[jU];
-              UU >= -36e4 && UU <= OU || (this.rotation[jU] = TU(UU, OU)), eU >= -1024 && eU <= nU || (this.position[jU] = TU(eU, nU)), pU >= -FU && pU <= FU || (this.scale[jU] = TU(pU, FU, 1))
+        for (let ee = 0; ee < this.boneCount; ee++)
+          if (0 !== this.touched[ee])
+            for (let Pe = 3 * ee; Pe < 3 * ee + 3; Pe++) {
+              const ee = this.rotation[Pe],
+                Ne = this.position[Pe],
+                Ye = this.scale[Pe];
+              ee >= -36e4 && ee <= ye || (this.rotation[Pe] = le(ee, ye)), Ne >= -1024 && Ne <= Me || (this.position[Pe] = le(Ne, Me)), Ye >= -qe && Ye <= qe || (this.scale[Pe] = le(Ye, qe, 1))
             }
       }
       reset() {
-        for (let UU = 0; UU < this.boneCount; UU++)
-          if (0 !== this.touched[UU]) {
-            this.touched[UU] = 0;
-            for (let jU = 3 * UU; jU < 3 * UU + 3; jU++) this.rotation[jU] = 0, this.position[jU] = 0, this.scale[jU] = 1
+        for (let ee = 0; ee < this.boneCount; ee++)
+          if (0 !== this.touched[ee]) {
+            this.touched[ee] = 0;
+            for (let Pe = 3 * ee; Pe < 3 * ee + 3; Pe++) this.rotation[Pe] = 0, this.position[Pe] = 0, this.scale[Pe] = 1
           }
       }
     }
-    class KU {
-      constructor(UU) {
-        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * UU), this.position = new Float64Array(3 * UU), this.scaleDelta = new Float64Array(3 * UU), this.boneWeight = new Float64Array(UU), this.touched = new Uint8Array(UU), this.overrides = new Uint8Array(UU), this.touchedBones = new Int32Array(UU)
+    class te {
+      constructor(ee) {
+        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * ee), this.position = new Float64Array(3 * ee), this.scaleDelta = new Float64Array(3 * ee), this.boneWeight = new Float64Array(ee), this.touched = new Uint8Array(ee), this.overrides = new Uint8Array(ee), this.touchedBones = new Int32Array(ee)
       }
-      touch(UU, jU, eU) {
-        0 === this.touched[UU] && (this.touched[UU] = 1, this.touchedBones[this.touchedCount++] = UU), this.boneWeight[UU] += jU, eU && (this.overrides[UU] = 1)
+      touch(ee, Pe, Ne) {
+        0 === this.touched[ee] && (this.touched[ee] = 1, this.touchedBones[this.touchedCount++] = ee), this.boneWeight[ee] += Pe, Ne && (this.overrides[ee] = 1)
       }
-      applyTo(UU, jU, eU) {
-        let nU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        for (let FU = 0; FU < this.touchedCount; FU++) {
-          const OU = this.touchedBones[FU],
-            pU = this.boneWeight[OU];
-          if (eU || 1 === this.overrides[OU]) {
-            const eU = jU * Math.min(1, pU);
-            for (let jU = 3 * OU; jU < 3 * OU + 3; jU++) UU.rotation[jU] += (this.rotation[jU] / pU - UU.rotation[jU]) * eU, UU.position[jU] += (this.position[jU] / pU - UU.position[jU]) * eU, UU.scale[jU] += (1 + this.scaleDelta[jU] / pU - UU.scale[jU]) * eU
+      applyTo(ee, Pe, Ne) {
+        let Me = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        for (let qe = 0; qe < this.touchedCount; qe++) {
+          const ye = this.touchedBones[qe],
+            Ye = this.boneWeight[ye];
+          if (Ne || 1 === this.overrides[ye]) {
+            const Ne = Pe * Math.min(1, Ye);
+            for (let Pe = 3 * ye; Pe < 3 * ye + 3; Pe++) ee.rotation[Pe] += (this.rotation[Pe] / Ye - ee.rotation[Pe]) * Ne, ee.position[Pe] += (this.position[Pe] / Ye - ee.position[Pe]) * Ne, ee.scale[Pe] += (1 + this.scaleDelta[Pe] / Ye - ee.scale[Pe]) * Ne
           } else {
-            const eU = nU && pU > 1 ? jU / pU : jU;
-            for (let jU = 3 * OU; jU < 3 * OU + 3; jU++) UU.rotation[jU] += this.rotation[jU] * eU, UU.position[jU] += this.position[jU] * eU, UU.scale[jU] *= 1 + this.scaleDelta[jU] * eU
+            const Ne = Me && Ye > 1 ? Pe / Ye : Pe;
+            for (let Pe = 3 * ye; Pe < 3 * ye + 3; Pe++) ee.rotation[Pe] += this.rotation[Pe] * Ne, ee.position[Pe] += this.position[Pe] * Ne, ee.scale[Pe] *= 1 + this.scaleDelta[Pe] * Ne
           }
-          UU.touched[OU] = 1
+          ee.touched[ye] = 1
         }
       }
       clear() {
-        for (let UU = 0; UU < this.touchedCount; UU++) {
-          const jU = this.touchedBones[UU];
-          this.touched[jU] = 0, this.overrides[jU] = 0, this.boneWeight[jU] = 0;
-          for (let UU = 3 * jU; UU < 3 * jU + 3; UU++) this.rotation[UU] = 0, this.position[UU] = 0, this.scaleDelta[UU] = 0
+        for (let ee = 0; ee < this.touchedCount; ee++) {
+          const Pe = this.touchedBones[ee];
+          this.touched[Pe] = 0, this.overrides[Pe] = 0, this.boneWeight[Pe] = 0;
+          for (let ee = 3 * Pe; ee < 3 * Pe + 3; ee++) this.rotation[ee] = 0, this.position[ee] = 0, this.scaleDelta[ee] = 0
         }
         this.touchedCount = 0
       }
     }
 
-    function TU(UU, jU) {
-      let eU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      return Number.isNaN(UU) ? eU : Math.min(jU, Math.max(-jU, UU))
+    function le(ee, Pe) {
+      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      return Number.isNaN(ee) ? Ne : Math.min(Pe, Math.max(-Pe, ee))
     }
   },
-  42146: (UU, jU, eU) => {
-    eU.d(jU, {
-      d: () => TU,
-      f: () => KU
+  41715: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      c: () => le,
+      d: () => te
     });
-    var nU = eU(42159),
-      FU = eU(474),
-      OU = eU(2641),
-      pU = eU(42150);
+    var Me = Ne(41730),
+      qe = Ne(459),
+      ye = Ne(2608),
+      Ye = Ne(41723);
 
-    function KU(UU) {
-      if ("un" in UU) return cU.createAnimationScript(UU);
-      return new qU(UU).createAnimationScript()
+    function te(ee) {
+      if ("gy" in ee) return Ke.createAnimationScript(ee);
+      return new Qe(ee).createAnimationScript()
     }
 
-    function TU(UU, jU, eU, FU) {
-      const OU = UU.un <= 0 ? 1 : jU + eU * Math.max(0, FU) / UU.un;
-      return UU.Jn === nU.j.LoopOnLastFrame ? OU % 1 : UU.Jn === nU.j.NoLoop && OU >= 1 ? null : Math.min(1, OU)
+    function le(ee, Pe, Ne, qe) {
+      const ye = ee.gy <= 0 ? 1 : Pe + Ne * Math.max(0, qe) / ee.gy;
+      return ee.Gy === Me.k.LoopOnLastFrame ? ye % 1 : ee.Gy === Me.k.NoLoop && ye >= 1 ? null : Math.min(1, ye)
     }
-    class wU {
-      createAnimationScript(UU) {
+    class se {
+      createAnimationScript(ee) {
         const {
-          un: jU,
-          loop: eU,
-          Wn: nU
-        } = UU;
+          gy: Pe,
+          loop: Ne,
+          By: Me
+        } = ee;
         return {
-          un: Math.round(jU),
-          Jn: this.createLoopMode(null !== eU && void 0 !== eU && eU),
-          Wn: this.createNodeSkeletonAnimationScript(null !== nU && void 0 !== nU ? nU : null)
+          gy: Math.round(Pe),
+          Gy: this.createLoopMode(null !== Ne && void 0 !== Ne && Ne),
+          By: this.createNodeSkeletonAnimationScript(null !== Me && void 0 !== Me ? Me : null)
         }
       }
-      createLoopMode(UU) {
-        switch (UU) {
+      createLoopMode(ee) {
+        switch (ee) {
           case !1:
-            return nU.j.NoLoop;
+            return Me.k.NoLoop;
           case !0:
-            return nU.j.LoopOnLastFrame;
+            return Me.k.LoopOnLastFrame;
           case "hold-on-last-frame":
-            return nU.j.HoldOnLastFrame
+            return Me.k.HoldOnLastFrame
         }
-        throw new Error(`Invalid loop mode schema: ${UU}`)
+        throw new Error(`Invalid loop mode schema: ${ee}`)
       }
-      createNodeSkeletonAnimationScript(UU) {
-        if (null === UU) return null;
-        const jU = {};
-        for (const eU in UU) {
-          const nU = UU[eU];
-          jU[eU] = this.createNodeAnimationScript(nU)
+      createNodeSkeletonAnimationScript(ee) {
+        if (null === ee) return null;
+        const Pe = {};
+        for (const Ne in ee) {
+          const Me = ee[Ne];
+          Pe[Ne] = this.createNodeAnimationScript(Me)
         }
-        return jU
+        return Pe
       }
-      createNodeAnimationScript(UU) {
+      createNodeAnimationScript(ee) {
         const {
-          timeline: jU
-        } = UU, eU = jU.filter((UU => Number.isFinite(UU.timeFraction)));
-        return eU.sort(((UU, jU) => UU.timeFraction - jU.timeFraction)), {
-          rotation: this.createTimelineFromKeyframes(eU, "rotation", lU),
-          position: this.createTimelineFromKeyframes(eU, "position", WU),
-          scale: this.createTimelineFromKeyframes(eU, "scale", WU, zU)
+          timeline: Pe
+        } = ee, Ne = Pe.filter((ee => Number.isFinite(ee.timeFraction)));
+        return Ne.sort(((ee, Pe) => ee.timeFraction - Pe.timeFraction)), {
+          rotation: this.createTimelineFromKeyframes(Ne, "rotation", Le),
+          position: this.createTimelineFromKeyframes(Ne, "position", he),
+          scale: this.createTimelineFromKeyframes(Ne, "scale", he, He)
         }
       }
-      createTimelineFromKeyframes(UU, jU, eU) {
-        let nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : UU => UU;
-        const FU = [];
-        for (const wU of UU) {
-          const UU = wU[jU];
-          if (UU) {
-            const jU = this.createAnimationFrameWithoutPrecomputes(wU.timeFraction, UU, nU);
-            uU(jU) && FU.push(jU)
+      createTimelineFromKeyframes(ee, Pe, Ne) {
+        let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ee => ee;
+        const qe = [];
+        for (const se of ee) {
+          const ee = se[Pe];
+          if (ee) {
+            const Pe = this.createAnimationFrameWithoutPrecomputes(se.timeFraction, ee, Me);
+            xe(Pe) && qe.push(Pe)
           }
         }
-        const OU = [];
-        for (let wU = 0; wU < FU.length; wU++) {
-          var pU, KU, TU;
-          const UU = FU[wU],
-            jU = null !== (pU = FU[wU - 1]) && void 0 !== pU ? pU : UU,
-            nU = null !== (KU = FU[wU + 1]) && void 0 !== KU ? KU : UU,
-            qU = null !== (TU = FU[wU + 2]) && void 0 !== TU ? TU : nU;
-          OU.push({
-            ...UU,
-            ...eU(jU.post, jU.timeFraction, UU.post, UU.timeFraction, nU.pre, nU.timeFraction, qU.pre, qU.timeFraction)
+        const ye = [];
+        for (let se = 0; se < qe.length; se++) {
+          var Ye, te, le;
+          const ee = qe[se],
+            Pe = null !== (Ye = qe[se - 1]) && void 0 !== Ye ? Ye : ee,
+            Me = null !== (te = qe[se + 1]) && void 0 !== te ? te : ee,
+            Qe = null !== (le = qe[se + 2]) && void 0 !== le ? le : Me;
+          ye.push({
+            ...ee,
+            ...Ne(Pe.post, Pe.timeFraction, ee.post, ee.timeFraction, Me.pre, Me.timeFraction, Qe.pre, Qe.timeFraction)
           })
         }
-        return OU
+        return ye
       }
-      createAnimationFrameWithoutPrecomputes(UU, jU, eU) {
-        let nU, FU, OU = null;
-        var pU;
-        if ("object" === typeof jU && "point" in jU) OU = null !== (pU = jU.tn) && void 0 !== pU ? pU : null, nU = jU.point, FU = jU.point;
-        else if ("object" === typeof jU && "pre" in jU) {
-          var KU;
-          OU = null !== (KU = jU.tn) && void 0 !== KU ? KU : null, nU = jU.pre, FU = jU.post
-        } else nU = jU, FU = jU;
+      createAnimationFrameWithoutPrecomputes(ee, Pe, Ne) {
+        let Me, qe, ye = null;
+        var Ye;
+        if ("object" === typeof Pe && "point" in Pe) ye = null !== (Ye = Pe.iy) && void 0 !== Ye ? Ye : null, Me = Pe.point, qe = Pe.point;
+        else if ("object" === typeof Pe && "pre" in Pe) {
+          var te;
+          ye = null !== (te = Pe.iy) && void 0 !== te ? te : null, Me = Pe.pre, qe = Pe.post
+        } else Me = Pe, qe = Pe;
         return {
-          timeFraction: UU,
-          tn: this.createLerpMode(OU),
-          pre: eU(nU),
-          post: eU(FU)
+          timeFraction: ee,
+          iy: this.createLerpMode(ye),
+          pre: Ne(Me),
+          post: Ne(qe)
         }
       }
-      createLerpMode(UU) {
-        return null === UU ? nU.h.Linear : wU.LERP_MODE_SCHEMA_MAPPING[UU]
+      createLerpMode(ee) {
+        return null === ee ? Me.h.Linear : se.LERP_MODE_SCHEMA_MAPPING[ee]
       }
     }
-    wU.LERP_MODE_SCHEMA_MAPPING = {
-      linear: nU.h.Linear,
-      "catmull-rom-spline": nU.h.CatmullRomSpline
+    se.LERP_MODE_SCHEMA_MAPPING = {
+      linear: Me.h.Linear,
+      "catmull-rom-spline": Me.h.CatmullRomSpline
     };
-    class qU {
-      constructor(UU) {
-        this.animationSchema = UU
+    class Qe {
+      constructor(ee) {
+        this.animationSchema = ee
       }
       createAnimationScript() {
         const {
-          animation_length: UU,
-          loop: jU,
-          bones: eU
+          animation_length: ee,
+          loop: Pe,
+          bones: Ne
         } = this.animationSchema;
         return {
-          un: Math.round(1e3 * UU),
-          Jn: this.createLoopMode(null !== jU && void 0 !== jU && jU),
-          Wn: this.createNodeSkeletonAnimationScript(null !== eU && void 0 !== eU ? eU : null)
+          gy: Math.round(1e3 * ee),
+          Gy: this.createLoopMode(null !== Pe && void 0 !== Pe && Pe),
+          By: this.createNodeSkeletonAnimationScript(null !== Ne && void 0 !== Ne ? Ne : null)
         }
       }
-      createLoopMode(UU) {
-        switch (UU) {
+      createLoopMode(ee) {
+        switch (ee) {
           case !1:
-            return nU.j.NoLoop;
+            return Me.k.NoLoop;
           case !0:
-            return nU.j.LoopOnLastFrame;
+            return Me.k.LoopOnLastFrame;
           case "hold_on_last_frame":
-            return nU.j.HoldOnLastFrame
+            return Me.k.HoldOnLastFrame
         }
-        throw new Error(`Invalid Blockbench loop mode schema: ${UU}`)
+        throw new Error(`Invalid Blockbench loop mode schema: ${ee}`)
       }
-      createNodeSkeletonAnimationScript(UU) {
-        if (null === UU) return null;
-        const jU = {};
-        for (const eU in UU) {
-          const nU = UU[eU];
-          jU[eU] = this.createNodeAnimationScript(nU)
+      createNodeSkeletonAnimationScript(ee) {
+        if (null === ee) return null;
+        const Pe = {};
+        for (const Ne in ee) {
+          const Me = ee[Ne];
+          Pe[Ne] = this.createNodeAnimationScript(Me)
         }
-        return jU
+        return Pe
       }
-      createNodeAnimationScript(UU) {
+      createNodeAnimationScript(ee) {
         const {
-          rotation: jU,
-          position: eU,
-          scale: nU
-        } = UU;
+          rotation: Pe,
+          position: Ne,
+          scale: Me
+        } = ee;
         return {
-          rotation: this.createAnimationTimeline(null !== jU && void 0 !== jU ? jU : null, tU, lU, !0),
-          position: this.createAnimationTimeline(null !== eU && void 0 !== eU ? eU : null, DU, WU, !1),
-          scale: this.createAnimationTimeline(null !== nU && void 0 !== nU ? nU : null, aU, WU, !1)
+          rotation: this.createAnimationTimeline(null !== Pe && void 0 !== Pe ? Pe : null, de, Le, !0),
+          position: this.createAnimationTimeline(null !== Ne && void 0 !== Ne ? Ne : null, Fe, he, !1),
+          scale: this.createAnimationTimeline(null !== Me && void 0 !== Me ? Me : null, ue, he, !1)
         }
       }
-      createAnimationTimeline(UU, jU, eU, nU) {
-        if (null === UU) return [];
-        (Array.isArray(UU) || "number" === typeof UU) && (UU = {
-          "0.0": UU
+      createAnimationTimeline(ee, Pe, Ne, Me) {
+        if (null === ee) return [];
+        (Array.isArray(ee) || "number" === typeof ee) && (ee = {
+          "0.0": ee
         });
-        const FU = Object.entries(UU).map((UU => {
-          let [eU, nU] = UU;
-          const FU = Number(eU) / this.animationSchema.animation_length;
-          return this.createAnimationFrameWithoutPrecomputes(FU, nU, jU)
-        })).filter(uU);
-        FU.sort(((UU, jU) => UU.timeFraction - jU.timeFraction)), nU && function(UU) {
-          for (let jU = 1; jU < UU.length; jU++) {
-            const eU = UU[jU - 1].post,
-              nU = UU[jU],
-              FU = RU(nU.pre),
-              OU = RU(nU.post),
-              pU = SU(eU, nU.pre);
-            SU(eU, FU) < pU && (UU[jU] = {
-              ...nU,
-              pre: FU,
-              post: OU
+        const qe = Object.entries(ee).map((ee => {
+          let [Ne, Me] = ee;
+          const qe = Number(Ne) / this.animationSchema.animation_length;
+          return this.createAnimationFrameWithoutPrecomputes(qe, Me, Pe)
+        })).filter(xe);
+        qe.sort(((ee, Pe) => ee.timeFraction - Pe.timeFraction)), Me && function(ee) {
+          for (let Pe = 1; Pe < ee.length; Pe++) {
+            const Ne = ee[Pe - 1].post,
+              Me = ee[Pe],
+              qe = Se(Me.pre),
+              ye = Se(Me.post),
+              Ye = je(Ne, Me.pre);
+            je(Ne, qe) < Ye && (ee[Pe] = {
+              ...Me,
+              pre: qe,
+              post: ye
             })
           }
-        }(FU);
-        const OU = [];
-        for (let wU = 0; wU < FU.length; wU++) {
-          var pU, KU, TU;
-          const UU = FU[wU],
-            jU = null !== (pU = FU[wU - 1]) && void 0 !== pU ? pU : UU,
-            nU = null !== (KU = FU[wU + 1]) && void 0 !== KU ? KU : UU,
-            qU = null !== (TU = FU[wU + 2]) && void 0 !== TU ? TU : nU;
-          OU.push({
-            ...UU,
-            ...eU(jU.post, jU.timeFraction, UU.post, UU.timeFraction, nU.pre, nU.timeFraction, qU.pre, qU.timeFraction)
+        }(qe);
+        const ye = [];
+        for (let se = 0; se < qe.length; se++) {
+          var Ye, te, le;
+          const ee = qe[se],
+            Pe = null !== (Ye = qe[se - 1]) && void 0 !== Ye ? Ye : ee,
+            Me = null !== (te = qe[se + 1]) && void 0 !== te ? te : ee,
+            Qe = null !== (le = qe[se + 2]) && void 0 !== le ? le : Me;
+          ye.push({
+            ...ee,
+            ...Ne(Pe.post, Pe.timeFraction, ee.post, ee.timeFraction, Me.pre, Me.timeFraction, Qe.pre, Qe.timeFraction)
           })
         }
-        return OU
+        return ye
       }
-      createAnimationFrameWithoutPrecomputes(UU, jU, eU) {
-        let nU, FU, OU = null;
-        if ("object" === typeof jU && "post" in jU) {
-          var pU;
-          OU = null !== (pU = jU.lerp_mode) && void 0 !== pU ? pU : null, FU = eU(jU.post), nU = void 0 !== jU.pre ? eU(jU.pre) : FU
+      createAnimationFrameWithoutPrecomputes(ee, Pe, Ne) {
+        let Me, qe, ye = null;
+        if ("object" === typeof Pe && "post" in Pe) {
+          var Ye;
+          ye = null !== (Ye = Pe.lerp_mode) && void 0 !== Ye ? Ye : null, qe = Ne(Pe.post), Me = void 0 !== Pe.pre ? Ne(Pe.pre) : qe
         } else {
-          const UU = eU(jU);
-          FU = UU, nU = UU
+          const ee = Ne(Pe);
+          qe = ee, Me = ee
         }
         return {
-          timeFraction: UU,
-          tn: this.createLerpMode(OU),
-          pre: nU,
-          post: FU
+          timeFraction: ee,
+          iy: this.createLerpMode(ye),
+          pre: Me,
+          post: qe
         }
       }
-      createLerpMode(UU) {
-        return null === UU ? nU.h.Linear : qU.LERP_MODE_SCHEMA_MAPPING[UU]
+      createLerpMode(ee) {
+        return null === ee ? Me.h.Linear : Qe.LERP_MODE_SCHEMA_MAPPING[ee]
       }
     }
 
-    function uU(UU) {
-      return Number.isFinite(UU.timeFraction) && AU(UU.pre) && AU(UU.post)
+    function xe(ee) {
+      return Number.isFinite(ee.timeFraction) && Re(ee.pre) && Re(ee.post)
     }
 
-    function AU(UU) {
-      return Number.isFinite(UU[0]) && Number.isFinite(UU[1]) && Number.isFinite(UU[2])
+    function Re(ee) {
+      return Number.isFinite(ee[0]) && Number.isFinite(ee[1]) && Number.isFinite(ee[2])
     }
 
-    function lU(UU, jU, eU, nU, FU, OU, pU, KU) {
-      const TU = OU - jU,
-        wU = OU - nU,
-        qU = KU - nU,
-        uU = [null, null, null];
-      for (let AU = 0; AU < uU.length; AU++) uU[AU] = JU(UU[AU], eU[AU], FU[AU], pU[AU], TU, qU);
+    function Le(ee, Pe, Ne, Me, qe, ye, Ye, te) {
+      const le = ye - Pe,
+        se = ye - Me,
+        Qe = te - Me,
+        xe = [null, null, null];
+      for (let Re = 0; Re < xe.length; Re++) xe[Re] = me(ee[Re], Ne[Re], qe[Re], Ye[Re], le, Qe);
       return {
-        Hn: wU,
-        Dn: uU
+        Oy: se,
+        eY: xe
       }
     }
 
-    function JU(UU, jU, eU, nU, OU, pU) {
+    function me(ee, Pe, Ne, Me, ye, Ye) {
       return {
-        Ln: FU.e.computeShortestRotation(UU, eU) / OU,
-        Sn: FU.e.computeShortestRotation(jU, nU) / pU,
-        delta: FU.e.computeShortestRotation(jU, eU)
+        NY: qe.c.computeShortestRotation(ee, Ne) / ye,
+        MY: qe.c.computeShortestRotation(Pe, Me) / Ye,
+        delta: qe.c.computeShortestRotation(Pe, Ne)
       }
     }
 
-    function WU(UU, jU, eU, nU, FU, OU, pU, KU) {
-      const TU = OU - jU,
-        wU = OU - nU,
-        qU = KU - nU,
-        uU = [null, null, null];
-      for (let AU = 0; AU < uU.length; AU++) uU[AU] = {
-        Ln: (FU[AU] - UU[AU]) / TU,
-        Sn: (pU[AU] - eU[AU]) / qU,
-        delta: FU[AU] - eU[AU]
+    function he(ee, Pe, Ne, Me, qe, ye, Ye, te) {
+      const le = ye - Pe,
+        se = ye - Me,
+        Qe = te - Me,
+        xe = [null, null, null];
+      for (let Re = 0; Re < xe.length; Re++) xe[Re] = {
+        NY: (qe[Re] - ee[Re]) / le,
+        MY: (Ye[Re] - Ne[Re]) / Qe,
+        delta: qe[Re] - Ne[Re]
       };
       return {
-        Hn: wU,
-        Dn: uU
+        Oy: se,
+        eY: xe
       }
     }
 
-    function aU(UU) {
-      return zU("number" === typeof UU ? [UU, UU, UU] : UU)
+    function ue(ee) {
+      return He("number" === typeof ee ? [ee, ee, ee] : ee)
     }
 
-    function zU(UU) {
-      return [fU(UU[0]), fU(UU[1]), fU(UU[2])]
+    function He(ee) {
+      return [Xe(ee[0]), Xe(ee[1]), Xe(ee[2])]
     }
 
-    function fU(UU) {
-      return Number.isFinite(UU) ? Math.min(pU.f, Math.max(-pU.f, UU)) : UU
+    function Xe(ee) {
+      return Number.isFinite(ee) ? Math.min(Ye.i, Math.max(-Ye.i, ee)) : ee
     }
 
-    function tU(UU) {
-      const [jU, eU, nU] = UU, pU = -(0, OU.g)(jU), KU = -(0, OU.g)(eU), TU = (0, OU.g)(nU), wU = FU.e.quaternionFromEulerZYX(pU, KU, TU);
-      return FU.e.eulerYXZFromQuaternion(wU)
+    function de(ee) {
+      const [Pe, Ne, Me] = ee, Ye = -(0, ye.m)(Pe), te = -(0, ye.m)(Ne), le = (0, ye.m)(Me), se = qe.c.quaternionFromEulerZYX(Ye, te, le);
+      return qe.c.eulerYXZFromQuaternion(se)
     }
-    qU.LERP_MODE_SCHEMA_MAPPING = {
-      linear: nU.h.Linear,
-      catmullrom: nU.h.CatmullRomSpline
+    Qe.LERP_MODE_SCHEMA_MAPPING = {
+      linear: Me.h.Linear,
+      catmullrom: Me.h.CatmullRomSpline
     };
-    const HU = 1 / 16;
+    const Ve = 1 / 16;
 
-    function DU(UU) {
-      return [-UU[0] * HU, UU[1] * HU, UU[2] * HU]
+    function Fe(ee) {
+      return [-ee[0] * Ve, ee[1] * Ve, ee[2] * Ve]
     }
 
-    function RU(UU) {
-      const [jU, eU, nU] = UU;
-      return [jU >= 0 ? Math.PI - jU : -Math.PI - jU, LU(eU + Math.PI), LU(nU + Math.PI)]
+    function Se(ee) {
+      const [Pe, Ne, Me] = ee;
+      return [Pe >= 0 ? Math.PI - Pe : -Math.PI - Pe, Ze(Ne + Math.PI), Ze(Me + Math.PI)]
     }
 
-    function LU(UU) {
-      return FU.e.mod(UU + Math.PI, 2 * Math.PI) - Math.PI
+    function Ze(ee) {
+      return qe.c.mod(ee + Math.PI, 2 * Math.PI) - Math.PI
     }
 
-    function SU(UU, jU) {
-      return Math.abs(FU.e.computeShortestRotation(UU[0], jU[0])) + Math.abs(FU.e.computeShortestRotation(UU[1], jU[1])) + Math.abs(FU.e.computeShortestRotation(UU[2], jU[2]))
+    function je(ee, Pe) {
+      return Math.abs(qe.c.computeShortestRotation(ee[0], Pe[0])) + Math.abs(qe.c.computeShortestRotation(ee[1], Pe[1])) + Math.abs(qe.c.computeShortestRotation(ee[2], Pe[2]))
     }
-    const cU = new wU
+    const Ke = new se
   },
-  42159: (UU, jU, eU) => {
-    eU.d(jU, {
-      b: () => pU,
-      e: () => OU,
-      h: () => nU,
-      j: () => FU
+  41730: (ee, Pe, Ne) => {
+    Ne.d(Pe, {
+      b: () => Ye,
+      e: () => ye,
+      h: () => Me,
+      k: () => qe
     });
-    let nU = function(UU) {
-        return UU[UU.Linear = 0] = "Linear", UU[UU.CatmullRomSpline = 1] = "CatmullRomSpline", UU
+    let Me = function(ee) {
+        return ee[ee.Linear = 0] = "Linear", ee[ee.CatmullRomSpline = 1] = "CatmullRomSpline", ee
       }({}),
-      FU = function(UU) {
-        return UU[UU.NoLoop = 0] = "NoLoop", UU[UU.LoopOnLastFrame = 1] = "LoopOnLastFrame", UU[UU.HoldOnLastFrame = 2] = "HoldOnLastFrame", UU
+      qe = function(ee) {
+        return ee[ee.NoLoop = 0] = "NoLoop", ee[ee.LoopOnLastFrame = 1] = "LoopOnLastFrame", ee[ee.HoldOnLastFrame = 2] = "HoldOnLastFrame", ee
       }({}),
-      OU = function(UU) {
-        return UU[UU.Movement = 0] = "Movement", UU[UU.Action = 1] = "Action", UU[UU.Emote = 2] = "Emote", UU[UU.Custom = 3] = "Custom", UU
+      ye = function(ee) {
+        return ee[ee.Movement = 0] = "Movement", ee[ee.Action = 1] = "Action", ee[ee.Emote = 2] = "Emote", ee[ee.Custom = 3] = "Custom", ee
       }({}),
-      pU = function(UU) {
-        return UU[UU.Start = 0] = "Start", UU[UU.Stop = 1] = "Stop", UU
+      Ye = function(ee) {
+        return ee[ee.Start = 0] = "Start", ee[ee.Stop = 1] = "Stop", ee
       }({})
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ee in modules) Object.freeze(modules[ee]);
