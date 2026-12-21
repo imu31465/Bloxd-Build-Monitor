@@ -1,1156 +1,4538 @@
 export const id = 132;
-export const ids = [132, 303, 321];
+export const ids = [132];
 export const modules = {
-  41301: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => te,
-      e: () => Ye
-    });
-    var Me = Ne(6318);
-    let qe = null,
-      ye = null;
-
-    function Ye() {
-      return ye ??= Ne.e(316).then((() => Ne(41117))).then((ee => {
-        let {
-          ITEM_SPRITES: Pe,
-          ITEM_SPRITES_WITHOUT_FILE: Ne,
-          ITEM_FILES_WITHOUT_SPRITE: ye
-        } = ee;
-        qe = function(ee, Pe, Ne) {
-          const qe = new Set,
-            ye = (0, Me.s)(Pe);
-          let Ye = 0;
-          for (const [Me, te] of ee.entries()) Me === ye[Ye] ? Ye++ : qe.add(te);
-          if ("" !== Ne)
-            for (const te of Ne.split(Me.o)) qe.add(te);
-          return qe
-        }(Pe.split(Me.o), Ne, ye)
-      }), (ee => {
-        throw ye = null, ee
-      })), ye
+  54084: EE => {
+    function mE(EE) {
+      var mE = new Error("Cannot find module '" + EE + "'");
+      throw mE.code = "MODULE_NOT_FOUND", mE
     }
-
-    function te(ee) {
-      var Pe, Ne;
-      return null !== (Pe = null === (Ne = qe) || void 0 === Ne ? void 0 : Ne.has(ee)) && void 0 !== Pe && Pe
-    }
+    mE.keys = () => [], mE.resolve = mE, mE.id = 54084, EE.exports = mE
   },
-  41220: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Se,
-      h: () => We,
-      k: () => ke,
-      n: () => De
+  54151: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => uE,
+      f: () => OE
     });
-    var Me = Ne(41225),
-      qe = Ne(10578),
-      ye = Ne(10673),
-      Ye = Ne(41232),
-      te = Ne(41238),
-      le = Ne(41246),
-      se = Ne(11007),
-      Qe = Ne(11142),
-      xe = Ne(41250),
-      Re = Ne(11367),
-      Le = Ne(10440),
-      me = Ne(11607),
-      he = Ne(41256),
-      ue = Ne(41263),
-      He = Ne(11639),
-      Xe = Ne(41265),
-      de = Ne(41273),
-      Ve = Ne(459);
-    const Fe = {
-        redTeam: ye.h,
-        blueTeam: ue.h,
-        greenTeam: de.d,
-        yellowTeam: He.e,
-        cyanTeam: le.f,
-        whiteTeam: Le.faPlus,
-        pinkTeam: Qe.e,
-        grayTeam: xe.e,
-        blackTeam: he.c,
-        orangeTeam: Xe.d,
-        lilacTeam: Ye.e,
-        purpleTeam: Re.f,
-        magentaTeam: te.e,
-        brownTeam: Me.g,
-        limeTeam: qe.faBolt,
-        lightGrayTeam: se.e,
-        lightBlueTeam: me.d
-      },
-      Se = Object.fromEntries(Object.values(Fe).map((ee => [Ze(ee), ee])));
-
-    function Ze(ee) {
-      return `team-${ee.iconName}`
-    }
-    const je = new Map;
-    for (const [Je, ve] of Object.entries(Fe)) {
-      const ee = Ze(ve),
-        Pe = Ve.x[Je];
-      Pe && je.set(Pe.toLowerCase(), {
-        icon: ee,
-        mainRGB: "transparent",
-        chatTag: [],
-        nameTag: {
-          iconRGB: "white",
-          iconShadowRGB: "black"
-        },
-        visible: !0
-      })
-    }
-    let Ke = !1;
-    const ze = new Set;
-
-    function We(ee) {
-      if (ee !== Ke) {
-        Ke = ee;
-        for (const ee of ze) ee()
+    const uE = "Sends one question to the AI",
+      OE = {
+        title: uE,
+        "data-asks-ai": !0
       }
-    }
-
-    function ke(ee) {
-      var Pe;
-      return "string" === typeof ee && Ke && null !== (Pe = je.get(ee.toLowerCase())) && void 0 !== Pe ? Pe : null
-    }
-
-    function De(ee) {
-      return ze.add(ee), () => {
-        ze.delete(ee)
-      }
-    }
   },
-  41195: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => te,
-      i: () => se,
-      j: () => Re,
-      k: () => xe,
-      n: () => Le
+  54054: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => uE
     });
-    var Me = Ne(11750),
-      qe = Ne(9714),
-      ye = Ne(41202),
-      Ye = Ne(1886);
+    const uE = String.raw`
+	/** The ID of the player running the code.
+	 *
+	 * Lobby code usually has nobody running it, so this is null.
+	 */
+	declare const myId: string | null
+	/** The position of the code block or press to code board */
+	declare const thisPos: [number, number, number]
+	/** The owner of the current custom lobby */
+	declare const lobbyOwnerId: string | null
 
-    function te(ee) {
-      const [Pe, Ne, , , Me] = ee.icon;
+	interface Console {
+		/** Log a message to chat. */
+		log(message: any): void
+	}
+	declare const console: Console
+
+	interface GameApi {
+		/** The ID of the player running the code.
+		 *
+		 * Lobby code usually has nobody running it, so this is null.
+		 */
+		myId: string | null
+		/** The position of the code block or press to code board */
+		thisPos: [number, number, number]
+		/** The owner of the current custom lobby */
+		lobbyOwnerId: string | null
+		/**
+ * Get position of a player / entity.
+ * @param entityId
+ */
+getPosition(entityId: EntityId): Pos
+/**
+ * Set position of a player / entity.
+ * @param entityId
+ * @param x Can also be an array, in which case y and z shouldn't be passed
+ * @param y
+ * @param z
+ */
+setPosition(entityId: EntityId, x: number | number[], y?: number, z?: number): void
+/**
+ * Get the scale of a lifeform.
+ * @param lifeformId
+ */
+getLifeformScale(lifeformId: LifeformId): number
+/**
+ * Set the visual + physical scale of a lifeform. A scale of 1 is the default size.
+ * Bodies stop growing at 25 blocks wide and 90 tall (a player's at scale 50); past that only the model grows.
+ * getLifeformScale returns the scale rounded to 32-bit precision (0.7 reads back as 0.699999988079071).
+ *
+ * @param lifeformId
+ * @param scale Must be a positive number, from about 1.4e-45 to 3.4e38.
+ */
+setLifeformScale(lifeformId: LifeformId, scale: number): void
+/**
+ * Get all the player ids.
+ */
+getPlayerIds(): PlayerId[]
+/**
+ * Whether a player is currently in the game
+ *
+ * @param playerId
+ */
+playerIsInGame(playerId: PlayerId): boolean
+/**
+ * Whether a player is signed in to a Bloxd account: false for guests, who are still in the game.
+ * To check that a player is still in the game, use playerIsInGame.
+ * @param playerId
+ * @returns
+ */
+playerIsLoggedIn(playerId: PlayerId): boolean
+/**
+ * Returns the party that the player was in when they joined the game. The returned object contains the playerDbIds, as well
+ * as the playerIds if available, of the party leader and members.
+ *
+ * @param playerId
+ * @returns
+ */
+getPlayerPartyWhenJoined(playerId: PlayerId): { partyCode: string; playerDbIds: PlayerDbId[] } | null
+/**
+ * Get the number of players in the room
+ */
+getNumPlayers(): number
+/**
+ * Get the co-ordinates of the blocks the entity is standing on as a list. For example, if the centre of the entity is at 0,0,0
+ * this function will return [[0, -1, 0], [-1, -1, 0], [0, -1, -1], [-1, -1, -1]]
+ * If the entity is just standing on one block, the function would return e.g. [[0, 0, 0]]
+ * If the entity is midair or has no physics body, returns an empty list [].
+ *
+ * @param playerId
+ */
+getBlockCoordinatesPlayerStandingOn(playerId: EntityId): number[][]
+/**
+ * Get the types of block the entity is standing on
+ * For example, if an entity is standing on 4 dirt blocks, this will return ["Dirt", "Dirt", "Dirt", "Dirt"]
+ * Returns an empty list if the entity is midair or has no physics body.
+ * @param playerId
+ */
+getBlockTypesPlayerStandingOn(playerId: EntityId): any[]
+/**
+ * Get the up to 12 unit co-ordinates the entity is located within
+ * (Samples the four horizontal corners at up to three vertical levels)
+ *
+ * @param lifeformId
+ * @returns List of x, y, z positions e.g. [[-1, 0, 0], [-1, 1, 0], [-1, 2, 0]]
+ */
+getUnitCoordinatesLifeformWithin(lifeformId: EntityId): number[][]
+/**
+ * Show the shop tutorial for a player. Will not be shown if they have ever seen the shop tutorial in your game before.
+ * @param playerId
+ */
+showShopTutorial(playerId: PlayerId): void
+/**
+ * Get the current shield of a lifeform (a player or mob).
+ * @param lifeformId
+ */
+getShieldAmount(lifeformId: LifeformId): number
+/**
+ * Set the current shield of a lifeform.
+ *
+ * @param lifeformId
+ * @param newShieldAmount
+ */
+setShieldAmount(lifeformId: LifeformId, newShieldAmount: number): void
+/**
+ * Get the current health of a lifeform (a player or mob).
+ * @param lifeformId
+ */
+getHealth(lifeformId: LifeformId): number
+/**
+ * @param lifeformId
+ * @param changeAmount Must be an integer. A positive amount will increase the entity's health. A negative amount will decrease the entity's shield first, then their health.
+ * @param whoDidDamage Optional - If damage done by another player
+ * @param broadcastLifeformHurt
+ *
+ * @return Whether the entity was killed
+ */
+applyHealthChange(lifeformId: LifeformId, changeAmount: number, whoDidDamage?: LifeformId | { lifeformId: LifeformId; withItem: string }, broadcastLifeformHurt?: boolean): boolean
+/**
+ * Set the current health of an entity.
+ * If you want to set their health to more than their current max health, the optional increaseMaxHealthIfNeeded must be true.
+ *
+ * @param entityId
+ * @param newHealth Can be null to make the player not have health
+ * @param whoDidDamage Optional
+ * @param increaseMaxHealthIfNeeded Optional
+ *
+ * @return Whether this change in health killed the player
+ */
+setHealth(entityId: EntityId, newHealth: number | null, whoDidDamage?: LifeformId | { lifeformId: LifeformId; withItem: string }, increaseMaxHealthIfNeeded?: boolean): boolean
+/**
+ * Make it as if hittingEId hit hitEId
+ *
+ * @param hittingEId
+ * @param hitEId
+ * @param dirFacing
+ * @param bodyPartHit The part hit: "Head" makes a player's hit a critical hit
+ * @param overrides
+ * @returns whether the attack damaged the lifeform
+ */
+applyMeleeHit(hittingEId: LifeformId, hitEId: LifeformId, dirFacing: number[], bodyPartHit?: LifeformBodyPart | null, overrides?: { damage?: number | null; heldItemName?: string | null; horizontalKbMultiplier?: number; verticalKbMultiplier?: number; }): boolean
+/**
+ * Apply damage to a lifeform.
+ * eId is the player initiating the damage, hitEId is the lifeform being hit.
+ *
+ * It is recommended to self-inflict damage when the game code wants to apply damage to a lifeform.
+ *
+ * @param eId
+ * @param hitEId
+ * @param attemptedDmgAmt
+ * @param withItem
+ * @param bodyPartHit
+ * @param attackDir
+ * @param showCritParticles
+ * @param reduceVerticalKbVelocity
+ * @param horizontalKbMultiplier
+ * @param verticalKbMultiplier
+ * @param broadcastEntityHurt
+ * @param attackCooldownSettings
+ * @param hittingSoundOverride
+ * @param ignoreOtherEntitySettingCanAttack
+ * @param isTrueDamage
+ * @param damagerDbId
+ * @param damageCause What dealt the hit, passed to the damage callbacks. Defaults to null
+ *
+ * @returns whether the attack damaged the lifeform
+ */
+attemptApplyDamage({
+		eId,
+		hitEId,
+		attemptedDmgAmt,
+		withItem,
+		bodyPartHit,
+		attackDir,
+		showCritParticles,
+		reduceVerticalKbVelocity,
+		horizontalKbMultiplier,
+		verticalKbMultiplier,
+		broadcastEntityHurt,
+		attackCooldownSettings,
+		hittingSoundOverride,
+		ignoreOtherEntitySettingCanAttack,
+		isTrueDamage,
+		damagerDbId,
+		damageCause,
+	}: PlayerAttemptDamageOtherPlayerOpts): boolean
+/**
+ * Create enchantment attributes for an item at a given enchantment level. Same behaviour as if that level of enchant was selected for the item in an enchanting table.
+ * @param itemName
+ * @param enchantmentLevel
+ */
+createEnchantmentAttributesForItem(itemName: ItemName, enchantmentLevel: number): EnchantmentAttributes
+/**
+ * Force respawn a player, stopping their motion
+ * @param playerId
+ * @param respawnPos
+ */
+forceRespawn(playerId: PlayerId, respawnPos?: number[]): void
+/**
+ * Kill a lifeform, e.g. api.killLifeform(playerId).
+ * @param lifeformId
+ * @param whoKilled - Optional: who killed them, as a lifeform id or { lifeformId, withItem }. Leave it out (not null) when nothing killed them
+ */
+killLifeform(lifeformId: LifeformId, whoKilled?: LifeformId | { lifeformId: LifeformId; withItem: string }): void
+/**
+ * Gets the player's current killstreak
+ *
+ * @param playerId
+ * @returns
+ */
+getCurrentKillstreak(playerId: PlayerId): number
+/**
+ * Clears the player's current killstreak
+ *
+ * @param playerId
+ */
+clearKillstreak(playerId: PlayerId): void
+/**
+ * Whether a lifeform is alive or dead (or on the respawn screen, in a player's case).
+ *
+ * @param lifeformId
+ * @returns
+ */
+isAlive(lifeformId: LifeformId): boolean
+/**
+ * Send a message to everyone
+ *
+ * @param message The text contained within the message. Can use \`Custom Text Styling\`.
+ * @param style An optional style argument. Can contain values for fontWeight and color of the message.
+ *          style is ignored if message uses custom text styling (i.e. is not a string).
+ */
+broadcastMessage(message: string | CustomTextStyling, style?: { fontWeight?: number | string; color?: string; colour?: string }): void
+/**
+ * Send a message to a specific player
+ *
+ * @param playerId Id of the player
+ * @param message The text contained within the message. Can use \`Custom Text Styling\`.
+ * @param style An optional style argument. Can contain values for fontWeight and color of the message.
+ *              style is ignored if message uses custom text styling (i.e. is not a string).
+ */
+sendMessage(playerId: PlayerId, message: string | CustomTextStyling, style?: { fontWeight?: number | string; color?: string }): void
+/**
+ * Send a flying middle message to a specific player. "+N XP" messages that arrive faster than they show are added up into one ("+3 XP" twice shows "+6 XP"), and at most 6 of them fly at once.
+ *
+ * @param playerId Id of the player
+ * @param message The text contained within the message. Can be either a string or use \`Custom Text Styling\`.
+ * @param distanceFromAction The distance from the action that has caused this message to be displayed,
+ *                           this value will be used to determine how the message flies across the screen.
+ * @param lifetimeMs How long the message will be visible in milliseconds. Defaults to 1000ms.
+ */
+sendFlyingMiddleMessage(playerId: PlayerId, message: string | CustomTextStyling, distanceFromAction: number, lifetimeMs?: number): void
+/**
+ * Modify a client option at runtime and send to the client if it changed
+ *
+ * @param playerId
+ * @param option The name of the option
+ * @param value The new value of the option
+ */
+setClientOption<PassedOption extends ClientOption>(playerId: PlayerId, option: PassedOption, value: ClientOptions[PassedOption]): void
+/**
+ * Returns the current value of a client option
+ *
+ * @param playerId
+ * @param option
+ */
+getClientOption<PassedOption extends ClientOption>(playerId: PlayerId, option: PassedOption): ClientOptions[PassedOption]
+/**
+ * Create a new shop item under the given category.
+ * Will create a new category if it does not exist.
+ * If the shop item already exists then it will be replaced.
+ * If any per-player overrides exist under the same categoryKey and itemKey then they will be deleted.
+ *
+ * @param categoryKey - The key of the category to create the item in
+ * @param itemKey - The unique key for the item
+ * @param item - The shop item to create (will be mutated)
+ */
+createShopItem(categoryKey: ShopCategoryKey, itemKey: ShopItemKey, item: ShopItem): void
+/**
+ * Update selected properties of an existing shop item.
+ * For example, { canBuy: true } to allow players to purchase the item.
+ * Throws an error if the item does not exist.
+ *
+ * @param categoryKey - The key of the category containing the item
+ * @param itemKey - The unique key for the item
+ * @param changes - Partial shop item properties to update
+ */
+updateShopItem(categoryKey: ShopCategoryKey, itemKey: ShopItemKey, changes: Partial<ShopItem>): void
+/**
+ * Delete an existing shop item.
+ * Throws an error if the item does not exist.
+ * Will also delete all per-player overrides for the shop item.
+ *
+ * @param categoryKey - The key of the category containing the item
+ * @param itemKey - The unique key for the item
+ */
+deleteShopItem(categoryKey: ShopCategoryKey, itemKey: ShopItemKey): void
+/**
+ * Set properties of a shop category.
+ *
+ * @param categoryKey - The key of the category to configure
+ * @param config - Category configuration properties
+ */
+configureShopCategory(categoryKey: ShopCategoryKey, config: ShopCategoryConfig): void
+/**
+ * Create a new shop item for a specific player.
+ * Will create a new category if it does not exist.
+ * Will replace any overrides this player already has for the same item.
+ *
+ * @param playerId - The player to create the item for
+ * @param categoryKey - The key of the category to create the item in
+ * @param itemKey - The unique key for the item
+ * @param item - The shop item to create (will be mutated)
+ */
+createShopItemForPlayer(playerId: PlayerId, categoryKey: ShopCategoryKey, itemKey: ShopItemKey, item: ShopItem): void
+/**
+ * Update selected properties of an existing shop item for a specific player.
+ * For example, { canBuy: true } to allow this player to purchase the item.
+ * Throws an error if the item does not exist.
+ *
+ * @param playerId - The player to update the item for
+ * @param categoryKey - The key of the category containing the item
+ * @param itemKey - The unique key for the item
+ * @param changes - Partial shop item properties to update
+ */
+updateShopItemForPlayer(playerId: PlayerId, categoryKey: ShopCategoryKey, itemKey: ShopItemKey, changes: Partial<ShopItem>): void
+/**
+ * Delete a specific player's overrides for a shop item.
+ * Like other methods, it doesn't matter whether the overrides were created
+ * using createShopItemForPlayer or by using updateShopItemForPlayer instead.
+ * This method does nothing if the overrides don't exist or are defined internally by the engine.
+ *
+ * @param playerId - The player to reset the item for
+ * @param categoryKey - The key of the category containing the item
+ * @param itemKey - The unique key for the item
+ */
+resetShopItemForPlayer(playerId: PlayerId, categoryKey: ShopCategoryKey, itemKey: ShopItemKey): void
+/**
+ * Configure a shop category for a specific player.
+ *
+ * @param playerId - The player to configure the category for
+ * @param categoryKey - The key of the category to configure
+ * @param config - Category configuration properties
+ */
+configureShopCategoryForPlayer(playerId: PlayerId, categoryKey: ShopCategoryKey, config: ShopCategoryConfig): void
+/**
+ * Modify client options at runtime
+ *
+ * @param playerId
+ * @param optionsObj An object which contains key value pairs of new settings. E.g {canChange: true, speedMultiplier: false}
+ */
+setClientOptions(playerId: PlayerId, optionsObj: Partial<ClientOptions>): void
+/**
+ * Sets a client option to its default value. This will be the value stored in your game's defaultClientOptions, otherwise Bloxd's default.
+ *
+ * @param playerId
+ * @param option
+ */
+setClientOptionToDefault(playerId: PlayerId, option: ClientOption): void
+/**
+ * Set every player's other-entity setting to a specific value for a particular entity.
+ * includeNewJoiners=true means that new players joining the game will also have this other player setting applied.
+ *
+ * @param targetedPlayerId
+ * @param settingName
+ * @param settingValue
+ * @param includeNewJoiners
+ */
+setTargetedPlayerSettingForEveryone<Setting extends OtherEntitySetting>(targetedPlayerId: EntityId, settingName: Setting, settingValue: OtherEntitySettings[Setting], includeNewJoiners?: boolean): void
+/**
+ * Set a player's other-entity setting for every player, mob and Person mesh in the game.
+ * includeNewJoiners=true means that the player will have the setting applied to new joiners.
+ *
+ * @param playerId
+ * @param settingName
+ * @param settingValue
+ * @param includeNewJoiners
+ */
+setEveryoneSettingForPlayer<Setting extends OtherEntitySetting>(playerId: PlayerId, settingName: Setting, settingValue: OtherEntitySettings[Setting], includeNewJoiners?: boolean): void
+/**
+ * Set a player's other-entity setting for a specific entity.
+ *
+ * @param relevantPlayerId
+ * @param targetedEntityId
+ * @param settingName
+ * @param settingValue
+ */
+setOtherEntitySetting<Setting extends OtherEntitySetting>(relevantPlayerId: PlayerId, targetedEntityId: EntityId, settingName: Setting, settingValue: OtherEntitySettings[Setting]): void
+/**
+ * Set many of a player's other-entity settings for a specific entity.
+ *
+ * @param relevantPlayerId
+ * @param targetedEntityId
+ * @param settingsObject
+ */
+setOtherEntitySettings(relevantPlayerId: PlayerId, targetedEntityId: EntityId, settingsObject: Partial<OtherEntitySettings>): void
+/**
+ * Get the value of a player's other-entity setting for a specific entity.
+ *
+ * @param relevantPlayerId
+ * @param targetedEntityId
+ * @param settingName
+ */
+getOtherEntitySetting<Setting extends OtherEntitySetting>(relevantPlayerId: PlayerId, targetedEntityId: EntityId, settingName: Setting): OtherEntitySettings[Setting]
+/**
+ * Reset a player's other-entity setting for a specific entity to the game's default value.
+ *
+ * @param relevantPlayerId
+ * @param targetedEntityId
+ * @param settingName
+ */
+setOtherEntitySettingToDefault<Setting extends OtherEntitySetting>(relevantPlayerId: PlayerId, targetedEntityId: EntityId, settingName: Setting): void
+/**
+ * Play particle effect on all clients, or only on some clients if clientPredictedBy is specified
+ * @param opts
+ * @param clientPredictedBy Play only on clients where the entity clientPredictedBy
+ *                          is visible and not the viewing player
+ */
+playParticleEffect(opts: TempParticleSystemOpts | ParticlePresetOpts, clientPredictedBy?: EntityId | null): void
+/**
+ * Animates the given entity. Pass \`null\` for \`animation\` to stop the entity's current animation (the
+ * \`initialTimeFraction\` and \`animationSpeed\` arguments are ignored in that case). Keyframes can rotate, move and
+ * scale each part; a scale multiplies the part's own, so \`[2, 2, 2]\` doubles a head \`api.scalePlayerMeshNodes\` enlarged.
+ * Scale keyframe values are clamped to between -16 and 16.
+ *
+ * Pass a clip name instead (such as \`"animation.quadruped.head_wave"\`, or just \`"head_wave"\`) to play a clip of the texture pack's or
+ * Bloxd's built-in animation on a mob or vehicle that has animation. It adds onto the entity's automatic animation,
+ * as a head nod plays over a walk, or replaces the parts it moves if the clip sets \`override_previous_animation\`. It
+ * blends back out when a one-shot clip ends or the animation is stopped; a looping or held clip plays until
+ * stopped or replaced. An entity without animation, or a name no clip has (or several share: give the full name),
+ * plays nothing. A name must be 1 to 128 characters long, or the call throws.
+ * @param entityId
+ * @param animation
+ * @param initialTimeFraction
+ * @param animationSpeed
+ */
+animateEntity(entityId: EntityId, animation: AnimationSchema | BlockbenchAnimationSchema | string | null, initialTimeFraction?: number, animationSpeed?: number): void
+/**
+ * Get the in game name of an entity: a player's name, or "" for a mob nobody named. Use getEntityType for what kind of mob it is.
+ * @param entityId
+ */
+getEntityName(entityId: EntityId): string
+/**
+ * Given the name of a player, get their id
+ * @param playerName
+ */
+getPlayerId(playerName: string): PlayerId | null
+/**
+ * Given a player, get their permanent identifier that doesn't change when leaving and re-entering
+ *
+ * @param playerId
+ */
+getPlayerDbId(playerId: PlayerId): PlayerDbId
+/**
+ * Returns null if player not in lobby
+ *
+ * @param dbId
+ */
+getPlayerIdFromDbId(dbId: PlayerDbId): PlayerId | null
+/**
+ * Gets the persistent database ID for the given mob.
+ * This can be useful for reasoning about mobs that have been loaded from the database, such as owned mobs.
+ *
+ * @param mobId - The ID of the mob from spawnMob
+ * @returns The persistent database ID for the mob, or null if the mob is not persistent
+ */
+getMobDbId(mobId: MobId): MobDbId | null
+/**
+ * Kick a player from the lobby, showing them the reason.
+ *
+ * NOTE: In a world's own lobby, World Code can't kick the world's owner or co-owners: they stay and see why.
+ *
+ * @param playerId
+ * @param reason Shown to the kicked player
+ */
+kickPlayer(playerId: PlayerId, reason: string): void
+/**
+ * Check if the block at a specific position is in a loaded chunk.
+ * @param x
+ * @param y
+ * @param z
+ * @return boolean
+ */
+isBlockInLoadedChunk(x: number, y: number, z: number): boolean
+/**
+ * Get the name of a block.
+ * @param x could be an array [x, y, z]. If so, the other params shouldn't be passed.
+ * @param y
+ * @param z
+ * @return blockName - any block name, including 'Air'
+ */
+getBlock(x: number | number[], y?: number, z?: number): BlockName
+/**
+ * Used to get the block id at a specific position.
+ * Intended only for use in hot code paths - default to getBlock for most use cases
+ *
+ * @param x
+ * @param y
+ * @param z
+ */
+getBlockId(x: number, y: number, z: number): BlockId
+/**
+ * Set a block. Valid names are any block name, including 'Air'
+ *
+ * This function is optimised for setting broad swathes of blocks. For example, if you have a 50x50x50 area you need to turn to air, it will run performantly if you call this in double nested loops.
+ *
+ * IF you're only changing a few blocks, you want this to be super snappy for players, AND you're calling this outside of your _tick function, you can use api.setOptimisations(false).
+ *
+ * If you want the optimisations for large quantities of blocks later on, then call api.setOptimisations(true) when you're done.
+ *
+ *
+ *
+ * @param x Can be an array
+ * @param y Should be blockname if first param is array
+ * @param z
+ * @param blockName
+ */
+setBlock(x: number | number[], y: number | BlockName, z?: number, blockName?: BlockName): void
+/**
+ * Initiate a block change "by the world".
+ * Calls onWorldAttemptChangeBlock, then onWorldChangeBlock if allowed.
+ * initiatorDbId is null if the change was initiated by the game code.
+ *
+ * @param initiatorDbId
+ * @param x
+ * @param y
+ * @param z
+ * @param blockName
+ * @param extraInfo
+ *
+ * @returns "preventChange" if the change was prevented, "preventDrop" if the change was allowed but without dropping any items, and undefined if the change was allowed with an item drop
+ */
+attemptWorldChangeBlock(initiatorDbId: PlayerDbId | null, x: number, y: number, z: number, blockName: BlockName, extraInfo?: WorldBlockChangedInfo | null): "preventChange" | "preventDrop" | void
+/**
+ * Returns whether a block is solid or not.
+ * E.g. Grass block is solid, while water, ladder and water are not.
+ * Will be true if the block is unloaded.
+ *
+ * @param x
+ * @param y
+ * @param z
+ */
+getBlockSolidity(x: number | number[], y?: number, z?: number): boolean
+/**
+ * Helper function that sets all blocks in a rectangle to a specific block.
+ *
+ * @param pos1 array [x, y, z]
+ * @param pos2 array [x, y, z]
+ * @param blockName
+ */
+setBlockRect(pos1: number[], pos2: number[], blockName: BlockName): void
+/**
+ * Create walls by providing two opposite corners of the cuboid
+ *
+ *
+ * @param pos1 array [x, y, z]
+ * @param pos2 array [x, y, z]
+ * @param blockName
+ * @param hasFloor
+ * @param hasCeiling
+ */
+setBlockWalls(pos1: number[], pos2: number[], blockName: BlockName, hasFloor?: boolean, hasCeiling?: boolean): void
+/**
+ * Copies chunk from one position to another.
+ * A good use case for this is storing 'template' chunks that can be continuously copied to a new position.
+ * In order to reset an area to the template, e.g. resetting a session-based game.
+ *
+ * NOTE: Does nothing if the source chunk is not loaded.
+ *
+ * @param fromPos - A block coordinate within the chunk to copy from.
+ * @param toPos - A block coordinate within the chunk to copy to.
+ */
+copyChunk(fromPos: number[], toPos: number[]): void
+/**
+ * Use this to get a chunk ndarray you can edit and set in resetChunk.
+ *
+ * Only use chunk helpers if you REALLY need the performance (i.e. you are iterating over tens of thousands of blocks)
+ * ReturnedObject.blockData is a 32x32x32 ndarray of air.
+ * (see https://www.npmjs.com/package/ndarray)
+ * Each block id is a 16-bit number
+ */
+getEmptyChunk(): GameChunk
+/**
+ * Splits the block name by '|'. If no meta info, metaInfo is ''
+ *
+ * @param blockName
+ */
+getMetaInfo(blockName: BlockName | null | undefined): ItemMetaInfo
+/**
+ * Get the numeric id of a block used in the ndarrays returned from getChunk
+ * I.e. chunk.blockData.set(x, y, z, api.blockNameToBlockId("Dirt"))
+ * or chunk.blockData.get(x, y, z) === api.blockNameToBlockId("Dirt")
+ *
+ * @param blockName
+ * @param allowInvalidBlock Don't throw an error if the block name is invalid.
+ * Defaults false. If true and name is invalid, returns null.
+ * @returns
+ */
+blockNameToBlockId(blockName: BlockName, allowInvalidBlock?: boolean): number | null
+/**
+ * Goes from block id to block name. The reverse of blockNameToBlockId
+ *
+ * @param blockId
+ */
+blockIdToBlockName(blockId: BlockId): BlockName
+/**
+ * Get the unique id of the chunk containing pos in the current map
+ *
+ * @param pos
+ */
+blockCoordToChunkId(pos: number[]): string
+/**
+ * Get the co-ordinates of the block in the chunk with the lowest x, y, and z co-ordinates
+ *
+ * @param chunkId
+ */
+chunkIdToBotLeftCoord(chunkId: string): [number, number, number]
+/**
+ * @deprecated - prefer using other UI elements
+ * (this UI element hasn't been properly thought through in combination with other elements like killfeed, uirequests, etc)
+ *
+ * Send a player an icon in the top right corner
+ *
+ * @param playerId
+ * @param icon Can be any icon from font-awesome.
+ * @param text The text to send.
+ * @param opts Can include keys duration, width, height, color, iconSizeMult.
+ *
+ * Default opts: {
+ *  duration: 8, // seconds
+ *  width: 400px,
+ *  height: 100px,
+ *  color: 'rgb(102, 102, 102)', // must be rgb in this format (hex not supported),
+ *  iconSizeMult: 5,
+ *  textAndIconColor: "white", // can be any colour supported by css (e.g. hex, rgb),
+ *  fontSize: '17px',
+ * }
+ */
+sendTopRightHelper(playerId: PlayerId, icon: string, text: string, opts: { duration?: number; width?: number; height?: number; color?: string; iconSizeMult?: number; textAndIconColor?: string; fontSize?: string; }): void
+/**
+ * Whether the player is on a mobile device or a computer.
+ * @param playerId
+ */
+isMobile(playerId: PlayerId): boolean
+/**
+ * Get the amount of a given currency a player has.
+ * @param playerId
+ * @param currencyId
+ * @returns The amount of the currency, or null if the currency is not defined.
+ */
+getCurrencyAmount(playerId: PlayerId, currencyId: string): number | null
+/**
+ * Create a dropped item.
+ * @param x
+ * @param y
+ * @param z
+ * @param itemName Name of the item. Any item name, including blocks and 'Air'
+ * @param amount The amount of the item in the drop, up to a full inventory (46 stacks of 999). Defaults to 1 when omitted. Use 0 for a collect-only trigger that does not add to inventory (fires onPlayerPickedUpItem with itemAmount 0).
+ * @param mergeItems Whether to merge the item into a nearby item of same type, if one exists. Defaults to false.
+ * @param attributes Attributes of the item being dropped
+ * @param timeTillDespawn Time till the item automatically despawns in milliseconds. Defaults to 5 mins, max of 1 hour.
+ * @param dropperId Who dropped the item.
+ * @param options Additional options, such as doPhysics and size. With doPhysics, the physics body is at most 25 blocks across.
+ * @returns the id you can pass to setCantPickUpItem, or null if the item drop limit was reached
+ */
+createItemDrop(x: number, y: number, z: number, itemName: ItemName, amount?: number | null, mergeItems?: boolean, attributes?: ItemAttributes, timeTillDespawn?: number, dropperId?: LifeformId | null, options?: ItemDropOptions): EntityId | null
+/**
+ * Prevent a player from picking up an item. itemId returned by createItemDrop.
+ * Each call adds one bar: the player can pick the item up again only once every bar has been reset with resetCanPickUpItem.
+ *
+ * @param playerId
+ * @param itemId
+ */
+setCantPickUpItem(playerId: PlayerId, itemId: EntityId): void
+/**
+ * Reset a player's ability to pick up an item. itemId returned by createItemDrop.
+ * Lifts one bar set by setCantPickUpItem: the player can pick the item up again only once every bar has been reset.
+ *
+ * @param playerId
+ * @param itemId
+ */
+resetCanPickUpItem(playerId: PlayerId, itemId: EntityId): void
+/**
+ * Delete an item drop by item drop entity ID
+ *
+ * @param itemId
+ */
+deleteItemDrop(itemId: EntityId): void
+/**
+ * Create an invisible audio entity at a world position that loops a sound to
+ * nearby players (e.g. a waterfall or fireplace).
+ *
+ * Audio entities count against the same budget as physics-less mesh entities; returns null
+ * if that budget is exhausted.
+ *
+ * @param x
+ * @param y
+ * @param z
+ * @param soundName The sound to loop.
+ * @param volume
+ * @param options {refDistance: number, maxHearDist: number, rate: number}
+ * refDistance: higher means the sound decreases less in volume with distance. Defaults to 3. Hitting is 4. Guns are 10
+ * maxHearDist: sound is not played if player is further than this. Defaults to 30
+ * rate: The speed of playback. Also affects pitch. 0.5-4. Lower playback = lower pitch. Good for varying the sound.
+ * E.g. item pickup sound has a random rate between 1 and 1.5.
+ * @returns the audio entity ID, or null if the entity budget is exhausted
+ */
+attemptCreateAudioEntity(x: number, y: number, z: number, soundName: string, volume?: number, options?: { refDistance?: number; maxHearDist?: number; rate?: number; }): EntityId | null
+/**
+ * Update an audio entity's config (sound, volume, falloff, rate). Only the provided fields
+ * change.
+ *
+ * @param eId
+ * @param opts Any subset of soundName, volume, refDistance, maxHearDist, rate.
+ */
+updateAudioEntity(eId: EntityId, opts: Partial<AudioEntityOpts>): void
+/**
+ * Delete an audio entity by its entity ID (returned by attemptCreateAudioEntity).
+ *
+ * @param eId
+ */
+deleteAudioEntity(eId: EntityId): void
+/**
+ * Returns all items overlapping with the given player
+ *
+ * @param playerId
+ * @returns the overlapping item entity IDs
+ */
+getItemIDsOverlappingWithPlayer(playerId: PlayerId): EntityId[]
+/**
+ * Get the metadata about a block or item before stats have been modified by any client options
+ * (i.e. its entry in the initial metadata object)
+ *
+ * @param itemName
+ */
+getInitialItemMetadata(itemName: string): Partial<BlockMetadataItem & NonBlockMetadataItem>
+/**
+ * Get stat info about a block or item
+ * Either based on a client option for a player: (e.g. \`DirtTtb\`)
+ * or its entry in the initial metadata object if no client option is set.
+ *
+ * If null is passed for lifeformId, this is simply its entry in blockMetadata etc.
+ *
+ *
+ * @param lifeformId
+ * @param itemName
+ * @param stat
+ */
+getItemStat<K extends keyof AnyMetadataItem>(lifeformId: LifeformId | null, itemName: ItemName, stat: K): AnyMetadataItem[K]
+/**
+ * Set a stat attribute for a block or item
+ *
+ * NOTE: Only a subset of stats are customisable this way.
+ * afterEatenItem requires an unstackable food.
+ * minChargeStateToUse must be within the item's chargeStages and set on the base item, applying to all its charging variants.
+ * fishingRodInfo adjusts existing rods; drops names the replacement mining drop.
+ * fireInterval sets the ms between shots while fire is held (over 150), for an item that already fires on hold (Snowball Launcher, Paintball Guns).
+ * Example: setItemStat(playerId, "Iron Dagger", "comboInfo", { comboWindowMs: 1000, comboMultipliers: [1, 1.5, 2] })
+ *
+ * @param playerId
+ * @param itemName
+ * @param stat
+ * @param value
+ */
+setItemStat<K extends CustomItemStat>(playerId: PlayerId, itemName: ItemName, stat: K, value: AnyMetadataItem[K]): void
+/**
+ * Set the direction the player is looking.
+ *
+ * @param playerId
+ * @param direction a vector of the direction to look, format [x, y, z]
+ */
+setCameraDirection(playerId: PlayerId, direction: number[]): void
+/**
+ * Shake a player's camera.
+ *
+ * @param playerId
+ * @param intensity Shake "power" (0..1); the client clamps the accumulated power to 1.
+ * @param durationMs How long the shake lasts, in milliseconds.
+ */
+shakePlayerCamera(playerId: PlayerId, intensity: number, durationMs?: number): void
+/**
+ * Set an entity's opacity
+ * A simple helper that calls setTargetedPlayerSettingForEveryone
+ *
+ * @param playerId
+ * @param opacity
+ */
+setPlayerOpacity(playerId: EntityId, opacity: number): void
+/**
+ * Set the opacity of an entity for one player
+ * A simple helper that calls setOtherEntitySetting
+ *
+ * @param playerIdWhoViewsOpacityPlayer The player who sees that with opacity
+ * @param playerIdOfOpacityPlayer The entity whose opacity is changed
+ * @param opacity
+ */
+setPlayerOpacityForOnePlayer(playerIdWhoViewsOpacityPlayer: PlayerId, playerIdOfOpacityPlayer: EntityId, opacity: number): void
+/**
+ * Obtain Date.now() value saved at start of current game tick
+ */
+now(): number
+/**
+ * Check your game (and, optionally, a entity) is still valid and executing.
+ * Useful if you're using async functions and await within your game.
+ * If you use await/async or promises and do not check this, your game could have closed and then the rest of your
+ * async code executes.
+ *
+ * @param entityId
+ */
+checkValid(entityId?: EntityId | null): boolean
+/**
+ * Let a player change a block at a specific co-ordinate. Useful when client option canChange is false.
+ * Overrides blockRect and blockType settings, so also useful when you have disallowed changing of a block type with setCantChangeBlockType.
+ * Using this on 1000s of blocks will cause lag - if that is needed, find a way to use setCanChangeBlockType.
+ *
+ * @param playerId
+ * @param x
+ * @param y
+ * @param z
+ */
+setCanChangeBlock(playerId: PlayerId, x: number, y: number, z: number): void
+/**
+ * Prevents a player from changing a block at a specific co-ordinate. Useful when client option canChange is true.
+ * Overrides blockRect and blockType settings, so also useful when you have allowed changing of a block type with setCantChangeBlockType.
+ * Using this on 1000s of blocks will cause lag - if that is needed, find a way to use setCantChangeBlockType.
+ *
+ * @param playerId
+ * @param x
+ * @param y
+ * @param z
+ */
+setCantChangeBlock(playerId: PlayerId, x: number, y: number, z: number): void
+/**
+ * Remove any previous can/cant change block settings for a player at a specific co-ordinate
+ *
+ * @param playerId
+ * @param x
+ * @param y
+ * @param z
+ */
+resetCanChangeBlock(playerId: PlayerId, x: number, y: number, z: number): void
+/**
+ * Lets a player Change a block type. Valid names are any block name, including 'Air'
+ * Less priority than cant change block pos/can change block rect
+ *
+ * @param playerId
+ * @param blockName
+ */
+setCanChangeBlockType(playerId: PlayerId, blockName: BlockName): void
+/**
+ * Stops a player from changing a block type. Valid names are any block name, including 'Air'
+ * Less priority than can change block pos/can change block rect
+ *
+ * @param playerId
+ * @param blockName
+ */
+setCantChangeBlockType(playerId: PlayerId, blockName: BlockName): void
+/**
+ * Remove any previous can/cant change block type settings for a player
+ *
+ * @param playerId
+ * @param blockName
+ */
+resetCanChangeBlockType(playerId: PlayerId, blockName: BlockName): void
+/**
+ * Make it so a player can Change blocks within two points. Coordinates are inclusive. E.g. if [0, 0, 0] is pos1
+ * and [1, 1, 1] is pos2 then the 8 blocks contained within low and high will be able to be broken.
+ * Overrides setCantChangeBlockType
+ *
+ *
+ * @param playerId
+ * @param pos1 Arg as [x, y, z]
+ * @param pos2 Arg as [x, y, z]
+ */
+setCanChangeBlockRect(playerId: PlayerId, pos1: number[], pos2: number[]): void
+/**
+ * Make it so a player cant Change blocks within two points. Coordinates are inclusive. E.g. if [0, 0, 0] is pos1
+ * and [1, 1, 1] is pos2 then the 8 blocks contained within pos1 and pos2 won't be able to be broken.
+ * Overrides setCanChangeBlockType
+ *
+ *
+ * @param playerId
+ * @param pos1 Arg as [x, y, z]
+ * @param pos2 Arg as [x, y, z]
+ */
+setCantChangeBlockRect(playerId: PlayerId, pos1: number[], pos2: number[]): void
+/**
+ * Remove any previous can/cant change block rect settings for a player
+ *
+ * @param playerId
+ * @param pos1
+ * @param pos2
+ */
+resetCanChangeBlockRect(playerId: PlayerId, pos1: number[], pos2: number[]): void
+/**
+ * Allow a player to walk through a type of block. For blocks that are normally solid and not seethrough, the player will experience slight visual glitches while inside the block.
+ *
+ * A player standing inside a block that turns solid for them is lifted onto it if there is room above. To let them stay where they are, remove the block before making its type solid again.
+ *
+ * @param playerId
+ * @param blockName
+ * @param disable If you've enabled a player to walk through a block and want to make the block solid for them again, pass this with true. Otherwise you only need to pass playerId and blockName
+ */
+setWalkThroughType(playerId: PlayerId, blockName: BlockName, disable?: boolean): void
+/**
+ * Allow a player to walk through (or not walk through) voxels that are located within a given rectangle.
+ * For blocks that are normally solid and not seethrough, the player will experience slight visual glitches while inside the block.
+ *
+ * You could set both pos1 and pos2 to [0, 0, 0] to make only 0, 0, 0 walkthrough, for example.
+ *
+ * A player standing inside a voxel that turns solid for them is lifted onto it if there is room above, including onto a CANT_WALK_THROUGH rect.
+ * To let them stay where they are, remove the block before removing its exemption.
+ *
+ * @param playerId
+ * @param pos1 The one corner of the cuboid. Format [x, y, z]
+ * @param pos2 The top right corner of the cuboid. Format [x, y, z]
+ * @param updateType The type of update. Whether to make a rect solid, or able to be walked through.
+ * Pass DEFAULT_WALK_THROUGH with a previously passed rect to disable any walkthrough setting for that rect.
+ */
+setWalkThroughRect(playerId: PlayerId, pos1: number[], pos2: number[], updateType: WalkThroughType): void
+/**
+ * Give a player an item and a certain amount of that item.
+ * Returns the amount of item added to the users inventory.
+ *
+ * @param playerId
+ * @param itemName
+ * @param itemAmount
+ * @param attributes An optional object for certain types of item. For guns this can contain the shotsLeft field which is the amount of ammo the gun currently has.
+ */
+giveItem(playerId: PlayerId, itemName: ItemName, itemAmount?: number | null, attributes?: ItemAttributes): number
+/**
+ * Whether the player has space in their inventory to get new blocks
+ * @param playerId
+ */
+inventoryIsFull(playerId: PlayerId): boolean
+/**
+ * Put an item in a specific index. Default hotbar is indexes 0-9
+ *
+ * @param playerId
+ * @param itemSlotIndex 0-indexed
+ * @param itemName Can be 'Air', in which case itemAmount will be ignored and the slot will be cleared.
+ * @param itemAmount -1 for infinity. Should not be set, or null, for items that are not stackable.
+ * @param attributes An optional object for certain types of item. For guns this can contain the shotsLeft field which is the amount of ammo the gun currently has.
+ * \`customAttributes.bar = { fraction, colour? }\` (0 to 1, hex colour) draws a charge bar on the item's slot. A stack shares one bar, so make barred items unstackable.
+ * @param tellClient whether to tell client about it - results in desync between client and server if client doesnt locally perform the same action
+ */
+setItemSlot(playerId: PlayerId, itemSlotIndex: number, itemName: ItemName, itemAmount?: number | null, attributes?: ItemAttributes, tellClient?: boolean): void
+/**
+ * Remove an amount of item from a player's inventory
+ *
+ * @param playerId
+ * @param itemName
+ * @param amount
+ */
+removeItemName(playerId: PlayerId, itemName: ItemName, amount: number): void
+/**
+ * Get the item at a specific index
+ * Returns null if there is no item at that index
+ * If there is an item, return an object of the format { name: string; amount: number | null; attributes: ItemAttributes; }
+ *
+ * @param playerId
+ * @param itemSlotIndex
+ */
+getItemSlot(playerId: PlayerId, itemSlotIndex: number): InvenItem | null
+/**
+ * Finds the index of a particular item in a player's inventory.
+ *
+ * @param playerId
+ * @param itemName
+ * @return The index of the item in the player's inventory, or null if the item is not found.
+ */
+findItem(playerId: PlayerId, itemName: ItemName): number | null
+/**
+ * Whether a player has an item
+ *
+ * @param playerId
+ * @param itemName
+ * @returns bool
+ */
+hasItem(playerId: PlayerId, itemName: ItemName): boolean
+/**
+ * The amount of an itemName a player has.
+ * Returns 0 if the player has none, and a negative number if infinite.
+ *
+ * @param playerId
+ * @param itemName
+ * @returns number
+ */
+getInventoryItemAmount(playerId: PlayerId, itemName: ItemName): number
+/**
+ * Clear the players inventory
+ *
+ * @param playerId
+ */
+clearInventory(playerId: PlayerId): void
+/**
+ * Force the player to have the ith inventory slot selected. E.g. newI 0 makes the player have the 0th inventory slot selected
+ *
+ * @param playerId
+ * @param newI integer from 0-9
+ */
+setSelectedInventorySlotI(playerId: PlayerId, newI: number): void
+/**
+ * Get a player's currently selected inventory slot
+ * @param playerId
+ * @returns
+ */
+getSelectedInventorySlotI(playerId: PlayerId): number
+/**
+ * Get the currently held item of a player
+ * Returns null if no item is being held, or for a mob, which has no inventory (a mob's held item is its "heldItemName" mob setting)
+ * If an item is held, return an object of the format {name: itemName, amount: amountOfItem}
+ *
+ * @param playerId
+ */
+getHeldItem(playerId: PlayerId): InvenItem | null
+/**
+ * Get the amount of free slots in a player's inventory.
+ *
+ * @param playerId
+ * @returns number
+ */
+getInventoryFreeSlotCount(playerId: PlayerId): number
+/**
+ * Checks if a player is able to open a chest at a given location,
+ * as per the rules laid out by the "onPlayerAttemptOpenChest" game callback.
+ * Returns true if the player can open the chest, false if they cannot, and void if the chest does not exist.
+ *
+ * @param playerId
+ * @param chestX
+ * @param chestY
+ * @param chestZ
+ */
+canOpenStandardChest(playerId: PlayerId, chestX: number, chestY: number, chestZ: number): boolean | null
+/**
+ * Open a chest for a player.
+ * If there is no chest, or the player cannot open it, do nothing.
+ * WARNING: This may call "onPlayerAttemptOpenChest" to determine if the player has permission to open it. Using this function inside that callback risks infinite recursion.
+ *
+ * @param playerId
+ * @param x
+ * @param y
+ * @param z
+ */
+openChestForPlayer(playerId: PlayerId, x: number, y: number, z: number): void
+/**
+ * Close a chest for a player.
+ * If the player does not have a chest open, do nothing.
+ *
+ * @param playerId
+ */
+closeChestForPlayer(playerId: PlayerId): void
+/**
+ * Read a player's current crafting recipe set, keyed by output item name. Includes any
+ * per-player overrides set via \`editItemCraftingRecipes\` / \`removeItemCraftingRecipes\`.
+ *
+ * @param playerId
+ */
+getCraftingRecipesForPlayer(playerId: PlayerId): Record<string, RecipesForItem>
+/**
+ * Give a standard chest an item and a certain amount of that item.
+ * Returns the amount of item added to the chest.
+ *
+ * @param chestPos
+ * @param itemName
+ * @param itemAmount
+ * @param playerId The player who is interacting with the chest.
+ * @param attributes An optional object for certain types of item. For guns this can contain the shotsLeft field which is the amount of ammo the gun currently has.
+ */
+giveStandardChestItem(chestPos: number[], itemName: ItemName, itemAmount?: number, playerId?: PlayerId, attributes?: ItemAttributes): number
+/**
+ * Remove an amount of item from a standardChest inventory
+ *
+ * @param chestPos
+ * @param itemName
+ * @param amount
+ * @param playerId The player who is interacting with the chest.
+ */
+removeItemNameFromStandardChest(chestPos: number[], itemName: ItemName, amount: number, playerId?: PlayerId): void
+/**
+ * Get the amount of free slots in a standard chest
+ * Returns null for non-chests
+ *
+ * @param chestPos
+ * @returns number
+ */
+getStandardChestFreeSlotCount(chestPos: number[]): number | null
+/**
+ * The amount of an itemName a standard chest has.
+ * Returns 0 if the standard chest has none, and a negative number if infinite.
+ *
+ * @param chestPos
+ * @param itemName
+ * @returns number
+ */
+getStandardChestItemAmount(chestPos: number[], itemName: ItemName): number
+/**
+ * Get the item at a chest slot. Null if empty otherwise format {name: itemName, amount: amountOfItem}
+ *
+ * @param chestPos
+ * @param idx
+ */
+getStandardChestItemSlot(chestPos: number[], idx: number): InvenItem | null
+/**
+ * Get all the items from a standard chest in order. Use this instead of repetitive calls to getStandardChestItemSlot
+ *
+ * @param chestPos
+ */
+getStandardChestItems(chestPos: number[]): (InvenItem | null)[]
+/**
+ * @param chestPos
+ * @param idx 0-indexed
+ * @param itemName Can be 'Air', in which case itemAmount will be ignored and the slot will be cleared.
+ * @param itemAmount -1 for infinity. Should not be set, or null, for items that are not stackable.
+ * @param playerId The player who is interacting with the chest.
+ * @param attributes An optional object for certain types of item. For guns this can contain the shotsLeft field which is the amount of ammo the gun currently has.
+ */
+setStandardChestItemSlot(chestPos: number[], idx: number, itemName: ItemName, itemAmount?: number | null, playerId?: PlayerId, attributes?: ItemAttributes): void
+/**
+ * Find the index of a particular item in a standard chest
+ * @param chestPos
+ * @param itemName
+ */
+findStandardChestItem(chestPos: number[], itemName: ItemName): number | null
+/**
+ * Get the item in a player's moonstone chest slot. Null if empty
+ *
+ * Moonstone chests are a type of chest where a player accesses the same contents no matter the location of the moonstone chest
+ *
+ * @param playerId
+ * @param idx
+ */
+getMoonstoneChestItemSlot(playerId: PlayerId, idx: number): InvenItem | null
+/**
+ * Get all the items from a moonstone chest in order. Use this instead of repetitive calls to getMoonstoneChestItemSlot
+ *
+ * Moonstone chests are a type of chest where a player accesses the same contents no matter the location of the moonstone chest
+ *
+ * @param playerId
+ */
+getMoonstoneChestItems(playerId: PlayerId): (InvenItem | null)[]
+/**
+ * Moonstone chests are a type of chest where a player accesses the same contents no matter the location of the moonstone chest
+ *
+ * @param playerId
+ * @param idx 0-indexed
+ * @param itemName Can be 'Air', in which case itemAmount will be ignored and the slot will be cleared.
+ * @param itemAmount -1 for infinity. Should not be set, or null, for items that are not stackable.
+ * @param metadata An optional object for certain types of item. For guns this can contain the shotsLeft field which is the amount of ammo the gun currently has.
+ */
+setMoonstoneChestItemSlot(playerId: PlayerId, idx: number, itemName: ItemName, itemAmount?: number | null, metadata?: ItemAttributes): void
+/**
+ * Store data about a block in a performant manner. Data is cleared when block changes.
+ * E.g. chest: \`persisted.chestStr\` is a JSON array of nulls and items, each with a string \`name\`; anything else in it is stored as a load reads it
+ * Works well with blocks marked tickable (e.g. wheat)
+ *
+ * @param x
+ * @param y
+ * @param z
+ * @param data
+ */
+setBlockData(x: number, y: number, z: number, data: object): void
+/**
+ * Get stored data about a block in a performant manner. Data is cleared when block changes.
+ * E.g. chest
+ * Works well with blocks marked tickable (e.g. wheat)
+ *
+ * @param x
+ * @param y
+ * @param z
+ */
+getBlockData(x: number, y: number, z: number): any
+/**
+ * Get the name of the lobby this game is running in.
+ */
+getLobbyName(): string
+/**
+ * Integer lobby names are public
+ * @returns boolean
+ */
+isPublicLobby(): boolean
+/**
+ * Returns if the current lobby the game is running in is special - e.g. a discord guild or dm, or simply a standard lobby
+ */
+getLobbyType(): LobbyType
+/**
+ * Update the progress bar in the bottom right corner.
+ * Can be queued.
+ *
+ * @param playerId
+ * @param toFraction The fraction of the progress bar you want to be filled up.
+ * @param toDuration The time it takes for the bar to reach the given toFraction in ms.
+ * If this is too low and you queue multiple updates, this toFraction could be skipped. Treat 200ms as a minimum.
+ */
+progressBarUpdate(playerId: PlayerId, toFraction: number, toDuration?: number): void
+/**
+ * This will initiate the MiddleScreenBar, starting at empty and filling up to full over the given duration.
+ * Good to represent cooldowns (eg gun reload) or charged items (eg crossbow)
+ *
+ * @param playerId
+ * @param duration ms over which the MiddleScreenBar fills up
+ * @param chargeExpiresAutomatically Defaults to true. If true, the bar will disappear upon reaching full. If false, the bar will remain at full until hidden with removeMiddleScreenBar
+ * @param horizontalBarRemOffset Offset the bar left or right (in css unit - rem)
+ */
+initiateMiddleScreenBar(playerId: PlayerId, duration: number, chargeExpiresAutomatically?: boolean, horizontalBarRemOffset?: number): void
+/**
+ * If there is any current middle screen bar running, this will hide it
+ *
+ * @param playerId
+ */
+removeMiddleScreenBar(playerId: PlayerId): void
+/**
+ * Show a hitmarker on the player's screen (the X-shaped crosshair flash indicating a successful hit).
+ * Useful for custom weapons or things that need visual hit feedback.
+ *
+ * @param playerId The player to show the hitmarker to
+ * @param isCrit If true, shows an enhanced critical-hit hitmarker with a longer, more dramatic animation
+ * @param directionVector Optional [x, y, z] direction vector. When provided, the hitmarker appears
+ *   at the projected screen position of that direction rather than at the centre of the screen.
+ *   Same flow as mobile melee attacks where the tap point differs from screen centre.
+ */
+sendHitmarker(playerId: PlayerId, isCrit?: boolean, directionVector?: number[] | null): void
+/**
+ * Show a directional arrow indicator on the player's screen pointing toward a world position.
+ * When the position is off-screen the indicator is a rotating chevron at the screen edge.
+ * When the position is on-screen it becomes a small marker dot.
+ *
+ * The arrow persists until explicitly cleared via \`clearDirectionArrow\`.
+ * Calling again with the same \`id\` updates the existing arrow in-place.
+ *
+ * @param playerId The player to show the arrow to
+ * @param id Unique identifier for this arrow (allows multiple concurrent arrows)
+ * @param position [x, y, z] world position the arrow should point toward
+ * @param text Optional label rendered below the indicator. Supports CustomTextStyling for rich text with icons/colours.
+ * @param showDistance If true, displays the distance (in blocks) from the player to the arrow position.
+ * @param style Optional style object (same format as CustomTextStyling's StyledText \`style\`). Controls chevron/marker colour, label typography, and opacity.
+ */
+setDirectionArrow(playerId: PlayerId, id: string, position: number[], text?: string | CustomTextStyling | null, showDistance?: boolean, style?: TextStyle | null): void
+/**
+ * Clear a directional arrow from the player's screen.
+ *
+ * @param playerId The player to clear the arrow for
+ * @param id The arrow identifier to clear. If null, clears all arrows for this player.
+ */
+clearDirectionArrow(playerId: PlayerId, id?: string | null): void
+/**
+ * Edit the crafting recipes for a player.
+ *
+ * @param playerId
+ * @param itemName
+ * @param recipesForItem
+ */
+editItemCraftingRecipes(playerId: PlayerId, itemName: ItemName, recipesForItem: RecipesForItem): void
+/**
+ * Reset the crafting recipes for a given back to its original bloxd state
+ *
+ * @param playerId
+ * @param itemName Resets all crafting recipes for the given player if null, otherwise resets the crafting recipes for the given item.
+ */
+resetItemCraftingRecipes(playerId: PlayerId, itemName: string | null): void
+/**
+ * Removes crafting recipes
+ *
+ * @param playerId
+ * @param itemName Removes all crafting recipes for the given player if null, otherwise removes the crafting recipes for the given item.
+ */
+removeItemCraftingRecipes(playerId: PlayerId, itemName: string | null): void
+/**
+ * Check if a position is within a cubic rectangle
+ *
+ * @param coordsToCheck
+ * @param pos1 position of one corner
+ * @param pos2 position of opposite corner
+ * @param addOneToMax
+ */
+isInsideRect(coordsToCheck: number[], pos1: number[], pos2: number[], addOneToMax?: boolean): boolean
+/**
+ * Get the entities in the rect between [minX, minY, minZ] and [maxX, maxY, maxZ]
+ *
+ * @param minCoords
+ * @param maxCoords
+ * @returns
+ */
+getEntitiesInRect(minCoords: number[], maxCoords: number[]): EntityId[]
+/**
+ * What kind of entity it is: "Player", or a mob's type like "Draugr Zombie" or "Pig"
+ * @param entityId
+ */
+getEntityType(entityId: EntityId): EntityType
+/**
+ * Gets the item name of a dropped item
+ *
+ * @param itemEId - The ID of the dropped item from createItemDrop
+ * @returns
+ */
+getItemDropName(itemEId: EntityId): ItemName | null
+/**
+ * Deletes all items dropped in the world
+ */
+deleteAllItems(): void
+/**
+ * Create a mob herd. A mob herd represents a collection of mobs that move together.
+ */
+createMobHerd(): MobHerdId
+/**
+ * Try to spawn a mob into the world at a given position. Returns null on failure.
+ * WARNING: Either the "onPlayerAttemptSpawnMob" or the "onWorldAttemptSpawnMob" game callback will be called
+ * depending on whether "spawnerId" is provided. Calling this function inside those callbacks risks infinite recursion.
+ * @param mobType
+ * @param x
+ * @param y
+ * @param z
+ * @param opts Includes:
+ *  - mobHerdId The ID of this mob's herd. (A mob herd represents a collection of mobs that move together.)
+ *  - spawnerId The ID of the player who tried to spawn this mob.
+ *  - mobDbId A persistent ID for the mob. This can be useful when loading mob data from the database. If the DB ID is already taken, null will be returned.
+ *  - name If set, gives the mob a name that will be displayed as a nametag above their head.
+ *  - playSoundOnSpawn
+ *  - variation
+ *  - physicsOpts { width: number; height: number; collidesEntities: boolean }. The body is at most 25 blocks wide and 90 tall.
+ * @returns null if the mob could not be spawned.
+ * This can happen when there are too many mobs in the world for the current number
+ * of players in the lobby, or if the area is protected e.g. by spawn area protection.
+ */
+attemptSpawnMob<TMobType extends MobType>(mobType: TMobType, x: number, y: number, z: number, opts?: MobSpawnOpts<TMobType>): MobId | null
+/**
+ * Dispose of a mob's state and remove them from the world without triggering "on death" flows.
+ * Always succeeds.
+ * @param mobId
+ */
+despawnMob(mobId: MobId): void
+/**
+ * Returns the current default value for a mob setting.
+ *
+ * @param mobType
+ * @param setting
+ */
+getDefaultMobSetting<TMobType extends MobType, TMobSetting extends MobSetting>(mobType: TMobType, setting: TMobSetting): MobSettings<TMobType>[TMobSetting]
+/**
+ * Set the default value for a mob setting.
+ * @param mobType
+ * @param setting
+ * @param value
+ */
+setDefaultMobSetting<TMobType extends MobType, TMobSetting extends MobSetting>(mobType: TMobType, setting: TMobSetting, value: MobSettings<TMobType>[TMobSetting]): void
+/**
+ * Get the current value of a mob setting for a specific mob.
+ * @param mobId
+ * @param setting
+ * @param returnDefaultIfNotOverridden - If true, return the default setting if not overridden.
+ */
+getMobSetting<TMobSetting extends MobSetting>(mobId: MobId, setting: TMobSetting, returnDefaultIfNotOverridden?: boolean): MobSettings<MobType>[TMobSetting]
+/**
+ * Set the current value of a mob setting for a specific mob.
+ * @param mobId
+ * @param setting
+ * @param value
+ */
+setMobSetting<TMobSetting extends MobSetting>(mobId: MobId, setting: TMobSetting, value: MobSettings<MobType>[TMobSetting]): void
+/**
+ * Get the number of mobs in the world.
+ */
+getNumMobs(): number
+/**
+ * Get the mob IDs of all mobs in the world.
+ */
+getMobIds(): MobId[]
+/**
+ * Gets the current AI state for the given mob.
+ * @param mobId
+ */
+getMobAiState(mobId: MobId): { state: MobAiState; params: MobAiStateParams<MobAiState> }
+/**
+ * Sets the current AI state for the given mob.
+ * Some AI states will require context such as the ID of the lifeform being chased.
+ * The mob's AI normally moves on by itself after a few seconds, or when a player comes near.
+ * Pass \`{ hold: true }\` to keep it in this state until you set another one.
+ * @param mobId
+ * @param state
+ * @param params
+ * @param opts hold: never time out, ignore nearby players and don't fight back when hit. The mob still leaves the state if its target leaves the game or turns invisible, or if it is tamed.
+ */
+setMobAiState<TState extends MobAiState>(mobId: MobId, state: TState, params: MobAiStateParams<TState>, opts?: MobAiStateOptions): void
+/**
+ * Clears any aggro the mob has towards the given lifeform.
+ * If the mob is currently chasing or running away from it, this also transitions the mob back to idle.
+ * @param mobId
+ * @param targetLifeformId
+ */
+passifyHostility(mobId: MobId, targetLifeformId: LifeformId): void
+/**
+ * Try to create a throwable entity.
+ * Similar to creating a mesh entity and uses the same rate limiting.
+ * However, this uses the predefined throwables system and physics used by throwable items with the game
+ * Each throwable item has its own behaviour already, including default velocity, damage and gravity multipliers.
+ *
+ * @param throwerEId
+ * @param itemName Must be an Item that is usually throwable in-engine
+ * @param position Starting position
+ * @param direction
+ * @param velocityMult Multiplier for the default velocity of the throwable item
+ * @param damageMult Multiplier for the default damage of the throwable item
+ * @param gravityMult Multiplier for the default gravity of the throwable item
+ * @param attributes item attributes (currently used only for the "Boomerag" item)
+ * @returns null if throwable creation failed, otherwise the entity ID.
+ */
+attemptCreateThrowable(throwerEId: EntityId, itemName: ThrowableItem, position: [number, number, number], direction: [number, number, number], velocityMult?: number, damageMult?: number, gravityMult?: number, attributes?: ItemAttributes): string
+/**
+ * Delete a throwable entity before it automatically removes itself.
+ * @param eId
+ * @returns true if the entity was deleted, false if it was not a throwable entity
+ */
+deleteThrowable(eId: EntityId): boolean
+/**
+ * Try to create a mesh entity. This creates an entity whose mesh position is synced with clients.
+ * Set entity position using setPosition
+ * There is a limit to the number of mesh entities that can be created: 400 without physics (audio entities count too), 100 with physics (throwables count too).
+ * Separately, each player sees only the nearest 100 mesh entities of one kind (the mesh type, or the block name for a BloxdBlock); farther ones are hidden.
+ * @param type
+ * @param opts
+ * @param name The default name for the nametag
+ * @param physicsOptions Physics Options. With doPhysics, the physics body is at most 25 blocks across, however big the mesh; the entity collision box is the body grown by widthExpandAmt and heightExpandAmt.
+ * @param initiatorId The entity that initiated the creation of the mesh entity.
+ * @returns null if the entity creation failed, otherwise the entity ID.
+ */
+attemptCreateMeshEntity<MeshType extends MeshEntityType>(type: MeshType, opts: MeshEntityOpts[MeshType], name?: string, physicsOptions?: MeshEntityPhysicsOpts, initiatorId?: EntityId): EntityId | null
+/**
+ * Update a mesh entity. If used on a non-mesh entity, will do nothing.
+ *
+ * @param eId
+ * @param type
+ * @param opts
+ */
+updateMeshEntity<MeshType extends MeshEntityType>(eId: EntityId, type: MeshType, opts: MeshEntityOpts[MeshType]): void
+/**
+ * Delete any non-player entity (mesh entity, mob, audio entity, item drop, throwable, etc.) and dispose of their state.
+ * @param eId
+ * @returns whether the entity's replicated state existed and was deleted
+ */
+deleteEntity(eId: EntityId): boolean
+/**
+ * Delete a mesh entity
+ *
+ * @param eId
+ * @returns whether the api successfully deleted the meshEntity
+ */
+deleteMeshEntity(eId: EntityId): boolean
+/**
+ * Apply an impulse to an entity
+ *
+ * @param eId
+ * @param xImpulse
+ * @param yImpulse
+ * @param zImpulse
+ */
+applyImpulse(eId: EntityId, xImpulse: number, yImpulse: number, zImpulse: number): void
+/**
+ * Get the velocity of an entity
+ * Will return [0, 0, 0] if the entity doesn't have a physics body
+ *
+ * @param eId
+ */
+getVelocity(eId: EntityId): Pos
+/**
+ * Set the velocity of an entity
+ *
+ * @param eId
+ * @param x
+ * @param y
+ * @param z
+ */
+setVelocity(eId: EntityId, x: number, y: number, z: number): void
+/**
+ * @deprecated use setEntityRotation
+ * Set the heading for a server-auth entity.
+ *
+ * @param entityId
+ * @param newHeading
+ */
+setEntityHeading(entityId: EntityId, newHeading: number): void
+/**
+ * @deprecated use getEntityRotation
+ * Get the heading for a server-auth entity.
+ *
+ * @param entityId
+ */
+getEntityHeading(entityId: EntityId): number
+/**
+ * Get the rotation for a server-auth entity.
+ *
+ * @param entityId
+ */
+getEntityRotation(entityId: EntityId): Pos
+/**
+ * Set the rotation for a server-auth entity.
+ * A mob or player-shaped entity turns its head first; set the lockHeadToBody entity setting to turn its whole body.
+ *
+ * @param entityId
+ * @param xRotation
+ * @param yRotation
+ * @param zRotation
+ */
+setEntityRotation(entityId: EntityId, xRotation: number, yRotation: number, zRotation: number): void
+/**
+ * Get the amount of an item in an item entity
+ *
+ * @param itemId
+ * @returns number
+ */
+getItemAmount(itemId: EntityId): number
+/**
+ * Set the amount of an item in an item entity
+ *
+ * @param itemId
+ * @param newAmount
+ */
+setItemAmount(itemId: EntityId, newAmount: number): void
+/**
+ * Update the max players and soft max players matchmaking will use
+ *
+ * softMaxPlayers is the number of players that matchmaking will route to using "Quick Play".
+ * Once the softMaxPlayers limit is reached, this lobby can only be joined by requesting the lobby name or joining a friend.
+ *
+ * maxPlayers is the absolute maximum: a lobby will not have more players than this.
+ * Tip: softMaxPlayers should be around 90% of maxPlayers
+ *
+ * WARNING: This change is not immediate, as it takes a while for matchmaking to find out.
+ * Also, this will not kick players out of the lobby if set to a lower value than the current player count.
+ *
+ * @param softMaxPlayers a whole number of players
+ * @param maxPlayers a whole number of players
+ */
+setMaxPlayers(softMaxPlayers: number, maxPlayers: number): void
+/**
+ * Set whether a player who joins while an ad plays enters the world only once the ad ends, so nothing can hurt them
+ * while they can't play. On by default. Turn it off in a round-based game, so a party's players are all in the lobby
+ * when a round starts. Games using the \`@plugins/sessionBasedGame\` plugin have it off already.
+ *
+ * @param joinsWait
+ */
+setJoinsWaitForAds(joinsWait: boolean): void
+/**
+ * Tell a player to disconnect from the current lobby and join a new one.
+ *
+ * To connect to a specific variation, format is \`gamename_variation\`.
+ * For Custom Games, this will be \`classic_playerSchematic|XXXXXXXXXX\` or
+ * \`classic_playerSchematic|XXXXXXXXXX|<varname>\` for a named sub-variation.
+ *
+ * NOTE: Players won't disconnect immediately (they may play an ad before being redirected).
+ * In a world's own lobby, the world's owner and co-owners are asked first and can choose to stay.
+ *
+ * @param playerId
+ * @param game Defaults to the current game.
+ * @param lobbyName Defaults to "Quick Play"
+ */
+matchmakePlayer(playerId: PlayerId, game?: string, lobbyName?: string): void
+/**
+ * Create and register the UI for the requested quicktime event (QTE) to the screen.
+ * Handle the result via the onPlayerFinishQTE engine callback.
+ *
+ * @param playerId
+ * @param qteParameters - includes type and parameters
+ * @returns an id that can be passed to deleteQTE
+ */
+addQTE<T extends QTEType>(playerId: PlayerId, qteParameters: QTEClientParameters<T>): QTERequestId
+/**
+ * Delete a quicktime event from the screen
+ *
+ * @param playerId
+ * @param id Returned from the addQTE request you want to cancel
+ */
+deleteQTE(playerId: PlayerId, id: QTERequestId): void
+/**
+ * Check whether the player has any qteRequests
+ */
+hasActiveQTE(playerId: PlayerId): boolean
+/**
+ * Delete a request for a player.
+ *
+ * @param playerId
+ * @param id Returned from the addUiRequest call you want to cancel
+ */
+deleteUiRequest(playerId: PlayerId, id: UiRequestId): void
+/**
+ * Show a message over the shop in the same place that a shop item's onBoughtMessage is shown.
+ * Displays for a couple seconds before disappearing
+ * Use case is to show a dynamic message when player buys an item
+ *
+ * @param playerId
+ * @param info
+ */
+sendOverShopInfo(playerId: PlayerId, info: string | CustomTextStyling): void
+/**
+ * Open the shop UI for a player
+ *
+ * @param playerId
+ * @param toggle Whether to close the shop if it's already open. Leave this off when opening from an
+ * interaction: holding the interact button re-fires the alt action every ~50-150ms, so a toggle would
+ * flicker the shop open and closed until release.
+ * @param forceCategoryKey If set, will change the shop to this category
+ * @param onlyIfNonEmpty If true, will only open the shop if the category (or shop, if no category is provided) is non-empty
+ */
+openShop(playerId: PlayerId, toggle?: boolean, forceCategoryKey?: ShopCategoryKey | null, onlyIfNonEmpty?: boolean): void
+/**
+ * Apply an effect to a lifeform.
+ * Can be an inbuilt effect E.g. "Speed" (speed boost), "Damage" (damage boost).
+ * For inbuilt just pass the name of the effect and the functionality is handled in-engine.
+ * For inbuilt effects icon and displayName are ignored, with a warning.
+ * For custom effect, you pass customEffectInfo. The icon can be an InGameIconName or a bloxd item name.
+ * onEndCb, for inbuilt and custom effects, runs when the effect ends, is removed or is applied again; undo a custom effect in it.
+ * It doesn't run if the lifeform despawns or leaves first, if the game resets, once the world's code reloads, or if the world's code is out of time when it ends.
+ *
+ * @param lifeformId
+ * @param effectName
+ * @param duration
+ * @param customEffectInfo
+ */
+applyEffect(lifeformId: LifeformId, effectName: string, duration: number | null, customEffectInfo: { icon?: IngameIconName | ItemName; onEndCb?: () => void; displayName?: string | TranslatedText } & Partial<InbuiltEffectInfo>): void
+/**
+ * Check if a lifeform has an effect.
+ *
+ * @param lifeformId
+ * @param name
+ * @param atOrAboveLevel Checks whether the effect is at or above the given level
+ */
+hasEffect(lifeformId: LifeformId, name: string, atOrAboveLevel?: number): boolean
+/**
+ * Get the level of an effect on a lifeform, or 0 if they don't have it.
+ *
+ * @param lifeformId
+ * @param name
+ */
+getEffectLevel(lifeformId: LifeformId, name: string): number
+/**
+ * Get all the effects currently applied to a lifeform.
+ *
+ * @param lifeformId
+ */
+getEffects(lifeformId: LifeformId): string[]
+/**
+ * Remove an effect from a lifeform.
+ *
+ * @param lifeformId
+ * @param name
+ */
+removeEffect(lifeformId: LifeformId, name: string): void
+/**
+ * Change a part of a player's skin.
+ * UGC code is restricted to cosmetics from packs with ugcSelectable; internal code can use any cosmetics.
+ * @param playerId Player to change
+ * @param cosmeticType Type of cosmetic
+ * @param cosmeticName Chosen cosmetic, will be made lowercase automatically
+ */
+changePlayerIntoSkin(playerId: PlayerId, cosmeticType: CosmeticType, cosmeticName: CosmeticName): void
+/**
+ * Remove gamemode-applied skin from a player
+ * @param playerId
+ */
+removeAppliedSkin(playerId: PlayerId): void
+/**
+ * Get a single equipped cosmetic for a player.
+ * @param playerId
+ * @param cosmeticType Type of cosmetic
+ */
+getPlayerCosmetic(playerId: PlayerId, cosmeticType: CosmeticType): CosmeticName
+/**
+ * Set an entity's meshScaling setting by 3d vector. Model node scaling is applied to lifeforms;
+ * for mesh entities, this setting affects nametag placement and interaction reach, not the model's nodes.
+ * State from prior calls to this api is lost so if you want to have multiple nodes scaled, pass in all the scales at once.
+ *
+ * @param playerId
+ * @param nodeScales
+ */
+scalePlayerMeshNodes(playerId: EntityId, nodeScales: EntityMeshScalingMap): void
+/**
+ *  Attach/detach mesh instances to/from an entity
+ *  @param eId
+ *  @param node node to attach to
+ *  @param type if null, detaches mesh from this node
+ *  @param opts
+ *  @param offset
+ *  @param rotation
+ */
+updateEntityNodeMeshAttachment<MeshType extends MeshEntityType>(eId: EntityId, node: EntityNamedNode, type: MeshType | null, opts?: MeshEntityOpts[MeshType], offset?: Pos, rotation?: Pos): void
+/**
+ * Set the pose of the player
+ * @param playerId
+ * @param pose
+ * @param poseOffset
+ */
+setPlayerPose(playerId: PlayerId, pose: PlayerPose, poseOffset?: Pos): void
+/**
+ * Set physics state of player (vehicle type and tier).
+ *
+ * For types that have tiers (e.g. BOAT, GLIDER, CAR), a \`tier\` of \`null\` defaults to the first
+ * tier (0). Types without tiers (e.g. DEFAULT) must be given a \`null\` tier.
+ * @param playerId
+ * @param physicsState
+ * @param positionOffset - Optional offset to adjust the player's collision box, which is at most 25 blocks wide and 90 tall
+ */
+setPlayerPhysicsState(playerId: PlayerId, physicsState: PlayerPhysicsState<PhysicsType>, positionOffset?: Pos): void
+/**
+ * Get physics state for player
+ * @param playerId
+ */
+getPlayerPhysicsState(playerId: PlayerId): PlayerPhysicsState<PhysicsType>
+/**
+ * Seat a player in a vehicle. Seat 0 drives; other seats follow the vehicle without movement control.
+ * The player leaves their current vehicle and replaces anyone occupying the requested seat.
+ * @param playerId
+ * @param vehicleEId A spawned vehicle or a rideable mob.
+ * @param seatIndex Seat index (default 0).
+ */
+setPlayerVehicle(playerId: PlayerId, vehicleEId: EntityId, seatIndex?: number): void
+/**
+ * Take a player off whatever they are riding, dropping them where it is. Does nothing if they are
+ * not riding anything.
+ * @param playerId
+ */
+exitPlayerVehicle(playerId: PlayerId): void
+/**
+ * The seat layout for a vehicle entity - at minimum one driver seat (index 0), optionally more
+ * passenger seats after it. Resolved from the spawned vehicle's def (\`VehicleMeshEntityDef.seats\`,
+ * falling back to a single driver seat at the physics type/tier's own \`riderOffset\` default) or a
+ * rideable mob's override (\`getMobVehicleSeats\`, falling back to its \`rideHeight\`). Throws if
+ * \`vehicleEId\` is not a vehicle.
+ */
+getVehicleSeats(vehicleEId: EntityId): VehicleSeat[]
+/**
+ * The current value of a physics setting for a specific vehicle entity: the value set via
+ * \`setVehicleSetting\` if overridden, otherwise (when \`returnDefaultIfNotOverridden\`) the type/tier
+ * default from the vehicle's physics state. Mirrors \`getMobSetting\`.
+ *
+ * The one default not read from the type/tier is a mob's \`riderOffset\`, which comes from its ride height.
+ *
+ * A vehicle whose definition gives it settings over its type/tier (e.g. the Monster Truck's driving icon, the
+ * Amphibious Buggy's handling on water) is spawned with them as overrides, so they read as overridden here.
+ *
+ * A per-block setting (e.g. \`"IceCanAutoStep"\`) is \`undefined\` when that block is unlisted, which means
+ * the block does not change the setting rather than that the setting is off.
+ */
+getVehicleSetting<TSetting extends SettableVehicleSetting>(vehicleEId: EntityId, setting: TSetting, returnDefaultIfNotOverridden?: boolean): SettableVehicleSettingValue<TSetting>
+/**
+ * Override a physics setting for a specific vehicle entity, replacing the type/tier default for that
+ * vehicle's rider. The override is stored on the shared Bloxd and, when the vehicle currently has a
+ * rider, replicated to that rider's client. Mirrors \`setMobSetting\`.
+ *
+ * A setting can also be overridden for one block by naming the block first, e.g.
+ * \`setVehicleSetting(boatId, "IceCanAutoStep", true)\`. That is stored as an entry of the matching
+ * \`<setting>ByBlock\` record, which the physics tick reads as a precomputed block lookup.
+ *
+ * An object setting such as \`steering\` is replaced whole, including one the vehicle's definition gave it: to change
+ * one field, spread the current value, e.g. \`{ ...getVehicleSetting(eId, "steering"), turnRate: 3 }\`.
+ *
+ * The rider's body is at most 25 blocks wide and 90 tall: a larger \`width\` or \`height\` acts as that.
+ */
+setVehicleSetting<TSetting extends SettableVehicleSetting>(vehicleEId: EntityId, setting: TSetting, value: SettableVehicleSettingValue<TSetting>): void
+/**
+ * Try to spawn a rideable vehicle, which players can mount with an alt action.
+ * A player breaking it removes it without giving them an item: only a vehicle placed from an item gives that item back.
+ * There is a limit to the number of mesh entities with physics that can be created.
+ * WARNING: Either the "onPlayerAttemptSpawnVehicle" or the "onWorldAttemptSpawnVehicle" game callback will be called
+ * depending on whether "spawnerId" is provided. Calling this function inside those callbacks risks infinite recursion.
+ * @param vehicleType
+ * @param x
+ * @param y
+ * @param z
+ * @param opts Includes:
+ *  - spawnerId The ID of the player who spawned the vehicle (a player's id only, not a mob's). The vehicle faces away from them.
+ * @returns null if the vehicle could not be spawned, otherwise the entity ID of the vehicle.
+ */
+attemptSpawnVehicle(vehicleType: MeshEntityVehicleType, x: number, y: number, z: number, opts?: VehicleSpawnOpts): EntityId | null
+/**
+ * Dispose of a vehicle's state and remove them from the world.
+ * Always succeeds.
+ * @param vehicleId
+ */
+despawnVehicle(vehicleId: EntityId): void
+/**
+ * Add following entity to an entity
+ * @param playerId
+ * @param eId
+ * @param offset
+ * @param followsPlayerRotation
+ */
+addFollowingEntityToPlayer(playerId: EntityId, eId: EntityId, offset?: number[], followsPlayerRotation?: boolean): void
+/**
+ * Remove following entity from an entity. Does nothing for an entity that follows nothing, such as a dropped item
+ * @param playerId
+ * @param entityEId
+ */
+removeFollowingEntityFromPlayer(playerId: EntityId, entityEId: EntityId): void
+/**
+ * Set camera zoom for a player
+ * @param playerId
+ * @param zoom
+ */
+setCameraZoom(playerId: PlayerId, zoom: number): void
+/**
+ * @param playerId hears the sound
+ * @param soundName Can also be a prefix. If so, a random sound with that prefix will be played
+ * @param volume 0-1. If it's too quiet and volume is 1, normalise your sound in audacity
+ * @param rate The speed of playback. Also affects pitch. 0.5-4. Lower playback = lower pitch
+ *        Good for varying the sound. E.g. item pickup sound has a random rate between 1 and 1.5.
+ * @param posSettings
+ * {playerIdOrPos: EntityId | number[], maxHearDist: number, refDistance: number}
+ * playerIdOrPos: The entity the sound originates from, or the position of the sound
+ * maxHearDist: sound is not played if player is further than this. Default 15
+ * refDistance: higher means the sound decreases less in volume with distance. Default 3. Hitting is 4. Guns are 10
+ *
+ */
+playSound(playerId: PlayerId, soundName: string, volume: number, rate: number, posSettings?: { playerIdOrPos: EntityId | number[]; maxHearDist?: number; refDistance?: number; }): void
+/**
+ * See documentation for api.playSound
+ */
+broadcastSound(soundName: string, volume: number, rate: number, posSettings?: { playerIdOrPos: EntityId | number[]; maxHearDist?: number; refDistance?: number; }, exceptPlayerId?: PlayerId | null): void
+/**
+ * See documentation for api.playSound
+ */
+playClientPredictedSound(soundName: string, volume: number, rate: number, posSettings?: { playerIdOrPos: EntityId | number[]; maxHearDist?: number; refDistance?: number; }, predictedBy?: EntityId): void
+
+calcExplosionForce(eId: EntityId, explosionType: ExplosionType, knockbackFactor: number, explosionRadius: number, explosionPos: number[], ignoreProjectiles: boolean): { force: Pos; forceFrac: number; }
+/**
+ * Add a custom killfeed message to the killfeed
+ * @param killer - The entity ID or a custom name and colour for the killer
+ * @param victim - The entity ID or a custom name and colour for the victim
+ * @param withItem - The item used
+ */
+addCustomKillfeedMessage(killer: { eId: EntityId } | { name: string; colour: string }, victim: { eId: EntityId } | { name: string; colour: string }, withItem: string): void
+/**
+ * Get the position of a player's target block and the block adjacent to it (e.g. where a block would be placed)
+ *
+ *
+ * Note: This position is a tick ahead of the client's block target info (noa.targetedBlock),
+ * since the client updates the blocktarget before the entities tick (and since it uses the renderposition of the camera)
+ *
+ * This normally doesn't matter but if you are client predicting something based on noa.targetedBlock
+ * (currently only applicable to in-engine code), you should not verify using this
+ *
+ * @param playerId
+ */
+getPlayerTargetInfo(playerId: PlayerId): { position: Pos; normal: Pos; adjacent: Pos }
+/**
+ * Get the position of a player's camera and the direction (both in Euclidean and spherical coordinates) they are attempting to use an item.
+ * The camPos has the same limitations described in getPlayerTargetInfo
+ *
+ * @param playerId
+ */
+getPlayerFacingInfo(playerId: PlayerId): { camPos: Pos; dir: Pos; angleDir: AngleDir; moveHeading: number }
+/**
+ * Raycast for a block in the world.
+ * Given a position and a direction, find the first block that the "ray" hits.
+ *
+ * @param fromPos
+ * @param dirVec
+ */
+raycastForBlock(fromPos: number[], dirVec: number[]): BlockRaycastResult
+/**
+ * Prevents the player from taking fall damage next time they land on the ground
+ * @param playerId
+ */
+preventFallDamageNextGrounding(playerId: PlayerId): void
+/**
+ * Check whether a player is crouching
+ *
+ * @param playerId
+ */
+isPlayerCrouching(playerId: PlayerId): boolean
+/**
+ * Get the aura info for a player
+ * @param playerId
+ */
+getAuraInfo(playerId: PlayerId): { level: number; totalAura: number; auraPerLevel: number }
+/**
+ * Sets the total aura for a player. Will not go over max level or under 0
+ * @param playerId
+ * @param totalAura
+ */
+setTotalAura(playerId: PlayerId, totalAura: number): void
+/**
+ * Set the aura level for a player - shortcut for setTotalAura(level * auraPerLevel)
+ * @param playerId
+ * @param level
+ */
+setAuraLevel(playerId: PlayerId, level: number): void
+/**
+ * Add (or remove if negative) aura to a player. Will not go over max level or under 0
+ * @param playerId
+ * @param auraDiff
+ * @returns The actual change in aura
+ */
+applyAuraChange(playerId: PlayerId, auraDiff: number): number
+/**
+ * Updates the particle systems of multiple mesh entities at specified nodes
+ * @param updates
+ */
+updateMeshParticleSystems(updates: MeshParticleSystemUpdates): void
+/**
+ * Register an event for analytics. Custom games only: anywhere else, World Code gets an error.
+ * Special value is eventType "match" and eventValue "match_started" to mark the start of a match when calculating average quantities
+ * Each player can send 20 events a minute. Each day a game can have 20 game categories, 20 event types in each and
+ * 50 event values for each type; once it goes past one, events at that level are dropped until midnight UTC
+ *
+ * @param playerId - The player associated with the event
+ * @param eventType - The type of event e.g. "shop" or "death", at most 64 characters
+ * @param eventValue - The detail of the event e.g. the item bought or cause of death, at most 128 characters
+ * @param gameCategoryId - The game category id e.g. the map you're playing on or the variant of the game to filter by or compare, at most 128 characters
+ * @param gameStartTimeMs - The time the game or match started in milliseconds since 1970, within the last 30 days - use to get event times relative to the start of the game.
+ * Each event also records the player's lifetime playtime
+ * @param position - Where the event happened, e.g. where the player died or the block they broke, shown on Studio's heatmap. In the same frame of reference as the game's registerAnalyticsPlayerPosition positions for this category. Without one, no position is recorded
+ * @param numericValue - A number the event measures, e.g. the coins earned, the round's score or the seconds it took.
+ */
+registerAnalyticsEvent(playerId: string, eventType: string, eventValue: string | null, gameCategoryId: string | null, gameStartTimeMs: number, position?: Pos | null, numericValue?: number | null): void
+/**
+ * Record where a player is for the analytics heatmap. Call it at a regular interval (e.g. once a second).
+ * Custom games only: anywhere else, World Code gets an error.
+ * Each player can send 120 positions a minute. Each day a game can send 100,000 different blocks (event positions
+ * included); once it goes past that, positions are dropped until midnight UTC
+ *
+ * @param playerId - The player whose position to record
+ * @param gameCategoryId - The game category id e.g. the map you're playing on or the variant of the game to filter by, at most 128 characters
+ * @param gameStartTimeMs - The time the game or match started in milliseconds since 1970, within the last 30 days - used to get a playback of positions
+ * @param position - The position of the player to record. Defaults to the player's global position.
+ */
+registerAnalyticsPlayerPosition(playerId: string, gameCategoryId: string | null, gameStartTimeMs: number, position?: Pos | null): void
+/**
+ * Gets a database value that is saved per lobby.
+ * @param key
+ */
+getLobbyDbValue(key: string): string | number | null
+/**
+ * Sets a database value that is saved per lobby. This persists between sessions.
+ * @param key
+ * @param value
+ */
+setLobbyDbValue(key: string, value: string | number): void
+/**
+ * Deletes a database value that is saved per lobby.
+ * @param key
+ */
+deleteLobbyDbValue(key: string): void
+/**
+ * Deletes all database values that are saved per lobby.
+ */
+deleteAllLobbyDbValues(): void
+/**
+ * Gets a database value that is saved per player.
+ * @param playerId
+ * @param key
+ */
+getPlayerDbValue(playerId: PlayerId, key: string): string | number | null
+/**
+ * Sets a database value that is saved per player. For custom games this persists between sessions and
+ * between lobbies, and is shared across all of the game's variations (e.g. a hub and its sub-modes).
+ * @param playerId
+ * @param key
+ * @param value
+ */
+setPlayerDbValue(playerId: PlayerId, key: string, value: string | number): void
+/**
+ * Deletes a database value that is saved per player.
+ * @param playerId
+ * @param key
+ */
+deletePlayerDbValue(playerId: PlayerId, key: string): void
+/**
+ * Deletes all database values that are saved per player, including persisted currencies.
+ * @param playerId
+ */
+deleteAllPlayerDbValues(playerId: PlayerId): void
+/**
+ * Dynamically define a currency for a player and show it on the HUD.
+ * Amounts will persist between sessions if \`persistent\` is set to true.
+ * Persistent currencies count towards db length limits.
+ *
+ * Example usage:
+ * \`\`\`js
+ * api.setCurrency(myId, "myCurrency", { amount: 100, icon: "coins", iconColour: "blue", persistent: true })
+ * \`\`\`
+ *
+ * @param playerId
+ * @param currencyId
+ * @param info - { amount, icon } are required (icon is an icon name such as "coins"); iconColour, persistent, hidden and subtext are optional
+ */
+setCurrency(playerId: PlayerId, currencyId: string, info: UgcCurrencyInfo): void
+/**
+ * Delete a currency from a player. This will make the currency unknown to the player.
+ * @param playerId
+ * @param currencyId
+ */
+deleteCurrency(playerId: PlayerId, currencyId: string): void
+/**
+ * Set the amount of a currency a player has. For persistent currencies, amount/subtext count towards db length limits.
+ * @param playerId
+ * @param currencyId
+ * @param amount
+ * @param subtext
+ */
+setCurrencyAmount(playerId: PlayerId, currencyId: string, amount: number, subtext?: string | CustomTextStyling): void
+/**
+ * Give a player an amount of currency. Can be negative to remove money.
+ * The currency must exist for the player first, or this throws: make it with setCurrency (with an icon), e.g. in onPlayerJoin.
+ * @param playerId
+ * @param currencyId
+ * @param amount
+ */
+giveCurrencyAmount(playerId: PlayerId, currencyId: string, amount: number): void
+/**
+ * Replace a world chunk with a chunk from a project schematic, including air and block data.
+ * Both positions are block coordinates selecting their containing 32-block chunk.
+ * Add schematics in the Code Editor. Missing paths or source chunks throw an error.
+ * @param schematicPath Project-relative path, including .bloxdschem.
+ * @param srcCoords Block coordinates in the schematic's chunk grid (including selection padding).
+ * @param destCoords Block coordinates in the world. Existing blocks are replaced without break drops.
+ */
+setChunkAsSchematic(schematicPath: string, srcCoords: Pos, destCoords: Pos): void
+/**
+ * Get a project schematic's stored dimensions as [x, y, z], including selection padding.
+ * Uses the active project snapshot. Missing schematic paths throw an error.
+ * @param schematicPath Project-relative path, including .bloxdschem.
+ */
+getSchematicDimensions(schematicPath: string): Pos
+/**
+ * Set a default value to be returned by your callback code if it throws an error.
+ *
+ * @param cbName The name of the callback to set the default value for.
+ * @param value The default value to return.
+ */
+setCallbackValueFallback(cbName: UserCallbacks, value: any): void
+/**
+ * Set the gamemode of a player. This is persistent across lobbies for custom games.
+ *
+ * @param playerId The ID of the player to set the gamemode of.
+ * @param gamemode The gamemode to set the player to.
+ */
+setPlayerGamemode(playerId: PlayerId, gamemode: WorldGamemode): void
+/**
+ * Get the gamemode of a player.
+ *
+ * @param playerId The ID of the player to get the gamemode of.
+ * @returns The gamemode of the player.
+ */
+getPlayerGamemode(playerId: PlayerId): WorldGamemode
+/**
+ * Returns true if your code is about to be interrupted for exceeding its time budget.
+ * Use this to break up long-running code into smaller chunks.
+ *
+ *
+ * ### Example:
+ * \`\`\`js
+ * // Resume from where we stopped last time (or 0 on the first run)
+ * let savedLoopCounter = 0
+ *
+ * // ...
+ *
+ * for (let i = savedLoopCounter; i < 1000; i++) {
+ * 	if (api.isNearInterrupt()) {
+ * 		// Out of time - remember our progress and stop before getting killed
+ * 		savedLoopCounter = i
+ * 		break
+ * 	}
+ *
+ * 	someExpensiveFunction()
+ * }
+ * \`\`\`
+ */
+isNearInterrupt(): boolean
+/**
+ * Schedule small text to be displayed in the middle of the screen (middleTextLower).
+ * This text will be removed after the duration.
+ * Stacking queued texts will schedule them to be displayed one after the other.
+ * NOTE: Overriding the middleTextLower client option may cause queued texts to be displayed incorrectly.
+ *
+ * @param playerId The ID of the player to display the text to.
+ * @param text The text to display.
+ * @param duration The duration of the text in milliseconds.
+ * @returns The ID of the queued command.
+ */
+queueMiddleTextLower(playerId: PlayerId, text: string | CustomTextStyling, duration: number): QueuedCommandId
+/**
+ * Schedule large text to be displayed in the middle of the screen (middleTextUpper).
+ * This text will be removed after the duration.
+ * Stacking queued texts will schedule them to be displayed one after the other.
+ * NOTE: Overriding the middleTextUpper client option may cause queued texts to be displayed incorrectly.
+ *
+ * @param playerId The ID of the player to display the text to.
+ * @param text The text to display.
+ * @param duration The duration of the text in milliseconds.
+ * @returns The ID of the queued command.
+ */
+queueMiddleTextUpper(playerId: PlayerId, text: string | CustomTextStyling, duration: number): QueuedCommandId
+/**
+ * Schedule text to be displayed in the crosshair.
+ * This text will be removed after the duration.
+ * Stacking queued texts will schedule them to be displayed one after the other.
+ * NOTE: Overriding the crosshairText client option may cause queued texts to be displayed incorrectly.
+ *
+ * @param playerId The ID of the player to display the text to.
+ * @param text The text to display.
+ * @param duration The duration of the text in milliseconds.
+ * @returns The ID of the queued command.
+ */
+queueCrosshairText(playerId: PlayerId, text: string | CustomTextStyling, duration: number): QueuedCommandId
+/**
+ * Get the status of a queued command.
+ *
+ * @param id The ID of the queued command to get the status of.
+ * @returns NOT_IN_QUEUE, WAITING_TO_RUN, or CURRENTLY_RUNNING.
+ */
+getQueuedStatus(id: QueuedCommandId): QueuedStatusString
+/**
+ * Remove a queued command from the queue.
+ *
+ * @param id The ID of the queued command to remove.
+ */
+removeFromQueue(id: QueuedCommandId): void
+/**
+ * Add a request for the player to answer in the top right corner. E.g. accepting or denying a tprequest.
+ *
+ * Use onUiRequestResponded to handle the response.
+ *
+ * Example Usage:
+ * \`\`\`js
+ * const myRequestId = api.addUiRequest(playerId, {
+ *   type: "standard",
+ *   title: "Do you want to join the game?",
+ * }, 5000)
+ *
+ * onUiRequestResponded = (playerId, uiRequestId, response) => {
+ *   if (uiRequestId === myRequestId) {
+ *     api.log(response)
+ *   }
+ * }
+ * \`\`\`
+ *
+ *
+ * @param playerId The ID of the player to add the request to.
+ * @param parameters The parameters of the request.
+ * @param timeoutAfterMs The timeout after which the request will be automatically deleted. A response will not be given and onUiRequestResponded will not be called.
+ * @returns The ID of the request. Pass into deleteUiRequest or cross-reference with onUiRequestResponded.
+ */
+addUiRequest(playerId: PlayerId, parameters: UiRequestClientParameters, timeoutAfterMs?: number): UiRequestId
+/**
+ * Add a request for the player to answer in the form of a popup. This blocks the player from doing anything else until they respond.
+ *
+ * Use onUiRequestResponded to handle the response.
+ *
+ * Example Usage:
+ * \`\`\`js
+ * const myRequestId = api.addUiRequestPopup(playerId, "Do you want to join the game?")
+ *
+ * onUiRequestResponded = (playerId, uiRequestId, response) => {
+ *   if (uiRequestId === myRequestId) {
+ *     api.log(response)
+ *   }
+ * }
+ * \`\`\`
+ *
+ * @param playerId The ID of the player to add the request to.
+ * @param requestText The text of the request.
+ * @returns The ID of the request, or null if the request was rate limited. Pass into deleteUiRequest or cross-reference with onUiRequestResponded.
+ */
+addUiRequestPopup(playerId: PlayerId, requestText: string): UiRequestId | null
+/**
+ * Matchmake a player into a sub-variation of the current custom game.
+ * Pass \`"default"\` for the default variation.
+ *
+ * @param playerId The player to matchmake
+ * @param varname Sub-variation name (\`[A-Za-z0-9_-]\`, 1-32 chars), or \`"default"\`
+ */
+matchmakeToVariation(playerId: PlayerId, varname: string): void
+/**
+ * Get the current sub-variation name.
+ * Returns \`"default"\` when there is no named sub-variation.
+ */
+getVariation(): string
+/**
+ * Whether the player joined with this custom game's texture pack applied. False if they skipped applying it
+ * (kicking them shows the prompt again when they rejoin).
+ * Only published custom games prompt for their pack, so anywhere else this says so and returns true.
+ * @param playerId
+ */
+isUsingCustomGameTexturePack(playerId: PlayerId): boolean
+/**
+ * Ask a player to buy one of your game's products for SuperGems. Bloxd shows them a purchase popup with the product's name, icon and price; nothing is charged unless they press Buy. Give them the product in onPlayerProductPurchased. onPurchasePromptClosed tells you how every prompt ended. In the world you export your game from, purchases by players who can edit its code are tests: nothing is charged.
+ *
+ * \`\`\`js
+ * onPlayerProductPurchased = (playerId, productId, promptId, isTest) => {
+ *   if (productId === "diamonds_10") {
+ *     api.giveItem(playerId, "Diamond", 10)
+ *   }
+ * }
+ *
+ * api.promptProductPurchase(playerId, "diamonds_10")
+ * \`\`\`
+ *
+ * @param playerId
+ * @param productId The product's ID for World Code, from your game's Monetise tab in Studio
+ * @returns The prompt's id, or null if it couldn't open: the player already has a prompt open or was prompted 10 times in the last minute, the product isn't on sale (you can still buy it as a test in the world you export your game from), you haven't defined onPlayerProductPurchased, or it's a world that isn't exported yet or the player can't edit its code. Your Code Editor console says why, unless another prompt was open
+ */
+promptProductPurchase(playerId: PlayerId, productId: string): string | null
+/**
+ * Ask a player to join one of your game's memberships with their MemberCores. Bloxd shows them a popup with the membership's name, icon and price in MemberCores; nothing changes unless they press Join. Give members their perks in onPlayerMembershipChanged, which also fires for each membership a player already has when they join, and when one ends while they are in your game. onPurchasePromptClosed tells you how every prompt ended. In the world you export your game from, joining is a test for players who can edit its code: it uses no MemberCores and ends the second time they leave, so they can check its perks come back when they rejoin.
+ *
+ * \`\`\`js
+ * onPlayerMembershipChanged = (playerId, membershipId, isActive, isTest) => {
+ *   if (membershipId === "vip") {
+ *     api.setClientOption(playerId, "speedMultiplier", isActive ? 1.5 : 1)
+ *   }
+ * }
+ *
+ * api.promptMembershipPurchase(playerId, "vip")
+ * \`\`\`
+ *
+ * @param playerId
+ * @param membershipId The membership's ID for World Code, from your game's Monetise tab in Studio
+ * @returns The prompt's id, or null if it couldn't open: the player already has a prompt open, was prompted 10 times in the last minute or is a member already, the membership isn't on sale (you can still join it as a test in the world you export your game from), you haven't defined onPlayerMembershipChanged, or it's a world that isn't exported yet or the player can't edit its code. Your Code Editor console says why, unless another prompt was open
+ */
+promptMembershipPurchase(playerId: PlayerId, membershipId: string): string | null
+/**
+ * Get the memberships of your game a player has.
+ *
+ * \`\`\`js
+ * if (api.getPlayerMemberships(playerId).includes("vip")) {
+ *   api.sendMessage(playerId, "Welcome back, VIP!")
+ * }
+ * \`\`\`
+ *
+ * @param playerId
+ * @returns The IDs for World Code of the player's memberships of your game
+ */
+getPlayerMemberships(playerId: PlayerId): string[]
+/**
+ * Get one of your game's products by its ID, e.g. to show its price before prompting.
+ *
+ * \`\`\`js
+ * const info = api.getProductInfo("diamonds_10")
+ * if (info) {
+ *   api.sendMessage(playerId, info.name + ": " + info.priceSuperGems + " SuperGems")
+ * }
+ * \`\`\`
+ *
+ * @param productId The product's ID for World Code, from your game's Monetise tab in Studio
+ * @returns Its \`name\`, \`description\`, \`icon\` (an item or block name, or a Font Awesome icon name such as "star"), \`priceSuperGems\` and \`isOnSale\`: false while players can't buy it in your published game, which is what it says in the world you export it from too (you can still buy it there as a test). null if there's no product with that ID to sell here: a membership's ID (use api.getMembershipInfo), in a world that isn't exported yet, not added yet (a new one takes a minute or two to arrive), rejected before approval, or stopped
+ */
+getProductInfo(productId: string): CreatorProductInfo | null
+/**
+ * Get one of your game's memberships by its ID, e.g. to show its price before prompting.
+ *
+ * \`\`\`js
+ * const info = api.getMembershipInfo("vip")
+ * if (info) {
+ *   api.sendMessage(playerId, info.name + ": " + info.priceMemberCores + " MemberCores")
+ * }
+ * \`\`\`
+ *
+ * @param membershipId The membership's ID for World Code, from your game's Monetise tab in Studio
+ * @returns Its \`name\`, \`description\`, \`icon\` (an item or block name, or a Font Awesome icon name such as "star"), \`priceMemberCores\` and \`isOnSale\`: false while players can't join it in your published game, which is what it says in the world you export it from too (you can still join it there as a test). null if there's no membership with that ID to sell here: a product's ID (use api.getProductInfo), in a world that isn't exported yet, not added yet (a new one takes a minute or two to arrive), rejected before approval, or stopped
+ */
+getMembershipInfo(membershipId: string): CreatorMembershipInfo | null
+/**
+ * Log a message to chat.
+*/
+log(message: any): void
+
+	}
+	/** Game API */
+	declare const api: GameApi;
+type EntityId = string
+type Pos = [number, number, number]
+type LifeformId = EntityId
+type PlayerId = LifeformId
+type PlayerDbId = string
+type LifeformBodyPart = (_TypeOf["lifeformBodyParts"])[number]
+interface PlayerAttemptDamageOtherPlayerOpts {
+	eId: PlayerId
+	hitEId: PlayerId
+	attemptedDmgAmt: number
+	withItem: string
+	bodyPartHit?: LifeformBodyPart
+	attackDir?: number[]
+	showCritParticles?: boolean
+	reduceVerticalKbVelocity?: boolean
+	horizontalKbMultiplier?: number
+	verticalKbMultiplier?: number
+	broadcastEntityHurt?: boolean
+	attackCooldownSettings?: { type: string; cooldownMs: number } | null
+	hittingSoundOverride?: HittingSoundOverride
+	ignoreOtherEntitySettingCanAttack?: boolean
+	isTrueDamage?: boolean
+	// The damaging playerDbId. If null, will default to the dbId of \`eId\`
+	damagerDbId?: PlayerId | null
+	// What dealt the hit, passed to the damage callbacks as \`damageInfo.cause\`. Null when not given.
+	damageCause?: DamageCause | null
+}
+type HittingSoundOverride = { sound: string; volume: number; pitch: number }
+type DamageCause = (_TypeOf["damageCauses"])[number]
+type ItemName = string
+type EnchantmentAttributes = {
+	enchantments: Partial<Record<EnchantmentPerk, number>>
+	enchantmentTier: EnchantmentTier
+	id: string
+}
+type EnchantmentPerk =
+	// Swords
+	| "Damage"
+	| "Attack Speed"
+	| "Critical Damage"
+
+	// Armour
+	| "Protection"
+	| "Health"
+	| "Health Regen"
+
+	// Special Armour
+	| "Stomp Damage"
+	| "Knockback Resist"
+
+	// Bows & Crossbows
+	| "Arrow Speed"
+	| "Arrow Damage"
+	| "Quick Charge"
+
+	// Tools
+	| "Break Speed"
+	| "Momentum"
+	| "Mining Yield"
+	| "Farming Yield"
+	| "Mining Aura"
+	| "Digging Aura"
+	| "Lumber Aura"
+	| "Farming Aura"
+
+	// Sticks
+	| "Horizontal Knockback"
+	| "Vertical Knockback"
+
+	// Hang Gliders
+	| "Firecracker Cooldown"
+	| "Firecracker Boost"
+	| "Gliding Speed"
+type EnchantmentTier = (_TypeOf["enchantmentTiers"])[number]
+type CustomTextStyling = (string | EntityName | TranslatedText | StyledIcon | StyledText | ProgressBar | StyledKeyBinding)[]
+type TranslatedText = {
+	translationKey: string
+	params?: Record<string, string | number | boolean | EntityName>
+}
+type EntityName = {
+	entityName: string
+	ranks?: Readonly<Rank[]>
+	style?: {
+		color?: string
+		colour?: string
+	}
+}
+type Rank = (_TypeOf["ranks"])[number]
+type StyledIcon = {
+	// World Code may not draw the Dev tag's icon or Hyper Rank's logo
+	icon: string
+	style?: {
+		color?: string
+		colour?: string
+		fontSize?: FontSize
+		opacity?: number
+	}
+}
+type FontSize = string
+type StyledText = {
+	str: string | EntityName | TranslatedText
+	style?: TextStyle
+}
+type TextStyle = {
+	// A CSS colour name, hex or rgb()/hsl()-style colour, e.g. "red", "#ff0000", "rgba(255, 0, 0, 0.5)"
+	color?: string
+	colour?: string
+	fontWeight?: string
+	fontSize?: FontSize
+	fontStyle?: string
+	opacity?: number
+}
+type ProgressBar = {
+	// Mandatory discriminator: marks this CustomTextStyling item as a progress bar.
+	type: "ProgressBar"
+	progress: number
+	width?: FontSize
+	height?: FontSize
+	colours?: string[]
+	backgroundColour?: string
+}
+type StyledKeyBinding = {
+	type: "StyledKeyBinding"
+	action: NoaAction
+	style?: TextStyle
+}
+type NoaAction = (_TypeOf["noaActions"])[number]
+type ClientOption = keyof ClientOptions
+type EarthSkyBox = {
+	type: "earth"
+	inclination?: number
+	turbidity?: number
+	infiniteDistance?: boolean
+	luminance?: number
+	// Sky appearance (light intensity); higher = more saturated sky.
+	rayleigh?: number
+	// Mie scattering coefficient in [0, 0.1]; affects mieDirectionalG impact.
+	mieCoefficient?: number
+	// Amount of haze particles per Mie scattering theory.
+	mieDirectionalG?: number
+	// Distance of the sun from the active scene camera.
+	distance?: number
+	// When \`useSunPosition\` is true, this overrides \`inclination\` + \`azimuth\`.
+	sunPosition?: Vec3
+	useSunPosition?: boolean
+	xCameraOffset?: number
+	yCameraOffset?: number
+	zCameraOffset?: number
+	// Direction the sky considers "up"; defaults to [0, 1, 0].
+	up?: Vec3
+	// Dither the sky to reduce visible banding.
+	dithering?: boolean
+	azimuth?: number
+	// Not part of sky model by default; heavily tint to a vertex color
+	vertexTint?: Vec3
+}
+type Vec3 = [number, number, number]
+type LobbyLeaderboardInfo = Record<
+	string,
+	{
+		displayName?: string | CustomTextStyling
+		hidden?: boolean
+		sortOrder?: "ascending" | "descending" // No value means descending
+		sortPriority?: number
+	}
+>
+type TextWithDisplayOptions = {
+	showBackground?: boolean // Defaults to true. When false, the option's background panel is hidden.
+	content: string | CustomTextStyling
+}
+type CustomButtonsType = CustomButtonType[]
+type CustomButtonType = {
+	id: string // Identifier for the button. Used in the callbacks onPlayerPressedButton and onPlayerReleasedButton.
+	icon: string // Icon to display for the button. Can be a font awesome icon such as "house" or a bloxd icon such as "Dirt".
+	keycode: string // Key to trigger the button. Use a keycode like "KeyR" for the letter R. Allowed keys are letters ("KeyA" to "KeyZ"), the number row ("Digit0" to "Digit9"), arrow keys ("ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight") and "Space", shown as "_" next to the button. A key keeps its usual action too, so Space also jumps for players who have not changed their jump key.
+	description?: string // Optional description for the button explaining what it does.
+}
+type HeaderChip = string | CustomTextStyling | TextWithDisplayOptions
+type DialogueText = string | TranslatedText
+type SpeechVoice = SpeechVoicePreset | SpeechSynth
+type SpeechVoicePreset = keyof _TypeOf["SPEECH_VOICE_PRESETS"]
+type SpeechSynth = Readonly<{
+	/** The tone of each blip, from the purest (sine) to the buzziest (sawtooth). */
+	waveform: SpeechSynthWaveform
+	/** The voice's pitch, which intonation moves each word away from. */
+	pitchHz: number
+	/** How far the pitch slides over each blip; negative falls. */
+	glideSemitones: number
+	/** How long each blip sounds. */
+	durationMs: number
+	/** The fade in at the start of the blip. */
+	attackMs: number
+	/** The fade at the end of the blip, within \`durationMs\`. */
+	releaseMs: number
+	/** Darkens a bright waveform; null leaves it unfiltered. */
+	lowpassHz: number | null
+	/** 1 is the engine's speech level. */
+	volume: number
+	intonation: SpeechIntonation
+	/** The speaking rate: each syllable takes this long, and sets when the next word appears. */
+	syllableMs: number
+}>
+type SpeechSynthWaveform = (_TypeOf["SPEECH_SYNTH_WAVEFORMS"])[number]
+type SpeechIntonation = Readonly<{
+	/** How far each word sits from the voice's pitch, either way. */
+	variationSemitones: number
+	/** How far the pitch falls from the first word of a sentence to its last. */
+	declineSemitones: number
+	/** How far the last word of a question rises. */
+	questionRiseSemitones: number
+	/** How far a whole exclamation is lifted. */
+	exclaimLiftSemitones: number
+}>
+type GunshotOrigin = "default" | "head"
+type CameraSettings = DefaultCameraSettings | FixedCameraSettings | FollowCameraSettings | PathCameraSettings | FrameCameraSettings
+type DefaultCameraSettings = Pick<CameraSettingsBase, "blendInMs" | "blendEasing" | "transition" | "letterbox" | "hideHud"> & { mode: "default" }
+type FixedCameraSettings = CameraSettingsBase & {
+	mode: "fixed"
+	position: Pos
+	/** What to look at. Defaults to the player. */
+	lookAt?: CameraTarget
+	/** Look this way instead of at something. */
+	lookDirection?: Pos
+}
+type FollowCameraSettings = CameraSettingsBase & {
+	mode: "follow"
+	/** The entity to follow. Defaults to the player. */
+	target?: EntityId
+	/**
+	 * What the offset is from. "feet" (default): the target's feet. "eye": a player's or mob's eye (anything else's
+	 * position), looking where the target looks, their heading and pitch, unless lookAt or lookDirection is set: watch
+	 * another player through their eyes. A player's body is hidden while the camera is inside it. The player's own eye
+	 * looks level.
+	 */
+	anchor?: CameraFollowAnchor
+	/** Where the camera sits relative to the anchor, in blocks. Default [0, 0, 0]. */
+	offset?: Pos
+	/** "world" (default) keeps the offset on world axes; "target" turns it with the target's heading, +z ahead of the target. */
+	offsetSpace?: CameraOffsetSpace
+	/** What to look at. Defaults to the target. */
+	lookAt?: CameraTarget
+	lookDirection?: Pos
+	/** Trail behind the target by about this many ms. 0 sticks to it. */
+	smoothMs?: number
+	/** Move in towards the target rather than go through terrain between them, for side-on and chase cameras. Default false: a top-down camera would dive through treetops. */
+	avoidTerrain?: boolean
+}
+type PathCameraSettings = CameraSettingsBase & {
+	mode: "path"
+	keyframes: CameraPathKeyframe[]
+	/** true (default): a smooth curve through the keyframes. false: straight lines between them. */
+	smooth?: boolean
+	/** Start again from the first keyframe after the last. */
+	loop?: boolean
+}
+type FrameCameraSettings = CameraSettingsBase & {
+	mode: "frame"
+	/**
+	 * The entities and positions to keep in view. Entities the player is too far from to see, or that have left, are
+	 * left out. With none to frame, an empty list too, the camera holds where and how far it last framed, at this
+	 * camera's own angle, or frames the player if it has framed nothing yet.
+	 */
+	targets: CameraTarget[]
+	/** Compass direction the camera looks in, in degrees: 0 looks along +z, 90 along +x. Default 0. */
+	viewHeading?: number
+	/** Degrees the camera looks down, from 0 (level) to 90 (straight down). Default 45. */
+	viewElevation?: number
+	/** Blocks of space to keep around the targets. Default 2. */
+	padding?: number
+	/** Closest the camera comes to the middle of the targets, in blocks. Default 6, or furthestDistance if that is closer. */
+	closestDistance?: number
+	/** Furthest the camera goes from the middle of the targets, in blocks, even if some targets leave the view. Default 64, or closestDistance if that is further. */
+	furthestDistance?: number
+	/**
+	 * Ease towards a new framing over about this many ms as the targets move, and round to a new angle from the frame
+	 * camera this one replaces. 0 sticks to them. Default 400.
+	 */
+	smoothMs?: number
+}
+type CameraSettingsBase = {
+	/** Blend from the current view into this camera over this many ms. 0 cuts straight to it. */
+	blendInMs?: number
+	/** How the blend eases. Default "easeInOut". */
+	blendEasing?: CameraEasing
+	/** Fade into this camera through a colour instead, cutting to it under the colour: blendInMs is ignored. */
+	transition?: CameraTransition
+	/** Cinematic bars across the top and bottom of the screen while this camera is on. Presses on the bars do nothing in the world, and dragging on them doesn't turn the camera. */
+	letterbox?: boolean
+	/**
+	 * Hide the HUD while this camera is on. Nametags, dialogue, the chat being typed in, the respawn and sleeping screens,
+	 * QTEs, UI requests, touch controls and the settings button on touch screens stay.
+	 */
+	hideHud?: boolean
+	/** Field of view in degrees. Omit to keep the player's own. */
+	fov?: number
+	/**
+	 * Which way the player's body faces while this camera is on. Movement is always relative to the camera.
+	 * "movement" (default): turns to face where they walk. "camera": faces where the camera looks.
+	 * "cursor": shows the mouse cursor and faces what is under it, or what was last tapped on touch screens, aiming
+	 * blocks, hits and shots there; the mouse no longer turns the camera. For top-down and isometric games.
+	 */
+	playerFacing?: CameraPlayerFacing
+	playerLook?: CameraPlayerLook
+}
+type CameraEasing = (_TypeOf["CAMERA_EASING_NAMES"])[number] | [number, number, number, number]
+type CameraTransition = {
+	/** "#rrggbb". Default "#000000". A fade already showing keeps its colour until the screen clears. */
+	colour?: string
+	/** At least 200. */
+	outMs: number
+	/** Default 0. */
+	holdMs?: number
+	/** At least 200. */
+	inMs: number
+}
+type CameraPlayerFacing = (_TypeOf["CAMERA_PLAYER_FACINGS"])[number]
+type CameraPlayerLook = {
+	/** Degrees left and right of the aim; 180 lets the player turn all the way round. Default 0, locked. */
+	maxYaw?: number
+	/** Degrees up and down from the aim. Default 0, locked. */
+	maxPitch?: number
+	/** Once the player stops moving the mouse, ease back to the aim over this many ms. Omit to stay where they looked. */
+	returnMs?: number
+}
+type CameraTarget = Pos | EntityId
+type CameraFollowAnchor = (_TypeOf["CAMERA_FOLLOW_ANCHORS"])[number]
+type CameraOffsetSpace = (_TypeOf["CAMERA_OFFSET_SPACES"])[number]
+type CameraPathKeyframe = {
+	/** When the camera reaches this keyframe, in ms from the start of the path. */
+	timeMs: number
+	position: Pos
+	/** What the camera looks at here. Without it or \`lookDirection\`, the camera looks along the path. */
+	lookAt?: CameraTarget
+	lookDirection?: Pos
+	/** Field of view here, in degrees. */
+	fov?: number
+	/** How the camera eases from this keyframe to the next. Default "linear", so smooth paths keep a steady speed. */
+	easing?: CameraEasing
+}
+type ShopCategoryKey = string
+type ShopItemKey = string
+type ShopItem = {
+	image: string // An item, block or in-game icon name, a Font Awesome icon name or a game texture (.png or .jpg); "SuperGem" or "MemberCore" where you can sell (see Monetise your game)
+	schematicId?: SchematicId
+	cost?: number
+	currency?: string
+	amount?: number // Display amount shown on the shop tile image (0 and 1 are not displayed)
+	imageColour?: string
+	canBuy?: boolean
+	isSelected?: boolean
+	buyButtonText?: string | CustomTextStyling
+	customTitle?: string | CustomTextStyling
+	description?: string | CustomTextStyling
+	onBoughtMessage?: string | CustomTextStyling
+	redDot?: boolean
+	forceRemoveRedDot?: boolean
+	isRewardedAd?: boolean
+	badge?: { text: string | CustomTextStyling; type: ShopItemBadgeType }
+	userInput?: ShopItemUserInput
+	enchant?: {
+		tier: EnchantmentTier
+		enchantments: Partial<Record<EnchantmentPerk, number>>
+		enchantmentData?: Record<string, { icon?: string; description?: string }>
+	}
+
+	// Not defined on client, must be defined on server
+	boughtCallback?: (
+		playerId: PlayerId,
+		cost: number,
+		currency: string,
+		categoryKey: ShopCategoryKey,
+		itemKey: ShopItemKey,
+		userInput: string,
+		amount: number | undefined,
+	) => void
+	sell?: boolean // Optional, defaults to false. If true, the sign of "cost" is flipped. So a "cost" of -25 would give the player 25 currency AND be displayed as "25" (instead of -25)
+	sortPriority?: number // Descending, bigger number means closer to the top
+	hidden?: boolean
+	smp?: SmpShopItemMeta // Set by the SMP marketplace plugin only, for its own shop screens
+	loadout?: LoadoutShopItemMeta // Set by Cube Warfare only, for its loadout screen
+	bedwars?: BedwarsShopItemMeta // Set by classic and Lucky Bedwars only, for their shop skin
+	// Set by Bloxd games only, on an item whose button offers HyperRank: what the item shows instead where the player's page
+	// can't sell it (CrazyGames, an app without store billing), such as greyed with no offer, or \`hidden\` for an item that
+	// is only the offer (not drawn; its category's tab and the shop button still count it, so never put one alone in a category)
+	ifHyperRankUnsold?: Pick<ShopItem, "canBuy" | "buyButtonText" | "customTitle" | "description" | "hidden">
+}
+type ShopItemUserInput =
+	| {
+			type: "text"
+			placeholderText?: string
+			wordCharsOnly?: boolean // Defaults to false. If true, only allows \w character (alphanumeric and _).
+			initialValue?: string // Always takes precedence as the text input value when set.
+	  }
+	| { type: "number"; placeholderText?: string; initialValue?: string }
+	| {
+			type: "dropdown"
+			dropdownOptions: readonly (string | { option: string; cost: number })[]
+			shouldResetSelectionOnOptionsChange?: boolean // Defaults to false. If true, the selection will reset to the first option when dropdownOptions changes.
+			initialValue?: string
+			autoSubmit?: boolean // Defaults to false. If true, the dropdown will automatically submit when the user selects an option.
+	  }
+	| { type: "player"; excludedPlayers?: PlayerId[] } // Defaults to excluding the current player
+	| { type: "color"; initialValue?: string }
+type SmpShopItemMeta =
+	/**
+	 * The search box. \`item\` is the player's searched item; \`extra\` and \`excluded\` adjust the creative items it finds;
+	 * \`names\` holds the names this player sees for items a game renamed
+	 */
+	| { kind: "search"; item: string | null; extra?: readonly string[]; excluded?: readonly string[]; names?: Readonly<Record<string, string>> }
+	/** A plain listing or order box for the searched item. \`owned\` is how many the player has */
+	| { kind: "creator"; item: string | null; step: "quantity" | "price"; owned: number; quantity?: number; fee?: SmpListingFeeRule }
+	/** A listing box for one enchanted copy, listed whole */
+	| { kind: "enchantedCreator"; item: string; quantity: number }
+	/** A market listing. \`seller\` is null for the player's own */
+	| { kind: "listing"; item: string; quantity: number; pricePerItem: number; seller: string | null; expiresAt: number }
+	/** An Instant Sell stack */
+	| { kind: "sell"; item: string; quantity: number; pricePerItem: number }
+	/** Gold from a sale, or items back from an expired listing */
+	| { kind: "collect"; type: "sold" | "expired"; item: string; quantity: number; pricePerItem: number }
+	/** One of the player's active listings */
+	| { kind: "myListing"; item: string; quantity: number; pricePerItem: number; expiresAt: number }
+	/** A buy order. \`creator\` is null for the player's own; \`owned\` is how many the player could deliver; \`processing\` while a delivery to it is on its way */
+	| { kind: "order"; item: string; wanted: number; delivered: number; pricePerItem: number; creator: string | null; owned: number; processing?: boolean }
+	/** One of the player's orders, or delivered items left over from one */
+	| { kind: "myOrder"; item: string; wanted: number; delivered: number; collectable: number; pricePerItem: number }
+	/** A placeholder shown when a list is empty */
+	| { kind: "empty" }
+type SmpListingFeeRule = { readonly rate: number; readonly taxFreeAllowance: number }
+type LoadoutShopItemMeta =
+	/** \`gun\` is the gun's item name, for its art and stats */
+	| { kind: "gun"; gun: string; gunClass: LoadoutGunClass; free: boolean; unlocked: boolean; equipped: boolean }
+	/** \`icon\` is the perk's icon name; \`description\` what it does */
+	| { kind: "perk"; icon: string; description: string; free: boolean; unlocked: boolean; equipped: boolean }
+type LoadoutGunClass = "assaultRifle" | "battleRifle" | "smg" | "shotgun" | "sniper" | "marksman" | "machineGun" | "pistol" | "machinePistol"
+type BedwarsShopItemMeta = {
+	/** Holding the tile buys it again and again: only blocks and other stacks, never gear or team upgrades */
+	stackable?: true
+	/** A tiered line's offer (gear, Alarm): how many of its \`total\` tiers the player owns, all of them once maxed */
+	tiers?: { owned: number; total: number }
+	/** One of the Upgrade board's stats, \`tiers.owned\` of its tiers owned: the item is its next tier, or its maxed one */
+	board?: BedwarsBoardStat
+	/** Can no longer be had (Fortified Bed once the bed is gone): shown crossed out rather than owned */
+	lost?: true
+	/** Its Quick Buy entry, the same for every tier of a line: set on the items a player can pin, in every tab */
+	pin?: string
+	/** A team upgrade's next tier as the team funds it: \`paid\` of its \`price\` put in so far */
+	chipIn?: { paid: number; price: number }
+}
+type BedwarsBoardStat = (_TypeOf["bedwarsBoardStats"])[number]
+type SchematicId = string
+type ShopItemBadgeType = (_TypeOf["shopItemBadgeTypes"])[number]
+type ShopCategoryConfig = Partial<{
+	autoSelectCategory: boolean
+	customTitle: string // Supports translation keys and ordinary text
+	redDot: boolean
+	forceRemoveRedDot: boolean
+	sortPriority: number
+	description: string | CustomTextStyling
+	smp: SmpShopCategoryKind // Set by the SMP marketplace plugin with its dedicatedUi option only: clients draw this category's body with the marketplace's own screens
+	loadout: LoadoutShopCategory // Set by Cube Warfare only: clients draw its loadout categories as one loadout screen
+	bedwars: BedwarsShopCategory // Set by classic and Lucky Bedwars only: clients draw a shop holding any as its icon tabs and tiles, others as tabs after them
+}>
+type SmpShopCategoryKind = "sell" | "market" | "collect" | "orders" | "myOrders"
+type LoadoutShopCategory = { slot: "gun" } | { slot: "perk"; tier: number; points: number; pointsCurrency: string }
+type BedwarsShopCategory = {
+	tab: BedwarsShopTab
+	/**
+	 * Quick Buy's, for a player who may edit it: the \`pin\` of each item they pinned, in their order, Reset's list and how
+	 * many they may pin
+	 */
+	quickBuy?: { pins: string[]; defaults: string[]; maxPins: number }
+	/**
+	 * The grid's tiles a row where classic's don't suit: \`columns\`, \`uprightColumns\` on an upright phone. Give every
+	 * Bedwars tab of the shop the same, so the panel keeps its width as tabs come and go
+	 */
+	grid?: { columns: number; uprightColumns: number }
+	/** Its tiles a table \`grid.columns\` wide: an upright phone draws it transposed, each of its rows a column */
+	transposeUpright?: true
+}
+type BedwarsShopTab = "quickBuy" | "blocks" | "combat" | "utility" | "upgrades" | "lucky" | "luckyUpgrades" | "luckyBlocks" | "recycle"
+type OtherEntitySetting = keyof OtherEntitySettings
+type EntityMeshScalingMap = {
+	[key in EntityNamedNode]?: number[]
+}
+type EntityNamedNode = PlayerMeshNamedNode
+type PlayerMeshNamedNode = (_TypeOf["playerMeshNamedNodes"])[number]
+type ColourOrGradient = string | LinearGradient
+type LinearGradient = Readonly<{
+	colours: readonly string[]
+	angle?: number
+}>
+type LobbyLeaderboardValues = Record<string, string | number | CustomTextStyling>
+type ChatTags = CustomTextStyling[]
+type NameTagInfo = {
+	// A CSS colour, or a linear gradient ({ colours: ["black", "purple"], angle?: 90 })
+	backgroundColor?: ColourOrGradient
+	content?: (CustomTextStyling[number] | RankInfo)[]
+	subtitle?: (CustomTextStyling[number] | RankInfo)[]
+	subtitleBackgroundColor?: ColourOrGradient
+	minLighting?: number
+	healthbar?: HealthbarInfo
+	border?: NameTagBorder
+}
+type RankInfo = {
+	// Font Awesome icon name, or hyperRankLogoIcon
+	icon: string
+	mainRGB: string
+	// Defaults to mainRGB
+	bracketRGB?: string
+	chatTag: {
+		str: string
+		// Defaults to mainRGB
+		strRGB?: string
+	}[]
+	// Defaults to none
+	nameTag: {
+		// Defaults to normal name colour (white)
+		iconRGB?: string
+		// Defaults to none
+		iconShadowRGB?: string
+	}
+	visible: boolean // If false, this rank will not be shown in the player list or in the chat
+}
+type HealthbarInfo = Readonly<{
+	// Controls when the healthbar is shown.
+	// "onDamage" (default) shows it for a few seconds after the entity takes damage.
+	display?: HealthbarDisplay
+	height?: FontSize
+	// Track colour behind the depleting bar. Undefined leaves the background transparent.
+	backgroundColour?: string
+	// Fill colour of the bar. Either a flat colour, or a gradient keyed on health fraction.
+	// Undefined uses the default green -> orange -> red depleting gradient.
+	foregroundColour?: string | readonly HealthbarColourGradient[]
+}>
+type NameTagBorder = Readonly<{
+	// A CSS colour, or a linear gradient across the frame; a glow glows in the gradient's first colour
+	colour: ColourOrGradient
+	// Visual preset:
+	// - "solid": a flat outline.
+	// - "glow": an outline with an outer glow - reads as powerful/elite, ideal for bosses.
+	// - "double": two concentric outlines for an ornate, high-stakes look.
+	style?: NameTagBorderStyle
+	width?: FontSize
+	applyTo?: NameTagBorderTarget
+}>
+type HealthbarDisplay = (_TypeOf["healthbarDisplays"])[number]
+type HealthbarColourGradient = Readonly<{ healthFraction: number; colour: string }>
+type NameTagBorderStyle = (_TypeOf["nameTagBorderStyles"])[number]
+type NameTagBorderTarget = (_TypeOf["nameTagBorderTargets"])[number]
+type MultilineTextBox = {
+	content: (CustomTextStyling[number] | RankInfo)[]
+	backgroundColor?: string
+	animateIn?: boolean
+	/** Overrides canSeeNametagsThroughWalls for this text: true draws it over blocks and entities, false lets them hide it. */
+	visibleThroughWalls?: boolean
+}
+type TempParticleSystemOpts = ParticleSystemOpts & {
+	dir1: number[]
+	dir2: number[]
+	pos1: number[]
+	pos2: number[]
+	manualEmitCount: number
+	hideDist: number
+}
+type ParticlePresetOpts = {
+	presetId: ParticlePresetId
+	pos1: number[]
+	pos2: number[]
+}
+type ParticleSystemOpts = {
+	texture: string
+	minLifeTime: number
+	maxLifeTime: number
+	minEmitPower: number
+	maxEmitPower: number
+	minSize: number
+	maxSize: number
+	gravity: number[]
+	velocityGradients: VelocityGradient[]
+	colorGradients: TimeColorGradient[] | RandomColorGradient[]
+	blendMode: ParticleSystemBlendMode
+}
+type VelocityGradient = {
+	timeFraction: number
+	factor: number
+	factor2: number
+}
+type TimeColorGradient = {
+	timeFraction: number
+	minColor: [number, number, number, number]
+	maxColor?: [number, number, number, number]
+}
+type RandomColorGradient = {
+	color: [number, number, number]
+}
+type ParticlePresetId = keyof _TypeOf["particlePresets"]
+type AnimationSchema = Readonly<{
+	animationDurationMs: number
+	loop?: LoopModeSchema
+	nodeAnimations?: NodeSkeletonAnimationSchema
+}>
+type BlockbenchAnimationSchema = Readonly<{
+	animation_length: number // The duration of the animation in seconds.
+	loop?: BlockbenchLoopModeSchema
+	bones?: BlockbenchBonesAnimationSchema
+}>
+type LoopModeSchema = boolean | "hold-on-last-frame"
+type AnimationTimelineSchema = readonly KeyframeSchema[]
+type KeyframeSchema = Readonly<{
+	timeFraction: number
+	rotation?: LerpPointSchema // Rotations are assumed to be in radians.
+	position?: LerpPointSchema // Position offsets in mesh-local units; (0, 0, 0) means the node's rest pose.
+	scale?: LerpPointSchema // Multipliers of the node's own scale, clamped to -16..16; (1, 1, 1) leaves it as it is.
+}>
+type LerpPointSchema =
+	| Point
+	| Readonly<{
+			lerpMode?: LerpModeSchema
+			point: Point
+	  }>
+	| Readonly<{
+			lerpMode?: LerpModeSchema
+			pre: Point // When lerping towards a point, we lerp towards its pre.
+			post: Point // When lerping away from a point, we lerp away from its post.
+	  }>
+type Point = Readonly<Vec3>
+type LerpModeSchema = "linear" | "catmull-rom-spline"
+type BlockbenchLoopModeSchema = boolean | "hold_on_last_frame"
+type BlockbenchAnimationTimelineSchema<P = Point> = P | Readonly<Record<TimestampString, BlockbenchAnimationFrameSchema<P>>>
+type TimestampString = string
+type BlockbenchAnimationFrameSchema<P = Point> =
+	| P
+	| Readonly<{
+			lerp_mode?: BlockbenchLerpModeSchema
+			pre?: P // When lerping towards a point, we lerp towards its pre.
+			post: P // When lerping away from a point, we lerp away from its post.
+	  }>
+type BlockbenchLerpModeSchema = "linear" | "catmullrom"
+type NodeSkeletonAnimationSchema = Readonly<Record<NodeName, NodeAnimationSchema>>
+type NodeName = string
+type NodeAnimationSchema = Readonly<{
+	timeline: AnimationTimelineSchema
+}>
+type BlockbenchBonesAnimationSchema = Readonly<Record<NodeName, BlockbenchBoneAnimationSchema>>
+type BlockbenchBoneAnimationSchema = Readonly<{
+	rotation?: BlockbenchAnimationTimelineSchema // Blockbench rotations are in degrees.
+	position?: BlockbenchAnimationTimelineSchema // Blockbench position offsets in mesh-local units; rest pose is (0, 0, 0).
+	// Multipliers of the node's own scale, clamped to -16..16; (1, 1, 1) leaves it as it is. A number scales every axis
+	// alike, as Blockbench writes a uniform scale.
+	scale?: BlockbenchAnimationTimelineSchema<Point | number>
+}>
+type MobId = LifeformId
+type MobDbId = string
+type BlockName = string
+type BlockId = number
+type WorldBlockChangedInfo = {
+	cause: WorldBlockChangedCause | null
+	/** Cause FluidFlow: the cell the fluid flows in from, so a claim can let its own water flow within it */
+	flowFrom?: readonly [number, number, number]
+	/** Cause StemFruit or Sapling: the stem or sapling growing the block, so a claim lets what grows inside it grow within it */
+	growFrom?: readonly [number, number, number]
+}
+type WorldBlockChangedCause = "Paintball" | "FloorCreator" | "Sapling" | "StemFruit" | "MeltingIce" | "Explosion" | "AutoShape" | "FluidFlow"
+type GameChunk = {
+	blockData: any
+	extraInfo: PersistedExtraInfo
+}
+type PersistedExtraInfo = {
+	specialBlocks: any[]
+	entities: any[]
+	// We allow games and plugins to store custom metadata in the chunk,
+	// but that metadata should be:
+	// - minimal, to avoid issues where the chunk is too large to store;
+	// - updated infrequently, to avoid excessive writes to the DB.
+	customMetadata: any
+}
+type StairsCorner = (_TypeOf["stairsCorners"])[number]
+type MobType = (_TypeOf["mobTypes"])[number]
+type ItemAttributes = {
+	customDisplayName?: string
+	customDescription?: string
+	/** Free-form data kept with the item. \`bar: { fraction, colour? }\` (0 to 1, hex colour) draws a bar under the item's slot. */
+	customAttributes?: Record<string, any>
+}
+type ItemDropOptions = Readonly<
+	Partial<{
+		doPhysics: boolean
+		size: number
+	}>
+>
+type AudioEntityOpts = {
+	soundName: string
+	// Base relative volume in [0, 1], before distance attenuation.
+	volume: number
+	// Inverse-distance reference distance in blocks; larger = gentler falloff.
+	refDistance: number
+	// Hard cutoff distance in blocks; beyond this the entity is silent.
+	maxHearDist: number
+	// Playback rate multiplier (1 = normal pitch/speed).
+	rate: number
+}
+type AnimParams = {
+	animTextures: string[]
+	animationInterval: number
+	/**
+	 * Whether each frame fades into the next (Minecraft's \`interpolate\`), rather than cutting to it: one in-between frame
+	 * per pair, at half the interval, for intervals of 200 ms or more. Default true.
+	 */
+	interpolateFrames?: boolean
+}
+type HarvestType = "granule" | "wood" | "rock" | "cuttable"
+type BlockMetadataModelType =
+	| "CentreCross"
+	| "SquareSided"
+	| "CustomPlanes"
+	| "CustomModel"
+	| "Slab"
+	| "Stairs"
+	| "door"
+	| "trapdoor"
+	| "rotatableOffset"
+	| "rotatable"
+	| "fence"
+	| "fenceGate"
+type SpecialToolDrop = { tool: ItemName | ItemName[]; drops: ItemName | BlockName }
+type RecursiveReadonly<T> = T extends Primitive
+	? T
+	: T extends (...args: never[]) => unknown
+		? T
+		: T extends readonly unknown[]
+			? number extends T["length"]
+				? ReadonlyArray<RecursiveReadonly<T[number]>> // T[]
+				: { readonly [K in keyof T]: RecursiveReadonly<T[K]> } // Tuple
+			: Readonly<{ [K in keyof T]: RecursiveReadonly<T[K]> }>
+type Primitive = string | number | boolean | bigint | symbol | undefined | null
+type SoundType = "stone" | "wood" | "gravel" | "grass" | "glass" | "sand" | "snow" | "cloth"
+type GunStatsOverride = Partial<Omit<GunMetadata, NonOverridableStats>>
+type GunMetadata = {
+	gunType: GunCategory // Used for sounds
+	scopeType: "none" | "sniper"
+	muzzleFlashOffsetFromGun: Vec3
+	muzzleFlashScale?: number
+	autoFireWithMouse: boolean
+	fireRate: number
+	fireRateWithHeldTouch?: number
+	/** How fast spread recovers and shot sounds are paced, in ms; unset, the fire interval */
+	cadenceMs?: number
+	/**
+	 * ms from equipping to the first shot. A game overriding fireRate, fireRateWithHeldTouch or cadenceMs without its own
+	 * equipDelay waits the fire interval less 0.9 of cadenceMs instead
+	 */
+	equipDelay?: number
+	burstCount?: number
+	burstDelay?: number
+	damage: number
+	shotPelletCount?: number
+	reloadTime?: number
+	clipSize: number
+	reloadBulletsIndividually?: boolean
+	bulletReloadTime?: number
+	cockTime?: number
+	tagSpeedMult: number
+	subsequentTagSpeedReductionScalar: number
+	inaccuracyStanding: number
+	inaccuracyFromShot: number
+	inaccuracyMovement: number
+	yVelocityInaccuracy: number
+	inaccuracyFromJump: number
+	altInaccuracyStanding: number
+	altInaccuracyFromShot: number
+	altInaccuracyMovement: number
+	recoveryRate: number
+
+	msPerRound?: number // computed from fireRate
+	msPerRoundTouchScreen?: number // computed from fireRateWithHeldTouch
+
+	altYVelocityInaccuracy?: number
+	altInaccuracyFromJump?: number
+
+	hasVerticalInaccuracy?: boolean
+
+	keepScopeOnShot?: boolean
+
+	aimZoomFactor?: number
+
+	// Kickback
+	kickbackDecreaseRate: number
+	minKickback?: number
+	maxKickback?: number
+	kickbackRate?: number
+}
+type NonOverridableStats =
+	// Precomputed values
+	| "msPerRound"
+	| "msPerRoundTouchScreen"
+
+	// These two don't even work lol
+	// TODO: Fix them
+	| "tagSpeedMult"
+	| "subsequentTagSpeedReductionScalar"
+type GunCategory = (_TypeOf["gunCategories"])[number]
+type WeaponComboInfo = Readonly<{
+	comboWindowMs: number
+	comboMultipliers: readonly number[]
+	backstabAngle?: number // If present, hitting an enemy from behind within this angle (radians) skip to end of combo
+}>
+type AnyMetadataItem = Partial<BlockMetadataItem & NonBlockMetadataItem>
+type CustomItemStat = (_TypeOf["customItemStats"])[number]
+type InvenItem = { name: string; amount: number | null; attributes: ItemAttributes; typeObj: any }
+type RecipesForItem = RecursiveReadonly<
+	{
+		requires: { items: ItemName[]; amt: number }[]
+		produces: number
+		station?: string | string[]
+		onCraftedAura?: number
+		isStarterRecipe?: boolean
+		attributes?: ItemAttributes
+	}[]
+>
+type EntityType = NetworkedEntityType | "Item" | null
+type NetworkedEntityType =
+	| LifeformType
+	| ThrowableItem
+	// A mesh entity's kind and options are in MeshEntitySchema's fields
+	| "Mesh"
+	| string
+	| "AudioEntity"
+type LifeformType = (_TypeOf["lifeformTypes"])[number]
+type ThrowableItem = string
+type MobHerdId = number
+type MobSpawnOpts<TMobType extends MobType> = Partial<{
+	mobHerdId: MobHerdId
+	spawnerId: PlayerId
+	mobDbId: MobDbId
+	name: string
+	playSoundOnSpawn: boolean
+	variation: MobVariation<TMobType>
+	physicsOpts: Partial<{
+		width: number
+		height: number
+		collidesEntities: boolean
+	}>
+}>
+type MobVariation<TMobType extends MobType> = (_TypeOf["mobVariations"])[TMobType][number]
+type MobSetting = (_TypeOf["mobSettings"])[number]
+type MobSettings<TMobType extends MobType> = {
+	variation: MobVariation<TMobType>
+	name: string
+	maxHealth: number
+	initialHealth: number
+	idleSound: string | null
+	attackSound: string | null
+	secondaryAttackSound: string | null
+	hurtSound: string | null
+	onDeathItemDrops: readonly MobItemDrop[]
+	onDeathParticleTexture: string
+	onDeathAura: number
+	baseWalkingSpeed: number
+	baseRunningSpeed: number
+	walkingSpeedMultiplier: number
+	runningSpeedMultiplier: number
+	jumpCount: number
+	baseJumpImpulseXZ: number
+	baseJumpImpulseY: number
+	jumpMultiplier: number
+	runAwayRadius: number
+	chaseRadius: number
+	territoryRadius: number
+	hostilityRadius: number
+	stoppingRadius: number
+	attackInterval: number
+	attackRadius: number
+	secondaryAttackRadius: number
+	attackDamage: number
+	secondaryAttackDamage: number
+	isReceivingDamageCooldownGlobal: boolean // When the mob is attacked, a short cooldown prevents further damage from the same attack type. If true, all attackers share that cooldown. If false, each attacker has their own.
+	knockbackReceivedMultiplier: number // Scales incoming knockback when the mob is hit: 0 = immune (no knockback), 1 = normal, 2 = double. Applied on top of any worn-armour/effect knockback resistance.
+	attackImpulse: number
+	secondaryAttackImpulse: number
+	rangedAttackInaccuracy: number // Total angular width of the random cone (in radians), 0 = perfectly accurate (laser-aim). Only affects throwable/projectile attacks
+	burstAttackInfo: MobBurstAttackInfo | null
+	secondaryBurstAttackInfo: MobBurstAttackInfo | null
+	heldItemName: ItemName | null
+	heldItemEnchantmentTier: EnchantmentTier | null
+	armour: MobArmour
+	attackItemName: ItemName | null
+	secondaryAttackItemName: ItemName | null
+	swingArmOnAttack: boolean
+	swingArmOnSecondaryAttack: boolean
+	attackEffectName: string | null
+	attackEffectDuration: number
+	warpTargetSpecialAttackInfo: MobWarpTargetSpecialAttackInfo | null
+	combatTetherInfo: MobCombatTetherCombatInfo | null
+	evadeInfo: MobEvadeInfo | null
+	chargeSpecialAttackInfo: MobChargeSpecialAttackInfo | null
+	tameInfo: Readonly<MobTameInfo> | null
+	onTamedHealthMultiplier: number
+	petInfo: Readonly<MobPetInfo> // Instance-specific information related to mob feeding
+	ownerDbId: PlayerDbId | null
+	minFollowingRadius: number
+	maxFollowingRadius: number
+	isRideable: boolean
+	healthRegen: MobHealthRegenSettings | null
+	ridingSpeedMult: number
+	bridgeInfo: MobBridgeInfo | null
+	// Impulse-driven movement (independent slide / jump / random-facing capabilities). \`walking*\` apply while
+	// moving at walking speed (idle wander + walkToPosition), \`running*\` at running speed (chase/flee/follow/
+	// runToPosition). Null = ordinary speed-driven movement.
+	walkingSlideInfo: MobSlideInfo | null
+	runningSlideInfo: MobSlideInfo | null
+	walkingJumpInfo: MobJumpInfo | null
+	runningJumpInfo: MobJumpInfo | null
+	walkingRandomFacingInfo: MobRandomFacingInfo | null
+	runningRandomFacingInfo: MobRandomFacingInfo | null
+	metaInfo: string
+}
+type MobItemDrop = Readonly<{
+	itemName: ItemName
+	probabilityOfDrop?: number
+
+	// If a mob drops an item, then we choose a random amount within these bounds.
+	dropMinAmount?: number
+	dropMaxAmount?: number
+
+	// If true, the item will "burst" out of the mob rather than just dropping.
+	applyBurstImpulseToDrop?: boolean
+}>
+type MobBurstAttackInfo = Readonly<{
+	burstAttackIntervals: readonly number[]
+}>
+type MobArmour = Partial<Readonly<Record<ArmourPart, MobArmourPiece>>>
+type MobWarpTargetSpecialAttackInfo = Readonly<{
+	cooldown: number
+	range: number
+	sound: string | null
+	delay: number
+	minDestinationRadius: number
+	maxDestinationRadius: number
+	swingArm: boolean
+	particleOpts: TempMobParticleOpts | null
+}>
+type MobCombatTetherCombatInfo = Readonly<{
+	range: number
+	particleOpts: MobParticleOpts
+}>
+type MobEvadeInfo = Readonly<{
+	probability: number
+	impulse: number
+	minAngle: number
+	maxAngle: number
+}>
+type MobChargeSpecialAttackInfo = Readonly<{
+	// Multiplier applied to the running speed during the straight dash. Defaults to 1.
+	chargeSpeedMult?: number
+	// Max heading error (radians) at which the mob is considered "facing" its target and may dash. Defaults to a small tolerance.
+	faceTolerance?: number
+	// Pose shown while dashing, reverted to the resting pose when the charge ends. Defaults to "zombie".
+	chargePose?: PlayerPose
+}>
+type MobTameInfo = {
+	tameItemName: ItemName | readonly ItemName[]
+	probabilityOfTame: number
+	isSaddleable?: boolean
+	saddleItemName?: ItemName
+	foodItemNames?: readonly ItemName[]
+	foodItemsWithEffects?: readonly Readonly<ItemNameWithEffects>[]
+	supportsFriendship?: boolean
+	likedFoods?: readonly ItemName[]
+	neutralFoods?: readonly ItemName[]
+	dislikedFoods?: readonly ItemName[]
+	guaranteedDrop?: ItemName
+	commonDrops?: ItemName[]
+	levelUpBonuses?: LevelUpBonuses
+}
+type MobPetInfo = {
+	friendshipPoints: number
+	lastFedAt: number
+	highestFriendshipLevelReached: MobFeedLevel
+	superlikedFood: ItemName | null
+	superlikedFoodKnown: boolean
+	bonusesGained: readonly MobLevelUpBonus[]
+}
+type MobHealthRegenSettings = Readonly<{
+	amount: number
+	interval: number
+	startAfter: number
+}>
+type MobBridgeInfo = Readonly<{
+	// The block to place.
+	blockToPlace: BlockName
+	// If true, only place while stood on solid ground (decorates the surface walked over); if false, place
+	// even while airborne (lets the mob bridge a gap beneath itself).
+	mustBeGrounded: boolean
+	// Only overwrite a cell currently holding one of these blocks, so real terrain is never destroyed.
+	// Omitted means \`["Air"]\` (fill empty space only); an empty array replaces nothing at all, not even
+	// air. A cell already holding \`blockToPlace\` is skipped (would be a no-op).
+	blocksToReplace?: readonly BlockName[]
+	// Vertical offset from the cell the mob occupies. Defaults to 0 (a surface trail); -1 places beneath the
+	// mob's feet (bridging). Non-negative offsets intersect the mob, so \`blockToPlace\` must be non-solid there.
+	yOffset?: number
+	// If a |Decaying variant exists for \`blockToPlace\`, use it to turn blocks into air after \`msToDecay\` ms.
+	msToDecay?: number
+}>
+type MobSlideInfo = Readonly<{
+	// Horizontal impulse at the start of a slide (initial speed = impulse / mass).
+	impulse: number
+	// Lowered friction the burst coasts on (below the mob's normal friction so it carries far), restored on end.
+	friction: number
+	// How long (ms) the low-friction coast lasts.
+	durationBounds: Bounds
+	// Rest (ms) after the coast ends before the next slide. Larger = fewer slides.
+	intervalBounds: Bounds
+}>
+type MobJumpInfo = Readonly<{
+	// Rest (ms) between hops (a hop only fires once grounded). Larger = fewer hops.
+	intervalBounds: Bounds
+}>
+type MobRandomFacingInfo = Readonly<{
+	// Weighted offsets to pick from (via getWeightedRandom); \`weight\`s are non-negative,
+	// and at least one must be greater than 0. E.g. \`[{ offset: Math.PI, weight: 2 },
+	// { offset: 0, weight: 1 }]\` faces backwards twice as often as forwards.
+	offsets: readonly Readonly<{ offset: number; weight: number }>[]
+	// Bounds (ms) between re-rolls.
+	intervalBounds: Bounds
+}>
+type ArmourPart = (_TypeOf["armourPieces"])[number]
+type MobArmourPiece = Readonly<{
+	itemName: ItemName
+	enchantmentTier?: EnchantmentTier
+}>
+type TempMobParticleOpts = Readonly<{
+	duration: number
+}> &
+	MobParticleOpts
+type MobParticleOpts = Readonly<Pick<MeshParticleSystemOpts, "texture" | "colorGradients">>
+type MeshParticleSystemOpts = ParticleSystemOpts &
+	CommonMeshEntityOpts & {
+		height: number
+		width: number
+		depth: number
+		emitRate: number
+		/** Include the followed lifeform's visual offset, including its vehicle seat. */
+		followTargetMeshOffset?: boolean
+		/** Ring emits radially from the perimeter; width/depth set its diameters, height its thickness. */
+		emitterShape?: "box" | "ring"
+		dir1?: number[]
+		dir2?: number[]
+	}
+type CommonMeshEntityOpts = {
+	hideDist?: number
+	meshOffset?: number[]
+	autoRotate?: boolean
+	lineToEId?: EntityId // EntityId to connect to using a line
+}
+type PlayerPose = (_TypeOf["playerPoses"])[number]
+type ItemNameWithEffects = { itemName: ItemName; effects: readonly Readonly<EffectOpts>[]; healAmt?: number }
+type LevelUpBonuses = RecursiveReadonly<Record<MobFeedLevelUpLevels, MobLevelUpBonus>>
+type EffectOpts = { name: PotionEffect; duration: number; level: number }
+type PotionEffect = (_TypeOf["potionEffects"])[number]
+type MobFeedLevelUpLevels = Exclude<MobFeedLevel, 0>
+type MobLevelUpBonus = (_TypeOf["mobLevelUpBonuses"])[number]
+type MobFeedLevel = InclusiveRange<_TypeOf["MAX_MOB_FEED_LEVEL"]>
+type InclusiveRange<N extends number, Arr extends number[] = []> = Arr["length"] extends N
+	? Arr[number] | Arr["length"]
+	: InclusiveRange<N, [...Arr, Arr["length"]]>
+type Bounds = Readonly<MutableBounds>
+type MutableBounds = {
+		min: number
+		max: number
+	}
+type MobAiState = (_TypeOf["mobAiStates"])[number]
+type MobAiStateParams<TState extends MobAiState> = MobWorldView[TState]
+type MobWorldView = {
+	// The mob is stood still, but it still has awareness of its environment.
+	// For example: if the mob is hostile, it will still chase and attack nearby players.
+	idle: null
+	// The mob is stood still, and it has no awareness of its environment.
+	// It will not even react if provoked.
+	disabled: null
+	// The mob is stood still (idle) and is about to turn.
+	idleBeforeTurning: null
+	// The mob has chosen a new direction at random and is turning to face it.
+	turning: null
+	// The mob is stood still (idle) and is about to walk.
+	idleBeforeWalking: null
+	// The mob is walking in the direction it is facing.
+	walking: null
+	// The mob is running away from the target lifeform.
+	runningAway: { targetId: LifeformId }
+	// The mob is chasing the target lifeform.
+	chasing: { targetId: LifeformId }
+	// A charge-attack mob is stood still, rotating at its \`turnRate\` until it faces the target,
+	// at which point it captures the target's current position and transitions to \`charging\`.
+	turningBeforeCharging: { targetId: LifeformId }
+	// A charge-attack mob is dashing straight at the position of the target captured when it
+	// entered the state, ignoring the target's live position mid-dash (so the charge is dodgeable).
+	charging: { targetId: LifeformId }
+	// The mob is following the target lifeform.
+	// It will stop if it is within the \`minFollowingDistance\` (mob setting) of the target,
+	// and teleport to the target if it is outside the \`maxFollowingDistance\` (mob setting) of the target.
+	following: { targetId: LifeformId }
+	// The mob is stood still looking at the target.
+	watching: { targetId: LifeformId }
+	// The mob is walking towards the position.
+	// It will stop if it is within the \`stoppingRadius\` (mob setting) of the position.
+	walkingToPosition: { pos: Pos }
+	// The mob is running towards the position.
+	// It will stop if it is within the \`stoppingRadius\` (mob setting) of the position.
+	runningToPosition: { pos: Pos }
+}
+type MobAiStateOptions = {
+	/**
+	 * Keep the mob in this state until you set another one: it never times out, ignores nearby players and doesn't
+	 * fight back when hit. It still leaves the state when the state ends itself, such as when its target leaves the
+	 * game or turns invisible, or when it is tamed. A charge can't be held: it lasts one leg as usual.
+	 */
+	hold?: boolean
+}
+type MeshEntityType = keyof MeshEntityOpts
+type MeshEntityOpts = {
+	Box: CommonMeshEntityOpts & {
+		width: number
+		height: number
+		depth: number
+		diffuseColor?: number[]
+		emissiveColor?: number[]
+		backFaceCulling?: boolean // Default true
+		texture?: string // Can be a blockname. Wraps every one block
+		faceUV?: number[][]
+		animateTexture?: boolean // If true, \`texture\` must be an animated block name (e.g. "Lava", "Red Portal") and the Box cycles through its frames.
+	}
+	BloxdBlock: CommonMeshEntityOpts & {
+		blockName: BlockNameOrId
+		size: number | [number, number, number]
+		/** Enchantment sheen, drawn only when attached to an entity node, as a worn glider is. */
+		enchantmentTier?: EnchantmentTier
+	}
+	Person: CommonMeshEntityOpts & {
+		size?: number
+		textures?: Partial<Cosmetics>
+		pose?: PlayerPose
+	}
+	Leaderboard: LeaderboardMeshOpts
+	ParticleEmitter: MeshParticleSystemOpts
+}
+type MeshEntityPhysicsOpts = {
+	doPhysics: boolean
+	onCollideTerrain?: () => void // Unsupported for custom code
+	collidesEntities?: boolean
+	collideBits?: number // bitmask category of this entity
+	collideMask?: number // bitmask category of entities this entity collides with
+	heightExpandAmt?: number // expand hitbox height by this amount
+	widthExpandAmt?: number // expand hitbox width by this amount
+}
+type BlockNameOrId = BlockName | BlockId
+type Cosmetics = Record<CosmeticType, CosmeticName>
+type LeaderboardMeshOpts = CommonMeshEntityOpts & {
+	leaderboard: string
+	/** Which board it ranks. Defaults to allTime. */
+	window?: LeaderboardWindow
+	title?: string
+	scoreLabel?: string
+	/** Uniform scale of the 2.5 by 3.75 block board. Defaults to 1. */
+	size?: number
+	/** Absolute width in blocks, overriding the width derived from size. */
+	width?: number
+	/** Absolute height in blocks, overriding the height derived from size. */
+	height?: number
+}
+type CosmeticType = (_TypeOf["cosmeticTypes"])[number]
+type CosmeticName = string
+type LeaderboardWindow = (_TypeOf["allLeaderboardWindows"])[number]
+type QTEType = keyof QTEDefinitions
+type QTEClientParameters<T extends QTEType = QTEType> = {
+	type: T
+	parameters: QTEParametersForType<T>
+}
+type QTEParametersForType<T extends QTEType> = QTEDefinitions[T]["params"]
+interface QTEDefinitions {
+	progressBar: { params: ProgressBarQteParams; state: ProgressBarQteState }
+	timedClick: { params: TimedClickQteParams; state: TimedClickQteState }
+	gravityBar: { params: GravityBarQteParams; state: GravityBarQteState }
+	precisionBar: { params: PrecisionBarQteParams; state: PrecisionBarQteState }
+	rhythmClick: { params: RhythmClickQteParams; state: RhythmClickQteState }
+}
+type ProgressBarQteParams = Readonly<{
+	/** Starting progress value (0-100) @default 30 */
+	progressStartValue?: number
+	/** How much progress drains each tick while the player isn't clicking @default 0.075 */
+	progressDecreasePerTick: number
+	/** How much progress is gained per click @default 5 */
+	progressPerClick: number
+	/** If true, the QTE fails when progress reaches 0; otherwise progress clamps at 0 @default false */
+	canFail: boolean
+	/** Rich text shown as the QTE prompt @default [{ str: "Click repeatedly to complete!" }] */
+	description: CustomTextStyling
+	/** Icon displayed on the click target @default "fa-solid fa-computer-mouse" */
+	clickIcon: string
+	/** Scale multiplier for the click icon (must be > 0) @default 1 @sensibleDefault 3 */
+	scale?: number
+	/** Rotation in degrees for the click icon (must be ≥ 0) @default 15 */
+	rotation?: number
+}>
+type ProgressBarQteState = {
+	progress: number
+	clickCount: number
+}
+type TimedClickQteParams = Readonly<{
+	/** Duration in milliseconds the player has to click @default 3000 */
+	timeWindow: number
+	/** Icon displayed on the click target @default "fa-solid fa-computer-mouse" */
+	icon: string
+	/** Rich text shown as the QTE prompt @default [{ str: "Click to complete the QTE!" }] */
+	label: CustomTextStyling
+	/** Whether to display a countdown timer @default true */
+	showTimer: boolean
+	/** Scale multiplier for the icon (must be > 0) @default 1 @sensibleDefault 3 */
+	scale?: number
+	/** Rotation in degrees for the icon (must be ≥ 0) @default 15 */
+	rotation?: number
+	/** If true, the icon pulses with a breathing animation anchored to the centre @default false */
+	breatheCenter?: boolean
+}>
+type TimedClickQteState = {
+	timeRemaining: number
+	timeWindow: number
+}
+type GravityBarQteParams = Readonly<{
+	/** Starting progress value (0-100) @default 30 */
+	progressStartValue?: number
+	/** Size of the player's catch zone as a fraction of the bar (must be > 0, 0-1) @default 0.25 */
+	catchZoneSize: number
+	/** Speed at which the mover travels along the bar (must be > 0) @default 3 */
+	moverSpeed: number
+	/** How erratically the mover changes direction (higher = more unpredictable) @default 0.8 */
+	moverErraticness: number
+	/** Downward pull on the catch zone when the player isn't holding click @default 1 */
+	gravity: number
+	/** Upward force on the catch zone while the player holds click @default 1.5 */
+	riseSpeed: number
+	/** Progress gained per second while the mover is inside the catch zone @default 8 */
+	progressGainPerSecond: number
+	/** Progress lost per second while the mover is outside the catch zone @default 4 */
+	progressDrainPerSecond: number
+	/** If true, the QTE fails when progress reaches 0; otherwise progress clamps at 0 @default false */
+	canFail: boolean
+	/** Rich text shown as the QTE prompt @default [{ str: "Hold to catch!" }] */
+	description: CustomTextStyling
+	/** Icon displayed on the mover @default "Moonfish" */
+	icon?: string
+}>
+type GravityBarQteState = {
+	catchZonePosition: number
+	catchZoneSize: number
+	moverPosition: number
+	progress: number
+	isCatching: boolean
+}
+type PrecisionBarQteParams = Readonly<{
+	/** Speed of the marker in full bar-widths per second (must be > 0, e.g. 1.0 = one full sweep per second) @default 0.5 */
+	speed: number
+	/** Fraction of the bar that counts as the success zone, centred in the middle (must be > 0, 0-1, e.g. 0.15 = 15%) @default 0.15 */
+	successZoneSize: number
+	/** Rich text shown as the QTE prompt @default [{ str: "Click when the marker is within the green zone." }] */
+	label: CustomTextStyling
+	/** Icon displayed on the marker @default "" */
+	icon?: string
+	/** Scale multiplier for the icon (must be > 0) @default 1 */
+	scale?: number
+	/** Rotation in degrees for the icon (must be ≥ 0) @default 0 */
+	rotation?: number
+}>
+type PrecisionBarQteState = {
+	/** Marker position as 0–1 where 0.5 is the centre */
+	markerPosition: number
+}
+type RhythmClickQteParams = Readonly<{
+	/** Number of successful clicks needed to complete the QTE (must be a positive integer) @default 5 */
+	requiredSuccesses: number
+	/** Duration in milliseconds for the outer circle to shrink from max size to centre (must be > 0) @default 1200 */
+	shrinkDurationMs: number
+	/** Fraction of the inner circle radius that counts as a successful overlap (must be > 0, 0-1, e.g. 0.15 = ±15%) @default 0.15 */
+	toleranceFraction: number
+	/** Max misses allowed before failing. If omitted, unlimited misses are permitted (must be a non-negative integer) @default 3 */
+	maxMisses?: number
+	/** Rich text shown as the QTE prompt @default [{ str: "Click when the circles align!" }] */
+	label: CustomTextStyling
+	/** Icon displayed in the centre of the circles @default "" */
+	icon?: string
+}>
+type RhythmClickQteState = {
+	/** Current outer circle radius as a fraction of the max radius (1 = fully expanded, 0 = at centre) */
+	outerCircleProgress: number
+	/** Number of successful clicks so far */
+	successes: number
+	/** Number of required successes to complete */
+	requiredSuccesses: number
+	/** Number of misses so far */
+	misses: number
+	/** Result of the most recent click: null if no click yet, true if hit, false if miss */
+	lastClickResult: boolean | null
+}
+type QTERequestId = number
+type UiRequestId = number
+type IngameIconName = (_TypeOf["ingameIconNames"])[number]
+type InbuiltEffectInfo = { inbuiltLevel: number; initiatorId?: PlayerId }
+type PlayerPhysicsState<TPhysicsType extends PhysicsType> = Readonly<{ type: TPhysicsType; tier: PhysicsTier<TPhysicsType> }>
+type PhysicsTier<TPhysicsType extends PhysicsType> = PhysicsTiers[TPhysicsType] | null
+type PhysicsTiers = {
+	[0]: null
+	[1]: BoatTier
+	[2]: GliderTier
+	[3]: BalloonTier
+	[4]: SleepingTier
+	[5]: null
+	[6]: CarTier
+	[7]: null
+}
+type VehicleSeat = Readonly<{
+	role: "driver" | "passenger"
+	localOffset: Pos
+}>
+type SettableVehicleSetting = VehicleSetting | BlockVehicleSetting
+type SettableVehicleSettingValue<TSetting extends SettableVehicleSetting> = TSetting extends VehicleSetting
+	? VehicleSettingValue<TSetting>
+	: BlockVehicleSettingValue<TSetting>
+type VehicleSetting = Exclude<keyof ResolvedPhysicsSettings<PhysicsType>, ByBlockRecordKey | "upwardImpulseOnUse">
+type BlockVehicleSetting = string
+type ResolvedPhysicsSettings<TPhysicsType extends PhysicsType> = DefaultPhysicsTypeSettings & AllPhysicsSettings[TPhysicsType]
+type ByBlockRecordKey = string
+type DefaultPhysicsTypeSettings = Readonly<{
+	/** How heavy it is. Heavier things resist being pushed around, and sink rather than float. */
+	mass: number
+	/** How much water and lava slow it down. \`-1\` uses the world's normal drag. */
+	fluidDrag: number
+	/** \`fluidDrag\` for sideways movement only. \`-1\` falls back to \`fluidDrag\`. */
+	fluidDragHorizontal: number
+	/** \`fluidDrag\` for up-and-down movement only. \`-1\` falls back to \`fluidDrag\`. */
+	fluidDragVertical: number
+	/** How hard gravity pulls it down, compared to a normal player. \`0\` = it never falls. */
+	gravityMultiplier: number
+	/** How wide it is, in blocks. */
+	width: number
+	/** How tall it is, in blocks. */
+	height: number
+	/** Whether the rider is allowed to sprint. */
+	canRun: boolean
+	/**
+	 * How hard the rider pushes off the ground when jumping, compared to a normal jump. \`0\` = cannot jump.
+	 * Multiplies the \`jumpAmount\` client option rather than replacing it, and heavier types need a bigger
+	 * value to reach the same height.
+	 */
+	jumpMultiplier: number
+	/** An upward shove the moment the rider uses the vehicle, like a balloon lifting off. \`0\` = none. */
+	upwardImpulseOnUse: number
+	/** Whether it climbs one-block steps by itself, rather than the rider jumping them. */
+	canAutoStep: boolean
+	/** Overrides \`canAutoStep\` for particular blocks, by block name. Unlisted blocks use \`canAutoStep\`. */
+	canAutoStepByBlock: Readonly<Record<BlockName, boolean>>
+	/**
+	 * Where the rider sits, as \`[x, y, z]\` blocks from the middle of the vehicle. A rideable mob defaults
+	 * to its own ride height rather than to this type's value.
+	 */
+	riderOffset: Pos
+	/** How the rider's body is posed while riding. */
+	pose: PlayerPose
+	/**
+	 * A badge shown to the rider for as long as they ride. \`null\` = none. \`icon\` is an ingame icon or an
+	 * item name. \`name\` must be one that a physics type already uses, such as \`"Driving"\` or \`"Boating"\`,
+	 * because only those are cleared again when the rider gets off.
+	 */
+	effect: { name: string; icon: string; duration?: number } | null
+	/** How quickly it slows to a stop once the rider stops steering. Bigger = stops sooner. */
+	standingFriction: number
+	/** Its top speed, as a multiplier on normal walking speed. \`0\` = it cannot move. */
+	speedMultiplier: number
+	/** An extra speed multiplier used while on solid ground. */
+	landSpeedMultiplier: number
+	/** An extra speed multiplier used while in water or lava. */
+	fluidSpeedMultiplier: number
+	/** An extra speed multiplier used while in the air. */
+	airSpeedMultiplier: number
+	/**
+	 * Extra speed multipliers for the block underfoot, by block name. Solid ground only, and stacks with
+	 * \`speedMultiplier\` and the land/fluid/air multiplier. When several listed blocks are underfoot, the
+	 * value furthest from \`1\` wins.
+	 */
+	speedMultiplierByBlock: Readonly<Record<BlockName, number>>
+	/** Caps how hard it is pushed while far below the speed it is aiming for, so it takes longer to get going. \`0\` = no cap. */
+	maxPushDistance: number
+	/** How hard steering pushes it. Bigger = it speeds up and changes direction more sharply. */
+	movementForceMultiplier: number
+	/** Turns off the usual steering-driven movement, as for a sleeping player. */
+	disableBaseMovement: boolean
+	/** Whether footstep sounds are silenced. */
+	disableFootstepSounds: boolean
+	/**
+	 * How bouncy walls are: \`0\` stops dead, \`1\` keeps all its speed. Stacks with the \`bounciness\` client
+	 * option. Rebounds have a floor speed, so slow bumps come back faster than they arrived.
+	 */
+	horizontalBounciness: number
+	/**
+	 * How bouncy the floor is: \`0\` lands flat, \`1\` bounces back as fast as it fell. Stacks with the
+	 * \`bounciness\` client option, and has the same rebound floor as \`horizontalBounciness\`.
+	 */
+	verticalBounciness: number
+	/** How fast it must hit a wall, in blocks per second, before \`horizontalBounciness\` applies. \`0\` = any contact. */
+	minHorizontalSpeedToBounce: number
+	/**
+	 * How fast it must be falling, in blocks per second, before \`verticalBounciness\` applies. \`0\` bounces
+	 * off any contact, leaving a bouncy vehicle jiggling in place.
+	 */
+	minVerticalSpeedToBounce: number
+	/** Shakes the camera when it hits a wall hard enough; it need not bounce. \`null\` = no shake. See \`ImpactCameraShakeOpts\`. */
+	horizontalImpactCameraShake: ImpactCameraShakeOpts | null
+	/** Shakes the camera when it hits a floor or ceiling hard enough; it need not bounce. \`null\` = no shake. See \`ImpactCameraShakeOpts\`. */
+	verticalImpactCameraShake: ImpactCameraShakeOpts | null
+	/**
+	 * Makes it steer like a car: left and right turn it rather than sliding it sideways. \`null\` moves
+	 * freely in any direction, like a walking player. See \`SteeringOpts\`.
+	 */
+	steering: SteeringOpts | null
+	/** Locks the direction it faces, in radians, ignoring the camera. \`null\` = it faces wherever the camera or steering points. */
+	fixedHeading: number | null
+	/** Makes it skip across water like a stone once it is fast enough. \`null\` = it floats normally. See \`FluidSkipOpts\`. */
+	fluidSkip: FluidSkipOpts | null
+	/**
+	 * Lets it fly once mid-air and descending. Supported movement types: \`GLIDING\` and \`FLOATING\`.
+	 * \`null\` = it cannot fly. See \`AirborneModeOpts\`.
+	 */
+	airborneMode: AirborneModeOpts | null
+	/** How it moves while flying. \`null\` = it steers the same way it does on the ground. See \`AirborneMovementOpts\`. */
+	airborneMovement: AirborneMovementOpts | null
+	/**
+	 * Caps how fast it falls while flying. Only used when \`airborneMovement\` is \`"heading"\`.
+	 * \`null\` = it falls at full speed. See \`FallSpeedLimitOpts\`.
+	 */
+	airborneFallSpeedLimit: FallSpeedLimitOpts | null
+}>
+type AllPhysicsSettings = {
+	[0]: {}
+	[1]: {}
+	[2]: {}
+	[3]: {}
+	[4]: {}
+	[5]: {}
+	[6]: {}
+	[7]: {}
+}
+type ImpactCameraShakeOpts = Readonly<{
+	/** The crash speed, in blocks per second, needed to shake at all, so small bumps are ignored. */
+	minSpeed: number
+	/** How much shake each extra block per second adds. Shake runs from \`0\` (still) to \`1\` (violent). */
+	intensityPerSpeed: number
+	/** The most shake one crash can cause. */
+	maxIntensity: number
+	/** How long the shake lasts, in milliseconds. */
+	durationMs: number
+}>
+type SteeringOpts = Readonly<{
+	/** How fast it turns, in radians per second. Bigger = snappier steering and tighter corners. */
+	turnRate: number
+	/** How much speed a hard corner costs, from \`0\` (none) to \`1\` (all of it). */
+	corneringSpeedDamping: number
+	/**
+	 * How much it grips the ground. \`0\` slides sideways like a hovercraft on ice; bigger values make it
+	 * follow its nose round corners. Solid ground only, unless \`gripInFluid\` is on.
+	 */
+	gripStrength: number
+	/** Whether it also grips while floating in water, so a boat can corner like a kart. */
+	gripInFluid: boolean
+}>
+type FluidSkipOpts = Readonly<{
+	/** How fast it must be going, in blocks per second, to start skipping. */
+	minSpeed: number
+	/** How much of its speed above \`minSpeed\` becomes upward launch speed. Bigger = higher skips. */
+	launchSpeedFraction: number
+	/** How snappily it leaves the water. Bigger = a sharp pop; smaller = a slow heave. */
+	launchApproachRate: number
+}>
+type AirborneModeOpts = Readonly<{
+	/** Which movement type to switch to: \`GLIDING\` for gliders, \`FLOATING\` for balloons. */
+	activeMovementType: MovementType
+	/** How long the flying lasts, in milliseconds, before it drops the rider. \`null\` = no limit. */
+	durationMs: number | null
+	/** Whether the flying ending also throws the rider off, as a popping balloon does. */
+	exitsVehicleOnEnd: boolean
+}>
+type AirborneMovementOpts = HeadingAirborneMovement | CameraDirectionAirborneMovement
+type FallSpeedLimitOpts = Readonly<{
+	/** The fastest it may fall, in blocks per second. */
+	maxFallSpeed: number
+	/** Roughly how long, in seconds, it takes to slow back to the limit. Smaller = a firmer catch. */
+	slowDownSeconds: number
+	/** Whether to also cancel gravity while holding it back, so the limit is not slowly overpowered. */
+	compensateGravity: boolean
+}>
+type HeadingAirborneMovement = Readonly<{ model: "heading" }>
+type CameraDirectionAirborneMovement = Readonly<{
+	model: "cameraDirection"
+	/** The fastest it can fly. Better gliders get a bigger value, and dive and climb more sharply. */
+	maxSpeed: number
+	/** The slowest it can fly. It never stalls below this, however steeply it climbs. */
+	minSpeed: number
+	/** How much looking up or down changes its speed. Bigger = dives gain speed quickly. */
+	pitchAcceleration: number
+	/** How much drag slows it each tick. \`0\` = none. */
+	friction: number
+	/** How many ticks an outside shove - a fuel boost, or knockback - keeps its momentum before flight takes over again. */
+	impulseDecayTicks: number
+	/** How strongly it is nudged forwards, then gently downwards, so a level glider sinks slowly. */
+	biasMagnitude: number
+	/** How much leftover speed from a shove is shed each tick. */
+	excessVelocityBleedPerTick: number
+}>
+type PerBlockVehicleSetting = (_TypeOf["perBlockVehicleSettings"])[number]
+type VehicleSettingValue<TVehicleSetting extends StoredVehicleSetting> = ResolvedPhysicsSettings<PhysicsType>[TVehicleSetting]
+type BlockVehicleSettingValue<TSetting extends string> = {
+	[TPerBlockSetting in PerBlockVehicleSetting]: TSetting extends string
+		? PerBlockVehicleSettingValue<TPerBlockSetting>
+		: never
+}[PerBlockVehicleSetting]
+type PerBlockVehicleSettingValue<TSetting extends PerBlockVehicleSetting> = VehicleSettingValue<string>[BlockName]
+type MeshEntityVehicleType = (_TypeOf["meshEntityVehiclesTypes"])[number]
+type VehicleSpawnOpts = Partial<{
+	spawnerId: PlayerId
+}>
+type AngleDir = {
+	theta: number
+	phi: number
+}
+type BlockRaycastResult = {
+	blockID: BlockId // The block ID of the block that was hit
+	position: Pos // The position of the block that was hit
+	normal: Pos // The normal of the face that was hit
+	adjacent: Pos // The position of the block adjacent to the hit face
+} | null
+type MeshParticleSystemUpdates = Record<EntityId, Record<NodeName, MeshParticleSystemUpdate>>
+type MeshParticleSystemUpdate = {
+	particleSystemDir1?: number[]
+	particleSystemDir2?: number[]
+	particleSystemMinSize?: number
+	particleSystemMaxSize?: number
+	particleSystemPlayingState?: boolean
+	particleSystemColorGradients?: TimeColorGradient[]
+}
+type UgcCurrencyInfo = {
+	amount: number
+	icon: string
+	iconColour?: string
+	persistent?: boolean
+	hidden?: boolean
+	subtext?: string | CustomTextStyling
+}
+type UserCallbacks = "tick" | "onClose" | "onPlayerJoin" | "onPlayerLeave" | "onPlayerJump" | "onRespawnRequest" | "playerCommand" | "onPlayerChat" | "onPlayerAttemptChangeBlock" | "onPlayerChangeBlock" | "onBlockStand" | "onBlockStandStart" | "onBlockStandStop" | "onPlayerAttemptCraft" | "onPlayerCraft" | "onPlayerAttemptOpenChest" | "onPlayerOpenedChest" | "onPlayerMoveItemOutOfInventory" | "onPlayerDropItem" | "onPlayerPickedUpItem" | "onPlayerSelectInventorySlot" | "onPlayerAttack" | "onPlayerDamagingOtherPlayer" | "onPlayerDamagingMob" | "onMobDamagingPlayer" | "onMobDamagingOtherMob" | "onAttemptKillPlayer" | "onPlayerKilledOtherPlayer" | "onMobKilledPlayer" | "onPlayerKilledMob" | "onMobKilledOtherMob" | "onPlayerPotionEffect" | "onPlayerReceivingKnockback" | "onPlayerDamagingMeshEntity" | "onPlayerBreakMeshEntity" | "onPlayerUsedThrowable" | "onPlayerThrowableHitTerrain" | "onTouchscreenActionButton" | "onPlayerMoveInvenItem" | "onPlayerMoveItemIntoIdxs" | "onPlayerSwapInvenSlots" | "onPlayerMoveInvenItemWithAmt" | "onPlayerAttemptAltAction" | "onPlayerAltAction" | "onPlayerClick" | "onPlayerClickUp" | "onClientOptionUpdated" | "onMobSettingUpdated" | "onInventoryUpdated" | "onChestUpdated" | "onWorldAttemptChangeBlock" | "onWorldChangeBlock" | "onCreateBloxdMeshEntity" | "onEntityCollision" | "onPlayerAttemptSpawnMob" | "onWorldAttemptSpawnMob" | "onPlayerSpawnMob" | "onWorldSpawnMob" | "onWorldAttemptDespawnMob" | "onMobDespawned" | "onPlayerAttemptSpawnVehicle" | "onWorldAttemptSpawnVehicle" | "onPlayerSpawnVehicle" | "onWorldSpawnVehicle" | "onVehicleDespawned" | "onEntityDeleted" | "onChunkLoaded" | "onPlayerRequestChunk" | "onItemDropCreated" | "onPlayerStartChargingItem" | "onPlayerFinishChargingItem" | "onPlayerAttemptFish" | "onPlayerSucceededFishCatch" | "onPlayerFailedFishCatch" | "onPlayerFinishQTE" | "onPlayerToggledShopMenu" | "onPlayerBoughtShopItem" | "onPlayerPlayedEmote" | "onPlayerEnteredVehicle" | "onPlayerExitedVehicle" | "onPlayerPressedButton" | "onPlayerReleasedButton" | "onUiRequestResponded" | "onPlayerProductPurchased" | "onPlayerMembershipChanged" | "onPurchasePromptClosed" | "doPeriodicSave"
+type WorldGamemode = (_TypeOf["worldGamemodes"])[number]
+type QueuedCommandId = string
+type QueuedStatusString = (_TypeOf["QUEUED_COMMAND_STATUS_STRINGS"])[keyof _TypeOf["QUEUED_COMMAND_STATUS_STRINGS"]]
+type UiRequestClientParameters = {
+	type: "standard" | "rewardedAd"
+	title: string | CustomTextStyling
+	icons?: string[]
+	acceptText?: string | CustomTextStyling
+	denyText?: string | CustomTextStyling
+	successText?: string | CustomTextStyling
+	autoDismissAfterMs?: number
+}
+type CreatorProductInfo = Readonly<{ name: string; description: string; icon: string; priceSuperGems: number; isOnSale: boolean }>
+type CreatorMembershipInfo = Readonly<{ name: string; description: string; icon: string; priceMemberCores: number; isOnSale: boolean }>
+type MultiBlockInfo = {
+	positions: { block: string; id: number; x: number; y: number; z: number }[]
+}
+type DamageInfo = Readonly<{
+	cause: DamageCause | null
+}>
+type BoughtShopItem = Omit<ShopItem, "boughtCallback" | "schematicId" | "isRewardedAd">
+type CreatorPurchasePromptOutcome = "purchased" | "declined" | "failed" | "unavailable" | "left"
+type OnPlayerChatObjectResponse = Record<PlayerId, false | ChatMessageObject>
+type ChatMessageObject = {
+	prefixContent?: ChatTags
+	chatContent?: CustomTextStyling
+}
+type FishingAttemptOptions = {
+	/** Item selected for this attempt's reward. Defaults to an engine-selected fish. */
+	caughtItemName?: ItemName
+	/** Delay after entering water, in milliseconds. Defaults to the rod's metadata config. */
+	biteDelayMs?: number
+	/** Defaults to a timed-click QTE with a nine-second window. */
+	qte?: { [T in QTEType]: QTEClientParameters<T> }[QTEType]
+}
+interface _TypeOf {
+	lifeformBodyParts: readonly ["Torso", "Head", "ArmRight", "ArmLeft", "LegLeft", "LegRight"]
+	damageCauses: readonly ["Melee", "Projectile", "Gun", "Explosion", "Spikes", "Fall", "Stomp", "Thorns", "Effect"]
+	enchantmentTiers: readonly ["Tier 1", "Tier 2", "Tier 3", "Tier 4", "Tier 5"]
+	ranks: readonly ["developer", "admin", "super", "hyper", "youtuber", "creatorLevel1", "creatorLevel2", "creatorLevel3"]
+	noaActions: readonly ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenSettingsPage", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo"]
+	SPEECH_VOICE_PRESETS: { readonly soft: { readonly waveform: "sine"; readonly pitchHz: 300; readonly glideSemitones: -0.5; readonly durationMs: 80; readonly attackMs: 6; readonly releaseMs: 18; readonly lowpassHz: any; readonly volume: 0.6; readonly intonation: { readonly variationSemitones: 1.2; readonly declineSemitones: 1.5; readonly questionRiseSemitones: 3.5; readonly exclaimLiftSemitones: 1.5; }; readonly syllableMs: 60; }; readonly regular: { readonly waveform: "triangle"; readonly pitchHz: 195; readonly glideSemitones: -0.6; readonly durationMs: 70; readonly attackMs: 2; readonly releaseMs: 12; readonly lowpassHz: any; readonly volume: 1; readonly intonation: { readonly variationSemitones: 1.5; readonly declineSemitones: 2; readonly questionRiseSemitones: 4; readonly exclaimLiftSemitones: 2; }; readonly syllableMs: 52; }; readonly dark: { readonly waveform: "sawtooth"; readonly pitchHz: 80; readonly glideSemitones: -0.6; readonly durationMs: 85; readonly attackMs: 6; readonly releaseMs: 16; readonly lowpassHz: 420; readonly volume: 1.05; readonly intonation: { readonly variationSemitones: 1; readonly declineSemitones: 3.5; readonly questionRiseSemitones: 2.5; readonly exclaimLiftSemitones: 1; }; readonly syllableMs: 64; }; readonly "high-pitched": { readonly waveform: "triangle"; readonly pitchHz: 300; readonly glideSemitones: -0.8; readonly durationMs: 55; readonly attackMs: 2; readonly releaseMs: 10; readonly lowpassHz: any; readonly volume: 0.8; readonly intonation: { readonly variationSemitones: 2.2; readonly declineSemitones: 2; readonly questionRiseSemitones: 5; readonly exclaimLiftSemitones: 3; }; readonly syllableMs: 44; }; readonly gruff: { readonly waveform: "sawtooth"; readonly pitchHz: 105; readonly glideSemitones: -0.8; readonly durationMs: 75; readonly attackMs: 4; readonly releaseMs: 14; readonly lowpassHz: 900; readonly volume: 0.85; readonly intonation: { readonly variationSemitones: 1.2; readonly declineSemitones: 3; readonly questionRiseSemitones: 3; readonly exclaimLiftSemitones: 2; }; readonly syllableMs: 58; }; readonly lively: { readonly waveform: "square"; readonly pitchHz: 230; readonly glideSemitones: 0.6; readonly durationMs: 55; readonly attackMs: 2; readonly releaseMs: 10; readonly lowpassHz: 2400; readonly volume: 0.5; readonly intonation: { readonly variationSemitones: 2.6; readonly declineSemitones: 1.5; readonly questionRiseSemitones: 5; readonly exclaimLiftSemitones: 3.5; }; readonly syllableMs: 44; }; readonly posh: { readonly waveform: "triangle"; readonly pitchHz: 175; readonly glideSemitones: 1.2; readonly durationMs: 90; readonly attackMs: 6; readonly releaseMs: 20; readonly lowpassHz: 2000; readonly volume: 1; readonly intonation: { readonly variationSemitones: 2; readonly declineSemitones: 4; readonly questionRiseSemitones: 5; readonly exclaimLiftSemitones: 2.5; }; readonly syllableMs: 60; }; readonly mechanical: { readonly waveform: "square"; readonly pitchHz: 140; readonly glideSemitones: 0; readonly durationMs: 60; readonly attackMs: 0; readonly releaseMs: 4; readonly lowpassHz: 1400; readonly volume: 0.55; readonly intonation: { readonly variationSemitones: 0; readonly declineSemitones: 0; readonly questionRiseSemitones: 0; readonly exclaimLiftSemitones: 0; }; readonly syllableMs: 62; }; }
+	SPEECH_SYNTH_WAVEFORMS: readonly ["sine", "triangle", "square", "sawtooth"]
+	CAMERA_EASING_NAMES: readonly ["linear", "easeIn", "easeOut", "easeInOut"]
+	CAMERA_PLAYER_FACINGS: readonly ["movement", "camera", "cursor"]
+	CAMERA_FOLLOW_ANCHORS: readonly ["feet", "eye"]
+	CAMERA_OFFSET_SPACES: readonly ["world", "target"]
+	bedwarsBoardStats: readonly ["damage", "protection", "generator"]
+	shopItemBadgeTypes: readonly ["new", "lucky"]
+	playerMeshNamedNodes: readonly ["TorsoNode", "HeadMesh", "ArmRightMesh", "ArmLeftMesh", "LegLeftMesh", "LegRightMesh"]
+	healthbarDisplays: readonly ["always", "never", "onDamage"]
+	nameTagBorderStyles: readonly ["solid", "glow", "double"]
+	nameTagBorderTargets: readonly ["both", "nametag", "healthbar"]
+	particlePresets: { readonly damageInner: unknown; readonly damageOuter: unknown; readonly bouncinessInner: unknown; readonly bouncinessOuter: unknown; readonly healthRegenInner: unknown; readonly healthRegenOuter: unknown; readonly speedInner: unknown; readonly speedOuter: unknown; readonly damageReductionInner: unknown; readonly damageReductionOuter: unknown; readonly invisibleInner: unknown; readonly invisibleOuter: unknown; readonly jumpBoostInner: unknown; readonly jumpBoostOuter: unknown; readonly knockbackInner: unknown; readonly knockbackOuter: unknown; readonly poisonedInner: unknown; readonly poisonedOuter: unknown; readonly slownessInner: unknown; readonly slownessOuter: unknown; readonly weaknessInner: unknown; readonly weaknessOuter: unknown; readonly cleansedInner: unknown; readonly cleansedOuter: unknown; readonly instantDamageInner: unknown; readonly instantDamageOuter: unknown; readonly healingPulseInner: unknown; readonly healingPulseOuter: unknown; readonly instantHealthInner: unknown; readonly instantHealthOuter: unknown; readonly hasteInner: unknown; readonly hasteOuter: unknown; readonly shieldInner: unknown; readonly shieldOuter: unknown; readonly doubleJumpInner: unknown; readonly doubleJumpOuter: unknown; readonly heatResistanceInner: unknown; readonly heatResistanceOuter: unknown; readonly thiefInner: unknown; readonly thiefOuter: unknown; readonly miningYieldInner: unknown; readonly miningYieldOuter: unknown; readonly brainRotInner: unknown; readonly brainRotOuter: unknown; readonly auraInner: unknown; readonly auraOuter: unknown; readonly wallClimbingInner: unknown; readonly wallClimbingOuter: unknown; readonly airWalkInner: unknown; readonly airWalkOuter: unknown; readonly pickpocketerInner: unknown; readonly pickpocketerOuter: unknown; readonly lifestealInner: unknown; readonly lifestealOuter: unknown; readonly blindnessInner: unknown; readonly blindnessOuter: unknown; readonly poopyInner: unknown; readonly poopyOuter: unknown; readonly glowingInner: unknown; readonly glowingOuter: unknown; readonly nightVisionInner: unknown; readonly nightVisionOuter: unknown; readonly xRayVisionInner: unknown; readonly xRayVisionOuter: unknown; readonly defaultFirecrackerSmall: { readonly colorGradients: TimeColorGradient[]; readonly texture: string; readonly minLifeTime: number; readonly maxLifeTime: number; readonly minEmitPower: number; readonly maxEmitPower: number; readonly minSize: number; readonly maxSize: number; readonly gravity: number[]; readonly velocityGradients: VelocityGradient[]; readonly blendMode: ParticleSystemBlendMode; readonly dir1: number[]; readonly dir2: number[]; readonly manualEmitCount: number; readonly hideDist: number; }; readonly defaultFirecrackerLarge: { readonly colorGradients: TimeColorGradient[]; readonly texture: string; readonly minLifeTime: number; readonly maxLifeTime: number; readonly minEmitPower: number; readonly maxEmitPower: number; readonly minSize: number; readonly maxSize: number; readonly gravity: number[]; readonly velocityGradients: VelocityGradient[]; readonly blendMode: ParticleSystemBlendMode; readonly dir1: number[]; readonly dir2: number[]; readonly manualEmitCount: number; readonly hideDist: number; }; readonly mango: unknown; readonly yellowFirecrackerSmall: unknown; readonly yellowFirecrackerLarge: unknown; readonly limeFirecrackerSmall: unknown; readonly limeFirecrackerLarge: unknown; readonly greenFirecrackerSmall: unknown; readonly greenFirecrackerLarge: unknown; readonly cyanFirecrackerSmall: unknown; readonly cyanFirecrackerLarge: unknown; readonly blueFirecrackerSmall: unknown; readonly blueFirecrackerLarge: unknown; readonly purpleFirecrackerSmall: unknown; readonly purpleFirecrackerLarge: unknown; readonly pinkFirecrackerSmall: unknown; readonly pinkFirecrackerLarge: unknown; readonly redFirecrackerSmall: unknown; readonly redFirecrackerLarge: unknown; readonly orangeFirecrackerSmall: unknown; readonly orangeFirecrackerLarge: unknown; readonly blackFirecrackerSmall: unknown; readonly blackFirecrackerLarge: unknown; readonly brownFirecrackerSmall: unknown; readonly brownFirecrackerLarge: unknown; readonly grayFirecrackerSmall: unknown; readonly grayFirecrackerLarge: unknown; readonly lightBlueFirecrackerSmall: unknown; readonly lightBlueFirecrackerLarge: unknown; readonly lightGrayFirecrackerSmall: unknown; readonly lightGrayFirecrackerLarge: unknown; readonly magentaFirecrackerSmall: unknown; readonly magentaFirecrackerLarge: unknown; readonly whiteFirecrackerSmall: unknown; readonly whiteFirecrackerLarge: unknown; readonly brainRot: unknown; readonly stomp: unknown; readonly fertiliser: unknown; readonly bonemeal: unknown; readonly mobTameSuccess: unknown; readonly mobTameFailure: unknown; readonly mobCatch: unknown; readonly spawnCaughtMob: unknown; readonly mobFeedDefault: unknown; readonly mobFeedSuperliked: { readonly colorGradients: TimeColorGradient[]; readonly texture: string; readonly minLifeTime: number; readonly maxLifeTime: number; readonly minEmitPower: number; readonly maxEmitPower: number; readonly minSize: number; readonly maxSize: number; readonly gravity: number[]; readonly velocityGradients: VelocityGradient[]; readonly blendMode: ParticleSystemBlendMode; readonly dir1: number[]; readonly dir2: number[]; readonly manualEmitCount: number; readonly hideDist: number; }; readonly mobFeedLike: { readonly colorGradients: TimeColorGradient[]; readonly texture: string; readonly minLifeTime: number; readonly maxLifeTime: number; readonly minEmitPower: number; readonly maxEmitPower: number; readonly minSize: number; readonly maxSize: number; readonly gravity: number[]; readonly velocityGradients: VelocityGradient[]; readonly blendMode: ParticleSystemBlendMode; readonly dir1: number[]; readonly dir2: number[]; readonly manualEmitCount: number; readonly hideDist: number; }; readonly mobFeedNeutral: { readonly colorGradients: TimeColorGradient[]; readonly texture: string; readonly minLifeTime: number; readonly maxLifeTime: number; readonly minEmitPower: number; readonly maxEmitPower: number; readonly minSize: number; readonly maxSize: number; readonly gravity: number[]; readonly velocityGradients: VelocityGradient[]; readonly blendMode: ParticleSystemBlendMode; readonly dir1: number[]; readonly dir2: number[]; readonly manualEmitCount: number; readonly hideDist: number; }; readonly mobFeedDisliked: { readonly colorGradients: TimeColorGradient[]; readonly texture: string; readonly minLifeTime: number; readonly maxLifeTime: number; readonly minEmitPower: number; readonly maxEmitPower: number; readonly minSize: number; readonly maxSize: number; readonly gravity: number[]; readonly velocityGradients: VelocityGradient[]; readonly blendMode: ParticleSystemBlendMode; readonly dir1: number[]; readonly dir2: number[]; readonly manualEmitCount: number; readonly hideDist: number; }; readonly mobDeath: unknown; readonly mobDeathSoul: unknown; readonly boardShopSuccess: unknown; readonly mobSpawnerBlockFail: { readonly colorGradients: [{ readonly timeFraction: 0; readonly minColor: [80, 80, 80, 1]; readonly maxColor: [160, 160, 160, 1]; }]; readonly texture: string; readonly minLifeTime: number; readonly maxLifeTime: number; readonly minEmitPower: number; readonly maxEmitPower: number; readonly minSize: number; readonly maxSize: number; readonly gravity: number[]; readonly velocityGradients: VelocityGradient[]; readonly blendMode: ParticleSystemBlendMode; readonly dir1: number[]; readonly dir2: number[]; readonly manualEmitCount: number; readonly hideDist: number; }; readonly mobSpawnerBlockPassive: { readonly colorGradients: [{ readonly timeFraction: 0; readonly minColor: [0, 200, 50, 1]; readonly maxColor: [0, 255, 100, 1]; }]; readonly texture: string; readonly minLifeTime: number; readonly maxLifeTime: number; readonly minEmitPower: number; readonly maxEmitPower: number; readonly minSize: number; readonly maxSize: number; readonly gravity: number[]; readonly velocityGradients: VelocityGradient[]; readonly blendMode: ParticleSystemBlendMode; readonly dir1: number[]; readonly dir2: number[]; readonly manualEmitCount: number; readonly hideDist: number; }; readonly mobSpawnerBlockNeutral: { readonly colorGradients: [{ readonly timeFraction: 0; readonly minColor: [200, 200, 0, 1]; readonly maxColor: [255, 255, 0, 1]; }]; readonly texture: string; readonly minLifeTime: number; readonly maxLifeTime: number; readonly minEmitPower: number; readonly maxEmitPower: number; readonly minSize: number; readonly maxSize: number; readonly gravity: number[]; readonly velocityGradients: VelocityGradient[]; readonly blendMode: ParticleSystemBlendMode; readonly dir1: number[]; readonly dir2: number[]; readonly manualEmitCount: number; readonly hideDist: number; }; readonly mobSpawnerBlockHostile: { readonly colorGradients: [{ readonly timeFraction: 0; readonly minColor: [200, 10, 0, 1]; readonly maxColor: [255, 20, 0, 1]; }]; readonly texture: string; readonly minLifeTime: number; readonly maxLifeTime: number; readonly minEmitPower: number; readonly maxEmitPower: number; readonly minSize: number; readonly maxSize: number; readonly gravity: number[]; readonly velocityGradients: VelocityGradient[]; readonly blendMode: ParticleSystemBlendMode; readonly dir1: number[]; readonly dir2: number[]; readonly manualEmitCount: number; readonly hideDist: number; }; readonly mobSpawnOrb: unknown; readonly aura: unknown; }
+	stairsCorners: readonly ["innerLeft", "innerRight", "outerLeft", "outerRight"]
+	mobTypes: readonly ["Pig", "Cow", "Sheep", "Horse", "Camel", "Iron Goofy Golem", "Gold Goofy Golem", "Diamond Goofy Golem", "Moonstone Goofy Golem", "Deer", "Slime", "Wolf", "Wildcat", "Spirit Golem", "Spirit Wolf", "Spirit Bear", "Spirit Stag", "Spirit Gorilla", "Bear", "Stag", "Gold Watermelon Stag", "Gorilla", "Cave Golem", "Draugr Zombie", "Draugr Skeleton", "Frost Golem", "Frost Zombie", "Frost Skeleton", "Draugr Knight", "Draugr Huntress", "Magma Golem", "Draugr Warper", "Frost Wraith", "Draugr Reaver", "Stalker", "Crone", "Iron Guardian", "Gold Guardian", "Diamond Guardian", "Moonstone Guardian", "Tiki Terror", "NPC", "67", "Bobino Musculino", "Capitano Explovissimo", "Desert Fennec", "Armour Collector", "Furnace Knight", "Lil Knight", "Glass Gremlin", "Glass Bro", "Lord Vulcan", "Zombie", "Skeleton", "Mummy", "Scorpion", "Vulcanite", "Evil Tome", "Magma Toad"]
+	gunCategories: readonly ["semi_automatic", "submachine", "rifle", "pistol", "shotgun"]
+	customItemStats: readonly ["ttb", "displayName", "harvestLevel", "stoodOnSpeedMultiplier", "specialToolDrop", "specialToolBonusDrops", "drops", "onMinedAura", "description", "altActionable", "eatHealAmt", "eatShieldAmt", "afterEatenItem", "minChargeStateToUse", "damage", "attackRange", "attackCooldownMs", "abilityCooldownMs", "dashImpulse", "knockbackHorizontalScalar", "knockbackVerticalScalar", "comboInfo", "velocityMultiplier", "fishingRodInfo", "secondaryDamage", "absorbThrowable", "armourReduction", "knockbackReduction", "CrosshairText", "gunStats", "showInCreativeInven", "bridgeLength", "fireInterval"]
+	lifeformTypes: readonly ["Player", "Pig", "Cow", "Sheep", "Horse", "Camel", "Iron Goofy Golem", "Gold Goofy Golem", "Diamond Goofy Golem", "Moonstone Goofy Golem", "Deer", "Slime", "Wolf", "Wildcat", "Spirit Golem", "Spirit Wolf", "Spirit Bear", "Spirit Stag", "Spirit Gorilla", "Bear", "Stag", "Gold Watermelon Stag", "Gorilla", "Cave Golem", "Draugr Zombie", "Draugr Skeleton", "Frost Golem", "Frost Zombie", "Frost Skeleton", "Draugr Knight", "Draugr Huntress", "Magma Golem", "Draugr Warper", "Frost Wraith", "Draugr Reaver", "Stalker", "Crone", "Iron Guardian", "Gold Guardian", "Diamond Guardian", "Moonstone Guardian", "Tiki Terror", "NPC", "67", "Bobino Musculino", "Capitano Explovissimo", "Desert Fennec", "Armour Collector", "Furnace Knight", "Lil Knight", "Glass Gremlin", "Glass Bro", "Lord Vulcan", "Zombie", "Skeleton", "Mummy", "Scorpion", "Vulcanite", "Evil Tome", "Magma Toad"]
+	mobVariations: { readonly Pig: readonly ["default"]; readonly Cow: readonly ["default", "cream"]; readonly Sheep: readonly ["default", "black", "red", "orange", "pink", "purple", "yellow", "blue", "brown", "cyan", "gray", "green", "lightBlue", "lightGray", "lime", "magenta"]; readonly Horse: readonly ["default", "black", "brown", "cream"]; readonly Camel: readonly ["default", "brown"]; readonly Slime: readonly ["default"]; readonly "Cave Golem": readonly ["default", "iron", "corrupted"]; readonly "Draugr Zombie": readonly ["default", "longHairChestplate", "longHairClothed", "shortHairClothed", "flower", "flower2", "mushroom", "vine", "vine2", "corrupted", "corrupted2"]; readonly "Draugr Skeleton": readonly ["default"]; readonly "Frost Golem": readonly ["default"]; readonly "Frost Zombie": readonly ["default", "longHairChestplate", "shortHairClothed"]; readonly "Frost Skeleton": readonly ["default"]; readonly "Draugr Knight": readonly ["default"]; readonly Wolf: readonly ["default", "white", "brown", "grey", "spectral"]; readonly Bear: readonly ["default"]; readonly Deer: readonly ["default"]; readonly Stag: readonly ["default"]; readonly "Gold Watermelon Stag": readonly ["default"]; readonly Gorilla: readonly ["default"]; readonly Wildcat: readonly ["default", "tabby", "grey", "black", "calico", "siamese", "leopard"]; readonly "Magma Golem": readonly ["default"]; readonly "Draugr Huntress": readonly ["default", "chainmail"]; readonly "Spirit Golem": readonly ["default"]; readonly "Spirit Wolf": readonly ["default"]; readonly "Spirit Bear": readonly ["default"]; readonly "Spirit Stag": readonly ["default"]; readonly "Spirit Gorilla": readonly ["default"]; readonly "Draugr Warper": readonly ["default"]; readonly "Frost Wraith": readonly ["default", "tattered", "frostKing", "accursed"]; readonly "Draugr Reaver": readonly ["default"]; readonly Stalker: readonly ["default", "crimson", "frost", "void"]; readonly Crone: readonly ["default"]; readonly "Iron Guardian": readonly ["default"]; readonly "Gold Guardian": readonly ["default"]; readonly "Diamond Guardian": readonly ["default"]; readonly "Moonstone Guardian": readonly ["default"]; readonly "Iron Goofy Golem": readonly ["default", "flaking", "patchy", "shedding", "bare", "stone"]; readonly "Gold Goofy Golem": readonly ["default", "flaking", "patchy", "shedding", "bare", "stone"]; readonly "Diamond Goofy Golem": readonly ["default", "flaking", "patchy", "shedding", "bare", "stone"]; readonly "Moonstone Goofy Golem": readonly ["default", "flaking", "patchy", "shedding", "bare", "stone"]; readonly "Tiki Terror": readonly ["default", "titan", "tormentor", "tyrant"]; readonly NPC: readonly ["default", "emma", "leo", "isabel", "sanjay", "imara", "enoch", "sara", "carmen", "chef"]; readonly "67": readonly ["default"]; readonly "Bobino Musculino": readonly ["default"]; readonly "Capitano Explovissimo": readonly ["default"]; readonly "Desert Fennec": readonly ["default"]; readonly "Armour Collector": readonly ["default"]; readonly "Furnace Knight": readonly ["default"]; readonly "Lil Knight": readonly ["default"]; readonly "Glass Gremlin": readonly ["default"]; readonly "Glass Bro": readonly ["default"]; readonly "Lord Vulcan": readonly ["default"]; readonly Zombie: readonly ["default"]; readonly Skeleton: readonly ["default"]; readonly Mummy: readonly ["default"]; readonly Scorpion: readonly ["default"]; readonly Vulcanite: readonly ["default"]; readonly "Evil Tome": readonly ["default"]; readonly "Magma Toad": readonly ["default"]; }
+	mobSettings: readonly ["variation", "name", "maxHealth", "initialHealth", "idleSound", "attackSound", "secondaryAttackSound", "hurtSound", "onDeathItemDrops", "onDeathParticleTexture", "onDeathAura", "baseWalkingSpeed", "baseRunningSpeed", "walkingSpeedMultiplier", "runningSpeedMultiplier", "jumpCount", "baseJumpImpulseXZ", "baseJumpImpulseY", "jumpMultiplier", "runAwayRadius", "chaseRadius", "territoryRadius", "hostilityRadius", "stoppingRadius", "attackInterval", "attackRadius", "secondaryAttackRadius", "attackDamage", "secondaryAttackDamage", "isReceivingDamageCooldownGlobal", "knockbackReceivedMultiplier", "attackImpulse", "secondaryAttackImpulse", "rangedAttackInaccuracy", "burstAttackInfo", "secondaryBurstAttackInfo", "heldItemName", "heldItemEnchantmentTier", "armour", "attackItemName", "secondaryAttackItemName", "swingArmOnAttack", "swingArmOnSecondaryAttack", "attackEffectName", "attackEffectDuration", "warpTargetSpecialAttackInfo", "combatTetherInfo", "evadeInfo", "chargeSpecialAttackInfo", "tameInfo", "onTamedHealthMultiplier", "petInfo", "ownerDbId", "minFollowingRadius", "maxFollowingRadius", "isRideable", "healthRegen", "ridingSpeedMult", "bridgeInfo", "walkingSlideInfo", "runningSlideInfo", "walkingJumpInfo", "runningJumpInfo", "walkingRandomFacingInfo", "runningRandomFacingInfo", "metaInfo"]
+	armourPieces: readonly ["Helmet", "Chestplate", "Gauntlets", "Leggings", "Boots"]
+	playerPoses: readonly ["standing", "sitting", "zombie", "gliding", "driving", "sleeping", "riding"]
+	potionEffects: readonly ["Speed", "Damage Reduction", "Damage", "Invisible", "Jump Boost", "Knockback", "Poisoned", "Slowness", "Weakness", "Cleansed", "Instant Damage", "Health Regen", "Healing Pulse", "Instant Health", "Haste", "Shield", "Double Jump", "Heat Resistance", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Aura", "Wall Climbing", "Air Walk", "Pickpocketer", "Lifesteal", "Bounciness", "Blindness", "Poopy", "Glowing", "Night Vision"]
+	MAX_MOB_FEED_LEVEL: 5
+	mobLevelUpBonuses: readonly ["Renaming", "Special Drops", "Thorns", "Rainbow Wool", "Max Health +", "Damage +", "Riding Speed +", "Passenger Speed +", "Double Poop", "Self Yield", "Painting", "Friends", "Pack Leader", "Poison Claws", "Mob Power", "Mob Yield", "Feed Aura", "Antlers"]
+	mobAiStates: readonly ["idle", "disabled", "idleBeforeTurning", "turning", "idleBeforeWalking", "walking", "runningAway", "chasing", "turningBeforeCharging", "charging", "following", "watching", "walkingToPosition", "runningToPosition"]
+	cosmeticTypes: readonly ["skin", "hat", "head", "eyebrows", "eyes", "back", "body", "legs", "shoes", "cape", "nameColour", "profileEffect", "emote", "pet", "aura", "hands", "walk"]
+	allLeaderboardWindows: readonly ["allTime", "daily", "weekly"]
+	ingameIconNames: readonly ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
+	perBlockVehicleSettings: readonly ["canAutoStep", "speedMultiplier"]
+	meshEntityVehiclesTypes: readonly ["Boat", "Obsidian Boat", "Hovercraft", "Yellow Kart", "White Kart", "Red Kart", "Purple Kart", "Pink Kart", "Orange Kart", "Magenta Kart", "Lime Kart", "Light Gray Kart", "Light Blue Kart", "Green Kart", "Gray Kart", "Cyan Kart", "Brown Kart", "Blue Kart", "Black Kart", "Off Roader", "Gold Mining Drill", "Iron Mining Drill", "Diamond Mining Drill", "Moonstone Mining Drill", "Armored Car", "Light Blue Car", "Speedboat", "City Mini", "Muscle Car", "Police Car", "F1 Racer", "Truck", "Monster Truck", "Amphibious Buggy", "Motorcycle"]
+	worldGamemodes: readonly ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"]
+	QUEUED_COMMAND_STATUS_STRINGS: { readonly 0: "NOT_IN_QUEUE"; readonly 1: "WAITING_TO_RUN"; readonly 2: "CURRENTLY_RUNNING"; }
+	ItemMetaInfo: {
+		readonly rootName: string
+		readonly rootId: number
+		readonly metaStr: string
+		readonly rot: number | null
+		readonly open: boolean | null
+		readonly halfblockPlacement: HalfblockPlacement | null
+		readonly growing: true | null
+		readonly treeBase: true | null
+		readonly treeCanopy: true | null
+		readonly books: number | null
+		readonly freshlyGrown: true | null
+		readonly roots: true | null
+		readonly lava: true | null
+		readonly top: true | null
+		readonly grassRoots: true | null
+		readonly breaking: true | null
+		readonly flashing: true | null
+		readonly stairsCorner: StairsCorner | null
+		readonly charging: number | null
+		readonly direction: number | null
+		readonly requiresAmmo: true | null
+		readonly woodType: string | null
+		readonly caughtMobType: MobType | null
+	}
+	BlockMetadataItem: {
+		displayName: string | TranslatedText | CustomTextStyling
+		ttb?: number
+		textureInfo: | string
+			| (string | AnimParams)[]
+			| [number, number, number, number?]
+			| ({
+					colour?: [number, number, number, number?]
+			  } & AnimParams)
+		texturePerSide: number[]
+		harvestType: HarvestType
+		transTex: boolean
+		model: BlockMetadataModelType | string
+		itemTexture: string
+		drops: string
+		/** How many of \`drops\` a normal break gives, multiplying any mining yield. Default 1. */
+		dropAmount?: number
+		solid: boolean
+		/** Compiled voxel-aabb-sweep shape; omitted for a full cube. On nonsolid blocks, used only for targeting and highlights. */
+		subvoxelShape?: number[]
+		heldItemScale: number
+		modelScale: number
+		meta: ItemMetaInfo
+		rootMetaDesc: string
+		particlesIgnoreBlack: boolean
+		harvestLevel: number
+		fluid: boolean
+		specialToolDrop: SpecialToolDrop
+		specialToolBonusDrops: RecursiveReadonly<Record<string, { bonusDrop: string; probabilityOfDrop: number }[]>>
+		damage: number
+		stoodOnSpeedMultiplier: number
+		/** Carries a player standing on this block's top at [x, y, z] blocks/s (y ignored): a moving surface they can walk on, e.g. a conveyor. Omit for a still block. */
+		surfaceVelocity?: Vec3
+		description: string | TranslatedText | CustomTextStyling
+		altActionable: boolean
+		soundType: { break: SoundType; place: SoundType }
+		unlitStandaloneMesh: boolean
+		customPlanesInfo: { textureIdx: number; yRot: number }[]
+		customModelInfo: {
+			yOffset?: number
+			/** Only honoured by onRotatableCreate. */
+			yRotOffset?: number
+			/** Only honoured by onRotatableCreate. */
+			xRotOffset?: number
+			unlit?: boolean
+			emissiveColor?: Vec3
+			backFaceCulling?: boolean
+			/** The model's texture is \`frames\` frames stacked top to bottom, each shown for \`animationInterval\` ms, 100 at least. Its UVs cover the first. */
+			textureAnimation?: { frames: number; animationInterval: number }
+		}
+		absorbThrowable?: boolean
+		CrosshairText?: string | CustomTextStyling
+		/** Light emission as [R, G, B], each 0-15. Omit for no emission. */
+		lightEmission?: Vec3
+		/** Sky light emission level: null or 0-15. 0 is equivalent to null (no emission). */
+		skyLightEmission?: number
+		/** Light attenuation when light passes through this block. Default: 1 for air/transparent, 3 for fluid, 15 for opaque. */
+		lightFilter?: number
+		name: string
+		id: number
+		atlasIdx: number | number[]
+		stackable: boolean
+		heldItemGlb?: string
+		blockModel: string
+		blockModelItem: boolean
+		twoDBlockItem: boolean
+		rotatableOffsetAmt: number
+		canBePlacedOver: boolean
+		/** The half-high top placed above this block with it, and removed or reshaped with it (a fence's). */
+		attachedTop?: BlockName
+		/** For a slab, the block it becomes when a matching slab is placed into its open half. */
+		slabFullBlock?: BlockName
+		onMinedAura: number
+		showInCreativeInven?: boolean
+		gunStats?: GunStatsOverride
+	}
+	NonBlockMetadataItem: {
+		displayName?: string | TranslatedText | CustomTextStyling
+		type: "Item" | "Tool" | "Gun" | "FullAuto" | "Armour" | "GrayscaleArmour" | "Chargeable"
+		textureInfo: string | string[] | [number, number, number, number?]
+		weight: number
+		heldItemScale: number
+		heldItemGlb?: string
+		/** Extra Euler rotation (radians) applied only to the first-person held mesh, on top of the default hand pose. */
+		firstPersonHeldRotationOffset?: Vec3
+		/** Extra Euler rotation (radians) applied only to the third-person held mesh, on top of the default pose. */
+		thirdPersonHeldRotationOffset?: Vec3
+		description?: string | TranslatedText | CustomTextStyling
+		stackable: boolean
+		eatable?: boolean
+		chargeSound?: string
+		afterEatenItem?: ItemName
+		eatShieldAmt?: number
+		eatHealAmt?: number
+		chargeStages?: number
+		chargeTime?: number
+		minChargeStateToUse?: number
+		damage?: number
+		attackRange?: number
+		secondaryDamage?: number
+		holdAsAiming?: boolean
+		hideAimingUI?: boolean
+		requiresArrow?: boolean
+		knockbackHorizontalScalar?: number
+		knockbackVerticalScalar?: number
+		attackCooldownMs?: number
+		abilityCooldownMs?: number
+		dashImpulse?: number
+		comboInfo?: WeaponComboInfo
+		velocityMultiplier?: number
+		fishingRodInfo?: {
+			/** Minimum and maximum engine fishing bite delay, in milliseconds. */
+			biteDelayMs: readonly [number, number]
+		}
+		harvests?: HarvestType
+		multiplier?: number
+		level?: number
+		lumberjackHeight?: number
+		armourReduction?: number
+		knockbackReduction?: number
+		id?: number
+		name?: string
+		isCustom?: boolean
+		/** Light emission as [R, G, B], each 0-15. Omit for no emission. */
+		lightEmission?: Vec3
+		/** Spotlight reach in blocks. When set, the local player emits a directional beam (instead of the default omnidirectional held light) while holding this item, or wearing it if a helmet. */
+		spotlightRange?: number
+		/** Full cone apex angle in degrees (smaller = tighter beam). Only used with \`spotlightRange\`; omit for the default width. */
+		spotlightConeAngle?: number
+		meta?: ItemMetaInfo
+		rootMetaDesc?: string
+		keepMetaInChest?: boolean
+		gunType?: GunCategory
+		scopeType?: "none" | "sniper"
+		muzzleFlashOffsetFromGun?: Vec3
+		muzzleFlashScale?: number
+		autoFireWithMouse?: boolean
+		fireRate?: number
+		fireRateWithHeldTouch?: number
+		/** How fast spread recovers and shot sounds are paced, in ms; unset, the fire interval */
+		cadenceMs?: number
+		/**
+		 * ms from equipping to the first shot. A game overriding fireRate, fireRateWithHeldTouch or cadenceMs without its own
+		 * equipDelay waits the fire interval less 0.9 of cadenceMs instead
+		 */
+		equipDelay?: number
+		burstCount?: number
+		burstDelay?: number
+		shotPelletCount?: number
+		reloadTime?: number
+		clipSize?: number
+		reloadBulletsIndividually?: boolean
+		bulletReloadTime?: number
+		cockTime?: number
+		tagSpeedMult?: number
+		subsequentTagSpeedReductionScalar?: number
+		inaccuracyStanding?: number
+		inaccuracyFromShot?: number
+		inaccuracyMovement?: number
+		yVelocityInaccuracy?: number
+		inaccuracyFromJump?: number
+		altInaccuracyStanding?: number
+		altInaccuracyFromShot?: number
+		altInaccuracyMovement?: number
+		recoveryRate?: number
+		aimZoomFactor?: number
+		kickbackDecreaseRate?: number
+		minKickback?: number
+		maxKickback?: number
+		kickbackRate?: number
+		hasVerticalInaccuracy?: boolean
+		keepScopeOnShot?: boolean
+		msPerRound?: number
+		msPerRoundTouchScreen?: number
+		altYVelocityInaccuracy?: number
+		altInaccuracyFromJump?: number
+		fireInterval?: number
+		bridgeLength?: number
+		gunStats?: GunStatsOverride
+		showInCreativeInven?: boolean
+	}
+	LoadedChunk: {
+		anySetsRan: boolean
+		readonly lastUpdated: number
+		set(x: number, y: number, z: number, id: BlockId): void
+		get(x: number, y: number, z: number): number
+		/**
+		 * Returns the underlying array of the chunk
+		 * This exists for performance reasons only
+		 * Be careful using this - updating the data directly without calling set or setUnderlying will result in inconsistent state
+		 */
+		getUnderlyingData(): Uint16Array<ArrayBufferLike>
+		setUnderlying(idx: number, id: BlockId): void
+	}
+}
+type ItemMetaInfo = _TypeOf["ItemMetaInfo"]
+type BlockMetadataItem = _TypeOf["BlockMetadataItem"]
+type NonBlockMetadataItem = _TypeOf["NonBlockMetadataItem"]
+type LoadedChunk = _TypeOf["LoadedChunk"]
+type Song = "Adigold - A Place To Be Free" | "Adigold - Butterfly Effect" | "Adigold - Dreamless Sleep" | "Adigold - Frozen Pulse" | "Adigold - Frozen Skies" | "Adigold - Healing Thoughts" | "Adigold - Here Forever" | "Adigold - Just a Little Hope" | "Adigold - Just Like Heaven" | "Adigold - Memories Remain" | "Adigold - Place To Be" | "Adigold - The Riverside" | "Adigold - The Wonder" | "Adigold - Vetrar (Cut B)" | "Awkward Comedy Quirky" | "battle-ship-111902" | "cdk-Silence-Await" | "corsairs-studiokolomna-main-version-23542-02-33" | "ghost-Reverie-small-theme" | "happy" | "Heroic-Demise-New" | "I-am-the-Sea-The-Room-4" | "Juhani Junkala [Retro Game Music Pack] Ending" | "Juhani Junkala [Retro Game Music Pack] Level 1" | "Juhani Junkala [Retro Game Music Pack] Level 2" | "Juhani Junkala [Retro Game Music Pack] Level 3" | "Juhani Junkala [Retro Game Music Pack] Title Screen" | "LonePeakMusic-Highway-1" | "Mojo Productions - Pirates" | "Mojo Productions - Sneaky Jazz" | "Mojo Productions - The Sneaky" | "Mojo Productions - The Sneaky Jazz" | "progress" | "raise-the-sails-152124" | "ramblinglibrarian-I-Have-Often-T" | "Slow-Motion-Bensound" | "snowflake-Ethereal-Space" | "the-epic-adventure-131399" | "TownTheme" | "The Suspense Ambient" | "Epic1" | "Epic2" | "Emotional Epic" | "Enemy Marked" | "spooky" | "Shuffling Crypt" | "Tower of Doom" | "Wild Infernos" | "Molten Rift"
+type ParticleSystemBlendMode = 0 | 1 | 2 | 3 | 4
+type HalfblockPlacement = 0 | 1 | 2
+type WalkThroughType = 0 | 1 | 2
+type LobbyType = 0 | 1 | 2
+type PhysicsType = 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7
+type BoatTier = 0 | 1 | 2
+type GliderTier = 0 | 1 | 2 | 3
+type BalloonTier = 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15
+type SleepingTier = 0 | 1 | 2 | 3
+type CarTier = 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7
+type MovementType = 0 | 1 | 2
+type ExplosionType = 0 | 1 | 2
+
+type ClientOptions = {
+		canChange: boolean
+		/** How far, in blocks from the eye, the player can break, place and use blocks. 0 to 20. */
+		blockReach: number
+		ezBridging: boolean
+		/** How long an ez bridging block grows before it is solid. 0 places it instantly. Null uses 900ms, or instant in creative. */
+		ezBridgingGrowMs: number
+		ezTowering: boolean
+		/** How long an ez towering block grows before it is solid, for players who can't jump up (flying, no jump, or able to fly); everyone else jumps instead. 0 places it instantly. Null uses 900ms, or instant in creative. */
+		ezToweringGrowMs: number
+		speedMultiplier: number
+		crouchingSpeed: number
+		/** you should probably use speed multiplier - this doesn't make much sense on phone */
+		walkingSpeed: number
+		/** you should probably use speed multiplier - this doesn't make much sense on phone */
+		runningSpeed: number
+		jumpAmount: number
+		airJumpCount: number
+		/** While airborne with jump held: upward force (blocks/s per second, 0 to 45; gravity is 20) until vertical speed nears maxUpSpeed (blocks/s; negative slows a fall). Null = off. */
+		jumpHoldThrust: { maxUpSpeed: number; force: number; }
+		bunnyhopMaxMultiplier: number
+		music: Song
+		musicVolumeLevel: number
+		/** Not recommended to use as it lags when being loaded. */
+		skyBox: string | EarthSkyBox
+		minChunkAddDist: [number, number]
+		showPlayersInUnloadedChunks: boolean
+		useInventory: boolean
+		/** For now just enables the full inventory UI */
+		useFullInventory: boolean
+		/** Hotbar/inventory panel colour as a hex string e.g. #682323; slot shades derive from it */
+		inventoryColourOverride: string
+		/** Hotbar slots (0-based) that pulse to draw the player's eye, e.g. to the item a tutorial wants them to use. [] for none. */
+		highlightedHotbarSlots: number[]
+		canCraft: boolean
+		canFish: boolean
+		canPickUpItems: boolean
+		/** Whether an item the player drops or a block they break drops shows at once on their screen, before the server drops it */
+		predictDroppedItems: boolean
+		playerZoom: number
+		zoomOutDistance: number
+		maxPlayerZoom: number
+		lobbyLeaderboardInfo: LobbyLeaderboardInfo
+		canCustomiseChar: boolean
+		/** used if canChange is true but useInventory is false */
+		defaultBlock: string
+		cantChangeError: string | CustomTextStyling
+		/** null shows cantChangeError */
+		cantBreakError: string | CustomTextStyling
+		/** null shows cantChangeError */
+		cantBuildError: string | CustomTextStyling
+		/** null for no button. The contents of the action button. Supports custom text styling. onTouchscreenActionButton will be called when button pressed. */
+		touchscreenActionButton: string | CustomTextStyling
+		strictFluidBuckets: boolean
+		preserveProtectedFluidSources: boolean
+		fillBrokenBlocksWithWater: boolean
+		canUseZoomKey: boolean
+		canAltAction: boolean
+		canSeeNametagsThroughWalls: boolean
+		showBasicMovementControls: boolean
+		/** Centred text at the very top of the screen, level with the FPS counter / coordinates / room name. Drops below that strip when a centred placement would overlap it. */
+		middleTextTop: string | CustomTextStyling | TextWithDisplayOptions
+		middleTextUpper: string | CustomTextStyling | TextWithDisplayOptions
+		middleTextLower: string | CustomTextStyling | TextWithDisplayOptions
+		/** A row of compact chips rendered in the top-left HUD strip, concatenated immediately after the FPS counter / coordinates / room name. */
+		headerChips: HeaderChip[]
+		/** Lobby-only subtitle shown after the custom game name in the top-left header */
+		customVariationTitle: string
+		RightInfoText: string | CustomTextStyling | TextWithDisplayOptions
+		crosshairText: string | CustomTextStyling
+		/** If set, clients will only be able to see the closest x players (good for client perf in games with many players) */
+		numClosestPlayersVisible: number
+		showProgressBar: boolean
+		showKillfeed: boolean
+		/** Whether the viewer renders speech bubbles above other players when they send chat messages. Off by default. */
+		showChatBubbles: boolean
+		/** A line of dialogue in the panel below the crosshair, revealed word by word in its voice. Each new value is a new line. */
+		dialogue: Readonly<{ line: DialogueText; speakerName?: string | CustomTextStyling; voice?: SpeechVoice; animateIn?: boolean; }>
+		/** Allows player to select a channel that is passed as argument to onPlayerChat. See engineGameplayTypes.ts for expected format */
+		chatChannels: { channelName: string; elementContent: string | CustomTextStyling; elementBgColor: string; }[]
+		creative: boolean
+		/** while in creative */
+		flySpeedMultiplier: number
+		/** Ignored if creative is false */
+		canPickBlocks: boolean
+		/** Position of the compass target. If string, will be parsed as a player id */
+		compassTarget: string | number | number[]
+		ttbMultiplier: number
+		/** only applicable if useInventory is true */
+		inventoryItemsMoveable: boolean
+		invincible: boolean
+		maxShield: number
+		/** Shield upon joining and respawn. */
+		initialShield: number
+		maxHealth: number
+		/** Health upon joining and respawn. Can be null for the player to not have health. */
+		initialHealth: number
+		/** Fraction of max health that regens each regen tick */
+		healthRegenAmount: number
+		/** How often health regen is ticked */
+		healthRegenInterval: number
+		/** How long after a player receives damage to start regen again */
+		healthRegenStartAfter: number
+		/** Duration of the +damage effect from plum */
+		effectDamageDuration: number
+		/** Duration of +speed effect from cracked coconut */
+		effectSpeedDuration: number
+		/** Duration of +damage reduction effect from pear */
+		effectDamageReductionDuration: number
+		/** Duration of +health regen effect from cherry */
+		effectHealthRegenDuration: number
+		/** Duration of potion effects */
+		potionEffectDuration: number
+		/** Duration of splash potion effects */
+		splashPotionEffectDuration: number
+		/** Duration of arrow potion effects */
+		arrowPotionEffectDuration: number
+		/** RGBA array [r, g, b, a] for camera screen tint effect. Values fall between 0 and 1. */
+		cameraTint: [number, number, number, number]
+		/** Fog distance which overrides graphic settings. Uses graphic settings if null. */
+		fogChunkDistanceOverride: number
+		/** Blocks from the eye at which fog turns solid, thickening all the way out. Overrides fogChunkDistanceOverride and graphic settings when set. */
+		fogBlockDistanceOverride: number
+		/** Fog colour override - as a hex string e.g. #ffffff */
+		fogColourOverride: string
+		/** Applies fog to the skybox, which is otherwise unaffected by fog */
+		fogOnSkybox: boolean
+		/** After dying, the player can respawn after this many seconds */
+		secsToRespawn: number
+		/** When player is dead, also shows a play again button matchmakes player into a new lobby. Mostly useful for sessionBased games */
+		usePlayAgainButton: boolean
+		/** If true, player will respawn automatically after secsToRespawn seconds. Won't show an ad so autoRespawn needs to be false some of the time */
+		autoRespawn: boolean
+		/** Text to show on respawn button. (E.g. "Spectate") */
+		respawnButtonText: string
+		/** Whether the player can use the respawn button. Otherwise forces either play again or exit */
+		useRespawnButton: boolean
+		/** MS before a killstreak expires. (defaults to never expiring) */
+		killstreakDuration: number
+		/** Damage multiplier for all types of damage */
+		dealingDamageMultiplier: number
+		/** Mult for when the player hits a head. Only applies to guns */
+		dealingDamageHeadMultiplier: number
+		/** Mult for when the player hits a leg. Only applies to guns */
+		dealingDamageLegMultiplier: number
+		/** Mult for when the player hits neither a leg or a head. Only applies to guns */
+		dealingDamageDefaultMultiplier: number
+		/** Where gunshots originate from. "default" preserves camera-assisted behavior. */
+		gunshotOrigin: GunshotOrigin
+		/** Mult for all types of incoming damage */
+		receivingDamageMultiplier: number
+		/** When the player is attacked, a short cooldown prevents further damage from the same attack type. If true, all attackers share that cooldown. If false, each attacker has their own. */
+		isReceivingDamageCooldownGlobal: boolean
+		/** Mult for horizontal knockback when dealing damage */
+		horizontalKnockbackMultiplier: number
+		/** Mult for vertical knockback when dealing damage */
+		verticalKnockbackMultiplier: number
+		/** Mult for the damage done by "stomping" on a lifeform, i.e.: falling on them wearing Spiked Boots. */
+		stompDamageMultiplier: number
+		/** Radius around the player that will be affected by the stomp damage. */
+		stompDamageRadius: number
+		/** Mult for the radius within which mobs can detect the player when crouching. If a player's mult is 2, then mobs will think they are twice as far away. */
+		crouchMobDetectionRadiusMultiplier: number
+		/** Scale factor to use for dropped item meshes */
+		droppedItemScale: number
+		/** Amount that player camera is affected by movement based fov */
+		movementBasedFovScale: number
+		/** Amount of friction to apply to airborne players - only change if absolutely necessary */
+		airFrictionScale: number
+		/** Amount of friction to apply to grounded players - only change if absolutely necessary */
+		groundFrictionScale: number
+		/** Amount of acceleration to apply to airborne players - only change if absolutely necessary */
+		airAccScale: number
+		/** Whether to allow players to strafe and conserve momentum while airborne */
+		airMomentumConservation: boolean
+		/** Whether a player leaving a moving surface (a conveyor) keeps moving with it until they land */
+		airKeepsSurfaceVelocity: boolean
+		/** Multiplier applied to gravity during normal movement */
+		gravityMultiplier: number
+		/** How much the player bounces off of solid blocks */
+		bounciness: number
+		/** Whether the player can climb walls */
+		canClimbWalls: boolean
+		/** Whether the player can crouch */
+		canCrouch: boolean
+		/** Whether players take fall damage */
+		fallDamage: boolean
+		/** How much aura levels up the player */
+		auraPerLevel: number
+		/** Max aura the player can have */
+		maxAuraLevel: number
+		/** Distance in blocks over which we reduce the opacity of entities as they approach the camera */
+		proximityFadeDistance: number
+		/** Minimum opacity multiplier reachable when fading entities based on camera proximity */
+		proximityFadeMinOpacity: number
+		/** Force the camera to look in a specific direction [x, y, z]. Set to null to allow free camera movement. */
+		forcedCameraDirection: [number, number, number]
+		/** Duration in ms to animate/transition to the forced camera direction. 0 = instant. */
+		forcedCameraDirectionTransitionMs: number
+		/** Roll angle of the camera in radians */
+		cameraRoll: number
+		/** Duration in ms to animate/transition to the camera roll angle. 0 = instant. */
+		cameraRollTransitionMs: number
+		/** Third-person camera origin rotation offset [x, y, z] in radians. */
+		cameraRotationOffset: [number, number, number]
+		/** Third-person camera origin translation offset [x, y, z] in blocks. */
+		cameraPositionOffset: [number, number, number]
+		/** Where the camera is and what it looks at: the player's own ("default"), or a fixed, follow, path or frame camera. */
+		gameCamera: CameraSettings
+		/** The player this one spectates, seeing their HUD from a chase camera; null: not spectating */
+		spectatingPlayer: string
+		/** When null, just use the player's graphics setting. When set, forces lighting on (true) or off (false). */
+		lightingOverride: boolean
+		/** Sky light colour override - hex string e.g. #ffffff. */
+		skyLightColourOverride: string
+		/** Ambient (absence of sky light) colour override - hex string e.g. #ffffff. */
+		ambientLightColourOverride: string
+		/** The dimmest light the player can see by - hex string e.g. #ffffff. Anywhere darker is lifted to it, e.g. caves and night. */
+		visionMinLightColour: string
+		/** Held item light colour override - hex colour string e.g. #ffffff. Applied regardless of any held item. */
+		heldLightColourOverride: string
+		/** Held item light range override. Distance is measured in blocks. */
+		heldLightRangeOverride: number
+		/** Held item light cone angle override. Angle is measured in degrees. Larger number = wider beam. */
+		heldLightConeAngleOverride: number
+		/** When true, hides world and chunk coordinates regardless of the player's setting. */
+		hideCoordinates: boolean
+		/** When false, players can't record replays or save clips. Turning it off mid-game discards any recording in progress. Set it for the whole game, not per area: chunks load before players reach them, and turning it back on lets new clips include every loaded chunk. */
+		canRecordReplays: boolean
+		/** Renders a terrain-following strip of animated chevron arrows on the ground from this player to the target position. Optional \`colour\` is any CSS colour string (e.g. "red", "#ffaa00", "rgb(255,0,0)"), or null for default white. */
+		groundArrowPath: { target: [number, number, number]; colour?: string; }
+		/** null or [] for none */
+		customButtons: CustomButtonsType
+	}
+type OtherEntitySettings = {
+		opacity: number
+		zIndex: 0 | 1
+		overlayColour: string
+		canAttack: boolean
+		canSee: boolean
+		interactable: boolean
+		interactionPrompt: string | CustomTextStyling
+		showDamageAmounts: boolean
+		lockHeadToBody: boolean
+		killfeedColour: string
+		meshScaling: EntityMeshScalingMap
+		colorInLobbyLeaderboard: ColourOrGradient
+		lobbyLeaderboardValues: LobbyLeaderboardValues
+		lobbyLeaderboardTags: ChatTags
+		nameTagInfo: NameTagInfo
+		hasPriorityNametag: boolean
+		alwaysInInterest: boolean
+		multilineTextBox: MultilineTextBox
+		nameColour: "default" | "yellow" | "lime" | "green" | "aqua" | "cyan" | "blue" | "purple" | "pink" | "red" | "orange"
+	}`
+  },
+  7928: (EE, mE, XE) => {
+    function uE(EE) {
       return {
-        width: Pe,
-        height: Ne,
-        path: "string" === typeof Me ? Me : Me.join(" ")
+        notAfter: EE
       }
     }
-    const le = new Map([
-      ["trophy", te(Me.c)]
-    ]);
-
-    function se(ee) {
-      var Pe;
-      return null !== (Pe = le.get(ee)) && void 0 !== Pe ? Pe : null
-    }
-    const Qe = new Set(qe.e.filter((ee => ee !== ye.g)));
-
-    function xe(ee, Pe) {
-      return Qe.has(ee) && !Pe(ee)
-    }
-
-    function Re() {
-      return void 0 !== (0, Ye.g)("brands") && void 0 !== (0, Ye.g)("solid")
-    }
-
-    function Le(ee) {
-      const Pe = (0, Ye.c)(ee, (0, Ye.h)(ee));
-      return Pe ? te(Pe) : null
-    }
-  },
-  41280: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Qe,
-      h: () => le,
-      l: () => te,
-      p: () => se
+    XE.d(mE, {
+      A: () => CE,
+      D: () => IE,
+      c: () => DE,
+      e: () => qE,
+      i: () => UE,
+      l: () => uE,
+      p: () => OE,
+      s: () => pE,
+      w: () => lE
     });
-    var Me = Ne(2653);
-    let qe = null,
-      ye = 0;
-    const Ye = new Set;
+    const OE = uE("\\w$."),
+      pE = uE("\\w.,");
 
-    function te() {
-      return qe
+    function lE(EE) {
+      return mE => DE(mE, EE)
     }
 
-    function le() {
-      return ye
+    function UE(EE) {
+      return mE => !EE.test(mE.input.slice(0, mE.index))
     }
 
-    function se(ee) {
-      qe = ee, ye++, (0, Me.b)();
-      for (const Pe of Ye) Pe()
+    function DE(EE, mE) {
+      return EE.index > 0 && new RegExp(`[${mE}]`).test(EE.input[EE.index - 1])
     }
 
-    function Qe(ee) {
-      Ye.add(ee)
-    }
-  },
-  41297: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Ye,
-      h: () => te
-    });
-    var Me = Ne(41301);
-    let qe = null,
-      ye = null;
-
-    function Ye() {
-      return qe ??= Ne.e(89).then((() => Ne(45541))).catch((ee => {
-        throw qe = null, ee
-      })), qe
-    }
-
-    function te() {
-      return ye ??= Promise.all([Ye(), (0, Me.e)()]).then((ee => {
-        let [Pe] = ee;
-        return Pe
-      }), (ee => {
-        throw ye = null, ee
-      })), ye
-    }
-  },
-  41211: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Ke
-    });
-    var Me = Ne(7881),
-      qe = Ne(1609),
-      ye = Ne(738),
-      Ye = Ne(2851),
-      te = Ne(2849);
-    const le = "#22283b",
-      se = "#1a1e2d",
-      Qe = 10,
-      xe = 3,
-      Re = 3;
-    var Le = Ne(2714),
-      me = Ne(41220),
-      he = Ne(41192);
-    const ue = [{
-        healthFraction: .25,
-        colour: "#ff0000"
-      }, {
-        healthFraction: .5,
-        colour: "#ffaa00"
-      }, {
-        healthFraction: 1,
-        colour: "#00ff00"
-      }],
-      He = 64,
-      Xe = 69;
-
-    function de(ee) {
-      return "object" !== typeof ee || null === ee || Array.isArray(ee) ? void 0 : ee
-    }
-    const Ve = new Set(Me.b);
-
-    function Fe(ee, Pe) {
-      return "string" === typeof ee ? (0, he.p)(ee, Pe) : Pe
-    }
-
-    function Se(ee) {
-      return Fe(ee.width, xe)
-    }
-
-    function Ze(ee, Pe) {
-      var Ne;
-      const Me = null !== (Ne = ee.applyTo) && void 0 !== Ne ? Ne : "both";
-      return "both" === Me || Me === Pe
-    }
-
-    function je(ee) {
-      const Pe = Se(ee);
-      return "glow" === ee.style ? Pe * Re : Math.ceil(Pe / 2) + 1
-    }
-
-    function Ke(ee, Pe, Ne) {
-      var Me, xe;
-      const Ke = null !== (Me = de(ee.info)) && void 0 !== Me ? Me : {},
-        ze = "string" === typeof ee.name ? ee.name : "",
-        We = Ke.subtitle;
-      if (Array.isArray(Ke.content) && 0 === Ke.content.length && !(Array.isArray(We) && We.length > 0)) return null;
-      const ke = "number" === typeof ee.hideNameSeed ? ee.hideNameSeed : null,
-        De = "" === ze || !0 === ee.mesh ? ze : (0, qe.d)(ze, !Ne.canSeeRealPlayerNames, ke);
-      if (!De && !Ke.content) return null;
-      const Je = "string" === typeof ee.colour ? ee.colour : "default",
-        ve = Object.hasOwn(ye.u, Je) ? ye.u[Je] : void 0,
-        pe = Ke.content ? (0, he.h)(Ke.content, he.d.DEFAULT_FONT_SIZE, Ne, ve) : [{
-          kind: "text",
-          text: De,
-          size: he.d.DEFAULT_FONT_SIZE,
-          colour: ve
-        }],
-        Ae = [],
-        ne = "boolean" === typeof ee.player ? ee.player : Array.isArray(ee.ranks),
-        Ue = ne ? (0, me.k)(Ke.backgroundColor) : null;
-      Ue && Ae.push({
-        kind: "rank",
-        rank: Ue
-      });
-      for (const qe of Array.isArray(ee.ranks) ? ee.ranks : []) {
-        const ee = (0, he.t)(qe);
-        null !== ee && void 0 !== ee && ee.nameTag && ee.visible && Ae.push({
-          kind: "rank",
-          rank: ee
-        })
-      }
-      Ae.push(...pe);
-      const we = ne && "" !== ze ? Ne.socialBadge(ze) : null;
-      null !== we && Ae.push({
-        kind: "rank",
-        rank: Le.h[we]
-      }), "number" === typeof ee.sl && Ae.push({
-        kind: "text",
-        text: ` ${ee.sl}m`,
-        size: he.d.DEFAULT_FONT_SIZE,
-        colour: "#cef3ff"
-      });
-      const Ee = We ? (0, he.h)(We, he.d.DEFAULT_SUBTITLE_FONT_SIZE, Ne) : null,
-        Te = de(Ke.healthbar),
-        oe = de(Ke.border),
-        ge = Array.isArray(ee.effects) ? ee.effects.filter((ee => "string" === typeof ee && Ve.has(ee))) : [],
-        Ge = "number" === typeof ee.health ? Math.max(0, Math.min(1, ee.health)) : null,
-        re = (0, he.f)(Ae, Pe, Ne),
-        Be = (0, he.f)(null !== Ee && void 0 !== Ee ? Ee : [], Pe, Ne),
-        Ce = {
-          width: he.d.EFFECT_ICON_SIZE * ge.length,
-          height: ge.length > 0 ? he.d.EFFECT_ICON_SIZE : 0
-        },
-        fe = oe && Ze(oe, "nametag") ? je(oe) : 0,
-        Ie = Fe(null === Te || void 0 === Te ? void 0 : Te.height, Qe),
-        ie = oe && Ze(oe, "healthbar") ? je(oe) : 0,
-        Oe = "never" === (null !== (xe = null === Te || void 0 === Te ? void 0 : Te.display) && void 0 !== xe ? xe : "onDamage") ? 0 : Ie + ie,
-        ce = Math.max(Ce.height, fe),
-        ae = Math.max(he.d.VERTICAL_PADDING, Oe, fe);
-      let be = Math.max(re.width, Be.width, Ce.width);
-      if (oe) {
-        const ee = je(oe) + he.d.HORIZONTAL_PADDING / 2;
-        be = Math.max(be, Math.max(re.width, Be.width) + he.d.HORIZONTAL_PADDING + 2 * ee)
-      }
-      const eP = re.height + Be.height + ce + ae,
-        PP = re.width + he.d.HORIZONTAL_PADDING,
-        NP = Be.width + he.d.HORIZONTAL_PADDING,
-        MP = Math.max(PP, NP),
-        qP = (be - MP) / 2,
-        yP = Math.max(Ce.height, fe);
-      return {
-        width: be,
-        height: eP,
-        draw: ee => {
-          const Pe = [],
-            Me = {
-              x: qP,
-              y: yP,
-              width: MP,
-              height: re.height
-            };
-          if ((0, te.v)(ee, Ke.backgroundColor, Me, le), (0, he.n)(Ae, (be - PP) / 2 + he.d.HORIZONTAL_PADDING / 2, yP, re.height, ee, Ne, Pe), Ee) {
-            const Me = yP + re.height,
-              qe = {
-                x: qP,
-                y: Me,
-                width: MP,
-                height: Be.height
-              };
-            (0, te.v)(ee, Ke.subtitleBackgroundColor, qe, se), (0, he.n)(Ee, (be - NP) / 2 + he.d.HORIZONTAL_PADDING / 2, Me, Be.height, ee, Ne, Pe)
-          }
-          let qe = null;
-          if (null !== Ge) {
-            const Pe = eP - Ie - ie;
-            null !== Te && void 0 !== Te && Te.backgroundColour && (ee.fillStyle = Te.backgroundColour, ee.fillRect(qP, Pe, MP, Ie)), ee.fillStyle = function(ee, Pe) {
-              const Ne = null === ee || void 0 === ee ? void 0 : ee.foregroundColour;
-              if ("string" === typeof Ne) return Ne;
-              const Me = [...Array.isArray(Ne) && Ne.length > 0 ? Ne : ue].sort(((ee, Pe) => ee.healthFraction - Pe.healthFraction)),
-                qe = Me.find((ee => Pe <= ee.healthFraction));
-              return (null !== qe && void 0 !== qe ? qe : Me[Me.length - 1]).colour
-            }(Te, Ge), ee.fillRect(qP, Pe, Math.round(MP * Ge), Ie), qe = {
-              x: qP,
-              y: Pe,
-              width: MP,
-              height: Ie
-            }
-          }
-          if (oe) {
-            const Pe = [];
-            Ze(oe, "nametag") && Pe.push({
-              x: qP,
-              y: yP,
-              width: MP,
-              height: re.height + (Ee ? Be.height : 0)
-            }), qe && Ze(oe, "healthbar") && Pe.push(qe), Pe.length > 0 && function(ee, Pe, Ne) {
-              const Me = Se(Pe),
-                qe = Me / 2,
-                ye = ee => ee.width > 0 && ee.height > 0,
-                le = Ne.map((ee => ({
-                  x: ee.x + qe,
-                  y: ee.y + qe,
-                  width: ee.width - Me,
-                  height: ee.height - Me
-                }))).filter(ye);
-              if (0 === le.length) return;
-              const se = Pe => {
-                const Ne = Pe.filter(ye);
-                if (0 !== Ne.length) {
-                  ee.beginPath();
-                  for (const Pe of Ne) ee.rect(Pe.x, Pe.y, Pe.width, Pe.height);
-                  ee.stroke()
-                }
-              };
-              if (ee.save(), (0, te.A)(ee, "strokeStyle", (0, te.n)(ee, Pe.colour, (0, te.h)(le), "black"), "black"), ee.lineWidth = Me, ee.lineJoin = "round", "glow" === Pe.style) {
-                var Qe;
-                (0, te.A)(ee, "shadowColor", null !== (Qe = (0, Ye.f)(Pe.colour)) && void 0 !== Qe ? Qe : "black", "black"), ee.shadowBlur = Me * Re, se(le), se(le)
-              } else if ("double" === Pe.style) {
-                se(le);
-                const ee = Me + 2;
-                se(le.map((Pe => ({
-                  x: Pe.x + ee,
-                  y: Pe.y + ee,
-                  width: Pe.width - 2 * ee,
-                  height: Pe.height - 2 * ee
-                }))))
-              } else se(le);
-              ee.restore()
-            }(ee, oe, Pe)
-          }(0, he.j)(Pe, ee);
-          for (let ye = 0; ye < ge.length; ye++) {
-            const Pe = Ne.effectImage(ge[ye]);
-            Pe && (ee.imageSmoothingEnabled = !1, ee.drawImage(Pe, 5 + Xe * ye, 5, He, He))
-          }
-        }
-      }
-    }
-  },
-  41192: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => le,
-      f: () => Fe,
-      h: () => ue,
-      j: () => je,
-      m: () => Ze,
-      n: () => Se,
-      p: () => Re,
-      t: () => me
-    });
-    var Me = Ne(738),
-      qe = Ne(449),
-      ye = Ne(2849),
-      Ye = Ne(2844),
-      te = Ne(41195);
-    const le = {
-        DEFAULT_FONT_SIZE: 47,
-        DEFAULT_SUBTITLE_FONT_SIZE: 30,
-        HORIZONTAL_PADDING: 30,
-        VERTICAL_PADDING: 22,
-        TEXT_SHADOW_WIDTH: 2,
-        LINE_SPACING: 8,
-        EFFECT_ICON_SIZE: 70
-      },
-      se = 41;
-
-    function Qe(ee) {
-      return (0, ye.q)(ee.size, ee.face)
-    }
-
-    function xe(ee) {
-      return "object" === typeof ee && null !== ee
-    }
-
-    function Re(ee, Pe) {
-      const Ne = "number" === typeof ee ? ee : "string" === typeof ee ? Number(ee.replace("px", "")) : NaN;
-      return Number.isFinite(Ne) && Ne > 0 ? Ne : Pe
-    }
-
-    function Le(ee) {
-      return xe(ee) ? ee : void 0
-    }
-
-    function me(ee) {
-      const Pe = "number" === typeof ee ? Me.y[ee] : ee;
-      return "string" === typeof Pe && Object.hasOwn(Me.g, Pe) ? Me.g[Pe] : void 0
-    }
-
-    function he(ee, Pe) {
-      return "string" === typeof ee ? ee : xe(ee) ? "string" === typeof ee.translationKey ? Pe.translate(ee.translationKey, ee.params).map((ee => "string" === typeof ee ? ee : ee.icon)).join("") : "string" === typeof ee.entityName ? Pe.shownPlayerName(ee.entityName) : "" : void 0 === ee || null === ee ? "" : String(ee)
-    }
-
-    function ue(ee, Pe, Ne, Me) {
-      if (!Array.isArray(ee)) return [];
-      const Ye = [];
-      for (const He of ee) {
-        var te, se, Qe, me, ue;
-        if (xe(He) && "chatTag" in He) {
-          Ye.push({
-            kind: "rank",
-            rank: He
-          });
-          continue
-        }
-        if (xe(He) && "icon" in He && !("mainRGB" in He)) {
-          const ee = Le(He.style);
-          Ye.push({
-            kind: "icon",
-            icon: String(He.icon),
-            size: Re(null === ee || void 0 === ee ? void 0 : ee.fontSize, le.DEFAULT_FONT_SIZE),
-            colour: (0, qe.Yb)(ee),
-            opacity: (0, ye.j)(null === ee || void 0 === ee ? void 0 : ee.opacity)
-          });
-          continue
-        }
-        if (xe(He) && (0, qe.tb)(He)) {
-          const ee = He;
-          Ye.push({
-            kind: "bar",
-            bar: ee,
-            ...(0, ye.w)(ee, Pe)
-          });
-          continue
-        }
-        let ee, Xe;
-        xe(He) && (0, qe.qb)(He) ? (ee = Ne.keyBindingText(String(He.action)), Xe = Le(He.style)) : xe(He) && "str" in He ? (ee = He.str, Xe = Le(He.style)) : (ee = He, Xe = xe(He) && "entityName" in He ? {
-          color: (0, qe.Yb)(Le(He.style))
-        } : void 0);
-        const de = Re(null === (te = Xe) || void 0 === te ? void 0 : te.fontSize, Pe),
-          Ve = null !== (se = (0, qe.Yb)(Xe)) && void 0 !== se ? se : Me,
-          Fe = {
-            fontWeight: null === (Qe = Xe) || void 0 === Qe ? void 0 : Qe.fontWeight,
-            fontStyle: null === (me = Xe) || void 0 === me ? void 0 : me.fontStyle
+    function qE(EE, mE, XE) {
+      return function(EE) {
+        return void 0 !== EE && "function" !== typeof EE
+      }(XE) ? function(EE, mE, XE) {
+        const uE = mE.flags.replace(/[gy]/g, ""),
+          OE = new RegExp(`[^${XE}](?:${mE.source})`, `${uE}g`),
+          pE = [],
+          lE = XE => {
+            const uE = XE.index + XE[0].length;
+            return ("" === XE[0] ? cE(EE, mE, uE) : uE) - 1
           },
-          Se = (0, ye.j)(null === (ue = Xe) || void 0 === ue ? void 0 : ue.opacity);
-        if (xe(ee) && "string" === typeof ee.translationKey) {
-          const Pe = Ne.translate(ee.translationKey, ee.params);
-          if (Pe.some((ee => "string" !== typeof ee))) {
-            for (const ee of Pe) Ye.push("string" === typeof ee ? {
-              kind: "text",
-              text: ee,
-              size: de,
-              colour: Ve,
-              face: Fe,
-              opacity: Se
-            } : {
-              kind: "icon",
-              icon: ee.icon,
-              size: de,
-              opacity: Se
-            });
-            continue
-          }
+          UE = new RegExp(`(?:${mE.source})`, `${uE}y`).exec(EE);
+        if (UE) {
+          if (pE.push(UE), !mE.global) return pE;
+          OE.lastIndex = lE(UE)
         }
-        Ye.push({
-          kind: "text",
-          text: he(ee, Ne),
-          size: de,
-          colour: Ve,
-          face: Fe,
-          opacity: Se
-        })
-      }
-      return Ye
-    }
-
-    function He(ee) {
-      return void 0 !== ee && "rank" !== ee.kind
-    }
-
-    function Xe(ee, Pe) {
-      const Ne = He(ee),
-        Me = He(Pe);
-      return void 0 === ee && !Me || !Ne && void 0 === Pe ? 0 : Ne !== Me ? .5 * le.HORIZONTAL_PADDING : 0
-    }
-
-    function de(ee) {
-      return "bar" === ee.kind ? ee.height : "rank" === ee.kind ? le.DEFAULT_FONT_SIZE : ee.size
-    }
-
-    function Ve(ee, Pe, Ne) {
-      return "icon" === ee.kind ? ee.size : "bar" === ee.kind ? ee.width : "rank" === ee.kind ? ee.rank.icon === Me.k ? Ye.e + le.HORIZONTAL_PADDING : function(ee, Pe) {
-        const Ne = Pe.rankIcon(ee.rank.icon);
-        return Ne ? se * (Ne.width / Ne.height) : se
-      }(ee, Ne) + le.HORIZONTAL_PADDING : (Ne.glyphsShown(ee.text), Pe.font = Qe(ee), Pe.measureText(ee.text).width)
-    }
-
-    function Fe(ee, Pe, Ne) {
-      if (0 === ee.length) return {
-        width: 0,
-        height: 0,
-        sizes: []
-      };
-      let Me = 0;
-      for (const Ye of ee) Me = Math.max(Me, de(Ye));
-      const qe = [];
-      let ye = Xe(void 0, ee[0]);
-      for (let Ye = 0; Ye < ee.length; Ye++) {
-        const Me = ye;
-        ye += Ve(ee[Ye], Pe, Ne), ye += Xe(ee[Ye], ee[Ye + 1]), qe.push({
-          x: Me,
-          width: ye - Me
-        })
-      }
-      return {
-        width: ye,
-        height: Me + le.VERTICAL_PADDING,
-        sizes: qe
-      }
-    }
-
-    function Se(ee, Pe, Ne, Me, qe, ye, Ye) {
-      Pe += Xe(void 0, ee[0]);
-      for (let te = 0; te < ee.length; te++) {
-        const le = Ze(ee[te], Pe, Ne, Me, qe, ye, Ye);
-        Pe += 0 === le ? 0 : le + Xe(ee[te], ee[te + 1])
-      }
-    }
-
-    function Ze(ee, Pe, Ne, qe, xe, Re, Le, me) {
-      var he;
-      if ("icon" === ee.kind) {
-        var ue;
-        const Me = Ne + le.VERTICAL_PADDING / 2,
-          qe = null !== (ue = ee.opacity) && void 0 !== ue ? ue : 1,
-          ye = (0, te.i)(ee.icon);
-        var He;
-        if (ye) return Ke(ye, Pe, Me, ee.size, null !== (He = ee.colour) && void 0 !== He ? He : "white", qe, xe), ee.size;
-        if ((0, te.k)(ee.icon, Re.isItemName)) {
-          const Ne = Re.rankIcon(ee.icon);
-          var Xe;
-          if (Ne) Ke(Ne, Pe, Me, ee.size, null !== (Xe = ee.colour) && void 0 !== Xe ? Xe : "white", qe, xe);
-          return ee.size
+        for (let DE = OE.exec(EE); DE; DE = OE.exec(EE)) {
+          const XE = cE(EE, mE, DE.index) - DE.index;
+          if (DE[0] = DE[0].slice(XE), DE.index += XE, pE.push(DE), !mE.global) break;
+          OE.lastIndex = lE(DE)
         }
-        const Ye = Re.iconImage(ee.icon);
-        return Ye && Le.push({
-          image: Ye,
-          x: Pe,
-          y: Me,
-          size: ee.size,
-          opacity: qe
-        }), ee.size
-      }
-      if ("bar" === ee.kind) return (0, ye.u)(xe, ee.bar, {
-        x: Pe,
-        y: Ne + (qe - ee.height) / 2,
-        width: ee.width,
-        height: ee.height
-      }), ee.width;
-      if ("rank" === ee.kind) {
-        const ye = null !== me && void 0 !== me ? me : Ve(ee, xe, Re);
-        return function(ee, Pe, Ne, qe, ye, te, le) {
-          var Qe, xe;
-          const {
-            rank: Re
-          } = ee;
-          if (Re.icon === Me.k) return void(0, Ye.i)(te, Pe, Ne, qe, ye, ((ee, Pe, Ne, Me, qe, ye) => {
-            ze(te, ee, Pe, Ne, Me, qe, ye)
-          }));
-          te.fillStyle = Re.mainRGB, te.fillRect(Pe, Ne, qe, ye);
-          const Le = le.rankIcon(Re.icon);
-          if (!Le) return;
-          const me = se / Le.height,
-            he = Pe + (qe - Le.width * me) / 2,
-            ue = Ne + (ye - se) / 2;
-          ze(te, new Path2D(Le.path), he, ue, me, (null === (Qe = Re.nameTag) || void 0 === Qe ? void 0 : Qe.iconRGB) || "white", (null === (xe = Re.nameTag) || void 0 === xe ? void 0 : xe.iconShadowRGB) || "black")
-        }(ee, Pe, Ne, ye, qe, xe, Re), ye
-      }
-      if (0 === ee.text.length) return 0;
-      const de = Qe(ee);
-      xe.font = de;
-      const Fe = null !== me && void 0 !== me ? me : xe.measureText(ee.text).width;
-      return (0, ye.D)(xe, null !== (he = ee.opacity) && void 0 !== he ? he : 1, (() => {
-        var Me;
-        ! function(ee, Pe, Ne, Me, qe, ye) {
-          const Ye = le.TEXT_SHADOW_WIDTH;
-          ye.font = Me, ye.fillStyle = "black";
-          for (const te of [-1, 1])
-            for (const Me of [-1, 1]) ye.fillText(ee, Pe + Ye * te, Ne + Ye * Me);
-          ye.fillStyle = qe, ye.fillText(ee, Pe, Ne)
-        }(ee.text, Pe, Ne + qe - le.VERTICAL_PADDING + 5, de, null !== (Me = ee.colour) && void 0 !== Me ? Me : "white", xe)
-      })), Fe
+        return pE
+      }(EE, mE, XE.notAfter) : function(EE, mE, XE) {
+        const uE = new RegExp(mE.source, `${mE.flags.replace(/[gy]/g,"")}g`),
+          OE = [];
+        for (let pE = uE.exec(EE); pE; pE = uE.exec(EE))
+          if (!XE || XE(pE)) {
+            if (OE.push(pE), !mE.global) break;
+            "" === pE[0] && (uE.lastIndex = cE(EE, mE, uE.lastIndex))
+          } else uE.lastIndex = cE(EE, mE, pE.index);
+        return OE
+      }(EE, mE, XE)
     }
 
-    function je(ee, Pe) {
-      for (const {
-          image: Ne,
-          x: Me,
-          y: qe,
-          size: Ye,
-          opacity: te
-        }
-        of ee) Pe.imageSmoothingEnabled = !1, (0, ye.D)(Pe, te, (() => {
-        Pe.drawImage(Ne, Me, qe, Ye, Ye)
-      }))
+    function CE(EE, mE, XE, uE) {
+      let OE = "",
+        pE = 0;
+      for (const lE of qE(EE, mE, XE)) OE += EE.slice(pE, lE.index) + uE(lE), pE = lE.index + lE[0].length;
+      return OE + EE.slice(pE)
     }
 
-    function Ke(ee, Pe, Ne, Me, qe, Ye, te) {
-      const le = Me / Math.max(ee.width, ee.height);
-      (0, ye.D)(te, Ye, (() => {
-        ze(te, new Path2D(ee.path), Pe + (Me - ee.width * le) / 2, Ne + (Me - ee.height * le) / 2, le, qe, "black")
-      }))
+    function IE(EE, mE, XE) {
+      const uE = [];
+      let OE = 0;
+      for (const pE of qE(EE, mE, XE)) uE.push(EE.slice(OE, pE.index)), OE = pE.index + pE[0].length;
+      return [...uE, EE.slice(OE)]
     }
 
-    function ze(ee, Pe, Ne, Me, qe, ye, Ye) {
-      const te = le.TEXT_SHADOW_WIDTH;
-      for (const le of [-1, 1])
-        for (const ye of [-1, 1]) We(ee, Pe, Ne + te * le, Me + te * ye, qe, Ye);
-      We(ee, Pe, Ne, Me, qe, ye)
-    }
-
-    function We(ee, Pe, Ne, Me, qe, ye) {
-      ee.save(), ee.translate(Ne, Me), ee.scale(qe, qe), ee.fillStyle = ye, ee.fill(Pe), ee.restore()
+    function cE(EE, mE, XE) {
+      var uE;
+      return XE + (mE.unicode && (null !== (uE = EE.codePointAt(XE)) && void 0 !== uE ? uE : 0) > 65535 ? 2 : 1)
     }
   },
-  41278: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => PP,
-      f: () => tP,
-      h: () => Oe,
-      k: () => ae,
-      l: () => be,
-      o: () => eP,
-      p: () => QP,
-      q: () => ce,
-      r: () => Ie
-    });
-    var Me = Ne(7881),
-      qe = Ne(9722),
-      ye = Ne(38923),
-      Ye = Ne(6316),
-      te = Ne(6314),
-      le = Ne(1886),
-      se = Ne(41183),
-      Qe = Ne(99),
-      xe = Ne(1600),
-      Re = Ne(41220),
-      Le = Ne(41280),
-      me = Ne(459),
-      he = Ne(41282);
-    const ue = "Jetbrains Mono",
-      He = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
-      Xe = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
-
-    function de(ee) {
-      return ee.split(",").map((ee => {
-        const [Pe, Ne = Pe] = ee.slice(2).split("-");
-        return [parseInt(Pe, 16), parseInt(Ne, 16)]
-      }))
+  54129: EE => {
+    function mE(EE) {
+      var mE = new Error("Cannot find module '" + EE + "'");
+      throw mE.code = "MODULE_NOT_FOUND", mE
     }
-    const Ve = {
-        latin: de(He),
-        rest: de(Xe)
-      },
-      Fe = new RegExp(`[${Ve.rest.map((ee=>{let[Pe,Ne]=ee;return`\\u{${Pe.toString(16)}}-\\u{${Ne.toString(16)}}`})).join("")}]`, "u");
-
-    function Se(ee) {
-      return Pe => {
-        console.warn(`[bloxd-wasm-client] the text font's ${ee} file did not load`, Pe)
-      }
-    }
-    const Ze = ["latin", "rest"];
-    const je = new Set,
-      Ke = new Set;
-    let ze = !1;
-    var We = Ne(41297),
-      ke = Ne(12094),
-      De = Ne(11457),
-      Je = Ne(11619),
-      ve = Ne(11778),
-      pe = Ne(11915),
-      Ae = Ne(11925),
-      ne = Ne(11947),
-      Ue = Ne(41195);
-    const we = {
-        youtube: ke.g,
-        "person-military-pointing": De.e,
-        sparkle: Je.h,
-        user: ve.e,
-        wifi: pe.faWifi,
-        wrench: Ae.e,
-        zap: ne.g,
-        ...Re.e
-      },
-      Ee = new Map(Object.entries(we).map((ee => {
-        let [Pe, Ne] = ee;
-        return [Pe, (0, Ue.e)(Ne)]
-      })));
-    let Te = !1;
-    const oe = new Set;
-    const ge = 397,
-      Ge = 1,
-      re = {
-        translate: ee => [ee],
-        keyBindingText: ee => ee,
-        socialBadge: () => null,
-        hiddenNames: {},
-        loadsFontRest: !1
-      };
-    let Be = null,
-      Ce = 0,
-      fe = "none";
-
-    function Ie() {
-      return Ce
-    }
-    const ie = new Set;
-
-    function Oe(ee) {
-      return ie.add(ee), () => {
-        ie.delete(ee)
-      }
-    }
-
-    function ce() {
-      Ce++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? (je.clear(), Ke.clear(), ze = !1, fe = "all") : "none" === fe && (fe = "notBoards");
-      for (const ee of ie) ee()
-    }(0, Re.n)((() => {
-      ce(!1)
-    })), (0, le.q)((() => {
-      (function() {
-        const ee = Te;
-        return Te = !1, ee
-      })() && ce(!1)
-    }));
-    const ae = new class {
-      constructor(ee) {
-        this.loaded = ee, this.latin = null, this.landed = new Set, this.rest = null, this.restWanted = !1
-      }
-      load() {
-        if (null === this.latin) {
-          this.latin = new FontFace(ue, `url(${(0,he.e)()}) format("woff2")`, {
-            unicodeRange: He
-          }).load().then((ee => {
-            document.fonts.add(ee), this.land("latin")
-          }), Se("Latin"));
-          const ee = new FontFace(ue, `url(${(0,he.f)()}) format("woff2")`, {
-            unicodeRange: Xe,
-            display: "swap"
-          });
-          document.fonts.add(ee), ee.loaded.then((() => {
-            this.land("rest")
-          }), Se("rest")), this.rest = ee, this.restWanted && ee.load()
-        }
-        return this.latin
-      }
-      land(ee) {
-        this.landed.add(ee), this.loaded(ee)
-      }
-      drawsWithout(ee, Pe) {
-        return !this.landed.has(ee) && ("latin" === ee || Fe.test(Pe) || Pe.includes("\\u"))
-      }
-      loadRest() {
-        var ee;
-        this.restWanted || (this.restWanted = !0, null === (ee = this.rest) || void 0 === ee || ee.load())
-      }
-      async untilLoadedFor(ee) {
-        await this.load(), this.loadFor(ee), await document.fonts.load(`16px '${ue}'`, ee).catch((Pe => {
-          console.warn("[bloxd-wasm-client] the text font did not load for", ee, Pe)
-        }))
-      }
-      loadFor(ee) {
-        !this.restWanted && Fe.test(ee) && this.loadRest()
-      }
-    }((ee => {
-      ce(function(ee) {
-        return je.has(ee)
-      }(ee))
-    }));
-
-    function be(ee) {
-      Object.assign(re, ee), re.loadsFontRest && ae.loadRest(), ce(!1)
-    }
-
-    function eP(ee) {
-      if (ee === Be) return;
-      const Pe = Be;
-      Be = ee,
-        function(ee) {
-          if (ze) return !0;
-          const Pe = ee.flatMap((ee => null === ee ? [] : [(0, me.gc)(ee)]));
-          for (const Ne of Ke)
-            for (const ee of Pe)
-              if (Ne.includes(ee)) return !0;
-          return !1
-        }([Pe, ee]) && ce()
-    }
-
-    function PP(ee) {
-      if ("none" === fe || null === ee) return;
-      ee(ge, "all" === fe ? 0 : Ge, new Uint8Array(0)) && (fe = "none")
-    }
-    const NP = new Map,
-      MP = new Map;
-
-    function qP(ee, Pe, Ne) {
-      var Me;
-      const qe = Ne ? `${ee}#${Ne.join(",")}` : ee,
-        ye = NP.get(qe);
-      if (ye) return ye.image;
-      const Ye = {
-        image: null !== (Me = MP.get(qe)) && void 0 !== Me ? Me : null
-      };
-      return NP.set(qe, Ye), Pe().then((async ee => {
-        if (null === ee) return null;
-        const Pe = new Image;
-        Pe.crossOrigin = "anonymous", Pe.src = ee, await Pe.decode();
-        const Me = await createImageBitmap(Pe);
-        if (!Ne) return Me;
-        try {
-          return function(ee, Pe) {
-            let [Ne, Me, qe] = Pe;
-            const ye = (0, se.h)(ee.width, ee.height),
-              {
-                canvas: Ye
-              } = ye;
-            return ye.drawImage(ee, 0, 0), ye.globalCompositeOperation = "multiply", ye.fillStyle = `rgb(${Ne}, ${Me}, ${qe})`, ye.fillRect(0, 0, Ye.width, Ye.height), ye.globalCompositeOperation = "destination-in", ye.drawImage(ee, 0, 0), Ye
-          }(Me, Ne)
-        } finally {
-          Me.close()
-        }
-      })).then((ee => {
-        NP.get(qe) === Ye && MP.delete(qe), ee !== Ye.image && (Ye.image = ee, ce(!1))
-      }), (Pe => {
-        console.warn(`[bloxd-wasm-client] text icon ${ee} did not load`, Pe), NP.get(qe) === Ye && (NP.delete(qe), MP.delete(qe), null !== Ye.image && ce(!1))
-      })), Ye.image
-    }(0, Le.e)((() => {
-      MP.clear();
-      for (const [ee, {
-          image: Pe
-        }] of NP) null !== Pe && MP.set(ee, Pe);
-      NP.clear(), ce(!1)
-    }));
-    const yP = new Set(Me.b),
-      YP = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
-
-    function tP() {
-      (0, We.h)().catch((() => {}))
-    }
-
-    function lP(ee) {
-      return yP.has(ee) ? qP(`icon:${ee}`, (async () => {
-        var Pe, Ne;
-        return null !== (Pe = null === (Ne = (0, Le.l)()) || void 0 === Ne ? void 0 : Ne.textureUrl(ee)) && void 0 !== Pe ? Pe : (await (0, We.d)()).ingameIconUrl(ee)
-      })) : null
-    }
-    let sP = "unasked";
-    const QP = {
-      get canSeeRealPlayerNames() {
-        return Qe.featureFlags.canSeeRealPlayerNames
-      },
-      get canSeePlayerWrittenText() {
-        return Qe.featureFlags.canSeePlayerWrittenText
-      },
-      get localPlayerDbId() {
-        return Be
-      },
-      shownPlayerName: ee => (0, xe.g)(ee, re.hiddenNames),
-      translate: (ee, Pe) => {
-        const Ne = "object" === typeof Pe && null !== Pe ? Pe : void 0;
-        return re.translate(ee, (0, xe.i)(Ne, re.hiddenNames))
-      },
-      keyBindingText: ee => re.keyBindingText(ee),
-      socialBadge: ee => re.socialBadge(ee, re.hiddenNames),
-      iconImage: function(ee) {
-        if (yP.has(ee)) return lP(ee);
-        if ("unasked" === sP && (sP = "loading", (0, te.d)().then((() => {
-            sP = "in", ce(!1)
-          }), (ee => {
-            sP = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", ee)
-          }))), "in" !== sP) return null;
-        const Pe = (0, Ye.c)(ee),
-          Ne = void 0 === Pe ? void 0 : (0, ye.itemTypeNameOf)(Pe);
-        if ("Gun" === Ne) return null;
-        const Me = (0, te.b)(ee),
-          le = void 0 !== Ne && YP.has(Ne);
-        if (le && void 0 === Me) return null;
-        const se = void 0 !== Pe && "GrayscaleArmour" === (0, ye.itemTypeOf)(Pe) || Object.hasOwn(qe.c, ee),
-          Qe = null !== Me && void 0 !== Me ? Me : ee;
-        return qP(le ? `block:${Qe}` : `item:${Qe}`, (async () => {
-          var ee, Pe;
-          const Ne = (0, Le.l)(),
-            Me = await (0, We.h)();
-          return null !== (ee = null !== (Pe = null === Ne || void 0 === Ne ? void 0 : Ne.textureUrl(Qe)) && void 0 !== Pe ? Pe : Me.itemSpriteUrl(Qe)) && void 0 !== ee ? ee : le ? null : Me.notFoundUrl()
-        }), se ? (0, qe.g)(ee) : void 0)
-      },
-      effectImage: lP,
-      rankIcon: function(ee) {
-        const Pe = Ee.get(ee);
-        if (Pe) return Pe;
-        const Ne = (0, Ue.n)(ee);
-        return Ne ? (Ee.set(ee, Ne), Ne) : ((0, Ue.j)() ? oe.has(ee) || (oe.add(ee), console.warn(`[bloxd-wasm-client] unknown rank icon "${ee}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : Te = !0, null)
-      },
-      isItemName: ee => void 0 !== (0, Ye.c)(ee),
-      glyphsShown: ee => {
-        ae.loadFor(ee)
-      },
-      boardDrawn: (ee, Pe) => {
-        ! function(ee, Pe, Ne) {
-          for (const Me of Ze) Ne.drawsWithout(Me, ee) && je.add(Me);
-          !Pe || ze || Ke.has(ee) || (Ke.add(ee), Ke.size > 64 && (Ke.clear(), ze = !0))
-        }(ee, Pe, ae)
-      }
-    }
+    mE.keys = () => [], mE.resolve = mE, mE.id = 54129, EE.exports = mE
   },
-  41282: (ee, Pe, Ne) => {
-    function Me() {
-      return Ne(41290)
-    }
-
-    function qe() {
-      return Ne(41292)
-    }
-
-    function ye(ee) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(ee)
-    }
-    Ne.d(Pe, {
-      b: () => ye,
-      e: () => Me,
-      f: () => qe
-    })
-  },
-  9722: (ee, Pe, Ne) => {
-    function Me(ee) {
-      let Pe = ye[ee];
-      const Ne = ee.split(" ");
-      if (Ne.splice(Ne.length - 2, 2), Ne.length > 0) {
-        const ee = Ne.join(" "),
-          Me = qe[ee];
-        Me && (Pe = Me)
-      }
-      return Pe
-    }
-    Ne.d(Pe, {
-      c: () => ye,
-      g: () => Me
-    });
-    const qe = {
-        Black: [29, 29, 33],
-        Red: [176, 46, 38],
-        Green: [94, 124, 22],
-        Brown: [131, 84, 50],
-        Blue: [60, 68, 170],
-        Purple: [137, 50, 184],
-        Cyan: [22, 156, 156],
-        "Light Gray": [157, 157, 151],
-        Gray: [71, 79, 82],
-        Pink: [243, 139, 170],
-        Lime: [128, 199, 31],
-        Yellow: [254, 216, 61],
-        "Light Blue": [58, 179, 218],
-        Magenta: [199, 78, 189],
-        Orange: [249, 128, 29],
-        White: [249, 255, 254]
-      },
-      ye = {
-        "Wood Helmet": [163, 120, 69],
-        "Wood Chestplate": [163, 120, 69],
-        "Wood Leggings": [163, 120, 69],
-        "Wood Boots": [163, 120, 69],
-        "Wood Gauntlets": [163, 120, 69]
-      }
-  },
-  41202: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => qe,
-      g: () => he,
-      k: () => me,
-      n: () => xe
-    });
-    var Me = Ne(39051);
-    const qe = !1,
-      ye = 12e3,
-      Ye = 101,
-      te = Me.c,
-      le = (() => {
-        const ee = (ye / 1e3) ** (1 / (Ye - 2)),
-          Pe = 1e3 / te,
-          Ne = [0, 0];
-        for (let Me = 2; Me <= Ye; Me++) Ne.push(Ne[Me - 1] + Math.round(Pe * ee ** (Me - 2)) * te);
-        return Ne
-      })();
-
-    function se(ee) {
-      return ee < Ye ? le[ee + 1] - le[ee] : ye
-    }
-
-    function Qe(ee) {
-      return ee <= Ye ? le[Math.max(ee, 1)] : le[Ye] + (ee - Ye) * ye
-    }
-
-    function xe(ee) {
-      let Pe;
-      if (ee >= le[Ye]) Pe = Ye + Math.floor((ee - le[Ye]) / ye);
-      else
-        for (Pe = 1; le[Pe + 1] <= ee;) Pe++;
-      return {
-        level: Pe,
-        xpIntoLevel: ee - Qe(Pe),
-        xpForNextLevel: se(Pe)
-      }
-    }
-    const Re = [
-        ["plain", 1],
-        ["bronze", 10],
-        ["silver", 20],
-        ["gold", 30],
-        ["diamond", 40],
-        ["emerald", 60],
-        ["amethyst", 80],
-        ["ruby", 100]
-      ],
-      Le = {
-        plain: "#959eab",
-        bronze: "#e3965a",
-        silver: "#aac6ea",
-        gold: "#f5d142",
-        diamond: "#66e6f5",
-        emerald: "#5fe08a",
-        amethyst: "#c79bff",
-        ruby: "#ff6b81"
-      };
-
-    function me(ee) {
-      return Le[function(ee) {
-        var Pe;
-        return (null !== (Pe = Re.findLast((Pe => {
-          let [, Ne] = Pe;
-          return ee >= Ne
-        }))) && void 0 !== Pe ? Pe : Re[0])[0]
-      }(ee)]
-    }
-    const he = "trophy"
-  },
-  9714: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Me,
-      h: () => qe
-    });
-    const Me = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "minus", "minus-square", "mitten", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
-      qe = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "minus", "mitten", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wifi", "wrench", "x", "xmark"]
-  },
-  39051: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => Me
-    });
-    const Me = 10
-  },
-  7881: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => Me
-    });
-    const Me = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
-  },
-  41290: (ee, Pe, Ne) => {
-    ee.exports = Ne.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
-  },
-  41292: (ee, Pe, Ne) => {
-    ee.exports = Ne.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
-  }
+  54081: () => {},
+  54118: () => {},
+  54103: () => {},
+  54136: () => {},
+  54114: () => {},
+  54107: () => {},
+  54094: () => {},
+  54123: () => {}
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

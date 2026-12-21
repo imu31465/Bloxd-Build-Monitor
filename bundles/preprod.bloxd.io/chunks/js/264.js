@@ -1,254 +1,277 @@
 export const id = 264;
 export const ids = [264];
 export const modules = {
-  42160: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => de,
-      e: () => Xe,
-      g: () => ue,
-      h: () => He
+  38393: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      soundManager: () => SE,
+      soundVolumes: () => jE
     });
-    var Me = Ne(42166),
-      qe = Ne(42172);
-    const ye = "Plugin|SeasonPass|RewardsCredited",
-      Ye = 40;
-    const te = "Plugin|CreatorPurchases";
-    var le = Ne(13368),
-      se = Ne(42179),
-      Qe = Ne(4464),
-      xe = Ne(2640),
-      Re = Ne(1818),
-      Le = Ne(3437),
-      me = Ne(29);
-    let he = null;
+    var uE = XE(13259),
+      OE = XE(939),
+      pE = XE(7917),
+      lE = XE(13256),
+      UE = XE(38398),
+      DE = XE(38456),
+      qE = XE(3359);
 
-    function ue(ee) {
-      he = ee
+    function CE(EE) {
+      return EE === (0, qE.h)().iG ? (0, qE.h)().sG : EE
     }
-
-    function He() {
-      const ee = he;
-      return he = null, ee
-    }
-
-    function Xe(ee) {
-      return "refetchCode" === ee || ee === Me.e || ee === Me.c || "devDownloadJson" === ee || ee.startsWith("Plugin")
-    }
-
-    function de(ee, Pe) {
-      if ("refetchCode" !== ee)
-        if (ee !== Me.e)
-          if (ee !== Me.c)
-            if ("Plugin|WorldBuilder|WorldLinked" !== ee)
-              if ("Plugin|MobAiPlugin|ShowPetUi" !== ee)
-                if (ee !== qe.g && ee !== qe.j && ee !== qe.e)
-                  if (ee !== se.f)
-                    if (ee !== ye) {
-                      if (ee === te) {
-                        if (null === (0, Re.e)().websocketUrl) return;
-                        let Me = !1;
-                        return (0, Le.e)((() => {
-                          Me = !0
-                        })), void Promise.all([Ne.e(104), Ne.e(105), Ne.e(107), Ne.e(106), Ne.e(108), Ne.e(103), Ne.e(176)]).then((() => Ne(55419))).then((ee => {
-                          let {
-                            onCreatorPurchaseGameMessage: Ne
-                          } = ee;
-                          Me || Ne(Pe)
-                        })).catch((Ne => {
-                          console.error(`Game message ${ee} failed`, Ne);
-                          const qe = Pe;
-                          Me || "prompt" !== qe.cpMsg || xe.gameBridge.send("answerCreatorPurchase", {
-                            pQ: qe.cpPromptId,
-                            accepted: !1,
-                            AQ: 0
-                          })
-                        }))
-                      }
-                      if (ee !== le.h) Promise.all([Ne.e(158), Ne.e(155), Ne.e(150)]).then((() => Ne(55427))).then((Ne => {
-                        let {
-                          runClientGameMessage: Me
-                        } = Ne;
-                        Me(ee, Pe)
-                      })).catch((Pe => {
-                        console.error(`Game message ${ee} failed`, Pe)
-                      }));
-                      else {
-                        const Me = (0, le.e)(Pe);
-                        if (null === Me) return;
-                        Ne.e(262).then((() => Ne(13354))).then((ee => {
-                          let {
-                            openRankBenefitPopup: Pe
-                          } = ee;
-                          Pe(Me)
-                        })).catch((Pe => {
-                          console.error(`Game message ${ee} failed`, Pe)
-                        }))
-                      }
-                    } else {
-                      const Me = function(ee) {
-                        if (!Array.isArray(ee)) return null;
-                        const Pe = ee.filter((ee => "string" === typeof(null === ee || void 0 === ee ? void 0 : ee.name) && "number" === typeof(null === ee || void 0 === ee ? void 0 : ee.amount))).slice(0, Ye).map((ee => {
-                          let {
-                            name: Pe,
-                            amount: Ne
-                          } = ee;
-                          return {
-                            name: Pe,
-                            amount: Ne
-                          }
-                        }));
-                        return Pe.length > 0 ? Pe : null
-                      }(Pe);
-                      if (null === Me) return;
-                      Ne.e(377).then((() => Ne(55412))).then((ee => {
-                        let {
-                          openSeasonPassRewardsCreditedPopup: Pe
-                        } = ee;
-                        Pe(Me)
-                      })).catch((Pe => {
-                        console.error(`Game message ${ee} failed`, Pe)
-                      }))
-                    }
-      else(0, Qe.c)() && Promise.all([Ne.e(275), Ne.e(320), Ne.e(303)]).then((() => Ne(44136))).then((ee => {
+    var IE = XE(475),
+      cE = XE.n(IE),
+      LE = XE(38453),
+      ME = XE(33),
+      eE = XE(25),
+      AE = XE(38407),
+      PE = XE(38410),
+      oE = XE(38414),
+      JE = XE(38422),
+      TE = XE(38427),
+      yE = XE(38439),
+      bE = XE(38446),
+      HE = XE(38448);
+    const hE = new Set(["note"]),
+      jE = {
+        gunHeadshot: .96,
+        bulletShellBounce: .18,
+        firstPersonReload: .24,
+        thirdPersonReload: .08,
+        gunShot: .4
+      };
+    const zE = {
+      stop: () => zE,
+      fade: () => zE,
+      rate: () => zE,
+      stopsAtOnce: () => !1,
+      isAlive: () => !1,
+      getDurationMs: () => 0,
+      getVolume: () => 0,
+      getRelativeVolume: () => 0,
+      setRelativeVolume: () => zE,
+      setPannerAttr: () => zE,
+      setPosition: () => zE,
+      setMuffle: () => zE
+    };
+    class QE {
+      constructor(EE, mE) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new DE.d, this._volumeMultiplier.setMultiplierType("globalVolume", mE), this._howl = (0, UE.countDecodesAs)(new pE.Howl({
+          src: [...(0, uE.k)(EE).src],
+          pool: 15
+        }), "sound"), this._howl.once("loaderror", (() => {
+          this._loadFailed = !0
+        }))
+      }
+      play() {
+        let EE = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const mE = this._howl.play(lE.b);
+        EE && this._howl.loop(!0, mE);
+        let XE = 1;
+        (0, lE.f)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), mE);
+        const uE = {
+          stop: () => {
+            var EE;
+            return null === (EE = this.liveHowl()) || void 0 === EE || EE.stop(mE), uE
+          },
+          fade: (EE, XE, OE) => {
+            var pE;
+            return null === (pE = this.liveHowl()) || void 0 === pE || pE.fade(EE, XE, OE, mE), uE
+          },
+          rate: EE => {
+            var XE;
+            return null === (XE = this.liveHowl()) || void 0 === XE || XE.rate(EE, mE), uE
+          },
+          stopsAtOnce: () => this._howl.playing(mE) && !this._howl._playLock,
+          isAlive: () => {
+            const EE = this._howl._soundById(mE);
+            return !this._loadFailed && !!EE && !EE._ended
+          },
+          getDurationMs: () => this._howl._soundById(mE) ? 1e3 * this._howl.duration(mE) / this._howl.rate(mE) : 0,
+          getVolume: () => XE * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => XE,
+          setRelativeVolume: EE => {
+            if (EE > 1) throw new Error("Volume should be <= 1");
+            XE = eE.e.get("soundOnFromAd") ? EE : 0;
+            const OE = this.liveHowl();
+            return OE && (0, lE.f)(OE, Math.min(1, XE * this._volumeMultiplier.getTotalMultipliedVal()), mE), uE
+          },
+          setPannerAttr: EE => {
+            let {
+              coneInnerAngle: XE,
+              coneOuterAngle: OE = 360,
+              coneOuterGain: pE,
+              distanceModel: lE,
+              maxDistance: UE,
+              panningModel: DE,
+              refDistance: qE,
+              rolloffFactor: CE
+            } = EE;
+            return this._setPannerAttr({
+              id: mE,
+              coneInnerAngle: XE,
+              coneOuterAngle: OE,
+              coneOuterGain: pE,
+              distanceModel: lE,
+              maxDistance: UE,
+              panningModel: DE,
+              refDistance: qE,
+              rolloffFactor: CE
+            }), uE
+          },
+          setPosition: EE => {
+            var XE;
+            return null === (XE = this.liveHowl()) || void 0 === XE || XE.pos(EE[2], EE[1], EE[0], mE), uE
+          },
+          setMuffle: EE => {
+            const XE = this.liveHowl();
+            return XE && (0, HE.c)(XE, mE, EE), uE
+          }
+        };
+        return uE
+      }
+      liveHowl() {
+        return this._unloaded ? null : this._howl
+      }
+      loaded() {
+        return "loaded" === this._howl.state()
+      }
+      unloadOnceIdle() {
+        (0, lE.h)(this._howl, (() => {
+          this._unloaded = !0
+        }))
+      }
+      setGlobalVolume(EE) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", EE), this._howl.volume(EE)
+      }
+      _setPannerAttr(EE) {
         let {
-          achievementClientState: Ne
-        } = ee;
-        Ne.applyServerMessage(Pe)
-      })).catch((ee => {
-        console.error("Achievements message failed", ee)
-      }));
-      else Ne.e(376).then((() => Ne(55405))).then((Ne => {
-        let {
-          handleLobbyPromoMessage: Me
-        } = Ne;
-        Me(ee, Pe)
-      })).catch((Pe => {
-        console.error(`Game message ${ee} failed`, Pe)
-      }));
-      else me.l.Dx("showPetUi", Pe);
-      else me.l.Dx("WorldLinkedSchematic", Pe);
-      else me.l.Dx("codeBlockRun", Pe);
-      else me.l.Dx("worldCodeCallbackActivity", Pe);
-      else me.l.Dx("refetchCode")
-    }
-  },
-  42172: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Ye,
-      g: () => qe,
-      j: () => ye,
-      m: () => te,
-      q: () => le
-    });
-    var Me = Ne(792);
-    const qe = "Plugin|LobbyPromo|Offer",
-      ye = "Plugin|LobbyPromo|Open",
-      Ye = "Plugin|LobbyPromo|Close",
-      te = "lobbyPromoShown";
-
-    function le(ee) {
-      if (null === ee || "object" !== typeof ee) return null;
-      const Pe = ee.pack;
-      return (0, Me.x)(Pe) ? {
-        pack: Pe
-      } : null
-    }
-  },
-  42179: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => qe,
-      f: () => Me,
-      j: () => te
-    });
-    const Me = "Plugin|Achievements",
-      qe = 8,
-      ye = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
-
-    function Ye(ee) {
-      return "object" === typeof ee && null !== ee && !Array.isArray(ee)
-    }
-
-    function te(ee) {
-      return Ye(ee) && ye.includes(ee.achKind) ? ee : (console.warn("Ignored a malformed achievements message"), null)
-    }
-  },
-  13368: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => le,
-      f: () => Ye,
-      h: () => Me
-    });
-    const Me = "Plugin|RankBenefits|Popup",
-      qe = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
-      ye = 32,
-      Ye = 4e3,
-      te = 200;
-
-    function le(ee) {
-      if ("object" !== typeof ee || null === ee) return null;
-      const {
-        benefit: Pe,
-        titleKey: Ne,
-        textKey: Me,
-        params: Ye,
-        lapsed: le,
-        textKeyNoPurchase: se,
-        details: Qe,
-        noteKey: xe,
-        onlyWhereSold: Re,
-        limitLine: Le
-      } = ee;
-      if (me = Pe, !qe.includes(me) || "string" !== typeof Ne || "string" !== typeof Me || "boolean" !== typeof le) return null;
-      var me;
-      const he = {};
-      if ("object" === typeof Ye && null !== Ye)
-        for (const [qe, ye] of Object.entries(Ye)) "string" !== typeof ye && "number" !== typeof ye || (he[qe] = ye);
-      const ue = Array.isArray(Qe) ? Qe.filter((ee => "string" === typeof ee)).slice(0, ye) : [];
-      return {
-        benefit: Pe,
-        titleKey: Ne,
-        textKey: Me,
-        params: he,
-        lapsed: le,
-        ..."string" === typeof se ? {
-          textKeyNoPurchase: se
-        } : {},
-        ...ue.length > 0 ? {
-          details: ue
-        } : {},
-        ..."string" === typeof xe ? {
-          noteKey: xe
-        } : {},
-        ...!0 === Re ? {
-          onlyWhereSold: Re
-        } : {},
-        ..."string" === typeof Le && "" !== Le ? {
-          limitLine: Le.slice(0, te)
-        } : {}
+          id: mE,
+          coneInnerAngle: XE = 360,
+          coneOuterAngle: uE = 360,
+          coneOuterGain: OE = 0,
+          distanceModel: pE = "inverse",
+          maxDistance: lE = 1e3,
+          panningModel: UE = "HRTF",
+          refDistance: DE = LE.f,
+          rolloffFactor: qE = 1
+        } = EE;
+        const CE = this.liveHowl();
+        if (null === CE) return;
+        CE.pannerAttr({
+          coneOuterAngle: uE
+        }, mE);
+        const IE = {
+          coneInnerAngle: XE,
+          coneOuterAngle: uE,
+          coneOuterGain: OE,
+          distanceModel: pE,
+          maxDistance: lE,
+          panningModel: UE,
+          refDistance: DE,
+          rolloffFactor: qE
+        };
+        CE.pannerAttr(IE, mE)
       }
     }
-  },
-  42166: (ee, Pe, Ne) => {
-    function Me(ee) {
-      return "error" === ee || "notStarted" === ee
+    const SE = new class {
+      constructor() {
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new AE.b, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, ME.n.subscribe("appManagerUpdated|soundVolume", (EE => {
+          const mE = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const XE of mE) XE.setGlobalVolume(EE)
+        }))
+      }
+      play(EE, mE) {
+        var XE;
+        let pE, lE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (XE = (0, qE.h)()) || void 0 === XE ? void 0 : XE.sG,
+          UE = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : LE.d,
+          DE = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : LE.f,
+          IE = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var ME;
+        (0, qE.h)() ? pE = !!Array.isArray(lE) || CE(lE) !== (null === (ME = (0, qE.h)()) || void 0 === ME ? void 0 : ME.sG): pE = !1;
+        const eE = (0, uE.d)(EE),
+          PE = this.loadSound(pE ? this.spatialSounds : this.stereoSounds, EE);
+        if (!pE) {
+          const EE = PE.play(IE);
+          return EE.setRelativeVolume(mE), EE
+        }
+        const oE = (0, qE.h)(),
+          JE = Array.isArray(lE) ? lE : oE.iW.Fy(lE),
+          TE = oE.iW.Fy(oE.sG);
+        if (!JE || cE().sqrDist(JE, TE) > UE * UE) return zE;
+        let yE;
+        if (!IE) {
+          if (!this.spatialVoices.admit({
+              group: hE.has(eE) ? null : (0, AE.j)(EE),
+              loudness: (0, AE.f)(mE, cE().YD(JE, TE), DE),
+              startMs: performance.now(),
+              getDurationMs: () => {
+                var EE, mE;
+                return null !== (EE = null === (mE = yE) || void 0 === mE ? void 0 : mE.getDurationMs()) && void 0 !== EE ? EE : 0
+              },
+              isAlive: () => {
+                var EE, mE;
+                return null !== (EE = null === (mE = yE) || void 0 === mE ? void 0 : mE.isAlive()) && void 0 !== EE && EE
+              },
+              canStop: () => {
+                var EE, mE;
+                return null !== (EE = null === (mE = yE) || void 0 === mE ? void 0 : mE.stopsAtOnce()) && void 0 !== EE && EE
+              },
+              stop: () => {
+                var EE;
+                null === (EE = yE) || void 0 === EE || EE.stop()
+              }
+            })) return zE
+        }
+        return yE = PE.play(IE), yE.setRelativeVolume(mE), yE.setPannerAttr({
+          refDistance: DE
+        }), yE.setPosition([JE[0], JE[1] + OE.f.QL * OE.f.playerEyeToHeightRatio, JE[2]]), !IE && (0, bE.i)() && (0, bE.h)(eE, EE, JE[0] - TE[0], JE[2] - TE[2]), yE
+      }
+      preload(EE) {
+        const mE = (0, uE.g)(EE) ? [EE] : (0, uE.n)(EE);
+        if (0 === mE.length) throw new Error(`Invalid sound name ${EE} (no sound has it or starts with it)`);
+        for (const XE of mE) this.loadSound(this.stereoSounds, XE)
+      }
+      preloadAtIdle(EE) {
+        let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : JE.e;
+        const XE = EE.filter((EE => !this.idlePreloads.has(EE)));
+        for (const OE of XE) this.idlePreloads.add(OE);
+        const uE = this.idlePreloadGeneration;
+        (0, oE.e)(XE, {
+          ...mE,
+          zu: () => uE !== this.idlePreloadGeneration,
+          fetchFile: EE => {
+            this.idlePreloads.delete(EE);
+            try {
+              return this.preload(EE), Promise.resolve()
+            } catch (mE) {
+              return Promise.reject(mE)
+            }
+          }
+        })
+      }
+      loadSound(EE, mE) {
+        const XE = EE[mE];
+        if (XE) return XE;
+        const OE = this.makeSound(EE, mE);
+        for (const lE of null !== (pE = (0, uE.i)(mE)) && void 0 !== pE ? pE : []) {
+          var pE;
+          EE[lE] || this.makeSound(EE, lE)
+        }
+        return OE
+      }
+      makeSound(EE, mE) {
+        (0, TE.d)(mE);
+        const XE = new QE(mE, eE.e.get("soundVolume"));
+        return EE[mE] = XE, XE
+      }
+      freeSoundsAfterGame() {
+        (0, yE.c)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+      }
+      freeSounds() {
+        for (const EE of [this.stereoSounds, this.spatialSounds])
+          for (const [mE, XE] of Object.entries(EE)) !PE.c.has((0, uE.d)(mE)) && XE.loaded() && (XE.unloadOnceIdle(), delete EE[mE])
+      }
     }
-    Ne.d(Pe, {
-      c: () => le,
-      e: () => te,
-      f: () => ye,
-      i: () => Ye,
-      m: () => Me,
-      p: () => qe
-    });
-    const qe = {
-        logs: "worldCodeLogsInChat",
-        errors: "worldCodeErrorsInChat"
-      },
-      ye = "init";
-    const Ye = /^(?:Logging too many errors\n)?(?:First|Last) error of \d+ errors:\n/,
-      te = "worldCodeCallbackActivity",
-      le = "codeBlockRun"
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

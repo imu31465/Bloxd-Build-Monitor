@@ -1,565 +1,565 @@
-export const id = 77;
-export const ids = [77];
+export const id = 73;
+export const ids = [73];
 export const modules = {
-  42531: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      recoverReplayTails: () => Ue
+  42460: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      recoverReplayTails: () => gE
     });
-    var Me = Ne(42439),
-      qe = Ne(37),
-      ye = Ne(42420),
-      Ye = Ne(42401),
-      te = Ne(42437),
-      le = Ne(1565);
-    const se = 35e3;
-    async function Qe(ee, Pe, Ne) {
-      const Me = {
-          token: ee.token,
-          sequence: Pe
+    var uE = XE(42362),
+      OE = XE(51),
+      pE = XE(42346),
+      lE = XE(42331),
+      UE = XE(42357),
+      DE = XE(1562);
+    const qE = 35e3;
+    async function CE(EE, mE, XE) {
+      const uE = {
+          token: EE.token,
+          sequence: mE
         },
-        qe = (0, le.x)(se),
-        ye = void 0 === Ne ? qe : (0, le.q)([Ne, qe]);
-      let Ye = !1;
+        OE = (0, DE.y)(qE),
+        pE = void 0 === XE ? OE : (0, DE.q)([XE, OE]);
+      let lE = !1;
       try {
-        const Pe = await fetch(ee.releaseUrl, {
+        const mE = await fetch(EE.releaseUrl, {
           method: "POST",
           headers: {
             "Content-Type": "text/plain"
           },
-          body: JSON.stringify(Me),
-          signal: ye
+          body: JSON.stringify(uE),
+          signal: pE
         });
-        if (503 === Pe.status) {
+        if (503 === mE.status) {
           const {
-            reason: ee
-          } = await Pe.json();
-          Ye = "release_retrying" === ee || "shutting_down" === ee
+            reason: EE
+          } = await mE.json();
+          lE = "release_retrying" === EE || "shutting_down" === EE
         }
-        if (!Pe.ok) throw new Error(`HTTP ${Pe.status}`);
-        const Ne = await Pe.json();
-        return "stored" === Ne.outcome ? Ne.stored : null
-      } catch (te) {
-        if (ye.aborted || Ye) throw te;
-        return console.warn(`Session replay couldn't ask the part joiner about video segment ${Pe}; uploading it from the journal.`, te), null
+        if (!mE.ok) throw new Error(`HTTP ${mE.status}`);
+        const XE = await mE.json();
+        return "stored" === XE.outcome ? XE.stored : null
+      } catch (UE) {
+        if (pE.aborted || lE) throw UE;
+        return console.warn(`Session replay couldn't ask the part joiner about video segment ${mE}; uploading it from the journal.`, UE), null
       }
     }
-    var xe = Ne(42459),
-      Re = Ne(42508),
-      Le = Ne(7343),
-      me = Ne(42528);
-    var he = Ne(42463);
-    async function ue(ee, Pe, Ne) {
-      if (!ee.mayStartUpload()) return "retryLater";
+    var IE = XE(42383),
+      cE = XE(42430),
+      LE = XE(7302),
+      ME = XE(42452);
+    var eE = XE(42391);
+    async function AE(EE, mE, XE) {
+      if (!EE.mayStartUpload()) return "retryLater";
       const {
-        kind: Me,
-        sequence: qe,
-        contentType: ye
-      } = Ne;
-      let Ye;
+        kind: uE,
+        sequence: OE,
+        contentType: pE
+      } = XE;
+      let lE;
       try {
-        Ye = await Ne.bytes()
-      } catch (te) {
-        return console.warn(`Session replay couldn't mux late ${Me} segment ${qe}; skipping it.`, te), "refused"
+        lE = await XE.bytes()
+      } catch (UE) {
+        return console.warn(`Session replay couldn't mux late ${uE} segment ${OE}; skipping it.`, UE), "refused"
       }
       try {
-        const Ne = ee.transportFor(Pe),
-          te = await Ne.requestPutUrl({
-            uploadToken: Pe.uploadToken,
-            kind: Me,
-            sequence: qe,
-            contentType: ye,
-            byteLength: Ye.byteLength,
+        const XE = EE.transportFor(mE),
+          UE = await XE.requestPutUrl({
+            uploadToken: mE.uploadToken,
+            kind: uE,
+            sequence: OE,
+            contentType: pE,
+            byteLength: lE.byteLength,
             late: !0
           });
-        return "rejected" in te ? (console.warn(`Session replay late ${Me} segment ${qe} refused: ${te.reason}`), te.retryable ? "retryLater" : "refused") : (await Ne.put(te.uploadUrl, Ye, ye, te.ifNoneMatch), "uploaded")
-      } catch (te) {
-        return console.warn(`Session replay late ${Me} segment ${qe} upload failed; trying again later.`, te), "retryLater"
+        return "rejected" in UE ? (console.warn(`Session replay late ${uE} segment ${OE} refused: ${UE.reason}`), UE.retryable ? "retryLater" : "refused") : (await XE.put(UE.uploadUrl, lE, pE, UE.ifNoneMatch), "uploaded")
+      } catch (UE) {
+        return console.warn(`Session replay late ${uE} segment ${OE} upload failed; trying again later.`, UE), "retryLater"
       }
     }
-    async function He(ee, Pe, Ne) {
-      var Me;
-      const qe = ee.nowMs(),
-        ye = (null !== (Me = Ne.domSegments) && void 0 !== Me ? Me : []).filter((ee => ee.endMs <= qe));
-      for (const Ye of [...Ne.videoSegments, ...Ne.telemetrySegments, ...ye]) Ne.endedAtMs = Math.max(Ne.endedAtMs, Ye.endMs);
-      for (const Ye of (0, he.e)({
-          uploadToken: Pe.uploadToken,
-          manifest: Ne,
+    async function PE(EE, mE, XE) {
+      var uE;
+      const OE = EE.nowMs(),
+        pE = (null !== (uE = XE.domSegments) && void 0 !== uE ? uE : []).filter((EE => EE.endMs <= OE));
+      for (const lE of [...XE.videoSegments, ...XE.telemetrySegments, ...pE]) XE.endedAtMs = Math.max(XE.endedAtMs, lE.endMs);
+      for (const lE of (0, eE.e)({
+          uploadToken: mE.uploadToken,
+          manifest: XE,
           creatorGrants: [],
           late: !0
         })) {
-        const Ne = await ee.postManifest(Pe, Ye);
-        if ("uploaded" !== Ne) return Ne
+        const XE = await EE.postManifest(mE, lE);
+        if ("uploaded" !== XE) return XE
       }
       return "uploaded"
     }
-    var Xe = Ne(42537),
-      de = Ne(42554),
-      Ve = Ne(42601),
-      Fe = Ne(42621),
-      Se = Ne(42606);
-    class Ze {
-      constructor(ee, Pe, Ne, Me, qe) {
-        this.frameDurationS = Ne, this.onFragment = qe, this.firstTimestampUs = void 0, this.lastTimestampUs = void 0, this.output = void 0, this.source = void 0, this.pending = void 0, this.chunkCount = 0, this.boxes = [], this.addingTimestampUs = null, this.firstTimestampUs = Pe, this.lastTimestampUs = Pe;
-        const ye = ee => {
-          this.boxes.push(ee)
+    var oE = XE(42467),
+      JE = XE(42482),
+      TE = XE(42544),
+      yE = XE(42575),
+      bE = XE(42558);
+    class HE {
+      constructor(EE, mE, XE, uE, OE) {
+        this.frameDurationS = XE, this.onFragment = OE, this.firstTimestampUs = void 0, this.lastTimestampUs = void 0, this.output = void 0, this.source = void 0, this.pending = void 0, this.chunkCount = 0, this.boxes = [], this.addingTimestampUs = null, this.firstTimestampUs = mE, this.lastTimestampUs = mE;
+        const pE = EE => {
+          this.boxes.push(EE)
         };
-        this.output = new Xe.b({
-          format: new de.i({
+        this.output = new oE.e({
+          format: new JE.h({
             fastStart: "fragmented",
-            minimumFragmentDuration: Me,
-            onFtyp: ye,
-            onMoov: ye,
-            onMoof: ye,
-            onMdat: ee => {
-              ye(ee), this.fragmentDone()
+            minimumFragmentDuration: uE,
+            onFtyp: pE,
+            onMoov: pE,
+            onMoof: pE,
+            onMdat: EE => {
+              pE(EE), this.fragmentDone()
             }
           }),
-          target: new Ve.f
-        }), this.source = new Fe.i(ee), this.output.addVideoTrack(this.source), this.pending = this.output.start()
+          target: new TE.e
+        }), this.source = new yE.i(EE), this.output.addVideoTrack(this.source), this.pending = this.output.start()
       }
       get durationUs() {
         return this.lastTimestampUs - this.firstTimestampUs
       }
-      add(ee, Pe) {
-        const Ne = new Uint8Array(ee.byteLength);
-        ee.copyTo(Ne), this.addData(Ne, ee.type, ee.timestamp, Pe)
+      add(EE, mE) {
+        const XE = new Uint8Array(EE.byteLength);
+        EE.copyTo(XE), this.addData(XE, EE.type, EE.timestamp, mE)
       }
-      addData(ee, Pe, Ne, Me) {
-        const qe = new Se.c(ee, Pe, (Ne - this.firstTimestampUs) / 1e6, this.frameDurationS),
-          ye = 0 === this.chunkCount++;
-        this.lastTimestampUs = Math.max(this.lastTimestampUs, Ne), this.pending = this.pending.then((() => (this.addingTimestampUs = Ne, this.source.add(qe, ye ? {
-          decoderConfig: Me
+      addData(EE, mE, XE, uE) {
+        const OE = new bE.e(EE, mE, (XE - this.firstTimestampUs) / 1e6, this.frameDurationS),
+          pE = 0 === this.chunkCount++;
+        this.lastTimestampUs = Math.max(this.lastTimestampUs, XE), this.pending = this.pending.then((() => (this.addingTimestampUs = XE, this.source.add(OE, pE ? {
+          decoderConfig: uE
         } : void 0))))
       }
       async finish() {
         await this.pending, this.addingTimestampUs = null, await this.output.finalize()
       }
       fragmentDone() {
-        var ee;
-        const Pe = je(this.boxes);
+        var EE;
+        const mE = hE(this.boxes);
         this.boxes = [], this.onFragment({
-          bytes: Pe,
-          endUs: null !== (ee = this.addingTimestampUs) && void 0 !== ee ? ee : this.lastTimestampUs + 1e6 * this.frameDurationS
+          bytes: mE,
+          endUs: null !== (EE = this.addingTimestampUs) && void 0 !== EE ? EE : this.lastTimestampUs + 1e6 * this.frameDurationS
         })
       }
     }
 
-    function je(ee) {
-      const Pe = new Uint8Array(ee.reduce(((ee, Pe) => ee + Pe.byteLength), 0));
-      let Ne = 0;
-      for (const Me of ee) Pe.set(Me, Ne), Ne += Me.byteLength;
-      return Pe
+    function hE(EE) {
+      const mE = new Uint8Array(EE.reduce(((EE, mE) => EE + mE.byteLength), 0));
+      let XE = 0;
+      for (const uE of EE) mE.set(uE, XE), XE += uE.byteLength;
+      return mE
     }
-    Ne(42429);
+    XE(42353);
 
-    function Ke(ee, Pe, Ne, Me) {
-      const qe = ee / 1e3 + Ne;
+    function jE(EE, mE, XE, uE) {
+      const OE = EE / 1e3 + XE;
       return {
-        startMs: qe,
-        endMs: qe + Pe / 1e3 + 1e3 / Me
+        startMs: OE,
+        endMs: OE + mE / 1e3 + 1e3 / uE
       }
     }
-    const ze = 2,
-      We = 18e5;
+    const zE = 2,
+      QE = 18e5;
 
-    function ke(ee, Pe) {
-      const Ne = Pe[Pe.length - 1].timestampUs - ee.firstTimestampUs,
+    function SE(EE, mE) {
+      const XE = mE[mE.length - 1].timestampUs - EE.firstTimestampUs,
         {
-          startMs: Me,
-          endMs: qe
-        } = Ke(ee.firstTimestampUs, Ne, ee.epochOffsetMs, ee.fps);
+          startMs: uE,
+          endMs: OE
+        } = jE(EE.firstTimestampUs, XE, EE.epochOffsetMs, EE.fps);
       return {
-        startMs: Math.round(Me),
-        endMs: Math.round(qe),
-        width: ee.width,
-        height: ee.height,
-        codec: ee.codec
+        startMs: Math.round(uE),
+        endMs: Math.round(OE),
+        width: EE.width,
+        height: EE.height,
+        codec: EE.codec
       }
     }
-    async function De(ee, Pe) {
-      const Ne = [],
-        Me = new Ze(ee.containerCodec, ee.firstTimestampUs, 1 / ee.fps, ze, (ee => {
+    async function iE(EE, mE) {
+      const XE = [],
+        uE = new HE(EE.containerCodec, EE.firstTimestampUs, 1 / EE.fps, zE, (EE => {
           let {
-            bytes: Pe
-          } = ee;
-          Ne.push(Pe)
+            bytes: mE
+          } = EE;
+          XE.push(mE)
         }));
-      for (const qe of Pe) Me.addData(qe.data, qe.key ? "key" : "delta", qe.timestampUs, ee.decoderConfig);
-      return await Me.finish(), je(Ne).buffer
+      for (const OE of mE) uE.addData(OE.data, OE.key ? "key" : "delta", OE.timestampUs, EE.decoderConfig);
+      return await uE.finish(), hE(XE).buffer
     }
 
-    function Je(ee, Pe, Ne) {
-      var Me;
-      const qe = null === (Me = ee.videoProgress) || void 0 === Me ? void 0 : Me.find((ee => ee.segmentId === Pe));
-      return void 0 !== qe && (null === Ne || qe.partsLanded > Ne.partsLanded) ? qe : Ne
+    function sE(EE, mE, XE) {
+      var uE;
+      const OE = null === (uE = EE.videoProgress) || void 0 === uE ? void 0 : uE.find((EE => EE.segmentId === mE));
+      return void 0 !== OE && (null === XE || OE.partsLanded > XE.partsLanded) ? OE : XE
     }
-    const ve = 6e5;
-    async function pe(ee, Pe) {
-      const Ne = {
-        recordingId: Pe.recordingId,
+    const RE = 6e5;
+    async function BE(EE, mE) {
+      const XE = {
+        recordingId: mE.recordingId,
         outcome: "nothing",
         videoSegments: 0,
         telemetrySegments: 0,
         domSegments: 0,
         timelineEvents: 0
       };
-      if (ee.nowMs() > ee.lateUploadUntilMs(Pe) - ve) return {
-        ...Ne,
+      if (EE.nowMs() > EE.lateUploadUntilMs(mE) - RE) return {
+        ...XE,
         outcome: "expired"
       };
-      const Me = new Set;
-      let qe;
+      const uE = new Set;
+      let OE;
       try {
-        qe = await async function(ee, Pe, Ne, Me) {
+        OE = await async function(EE, mE, XE, uE) {
           const {
-            partJoiner: qe
-          } = Pe;
-          if (void 0 === qe) return Ne;
-          const ye = ee.nowMs() > Pe.manifest.endedAtMs + We,
-            Ye = new Map;
+            partJoiner: OE
+          } = mE;
+          if (void 0 === OE) return XE;
+          const pE = EE.nowMs() > mE.manifest.endedAtMs + QE,
+            lE = new Map;
           for (const {
-              header: le,
-              sequence: se,
-              progress: Qe
+              header: DE,
+              sequence: qE,
+              progress: CE
             }
-            of Ne.video)
-            if (null !== se && null === Je(Pe, le.segmentId, Qe)) {
-              let Pe;
+            of XE.video)
+            if (null !== qE && null === sE(mE, DE.segmentId, CE)) {
+              let mE;
               try {
-                Pe = await ee.releaseJoined(qe, se)
-              } catch (te) {
-                if (!ye) {
-                  Me.add(le.segmentId);
+                mE = await EE.releaseJoined(OE, qE)
+              } catch (UE) {
+                if (!pE) {
+                  uE.add(DE.segmentId);
                   continue
                 }
-                console.warn(`Session replay's part joiner didn't answer about video segment ${se} in time; uploading it from the journal.`, te), Pe = null
+                console.warn(`Session replay's part joiner didn't answer about video segment ${qE} in time; uploading it from the journal.`, UE), mE = null
               }
-              null !== Pe && Ye.set(le.segmentId, Pe)
+              null !== mE && lE.set(DE.segmentId, mE)
             } return {
-            ...Ne,
-            joined: Ye
+            ...XE,
+            joined: lE
           }
-        }(ee, Pe, await ee.store.read(Pe), Me)
-      } catch (Fe) {
-        return console.warn(`Session replay couldn't read what an earlier page load left of ${Pe.recordingId}; trying again later.`, Fe), {
-          ...Ne,
+        }(EE, mE, await EE.store.read(mE), uE)
+      } catch (yE) {
+        return console.warn(`Session replay couldn't read what an earlier page load left of ${mE.recordingId}; trying again later.`, yE), {
+          ...XE,
           outcome: "retryLater"
         }
       }
-      const ye = [],
-        Ye = {
-          ...Pe.manifest,
+      const pE = [],
+        lE = {
+          ...mE.manifest,
           videoSegments: [],
           telemetrySegments: [],
-          ...qe.dom.length + qe.domTails.length > 0 ? {
-            domSegments: ye
+          ...OE.dom.length + OE.domTails.length > 0 ? {
+            domSegments: pE
           } : {}
         },
-        te = () => Ye.videoSegments.length + Ye.telemetrySegments.length + ye.length > 0,
-        le = function(ee, Pe) {
-          let Ne = ee.video.reduce(((ee, Pe) => {
+        UE = () => lE.videoSegments.length + lE.telemetrySegments.length + pE.length > 0,
+        DE = function(EE, mE) {
+          let XE = EE.video.reduce(((EE, mE) => {
             let {
-              sequence: Ne
-            } = Pe;
-            return null === Ne ? ee : Math.max(ee, Ne + 1)
-          }), Pe.nextVideoSequence);
+              sequence: XE
+            } = mE;
+            return null === XE ? EE : Math.max(EE, XE + 1)
+          }), mE.nextVideoSequence);
           return {
-            segments: [...ee.video].sort(((ee, Pe) => ee.header.segmentId - Pe.header.segmentId)).map((Me => {
-              var qe, ye, Ye;
+            segments: [...EE.video].sort(((EE, mE) => EE.header.segmentId - mE.header.segmentId)).map((uE => {
+              var OE, pE, lE;
               let {
-                header: te,
-                sequence: le,
-                progress: se,
-                chunks: Qe
-              } = Me;
-              const xe = Je(Pe, te.segmentId, se),
-                Re = null === (qe = ee.joined) || void 0 === qe ? void 0 : qe.get(te.segmentId),
-                Le = null !== le && void 0 !== Re ? {
-                  sequence: le,
-                  ...Re.meta
-                } : null !== le && null !== xe ? {
-                  sequence: le,
-                  ...xe.meta,
-                  startMs: Math.round(xe.meta.startMs),
-                  endMs: Math.round(xe.meta.endMs),
-                  parts: xe.partsLanded
+                header: UE,
+                sequence: DE,
+                progress: qE,
+                chunks: CE
+              } = uE;
+              const IE = sE(mE, UE.segmentId, qE),
+                cE = null === (OE = EE.joined) || void 0 === OE ? void 0 : OE.get(UE.segmentId),
+                LE = null !== DE && void 0 !== cE ? {
+                  sequence: DE,
+                  ...cE.meta
+                } : null !== DE && null !== IE ? {
+                  sequence: DE,
+                  ...IE.meta,
+                  startMs: Math.round(IE.meta.startMs),
+                  endMs: Math.round(IE.meta.endMs),
+                  parts: IE.partsLanded
                 } : null,
-                me = null !== (ye = null !== (Ye = null === Re || void 0 === Re ? void 0 : Re.completeUntilUs) && void 0 !== Ye ? Ye : null === xe || void 0 === xe ? void 0 : xe.completeUntilUs) && void 0 !== ye ? ye : null,
-                he = function(ee) {
-                  const Pe = [...ee].sort(((ee, Pe) => ee.index - Pe.index)),
-                    Ne = [];
-                  for (const Me of Pe) {
-                    if (0 === Ne.length ? !Me.key : Me.index !== Ne[0].index + Ne.length) break;
-                    Ne.push(Me)
+                ME = null !== (pE = null !== (lE = null === cE || void 0 === cE ? void 0 : cE.completeUntilUs) && void 0 !== lE ? lE : null === IE || void 0 === IE ? void 0 : IE.completeUntilUs) && void 0 !== pE ? pE : null,
+                eE = function(EE) {
+                  const mE = [...EE].sort(((EE, mE) => EE.index - mE.index)),
+                    XE = [];
+                  for (const uE of mE) {
+                    if (0 === XE.length ? !uE.key : uE.index !== XE[0].index + XE.length) break;
+                    XE.push(uE)
                   }
-                  return Ne
-                }(null === me ? Qe : Qe.filter((ee => ee.timestampUs >= me))),
-                ue = 0 === he.length ? null : {
-                  sequence: Ne++,
+                  return XE
+                }(null === ME ? CE : CE.filter((EE => EE.timestampUs >= ME))),
+                AE = 0 === eE.length ? null : {
+                  sequence: XE++,
                   header: {
-                    ...te,
-                    firstTimestampUs: he[0].timestampUs
+                    ...UE,
+                    firstTimestampUs: eE[0].timestampUs
                   },
-                  chunks: he
+                  chunks: eE
                 };
               return {
-                segmentId: te.segmentId,
-                landed: Le,
-                tail: ue
+                segmentId: UE.segmentId,
+                landed: LE,
+                tail: AE
               }
             })),
-            nextSequence: Ne
+            nextSequence: XE
           }
-        }(qe, Pe),
-        se = function(ee, Pe) {
-          var Ne;
-          let Me = ee.dom.reduce(((ee, Pe) => {
+        }(OE, mE),
+        qE = function(EE, mE) {
+          var XE;
+          let uE = EE.dom.reduce(((EE, mE) => {
             let {
-              sequence: Ne
-            } = Pe;
-            return Math.max(ee, Ne + 1)
-          }), null !== (Ne = Pe.nextDomSequence) && void 0 !== Ne ? Ne : 0);
-          const qe = [...ee.domTails].sort(((ee, Pe) => ee.chunkIndex - Pe.chunkIndex || ee.fromChar - Pe.fromChar)),
-            ye = [];
-          for (const Ye of qe) {
-            const ee = ye[ye.length - 1],
-              Pe = (null === ee || void 0 === ee ? void 0 : ee.chunkIndex) === Ye.chunkIndex;
-            Ye.fromChar === (Pe ? ee.text.length : 0) && (Pe ? (ee.text += Ye.text, ee.last = Ye) : ye.push({
-              chunkIndex: Ye.chunkIndex,
-              sequence: Me++,
-              text: Ye.text,
-              last: Ye
+              sequence: XE
+            } = mE;
+            return Math.max(EE, XE + 1)
+          }), null !== (XE = mE.nextDomSequence) && void 0 !== XE ? XE : 0);
+          const OE = [...EE.domTails].sort(((EE, mE) => EE.chunkIndex - mE.chunkIndex || EE.fromChar - mE.fromChar)),
+            pE = [];
+          for (const lE of OE) {
+            const EE = pE[pE.length - 1],
+              mE = (null === EE || void 0 === EE ? void 0 : EE.chunkIndex) === lE.chunkIndex;
+            lE.fromChar === (mE ? EE.text.length : 0) && (mE ? (EE.text += lE.text, EE.last = lE) : pE.push({
+              chunkIndex: lE.chunkIndex,
+              sequence: uE++,
+              text: lE.text,
+              last: lE
             }))
           }
           return {
-            tails: ye,
-            nextSequence: Me
+            tails: pE,
+            nextSequence: uE
           }
-        }(qe, Pe),
-        Qe = {
+        }(OE, mE),
+        CE = {
           videoSegmentIds: [],
           telemetrySequences: [],
           domSequences: [],
           domTailChunks: [],
           timelineUuids: []
         };
-      let xe = !1;
-      const Re = async () => {
-        if (0 !== Qe.timelineUuids.length) try {
-          await ee.store.forgetSent(Pe, {
+      let IE = !1;
+      const cE = async () => {
+        if (0 !== CE.timelineUuids.length) try {
+          await EE.store.forgetSent(mE, {
             videoSegmentIds: [],
             telemetrySequences: [],
             domSequences: [],
             domTailChunks: [],
             timelineUuids: [],
-            timelineUuids: Qe.timelineUuids
+            timelineUuids: CE.timelineUuids
           })
-        } catch (Fe) {
-          console.warn(`Session replay couldn't drop the timeline events it sent of ${Pe.recordingId} from its journal.`, Fe)
+        } catch (yE) {
+          console.warn(`Session replay couldn't drop the timeline events it sent of ${mE.recordingId} from its journal.`, yE)
         }
-      }, Le = async qe => {
-        let ye = !1;
-        if (te()) {
-          const te = await He(ee, Pe, Ye);
-          if ("retryLater" === qe && "uploaded" === te) {
-            ye = !0;
+      }, LE = async OE => {
+        let pE = !1;
+        if (UE()) {
+          const UE = await PE(EE, mE, lE);
+          if ("retryLater" === OE && "uploaded" === UE) {
+            pE = !0;
             try {
-              var xe;
-              const Ne = se.tails.find((ee => {
+              var IE;
+              const XE = qE.tails.find((EE => {
                   let {
-                    chunkIndex: Pe
-                  } = ee;
-                  return !Qe.domTailChunks.includes(Pe)
+                    chunkIndex: mE
+                  } = EE;
+                  return !CE.domTailChunks.includes(mE)
                 })),
-                Me = null !== (xe = null === Ne || void 0 === Ne ? void 0 : Ne.sequence) && void 0 !== xe ? xe : se.nextSequence;
-              await ee.store.forgetSent({
-                ...Pe,
-                nextVideoSequence: le.nextSequence,
-                nextDomSequence: Me
-              }, Qe)
-            } catch (Fe) {
-              console.warn(`Session replay couldn't drop what it sent of ${Pe.recordingId} from its journal.`, Fe)
+                uE = null !== (IE = null === XE || void 0 === XE ? void 0 : XE.sequence) && void 0 !== IE ? IE : qE.nextSequence;
+              await EE.store.forgetSent({
+                ...mE,
+                nextVideoSequence: DE.nextSequence,
+                nextDomSequence: uE
+              }, CE)
+            } catch (yE) {
+              console.warn(`Session replay couldn't drop what it sent of ${mE.recordingId} from its journal.`, yE)
             }
           }
-          if ("refused" === te && Me.size > 0) return {
-            ...Ne,
+          if ("refused" === UE && uE.size > 0) return {
+            ...XE,
             outcome: "refused"
           }
         }
-        return "retryLater" !== qe || ye || await Re(), {
-          ...Ne,
-          outcome: qe
+        return "retryLater" !== OE || pE || await cE(), {
+          ...XE,
+          outcome: OE
         }
       };
       for (const {
-          segmentId: me,
-          landed: He,
-          tail: Se
+          segmentId: ME,
+          landed: PE,
+          tail: bE
         }
-        of le.segments)
-        if (!Me.has(me)) {
-          if (null !== He && Ye.videoSegments.push(He), null !== Se) {
-            const Me = await ue(ee, Pe, {
+        of DE.segments)
+        if (!uE.has(ME)) {
+          if (null !== PE && lE.videoSegments.push(PE), null !== bE) {
+            const uE = await AE(EE, mE, {
               kind: "video",
-              sequence: Se.sequence,
+              sequence: bE.sequence,
               contentType: "video/mp4",
-              bytes: () => ee.mux(Se.header, Se.chunks)
+              bytes: () => EE.mux(bE.header, bE.chunks)
             });
-            if ("retryLater" === Me) return await Le(Me);
-            "refused" === Me ? xe = !0 : (Ye.videoSegments.push({
-              sequence: Se.sequence,
-              ...ke(Se.header, Se.chunks)
-            }), Ne.videoSegments++)
+            if ("retryLater" === uE) return await LE(uE);
+            "refused" === uE ? IE = !0 : (lE.videoSegments.push({
+              sequence: bE.sequence,
+              ...SE(bE.header, bE.chunks)
+            }), XE.videoSegments++)
           }
-          Qe.videoSegmentIds.push(me)
-        } const he = [...qe.telemetry].sort(((ee, Pe) => ee.sequence - Pe.sequence));
-      for (const me of he) {
-        const Me = me.landed ? "uploaded" : await ue(ee, Pe, {
+          CE.videoSegmentIds.push(ME)
+        } const eE = [...OE.telemetry].sort(((EE, mE) => EE.sequence - mE.sequence));
+      for (const ME of eE) {
+        const uE = ME.landed ? "uploaded" : await AE(EE, mE, {
           kind: "telemetry",
-          sequence: me.sequence,
+          sequence: ME.sequence,
           contentType: "application/octet-stream",
-          bytes: async () => me.bytes
+          bytes: async () => ME.bytes
         });
-        if ("retryLater" === Me) return await Le(Me);
-        Qe.telemetrySequences.push(me.sequence), "refused" !== Me ? (Ye.telemetrySegments.push({
-          sequence: me.sequence,
-          startMs: Math.round(me.startMs),
-          endMs: Math.round(me.endMs)
-        }), Ne.telemetrySegments++) : xe = !0
+        if ("retryLater" === uE) return await LE(uE);
+        CE.telemetrySequences.push(ME.sequence), "refused" !== uE ? (lE.telemetrySegments.push({
+          sequence: ME.sequence,
+          startMs: Math.round(ME.startMs),
+          endMs: Math.round(ME.endMs)
+        }), XE.telemetrySegments++) : IE = !0
       }
-      const Xe = [...qe.dom].sort(((ee, Pe) => ee.sequence - Pe.sequence));
+      const oE = [...OE.dom].sort(((EE, mE) => EE.sequence - mE.sequence));
       for (const {
-          sequence: me,
-          chunk: He,
-          bytes: Se
+          sequence: ME,
+          chunk: PE,
+          bytes: bE
         }
-        of Xe) {
-        const Me = null === Se ? "uploaded" : await ue(ee, Pe, {
+        of oE) {
+        const uE = null === bE ? "uploaded" : await AE(EE, mE, {
           kind: "dom",
-          sequence: me,
+          sequence: ME,
           contentType: "application/octet-stream",
-          bytes: async () => Se
+          bytes: async () => bE
         });
-        if ("retryLater" === Me) return await Le(Me);
-        Qe.domSequences.push(me), ye.push({
-          sequence: me,
-          ...He
-        }), "uploaded" === Me && Ne.domSegments++
+        if ("retryLater" === uE) return await LE(uE);
+        CE.domSequences.push(ME), pE.push({
+          sequence: ME,
+          ...PE
+        }), "uploaded" === uE && XE.domSegments++
       }
       for (const {
-          chunkIndex: me,
-          sequence: He,
-          text: Se,
-          last: Ze
+          chunkIndex: ME,
+          sequence: PE,
+          text: bE,
+          last: HE
         }
-        of se.tails) {
-        let Me;
-        const qe = await ue(ee, Pe, {
+        of qE.tails) {
+        let uE;
+        const OE = await AE(EE, mE, {
           kind: "dom",
-          sequence: He,
+          sequence: PE,
           contentType: "application/octet-stream",
-          bytes: async () => (Me = await ee.packDom(Se), Me.bytes.buffer)
+          bytes: async () => (uE = await EE.packDom(bE), uE.bytes.buffer)
         });
-        if ("retryLater" === qe) return await Le(qe);
-        if (Qe.domTailChunks.push(me), "refused" === qe) {
-          xe = !0;
+        if ("retryLater" === OE) return await LE(OE);
+        if (CE.domTailChunks.push(ME), "refused" === OE) {
+          IE = !0;
           continue
         }
         const {
-          bytes: Ye,
-          inflatedBytes: te
-        } = Me, {
-          startMs: le,
-          endMs: se,
-          summary: Re
-        } = Ze;
-        ye.push({
-          sequence: He,
-          startMs: le,
-          endMs: se,
-          byteLength: Ye.byteLength,
+          bytes: lE,
+          inflatedBytes: UE
+        } = uE, {
+          startMs: DE,
+          endMs: qE,
+          summary: cE
+        } = HE;
+        pE.push({
+          sequence: PE,
+          startMs: DE,
+          endMs: qE,
+          byteLength: lE.byteLength,
           summary: {
-            ...Re,
-            size: te
+            ...cE,
+            size: UE
           }
-        }), Ne.domSegments++
+        }), XE.domSegments++
       }
-      const de = await async function(ee, Pe, Ne, Me) {
-        var qe;
-        const ye = null === (qe = Pe.endpoints) || void 0 === qe ? void 0 : qe.timeline;
-        let Ye = 0;
-        if (void 0 === ye || 0 === Ne.timeline.length) return {
+      const JE = await async function(EE, mE, XE, uE) {
+        var OE;
+        const pE = null === (OE = mE.endpoints) || void 0 === OE ? void 0 : OE.timeline;
+        let lE = 0;
+        if (void 0 === pE || 0 === XE.timeline.length) return {
           outcome: "done",
-          sentEvents: Ye
+          sentEvents: lE
         };
-        const te = [...Ne.timeline].sort(((ee, Pe) => ee.event.timestampMs - Pe.event.timestampMs)).map((ee => {
+        const UE = [...XE.timeline].sort(((EE, mE) => EE.event.timestampMs - mE.event.timestampMs)).map((EE => {
             let {
-              event: Pe
-            } = ee;
-            return Pe
+              event: mE
+            } = EE;
+            return mE
           })),
-          le = (0, me.j)(Pe.uploadToken, te, ye, ee.nowMs());
-        for (const [se, Qe] of le.entries()) {
-          if (!ee.mayStartUpload()) return {
+          DE = (0, ME.g)(mE.uploadToken, UE, pE, EE.nowMs());
+        for (const [qE, CE] of DE.entries()) {
+          if (!EE.mayStartUpload()) return {
             outcome: "retryLater",
-            sentEvents: Ye
+            sentEvents: lE
           };
-          const Pe = await ee.postTimeline(ye.url, {
-            ...Qe,
-            sentAtMs: ee.nowMs()
+          const mE = await EE.postTimeline(pE.url, {
+            ...CE,
+            sentAtMs: EE.nowMs()
           });
-          if ("retryLater" === Pe) return {
-            outcome: Pe,
-            sentEvents: Ye
+          if ("retryLater" === mE) return {
+            outcome: mE,
+            sentEvents: lE
           };
-          if ("refused" === Pe) {
+          if ("refused" === mE) {
             for (const {
-                uuid: ee
+                uuid: EE
               }
-              of le.slice(se).flatMap((ee => ee.events))) Me.timelineUuids.push(ee);
+              of DE.slice(qE).flatMap((EE => EE.events))) uE.timelineUuids.push(EE);
             return {
               outcome: "done",
-              sentEvents: Ye
+              sentEvents: lE
             }
           }
           for (const {
-              uuid: ee
+              uuid: EE
             }
-            of Qe.events) Me.timelineUuids.push(ee);
-          "uploaded" === Pe && (Ye += Qe.events.length)
+            of CE.events) uE.timelineUuids.push(EE);
+          "uploaded" === mE && (lE += CE.events.length)
         }
         return {
           outcome: "done",
-          sentEvents: Ye
+          sentEvents: lE
         }
-      }(ee, Pe, qe, Qe);
-      if (Ne.timelineEvents = de.sentEvents, Me.size > 0 || "retryLater" === de.outcome) return await Le("retryLater");
-      if (!te()) return xe ? {
-        ...Ne,
+      }(EE, mE, OE, CE);
+      if (XE.timelineEvents = JE.sentEvents, uE.size > 0 || "retryLater" === JE.outcome) return await LE("retryLater");
+      if (!UE()) return IE ? {
+        ...XE,
         outcome: "refused"
-      } : de.sentEvents > 0 ? {
-        ...Ne,
+      } : JE.sentEvents > 0 ? {
+        ...XE,
         outcome: "uploaded"
-      } : Ne;
-      const Ve = await He(ee, Pe, Ye);
-      return "retryLater" === Ve && await Re(), {
-        ...Ne,
-        outcome: Ve
+      } : XE;
+      const TE = await PE(EE, mE, lE);
+      return "retryLater" === TE && await cE(), {
+        ...XE,
+        outcome: TE
       }
     }
-    var Ae = Ne(42469),
-      ne = Ne(42483);
-    async function Ue() {
-      const ee = "undefined" === typeof navigator ? void 0 : navigator.locks;
-      if (!Re.b.supported || void 0 === ee) return;
-      const Pe = new Re.b,
-        Ne = new Ae.c,
-        le = new ye.d,
-        se = await async function(ee) {
-          const Pe = [];
-          for (const Me of await ee.store.listRecordings()) {
-            let qe = {
-              recordingId: Me.recordingId,
+    var fE = XE(42393),
+      KE = XE(42400);
+    async function gE() {
+      const EE = "undefined" === typeof navigator ? void 0 : navigator.locks;
+      if (!cE.d.supported || void 0 === EE) return;
+      const mE = new cE.d,
+        XE = new fE.e,
+        DE = new pE.e,
+        qE = await async function(EE) {
+          const mE = [];
+          for (const uE of await EE.store.listRecordings()) {
+            let OE = {
+              recordingId: uE.recordingId,
               outcome: "live",
               videoSegments: 0,
               telemetrySegments: 0,
@@ -567,137 +567,137 @@ export const modules = {
               timelineEvents: 0
             };
             try {
-              await ee.withLock(Me.recordingId, (async () => {
-                const Pe = (await ee.store.listRecordings()).find((ee => {
+              await EE.withLock(uE.recordingId, (async () => {
+                const mE = (await EE.store.listRecordings()).find((EE => {
                   let {
-                    recordingId: Pe
-                  } = ee;
-                  return Pe === Me.recordingId
+                    recordingId: mE
+                  } = EE;
+                  return mE === uE.recordingId
                 }));
-                if (void 0 !== Pe) {
+                if (void 0 !== mE) {
                   try {
-                    qe = await pe(ee, Pe)
-                  } catch (Ne) {
-                    console.warn(`Session replay couldn't recover what an earlier page load left of ${Me.recordingId}; forgetting it.`, Ne), qe = {
-                      ...qe,
+                    OE = await BE(EE, mE)
+                  } catch (XE) {
+                    console.warn(`Session replay couldn't recover what an earlier page load left of ${uE.recordingId}; forgetting it.`, XE), OE = {
+                      ...OE,
                       outcome: "failed"
                     }
                   }
-                  "retryLater" !== qe.outcome && await ee.store.deleteRecording(Me.recordingId)
-                } else qe = {
-                  ...qe,
+                  "retryLater" !== OE.outcome && await EE.store.deleteRecording(uE.recordingId)
+                } else OE = {
+                  ...OE,
                   outcome: "nothing"
                 }
               }))
-            } catch (Ne) {
-              console.warn(`Session replay couldn't forget ${Me.recordingId}'s journal.`, Ne)
+            } catch (XE) {
+              console.warn(`Session replay couldn't forget ${uE.recordingId}'s journal.`, XE)
             }
-            Pe.push(qe)
+            mE.push(OE)
           }
-          return Pe
+          return mE
         }({
-          store: Pe,
-          transportFor: ee => {
-            var Pe;
-            return new ne.e((null !== (Pe = ee.endpoints) && void 0 !== Pe ? Pe : (0, te.e)()).segmentUploadUrl, {
-              relay: Ne.for(ee)
+          store: mE,
+          transportFor: EE => {
+            var mE;
+            return new KE.g((null !== (mE = EE.endpoints) && void 0 !== mE ? mE : (0, UE.c)()).segmentUploadUrl, {
+              relay: XE.for(EE)
             })
           },
-          postManifest: (ee, Pe) => {
-            var Ne;
-            return (0, xe.b)((null !== (Ne = ee.endpoints) && void 0 !== Ne ? Ne : (0, te.e)()).manifestUrl, Pe)
+          postManifest: (EE, mE) => {
+            var XE;
+            return (0, IE.e)((null !== (XE = EE.endpoints) && void 0 !== XE ? XE : (0, UE.c)()).manifestUrl, mE)
           },
-          withLock: async (Pe, Ne) => {
-            await ee.request((0, Le.B)(Pe), {
+          withLock: async (mE, XE) => {
+            await EE.request((0, LE.s)(mE), {
               ifAvailable: !0
-            }, (async ee => {
-              null !== ee && await Ne()
+            }, (async EE => {
+              null !== EE && await XE()
             }))
           },
-          postTimeline: me.e,
-          mux: De,
-          packDom: ee => le.pack(ee).catch((() => (0, Ye.e)(ee))),
-          releaseJoined: Qe,
+          postTimeline: ME.c,
+          mux: iE,
+          packDom: EE => DE.pack(EE).catch((() => (0, lE.d)(EE))),
+          releaseJoined: CE,
           nowMs: Date.now,
-          lateUploadUntilMs: ee => {
-            var Pe;
-            return null !== (Pe = ee.lateUploadUntilMs) && void 0 !== Pe ? Pe : ee.expiresAtMs + Me.d
+          lateUploadUntilMs: EE => {
+            var mE;
+            return null !== (mE = EE.lateUploadUntilMs) && void 0 !== mE ? mE : EE.expiresAtMs + uE.f
           },
           mayStartUpload: () => !0
         }).finally((() => {
-          le.close()
+          DE.close()
         }));
-      for (const Me of se) "live" !== Me.outcome && console.info(`Session replay: ${Me.outcome} what an earlier page load left of ${Me.recordingId} (${Me.videoSegments} video, ${Me.telemetrySegments} telemetry, ${Me.domSegments} page recording, ${Me.timelineEvents} timeline events).`);
-      0 === (await Pe.listRecordings()).length && qe.k.removeItem(Le.t)
+      for (const uE of qE) "live" !== uE.outcome && console.info(`Session replay: ${uE.outcome} what an earlier page load left of ${uE.recordingId} (${uE.videoSegments} video, ${uE.telemetrySegments} telemetry, ${uE.domSegments} page recording, ${uE.timelineEvents} timeline events).`);
+      0 === (await mE.listRecordings()).length && OE.f.removeItem(LE.l)
     }
   },
-  42528: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => le,
-      h: () => te,
-      j: () => Ye
+  42452: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => DE,
+      e: () => UE,
+      g: () => lE
     });
-    var Me = Ne(42452),
-      qe = Ne(1565);
-    const ye = 3e4;
+    var uE = XE(42376),
+      OE = XE(1562);
+    const pE = 3e4;
 
-    function Ye(ee, Pe, Ne, qe) {
-      const ye = (0, Me.d)(JSON.stringify({
-          uploadToken: ee,
-          sentAtMs: qe,
+    function lE(EE, mE, XE, OE) {
+      const pE = (0, uE.i)(JSON.stringify({
+          uploadToken: EE,
+          sentAtMs: OE,
           events: []
         })),
-        Ye = [];
-      let te = [],
-        le = ye;
-      for (const se of Pe) {
-        const Pe = (0, Me.d)(JSON.stringify(se)) + 1;
-        te.length > 0 && (te.length >= Ne.maxEvents || le + Pe > Ne.maxBodyBytes) && (Ye.push({
-          uploadToken: ee,
-          sentAtMs: qe,
-          events: te
-        }), te = [], le = ye), te.push(se), le += Pe
+        lE = [];
+      let UE = [],
+        DE = pE;
+      for (const qE of mE) {
+        const mE = (0, uE.i)(JSON.stringify(qE)) + 1;
+        UE.length > 0 && (UE.length >= XE.maxEvents || DE + mE > XE.maxBodyBytes) && (lE.push({
+          uploadToken: EE,
+          sentAtMs: OE,
+          events: UE
+        }), UE = [], DE = pE), UE.push(qE), DE += mE
       }
-      return te.length > 0 && Ye.push({
-        uploadToken: ee,
-        sentAtMs: qe,
-        events: te
-      }), Ye
+      return UE.length > 0 && lE.push({
+        uploadToken: EE,
+        sentAtMs: OE,
+        events: UE
+      }), lE
     }
-    async function te(ee) {
-      if (!ee.ok) return {
-        outcome: 408 === ee.status || 429 === ee.status || ee.status >= 500 ? "retryLater" : "dropped"
+    async function UE(EE) {
+      if (!EE.ok) return {
+        outcome: 408 === EE.status || 429 === EE.status || EE.status >= 500 ? "retryLater" : "dropped"
       };
-      const Pe = await ee.json();
-      return "rejected" in Pe ? {
-        outcome: Pe.retryable ? "retryLater" : "refused",
-        reason: Pe.reason
+      const mE = await EE.json();
+      return "rejected" in mE ? {
+        outcome: mE.retryable ? "retryLater" : "refused",
+        reason: mE.reason
       } : {
         outcome: "sent"
       }
     }
-    async function le(ee, Pe, Ne) {
-      const Me = (0, qe.x)(ye);
+    async function DE(EE, mE, XE) {
+      const uE = (0, OE.y)(pE);
       try {
-        const ye = await fetch(ee, {
+        const pE = await fetch(EE, {
             method: "POST",
             headers: {
               "Content-Type": "text/plain"
             },
-            body: JSON.stringify(Pe),
-            signal: void 0 === Ne ? Me : (0, qe.q)([Me, Ne])
+            body: JSON.stringify(mE),
+            signal: void 0 === XE ? uE : (0, OE.q)([uE, XE])
           }),
           {
-            outcome: Ye,
-            reason: le
-          } = await te(ye);
-        return "refused" === Ye || "dropped" === Ye ? (console.warn(`Session replay: an earlier page load's timeline events were refused: ${null!==le&&void 0!==le?le:ye.status}`), Ye) : "sent" === Ye ? "uploaded" : "retryLater"
-      } catch (Ye) {
-        return console.warn("Session replay: sending an earlier page load's timeline events failed.", Ye), "retryLater"
+            outcome: lE,
+            reason: DE
+          } = await UE(pE);
+        return "refused" === lE || "dropped" === lE ? (console.warn(`Session replay: an earlier page load's timeline events were refused: ${null!==DE&&void 0!==DE?DE:pE.status}`), lE) : "sent" === lE ? "uploaded" : "retryLater"
+      } catch (lE) {
+        return console.warn("Session replay: sending an earlier page load's timeline events failed.", lE), "retryLater"
       }
     }
   },
-  42604: () => {}
+  42553: () => {}
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

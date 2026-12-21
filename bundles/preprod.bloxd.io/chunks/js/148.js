@@ -1,489 +1,367 @@
 export const id = 148;
 export const ids = [148];
 export const modules = {
-  7976: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Re
+  38320: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => DE
     });
-    var Me = Ne(1373),
-      qe = Ne.n(Me),
-      ye = Ne(1874),
-      Ye = Ne(1982),
-      te = Ne(5186),
-      le = Ne(846),
-      se = Ne(5119),
-      Qe = Ne(6578),
-      xe = Ne(1411);
+    var uE = XE(1392),
+      OE = XE.n(uE),
+      pE = XE(86),
+      lE = XE(7071),
+      UE = XE(1412);
 
-    function Re(ee) {
+    function DE(EE) {
       let {
-        game: Pe
-      } = ee;
-      const Ne = (0, le.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        Me = (0, se.g)(Pe, Ne),
-        Re = (0, te.f)(Me),
-        Le = void 0 !== Re.blurhash;
-      return (0, xe.jsxs)("div", {
-        className: "SchematicImageContainer",
-        children: [Re.isLoading && !Le && (0, xe.jsx)(Ye.b, {
-          loaderType: "Secondary"
-        }), !Re.failed && (null !== Re.src || Le) && (0, xe.jsx)("div", {
-          className: qe()("SchematicImage", Qe.e, {
-            SchematicImageFadeIn: Re.fadeIn && !Le
-          }),
-          style: (0, Qe.c)(Re),
-          children: (0, xe.jsx)(Qe.b, {
-            image: Re
-          })
-        }), Re.failed && (0, xe.jsx)("div", {
-          className: "SchematicImageError",
-          children: (0, xe.jsx)(ye.b, {
-            name: "face-dizzy"
-          })
-        })]
-      })
-    }
-  },
-  9660: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      default: () => Ee
-    });
-    Ne(7968);
-    var Me = Ne(64),
-      qe = Ne(1373),
-      ye = Ne.n(qe),
-      Ye = Ne(449),
-      te = Ne(1341),
-      le = Ne(437),
-      se = Ne(1332),
-      Qe = Ne(1535),
-      xe = Ne(2006),
-      Re = Ne(6594),
-      Le = Ne(1458),
-      me = Ne(7976),
-      he = Ne(4928),
-      ue = Ne(1974),
-      He = Ne(7072),
-      Xe = Ne(7982),
-      de = Ne(1982),
-      Ve = Ne(2028),
-      Fe = Ne(7068),
-      Se = Ne(4488),
-      Ze = Ne(7991),
-      je = Ne(9505),
-      Ke = Ne(2058),
-      ze = Ne(1411);
-    const We = [{
-        scope: "customGames",
-        title: "studio:leaderboardCustomGames"
-      }, {
-        scope: "allGames",
-        title: "studio:leaderboardAllGames"
-      }, {
-        scope: "dormantGames",
-        title: "studio:leaderboardDormantGames"
-      }],
-      ke = 25,
-      De = "scope",
-      Je = "category",
-      ve = "customGames";
-    const pe = 7,
-      Ae = {
-        playsPerDay: null,
-        avgPlaytimeMinutes: null,
-        retention: null
-      };
-
-    function ne(ee) {
-      let {
-        position: Pe
-      } = ee;
-      const Ne = je.c[Pe];
-      return (0, ze.jsxs)("td", {
-        className: ye()("StudioLeaderboardPosition", {
-          StudioLeaderboardTopPosition: void 0 !== Ne,
-          [`StudioLeaderboardTopPosition${Pe}`]: void 0 !== Ne
+        locked: mE,
+        children: XE
+      } = EE;
+      const uE = (0, pE.useRef)(null),
+        DE = (0, lE.g)(uE, "y");
+      return (0, UE.jsx)("div", {
+        ref: uE,
+        className: OE()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: DE.before,
+          CreateCustomLobbyBodyMoreBelow: DE.after
         }),
-        children: [void 0 !== Ne && (0, ze.jsx)("img", {
-          className: "StudioLeaderboardPositionItem",
-          src: Ne,
-          alt: ""
-        }), Pe]
+        "data-pad-ignore": mE || void 0,
+        children: XE
       })
     }
+  },
+  41622: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      showFirstWorldSetupV2Popup: () => AE
+    });
+    XE(8005), XE(38304);
+    var uE = XE(7094),
+      OE = XE(86),
+      pE = XE(3071),
+      lE = XE(1530),
+      UE = XE(1850),
+      DE = XE(38320),
+      qE = XE(8009),
+      CE = XE(1991),
+      IE = XE(1640),
+      cE = XE(2978),
+      LE = XE(38315),
+      ME = XE(7091),
+      eE = XE(1412);
 
-    function Ue(ee) {
-      let {
-        discoverability: Pe
-      } = ee;
-      const {
-        playsPerDay: Ne,
-        avgPlaytimeMinutes: qe,
-        retention: ye
-      } = null === Pe ? Ae : (0, Re.l)(Pe);
-      return (0, ze.jsxs)(Me.Fragment, {
-        children: [(0, ze.jsx)("td", {
-          children: null !== Ne ? (0, Re.c)(Ne) : "-"
-        }), (0, ze.jsx)("td", {
-          children: null !== qe ? (0, Re.e)(qe) : "-"
-        }), (0, ze.jsx)("td", {
-          children: null !== ye ? (0, Re.i)(ye) : "-"
-        })]
-      })
-    }
-
-    function we(ee) {
-      let {
-        discoverability: Pe
-      } = ee;
-      return (0, ze.jsx)("td", {
-        className: "StudioLeaderboardEngagementScore",
-        children: void 0 !== (null === Pe || void 0 === Pe ? void 0 : Pe.engagementScore) ? (0, le.I)(Math.round(Pe.engagementScore)) : "-"
-      })
-    }
-
-    function Ee() {
-      var ee, Pe;
-      const {
-        t: Ne
-      } = (0, Qe.D)(), qe = (0, Ve.useNavigatePreserveSearch)(), {
-        userContext: ye,
-        isUserContextUpdating: je
-      } = (0, Le.d)(), Ae = (0, Se.m)(), [Ee, Te] = (0, Fe.m)(), oe = (ge = Ee.get(De), We.some((ee => ee.scope === ge)) ? ge : ve);
-      var ge;
-      const Ge = function(ee) {
-          return Ye.T.includes(ee) ? ee : null
-        }(Ee.get(Je)),
-        re = (0, Fe.f)(Ee.get(Fe.e)),
-        [Be, Ce] = (0, Me.useState)(null),
-        [fe, Ie] = (0, Me.useState)(!1);
-
-      function ie(ee) {
-        Te((Pe => {
-          (0, Fe.h)(Pe, De, ee.scope === ve ? null : ee.scope), (0, Fe.h)(Pe, Je, ee.category), (0, Fe.i)(Pe, ee.page)
-        }))
-      }
-      const Oe = !je && ye.playerHasRank("developer"),
-        ce = Oe && "allGames" === oe,
-        ae = Oe && "dormantGames" === oe;
-      (0, Me.useEffect)((() => {
-        if (je) return;
-        let ee = !1;
-        return Ce(null), Ie(!1), xe.c.getPublishedGamePreviews(ye, {
-          searchQuery: null,
-          pageNumber: re,
-          pageSize: ke,
-          onlyFavouriteGames: !1,
-          onlyOwnedGames: !1,
-          onlyApprovedGames: !1,
-          schematicIdsToExclude: [],
-          gameCategories: null !== Ge ? [Ge] : [],
-          upAndComing: !1,
-          dormantGames: ae,
-          sortByEngagementScore: !0,
-          firstPartyGameNames: ce ? se.d : void 0,
-          includeOwners: !0
-        }).then((Pe => {
-          ee || Ce(Pe)
-        })).catch((Pe => {
-          console.error("Failed to load the studio leaderboard", Pe), ee || Ie(!0)
-        })), () => {
-          ee = !0
+    function AE(EE) {
+      const mE = {
+        requested: !1,
+        closed: !1
+      };
+      UE.NotificationProvider.showCustomPopup({
+        body: XE => (0, eE.jsx)(PE, {
+          flow: mE,
+          close: XE,
+          ...EE
+        }),
+        middleScreenPopupClassName: "CreateCustomLobbyPopup",
+        onClose: () => {
+          mE.closed = !0, mE.requested || (0, ME.n)("none")
         }
-      }), [je, ce, ae, Ge, re, ye]);
-      const be = null !== (ee = null === Be || void 0 === Be ? void 0 : Be.results) && void 0 !== ee ? ee : null,
-        eP = function(ee, Pe, Ne) {
-          const [qe, ye] = (0, Me.useState)({}), Ye = Ne ? (null !== ee && void 0 !== ee ? ee : []).flatMap((ee => "firstPartyGame" === ee.type ? [(0, te.e)(ee.gameNameWithVariation, !0)] : [])).join(",") : "", le = (0, Me.useMemo)((() => "" === Ye ? [] : Ye.split(",")), [Ye]);
-          return (0, Me.useEffect)((() => {
-            if (0 === le.length) return void ye({});
-            let ee = !1;
-            return xe.c.getGamesByAnalyticsIds(Pe, le).then((Pe => {
-              ee || ye(Pe)
-            })).catch((ee => {
-              console.error("Failed to load first party discoverability for the studio leaderboard", ee)
-            })), () => {
-              ee = !0
+      })
+    }
+
+    function PE(EE) {
+      let {
+        flow: mE,
+        close: XE,
+        onCreating: UE,
+        onCreated: AE,
+        onFailedClosed: PE,
+        join: oE
+      } = EE;
+      const {
+        t: JE
+      } = (0, lE.F)(), [TE, yE] = (0, OE.useState)(uE.n), [bE, HE] = (0, OE.useState)(!1), [hE, jE] = (0, OE.useState)(""), zE = (0, cE.c)();
+      (0, OE.useEffect)((() => {
+        (0, ME.u)()
+      }), []);
+      const QE = EE => ({
+        isEnabled: () => TE.plugins[EE],
+        kR: mE => {
+          (0, ME.p)({
+            plugin: EE,
+            enabled: mE
+          }), yE({
+            ...TE,
+            plugins: {
+              ...TE.plugins,
+              [EE]: mE
             }
-          }), [le, Pe]), qe
-        }(be, ye, Oe),
-        PP = null !== be ? function(ee, Pe, Ne, Me, qe) {
-          return ee.map(((ee, ye) => {
-            var Ye;
-            const le = Me + ye + 1;
-            if ("customGame" === ee.type) {
-              const Pe = ee.preview;
-              return {
-                key: Pe.schematicId,
-                position: le,
-                thumbnail: (0, ze.jsx)(me.d, {
-                  game: Pe
-                }),
-                name: Pe.name,
-                owner: ee.owner,
-                category: Pe.gameCategory,
-                ccu: Pe.ccu,
-                favourites: Pe.favourites,
-                discoverability: (0, Re.n)(Pe) ? Pe : null,
-                url: (0, Ke.s)((0, te.b)(Pe.schematicId))
-              }
-            }
-            const se = ee.gameNameWithVariation,
-              Qe = (0, te.e)(se, !0);
-            return {
-              key: se,
-              position: le,
-              thumbnail: (0, ze.jsx)(Ze.d, {
-                game: se
-              }),
-              name: (0, Ke.q)(se, qe),
-              owner: null,
-              category: (0, Ke.i)(se),
-              ccu: (0, Se.c)(se, Pe),
-              favourites: null,
-              discoverability: null !== (Ye = Ne[Qe]) && void 0 !== Ye ? Ye : null,
-              url: (0, Ke.s)(Qe)
-            }
-          }))
-        }(be, Ae, eP, (re - 1) * ke, Ne) : [],
-        NP = !fe && null === Be,
-        MP = !NP && !fe && 0 === PP.length,
-        qP = null !== (Pe = null === Be || void 0 === Be ? void 0 : Be.totalPages) && void 0 !== Pe ? Pe : 1;
-      return (0, ze.jsxs)("div", {
-        className: "StudioPage StudioLeaderboard",
-        children: [(0, ze.jsx)("div", {
-          className: "StudioPageHeader",
-          children: (0, ze.jsx)("h1", {
-            className: "StudioPageTitle",
-            children: Ne("studio:leaderboard")
           })
-        }), (0, ze.jsxs)("div", {
-          className: "StudioLeaderboardBanner",
-          children: [!ae && (0, ze.jsx)("div", {
-            children: Ne("studio:leaderboardBanner")
-          }), ae && (0, ze.jsx)("div", {
-            children: Ne("studio:leaderboardDormantBanner")
-          }), (0, ze.jsx)("div", {
-            children: Ne("studio:leaderboardMetricsBanner", {
-              days: pe
-            })
-          })]
-        }), Oe && (0, ze.jsx)("div", {
-          className: "StudioLeaderboardScopes",
-          children: We.map((ee => (0, ze.jsx)(ue.Z, {
-            active: oe === ee.scope,
-            onClick: () => {
-              ie({
-                scope: ee.scope,
-                category: Ge,
-                page: 1
-              })
-            },
-            children: Ne(ee.title)
-          }, ee.scope)))
-        }), (0, ze.jsxs)("div", {
-          className: "StudioLeaderboardCategories",
-          children: [(0, ze.jsx)(ue.Z, {
-            active: null === Ge,
-            onClick: () => {
-              ie({
-                scope: oe,
-                category: null,
-                page: 1
-              })
-            },
-            children: Ne("studio:leaderboardAllCategories")
-          }), Ye.T.map((ee => (0, ze.jsx)(ue.Z, {
-            active: Ge === ee,
-            onClick: () => {
-              ie({
-                scope: oe,
-                category: ee,
-                page: 1
-              })
-            },
-            children: (0, Ye.gb)(ee)
-          }, ee)))]
-        }), NP && (0, ze.jsx)("div", {
-          className: "StudioPageLoader AnimFadeIn",
-          children: (0, ze.jsx)(de.b, {})
-        }), fe && (0, ze.jsx)("div", {
-          className: "StudioPageMessage AnimFadeIn",
-          children: Ne("studio:failedToLoadLeaderboard")
-        }), MP && (0, ze.jsx)("div", {
-          className: "StudioPageMessage AnimFadeIn",
-          children: Ne("studio:leaderboardEmpty")
-        }), !NP && !fe && !MP && (0, ze.jsx)("div", {
-          className: "StudioLeaderboardTableScroll AnimFadeIn",
-          children: (0, ze.jsx)(Xe.b, {
-            className: "StudioTable",
-            columns: [{
-              key: "position",
-              header: "#"
-            }, {
-              key: "game",
-              header: Ne("general:game")
-            }, {
-              key: "owner",
-              header: Ne("general:owner")
-            }, ...null === Ge ? [{
-              key: "category",
-              header: Ne("general:category")
-            }] : [], ...Oe ? [{
-              key: "engagementScore",
-              header: "engagementScore"
-            }] : [], {
-              key: "playsPerDay",
-              header: Ne("studio:leaderboardPlaysPerDay")
-            }, {
-              key: "sessionLength",
-              header: Ne("studio:leaderboardSessionLength")
-            }, {
-              key: "retention",
-              header: Ne("studio:leaderboardSessionsPerPlayer")
-            }, ...ae ? [] : [{
-              key: "ccu",
-              header: Ne("studio:metricCcu")
-            }], {
-              key: "favourites",
-              header: Ne("general:favourites")
-            }],
-            rows: PP,
-            getRowKey: ee => ee.key,
-            renderRow: ee => (0, ze.jsxs)("tr", {
-              onClick: () => {
-                qe(ee.url)
+        }
+      });
+      return (0, eE.jsxs)("div", {
+        className: "CreateCustomLobby",
+        children: [(0, eE.jsx)(IE.b, {
+          children: JE("homePage:myWorld")
+        }), (0, eE.jsx)(DE.c, {
+          locked: bE,
+          children: (0, eE.jsxs)("div", {
+            className: "CreateCustomLobbyFields",
+            children: [(0, eE.jsx)(LE.c, {
+              value: TE.defaultGamemode,
+              onChange: EE => {
+                (0, uE.r)(EE) && EE !== TE.defaultGamemode && ((0, ME.p)({
+                  defaultGamemode: EE
+                }), yE({
+                  ...TE,
+                  defaultGamemode: EE
+                }))
               },
-              children: [(0, ze.jsx)(ne, {
-                position: ee.position
-              }), (0, ze.jsx)("td", {
-                children: (0, ze.jsx)(Ze.f, {
-                  thumbnail: ee.thumbnail,
-                  name: ee.name
-                })
-              }), (0, ze.jsxs)("td", {
-                className: "StudioLeaderboardOwner",
-                children: [null === ee.owner && "-", null !== ee.owner && (0, ze.jsx)(he.f, {
-                  playerSocialPreview: ee.owner,
-                  showLocation: !1,
-                  opensProfileCard: !1
-                })]
-              }), null === Ge && (0, ze.jsx)("td", {
-                children: (0, Ye.gb)(ee.category)
-              }), Oe && (0, ze.jsx)(we, {
-                discoverability: ee.discoverability
-              }), (0, ze.jsx)(Ue, {
-                discoverability: ee.discoverability
-              }), !ae && (0, ze.jsx)("td", {
-                children: null !== ee.ccu ? (0, le.I)(ee.ccu) : "-"
-              }), (0, ze.jsx)("td", {
-                children: null !== ee.favourites ? (0, le.I)(ee.favourites) : "-"
-              })]
-            })
+              showAll: !1,
+              disabled: bE
+            }), (0, eE.jsx)(LE.e, {
+              mapTypes: uE.f,
+              value: TE.mapType,
+              onChange: EE => {
+                (0, uE.u)(EE) && EE !== TE.mapType && ((0, ME.p)({
+                  mapType: EE
+                }), yE({
+                  ...TE,
+                  mapType: EE
+                }))
+              },
+              showAll: !1,
+              disabled: bE
+            }), (0, eE.jsx)(qE.b, {
+              callbacks: {
+                dayNight: QE("dayNight"),
+                fallDamage: QE("fallDamage"),
+                survivalGuns: QE("survivalGuns")
+              },
+              disabled: bE,
+              advancedMode: !1
+            })]
           })
-        }), !fe && (0, ze.jsx)(He.c, {
-          className: "AnimFadeIn",
-          page: re,
-          totalPages: qP,
-          onSetPage: ee => {
-            ie({
-              scope: oe,
-              category: Ge,
-              page: ee
-            })
-          }
+        }), (0, eE.jsxs)("div", {
+          className: "CreateCustomLobbyFooter",
+          children: [(0, eE.jsx)(CE.o, {
+            className: "CreateCustomLobbyButton",
+            padDefaultFocus: !0,
+            loading: bE,
+            onClick: () => {
+              mE.requested = !0, HE(!0), UE(!0), jE(""), (0, ME.q)(TE), pE.e.createPersonalWorld(TE).then((EE => {
+                UE(!1);
+                const uE = AE(EE);
+                !mE.closed && zE.current ? (XE(), oE(EE)) : uE || (0, ME.n)("II")
+              }), (EE => {
+                if (console.error("Failed to create personal world:", EE), UE(!1), mE.requested = !1, mE.closed || !zE.current) return (0, ME.n)("none"), void PE(EE);
+                jE(EE.message), HE(!1)
+              }))
+            },
+            children: JE("general:play")
+          }), hE && (0, eE.jsx)("div", {
+            className: "CreateCustomLobbyError AnimFadeInScaleUp",
+            children: hE
+          })]
         })]
       })
     }
   },
-  7991: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Ye,
-      f: () => ye
+  8009: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => CE
     });
-    var Me = Ne(2058),
-      qe = Ne(1411);
+    var uE = XE(1392),
+      OE = XE.n(uE),
+      pE = XE(7094),
+      lE = XE(1530),
+      UE = XE(1607),
+      DE = XE(1412);
+    const qE = [...pE.g, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
 
-    function ye(ee) {
-      let {
-        thumbnail: Pe,
-        name: Ne
-      } = ee;
-      return (0, qe.jsxs)("div", {
-        className: "StudioTableGameCell",
-        children: [(0, qe.jsx)("div", {
-          className: "StudioTableThumbnail",
-          children: Pe
-        }), (0, qe.jsx)("span", {
-          className: "StudioTableGameName",
-          children: Ne
+    function CE(EE) {
+      const {
+        disabled: mE,
+        hideWrapper: XE
+      } = EE, {
+        t: uE
+      } = (0, lE.F)(), OE = (EE.advancedMode ? qE.map((mE => [mE, EE.callbacks[mE]])) : pE.g.map((mE => [mE, EE.callbacks[mE]]))).map((EE => {
+        let [XE, uE] = EE;
+        return (0, DE.jsx)(IE, {
+          plugin: XE,
+          callbacks: uE,
+          disabled: mE
+        }, XE)
+      }));
+      return XE ? (0, DE.jsx)("div", {
+        className: "PluginsGrid",
+        children: OE
+      }) : (0, DE.jsxs)("div", {
+        className: "BloxdForm",
+        children: [(0, DE.jsx)("div", {
+          className: "SectionTitle",
+          children: uE("worldBuilder:pluginsSection")
+        }), (0, DE.jsx)(UE.e, {
+          level: 2,
+          className: "PluginsGrid SectionBody",
+          children: OE
         })]
       })
     }
 
-    function Ye(ee) {
+    function IE(EE) {
       let {
-        game: Pe
-      } = ee;
-      return (0, qe.jsx)("img", {
-        className: "StudioTableThumbnailImage",
-        src: (0, Me.n)(Pe),
-        alt: ""
-      })
-    }
-  },
-  9505: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => Me
-    });
-    const Me = {
-      1: Ne(9507),
-      2: Ne(9509),
-      3: Ne(9517)
-    }
-  },
-  7982: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => te
-    });
-    var Me = Ne(64),
-      qe = Ne(1373),
-      ye = Ne.n(qe),
-      Ye = Ne(1411);
-
-    function te(ee) {
-      let {
-        columns: Pe,
-        rows: Ne,
-        getRowKey: qe,
-        renderRow: te,
-        className: le
-      } = ee;
-      return (0, Ye.jsxs)("table", {
-        className: ye()("Table", le),
-        children: [(0, Ye.jsx)("thead", {
-          children: (0, Ye.jsx)("tr", {
-            children: Pe.map((ee => (0, Ye.jsx)("th", {
-              children: ee.header
-            }, ee.key)))
+        plugin: mE,
+        callbacks: {
+          isEnabled: XE,
+          kR: uE
+        },
+        disabled: pE
+      } = EE;
+      const {
+        t: qE
+      } = (0, lE.F)(), CE = XE();
+      return (0, DE.jsxs)(UE.e, {
+        level: 2,
+        className: OE()("PluginCard", {
+          PluginCardEnabled: CE,
+          PluginCardDisabledForm: pE
+        }),
+        "data-pad-focusable": !0,
+        "aria-disabled": pE || void 0,
+        onClick: () => {
+          pE || uE(!CE)
+        },
+        children: [(0, DE.jsx)("div", {
+          className: "PluginCardIcon",
+          children: (0, DE.jsx)("img", {
+            src: `/textures/games/classic/customGames/${mE}.png`,
+            alt: mE
           })
-        }), (0, Ye.jsx)("tbody", {
-          children: Ne.map(((ee, Pe) => (0, Ye.jsx)(Me.Fragment, {
-            children: te(ee, Pe)
-          }, qe(ee))))
+        }), (0, DE.jsxs)("div", {
+          className: "PluginCardBody",
+          children: [(0, DE.jsx)("div", {
+            className: "PluginCardTitle",
+            children: qE(cE[mE])
+          }), (0, DE.jsx)("div", {
+            className: "PluginCardDescription",
+            children: qE(LE[mE])
+          })]
+        }), (0, DE.jsx)("span", {
+          className: "PluginCardToggleLabel",
+          children: qE(CE ? "general:on" : "general:off")
         })]
       })
     }
+    const cE = {
+        fallDamage: "classic:enableFallDamage",
+        tpRequests: "classic:enableTpRequests",
+        spawnProtection: "classic:enableSpawnProtection",
+        spawnReset: "classic:enableSpawnReset",
+        smpMarketplace: "classic:enableSmpMarketplace",
+        survivalGuns: "classic:enableSurvivalGuns",
+        dayNight: "classic:enableDayNight"
+      },
+      LE = {
+        fallDamage: "classic:enableFallDamageDescription",
+        tpRequests: "classic:enableTpRequestsDescription",
+        spawnProtection: "classic:enableSpawnProtectionDescription",
+        spawnReset: "classic:enableSpawnResetDescription",
+        smpMarketplace: "classic:enableSmpMarketplaceDescription",
+        survivalGuns: "classic:enableSurvivalGunsDescription",
+        dayNight: "classic:enableDayNightDescription"
+      }
   },
-  7968: () => {},
-  9507: ee => {
-    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGVJREFUGJVjYKAZ4LF0YGBgYPiPhrErsn9/8v/Tv5//P/37+b/9+5NYFaMowqaYCaby2Z4fDAwMDAwO684xOKw7hyLGwMDAwIhmKlxSyoWD4aCgOVwNskK4YgYGBhRFuAB2HxMLAPX+QYFf3uJZAAAAAElFTkSuQmCC"
+  38315: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => CE,
+      e: () => IE
+    });
+    var uE = XE(1607),
+      OE = (XE(86), XE(1392)),
+      pE = XE.n(OE),
+      lE = XE(7094),
+      UE = XE(452),
+      DE = XE(1530),
+      qE = XE(1412);
+
+    function CE(EE) {
+      let {
+        value: mE,
+        onChange: XE,
+        showAll: OE,
+        disabled: CE = !1
+      } = EE;
+      const {
+        t: IE
+      } = (0, DE.F)();
+      return (0, qE.jsxs)("div", {
+        className: pE()("BloxdForm GamemodeForm", {
+          BasicOptions: !OE
+        }),
+        children: [(0, qE.jsx)("div", {
+          className: "SectionTitle",
+          children: IE("classic:defaultGamemode")
+        }), (0, qE.jsx)(uE.e, {
+          level: 2,
+          className: "SectionBody",
+          children: lE.A.map((EE => OE || (0, lE.r)(EE) ? (0, qE.jsx)("button", {
+            type: "button",
+            className: pE()("WorldGamemode", {
+              Selected: mE === EE
+            }),
+            disabled: CE,
+            onClick: () => {
+              XE(EE)
+            },
+            style: {
+              "--background-image": `url(${UE.B[EE]})`
+            },
+            children: UE.y[EE]
+          }, EE) : null))
+        })]
+      })
+    }
+
+    function IE(EE) {
+      let {
+        mapTypes: mE,
+        value: XE,
+        onChange: OE,
+        showAll: CE,
+        disabled: IE = !1,
+        children: cE
+      } = EE;
+      const {
+        t: LE
+      } = (0, DE.F)();
+      return (0, qE.jsxs)("div", {
+        className: pE()("BloxdForm MapTypeForm", {
+          BasicOptions: !CE
+        }),
+        children: [(0, qE.jsx)("div", {
+          className: "SectionTitle",
+          children: LE("customLobby:mapType")
+        }), (0, qE.jsx)(uE.e, {
+          level: 2,
+          className: "SectionBody",
+          children: mE.map((EE => CE || (0, lE.u)(EE) ? (0, qE.jsx)("button", {
+            type: "button",
+            className: pE()("MapType", {
+              Selected: XE === EE
+            }),
+            disabled: IE,
+            onClick: () => {
+              OE(EE)
+            },
+            style: {
+              "--background-image": `url(${UE.m[EE]})`
+            },
+            children: UE.k[EE]
+          }, EE) : null))
+        }), cE]
+      })
+    }
   },
-  9509: ee => {
-    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAKhJREFUOI1jYBhxgJGQAntrHgYGBgaGg0e//EcWDw0NZWRgYGBYvXo1inom6rkNAjBciMtFv18bQhhCEBexMqtgdSlNXYjXRbgAzKUws6juQhZ0AUIu+7HWA6+BtA9DuAthLtr/GatG3rA7WM2iXRiG+AkwMjAwMLCKnsfqUnQX2WhxMjIwMDAcufYdRZz2OSXET4CBgYGBYc2mDyjpEpeL0AHVXTgCAQAJXjDPnoKDuAAAAABJRU5ErkJggg=="
-  },
-  9517: ee => {
-    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAK9JREFUOI3l0zEKwjAYhuE3QY+hWEWQ4lwovYE4WY+pDg7iBURwlrYgWtGD1EGCtk3aJZn6jV9+fh5CAp2LaBuY+zMArklW/PfreCUANttdaV7as31TE5pEyf0BwNQbAdCXUit1KmwUmaKkapd1Ya9atMn2h2PjQvdClVv+BCBNM+15vFxoe3fCKAwEgD8ZF/C7S5PIGw4EQP56uxXWfkoUBgCczpfSuzSJqrEu7GA+v28v0x7vVwcAAAAASUVORK5CYII="
-  }
+  8005: () => {},
+  38304: () => {}
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

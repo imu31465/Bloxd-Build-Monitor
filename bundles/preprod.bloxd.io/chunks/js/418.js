@@ -1,19 +1,9 @@
 export const id = 418;
 export const ids = [418];
 export const modules = {
-  66691: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      lod3DPixelShaderWGSL: () => Ye
-    });
-    var Me = Ne(42965);
-    const qe = "lod3DPixelShader",
-      ye = "const GammaEncodePowerApprox=1.0/2.2;varying vUV: vec2f;var textureSampler: texture_3d<f32>;uniform lod: f32;uniform slice: f32;uniform gamma: i32;@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {let textureSize=textureDimensions(textureSampler,0);let textureCoordinates=vec3i(vec2i(fragmentInputs.vUV*vec2f(textureSize.xy)),i32(uniforms.slice));fragmentOutputs.color=textureLoad(textureSampler,textureCoordinates,i32(uniforms.lod));if (uniforms.gamma==0) {fragmentOutputs.color=vec4f(pow(fragmentOutputs.color.rgb,vec3f(GammaEncodePowerApprox)),fragmentOutputs.color.a);}}\n";
-    Me.e.ShadersStoreWGSL[qe] || (Me.e.ShadersStoreWGSL[qe] = ye);
-    const Ye = {
-      name: qe,
-      shader: ye
-    }
+  65580: EE => {
+    EE.exports = JSON.parse('{"texture":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAACCAYAAACQahZdAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAAhSURBVAiZY7RyWfafgYGB4dieKEYTs1n/GRgYGJgYsAAAxYYGBwfNrmYAAAAASUVORK5CYII=","alphaCutoff":0.05,"vertices":[0,0.28828,-0.2437,0,0.28828,-0.2437,0,0.28828,-0.2437,0,0.40418,-0.3062,0,0.40418,-0.3062,0,0.40418,-0.3062,0.00001,0.78269,0.3062,0.00001,0.78269,0.3062,0.00001,0.78269,0.3062,0.8421,0.78269,0.3062,0.8421,0.78269,0.3062,0.8421,0.78269,0.3062,0.8421,0.6668,0.3687,0.8421,0.6668,0.3687,0.8421,0.6668,0.3687,0.00001,0.6668,0.3687,0.00001,0.6668,0.3687,0.00001,0.6668,0.3687,0.68422,0.3332,-0.421,0.68422,0.3332,-0.421,0.68422,0.3332,-0.421,0.26316,0.52247,-0.1148,0.26316,0.52247,-0.1148,0.26316,0.52247,-0.1148,0.68422,0.21731,-0.3585,0.68422,0.21731,-0.3585,0.68422,0.21731,-0.3585,0.26316,0.40657,-0.0523,0.26316,0.40657,-0.0523,0.26316,0.40657,-0.0523,0.57894,0.66441,0.1148,0.57894,0.66441,0.1148,0.57894,0.66441,0.1148,1,0.47514,-0.1914,1,0.47514,-0.1914,1,0.47514,-0.1914,1,0.35925,-0.1289,1,0.35925,-0.1289,1,0.35925,-0.1289,0.57894,0.54851,0.1773,0.57894,0.54851,0.1773,0.57894,0.54851,0.1773],"uvs":[0.802853,0.447443,0.10625,0.265625,0.706236,0.447443,0.10625,0.265625,0.802853,0.598016,0.706236,0.598016,0.89375,0.598016,0.706236,0.598016,0.206472,0.265625,0.206472,0.51618,0.89375,0.598016,0.706236,0.598016,0.706236,0.447443,0.89375,0.447443,0.293764,0.265625,0.89375,0.447443,0.293764,0.734409,0.706236,0.447443,0.10625,0.598016,0.802853,0.416198,0.706236,0.416198,0.706236,0.416198,0.10625,0.265625,0.839193,0.416198,0.802853,0.265625,0.10625,0.265625,0.706236,0.265625,0.839193,0.265625,0.10625,0.598016,0.706236,0.265625,0.802853,0.416198,0.706236,0.416198,0.202819,0.265625,0.202819,0.598016,0.839193,0.416198,0.706236,0.416198,0.706236,0.265625,0.839193,0.265625,0.293764,0.265625,0.802853,0.265625,0.293764,0.598016,0.706236,0.265625],"indices":[2,5,6,14,1,16,2,6,15,7,10,17,29,21,30,38,25,40,25,28,40,29,30,39,31,34,41,37,41,34,13,17,10],"shades":[0.85,1,0.85,0.7,0.85,1,1,0.85,0.7,0.7,0.7]}')
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

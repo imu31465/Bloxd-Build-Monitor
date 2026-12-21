@@ -1,1175 +1,1146 @@
 export const id = 142;
 export const ids = [142];
 export const modules = {
-  44591: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      ShaderPackCategory: () => lP
-    });
-    var Me = Ne(64),
-      qe = Ne(1974),
-      ye = Ne(1535),
-      Ye = Ne(99),
-      te = Ne(10217),
-      le = Ne(1024),
-      se = Ne(5800),
-      Qe = Ne(10258),
-      xe = Ne(10244),
-      Re = Ne(5822),
-      Le = Ne(10251),
-      me = Ne(5829),
-      he = Ne(5839),
-      ue = Ne(7938),
-      He = Ne(10263),
-      Xe = Ne(10286),
-      de = Ne(5060),
-      Ve = Ne(8114),
-      Fe = Ne(5766),
-      Se = Ne(5773);
-    const Ze = ["none", ...Le.SHADER_PACK_PRESETS, "custom"];
+  8052: (EE, mE, XE) => {
+    var uE = XE(8061);
 
-    function je(ee, Pe) {
-      return null === ee && Pe ? "low" : function(ee) {
-        return null === ee ? "none" : (0, Le.isShaderPackPreset)(ee.preset) ? ee.preset : "custom"
-      }(ee)
-    }
+    function OE() {}
 
-    function Ke(ee, Pe, Ne) {
-      return "low" === ee && Se.i && (Ne || null !== Pe && (0, Se.l)(Pe))
-    }
-
-    function ze(ee, Pe) {
-      return ee ? "checking" : !1 === Pe ? "noWebGpu" : "unchecked"
-    }
-
-    function We(ee, Pe) {
-      const Ne = (0, Qe.storedPackOutcome)(ee, Pe);
-      return "none" !== Ne.kind || "noCompiler" === Ne.reason || "presetOff" === Ne.reason && null !== ee && null !== Pe && (0, Qe.shaderPackNeedsCheck)(ee, Pe)
-    }
-    var ke = Ne(1411);
-    const De = {
-      none: {
-        title: "shaderPack:choiceNone",
-        subtitle: "shaderPack:noneSubtitle"
-      },
-      low: {
-        title: "shaderPack:choiceLow",
-        subtitle: "shaderPack:lowSubtitle"
-      },
-      high: {
-        title: "shaderPack:choiceHigh",
-        subtitle: "shaderPack:highSubtitle"
-      },
-      ultra: {
-        title: "shaderPack:choiceUltra",
-        subtitle: "shaderPack:ultraSubtitle"
-      },
-      custom: {
-        title: "shaderPack:choiceCustom",
-        subtitle: "shaderPack:customSubtitle"
-      }
-    };
-
-    function Je(ee) {
-      let {
-        value: Pe,
-        onChange: Ne,
-        busy: Me,
-        presetsDisabled: qe,
-        lowOffered: ye = !1,
-        onlyNone: Ye,
-        ownPackName: te,
-        t: le
-      } = ee;
-      const se = Ze.map((ee => {
-        const Pe = De[ee];
-        return {
-          value: ee,
-          label: (0, ke.jsxs)(ke.Fragment, {
-            children: [(0, ke.jsx)("span", {
-              className: "ShaderPackChoiceTitle",
-              children: le(Pe.title)
-            }), (0, ke.jsx)("span", {
-              className: "ShaderPackChoiceSubtitle",
-              children: "custom" === ee && null !== te ? (0, Ve.i)(le, "shaderPack:customSubtitlePack", {
-                name: te
-              }) : le(Pe.subtitle)
-            })]
-          }),
-          disabled: Me || Ye && "none" !== ee || (0, Le.isShaderPackPreset)(ee) && qe && !("low" === ee && ye)
+    function pE() {}
+    pE.resetWarningCache = OE, EE.exports = function() {
+      function EE(EE, mE, XE, OE, pE, lE) {
+        if (lE !== uE) {
+          var UE = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw UE.name = "Invariant Violation", UE
         }
-      }));
-      return (0, ke.jsx)(de.d, {
-        className: "ShaderPackChoices",
-        options: se,
-        value: Pe,
-        onChange: Ne,
-        ariaLabel: le("settingsMenu:shaderPack")
-      })
-    }
-    var ve = Ne(10210),
-      pe = Ne(2034),
-      Ae = Ne(2028),
-      ne = Ne(23),
-      Ue = Ne(2640),
-      we = Ne(2197),
-      Ee = Ne(114),
-      Te = Ne(39129);
-
-    function oe() {
-      const {
-        gameState: ee
-      } = (0, ne.m)(["gameState"]);
-      return "landingPage" === ee || "studio" === ee ? "inPlace" : Ye.featureFlags.isOwnTopLevelSite ? "newTab" : "leaveGame"
-    }
-
-    function ge() {
-      const {
-        pathname: ee,
-        search: Pe
-      } = (0, pe.s)();
-      return function() {
-        let Ne = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : `${ee}${Pe}`;
-        (0, ue.O)(Ne), (0, we.e)()
       }
-    }
 
-    function Ge(ee) {
-      const Pe = ge(),
-        Ne = (0, Ae.useNavigatePreserveSearch)(),
-        qe = (0, Me.useRef)(!1);
-      return Me => {
-        if ("newTab" !== ee) return "inPlace" === ee ? (Pe(), void Ne(Me)) : void(qe.current || (qe.current = !0, async function() {
-          const ee = "shaderPackListing:leaveGameToBrowse";
-          return Ue.gameBridge.latest("connectedGame").replay ? (0, Te.c)(ee) : (0, Te.d)(ee)
-        }().then((ee => {
-          ee && (Pe("/"), Ne(Me))
-        })).finally((() => {
-          qe.current = !1
-        }))));
-        window.open(Ee.currentUrl.mergeSearchParamsInto(Me), "_blank", "noopener")
+      function mE() {
+        return EE
       }
-    }
-
-    function re(ee) {
-      let {
-        to: Pe,
-        className: Ne,
-        children: Me
-      } = ee;
-      const qe = oe(),
-        ye = ge(),
-        Ye = Ge(qe);
-      return "leaveGame" === qe ? (0, ke.jsx)("a", {
-        className: Ne,
-        role: "link",
-        tabIndex: 0,
-        "data-pad-focusable": !0,
-        onClick: () => {
-          Ye(Pe)
-        },
-        onKeyDown: ee => {
-          "Enter" === ee.key && ee.target === ee.currentTarget && (ee.preventDefault(), Ye(Pe))
-        },
-        children: Me
-      }) : (0, ke.jsx)(Ae.LinkPreserveSearch, {
-        to: Pe,
-        className: Ne,
-        target: "newTab" === qe ? "_blank" : void 0,
-        onClick: () => {
-          "inPlace" === qe && ye()
-        },
-        children: Me
-      })
-    }
-    var Be = Ne(1373),
-      Ce = Ne.n(Be),
-      fe = Ne(5808),
-      Ie = Ne(1874),
-      ie = Ne(10203);
-    const Oe = {
-        ready: "shaderPack:statusReady",
-        readyAfterReload: "shaderPack:statusReadyAfterReload",
-        noWebGpu: "shaderPack:statusNoWebGpu",
-        offNoWebGpu: "shaderPack:statusOffNoWebGpu",
-        failed: "shaderPack:statusFailed",
-        failedRecheck: "shaderPack:statusFailedRecheck",
-        wrongApiVersion: "shaderPack:statusWrongApiVersion",
-        checking: "shaderPack:statusChecking",
-        unchecked: "shaderPack:statusUnchecked",
-        noCompiler: "shaderPack:statusNoCompiler"
-      },
-      ce = {
-        failed: "shaderPack:statusFailedPreset",
-        failedRecheck: "shaderPack:statusFailedRecheckPreset",
-        unchecked: "shaderPack:statusUncheckedPreset",
-        noWebGpu: "shaderPack:statusOffNoWebGpu"
+      EE.isRequired = EE;
+      var XE = {
+        array: EE,
+        bigint: EE,
+        bool: EE,
+        func: EE,
+        number: EE,
+        object: EE,
+        string: EE,
+        symbol: EE,
+        any: EE,
+        arrayOf: mE,
+        element: EE,
+        elementType: EE,
+        instanceOf: mE,
+        node: EE,
+        objectOf: mE,
+        oneOf: mE,
+        oneOfType: mE,
+        shape: mE,
+        exact: mE,
+        checkPropTypes: pE,
+        resetWarningCache: OE
       };
+      return XE.PropTypes = XE, XE
+    }
+  },
+  8044: (EE, mE, XE) => {
+    EE.exports = XE(8052)()
+  },
+  8061: EE => {
+    EE.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  },
+  38306: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => cE,
+      d: () => ME
+    });
+    var uE = XE(86),
+      OE = XE(1850),
+      pE = XE(1530),
+      lE = XE(2001),
+      UE = XE(6525),
+      DE = XE(7992),
+      qE = XE(1607),
+      CE = XE(1640),
+      IE = XE(1412);
 
-    function ae(ee, Pe, Ne) {
-      const Me = void 0 !== Pe.preset ? ce[ee] : void 0;
-      return void 0 !== Me ? Me : "failed" === ee && Ne ? "shaderPack:notThisBrowser" : "failedRecheck" === ee && Pe.listing ? "shaderPack:statusFailedRecheckListed" : Oe[ee]
+    function cE(EE) {
+      let {
+        loading: mE,
+        schematics: XE,
+        onSchematicPicked: uE,
+        selectedSchematicIdList: OE = [],
+        disableAutoExport: DE
+      } = EE;
+      const {
+        t: qE
+      } = (0, pE.F)();
+      return (0, IE.jsxs)("div", {
+        className: "SchematicList",
+        children: [mE && (0, IE.jsx)(lE.b, {}), !mE && 0 === XE.length && (0, IE.jsx)("div", {
+          className: "NoSchematicsText",
+          children: qE("worldBuilder:noSavedSchematic")
+        }), !mE && XE.map((EE => (0, IE.jsx)(UE.f, {
+          source: {
+            type: "schematic",
+            schematic: EE
+          },
+          gameWidth: "25%",
+          useLongRatio: !0,
+          onClick: () => {
+            uE(EE)
+          },
+          isSelected: OE.includes(EE.schematicId),
+          hideCcu: !0,
+          hideFavourites: !0,
+          showPublishedChip: !0,
+          hideUnpublishedChip: !0,
+          disabled: EE.isAutoExported && DE,
+          disabledReason: "worldBuilder:autoExportDisabled"
+        }, EE.schematicId)))]
+      })
     }
 
-    function be(ee) {
-      var Pe, Ne;
+    function LE(EE) {
       let {
-        stored: Me,
-        checking: qe,
-        webGpuUsable: ye,
-        changePending: Ye,
-        compiler: te,
-        t: le
-      } = ee;
-      const se = function(ee, Pe, Ne, Me, qe) {
-          const ye = (0, Qe.storedPackOutcome)(ee, qe);
-          return "none" === ye.kind ? "noCompiler" === ye.reason ? Pe ? "checking" : "noCompiler" : "presetOff" === ye.reason ? (0, Qe.shaderPackNeedsCheck)(ee, qe) ? ze(Pe, Ne) : "failedRecheck" : "otherApiVersion" === ye.reason ? "wrongApiVersion" : "failed" : (0, Fe.w)() ? "harnessBuild" : "blocked" === ye.kind ? (0, Qe.shaderPackNeedsCheck)(ee, qe) ? ze(Pe, Ne) : "failedRecheck" : !1 !== Ne || Se.i && (0, Se.l)(ee) ? Me ? "readyAfterReload" : "ready" : "offNoWebGpu"
-        }(Me, qe, ye, Ye, te),
-        Re = "failed" === se || "failedRecheck" === se,
-        Le = Re || "wrongApiVersion" === se || "noCompiler" === se,
-        me = "ready" === se || "readyAfterReload" === se,
-        he = me ? Me.validation.offInStrict : [],
-        ue = Re ? (0, xe.e)(Me.validation) : null,
-        He = null !== (Pe = null === ue || void 0 === ue ? void 0 : ue.warnings) && void 0 !== Pe ? Pe : me && null !== (Ne = Me.validation.warnings) && void 0 !== Ne ? Ne : [];
-      return (0, ke.jsxs)(ke.Fragment, {
-        children: [(0, ke.jsxs)("div", {
-          className: Ce()("ShaderPackStatus", {
-            Ready: "ready" === se,
-            Failed: Le
+        ownedSchematics: mE,
+        currentWorldSchematicId: XE,
+        onClose: OE
+      } = EE;
+      const {
+        t: lE
+      } = (0, pE.F)(), [UE, LE] = (0, uE.useState)(null);
+      return (0, IE.jsxs)("div", {
+        className: "SchematicListWindow",
+        children: [null === UE && (0, IE.jsxs)(IE.Fragment, {
+          children: [(0, IE.jsx)(CE.b, {
+            role: "heading",
+            "aria-level": 1,
+            children: lE("worldBuilder:schematicList")
+          }), (0, IE.jsxs)("div", {
+            className: "SchematicPopupBody",
+            children: [(0, IE.jsx)("h2", {
+              className: "SchematicPopupSubtitle",
+              children: lE("worldBuilder:clickSchematicForOptions")
+            }), (0, IE.jsx)(qE.e, {
+              level: 2,
+              className: "SchematicPopupSchematicListContainer",
+              children: (0, IE.jsx)(cE, {
+                loading: !1,
+                schematics: mE,
+                onSchematicPicked: EE => {
+                  LE(EE)
+                },
+                disableAutoExport: !1
+              })
+            })]
+          })]
+        }), null !== UE && (0, IE.jsx)(DE.g, {
+          schematic: UE,
+          inSourceWorld: UE.schematicId === XE,
+          onSchematicUpdate: EE => {
+            LE(EE)
+          },
+          onClose: () => {
+            LE(null), OE()
+          }
+        })]
+      })
+    }
+
+    function ME(EE) {
+      let {
+        ownedSchematics: mE,
+        currentWorldSchematicId: XE,
+        onClose: uE
+      } = EE;
+      OE.NotificationProvider.showCustomPopup({
+        body: EE => (0, IE.jsx)(LE, {
+          ownedSchematics: mE,
+          currentWorldSchematicId: XE,
+          onClose: EE
+        }),
+        middleScreenPopupClassName: "SchematicPopup",
+        onClose: uE,
+        unlockPointerKey: "schematicListPopup"
+      })
+    }
+  },
+  7961: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => cE
+    });
+    var uE = XE(1392),
+      OE = XE.n(uE),
+      pE = XE(1897),
+      lE = XE(2001),
+      UE = XE(5207),
+      DE = XE(848),
+      qE = XE(5154),
+      CE = XE(6553),
+      IE = XE(1412);
+
+    function cE(EE) {
+      let {
+        game: mE
+      } = EE;
+      const XE = (0, DE.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        uE = (0, qE.e)(mE, XE),
+        cE = (0, UE.g)(uE),
+        LE = void 0 !== cE.blurhash;
+      return (0, IE.jsxs)("div", {
+        className: "SchematicImageContainer",
+        children: [cE.isLoading && !LE && (0, IE.jsx)(lE.b, {
+          loaderType: "Secondary"
+        }), !cE.failed && (null !== cE.src || LE) && (0, IE.jsx)("div", {
+          className: OE()("SchematicImage", CE.k, {
+            SchematicImageFadeIn: cE.fadeIn && !LE
           }),
-          children: ["ready" === se && (0, ke.jsx)(Ie.b, {
-            name: "circle-check"
-          }), Le && (0, ke.jsx)(Ie.b, {
-            name: "triangle-exclamation"
-          }), "harnessBuild" === se ? (0, Fe.f)() : le(ae(se, Me, !0 === (null === ue || void 0 === ue ? void 0 : ue.forWarnings)), {
-            packVersion: String(Me.manifest.apiVersion),
-            version: String(fe.e)
-          })]
-        }), ue && (0, ke.jsx)(ie.d, {
-          diagnostics: ue.errors,
-          more: Me.validation.moreErrors,
-          t: le
-        }), (0, ke.jsx)(ie.h, {
-          className: "ShaderPackStatus OffInStrict",
-          label: "shaderPack:offInStrict",
-          diagnostics: he,
-          t: le
-        }), (0, ke.jsx)(ie.h, {
-          className: "ShaderPackStatus NotEveryBrowser",
-          label: "shaderPack:notEveryBrowser",
-          diagnostics: He,
-          t: le
+          style: (0, CE.g)(cE),
+          children: (0, IE.jsx)(CE.d, {
+            image: cE
+          })
+        }), cE.failed && (0, IE.jsx)("div", {
+          className: "SchematicImageError",
+          children: (0, IE.jsx)(pE.d, {
+            name: "face-dizzy"
+          })
         })]
       })
     }
+  },
+  8082: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => AE
+    });
+    var uE = XE(86),
+      OE = XE(1392),
+      pE = XE.n(OE),
+      lE = XE(8038),
+      UE = XE(2001),
+      DE = XE(1530),
+      qE = XE(6188),
+      CE = XE(6346),
+      IE = XE(1897),
+      cE = XE(6197),
+      LE = XE(8089),
+      ME = XE(8091),
+      eE = XE(1412);
 
-    function eP(ee) {
+    function AE(EE) {
       let {
-        webGpuUsable: Pe,
-        changePending: Ne,
-        t: Me
-      } = ee;
-      const qe = function(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return !1 !== ee || Se.i ? Pe ? "readyAfterReload" : "ready" : "offNoWebGpu"
-      }(Pe, Ne);
-      return (0, ke.jsxs)("div", {
-        className: Ce()("ShaderPackStatus", {
-          Ready: "ready" === qe
-        }),
-        children: ["ready" === qe && (0, ke.jsx)(Ie.b, {
-          name: "circle-check"
-        }), Me(Oe[qe])]
-      })
-    }
-    var PP = Ne(1993),
-      NP = Ne(1089);
-
-    function MP(ee) {
-      let {
-        pack: Pe,
-        keptAside: Ne,
-        removeDisabled: Me,
-        RJ: ye,
-        paused: Ye,
-        t: te,
-        ...le
-      } = ee;
+        folderName: mE,
+        onTexturePackUpdated: OE,
+        disabled: AE = !1,
+        maxFileSizeMb: PE,
+        packOwner: oE
+      } = EE;
       const {
-        name: se,
-        author: Qe,
-        description: xe
-      } = Pe.manifest;
-      return (0, ke.jsxs)("div", {
-        className: Ce()("SettingBox ShaderPackSummary", {
-          KeptAside: Ne
-        }),
-        children: [(0, ke.jsxs)("div", {
-          className: "ShaderPackSummaryHeader",
-          children: [(0, ke.jsxs)("div", {
-            children: [(0, ke.jsx)("div", {
-              className: "ShaderPackName",
-              children: se
-            }), Qe && (0, ke.jsx)("div", {
-              className: "ShaderPackAuthor",
-              children: (0, Ve.i)(te, "shaderPack:byAuthor", {
-                author: Qe
-              })
-            }), xe && (0, ke.jsx)("div", {
-              className: "ShaderPackDescription",
-              children: xe
-            }), Pe.listing && (0, ke.jsx)("div", {
-              className: "ShaderPackAuthor",
-              children: (0, ke.jsx)(re, {
-                to: (0, ue.fb)(Pe.listing.packId),
-                className: "ShaderPackListingLink",
-                children: te("shaderPackListing:openPackPage")
-              })
-            })]
-          }), (0, ke.jsx)(qe.V, {
-            disabled: Me,
-            onClick: ye,
-            children: te("shaderPack:removePack")
-          })]
-        }), !Ne && !Ye && (0, ke.jsx)(be, {
-          stored: Pe,
-          t: te,
-          ...le
-        })]
-      })
-    }
-    var qP = Ne(38841);
-    const yP = {
-      none: "settings.shader_pack_preset.none",
-      low: "settings.shader_pack_preset.low",
-      high: "settings.shader_pack_preset.high",
-      ultra: "settings.shader_pack_preset.ultra",
-      custom: "settings.shader_pack_preset.custom"
-    };
-
-    function YP(ee) {
-      const [Pe, Ne] = (0, Me.useState)(ee);
-      return (0, Me.useEffect)((() => {
-        function Pe() {
-          Ne(ee())
-        }
-        return Pe(), (0, he.subscribeShaderPackPresetV2)(Pe)
-      }), [ee]), Pe
-    }
-
-    function tP(ee) {
-      return null !== ee && void 0 === ee.preset ? ee : null
-    }
-
-    function lP(ee) {
-      var Pe;
-      let {
-        setApplySettingsCallback: Ne
-      } = ee;
-      const {
-        t: de
-      } = (0, ye.D)(), Ve = Ge(oe()), [Fe, Se] = (0, Me.useState)(null), Ze = YP(he.shaderPackPresetV2ShowsLow) && null === Fe, ze = YP(he.shaderPackPresetV2OffersLow), De = (0, Me.useRef)(!1);
-      (0, Me.useEffect)((() => {
-        Ze && (De.current = !0)
-      }), [Ze]);
-      const [pe, Ae] = (0, Me.useState)(null), [ne, Ue] = (0, Me.useState)(null), [we, Ee] = (0, Me.useState)(null), [Te] = (0, Me.useState)(le.g), [ge, Be] = (0, Me.useState)(!1), [Ce, fe] = (0, Me.useState)(!0), [Ie, ie] = (0, Me.useState)(!1), Oe = (0, NP.e)(), [ce, ae] = (0, Me.useState)(null), {
-        loading: lP,
-        error: sP,
-        setError: QP,
-        onFiles: xP
-      } = (0, ve.g)((async ee => {
-        const Pe = await (0, te.loadPageShaderPackCompiler)();
-        if (!Pe) return void QP(de("shaderPack:compilerUnavailable"));
-        Ue(Pe);
-        const Ne = (0, Qe.toStoredShaderPack)(ee, await (0, xe.l)(Pe, ee.files));
-        await (0, Qe.saveShaderPack)(Ne, Pe) ? (Ae(null), Se(Ne), RP(Fe, Ne, Pe)) : QP(de("shaderPack:saveFailed"))
-      }));
-
-      function RP(ee, Pe, Me) {
-        (0, he.noteShaderPackPresetV2Changed)(),
-        function(ee, Pe, Ne, Me) {
-          return Ne || arguments.length > 4 && void 0 !== arguments[4] && arguments[4] || We(ee, Me) || We(Pe, Me)
-        }(ee, Pe, (0, se.e)(), Me, De.current) && ((0, se.i)(), Ne(Xe.m))
-      }
-      async function LP(ee, Pe) {
-        fe(!0), ae(ee), QP(null);
+        t: JE
+      } = (0, DE.F)(), [TE, yE] = (0, uE.useState)(!1), [bE, HE] = (0, uE.useState)(null), [hE, jE] = (0, uE.useState)(null), zE = (0, uE.useRef)(null);
+      async function QE(EE) {
+        yE(!0);
         try {
-          await Pe()
-        } catch (Ne) {
-          console.error("Failed to change the shader pack", Ne), QP(de("shaderPack:unexpectedError"))
-        } finally {
-          fe(!1), ae(null)
-        }
-      }(0, Me.useEffect)((() => {
-        let ee = !1;
-        return async function() {
-          const Pe = (0, Ye.hasUsableWebGpuAdapter)(),
-            [Ne, Me] = await Promise.all([(0, Re.f)(), (0, Qe.loadOwnShaderPack)()]);
-          if (ee) return;
-          Se(Ne), Ae(Me), ie(!0), fe(!1);
-          const qe = null !== Ne ? (0, te.loadPageShaderPackCompiler)() : null,
-            ye = await Pe;
-          if (ee) return;
-          Ee(ye), ye || (0, qP.e)().then((Pe => {
-            ee || Be(Pe)
-          }));
-          const le = await qe;
-          if (ee) return;
-          if (Ue(le), null === Ne || null === le) return;
-          const se = await (0, Le.withCurrentPreset)(Ne, le),
-            me = ye && !(0, NP.e)() && (0, Qe.shaderPackNeedsCheck)(se, le) ? await (0, xe.h)(se, le) : se;
-          ee || me === Ne || Se((ee => ee === Ne ? me : ee))
-        }().catch((Pe => {
-          console.error("Failed to load the stored shader pack", Pe), ee || QP(de("shaderPack:unexpectedError"))
-        })).finally((() => {
-          ee || (fe(!1), ie(!1))
-        })), () => {
-          ee = !0
-        }
-      }), []);
-      const mP = null !== ce && void 0 !== ce ? ce : Ce ? null : je(Fe, Ze),
-        hP = tP(Fe),
-        uP = null !== hP && void 0 !== hP ? hP : pe,
-        HP = {
-          checking: Ie,
-          webGpuUsable: we,
-          changePending: (0, se.e)(),
-          compiler: ne,
-          t: de
-        };
-      return (0, ke.jsxs)("div", {
-        className: "ShaderPackCategory SettingsMenuRightInner",
-        children: [(0, ke.jsx)("div", {
-          className: "ShaderPackIntro",
-          children: de("shaderPack:intro")
-        }), (0, ke.jsx)(Je, {
-          value: mP,
-          onChange: function(ee) {
-            const Pe = je(Fe, Ze);
-            ee !== Pe && ("custom" === ee && null === pe || (0, PP.reportAnalyticsClick)({
-              id: yP[ee],
-              value: Pe
-            }), "custom" !== ee ? function(ee) {
-              if ("low" === ee && ze) return LP("low", (async () => {
-                if (!await (0, Qe.switchShaderPack)(null, ne)) return void QP(de("shaderPack:saveFailed"));
-                (0, he.noteShaderPackPresetV2BackToArm)();
-                const ee = tP(Fe);
-                null !== ee && Ae(ee), Se(null), (0, se.i)(), Ne(Xe.m)
-              }));
-              LP(ee, (async () => {
-                let Pe = ne,
-                  Ne = null;
-                if ("none" !== ee) {
-                  if (Pe = await (0, te.loadPageShaderPackCompiler)(), !Pe) return void QP(de("shaderPack:compilerUnavailable"));
-                  Ue(Pe);
-                  const Me = await (0, Le.loadShaderPackPreset)(ee);
-                  Ne = (0, Le.toStoredPreset)(Me, await (0, xe.l)(Pe, Me.files, ee), ee)
-                }
-                if (!await (0, Qe.switchShaderPack)(Ne, Pe)) return void QP(de("shaderPack:saveFailed"));
-                "low" === ee && (0, me.noteLowPresetChosen)();
-                const Me = tP(Fe);
-                null !== Me && Ae(Me), Se(Ne), RP(Oe ? null : Fe, Ne, Pe)
-              }))
-            }(ee) : null !== pe ? LP("custom", (async () => {
-              const ee = null !== ne && void 0 !== ne ? ne : await (0, te.loadPageShaderPackCompiler)();
-              Ue(ee);
-              const Pe = await (0, Qe.restoreOwnShaderPack)(ee);
-              if (null !== Pe) {
-                if (Ae(null), Se(Pe), RP(Fe, Pe, ee), we && null !== ee && (0, Qe.shaderPackNeedsCheck)(Pe, ee)) {
-                  ie(!0);
-                  try {
-                    const Ne = await (0, xe.h)(Pe, ee);
-                    Se((ee => ee === Pe ? Ne : ee))
-                  } finally {
-                    ie(!1)
-                  }
-                }
-              } else QP(de("shaderPack:saveFailed"))
-            })) : Ve(ue.Z))
-          },
-          busy: Ce || lP,
-          presetsDisabled: Ie || !0 !== we,
-          lowOffered: ze,
-          onlyNone: Oe,
-          ownPackName: null !== (Pe = null === uP || void 0 === uP ? void 0 : uP.manifest.name) && void 0 !== Pe ? Pe : null,
-          t: de
-        }), Oe ? (0, ke.jsx)("div", {
-          className: "SettingsBoxWarning",
-          children: de(null !== Fe ? "shaderPack:pausedOnIosKept" : "shaderPack:pausedOnIos")
-        }) : !1 === we && !Ke(mP, Fe, ze) && (0, ke.jsx)("div", {
-          className: "SettingsBoxWarning",
-          children: de(Te ? "shaderPack:needsWebGpuDisabledUntilRestart" : ge ? "shaderPack:needsFullWebGpu" : "shaderPack:needsWebGpu")
-        }), null !== sP && (0, ke.jsxs)("div", {
-          className: "ShaderPackCategoryError",
-          children: [de("general:error"), ": ", sP]
-        }), (0, Le.isShaderPackPreset)(mP) && !Oe && (0, ke.jsx)("div", {
-          className: "SettingBox ShaderPackSummary",
-          children: (null === Fe || void 0 === Fe ? void 0 : Fe.preset) === mP && null === ce ? (0, ke.jsx)(be, {
-            stored: Fe,
-            ...HP
-          }) : Ze && null === ce ? (0, ke.jsx)(eP, {
-            webGpuUsable: we,
-            changePending: (0, se.e)(),
-            t: de
-          }) : (0, ke.jsx)("div", {
-            className: "ShaderPackStatus",
-            children: de("shaderPack:statusChecking")
-          })
-        }), (0, ke.jsx)(re, {
-          to: ue.Z,
-          className: "ShaderPackBrowseLink",
-          children: (0, ke.jsx)(qe.m, {
-            className: "ShaderPackBrowseButton",
-            children: de("shaderPackListing:browse")
-          })
-        }), uP && (0, ke.jsx)(MP, {
-          pack: uP,
-          keptAside: null === hP,
-          removeDisabled: Ce || lP,
-          RJ: function() {
-            return LP(null, (async () => {
-              if (null === tP(Fe)) return await (0, Qe.forgetOwnShaderPack)(), void Ae(null);
-              await (0, Qe.removeShaderPack)(), Se(null), RP(Oe ? null : Fe, null, ne)
+          const mE = await (0, qE.m)(EE);
+          if ("customGame" === oE && (0, CE.i)(mE)) return void HE(JE(CE.b));
+          if (void 0 !== PE) {
+            const EE = JSON.stringify(mE).length / 1048576;
+            if (EE > PE) return void HE(JE("customTexturePack:packTooBig", {
+              size: EE.toFixed(1),
+              max: PE
             }))
-          },
-          paused: Oe,
-          ...HP
-        }), (0, ke.jsx)(ve.c, {
-          busy: Ce || lP || Ie,
-          disabled: Ce || lP || Ie || !0 !== we || Oe,
-          onFiles: xP,
-          footer: Ye.featureFlags.isOwnTopLevelSite && (0, ke.jsx)(He.c, {
-            className: "ShaderPackCategoryHelp"
-          })
-        })]
-      })
-    }
-  },
-  10203: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => te,
-      h: () => le
-    });
-    var Me = Ne(1874),
-      qe = Ne(8114),
-      ye = Ne(1411);
-    const Ye = {
-      strict: "shaderPack:variantStrict",
-      nonStrict: "shaderPack:variantNonStrict",
-      terrain: "shaderPack:variantTerrain",
-      liquid: "shaderPack:variantLiquid",
-      model: "shaderPack:variantModel",
-      sky: "shaderPack:variantSky"
-    };
-
-    function te(ee) {
-      let {
-        diagnostics: Pe,
-        more: Ne = 0,
-        t: Me
-      } = ee;
-      return (0, ye.jsxs)("ul", {
-        className: "ShaderPackDiagnostics",
-        children: [Pe.map(((ee, Pe) => {
-          const Ne = (0, qe.f)(ee),
-            te = function(ee, Pe) {
-              const Ne = (0, qe.b)(null !== ee && void 0 !== ee ? ee : []);
-              if (0 === Ne.length) return null;
-              return Ne.map((ee => ee.map((ee => Pe(Ye[ee]))).join(", "))).join("; ")
-            }(ee.variants, Me);
-          return (0, ye.jsxs)("li", {
-            children: [Ne && (0, ye.jsx)("span", {
-              className: "ShaderPackDiagnosticLocation",
-              children: Ne
-            }), ee.message, te && (0, ye.jsx)("span", {
-              className: "ShaderPackDiagnosticVariants",
-              children: Me("shaderPack:onlyIn", {
-                variants: te
-              })
-            })]
-          }, Pe)
-        })), Ne > 0 && (0, ye.jsx)("li", {
-          children: Me("shaderPack:moreErrors", {
-            count: String(Ne)
-          })
-        })]
-      })
-    }
-
-    function le(ee) {
-      let {
-        className: Pe,
-        label: Ne,
-        diagnostics: qe,
-        t: Ye
-      } = ee;
-      return 0 === qe.length ? null : (0, ye.jsxs)(ye.Fragment, {
-        children: [(0, ye.jsxs)("div", {
-          className: Pe,
-          children: [(0, ye.jsx)(Me.b, {
-            name: "triangle-exclamation"
-          }), " ", Ye(Ne)]
-        }), (0, ye.jsx)(te, {
-          diagnostics: qe,
-          t: Ye
-        })]
-      })
-    }
-  },
-  10210: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => he,
-      g: () => ue
-    });
-    var Me = Ne(64),
-      qe = Ne(1373),
-      ye = Ne.n(qe),
-      Ye = Ne(8062),
-      te = Ne(1982),
-      le = Ne(1874),
-      se = Ne(1535),
-      Qe = Ne(10212),
-      xe = Ne(6202),
-      Re = Ne(8114),
-      Le = Ne(8117),
-      me = Ne(1411);
-
-    function he(ee) {
-      let {
-        busy: Pe,
-        disabled: Ne,
-        onFiles: Me,
-        footer: qe
-      } = ee;
+          }
+          HE(null), jE(null), OE(mE), zE.current = mE,
+            function(EE, mE) {
+              const uE = EE.modelOverrides;
+              uE && XE.e(292).then((() => XE(39104))).then((XE => {
+                let {
+                  packDisplayName: OE,
+                  refusedPackModels: pE,
+                  packModelSummary: lE
+                } = XE;
+                const UE = OE(EE.metaData);
+                mE(lE(UE, pE(UE, uE, !1)))
+              })).catch((EE => {
+                console.error("Checking the texture pack's models failed:", EE)
+              }))
+            }(mE, (EE => {
+              zE.current === mE && jE(EE)
+            }))
+        } catch (mE) {
+          if (mE instanceof cE.e) {
+            const EE = "customTexturePack:invalidPack" !== mE.translationKey || (0, ME.h)() ? mE.translationKey : "customTexturePack:invalidPackZip";
+            HE((0, LE.h)(JE, EE, mE.params))
+          } else console.error("Couldn't read the texture pack", mE), HE(JE("customTexturePack:errorTitle"))
+        } finally {
+          yE(!1)
+        }
+      }
       const {
-        t: Qe
-      } = (0, se.D)(), {
-        getRootProps: xe,
-        getInputProps: Re,
-        isDragActive: he,
-        open: ue
-      } = (0, Ye.e)({
-        onDrop: Me,
+        getRootProps: SE,
+        getInputProps: iE,
+        isDragActive: sE,
+        open: RE
+      } = (0, lE.d)({
+        onDrop: QE,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: Ne
+        disabled: AE
       });
-      return (0, me.jsxs)("div", {
-        ...xe({
-          className: ye()("ShaderPackDropZone", {
-            ActiveDrag: he,
-            Disabled: Ne
-          })
-        }),
-        children: [(0, me.jsx)("input", {
-          ...Re({
-            webkitdirectory: "true"
-          })
-        }), (0, me.jsxs)("div", {
-          className: "ShaderPackDropZoneBody",
-          children: [Pe && (0, me.jsx)(te.b, {}), !Pe && (0, me.jsxs)(me.Fragment, {
-            children: [(0, me.jsx)("div", {
-              className: "ShaderPackDropZoneIcon",
-              children: (0, me.jsx)(le.b, {
+      return (0, eE.jsxs)("div", {
+        className: "CustomTexturePackContainer",
+        children: [(0, eE.jsxs)("div", {
+          className: "CustomTextureWarning",
+          children: [JE("settingsMenu:customTextureWarning"), ".", (0, eE.jsx)("br", {}), JE("settingsMenu:viewDocumentation"), ":", " ", (0, eE.jsx)("a", {
+            href: "https://github.com/Bloxdy/texturePacks",
+            target: "_blank",
+            rel: "noreferrer",
+            children: "github.com/Bloxdy/texturePacks"
+          })]
+        }), bE && (0, eE.jsxs)("div", {
+          className: "CustomTextureError",
+          children: [JE("general:error"), ": ", bE]
+        }), hE && (0, eE.jsx)("div", {
+          className: "CustomTextureError",
+          children: hE
+        }), (0, eE.jsxs)("div", {
+          ...SE({
+            className: pE()("CustomTextureFolderUpload", {
+              ActiveDrag: sE,
+              Disabled: AE
+            })
+          }),
+          children: [(0, eE.jsx)("input", {
+            ...iE({
+              webkitdirectory: "true"
+            })
+          }), TE && (0, eE.jsx)("div", {
+            className: "CustomTextureFolderUploadLoading",
+            children: (0, eE.jsx)(UE.b, {})
+          }), !TE && !sE && mE && (0, eE.jsxs)(eE.Fragment, {
+            children: [(0, eE.jsx)("div", {
+              className: "CustomTextureFolderUploadIcon Active",
+              children: (0, eE.jsx)(IE.d, {
+                name: "folder-image"
+              })
+            }), (0, eE.jsx)("div", {
+              className: "CustomTextureFolderUploadInstructions Active",
+              children: mE
+            })]
+          }), !TE && (sE || !mE) && (0, eE.jsxs)(eE.Fragment, {
+            children: [(0, eE.jsx)("div", {
+              className: "CustomTextureFolderUploadIcon",
+              children: (0, eE.jsx)(IE.d, {
                 name: "up-from-bracket"
               })
-            }), (0, me.jsx)("div", {
-              className: "ShaderPackDropZoneInstructions",
-              children: Qe((0, Le.e)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
-            }), (0, me.jsx)(Le.c, {
-              disabled: Ne,
-              openFolderPicker: ue,
-              onFiles: Me
+            }), (0, eE.jsx)("div", {
+              className: "CustomTextureFolderUploadInstructions",
+              children: JE((0, ME.h)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+            })]
+          }), !TE && (0, eE.jsx)(ME.d, {
+            disabled: AE,
+            openFolderPicker: RE,
+            onFiles: EE => {
+              QE(EE)
+            }
+          })]
+        })]
+      })
+    }
+  },
+  8091: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => CE,
+      h: () => qE
+    });
+    var uE = XE(86),
+      OE = XE(1991),
+      pE = XE(1530),
+      lE = XE(129),
+      UE = XE(6125),
+      DE = XE(1412);
+
+    function qE() {
+      return !(0, lE.isMobile)()
+    }
+
+    function CE(EE) {
+      let {
+        disabled: mE,
+        openFolderPicker: XE,
+        onFiles: lE
+      } = EE;
+      const {
+        t: CE
+      } = (0, pE.F)(), IE = (0, uE.useRef)(null);
+      return (0, DE.jsxs)("div", {
+        className: "PackPickButtons",
+        "data-pad-mouse-only": !0,
+        children: [(0, DE.jsx)("input", {
+          ref: IE,
+          type: "file",
+          accept: ".zip,application/zip",
+          hidden: !0,
+          onChange: function(EE) {
+            const mE = Array.from(EE.target.files);
+            EE.target.value = "", lE(mE)
+          }
+        }), qE() && (0, DE.jsx)(OE.f, {
+          disabled: mE,
+          onClick: XE,
+          children: CE("general:chooseFolder")
+        }), (0, DE.jsx)(OE.f, {
+          disabled: mE,
+          onClick: () => {
+            (0, UE.h)(IE.current)
+          },
+          children: CE("general:chooseZip")
+        })]
+      })
+    }
+  },
+  8077: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => eE,
+      f: () => AE
+    });
+    var uE = XE(6188),
+      OE = XE(3007),
+      pE = XE(86),
+      lE = XE(1392),
+      UE = XE.n(lE),
+      DE = XE(1607),
+      qE = XE(2001),
+      CE = XE(6181),
+      IE = XE(1850),
+      cE = XE(8082),
+      LE = XE(8100),
+      ME = XE(1412);
+
+    function eE() {
+      var EE;
+      const [, mE] = (0, pE.useReducer)((EE => EE + 1), 0);
+
+      function XE(EE) {
+        CE.c.setFromJson(EE, "player");
+        const XE = CE.c.saveTexturePack(),
+          uE = CE.c.toJson();
+        XE.then((EE => {
+          EE && (0, LE.e)(uE)
+        })), mE()
+      }
+      async function lE(EE) {
+        if (CE.c.getId() !== EE.metaData.id) {
+          if (CE.c.getId() === OE.q.CUSTOM && CE.c.getFromFolderName()) {
+            const EE = IE.NotificationProvider.showPromptPopup({
+              title: "settingsMenu:loseChangesTitle",
+              subtitle: "settingsMenu:loseChangesSubtitle",
+              confirmText: "general:continue",
+              tone: "destructive",
+              confirmTooltip: "",
+              cancelText: "general:cancel",
+              cancelTooltip: ""
+            });
+            if (!0 !== await EE.getResult()) return
+          }
+          XE(EE)
+        }
+      }
+      const UE = uE.d,
+        DE = [UE, ...Object.values(OE.q).filter((EE => EE !== UE))];
+      return (0, ME.jsx)(ME.Fragment, {
+        children: (0, ME.jsxs)("div", {
+          className: "TexturePackCategory SettingsMenuRightInner",
+          children: [(0, ME.jsx)("div", {
+            className: "TexturePackList",
+            children: DE.map((EE => (0, ME.jsx)(AE, {
+              id: EE,
+              isSelected: EE === CE.c.getId(),
+              setSelected: lE
+            }, EE)))
+          }), CE.c.getId() === OE.q.CUSTOM && (0, ME.jsx)(cE.e, {
+            folderName: null !== (EE = CE.c.getFromFolderName()) && void 0 !== EE ? EE : null,
+            onTexturePackUpdated: function(EE) {
+              XE(EE)
+            },
+            packOwner: "player"
+          })]
+        })
+      })
+    }
+
+    function AE(EE) {
+      let {
+        id: mE,
+        isSelected: XE,
+        setSelected: lE,
+        disabled: CE = !1
+      } = EE;
+      const [IE, cE] = (0, pE.useState)(!0), [LE, eE] = (0, pE.useState)(""), [AE, PE] = (0, pE.useState)(""), [oE, JE] = (0, pE.useState)(""), TE = (0, pE.useRef)({});
+      return (0, pE.useEffect)((() => {
+        (0, uE.k)(mE).then((EE => {
+          var mE;
+          EE && (TE.current = EE, cE(!1), eE(TE.current.metaData.name), PE(TE.current.metaData.author), JE(null !== (mE = TE.current.metaData.previewImage) && void 0 !== mE ? mE : ""))
+        })).catch((EE => {
+          console.warn(`Failed to fetch texture pack ${mE}`, EE)
+        }))
+      }), [mE]), (0, ME.jsxs)(DE.e, {
+        level: 3,
+        "data-pad-focusable": !0,
+        "aria-disabled": CE || void 0,
+        className: UE()("TexturePack", {
+          Selected: XE,
+          Custom: mE === OE.q.CUSTOM,
+          Disabled: CE
+        }),
+        onClick: () => {
+          IE || CE || lE(TE.current)
+        },
+        children: [(0, ME.jsx)("div", {
+          className: "TexturePackBg",
+          style: {
+            backgroundImage: oE ? `url(${oE})` : void 0
+          }
+        }), IE && (0, ME.jsx)("div", {
+          className: "TexturePackName",
+          children: (0, ME.jsx)(qE.b, {})
+        }), !IE && LE && (0, ME.jsx)("div", {
+          className: "TexturePackName",
+          children: LE
+        }), !IE && AE && (0, ME.jsx)("div", {
+          className: "TexturePackAuthor",
+          children: AE
+        })]
+      })
+    }
+  },
+  8089: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => UE,
+      f: () => lE,
+      h: () => pE
+    });
+    var uE = XE(5766);
+    const OE = [EE => EE.strict ? "strict" : "nonStrict", EE => EE.program];
+
+    function pE(EE, mE) {
+      let XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const uE = {};
+      for (const OE in XE) uE[OE] = `\0${OE}\0`;
+      return EE(mE, uE).replace(/\0(\w+)\0/g, ((EE, mE) => XE[mE]))
+    }
+
+    function lE(EE) {
+      return null === EE.file ? null : EE.line > 0 ? `${EE.file}:${EE.line}` : EE.file
+    }
+
+    function UE(EE) {
+      const mE = new Map(EE.map((EE => [DE(EE).join("."), EE])));
+      if (0 === mE.size) return [];
+      const XE = CE([...mE.values()]);
+      return 0 === XE[0].length ? [] : XE
+    }
+
+    function DE(EE) {
+      return OE.map((mE => mE(EE)))
+    }
+    const qE = OE.map((EE => new Set(uE.e.map(EE)).size));
+
+    function CE(EE) {
+      const mE = OE.map((mE => new Set(EE.map(mE)))),
+        XE = mE.reduce(((EE, mE) => EE * mE.size), 1),
+        uE = mE.every(((EE, mE) => 1 === EE.size || EE.size === qE[mE]));
+      if (XE === EE.length && uE) return [OE.filter(((EE, XE) => 1 === mE[XE].size)).map((mE => mE(EE[0])))];
+      let pE = null;
+      for (let lE = 0; lE < OE.length; lE++) {
+        if (1 === mE[lE].size) continue;
+        const XE = IE(EE, OE[lE]).flatMap(CE);
+        (null === pE || XE.length < pE.length) && (pE = XE)
+      }
+      return pE
+    }
+
+    function IE(EE, mE) {
+      const XE = new Map;
+      for (const OE of EE) {
+        var uE;
+        const EE = mE(OE);
+        XE.set(EE, [...null !== (uE = XE.get(EE)) && void 0 !== uE ? uE : [], OE])
+      }
+      return [...XE.values()]
+    }
+  },
+  54379: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      runClientGameMessage: () => NE
+    });
+    var uE = XE(3414),
+      OE = XE(769),
+      pE = XE(3448),
+      lE = XE(1817),
+      UE = XE(38306),
+      DE = XE(8038),
+      qE = XE(1392),
+      CE = XE.n(qE),
+      IE = XE(86),
+      cE = XE(1850),
+      LE = XE(1991),
+      ME = XE(460),
+      eE = XE(1530),
+      AE = XE(1897),
+      PE = XE(1607),
+      oE = XE(1640),
+      JE = XE(1412);
+
+    function TE(EE) {
+      let {
+        onFilePicked: mE
+      } = EE;
+      const {
+        t: XE
+      } = (0, eE.F)(), [uE, OE] = (0, IE.useState)(null), {
+        getRootProps: pE,
+        getInputProps: lE,
+        isDragActive: UE
+      } = (0, DE.d)({
+        onDrop: EE => {
+          EE.length > 0 && OE(EE[0])
+        },
+        useFsAccessApi: !1
+      }), qE = uE && uE.size > 1024 * ME.Hc;
+      return (0, JE.jsxs)("div", {
+        className: "SchematicUploadContainer",
+        children: [(0, JE.jsxs)("div", {
+          ...pE({
+            className: CE()("SchematicUpload", {
+              ActiveDrag: UE
+            })
+          }),
+          children: [(0, JE.jsx)("input", {
+            ...lE({
+              accept: ".bloxdschem"
+            })
+          }), !UE && uE ? (0, JE.jsxs)(JE.Fragment, {
+            children: [(0, JE.jsx)("div", {
+              className: CE()("SchematicUploadIcon", "Active", {
+                TooBig: qE
+              }),
+              children: (0, JE.jsx)(AE.d, {
+                name: "file-lines"
+              })
+            }), (0, JE.jsx)("div", {
+              className: "SchematicUploadInstructions Active",
+              children: uE.name
+            })]
+          }) : (0, JE.jsxs)(JE.Fragment, {
+            children: [(0, JE.jsx)("div", {
+              className: "SchematicUploadIcon",
+              children: (0, JE.jsx)(AE.d, {
+                name: "up-from-bracket"
+              })
+            }), (0, JE.jsx)("div", {
+              className: "SchematicUploadInstructions",
+              children: XE("worldBuilder:dragAFileHere")
             })]
           })]
-        }), qe && (0, me.jsx)("div", {
-          className: "ShaderPackDropZoneFooter",
-          onDrop: ee => {
-            ee.preventDefault()
+        }), (0, JE.jsx)(LE.o, {
+          disabled: qE || !uE,
+          className: "SchematicUploadButton",
+          onClick: () => {
+            !qE && uE && mE(uE)
           },
-          children: qe
+          children: qE ? XE("worldBuilder:fileTooBig", {
+            maxSizeKb: ME.Hc
+          }) : XE("worldBuilder:upload")
         })]
       })
     }
 
-    function ue(ee) {
+    function yE(EE) {
+      let {
+        ownedSchematics: mE,
+        onClose: XE,
+        onChosenPreset: uE,
+        onChosenFile: OE
+      } = EE;
       const {
-        t: Pe
-      } = (0, se.D)(), [Ne, qe] = (0, Me.useState)(!1), [ye, Ye] = (0, Me.useState)(null), te = (0, Me.useRef)(!1);
-      return {
-        loading: Ne,
-        error: ye,
-        setError: Ye,
-        onFiles: async function(Ne) {
-          if (!te.current) {
-            te.current = !0, qe(!0), Ye(null);
-            try {
-              await ee(await (0, Qe.e)(Ne))
-            } catch (Me) {
-              Me instanceof xe.d ? Ye((0, Re.i)(Pe, Me.translationKey, Me.params)) : (console.error("Failed to load the shader pack", Me), Ye(Pe("shaderPack:unexpectedError")))
-            } finally {
-              te.current = !1, qe(!1)
+        t: pE
+      } = (0, eE.F)();
+      return (0, JE.jsxs)(JE.Fragment, {
+        children: [(0, JE.jsx)(oE.b, {
+          role: "heading",
+          "aria-level": 1,
+          children: pE("worldBuilder:loadSchematic")
+        }), (0, JE.jsxs)("div", {
+          className: "SchematicPopupBody",
+          children: [(0, JE.jsx)("h2", {
+            className: "SchematicPopupSubtitle",
+            children: pE("worldBuilder:chooseOneOfYourSchematics")
+          }), (0, JE.jsx)(PE.e, {
+            level: 2,
+            className: "SchematicPopupSchematicListContainer",
+            children: (0, JE.jsx)(UE.b, {
+              schematics: mE,
+              onSchematicPicked: EE => {
+                uE(EE.schematicId), XE()
+              },
+              loading: !1,
+              disableAutoExport: !0
+            })
+          }), (0, JE.jsx)("h2", {
+            className: "SchematicPopupSubtitle",
+            children: pE("worldBuilder:uploadNewSchematic")
+          }), (0, JE.jsx)(TE, {
+            onFilePicked: async EE => {
+              try {
+                await OE(EE)
+              } catch (mE) {
+                console.warn("Schematic upload failed", mE)
+              } finally {
+                XE()
+              }
             }
-          }
-        }
-      }
+          })]
+        })]
+      })
     }
-  },
-  10263: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => Re
-    });
-    var Me = Ne(64),
-      qe = Ne(7942),
-      ye = Ne(1535),
-      Ye = Ne(7938),
-      te = Ne(1411);
-    const le = "\ue000",
-      se = "\ue001",
-      Qe = new RegExp(`([${le}${se}])`);
+    var bE = XE(7992),
+      HE = XE(2306),
+      hE = XE(6828),
+      jE = XE(441);
 
-    function xe(ee) {
+    function zE(EE) {
+      var mE;
       let {
-        href: Pe,
-        text: Ne
-      } = ee;
-      return (0, te.jsx)("a", {
-        className: "ShaderPackHelpLink",
-        href: Pe,
-        target: "_blank",
-        rel: "noopener noreferrer",
-        children: Ne
+        ownedSchematics: XE,
+        onClose: uE,
+        onChosenEdit: OE,
+        onChosenNew: pE,
+        onChosenDownload: lE
+      } = EE;
+      const {
+        t: DE
+      } = (0, eE.F)(), [qE, CE] = (0, IE.useState)("choose"), [cE, ME] = (0, IE.useState)(null), [AE, TE] = (0, IE.useState)(null);
+      return (0, JE.jsxs)(JE.Fragment, {
+        children: [(0, JE.jsx)(oE.b, {
+          role: "heading",
+          "aria-level": 1,
+          children: DE("worldBuilder:saveSchematic")
+        }), (0, JE.jsxs)("div", {
+          className: "SchematicPopupBody",
+          children: ["choose" === qE && (0, JE.jsxs)(JE.Fragment, {
+            children: [(0, JE.jsx)("h2", {
+              className: "SchematicPopupSubtitle",
+              children: DE("worldBuilder:overwriteOneOfYourSchematics")
+            }), (0, JE.jsx)(PE.e, {
+              level: 2,
+              className: "SchematicPopupSchematicListContainer",
+              children: (0, JE.jsx)(UE.b, {
+                schematics: XE,
+                onSchematicPicked: EE => {
+                  ME(EE.schematicId), TE("existing"), CE("save")
+                },
+                loading: !1,
+                disableAutoExport: !1
+              })
+            }), (0, JE.jsx)("h2", {
+              className: "SchematicPopupSubtitle",
+              children: DE("general:otherOptions")
+            }), (0, JE.jsxs)("div", {
+              className: "OtherOptions",
+              children: [(0, JE.jsx)(LE.o, {
+                className: "ChooseUploadSchematicButton",
+                onClick: () => {
+                  TE("new"), CE("save")
+                },
+                children: DE("worldBuilder:saveAsNewSchematic")
+              }), (0, JE.jsx)(LE.f, {
+                className: "ChooseUploadSchematicButton",
+                onClick: () => {
+                  TE("file"), CE("save")
+                },
+                children: DE("worldBuilder:downloadSchematic")
+              })]
+            })]
+          }), "choose" !== qE && (0, JE.jsx)(QE, {
+            type: AE,
+            ownedSchematics: XE,
+            onSubmit: (EE, mE, XE) => {
+              "file" === AE ? lE(mE, EE) : "new" === AE ? pE(mE, XE, EE) : OE(cE, mE, XE, EE), uE()
+            },
+            onBack: () => {
+              CE("choose")
+            },
+            prepopName: "existing" === AE ? null === (mE = XE.find((EE => EE.schematicId === cE))) || void 0 === mE ? void 0 : mE.name : null
+          })]
+        })]
       })
     }
 
-    function Re(ee) {
+    function QE(EE) {
       let {
-        className: Pe
-      } = ee;
+        type: mE,
+        prepopName: XE,
+        ownedSchematics: uE,
+        onSubmit: OE,
+        onBack: pE
+      } = EE;
       const {
-        t: Ne
-      } = (0, ye.D)(), Re = Ne("shaderPackListing:bloxdhubHelp", {
-        site: le,
-        docs: se
-      }).split(Qe);
-      return (0, te.jsx)("p", {
-        className: Pe,
-        children: Re.map(((ee, Pe) => ee === le ? (0, te.jsx)(xe, {
-          href: qe.j,
-          text: qe.e
-        }, Pe) : ee === se ? (0, te.jsx)(xe, {
-          href: Ye.b,
-          text: Ne("shaderPackListing:docsLinkText")
-        }, Pe) : (0, te.jsx)(Me.Fragment, {
-          children: ee
-        }, Pe)))
+        t: lE
+      } = (0, eE.F)(), [UE, DE] = (0, IE.useState)(""), [qE, cE] = (0, IE.useState)(""), [ME, AE] = (0, IE.useState)(null), [PE, oE] = (0, IE.useState)(!0), TE = EE => {
+        var OE;
+        EE = null !== (OE = EE) && void 0 !== OE ? OE : UE;
+        const pE = (0, jE.gb)(EE, "new" === mE || "existing" === mE && EE !== XE);
+        return pE ? (AE(lE(pE.translationKey, pE.params)), !1) : "new" === mE && uE.find((mE => mE.name === EE)) ? (AE(lE("worldBuilder:schematicAlreadyExists")), !1) : (AE(null), !0)
+      };
+      return (0, JE.jsxs)("div", {
+        className: "SaveSchematicWindow",
+        children: [(0, JE.jsx)("h2", {
+          className: "SchematicPopupSubtitle",
+          children: lE("general:name")
+        }), (0, JE.jsx)(HE.e, {
+          className: CE()("SaveSchematicName", {
+            Error: ME
+          }),
+          forcedText: XE,
+          onValueChange: EE => {
+            DE(EE), TE(EE)
+          },
+          placeholderText: lE("worldBuilder:schematicNamePlaceholder"),
+          maxLength: jE._
+        }), (0, JE.jsx)("h2", {
+          className: CE()("SaveSchematicError", {
+            Hidden: !ME
+          }),
+          children: ME
+        }), (0, JE.jsx)("h2", {
+          className: CE()("SchematicPopupSubtitle", {
+            Hidden: "file" === mE
+          }),
+          children: lE("general:description")
+        }), (0, JE.jsx)(HE.e, {
+          className: CE()("SaveSchematicDescription", {
+            Hidden: "file" === mE
+          }),
+          onValueChange: cE,
+          placeholderText: lE("worldBuilder:schematicDescriptionPlaceholder"),
+          maxLength: jE.Y,
+          useTextarea: !0
+        }), (0, JE.jsxs)("div", {
+          className: CE()("SaveSchematicCheckboxContainer", {
+            WarningBorder: "existing" === mE
+          }),
+          children: [(0, JE.jsx)(hE.c, {
+            checked: PE,
+            onChange: EE => {
+              oE(EE.target.checked)
+            },
+            disabled: !1,
+            className: "SaveSchematicCheckbox"
+          }), (0, JE.jsx)("h1", {
+            className: "SchematicPopupSubtitle",
+            children: lE("existing" === mE ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
+          })]
+        }), "existing" === mE && (0, JE.jsx)("div", {
+          className: "SaveSchematicLobbyCodeWarning",
+          children: lE("worldBuilder:lobbyCodeWarning")
+        }), (0, JE.jsxs)("div", {
+          className: "SaveSchematicButtons",
+          children: [(0, JE.jsx)(LE.o, {
+            className: "SaveSchematicButton",
+            onClick: () => {
+              TE() && OE(PE, UE, qE)
+            },
+            children: lE("file" === mE ? "general:download" : "general:save")
+          }), (0, JE.jsx)(LE.P, {
+            className: "SaveSchematicButton",
+            onClick: pE,
+            children: lE("general:cancel")
+          })]
+        })]
       })
     }
-  },
-  7938: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      A: () => pe,
-      C: () => oe,
-      F: () => he,
-      H: () => Xe,
-      L: () => ke,
-      O: () => xe,
-      P: () => Je,
-      Q: () => ue,
-      S: () => Te,
-      V: () => we,
-      Z: () => Ye,
-      b: () => le,
-      bb: () => Ee,
-      e: () => de,
-      fb: () => se,
-      h: () => ze,
-      jb: () => te,
-      l: () => He,
-      n: () => Le,
-      nb: () => ne,
-      pb: () => Ue,
-      r: () => Re,
-      tb: () => Ve,
-      ub: () => De,
-      v: () => ve,
-      z: () => me
-    });
-    var Me = Ne(7942),
-      qe = Ne(742),
-      ye = Ne(7068);
-    const Ye = "/shader-packs",
-      te = `${Ye}/publish`,
-      le = "/docs/shaders";
-
-    function se(ee) {
-      return `${Ye}/${encodeURIComponent(ee)}`
-    }
-    let Qe = null;
-
-    function xe(ee) {
-      Qe = ee
-    }
-
-    function Re() {
-      return Qe
-    }
-
-    function Le() {
-      Qe = null
-    }
-
-    function me(ee) {
-      return ee.playerHasRank("developer") || ee.playerHasRank("admin")
-    }
-    const he = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
-      ue = {
-        terrain: "shaderPackListing:filterTerrain",
-        water: "shaderPackListing:filterWater",
-        models: "shaderPackListing:filterModels",
-        sky: "shaderPackListing:filterSky",
-        sunShadows: "shaderPackListing:filterShadows",
-        strict: "shaderPackListing:filterAllGames"
-      };
-
-    function He(ee, Pe) {
-      return ee.withFeatures.includes(Pe) ? "with" : ee.withoutFeatures.includes(Pe) ? "without" : null
-    }
-
-    function Xe(ee) {
-      return null === ee ? "with" : "with" === ee ? "without" : null
-    }
-
-    function de(ee) {
-      return "with" === ee ? "only" : null === ee ? "include" : void 0
-    }
-
-    function Ve(ee, Pe) {
-      const Ne = He(ee, Pe),
-        Me = ee => ee.filter((ee => ee !== Pe));
-      return {
-        withFeatures: null === Ne ? [...ee.withFeatures, Pe] : Me(ee.withFeatures),
-        withoutFeatures: "with" === Ne ? [...ee.withoutFeatures, Pe] : Me(ee.withoutFeatures)
-      }
-    }
-    const Fe = "section",
-      Se = "sort",
-      Ze = "filters",
-      je = "q",
-      Ke = "banned",
-      ze = "popular",
-      We = "strict";
-
-    function ke(ee) {
-      var Pe, Ne, qe;
-      const Ye = ee.get(Fe),
-        te = (null !== (Pe = ee.get(Ze)) && void 0 !== Pe ? Pe : We).split(","),
-        le = ee.get(Ke);
-      return {
-        section: "favourites" === Ye || "mine" === Ye ? Ye : "explore",
-        sort: null !== (Ne = Me.D.find((Pe => Pe === ee.get(Se)))) && void 0 !== Ne ? Ne : ze,
-        withFeatures: he.filter((ee => te.includes(ee) && !te.includes(`-${ee}`))),
-        withoutFeatures: he.filter((ee => te.includes(`-${ee}`))),
-        searchQuery: (null === (qe = ee.get(je)) || void 0 === qe ? void 0 : qe.slice(0, Me.M)) || null,
-        pageNumber: (0, ye.f)(ee.get(ye.e)),
-        banned: "only" === le ? "with" : "include" === le ? null : "without"
-      }
-    }
-
-    function De(ee, Pe) {
-      var Ne;
-      const Me = Ae(Pe);
-      (0, ye.h)(ee, Fe, "explore" === Pe.section ? null : Pe.section), (0, ye.h)(ee, Se, Pe.sort === ze ? null : Pe.sort), (0, ye.h)(ee, Ze, Me === We ? null : Me), (0, ye.h)(ee, je, Pe.searchQuery), (0, ye.h)(ee, Ke, null !== (Ne = de(Pe.banned)) && void 0 !== Ne ? Ne : null), (0, ye.i)(ee, Pe.pageNumber)
-    }
-
-    function Je(ee) {
-      const Pe = new URLSearchParams;
-      return De(Pe, {
-        section: "explore",
-        sort: ze,
-        withFeatures: "strict" === ee ? [ee] : [ee, "strict"],
-        withoutFeatures: [],
-        searchQuery: null,
-        pageNumber: 1,
-        banned: "without"
-      }), `${Ye}?${Pe.toString()}`
-    }
-
-    function ve(ee) {
-      return Ae(ee) === We
-    }
-
-    function pe(ee) {
-      return null !== ee.searchQuery || "with" === ee.banned || Ae(ee) !== We
-    }
-
-    function Ae(ee) {
-      return he.flatMap((Pe => {
-        const Ne = He(ee, Pe);
-        return "with" === Ne ? [Pe] : "without" === Ne ? [`-${Pe}`] : []
-      })).join(",")
-    }
-    const ne = {
-        popular: "shaderPackListing:sortPopular",
-        updated: "shaderPackListing:sortUpdated",
-        newest: "shaderPackListing:sortNewest"
-      },
-      Ue = {
-        forest: "shaderPackListing:viewForest",
-        desert: "shaderPackListing:viewDesert",
-        water: "shaderPackListing:viewWater",
-        night: "shaderPackListing:viewNight",
-        cave: "shaderPackListing:viewCave"
-      };
-
-    function we(ee) {
-      return Math.round(100 * Math.max(0, 1 - 1 / ee))
-    }
-
-    function Ee(ee, Pe, Ne, qe) {
-      const ye = [];
-      ee.isBanned && ye.push({
-        tone: "warning",
-        text: qe("shaderPackListing:ownerBanned"),
-        detail: null
-      });
-      const {
-        pending: Ye
-      } = ee;
-      if (null === ee.brokenError || Ye && !Ye.error || ye.push({
-          tone: "warning",
-          text: qe("shaderPackListing:ownerBroken"),
-          detail: ee.brokenError
-        }), null !== Ye && void 0 !== Ye && Ye.error) ye.push({
-        tone: "warning",
-        text: qe(Pe ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
-        detail: (0, Me.p)(Ye.error) ? null : Ye.error
-      });
-      else if (Ye) {
-        const ee = null === Ye.renderNotBefore ? 0 : Ye.renderNotBefore - Ne,
-          Me = String(Math.ceil(ee / 6e4)),
-          te = qe(Pe ? ee > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : ee > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
-            minutes: Me
-          });
-        ye.push({
-          tone: "info",
-          text: te,
-          detail: null
-        })
-      }
-      return ee.listed || ye.push({
-        tone: "info",
-        text: qe("shaderPackListing:ownerUnlisted"),
-        detail: null
-      }), ye
-    }
-
-    function Te(ee) {
-      return Math.max(1, Math.round(ee / 1024))
-    }
-
-    function oe(ee, Pe, Ne) {
-      return ee instanceof qe.b && ee.errorMessageForUser ? ee.errorMessageForUser : Pe(Ne)
-    }
-  },
-  10244: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Qe,
-      h: () => Le,
-      l: () => xe
-    });
-    var Me = Ne(5773),
-      qe = Ne(10251),
-      ye = Ne(10258),
-      Ye = Ne(5842),
-      te = Ne(806);
-    const le = 100,
-      se = ["Not implemented as constant expression", "invalid `switch` case selector value"];
-
-    function Qe(ee) {
-      var Pe;
-      const Ne = null !== (Pe = ee.warnings) && void 0 !== Pe ? Pe : [],
-        Me = ee.errors.length > 0 && 0 === ee.moreErrors && ee.errors.every((ee => null !== ee.file && se.some((Pe => ee.message.includes(Pe))) && Ne.some((Pe => Pe.file === ee.file && Pe.line === ee.line))));
-      return Me ? {
-        forWarnings: Me,
-        errors: Ne,
-        warnings: []
-      } : {
-        forWarnings: Me,
-        errors: ee.errors,
-        warnings: Ne
-      }
-    }
-
-    function xe(ee, Pe, Ne) {
-      let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, te.y)();
-      return Re(ee, ee.fn(Pe, (0, Ye.shaderPackTextures)()), Ne, Me)
-    }
-    async function Re(ee, Pe, Ne, qe) {
-      if (Pe.errors.length > 0) return me(ee, Pe.errors, Pe);
-      const ye = await
-      function(ee) {
-        return (0, te.c)(ee, "validate the shader pack")
-      }(qe);
-      if (!ye) return null;
-      if (void 0 !== Ne && (0, Me.v)(Ne)) return me(ee, [], Pe);
-      const Ye = await async function(ee) {
-        try {
-          return await ee.requestDevice()
-        } catch (Pe) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", Pe), null
-        }
-      }(ye);
-      if (!Ye) return null;
-      let le = !1;
-      Ye.lost.then((() => {
-        le = !0
-      }));
+    var SE = XE(2032),
+      iE = XE(1580),
+      sE = XE(1448);
+    async function RE(EE) {
+      var mE;
+      let XE;
       try {
-        const Ne = await Promise.all(Pe.validationModules.map((Pe => async function(ee, Pe, Ne) {
-          Pe.pushErrorScope("validation");
-          const Me = Pe.createShaderModule({
-              code: Ne.code
-            }),
-            qe = Pe.popErrorScope(),
-            {
-              messages: ye
-            } = await Me.getCompilationInfo(),
-            Ye = ye.filter((ee => "error" === ee.type)).map((Pe => ee.mapValidationMessage(Ne, Pe))),
-            te = await qe;
-          te && 0 === Ye.length && Ye.push({
-            file: null,
-            line: 0,
-            message: te.message,
-            variants: [Ne.key]
-          });
-          return Ye
-        }(ee, Ye, Pe))));
-        return le ? null : me(ee, ee.PU(Ne.flat()), Pe)
-      } catch (se) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", se), null
-      } finally {
-        Ye.destroy()
+        const mE = await sE.userContextManager.getCurrentUserContext();
+        XE = await SE.b.makeSocialApiRequest("/social/get-custom-game-live-counts", mE, {
+          schematicId: EE
+        })
+      } catch (pE) {
+        return console.warn("Couldn't count a custom game's players before saving over it", pE), !0
       }
-    }
-    async function Le(ee, Pe) {
-      var Ne, Me;
-      let le = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => Pe.fn((0, ye.storedShaderPackFiles)(ee), (0, Ye.shaderPackTextures)());
-      if (!(0, ye.shaderPackNeedsCheck)(ee, Pe) || (0, ye.isOtherApiVersion)(ee) || null !== (Ne = ee.validation) && void 0 !== Ne && Ne.failedInGame) return ee;
-      const se = await Re(Pe, le(), (0, qe.shippedPresetOf)(ee), (0, te.y)());
-      if (!se) return ee;
-      const Qe = !1 === (null === (Me = ee.validation) || void 0 === Me ? void 0 : Me.ok) && !ee.validation.fromRecheck,
-        xe = {
-          ...ee,
-          validation: Qe ? se : {
-            ...se,
-            fromRecheck: !0
+      if (!((null === (mE = XE) || void 0 === mE ? void 0 : mE.players) >= 1)) return !0;
+      const uE = function(EE) {
+          let {
+            lobbies: mE,
+            players: XE
+          } = EE;
+          return mE > 1 ? "worldBuilder:gameUpdateRestartsLobbies" : XE > 1 ? "worldBuilder:gameUpdateRestartsOneLobby" : "worldBuilder:gameUpdateRestartsOneLobbyOnePlayer"
+        }(XE),
+        OE = (0, eE.q)(iE.c.get().getCurrentLanguageCode(), uE);
+      return !0 === await cE.NotificationProvider.showPromptPopup({
+        icon: "rocket-launch",
+        title: uE,
+        textOpts: {
+          title: {
+            lobbies: XE.lobbies.toLocaleString(OE),
+            players: XE.players.toLocaleString(OE)
           }
-        };
-      return await (0, ye.replaceShaderPack)(ee, xe, Pe) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), xe
+        },
+        confirmText: "general:save",
+        cancelText: "general:cancel",
+        tone: "destructive",
+        unlockPointerKey: "gameUpdatePrompt",
+        middleScreenPopupContainerClassName: "GameUpdatePrompt"
+      }).getResult()
+    }
+    var BE = XE(2630),
+      fE = XE(1547),
+      KE = XE(2391),
+      gE = XE(42084);
+    let WE = null;
+
+    function xE(EE) {
+      BE.gameBridge.send("sendChatMessage", {
+        iD: `//export ${EE}`,
+        channelName: null
+      })
     }
 
-    function me(ee, Pe, Ne) {
-      return {
-        headerVersion: (0, ye.pageShaderPackValidationVersion)(ee),
-        ok: 0 === Pe.length,
-        errors: Pe.slice(0, le),
-        moreErrors: Math.max(0, Pe.length - le),
-        offInStrict: Ne.offInStrict,
-        warnings: Ne.warnings
+    function NE(EE, mE) {
+      if ("devDownloadJson" !== EE) ! function(EE, mE) {
+        const XE = fE.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, lE.d)().websocketUrl);
+        let DE = !1;
+        const qE = async (EE, mE) => {
+          if (DE) return;
+          DE = !0;
+          const {
+            gameNameWithVariation: uE,
+            lobbyName: OE
+          } = (0, lE.d)(), UE = {
+            gameNameWithVariation: uE,
+            lobbyName: OE
+          };
+          return await (0, sE.postJsonWithMetricsCookiesAndJsonResponse)(`${XE}/schematic/${EE}`, pE.p[EE].toBuffer({
+            ...UE,
+            ...mE
+          }), {
+            retries: 1
+          })
+        };
+        if ("Plugin|WorldBuilder|SaveSchematic" === EE) {
+          let EE = !1;
+          ! function(EE) {
+            let {
+              ownedSchematics: mE,
+              onChosenDownload: XE,
+              onChosenEdit: uE,
+              onChosenNew: OE,
+              onClose: pE
+            } = EE;
+            cE.NotificationProvider.showCustomPopup({
+              body: EE => (0, JE.jsx)(zE, {
+                ownedSchematics: mE,
+                onChosenDownload: XE,
+                onChosenEdit: uE,
+                onChosenNew: OE,
+                onClose: EE
+              }),
+              middleScreenPopupClassName: "SchematicPopup",
+              onClose: pE,
+              unlockPointerKey: "schematicSaverPopup"
+            })
+          }({
+            ownedSchematics: mE,
+            onChosenDownload: (EE, mE) => {
+              qE("download-schematic", {
+                name: EE,
+                includeLobbyCode: mE
+              }).then((mE => {
+                let {
+                  buffer: {
+                    data: XE
+                  }
+                } = mE;
+                const OE = uE.qI.from(XE);
+                (0, KE.downloadBlob)(new Blob([OE], {
+                  type: "application/octet-stream"
+                }), `${EE}.bloxdschem`)
+              }))
+            },
+            onClose: () => {
+              if (EE) return;
+              qE("cancel", {})
+            },
+            onChosenEdit: (mE, XE, uE, OE) => {
+              const pE = {
+                schematicId: mE,
+                name: XE,
+                description: uE,
+                includeLobbyCode: OE
+              };
+              EE = !0, RE(mE).then((EE => {
+                if (EE) qE("save-to-profile", pE);
+                else {
+                  qE("cancel", {})
+                }
+              }))
+            },
+            onChosenNew: (EE, mE, XE) => {
+              qE("save-to-profile", {
+                schematicId: null,
+                name: EE,
+                description: mE,
+                includeLobbyCode: XE
+              })
+            }
+          })
+        } else if ("Plugin|WorldBuilder|LoadSchematic" === EE) ! function(EE) {
+          let {
+            ownedSchematics: mE,
+            onChosenFile: XE,
+            onChosenPreset: uE,
+            onClose: OE
+          } = EE;
+          cE.NotificationProvider.showCustomPopup({
+            body: EE => (0, JE.jsx)(yE, {
+              ownedSchematics: mE,
+              onChosenFile: XE,
+              onChosenPreset: uE,
+              onClose: EE
+            }),
+            middleScreenPopupClassName: "SchematicPopup",
+            onClose: OE,
+            unlockPointerKey: "schematicLoaderPopup"
+          })
+        }({
+          ownedSchematics: mE,
+          onChosenFile: async EE => {
+            const mE = uE.qI.from(await EE.arrayBuffer()),
+              {
+                gameNameWithVariation: OE,
+                lobbyName: UE
+              } = (0, lE.d)();
+            await (0, sE.postBinaryWithMetricsCookiesAndCustomResponse)(`${XE}/schematic/upload-schematic`, pE.p["upload-schematic"].toBuffer({
+              gameNameWithVariation: OE,
+              lobbyName: UE,
+              schematic: mE
+            }), {
+              retries: 1
+            }, sE.HttpPayloadType.json)
+          },
+          onChosenPreset: EE => {
+            qE("load-from-profile", {
+              schematicId: EE
+            })
+          },
+          onClose: () => {
+            qE("cancel", {})
+          }
+        });
+        else if ("Plugin|WorldBuilder|ListSchematics" === EE)(0, UE.d)({
+          ownedSchematics: Array.isArray(mE) ? mE : mE.schematics,
+          currentWorldSchematicId: Array.isArray(mE) ? null : mE.currentWorldSchematicId,
+          onClose: () => {
+            qE("cancel", {})
+          }
+        });
+        else if ("Plugin|WorldBuilder|ExportWorld" === EE) {
+          var CE;
+          const EE = null !== (CE = mE.schematic) && void 0 !== CE ? CE : mE;
+          (0, bE.j)({
+            schematic: EE,
+            inSourceWorld: EE.schematicId === mE.currentWorldSchematicId,
+            presetGameCategory: (0, gE.n)(),
+            onClose: () => {
+              qE("cancel", {})
+            }
+          })
+        } else if ("Plugin|WorldBuilder|ConfirmGameUpdate" === EE) {
+          var IE;
+          if (!Array.isArray(mE) || "string" !== typeof mE[0] || "string" !== typeof mE[1]) return;
+          const [EE, XE] = mE;
+          if ((null === (IE = WE) || void 0 === IE ? void 0 : IE.token) === XE) return void(null !== WE.answer && xE(WE.answer));
+          const uE = {
+            token: XE,
+            answer: null
+          };
+          WE = uE, RE(EE).then((EE => {
+            uE.answer = `${EE?OE.r:OE.n}${XE}`, xE(uE.answer)
+          }))
+        } else console.error(`Unknown plugin message type ${EE}`)
+      }(EE, mE);
+      else {
+        const EE = JSON.stringify(mE.data, null, 2);
+        (0, KE.downloadBlob)(new Blob([EE], {
+          type: "application/json"
+        }), mE.filename)
       }
     }
   },
-  7942: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      D: () => ye,
-      E: () => te,
-      F: () => Ye,
-      J: () => Me,
-      L: () => Re,
-      M: () => Qe,
-      Q: () => Fe,
-      R: () => xe,
-      S: () => se,
-      e: () => he,
-      f: () => He,
-      j: () => ue,
-      m: () => Le,
-      p: () => Ve,
-      q: () => me,
-      r: () => Ze,
-      u: () => le,
-      w: () => qe,
-      z: () => Se
-    });
-    const Me = ["forest", "desert", "water", "night", "cave"];
-    const qe = {
-        full: {
-          width: 3840,
-          height: 2160
-        },
-        large: {
-          width: 1920,
-          height: 1080
-        },
-        thumb: {
-          width: 640,
-          height: 360
-        }
-      },
-      ye = ["popular", "updated", "newest"],
-      Ye = 3,
-      te = 32,
-      le = 300;
-
-    function se(ee, Pe) {
-      return ee.slice(0, Pe).replace(/[\uD800-\uDBFF]$/, "")
-    }
-    const Qe = 64,
-      xe = 512,
-      Re = 18e5;
-
-    function Le(ee) {
-      const Pe = ee,
-        Ne = null === Pe || void 0 === Pe ? void 0 : Pe.files;
-      return "number" === typeof(null === Pe || void 0 === Pe ? void 0 : Pe.apiVersion) && "string" === typeof Pe.name && (null === Pe.author || "string" === typeof Pe.author) && (void 0 === Pe.keepCircleShadows || "boolean" === typeof Pe.keepCircleShadows) && "object" === typeof Ne && null !== Ne && Object.values(Ne).every((ee => "string" === typeof ee))
+  8105: (EE, mE, XE) => {
+    function uE(EE, mE) {
+      return lE(EE, mE)
     }
 
-    function me(ee, Pe) {
+    function OE(EE, mE) {
+      return lE(pE(EE), pE(mE))
+    }
+
+    function pE(EE) {
+      var mE, XE, uE, OE, pE;
       return {
-        apiVersion: Pe.apiVersion,
-        name: ee.name,
-        author: ee.ownerName,
-        description: ee.description || null,
-        keepCircleShadows: !0 === Pe.keepCircleShadows
+        textureOverrides: null !== (mE = EE.textureOverrides) && void 0 !== mE ? mE : {},
+        modelOverrides: null !== (XE = EE.modelOverrides) && void 0 !== XE ? XE : {},
+        skyBoxes: null !== (uE = EE.skyBoxes) && void 0 !== uE ? uE : {},
+        customCss: null !== (OE = EE.customCss) && void 0 !== OE ? OE : {
+          fontFaces: [],
+          classStyles: {}
+        },
+        animations: null !== (pE = EE.animations) && void 0 !== pE ? pE : {}
       }
     }
-    const he = "Bloxdhub",
-      ue = "https://bloxdhub.com/shaders";
 
-    function He(ee) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(ee)}`
+    function lE(EE, mE) {
+      if (EE === mE) return !0;
+      if ("object" !== typeof EE || "object" !== typeof mE || null === EE || null === mE || Array.isArray(EE) !== Array.isArray(mE)) return !1;
+      const XE = EE,
+        uE = mE,
+        OE = Object.keys(XE);
+      return OE.length === Object.keys(uE).length && OE.every((EE => Object.prototype.hasOwnProperty.call(uE, EE) && lE(XE[EE], uE[EE])))
     }
-    const Xe = "Screenshot generation failed.",
-      de = "Its screenshots couldn't be generated:";
+    XE.d(mE, {
+      c: () => OE,
+      g: () => uE
+    })
+  },
+  8100: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => lE,
+      h: () => UE
+    });
+    var uE = XE(3007),
+      OE = XE(8105);
+    let pE = null;
 
-    function Ve(ee) {
-      var Pe;
-      return ee === Xe || null !== (Pe = null === ee || void 0 === ee ? void 0 : ee.startsWith(de)) && void 0 !== Pe && Pe
+    function lE(EE) {
+      pE = {
+        pack: EE.metaData.id === uE.e ? null : EE
+      }
     }
 
-    function Fe(ee, Pe) {
-      return `shaderPacks/${ee}/${Pe}.json`
-    }
-
-    function Se(ee, Pe, Ne, Me) {
-      return null === Pe.renderId ? Ze(ee, Pe.baselineVersion, Ne, Me) : `${ee}/${function(ee,Pe,Ne,Me){return`shaderPacks/${ee}/${Pe}/${Ne}-${Me}.webp`}(Pe.packId,Pe.renderId,Ne,Me)}`
-    }
-
-    function Ze(ee, Pe, Ne, Me) {
-      return `${ee}/${function(ee,Pe,Ne){return`shaderPacks/baseline/${ee}/${Pe}-${Ne}.webp`}(Pe,Ne,Me)}`
+    function UE(EE) {
+      return !(null === pE || !(0, OE.g)(pE.pack, EE)) && (pE = null, !0)
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

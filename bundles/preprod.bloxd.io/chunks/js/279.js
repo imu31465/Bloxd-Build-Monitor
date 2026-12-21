@@ -1,1428 +1,882 @@
 export const id = 279;
-export const ids = [278, 279];
+export const ids = [279];
 export const modules = {
-  41666: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      GiftOpening: () => YP
+  38731: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => Mm,
+      g: () => Wm,
+      k: () => uX,
+      m: () => XX,
+      p: () => pX,
+      s: () => Rm,
+      t: () => Km,
+      u: () => gm,
+      x: () => Nm,
+      A: () => OX,
+      B: () => xm
     });
-    var Me = Ne(64),
-      qe = Ne(1373),
-      ye = Ne.n(qe),
-      Ye = Ne(1535),
-      te = Ne(23),
-      le = Ne(1993),
-      se = Ne(4885),
-      Qe = Ne(7031),
-      xe = Ne(1974),
-      Re = Ne(1874),
-      Le = Ne(4217),
-      me = Ne(4875),
-      he = Ne(4205),
-      ue = Ne(1458),
-      He = Ne(6147),
-      Xe = Ne(1411);
-    const de = {
-      festive: "\ud83c\udf84 \u26c4 \ud83c\udf81",
-      sweater: "\u2744"
-    };
-
-    function Ve(ee) {
-      let {
-        wrap: Pe,
-        className: Ne,
-        rootRef: Me,
-        bodyRef: qe,
-        lidRef: Ye,
-        seamRef: te
-      } = ee;
-      const le = de[Pe];
-      return (0, Xe.jsxs)("div", {
-        className: ye()("GiftBox", `GiftBoxWrap_${Pe}`, Ne),
-        ref: Me,
-        children: [(0, Xe.jsx)("div", {
-          className: "GiftBoxPlinth"
-        }), (0, Xe.jsxs)("div", {
-          className: "GiftBoxBody",
-          ref: qe,
-          children: [(0, Xe.jsxs)("div", {
-            className: "GiftBoxCube",
-            children: [(0, Xe.jsxs)("div", {
-              className: "GiftBoxFace GiftBoxFront",
-              children: [le && (0, Xe.jsx)("span", {
-                className: "GiftBoxPrint",
-                children: le
-              }), "blocks" === Pe && (0, Xe.jsxs)("svg", {
-                className: "GiftBoxCracks",
-                viewBox: "0 0 100 80",
-                "aria-hidden": !0,
-                children: [(0, Xe.jsx)("polyline", {
-                  points: "50,0 44,18 56,30 47,48 58,62 52,80"
-                }), (0, Xe.jsx)("polyline", {
-                  points: "44,18 24,26 14,44"
-                }), (0, Xe.jsx)("polyline", {
-                  points: "56,30 78,36 90,58"
-                })]
-              })]
-            }), (0, Xe.jsx)("div", {
-              className: "GiftBoxFace GiftBoxSide"
-            }), (0, Xe.jsxs)("div", {
-              className: "GiftBoxLid",
-              ref: Ye,
-              children: [(0, Xe.jsx)("div", {
-                className: "GiftBoxFace GiftBoxLidFront"
-              }), (0, Xe.jsx)("div", {
-                className: "GiftBoxFace GiftBoxLidSide"
-              }), (0, Xe.jsx)("div", {
-                className: "GiftBoxFace GiftBoxLidTop"
-              }), (0, Xe.jsxs)("div", {
-                className: "GiftBoxBow",
-                children: [(0, Xe.jsx)("div", {
-                  className: "GiftBoxBowLoop GiftBoxBowLeft"
-                }), (0, Xe.jsx)("div", {
-                  className: "GiftBoxBowLoop GiftBoxBowRight"
-                }), (0, Xe.jsx)("div", {
-                  className: "GiftBoxBowKnot"
-                })]
-              })]
-            })]
-          }), (0, Xe.jsx)("div", {
-            className: "GiftBoxSeam",
-            ref: te
-          })]
-        })]
-      })
-    }
-    var Fe = Ne(6814),
-      Se = Ne(5072),
-      Ze = Ne(4036);
-
-    function je(ee, Pe) {
-      const [Ne] = Pe.cosmeticPacks;
-      return void 0 !== Ne ? (0, Ze.j)(Ne) : Pe.superDays > 0 ? ee("paymentHistory:superRankDays", {
-        count: Pe.superDays
-      }) : Pe.hyperDays > 0 ? ee("paymentHistory:hyperRankDays", {
-        count: Pe.hyperDays
-      }) : void 0 !== Pe.seasonPassLevel ? ee("paymentHistory:seasonPassLevel", {
-        level: Pe.seasonPassLevel
-      }) : ee("paymentHistory:premiumCurrency", {
-        count: Pe.premiumCurrency
-      })
-    }
-
-    function Ke(ee) {
-      var Pe, Ne;
-      const {
-        t: Me
-      } = (0, Ye.D)(), qe = (0, Se.i)(null !== (Pe = ee.message) && void 0 !== Pe ? Pe : "");
-      return null === qe ? null : Me(qe.key, {
-        name: ee.recipientName,
-        tier: null !== (Ne = ee.tierLabel) && void 0 !== Ne ? Ne : ""
-      })
-    }
-
-    function ze(ee) {
-      let {
-        gift: Pe,
-        shown: Ne
-      } = ee;
-      const {
-        t: Me
-      } = (0, Ye.D)(), qe = Ke(Pe);
-      return (0, Xe.jsxs)("div", {
-        className: ye()("GiftOpeningCard", {
-          GiftOpeningCardShown: Ne
-        }),
-        children: [(0, Xe.jsx)("div", {
-          className: "GiftOpeningItem SmallTextBold",
-          children: je(Me, Pe.items)
-        }), null !== qe && (0, Xe.jsx)("div", {
-          className: "GiftOpeningCardMessage SmallTextLight",
-          children: qe
-        }), (0, Xe.jsx)("div", {
-          className: "GiftOpeningFrom SmallTextLight",
-          children: Pe.senderName
-        })]
-      })
-    }
-
-    function We(ee) {
-      let {
-        gift: Pe
-      } = ee;
-      const Ne = Ke(Pe);
-      return null === Ne ? null : (0, Xe.jsx)("div", {
-        className: "GiftOpeningIntroMessage SmallTextLight",
-        children: `"${Ne}"`
-      })
-    }
-
-    function ke(ee) {
-      let {
-        gift: Pe,
-        preview: Ne,
-        analyticsValue: Me,
-        onReplay: qe,
-        onClose: ye
-      } = ee;
-      const {
-        t: se
-      } = (0, Ye.D)(), {
-        gameState: Qe
-      } = (0, te.m)(["gameState"]), Le = !Ne && Pe.items.cosmeticPacks.length > 0 && !(0, te.h)(Qe);
-      return (0, Xe.jsxs)("div", {
-        className: "GiftOpeningButtons",
-        children: [Ne && (0, Xe.jsxs)(xe.e, {
-          className: "GiftOpeningButton",
-          touchPressOn: "pointerup",
-          onClick: qe,
-          children: [(0, Xe.jsx)(Re.b, {
-            name: "rotate-right"
-          }), " ", se("giftOpening:replay")]
-        }), Le && (0, Xe.jsx)(xe.e, {
-          className: "GiftOpeningButton",
-          padDefaultFocus: !0,
-          touchPressOn: "pointerup",
-          onClick: () => {
-            (0, le.reportAnalyticsClick)({
-              id: "gift.open_customise",
-              value: Me
-            }), (0, Ze.o)(), ye()
-          },
-          children: se("general:customize")
-        }), (0, Xe.jsx)(xe.e, {
-          className: "GiftOpeningButton",
-          padDefaultFocus: !Le,
-          touchPressOn: "pointerup",
-          onClick: ye,
-          children: se(Ne ? "giftOpening:back" : "giftOpening:done")
-        })]
-      })
-    }
-    var De = Ne(38478);
-    const Je = {
-        1: "harp_pling",
-        2: "exp_levelup",
-        3: "trumpetFlare"
-      },
-      ve = {
-        wobble: "chestClose",
-        pop: "chestOpen",
-        sparkle: "exp_collect"
-      },
-      pe = {
-        wobble: .55,
-        pop: .8,
-        sparkle: .4,
-        sting: .7
-      };
-
-    function Ae(ee, Pe) {
-      return "sting" === ee ? Je[Pe] : ve[ee]
-    }
-
-    function ne(ee, Pe) {
-      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      try {
-        De.soundManager.play(Ae(ee, Pe), pe[ee]).rate(Math.pow(2, 2 * Ne / 12))
-      } catch (Me) {
-        console.warn("[gift-opening] a sound failed to play", Me)
-      }
-    }
-    const Ue = "cubic-bezier(0.22, 1, 0.36, 1)";
-    class we {
-      constructor(ee, Pe) {
-        this.parts = ee, this.options = Pe, this.phase = "arrive", this.timers = [], this.animations = [], this.opened = !1, this.popped = !1
-      }
-      setPhase(ee) {
-        this.phase = ee, this.options.onPhase(ee)
-      }
-      at(ee, Pe) {
-        this.timers.push(setTimeout(Pe, ee))
-      }
-      animate(ee, Pe, Ne) {
-        this.animations.push(ee.animate(Pe, {
-          fill: "forwards",
-          ...Ne
-        }))
-      }
-      markOpened() {
-        this.opened || (this.opened = !0, this.options.onOpened())
-      }
-      arrive() {
-        const {
-          timeline: ee,
-          reducedMotion: Pe
-        } = this.options, Ne = Pe ? [{
-          opacity: 0
-        }, {
-          opacity: 1
-        }] : [{
-          transform: "translateY(-140%) scale(0.9)",
-          opacity: 0,
-          easing: "cubic-bezier(0.55, 0, 1, 0.45)"
-        }, {
-          transform: "translateY(0) scale(1.14, 0.86)",
-          opacity: 1,
-          offset: .68
-        }, {
-          transform: "scale(0.95, 1.07)",
-          offset: .84
-        }, {
-          transform: "none"
-        }];
-        this.animate(this.parts.body, Ne, {
-          duration: Pe ? 200 : ee.arriveMs,
-          fill: "none"
-        }), this.at(Pe ? 200 : ee.arriveMs, (() => {
-          this.setPhase("wait")
-        }))
-      }
-      tap() {
-        switch (this.phase) {
-          case "wait":
-            return void(this.options.reducedMotion ? this.openQuietly() : this.charge());
-          case "charge":
-            return this.clearTimers(), this.cancelAnimations(), void this.burst(this.options.timeline.burstAt);
-          case "reveal":
-          case "card":
-            return void this.skip()
-        }
-      }
-      openQuietly() {
-        this.setPhase("reveal"), this.markOpened(), this.animate(this.parts.body, [{
-          opacity: 1
-        }, {
-          opacity: 0
-        }], {
-          duration: 300
-        }), this.animate(this.parts.character, [{
-          opacity: 0,
-          transform: "scale(0.95)"
-        }, {
-          opacity: 1,
-          transform: "none"
-        }], {
-          duration: 300
-        }), ne("sting", this.options.tier), this.at(300, (() => {
-          this.setPhase("done")
-        }))
-      }
-      charge() {
-        const {
-          timeline: ee,
-          tier: Pe,
-          fx: Ne
-        } = this.options;
-        this.setPhase("charge");
-        const Me = ee.wobbles,
-          qe = ee.burstAt,
-          ye = (ee.chargeMs - 80) / Me.length,
-          Ye = [{
-            transform: "none",
-            offset: 0
-          }, {
-            transform: "scale(1.06, 0.92)",
-            offset: 80 / qe
-          }];
-        Me.forEach(((ee, Ne) => {
-          const Me = 80 + Ne * ye;
-          Ye.push({
-            transform: `rotate(${ee}deg) translateX(${.3*ee}px)`,
-            offset: (Me + .3 * ye) / qe
-          }), Ye.push({
-            transform: `rotate(${-ee}deg) translateX(${.3*-ee}px)`,
-            offset: (Me + .75 * ye) / qe
-          }), this.at(Me, (() => {
-            ne("wobble", Pe, Ne)
-          }))
-        })), Ye.push({
-          transform: "rotate(0deg)",
-          offset: ee.chargeMs / qe
-        }), Ye.push({
-          transform: "scale(1.12, 0.84)",
-          offset: (ee.chargeMs + 40) / qe
-        }), Ye.push({
-          transform: "scale(1.12, 0.84)",
-          offset: 1
-        }), this.animate(this.parts.body, Ye, {
-          duration: qe
-        });
-        const te = [{
-          opacity: 0,
-          transform: "translate(-50%, -50%) scale(0.6)"
-        }];
-        Me.forEach(((ee, Pe) => {
-          const Ne = (Pe + 1) / (Me.length + .5);
-          te.push({
-            opacity: Ne,
-            transform: `translate(-50%, -50%) scale(${.7+.5*Ne})`,
-            offset: (80 + (Pe + 1) * ye) / qe
-          })
-        })), te.push({
-          opacity: 1,
-          transform: "translate(-50%, -50%) scale(1.3)"
-        }), this.animate(this.parts.seam, te, {
-          duration: qe,
-          easing: "linear"
-        });
-        const le = this.parts.box.querySelector(".GiftBoxCracks");
-        le && this.animate(le, [{
-          opacity: 0
-        }, {
-          opacity: 1
-        }], {
-          duration: qe,
-          easing: "steps(3, end)"
-        });
-        const {
-          x: se,
-          y: Qe
-        } = this.boxCentre();
-        null === Ne || void 0 === Ne || Ne.charge(se, Qe, ee.chargeMs), this.at(qe, (() => {
-          this.burst(qe)
-        }))
-      }
-      boxCentre() {
-        const ee = this.parts.box.getBoundingClientRect();
-        return {
-          x: ee.left + ee.width / 2,
-          y: ee.top + .45 * ee.height,
-          floorY: ee.bottom
-        }
-      }
-      burst(ee) {
-        const {
-          timeline: Pe,
-          tier: Ne,
-          fx: Me
-        } = this.options;
-        if (this.popped) return;
-        this.popped = !0, this.markOpened();
-        const qe = Pe => Math.max(0, Pe - ee),
-          ye = {
-            duration: 620,
-            easing: Ue
-          };
-        this.animate(this.parts.lid, [{
-          transform: "translateY(-0.36em)"
-        }, {
-          transform: "translate(0.35em, -2.2em) rotateZ(26deg) rotateX(24deg)",
-          offset: .55
-        }, {
-          transform: "translate(0.6em, -3.2em) rotateZ(40deg) rotateX(40deg)"
-        }], ye);
-        for (const se of this.parts.lid.querySelectorAll(":scope > *")) this.animate(se, [{
-          opacity: 1
-        }, {
-          opacity: 1,
-          offset: .55
-        }, {
-          opacity: 0
-        }], ye);
-        if (this.animate(this.parts.body, [{
-            transform: "scale(1.12, 0.84)"
-          }, {
-            transform: "scale(0.94, 1.1)",
-            offset: .35
-          }, {
-            transform: "none"
-          }], {
-            duration: 260,
-            easing: "cubic-bezier(0.34, 1.56, 0.64, 1)"
-          }), this.animate(this.parts.seam, [{
-            opacity: 1,
-            transform: "translate(-50%, -50%) scale(1.3)"
-          }, {
-            opacity: 0,
-            transform: "translate(-50%, -50%) scale(3)"
-          }], {
-            duration: 380,
-            easing: Ue
-          }), Pe.flashAlpha > 0 && this.animate(this.parts.flash, [{
-            opacity: 0
-          }, {
-            opacity: Pe.flashAlpha,
-            offset: .2
-          }, {
-            opacity: 0
-          }], {
-            duration: 320,
-            easing: "ease-out"
-          }), this.animate(this.parts.ring, [{
-            opacity: .9,
-            transform: "translate(-50%, -50%) scale(0.2)"
-          }, {
-            opacity: 0,
-            transform: "translate(-50%, -50%) scale(3.6)"
-          }], {
-            duration: 520,
-            easing: Ue
-          }), this.animate(this.parts.beam, [{
-            opacity: 0,
-            transform: "translateX(-50%) scaleY(0)"
-          }, {
-            opacity: 1,
-            transform: "translateX(-50%) scaleY(1)",
-            offset: .25
-          }, {
-            opacity: 0,
-            transform: "translateX(-50%) scaleY(1) scaleX(0.3)"
-          }], {
-            duration: 900,
-            easing: Ue
-          }), Pe.kickPx > 0) {
-          const ee = Pe.kickPx;
-          this.animate(this.parts.shake, [{
-            transform: "none"
-          }, {
-            transform: `translate(${ee}px, ${-ee}px)`
-          }, {
-            transform: `translate(${.7*-ee}px, ${.5*ee}px)`
-          }, {
-            transform: `translate(${.4*ee}px, ${.3*ee}px)`
-          }, {
-            transform: "none"
-          }], {
-            duration: 300,
-            easing: "linear",
-            fill: "none"
-          })
-        }
-        ne("pop", Ne), ne("sparkle", Ne, 2);
-        const {
-          x: Ye,
-          y: te,
-          floorY: le
-        } = this.boxCentre();
-        null === Me || void 0 === Me || Me.burst(Ye, te, Pe.burstParticles, le), this.at(qe(Pe.revealAt), (() => {
-          this.reveal()
-        })), this.at(qe(Pe.cardAt), (() => {
-          this.setPhase("card")
-        })), this.at(qe(Pe.buttonsAt), (() => {
-          this.setPhase("done")
-        }))
-      }
-      reveal() {
-        const {
-          timeline: ee,
-          tier: Pe,
-          fx: Ne
-        } = this.options;
-        this.setPhase("reveal"), this.animate(this.parts.character, [{
-          opacity: 0,
-          transform: "translateY(30%) scale(0.5)"
-        }, {
-          opacity: 1,
-          transform: "translateY(-4%) scale(1.08)",
-          offset: .6
-        }, {
-          opacity: 1,
-          transform: "none"
-        }], {
-          duration: 520,
-          easing: Ue
-        }), this.animate(this.parts.body, [{
-          opacity: 1,
-          transform: "none"
-        }, {
-          opacity: 0,
-          transform: "translateY(25%) scale(0.85)"
-        }], {
-          duration: 420,
-          delay: 120,
-          easing: "ease-in"
-        }), ne("sting", Pe), null === Ne || void 0 === Ne || Ne.linger(this.boxCentre().x, ee.buttonsAt - ee.revealAt + 1500, ee.rain)
-      }
-      skip() {
-        var ee;
-        (this.clearTimers(), this.cancelAnimations(), this.popped) || (null === (ee = this.options.fx) || void 0 === ee || ee.clear());
-        this.markOpened(), this.parts.body.style.opacity = "0", this.parts.character.style.opacity = "1", this.parts.character.style.transform = "none", this.setPhase("done")
-      }
-      cancelAnimations() {
-        for (const ee of this.animations) ee.cancel();
-        this.animations = []
-      }
-      clearTimers() {
-        for (const ee of this.timers) clearTimeout(ee);
-        this.timers = []
-      }
-      dispose() {
-        this.clearTimers(), this.cancelAnimations(), this.parts.body.style.removeProperty("opacity"), this.parts.character.style.removeProperty("opacity"), this.parts.character.style.removeProperty("transform")
-      }
-    }
-    var Ee = Ne(5079);
-    const Te = {
-      2: 500,
-      3: 1200
-    };
-    const oe = {
-      1: {
-        arriveMs: 450,
-        wobbles: [5, 9],
-        chargeMs: 500,
-        hitStopMs: 80,
-        revealAt: 700,
-        cardAt: 1050,
-        buttonsAt: 2400,
-        burstParticles: 50,
-        flashAlpha: .25,
-        kickPx: 0,
-        rain: !1
-      },
-      2: {
-        arriveMs: 450,
-        wobbles: [4, 7, 11],
-        chargeMs: 720,
-        hitStopMs: 100,
-        revealAt: 950,
-        cardAt: 1300,
-        buttonsAt: 3e3,
-        burstParticles: 90,
-        flashAlpha: .35,
-        kickPx: 0,
-        rain: !1
-      },
-      3: {
-        arriveMs: 450,
-        wobbles: [4, 8, 13],
-        chargeMs: 780,
-        hitStopMs: 140,
-        revealAt: 1050,
-        cardAt: 1450,
-        buttonsAt: 3400,
-        burstParticles: 140,
-        flashAlpha: .4,
-        kickPx: 4,
-        rain: !0
-      }
-    };
-
-    function ge(ee) {
-      const Pe = oe[ee];
-      return {
-        ...Pe,
-        burstAt: Pe.chargeMs + Pe.hitStopMs
-      }
-    }
-    const Ge = {
-      1: "#5ab8ff",
-      2: "#b673ff",
-      3: "#ffc83d"
-    };
-
-    function re(ee, Pe, Ne) {
-      const Me = document.createElement("canvas"),
-        qe = Math.ceil(ee * Pe);
-      Me.width = qe, Me.height = qe;
-      const ye = Me.getContext("2d");
-      return ye && Ne(ye, qe), {
-        image: Me
-      }
-    }
-
-    function Be(ee, Pe) {
-      return re(16, Pe, ((Pe, Ne) => {
-        Pe.fillStyle = ee, Pe.fillRect(.3 * Ne, 0, .4 * Ne, Ne)
-      }))
-    }
-
-    function Ce(ee, Pe, Ne) {
-      return re(14, Ne, ((Ne, Me) => {
-        Ne.fillStyle = Pe, Ne.fillRect(0, 0, Me, Me), Ne.fillStyle = ee, Ne.fillRect(0, 0, Me, .35 * Me)
-      }))
-    }
-
-    function fe(ee, Pe) {
-      return re(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 20, Pe, ((Pe, Ne) => {
-        const Me = Ne / 2;
-        Pe.fillStyle = ee, Pe.beginPath();
-        for (let ee = 0; ee < 10; ee++) {
-          const Ne = ee % 2 === 0 ? Me : .45 * Me,
-            qe = -Math.PI / 2 + ee * Math.PI / 5;
-          Pe.lineTo(Me + Math.cos(qe) * Ne, Me + Math.sin(qe) * Ne)
-        }
-        Pe.closePath(), Pe.fill()
-      }))
-    }
-
-    function Ie(ee, Pe) {
-      return re(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24, Pe, ((Pe, Ne) => {
-        const Me = Pe.createRadialGradient(Ne / 2, Ne / 2, 0, Ne / 2, Ne / 2, Ne / 2);
-        Me.addColorStop(0, "rgba(255,255,255,1)"), Me.addColorStop(.25, ee), Me.addColorStop(1, "rgba(0,0,0,0)"), Pe.fillStyle = Me, Pe.fillRect(0, 0, Ne, Ne)
-      }))
-    }
-    const ie = {
-      classic: ee => [Be("#e63946", ee), Be("#ffffff", ee), Be("#ffd166", ee), Be("#2a9d8f", ee), fe("#ffd166", ee, 14)],
-      blocks: ee => [Ce("#6abe30", "#8a5a33", ee), Ce("#8a5a33", "#6d4426", ee), Ce("#9da3a6", "#7b8083", ee), Ce("#7ff3f0", "#3fb7c0", ee)],
-      sweater: ee => [Ie("#ffffff", ee, 18), Ie("#dff3ff", ee, 12), fe("#ffffff", ee, 12)],
-      festive: ee => ["\ud83c\udf84", "\u26c4", "\ud83c\udf81", "\u2744\ufe0f", "\u2b50"].map((Pe => function(ee, Pe) {
-        return re(26, Pe, ((Pe, Ne) => {
-          Pe.font = `${Math.round(.8*Ne)}px sans-serif`, Pe.textAlign = "center", Pe.textBaseline = "middle", Pe.fillText(ee, Ne / 2, Ne / 2 + .05 * Ne)
-        }))
-      }(Pe, ee)))
-    };
-    const Oe = {
-      classic: {
-        gravity: 1e3,
-        speed: [380, 760],
-        lifeMs: [1e3, 1500],
-        drag: .35,
-        bounce: !1,
-        flutter: !0
-      },
-      blocks: {
-        gravity: 1500,
-        speed: [320, 700],
-        lifeMs: [1100, 1500],
-        drag: .6,
-        bounce: !0,
-        flutter: !1
-      },
-      sweater: {
-        gravity: 260,
-        speed: [200, 480],
-        lifeMs: [1600, 2200],
-        drag: .2,
-        bounce: !1,
-        flutter: !1
-      },
-      festive: {
-        gravity: 900,
-        speed: [360, 700],
-        lifeMs: [1100, 1500],
-        drag: .35,
-        bounce: !1,
-        flutter: !1
-      }
-    };
-
-    function ce(ee) {
-      let [Pe, Ne] = ee;
-      return Pe + Math.random() * (Ne - Pe)
-    }
-
-    function ae(ee) {
-      return ee[Math.floor(Math.random() * ee.length)]
-    }
-    class be {
-      constructor(ee, Pe) {
-        var Ne, Me, qe;
-        this.canvas = ee, this.options = Pe, this.context = void 0, this.sprites = void 0, this.particles = [], this.scale = void 0, this.frame = 0, this.lastAt = 0, this.embersUntil = 0, this.embersX = 0, this.rainUntil = 0, this.spawnCarry = 0, this.stopped = !1, this.frameMs = [], this.tR = ee => {
-          const Pe = Math.min(ee - this.lastAt, 50);
-          this.lastAt = ee, this.spawnLingering(Pe), this.step(Pe), this.draw();
-          const Ne = ee < this.embersUntil || ee < this.rainUntil;
-          this.frame = this.particles.length > 0 || Ne ? requestAnimationFrame(this.tR) : 0, 0 === this.frame && (this.canvas.style.visibility = "hidden")
-        }, this.context = ee.getContext("2d"), this.scale = Math.min(window.devicePixelRatio || 1, Pe.phone ? 1.5 : 2), this.sprites = (Ne = Pe.wrap, Me = Ge[Pe.tier], qe = this.scale, {
-          burst: ie[Ne](qe),
-          spark: Ie(Me, qe),
-          rain: [fe("#ffc83d", qe, 16), Be("#ffc83d", qe), Be("#fff1b8", qe)]
-        }), this.resize()
-      }
-      resize() {
-        const {
-          clientWidth: ee,
-          clientHeight: Pe
-        } = this.canvas;
-        this.canvas.width = Math.round(ee * this.scale), this.canvas.height = Math.round(Pe * this.scale)
-      }
-      count(ee) {
-        return Math.round(this.options.phone ? ee / 2 : ee)
-      }
-      add(ee) {
-        this.particles.push({
-          motion: "fall",
-          vx: 0,
-          vy: 0,
-          gravity: 0,
-          drag: 0,
-          rotation: Math.random() * Math.PI * 2,
-          spin: 0,
-          flutterSpeed: 0,
-          fromX: ee.x,
-          fromY: ee.y,
-          toX: ee.x,
-          toY: ee.y,
-          floorY: 1 / 0,
-          additive: !1,
-          ...ee,
-          flutter: Math.random() * Math.PI * 2,
-          ageMs: 0
-        }), this.wake()
-      }
-      charge(ee, Pe, Ne) {
-        for (let Me = 0; Me < this.count(18 + 8 * this.options.tier); Me++) {
-          const Me = Math.random() * Math.PI * 2,
-            qe = ce([120, 240]);
-          this.add({
-            sprite: this.sprites.spark,
-            motion: "converge",
-            x: ee,
-            y: Pe,
-            fromX: ee + Math.cos(Me) * qe,
-            fromY: Pe + Math.sin(Me) * qe,
-            size: ce([.5, 1]),
-            lifeMs: Ne * ce([.55, 1]),
-            additive: !0
-          })
-        }
-      }
-      burst(ee, Pe, Ne, Me) {
-        const qe = Oe[this.options.wrap];
-        for (let ye = 0; ye < this.count(Ne); ye++) {
-          const Ne = -Math.PI / 2 + (Math.random() - .5) * Math.PI * 1.5,
-            ye = ce(qe.speed);
-          this.add({
-            sprite: ae(this.sprites.burst),
-            x: ee + 30 * (Math.random() - .5),
-            y: Pe,
-            vx: Math.cos(Ne) * ye,
-            vy: Math.sin(Ne) * ye,
-            gravity: qe.gravity,
-            drag: qe.drag,
-            spin: 14 * (Math.random() - .5),
-            flutterSpeed: qe.flutter ? ce([8, 16]) : 0,
-            size: ce([.7, 1.15]),
-            lifeMs: ce(qe.lifeMs),
-            floorY: qe.bounce ? Me : 1 / 0
-          })
-        }
-        for (let ye = 0; ye < this.count(16 + 8 * this.options.tier); ye++) {
-          const Ne = Math.random() * Math.PI * 2,
-            Me = ce([300, 900]);
-          this.add({
-            sprite: this.sprites.spark,
-            x: ee,
-            y: Pe,
-            vx: Math.cos(Ne) * Me,
-            vy: Math.sin(Ne) * Me,
-            gravity: 200,
-            drag: .05,
-            size: ce([.4, .9]),
-            lifeMs: ce([350, 700]),
-            additive: !0
-          })
-        }
-      }
-      linger(ee, Pe, Ne) {
-        const Me = performance.now();
-        this.embersX = ee, this.embersUntil = Me + Pe, this.rainUntil = Ne ? Me + Math.min(Pe, 1800) : 0, this.wake()
-      }
-      spawnLingering(ee) {
-        const {
-          clientWidth: Pe,
-          clientHeight: Ne
-        } = this.canvas, Me = performance.now(), qe = (Me < this.embersUntil ? this.count(14) : 0) + (Me < this.rainUntil ? this.count(50) : 0);
-        for (this.spawnCarry += qe * ee / 1e3; this.spawnCarry >= 1;) this.spawnCarry--, Me < this.rainUntil && Math.random() < .75 ? this.add({
-          sprite: ae(this.sprites.rain),
-          x: Math.random() * Pe,
-          y: -20,
-          vx: 60 * (Math.random() - .5),
-          vy: ce([160, 320]),
-          gravity: 500,
-          drag: .2,
-          spin: 8 * (Math.random() - .5),
-          flutterSpeed: ce([6, 12]),
-          size: ce([.6, 1]),
-          lifeMs: 2200
-        }) : this.add({
-          sprite: this.sprites.spark,
-          motion: "float",
-          x: this.embersX + (Math.random() - .5) * Math.min(Pe, 420),
-          y: Ne * ce([.55, .8]),
-          vx: 20 * (Math.random() - .5),
-          vy: -ce([30, 70]),
-          drag: .6,
-          size: ce([.3, .6]),
-          lifeMs: ce([1200, 2e3]),
-          additive: !0
-        })
-      }
-      clear() {
-        var ee;
-        this.particles.length = 0, this.embersUntil = 0, this.rainUntil = 0, null === (ee = this.context) || void 0 === ee || ee.clearRect(0, 0, this.canvas.width, this.canvas.height)
-      }
-      stop() {
-        this.stopped = !0, cancelAnimationFrame(this.frame), this.frame = 0, this.clear(), this.canvas.style.visibility = "hidden"
-      }
-      wake() {
-        0 !== this.frame || this.stopped || (this.lastAt = performance.now(), this.frame = requestAnimationFrame(this.tR), this.canvas.style.visibility = "visible")
-      }
-      step(ee) {
-        const Pe = ee / 1e3;
-        let Ne = 0;
-        for (const Me of this.particles)
-          if (Me.ageMs += ee, !(Me.ageMs >= Me.lifeMs)) {
-            if ("converge" === Me.motion) {
-              const ee = Me.ageMs / Me.lifeMs,
-                Pe = ee * ee * ee;
-              Me.x = Me.fromX + (Me.toX - Me.fromX) * Pe, Me.y = Me.fromY + (Me.toY - Me.fromY) * Pe
-            } else {
-              const ee = Math.pow(1 - Me.drag, Pe);
-              Me.vx *= ee, Me.vy = Me.vy * ee + Me.gravity * Pe, Me.x += Me.vx * Pe, Me.y += Me.vy * Pe, Me.y > Me.floorY && Me.vy > 0 && (Me.y = Me.floorY, Me.vy *= -.35, Me.vx *= .6, Me.floorY = 1 / 0)
-            }
-            Me.rotation += Me.spin * Pe, Me.flutter += Me.flutterSpeed * Pe, this.particles[Ne++] = Me
-          } this.particles.length = Ne
-      }
-      draw() {
-        const ee = this.context;
-        if (ee) {
-          ee.setTransform(1, 0, 0, 1, 0, 0), ee.clearRect(0, 0, this.canvas.width, this.canvas.height);
-          for (const Pe of this.particles) {
-            const Ne = Pe.ageMs / Pe.lifeMs,
-              Me = "converge" === Pe.motion ? .35 + .65 * Ne : Math.min(1, 4 * (1 - Ne)),
-              qe = Pe.size,
-              ye = Math.cos(Pe.rotation) * qe,
-              Ye = Math.sin(Pe.rotation) * qe,
-              te = 0 === Pe.flutterSpeed ? 1 : Math.cos(Pe.flutter);
-            ee.globalAlpha = Me, ee.globalCompositeOperation = Pe.additive ? "lighter" : "source-over", ee.setTransform(ye * te, Ye * te, -Ye, ye, Pe.x * this.scale, Pe.y * this.scale);
-            const {
-              image: le
-            } = Pe.sprite;
-            ee.drawImage(le, -le.width / 2, -le.height / 2)
-          }
-          ee.globalAlpha = 1, ee.globalCompositeOperation = "source-over"
-        }
-      }
-    }
-    var eP = Ne(4159),
-      PP = Ne(2077),
-      NP = Ne(2080),
-      MP = Ne(3300);
-    var qP = Ne(4803);
-    const yP = 5e3;
-
-    function YP(ee) {
-      let {
-        request: Pe
-      } = ee;
-      const {
-        t: Ne
-      } = (0, Ye.D)(), {
-        userContext: qe
-      } = (0, ue.d)(), {
-        gift: de,
-        preview: Se
-      } = Pe, {
-        isTouchScreen: Ze
-      } = (0, te.m)(["isTouchScreen"]), je = function(ee) {
-        var Pe;
-        const Ne = Ee.i.find((Pe => Pe.id === ee));
-        return null !== (Pe = null === Ne || void 0 === Ne ? void 0 : Ne.id) && void 0 !== Pe ? Pe : "classic"
-      }(de.wrap), Ke = (Je = de.gems) >= Te[3] ? 3 : Je >= Te[2] ? 2 : 1;
-      var Je;
-      const ve = `${je}:t${Ke}`,
-        [pe] = (0, Me.useState)((() => function(ee, Pe) {
-          const [Ne] = ee.cosmeticPacks;
-          let Me = null;
-          if ((0, eP.g)(ee) ? Me = "rank" : void 0 === Ne && ee.premiumCurrency > 0 && (Me = "gems"), void 0 === Ne) return {
-            cosmetics: Pe,
-            badge: Me
-          };
-          const qe = (0, PP.e)(Ne),
-            ye = void 0 === qe ? void 0 : NP.e[qe];
-          if (void 0 !== ye) return {
-            cosmetics: ye.cosmetics,
-            badge: Me
-          };
-          const Ye = {
-              ...Pe
-            },
-            te = new Set;
-          for (const le of (0, MP.h)(Ne)) {
-            const [ee, Pe] = le.split("|");
-            te.has(ee) || (te.add(ee), Ye[ee] = Pe)
-          }
-          return {
-            cosmetics: Ye,
-            badge: Me
-          }
-        }(de.items, {
-          ...qe.getPlayerCosmetics()
-        }))),
-        [ne, Ue] = (0, Me.useState)("arrive"),
-        [oe, re] = (0, Me.useState)(0),
-        [Be, Ce] = (0, Me.useState)(!1),
-        [fe, Ie] = (0, Me.useState)(!1),
-        [ie, Oe] = (0, Me.useState)(!1),
-        ce = (0, Me.useRef)(null),
-        ae = (0, Me.useRef)(null),
-        YP = {
-          box: (0, Me.useRef)(null),
-          body: (0, Me.useRef)(null),
-          lid: (0, Me.useRef)(null),
-          seam: (0, Me.useRef)(null),
-          character: (0, Me.useRef)(null),
-          ring: (0, Me.useRef)(null),
-          beam: (0, Me.useRef)(null),
-          flash: (0, Me.useRef)(null),
-          shake: (0, Me.useRef)(null),
-          canvas: (0, Me.useRef)(null)
-        };
-      (0, He.h)("paused"), (0, Me.useEffect)((() => {
-        const ee = setTimeout((() => {
-          Oe(!0)
-        }), yP);
-        return () => {
-          clearTimeout(ee)
-        }
-      }), []), (0, Me.useEffect)((() => {
-        const ee = (0, qP.b)(),
-          Ne = YP.canvas.current,
-          Me = Ne && !ee ? new be(Ne, {
-            wrap: je,
-            tier: Ke,
-            phone: Ze
-          }) : null,
-          qe = () => {
-            null === Me || void 0 === Me || Me.resize()
-          };
-        window.addEventListener("resize", qe),
-          function(ee) {
-            for (const Pe of ["wobble", "pop", "sparkle", "sting"]) De.soundManager.preload(Ae(Pe, ee))
-          }(Ke), Ue("arrive");
-        const ye = new we({
-          box: YP.box.current,
-          body: YP.body.current,
-          lid: YP.lid.current,
-          seam: YP.seam.current,
-          character: YP.character.current,
-          ring: YP.ring.current,
-          beam: YP.beam.current,
-          flash: YP.flash.current,
-          shake: YP.shake.current
-        }, {
-          tier: Ke,
-          timeline: ge(Ke),
-          reducedMotion: ee,
-          fx: Me,
-          onPhase: Ue,
-          onOpened: () => {
-            var ee;
-            Se || ((0, le.reportAnalyticsClick)({
-              id: "gift.open_anim",
-              value: ve
-            }), null === (ee = Pe.onOpened) || void 0 === ee || ee.call(Pe))
-          }
-        });
-        return ae.current = ye, ye.arrive(), () => {
-          window.removeEventListener("resize", qe), ye.dispose(), Me && (! function(ee) {
-            if (ee.frameMs.length < 10) return;
-            const Pe = [...ee.frameMs].sort(((ee, Pe) => ee - Pe)),
-              Ne = {
-                frames: Pe.length,
-                medianFps: Math.round(1e3 / Math.max(Pe[Math.floor(Pe.length / 2)], 1)),
-                p95FrameMs: Math.round(Pe[Math.floor(.95 * Pe.length)])
-              };
-            window.giftOpeningFrames = Ne, console.info("[gift-opening] frames", Ne)
-          }(Me), Me.stop())
-        }
-      }), [oe]);
-      const tP = () => {
-          (0, Fe.b)(Pe)
-        },
-        lP = () => {
-          var ee;
-          Se || (0, le.reportAnalyticsClick)({
-            id: "gift.open_skip",
-            value: `${ve}:${ne}`
-          }), null === (ee = ae.current) || void 0 === ee || ee.skip()
-        },
-        sP = Be || ie,
-        QP = "arrive" === ne || "wait" === ne || "charge" === ne,
-        xP = "charge" === ne || "reveal" === ne || "card" === ne || "wait" === ne && sP,
-        RP = {
-          "--gift-tier": Ge[Ke]
-        };
-      return (0, Xe.jsx)(Qe.c, {
-        className: "GiftOpeningScreen",
-        close: "done" === ne ? tP : xP ? lP : () => {},
-        togglePointerLock: !0,
-        forcePointerUnlock: !0,
-        globallyUniqueKey: "giftOpening",
-        closeOnPressBackground: !1,
-        children: (0, Xe.jsxs)("div", {
-          className: ye()("GiftOpening", `GiftOpeningTier${Ke}`, `GiftOpeningPhase_${ne}`),
-          style: RP,
-          ref: YP.shake,
-          children: [(0, Xe.jsx)("div", {
-            className: "GiftOpeningBackdrop"
-          }), (0, Xe.jsx)("div", {
-            className: "GiftOpeningRays"
-          }), (0, Xe.jsxs)("div", {
-            className: "GiftOpeningStage",
-            children: [(0, Xe.jsx)("div", {
-              className: "GiftOpeningBeam",
-              ref: YP.beam
-            }), (0, Xe.jsxs)("div", {
-              className: "GiftOpeningCharacter",
-              ref: YP.character,
-              children: [(0, Xe.jsx)(me.d, {
-                ref: ce,
-                framing: "store",
-                owner: "other",
-                turntableFromYaw: QP ? null : se.d.store.yaw,
-                onReady: () => {
-                  var ee, Pe;
-                  null === (ee = ce.current) || void 0 === ee || ee.resetCamera(), null === (Pe = ce.current) || void 0 === Pe || Pe.setAllCosmetics(pe.cosmetics)
-                },
-                onDrawn: () => {
-                  Ce(!0)
-                },
-                onSetupFailed: () => {
-                  Ie(!0)
-                }
-              }), !QP && fe && (0, Xe.jsx)("div", {
-                className: "GiftOpeningHead",
-                children: (0, Xe.jsx)(he.e, {
-                  cosmetics: pe.cosmetics
-                })
-              }), pe.badge && (0, Xe.jsx)("div", {
-                className: "GiftOpeningBadge",
-                children: "gems" === pe.badge ? (0, Xe.jsx)(Le.h, {}) : (0, Xe.jsx)(Re.b, {
-                  name: "bolt"
-                })
-              })]
-            }), (0, Xe.jsx)(Ve, {
-              wrap: je,
-              className: ye()("GiftOpeningBox", {
-                GiftOpeningBoxIdle: "wait" === ne
-              }),
-              rootRef: YP.box,
-              bodyRef: YP.body,
-              lidRef: YP.lid,
-              seamRef: YP.seam
-            }), (0, Xe.jsx)("div", {
-              className: "GiftOpeningRing",
-              ref: YP.ring
-            })]
-          }), (0, Xe.jsx)("canvas", {
-            className: "GiftOpeningFx",
-            ref: YP.canvas
-          }), (0, Xe.jsx)("div", {
-            className: "GiftOpeningFlash",
-            ref: YP.flash
-          }), QP && (0, Xe.jsxs)("div", {
-            className: "GiftOpeningTitle",
-            children: [(0, Xe.jsx)("div", {
-              className: "SmallTextBold",
-              children: Ne("giftOpening:sentYou", {
-                name: de.senderName
-              })
-            }), (0, Xe.jsx)(We, {
-              gift: de
-            })]
-          }), "wait" === ne && sP && (0, Xe.jsx)("div", {
-            className: "GiftOpeningHint SmallTextBold",
-            children: Ne("giftOpening:tapToOpen")
-          }), (0, Xe.jsx)(ze, {
-            gift: de,
-            shown: "card" === ne || "done" === ne
-          }), "done" !== ne && (0, Xe.jsx)("button", {
-            type: "button",
-            className: "GiftOpeningTap",
-            "data-pad-default-focus": !0,
-            "aria-label": Ne("giftOpening:tapToOpen"),
-            onClick: () => {
-              var ee;
-              ("wait" !== ne || sP) && (null === (ee = ae.current) || void 0 === ee || ee.tap())
-            }
-          }), xP && (0, Xe.jsxs)(xe.i, {
-            className: "GiftOpeningSkip",
-            onClick: lP,
-            children: [Ne("giftOpening:skip"), " ", (0, Xe.jsx)(Re.b, {
-              name: "arrow-right"
-            })]
-          }), "done" === ne && (0, Xe.jsx)(ke, {
-            gift: de,
-            preview: Se,
-            analyticsValue: ve,
-            onReplay: () => {
-              re(oe + 1)
-            },
-            onClose: tP
-          })]
-        })
-      })
-    }
-  },
-  38488: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => qe
-    });
-    var Me = Ne(3377);
-
-    function qe(ee) {
-      return ee === (0, Me.g)().Cp ? (0, Me.g)().Ip : ee
-    }
-  },
-  38478: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      soundManager: () => ke,
-      soundVolumes: () => Ke
-    });
-    var Me = Ne(13351),
-      qe = Ne(923),
-      ye = Ne(7918),
-      Ye = Ne(13347),
-      te = Ne(38486),
-      le = Ne(38541),
-      se = Ne(38488),
-      Qe = Ne(468),
-      xe = Ne.n(Qe),
-      Re = Ne(3377),
-      Le = Ne(38536),
-      me = Ne(29),
-      he = Ne(23),
-      ue = Ne(38493),
-      He = Ne(38495),
-      Xe = Ne(38500),
-      de = Ne(38505),
-      Ve = Ne(38507),
-      Fe = Ne(38517),
-      Se = Ne(38526),
-      Ze = Ne(38529);
-    const je = new Set(["note"]),
-      Ke = {
-        gunHeadshot: .96,
-        bulletShellBounce: .18,
-        firstPersonReload: .24,
-        thirdPersonReload: .08,
-        gunShot: .4
-      };
-    const ze = {
-      stop: () => ze,
-      fade: () => ze,
-      rate: () => ze,
-      stopsAtOnce: () => !1,
-      isAlive: () => !1,
-      getDurationMs: () => 0,
-      getVolume: () => 0,
-      getRelativeVolume: () => 0,
-      setRelativeVolume: () => ze,
-      setPannerAttr: () => ze,
-      setPosition: () => ze,
-      setMuffle: () => ze
-    };
-    class We {
-      constructor(ee, Pe) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new le.g, this._volumeMultiplier.setMultiplierType("globalVolume", Pe), this._howl = (0, te.countDecodesAs)(new ye.Howl({
-          src: [...(0, Me.q)(ee).src],
-          pool: 15
-        }), "sound"), this._howl.once("loaderror", (() => {
-          this._loadFailed = !0
-        }))
-      }
-      play() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const Pe = this._howl.play(Ye.d);
-        ee && this._howl.loop(!0, Pe);
-        let Ne = 1;
-        (0, Ye.f)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), Pe);
-        const Me = {
-          stop: () => {
-            var ee;
-            return null === (ee = this.liveHowl()) || void 0 === ee || ee.stop(Pe), Me
-          },
-          fade: (ee, Ne, qe) => {
-            var ye;
-            return null === (ye = this.liveHowl()) || void 0 === ye || ye.fade(ee, Ne, qe, Pe), Me
-          },
-          rate: ee => {
-            var Ne;
-            return null === (Ne = this.liveHowl()) || void 0 === Ne || Ne.rate(ee, Pe), Me
-          },
-          stopsAtOnce: () => this._howl.playing(Pe) && !this._howl._playLock,
-          isAlive: () => {
-            const ee = this._howl._soundById(Pe);
-            return !this._loadFailed && !!ee && !ee._ended
-          },
-          getDurationMs: () => this._howl._soundById(Pe) ? 1e3 * this._howl.duration(Pe) / this._howl.rate(Pe) : 0,
-          getVolume: () => Ne * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => Ne,
-          setRelativeVolume: ee => {
-            if (ee > 1) throw new Error("Volume should be <= 1");
-            Ne = he.d.get("soundOnFromAd") ? ee : 0;
-            const qe = this.liveHowl();
-            return qe && (0, Ye.f)(qe, Math.min(1, Ne * this._volumeMultiplier.getTotalMultipliedVal()), Pe), Me
-          },
-          setPannerAttr: ee => {
-            let {
-              coneInnerAngle: Ne,
-              coneOuterAngle: qe = 360,
-              coneOuterGain: ye,
-              distanceModel: Ye,
-              maxDistance: te,
-              panningModel: le,
-              refDistance: se,
-              rolloffFactor: Qe
-            } = ee;
-            return this._setPannerAttr({
-              id: Pe,
-              coneInnerAngle: Ne,
-              coneOuterAngle: qe,
-              coneOuterGain: ye,
-              distanceModel: Ye,
-              maxDistance: te,
-              panningModel: le,
-              refDistance: se,
-              rolloffFactor: Qe
-            }), Me
-          },
-          setPosition: ee => {
-            var Ne;
-            return null === (Ne = this.liveHowl()) || void 0 === Ne || Ne.pos(ee[2], ee[1], ee[0], Pe), Me
-          },
-          setMuffle: ee => {
-            const Ne = this.liveHowl();
-            return Ne && (0, Ze.c)(Ne, Pe, ee), Me
-          }
-        };
-        return Me
-      }
-      liveHowl() {
-        return this._unloaded ? null : this._howl
-      }
-      loaded() {
-        return "loaded" === this._howl.state()
-      }
-      unloadOnceIdle() {
-        (0, Ye.i)(this._howl, (() => {
-          this._unloaded = !0
-        }))
-      }
-      setGlobalVolume(ee) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", ee), this._howl.volume(ee)
-      }
-      _setPannerAttr(ee) {
-        let {
-          id: Pe,
-          coneInnerAngle: Ne = 360,
-          coneOuterAngle: Me = 360,
-          coneOuterGain: qe = 0,
-          distanceModel: ye = "inverse",
-          maxDistance: Ye = 1e3,
-          panningModel: te = "HRTF",
-          refDistance: le = Le.f,
-          rolloffFactor: se = 1
-        } = ee;
-        const Qe = this.liveHowl();
-        if (null === Qe) return;
-        Qe.pannerAttr({
-          coneOuterAngle: Me
-        }, Pe);
-        const xe = {
-          coneInnerAngle: Ne,
-          coneOuterAngle: Me,
-          coneOuterGain: qe,
-          distanceModel: ye,
-          maxDistance: Ye,
-          panningModel: te,
-          refDistance: le,
-          rolloffFactor: se
-        };
-        Qe.pannerAttr(xe, Pe)
-      }
-    }
-    const ke = new class {
+    var uE = XE(981),
+      OE = XE(25),
+      pE = XE(129),
+      lE = XE(2200),
+      UE = XE(6960),
+      DE = XE(5862),
+      qE = XE(5866),
+      CE = XE(6041),
+      IE = XE(6037),
+      cE = XE(6053),
+      LE = XE(6060),
+      ME = XE(6069),
+      eE = XE(51);
+    const {
+      windows: AE,
+      target: PE,
+      stepDown: oE,
+      stepUp: JE,
+      noGain: TE,
+      probe: yE
+    } = qE.b, bE = 1e3 / 60 * 1.08, HE = 1e3 / 55, hE = 1e3 / 45, jE = 1e3 / 30 * .92, zE = 1e3 / 30 * 1.08;
+    class QE {
       constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new ue.e, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, me.l.subscribe("appManagerUpdated|soundVolume", (ee => {
-          const Pe = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const Ne of Pe) Ne.setGlobalVolume(ee)
-        }))
+        this.lastMs = -1, this.runBand = -1, this.runLength = 0, this.votes60 = 0, this.votesMid = 0, this.sumMidMs = 0, this.votes30 = 0, this.steadyVotes30 = 0, this.steadyFastAfter30 = 0, this.capRuledOut = !1
       }
-      play(ee, Pe) {
-        var Ne;
-        let ye, Ye = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (Ne = (0, Re.g)()) || void 0 === Ne ? void 0 : Ne.Ip,
-          te = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Le.d,
-          le = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Le.f,
-          Qe = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var me;
-        (0, Re.g)() ? ye = !!Array.isArray(Ye) || (0, se.d)(Ye) !== (null === (me = (0, Re.g)()) || void 0 === me ? void 0 : me.Ip): ye = !1;
-        const he = (0, Me.i)(ee),
-          He = this.loadSound(ye ? this.spatialSounds : this.stereoSounds, ee);
-        if (!ye) {
-          const ee = He.play(Qe);
-          return ee.setRelativeVolume(Pe), ee
-        }
-        const Xe = (0, Re.g)(),
-          de = Array.isArray(Ye) ? Ye : Xe.pW.oV(Ye),
-          Ve = Xe.pW.oV(Xe.Ip);
-        if (!de || xe().sqrDist(de, Ve) > te * te) return ze;
-        let Fe;
-        if (!Qe) {
-          if (!this.spatialVoices.admit({
-              group: je.has(he) ? null : (0, ue.j)(ee),
-              loudness: (0, ue.h)(Pe, xe().sl(de, Ve), le),
-              startMs: performance.now(),
-              getDurationMs: () => {
-                var ee, Pe;
-                return null !== (ee = null === (Pe = Fe) || void 0 === Pe ? void 0 : Pe.getDurationMs()) && void 0 !== ee ? ee : 0
-              },
-              isAlive: () => {
-                var ee, Pe;
-                return null !== (ee = null === (Pe = Fe) || void 0 === Pe ? void 0 : Pe.isAlive()) && void 0 !== ee && ee
-              },
-              canStop: () => {
-                var ee, Pe;
-                return null !== (ee = null === (Pe = Fe) || void 0 === Pe ? void 0 : Pe.stopsAtOnce()) && void 0 !== ee && ee
-              },
-              stop: () => {
-                var ee;
-                null === (ee = Fe) || void 0 === ee || ee.stop()
-              }
-            })) return ze
-        }
-        return Fe = He.play(Qe), Fe.setRelativeVolume(Pe), Fe.setPannerAttr({
-          refDistance: le
-        }), Fe.setPosition([de[0], de[1] + qe.d.jL * qe.d.playerEyeToHeightRatio, de[2]]), !Qe && (0, Se.f)() && (0, Se.e)(he, ee, de[0] - Ve[0], de[2] - Ve[2]), Fe
+      frame(EE, mE) {
+        const XE = EE - this.lastMs;
+        this.lastMs = EE;
+        const uE = function(EE) {
+          if (EE <= 0 || EE > 100) return -1;
+          if (EE <= bE) return 0;
+          if (EE >= HE && EE <= hE) return 1;
+          return EE >= jE && EE <= zE ? 2 : -1
+        }(XE);
+        0 === uE && 2 === this.runBand && mE && (this.steadyFastAfter30++, this.capRuledOut ||= this.steadyVotes30 >= 60 && this.steadyFastAfter30 >= .1 * this.steadyVotes30), uE !== this.runBand && (this.runBand = uE, this.runLength = 0), uE < 0 || ++this.runLength < 3 || (0 === uE ? this.votes60++ : 1 === uE ? (this.votesMid++, this.sumMidMs += XE) : (this.votes30++, mE && this.steadyVotes30++))
       }
-      preload(ee) {
-        const Pe = (0, Me.k)(ee) ? [ee] : (0, Me.s)(ee);
-        if (0 === Pe.length) throw new Error(`Invalid sound name ${ee} (no sound has it or starts with it)`);
-        for (const Ne of Pe) this.loadSound(this.stereoSounds, Ne)
+      hz() {
+        return this.votes60 >= 60 ? 60 : this.votesMid >= 60 ? 1e3 * this.votesMid / this.sumMidMs : this.votes30 >= 60 && !this.capRuledOut ? 30 : 60
       }
-      preloadAtIdle(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : de.f;
-        const Ne = ee.filter((ee => !this.idlePreloads.has(ee)));
-        for (const qe of Ne) this.idlePreloads.add(qe);
-        const Me = this.idlePreloadGeneration;
-        (0, Xe.b)(Ne, {
-          ...Pe,
-          fN: () => Me !== this.idlePreloadGeneration,
-          fetchFile: ee => {
-            this.idlePreloads.delete(ee);
-            try {
-              return this.preload(ee), Promise.resolve()
-            } catch (Pe) {
-              return Promise.reject(Pe)
-            }
+    }
+
+    function SE(EE, mE, XE) {
+      const {
+        fast: uE,
+        masked: OE,
+        longFrame: pE,
+        paced: lE
+      } = EE;
+      return !pE && (uE && !lE || mE) ? OE && !XE ? "hold" : "rise" : OE ? EE.dropping ? "break" : "hold" : (pE ? uE || mE : uE && !XE) ? "hold" : "break"
+    }
+    const iE = AE.windowMs,
+      sE = AE.settleMs,
+      RE = AE.graceMs,
+      BE = AE.minIntervals,
+      fE = 1e3 * BE / iE,
+      KE = Math.floor(1e4 / iE),
+      gE = TE.backoffMs,
+      WE = TE.maxMs;
+    class xE {
+      constructor(EE, mE) {
+        let {
+          lowest: XE,
+          startStep: uE = 0,
+          noGain: OE = null,
+          storesNoGain: pE = !0,
+          upWait: lE = null,
+          probeShare: UE = 0,
+          fpsCap: DE = null
+        } = mE;
+        this.hooks = EE, this.step = void 0, this.lowest = void 0, this.phase = {
+          kind: "watch"
+        }, this.noGain = void 0, this.storesNoGain = void 0, this.downUntilMs = void 0, this.downBackoffMs = void 0, this.noGainFps = void 0, this.keptFps = void 0, this.lenientUpFps = void 0, this.lenientUpAtMs = void 0, this.upFailures = void 0, this.upUntilMs = void 0, this.probeFailures = void 0, this.probeUntilMs = void 0, this.climbing = void 0, this.climbed = null, this.cleanRun = 0, this.dropRun = 0, this.dropRunMasked = !1, this.dropRunFpsSum = 0, this.dropRunClean = 0, this.dropRunCleanFpsSum = 0, this.probeShare = void 0, this.probeQuiet = 0, this.baseFps = new Float64Array(yE.baseWindows), this.baseCount = 0, this.baseNext = 0, this.refresh = new QE, this.wasMeasuring = !1, this.lastFrameMs = -1, this.resizedMs = Number.NEGATIVE_INFINITY, this.quietUntilMs = 0, this.graceUntilMs = 0, this.windowStartMs = -1, this.lastDrawnMs = 0, this.windowIntervals = 0, this.windowHeld = 0, this.windowMaxIntervalMs = 0, this.windowMasked = !1, this.slowStartMs = -1, this.slowIntervals = 0, this.slowMasked = !1, this.log = [], this.windows = [], this.maxFps = void 0, this.lastTargetFps = void 0, this.maxFps = Math.min(PE.maxFps, null !== DE && void 0 !== DE ? DE : PE.maxFps), this.lastTargetFps = this.maxFps, this.lowest = XE, this.probeShare = UE, this.step = Math.min(uE, XE), this.storesNoGain = pE, this.noGain = pE ? OE : null, this.climbing = this.step > 0;
+        const qE = XE + 1;
+        this.downUntilMs = new Array(qE).fill(0), this.downBackoffMs = new Array(qE).fill(0), this.noGainFps = new Array(qE).fill(0), this.noGainFps[0] = null === this.noGain ? 0 : this.noGain.fps, this.keptFps = new Array(qE).fill(0), this.lenientUpFps = new Array(qE).fill(0), this.lenientUpAtMs = new Array(qE).fill(0), this.upFailures = new Array(qE).fill(0), this.upUntilMs = new Array(qE).fill(0), this.probeFailures = new Array(qE).fill(0), this.probeUntilMs = new Array(qE).fill(0), null !== lE && lE.step >= 0 && lE.step < qE && (this.upUntilMs[lE.step] = lE.untilMs)
+      }
+      currentStep() {
+        return this.step
+      }
+      lastTarget() {
+        return this.lastTargetFps
+      }
+      frame(EE, mE, XE) {
+        let uE = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        if (this.refresh.frame(EE, XE && !uE), !XE) return void this.leave(EE);
+        const OE = EE - this.lastFrameMs,
+          pE = this.resizeStall(EE);
+        if (OE > 2e3 && !pE && this.leave(this.lastFrameMs), !this.wasMeasuring) return this.wasMeasuring = !0, this.lastFrameMs = EE, this.quietUntilMs = Math.max(this.quietUntilMs, EE + RE), this.graceUntilMs = EE + RE, this.windowStartMs = -1, void(this.slowStartMs = -1);
+        OE > 500 && (this.hitch(EE), pE && (this.slowStartMs = -1)), this.lastFrameMs = EE, EE >= this.quietUntilMs && this.countWindow(EE, mE, uE) || mE && EE >= this.graceUntilMs && this.countSlow(EE, uE)
+      }
+      countWindow(EE, mE, XE) {
+        if (this.windowStartMs < 0) return !!mE && (this.windowStartMs = EE, this.lastDrawnMs = EE, this.windowIntervals = 0, this.windowHeld = 0, this.windowMaxIntervalMs = 0, this.windowMasked = XE, !1);
+        if (this.windowMasked ||= XE, !mE) return this.windowHeld++, !1;
+        this.windowIntervals++, this.windowMaxIntervalMs = Math.max(this.windowMaxIntervalMs, EE - this.lastDrawnMs), this.lastDrawnMs = EE;
+        const uE = EE - this.windowStartMs;
+        if (uE < iE) return !1;
+        const OE = this.windowIntervals,
+          pE = 1e3 * OE / uE,
+          lE = this.windowHeld,
+          UE = this.windowMaxIntervalMs,
+          DE = this.windowMasked;
+        if (this.windowStartMs = -1, OE < BE) return !1;
+        this.slowStartMs = -1;
+        const qE = this.targetFps();
+        return this.decide(pE, 1, {
+          fast: pE >= qE * PE.cleanShare,
+          dropping: pE < qE * PE.dropShare,
+          masked: DE,
+          longFrame: UE > PE.cleanMaxIntervalMs,
+          paced: lE > PE.maxHeldFrames && pE < .999 * qE
+        }, EE), !0
+      }
+      targetFps() {
+        return this.lastTargetFps = Math.min(this.maxFps, this.refresh.hz()), this.lastTargetFps
+      }
+      countSlow(EE, mE) {
+        if (this.slowStartMs < 0) return this.slowStartMs = EE, this.slowIntervals = 0, void(this.slowMasked = mE);
+        this.slowMasked ||= mE, this.slowIntervals++;
+        const XE = EE - this.slowStartMs;
+        if (XE < 1e4) return;
+        const uE = 1e3 * this.slowIntervals / XE,
+          OE = this.slowMasked;
+        this.slowStartMs = -1, this.countSlow(EE, mE), uE < fE && (this.windowStartMs = -1, this.decide(uE, KE, {
+          fast: !1,
+          dropping: !0,
+          masked: OE,
+          longFrame: !1,
+          paced: !1
+        }, EE))
+      }
+      resizeStall(EE) {
+        return this.lastFrameMs - this.resizedMs <= sE && EE - this.lastFrameMs <= 15e3
+      }
+      paused(EE) {
+        this.refresh.frame(EE, !1), EE - this.lastFrameMs > 2e3 && (this.quietUntilMs = Math.max(this.quietUntilMs, EE + RE), this.graceUntilMs = EE + RE), this.lastFrameMs = EE, this.slowStartMs = -1, this.hitch(EE)
+      }
+      resized(EE) {
+        this.resizedMs = EE, this.hitch(EE)
+      }
+      hidden() {
+        this.leave(this.lastFrameMs)
+      }
+      leave(EE) {
+        this.wasMeasuring && (this.wasMeasuring = !1, this.left(EE))
+      }
+      hitch(EE) {
+        this.windowStartMs = -1, this.quietUntilMs = Math.max(this.quietUntilMs, EE + sE)
+      }
+      left(EE) {
+        this.windowStartMs = -1, this.slowStartMs = -1, this.cleanRun = 0, this.probeQuiet = 0, this.resetDropRun();
+        const mE = this.phase;
+        "watch" !== mE.kind && (this.phase = {
+          kind: "watch"
+        }, "down" === mE.kind && (this.downUntilMs[mE.from] = EE + gE, this.noGainFps[mE.from] = 0, 0 === mE.from && null !== this.noGain && (this.noGain = {
+          ...this.noGain,
+          untilMs: Math.min(this.noGain.untilMs, EE + gE)
+        })), this.setStep(mE.from, 0, EE, "left"), "up" === mE.kind && (this.climbed = mE.fromClimbed))
+      }
+      decide(EE, mE, XE, uE) {
+        const {
+          dropping: OE,
+          masked: pE
+        } = XE;
+        128 === this.windows.length && this.windows.shift(), this.windows.push({
+          atMs: uE,
+          step: this.step,
+          fps: Math.round(10 * EE) / 10,
+          windows: mE,
+          masked: pE,
+          dropping: OE
+        });
+        const lE = this.phase;
+        switch (lE.kind) {
+          case "watch": {
+            pE || 1 !== mE || (this.baseFps[this.baseNext] = EE, this.baseNext = (this.baseNext + 1) % this.baseFps.length, this.baseCount = Math.min(this.baseCount + 1, this.baseFps.length));
+            const lE = !OE && this.keptAfterDip(this.step) && EE >= this.keptFps[this.step] * JE.recoverGain;
+            return void this.watch(EE, mE, SE(XE, lE, !1), OE, pE, uE)
           }
+          case "down": {
+            if (lE.judged += mE, lE.fpsSum += EE * mE, lE.minFps = Math.min(lE.minFps, EE), pE || (lE.clean += mE, lE.cleanFpsSum += EE * mE, lE.cleanMinFps = Math.min(lE.cleanMinFps, EE)), lE.judged < oE.judgeWindows) return;
+            const XE = lE.clean > 0 ? lE.cleanFpsSum / lE.clean : lE.fpsSum / lE.judged;
+            if (XE >= lE.fromFps * oE.keepGain) {
+              const EE = lE.clean > 0 ? lE.cleanMinFps : lE.minFps;
+              this.keepDown(lE.from, lE.fromFps, XE, Math.min(EE, lE.fromFps * oE.keepGain), uE)
+            } else this.noGainFrom(lE, XE, uE);
+            return
+          }
+          case "up": {
+            const mE = this.keptAfterDip(lE.from),
+              UE = SE(XE, mE && !OE, !0);
+            if ("hold" === UE && (lE.maskedHolds += pE ? 1 : 0, ++lE.holds <= JE.trialHoldWindows)) return;
+            if ("rise" !== UE) return pE || "hold" === UE && lE.maskedHolds > 0 ? this.spoilTrial(lE, EE, uE) : this.failTrialOf(lE, EE, uE), void(this.climbed = lE.fromClimbed);
+            if (lE.fpsSum += EE, pE || (lE.cleanJudged++, lE.cleanFpsSum += EE), ++lE.judged >= JE.trialWindows) {
+              const XE = lE.cleanJudged > 0,
+                OE = XE ? lE.cleanFpsSum / lE.cleanJudged : lE.fpsSum / lE.judged;
+              if (mE && !this.probeBarMet(OE, lE.baseFps)) return XE ? this.failTrialOf(lE, EE, uE) : this.spoilTrial(lE, EE, uE), void(this.climbed = lE.fromClimbed);
+              this.watchAt(this.step), this.climbed = {
+                from: lE.from,
+                heldWindows: 0,
+                below: lE.fromClimbed
+              }, this.lenientUpFps[this.step] = mE ? lE.fpsSum / lE.judged : 0, this.lenientUpAtMs[this.step] = uE, this.record(uE, EE, "up_kept")
+            }
+            return
+          }
+        }
+      }
+      watch(EE, mE, XE, uE, OE, pE) {
+        const lE = this.climbed;
+        null !== lE && !uE && !OE && ++lE.heldWindows >= JE.heldWindows && (this.climbed = null, this.record(pE, EE, "held"), this.hooks.held(this.step)), uE ? (this.dropRun += mE, this.dropRunFpsSum += EE * mE, this.dropRunMasked ||= OE, OE || (this.dropRunClean += mE, this.dropRunCleanFpsSum += EE * mE)) : this.resetDropRun(), "hold" !== XE && (this.cleanRun = "rise" === XE ? this.cleanRun + 1 : 0), uE ? this.probeQuiet = 0 : OE || this.probeQuiet++;
+        const UE = null !== this.climbed ? JE : oE;
+        if (this.dropRun >= (this.dropRunMasked ? UE.maskedWindows : UE.dropWindows)) {
+          const mE = this.dropRunClean > 0 ? this.dropRunCleanFpsSum / this.dropRunClean : this.dropRunFpsSum / this.dropRun,
+            XE = this.dropRunClean >= oE.dropWindows && mE < this.noGainFps[this.step] * TE.heavierShare;
+          this.resetDropRun();
+          const uE = this.climbed;
+          return void(null !== uE ? (this.failUp(this.step, uE.from, EE, pE), this.climbed = uE.below) : this.step < this.lowest && (XE || this.waitOver(pE)) && (this.climbing = !1, this.phase = {
+            kind: "down",
+            from: this.step,
+            fromFps: mE,
+            early: !this.waitOver(pE),
+            judged: 0,
+            fpsSum: 0,
+            minFps: 1 / 0,
+            clean: 0,
+            cleanFpsSum: 0,
+            cleanMinFps: 1 / 0
+          }, this.setStep(this.step + 1, mE, pE, "down")))
+        }
+        const DE = this.step - 1;
+        DE < 0 || pE < this.upUntilMs[DE] || (this.cleanRun >= (this.climbing ? JE.climbWindows : JE.cleanWindows) ? this.tryUp(EE, pE, "up") : this.probeShare > 0 && this.keptAfterDip(this.step) && this.probeQuiet >= yE.windows && this.baseCount > 0 && pE >= this.probeUntilMs[DE] && this.tryUp(EE, pE, "probe"))
+      }
+      tryUp(EE, mE, XE) {
+        const uE = this.probeShare > 0 ? this.baseMedian() : 0;
+        this.phase = {
+          kind: "up",
+          from: this.step,
+          judged: 0,
+          fpsSum: 0,
+          holds: 0,
+          maskedHolds: 0,
+          fromClimbed: this.climbed,
+          baseFps: uE,
+          probe: "probe" === XE,
+          cleanJudged: 0,
+          cleanFpsSum: 0
+        }, this.setStep(this.step - 1, EE, mE, XE)
+      }
+      probeBarMet(EE, mE) {
+        return 0 === this.probeShare || 0 === mE || EE >= Math.min(mE, this.lastTargetFps) * this.probeShare
+      }
+      baseMedian() {
+        const EE = Array.from(this.baseFps.subarray(0, this.baseCount)).sort(((EE, mE) => EE - mE)),
+          mE = EE.length >> 1;
+        return 0 === EE.length ? 0 : EE.length % 2 === 1 ? EE[mE] : (EE[mE - 1] + EE[mE]) / 2
+      }
+      waitOver(EE) {
+        return !(0 === this.step && null !== this.noGain && EE < this.noGain.untilMs) && EE >= this.downUntilMs[this.step]
+      }
+      keptAfterDip(EE) {
+        return this.keptFps[EE] > 0
+      }
+      keepDown(EE, mE, XE, uE, OE) {
+        this.watchAt(this.step), this.keptFps[this.step] = uE;
+        const pE = this.lenientUpFps[EE];
+        pE > 0 && OE - this.lenientUpAtMs[EE] < JE.lenientFailMs && mE * JE.recoverGain >= pE && this.failTrial(EE, OE), this.downBackoffMs[EE] = 0, this.noGainFps[EE] = 0, this.record(OE, XE, "down_kept"), 0 === EE && null !== this.noGain && (this.noGain = null, this.hooks.noGain(null)), this.hooks.II(this.step)
+      }
+      noGainFrom(EE, mE, XE) {
+        var uE, OE;
+        let {
+          from: pE,
+          fromFps: lE,
+          early: UE
+        } = EE;
+        const DE = 0 === pE && this.storesNoGain,
+          qE = DE ? null !== (uE = null === (OE = this.noGain) || void 0 === OE ? void 0 : OE.backoffMs) && void 0 !== uE ? uE : 0 : this.downBackoffMs[pE],
+          CE = 0 === qE ? gE : UE ? qE : Math.min(2 * qE, WE),
+          IE = Math.max(lE, mE);
+        this.downBackoffMs[pE] = CE, this.downUntilMs[pE] = XE + CE, this.noGainFps[pE] = IE, DE && (this.noGain = {
+          untilMs: XE + CE,
+          backoffMs: CE,
+          fps: IE
+        }, this.hooks.noGain(this.noGain)), this.watchAt(pE), this.setStep(pE, mE, XE, "no_gain")
+      }
+      spoilTrial(EE, mE, XE) {
+        EE.probe && (this.probeUntilMs[this.step] = XE + JE.failWaitsMs[0]), this.watchAt(EE.from), this.setStep(EE.from, mE, XE, "spoiled")
+      }
+      failTrialOf(EE, mE, XE) {
+        if (!EE.probe) return void this.failUp(this.step, EE.from, mE, XE);
+        const uE = JE.failWaitsMs;
+        this.climbing = !1, this.lenientUpFps[this.step] = 0, this.probeUntilMs[this.step] = XE + uE[Math.min(++this.probeFailures[this.step], uE.length) - 1], this.watchAt(EE.from), this.setStep(EE.from, mE, XE, "up_failed")
+      }
+      failUp(EE, mE, XE, uE) {
+        this.failTrial(EE, uE), this.watchAt(mE), this.setStep(mE, XE, uE, "up_failed")
+      }
+      failTrial(EE, mE) {
+        this.climbing = !1, this.lenientUpFps[EE] = 0;
+        const XE = JE.failWaitsMs;
+        this.upUntilMs[EE] = mE + XE[Math.min(++this.upFailures[EE], XE.length) - 1], this.hooks.upFailed(EE)
+      }
+      watchAt(EE) {
+        this.phase = {
+          kind: "watch"
+        }, this.climbed = EE === this.step ? this.climbed : null, this.cleanRun = 0, this.probeQuiet = 0, this.resetDropRun()
+      }
+      resetDropRun() {
+        this.dropRun = 0, this.dropRunFpsSum = 0, this.dropRunMasked = !1, this.dropRunClean = 0, this.dropRunCleanFpsSum = 0
+      }
+      setStep(EE, mE, XE, uE) {
+        const OE = EE !== this.step;
+        OE && (this.climbed = null, this.baseCount = 0, this.baseNext = 0), this.step = EE, this.record(XE, mE, uE), OE && (this.slowStartMs = -1, this.resized(XE), this.hooks.changed(EE, this.log[this.log.length - 1]))
+      }
+      record(EE, mE, XE) {
+        64 === this.log.length && this.log.shift(), this.log.push({
+          atMs: EE,
+          step: this.step,
+          fps: Math.round(10 * mE) / 10,
+          targetFps: Math.round(10 * this.lastTargetFps) / 10,
+          why: XE
         })
       }
-      loadSound(ee, Pe) {
-        const Ne = ee[Pe];
-        if (Ne) return Ne;
-        const qe = this.makeSound(ee, Pe);
-        for (const Ye of null !== (ye = (0, Me.n)(Pe)) && void 0 !== ye ? ye : []) {
-          var ye;
-          ee[Ye] || this.makeSound(ee, Ye)
+    }
+    var NE = XE(1001),
+      FE = XE(890);
+    const wE = ["target", "chosen", "stopped"];
+    const GE = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
+
+    function vE(EE) {
+      var mE;
+      const XE = Math.floor(EE + 1e-6),
+        uE = null !== (mE = GE[XE]) && void 0 !== mE ? mE : "many";
+      return EE - XE < .001 ? uE : `${uE} plus`
+    }
+
+    function nE(EE) {
+      let {
+        fps: mE,
+        targetFps: XE
+      } = EE;
+      if (null === mE || null === XE || XE <= 0) return "fps unread";
+      const {
+        cleanShare: uE,
+        dropShare: OE
+      } = qE.b.target;
+      return mE >= XE * uE ? "fps at target" : mE < XE * OE ? "fps dropping" : "fps near target"
+    }
+
+    function VE(EE) {
+      let {
+        dpr: mE,
+        displayScale: XE
+      } = EE;
+      return null === XE ? "display scale none" : Math.abs(mE - XE) < .001 ? "display scale same" : "display scale zoomed"
+    }
+
+    function YE() {
+      var EE, mE;
+      if ("undefined" === typeof document) return !1;
+      const XE = document;
+      return null !== (null !== (EE = null !== (mE = XE.fullscreenElement) && void 0 !== mE ? mE : XE.webkitFullscreenElement) && void 0 !== EE ? EE : null) || "function" === typeof window.matchMedia && window.matchMedia("(display-mode: fullscreen)").matches
+    }
+    const kE = new class {
+      constructor() {
+        this.sent = new Set, this.governorSent = 0
+      }
+      take(EE) {
+        const mE = !wE.includes(EE);
+        return !(this.sent.has(EE) || mE && this.governorSent >= 3) && (this.sent.add(EE), mE && this.governorSent++, !0)
+      }
+    };
+    var rE = XE(38740),
+      ZE = XE(3107),
+      dE = XE(6136),
+      aE = XE(6932);
+    const tE = "autoGraphics",
+      Em = "autoGraphicsProbe",
+      mm = 6048e5,
+      Xm = "startScale";
+
+    function um() {
+      return (0, DE.I)(OE.e.get("clientEscMenuOptions").pixelScale) * (0, DE.E)()
+    }
+
+    function Om() {
+      return (0, IE.c)() || (0, ME.j)()
+    }
+
+    function pm() {
+      const EE = um(),
+        mE = (0, DE.p)(EE);
+      return Om() ? function(EE, mE) {
+        const XE = bm(EE, mE) + 1;
+        return EE.slice(XE < EE.length ? XE : 0)
+      }(mE, EE) : (0, cE.i)() && !(0, LE.i)() ? (0, cE.h)(mE, EE) : null === (0, IE.h)() ? mE : mE.slice(bm(mE, EE))
+    }
+    let lm = null;
+
+    function Um() {
+      if (null === lm) {
+        const EE = new URLSearchParams(window.location.search).get("stepProbe"),
+          {
+            keepShare: mE,
+            weakKeepShare: XE
+          } = qE.b.probe;
+        if (null === EE) lm = {
+          share: (0, CE.e)() ? XE : 0,
+          byUrl: !1
+        };
+        else {
+          const uE = Number(EE),
+            OE = 1 === uE ? (0, ZE.f)() ? XE : mE : uE > .5 && uE < 1 ? uE : 0;
+          0 !== uE && 0 === OE && console.warn(`?stepProbe=${EE} is not 0, 1 or a share over 0.5 and under 1: the probe is off`), lm = {
+            share: OE,
+            byUrl: OE > 0
+          }
         }
-        return qe
       }
-      makeSound(ee, Pe) {
-        (0, Ve.b)(Pe);
-        const Ne = new We(Pe, he.d.get("soundVolume"));
-        return ee[Pe] = Ne, Ne
+      return lm
+    }
+
+    function Dm() {
+      return Um().share
+    }
+
+    function qm() {
+      return Um().byUrl ? Em : tE
+    }
+
+    function Cm() {
+      const EE = eE.f.getItem(qm());
+      return "object" !== typeof EE || null === EE || "string" !== typeof EE.gpu ? null : EE
+    }
+
+    function Im(EE) {
+      return {
+        untilEpochMs: Date.now() + (EE.untilMs - performance.now()),
+        backoffMs: EE.backoffMs,
+        fps: EE.fps
       }
-      freeSoundsAfterGame() {
-        (0, Fe.d)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+    }
+
+    function cm(EE) {
+      return void 0 === EE || "number" !== typeof EE.fps ? null : {
+        untilMs: performance.now() + (EE.untilEpochMs - Date.now()),
+        backoffMs: EE.backoffMs,
+        fps: EE.fps
       }
-      freeSounds() {
-        for (const ee of [this.stereoSounds, this.spatialSounds])
-          for (const [Pe, Ne] of Object.entries(ee)) !He.b.has((0, Me.i)(Pe)) && Ne.loaded() && (Ne.unloadOnceIdle(), delete ee[Pe])
+    }
+    let Lm = null;
+
+    function Mm() {
+      if (null === Lm) {
+        const EE = new URLSearchParams(window.location.search).get("msaa");
+        Lm = OE.e.get("clientEscMenuOptions").antiAliasing && ("0" === EE || "1" !== EE && (!(0, UE.e)("antiAliasing") && (0, ZE.f)() || !(0, UE.e)("antiAliasing") && (0, ME.j)()))
       }
+      return Lm
+    }
+
+    function em(EE) {
+      const mE = "number" === typeof EE ? Date.now() - EE : -1;
+      return mE >= 0 && mE < mm
+    }
+    let Am = null;
+
+    function Pm() {
+      return Am ??= (0, pE.getDeviceDefaultPixelScale)(), om(Am)
+    }
+
+    function om(EE) {
+      const mE = OE.e.get("clientEscMenuOptions");
+      return mE.pixelSmoothing && !(0, UE.e)("pixelScale") && mE.pixelScale === EE
+    }
+    let Jm = null,
+      Tm = 0;
+
+    function ym() {
+      if (null === Jm || Tm !== um()) {
+        var EE;
+        Tm = um();
+        const mE = Number(null !== (EE = new URLSearchParams(window.location.search).get(Xm)) && void 0 !== EE ? EE : ""),
+          XE = pm();
+        if (mE > 0 && mE <= 1) Jm = (0, DE.z)(XE, XE[0] / mE);
+        else {
+          const EE = Cm(),
+            mE = bm(XE, um()),
+            uE = !(0, ZE.l)() && em(null === EE || void 0 === EE ? void 0 : EE.heldAt) && (null === EE || void 0 === EE ? void 0 : EE.heldTarget) === um() ? null === EE || void 0 === EE ? void 0 : EE.heldN : void 0;
+          Jm = "number" === typeof uE ? Math.min(mE, (0, DE.z)(XE, uE)) : mE
+        }
+      }
+      return Jm
+    }
+
+    function bm(EE, mE) {
+      return (0, DE.z)(EE, (0, DE.C)(mE))
+    }
+
+    function Hm(EE, mE, XE) {
+      const uE = EE.length - 1;
+      if (!(0, pE.isMobile)()) return (0, LE.i)() ? uE : Math.max(XE, (0, DE.n)(EE, mE));
+      const OE = (0, DE.z)(EE, (0, DE.C)(mE));
+      return Dm() > 0 && ((0, ZE.f)() || (0, CE.e)()) ? uE : Math.min(uE, Math.max(XE, OE + qE.b.pixels.mobileRungsBelowStart))
+    }
+
+    function hm(EE, mE) {
+      var XE;
+      const uE = mE.indexOf(null !== (XE = EE.failedUpN) && void 0 !== XE ? XE : -1);
+      return uE >= 0 && em(EE.failedUpAt) ? {
+        step: uE,
+        untilMs: performance.now() + qE.b.stepUp.failWaitsMs[0]
+      } : null
+    }
+    let jm = null,
+      zm = !1,
+      Qm = "";
+    const Sm = new Set;
+
+    function im() {
+      for (const EE of Sm) EE()
+    }
+
+    function sm() {
+      return zm ? null : (Ym(), null === jm ? (null !== Am || null !== (0, pE.peekGpuVendor)() ? Pm() : om(1)) ? ym() : null : Pm() ? jm.currentStep() : null)
+    }
+
+    function Rm() {
+      const EE = sm();
+      if (null === EE) return null;
+      const mE = pm(),
+        XE = mE[Math.min(EE, mE.length - 1)];
+      return XE === Bm() ? null : XE
+    }
+
+    function Bm() {
+      return (0, DE.v)(OE.e.get("clientEscMenuOptions").pixelScale, (0, DE.E)())
+    }
+
+    function fm() {
+      if (!Om()) return Bm();
+      const EE = pm();
+      return EE[bm(EE, um())]
+    }
+
+    function Km() {
+      const EE = null === jm ? null : Rm();
+      return null !== EE && EE !== fm()
+    }
+
+    function gm() {
+      const EE = null === jm ? null : Rm();
+      return null !== EE && EE > fm()
+    }
+
+    function Wm() {
+      im(), Zm("chosen", rm())
+    }
+
+    function xm(EE) {
+      return Sm.add(EE), () => {
+        Sm.delete(EE)
+      }
+    }
+
+    function Nm(EE, mE, XE) {
+      var OE;
+      if (null !== jm || zm || (0, ZE.l)()) return;
+      const pE = (0, rE.d)(EE, mE, XE);
+      null !== pE && ((0, ZE.n)(pE.vendor), (0, ME.o)(), "" !== pE.renderer && (0, uE.A)(pE.vendor, pE.renderer)), Qm = `${EE}:${(null===pE||void 0===pE?void 0:pE.renderer)||(null===pE||void 0===pE?void 0:pE.vendor)||""}`, (null === (OE = Cm()) || void 0 === OE ? void 0 : OE.gpu) !== Qm && (eE.f.setItem(qm(), {
+        gpu: Qm
+      }), Jm = null), Vm(), km.start(), document.addEventListener("visibilitychange", (() => {
+        if (document.hidden) try {
+          var EE;
+          null === (EE = jm) || void 0 === EE || EE.hidden()
+        } catch (mE) {
+          OX(), console.error("The quality steps stopped", mE)
+        }
+      }))
+    }
+    let Fm = 0,
+      wm = !0,
+      Gm = !0;
+
+    function nm(EE) {
+      Gm && dm(EE)
+    }
+
+    function Vm() {
+      var EE;
+      const mE = null !== (EE = Cm()) && void 0 !== EE ? EE : {
+          gpu: Qm
+        },
+        XE = pm();
+      Fm = um();
+      const uE = ym();
+      wm = XE[0] === (0, DE.p)(Fm)[0] && null === (0, IE.h)(), Gm = !(0, ME.j)(), jm = new xE({
+          changed: (EE, mE) => {
+            im(), Zm(mE.why, {
+              fps: "left" === mE.why ? null : mE.fps,
+              targetFps: mE.targetFps
+            })
+          },
+          II: () => {
+            nm({
+              heldN: void 0
+            })
+          },
+          held: EE => {
+            var mE;
+            const XE = pm()[EE],
+              uE = {
+                heldN: XE,
+                heldAt: Date.now(),
+                heldTarget: um()
+              };
+            (null === (mE = Cm()) || void 0 === mE ? void 0 : mE.failedUpN) === XE && (uE.failedUpN = void 0), nm(uE)
+          },
+          upFailed: EE => {
+            nm({
+              failedUpN: pm()[EE],
+              failedUpAt: Date.now()
+            })
+          },
+          noGain: EE => {
+            dm({
+              noGain: null === EE ? void 0 : Im(EE)
+            })
+          }
+        }, {
+          lowest: Hm(XE, Fm, uE),
+          startStep: uE,
+          noGain: wm ? cm(mE.noGain) : null,
+          storesNoGain: wm,
+          upWait: hm(mE, XE),
+          probeShare: Dm(),
+          fpsCap: (0, IE.h)()
+        }),
+        function(EE) {
+          const mE = {
+            get step() {
+              return EE.currentStep()
+            },
+            get n() {
+              var EE;
+              return null !== (EE = Rm()) && void 0 !== EE ? EE : Bm()
+            },
+            get scale() {
+              var EE;
+              return (0, DE.p)(um())[0] / (null !== (EE = Rm()) && void 0 !== EE ? EE : Bm())
+            },
+            get msaaOff() {
+              return Mm()
+            },
+            get probeShare() {
+              return Dm()
+            },
+            log: EE.log,
+            windows: EE.windows
+          };
+          Object.defineProperty(window, "__qualitySteps", {
+            value: mE,
+            configurable: !0
+          })
+        }(jm), im()
+    }
+
+    function Ym() {
+      if (null !== jm && um() !== Fm) {
+        const EE = rm();
+        Jm = null, Vm(), Zm("target", EE)
+      }
+    }
+    const km = new class {
+      constructor(EE, mE) {
+        this.send = EE, this.read = mE, this.last = null
+      }
+      start() {
+        this.guarded((() => {
+          this.last = this.read()
+        }))
+      }
+      lastAuto() {
+        return null === this.last ? null : this.last.auto
+      }
+      note(EE, mE) {
+        const XE = this.last;
+        null !== XE && this.guarded((() => {
+          const uE = this.read();
+          if (uE.n !== XE.n || uE.target !== XE.target) {
+            const OE = "target" === EE && uE.pixelScale !== XE.pixelScale ? "chosen" : EE;
+            this.send({
+              fromN: XE.n,
+              toN: uE.n,
+              fromTarget: XE.target,
+              toTarget: uE.target,
+              pixelScale: uE.pixelScale,
+              why: OE,
+              ...mE
+            })
+          }
+          this.last = uE
+        }))
+      }
+      guarded(EE) {
+        try {
+          EE()
+        } catch (mE) {
+          console.warn("[bloxd-wasm-client] the CORE-pixelNChange line failed", mE)
+        }
+      }
+    }((function(EE) {
+      try {
+        if (!kE.take(EE.why)) return;
+        const mE = function(EE) {
+            var mE;
+            return {
+              ...EE,
+              dpr: (0, DE.m)(),
+              displayScale: null !== (mE = (0, NE.e)()) && void 0 !== mE ? mE : null,
+              fullscreen: YE(),
+              iframe: (0, FE.i)(),
+              pageMs: performance.now()
+            }
+          }(EE),
+          uE = function(EE) {
+            const {
+              fromN: mE,
+              toN: XE,
+              why: uE,
+              fullscreen: OE,
+              iframe: pE
+            } = EE;
+            return [`pixel n ${vE(mE)} to ${vE(XE)}`, uE, nE(EE), VE(EE), "fullscreen " + (OE ? "yes" : "no"), "iframe " + (pE ? "yes" : "no")].join(", ")
+          }(mE),
+          OE = function(EE) {
+            return {
+              why: EE.why,
+              fps: null === EE.fps ? "unread" : "read",
+              displayScale: null === EE.displayScale ? "none" : "measured",
+              fullscreen: String(EE.fullscreen),
+              iframe: String(EE.iframe)
+            }
+          }(mE),
+          pE = function(EE) {
+            const mE = {
+              fromN: EE.fromN,
+              toN: EE.toN,
+              fromTarget: EE.fromTarget,
+              toTarget: EE.toTarget,
+              pixelScale: EE.pixelScale,
+              dpr: EE.dpr,
+              pageMinutes: Math.round(EE.pageMs / 6e4 * 100) / 100
+            };
+            return null !== EE.fps && (mE.fps = EE.fps), null !== EE.targetFps && (mE.targetFps = EE.targetFps), null !== EE.displayScale && (mE.displayScale = EE.displayScale), mE
+          }(mE);
+        Promise.all([XE.e(104), XE.e(119), XE.e(296), XE.e(189), XE.e(162)]).then((() => XE(41354))).then((EE => {
+          let {
+            reportPixelNChange: XE
+          } = EE;
+          XE(mE.why, uE, OE, pE)
+        })).catch((EE => {
+          console.warn("[bloxd-wasm-client] CORE-pixelNChange not sent", EE)
+        }))
+      } catch (mE) {
+        console.warn("[bloxd-wasm-client] CORE-pixelNChange not built", mE)
+      }
+    }), (() => {
+      var EE;
+      const mE = (0, DE.I)(OE.e.get("clientEscMenuOptions").pixelScale);
+      return {
+        n: null !== (EE = Rm()) && void 0 !== EE ? EE : Bm(),
+        target: um(),
+        pixelScale: mE,
+        auto: Pm()
+      }
+    }));
+
+    function rm() {
+      var EE, mE, XE, uE, OE;
+      return {
+        fps: null !== (EE = null === (mE = jm) || void 0 === mE || null === (XE = mE.windows.at(-1)) || void 0 === XE ? void 0 : XE.fps) && void 0 !== EE ? EE : null,
+        targetFps: null !== (uE = null === (OE = jm) || void 0 === OE ? void 0 : OE.lastTarget()) && void 0 !== uE ? uE : null
+      }
+    }
+
+    function Zm(EE, mE) {
+      null !== jm && um() !== Fm || km.note(EE, mE)
+    }
+
+    function dm(EE) {
+      eE.f.setItem(qm(), {
+        ...Cm(),
+        ...EE,
+        gpu: Qm
+      })
+    }
+    let am = 0,
+      tm = 0,
+      EX = 0,
+      mX = !1;
+
+    function XX() {
+      am++
+    }
+
+    function uX(EE, mE, XE) {
+      let uE = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      if (Ym(), null === jm) return;
+      EE - EX >= 1e3 && (mX = am - tm > qE.b.sceneChange.meshesPerSecond, tm = am, EX = EE);
+      const OE = Pm(),
+        pE = km.lastAuto();
+      null !== pE && OE !== pE && Zm("chosen", rm()), aE.c.isHeld() || dE.b.isHeld() ? jm.paused(EE) : jm.frame(EE, mE, XE && !document.hidden && OE, mX || uE > 0 || (0, lE.v)())
+    }
+
+    function OX() {
+      if (zm) return;
+      zm = !0;
+      const EE = rm();
+      null !== jm && (jm = null, wm && dm({
+        noGain: void 0
+      }));
+      try {
+        im()
+      } catch (mE) {
+        console.error("The quality steps' resize to the player's n failed", mE)
+      }
+      Zm("stopped", EE)
+    }
+
+    function pX() {
+      var EE;
+      null === (EE = jm) || void 0 === EE || EE.resized(performance.now())
+    }
+  },
+  38740: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => pE
+    });
+    var uE = XE(129),
+      OE = XE(817);
+
+    function pE(EE, mE, XE) {
+      if ("webgpu" === EE) return XE ? ((0, uE.seedGpuVendor)(XE), {
+        vendor: XE,
+        renderer: ""
+      }) : null;
+      try {
+        const XE = function(EE, mE) {
+          if ("transferControlToOffscreen" in mE) return "webgl" === EE ? mE.getContext("webgl2") : mE.getContext("webgl");
+          return mE.getContext("webgl2")
+        }(EE, mE);
+        "webgl" === EE && XE && (0, OE.v)(XE);
+        const pE = null === XE || void 0 === XE ? void 0 : XE.getExtension("WEBGL_debug_renderer_info");
+        if (XE && pE) {
+          const EE = String(XE.getParameter(pE.UNMASKED_VENDOR_WEBGL)),
+            mE = String(XE.getParameter(pE.UNMASKED_RENDERER_WEBGL));
+          return (0, uE.seedGpuVendor)(EE), (0, OE.B)(EE, mE), {
+            vendor: EE,
+            renderer: mE
+          }
+        }
+        XE && (0, OE.B)(String(XE.getParameter(XE.VENDOR)), String(XE.getParameter(XE.RENDERER)))
+      } catch {}
+      return null
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

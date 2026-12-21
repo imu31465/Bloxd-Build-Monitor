@@ -1,816 +1,771 @@
 export const id = 186;
 export const ids = [186];
 export const modules = {
-  10095: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => He
+  10098: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      loadPageShaderPackCompiler: () => Mm
     });
-    var Me = Ne(1373),
-      qe = Ne.n(Me),
-      ye = Ne(64),
-      Ye = Ne(2775),
-      te = Ne(767),
-      le = Ne(2066),
-      se = Ne(10040),
-      Qe = Ne(1535),
-      xe = Ne(1834),
-      Re = Ne(2028),
-      Le = Ne(7976),
-      me = Ne(1974),
-      he = Ne(10104),
-      ue = Ne(1411);
-    const He = (0, ye.memo)((function(ee) {
-      var Pe;
-      let {
-        delegation: Ne,
-        compact: Me = !1
-      } = ee;
-      const {
-        t: He,
-        selectedLanguage: Xe
-      } = (0, Qe.D)(), [de, Ve] = (0, ye.useState)(!1), [Fe, Se] = (0, ye.useState)(null), {
-        delegationId: Ze,
-        game: je,
-        membershipName: Ke,
-        cores: ze,
-        lockedUntil: We,
-        unlocked: ke
-      } = Ne, De = null !== (Pe = null === je || void 0 === je ? void 0 : je.name) && void 0 !== Pe ? Pe : He("memberCores:unavailableGame"), Je = (0, Ye.r)(ze), ve = ke || Date.now() >= We, pe = ee => He("memberCores:lockedUntil", {
-        date: (0, he.c)(Xe.code, "memberCores:lockedUntil", ee)
-      }), Ae = async () => {
-        var ee;
-        if (await async function(ee, Pe, Ne) {
-            return !0 === await xe.NotificationProvider.showPromptPopup({
-              title: null === Pe ? "memberCores:endTitle" : "memberCores:endTitleInGame",
-              subtitle: "memberCores:endSubtitle",
-              textOpts: {
-                title: {
-                  membership: ee,
-                  game: Pe
-                },
-                subtitle: {
-                  cores: Ne
-                },
-                cancelText: {
-                  membership: ee
-                }
-              },
-              confirmText: "memberCores:end",
-              confirmTooltip: "",
-              cancelText: "memberCores:keep",
-              cancelTooltip: "",
-              tone: "destructive",
-              unlockPointerKey: "memberCoreEnd"
-            }).getResult()
-          }(Ke, null !== (ee = null === je || void 0 === je ? void 0 : je.name) && void 0 !== ee ? ee : null, Je)) {
-          Ve(!0), Se(null);
-          try {
-            const ee = await se.e.end(Ze);
-            "locked" === ee.outcome && Se(pe(ee.lockedUntil))
-          } catch (Pe) {
-            console.error("MemberCores: ending a delegation failed:", Pe), Se(He("memberCores:endFailed"))
-          } finally {
-            Ve(!1)
-          }
+    var uE = {};
+    XE.r(uE), XE.d(uE, {
+      VZ: () => OE,
+      WG: () => pE,
+      default: () => VE,
+      K8: () => lE,
+      W8: () => UE,
+      initSync: () => nE,
+      Nu: () => DE,
+      xG: () => qE,
+      Z2: () => CE,
+      J9: () => IE,
+      iN: () => cE,
+      i9: () => LE,
+      wG: () => ME,
+      G9: () => eE
+    });
+    class OE {
+      static __wrap(EE) {
+        const mE = Object.create(OE.prototype);
+        return mE.__wbg_ptr = EE, PE.register(mE, mE.__wbg_ptr, mE), mE
+      }
+      __destroy_into_raw() {
+        const EE = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, PE.unregister(this), EE
+      }
+      free() {
+        const EE = this.__destroy_into_raw();
+        wE.EsV9(EE, 0)
+      }
+      get E_() {
+        let EE, mE;
+        try {
+          const XE = wE.b0Rs(this.__wbg_ptr);
+          return EE = XE[0], mE = XE[1], HE(XE[0], XE[1])
+        } finally {
+          wE.wuAF(EE, mE, 1)
         }
-      };
-      return (0, ue.jsxs)("div", {
-        className: qe()("MemberCoreDelegation", {
-          MemberCoreDelegationCompact: Me
-        }),
-        children: [!Me && null !== je && (0, ue.jsx)(Re.LinkPreserveSearch, {
-          "aria-label": je.name,
-          to: (0, le.y)((0, te.y)(je.schematicId), null === je.urlId ? null : {
-            urlId: je.urlId,
-            name: je.name
-          }),
-          children: (0, ue.jsx)("div", {
-            className: "MemberCoreDelegationImage",
-            children: (0, ue.jsx)(Le.d, {
-              game: je
-            })
-          })
-        }), !Me && null === je && (0, ue.jsx)("div", {
-          className: "MemberCoreDelegationImage"
-        }), (0, ue.jsxs)("div", {
-          className: "MemberCoreDelegationText",
-          children: [(0, ue.jsx)("div", {
-            className: "MemberCoreDelegationName",
-            children: Ke
-          }), (0, ue.jsx)("div", {
-            className: "MemberCoreDelegationGameName",
-            children: De
-          }), (0, ue.jsx)("div", {
-            className: "MemberCoreDelegationStatus",
-            children: ve ? Je : `${Je} \xb7 ${pe(We)}`
-          }), null !== Fe && (0, ue.jsx)("div", {
-            className: "MemberCoreDelegationError",
-            children: Fe
-          })]
-        }), (0, ue.jsxs)("div", {
-          className: "MemberCoreDelegationActions",
-          children: [ve && (0, ue.jsx)(me.R, {
-            className: "MemberCoreDelegationButton",
-            loading: de,
-            padDestructive: !0,
-            onClick: () => {
-              Ae()
-            },
-            children: He("memberCores:end")
-          }), !1]
-        })]
-      })
-    }))
-  },
-  10077: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => te
-    });
-    var Me = Ne(1535),
-      qe = Ne(10081),
-      ye = Ne(1411);
-    const Ye = {
-      keepsUntil: "memberCores:cancelKeepsUntil",
-      endsNow: "memberCores:cancelEndsNow"
-    };
-
-    function te(ee) {
-      let {
-        management: Pe,
-        backsMemberships: Ne
-      } = ee;
-      const {
-        t: te
-      } = (0, Me.D)();
-      return (0, ye.jsx)(qe.c, {
-        management: Pe,
-        name: te("memberCores:planName"),
-        cancelSubtitleKeys: Ne ? Ye : void 0
-      })
-    }
-  },
-  10104: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => qe
-    });
-    var Me = Ne(1535);
-
-    function qe(ee, Pe, Ne) {
-      return (0, Me.g)(ee, Pe, function(ee) {
-        return 6e4 * Math.ceil(ee / 6e4)
-      }(Ne), {
-        month: "short",
-        day: "numeric"
-      })
-    }
-  },
-  10085: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => Le
-    });
-    var Me = Ne(1373),
-      qe = Ne.n(Me),
-      ye = Ne(64),
-      Ye = Ne(767),
-      te = Ne(2066),
-      le = Ne(1993),
-      se = Ne(2028),
-      Qe = Ne(7976),
-      xe = Ne(1411);
-    const Re = (0, ye.memo)((function(ee) {
-      let {
-        game: Pe,
-        analyticsValue: Ne,
-        onClick: Me
-      } = ee;
-      const {
-        schematicId: qe,
-        name: ye
-      } = Pe;
-      return (0, xe.jsx)("li", {
-        className: "MemberCoresGameTile",
-        children: (0, xe.jsxs)(se.LinkPreserveSearch, {
-          className: "MemberCoresGameTileLink",
-          to: (0, te.y)((0, Ye.y)(qe), Pe),
-          showPress: !0,
-          title: ye,
-          ...(0, le.getAnalyticsClickAttributes)({
-            id: "store.member_cores",
-            value: Ne
-          }),
-          onClick: Me,
-          children: [(0, xe.jsx)("span", {
-            className: "MemberCoresGameTileImage",
-            children: (0, xe.jsx)(Qe.d, {
-              game: Pe
-            })
-          }), (0, xe.jsx)("span", {
-            className: "MemberCoresGameTileName",
-            children: ye
-          })]
-        })
-      })
-    }));
-
-    function Le(ee) {
-      let {
-        games: Pe,
-        layout: Ne,
-        analyticsValue: Me,
-        onClick: ye
-      } = ee;
-      return (0, xe.jsx)("ul", {
-        className: qe()("MemberCoresGameTiles", {
-          MemberCoresGameTilesPage: "page" === Ne
-        }),
-        children: Pe.map((ee => (0, xe.jsx)(Re, {
-          game: ee,
-          analyticsValue: Me,
-          onClick: ye
-        }, ee.schematicId)))
-      })
-    }
-  },
-  10081: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => He
-    });
-    var Me = Ne(1373),
-      qe = Ne.n(Me),
-      ye = Ne(2742),
-      Ye = Ne(10064),
-      te = Ne(1535),
-      le = Ne(1834),
-      se = Ne(4169),
-      Qe = Ne(5013),
-      xe = Ne(1874),
-      Re = Ne(1974),
-      Le = Ne(3005),
-      me = Ne(1411);
-    const he = {
-        year: "numeric",
-        month: "short",
-        day: "numeric"
-      },
-      ue = {
-        keepsUntil: "store:cancelKeepsUntil",
-        endsNow: "store:cancelEndsNow"
-      };
-
-    function He(ee) {
-      var Pe;
-      let {
-        management: Ne,
-        name: Me,
-        cancelSubtitleKeys: He = ue,
-        className: Xe
-      } = ee;
-      const {
-        t: de,
-        selectedLanguage: Ve
-      } = (0, te.D)(), {
-        subscription: Fe,
-        loadFailed: Se,
-        busy: Ze,
-        errorKey: je,
-        change: Ke,
-        openManagePage: ze
-      } = Ne;
-      if (Se) return (0, me.jsx)("div", {
-        className: qe()("SubscriptionManage SmallTextBold SubscriptionManageError", Xe),
-        children: de("store:subscriptionLoadFailed")
-      });
-      if (null === Fe) return null;
-      const {
-        date: We,
-        info: ke,
-        actions: De,
-        pkg: Je,
-        storePage: ve
-      } = Fe, pe = We.renews ? "store:renewsOn" : "store:endsOn", Ae = (0, te.g)(Ve.code, pe, We.at, he), ne = null !== ke.billingIssueDetectedAt, Ue = null === ve ? null : de("store:manageInStore", {
-        store: Ye.k[ve.store]
-      }), we = null !== (Pe = null === ve || void 0 === ve ? void 0 : ve.url) && void 0 !== Pe ? Pe : null;
-      return (0, me.jsxs)("div", {
-        className: qe()("SubscriptionManage", Xe),
-        children: [(0, me.jsxs)("div", {
-          className: "SubscriptionManageStatus SmallTextBold",
-          children: [de(pe, {
-            date: Ae
-          }), We.renews && null !== Je && (0, ye.subscriptionsSold)() && (0, me.jsxs)(me.Fragment, {
-            children: [" \xb7 ", de("store:pricePerMonth", {
-              price: (0, Qe.g)(Je)
-            })]
-          })]
-        }), ne && (0, me.jsxs)("div", {
-          className: "SubscriptionManageWarning SmallTextBold",
-          children: [(0, me.jsx)(xe.b, {
-            name: "triangle-exclamation"
-          }), " ", de("store:paymentFailing", {
-            name: Me
-          })]
-        }), null !== Ue && null === we && (0, me.jsx)("div", {
-          className: "SubscriptionManageStatus SmallTextBold",
-          children: Ue
-        }), (0, me.jsxs)("div", {
-          className: "SubscriptionManageActions",
-          children: [null !== we && (0, me.jsx)(Re.i, {
-            onClick: () => {
-              (0, se.e)(we).catch((() => {}))
-            },
-            children: Ue
-          }), De.manage && (0, me.jsx)(Re.i, {
-            disabled: Ze,
-            onClick: () => {
-              ze()
-            },
-            children: de(ne ? "store:updatePayment" : "payments:manageSubscription")
-          }), De.resume && (0, me.jsx)(Re.e, {
-            loading: Ze,
-            onClick: () => {
-              Ke("resume")
-            },
-            children: de("store:resumeSubscription")
-          }), De.cancel && (0, me.jsx)(Le.d, {
-            className: "SubscriptionManageCancel",
-            disabled: Ze,
-            padDestructive: !0,
-            onClick: () => {
-              Ke("cancel", (() => async function(ee, Pe, Ne, Me) {
-                const qe = Date.now() >= ee.info.currentPeriodEnd;
-                return !0 === await le.NotificationProvider.showPromptPopup({
-                  title: "store:cancelSubscriptionTitle",
-                  subtitle: qe ? Me.endsNow : Me.keepsUntil,
-                  textOpts: {
-                    title: {
-                      name: Pe
-                    },
-                    subtitle: {
-                      name: Pe,
-                      date: Ne
-                    }
-                  },
-                  confirmText: "store:cancelSubscription",
-                  confirmTooltip: "",
-                  cancelText: "store:keepSubscription",
-                  cancelTooltip: "",
-                  tone: "destructive",
-                  unlockPointerKey: "subscriptionCancel"
-                }).getResult()
-              }(Fe, Me, (0, te.g)(Ve.code, He.keepsUntil, ke.currentPeriodEnd, he), He)))
-            },
-            children: de("store:cancelSubscription")
-          })]
-        }), null !== je && (0, me.jsx)("div", {
-          className: "SubscriptionManageError SmallTextBold",
-          children: de(je)
-        })]
-      })
-    }
-  },
-  10087: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => me,
-      f: () => He,
-      i: () => ue
-    });
-    var Me = Ne(64),
-      qe = Ne(2775),
-      ye = Ne(2742),
-      Ye = Ne(10040),
-      te = Ne(10047),
-      le = Ne(4720),
-      se = Ne(2006),
-      Qe = Ne(1464),
-      xe = Ne(2770);
-
-    function Re(ee, Pe) {
-      var Ne;
-      const Me = null !== (Ne = ee.settledGames) && void 0 !== Ne ? Ne : null;
-      if (null === Me) return null;
-      if (!Pe) return ee.gamesOnly ??= {
-        games: Me,
-        plans: []
-      }, ee.gamesOnly;
-      const qe = ee.settledPlans;
-      return void 0 === qe ? null : (ee.withPlans ??= {
-        games: Me,
-        plans: qe
-      }, ee.withPlans)
-    }
-    const Le = new class {
-      constructor(ee, Pe) {
-        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
-        this.fetchGames = ee, this.fetchPlans = Pe, this.now = Ne, this.current = null
       }
-      peek(ee) {
-        const Pe = this.fresh();
-        return null === Pe ? null : Re(Pe, ee)
+      get features() {
+        const EE = wE.hg9E(this.__wbg_ptr);
+        var mE = JE(EE[0], EE[1]);
+        return wE.wuAF(EE[0], 4 * EE[1], 4), mE
       }
-      async load(ee) {
-        var Pe;
-        const Ne = null !== (Pe = this.fresh()) && void 0 !== Pe ? Pe : this.start();
-        return ee && (Ne.plans ??= this.fetchPlans().then((ee => (Ne.settledPlans = ee, ee)))), await Promise.all([Ne.games, ee ? Ne.plans : null]), Re(Ne, ee)
+      get hooks() {
+        const EE = wE.n6y9(this.__wbg_ptr);
+        var mE = TE(EE[0], EE[1]).slice();
+        return wE.wuAF(EE[0], 1 * EE[1], 1), mE
       }
-      fresh() {
-        return null !== this.current && this.now() < this.current.staleAt ? this.current : null
-      }
-      start() {
-        const ee = {
-          staleAt: this.now() + xe.e,
-          games: this.fetchGames().then((Pe => {
-            let {
-              games: Ne
-            } = Pe;
-            return ee.settledGames = Ne, Ne
-          }), (Pe => (console.error("MemberCores: loading the games to spend MemberCores in failed:", Pe), ee.settledGames = null, ee.staleAt = this.now() + 6e4, null)))
-        };
-        return this.current = ee, ee
-      }
-    }((async () => await se.c.makeSocialApiRequest("/social/membercore-games", await Qe.userContextManager.getCurrentUserContext(), {}, {
-      retries: 1,
-      minTimeout: 3e3
-    })), (async () => (0, te.g)(await (0, le.k)(qe.x))));
-
-    function me() {
-      if (!(0, ye.memberCorePlansSold)()) return;
-      Le.load(!0);
-      const {
-        data: ee,
-        failed: Pe
-      } = Ye.e.getState();
-      null !== ee || Pe || Ye.e.refreshUnlessFetching()
-    }
-
-    function he(ee, Pe) {
-      const [Ne, qe] = (0, Me.useState)((() => ee ? Le.peek(Pe) : null));
-      return (0, Me.useEffect)((() => {
-        if (!ee) return;
-        let Ne = !1;
-        return Le.load(Pe).then((ee => {
-          Ne || qe(ee)
-        })), () => {
-          Ne = !0
+      mapValidationMessage(EE, mE, XE, uE, OE) {
+        let pE, lE;
+        try {
+          const qE = wE.sq4n(this.__wbg_ptr, EE, mE, XE, oE(uE), oE(OE));
+          var UE = qE[0],
+            DE = qE[1];
+          if (qE[3]) throw UE = 0, DE = 0, fE(qE[2]);
+          return pE = UE, lE = DE, HE(UE, DE)
+        } finally {
+          wE.wuAF(pE, lE, 1)
         }
-      }), [ee, Pe]), ee ? Ne : null
-    }
-
-    function ue() {
-      let ee = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      const Pe = (0, ye.useMemberCorePlansSold)(),
-        Ne = he(ee && Pe, !0);
-      return (0, Me.useMemo)((() => null === Ne ? null : function(ee, Pe) {
-        const [Ne] = Pe;
-        return 0 === ee.length || void 0 === Ne ? null : {
-          games: ee,
-          smallestPlan: Ne.pkg
+      }
+      get moduleCodes() {
+        const EE = wE.afbg(this.__wbg_ptr);
+        var mE = JE(EE[0], EE[1]);
+        return wE.wuAF(EE[0], 4 * EE[1], 4), mE
+      }
+      get m_() {
+        let EE, mE;
+        try {
+          const XE = wE.vWiy(this.__wbg_ptr);
+          return EE = XE[0], mE = XE[1], HE(XE[0], XE[1])
+        } finally {
+          wE.wuAF(EE, mE, 1)
         }
-      }(Ne.games, Ne.plans)), [Ne])
-    }
-
-    function He() {
-      var ee, Pe;
-      return null !== (ee = null === (Pe = he(!0, !1)) || void 0 === Pe ? void 0 : Pe.games) && void 0 !== ee ? ee : null
-    }
-  },
-  10040: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Qe,
-      f: () => Re,
-      h: () => xe
-    });
-    var Me = Ne(64),
-      qe = Ne(4628),
-      ye = Ne(2006),
-      Ye = Ne(2212),
-      te = Ne(1458),
-      le = Ne(1464);
-    class se extends qe.c {
-      constructor() {
-        super("MemberCore delegations", ((ee, Pe) => ye.c.makeSocialApiRequest("/social/membercores/mine", ee, {}, {
-          retries: Pe ? 0 : 1,
-          minTimeout: 3e3
-        })))
       }
-      refetchWhileShown() {
-        return this.watchAccount(), this.refreshOnPush(Ye.d, "memberships")
+      get reads() {
+        const EE = wE.FGfb(this.__wbg_ptr);
+        var mE = JE(EE[0], EE[1]);
+        return wE.wuAF(EE[0], 4 * EE[1], 4), mE
       }
-      async end(ee) {
-        const Pe = {
-            delegationId: ee
-          },
-          Ne = await this.send("/social/membercores/end", Pe);
-        return "ended" === Ne.outcome && this.refresh(), Ne
+      get validationModuleCodes() {
+        const EE = wE.L3Vu(this.__wbg_ptr);
+        var mE = JE(EE[0], EE[1]);
+        return wE.wuAF(EE[0], 4 * EE[1], 4), mE
       }
-      async endLockNow(ee) {
-        const Pe = {
-          delegationId: ee
-        };
-        await this.send("/social/membercores/end-lock-now", Pe), this.refresh()
+      get validationModuleKeys() {
+        const EE = wE.owGM(this.__wbg_ptr);
+        var mE = TE(EE[0], EE[1]).slice();
+        return wE.wuAF(EE[0], 1 * EE[1], 1), mE
       }
-      async send(ee, Pe) {
-        return await ye.c.makeSocialApiRequest(ee, await le.userContextManager.getCurrentUserContext(), Pe, {
-          retries: 0,
-          minTimeout: 3e3
-        })
+      get variantFlags() {
+        const EE = wE.QR4M(this.__wbg_ptr);
+        var mE, XE, uE = (mE = EE[0], XE = EE[1], mE >>>= 0, (null !== hE && 0 !== hE.byteLength || (hE = new Uint16Array(wE.memory.buffer)), hE).subarray(mE / 2, mE / 2 + XE)).slice();
+        return wE.wuAF(EE[0], 2 * EE[1], 2), uE
       }
-    }
-    const Qe = new se;
-
-    function xe() {
-      const {
-        userContext: ee
-      } = (0, te.d)();
-      (0, Me.useEffect)((() => Qe.refetchWhileShown()), []);
-      const Pe = (0, qe.i)(Qe, !0);
-      return Pe.accountId === ee.whamm ? Pe : {
-        ...Pe,
-        data: null
+      get p_() {
+        let EE, mE;
+        try {
+          const XE = wE.kWGs(this.__wbg_ptr);
+          return EE = XE[0], mE = XE[1], HE(XE[0], XE[1])
+        } finally {
+          wE.wuAF(EE, mE, 1)
+        }
       }
     }
 
-    function Re(ee, Pe) {
-      return null !== ee && 0 === ee.ownedCores && Pe.loaded && null === Pe.subscription
-    }
-  },
-  10047: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => te,
-      d: () => le,
-      g: () => ye,
-      h: () => Ye,
-      i: () => qe
-    });
-    var Me = Ne(2775);
-
-    function qe(ee, Pe) {
-      var Ne;
-      return null !== (Ne = ee.find((ee => ee.cores >= Pe))) && void 0 !== Ne ? Ne : null
-    }
-
-    function ye(ee) {
-      return ee.flatMap((ee => {
-        const Pe = (0, Me.t)(ee.productId);
-        return null === Pe ? (console.warn(`Billing: the MemberCores placement sells ${ee.productId}, which is no MemberCore plan`), []) : [{
-          cores: Pe,
-          pkg: ee
-        }]
-      })).sort(((ee, Pe) => ee.cores - Pe.cores))
-    }
-    const Ye = {
-      entitlementId: Me.p,
-      placementId: Me.x
-    };
-
-    function te(ee) {
-      return ee.flatMap((ee => {
-        const Pe = (0, Me.t)(ee);
-        return null === Pe ? (console.warn(`Billing: a MemberCore subscription can change to ${ee}, which is no MemberCore plan`), []) : [Pe]
-      }))
+    function pE(EE, mE, XE, uE, pE, lE, UE) {
+      const DE = BE(EE, wE.Q1JQ),
+        qE = GE,
+        CE = BE(mE, wE.Q1JQ),
+        IE = GE,
+        cE = BE(XE, wE.Q1JQ),
+        LE = GE,
+        ME = RE(uE, wE.Q1JQ),
+        eE = GE,
+        AE = BE(pE, wE.Q1JQ),
+        PE = GE,
+        oE = BE(lE, wE.Q1JQ),
+        JE = GE,
+        TE = BE(UE, wE.Q1JQ),
+        yE = GE,
+        bE = wE.sFxp(DE, qE, CE, IE, cE, LE, ME, eE, AE, PE, oE, JE, TE, yE);
+      if (bE[2]) throw fE(bE[1]);
+      return OE.__wrap(bE[0])
     }
 
-    function le(ee, Pe) {
-      return ee.filter((ee => Pe.includes(ee.cores)))
-    }
-  },
-  10064: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => xe,
-      f: () => Qe,
-      h: () => se,
-      k: () => te
-    });
-    var Me = Ne(4728),
-      qe = Ne(2763),
-      ye = Ne(1136),
-      Ye = Ne(4724);
-    const te = {
-      appStore: "App Store",
-      googlePlay: "Google Play",
-      discord: "Discord"
-    };
-
-    function le(ee, Pe) {
-      return null !== Pe && void 0 !== Pe ? Pe : Me.i[ee]
+    function lE() {
+      const EE = wE.PQWD();
+      var mE = JE(EE[0], EE[1]);
+      return wE.wuAF(EE[0], 4 * EE[1], 4), mE
     }
 
-    function se(ee, Pe) {
-      const Ne = Object.values(ee.subscriptions).find((ee => ee.store === Pe && !(0, Me.h)(ee.status)));
-      return void 0 === Ne ? null : le(Pe, Ne.managementUrl)
+    function UE() {
+      const EE = wE.Zxbn();
+      var mE = JE(EE[0], EE[1]);
+      return wE.wuAF(EE[0], 4 * EE[1], 4), mE
     }
 
-    function Qe(ee, Pe) {
-      let {
-        store: Ne,
-        managementUrl: ye
-      } = ee;
-      if (!(0, Me.g)(Ne)) return null;
-      return {
-        store: Ne,
-        url: Ne === Pe || !(0, qe.e)(Pe) ? le(Ne, ye) : null
-      }
+    function DE() {
+      wE.r1b7()
     }
-    async function xe() {
+
+    function qE(EE, mE, XE, uE, OE) {
+      let pE, lE;
       try {
-        return function(ee) {
-          const Pe = new Map;
-          for (const {
-              store: Ne,
-              status: qe,
-              autoRenewStatus: ye,
-              managementUrl: Ye
-            }
-            of Object.values(ee.subscriptions)) !(0, Me.g)(Ne) || (0, Me.h)(qe) || "willNotRenew" === ye || Pe.has(Ne) || Pe.set(Ne, le(Ne, Ye));
-          return Array.from(Pe, (ee => {
-            let [Pe, Ne] = ee;
-            return {
-              store: Pe,
-              managementUrl: Ne
-            }
-          }))
-        }(await (0, ye.m)((0, Ye.getBillingClient)().getCustomerInfo(), 5e3, "CustomerInfo got no answer in 5 s"))
-      } catch (ee) {
-        return console.error("Billing: loading CustomerInfo for the player's store subscriptions failed:", ee), null
+        const qE = BE(EE, wE.Q1JQ),
+          CE = GE,
+          IE = RE(mE, wE.Q1JQ),
+          cE = GE,
+          LE = BE(XE, wE.Q1JQ),
+          ME = GE,
+          eE = RE(uE, wE.Q1JQ),
+          AE = GE,
+          PE = function(EE, mE) {
+            const XE = mE(1 * EE.length, 1) >>> 0;
+            return QE().set(EE, XE / 1), GE = EE.length, XE
+          }(OE, wE.Q1JQ),
+          oE = GE,
+          JE = wE.HFH5(qE, CE, IE, cE, LE, ME, eE, AE, PE, oE);
+        var UE = JE[0],
+          DE = JE[1];
+        if (JE[3]) throw UE = 0, DE = 0, fE(JE[2]);
+        return pE = UE, lE = DE, HE(UE, DE)
+      } finally {
+        wE.wuAF(pE, lE, 1)
       }
     }
-  },
-  10070: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => ye
-    });
-    var Me = Ne(4728),
-      qe = Ne(141);
 
-    function ye(ee, Pe, Ne) {
-      const ye = (0, qe.e)(ee.entitlements, Pe);
-      return void 0 === ye || null === ye.expiresAt || (0, Me.f)(ye) <= Ne ? null : ye.willRenew && null === ye.billingIssueDetectedAt ? {
-        renews: !0,
-        at: Math.max(ye.expiresAt, Ne)
-      } : {
-        renews: !1,
-        at: (0, Me.f)(ye)
+    function CE() {
+      let EE, mE;
+      try {
+        const XE = wE.GK7v();
+        return EE = XE[0], mE = XE[1], HE(XE[0], XE[1])
+      } finally {
+        wE.wuAF(EE, mE, 1)
       }
     }
-  },
-  10058: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Se
-    });
-    var Me = Ne(64),
-      qe = Ne(4736),
-      ye = Ne(4728),
-      Ye = Ne(141),
-      te = Ne(2991),
-      le = Ne(1458),
-      se = Ne(2212),
-      Qe = Ne(846),
-      xe = Ne(1590),
-      Re = Ne(4169),
-      Le = Ne(2742),
-      me = Ne(4765),
-      he = Ne(4772),
-      ue = Ne(10064),
-      He = Ne(10070),
-      Xe = Ne(4720),
-      de = Ne(4724);
-    const Ve = {
-      cancel: !1,
-      resume: !1,
-      manage: !1,
-      changeTo: [],
-      changeAtRenewalTo: [],
-      cancelChangeAtRenewal: !1
-    };
 
-    function Fe() {
-      (0, te.h)({
-        titleKey: "payments:logInToManageSubscription"
-      })
+    function IE(EE) {
+      let mE, XE;
+      try {
+        const pE = wE.t8pp(EE);
+        var uE = pE[0],
+          OE = pE[1];
+        if (pE[3]) throw uE = 0, OE = 0, fE(pE[2]);
+        return mE = uE, XE = OE, HE(uE, OE)
+      } finally {
+        wE.wuAF(mE, XE, 1)
+      }
     }
 
-    function Se(ee, Pe) {
-      var Ne;
-      const {
-        userContext: te
-      } = (0, le.d)(), Se = (0, Le.usePurchasesAllowed)(), Ze = Pe && Se, je = null !== (Ne = null === ee || void 0 === ee ? void 0 : ee.placementId) && void 0 !== Ne ? Ne : null, [Ke, ze] = (0, Me.useState)(null), [We, ke] = (0, Me.useState)(!1), [De, Je] = (0, Me.useState)(!1), [ve, pe] = (0, Me.useState)(null), [Ae, ne] = (0, Me.useState)(0);
-      (0, Me.useEffect)((() => {
-        if (!Ze) return;
-        let ee = !1;
-        const Pe = () => {
-          Promise.all([(0, de.getBillingClient)().getSubscriptions(), null === je ? [] : (0, Xe.k)(je)]).then((Pe => {
-            let [Ne, Me] = Pe;
-            ee || (ze({
-              for: te,
-              answer: Ne,
-              packages: Me
-            }), ke(!1))
-          }), (Pe => {
-            console.error("Billing: loading the player's subscriptions failed:", Pe), ee || ke(!0)
-          }))
-        };
-        Pe();
-        const Ne = se.d.addRefetchListener("billing", Pe);
-        return () => {
-          ee = !0, Ne()
-        }
-      }), [Ze, te, je, Ae]);
-      const Ue = Ze && null !== ee && null !== Ke && Ke.for === te,
-        we = Ue ? function(ee, Pe, Ne, Me) {
-          var qe, te, le;
-          const {
-            customerInfo: se,
-            actions: Qe
-          } = ee, xe = (0, Ye.e)(se.entitlements, Pe), Re = (0, He.b)(se, Pe, Me);
-          if (void 0 === xe || null === Re) return null;
-          const me = Object.entries(se.subscriptions).find((ee => {
-            let [, Pe] = ee;
-            return Pe.productId === xe.productId && Pe.store === xe.store && !(0, ye.h)(Pe.status)
-          }));
-          if (void 0 === me) return null;
-          const [he, Xe] = me, de = (0, Le.getBillingStore)(), Fe = null !== (qe = Xe.pendingProductId) && void 0 !== qe ? qe : Xe.productId, Se = Xe.store === de && null !== (te = Ne.find((ee => ee.productId === Fe))) && void 0 !== te ? te : null;
-          return {
-            key: he,
-            info: Xe,
-            actions: null !== (le = (0, Ye.e)(Qe, he)) && void 0 !== le ? le : Ve,
-            date: Re,
-            pkg: Se,
-            storePage: (0, ue.f)(Xe, de)
-          }
-        }(Ke.answer, ee.entitlementId, Ke.packages, Date.now()) : null;
+    function cE() {
+      return wE.Yfbg() >>> 0
+    }
 
-      function Ee() {
-        return !(0, Le.sessionActsForAccount)(te) && (Fe(), !0)
+    function LE() {
+      let EE, mE;
+      try {
+        const XE = wE.GXTY();
+        return EE = XE[0], mE = XE[1], HE(XE[0], XE[1])
+      } finally {
+        wE.wuAF(EE, mE, 1)
       }
+    }
 
-      function Te(ee) {
-        ee instanceof qe.b && "loginRequired" === ee.code ? Fe() : pe(function(ee) {
-          if (!(ee instanceof qe.b)) return console.error("Billing: changing a subscription failed:", ee), "store:subscriptionChangeFailed";
-          switch (ee.code) {
-            case "storeUnavailable":
-              return console.warn("Billing: the store didn't take a subscription change:", ee), "store:subscriptionStoreUnavailable";
-            case "subscriptionActionUnavailable":
-              return console.warn("Billing: a subscription action billing no longer offers:", ee), "store:subscriptionActionUnavailable";
-            default: {
-              const Pe = (0, me.q)(ee);
-              return null === Pe && console.error("Billing: changing a subscription failed:", ee), null !== Pe && void 0 !== Pe ? Pe : "store:subscriptionChangeFailed"
-            }
-          }
-        }(ee))
+    function ME(EE, mE) {
+      let XE, uE;
+      try {
+        const lE = BE(EE, wE.Q1JQ),
+          UE = GE,
+          DE = RE(mE, wE.Q1JQ),
+          qE = GE,
+          CE = wE.FGAR(lE, UE, DE, qE);
+        var OE = CE[0],
+          pE = CE[1];
+        if (CE[3]) throw OE = 0, pE = 0, fE(CE[2]);
+        return XE = OE, uE = pE, HE(OE, pE)
+      } finally {
+        wE.wuAF(XE, uE, 1)
       }
-      const oe = Ze && null !== ee && We;
+    }
+
+    function eE(EE) {
+      let mE, XE;
+      try {
+        const pE = wE.gu86(oE(EE));
+        var uE = pE[0],
+          OE = pE[1];
+        if (pE[3]) throw uE = 0, OE = 0, fE(pE[2]);
+        return mE = uE, XE = OE, HE(uE, OE)
+      } finally {
+        wE.wuAF(mE, XE, 1)
+      }
+    }
+
+    function AE() {
       return {
-        subscription: we,
-        loaded: Ue,
-        loading: Ze && null !== ee && !Ue && !oe,
-        loadFailed: oe,
-        busy: De,
-        errorKey: ve,
-        change: async function(ee, Pe) {
-          if (null === we || De || Ee()) return !1;
-          if (void 0 !== Pe && !await Pe()) return !1;
-          Je(!0), pe(null);
-          try {
-            const Pe = await
-            function(ee, Pe) {
-              const Ne = (0, de.getBillingClient)();
-              switch (Pe) {
-                case "cancel":
-                  return Ne.cancelSubscription(ee);
-                case "resume":
-                  return Ne.resumeSubscription(ee);
-                default:
-                  return Ne.changeSubscriptionAtRenewal(ee, Pe.changeAtRenewalTo)
-              }
-            }(we.key, ee);
-            return ze((ee => null === ee ? null : {
-              ...ee,
-              for: te,
-              answer: Pe
-            })), (0, he.h)(), !1
-          } catch (Ne) {
-            return Te(Ne), !0
-          } finally {
-            Je(!1)
+        __proto__: null,
+        rI4u: {
+          __proto__: null,
+          BOOQ: function(EE, mE) {
+            return oE(Error(HE(EE, mE)))
+          },
+          jOrv: function(EE) {
+            return null === SE(EE)
+          },
+          UofN: function(EE) {
+            return "string" === typeof SE(EE)
+          },
+          DvhI: function(EE, mE) {
+            const XE = SE(mE),
+              uE = "string" === typeof XE ? XE : void 0;
+            var OE, pE = void 0 === (OE = uE) || null === OE ? 0 : function(EE, mE, XE) {
+                if (void 0 === XE) {
+                  const XE = xE.encode(EE),
+                    uE = mE(XE.length, 1) >>> 0;
+                  return QE().subarray(uE, uE + XE.length).set(XE), GE = XE.length, uE
+                }
+                let uE = EE.length,
+                  OE = mE(uE, 1) >>> 0;
+                const pE = QE();
+                let lE = 0;
+                for (; lE < uE; lE++) {
+                  const mE = EE.charCodeAt(lE);
+                  if (mE > 127) break;
+                  pE[OE + lE] = mE
+                }
+                if (lE !== uE) {
+                  0 !== lE && (EE = EE.slice(lE)), OE = XE(OE, uE, uE = lE + 3 * EE.length, 1) >>> 0;
+                  const mE = QE().subarray(OE + lE, OE + uE);
+                  lE += xE.encodeInto(EE, mE).written, OE = XE(OE, uE, lE, 1) >>> 0
+                }
+                return GE = lE, OE
+              }(uE, wE.Q1JQ, wE.UqP7),
+              lE = GE;
+            bE().setInt32(EE + 4, lE, !0), bE().setInt32(EE + 0, pE, !0)
+          },
+          Qsrg: function(EE, mE) {
+            throw new Error(HE(EE, mE))
+          },
+          HDCt: function(EE, mE) {
+            return SE(EE).charCodeAt(mE >>> 0)
+          },
+          RuQD: function(EE, mE) {
+            console.error(HE(EE, mE))
+          },
+          qOUW: function(EE) {
+            return SE(EE).length
+          },
+          PFtn: function(EE, mE) {
+            return oE(HE(EE, mE))
+          },
+          XxCy: function(EE) {
+            fE(EE)
           }
-        },
-        openManagePage: async function() {
-          if (null === we || De || Ee()) return;
-          const ee = (0, Qe.isDiscordClient)() ? null : window.open("", "_blank");
-          Je(!0), pe(null);
-          try {
-            const Pe = await (0, de.getBillingClient)().subscriptionManagementUrl(we.key, xe.h.get().getCurrentLanguageCode());
-            null === ee ? await (0, Re.e)(Pe) : (ee.opener = null, ee.location.href = Pe)
-          } catch (Pe) {
-            null === ee || void 0 === ee || ee.close(), Te(Pe)
-          } finally {
-            Je(!1)
-          }
-        },
-        reload: function() {
-          ke(!1), ne((ee => ee + 1))
         }
       }
+    }
+    Symbol.dispose && (OE.prototype[Symbol.dispose] = OE.prototype.free);
+    const PE = "undefined" === typeof FinalizationRegistry ? {
+      register: () => {},
+      unregister: () => {}
+    } : new FinalizationRegistry((EE => wE.EsV9(EE, 1)));
+
+    function oE(EE) {
+      sE === iE.length && iE.push(iE.length + 1);
+      const mE = sE;
+      return sE = iE[mE], iE[mE] = EE, mE
+    }
+
+    function JE(EE, mE) {
+      EE >>>= 0;
+      const XE = bE(),
+        uE = [];
+      for (let OE = EE; OE < EE + 4 * mE; OE += 4) uE.push(fE(XE.getUint32(OE, !0)));
+      return uE
+    }
+
+    function TE(EE, mE) {
+      return EE >>>= 0, QE().subarray(EE / 1, EE / 1 + mE)
+    }
+    let yE = null;
+
+    function bE() {
+      return null !== yE && yE.buffer === wE.memory.buffer || (yE = new DataView(wE.memory.buffer)), yE
+    }
+
+    function HE(EE, mE) {
+      return function(EE, mE) {
+        WE += mE, WE >= gE && (KE = new TextDecoder("utf-8", {
+          ignoreBOM: !0,
+          fatal: !0
+        }), KE.decode(), WE = mE);
+        return KE.decode(QE().subarray(EE, EE + mE))
+      }(EE >>> 0, mE)
+    }
+    let hE = null;
+    let jE = null;
+    let zE = null;
+
+    function QE() {
+      return null !== zE && 0 !== zE.byteLength || (zE = new Uint8Array(wE.memory.buffer)), zE
+    }
+
+    function SE(EE) {
+      return iE[EE]
+    }
+    let iE = new Array(1024).fill(void 0);
+    iE.push(void 0, null, !0, !1);
+    let sE = iE.length;
+
+    function RE(EE, mE) {
+      const XE = mE(4 * EE.length, 4) >>> 0;
+      return (null !== jE && 0 !== jE.byteLength || (jE = new Uint32Array(wE.memory.buffer)), jE).set(EE, XE / 4), GE = EE.length, XE
+    }
+
+    function BE(EE, mE) {
+      const XE = mE(4 * EE.length, 4) >>> 0,
+        uE = bE();
+      for (let OE = 0; OE < EE.length; OE++) uE.setUint32(XE + 4 * OE, oE(EE[OE]), !0);
+      return GE = EE.length, XE
+    }
+
+    function fE(EE) {
+      const mE = SE(EE);
+      return function(EE) {
+        EE < 1028 || (iE[EE] = sE, sE = EE)
+      }(EE), mE
+    }
+    let KE = new TextDecoder("utf-8", {
+      ignoreBOM: !0,
+      fatal: !0
+    });
+    KE.decode();
+    const gE = 2146435072;
+    let WE = 0;
+    const xE = new TextEncoder;
+    "encodeInto" in xE || (xE.encodeInto = function(EE, mE) {
+      const XE = xE.encode(EE);
+      return mE.set(XE), {
+        read: EE.length,
+        written: XE.length
+      }
+    });
+    let NE, FE, wE, GE = 0;
+
+    function vE(EE, mE) {
+      return FE = EE, wE = EE.exports, NE = mE, yE = null, hE = null, jE = null, zE = null, wE.Z2xe(), wE
+    }
+
+    function nE(EE) {
+      if (void 0 !== wE) return wE;
+      void 0 !== EE && (Object.getPrototypeOf(EE) === Object.prototype ? ({
+        module: EE
+      } = EE) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const mE = AE();
+      EE instanceof WebAssembly.Module || (EE = new WebAssembly.Module(EE));
+      return vE(new WebAssembly.Instance(EE, mE), EE)
+    }
+    async function VE(EE) {
+      if (void 0 !== wE) return wE;
+      void 0 !== EE && (Object.getPrototypeOf(EE) === Object.prototype ? ({
+        module_or_path: EE
+      } = EE) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const mE = AE();
+      ("string" === typeof EE || "function" === typeof Request && EE instanceof Request || "function" === typeof URL && EE instanceof URL) && (EE = fetch(EE));
+      const {
+        instance: XE,
+        module: uE
+      } = await async function(EE, mE) {
+        if ("function" === typeof Response && EE instanceof Response) {
+          if (!EE.ok) throw new Error(`failed to fetch Wasm: ${EE.status} ${EE.statusText} fetching '${EE.url}'`);
+          if ("function" === typeof WebAssembly.instantiateStreaming) try {
+            return await WebAssembly.instantiateStreaming(EE, mE)
+          } catch (XE) {
+            if (! function(EE) {
+                switch (EE) {
+                  case "basic":
+                  case "cors":
+                  case "default":
+                    return !0
+                }
+                return !1
+              }(EE.type) || "application/wasm" === EE.headers.get("Content-Type")) throw XE;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", XE)
+          }
+          const uE = await EE.arrayBuffer();
+          return await WebAssembly.instantiate(uE, mE)
+        } {
+          const XE = await WebAssembly.instantiate(EE, mE);
+          return XE instanceof WebAssembly.Instance ? {
+            instance: XE,
+            module: EE
+          } : XE
+        }
+      }(await EE, mE);
+      return vE(XE, uE)
+    }
+    var YE = XE(3375),
+      kE = XE(10102);
+    class rE extends Error {
+      stage;
+      constructor(EE, mE) {
+        super((0, YE.z)(EE, mE), {
+          cause: mE
+        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = EE
+      }
+    }
+    let ZE = null,
+      dE = null;
+
+    function aE() {
+      return ZE ? Promise.resolve(ZE) : (dE || (dE = async function() {
+        let EE;
+        try {
+          EE = await (0, YE.B)(new XE.U(XE(10107)), (0, kE.d)("bloxd_wasm_shader_pack", "optional"))
+        } catch (mE) {
+          throw new rE((0, YE.J)(mE), mE)
+        }
+        try {
+          await VE({
+            module_or_path: EE
+          })
+        } catch (mE) {
+          throw new rE("instantiate", mE)
+        }
+        return ZE = uE, ZE
+      }(), dE.then(void 0, (() => {
+        dE = null
+      }))), dE)
+    }
+    var tE = XE(10112);
+
+    function Em(EE) {
+      let [mE, XE, uE, OE] = EE;
+      const pE = {
+        file: mE,
+        line: XE,
+        message: uE
+      };
+      return OE && (pE.variants = OE.map(tE.i)), pE
+    }
+
+    function mm(EE) {
+      return JSON.parse(EE).map(Em)
+    }
+
+    function Xm(EE, mE) {
+      if (!Number.isInteger(EE) || EE < 0 || EE > 4294967295) throw new Error(`${mE} ${EE} is not a whole number from 0 to 4294967295`);
+      return EE
+    }
+
+    function um(EE) {
+      return [EE.named.map((EE => EE.name)), Uint32Array.from(EE.named, (EE => Xm(EE.id, "Texture ID")))]
+    }
+    const Om = new WeakMap;
+    const pm = new WeakMap,
+      lm = new WeakSet;
+
+    function Um(EE, mE) {
+      if (lm.has(EE)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
+      try {
+        return mE()
+      } catch (XE) {
+        throw XE instanceof WebAssembly.RuntimeError && lm.add(EE), XE
+      }
+    }
+
+    function Dm(EE) {
+      let mE = pm.get(EE);
+      if (!mE) {
+        let XE, uE;
+        mE = {
+          WG: (mE, XE) => Um(EE, (() => function(EE, mE, XE) {
+            const uE = EE.WG(mE.map((EE => EE.path)), mE.map((EE => EE.source)), ...um(XE), XE.aliases.map((EE => EE.name)), XE.aliases.map((EE => EE.texture)), XE.aliases.map((EE => EE.kind)));
+            let OE = !1;
+            try {
+              const EE = uE.validationModuleCodes,
+                mE = Array.from(uE.validationModuleKeys, ((mE, XE) => ({
+                  key: (0, tE.i)(mE),
+                  code: EE[XE]
+                }))),
+                XE = {
+                  errors: mm(uE.E_),
+                  offInStrict: mm(uE.m_),
+                  warnings: mm(uE.p_),
+                  variants: (0, tE.d)(uE),
+                  validationModules: mE,
+                  features: uE.features
+                };
+              return mE.forEach(((EE, mE) => {
+                Om.set(EE, {
+                  pack: uE,
+                  index: mE
+                })
+              })), OE = mE.length > 0, XE
+            } finally {
+              OE || uE.free()
+            }
+          }(EE, mE, XE))),
+          mapValidationMessage: (mE, XE) => {
+            const uE = Om.get(mE);
+            if (!uE) throw new Error("mapValidationMessage takes a validation module this compiler made");
+            return Em(JSON.parse(Um(EE, (() => uE.pack.mapValidationMessage(uE.index, XE.lineNum, XE.linePos, XE.message, XE.type)))))
+          },
+          xG: mE => Um(EE, (() => function(EE, mE) {
+            const XE = new Int32Array(mE.length),
+              uE = [];
+            return mE.forEach(((EE, mE) => {
+              XE[mE] = EE.variants ? EE.variants.length : -1;
+              for (const XE of EE.variants ?? []) uE.push((0, tE.h)(XE))
+            })), mm(EE.xG(mE.map((EE => EE.file)), Uint32Array.from(mE, (EE => Xm(EE.line, "Diagnostic line"))), mE.map((EE => EE.message)), XE, Uint8Array.from(uE)))
+          }(EE, mE))),
+          wG: mE => Um(EE, (() => EE.wG(...um(mE)))),
+          get SHADER_PACK_HEADER_VERSION() {
+            return XE ??= Um(EE, (() => EE.i9())), XE
+          },
+          get DEFAULT_SHADER_PACK_FILES() {
+            return uE ??= Um(EE, (() => {
+              const mE = EE.W8();
+              return EE.K8().map(((EE, XE) => ({
+                path: EE,
+                source: mE[XE]
+              })))
+            })), uE
+          },
+          G9: mE => Um(EE, (() => EE.G9(mE))),
+          resolveHeader: mE => Um(EE, (() => EE.J9((0, tE.h)(mE)))),
+          Z2: () => Um(EE, (() => EE.Z2()))
+        }, pm.set(EE, mE)
+      }
+      return mE
+    }
+    var qm = XE(6288),
+      Cm = XE(1040),
+      Im = XE(5810);
+    const cm = "bloxdShaderPackWasmFailureReported";
+    let Lm = null;
+
+    function Mm() {
+      return Lm ??= async function() {
+        if ("undefined" === typeof WebAssembly) return em("unsupported", "This browser has no WebAssembly"), null;
+        const EE = (0, Im.b)().then((() => !0), (EE => (console.error("Could not load the shader pack textures, so shader packs can't run", EE), !1)));
+        try {
+          await (0, Cm.j)();
+          const mE = await async function() {
+            let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : aE;
+            return Dm(await EE())
+          }();
+          return await EE ? mE : null
+        } catch (mE) {
+          const EE = mE instanceof Error ? mE.message : String(mE);
+          return em(qm.e[mE instanceof rE ? mE.stage : "instantiate"], EE), null
+        }
+      }(), Lm
+    }
+
+    function em(EE, mE) {
+      (0, qm.i)(cm, `Shader pack wasm ${EE}, so shader packs can't run: ${mE}`, mE, `shader_pack_${EE}`)
+    }
+  },
+  10107: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/bloxd_wasm_shader_pack_bg.a55c90baf4ee547ae254.wasm"
+  },
+  10102: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => lE
+    });
+    var uE = XE(3375);
+    const OE = {
+      bloxd_wasm: () => "8ab64c79998e3c98525adb952881b85b2701bfc7f5c347deadb1582a50be12e6",
+      bloxd_wasm_client: () => "d0e1a3f2deeb3e3a92ac65d732d60a44357b361b54f97432c34aebbb13d1e54d",
+      bloxd_wasm_workers: () => "ceb9bf04698174a2db7197ca1e70e01cc1a68e9102e02c9f0cb4182520883e5d",
+      bloxd_wasm_models: () => "aa8ab38b7c41ed6278286976c851973bc1dad638d226ce0974319dc3c300b7a8",
+      bloxd_wasm_webgpu: () => "c401bbddc6d462cc7836c0b54266651d5459a8040bfe3b375302019fd3e05464",
+      bloxd_wasm_webgl: () => "8c7563d3717fa670490405d516eb56be4598f88dfdbb5010e2e76fd7d64148c7",
+      bloxd_wasm_webgl1: () => "fdac81676394e1b2fbda5194c6ad97794481ea284e9aff2b7b923ca2e0376109",
+      bloxd_wasm_replay: () => "a4b908ffd7f1b175046743967b33057d83fc068f2c4a7ad69349ddb7ef11e98f",
+      bloxd_wasm_recorder: () => "ef589f967cfe224f0543b8baf22105b794c9e0c9010606369dc45268639e75bb",
+      bloxd_wasm_anim: () => "eff941fa1e173d5055e6175b186cbac286759246731d719628e38f7503a2439e",
+      bloxd_wasm_textures: () => "220e7859d45dad1ee377644a1525b9aad22de7d4e670d08194b2a9943ddefdfb",
+      bloxd_wasm_shader_pack: () => "1747e0f7ea1510751652815afa1f59d663b9db6d7fa521d1b0e14c9097b8dfee"
+    };
+    var pE = XE(7630);
+
+    function lE(EE, mE) {
+      const XE = Object.prototype.hasOwnProperty.call(OE, EE) ? OE[EE]() : void 0;
+      if (void 0 !== XE) return {
+        sha256: XE,
+        onMismatch: () => {
+          (0, pE.m)(EE, mE)
+        },
+        onReloaded: () => {
+          (0, pE.m)(EE, "reload")
+        }
+      };
+      throw new uE.i(`${EE} has no release digest, so this build refuses it`)
+    }
+  },
+  10112: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => QE,
+      d: () => SE,
+      h: () => hE,
+      i: () => HE
+    });
+    var uE = XE(5755);
+    const OE = 8,
+      pE = 3,
+      lE = 1,
+      UE = 2,
+      DE = 4,
+      qE = 8,
+      CE = 16,
+      IE = 32,
+      cE = 64,
+      LE = 128,
+      ME = 256,
+      eE = 512,
+      AE = 1024,
+      PE = 2048,
+      oE = 16384,
+      JE = 32768,
+      TE = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", uE.e, uE.d];
+
+    function yE(EE) {
+      if (!EE) return 0;
+      const mE = TE.indexOf(EE);
+      if (mE <= 0) throw new Error(`"${EE}" is not a shader pack hook function`);
+      return mE
+    }
+
+    function bE(EE) {
+      if (0 === EE) return null;
+      const mE = TE[EE];
+      if (void 0 === mE) throw new Error(`${EE} is not a shader pack hook function id`);
+      return mE
+    }
+
+    function HE(EE) {
+      const mE = uE.b.length;
+      return {
+        strict: EE >= mE,
+        program: uE.b[EE % mE]
+      }
+    }
+
+    function hE(EE) {
+      return Number(EE.strict) * uE.b.length + uE.b.indexOf(EE.program)
+    }
+
+    function jE(EE) {
+      return "" === EE ? [] : EE.split(" ")
+    }
+
+    function zE(EE) {
+      if (null === EE) return 0;
+      if (EE === uE.e) return ME;
+      if (EE === uE.d) return eE;
+      throw new Error(`"${EE}" is not what bloxdSky calls`)
+    }
+
+    function QE(EE) {
+      const mE = {
+        variantFlags: new Uint16Array(OE),
+        hooks: new Uint8Array(OE * pE),
+        moduleCodes: Array(OE).fill(""),
+        reads: Array(2 * OE).fill("")
+      };
+      for (const XE of EE) {
+        const EE = hE(XE.key),
+          uE = (EE, mE) => null === XE.hooks.surface || XE.reads.fragment.includes(EE) ? 0 : mE;
+        mE.variantFlags[EE] = (XE.sceneDepth ? lE : 0) | (XE.movesVertices ? UE : 0) | (XE.sunShadow ? DE : 0) | (XE.airShadow ? qE : 0) | (XE.discards ? CE : 0) | uE("localPosition", IE) | uE("enchantSpeed", cE) | uE("enchantTier", LE) | zE(XE.sky) | (XE.noise ? AE : 0) | (XE.stars ? PE : 0) | (XE.texel ? oE : 0) | (XE.skyCells ? JE : 0), mE.hooks[EE * pE] = yE(XE.hooks.vertex), mE.hooks[EE * pE + 1] = yE(XE.hooks.surface), mE.hooks[EE * pE + 2] = yE(XE.hooks.light), mE.moduleCodes[EE] = XE.moduleCode, mE.reads[2 * EE] = XE.reads.vertex.join(" "), mE.reads[2 * EE + 1] = XE.reads.fragment.join(" ")
+      }
+      if (EE.some((EE => void 0 !== EE.retryModuleCode))) {
+        const XE = Array(OE).fill("");
+        for (const mE of EE) XE[hE(mE.key)] = mE.retryModuleCode ?? "";
+        mE.moduleCodes.push(...XE)
+      }
+      return mE
+    }
+
+    function SE(EE) {
+      const {
+        hooks: mE,
+        moduleCodes: XE,
+        reads: IE
+      } = EE;
+      return Array.from(EE.variantFlags, ((EE, cE) => {
+        const LE = cE * pE,
+          TE = XE[OE + cE];
+        return {
+          key: HE(cE),
+          hooks: {
+            vertex: bE(mE[LE]),
+            surface: bE(mE[LE + 1]),
+            light: bE(mE[LE + 2])
+          },
+          moduleCode: XE[cE],
+          sceneDepth: 0 !== (EE & lE),
+          sunShadow: 0 !== (EE & DE),
+          airShadow: 0 !== (EE & qE),
+          movesVertices: 0 !== (EE & UE),
+          discards: 0 !== (EE & CE),
+          sky: 0 !== (EE & ME) ? uE.e : 0 !== (EE & eE) ? uE.d : null,
+          noise: 0 !== (EE & AE),
+          stars: 0 !== (EE & PE),
+          texel: 0 !== (EE & oE),
+          skyCells: 0 !== (EE & JE),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(XE[cE]),
+          reads: {
+            vertex: jE(IE[2 * cE]),
+            fragment: jE(IE[2 * cE + 1])
+          },
+          ...TE ? {
+            retryModuleCode: TE
+          } : {}
+        }
+      }))
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

@@ -1,22 +1,22 @@
-export const id = 90;
-export const ids = [90];
+export const id = 86;
+export const ids = [86];
 export const modules = {
-  41786: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      evaluateInGameUi: () => qe
+  41725: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      evaluateInGameUi: () => OE
     });
-    const Me = [() => Ne(41793)];
-    async function qe(ee) {
-      for (const Ne of Me) await ee(), Ne();
-      await ee();
-      const Pe = Ne(41802).d;
-      return await ee(), {
-        InGameUi: Pe,
-        LobbyLeaderboard: Ne(42354).d,
-        JoinWaitPrewarm: Ne(42368).c
+    const uE = [() => XE(41732)];
+    async function OE(EE) {
+      for (const XE of uE) await EE(), XE();
+      await EE();
+      const mE = XE(41734).b;
+      return await EE(), {
+        InGameUi: mE,
+        LobbyLeaderboard: XE(42297).b,
+        JoinWaitPrewarm: XE(42308).c
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

@@ -1,176 +1,336 @@
 export const id = 384;
 export const ids = [384];
 export const modules = {
-  55639: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      _HDRTextureLoader: () => Qe
+  65183: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      WorldCodeAiOutOfUsage: () => jE
     });
-    var Me = Ne(43110);
-    class qe {
-      static ConvertPanoramaToCubemap(ee, Pe, Ne, Me) {
-        let qe, ye = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          Ye = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-        if (!ee) throw "ConvertPanoramaToCubemap: input cannot be null";
-        if (ee.length != Pe * Ne * 3) {
-          if (ee.length != Pe * Ne * 4) throw "ConvertPanoramaToCubemap: input size is wrong";
-          qe = 4
-        } else qe = 3;
-        return {
-          front: this.CreateCubemapTexture(Me, this.FACE_FRONT, ee, Pe, Ne, ye, Ye, qe),
-          back: this.CreateCubemapTexture(Me, this.FACE_BACK, ee, Pe, Ne, ye, Ye, qe),
-          left: this.CreateCubemapTexture(Me, this.FACE_LEFT, ee, Pe, Ne, ye, Ye, qe),
-          right: this.CreateCubemapTexture(Me, this.FACE_RIGHT, ee, Pe, Ne, ye, Ye, qe),
-          up: this.CreateCubemapTexture(Me, this.FACE_UP, ee, Pe, Ne, ye, Ye, qe),
-          down: this.CreateCubemapTexture(Me, this.FACE_DOWN, ee, Pe, Ne, ye, Ye, qe),
-          size: Me,
-          type: 1,
-          format: 4,
-          gammaSpace: !1
-        }
-      }
-      static CreateCubemapTexture(ee, Pe, Ne, Me, qe, ye, Ye, te) {
-        const le = new ArrayBuffer(ee * ee * 4 * 3),
-          se = new Float32Array(le),
-          Qe = ye ? Math.max(1, Math.round(Me / 4 / ee)) : 1,
-          xe = 1 / Qe,
-          Re = xe * xe,
-          Le = Pe[1].subtract(Pe[0]).scale(xe / ee),
-          me = Pe[3].subtract(Pe[2]).scale(xe / ee),
-          he = 1 / ee;
-        let ue = 0;
-        for (let He = 0; He < ee; He++)
-          for (let ye = 0; ye < Qe; ye++) {
-            let ye = Pe[0],
-              le = Pe[2];
-            for (let Pe = 0; Pe < ee; Pe++)
-              for (let xe = 0; xe < Qe; xe++) {
-                const Qe = le.subtract(ye).scale(ue).add(ye);
-                Qe.normalize();
-                const xe = this.CalcProjectionSpherical(Qe, Ne, Me, qe, te, Ye);
-                se[He * ee * 3 + 3 * Pe + 0] += xe.r * Re, se[He * ee * 3 + 3 * Pe + 1] += xe.g * Re, se[He * ee * 3 + 3 * Pe + 2] += xe.b * Re, ye = ye.add(Le), le = le.add(me)
-              }
-            ue += he * xe
-          }
-        return se
-      }
-      static CalcProjectionSpherical(ee, Pe, Ne, Me, qe, ye) {
-        let Ye = Math.atan2(ee.z, ee.x);
-        const te = Math.acos(ee.y);
-        for (; Ye < -Math.PI;) Ye += 2 * Math.PI;
-        for (; Ye > Math.PI;) Ye -= 2 * Math.PI;
-        let le = Ye / Math.PI;
-        const se = te / Math.PI;
-        le = .5 * le + .5;
-        let Qe = Math.round(le * Ne);
-        Qe < 0 ? Qe = 0 : Qe >= Ne && (Qe = Ne - 1);
-        let xe = Math.round(se * Me);
-        xe < 0 ? xe = 0 : xe >= Me && (xe = Me - 1);
-        const Re = ye ? Me - xe - 1 : xe;
-        return {
-          r: Pe[Re * Ne * qe + Qe * qe + 0],
-          g: Pe[Re * Ne * qe + Qe * qe + 1],
-          b: Pe[Re * Ne * qe + Qe * qe + 2]
-        }
-      }
-    }
-
-    function ye(ee, Pe, Ne, Me, qe, ye) {
-      qe > 0 ? (qe = function(ee, Pe) {
-        return Pe > 1023 ? ee * Math.pow(2, 1023) * Math.pow(2, Pe - 1023) : Pe < -1074 ? ee * Math.pow(2, -1074) * Math.pow(2, Pe + 1074) : ee * Math.pow(2, Pe)
-      }(1, qe - 136), ee[ye + 0] = Pe * qe, ee[ye + 1] = Ne * qe, ee[ye + 2] = Me * qe) : (ee[ye + 0] = 0, ee[ye + 1] = 0, ee[ye + 2] = 0)
-    }
-
-    function Ye(ee, Pe) {
-      let Ne, Me = "";
-      for (let qe = Pe; qe < ee.length - Pe && (Ne = String.fromCharCode(ee[qe]), "\n" != Ne); qe++) Me += Ne;
-      return Me
-    }
-
-    function te(ee) {
-      let Pe = Ye(ee, 0);
-      if ("#" != Pe[0] || "?" != Pe[1]) throw "Bad HDR Format.";
-      let Ne = !1,
-        Me = !1,
-        qe = 0;
-      do {
-        qe += Pe.length + 1, Pe = Ye(ee, qe), "FORMAT=32-bit_rle_rgbe" == Pe ? Me = !0 : 0 == Pe.length && (Ne = !0)
-      } while (!Ne);
-      if (!Me) throw "HDR Bad header format, unsupported FORMAT";
-      qe += Pe.length + 1, Pe = Ye(ee, qe);
-      const ye = /^-Y (.*) \+X (.*)$/g.exec(Pe);
-      if (!ye || ye.length < 3) throw "HDR Bad header format, no size";
-      const te = parseInt(ye[2]),
-        le = parseInt(ye[1]);
-      if (te < 8 || te > 32767) throw "HDR Bad header format, unsupported size";
-      return qe += Pe.length + 1, {
-        height: le,
-        width: te,
-        dataPosition: qe
-      }
-    }
-
-    function le(ee, Pe) {
-      return function(ee, Pe) {
-        let Ne = Pe.height;
-        const Me = Pe.width;
-        let qe, Ye, te, le, Qe, xe, Re, Le, me = Pe.dataPosition;
-        const he = new ArrayBuffer(4 * Me),
-          ue = new Uint8Array(he),
-          He = new ArrayBuffer(Pe.width * Pe.height * 4 * 3),
-          Xe = new Float32Array(He);
-        for (; Ne > 0;) {
-          if (qe = ee[me++], Ye = ee[me++], te = ee[me++], le = ee[me++], 2 != qe || 2 != Ye || 128 & te || Pe.width < 8 || Pe.width > 32767) return se(ee, Pe);
-          if ((te << 8 | le) != Me) throw "HDR Bad header format, wrong scan line width";
-          for (xe = 0, Le = 0; Le < 4; Le++)
-            for (Re = (Le + 1) * Me; xe < Re;)
-              if (qe = ee[me++], Ye = ee[me++], qe > 128) {
-                if (Qe = qe - 128, 0 == Qe || Qe > Re - xe) throw "HDR Bad Format, bad scanline data (run)";
-                for (; Qe-- > 0;) ue[xe++] = Ye
-              } else {
-                if (Qe = qe, 0 == Qe || Qe > Re - xe) throw "HDR Bad Format, bad scanline data (non-run)";
-                if (ue[xe++] = Ye, --Qe > 0)
-                  for (let Pe = 0; Pe < Qe; Pe++) ue[xe++] = ee[me++]
-              } for (Le = 0; Le < Me; Le++) qe = ue[Le], Ye = ue[Le + Me], te = ue[Le + 2 * Me], le = ue[Le + 3 * Me], ye(Xe, qe, Ye, te, le, (Pe.height - Ne) * Me * 3 + 3 * Le);
-          Ne--
-        }
-        return Xe
-      }(ee, Pe)
-    }
-
-    function se(ee, Pe) {
-      let Ne = Pe.height;
-      const Me = Pe.width;
-      let qe, Ye, te, le, se, Qe = Pe.dataPosition;
-      const xe = new ArrayBuffer(Pe.width * Pe.height * 4 * 3),
-        Re = new Float32Array(xe);
-      for (; Ne > 0;) {
-        for (se = 0; se < Pe.width; se++) qe = ee[Qe++], Ye = ee[Qe++], te = ee[Qe++], le = ee[Qe++], ye(Re, qe, Ye, te, le, (Pe.height - Ne) * Me * 3 + 3 * se);
-        Ne--
-      }
-      return Re
-    }
-    qe.FACE_LEFT = [new Me.q(-1, -1, -1), new Me.q(1, -1, -1), new Me.q(-1, 1, -1), new Me.q(1, 1, -1)], qe.FACE_RIGHT = [new Me.q(1, -1, 1), new Me.q(-1, -1, 1), new Me.q(1, 1, 1), new Me.q(-1, 1, 1)], qe.FACE_FRONT = [new Me.q(1, -1, -1), new Me.q(1, -1, 1), new Me.q(1, 1, -1), new Me.q(1, 1, 1)], qe.FACE_BACK = [new Me.q(-1, -1, 1), new Me.q(-1, -1, -1), new Me.q(-1, 1, 1), new Me.q(-1, 1, -1)], qe.FACE_DOWN = [new Me.q(1, 1, -1), new Me.q(1, 1, 1), new Me.q(-1, 1, -1), new Me.q(-1, 1, 1)], qe.FACE_UP = [new Me.q(-1, -1, -1), new Me.q(-1, -1, 1), new Me.q(1, -1, -1), new Me.q(1, -1, 1)];
-    class Qe {
+    var uE = XE(86),
+      OE = XE(1392),
+      pE = XE.n(OE),
+      lE = XE(1530),
+      UE = XE(1991),
+      DE = XE(2804),
+      qE = XE(1640),
+      CE = XE(1433),
+      IE = XE(1897),
+      cE = XE(54309),
+      LE = XE(54302),
+      ME = XE(2032),
+      eE = XE(1448),
+      AE = XE(4636);
+    const PE = new class {
       constructor() {
-        this.supportCascades = !1
+        this.unanswered = new Map
       }
-      loadCubeData() {
-        throw ".hdr not supported in Cube."
+      async buy(EE, mE) {
+        const XE = await eE.userContextManager.getCurrentUserContext(),
+          uE = this.unanswered.get(XE.whamm),
+          OE = (null === uE || void 0 === uE ? void 0 : uE.gems) === EE && uE.usagePointsPerGem === mE ? uE : {
+            purchaseId: crypto.randomUUID(),
+            gems: EE,
+            usagePointsPerGem: mE
+          };
+        let pE;
+        this.unanswered.set(XE.whamm, OE);
+        try {
+          pE = await ME.b.makeSocialApiRequest("/social/super-bot-xd/top-up", XE, OE, {
+            retries: 2
+          })
+        } catch (lE) {
+          console.warn("AI Helper: a Super Bot.xd top-up got no answer", lE), pE = {
+            outcome: "unreachable"
+          }
+        }
+        switch ("failed" !== pE.outcome && "unreachable" !== pE.outcome && this.unanswered.get(XE.whamm) === OE && this.unanswered.delete(XE.whamm), pE.outcome) {
+          case "toppedUp": {
+            AE.premiumCurrencyWalletStore.refresh();
+            const EE = await cE.N.refresh({
+              fresh: !0
+            });
+            return {
+              ...pE,
+              usageLeft: null === EE ? null : (0, cE.L)(EE)
+            }
+          }
+          case "notEnoughGems":
+            await AE.premiumCurrencyWalletStore.refresh();
+            break;
+          case "rateChanged":
+            await cE.N.refresh({
+              fresh: !0
+            });
+            break;
+          case "failed":
+          case "unreachable":
+            AE.premiumCurrencyWalletStore.refresh(), cE.N.refresh()
+        }
+        return pE
       }
-      loadData(ee, Pe, Ne) {
-        const Me = new Uint8Array(ee.buffer, ee.byteOffset, ee.byteLength),
-          qe = te(Me),
-          ye = le(Me, qe),
-          Ye = qe.width * qe.height,
-          se = new Float32Array(4 * Ye);
-        for (let te = 0; te < Ye; te += 1) se[4 * te] = ye[3 * te], se[4 * te + 1] = ye[3 * te + 1], se[4 * te + 2] = ye[3 * te + 2], se[4 * te + 3] = 1;
-        Ne(qe.width, qe.height, Pe.generateMipMaps, !1, (() => {
-          const ee = Pe.IH();
-          Pe.type = 1, Pe.format = 5, Pe._gammaSpace = !1, ee._uploadDataToTextureDirectly(Pe, se)
-        }))
-      }
+    };
+    var oE = XE(54337),
+      JE = XE(2306),
+      TE = XE(4216),
+      yE = XE(1412);
+    const bE = {
+      rateChanged: "superBotXdTopUp:rateChanged",
+      failed: "superBotXdTopUp:failed",
+      unreachable: "superBotXdTopUp:unreachable"
+    };
+
+    function HE(EE) {
+      let {
+        title: mE,
+        typedGems: XE,
+        usagePointsPerGem: OE,
+        topUp: DE,
+        extraButtons: qE,
+        onToppedUp: CE,
+        onNotEnoughGems: IE
+      } = EE;
+      const {
+        t: cE
+      } = (0, lE.F)(), ME = (0, AE.usePremiumCurrencyBalance)(), eE = (0, uE.useRef)(null), [PE, oE] = (0, uE.useState)(null === XE ? null : String(XE)), HE = null !== PE && void 0 !== PE ? PE : String(function(EE) {
+        return Math.max(LE.l, Math.min(100, null !== EE && void 0 !== EE ? EE : 100))
+      }(ME));
+      (0, uE.useEffect)((() => {
+        null === PE && null !== ME && null !== eE.current && (eE.current.value = HE, oE(HE))
+      }), [PE, ME, HE]);
+      const [hE, jE] = (0, uE.useState)(!1), [zE, QE] = (0, uE.useState)(null), SE = function(EE) {
+        return /^\d+$/.test(EE.trim()) ? Number(EE.trim()) : 0
+      }(HE), iE = SE < LE.l, sE = async () => {
+        if (iE || null === OE || hE) return;
+        jE(!0), QE(null), oE(HE);
+        const EE = await DE.buy(SE, OE);
+        switch (jE(!1), EE.outcome) {
+          case "toppedUp":
+            return void CE(EE.usageLeft);
+          case "notEnoughGems":
+            return void IE(SE);
+          default:
+            QE(EE.outcome)
+        }
+      };
+      return (0, yE.jsxs)("div", {
+        className: "WorldCodeAiTopUp",
+        children: [(0, yE.jsxs)("div", {
+          className: "WorldCodeAiTopUpHead",
+          children: [(0, yE.jsx)("span", {
+            className: "WorldCodeAiTopUpTitle",
+            children: mE
+          }), (0, yE.jsxs)("span", {
+            className: "WorldCodeAiTopUpBalance",
+            children: [cE("superBotXdTopUp:youHave"), " ", (0, yE.jsx)(TE.f, {
+              className: "WorldCodeAiGemAmount",
+              amount: ME
+            })]
+          })]
+        }), (0, yE.jsxs)("div", {
+          className: "WorldCodeAiTopUpEntry",
+          children: [(0, yE.jsx)(TE.g, {
+            className: "WorldCodeAiTopUpGem"
+          }), (0, yE.jsx)(JE.e, {
+            domRef: eE,
+            className: "WorldCodeAiTopUpInput",
+            inputMode: "numeric",
+            maxLength: 9,
+            defaultValue: HE,
+            ariaLabel: cE("superBotXdTopUp:gemsToSpend"),
+            onValueChange: EE => {
+              oE(EE), QE(null)
+            },
+            onEnter: () => {
+              sE()
+            }
+          }), null !== OE && (0, yE.jsx)("span", {
+            className: "WorldCodeAiTopUpPreview",
+            children: cE("superBotXdTopUp:usagePreview", {
+              usage: (RE = SE * OE, (Math.round(100 * RE) / 100).toLocaleString())
+            })
+          })]
+        }), (0, yE.jsx)("div", {
+          className: pE()("WorldCodeAiTopUpRule", iE && "WorldCodeAiTopUpRule-warning"),
+          children: cE("superBotXdTopUp:rule", {
+            min: LE.l
+          })
+        }), null === OE && (0, yE.jsx)("div", {
+          className: "WorldCodeAiTopUpProblem",
+          children: cE("superBotXdTopUp:notSold")
+        }), null !== zE && null !== OE && (0, yE.jsx)("div", {
+          className: "WorldCodeAiTopUpProblem",
+          children: cE(bE[zE])
+        }), (0, yE.jsxs)("div", {
+          className: "WorldCodeAiTopUpButtons",
+          children: [qE, (0, yE.jsx)(UE.o, {
+            className: "WorldCodeAiTopUpBuy",
+            disabled: iE || null === OE,
+            loading: hE,
+            padDefaultFocus: !0,
+            analyticsClick: {
+              id: "ai_helper.super_bot_top_up"
+            },
+            onClick: () => {
+              sE()
+            },
+            children: (0, yE.jsxs)("span", {
+              className: pE()("WorldCodeAiTopUpBuyLabel", hE && "WorldCodeAiTopUpBuyLabel-hidden"),
+              children: [cE("superBotXdTopUp:topUp"), (0, yE.jsx)("span", {
+                children: "\xb7"
+              }), (0, yE.jsx)(TE.f, {
+                amount: SE
+              })]
+            })
+          })]
+        })]
+      });
+      var RE
     }
-  }
+    var hE = XE(54364);
+    XE(65189);
+
+    function jE(EE) {
+      var mE, XE;
+      let {
+        kind: OE,
+        typedGems: LE,
+        onGetHyperRank: ME,
+        onNotEnoughGems: eE,
+        onUseBotXd: AE,
+        onAskChatGpt: JE,
+        onAsk: TE
+      } = EE;
+      const {
+        t: bE
+      } = (0, lE.F)(), jE = (0, cE.O)(), {
+        status: zE,
+        canBuySuperRank: QE
+      } = jE, SE = null !== (mE = null === (XE = (0, oE.z)()) || void 0 === XE ? void 0 : XE.availability) && void 0 !== mE ? mE : "unavailable", iE = "ok" === SE, sE = null !== JE && hE.i[SE], RE = (0, CE.s)(), [BE, fE] = (0, uE.useState)(null);
+      if (null !== BE) return (0, yE.jsxs)("div", {
+        className: "WorldCodeAiOutOfUsage",
+        children: [(0, yE.jsx)(qE.b, {
+          children: bE("superBotXdTopUp:topUpTitle")
+        }), (0, yE.jsxs)("div", {
+          className: "WorldCodeAiOutOfUsageDone",
+          children: [(0, yE.jsx)(IE.d, {
+            name: "check",
+            className: "WorldCodeAiOutOfUsageDoneIcon"
+          }), (0, yE.jsx)("span", {
+            children: null === BE.usageLeft ? bE("superBotXdTopUp:doneNoCount") : bE("superBotXdTopUp:done", {
+              left: BE.usageLeft
+            })
+          })]
+        }), (0, yE.jsx)(UE.o, {
+          className: "WorldCodeAiOutOfUsageButton",
+          padDefaultFocus: !0,
+          onClick: TE,
+          children: bE("superBotXdTopUp:ask")
+        })]
+      });
+      const KE = (0, cE.I)(zE, jE),
+        gE = (EE, mE) => (0, yE.jsx)(HE, {
+          title: EE,
+          typedGems: LE,
+          usagePointsPerGem: KE ? zE.usagePointsPerGem : null,
+          topUp: PE,
+          onToppedUp: EE => {
+            fE({
+              usageLeft: EE
+            })
+          },
+          onNotEnoughGems: eE,
+          extraButtons: mE && WE
+        }),
+        WE = (iE || sE) && (0, yE.jsxs)(yE.Fragment, {
+          children: [iE && (0, yE.jsx)(UE.j, {
+            analyticsClick: {
+              id: "ai_helper.super_bot_use_bot_xd"
+            },
+            onClick: AE,
+            children: bE("superBotXdTopUp:useBotXd")
+          }), sE && (0, yE.jsx)(UE.j, {
+            analyticsClick: {
+              id: "ai_helper.super_bot_ask_chatgpt"
+            },
+            onClick: JE,
+            children: bE("superBotXdTopUp:askChatGpt")
+          })]
+        }),
+        xE = (0, yE.jsxs)(UE.s, {
+          className: "WorldCodeAiOutOfUsageButton",
+          analyticsClick: {
+            id: "ai_helper.super_bot_get_hyper_rank"
+          },
+          onClick: ME,
+          children: [(0, yE.jsx)(DE.e, {}), " ", bE("homePage:getHyperRank")]
+        }),
+        NE = "outOfUsage" === OE && !1 === (null === zE || void 0 === zE ? void 0 : zE.isSuper) && !0 === QE,
+        FE = NE && KE,
+        wE = null !== zE && void 0 !== zE && zE.isSuper ? (0, cE.H)(zE.resetsAt, Date.now()) : null;
+      return (0, yE.jsxs)("div", {
+        className: pE()("WorldCodeAiOutOfUsage", FE && !RE && "WorldCodeAiOutOfUsage-columns"),
+        children: [(0, yE.jsx)(qE.b, {
+          children: bE("topUp" === OE ? "superBotXdTopUp:topUpTitle" : "superBotXdTopUp:outOfUsageTitle")
+        }), NE && (0, yE.jsx)("p", {
+          className: "WorldCodeAiOutOfUsageText",
+          children: bE("noUsageLeft" === zE.availability ? "superBotXdTopUp:outOfUsage" : "superBotXdTopUp:getUsage")
+        }), NE && RE && (0, yE.jsxs)(yE.Fragment, {
+          children: [(0, yE.jsxs)("div", {
+            className: "WorldCodeAiOutOfUsageHyper",
+            children: [xE, (0, yE.jsx)("span", {
+              className: "WorldCodeAiOutOfUsageMuted",
+              children: bE("superBotXdTopUp:hyperRankPitch")
+            })]
+          }), FE && (0, yE.jsxs)(yE.Fragment, {
+            children: [(0, yE.jsx)("div", {
+              className: "WorldCodeAiOutOfUsageOr",
+              children: bE("superBotXdTopUp:or")
+            }), gE(bE("superBotXdTopUp:topUpWithGems"), !1)]
+          })]
+        }), NE && !RE && (0, yE.jsxs)("div", {
+          className: "WorldCodeAiOutOfUsageColumns",
+          children: [(0, yE.jsxs)("div", {
+            className: "WorldCodeAiOutOfUsageColumn",
+            children: [(0, yE.jsxs)("div", {
+              className: "WorldCodeAiOutOfUsageColumnTitle",
+              children: [(0, yE.jsx)(DE.e, {}), " ", bE("homePage:hyperRank")]
+            }), (0, yE.jsx)("span", {
+              className: "WorldCodeAiOutOfUsageMuted",
+              children: bE("superBotXdTopUp:hyperRankPitch")
+            }), (0, yE.jsx)("div", {
+              className: "WorldCodeAiOutOfUsageColumnFoot",
+              children: xE
+            })]
+          }), FE && (0, yE.jsxs)(yE.Fragment, {
+            children: [(0, yE.jsx)("div", {
+              className: "WorldCodeAiOutOfUsageOr WorldCodeAiOutOfUsageOr-vertical",
+              children: bE("superBotXdTopUp:or")
+            }), (0, yE.jsx)("div", {
+              className: "WorldCodeAiOutOfUsageColumn",
+              children: gE(bE("superBotXdTopUp:superGems"), !1)
+            })]
+          })]
+        }), NE && WE && (0, yE.jsx)("div", {
+          className: "WorldCodeAiOutOfUsageWays",
+          children: WE
+        }), "topUp" === OE && gE(bE("superBotXdTopUp:superGems"), !1), !NE && "outOfUsage" === OE && (0, yE.jsxs)(yE.Fragment, {
+          children: [(0, yE.jsxs)("div", {
+            className: "WorldCodeAiOutOfUsageCard",
+            children: [(0, yE.jsx)(IE.d, {
+              name: "hourglass"
+            }), (0, yE.jsxs)("div", {
+              className: "WorldCodeAiOutOfUsageCardText",
+              children: [(0, yE.jsx)("b", {
+                children: bE(null !== zE && void 0 !== zE && zE.isSuper ? "superBotXdTopUp:weekUsedUp" : "superBotXdTopUp:outOfUsage")
+              }), null !== wE && (0, yE.jsx)("span", {
+                children: wE
+              })]
+            })]
+          }), gE(bE("superBotXdTopUp:topUpWithGems"), !0)]
+        })]
+      })
+    }
+  },
+  65189: () => {}
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

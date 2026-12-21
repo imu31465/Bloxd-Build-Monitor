@@ -2,10 +2,10 @@
  "context": {
   "module": "bloxd_wasm_anim_bg",
   "environment": "preprod.bloxd.io",
-  "build": "wnn0nb.b9159c50",
-  "url": "https://preprod.bloxd.io/static/media/bloxd_wasm_anim_bg.7b81a89d07c9569c66e9.wasm",
-  "sha256": "28862d2ce78c0e16fd17d8ffad415700c021be7f74cdf5781334f547f3d9dd28",
-  "analyzed_at": "2026-12-19T01:24:50+09:00",
+  "build": "6mv4m.1f885a5a",
+  "url": "https://preprod.bloxd.io/static/media/bloxd_wasm_anim_bg.a51e6708d0d04e38229c.wasm",
+  "sha256": "eff941fa1e173d5055e6175b186cbac286759246731d719628e38f7503a2439e",
+  "analyzed_at": "2026-12-22T00:53:55+09:00",
   "referenced_by": "bloxd-wasm-anim.js"
  },
  "facts": {
@@ -139,36 +139,36 @@
   },
   "imports": [
    {
-    "module": "AxXy",
-    "name": "dIR7",
+    "module": "LcT5",
+    "name": "ko1W",
     "kind": "func",
     "index": 0,
     "type": "(i32 i32) -> ()"
    },
    {
-    "module": "AxXy",
-    "name": "UtXi",
+    "module": "LcT5",
+    "name": "vGIl",
     "kind": "func",
     "index": 1,
     "type": "(i32) -> ()"
    },
    {
-    "module": "AxXy",
-    "name": "fSpw",
+    "module": "LcT5",
+    "name": "BDHy",
     "kind": "func",
     "index": 2,
     "type": "(i32 i32) -> ()"
    },
    {
-    "module": "AxXy",
-    "name": "yRYw",
+    "module": "LcT5",
+    "name": "oqhA",
     "kind": "func",
     "index": 3,
     "type": "(i32 i32) -> (i32)"
    },
    {
-    "module": "AxXy",
-    "name": "VoFV",
+    "module": "LcT5",
+    "name": "KnbD",
     "kind": "func",
     "index": 4,
     "type": "(i32 i32) -> ()"
@@ -176,22 +176,16 @@
   ],
   "exports": [
    {
-    "name": "Vr97",
-    "kind": "global",
-    "index": 1,
-    "type": ""
-   },
-   {
-    "name": "qK4a",
+    "name": "z8IY",
     "kind": "func",
-    "index": 228,
-    "type": "(i32 i32 i32) -> (i32 i32)"
+    "index": 222,
+    "type": "(i32 i32) -> (i32)"
    },
    {
-    "name": "Zd7K",
-    "kind": "global",
-    "index": 2,
-    "type": ""
+    "name": "k8Ve",
+    "kind": "func",
+    "index": 261,
+    "type": "() -> ()"
    },
    {
     "name": "memory",
@@ -200,37 +194,43 @@
     "type": ""
    },
    {
-    "name": "st8M",
+    "name": "qIYH",
+    "kind": "global",
+    "index": 1,
+    "type": ""
+   },
+   {
+    "name": "ovCk",
+    "kind": "func",
+    "index": 261,
+    "type": "() -> ()"
+   },
+   {
+    "name": "QEdp",
+    "kind": "func",
+    "index": 228,
+    "type": "(i32 i32 i32) -> (i32 i32)"
+   },
+   {
+    "name": "r7Pu",
     "kind": "func",
     "index": 237,
     "type": "(i32 i32 i32) -> ()"
    },
    {
-    "name": "XOd9",
-    "kind": "func",
-    "index": 222,
-    "type": "(i32 i32) -> (i32)"
+    "name": "D85L",
+    "kind": "global",
+    "index": 2,
+    "type": ""
    },
    {
-    "name": "OmYl",
-    "kind": "func",
-    "index": 261,
-    "type": "() -> ()"
-   },
-   {
-    "name": "iYjN",
+    "name": "ey7p",
     "kind": "func",
     "index": 223,
     "type": "(i32 i32 i32 i32) -> (i32)"
    },
    {
-    "name": "ArMJ",
-    "kind": "func",
-    "index": 261,
-    "type": "() -> ()"
-   },
-   {
-    "name": "XAqQ",
+    "name": "kdXB",
     "kind": "func",
     "index": 213,
     "type": "(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)"
@@ -1223,7 +1223,7 @@
      "bytes": 23
     }
    ],
-   "module_name": "6d27025e50616e2a.821",
+   "module_name": "5fc2f12c49c427ea.821",
    "producers": {}
   },
   "strings": [
@@ -1473,15 +1473,6 @@
  },
  "history": [
   {
-   "build": "tjvbl.ddc90569",
-   "at": "2026-12-05T01:40:29+09:00",
-   "size": 429190,
-   "sha256": "a39e1d11f8b8c295",
-   "functions": 258,
-   "exports": 10,
-   "imports": 5
-  },
-  {
    "build": "c6caxy.bad429cd",
    "at": "2026-12-08T00:10:18+09:00",
    "size": 429190,
@@ -1576,6 +1567,15 @@
    "at": "2026-12-19T01:24:50+09:00",
    "size": 429190,
    "sha256": "28862d2ce78c0e16",
+   "functions": 258,
+   "exports": 10,
+   "imports": 5
+  },
+  {
+   "build": "6mv4m.1f885a5a",
+   "at": "2026-12-22T00:53:55+09:00",
+   "size": 429190,
+   "sha256": "eff941fa1e173d50",
    "functions": 258,
    "exports": 10,
    "imports": 5

@@ -1,385 +1,853 @@
 export const id = 144;
-export const ids = [144, 203];
+export const ids = [144];
 export const modules = {
-  43607: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Le,
-      installListedShaderPack: () => Re
+  39076: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => AE,
+      c: () => PE,
+      f: () => DE,
+      h: () => CE,
+      l: () => cE,
+      m: () => eE
     });
-    var Me = Ne(7942),
-      qe = Ne(5816),
-      ye = Ne(1541),
-      Ye = Ne(10217),
-      te = Ne(5808),
-      le = Ne(5800),
-      se = Ne(5839),
-      Qe = Ne(10258),
-      xe = Ne(10244);
-    async function Re(ee) {
-      const Pe = await (0, Ye.loadPageShaderPackCompiler)();
-      if (null === Pe) return {
-        kind: "failed",
-        reason: "compiler"
-      };
-      const Ne = await Le(ee, Pe);
-      return "failed" === Ne.kind ? Ne : await (0, Qe.saveShaderPack)(Ne.stored, Pe) ? ((0, le.i)(), (0, se.noteShaderPackPresetV2Changed)(), Ne) : {
-        kind: "failed",
-        reason: "save"
-      }
+    var uE = XE(86),
+      OE = XE(1652),
+      pE = XE(25);
+    let lE = !1;
+    const UE = new OE.c;
+
+    function DE() {
+      const [EE, mE] = (0, uE.useState)(lE);
+      return (0, uE.useEffect)((() => (mE(lE), UE.add(mE))), []), EE
     }
-    async function Le(ee, Pe) {
-      const Ne = await async function(ee) {
-        let {
-          packId: Pe,
-          sourceHash: Ne
-        } = ee;
-        try {
-          const ee = await fetch(`${ye.clientSideServerUrls.s3Url}/${(0,Me.Q)(Pe,Ne)}`, {
-            headers: {
-              Accept: "application/json"
-            }
-          });
-          if (!ee.ok) return console.error(`Failed to download shader pack ${Pe} (${ee.status})`), null;
-          const qe = await ee.json();
-          return "object" !== typeof qe || null === qe ? (console.error(`Shader pack ${Pe}'s source isn't an object`), null) : qe
-        } catch (qe) {
-          return console.error(`Failed to download shader pack ${Pe}`, qe), null
+    const qE = 800;
+
+    function CE(EE) {
+      return JE(EE + qE)
+    }
+    const IE = 600;
+
+    function cE(EE) {
+      return JE(EE + IE)
+    }
+    let LE = 0,
+      ME = 0;
+
+    function eE(EE) {
+      (0, uE.useEffect)((() => {
+        if (EE) return oE(LE + 1, ME), () => {
+          oE(LE - 1, ME)
         }
-      }(ee);
-      if (null === Ne) return {
-        kind: "failed",
-        reason: "download"
-      };
-      const {
-        apiVersion: Ye,
-        keepCircleShadows: le
-      } = Ne;
-      if (!(0, te.i)(Ye)) return {
-        kind: "failed",
-        reason: "apiVersion"
-      };
-      const se = (0, qe.s)(Ne.files);
-      if ("string" === typeof se) return console.error(`A listed shader pack breaks the pack rules: ${se}`), {
-        kind: "failed",
-        reason: "invalid"
-      };
-      const Re = await (0, xe.l)(Pe, se);
-      if (!1 === (null === Re || void 0 === Re ? void 0 : Re.ok)) return {
-        kind: "failed",
-        reason: "errors"
-      };
-      const Le = {
-        manifest: (0, Me.q)(ee, {
-          apiVersion: Ye,
-          keepCircleShadows: le
-        }),
-        files: se
-      };
-      return {
-        kind: "loaded",
-        stored: (0, Qe.toStoredShaderPack)(Le, Re, {
-          packId: ee.packId,
-          sourceHash: ee.sourceHash
-        })
-      }
+      }), [EE])
+    }
+
+    function AE(EE) {
+      (0, uE.useEffect)((() => {
+        if (EE) return pE.e.set({
+          isChatFoldedByPostMatch: !0
+        }), () => {
+          pE.e.set({
+            isChatFoldedByPostMatch: !1
+          })
+        }
+      }), [EE])
+    }
+
+    function PE(EE) {
+      (0, uE.useEffect)((() => {
+        if (EE) return oE(LE, ME + 1), () => {
+          oE(LE, ME - 1)
+        }
+      }), [EE])
+    }
+
+    function oE(EE, mE) {
+      LE = EE, ME = mE, pE.e.set({
+        isUiHiddenByPostMatch: EE > 0
+      });
+      const XE = EE + mE > 0;
+      XE !== lE && (lE = XE, UE.forEach((EE => {
+        EE(XE)
+      })))
+    }
+
+    function JE(EE) {
+      const [mE, XE] = (0, uE.useState)(null);
+      return (0, uE.useEffect)((() => {
+        const mE = EE - performance.now();
+        if (mE <= 0) return void XE(EE);
+        const uE = window.setTimeout((() => {
+          XE(EE)
+        }), mE);
+        return () => {
+          window.clearTimeout(uE)
+        }
+      }), [EE]), mE === EE || performance.now() >= EE
     }
   },
-  55014: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      followListingUpdates: () => me
+  39056: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => OE
     });
-    var Me = Ne(141),
-      qe = Ne(23),
-      ye = Ne(2006),
-      Ye = Ne(1464),
-      te = Ne(10217),
-      le = Ne(5808),
-      se = Ne(5800),
-      Qe = Ne(43607),
-      xe = Ne(10258),
-      Re = Ne(5822);
-    const Le = ["apiVersion", "invalid", "errors"];
-    async function me(ee, Pe) {
-      const Ne = await Ye.userContextManager.getCurrentUserContext(),
-        me = await ye.c.getShaderPackVersions(Ne, [Pe.packId]),
-        he = function(ee, Pe, Ne) {
-          var Me;
-          if (void 0 === Ne || "unlisted" === Ne.status) return {
-            kind: "none"
-          };
-          if ("banned" === Ne.status) return {
-            kind: "remove"
-          };
-          if (!(0, le.i)(Ne.apiVersion)) return {
-            kind: "none"
-          };
-          const {
-            sourceHash: qe,
-            name: ye,
-            ownerName: Ye,
-            description: te
-          } = Ne;
-          return qe !== Pe.sourceHash && qe !== Pe.rejectedSourceHash ? {
-            kind: "update",
-            sourceHash: qe,
-            name: ye,
-            ownerName: Ye,
-            description: te
-          } : ye !== ee.manifest.name || Ye !== ee.manifest.author || (te || null) !== (null !== (Me = ee.manifest.description) && void 0 !== Me ? Me : null) ? {
-            kind: "rename",
-            name: ye,
-            ownerName: Ye,
-            description: te
-          } : {
-            kind: "none"
-          }
-        }(ee, Pe, (0, Me.e)(me, Pe.packId));
-      if ("update" === he.kind && "landingPage" !== qe.d.get("gameState")) return !1;
-      const ue = "update" === he.kind || "rename" === he.kind,
-        He = ue ? await (0, te.loadPageShaderPackCompiler)() : null;
-      if (ue && null === He) return console.warn(`Didn't follow shader pack ${Pe.packId}'s listing: the shader pack compiler couldn't load`), !0;
-      const Xe = await async function(ee, Pe, Ne, Me) {
-        switch (Ne.kind) {
-          case "none":
-            return;
-          case "remove":
-            return null;
-          case "rename":
-            return {
-              ...ee, manifest: {
-                ...ee.manifest,
-                name: Ne.name,
-                author: Ne.ownerName,
-                description: Ne.description || null
-              }
+    var uE = XE(39062);
+
+    function OE() {
+      return (0, uE.d)("Leave current game and play recording?")
+    }
+  },
+  39072: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => pE,
+      f: () => UE,
+      j: () => lE
+    });
+    var uE = XE(1850),
+      OE = XE(12875);
+    const pE = "Failed to load recording";
+
+    function lE(EE, mE, XE) {
+      var pE;
+      console.error(mE), uE.NotificationProvider.showAlertPopup({
+        title: EE,
+        subtitle: null !== (pE = (0, OE.l)(mE)) && void 0 !== pE ? pE : XE,
+        confirmText: "OK"
+      })
+    }
+
+    function UE(EE) {
+      lE(pE, EE, OE.c.cantOpen.text)
+    }
+  },
+  39044: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => cE,
+      g: () => IE,
+      j: () => LE
+    });
+    var uE = XE(86),
+      OE = XE(2630),
+      pE = XE(39050),
+      lE = XE(460);
+    const UE = "Someone";
+    class DE {
+      constructor(EE, mE) {
+        this.found = EE, this.scope = mE, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = EE.me, this.myTeam = null === EE.me ? void 0 : EE.teams.get(EE.me), this.subject = EE.ownRecording || "me" === mE ? EE.me : null
+      }
+      shows(EE) {
+        const {
+          me: mE,
+          myTeam: XE
+        } = this, uE = "me" === this.scope;
+        switch (EE.kind) {
+          case "kill":
+            return !uE || EE.killer === mE || EE.victim === mE;
+          case "death":
+            return !uE || EE.victim === mE;
+          case "bed":
+            return !uE || EE.breaker === mE || EE.team === XE;
+          case "feed":
+            return !uE || EE.actor === mE || EE.targetId === mE;
+          case "armour":
+            return !uE && !this.found.ownRecording || EE.player === mE;
+          case "upgrade":
+            return !uE && !this.found.ownRecording || EE.team === XE
+        }
+      }
+      marker(EE) {
+        const {
+          subject: mE
+        } = this, XE = null === mE ? void 0 : this.myTeam;
+        switch (EE.kind) {
+          case "kill": {
+            const XE = EE.streak > 0 ? ` \xb7 ${EE.streak} kill streak` : "",
+              uE = `${EE.finalKill?"Final kill: ":""}${this.name(EE.killer)} eliminated ${this.name(EE.victim,"you")}${XE}`;
+            if (EE.victim === mE) return {
+              KI: EE.KI,
+              icon: "skull",
+              tone: "bad",
+              label: uE
             };
-          case "update": {
-            if (null === Me) return;
-            const {
-              sourceHash: qe,
-              name: ye,
-              ownerName: Ye,
-              description: te
-            } = Ne, le = await (0, Qe.d)({
-              packId: Pe.packId,
-              sourceHash: qe,
-              name: ye,
-              ownerName: Ye,
-              description: te
-            }, Me);
-            if ("loaded" === le.kind && null !== le.stored.validation) return le.stored;
-            const se = "failed" === le.kind ? le.reason : "no WebGPU device could check it";
-            return console.warn(`Didn't update shader pack ${Pe.packId}: ${se}`), "failed" === le.kind && Le.includes(le.reason) ? {
-              ...ee,
-              listing: {
-                ...Pe,
-                rejectedSourceHash: qe
-              }
-            } : void 0
+            const OE = EE.finalKill ? "star" : EE.streak > 0 ? "fire" : "swords";
+            return {
+              KI: EE.KI,
+              icon: OE,
+              tone: EE.killer === mE ? "good" : "neutral",
+              label: uE
+            }
+          }
+          case "death":
+            return {
+              KI: EE.KI, icon: "skull", tone: EE.victim === mE ? "bad" : "neutral", label: `${this.name(EE.victim)} died`
+            };
+          case "bed": {
+            var uE;
+            const OE = null === EE.breaker ? null !== (uE = EE.breakerName) && void 0 !== uE ? uE : "Something" : this.name(EE.breaker),
+              pE = EE.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,lE.u)(EE.team)} bed`,
+              UE = EE.team === XE ? "bad" : EE.breaker === mE && null !== mE ? "good" : "neutral";
+            return {
+              KI: EE.KI,
+              icon: "hammer",
+              tone: UE,
+              label: `${OE} broke ${pE}`
+            }
+          }
+          case "feed": {
+            const mE = null === EE.targetId ? EE.targetName : this.name(EE.targetId, "you"),
+              XE = null === mE ? "" : ` \u2192 ${mE}`,
+              uE = "" === EE.withItem ? "" : ` (${EE.withItem})`;
+            return {
+              KI: EE.KI,
+              icon: "flag",
+              tone: "neutral",
+              label: `${this.name(EE.actor)}${XE}${uE}`
+            }
+          }
+          case "armour":
+            return {
+              KI: EE.KI, icon: "shield", tone: EE.player === mE ? "good" : "neutral", label: `${this.name(EE.player)} got ${EE.material} armour`
+            };
+          case "upgrade": {
+            const mE = EE.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,lE.u)(EE.team)} team`;
+            return {
+              KI: EE.KI,
+              icon: "angles-up",
+              tone: EE.team === XE ? "good" : "neutral",
+              label: `${mE} upgraded armour to ${EE.tier}`
+            }
           }
         }
-      }(ee, Pe, he, He);
-      return void 0 === Xe || (await (0, xe.replaceShaderPack)(ee, Xe, He) ? (null !== Xe && Xe.files === ee.files || (0, se.i)(), !0) : (console.warn("Didn't apply the shader pack listing's update: the stored pack changed or couldn't be written"), JSON.stringify(await (0, Re.f)()) === JSON.stringify(ee)))
-    }
-  },
-  10244: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Qe,
-      h: () => Le,
-      l: () => xe
-    });
-    var Me = Ne(5773),
-      qe = Ne(10251),
-      ye = Ne(10258),
-      Ye = Ne(5842),
-      te = Ne(806);
-    const le = 100,
-      se = ["Not implemented as constant expression", "invalid `switch` case selector value"];
-
-    function Qe(ee) {
-      var Pe;
-      const Ne = null !== (Pe = ee.warnings) && void 0 !== Pe ? Pe : [],
-        Me = ee.errors.length > 0 && 0 === ee.moreErrors && ee.errors.every((ee => null !== ee.file && se.some((Pe => ee.message.includes(Pe))) && Ne.some((Pe => Pe.file === ee.file && Pe.line === ee.line))));
-      return Me ? {
-        forWarnings: Me,
-        errors: Ne,
-        warnings: []
-      } : {
-        forWarnings: Me,
-        errors: ee.errors,
-        warnings: Ne
+      }
+      name(EE) {
+        let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
+        return EE === this.me && this.found.ownRecording ? mE : this.found.names.get(EE) || UE
       }
     }
-
-    function xe(ee, Pe, Ne) {
-      let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, te.y)();
-      return Re(ee, ee.fn(Pe, (0, Ye.shaderPackTextures)()), Ne, Me)
-    }
-    async function Re(ee, Pe, Ne, qe) {
-      if (Pe.errors.length > 0) return me(ee, Pe.errors, Pe);
-      const ye = await
-      function(ee) {
-        return (0, te.c)(ee, "validate the shader pack")
-      }(qe);
-      if (!ye) return null;
-      if (void 0 !== Ne && (0, Me.v)(Ne)) return me(ee, [], Pe);
-      const Ye = await async function(ee) {
+    var qE = XE(1652);
+    const CE = new class {
+      constructor(EE, mE, XE) {
+        this.scan = EE, this.replayId = mE, this.playbackMark = XE, this.listeners = new qE.c, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
+      }
+      async open(EE, mE) {
+        var XE, uE;
+        const OE = ++this.opens;
+        this.opening.add(OE), this.crop = null;
+        const pE = this.startScan(EE, OE);
         try {
-          return await ee.requestDevice()
-        } catch (Pe) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", Pe), null
+          await mE()
+        } catch (qE) {
+          var lE;
+          throw this.opening.delete(OE), null === (lE = this.scanning.get(OE)) || void 0 === lE || lE.abort(), this.showSettled(), qE
         }
-      }(ye);
-      if (!Ye) return null;
-      let le = !1;
-      Ye.lost.then((() => {
-        le = !0
-      }));
-      try {
-        const Ne = await Promise.all(Pe.validationModules.map((Pe => async function(ee, Pe, Ne) {
-          Pe.pushErrorScope("validation");
-          const Me = Pe.createShaderModule({
-              code: Ne.code
-            }),
-            qe = Pe.popErrorScope(),
-            {
-              messages: ye
-            } = await Me.getCompilationInfo(),
-            Ye = ye.filter((ee => "error" === ee.type)).map((Pe => ee.mapValidationMessage(Ne, Pe))),
-            te = await qe;
-          te && 0 === Ye.length && Ye.push({
-            file: null,
-            line: 0,
-            message: te.message,
-            variants: [Ne.key]
-          });
-          return Ye
-        }(ee, Ye, Pe))));
-        return le ? null : me(ee, ee.PU(Ne.flat()), Pe)
-      } catch (se) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", se), null
-      } finally {
-        Ye.destroy()
+        this.opening.delete(OE);
+        const UE = this.replayId(),
+          DE = this.playbackMark();
+        null !== UE && OE > (null !== (XE = null === (uE = this.settled) || void 0 === uE ? void 0 : uE.open) && void 0 !== XE ? XE : this.shownOpen) && (this.settled = {
+          open: OE,
+          replayId: UE,
+          scan: pE,
+          openedMark: DE
+        }), this.showSettled()
       }
-    }
-    async function Le(ee, Pe) {
-      var Ne, Me;
-      let le = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => Pe.fn((0, ye.storedShaderPackFiles)(ee), (0, Ye.shaderPackTextures)());
-      if (!(0, ye.shaderPackNeedsCheck)(ee, Pe) || (0, ye.isOtherApiVersion)(ee) || null !== (Ne = ee.validation) && void 0 !== Ne && Ne.failedInGame) return ee;
-      const se = await Re(Pe, le(), (0, qe.shippedPresetOf)(ee), (0, te.y)());
-      if (!se) return ee;
-      const Qe = !1 === (null === (Me = ee.validation) || void 0 === Me ? void 0 : Me.ok) && !ee.validation.fromRecheck,
-        xe = {
-          ...ee,
-          validation: Qe ? se : {
-            ...se,
-            fromRecheck: !0
+      noteCrop(EE, mE, XE) {
+        var uE;
+        const OE = (null === (uE = this.shown) || void 0 === uE ? void 0 : uE.replayId) === EE ? this.shown : null;
+        this.crop = OE && {
+          fromId: EE,
+          scan: OE.scan,
+          crops: [...OE.crops, {
+            start: mE,
+            end: XE
+          }]
+        }, this.noteReplayId(this.replayId())
+      }
+      noteReplayId(EE) {
+        const {
+          crop: mE
+        } = this;
+        null !== mE && null !== EE && EE !== mE.fromId && (this.crop = null, this.show(EE, mE.scan, mE.crops, null))
+      }
+      momentsFor(EE) {
+        return null !== this.shown && this.shown.replayId === EE ? this.shown.moments : null
+      }
+      scopeFor(EE) {
+        return null !== this.shown && this.shown.replayId === EE ? this.shown.scan.scope : null
+      }
+      openedMarkFor(EE) {
+        return null !== this.shown && this.shown.replayId === EE ? this.shown.openedMark : null
+      }
+      chooseScope(EE, mE) {
+        var XE;
+        (null === (XE = this.shown) || void 0 === XE ? void 0 : XE.replayId) === EE && (this.shown.scan.scope = mE, this.changed())
+      }
+      subscribe(EE) {
+        return this.listeners.add(EE)
+      }
+      startScan(EE, mE) {
+        const XE = {
+            found: null,
+            scope: null
+          },
+          uE = new AbortController;
+        return this.scanning.set(mE, uE), this.scan(EE, uE.signal).then((EE => {
+          var mE;
+          XE.found = EE, (null === (mE = this.shown) || void 0 === mE ? void 0 : mE.scan) === XE && this.show(this.shown.replayId, XE, this.shown.crops, this.shown.openedMark)
+        }), (EE => {
+          console.error(EE)
+        })).finally((() => {
+          this.scanning.delete(mE)
+        })), XE
+      }
+      showSettled() {
+        const {
+          settled: EE
+        } = this;
+        if (null !== EE && ![...this.opening].some((mE => mE > EE.open)) && (this.settled = null, this.replayId() === EE.replayId)) {
+          for (const [mE, XE] of this.scanning) mE < EE.open && XE.abort();
+          this.shownOpen = EE.open, this.show(EE.replayId, EE.scan, [], EE.openedMark)
+        }
+      }
+      show(EE, mE, XE, uE) {
+        const OE = mE.found && XE.reduce(((EE, mE) => function(EE, mE, XE) {
+          const uE = EE.moments.filter((EE => EE.KI >= mE && EE.KI <= XE)).map((EE => ({
+            ...EE,
+            KI: EE.KI - mE
+          })));
+          return {
+            ...EE,
+            moments: uE
           }
-        };
-      return await (0, ye.replaceShaderPack)(ee, xe, Pe) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), xe
+        }(EE, mE.start, mE.end)), mE.found);
+        this.shown = {
+          replayId: EE,
+          scan: mE,
+          crops: XE,
+          moments: OE,
+          openedMark: uE
+        }, this.changed()
+      }
+      changed() {
+        this.listeners.forEach((EE => {
+          EE()
+        }))
+      }
+    }((async function(EE, mE) {
+      var uE;
+      if (EE.byteLength > (null !== (uE = (0, pE.d)().maxBytes) && void 0 !== uE ? uE : 1 / 0)) return null;
+      const OE = EE.slice(),
+        lE = await XE.e(294).then((() => XE(44125)));
+      if (mE.aborted) return null;
+      const UE = new lE.default;
+      return new Promise(((EE, XE) => {
+        mE.addEventListener("abort", (() => {
+          UE.terminate(), EE(null)
+        })), UE.onmessage = mE => {
+          UE.terminate(), EE(mE.data)
+        }, UE.onerror = EE => {
+          UE.terminate(), XE(new Error(`Reading the replay's moments failed: ${EE.message}`))
+        }, UE.postMessage(OE, [OE.buffer])
+      }))
+    }), (() => {
+      var EE, mE;
+      return null !== (EE = null === (mE = OE.gameBridge.latest("replay")) || void 0 === mE ? void 0 : mE.id) && void 0 !== EE ? EE : null
+    }), (() => {
+      var EE, mE;
+      return null !== (EE = null === (mE = OE.gameBridge.latest("replayEdits")) || void 0 === mE ? void 0 : mE.playbackMark) && void 0 !== EE ? EE : null
+    }));
+
+    function IE(EE, mE) {
+      return CE.open(EE, (() => (0, pE.d)().open(EE, mE)))
     }
 
-    function me(ee, Pe, Ne) {
-      return {
-        headerVersion: (0, ye.pageShaderPackValidationVersion)(ee),
-        ok: 0 === Pe.length,
-        errors: Pe.slice(0, le),
-        moreErrors: Math.max(0, Pe.length - le),
-        offInStrict: Ne.offInStrict,
-        warnings: Ne.warnings
+    function cE(EE, mE, XE) {
+      CE.noteCrop(EE, mE, XE)
+    }
+
+    function LE(EE) {
+      const [, mE] = (0, uE.useReducer)((EE => EE + 1), 0);
+      (0, uE.useEffect)((() => (mE(), CE.subscribe(mE))), []), (0, uE.useEffect)((() => {
+        CE.noteReplayId(EE)
+      }), [EE]);
+      const XE = CE.momentsFor(EE),
+        OE = CE.openedMarkFor(EE),
+        pE = CE.scopeFor(EE),
+        lE = null === XE || null === XE.me ? "all" : null !== pE && void 0 !== pE ? pE : XE.ownRecording ? "me" : "all",
+        qE = (0, uE.useMemo)((() => null === XE ? [] : function(EE, mE) {
+          const XE = new DE(EE, null === EE.me ? "all" : mE);
+          return EE.moments.filter((EE => XE.shows(EE))).map((EE => XE.marker(EE)))
+        }(XE, lE)), [XE, lE]),
+        IE = (0, uE.useCallback)((mE => {
+          null !== EE && CE.chooseScope(EE, mE)
+        }), [EE]);
+      return (0, uE.useMemo)((() => {
+        if (null === XE || 0 === XE.moments.length) return null;
+        const EE = null === XE.me ? null : XE.ownRecording ? "Me" : XE.names.get(XE.me) || UE,
+          mE = XE.ownRecording ? null : OE;
+        return {
+          markers: qE,
+          followed: EE,
+          scope: lE,
+          onScopeChange: IE,
+          gameMark: mE
+        }
+      }), [XE, qE, IE, OE, lE])
+    }
+  },
+  39030: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => pE
+    });
+    var uE = XE(2682),
+      OE = XE(6635);
+
+    function pE() {
+      const EE = (0, OE.i)(),
+        mE = (0, uE.j)("replay", (EE => null !== EE));
+      return EE || mE
+    }
+  },
+  39038: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => ME,
+      h: () => eE,
+      k: () => AE
+    });
+    var uE = XE(2630),
+      OE = XE(2656),
+      pE = XE(12867),
+      lE = XE(12875),
+      UE = XE(6635),
+      DE = XE(39044),
+      qE = XE(39056),
+      CE = XE(39070),
+      IE = XE(2200);
+    let cE = !1;
+    const LE = new Set;
+
+    function ME(EE) {
+      return LE.has(EE)
+    }
+    async function eE(EE) {
+      await JE(await (0, pE.e)(EE))
+    }
+    async function AE(EE, mE) {
+      if (!cE && PE(EE)) {
+        cE = !0;
+        try {
+          if (!await (0, qE.b)() || !PE(EE)) return;
+          const uE = await (0, pE.e)(EE).catch((mE => {
+            var XE;
+            mE instanceof Error && mE.message === lE.c.matchNotKept.text && (LE.add(EE), (null === (XE = OE.d.values.matchReplay) || void 0 === XE ? void 0 : XE.key) === EE && OE.d.apply({
+              matchReplay: null
+            }));
+            throw mE
+          }));
+          if (!PE(EE)) return;
+          (0, IE.k)();
+          const {
+            pathname: UE,
+            search: DE
+          } = window.location;
+          UE.startsWith("/play/") && (0, CE.j)(UE + DE);
+          try {
+            await JE({
+              bytes: uE.bytes,
+              source: {
+                ...uE.source,
+                followEntityId: mE
+              }
+            })
+          } catch (XE) {
+            throw oE() && (0, CE.j)("/"), XE
+          }
+        } finally {
+          cE = !1
+        }
+      }
+    }
+
+    function PE(EE) {
+      var mE;
+      return (null === (mE = OE.d.values.matchReplay) || void 0 === mE ? void 0 : mE.key) === EE && oE() && !(0, UE.d)()
+    }
+
+    function oE() {
+      const {
+        websocketUrl: EE,
+        replay: mE
+      } = uE.gameBridge.latest("connectedGame");
+      return null !== EE && !mE
+    }
+    async function JE(EE) {
+      (0, UE.f)(!0), await (0, DE.g)(EE.bytes, EE.source), uE.gameBridge.send("setReplayPlaying", !0)
+    }
+  },
+  7961: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => cE
+    });
+    var uE = XE(1392),
+      OE = XE.n(uE),
+      pE = XE(1897),
+      lE = XE(2001),
+      UE = XE(5207),
+      DE = XE(848),
+      qE = XE(5154),
+      CE = XE(6553),
+      IE = XE(1412);
+
+    function cE(EE) {
+      let {
+        game: mE
+      } = EE;
+      const XE = (0, DE.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        uE = (0, qE.e)(mE, XE),
+        cE = (0, UE.g)(uE),
+        LE = void 0 !== cE.blurhash;
+      return (0, IE.jsxs)("div", {
+        className: "SchematicImageContainer",
+        children: [cE.isLoading && !LE && (0, IE.jsx)(lE.b, {
+          loaderType: "Secondary"
+        }), !cE.failed && (null !== cE.src || LE) && (0, IE.jsx)("div", {
+          className: OE()("SchematicImage", CE.k, {
+            SchematicImageFadeIn: cE.fadeIn && !LE
+          }),
+          style: (0, CE.g)(cE),
+          children: (0, IE.jsx)(CE.d, {
+            image: cE
+          })
+        }), cE.failed && (0, IE.jsx)("div", {
+          className: "SchematicImageError",
+          children: (0, IE.jsx)(pE.d, {
+            name: "face-dizzy"
+          })
+        })]
+      })
+    }
+  },
+  38813: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => pE
+    });
+    var uE = XE(7013),
+      OE = XE(7001);
+
+    function pE(EE) {
+      let {
+        children: mE,
+        showing: XE,
+        globallyUniqueKey: pE,
+        alwaysMountChildren: lE = !1,
+        doGameplayStartStopOnShow: UE = !0,
+        keepsMovement: DE = !1
+      } = EE;
+      return (0, OE.c)(!0, XE, pE, DE), (0, uE.e)(UE, XE), XE || lE ? mE : null
+    }
+  },
+  12805: (EE, mE, XE) => {
+    XE.d(mE, {
+      C: () => HE,
+      E: () => hE,
+      F: () => jE,
+      I: () => AE,
+      M: () => iE,
+      P: () => ME,
+      c: () => bE,
+      g: () => yE,
+      j: () => LE,
+      m: () => JE,
+      o: () => TE,
+      p: () => CE,
+      r: () => DE,
+      s: () => qE,
+      v: () => IE,
+      x: () => cE,
+      z: () => eE
+    });
+    var uE = XE(86),
+      OE = XE(4989),
+      pE = XE(4396),
+      lE = XE(33),
+      UE = XE(6663);
+    const DE = 8,
+      qE = "InGameHeaderContainer",
+      CE = "TopLeftStack",
+      IE = `.${qE}, .${CE}`,
+      cE = "TopRightElements",
+      LE = "--InGameHeaderRowsHeight";
+
+    function ME(EE, mE, XE) {
+      const uE = new ResizeObserver((() => {
+        const uE = `${EE.offsetHeight}px`;
+        mE.style.getPropertyValue(XE) !== uE && mE.style.setProperty(XE, uE)
+      }));
+      return uE.observe(EE), () => {
+        uE.disconnect(), mE.style.removeProperty(XE)
+      }
+    }
+    const eE = "TopRightAlerts";
+
+    function AE(EE) {
+      const [mE] = (0, OE.b)(), [XE, pE] = (0, uE.useState)(!1);
+      return (0, uE.useLayoutEffect)((() => {
+        if (!EE) return;
+        const mE = document.querySelector(IE),
+          XE = document.querySelector(`.${cE}`),
+          uE = () => {
+            const uE = EE.getBoundingClientRect(),
+              OE = mE ? mE.getBoundingClientRect().right : 0,
+              lE = XE ? XE.getBoundingClientRect().left : window.innerWidth,
+              UE = uE.left < OE + DE,
+              qE = uE.right > lE - DE;
+            pE(UE || qE)
+          };
+        uE();
+        const OE = new ResizeObserver(uE);
+        return OE.observe(EE), mE && OE.observe(mE), XE && OE.observe(XE), () => {
+          OE.disconnect()
+        }
+      }), [EE, mE]), XE
+    }
+    const PE = `.InGameUi .${qE}, .InGameUi .${CE}`,
+      oE = [PE, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      JE = `.InGameUi .${cE}`,
+      TE = `${JE} .${UE.b}`,
+      yE = "cornerPushed",
+      bE = 1e3;
+
+    function HE(EE, mE, XE) {
+      for (const uE of XE) mE.includes(uE) || EE.observe(uE);
+      for (const uE of mE) XE.includes(uE) || EE.unobserve(uE);
+      return XE
+    }
+
+    function hE(EE, mE) {
+      return zE(EE).some((EE => QE(EE, mE)))
+    }
+
+    function jE(EE, mE) {
+      return zE(EE).some((EE => {
+        var XE;
+        return EE.getBoundingClientRect().bottom > mE.top && 0 !== (null === (XE = EE.closest(`.${UE.i}-exit`)) || void 0 === XE ? void 0 : XE.getBoundingClientRect().height) && QE(EE, mE)
+      }))
+    }
+
+    function zE(EE) {
+      return Array.from(EE.querySelectorAll(`:scope > .${UE.i} .NotificationToast`))
+    }
+
+    function QE(EE, mE) {
+      const XE = EE.getBoundingClientRect(),
+        uE = new DOMMatrixReadOnly(getComputedStyle(EE).transform).m41;
+      return XE.width > 0 && mE.left < XE.right - uE + DE && mE.right > XE.left - uE - DE
+    }
+    const SE = {
+      top: null,
+      bottom: null,
+      belowToasts: null
+    };
+
+    function iE(EE) {
+      let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : EE,
+        XE = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        OE = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [UE, qE] = (0, uE.useState)(SE), CE = (0, uE.useRef)(null);
+      return (0, uE.useLayoutEffect)((() => {
+        if (!EE) return;
+        const uE = new ResizeObserver((() => {
+          ME()
+        }));
+        uE.observe(EE), mE && mE !== EE && uE.observe(mE);
+        let UE = [],
+          IE = null;
+
+        function cE(EE, mE, XE) {
+          qE((uE => uE.top === EE && uE.bottom === mE && uE.belowToasts === XE ? uE : {
+            top: EE,
+            bottom: mE,
+            belowToasts: XE
+          }))
+        }
+
+        function LE(EE) {
+          var XE, uE;
+          const OE = null !== (XE = null === mE || void 0 === mE || null === (uE = mE.offsetParent) || void 0 === uE ? void 0 : uE.getBoundingClientRect().top) && void 0 !== XE ? XE : 0;
+          return Math.ceil(EE + DE / 2) - Math.round(OE)
+        }
+
+        function ME() {
+          var mE;
+          const pE = EE.getBoundingClientRect(),
+            lE = Math.ceil(pE.bottom),
+            qE = function() {
+              var EE, mE;
+              const XE = oE.map((EE => document.querySelector(EE))).filter((EE => null !== EE));
+              IE = OE ? document.querySelector(TE) : null;
+              const pE = null === (EE = IE) || void 0 === EE ? void 0 : EE.closest(JE),
+                lE = null === (mE = IE) || void 0 === mE ? void 0 : mE.closest(`.${eE}`);
+              return UE = HE(uE, UE, IE && pE && lE ? [...XE, IE, pE, lE] : XE), XE
+            }(),
+            CE = function(EE) {
+              if (!IE) return null;
+              const mE = IE.getBoundingClientRect();
+              return mE.height <= 0 ? null : hE(IE, EE) ? LE(mE.bottom) : null
+            }(pE),
+            ME = qE.filter((EE => {
+              const mE = EE.getBoundingClientRect();
+              return mE.width > 0 && mE.height > 0 && pE.left < mE.right + DE && pE.right > mE.left - DE
+            }));
+          if (0 === ME.length && !XE) return void cE(null, lE, CE);
+          const AE = qE.find((EE => EE.matches(PE)));
+          cE(LE(Math.max(null !== (mE = null === AE || void 0 === AE ? void 0 : AE.getBoundingClientRect().bottom) && void 0 !== mE ? mE : 0, ...ME.map((EE => EE.getBoundingClientRect().bottom)))), lE, CE)
+        }
+        CE.current = ME;
+        const AE = setInterval(ME, bE);
+        ME(), window.addEventListener("resize", ME);
+        const yE = (0, lE.q)(pE.d, ME);
+        return () => {
+          CE.current = null, uE.disconnect(), clearInterval(AE), window.removeEventListener("resize", ME), yE()
+        }
+      }), [EE, mE, XE, OE]), (0, uE.useLayoutEffect)((() => {
+        var EE;
+        null === (EE = CE.current) || void 0 === EE || EE.call(CE)
+      }), [UE.top, UE.belowToasts]), UE
+    }
+  },
+  12867: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => eE,
+      i: () => ME,
+      l: () => LE,
+      p: () => cE
+    });
+    const uE = {
+      reason: "matchNotKept"
+    };
+    const OE = "replays/m/",
+      pE = "A-Za-z0-9_",
+      lE = new RegExp(`^${OE.replace(/\//g,"\\/")}\\d{8}\\/[${pE}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    var UE = XE(739),
+      DE = XE(2032),
+      qE = XE(140),
+      CE = XE(1448),
+      IE = XE(12875);
+
+    function cE() {
+      const EE = qE.currentUrl.getSearchParam(qE.MATCH_REPLAY_PARAM);
+      return null === EE ? null : (qE.currentUrl.removeSearchParam(qE.MATCH_REPLAY_PARAM), function(EE) {
+        return "string" === typeof EE && lE.test(EE)
+      }(EE) ? EE : null)
+    }
+
+    function LE() {
+      return qE.currentUrl.getSearchParam(qE.MATCH_REPLAY_PARAM)
+    }
+
+    function ME(EE) {
+      let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : LE();
+      if (null === mE) return EE;
+      const XE = new URL(EE, window.location.origin);
+      return XE.searchParams.set(qE.MATCH_REPLAY_PARAM, mE), XE.pathname + XE.search + XE.hash
+    }
+    async function eE(EE) {
+      (0, IE.h)(IE.c.matchDownloading);
+      try {
+        return {
+          bytes: await DE.b.getMatchReplay(await CE.userContextManager.getCurrentUserContext(), EE),
+          source: {
+            fileName: EE.slice(EE.lastIndexOf("/") + 1)
+          }
+        }
+      } catch (XE) {
+        const EE = XE instanceof UE.d && 435 === XE.httpCode && ("object" === typeof(mE = XE.responseBody) && null !== mE && mE.reason === uE.reason) ? IE.c.matchNotKept : IE.c.matchDownloadFailed;
+        throw new Error(EE.text, {
+          cause: XE
+        })
+      } finally {
+        (0, IE.f)(IE.c.matchDownloading)
+      }
+      var mE
+    }
+  },
+  12735: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => DE
+    });
+    var uE = XE(25),
+      OE = XE(2992),
+      pE = XE(1850),
+      lE = XE(1912),
+      UE = XE(6700);
+    const DE = async () => {
+      if ((0, lE.k)()) {
+        if (!0 !== await pE.NotificationProvider.showPromptPopup({
+            title: "controller:menusLeaveGameTitle",
+            confirmText: "controller:menusLeaveGameLeave",
+            cancelText: "controller:menusLeaveGameStay",
+            tone: "destructive"
+          }).getResult() || "inGame" !== uE.e.get("gameState")) return
+      }
+      const EE = await (0, UE.e)();
+      "stay" !== EE && "inGame" === uE.e.get("gameState") && ("save" === EE && (0, UE.j)(), (0, OE.d)())
+    }
+  },
+  39070: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => UE,
+      g: () => pE,
+      j: () => OE
+    });
+    let uE = "/";
+
+    function OE(EE) {
+      uE = EE
+    }
+
+    function pE() {
+      return uE
+    }
+    let lE = !1;
+    async function UE(EE, mE) {
+      if (!lE) {
+        lE = !0;
+        try {
+          const [{
+            reloadBloxd: uE
+          }, {
+            NotificationProvider: OE
+          }] = await Promise.all([Promise.resolve().then((() => XE(2391))), Promise.resolve().then((() => XE(1850)))]);
+          if (!EE || !0 === await OE.showPromptPopup({
+              title: "Unsaved changes",
+              subtitle: "Exit and lose your unsaved changes?",
+              confirmText: "Exit",
+              tone: "destructive",
+              cancelText: "Cancel",
+              unlockPointerKey: "replayExitUnsavedChanges"
+            }).getResult()) return void uE(mE)
+        } catch (uE) {
+          console.error("Leaving the replay failed", uE)
+        }
+        lE = !1
       }
     }
   },
-  7942: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      D: () => ye,
-      E: () => te,
-      F: () => Ye,
-      J: () => Me,
-      L: () => Re,
-      M: () => Qe,
-      Q: () => Fe,
-      R: () => xe,
-      S: () => se,
-      e: () => he,
-      f: () => He,
-      j: () => ue,
-      m: () => Le,
-      p: () => Ve,
-      q: () => me,
-      r: () => Ze,
-      u: () => le,
-      w: () => qe,
-      z: () => Se
+  39062: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => pE,
+      d: () => lE
     });
-    const Me = ["forest", "desert", "water", "night", "cave"];
-    const qe = {
-        full: {
-          width: 3840,
-          height: 2160
-        },
-        large: {
-          width: 1920,
-          height: 1080
-        },
-        thumb: {
-          width: 640,
-          height: 360
-        }
-      },
-      ye = ["popular", "updated", "newest"],
-      Ye = 3,
-      te = 32,
-      le = 300;
-
-    function se(ee, Pe) {
-      return ee.slice(0, Pe).replace(/[\uD800-\uDBFF]$/, "")
+    var uE = XE(2630),
+      OE = XE(1850);
+    async function pE(EE) {
+      return !0 === await OE.NotificationProvider.showPromptPopup({
+        title: EE,
+        confirmText: "general:yes",
+        cancelText: "general:no"
+      }).getResult()
     }
-    const Qe = 64,
-      xe = 512,
-      Re = 18e5;
-
-    function Le(ee) {
-      const Pe = ee,
-        Ne = null === Pe || void 0 === Pe ? void 0 : Pe.files;
-      return "number" === typeof(null === Pe || void 0 === Pe ? void 0 : Pe.apiVersion) && "string" === typeof Pe.name && (null === Pe.author || "string" === typeof Pe.author) && (void 0 === Pe.keepCircleShadows || "boolean" === typeof Pe.keepCircleShadows) && "object" === typeof Ne && null !== Ne && Object.values(Ne).every((ee => "string" === typeof ee))
-    }
-
-    function me(ee, Pe) {
-      return {
-        apiVersion: Pe.apiVersion,
-        name: ee.name,
-        author: ee.ownerName,
-        description: ee.description || null,
-        keepCircleShadows: !0 === Pe.keepCircleShadows
-      }
-    }
-    const he = "Bloxdhub",
-      ue = "https://bloxdhub.com/shaders";
-
-    function He(ee) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(ee)}`
-    }
-    const Xe = "Screenshot generation failed.",
-      de = "Its screenshots couldn't be generated:";
-
-    function Ve(ee) {
-      var Pe;
-      return ee === Xe || null !== (Pe = null === ee || void 0 === ee ? void 0 : ee.startsWith(de)) && void 0 !== Pe && Pe
-    }
-
-    function Fe(ee, Pe) {
-      return `shaderPacks/${ee}/${Pe}.json`
-    }
-
-    function Se(ee, Pe, Ne, Me) {
-      return null === Pe.renderId ? Ze(ee, Pe.baselineVersion, Ne, Me) : `${ee}/${function(ee,Pe,Ne,Me){return`shaderPacks/${ee}/${Pe}/${Ne}-${Me}.webp`}(Pe.packId,Pe.renderId,Ne,Me)}`
-    }
-
-    function Ze(ee, Pe, Ne, Me) {
-      return `${ee}/${function(ee,Pe,Ne){return`shaderPacks/baseline/${ee}/${Pe}-${Ne}.webp`}(Pe,Ne,Me)}`
+    async function lE(EE) {
+      return null === uE.gameBridge.latest("connectedGame").websocketUrl || pE(EE)
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

@@ -1,56 +1,56 @@
-export const id = 39;
-export const ids = [39];
+export const id = 38;
+export const ids = [38];
 export const modules = {
-  10338: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      clientHintsRead: () => xe,
-      debugDeviceLines: () => Le
+  10209: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      clientHintsRead: () => IE,
+      debugDeviceLines: () => LE
     });
-    var Me = Ne(2488),
-      qe = Ne(99),
-      ye = Ne(846),
-      Ye = Ne(818),
-      te = Ne(10343),
-      le = Ne(1082),
-      se = Ne(10351);
-    let Qe = "pending";
-    const xe = (0, te.b)().then((ee => {
-      Qe = ee
+    var uE = XE(2501),
+      OE = XE(129),
+      pE = XE(848),
+      lE = XE(817),
+      UE = XE(10217),
+      DE = XE(1101),
+      qE = XE(10222);
+    let CE = "pending";
+    const IE = (0, UE.b)().then((EE => {
+      CE = EE
     }));
 
-    function Re() {
-      const ee = (0, Ye.v)(),
-        Pe = null !== ee && void 0 !== ee ? ee : (0, Ye.n)(),
-        Ne = (0, Ye.l)();
-      return [Pe ? `webgl ${Pe.vendor} / ${Pe.renderer} (${ee?"the renderer's context":"a probe"})` : "webgl ?", Ne ? `webgpu adapter ${Ne.vendor||"?"}/${Ne.architecture||"?"}` : "webgpu adapter ?"].join("; ")
+    function cE() {
+      const EE = (0, lE.q)(),
+        mE = null !== EE && void 0 !== EE ? EE : (0, lE.j)(),
+        XE = (0, lE.g)();
+      return [mE ? `webgl ${mE.vendor} / ${mE.renderer} (${EE?"the renderer's context":"a probe"})` : "webgl ?", XE ? `webgpu adapter ${XE.vendor||"?"}/${XE.architecture||"?"}` : "webgpu adapter ?"].join("; ")
     }
 
-    function Le() {
-      var ee, Pe, Ne, Ye, te, xe;
-      const Le = (0, qe.getUserAgentDetails)(),
-        me = (0, qe.getOperatingSystem)(),
-        he = (0, se.h)({
-          os: me,
+    function LE() {
+      var EE, mE, XE, lE, UE, IE;
+      const LE = (0, OE.getUserAgentDetails)(),
+        ME = (0, OE.getOperatingSystem)(),
+        eE = (0, qE.i)({
+          os: ME,
           userAgent: navigator.userAgent,
-          agent: Le,
-          appIosVersion: le.n,
-          hintsPlatformVersion: "string" === typeof Qe ? void 0 : Qe.platformVersion
+          agent: LE,
+          appIosVersion: DE.i,
+          hintsPlatformVersion: "string" === typeof CE ? void 0 : CE.platformVersion
         }),
-        ue = (0, Me.t)(navigator.platform, navigator.maxTouchPoints, ye.siteUsed, (0, qe.getWebGpuSupported)());
-      return [`os ${me} ${he}; user agent's ${null!==(ee=Le.os.name)&&void 0!==ee?ee:"?"} ${null!==(Pe=Le.os.version)&&void 0!==Pe?Pe:"?"}, platform ${navigator.platform}, touch points ${navigator.maxTouchPoints}, ${(0,qe.getPlatformType)()}`, `browser ${null!==(Ne=Le.browser.name)&&void 0!==Ne?Ne:"?"} ${null!==(Ye=Le.browser.version)&&void 0!==Ye?Ye:"?"}, engine ${null!==(te=Le.engine.name)&&void 0!==te?te:"?"} ${null!==(xe=Le.engine.version)&&void 0!==xe?xe:"?"}`, `client hints ${"string"===typeof Qe?Qe:(0,se.f)(Qe)}`, `gpu ${Re()}`, `client ${Me.r.client} (${Me.r.reason})`, `surface site ${ye.siteUsed}, subsite ${ye.subsiteUsed}${ye.isIframed?", iframed":""}, device surface ${null!==ue&&void 0!==ue?ue:"none"}`]
+        AE = (0, uE.n)(navigator.platform, navigator.maxTouchPoints, pE.siteUsed, (0, OE.getWebGpuSupported)());
+      return [`os ${ME} ${eE}; user agent's ${null!==(EE=LE.os.name)&&void 0!==EE?EE:"?"} ${null!==(mE=LE.os.version)&&void 0!==mE?mE:"?"}, platform ${navigator.platform}, touch points ${navigator.maxTouchPoints}, ${(0,OE.getPlatformType)()}`, `browser ${null!==(XE=LE.browser.name)&&void 0!==XE?XE:"?"} ${null!==(lE=LE.browser.version)&&void 0!==lE?lE:"?"}, engine ${null!==(UE=LE.engine.name)&&void 0!==UE?UE:"?"} ${null!==(IE=LE.engine.version)&&void 0!==IE?IE:"?"}`, `client hints ${"string"===typeof CE?CE:(0,qE.e)(CE)}`, `gpu ${cE()}`, `client ${uE.m.client} (${uE.m.reason})`, `surface site ${pE.siteUsed}, subsite ${pE.subsiteUsed}${pE.isIframed?", iframed":""}, device surface ${null!==AE&&void 0!==AE?AE:"none"}`]
     }
   },
-  10351: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => Qe,
-      f: () => xe,
-      h: () => te,
-      j: () => Ye,
-      n: () => le
+  10222: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => CE,
+      e: () => IE,
+      i: () => UE,
+      j: () => lE,
+      k: () => DE
     });
-    var Me = Ne(1068);
-    const qe = new Set(["NT 10.0", "10", "10.15.7", "10.15"]),
-      ye = {
+    var uE = XE(1091);
+    const OE = new Set(["NT 10.0", "10", "10.15.7", "10.15"]),
+      pE = {
         client_hints: "client hints",
         ios_app: "the iOS app's",
         in_app_browser: "the in-app browser's iOS token",
@@ -59,115 +59,115 @@ export const modules = {
         frozen_user_agent: "user agent, which may be frozen"
       };
 
-    function Ye(ee) {
-      if ("ios" === ee.os) return function(ee) {
-        if (null !== ee.appIosVersion) return {
-          version: ee.appIosVersion,
+    function lE(EE) {
+      if ("ios" === EE.os) return function(EE) {
+        if (null !== EE.appIosVersion) return {
+          version: EE.appIosVersion,
           source: "ios_app"
         };
-        const Pe = (0, Me.d)(ee.userAgent);
-        if (null !== Pe) return {
-          version: Pe,
+        const mE = (0, uE.d)(EE.userAgent);
+        if (null !== mE) return {
+          version: mE,
           source: "in_app_browser"
         };
         const {
-          browser: Ne,
-          os: qe
-        } = ee.agent;
-        if ("Safari" === Ne.name && Ne.version) return {
-          version: Ne.version,
+          browser: XE,
+          os: OE
+        } = EE.agent;
+        if ("Safari" === XE.name && XE.version) return {
+          version: XE.version,
           source: "safari"
         };
-        const ye = qe.version;
-        if ("iOS" !== qe.name || !ye) return {
+        const pE = OE.version;
+        if ("iOS" !== OE.name || !pE) return {
           source: "none",
           why: "a desktop user agent"
         };
-        const [Ye, te = 0] = ye.split(".").map(Number);
-        return Ye < 18 || 18 === Ye && te < 6 ? {
-          version: ye,
+        const [lE, UE = 0] = pE.split(".").map(Number);
+        return lE < 18 || 18 === lE && UE < 6 ? {
+          version: pE,
           source: "user_agent"
         } : {
           source: "none",
-          why: `the user agent says ${ye}, frozen from iOS 26`
+          why: `the user agent says ${pE}, frozen from iOS 26`
         }
-      }(ee);
-      const Pe = ee.hintsPlatformVersion;
-      if (Pe) return {
-        version: Pe,
+      }(EE);
+      const mE = EE.hintsPlatformVersion;
+      if (mE) return {
+        version: mE,
         source: "client_hints"
       };
-      const Ne = ee.agent.os.version;
-      return Ne ? {
-        version: Ne,
-        source: qe.has(Ne) ? "frozen_user_agent" : "user_agent"
+      const XE = EE.agent.os.version;
+      return XE ? {
+        version: XE,
+        source: OE.has(XE) ? "frozen_user_agent" : "user_agent"
       } : {
         source: "none"
       }
     }
 
-    function te(ee) {
-      const Pe = Ye(ee);
-      if ("none" === Pe.source) return Pe.why ? `? (${Pe.why})` : "?";
-      const Ne = "client_hints" === Pe.source && "windows" === ee.os ? `${le(Pe.version)}, ` : "";
-      return `${Pe.version} (${Ne}${ye[Pe.source]})`
+    function UE(EE) {
+      const mE = lE(EE);
+      if ("none" === mE.source) return mE.why ? `? (${mE.why})` : "?";
+      const XE = "client_hints" === mE.source && "windows" === EE.os ? `${DE(mE.version)}, ` : "";
+      return `${mE.version} (${XE}${pE[mE.source]})`
     }
 
-    function le(ee) {
-      const Pe = parseInt(ee, 10);
-      return Pe >= 13 ? "Windows 11" : Pe >= 1 ? "Windows 10" : "Windows 8.1 or older"
+    function DE(EE) {
+      const mE = parseInt(EE, 10);
+      return mE >= 13 ? "Windows 11" : mE >= 1 ? "Windows 10" : "Windows 8.1 or older"
     }
 
-    function se(ee) {
-      var Pe;
-      return (null !== (Pe = ee.fullVersionList) && void 0 !== Pe ? Pe : []).filter((ee => {
+    function qE(EE) {
+      var mE;
+      return (null !== (mE = EE.fullVersionList) && void 0 !== mE ? mE : []).filter((EE => {
         let {
-          brand: Pe
-        } = ee;
-        return !/not.a.brand/i.test(Pe)
+          brand: mE
+        } = EE;
+        return !/not.a.brand/i.test(mE)
       }))
     }
 
-    function Qe(ee) {
-      var Pe;
-      const Ne = se(ee),
-        Me = null !== (Pe = Ne.find((ee => {
+    function CE(EE) {
+      var mE;
+      const XE = qE(EE),
+        uE = null !== (mE = XE.find((EE => {
           let {
-            brand: Pe
-          } = ee;
-          return "Chromium" !== Pe
-        }))) && void 0 !== Pe ? Pe : Ne[0];
-      return null !== Me && void 0 !== Me ? Me : null
+            brand: mE
+          } = EE;
+          return "Chromium" !== mE
+        }))) && void 0 !== mE ? mE : XE[0];
+      return null !== uE && void 0 !== uE ? uE : null
     }
 
-    function xe(ee) {
-      const Pe = se(ee).map((ee => {
+    function IE(EE) {
+      const mE = qE(EE).map((EE => {
         let {
-          brand: Pe,
-          version: Ne
-        } = ee;
-        return `${Pe} ${Ne}`
+          brand: mE,
+          version: XE
+        } = EE;
+        return `${mE} ${XE}`
       }));
-      return `${ee.platform} ${ee.platformVersion||"?"}, ${Pe.join(", ")||"?"}, ${ee.architecture||"?"} ${ee.bitness||"?"}-bit, model ${ee.model||"?"}, mobile ${ee.mobile}`
+      return `${EE.platform} ${EE.platformVersion||"?"}, ${mE.join(", ")||"?"}, ${EE.architecture||"?"} ${EE.bitness||"?"}-bit, model ${EE.model||"?"}, mobile ${EE.mobile}`
     }
   },
-  10343: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => qe
+  10217: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => OE
     });
-    let Me = null;
+    let uE = null;
 
-    function qe() {
-      return Me ??= (async () => {
+    function OE() {
+      return uE ??= (async () => {
         try {
-          const ee = navigator.userAgentData;
-          return void 0 === ee ? "none (the browser has none)" : await ee.getHighEntropyValues(["platformVersion", "fullVersionList", "architecture", "bitness", "model"])
-        } catch (ee) {
-          return `failed (${String(ee)})`
+          const EE = navigator.userAgentData;
+          return void 0 === EE ? "none (the browser has none)" : await EE.getHighEntropyValues(["platformVersion", "fullVersionList", "architecture", "bitness", "model"])
+        } catch (EE) {
+          return `failed (${String(EE)})`
         }
-      })(), Me
+      })(), uE
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

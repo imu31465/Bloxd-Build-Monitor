@@ -1,642 +1,326 @@
 export const id = 299;
 export const ids = [299];
 export const modules = {
-  41143: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Ze,
-      g: () => je,
-      j: () => ze
+  42293: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => IE,
+      g: () => lE,
+      j: () => cE,
+      m: () => CE,
+      p: () => qE,
+      q: () => DE
     });
-    var Me = Ne(41129),
-      qe = Ne(6479),
-      ye = Ne(41147),
-      Ye = Ne(6490);
-    const te = new(Ne(41152).c)(new URL(Ne.p + Ne.u(44), Ne.b), {
-      name: "figurePictureWorker",
-      type: "module"
-    });
-    var le = Ne(1136),
-      se = Ne(99);
-    const Qe = 3e4,
-      xe = 1e4;
-    let Re = null,
-      Le = !1,
-      me = 0;
-    const he = new Map;
-    const ue = !1;
-
-    function He() {
-      return !Le && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, se.isWebKit)()
-    }
-
-    function Xe(ee) {
-      var Pe;
-      Le || console.warn(`[loading-character] pictures are taken on the page, as their worker ${ee}`), Le = !0, null === (Pe = Re) || void 0 === Pe || Pe.then((ee => {
-        ee.terminate()
-      }), (() => {})), Re = null;
-      for (const Ne of he.values()) Ne("failed");
-      he.clear()
-    }
-
-    function de() {
-      return Re ??= (async () => {
-        const ee = await async function() {
-          return await te.ready(), te.start()
-        }(), Pe = new Promise(((Pe, Ne) => {
-          ee.onmessage = Ne => {
-            var Me;
-            let {
-              data: qe
-            } = Ne;
-            "started" !== qe.type ? "failed" !== qe.type ? (null === (Me = he.get(qe.id)) || void 0 === Me || Me(qe.url), he.delete(qe.id)) : Xe(`failed a picture (${qe.message})`) : Pe(ee)
-          }, ee.onerror = ee => {
-            ee.preventDefault();
-            const Pe = ee.message || "its script did not load or run";
-            Xe(`stopped (${Pe})`), Ne(new Error(Pe))
-          }
+    var uE = XE(86),
+      OE = XE(962);
+    const pE = {
+      frame: EE => {
+        const mE = requestAnimationFrame((() => {
+          EE()
         }));
-        return (0, le.m)(Pe, Qe, `did not start in ${Qe/1e3} s`).catch((Pe => {
-          throw ee.terminate(), Pe
-        }))
-      })(), Re
-    }
-    const Ve = 480,
-      Fe = {
-        page: "bloxd-figure-picture-page",
-        snapshot: "bloxd-figure-picture-snapshot",
-        worker: "bloxd-figure-picture-worker",
-        keep: "bloxd-figure-picture-keep"
-      };
-
-    function Se(ee, Pe) {
-      try {
-        performance.measure(ee, {
-          start: Pe,
-          end: performance.now()
-        })
-      } catch {}
-    }
-
-    function Ze(ee) {
-      const Pe = Math.min(ee.width, Math.round(ee.height * qe.f));
-      return {
-        canvas: ee,
-        x: Math.round((ee.width - Pe) / 2),
-        width: Pe,
-        y: 0,
-        height: ee.height
-      }
-    }
-
-    function je(ee, Pe, Ne, qe) {
-      return new Promise((ye => {
-        let te = !1;
-        const Qe = qe => {
-          (0, Me.c)((() => {
-            if (!Pe() || !ee.isConnected) return void ye();
-            const Me = Ze(ee),
-              Re = Ke(Me);
-            if (null === Re) return void ye();
-            if ("Ax" === Ne.wanted(Re.height)) return Ne.Ax(), void ye();
-            const Ve = (0, Ye.n)(),
-              je = () => {
-                qe > 1 && Pe() ? Qe(qe - 1) : ye()
-              },
-              We = ee => {
-                const Pe = performance.now();
-                Ne.taken(ee, Re.height, Ve), Se(Fe.keep, Pe)
-              },
-              ke = performance.now(),
-              De = !te && ue && He() ? function(ee, Pe) {
-                const {
-                  canvas: Ne,
-                  x: Me,
-                  width: qe
-                } = ee;
-                try {
-                  if ((0, se.isBlink)()) {
-                    const ee = {
-                      resizeWidth: Pe.width,
-                      resizeHeight: Pe.height,
-                      resizeQuality: "low"
-                    };
-                    return createImageBitmap(Ne, Me, 0, qe, Ne.height, ee).then((ee => ({
-                      bitmap: ee,
-                      crop: {
-                        x: 0,
-                        width: ee.width
-                      }
-                    })))
-                  }
-                  return createImageBitmap(Ne).then((ee => ({
-                    bitmap: ee,
-                    crop: {
-                      x: Me,
-                      width: qe
-                    }
-                  })))
-                } catch {
-                  return null
-                }
-              }(Me, Re) : null;
-            if (null === De) {
-              const ee = ze(Me);
-              return Se(Fe.page, ke), null === ee ? void je() : (We(ee), void ye())
-            }
-            Se(Fe.snapshot, ke);
-            (async () => {
-              let ee;
-              try {
-                ee = await De
-              } catch {
-                return te = !0, void je()
-              }
-              const Pe = await async function(ee, Pe, Ne, Me) {
-                let qe = null;
-                if (!Le) try {
-                  qe = await de()
-                } catch (Qe) {
-                  Xe(`did not start (${String(Qe)})`)
-                }
-                if (null === qe || Le) return ee.close(), "failed";
-                const ye = ++me,
-                  Ye = new Promise((ee => {
-                    he.set(ye, ee)
-                  })),
-                  te = {
-                    type: "picture",
-                    id: ye,
-                    bitmap: ee,
-                    crop: Pe,
-                    width: Ne,
-                    height: Me
-                  };
-                try {
-                  qe.postMessage(te, [ee])
-                } catch (Qe) {
-                  return he.delete(ye), ee.close(), Xe(`refused a picture (${String(Qe)})`), "failed"
-                }
-                const se = `did not answer in ${xe/1e3} s`;
-                return (0, le.m)(Ye, xe, se).catch((() => (Xe(se), "failed")))
-              }(ee.bitmap, ee.crop, Re.width, Re.height).catch((() => "failed"));
-              Se(Fe.worker, ke), null !== Pe && "failed" !== Pe ? (We(Pe), ye()) : je()
-            })()
-          }))
-        };
-        Qe(qe)
-      }))
-    }
-
-    function Ke(ee) {
-      let {
-        width: Pe,
-        height: Ne
-      } = ee;
-      if (Pe <= 0 || Ne <= 0) return null;
-      const Me = Math.min(1, Ve / Ne);
-      return {
-        width: Math.max(1, Math.round(Pe * Me)),
-        height: Math.max(1, Math.round(Ne * Me))
-      }
-    }
-
-    function ze(ee) {
-      const Pe = Ke(ee);
-      if (null === Pe) return null;
-      const {
-        canvas: Ne,
-        x: Me,
-        width: qe,
-        y: Ye,
-        height: te
-      } = ee, le = document.createElement("canvas");
-      le.width = Pe.width, le.height = Pe.height;
-      const se = le.getContext("2d", {
-        willReadFrequently: !0
-      });
-      return se ? (se.drawImage(Ne, Me, Ye, qe, te, 0, 0, le.width, le.height), (0, ye.d)(se.getImageData(0, 0, le.width, le.height).data) ? le.toDataURL("image/webp", .85) : null) : null
-    }
-  },
-  41147: (ee, Pe, Ne) => {
-    function Me(ee) {
-      for (let Pe = 3; Pe < ee.length; Pe += 4)
-        if (0 !== ee[Pe]) return !0;
-      return !1
-    }
-    Ne.d(Pe, {
-      d: () => Me
-    })
-  },
-  39e3: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Ye,
-      f: () => Qe
-    });
-    var Me = Ne(2080),
-      qe = Ne(4885),
-      ye = Ne(4900);
-
-    function Ye(ee) {
-      var Pe;
-      return {
-        ...qe.d.store,
-        yaw: qe.d.store.yaw + (null !== (Pe = Me.e[ee].previewYaw) && void 0 !== Pe ? Pe : 0)
-      }
-    }
-
-    function te(ee, Pe) {
-      ee instanceof Promise ? ee.then(Pe).catch((ee => {
-        console.error("Couldn't open the preview", ee)
-      })) : Pe(ee)
-    }
-    class le {
-      constructor(ee) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, te(ee, (ee => {
-          this.closed ? ee.close() : (this.opened = ee, null !== this.size && ee.resize(this.size.width, this.size.height), null !== this.view && ee.show(this.view))
-        }))
-      }
-      show(ee) {
-        var Pe;
-        this.view = ee, null === (Pe = this.opened) || void 0 === Pe || Pe.show(ee)
-      }
-      resize(ee, Pe) {
-        var Ne;
-        this.size = {
-          width: ee,
-          height: Pe
-        }, null === (Ne = this.opened) || void 0 === Ne || Ne.resize(ee, Pe)
-      }
-      close() {
-        var ee;
-        this.closed = !0, null === (ee = this.opened) || void 0 === ee || ee.close(), this.opened = null
-      }
-    }
-    class se {
-      constructor(ee) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(ee).then((ee => ee.ready)), te(ee, (ee => {
-          if (this.closed) ee.close();
-          else {
-            this.opened = ee, null !== this.size && ee.resize(...this.size);
-            for (const [Pe, Ne] of this.cosmetics) ee.setCosmetic(Pe, Ne);
-            null !== this.armour && ee.setArmour(this.armour), this.still && ee.setStill(!0), this.sceneShown && ee.showScene(!0), this.parked && ee.setParked(!0)
-          }
-        }))
-      }
-      get dev() {
-        return this.opened.dev
-      }
-      isReady() {
-        var ee, Pe;
-        return null !== (ee = null === (Pe = this.opened) || void 0 === Pe ? void 0 : Pe.isReady()) && void 0 !== ee && ee
-      }
-      setCosmetic(ee, Pe) {
-        var Ne;
-        this.cosmetics.set(ee, Pe), null === (Ne = this.opened) || void 0 === Ne || Ne.setCosmetic(ee, Pe)
-      }
-      setNametag(ee) {
-        var Pe;
-        null === (Pe = this.opened) || void 0 === Pe || Pe.setNametag(ee)
-      }
-      playEmote(ee) {
-        var Pe;
-        null === (Pe = this.opened) || void 0 === Pe || Pe.playEmote(ee)
-      }
-      setArmour(ee) {
-        var Pe;
-        this.armour = ee, null === (Pe = this.opened) || void 0 === Pe || Pe.setArmour(ee)
-      }
-      showScene(ee) {
-        var Pe;
-        this.sceneShown = ee, null === (Pe = this.opened) || void 0 === Pe || Pe.showScene(ee)
-      }
-      setParked(ee) {
-        var Pe;
-        this.parked = ee, null === (Pe = this.opened) || void 0 === Pe || Pe.setParked(ee)
-      }
-      setStill(ee) {
-        var Pe;
-        this.still = ee, null === (Pe = this.opened) || void 0 === Pe || Pe.setStill(ee)
-      }
-      setOrbit(ee) {
-        var Pe;
-        null === (Pe = this.opened) || void 0 === Pe || Pe.setOrbit(ee)
-      }
-      resetCamera() {
-        var ee;
-        null === (ee = this.opened) || void 0 === ee || ee.resetCamera()
-      }
-      setZoom(ee) {
-        var Pe;
-        null === (Pe = this.opened) || void 0 === Pe || Pe.setZoom(ee)
-      }
-      async untilDrawn(ee) {
-        var Pe;
-        await this.ready, await (null === (Pe = this.opened) || void 0 === Pe ? void 0 : Pe.untilDrawn(ee))
-      }
-      drawWaitState() {
-        var ee, Pe, Ne;
-        return null === this.opened ? {
-          opened: "false"
-        } : null !== (ee = null === (Pe = (Ne = this.opened).drawWaitState) || void 0 === Pe ? void 0 : Pe.call(Ne)) && void 0 !== ee ? ee : {}
-      }
-      cantDraw() {
-        var ee, Pe, Ne;
-        return null !== (ee = null === (Pe = this.opened) || void 0 === Pe || null === (Ne = Pe.cantDraw) || void 0 === Ne ? void 0 : Ne.call(Pe)) && void 0 !== ee && ee
-      }
-      resize() {
-        for (var ee, Pe = arguments.length, Ne = new Array(Pe), Me = 0; Me < Pe; Me++) Ne[Me] = arguments[Me];
-        this.size = Ne, null === (ee = this.opened) || void 0 === ee || ee.resize(...Ne)
-      }
-      close() {
-        var ee;
-        this.closed = !0, null === (ee = this.opened) || void 0 === ee || ee.close(), this.opened = null
-      }
-    }
-    const Qe = new class {
-      constructor() {
-        this.host = null, this.makeDefault = null
-      }
-      setHost(ee) {
-        this.host = ee
-      }
-      setDefaultHost(ee) {
-        this.makeDefault = ee
-      }
-      current() {
-        if (null === this.host) {
-          if (null === this.makeDefault) throw new Error("no preview host");
-          this.host = this.makeDefault()
+        return () => {
+          cancelAnimationFrame(mE)
         }
-        return this.host
-      }
-      openMob(ee) {
-        return new le(this.current().openMob(ee))
-      }
-      openPet(ee) {
-        return new le(this.current().openPet(ee))
-      }
-      openMobLineup(ee) {
-        return new le(this.current().openMobLineup(ee))
-      }
-      client() {
-        return this.current().client
-      }
-      sharesCharacter() {
-        return !0 === this.current().sharesCharacter
-      }
-      openCharacter(ee, Pe) {
-        return new se(this.current().openCharacter(ee, Pe))
-      }
+      },
+      afterFrame: EE => {
+        const mE = setTimeout(EE, 0);
+        return () => {
+          clearTimeout(mE)
+        }
+      },
+      hidden: () => "hidden" === document.visibilityState
     };
-    (0, ye.f)((() => Qe.client()))
-  },
-  38992: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Me.d,
-      e: () => Ye,
-      f: () => Me.f
-    });
-    var Me = Ne(39e3);
-    class qe {
-      constructor(ee) {
-        this.load = ee, this.loaded = null, this.loading = null
-      }
-      run(ee) {
-        return null !== this.loaded ? ee(this.loaded) : (this.loading ??= this.load().then((ee => (this.loaded = ee, ee)), (ee => {
-          throw this.loading = null, ee
-        })), this.loading.then(ee))
-      }
-    }
-    class ye {
+    class lE {
       constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new qe((() => Promise.all([Ne.e(104), Ne.e(139), Ne.e(105), Ne.e(107), Ne.e(106), Ne.e(108), Ne.e(103), Ne.e(366), Ne.e(341), Ne.e(340), Ne.e(110), Ne.e(260), Ne.e(137), Ne.e(227), Ne.e(328), Ne.e(178), Ne.e(169), Ne.e(365), Ne.e(363), Ne.e(109), Ne.e(364), Ne.e(127), Ne.e(177)]).then((() => Ne(44603))))), this.characterScene = new qe((() => Promise.all([Ne.e(104), Ne.e(139), Ne.e(105), Ne.e(107), Ne.e(106), Ne.e(108), Ne.e(103), Ne.e(219), Ne.e(366), Ne.e(341), Ne.e(340), Ne.e(110), Ne.e(260), Ne.e(296), Ne.e(137), Ne.e(227), Ne.e(328), Ne.e(132), Ne.e(178), Ne.e(169), Ne.e(365), Ne.e(363), Ne.e(109), Ne.e(364), Ne.e(127), Ne.e(226)]).then((() => Ne(45513)))))
+        let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : OE.g,
+          mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pE,
+          XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
+        this.idle = EE, this.page = mE, this.onHiddenMount = XE, this.waiting = [], this.cancelIdle = null, this.cancelFrame = null, this.cancelAfterFrame = null, this.starvedFrames = 0, this.starvedFramesToMount = 4, this.shown = !1, this.allMounted = [], this.finishing = !1
       }
-      openMob(ee) {
-        return this.mobScene.run((Pe => Pe.openMobPreview(ee)))
+      request(EE) {
+        let mE = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.shown ? (EE(), () => {}) : (mE ? this.waiting.unshift(EE) : this.waiting.push(EE), this.schedule(), () => {
+          const mE = this.waiting.indexOf(EE);
+          mE >= 0 && (this.waiting.splice(mE, 1), this.settle())
+        })
       }
-      openPet(ee) {
-        return this.mobScene.run((Pe => Pe.openPetPreview(ee)))
+      show() {
+        this.shown = !0, this.allMounted.length = 0, this.mountWhile((() => !0))
       }
-      openMobLineup(ee) {
-        return this.mobScene.run((Pe => Pe.openMobLineupPreview(ee)))
+      finish(EE) {
+        this.finishing = !0, this.allMounted.length = 0;
+        const mE = () => {
+          this.mountWhile((() => this.page.hidden())), this.shown || 0 === this.waiting.length ? EE() : (this.mountForTask((() => !this.shown)), this.page.afterFrame(mE))
+        };
+        this.shown || 0 === this.waiting.length || this.page.hidden() ? mE() : this.page.afterFrame(mE)
       }
-      openCharacter(ee, Pe) {
-        return this.characterScene.run((Ne => Ne.openCharacterPreview(ee, Pe)))
+      whenAllMounted(EE) {
+        return this.shown || this.finishing ? () => {} : 0 === this.waiting.length ? (EE(), () => {}) : (this.allMounted.push(EE), () => {
+          const mE = this.allMounted.indexOf(EE);
+          mE >= 0 && this.allMounted.splice(mE, 1)
+        })
+      }
+      hurry() {
+        1 !== this.starvedFramesToMount && (this.starvedFramesToMount = 1, this.schedule())
+      }
+      mountForTask() {
+        let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => !0;
+        const mE = performance.now();
+        for (; this.waiting.length > 0 && EE() && (this.mountNext(), !(performance.now() - mE >= 30)););
+      }
+      mountWhile(EE) {
+        for (; this.waiting.length > 0 && EE();) this.mountNext()
+      }
+      schedule() {
+        0 !== this.waiting.length && (this.cancelIdle ??= this.idle((EE => {
+          this.cancelIdle = null, this.mountForTask((() => EE.timeRemaining() >= 8)), this.schedule()
+        })), this.cancelFrame ??= this.page.frame((() => {
+          this.cancelFrame = null, this.starvedFrames++, this.starvedFrames >= this.starvedFramesToMount && (this.cancelAfterFrame ??= this.page.afterFrame((() => {
+            this.cancelAfterFrame = null, this.mountForTask(), this.schedule()
+          }))), this.schedule()
+        })))
+      }
+      mountNext() {
+        this.starvedFrames = 0;
+        const EE = this.waiting.shift(),
+          mE = !this.shown,
+          XE = performance.now();
+        try {
+          EE()
+        } finally {
+          mE && this.onHiddenMount(performance.now() - XE), this.settle()
+        }
+      }
+      settle() {
+        if (0 === this.waiting.length) {
+          this.stop();
+          for (const EE of this.allMounted.splice(0)) EE()
+        }
+      }
+      stop() {
+        var EE, mE, XE;
+        null === (EE = this.cancelIdle) || void 0 === EE || EE.call(this), this.cancelIdle = null, null === (mE = this.cancelFrame) || void 0 === mE || mE.call(this), this.cancelFrame = null, null === (XE = this.cancelAfterFrame) || void 0 === XE || XE.call(this), this.cancelAfterFrame = null
+      }
+    }
+    let UE = null;
+
+    function DE(EE) {
+      return UE = EE, () => {
+        UE === EE && (UE = null)
       }
     }
 
-    function Ye(ee) {
-      return Me.f.openMobLineup(ee)
+    function qE() {
+      var EE;
+      null === (EE = UE) || void 0 === EE || EE.hurry()
     }
-    Me.f.setDefaultHost((() => new ye))
+
+    function CE(EE) {
+      null !== UE ? UE.finish(EE) : EE()
+    }
+    const IE = (0, uE.createContext)(null);
+
+    function cE(EE) {
+      let {
+        children: mE,
+        first: XE = !1
+      } = EE;
+      const OE = (0, uE.useContext)(IE),
+        [pE, lE] = (0, uE.useState)(null === OE);
+      return (0, uE.useEffect)((() => {
+        if (!pE && null !== OE) return OE.request((() => {
+          lE(!0)
+        }), XE)
+      }), [XE, pE, OE]), pE ? (0, uE.createElement)(uE.Fragment, null, mE) : null
+    }
   },
-  41129: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      A: () => We,
-      C: () => Se,
-      G: () => je,
-      c: () => ve,
-      d: () => de,
-      g: () => Je,
-      j: () => Ke,
-      n: () => Fe,
-      q: () => Ze,
-      s: () => Ve,
-      v: () => pe,
-      z: () => ze
+  41708: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => UE,
+      c: () => lE,
+      e: () => DE,
+      f: () => qE
     });
-    var Me = Ne(7228);
-    const qe = 30,
-      ye = 4,
-      Ye = 10,
-      te = 5,
-      le = 3;
-    let se = 0,
-      Qe = [],
-      xe = !1,
-      Re = !1,
-      Le = null,
-      me = !1,
-      he = Number.NEGATIVE_INFINITY,
-      ue = [],
-      He = [],
-      Xe = [];
+    let uE = 0;
+    const OE = new Set;
 
-    function de() {
-      0 === se && (xe = !1, Re = !1, Le = null, me = !1), se++;
-      let ee = !1;
-      return () => {
-        ee || (ee = !0, se--)
-      }
+    function pE() {
+      for (const EE of [...OE]) EE()
     }
 
-    function Ve() {
-      var ee;
-      let Pe = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qe,
-        Ne = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      se + Qe.length === 0 && (xe = !1);
-      const Me = {
-        fps: Pe,
-        costAware: null !== (ee = Ne.costAware) && void 0 !== ee && ee
+    function lE(EE) {
+      let mE = !0;
+      uE++, 1 === uE && pE();
+      const XE = () => {
+        mE && (mE = !1, null === EE || void 0 === EE || EE.removeEventListener("abort", XE), uE--, 0 === uE && pE())
       };
-      return Me.costAware && !Qe.some(ke) && (He = []), Qe.push(Me), () => {
-        const ee = Qe.indexOf(Me);
-        ee >= 0 && Qe.splice(ee, 1)
+      return null !== EE && void 0 !== EE && EE.aborted ? XE() : null === EE || void 0 === EE || EE.addEventListener("abort", XE, {
+        once: !0
+      }), XE
+    }
+
+    function UE(EE, mE) {
+      const XE = lE(mE);
+      return EE.then(XE, XE), EE
+    }
+
+    function DE() {
+      return uE > 0
+    }
+
+    function qE(EE) {
+      return OE.add(EE), () => {
+        OE.delete(EE)
+      }
+    }
+  },
+  42074: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => lE,
+      e: () => pE
+    });
+    var uE = XE(41281);
+    let OE = null;
+
+    function pE(EE) {
+      OE = EE
+    }
+
+    function lE() {
+      const EE = OE;
+      if (void 0 === (null === EE || void 0 === EE ? void 0 : EE.aY)) return null;
+      if ((0, uE.j)(EE)) return !1;
+      try {
+        return EE.aY()
+      } catch (mE) {
+        return (0, uE.l)(EE, mE), !1
+      }
+    }
+  },
+  41116: (EE, mE, XE) => {
+    XE.d(mE, {
+      A: () => bE,
+      D: () => hE,
+      b: () => RE,
+      f: () => JE,
+      j: () => sE,
+      l: () => jE,
+      n: () => yE,
+      p: () => HE,
+      q: () => TE,
+      u: () => BE,
+      w: () => zE,
+      z: () => QE
+    });
+    var uE = XE(7189);
+    const OE = 30,
+      pE = 4,
+      lE = 10,
+      UE = 5,
+      DE = 3;
+    let qE = 0,
+      CE = [],
+      IE = !1,
+      cE = !1,
+      LE = null,
+      ME = !1,
+      eE = Number.NEGATIVE_INFINITY,
+      AE = [],
+      PE = [],
+      oE = [];
+
+    function JE() {
+      0 === qE && (IE = !1, cE = !1, LE = null, ME = !1), qE++;
+      let EE = !1;
+      return () => {
+        EE || (EE = !0, qE--)
       }
     }
 
-    function Fe(ee) {
-      ee && !Re && (Re = !0, Le = performance.now())
-    }
-
-    function Se() {
-      return Le
-    }
-
-    function Ze(ee) {
-      me = ee
-    }
-
-    function je() {
-      return me
-    }
-
-    function Ke(ee) {
-      xe = ee
-    }
-
-    function ze() {
-      return se > 0
-    }
-
-    function We(ee) {
-      if ((0, Me.c)(ee), se + Qe.length > 0) {
-        const Pe = De() ? He.length < le ? 0 : Math.min(...He) : 0;
-        if (xe || ee - he < function(ee, Pe) {
-            return Math.max(1e3 / ee, Ye * Pe)
-          }(Math.min(se > 0 ? qe : 1 / 0, ...Qe.map((ee => ee.fps))), Pe) - ye) return !1
+    function TE() {
+      var EE;
+      let mE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : OE,
+        XE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      qE + CE.length === 0 && (IE = !1);
+      const uE = {
+        fps: mE,
+        costAware: null !== (EE = XE.costAware) && void 0 !== EE && EE
+      };
+      return uE.costAware && !CE.some(SE) && (PE = []), CE.push(uE), () => {
+        const EE = CE.indexOf(uE);
+        EE >= 0 && CE.splice(EE, 1)
       }
-      return he = ee, !0
     }
 
-    function ke(ee) {
-      return ee.costAware
+    function yE(EE) {
+      EE && !cE && (cE = !0, LE = performance.now())
     }
 
-    function De() {
-      return 0 === se && Qe.length > 0 && Qe.every(ke)
+    function bE() {
+      return LE
     }
 
-    function Je() {
-      const ee = {
+    function HE(EE) {
+      ME = EE
+    }
+
+    function hE() {
+      return ME
+    }
+
+    function jE(EE) {
+      IE = EE
+    }
+
+    function zE() {
+      return qE > 0
+    }
+
+    function QE(EE) {
+      if ((0, uE.d)(EE), qE + CE.length > 0) {
+        const mE = iE() ? PE.length < DE ? 0 : Math.min(...PE) : 0;
+        if (IE || EE - eE < function(EE, mE) {
+            return Math.max(1e3 / EE, lE * mE)
+          }(Math.min(qE > 0 ? OE : 1 / 0, ...CE.map((EE => EE.fps))), mE) - pE) return !1
+      }
+      return eE = EE, !0
+    }
+
+    function SE(EE) {
+      return EE.costAware
+    }
+
+    function iE() {
+      return 0 === qE && CE.length > 0 && CE.every(SE)
+    }
+
+    function sE() {
+      const EE = {
         draws: 0,
         costMs: 0,
         maxMs: 0
       };
-      return Xe.push(ee), () => (Xe = Xe.filter((Pe => Pe !== ee)), ee)
+      return oE.push(EE), () => (oE = oE.filter((mE => mE !== EE)), EE)
     }
 
-    function ve(ee) {
-      return ue.push(ee), () => {
-        ue = ue.filter((Pe => Pe !== ee))
+    function RE(EE) {
+      return AE.push(EE), () => {
+        AE = AE.filter((mE => mE !== EE))
       }
     }
 
-    function pe(ee) {
-      De() && (He.push(ee), He.length > te && He.shift());
-      for (const Me of Xe) Me.draws++, Me.costMs += ee, Me.maxMs = Math.max(Me.maxMs, ee);
-      if (0 === ue.length) return;
-      const Pe = ue;
-      ue = [];
-      for (const Me of Pe) try {
-        Me()
-      } catch (Ne) {
-        console.warn("[bloxd-previews] an after-draw callback threw", Ne)
-      }
-    }
-  },
-  41152: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => qe
-    });
-    const Me = {
-      wait: function(ee) {
-        return new Promise((Pe => {
-          setTimeout(Pe, ee)
-        }))
-      },
-      stallMs: 2e4
-    };
-    class qe {
-      constructor(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Me;
-        this.url = ee, this.options = Pe, this.timing = Ne, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = ee
-      }
-      ready() {
-        if (null === this.fetched) {
-          const ee = new AbortController;
-          this.fetchAbort = ee, this.fetched = this.fetchWithRetries(ee.signal).then((Pe => (this.fetchAbort === ee && (this.fetchAbort = null), Pe)))
-        }
-        return this.fetched
-      }
-      cancel() {
-        null !== this.fetchAbort && (this.fetchAbort.abort(), this.fetchAbort = null, this.fetched = null)
-      }
-      forgetFailedFetch() {
-        this.fetched = null
-      }
-      get href() {
-        return this.url.href
-      }
-      start() {
-        return new Worker(this.scriptUrl, this.options)
-      }
-      async fetchWithRetries(ee) {
-        for (let Pe = 0;; Pe++) {
-          const Ne = new URL(this.url);
-          if (Pe > 0 && Ne.searchParams.set("cache-bust", `${Date.now()}-${Pe}`), await this.fetchWhole(Ne, ee)) return this.scriptUrl = Ne, !0;
-          if (Pe >= 3 || ee.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** Pe), ee.aborted) return !1
-        }
-      }
-      async fetchWhole(ee, Pe) {
-        const Ne = new AbortController;
-        let Me;
-        const qe = () => {
-            clearTimeout(Me), Me = setTimeout((() => {
-              Ne.abort()
-            }), this.timing.stallMs)
-          },
-          ye = () => {
-            Ne.abort()
-          };
-        Pe.addEventListener("abort", ye, {
-          once: !0
-        }), qe();
-        try {
-          var Ye;
-          const Pe = await fetch(ee, {
-            signal: Ne.signal
-          });
-          if (!Pe.ok) return !1;
-          const Me = null === (Ye = Pe.body) || void 0 === Ye ? void 0 : Ye.getReader();
-          if (!Me) return !1;
-          for (;;) {
-            const {
-              done: ee
-            } = await Me.read();
-            if (ee) return !0;
-            qe()
-          }
-        } catch {
-          return !1
-        } finally {
-          clearTimeout(Me), Pe.removeEventListener("abort", ye)
-        }
+    function BE(EE) {
+      iE() && (PE.push(EE), PE.length > UE && PE.shift());
+      for (const uE of oE) uE.draws++, uE.costMs += EE, uE.maxMs = Math.max(uE.maxMs, EE);
+      if (0 === AE.length) return;
+      const mE = AE;
+      AE = [];
+      for (const uE of mE) try {
+        uE()
+      } catch (XE) {
+        console.warn("[bloxd-previews] an after-draw callback threw", XE)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

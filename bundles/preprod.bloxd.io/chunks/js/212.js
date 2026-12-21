@@ -1,221 +1,256 @@
 export const id = 212;
 export const ids = [212];
 export const modules = {
-  10385: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      BloxdMsnAccountSdk: () => xe,
-      MsnSdkAdaptor: () => he
+  41932: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => AE,
+      g: () => oE,
+      i: () => LE,
+      k: () => TE,
+      m: () => cE,
+      q: () => JE,
+      t: () => PE
     });
-    var Me = Ne(1811),
-      qe = Ne(1515),
-      ye = Ne(6528),
-      Ye = Ne(755),
-      te = Ne(2388);
-    const le = "https://assets.msn.com/staticsb/statics/latest/msstart-games-sdk/msstart-v1.0.0-rc.23.min.js";
-    let se = null;
+    var uE = XE(38813),
+      OE = XE(4274),
+      pE = XE(4277),
+      lE = XE(12529),
+      UE = XE(1979),
+      DE = XE(6676),
+      qE = XE(86),
+      CE = XE(105),
+      IE = XE(1412);
 
-    function Qe() {
-      return se ??= async function() {
-        await (0, qe.d)(le, {}, !1);
-        for (let ee = 0; ee < 50 && !window.$msstart; ee++) await (0, Ye.E)(100)
-      }(), se
+    function cE() {
+      var EE;
+      return (0, UE.f)(OE.g, (0, OE.C)()), (0, IE.jsx)(IE.Fragment, {
+        children: null === (EE = (0, OE.C)()) || void 0 === EE ? void 0 : EE.content
+      })
     }
-    class xe {
-      constructor() {}
-      static async setup() {
-        if (null !== (0, te.c)()) return new xe;
-        try {
-          await Promise.race([Qe(), (0, Ye.E)(1e4).then((() => {
-            throw new Error("Not loaded after 10000ms")
-          }))])
-        } catch (ee) {
-          return console.error("MSN Play SDK failed to load, so MSN Play accounts are unavailable:", ee), null
-        }
-        return window.$msstart ? new xe : (console.error("MSN Play SDK script loaded but window.$msstart is missing, so MSN Play accounts are unavailable"), null)
-      }
-      async getSignedInUser() {
-        const ee = (0, te.c)();
-        if (null !== ee) return ee;
-        try {
-          return await Promise.race([window.$msstart.getSignedInUserAsync(), (0, Ye.E)(1e4).then((() => {
-            throw new Error("No answer after 10000ms")
-          }))])
-        } catch (Pe) {
-          return "USER_NOT_CONSENTED" !== (null === Pe || void 0 === Pe ? void 0 : Pe.code) && console.error("Failed to get the signed-in MSN Play player:", Pe), null
-        }
-      }
-      async signIn() {
-        var ee;
-        return null !== (ee = (0, te.c)()) && void 0 !== ee ? ee : await window.$msstart.signInAsync()
-      }
-      async iap() {
-        var ee;
-        await Qe();
-        const Pe = null === (ee = window.$msstart) || void 0 === ee ? void 0 : ee.iap;
-        if (void 0 === Pe) throw new Error("MSN Play's SDK has no in-app purchases");
-        return Pe
-      }
+
+    function LE(EE) {
+      var mE;
+      let {
+        show: XE
+      } = EE;
+      (0, UE.f)(OE.g, (0, OE.C)());
+      const DE = null === (mE = (0, OE.C)()) || void 0 === mE ? void 0 : mE.menu;
+      return (0, qE.useEffect)((() => {
+        var EE;
+        XE || (null === DE || void 0 === DE || null === (EE = DE.onClose) || void 0 === EE || EE.call(DE), (0, pE.o)())
+      }), [XE, DE]), (0, qE.useEffect)((() => XE ? (0, lE.h)(pE.v, pE.f) : void 0), [XE]), (0, IE.jsx)(uE.c, {
+        showing: XE,
+        globallyUniqueKey: "clientGameMenu",
+        children: null === DE || void 0 === DE ? void 0 : DE.content
+      })
     }
-    const Re = 20,
-      Le = {
-        top: [{
-          width: 970,
-          height: 250
-        }, {
-          width: 728,
-          height: 90
-        }, {
-          width: 320,
-          height: 50
-        }],
-        right: [{
-          width: 300,
-          height: 600
-        }, {
-          width: 160,
-          height: 600
-        }, {
-          width: 300,
-          height: 250
-        }, {
-          width: 320,
-          height: 50
-        }],
-        left: [{
-          width: 300,
-          height: 600
-        }, {
-          width: 160,
-          height: 600
-        }, {
-          width: 300,
-          height: 250
-        }, {
-          width: 320,
-          height: 50
-        }]
-      },
-      me = {
-        leaderboard: {
-          1: ["right", "left"],
-          5: ["top", "left"]
-        },
-        square: {
-          1: []
-        },
-        skyscraper: {
-          2: []
+    const ME = new Map;
+
+    function eE(EE) {
+      let mE = ME.get(EE);
+      return mE || (mE = new DE.b, ME.set(EE, mE)), mE
+    }
+
+    function AE(EE) {
+      let {
+        placement: mE = "bottom"
+      } = EE;
+      const XE = (0, qE.useRef)(null);
+      return (0, qE.useLayoutEffect)((() => eE(mE).claim(XE.current)), [mE]), (0, IE.jsx)("div", {
+        ref: XE,
+        id: `clientGameHud-${mE}`,
+        style: {
+          display: "contents"
         }
-      };
-    class he extends Me.e {
-      constructor() {
-        super(), this.name = "msn", this.currentlyShowingBannerPlacement = null, this.isCurrentlyClearingAllBanners = !1
-      }
-      static async setup() {
-        return await Qe(), new he
-      }
-      playVideoAd(ee, Pe) {
-        this.playVideoOrRewarded("video", ee, ee)
-      }
-      playRewarded(ee, Pe) {
-        this.playVideoOrRewarded("rewarded", ee, Pe)
-      }
-      canShowBloxdAd(ee) {
-        for (const Pe in me)
-          if (ee.adId in me[Pe]) return !1;
-        return !0
-      }
-      async renderBanner(ee) {
-        if (null !== this.currentlyShowingBannerPlacement) return void console.log(`AD ${(0,ye.c)(ee)}: msn placement is already showing so not requesting`);
-        const Pe = me[ee.adType][ee.adId];
-        if ((0, Ye.B)(Pe)) return void console.warn(`AD ${(0,ye.c)(ee)}: no msn placement is configured for this bloxd placement so not showing any ad`);
-        const Ne = [];
-        for (const Me of Pe)
-          for (const ee of Le[Me])
-            if (ee.width <= window.innerWidth - 40 && ee.height <= window.innerHeight - 40) {
-              const Pe = {
-                placement: Me,
-                width: ee.width,
-                height: ee.height
-              };
-              if (!Ne.some((ee => He(Pe, ee)))) {
-                Ne.push(Pe);
-                break
-              }
-            } if (Ne.length > 0) {
-          console.log(`AD ${(0,ye.c)(ee)}: Attempting to show msn units: `, Ne);
-          const Pe = Ne.map((ee => `${ee.placement}:${ee.width}x${ee.height}`));
-          this.currentlyShowingBannerPlacement = {
-            placementId: (0, ye.c)(ee),
-            renderPromise: window.$msstart.showDisplayAdsAsync(Pe).then((() => {
-              console.log(`AD ${(0,ye.c)(ee)}: Successfully request msn banner ad`)
-            })).catch((Pe => {
-              console.log(`AD ${(0,ye.c)(ee)}: Error while requesting msn banner ad`, Pe)
-            }))
-          }
-        } else console.warn(`AD ${(0,ye.c)(ee)}: couldn't find an msn unit that fit screen size`)
-      }
-      async clearBanner(ee) {
-        null !== this.currentlyShowingBannerPlacement && (0, ye.c)(ee) === this.currentlyShowingBannerPlacement.placementId && (console.log(`AD ${(0,ye.c)(ee)}: Attempting to clear msn banner ads for banner`, ee), await this.clearAllBannerAds())
-      }
-      async clearAllBannerAds() {
-        try {
-          if (this.isCurrentlyClearingAllBanners) return;
-          this.isCurrentlyClearingAllBanners = !0, null !== this.currentlyShowingBannerPlacement && await this.currentlyShowingBannerPlacement.renderPromise, await window.$msstart.hideDisplayAdsAsync(), console.log("AD: Successfully cleared all msn banner ads")
-        } catch (ee) {
-          console.log("AD: Error while clearing all msn banner ads", ee)
-        } finally {
-          this.currentlyShowingBannerPlacement = null, this.isCurrentlyClearingAllBanners = !1
-        }
-      }
-      playVideoOrRewarded(ee, Pe, Ne) {
-        const Me = Pe => {
-          console.error(`AD: Error while playing MSN ${ee} ad: `, Pe), document.getElementById("GenericVideoWrapper").style.display = "none", window.adCompleteSoResume(), Ne()
+      })
+    }
+
+    function PE(EE) {
+      return (0, DE.d)(eE(EE))
+    }
+
+    function oE(EE) {
+      let {
+        children: mE,
+        placement: XE = "bottom"
+      } = EE;
+      const uE = PE(XE);
+      return uE ? (0, CE.createPortal)(mE, uE) : null
+    }
+    const JE = new DE.b;
+
+    function TE() {
+      const EE = (0, DE.d)(JE);
+      return (0, IE.jsx)("div", {
+        className: "ClientGameTopCentre",
+        style: null === EE ? void 0 : {
+          "--top-hud-floor": `${EE}px`
+        },
+        children: (0, IE.jsx)(AE, {
+          placement: "topCentre"
+        })
+      })
+    }
+  },
+  38813: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => pE
+    });
+    var uE = XE(7013),
+      OE = XE(7001);
+
+    function pE(EE) {
+      let {
+        children: mE,
+        showing: XE,
+        globallyUniqueKey: pE,
+        alwaysMountChildren: lE = !1,
+        doGameplayStartStopOnShow: UE = !0,
+        keepsMovement: DE = !1
+      } = EE;
+      return (0, OE.c)(!0, XE, pE, DE), (0, uE.e)(UE, XE), XE || lE ? mE : null
+    }
+  },
+  12529: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => pE,
+      h: () => OE
+    });
+    let uE = null;
+    const OE = function(EE) {
+        const mE = {
+          cycle: EE,
+          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        if (window.$msstart) {
-          console.log(`AD: Attempting to play MSN ${ee} ad`), document.getElementById("GenericVideoWrapper").style.display = "flex";
-          const Ne = async () => {
-            try {
-              const Ne = await window.$msstart.loadAdsAsync("rewarded" === ee),
-                Me = await window.$msstart.showAdsAsync(Ne.instanceId);
-              this.clearAllBannerAds(), await Me.showAdsCompletedAsync, console.log(`AD: Successfully finished MSN ${ee} ad`), document.getElementById("GenericVideoWrapper").style.display = "none", window.adCompleteSoResume(), Pe()
-            } catch (Ne) {
-              Me(Ne)
+        return uE = mE, () => {
+          uE === mE && (uE = null)
+        }
+      },
+      pE = () => {
+        var EE;
+        return null !== (EE = uE) && void 0 !== EE && EE.canCycle() ? uE.cycle : null
+      }
+  },
+  67062: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      Smp2OnboardingUi: () => AE
+    });
+    var uE = XE(86),
+      OE = XE(1392),
+      pE = XE.n(OE),
+      lE = XE(64663),
+      UE = XE(33),
+      DE = XE(41932),
+      qE = XE(3993),
+      CE = XE(2778),
+      IE = XE(1607),
+      cE = XE(5356),
+      LE = XE(1394),
+      ME = XE(64657),
+      eE = XE(1412);
+
+    function AE(EE) {
+      let {
+        store: mE
+      } = EE;
+      const XE = function(EE) {
+          const [mE, XE] = (0, uE.useState)((() => EE.get()));
+          return (0, uE.useEffect)((() => {
+            const mE = UE.n.subscribe(ME.d, (EE => {
+              XE(EE)
+            }));
+            return XE(EE.get()), () => {
+              UE.n.unsubscribe(mE)
             }
-          };
-          window.adStartSoPause(null, {
-            preventMovement: !0
-          }), Ne()
-        } else Me(`AD: Can't play MSN ${ee} ad because sdk is not loaded`)
-      }
+          }), [EE]), mE
+        }(mE),
+        OE = (0, cE.c)(),
+        pE = (0, LE.j)().length > 0,
+        lE = !OE && !pE;
+      (0, uE.useEffect)((() => {
+        mE.setShowing(lE)
+      }), [mE, lE]);
+      const AE = Boolean(XE.path);
+      return (0, uE.useEffect)((() => {
+        if (AE) return (0, qE.f)()
+      }), [AE]), lE ? (0, eE.jsxs)(eE.Fragment, {
+        children: [XE.path && (0, eE.jsx)(DE.g, {
+          placement: "topRight",
+          children: (0, eE.jsx)(PE, {
+            path: XE.path
+          })
+        }), XE.reward && (0, eE.jsxs)(IE.e, {
+          level: 3,
+          surface: "hud",
+          className: "Smp2RewardCard",
+          role: "status",
+          style: {
+            "--smp2-reward-show-ms": `${ME.f}ms`
+          },
+          children: [(0, eE.jsx)("span", {
+            className: "Smp2RewardBurst",
+            "aria-hidden": "true"
+          }), (0, eE.jsx)("div", {
+            className: "Smp2RewardIcon",
+            children: (0, eE.jsx)(CE.e, {
+              itemName: XE.reward.icon,
+              amount: 1
+            })
+          }), (0, eE.jsxs)("div", {
+            className: "Smp2RewardText",
+            children: [(0, eE.jsx)("strong", {
+              children: XE.reward.title
+            }), (0, eE.jsx)("span", {
+              children: XE.reward.text
+            })]
+          })]
+        }, XE.reward.id)]
+      }) : null
     }
 
-    function ue(ee) {
-      let Pe, Ne;
-      switch (ee.placement) {
-        case "top":
-          Pe = (window.innerWidth - ee.width) / 2, Ne = Re;
-          break;
-        case "right":
-          Pe = window.innerWidth - ee.width - Re, Ne = window.innerHeight / 2 - ee.height / 2 - 10;
-          break;
-        case "left":
-          Pe = Re, Ne = window.innerHeight / 2 - ee.height / 2 - 10
-      }
-      return {
-        x1: Pe,
-        y1: Ne,
-        x2: Pe + ee.width,
-        y2: Ne + ee.height
-      }
-    }
-
-    function He(ee, Pe) {
-      const Ne = ue(ee),
-        Me = ue(Pe);
-      return !(Ne.x2 <= Me.x1 || Me.x2 <= Ne.x1 || Ne.y2 <= Me.y1 || Me.y2 <= Ne.y1)
+    function PE(EE) {
+      let {
+        path: mE
+      } = EE;
+      const XE = mE.steps[mE.step],
+        uE = (0, lE.h)(XE);
+      return (0, eE.jsxs)(IE.e, {
+        level: 2,
+        surface: "hud",
+        className: "Smp2PathCard",
+        children: [(0, eE.jsx)("span", {
+          className: "Smp2PathTitle",
+          children: mE.title
+        }), (0, eE.jsx)("div", {
+          className: "Smp2PathSegments",
+          "aria-hidden": "true",
+          children: mE.steps.map(((EE, XE) => (0, eE.jsx)("span", {
+            className: pE()("Smp2PathSegment", {
+              Filled: XE < mE.step,
+              Current: XE === mE.step
+            })
+          }, EE.key)))
+        }), (0, eE.jsxs)("div", {
+          className: "Smp2PathStep",
+          children: [(0, eE.jsx)(IE.e, {
+            level: 2,
+            surface: "tint",
+            className: "Smp2PathStepIcon",
+            children: (0, eE.jsx)(CE.e, {
+              itemName: XE.icon,
+              amount: 1
+            })
+          }), (0, eE.jsx)("span", {
+            className: "Smp2PathStepText",
+            children: XE.text
+          }), uE > 1 && (0, eE.jsxs)("span", {
+            className: "Smp2PathStepProgress",
+            children: [mE.progress, "/", uE]
+          })]
+        }, `${mE.step}`)]
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

@@ -1,772 +1,462 @@
 export const id = 291;
 export const ids = [291];
 export const modules = {
-  41654: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      isMoreOptionsInFooter: () => Ce,
-      isOnboardingShort: () => fe,
-      showOnboardingPopup: () => Ie
+  39099: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => OE,
+      h: () => pE
     });
-    var Me = Ne(64),
-      qe = Ne(1373),
-      ye = Ne.n(qe),
-      Ye = Ne(1535),
-      te = Ne(1642),
-      le = Ne(1834),
-      se = Ne(2991),
-      Qe = Ne(1974),
-      xe = Ne(1658),
-      Re = Ne(1159),
-      Le = Ne(6771),
-      me = Ne(2080),
-      he = Ne(459),
-      ue = Ne(2077),
-      He = Ne(3302),
-      Xe = Ne(1464),
-      de = Ne(39067),
-      Ve = Ne(4205),
-      Fe = Ne(3036),
-      Se = Ne(1458),
-      Ze = Ne(1874),
-      je = Ne(1411);
-    const Ke = "OnboardingMorePanel";
+    var uE = XE(6316);
 
-    function ze(ee) {
-      let {
-        open: Pe,
-        onToggle: Ne
-      } = ee;
-      const {
-        t: Me
-      } = (0, Ye.D)();
-      return (0, je.jsxs)("button", {
-        type: "button",
-        className: "OnboardingMoreOptions",
-        "aria-expanded": Pe,
-        "aria-controls": Pe ? Ke : void 0,
-        onClick: () => {
-          Pe || (0, Le.m)("more"), Ne()
-        },
-        children: [Me("homePage:onboardingMoreOptions"), (0, je.jsx)(Ze.b, {
-          name: Pe ? "caret-up" : "caret-down"
-        })]
-      })
-    }
-    const We = Object.entries(me.e).filter((ee => {
-      let [, Pe] = ee;
-      return "default" === Pe.cosmeticPack
-    }));
-
-    function ke(ee) {
-      return ue.d.default.colourGroups[ee].colours.map(((ee, Pe) => {
-        let {
-          rbg: Ne,
-          order: Me
-        } = ee;
-        return {
-          rbg: Ne,
-          order: Me,
-          index: Pe
-        }
-      })).sort(((ee, Pe) => ee.order - Pe.order))
-    }
-    const De = ke("eyes"),
-      Je = ke("skin");
-
-    function ve(ee, Pe) {
-      var Ne;
-      if (void 0 === Pe || "default" !== (null === (Ne = (0, He.j)(ee, Pe)) || void 0 === Ne ? void 0 : Ne.cosmeticPack)) return null;
-      const Me = (0, He.h)(Pe);
-      return Me && [Me[0], Number(Me[1])]
-    }
-
-    function pe(ee, Pe, Ne) {
-      return `${ee}_${Pe}_${Ne}`
-    }
-
-    function Ae(ee) {
-      let {
-        label: Pe,
-        colours: Ne,
-        picked: Me,
-        onPick: qe
-      } = ee;
-      const {
-        t: te
-      } = (0, Ye.D)();
-      return (0, je.jsxs)("div", {
-        className: "OnboardingColours",
-        children: [(0, je.jsx)("div", {
-          className: "OnboardingColoursLabel",
-          children: Pe
-        }), (0, je.jsx)("div", {
-          className: "OnboardingSwatches",
-          role: "radiogroup",
-          "aria-label": Pe,
-          children: Ne.map(((ee, Pe) => {
-            let {
-              rbg: Ne,
-              index: Ye
-            } = ee;
-            return (0, je.jsx)("button", {
-              type: "button",
-              className: ye()("OnboardingSwatch", {
-                OnboardingSwatchSelected: Ye === Me
-              }),
-              style: {
-                backgroundColor: `rgb(${Ne.join(",")})`
-              },
-              role: "radio",
-              "aria-checked": Ye === Me,
-              "aria-label": te("homePage:onboardingColour", {
-                number: Pe + 1
-              }),
-              onClick: () => {
-                qe(Ye)
-              }
-            }, Ye)
-          }))
-        })]
-      })
-    }
-
-    function ne(ee) {
-      let {
-        moreOptions: Pe,
-        onToggleMoreOptions: Ne,
-        moreOptionsBelowPresets: qe
-      } = ee;
-      const {
-        t: te
-      } = (0, Ye.D)(), {
-        userContext: le,
-        isUserContextUpdating: se
-      } = (0, Se.d)(), [, Qe] = (0, Me.useReducer)((ee => ee + 1), 0), xe = (0, Me.useRef)({}), Re = (0, Me.useRef)(null), me = (0, Me.useRef)({}), ue = (0, Fe.d)(), He = {
-        ...le.getPlayerCosmetics(),
-        ...Re.current
-      }, Ze = (0, Me.useRef)(null);
-      (0, Me.useEffect)((() => {
-        var ee;
-        Pe && (null === (ee = Ze.current) || void 0 === ee || ee.scrollIntoView({
-          block: "nearest"
-        }))
-      }), [Pe]);
-      const ke = (ee, Pe) => {
-          (0, de.c)(ee, Object.entries(Pe)), ue.current ? Qe() : ee.publishUpdateIfCurrent()
-        },
-        ne = function(ee) {
-          let {
-            isDefault: Pe = !1
-          } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          const Ne = {
-            ...!se && le.isLoggedIn() ? me.current : Re.current,
-            ...ee
-          };
-          if (!se) return Re.current = null, me.current = {}, void ke(le, Ne);
-          Re.current = Ne, Pe || (me.current = {
-            ...me.current,
-            ...ee
-          }), Qe(), Xe.userContextManager.getCurrentUserContext().then((ee => {
-            if (Re.current !== Ne) return;
-            Re.current = null;
-            const Pe = me.current;
-            me.current = {};
-            const Me = ee.isLoggedIn() ? Pe : Ne;
-            0 !== Object.keys(Me).length ? ke(ee, Me) : ue.current && Qe()
-          })).catch((ee => {
-            console.warn("Couldn't put on the onboarding look held for the account", ee), Re.current === Ne && (Re.current = null, me.current = {}, ue.current && Qe())
-          }))
-        },
-        Ue = (0, Me.useRef)(!1);
-      (0, Me.useEffect)((() => {
-        Ue.current || (Ue.current = !0, !se && le.isLoggedIn() || ne((0, he.ac)(We)[1].cosmetics, {
-          isDefault: !0
-        }))
-      }), []), (0, Me.useEffect)((() => () => {
-        le.publishUpdateIfCurrent()
-      }), [le]);
-      const we = ve("eyes", He.eyes),
-        Ee = ve("skin", He.skin);
-      return (0, je.jsxs)(je.Fragment, {
-        children: [(0, je.jsx)("div", {
-          className: "OnboardingPresets",
-          children: We.map(((ee, Pe) => {
-            let [Ne, {
-              cosmetics: Me
-            }] = ee;
-            const qe = function(ee, Pe) {
-              return Object.entries(Pe).every((Pe => {
-                let [Ne, Me] = Pe;
-                return "skin" === Ne || ("eyes" === Ne ? (null === (qe = ve("eyes", ee.eyes)) || void 0 === qe ? void 0 : qe[0]) === (null === (ye = ve("eyes", Me)) || void 0 === ye ? void 0 : ye[0]) : ee[Ne] === Me);
-                var qe, ye
-              }))
-            }(He, Me);
-            return (0, je.jsx)("button", {
-              type: "button",
-              className: ye()("OnboardingPreset", {
-                OnboardingPresetSelected: qe
-              }),
-              "aria-label": te("homePage:onboardingPreset", {
-                number: Pe + 1
-              }),
-              "aria-pressed": qe,
-              onClick: () => {
-                (0, Le.m)(`preset.${Ne}`);
-                const {
-                  eyes: ee,
-                  skin: Pe
-                } = xe.current;
-                ne({
-                  ...Me,
-                  ...void 0 !== ee && {
-                    eyes: pe("eyes", ve("eyes", Me.eyes)[0], ee)
-                  },
-                  ...void 0 !== Pe && {
-                    skin: pe("skin", "0", Pe)
-                  }
-                })
-              },
-              children: (0, je.jsx)("div", {
-                className: "OnboardingPresetImage",
-                style: {
-                  backgroundImage: `url(/textures/charSkins/previews/character_${Ne}_preview.png)`
-                }
-              })
-            }, Ne)
-          }))
-        }), qe && (0, je.jsx)(ze, {
-          open: Pe,
-          onToggle: Ne
-        }), Pe && (0, je.jsxs)("div", {
-          ref: Ze,
-          id: Ke,
-          className: "OnboardingMore",
-          children: [(0, je.jsx)("div", {
-            className: "OnboardingMorePreview",
-            children: (0, je.jsx)(Ve.e, {
-              cosmetics: He
-            })
-          }), (0, je.jsxs)("div", {
-            className: "OnboardingMoreColours",
-            children: [(0, je.jsx)(Ae, {
-              label: te("homePage:onboardingEyeColour"),
-              colours: De,
-              picked: null === we || void 0 === we ? void 0 : we[1],
-              onPick: ee => {
-                var Pe;
-                (0, Le.m)("eyes"), xe.current.eyes = ee, ne({
-                  eyes: pe("eyes", null !== (Pe = null === we || void 0 === we ? void 0 : we[0]) && void 0 !== Pe ? Pe : "0", ee)
-                })
-              }
-            }), (0, je.jsx)(Ae, {
-              label: te("homePage:onboardingSkinColour"),
-              colours: Je,
-              picked: null === Ee || void 0 === Ee ? void 0 : Ee[1],
-              onPick: ee => {
-                (0, Le.m)("skin"), xe.current.skin = ee, ne({
-                  skin: pe("skin", "0", ee)
-                })
-              }
-            })]
-          })]
-        })]
-      })
-    }
-    var Ue = Ne(827),
-      we = Ne(2973);
-
-    function Ee(ee) {
-      let {
-        disabled: Pe,
-        loading: Ne,
-        onPress: Me,
-        held: qe
-      } = ee;
-      const {
-        t: te
-      } = (0, Ye.D)();
-      return (0, je.jsxs)("div", {
-        className: ye()("OnboardingSignIn", {
-          OnboardingSignInHeld: qe
-        }),
-        "aria-hidden": qe || void 0,
-        children: [(0, je.jsx)(Ze.b, {
-          className: "OnboardingSignInIcon",
-          name: "user"
-        }), (0, je.jsx)("div", {
-          className: "OnboardingSignInText",
-          children: te("appPrompts:signInTitleOptional")
-        }), (0, je.jsx)(Qe.e, {
-          className: "OnboardingSignInButton",
-          disabled: Pe || qe,
-          loading: Ne,
-          onClick: Me,
-          children: te("appPrompts:signInAction")
-        })]
-      })
-    }
-    var Te = Ne(1609),
-      oe = Ne(23),
-      ge = Ne(38740),
-      Ge = Ne(1982),
-      re = Ne(2327);
-
-    function Be(ee) {
-      const {
-        t: Pe
-      } = (0, Ye.D)(), {
-        userContext: Ne,
-        isUserContextUpdating: qe
-      } = (0, Se.d)(), ye = qe ? null : Ne.getPlayerName(), te = (0, Me.useRef)(null), [le, se] = (0, Me.useState)((() => null === ye ? (0, Te.e)() : null)), [xe, Re] = (0, Me.useState)(null), [me, he] = (0, Me.useState)(!1), [ue, He] = (0, Me.useState)(!1), Xe = (0, Me.useRef)("Ax"), de = (0, Fe.d)(), Ve = (0, Me.useRef)(null !== le), Ke = (0, Me.useRef)(!1), ze = (0, Me.useRef)(null), We = null !== le && void 0 !== le ? le : ye, ke = (0, Me.useRef)(null), De = ee => {
-        te.current && (te.current.value = ee), se(ee)
-      }, Je = (0, Me.useRef)(!1);
-      (0, Me.useEffect)((() => {
-        var ee, Pe;
-        !ue && Je.current && (Je.current = !1, null === (ee = te.current) || void 0 === ee || ee.focus(), null === (Pe = te.current) || void 0 === Pe || Pe.select())
-      }), [ue]);
-      const ve = (0, Me.useRef)(null);
-      (0, Me.useEffect)((() => {
-        var ee;
-        null !== xe && (null === (ee = ve.current) || void 0 === ee || ee.scrollIntoView({
-          block: "nearest"
-        }))
-      }), [xe]);
-      const pe = (ee, Pe) => {
-        const Ne = document.activeElement === te.current || Je.current;
-        He(!0), Re(null), ee.then((ee => {
-          de.current && (He(!1), Je.current = Ne, Pe(ee))
-        }))
-      };
-      (0, Me.useEffect)((() => {
-        var ee, Pe;
-        oe.d.get("isTouchScreen") || (null === (ee = te.current) || void 0 === ee || ee.focus(), null === (Pe = te.current) || void 0 === Pe || Pe.select())
-      }), []);
-      const Ae = () => {
-          (0, Le.q)(Xe.current), ee()
-        },
-        ne = (ee, Pe) => {
-          var Ne, Me;
-          if (ze.current === ee) return Xe.current = null !== (Ne = null === (Me = ke.current) || void 0 === Me ? void 0 : Me.outcome) && void 0 !== Ne ? Ne : "Ax", void Ae();
-          ze.current = ee, Re(Pe)
-        },
-        Ue = ee => "refused" === ee.outcome ? ee.message : Pe((0, ge.g)(ee.failure)),
-        we = ee => !(ee.length >= Te.j) && (Re({
-          kind: "error",
-          message: Pe("homePage:changeNameMinLengthError", {
-            length: Te.j
-          })
-        }), !0),
-        Ee = ee => {
-          var Me, qe, Ye;
-          ee.toLowerCase() !== (null === (Me = null !== (qe = null === (Ye = ke.current) || void 0 === Ye ? void 0 : Ye.name) && void 0 !== qe ? qe : ye) || void 0 === Me ? void 0 : Me.toLowerCase()) ? we(ee) || pe((0, ge.d)(Ne, ee), (Ne => {
-            "taken" !== Ne.outcome ? "refused" !== Ne.outcome && "failed" !== Ne.outcome ? Ne.name !== ee ? (Xe.current = "suffixed", ke.current = {
-              name: Ne.name,
-              outcome: Xe.current
-            }, De(Ne.name), Re({
-              kind: "suffixed",
-              taken: ee,
-              name: Ne.name
-            })) : Ae() : ne(ee, {
-              kind: "error",
-              message: Ue(Ne)
-            }) : ne(ee, {
-              kind: "error",
-              message: Pe("homePage:onboardingNameAllTaken")
-            })
-          })) : Ae()
-        };
-      (0, Me.useEffect)((() => {
-        if (!ue || null !== ye || !Ke.current) return;
-        const ee = setTimeout((() => {
-          Ke.current = !1, He(!1), ne(We, {
-            kind: "noAccount"
-          })
-        }), 2e4);
-        return () => {
-          clearTimeout(ee)
-        }
-      }), [ue, ye]), (0, Me.useEffect)((() => {
-        if (null === ye) return;
-        const ee = Ve.current && "Ax" === Xe.current && Ne.isLoggedIn();
-        Ve.current = !1, ze.current = null, "noAccount" === (null === xe || void 0 === xe ? void 0 : xe.kind) && Re(null), ee && De(ye), Ke.current && (Ke.current = !1, He(!1), Ee(ee ? ye : We))
-      }), [ye]);
-      const Be = "error" === (null === xe || void 0 === xe ? void 0 : xe.kind) ? xe.message : "noAccount" === (null === xe || void 0 === xe ? void 0 : xe.kind) ? Pe("homePage:onboardingNameNoAccount") : null;
-      return {
-        field: (0, je.jsxs)("div", {
-          className: "OnboardingNameField",
-          ref: ve,
-          onFocus: ee => {
-            ee.target === te.current && he(!0)
-          },
-          children: [(0, je.jsx)("div", {
-            className: "OnboardingSubtitle",
-            children: Pe("general:name")
-          }), null === We && (0, je.jsx)(Ge.b, {}), null !== We && (0, je.jsxs)("div", {
-            className: "OnboardingNameRow",
-            children: [(0, je.jsx)(re.b, {
-              className: "OnboardingNameInput",
-              ariaLabel: Pe("general:name"),
-              maxLength: Te.h,
-              defaultValue: We,
-              domRef: te,
-              forcedText: ue ? We : null,
-              onEnter: () => {
-                var ee;
-                null === (ee = te.current) || void 0 === ee || ee.blur()
-              },
-              onValueChange: ee => {
-                const Ne = (0, Te.o)(ee);
-                Ne !== ee && te.current && (te.current.value = Ne), Re(Ne !== ee ? {
-                  kind: "error",
-                  message: Pe("homePage:nameCharacters")
-                } : null), Ne !== We && (Xe.current = "changed"), se(Ne)
-              }
-            }), (0, je.jsx)(Qe.e, {
-              className: "OnboardingRandomName",
-              ariaLabel: Pe("homePage:onboardingRandomName"),
-              disabled: ue,
-              onClick: () => {
-                (() => {
-                  if (Re(null), null === ye || Ne.isLoggedIn()) return De((0, Te.e)()), void(Xe.current = "rolled");
-                  pe((0, ge.m)(Ne), (ee => {
-                    var Pe, Me;
-                    if ("refused" === ee.outcome || "failed" === ee.outcome) return De(Ne.getPlayerName()), Xe.current = null !== (Pe = null === (Me = ke.current) || void 0 === Me ? void 0 : Me.outcome) && void 0 !== Pe ? Pe : "Ax", void Re({
-                      kind: "error",
-                      message: Ue(ee)
-                    });
-                    Xe.current = "rolled", ke.current = {
-                      name: ee.name,
-                      outcome: "rolled"
-                    }, De(ee.name)
-                  }))
-                })()
-              },
-              children: (0, je.jsx)(Ze.b, {
-                name: "dice"
-              })
-            })]
-          }), "suffixed" === (null === xe || void 0 === xe ? void 0 : xe.kind) && (0, je.jsx)("div", {
-            className: "OnboardingNameNote",
-            children: Pe("homePage:onboardingNameSuffixed", {
-              taken: xe.taken,
-              name: xe.name
-            })
-          }), null !== Be && (0, je.jsx)("div", {
-            className: "OnboardingNameNote OnboardingNameError",
-            children: Be
-          })]
-        }),
-        submit: () => {
-          if (!ue && null !== We) {
-            if (null === ye) {
-              if (we(We)) return;
-              return Je.current = document.activeElement === te.current, Ke.current = !0, He(!0), void Re(null)
-            }
-            Ee(We)
-          }
-        },
-        busy: ue,
-        ready: null !== We,
-        hadFocus: me
+    function OE() {
+      if ("undefined" === typeof BroadcastChannel) return null;
+      const EE = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+      try {
+        const mE = new BroadcastChannel(uE.h);
+        mE.postMessage({
+          stored: EE
+        }), mE.close()
+      } catch {
+        return null
       }
+      return EE
     }
 
-    function Ce(ee) {
-      return ee < 500
-    }
-
-    function fe(ee) {
-      return ee < 320
-    }
-
-    function Ie() {
-      const ee = {
-          finished: !1,
-          signIn: !1
-        },
-        Pe = {
-          press: null
-        };
-      return le.NotificationProvider.showCustomPopup({
-        body: Ne => (0, je.jsx)(ie, {
-          onFinish: Pe => {
-            ee.finished || ((0, Le.k)(), Pe && (0, Le.z)(), ee.finished = !0, ee.signIn = Pe, Ne())
-          },
-          doneRef: Pe
-        }),
-        middleScreenPopupClassName: "OnboardingPopup",
-        disableExitButton: !0,
-        ignoreBackgroundPress: !0,
-        aboveTouchKeyboard: !0,
-        dismiss: () => {
-          var ee;
-          null === (ee = Pe.press) || void 0 === ee || ee.call(Pe)
-        },
-        onClose: () => {
-          ee.finished || (0, Le.g)(), ee.signIn && (0, se.h)()
-        }
-      })
-    }
-
-    function ie(ee) {
-      let {
-        onFinish: Pe,
-        doneRef: Ne
-      } = ee;
-      const {
-        t: qe
-      } = (0, Ye.D)(), [le, se] = (0, Me.useState)(!1), me = (0, Me.useRef)(!1), he = Be((() => {
-        Pe(me.current)
-      })), ue = ee => {
-        me.current = ee, se(ee), he.submit()
-      };
-      (0, Me.useEffect)((() => {
-        !he.busy && le && se(!1)
-      }), [he.busy, le]);
-      const He = he.busy ? le ? "signIn" : "done" : null,
-        Xe = ee => ({
-          loading: He === ee,
-          disabled: !he.ready || null !== He && He !== ee
-        }),
-        de = he.ready && !he.busy ? () => {
-          ue(!1)
-        } : null,
-        Ve = function() {
-          const ee = "one_screen_signin" === Ue.e.onboarding_popup_v1,
-            [Pe, Ne] = (0, Me.useState)(null),
-            qe = (0, Fe.d)();
-          (0, Me.useEffect)((() => {
-            ee && (0, we.i)().then((ee => {
-              qe.current && Ne(ee)
-            }))
-          }), [ee, qe]);
-          const {
-            userContext: ye,
-            isUserContextUpdating: Ye
-          } = (0, Se.d)(), [te, le] = (0, Me.useState)(!Ye);
-          (0, Me.useEffect)((() => {
-            Ye || le(!0)
-          }), [Ye]);
-          const se = te && ye.isLoggedIn(),
-            Qe = ee && !0 === Pe && te && !se,
-            xe = ee && !1 !== Pe && !se && (null === Pe || !te),
-            Re = (0, Me.useRef)(!1);
-          return (0, Me.useEffect)((() => {
-            Qe && !Re.current && (Re.current = !0, (0, Le.v)())
-          }), [Qe]), Qe ? "shown" : xe ? "held" : null
-        }();
-      (0, Me.useEffect)((() => (Ne.press = de, () => {
-        Ne.press = null
-      })));
-      const [Ze, Ke] = (0, Me.useState)(!1), We = function(ee) {
-        const [Pe, Ne] = (0, Me.useState)(!1);
-        return (0, Me.useLayoutEffect)((() => {
-          if (ee) return (0, te.e)((ee => {
-            let {
-              height: Pe
-            } = ee;
-            Ne(fe(Pe))
-          }))
-        }), [ee]), ee && Pe
-      }(he.hadFocus), ke = (0, Me.useRef)(null);
-      (0, Me.useLayoutEffect)((() => {
-        We && ke.current && (ke.current.scrollTop = 0)
-      }), [We]);
-      const De = (0, Re.l)(((ee, Pe) => Ce(Pe))) || We,
-        Je = () => {
-          Ke(!Ze)
-        };
-      return (0, Me.useEffect)((() => {
-        (0, Le.t)()
-      }), []), (0, je.jsxs)("div", {
-        className: ye()("Onboarding", {
-          OnboardingShort: We
-        }),
-        children: [(0, je.jsx)(xe.b, {
-          children: qe("homePage:onboardingTitle")
-        }), (0, je.jsxs)("div", {
-          className: "OnboardingBody",
-          ref: ke,
-          children: [he.field, null !== Ve && (0, je.jsx)(Ee, {
-            ...Xe("signIn"),
-            onPress: () => {
-              ue(!0)
-            },
-            held: "held" === Ve
-          }), (0, je.jsx)(ne, {
-            moreOptions: Ze,
-            onToggleMoreOptions: Je,
-            moreOptionsBelowPresets: !De
-          })]
-        }), (0, je.jsxs)("div", {
-          className: "OnboardingFooter",
-          children: [De && (0, je.jsx)(ze, {
-            open: Ze,
-            onToggle: Je
-          }), (0, je.jsx)(Qe.m, {
-            className: "OnboardingPrimaryButton",
-            padDefaultFocus: !0,
-            ...Xe("done"),
-            onClick: () => {
-              ue(!1)
-            },
-            children: qe("homePage:onboardingDone")
-          })]
-        })]
-      })
+    function pE(EE) {
+      const mE = "object" === typeof EE && null !== EE ? EE.stored : null;
+      return "string" === typeof mE ? mE : null
     }
   },
-  39067: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => te,
-      f: () => Ye
+  39092: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => lE,
+      f: () => OE,
+      g: () => pE
     });
-    var Me = Ne(2640),
-      qe = Ne(2006);
-    const ye = new class {
-      constructor() {
-        this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1, this.inFlight = Promise.resolve(!0), this.sendsInFlight = 0, this.heldWaiters = []
-      }
-      save(ee, Pe) {
-        ee !== this.userContext && this.sendHeld(), this.userContext = ee;
-        for (const [Me, qe] of Pe) this.pending.set(Me, qe);
-        if (null !== this.timer) return;
-        const Ne = this.lastSentAt + 1100 - Date.now();
-        Ne <= 0 ? this.send(ee) : (this.timer = setTimeout((() => {
-          this.sendHeld()
-        }), Ne), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
-          "hidden" === document.visibilityState && this.sendHeld()
-        }))))
-      }
-      sendHeld() {
-        null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
-      }
-      send(ee) {
-        const Pe = Array.from(this.pending, (ee => {
-          let [Pe, Ne] = ee;
-          return {
-            KN: Pe,
-            zN: Ne
-          }
-        }));
-        this.pending.clear(), this.lastSentAt = Date.now();
-        const Ne = this.heldWaiters;
-        this.heldWaiters = [];
-        const Me = qe.c.updateCosmetics(ee, Pe).then((() => !0), (ee => (console.error("Failed to update cosmetics", ee), !1))),
-          ye = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
-        this.sendsInFlight++, this.inFlight = Promise.all([ye, Me]).then((ee => {
-          let [Pe, Ne] = ee;
-          return this.sendsInFlight--, Pe && Ne
-        })), this.inFlight.then((ee => {
-          for (const Pe of Ne) Pe(ee)
-        }))
-      }
-      whenSaved() {
-        return null === this.timer ? this.inFlight : new Promise((ee => {
-          this.heldWaiters.push(ee)
-        }))
-      }
-    };
-
-    function Ye() {
-      return ye.whenSaved()
+    var uE = XE(6316);
+    async function OE(EE, mE, XE) {
+      let OE = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
+      const pE = lE(await EE.getItem(uE.e, mE));
+      if (null === pE || OE()) return null;
+      const UE = await EE.getItem(uE.g, mE);
+      return OE() ? null : (await async function(EE) {
+        await Promise.all([EE.removeItem(uE.e), EE.removeItem(uE.g)])
+      }(EE).catch(XE), {
+        pack: pE,
+        source: "string" === typeof UE ? UE : null
+      })
     }
 
-    function te(ee, Pe) {
-      for (const [Ne, Me] of Pe) ee.setPlayerCosmetics(Ne, Me);
-      if (null === Me.gameBridge.latest("connectedGame").websocketUrl) ye.save(ee, Pe);
-      else
-        for (const [Ne, qe] of Pe) Me.gameBridge.send("updateMyCosmetic", {
-          KN: Ne,
-          zN: qe
-        })
+    function pE(EE) {
+      return (0, uE.n)() ? Promise.resolve(null) : OE(EE, !1, (EE => {
+        console.error("Error removing temporary texture pack: ", EE)
+      }), uE.n)
+    }
+
+    function lE(EE) {
+      if ("object" !== typeof EE || null === EE) return null;
+      const mE = EE.metaData;
+      return "object" !== typeof mE || null === mE || "string" !== typeof mE.id ? null : EE
     }
   },
-  38740: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Xe,
-      g: () => se,
-      j: () => he,
-      m: () => me
+  54818: (EE, mE, XE) => {
+    function uE(EE) {
+      return null === EE.gameSource ? "player" : "customGame"
+    }
+    XE.d(mE, {
+      b: () => pE,
+      e: () => eE,
+      h: () => ME,
+      k: () => uE
     });
-    var Me = Ne(742),
-      qe = Ne(1609),
-      ye = Ne(1541),
-      Ye = Ne(1464),
-      te = Ne(2393);
-    const le = {
-      offline: "homePage:onboardingNameNoAccount",
-      outdated: "general:updatedReloading",
-      busy: "homePage:changeNameTooFast",
-      server: "homePage:changeNameFailed"
-    };
+    const OE = /^data:[\w.+/-]*;base64,[A-Za-z0-9+/]*={0,2}$/;
 
-    function se(ee) {
-      return le[ee]
+    function pE(EE) {
+      return "" === EE || "string" === typeof EE && OE.test(EE)
     }
 
-    function Qe(ee) {
-      return (0, te.d)(ee) ? "outdated" : ee instanceof Me.b ? 429 === ee.httpCode ? "busy" : "server" : "offline"
-    }
-
-    function xe(ee, Pe, Ne) {
-      return (0, Ye.postJsonWithMetricsCookiesAndJsonResponse)(`${ye.clientSideServerUrls.indexUrl}${Pe}`, Ne, {
-        retries: 3
-      }, ee.getMetricsCookies()).catch((ee => (console.error("Bad response from the server when trying to change name:", Pe, ee), {
-        outcome: "failed",
-        failure: Qe(ee)
+    function lE(EE) {
+      return "object" === typeof EE && null !== EE && ("earth" === EE.type || Object.entries(EE).every((EE => {
+        let [mE, XE] = EE;
+        return "type" === mE || pE(XE)
       })))
     }
+    const UE = /(?:src|image|image-set|cross-fade)\(/i,
+      DE = /url\(\s*(?:"(?<doubleQuoted>[^"]*)"|'(?<singleQuoted>[^']*)'|(?<unquoted>[^"'()\s]*))\s*\)/gi,
+      qE = /url\(/gi,
+      CE = ["https://bloxd.invalid/", "http://bloxd.invalid/"],
+      IE = new Set([...CE.map((EE => new URL(EE).origin)), "https://fonts.gstatic.com"]),
+      cE = new Set(["https://i.imgur.com/MEcjBFQ.png"]);
 
-    function Re(ee) {
-      return "outcome" in ee && "failed" === ee.outcome
+    function LE(EE) {
+      var mE, XE;
+      if (EE.includes("\\") || UE.test(EE)) return !0;
+      const uE = [...EE.matchAll(DE)];
+      return uE.length !== (null !== (mE = null === (XE = EE.match(qE)) || void 0 === XE ? void 0 : XE.length) && void 0 !== mE ? mE : 0) || !uE.every((EE => {
+        var mE, XE, uE;
+        let {
+          groups: OE
+        } = EE;
+        return function(EE) {
+          try {
+            return CE.every((mE => {
+              const XE = new URL(EE, mE);
+              return "data:" === XE.protocol || IE.has(XE.origin) || cE.has(XE.href)
+            }))
+          } catch {
+            return !1
+          }
+        }(null !== (mE = null !== (XE = null !== (uE = null === OE || void 0 === OE ? void 0 : OE.doubleQuoted) && void 0 !== uE ? uE : null === OE || void 0 === OE ? void 0 : OE.singleQuoted) && void 0 !== XE ? XE : null === OE || void 0 === OE ? void 0 : OE.unquoted) && void 0 !== mE ? mE : "")
+      }))
     }
 
-    function Le(ee) {
-      return console.error("Error when trying to get with new name from DB", ee), {
-        outcome: "refused",
-        message: ee
+    function ME(EE) {
+      var mE, XE, uE, OE, UE, DE, qE;
+      const CE = [...Object.values(null !== (mE = EE.textureOverrides) && void 0 !== mE ? mE : {}), ...Object.values(null !== (XE = EE.modelOverrides) && void 0 !== XE ? XE : {})],
+        IE = [...Object.values(null !== (uE = null === (OE = EE.customCss) || void 0 === OE ? void 0 : OE.fontFaces) && void 0 !== uE ? uE : {}), ...Object.values(null !== (UE = null === (DE = EE.customCss) || void 0 === DE ? void 0 : DE.classStyles) && void 0 !== UE ? UE : {})].flatMap((EE => Object.values(null !== EE && void 0 !== EE ? EE : {})));
+      return !CE.every(pE) || !Object.values(null !== (qE = EE.skyBoxes) && void 0 !== qE ? qE : {}).every(lE) || IE.some((EE => "string" === typeof EE && LE(EE)))
+    }
+
+    function eE(EE, mE) {
+      if (null === EE || "player" === mE || !ME(EE)) return EE;
+      const XE = {
+        ...EE
+      };
+      return EE.textureOverrides && (XE.textureOverrides = PE(EE.textureOverrides, pE, "texture")), EE.modelOverrides && (XE.modelOverrides = PE(EE.modelOverrides, pE, "model")), EE.skyBoxes && (XE.skyBoxes = PE(EE.skyBoxes, lE, "sky")), EE.customCss && (XE.customCss = function(EE) {
+        const mE = EE => PE(EE, (EE => "string" === typeof EE && !LE(EE)), "CSS"),
+          {
+            fontFaces: XE,
+            classStyles: uE
+          } = AE(EE) ? EE : {},
+          OE = {};
+        for (const [pE, lE] of Object.entries(AE(uE) ? uE : {})) OE[pE] = mE(lE);
+        return {
+          fontFaces: (Array.isArray(XE) ? XE : []).map(mE),
+          classStyles: OE
+        }
+      }(EE.customCss)), XE
+    }
+
+    function AE(EE) {
+      return "object" === typeof EE && null !== EE && !Array.isArray(EE)
+    }
+
+    function PE(EE, mE, XE) {
+      const uE = Object.entries(AE(EE) ? EE : {}),
+        OE = uE.filter((EE => {
+          let [, XE] = EE;
+          return !mE(XE)
+        }));
+      if (OE.length > 0) {
+        const EE = OE.map((EE => {
+          let [mE] = EE;
+          return mE
+        }));
+        console.warn(`Ignoring a custom game texture pack's ${XE} files that name another site: ${EE.join(", ")}`)
+      }
+      return Object.fromEntries(uE.filter((EE => {
+        let [, XE] = EE;
+        return mE(XE)
+      })))
+    }
+  },
+  54824: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => ME,
+      g: () => JE,
+      h: () => oE
+    });
+    var uE = XE(769),
+      OE = XE(3007),
+      pE = XE(6308),
+      lE = XE(6316),
+      UE = XE(39099),
+      DE = XE(39092),
+      qE = XE(54818),
+      CE = XE(43861),
+      IE = XE(43848),
+      cE = XE(8105);
+    const LE = {
+      pack: null,
+      gameSource: null
+    };
+    class ME {
+      constructor(EE) {
+        this.host = EE, this.ready = void 0, this.state = LE, this.playerPack = null, this.onGamePack = !1, this.confirmGamePack = null, this.skippedKey = null, this.ownAnnouncements = new Set, this.listeners = new Map, this.ownListeners = new Set, this.changes = 0, this.picks = 0, this.playerPicked = !1, this.ownChanges = 0, this.KL = !1, (0, lE.i)(), this.ready = this.readStored()
+      }
+      readyWithin(EE) {
+        return Promise.race([this.ready, new Promise((mE => {
+          setTimeout(mE, EE)
+        }))])
+      }
+      current() {
+        return this.state
+      }
+      playerState() {
+        return {
+          pack: this.playerPack,
+          gameSource: null
+        }
+      }
+      onPlayerPackChange(EE) {
+        return this.ownListeners.add(EE), () => {
+          this.ownListeners.delete(EE)
+        }
+      }
+      isUsingCustomGameTexturePack(EE) {
+        return (0, IE.f)(this.state, EE)
+      }
+      setGamePackConfirm(EE) {
+        this.confirmGamePack = EE
+      }
+      subscribe(EE) {
+        return this.listeners.set(EE, null), this.ready.then((() => {
+          this.deliver(EE)
+        })), () => {
+          this.listeners.delete(EE)
+        }
+      }
+      async setPlayerPack(EE) {
+        const mE = AE(EE) ? null : EE;
+        this.picks++, this.playerPicked = !0, this.ownChanges++, this.setOwn(mE), this.change({
+          pack: mE,
+          gameSource: null
+        }, !1);
+        const XE = await this.storePlayerPack(mE);
+        return XE && this.announce(), XE
+      }
+      async packForGame(EE, mE, XE) {
+        let OE = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !0;
+        await this.readyWithin(Math.max(0, (null !== XE && void 0 !== XE ? XE : performance.now() + CE.b) - performance.now()));
+        const pE = ++this.picks,
+          lE = () => this.KL || this.picks !== pE || !OE(),
+          UE = () => {
+            this.KL || this.picks !== pE || OE() || this.usePlayerPack()
+          },
+          DE = (0, uE.k)(EE) ? (0, uE.u)(EE) : null;
+        if (null === DE) return void this.usePlayerPack();
+        let IE = null,
+          LE = null;
+        const ME = function(EE) {
+          let mE;
+          const XE = new Promise(((XE, uE) => {
+            mE = setTimeout((() => {
+              uE(new Error(`no answer in ${EE} ms`))
+            }), EE)
+          }));
+          return XE.catch((() => {})), {
+            passed: XE,
+            clear: () => {
+              clearTimeout(mE)
+            }
+          }
+        }(2e4);
+        try {
+          const EE = await Promise.race([mE.packKey(DE), ME.passed]);
+          if (null !== EE && this.onGamePack && this.state.gameSource === EE) return void UE();
+          if (null !== EE && EE === this.skippedKey) return void(this.KL || this.picks !== pE || this.usePlayerPack());
+          IE = null === EE ? null : await Promise.race([eE(DE, EE, mE), ME.passed])
+        } catch (oE) {
+          const EE = !this.KL && this.picks === pE && this.holdsOtherGamePack(DE);
+          this.host.warn(`the texture pack of ${DE} didn't load: ${EE?"the player's own shows":"the pack in play stays"}`, oE), EE && this.usePlayerPack(), UE(), LE = {
+            error: oE
+          }
+        } finally {
+          ME.clear()
+        }
+        if (null !== LE) return void(lE() || this.isUsingCustomGameTexturePack(DE) || !await this.retryAfterFailure(DE, LE.error) || lE() || await this.packForGame(EE, mE, void 0, OE));
+        if (lE()) return void UE();
+        null !== IE && (0, qE.h)(IE.pack) && (this.host.warn(`the texture pack of ${DE} names files on other sites: the player's own shows`, null), IE = null);
+        const AE = null !== IE && null !== this.playerPack && (0, cE.c)(IE.pack, this.playerPack),
+          PE = null === IE || AE || await this.confirmed(IE.pack, DE) ? null : IE.key;
+        lE() ? UE() : (null !== PE && (this.skippedKey = PE, IE = null), null === IE ? this.usePlayerPack() : (this.onGamePack = !0, this.change({
+          pack: IE.pack,
+          gameSource: IE.key
+        }, !0)))
+      }
+      endGamePack() {
+        this.picks++, this.usePlayerPack()
+      }
+      holdsOtherGamePack(EE) {
+        return this.onGamePack && "" !== this.state.gameSource && !this.isUsingCustomGameTexturePack(EE)
+      }
+      async confirmed(EE, mE) {
+        const XE = this.confirmGamePack;
+        if (null === XE) return !0;
+        try {
+          return await XE(EE, mE)
+        } catch (uE) {
+          return this.host.warn(`the texture pack prompt of ${mE} failed: the pack is skipped`, uE), !1
+        }
+      }
+      async retryAfterFailure(EE, mE) {
+        var XE;
+        const uE = null === (XE = this.confirmGamePack) || void 0 === XE ? void 0 : XE.failed;
+        if (void 0 === uE) return !1;
+        try {
+          return await uE(EE, mE)
+        } catch (mE) {
+          return this.host.warn(`the texture pack failure prompt of ${EE} failed: the pack is skipped`, mE), !1
+        }
+      }
+      async readPlayerPack() {
+        let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        if (null !== EE && this.ownAnnouncements.delete(EE)) return;
+        await this.ready;
+        const mE = this.ownChanges;
+        let XE;
+        try {
+          XE = await this.host.store.getItem(lE.d, !0)
+        } catch (OE) {
+          return void this.host.warn("the stored texture pack didn't read again: the pack in play stays", OE)
+        }
+        if (this.KL || this.ownChanges !== mE) return;
+        const uE = PE(XE);
+        (0, cE.g)(uE, this.playerPack) || (this.ownChanges++, this.setOwn(uE), this.onGamePack || this.change({
+          pack: uE,
+          gameSource: null
+        }, !1))
+      }
+      joinedWithout() {
+        this.picks++
+      }
+      dispose() {
+        this.KL = !0, this.listeners.clear()
+      }
+      async readStored() {
+        const {
+          store: EE,
+          warn: mE
+        } = this.host;
+        await Promise.all([!1 === this.host.oneShot ? void 0 : (0, DE.f)(EE, !0, (EE => {
+          mE("the custom game's texture pack wasn't removed from storage", EE)
+        })).then((EE => {
+          this.takeOneShot(EE)
+        }), (EE => {
+          mE("the custom game's texture pack didn't read: the player's own shows", EE)
+        })), EE.getItem(lE.d, !0).then((EE => {
+          this.takeStoredOwn(EE)
+        }), (EE => {
+          mE("the stored texture pack didn't read: the default pack shows", EE), this.takeStoredOwn(null)
+        }))]), this.update()
+      }
+      takeOneShot(EE) {
+        var mE;
+        null === EE || this.KL || this.changes > 0 || this.picks > 0 || ((0, qE.h)(EE.pack) ? this.host.warn("the custom game's texture pack names files on other sites: the player's own shows", null) : (this.onGamePack = !0, this.state = {
+          pack: EE.pack,
+          gameSource: null !== (mE = EE.source) && void 0 !== mE ? mE : ""
+        }))
+      }
+      takeStoredOwn(EE) {
+        if (this.playerPicked || this.KL) return;
+        if (this.ownChanges++, this.setOwn(PE(EE)), this.onGamePack) return;
+        const mE = {
+          pack: this.playerPack,
+          gameSource: null
+        };
+        0 === this.changes ? this.state = mE : this.change(mE, !1)
+      }
+      async update() {
+        const EE = this.playerPack,
+          mE = null === EE || void 0 === EE ? void 0 : EE.metaData.id;
+        if (!EE || !mE || !this.host.fetchLatest || mE === OE.e || mE === OE.q.CUSTOM) return;
+        const XE = OE.s[mE];
+        if (void 0 === XE || EE.metaData.version >= XE) return;
+        let uE;
+        try {
+          uE = PE(await this.host.fetchLatest(mE))
+        } catch (pE) {
+          return void this.host.warn(`texture pack ${mE} didn't update to version ${XE}`, pE)
+        }
+        null === uE || this.KL || this.playerPack !== EE || (this.ownChanges++, this.setOwn(uE), this.onGamePack || this.change({
+          pack: uE,
+          gameSource: null
+        }, !1), await this.storePlayerPack(uE) && this.announce())
+      }
+      announce() {
+        const EE = (0, UE.e)();
+        null !== EE && this.ownAnnouncements.add(EE)
+      }
+      setOwn(EE) {
+        this.playerPack = EE;
+        for (const XE of [...this.ownListeners]) try {
+          XE()
+        } catch (mE) {
+          this.host.warn("a texture pack listener threw", mE)
+        }
+      }
+      usePlayerPack() {
+        this.onGamePack && this.change({
+          pack: this.playerPack,
+          gameSource: null
+        }, !1)
+      }
+      async storePlayerPack(EE) {
+        try {
+          return null === EE ? (await this.host.store.removeItem(lE.d), !0) : await this.host.store.setItem(lE.d, EE)
+        } catch (mE) {
+          return this.host.warn("the texture pack wasn't stored: it shows until the page reloads", mE), !1
+        }
+      }
+      change(EE, mE) {
+        if (!this.KL) {
+          this.changes++, this.onGamePack = mE, this.state = EE;
+          for (const EE of [...this.listeners.keys()]) this.deliver(EE)
+        }
+      }
+      deliver(EE) {
+        if (!this.KL && this.listeners.has(EE) && this.listeners.get(EE) !== this.state) {
+          this.listeners.set(EE, this.state);
+          try {
+            EE(this.state)
+          } catch (mE) {
+            this.host.warn("a texture pack listener threw", mE)
+          }
+        }
       }
     }
-    async function me(ee) {
-      const Pe = await xe(ee, "/index/name/random", {});
-      return Re(Pe) ? Pe : "err" in Pe ? Le(Pe.err) : (ee.setPlayerName(Pe.name), {
-        outcome: "changed",
-        name: Pe.name
-      })
-    }
-    async function he(ee, Pe) {
-      const Ne = await xe(ee, "/index/name/update", {
-        name: Pe
-      });
-      return Re(Ne) ? Ne : "err" in Ne ? Le(Ne.err) : Ne.nameExists ? {
-        outcome: "taken"
-      } : (ee.setPlayerName(Pe), {
-        outcome: "changed",
-        name: Pe
-      })
-    }
-
-    function ue(ee, Pe) {
-      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const Me = 1 === Pe ? 1 : 10 ** (Pe - 1),
-        ye = String(Me + Math.floor(Ne() * (10 ** Pe - Me)));
-      return `${ee.slice(0,qe.h-Pe)}${ye}`
-    }
-    const He = [1, 2, 3, 4];
-    async function Xe(ee, Pe) {
-      const Ne = await he(ee, Pe);
-      if ("taken" !== Ne.outcome) return Ne;
-      for (const Me of He) {
-        const Ne = ue(Pe, Me),
-          qe = await he(ee, Ne);
-        if ("taken" !== qe.outcome) return qe
-      }
+    async function eE(EE, mE, XE) {
+      const uE = (0, DE.d)(await XE.fetchPack(mE));
+      if (null !== uE) return {
+        pack: uE,
+        key: mE
+      };
+      const OE = await XE.packKey(EE);
+      if (null === OE) return null;
+      const pE = (0, DE.d)(await XE.fetchPack(OE));
+      if (null === pE) throw new Error(`no texture pack at ${OE}`);
       return {
-        outcome: "taken"
+        pack: pE,
+        key: OE
       }
+    }
+
+    function AE(EE) {
+      return null === EE || EE.metaData.id === OE.e
+    }
+
+    function PE(EE) {
+      const mE = (0, DE.d)(EE);
+      return AE(mE) ? null : mE
+    }
+    async function oE(EE) {
+      let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pE.b;
+      if (null === EE.pack) return null;
+      const {
+        packAssets: uE
+      } = await XE.e(61).then((() => XE(65451)));
+      return uE(EE, mE)
+    }
+
+    function JE(EE) {
+      const mE = (0, lE.p)();
+      return null === mE ? () => {} : (mE.onmessage = mE => {
+        EE.readPlayerPack((0, UE.h)(mE.data))
+      }, () => {
+        mE.close()
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

@@ -1,845 +1,1169 @@
 export const id = 146;
 export const ids = [146];
 export const modules = {
-  9667: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      default: () => ie
+  38840: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => cE
     });
-    Ne(7968);
-    var Me = Ne(64),
-      qe = Ne(2034),
-      ye = Ne(1535),
-      Ye = Ne(1982),
-      te = Ne(1458),
-      le = Ne(9672),
-      se = Ne(7958),
-      Qe = Ne(9679),
-      xe = (Ne(9676), Ne(9692)),
-      Re = Ne(1874),
-      Le = Ne(2028),
-      me = Ne(1623),
-      he = Ne(2058),
-      ue = Ne(9700),
-      He = Ne(9687),
-      Xe = Ne(9945),
-      de = Ne(1411);
-    const Ve = xe.g - 5;
+    var uE = XE(1607),
+      OE = XE(1392),
+      pE = XE.n(OE),
+      lE = XE(2018),
+      UE = XE(2015),
+      DE = XE(2804),
+      qE = XE(2599),
+      CE = XE(1412);
 
-    function Fe(ee) {
+    function IE(EE) {
+      return Array.isArray(EE) ? EE.map((EE => "object" === typeof EE && "style" in EE && EE.style ? {
+        ...EE,
+        style: {
+          ...EE.style,
+          colour: void 0,
+          color: void 0
+        }
+      } : EE)) : EE
+    }
+
+    function cE(EE) {
+      var mE, XE;
       let {
-        canEdit: Pe
-      } = ee;
-      const {
-        t: Ne
-      } = (0, ye.D)();
-      return (0, de.jsxs)(me.e, {
+        title: OE,
+        buttonText: cE,
+        onClick: LE,
+        analyticsClick: ME,
+        touchPressOn: eE,
+        compact: AE = !1
+      } = EE;
+      return (0, CE.jsxs)(uE.e, {
         level: 2,
-        surface: "panel",
-        className: "StudioMonetiseSection StudioMonetiseNoGames",
-        children: [(0, de.jsx)(Re.b, {
-          name: "gamepad"
-        }), (0, de.jsx)("p", {
-          children: Ne(Pe ? "creatorMonetise:noGames" : "creatorMonetise:noGamesDev")
-        }), Pe && (0, de.jsxs)(Le.LinkPreserveSearch, {
-          className: "StudioMonetiseLink StudioMonetiseNoGamesLink",
-          to: he.w.myGames,
-          children: [Ne("creatorMonetise:noGamesLink"), (0, de.jsx)(Re.b, {
-            name: "arrow-right"
-          })]
-        })]
-      })
-    }
-
-    function Se(ee) {
-      let {
-        game: Pe
-      } = ee;
-      const {
-        t: Ne
-      } = (0, ye.D)(), Me = Pe.products.filter((ee => "membership" === ee.kind)).length, qe = Pe.products.filter(xe.d).length;
-      return (0, de.jsx)("li", {
-        children: (0, de.jsxs)(Le.LinkPreserveSearch, {
-          className: "StudioMonetiseGame",
-          to: (0, Xe.f)(Pe.schematicId),
-          children: [(0, de.jsxs)("span", {
-            className: "StudioMonetiseGameText",
-            children: [(0, de.jsx)("span", {
-              className: "StudioMonetiseGameTitle",
-              children: Pe.published ? Pe.name : Ne("creatorMonetise:gameDraft", {
-                name: Pe.name
-              })
-            }), (0, de.jsxs)("span", {
-              className: "StudioMonetiseGameCounts",
-              children: [Ne("creatorMonetise:gameCounts", {
-                products: Pe.products.length - Me,
-                memberships: Me
-              }), qe > 0 && (0, de.jsx)("span", {
-                className: "StudioMonetiseGameInReview",
-                children: Ne("creatorMonetise:gameInReview", {
-                  count: qe
-                })
-              })]
-            })]
-          }), (0, de.jsx)(Re.b, {
-            name: "arrow-right"
-          })]
-        })
-      })
-    }
-
-    function Ze(ee) {
-      let {
-        owner: Pe,
-        justAccepted: Ne,
-        state: Me
-      } = ee;
-      const {
-        t: qe
-      } = (0, ye.D)(), te = null === Pe, le = "loaded" === Me.status ? Me.data : null, Qe = null === le ? 0 : (0, He.c)(le);
-      return (0, de.jsxs)(de.Fragment, {
-        children: [(0, de.jsx)("div", {
-          className: "StudioPageHeader",
-          children: (0, de.jsx)("h1", {
-            className: "StudioPageTitle",
-            children: null === Pe ? qe("creatorMonetise:tab") : (0, se.m)(qe, Pe)
-          })
-        }), Ne && (0, de.jsxs)("div", {
-          className: "StudioMonetiseNotice StudioMonetiseNoticeSuccess",
-          children: [(0, de.jsx)(Re.b, {
-            name: "circle-check"
-          }), qe("creatorMonetise:accepted")]
-        }), "monetiseRevoked" === (null === Pe || void 0 === Pe ? void 0 : Pe.tab) && (0, de.jsxs)("div", {
-          className: "StudioMonetiseNotice",
-          children: [(0, de.jsx)(Re.b, {
-            name: "ban"
-          }), qe("creatorMonetise:offForCreator")]
-        }), "loading" === Me.status && (0, de.jsx)("div", {
-          className: "StudioPageLoader",
-          children: (0, de.jsx)(Ye.b, {})
-        }), "error" === Me.status && (0, de.jsx)("div", {
-          className: "StudioPageMessage",
-          children: qe("creatorMonetise:productsFailed")
-        }), null !== le && 0 === le.length && (0, de.jsx)(Fe, {
-          canEdit: te
-        }), null !== le && le.length > 0 && (0, de.jsxs)(me.e, {
-          level: 2,
-          surface: "panel",
-          as: "section",
-          className: "StudioMonetiseSection",
-          children: [(0, de.jsxs)("h2", {
-            className: "StudioMonetiseSectionTitle",
-            children: [(0, de.jsx)(Re.b, {
-              name: "gamepad"
-            }), qe(te ? "creatorMonetise:gamesTitle" : "creatorMonetise:gamesTitleDev")]
-          }), te && Qe >= Ve && (0, de.jsxs)("div", {
-            className: "StudioMonetiseNotice",
-            children: [(0, de.jsx)(Re.b, {
-              name: "hourglass"
-            }), qe("creatorMonetise:reviewCap", {
-              ...ue.f,
-              count: Qe
-            })]
-          }), (0, de.jsx)("ul", {
-            className: "StudioMonetiseGames",
-            children: le.map((ee => (0, de.jsx)(Se, {
-              game: ee
-            }, ee.schematicId)))
-          })]
-        })]
-      })
-    }
-    var je = Ne(1373),
-      Ke = Ne.n(je);
-    const ze = !1;
-    var We = Ne(1381),
-      ke = Ne(2991),
-      De = Ne(4217),
-      Je = Ne(3237),
-      ve = Ne(1974),
-      pe = Ne(1838),
-      Ae = Ne(8050);
-
-    function ne(ee) {
-      let {
-        close: Pe,
-        onAccepted: Ne
-      } = ee;
-      const {
-        t: qe
-      } = (0, ye.D)(), {
-        userContext: le
-      } = (0, te.d)(), [Qe, xe] = (0, Me.useState)(null), [Re, Le] = (0, Me.useState)(0), [me, he] = (0, Me.useState)(null), [ue, He] = (0, Me.useState)(!1), [Xe, Ve] = (0, Me.useState)(null), Fe = "ok" === (null === Qe || void 0 === Qe ? void 0 : Qe.outcome) ? Qe.agreement.version : null, Se = null !== Fe && Fe === me, Ze = (0, Me.useCallback)((() => {
-        he(Fe)
-      }), [Fe]), je = () => {
-        Le((ee => ee + 1))
-      }, Ke = "refused" === (null === Xe || void 0 === Xe ? void 0 : Xe.kind) ? "ok" === (null === Qe || void 0 === Qe ? void 0 : Qe.outcome) && (Qe.agreement.version === Xe.version ? "creatorMonetise:acceptFailed" : "creatorMonetise:agreementReplaced") : Xe && "creatorMonetise:acceptFailed";
-      (0, Me.useEffect)((() => {
-        let ee = !0;
-        return xe(null), se.h.load(le).then((Pe => {
-          ee && xe(Pe)
-        })).catch((() => {
-          ee && xe({
-            outcome: "failed"
-          })
-        })), () => {
-          ee = !1
-        }
-      }), [le, Re]);
-      return (0, de.jsxs)(pe.j, {
-        close: Pe,
-        className: "CreatorAgreementPopup",
-        title: "creatorMonetise:agreementTitle",
-        padStartsOn: "content",
-        confirm: {
-          text: Se ? "creatorMonetise:agreementAccept" : "creatorMonetise:agreementScrollToAccept",
-          disabled: !Se || ue,
-          loading: ue,
-          onClick: () => {
-            "ok" === (null === Qe || void 0 === Qe ? void 0 : Qe.outcome) && (He(!0), Ve(null), (0, se.e)(le, Qe.agreement.version).then((ee => {
-              "accepted" === ee.outcome ? (Ne(), Pe()) : "refused" === ee.outcome ? (Ve({
-                kind: "refused",
-                version: Qe.agreement.version
-              }), He(!1), je()) : (Ve({
-                kind: "failed"
-              }), He(!1)), "failed" !== ee.outcome && se.l.answered(le, ee.status)
-            })).catch((ee => {
-              console.error("Failed to accept the creator agreement", ee), Ve({
-                kind: "failed"
-              }), He(!1)
-            })))
-          }
-        },
-        cancel: {
-          text: "general:cancel",
-          onClick: Pe
-        },
-        footer: Ke && (0, de.jsx)("div", {
-          className: "CreatorAgreementError",
-          children: qe(Ke)
+        className: pE()("ShopHyperOffer", {
+          Compact: AE
         }),
-        children: ["ok" === (null === Qe || void 0 === Qe ? void 0 : Qe.outcome) && (0, de.jsx)(Ae.d, {
-          className: "CreatorAgreementText",
-          padDefaultFocus: !0,
-          onScrolledToEnd: Ze,
-          children: Qe.agreement.sections.map((ee => {
-            let {
-              title: Pe,
-              paragraphs: Ne
-            } = ee;
-            return (0, de.jsxs)("section", {
-              children: [(0, de.jsx)("h3", {
-                children: Pe
-              }), Ne.map(((ee, Pe) => (0, de.jsx)("p", {
-                children: ee
-              }, Pe)))]
-            }, Pe)
-          }))
-        }), "ok" !== (null === Qe || void 0 === Qe ? void 0 : Qe.outcome) && (0, de.jsxs)("div", {
-          className: "CreatorAgreementText CreatorAgreementTextPending",
-          children: [null === Qe && (0, de.jsx)(Ye.b, {}), "refused" === (null === Qe || void 0 === Qe ? void 0 : Qe.outcome) && qe("creatorMonetise:acceptRefused"), "failed" === (null === Qe || void 0 === Qe ? void 0 : Qe.outcome) && (0, de.jsxs)(de.Fragment, {
-            children: [qe("creatorMonetise:agreementFailed"), (0, de.jsx)(ve.e, {
-              padDefaultFocus: !0,
-              onClick: je,
-              children: qe("general:tryAgain")
-            })]
-          })]
-        })]
-      })
-    }
-    const Ue = [{
-        id: "Products",
-        icon: (0, de.jsx)("img", {
-          src: Je.b[0],
-          alt: "",
-          draggable: !1
-        }),
-        titleKey: "creatorMonetise:productsTitle",
-        bodyKey: "creatorMonetise:productsBody"
-      }, {
-        id: "Memberships",
-        icon: (0, de.jsx)(De.c, {}),
-        titleKey: "creatorMonetise:membershipsTitle",
-        bodyKey: "creatorMonetise:membershipsBody"
-      }],
-      we = ["accountLogin", "creatorRank"];
-
-    function Ee() {
-      const {
-        t: ee
-      } = (0, ye.D)(), {
-        userContext: Pe
-      } = (0, te.d)(), Ne = Pe.isLoggedIn();
-      return (0, de.jsx)(ve.Z, {
-        className: "StudioMonetiseFix",
-        onClick: () => {
-          Ne ? We.h.openAccountSettings() : (0, ke.h)({
-            titleKey: "creatorMonetise:logInTitle"
-          })
-        },
-        children: ee(Ne ? "creatorMonetise:accountLoginLink" : "creatorMonetise:accountLoginLogIn")
-      })
-    }
-
-    function Te(ee) {
-      let {
-        status: Pe,
-        isOwn: Ne
-      } = ee;
-      const {
-        t: Me
-      } = (0, ye.D)();
-      return (0, de.jsx)("ul", {
-        className: "StudioMonetiseRequirementList",
-        children: we.map((ee => {
-          const qe = Pe.requirements[ee];
-          return (0, de.jsxs)(me.e, {
-            level: 2,
-            surface: "card",
-            as: "li",
-            className: Ke()("StudioMonetiseRequirement", {
-              StudioMonetiseRequirementMet: qe
-            }),
-            children: [(0, de.jsx)("span", {
-              className: "StudioMonetiseRequirementIcon",
-              children: (0, de.jsx)(Re.b, {
-                name: qe ? "check" : "xmark"
-              })
-            }), (0, de.jsxs)("div", {
-              className: "StudioMonetiseRequirementText",
-              children: [(0, de.jsx)("div", {
-                className: "StudioMonetiseRequirementTitle",
-                children: Me(`creatorMonetise:${ee}`)
-              }), !qe && (0, de.jsx)("div", {
-                className: "StudioMonetiseRequirementHow",
-                children: Me(`creatorMonetise:${ee}How`)
-              })]
-            }), !qe && Ne && "accountLogin" === ee && (0, de.jsx)(Ee, {})]
-          }, ee)
-        }))
-      })
-    }
-
-    function oe(ee) {
-      let {
-        status: Pe,
-        isOwn: Ne,
-        onAccepted: qe
-      } = ee;
-      const {
-        t: Ye
-      } = (0, ye.D)(), [le, Qe] = (0, Me.useState)(!1), [xe, Le] = (0, Me.useState)(!1), [he, ue] = (0, Me.useState)(!1), He = null !== Pe.agreement, Xe = function(ee) {
-        return 0 === ee ? null : 1 === ee ? "creatorMonetise:acceptNeedsOne" : "creatorMonetise:acceptNeedsBoth"
-      }(He ? 0 : we.filter((ee => !Pe.requirements[ee])).length), {
-        userContext: Ve
-      } = (0, te.d)(), Fe = Ne && null === Xe;
-      (0, Me.useEffect)((() => {
-        if (Fe && ze) return se.h.prefetch(Ve)
-      }), [Fe, Ve]);
-      return (0, de.jsxs)(de.Fragment, {
-        children: [(0, de.jsxs)(me.e, {
-          level: 2,
-          surface: "panel",
-          as: "section",
-          className: "StudioMonetiseOnboarding",
-          children: [(0, de.jsx)(ve.M, {}), (0, de.jsxs)("header", {
-            className: "StudioMonetiseHero",
-            children: [(0, de.jsx)("span", {
-              className: "StudioMonetiseHeroIcon",
-              children: (0, de.jsx)(Re.b, {
-                name: "sparkle"
-              })
-            }), (0, de.jsx)("h1", {
-              className: "StudioMonetiseHeroTitle",
-              children: Ne ? Ye("creatorMonetise:onboardingTitle") : (0, se.m)(Ye, Pe)
-            })]
-          }), (0, de.jsx)("ul", {
-            className: "StudioMonetisePerks",
-            children: Ue.map((ee => {
-              let {
-                id: Pe,
-                icon: Ne,
-                titleKey: Me,
-                bodyKey: qe
-              } = ee;
-              return (0, de.jsxs)(me.e, {
-                level: 2,
-                surface: "card",
-                as: "li",
-                className: "StudioMonetisePerk",
-                children: [(0, de.jsx)("span", {
-                  className: "StudioMonetisePerkIcon",
-                  children: Ne
-                }), (0, de.jsx)("h2", {
-                  className: "StudioMonetisePerkTitle",
-                  children: Ye(Me)
-                }), (0, de.jsx)("p", {
-                  className: "StudioMonetisePerkBody",
-                  children: Ye(qe)
-                })]
-              }, Pe)
-            }))
-          }), !He && (0, de.jsx)(Te, {
-            status: Pe,
-            isOwn: Ne
-          }), Ne && (0, de.jsxs)("div", {
-            className: "StudioMonetiseAcceptRow",
-            children: [(0, de.jsxs)(ve.m, {
-              className: "StudioMonetiseAccept",
-              disabled: !Fe,
-              loading: xe,
-              onClick: () => {
-                ze ? Qe(!0) : (Le(!0), ue(!1), (0, se.e)(Ve, void 0).then((ee => {
-                  "accepted" === ee.outcome && qe(), ue("accepted" !== ee.outcome), Le(!1), "failed" !== ee.outcome && se.l.answered(Ve, ee.status)
-                })).catch((ee => {
-                  console.error("Failed to enable creator monetisation", ee), ue(!0), Le(!1)
-                })))
-              },
-              children: [(0, de.jsx)(Re.b, {
-                name: Fe ? ze ? "file-lines" : "sparkle" : "lock"
-              }), Ye(null !== Xe && void 0 !== Xe ? Xe : ze ? "creatorMonetise:accept" : "creatorMonetise:enableButton")]
-            }), he && (0, de.jsx)("div", {
-              className: "StudioMonetiseAcceptError",
-              children: Ye("creatorMonetise:enableFailed")
-            })]
-          })]
-        }), le && (0, de.jsx)(ne, {
-          close: () => {
-            Qe(!1)
-          },
-          onAccepted: qe
-        })]
-      })
-    }
-    var ge = Ne(1834),
-      Ge = Ne(7868),
-      re = Ne(9524),
-      Be = Ne(9953);
-
-    function Ce(ee, Pe) {
-      const Ne = new Set(ee);
-      for (const Me of Pe) Ne.add(Me.product.schematicId);
-      return [...Ne]
-    }
-
-    function fe(ee) {
-      let {
-        game: {
-          schematicId: Pe,
-          items: Ne
-        },
-        assets: Me,
-        onProduct: qe
-      } = ee;
-      const {
-        t: Ye
-      } = (0, ye.D)(), [{
-        product: te,
-        gameName: le,
-        ownerName: se
-      }] = Ne;
-      return (0, de.jsxs)("li", {
-        className: "StudioMonetiseQueueGame",
-        children: [(0, de.jsxs)(Le.LinkPreserveSearch, {
-          className: "StudioMonetiseLink StudioMonetiseArrowLink",
-          to: (0, Xe.f)(Pe),
-          children: [Ye("creatorMonetise:queueOpen", {
-            game: null !== le && void 0 !== le ? le : Pe,
-            creator: null !== se && void 0 !== se ? se : te.ownerDbId
-          }), (0, de.jsx)(Re.b, {
-            name: "arrow-right"
-          })]
-        }), (0, de.jsx)("ul", {
-          className: "CreatorProductRows",
-          children: Ne.map((ee => (0, de.jsx)(Be.e, {
-            product: ee.product,
-            assets: Me,
-            isDeveloper: !0,
-            onProduct: qe,
-            inReviewQueue: !0
-          }, ee.product.sku)))
-        })]
-      })
-    }
-
-    function Ie(ee) {
-      let {
-        load: {
-          state: Pe,
-          loadingMore: Ne,
-          loadMore: qe,
-          onProduct: te
-        }
-      } = ee;
-      const {
-        t: le
-      } = (0, ye.D)(), se = (0, Ge.d)(), Qe = "loaded" === Pe.status ? Pe.data : null, xe = (0, Me.useMemo)((() => null === Qe ? [] : function(ee) {
-        let {
-          items: Pe,
-          games: Ne
-        } = ee;
-        return Ne.flatMap((ee => {
-          const Ne = Pe.filter((Pe => Pe.product.schematicId === ee));
-          return 0 === Ne.length ? [] : [{
-            schematicId: ee,
-            items: Ne
-          }]
-        }))
-      }(Qe)), [Qe]);
-      return (0, de.jsxs)(me.e, {
-        level: 2,
-        surface: "panel",
-        as: "section",
-        className: "StudioMonetiseSection StudioMonetiseReviewQueue",
-        children: [(0, de.jsxs)("h2", {
-          className: "StudioMonetiseSectionTitle",
-          children: [(0, de.jsx)(Re.b, {
-            name: "shield-halved"
-          }), le("creatorMonetise:queueTitle")]
-        }), (0, de.jsx)("div", {
-          className: "StudioMonetiseDevNote SmallTextLight",
-          children: le("creatorMonetise:devOnly")
-        }), "loading" === Pe.status && (0, de.jsx)("div", {
-          className: "StudioPageLoader",
-          children: (0, de.jsx)(Ye.b, {})
-        }), "error" === Pe.status && (0, de.jsx)("div", {
-          className: "StudioMonetiseSectionNone",
-          children: le("creatorMonetise:queueFailed")
-        }), null !== Qe && 0 === xe.length && (0, de.jsx)("div", {
-          className: "StudioMonetiseSectionNone",
-          children: le("creatorMonetise:queueEmpty")
-        }), xe.length > 0 && (0, de.jsx)("ul", {
-          className: "StudioMonetiseQueueGames",
-          children: xe.map((ee => (0, de.jsx)(fe, {
-            game: ee,
-            assets: se,
-            onProduct: te
-          }, ee.schematicId)))
-        }), null !== Qe && null !== Qe.cursor && (0, de.jsx)(ve.e, {
-          loading: Ne,
-          onClick: () => {
-            null !== Qe.cursor && qe(Qe.cursor)
-          },
-          children: le("creatorMonetise:queueMore")
-        })]
-      })
-    }
-
-    function ie() {
-      const {
-        t: ee
-      } = (0, ye.D)(), {
-        dbId: Pe
-      } = (0, qe.C)(), {
-        userContext: Ne
-      } = (0, te.d)(), Re = (0, se.p)(Pe, {
-        refresh: !0
-      }), [Le, me] = (0, Me.useState)(!1), he = void 0 === Pe, ue = "loaded" === Re.kind && ("monetiseManage" === Re.status.tab || "monetiseRevoked" === Re.status.tab && !he), He = (0, Qe.r)(Pe, ue), Xe = he && Ne.playerHasRank("developer"), Ve = function(ee, Pe) {
-        const {
-          userContext: Ne,
-          isUserContextUpdating: qe
-        } = (0, te.d)(), [ye, Ye] = (0, re.i)((async () => {
-          const ee = await (0, Qe.d)(Ne, null);
-          return {
-            ...ee,
-            games: Ce([], ee.items)
-          }
-        }), [Ne], ee && !qe, "Failed to load the creator product review queue", {
-          keepOnReload: () => !0
-        }), [le, se] = (0, Me.useState)(!1);
-        return {
-          state: ye,
-          loadingMore: le,
-          loadMore: ee => {
-            se(!0), (0, Qe.d)(Ne, ee).then((ee => {
-              Ye((Pe => ({
-                items: [...Pe.items, ...ee.items],
-                cursor: ee.cursor,
-                games: Ce(Pe.games, ee.items)
-              })))
-            })).catch((ee => {
-              console.error("Failed to load more of the creator product review queue", ee), ge.NotificationProvider.showAlertPopup({
-                title: "creatorMonetise:queueFailed"
-              })
-            })).finally((() => {
-              se(!1)
-            }))
-          },
-          onProduct: (0, Me.useCallback)((ee => {
-            Ye((Pe => {
-              const Ne = Pe.items.flatMap((Pe => Pe.product.schematicId !== ee.schematicId || Pe.product.sku !== ee.sku ? [Pe] : (0, xe.d)(ee) ? [{
-                ...Pe,
-                product: ee
-              }] : []));
-              return {
-                ...Pe,
-                items: Ne
-              }
-            })), Pe(ee)
-          }), [Ye, Pe])
-        }
-      }(Xe, He.onProduct), [Fe, Se] = (0, Me.useState)(!1);
-      if (!Fe && "loaded" === Ve.state.status && Ve.state.data.games.length > 0 && Se(!0), "loading" === Re.kind || Xe && "loading" === Ve.state.status) return (0, de.jsx)("div", {
-        className: "StudioPage",
-        children: (0, de.jsx)("div", {
-          className: "StudioPageLoader AnimFadeIn",
-          children: (0, de.jsx)(Ye.b, {})
-        })
-      });
-      if ("error" === Re.kind) return (0, de.jsx)("div", {
-        className: "StudioPage",
-        children: (0, de.jsx)("div", {
-          className: "StudioPageMessage AnimFadeIn",
-          children: ee("creatorMonetise:failedToLoad")
-        })
-      });
-      const {
-        status: je
-      } = Re, Ke = (0, de.jsx)(Ie, {
-        load: Ve
-      });
-      return (0, de.jsxs)("div", {
-        className: "StudioPage StudioMonetise AnimFadeIn",
-        children: [Xe && Fe && Ke, "monetiseOnboarding" === je.tab && (0, de.jsx)(oe, {
-          status: je,
-          isOwn: he,
-          onAccepted: () => {
-            me(!0)
-          }
-        }), "monetiseRevoked" === je.tab && he && (0, de.jsx)(le.d, {
-          status: je
-        }), ue && (0, de.jsx)(Ze, {
-          owner: he ? null : je,
-          justAccepted: he && Le,
-          state: He.state
-        }), null === je.tab && !Xe && (0, de.jsx)("div", {
-          className: "StudioPageMessage",
-          children: ee("creatorMonetise:notOpenYet")
-        }), Xe && !Fe && Ke]
-      })
-    }
-  },
-  7958: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => me,
-      h: () => Re,
-      l: () => se,
-      m: () => Le,
-      p: () => Qe,
-      t: () => xe
-    });
-    var Me = Ne(64),
-      qe = Ne(2006),
-      ye = Ne(4825),
-      Ye = Ne(1458);
-    const te = {
-        kind: "loading"
-      },
-      le = "own";
-    const se = new class {
-      constructor() {
-        this.states = new Map, this.listeners = new Set, this.fetching = new Set, this.generations = new Map, this.userContext = null
-      }
-      getState() {
-        return this.states
-      }
-      subscribe(ee) {
-        return this.listeners.add(ee), () => {
-          this.listeners.delete(ee)
-        }
-      }
-      load(ee, Pe, Ne) {
-        ee !== this.userContext && (this.userContext = ee, this.states = new Map, this.fetching.clear(), this.generations.clear());
-        const Me = this.states.get(Pe);
-        if (this.fetching.has(Pe) || "loaded" === (null === Me || void 0 === Me ? void 0 : Me.kind) && !Ne) return;
-        this.fetching.add(Pe), "loaded" !== (null === Me || void 0 === Me ? void 0 : Me.kind) && this.set(Pe, te);
-        const ye = Pe === le ? {} : {
-            dbId: Pe
-          },
-          Ye = this.generations.get(Pe),
-          se = Ne => {
-            var Me;
-            ee === this.userContext && (this.fetching.delete(Pe), Ye === this.generations.get(Pe) && ("loaded" !== Ne.kind && "loaded" === (null === (Me = this.states.get(Pe)) || void 0 === Me ? void 0 : Me.kind) || this.set(Pe, Ne)))
-          };
-        qe.c.makeSocialApiRequest("/social/creator-monetisation/status", ee, ye, {
-          retries: 2
-        }).then((ee => {
-          se("ok" === ee.outcome ? {
-            kind: "loaded",
-            status: ee.status
-          } : {
-            kind: "error"
-          })
-        })).catch((ee => {
-          console.error("Failed to load creator monetisation status", ee), se({
-            kind: "error"
-          })
-        }))
-      }
-      answered(ee, Pe) {
-        ee === this.userContext && (this.setAnswer(Pe.dbId, Pe), this.setAnswer(le, Pe))
-      }
-      setAnswer(ee, Pe) {
-        var Ne;
-        this.generations.set(ee, (null !== (Ne = this.generations.get(ee)) && void 0 !== Ne ? Ne : 0) + 1), this.set(ee, {
-          kind: "loaded",
-          status: Pe
-        })
-      }
-      set(ee, Pe) {
-        this.states = new Map(this.states).set(ee, Pe);
-        for (const Ne of this.listeners) Ne()
-      }
-    };
-
-    function Qe(ee) {
-      var Pe;
-      let {
-        refresh: Ne = !1
-      } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const {
-        userContext: qe,
-        isUserContextUpdating: Qe
-      } = (0, Ye.d)(), xe = null !== ee && void 0 !== ee ? ee : le, Re = (0, ye.e)(se);
-      return (0, Me.useEffect)((() => {
-        Qe || se.load(qe, xe, Ne)
-      }), [qe, Qe, xe, Ne]), null !== (Pe = Re.get(xe)) && void 0 !== Pe ? Pe : te
-    }
-
-    function xe(ee, Pe) {
-      const Ne = Qe();
-      return Pe || !ee ? Pe : "loaded" === Ne.kind ? null !== Ne.status.tab : null
-    }
-    const Re = new class {
-      constructor() {
-        this.prefetched = null
-      }
-      prefetch(ee) {
-        const Pe = {
-          userContext: ee,
-          response: this.fetch(ee)
-        };
-        this.prefetched = Pe;
-        const Ne = () => {
-          this.prefetched === Pe && (this.prefetched = null)
-        };
-        return Pe.response.then((ee => {
-          "ok" !== ee.outcome && Ne()
-        }), Ne), Ne
-      }
-      load(ee) {
-        const Pe = this.prefetched;
-        return this.prefetched = null, (null === Pe || void 0 === Pe ? void 0 : Pe.userContext) === ee ? Pe.response : this.fetch(ee)
-      }
-      fetch(ee) {
-        const Pe = qe.c.makeSocialApiRequest("/social/creator-monetisation/agreement", ee, {}, {
-          retries: 2
-        });
-        return Pe.catch((ee => {
-          console.error("Failed to load the creator agreement", ee)
-        })), Pe
-      }
-    };
-
-    function Le(ee, Pe) {
-      var Ne;
-      return ee("creatorMonetise:creatorTitle", {
-        name: null !== (Ne = Pe.name) && void 0 !== Ne ? Ne : Pe.dbId
-      })
-    }
-    async function me(ee, Pe) {
-      return await qe.c.makeSocialApiRequest("/social/creator-monetisation/accept", ee, {
-        agreementVersion: Pe
-      }, {
-        retries: 1
-      })
-    }
-  },
-  9524: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Ye,
-      f: () => ye,
-      i: () => qe
-    });
-    var Me = Ne(64);
-
-    function qe(ee, Pe, Ne, qe) {
-      let {
-        keepOnReload: ye
-      } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-      const [Ye, te] = (0, Me.useState)({
-        status: "loading"
-      });
-      (0, Me.useEffect)((() => {
-        if (!Ne) return;
-        let Pe = !1;
-        return te((ee => "loaded" === ee.status && !0 === (null === ye || void 0 === ye ? void 0 : ye(ee.data)) ? ee : {
-          status: "loading"
-        })), ee().then((ee => {
-          Pe || te({
-            status: "loaded",
-            data: ee
-          })
-        })).catch((ee => {
-          console.error(qe, ee), Pe || te({
-            status: "error"
-          })
-        })), () => {
-          Pe = !0
-        }
-      }), [Ne, ...Pe]);
-      return [Ye, (0, Me.useCallback)((ee => {
-        te((Pe => "loaded" === Pe.status ? {
-          status: "loaded",
-          data: ee(Pe.data)
-        } : Pe))
-      }), [])]
-    }
-
-    function ye(ee, Pe, Ne, Me) {
-      return qe(ee, Pe, Ne, Me)[0]
-    }
-
-    function Ye() {
-      for (var ee = arguments.length, Pe = new Array(ee), Ne = 0; Ne < ee; Ne++) Pe[Ne] = arguments[Ne];
-      return Pe.some((ee => "error" === ee.status)) ? "error" : Pe.some((ee => "loading" === ee.status)) ? "loading" : "ready"
-    }
-  },
-  8050: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => le
-    });
-    var Me = Ne(64),
-      qe = Ne(1373),
-      ye = Ne.n(qe),
-      Ye = Ne(7086),
-      te = Ne(1411);
-
-    function le(ee) {
-      let {
-        children: Pe,
-        className: Ne,
-        padDefaultFocus: qe = !1,
-        onScrolledToEnd: le
-      } = ee;
-      const se = (0, Me.useRef)(null),
-        {
-          after: Qe
-        } = (0, Ye.e)(se, "y");
-      return (0, Me.useEffect)((() => {
-        Qe || null === le || void 0 === le || le()
-      }), [Qe, le]), (0, te.jsx)("div", {
-        ref: se,
-        className: ye()("ScrollToEndText", Ne, {
-          ScrollToEndTextMoreBelow: Qe
-        }),
-        tabIndex: 0,
         "data-pad-focusable": !0,
-        "data-pad-default-focus": qe || void 0,
-        children: Pe
+        ...(0, lE.getAnalyticsClickAttributes)(ME),
+        ...eE ? (0, UE.c)(LE, eE) : {
+          onClick: LE
+        },
+        children: [(0, CE.jsx)(DE.e, {
+          className: "ShopHyperOfferLogo"
+        }), (0, CE.jsx)("div", {
+          className: "ShopHyperOfferTitle",
+          children: (0, CE.jsx)(qE.c, {
+            text: null !== (mE = IE(OE)) && void 0 !== mE ? mE : ""
+          })
+        }), !AE && void 0 !== cE && (0, CE.jsx)("div", {
+          className: "ShopHyperOfferButton",
+          children: (0, CE.jsx)(qE.c, {
+            text: null !== (XE = IE(cE)) && void 0 !== XE ? XE : ""
+          })
+        })]
       })
     }
   },
-  7968: () => {}
+  7970: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => UE
+    });
+    var uE = XE(86),
+      OE = XE(1392),
+      pE = XE.n(OE),
+      lE = XE(1412);
+
+    function UE(EE) {
+      let {
+        columns: mE,
+        rows: XE,
+        getRowKey: OE,
+        renderRow: UE,
+        className: DE
+      } = EE;
+      return (0, lE.jsxs)("table", {
+        className: pE()("Table", DE),
+        children: [(0, lE.jsx)("thead", {
+          children: (0, lE.jsx)("tr", {
+            children: mE.map((EE => (0, lE.jsx)("th", {
+              children: EE.header
+            }, EE.key)))
+          })
+        }), (0, lE.jsx)("tbody", {
+          children: XE.map(((EE, mE) => (0, lE.jsx)(uE.Fragment, {
+            children: UE(EE, mE)
+          }, OE(EE))))
+        })]
+      })
+    }
+  },
+  41747: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => CE,
+      d: () => pE,
+      h: () => cE,
+      l: () => UE,
+      n: () => DE,
+      r: () => LE,
+      v: () => qE
+    });
+    var uE = XE(33),
+      OE = XE(1817);
+    const pE = "clientGameKillfeedChanged";
+    let lE = null;
+
+    function UE() {
+      return (0, OE.e)() ? null : lE
+    }
+
+    function DE() {
+      uE.n.DI(pE)
+    }
+
+    function qE(EE) {
+      return lE = EE, DE(), () => {
+        lE === EE && (lE = null, DE())
+      }
+    }
+    const CE = "clientGameHeldItemLabelChanged";
+    let IE = null;
+
+    function cE() {
+      return (0, OE.e)() ? null : IE
+    }
+
+    function LE(EE) {
+      return IE = EE, uE.n.DI(CE), () => {
+        IE === EE && (IE = null, uE.n.DI(CE))
+      }
+    }
+  },
+  64497: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => pE,
+      f: () => lE
+    });
+    var uE = XE(33),
+      OE = XE(1914);
+    class pE {
+      constructor(EE, mE) {
+        this.sliceEvent = EE, this.slices = mE, this.seq = 0
+      }
+      get(EE) {
+        return this.slices[EE]
+      }
+      set(EE, mE) {
+        this.slices[EE] = mE, uE.n.DI(this.sliceEvent(EE), mE, !0)
+      }
+      entry(EE) {
+        return {
+          seq: ++this.seq,
+          at: performance.now(),
+          wire: EE
+        }
+      }
+    }
+
+    function lE(EE, mE) {
+      return (0, OE.b)(EE.sliceEvent(mE), (() => EE.get(mE)))
+    }
+  },
+  64539: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => UE
+    });
+    var uE = XE(1392),
+      OE = XE.n(uE),
+      pE = XE(41932),
+      lE = XE(1412);
+
+    function UE(EE) {
+      let {
+        place: mE,
+        hidden: XE = !1,
+        children: uE
+      } = EE;
+      return "OverHotbar" !== mE ? (0, lE.jsx)("div", {
+        className: OE()("ClientGameCentreSlot", mE, {
+          Hidden: XE
+        }),
+        children: uE
+      }) : (0, lE.jsx)(pE.g, {
+        children: (0, lE.jsx)("div", {
+          className: "ClientGameOverHotbar",
+          children: (0, lE.jsx)("div", {
+            className: "ClientGameCentreSlot OverHotbar",
+            children: uE
+          })
+        })
+      })
+    }
+  },
+  64473: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => lE,
+      f: () => DE
+    });
+    var uE = XE(64475),
+      OE = XE(44831),
+      pE = XE(33);
+    const lE = "clientGame:mapVote";
+    class UE {
+      constructor(EE, mE) {
+        this.DI = EE, this.api = mE, this.view = {
+          hidden: !1,
+          pending: null
+        }, this.unsent = !1, this.spacingTimer = null, this.cardsKey = "", this.pendingTimer = null, this.vote = EE => {
+          this.unsent = !0, this.set({
+            hidden: !0,
+            pending: EE
+          }), this.flush()
+        }, this.addMap = (EE, mE) => {
+          this.api.sendMessageToServer(uE.f, {
+            lobbyMapKey: EE,
+            shownPrice: mE
+          })
+        }, this.showAddMap = EE => {
+          this.api.sendMessageToServer(uE.j, {
+            shown: EE
+          })
+        }, this.setHidden = EE => {
+          this.set({
+            ...this.view,
+            hidden: EE
+          })
+        }
+      }
+      getView() {
+        return this.view
+      }
+      onCards(EE) {
+        const mE = EE.map((EE => EE[0])).join("\n");
+        if (mE !== this.cardsKey) return this.cardsKey = mE, this.unsent = !1, void this.set({
+          hidden: !1,
+          pending: null
+        });
+        const XE = this.view.pending;
+        if (null === XE) return;
+        const uE = EE.find((EE => EE[0] === XE));
+        (!uE || uE[6] && !this.unsent) && (this.unsent = !1, this.set({
+          ...this.view,
+          pending: null
+        }))
+      }
+      dispose() {
+        this.clearPendingTimer(), null !== this.spacingTimer && (clearTimeout(this.spacingTimer), this.spacingTimer = null)
+      }
+      flush() {
+        const EE = this.view.pending;
+        this.unsent && null !== EE && null === this.spacingTimer && (this.unsent = !1, this.api.sendMessageToServer(uE.n, {
+          lobbyMapKey: EE
+        }), this.spacingTimer = setTimeout((() => {
+          this.spacingTimer = null, this.flush()
+        }), 1e3), this.clearPendingTimer(), this.pendingTimer = setTimeout((() => {
+          this.pendingTimer = null, this.unsent || this.view.pending !== EE || this.set({
+            ...this.view,
+            pending: null
+          })
+        }), OE.d))
+      }
+      clearPendingTimer() {
+        null !== this.pendingTimer && (clearTimeout(this.pendingTimer), this.pendingTimer = null)
+      }
+      set(EE) {
+        this.view = EE, this.DI(EE)
+      }
+    }
+
+    function DE(EE) {
+      return new UE((EE => {
+        pE.n.DI(lE, EE, !0)
+      }), EE)
+    }
+  },
+  64527: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => um
+    });
+    var uE = XE(86),
+      OE = XE(1392),
+      pE = XE.n(OE),
+      lE = XE(64475),
+      UE = XE(41932),
+      DE = XE(1897),
+      qE = XE(38840),
+      CE = XE(2709),
+      IE = XE(2694),
+      cE = XE(7961),
+      LE = XE(1607),
+      ME = XE(4206),
+      eE = XE(2603),
+      AE = XE(7001),
+      PE = XE(5356),
+      oE = XE(1979),
+      JE = XE(1649),
+      TE = XE(1661),
+      yE = XE(25),
+      bE = XE(1394),
+      HE = XE(2682),
+      hE = XE(1530),
+      jE = XE(2015),
+      zE = XE(64473),
+      QE = XE(1021),
+      SE = XE(170);
+    const iE = {
+      [lE.b]: {
+        price: 150,
+        games: ["bedwars", "shooting"],
+        liveFlag: QE.A
+      }
+    };
+    new RegExp("^[A-Za-z0-9_-]{1,64}$");
+
+    function sE(EE) {
+      var mE;
+      let XE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : iE;
+      return null !== (mE = (0, SE.e)(XE, EE)) && void 0 !== mE ? mE : null
+    }
+    var RE = XE(44831),
+      BE = XE(2280),
+      fE = XE(4714);
+    var KE = XE(4216),
+      gE = XE(2630),
+      WE = XE(1778),
+      xE = XE(1593),
+      NE = XE(4636),
+      FE = XE(1412);
+    const wE = 1e4,
+      GE = 6e4;
+    let vE = null;
+
+    function nE() {
+      var EE, mE;
+      return null !== (EE = null === (mE = sE(lE.b)) || void 0 === mE ? void 0 : mE.price) && void 0 !== EE ? EE : null
+    }
+
+    function VE(EE, mE, XE, OE) {
+      const {
+        t: pE
+      } = (0, hE.F)(), [UE, DE] = (0, uE.useState)(!1), [qE, CE] = (0, uE.useState)(!1), IE = OE && "open" === (null === EE || void 0 === EE ? void 0 : EE[0]) ? EE[1] : null, cE = OE && "pending" === (null === EE || void 0 === EE ? void 0 : EE[0]);
+      (0, uE.useEffect)((() => {
+        if (!OE) return;
+        mE.showAddMap(!0);
+        const EE = setInterval((() => {
+          mE.showAddMap(!0)
+        }), wE);
+        return () => {
+          clearInterval(EE), mE.showAddMap(!1)
+        }
+      }), [OE, mE]), (0, uE.useEffect)((() => {
+        if (!qE) return;
+        const EE = setTimeout((() => {
+          CE(!1)
+        }), RE.d);
+        return () => {
+          clearTimeout(EE)
+        }
+      }), [qE, EE]);
+      const LE = cE || void 0 !== EE && null !== EE && "open" !== EE[0];
+      (0, uE.useEffect)((() => {
+        LE && qE && CE(!1)
+      }), [LE, qE]), (0, uE.useEffect)((() => {
+        null === IE && DE(!1)
+      }), [IE]);
+      return {
+        maps: IE,
+        adding: cE || qE,
+        pickerOpen: UE && null !== IE,
+        pressAdd: () => {
+          (0, BE.g)({
+            id: "map_vote.add_map"
+          }), DE(!0)
+        },
+        pressBack: () => {
+          (0, BE.g)({
+            id: "map_vote.add_map_back"
+          }), DE(!1)
+        },
+        buy: EE => {
+          const [uE, OE, UE] = EE;
+          (0, BE.g)({
+            id: "map_vote.add_map_pick",
+            value: uE
+          });
+          const qE = function() {
+            var EE, mE;
+            const XE = null !== (EE = null === (mE = NE.premiumCurrencyWalletStore.getState().data) || void 0 === mE ? void 0 : mE.balance) && void 0 !== EE ? EE : null,
+              uE = nE();
+            if (null === XE || null === uE) return null;
+            return XE < uE ? "short" : "decline"
+          }();
+          (async function(EE, mE, XE) {
+            const uE = sE(EE);
+            return null === uE ? null : await (0, fE.k)(mE, XE, uE.price, `inGameItem:${EE}`) ? uE.price : null
+          })(lE.b, pE("mapPick:confirmTitle", {
+            map: OE
+          }), (0, FE.jsx)(YE, {
+            name: OE,
+            src: `/textures/games/${XE}/${UE}`
+          })).then((EE => {
+            (0, BE.g)({
+              id: "map_vote.add_map_confirm",
+              value: null !== EE ? "buy" : null !== qE && void 0 !== qE ? qE : "unknown"
+            }), null !== EE && (DE(!1), CE(!0), mE.addMap(uE, EE))
+          }))
+        }
+      }
+    }
+
+    function YE(EE) {
+      let {
+        name: mE,
+        src: XE
+      } = EE;
+      const {
+        t: uE
+      } = (0, hE.F)();
+      return (0, FE.jsxs)("div", {
+        className: "MapAddConfirmCard",
+        children: [(0, FE.jsx)("img", {
+          alt: "",
+          src: XE
+        }), (0, FE.jsx)("div", {
+          className: "MapAddConfirmName",
+          children: mE
+        }), (0, FE.jsx)("div", {
+          className: "MapAddConfirmText",
+          children: uE("mapPick:confirmText")
+        })]
+      })
+    }
+
+    function kE(EE) {
+      let {
+        price: mE
+      } = EE;
+      return (0, FE.jsxs)("span", {
+        className: "MapAddPrice",
+        children: [(0, FE.jsx)(KE.g, {}), mE]
+      })
+    }
+
+    function rE(EE) {
+      let {
+        adding: mE,
+        price: XE,
+        onOpen: uE
+      } = EE;
+      const {
+        t: OE
+      } = (0, hE.F)();
+      return (0, FE.jsxs)("button", {
+        type: "button",
+        className: "MapAddHeaderButton",
+        disabled: mE,
+        ...(0, jE.c)(uE, "pointerup"),
+        children: [(0, FE.jsx)(DE.d, {
+          name: "plus"
+        }), OE(mE ? "mapPick:adding" : "mapPick:addMapShort"), !mE && (0, FE.jsx)(kE, {
+          price: XE
+        })]
+      })
+    }
+
+    function ZE(EE) {
+      let {
+        maps: mE,
+        imageDir: XE,
+        onPick: uE,
+        onBack: OE
+      } = EE;
+      const {
+        t: pE
+      } = (0, hE.F)();
+      return (0, FE.jsxs)("div", {
+        className: "MapAddPicker",
+        children: [(0, FE.jsxs)("div", {
+          className: "MapVoteHeader MapAddPickerHeader",
+          children: [(0, FE.jsx)("span", {
+            className: "MapVoteTitle",
+            children: pE("mapPick:pickTitle")
+          }), (0, FE.jsxs)("button", {
+            type: "button",
+            className: "MapVoteHide",
+            ...(0, jE.c)(OE, "pointerup"),
+            children: [(0, FE.jsx)(DE.d, {
+              name: "arrow-left"
+            }), pE("mapPick:back")]
+          })]
+        }), (0, FE.jsx)("div", {
+          className: "MapAddPickerMaps",
+          children: mE.map((EE => {
+            const [mE, OE, pE] = EE;
+            return (0, FE.jsx)(dE, {
+              name: OE,
+              src: `/textures/games/${XE}/${pE}`,
+              onPick: () => {
+                uE(EE)
+              }
+            }, mE)
+          }))
+        })]
+      })
+    }
+
+    function dE(EE) {
+      let {
+        name: mE,
+        src: XE,
+        onPick: OE
+      } = EE;
+      const [pE, lE] = (0, uE.useState)(!1);
+      return (0, FE.jsxs)(LE.e, {
+        as: "button",
+        level: 2,
+        surface: "tint",
+        type: "button",
+        className: "MapAddPickerMap",
+        ...(0, jE.c)(OE, "pointerup"),
+        children: [(0, FE.jsx)("span", {
+          className: "MapAddPickerMapImage",
+          children: !pE && (0, FE.jsx)("img", {
+            alt: "",
+            src: XE,
+            onError: () => {
+              lE(!0)
+            }
+          })
+        }), (0, FE.jsx)("span", {
+          className: "MapAddPickerMapName",
+          children: mE
+        })]
+      })
+    }
+
+    function aE(EE) {
+      var mE;
+      let {
+        addedBy: XE
+      } = EE;
+      const {
+        t: uE
+      } = (0, hE.F)(), OE = null === (mE = (0, HE.k)("players").byId[XE]) || void 0 === mE ? void 0 : mE.name, pE = OE ? uE("mapPick:addedBy", {
+        player: (0, xE.f)(OE, gE.gameBridge.latest("hiddenPlayerNames"))
+      }) : uE("mapPick:addedTag");
+      return (0, FE.jsxs)("span", {
+        className: "MapVoteCardAdded",
+        children: [(0, FE.jsx)(DE.d, {
+          name: "plus"
+        }), (0, FE.jsx)("span", {
+          className: "MapVoteCardAddedText",
+          children: pE
+        })]
+      })
+    }
+    var tE = XE(64522);
+    const Em = "mapVoteStrip",
+      mm = 8;
+
+    function Xm() {
+      const EE = (0, JE.o)();
+      return 1 === EE.length && EE[0] === Em && ((0, JE.p)(Em), !0)
+    }
+
+    function um(EE) {
+      var mE, XE, OE, cE, ME;
+      let {
+        maps: JE,
+        myVoteWeight: HE,
+        votes: SE,
+        imageDir: iE,
+        mutationLabel: sE,
+        className: RE,
+        mapAdd: fE
+      } = EE;
+      const {
+        t: KE
+      } = (0, hE.F)(), gE = HE > 1, xE = (0, CE.i)(), NE = !gE && xE, [wE, YE] = (0, uE.useState)(null), kE = (0, oE.f)(zE.c, SE.getView()), {
+        isTouchScreen: dE,
+        loadingOverlayVisible: aE
+      } = (0, yE.m)(["isTouchScreen", "loadingOverlayVisible"]), mm = (0, bE.j)().length > 0, um = (0, tE.f)(wE, dE), pm = function() {
+        const EE = !1,
+          [mE, XE] = (0, uE.useState)(!0 === vE);
+        return (0, uE.useEffect)((() => {
+          let EE = !0;
+          return (0, WE.m)(QE.A, {
+            maxAgeMs: GE
+          }).catch((() => null)).then((mE => {
+            vE = null !== mE && void 0 !== mE ? mE : vE, EE && XE(!0 === vE)
+          })), () => {
+            EE = !1
+          }
+        }), [EE]), mE
+      }(), lm = VE(fE, SE, iE, pm), Um = nE(), Dm = pm && null !== Um && (null !== lm.maps || lm.adding);
+      ! function(EE) {
+        const mE = (0, uE.useRef)(!1);
+        (0, uE.useEffect)((() => {
+          EE && !mE.current && (mE.current = !0, (0, BE.g)({
+            id: "map_vote.add_map_shown"
+          }))
+        }), [EE])
+      }(Dm && !lm.adding && !kE.hidden && !aE && !mm);
+      const qm = (0, PE.c)(),
+        Cm = !dE && !kE.hidden && !mm && !qm;
+      (0, AE.c)(!0, Cm, Em, !0);
+      const Im = Cm && !aE;
+      (0, uE.useEffect)((() => {
+        if (!Im) return;
+        const EE = EE => {
+          var mE;
+          EE.isTrusted && "mouse" === EE.pointerType && EE.target === (null === (mE = (0, TE.fb)().gameRender()) || void 0 === mE ? void 0 : mE.canvas) && Xm() && SE.setHidden(!0)
+        };
+        return window.addEventListener("pointerdown", EE, {
+          capture: !0
+        }), () => {
+          window.removeEventListener("pointerdown", EE, {
+            capture: !0
+          })
+        }
+      }), [Im, SE]);
+      const cm = NE && !aE;
+      (0, uE.useEffect)((() => {
+        cm && (0, IE.g)()
+      }), [cm]);
+      const Lm = null !== (mE = null !== (XE = kE.pending) && void 0 !== XE ? XE : null === (OE = JE.find((EE => EE[6]))) || void 0 === OE ? void 0 : OE[0]) && void 0 !== mE ? mE : null,
+        Mm = null !== (cE = null === (ME = JE.find((EE => EE[0] === Lm))) || void 0 === ME ? void 0 : ME[1]) && void 0 !== cE ? cE : null;
+      return aE ? null : kE.hidden ? (0, FE.jsx)(UE.g, {
+        children: (0, FE.jsxs)(LE.e, {
+          as: "button",
+          level: 3,
+          surface: "hud",
+          type: "button",
+          className: "MapVoteChip",
+          "data-over-keys": "",
+          ...(0, jE.c)((() => {
+            SE.setHidden(!1)
+          }), "pointerup"),
+          children: [(0, FE.jsx)("span", {
+            className: "MapVoteChipLabel",
+            children: KE("clientGameLobby:mapVote")
+          }), (0, FE.jsx)("span", {
+            className: "MapVoteChipVote",
+            children: null !== Mm && void 0 !== Mm ? Mm : KE("clientGameLobby:notVoted")
+          }), !dE && (0, FE.jsxs)("span", {
+            className: "MapVoteChipShop",
+            children: [KE("clientGameLobby:voteInShop"), (0, FE.jsx)(eE.c, {
+              noaAction: "OpenShop",
+              padHidesKey: !0
+            })]
+          }), (0, FE.jsx)(DE.d, {
+            name: "angle-up"
+          })]
+        })
+      }) : (0, FE.jsx)("div", {
+        className: pE()("MapVoteOverlay", {
+          Touch: dE
+        }),
+        style: null === um ? void 0 : {
+          top: um.top,
+          height: um.bottom - um.top
+        },
+        children: (0, FE.jsxs)(LE.e, {
+          level: 3,
+          surface: "hud",
+          ref: YE,
+          className: pE()("MapVoteStrip", RE, {
+            Touch: dE
+          }),
+          children: [(0, FE.jsxs)("div", {
+            className: "MapVoteHeader",
+            children: [(0, FE.jsx)("span", {
+              className: "MapVoteTitle",
+              children: KE("clientGameLobby:voteTitle")
+            }), (0, FE.jsx)("span", {
+              className: "MapVoteHint",
+              children: KE("clientGameLobby:voteHint")
+            }), NE && (0, FE.jsx)(qE.e, {
+              title: KE("hyperMapVote:popupTitle"),
+              compact: !0,
+              analyticsClick: {
+                id: "map_vote.get_hyper",
+                value: "strip"
+              },
+              touchPressOn: "pointerup",
+              onClick: () => {
+                (0, IE.d)("voteStrip")
+              }
+            }), Dm && (0, FE.jsx)(rE, {
+              adding: lm.adding,
+              price: Um,
+              onOpen: () => {
+                lm.adding || lm.pressAdd()
+              }
+            }), (0, FE.jsxs)("button", {
+              type: "button",
+              className: "MapVoteHide",
+              ...(0, jE.c)((() => {
+                SE.setHidden(!0)
+              }), "pointerup"),
+              children: [KE("clientGameLobby:hide"), (0, FE.jsx)(DE.d, {
+                name: "angle-down"
+              })]
+            })]
+          }), gE && (0, FE.jsx)("div", {
+            className: "MapVoteHyperLine",
+            children: KE("hyperMapVote:yourVoteCounts")
+          }), lm.pickerOpen && null !== lm.maps && (0, FE.jsx)(ZE, {
+            maps: lm.maps,
+            imageDir: iE,
+            onPick: lm.buy,
+            onBack: lm.pressBack
+          }), (0, FE.jsx)("div", {
+            className: "MapVoteCards",
+            hidden: lm.pickerOpen,
+            style: {
+              "--map-cards": JE.length
+            },
+            children: JE.map(((EE, mE) => (0, FE.jsx)(Om, {
+              map: EE,
+              chance: (0, lE.o)(JE, mE),
+              mine: Lm === EE[0],
+              onVote: EE => {
+                SE.vote(EE), Xm()
+              },
+              showHeads: !dE,
+              imageDir: iE,
+              mutationLabel: sE(EE[3]),
+              addShown: pm
+            }, EE[0])))
+          })]
+        })
+      })
+    }
+
+    function Om(EE) {
+      let {
+        map: mE,
+        chance: XE,
+        mine: OE,
+        onVote: lE,
+        showHeads: UE,
+        imageDir: qE,
+        mutationLabel: CE,
+        addShown: IE
+      } = EE;
+      const {
+        t: ME
+      } = (0, hE.F)(), [eE, AE, PE, , oE, , , JE, TE, yE] = mE, [bE, HE] = (0, uE.useState)(!1);
+      return (0, FE.jsxs)(LE.e, {
+        as: "button",
+        level: 2,
+        surface: "tint",
+        type: "button",
+        className: pE()("MapVoteCard", {
+          Mine: OE
+        }),
+        "aria-pressed": OE,
+        ...(0, jE.c)((() => {
+          OE || lE(eE)
+        }), "pointerup"),
+        children: [(0, FE.jsxs)("div", {
+          className: "MapVoteCardImage",
+          children: [null !== TE && (0, FE.jsx)(cE.c, {
+            game: {
+              schematicId: TE
+            }
+          }), null === TE && !bE && (0, FE.jsx)("img", {
+            alt: "",
+            src: `/textures/games/${qE}/${PE}`,
+            onError: () => {
+              HE(!0)
+            }
+          }), oE && (0, FE.jsx)("span", {
+            className: "MapVoteCardNew",
+            children: ME("clientGameLobby:new")
+          }), yE && IE && (0, FE.jsx)(aE, {
+            addedBy: yE
+          }), null !== CE && (0, FE.jsx)("span", {
+            className: "MapVoteCardMutation",
+            children: CE
+          }), !OE && (0, FE.jsx)("span", {
+            className: "MapVoteCardVoteLabel",
+            children: ME("clientGameLobby:vote")
+          }), OE && (0, FE.jsx)("span", {
+            className: "MapVoteCardCheck",
+            children: (0, FE.jsx)(DE.d, {
+              name: "check"
+            })
+          })]
+        }), (0, FE.jsxs)("div", {
+          className: "MapVoteCardInfo",
+          children: [(0, FE.jsx)("span", {
+            className: "MapVoteCardName",
+            children: AE
+          }), (0, FE.jsxs)("span", {
+            className: "MapVoteCardVotes",
+            children: [JE.length, (0, FE.jsx)(DE.d, {
+              name: "user"
+            })]
+          })]
+        }), (0, FE.jsx)("div", {
+          className: "MapVoteCardBar",
+          children: (0, FE.jsx)("i", {
+            style: {
+              width: `${XE}%`
+            }
+          })
+        }), (0, FE.jsxs)("div", {
+          className: "MapVoteCardFooter",
+          children: [UE && (0, FE.jsx)(pm, {
+            voters: JE
+          }), (0, FE.jsx)("span", {
+            className: "MapVoteCardChance",
+            children: ME("clientGameLobby:chance", {
+              percent: XE
+            })
+          })]
+        })]
+      })
+    }
+
+    function pm(EE) {
+      let {
+        voters: mE
+      } = EE;
+      const XE = (0, HE.k)("players");
+      return (0, FE.jsx)("span", {
+        className: "MapVoteCardHeads",
+        children: mE.slice(0, mm).map((EE => {
+          var mE;
+          const uE = null === (mE = XE.byId[EE]) || void 0 === mE ? void 0 : mE.cosmetics;
+          return uE && (0, FE.jsx)(ME.e, {
+            cosmetics: uE
+          }, EE)
+        }))
+      })
+    }
+  },
+  64479: (EE, mE, XE) => {
+    XE.d(mE, {
+      g: () => LE,
+      c: () => eE,
+      e: () => ME
+    });
+    var uE = XE(1392),
+      OE = XE.n(uE),
+      pE = XE(1897),
+      lE = XE(1607),
+      UE = XE(1991),
+      DE = XE(7006),
+      qE = XE(7970),
+      CE = XE(4274),
+      IE = XE(64488),
+      cE = XE(1412);
+
+    function LE(EE) {
+      let {
+        titleId: mE,
+        title: XE,
+        meta: uE,
+        leading: qE,
+        className: IE,
+        children: LE,
+        footer: ME
+      } = EE;
+      return (0, cE.jsx)(DE.b, {
+        close: CE.r,
+        togglePointerLock: !1,
+        className: "MatchBoardOverlay",
+        children: (0, cE.jsxs)(lE.e, {
+          as: "section",
+          level: 3,
+          surface: "page",
+          className: OE()("MatchBoard", IE),
+          role: "dialog",
+          "aria-modal": "true",
+          "aria-labelledby": mE,
+          children: [(0, cE.jsxs)("header", {
+            className: "MatchBoardHeader",
+            children: [qE, (0, cE.jsxs)("h2", {
+              id: mE,
+              className: "SmallTextBold",
+              children: [(0, cE.jsx)(pE.d, {
+                name: "list"
+              }), XE]
+            }), (0, cE.jsx)("div", {
+              className: "MatchBoardMeta SmallTextBold",
+              children: uE
+            }), (0, cE.jsx)(UE.l, {
+              className: "MatchBoardClose",
+              onClick: CE.r
+            })]
+          }), (0, cE.jsx)("div", {
+            className: "MatchBoardColumns",
+            children: LE
+          }), ME && (0, cE.jsx)("footer", {
+            className: "MatchBoardFooter SmallTextBold",
+            children: ME
+          })]
+        })
+      })
+    }
+
+    function ME(EE) {
+      let {
+        columns: mE,
+        teamStyle: XE,
+        rows: uE,
+        getRowKey: pE,
+        renderRow: UE,
+        className: DE,
+        card: CE = !1
+      } = EE;
+      const IE = (0, cE.jsx)(qE.e, {
+        className: OE()("MatchBoardTable", {
+          Team: void 0 !== XE
+        }),
+        columns: mE,
+        rows: uE,
+        getRowKey: pE,
+        renderRow: UE
+      });
+      return CE ? (0, cE.jsx)(lE.e, {
+        level: 2,
+        surface: "content",
+        className: OE()("MatchBoardColumn", DE),
+        style: XE,
+        children: IE
+      }) : (0, cE.jsx)("div", {
+        className: OE()("MatchBoardColumn", DE),
+        style: XE,
+        children: IE
+      })
+    }
+
+    function eE(EE) {
+      let {
+        playerId: mE,
+        name: XE,
+        mine: uE,
+        dead: pE,
+        values: lE,
+        lead: UE,
+        note: DE,
+        style: qE
+      } = EE;
+      return (0, cE.jsxs)("tr", {
+        className: OE()({
+          Mine: uE,
+          Dead: pE
+        }),
+        style: qE,
+        children: [(0, cE.jsx)("td", {
+          children: (0, cE.jsxs)("span", {
+            className: "MatchBoardName",
+            children: [UE, (0, cE.jsx)(IE.e, {
+              playerId: mE
+            }), (0, cE.jsx)("span", {
+              className: "MatchBoardNameText",
+              children: XE
+            }), DE && (0, cE.jsx)("small", {
+              className: "MatchBoardNote",
+              children: DE
+            })]
+          })
+        }), lE.map(((EE, mE) => (0, cE.jsx)("td", {
+          children: EE
+        }, mE)))]
+      })
+    }
+  },
+  64569: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => qE
+    });
+    var uE = XE(1392),
+      OE = XE.n(uE),
+      pE = XE(1897),
+      lE = XE(1412);
+    const UE = 19,
+      DE = 2 * Math.PI * UE;
+
+    function qE(EE) {
+      let {
+        secondsLeft: mE,
+        totalSeconds: XE,
+        done: uE,
+        className: qE
+      } = EE;
+      const CE = XE > 0 ? Math.min(1, mE / XE) : 0;
+      return (0, lE.jsxs)("div", {
+        className: OE()("MatchCountdownRing", qE),
+        children: [(0, lE.jsxs)("svg", {
+          viewBox: "0 0 44 44",
+          children: [(0, lE.jsx)("circle", {
+            className: "MatchCountdownRingTrack",
+            cx: "22",
+            cy: "22",
+            r: UE
+          }), (0, lE.jsx)("circle", {
+            className: "MatchCountdownRingFill",
+            cx: "22",
+            cy: "22",
+            r: UE,
+            strokeDasharray: DE,
+            strokeDashoffset: DE * (1 - (uE ? 0 : CE))
+          })]
+        }), (0, lE.jsxs)("b", {
+          className: "FullyFancyText",
+          children: [uE && (0, lE.jsx)(pE.d, {
+            name: "check"
+          }), !uE && mE]
+        })]
+      })
+    }
+  },
+  64561: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => DE
+    });
+    var uE = XE(1897),
+      OE = XE(1607),
+      pE = XE(64569),
+      lE = XE(64488),
+      UE = XE(1412);
+
+    function DE(EE) {
+      let {
+        killerId: mE,
+        eyebrow: XE,
+        title: DE,
+        detail: qE,
+        state: CE
+      } = EE;
+      return (0, UE.jsxs)(OE.e, {
+        level: 3,
+        surface: "panel",
+        className: "MatchDeathKiller",
+        children: [null !== mE && (0, UE.jsx)("div", {
+          className: "MatchDeathHead",
+          children: (0, UE.jsx)(lE.e, {
+            playerId: mE
+          })
+        }), null === mE && (0, UE.jsx)("div", {
+          className: "MatchDeathHead MatchDeathSkull",
+          children: (0, UE.jsx)(uE.d, {
+            name: "skull"
+          })
+        }), (0, UE.jsxs)("div", {
+          className: "MatchDeathWho",
+          children: [XE && (0, UE.jsx)("div", {
+            className: "MatchDeathEyebrow SmallTextBold",
+            children: XE
+          }), (0, UE.jsx)("div", {
+            className: "MatchDeathName FullyFancyText",
+            children: DE
+          }), qE && (0, UE.jsx)("div", {
+            className: "MatchDeathDetail SmallTextBold",
+            children: qE
+          })]
+        }), (0, UE.jsx)(pE.d, {
+          secondsLeft: CE.secondsLeft,
+          totalSeconds: CE.totalSeconds,
+          done: CE.alive || CE.secondsLeft <= 0
+        })]
+      })
+    }
+  },
+  64552: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => pE
+    });
+    var uE = XE(86),
+      OE = XE(4274);
+
+    function pE(EE) {
+      (0, uE.useEffect)((() => {
+        if (!EE) return;
+        const mE = (0, OE.J)(OE.E);
+        return () => {
+          mE(), (0, OE.q)()
+        }
+      }), [EE])
+    }
+  },
+  64547: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => pE,
+      f: () => lE
+    });
+    var uE = XE(86);
+    const OE = 3e3;
+
+    function pE(EE, mE) {
+      return EE >= mE - OE
+    }
+
+    function lE(EE, mE) {
+      var XE;
+      const OE = (0, uE.useRef)(performance.now()),
+        lE = (0, uE.useRef)(mE);
+      !mE && lE.current && (OE.current = performance.now()), lE.current = mE;
+      const UE = (0, uE.useRef)(null);
+      return EE && pE(EE.at, OE.current) && (UE.current = {
+        diedAt: OE.current,
+        wire: EE.wire
+      }), (null === (XE = UE.current) || void 0 === XE ? void 0 : XE.diedAt) === OE.current ? UE.current.wire : null
+    }
+  },
+  64530: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => pE
+    });
+    var uE = XE(64519);
+    const OE = {
+      offsetVar: "--clientGameKillfeedOffset",
+      gapRem: .3,
+      find: () => document.querySelector(".InGameUi .Killfeed")
+    };
+
+    function pE(EE, mE) {
+      (0, uE.e)(null === mE ? null : EE, mE, OE)
+    }
+  },
+  64545: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => OE
+    });
+    var uE = XE(86);
+
+    function OE(EE) {
+      const [mE, XE] = (0, uE.useReducer)((EE => EE + 1), 0);
+      (0, uE.useEffect)((() => {
+        const mE = EE - performance.now();
+        if (0 === EE || mE <= 0) return;
+        const uE = window.setTimeout(XE, Math.ceil(mE));
+        return () => {
+          window.clearTimeout(uE)
+        }
+      }), [EE, mE])
+    }
+  },
+  64475: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => UE,
+      f: () => pE,
+      j: () => lE,
+      n: () => uE,
+      o: () => OE
+    });
+    const uE = "lobbyMapVote";
+
+    function OE(EE, mE) {
+      const XE = EE.reduce(((EE, mE) => EE + mE[5]), 0);
+      return 0 === XE ? 0 === EE.length ? 0 : Math.round(100 / EE.length) : Math.round(EE[mE][5] / XE * 100)
+    }
+    const pE = "lobbyMapAdd",
+      lE = "lobbyMapAddShown",
+      UE = "addMapToVote"
+  }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

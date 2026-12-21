@@ -1,665 +1,720 @@
 export const id = 165;
 export const ids = [165];
 export const modules = {
-  8117: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => Qe,
-      e: () => se
+  38548: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => DE,
+      h: () => eE,
+      i: () => CE,
+      m: () => UE,
+      p: () => IE,
+      q: () => ME,
+      t: () => lE,
+      x: () => LE
     });
-    var Me = Ne(64),
-      qe = Ne(1974),
-      ye = Ne(1535),
-      Ye = Ne(99),
-      te = Ne(6143),
-      le = Ne(1411);
+    var uE = XE(2391);
+    let OE = !1;
+    const pE = [];
 
-    function se() {
-      return !(0, Ye.isMobile)()
-    }
-
-    function Qe(ee) {
-      let {
-        disabled: Pe,
-        openFolderPicker: Ne,
-        onFiles: Ye
-      } = ee;
-      const {
-        t: Qe
-      } = (0, ye.D)(), xe = (0, Me.useRef)(null);
-      return (0, le.jsxs)("div", {
-        className: "PackPickButtons",
-        "data-pad-mouse-only": !0,
-        children: [(0, le.jsx)("input", {
-          ref: xe,
-          type: "file",
-          accept: ".zip,application/zip",
-          hidden: !0,
-          onChange: function(ee) {
-            const Pe = Array.from(ee.target.files);
-            ee.target.value = "", Ye(Pe)
-          }
-        }), se() && (0, le.jsx)(qe.e, {
-          disabled: Pe,
-          onClick: Ne,
-          children: Qe("general:chooseFolder")
-        }), (0, le.jsx)(qe.e, {
-          disabled: Pe,
-          onClick: () => {
-            (0, te.g)(xe.current)
-          },
-          children: Qe("general:chooseZip")
-        })]
-      })
-    }
-  },
-  10203: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => te,
-      h: () => le
-    });
-    var Me = Ne(1874),
-      qe = Ne(8114),
-      ye = Ne(1411);
-    const Ye = {
-      strict: "shaderPack:variantStrict",
-      nonStrict: "shaderPack:variantNonStrict",
-      terrain: "shaderPack:variantTerrain",
-      liquid: "shaderPack:variantLiquid",
-      model: "shaderPack:variantModel",
-      sky: "shaderPack:variantSky"
-    };
-
-    function te(ee) {
-      let {
-        diagnostics: Pe,
-        more: Ne = 0,
-        t: Me
-      } = ee;
-      return (0, ye.jsxs)("ul", {
-        className: "ShaderPackDiagnostics",
-        children: [Pe.map(((ee, Pe) => {
-          const Ne = (0, qe.f)(ee),
-            te = function(ee, Pe) {
-              const Ne = (0, qe.b)(null !== ee && void 0 !== ee ? ee : []);
-              if (0 === Ne.length) return null;
-              return Ne.map((ee => ee.map((ee => Pe(Ye[ee]))).join(", "))).join("; ")
-            }(ee.variants, Me);
-          return (0, ye.jsxs)("li", {
-            children: [Ne && (0, ye.jsx)("span", {
-              className: "ShaderPackDiagnosticLocation",
-              children: Ne
-            }), ee.message, te && (0, ye.jsx)("span", {
-              className: "ShaderPackDiagnosticVariants",
-              children: Me("shaderPack:onlyIn", {
-                variants: te
-              })
-            })]
-          }, Pe)
-        })), Ne > 0 && (0, ye.jsx)("li", {
-          children: Me("shaderPack:moreErrors", {
-            count: String(Ne)
-          })
-        })]
-      })
-    }
-
-    function le(ee) {
-      let {
-        className: Pe,
-        label: Ne,
-        diagnostics: qe,
-        t: Ye
-      } = ee;
-      return 0 === qe.length ? null : (0, ye.jsxs)(ye.Fragment, {
-        children: [(0, ye.jsxs)("div", {
-          className: Pe,
-          children: [(0, ye.jsx)(Me.b, {
-            name: "triangle-exclamation"
-          }), " ", Ye(Ne)]
-        }), (0, ye.jsx)(te, {
-          diagnostics: qe,
-          t: Ye
-        })]
-      })
-    }
-  },
-  10210: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => he,
-      g: () => ue
-    });
-    var Me = Ne(64),
-      qe = Ne(1373),
-      ye = Ne.n(qe),
-      Ye = Ne(8062),
-      te = Ne(1982),
-      le = Ne(1874),
-      se = Ne(1535),
-      Qe = Ne(10212),
-      xe = Ne(6202),
-      Re = Ne(8114),
-      Le = Ne(8117),
-      me = Ne(1411);
-
-    function he(ee) {
-      let {
-        busy: Pe,
-        disabled: Ne,
-        onFiles: Me,
-        footer: qe
-      } = ee;
-      const {
-        t: Qe
-      } = (0, se.D)(), {
-        getRootProps: xe,
-        getInputProps: Re,
-        isDragActive: he,
-        open: ue
-      } = (0, Ye.e)({
-        onDrop: Me,
-        noClick: !0,
-        noKeyboard: !0,
-        useFsAccessApi: !1,
-        disabled: Ne
-      });
-      return (0, me.jsxs)("div", {
-        ...xe({
-          className: ye()("ShaderPackDropZone", {
-            ActiveDrag: he,
-            Disabled: Ne
-          })
-        }),
-        children: [(0, me.jsx)("input", {
-          ...Re({
-            webkitdirectory: "true"
-          })
-        }), (0, me.jsxs)("div", {
-          className: "ShaderPackDropZoneBody",
-          children: [Pe && (0, me.jsx)(te.b, {}), !Pe && (0, me.jsxs)(me.Fragment, {
-            children: [(0, me.jsx)("div", {
-              className: "ShaderPackDropZoneIcon",
-              children: (0, me.jsx)(le.b, {
-                name: "up-from-bracket"
-              })
-            }), (0, me.jsx)("div", {
-              className: "ShaderPackDropZoneInstructions",
-              children: Qe((0, Le.e)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
-            }), (0, me.jsx)(Le.c, {
-              disabled: Ne,
-              openFolderPicker: ue,
-              onFiles: Me
-            })]
-          })]
-        }), qe && (0, me.jsx)("div", {
-          className: "ShaderPackDropZoneFooter",
-          onDrop: ee => {
-            ee.preventDefault()
-          },
-          children: qe
-        })]
-      })
-    }
-
-    function ue(ee) {
-      const {
-        t: Pe
-      } = (0, se.D)(), [Ne, qe] = (0, Me.useState)(!1), [ye, Ye] = (0, Me.useState)(null), te = (0, Me.useRef)(!1);
-      return {
-        loading: Ne,
-        error: ye,
-        setError: Ye,
-        onFiles: async function(Ne) {
-          if (!te.current) {
-            te.current = !0, qe(!0), Ye(null);
-            try {
-              await ee(await (0, Qe.e)(Ne))
-            } catch (Me) {
-              Me instanceof xe.d ? Ye((0, Re.i)(Pe, Me.translationKey, Me.params)) : (console.error("Failed to load the shader pack", Me), Ye(Pe("shaderPack:unexpectedError")))
-            } finally {
-              te.current = !1, qe(!1)
-            }
-          }
-        }
+    function lE(EE) {
+      if (EE !== OE) {
+        OE = EE;
+        for (const EE of pE) EE()
       }
     }
-  },
-  8114: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => te,
-      f: () => Ye,
-      i: () => ye
-    });
-    var Me = Ne(5808);
-    const qe = [ee => ee.strict ? "strict" : "nonStrict", ee => ee.program];
 
-    function ye(ee, Pe) {
-      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Me = {};
-      for (const qe in Ne) Me[qe] = `\0${qe}\0`;
-      return ee(Pe, Me).replace(/\0(\w+)\0/g, ((ee, Pe) => Ne[Pe]))
+    function UE(EE) {
+      pE.push(EE)
     }
 
-    function Ye(ee) {
-      return null === ee.file ? null : ee.line > 0 ? `${ee.file}:${ee.line}` : ee.file
+    function DE() {
+      return OE
+    }
+    const qE = new Set;
+
+    function CE() {
+      for (const EE of qE) EE()
     }
 
-    function te(ee) {
-      const Pe = new Map(ee.map((ee => [le(ee).join("."), ee])));
-      if (0 === Pe.size) return [];
-      const Ne = Qe([...Pe.values()]);
-      return 0 === Ne[0].length ? [] : Ne
-    }
-
-    function le(ee) {
-      return qe.map((Pe => Pe(ee)))
-    }
-    const se = qe.map((ee => new Set(Me.g.map(ee)).size));
-
-    function Qe(ee) {
-      const Pe = qe.map((Pe => new Set(ee.map(Pe)))),
-        Ne = Pe.reduce(((ee, Pe) => ee * Pe.size), 1),
-        Me = Pe.every(((ee, Pe) => 1 === ee.size || ee.size === se[Pe]));
-      if (Ne === ee.length && Me) return [qe.filter(((ee, Ne) => 1 === Pe[Ne].size)).map((Pe => Pe(ee[0])))];
-      let ye = null;
-      for (let Ye = 0; Ye < qe.length; Ye++) {
-        if (1 === Pe[Ye].size) continue;
-        const Ne = xe(ee, qe[Ye]).flatMap(Qe);
-        (null === ye || Ne.length < ye.length) && (ye = Ne)
+    function IE(EE) {
+      return qE.add(EE), () => {
+        qE.delete(EE)
       }
-      return ye
+    }
+    let cE = null;
+
+    function LE(EE) {
+      cE = EE
     }
 
-    function xe(ee, Pe) {
-      const Ne = new Map;
-      for (const qe of ee) {
-        var Me;
-        const ee = Pe(qe);
-        Ne.set(ee, [...null !== (Me = Ne.get(ee)) && void 0 !== Me ? Me : [], qe])
+    function ME() {
+      null !== cE ? cE() : console.warn("Chat button tapped with no chat box mounted")
+    }
+
+    function eE() {
+      let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
+      return OE || (0, uE.isTextEntry)(EE)
+    }
+  },
+  12572: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => lE,
+      g: () => pE
+    });
+    var uE = XE(2614);
+    const OE = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
+      pE = EE => "string" === typeof EE.icon && "" !== EE.icon && "string" === typeof EE.keycode && OE.test(EE.keycode),
+      lE = EE => "Space" === EE ? "_" : uE.h[EE]
+  },
+  41715: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => pE,
+      f: () => lE,
+      h: () => UE
+    });
+    let uE = !1;
+    const OE = [];
+
+    function pE() {
+      return uE
+    }
+
+    function lE(EE) {
+      if (uE === EE) return !1;
+      uE = EE;
+      for (const mE of OE) mE();
+      return !0
+    }
+
+    function UE(EE) {
+      OE.push(EE)
+    }
+  },
+  42438: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => uE
+    });
+    class uE {
+      constructor(EE) {
+        this.events = EE, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
       }
-      return [...Ne.values()]
-    }
-  },
-  10263: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => Re
-    });
-    var Me = Ne(64),
-      qe = Ne(7942),
-      ye = Ne(1535),
-      Ye = Ne(7938),
-      te = Ne(1411);
-    const le = "\ue000",
-      se = "\ue001",
-      Qe = new RegExp(`([${le}${se}])`);
-
-    function xe(ee) {
-      let {
-        href: Pe,
-        text: Ne
-      } = ee;
-      return (0, te.jsx)("a", {
-        className: "ShaderPackHelpLink",
-        href: Pe,
-        target: "_blank",
-        rel: "noopener noreferrer",
-        children: Ne
-      })
-    }
-
-    function Re(ee) {
-      let {
-        className: Pe
-      } = ee;
-      const {
-        t: Ne
-      } = (0, ye.D)(), Re = Ne("shaderPackListing:bloxdhubHelp", {
-        site: le,
-        docs: se
-      }).split(Qe);
-      return (0, te.jsx)("p", {
-        className: Pe,
-        children: Re.map(((ee, Pe) => ee === le ? (0, te.jsx)(xe, {
-          href: qe.j,
-          text: qe.e
-        }, Pe) : ee === se ? (0, te.jsx)(xe, {
-          href: Ye.b,
-          text: Ne("shaderPackListing:docsLinkText")
-        }, Pe) : (0, te.jsx)(Me.Fragment, {
-          children: ee
-        }, Pe)))
-      })
-    }
-  },
-  10195: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      ShaderPackPublishForm: () => Ve
-    });
-    var Me = Ne(64),
-      qe = Ne(7942),
-      ye = Ne(420),
-      Ye = Ne(5816),
-      te = Ne(1874),
-      le = Ne(1974),
-      se = Ne(2327),
-      Qe = Ne(1458),
-      xe = Ne(10203),
-      Re = Ne(10210),
-      Le = Ne(2006),
-      me = Ne(1535),
-      he = Ne(10217),
-      ue = Ne(10244),
-      He = Ne(7938),
-      Xe = Ne(10263),
-      de = Ne(1411);
-
-    function Ve(ee) {
-      var Pe, Ne, xe;
-      let {
-        existing: Ve,
-        onPublished: Se
-      } = ee;
-      const {
-        t: Ze
-      } = (0, me.D)(), {
-        userContext: je,
-        isUserContextUpdating: Ke
-      } = (0, Qe.d)(), [ze, We] = (0, Me.useState)(null), [ke, De] = (0, Me.useState)(0), [Je, ve] = (0, Me.useState)(null !== (Pe = null === Ve || void 0 === Ve ? void 0 : Ve.name) && void 0 !== Pe ? Pe : ""), pe = (0, Me.useRef)(Je), Ae = (0, Me.useRef)(""), ne = ee => {
-        pe.current = ee, ve(ee)
-      }, [Ue, we] = (0, Me.useState)(null !== (Ne = null === Ve || void 0 === Ve ? void 0 : Ve.description) && void 0 !== Ne ? Ne : ""), Ee = (0, Me.useRef)(Ue), Te = (0, Me.useRef)(""), oe = ee => {
-        Ee.current = ee, we(ee)
-      }, [ge, Ge] = (0, Me.useState)(!1), {
-        loading: re,
-        error: Be,
-        setError: Ce,
-        onFiles: fe
-      } = (0, Re.g)((async ee => {
-        const Pe = await (0, he.loadPageShaderPackCompiler)();
-        if (!Pe) return void Ce(Ze("shaderPack:compilerUnavailable"));
-        const Ne = await (0, ue.l)(Pe, ee.files);
-        if (We({
-            pack: ee,
-            validation: Ne,
-            sourceBytes: (0, Ye.y)(ee.files)
-          }), !Ve) {
-          var Me;
-          if ("" !== pe.current.trim() && pe.current !== Ae.current || (Ae.current = (0, qe.S)(ee.manifest.name.trim(), qe.E), ne(Ae.current)), "" === Ee.current.trim() || Ee.current === Te.current) Te.current = (0, qe.S)((null !== (Me = ee.manifest.description) && void 0 !== Me ? Me : "").trim(), qe.u), oe(Te.current);
-          De((ee => ee + 1))
-        }
-      })), Ie = !Ke && !je.isLoggedIn() && !ye.c.offlineMode, ie = Je.trim(), Oe = ie.length < qe.F, ce = null !== ze && !1 !== (null === (xe = ze.validation) || void 0 === xe ? void 0 : xe.ok) && !re && !Oe && !Ie && !Ke;
-      return (0, de.jsxs)("div", {
-        className: "ShaderPackPublishForm",
-        children: [(0, de.jsx)("p", {
-          className: "ShaderPackPublishIntro",
-          children: Ve ? Ze("shaderPackListing:uploadIntro", {
-            minutes: String(qe.L / 6e4)
-          }) : Ze("shaderPackListing:publishIntro")
-        }), (0, de.jsx)(Xe.c, {
-          className: "ShaderPackPublishIntro"
-        }), Ie && (0, de.jsx)("div", {
-          className: "ShaderPackPublishNote Warning",
-          children: Ze("shaderPackListing:publishNeedsLogin")
-        }), (0, de.jsx)(Re.c, {
-          busy: re,
-          disabled: re || ge,
-          onFiles: ee => {
-            We(null), fe(ee)
-          }
-        }), ze && (0, de.jsxs)("div", {
-          className: "ShaderPackPublishSummary",
-          children: [(0, de.jsx)("div", {
-            className: "ShaderPackPublishPackName",
-            children: ze.pack.manifest.name
-          }), (0, de.jsxs)("div", {
-            className: "ShaderPackPublishPackSize",
-            children: [Ze("shaderPackListing:sizeValue", {
-              kilobytes: String((0, He.S)(ze.sourceBytes))
-            }), " \xb7", " ", Ze("shaderPackListing:filesValue", {
-              files: String(ze.pack.files.length)
-            })]
-          }), (0, de.jsx)(Fe, {
-            picked: ze
-          })]
-        }), !Ve && (0, de.jsxs)(de.Fragment, {
-          children: [(0, de.jsxs)("label", {
-            className: "ShaderPackPublishField",
-            children: [(0, de.jsx)("span", {
-              children: Ze("general:name")
-            }), (0, de.jsx)(se.b, {
-              className: "ShaderPackPublishInput",
-              defaultValue: Je,
-              maxLength: qe.E,
-              onValueChange: ne
-            }, ke), ze && Oe && (0, de.jsx)("span", {
-              className: "ShaderPackPublishHint",
-              children: Ze("shaderPackListing:nameTooShort", {
-                min: String(qe.F)
-              })
-            })]
-          }), (0, de.jsxs)("label", {
-            className: "ShaderPackPublishField",
-            children: [(0, de.jsx)("span", {
-              children: Ze("general:description")
-            }), (0, de.jsx)(se.b, {
-              className: "ShaderPackPublishInput ShaderPackPublishDescription",
-              defaultValue: Ue,
-              maxLength: qe.u,
-              onValueChange: oe,
-              useTextarea: !0
-            }, ke)]
-          })]
-        }), Be && (0, de.jsx)("div", {
-          className: "ShaderPackPublishNote Error",
-          children: Be
-        }), (0, de.jsxs)(le.m, {
-          className: "ShaderPackPublishButton",
-          disabled: !ce,
-          loading: ge,
-          onClick: () => {
-            !async function() {
-              var ee;
-              if (!ze) return;
-              const {
-                name: Pe,
-                description: Ne
-              } = null !== Ve && void 0 !== Ve ? Ve : {
-                name: ie,
-                description: Ue.trim()
-              }, Me = {
-                packId: null !== (ee = null === Ve || void 0 === Ve ? void 0 : Ve.packId) && void 0 !== ee ? ee : null,
-                name: Pe,
-                description: Ne,
-                apiVersion: ze.pack.manifest.apiVersion,
-                files: (0, Ye.v)(ze.pack.files),
-                keepCircleShadows: !0 === ze.pack.manifest.keepCircleShadows
-              };
-              if ((new TextEncoder).encode(JSON.stringify(Me)).byteLength > 1024 * qe.R) Ce(Ze("shaderPackListing:publishTooBig", {
-                kilobytes: String(qe.R)
-              }));
-              else {
-                Ge(!0), Ce(null);
-                try {
-                  Se(await Le.c.publishShaderPack(je, Me))
-                } catch (ye) {
-                  console.error("Failed to publish the shader pack", ye), Ce((0, He.C)(ye, Ze, "shaderPackListing:publishFailed"))
-                } finally {
-                  Ge(!1)
-                }
-              }
-            }()
-          },
-          children: [(0, de.jsx)(te.b, {
-            name: "upload"
-          }), " ", Ze(Ve ? "shaderPackListing:uploadButton" : "shaderPackListing:publishButton")]
-        })]
-      })
-    }
-
-    function Fe(ee) {
-      var Pe;
-      let {
-        picked: Ne
-      } = ee;
-      const {
-        t: Me
-      } = (0, me.D)(), {
-        validation: qe
-      } = Ne;
-      if (null === qe) return (0, de.jsx)("div", {
-        className: "ShaderPackPublishNote",
-        children: Me("shaderPackListing:publishUnchecked")
-      });
-      if (!qe.ok) {
+      addSample(EE, mE) {
+        if (null === EE) return this.recent.length = 0, void this.endEpisode(mE);
+        if (this.sampleSum += EE, this.sampleCount++, this.recent.push(EE), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, EE), this.episode.sum += EE, this.episode.count++), this.recent.length < 5) return;
+        const XE = function(EE) {
+          let mE = 0;
+          for (const XE of EE) mE += XE;
+          return mE / EE.length
+        }(this.recent);
+        this.minWindowAvg = null === this.minWindowAvg ? XE : Math.min(this.minWindowAvg, XE), null === this.episode && XE < 20 ? (this.episode = {
+          startedAtMs: mE - 5e3,
+          minFps: Math.min(...this.recent),
+          sum: 5 * XE,
+          count: 5
+        }, this.events.onEpisodeStarted(XE)) : null !== this.episode && XE >= 25 && this.endEpisode(mE)
+      }
+      endEpisode(EE) {
+        if (null === this.episode) return;
         const {
-          forWarnings: ee,
-          errors: Pe,
-          warnings: Ne
-        } = (0, ue.e)(qe);
-        return (0, de.jsxs)(de.Fragment, {
-          children: [(0, de.jsxs)("div", {
-            className: "ShaderPackPublishNote Error",
-            children: [(0, de.jsx)(te.b, {
-              name: "triangle-exclamation"
-            }), " ", Me(ee ? "shaderPack:notThisBrowser" : "shaderPackListing:publishHasErrors")]
-          }), (0, de.jsx)(xe.d, {
-            diagnostics: Pe,
-            more: qe.moreErrors,
-            t: Me
-          }), (0, de.jsx)(xe.h, {
-            className: "ShaderPackPublishNote Warning",
-            label: "shaderPack:notEveryBrowser",
-            diagnostics: Ne,
-            t: Me
-          })]
+          startedAtMs: mE,
+          minFps: XE,
+          sum: uE,
+          count: OE
+        } = this.episode;
+        this.episode = null, this.events.onEpisodeEnded({
+          startedAtMs: mE,
+          durationMs: EE - mE,
+          minFps: pE(XE),
+          avgFps: pE(uE / OE)
         })
       }
-      return (0, de.jsxs)(de.Fragment, {
-        children: [(0, de.jsxs)("div", {
-          className: "ShaderPackPublishNote Ready",
-          children: [(0, de.jsx)(te.b, {
-            name: "circle-check"
-          }), " ", Me("shaderPackListing:publishReady")]
-        }), (0, de.jsx)(xe.h, {
-          className: "ShaderPackPublishNote Warning",
-          label: "shaderPack:offInStrict",
-          diagnostics: qe.offInStrict,
-          t: Me
-        }), (0, de.jsx)(xe.h, {
-          className: "ShaderPackPublishNote Warning",
-          label: "shaderPack:notEveryBrowser",
-          diagnostics: null !== (Pe = qe.warnings) && void 0 !== Pe ? Pe : [],
-          t: Me
-        })]
-      })
+      getTags() {
+        return null === this.minWindowAvg ? null : {
+          fps_min_bucket: OE(this.minWindowAvg),
+          fps_avg_bucket: OE(this.sampleSum / this.sampleCount)
+        }
+      }
+    }
+
+    function OE(EE) {
+      return EE < 15 ? "<15" : EE < 30 ? "15-30" : EE < 50 ? "30-50" : "50+"
+    }
+
+    function pE(EE) {
+      return Math.round(10 * EE) / 10
     }
   },
-  10244: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Qe,
-      h: () => Le,
-      l: () => xe
+  42403: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => OE
     });
-    var Me = Ne(5773),
-      qe = Ne(10251),
-      ye = Ne(10258),
-      Ye = Ne(5842),
-      te = Ne(806);
-    const le = 100,
-      se = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+    var uE = XE(1700);
 
-    function Qe(ee) {
-      var Pe;
-      const Ne = null !== (Pe = ee.warnings) && void 0 !== Pe ? Pe : [],
-        Me = ee.errors.length > 0 && 0 === ee.moreErrors && ee.errors.every((ee => null !== ee.file && se.some((Pe => ee.message.includes(Pe))) && Ne.some((Pe => Pe.file === ee.file && Pe.line === ee.line))));
-      return Me ? {
-        forWarnings: Me,
-        errors: Ne,
-        warnings: []
-      } : {
-        forWarnings: Me,
-        errors: ee.errors,
-        warnings: Ne
+    function OE(EE) {
+      if ("error" === EE.type) {
+        const {
+          error: mE,
+          filename: XE
+        } = EE;
+        return mE instanceof Error && (XE.startsWith(window.location.origin) || XE.startsWith("wasm://"))
       }
+      const mE = EE.reason;
+      if (mE instanceof Error) {
+        var XE;
+        const EE = `${mE.name}: ${mE.message}`;
+        return !(0, uE.q)(null !== (XE = mE.stack) && void 0 !== XE ? XE : "") && !(0, uE.k)(EE) && !(0, uE.n)(EE)
+      }
+      return "string" === typeof mE && !(0, uE.k)(mE)
     }
-
-    function xe(ee, Pe, Ne) {
-      let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, te.y)();
-      return Re(ee, ee.fn(Pe, (0, Ye.shaderPackTextures)()), Ne, Me)
-    }
-    async function Re(ee, Pe, Ne, qe) {
-      if (Pe.errors.length > 0) return me(ee, Pe.errors, Pe);
-      const ye = await
-      function(ee) {
-        return (0, te.c)(ee, "validate the shader pack")
-      }(qe);
-      if (!ye) return null;
-      if (void 0 !== Ne && (0, Me.v)(Ne)) return me(ee, [], Pe);
-      const Ye = await async function(ee) {
-        try {
-          return await ee.requestDevice()
-        } catch (Pe) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", Pe), null
+  },
+  42411: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => RE
+    });
+    var uE = XE(25),
+      OE = XE(2656),
+      pE = XE(41715),
+      lE = XE(33),
+      UE = XE(2200),
+      DE = XE(42420),
+      qE = XE(38548),
+      CE = XE(12572),
+      IE = XE(2288),
+      cE = XE(41791),
+      LE = XE(3359),
+      ME = XE(42423),
+      eE = XE(2605),
+      AE = XE(51),
+      PE = XE(42353),
+      oE = XE(9635),
+      JE = XE(5659),
+      TE = XE(69);
+    const yE = [...Object.values(TE.g).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
+      bE = {
+        forward: "forward",
+        backward: "backward",
+        left: "left",
+        right: "right",
+        jump: "jump",
+        sprint: "sprint",
+        crouch: "crouch",
+        "primary-fire": "primary",
+        "alt-fire": "secondary",
+        "mid-fire": "middle"
+      };
+    const HE = [
+      [1, "Mouse1"],
+      [4, "Mouse2"],
+      [2, "Mouse3"],
+      [8, "Mouse4"],
+      [16, "Mouse5"]
+    ];
+    class hE {
+      constructor(EE) {
+        this.source = EE, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.held = new Uint8Array(oE.b.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.typingTarget = null, this.pointerLocked = !1, this.mouseButtons = 0, this.mouseShortcut = !1, this.gameButtons = 0, this.doc = null, this.playStateChangedAtMs = null, this.lastRecordMs = -1 / 0, this.pointersDown = new Map, this.keyTable = null, EE.onBindingsChanged((() => {
+          this.keyTable = null
+        })), EE.onPlayStateChanged((() => {
+          this.playStateChanged()
+        }))
+      }
+      onKey(EE) {
+        return zE(this.keyListeners, EE)
+      }
+      onUnboundKey(EE) {
+        return this.onKey(((mE, XE, uE, OE, pE, lE) => {
+          XE && OE && !uE && EE(mE, lE)
+        }))
+      }
+      onActions(EE) {
+        return zE(this.actionsListeners, EE)
+      }
+      onPointerLock(EE) {
+        return zE(this.pointerLockListeners, EE)
+      }
+      getActionBits() {
+        return this.actionBits
+      }
+      isPointerLocked() {
+        return this.pointerLocked
+      }
+      isHeld() {
+        if (0 !== this.actionBits) return !0;
+        const EE = this.source.now();
+        for (const [mE, XE] of this.pointersDown) {
+          if (EE - XE < JE.o) return !0;
+          this.pointersDown.delete(mE)
         }
-      }(ye);
-      if (!Ye) return null;
-      let le = !1;
-      Ye.lost.then((() => {
-        le = !0
-      }));
-      try {
-        const Ne = await Promise.all(Pe.validationModules.map((Pe => async function(ee, Pe, Ne) {
-          Pe.pushErrorScope("validation");
-          const Me = Pe.createShaderModule({
-              code: Ne.code
-            }),
-            qe = Pe.popErrorScope(),
-            {
-              messages: ye
-            } = await Me.getCompilationInfo(),
-            Ye = ye.filter((ee => "error" === ee.type)).map((Pe => ee.mapValidationMessage(Ne, Pe))),
-            te = await qe;
-          te && 0 === Ye.length && Ye.push({
-            file: null,
-            line: 0,
-            message: te.message,
-            variants: [Ne.key]
-          });
-          return Ye
-        }(ee, Ye, Pe))));
-        return le ? null : me(ee, ee.PU(Ne.flat()), Pe)
-      } catch (se) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", se), null
-      } finally {
-        Ye.destroy()
+        return !1
       }
-    }
-    async function Le(ee, Pe) {
-      var Ne, Me;
-      let le = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => Pe.fn((0, ye.storedShaderPackFiles)(ee), (0, Ye.shaderPackTextures)());
-      if (!(0, ye.shaderPackNeedsCheck)(ee, Pe) || (0, ye.isOtherApiVersion)(ee) || null !== (Ne = ee.validation) && void 0 !== Ne && Ne.failedInGame) return ee;
-      const se = await Re(Pe, le(), (0, qe.shippedPresetOf)(ee), (0, te.y)());
-      if (!se) return ee;
-      const Qe = !1 === (null === (Me = ee.validation) || void 0 === Me ? void 0 : Me.ok) && !ee.validation.fromRecheck,
-        xe = {
-          ...ee,
-          validation: Qe ? se : {
-            ...se,
-            fromRecheck: !0
+      listen(EE, mE) {
+        this.doc = mE, this.typingTarget = mE.activeElement, this.typing = this.source.isTyping(mE.activeElement), this.pointerLocked = null !== mE.pointerLockElement;
+        const XE = {
+          capture: !0,
+          passive: !0
+        };
+        EE.addEventListener("keydown", (EE => {
+          this.updateTyping(jE(EE)), EE.isComposing || this.typing || this.keyDown(EE.code, EE.altKey || EE.ctrlKey || EE.metaKey)
+        }), XE), EE.addEventListener("keyup", (EE => {
+          this.typing || ("MetaLeft" === EE.code || "MetaRight" === EE.code ? this.releaseAll() : this.keyUp((0, oE.c)(EE.code)))
+        }), XE);
+        const uE = EE => {
+          if ("pointerdown" === EE.type ? this.pointersDown.set(EE.pointerId, this.source.now()) : "pointerup" === EE.type && this.pointersDown.delete(EE.pointerId), "mouse" === EE.pointerType && EE.isTrusted) {
+            const mE = ("pointerdown" === EE.type || 0 !== this.gameButtons) && this.source.isOnGame(jE(EE));
+            this.setMouseButtons(EE.buttons, EE.altKey || EE.ctrlKey || EE.metaKey, mE)
           }
         };
-      return await (0, ye.replaceShaderPack)(ee, xe, Pe) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), xe
+        EE.addEventListener("pointerdown", uE, XE), EE.addEventListener("pointermove", uE, XE), EE.addEventListener("pointerup", uE, XE), EE.addEventListener("pointercancel", (EE => {
+          this.pointersDown.delete(EE.pointerId)
+        }), XE), EE.addEventListener("focusin", (EE => {
+          this.updateTyping(jE(EE))
+        }), XE), EE.addEventListener("focusout", (EE => {
+          this.updateTyping(EE.relatedTarget)
+        }), XE), EE.addEventListener("blur", (mE => {
+          mE.target === EE && this.releaseAll()
+        }), XE), mE.addEventListener("visibilitychange", (() => {
+          mE.hidden && this.releaseAll()
+        })), mE.addEventListener("pointerlockchange", (() => {
+          const EE = null !== mE.pointerLockElement;
+          if (EE !== this.pointerLocked) {
+            this.pointerLocked = EE;
+            const mE = this.source.now();
+            for (const XE of this.pointerLockListeners) XE(EE, mE)
+          }
+        }))
+      }
+      keyDown(EE, mE) {
+        const XE = (0, oE.c)(EE);
+        if (0 === this.held[XE]) {
+          const EE = this.source.now();
+          this.press(XE, mE, EE) && this.updateActionBits(EE)
+        }
+      }
+      keyUp(EE) {
+        const mE = this.source.now();
+        this.release(EE, mE) && this.updateActionBits(mE)
+      }
+      setMouseButtons(EE, mE, XE) {
+        const uE = EE ^ this.mouseButtons;
+        if (0 === uE) return;
+        const OE = uE & EE;
+        this.gameButtons = this.gameButtons & ~OE & EE | (XE ? OE : 0), this.mouseButtons = EE, this.mouseShortcut = mE;
+        for (const [pE, lE] of HE) 0 !== (uE & pE) && (0 === (EE & pE) ? this.keyUp((0, oE.c)(lE)) : !this.typing && this.source.isInPlay() && this.keyDown(lE, mE))
+      }
+      reconcile() {
+        const EE = this.playStateChangedAtMs,
+          mE = this.typingTarget;
+        if (this.updateTyping(function(EE) {
+            return !1 === (null === EE || void 0 === EE ? void 0 : EE.isConnected)
+          }(mE) && null !== this.doc ? this.doc.activeElement : mE), this.playStateChangedAtMs = null, this.typing || !this.source.isInPlay()) return;
+        const XE = Math.max(EE, this.lastRecordMs);
+        for (let uE = 0; uE < this.held.length; uE++) {
+          const EE = this.held[uE] - 1;
+          EE >= 0 && 0 === (2 & EE) && (this.held[uE] = 1 + (8 | EE))
+        }
+        for (const [uE, OE] of HE) {
+          const EE = (0, oE.c)(OE);
+          0 !== (this.gameButtons & uE) && 0 === this.held[EE] && this.press(EE, this.mouseShortcut, XE)
+        }
+        this.updateActionBits(XE)
+      }
+      releaseAll() {
+        this.pointersDown.clear();
+        const EE = this.source.now();
+        let mE = !1;
+        for (let XE = 0; this.heldCount > 0 && XE < this.held.length; XE++) mE = this.release(XE, EE) || mE;
+        this.mouseButtons = 0, this.gameButtons = 0, mE && this.updateActionBits(EE)
+      }
+      press(EE, mE, XE) {
+        const uE = this.source.isInPlay(),
+          OE = uE ? this.getKeyTable() : null,
+          pE = null === OE || mE || 1 === OE.bound[EE],
+          lE = null !== OE && 0 !== OE.actionBits[EE];
+        return this.held[EE] = 1 + (pE ? 1 : 0) + (uE ? 2 : 0) + (lE ? 4 : 0), this.heldCount++, this.emit(EE, !0, pE, uE, lE, XE), lE
+      }
+      playStateChanged() {
+        null === this.playStateChangedAtMs && setTimeout((() => {
+          this.reconcile()
+        }), 0), this.playStateChangedAtMs = this.source.now()
+      }
+      release(EE, mE) {
+        const XE = this.held[EE];
+        return 0 !== XE && (this.held[EE] = 0, this.heldCount--, this.emit(EE, !1, 0 !== (XE - 1 & 1), 0 !== (XE - 1 & 2), 0 !== (XE - 1 & 4), mE), 0 !== (XE - 1 & 10))
+      }
+      updateActionBits(EE) {
+        let mE = 0;
+        if (this.heldCount > 0) {
+          const EE = this.getKeyTable().actionBits;
+          for (let XE = 0; XE < this.held.length; XE++) {
+            const uE = this.held[XE];
+            0 !== uE && 0 !== (uE - 1 & 10) && (mE |= EE[XE])
+          }
+        }
+        if (mE !== this.actionBits) {
+          this.actionBits = mE, this.lastRecordMs = Math.max(this.lastRecordMs, EE);
+          for (const XE of this.actionsListeners) XE(mE, EE)
+        }
+      }
+      getKeyTable() {
+        return this.keyTable ??= function(EE, mE) {
+          const XE = new Uint8Array(oE.b.length),
+            uE = new Uint16Array(oE.b.length);
+          XE[0] = 1;
+          for (const OE of yE) XE[(0, oE.c)(OE)] = 1;
+          for (const [OE, pE] of Object.entries(EE)) {
+            if (mE.has(OE)) continue;
+            const EE = bE[OE],
+              lE = void 0 === EE ? 0 : (0, oE.j)(EE);
+            for (const mE of pE) {
+              const EE = (0, oE.c)(mE);
+              XE[EE] = 1, 0 !== EE && (uE[EE] |= lE)
+            }
+          }
+          return {
+            bound: XE,
+            actionBits: uE
+          }
+        }(this.source.getBindings(), this.source.ignoredActions), this.keyTable
+      }
+      updateTyping(EE) {
+        this.typingTarget = EE, this.setTyping(this.source.isTyping(EE))
+      }
+      setTyping(EE) {
+        EE && !this.typing ? (this.typing = !0, this.releaseAll()) : !EE && this.typing && this.playStateChanged(), this.typing = EE
+      }
+      emit(EE, mE, XE, uE, OE, pE) {
+        const lE = oE.b[EE];
+        this.lastRecordMs = Math.max(this.lastRecordMs, pE);
+        for (const UE of this.keyListeners) UE(lE, mE, XE, uE, OE, pE)
+      }
     }
 
-    function me(ee, Pe, Ne) {
-      return {
-        headerVersion: (0, ye.pageShaderPackValidationVersion)(ee),
-        ok: 0 === Pe.length,
-        errors: Pe.slice(0, le),
-        moreErrors: Math.max(0, Pe.length - le),
-        offInStrict: Ne.offInStrict,
-        warnings: Ne.warnings
+    function jE(EE) {
+      var mE;
+      return null !== (mE = EE.composedPath()[0]) && void 0 !== mE ? mE : EE.target
+    }
+
+    function zE(EE, mE) {
+      return EE.push(mE), () => {
+        const XE = EE.indexOf(mE); - 1 !== XE && EE.splice(XE, 1)
       }
+    }
+    const QE = "replayInput",
+      SE = new Set([...eE.C, ...eE.k].filter((EE => "replayViewerOpen" !== EE && "toggleFreeCam" !== EE)));
+    let iE = null;
+
+    function sE() {
+      var EE;
+      return (null !== (EE = OE.d.get("customButtons")) && void 0 !== EE ? EE : []).filter(CE.g).map((EE => EE.keycode))
+    }
+
+    function RE() {
+      return null === iE && "0" !== String(AE.f.getItem(QE)) && (iE = new hE({
+        isInPlay: () => "inGame" === uE.e.get("gameState") && !(0, UE.v)() && !(0, pE.e)() && ! function() {
+          var EE, mE;
+          return !0 === (null === (EE = (0, LE.d)()) || void 0 === EE || null === (mE = EE.client) || void 0 === mE ? void 0 : mE.isReplayMode()) || (0, ME.b)()
+        }(),
+        isTyping: qE.h,
+        getBindings: () => ({
+          ...eE.v,
+          customButtons: sE(),
+          pageKeys: (0, DE.e)()
+        }),
+        ignoredActions: SE,
+        onBindingsChanged: EE => {
+          lE.n.subscribe("customBindingsChanged", EE), OE.d.subscribe("customButtons", EE), OE.d.subscribeReset(EE), (0, DE.h)(EE)
+        },
+        onPlayStateChanged: EE => {
+          (0, qE.m)(EE), (0, pE.h)(EE), (0, UE.H)(EE), lE.n.subscribe("appManagerUpdated|gameState", EE)
+        },
+        isOnGame: EE => EE instanceof Element && (0, IE.n)(EE) && !(0, cE.m)(EE),
+        now: PE.b
+      }), iE.listen(window, document)), iE
+    }
+  },
+  41791: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => lE,
+      h: () => eE,
+      j: () => OE,
+      m: () => UE,
+      q: () => qE,
+      s: () => cE
+    });
+    var uE = XE(41793);
+    const OE = "data-camera-fade",
+      pE = "data-catches-game-presses",
+      lE = "data-camera-fade-layer";
+
+    function UE(EE) {
+      return EE instanceof Element && EE.hasAttribute(pE)
+    }
+    let DE = null;
+
+    function qE(EE) {
+      DE = EE
+    }
+
+    function CE() {
+      const EE = document.createElement("div"),
+        {
+          style: mE
+        } = EE;
+      return mE.position = "absolute", mE.left = "0", mE.right = "0", mE.pointerEvents = "none", EE
+    }
+
+    function IE(EE) {
+      const mE = CE();
+      return mE.style[EE] = "0", mE.style.height = 100 * uE.b + "%", mE.style.background = "#000000", mE.style.pointerEvents = "auto", cE(mE), mE
+    }
+
+    function cE(EE) {
+      EE.setAttribute(pE, "");
+      const mE = ["touchstart", "touchmove", "touchend", "touchcancel"];
+      EE.addEventListener("mousedown", ME), EE.addEventListener("contextmenu", LE);
+      for (const XE of mE) EE.addEventListener(XE, LE);
+      return () => {
+        EE.removeAttribute(pE), EE.removeEventListener("mousedown", ME), EE.removeEventListener("contextmenu", LE);
+        for (const XE of mE) EE.removeEventListener(XE, LE)
+      }
+    }
+
+    function LE(EE) {
+      EE.preventDefault(), EE.stopPropagation()
+    }
+
+    function ME(EE) {
+      LE(EE);
+      const mE = document.activeElement;
+      mE instanceof HTMLElement && mE !== document.body && mE.blur()
+    }
+    class eE {
+      constructor(EE) {
+        this.getContainer = EE, this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1, this.markedHost = null, this.markedCovered = !1
+      }
+      setFade(EE, mE) {
+        var XE;
+        if (!this.elements && mE <= 0) return;
+        const {
+          fade: uE
+        } = this.getElements(), OE = null !== (XE = DE) && void 0 !== XE ? XE : this.getContainer();
+        uE.parentElement !== OE && OE.appendChild(uE);
+        const pE = this.markHost(mE > 0 ? DE : null, mE >= 1);
+        (EE !== this.colour || mE !== this.alpha || pE) && (EE !== this.colour && (uE.style.background = EE), uE.style.opacity = String(mE), uE.style.display = mE > 0 ? "" : "none", this.fadeKeeperHosts(mE), this.colour = EE, this.alpha = mE)
+      }
+      fadeKeeperHosts(EE) {
+        var mE;
+        const XE = null === (mE = this.markedHost) || void 0 === mE ? void 0 : mE.parentElement;
+        if (XE)
+          for (const uE of XE.querySelectorAll("[data-camera-keeper-host]")) uE.style.setProperty("--camera-fade-alpha", String(EE))
+      }
+      setLetterbox(EE, mE) {
+        if (EE === this.letterbox) return;
+        if (!this.elements && !EE) return;
+        const {
+          top: XE,
+          bottom: uE
+        } = this.getElements();
+        this.letterbox = EE;
+        const OE = !mE || "function" === typeof window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "none" : "transform 400ms ease-in-out";
+        XE.style.transition = OE, uE.style.transition = OE, XE.style.transform = EE ? "translateY(0)" : "translateY(-100%)", uE.style.transform = EE ? "translateY(0)" : "translateY(100%)"
+      }
+      clear() {
+        const {
+          elements: EE
+        } = this;
+        EE && (this.markHost(null, !1), EE.fade.remove(), EE.top.remove(), EE.bottom.remove(), this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1)
+      }
+      markHost(EE, mE) {
+        var XE;
+        const uE = EE !== this.markedHost;
+        if (!uE && mE === this.markedCovered) return !1;
+        var pE, lE;
+        uE && (null === (pE = this.markedHost) || void 0 === pE || null === (lE = pE.parentElement) || void 0 === lE || lE.removeAttribute(OE));
+        return null === EE || void 0 === EE || null === (XE = EE.parentElement) || void 0 === XE || XE.setAttribute(OE, mE ? "covered" : ""), this.markedHost = EE, this.markedCovered = mE, uE
+      }
+      getElements() {
+        if (this.elements) return this.elements;
+        const EE = IE("top"),
+          mE = IE("bottom");
+        EE.style.transform = "translateY(-100%)", mE.style.transform = "translateY(100%)";
+        const XE = CE();
+        XE.style.top = "0", XE.style.bottom = "0", XE.style.display = "none", XE.setAttribute(lE, "");
+        const uE = this.getContainer();
+        return uE.appendChild(EE), uE.appendChild(mE), EE.getBoundingClientRect(), this.elements = {
+          fade: XE,
+          top: EE,
+          bottom: mE
+        }, this.elements
+      }
+    }
+  },
+  41793: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => uE,
+      c: () => OE
+    });
+    const uE = .12,
+      OE = 1 - 2 * uE
+  },
+  42420: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => lE,
+      e: () => UE,
+      h: () => DE
+    });
+    const uE = new Map,
+      OE = [];
+
+    function pE() {
+      for (const EE of OE) EE()
+    }
+
+    function lE(EE) {
+      var mE;
+      return uE.set(EE, (null !== (mE = uE.get(EE)) && void 0 !== mE ? mE : 0) + 1), pE(), () => {
+        const mE = uE.get(EE) - 1;
+        0 === mE ? uE.delete(EE) : uE.set(EE, mE), pE()
+      }
+    }
+
+    function UE() {
+      return [...uE.keys()]
+    }
+
+    function DE(EE) {
+      OE.push(EE)
+    }
+  },
+  42423: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => eE,
+      c: () => AE,
+      e: () => PE,
+      f: () => CE,
+      i: () => ME,
+      m: () => cE,
+      n: () => qE,
+      p: () => LE,
+      r: () => IE
+    });
+    var uE = XE(41090);
+    const OE = {
+      memoryBytes: () => 0,
+      busy: () => !1
+    };
+    let pE = null,
+      lE = null,
+      UE = null,
+      DE = OE;
+
+    function qE(EE) {
+      pE = EE
+    }
+
+    function CE() {
+      return pE
+    }
+
+    function IE(EE) {
+      lE = EE, DE = null === EE ? OE : arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : OE
+    }
+
+    function cE() {
+      return lE
+    }
+
+    function LE(EE) {
+      UE = EE
+    }
+
+    function ME() {
+      return UE
+    }
+
+    function eE() {
+      var EE, mE;
+      return !0 === (null === (EE = lE) || void 0 === EE || null === (mE = EE.currentViewer) || void 0 === mE ? void 0 : mE.inPlayback)
+    }
+
+    function AE(EE, mE, XE) {
+      let OE = "off";
+      return !0 === (null === EE || void 0 === EE ? void 0 : EE.recording) ? OE = "rec" : mE ? OE = "busy" : !0 === (null === EE || void 0 === EE ? void 0 : EE.clipping) && (OE = "clip"), "off" === OE && 0 === XE ? null : {
+        recState: OE,
+        recorderMiB: Math.round(XE / uE.f)
+      }
+    }
+
+    function PE() {
+      var EE, mE;
+      return AE(null !== (EE = null === (mE = lE) || void 0 === mE ? void 0 : mE.recorder.current) && void 0 !== EE ? EE : null, DE.busy(), DE.memoryBytes())
+    }
+  },
+  41090: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => uE,
+      f: () => OE,
+      h: () => pE
+    });
+    const uE = 1024,
+      OE = 1024 * uE;
+
+    function pE(EE) {
+      return (EE / OE).toFixed(1)
+    }
+  },
+  9625: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => uE,
+      g: () => pE,
+      j: () => OE,
+      n: () => lE,
+      q: () => DE,
+      r: () => UE
+    });
+    const uE = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
+      OE = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
+      pE = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
+      lE = 3;
+
+    function UE(EE) {
+      return void 0 === EE ? -1 : OE.indexOf(EE)
+    }
+
+    function DE(EE, mE) {
+      return UE(mE) > UE(EE) ? mE : EE
+    }
+  },
+  9635: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => uE,
+      c: () => pE,
+      f: () => UE,
+      j: () => qE
+    });
+    const uE = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((EE => `Key${EE}`)), ...Array.from({
+        length: 10
+      }, ((EE, mE) => `Digit${mE}`)), ...Array.from({
+        length: 12
+      }, ((EE, mE) => `F${mE+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
+        length: 10
+      }, ((EE, mE) => `Numpad${mE}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
+      OE = new Map(uE.map(((EE, mE) => [EE, mE])));
+
+    function pE(EE) {
+      var mE;
+      return null !== (mE = OE.get(EE)) && void 0 !== mE ? mE : 0
+    }
+    const lE = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
+
+    function UE(EE) {
+      return /^Key[A-Z]$/.test(EE) ? "letter" : /^(Digit|Numpad)\d$/.test(EE) ? "digit" : lE.has(EE) ? "symbol" : null
+    }
+    const DE = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
+
+    function qE(EE) {
+      return 1 << DE.indexOf(EE)
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

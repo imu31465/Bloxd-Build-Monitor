@@ -1,2070 +1,4299 @@
 export const id = 189;
-export const ids = [189, 190];
+export const ids = [189];
 export const modules = {
-  10150: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => qe
+  38522: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => lE,
+      c: () => pE
     });
-    var Me = Ne(1411);
+    var uE = XE(981),
+      OE = XE(38527);
 
-    function qe(ee) {
-      let {
-        href: Pe,
-        children: Ne
-      } = ee;
-      return (0, Me.jsxs)("a", {
-        className: "WorldCodeAiExternalLink",
-        href: Pe,
-        target: "_blank",
-        rel: "noreferrer noopener",
-        children: [Ne, " ", (0, Me.jsx)("span", {
-          "aria-hidden": "true",
-          children: "\u2197"
-        })]
-      })
+    function pE() {
+      var EE;
+      return null !== (EE = (0, uE.z)()) && void 0 !== EE ? EE : "unknown"
+    }
+
+    function lE(EE, mE, XE, uE, pE) {
+      const lE = null === mE ? "untimed" : `${Math.round(mE)} ms`;
+      return `frames stalled, ${XE}, gpu ${(0,OE.d)(pE)}, blocking ${lE}, drawn ${Math.round(EE)} ms apart, timers ${uE.timers}, timer gap ${Math.round(uE.longestGapMs)} ms`
     }
   },
-  10145: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      WorldCodeAiChatGptNotice: () => Le,
-      WorldCodeAiDeepSeekNotice: () => Re,
-      WorldCodeAiMistralNotice: () => xe,
-      e: () => Ye,
-      i: () => Qe,
-      m: () => se,
-      p: () => le,
-      t: () => te
+  12858: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => pE,
+      e: () => DE,
+      h: () => lE,
+      k: () => CE,
+      m: () => IE,
+      o: () => LE,
+      p: () => cE
     });
-    var Me = Ne(1535),
-      qe = Ne(10150),
-      ye = Ne(1411);
-    const Ye = "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
-      te = "https://openai.com/policies/terms-of-use/",
-      le = "https://openai.com/policies/privacy-policy/",
-      se = "https://openai.com/enterprise-privacy/",
-      Qe = "https://legal.mistral.ai/terms/privacy-policy";
+    var uE = XE(939),
+      OE = XE(7094);
 
-    function xe() {
-      const {
-        t: ee
-      } = (0, Me.D)();
-      return (0, ye.jsxs)(ye.Fragment, {
-        children: [ee("aiHelperSafetyCheck:notice"), " ", (0, ye.jsx)(qe.d, {
-          href: se,
-          children: ee("aiHelperSafetyCheck:openAiPrivacy")
-        }), " ", (0, ye.jsx)(qe.d, {
-          href: Qe,
-          children: ee("aiHelperSafetyCheck:privacyPolicy")
-        })]
-      })
+    function pE(EE) {
+      return lE(EE) === uE.e.gameOrPluginOnPlayerAuthRejected.code
     }
 
-    function Re() {
-      const {
-        t: ee
-      } = (0, Me.D)();
-      return (0, ye.jsxs)(ye.Fragment, {
-        children: [ee("superBotXd:deepSeekNotice"), " ", (0, ye.jsx)(qe.d, {
-          href: Ye,
-          children: ee("superBotXd:deepSeekPrivacyPolicy")
-        })]
-      })
+    function lE(EE) {
+      return "object" === typeof EE && null !== EE ? EE.code : void 0
+    }
+    const UE = new Set([uE.e.failedConnectionArgs.code, uE.e.failedConnectionArgs2.code, uE.e.failedConnectionArgs4.code, uE.e.failedConnectionArgs5.code]);
+
+    function DE(EE) {
+      return "refused" === (null === EE || void 0 === EE ? void 0 : EE.at) && UE.has(EE.code)
+    }
+    let qE = 0;
+
+    function CE() {
+      return qE++, 1 === qE ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
     }
 
-    function Le() {
-      const {
-        t: ee
-      } = (0, Me.D)();
-      return (0, ye.jsxs)(ye.Fragment, {
-        children: [ee("aiHelperChatGpt:notice"), " ", (0, ye.jsx)(qe.d, {
-          href: te,
-          children: ee("aiHelperChatGpt:terms")
-        }), " ", (0, ye.jsx)(qe.d, {
-          href: le,
-          children: ee("aiHelperChatGpt:privacyPolicy")
-        })]
-      })
+    function IE(EE) {
+      var mE;
+      return null !== (mE = Object.keys(OE.c).find((mE => OE.c[mE] === EE))) && void 0 !== mE ? mE : null
+    }
+
+    function cE(EE) {
+      return "notWhitelisted" === EE ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    }
+    const LE = {
+      private: "customLobby:cantJoinPrivate",
+      notWhitelisted: "customLobby:cantJoinNotWhitelisted",
+      banned: "customLobby:cantJoinBanned",
+      adminLocked: "customLobby:cantJoinAdminLocked"
     }
   },
-  10139: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      default: () => ne
+  38527: (EE, mE, XE) => {
+    function uE(EE) {
+      return String(EE).replace(/\d/g, (EE => String.fromCharCode(97 + Number(EE))))
+    }
+    XE.d(mE, {
+      d: () => uE
+    })
+  },
+  41424: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => pE,
+      c: () => lE
     });
-    const Me = 36;
-    var qe = Ne(64),
-      ye = Ne(1535),
-      Ye = Ne(846),
-      te = Ne(925),
-      le = Ne(1974),
-      se = Ne(1802),
-      Qe = Ne(23),
-      xe = Ne(2351),
-      Re = Ne(5687),
-      Le = Ne(5691),
-      me = Ne(6135),
-      he = Ne(1411);
-
-    function ue(ee) {
-      let {
-        allowsPersonalizedAds: Pe
-      } = ee;
-      return (0, he.jsxs)(he.Fragment, {
-        children: [(0, he.jsx)("h2", {
-          children: "4. Cookies and Tracking Technologies"
-        }), (0, he.jsx)("h3", {
-          children: "4.1 What Are Cookies?"
-        }), (0, he.jsx)("p", {
-          children: "Cookies are small data files stored on your device that help identify you when you visit a website. They allow the site to remember your preferences and provide a smoother experience."
-        }), (0, he.jsx)("h3", {
-          children: "4.2 Types of Cookies We Use"
-        }), (0, he.jsx)("p", {
-          children: "We use different types of cookies to enhance your experience and ensure that Bloxd.io\xa0functions properly. Here\u2019s what each type of cookie does:"
-        }), (0, he.jsxs)("table", {
-          children: [(0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Type of Cookie"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Purpose"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Example"
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Functional Cookies"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Ensure the website works properly by enabling basic functions like navigation and settings."
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Remembering your game settings, progress or language preferences."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Analytical Cookies"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Help us understand how players use the site by collecting anonymized data (e.g., pages visited)."
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Tracking the number of visitors or identifying popular game features."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Ad Cookies"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsxs)("p", {
-                children: ["Manage ad display frequency, prevent repetitive ads, and help detect fraudulent activity", Pe ? ", and with your consent, enable personalized advertising based on your interests and browsing behavior." : "."]
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsxs)("p", {
-                children: ["Ensuring the same ad doesn\u2019t appear too frequently or detecting fraudulent ad interactions", Pe ? ", and when you consent, showing you ads that are more relevant to your interests." : "."]
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Notice Acceptance Cookies"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Record whether you have acknowledged or accepted notices, such as our cookie policy."
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Storing your acceptance of our cookie banner or other notifications."
-              })
-            })]
-          }), Le.e && (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Session Recording Storage (only until a recording is sent)"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Store, on your device, parts of a recording that haven\u2019t been sent to us yet, and a small helper that finishes sending them after you close the page. They hold no ID that links them to you or your device."
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Session recordings (section 2.5)."
-              })
-            })]
-          })]
-        }), (0, he.jsx)("h3", {
-          children: "4.3 Managing Cookies"
-        }), (0, he.jsx)("p", {
-          children: "You can control cookie settings through your browser. Below are links to guides on how to manage cookies for common browsers:"
-        }), (0, he.jsxs)("ul", {
-          children: [(0, he.jsx)("li", {
-            children: "Google Chrome: Go to Settings > Privacy and Security > Clear browsing data > Cookies and other site data."
-          }), (0, he.jsx)("li", {
-            children: "Mozilla Firefox: Go to Options > Privacy & Security > Cookies and Site Data > Clear Data."
-          }), (0, he.jsx)("li", {
-            children: "Safari: Go to Preferences > Privacy > Manage Website Data > Remove All."
-          }), (0, he.jsx)("li", {
-            children: "Microsoft Edge: Go to Settings > Cookies and site permissions > Manage and delete cookies and site data."
-          })]
-        })]
-      })
-    }
-
-    function He(ee) {
-      let {
-        allowsPersonalizedAds: Pe
-      } = ee;
-      return (0, he.jsxs)(he.Fragment, {
-        children: [(0, he.jsx)("h2", {
-          children: "2. Information We Collect, Why We Collect It, and How It Is Used"
-        }), (0, he.jsx)("h3", {
-          children: "2.1 Visitors"
-        }), (0, he.jsx)("h4", {
-          children: "2.1.1 Data Collection and Usage"
-        }), (0, he.jsxs)("p", {
-          children: ["When you interact with Bloxd.io, certain data is collected to ensure the website operates correctly and securely. By default, we apply the highest level of privacy protection for all visitors. This means that we collect only the minimal amount of information necessary to operate the website and ensure its functionality.", Le.e && " In some places we also record some visits and, to spot shared networks, note details of each visit's internet connection (section 2.5).", " ", "The following types of information may be collected:", " "]
-        }), (0, he.jsxs)("table", {
-          children: [(0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Type of Information"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "What We Collect"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Why We Collect It"
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Technical Info"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "IP address, browser type, device type, screen resolution, language selection"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "To ensure the website functions correctly and displays in your preferred language."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Usage Info"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Pages visited, time spent on pages, clicks, and interactions"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "To analyze how the website is used and to improve player experience."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Cookie Info"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsxs)("p", {
-                children: ["Cookies that store settings, advert frequency, fraud prevention", Pe ? ", and with your consent, enable personalized advertising" : ""]
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsxs)("p", {
-                children: ["To enhance your experience by remembering your preferences, save your game progress, and ensure ads are displayed an appropriate number of times and to prevent fraudulent activity.", Pe ? " With your consent, cookies may also be used to enable personalized advertising based on your interests." : ""]
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Moderation Info"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Anonymized IP address, Chat logs, username, reports"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "To maintain a safe environment in chat rooms and enforce community guidelines."
-              })
-            })]
-          })]
-        }), (0, he.jsx)("p", {
-          children: "Visitors can also buy from the store without logging in; section 2.3.3 describes what is collected when they do."
-        }), (0, he.jsx)("p", {
-          children: "On our mobile apps, your phone keeps your guest login in its own backup (the iPhone Keychain, or Google's Block Store on Android, end-to-end encrypted where your phone supports it), so reinstalling or moving to a new phone usually keeps your account. Deleting your account in the app removes it from that phone's backup."
-        }), (0, he.jsxs)("p", {
-          children: ["Data Retention:\xa0Data related to visitors is retained as long as the account is active, or ", Me, " months after your last play session. If a user requests account deletion, the associated data will be deleted promptly, typically within 30 days after the request is processed."]
-        }), (0, he.jsx)("h3", {
-          children: "2.2 Chat Rooms"
-        }), (0, he.jsx)("p", {
-          children: "Bloxd.io includes online social features, such as chat rooms, where players can interact. We implement several measures to ensure chat safety:"
-        }), (0, he.jsxs)("ul", {
-          children: [(0, he.jsx)("li", {
-            children: "Automated Moderation: Tools are used to automatically detect and filter inappropriate content."
-          }), (0, he.jsx)("li", {
-            children: "Manual Moderation: Human moderators review flagged content to ensure compliance with our chat safety rules."
-          }), (0, he.jsx)("li", {
-            children: "User Reports: players can report content they believe violates guidelines, and it will be reviewed by moderators."
-          })]
-        }), Le.e && (0, he.jsxs)(he.Fragment, {
-          children: [(0, he.jsx)("p", {
-            children: "We keep chat logs for moderation because it is in our legitimate interest, and our players', to keep chat safe."
-          }), (0, he.jsx)("p", {
-            children: "Chat you send, including private messages, may appear in other players\u2019 session recordings, watched only by Bloxd staff, sometimes with the help of AI tools, to fix problems in the game, and staff watching one may read the chat sent in its games from these logs (section 2.5). Chat logs are kept 30 days."
-          })]
-        }), (0, he.jsx)("p", {
-          children: "Before participating in chat rooms, players and their guardians are encouraged to review our Community Conduct."
-        }), (0, he.jsx)("h3", {
-          children: "2.3 Registered Players and Store Purchases"
-        }), (0, he.jsx)("h4", {
-          children: "2.3.1 Age Requirements and Parental Consent"
-        }), (0, he.jsxs)("p", {
-          children: ["Accounts on Bloxd.io can only be created by players aged 13 or older, or by younger players with parental consent. The same applies to store purchases, whether or not you are logged in. For those registering through Google, Google will verify the user\u2019s age and obtain parental consent if required. For more details, refer to", " ", (0, he.jsx)("a", {
-            href: "https://families.google.com/familylink/privacy/child-policy",
-            children: "Google\u2019s Child Privacy Policy"
-          }), "."]
-        }), (0, he.jsx)("h4", {
-          children: "2.3.2 Data Collection for Registered Players"
-        }), (0, he.jsx)("p", {
-          children: "When creating an account, the following data is collected to provide personalized services and enhance user experience:"
-        }), (0, he.jsxs)("table", {
-          children: [(0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Type of Information"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "What We Collect"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Why We Collect It"
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Account Info"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Username, email address"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "To create and manage user accounts."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Profile Info"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Optional profile details (e.g., avatar)"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "To personalize the user experience."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Technical Info"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "IP address, device type, browser type"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "To secure accounts and ensure the website functions correctly."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Usage Info"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Pages visited, site interactions"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "To improve the user experience and offer tailored features."
-              })
-            })]
-          })]
-        }), (0, he.jsxs)("p", {
-          children: ["Data Retention: Data related to registered players is retained for as long as the account is active, ", Me, " months after your last play session or If a user requests account deletion, the associated data will be deleted promptly, typically within 30 days after the request is processed."]
-        }), (0, he.jsx)("h4", {
-          children: "2.3.3 Data Collection for Store Purchases"
-        }), (0, he.jsx)("p", {
-          children: "When making a store purchase, whether or not you are logged in, the following data is collected by us or our payment partners listed in section 3.3 to provide a compliant checkout experience and access to your purchase:"
-        }), (0, he.jsxs)("table", {
-          children: [(0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Type of Information"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "What We Collect"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Why We Collect It"
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Account Info"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "User ID, email address"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "To attach any purchase made to your account."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Technical Info"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Transaction ID, IP address, device type, browser type"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Combat fraud and reporting."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Usage Info"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Pages visited, site interactions, purchase history"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: Le.e ? "To secure accounts, ensure the website functions correctly, and understand how players use the store so we can improve it (section 2.6)." : "To secure accounts and ensure the website functions correctly."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Usage Info"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Pages visited, site interactions"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "To improve the user experience and offer tailored features after purchase."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Payment Info"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Payment Information, Billing address "
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "To complete and validate your purchase"
-              })
-            })]
-          })]
-        }), (0, he.jsx)("p", {
-          children: "Our payment providers securely collect payment information and handle it according to the required security & law: Xsolla, our merchant of record, and Apple and Google, which process payments for purchases made in our iOS and Android apps. Payment information is not shared with or processed by bloxd."
-        }), (0, he.jsx)("p", {
-          children: "When you buy without logging in, we keep a protected, one-way form of one detail, so we can help you get back into your account and its purchases if you lose access to it: on our website, the email address your receipt went to, and in our iOS app, your Apple Account's ID for our app. In our Android app we keep nothing extra, as your phone's backup of your guest login (section 2.1) can bring your account back. We delete it when you delete your account. When you ask for a sign-in code, we use the email you type only to find your account and send the code, keeping a one-way form of it briefly to limit how many codes are sent and tried."
-        }), (0, he.jsx)("p", {
-          children: "Data Retention: Data related to purchases can be stored for up to 5 years after fulfilling the purposes for which the data were collected to combat fraud and for reporting purposes."
-        }), (0, he.jsx)("h3", {
-          children: "2.4 When You Contact Us"
-        }), (0, he.jsx)("p", {
-          children: "When you reach out to us, we collect information to help us respond to you effectively:"
-        }), (0, he.jsxs)("table", {
-          children: [(0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Type of Information"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "What We Collect"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Why We Collect It"
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Contact Info"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Your email address or phone number"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "To get back to you about your questions or concerns."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Message Content"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "What you say in your message"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "To understand and address your issue or feedback."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Technical Info"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Date, time, and details of how you contacted us"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "For security and to ensure we respond appropriately."
-              })
-            })]
-          })]
-        }), (0, he.jsx)("p", {
-          children: "Data Retention:\xa0We will retain the personal data collected from your inquiries for up to\xa0three months after your query is resolved or closed. This extended period allows us to ensure that any follow-up questions can be addressed. If the inquiry is from a child under the age of 13, any data collected will be deleted as soon as possible."
-        })]
-      })
-    }
-    var Xe = Ne(10145);
-
-    function de(ee) {
-      let {
-        allowsPersonalizedAds: Pe
-      } = ee;
-      const Ne = Pe ? ", personalized with your consent" : "";
-      return (0, he.jsxs)(he.Fragment, {
-        children: [(0, he.jsx)("h3", {
-          children: "3.3 Service Providers"
-        }), (0, he.jsx)("p", {
-          children: "We work with trusted third-party service providers to help operate the website and apps and deliver services effectively. These providers only receive the data necessary to perform their functions and are required to maintain the confidentiality and security of your information. The key service providers we work with are categorized as follows:"
-        }), (0, he.jsx)("h4", {
-          children: "Hosting and Data Storage"
-        }), (0, he.jsxs)("table", {
-          children: [(0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "AWS Cloud"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Data storage and processing"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Hosts our servers and stores backup, data securely."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Digital Ocean"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Data storage and processing"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Hosts our servers and stores data securely."
-              })
-            })]
-          }), Le.e && (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Hetzner"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Session recordings and analytics data (sections 2.5 and 2.6)"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Runs, in Finland, the tool our staff use to watch session recordings and search our analytics data. It processes and plays back session recordings, which Amazon Web Services stores, and stores the tool\u2019s own staff accounts, saved charts and their results, notes and view log."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Google Firebase"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Email, User data, app usage data, device information"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Provides backend services including database for registered users"
-              })
-            })]
-          })]
-        }), Le.e && (0, he.jsxs)(he.Fragment, {
-          children: [(0, he.jsx)("h4", {
-            children: "Staff AI Tools"
-          }), (0, he.jsxs)("table", {
-            children: [(0, he.jsxs)("tr", {
-              children: [(0, he.jsx)("td", {
-                children: (0, he.jsx)("p", {
-                  children: "Service Provider"
-                })
-              }), (0, he.jsx)("td", {
-                children: (0, he.jsx)("p", {
-                  children: "What They Collect"
-                })
-              }), (0, he.jsx)("td", {
-                children: (0, he.jsx)("p", {
-                  children: "What They Do"
-                })
-              })]
-            }), (0, he.jsxs)("tr", {
-              children: [(0, he.jsx)("td", {
-                children: (0, he.jsx)("p", {
-                  children: (0, he.jsx)("a", {
-                    href: "https://www.anthropic.com/legal/commercial-terms",
-                    children: "Anthropic"
-                  })
-                })
-              }), (0, he.jsx)("td", {
-                children: (0, he.jsx)("p", {
-                  children: "What our staff\u2019s AI tools read from session recordings (section 2.5) and shared AI Helper chats (section 2.7)"
-                })
-              }), (0, he.jsx)("td", {
-                children: (0, he.jsx)("p", {
-                  children: "Runs AI models our staff use to find and fix problems in the game and to improve the AI Helper."
-                })
-              })]
-            }), (0, he.jsxs)("tr", {
-              children: [(0, he.jsx)("td", {
-                children: (0, he.jsx)("p", {
-                  children: (0, he.jsx)("a", {
-                    href: Xe.m,
-                    children: "OpenAI"
-                  })
-                })
-              }), (0, he.jsx)("td", {
-                children: (0, he.jsx)("p", {
-                  children: "What our staff\u2019s AI tools read from session recordings (section 2.5) and shared AI Helper chats (section 2.7)"
-                })
-              }), (0, he.jsx)("td", {
-                children: (0, he.jsx)("p", {
-                  children: "Runs AI models our staff use to find and fix problems in the game and to improve the AI Helper."
-                })
-              })]
-            })]
-          })]
-        }), (0, he.jsx)("h4", {
-          children: "Website Security and Performance"
-        }), (0, he.jsxs)("table", {
-          children: [(0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: (0, he.jsx)("a", {
-                  href: "https://www.cloudflare.com/en-gb/privacypolicy/",
-                  children: "Cloudflare"
-                })
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "IP addresses, browser types, device information"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Provides\xa0website security, performance optimization, and protection against malicious attacks."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: (0, he.jsx)("a", {
-                  href: "https://policies.google.com/privacy",
-                  children: "Google reCAPTCHA"
-                })
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "IP addresses, browser types, device information"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Protection against malicious attacks."
-              })
-            })]
-          })]
-        }), (0, he.jsx)("h4", {
-          children: "Advertising Management"
-        }), (0, he.jsxs)("table", {
-          children: [(0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: (0, he.jsx)("a", {
-                  href: "https://adinplay.com/privacy-policy",
-                  children: "Adinplay"
-                })
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsxs)("p", {
-                children: ["Advertiser data, ad performance data", Ne]
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Manages and delivers in-game advertisements on our website."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: (0, he.jsx)("a", {
-                  href: "https://aditude.com/privacy",
-                  children: "Aditude"
-                })
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsxs)("p", {
-                children: ["Advertiser data, ad performance data", Ne]
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Manages and delivers in-game advertisements on our website."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: (0, he.jsx)("a", {
-                  href: "https://policies.google.com/privacy",
-                  children: "Google Ads Manager"
-                })
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsxs)("p", {
-                children: ["Advertiser data, ad performance data", Ne]
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Manages and optimizes the display of advertisements on our website."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: (0, he.jsx)("a", {
-                  href: "https://policies.google.com/privacy",
-                  children: "Google AdMob"
-                })
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsxs)("p", {
-                children: ["Device advertising identifier, IP address, app usage and ad interaction data", Ne]
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Delivers banner, interstitial, and rewarded ads within our iOS and Android mobile apps."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsxs)("p", {
-                children: ["Advertising companies bidding through Google AdMob (", (0, he.jsx)("a", {
-                  href: "https://support.google.com/admob/answer/9012903",
-                  children: "Google\u2019s list of ad partners"
-                }), ")"]
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsxs)("p", {
-                children: ["Device advertising identifier, IP address, device and app information, and ad interaction data", Ne]
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Bid in Google AdMob\u2019s auction to show ads within our mobile apps, and deliver and measure the ads they win. They use this data under their own privacy policies."
-              })
-            })]
-          })]
-        }), (0, he.jsx)("h4", {
-          children: "Analytics"
-        }), (0, he.jsxs)("table", {
-          children: [(0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: (0, he.jsx)("a", {
-                  href: "https://policies.google.com/technologies/partner-sites",
-                  children: "Google Analytics"
-                })
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Usage data, pages visited, interactions on the site"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Analyzes website usage to help us understand how the site is used and improve user experience."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: (0, he.jsx)("a", {
-                  href: "https://docs.bytebrew.io/BBSettings/privacypolicy",
-                  children: "ByteBrew"
-                })
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Usage data, device data, interactions on the site"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Analyzes website usage to help us understand how the site is used and improve user experience."
-              })
-            })]
-          })]
-        }), (0, he.jsx)("h4", {
-          children: "Content Moderation"
-        }), (0, he.jsxs)("table", {
-          children: [(0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: (0, he.jsx)("a", {
-                  href: "https://www.lassomoderation.com/privacy-policy/",
-                  children: "Lasso Moderation"
-                })
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Anonymized IP addresses, chat logs, usernames, reports, custom lobby metadata, custom game metadata, thumbnail uploads, AI Helper questions the safety check finds may be about self-harm"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Provides automated and manual moderation services to ensure chat safety and compliance with guidelines."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: (0, he.jsx)("a", {
-                  href: "https://www.purgomalum.com/",
-                  children: "PurgoMalum"
-                })
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Chat logs"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Provides profanity filtering for moderating chat messages."
-              })
-            })]
-          })]
-        }), (0, he.jsx)("h4", {
-          children: "Payment Providers"
-        }), (0, he.jsxs)("table", {
-          children: [(0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: (0, he.jsx)("a", {
-                  href: "https://xsolla.com/privacypolicy",
-                  children: "Xsolla"
-                })
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "User ID, Email Address, IP addresses, Purchase History, Purchase Request"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Act as our merchant of record, handling all our secure payment protection insurance and checkout experience to complete your purchase and handle payment support."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: (0, he.jsx)("a", {
-                  href: "https://www.apple.com/legal/privacy/",
-                  children: "Apple"
-                })
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Apple Account, payment information, purchase history"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Processes payments, refunds and payment support for purchases made in our iOS app."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: (0, he.jsx)("a", {
-                  href: "https://policies.google.com/privacy",
-                  children: "Google"
-                })
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Google Account, payment information, purchase history"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Processes payments, refunds and payment support for purchases made in our Android app."
-              })
-            })]
-          })]
-        }), (0, he.jsx)("h4", {
-          children: "Platform Integrations"
-        }), (0, he.jsxs)("table", {
-          children: [(0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Information Processed"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: (0, he.jsx)("a", {
-                  href: "http://www.google.com/policies/privacy",
-                  children: "YouTube API Services"
-                })
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Public YouTube channel identifiers submitted by creators"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Retrieves and displays publicly available YouTube content."
-              })
-            })]
-          })]
-        })]
-      })
-    }
-    const Ve = {
-        CA: {
-          name: "Canada",
-          status: "bySubdivision"
-        },
-        US: {
-          name: "the United States",
-          status: "bySubdivision"
-        },
-        AT: {
-          name: "Austria",
-          status: "off"
-        },
-        AX: {
-          name: "\xc5land",
-          status: "off"
-        },
-        BE: {
-          name: "Belgium",
-          status: "off"
-        },
-        BG: {
-          name: "Bulgaria",
-          status: "off"
-        },
-        CY: {
-          name: "Cyprus",
-          status: "off"
-        },
-        CZ: {
-          name: "Czechia",
-          status: "off"
-        },
-        DE: {
-          name: "Germany",
-          status: "off"
-        },
-        DK: {
-          name: "Denmark",
-          status: "off"
-        },
-        EE: {
-          name: "Estonia",
-          status: "off"
-        },
-        ES: {
-          name: "Spain",
-          status: "off"
-        },
-        FI: {
-          name: "Finland",
-          status: "off"
-        },
-        FR: {
-          name: "France",
-          status: "off"
-        },
-        GB: {
-          name: "the United Kingdom",
-          status: "off"
-        },
-        GF: {
-          name: "French Guiana",
-          status: "off"
-        },
-        GG: {
-          name: "Guernsey",
-          status: "off"
-        },
-        GI: {
-          name: "Gibraltar",
-          status: "off"
-        },
-        GP: {
-          name: "Guadeloupe",
-          status: "off"
-        },
-        GR: {
-          name: "Greece",
-          status: "off"
-        },
-        HR: {
-          name: "Croatia",
-          status: "off"
-        },
-        HU: {
-          name: "Hungary",
-          status: "off"
-        },
-        IE: {
-          name: "Ireland",
-          status: "off"
-        },
-        IM: {
-          name: "the Isle of Man",
-          status: "off"
-        },
-        IS: {
-          name: "Iceland",
-          status: "off"
-        },
-        IT: {
-          name: "Italy",
-          status: "off"
-        },
-        JE: {
-          name: "Jersey",
-          status: "off"
-        },
-        LI: {
-          name: "Liechtenstein",
-          status: "off"
-        },
-        LT: {
-          name: "Lithuania",
-          status: "off"
-        },
-        LU: {
-          name: "Luxembourg",
-          status: "off"
-        },
-        LV: {
-          name: "Latvia",
-          status: "off"
-        },
-        MF: {
-          name: "Saint Martin",
-          status: "off"
-        },
-        MQ: {
-          name: "Martinique",
-          status: "off"
-        },
-        MT: {
-          name: "Malta",
-          status: "off"
-        },
-        NL: {
-          name: "the Netherlands",
-          status: "off"
-        },
-        NO: {
-          name: "Norway",
-          status: "off"
-        },
-        PL: {
-          name: "Poland",
-          status: "off"
-        },
-        PT: {
-          name: "Portugal",
-          status: "off"
-        },
-        RE: {
-          name: "R\xe9union",
-          status: "off"
-        },
-        RO: {
-          name: "Romania",
-          status: "off"
-        },
-        SE: {
-          name: "Sweden",
-          status: "off"
-        },
-        SI: {
-          name: "Slovenia",
-          status: "off"
-        },
-        SK: {
-          name: "Slovakia",
-          status: "off"
-        },
-        YT: {
-          name: "Mayotte",
-          status: "off"
+    var uE = XE(41411);
+    const OE = ["boot", "core_ready", "joined"];
+    class pE {
+      constructor(EE, mE) {
+        let XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
+        this.gap = EE, this.frames = mE, this.onOver = XE, this.startMs = null, this.step = "boot", this.stepAtMs = 0, this.visibleFromMs = null, this.visibleMs = 0, this.stepVisibleMs = 0, this.hides = 0, this.frameId = null, this.over = !1, this.onFrame = () => {
+          this.frameId = null, this.open && null !== this.visibleFromMs && (this.gap.animationFrame(), this.frameId = this.frames.request(this.onFrame))
         }
-      },
-      Fe = {
-        "CA-QC": {
-          name: "Quebec",
-          status: "linked"
-        },
-        "CA-AB": {
-          name: "Alberta",
-          status: "linked"
-        },
-        "CA-BC": {
-          name: "British Columbia",
-          status: "linked"
-        },
-        "CA-MB": {
-          name: "Manitoba",
-          status: "linked"
-        },
-        "CA-NB": {
-          name: "New Brunswick",
-          status: "linked"
-        },
-        "CA-NL": {
-          name: "Newfoundland and Labrador",
-          status: "linked"
-        },
-        "CA-NS": {
-          name: "Nova Scotia",
-          status: "linked"
-        },
-        "CA-NT": {
-          name: "the Northwest Territories",
-          status: "linked"
-        },
-        "CA-NU": {
-          name: "Nunavut",
-          status: "linked"
-        },
-        "CA-ON": {
-          name: "Ontario",
-          status: "linked"
-        },
-        "CA-PE": {
-          name: "Prince Edward Island",
-          status: "linked"
-        },
-        "CA-SK": {
-          name: "Saskatchewan",
-          status: "linked"
-        },
-        "CA-YT": {
-          name: "Yukon",
-          status: "linked"
-        },
-        "US-AK": {
-          name: "Alaska",
-          status: "linked"
-        },
-        "US-AL": {
-          name: "Alabama",
-          status: "linked"
-        },
-        "US-AR": {
-          name: "Arkansas",
-          status: "linked"
-        },
-        "US-AZ": {
-          name: "Arizona",
-          status: "linked"
-        },
-        "US-CA": {
-          name: "California",
-          status: "linked"
-        },
-        "US-CO": {
-          name: "Colorado",
-          status: "linked"
-        },
-        "US-CT": {
-          name: "Connecticut",
-          status: "linked"
-        },
-        "US-DC": {
-          name: "the District of Columbia (Washington, DC)",
-          status: "linked"
-        },
-        "US-DE": {
-          name: "Delaware",
-          status: "linked"
-        },
-        "US-FL": {
-          name: "Florida",
-          status: "linked"
-        },
-        "US-GA": {
-          name: "Georgia",
-          status: "linked"
-        },
-        "US-HI": {
-          name: "Hawaii",
-          status: "linked"
-        },
-        "US-IA": {
-          name: "Iowa",
-          status: "linked"
-        },
-        "US-ID": {
-          name: "Idaho",
-          status: "linked"
-        },
-        "US-IL": {
-          name: "Illinois",
-          status: "linked"
-        },
-        "US-IN": {
-          name: "Indiana",
-          status: "linked"
-        },
-        "US-KS": {
-          name: "Kansas",
-          status: "linked"
-        },
-        "US-KY": {
-          name: "Kentucky",
-          status: "linked"
-        },
-        "US-LA": {
-          name: "Louisiana",
-          status: "linked"
-        },
-        "US-MA": {
-          name: "Massachusetts",
-          status: "linked"
-        },
-        "US-MD": {
-          name: "Maryland",
-          status: "linked"
-        },
-        "US-ME": {
-          name: "Maine",
-          status: "linked"
-        },
-        "US-MI": {
-          name: "Michigan",
-          status: "linked"
-        },
-        "US-MN": {
-          name: "Minnesota",
-          status: "linked"
-        },
-        "US-MO": {
-          name: "Missouri",
-          status: "linked"
-        },
-        "US-MS": {
-          name: "Mississippi",
-          status: "linked"
-        },
-        "US-MT": {
-          name: "Montana",
-          status: "linked"
-        },
-        "US-NC": {
-          name: "North Carolina",
-          status: "linked"
-        },
-        "US-ND": {
-          name: "North Dakota",
-          status: "linked"
-        },
-        "US-NE": {
-          name: "Nebraska",
-          status: "linked"
-        },
-        "US-NH": {
-          name: "New Hampshire",
-          status: "linked"
-        },
-        "US-NJ": {
-          name: "New Jersey",
-          status: "linked"
-        },
-        "US-NM": {
-          name: "New Mexico",
-          status: "linked"
-        },
-        "US-NV": {
-          name: "Nevada",
-          status: "linked"
-        },
-        "US-NY": {
-          name: "New York",
-          status: "linked"
-        },
-        "US-OH": {
-          name: "Ohio",
-          status: "linked"
-        },
-        "US-OK": {
-          name: "Oklahoma",
-          status: "linked"
-        },
-        "US-OR": {
-          name: "Oregon",
-          status: "linked"
-        },
-        "US-PA": {
-          name: "Pennsylvania",
-          status: "linked"
-        },
-        "US-RI": {
-          name: "Rhode Island",
-          status: "linked"
-        },
-        "US-SC": {
-          name: "South Carolina",
-          status: "off"
-        },
-        "US-SD": {
-          name: "South Dakota",
-          status: "linked"
-        },
-        "US-TN": {
-          name: "Tennessee",
-          status: "linked"
-        },
-        "US-TX": {
-          name: "Texas",
-          status: "linked"
-        },
-        "US-UT": {
-          name: "Utah",
-          status: "linked"
-        },
-        "US-VA": {
-          name: "Virginia",
-          status: "linked"
-        },
-        "US-VT": {
-          name: "Vermont",
-          status: "linked"
-        },
-        "US-WA": {
-          name: "Washington",
-          status: "linked"
-        },
-        "US-WI": {
-          name: "Wisconsin",
-          status: "linked"
-        },
-        "US-WV": {
-          name: "West Virginia",
-          status: "linked"
-        },
-        "US-WY": {
-          name: "Wyoming",
-          status: "linked"
-        }
+      }
+      get open() {
+        return null !== this.startMs && !this.over
+      }
+      start(EE, mE) {
+        let XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "boot";
+        return null === this.startMs && !this.over && (this.startMs = EE, this.step = XE, this.stepAtMs = EE, mE || this.show(EE), !0)
+      }
+      reach(EE, mE) {
+        !this.open || OE.indexOf(EE) <= OE.indexOf(this.step) || (this.step = EE, this.stepAtMs = mE, this.stepVisibleMs = 0, null !== this.visibleFromMs && (this.visibleMs += Math.max(mE - this.visibleFromMs, 0), this.visibleFromMs = mE, this.gap.restart(mE)))
+      }
+      pageShown(EE) {
+        this.open && null === this.visibleFromMs && this.show(EE)
+      }
+      done() {
+        this.over || (this.over = !0, this.stopFrames(), this.gap.stop(), this.onOver())
+      }
+      end(EE, mE) {
+        var XE, uE, OE, pE;
+        const lE = this.startMs;
+        if (null === lE || this.over) return null;
+        const UE = null === this.visibleFromMs ? 0 : Math.max(mE - this.visibleFromMs, 0);
+        if (this.visibleMs + UE < 2e3) return "hidden" !== EE ? this.done() : null !== this.visibleFromMs && (this.hide(mE), this.hides++), null;
+        const DE = null === this.visibleFromMs ? null : this.gap.seen(mE),
+          qE = {
+            end: EE,
+            step: this.step,
+            stepVisibleMs: this.stepVisibleMs + UE,
+            visibleMs: this.visibleMs + UE,
+            waitedMs: Math.max(mE - lE, 0),
+            stepWaitedMs: Math.max(mE - this.stepAtMs, 0),
+            hides: this.hides,
+            page: null === DE ? "" : this.gap.words(!1, mE),
+            seenMs: null !== (XE = null === DE || void 0 === DE ? void 0 : DE.spanMs) && void 0 !== XE ? XE : 0,
+            rafs: null !== (uE = null === DE || void 0 === DE ? void 0 : DE.rafs) && void 0 !== uE ? uE : 0,
+            timers: null !== (OE = null === DE || void 0 === DE ? void 0 : DE.timers) && void 0 !== OE ? OE : 0,
+            timerGapMs: null !== (pE = null === DE || void 0 === DE ? void 0 : DE.longestGapMs) && void 0 !== pE ? pE : 0
+          };
+        return this.done(), qE
+      }
+      show(EE) {
+        this.visibleFromMs = EE, this.gap.restart(EE), this.frameId ??= this.frames.request(this.onFrame)
+      }
+      hide(EE) {
+        if (null === this.visibleFromMs) return;
+        const mE = Math.max(EE - this.visibleFromMs, 0);
+        this.visibleMs += mE, this.stepVisibleMs += mE, this.visibleFromMs = null, this.stopFrames(), this.gap.pause()
+      }
+      stopFrames() {
+        null !== this.frameId && (this.frames.cancel(this.frameId), this.frameId = null)
+      }
+    }
+
+    function lE(EE, mE) {
+      const XE = [
+        ["", `boot unshown, ${EE.step}, ended ${EE.end}`], ...mE.matchmaking ? [
+          [", ", "matchmaking"]
+        ] : [], ...mE.pack ? [
+          [", ", "pack"]
+        ] : [], ..."none" === mE.videoAd ? [] : [
+          [", ", `ad:${mE.videoAd}`]
+        ],
+        [", ", `step visible ${(0,uE.j)(EE.stepVisibleMs)}`],
+        [", ", `visible ${(0,uE.j)(EE.visibleMs)}`], ...EE.page.split(" ").filter((EE => "" !== EE)).map(((EE, mE) => [0 === mE ? ", " : " ", EE])), [", ", `waited ${(0,uE.j)(EE.waitedMs)}`], ...EE.hides > 0 ? [
+          [", ", "hid"]
+        ] : []
+      ];
+      return (0, uE.g)(XE)
+    }
+  },
+  41436: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => lE,
+      d: () => qE,
+      h: () => UE,
+      i: () => pE
+    });
+    var uE = XE(939),
+      OE = XE(3431);
+
+    function pE(EE) {
+      const mE = EE.endsWith(uE.k);
+      return {
+        text: (mE ? EE.slice(0, -uE.k.length) : EE) || null,
+        dropsCache: mE
+      }
+    }
+    const lE = "Either your internet isn't working or this is a bug.";
+
+    function UE(EE, mE) {
+      const XE = qE(EE);
+      return null !== XE.name && "" === uE.e[XE.name].text && null !== mE ? mE : XE.reason
+    }
+    const DE = "You were removed from the game.";
+
+    function qE(EE) {
+      var mE;
+      let XE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const pE = null !== (mE = Object.keys(uE.e).find((mE => uE.e[mE].code === EE))) && void 0 !== mE ? mE : null;
+      if (null === pE) return {
+        code: EE,
+        name: pE,
+        reason: null !== XE && void 0 !== XE ? XE : `${lE}\nCode: ${EE}`,
+        canReconnect: !1,
+        automaticallyReconnect: !1,
+        requiresRefresh: !1
       };
-    new Set;
-
-    function Se(ee, Pe) {
-      return ee.replace(/^the /, "").localeCompare(Pe.replace(/^the /, ""))
+      const {
+        text: UE,
+        canReconnect: qE = !1
+      } = uE.e[pE], CE = EE === uE.e.outdatedVersion.code || EE === uE.e.loadRecaptchaError.code;
+      return {
+        code: EE,
+        name: pE,
+        reason: "" !== UE ? UE : null !== XE && void 0 !== XE ? XE : EE === uE.e.gameOrPluginKick.code ? DE : `Code: ${EE}`,
+        canReconnect: qE,
+        automaticallyReconnect: (0, OE.t)(EE),
+        requiresRefresh: CE
+      }
     }
-    const Ze = new Intl.ListFormat("en-GB", {
-      type: "conjunction"
+  },
+  41392: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => uE,
+      d: () => CE,
+      h: () => lE,
+      i: () => OE,
+      l: () => UE,
+      m: () => qE
     });
+    class uE extends Error {
+      constructor() {
+        super(...arguments), this.name = "CoreCorruption"
+      }
+    }
 
-    function je() {
+    function OE(EE) {
+      return EE instanceof RangeError && /call stack/i.test(EE.message) || EE instanceof Error && "InternalError" === EE.name && /recursion/i.test(EE.message)
+    }
+    const pE = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+
+    function lE(EE) {
+      var mE;
+      return EE instanceof WebAssembly.RuntimeError || EE instanceof uE || OE(EE) && pE.test(null !== (mE = EE.stack) && void 0 !== mE ? mE : "")
+    }
+
+    function UE(EE, mE) {
+      if (lE(EE)) throw EE;
+      console.error(mE, EE)
+    }
+
+    function DE(EE, mE, XE, OE, pE) {
+      if (mE % OE !== 0 || mE + XE > EE.byteLength) throw new uE(`${pE}: ${XE} bytes at ${mE}, ${OE}-aligned, outside ${EE.byteLength} bytes of memory`)
+    }
+
+    function qE(EE, mE, XE, uE, OE) {
+      return 0 === XE ? null : (DE(mE, XE, uE * EE.BYTES_PER_ELEMENT, EE.BYTES_PER_ELEMENT, OE), new EE(mE, XE, uE))
+    }
+
+    function CE(EE, mE, XE, uE, OE) {
+      return 0 === mE ? null : (DE(EE, mE, XE, uE, OE), new DataView(EE, mE, XE))
+    }
+  },
+  41495: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => uE
+    });
+    const uE = {
+      destroy_stage_0: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAK0lEQVQYlWP8//8/IwMewIRPknQFjIyM/wmaYGdn9w9FE7IjYSagiFHsCwCM7A/Ccc+NjAAAAABJRU5ErkJggg==",
+      destroy_stage_1: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAQklEQVQYlYWPMQ4AIAgDOeO7+v9XWScMOGinpjmgYJt4aKQB/ASqKtwASeuGZxrbAEhyRJxe1JJ1debtRIZt6PfmBqYNG36KBWHbAAAAAElFTkSuQmCC",
+      destroy_stage_2: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAARUlEQVQYlYWPwQnAMAwDdaVr2ftPVfWVIBJC9DI6LMvYRpIAjzn1rMaq9wQAbwnd/SWUJNkmb1eVkx07zPK5PaLTu37xA3+wH3UI6vmHAAAAAElFTkSuQmCC",
+      destroy_stage_3: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAASUlEQVQYlW2PwQ3AMAjEfFXXYv+x3A+pSNqT+IBPMlEDkEQ6awdwMaJGzYTfVJUL4GydUFW5AbM5j2o+DrMEcE+g5dKzf/FrDjw47TfQdOS/BAAAAABJRU5ErkJggg==",
+      destroy_stage_4: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAATklEQVQYlYWPsRHDQAzDQF/W4u8/lZEmn5PtwuwkETwqagCSyE97B3AwpEbNNH8A1lpn2wvwN824tqpp6yN2G+dRzaPDhLgPm56peXvzC7EqSTSAXQcxAAAAAElFTkSuQmCC",
+      destroy_stage_5: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAATElEQVQYlW2PwREAMQgCIX1p/1Xd3idmNBN/iotowJJkG+2q2WkARwRD2LUkKTO/m44I7mWVyxDrxIsEvCqg7ZOhAyNx0d3Vrzc7+AM+lEvjLYgPSwAAAABJRU5ErkJggg==",
+      destroy_stage_6: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAT0lEQVQYlW2PyQ2AQAwDx9tXtv+qGD4ERQt+RY7lI2oAksiD5gBWH1WlGjUtTuIC2HtfHHi5qvJ0mRxt27nzqWZ1VhJnuU/Js8u77m/mFNyVEDqzHRw/iwAAAABJRU5ErkJggg==",
+      destroy_stage_7: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAJklEQVQYlWNgQAK2trb/GXABXJIsuCThYsiSMDZBq7AqoEw3Pp0AAAYX+aJ4oVQAAAAASUVORK5CYII=",
+      destroy_stage_8: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAUUlEQVQYlV2PwQ3AMAwCoepazvDJXr1+apWEl40BYQHWh6pCAcACDLiq6DlFtySNMZ4kt6RcOiW5LdI2eZxzXmpBurPLVqjda60/Ob84uwB+AVXlTrnZ3+XVAAAAAElFTkSuQmCC",
+      destroy_stage_9: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAUElEQVQYlW2OyQ3AMAgEhyhtQfF2X9m8IKvIvBDMHkgKSQGQmcJGUtBAZsr3hm6Aqnr4zUBOt4vfJh8gIuTPtdZFK1ztXUbtcXvvz/nU3F1eyBpW2eqlL9QAAAAASUVORK5CYII="
+    }
+  },
+  41362: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => ME,
+      d: () => eE,
+      e: () => cE,
+      g: () => IE
+    });
+    const uE = 2e3,
+      OE = "unavailable";
+    let pE = () => Promise.resolve().then((() => XE(2440))),
+      lE = null,
+      UE = null,
+      DE = qE();
+
+    function qE() {
+      let EE = () => {};
+      return {
+        promise: new Promise((mE => {
+          EE = () => {
+            mE(null)
+          }
+        })),
+        resolve: EE
+      }
+    }
+
+    function CE() {
+      if (null === lE) {
+        const EE = pE();
+        lE = EE, EE.then((mE => {
+          lE === EE && (UE = mE)
+        }), (() => {
+          lE === EE && (lE = null)
+        }))
+      }
+      return lE
+    }
+
+    function IE() {
+      CE().catch((() => {}))
+    }
+
+    function cE() {
+      DE.resolve()
+    }
+
+    function LE(EE, mE, XE, uE) {
+      if (null === EE) return {
+        errorKind: mE,
+        fingerprint: OE,
+        dedupe: `${mE}|${uE}`
+      };
       const {
-        countries: ee,
-        subdivisions: Pe
-      } = function(ee) {
-        const Pe = [],
-          Ne = [];
-        for (const [Me, qe] of Object.entries(Ve))
-          if ("bySubdivision" === qe.status) {
-            const Pe = Object.entries(Fe).filter((Pe => {
-              let [Ne, qe] = Pe;
-              return Ne.startsWith(`${Me}-`) && ee(qe)
-            })).map((ee => {
-              let [, Pe] = ee;
-              return Pe.name
-            }));
-            Pe.length > 0 && Ne.push({
-              country: qe.name,
-              names: Pe.sort(Se)
-            })
-          } else ee({
-            ...qe,
-            status: qe.status
-          }) && Pe.push(qe.name);
-        return {
-          countries: Pe.sort(Se),
-          subdivisions: Ne.sort(((ee, Pe) => Se(ee.country, Pe.country)))
-        }
-      }((ee => {
-        let {
-          status: Pe
-        } = ee;
-        return "off" === Pe
+        fingerprint: pE
+      } = EE.clientErrorKey(mE, XE, uE);
+      return {
+        errorKind: mE,
+        fingerprint: pE,
+        dedupe: pE
+      }
+    }
+
+    function ME(EE, mE, XE, uE) {
+      return null === UE ? uE ? (IE(), LE(null, EE, mE, XE)) : null : LE(UE, EE, mE, XE)
+    }
+    async function eE(EE, mE, XE) {
+      let OE;
+      const pE = new Promise((EE => {
+        OE = setTimeout((() => {
+          EE(null)
+        }), uE)
       }));
-      return (0, he.jsxs)("ul", {
-        children: [(0, he.jsxs)("li", {
-          children: ["Countries and territories: ", Ze.format(ee), "."]
-        }), Pe.map((ee => {
-          let {
-            country: Pe,
-            names: Ne
-          } = ee;
-          return (0, he.jsxs)("li", {
-            children: ["In ", Pe, ": ", Ze.format(Ne), "."]
-          }, Pe)
-        }))]
-      })
+      try {
+        return LE(await Promise.race([CE(), pE, DE.promise]), EE, mE, XE)
+      } catch {
+        return LE(null, EE, mE, XE)
+      } finally {
+        clearTimeout(OE)
+      }
     }
+  },
+  41354: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      BUILT_IN_ANIMATIONS_SITE: () => um,
+      CAMERA_DIRECTOR_SITE: () => qm,
+      CORE_ERRORS_SITE: () => YE,
+      EVENT_OVERFLOW_SITE: () => Xm,
+      FIRST_VIEW_SITE: () => lm,
+      GraphicsLostError: () => LX,
+      HIDDEN_KILL_RETRY_WORDS: () => Cu,
+      HIDDEN_RESTORE_FALLBACK_WORDS: () => qu,
+      JOIN_SITE: () => rE,
+      LEAVE_SITE: () => ZE,
+      MAIN_THREAD_SITE: () => Um,
+      MODEL_FEED_SITE: () => dE,
+      MODEL_POOL_SITE: () => aE,
+      NON_FATAL_LOKI_REPORTS_PER_PAGE: () => Lm,
+      NON_FATAL_REPORTS_PER_SESSION: () => Km,
+      PIXEL_N_CHANGE_MEASUREMENT: () => tX,
+      PREVIEW_ANIMATIONS_SITE: () => mm,
+      QUALITY_STEPS_SITE: () => Cm,
+      RENDER_RELOAD_SITE: () => Em,
+      REQUEST_DEVICE_SITE: () => Dm,
+      TEXTURE_NAMES_SITE: () => tE,
+      TEXTURE_PACK_FEED_SITE: () => Om,
+      TEXTURE_PACK_SWAP_SITE: () => pm,
+      TurnstilePageError: () => jX,
+      WASM_LOAD_SITE: () => kE,
+      countRenderLost: () => Mu,
+      crashError: () => wm,
+      crashReportsSettled: () => tm,
+      deviceLossFields: () => lX,
+      deviceLossWords: () => Du,
+      flushCrashReports: () => dm,
+      joinFailureCode: () => zX,
+      loadRecoveryCode: () => oX,
+      lokiTransport: () => Am,
+      modelFailureCode: () => fX,
+      readTrap: () => qX,
+      renderLoss: () => Lu,
+      renderReloadMessage: () => Iu,
+      reportBootUnshown: () => dX,
+      reportCameraDirectorFault: () => uu,
+      reportCoreErrors: () => XX,
+      reportCrash: () => Gm,
+      reportDataLoadFailure: () => Tu,
+      reportDisconnect: () => RX,
+      reportDroppedRequiredLimits: () => TX,
+      reportEventOverflow: () => wX,
+      reportFirstViewNoTerrain: () => rX,
+      reportFirstViewUnshown: () => ZX,
+      reportGlOpenReload: () => yX,
+      reportLightFault: () => nX,
+      reportLoadRecovery: () => JX,
+      reportLoadReload: () => HX,
+      reportMainStall: () => aX,
+      reportMemoryShed: () => YX,
+      reportModelFailure: () => KX,
+      reportModelPoolFailure: () => gX,
+      reportModelsModuleRetry: () => WX,
+      reportNoBackendRetry: () => AX,
+      reportPageJoinFailure: () => SX,
+      reportPixelNChange: () => Eu,
+      reportReconnectGaveUp: () => BX,
+      reportRenderRecovery: () => km,
+      reportRenderReload: () => Pu,
+      reportReplayFault: () => Xu,
+      reportStaleBuildReload: () => bu,
+      reportStoppedCore: () => IX,
+      reportTerrainTextureFailure: () => ou,
+      reportTexturePackFeedLoadFailure: () => NX,
+      reportTexturePackKeptOut: () => FX,
+      reportUnstreamedCoreLoad: () => hX,
+      reportUnusedSeat: () => sX,
+      reportWorkerLost: () => GX,
+      reportWorkerStartTimeout: () => mu,
+      reportWorldgenGaveUp: () => VX,
+      reportWorldgenLoadFailure: () => xX,
+      reportWorldgenWorkerLost: () => vX,
+      resetCrashReports: () => EX,
+      setCrashAdPreload: () => zm,
+      setCrashBackend: () => jm,
+      setCrashCoreRecycles: () => Qm,
+      setCrashScreen: () => ym,
+      setCrashTransport: () => Jm,
+      showCrash: () => CX,
+      showJoinFailure: () => QX,
+      showUnsupported: () => MX,
+      unknownSkyWords: () => mX,
+      unsupportedCrashScreen: () => eX,
+      warmCrashCounts: () => Vm
+    });
+    var uE = XE(769),
+      OE = XE(146),
+      pE = XE(930),
+      lE = XE(1817),
+      UE = XE(1661),
+      DE = XE(1663),
+      qE = XE(2458),
+      CE = XE(981),
+      IE = XE(6976),
+      cE = XE(2451),
+      LE = XE(6720),
+      ME = XE(41362),
+      eE = XE(7843),
+      AE = XE(41371),
+      PE = XE(38527),
+      oE = XE(3431),
+      JE = XE(38522),
+      TE = XE(6894),
+      yE = XE(848),
+      bE = XE(817),
+      HE = XE(3436),
+      hE = XE(9602),
+      jE = XE(1168),
+      zE = XE(41383),
+      QE = XE(41411),
+      SE = XE(41424),
+      iE = XE(41428),
+      sE = XE(41430),
+      RE = XE(41432),
+      BE = XE(41340),
+      fE = XE(3369),
+      KE = XE(3375),
+      gE = XE(41459),
+      WE = XE(41416),
+      xE = XE(41487),
+      NE = XE(41500),
+      FE = XE(6297),
+      wE = XE(41509),
+      GE = XE(41281),
+      vE = XE(41095),
+      nE = XE(41515);
+    const VE = "[bloxd-wasm-client]",
+      YE = "coreErrors",
+      kE = "wasmLoad",
+      rE = "join",
+      ZE = "leave",
+      dE = "modelFeed",
+      aE = "modelWorkerPool",
+      tE = "textureNames",
+      Em = "renderReload",
+      mm = "previewAnimations",
+      Xm = "eventOverflow",
+      um = "builtInAnimations",
+      Om = "texturePackFeed",
+      pm = "texturePackSwap",
+      lm = "firstView",
+      Um = "mainThread",
+      Dm = "requestDevice",
+      qm = "cameraDirector",
+      Cm = "qualitySteps",
+      Im = 300,
+      cm = 64,
+      Lm = 8;
+    let Mm = 0;
+    const em = new Set,
+      Am = (EE, mE) => {
+        const XE = Sm[EE.kind],
+          uE = {
+            backend: bm,
+            adPreload: Hm,
+            coreRecycles: hm
+          };
+        if (null === XE) return void Pm(EE, mE, uE, null);
+        const OE = (0, ME.b)(XE, EE.message, EE.code, EE.fatal);
+        null === OE ? Zm("Loki", (async () => {
+          Pm(EE, mE, uE, await (0, ME.d)(XE, EE.message, EE.code))
+        })) : Pm(EE, mE, uE, OE)
+      };
 
-    function Ke() {
-      return (0, he.jsxs)(he.Fragment, {
-        children: [(0, he.jsx)("h3", {
-          id: "session-recordings",
-          children: "2.5 Session Recordings"
-        }), (0, he.jsx)("p", {
-          children: "To fix problems in the game, we pick some players at random when they join Bloxd, players of any age and guests too, and record every visit they make for the next 90 days, once they have agreed to Bloxd\u2019s privacy popup. We record on bloxd.io in a web browser and in our Android and iOS apps, never in our desktop apps or on other websites and platforms that host Bloxd, such as Discord or CrazyGames."
-        }), (0, he.jsx)("p", {
-          children: "What we record: your screen in the game and on Bloxd\u2019s pages as you see them, including chat, usernames, other players\u2019 characters and builds; where you move, click, tap and scroll, and which keys and buttons you press; which pages, games and menus you open and what happens in them, such as dying, changing a setting or starting a purchase; how smoothly the game runs (frame rate, loading times, connection and error messages), the kind of device and browser you use, your country, and when the recording was made. Text you type into fields is recorded, such as your name, a friend\u2019s name or a search, except passwords, one-time codes, card details, API keys, account recovery\u2019s email and code, and chat you haven\u2019t sent yet (quick chat lines you write included), which are hidden. Everything else on screen is recorded, including the Code Editor and the World Code you write in it, the AI Helper\u2019s answers, signs, name tags, party codes, lobby names, and text a page shows back as you type, such as search hints and previews. We never record sound, your camera or microphone, payment pages or adverts. Chat you send, including private messages, can appear in other players\u2019 recordings, and staff may also read the chat sent in a recorded game from the chat logs we keep for moderation (section 2.2)."
-        }), (0, he.jsx)("p", {
-          children: "Each recording is linked to your player ID: your account\u2019s when you are logged in, else your guest ID, so our staff can watch a picked player\u2019s recordings together. It also keeps scrambled codes made from your internet (IP) address, never the address itself."
-        }), (0, he.jsx)("p", {
-          children: "Why: to fix problems in the game, which is in our legitimate interest. Recording the same player for 90 days shows us bugs that only appear over time, such as lost progress, and whether our fixes work. Only Bloxd staff can watch recordings, sometimes with the help of AI tools (below), and we never use one to make decisions about anyone, such as bans. If a recording shows a bug, our staff may look at your other recordings, and may keep recording every game you play for up to 14 days to find and fix it. We use your player ID in recordings only to keep Bloxd working: to find, fix and check bugs. We never use it to contact you, to show you adverts or for anything else."
-        }), (0, he.jsx)("p", {
-          children: "AI tools: our staff may use AI tools to view and analyse recordings, only to find and fix problems in the game, never to make decisions about individual players or to show adverts. A tool reads what it needs for the task staff give it, such as pictures or short video clips of the screen, the text on it, what was clicked or pressed and details of the recording, such as the device, country and player ID. These tools run on AI models from Anthropic and OpenAI, companies in the United States, and our staff use them only under these companies\u2019 business terms, which bar them from training their AI on what the tools read. Anthropic and OpenAI keep that data only for a limited time, as those terms set, to provide the service and check for misuse. Copies made while staff use AI tools might be kept for a limited time in those tools and by the AI provider, and might not be removed by a deletion request."
-        }), (0, he.jsx)("p", {
-          children: "Where we never record: we only record when your IP address shows which country you\u2019re in and your device\u2019s time zone is in the same country, never when your IP address belongs to a VPN, proxy or hosting service, and never in these places:"
-        }), (0, he.jsx)(je, {}), (0, he.jsx)("p", {
-          children: "Shared networks: so our staff can tell which recordings may come from a network that many people use at the same times, such as one a group or large organisation provides, we note details of the internet connection of every visit to Bloxd, on any website or app, that the IP address and time zone checks above place where we record, whether or not the visit is recorded. We keep them with the visit\u2019s other details (section 2.1): a scrambled code made from your IP address, another made from the group of nearby addresses it belongs to (never the addresses themselves), the number of the company that runs your network (your network operator), and whether that company is one we list as providing networks to groups. From these we work out, for each group of addresses, how many devices use it at once, what kinds of device and at what times of day, and tag recordings made from it with how likely it is to be a group\u2019s network. We never use this to choose who is recorded, to find out who you are or to show you adverts. Why: to understand recordings and fix problems in the game, which is in our legitimate interest. How long: we delete these details 90 days after each visit, and work out the figures for each group of addresses again every night from the last 28 days."
-        }), (0, he.jsx)("p", {
-          children: "Where they\u2019re kept: recordings are stored with Amazon Web Services, and their events in our analytics database at DigitalOcean, both in the United States. Our staff tool at Hetzner in Finland processes them and lets staff watch them (section 2.6). Section 6 explains how we protect data stored in other countries."
-        }), (0, he.jsx)("p", {
-          children: "How long: we delete each recording 90 days after it is made. If our staff keep a recording to fix a bug, for example one that may come back in next year\u2019s Halloween or Christmas event, we keep that copy until the bug is fixed, and never more than a year after it was made. Chat logs, which staff may see beside a recording, are kept 30 days."
-        }), (0, he.jsxs)("p", {
-          children: ["Your right to object: you can object to being recorded at any time, without giving a reason, whether you are logged in or a guest. Email", " ", (0, he.jsx)("a", {
-            href: "mailto:privacy@bloxd.io",
-            children: "privacy@bloxd.io"
-          }), " with your username (guests have one too), and from your next visit we never record you under your player ID."]
-        }), (0, he.jsxs)("p", {
-          children: ["Your rights: to have recordings of your play deleted, email us at ", (0, he.jsx)("a", {
-            href: "mailto:privacy@bloxd.io",
-            children: "privacy@bloxd.io"
-          }), " with your username. To get a copy, email us from the email address linked to your account, or we\u2019ll ask you to show the account is yours another way; parents first show they are the child\u2019s parent (section 8.2). We can\u2019t confirm who a guest is, so we can\u2019t send guests copies, but we will stop recording them and delete their recordings. We reply within 30 days (section 8)."]
-        })]
-      })
-    }
-
-    function ze() {
-      return (0, he.jsxs)(he.Fragment, {
-        children: [(0, he.jsx)("h3", {
-          children: "2.6 Our Staff Analytics Tool"
-        }), (0, he.jsx)("p", {
-          children: "Bloxd staff use a tool we run ourselves, PostHog, on servers at Hetzner in Finland, to watch session recordings (section 2.5), which Amazon Web Services stores in the United States, and to search our analytics data. Through it, staff can see how players use Bloxd, store purchases (what was bought, when and for how much, but never card or bank details), and AI Helper questions and answers that players chose to share with us, which we keep for 30 days."
-        }), (0, he.jsx)("p", {
-          children: "Only Bloxd staff can use it; section 2.5 says when they use AI tools to look at recordings. We use each kind of data only for the reasons this policy gives for collecting it: for example, shared AI Helper conversations only to improve the AI Helper. Besides parts of session recordings, the tool keeps staff accounts, saved charts and their results, notes and a log of what staff viewed, for the times in section 7."
-        })]
-      })
-    }
-    const We = "Manage Privacy Choices",
-      ke = "the privacy settings button (a shield icon) in the bottom-right corner of our website";
-
-    function De() {
-      return (0, he.jsxs)(he.Fragment, {
-        children: [(0, he.jsx)("h2", {
-          children: "8. Your Rights"
-        }), (0, he.jsx)("h3", {
-          children: "8.1 Your Choices and Control"
-        }), (0, he.jsx)("p", {
-          children: "As a user of Bloxd.io, you have the right to:"
-        }), (0, he.jsxs)("ul", {
-          children: [(0, he.jsx)("li", {
-            children: "Access Your Data: Request a copy of the personal information we hold about you."
-          }), (0, he.jsx)("li", {
-            children: "Correct Your Data: Ask us to correct any inaccurate or incomplete information."
-          }), (0, he.jsx)("li", {
-            children: "Delete Your Data: Request the deletion of your personal information when it is no longer needed."
-          }), (0, he.jsx)("li", {
-            children: "Limit Data Collection: Request that we limit the collection or use of your data."
-          }), (0, he.jsx)("li", {
-            children: "Object to Data Processing: Object to certain types of data processing, such as for marketing purposes."
-          }), (0, he.jsxs)("li", {
-            children: ["Withdraw Consent: Where we rely on your consent, withdraw it at any time, as described in section 3.2, or for the AI Helper in section", Le.e ? " 2.7" : " 2.5", "."]
-          }), Le.e && (0, he.jsx)("li", {
-            children: "Session Recordings: you can object to being recorded, or ask to see or delete recordings of your play (section 2.5)."
-          })]
-        }), (0, he.jsx)("h3", {
-          children: "8.2 Parental Choices and Control "
-        }), (0, he.jsx)("p", {
-          children: "As a verified parent or guardian of a child using Bloxd.io, you have the right to:"
-        }), (0, he.jsxs)("ul", {
-          children: [(0, he.jsx)("li", {
-            children: "Access Your Child\u2019s Data: Request a copy of the personal information we\u2019ve collected about your child, including details like username, email address, and chat logs."
-          }), (0, he.jsx)("li", {
-            children: "Correct Your Child\u2019s Data: Ask us to correct any inaccurate or incomplete information about your child."
-          }), (0, he.jsx)("li", {
-            children: "Delete Your Child\u2019s Data: Request the deletion of your child\u2019s account and all associated data. Once verified, we will delete this data promptly, typically within 30 days. This will also remove any saved progress in the game."
-          }), (0, he.jsx)("li", {
-            children: "Limit Data Collection for Your Child: Request that we limit the collection or use of certain types of data, such as usage information, from your child."
-          })]
-        }), Le.e && (0, he.jsx)("p", {
-          children: "For session recordings, you can also object to your child being recorded, or ask to see or delete recordings of their play; section 2.5 says which copies a deletion request might not remove."
-        }), (0, he.jsx)("h3", {
-          children: "8.3 How to Exercise Your Rights"
-        }), (0, he.jsx)("p", {
-          children: "To exercise any of these rights, contact us using the information provided below. We may require proof of identity before proceeding with your request. Responses will typically be provided within 30 days."
-        }), (0, he.jsx)("h3", {
-          children: "8.4 Your California Privacy Rights"
-        }), (0, he.jsx)("p", {
-          children: "If you are a California resident, the California Consumer Privacy Act, as amended by the California Privacy Rights Act (together, the \u201cCCPA\u201d), gives you the rights below. This section supplements the rest of this Privacy Policy."
-        }), (0, he.jsx)("p", {
-          children: "Personal Information We Collect: In the past 12 months we have collected the following categories of personal information, from you, from your device, and from the service providers listed in section 3.3, for the purposes described in sections 2 and 3:"
-        }), (0, he.jsxs)("ul", {
-          children: [(0, he.jsx)("li", {
-            children: "Identifiers, such as your username, email address, user ID, IP address and device advertising identifiers."
-          }), (0, he.jsx)("li", {
-            children: "Internet or other electronic network activity information, such as pages visited, interactions with our website and ad interactions."
-          }), (0, he.jsx)("li", {
-            children: "Commercial information, such as your purchase history."
-          })]
-        }), (0, he.jsx)("p", {
-          children: "Sale and Sharing of Personal Information: Our advertising partners listed in section 3.3 may collect identifiers and internet or other electronic network activity information through cookies and similar technologies on our website, and through device advertising identifiers in our mobile apps, to deliver and measure ads. This may be considered a \u201csale\u201d or \u201csharing\u201d of personal information under the CCPA."
-        }), (0, he.jsx)("p", {
-          children: "Under the CCPA, you have the right to:"
-        }), (0, he.jsxs)("ul", {
-          children: [(0, he.jsx)("li", {
-            children: "Know: Request the categories and specific pieces of personal information we have collected about you, and how we use and disclose it."
-          }), (0, he.jsx)("li", {
-            children: "Delete: Request the deletion of personal information we have collected from you."
-          }), (0, he.jsx)("li", {
-            children: "Correct: Ask us to correct inaccurate personal information we hold about you."
-          }), (0, he.jsx)("li", {
-            children: "Opt Out of Sale or Sharing: Opt out of the sale or sharing of your personal information."
-          }), (0, he.jsx)("li", {
-            children: "Non-Discrimination: Exercise any of these rights without being treated differently by us."
-          })]
-        }), (0, he.jsxs)("p", {
-          children: ["To opt out of the sale or sharing of your personal information, use ", ke, "; in our mobile apps, use the \u201c", We, "\u201d button at the top of this Privacy Policy, where shown; or email us at", " ", (0, he.jsx)("a", {
-            href: "mailto:privacy@bloxd.io",
-            children: "privacy@bloxd.io"
-          }), ". To exercise your other rights, contact us as described in section 8.3. You may also ask an authorized agent to make a request on your behalf; we may ask the agent for proof of your permission and ask you to verify your identity with us."]
-        })]
-      })
-    }
-
-    function Je(ee) {
+    function Pm(EE, mE, XE, uE) {
       let {
-        section: Pe
-      } = ee;
-      return (0, he.jsxs)(he.Fragment, {
-        children: [(0, he.jsxs)("h3", {
-          children: [Pe, " The AI Helper in the Code Editor"]
-        }), (0, he.jsx)("p", {
-          children: "The Code Editor\u2019s AI Helper answers questions about the code of games made in Bloxd.io. To answer, the AI is sent your question, your game\u2019s code, the recent messages in that chat, errors your game showed and the AI notes you kept. When the AI looks it up, it is also sent what is in your game: its blocks, your position, health and inventory, and the names and positions of players near you. Where this goes depends on the AI you use:"
-        }), (0, he.jsxs)("ul", {
-          children: [(0, he.jsxs)("li", {
-            children: ["Bot.xd: our game servers send them to OpenAI, a company in the United States, whose AI model answers, with a code made from your account ID that doesn\u2019t say who you are, so OpenAI can spot misuse. OpenAI doesn\u2019t train its AI on them and keeps them for up to 30 days to detect abuse, as its ", (0, he.jsx)("a", {
-              href: Xe.m,
-              children: "business privacy terms"
-            }), " say."]
-          }), (0, he.jsx)("li", {
-            children: "Super Bot.xd: our game servers send them to DeepSeek, a company in China, or to OVHcloud when Super Bot.xd runs on its models. We ask for your consent before you first use DeepSeek."
-          }), (0, he.jsxs)("li", {
-            children: ["ChatGPT: on our website, when Bot.xd or Super Bot.xd can\u2019t answer you (it is busy or isn\u2019t working, you have no usage left or you can\u2019t use it yet), or you turned the safety check off, you can ask ChatGPT instead. We open it in a new tab that sends OpenAI, a company in the United States, your question, the code of the file you have open, the names and line counts of your other files and the names of the functions in your main file; a question too long for that is copied for you to paste in yourself. We ask for your consent first, ChatGPT is for ages 13 and up, and OpenAI\u2019s ", (0, he.jsx)("a", {
-              href: Xe.t,
-              children: "terms"
-            }), " and ", (0, he.jsx)("a", {
-              href: Xe.p,
-              children: "privacy policy"
-            }), " ", "apply. If you paste its answer back, the code it puts in your files goes with your later questions as part of your files; its words don\u2019t, except to your own keys while their safety check is off. We count how many answers are pasted."]
-          }), (0, he.jsx)("li", {
-            children: "Your own API key: if you add a key from another AI company, your browser sends your questions straight to that company, and its terms and privacy policy apply. Your key is kept only in your browser."
-          })]
-        }), (0, he.jsxs)("p", {
-          children: ["Safety check: Bot.xd\u2019s and Super Bot.xd\u2019s questions, the code sent with them and their answers are also sent to Mistral AI, a company in France, whose moderation model checks them for harmful content. So are your own keys\u2019 questions and answers, unless you turn off the safety check for your own keys. A ChatGPT answer you paste back isn\u2019t checked. We ask for your consent before the first question it would check. If you say no, or turn it off later in the Code Editor\u2019s More options, nothing is sent to Mistral AI, and Bot.xd, Super Bot.xd and your keys with their safety check on can\u2019t be used. Mistral AI checks this data for us, and may also use it to detect misuse of its service, as its ", (0, he.jsx)("a", {
-            href: Xe.i,
-            children: "privacy policy"
-          }), " says. Where we ask for your consent, that consent is our basis for sending this data; otherwise our basis is providing the AI Helper you asked to use. If the safety check finds that what you typed may be about hurting yourself, we also send it, with your account ID, to Lasso Moderation, our moderation service, so a member of our team can check that you are safe; our basis is protecting your safety."]
-        }), (0, he.jsx)("p", {
-          children: "If you agree when asked, we keep what the AI was sent for each question, as listed above, and its answers, linked to your account or guest account, to improve the AI Helper. To do so, our staff read these chats, sometimes with the help of AI tools that run on AI models from Anthropic and OpenAI, companies in the United States, under these companies\u2019 business terms, which bar them from training their AI on what the tools read. Copies made while staff use AI tools might be kept for a limited time in those tools and by the AI provider, and might not be removed by a deletion request. To test changes to the AI Helper, staff may also send these questions again, with the code and chat before them, to OVHcloud\u2019s AI models. You can change your choice in the AI Helper\u2019s AI settings. To stop sending anything to DeepSeek or ChatGPT, stop using Super Bot.xd or ChatGPT; to Mistral AI, turn off the AI Helper safety check in More options."
-        }), (0, he.jsx)("p", {
-          children: "Data Retention: AI Helper chats you agreed to share are deleted after 30 days, apart from copies in staff AI tools (above)."
-        }), (0, he.jsx)("p", {
-          children: "Studio\u2019s AI overview: to write a game\u2019s overview, our game servers send OpenAI the game\u2019s analytics data, name, description, a summary of its World Code and its custom event names, with the same code made from your account ID, under the same terms as Bot.xd."
-        })]
-      })
-    }
-
-    function ve(ee) {
-      let {
-        section: Pe
-      } = ee;
-      return (0, he.jsxs)(he.Fragment, {
-        children: [(0, he.jsx)("h4", {
-          children: "AI Helper"
-        }), (0, he.jsxs)("table", {
-          children: [(0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "OVHcloud"
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsxs)("p", {
-                children: ["AI Helper questions, game code and chats, as section ", Pe, " describes"]
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Runs the AI models that answer some Super Bot.xd questions, and that staff use to test changes to the AI Helper."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: (0, he.jsx)("a", {
-                  href: Xe.m,
-                  children: "OpenAI"
-                })
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsxs)("p", {
-                children: ["AI Helper questions, game code and chats, as section ", Pe, " describes"]
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Runs the AI model that answers Bot.xd and writes Studio\u2019s AI overviews."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: (0, he.jsx)("a", {
-                  href: Xe.i,
-                  children: "Mistral AI"
-                })
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsxs)("p", {
-                children: ["AI Helper questions, game code and answers, as section ", Pe, " describes"]
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Runs the safety check, with your consent."
-              })
-            })]
-          }), (0, he.jsxs)("tr", {
-            children: [(0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: (0, he.jsx)("a", {
-                  href: Xe.e,
-                  children: "DeepSeek"
-                })
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsxs)("p", {
-                children: ["AI Helper questions, game code and chats, as section ", Pe, " describes"]
-              })
-            }), (0, he.jsx)("td", {
-              children: (0, he.jsx)("p", {
-                children: "Runs the AI model that answers Super Bot.xd questions."
-              })
-            })]
-          })]
-        })]
-      })
-    }
-
-    function pe() {
+        backend: OE,
+        adPreload: pE,
+        coreRecycles: lE
+      } = XE;
       const {
-        t: ee
-      } = (0, ye.D)(), Pe = !(0, te.shouldUseUkPrivacyPolicy)(), Ne = Le.e ? "2.7" : "2.5";
-      return (0, he.jsxs)("div", {
-        className: "LegalText",
-        children: [(0, he.jsx)("div", {
-          className: "BloxdInformationHeader FullyFancyText",
-          children: ee("homePage:privacyPolicy")
-        }), (0, he.jsx)("p", {
-          children: (0, he.jsxs)("em", {
-            children: ["Last updated: ", Re.f.toLocaleDateString()]
+        kind: UE,
+        code: qE,
+        site: CE,
+        fatal: IE,
+        details: LE
+      } = EE;
+      if (!IE)
+        if (null === uE || (0, cE.e)(uE.errorKind) || em.has(uE.dedupe)) {
+          if (Mm >= Lm) return;
+          Mm++
+        } else em.add(uE.dedupe);
+      const ME = {
+        ...LE,
+        kind: UE,
+        code: qE,
+        site: CE,
+        fatal: String(IE),
+        backend: OE
+      };
+      pE && (ME.adPreload = "true"), lE > 0 && (ME.coreRecycles = String(lE)), null !== uE && (ME.errorKind = uE.errorKind, ME.fingerprint = uE.fingerprint), mE instanceof Error && "string" === typeof mE.stack && (ME.causeStack = mE.stack.slice(0, 2e3)), (0, DE.Qy)(wm(EE, mE), ME)
+    }
+    let om = Am;
+
+    function Jm(EE) {
+      const mE = om;
+      return om = EE, mE
+    }
+    let Tm = () => {};
+
+    function ym(EE) {
+      const mE = Tm;
+      return Tm = EE, mE
+    }
+    let bm = "unpicked",
+      Hm = !1,
+      hm = 0;
+
+    function jm(EE) {
+      bm = EE
+    }
+
+    function zm(EE) {
+      Hm = EE
+    }
+
+    function Qm(EE) {
+      hm = EE
+    }
+    const Sm = {
+        crash: "wasm_load",
+        unsupported: "wasm_load",
+        model: "wasm_load",
+        join: "matchmake_failed",
+        pageJoin: null,
+        coreError: null,
+        meshHeap: null,
+        recovered: null,
+        unstreamedLoad: null,
+        modelLate: null,
+        worldgenLoad: null,
+        texturePackLoad: null,
+        texturePackKeptOut: null,
+        terrainTexture: null,
+        previewAnimations: null,
+        builtInAnimations: null,
+        seat: null,
+        noTerrain: null,
+        viewUnshown: null,
+        bootUnshown: null,
+        mainStall: null,
+        staleBuild: "wasm_load",
+        disconnect: "disconnect",
+        linkCensus: "wasm_load",
+        linksReadAfterView: "wasm_load",
+        pixelNChange: "wasm_load"
+      },
+      im = {
+        coreError: "wasm_load",
+        recovered: "wasm_load",
+        unstreamedLoad: "wasm_load",
+        noTerrain: "wasm_load",
+        viewUnshown: "wasm_load",
+        bootUnshown: "wasm_load",
+        mainStall: "wasm_load",
+        texturePackKeptOut: "texture_pack"
+      },
+      sm = new Set(["unstreamedLoad"]),
+      Rm = new Set(["linkCensus", "linksReadAfterView", "pixelNChange"]);
+
+    function Bm(EE) {
+      return Rm.has(EE) || sm.has(EE)
+    }
+    let fm = !1;
+    const Km = 20,
+      gm = new Map;
+    let Wm = 0,
+      xm = 0;
+    const Nm = new Set,
+      Fm = new Set;
+
+    function wm(EE, mE) {
+      const XE = Object.assign(new Error(`${EE.code}: ${EE.message}`), {
+        name: "WasmClientCrash",
+        cause: null !== mE && void 0 !== mE ? mE : void 0
+      });
+      return mE instanceof Error && mE.stack && (XE.stack = mE.stack), XE
+    }
+
+    function Gm(EE) {
+      var mE, uE;
+      const {
+        kind: OE,
+        code: pE,
+        site: lE,
+        fatal: UE,
+        message: DE,
+        error: CE
+      } = EE, IE = !1 !== EE.toTransport && !sm.has(OE), cE = !UE && IE && !Rm.has(OE), LE = {
+        kind: OE,
+        code: pE,
+        site: lE,
+        fatal: UE,
+        message: DE,
+        details: null !== (mE = EE.details) && void 0 !== mE ? mE : {}
+      };
+      void 0 !== EE.countContext && (LE.countContext = EE.countContext);
+      const ME = `${pE}@${lE}${void 0===EE.instance?"":`#${EE.instance}`}${UE?"!":""}`,
+        eE = (null !== (uE = gm.get(ME)) && void 0 !== uE ? uE : 0) + 1;
+      if (gm.set(ME, eE), 1 === eE && (Bm(OE) || rm((() => {
+          const mE = EE.countAs;
+          void 0 === mE || Nm.has(mE.errorKind) ? (0, qE.h)(OE, pE, DE) : (0, qE.e)(mE.errorKind, mE.code, `${mE.error.name}: ${mE.error.message}`)
+        }))), void 0 !== EE.countAs && 1 === eE && Ym(EE.countAs), eE > 1 ? 0 === (eE & eE - 1) && rm((() => {
+          console.warn(`${VE} ${pE} at ${lE} reported ${eE} times`)
+        })) : cE && Wm >= Km ? rm((() => {
+          console.warn(`${VE} ${OE} ${pE} at ${lE}: ${DE} (not sent: the session's ${Km} went)`, LE.details, null !== CE && void 0 !== CE ? CE : "")
+        })) : (cE && Wm++, function(EE, mE, uE, OE) {
+          var pE, lE;
+          const {
+            kind: UE,
+            code: DE,
+            site: CE,
+            fatal: IE,
+            message: cE,
+            details: LE
+          } = EE;
+          rm((() => {
+            (IE ? console.error : console.warn)(`${VE} ${UE} ${DE} at ${CE}: ${cE}`, LE, null !== mE && void 0 !== mE ? mE : "")
+          }));
+          const ME = im[UE],
+            eE = null !== (pE = null !== (lE = Sm[UE]) && void 0 !== lE ? lE : ME) && void 0 !== pE ? pE : null;
+          OE || null === eE || nm((async () => {
+            const {
+              reportCappedWasmFailure: mE,
+              reportUncappedWasmFailure: uE,
+              reportWasmFailure: OE
+            } = await XE.e(274).then((() => XE(38517))), pE = Rm.has(UE) ? uE : void 0 === ME ? OE : mE, lE = function(EE) {
+              let {
+                kind: mE,
+                site: XE,
+                fatal: uE,
+                details: OE,
+                countContext: pE
+              } = EE;
+              if ("crash" !== mE) return pE;
+              return {
+                ...OE,
+                site: XE,
+                fatal: String(uE)
+              }
+            }(EE), CE = () => {
+              void 0 === lE ? pE(eE, cE, DE) : pE(eE, cE, DE, lE)
+            };
+            Bm(UE) ? (0, qE.b)(CE) : CE()
+          }));
+          uE && rm((() => {
+            om(EE, mE)
+          }))
+        }(LE, CE, IE, void 0 !== EE.countAs)), UE) {
+        var AE;
+        const mE = null !== (AE = EE.screen) && void 0 !== AE ? AE : {
+          text: (0, NE.f)(LE, !0),
+          reload: !0,
+          stillBlocked: null
+        };
+        rm((() => {
+          Tm(mE)
+        }))
+      }
+      return LE
+    }
+
+    function nm(EE) {
+      Zm("counts", (async () => {
+        const {
+          peekVisitSessionId: mE
+        } = await Promise.resolve().then((() => XE(1246)));
+        null !== mE() && (await EE(), fm = !0)
+      }))
+    }
+
+    function Vm() {
+      Promise.all([Promise.resolve().then((() => XE(1246))), XE.e(274).then((() => XE(38517)))]).catch((EE => {
+        console.warn(`${VE} the counts' modules didn't load ahead`, EE)
+      }))
+    }
+
+    function Ym(EE) {
+      Nm.has(EE.errorKind) || (Nm.add(EE.errorKind), nm((async () => {
+        const {
+          reportClientError: mE
+        } = await Promise.resolve().then((() => XE(2433)));
+        mE(EE.errorKind, EE.error, EE.code, !0, void 0, EE.fields)
+      })))
+    }
+
+    function km(EE, mE) {
+      Zm("render_lost", (async () => {
+        const [{
+          reportClientError: uE
+        }, {
+          CAPPED_COUNTS_VISIT_CAP: OE
+        }] = await Promise.all([Promise.resolve().then((() => XE(2433))), XE.e(274).then((() => XE(38517)))]);
+        uE("render_lost", mE, EE, !0, OE)
+      }))
+    }
+
+    function rm(EE) {
+      try {
+        EE()
+      } catch (mE) {
+        try {
+          console.warn(`${VE} could not send a report`, mE)
+        } catch {}
+      }
+    }
+
+    function Zm(EE, mE) {
+      try {
+        const XE = mE().catch((mE => {
+          console.warn(`${VE} could not send the report to ${EE}`, mE)
+        })).finally((() => {
+          Fm.delete(XE)
+        }));
+        Fm.add(XE)
+      } catch (XE) {
+        console.warn(`${VE} could not send the report to ${EE}`, XE)
+      }
+    }
+    async function dm(EE) {
+      let mE;
+      (0, ME.e)();
+      const XE = new Promise((XE => {
+        mE = setTimeout(XE, EE)
+      }));
+      await Promise.race([am(), XE]), clearTimeout(mE)
+    }
+    async function am() {
+      if (await Promise.allSettled([...Fm]), fm) try {
+        const {
+          flushClientAnalyticsEvents: EE
+        } = await Promise.resolve().then((() => XE(2030)));
+        await EE()
+      } catch (EE) {
+        console.warn(`${VE} could not send the counts`, EE)
+      }
+    }
+    async function tm() {
+      for (; Fm.size > 0;) await Promise.allSettled([...Fm])
+    }
+
+    function EX() {
+      gm.clear(), Wm = 0, fm = !1, Mm = 0, em.clear(), xm = 0, Nm.clear(), (0, AE.R)()
+    }
+
+    function mX(EE) {
+      const mE = "object" === typeof EE && null !== EE ? EE.type : EE;
+      return "string" !== typeof mE ? "sky not named" : `sky ${JSON.stringify(Array.from(mE).slice(0,cm).join(""))}`
+    }
+
+    function XX(EE, mE, XE, uE, OE, pE) {
+      xm += mE;
+      for (const {
+          code: CE,
+          detail: cE
+        }
+        of EE) {
+        var lE, DE, qE;
+        const EE = (0, eE.oe)(CE),
+          mE = (0, AE.v)(CE, cE),
+          LE = mE || (0, AE.o)(CE, cE),
+          ME = (0, AE.G)(CE, cE),
+          oE = mE ? "CORE-RenderPreviewLinkPending" : LE ? "CORE-RenderLinkPending" : null !== ME ? (0, AE.F)(ME) : `CORE-${EE}`,
+          JE = (0, AE.k)(CE, cE),
+          TE = null === uE || void 0 === uE ? void 0 : uE(CE, cE),
+          yE = void 0 !== (null === JE || void 0 === JE ? void 0 : JE.gpuDetails),
+          HE = yE ? null === (lE = (0, bE.q)()) || void 0 === lE ? void 0 : lE.renderer : void 0,
+          hE = yE ? ` ${(0,AE.L)()}` : "",
+          jE = Array.from([HE && `gpu ${(0,PE.d)(HE)}`, TE].filter(Boolean).join("; ")).slice(0, Im).join(""),
+          zE = `core error ${EE}${null!==(DE=null===JE||void 0===JE?void 0:JE.words)&&void 0!==DE?DE:""}${hE}${jE?`: ${jE}`:""}`,
+          QE = CE === eE.W.RenderDeviceLost ? pE : void 0,
+          SE = {
+            errorCode: String(CE),
+            detail: String(cE),
+            droppedBefore: String(xm),
+            wasmBuild: XE.wasm,
+            clientVersion: XE.client,
+            ...null === JE || void 0 === JE ? void 0 : JE.gpuDetails,
+            ...lX(CE, cE),
+            ...QE
+          };
+        if ((0, AE.C)(CE, cE) && (0, IE.h)(), (0, AE.y)(CE, cE)) {
+          const EE = (0, AE.T)(CE, cE, AE.c);
+          null !== EE && (0, IE.c)(EE);
+          const mE = (0, AE.T)(CE, cE, AE.g);
+          null !== mE && (0, IE.f)(mE), rm((() => {
+            console.info(`${VE} coreError ${oE}: ${zE} (not sent: a session's underwater twins note, no failure)`, SE);
+            const EE = (0, AE.V)(CE, cE);
+            null !== EE && (0, UE.I)({
+              path: EE,
+              atMs: performance.now()
+            })
+          }))
+        } else null !== JE && (0, AE.Q)(JE) ? rm((() => {
+          console.warn(`${VE} coreError ${oE}: ${zE} (not sent: the session's render warnings of its kind went)`, SE)
+        })) : pX(CE) ? rm((() => {
+          console.warn(`${VE} coreError ${oE}: ${zE} (not sent: World Code's own sound or clip name, a warning as in the JS client)`, SE)
+        })) : Gm({
+          kind: LE || "recovered" === ME ? "recovered" : DX(CE, cE),
+          code: oE,
+          site: YE,
+          fatal: !1,
+          message: zE,
+          details: SE,
+          instance: null !== (qE = null === JE || void 0 === JE ? void 0 : JE.instance) && void 0 !== qE ? qE : UX(CE, cE, OE),
+          countContext: null !== JE && void 0 !== JE && JE.countContext ? uX(JE.countContext, TE) : QE && OX({
+            ...QE
           })
-        }), (0, he.jsx)("p", {
-          children: "This Privacy Policy outlines how Bloxd LTD collects, uses, and protects your information when you visit and interact with Bloxd.io. This document is intended to provide clarity on our practices and your rights concerning your data."
-        }), (0, he.jsx)("h2", {
-          children: "1. Who We Are"
-        }), (0, he.jsx)("p", {
-          children: "At Bloxd.io, we take your privacy\u2014and the privacy of your children\u2014very seriously. This Privacy Policy explains how we collect, use, and protect the information of both you and your child when you use our website. Our goal is to make sure you understand what information we collect, why we collect it, and how we keep it safe. We also want to ensure that you know your rights and how you can exercise them."
-        }), (0, he.jsx)("p", {
-          children: "Whether you\u2019re a parent, guardian, or player, this document is designed to provide you with clear and straightforward information about our privacy practices. We\u2019re committed to providing a safe and enjoyable environment for our younger players while respecting the privacy and concerns of parents and guardians."
-        }), (0, he.jsx)(He, {
-          allowsPersonalizedAds: Pe
-        }), Le.e && (0, he.jsxs)(he.Fragment, {
-          children: [(0, he.jsx)(Ke, {}), (0, he.jsx)(ze, {})]
-        }), (0, he.jsx)(Je, {
-          section: Ne
-        }), (0, he.jsx)("h2", {
-          children: "3. Third-Party Data Use"
-        }), (0, he.jsx)("h3", {
-          children: "3.1 Scope of This Privacy Policy"
-        }), (0, he.jsxs)("p", {
-          children: ["This Privacy Policy applies only to the Bloxd.io game and its related services when accessed through the official Bloxd.io website or our mobile apps (such as those on iOS and Android).", " "]
-        }), (0, he.jsx)("p", {
-          children: "If you use Bloxd.io through a third-party platform or website, this Privacy Policy does not cover those environments. We recommend checking the privacy policies of those sites or platforms and making sure you understand how your data is used before engaging with them."
-        }), (0, he.jsx)("p", {
-          children: "We may also work with third-party services for some features in our game. These third parties have their own privacy policies, which apply in addition to ours. We encourage you to review those policies as well."
-        }), (0, he.jsx)("h3", {
-          children: "3.2 Advertisers"
-        }), (0, he.jsx)("p", {
-          children: "Bloxd.io displays ads from selected partners. On our website, ads are managed and delivered by our web advertising partners; within our mobile apps (available on iOS and Android), ads are delivered through Google AdMob. For each ad in our apps, Google and other advertising companies bid to show it, and receive information such as your device\u2019s advertising identifier and IP address to do so (section 3.3)."
-        }), Pe ? (0, he.jsxs)(he.Fragment, {
-          children: [(0, he.jsx)("p", {
-            children: "With your consent, we may display personalized ads tailored to your interests based on information such as your browsing history, device information, your device\u2019s advertising identifier, and your interactions with our site and apps. Where you do not provide consent, you will only be shown non-personalized ads."
-          }), (0, he.jsxs)("p", {
-            children: ["In our apps, you can also turn off personalized ads in your device\u2019s settings: on iOS, by turning off tracking for Bloxd in Settings > Privacy & Security > Tracking, and on Android, by deleting your advertising ID. The", " ", (0, he.jsx)("a", {
-              href: "https://youradchoices.com/appchoices",
-              children: "AppChoices"
-            }), " app and the", " ", (0, he.jsx)("a", {
-              href: "https://thenai.org/how-to-opt-out/advertising-privacy-settings-on-mobile-devices/",
-              children: "Network Advertising Initiative"
-            }), " explain how."]
-          })]
-        }) : (0, he.jsx)("p", {
-          children: "These ads are non-personalized, meaning they are not based on your personal data or browsing behavior, but rather on general context. We do not collect personal data from children under 13 for advertising purposes."
-        }), (0, he.jsxs)("p", {
-          children: ["Where the EU or UK General Data Protection Regulation (GDPR) applies, our website asks for your advertising and cookie choices through a consent prompt registered with the IAB Transparency and Consent Framework when you first visit. You can review, change or withdraw your consent at any time through ", ke, ", or by contacting us. In our apps, Google\u2019s consent form asks for these choices when you first open the app, and the \u201c", We, "\u201d button at the top of this Privacy Policy, where shown, reopens it. Withdrawing consent does not affect processing carried out before you withdrew it."]
-        }), (0, he.jsx)(de, {
-          allowsPersonalizedAds: Pe
-        }), (0, he.jsx)(ve, {
-          section: Ne
-        }), (0, he.jsx)("h3", {
-          children: "3.4 YouTube API Services"
-        }), (0, he.jsxs)("p", {
-          children: ["Bloxd.io uses YouTube API Services to show YouTube videos, livestreams and Shorts from Bloxd creators on our homepage, and to find the YouTube channel that a creator links to their Bloxd profile. By using these features, you agree to be bound by the", " ", (0, he.jsx)("a", {
-            href: "https://www.youtube.com/t/terms",
-            children: "YouTube Terms of Service"
-          }), "."]
-        }), (0, he.jsxs)("p", {
-          children: ["YouTube API Services are provided by Google. Google\u2019s use of information is described in the Google Privacy Policy at", " ", (0, he.jsx)("a", {
-            href: "http://www.google.com/policies/privacy",
-            children: "http://www.google.com/policies/privacy"
-          }), "."]
-        }), (0, he.jsx)("p", {
-          children: "We only retrieve publicly available YouTube data: video titles, thumbnails, publish dates, view and live viewer counts and live status, and the channel ID for a YouTube handle a creator adds to their profile. We do not ask you to sign in with YouTube or Google for these features, and we do not access your YouTube account. Creators can remove their linked YouTube handle from their profile, or contact us to remove it, at any time; this deletes the stored channel ID straight away, and deleting an account removes it too."
-        }), (0, he.jsx)(ue, {
-          allowsPersonalizedAds: Pe
-        }), (0, he.jsx)("h2", {
-          children: "5. Security Measures"
-        }), (0, he.jsx)("p", {
-          children: "We take the security of your data seriously. We implement various measures to ensure your personal information is protected and manage it according to applicable data protection laws."
-        }), (0, he.jsx)("h3", {
-          children: "5.1 Technologies and Procedures"
-        }), (0, he.jsxs)("ul", {
-          children: [(0, he.jsx)("li", {
-            children: "We use encryption\xa0and other security technologies to safeguard your personal information during transmission and storage."
-          }), (0, he.jsx)("li", {
-            children: "Our servers are hosted by trusted partners who apply high security standards to protect the data we store."
-          }), (0, he.jsx)("li", {
-            children: "We regularly monitor our systems for potential vulnerabilities and use firewalls and anti-virus software to prevent unauthorized access."
-          })]
-        }), (0, he.jsx)("h3", {
-          children: "5.2 Staff Training and Compliance"
-        }), (0, he.jsxs)("ul", {
-          children: [(0, he.jsx)("li", {
-            children: "Our team is trained to manage your data securely and in accordance with data protection laws like GDPR\xa0and COPPA."
-          }), (0, he.jsx)("li", {
-            children: "Internal procedures are in place to ensure that only authorized personnel can access sensitive data."
-          })]
-        }), (0, he.jsx)("h3", {
-          children: "5.3 Data Breach Notification"
-        }), (0, he.jsx)("p", {
-          children: "In the unlikely event of a data breach that affects your personal information:"
-        }), (0, he.jsxs)("ul", {
-          children: [(0, he.jsx)("li", {
-            children: "We will promptly notify\xa0affected users, as required by law."
-          }), (0, he.jsx)("li", {
-            children: "The notification will include:"
-          })]
-        }), (0, he.jsxs)("ul", {
-          children: [(0, he.jsx)("li", {
-            children: "What data was compromised."
-          }), (0, he.jsx)("li", {
-            children: "The steps we are taking to resolve the issue and protect your data."
-          }), (0, he.jsx)("li", {
-            children: "Recommendations for what you can do to protect yourself (e.g., change passwords)."
-          })]
-        }), (0, he.jsx)("p", {
-          children: "We take all necessary steps to ensure that breaches are addressed swiftly to minimize any potential harm."
-        }), (0, he.jsx)("h2", {
-          children: "6. International Data Transfers"
-        }), (0, he.jsxs)("p", {
-          children: ["Your data may be transferred to servers in other countries. All international transfers comply with relevant data protection regulations, ensuring that your information is safeguarded.", Le.e && " Session recordings are stored in the United States by Amazon Web Services, and their events in our analytics database at DigitalOcean in the United States. Our staff analytics tool at Hetzner in Finland processes and plays back recordings (section 2.6), and its backups are kept there and by Amazon Web Services in the United States. What our staff's AI tools read from recordings goes to Anthropic and OpenAI, companies in the United States (section 2.5).", " ", "The AI Helper sends data to France, China and the United States, and ChatGPT, Studio\u2019s AI overview and our staff\u2019s AI tools reading shared AI Helper chats to the United States, as section ", Ne, " describes. With your own API key, your questions go to the company you chose, wherever it is."]
-        }), (0, he.jsx)("h2", {
-          children: "7. Data Retention"
-        }), (0, he.jsx)("p", {
-          children: "We retain your data only for as long as necessary to fulfil the purposes outlined in this policy:"
-        }), (0, he.jsxs)("ul", {
-          children: [(0, he.jsxs)("li", {
-            children: ["Technical and Usage Data:\xa0Retained for ", Me, " months after your last visit to the site or until you request removal and the removal is verified."]
-          }), (0, he.jsx)("li", {
-            children: "Personal Data for Registered players and players who buy without logging in:\xa0Retained for as long as the account is active. Upon request for account deletion, data will be removed promptly, typically within 30 days after the request is processed."
-          }), (0, he.jsx)("li", {
-            children: "Contact Information:\xa0Retained for three months after the query is resolved or closed. If personal data from children is collected, it will be deleted as soon as possible."
-          }), (0, he.jsx)("li", {
-            children: "Cookies:\xa0Cookies are retained for varying periods, depending on their purpose. Functional cookies are typically retained for as long as they are needed to operate the site, while analytical cookies may be retained for a shorter period to analyze site performance."
-          }), (0, he.jsx)("li", {
-            children: "YouTube API Data:\xa0Public video metadata retrieved from YouTube API Services is refreshed every hour and is never kept for more than 24 hours. Creator-linked YouTube handles and channel IDs are retained while the link remains on the account and deleted as soon as it is removed."
-          }), Le.e && (0, he.jsxs)(he.Fragment, {
-            children: [(0, he.jsx)("li", {
-              children: "Session Recordings:\xa0Retained for 90 days after each recording, or up to one year if kept to fix a bug (section 2.5)."
-            }), (0, he.jsx)("li", {
-              children: "Shared Network Details:\xa0Retained for 90 days after each visit (section 2.5)."
-            }), (0, he.jsx)("li", {
-              children: "Staff Analytics Tool:\xa0staff notes on a recording are deleted with it; the log of what staff viewed is kept for one year; saved charts are reviewed every year and deleted once unused for a year, and their results are refreshed or deleted within 7 days; staff accounts are deleted within 30 days of a staff member leaving (section 2.6). The tool\u2019s backups, which hold copies of all of these, are kept for 30 days."
-            })]
-          }), (0, he.jsxs)("li", {
-            children: ["AI Helper Chats:\xa0Kept only if you agree to share them, and deleted after 30 days", Le.e && " (section 2.7)", "."]
-          })]
-        }), (0, he.jsx)("p", {
-          children: "If we collect personal data beyond what is outlined above, we will remove it as soon as possible once it is no longer needed."
-        }), (0, he.jsx)(De, {}), (0, he.jsx)("h2", {
-          children: "9. Contact Us"
-        }), (0, he.jsx)("p", {
-          children: "Got questions or concerns? We\u2019re here to help. Reach out to us at:"
-        }), (0, he.jsxs)("ul", {
-          children: [(0, he.jsxs)("li", {
-            children: ["Email: ", (0, he.jsx)("a", {
-              href: "mailto:privacy@bloxd.io",
-              children: "privacy@bloxd.io"
-            })]
-          }), (0, he.jsx)("li", {
-            children: "Address: Bloxd LTD, 86-90 Paul Street, London, England, United Kingdom, EC2A 4NE"
-          })]
-        }), (0, he.jsx)("h2", {
-          children: "10. Updates to This Policy"
-        }), (0, he.jsx)("p", {
-          children: "We may update this policy occasionally to reflect changes in our practices or the law. When we do, we\u2019ll update the \u201cLast updated\u201d date at the top. Please check back occasionally to stay informed."
-        })]
-      })
+        })
+      }
     }
 
-    function Ae() {
-      const {
-        adMobPrivacyOptionsRequired: ee
-      } = (0, Qe.m)(["adMobPrivacyOptionsRequired"]);
-      if (!ee) return null;
-      return (0, he.jsx)(le.e, {
-        className: "PrivacyChoicesButton",
-        onClick: () => {
-          (async () => {
-            try {
-              await xe.appBridge.request("ads.showPrivacyOptions", {})
-            } catch (ee) {
-              console.error("Failed to open AdMob privacy options:", ee)
-            }
-          })()
+    function uX(EE, mE) {
+      const XE = {
+          ...EE
         },
-        children: We
+        uE = "link_read" === EE.twinsCall ? (0, AE.S)(mE) : null;
+      return null !== uE && (XE.twinsProgram = uE), OX(XE)
+    }
+
+    function OX(EE) {
+      const mE = (0, CE.f)();
+      return null !== mE && (EE.gpuFamily = mE), EE
+    }
+
+    function pX(EE) {
+      if (EE !== eE.W.AudioUnknownSound && EE !== eE.W.PresentationClipUnplayable) return !1;
+      const {
+        gameNameWithVariation: mE,
+        lobbyName: XE
+      } = (0, lE.d)();
+      return null !== mE && (!!(0, uE.k)(mE) || EE === eE.W.AudioUnknownSound && (0, OE.g)(mE, XE))
+    }
+
+    function lX(EE, mE) {
+      if (EE !== eE.W.RenderDeviceLost) return;
+      const XE = mE >>> eE.ab.LINKS_IN_FLIGHT_SHIFT & eE.ab.LINKS_IN_FLIGHT_MAX,
+        uE = mE >>> eE.ab.OLDEST_LINK_SHIFT & eE.ab.OLDEST_LINK_MAX;
+      return {
+        linksInFlight: String(XE),
+        oldestLinkMs: String(uE * eE.ab.OLDEST_LINK_UNIT_MS)
+      }
+    }
+
+    function UX(EE, mE, XE) {
+      if (EE === eE.W.RenderDeviceLost) return null !== XE && void 0 !== XE ? XE : 0 !== (mE & eE.ab.RESTORE_UNHELD) ? "restoreUnheld" : void 0
+    }
+
+    function DX(EE, mE) {
+      return EE === eE.W.JobsHeapGaveUp ? "meshHeap" : (0, AE.r)(EE, mE) ? "linksReadAfterView" : (0, AE.m)(EE, mE) ? "linkCensus" : "coreError"
+    }
+
+    function qX(EE) {
+      return (0, wE.n)(EE instanceof GE.c ? EE.trap : EE, fE.E, fE._)
+    }
+
+    function CX(EE, mE, XE) {
+      return cX(EE, mE, XE, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !0)
+    }
+
+    function IX(EE, mE, XE) {
+      return cX(EE, mE, XE, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !1)
+    }
+
+    function cX(EE, mE, XE, uE, OE) {
+      let {
+        memoryDetails: pE = {},
+        memoryStep: lE
+      } = uE;
+      const {
+        code: UE,
+        details: DE,
+        message: qE
+      } = (0, zE.G)(EE, mE), CE = [];
+      Object.assign(DE, (0, vE.c)(EE.error)), null !== XE && (DE.trapKind = XE.kind, null !== XE.panic && (DE.panic = (0, wE.j)(XE.panic)), XE.refusedBytes > 0 && (DE.refusedAllocation = String(XE.refusedBytes)), CE.push((0, wE.p)(XE.kind, XE.refusedBytes))), void 0 !== lE && CE.push(`memory=${lE}`);
+      const IE = EE.error instanceof LX;
+      return Gm({
+        kind: "crash",
+        code: UE,
+        site: EE.site,
+        fatal: OE,
+        message: [...CE, qE].join("; "),
+        details: {
+          ...DE,
+          ...pE,
+          ...void 0 === lE ? {} : {
+            memoryStep: lE
+          }
+        },
+        error: EE.error,
+        screen: IE ? eX("graphicsLost") : void 0 !== lE ? eX("memory") : void 0
+      })
+    }
+    class LX extends Error {}
+
+    function MX(EE, mE, XE) {
+      return Gm({
+        kind: "unsupported",
+        code: mE,
+        site: kE,
+        fatal: !0,
+        message: XE,
+        details: {
+          ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
+          cause: EE,
+          status: mE
+        },
+        screen: eX(EE)
       })
     }
 
-    function ne() {
-      return (0, qe.useEffect)((() => {
-        const ee = window.location.hash.slice(1);
-        var Pe;
-        "" !== ee && (null === (Pe = document.getElementById(ee)) || void 0 === Pe || Pe.scrollIntoView())
-      }), []), (0, he.jsxs)(he.Fragment, {
-        children: [(0, Ye.isDiscordClient)() && (0, he.jsx)(he.Fragment, {
-          children: (0, he.jsx)(le.e, {
-            className: "PrivacyChoicesButton",
-            onClick: () => {
-              (0, se.t)()
-            },
-            children: "Adjust Discord Privacy Choices"
-          })
-        }), (0, he.jsx)(Ae, {}), (0, he.jsx)(me.c, {
-          className: "PrivacyPolicyLinks"
-        }), (0, he.jsx)(pe, {})]
+    function eX(EE) {
+      const mE = (0, pE.A)(yE.siteUsed),
+        XE = (0, NE.q)(EE, mE),
+        uE = "noContext" === EE || "graphicsLost" === EE ? (0, NE.n)(EE, mE) : null;
+      return {
+        text: XE,
+        reload: "general:tryAgain" === XE.confirm,
+        stillBlocked: uE
+      }
+    }
+
+    function AX(EE, mE, XE) {
+      return Gm({
+        kind: "recovered",
+        code: "reprobed" === EE ? "no_backend_reprobed" : "no_backend_wasm_reload",
+        site: kE,
+        fatal: !1,
+        message: XE,
+        details: {
+          ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
+          decline: mE,
+          step: EE
+        }
       })
+    }
+    const PX = 9;
+
+    function oX(EE) {
+      const mE = "recovered" === EE.outcome ? "recovered" : "gave_up",
+        XE = "load" === EE.step ? `wasm_load_${mE}${EE.oom?"_oom":""}` : `no_context_${mE}`;
+      return "recovered" === EE.outcome ? `${XE}_t${Math.min(EE.tries,PX)}` : "load" === EE.step ? `${XE}_${EE.stage}` : XE
+    }
+
+    function JX(EE) {
+      const {
+        step: mE,
+        outcome: XE,
+        tries: uE,
+        detail: OE,
+        details: pE = {}
+      } = EE, lE = "load" === EE.step ? {
+        stage: EE.stage,
+        ...EE.oom ? {
+          oom: "true"
+        } : {}
+      } : {};
+      return Gm({
+        kind: "recovered",
+        code: oX(EE),
+        site: kE,
+        fatal: !1,
+        message: OE,
+        details: {
+          ...pE,
+          step: mE,
+          outcome: XE,
+          tries: String(uE),
+          ...lE
+        }
+      })
+    }
+
+    function TX(EE) {
+      return Gm({
+        kind: "recovered",
+        code: "WEBGPU-unknownLimits",
+        site: Dm,
+        fatal: !1,
+        message: "WebGPU dropped required limits the browser doesn't name",
+        details: {
+          limits: EE.join(",")
+        }
+      })
+    }
+
+    function yX(EE) {
+      return Gm({
+        kind: "recovered",
+        code: "gl_open_wasm_reload",
+        site: kE,
+        fatal: !1,
+        message: EE
+      })
+    }
+    const bX = "reload=wasm";
+
+    function HX(EE, mE, XE) {
+      return Gm({
+        kind: "unsupported",
+        code: mE,
+        site: kE,
+        fatal: !1,
+        message: [bX, XE].join("; "),
+        details: {
+          cause: EE,
+          status: mE,
+          fallback: "wasmReload"
+        }
+      })
+    }
+
+    function hX() {
+      const {
+        code: EE,
+        message: mE
+      } = FE.b;
+      return Gm({
+        kind: "unstreamedLoad",
+        code: EE,
+        site: kE,
+        fatal: !1,
+        message: mE
+      })
+    }
+    class jX extends Error {
+      constructor() {
+        super("the shell's page can't run the Turnstile check: join from /play"), this.name = "TurnstilePageError"
+      }
+    }
+
+    function zX(EE) {
+      return EE instanceof sE.n ? 0 === EE.code ? "JOIN-matchmake" : `JOIN-${EE.code}` : EE instanceof sE.e ? 0 === EE.code ? `JOIN-${EE.stage}` : `JOIN-${EE.stage}-${EE.code}` : EE instanceof iE.b ? "JOIN-gameCode" : EE instanceof jX ? "JOIN-turnstilePage" : EE instanceof sE.v ? "JOIN-trafficCheck" : EE instanceof hE.d ? "JOIN-timeout" : "JOIN-network"
+    }
+
+    function QX(EE, mE) {
+      const XE = (0, vE.k)(EE),
+        uE = {
+          wasmBuild: mE.wasm,
+          clientVersion: mE.client
+        },
+        OE = EE instanceof jX ? {
+          text: (0, NE.o)(),
+          reload: !1,
+          stillBlocked: null
+        } : void 0,
+        pE = (0, RE.h)(EE),
+        lE = "expected" !== pE;
+      return Gm({
+        kind: "join",
+        code: zX(EE),
+        site: rE,
+        fatal: !0,
+        message: XE,
+        details: uE,
+        error: EE,
+        screen: OE,
+        toTransport: lE,
+        instance: pE
+      })
+    }
+
+    function SX(EE, mE, XE) {
+      var uE;
+      const OE = (0, RE.h)(EE),
+        pE = {
+          cause: (EE instanceof sE.e || EE instanceof sE.n) && null !== (uE = EE.serverText) && void 0 !== uE ? uE : "",
+          sinceJoinStart: (0, HE.b)(XE.sinceJoinStartMs),
+          game: XE.game,
+          ...(0, HE.i)(),
+          wasmBuild: mE.wasm,
+          clientVersion: mE.client
+        };
+      return Gm({
+        kind: "pageJoin",
+        code: zX(EE),
+        site: rE,
+        fatal: !1,
+        message: (0, vE.k)(EE),
+        details: pE,
+        error: EE,
+        toTransport: "unrecognised" === OE,
+        instance: OE
+      })
+    }
+    const iX = {
+      renewed: {
+        code: "CORE-seatRenewed",
+        message: "the early seat outlasted the room's hold, so the join reserved another"
+      },
+      lost: {
+        code: "CORE-seatAbandoned",
+        message: "the early seat's request failed before the join, so the join reserved another"
+      },
+      rematched: {
+        code: "CORE-seatAbandoned",
+        message: "the early seat was for a place matchmaking replaced"
+      },
+      abandoned: {
+        code: "CORE-seatAbandoned",
+        message: "the early seat was abandoned by a leave or a failed boot or join"
+      }
+    };
+
+    function sX(EE, mE) {
+      let {
+        unused: XE,
+        answered: uE,
+        uG: OE
+      } = EE;
+      const {
+        code: pE,
+        message: lE
+      } = iX[XE], UE = {
+        unused: XE,
+        answered: String(uE),
+        uG: String(OE),
+        wasmBuild: mE.wasm,
+        clientVersion: mE.client
+      };
+      return Gm({
+        kind: "seat",
+        code: pE,
+        site: rE,
+        fatal: !1,
+        message: lE,
+        details: UE
+      })
+    }
+
+    function RX(EE, mE, XE) {
+      var uE;
+      let OE = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== (uE = EE.name) && void 0 !== uE ? uE : String(EE.code);
+      const pE = {
+          closeCode: String(EE.code),
+          recognised: String(null !== EE.name),
+          closeReason: XE.closeReason,
+          sinceJoined: (0, HE.b)(XE.sinceJoinedMs),
+          game: XE.game,
+          ...(0, HE.i)(),
+          wasmBuild: mE.wasm,
+          clientVersion: mE.client
+        },
+        lE = null === EE.name && !(0, HE.f)(EE.code);
+      return Gm({
+        kind: "disconnect",
+        code: OE,
+        site: ZE,
+        fatal: !1,
+        message: "Left room",
+        details: pE,
+        toTransport: lE
+      })
+    }
+
+    function BX(EE, mE) {
+      const XE = {
+        ...(0, oE.y)(EE),
+        wasmBuild: mE.wasm,
+        clientVersion: mE.client
+      };
+      return Gm({
+        kind: "disconnect",
+        code: `reconnect-${(0,oE.w)(EE)}`,
+        site: rE,
+        fatal: !1,
+        message: "Reconnect failed",
+        details: XE
+      })
+    }
+
+    function fX(EE) {
+      return EE.error instanceof KE.f ? `MODEL-${EE.error.status}` : EE.error instanceof gE.i ? "MODEL-ring" : "MODEL-network"
+    }
+
+    function KX(EE, mE) {
+      const XE = fX(EE),
+        uE = `model file ${EE.file} ${EE.startup?"(startup) ":""}could not load`,
+        OE = {
+          file: String(EE.file),
+          url: EE.url,
+          wasmBuild: mE.wasm,
+          clientVersion: mE.client
+        };
+      return Gm({
+        kind: EE.startup ? "model" : "modelLate",
+        code: XE,
+        site: dE,
+        fatal: EE.startup,
+        message: uE,
+        details: OE,
+        error: EE.error
+      })
+    }
+
+    function gX(EE, mE) {
+      const XE = {
+        wasmBuild: mE.wasm,
+        clientVersion: mE.client
+      };
+      return Gm({
+        kind: "model",
+        code: "CORE-modelWorkerPool",
+        site: aE,
+        fatal: !1,
+        message: "the model workers could not start: no model can build",
+        details: XE,
+        error: EE
+      })
+    }
+
+    function WX(EE, mE, XE) {
+      const uE = {
+        delayMs: String(mE),
+        wasmBuild: XE.wasm,
+        clientVersion: XE.client
+      };
+      EE instanceof KE.f && (uE.status = String(EE.status));
+      return Gm({
+        kind: "recovered",
+        code: "CORE-modelsModuleRetry",
+        site: aE,
+        fatal: !1,
+        message: "the models module didn't download: fetching it again",
+        details: uE,
+        error: EE
+      })
+    }
+
+    function xX(EE, mE) {
+      const XE = {
+        wasmBuild: mE.wasm,
+        clientVersion: mE.client
+      };
+      return Gm({
+        kind: "worldgenLoad",
+        code: "CORE-worldgenLoad",
+        site: zE.z,
+        fatal: !1,
+        message: "world-gen worker code could not load",
+        details: XE,
+        error: EE
+      })
+    }
+
+    function NX(EE, mE) {
+      const XE = {
+        wasmBuild: mE.wasm,
+        clientVersion: mE.client
+      };
+      return Gm({
+        kind: "texturePackLoad",
+        code: "CORE-texturePackLoad",
+        site: Om,
+        fatal: !1,
+        message: "texture pack feed code could not load",
+        details: XE,
+        error: EE
+      })
+    }
+
+    function FX(EE, mE, XE, uE) {
+      const OE = {
+        wasmBuild: uE.wasm,
+        clientVersion: uE.client
+      };
+      return Gm({
+        kind: "texturePackKeptOut",
+        code: (0, LE.e)("wasm", EE, mE),
+        site: pm,
+        fatal: !1,
+        message: mE.detail,
+        details: OE,
+        error: XE
+      })
+    }
+
+    function wX(EE, mE) {
+      const {
+        frames: XE,
+        acks: uE,
+        mask: OE,
+        outcome: pE
+      } = EE, lE = {
+        frames: String(XE),
+        acks: String(uE),
+        mask: String(OE),
+        outcome: null !== pE && void 0 !== pE ? pE : "resynced",
+        wasmBuild: mE.wasm,
+        clientVersion: mE.client
+      };
+      return Gm({
+        kind: "recovered",
+        code: "rejoined" === pE ? "CORE-eventOverflowRejoin" : "failed" === pE ? "CORE-eventOverflowFailed" : "CORE-eventOverflow",
+        site: Xm,
+        fatal: !1,
+        message: `the event buffer refused records in ${XE} frames`,
+        details: lE
+      })
+    }
+
+    function GX(EE, mE, XE) {
+      return Gm({
+        kind: "recovered",
+        code: "CORE-workerLost",
+        site: EE,
+        fatal: !1,
+        message: `a ${EE} worker was lost`,
+        details: {
+          reason: mE,
+          wasmBuild: XE.wasm,
+          clientVersion: XE.client
+        }
+      })
+    }
+
+    function vX(EE, mE, XE, uE) {
+      const OE = {
+          reason: EE,
+          pageBuild: uE.build,
+          pageAgeMin: String(Math.floor(uE.ageMs / 6e4)),
+          wasmBuild: XE.wasm,
+          clientVersion: XE.client
+        },
+        pE = mE ? "a world-gen worker's code did not load" : "a world-gen worker was lost";
+      return Gm({
+        kind: "recovered",
+        code: "CORE-worldgenWorkerLost",
+        site: zE.z,
+        fatal: !1,
+        message: pE,
+        details: OE
+      })
+    }
+
+    function nX(EE, mE, XE) {
+      const uE = {
+        wasmBuild: XE.wasm,
+        clientVersion: XE.client
+      };
+      return Gm({
+        kind: "recovered",
+        code: EE,
+        site: zE.n,
+        fatal: !1,
+        message: mE,
+        details: uE
+      })
+    }
+
+    function VX(EE, mE) {
+      const XE = {
+        lastReason: EE,
+        wasmBuild: mE.wasm,
+        clientVersion: mE.client
+      };
+      return Gm({
+        kind: "recovered",
+        code: "CORE-worldgenGaveUp",
+        site: zE.z,
+        fatal: !1,
+        message: "no world-gen worker generated: chunks come whole",
+        details: XE
+      })
+    }
+
+    function YX(EE, mE, XE) {
+      return Gm({
+        kind: "recovered",
+        code: "CORE-memoryShed",
+        site: zE.k,
+        fatal: !1,
+        message: `${(0,BE.r)(EE)}: the session shed load`,
+        details: {
+          cause: EE,
+          ...mE,
+          wasmBuild: XE.wasm,
+          clientVersion: XE.client
+        }
+      })
+    }
+
+    function kX(EE, mE, XE, uE) {
+      var OE, pE;
+      return {
+        game: EE,
+        cause: mE,
+        census: null === XE ? "none" : JSON.stringify(XE),
+        gpu: null !== (OE = null === (pE = (0, bE.q)()) || void 0 === pE ? void 0 : pE.renderer) && void 0 !== OE ? OE : "",
+        browser: (0, AE.L)(),
+        wasmBuild: uE.wasm,
+        clientVersion: uE.client
+      }
+    }
+
+    function rX(EE, mE, XE, uE) {
+      const OE = (0, AE.N)(),
+        pE = {
+          ...kX(EE, mE, XE, uE),
+          renderWarned: String(OE)
+        },
+        lE = `first view drew no whole terrain in ${WE.g/1e3} s, ${mE}${OE?", render warned":""}`;
+      return Gm({
+        kind: "noTerrain",
+        code: "CORE-firstViewNoTerrain",
+        site: lm,
+        fatal: !1,
+        message: lE,
+        details: pE
+      })
+    }
+
+    function ZX(EE, mE, XE, uE, OE) {
+      const pE = {
+          ...kX(EE, XE.cause, uE, OE),
+          waitedMs: String(Math.round(mE.waitedMs)),
+          visibleMs: String(Math.round(mE.visibleMs)),
+          drawnMs: String(Math.round(mE.drawnMs)),
+          frames: String(mE.frames),
+          renderPending: String(XE.renderPending),
+          viewWait: null === XE.wait ? "none" : XE.wait.slice(0, 6).join(",")
+        },
+        lE = (0, QE.i)(mE, XE);
+      return Gm({
+        kind: "viewUnshown",
+        code: "CORE-firstViewUnshown",
+        site: lm,
+        fatal: !1,
+        message: lE,
+        details: pE
+      })
+    }
+
+    function dX(EE, mE, XE, uE) {
+      var OE, pE;
+      const lE = {
+          game: EE,
+          step: mE.step,
+          end: mE.end,
+          matchmaking: String(XE.matchmaking),
+          pack: String(XE.pack),
+          videoAd: XE.videoAd,
+          stepVisibleMs: String(Math.round(mE.stepVisibleMs)),
+          visibleMs: String(Math.round(mE.visibleMs)),
+          stepWaitedMs: String(Math.round(mE.stepWaitedMs)),
+          waitedMs: String(Math.round(mE.waitedMs)),
+          hides: String(mE.hides),
+          seenMs: String(Math.round(mE.seenMs)),
+          rafs: String(mE.rafs),
+          timers: String(mE.timers),
+          timerGapMs: String(Math.round(mE.timerGapMs)),
+          gpu: null !== (OE = null === (pE = (0, bE.q)()) || void 0 === pE ? void 0 : pE.renderer) && void 0 !== OE ? OE : "",
+          browser: (0, AE.L)(),
+          wasmBuild: uE.wasm,
+          clientVersion: uE.client
+        },
+        UE = (0, SE.c)(mE, XE);
+      return Gm({
+        kind: "bootUnshown",
+        code: "CORE-bootUnshown",
+        site: lm,
+        fatal: !1,
+        message: UE,
+        details: lE
+      })
+    }
+
+    function aX(EE, mE, XE, uE, OE) {
+      const pE = (0, JE.c)(),
+        lE = (0, JE.b)(EE, mE, XE, uE, pE),
+        UE = {
+          gpuModel: pE,
+          wasmBuild: OE.wasm,
+          clientVersion: OE.client
+        };
+      return Gm({
+        kind: "mainStall",
+        code: "CORE-mainStall",
+        site: Um,
+        fatal: !1,
+        message: lE,
+        details: UE
+      })
+    }
+    const tX = "pixel_n_change";
+
+    function Eu(EE, mE, XE, uE) {
+      const OE = "CORE-pixelNChange";
+      (0, DE.logClientMeasurement)(tX, uE, {
+        ...XE,
+        code: OE,
+        message: mE
+      });
+      const pE = {
+        ...XE,
+        ...Object.fromEntries(Object.entries(uE).map((EE => {
+          let [mE, XE] = EE;
+          return [mE, String(XE)]
+        })))
+      };
+      return Gm({
+        kind: "pixelNChange",
+        code: OE,
+        site: Cm,
+        fatal: !1,
+        message: mE,
+        details: pE,
+        instance: EE,
+        toTransport: !1
+      })
+    }
+
+    function mu(EE, mE, XE) {
+      return Gm({
+        kind: "recovered",
+        code: "CORE-workerStartTimeout",
+        site: EE,
+        fatal: !1,
+        message: `a ${EE} worker did not start`,
+        details: {
+          waitedMs: String(Math.round(mE)),
+          wasmBuild: XE.wasm,
+          clientVersion: XE.client
+        }
+      })
+    }
+
+    function Xu(EE, mE, XE) {
+      return Gm({
+        kind: "recovered",
+        code: "CORE-replayFault",
+        site: EE,
+        fatal: !1,
+        message: `the replay's ${EE} failed`,
+        details: {
+          wasmBuild: XE.wasm,
+          clientVersion: XE.client
+        },
+        error: mE
+      })
+    }
+
+    function uu(EE, mE) {
+      const XE = {
+          wasmBuild: mE.wasm,
+          clientVersion: mE.client
+        },
+        uE = EE instanceof Error ? EE.message : String(EE);
+      return Gm({
+        kind: "recovered",
+        code: "CORE-cameraDirector",
+        site: qm,
+        fatal: !1,
+        message: "the scripted camera's director threw",
+        details: XE,
+        instance: uE,
+        error: EE
+      })
+    }
+    const Ou = {
+      lost: "render device was lost",
+      frames_refused: "render device refused a frame",
+      start_failed: "renderer couldn't start",
+      pipeline_failed: "renderer's pipeline failed"
+    };
+
+    function pu(EE) {
+      if (0 === EE) return "none";
+      const mE = [60, 600, 3600].find((mE => EE < mE));
+      return void 0 === mE ? "ge3600" : `lt${mE}`
+    }
+
+    function lu(EE, mE) {
+      return null === EE ? "unbound" : (0, TE.h)(mE - EE)
+    }
+    const Uu = ["first", "second", "third"];
+
+    function Du(EE, mE) {
+      var XE;
+      let uE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : performance.now(),
+        OE = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      return [arguments.length > 4 && void 0 !== arguments[4] && arguments[4] ? "light" : "", OE > 0 ? `hidden restore ${null!==(XE=Uu[OE-1])&&void 0!==XE?XE:(0,PE.d)(String(OE))}` : "", 0 !== (EE & eE.ab.RESTORE_UNHELD) ? "restore unheld" : "", 0 !== (EE & eE.ab.LINKS_RUNNING) ? "links running" : "", `frames ${(0,PE.d)(pu(EE&eE.ab.FRAMES))}`, `up ${(0,PE.d)(lu(mE,uE))}`].filter(Boolean).join(", ")
+    }
+    const qu = ", hidden restore fell back: ",
+      Cu = ", reloading on webgpu after a hidden gpu process kill";
+
+    function Iu(EE, mE, XE) {
+      const uE = "lost" === mE && void 0 !== XE ? ` (${XE})` : "";
+      return `the ${EE} ${Ou[mE]}${uE}`
+    }
+    const cu = {
+      adapter: null,
+      boundAtMs: null,
+      indirectHangs: null,
+      restoresSkipped: null
+    };
+
+    function Lu(EE, mE, XE, uE) {
+      var OE;
+      let {
+        restoreLost: pE = !1,
+        adapterRemembered: lE = !1,
+        hiddenKillRetry: UE = !1
+      } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {}, DE = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : performance.now();
+      const qE = null === XE || void 0 === XE ? void 0 : XE.message,
+        CE = "pipeline_failed" === mE ? mE : XE instanceof jE.f ? "timeout" : (0, TE.q)("frames_refused" === mE, "string" === typeof qE ? qE : "", "destroyed" === Au(XE)),
+        IE = null === uE.boundAtMs ? "unbound" : `up${(0,TE.e)(DE-uE.boundAtMs)}`,
+        cE = null === uE.adapter ? "no adapter" : (0, TE.o)(uE.adapter),
+        LE = `${!0===uE.indirectHangs?" ih":""}${!0===uE.restoresSkipped?" nr":""}${pE?" rl":""}${lE?" ar":""}${UE?" hk":""}`,
+        ME = `${CE} ${(0,jE.g)()?"hidden":"visible"} ${IE}${LE} ${cE}`;
+      if ("webgpu" !== EE || "lost" !== mE && "frames_refused" !== mE) return {
+        detail: ME,
+        count: void 0
+      };
+      return {
+        detail: ME,
+        count: {
+          errorKind: "render_lost",
+          error: new Error(ME),
+          code: (0, TE.w)(CE, null !== (OE = uE.boundAtMs) && void 0 !== OE ? OE : DE, DE).code,
+          fields: {
+            renderBackend: nE.e.webgpu
+          }
+        }
+      }
+    }
+
+    function Mu(EE, mE, XE) {
+      const {
+        count: uE
+      } = Lu("webgpu", EE, mE, XE);
+      void 0 !== uE && Ym(uE)
+    }
+    const eu = {
+      samples: null,
+      sunShadows: null,
+      renderDistance: null
+    };
+
+    function Au(EE) {
+      var mE;
+      return null !== (mE = EE instanceof Error ? EE.reason : void 0) && void 0 !== mE ? mE : ""
+    }
+
+    function Pu(EE, mE, uE) {
+      var OE, pE, lE, UE, DE;
+      let {
+        from: qE,
+        cause: IE = "lost",
+        restoreLost: cE = !1,
+        adapterRemembered: LE = !1,
+        error: ME,
+        context: eE = cu,
+        session: oE = eu,
+        hiddenRestores: JE = 0,
+        hiddenKillRetry: bE = !1,
+        hiddenRestoreFallback: HE = null
+      } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, hE = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : performance.now();
+      const {
+        detail: jE,
+        count: zE
+      } = Lu(EE, IE, ME, eE, {
+        restoreLost: cE,
+        adapterRemembered: LE,
+        hiddenKillRetry: bE
+      }, hE), QE = {
+        reloadFrom: null !== qE && void 0 !== qE ? qE : "",
+        losses: String(mE),
+        cause: IE,
+        detail: jE,
+        vendor: null !== (OE = null === (pE = eE.adapter) || void 0 === pE ? void 0 : pE.vendor) && void 0 !== OE ? OE : "",
+        architecture: null !== (lE = null === (UE = eE.adapter) || void 0 === UE ? void 0 : UE.architecture) && void 0 !== lE ? lE : "",
+        indirectHangs: String(eE.indirectHangs),
+        restoresSkipped: String(eE.restoresSkipped),
+        restoreLost: String(cE),
+        adapterRemembered: String(LE),
+        lossReason: Au(ME),
+        hiddenRestores: String(JE),
+        hiddenKillRetry: String(bE),
+        hiddenRestoreFallback: null !== HE && void 0 !== HE ? HE : "",
+        samples: String(oE.samples),
+        sunShadows: String(oE.sunShadows),
+        renderDistance: String(oE.renderDistance),
+        gpuFamily: null !== (DE = (0, CE.f)()) && void 0 !== DE ? DE : "",
+        browser: (0, AE.L)(),
+        siteUsed: yE.siteUsed,
+        wasmBuild: uE.wasm,
+        clientVersion: uE.client
+      }, SE = "webgpu" !== EE && void 0 !== qE ? function(EE, mE, XE, uE) {
+        return `: ${EE}, ${mE?"restore lost":"not restored"}, up ${(0,PE.d)(lu(XE,uE))}`
+      }(qE, cE, eE.boundAtMs, hE) : "", iE = bE ? Cu : "", sE = null === HE ? "" : `${qu}${HE.replaceAll("_"," ")}`, RE = `${Iu(EE,IE)}${SE}${sE}${iE}`, BE = Gm({
+        kind: "recovered",
+        code: "CORE-renderLost",
+        site: Em,
+        fatal: !1,
+        message: RE,
+        details: QE,
+        error: ME,
+        countAs: zE
+      });
+      return Zm("ga", (async () => {
+        const {
+          logError: mE
+        } = await Promise.resolve().then((() => XE(5875))), uE = `${TE.c["webgpu"===EE?"WebGPU":"WebGL2"]}\n Error: ${jE}`;
+        mE("warning", uE), mE("error", uE)
+      })), BE
+    }
+
+    function ou(EE, mE) {
+      var XE, uE;
+      const OE = null === EE.name ? "TEXTURE-sources" : null === EE.url ? "TEXTURE-nourl" : EE.error instanceof xE.e ? `TEXTURE-${EE.error.status}` : "TEXTURE-network",
+        pE = null === EE.name ? "terrain textures could not load" : `terrain texture ${EE.name} could not load`,
+        lE = {
+          texture: null !== (XE = EE.name) && void 0 !== XE ? XE : "",
+          url: null !== (uE = EE.url) && void 0 !== uE ? uE : "",
+          wasmBuild: mE.wasm,
+          clientVersion: mE.client
+        };
+      return Gm({
+        kind: "terrainTexture",
+        code: OE,
+        site: zE.w,
+        fatal: !1,
+        message: pE,
+        details: lE,
+        error: EE.error
+      })
+    }
+    const Ju = {
+      previewAnimations: {
+        site: mm,
+        prefix: "ANIMS",
+        name: "the previews' animations"
+      },
+      builtInAnimations: {
+        site: um,
+        prefix: "BUILTIN",
+        name: "the built-in animations"
+      }
+    };
+
+    function Tu(EE, mE, XE, uE) {
+      const {
+        site: OE,
+        prefix: pE,
+        name: lE
+      } = Ju[EE], {
+        stage: UE,
+        error: DE
+      } = XE;
+      return Gm({
+        kind: EE,
+        code: "decode" === UE ? null === DE ? `${pE}-decode` : `${pE}-trap` : DE instanceof KE.f ? `${pE}-${DE.status}` : `${pE}-network`,
+        site: OE,
+        fatal: !1,
+        message: "decode" === UE ? `${lE} did not decode` : `${lE} could not load`,
+        details: {
+          url: mE,
+          wasmBuild: uE.wasm,
+          clientVersion: uE.client
+        },
+        error: DE
+      })
+    }
+    const yu = "staleBuild";
+
+    function bu(EE, mE, XE) {
+      const uE = {
+          failedSite: EE.site,
+          url: EE.url,
+          from: EE.from,
+          sameBuild: String(EE.from === mE),
+          reloadMs: String(Math.max(0, Date.now() - EE.at)),
+          wasmBuild: XE.wasm,
+          clientVersion: XE.client
+        },
+        OE = `reloaded into a newer build after ${EE.site} failed to load: ${EE.error}`;
+      return Gm({
+        kind: "staleBuild",
+        code: "CORE-staleBuild",
+        site: yu,
+        fatal: !1,
+        message: OE,
+        details: uE
+      })
+    }
+  },
+  41467: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => UE,
+      c: () => pE,
+      e: () => lE
+    });
+    var uE = XE(41090);
+    const OE = {
+      horizontal: 2,
+      vertical: 2
+    };
+
+    function pE(EE) {
+      return EE()
+    }
+
+    function lE(EE, mE) {
+      return null === mE ? EE : {
+        horizontal: Math.min(EE.horizontal, mE.horizontal),
+        vertical: Math.min(EE.vertical, mE.vertical)
+      }
+    }
+    class UE {
+      constructor(EE, mE, XE, uE) {
+        let pE = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
+        this.on = EE, this.signals = mE, this.clock = XE, this.onCeiling = uE, this.log = pE, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = EE => this.pacing() || this.held ? new Promise(((mE, XE) => {
+          this.queue.push((() => {
+            let uE;
+            try {
+              uE = EE()
+            } catch (OE) {
+              uE = Promise.reject(OE)
+            }
+            return uE.then(mE, XE)
+          })), this.pump()
+        })) : EE(), this.ceiling = EE ? {
+          ...OE
+        } : null
+      }
+      join() {
+        if (!this.on) return;
+        this.end(), this.joinedAt = this.clock.now(), this.viewed = !1, this.loadsReleased = !1, this.lastStepAt = this.joinedAt, this.rings = 0, this.lastLogAt = this.joinedAt, this.shedsAtJoin = this.signals.sheds(), this.shedLogged = !1, this.signals.resetBaseline();
+        const EE = this.reachableTarget();
+        this.setCeiling(null !== EE && DE(OE, EE) ? null : {
+          ...OE
+        }), this.scheduleCheck(), this.log("holding the render distance and pacing loads")
+      }
+      view() {
+        null !== this.joinedAt && (this.viewed = !0)
+      }
+      leave() {
+        let EE = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        null !== this.joinedAt && (EE ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
+      }
+      releaseHeld() {
+        this.held && this.drainBacklog()
+      }
+      setTarget(EE) {
+        this.target = {
+          ...EE
+        }
+      }
+      distanceCeiling() {
+        return null === this.ceiling ? null : {
+          ...this.ceiling
+        }
+      }
+      pacing() {
+        return null !== this.joinedAt && this.viewed && !this.loadsReleased
+      }
+      get waiting() {
+        return this.queue.length
+      }
+      sessionStopped() {
+        this.queue.length > 0 && this.log(`${this.queue.length} waiting loads dropped: the session stopped`), this.queue.length = 0, this.held = !1, this.generation++, this.running = 0, this.draining = !1, this.pressureSince = null, this.cancelPump(), null !== this.joinedAt && this.endPacing()
+      }
+      sessionPace() {
+        const {
+          generation: EE
+        } = this;
+        return mE => EE !== this.generation ? new Promise((() => {})) : this.pace(mE)
+      }
+      check() {
+        if (null === this.joinedAt) return;
+        const EE = this.clock.now(),
+          mE = EE - this.joinedAt,
+          XE = mE >= 36e4,
+          uE = XE ? !this.gcHigh() : this.calm();
+        mE >= 3e4 && this.signals.markBaseline(), EE - this.lastLogAt >= 3e4 && (this.lastLogAt = EE, this.logState(mE)), !this.loadsReleased && mE >= 18e4 && uE && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(mE/1e3)} s after the join`), this.drainBacklog());
+        const {
+          ceiling: OE
+        } = this, pE = this.reachableTarget(), lE = this.signals.sheds() > this.shedsAtJoin;
+        if (lE && null !== OE && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(mE/1e3)} s after the join`)), null !== OE && null !== pE && !lE && uE && mE >= 9e4 && EE - this.lastStepAt >= 3e4) {
+          var UE;
+          const uE = function(EE, mE) {
+            return EE.horizontal < mE.horizontal ? {
+              horizontal: EE.horizontal + 1,
+              vertical: EE.vertical
+            } : EE.vertical < mE.vertical ? {
+              horizontal: EE.horizontal,
+              vertical: EE.vertical + 1
+            } : null
+          }(OE, pE);
+          null === uE ? (this.lastStepAt = EE, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(mE/1e3)} s after the join`)) : (XE || (null !== (UE = this.signals.headroomBytes()) && void 0 !== UE ? UE : 1) > 0) && (this.lastStepAt = EE, this.rings++, this.setCeiling(DE(uE, pE) ? null : uE), this.log(`ring ${this.rings} up: render distance [${uE.horizontal}, ${uE.vertical}] of [${pE.horizontal}, ${pE.vertical}], ${Math.round(mE/1e3)} s after the join${XE?" (backstop)":""}`))
+        }
+        var qE;
+        if (this.loadsReleased && (null === this.ceiling || lE)) return this.log(`done ${Math.round(mE/1e3)} s after the join: rings ${this.rings}`), null === (qE = this.stopCheck) || void 0 === qE || qE.call(this), void(this.stopCheck = null);
+        this.scheduleCheck()
+      }
+      scheduleCheck() {
+        var EE;
+        null === (EE = this.stopCheck) || void 0 === EE || EE.call(this), this.stopCheck = this.clock.after(1e3, (() => {
+          this.stopCheck = null, this.check()
+        }))
+      }
+      logState(EE) {
+        const mE = this.signals.gc(),
+          XE = this.signals.headroomBytes(),
+          OE = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
+        this.log(`${Math.round(EE/1e3)} s: rings ${this.rings}, ceiling ${OE}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===mE?"-":mE.full30s}${!0===(null===mE||void 0===mE?void 0:mE.high)?" high":""}, headroom ` + (null === XE ? "-" : `${Math.round(XE/uE.f)} MiB`))
+      }
+      snapshot() {
+        var EE, mE;
+        return null === this.joinedAt ? {} : {
+          rampS: Math.round((this.clock.now() - this.joinedAt) / 1e3),
+          rampRings: this.rings,
+          rampCeiling: null !== (EE = null === (mE = this.ceiling) || void 0 === mE ? void 0 : mE.horizontal) && void 0 !== EE ? EE : -1,
+          rampPaced: this.pacing()
+        }
+      }
+      calm() {
+        const EE = this.signals.gc();
+        return null === EE || EE.full30s <= 1 && !EE.high
+      }
+      gcHigh() {
+        var EE;
+        return !0 === (null === (EE = this.signals.gc()) || void 0 === EE ? void 0 : EE.high)
+      }
+      setCeiling(EE) {
+        this.ceiling = EE, this.onCeiling(null === EE ? null : {
+          ...EE
+        })
+      }
+      end() {
+        this.endPacing(), this.drainBacklog()
+      }
+      endPacing() {
+        var EE, mE, XE;
+        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (EE = this.stopCheck) || void 0 === EE || EE.call(this), this.stopCheck = null, null !== this.ceiling && (mE = this.ceiling, XE = OE, mE.horizontal === XE.horizontal && mE.vertical === XE.vertical) || this.setCeiling({
+          ...OE
+        })
+      }
+      drainBacklog() {
+        this.held = !1, this.draining = this.queue.length > 0, this.pump()
+      }
+      reachableTarget() {
+        return null === this.target ? null : this.signals.reachable(this.target)
+      }
+      pump() {
+        if (this.cancelPump(), this.held) return;
+        const EE = this.pacing() || this.draining;
+        for (; this.queue.length > 0 && (!EE || 0 === this.running);) {
+          if (this.pacing() && !this.calm()) {
+            const EE = this.clock.now();
+            if (this.pressureSince ??= EE, EE - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
+              this.stopPump = null, this.pump()
+            })))
+          }
+          this.pressureSince = null;
+          const EE = this.queue.shift();
+          if (void 0 === EE) return;
+          this.start(EE)
+        }
+        0 === this.queue.length && (this.draining = !1)
+      }
+      cancelPump() {
+        var EE;
+        null === (EE = this.stopPump) || void 0 === EE || EE.call(this), this.stopPump = null
+      }
+      start(EE) {
+        this.running++;
+        const {
+          generation: mE
+        } = this;
+        let XE = !1,
+          uE = null;
+        const OE = () => {
+          var EE;
+          XE || (XE = !0, null === (EE = uE) || void 0 === EE || EE(), mE === this.generation && (this.running--, this.pump()))
+        };
+        uE = this.clock.after(1e4, OE), EE().finally(OE)
+      }
+    }
+
+    function DE(EE, mE) {
+      return mE.horizontal <= EE.horizontal && mE.vertical <= EE.vertical
+    }
+  },
+  41416: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => UE,
+      g: () => OE,
+      k: () => lE,
+      m: () => DE
+    });
+    var uE = XE(7849);
+    const OE = 3e4,
+      pE = 900;
+
+    function lE(EE, mE) {
+      const XE = null === EE ? 0 : mE - EE;
+      return XE <= pE ? XE : 0
+    }
+    class UE {
+      constructor(EE) {
+        this.AI = EE, this.waitedMs = 0, this.lastMs = null
+      }
+      frame(EE, mE) {
+        return !!mE || (this.waitedMs += lE(this.lastMs, EE), this.lastMs = EE, !(this.waitedMs < OE) && (this.AI(), !0))
+      }
+    }
+
+    function DE(EE, mE) {
+      return 0 === (EE & uE.fb.ChunkRequested) ? "no_chunk_request" : 0 === (EE & uE.fb.ChunkStored) ? "chunk_not_stored" : 0 === (EE & uE.fb.MeshLanded) ? "not_meshed" : null === mE ? "no_frame_drawn" : 0 === mE.terrainParts ? "no_terrain_parts" : mE.terrainCompiling > 0 ? "terrain_compiling" : mE.terrainOpaque + mE.terrainTransparent === 0 ? "terrain_not_drawn" : "view_incomplete"
+    }
+  },
+  41411: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => DE,
+      d: () => lE,
+      g: () => IE,
+      i: () => CE,
+      j: () => qE
+    });
+    var uE = XE(937),
+      OE = XE(41416);
+    const pE = ["view", "startup", "skipped"];
+
+    function lE(EE) {
+      let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : EE;
+      return 0 === EE.clientWidth || 0 === EE.clientHeight || 0 === mE.width || 0 === mE.height
+    }
+
+    function UE(EE) {
+      if (null === EE) return "none";
+      const [mE, XE, uE, OE] = EE, pE = [
+        ["link", mE],
+        ["terrain", XE],
+        ["held", uE],
+        ["other", OE]
+      ];
+      let lE = "none",
+        UE = 0;
+      for (const [DE, qE] of pE) qE > UE && (lE = DE, UE = qE);
+      return lE
+    }
+    class DE {
+      constructor(EE) {
+        this.gap = EE, this.chunkAtMs = null, this.lastFrameMs = null, this.drawnMs = 0, this.frames = 0, this.visibleFromMs = null, this.undrawn = {
+          view: 0,
+          startup: 0,
+          skipped: 0
+        }, this.over = !1
+      }
+      get open() {
+        return null !== this.chunkAtMs && !this.over
+      }
+      playerChunk(EE, mE) {
+        null !== this.chunkAtMs || this.over || (this.chunkAtMs = EE, mE || this.pageShown(EE))
+      }
+      pageShown(EE) {
+        this.open && null === this.visibleFromMs && (this.visibleFromMs = EE, this.gap.restart(EE))
+      }
+      animationFrame(EE, mE, XE) {
+        !this.open || null === this.visibleFromMs || EE <= this.visibleFromMs || (this.gap.animationFrame(), "paced" === mE ? this.gap.paced() : "skipped" === mE ? this.undrawn.skipped++ : "none" === mE && this.undrawn[XE ? "startup" : "view"]++)
+      }
+      frame(EE) {
+        this.open && (this.drawnMs += (0, OE.k)(this.lastFrameMs, EE), this.lastFrameMs = EE, this.frames++)
+      }
+      shown() {
+        this.over = !0, this.gap.stop()
+      }
+      end(EE, mE) {
+        if (null === this.chunkAtMs || this.over) return null;
+        if (this.over = !0, "ad" === EE) return this.gap.stop(), null;
+        const XE = null === this.visibleFromMs ? null : this.gap.words(!1, mE);
+        return this.gap.stop(), {
+          end: EE,
+          waitedMs: Math.max(mE - this.chunkAtMs, 0),
+          visibleMs: null === this.visibleFromMs ? 0 : Math.max(mE - this.visibleFromMs, 0),
+          drawnMs: this.drawnMs,
+          frames: this.frames,
+          undrawn: {
+            ...this.undrawn
+          },
+          page: XE
+        }
+      }
+    }
+
+    function qE(EE) {
+      return EE < 5e3 ? "brief" : EE < 15e3 ? "short" : EE < 6e4 ? "long" : "very_long"
+    }
+
+    function CE(EE, mE) {
+      var XE, uE;
+      const OE = [...null === EE.page ? [] : EE.page.split(" "), ...pE.filter((mE => EE.undrawn[mE] > 0)).map((EE => `undrawn:${EE}`)), ...mE.canvasEmpty ? ["canvas:empty"] : []];
+      return IE([
+        ["", `first view unshown, ${mE.cause}, ended ${EE.end}`],
+        [", ", 0 === EE.visibleMs ? "visible none" : `visible ${qE(EE.visibleMs)}`],
+        [", ", 0 === EE.frames ? "no frames" : `drew ${qE(EE.drawnMs)}`], ...OE.map(((EE, mE) => [0 === mE ? ", " : " ", EE])), [", ", `waited ${qE(EE.waitedMs)}`],
+        [", ", mE.bound ? "bound" : "unbound"], ...mE.preload ? [
+          [", ", "preload"]
+        ] : [],
+        [", ", mE.startupLoaded ? "startup in" : "startup out"],
+        [", ", mE.renderPending > 0 ? "render pending" : "render resolved"],
+        [", ", `lacked ${UE(mE.wait)}${(null!==(XE=null===(uE=mE.wait)||void 0===uE?void 0:uE[4])&&void 0!==XE?XE:0)>0?" gapped":""}`]
+      ])
+    }
+
+    function IE(EE) {
+      let mE = "";
+      for (const [XE, OE] of EE) {
+        const EE = mE + XE + OE;
+        if (EE.length > uE.pb) break;
+        mE = EE
+      }
+      return mE
+    }
+  },
+  41428: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => uE,
+      d: () => PE,
+      f: () => eE,
+      h: () => AE,
+      l: () => cE,
+      m: () => LE,
+      q: () => CE,
+      r: () => IE,
+      u: () => ME
+    });
+    class uE extends Error {
+      constructor(EE) {
+        super(`the join's code did not load: ${EE instanceof Error?EE.message:String(EE)}`, {
+          cause: EE
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === EE || void 0 === EE ? void 0 : EE.request
+      }
+    }
+    let OE = null,
+      pE = null,
+      lE = null;
+    const UE = [];
+    let DE = null;
+
+    function qE(EE, mE) {
+      try {
+        EE(mE)
+      } catch (XE) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", XE)
+      }
+    }
+
+    function CE() {
+      return DE
+    }
+
+    function IE(EE) {
+      null === DE ? UE.push(EE) : qE(EE, DE)
+    }
+
+    function cE(EE) {
+      return OE ??= Promise.all([XE.e(100), XE.e(131), XE.e(208), XE.e(104), XE.e(249), XE.e(296), XE.e(281), XE.e(129), XE.e(337), XE.e(338), XE.e(109), XE.e(110), XE.e(279), XE.e(253), XE.e(58), XE.e(121), XE.e(340), XE.e(325), XE.e(160), XE.e(295), XE.e(341), XE.e(80)]).then((() => XE(44816))).then((mE => {
+        mE.loadAudio(EE), DE = mE;
+        for (const EE of UE.splice(0)) qE(EE, mE);
+        return mE
+      })).catch((EE => {
+        throw OE = null, EE
+      })), OE
+    }
+    async function LE(EE, mE) {
+      try {
+        const XE = await cE(EE);
+        await XE.loadClientGame(mE)
+      } catch (XE) {
+        throw new uE(XE)
+      }
+    }
+
+    function ME(EE, mE) {
+      pE = {
+        running: EE,
+        shell: mE
+      }
+    }
+
+    function eE() {
+      return lE
+    }
+    async function AE(EE) {
+      const mE = pE;
+      if ((null === mE || void 0 === mE ? void 0 : mE.running) !== EE) throw new Error("the core's session has ended");
+      const XE = await cE(mE.shell.audio).catch((EE => {
+        throw new uE(EE)
+      }));
+      if (null !== lE) return lE;
+      if (pE !== mE || EE.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (lE = XE.startGameHost(EE, mE.shell), null === lE) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return lE
+    }
+
+    function PE() {
+      null !== lE && (null !== DE ? DE.endGameHost(lE) : lE.closeGame()), lE = null, pE = null
+    }
+  },
+  41430: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => qE,
+      g: () => pE,
+      h: () => lE,
+      l: () => OE,
+      n: () => LE,
+      p: () => CE,
+      s: () => DE,
+      u: () => cE,
+      v: () => IE,
+      z: () => UE
+    });
+    var uE = XE(2512);
+    const OE = new Uint8Array([12]),
+      pE = 2e3,
+      lE = 257;
+
+    function UE(EE) {
+      const mE = new Uint8Array(4);
+      return new DataView(mE.buffer).setUint32(0, EE, !0), mE
+    }
+    class DE extends Error {
+      constructor() {
+        super("the game was left while it reconnected"), this.name = "AbortError"
+      }
+    }
+    class qE extends Error {
+      constructor(EE, mE) {
+        let XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          uE = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          OE = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        super(EE), this.stage = mE, this.code = XE, this.serverText = uE, this.socketOpened = OE, this.name = "JoinError"
+      }
+    }
+    class CE extends Error {
+      constructor(EE) {
+        super(EE), this.final = !0, this.name = "ResumeRefusedError"
+      }
+    }
+    class IE extends Error {
+      constructor(EE) {
+        super((0, uE.e)(EE), {
+          cause: EE
+        }), this.name = "TrafficCheckError"
+      }
+    }
+    class cE extends Error {
+      constructor(EE, mE, XE) {
+        let uE = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        super(EE, {
+          cause: XE
+        }), this.networkLost = mE, this.httpStatus = uE, this.name = "SeatRequestError"
+      }
+    }
+    class LE extends Error {
+      constructor(EE, mE) {
+        let XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        super(EE), this.code = mE, this.serverText = XE, this.name = "MatchmakeError"
+      }
+    }
+  },
+  41432: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => AE,
+      j: () => PE,
+      h: () => eE
+    });
+    var uE = XE(4518),
+      OE = XE(3436),
+      pE = XE(12858),
+      lE = XE(9602),
+      UE = XE(41436);
+    const DE = {
+        seat: "seat_timeout",
+        socket_unopened: "socket_timeout_unopened",
+        socket: "socket_timeout"
+      },
+      qE = {
+        seat: "seat_lost",
+        socket_unopened: "socket_unopened",
+        socket: "socket_closed"
+      };
+
+    function CE(EE, mE) {
+      if (EE instanceof lE.d) return {
+        at: DE[mE],
+        code: 0
+      };
+      const XE = (0, pE.h)(EE),
+        uE = "number" === typeof XE ? XE : 0;
+      return null !== (0, UE.d)(uE).name ? {
+        at: "refused",
+        code: uE
+      } : {
+        at: qE[mE],
+        code: uE
+      }
+    }
+    var IE = XE(41430),
+      cE = XE(41439);
+    const LE = "seat reservation expired.",
+      ME = "early_leave";
+
+    function eE(EE) {
+      if (EE instanceof lE.d) return "expected";
+      if (EE instanceof IE.u) return EE.networkLost ? "expected" : "unrecognised";
+      if (EE instanceof IE.e) {
+        if ("closed" === EE.stage && (0 === EE.code || (0, OE.f)(EE.code))) return "expected";
+        if ("roomError" === EE.stage && (EE.serverText === LE || EE.serverText === ME)) return "expected"
+      }
+      return EE instanceof IE.e || EE instanceof IE.n ? null === (0, UE.d)(EE.code).name ? "unrecognised" : "known" : (0, uE.d)(EE) ? "expected" : EE instanceof IE.v || EE instanceof cE.b ? "known" : "unrecognised"
+    }
+
+    function AE(EE) {
+      return EE instanceof lE.d ? "timedOut" : "expected" !== eE(EE) || (0, uE.d)(EE) || EE instanceof IE.e && 1001 === EE.code ? void 0 : "failed"
+    }
+
+    function PE(EE) {
+      return EE instanceof IE.e && "attach" !== EE.stage ? CE(EE, "closed" !== EE.stage || EE.socketOpened ? "socket" : "socket_unopened") : EE instanceof IE.u ? {
+        at: "seat_lost",
+        code: EE.httpStatus
+      } : EE instanceof IE.n || EE instanceof lE.d ? CE(EE, EE instanceof lE.d ? EE.leg : "seat") : void 0
+    }
+  },
+  41444: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => CE,
+      f: () => cE,
+      h: () => IE
+    });
+    var uE = XE(51);
+    const OE = "wasmJoinWarm",
+      pE = 8,
+      lE = 64;
+
+    function UE(EE) {
+      return "number" === typeof EE && Number.isInteger(EE) && EE >= 0 && EE <= 4294967295
+    }
+
+    function DE(EE) {
+      if ("object" !== typeof EE || null === EE) return !1;
+      const {
+        game: mE,
+        codes: XE
+      } = EE;
+      return "string" === typeof mE && "" !== mE && Array.isArray(XE) && XE.every(UE)
+    }
+
+    function qE(EE) {
+      const mE = EE.getItem(OE);
+      return Array.isArray(mE) ? mE.filter(DE).slice(0, pE) : []
+    }
+
+    function CE(EE) {
+      var mE;
+      const XE = qE(arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uE.f),
+        OE = null === EE ? XE[0] : XE.find((mE => mE.game === EE));
+      return Uint32Array.from(null !== (mE = null === OE || void 0 === OE ? void 0 : OE.codes.slice(0, lE)) && void 0 !== mE ? mE : [])
+    }
+
+    function IE() {
+      var EE, mE;
+      return null !== (EE = null === (mE = qE(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uE.f)[0]) || void 0 === mE ? void 0 : mE.game) && void 0 !== EE ? EE : null
+    }
+
+    function cE(EE, mE) {
+      let XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : uE.f;
+      const DE = Array.from(mE).filter(UE).slice(0, lE);
+      if ("" === EE || 0 === DE.length) return;
+      const CE = qE(XE).filter((mE => mE.game !== EE));
+      XE.setItem(OE, [{
+        game: EE,
+        codes: DE
+      }, ...CE].slice(0, pE))
+    }
+  },
+  41459: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => qE,
+      e: () => CE,
+      g: () => ME,
+      i: () => cE
+    });
+    var uE = XE(3375),
+      OE = XE(7843),
+      pE = XE(41467),
+      lE = XE(41474),
+      UE = XE(41478),
+      DE = XE(41095);
+    const qE = 395,
+      CE = 2147483648,
+      IE = new Uint8Array(0);
+    class cE extends Error {
+      constructor() {
+        super(...arguments), this.name = "ModelRingError"
+      }
+    }
+    class LE extends Error {
+      constructor() {
+        super(...arguments), this.name = "ModelPackRefusedError"
+      }
+    }
+    class ME {
+      constructor(EE, mE, XE) {
+        var uE, OE, UE, DE, qE;
+        let CE = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+        this.files = EE, this.onFailure = XE, this.ready = [], this.pending = new Map, this.written = new Map, this.drawn = new Map, this.undrawn = new Set, this.II = new Map, this.keptTotal = 0, this.refusedPack = new Map, this.startupLeft = void 0, this.fetchFile = void 0, this.build = void 0, this.onWritten = void 0, this.onTaken = void 0, this.onPackFileFailed = void 0, this.refreshes = 0, this.nextSeq = 1;
+        const IE = null !== (uE = CE.pace) && void 0 !== uE ? uE : pE.c,
+          cE = null !== (OE = CE.fetchFile) && void 0 !== OE ? OE : EE => (0, lE.j)(EE);
+        this.fetchFile = EE => IE((() => cE(EE))), this.build = (EE, XE) => IE((() => mE(EE, XE))), this.onWritten = null !== (UE = CE.onWritten) && void 0 !== UE ? UE : null, this.onTaken = null !== (DE = CE.onTaken) && void 0 !== DE ? DE : null, this.onPackFileFailed = null !== (qE = CE.onPackFileFailed) && void 0 !== qE ? qE : null, this.startupLeft = new Set(EE.startup);
+        for (const pE of EE.startup) this.request(pE)
+      }
+      get startupDone() {
+        return 0 === this.startupLeft.size
+      }
+      get waiting() {
+        return this.ready.length
+      }
+      get asking() {
+        return this.pending.size
+      }
+      get inFlight() {
+        return this.pending.size - this.ready.length
+      }
+      get unanswered() {
+        return this.written.size
+      }
+      get keptBytes() {
+        return this.keptTotal
+      }
+      drawnUrl(EE) {
+        return this.drawn.get(EE)
+      }
+      request(EE) {
+        const mE = this.pending.get(EE);
+        if (!0 === (null === mE || void 0 === mE ? void 0 : mE.ask)) return;
+        const XE = this.zI(EE, !0);
+        XE.recheck = void 0 !== mE;
+        const uE = this.drawn.get(EE);
+        if (void 0 !== uE) return XE.held = !0, XE.recheck = !0, void this.fetch(EE, XE, uE);
+        this.fetchWanted(EE, XE)
+      }
+      async refresh() {
+        const EE = ++this.refreshes,
+          mE = new Set;
+        for (const pE of [this.drawn.keys(), this.written.keys(), this.pending.keys(), this.undrawn.values()])
+          for (const EE of pE) 0 === (EE & lE.f) && mE.add(EE);
+        const XE = [...mE];
+        let uE;
+        try {
+          uE = await Promise.all(XE.map((EE => this.wanted(EE))))
+        } catch {
+          return null
+        }
+        if (EE !== this.refreshes) return null;
+        const OE = {
+          resent: 0,
+          refetched: 0,
+          delivered: XE.filter((EE => this.drawn.has(EE))).length
+        };
+        return XE.forEach(((EE, mE) => {
+          const {
+            url: XE,
+            inPlaceOf: pE
+          } = uE[mE], lE = this.pending.get(EE);
+          if (void 0 !== lE) {
+            if (lE.held || void 0 === lE.url) return void(lE.recheck = !0);
+            if (lE.url === XE) return;
+            OE.refetched++;
+            const mE = this.zI(EE, lE.ask);
+            return mE.recheck = lE.recheck, void this.fetch(EE, mE, XE, pE)
+          }
+          const UE = this.written.get(EE);
+          void 0 === UE ? this.drawn.get(EE) !== (null !== XE && void 0 !== XE ? XE : void 0) && (OE.resent++, this.fetch(EE, this.zI(EE, !1), XE, pE)) : UE.url !== (null !== XE && void 0 !== XE ? XE : "") && (UE.attempt.recheck = !0)
+        })), OE
+      }
+      taken(EE, mE) {
+        const XE = new Set,
+          uE = new Set;
+        for (const OE of Array.from(mE)) 0 === (OE & CE) ? XE.add(OE) : uE.add((OE & ~CE) >>> 0);
+        for (const [OE, pE] of this.written) pE.seq > EE || (this.written.delete(OE), XE.has(pE.seq) ? this.refusedFile(OE, pE) : this.takenFile(OE, pE, !pE.empty && !uE.has(pE.seq)))
+      }
+      takenFile(EE, mE, XE) {
+        const {
+          attempt: uE
+        } = mE;
+        if (XE) {
+          var OE;
+          this.drawn.set(EE, mE.url), this.undrawn.delete(EE), void 0 !== uE.inPlaceOf ? this.refusedPack.set(EE, uE.inPlaceOf) : uE.held || this.refusedPack.delete(EE), null === (OE = this.onTaken) || void 0 === OE || OE.call(this, EE, !0);
+          const XE = this.pending.get(EE);
+          if (!0 === (null === XE || void 0 === XE ? void 0 : XE.held) && XE.url !== mE.url) {
+            const XE = this.zI(EE, !0);
+            XE.held = !0, XE.recheck = !0, this.fetch(EE, XE, mE.url)
+          }
+        } else {
+          var pE;
+          this.drawn.has(EE) || this.undrawn.add(EE), null === (pE = this.onTaken) || void 0 === pE || pE.call(this, EE, !1)
+        }
+        uE.recheck && this.resendIfChanged(EE)
+      }
+      refusedFile(EE, mE) {
+        var XE, uE;
+        if (null === (XE = this.onTaken) || void 0 === XE || XE.call(this, EE, !1), this.refusedPack.set(EE, mE.url), this.pending.has(EE)) return void(null === (uE = this.onPackFileFailed) || void 0 === uE || uE.call(this, EE, eE(mE.url)));
+        const OE = this.zI(EE, mE.attempt.ask);
+        OE.recheck = mE.attempt.recheck, this.afterRefusal(EE, OE, mE.url)
+      }
+      async afterRefusal(EE, mE, XE) {
+        var uE;
+        let OE;
+        try {
+          OE = await this.wanted(EE)
+        } catch (pE) {
+          return void(this.pending.get(EE) === mE && this.giveUp(EE, mE, XE, pE))
+        }
+        this.pending.get(EE) === mE && (OE.inPlaceOf !== XE ? mE.ask || (null !== (uE = OE.url) && void 0 !== uE ? uE : void 0) !== this.drawn.get(EE) ? this.fetch(EE, mE, OE.url, OE.inPlaceOf) : this.pending.delete(EE) : this.fallBack(EE, mE, XE, eE(XE)))
+      }
+      zI(EE, mE) {
+        const XE = {
+          url: void 0,
+          ask: mE,
+          held: !1,
+          recheck: !1,
+          inPlaceOf: void 0
+        };
+        this.pending.set(EE, XE);
+        for (let uE = this.ready.length - 1; uE >= 0; uE--) this.ready[uE].file === EE && this.ready.splice(uE, 1);
+        return XE
+      }
+      async wanted(EE) {
+        const mE = await this.files.url(EE);
+        return null !== mE && this.refusedPack.get(EE) === mE ? {
+          url: await this.files.shippedUrl(EE),
+          inPlaceOf: mE
+        } : {
+          url: mE,
+          inPlaceOf: void 0
+        }
+      }
+      fetchWanted(EE, mE) {
+        const XE = this.files.url(EE);
+        XE instanceof Promise ? XE.then((XE => {
+          this.fetchFound(EE, mE, XE)
+        }), (XE => {
+          this.pending.get(EE) === mE && this.giveUp(EE, mE, "", XE)
+        })) : this.fetchFound(EE, mE, XE)
+      }
+      fetchFound(EE, mE, XE) {
+        null !== XE && this.refusedPack.get(EE) === XE ? Promise.resolve(this.files.shippedUrl(EE)).then((uE => {
+          this.fetch(EE, mE, uE, XE)
+        }), (uE => {
+          this.pending.get(EE) === mE && this.giveUp(EE, mE, XE, uE)
+        })) : this.fetch(EE, mE, XE)
+      }
+      fetch(EE, mE, XE, uE) {
+        this.pending.get(EE) === mE && (mE.url = XE, mE.inPlaceOf = uE, null !== XE ? this.load(EE, mE, XE) : this.buildFile(EE, mE, "", IE))
+      }
+      load(EE, mE, XE) {
+        const uE = this.II.get(EE);
+        (null === uE || void 0 === uE ? void 0 : uE.url) !== XE ? this.fetchFile(XE).then((uE => {
+          var OE, pE;
+          this.pending.get(EE) === mE && (this.keptTotal += uE.byteLength - (null !== (OE = null === (pE = this.II.get(EE)) || void 0 === pE ? void 0 : pE.glb.byteLength) && void 0 !== OE ? OE : 0), this.II.set(EE, {
+            url: XE,
+            glb: uE
+          }), this.buildFile(EE, mE, XE, uE))
+        }), (uE => {
+          this.pending.get(EE) === mE && this.fallBack(EE, mE, XE, uE)
+        })) : this.buildFile(EE, mE, XE, uE.glb)
+      }
+      buildFile(EE, mE, XE, uE) {
+        let OE = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const pE = uE.byteLength > 0 && (0, lE.l)(XE) ? (EE | lE.d) >>> 0 : EE;
+        this.queueRecord(EE, mE, XE, uE, this.build(pE, uE), OE)
+      }
+      queueRecord(EE, mE, XE, uE, pE, lE) {
+        pE.then((pE => {
+          if (this.pending.get(EE) !== mE) return;
+          if (OE.D + (0, OE.Ce)(pE.byteLength) > OE.Rc) return void this.ringRefused(EE, mE, XE, new cE(`${AE(XE)}'s record is ${pE.byteLength-UE.d} bytes, past the cmd ring's ${OE.Rc}`), lE);
+          const DE = {
+            file: EE,
+            url: XE,
+            payload: pE,
+            glb: uE,
+            attempt: mE
+          };
+          lE ? this.ready.unshift(DE) : this.ready.push(DE)
+        }))
+      }
+      async fallBack(EE, mE, XE, uE) {
+        var OE;
+        let pE = null,
+          lE = uE;
+        try {
+          pE = await this.files.shippedUrl(EE)
+        } catch (UE) {
+          lE = UE
+        }
+        this.pending.get(EE) === mE && (null !== pE && pE !== XE ? (null === (OE = this.onPackFileFailed) || void 0 === OE || OE.call(this, EE, uE), mE.ask || this.drawn.get(EE) !== pE ? (mE.url = pE, mE.inPlaceOf = XE, this.load(EE, mE, pE)) : this.pending.delete(EE)) : this.giveUp(EE, mE, XE, lE))
+      }
+      ringRefused(EE, mE, XE, uE) {
+        let OE = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        (0, lE.l)(XE) ? this.fallBack(EE, mE, XE, uE): this.giveUp(EE, mE, XE, uE, OE)
+      }
+      giveUp(EE, mE, XE, OE) {
+        let pE = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        this.onFailure({
+          file: EE,
+          url: AE(XE),
+          error: OE,
+          startup: this.startupLeft.has(EE)
+        }), mE.ask || !this.drawn.has(EE) ? (0, uE.Q)(OE) ? this.queueRecord(EE, mE, XE, IE, Promise.resolve((0, UE.m)(EE, (0, DE.k)(OE))), pE) : this.buildFile(EE, mE, XE, IE, pE) : this.pending.delete(EE)
+      }
+      async resendIfChanged(EE) {
+        var mE;
+        if (0 !== (EE & lE.f)) return;
+        let XE;
+        try {
+          XE = await this.wanted(EE)
+        } catch {
+          return
+        }(null !== (mE = XE.url) && void 0 !== mE ? mE : void 0) === this.drawn.get(EE) || this.pending.has(EE) || this.written.has(EE) || this.fetch(EE, this.zI(EE, !1), XE.url, XE.inPlaceOf)
+      }
+      drain(EE) {
+        let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        if (null === EE) return;
+        let XE = 0,
+          uE = 0;
+        for (; uE < this.ready.length && XE < 262144;) {
+          const lE = this.ready[uE];
+          if (this.written.has(lE.file)) {
+            uE++;
+            continue
+          }
+          const DE = this.nextSeq;
+          new DataView(lE.payload.buffer, lE.payload.byteOffset, lE.payload.byteLength).setUint32(UE.h, DE, !0);
+          const IE = lE.attempt.held && lE.glb.byteLength > 0 && this.drawn.get(lE.file) === lE.url;
+          if (EE(qE, IE ? 1 : 0, lE.payload)) {
+            if (this.nextSeq = DE >= CE - 1 ? 1 : DE + 1, this.ready.splice(uE, 1), XE += lE.payload.byteLength, this.pending.delete(lE.file), this.startupLeft.delete(lE.file), this.written.set(lE.file, {
+                seq: DE,
+                url: lE.url,
+                empty: 0 === lE.glb.byteLength,
+                attempt: lE.attempt
+              }), lE.glb.byteLength > 0) try {
+              var OE;
+              null === (OE = this.onWritten) || void 0 === OE || OE.call(this, lE.file, lE.glb)
+            } catch (pE) {
+              console.warn("ModelFeed: reading the file's images failed", pE)
+            }
+          } else {
+            if (null === mE || 0 === lE.glb.byteLength || mE(lE.payload.byteLength)) return;
+            this.ready.splice(uE, 1);
+            const EE = new cE(`${AE(lE.url)}'s record is ${lE.payload.byteLength-UE.d} bytes, more than the cmd ring can grow to take`);
+            this.ringRefused(lE.file, lE.attempt, lE.url, EE, !0)
+          }
+        }
+      }
+    }
+
+    function eE(EE) {
+      return new LE(`presentation refused ${AE(EE)}`)
+    }
+
+    function AE(EE) {
+      return EE.startsWith("data:") ? `${EE.slice(0,Math.min(Math.max(EE.indexOf(","),5),64))},...` : EE
+    }
+  },
+  41474: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => lE,
+      f: () => pE,
+      j: () => CE,
+      l: () => UE,
+      m: () => qE,
+      o: () => DE
+    });
+    var uE = XE(3375),
+      OE = XE(6256);
+    const pE = 2147483648,
+      lE = 1073741824;
+
+    function UE(EE) {
+      return EE.startsWith("data:")
+    }
+
+    function DE(EE) {
+      let {
+        onTableFailed: mE,
+        packUrl: XE
+      } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      const uE = qE();
+      uE.catch((EE => {
+        null === mE || void 0 === mE || mE(EE)
+      }));
+      const OE = async mE => (await uE).fileUrl((mE & ~pE) >>> 0, EE);
+      return {
+        startup: [],
+        url: async EE => {
+          if (XE && 0 === (EE & pE)) {
+            const mE = await uE,
+              OE = mE.filePackName(EE),
+              pE = null === OE || "lifeform" === mE.fileSource(EE) ? null : XE(OE);
+            if (null !== pE) return pE
+          }
+          return OE(EE)
+        },
+        shippedUrl: OE
+      }
+    }
+
+    function qE() {
+      return XE.e(58).then((() => XE(44838)))
+    }
+    async function CE(EE) {
+      let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+      return EE.startsWith("data:") ? (0, OE.b)(EE.slice(EE.indexOf(",") + 1), mE) : (0, uE.F)(EE, {
+        spare: mE
+      })
+    }
+  },
+  41478: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => DE,
+      h: () => qE,
+      l: () => ME,
+      m: () => cE,
+      q: () => IE,
+      u: () => LE
+    });
+    const uE = 826427981,
+      OE = 1,
+      pE = 2,
+      lE = 44,
+      UE = 58,
+      DE = 8,
+      qE = 4;
+
+    function CE(EE, mE, XE) {
+      const OE = (new TextEncoder).encode(XE),
+        pE = DE + 4 * (mE.length + 2),
+        lE = new Uint8Array(pE + (OE.byteLength + 3 & -4)),
+        UE = new DataView(lE.buffer);
+      return UE.setUint32(0, EE, !0), UE.setUint32(DE, uE, !0), mE.forEach(((EE, mE) => {
+        UE.setUint32(DE + 4 * (mE + 1), EE, !0)
+      })), UE.setUint32(pE - 4, OE.byteLength, !0), lE.set(OE, pE), lE
+    }
+
+    function IE(EE, mE) {
+      return CE(EE, [pE], mE)
+    }
+
+    function cE(EE, mE) {
+      return CE(EE, [OE, UE], mE)
+    }
+
+    function LE(EE, mE) {
+      return CE(EE, [OE, lE], mE)
+    }
+
+    function ME(EE) {
+      const mE = DE;
+      if (EE.byteLength < mE + 12) return !1;
+      const XE = new DataView(EE.buffer, EE.byteOffset, EE.byteLength);
+      return XE.getUint32(mE, !0) === uE && XE.getUint32(mE + 4, !0) === OE && XE.getUint32(mE + 8, !0) === lE
+    }
+  },
+  41281: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => OE,
+      f: () => CE,
+      j: () => lE,
+      l: () => DE
+    });
+    var uE = XE(41095);
+    class OE extends Error {
+      constructor(EE, mE) {
+        let XE = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        super(`${EE}: the module trapped${XE?" in an earlier call":""}: ${String(mE)}`, {
+          cause: mE
+        }), this.site = EE, this.trap = mE, this.earlier = XE, this.name = "ModuleTrapError", mE instanceof Error && void 0 !== mE.stack && (this.stack = `${this.name}: ${this.message}\n${mE.stack}`)
+      }
+    }
+    const pE = new WeakMap;
+
+    function lE(EE) {
+      return pE.has(EE)
+    }
+
+    function UE(EE, mE) {
+      pE.has(EE) || pE.set(EE, mE)
+    }
+
+    function DE(EE, mE) {
+      return !!(0, uE.g)(mE) && (UE(EE, mE), !0)
+    }
+    const qE = [
+      ["error", EE => EE.error],
+      ["unhandledrejection", EE => EE.reason]
+    ];
+
+    function CE(EE, mE, XE) {
+      let lE = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "function" === typeof globalThis.addEventListener ? globalThis : null;
+      return pE.has(EE) ? Promise.reject(new OE(mE, pE.get(EE), !0)) : new Promise(((pE, DE) => {
+        const CE = XE => {
+            UE(EE, XE), LE(), DE(new OE(mE, XE))
+          },
+          IE = EE => {
+            EE instanceof WebAssembly.RuntimeError ? CE(EE) : (LE(), DE(EE))
+          },
+          cE = qE.map((EE => {
+            let [mE, XE] = EE;
+            return [mE, EE => {
+              const mE = XE(EE);
+              (0, uE.g)(mE) && CE(mE)
+            }]
+          })),
+          LE = () => {
+            for (const [EE, mE] of cE) null === lE || void 0 === lE || lE.removeEventListener(EE, mE)
+          };
+        for (const [EE, mE] of cE) null === lE || void 0 === lE || lE.addEventListener(EE, mE);
+        let ME;
+        try {
+          ME = XE()
+        } catch (eE) {
+          return void IE(eE)
+        }
+        ME.then((EE => {
+          LE(), pE(EE)
+        }), IE)
+      }))
+    }
+  },
+  41371: (EE, mE, XE) => {
+    XE.d(mE, {
+      C: () => wE,
+      F: () => HE,
+      G: () => yE,
+      H: () => bE,
+      L: () => dE,
+      N: () => Xm,
+      Q: () => mm,
+      R: () => um,
+      S: () => fE,
+      T: () => FE,
+      V: () => BE,
+      c: () => WE,
+      g: () => xE,
+      k: () => aE,
+      m: () => kE,
+      o: () => VE,
+      r: () => nE,
+      v: () => YE,
+      y: () => GE
+    });
+    var uE = XE(937),
+      OE = XE(7849),
+      pE = XE(41378),
+      lE = XE(38527);
+    const UE = 1,
+      DE = 18,
+      qE = 19,
+      CE = 20,
+      IE = 21,
+      cE = 22,
+      LE = 25,
+      ME = 23,
+      eE = 24,
+      AE = {
+        [UE]: "link",
+        2: "draw",
+        3: "draw base vertex",
+        4: "draw no index buffer",
+        7: "draw missing block",
+        8: "draw small binding",
+        9: "draw missing texture",
+        10: "draw no texture storage",
+        11: "draw missing sampler",
+        12: "draw missing vertex buffer",
+        13: "draw short constant",
+        15: "draw no zero buffer",
+        16: "draw feedback loop",
+        17: "draw range past end",
+        [DE]: "retry linked",
+        [qE]: "fallback linked",
+        [CE]: "fallback failed",
+        [IE]: "link stalled",
+        [cE]: "link left pending",
+        [ME]: "moved to general",
+        [eE]: "moved to unlit",
+        [LE]: "preview link left pending",
+        32: "compile validation",
+        33: "compile internal",
+        34: "compile timeout"
+      };
+
+    function PE(EE, mE, XE) {
+      return EE === DE ? "program retry" : EE === UE ? "program link" : EE === IE ? "program link stall" : EE === cE ? "program link pending" : EE === LE ? "program preview link pending" : EE === qE || EE === CE || EE === ME || EE === eE ? `program ${mE} ${XE}` : "program"
+    }
+    const oE = 6,
+      JE = 7,
+      TE = {
+        1: "renderer",
+        2: "sky",
+        3: "meshes",
+        4: "terrain",
+        5: "scene warm stuck",
+        [oE]: "meshes pack retry recovered",
+        [JE]: "meshes pack retry failed"
+      };
+
+    function yE(EE, mE) {
+      return EE !== OE.E.RenderInternal ? null : mE === oE ? "recovered" : mE === JE ? "failed" : null
+    }
+
+    function bE(EE, mE) {
+      return void 0 !== EE && null !== mE && EE.includes("model code") ? `${mE} pack: ${EE}` : EE
+    }
+
+    function HE(EE) {
+      return "recovered" === EE ? "CORE-ModelPackRetryRecovered" : "CORE-ModelPackRetryFailed"
+    }
+    const hE = {
+        0: "transform",
+        1: "object",
+        2: "instance batch",
+        3: "material",
+        4: "terrain part",
+        5: "particle system",
+        6: "geometry",
+        7: "texture",
+        9: "shader pack",
+        10: "text plane",
+        11: "object chunk"
+      },
+      jE = {
+        1: "mesh undecodable",
+        2: "part refused",
+        3: "terrain ids full",
+        4: "unknown terrain id",
+        5: "buffer failed"
+      },
+      zE = 13,
+      QE = 14,
+      SE = 15,
+      iE = {
+        [zE]: "underwater twins path",
+        [SE]: "underwater twins built"
+      };
+
+    function sE(EE) {
+      return EE >>> 8 & 15
+    }
+
+    function RE(EE) {
+      var mE;
+      return null !== (mE = uE.Xb[EE - 1]) && void 0 !== mE ? mE : null
+    }
+
+    function BE(EE, mE) {
+      if (EE !== OE.E.RenderSerialLinks || (255 & mE) !== zE) return null;
+      const XE = sE(mE);
+      if (0 === XE) return "twins_on";
+      const uE = RE(XE);
+      return null === uE ? null : `twins_off_${uE}`
+    }
+
+    function fE(EE) {
+      var mE;
+      const XE = null === (mE = /\(([A-Za-z0-9_.:+-]{1,64}) \d+ ms\)$/.exec(null !== EE && void 0 !== EE ? EE : "")) || void 0 === mE ? void 0 : mE[1];
+      return null !== XE && void 0 !== XE ? XE : null
+    }
+    const KE = {
+        11: "none read after view",
+        12: "some read after view"
+      },
+      gE = {
+        1: "view waited drained",
+        2: "view waited capped",
+        3: "none after view",
+        4: "some after view",
+        5: "no wait no clock",
+        6: "no wait parallel links",
+        7: "view shown unheld",
+        ...KE,
+        ...iE,
+        [QE]: "underwater twins tripped"
+      },
+      WE = 16,
+      xE = 17,
+      NE = 5;
+
+    function FE(EE, mE, XE) {
+      return EE === OE.E.RenderSerialLinks && (mE & (1 << NE) - 1) === XE ? mE >>> NE : null
+    }
+
+    function wE(EE, mE) {
+      return EE === OE.E.RenderSerialLinks && (255 & mE) === QE
+    }
+
+    function GE(EE, mE) {
+      return EE === OE.E.RenderSerialLinks && (void 0 !== iE[255 & mE] || null !== FE(EE, mE, WE) || null !== FE(EE, mE, xE))
+    }
+    const vE = {
+      8: "view",
+      9: "minute",
+      10: "loss"
+    };
+
+    function nE(EE, mE) {
+      return EE === OE.E.RenderSerialLinks && void 0 !== KE[mE]
+    }
+
+    function VE(EE, mE) {
+      return EE === OE.E.RenderInternal && (mE >>> 8 & 255) === cE
+    }
+
+    function YE(EE, mE) {
+      return EE === OE.E.RenderInternal && (mE >>> 8 & 255) === LE
+    }
+
+    function kE(EE, mE) {
+      return EE === OE.E.RenderSerialLinks && void 0 !== vE[15 & mE]
+    }
+    const rE = {
+      1280: "invalid enum",
+      1281: "invalid value",
+      1282: "invalid operation",
+      1285: "out of memory",
+      1286: "invalid framebuffer operation",
+      37442: "context lost"
+    };
+
+    function ZE(EE, mE) {
+      var XE;
+      return null !== (XE = EE[mE]) && void 0 !== XE ? XE : (0, lE.d)(mE)
+    }
+
+    function dE() {
+      return (0, lE.d)((0, pE.d)())
+    }
+
+    function aE(EE, mE) {
+      switch (EE) {
+        case OE.E.RenderSceneRowNotDrawn:
+          return {
+            words: ` ${ZE(hE,mE)}`, instance: String(mE), group: String(EE)
+          };
+        case OE.E.RenderChunkMeshNotDrawn: {
+          const XE = 0 === (128 & mE) ? "" : " shortage",
+            uE = mE >>> 8;
+          return {
+            words: ` ${ZE(jE,127&mE)}${XE}${0===uE?"":` kind ${(0,lE.d)(uE)}`}`,
+            instance: String(mE),
+            group: String(EE)
+          }
+        }
+        case OE.E.RenderInternal: {
+          const XE = ZE(TE, 255 & mE),
+            uE = mE >>> 8 & 255;
+          if (0 === uE) {
+            const uE = yE(EE, mE);
+            return null !== uE ? {
+              words: ` ${XE}`,
+              instance: String(mE),
+              group: "model pack retry",
+              gpuDetails: {
+                modelPackRetry: uE
+              }
+            } : {
+              words: ` ${XE}`,
+              instance: String(mE),
+              group: String(EE)
+            }
+          }
+          const OE = ZE(AE, uE),
+            pE = mE >>> 16;
+          return {
+            words: ` ${XE} ${OE} program ${(0,lE.d)(pE)}`,
+            instance: `${XE} ${OE} ${pE}`,
+            group: PE(uE, OE, XE),
+            gpuDetails: {
+              programFailure: OE,
+              program: String(pE)
+            }
+          }
+        }
+        case OE.E.RenderSerialLinks: {
+          if (kE(EE, mE)) {
+            const EE = function(EE) {
+              const mE = (mE, XE) => (0, lE.d)(EE >>> mE & (1 << XE) - 1),
+                XE = EE >>> 30 & 1 ? " restored" : "";
+              return `link census ${vE[15&EE]} linked ${mE(22,8)} failed ${mE(4,6)} retried ${mE(10,6)} fallback ${mE(16,6)}${XE}`
+            }(mE);
+            return {
+              words: ` ${EE}`,
+              instance: String(15 & mE),
+              group: "link census",
+              gpuDetails: {
+                linkCensus: EE
+              }
+            }
+          }
+          const XE = 255 & mE;
+          if (XE === QE || void 0 !== iE[XE]) {
+            const OE = ZE(gE, XE),
+              pE = XE === QE ? function(EE) {
+                var mE;
+                const XE = sE(EE),
+                  OE = {
+                    twinsTrip: null !== (mE = RE(XE)) && void 0 !== mE ? mE : String(XE)
+                  },
+                  pE = uE.Vb[(EE >>> 12 & 15) - 1];
+                return void 0 !== pE && (OE.twinsCall = pE, OE.twinsCallMs = String(EE >>> 16)), OE
+              }(mE) : void 0;
+            return {
+              words: ` ${OE}`,
+              instance: String(XE),
+              group: String(EE),
+              gpuDetails: {
+                serialLinks: OE,
+                ...pE
+              },
+              countContext: pE
+            }
+          }
+          const OE = FE(EE, mE, WE),
+            pE = FE(EE, mE, xE),
+            UE = null !== OE ? `underwater twins ready ${OE} ms after view` : null !== pE ? `underwater twins slowest step ${pE} ms` : ZE(gE, mE);
+          return {
+            words: ` ${UE}`,
+            instance: String(mE),
+            group: String(EE),
+            gpuDetails: {
+              serialLinks: UE
+            }
+          }
+        }
+        case OE.E.RenderGlErrorAfterRestore: {
+          const XE = ZE(rE, 65535 & mE),
+            uE = mE >>> 16,
+            OE = 65535 !== uE;
+          return {
+            words: ` ${XE}${OE?` program ${(0,lE.d)(uE)}`:""}`,
+            instance: String(mE),
+            group: String(EE),
+            gpuDetails: OE ? {
+              glError: XE,
+              program: String(uE)
+            } : {
+              glError: XE
+            }
+          }
+        }
+        default:
+          return null
+      }
+    }
+    const tE = 2,
+      Em = new Map;
+
+    function mm(EE) {
+      let {
+        group: mE,
+        instance: XE
+      } = EE, uE = Em.get(mE);
+      return void 0 === uE && (uE = [], Em.set(mE, uE)), !uE.includes(XE) && (uE.length >= tE || (uE.push(XE), !1))
+    }
+
+    function Xm() {
+      return Em.size > 0
+    }
+
+    function um() {
+      Em.clear()
+    }
+  },
+  41439: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => zE,
+      d: () => fE
+    });
+    var uE = XE(5752),
+      OE = XE(5755),
+      pE = XE(2530),
+      lE = XE(33),
+      UE = XE(6706),
+      DE = XE(5893),
+      qE = XE(981),
+      CE = XE(51),
+      IE = (XE(5735), XE(5792));
+    const cE = "lowFullModelDraw";
+
+    function LE() {
+      const EE = (0, qE.w)(),
+        mE = null === EE ? void 0 : function(EE) {
+          return "adreno_6" === EE ? (0, IE.c)() ? .1 : 1 : "adreno_7" === EE ? .1 : void 0
+        }(EE);
+      return void 0 !== mE && function() {
+        const EE = CE.f.getItem(cE);
+        if ("number" === typeof EE && EE >= 0 && EE < 1) return EE;
+        const mE = Math.random();
+        return CE.f.setItem(cE, mE), mE
+      }() >= mE
+    }
+    var ME = XE(7849),
+      eE = XE(41444),
+      AE = XE(41448),
+      PE = XE(10112);
+
+    function oE(EE, mE) {
+      const XE = AE.l[mE.policy];
+      if (void 0 !== mE.builtIn) return EE.setShaderPackPreset((0, uE.e)(mE.builtIn, mE.plantless), XE);
+      const OE = (0, PE.c)(mE.variants);
+      return EE.setShaderPack(OE.variantFlags, OE.hooks, OE.moduleCodes, (0, AE.B)(mE.layers), XE, mE.keepCircleShadows)
+    }
+    var JE = XE(41450);
+    const TE = 0,
+      yE = 1,
+      bE = 2,
+      HE = 3,
+      hE = 4,
+      jE = "shaderPack:failedToCompile";
+    class zE extends Error {
+      constructor(EE) {
+        super(`the shader pack can't run in this game: ${EE}`), this.messageKey = EE, this.name = "ShaderPackJoinError"
+      }
+    }
+    let QE = !1;
+    const SE = "strict";
+
+    function iE(EE) {
+      var mE;
+      return null !== (mE = EE.harnessPolicy) && void 0 !== mE ? mE : SE
+    }
+    class sE {
+      constructor(EE) {
+        this.deps = EE, this.pagePack = void 0, this.loaded = null, this.policy = SE, this.failedPolicies = new Set, this.fallbackPolicies = new Map, this.refused = !1, this.joined = !1, this.playing = !1, this.game = 0, this.replayGame = null, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified = new Set, this.pagePack = EE.load().catch((mE => (EE.warn("the shader pack could not load: the game draws without it", mE), {
+          status: "none"
+        }))).then((async EE => (this.loaded = EE, "active" === EE.status && (this.handOverToPreviews(EE.pack, iE(EE)), this.policy = await this.homePolicy(EE), this.handOver()), EE)))
+      }
+      async join(EE) {
+        this.leave();
+        const mE = this.game,
+          [XE, pE] = await Promise.all([this.pagePack, this.policyOf(EE)]);
+        if (mE !== this.game || "none" === XE.status || QE) return null;
+        const lE = "active" === XE.status ? (0, uE.w)(XE.pack, pE) : (0, OE.h)(XE.variants, pE);
+        if (lE && "active" === XE.status && null === this.packCore()) return this.joined = !0, this.offInThisGame = !0, this.couldntRun = this.deps.noWebGpu.messageKey, null;
+        if (lE) {
+          const EE = this.cantRun(XE, pE);
+          if (null !== EE) return EE
+        } else if ("blocked" === XE.status || null === this.packCore()) return null;
+        return this.policy = pE, this.handOver(), lE && this.refused ? jE : (this.joined = !0, this.offInThisGame = !lE, null)
+      }
+      async joinWithoutGame() {
+        this.leave();
+        const EE = await this.pagePack;
+        if ("active" !== EE.status || QE) return;
+        const mE = iE(EE);
+        mE !== this.policy && (this.policy = mE, this.handOver())
+      }
+      async replay(EE) {
+        var mE;
+        const XE = this.join(EE);
+        this.replayGame = this.game;
+        const uE = await XE;
+        null === uE ? (await (null === (mE = this.deps.looks) || void 0 === mE ? void 0 : mE.ensure(this.joinedGlLook()).catch((EE => {
+          this.deps.warn("the replay's WebGL2 look did not load: terrain waits for it", EE)
+        }))), this.playable()) : this.deps.failInGame(uE, !1)
+      }
+      cantRun(EE, mE) {
+        const {
+          noWebGpu: XE
+        } = this.deps, uE = this.packCore();
+        if ("blocked" === EE.status) {
+          return "shaderPack:failedUnchecked" === EE.messageKey && null === uE && XE.noAdapter ? XE.messageKey : EE.messageKey
+        }
+        return this.refused || this.failedPolicies.has(mE) ? jE : null
+      }
+      runsInJoinedGame() {
+        return this.joined && !this.offInThisGame && !QE
+      }
+      joinedGlLook() {
+        return this.runsInJoinedGame() ? "low" : "classic"
+      }
+      reachInJoinedGame() {
+        const EE = this.codeInJoinedGame();
+        return null === EE ? null : (0, JE.f)(EE, this.policy)
+      }
+      implInJoinedGame() {
+        const EE = this.codeInJoinedGame();
+        return null === EE ? null : (0, JE.c)(EE)
+      }
+      codeInJoinedGame() {
+        var EE;
+        return this.runsInJoinedGame() && "active" === (null === (EE = this.loaded) || void 0 === EE ? void 0 : EE.status) ? this.loaded.pack : null
+      }
+      couldntRunInJoinedGame() {
+        return this.couldntRun
+      }
+      playable() {
+        if (this.joined && !this.playing)
+          if (this.playing = !0, this.failedWhileJoining) this.fail(jE);
+          else {
+            null !== this.couldntRun ? this.notify(UE.d, this.couldntRun) : this.offInThisGame && this.notify("shaderPack:offInThisGame");
+            for (const [EE, mE] of this.fallbackPolicies) mE.has(this.policy) && this.notifyFallback(EE)
+          }
+      }
+      leave() {
+        this.game++, this.joined = !1, this.playing = !1, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified.clear()
+      }
+      coreErrors(EE) {
+        for (const {
+            code: mE,
+            detail: XE
+          }
+          of EE) {
+          if (mE !== ME.E.RenderShaderPackNotRun) continue;
+          const EE = 255 & XE;
+          if (null === this.deps.looks || EE === HE) switch (EE) {
+            case TE:
+              this.refused = !0, this.failed();
+              break;
+            case yE:
+              this.failedPolicies.add(this.policy), this.failed();
+              break;
+            case bE:
+            case hE: {
+              const mE = EE === hE ? "sky" : "model";
+              let XE = this.fallbackPolicies.get(mE);
+              XE || (XE = new Set, this.fallbackPolicies.set(mE, XE)), XE.add(this.policy), this.playing && this.notifyFallback(mE);
+              break
+            }
+          } else this.dropToClassic()
+        }
+      }
+      dropToClassic() {
+        if (QE) return;
+        QE = !0, this.deps.droppedToClassic();
+        const {
+          looks: EE,
+          core: mE,
+          previews: XE
+        } = this.deps, uE = () => {
+          for (const EE of [mE, XE]) null !== EE && EE.setShaderPack(void 0, new Uint8Array, [], new Uint32Array, 0, !1)
+        };
+        if (null === EE) return void uE();
+        (async () => {
+          for (let XE = 1;; XE++) try {
+            return void await EE.ensure("classic")
+          } catch (mE) {
+            if (3 === XE) return void this.deps.warn("the default's WebGL2 look did not load: terrain waits for it", mE);
+            await (0, pE.b)(2e3)
+          }
+        })().finally(uE)
+      }
+      failed() {
+        this.runsInJoinedGame() && (this.playing ? this.fail(jE) : this.failedWhileJoining = !0)
+      }
+      fail(EE) {
+        const mE = this.replayGame !== this.game;
+        this.leave(), this.deps.failInGame(EE, mE)
+      }
+      notifyFallback(EE) {
+        this.notified.has(EE) || (this.notified.add(EE), this.notify(UE.f[EE].notice))
+      }
+      notify(EE, mE) {
+        const XE = this.game;
+        this.deps.notify(EE, (() => XE === this.game && this.joined), mE)
+      }
+      packCore() {
+        const EE = this.loaded;
+        return null === this.deps.looks || "active" === (null === EE || void 0 === EE ? void 0 : EE.status) && void 0 !== EE.pack.builtIn ? this.deps.core : null
+      }
+      handOver() {
+        var EE;
+        const mE = this.packCore();
+        null !== mE && "active" === (null === (EE = this.loaded) || void 0 === EE ? void 0 : EE.status) && (oE(mE, {
+          ...this.loaded.pack,
+          policy: this.policy
+        }) || (this.refused = !0, this.deps.warn("the core refused the shader pack: the games it runs in fail", null)))
+      }
+      handOverToPreviews(EE, mE) {
+        const {
+          previews: XE
+        } = this.deps;
+        null === XE || null !== this.deps.looks && void 0 === EE.builtIn || oE(XE, {
+          ...EE,
+          policy: mE
+        })
+      }
+      homePolicy(EE) {
+        const mE = this.deps.likelyGame();
+        return null !== EE.harnessPolicy || null === mE ? Promise.resolve(iE(EE)) : this.policyOf(mE)
+      }
+      policyOf(EE) {
+        return this.deps.policyOf(EE).catch((EE => (this.deps.warn("the game's shader pack policy could not load: the policy of a game without one", EE), SE)))
+      }
+    }
+    const RE = "wasmShaderPackNotice";
+    let BE = !1;
+
+    function fE(EE, mE, OE, pE, qE) {
+      let CE = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
+      const IE = Promise.all([Promise.resolve().then((() => XE(5782))), Promise.resolve().then((() => XE(5801)))]).then((mE => {
+        let [{
+          noteShaderPackPresetRenderer: XE
+        }, {
+          noteShaderPackPresetV2Renderer: uE,
+          presetV2RendererOf: OE
+        }] = mE;
+        XE((() => Promise.resolve(null !== EE && "webgpu" === (null === qE || void 0 === qE ? void 0 : qE.backend)))), uE(OE(null !== EE, qE))
+      })).catch((EE => {
+        pE("the shader pack preset test could not load", EE)
+      }));
+      return BE || (BE = !0, lE.n.subscribe(RE, (EE => {
+        let {
+          translationKey: mE,
+          stillCurrent: XE,
+          reasonKey: uE
+        } = EE;
+        XE() && lE.n.DI("chat", (0, UE.i)(mE, uE))
+      }))), new sE({
+        load: async () => (await IE, async function(EE, mE) {
+          const {
+            shaderPackPage: OE,
+            harnessShaderPackMode: pE
+          } = await Promise.resolve().then((() => XE(5726))), lE = await OE.load();
+          if ("active" !== lE.status) return lE;
+          const {
+            pack: UE
+          } = lE;
+          if (void 0 !== UE.builtIn) {
+            if (null !== EE) {
+              if (QE) return {
+                status: "none"
+              };
+              try {
+                await EE.ensure("low")
+              } catch (qE) {
+                return mE("WebGL2's built-in Low look did not load: the page draws the default's", qE), {
+                  status: "none"
+                }
+              }
+            }
+            const XE = (0, uE.p)(UE.builtIn) && (null !== EE || LE());
+            return {
+              status: "active",
+              pack: {
+                builtIn: UE.builtIn,
+                plantless: XE
+              },
+              harnessPolicy: pE()
+            }
+          }
+          const {
+            shaderPackTextures: DE
+          } = await Promise.resolve().then((() => XE(5810)));
+          return {
+            status: "active",
+            pack: {
+              variants: UE.variants,
+              layers: DE().layers,
+              keepCircleShadows: UE.keepCircleShadows
+            },
+            harnessPolicy: pE()
+          }
+        }(CE, pE)),
+        policyOf: KE,
+        likelyGame: eE.h,
+        core: EE,
+        previews: mE,
+        noWebGpu: OE,
+        notify: (EE, mE, XE) => {
+          const uE = {
+            translationKey: EE,
+            stillCurrent: mE,
+            reasonKey: XE
+          };
+          lE.n.DI(RE, uE, !0)
+        },
+        failInGame: (EE, mE) => {
+          mE && XE.e(316).then((() => XE(43686))).then((EE => {
+            let {
+              reportShaderPackFailedInGame: mE
+            } = EE;
+            mE()
+          })).catch((EE => {
+            pE("the shader pack's failure could not be reported", EE)
+          })), lE.n.DI(UE.e, EE)
+        },
+        looks: CE,
+        droppedToClassic: () => {
+          (0, DE.f)(), XE.e(316).then((() => XE(43686))).then((EE => {
+            let {
+              reportLowDroppedToClassic: mE
+            } = EE;
+            mE()
+          })).catch((EE => {
+            pE("the built-in Low's drop to the default look could not be reported", EE)
+          }))
+        },
+        warn: pE
+      })
+    }
+    async function KE(EE) {
+      var mE;
+      const [{
+        shaderPackPage: uE,
+        harnessShaderPackMode: OE
+      }, {
+        getShaderPackPolicy: pE
+      }] = await Promise.all([Promise.resolve().then((() => XE(5726))), XE.e(317).then((() => XE(53619)))]);
+      return await uE.load(), null !== (mE = OE()) && void 0 !== mE ? mE : pE(EE)
+    }
+  },
+  41487: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => UE,
+      h: () => AE,
+      j: () => DE,
+      l: () => qE,
+      p: () => CE,
+      r: () => cE
+    });
+    var uE = XE(41155),
+      OE = XE(41495);
+    const pE = "atlas:",
+      lE = 3e4;
+    class UE extends Error {
+      constructor(EE, mE) {
+        super(`fetching ${EE} answered HTTP ${mE}`), this.url = EE, this.status = mE, this.name = "TerrainTextureFetchError"
+      }
+    }
+
+    function DE(EE) {
+      if (!EE.startsWith(pE)) return null;
+      const mE = Number(EE.slice(pE.length));
+      return Number.isInteger(mE) && mE >= 0 ? mE : null
+    }
+    async function qE() {
+      const EE = await XE.e(9).then((() => XE(39106)));
+      return {
+        atlasSheets: EE.blockAtlasUrls,
+        texture: mE => {
+          var XE, uE, pE;
+          return null !== (XE = null !== (uE = null !== (pE = EE.animatedBlockTextures[mE]) && void 0 !== pE ? pE : EE.rotatedBlockTextures[mE]) && void 0 !== uE ? uE : OE.b[mE]) && void 0 !== XE ? XE : null
+        }
+      }
+    }
+    async function CE(EE) {
+      const mE = new AbortController,
+        XE = setTimeout((() => {
+          mE.abort(new DOMException(`${EE} took over ${lE} ms`, "TimeoutError"))
+        }), lE);
+      let uE;
+      try {
+        const XE = await fetch(EE, {
+          signal: mE.signal
+        });
+        if (!XE.ok) throw new UE(EE, XE.status);
+        uE = await XE.blob()
+      } finally {
+        clearTimeout(XE)
+      }
+      const OE = await createImageBitmap(uE, {
+        premultiplyAlpha: "none",
+        colorSpaceConversion: "none"
+      });
+      try {
+        return cE(OE)
+      } finally {
+        OE.close()
+      }
+    }
+    const IE = 8192;
+
+    function cE(EE) {
+      const {
+        width: mE,
+        height: XE
+      } = EE, OE = Math.max(1, Math.min(XE, IE)), pE = (0, uE.h)(mE, OE, {
+        willReadFrequently: !0
+      });
+      if (!pE) throw new Error("no 2D context to read the texture back");
+      pE.globalCompositeOperation = "copy";
+      const lE = new Uint8Array(mE * XE * 4);
+      for (let uE = 0; uE < XE; uE += OE) {
+        const UE = Math.min(OE, XE - uE);
+        pE.drawImage(EE, 0, uE, mE, UE, 0, 0, mE, UE), lE.set(pE.getImageData(0, 0, mE, UE).data, uE * mE * 4)
+      }
+      return {
+        width: mE,
+        height: XE,
+        pixels: lE
+      }
+    }
+    async function LE(EE, mE) {
+      let XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : CE;
+      const uE = [],
+        OE = await Promise.all(EE.map((async EE => {
+          var OE, lE;
+          const UE = null !== (OE = null === (lE = mE.decoded) || void 0 === lE ? void 0 : lE.call(mE, EE)) && void 0 !== OE ? OE : null,
+            qE = null === UE ? function(EE, mE) {
+              if (EE.startsWith(pE)) {
+                var XE;
+                const uE = DE(EE);
+                return null === uE ? null : null !== (XE = mE.atlasSheets[uE]) && void 0 !== XE ? XE : null
+              }
+              return mE.texture(EE)
+            }(EE, mE) : null,
+            CE = null !== UE && void 0 !== UE ? UE : null === qE ? null : XE(qE);
+          if (null === CE) return uE.push({
+            name: EE,
+            url: qE,
+            error: new Error(`no URL for terrain texture ${EE}`)
+          }), null;
+          try {
+            const mE = await CE;
+            if (mE.pixels.byteLength !== mE.width * mE.height * 4) throw new Error(`decoded ${mE.pixels.byteLength} bytes for ${mE.width}x${mE.height} texels`);
+            return {
+              name: EE,
+              texture: mE
+            }
+          } catch (IE) {
+            return uE.push({
+              name: EE,
+              url: qE,
+              error: IE
+            }), null
+          }
+        }))),
+        lE = OE.filter((EE => null !== EE)),
+        UE = new Uint32Array(2 * lE.length);
+      lE.forEach(((EE, mE) => {
+        let {
+          texture: XE
+        } = EE;
+        UE[2 * mE] = XE.width, UE[2 * mE + 1] = XE.height
+      }));
+      return {
+        handOver: {
+          names: lE.map((EE => {
+            let {
+              name: mE
+            } = EE;
+            return mE
+          })),
+          textures: lE.map((EE => {
+            let {
+              texture: mE
+            } = EE;
+            return mE.pixels
+          })),
+          sizes: UE
+        },
+        failures: uE
+      }
+    }
+    const ME = [2e3, 1e4, 3e4, 6e4, 12e4];
+
+    function eE() {}
+    class AE {
+      constructor(EE) {
+        let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ME,
+          XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1048576;
+        this.core = EE, this.retryMs = mE, this.keepBelow = XE, this.started = 0, this.landed = 0, this.current = null, this.restoring = null
+      }
+      async swap(EE) {
+        let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qE,
+          XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        const uE = ++this.started,
+          OE = {
+            decode: XE.decode,
+            wholeAtlas: XE.wholeAtlas
+          };
+        return this.loadAndHandOver(mE, OE, EE, (() => {
+          var EE;
+          return uE < this.landed || !1 === (null === (EE = XE.wanted) || void 0 === EE ? void 0 : EE.call(XE))
+        }), {
+          onTaken: (EE, XE) => {
+            this.landed = uE, this.current = {
+              mine: uE,
+              sources: mE,
+              load: OE,
+              II: EE,
+              failed: XE
+            }
+          }
+        })
+      }
+      restore(EE) {
+        var mE;
+        const XE = this.current;
+        if (null === XE) return Promise.resolve(null);
+        if ((null === (mE = this.restoring) || void 0 === mE ? void 0 : mE.mine) === XE.mine) return this.restoring.done;
+        const uE = {
+          mine: XE.mine,
+          done: this.restoreLanded(XE, EE).finally((() => {
+            this.restoring === uE && (this.restoring = null)
+          }))
+        };
+        return this.restoring = uE, uE.done
+      }
+      async restoreLanded(EE, mE) {
+        const XE = () => this.landed !== EE.mine,
+          {
+            II: uE
+          } = EE;
+        if (null !== uE) return this.stopped() ? null : this.core.setTerrainTextures(uE.names, uE.textures, uE.sizes);
+        let OE = mE;
+        for (let pE = 0;; pE++) {
+          const mE = this.retryMs.at(pE),
+            uE = {
+              allOrNothingExcept: void 0 === mE ? void 0 : EE.failed
+            },
+            lE = await this.loadAndHandOver(EE.sources, EE.load, OE, XE, uE);
+          if (!1 !== lE || void 0 === mE || this.stopped()) return lE;
+          if (OE = eE, await new Promise((EE => {
+              setTimeout(EE, mE)
+            })), XE()) return null
+        }
+      }
+      stopped() {
+        return !0 === this.core.isStopped
+      }
+      async loadAndHandOver(EE, mE, XE, uE) {
+        let OE = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+        if (this.stopped()) return null;
+        const pE = this.core.terrainTextureNames();
+        var lE;
+        if (0 === pE.length) return null === (lE = OE.onTaken) || void 0 === lE || lE.call(OE, null, new Set), !0;
+        let UE, qE;
+        try {
+          UE = await EE(), qE = await LE(pE, UE, mE.decode)
+        } catch (AE) {
+          return uE() ? null : (XE({
+            name: null,
+            url: null,
+            error: AE
+          }), !1)
+        }
+        if (uE() || this.stopped()) return null;
+        for (const DE of qE.failures) XE(DE);
+        const CE = OE.allOrNothingExcept;
+        if (void 0 !== CE && qE.failures.some((EE => {
+            let {
+              name: mE
+            } = EE;
+            return null === mE || !CE.has(mE)
+          })) || !0 === mE.wholeAtlas && qE.failures.some((EE => {
+            let {
+              name: mE
+            } = EE;
+            return null === mE || null !== DE(mE)
+          }))) return !1;
+        const {
+          handOver: IE
+        } = qE, cE = function(EE) {
+          return EE.textures.reduce(((EE, mE) => EE + mE.byteLength), 0)
+        }(IE) < this.keepBelow, ME = this.core.setTerrainTextures(IE.names, IE.textures, IE.sizes, cE ? void 0 : () => {
+          !async function(EE, mE) {
+            await mE;
+            for (const {
+                buffer: uE
+              }
+              of EE) {
+              const EE = uE;
+              var XE;
+              if (!EE.detached) null === (XE = EE.transfer) || void 0 === XE || XE.call(EE, 0)
+            }
+          }(IE.textures, UE.heldUntil)
+        });
+        if (ME) {
+          var eE;
+          const EE = new Set(qE.failures.flatMap((EE => {
+            let {
+              name: mE
+            } = EE;
+            return null === mE ? [] : [mE]
+          })));
+          null === (eE = OE.onTaken) || void 0 === eE || eE.call(OE, cE ? IE : null, EE)
+        }
+        return ME
+      }
+    }
+  },
+  41500: (EE, mE, XE) => {
+    function uE(EE) {
+      return "fetch" === EE || "timeout" === EE || "integrity" === EE ? "download" : "browser"
+    }
+    XE.d(mE, {
+      d: () => OE,
+      f: () => DE,
+      j: () => CE,
+      m: () => UE,
+      n: () => lE,
+      o: () => qE,
+      p: () => uE,
+      q: () => pE
+    });
+    const OE = "https://discord.gg/playbloxd";
+
+    function pE(EE, mE) {
+      return "download" === EE ? {
+        icon: "wifi",
+        title: "wasmScreens:downloadFailedTitle",
+        help: "wasmScreens:downloadFailedHelp",
+        helpValues: {},
+        discordLink: !1,
+        confirm: "general:tryAgain",
+        cancel: "general:back"
+      } : "memory" === EE || "noContext" === EE || "graphicsLost" === EE ? {
+        icon: "face-dizzy",
+        title: `wasmUnsupported:${EE}Title`,
+        help: `wasmUnsupported:${EE}Help${mE?"App":""}`,
+        helpValues: {},
+        discordLink: !1,
+        confirm: "general:tryAgain",
+        cancel: "general:back"
+      } : {
+        icon: "face-dizzy",
+        title: mE ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
+        help: mE ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === EE ? "noWebAssemblyHelp" : "help"),
+        helpValues: {},
+        discordLink: !1,
+        confirm: "general:ok",
+        cancel: null
+      }
+    }
+
+    function lE(EE, mE) {
+      return {
+        ...pE(EE, mE),
+        help: mE ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${EE}StillHelp`
+      }
+    }
+
+    function UE(EE) {
+      return {
+        icon: "face-dizzy",
+        title: `wasmUnsupported:${EE}Title`,
+        help: "wasmScreens:noContextHelp",
+        helpValues: {},
+        discordLink: !1,
+        confirm: "general:tryAgain",
+        cancel: "general:back"
+      }
+    }
+
+    function DE(EE, mE) {
+      return {
+        icon: "face-dizzy",
+        title: "wasmScreens:crashTitle",
+        help: mE ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
+        helpValues: {
+          code: EE.code
+        },
+        discordLink: mE,
+        confirm: "general:reload",
+        cancel: "general:back"
+      }
+    }
+
+    function qE() {
+      return {
+        icon: "face-dizzy",
+        title: "wasmScreens:turnstilePageTitle",
+        help: "wasmScreens:turnstilePageHelp",
+        helpValues: {},
+        discordLink: !1,
+        confirm: "general:ok",
+        cancel: null
+      }
+    }
+
+    function CE(EE, mE, XE) {
+      return {
+        icon: "wifi",
+        title: "wasmScreens:disconnectedTitle",
+        help: XE ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
+        helpValues: {
+          reason: EE.reason
+        },
+        discordLink: null === EE.name,
+        confirm: mE ? "general:reconnect" : EE.requiresRefresh ? "general:reload" : "general:ok",
+        cancel: null
+      }
+    }
+  },
+  41378: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => DE,
+      e: () => qE
+    });
+    var uE = XE(129),
+      OE = XE(6894);
+    const pE = "webgpuPipeline";
+
+    function lE(EE) {
+      return EE.split(".").slice(0, 2).join("_").replace(/[^0-9_]/g, "")
+    }
+    let UE = null;
+
+    function DE() {
+      if (null === UE) try {
+        EE = (0, uE.getBrowserName)(), mE = (0, uE.getBrowserVersion)(), XE = (0, uE.getOperatingSystem)(), OE = (0, uE.getOperatingSystemVersion)(), UE = `${EE.toLowerCase().replace(/[^a-z0-9]/g,"")}_${void 0===mE?"unknown":lE(mE)}-${XE}${void 0===OE?"":`_${lE(OE)}`}`
+      } catch (pE) {
+        console.warn("The user agent couldn't be read for its browser code", pE), UE = "unknown"
+      }
+      var EE, mE, XE, OE;
+      return UE
+    }
+
+    function qE() {
+      let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : GPUDevice.prototype;
+      const mE = `WGPU-${DE()}`,
+        uE = (EE, uE) => {
+          const {
+            reason: lE,
+            message: UE
+          } = uE, DE = String(UE);
+          if ((0, OE.v)(lE, DE)) return;
+          const qE = {
+            pipeline: null !== EE && void 0 !== EE ? EE : "",
+            reason: String(lE),
+            browserMessage: DE
+          };
+          Promise.resolve().then((() => XE(41354))).then((EE => {
+            let {
+              reportCrash: XE
+            } = EE;
+            XE({
+              kind: "coreError",
+              code: mE,
+              site: pE,
+              fatal: !1,
+              message: `${qE.pipeline} ${qE.reason}: ${qE.browserMessage}`,
+              details: qE,
+              error: uE
+            })
+          })).catch((EE => {
+            console.warn("A rejected WebGPU pipeline compile couldn't be reported", EE)
+          }))
+        },
+        lE = EE.createRenderPipelineAsync;
+      EE.createRenderPipelineAsync = function(EE) {
+        return lE.call(this, EE).catch((mE => {
+          throw uE(EE.label, mE), mE
+        }))
+      };
+      const UE = EE.createComputePipelineAsync;
+      EE.createComputePipelineAsync = function(EE) {
+        return UE.call(this, EE).catch((mE => {
+          throw uE(EE.label, mE), mE
+        }))
+      }
+    }
+  },
+  10112: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => QE,
+      d: () => SE,
+      h: () => hE,
+      i: () => HE
+    });
+    var uE = XE(5755);
+    const OE = 8,
+      pE = 3,
+      lE = 1,
+      UE = 2,
+      DE = 4,
+      qE = 8,
+      CE = 16,
+      IE = 32,
+      cE = 64,
+      LE = 128,
+      ME = 256,
+      eE = 512,
+      AE = 1024,
+      PE = 2048,
+      oE = 16384,
+      JE = 32768,
+      TE = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", uE.e, uE.d];
+
+    function yE(EE) {
+      if (!EE) return 0;
+      const mE = TE.indexOf(EE);
+      if (mE <= 0) throw new Error(`"${EE}" is not a shader pack hook function`);
+      return mE
+    }
+
+    function bE(EE) {
+      if (0 === EE) return null;
+      const mE = TE[EE];
+      if (void 0 === mE) throw new Error(`${EE} is not a shader pack hook function id`);
+      return mE
+    }
+
+    function HE(EE) {
+      const mE = uE.b.length;
+      return {
+        strict: EE >= mE,
+        program: uE.b[EE % mE]
+      }
+    }
+
+    function hE(EE) {
+      return Number(EE.strict) * uE.b.length + uE.b.indexOf(EE.program)
+    }
+
+    function jE(EE) {
+      return "" === EE ? [] : EE.split(" ")
+    }
+
+    function zE(EE) {
+      if (null === EE) return 0;
+      if (EE === uE.e) return ME;
+      if (EE === uE.d) return eE;
+      throw new Error(`"${EE}" is not what bloxdSky calls`)
+    }
+
+    function QE(EE) {
+      const mE = {
+        variantFlags: new Uint16Array(OE),
+        hooks: new Uint8Array(OE * pE),
+        moduleCodes: Array(OE).fill(""),
+        reads: Array(2 * OE).fill("")
+      };
+      for (const XE of EE) {
+        const EE = hE(XE.key),
+          uE = (EE, mE) => null === XE.hooks.surface || XE.reads.fragment.includes(EE) ? 0 : mE;
+        mE.variantFlags[EE] = (XE.sceneDepth ? lE : 0) | (XE.movesVertices ? UE : 0) | (XE.sunShadow ? DE : 0) | (XE.airShadow ? qE : 0) | (XE.discards ? CE : 0) | uE("localPosition", IE) | uE("enchantSpeed", cE) | uE("enchantTier", LE) | zE(XE.sky) | (XE.noise ? AE : 0) | (XE.stars ? PE : 0) | (XE.texel ? oE : 0) | (XE.skyCells ? JE : 0), mE.hooks[EE * pE] = yE(XE.hooks.vertex), mE.hooks[EE * pE + 1] = yE(XE.hooks.surface), mE.hooks[EE * pE + 2] = yE(XE.hooks.light), mE.moduleCodes[EE] = XE.moduleCode, mE.reads[2 * EE] = XE.reads.vertex.join(" "), mE.reads[2 * EE + 1] = XE.reads.fragment.join(" ")
+      }
+      if (EE.some((EE => void 0 !== EE.retryModuleCode))) {
+        const XE = Array(OE).fill("");
+        for (const mE of EE) XE[hE(mE.key)] = mE.retryModuleCode ?? "";
+        mE.moduleCodes.push(...XE)
+      }
+      return mE
+    }
+
+    function SE(EE) {
+      const {
+        hooks: mE,
+        moduleCodes: XE,
+        reads: IE
+      } = EE;
+      return Array.from(EE.variantFlags, ((EE, cE) => {
+        const LE = cE * pE,
+          TE = XE[OE + cE];
+        return {
+          key: HE(cE),
+          hooks: {
+            vertex: bE(mE[LE]),
+            surface: bE(mE[LE + 1]),
+            light: bE(mE[LE + 2])
+          },
+          moduleCode: XE[cE],
+          sceneDepth: 0 !== (EE & lE),
+          sunShadow: 0 !== (EE & DE),
+          airShadow: 0 !== (EE & qE),
+          movesVertices: 0 !== (EE & UE),
+          discards: 0 !== (EE & CE),
+          sky: 0 !== (EE & ME) ? uE.e : 0 !== (EE & eE) ? uE.d : null,
+          noise: 0 !== (EE & AE),
+          stars: 0 !== (EE & PE),
+          texel: 0 !== (EE & oE),
+          skyCells: 0 !== (EE & JE),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(XE[cE]),
+          reads: {
+            vertex: jE(IE[2 * cE]),
+            fragment: jE(IE[2 * cE + 1])
+          },
+          ...TE ? {
+            retryModuleCode: TE
+          } : {}
+        }
+      }))
+    }
+  },
+  41448: (EE, mE, XE) => {
+    XE.d(mE, {
+      B: () => JE,
+      C: () => AE,
+      E: () => PE,
+      H: () => oE,
+      d: () => OE,
+      e: () => uE,
+      g: () => eE,
+      i: () => LE,
+      l: () => TE,
+      p: () => CE,
+      q: () => IE,
+      t: () => pE,
+      u: () => qE,
+      v: () => UE,
+      y: () => DE,
+      z: () => lE
+    });
+    const uE = 3,
+      OE = 0,
+      pE = 1,
+      lE = 2,
+      UE = {
+        uniform: 3,
+        dc: 4,
+        special: 5,
+        volume: 6,
+        sampler: 7,
+        entities: 8,
+        entityGrids: 9
+      },
+      DE = 10,
+      qE = {
+        uniform: 11,
+        cube: 12,
+        sampler: 13,
+        lookup: 22,
+        lookupSampler: 23
+      },
+      CE = {
+        texture: 14,
+        sampler: 15
+      },
+      IE = 256,
+      cE = "BloxdPackInputs",
+      LE = "bloxdPackInputs",
+      ME = [{
+        name: "seconds",
+        type: "f32",
+        offset: 0
+      }, {
+        name: "lit",
+        type: "u32",
+        offset: 4
+      }, {
+        name: "renderOffset",
+        type: "vec3i",
+        offset: 16
+      }, {
+        name: "sunDirection",
+        type: "vec3f",
+        offset: 32
+      }, {
+        name: "eyePosition",
+        type: "vec3f",
+        offset: 48
+      }, {
+        name: "shadowDirection",
+        type: "vec3f",
+        offset: 64
+      }],
+      eE = 80;
+
+    function AE() {
+      const EE = ME.map((EE => {
+          let {
+            name: mE,
+            type: XE
+          } = EE;
+          return `    ${mE}: ${XE},\n`
+        })).join(""),
+        mE = `@group(${uE})`,
+        XE = CE;
+      return `struct ${cE} {\n${EE}}\n${mE} @binding(${OE}) var<uniform> ${LE}: ${cE};\n${mE} @binding(${XE.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${mE} @binding(${XE.sampler}) var bloxdNoiseSampler: sampler;\n`
+    }
+
+    function PE() {
+      const EE = new Uint8Array(IE * IE * 4);
+      for (let mE = 0; mE < EE.length; mE++) {
+        let XE = mE ^ mE >>> 16;
+        XE = Math.imul(XE, 2146121005), XE ^= XE >>> 15, XE = Math.imul(XE, 2221713035), EE[mE] = (XE ^ XE >>> 16) >>> 24
+      }
+      return EE
+    }
+
+    function oE(EE, mE) {
+      const XE = new DataView(EE, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, eE),
+        [uE, OE, pE, lE, UE, DE] = ME;
+      XE.setFloat32(uE.offset, mE.seconds, !0), XE.setUint32(OE.offset, mE.lit ? 1 : 0, !0);
+      for (let qE = 0; qE < 3; qE++) XE.setInt32(pE.offset + 4 * qE, mE.renderOffset[qE], !0), XE.setFloat32(lE.offset + 4 * qE, mE.sunDirection[qE], !0), XE.setFloat32(UE.offset + 4 * qE, mE.eyePosition[qE], !0), XE.setFloat32(DE.offset + 4 * qE, mE.shadowDirection[qE], !0)
+    }
+
+    function JE(EE) {
+      const mE = new Uint32Array(Math.max(1, EE.length));
+      return EE.forEach(((EE, XE) => {
+        let {
+          id: uE,
+          rotation: OE
+        } = EE;
+        mE[XE] = 65535 & uE | (3 & OE) << 16
+      })), mE
+    }
+    const TE = {
+      off: 0,
+      strict: 1,
+      allow: 2
+    }
+  },
+  41509: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => uE,
+      h: () => pE,
+      j: () => DE,
+      n: () => lE,
+      p: () => OE
+    });
+    const uE = /^alloc_failed (\d+) bytes$/;
+
+    function OE(EE, mE) {
+      return pE(EE, mE) ? `trap=alloc_failed ${mE} bytes` : `trap=${EE}`
+    }
+
+    function pE(EE, mE) {
+      return "unreachable" === EE && mE > 0
+    }
+
+    function lE(EE, mE, XE) {
+      const uE = function(EE) {
+        return EE instanceof WebAssembly.RuntimeError ? /unreachable/i.test(EE.message) ? "unreachable" : /out of bounds/i.test(EE.message) ? "out_of_bounds" : "runtime_error" : (EE instanceof RangeError || EE instanceof Error && "InternalError" === EE.name) && /call stack|recursion/i.test(EE.message) ? "stack_overflow" : "js_error"
+      }(EE);
+      if ("unreachable" !== uE) return {
+        kind: uE,
+        panic: null,
+        refusedBytes: 0
+      };
+      const OE = mE(),
+        pE = XE();
+      return {
+        kind: uE,
+        panic: pE > 0 ? null : OE,
+        refusedBytes: pE
+      }
+    }
+    const UE = 300;
+
+    function DE(EE) {
+      return EE.replace(/\s*\n\s*/g, " / ").slice(0, UE)
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

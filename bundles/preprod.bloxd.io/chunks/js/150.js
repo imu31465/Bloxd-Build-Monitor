@@ -1,1146 +1,1119 @@
 export const id = 150;
 export const ids = [150];
 export const modules = {
-  8075: (ee, Pe, Ne) => {
-    var Me = Ne(8081);
-
-    function qe() {}
-
-    function ye() {}
-    ye.resetWarningCache = qe, ee.exports = function() {
-      function ee(ee, Pe, Ne, qe, ye, Ye) {
-        if (Ye !== Me) {
-          var te = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw te.name = "Invariant Violation", te
-        }
-      }
-
-      function Pe() {
-        return ee
-      }
-      ee.isRequired = ee;
-      var Ne = {
-        array: ee,
-        bigint: ee,
-        bool: ee,
-        func: ee,
-        number: ee,
-        object: ee,
-        string: ee,
-        symbol: ee,
-        any: ee,
-        arrayOf: Pe,
-        element: ee,
-        elementType: ee,
-        instanceOf: Pe,
-        node: ee,
-        objectOf: Pe,
-        oneOf: Pe,
-        oneOfType: Pe,
-        shape: Pe,
-        exact: Pe,
-        checkPropTypes: ye,
-        resetWarningCache: qe
-      };
-      return Ne.PropTypes = Ne, Ne
-    }
-  },
-  8068: (ee, Pe, Ne) => {
-    ee.exports = Ne(8075)()
-  },
-  8081: ee => {
-    ee.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
-  },
-  38352: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => Re,
-      d: () => me
-    });
-    var Me = Ne(64),
-      qe = Ne(1834),
-      ye = Ne(1535),
-      Ye = Ne(1982),
-      te = Ne(6541),
-      le = Ne(8002),
-      se = Ne(1623),
-      Qe = Ne(1658),
-      xe = Ne(1411);
-
-    function Re(ee) {
-      let {
-        loading: Pe,
-        schematics: Ne,
-        onSchematicPicked: Me,
-        selectedSchematicIdList: qe = [],
-        disableAutoExport: le
-      } = ee;
-      const {
-        t: se
-      } = (0, ye.D)();
-      return (0, xe.jsxs)("div", {
-        className: "SchematicList",
-        children: [Pe && (0, xe.jsx)(Ye.b, {}), !Pe && 0 === Ne.length && (0, xe.jsx)("div", {
-          className: "NoSchematicsText",
-          children: se("worldBuilder:noSavedSchematic")
-        }), !Pe && Ne.map((ee => (0, xe.jsx)(te.h, {
-          source: {
-            type: "schematic",
-            schematic: ee
-          },
-          gameWidth: "25%",
-          useLongRatio: !0,
-          onClick: () => {
-            Me(ee)
-          },
-          isSelected: qe.includes(ee.schematicId),
-          hideCcu: !0,
-          hideFavourites: !0,
-          showPublishedChip: !0,
-          hideUnpublishedChip: !0,
-          disabled: ee.isAutoExported && le,
-          disabledReason: "worldBuilder:autoExportDisabled"
-        }, ee.schematicId)))]
-      })
-    }
-
-    function Le(ee) {
-      let {
-        ownedSchematics: Pe,
-        currentWorldSchematicId: Ne,
-        onClose: qe
-      } = ee;
-      const {
-        t: Ye
-      } = (0, ye.D)(), [te, Le] = (0, Me.useState)(null);
-      return (0, xe.jsxs)("div", {
-        className: "SchematicListWindow",
-        children: [null === te && (0, xe.jsxs)(xe.Fragment, {
-          children: [(0, xe.jsx)(Qe.b, {
-            role: "heading",
-            "aria-level": 1,
-            children: Ye("worldBuilder:schematicList")
-          }), (0, xe.jsxs)("div", {
-            className: "SchematicPopupBody",
-            children: [(0, xe.jsx)("h2", {
-              className: "SchematicPopupSubtitle",
-              children: Ye("worldBuilder:clickSchematicForOptions")
-            }), (0, xe.jsx)(se.e, {
-              level: 2,
-              className: "SchematicPopupSchematicListContainer",
-              children: (0, xe.jsx)(Re, {
-                loading: !1,
-                schematics: Pe,
-                onSchematicPicked: ee => {
-                  Le(ee)
-                },
-                disableAutoExport: !1
-              })
-            })]
-          })]
-        }), null !== te && (0, xe.jsx)(le.j, {
-          schematic: te,
-          inSourceWorld: te.schematicId === Ne,
-          onSchematicUpdate: ee => {
-            Le(ee)
-          },
-          onClose: () => {
-            Le(null), qe()
-          }
-        })]
-      })
-    }
-
-    function me(ee) {
-      let {
-        ownedSchematics: Pe,
-        currentWorldSchematicId: Ne,
-        onClose: Me
-      } = ee;
-      qe.NotificationProvider.showCustomPopup({
-        body: ee => (0, xe.jsx)(Le, {
-          ownedSchematics: Pe,
-          currentWorldSchematicId: Ne,
-          onClose: ee
-        }),
-        middleScreenPopupClassName: "SchematicPopup",
-        onClose: Me,
-        unlockPointerKey: "schematicListPopup"
-      })
-    }
-  },
-  7976: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Re
-    });
-    var Me = Ne(1373),
-      qe = Ne.n(Me),
-      ye = Ne(1874),
-      Ye = Ne(1982),
-      te = Ne(5186),
-      le = Ne(846),
-      se = Ne(5119),
-      Qe = Ne(6578),
-      xe = Ne(1411);
-
-    function Re(ee) {
-      let {
-        game: Pe
-      } = ee;
-      const Ne = (0, le.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        Me = (0, se.g)(Pe, Ne),
-        Re = (0, te.f)(Me),
-        Le = void 0 !== Re.blurhash;
-      return (0, xe.jsxs)("div", {
-        className: "SchematicImageContainer",
-        children: [Re.isLoading && !Le && (0, xe.jsx)(Ye.b, {
-          loaderType: "Secondary"
-        }), !Re.failed && (null !== Re.src || Le) && (0, xe.jsx)("div", {
-          className: qe()("SchematicImage", Qe.e, {
-            SchematicImageFadeIn: Re.fadeIn && !Le
-          }),
-          style: (0, Qe.c)(Re),
-          children: (0, xe.jsx)(Qe.b, {
-            image: Re
-          })
-        }), Re.failed && (0, xe.jsx)("div", {
-          className: "SchematicImageError",
-          children: (0, xe.jsx)(ye.b, {
-            name: "face-dizzy"
-          })
-        })]
-      })
-    }
-  },
-  8110: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => ue
-    });
-    var Me = Ne(64),
-      qe = Ne(1373),
-      ye = Ne.n(qe),
-      Ye = Ne(8062),
-      te = Ne(1982),
-      le = Ne(1535),
-      se = Ne(6199),
-      Qe = Ne(6324),
-      xe = Ne(1874),
-      Re = Ne(6202),
-      Le = Ne(8114),
-      me = Ne(8117),
-      he = Ne(1411);
-
-    function ue(ee) {
-      let {
-        folderName: Pe,
-        onTexturePackUpdated: qe,
-        disabled: ue = !1,
-        maxFileSizeMb: He,
-        packOwner: Xe
-      } = ee;
-      const {
-        t: de
-      } = (0, le.D)(), [Ve, Fe] = (0, Me.useState)(!1), [Se, Ze] = (0, Me.useState)(null), [je, Ke] = (0, Me.useState)(null), ze = (0, Me.useRef)(null);
-      async function We(ee) {
-        Fe(!0);
-        try {
-          const Pe = await (0, se.l)(ee);
-          if ("customGame" === Xe && (0, Qe.j)(Pe)) return void Ze(de(Qe.d));
-          if (void 0 !== He) {
-            const ee = JSON.stringify(Pe).length / 1048576;
-            if (ee > He) return void Ze(de("customTexturePack:packTooBig", {
-              size: ee.toFixed(1),
-              max: He
-            }))
-          }
-          Ze(null), Ke(null), qe(Pe), ze.current = Pe,
-            function(ee, Pe) {
-              const Me = ee.modelOverrides;
-              Me && Ne.e(309).then((() => Ne(39166))).then((Ne => {
-                let {
-                  packDisplayName: qe,
-                  refusedPackModels: ye,
-                  packModelSummary: Ye
-                } = Ne;
-                const te = qe(ee.metaData);
-                Pe(Ye(te, ye(te, Me, !1)))
-              })).catch((ee => {
-                console.error("Checking the texture pack's models failed:", ee)
-              }))
-            }(Pe, (ee => {
-              ze.current === Pe && Ke(ee)
-            }))
-        } catch (Pe) {
-          if (Pe instanceof Re.d) {
-            const ee = "customTexturePack:invalidPack" !== Pe.translationKey || (0, me.e)() ? Pe.translationKey : "customTexturePack:invalidPackZip";
-            Ze((0, Le.i)(de, ee, Pe.params))
-          } else console.error("Couldn't read the texture pack", Pe), Ze(de("customTexturePack:errorTitle"))
-        } finally {
-          Fe(!1)
-        }
-      }
-      const {
-        getRootProps: ke,
-        getInputProps: De,
-        isDragActive: Je,
-        open: ve
-      } = (0, Ye.e)({
-        onDrop: We,
-        noClick: !0,
-        noKeyboard: !0,
-        useFsAccessApi: !1,
-        disabled: ue
-      });
-      return (0, he.jsxs)("div", {
-        className: "CustomTexturePackContainer",
-        children: [(0, he.jsxs)("div", {
-          className: "CustomTextureWarning",
-          children: [de("settingsMenu:customTextureWarning"), ".", (0, he.jsx)("br", {}), de("settingsMenu:viewDocumentation"), ":", " ", (0, he.jsx)("a", {
-            href: "https://github.com/Bloxdy/texturePacks",
-            target: "_blank",
-            rel: "noreferrer",
-            children: "github.com/Bloxdy/texturePacks"
-          })]
-        }), Se && (0, he.jsxs)("div", {
-          className: "CustomTextureError",
-          children: [de("general:error"), ": ", Se]
-        }), je && (0, he.jsx)("div", {
-          className: "CustomTextureError",
-          children: je
-        }), (0, he.jsxs)("div", {
-          ...ke({
-            className: ye()("CustomTextureFolderUpload", {
-              ActiveDrag: Je,
-              Disabled: ue
-            })
-          }),
-          children: [(0, he.jsx)("input", {
-            ...De({
-              webkitdirectory: "true"
-            })
-          }), Ve && (0, he.jsx)("div", {
-            className: "CustomTextureFolderUploadLoading",
-            children: (0, he.jsx)(te.b, {})
-          }), !Ve && !Je && Pe && (0, he.jsxs)(he.Fragment, {
-            children: [(0, he.jsx)("div", {
-              className: "CustomTextureFolderUploadIcon Active",
-              children: (0, he.jsx)(xe.b, {
-                name: "folder-image"
-              })
-            }), (0, he.jsx)("div", {
-              className: "CustomTextureFolderUploadInstructions Active",
-              children: Pe
-            })]
-          }), !Ve && (Je || !Pe) && (0, he.jsxs)(he.Fragment, {
-            children: [(0, he.jsx)("div", {
-              className: "CustomTextureFolderUploadIcon",
-              children: (0, he.jsx)(xe.b, {
-                name: "up-from-bracket"
-              })
-            }), (0, he.jsx)("div", {
-              className: "CustomTextureFolderUploadInstructions",
-              children: de((0, me.e)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
-            })]
-          }), !Ve && (0, he.jsx)(me.c, {
-            disabled: ue,
-            openFolderPicker: ve,
-            onFiles: ee => {
-              We(ee)
-            }
-          })]
-        })]
-      })
-    }
-  },
-  8117: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => Qe,
-      e: () => se
-    });
-    var Me = Ne(64),
-      qe = Ne(1974),
-      ye = Ne(1535),
-      Ye = Ne(99),
-      te = Ne(6143),
-      le = Ne(1411);
-
-    function se() {
-      return !(0, Ye.isMobile)()
-    }
-
-    function Qe(ee) {
-      let {
-        disabled: Pe,
-        openFolderPicker: Ne,
-        onFiles: Ye
-      } = ee;
-      const {
-        t: Qe
-      } = (0, ye.D)(), xe = (0, Me.useRef)(null);
-      return (0, le.jsxs)("div", {
-        className: "PackPickButtons",
-        "data-pad-mouse-only": !0,
-        children: [(0, le.jsx)("input", {
-          ref: xe,
-          type: "file",
-          accept: ".zip,application/zip",
-          hidden: !0,
-          onChange: function(ee) {
-            const Pe = Array.from(ee.target.files);
-            ee.target.value = "", Ye(Pe)
-          }
-        }), se() && (0, le.jsx)(qe.e, {
-          disabled: Pe,
-          onClick: Ne,
-          children: Qe("general:chooseFolder")
-        }), (0, le.jsx)(qe.e, {
-          disabled: Pe,
-          onClick: () => {
-            (0, te.g)(xe.current)
-          },
-          children: Qe("general:chooseZip")
-        })]
-      })
-    }
-  },
-  8105: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => he,
-      f: () => ue
-    });
-    var Me = Ne(6199),
-      qe = Ne(3070),
-      ye = Ne(64),
-      Ye = Ne(1373),
-      te = Ne.n(Ye),
-      le = Ne(1623),
-      se = Ne(1982),
-      Qe = Ne(6197),
-      xe = Ne(1834),
-      Re = Ne(8110),
-      Le = Ne(8119),
-      me = Ne(1411);
-
-    function he() {
-      var ee;
-      const [, Pe] = (0, ye.useReducer)((ee => ee + 1), 0);
-
-      function Ne(ee) {
-        Qe.d.setFromJson(ee, "player");
-        const Ne = Qe.d.saveTexturePack(),
-          Me = Qe.d.toJson();
-        Ne.then((ee => {
-          ee && (0, Le.e)(Me)
-        })), Pe()
-      }
-      async function Ye(ee) {
-        if (Qe.d.getId() !== ee.metaData.id) {
-          if (Qe.d.getId() === qe.p.CUSTOM && Qe.d.getFromFolderName()) {
-            const ee = xe.NotificationProvider.showPromptPopup({
-              title: "settingsMenu:loseChangesTitle",
-              subtitle: "settingsMenu:loseChangesSubtitle",
-              confirmText: "general:continue",
-              tone: "destructive",
-              confirmTooltip: "",
-              cancelText: "general:cancel",
-              cancelTooltip: ""
-            });
-            if (!0 !== await ee.getResult()) return
-          }
-          Ne(ee)
-        }
-      }
-      const te = Me.c,
-        le = [te, ...Object.values(qe.p).filter((ee => ee !== te))];
-      return (0, me.jsx)(me.Fragment, {
-        children: (0, me.jsxs)("div", {
-          className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, me.jsx)("div", {
-            className: "TexturePackList",
-            children: le.map((ee => (0, me.jsx)(ue, {
-              id: ee,
-              isSelected: ee === Qe.d.getId(),
-              setSelected: Ye
-            }, ee)))
-          }), Qe.d.getId() === qe.p.CUSTOM && (0, me.jsx)(Re.d, {
-            folderName: null !== (ee = Qe.d.getFromFolderName()) && void 0 !== ee ? ee : null,
-            onTexturePackUpdated: function(ee) {
-              Ne(ee)
-            },
-            packOwner: "player"
-          })]
-        })
-      })
-    }
-
-    function ue(ee) {
-      let {
-        id: Pe,
-        isSelected: Ne,
-        setSelected: Ye,
-        disabled: Qe = !1
-      } = ee;
-      const [xe, Re] = (0, ye.useState)(!0), [Le, he] = (0, ye.useState)(""), [ue, He] = (0, ye.useState)(""), [Xe, de] = (0, ye.useState)(""), Ve = (0, ye.useRef)({});
-      return (0, ye.useEffect)((() => {
-        (0, Me.k)(Pe).then((ee => {
-          var Pe;
-          ee && (Ve.current = ee, Re(!1), he(Ve.current.metaData.name), He(Ve.current.metaData.author), de(null !== (Pe = Ve.current.metaData.previewImage) && void 0 !== Pe ? Pe : ""))
-        })).catch((ee => {
-          console.warn(`Failed to fetch texture pack ${Pe}`, ee)
+  8065: (EE, mE) => {
+    mE.b = function(EE, mE) {
+      if (EE && mE) {
+        var XE = Array.isArray(mE) ? mE : mE.split(","),
+          uE = EE.name || "",
+          OE = (EE.type || "").toLowerCase(),
+          pE = OE.replace(/\/.*$/, "");
+        return XE.some((function(EE) {
+          var mE = EE.trim().toLowerCase();
+          return "." === mE.charAt(0) ? uE.toLowerCase().endsWith(mE) : mE.endsWith("/*") ? pE === mE.replace(/\/.*$/, "") : OE === mE
         }))
-      }), [Pe]), (0, me.jsxs)(le.e, {
-        level: 3,
-        "data-pad-focusable": !0,
-        "aria-disabled": Qe || void 0,
-        className: te()("TexturePack", {
-          Selected: Ne,
-          Custom: Pe === qe.p.CUSTOM,
-          Disabled: Qe
-        }),
-        onClick: () => {
-          xe || Qe || Ye(Ve.current)
-        },
-        children: [(0, me.jsx)("div", {
-          className: "TexturePackBg",
-          style: {
-            backgroundImage: Xe ? `url(${Xe})` : void 0
+      }
+      return !0
+    }
+  },
+  8038: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => Lm
+    });
+    var uE = XE(86),
+      OE = XE(8044),
+      pE = XE.n(OE);
+
+    function lE(EE, mE, XE, uE) {
+      return new(XE || (XE = Promise))((function(OE, pE) {
+        function lE(EE) {
+          try {
+            DE(uE.next(EE))
+          } catch (mE) {
+            pE(mE)
           }
-        }), xe && (0, me.jsx)("div", {
-          className: "TexturePackName",
-          children: (0, me.jsx)(se.b, {})
-        }), !xe && Le && (0, me.jsx)("div", {
-          className: "TexturePackName",
-          children: Le
-        }), !xe && ue && (0, me.jsx)("div", {
-          className: "TexturePackAuthor",
-          children: ue
-        })]
-      })
-    }
-  },
-  8114: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => te,
-      f: () => Ye,
-      i: () => ye
-    });
-    var Me = Ne(5808);
-    const qe = [ee => ee.strict ? "strict" : "nonStrict", ee => ee.program];
+        }
 
-    function ye(ee, Pe) {
-      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Me = {};
-      for (const qe in Ne) Me[qe] = `\0${qe}\0`;
-      return ee(Pe, Me).replace(/\0(\w+)\0/g, ((ee, Pe) => Ne[Pe]))
+        function UE(EE) {
+          try {
+            DE(uE.throw(EE))
+          } catch (mE) {
+            pE(mE)
+          }
+        }
+
+        function DE(EE) {
+          var mE;
+          EE.done ? OE(EE.value) : (mE = EE.value, mE instanceof XE ? mE : new XE((function(EE) {
+            EE(mE)
+          }))).then(lE, UE)
+        }
+        DE((uE = uE.apply(EE, mE || [])).next())
+      }))
     }
 
-    function Ye(ee) {
-      return null === ee.file ? null : ee.line > 0 ? `${ee.file}:${ee.line}` : ee.file
-    }
-
-    function te(ee) {
-      const Pe = new Map(ee.map((ee => [le(ee).join("."), ee])));
-      if (0 === Pe.size) return [];
-      const Ne = Qe([...Pe.values()]);
-      return 0 === Ne[0].length ? [] : Ne
-    }
-
-    function le(ee) {
-      return qe.map((Pe => Pe(ee)))
-    }
-    const se = qe.map((ee => new Set(Me.g.map(ee)).size));
-
-    function Qe(ee) {
-      const Pe = qe.map((Pe => new Set(ee.map(Pe)))),
-        Ne = Pe.reduce(((ee, Pe) => ee * Pe.size), 1),
-        Me = Pe.every(((ee, Pe) => 1 === ee.size || ee.size === se[Pe]));
-      if (Ne === ee.length && Me) return [qe.filter(((ee, Ne) => 1 === Pe[Ne].size)).map((Pe => Pe(ee[0])))];
-      let ye = null;
-      for (let Ye = 0; Ye < qe.length; Ye++) {
-        if (1 === Pe[Ye].size) continue;
-        const Ne = xe(ee, qe[Ye]).flatMap(Qe);
-        (null === ye || Ne.length < ye.length) && (ye = Ne)
-      }
-      return ye
-    }
-
-    function xe(ee, Pe) {
-      const Ne = new Map;
-      for (const qe of ee) {
-        var Me;
-        const ee = Pe(qe);
-        Ne.set(ee, [...null !== (Me = Ne.get(ee)) && void 0 !== Me ? Me : [], qe])
-      }
-      return [...Ne.values()]
-    }
-  },
-  55427: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      runClientGameMessage: () => Te
-    });
-    var Me = Ne(3443),
-      qe = Ne(767),
-      ye = Ne(3472),
-      Ye = Ne(1818),
-      te = Ne(38352),
-      le = Ne(8062),
-      se = Ne(1373),
-      Qe = Ne.n(se),
-      xe = Ne(64),
-      Re = Ne(1834),
-      Le = Ne(1974),
-      me = Ne(459),
-      he = Ne(1535),
-      ue = Ne(1874),
-      He = Ne(1623),
-      Xe = Ne(1658),
-      de = Ne(1411);
-
-    function Ve(ee) {
-      let {
-        onFilePicked: Pe
-      } = ee;
-      const {
-        t: Ne
-      } = (0, he.D)(), [Me, qe] = (0, xe.useState)(null), {
-        getRootProps: ye,
-        getInputProps: Ye,
-        isDragActive: te
-      } = (0, le.e)({
-        onDrop: ee => {
-          ee.length > 0 && qe(ee[0])
+    function UE(EE, mE) {
+      var XE, uE, OE, pE, lE = {
+        label: 0,
+        sent: function() {
+          if (1 & OE[0]) throw OE[1];
+          return OE[1]
         },
-        useFsAccessApi: !1
-      }), se = Me && Me.size > 1024 * me.Lc;
-      return (0, de.jsxs)("div", {
-        className: "SchematicUploadContainer",
-        children: [(0, de.jsxs)("div", {
-          ...ye({
-            className: Qe()("SchematicUpload", {
-              ActiveDrag: te
-            })
-          }),
-          children: [(0, de.jsx)("input", {
-            ...Ye({
-              accept: ".bloxdschem"
-            })
-          }), !te && Me ? (0, de.jsxs)(de.Fragment, {
-            children: [(0, de.jsx)("div", {
-              className: Qe()("SchematicUploadIcon", "Active", {
-                TooBig: se
-              }),
-              children: (0, de.jsx)(ue.b, {
-                name: "file-lines"
-              })
-            }), (0, de.jsx)("div", {
-              className: "SchematicUploadInstructions Active",
-              children: Me.name
-            })]
-          }) : (0, de.jsxs)(de.Fragment, {
-            children: [(0, de.jsx)("div", {
-              className: "SchematicUploadIcon",
-              children: (0, de.jsx)(ue.b, {
-                name: "up-from-bracket"
-              })
-            }), (0, de.jsx)("div", {
-              className: "SchematicUploadInstructions",
-              children: Ne("worldBuilder:dragAFileHere")
-            })]
-          })]
-        }), (0, de.jsx)(Le.m, {
-          disabled: se || !Me,
-          className: "SchematicUploadButton",
-          onClick: () => {
-            !se && Me && Pe(Me)
-          },
-          children: se ? Ne("worldBuilder:fileTooBig", {
-            maxSizeKb: me.Lc
-          }) : Ne("worldBuilder:upload")
-        })]
-      })
-    }
-
-    function Fe(ee) {
-      let {
-        ownedSchematics: Pe,
-        onClose: Ne,
-        onChosenPreset: Me,
-        onChosenFile: qe
-      } = ee;
-      const {
-        t: ye
-      } = (0, he.D)();
-      return (0, de.jsxs)(de.Fragment, {
-        children: [(0, de.jsx)(Xe.b, {
-          role: "heading",
-          "aria-level": 1,
-          children: ye("worldBuilder:loadSchematic")
-        }), (0, de.jsxs)("div", {
-          className: "SchematicPopupBody",
-          children: [(0, de.jsx)("h2", {
-            className: "SchematicPopupSubtitle",
-            children: ye("worldBuilder:chooseOneOfYourSchematics")
-          }), (0, de.jsx)(He.e, {
-            level: 2,
-            className: "SchematicPopupSchematicListContainer",
-            children: (0, de.jsx)(te.c, {
-              schematics: Pe,
-              onSchematicPicked: ee => {
-                Me(ee.schematicId), Ne()
-              },
-              loading: !1,
-              disableAutoExport: !0
-            })
-          }), (0, de.jsx)("h2", {
-            className: "SchematicPopupSubtitle",
-            children: ye("worldBuilder:uploadNewSchematic")
-          }), (0, de.jsx)(Ve, {
-            onFilePicked: async ee => {
-              try {
-                await qe(ee)
-              } catch (Pe) {
-                console.warn("Schematic upload failed", Pe)
-              } finally {
-                Ne()
-              }
-            }
-          })]
-        })]
-      })
-    }
-    var Se = Ne(8002),
-      Ze = Ne(2327),
-      je = Ne(6840),
-      Ke = Ne(437);
-
-    function ze(ee) {
-      var Pe;
-      let {
-        ownedSchematics: Ne,
-        onClose: Me,
-        onChosenEdit: qe,
-        onChosenNew: ye,
-        onChosenDownload: Ye
-      } = ee;
-      const {
-        t: le
-      } = (0, he.D)(), [se, Qe] = (0, xe.useState)("choose"), [Re, me] = (0, xe.useState)(null), [ue, Ve] = (0, xe.useState)(null);
-      return (0, de.jsxs)(de.Fragment, {
-        children: [(0, de.jsx)(Xe.b, {
-          role: "heading",
-          "aria-level": 1,
-          children: le("worldBuilder:saveSchematic")
-        }), (0, de.jsxs)("div", {
-          className: "SchematicPopupBody",
-          children: ["choose" === se && (0, de.jsxs)(de.Fragment, {
-            children: [(0, de.jsx)("h2", {
-              className: "SchematicPopupSubtitle",
-              children: le("worldBuilder:overwriteOneOfYourSchematics")
-            }), (0, de.jsx)(He.e, {
-              level: 2,
-              className: "SchematicPopupSchematicListContainer",
-              children: (0, de.jsx)(te.c, {
-                schematics: Ne,
-                onSchematicPicked: ee => {
-                  me(ee.schematicId), Ve("existing"), Qe("save")
-                },
-                loading: !1,
-                disableAutoExport: !1
-              })
-            }), (0, de.jsx)("h2", {
-              className: "SchematicPopupSubtitle",
-              children: le("general:otherOptions")
-            }), (0, de.jsxs)("div", {
-              className: "OtherOptions",
-              children: [(0, de.jsx)(Le.m, {
-                className: "ChooseUploadSchematicButton",
-                onClick: () => {
-                  Ve("new"), Qe("save")
-                },
-                children: le("worldBuilder:saveAsNewSchematic")
-              }), (0, de.jsx)(Le.e, {
-                className: "ChooseUploadSchematicButton",
-                onClick: () => {
-                  Ve("file"), Qe("save")
-                },
-                children: le("worldBuilder:downloadSchematic")
-              })]
-            })]
-          }), "choose" !== se && (0, de.jsx)(We, {
-            type: ue,
-            ownedSchematics: Ne,
-            onSubmit: (ee, Pe, Ne) => {
-              "file" === ue ? Ye(Pe, ee) : "new" === ue ? ye(Pe, Ne, ee) : qe(Re, Pe, Ne, ee), Me()
-            },
-            onBack: () => {
-              Qe("choose")
-            },
-            prepopName: "existing" === ue ? null === (Pe = Ne.find((ee => ee.schematicId === Re))) || void 0 === Pe ? void 0 : Pe.name : null
-          })]
-        })]
-      })
-    }
-
-    function We(ee) {
-      let {
-        type: Pe,
-        prepopName: Ne,
-        ownedSchematics: Me,
-        onSubmit: qe,
-        onBack: ye
-      } = ee;
-      const {
-        t: Ye
-      } = (0, he.D)(), [te, le] = (0, xe.useState)(""), [se, Re] = (0, xe.useState)(""), [me, ue] = (0, xe.useState)(null), [He, Xe] = (0, xe.useState)(!0), Ve = ee => {
-        var qe;
-        ee = null !== (qe = ee) && void 0 !== qe ? qe : te;
-        const ye = (0, Ke.lb)(ee, "new" === Pe || "existing" === Pe && ee !== Ne);
-        return ye ? (ue(Ye(ye.translationKey, ye.params)), !1) : "new" === Pe && Me.find((Pe => Pe.name === ee)) ? (ue(Ye("worldBuilder:schematicAlreadyExists")), !1) : (ue(null), !0)
+        trys: [],
+        ops: []
       };
-      return (0, de.jsxs)("div", {
-        className: "SaveSchematicWindow",
-        children: [(0, de.jsx)("h2", {
-          className: "SchematicPopupSubtitle",
-          children: Ye("general:name")
-        }), (0, de.jsx)(Ze.b, {
-          className: Qe()("SaveSchematicName", {
-            Error: me
-          }),
-          forcedText: Ne,
-          onValueChange: ee => {
-            le(ee), Ve(ee)
-          },
-          placeholderText: Ye("worldBuilder:schematicNamePlaceholder"),
-          maxLength: Ke.db
-        }), (0, de.jsx)("h2", {
-          className: Qe()("SaveSchematicError", {
-            Hidden: !me
-          }),
-          children: me
-        }), (0, de.jsx)("h2", {
-          className: Qe()("SchematicPopupSubtitle", {
-            Hidden: "file" === Pe
-          }),
-          children: Ye("general:description")
-        }), (0, de.jsx)(Ze.b, {
-          className: Qe()("SaveSchematicDescription", {
-            Hidden: "file" === Pe
-          }),
-          onValueChange: Re,
-          placeholderText: Ye("worldBuilder:schematicDescriptionPlaceholder"),
-          maxLength: Ke.cb,
-          useTextarea: !0
-        }), (0, de.jsxs)("div", {
-          className: Qe()("SaveSchematicCheckboxContainer", {
-            WarningBorder: "existing" === Pe
-          }),
-          children: [(0, de.jsx)(je.e, {
-            checked: He,
-            onChange: ee => {
-              Xe(ee.target.checked)
-            },
-            disabled: !1,
-            className: "SaveSchematicCheckbox"
-          }), (0, de.jsx)("h1", {
-            className: "SchematicPopupSubtitle",
-            children: Ye("existing" === Pe ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
-          })]
-        }), "existing" === Pe && (0, de.jsx)("div", {
-          className: "SaveSchematicLobbyCodeWarning",
-          children: Ye("worldBuilder:lobbyCodeWarning")
-        }), (0, de.jsxs)("div", {
-          className: "SaveSchematicButtons",
-          children: [(0, de.jsx)(Le.m, {
-            className: "SaveSchematicButton",
-            onClick: () => {
-              Ve() && qe(He, te, se)
-            },
-            children: Ye("file" === Pe ? "general:download" : "general:save")
-          }), (0, de.jsx)(Le.R, {
-            className: "SaveSchematicButton",
-            onClick: ye,
-            children: Ye("general:cancel")
-          })]
-        })]
-      })
-    }
-    var ke = Ne(2006),
-      De = Ne(1590),
-      Je = Ne(1464);
-    async function ve(ee) {
-      var Pe;
-      let Ne;
-      try {
-        const Pe = await Je.userContextManager.getCurrentUserContext();
-        Ne = await ke.c.makeSocialApiRequest("/social/get-custom-game-live-counts", Pe, {
-          schematicId: ee
-        })
-      } catch (ye) {
-        return console.warn("Couldn't count a custom game's players before saving over it", ye), !0
-      }
-      if (!((null === (Pe = Ne) || void 0 === Pe ? void 0 : Pe.players) >= 1)) return !0;
-      const Me = function(ee) {
-          let {
-            lobbies: Pe,
-            players: Ne
-          } = ee;
-          return Pe > 1 ? "worldBuilder:gameUpdateRestartsLobbies" : Ne > 1 ? "worldBuilder:gameUpdateRestartsOneLobby" : "worldBuilder:gameUpdateRestartsOneLobbyOnePlayer"
-        }(Ne),
-        qe = (0, he.s)(De.h.get().getCurrentLanguageCode(), Me);
-      return !0 === await Re.NotificationProvider.showPromptPopup({
-        icon: "rocket-launch",
-        title: Me,
-        textOpts: {
-          title: {
-            lobbies: Ne.lobbies.toLocaleString(qe),
-            players: Ne.players.toLocaleString(qe)
-          }
-        },
-        confirmText: "general:save",
-        cancelText: "general:cancel",
-        tone: "destructive",
-        unlockPointerKey: "gameUpdatePrompt",
-        middleScreenPopupContainerClassName: "GameUpdatePrompt"
-      }).getResult()
-    }
-    var pe = Ne(2640),
-      Ae = Ne(1541),
-      ne = Ne(2398),
-      Ue = Ne(42160);
-    let we = null;
+      return pE = {
+        next: UE(0),
+        throw: UE(1),
+        return: UE(2)
+      }, "function" === typeof Symbol && (pE[Symbol.iterator] = function() {
+        return this
+      }), pE;
 
-    function Ee(ee) {
-      pe.gameBridge.send("sendChatMessage", {
-        Rt: `//export ${ee}`,
-        channelName: null
-      })
-    }
-
-    function Te(ee, Pe) {
-      if ("devDownloadJson" !== ee) ! function(ee, Pe) {
-        const Ne = Ae.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, Ye.e)().websocketUrl);
-        let le = !1;
-        const se = async (ee, Pe) => {
-          if (le) return;
-          le = !0;
-          const {
-            gameNameWithVariation: Me,
-            lobbyName: qe
-          } = (0, Ye.e)(), te = {
-            gameNameWithVariation: Me,
-            lobbyName: qe
-          };
-          return await (0, Je.postJsonWithMetricsCookiesAndJsonResponse)(`${Ne}/schematic/${ee}`, ye.o[ee].toBuffer({
-            ...te,
-            ...Pe
-          }), {
-            retries: 1
-          })
-        };
-        if ("Plugin|WorldBuilder|SaveSchematic" === ee) {
-          let ee = !1;
-          ! function(ee) {
-            let {
-              ownedSchematics: Pe,
-              onChosenDownload: Ne,
-              onChosenEdit: Me,
-              onChosenNew: qe,
-              onClose: ye
-            } = ee;
-            Re.NotificationProvider.showCustomPopup({
-              body: ee => (0, de.jsx)(ze, {
-                ownedSchematics: Pe,
-                onChosenDownload: Ne,
-                onChosenEdit: Me,
-                onChosenNew: qe,
-                onClose: ee
-              }),
-              middleScreenPopupClassName: "SchematicPopup",
-              onClose: ye,
-              unlockPointerKey: "schematicSaverPopup"
-            })
-          }({
-            ownedSchematics: Pe,
-            onChosenDownload: (ee, Pe) => {
-              se("download-schematic", {
-                name: ee,
-                includeLobbyCode: Pe
-              }).then((Pe => {
-                let {
-                  buffer: {
-                    data: Ne
+      function UE(UE) {
+        return function(DE) {
+          return function(UE) {
+            if (XE) throw new TypeError("Generator is already executing.");
+            for (; pE && (pE = 0, UE[0] && (lE = 0)), lE;) try {
+              if (XE = 1, uE && (OE = 2 & UE[0] ? uE.return : UE[0] ? uE.throw || ((OE = uE.return) && OE.call(uE), 0) : uE.next) && !(OE = OE.call(uE, UE[1])).done) return OE;
+              switch (uE = 0, OE && (UE = [2 & UE[0], OE.value]), UE[0]) {
+                case 0:
+                case 1:
+                  OE = UE;
+                  break;
+                case 4:
+                  return lE.label++, {
+                    value: UE[1],
+                    done: !1
+                  };
+                case 5:
+                  lE.label++, uE = UE[1], UE = [0];
+                  continue;
+                case 7:
+                  UE = lE.ops.pop(), lE.trys.pop();
+                  continue;
+                default:
+                  if (!(OE = (OE = lE.trys).length > 0 && OE[OE.length - 1]) && (6 === UE[0] || 2 === UE[0])) {
+                    lE = 0;
+                    continue
                   }
-                } = Pe;
-                const qe = Me.Jx.from(Ne);
-                (0, ne.downloadBlob)(new Blob([qe], {
-                  type: "application/octet-stream"
-                }), `${ee}.bloxdschem`)
-              }))
-            },
-            onClose: () => {
-              if (ee) return;
-              se("cancel", {})
-            },
-            onChosenEdit: (Pe, Ne, Me, qe) => {
-              const ye = {
-                schematicId: Pe,
-                name: Ne,
-                description: Me,
-                includeLobbyCode: qe
-              };
-              ee = !0, ve(Pe).then((ee => {
-                if (ee) se("save-to-profile", ye);
-                else {
-                  se("cancel", {})
+                  if (3 === UE[0] && (!OE || UE[1] > OE[0] && UE[1] < OE[3])) {
+                    lE.label = UE[1];
+                    break
+                  }
+                  if (6 === UE[0] && lE.label < OE[1]) {
+                    lE.label = OE[1], OE = UE;
+                    break
+                  }
+                  if (OE && lE.label < OE[2]) {
+                    lE.label = OE[2], lE.ops.push(UE);
+                    break
+                  }
+                  OE[2] && lE.ops.pop(), lE.trys.pop();
+                  continue
+              }
+              UE = mE.call(EE, lE)
+            } catch (DE) {
+              UE = [6, DE], uE = 0
+            } finally {
+              XE = OE = 0
+            }
+            if (5 & UE[0]) throw UE[1];
+            return {
+              value: UE[0] ? UE[1] : void 0,
+              done: !0
+            }
+          }([UE, DE])
+        }
+      }
+    }
+    Object.create;
+
+    function DE(EE, mE) {
+      var XE = "function" === typeof Symbol && EE[Symbol.iterator];
+      if (!XE) return EE;
+      var uE, OE, pE = XE.call(EE),
+        lE = [];
+      try {
+        for (;
+          (void 0 === mE || mE-- > 0) && !(uE = pE.next()).done;) lE.push(uE.value)
+      } catch (UE) {
+        OE = {
+          error: UE
+        }
+      } finally {
+        try {
+          uE && !uE.done && (XE = pE.return) && XE.call(pE)
+        } finally {
+          if (OE) throw OE.error
+        }
+      }
+      return lE
+    }
+
+    function qE(EE, mE, XE) {
+      if (XE || 2 === arguments.length)
+        for (var uE, OE = 0, pE = mE.length; OE < pE; OE++) !uE && OE in mE || (uE || (uE = Array.prototype.slice.call(mE, 0, OE)), uE[OE] = mE[OE]);
+      return EE.concat(uE || Array.prototype.slice.call(mE))
+    }
+    Object.create;
+    "function" === typeof SuppressedError && SuppressedError;
+    var CE = new Map([
+      ["aac", "audio/aac"],
+      ["abw", "application/x-abiword"],
+      ["arc", "application/x-freearc"],
+      ["avif", "image/avif"],
+      ["avi", "video/x-msvideo"],
+      ["azw", "application/vnd.amazon.ebook"],
+      ["bin", "application/octet-stream"],
+      ["bmp", "image/bmp"],
+      ["bz", "application/x-bzip"],
+      ["bz2", "application/x-bzip2"],
+      ["cda", "application/x-cdf"],
+      ["csh", "application/x-csh"],
+      ["css", "text/css"],
+      ["csv", "text/csv"],
+      ["doc", "application/msword"],
+      ["docx", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"],
+      ["eot", "application/vnd.ms-fontobject"],
+      ["epub", "application/epub+zip"],
+      ["gz", "application/gzip"],
+      ["gif", "image/gif"],
+      ["heic", "image/heic"],
+      ["heif", "image/heif"],
+      ["htm", "text/html"],
+      ["html", "text/html"],
+      ["ico", "image/vnd.microsoft.icon"],
+      ["ics", "text/calendar"],
+      ["jar", "application/java-archive"],
+      ["jpeg", "image/jpeg"],
+      ["jpg", "image/jpeg"],
+      ["js", "text/javascript"],
+      ["json", "application/json"],
+      ["jsonld", "application/ld+json"],
+      ["mid", "audio/midi"],
+      ["midi", "audio/midi"],
+      ["mjs", "text/javascript"],
+      ["mp3", "audio/mpeg"],
+      ["mp4", "video/mp4"],
+      ["mpeg", "video/mpeg"],
+      ["mpkg", "application/vnd.apple.installer+xml"],
+      ["odp", "application/vnd.oasis.opendocument.presentation"],
+      ["ods", "application/vnd.oasis.opendocument.spreadsheet"],
+      ["odt", "application/vnd.oasis.opendocument.text"],
+      ["oga", "audio/ogg"],
+      ["ogv", "video/ogg"],
+      ["ogx", "application/ogg"],
+      ["opus", "audio/opus"],
+      ["otf", "font/otf"],
+      ["png", "image/png"],
+      ["pdf", "application/pdf"],
+      ["php", "application/x-httpd-php"],
+      ["ppt", "application/vnd.ms-powerpoint"],
+      ["pptx", "application/vnd.openxmlformats-officedocument.presentationml.presentation"],
+      ["rar", "application/vnd.rar"],
+      ["rtf", "application/rtf"],
+      ["sh", "application/x-sh"],
+      ["svg", "image/svg+xml"],
+      ["swf", "application/x-shockwave-flash"],
+      ["tar", "application/x-tar"],
+      ["tif", "image/tiff"],
+      ["tiff", "image/tiff"],
+      ["ts", "video/mp2t"],
+      ["ttf", "font/ttf"],
+      ["txt", "text/plain"],
+      ["vsd", "application/vnd.visio"],
+      ["wav", "audio/wav"],
+      ["weba", "audio/webm"],
+      ["webm", "video/webm"],
+      ["webp", "image/webp"],
+      ["woff", "font/woff"],
+      ["woff2", "font/woff2"],
+      ["xhtml", "application/xhtml+xml"],
+      ["xls", "application/vnd.ms-excel"],
+      ["xlsx", "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"],
+      ["xml", "application/xml"],
+      ["xul", "application/vnd.mozilla.xul+xml"],
+      ["zip", "application/zip"],
+      ["7z", "application/x-7z-compressed"],
+      ["mkv", "video/x-matroska"],
+      ["mov", "video/quicktime"],
+      ["iD", "application/vnd.ms-outlook"]
+    ]);
+
+    function IE(EE, mE) {
+      var XE = function(EE) {
+        var mE = EE.name;
+        if (mE && -1 !== mE.lastIndexOf(".") && !EE.type) {
+          var XE = mE.split(".").pop().toLowerCase(),
+            uE = CE.get(XE);
+          uE && Object.defineProperty(EE, "type", {
+            value: uE,
+            writable: !1,
+            configurable: !1,
+            enumerable: !0
+          })
+        }
+        return EE
+      }(EE);
+      if ("string" !== typeof XE.path) {
+        var uE = EE.webkitRelativePath;
+        Object.defineProperty(XE, "path", {
+          value: "string" === typeof mE ? mE : "string" === typeof uE && uE.length > 0 ? uE : EE.name,
+          writable: !1,
+          configurable: !1,
+          enumerable: !0
+        })
+      }
+      return XE
+    }
+    var cE = [".DS_Store", "Thumbs.db"];
+
+    function LE(EE) {
+      return "object" === typeof EE && null !== EE
+    }
+
+    function ME(EE) {
+      return oE(EE.target.files).map((function(EE) {
+        return IE(EE)
+      }))
+    }
+
+    function eE(EE) {
+      return lE(this, void 0, void 0, (function() {
+        return UE(this, (function(mE) {
+          switch (mE.label) {
+            case 0:
+              return [4, Promise.all(EE.map((function(EE) {
+                return EE.getFile()
+              })))];
+            case 1:
+              return [2, mE.sent().map((function(EE) {
+                return IE(EE)
+              }))]
+          }
+        }))
+      }))
+    }
+
+    function AE(EE, mE) {
+      return lE(this, void 0, void 0, (function() {
+        var XE;
+        return UE(this, (function(uE) {
+          switch (uE.label) {
+            case 0:
+              return EE.items ? (XE = oE(EE.items).filter((function(EE) {
+                return "file" === EE.kind
+              })), "drop" !== mE ? [2, XE] : [4, Promise.all(XE.map(JE))]) : [3, 2];
+            case 1:
+              return [2, PE(TE(uE.sent()))];
+            case 2:
+              return [2, PE(oE(EE.files).map((function(EE) {
+                return IE(EE)
+              })))]
+          }
+        }))
+      }))
+    }
+
+    function PE(EE) {
+      return EE.filter((function(EE) {
+        return -1 === cE.indexOf(EE.name)
+      }))
+    }
+
+    function oE(EE) {
+      if (null === EE) return [];
+      for (var mE = [], XE = 0; XE < EE.length; XE++) {
+        var uE = EE[XE];
+        mE.push(uE)
+      }
+      return mE
+    }
+
+    function JE(EE) {
+      if ("function" !== typeof EE.webkitGetAsEntry) return yE(EE);
+      var mE = EE.webkitGetAsEntry();
+      return mE && mE.isDirectory ? HE(mE) : yE(EE)
+    }
+
+    function TE(EE) {
+      return EE.reduce((function(EE, mE) {
+        return qE(qE([], DE(EE), !1), DE(Array.isArray(mE) ? TE(mE) : [mE]), !1)
+      }), [])
+    }
+
+    function yE(EE) {
+      var mE = EE.getAsFile();
+      if (!mE) return Promise.reject("".concat(EE, " is not a File"));
+      var XE = IE(mE);
+      return Promise.resolve(XE)
+    }
+
+    function bE(EE) {
+      return lE(this, void 0, void 0, (function() {
+        return UE(this, (function(mE) {
+          return [2, EE.isDirectory ? HE(EE) : hE(EE)]
+        }))
+      }))
+    }
+
+    function HE(EE) {
+      var mE = EE.createReader();
+      return new Promise((function(EE, XE) {
+        var uE = [];
+        ! function OE() {
+          var pE = this;
+          mE.readEntries((function(mE) {
+            return lE(pE, void 0, void 0, (function() {
+              var pE, lE, DE;
+              return UE(this, (function(UE) {
+                switch (UE.label) {
+                  case 0:
+                    if (mE.length) return [3, 5];
+                    UE.label = 1;
+                  case 1:
+                    return UE.trys.push([1, 3, , 4]), [4, Promise.all(uE)];
+                  case 2:
+                    return pE = UE.sent(), EE(pE), [3, 4];
+                  case 3:
+                    return lE = UE.sent(), XE(lE), [3, 4];
+                  case 4:
+                    return [3, 6];
+                  case 5:
+                    DE = Promise.all(mE.map(bE)), uE.push(DE), OE(), UE.label = 6;
+                  case 6:
+                    return [2]
                 }
               }))
-            },
-            onChosenNew: (ee, Pe, Ne) => {
-              se("save-to-profile", {
-                schematicId: null,
-                name: ee,
-                description: Pe,
-                includeLobbyCode: Ne
+            }))
+          }), (function(EE) {
+            XE(EE)
+          }))
+        }()
+      }))
+    }
+
+    function hE(EE) {
+      return lE(this, void 0, void 0, (function() {
+        return UE(this, (function(mE) {
+          return [2, new Promise((function(mE, XE) {
+            EE.file((function(XE) {
+              var uE = IE(XE, EE.fullPath);
+              mE(uE)
+            }), (function(EE) {
+              XE(EE)
+            }))
+          }))]
+        }))
+      }))
+    }
+    var jE = XE(8065);
+
+    function zE(EE) {
+      return function(EE) {
+        if (Array.isArray(EE)) return BE(EE)
+      }(EE) || function(EE) {
+        if ("undefined" !== typeof Symbol && null != EE[Symbol.iterator] || null != EE["@@iterator"]) return Array.from(EE)
+      }(EE) || RE(EE) || function() {
+        throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
+      }()
+    }
+
+    function QE(EE, mE) {
+      var XE = Object.keys(EE);
+      if (Object.getOwnPropertySymbols) {
+        var uE = Object.getOwnPropertySymbols(EE);
+        mE && (uE = uE.filter((function(mE) {
+          return Object.getOwnPropertyDescriptor(EE, mE).enumerable
+        }))), XE.push.apply(XE, uE)
+      }
+      return XE
+    }
+
+    function SE(EE) {
+      for (var mE = 1; mE < arguments.length; mE++) {
+        var XE = null != arguments[mE] ? arguments[mE] : {};
+        mE % 2 ? QE(Object(XE), !0).forEach((function(mE) {
+          iE(EE, mE, XE[mE])
+        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(EE, Object.getOwnPropertyDescriptors(XE)) : QE(Object(XE)).forEach((function(mE) {
+          Object.defineProperty(EE, mE, Object.getOwnPropertyDescriptor(XE, mE))
+        }))
+      }
+      return EE
+    }
+
+    function iE(EE, mE, XE) {
+      return mE in EE ? Object.defineProperty(EE, mE, {
+        value: XE,
+        enumerable: !0,
+        configurable: !0,
+        writable: !0
+      }) : EE[mE] = XE, EE
+    }
+
+    function sE(EE, mE) {
+      return function(EE) {
+        if (Array.isArray(EE)) return EE
+      }(EE) || function(EE, mE) {
+        var XE = null == EE ? null : "undefined" !== typeof Symbol && EE[Symbol.iterator] || EE["@@iterator"];
+        if (null == XE) return;
+        var uE, OE, pE = [],
+          lE = !0,
+          UE = !1;
+        try {
+          for (XE = XE.call(EE); !(lE = (uE = XE.next()).done) && (pE.push(uE.value), !mE || pE.length !== mE); lE = !0);
+        } catch (DE) {
+          UE = !0, OE = DE
+        } finally {
+          try {
+            lE || null == XE.return || XE.return()
+          } finally {
+            if (UE) throw OE
+          }
+        }
+        return pE
+      }(EE, mE) || RE(EE, mE) || function() {
+        throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
+      }()
+    }
+
+    function RE(EE, mE) {
+      if (EE) {
+        if ("string" === typeof EE) return BE(EE, mE);
+        var XE = Object.prototype.toString.call(EE).slice(8, -1);
+        return "Object" === XE && EE.constructor && (XE = EE.constructor.name), "Map" === XE || "Set" === XE ? Array.from(EE) : "Arguments" === XE || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(XE) ? BE(EE, mE) : void 0
+      }
+    }
+
+    function BE(EE, mE) {
+      (null == mE || mE > EE.length) && (mE = EE.length);
+      for (var XE = 0, uE = new Array(mE); XE < mE; XE++) uE[XE] = EE[XE];
+      return uE
+    }
+    var fE = "file-invalid-type",
+      KE = "file-too-large",
+      gE = "file-too-small",
+      WE = "too-many-files",
+      xE = function(EE) {
+        EE = Array.isArray(EE) && 1 === EE.length ? EE[0] : EE;
+        var mE = Array.isArray(EE) ? "one of ".concat(EE.join(", ")) : EE;
+        return {
+          code: fE,
+          message: "File type must be ".concat(mE)
+        }
+      },
+      NE = function(EE) {
+        return {
+          code: KE,
+          message: "File is larger than ".concat(EE, " ").concat(1 === EE ? "byte" : "bytes")
+        }
+      },
+      FE = function(EE) {
+        return {
+          code: gE,
+          message: "File is smaller than ".concat(EE, " ").concat(1 === EE ? "byte" : "bytes")
+        }
+      },
+      wE = {
+        code: WE,
+        message: "Too many files"
+      };
+
+    function GE(EE, mE) {
+      var XE = "application/x-moz-file" === EE.type || (0, jE.b)(EE, mE);
+      return [XE, XE ? null : xE(mE)]
+    }
+
+    function vE(EE, mE, XE) {
+      if (nE(EE.size))
+        if (nE(mE) && nE(XE)) {
+          if (EE.size > XE) return [!1, NE(XE)];
+          if (EE.size < mE) return [!1, FE(mE)]
+        } else {
+          if (nE(mE) && EE.size < mE) return [!1, FE(mE)];
+          if (nE(XE) && EE.size > XE) return [!1, NE(XE)]
+        } return [!0, null]
+    }
+
+    function nE(EE) {
+      return void 0 !== EE && null !== EE
+    }
+
+    function VE(EE) {
+      return "function" === typeof EE.isPropagationStopped ? EE.isPropagationStopped() : "undefined" !== typeof EE.cancelBubble && EE.cancelBubble
+    }
+
+    function YE(EE) {
+      return EE.dataTransfer ? Array.prototype.some.call(EE.dataTransfer.types, (function(EE) {
+        return "Files" === EE || "application/x-moz-file" === EE
+      })) : !!EE.target && !!EE.target.files
+    }
+
+    function kE(EE) {
+      EE.preventDefault()
+    }
+
+    function rE() {
+      for (var EE = arguments.length, mE = new Array(EE), XE = 0; XE < EE; XE++) mE[XE] = arguments[XE];
+      return function(EE) {
+        for (var XE = arguments.length, uE = new Array(XE > 1 ? XE - 1 : 0), OE = 1; OE < XE; OE++) uE[OE - 1] = arguments[OE];
+        return mE.some((function(mE) {
+          return !VE(EE) && mE && mE.apply(void 0, [EE].concat(uE)), VE(EE)
+        }))
+      }
+    }
+
+    function ZE(EE) {
+      return "audio/*" === EE || "video/*" === EE || "image/*" === EE || "text/*" === EE || /\w+\/[-+.\w]+/g.test(EE)
+    }
+
+    function dE(EE) {
+      return /^.*\.[\w]+$/.test(EE)
+    }
+    var aE = ["children"],
+      tE = ["open"],
+      Em = ["refKey", "role", "onKeyDown", "onFocus", "onBlur", "onClick", "onDragEnter", "onDragOver", "onDragLeave", "onDrop"],
+      mm = ["refKey", "onChange", "onClick"];
+
+    function Xm(EE) {
+      return function(EE) {
+        if (Array.isArray(EE)) return pm(EE)
+      }(EE) || function(EE) {
+        if ("undefined" !== typeof Symbol && null != EE[Symbol.iterator] || null != EE["@@iterator"]) return Array.from(EE)
+      }(EE) || Om(EE) || function() {
+        throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
+      }()
+    }
+
+    function um(EE, mE) {
+      return function(EE) {
+        if (Array.isArray(EE)) return EE
+      }(EE) || function(EE, mE) {
+        var XE = null == EE ? null : "undefined" !== typeof Symbol && EE[Symbol.iterator] || EE["@@iterator"];
+        if (null == XE) return;
+        var uE, OE, pE = [],
+          lE = !0,
+          UE = !1;
+        try {
+          for (XE = XE.call(EE); !(lE = (uE = XE.next()).done) && (pE.push(uE.value), !mE || pE.length !== mE); lE = !0);
+        } catch (DE) {
+          UE = !0, OE = DE
+        } finally {
+          try {
+            lE || null == XE.return || XE.return()
+          } finally {
+            if (UE) throw OE
+          }
+        }
+        return pE
+      }(EE, mE) || Om(EE, mE) || function() {
+        throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
+      }()
+    }
+
+    function Om(EE, mE) {
+      if (EE) {
+        if ("string" === typeof EE) return pm(EE, mE);
+        var XE = Object.prototype.toString.call(EE).slice(8, -1);
+        return "Object" === XE && EE.constructor && (XE = EE.constructor.name), "Map" === XE || "Set" === XE ? Array.from(EE) : "Arguments" === XE || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(XE) ? pm(EE, mE) : void 0
+      }
+    }
+
+    function pm(EE, mE) {
+      (null == mE || mE > EE.length) && (mE = EE.length);
+      for (var XE = 0, uE = new Array(mE); XE < mE; XE++) uE[XE] = EE[XE];
+      return uE
+    }
+
+    function lm(EE, mE) {
+      var XE = Object.keys(EE);
+      if (Object.getOwnPropertySymbols) {
+        var uE = Object.getOwnPropertySymbols(EE);
+        mE && (uE = uE.filter((function(mE) {
+          return Object.getOwnPropertyDescriptor(EE, mE).enumerable
+        }))), XE.push.apply(XE, uE)
+      }
+      return XE
+    }
+
+    function Um(EE) {
+      for (var mE = 1; mE < arguments.length; mE++) {
+        var XE = null != arguments[mE] ? arguments[mE] : {};
+        mE % 2 ? lm(Object(XE), !0).forEach((function(mE) {
+          Dm(EE, mE, XE[mE])
+        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(EE, Object.getOwnPropertyDescriptors(XE)) : lm(Object(XE)).forEach((function(mE) {
+          Object.defineProperty(EE, mE, Object.getOwnPropertyDescriptor(XE, mE))
+        }))
+      }
+      return EE
+    }
+
+    function Dm(EE, mE, XE) {
+      return mE in EE ? Object.defineProperty(EE, mE, {
+        value: XE,
+        enumerable: !0,
+        configurable: !0,
+        writable: !0
+      }) : EE[mE] = XE, EE
+    }
+
+    function qm(EE, mE) {
+      if (null == EE) return {};
+      var XE, uE, OE = function(EE, mE) {
+        if (null == EE) return {};
+        var XE, uE, OE = {},
+          pE = Object.keys(EE);
+        for (uE = 0; uE < pE.length; uE++) XE = pE[uE], mE.indexOf(XE) >= 0 || (OE[XE] = EE[XE]);
+        return OE
+      }(EE, mE);
+      if (Object.getOwnPropertySymbols) {
+        var pE = Object.getOwnPropertySymbols(EE);
+        for (uE = 0; uE < pE.length; uE++) XE = pE[uE], mE.indexOf(XE) >= 0 || Object.prototype.propertyIsEnumerable.call(EE, XE) && (OE[XE] = EE[XE])
+      }
+      return OE
+    }
+    var Cm = (0, uE.forwardRef)((function(EE, mE) {
+      var XE = EE.children,
+        OE = Lm(qm(EE, aE)),
+        pE = OE.open,
+        lE = qm(OE, tE);
+      return (0, uE.useImperativeHandle)(mE, (function() {
+        return {
+          open: pE
+        }
+      }), [pE]), uE.createElement(uE.Fragment, null, XE(Um(Um({}, lE), {}, {
+        open: pE
+      })))
+    }));
+    Cm.displayName = "Dropzone";
+    var Im = {
+      disabled: !1,
+      getFilesFromEvent: function(EE) {
+        return lE(this, void 0, void 0, (function() {
+          return UE(this, (function(mE) {
+            return LE(EE) && LE(EE.dataTransfer) ? [2, AE(EE.dataTransfer, EE.type)] : function(EE) {
+              return LE(EE) && LE(EE.target)
+            }(EE) ? [2, ME(EE)] : Array.isArray(EE) && EE.every((function(EE) {
+              return "getFile" in EE && "function" === typeof EE.getFile
+            })) ? [2, eE(EE)] : [2, []]
+          }))
+        }))
+      },
+      maxSize: 1 / 0,
+      minSize: 0,
+      multiple: !0,
+      maxFiles: 0,
+      preventDropOnDocument: !0,
+      noClick: !1,
+      noKeyboard: !1,
+      noDrag: !1,
+      noDragEventsBubbling: !1,
+      validator: null,
+      useFsAccessApi: !0,
+      autoFocus: !1
+    };
+    Cm.defaultProps = Im, Cm.propTypes = {
+      children: pE().func,
+      accept: pE().objectOf(pE().arrayOf(pE().string)),
+      multiple: pE().bool,
+      preventDropOnDocument: pE().bool,
+      noClick: pE().bool,
+      noKeyboard: pE().bool,
+      noDrag: pE().bool,
+      noDragEventsBubbling: pE().bool,
+      minSize: pE().number,
+      maxSize: pE().number,
+      maxFiles: pE().number,
+      disabled: pE().bool,
+      getFilesFromEvent: pE().func,
+      onFileDialogCancel: pE().func,
+      onFileDialogOpen: pE().func,
+      useFsAccessApi: pE().bool,
+      autoFocus: pE().bool,
+      onDragEnter: pE().func,
+      onDragLeave: pE().func,
+      onDragOver: pE().func,
+      onDrop: pE().func,
+      onDropAccepted: pE().func,
+      onDropRejected: pE().func,
+      onError: pE().func,
+      validator: pE().func
+    };
+    var cm = {
+      aK: !1,
+      isFileDialogActive: !1,
+      isDragActive: !1,
+      isDragAccept: !1,
+      isDragReject: !1,
+      acceptedFiles: [],
+      fileRejections: []
+    };
+
+    function Lm() {
+      var EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+        mE = Um(Um({}, Im), EE),
+        XE = mE.accept,
+        OE = mE.disabled,
+        pE = mE.getFilesFromEvent,
+        lE = mE.maxSize,
+        UE = mE.minSize,
+        DE = mE.multiple,
+        qE = mE.maxFiles,
+        CE = mE.onDragEnter,
+        IE = mE.onDragLeave,
+        cE = mE.onDragOver,
+        LE = mE.onDrop,
+        ME = mE.onDropAccepted,
+        eE = mE.onDropRejected,
+        AE = mE.onFileDialogCancel,
+        PE = mE.onFileDialogOpen,
+        oE = mE.useFsAccessApi,
+        JE = mE.autoFocus,
+        TE = mE.preventDropOnDocument,
+        yE = mE.noClick,
+        bE = mE.noKeyboard,
+        HE = mE.noDrag,
+        hE = mE.noDragEventsBubbling,
+        jE = mE.onError,
+        QE = mE.validator,
+        RE = (0, uE.useMemo)((function() {
+          return function(EE) {
+            if (nE(EE)) return Object.entries(EE).reduce((function(EE, mE) {
+              var XE = sE(mE, 2),
+                uE = XE[0],
+                OE = XE[1];
+              return [].concat(zE(EE), [uE], zE(OE))
+            }), []).filter((function(EE) {
+              return ZE(EE) || dE(EE)
+            })).join(",")
+          }(XE)
+        }), [XE]),
+        BE = (0, uE.useMemo)((function() {
+          return function(EE) {
+            return nE(EE) ? [{
+              description: "Files",
+              accept: Object.entries(EE).filter((function(EE) {
+                var mE = sE(EE, 2),
+                  XE = mE[0],
+                  uE = mE[1],
+                  OE = !0;
+                return ZE(XE) || (console.warn('Skipped "'.concat(XE, '" because it is not a valid MIME type. Check https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types/Common_types for a list of valid MIME types.')), OE = !1), Array.isArray(uE) && uE.every(dE) || (console.warn('Skipped "'.concat(XE, '" because an invalid file extension was provided.')), OE = !1), OE
+              })).reduce((function(EE, mE) {
+                var XE = sE(mE, 2),
+                  uE = XE[0],
+                  OE = XE[1];
+                return SE(SE({}, EE), {}, iE({}, uE, OE))
+              }), {})
+            }] : EE
+          }(XE)
+        }), [XE]),
+        fE = (0, uE.useMemo)((function() {
+          return "function" === typeof PE ? PE : em
+        }), [PE]),
+        KE = (0, uE.useMemo)((function() {
+          return "function" === typeof AE ? AE : em
+        }), [AE]),
+        gE = (0, uE.useRef)(null),
+        WE = (0, uE.useRef)(null),
+        xE = um((0, uE.useReducer)(Mm, cm), 2),
+        NE = xE[0],
+        FE = xE[1],
+        aE = NE.aK,
+        tE = NE.isFileDialogActive,
+        Om = (0, uE.useRef)("undefined" !== typeof window && window.isSecureContext && oE && "showOpenFilePicker" in window),
+        pm = function() {
+          !Om.current && tE && setTimeout((function() {
+            WE.current && (WE.current.files.length || (FE({
+              type: "closeDialog"
+            }), KE()))
+          }), 300)
+        };
+      (0, uE.useEffect)((function() {
+        return window.addEventListener("focus", pm, !1),
+          function() {
+            window.removeEventListener("focus", pm, !1)
+          }
+      }), [WE, tE, KE, Om]);
+      var lm = (0, uE.useRef)([]),
+        Cm = function(EE) {
+          gE.current && gE.current.contains(EE.target) || (EE.preventDefault(), lm.current = [])
+        };
+      (0, uE.useEffect)((function() {
+        return TE && (document.addEventListener("dragover", kE, !1), document.addEventListener("drop", Cm, !1)),
+          function() {
+            TE && (document.removeEventListener("dragover", kE), document.removeEventListener("drop", Cm))
+          }
+      }), [gE, TE]), (0, uE.useEffect)((function() {
+        return !OE && JE && gE.current && gE.current.focus(),
+          function() {}
+      }), [gE, JE, OE]);
+      var Lm = (0, uE.useCallback)((function(EE) {
+          jE ? jE(EE) : console.error(EE)
+        }), [jE]),
+        Am = (0, uE.useCallback)((function(EE) {
+          EE.preventDefault(), EE.persist(), im(EE), lm.current = [].concat(Xm(lm.current), [EE.target]), YE(EE) && Promise.resolve(pE(EE)).then((function(mE) {
+            if (!VE(EE) || hE) {
+              var XE = mE.length,
+                uE = XE > 0 && function(EE) {
+                  var mE = EE.files,
+                    XE = EE.accept,
+                    uE = EE.minSize,
+                    OE = EE.maxSize,
+                    pE = EE.multiple,
+                    lE = EE.maxFiles,
+                    UE = EE.validator;
+                  return !(!pE && mE.length > 1 || pE && lE >= 1 && mE.length > lE) && mE.every((function(EE) {
+                    var mE = sE(GE(EE, XE), 1)[0],
+                      pE = sE(vE(EE, uE, OE), 1)[0],
+                      lE = UE ? UE(EE) : null;
+                    return mE && pE && !lE
+                  }))
+                }({
+                  files: mE,
+                  accept: RE,
+                  minSize: UE,
+                  maxSize: lE,
+                  multiple: DE,
+                  maxFiles: qE,
+                  validator: QE
+                });
+              FE({
+                isDragAccept: uE,
+                isDragReject: XE > 0 && !uE,
+                isDragActive: !0,
+                type: "setDraggedFiles"
+              }), CE && CE(EE)
+            }
+          })).catch((function(EE) {
+            return Lm(EE)
+          }))
+        }), [pE, CE, Lm, hE, RE, UE, lE, DE, qE, QE]),
+        Pm = (0, uE.useCallback)((function(EE) {
+          EE.preventDefault(), EE.persist(), im(EE);
+          var mE = YE(EE);
+          if (mE && EE.dataTransfer) try {
+            EE.dataTransfer.dropEffect = "copy"
+          } catch (XE) {}
+          return mE && cE && cE(EE), !1
+        }), [cE, hE]),
+        om = (0, uE.useCallback)((function(EE) {
+          EE.preventDefault(), EE.persist(), im(EE);
+          var mE = lm.current.filter((function(EE) {
+              return gE.current && gE.current.contains(EE)
+            })),
+            XE = mE.indexOf(EE.target); - 1 !== XE && mE.splice(XE, 1), lm.current = mE, mE.length > 0 || (FE({
+            type: "setDraggedFiles",
+            isDragActive: !1,
+            isDragAccept: !1,
+            isDragReject: !1
+          }), YE(EE) && IE && IE(EE))
+        }), [gE, IE, hE]),
+        Jm = (0, uE.useCallback)((function(EE, mE) {
+          var XE = [],
+            uE = [];
+          EE.forEach((function(EE) {
+            var mE = um(GE(EE, RE), 2),
+              OE = mE[0],
+              pE = mE[1],
+              DE = um(vE(EE, UE, lE), 2),
+              qE = DE[0],
+              CE = DE[1],
+              IE = QE ? QE(EE) : null;
+            if (OE && qE && !IE) XE.push(EE);
+            else {
+              var cE = [pE, CE];
+              IE && (cE = cE.concat(IE)), uE.push({
+                file: EE,
+                errors: cE.filter((function(EE) {
+                  return EE
+                }))
               })
             }
-          })
-        } else if ("Plugin|WorldBuilder|LoadSchematic" === ee) ! function(ee) {
-          let {
-            ownedSchematics: Pe,
-            onChosenFile: Ne,
-            onChosenPreset: Me,
-            onClose: qe
-          } = ee;
-          Re.NotificationProvider.showCustomPopup({
-            body: ee => (0, de.jsx)(Fe, {
-              ownedSchematics: Pe,
-              onChosenFile: Ne,
-              onChosenPreset: Me,
-              onClose: ee
-            }),
-            middleScreenPopupClassName: "SchematicPopup",
-            onClose: qe,
-            unlockPointerKey: "schematicLoaderPopup"
-          })
-        }({
-          ownedSchematics: Pe,
-          onChosenFile: async ee => {
-            const Pe = Me.Jx.from(await ee.arrayBuffer()),
-              {
-                gameNameWithVariation: qe,
-                lobbyName: te
-              } = (0, Ye.e)();
-            await (0, Je.postBinaryWithMetricsCookiesAndCustomResponse)(`${Ne}/schematic/upload-schematic`, ye.o["upload-schematic"].toBuffer({
-              gameNameWithVariation: qe,
-              lobbyName: te,
-              schematic: Pe
-            }), {
-              retries: 1
-            }, Je.HttpPayloadType.json)
-          },
-          onChosenPreset: ee => {
-            se("load-from-profile", {
-              schematicId: ee
+          })), (!DE && XE.length > 1 || DE && qE >= 1 && XE.length > qE) && (XE.forEach((function(EE) {
+            uE.push({
+              file: EE,
+              errors: [wE]
             })
-          },
-          onClose: () => {
-            se("cancel", {})
-          }
-        });
-        else if ("Plugin|WorldBuilder|ListSchematics" === ee)(0, te.d)({
-          ownedSchematics: Array.isArray(Pe) ? Pe : Pe.schematics,
-          currentWorldSchematicId: Array.isArray(Pe) ? null : Pe.currentWorldSchematicId,
-          onClose: () => {
-            se("cancel", {})
-          }
-        });
-        else if ("Plugin|WorldBuilder|ExportWorld" === ee) {
-          var Qe;
-          const ee = null !== (Qe = Pe.schematic) && void 0 !== Qe ? Qe : Pe;
-          (0, Se.m)({
-            schematic: ee,
-            inSourceWorld: ee.schematicId === Pe.currentWorldSchematicId,
-            presetGameCategory: (0, Ue.h)(),
-            onClose: () => {
-              se("cancel", {})
-            }
+          })), XE.splice(0)), FE({
+            acceptedFiles: XE,
+            fileRejections: uE,
+            type: "setFiles"
+          }), LE && LE(XE, uE, mE), uE.length > 0 && eE && eE(uE, mE), XE.length > 0 && ME && ME(XE, mE)
+        }), [FE, DE, RE, UE, lE, qE, LE, ME, eE, QE]),
+        Tm = (0, uE.useCallback)((function(EE) {
+          EE.preventDefault(), EE.persist(), im(EE), lm.current = [], YE(EE) && Promise.resolve(pE(EE)).then((function(mE) {
+            VE(EE) && !hE || Jm(mE, EE)
+          })).catch((function(EE) {
+            return Lm(EE)
+          })), FE({
+            type: "reset"
           })
-        } else if ("Plugin|WorldBuilder|ConfirmGameUpdate" === ee) {
-          var xe;
-          if (!Array.isArray(Pe) || "string" !== typeof Pe[0] || "string" !== typeof Pe[1]) return;
-          const [ee, Ne] = Pe;
-          if ((null === (xe = we) || void 0 === xe ? void 0 : xe.token) === Ne) return void(null !== we.answer && Ee(we.answer));
-          const Me = {
-            token: Ne,
-            answer: null
-          };
-          we = Me, ve(ee).then((ee => {
-            Me.answer = `${ee?qe.p:qe.l}${Ne}`, Ee(Me.answer)
-          }))
-        } else console.error(`Unknown plugin message type ${ee}`)
-      }(ee, Pe);
-      else {
-        const ee = JSON.stringify(Pe.data, null, 2);
-        (0, ne.downloadBlob)(new Blob([ee], {
-          type: "application/json"
-        }), Pe.filename)
-      }
-    }
-  },
-  8125: (ee, Pe, Ne) => {
-    function Me(ee, Pe) {
-      return Ye(ee, Pe)
-    }
-
-    function qe(ee, Pe) {
-      return Ye(ye(ee), ye(Pe))
-    }
-
-    function ye(ee) {
-      var Pe, Ne, Me, qe, ye;
-      return {
-        textureOverrides: null !== (Pe = ee.textureOverrides) && void 0 !== Pe ? Pe : {},
-        modelOverrides: null !== (Ne = ee.modelOverrides) && void 0 !== Ne ? Ne : {},
-        skyBoxes: null !== (Me = ee.skyBoxes) && void 0 !== Me ? Me : {},
-        customCss: null !== (qe = ee.customCss) && void 0 !== qe ? qe : {
-          fontFaces: [],
-          classStyles: {}
+        }), [pE, Jm, Lm, hE]),
+        ym = (0, uE.useCallback)((function() {
+          if (Om.current) {
+            FE({
+              type: "openDialog"
+            }), fE();
+            var EE = {
+              multiple: DE,
+              types: BE
+            };
+            window.showOpenFilePicker(EE).then((function(EE) {
+              return pE(EE)
+            })).then((function(EE) {
+              Jm(EE, null), FE({
+                type: "closeDialog"
+              })
+            })).catch((function(EE) {
+              var mE;
+              (mE = EE) instanceof DOMException && ("AbortError" === mE.name || mE.code === mE.ABORT_ERR) ? (KE(EE), FE({
+                type: "closeDialog"
+              })) : ! function(EE) {
+                return EE instanceof DOMException && ("SecurityError" === EE.name || EE.code === EE.SECURITY_ERR)
+              }(EE) ? Lm(EE) : (Om.current = !1, WE.current ? (WE.current.value = null, WE.current.click()) : Lm(new Error("Cannot open the file picker because the https://developer.mozilla.org/en-US/docs/Web/API/File_System_Access_API is not supported and no <input> was provided.")))
+            }))
+          } else WE.current && (FE({
+            type: "openDialog"
+          }), fE(), WE.current.value = null, WE.current.click())
+        }), [FE, fE, KE, oE, Jm, Lm, BE, DE]),
+        bm = (0, uE.useCallback)((function(EE) {
+          gE.current && gE.current.isEqualNode(EE.target) && (" " !== EE.key && "Enter" !== EE.key && 32 !== EE.keyCode && 13 !== EE.keyCode || (EE.preventDefault(), ym()))
+        }), [gE, ym]),
+        Hm = (0, uE.useCallback)((function() {
+          FE({
+            type: "focus"
+          })
+        }), []),
+        hm = (0, uE.useCallback)((function() {
+          FE({
+            type: "blur"
+          })
+        }), []),
+        jm = (0, uE.useCallback)((function() {
+          yE || (! function() {
+            var EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window.navigator.userAgent;
+            return function(EE) {
+              return -1 !== EE.indexOf("MSIE") || -1 !== EE.indexOf("Trident/")
+            }(EE) || function(EE) {
+              return -1 !== EE.indexOf("Edge/")
+            }(EE)
+          }() ? ym() : setTimeout(ym, 0))
+        }), [yE, ym]),
+        zm = function(EE) {
+          return OE ? null : EE
         },
-        animations: null !== (ye = ee.animations) && void 0 !== ye ? ye : {}
+        Qm = function(EE) {
+          return bE ? null : zm(EE)
+        },
+        Sm = function(EE) {
+          return HE ? null : zm(EE)
+        },
+        im = function(EE) {
+          hE && EE.stopPropagation()
+        },
+        sm = (0, uE.useMemo)((function() {
+          return function() {
+            var EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+              mE = EE.refKey,
+              XE = void 0 === mE ? "ref" : mE,
+              uE = EE.role,
+              pE = EE.onKeyDown,
+              lE = EE.onFocus,
+              UE = EE.onBlur,
+              DE = EE.onClick,
+              qE = EE.onDragEnter,
+              CE = EE.onDragOver,
+              IE = EE.onDragLeave,
+              cE = EE.onDrop,
+              LE = qm(EE, Em);
+            return Um(Um(Dm({
+              onKeyDown: Qm(rE(pE, bm)),
+              onFocus: Qm(rE(lE, Hm)),
+              onBlur: Qm(rE(UE, hm)),
+              onClick: zm(rE(DE, jm)),
+              onDragEnter: Sm(rE(qE, Am)),
+              onDragOver: Sm(rE(CE, Pm)),
+              onDragLeave: Sm(rE(IE, om)),
+              onDrop: Sm(rE(cE, Tm)),
+              role: "string" === typeof uE && "" !== uE ? uE : "presentation"
+            }, XE, gE), OE || bE ? {} : {
+              tabIndex: 0
+            }), LE)
+          }
+        }), [gE, bm, Hm, hm, jm, Am, Pm, om, Tm, bE, HE, OE]),
+        Rm = (0, uE.useCallback)((function(EE) {
+          EE.stopPropagation()
+        }), []),
+        Bm = (0, uE.useMemo)((function() {
+          return function() {
+            var EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+              mE = EE.refKey,
+              XE = void 0 === mE ? "ref" : mE,
+              uE = EE.onChange,
+              OE = EE.onClick,
+              pE = qm(EE, mm);
+            return Um(Um({}, Dm({
+              accept: RE,
+              multiple: DE,
+              type: "file",
+              style: {
+                display: "none"
+              },
+              onChange: zm(rE(uE, Tm)),
+              onClick: zm(rE(OE, Rm)),
+              tabIndex: -1
+            }, XE, WE)), pE)
+          }
+        }), [WE, XE, DE, Tm, OE]);
+      return Um(Um({}, NE), {}, {
+        aK: aE && !OE,
+        getRootProps: sm,
+        getInputProps: Bm,
+        rootRef: gE,
+        inputRef: WE,
+        open: zm(ym)
+      })
+    }
+
+    function Mm(EE, mE) {
+      switch (mE.type) {
+        case "focus":
+          return Um(Um({}, EE), {}, {
+            aK: !0
+          });
+        case "blur":
+          return Um(Um({}, EE), {}, {
+            aK: !1
+          });
+        case "openDialog":
+          return Um(Um({}, cm), {}, {
+            isFileDialogActive: !0
+          });
+        case "closeDialog":
+          return Um(Um({}, EE), {}, {
+            isFileDialogActive: !1
+          });
+        case "setDraggedFiles":
+          return Um(Um({}, EE), {}, {
+            isDragActive: mE.isDragActive,
+            isDragAccept: mE.isDragAccept,
+            isDragReject: mE.isDragReject
+          });
+        case "setFiles":
+          return Um(Um({}, EE), {}, {
+            acceptedFiles: mE.acceptedFiles,
+            fileRejections: mE.fileRejections
+          });
+        case "reset":
+          return Um({}, cm);
+        default:
+          return EE
       }
     }
 
-    function Ye(ee, Pe) {
-      if (ee === Pe) return !0;
-      if ("object" !== typeof ee || "object" !== typeof Pe || null === ee || null === Pe || Array.isArray(ee) !== Array.isArray(Pe)) return !1;
-      const Ne = ee,
-        Me = Pe,
-        qe = Object.keys(Ne);
-      return qe.length === Object.keys(Me).length && qe.every((ee => Object.prototype.hasOwnProperty.call(Me, ee) && Ye(Ne[ee], Me[ee])))
-    }
-    Ne.d(Pe, {
-      e: () => qe,
-      h: () => Me
-    })
-  },
-  8119: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Ye,
-      h: () => te
-    });
-    var Me = Ne(3070),
-      qe = Ne(8125);
-    let ye = null;
-
-    function Ye(ee) {
-      ye = {
-        pack: ee.metaData.id === Me.e ? null : ee
-      }
-    }
-
-    function te(ee) {
-      return !(null === ye || !(0, qe.h)(ye.pack, ee)) && (ye = null, !0)
-    }
+    function em() {}
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

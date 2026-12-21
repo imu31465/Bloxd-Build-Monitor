@@ -1,486 +1,421 @@
-/*! For license information please see wnn0nb.162.29c37b2d.chunk.js.LICENSE.txt */
 export const id = 162;
 export const ids = [162];
 export const modules = {
-  41225: (ee, Pe) => {
-    var Ne = "anchor",
-      Me = [9875],
-      qe = "f13d",
-      ye = "M288 64a32 32 0 1 0 0 64 32 32 0 1 0 0-64zM192 96c0-53 43-96 96-96s96 43 96 96c0 41.8-26.7 77.4-64 90.5l0 257.9c62.9-14.3 110.2-69.7 111.9-136.5l-16.1 14.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3L496 307.9C493.9 421 401.6 512 288 512S82.1 421 80 307.9L63.8 322.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3l-16.1-14.1c1.8 66.8 49.1 122.2 111.9 136.5l0-257.9c-37.3-13.2-64-48.7-64-90.5z";
-    Pe.d = {
-      prefix: "fas",
-      iconName: Ne,
-      icon: [576, 512, Me, qe, ye]
-    }, Pe.g = Pe.d
-  },
-  10578: (ee, Pe) => {
-    Object.defineProperty(Pe, "__esModule", {
-      value: !0
+  9602: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => lE,
+      d: () => OE,
+      f: () => pE
     });
-    var Ne = "bolt",
-      Me = [9889, "zap"],
-      qe = "f0e7",
-      ye = "M338.8-9.9c11.9 8.6 16.3 24.2 10.9 37.8L271.3 224 416 224c13.5 0 25.5 8.4 30.1 21.1s.7 26.9-9.6 35.5l-288 240c-11.3 9.4-27.4 9.9-39.3 1.3s-16.3-24.2-10.9-37.8L176.7 288 32 288c-13.5 0-25.5-8.4-30.1-21.1s-.7-26.9 9.6-35.5l288-240c11.3-9.4 27.4-9.9 39.3-1.3z";
-    Pe.definition = {
-      prefix: "fas",
-      iconName: Ne,
-      icon: [448, 512, Me, qe, ye]
-    }, Pe.faBolt = Pe.definition, Pe.prefix = "fas", Pe.iconName = Ne, Pe.width = 448, Pe.height = 512, Pe.ligatures = Me, Pe.unicode = qe, Pe.svgPathData = ye, Pe.aliases = Me
-  },
-  10673: (ee, Pe) => {
-    var Ne = "circle",
-      Me = [128308, 128309, 128992, 128993, 128994, 128995, 128996, 9679, 9898, 9899, 11044, 61708, 61915],
-      qe = "f111",
-      ye = "M0 256a256 256 0 1 1 512 0 256 256 0 1 1 -512 0z";
-    Pe.d = {
-      prefix: "fas",
-      iconName: Ne,
-      icon: [512, 512, Me, qe, ye]
-    }, Pe.h = Pe.d
-  },
-  41232: (ee, Pe) => {
-    var Ne = "cloud",
-      Me = [9729],
-      qe = "f0c2",
-      ye = "M0 336c0 79.5 64.5 144 144 144l304 0c70.7 0 128-57.3 128-128 0-51.6-30.5-96.1-74.5-116.3 6.7-13.1 10.5-28 10.5-43.7 0-53-43-96-96-96-17.7 0-34.2 4.8-48.4 13.1-24.1-45.8-72.2-77.1-127.6-77.1-79.5 0-144 64.5-144 144 0 8 .7 15.9 1.9 23.5-56.9 19.2-97.9 73.1-97.9 136.5z";
-    Pe.d = {
-      prefix: "fas",
-      iconName: Ne,
-      icon: [576, 512, Me, qe, ye]
-    }, Pe.e = Pe.d
-  },
-  41238: (ee, Pe) => {
-    var Ne = "club",
-      Me = [9827],
-      qe = "f327",
-      ye = "M380 160.1c2.6-10.2 4-21 4-32.1 0-70.7-57.3-128-128-128S128 57.3 128 128c0 11.1 1.4 21.8 4 32.1-1.3 0-2.7-.1-4-.1-70.7 0-128 57.3-128 128S57.3 416 128 416c38.2 0 72.5-16.8 96-43.3l0 75.3-32 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l128 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-32 0 0-75.3c23.5 26.6 57.8 43.3 96 43.3 70.7 0 128-57.3 128-128S454.7 160 384 160c-1.4 0-2.7 0-4 .1z";
-    Pe.d = {
-      prefix: "fas",
-      iconName: Ne,
-      icon: [512, 512, Me, qe, ye]
-    }, Pe.e = Pe.d
-  },
-  41246: (ee, Pe) => {
-    var Ne = "diamond",
-      Me = [9830],
-      qe = "f219",
-      ye = "M17 215L215 17C225.9 6.1 240.6 0 256 0s30.1 6.1 41 17L495 215c10.9 10.9 17 25.6 17 41s-6.1 30.1-17 41L297 495c-10.9 10.9-25.6 17-41 17s-30.1-6.1-41-17L17 297C6.1 286.1 0 271.4 0 256s6.1-30.1 17-41z";
-    Pe.b = {
-      prefix: "fas",
-      iconName: Ne,
-      icon: [512, 512, Me, qe, ye]
-    }, Pe.f = Pe.b
-  },
-  11007: (ee, Pe) => {
-    var Ne = "flag",
-      Me = [127988, 61725],
-      qe = "f024",
-      ye = "M64 32C64 14.3 49.7 0 32 0S0 14.3 0 32L0 480c0 17.7 14.3 32 32 32s32-14.3 32-32l0-121.6 62.7-18.8c41.9-12.6 87.1-8.7 126.2 10.9 42.7 21.4 92.5 24 137.2 7.2l37.1-13.9c12.5-4.7 20.8-16.6 20.8-30l0-247.7c0-23-24.2-38-44.8-27.7l-11.8 5.9c-44.9 22.5-97.8 22.5-142.8 0-36.4-18.2-78.3-21.8-117.2-10.1L64 54.4 64 32z";
-    Pe.b = {
-      prefix: "fas",
-      iconName: Ne,
-      icon: [448, 512, Me, qe, ye]
-    }, Pe.e = Pe.b
-  },
-  11142: (ee, Pe) => {
-    var Ne = "heart",
-      Me = [128153, 128154, 128155, 128156, 128420, 129293, 129294, 129505, 9829, 10084, 61578],
-      qe = "f004",
-      ye = "M241 87.1l15 20.7 15-20.7C296 52.5 336.2 32 378.9 32 452.4 32 512 91.6 512 165.1l0 2.6c0 112.2-139.9 242.5-212.9 298.2-12.4 9.4-27.6 14.1-43.1 14.1s-30.8-4.6-43.1-14.1C139.9 410.2 0 279.9 0 167.7l0-2.6C0 91.6 59.6 32 133.1 32 175.8 32 216 52.5 241 87.1z";
-    Pe.b = {
-      prefix: "fas",
-      iconName: Ne,
-      icon: [512, 512, Me, qe, ye]
-    }, Pe.e = Pe.b
-  },
-  41250: (ee, Pe) => {
-    var Ne = "hexagon",
-      Me = [11043],
-      qe = "f312",
-      ye = "M33.5 220.3c-12.7 22.2-12.7 49.4 0 71.5l96.2 168.1c12.8 22.4 36.7 36.2 62.5 36.2l191.6 0c25.8 0 49.7-13.8 62.5-36.2l96.2-168.1c12.7-22.2 12.7-49.4 0-71.5L446.3 52.2C433.5 29.8 409.6 16 383.8 16L192.2 16c-25.8 0-49.7 13.8-62.5 36.2L33.5 220.3z";
-    Pe.d = {
-      prefix: "fas",
-      iconName: Ne,
-      icon: [576, 512, Me, qe, ye]
-    }, Pe.e = Pe.d
-  },
-  11367: (ee, Pe) => {
-    var Ne = "moon",
-      Me = [127769, 9214],
-      qe = "f186",
-      ye = "M256 0C114.6 0 0 114.6 0 256S114.6 512 256 512c68.8 0 131.3-27.2 177.3-71.4 7.3-7 9.4-17.9 5.3-27.1s-13.7-14.9-23.8-14.1c-4.9 .4-9.8 .6-14.8 .6-101.6 0-184-82.4-184-184 0-72.1 41.5-134.6 102.1-164.8 9.1-4.5 14.3-14.3 13.1-24.4S322.6 8.5 312.7 6.3C294.4 2.2 275.4 0 256 0z";
-    Pe.c = {
-      prefix: "fas",
-      iconName: Ne,
-      icon: [512, 512, Me, qe, ye]
-    }, Pe.f = Pe.c
-  },
-  10440: (ee, Pe) => {
-    Object.defineProperty(Pe, "__esModule", {
-      value: !0
-    });
-    var Ne = "plus",
-      Me = [10133, 61543, "add"],
-      qe = "M256 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 160-160 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l160 0 0 160c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160 160 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-160 0 0-160z";
-    Pe.definition = {
-      prefix: "fas",
-      iconName: Ne,
-      icon: [448, 512, Me, "2b", qe]
-    }, Pe.faPlus = Pe.definition, Pe.prefix = "fas", Pe.iconName = Ne, Pe.width = 448, Pe.height = 512, Pe.ligatures = Me, Pe.unicode = "2b", Pe.svgPathData = qe, Pe.aliases = Me
-  },
-  11607: (ee, Pe) => {
-    var Ne = "snowflake",
-      Me = [10052, 10054],
-      qe = "f2dc",
-      ye = "M288.2 0c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 62.1-15-15c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l49 49 0 70.6-61.2-35.3-17.9-66.9c-3.4-12.8-16.6-20.4-29.4-17S95.3 98 98.7 110.8l5.5 20.5-53.7-31C35.2 91.5 15.6 96.7 6.8 112s-3.6 34.9 11.7 43.7l53.7 31-20.5 5.5c-12.8 3.4-20.4 16.6-17 29.4s16.6 20.4 29.4 17l66.9-17.9 61.2 35.3-61.2 35.3-66.9-17.9c-12.8-3.4-26 4.2-29.4 17s4.2 26 17 29.4l20.5 5.5-53.7 31C3.2 365.1-2 384.7 6.8 400s28.4 20.6 43.7 11.7l53.7-31-5.5 20.5c-3.4 12.8 4.2 26 17 29.4s26-4.2 29.4-17l17.9-66.9 61.2-35.3 0 70.6-49 49c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0l15-15 0 62.1c0 17.7 14.3 32 32 32s32-14.3 32-32l0-62.1 15 15c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-49-49 0-70.6 61.2 35.3 17.9 66.9c3.4 12.8 16.6 20.4 29.4 17s20.4-16.6 17-29.4l-5.5-20.5 53.7 31c15.3 8.8 34.9 3.6 43.7-11.7s3.6-34.9-11.7-43.7l-53.7-31 20.5-5.5c12.8-3.4 20.4-16.6 17-29.4s-16.6-20.4-29.4-17l-66.9 17.9-61.2-35.3 61.2-35.3 66.9 17.9c12.8 3.4 26-4.2 29.4-17s-4.2-26-17-29.4l-20.5-5.5 53.7-31c15.3-8.8 20.6-28.4 11.7-43.7s-28.4-20.5-43.7-11.7l-53.7 31 5.5-20.5c3.4-12.8-4.2-26-17-29.4s-26 4.2-29.4 17l-17.9 66.9-61.2 35.3 0-70.6 49-49c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0l-15 15 0-62.1z";
-    Pe.c = {
-      prefix: "fas",
-      iconName: Ne,
-      icon: [512, 512, Me, qe, ye]
-    }, Pe.d = Pe.c
-  },
-  41256: (ee, Pe) => {
-    var Ne = "spade",
-      Me = [9824],
-      qe = "f2f4",
-      ye = "M220.6 14.9C230.1 5.3 243 0 256.5 0s26.4 5.3 35.9 14.9L475 197.5c50 50 50 131 0 181s-131 50-181 0l-5.5-5.5 0 75 32 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-128 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l32 0 0-75-5.5 5.5c-50 50-131 50-181 0s-50-131 0-181L220.6 14.9z";
-    Pe.b = {
-      prefix: "fas",
-      iconName: Ne,
-      icon: [512, 512, Me, qe, ye]
-    }, Pe.c = Pe.b
-  },
-  41263: (ee, Pe) => {
-    var Ne = "square",
-      Me = [9632, 9723, 9724, 61590],
-      qe = "f0c8",
-      ye = "M64 32l320 0c35.3 0 64 28.7 64 64l0 320c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 96C0 60.7 28.7 32 64 32z";
-    Pe.d = {
-      prefix: "fas",
-      iconName: Ne,
-      icon: [448, 512, Me, qe, ye]
-    }, Pe.h = Pe.d
-  },
-  11639: (ee, Pe) => {
-    var Ne = "star",
-      Me = [11088, 61446],
-      qe = "f005",
-      ye = "M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z";
-    Pe.b = {
-      prefix: "fas",
-      iconName: Ne,
-      icon: [576, 512, Me, qe, ye]
-    }, Pe.e = Pe.b
-  },
-  41265: (ee, Pe) => {
-    var Ne = [9728],
-      Me = "f185",
-      qe = "M288-32c8.4 0 16.3 4.4 20.6 11.7L364.1 72.3 468.9 46c8.2-2 16.9 .4 22.8 6.3S500 67 498 75.1l-26.3 104.7 92.7 55.5c7.2 4.3 11.7 12.2 11.7 20.6s-4.4 16.3-11.7 20.6L471.7 332.1 498 436.8c2 8.2-.4 16.9-6.3 22.8S477 468 468.9 466l-104.7-26.3-55.5 92.7c-4.3 7.2-12.2 11.7-20.6 11.7s-16.3-4.4-20.6-11.7L211.9 439.7 107.2 466c-8.2 2-16.8-.4-22.8-6.3S76 445 78 436.8l26.2-104.7-92.6-55.5C4.4 272.2 0 264.4 0 256s4.4-16.3 11.7-20.6L104.3 179.9 78 75.1c-2-8.2 .3-16.8 6.3-22.8S99 44 107.2 46l104.7 26.2 55.5-92.6 1.8-2.6c4.5-5.7 11.4-9.1 18.8-9.1zm0 144a144 144 0 1 0 0 288 144 144 0 1 0 0-288zm0 240a96 96 0 1 1 0-192 96 96 0 1 1 0 192z";
-    Pe.b = {
-      prefix: "fas",
-      iconName: "sun",
-      icon: [576, 512, Ne, Me, qe]
-    }, Pe.d = Pe.b
-  },
-  41273: (ee, Pe) => {
-    var Ne = "triangle",
-      Me = [9650],
-      qe = "f2ec",
-      ye = "M291.2 21C284.2 8.1 270.7 0 256 0s-28.2 8.1-35.2 21L4.8 421c-6.7 12.4-6.4 27.4 .8 39.5S25.9 480 40 480l432 0c14.1 0 27.1-7.4 34.4-19.5s7.5-27.1 .8-39.5L291.2 21z";
-    Pe.b = {
-      prefix: "fas",
-      iconName: Ne,
-      icon: [512, 512, Me, qe, ye]
-    }, Pe.d = Pe.b
-  },
-  41822: (ee, Pe) => {
-    function Ne(ee) {
-      if (ee && "object" === typeof ee) {
-        var Pe = ee.which || ee.keyCode || ee.charCode;
-        Pe && (ee = Pe)
+    var uE = XE(1168);
+    class OE extends Error {
+      constructor(EE) {
+        super("The game server didn't answer in time"), this.leg = EE, this.name = "SeatRequestTimedOut"
       }
-      if ("number" === typeof ee) return Ye[ee];
-      var Ne, ye = String(ee);
-      return (Ne = Me[ye.toLowerCase()]) ? Ne : (Ne = qe[ye.toLowerCase()]) || (1 === ye.length ? ye.charCodeAt(0) : void 0)
     }
-    Ne.isEventKey = function(ee, Pe) {
-      if (ee && "object" === typeof ee) {
-        var Ne = ee.which || ee.keyCode || ee.charCode;
-        if (null === Ne || void 0 === Ne) return !1;
-        if ("string" === typeof Pe) {
-          var ye;
-          if (ye = Me[Pe.toLowerCase()]) return ye === Ne;
-          if (ye = qe[Pe.toLowerCase()]) return ye === Ne
-        } else if ("number" === typeof Pe) return Pe === Ne;
-        return !1
+    const pE = new class {
+      constructor() {
+        this.count = 0, this.answers = 0, this.waiting = new Set
+      }
+      get answered() {
+        return this.answers
+      }
+      answer() {
+        this.answers++
+      }
+      add() {
+        this.count++;
+        for (const EE of this.waiting) EE()
+      }
+      remove() {
+        this.count--
+      }
+      whenSlow(EE) {
+        return this.count > 0 || EE.aborted ? Promise.resolve(!EE.aborted) : new Promise((mE => {
+          const XE = () => {
+            this.waiting.delete(XE), mE(!EE.aborted)
+          };
+          this.waiting.add(XE), EE.addEventListener("abort", XE, {
+            once: !0
+          })
+        }))
       }
     };
-    var Me = (Pe = ee.exports = Ne).code = Pe.codes = {
-        backspace: 8,
-        tab: 9,
-        enter: 13,
-        shift: 16,
-        ctrl: 17,
-        alt: 18,
-        "pause/break": 19,
-        "caps lock": 20,
-        esc: 27,
-        space: 32,
-        "page up": 33,
-        "page down": 34,
-        end: 35,
-        home: 36,
-        left: 37,
-        up: 38,
-        right: 39,
-        down: 40,
-        insert: 45,
-        delete: 46,
-        command: 91,
-        "left command": 91,
-        "right command": 93,
-        "numpad *": 106,
-        "numpad +": 107,
-        "numpad -": 109,
-        "numpad .": 110,
-        "numpad /": 111,
-        "num lock": 144,
-        "scroll lock": 145,
-        "my computer": 182,
-        "my calculator": 183,
-        ";": 186,
-        "=": 187,
-        ",": 188,
-        "-": 189,
-        ".": 190,
-        "/": 191,
-        "`": 192,
-        "[": 219,
-        "\\": 220,
-        "]": 221,
-        "'": 222
-      },
-      qe = Pe.aliases = {
-        windows: 91,
-        "\u21e7": 16,
-        "\u2325": 18,
-        "\u2303": 17,
-        "\u2318": 91,
-        ctl: 17,
-        control: 17,
-        option: 18,
-        pause: 19,
-        break: 19,
-        caps: 20,
-        return: 13,
-        escape: 27,
-        spc: 32,
-        spacebar: 32,
-        pgup: 33,
-        pgdn: 34,
-        ins: 45,
-        del: 46,
-        cmd: 91
-      };
-    for (ye = 97; ye < 123; ye++) Me[String.fromCharCode(ye)] = ye - 32;
-    for (var ye = 48; ye < 58; ye++) Me[ye - 48] = ye;
-    for (ye = 1; ye < 13; ye++) Me["f" + ye] = ye + 111;
-    for (ye = 0; ye < 10; ye++) Me["numpad " + ye] = ye + 96;
-    var Ye = Pe.names = Pe.title = {};
-    for (ye in Me) Ye[Me[ye]] = ye;
-    for (var te in qe) Me[te] = qe[te]
+    class lE {
+      constructor(EE) {
+        this.timeout = void 0, this.slow = void 0, this.countedSlow = !1, this.timeout = new uE.b(45e3, EE), this.slow = new uE.b(8e3, (() => {
+          this.countedSlow = !0, pE.add()
+        }))
+      }
+      restart() {
+        pE.answer(), this.uncountSlow(), this.timeout.restart(), this.slow.restart()
+      }
+      stop() {
+        this.timeout.stop(), this.slow.stop(), this.uncountSlow()
+      }
+      answered() {
+        this.stop(), pE.answer()
+      }
+      socketOpened() {
+        this.slow.stop(), this.uncountSlow(), pE.answer()
+      }
+      uncountSlow() {
+        this.countedSlow && (this.countedSlow = !1, pE.remove())
+      }
+    }
   },
-  8075: (ee, Pe, Ne) => {
-    var Me = Ne(8081);
+  41090: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => uE,
+      f: () => OE,
+      h: () => pE
+    });
+    const uE = 1024,
+      OE = 1024 * uE;
 
-    function qe() {}
+    function pE(EE) {
+      return (EE / OE).toFixed(1)
+    }
+  },
+  41332: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => pE,
+      g: () => DE,
+      i: () => UE,
+      l: () => lE,
+      p: () => qE,
+      r: () => CE
+    });
+    var uE = XE(939);
+    const OE = 32 * XE(41090).f,
+      pE = 6144,
+      lE = 4608,
+      UE = 512,
+      DE = function() {
+        const EE = cE(uE.f.maxChunkHorizAddDistance + 1, uE.f.maxChunkVertAddDistance + 1);
+        let mE = EE;
+        for (; IE(mE) < EE;) mE++;
+        return mE
+      }();
 
-    function ye() {}
-    ye.resetWarningCache = qe, ee.exports = function() {
-      function ee(ee, Pe, Ne, qe, ye, Ye) {
-        if (Ye !== Me) {
-          var te = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw te.name = "Invariant Violation", te
+    function qE(EE) {
+      return Math.floor(OE * EE / pE)
+    }
+
+    function CE(EE) {
+      const mE = IE(EE);
+      let XE = uE.f.maxChunkHorizAddDistance,
+        OE = uE.f.maxChunkVertAddDistance;
+      if (cE(XE + 1, OE + 1) <= mE) return null;
+      for (; cE(XE + 1, OE + 1) > mE && (XE > 0 || OE > 0);) XE > OE ? XE-- : OE--;
+      return {
+        horizontal: XE,
+        vertical: OE
+      }
+    }
+
+    function IE(EE) {
+      return EE - Math.floor(EE / 6)
+    }
+
+    function cE(EE, mE) {
+      const XE = (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2]) && mE >= 2 && EE >= 2.5,
+        uE = Math.max(EE, mE);
+      let OE = 0;
+      for (let pE = -uE; pE <= uE; pE++)
+        for (let lE = -uE; lE <= uE; lE++)
+          for (let UE = -uE; UE <= uE; UE++) LE(EE, mE, pE, XE && 1 === Math.abs(lE) ? 0 : lE, UE) && OE++;
+      return OE
+    }
+
+    function LE(EE, mE, XE, uE, OE) {
+      const pE = XE * XE + OE * OE;
+      return EE === mE ? pE + uE * uE <= EE * EE : EE > mE ? Math.abs(uE) <= mE && pE + uE * uE <= EE * EE : pE <= EE * EE && pE + uE * uE <= mE * mE
+    }
+  },
+  41340: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => zE,
+      h: () => bE,
+      j: () => JE,
+      k: () => hE,
+      r: () => LE
+    });
+    var uE = XE(41090),
+      OE = XE(41332);
+    const pE = 64 * uE.e,
+      lE = 40 * uE.f,
+      UE = 36 * uE.f,
+      DE = 20 * uE.f,
+      qE = 2 * uE.f,
+      CE = 5 * uE.f,
+      IE = 3 * uE.f;
+
+    function cE(EE) {
+      return "footprint" !== EE && "gcPressure" !== EE
+    }
+
+    function LE(EE) {
+      return cE(EE) ? "wasm memory was refused" : "gcPressure" === EE ? "the page's full GCs ran high" : "the tab's footprint reached its budget"
+    }
+    const ME = 2 * uE.f,
+      eE = 4 * uE.f,
+      AE = 35 * uE.f + ME + eE,
+      PE = 6.5 * uE.f,
+      oE = 132.5 * uE.e;
+
+    function JE(EE) {
+      const mE = PE + (0, OE.p)(EE) + EE * oE;
+      return Math.ceil((2 * AE + mE) / pE) * pE
+    }
+    JE(OE.d), uE.f, uE.f, uE.f;
+    const TE = {
+        targetBytes: lE,
+        leastBytes: DE
+      },
+      yE = {
+        targetBytes: UE,
+        leastBytes: DE
+      };
+
+    function bE(EE) {
+      return EE >= OE.d ? TE : yE
+    }
+    const HE = 2 * pE;
+
+    function hE(EE, mE, XE) {
+      return EE + mE + HE > XE
+    }
+    const jE = {
+      now: () => performance.now(),
+      requestIdle: "function" === typeof requestIdleCallback ? EE => {
+        requestIdleCallback(EE)
+      } : null
+    };
+    class zE {
+      constructor(EE, mE, XE) {
+        let uE = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : jE;
+        this.memory = EE, this.readPeakStoredChunks = mE, this.onError = XE, this.clock = uE, this.pendingSince = null, this.stepsRefused = !1, this.stepsHeldUntil = null, this.shedding = null, this.sheds = 0, this.gcSheds = 0, this.shedCap = null, this.stopped = !1, this.statsAt = -1 / 0, this.main = null, this.peakStoredChunks = 0, this.workers = new Map, this.replacedRefusals = {
+          reserves: 0,
+          allocations: 0
+        }, this.joinReserveTaken = null, this.ceilingBytes = null, this.ballastCheckAt = -1 / 0, this.ballastPeakBytes = 0, this.shedUntilBallast = !1, this.distanceInUse = null, this.footprint = null, this.gcPressure = null
+      }
+      setShed(EE, mE, XE) {
+        this.shedding = {
+          shed: EE,
+          AI: mE,
+          readDistanceInUse: XE
         }
       }
-
-      function Pe() {
-        return ee
+      setShedUntilBallast() {
+        this.shedUntilBallast = !0
       }
-      ee.isRequired = ee;
-      var Ne = {
-        array: ee,
-        bigint: ee,
-        bool: ee,
-        func: ee,
-        number: ee,
-        object: ee,
-        string: ee,
-        symbol: ee,
-        any: ee,
-        arrayOf: Pe,
-        element: ee,
-        elementType: ee,
-        instanceOf: Pe,
-        node: ee,
-        objectOf: Pe,
-        oneOf: Pe,
-        oneOfType: Pe,
-        shape: Pe,
-        exact: Pe,
-        checkPropTypes: ye,
-        resetWarningCache: qe
-      };
-      return Ne.PropTypes = Ne, Ne
-    }
-  },
-  8068: (ee, Pe, Ne) => {
-    ee.exports = Ne(8075)()
-  },
-  8081: ee => {
-    ee.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
-  },
-  42066: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Ye
-    });
-    var Me = Ne(64);
-    const qe = Me.useLayoutEffect;
-    const ye = function(ee) {
-      var Pe = (0, Me.useRef)(ee);
-      return qe((function() {
-        Pe.current = ee
-      })), Pe
-    };
-    var Ye = function(ee) {
-      var Pe = ye(ee);
-      (0, Me.useEffect)((function() {
-        var ee = function(ee) {
-          var Ne;
-          if (null != Pe.current && (Ne = Pe.current(ee)), ee.defaultPrevented && (ee.returnValue = ""), "string" === typeof Ne) return ee.returnValue = Ne, Ne
-        };
-        return window.addEventListener("beforeunload", ee),
-          function() {
-            window.removeEventListener("beforeunload", ee)
+      get shedCount() {
+        return this.sheds
+      }
+      shedDistanceInUse() {
+        return this.distanceInUse
+      }
+      setFootprint(EE) {
+        this.footprint = EE
+      }
+      setGcPressure(EE) {
+        this.gcPressure = {
+          highEpisode: EE,
+          shedEpisode: null,
+          nextAt: null
+        }
+      }
+      setCeiling(EE) {
+        this.ceilingBytes = EE, this.call((() => {
+          this.memory.setCeiling(EE)
+        }), void 0)
+      }
+      ceilingMayRefuse(EE, mE) {
+        var XE;
+        return hE(this.memory.memoryBytes(), EE, null !== (XE = this.ceilingBytes) && void 0 !== XE ? XE : mE)
+      }
+      reserveAtJoin(EE) {
+        let {
+          targetBytes: mE,
+          leastBytes: XE
+        } = EE;
+        const uE = this.memory.memoryBytes(),
+          OE = uE + XE,
+          pE = Math.max(mE + (this.ballastOn() ? CE : 0), OE),
+          lE = this.call((() => this.memory.reserveUpFront(pE) ? "target" : pE > OE && this.memory.reserveUpFront(OE) ? "least" : "none"), "none");
+        if (this.stopped) return !1;
+        if ("target" !== lE) {
+          const EE = "least" === lE ? `took ${OE} bytes instead` : "frames grow it in steps";
+          console.warn(`[bloxd-wasm-client] wasm memory: the join's reserve to ${pE} bytes was refused at ${uE} bytes; ${EE}`)
+        }
+        return this.joinReserveTaken = lE, this.takePressure(), this.takeBallast(this.clock.now()), this.refreshStats(), "target" !== lE && this.shedFor("joinReserve"), "none" !== lE
+      }
+      afterFrame() {
+        if (this.stopped) return;
+        const EE = this.clock.now(),
+          mE = null !== this.stepsHeldUntil && EE >= this.stepsHeldUntil;
+        if (mE && (this.stepsHeldUntil = null), this.takePressure() && null === this.stepsHeldUntil && !this.stepsRefused && this.shedFor("allocation"), this.stopped) return;
+        if (null === this.stepsHeldUntil && EE >= this.ballastCheckAt) {
+          const mE = this.takeBallast(EE);
+          if (this.stopped) return;
+          if (0 === mE && this.shedUntilBallast && !this.stepsRefused && (this.stepForBallast(EE), this.stopped)) return
+        }
+        const XE = this.stepsRefused || null !== this.stepsHeldUntil ? "none" : this.call((() => this.memory.lowWater()), "none"),
+          uE = mE && "now" === XE ? "none" : XE,
+          {
+            requestIdle: OE
+          } = this.clock;
+        "now" === uE || null !== this.pendingSince && EE - this.pendingSince >= 500 ? this.step() : "idle" === uE && null === this.pendingSince && (null === OE ? this.step() : (this.pendingSince = EE, OE((() => {
+          null !== this.pendingSince && this.step()
+        })))), EE - this.statsAt >= 1e3 && (this.statsAt = EE, this.refreshStats(), this.checkFootprint(), this.checkGcPressure(EE))
+      }
+      refreshStats() {
+        this.call((() => {
+          var EE, mE;
+          (this.main = this.memory.stats(), this.peakStoredChunks = this.readPeakStoredChunks(), this.sheds > 0 && null !== this.shedding) && (this.distanceInUse = null !== (mE = this.shedding.readDistanceInUse()) && void 0 !== mE ? mE : this.distanceInUse);
+          null === (EE = this.footprint) || void 0 === EE || EE.read(this.memory.memoryBytes() + this.workersMemoryBytes())
+        }), void 0)
+      }
+      stop() {
+        this.stopped = !0, this.pendingSince = null
+      }
+      noteMeshWorker(EE, mE) {
+        this.noteWorker(`Mesh${EE}`, mE)
+      }
+      meshWorkerGone(EE) {
+        this.workerGone(`Mesh${EE}`)
+      }
+      noteWorldgen(EE) {
+        this.noteWorker("Worldgen", EE)
+      }
+      worldgenGone() {
+        this.workerGone("Worldgen")
+      }
+      noteWorker(EE, mE) {
+        const XE = this.workers.get(EE);
+        null !== XE && void 0 !== XE && XE.gone && (this.replacedRefusals.reserves += XE.stats.reservesRefused, this.replacedRefusals.allocations += XE.stats.allocationsRefused), this.workers.set(EE, {
+          stats: mE,
+          gone: !1
+        })
+      }
+      workerGone(EE) {
+        const mE = this.workers.get(EE);
+        mE && (mE.gone = !0)
+      }
+      details() {
+        var EE, mE;
+        const XE = this.memory.memoryBytes(),
+          OE = {
+            wasmMemoryNow: `${(0,uE.h)(XE)} MiB`,
+            wasmMemoryMiB: String(Math.floor(XE / uE.f))
+          };
+        null !== this.joinReserveTaken && (OE.wasmMemoryJoinReserve = this.joinReserveTaken), this.sheds > 0 && (OE.wasmMemoryShed = `${this.sheds}, chunk cap ${this.shedCap}`);
+        const pE = this.main;
+        if (pE) {
+          OE.wasmMemoryMain = QE(pE);
+          const EE = Math.max(0, pE.peakLiveBytes - this.ballastPeakBytes),
+            mE = 0 === this.peakStoredChunks ? "-" : (EE / this.peakStoredChunks / uE.e).toFixed(1);
+          OE.wasmMemoryChunks = `peak stored ${this.peakStoredChunks}, peak live per stored chunk ${mE} KiB`
+        }
+        for (const [uE, {
+            stats: UE,
+            gone: DE
+          }] of this.workers) OE[`wasmMemory${uE}`] = QE(UE) + (DE ? " (gone)" : "");
+        const lE = null !== (EE = null === (mE = this.footprint) || void 0 === mE ? void 0 : mE.describe()) && void 0 !== EE ? EE : null;
+        return null !== lE && (OE.wasmMemoryFootprint = lE), OE
+      }
+      pageKillSnapshot() {
+        var EE, mE, XE, OE, pE;
+        let lE = (null !== (EE = null === (mE = this.main) || void 0 === mE ? void 0 : mE.reservesRefused) && void 0 !== EE ? EE : 0) + this.replacedRefusals.reserves,
+          UE = (null !== (XE = null === (OE = this.main) || void 0 === OE ? void 0 : OE.allocationsRefused) && void 0 !== XE ? XE : 0) + this.replacedRefusals.allocations;
+        for (const {
+            stats: uE
           }
-      }), [])
+          of this.workers.values()) lE += uE.reservesRefused, UE += uE.allocationsRefused;
+        return {
+          wasmMainMiB: Number((0, uE.h)(this.memory.memoryBytes())),
+          wasmWorkersMiB: Number((0, uE.h)(this.workersMemoryBytes())),
+          peakStoredChunks: this.peakStoredChunks,
+          refusedReserves: lE,
+          refusedAllocations: UE,
+          sheds: this.sheds,
+          ...null === (pE = this.footprint) || void 0 === pE ? void 0 : pE.snapshot()
+        }
+      }
+      workersMemoryBytes() {
+        let EE = 0;
+        for (const {
+            stats: mE,
+            gone: XE
+          }
+          of this.workers.values()) EE += XE ? 0 : mE.memoryBytes;
+        return EE
+      }
+      checkFootprint() {
+        null === this.footprint || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil || this.footprint.takeShed() && this.shedFor("footprint")
+      }
+      checkGcPressure(EE) {
+        const mE = this.gcPressure;
+        if (null === mE) return;
+        if (null !== mE.nextAt || "undefined" !== typeof document && document.hidden || (mE.nextAt = EE + 6e4), null === mE.nextAt || EE < mE.nextAt) return;
+        if (this.stopped || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil) return;
+        const XE = mE.highEpisode();
+        null !== XE && XE !== mE.shedEpisode && (mE.shedEpisode = XE, mE.nextAt = EE + 3e4, this.shedFor("gcPressure"))
+      }
+      step() {
+        this.reserveStep(qE, !0) || (null === this.shedding ? this.stopSteps("a step ahead was refused (the ceiling, or the browser)") : this.shedFor("step"))
+      }
+      reserveStep(EE, mE) {
+        return this.pendingSince = null, this.call((() => this.memory.reserveAhead(EE)), mE)
+      }
+      ballastOn() {
+        return null !== this.shedding
+      }
+      takeBallast(EE) {
+        if (!this.ballastOn() || null === this.joinReserveTaken) return null;
+        this.ballastCheckAt = EE + 1e3;
+        const mE = this.call((() => this.memory.takeBallast()), 0);
+        return this.ballastPeakBytes = Math.max(this.ballastPeakBytes, mE), mE
+      }
+      stepForBallast(EE) {
+        const mE = this.reserveStep(IE, !1);
+        this.stopped || (mE ? 0 !== this.takeBallast(EE) || this.stopped || this.shedFor("allocation") : this.shedFor("step"))
+      }
+      takePressure() {
+        return this.ballastOn() && this.call((() => this.memory.takePressure()), !1)
+      }
+      stopSteps(EE) {
+        this.stepsRefused = !0, console.warn(`[bloxd-wasm-client] wasm memory: ${EE}: frames grow on demand from here`)
+      }
+      shedFor(EE) {
+        const {
+          shedding: mE
+        } = this;
+        if (null === mE) return;
+        this.pendingSince = null;
+        const XE = this.call((() => mE.shed(EE)), null);
+        if (this.stopped) return;
+        if (null === XE) return void(cE(EE) && this.stopSteps("nothing is left to shed"));
+        this.sheds++, this.shedCap = XE, this.stepsHeldUntil = this.clock.now() + 5e3, this.refreshStats();
+        const uE = "gcPressure" === EE ? ++this.gcSheds : this.sheds - this.gcSheds;
+        mE.AI(EE, uE, this.details())
+      }
+      call(EE, mE) {
+        if (this.stopped) return mE;
+        try {
+          return EE()
+        } catch (XE) {
+          return this.stop(), this.onError(XE), mE
+        }
+      }
     }
-  },
-  41965: ee => {
-    var Pe, Ne = "undefined" !== typeof window ? window.navigator.userAgent : "",
-      Me = /OS X/.test(Ne),
-      qe = /Opera/.test(Ne),
-      ye = !/like Gecko/.test(Ne) && !qe,
-      Ye = ee.exports = {
-        0: Me ? "<menu>" : "<UNK>",
-        1: "<mouse 1>",
-        2: "<mouse 2>",
-        3: "<break>",
-        4: "<mouse 3>",
-        5: "<mouse 4>",
-        6: "<mouse 5>",
-        8: "<backspace>",
-        9: "<tab>",
-        12: "<clear>",
-        13: "<enter>",
-        16: "<shift>",
-        17: "<control>",
-        18: "<alt>",
-        19: "<pause>",
-        20: "<caps-lock>",
-        21: "<ime-hangul>",
-        23: "<ime-junja>",
-        24: "<ime-final>",
-        25: "<ime-kanji>",
-        27: "<escape>",
-        28: "<ime-convert>",
-        29: "<ime-nonconvert>",
-        30: "<ime-accept>",
-        31: "<ime-mode-change>",
-        32: "<space>",
-        33: "<page-up>",
-        34: "<page-down>",
-        35: "<end>",
-        36: "<home>",
-        37: "<left>",
-        38: "<up>",
-        39: "<right>",
-        40: "<down>",
-        41: "<select>",
-        42: "<print>",
-        43: "<execute>",
-        44: "<snapshot>",
-        45: "<insert>",
-        46: "<delete>",
-        47: "<help>",
-        91: "<meta>",
-        92: "<meta>",
-        93: Me ? "<meta>" : "<menu>",
-        95: "<sleep>",
-        106: "<num-*>",
-        107: "<num-+>",
-        108: "<num-enter>",
-        109: "<num--\x3e",
-        110: "<num-.>",
-        111: "<num-/>",
-        144: "<num-lock>",
-        145: "<scroll-lock>",
-        160: "<shift-left>",
-        161: "<shift-right>",
-        162: "<control-left>",
-        163: "<control-right>",
-        164: "<alt-left>",
-        165: "<alt-right>",
-        166: "<browser-back>",
-        167: "<browser-forward>",
-        168: "<browser-refresh>",
-        169: "<browser-stop>",
-        170: "<browser-search>",
-        171: "<browser-favorites>",
-        172: "<browser-home>",
-        173: Me && ye ? "-" : "<volume-mute>",
-        174: "<volume-down>",
-        175: "<volume-up>",
-        176: "<next-track>",
-        177: "<prev-track>",
-        178: "<stop>",
-        179: "<play-pause>",
-        180: "<launch-mail>",
-        181: "<launch-media-select>",
-        182: "<launch-app 1>",
-        183: "<launch-app 2>",
-        186: ";",
-        187: "=",
-        188: ",",
-        189: "-",
-        190: ".",
-        191: "/",
-        192: "`",
-        219: "[",
-        220: "\\",
-        221: "]",
-        222: "'",
-        223: "<meta>",
-        224: "<meta>",
-        226: "<alt-gr>",
-        229: "<ime-process>",
-        231: qe ? "`" : "<unicode>",
-        246: "<attention>",
-        247: "<crsel>",
-        248: "<exsel>",
-        249: "<erase-eof>",
-        250: "<play>",
-        251: "<zoom>",
-        252: "<no-name>",
-        253: "<pa-1>",
-        254: "<clear>"
-      };
-    for (Pe = 58; Pe < 65; ++Pe) Ye[Pe] = String.fromCharCode(Pe);
-    for (Pe = 48; Pe < 58; ++Pe) Ye[Pe] = Pe - 48 + "";
-    for (Pe = 65; Pe < 91; ++Pe) Ye[Pe] = String.fromCharCode(Pe);
-    for (Pe = 96; Pe < 106; ++Pe) Ye[Pe] = "<num-" + (Pe - 96) + ">";
-    for (Pe = 112; Pe < 136; ++Pe) Ye[Pe] = "F" + (Pe - 111)
+
+    function QE(EE) {
+      const mE = (EE, mE) => `${EE}/${(0,uE.h)(mE)}`;
+      return `memory ${(0,uE.h)(EE.memoryBytes)} live ${(0,uE.h)(EE.liveBytes)} peak ${(0,uE.h)(EE.peakLiveBytes)} unused ${(0,uE.h)(EE.unusedBytes)} ceiling ${(0,uE.h)(EE.ceilingBytes)} MiB; grows upFront ${mE(EE.grows.upFront,EE.grownBytes.upFront)} ahead ${mE(EE.grows.ahead,EE.grownBytes.ahead)} inFrame ${mE(EE.grows.onDemandInFrame,EE.grownBytes.onDemandInFrame)} other ${mE(EE.grows.onDemand,EE.grownBytes.onDemand)}; refused reserves ${EE.reservesRefused} allocations ${EE.allocationsRefused}`
+    }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

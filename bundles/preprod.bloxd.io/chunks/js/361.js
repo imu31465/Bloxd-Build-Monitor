@@ -1,156 +1,433 @@
 export const id = 361;
 export const ids = [361];
 export const modules = {
-  44577: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      BloxdInformation: () => Le
+  54424: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => qE
     });
-    var Me = Ne(1535),
-      qe = Ne(64),
-      ye = Ne(99),
-      Ye = Ne(1974),
-      te = Ne(846),
-      le = Ne(1874),
-      se = Ne(1411);
-    const Qe = (0, qe.lazy)((() => Promise.all([Ne.e(189), Ne.e(728)]).then((() => Ne(10139))))),
-      xe = (0, qe.lazy)((() => Ne.e(192).then((() => Ne(10157)))));
-
-    function Re() {
-      return (0, se.jsxs)("div", {
-        className: "LegalText",
-        children: [(0, se.jsx)("div", {
-          className: "BloxdInformationHeader FullyFancyText",
-          children: "Security Exploit Bounty Program"
-        }), (0, se.jsx)("p", {
-          children: "We have a program for reporting security exploits. Find an important security flaw in Bloxd? Report it through the process below. Please include steps to reproduce the exploit, including any relevant code if the exploit requires it. You will receive the reward if we verify and fix the exploit."
-        }), (0, se.jsx)("h3", {
-          children: "1. How to Report"
-        }), (0, se.jsxs)("p", {
-          children: ["Please follow the instructions on", " ", (0, se.jsx)("a", {
-            href: "https://forms.gle/wUL8WiH3LbGiJBzF7",
-            target: "_blank",
-            rel: "noreferrer",
-            children: "this form"
-          }), " ", "to report the exploit."]
-        }), (0, se.jsx)("h3", {
-          children: "2. Frequently Asked Questions"
-        }), (0, se.jsx)("p", {
-          children: (0, se.jsx)("b", {
-            children: "Q: When can I expect a response?"
-          })
-        }), (0, se.jsx)("p", {
-          children: "A: If you've left any contact details, you will typically receive a response within two to four weeks, but we will try to respond as soon as possible."
-        }), (0, se.jsx)("p", {
-          children: (0, se.jsx)("b", {
-            children: "Q: Can I remain anonymous?"
-          })
-        }), (0, se.jsx)("p", {
-          children: "A: Yes, but we will be unable to contact you for rewards if you do not leave any contact details."
-        }), (0, se.jsx)("p", {
-          children: (0, se.jsx)("b", {
-            children: "Q: What if multiple people report the same exploit, complete with repro steps?"
-          })
-        }), (0, se.jsx)("p", {
-          children: "A: Typically, only the first reporter will receive the reward."
-        }), (0, se.jsx)("p", {
-          children: (0, se.jsx)("b", {
-            children: "Q: What is out of scope?"
-          })
-        }), (0, se.jsxs)("p", {
-          children: ["A:", (0, se.jsxs)("ul", {
-            children: [(0, se.jsx)("li", {
-              children: "Social engineering / phishing"
-            }), (0, se.jsx)("li", {
-              children: "DDoS attacks. If an attack requires a large number of computers to hit our servers with packets, it is out of scope. However, if a single computer/script can execute the attack, it is in scope of this programme."
-            }), (0, se.jsx)("li", {
-              children: "Use of stolen credentials"
-            }), (0, se.jsx)("li", {
-              children: "Data that is already public or user-supplied (e.g. usernames, chat, etc)"
-            }), (0, se.jsx)("li", {
-              children: "Non-security related bugs - please report in #report-a-bug in our discord"
-            })]
-          })]
-        }), (0, se.jsx)("p", {
-          children: (0, se.jsx)("b", {
-            children: "Q: I'm banned in Bloxd, am I still eligible to submit exploits through this program?"
-          })
-        }), (0, se.jsx)("p", {
-          children: "A: Yes, as long as you follow the rules laid out with respect to the exploit you are reporting. I.e. don't abuse or share the exploit, etc."
-        })]
-      })
+    var uE = XE(43025),
+      OE = XE(43048),
+      pE = XE(43020),
+      lE = XE(43034),
+      UE = XE(43110);
+    class DE {
+      constructor(EE, mE, XE, uE) {
+        this.name = EE, this.worldAxisForNormal = mE, this.worldAxisForFileX = XE, this.worldAxisForFileY = uE
+      }
     }
-
-    function Le() {
-      const {
-        t: ee
-      } = (0, Me.D)(), [Pe, Ne] = (0, qe.useState)("partnersAndCredits"), Le = {
-        partnersAndCredits: {
-          title: ye.featureFlags.usePartnerLinks ? ee("homePage:partnersAndCredits") : ee("homePage:credits"),
-          content: (0, se.jsxs)(se.Fragment, {
-            children: [(0, se.jsx)("div", {
-              className: "BloxdInformationHeader FullyFancyText",
-              children: ye.featureFlags.usePartnerLinks ? ee("homePage:partnersAndCredits") : ee("homePage:credits")
-            }), ye.featureFlags.usePartnerLinks && "\n\t\t\t\t\tPartners:\n\n\t\t\t\t\tcrazygames.com - https://www.crazygames.com/c/io\n\t\t\t\t\tnow.gg - https://now.gg/\n\t\t\t\t\tminijuegos.com - https://www.minijuegos.com/\n\t\t\t\t\tkevin.games - https://kevin.games/\n\t\t\t\t\tsilvergames.com - https://www.silvergames.com/\n\t\t\t\t\tplay123.com - https://play123.com/\n\n\t\t\t\t\t", "\n\t\t\t\t\t\tCool sites:\n\n\t\t\t\t\t\tBloxd Youtube Videos - https://www.youtube.com/ (duh)\n\n\t\t\t\t\t", '\n\t\t\t\t\tCredits:\n\n\t\t\t\t\tMusic:\n\t\t\t\t\tSignificant amount of music by Adigold on envato elements. Titles by Adigold:\n\t\t\t\t\tA Place to be Free\n\t\t\t\t\tButterfly Effect\n\t\t\t\t\tDreamless Sleep\n\t\t\t\t\tFrozen Pulse\n\t\t\t\t\tFrozen Skies\n\t\t\t\t\tHealing Thoughts\n\t\t\t\t\tHere Forever\n\t\t\t\t\tJust a Little Hope\n\t\t\t\t\tJust Like Heaven\n\t\t\t\t\tMemories Remain\n\t\t\t\t\tPlace to be\n\t\t\t\t\tThe Riverside\n\t\t\t\t\tThe Wonder\n\t\t\t\t\tVetrar\n\t\t\t\t\tFurther titles:\n\t\t\t\t\thighway-1-retro-gaming-version: Accessible on lonepeakmusic\'s bandcamp\n\t\t\t\t\theroic-demise-updated-version: Accessible on opengameart\n\t\t\t\t\thappy-arcade-tune: Accessible on opengameart\n\t\t\t\t\ttown-theme-rpg: Accessible on opengameart\n\t\t\t\t\t5-chiptunes-action: Accessible on opengameart\n\t\t\t\t\tslow-motion: Accessible on bensound - royalty free music section\n\t\t\t\t\tI Have Often Told You Stories (guitar instrumental) by Ivan Chew (c) copyright 2013 Licensed under a Creative Commons Attribution (3.0) license. Accessible on ccmixter under "ramblinglibrarian"\n\t\t\t\t\tReverie (small theme) by _ghost (c) copyright 2010 Licensed under a Creative Commons Attribution (3.0) license. Ft: Pitx. Accessible on ccmixter under "_ghost"\n\t\t\t\t\tSilence Await by Analog By Nature (c) copyright 2008 Licensed under a Creative Commons Attribution (3.0) license. Ft: oldDog. Accessible on ccmixter under "cdk"\n\t\t\t\t\tEthereal Space by Snowflake (c) copyright 2011 Licensed under a Creative Commons Attribution (3.0) license. Ft: Zep Hurme. Accessible on ccmixter under "snowflake"\n\t\t\t\t\tbuild-up-scenes-battle-ship: By Hot_Dope. Accessible on pixabay\n\t\t\t\t\tRaise The Sails: By SergePavkinMusic. Accessible on pixabay\n\t\t\t\t\tThe Epic Adventure: By The_Mountain. Accessible on pixabay\n\t\t\t\t\tCorsairs: By StudioKolomna. Accessible on uppbeat\n\t\t\t\t\tI am the Sea - Epic Pirate Battle Music. Supported by #TheROOMnoCopyRMusic\n\t\t\t\t\tPirates by Mojo Productions\n\t\t\t\t\tSneaky Jazz by Mojo Productions\n\t\t\t\t\tThe Sneaky by Mojo Productions\n\t\t\t\t\tThe Sneaky Jazz by Mojo Productions\n\t\t\t\t\tSpooky Scary Skeletons - 3mp1r3 Orchestral Cover (Instrumental): By 3MP-The-Rook (c) copyright 2021 Licensed under a Creative Commons Attribution (3.0) license. Accessible on newgrounds\n\n\n\t\t\t\t\tSkybox:\n\t\t\t\t\tspace-skyboxes-0. By StumpyStrust. Accessible on opengameart\n\t\t\t\t\tinterstellar-skybox. By Jockum Skoglund (hipshot). Accessible on opengameart\n\t\t\t\t\tgloomy-skybox. By Spiney. Accessible on opengameart\n\n\n\t\t\t\t\tMap builds:\n\t\t\t\t\tjar9 - Medieval Castle\n\t\t\t\t\tjar9 - Iron Man\'s Mansion\n\t\t\t\t\tjar9 - Hawaiian pineapple resort\n\t\t\t\t\tNot_Tred - Pyrage and The Century\n\t\t\t\t\tBubblesAndSuch - Hide and Seek Office map\n\t\t\t\t\tWeark - Dinosaur Murder Mystery map\n\t\t\t\t\tMavers - Jungle Theme Skywars map\n\t\t\t\t\tPigiama-Party-Crew - Skywars Castle map\n\t\t\t\t\tPigiama-Party-Crew - Skywars frozen map\n\t\t\t\t\tPartyFinger - Skywars Mushroom map\n\t\t\t\t\tSadClown - Skywars Simple Lego map\n\t\t\t\t\tP2H - Hide and Seek Western map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Double Trouble pirates map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Stowaway Seas pirates map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Woesome Waters pirates map (made for bloxd)\n\t\t\t\t\tLadyHaley - Capture the Flag\n\n\n\t\t\t\t\tHome Screen Builds:\n\t\t\t\t\taxchitectmc (arch): valley town\n\t\t\t\t\tbush_man_ (B0ZO): Reactor Island / Elver\n\t\t\t\t\titz_parkour_queen (!Kat)\n\t\t\t\t\tthe_ccccc_83959 (the_ccccc)\n\t\t\t\t\tsnapshot0378 (AspectOfEntity)\n\t\t\t\t\tbanshee_61108 (Banshee)\n\t\t\t\t\tcreativeartisan856888 (L16_F51620)\n\t\t\t\t\tblazingcharlie (BlazingCharlie)\n\t\t\t\t\tkentaki65501 (\ud835\ude10\ud835\ude15\ud835\ude10\ud835\ude1b\ud835\ude10\ud835\ude08\ud835\ude13"\ud835\ude12")\n\n\n\t\t\t\t\tCharacter model:\n\t\t\t\t\tkenney bundle accessible on itch\n\n\n\t\t\t\t\tTextures:\n\t\t\t\t\tDronyazka\n\t\t\t\t\t1qayesy\n\t\t\t\t\tBlocd\n\t\t\t\t\tJanuaryBoy\n\t\t\t\t\tvinivieira\n\t\t\t\t\thttps://doughnutdev.itch.io/\n\t\t\t\t\tDigs - digs-simple-pack\n\t\t\t\t\thttps://dafluffypotato.itch.io/pixel-country-flags\n\n\n\t\t\t\t\tPet Paintings:\n\t\t\t\t\tJanuaryBoy\n\n\n\t\t\t\t\tSounds:\n\t\t\t\t\tgamemasteraudio\n\t\t\t\t\tSn0wShepherd - snowsong-total-sound-and-music-resource-pack\n\t\t\t\t\tFrawzy - enhanced-audio pack - accessible on curseforge\n\t\t\t\t\tOreCruncher (and sub contributors) - accessible on github via the OreCruncher/DynamicSurroundings repo\n\t\t\t\t\tWistanSound - pig, cow & sheep sounds pack\n\t\t\t\t\tKenney - rpg-audio pack - accessible on kenney.nl\n\n\n\t\t\t\t\tTranslations:\n\t\t\t\t\tArabic: GoldWaterMelon, MemeYou, faresaliahmed1234, Bloxd Builder, Toast123, Exinvity, Bruhbro, Coffee\n\t\t\t\t\tGerman: random, 1qayesy, LordDarknessYT, BRELJIS, Black_White, FJGaming, Tabby bee, Cougaran, SUPERJERRY, DigitalDragon\n\t\t\t\t\tSpanish: locomoco330, perky.11, mash_the_idiot, kilmepls, cisaa, Patata, MrT3, Sameiflovi, Monty Mole, MisterCasino\n\t\t\t\t\tFrench: .frenchgamer., ImBoop, Bloxd Builder, Elforeve, JaClol, lews123, LeVraiZouzou, Kontroleuh, kilmepls, _LightningStrike_, the_ccccc, ga\xeb, M.K, BearsBoi\n\t\t\t\t\tHindi: F22 Raptor, ObiloxYT, MucknDuck, SHUSH XD, __DUCK__\n\t\t\t\t\tIndonesian: zash, bool bola, kevin143, fedortam, Image\'s_MxD, THESECONDONE, Mozzy\n\t\t\t\t\tItalian: Star_mario, NAME VIOLTION4, Trespasser, Gabriel, Cougaran\n\t\t\t\t\tJapanese: tomoru1741, httpsnet, namu_namu, aaa_second, another_sky, pockymouse, Interactive\n\t\t\t\t\tDutch: brickswizard, Ryobagyatt-bloxd, MONKE, Thijssiee, Zethal_\n\t\t\t\t\tPortuguese: Da59Gigas, kilmepls, coding.cannoli\n\t\t\t\t\tPortuguese (Brazil): vinivieira, Muffinscott, pompom, kilmepls, noselastic, icyrlq, tokachiri\n\t\t\t\t\tRussian: Ryno2024, FOG_Batman17_WM, Bush, imlaggingbad, NahBro, Riddle, timofeycacti\n\t\t\t\t\tTamil: heheboi420, Tridentify\n\t\t\t\t\tTurkish: 1qayesy, iharqv, FOG_Batman17_WM, aryosta\n\t\t\t\t\tVietnamese: andye_da_Grass, that_asian_guy, ckn, Bready, Appa\n\t\t\t\t\tChinese (Simplified): AQLI, KHROTU, G2Lighter, Always yxZ, Baklava, Ender_, \u03c4Sean\ud83c\udde8\ud83c\uddf3\u03c4, ACreativeGoddess\n\t\t\t\t\tChinese (Traditional): AQLI, hkxd123, Jas_Mine_, Axolotl_Fox, happygamer, immortal, Idolized, Huh?\n\t\t\t\t\tUkrainian: xnutella, Ryno2024, shadow cat, Riddle\n\t\t\t\t\tPolish: PKcomander, ashxlek, tokachiri, LSVJ, 3ndii1337\n\t\t\t\t\tKorean: bobuk, Interactive\n\n\n\t\t\t\t\tMisc:\n\t\t\t\t\tMonogram font - https://datagoblin.itch.io/monogram\n\t\t\t\t\tTreasure Chests - DanSevenStar.xyz - treasure-chest-pixel-art-animation - accessible on opengameart\n\t\t\t\t\tTouch scroll icon created by Those Icons - accessible on Flaticon in the free-icons category under the "scroll" name\n\t\t\t\t\tThis product makes use of GeoLite2 data created by MaxMind, available from https://www.maxmind.com\n\t\t\t\t\t']
-          })
-        },
-        bloxdIngameRules: {
-          title: ee("homePage:bloxdIngameRules"),
-          content: (0, se.jsxs)(se.Fragment, {
-            children: [(0, se.jsx)("div", {
-              className: "BloxdInformationHeader FullyFancyText",
-              children: ee("homePage:bloxdIngameRules")
-            }), "\n\t\t\t\t\t1. Be respectful of others.\n\n\t\t\t\t\t2. Don't harass or bully other players.\n\n\t\t\t\t\t3. Discriminatory jokes and hate speech (attacks on an individual or group based on their race, ethnicity, national origin, sex, gender, sexual orientation, religious affiliation, or disabilities) is not allowed.\n\n\t\t\t\t\t4. Cursing is not allowed, avoiding the swear filter is not allowed.\n\n\t\t\t\t\t5. Spamming is not allowed in any form.\n\n\t\t\t\t\t6. Don't post links.\n\n\t\t\t\t\t7. Don't do anything NSFW related or sexually suggestive.\n\n\t\t\t\t\t8. Online dating is not allowed.\n\n\t\t\t\t\t9. Don't use any offensive/inappropriate names.\n\n\t\t\t\t\t10. Don't impersonate staff or developers. This can include players if the player is clearly trying to impersonate you.\n\n\t\t\t\t\t11. No Hacking/Cheating/Autoclicking. Some clicking techniques such as drag clicking can be detected as autoclicking. Be careful using these techniques, if you are banned for autoclicking, you will not be unbanned.\n\n\t\t\t\t\t12. Creating, sharing, or using bloxd userscripts, extensions or other modifications is not allowed.\n\n\t\t\t\t\t13. Don't create boards/signs with inappropriate text.\n\n\t\t\t\t\t14. Don't create worlds lobbies for inappropriate purposes.\n\n\t\t\t\t\t15. Don't evade mutes or bans using alt accounts. Doing so will result in more action against your main account.\n\n\t\t\t\t\t16. Don't exploit duplication bugs. If you discover a serverside way to duplicate items, e.g.: the duped items stay when you leave and rejoin, then please carefully follow all the instructions in our Security Exploit Bounty Program.\n\n\t\t\t\t\t17. Don't trade ingame items for gift purchases (e.g. superrank).\n\t\t\t\t\t\n\t\t\t\t\t18. Advocating for or encouraging any of the above rule breaking is not allowed.\n\t\t\t\t"]
-          })
-        },
-        privacyPolicy: {
-          title: ee("homePage:privacyPolicy"),
-          content: (0, se.jsx)(qe.Suspense, {
-            fallback: null,
-            children: (0, se.jsx)(Qe, {})
-          })
-        },
-        termsOfService: {
-          title: ee("homePage:termsOfService"),
-          content: (0, se.jsx)(qe.Suspense, {
-            fallback: null,
-            children: (0, se.jsx)(xe, {})
-          })
-        },
-        securityExploitBounties: {
-          title: ee("homePage:securityExploitBounties"),
-          content: (0, se.jsx)(Re, {})
+    class qE {
+      static _NearestPow2Floor(EE) {
+        return EE <= 1 ? 1 : 1 << Math.floor(Math.log2(EE))
+      }
+      static ConvertCubeMapTextureToSphericalPolynomial(EE) {
+        if (!EE.isCube) return null;
+        EE.hXE()?.LJ().flushFramebuffer();
+        const mE = EE.getSize().width,
+          XE = EE._sphericalPolynomialTargetSize,
+          uE = XE > 0 ? this._NearestPow2Floor(XE) : 0,
+          OE = !EE.noMipmap && !0 === EE._texture?.generateMipMaps,
+          pE = uE > 0 && uE < mE && OE,
+          lE = pE ? Math.max(0, Math.round(Math.log2(mE / uE))) : 0,
+          UE = pE ? Math.max(1, Math.floor(mE / Math.pow(2, lE))) : mE,
+          DE = EE.readPixels(0, lE, void 0, !1),
+          qE = EE.readPixels(1, lE, void 0, !1);
+        let CE, IE;
+        EE.isRenderTarget ? (CE = EE.readPixels(3, lE, void 0, !1), IE = EE.readPixels(2, lE, void 0, !1)) : (CE = EE.readPixels(2, lE, void 0, !1), IE = EE.readPixels(3, lE, void 0, !1));
+        const cE = EE.readPixels(4, lE, void 0, !1),
+          LE = EE.readPixels(5, lE, void 0, !1),
+          ME = EE.gammaSpace,
+          eE = uE > 0 && uE < mE && !pE;
+        return new Promise((EE => {
+          Promise.all([qE, DE, CE, IE, cE, LE]).then((XE => {
+            let [OE, pE, lE, DE, qE, CE] = XE, IE = UE;
+            if (eE) {
+              const EE = 4;
+              OE = this._DownsampleFace(OE, mE, uE, EE), pE = this._DownsampleFace(pE, mE, uE, EE), lE = this._DownsampleFace(lE, mE, uE, EE), DE = this._DownsampleFace(DE, mE, uE, EE), qE = this._DownsampleFace(qE, mE, uE, EE), CE = this._DownsampleFace(CE, mE, uE, EE), IE = uE
+            }
+            const cE = {
+              size: IE,
+              right: pE,
+              left: OE,
+              up: lE,
+              down: DE,
+              front: qE,
+              back: CE,
+              format: 5,
+              type: OE instanceof Float32Array ? 1 : 0,
+              gammaSpace: ME
+            };
+            EE(this.ConvertCubeMapToSphericalPolynomial(cE))
+          }))
+        }))
+      }
+      static _AreaElement(EE, mE) {
+        return Math.atan2(EE * mE, Math.sqrt(EE * EE + mE * mE + 1))
+      }
+      static _DownsampleFace(EE, mE, XE, uE) {
+        const OE = EE instanceof Float32Array ? EE : Float32Array.from(EE),
+          pE = XE * XE * uE,
+          lE = new Float32Array(pE),
+          UE = mE / XE,
+          DE = 1 / (UE * UE);
+        for (let CE = 0; CE < XE; CE++) {
+          const EE = Math.floor(CE * UE),
+            pE = Math.floor((CE + 1) * UE);
+          for (let qE = 0; qE < XE; qE++) {
+            const IE = Math.floor(qE * UE),
+              cE = Math.floor((qE + 1) * UE),
+              LE = (CE * XE + qE) * uE;
+            for (let XE = 0; XE < uE; XE++) {
+              let UE = 0;
+              for (let lE = EE; lE < pE; lE++)
+                for (let EE = IE; EE < cE; EE++) UE += OE[(lE * mE + EE) * uE + XE];
+              lE[LE + XE] = UE * DE
+            }
+          }
         }
-      };
-      return (0, se.jsxs)("div", {
-        className: "BloxdInformation",
-        children: [(0, se.jsxs)("div", {
-          className: "BloxdInformationSectionList",
-          children: [Object.keys(Le).map((Me => (0, se.jsx)(Ye.Z, {
-            active: Pe === Me,
-            onClick: () => {
-              Ne(Me)
-            },
-            children: ee(Le[Me].title)
-          }, Me))), ye.featureFlags.usePartnerLinks && (0, se.jsx)(se.Fragment, {
-            children: (0, se.jsxs)(Ye.Z, {
-              onClick: () => {
-                window.open("https://www.crazygames.com/c/io")
-              },
-              children: [(0, se.jsx)(le.b, {
-                name: "arrow-up-right-from-square"
-              }), " Crazy Games"]
-            })
-          })]
-        }), (0, se.jsx)("div", {
-          className: "BloxdInformationContentWrapper",
-          children: Le[Pe].content
-        }), (0, se.jsxs)("div", {
-          className: "BloxdInformationText",
-          children: ["SiteUsed: ", te.siteUsed, " | SubSiteUsed: ", te.subsiteUsed]
-        })]
-      })
+        if (EE instanceof Float32Array) return lE;
+        const qE = new(0, EE.constructor)(pE);
+        for (let CE = 0; CE < pE; CE++) qE[CE] = lE[CE] + .5 | 0;
+        return qE
+      }
+      static ConvertCubeMapToSphericalPolynomial(EE) {
+        let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const XE = mE > 0 ? this._NearestPow2Floor(mE) : 0;
+        if (XE > 0 && EE.size > XE) {
+          const mE = 5 === EE.format ? 4 : 3,
+            uE = ["right", "left", "up", "down", "front", "back"],
+            OE = {};
+          for (const pE of uE) OE[pE] = this._DownsampleFace(EE[pE], EE.size, XE, mE);
+          EE = {
+            ...EE,
+            ...OE,
+            size: XE
+          }
+        }
+        const uE = new pE.d;
+        let DE = 0;
+        const qE = 2 / EE.size,
+          CE = qE,
+          IE = .5 * qE,
+          cE = IE - 1;
+        for (let pE = 0; pE < 6; pE++) {
+          const mE = this._FileFaces[pE],
+            XE = EE[mE.name];
+          let LE = cE;
+          const ME = 5 === EE.format ? 4 : 3;
+          for (let pE = 0; pE < EE.size; pE++) {
+            let eE = cE;
+            for (let CE = 0; CE < EE.size; CE++) {
+              const cE = mE.worldAxisForFileX.scale(eE).add(mE.worldAxisForFileY.scale(LE)).add(mE.worldAxisForNormal);
+              cE.normalize();
+              const AE = this._AreaElement(eE - IE, LE - IE) - this._AreaElement(eE - IE, LE + IE) - this._AreaElement(eE + IE, LE - IE) + this._AreaElement(eE + IE, LE + IE);
+              let PE = XE[pE * EE.size * ME + CE * ME + 0],
+                oE = XE[pE * EE.size * ME + CE * ME + 1],
+                JE = XE[pE * EE.size * ME + CE * ME + 2];
+              isNaN(PE) && (PE = 0), isNaN(oE) && (oE = 0), isNaN(JE) && (JE = 0), 0 === EE.type && (PE /= 255, oE /= 255, JE /= 255), EE.gammaSpace && (PE = Math.pow((0, OE.c)(PE), lE.h), oE = Math.pow((0, OE.c)(oE), lE.h), JE = Math.pow((0, OE.c)(JE), lE.h));
+              const TE = this.MAX_HDRI_VALUE;
+              if (this.PRESERVE_CLAMPED_COLORS) {
+                const EE = Math.max(PE, oE, JE);
+                if (EE > TE) {
+                  const mE = TE / EE;
+                  PE *= mE, oE *= mE, JE *= mE
+                }
+              } else PE = (0, OE.c)(PE, 0, TE), oE = (0, OE.c)(oE, 0, TE), JE = (0, OE.c)(JE, 0, TE);
+              const yE = new UE.c(PE, oE, JE);
+              uE.addLight(cE, yE, AE), DE += AE, eE += qE
+            }
+            LE += CE
+          }
+        }
+        const LE = 6 * (4 * Math.PI) / 6 / DE;
+        return uE.scaleInPlace(LE), uE.convertIncidentRadianceToIrradiance(), uE.convertIrradianceToLambertianRadiance(), pE.h.FromHarmonics(uE)
+      }
     }
+    qE._FileFaces = [new DE("right", new uE.s(1, 0, 0), new uE.s(0, 0, -1), new uE.s(0, -1, 0)), new DE("left", new uE.s(-1, 0, 0), new uE.s(0, 0, 1), new uE.s(0, -1, 0)), new DE("up", new uE.s(0, 1, 0), new uE.s(1, 0, 0), new uE.s(0, 0, 1)), new DE("down", new uE.s(0, -1, 0), new uE.s(1, 0, 0), new uE.s(0, 0, -1)), new DE("front", new uE.s(0, 0, 1), new uE.s(1, 0, 0), new uE.s(0, -1, 0)), new DE("back", new uE.s(0, 0, -1), new uE.s(-1, 0, 0), new uE.s(0, -1, 0))], qE.MAX_HDRI_VALUE = 4096, qE.PRESERVE_CLAMPED_COLORS = !1
+  },
+  54415: (EE, mE, XE) => {
+    XE.d(mE, {
+      DDSTools: () => ME
+    });
+    var uE = XE(43048),
+      OE = XE(42898),
+      pE = XE(54424),
+      lE = XE(43145);
+    const UE = 131072,
+      DE = 131072;
+
+    function qE(EE) {
+      return EE.charCodeAt(0) + (EE.charCodeAt(1) << 8) + (EE.charCodeAt(2) << 16) + (EE.charCodeAt(3) << 24)
+    }
+    const CE = qE("DXT1"),
+      IE = qE("DXT3"),
+      cE = qE("DXT5"),
+      LE = qE("DX10");
+    class ME {
+      static GetDDSInfo(EE) {
+        const mE = new Int32Array(EE.buffer, EE.byteOffset, 31),
+          XE = new Int32Array(EE.buffer, EE.byteOffset, 35);
+        let uE = 1;
+        mE[2] & UE && (uE = Math.max(1, mE[7]));
+        const OE = mE[21],
+          pE = OE === LE ? XE[32] : 0;
+        let lE = 0;
+        switch (OE) {
+          case 113:
+            lE = 2;
+            break;
+          case 116:
+            lE = 1;
+            break;
+          case LE:
+            if (10 === pE) {
+              lE = 2;
+              break
+            }
+            if (2 === pE) {
+              lE = 1;
+              break
+            }
+        }
+        return {
+          width: mE[4],
+          height: mE[3],
+          mipmapCount: uE,
+          isFourCC: 4 === (4 & mE[20]),
+          isRGB: 64 === (64 & mE[20]),
+          isLuminance: (mE[20] & DE) === DE,
+          isCube: 512 === (512 & mE[28]),
+          isCompressed: OE === CE || OE === IE || OE === cE,
+          dxgiFormat: pE,
+          textureType: lE
+        }
+      }
+      static _GetHalfFloatAsFloatRGBAArrayBuffer(EE, mE, XE, uE, OE, pE) {
+        const UE = new Float32Array(uE),
+          DE = new Uint16Array(OE, XE);
+        let qE = 0;
+        for (let CE = 0; CE < mE; CE++)
+          for (let mE = 0; mE < EE; mE++) {
+            const XE = 4 * (mE + CE * EE);
+            UE[qE] = (0, lE.b)(DE[XE]), UE[qE + 1] = (0, lE.b)(DE[XE + 1]), UE[qE + 2] = (0, lE.b)(DE[XE + 2]), ME.StoreLODInAlphaChannel ? UE[qE + 3] = pE : UE[qE + 3] = (0, lE.b)(DE[XE + 3]), qE += 4
+          }
+        return UE
+      }
+      static _GetHalfFloatRGBAArrayBuffer(EE, mE, XE, uE, OE, pE) {
+        if (ME.StoreLODInAlphaChannel) {
+          const UE = new Uint16Array(uE),
+            DE = new Uint16Array(OE, XE);
+          let qE = 0;
+          for (let XE = 0; XE < mE; XE++)
+            for (let mE = 0; mE < EE; mE++) {
+              const uE = 4 * (mE + XE * EE);
+              UE[qE] = DE[uE], UE[qE + 1] = DE[uE + 1], UE[qE + 2] = DE[uE + 2], UE[qE + 3] = (0, lE.f)(pE), qE += 4
+            }
+          return UE
+        }
+        return new Uint16Array(OE, XE, uE)
+      }
+      static _GetFloatRGBAArrayBuffer(EE, mE, XE, uE, OE, pE) {
+        if (ME.StoreLODInAlphaChannel) {
+          const lE = new Float32Array(uE),
+            UE = new Float32Array(OE, XE);
+          let DE = 0;
+          for (let XE = 0; XE < mE; XE++)
+            for (let mE = 0; mE < EE; mE++) {
+              const uE = 4 * (mE + XE * EE);
+              lE[DE] = UE[uE], lE[DE + 1] = UE[uE + 1], lE[DE + 2] = UE[uE + 2], lE[DE + 3] = pE, DE += 4
+            }
+          return lE
+        }
+        return new Float32Array(OE, XE, uE)
+      }
+      static _GetFloatAsHalfFloatRGBAArrayBuffer(EE, mE, XE, uE, OE, pE) {
+        const UE = new Uint16Array(uE),
+          DE = new Float32Array(OE, XE);
+        let qE = 0;
+        for (let CE = 0; CE < mE; CE++)
+          for (let mE = 0; mE < EE; mE++) UE[qE] = (0, lE.f)(DE[qE]), UE[qE + 1] = (0, lE.f)(DE[qE + 1]), UE[qE + 2] = (0, lE.f)(DE[qE + 2]), ME.StoreLODInAlphaChannel ? UE[qE + 3] = (0, lE.f)(pE) : UE[qE + 3] = (0, lE.f)(DE[qE + 3]), qE += 4;
+        return UE
+      }
+      static _GetFloatAsUIntRGBAArrayBuffer(EE, mE, XE, OE, pE, lE) {
+        const UE = new Uint8Array(OE),
+          DE = new Float32Array(pE, XE);
+        let qE = 0;
+        for (let CE = 0; CE < mE; CE++)
+          for (let mE = 0; mE < EE; mE++) {
+            const XE = 4 * (mE + CE * EE);
+            UE[qE] = 255 * (0, uE.c)(DE[XE]), UE[qE + 1] = 255 * (0, uE.c)(DE[XE + 1]), UE[qE + 2] = 255 * (0, uE.c)(DE[XE + 2]), ME.StoreLODInAlphaChannel ? UE[qE + 3] = lE : UE[qE + 3] = 255 * (0, uE.c)(DE[XE + 3]), qE += 4
+          }
+        return UE
+      }
+      static _GetHalfFloatAsUIntRGBAArrayBuffer(EE, mE, XE, OE, pE, UE) {
+        const DE = new Uint8Array(OE),
+          qE = new Uint16Array(pE, XE);
+        let CE = 0;
+        for (let IE = 0; IE < mE; IE++)
+          for (let mE = 0; mE < EE; mE++) {
+            const XE = 4 * (mE + IE * EE);
+            DE[CE] = 255 * (0, uE.c)((0, lE.b)(qE[XE])), DE[CE + 1] = 255 * (0, uE.c)((0, lE.b)(qE[XE + 1])), DE[CE + 2] = 255 * (0, uE.c)((0, lE.b)(qE[XE + 2])), ME.StoreLODInAlphaChannel ? DE[CE + 3] = UE : DE[CE + 3] = 255 * (0, uE.c)((0, lE.b)(qE[XE + 3])), CE += 4
+          }
+        return DE
+      }
+      static _GetRGBAArrayBuffer(EE, mE, XE, uE, OE, pE, lE, UE, DE) {
+        const qE = new Uint8Array(uE),
+          CE = new Uint8Array(OE, XE);
+        let IE = 0;
+        for (let cE = 0; cE < mE; cE++)
+          for (let mE = 0; mE < EE; mE++) {
+            const XE = 4 * (mE + cE * EE);
+            qE[IE] = CE[XE + pE], qE[IE + 1] = CE[XE + lE], qE[IE + 2] = CE[XE + UE], qE[IE + 3] = CE[XE + DE], IE += 4
+          }
+        return qE
+      }
+      static _ExtractLongWordOrder(EE) {
+        return 0 === EE || 255 === EE || -16777216 === EE ? 0 : 1 + ME._ExtractLongWordOrder(EE >> 8)
+      }
+      static _GetRGBArrayBuffer(EE, mE, XE, uE, OE, pE, lE, UE) {
+        const DE = new Uint8Array(uE),
+          qE = new Uint8Array(OE, XE);
+        let CE = 0;
+        for (let IE = 0; IE < mE; IE++)
+          for (let mE = 0; mE < EE; mE++) {
+            const XE = 3 * (mE + IE * EE);
+            DE[CE] = qE[XE + pE], DE[CE + 1] = qE[XE + lE], DE[CE + 2] = qE[XE + UE], CE += 3
+          }
+        return DE
+      }
+      static _GetLuminanceArrayBuffer(EE, mE, XE, uE, OE) {
+        const pE = new Uint8Array(uE),
+          lE = new Uint8Array(OE, XE);
+        let UE = 0;
+        for (let DE = 0; DE < mE; DE++)
+          for (let mE = 0; mE < EE; mE++) {
+            const XE = mE + DE * EE;
+            pE[UE] = lE[XE], UE++
+          }
+        return pE
+      }
+      static UploadDDSLevels(EE, mE, XE, uE, lE, DE) {
+        let qE = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : -1,
+          eE = arguments.length > 7 ? arguments[7] : void 0,
+          AE = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
+          PE = null;
+        uE.sphericalPolynomial && (PE = []);
+        const oE = !!EE.getCaps().s3tc;
+        mE.generateMipMaps = lE;
+        const JE = new Int32Array(XE.buffer, XE.byteOffset, 31);
+        let TE, yE, bE, HE, hE, jE, zE, QE = 0,
+          SE = 0,
+          iE = 1;
+        if (542327876 !== JE[0]) return void OE.d.Error("Invalid magic number in DDS header");
+        if (!uE.isFourCC && !uE.isRGB && !uE.isLuminance) return void OE.d.Error("Unsupported format, must contain a FourCC, RGB or LUMINANCE code");
+        if (uE.isCompressed && !oE) return void OE.d.Error("Compressed textures are not supported on this platform.");
+        let sE = JE[22];
+        HE = JE[1] + 4;
+        let RE = !1;
+        if (uE.isFourCC) switch (TE = JE[21], TE) {
+          case CE:
+            iE = 8, SE = 33777;
+            break;
+          case IE:
+            iE = 16, SE = 33778;
+            break;
+          case cE:
+            iE = 16, SE = 33779;
+            break;
+          case 113:
+            RE = !0, sE = 64;
+            break;
+          case 116:
+            RE = !0, sE = 128;
+            break;
+          case LE: {
+            HE += 20;
+            let EE = !1;
+            switch (uE.dxgiFormat) {
+              case 10:
+                RE = !0, sE = 64, EE = !0;
+                break;
+              case 2:
+                RE = !0, sE = 128, EE = !0;
+                break;
+              case 88:
+                uE.isRGB = !0, uE.isFourCC = !1, sE = 32, EE = !0
+            }
+            if (EE) break
+          }
+          default:
+            return void OE.d.Error(["Unsupported FourCC code:", (BE = TE, String.fromCharCode(255 & BE, BE >> 8 & 255, BE >> 16 & 255, BE >> 24 & 255))])
+        }
+        var BE;
+        const fE = ME._ExtractLongWordOrder(JE[23]),
+          KE = ME._ExtractLongWordOrder(JE[24]),
+          gE = ME._ExtractLongWordOrder(JE[25]),
+          WE = ME._ExtractLongWordOrder(JE[26]);
+        RE && (SE = EE._getRGBABufferInternalSizedFormat(uE.textureType)), jE = 1, JE[2] & UE && !1 !== lE && (jE = Math.max(1, JE[7]));
+        const xE = eE || 0,
+          NE = EE.getCaps();
+        for (let OE = xE; OE < DE; OE++) {
+          for (yE = JE[4], bE = JE[3], zE = 0; zE < jE; ++zE) {
+            if (-1 === qE || qE === zE) {
+              const pE = -1 === qE ? zE : 0;
+              if (!uE.isCompressed && uE.isFourCC) {
+                mE.format = 5, QE = yE * bE * 4;
+                let uE = null;
+                if (EE._badOS || EE._badDesktopOS || !NE.textureHalfFloat && !NE.textureFloat) 128 === sE ? (uE = ME._GetFloatAsUIntRGBAArrayBuffer(yE, bE, XE.byteOffset + HE, QE, XE.buffer, pE), PE && 0 == pE && PE.push(ME._GetFloatRGBAArrayBuffer(yE, bE, XE.byteOffset + HE, QE, XE.buffer, pE))) : 64 === sE && (uE = ME._GetHalfFloatAsUIntRGBAArrayBuffer(yE, bE, XE.byteOffset + HE, QE, XE.buffer, pE), PE && 0 == pE && PE.push(ME._GetHalfFloatAsFloatRGBAArrayBuffer(yE, bE, XE.byteOffset + HE, QE, XE.buffer, pE))), mE.type = 0;
+                else {
+                  const EE = NE.textureFloat && (AE && NE.textureFloatLinearFiltering || !AE),
+                    OE = NE.textureHalfFloat && (AE && NE.textureHalfFloatLinearFiltering || !AE),
+                    lE = (128 === sE || 64 === sE && !OE) && EE ? 1 : (64 === sE || 128 === sE && !EE) && OE ? 2 : 0;
+                  let UE, DE = null;
+                  if (128 === sE) switch (lE) {
+                    case 1:
+                      UE = ME._GetFloatRGBAArrayBuffer, DE = null;
+                      break;
+                    case 2:
+                      UE = ME._GetFloatAsHalfFloatRGBAArrayBuffer, DE = ME._GetFloatRGBAArrayBuffer;
+                      break;
+                    case 0:
+                      UE = ME._GetFloatAsUIntRGBAArrayBuffer, DE = ME._GetFloatRGBAArrayBuffer
+                  } else switch (lE) {
+                    case 1:
+                      UE = ME._GetHalfFloatAsFloatRGBAArrayBuffer, DE = null;
+                      break;
+                    case 2:
+                      UE = ME._GetHalfFloatRGBAArrayBuffer, DE = ME._GetHalfFloatAsFloatRGBAArrayBuffer;
+                      break;
+                    case 0:
+                      UE = ME._GetHalfFloatAsUIntRGBAArrayBuffer, DE = ME._GetHalfFloatAsFloatRGBAArrayBuffer
+                  }
+                  mE.type = lE, uE = UE(yE, bE, XE.byteOffset + HE, QE, XE.buffer, pE), PE && 0 == pE && PE.push(DE ? DE(yE, bE, XE.byteOffset + HE, QE, XE.buffer, pE) : uE)
+                }
+                uE && EE._uploadDataToTextureDirectly(mE, uE, OE, pE)
+              } else if (uE.isRGB) mE.type = 0, 24 === sE ? (mE.format = 4, QE = yE * bE * 3, hE = ME._GetRGBArrayBuffer(yE, bE, XE.byteOffset + HE, QE, XE.buffer, fE, KE, gE), EE._uploadDataToTextureDirectly(mE, hE, OE, pE)) : (mE.format = 5, QE = yE * bE * 4, hE = ME._GetRGBAArrayBuffer(yE, bE, XE.byteOffset + HE, QE, XE.buffer, fE, KE, gE, WE), EE._uploadDataToTextureDirectly(mE, hE, OE, pE));
+              else if (uE.isLuminance) {
+                const uE = EE._getUnpackAlignement(),
+                  lE = yE;
+                QE = Math.floor((yE + uE - 1) / uE) * uE * (bE - 1) + lE, hE = ME._GetLuminanceArrayBuffer(yE, bE, XE.byteOffset + HE, QE, XE.buffer), mE.format = 1, mE.type = 0, EE._uploadDataToTextureDirectly(mE, hE, OE, pE)
+              } else QE = Math.max(4, yE) / 4 * Math.max(4, bE) / 4 * iE, hE = new Uint8Array(XE.buffer, XE.byteOffset + HE, QE), mE.type = 0, EE._uploadCompressedDataToTextureDirectly(mE, SE, yE, bE, hE, OE, pE)
+            }
+            HE += sE ? yE * bE * (sE / 8) : QE, yE *= .5, bE *= .5, yE = Math.max(1, yE), bE = Math.max(1, bE)
+          }
+          if (void 0 !== eE) break
+        }
+        PE && PE.length > 0 ? uE.sphericalPolynomial = pE.b.ConvertCubeMapToSphericalPolynomial({
+          size: JE[4],
+          right: PE[0],
+          left: PE[1],
+          up: PE[2],
+          down: PE[3],
+          front: PE[4],
+          back: PE[5],
+          format: 5,
+          type: 1,
+          gammaSpace: !1
+        }) : uE.sphericalPolynomial = void 0
+      }
+    }
+    ME.StoreLODInAlphaChannel = !1
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

@@ -1,112 +1,93 @@
-export const id = 31;
-export const ids = [31];
+export const id = 30;
+export const ids = [30];
 export const modules = {
-  38885: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => ye
+  12713: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => lE,
+      g: () => DE,
+      i: () => UE
     });
-    var Me = Ne(7038),
-      qe = Ne(7020);
-
-    function ye(ee) {
-      let {
-        children: Pe,
-        showing: Ne,
-        globallyUniqueKey: ye,
-        alwaysMountChildren: Ye = !1,
-        doGameplayStartStopOnShow: te = !0,
-        keepsMovement: le = !1
-      } = ee;
-      return (0, qe.e)(!0, Ne, ye, le), (0, Me.d)(te, Ne), Ne || Ye ? Pe : null
-    }
-  },
-  12843: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Ye,
-      g: () => le,
-      h: () => te
-    });
-    Ne(29);
-    var Me = Ne(2638),
-      qe = Ne(1906),
-      ye = Ne(1889);
-    const Ye = ee => {
-        var Pe, Ne;
-        return (0, ye.j)() && null !== (Pe = null === (Ne = (0, qe.d)()) || void 0 === Ne ? void 0 : Ne.getGlyphForNoaAction(ee)) && void 0 !== Pe ? Pe : null
+    XE(33);
+    var uE = XE(2628),
+      OE = XE(1931),
+      pE = XE(1912);
+    const lE = EE => {
+        var mE, XE;
+        return (0, pE.k)() && null !== (mE = null === (XE = (0, OE.h)()) || void 0 === XE ? void 0 : XE.getGlyphForNoaAction(EE)) && void 0 !== mE ? mE : null
       },
-      te = "controllerGlyph:",
-      le = ee => ee.startsWith(te);
-    ye.b, Me.h, Me.d
+      UE = "controllerGlyph:",
+      DE = EE => EE.startsWith(UE);
+    pE.d, uE.d, uE.b
   },
-  12690: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => ye,
-      f: () => qe
+  12529: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => pE,
+      h: () => OE
     });
-    let Me = null;
-    const qe = function(ee) {
-        const Pe = {
-          cycle: ee,
+    let uE = null;
+    const OE = function(EE) {
+        const mE = {
+          cycle: EE,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Me = Pe, () => {
-          Me === Pe && (Me = null)
+        return uE = mE, () => {
+          uE === mE && (uE = null)
         }
       },
-      ye = () => {
-        var ee;
-        return null !== (ee = Me) && void 0 !== ee && ee.canCycle() ? Me.cycle : null
+      pE = () => {
+        var EE;
+        return null !== (EE = uE) && void 0 !== EE && EE.canCycle() ? uE.cycle : null
       }
   },
-  66467: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      default: () => ON
+  65070: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      default: () => dX
     });
-    const Me = ["gingerbreadLane", "toyRow", "iceRink", "carousel", "greatTree", "cocoaCorner", "lanternWalk", "marketGate", "santasGrotto"];
-    var qe = Ne(64),
-      ye = Ne(4286),
-      Ye = Ne(1373),
-      te = Ne.n(Ye),
-      le = Ne(23),
-      se = Ne(1889),
-      Qe = Ne(37),
-      xe = Ne(1535),
-      Re = Ne(41811),
-      Le = Ne(1966),
-      me = Ne(29);
-    var he = Ne(66474),
-      ue = Ne(66483);
-    const He = 2 * Math.PI * 17;
+    const uE = ["gingerbreadLane", "toyRow", "iceRink", "carousel", "greatTree", "cocoaCorner", "lanternWalk", "marketGate", "santasGrotto"];
+    var OE = XE(86),
+      pE = XE(4274),
+      lE = XE(1392),
+      UE = XE.n(lE),
+      DE = XE(25),
+      qE = XE(1912),
+      CE = XE(51),
+      IE = XE(1530),
+      cE = XE(41738),
+      LE = XE(1979),
+      ME = XE(33);
+    var eE = XE(65073),
+      AE = XE(65075);
+    const PE = 2 * Math.PI * 17;
 
-    function Xe(ee, Pe, Ne) {
+    function oE(EE, mE, XE) {
       const {
-        santaMarketMinX: Me,
-        santaMarketMinZ: qe,
-        santaMarketSize: ye
-      } = ee;
-      return (0, ue.d)(Pe, Ne, {
-        mapMinX: Me,
-        mapMaxX: Me + ye,
-        mapMinZ: qe,
-        mapMaxZ: qe + ye
+        santaMarketMinX: uE,
+        santaMarketMinZ: OE,
+        santaMarketSize: pE
+      } = EE;
+      return (0, AE.e)(mE, XE, {
+        mapMinX: uE,
+        mapMaxX: uE + pE,
+        mapMinZ: OE,
+        mapMaxZ: OE + pE
       })
     }
 
-    function de(ee) {
-      const Pe = 100 / 3;
-      return [ee % 3 * Pe, Math.floor(ee / 3) * Pe]
+    function JE(EE) {
+      const mE = 100 / 3;
+      return [EE % 3 * mE, Math.floor(EE / 3) * mE]
     }
 
-    function Ve(ee, Pe, Ne) {
-      return function(ee, Pe, Ne, Me, qe) {
-        const ye = Ne / 3,
-          Ye = ee => Math.min(2, Math.max(0, Math.floor(ee / ye)));
-        return 3 * Ye(qe - Pe) + 2 - Ye(Me - ee)
-      }(ee.santaMarketMinX, ee.santaMarketMinZ, ee.santaMarketSize, Pe, Ne)
+    function TE(EE, mE, XE) {
+      return function(EE, mE, XE, uE, OE) {
+        const pE = XE / 3,
+          lE = EE => Math.min(2, Math.max(0, Math.floor(EE / pE)));
+        return 3 * lE(OE - mE) + 2 - lE(uE - EE)
+      }(EE.santaMarketMinX, EE.santaMarketMinZ, EE.santaMarketSize, mE, XE)
     }
-    const Fe = "secretSantaDistrictEntered",
-      Se = "data-here";
-    class Ze {
+    const yE = "secretSantaDistrictEntered",
+      bE = "data-here";
+    class HE {
       constructor() {
         this.here = -1, this.lastLeft = 0, this.lastTop = 0, this.lastAt = 0, this.drawnHere = -1, this.drawnCell = null, this.bannerAt = [], this.banner = null, this.bannerSeq = 0
       }
@@ -119,64 +100,64 @@ export const modules = {
       getBanner() {
         return this.banner && performance.now() - this.banner.at < 2200 ? this.banner : null
       }
-      update(ee, Pe, Ne, Me, qe) {
-        const ye = performance.now(),
-          Ye = 100 / ee.santaMarketSize,
-          te = 4 + .008 * Math.min(1e3, ye - this.lastAt),
-          le = Math.hypot(Pe - this.lastLeft, Ne - this.lastTop) > te * Ye;
-        this.lastLeft = Pe, this.lastTop = Ne, this.lastAt = ye;
-        const se = le ? -1 : this.here,
-          Qe = function(ee, Pe, Ne, Me, qe) {
-            if (ee >= 0) {
-              const Pe = 100 / 3,
-                [ye, Ye] = de(ee);
-              if (Ne >= ye - qe && Ne <= ye + Pe + qe && Me >= Ye - qe && Me <= Ye + Pe + qe) return ee
+      update(EE, mE, XE, uE, OE) {
+        const pE = performance.now(),
+          lE = 100 / EE.santaMarketSize,
+          UE = 4 + .008 * Math.min(1e3, pE - this.lastAt),
+          DE = Math.hypot(mE - this.lastLeft, XE - this.lastTop) > UE * lE;
+        this.lastLeft = mE, this.lastTop = XE, this.lastAt = pE;
+        const qE = DE ? -1 : this.here,
+          CE = function(EE, mE, XE, uE, OE) {
+            if (EE >= 0) {
+              const mE = 100 / 3,
+                [pE, lE] = JE(EE);
+              if (XE >= pE - OE && XE <= pE + mE + OE && uE >= lE - OE && uE <= lE + mE + OE) return EE
             }
-            return Pe
-          }(se, Me, Pe, Ne, 1.5 * Ye);
-        if (Qe !== this.here) {
-          var xe, Re, Le;
-          this.here = Qe;
-          const Pe = ee.santaMarketDistricts[Qe];
-          se >= 0 && ye - (null !== (xe = this.bannerAt[Qe]) && void 0 !== xe ? xe : -1 / 0) >= 8e3 ? (this.bannerAt[Qe] = ye, this.bannerSeq++, this.setBanner({
-            key: Pe,
+            return mE
+          }(qE, uE, mE, XE, 1.5 * lE);
+        if (CE !== this.here) {
+          var IE, cE, LE;
+          this.here = CE;
+          const mE = EE.santaMarketDistricts[CE];
+          qE >= 0 && pE - (null !== (IE = this.bannerAt[CE]) && void 0 !== IE ? IE : -1 / 0) >= 8e3 ? (this.bannerAt[CE] = pE, this.bannerSeq++, this.setBanner({
+            key: mE,
             seq: this.bannerSeq,
-            at: ye
-          })) : (null !== (Re = null === (Le = this.getBanner()) || void 0 === Le ? void 0 : Le.key) && void 0 !== Re ? Re : Pe) !== Pe && this.setBanner(null)
+            at: pE
+          })) : (null !== (cE = null === (LE = this.getBanner()) || void 0 === LE ? void 0 : LE.key) && void 0 !== cE ? cE : mE) !== mE && this.setBanner(null)
         }
-        var me, he;
-        this.here !== this.drawnHere && (null === (me = this.drawnCell) || void 0 === me || me.removeAttribute(Se), this.drawnCell = qe.querySelector(`[data-district="${this.here}"]`), null === (he = this.drawnCell) || void 0 === he || he.setAttribute(Se, ""), this.drawnHere = this.here)
+        var ME, eE;
+        this.here !== this.drawnHere && (null === (ME = this.drawnCell) || void 0 === ME || ME.removeAttribute(bE), this.drawnCell = OE.querySelector(`[data-district="${this.here}"]`), null === (eE = this.drawnCell) || void 0 === eE || eE.setAttribute(bE, ""), this.drawnHere = this.here)
       }
       dispose() {
         this.unbind(), this.reset()
       }
-      setBanner(ee) {
-        null === ee && null === this.banner || (this.banner = ee, me.l.Dx(Fe, ee))
+      setBanner(EE) {
+        null === EE && null === this.banner || (this.banner = EE, ME.n.DI(yE, EE))
       }
     }
 
-    function je(ee, Pe) {
-      if (!ee || "none" === ee.santaHintState || null === ee.santaHintTargetName) return {
+    function hE(EE, mE) {
+      if (!EE || "none" === EE.santaHintState || null === EE.santaHintTargetName) return {
         kind: "noGiftee"
       };
-      if ("lost" === ee.santaHintState) return {
+      if ("lost" === EE.santaHintState) return {
         kind: "lost"
       };
-      var Ne;
-      if (null !== ee.santaHintScarf) return {
+      var XE;
+      if (null !== EE.santaHintScarf) return {
         kind: "look",
-        scarf: ee.santaHintScarf,
-        hat: null !== (Ne = ee.santaHintHat) && void 0 !== Ne ? Ne : null
+        scarf: EE.santaHintScarf,
+        hat: null !== (XE = EE.santaHintHat) && void 0 !== XE ? XE : null
       };
-      const Me = null === Pe || void 0 === Pe ? void 0 : Pe.santaMarketDistricts[ee.santaHintDistrict];
-      return Me ? {
+      const uE = null === mE || void 0 === mE ? void 0 : mE.santaMarketDistricts[EE.santaHintDistrict];
+      return uE ? {
         kind: "district",
-        district: Me
+        district: uE
       } : {
         kind: "hunting"
       }
     }
-    const Ke = {
+    const jE = {
         blend: "person-walking",
         clues: "magnifying-glass",
         bells: "bells",
@@ -187,155 +168,155 @@ export const modules = {
         give: "gift",
         naughty: "ban"
       },
-      ze = ["blend", "clues", "bells", "tree", "coal"],
-      We = "secretSantaGiftedTipNext";
-    const ke = "secretSantaTipChanged";
-    class De {
+      zE = ["blend", "clues", "bells", "tree", "coal"],
+      QE = "secretSantaGiftedTipNext";
+    const SE = "secretSantaTipChanged";
+    class iE {
       constructor() {
-        this.shown = null, this.count = 0, this.uy = null, this.hideTimer = null
+        this.shown = null, this.count = 0, this.du = null, this.hideTimer = null
       }
-      qR(ee) {
-        this.clearTimers(), this.uy = setTimeout((() => {
-          var Pe;
-          this.uy = null;
+      RI(EE) {
+        this.clearTimers(), this.du = setTimeout((() => {
+          var mE;
+          this.du = null;
           const {
-            tip: Ne,
-            next: Me
-          } = function(ee, Pe) {
-            if ("caught" === ee || "coaled" === ee) return {
-              tip: ee,
-              next: Pe
+            tip: XE,
+            next: uE
+          } = function(EE, mE) {
+            if ("caught" === EE || "coaled" === EE) return {
+              tip: EE,
+              next: mE
             };
-            const Ne = Pe % ze.length;
+            const XE = mE % zE.length;
             return {
-              tip: ze[Ne],
-              next: Ne + 1
+              tip: zE[XE],
+              next: XE + 1
             }
-          }(ee, null !== (Pe = Qe.k.getItem(We)) && void 0 !== Pe ? Pe : 0);
-          "gifted" === ee && Qe.k.setItem(We, Me), this.showNow({
-            tip: Ne,
+          }(EE, null !== (mE = CE.f.getItem(QE)) && void 0 !== mE ? mE : 0);
+          "gifted" === EE && CE.f.setItem(QE, uE), this.showNow({
+            tip: XE,
             id: ++this.count
           })
         }), 700)
       }
-      show(ee) {
+      show(EE) {
         this.clearTimers(), this.showNow({
-          tip: ee,
+          tip: EE,
           id: ++this.count
         })
       }
-      showNaughty(ee, Pe) {
+      showNaughty(EE, mE) {
         this.clearTimers(), this.showNow({
           tip: "naughty",
           id: ++this.count,
-          clue: je(ee, Pe)
+          clue: hE(EE, mE)
         })
       }
       clear() {
         this.clearTimers(), this.set(null)
       }
-      showNow(ee) {
-        this.set(ee), this.hideTimer = setTimeout((() => {
+      showNow(EE) {
+        this.set(EE), this.hideTimer = setTimeout((() => {
           this.hideTimer = null, this.set(null)
         }), 6e3)
       }
       getShown() {
         return this.shown
       }
-      set(ee) {
-        ee !== this.shown && (this.shown = ee, me.l.Dx(ke, ee))
+      set(EE) {
+        EE !== this.shown && (this.shown = EE, ME.n.DI(SE, EE))
       }
       clearTimers() {
-        this.uy && (clearTimeout(this.uy), this.uy = null), this.hideTimer && (clearTimeout(this.hideTimer), this.hideTimer = null)
+        this.du && (clearTimeout(this.du), this.du = null), this.hideTimer && (clearTimeout(this.hideTimer), this.hideTimer = null)
       }
     }
-    class Je {
-      constructor(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this.at = ee, this.minSpanMs = Pe, this.element = null, this.animation = null
+    class sE {
+      constructor(EE) {
+        let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this.at = EE, this.minSpanMs = mE, this.element = null, this.animation = null
       }
-      bind(ee, Pe, Ne) {
-        this.element = ee, this.run(Pe, Ne)
+      bind(EE, mE, XE) {
+        this.element = EE, this.run(mE, XE)
       }
-      run(ee) {
-        var Pe;
-        let Ne = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1e4;
-        if (null === (Pe = this.animation) || void 0 === Pe || Pe.cancel(), this.animation = null, !this.element || null === ee) return;
-        const Me = Math.max(1, Ne, this.minSpanMs),
-          qe = Me - Ne,
-          ye = ee => Math.max(0, Math.min(1, ee / Me));
-        this.animation = this.element.animate([this.at(ye(Math.max(0, ee) + qe)), this.at(ye(qe))], {
-          duration: Math.max(1, ee),
+      run(EE) {
+        var mE;
+        let XE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1e4;
+        if (null === (mE = this.animation) || void 0 === mE || mE.cancel(), this.animation = null, !this.element || null === EE) return;
+        const uE = Math.max(1, XE, this.minSpanMs),
+          OE = uE - XE,
+          pE = EE => Math.max(0, Math.min(1, EE / uE));
+        this.animation = this.element.animate([this.at(pE(Math.max(0, EE) + OE)), this.at(pE(OE))], {
+          duration: Math.max(1, EE),
           fill: "forwards"
         })
       }
     }
 
-    function ve() {
-      return new Je((ee => ({
-        opacity: .5 + .5 * ee
+    function RE() {
+      return new sE((EE => ({
+        opacity: .5 + .5 * EE
       })), 5e3)
     }
-    class pe {
+    class BE {
       constructor() {
         this.state = "idle", this.lastPressAt = -1 / 0, this.predictedAt = 0, this.timedOutPressAt = null, this.cooldownUntil = 0, this.averageRoundTrip = null, this.recentRoundTrips = []
       }
-      press(ee, Pe, Ne) {
-        var Me, qe;
-        this.forgetOldRoundTrips(ee);
-        const ye = ee - this.lastPressAt;
-        if (this.lastPressAt = ee, ye < this.quietMs() || this.awaitingTimedOut(ee) || "idle" !== this.state || Ne || ee < this.cooldownUntil || null === Pe) return 0;
-        const Ye = Math.max(0, Pe.awaySpeed) * ((null !== (Me = this.averageRoundTrip) && void 0 !== Me ? Me : 300) / 1e3);
-        return Pe.distance + Ye > 5 ? 0 : (this.state = "predicted", this.predictedAt = ee, 500 + (null !== (qe = this.averageRoundTrip) && void 0 !== qe ? qe : 0))
+      press(EE, mE, XE) {
+        var uE, OE;
+        this.forgetOldRoundTrips(EE);
+        const pE = EE - this.lastPressAt;
+        if (this.lastPressAt = EE, pE < this.quietMs() || this.awaitingTimedOut(EE) || "idle" !== this.state || XE || EE < this.cooldownUntil || null === mE) return 0;
+        const lE = Math.max(0, mE.awaySpeed) * ((null !== (uE = this.averageRoundTrip) && void 0 !== uE ? uE : 300) / 1e3);
+        return mE.distance + lE > 5 ? 0 : (this.state = "predicted", this.predictedAt = EE, 500 + (null !== (OE = this.averageRoundTrip) && void 0 !== OE ? OE : 0))
       }
-      qR(ee, Pe, Ne) {
-        const Me = Pe > 0 || !Ne,
-          qe = "predicted" === this.state;
-        return Ne && (this.cooldownUntil = ee + 1e3), Me && qe ? this.learnRoundTrip(ee, ee - this.predictedAt) : Me && this.awaitingTimedOut(ee) && (this.timedOutPressAt = null), Pe > 0 ? (this.state = "confirmed", qe ? null : {
+      RI(EE, mE, XE) {
+        const uE = mE > 0 || !XE,
+          OE = "predicted" === this.state;
+        return XE && (this.cooldownUntil = EE + 1e3), uE && OE ? this.learnRoundTrip(EE, EE - this.predictedAt) : uE && this.awaitingTimedOut(EE) && (this.timedOutPressAt = null), mE > 0 ? (this.state = "confirmed", OE ? null : {
           kind: "start",
-          ms: Pe
+          ms: mE
         }) : "idle" === this.state ? null : (this.state = "idle", {
           kind: "end",
-          done: Ne
+          done: XE
         })
       }
-      expired(ee) {
-        var Pe;
-        return !("predicted" !== this.state || ee - this.predictedAt < 1200 + (null !== (Pe = this.averageRoundTrip) && void 0 !== Pe ? Pe : 0)) && (this.state = "idle", this.timedOutPressAt = this.predictedAt, this.learnRoundTrip(ee, ee - this.predictedAt), !0)
+      expired(EE) {
+        var mE;
+        return !("predicted" !== this.state || EE - this.predictedAt < 1200 + (null !== (mE = this.averageRoundTrip) && void 0 !== mE ? mE : 0)) && (this.state = "idle", this.timedOutPressAt = this.predictedAt, this.learnRoundTrip(EE, EE - this.predictedAt), !0)
       }
       stop() {
         this.state = "idle", this.cooldownUntil = 0, this.timedOutPressAt = null
       }
       quietMs() {
-        var ee;
-        const Pe = this.recentRoundTrips.reduce(((ee, Pe) => {
+        var EE;
+        const mE = this.recentRoundTrips.reduce(((EE, mE) => {
           let {
-            ms: Ne
-          } = Pe;
-          return Math.max(ee, Ne)
-        }), null !== (ee = this.averageRoundTrip) && void 0 !== ee ? ee : 0);
-        return Math.max(300, Pe > 0 ? 1.5 * Pe + 300 : 1e3)
+            ms: XE
+          } = mE;
+          return Math.max(EE, XE)
+        }), null !== (EE = this.averageRoundTrip) && void 0 !== EE ? EE : 0);
+        return Math.max(300, mE > 0 ? 1.5 * mE + 300 : 1e3)
       }
-      awaitingTimedOut(ee) {
-        return null !== this.timedOutPressAt && ee - this.timedOutPressAt >= 3500 && (this.timedOutPressAt = null), null !== this.timedOutPressAt
+      awaitingTimedOut(EE) {
+        return null !== this.timedOutPressAt && EE - this.timedOutPressAt >= 3500 && (this.timedOutPressAt = null), null !== this.timedOutPressAt
       }
-      forgetOldRoundTrips(ee) {
-        for (; this.recentRoundTrips.length > 0 && ee - this.recentRoundTrips[0].at > 3e4;) this.recentRoundTrips.shift()
+      forgetOldRoundTrips(EE) {
+        for (; this.recentRoundTrips.length > 0 && EE - this.recentRoundTrips[0].at > 3e4;) this.recentRoundTrips.shift()
       }
-      learnRoundTrip(ee, Pe) {
-        const Ne = Math.min(2e3, Math.max(0, Pe));
-        this.averageRoundTrip = null === this.averageRoundTrip ? Ne : this.averageRoundTrip + .3 * (Ne - this.averageRoundTrip), this.recentRoundTrips.push({
-          at: ee,
-          ms: Ne
+      learnRoundTrip(EE, mE) {
+        const XE = Math.min(2e3, Math.max(0, mE));
+        this.averageRoundTrip = null === this.averageRoundTrip ? XE : this.averageRoundTrip + .3 * (XE - this.averageRoundTrip), this.recentRoundTrips.push({
+          at: EE,
+          ms: XE
         })
       }
     }
-    const Ae = "secretSantaHudChanged",
-      ne = "SecretSantaHudShown",
-      Ue = "SecretSantaMatchOrFinish",
-      we = "SecretSantaNaughtyLock",
-      Ee = ["Wrapping", "Naughty", "Cancelled"],
-      Te = {
+    const fE = "secretSantaHudChanged",
+      KE = "SecretSantaHudShown",
+      gE = "SecretSantaMatchOrFinish",
+      WE = "SecretSantaNaughtyLock",
+      xE = ["Wrapping", "Naughty", "Cancelled"],
+      NE = {
         shown: !1,
         market: null,
         hint: null,
@@ -349,37 +330,37 @@ export const modules = {
         rush: !1,
         rushBannerAt: 0
       };
-    class oe {
-      constructor(ee) {
-        this.onWrapStart = ee, this.view = Te, this.endTimer = null, this.finishEndTimer = null, this.map = null, this.arrow = null, this.countdown = new Je((ee => ({
-          strokeDashoffset: 1 - ee
-        }))), this.targetGlow = ve(), this.circleFade = ve(), this.targetFreshAt = 0, this.ring = null, this.ringFill = null, this.ringAnimation = null, this.ringEndAnimation = null, this.flash = null, this.flashAnimation = null, this.wrap = new pe, this.district = new Ze, this.tips = new De, this.drawnArrow = "", this.drawnInCircle = !1, this.bindMap = ee => {
-          this.map = ee, this.drawnInCircle = !1, this.district.unbind()
-        }, this.bindArrow = ee => {
-          this.arrow = ee, this.drawnArrow = ""
-        }, this.bindCountdown = ee => {
-          this.countdown.bind(ee, this.hintMsLeft())
-        }, this.bindTargetGlow = ee => {
-          this.targetGlow.bind(ee, this.hintMsLeft(), this.targetFadeMs())
-        }, this.bindCircleFade = ee => {
-          this.circleFade.bind(ee, this.hintMsLeft(), this.targetFadeMs())
-        }, this.bindRing = ee => {
-          var Pe;
-          this.stopRing(), this.ring = ee, this.ringFill = null !== (Pe = null === ee || void 0 === ee ? void 0 : ee.querySelector(".SecretSantaRingFill")) && void 0 !== Pe ? Pe : null;
-          const Ne = this.view.naughtyEndsAt - performance.now();
-          ee && Ne > 0 && this.runRing("Naughty", Ne)
-        }, this.bindFlash = ee => {
-          var Pe;
-          null === (Pe = this.flashAnimation) || void 0 === Pe || Pe.cancel(), this.flashAnimation = null, this.flash = ee
+    class FE {
+      constructor(EE) {
+        this.onWrapStart = EE, this.view = NE, this.endTimer = null, this.finishEndTimer = null, this.map = null, this.arrow = null, this.countdown = new sE((EE => ({
+          strokeDashoffset: 1 - EE
+        }))), this.targetGlow = RE(), this.circleFade = RE(), this.targetFreshAt = 0, this.ring = null, this.ringFill = null, this.ringAnimation = null, this.ringEndAnimation = null, this.flash = null, this.flashAnimation = null, this.wrap = new BE, this.district = new HE, this.tips = new iE, this.drawnArrow = "", this.drawnInCircle = !1, this.bindMap = EE => {
+          this.map = EE, this.drawnInCircle = !1, this.district.unbind()
+        }, this.bindArrow = EE => {
+          this.arrow = EE, this.drawnArrow = ""
+        }, this.bindCountdown = EE => {
+          this.countdown.bind(EE, this.hintMsLeft())
+        }, this.bindTargetGlow = EE => {
+          this.targetGlow.bind(EE, this.hintMsLeft(), this.targetFadeMs())
+        }, this.bindCircleFade = EE => {
+          this.circleFade.bind(EE, this.hintMsLeft(), this.targetFadeMs())
+        }, this.bindRing = EE => {
+          var mE;
+          this.stopRing(), this.ring = EE, this.ringFill = null !== (mE = null === EE || void 0 === EE ? void 0 : EE.querySelector(".SecretSantaRingFill")) && void 0 !== mE ? mE : null;
+          const XE = this.view.naughtyEndsAt - performance.now();
+          EE && XE > 0 && this.runRing("Naughty", XE)
+        }, this.bindFlash = EE => {
+          var mE;
+          null === (mE = this.flashAnimation) || void 0 === mE || mE.cancel(), this.flashAnimation = null, this.flash = EE
         }
       }
       getView() {
         return this.view
       }
-      receiveMarket(ee) {
-        this.district.reset(), this.tips.clear(), this.Dx({
+      receiveMarket(EE) {
+        this.district.reset(), this.tips.clear(), this.DI({
           ...this.view,
-          market: ee,
+          market: EE,
           hint: null,
           nextHintAt: 0,
           bells: 0,
@@ -387,59 +368,59 @@ export const modules = {
           rushBannerAt: 0
         })
       }
-      receiveBells(ee) {
-        ee !== this.view.bells && this.Dx({
+      receiveBells(EE) {
+        EE !== this.view.bells && this.DI({
           ...this.view,
-          bells: ee
+          bells: EE
         })
       }
-      receiveHint(ee) {
-        const Pe = this.view.hint,
-          Ne = ge(this.view.nextHintAt, performance.now() + ee.santaHintNextInMs, 1e3),
-          Me = Ne > this.view.nextHintAt,
-          qe = !Pe || Pe.santaHintContract !== ee.santaHintContract || Pe.santaHintDistrict !== ee.santaHintDistrict || Pe.santaHintCircleX !== ee.santaHintCircleX || Pe.santaHintCircleZ !== ee.santaHintCircleZ,
-          ye = "hunting" === ee.santaHintState && (Me || qe) ? this.view.pulse + 1 : this.view.pulse;
-        ye !== this.view.pulse && (this.targetFreshAt = performance.now()), this.Dx({
+      receiveHint(EE) {
+        const mE = this.view.hint,
+          XE = wE(this.view.nextHintAt, performance.now() + EE.santaHintNextInMs, 1e3),
+          uE = XE > this.view.nextHintAt,
+          OE = !mE || mE.santaHintContract !== EE.santaHintContract || mE.santaHintDistrict !== EE.santaHintDistrict || mE.santaHintCircleX !== EE.santaHintCircleX || mE.santaHintCircleZ !== EE.santaHintCircleZ,
+          pE = "hunting" === EE.santaHintState && (uE || OE) ? this.view.pulse + 1 : this.view.pulse;
+        pE !== this.view.pulse && (this.targetFreshAt = performance.now()), this.DI({
           ...this.view,
-          hint: ee,
-          nextHintAt: Ne,
-          pulse: ye
+          hint: EE,
+          nextHintAt: XE,
+          pulse: pE
         }), this.restartCountdown()
       }
-      receiveStatus(ee) {
-        var Pe, Ne;
-        const Me = performance.now(),
-          qe = ge(this.view.endsAt, Me + ee.santaStatusMsLeft),
-          ye = ee.santaStatusNaughtyMs > 0 ? ge(this.view.naughtyEndsAt, Me + ee.santaStatusNaughtyMs) : 0,
-          Ye = 0 !== ye && 0 === this.view.naughtyEndsAt,
-          te = null !== (Pe = ee.santaStatusTreeLitInMs) && void 0 !== Pe ? Pe : null,
-          le = null === te ? 0 : ge(this.view.treeLitAt, Me + te),
-          se = !0 === ee.santaStatusRush,
-          Qe = se && 0 === this.view.rushBannerAt ? Me : this.view.rushBannerAt;
-        this.Dx({
+      receiveStatus(EE) {
+        var mE, XE;
+        const uE = performance.now(),
+          OE = wE(this.view.endsAt, uE + EE.santaStatusMsLeft),
+          pE = EE.santaStatusNaughtyMs > 0 ? wE(this.view.naughtyEndsAt, uE + EE.santaStatusNaughtyMs) : 0,
+          lE = 0 !== pE && 0 === this.view.naughtyEndsAt,
+          UE = null !== (mE = EE.santaStatusTreeLitInMs) && void 0 !== mE ? mE : null,
+          DE = null === UE ? 0 : wE(this.view.treeLitAt, uE + UE),
+          qE = !0 === EE.santaStatusRush,
+          CE = qE && 0 === this.view.rushBannerAt ? uE : this.view.rushBannerAt;
+        this.DI({
           ...this.view,
-          status: ee,
-          endsAt: qe,
-          naughtyEndsAt: ye,
-          treeLitAt: le,
-          rush: se,
-          rushBannerAt: Qe,
-          shown: ee.santaStatusMsLeft > 0
-        }), this.scheduleEnd(qe - Me), Ye ? (this.runRing("Naughty", ee.santaStatusNaughtyMs), this.tips.showNaughty(this.view.hint, this.view.market)) : 0 === ye && null !== (Ne = this.ring) && void 0 !== Ne && Ne.classList.contains("Naughty") && this.stopRing()
+          status: EE,
+          endsAt: OE,
+          naughtyEndsAt: pE,
+          treeLitAt: DE,
+          rush: qE,
+          rushBannerAt: CE,
+          shown: EE.santaStatusMsLeft > 0
+        }), this.scheduleEnd(OE - uE), lE ? (this.runRing("Naughty", EE.santaStatusNaughtyMs), this.tips.showNaughty(this.view.hint, this.view.market)) : 0 === pE && null !== (XE = this.ring) && void 0 !== XE && XE.classList.contains("Naughty") && this.stopRing()
       }
-      pressGift(ee, Pe) {
+      pressGift(EE, mE) {
         if (!this.view.shown) return;
-        const Ne = this.wrap.press(ee, Pe, this.view.naughtyEndsAt > ee);
-        Ne > 0 && this.startWrapRing(Math.max(1, Ne - (performance.now() - ee)))
+        const XE = this.wrap.press(EE, mE, this.view.naughtyEndsAt > EE);
+        XE > 0 && this.startWrapRing(Math.max(1, XE - (performance.now() - EE)))
       }
-      receiveWrap(ee, Pe) {
-        const Ne = this.wrap.qR(performance.now(), ee, Pe);
-        "start" === (null === Ne || void 0 === Ne ? void 0 : Ne.kind) ? this.startWrapRing(Ne.ms): "end" === (null === Ne || void 0 === Ne ? void 0 : Ne.kind) && this.endWrapRing(Ne.done)
+      receiveWrap(EE, mE) {
+        const XE = this.wrap.RI(performance.now(), EE, mE);
+        "start" === (null === XE || void 0 === XE ? void 0 : XE.kind) ? this.startWrapRing(XE.ms): "end" === (null === XE || void 0 === XE ? void 0 : XE.kind) && this.endWrapRing(XE.done)
       }
       snowBlink() {
-        var ee, Pe, Ne;
-        null === (ee = this.flashAnimation) || void 0 === ee || ee.cancel();
-        this.flashAnimation = null !== (Pe = null === (Ne = this.flash) || void 0 === Ne ? void 0 : Ne.animate([{
+        var EE, mE, XE;
+        null === (EE = this.flashAnimation) || void 0 === EE || EE.cancel();
+        this.flashAnimation = null !== (mE = null === (XE = this.flash) || void 0 === XE ? void 0 : XE.animate([{
           opacity: 1
         }, {
           opacity: 1,
@@ -449,41 +430,41 @@ export const modules = {
           opacity: 0
         }], {
           duration: 500
-        })) && void 0 !== Pe ? Pe : null
+        })) && void 0 !== mE ? mE : null
       }
-      frame(ee, Pe) {
+      frame(EE, mE) {
         this.wrap.expired(performance.now()) && this.endWrapRing(!1);
         const {
-          market: Ne,
-          hint: Me
+          market: XE,
+          hint: uE
         } = this.view;
-        if (!this.view.shown || !Ne || !Pe || !this.arrow || !this.map) return;
-        const [qe, ye] = Xe(Ne, Pe[0], Pe[2]), Ye = Math.min(100, Math.max(0, qe)), te = Math.min(100, Math.max(0, ye)), le = Math.min(95, Math.max(5, Ye)), se = Math.min(95, Math.max(5, te)), Qe = Math.round(180 * function(ee) {
-          return ee - he.g
-        }(ee) / Math.PI), xe = `${le.toFixed(1)}% ${se.toFixed(1)}% ${Qe}`;
-        xe !== this.drawnArrow && (this.drawnArrow = xe, this.arrow.style.left = `${le.toFixed(1)}%`, this.arrow.style.top = `${se.toFixed(1)}%`, this.arrow.style.transform = `translate(-50%, -50%) rotate(${Qe}deg)`), this.district.update(Ne, Ye, te, Ve(Ne, Pe[0], Pe[2]), this.map);
-        const Re = "hunting" === (null === Me || void 0 === Me ? void 0 : Me.santaHintState) ? Me : null,
-          Le = null !== Re && function(ee, Pe) {
-            let [Ne, , Me] = Pe;
+        if (!this.view.shown || !XE || !mE || !this.arrow || !this.map) return;
+        const [OE, pE] = oE(XE, mE[0], mE[2]), lE = Math.min(100, Math.max(0, OE)), UE = Math.min(100, Math.max(0, pE)), DE = Math.min(95, Math.max(5, lE)), qE = Math.min(95, Math.max(5, UE)), CE = Math.round(180 * function(EE) {
+          return EE - eE.f
+        }(EE) / Math.PI), IE = `${DE.toFixed(1)}% ${qE.toFixed(1)}% ${CE}`;
+        IE !== this.drawnArrow && (this.drawnArrow = IE, this.arrow.style.left = `${DE.toFixed(1)}%`, this.arrow.style.top = `${qE.toFixed(1)}%`, this.arrow.style.transform = `translate(-50%, -50%) rotate(${CE}deg)`), this.district.update(XE, lE, UE, TE(XE, mE[0], mE[2]), this.map);
+        const cE = "hunting" === (null === uE || void 0 === uE ? void 0 : uE.santaHintState) ? uE : null,
+          LE = null !== cE && function(EE, mE) {
+            let [XE, , uE] = mE;
             const {
-              santaHintCircleX: qe,
-              santaHintCircleZ: ye,
-              santaHintCircleR: Ye
-            } = ee;
-            return null !== qe && null !== ye && Ye > 0 && Math.hypot(Ne - qe, Me - ye) <= Ye
-          }(Re, Pe);
-        Le !== this.drawnInCircle && (this.drawnInCircle = Le, this.map.toggleAttribute("data-in-circle", Le))
+              santaHintCircleX: OE,
+              santaHintCircleZ: pE,
+              santaHintCircleR: lE
+            } = EE;
+            return null !== OE && null !== pE && lE > 0 && Math.hypot(XE - OE, uE - pE) <= lE
+          }(cE, mE);
+        LE !== this.drawnInCircle && (this.drawnInCircle = LE, this.map.toggleAttribute("data-in-circle", LE))
       }
       dispose() {
-        var ee;
-        null !== this.endTimer && (window.clearTimeout(this.endTimer), this.endTimer = null), this.clearFinishEnd(), document.body.classList.remove(Ue), this.countdown.bind(null, null), this.targetGlow.bind(null, null), this.circleFade.bind(null, null), this.stopRing(), null === (ee = this.flashAnimation) || void 0 === ee || ee.cancel(), this.flashAnimation = null, this.map = this.arrow = this.ring = this.flash = null, this.ringFill = null, this.district.dispose(), this.tips.clear(), document.body.classList.remove(ne, we), this.view = Te
+        var EE;
+        null !== this.endTimer && (window.clearTimeout(this.endTimer), this.endTimer = null), this.clearFinishEnd(), document.body.classList.remove(gE), this.countdown.bind(null, null), this.targetGlow.bind(null, null), this.circleFade.bind(null, null), this.stopRing(), null === (EE = this.flashAnimation) || void 0 === EE || EE.cancel(), this.flashAnimation = null, this.map = this.arrow = this.ring = this.flash = null, this.ringFill = null, this.district.dispose(), this.tips.clear(), document.body.classList.remove(KE, WE), this.view = NE
       }
-      Dx(ee) {
-        this.view = ee, document.body.classList.toggle(ne, ee.shown), document.body.classList.toggle(we, ee.shown && 0 !== ee.naughtyEndsAt), ee.shown && (this.clearFinishEnd(), document.body.classList.add(Ue)), me.l.Dx(Ae, ee, !0)
+      DI(EE) {
+        this.view = EE, document.body.classList.toggle(KE, EE.shown), document.body.classList.toggle(WE, EE.shown && 0 !== EE.naughtyEndsAt), EE.shown && (this.clearFinishEnd(), document.body.classList.add(gE)), ME.n.DI(fE, EE, !0)
       }
-      scheduleEnd(ee) {
+      scheduleEnd(EE) {
         null !== this.endTimer && window.clearTimeout(this.endTimer), this.endTimer = window.setTimeout((() => {
-          this.endTimer = null, this.wrap.stop(), this.Dx({
+          this.endTimer = null, this.wrap.stop(), this.DI({
             ...this.view,
             shown: !1,
             endsAt: 0,
@@ -492,9 +473,9 @@ export const modules = {
             bells: 0,
             rush: !1
           }), this.stopRing(), this.clearFinishEnd(), this.finishEndTimer = window.setTimeout((() => {
-            this.finishEndTimer = null, document.body.classList.remove(Ue)
+            this.finishEndTimer = null, document.body.classList.remove(gE)
           }), 13e3)
-        }), ee)
+        }), EE)
       }
       clearFinishEnd() {
         null !== this.finishEndTimer && (window.clearTimeout(this.finishEndTimer), this.finishEndTimer = null)
@@ -503,340 +484,340 @@ export const modules = {
         return this.view.nextHintAt - this.targetFreshAt
       }
       hintMsLeft() {
-        var ee;
-        return "hunting" === (null === (ee = this.view.hint) || void 0 === ee ? void 0 : ee.santaHintState) ? this.view.nextHintAt - performance.now() : null
+        var EE;
+        return "hunting" === (null === (EE = this.view.hint) || void 0 === EE ? void 0 : EE.santaHintState) ? this.view.nextHintAt - performance.now() : null
       }
       restartCountdown() {
-        const ee = this.hintMsLeft();
-        this.countdown.run(ee), this.targetGlow.run(ee, this.targetFadeMs()), this.circleFade.run(ee, this.targetFadeMs())
+        const EE = this.hintMsLeft();
+        this.countdown.run(EE), this.targetGlow.run(EE, this.targetFadeMs()), this.circleFade.run(EE, this.targetFadeMs())
       }
-      runRing(ee, Pe) {
+      runRing(EE, mE) {
         if (this.stopRing(), !this.ring || !this.ringFill) return;
-        this.ring.classList.add(ee);
-        const [Ne, Me] = "Wrapping" === ee ? [He, 0] : [0, He], qe = [{
-          strokeDashoffset: Ne
+        this.ring.classList.add(EE);
+        const [XE, uE] = "Wrapping" === EE ? [PE, 0] : [0, PE], OE = [{
+          strokeDashoffset: XE
         }, {
-          strokeDashoffset: Me
-        }], ye = this.ringFill.animate(qe, {
-          duration: Pe,
+          strokeDashoffset: uE
+        }], pE = this.ringFill.animate(OE, {
+          duration: mE,
           fill: "forwards"
         });
-        this.ringAnimation = ye, "Naughty" === ee && (ye.onfinish = () => {
-          this.ringAnimation === ye && this.stopRing()
+        this.ringAnimation = pE, "Naughty" === EE && (pE.onfinish = () => {
+          this.ringAnimation === pE && this.stopRing()
         })
       }
-      startWrapRing(ee) {
-        this.runRing("Wrapping", ee), this.onWrapStart()
+      startWrapRing(EE) {
+        this.runRing("Wrapping", EE), this.onWrapStart()
       }
-      endWrapRing(ee) {
-        const Pe = this.ring;
-        if (null === Pe || void 0 === Pe || !Pe.classList.contains("Wrapping")) return;
-        var Ne, Me;
-        ee ? null === (Ne = this.ringAnimation) || void 0 === Ne || Ne.finish() : null === (Me = this.ringAnimation) || void 0 === Me || Me.pause();
-        Pe.classList.toggle("Cancelled", !ee);
-        const qe = Pe.animate([{
+      endWrapRing(EE) {
+        const mE = this.ring;
+        if (null === mE || void 0 === mE || !mE.classList.contains("Wrapping")) return;
+        var XE, uE;
+        EE ? null === (XE = this.ringAnimation) || void 0 === XE || XE.finish() : null === (uE = this.ringAnimation) || void 0 === uE || uE.pause();
+        mE.classList.toggle("Cancelled", !EE);
+        const OE = mE.animate([{
           opacity: 1,
           scale: 1
         }, {
           opacity: 0,
-          scale: ee ? 1.6 : .8
+          scale: EE ? 1.6 : .8
         }], {
-          duration: ee ? 350 : 300,
-          easing: ee ? "ease-out" : "ease-in",
+          duration: EE ? 350 : 300,
+          easing: EE ? "ease-out" : "ease-in",
           fill: "forwards"
         });
-        this.ringEndAnimation = qe, qe.onfinish = () => {
-          this.ringEndAnimation === qe && this.stopRing()
+        this.ringEndAnimation = OE, OE.onfinish = () => {
+          this.ringEndAnimation === OE && this.stopRing()
         }
       }
       stopRing() {
-        var ee, Pe, Ne;
-        null === (ee = this.ringAnimation) || void 0 === ee || ee.cancel(), null === (Pe = this.ringEndAnimation) || void 0 === Pe || Pe.cancel(), this.ringAnimation = this.ringEndAnimation = null, null === (Ne = this.ring) || void 0 === Ne || Ne.classList.remove(...Ee)
+        var EE, mE, XE;
+        null === (EE = this.ringAnimation) || void 0 === EE || EE.cancel(), null === (mE = this.ringEndAnimation) || void 0 === mE || mE.cancel(), this.ringAnimation = this.ringEndAnimation = null, null === (XE = this.ring) || void 0 === XE || XE.classList.remove(...xE)
       }
     }
 
-    function ge(ee, Pe) {
-      return 0 === ee || Pe - ee > (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 5e3) ? Pe : Math.min(ee, Pe)
+    function wE(EE, mE) {
+      return 0 === EE || mE - EE > (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 5e3) ? mE : Math.min(EE, mE)
     }
-    var Ge = Ne(1411);
-    const re = "secretSantaControlsShown",
-      Be = (0, qe.memo)((function(ee) {
+    var GE = XE(1412);
+    const vE = "secretSantaControlsShown",
+      nE = (0, OE.memo)((function(EE) {
         let {
-          controller: Pe
-        } = ee;
+          controller: mE
+        } = EE;
         const {
-          isTouchScreen: Ne
-        } = (0, le.m)(["isTouchScreen"]), Me = (0, se.v)(), {
-          t: ye
-        } = (0, xe.D)(), Ye = (0, Le.k)(Ae, Pe.getView()).shown, me = (0, Re.l)(), [he] = (0, qe.useState)((() => {
-          var ee;
-          return null !== (ee = Qe.k.getItem(re)) && void 0 !== ee ? ee : 0
-        })), [ue, He] = (0, qe.useState)(he >= 2), [Xe, de] = (0, qe.useState)(!1), Ve = (0, qe.useRef)(!1), Fe = Ne && !Me, Se = !ue && Xe && Ye && !Fe;
-        return (0, qe.useEffect)((() => {
-          if (!Ye || Xe || ue) return;
-          const ee = setTimeout((() => {
-            de(!0)
+          isTouchScreen: XE
+        } = (0, DE.m)(["isTouchScreen"]), uE = (0, qE.w)(), {
+          t: pE
+        } = (0, IE.F)(), lE = (0, LE.f)(fE, mE.getView()).shown, ME = (0, cE.j)(), [eE] = (0, OE.useState)((() => {
+          var EE;
+          return null !== (EE = CE.f.getItem(vE)) && void 0 !== EE ? EE : 0
+        })), [AE, PE] = (0, OE.useState)(eE >= 2), [oE, JE] = (0, OE.useState)(!1), TE = (0, OE.useRef)(!1), yE = XE && !uE, bE = !AE && oE && lE && !yE;
+        return (0, OE.useEffect)((() => {
+          if (!lE || oE || AE) return;
+          const EE = setTimeout((() => {
+            JE(!0)
           }), 16500);
           return () => {
-            clearTimeout(ee)
+            clearTimeout(EE)
           }
-        }), [Ye, Xe, ue]), (0, qe.useEffect)((() => {
-          !Se || me || Ve.current || (Ve.current = !0, Qe.k.setItem(re, he + 1))
-        }), [Se, me, he]), (0, qe.useEffect)((() => {
-          !ue && Xe && Ye && Fe && (Pe.tips.show("give"), Qe.k.setItem(re, he + 1), He(!0))
-        }), [ue, Xe, Ye, Fe, Pe, he]), (0, Re.p)(Se ? "secretSanta" : null, me, (() => {
-          He(!0)
-        })), Se ? (0, Ge.jsxs)("div", {
-          className: te()("ControlsTutorialDiv", {
-            Covered: me
+        }), [lE, oE, AE]), (0, OE.useEffect)((() => {
+          !bE || ME || TE.current || (TE.current = !0, CE.f.setItem(vE, eE + 1))
+        }), [bE, ME, eE]), (0, OE.useEffect)((() => {
+          !AE && oE && lE && yE && (mE.tips.show("give"), CE.f.setItem(vE, eE + 1), PE(!0))
+        }), [AE, oE, lE, yE, mE, eE]), (0, cE.n)(bE ? "secretSanta" : null, ME, (() => {
+          PE(!0)
+        })), bE ? (0, GE.jsxs)("div", {
+          className: UE()("ControlsTutorialDiv", {
+            Covered: ME
           }),
-          children: [(0, Ge.jsx)(Re.i, {}), (0, Ge.jsx)(Re.b, {
+          children: [(0, GE.jsx)(cE.f, {}), (0, GE.jsx)(cE.d, {
             header: "Jump",
             noaAction: "jump"
-          }), (0, Ge.jsx)(Re.b, {
-            header: ye("secretSantaHud:givePresent"),
+          }), (0, GE.jsx)(cE.d, {
+            header: pE("secretSantaHud:givePresent"),
             noaAction: "alt-fire"
-          }), Me && (0, Ge.jsx)(Re.b, {
-            header: ye("controller:tutorialPause"),
+          }), uE && (0, GE.jsx)(cE.d, {
+            header: pE("controller:tutorialPause"),
             noaAction: "OpenSettings"
           })]
         }) : null
       }));
-    var Ce = Ne(80),
-      fe = Ne(1874),
-      Ie = Ne(41970),
-      ie = Ne(6426);
+    var VE = XE(105),
+      YE = XE(1897),
+      kE = XE(41920),
+      rE = XE(6448);
 
-    function Oe() {
+    function ZE() {
       return document.querySelector(".TouchComponentsButtons")
     }
-    const ce = (0, qe.memo)((function(ee) {
+    const dE = (0, OE.memo)((function(EE) {
       let {
-        controller: Pe,
-        aim: Ne
-      } = ee;
-      const Me = (0, Le.k)(Ae, Pe.getView()).shown,
+        controller: mE,
+        aim: XE
+      } = EE;
+      const uE = (0, LE.f)(fE, mE.getView()).shown,
         {
-          clientEscMenuOptions: ye
-        } = (0, le.m)(["clientEscMenuOptions"]),
-        Ye = ye.touchActionButtons ? Ie.c.Context : Ie.c.Primary,
-        [te, se] = (0, qe.useState)(Oe);
-      return (0, Le.i)(ie.e, (() => {
-        se(Oe())
-      })), Me && null !== te && void 0 !== te && te.isConnected ? (0, Ce.createPortal)((0, Ge.jsx)(ae, {
-        aim: Ne,
-        slot: Ye
-      }, Ye), te) : null
+          clientEscMenuOptions: pE
+        } = (0, DE.m)(["clientEscMenuOptions"]),
+        lE = pE.touchActionButtons ? kE.e.Context : kE.e.Primary,
+        [UE, qE] = (0, OE.useState)(ZE);
+      return (0, LE.c)(rE.e, (() => {
+        qE(ZE())
+      })), uE && null !== UE && void 0 !== UE && UE.isConnected ? (0, VE.createPortal)((0, GE.jsx)(aE, {
+        aim: XE,
+        slot: lE
+      }, lE), UE) : null
     }));
 
-    function ae(ee) {
+    function aE(EE) {
       let {
-        aim: Pe,
-        slot: Ne
-      } = ee;
+        aim: mE,
+        slot: XE
+      } = EE;
       const {
-        t: Me
-      } = (0, xe.D)();
-      return (0, Ge.jsx)(Ie.b, {
-        ref: Pe.bindKey,
-        slot: Ne,
+        t: uE
+      } = (0, IE.F)();
+      return (0, GE.jsx)(kE.c, {
+        ref: mE.bindKey,
+        slot: XE,
         className: "SecretSantaGiveKey",
-        label: Me("secretSantaHud:giveKey"),
-        ...(0, Ie.h)((ee => {
-          ee && Pe.press()
+        label: uE("secretSantaHud:giveKey"),
+        ...(0, kE.j)((EE => {
+          EE && mE.press()
         })),
-        children: (0, Ge.jsx)(fe.b, {
+        children: (0, GE.jsx)(YE.d, {
           name: "gift"
         })
       })
     }
-    var be = Ne(923);
+    var tE = XE(939);
 
-    function eP(ee, Pe, Ne) {
-      const Me = Ne[0] - ee[0],
-        qe = Ne[2] - ee[2],
-        ye = Math.hypot(Pe[0], Pe[2]);
-      let Ye = ee[1];
-      const te = ye > 0 ? (Me * Pe[0] + qe * Pe[2]) / ye : 0;
-      te > 0 && (Ye += Pe[1] / ye * te), Ye = Math.max(Ne[1], Math.min(Ne[1] + 1.8, Ye));
-      const le = [Me, Ye - ee[1], qe],
-        se = Math.hypot(le[0], le[1], le[2]),
-        Qe = Math.hypot(Pe[0], Pe[1], Pe[2]);
-      if (0 === se || 0 === Qe) return 0;
-      const xe = (le[0] * Pe[0] + le[1] * Pe[1] + le[2] * Pe[2]) / (se * Qe);
-      return 180 * Math.acos(Math.max(-1, Math.min(1, xe))) / Math.PI
+    function Em(EE, mE, XE) {
+      const uE = XE[0] - EE[0],
+        OE = XE[2] - EE[2],
+        pE = Math.hypot(mE[0], mE[2]);
+      let lE = EE[1];
+      const UE = pE > 0 ? (uE * mE[0] + OE * mE[2]) / pE : 0;
+      UE > 0 && (lE += mE[1] / pE * UE), lE = Math.max(XE[1], Math.min(XE[1] + 1.8, lE));
+      const DE = [uE, lE - EE[1], OE],
+        qE = Math.hypot(DE[0], DE[1], DE[2]),
+        CE = Math.hypot(mE[0], mE[1], mE[2]);
+      if (0 === qE || 0 === CE) return 0;
+      const IE = (DE[0] * mE[0] + DE[1] * mE[1] + DE[2] * mE[2]) / (qE * CE);
+      return 180 * Math.acos(Math.max(-1, Math.min(1, IE))) / Math.PI
     }
-    const PP = [1, .82, .3],
-      NP = be.d.jL * be.d.playerEyeToHeightRatio;
-    class MP {
-      constructor(ee, Pe) {
-        this.api = ee, this.give = Pe, this.key = null, this.picked = null, this.ring = 0, this.lastSentAt = -1 / 0, this.shown = !1, this.shownCheckedAt = -1 / 0, this.candidates = [], this.feet = [], this.drawn = [0, 0, 0], this.eye = [0, 0, 0], this.anchor = [0, 0, 0], this.ringScale = [1, 1, 1], this.bindKey = ee => {
-          this.key = ee, this.shownCheckedAt = -1 / 0, ee || (this.setShown(!1), this.setPicked(null))
+    const mm = [1, .82, .3],
+      Xm = tE.f.QL * tE.f.playerEyeToHeightRatio;
+    class um {
+      constructor(EE, mE) {
+        this.api = EE, this.give = mE, this.key = null, this.picked = null, this.ring = 0, this.lastSentAt = -1 / 0, this.shown = !1, this.shownCheckedAt = -1 / 0, this.candidates = [], this.feet = [], this.drawn = [0, 0, 0], this.eye = [0, 0, 0], this.anchor = [0, 0, 0], this.ringScale = [1, 1, 1], this.bindKey = EE => {
+          this.key = EE, this.shownCheckedAt = -1 / 0, EE || (this.setShown(!1), this.setPicked(null))
         }
       }
-      frame(ee, Pe, Ne) {
+      frame(EE, mE, XE) {
         this.refreshShown();
-        const Me = this.shown && Pe && !Ne ? this.JL(ee, Pe) : null;
-        this.setPicked(Me), null !== Me && this.drawRing(Me)
+        const uE = this.shown && mE && !XE ? this.gL(EE, mE) : null;
+        this.setPicked(uE), null !== uE && this.drawRing(uE)
       }
       press() {
-        const ee = performance.now();
-        null === this.picked || ee - this.lastSentAt < 300 || (this.lastSentAt = ee, this.give(this.picked))
+        const EE = performance.now();
+        null === this.picked || EE - this.lastSentAt < 300 || (this.lastSentAt = EE, this.give(this.picked))
       }
       dispose() {
         this.setShown(!1), this.setPicked(null), 0 !== this.ring && (this.api.disposeGameMesh(this.ring), this.ring = 0), this.key = null
       }
       refreshShown() {
-        const ee = performance.now();
-        if (ee - this.shownCheckedAt >= 250) {
-          this.shownCheckedAt = ee;
-          const Pe = this.key;
-          this.setShown(null !== Pe && null !== Pe.offsetParent && "visible" === getComputedStyle(Pe).visibility)
+        const EE = performance.now();
+        if (EE - this.shownCheckedAt >= 250) {
+          this.shownCheckedAt = EE;
+          const mE = this.key;
+          this.setShown(null !== mE && null !== mE.offsetParent && "visible" === getComputedStyle(mE).visibility)
         }
       }
-      setShown(ee) {
-        ee !== this.shown && (this.shown = ee, document.body.classList.toggle("SecretSantaGiveKeyOn", ee))
+      setShown(EE) {
+        EE !== this.shown && (this.shown = EE, document.body.classList.toggle("SecretSantaGiveKeyOn", EE))
       }
-      JL(ee, Pe) {
+      gL(EE, mE) {
         const {
-          api: Ne,
-          drawn: Me,
-          eye: qe
+          api: XE,
+          drawn: uE,
+          eye: OE
         } = this;
-        return qe[0] = Pe[0], qe[1] = Pe[1] + NP, qe[2] = Pe[2], this.candidates.length = 0, Ne.forEachEntity((ye => {
-            if (Ne.isLocalPlayer(ye) || !Ne.isEntityInteractable(ye) || !Ne.isEntityDrawn(ye) || !Ne.readDrawnPosition(ye, Me)) return;
-            const Ye = Math.hypot(Me[0] - Pe[0], Me[1] - Pe[1], Me[2] - Pe[2]);
-            if (Ye > 5 || eP(qe, ee.cameraDirection, Me) > 90) return;
-            const te = this.feet[this.candidates.length] ??= [0, 0, 0];
-            te[0] = Me[0], te[1] = Me[1], te[2] = Me[2], this.candidates.push({
-              id: ye,
-              feet: te,
-              distance: Ye
+        return OE[0] = mE[0], OE[1] = mE[1] + Xm, OE[2] = mE[2], this.candidates.length = 0, XE.forEachEntity((pE => {
+            if (XE.isLocalPlayer(pE) || !XE.isEntityInteractable(pE) || !XE.isEntityDrawn(pE) || !XE.readDrawnPosition(pE, uE)) return;
+            const lE = Math.hypot(uE[0] - mE[0], uE[1] - mE[1], uE[2] - mE[2]);
+            if (lE > 5 || Em(OE, EE.cameraDirection, uE) > 90) return;
+            const UE = this.feet[this.candidates.length] ??= [0, 0, 0];
+            UE[0] = uE[0], UE[1] = uE[1], UE[2] = uE[2], this.candidates.push({
+              id: pE,
+              feet: UE,
+              distance: lE
             })
           })),
-          function(ee, Pe, Ne, Me) {
-            var qe, ye;
-            let Ye = null,
-              te = 1 / 0;
-            for (const le of Ne) {
-              const Ne = eP(ee, Pe, le.feet);
-              Ne > 20 || (Ne < te || Ne === te && null !== Ye && le.distance < Ye.distance) && Me(le) && (Ye = le, te = Ne)
+          function(EE, mE, XE, uE) {
+            var OE, pE;
+            let lE = null,
+              UE = 1 / 0;
+            for (const DE of XE) {
+              const XE = Em(EE, mE, DE.feet);
+              XE > 20 || (XE < UE || XE === UE && null !== lE && DE.distance < lE.distance) && uE(DE) && (lE = DE, UE = XE)
             }
-            return null !== (qe = null === (ye = Ye) || void 0 === ye ? void 0 : ye.id) && void 0 !== qe ? qe : null
-          }(ee.cameraPosition, ee.cameraDirection, this.candidates, (ee => this.canSee(qe, ee.feet)))
+            return null !== (OE = null === (pE = lE) || void 0 === pE ? void 0 : pE.id) && void 0 !== OE ? OE : null
+          }(EE.cameraPosition, EE.cameraDirection, this.candidates, (EE => this.canSee(OE, EE.feet)))
       }
-      canSee(ee, Pe) {
+      canSee(EE, mE) {
         const {
-          api: Ne
-        } = this, Me = Pe[0] - ee[0], qe = Pe[1] + 1.2 - ee[1], ye = Pe[2] - ee[2], Ye = Math.ceil(Math.hypot(Me, qe, ye) / .25);
-        for (let te = 1; te < Ye; te++) {
-          const Pe = te / Ye;
-          if (Ne.isSolidToPlayerBlockId(Ne.getBlockId(Math.floor(ee[0] + Me * Pe), Math.floor(ee[1] + qe * Pe), Math.floor(ee[2] + ye * Pe)))) return !1
+          api: XE
+        } = this, uE = mE[0] - EE[0], OE = mE[1] + 1.2 - EE[1], pE = mE[2] - EE[2], lE = Math.ceil(Math.hypot(uE, OE, pE) / .25);
+        for (let UE = 1; UE < lE; UE++) {
+          const mE = UE / lE;
+          if (XE.isSolidToPlayerBlockId(XE.getBlockId(Math.floor(EE[0] + uE * mE), Math.floor(EE[1] + OE * mE), Math.floor(EE[2] + pE * mE)))) return !1
         }
         return !0
       }
-      setPicked(ee) {
-        var Pe, Ne;
-        ee !== this.picked && (this.picked = ee, null === (Pe = this.key) || void 0 === Pe || null === (Ne = Pe.firstElementChild) || void 0 === Ne || Ne.classList.toggle("Lit", null !== ee), null === ee && 0 !== this.ring && this.api.setGameMesh(this.ring, {
+      setPicked(EE) {
+        var mE, XE;
+        EE !== this.picked && (this.picked = EE, null === (mE = this.key) || void 0 === mE || null === (XE = mE.firstElementChild) || void 0 === XE || XE.classList.toggle("Lit", null !== EE), null === EE && 0 !== this.ring && this.api.setGameMesh(this.ring, {
           visible: !1
         }))
       }
-      drawRing(ee) {
+      drawRing(EE) {
         const {
-          anchor: Pe
+          anchor: mE
         } = this;
-        if (!this.api.readDrawnPosition(ee, Pe)) return;
-        Pe[1] += .06, 0 === this.ring && (this.ring = this.api.createGameMesh(function() {
-          const ee = [],
-            Pe = [];
-          for (let Ne = 0; Ne < 40; Ne++) {
-            const Me = Ne / 40 * Math.PI * 2,
-              [qe, ye] = [Math.cos(Me), Math.sin(Me)];
-            ee.push(.48 * qe, 0, .48 * ye, .66 * qe, 0, .66 * ye);
-            const [Ye, te] = [2 * Ne, 2 * Ne + 1], [le, se] = [(Ne + 1) % 40 * 2, (Ne + 1) % 40 * 2 + 1];
-            Pe.push(Ye, te, se, Ye, se, le, Ye, se, te, Ye, le, se)
+        if (!this.api.readDrawnPosition(EE, mE)) return;
+        mE[1] += .06, 0 === this.ring && (this.ring = this.api.createGameMesh(function() {
+          const EE = [],
+            mE = [];
+          for (let XE = 0; XE < 40; XE++) {
+            const uE = XE / 40 * Math.PI * 2,
+              [OE, pE] = [Math.cos(uE), Math.sin(uE)];
+            EE.push(.48 * OE, 0, .48 * pE, .66 * OE, 0, .66 * pE);
+            const [lE, UE] = [2 * XE, 2 * XE + 1], [DE, qE] = [(XE + 1) % 40 * 2, (XE + 1) % 40 * 2 + 1];
+            mE.push(lE, UE, qE, lE, qE, DE, lE, qE, UE, lE, DE, qE)
           }
           return {
-            positions: ee,
-            indices: Pe
+            positions: EE,
+            indices: mE
           }
         }(), {
-          rgb: PP,
+          rgb: mm,
           alpha: .9
-        }, Pe));
-        const Ne = 1 + .08 * Math.sin(performance.now() / 900 * Math.PI * 2);
-        this.ringScale[0] = Ne, this.ringScale[2] = Ne, this.api.setGameMesh(this.ring, {
-          anchor: Pe,
+        }, mE));
+        const XE = 1 + .08 * Math.sin(performance.now() / 900 * Math.PI * 2);
+        this.ringScale[0] = XE, this.ringScale[2] = XE, this.api.setGameMesh(this.ring, {
+          anchor: mE,
           visible: !0,
           scale: this.ringScale
         })
       }
     }
-    var qP = Ne(41984),
-      yP = Ne(42034),
-      YP = Ne(1449),
-      tP = Ne(1623),
-      lP = Ne(42015);
-    const sP = (0, qe.memo)((function(ee) {
+    var Om = XE(41932),
+      pm = XE(12805),
+      lm = XE(1433),
+      Um = XE(1607),
+      Dm = XE(41962);
+    const qm = (0, OE.memo)((function(EE) {
       let {
-        controller: Pe,
-        naughtyEndsAt: Ne
-      } = ee;
-      return (0, Ge.jsxs)("div", {
-        ref: Pe.bindRing,
+        controller: mE,
+        naughtyEndsAt: XE
+      } = EE;
+      return (0, GE.jsxs)("div", {
+        ref: mE.bindRing,
         className: "SecretSantaRing",
-        children: [(0, Ge.jsxs)("svg", {
+        children: [(0, GE.jsxs)("svg", {
           viewBox: "0 0 40 40",
           "aria-hidden": "true",
-          children: [(0, Ge.jsx)("circle", {
+          children: [(0, GE.jsx)("circle", {
             className: "SecretSantaRingTrack",
             cx: "20",
             cy: "20",
             r: 17
-          }), (0, Ge.jsx)("circle", {
+          }), (0, GE.jsx)("circle", {
             className: "SecretSantaRingFill",
             cx: "20",
             cy: "20",
             r: 17,
             style: {
-              strokeDasharray: He,
-              strokeDashoffset: He
+              strokeDasharray: PE,
+              strokeDashoffset: PE
             }
           })]
-        }), Ne > 0 && (0, Ge.jsx)(QP, {
-          endsAt: Ne
+        }), XE > 0 && (0, GE.jsx)(Cm, {
+          endsAt: XE
         })]
       })
     }));
 
-    function QP(ee) {
+    function Cm(EE) {
       let {
-        endsAt: Pe
-      } = ee;
+        endsAt: mE
+      } = EE;
       const {
-        t: Ne
-      } = (0, xe.D)(), Me = (0, lP.j)(Pe);
-      return Me <= 0 ? null : (0, Ge.jsxs)(tP.e, {
+        t: XE
+      } = (0, IE.F)(), uE = (0, Dm.f)(mE);
+      return uE <= 0 ? null : (0, GE.jsxs)(Um.e, {
         level: 3,
         surface: "hud",
         className: "SecretSantaNaughty SmallTextBold",
-        children: [(0, Ge.jsxs)("span", {
+        children: [(0, GE.jsxs)("span", {
           className: "SecretSantaNaughtyTitle",
-          children: [(0, Ge.jsx)(fe.b, {
+          children: [(0, GE.jsx)(YE.d, {
             name: "ban",
             "aria-hidden": "true"
-          }), " ", Ne("secretSantaHud:naughty")]
-        }), (0, Ge.jsx)("span", {
-          children: Ne("secretSantaHud:naughtyWait", {
-            seconds: Me
+          }), " ", XE("secretSantaHud:naughty")]
+        }), (0, GE.jsx)("span", {
+          children: XE("secretSantaHud:naughtyWait", {
+            seconds: uE
           })
         })]
       })
     }
-    const xP = "user-magnifying-glass",
-      RP = "eyes",
-      LP = "tree-christmas",
-      mP = {
+    const Im = "user-magnifying-glass",
+      cm = "eyes",
+      Lm = "tree-christmas",
+      Mm = {
         gingerbreadLane: "gingerbread-man",
         toyRow: "teddy-bear",
         iceRink: "ice-skate",
@@ -848,288 +829,288 @@ export const modules = {
         santasGrotto: "hat-santa"
       };
 
-    function hP(ee) {
-      return ee && mP[ee] || "snowflake"
+    function em(EE) {
+      return EE && Mm[EE] || "snowflake"
     }
-    const uP = "SecretSantaDistrictBanner",
-      HP = {
+    const Am = "SecretSantaDistrictBanner",
+      Pm = {
         animationDuration: "2200ms"
       },
-      XP = (0, qe.memo)((function(ee) {
+      om = (0, OE.memo)((function(EE) {
         let {
-          controller: Pe
-        } = ee;
+          controller: mE
+        } = EE;
         const {
-          t: Ne
-        } = (0, xe.D)(), Me = (0, Le.k)(Fe, Pe.district.getBanner()), [ye, Ye] = (0, qe.useState)(null), le = function(ee) {
-          const [Pe, Ne] = (0, qe.useState)(-1);
-          return (0, qe.useEffect)((() => {
-            if (!ee) return;
+          t: XE
+        } = (0, IE.F)(), uE = (0, LE.f)(yE, mE.district.getBanner()), [pE, lE] = (0, OE.useState)(null), DE = function(EE) {
+          const [mE, XE] = (0, OE.useState)(-1);
+          return (0, OE.useEffect)((() => {
+            if (!EE) return;
             const {
-              seq: Pe,
-              element: Me
-            } = ee, qe = () => {
-              const ee = null === Me.nextElementSibling;
-              return ee && Ne(Pe), ee
+              seq: mE,
+              element: uE
+            } = EE, OE = () => {
+              const EE = null === uE.nextElementSibling;
+              return EE && XE(mE), EE
             };
-            if (qe() || !Me.parentElement) return;
-            const ye = new MutationObserver((() => {
-              qe() && ye.disconnect()
+            if (OE() || !uE.parentElement) return;
+            const pE = new MutationObserver((() => {
+              OE() && pE.disconnect()
             }));
-            return ye.observe(Me.parentElement, {
+            return pE.observe(uE.parentElement, {
               childList: !0
             }), () => {
-              ye.disconnect()
+              pE.disconnect()
             }
-          }), [ee]), Pe
-        }(ye);
-        return Me && Me.seq !== le ? (0, Ge.jsxs)(tP.e, {
+          }), [EE]), mE
+        }(pE);
+        return uE && uE.seq !== DE ? (0, GE.jsxs)(Um.e, {
           level: 3,
           surface: "hud",
-          className: te()(uP, `District-${Me.key}`),
-          style: HP,
-          onAnimationEnd: ee => {
-            ee.target === ee.currentTarget && Ye({
-              seq: Me.seq,
-              element: ee.currentTarget
+          className: UE()(Am, `District-${uE.key}`),
+          style: Pm,
+          onAnimationEnd: EE => {
+            EE.target === EE.currentTarget && lE({
+              seq: uE.seq,
+              element: EE.currentTarget
             })
           },
-          children: [(0, Ge.jsx)(tP.e, {
+          children: [(0, GE.jsx)(Um.e, {
             as: "span",
             level: 2,
             className: "SecretSantaDistrictBannerIcon",
-            children: (0, Ge.jsx)(fe.b, {
-              name: hP(Me.key)
+            children: (0, GE.jsx)(YE.d, {
+              name: em(uE.key)
             })
-          }), Ne(`secretSantaHud:district_${Me.key}`)]
-        }, Me.seq) : null
+          }), XE(`secretSantaHud:district_${uE.key}`)]
+        }, uE.seq) : null
       }));
-    var dP = Ne(2705),
-      VP = Ne(1600);
-    const FP = "\x01",
-      SP = "\x02";
+    var Jm = XE(2682),
+      Tm = XE(1593);
+    const ym = "\x01",
+      bm = "\x02";
 
-    function ZP(ee) {
+    function Hm(EE) {
       let {
-        scarf: Pe,
-        className: Ne
-      } = ee;
+        scarf: mE,
+        className: XE
+      } = EE;
       const {
-        t: Me
-      } = (0, xe.D)();
-      return (0, Ge.jsxs)("span", {
-        className: te()("SecretSantaScarf", `Scarf-${Pe}`, Ne),
-        children: [(0, Ge.jsx)("span", {
+        t: uE
+      } = (0, IE.F)();
+      return (0, GE.jsxs)("span", {
+        className: UE()("SecretSantaScarf", `Scarf-${mE}`, XE),
+        children: [(0, GE.jsx)("span", {
           className: "SecretSantaScarfSwatch"
-        }), Me(`secretSantaHud:scarfName_${Pe}`)]
+        }), uE(`secretSantaHud:scarfName_${mE}`)]
       })
     }
-    const jP = {
+    const hm = {
       santa: "data:image/png;base64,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",
       elf: "data:image/png;base64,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",
       bobble: "data:image/png;base64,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",
       antlers: "data:image/png;base64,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"
     };
 
-    function KP(ee) {
+    function jm(EE) {
       let {
-        hat: Pe,
-        className: Ne
-      } = ee;
+        hat: mE,
+        className: XE
+      } = EE;
       const {
-        t: Me
-      } = (0, xe.D)();
-      return (0, Ge.jsxs)("span", {
-        className: te()("SecretSantaHat", `Hat-${Pe}`, Ne),
-        children: [(0, Ge.jsx)("img", {
+        t: uE
+      } = (0, IE.F)();
+      return (0, GE.jsxs)("span", {
+        className: UE()("SecretSantaHat", `Hat-${mE}`, XE),
+        children: [(0, GE.jsx)("img", {
           className: "SecretSantaHatIcon",
-          src: jP[Pe],
+          src: hm[mE],
           alt: "",
           draggable: !1
-        }), Me(`secretSantaHud:hatName_${Pe}`)]
+        }), uE(`secretSantaHud:hatName_${mE}`)]
       })
     }
 
-    function zP(ee) {
+    function zm(EE) {
       let {
-        district: Pe,
-        className: Ne
-      } = ee;
+        district: mE,
+        className: XE
+      } = EE;
       const {
-        t: Me
-      } = (0, xe.D)();
-      return (0, Ge.jsxs)("span", {
-        className: te()("SecretSantaDistrictName", void 0 !== Pe && `District-${Pe}`, Ne),
-        children: [(0, Ge.jsx)(fe.b, {
-          name: hP(Pe)
-        }), " ", void 0 !== Pe ? Me(`secretSantaHud:district_${Pe}`) : "?"]
+        t: uE
+      } = (0, IE.F)();
+      return (0, GE.jsxs)("span", {
+        className: UE()("SecretSantaDistrictName", void 0 !== mE && `District-${mE}`, XE),
+        children: [(0, GE.jsx)(YE.d, {
+          name: em(mE)
+        }), " ", void 0 !== mE ? uE(`secretSantaHud:district_${mE}`) : "?"]
       })
     }
 
-    function WP(ee) {
+    function Qm(EE) {
       let {
-        scarf: Pe,
-        hat: Ne
-      } = ee;
+        scarf: mE,
+        hat: XE
+      } = EE;
       const {
-        t: Me
-      } = (0, xe.D)();
-      return (0, Ge.jsx)(Ge.Fragment, {
-        children: kP(Me("secretSantaHud:lookName", {
-          scarf: FP,
-          hat: SP
-        }), (0, Ge.jsx)(ZP, {
-          scarf: Pe
-        }), (0, Ge.jsx)(KP, {
-          hat: Ne
+        t: uE
+      } = (0, IE.F)();
+      return (0, GE.jsx)(GE.Fragment, {
+        children: Sm(uE("secretSantaHud:lookName", {
+          scarf: ym,
+          hat: bm
+        }), (0, GE.jsx)(Hm, {
+          scarf: mE
+        }), (0, GE.jsx)(jm, {
+          hat: XE
         }))
       })
     }
 
-    function kP(ee) {
-      for (var Pe = arguments.length, Ne = new Array(Pe > 1 ? Pe - 1 : 0), Me = 1; Me < Pe; Me++) Ne[Me - 1] = arguments[Me];
-      const ye = [];
-      return ee.split(FP).forEach(((ee, Pe) => {
-        Pe > 0 && ye.push(Ne[0]), ee.split(SP).forEach(((ee, Pe) => {
-          Pe > 0 && ye.push(Ne[1]), ye.push(ee)
+    function Sm(EE) {
+      for (var mE = arguments.length, XE = new Array(mE > 1 ? mE - 1 : 0), uE = 1; uE < mE; uE++) XE[uE - 1] = arguments[uE];
+      const pE = [];
+      return EE.split(ym).forEach(((EE, mE) => {
+        mE > 0 && pE.push(XE[0]), EE.split(bm).forEach(((EE, mE) => {
+          mE > 0 && pE.push(XE[1]), pE.push(EE)
         }))
-      })), ye.map(((ee, Pe) => (0, Ge.jsx)(qe.Fragment, {
-        children: ee
-      }, Pe)))
+      })), pE.map(((EE, mE) => (0, GE.jsx)(OE.Fragment, {
+        children: EE
+      }, mE)))
     }
-    const DP = {
+    const im = {
         circle: {
-          icon: xP,
+          icon: Im,
           text: "secretSantaHud:circleNote"
         },
         catchUp: {
-          icon: xP,
+          icon: Im,
           text: "secretSantaHud:catchUpNote"
         },
         lit: {
-          icon: LP,
+          icon: Lm,
           text: "secretSantaHud:targetLit"
         }
       },
-      JP = (0, qe.memo)((function(ee) {
-        var Pe, Ne, Me;
+      sm = (0, OE.memo)((function(EE) {
+        var mE, XE, uE;
         let {
-          controller: ye,
-          market: Ye,
-          hint: le,
-          nextHintAt: se,
-          pulse: Qe,
-          rush: Re
-        } = ee;
+          controller: pE,
+          market: lE,
+          hint: DE,
+          nextHintAt: qE,
+          pulse: CE,
+          rush: cE
+        } = EE;
         const {
-          t: Le
-        } = (0, xe.D)(), me = (0, dP.m)("hiddenPlayerNames"), he = null !== (Pe = null === le || void 0 === le ? void 0 : le.santaHintState) && void 0 !== Pe ? Pe : "none", ue = null !== (Ne = null === le || void 0 === le ? void 0 : le.santaHintTargetName) && void 0 !== Ne ? Ne : null, He = null !== ue && (0, Ge.jsx)("span", {
+          t: LE
+        } = (0, IE.F)(), ME = (0, Jm.k)("hiddenPlayerNames"), eE = null !== (mE = null === DE || void 0 === DE ? void 0 : DE.santaHintState) && void 0 !== mE ? mE : "none", AE = null !== (XE = null === DE || void 0 === DE ? void 0 : DE.santaHintTargetName) && void 0 !== XE ? XE : null, PE = null !== AE && (0, GE.jsx)("span", {
           className: "SecretSantaTargetName",
-          children: (0, VP.g)(ue, me)
-        }), Xe = "hunting" === he && null !== le, de = Xe && !0 === le.santaHintTreeLit, Ve = function(ee, Pe) {
-          const [Ne, Me] = (0, qe.useState)(null);
-          Pe && (null === Ne || void 0 === Ne ? void 0 : Ne.contract) !== ee && Me({
-            contract: ee,
+          children: (0, Tm.f)(AE, ME)
+        }), oE = "hunting" === eE && null !== DE, JE = oE && !0 === DE.santaHintTreeLit, TE = function(EE, mE) {
+          const [XE, uE] = (0, OE.useState)(null);
+          mE && (null === XE || void 0 === XE ? void 0 : XE.contract) !== EE && uE({
+            contract: EE,
             until: performance.now() + 1e4
           });
-          const ye = (null === Ne || void 0 === Ne ? void 0 : Ne.contract) === ee ? Ne.until : 0,
-            Ye = (0, lP.j)(ye);
-          0 !== ye && 0 === Ye && Me({
-            contract: ee,
+          const pE = (null === XE || void 0 === XE ? void 0 : XE.contract) === EE ? XE.until : 0,
+            lE = (0, Dm.f)(pE);
+          0 !== pE && 0 === lE && uE({
+            contract: EE,
             until: 0
           });
-          return Pe && Ye > 0
-        }(null !== (Me = null === le || void 0 === le ? void 0 : le.santaHintContract) && void 0 !== Me ? Me : 0, Xe && le.santaHintCircleR > 0 && !de && !Re), Fe = Xe && !0 === le.santaHintCatchUp, Se = je(le, Ye);
-        let Ze, Ke = `${he}-${null!==ue&&void 0!==ue?ue:""}`;
-        if ("noGiftee" === Se.kind) Ze = Le("secretSantaHud:finding");
-        else if ("lost" === Se.kind) Ze = (0, Ge.jsxs)(Ge.Fragment, {
-          children: [(0, Ge.jsx)(fe.b, {
+          return mE && lE > 0
+        }(null !== (uE = null === DE || void 0 === DE ? void 0 : DE.santaHintContract) && void 0 !== uE ? uE : 0, oE && DE.santaHintCircleR > 0 && !JE && !cE), yE = oE && !0 === DE.santaHintCatchUp, bE = hE(DE, lE);
+        let HE, jE = `${eE}-${null!==AE&&void 0!==AE?AE:""}`;
+        if ("noGiftee" === bE.kind) HE = LE("secretSantaHud:finding");
+        else if ("lost" === bE.kind) HE = (0, GE.jsxs)(GE.Fragment, {
+          children: [(0, GE.jsx)(YE.d, {
             name: "snowflake",
             className: "SecretSantaLostLineIcon"
-          }), " ", kP(Le("secretSantaHud:lostLine", {
-            name: FP
-          }), He)]
+          }), " ", Sm(LE("secretSantaHud:lostLine", {
+            name: ym
+          }), PE)]
         });
-        else if ("look" === Se.kind) {
-          var ze;
-          Ke += `-scarf-${Se.scarf}-${null!==(ze=Se.hat)&&void 0!==ze?ze:""}`, Ze = kP(Le("secretSantaHud:lookingFor", {
-            name: FP,
-            clue: SP
-          }), He, (0, Ge.jsx)(pP, {
-            scarf: Se.scarf,
-            hat: Se.hat
+        else if ("look" === bE.kind) {
+          var zE;
+          jE += `-scarf-${bE.scarf}-${null!==(zE=bE.hat)&&void 0!==zE?zE:""}`, HE = Sm(LE("secretSantaHud:lookingFor", {
+            name: ym,
+            clue: bm
+          }), PE, (0, GE.jsx)(Bm, {
+            scarf: bE.scarf,
+            hat: bE.hat
           }))
         } else {
-          const ee = "district" === Se.kind ? Se.district : void 0;
-          Ke += `-district-${null!==ee&&void 0!==ee?ee:"?"}`, Ze = kP(Le("secretSantaHud:findIn", {
-            name: FP,
-            district: SP
-          }), He, (0, Ge.jsx)(zP, {
-            district: ee,
+          const EE = "district" === bE.kind ? bE.district : void 0;
+          jE += `-district-${null!==EE&&void 0!==EE?EE:"?"}`, HE = Sm(LE("secretSantaHud:findIn", {
+            name: ym,
+            district: bm
+          }), PE, (0, GE.jsx)(zm, {
+            district: EE,
             className: "SecretSantaClueChip"
           }))
         }
-        const [We, ke] = (0, qe.useState)({
-          key: Ke,
-          pulse: Qe
+        const [QE, SE] = (0, OE.useState)({
+          key: jE,
+          pulse: CE
         });
-        We.key !== Ke && ke({
-          key: Ke,
-          pulse: Qe
+        QE.key !== jE && SE({
+          key: jE,
+          pulse: CE
         });
-        const De = We.key === Ke && Qe !== We.pulse;
-        return (0, Ge.jsxs)(tP.e, {
+        const iE = QE.key === jE && CE !== QE.pulse;
+        return (0, GE.jsxs)(Um.e, {
           level: 3,
           surface: "hud",
-          className: te()("SecretSantaTarget", `State-${he}`),
-          children: [Ze, "hunting" === he && (0, Ge.jsxs)(Ge.Fragment, {
-            children: [(0, Ge.jsx)(vP, {
-              controller: ye,
-              nextHintAt: se,
-              note: de ? "lit" : Ve ? Fe ? "catchUp" : "circle" : null
-            }), De && (0, Ge.jsx)("div", {
+          className: UE()("SecretSantaTarget", `State-${eE}`),
+          children: [HE, "hunting" === eE && (0, GE.jsxs)(GE.Fragment, {
+            children: [(0, GE.jsx)(Rm, {
+              controller: pE,
+              nextHintAt: qE,
+              note: JE ? "lit" : TE ? yE ? "catchUp" : "circle" : null
+            }), iE && (0, GE.jsx)("div", {
               className: "SecretSantaClueFlash",
               "aria-hidden": "true"
-            }, Qe)]
+            }, CE)]
           })]
-        }, Ke)
+        }, jE)
       }));
 
-    function vP(ee) {
+    function Rm(EE) {
       let {
-        controller: Pe,
-        nextHintAt: Ne,
-        note: Me
-      } = ee;
+        controller: mE,
+        nextHintAt: XE,
+        note: uE
+      } = EE;
       const {
-        t: ye
-      } = (0, xe.D)(), Ye = (0, lP.j)(Ne), [te, le] = (0, qe.useState)(null), [se, Qe] = (0, qe.useState)(null);
-      (0, qe.useLayoutEffect)((() => {
-        if (!te) return;
-        const ee = () => {
-          const ee = te.offsetWidth,
-            Pe = te.offsetHeight;
-          Qe((Ne => Ne && Ne.width === ee && Ne.height === Pe ? Ne : {
-            width: ee,
-            height: Pe
+        t: pE
+      } = (0, IE.F)(), lE = (0, Dm.f)(XE), [UE, DE] = (0, OE.useState)(null), [qE, CE] = (0, OE.useState)(null);
+      (0, OE.useLayoutEffect)((() => {
+        if (!UE) return;
+        const EE = () => {
+          const EE = UE.offsetWidth,
+            mE = UE.offsetHeight;
+          CE((XE => XE && XE.width === EE && XE.height === mE ? XE : {
+            width: EE,
+            height: mE
           }))
         };
-        ee();
-        const Pe = new ResizeObserver(ee);
-        return Pe.observe(te), () => {
-          Pe.disconnect()
+        EE();
+        const mE = new ResizeObserver(EE);
+        return mE.observe(UE), () => {
+          mE.disconnect()
         }
-      }), [te]);
-      return (0, Ge.jsxs)(Ge.Fragment, {
-        children: [(0, Ge.jsx)("div", {
-          ref: le,
+      }), [UE]);
+      return (0, GE.jsxs)(GE.Fragment, {
+        children: [(0, GE.jsx)("div", {
+          ref: DE,
           className: "SecretSantaClueCountdown",
           "aria-hidden": "true",
-          children: se && se.width > 8 && se.height > 8 && (0, Ge.jsx)("svg", {
-            viewBox: `0 0 ${se.width} ${se.height}`,
-            children: (0, Ge.jsx)("path", {
-              ref: Pe.bindCountdown,
-              d: `M${se.width/2} 2H${se.width-2}V${se.height-2}H2V2Z`,
+          children: qE && qE.width > 8 && qE.height > 8 && (0, GE.jsx)("svg", {
+            viewBox: `0 0 ${qE.width} ${qE.height}`,
+            children: (0, GE.jsx)("path", {
+              ref: mE.bindCountdown,
+              d: `M${qE.width/2} 2H${qE.width-2}V${qE.height-2}H2V2Z`,
               pathLength: 1,
               strokeWidth: 4,
               style: {
@@ -1138,298 +1119,298 @@ export const modules = {
               }
             })
           })
-        }), null === Me ? (0, Ge.jsxs)("div", {
+        }), null === uE ? (0, GE.jsxs)("div", {
           className: "SecretSantaClueTimer",
-          children: [(0, Ge.jsx)(fe.b, {
+          children: [(0, GE.jsx)(YE.d, {
             name: "arrows-rotate"
-          }), " ", ye("secretSantaHud:mapUpdateIn", {
-            seconds: Math.max(1, Ye)
+          }), " ", pE("secretSantaHud:mapUpdateIn", {
+            seconds: Math.max(1, lE)
           })]
-        }) : (0, Ge.jsx)(AP, {
-          kind: Me
-        }, Me)]
+        }) : (0, GE.jsx)(fm, {
+          kind: uE
+        }, uE)]
       })
     }
 
-    function pP(ee) {
+    function Bm(EE) {
       let {
-        scarf: Pe,
-        hat: Ne
-      } = ee;
-      return (0, Ge.jsxs)(Ge.Fragment, {
-        children: [(0, Ge.jsx)(ZP, {
-          scarf: Pe,
+        scarf: mE,
+        hat: XE
+      } = EE;
+      return (0, GE.jsxs)(GE.Fragment, {
+        children: [(0, GE.jsx)(Hm, {
+          scarf: mE,
           className: "SecretSantaClueChip"
-        }), null !== Ne && (0, Ge.jsxs)(Ge.Fragment, {
-          children: [(0, Ge.jsx)("span", {
+        }), null !== XE && (0, GE.jsxs)(GE.Fragment, {
+          children: [(0, GE.jsx)("span", {
             className: "SecretSantaClueJoin",
             children: "+"
-          }), (0, Ge.jsx)(KP, {
-            hat: Ne,
+          }), (0, GE.jsx)(jm, {
+            hat: XE,
             className: "SecretSantaClueChip"
           })]
         })]
       })
     }
 
-    function AP(ee) {
+    function fm(EE) {
       let {
-        kind: Pe
-      } = ee;
+        kind: mE
+      } = EE;
       const {
-        t: Ne
-      } = (0, xe.D)(), {
-        icon: Me,
-        text: qe
-      } = DP[Pe];
-      return (0, Ge.jsxs)("div", {
-        className: te()("SecretSantaClueTimer", "SecretSantaClueNote", `Note-${Pe}`),
-        children: [(0, Ge.jsx)("span", {
+        t: XE
+      } = (0, IE.F)(), {
+        icon: uE,
+        text: OE
+      } = im[mE];
+      return (0, GE.jsxs)("div", {
+        className: UE()("SecretSantaClueTimer", "SecretSantaClueNote", `Note-${mE}`),
+        children: [(0, GE.jsx)("span", {
           className: "SecretSantaClueNoteIcon",
-          children: (0, Ge.jsx)(fe.b, {
-            name: Me
+          children: (0, GE.jsx)(YE.d, {
+            name: uE
           })
-        }), " ", Ne(qe)]
+        }), " ", XE(OE)]
       })
     }
-    const nP = "SecretSantaTip",
-      UP = (0, qe.memo)((function(ee) {
+    const Km = "SecretSantaTip",
+      gm = (0, OE.memo)((function(EE) {
         let {
-          controller: Pe
-        } = ee;
+          controller: mE
+        } = EE;
         const {
-          t: Ne
-        } = (0, xe.D)(), Me = (0, Le.k)(ke, Pe.tips.getShown());
-        return Me ? (0, Ge.jsxs)(tP.e, {
+          t: XE
+        } = (0, IE.F)(), uE = (0, LE.f)(SE, mE.tips.getShown());
+        return uE ? (0, GE.jsxs)(Um.e, {
           level: 3,
           surface: "panel",
-          className: te()(nP, {
-            Naughty: "naughty" === Me.tip
+          className: UE()(Km, {
+            Naughty: "naughty" === uE.tip
           }),
           style: {
             animationDuration: "6000ms"
           },
-          children: [(0, Ge.jsx)(tP.e, {
+          children: [(0, GE.jsx)(Um.e, {
             as: "span",
             level: 2,
             className: "SecretSantaTipIcon",
-            children: (0, Ge.jsx)(fe.b, {
-              name: Ke[Me.tip]
+            children: (0, GE.jsx)(YE.d, {
+              name: jE[uE.tip]
             })
-          }), (0, Ge.jsx)("span", {
+          }), (0, GE.jsx)("span", {
             className: "SecretSantaTipText",
-            children: "naughty" === Me.tip ? (0, Ge.jsxs)(Ge.Fragment, {
-              children: [(0, Ge.jsx)("span", {
+            children: "naughty" === uE.tip ? (0, GE.jsxs)(GE.Fragment, {
+              children: [(0, GE.jsx)("span", {
                 className: "SecretSantaTipTitle",
-                children: Ne("secretSantaHud:naughty")
-              }), (0, Ge.jsx)("span", {
+                children: XE("secretSantaHud:naughty")
+              }), (0, GE.jsx)("span", {
                 className: "SecretSantaTipLine",
-                children: (0, Ge.jsx)(wP, {
-                  clue: Me.clue
+                children: (0, GE.jsx)(Wm, {
+                  clue: uE.clue
                 })
-              }), (0, Ge.jsx)("span", {
+              }), (0, GE.jsx)("span", {
                 className: "SecretSantaTipRule",
-                children: Ne("secretSantaHud:naughtyRule")
+                children: XE("secretSantaHud:naughtyRule")
               })]
-            }) : (0, Ge.jsxs)(Ge.Fragment, {
-              children: [(0, Ge.jsxs)("span", {
+            }) : (0, GE.jsxs)(GE.Fragment, {
+              children: [(0, GE.jsxs)("span", {
                 className: "SecretSantaTipTitle",
-                children: [(0, Ge.jsx)(fe.b, {
+                children: [(0, GE.jsx)(YE.d, {
                   name: "lightbulb"
-                }), " ", Ne("secretSantaHud:tipTitle")]
-              }), (0, Ge.jsx)("span", {
+                }), " ", XE("secretSantaHud:tipTitle")]
+              }), (0, GE.jsx)("span", {
                 className: "SecretSantaTipLine",
-                children: Ne(`secretSantaHud:tip_${Me.tip}`)
+                children: XE(`secretSantaHud:tip_${uE.tip}`)
               })]
             })
           })]
-        }, Me.id) : null
+        }, uE.id) : null
       }));
 
-    function wP(ee) {
+    function Wm(EE) {
       let {
-        clue: Pe
-      } = ee;
+        clue: mE
+      } = EE;
       const {
-        t: Ne
-      } = (0, xe.D)();
-      switch (Pe.kind) {
+        t: XE
+      } = (0, IE.F)();
+      switch (mE.kind) {
         case "look":
-          return (0, Ge.jsx)(Ge.Fragment, {
-            children: kP(Ne("secretSantaHud:naughtyLook", {
-              clue: FP
-            }), null === Pe.hat ? (0, Ge.jsx)(ZP, {
-              scarf: Pe.scarf
-            }) : (0, Ge.jsx)(WP, {
-              scarf: Pe.scarf,
-              hat: Pe.hat
+          return (0, GE.jsx)(GE.Fragment, {
+            children: Sm(XE("secretSantaHud:naughtyLook", {
+              clue: ym
+            }), null === mE.hat ? (0, GE.jsx)(Hm, {
+              scarf: mE.scarf
+            }) : (0, GE.jsx)(Qm, {
+              scarf: mE.scarf,
+              hat: mE.hat
             }))
           });
         case "district":
-          return (0, Ge.jsx)(Ge.Fragment, {
-            children: kP(Ne("secretSantaHud:naughtyDistrict", {
-              district: FP
-            }), (0, Ge.jsx)(zP, {
-              district: Pe.district
+          return (0, GE.jsx)(GE.Fragment, {
+            children: Sm(XE("secretSantaHud:naughtyDistrict", {
+              district: ym
+            }), (0, GE.jsx)(zm, {
+              district: mE.district
             }))
           });
         case "hunting":
-          return (0, Ge.jsx)(Ge.Fragment, {
-            children: Ne("secretSantaHud:naughtyHunting")
+          return (0, GE.jsx)(GE.Fragment, {
+            children: XE("secretSantaHud:naughtyHunting")
           });
         case "lost":
-          return (0, Ge.jsx)(Ge.Fragment, {
-            children: Ne("secretSantaHud:naughtyLost")
+          return (0, GE.jsx)(GE.Fragment, {
+            children: XE("secretSantaHud:naughtyLost")
           });
         case "noGiftee":
-          return (0, Ge.jsx)(Ge.Fragment, {
-            children: Ne("secretSantaHud:naughtyNoGiftee")
+          return (0, GE.jsx)(GE.Fragment, {
+            children: XE("secretSantaHud:naughtyNoGiftee")
           });
         default:
-          return Pe
+          return mE
       }
     }
-    var EP = Ne(2614);
-    const TP = "SecretSantaNextStep",
-      oP = (0, qe.memo)((function(ee) {
+    var xm = XE(2603);
+    const Nm = "SecretSantaNextStep",
+      Fm = (0, OE.memo)((function(EE) {
         let {
-          controller: Pe
-        } = ee;
+          controller: mE
+        } = EE;
         const {
-          status: Ne,
-          hint: Me,
-          market: qe,
-          bells: ye
-        } = (0, Le.k)(Ae, Pe.getView()), Ye = function(ee, Pe, Ne, Me) {
-          if (!0 !== (null === ee || void 0 === ee ? void 0 : ee.santaStatusFirstMatch)) return null;
-          if (0 !== Me) return {
+          status: XE,
+          hint: uE,
+          market: OE,
+          bells: pE
+        } = (0, LE.f)(fE, mE.getView()), lE = function(EE, mE, XE, uE) {
+          if (!0 !== (null === EE || void 0 === EE ? void 0 : EE.santaStatusFirstMatch)) return null;
+          if (0 !== uE) return {
             kind: "santaClose"
           };
-          if ("lost" === (null === Pe || void 0 === Pe ? void 0 : Pe.santaHintState)) return {
+          if ("lost" === (null === mE || void 0 === mE ? void 0 : mE.santaHintState)) return {
             kind: "lost"
           };
-          if (!Pe || "hunting" !== Pe.santaHintState || null === Pe.santaHintTargetName) return {
+          if (!mE || "hunting" !== mE.santaHintState || null === mE.santaHintTargetName) return {
             kind: "blend"
           };
-          if (null !== Pe.santaHintScarf) return {
+          if (null !== mE.santaHintScarf) return {
             kind: "look",
-            scarf: Pe.santaHintScarf
+            scarf: mE.santaHintScarf
           };
-          const qe = null === Ne || void 0 === Ne ? void 0 : Ne.santaMarketDistricts[Pe.santaHintDistrict];
-          return qe ? {
+          const OE = null === XE || void 0 === XE ? void 0 : XE.santaMarketDistricts[mE.santaHintDistrict];
+          return OE ? {
             kind: "district",
-            district: qe
+            district: OE
           } : {
             kind: "blend"
           }
-        }(Ne, Me, qe, ye);
-        return Ye ? (0, Ge.jsxs)(tP.e, {
+        }(XE, uE, OE, pE);
+        return lE ? (0, GE.jsxs)(Um.e, {
           level: 3,
           surface: "hud",
-          className: te()(TP, {
-            Danger: "santaClose" === Ye.kind
+          className: UE()(Nm, {
+            Danger: "santaClose" === lE.kind
           }),
-          children: [(0, Ge.jsx)(fe.b, {
-            name: "santaClose" === Ye.kind ? "bells" : "arrow-right",
+          children: [(0, GE.jsx)(YE.d, {
+            name: "santaClose" === lE.kind ? "bells" : "arrow-right",
             className: "SecretSantaNextStepIcon",
             "aria-hidden": "true"
-          }), (0, Ge.jsx)("span", {
+          }), (0, GE.jsx)("span", {
             className: "SecretSantaNextStepText",
-            children: (0, Ge.jsx)(gP, {
-              step: Ye
+            children: (0, GE.jsx)(wm, {
+              step: lE
             })
           })]
         }) : null
       }));
 
-    function gP(ee) {
+    function wm(EE) {
       let {
-        step: Pe
-      } = ee;
+        step: mE
+      } = EE;
       const {
-        t: Ne
-      } = (0, xe.D)(), {
-        isTouchScreen: Me
-      } = (0, le.m)(["isTouchScreen"]), qe = (0, se.v)();
-      switch (Pe.kind) {
+        t: XE
+      } = (0, IE.F)(), {
+        isTouchScreen: uE
+      } = (0, DE.m)(["isTouchScreen"]), OE = (0, qE.w)();
+      switch (mE.kind) {
         case "santaClose":
-          return (0, Ge.jsx)(Ge.Fragment, {
-            children: Ne("secretSantaHud:stepSantaClose", {
+          return (0, GE.jsx)(GE.Fragment, {
+            children: XE("secretSantaHud:stepSantaClose", {
               points: 100
             })
           });
         case "lost":
-          return (0, Ge.jsx)(Ge.Fragment, {
-            children: Ne("secretSantaHud:stepLost")
+          return (0, GE.jsx)(GE.Fragment, {
+            children: XE("secretSantaHud:stepLost")
           });
         case "district":
-          return (0, Ge.jsx)(Ge.Fragment, {
-            children: kP(Ne("secretSantaHud:stepDistrict", {
-              district: FP
-            }), (0, Ge.jsxs)("span", {
-              className: te()("SecretSantaDistrictName", `District-${Pe.district}`),
-              children: [(0, Ge.jsx)(fe.b, {
-                name: hP(Pe.district)
-              }), " ", Ne(`secretSantaHud:district_${Pe.district}`)]
+          return (0, GE.jsx)(GE.Fragment, {
+            children: Sm(XE("secretSantaHud:stepDistrict", {
+              district: ym
+            }), (0, GE.jsxs)("span", {
+              className: UE()("SecretSantaDistrictName", `District-${mE.district}`),
+              children: [(0, GE.jsx)(YE.d, {
+                name: em(mE.district)
+              }), " ", XE(`secretSantaHud:district_${mE.district}`)]
             }))
           });
         case "look":
-          return Me && !qe ? (0, Ge.jsx)(Ge.Fragment, {
-            children: kP(Ne("secretSantaHud:stepLookTouch", {
-              clue: FP,
-              give: Ne("secretSantaHud:giveKey")
-            }), (0, Ge.jsx)(ZP, {
-              scarf: Pe.scarf
+          return uE && !OE ? (0, GE.jsx)(GE.Fragment, {
+            children: Sm(XE("secretSantaHud:stepLookTouch", {
+              clue: ym,
+              give: XE("secretSantaHud:giveKey")
+            }), (0, GE.jsx)(Hm, {
+              scarf: mE.scarf
             }))
-          }) : (0, Ge.jsx)(Ge.Fragment, {
-            children: kP(Ne("secretSantaHud:stepLookKey", {
-              clue: FP,
-              key: SP
-            }), (0, Ge.jsx)(ZP, {
-              scarf: Pe.scarf
-            }), (0, Ge.jsx)(EP.e, {
+          }) : (0, GE.jsx)(GE.Fragment, {
+            children: Sm(XE("secretSantaHud:stepLookKey", {
+              clue: ym,
+              key: bm
+            }), (0, GE.jsx)(Hm, {
+              scarf: mE.scarf
+            }), (0, GE.jsx)(xm.c, {
               noaAction: "alt-fire",
               className: "SecretSantaNextStepKey"
             }))
           });
         case "blend":
-          return (0, Ge.jsx)(Ge.Fragment, {
-            children: Ne("secretSantaHud:stepBlend")
+          return (0, GE.jsx)(GE.Fragment, {
+            children: XE("secretSantaHud:stepBlend")
           });
         default:
-          return Pe
+          return mE
       }
     }
-    const GP = "SecretSantaRushBanner",
-      rP = {
+    const Gm = "SecretSantaRushBanner",
+      nm = {
         animationDuration: "4500ms"
       },
-      BP = (0, qe.memo)((function(ee) {
+      Vm = (0, OE.memo)((function(EE) {
         let {
-          shownAt: Pe
-        } = ee;
+          shownAt: mE
+        } = EE;
         const {
-          t: Ne
-        } = (0, xe.D)(), Me = (0, lP.j)(0 === Pe ? 0 : Pe + 4500);
-        return 0 === Pe || 0 === Me ? null : (0, Ge.jsxs)(tP.e, {
+          t: XE
+        } = (0, IE.F)(), uE = (0, Dm.f)(0 === mE ? 0 : mE + 4500);
+        return 0 === mE || 0 === uE ? null : (0, GE.jsxs)(Um.e, {
           level: 3,
-          className: GP,
-          style: rP,
-          children: [(0, Ge.jsx)(tP.e, {
+          className: Gm,
+          style: nm,
+          children: [(0, GE.jsx)(Um.e, {
             as: "span",
             level: 2,
             className: "SecretSantaRushIcon",
-            children: (0, Ge.jsx)(fe.b, {
+            children: (0, GE.jsx)(YE.d, {
               name: "bells"
             })
-          }), (0, Ge.jsxs)("span", {
+          }), (0, GE.jsxs)("span", {
             className: "SecretSantaRushText",
-            children: [(0, Ge.jsx)("span", {
+            children: [(0, GE.jsx)("span", {
               className: "SecretSantaRushTitle",
-              children: Ne("secretSantaHud:rushTitle")
-            }), (0, Ge.jsx)("span", {
+              children: XE("secretSantaHud:rushTitle")
+            }), (0, GE.jsx)("span", {
               className: "SecretSantaRushLine",
-              children: Ne("secretSantaHud:rushLine", {
+              children: XE("secretSantaHud:rushLine", {
                 points: 150
               })
             })]
@@ -1437,162 +1418,162 @@ export const modules = {
         })
       }));
 
-    function CP(ee) {
+    function Ym(EE) {
       let {
-        litAt: Pe,
-        hunters: Ne
-      } = ee;
+        litAt: mE,
+        hunters: XE
+      } = EE;
       const {
-        t: Me
-      } = (0, xe.D)(), qe = (0, lP.j)(Pe);
-      return (0, Ge.jsxs)("span", {
-        className: te()("SecretSantaHuntedBanner", "SecretSantaTreeLights", {
-          Lit: qe <= 0
+        t: uE
+      } = (0, IE.F)(), OE = (0, Dm.f)(mE);
+      return (0, GE.jsxs)("span", {
+        className: UE()("SecretSantaHuntedBanner", "SecretSantaTreeLights", {
+          Lit: OE <= 0
         }),
-        children: [(0, Ge.jsx)("span", {
+        children: [(0, GE.jsx)("span", {
           className: "SecretSantaTreeLightsIcon",
-          children: (0, Ge.jsx)(fe.b, {
-            name: LP
+          children: (0, GE.jsx)(YE.d, {
+            name: Lm
           })
-        }), " ", qe > 0 ? Me("secretSantaHud:treeLightsOn", {
-          seconds: qe
-        }) : Me(Ne > 1 ? "secretSantaHud:treeLit2" : "secretSantaHud:treeLit")]
+        }), " ", OE > 0 ? uE("secretSantaHud:treeLightsOn", {
+          seconds: OE
+        }) : uE(XE > 1 ? "secretSantaHud:treeLit2" : "secretSantaHud:treeLit")]
       })
     }
 
-    function fP(ee) {
+    function km(EE) {
       let {
-        on: Pe
-      } = ee;
-      return (0, Ge.jsx)("span", {
-        className: te()("SecretSantaTreeLightString", {
-          On: Pe
+        on: mE
+      } = EE;
+      return (0, GE.jsx)("span", {
+        className: UE()("SecretSantaTreeLightString", {
+          On: mE
         }),
         "aria-hidden": "true"
       })
     }
-    const IP = (0, qe.memo)((function(ee) {
-      var Pe, Ne;
+    const rm = (0, OE.memo)((function(EE) {
+      var mE, XE;
       let {
-        controller: qe,
-        market: ye,
-        hint: Ye,
-        pulse: le,
-        treeLightsOn: se,
-        santaDistricts: Qe
-      } = ee;
+        controller: OE,
+        market: pE,
+        hint: lE,
+        pulse: DE,
+        treeLightsOn: qE,
+        santaDistricts: CE
+      } = EE;
       const {
-        t: Re
-      } = (0, xe.D)(), Le = null !== (Pe = null === Ye || void 0 === Ye ? void 0 : Ye.santaHintState) && void 0 !== Pe ? Pe : "none", me = "hunting" === Le && Ye ? Ye.santaHintDistrict : -1, he = null !== (Ne = null === ye || void 0 === ye ? void 0 : ye.santaMarketDistricts) && void 0 !== Ne ? Ne : Me, ue = "hunting" === Le && ye && Ye ? function(ee, Pe) {
+        t: cE
+      } = (0, IE.F)(), LE = null !== (mE = null === lE || void 0 === lE ? void 0 : lE.santaHintState) && void 0 !== mE ? mE : "none", ME = "hunting" === LE && lE ? lE.santaHintDistrict : -1, eE = null !== (XE = null === pE || void 0 === pE ? void 0 : pE.santaMarketDistricts) && void 0 !== XE ? XE : uE, AE = "hunting" === LE && pE && lE ? function(EE, mE) {
         const {
-          santaHintCircleX: Ne,
-          santaHintCircleZ: Me,
-          santaHintCircleR: qe,
-          santaHintContract: ye
-        } = Pe;
-        if (null === Ne || null === Me || qe <= 0) return null;
-        const [Ye, te] = Xe(ee, Ne, Me), le = 200 * qe / ee.santaMarketSize, se = OP(Ye), Qe = Math.sqrt(Math.max(0, (le / 2) ** 2 - (se - Ye) ** 2)), xe = OP(te - Qe >= 9 ? te - Qe : te + Qe);
+          santaHintCircleX: XE,
+          santaHintCircleZ: uE,
+          santaHintCircleR: OE,
+          santaHintContract: pE
+        } = mE;
+        if (null === XE || null === uE || OE <= 0) return null;
+        const [lE, UE] = oE(EE, XE, uE), DE = 200 * OE / EE.santaMarketSize, qE = dm(lE), CE = Math.sqrt(Math.max(0, (DE / 2) ** 2 - (qE - lE) ** 2)), IE = dm(UE - CE >= 9 ? UE - CE : UE + CE);
         return {
-          left: Ye,
-          top: te,
-          size: le,
-          contract: ye,
-          badgeLeft: se,
-          badgeTop: xe
+          left: lE,
+          top: UE,
+          size: DE,
+          contract: pE,
+          badgeLeft: qE,
+          badgeTop: IE
         }
-      }(ye, Ye) : null;
-      return (0, Ge.jsxs)(tP.e, {
+      }(pE, lE) : null;
+      return (0, GE.jsxs)(Um.e, {
         level: 3,
-        ref: qe.bindMap,
-        className: te()("SecretSantaMinimap", `State-${Le}`, {
-          WithCircle: null !== ue
+        ref: OE.bindMap,
+        className: UE()("SecretSantaMinimap", `State-${LE}`, {
+          WithCircle: null !== AE
         }),
-        children: [(0, Ge.jsx)("img", {
+        children: [(0, GE.jsx)("img", {
           className: "SecretSantaMinimapTerrain",
           src: "data:image/png;base64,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",
           alt: "",
           draggable: !1
-        }), (0, Ge.jsx)("div", {
+        }), (0, GE.jsx)("div", {
           className: "SecretSantaMinimapGrid",
-          children: he.map(((ee, Pe) => (0, Ge.jsxs)("div", {
-            className: te()("SecretSantaDistrict", `District-${ee}`, {
-              Target: Pe === me
+          children: eE.map(((EE, mE) => (0, GE.jsxs)("div", {
+            className: UE()("SecretSantaDistrict", `District-${EE}`, {
+              Target: mE === ME
             }),
-            "data-district": Pe,
-            children: [(0, Ge.jsx)(tP.e, {
+            "data-district": mE,
+            children: [(0, GE.jsx)(Um.e, {
               as: "span",
               level: 2,
               className: "SecretSantaDistrictIcon",
-              children: (0, Ge.jsx)(fe.b, {
-                name: hP(ee)
+              children: (0, GE.jsx)(YE.d, {
+                name: em(EE)
               })
-            }), (0, Ge.jsx)("span", {
+            }), (0, GE.jsx)("span", {
               className: "SecretSantaDistrictLabel",
-              children: Re(`secretSantaHud:district_${ee}`)
-            }), "greatTree" === ee && (0, Ge.jsx)(fP, {
-              on: se
+              children: cE(`secretSantaHud:district_${EE}`)
+            }), "greatTree" === EE && (0, GE.jsx)(km, {
+              on: qE
             })]
-          }, ee)))
-        }), me >= 0 && (0, Ge.jsxs)("div", {
+          }, EE)))
+        }), ME >= 0 && (0, GE.jsxs)("div", {
           className: "SecretSantaTargetCell",
-          style: iP(me),
-          children: [(0, Ge.jsx)("div", {
-            ref: qe.bindTargetGlow,
+          style: Zm(ME),
+          children: [(0, GE.jsx)("div", {
+            ref: OE.bindTargetGlow,
             className: "SecretSantaTargetGlow"
-          }), (0, Ge.jsx)("div", {
+          }), (0, GE.jsx)("div", {
             className: "SecretSantaDistrictPulse"
-          }, le)]
-        }), Qe.map((ee => (0, Ge.jsx)("div", {
+          }, DE)]
+        }), CE.map((EE => (0, GE.jsx)("div", {
           className: "SecretSantaSantaCell",
-          style: iP(ee),
-          "aria-label": Re("secretSantaHud:santaArea"),
-          children: (0, Ge.jsx)(tP.e, {
+          style: Zm(EE),
+          "aria-label": cE("secretSantaHud:santaArea"),
+          children: (0, GE.jsx)(Um.e, {
             as: "span",
             level: 2,
             className: "SecretSantaSantaBadge",
-            children: (0, Ge.jsx)(fe.b, {
-              name: RP
+            children: (0, GE.jsx)(YE.d, {
+              name: cm
             })
           })
-        }, ee))), ue && (0, Ge.jsxs)("div", {
-          ref: qe.bindCircleFade,
+        }, EE))), AE && (0, GE.jsxs)("div", {
+          ref: OE.bindCircleFade,
           className: "SecretSantaCircleClip",
-          children: [(0, Ge.jsx)("div", {
+          children: [(0, GE.jsx)("div", {
             className: "SecretSantaCircle",
             style: {
-              left: `${ue.left}%`,
-              top: `${ue.top}%`,
-              width: `${ue.size}%`,
-              height: `${ue.size}%`
+              left: `${AE.left}%`,
+              top: `${AE.top}%`,
+              width: `${AE.size}%`,
+              height: `${AE.size}%`
             }
-          }, ue.contract), (0, Ge.jsx)(tP.e, {
+          }, AE.contract), (0, GE.jsx)(Um.e, {
             as: "span",
             level: 2,
             className: "SecretSantaCircleBadge",
             style: {
-              left: `${ue.badgeLeft}%`,
-              top: `${ue.badgeTop}%`
+              left: `${AE.badgeLeft}%`,
+              top: `${AE.badgeTop}%`
             },
-            children: (0, Ge.jsx)(fe.b, {
-              name: xP
+            children: (0, GE.jsx)(YE.d, {
+              name: Im
             })
-          }, `badge-${ue.contract}`)]
-        }), (0, Ge.jsx)("div", {
+          }, `badge-${AE.contract}`)]
+        }), (0, GE.jsx)("div", {
           className: "SecretSantaMinimapArrowClip",
-          children: (0, Ge.jsx)("div", {
-            ref: qe.bindArrow,
+          children: (0, GE.jsx)("div", {
+            ref: OE.bindArrow,
             className: "SecretSantaMinimapArrow",
-            children: (0, Ge.jsxs)("svg", {
+            children: (0, GE.jsxs)("svg", {
               viewBox: "0 2 20 20",
-              children: [(0, Ge.jsx)("path", {
+              children: [(0, GE.jsx)("path", {
                 className: "SecretSantaMinimapArrowBody",
                 d: "M10 1.5 14.2 6.4H5.8Z"
-              }), (0, Ge.jsx)("circle", {
+              }), (0, GE.jsx)("circle", {
                 className: "SecretSantaMinimapArrowBody",
                 cx: "10",
                 cy: "12",
                 r: "5"
-              }), (0, Ge.jsx)("circle", {
+              }), (0, GE.jsx)("circle", {
                 className: "SecretSantaMinimapArrowDot",
                 cx: "10",
                 cy: "12",
@@ -1600,445 +1581,445 @@ export const modules = {
               })]
             })
           })
-        }), "lost" === Le && (0, Ge.jsxs)("div", {
+        }), "lost" === LE && (0, GE.jsxs)("div", {
           className: "SecretSantaLost",
-          children: [(0, Ge.jsx)("span", {
+          children: [(0, GE.jsx)("span", {
             className: "SecretSantaLostIcon",
-            children: (0, Ge.jsx)(fe.b, {
+            children: (0, GE.jsx)(YE.d, {
               name: "snowflake"
             })
-          }), (0, Ge.jsx)("span", {
+          }), (0, GE.jsx)("span", {
             className: "SmallTextBold",
-            children: Re("secretSantaHud:lost")
+            children: cE("secretSantaHud:lost")
           })]
         })]
       })
     }));
 
-    function iP(ee) {
-      const [Pe, Ne] = de(ee);
+    function Zm(EE) {
+      const [mE, XE] = JE(EE);
       return {
-        left: `${Pe}%`,
-        top: `${Ne}%`
+        left: `${mE}%`,
+        top: `${XE}%`
       }
     }
 
-    function OP(ee) {
-      return Math.min(91, Math.max(9, ee))
+    function dm(EE) {
+      return Math.min(91, Math.max(9, EE))
     }
 
-    function cP(ee) {
+    function am(EE) {
       let {
-        bells: Pe
-      } = ee;
-      return (0, Ge.jsx)("div", {
-        className: te()("SecretSantaFrost", `Bells-${Pe}`),
+        bells: mE
+      } = EE;
+      return (0, GE.jsx)("div", {
+        className: UE()("SecretSantaFrost", `Bells-${mE}`),
         "aria-hidden": "true",
-        children: (0, Ge.jsx)("div", {
+        children: (0, GE.jsx)("div", {
           className: "SecretSantaFrostPulse"
         })
       })
     }
 
-    function aP(ee) {
+    function tm(EE) {
       let {
-        bells: Pe
-      } = ee;
+        bells: mE
+      } = EE;
       const {
-        t: Ne
-      } = (0, xe.D)();
-      return (0, Ge.jsxs)("span", {
-        className: te()("SecretSantaHuntedBanner", "SecretSantaClose", `Bells-${Pe}`),
-        children: [(0, Ge.jsx)("span", {
+        t: XE
+      } = (0, IE.F)();
+      return (0, GE.jsxs)("span", {
+        className: UE()("SecretSantaHuntedBanner", "SecretSantaClose", `Bells-${mE}`),
+        children: [(0, GE.jsx)("span", {
           className: "SecretSantaBell",
-          children: (0, Ge.jsx)(fe.b, {
+          children: (0, GE.jsx)(YE.d, {
             name: "bell"
           })
-        }), " ", Ne(2 === Pe ? "secretSantaHud:santaClose" : "secretSantaHud:santaNear")]
+        }), " ", XE(2 === mE ? "secretSantaHud:santaClose" : "secretSantaHud:santaNear")]
       })
     }
-    const bP = [],
-      eN = [uP, GP, nP, TP];
+    const EX = [],
+      mX = [Am, Gm, Km, Nm];
 
-    function PN(ee) {
-      var Pe, Ne;
+    function XX(EE) {
+      var mE, XE;
       let {
-        controller: Me
-      } = ee;
-      const qe = (0, Le.k)(Ae, Me.getView());
-      return (0, Ge.jsxs)(Ge.Fragment, {
-        children: [qe.shown && (0, Ge.jsx)(cP, {
-          bells: qe.bells
-        }), (0, Ge.jsx)("div", {
-          ref: Me.bindFlash,
+        controller: uE
+      } = EE;
+      const OE = (0, LE.f)(fE, uE.getView());
+      return (0, GE.jsxs)(GE.Fragment, {
+        children: [OE.shown && (0, GE.jsx)(am, {
+          bells: OE.bells
+        }), (0, GE.jsx)("div", {
+          ref: uE.bindFlash,
           className: "SecretSantaFlash",
           "aria-hidden": "true"
-        }), (0, Ge.jsx)(sP, {
-          controller: Me,
-          naughtyEndsAt: qe.naughtyEndsAt
-        }), qe.shown && (0, Ge.jsxs)(Ge.Fragment, {
-          children: [(0, Ge.jsx)(tN, {
-            controller: Me,
-            status: qe.status,
-            endsAt: qe.endsAt,
-            bells: qe.bells,
-            treeLitAt: qe.treeLitAt,
-            rush: qe.rush,
-            rushBannerAt: qe.rushBannerAt
-          }), (0, Ge.jsx)(NN, {
-            controller: Me,
-            market: qe.market,
-            hint: qe.hint,
-            pulse: qe.pulse,
-            treeLightsOn: 0 !== qe.treeLitAt,
-            rush: qe.rush,
-            santaDistricts: null !== (Pe = null === (Ne = qe.status) || void 0 === Ne ? void 0 : Ne.santaStatusSantaDistricts) && void 0 !== Pe ? Pe : bP
-          }), (0, Ge.jsx)(qP.f, {
-            children: (0, Ge.jsx)(JP, {
-              controller: Me,
-              market: qe.market,
-              hint: qe.hint,
-              nextHintAt: qe.nextHintAt,
-              pulse: qe.pulse,
-              rush: qe.rush
+        }), (0, GE.jsx)(qm, {
+          controller: uE,
+          naughtyEndsAt: OE.naughtyEndsAt
+        }), OE.shown && (0, GE.jsxs)(GE.Fragment, {
+          children: [(0, GE.jsx)(DX, {
+            controller: uE,
+            status: OE.status,
+            endsAt: OE.endsAt,
+            bells: OE.bells,
+            treeLitAt: OE.treeLitAt,
+            rush: OE.rush,
+            rushBannerAt: OE.rushBannerAt
+          }), (0, GE.jsx)(uX, {
+            controller: uE,
+            market: OE.market,
+            hint: OE.hint,
+            pulse: OE.pulse,
+            treeLightsOn: 0 !== OE.treeLitAt,
+            rush: OE.rush,
+            santaDistricts: null !== (mE = null === (XE = OE.status) || void 0 === XE ? void 0 : XE.santaStatusSantaDistricts) && void 0 !== mE ? mE : EX
+          }), (0, GE.jsx)(Om.g, {
+            children: (0, GE.jsx)(sm, {
+              controller: uE,
+              market: OE.market,
+              hint: OE.hint,
+              nextHintAt: OE.nextHintAt,
+              pulse: OE.pulse,
+              rush: OE.rush
             })
           })]
         })]
       })
     }
 
-    function NN(ee) {
+    function uX(EE) {
       let {
-        controller: Pe,
-        market: Ne,
-        hint: Me,
-        pulse: ye,
-        treeLightsOn: Ye,
-        rush: le,
-        santaDistricts: se
-      } = ee;
+        controller: mE,
+        market: XE,
+        hint: uE,
+        pulse: pE,
+        treeLightsOn: lE,
+        rush: DE,
+        santaDistricts: qE
+      } = EE;
       const {
-        t: Qe
-      } = (0, xe.D)(), [Re, Le] = (0, qe.useState)(null);
-      (0, ie.q)(Re, MN);
-      const me = le ? se : bP;
-      return (0, Ge.jsx)("div", {
-        ref: Le,
-        className: te()("SecretSantaMapPanel", {
-          WithLegendRoom: le
+        t: CE
+      } = (0, IE.F)(), [cE, LE] = (0, OE.useState)(null);
+      (0, rE.y)(cE, OX);
+      const ME = DE ? qE : EX;
+      return (0, GE.jsx)("div", {
+        ref: LE,
+        className: UE()("SecretSantaMapPanel", {
+          WithLegendRoom: DE
         }),
-        children: (0, Ge.jsxs)("div", {
+        children: (0, GE.jsxs)("div", {
           className: "SecretSantaMapStack",
-          children: [(0, Ge.jsx)(IP, {
-            controller: Pe,
-            market: Ne,
-            hint: Me,
-            pulse: ye,
-            treeLightsOn: Ye,
-            santaDistricts: me
-          }), le && (0, Ge.jsxs)(tP.e, {
+          children: [(0, GE.jsx)(rm, {
+            controller: mE,
+            market: XE,
+            hint: uE,
+            pulse: pE,
+            treeLightsOn: lE,
+            santaDistricts: ME
+          }), DE && (0, GE.jsxs)(Um.e, {
             level: 3,
             surface: "hud",
-            className: te()("SecretSantaMapLegend", {
-              Empty: 0 === me.length
+            className: UE()("SecretSantaMapLegend", {
+              Empty: 0 === ME.length
             }),
-            children: [(0, Ge.jsx)("span", {
+            children: [(0, GE.jsx)("span", {
               className: "SecretSantaMapLegendSwatch",
               "aria-hidden": "true",
-              children: (0, Ge.jsx)(fe.b, {
-                name: RP
+              children: (0, GE.jsx)(YE.d, {
+                name: cm
               })
-            }), (0, Ge.jsx)("span", {
-              children: Qe("secretSantaHud:santaArea")
+            }), (0, GE.jsx)("span", {
+              children: CE("secretSantaHud:santaArea")
             })]
           })]
         })
       })
     }
 
-    function MN(ee) {
-      const Pe = () => {
-        const Pe = ee.getBoundingClientRect();
-        let Ne = 0;
-        for (const ee of YN()) ee.left < Pe.right && ee.right > Pe.left && (Ne = Math.max(Ne, ee.bottom));
-        const Me = (0, ie.m)(Pe.left, Pe.right, Ne);
-        qN(ee, "--ss-map-top", Ne + 6), qN(ee, "--ss-map-bottom", null === Me ? null : (0, ie.h)(ee) - Me + 6)
+    function OX(EE) {
+      const mE = () => {
+        const mE = EE.getBoundingClientRect();
+        let XE = 0;
+        for (const EE of UX()) EE.left < mE.right && EE.right > mE.left && (XE = Math.max(XE, EE.bottom));
+        const uE = (0, rE.p)(mE.left, mE.right, XE);
+        pX(EE, "--ss-map-top", XE + 6), pX(EE, "--ss-map-bottom", null === uE ? null : (0, rE.k)(EE) - uE + 6)
       };
-      Pe();
-      const Ne = yN(Pe);
+      mE();
+      const XE = lX(mE);
       return {
-        layout: Pe,
+        layout: mE,
         clear: () => {
-          Ne(), ee.style.removeProperty("--ss-map-top"), ee.style.removeProperty("--ss-map-bottom")
+          XE(), EE.style.removeProperty("--ss-map-top"), EE.style.removeProperty("--ss-map-bottom")
         }
       }
     }
 
-    function qN(ee, Pe, Ne) {
-      const Me = null === Ne ? "" : `${Math.ceil(Ne)}px`;
-      ee.style.getPropertyValue(Pe) !== Me && ee.style.setProperty(Pe, Me)
+    function pX(EE, mE, XE) {
+      const uE = null === XE ? "" : `${Math.ceil(XE)}px`;
+      EE.style.getPropertyValue(mE) !== uE && EE.style.setProperty(mE, uE)
     }
 
-    function yN(ee) {
-      const Pe = document.querySelector(`.${yP.m}`),
-        Ne = new ResizeObserver(ee);
-      for (const ye of [document.querySelector(`.${yP.k}`), Pe]) ye && Ne.observe(ye);
-      const Me = new MutationObserver(ee),
-        qe = null === Pe || void 0 === Pe ? void 0 : Pe.querySelector(".TopRightElementsRight");
-      return qe && Me.observe(qe, {
+    function lX(EE) {
+      const mE = document.querySelector(`.${pm.x}`),
+        XE = new ResizeObserver(EE);
+      for (const pE of [document.querySelector(pm.v), mE]) pE && XE.observe(pE);
+      const uE = new MutationObserver(EE),
+        OE = null === mE || void 0 === mE ? void 0 : mE.querySelector(".TopRightElementsRight");
+      return OE && uE.observe(OE, {
         childList: !0,
         subtree: !0,
         characterData: !0
       }), () => {
-        Ne.disconnect(), Me.disconnect()
+        XE.disconnect(), uE.disconnect()
       }
     }
 
-    function YN() {
-      const ee = `.${yP.m}`,
-        Pe = document.querySelectorAll(`.${yP.k}, ${ee} .TopRightIcon, ${ee} .CondensedSocialBarInner`);
-      return Array.from(Pe, (ee => ee.getBoundingClientRect())).filter((ee => ee.width > 0 && ee.height > 0))
+    function UX() {
+      const EE = `.${pm.x}`,
+        mE = document.querySelectorAll(`${pm.v}, ${EE} .TopRightIcon, ${EE} .CondensedSocialBarInner`);
+      return Array.from(mE, (EE => EE.getBoundingClientRect())).filter((EE => EE.width > 0 && EE.height > 0))
     }
-    const tN = (0, qe.memo)((function(ee) {
+    const DX = (0, OE.memo)((function(EE) {
       let {
-        controller: Pe,
-        status: Ne,
-        endsAt: Me,
-        bells: ye,
-        treeLitAt: Ye,
-        rush: te,
-        rushBannerAt: le
-      } = ee;
+        controller: mE,
+        status: XE,
+        endsAt: uE,
+        bells: pE,
+        treeLitAt: lE,
+        rush: UE,
+        rushBannerAt: DE
+      } = EE;
       const {
-        t: se
-      } = (0, xe.D)(), [Qe, Re] = (0, qe.useState)(null);
-      return function(ee) {
-        (0, qe.useLayoutEffect)((() => {
-          if (!ee) return;
-          const Pe = document.documentElement;
-          let Ne = 0,
-            Me = window.innerWidth;
-          const qe = () => {
-              ee.style.removeProperty("top");
-              const Me = YN(),
-                qe = Array.from(ee.children).filter((ee => ee instanceof HTMLElement && !eN.some((Pe => ee.classList.contains(Pe))))),
-                ye = ee.getBoundingClientRect(),
-                Ye = ee => {
-                  const Pe = ye.left + ee.offsetLeft,
-                    Ne = ye.top + ee.offsetTop;
+        t: qE
+      } = (0, IE.F)(), [CE, cE] = (0, OE.useState)(null);
+      return function(EE) {
+        (0, OE.useLayoutEffect)((() => {
+          if (!EE) return;
+          const mE = document.documentElement;
+          let XE = 0,
+            uE = window.innerWidth;
+          const OE = () => {
+              EE.style.removeProperty("top");
+              const uE = UX(),
+                OE = Array.from(EE.children).filter((EE => EE instanceof HTMLElement && !mX.some((mE => EE.classList.contains(mE))))),
+                pE = EE.getBoundingClientRect(),
+                lE = EE => {
+                  const mE = pE.left + EE.offsetLeft,
+                    XE = pE.top + EE.offsetTop;
                   return {
-                    left: Pe,
-                    right: Pe + ee.offsetWidth,
-                    top: Ne,
-                    bottom: Ne + ee.offsetHeight
+                    left: mE,
+                    right: mE + EE.offsetWidth,
+                    top: XE,
+                    bottom: XE + EE.offsetHeight
                   }
                 },
-                te = qe.map(Ye);
-              let le = 0;
-              for (let ee = 0; ee < Me.length; ee++) {
-                let ee = le;
-                for (const Pe of te)
-                  for (const Ne of Me) {
-                    Pe.left < Ne.right + yP.j && Pe.right > Ne.left - yP.j && Pe.top + le < Ne.bottom + 4 && Pe.bottom + le > Ne.top && (ee = Math.max(ee, Math.ceil(Ne.bottom + 4 - Pe.top)))
+                UE = OE.map(lE);
+              let DE = 0;
+              for (let EE = 0; EE < uE.length; EE++) {
+                let EE = DE;
+                for (const mE of UE)
+                  for (const XE of uE) {
+                    mE.left < XE.right + pm.r && mE.right > XE.left - pm.r && mE.top + DE < XE.bottom + 4 && mE.bottom + DE > XE.top && (EE = Math.max(EE, Math.ceil(XE.bottom + 4 - mE.top)))
                   }
-                if (ee === le) break;
-                le = ee
+                if (EE === DE) break;
+                DE = EE
               }
-              le > 0 && (ee.style.top = `${ee.getBoundingClientRect().top+le}px`);
-              const se = ee.querySelector(`:scope > .${TP}`),
-                Qe = Math.max(0, ...[...te, ...se ? [Ye(se)] : []].map((ee => ee.bottom - ye.top)));
-              (0, YP.m)(window.innerWidth, window.innerHeight) && !document.querySelector(".Chat.Chatting") && (Ne = Math.max(Ne, Math.ceil(ee.getBoundingClientRect().top + Qe)), Pe.style.setProperty("--ss-top-bar-bottom", `${Ne}px`))
+              DE > 0 && (EE.style.top = `${EE.getBoundingClientRect().top+DE}px`);
+              const qE = EE.querySelector(`:scope > .${Nm}`),
+                CE = Math.max(0, ...[...UE, ...qE ? [lE(qE)] : []].map((EE => EE.bottom - pE.top)));
+              (0, lm.r)(window.innerWidth, window.innerHeight) && !document.querySelector(".Chat.Chatting") && (XE = Math.max(XE, Math.ceil(EE.getBoundingClientRect().top + CE)), mE.style.setProperty("--ss-top-bar-bottom", `${XE}px`))
             },
-            ye = () => {
-              window.innerWidth !== Me && (Me = window.innerWidth, Ne = 0), qe()
+            pE = () => {
+              window.innerWidth !== uE && (uE = window.innerWidth, XE = 0), OE()
             };
-          qe();
-          const Ye = new ResizeObserver(qe);
-          Ye.observe(ee);
-          const te = yN(qe),
-            le = new MutationObserver((ee => {
-              ee.some((ee => {
-                const Pe = ee.target instanceof Element ? ee.target : ee.target.parentElement;
-                return !(null !== Pe && void 0 !== Pe && Pe.closest(".SecretSantaClock"))
-              })) && qe()
+          OE();
+          const lE = new ResizeObserver(OE);
+          lE.observe(EE);
+          const UE = lX(OE),
+            DE = new MutationObserver((EE => {
+              EE.some((EE => {
+                const mE = EE.target instanceof Element ? EE.target : EE.target.parentElement;
+                return !(null !== mE && void 0 !== mE && mE.closest(".SecretSantaClock"))
+              })) && OE()
             }));
-          le.observe(ee, {
+          DE.observe(EE, {
             childList: !0,
             subtree: !0,
             characterData: !0
           });
-          const se = new MutationObserver((ee => {
-              ee.some((ee => ee.target instanceof Element && ee.target.classList.contains("Chat"))) && qe()
+          const qE = new MutationObserver((EE => {
+              EE.some((EE => EE.target instanceof Element && EE.target.classList.contains("Chat"))) && OE()
             })),
-            Qe = document.querySelector(".TopLeftElements");
-          return Qe && se.observe(Qe, {
+            CE = document.querySelector(".TopLeftElements");
+          return CE && qE.observe(CE, {
             attributes: !0,
             attributeFilter: ["class"],
             subtree: !0
-          }), window.addEventListener("resize", ye), () => {
-            Ye.disconnect(), te(), le.disconnect(), se.disconnect(), window.removeEventListener("resize", ye), Pe.style.removeProperty("--ss-top-bar-bottom")
+          }), window.addEventListener("resize", pE), () => {
+            lE.disconnect(), UE(), DE.disconnect(), qE.disconnect(), window.removeEventListener("resize", pE), mE.style.removeProperty("--ss-top-bar-bottom")
           }
-        }), [ee])
-      }(Qe), (0, Ge.jsxs)("div", {
-        ref: Re,
+        }), [EE])
+      }(CE), (0, GE.jsxs)("div", {
+        ref: cE,
         className: "SecretSantaTop",
-        children: [(0, Ge.jsxs)(tP.e, {
+        children: [(0, GE.jsxs)(Um.e, {
           level: 3,
           surface: "hud",
           className: "SecretSantaTopBar",
-          children: [(0, Ge.jsx)(lN, {
-            endsAt: Me,
-            rush: te
-          }), Ne && (0, Ge.jsxs)("span", {
+          children: [(0, GE.jsx)(qX, {
+            endsAt: uE,
+            rush: UE
+          }), XE && (0, GE.jsxs)("span", {
             className: "SecretSantaScore",
-            children: [(0, Ge.jsxs)("span", {
+            children: [(0, GE.jsxs)("span", {
               className: "SecretSantaPoints",
-              children: [(0, Ge.jsx)(fe.b, {
+              children: [(0, GE.jsx)(YE.d, {
                 name: "star"
-              }), " ", Ne.santaStatusPoints]
-            }, Ne.santaStatusPoints), (0, Ge.jsx)("span", {
+              }), " ", XE.santaStatusPoints]
+            }, XE.santaStatusPoints), (0, GE.jsx)("span", {
               className: "SecretSantaRank",
-              children: se("secretSantaHud:rank", {
-                rank: Ne.santaStatusRank,
-                players: Ne.santaStatusPlayers
+              children: qE("secretSantaHud:rank", {
+                rank: XE.santaStatusRank,
+                players: XE.santaStatusPlayers
               })
             })]
           })]
-        }), Ne && (0, Ge.jsx)(sN, {
-          status: Ne,
-          bells: ye,
-          treeLitAt: Ye
-        }), (0, Ge.jsx)(oP, {
-          controller: Pe
-        }), (0, Ge.jsx)(XP, {
-          controller: Pe
-        }), (0, Ge.jsx)(BP, {
-          shownAt: le
-        }), (0, Ge.jsx)(UP, {
-          controller: Pe
+        }), XE && (0, GE.jsx)(CX, {
+          status: XE,
+          bells: pE,
+          treeLitAt: lE
+        }), (0, GE.jsx)(Fm, {
+          controller: mE
+        }), (0, GE.jsx)(om, {
+          controller: mE
+        }), (0, GE.jsx)(Vm, {
+          shownAt: DE
+        }), (0, GE.jsx)(gm, {
+          controller: mE
         })]
       })
     }));
 
-    function lN(ee) {
+    function qX(EE) {
       let {
-        endsAt: Pe,
-        rush: Ne
-      } = ee;
-      const Me = (0, lP.j)(Pe);
-      return 0 === Pe ? (0, Ge.jsx)("span", {
+        endsAt: mE,
+        rush: XE
+      } = EE;
+      const uE = (0, Dm.f)(mE);
+      return 0 === mE ? (0, GE.jsx)("span", {
         className: "SecretSantaClock"
-      }) : (0, Ge.jsxs)("span", {
-        className: te()("SecretSantaClock", {
-          Rush: Ne,
-          Urgent: Me <= 30
+      }) : (0, GE.jsxs)("span", {
+        className: UE()("SecretSantaClock", {
+          Rush: XE,
+          Urgent: uE <= 30
         }),
-        children: [(0, Ge.jsx)(fe.b, {
+        children: [(0, GE.jsx)(YE.d, {
           name: "stopwatch",
           className: "SecretSantaClockIcon",
           "aria-hidden": "true"
-        }), (0, Ge.jsx)("span", {
+        }), (0, GE.jsx)("span", {
           className: "SecretSantaClockBeat",
-          children: (0, lP.d)(Me)
-        }, Ne ? Me : void 0)]
+          children: (0, Dm.c)(uE)
+        }, XE ? uE : void 0)]
       })
     }
-    const sN = (0, qe.memo)((function(ee) {
+    const CX = (0, OE.memo)((function(EE) {
       let {
-        status: Pe,
-        bells: Ne,
-        treeLitAt: Me
-      } = ee;
+        status: mE,
+        bells: XE,
+        treeLitAt: uE
+      } = EE;
       const {
-        t: qe
-      } = (0, xe.D)(), ye = Math.min(2, Math.max(0, Pe.santaStatusHunters)), Ye = Pe.santaStatusScarf, te = (0, Ge.jsx)(WP, {
-        scarf: Ye,
-        hat: Pe.santaStatusHat
+        t: OE
+      } = (0, IE.F)(), pE = Math.min(2, Math.max(0, mE.santaStatusHunters)), lE = mE.santaStatusScarf, UE = (0, GE.jsx)(Qm, {
+        scarf: lE,
+        hat: mE.santaStatusHat
       });
-      let le = (0, Ge.jsx)("span", {
-        children: kP(qe("secretSantaHud:youWearLook", {
-          look: FP
-        }), te)
+      let DE = (0, GE.jsx)("span", {
+        children: Sm(OE("secretSantaHud:youWearLook", {
+          look: ym
+        }), UE)
       });
-      if (Pe.santaStatusKnown) {
-        const ee = Pe.santaStatusHatKnown ? kP(qe("secretSantaHud:spottedLook", {
-          look: FP
-        }), te) : kP(qe("secretSantaHud:spottedScarf", {
-          scarf: FP
-        }), (0, Ge.jsx)(ZP, {
-          scarf: Ye
+      if (mE.santaStatusKnown) {
+        const EE = mE.santaStatusHatKnown ? Sm(OE("secretSantaHud:spottedLook", {
+          look: ym
+        }), UE) : Sm(OE("secretSantaHud:spottedScarf", {
+          scarf: ym
+        }), (0, GE.jsx)(Hm, {
+          scarf: lE
         }));
-        le = (0, Ge.jsxs)("span", {
+        DE = (0, GE.jsxs)("span", {
           className: "SecretSantaSpotted",
-          children: [(0, Ge.jsx)(fe.b, {
+          children: [(0, GE.jsx)(YE.d, {
             name: "eye"
-          }), " ", ee]
+          }), " ", EE]
         })
       }
-      let se = null;
-      return 0 !== Me ? se = (0, Ge.jsx)(CP, {
-        litAt: Me,
-        hunters: ye
-      }) : 0 !== Ne ? se = (0, Ge.jsx)(aP, {
-        bells: Ne
-      }) : ye > 0 && (se = (0, Ge.jsxs)("span", {
+      let qE = null;
+      return 0 !== uE ? qE = (0, GE.jsx)(Ym, {
+        litAt: uE,
+        hunters: pE
+      }) : 0 !== XE ? qE = (0, GE.jsx)(tm, {
+        bells: XE
+      }) : pE > 0 && (qE = (0, GE.jsxs)("span", {
         className: "SecretSantaHuntedBanner",
-        children: [(0, Ge.jsx)(fe.b, {
+        children: [(0, GE.jsx)(YE.d, {
           name: "eyes",
           "aria-hidden": "true"
-        }), " ", qe(1 === ye ? "secretSantaHud:hunters1" : "secretSantaHud:hunters2")]
-      })), (0, Ge.jsxs)(tP.e, {
+        }), " ", OE(1 === pE ? "secretSantaHud:hunters1" : "secretSantaHud:hunters2")]
+      })), (0, GE.jsxs)(Um.e, {
         level: 3,
         surface: "hud",
         className: "SecretSantaYouTab",
-        children: [se, le]
-      }, ye)
+        children: [qE, DE]
+      }, pE)
     }));
-    var QN = Ne(3955);
-    const xN = [226, 36, 52],
-      RN = [246, 250, 255],
-      LN = [168, 214, 255],
-      mN = [24, 24, 28],
-      hN = [44, 44, 50],
-      uN = [112, 112, 122],
-      HN = [255, 112, 36];
+    var IX = XE(3930);
+    const cX = [226, 36, 52],
+      LX = [246, 250, 255],
+      MX = [168, 214, 255],
+      eX = [24, 24, 28],
+      AX = [44, 44, 50],
+      PX = [112, 112, 122],
+      oX = [255, 112, 36];
 
-    function XN(ee, Pe) {
-      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+    function JX(EE, mE) {
+      let XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
       return [{
         timeFraction: 0,
-        minColor: [ee[0], ee[1], ee[2], Ne],
-        maxColor: [Pe[0], Pe[1], Pe[2], Ne]
+        minColor: [EE[0], EE[1], EE[2], XE],
+        maxColor: [mE[0], mE[1], mE[2], XE]
       }, {
         timeFraction: 1,
-        minColor: [ee[0], ee[1], ee[2], 0],
-        maxColor: [Pe[0], Pe[1], Pe[2], 0]
+        minColor: [EE[0], EE[1], EE[2], 0],
+        maxColor: [mE[0], mE[1], mE[2], 0]
       }]
     }
 
-    function dN(ee, Pe, Ne) {
-      let [Me, qe, ye] = ee;
+    function TX(EE, mE, XE) {
+      let [uE, OE, pE] = EE;
       return {
-        pos1: [Me - Pe, qe, ye - Pe],
-        pos2: [Me + Pe, qe + Ne, ye + Pe]
+        pos1: [uE - mE, OE, pE - mE],
+        pos2: [uE + mE, OE + XE, pE + mE]
       }
     }
 
-    function VN(ee) {
-      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const Ne = .45 * Pe;
+    function yX(EE) {
+      let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const XE = .45 * mE;
       return [{
         texture: "square_particle",
-        ...dN(ee, Ne, 1.4 * Pe),
+        ...TX(EE, XE, 1.4 * mE),
         dir1: [-.7, .5, -.7],
         dir2: [.7, 1.4, .7],
         minEmitPower: .5,
         maxEmitPower: 1,
         minLifeTime: .8,
         maxLifeTime: 1.4,
-        minSize: .18 * Pe,
-        maxSize: .34 * Pe,
-        manualEmitCount: Math.round(26 * Pe),
+        minSize: .18 * mE,
+        maxSize: .34 * mE,
+        manualEmitCount: Math.round(26 * mE),
         gravity: [0, .6, 0],
         velocityGradients: [{
           timeFraction: 0,
@@ -2049,12 +2030,12 @@ export const modules = {
           factor: .2,
           factor2: .3
         }],
-        colorGradients: XN(hN, uN, .95),
+        colorGradients: JX(AX, PX, .95),
         hideDist: 48,
-        blendMode: QN.i.Standard
+        blendMode: IX.c.Standard
       }, {
         texture: "square_particle",
-        ...dN(ee, .6 * Ne, 1.2 * Pe),
+        ...TX(EE, .6 * XE, 1.2 * mE),
         dir1: [-1.4, 1.2, -1.4],
         dir2: [1.4, 2.6, 1.4],
         minEmitPower: 1.2,
@@ -2063,7 +2044,7 @@ export const modules = {
         maxLifeTime: 1,
         minSize: .1,
         maxSize: .18,
-        manualEmitCount: Math.round(14 * Pe),
+        manualEmitCount: Math.round(14 * mE),
         gravity: [0, -14, 0],
         velocityGradients: [{
           timeFraction: 0,
@@ -2072,18 +2053,18 @@ export const modules = {
         }],
         colorGradients: [{
           timeFraction: 0,
-          minColor: [mN[0], mN[1], mN[2], 1],
+          minColor: [eX[0], eX[1], eX[2], 1],
           maxColor: [58, 52, 48, 1]
         }, {
           timeFraction: 1,
-          minColor: [mN[0], mN[1], mN[2], 1],
+          minColor: [eX[0], eX[1], eX[2], 1],
           maxColor: [58, 52, 48, 1]
         }],
         hideDist: 48,
-        blendMode: QN.i.Standard
+        blendMode: IX.c.Standard
       }, {
         texture: "glint",
-        ...dN(ee, .7 * Ne, 1.2 * Pe),
+        ...TX(EE, .7 * XE, 1.2 * mE),
         dir1: [-.8, .8, -.8],
         dir2: [.8, 2, .8],
         minEmitPower: .6,
@@ -2092,23 +2073,23 @@ export const modules = {
         maxLifeTime: .8,
         minSize: .06,
         maxSize: .14,
-        manualEmitCount: Math.round(6 * Pe),
+        manualEmitCount: Math.round(6 * mE),
         gravity: [0, 1, 0],
         velocityGradients: [{
           timeFraction: 0,
           factor: 1,
           factor2: 1
         }],
-        colorGradients: XN(HN, xN),
+        colorGradients: JX(oX, cX),
         hideDist: 48,
-        blendMode: QN.i.Add
+        blendMode: IX.c.Add
       }]
     }
 
-    function FN(ee, Pe) {
+    function bX(EE, mE) {
       return {
         texture: "glint",
-        ...dN(ee, .9, 1.9),
+        ...TX(EE, .9, 1.9),
         dir1: [-.5, .6, -.5],
         dir2: [.5, 1.6, .5],
         minEmitPower: .6,
@@ -2117,41 +2098,41 @@ export const modules = {
         maxLifeTime: 1.5,
         minSize: .05,
         maxSize: .13,
-        manualEmitCount: Pe,
+        manualEmitCount: mE,
         gravity: [0, .4, 0],
         velocityGradients: [{
           timeFraction: 0,
           factor: 1,
           factor2: 1
         }],
-        colorGradients: XN(RN, LN),
+        colorGradients: JX(LX, MX),
         hideDist: 16,
-        blendMode: QN.i.Add
+        blendMode: IX.c.Add
       }
     }
-    var SN = Ne(99);
-    const ZN = "harp_pling",
-      jN = "cloth1",
-      KN = [
+    var HX = XE(129);
+    const hX = "harp_pling",
+      jX = "cloth1",
+      zX = [
         [0, .55, 1],
         [110, .55, 1.5]
       ],
-      zN = [
+      QX = [
         [0, .5, 1],
         [85, .5, 1.26],
         [170, .5, 1.5],
         [255, .45, 2]
       ],
-      WN = [
+      SX = [
         [0, .5, 1.5],
         [85, .45, 2]
       ],
-      kN = [
+      iX = [
         [0, .4, .75],
         [170, .4, .63]
       ],
-      DN = "keysJingle",
-      JN = [
+      sX = "keysJingle",
+      RX = [
         [],
         [
           [.45, 1]
@@ -2161,8 +2142,8 @@ export const modules = {
           [.4, 1.6]
         ]
       ],
-      vN = [.6, 1.35],
-      pN = [
+      BX = [.6, 1.35],
+      fX = [
         [0, .5, 1],
         [70, .5, 1.26],
         [140, .5, 1.5],
@@ -2170,15 +2151,15 @@ export const modules = {
         [280, .45, 2.52]
       ];
 
-    function AN(ee, Pe) {
-      return 1 === Pe ? ee : {
-        ...ee,
-        manualEmitCount: Math.max(1, Math.round(ee.manualEmitCount * Pe))
+    function KX(EE, mE) {
+      return 1 === mE ? EE : {
+        ...EE,
+        manualEmitCount: Math.max(1, Math.round(EE.manualEmitCount * mE))
       }
     }
-    class nN {
-      constructor(ee, Pe) {
-        this.api = ee, this.localPlayerId = Pe, this.layers = [{
+    class gX {
+      constructor(EE, mE) {
+        this.api = EE, this.localPlayerId = mE, this.layers = [{
           sound: null,
           volume: 0,
           target: 0,
@@ -2188,200 +2169,200 @@ export const modules = {
           volume: 0,
           target: 0,
           rate: 1
-        }], this.timers = new Set, this.camera = [0, 0, 0], this.look = [0, 0, 1], this.hint = null, this.spotted = !1, this.hatSpotted = !1, this.bells = 0, this.rush = !1, this.lastFrameAt = 0, this.particleShare = (0, SN.isMobile)() ? .6 : 1, ee.preloadSounds([ZN, DN, jN])
+        }], this.timers = new Set, this.camera = [0, 0, 0], this.look = [0, 0, 1], this.hint = null, this.spotted = !1, this.hatSpotted = !1, this.bells = 0, this.rush = !1, this.lastFrameAt = 0, this.particleShare = (0, HX.isMobile)() ? .6 : 1, EE.preloadSounds([hX, sX, jX])
       }
       reset() {
         this.hint = null, this.spotted = !1, this.hatSpotted = !1, this.rush = !1, this.setBells(0)
       }
-      receiveHint(ee) {
-        const Pe = this.hint;
-        this.hint = ee, "none" !== ee.santaHintState && (Pe && Pe.santaHintContract === ee.santaHintContract ? null === Pe.santaHintScarf && null !== ee.santaHintScarf ? this.play(zN) : null === Pe.santaHintHat && null !== ee.santaHintHat && this.play(WN) : this.play(KN))
+      receiveHint(EE) {
+        const mE = this.hint;
+        this.hint = EE, "none" !== EE.santaHintState && (mE && mE.santaHintContract === EE.santaHintContract ? null === mE.santaHintScarf && null !== EE.santaHintScarf ? this.play(QX) : null === mE.santaHintHat && null !== EE.santaHintHat && this.play(SX) : this.play(zX))
       }
-      receiveStatus(ee) {
-        (ee.santaStatusKnown && !this.spotted || ee.santaStatusHatKnown && !this.hatSpotted) && this.play(kN), this.spotted = ee.santaStatusKnown, this.hatSpotted = ee.santaStatusHatKnown;
-        const Pe = !0 === ee.santaStatusRush;
-        if (Pe !== this.rush) {
-          if (this.rush = Pe, Pe) {
-            const [ee, Pe] = vN;
-            this.api.playSound(this.localPlayerId, DN, ee, Pe), this.play(pN)
+      receiveStatus(EE) {
+        (EE.santaStatusKnown && !this.spotted || EE.santaStatusHatKnown && !this.hatSpotted) && this.play(iX), this.spotted = EE.santaStatusKnown, this.hatSpotted = EE.santaStatusHatKnown;
+        const mE = !0 === EE.santaStatusRush;
+        if (mE !== this.rush) {
+          if (this.rush = mE, mE) {
+            const [EE, mE] = BX;
+            this.api.playSound(this.localPlayerId, sX, EE, mE), this.play(fX)
           }
           this.setBells(this.bells)
         }
       }
       wrapStarted() {
-        this.api.playSound(this.localPlayerId, jN, .5, 1.2)
+        this.api.playSound(this.localPlayerId, jX, .5, 1.2)
       }
-      setBells(ee) {
-        this.bells = ee;
-        const Pe = JN[ee],
-          [Ne, Me] = this.rush ? [1.25, 1.2] : [1, 1];
-        this.layers.forEach(((ee, qe) => {
-          var ye;
-          const [Ye, te] = null !== (ye = Pe[qe]) && void 0 !== ye ? ye : [0, 1], le = Math.min(1, Ye * Ne), se = te * Me;
-          var Qe;
-          (0 === le && ee.target > 0 && ee.sound && this.stopLater(ee), ee.target = le, le > 0 && se !== ee.rate) && (ee.rate = se, null === (Qe = ee.sound) || void 0 === Qe || Qe.rate(se))
+      setBells(EE) {
+        this.bells = EE;
+        const mE = RX[EE],
+          [XE, uE] = this.rush ? [1.25, 1.2] : [1, 1];
+        this.layers.forEach(((EE, OE) => {
+          var pE;
+          const [lE, UE] = null !== (pE = mE[OE]) && void 0 !== pE ? pE : [0, 1], DE = Math.min(1, lE * XE), qE = UE * uE;
+          var CE;
+          (0 === DE && EE.target > 0 && EE.sound && this.stopLater(EE), EE.target = DE, DE > 0 && qE !== EE.rate) && (EE.rate = qE, null === (CE = EE.sound) || void 0 === CE || CE.rate(qE))
         }))
       }
-      receiveFx(ee) {
+      receiveFx(EE) {
         let {
-          santaFxKind: Pe,
-          santaFxAt: Ne
-        } = ee;
+          santaFxKind: mE,
+          santaFxAt: XE
+        } = EE;
         if (this.api.particlesEnabled())
-          if ("caughtSanta" === Pe) Ne && this.burst(VN(Ne));
-          else if ("toTunnel" === Pe) this.later(300, (() => {
-          const [ee, Pe, Ne] = this.ahead();
-          this.burst([FN([ee, Pe - 1, Ne], 36)])
+          if ("caughtSanta" === mE) XE && this.burst(yX(XE));
+          else if ("toTunnel" === mE) this.later(300, (() => {
+          const [EE, mE, XE] = this.ahead();
+          this.burst([bX([EE, mE - 1, XE], 36)])
         }));
         else {
-          const [ee, Pe, Ne] = this.ahead();
-          this.burst(VN([ee, Pe - .6, Ne], .8))
+          const [EE, mE, XE] = this.ahead();
+          this.burst(yX([EE, mE - .6, XE], .8))
         }
       }
-      frame(ee) {
+      frame(EE) {
         const {
-          cameraPosition: Pe,
-          cameraDirection: Ne
-        } = ee;
-        this.camera[0] = Pe[0], this.camera[1] = Pe[1], this.camera[2] = Pe[2], this.look[0] = Ne[0], this.look[1] = Ne[1], this.look[2] = Ne[2];
-        const Me = performance.now(),
-          qe = Math.min(.1, (Me - (this.lastFrameAt || Me)) / 1e3);
-        this.lastFrameAt = Me;
-        for (const Ye of this.layers) {
-          if (0 === Ye.volume && 0 === Ye.target && !Ye.sound) continue;
-          Ye.target > 0 && !Ye.sound && (Ye.sound = this.api.playSound(this.localPlayerId, DN, 0, Ye.rate, void 0, !0));
-          const ee = (Ye.target > Ye.volume ? 3 : 1.2) * qe;
-          var ye;
-          if (Ye.volume = Ye.target > Ye.volume ? Math.min(Ye.target, Ye.volume + ee) : Math.max(Ye.target, Ye.volume - ee), Ye.volume <= 0 && 0 === Ye.target) this.silence(Ye);
-          else null === (ye = Ye.sound) || void 0 === ye || ye.setRelativeVolume(Ye.volume)
+          cameraPosition: mE,
+          cameraDirection: XE
+        } = EE;
+        this.camera[0] = mE[0], this.camera[1] = mE[1], this.camera[2] = mE[2], this.look[0] = XE[0], this.look[1] = XE[1], this.look[2] = XE[2];
+        const uE = performance.now(),
+          OE = Math.min(.1, (uE - (this.lastFrameAt || uE)) / 1e3);
+        this.lastFrameAt = uE;
+        for (const lE of this.layers) {
+          if (0 === lE.volume && 0 === lE.target && !lE.sound) continue;
+          lE.target > 0 && !lE.sound && (lE.sound = this.api.playSound(this.localPlayerId, sX, 0, lE.rate, void 0, !0));
+          const EE = (lE.target > lE.volume ? 3 : 1.2) * OE;
+          var pE;
+          if (lE.volume = lE.target > lE.volume ? Math.min(lE.target, lE.volume + EE) : Math.max(lE.target, lE.volume - EE), lE.volume <= 0 && 0 === lE.target) this.silence(lE);
+          else null === (pE = lE.sound) || void 0 === pE || pE.setRelativeVolume(lE.volume)
         }
       }
       dispose() {
-        for (const ee of this.timers) window.clearTimeout(ee);
+        for (const EE of this.timers) window.clearTimeout(EE);
         this.timers.clear();
-        for (const ee of this.layers) ee.target = 0, this.silence(ee)
+        for (const EE of this.layers) EE.target = 0, this.silence(EE)
       }
-      silence(ee) {
-        var Pe;
-        null === (Pe = ee.sound) || void 0 === Pe || Pe.stop(), ee.sound = null, ee.volume = 0
+      silence(EE) {
+        var mE;
+        null === (mE = EE.sound) || void 0 === mE || mE.stop(), EE.sound = null, EE.volume = 0
       }
-      stopLater(ee) {
-        const Pe = ee.sound,
-          Ne = window.setTimeout((() => {
-            this.timers.delete(Ne), ee.sound === Pe && 0 === ee.target && this.silence(ee)
-          }), ee.volume / 1.2 * 1e3 + 150);
-        this.timers.add(Ne)
+      stopLater(EE) {
+        const mE = EE.sound,
+          XE = window.setTimeout((() => {
+            this.timers.delete(XE), EE.sound === mE && 0 === EE.target && this.silence(EE)
+          }), EE.volume / 1.2 * 1e3 + 150);
+        this.timers.add(XE)
       }
       ahead() {
-        const [ee, Pe, Ne] = this.camera, [Me, qe, ye] = this.look;
-        return [ee + 1.8 * Me, Pe + 1.8 * qe - .35, Ne + 1.8 * ye]
+        const [EE, mE, XE] = this.camera, [uE, OE, pE] = this.look;
+        return [EE + 1.8 * uE, mE + 1.8 * OE - .35, XE + 1.8 * pE]
       }
-      later(ee, Pe) {
-        const Ne = window.setTimeout((() => {
-          this.timers.delete(Ne), Pe()
-        }), ee);
-        this.timers.add(Ne)
+      later(EE, mE) {
+        const XE = window.setTimeout((() => {
+          this.timers.delete(XE), mE()
+        }), EE);
+        this.timers.add(XE)
       }
-      play(ee) {
-        for (const [Pe, Ne, Me] of ee) 0 === Pe ? this.api.playSound(this.localPlayerId, ZN, Ne, Me) : this.later(Pe, (() => {
-          this.api.playSound(this.localPlayerId, ZN, Ne, Me)
+      play(EE) {
+        for (const [mE, XE, uE] of EE) 0 === mE ? this.api.playSound(this.localPlayerId, hX, XE, uE) : this.later(mE, (() => {
+          this.api.playSound(this.localPlayerId, hX, XE, uE)
         }))
       }
-      burst(ee) {
-        for (const Pe of ee) this.api.playParticleEffect(AN(Pe, this.particleShare))
+      burst(EE) {
+        for (const mE of EE) this.api.playParticleEffect(KX(mE, this.particleShare))
       }
     }
-    class UN {
-      constructor(ee) {
-        this.api = ee, this.wait = null
+    class WX {
+      constructor(EE) {
+        this.api = EE, this.wait = null
       }
-      qR(ee) {
-        const Pe = performance.now();
+      RI(EE) {
+        const mE = performance.now();
         this.wait = {
-          min: ee.santaFlyoverMin,
-          max: ee.santaFlyoverMax,
-          start: ee.santaFlyoverStart,
-          until: Pe + ee.santaFlyoverWaitMs,
+          min: EE.santaFlyoverMin,
+          max: EE.santaFlyoverMax,
+          start: EE.santaFlyoverStart,
+          until: mE + EE.santaFlyoverWaitMs,
           loadedAt: null,
           settledFrames: 0,
-          lastFrameAt: Pe
+          lastFrameAt: mE
         }
       }
-      frame(ee) {
-        const Pe = this.wait;
-        if (!Pe) return;
-        const Ne = performance.now(),
-          Me = Ne - Pe.lastFrameAt;
-        Pe.lastFrameAt = Ne, Ne > Pe.until ? this.wait = null : null !== Pe.loadedAt ? (Pe.settledFrames = Me <= 60 ? Pe.settledFrames + 1 : 0, Pe.settledFrames >= 6 && Ne - Pe.loadedAt >= 300 && (this.wait = null, this.api.sendMessageToServer("secretSantaFlyoverReady", null))) : ee && this.isLoaded(Pe, ee) && (Pe.loadedAt = Ne)
+      frame(EE) {
+        const mE = this.wait;
+        if (!mE) return;
+        const XE = performance.now(),
+          uE = XE - mE.lastFrameAt;
+        mE.lastFrameAt = XE, XE > mE.until ? this.wait = null : null !== mE.loadedAt ? (mE.settledFrames = uE <= 60 ? mE.settledFrames + 1 : 0, mE.settledFrames >= 6 && XE - mE.loadedAt >= 300 && (this.wait = null, this.api.sendMessageToServer("secretSantaFlyoverReady", null))) : EE && this.isLoaded(mE, EE) && (mE.loadedAt = XE)
       }
-      isLoaded(ee, Pe) {
+      isLoaded(EE, mE) {
         let {
-          min: Ne,
-          max: Me,
-          start: qe
-        } = ee;
-        if (Pe[0] < Ne[0] || Pe[0] > Me[0] || Pe[2] < Ne[2] || Pe[2] > Me[2]) return !1;
-        const ye = be.d.ix,
-          Ye = ee => ee.map((ee => Math.floor(ee / ye))),
-          te = [Ye(Pe), Ye(qe)],
-          [le, se] = [Ye(Ne), Ye(Me)];
-        for (let Qe = le[0]; Qe <= se[0]; Qe++)
-          for (let ee = le[1]; ee <= se[1]; ee++)
-            for (let Pe = le[2]; Pe <= se[2]; Pe++) {
-              if (te.some((Ne => {
-                  let [Me, qe, ye] = Ne;
-                  return (Qe - Me) ** 2 + (ee - qe) ** 2 + (Pe - ye) ** 2 <= 4
-                })) && !this.api.isBlockInLoadedChunk(Qe * ye, ee * ye, Pe * ye)) return !1
+          min: XE,
+          max: uE,
+          start: OE
+        } = EE;
+        if (mE[0] < XE[0] || mE[0] > uE[0] || mE[2] < XE[2] || mE[2] > uE[2]) return !1;
+        const pE = tE.f.hI,
+          lE = EE => EE.map((EE => Math.floor(EE / pE))),
+          UE = [lE(mE), lE(OE)],
+          [DE, qE] = [lE(XE), lE(uE)];
+        for (let CE = DE[0]; CE <= qE[0]; CE++)
+          for (let EE = DE[1]; EE <= qE[1]; EE++)
+            for (let mE = DE[2]; mE <= qE[2]; mE++) {
+              if (UE.some((XE => {
+                  let [uE, OE, pE] = XE;
+                  return (CE - uE) ** 2 + (EE - OE) ** 2 + (mE - pE) ** 2 <= 4
+                })) && !this.api.isBlockInLoadedChunk(CE * pE, EE * pE, mE * pE)) return !1
             }
         return !0
       }
     }
-    var wN = Ne(1668);
-    class EN {
-      constructor(ee) {
-        this.api = ee, this.sent = null, this.timer = null, this.recheck = setInterval((() => {
-          this.Tx()
+    var xX = XE(1661);
+    class NX {
+      constructor(EE) {
+        this.api = EE, this.sent = null, this.timer = null, this.recheck = setInterval((() => {
+          this.AI()
         }), 5e3), this.resized = () => {
           null !== this.timer && clearTimeout(this.timer), this.timer = setTimeout((() => {
-            this.timer = null, this.Tx()
+            this.timer = null, this.AI()
           }), 400)
-        }, window.addEventListener("resize", this.resized), this.Tx()
+        }, window.addEventListener("resize", this.resized), this.AI()
       }
       resend() {
-        this.sent = null, this.Tx()
+        this.sent = null, this.AI()
       }
       dispose() {
         window.removeEventListener("resize", this.resized), clearInterval(this.recheck), null !== this.timer && clearTimeout(this.timer)
       }
-      Tx() {
-        var ee, Pe, Ne;
-        const Me = (0, wN.eb)().gameRender(),
-          qe = null !== (ee = null === Me || void 0 === Me ? void 0 : Me.backing) && void 0 !== ee ? ee : null === Me || void 0 === Me ? void 0 : Me.canvas,
-          ye = null !== (Pe = null === qe || void 0 === qe ? void 0 : qe.width) && void 0 !== Pe ? Pe : 0,
-          Ye = null !== (Ne = null === qe || void 0 === qe ? void 0 : qe.height) && void 0 !== Ne ? Ne : 0;
-        if (ye <= 0 || Ye <= 0 || window.innerWidth <= 0 || window.innerHeight <= 0) return;
-        const te = window.innerWidth / window.innerHeight,
-          le = function(ee, Pe) {
-            const Ne = Math.max(ee, Pe);
-            return Ne < 1400 ? Math.pow(1400 / Ne, .45) : 1
-          }(ye, Ye),
-          se = this.sent;
-        if (se && Math.abs(te / se.aspect - 1) < .02 && Math.abs(le / se.tagScale - 1) < .02) return;
+      AI() {
+        var EE, mE, XE;
+        const uE = (0, xX.fb)().gameRender(),
+          OE = null !== (EE = null === uE || void 0 === uE ? void 0 : uE.backing) && void 0 !== EE ? EE : null === uE || void 0 === uE ? void 0 : uE.canvas,
+          pE = null !== (mE = null === OE || void 0 === OE ? void 0 : OE.width) && void 0 !== mE ? mE : 0,
+          lE = null !== (XE = null === OE || void 0 === OE ? void 0 : OE.height) && void 0 !== XE ? XE : 0;
+        if (pE <= 0 || lE <= 0 || window.innerWidth <= 0 || window.innerHeight <= 0) return;
+        const UE = window.innerWidth / window.innerHeight,
+          DE = function(EE, mE) {
+            const XE = Math.max(EE, mE);
+            return XE < 1400 ? Math.pow(1400 / XE, .45) : 1
+          }(pE, lE),
+          qE = this.sent;
+        if (qE && Math.abs(UE / qE.aspect - 1) < .02 && Math.abs(DE / qE.tagScale - 1) < .02) return;
         this.sent = {
-          aspect: te,
-          tagScale: le
+          aspect: UE,
+          tagScale: DE
         };
-        const Qe = {
-          santaViewAspect: te,
-          santaTagScale: le
+        const CE = {
+          santaViewAspect: UE,
+          santaTagScale: DE
         };
-        this.api.sendMessageToServer("secretSantaView", Qe)
+        this.api.sendMessageToServer("secretSantaView", CE)
       }
     }
-    var TN = Ne(66346),
-      oN = Ne(66349),
-      gN = Ne(41855);
-    const GN = [{
+    var FX = XE(64945),
+      wX = XE(64951),
+      GX = XE(41791);
+    const vX = [{
         icon: "user-secret",
         title: "secretSantaHud:introHideTitle",
         line: "secretSantaHud:introHide"
@@ -2395,554 +2376,330 @@ export const modules = {
         line: "secretSantaHud:introWatch",
         points: 100
       }],
-      rN = (0, qe.memo)((function() {
+      nX = (0, OE.memo)((function() {
         const {
-          t: ee
-        } = (0, xe.D)();
-        return (0, Ge.jsxs)("div", {
+          t: EE
+        } = (0, IE.F)();
+        return (0, GE.jsxs)("div", {
           className: "SecretSantaIntroSteps",
-          children: [GN.map((Pe => {
+          children: [vX.map((mE => {
             let {
-              icon: Ne,
-              title: Me,
-              line: qe,
-              points: ye
-            } = Pe;
-            return (0, Ge.jsxs)("div", {
+              icon: XE,
+              title: uE,
+              line: OE,
+              points: pE
+            } = mE;
+            return (0, GE.jsxs)("div", {
               className: "SecretSantaIntroStep",
-              children: [(0, Ge.jsx)(tP.e, {
+              children: [(0, GE.jsx)(Um.e, {
                 as: "span",
                 level: 2,
                 className: "SecretSantaIntroBadge",
-                children: (0, Ge.jsx)(fe.b, {
-                  name: Ne
+                children: (0, GE.jsx)(YE.d, {
+                  name: XE
                 })
-              }), (0, Ge.jsxs)("span", {
+              }), (0, GE.jsxs)("span", {
                 className: "SecretSantaIntroText",
-                children: [(0, Ge.jsx)("span", {
+                children: [(0, GE.jsx)("span", {
                   className: "SecretSantaIntroTitle",
-                  children: ee(Me)
-                }), (0, Ge.jsx)("span", {
+                  children: EE(uE)
+                }), (0, GE.jsx)("span", {
                   className: "SecretSantaIntroLine",
-                  children: ee(qe, {
-                    points: ye
+                  children: EE(OE, {
+                    points: pE
                   })
                 })]
               })]
-            }, Me)
-          })), (0, Ge.jsxs)("div", {
+            }, uE)
+          })), (0, GE.jsxs)("div", {
             className: "SecretSantaIntroCoal",
-            children: [(0, Ge.jsx)(fe.b, {
+            children: [(0, GE.jsx)(YE.d, {
               name: "coins",
               fixedWidth: !0
-            }), (0, Ge.jsx)("span", {
-              children: ee("secretSantaHud:introCoal")
+            }), (0, GE.jsx)("span", {
+              children: EE("secretSantaHud:introCoal")
             })]
           })]
         })
       })),
-      BN = "secretSantaIntroShown";
-    class CN {
+      VX = "secretSantaIntroShown";
+    class YX {
       constructor() {
-        this.element = null, this.fade = null, this.fadeLookedAt = -1 / 0, this.armedUntil = 0, this.stage = "off", this.stageAt = 0, this.introUntil = 0, this.snowCleared = !1, this.outFrom = 0, this.drawn = -1, this.drawnClosable = !1, this.bind = ee => {
-          this.element = ee, this.drawn = -1, this.drawnClosable = !1
+        this.element = null, this.fade = null, this.fadeLookedAt = -1 / 0, this.armedUntil = 0, this.stage = "off", this.stageAt = 0, this.introUntil = 0, this.snowCleared = !1, this.outFrom = 0, this.drawn = -1, this.drawnClosable = !1, this.bind = EE => {
+          this.element = EE, this.drawn = -1, this.drawnClosable = !1
         }
       }
       isFirstMatches() {
         return this.introCount() < 3
       }
-      receiveFlyover(ee) {
-        this.armedUntil = performance.now() + ee + 3e3
+      receiveFlyover(EE) {
+        this.armedUntil = performance.now() + EE + 3e3
       }
       close() {
-        const ee = performance.now();
-        this.closable(ee) && this.fadeOut(ee, 1)
+        const EE = performance.now();
+        this.closable(EE) && this.fadeOut(EE, 1)
       }
-      frame(ee) {
-        const Pe = performance.now(),
-          Ne = this.snowAlpha(Pe);
+      frame(EE) {
+        const mE = performance.now(),
+          XE = this.snowAlpha(mE);
         if ("off" === this.stage) {
-          if (!(Ne >= 1 && (!ee || Pe < this.armedUntil))) return void this.draw(0);
-          this.setStage("hold", Pe)
+          if (!(XE >= 1 && (!EE || mE < this.armedUntil))) return void this.draw(0);
+          this.setStage("hold", mE)
         }
-        const Me = Math.min(1, (Pe - this.stageAt) / 300);
+        const uE = Math.min(1, (mE - this.stageAt) / 300);
         if ("hold" === this.stage) {
-          if (Ne >= 1) return void this.draw(Me);
-          if (!(Pe < this.armedUntil)) return Ne > 0 ? void this.draw(Me * Ne) : (this.setStage("off", Pe), void this.draw(0));
-          this.armedUntil = 0, this.startIntro(Pe, Me)
+          if (XE >= 1) return void this.draw(uE);
+          if (!(mE < this.armedUntil)) return XE > 0 ? void this.draw(uE * XE) : (this.setStage("off", mE), void this.draw(0));
+          this.armedUntil = 0, this.startIntro(mE, uE)
         }
         if ("intro" === this.stage) {
-          if (this.drawClosable(this.closable(Pe)), this.snowCleared ||= Ne <= 0, !(Pe >= this.introUntil || this.snowCleared && Ne > 0)) return void this.draw(Me);
-          this.fadeOut(Pe, this.drawn)
+          if (this.drawClosable(this.closable(mE)), this.snowCleared ||= XE <= 0, !(mE >= this.introUntil || this.snowCleared && XE > 0)) return void this.draw(uE);
+          this.fadeOut(mE, this.drawn)
         }
-        const qe = this.outFrom * (1 - (Pe - this.stageAt) / 200);
-        qe <= 0 && this.setStage("off", Pe), this.draw(Math.max(0, qe))
+        const OE = this.outFrom * (1 - (mE - this.stageAt) / 200);
+        OE <= 0 && this.setStage("off", mE), this.draw(Math.max(0, OE))
       }
-      closable(ee) {
-        return "intro" === this.stage && ee - this.stageAt >= 1e3
+      closable(EE) {
+        return "intro" === this.stage && EE - this.stageAt >= 1e3
       }
-      setStage(ee, Pe) {
-        this.stage = ee, this.stageAt = Pe, this.drawClosable(!1)
+      setStage(EE, mE) {
+        this.stage = EE, this.stageAt = mE, this.drawClosable(!1)
       }
-      startIntro(ee, Pe) {
-        const Ne = this.introCount();
-        Qe.k.setItem(BN, Ne + 1), this.introUntil = ee + (Ne < 3 ? 9e3 : 3600), this.snowCleared = !1, this.setStage("intro", ee), this.stageAt = ee - 300 * Pe
+      startIntro(EE, mE) {
+        const XE = this.introCount();
+        CE.f.setItem(VX, XE + 1), this.introUntil = EE + (XE < 3 ? 9e3 : 3600), this.snowCleared = !1, this.setStage("intro", EE), this.stageAt = EE - 300 * mE
       }
-      fadeOut(ee, Pe) {
-        this.outFrom = Math.max(0, Pe), this.setStage("out", ee)
+      fadeOut(EE, mE) {
+        this.outFrom = Math.max(0, mE), this.setStage("out", EE)
       }
       introCount() {
-        var ee;
-        return null !== (ee = Qe.k.getItem(BN)) && void 0 !== ee ? ee : 0
+        var EE;
+        return null !== (EE = CE.f.getItem(VX)) && void 0 !== EE ? EE : 0
       }
-      snowAlpha(ee) {
-        var Pe, Ne, Me, qe;
-        (null === (Pe = this.fade) || void 0 === Pe || !Pe.isConnected) && ee - this.fadeLookedAt >= 250 && (this.fadeLookedAt = ee, this.fade = document.querySelector(`[${gN.b}]`));
-        const ye = null === (Ne = this.fade) || void 0 === Ne ? void 0 : Ne.style;
-        if (!ye || "none" === ye.display) return 0;
-        const Ye = null !== (Me = null === (qe = ye.backgroundColor.match(/\d+/g)) || void 0 === qe ? void 0 : qe.slice(0, 3).map(Number)) && void 0 !== Me ? Me : [];
-        return 3 === Ye.length && Ye.every((ee => ee >= 200)) && Number(ye.opacity) || 0
+      snowAlpha(EE) {
+        var mE, XE, uE, OE;
+        (null === (mE = this.fade) || void 0 === mE || !mE.isConnected) && EE - this.fadeLookedAt >= 250 && (this.fadeLookedAt = EE, this.fade = document.querySelector(`[${GX.d}]`));
+        const pE = null === (XE = this.fade) || void 0 === XE ? void 0 : XE.style;
+        if (!pE || "none" === pE.display) return 0;
+        const lE = null !== (uE = null === (OE = pE.backgroundColor.match(/\d+/g)) || void 0 === OE ? void 0 : OE.slice(0, 3).map(Number)) && void 0 !== uE ? uE : [];
+        return 3 === lE.length && lE.every((EE => EE >= 200)) && Number(pE.opacity) || 0
       }
-      draw(ee) {
-        const Pe = Math.round(100 * ee) / 100;
-        this.element && Pe !== this.drawn && (this.drawn = Pe, this.element.style.opacity = String(Pe), this.element.style.display = Pe > 0 ? "flex" : "none")
+      draw(EE) {
+        const mE = Math.round(100 * EE) / 100;
+        this.element && mE !== this.drawn && (this.drawn = mE, this.element.style.opacity = String(mE), this.element.style.display = mE > 0 ? "flex" : "none")
       }
-      drawClosable(ee) {
-        this.element && ee !== this.drawnClosable && (this.drawnClosable = ee, this.element.classList.toggle("Closable", ee))
+      drawClosable(EE) {
+        this.element && EE !== this.drawnClosable && (this.drawnClosable = EE, this.element.classList.toggle("Closable", EE))
       }
     }
-    const fN = (0, qe.memo)((function(ee) {
+    const kX = (0, OE.memo)((function(EE) {
         let {
-          controller: Pe
-        } = ee;
+          controller: mE
+        } = EE;
         const {
-          t: Ne
-        } = (0, xe.D)(), {
-          isTouchScreen: Me
-        } = (0, le.m)(["isTouchScreen"]), ye = (0, se.v)();
-        return (0, qe.useEffect)((() => {
-          const ee = () => {
-            Pe.close()
+          t: XE
+        } = (0, IE.F)(), {
+          isTouchScreen: uE
+        } = (0, DE.m)(["isTouchScreen"]), pE = (0, qE.w)();
+        return (0, OE.useEffect)((() => {
+          const EE = () => {
+            mE.close()
           };
-          return window.addEventListener("pointerdown", ee, !0), () => {
-            window.removeEventListener("pointerdown", ee, !0)
+          return window.addEventListener("pointerdown", EE, !0), () => {
+            window.removeEventListener("pointerdown", EE, !0)
           }
-        }), [Pe]), (0, Ge.jsx)("div", {
-          ref: Pe.bind,
+        }), [mE]), (0, GE.jsx)("div", {
+          ref: mE.bind,
           className: "SecretSantaSnowTitle",
           "data-camera-keeper": "",
           "aria-hidden": "true",
-          children: (0, Ge.jsxs)(tP.e, {
+          children: (0, GE.jsxs)(Um.e, {
             level: 3,
             surface: "panel",
             className: "SecretSantaSnowTitleCard",
-            children: [(0, Ge.jsxs)("div", {
+            children: [(0, GE.jsxs)("div", {
               className: "SecretSantaSnowTitleName",
-              children: [(0, Ge.jsx)(fe.b, {
+              children: [(0, GE.jsx)(YE.d, {
                 name: "hat-santa",
                 className: "SecretSantaSnowTitleIcon"
-              }), Ne("secretSantaHud:titleName")]
-            }), (0, Ge.jsx)(rN, {}), !ye && (0, Ge.jsxs)("div", {
+              }), XE("secretSantaHud:titleName")]
+            }), (0, GE.jsx)(nX, {}), !pE && (0, GE.jsxs)("div", {
               className: "SecretSantaSnowTitleClose",
-              children: [(0, Ge.jsx)(fe.b, {
-                name: Me ? "hand-back-point-up" : "computer-mouse"
-              }), Ne(Me ? "secretSantaHud:cardCloseTouch" : "secretSantaHud:cardClose")]
+              children: [(0, GE.jsx)(YE.d, {
+                name: uE ? "hand-back-point-up" : "computer-mouse"
+              }), XE(uE ? "secretSantaHud:cardCloseTouch" : "secretSantaHud:cardClose")]
             })]
           })
         })
       })),
-      IN = "SecretSantaMode";
+      rX = "SecretSantaMode";
 
-    function iN(ee) {
-      document.body.classList.toggle("SecretSantaPodium", ee)
+    function ZX(EE) {
+      document.body.classList.toggle("SecretSantaPodium", EE)
     }
-    const ON = function(ee, Pe, Ne, Me) {
+    const dX = function(EE, mE, XE, uE) {
       let {
-        localPlayerId: Ye
-      } = Me;
-      const te = new oe((() => {
-          var ee;
-          null === (ee = Re) || void 0 === ee || ee.wrapStarted()
+        localPlayerId: lE
+      } = uE;
+      const UE = new FE((() => {
+          var EE;
+          null === (EE = cE) || void 0 === EE || EE.wrapStarted()
         })),
-        le = new CN,
-        se = [0, 0, 0];
-      let Qe = null,
-        xe = null,
-        Re = null,
-        Le = null,
-        me = null,
-        he = null,
-        ue = null,
-        He = null;
-      const Xe = ee => {
-          Qe && null !== ee && ee !== Ye && !He && (He = {
-            target: ee,
+        DE = new YX,
+        qE = [0, 0, 0];
+      let CE = null,
+        IE = null,
+        cE = null,
+        LE = null,
+        ME = null,
+        eE = null,
+        AE = null,
+        PE = null;
+      const oE = EE => {
+          CE && null !== EE && EE !== lE && !PE && (PE = {
+            target: EE,
             at: performance.now(),
             first: null
           })
         },
-        de = (ee, Pe) => {
-          He = null, te.pressGift(ee.at, Pe)
+        JE = (EE, mE) => {
+          PE = null, UE.pressGift(EE.at, mE)
         },
-        Ve = (ee, Pe, Ne) => {
-          const Me = [0, 0, 0];
-          Ne && ee.readDrawnPosition(Pe.target, Me) ? Pe.first ? de(Pe, function(ee, Pe, Ne, Me) {
-            const qe = Ne[0] - ee[0],
-              ye = Ne[1] - ee[1],
-              Ye = Ne[2] - ee[2],
-              te = Math.hypot(qe, ye, Ye);
-            return 0 === te || Me <= 0 ? {
-              distance: te,
+        TE = (EE, mE, XE) => {
+          const uE = [0, 0, 0];
+          XE && EE.readDrawnPosition(mE.target, uE) ? mE.first ? JE(mE, function(EE, mE, XE, uE) {
+            const OE = XE[0] - EE[0],
+              pE = XE[1] - EE[1],
+              lE = XE[2] - EE[2],
+              UE = Math.hypot(OE, pE, lE);
+            return 0 === UE || uE <= 0 ? {
+              distance: UE,
               awaySpeed: 0
             } : {
-              distance: te,
-              awaySpeed: (qe * (Ne[0] - Pe[0]) + ye * (Ne[1] - Pe[1]) + Ye * (Ne[2] - Pe[2])) / te / Me
+              distance: UE,
+              awaySpeed: (OE * (XE[0] - mE[0]) + pE * (XE[1] - mE[1]) + lE * (XE[2] - mE[2])) / UE / uE
             }
-          }(Ne, Pe.first.pos, Me, (performance.now() - Pe.first.at) / 1e3)) : Pe.first = {
-            pos: Me,
+          }(XE, mE.first.pos, uE, (performance.now() - mE.first.at) / 1e3)) : mE.first = {
+            pos: uE,
             at: performance.now()
-          } : de(Pe, null)
+          } : JE(mE, null)
         };
       return {
-        onCreate: ee => {
-          Qe = ee, document.body.classList.add(IN), Re = new nN(ee, Ye), Le = new TN.e(ee, oN.g), me = new UN(ee), he = new EN(ee);
-          const Pe = new MP(ee, (Pe => {
-            const Ne = {
-              santaGiveTarget: Pe
+        onCreate: EE => {
+          CE = EE, document.body.classList.add(rX), cE = new gX(EE, lE), LE = new FX.c(EE, wX.h), ME = new WX(EE), eE = new NX(EE);
+          const mE = new um(EE, (mE => {
+            const XE = {
+              santaGiveTarget: mE
             };
-            ee.sendMessageToServer("secretSantaGive", Ne), Xe(Pe)
+            EE.sendMessageToServer("secretSantaGive", XE), oE(mE)
           }));
-          ue = Pe, xe = (0, ye.P)((0, qe.createElement)(qe.Fragment, null, (0, qe.createElement)(PN, {
-            controller: te
-          }), (0, qe.createElement)(ce, {
-            controller: te,
-            aim: Pe
-          }), (0, qe.createElement)(Be, {
-            controller: te
-          }), (0, qe.createElement)(fN, {
-            controller: le
+          AE = mE, IE = (0, pE.P)((0, OE.createElement)(OE.Fragment, null, (0, OE.createElement)(XX, {
+            controller: UE
+          }), (0, OE.createElement)(dE, {
+            controller: UE,
+            aim: mE
+          }), (0, OE.createElement)(nE, {
+            controller: UE
+          }), (0, OE.createElement)(kX, {
+            controller: DE
           })))
         },
         onClose: () => {
-          var ee, Pe, Ne, Me, qe;
-          document.body.classList.remove(IN), iN(!1), null === (ee = xe) || void 0 === ee || ee(), xe = null, te.dispose(), null === (Pe = Re) || void 0 === Pe || Pe.dispose(), Re = null, null === (Ne = Le) || void 0 === Ne || Ne.dispose(), Le = null, me = null, null === (Me = he) || void 0 === Me || Me.dispose(), he = null, null === (qe = ue) || void 0 === qe || qe.dispose(), ue = null, Qe = null
+          var EE, mE, XE, uE, OE;
+          document.body.classList.remove(rX), ZX(!1), null === (EE = IE) || void 0 === EE || EE(), IE = null, UE.dispose(), null === (mE = cE) || void 0 === mE || mE.dispose(), cE = null, null === (XE = LE) || void 0 === XE || XE.dispose(), LE = null, ME = null, null === (uE = eE) || void 0 === uE || uE.dispose(), eE = null, null === (OE = AE) || void 0 === OE || OE.dispose(), AE = null, CE = null
         },
-        onPlayerAltAction: (ee, Pe, Ne, Me, qe, ye) => {
-          Xe(ye)
+        onPlayerAltAction: (EE, mE, XE, uE, OE, pE) => {
+          oE(pE)
         },
-        onPlayerAttackEntity: (ee, Pe) => {
-          Xe(Pe)
+        onPlayerAttackEntity: (EE, mE) => {
+          oE(mE)
         },
-        onAfterRender: (ee, Pe) => {
-          var Ne, Me, qe, ye, xe;
-          const he = null !== (Ne = Qe) && void 0 !== Ne && Ne.readDrawnPosition(Ye, se) ? se : null;
-          He && Qe && Ve(Qe, He, he), null === (Me = ue) || void 0 === Me || Me.frame(Pe, he, te.getView().naughtyEndsAt > performance.now()), te.frame(Pe.cameraHeading, he), null === (qe = Re) || void 0 === qe || qe.frame(Pe), null === (ye = Le) || void 0 === ye || ye.onAfterRender(Pe.cameraPosition), null === (xe = me) || void 0 === xe || xe.frame(he), le.frame(te.getView().shown)
+        onAfterRender: (EE, mE) => {
+          var XE, uE, OE, pE, IE;
+          const eE = null !== (XE = CE) && void 0 !== XE && XE.readDrawnPosition(lE, qE) ? qE : null;
+          PE && CE && TE(CE, PE, eE), null === (uE = AE) || void 0 === uE || uE.frame(mE, eE, UE.getView().naughtyEndsAt > performance.now()), UE.frame(mE.cameraHeading, eE), null === (OE = cE) || void 0 === OE || OE.frame(mE), null === (pE = LE) || void 0 === pE || pE.onAfterRender(mE.cameraPosition), null === (IE = ME) || void 0 === IE || IE.frame(eE), DE.frame(UE.getView().shown)
         },
-        onReceivedMessageFromServer: (ee, Pe) => {
-          var Ne;
-          if ("secretSantaHint" === ee) te.receiveHint(Pe), null === (Ne = Re) || void 0 === Ne || Ne.receiveHint(Pe);
-          else if ("secretSantaStatus" === ee) {
-            var Me;
-            te.receiveStatus(Pe), null === (Me = Re) || void 0 === Me || Me.receiveStatus(Pe)
-          } else if ("secretSantaWrap" === ee) {
-            He && de(He, null);
+        onReceivedMessageFromServer: (EE, mE) => {
+          var XE;
+          if ("secretSantaHint" === EE) UE.receiveHint(mE), null === (XE = cE) || void 0 === XE || XE.receiveHint(mE);
+          else if ("secretSantaStatus" === EE) {
+            var uE;
+            UE.receiveStatus(mE), null === (uE = cE) || void 0 === uE || uE.receiveStatus(mE)
+          } else if ("secretSantaWrap" === EE) {
+            PE && JE(PE, null);
             const {
-              santaWrapMs: ee,
-              santaWrapDone: Ne
-            } = Pe;
-            te.receiveWrap(ee, Ne)
-          } else if ("secretSantaMarket" === ee) {
-            var qe;
-            null === (qe = Re) || void 0 === qe || qe.reset(), te.receiveMarket(Pe)
-          } else if ("secretSantaBells" === ee) {
-            var ye;
+              santaWrapMs: EE,
+              santaWrapDone: XE
+            } = mE;
+            UE.receiveWrap(EE, XE)
+          } else if ("secretSantaMarket" === EE) {
+            var OE;
+            null === (OE = cE) || void 0 === OE || OE.reset(), UE.receiveMarket(mE)
+          } else if ("secretSantaBells" === EE) {
+            var pE;
             const {
-              santaBellsLevel: ee
-            } = Pe;
-            te.receiveBells(ee), null === (ye = Re) || void 0 === ye || ye.setBells(ee)
-          } else if ("secretSantaFx" === ee) {
-            var Ye;
-            const ee = Pe;
-            "toTunnel" === ee.santaFxKind && te.snowBlink(), null === (Ye = Re) || void 0 === Ye || Ye.receiveFx(ee)
-          } else if ("secretSantaTip" === ee) te.tips.qR(Pe.santaTipMoment);
-          else if ("secretSantaFlyover" === ee) {
-            var se, xe;
-            if (null === (se = me) || void 0 === se || se.qR(Pe), le.receiveFlyover(Pe.santaFlyoverWaitMs), le.isFirstMatches()) null === (xe = Qe) || void 0 === xe || xe.sendMessageToServer("secretSantaLongIntro", null)
-          } else if ("secretSantaPodium" === ee) {
+              santaBellsLevel: EE
+            } = mE;
+            UE.receiveBells(EE), null === (pE = cE) || void 0 === pE || pE.setBells(EE)
+          } else if ("secretSantaFx" === EE) {
+            var lE;
+            const EE = mE;
+            "toTunnel" === EE.santaFxKind && UE.snowBlink(), null === (lE = cE) || void 0 === lE || lE.receiveFx(EE)
+          } else if ("secretSantaTip" === EE) UE.tips.RI(mE.santaTipMoment);
+          else if ("secretSantaFlyover" === EE) {
+            var qE, IE;
+            if (null === (qE = ME) || void 0 === qE || qE.RI(mE), DE.receiveFlyover(mE.santaFlyoverWaitMs), DE.isFirstMatches()) null === (IE = CE) || void 0 === IE || IE.sendMessageToServer("secretSantaLongIntro", null)
+          } else if ("secretSantaPodium" === EE) {
             const {
-              santaPodiumShown: ee
-            } = Pe;
-            var Le;
-            if (iN(ee), !ee) null === (Le = he) || void 0 === Le || Le.resend()
+              santaPodiumShown: EE
+            } = mE;
+            var LE;
+            if (ZX(EE), !EE) null === (LE = eE) || void 0 === LE || LE.resend()
           }
         }
       }
     }
   },
-  66474: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => ye,
-      g: () => qe
+  65073: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => pE,
+      f: () => OE
     });
-    var Me = Ne(459);
-    const qe = (0, Me.yb)([0, 0, -1]),
-      ye = [{
+    var uE = XE(460);
+    const OE = (0, uE.qb)([0, 0, -1]),
+      pE = [{
         name: "S",
-        bearing: (0, Me.yb)([0, 0, 1])
+        bearing: (0, uE.qb)([0, 0, 1])
       }, {
         name: "E",
-        bearing: (0, Me.yb)([-1, 0, 0])
+        bearing: (0, uE.qb)([-1, 0, 0])
       }, {
         name: "N",
-        bearing: qe
+        bearing: OE
       }, {
         name: "W",
-        bearing: (0, Me.yb)([1, 0, 0])
+        bearing: (0, uE.qb)([1, 0, 0])
       }]
   },
-  66483: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => qe,
-      h: () => ye
+  65075: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => OE,
+      f: () => pE
     });
-    var Me = Ne(66474);
+    var uE = XE(65073);
 
-    function qe(ee, Pe, Ne) {
-      return [100 * (Ne.mapMaxX - ee) / (Ne.mapMaxX - Ne.mapMinX), 100 * (Pe - Ne.mapMinZ) / (Ne.mapMaxZ - Ne.mapMinZ)]
+    function OE(EE, mE, XE) {
+      return [100 * (XE.mapMaxX - EE) / (XE.mapMaxX - XE.mapMinX), 100 * (mE - XE.mapMinZ) / (XE.mapMaxZ - XE.mapMinZ)]
     }
 
-    function ye(ee, Pe, Ne, ye) {
-      const [Ye, te] = qe(ee, Pe, ye), le = Me.g - Ne;
+    function pE(EE, mE, XE, pE) {
+      const [lE, UE] = OE(EE, mE, pE), DE = uE.f - XE;
       return {
-        rotation: le,
-        transform: `rotate(${le}rad) translate(-${Ye}%, -${te}%)`
+        rotation: DE,
+        transform: `rotate(${DE}rad) translate(-${lE}%, -${UE}%)`
       }
     }
-  },
-  65841: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Me,
-      f: () => ye
-    });
-    const Me = 1 / .6,
-      qe = {
-        kind: "smokePuff"
-      };
-    class ye {
-      constructor(ee, Pe, Ne) {
-        this.style = ee, this.capacity = Pe, this.half = Ne, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
-      }
-      emit(ee, Pe, Ne) {
-        var Me;
-        let qe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        if (Ne === this.lastFrame) return !1;
-        if (this.lastFrame = Ne, this.hidden) return !0;
-        this.particles && !this.particles.isLive() && this.dispose();
-        const ye = null !== (Me = this.particles) && void 0 !== Me ? Me : this.make(ee, Pe, Ne);
-        return ye && (ye.moveTo(Pe, this.half), ye.emit(qe)), !0
-      }
-      make(ee, Pe, Ne) {
-        if (Ne - this.failedFrame < this.retryFrames && Ne >= this.failedFrame) return null;
-        const ye = ee.createParticles(function(ee, Pe) {
-          var Ne;
-          const [
-            [ye, Ye, te],
-            [le, se, Qe]
-          ] = ee.colours, [xe, Re] = "number" === typeof ee.alpha ? [ee.alpha, ee.alpha] : ee.alpha, Le = {
-            minColor: [ye, Ye, te, xe],
-            maxColor: [le, se, Qe, Re]
-          }, me = [{
-            timeFraction: 0,
-            ...Le
-          }];
-          return ee.hold && me.push({
-            timeFraction: ee.hold,
-            ...Le
-          }), me.push({
-            timeFraction: 1,
-            minColor: [ye, Ye, te, 0],
-            maxColor: [le, se, Qe, 0]
-          }), {
-            texture: null !== (Ne = ee.texture) && void 0 !== Ne ? Ne : ee.soft ? qe : "square_particle",
-            capacity: Pe,
-            minLifeTime: ee.life[0] / Me,
-            maxLifeTime: ee.life[1] / Me,
-            minEmitPower: ee.power[0] * Me,
-            maxEmitPower: ee.power[1] * Me,
-            minSize: ee.size[0],
-            maxSize: ee.size[1],
-            emitRate: 0,
-            gravity: [0, ee.lift * Me * Me, 0],
-            dir1: [-ee.spread, 1, -ee.spread],
-            dir2: [ee.spread, 1, ee.spread],
-            colorGradients: me,
-            blendMode: ee.blendMode
-          }
-        }(this.style, this.capacity), {
-          pos: Pe,
-          half: this.half
-        });
-        return ye.isLive() ? (this.retryFrames = 0, this.particles = ye, ye) : (ye.dispose(), this.failedFrame = Ne, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
-      }
-      hide() {
-        this.hidden = !0, this.dispose()
-      }
-      dispose() {
-        var ee;
-        null === (ee = this.particles) || void 0 === ee || ee.stop(), this.particles = null, this.retryFrames = 0
-      }
-    }
-  },
-  66346: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => qe
-    });
-    var Me = Ne(99);
-    class qe {
-      constructor(ee, Pe) {
-        this.api = ee, this.style = Pe, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, Me.isMobile)() ? Pe.touch : Pe.desktop;
-        const {
-          half: Ne,
-          low: qe,
-          high: ye
-        } = Pe.box;
-        this.boxHalfExtents = [Ne, (ye - qe) / 2, Ne]
-      }
-      onAfterRender(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const Ne = performance.now(),
-          Me = 0 === this.lastMs ? 0 : Math.min(Ne - this.lastMs, 250) / 1e3;
-        this.lastMs = Ne;
-        const {
-          half: qe,
-          low: ye,
-          high: Ye
-        } = this.style.box, te = Math.hypot(ee[0] - this.last[0], ee[1] - this.last[1], ee[2] - this.last[2]) > qe;
-        if (this.last[0] = ee[0], this.last[1] = ee[1], this.last[2] = ee[2], te && this.dispose(), (te || Ne >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = Ne + 250, this.roofed = this.hasRoof(ee)), !this.api.particlesEnabled()) return void this.dispose();
-        const le = this.tier.perS * Pe;
-        if (this.roofed || le <= 0) return void(this.budget = 0);
-        const se = this.at;
-        let Qe;
-        se[0] = ee[0], se[1] = ee[1] + (ye + Ye) / 2, se[2] = ee[2], this.system ? (this.budget = Math.min(this.budget + le * Me, le / 4), Qe = Math.floor(this.budget), this.budget -= Qe) : (this.system = this.api.createParticles({
-          ...this.style.particles,
-          capacity: this.tier.capacity,
-          emitRate: 0
-        }, {
-          pos: se,
-          half: this.boxHalfExtents
-        }), Qe = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), Qe > 0 && (this.system.moveTo(se, this.boxHalfExtents), this.system.emit(Qe))
-      }
-      isRoofed() {
-        return this.roofed
-      }
-      dispose() {
-        var ee;
-        null === (ee = this.system) || void 0 === ee || ee.dispose(), this.system = null
-      }
-      hasRoof(ee) {
-        let [Pe, Ne, Me] = ee;
-        const qe = Math.floor(Pe),
-          ye = Math.floor(Me);
-        let Ye = 0;
-        for (let te = Math.floor(Ne) + 1; te <= Math.floor(Ne) + this.style.box.high; te++)
-          if (Ye = this.api.isSolidToPlayerBlockId(this.api.getBlockId(qe, te, ye)) ? Ye + 1 : 0, Ye >= this.style.roofThickness) return !0;
-        return !1
-      }
-    }
-  },
-  66349: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => xe,
-      g: () => le
-    });
-    var Me = Ne(3955),
-      qe = Ne(65841);
-
-    function ye(ee, Pe, Ne, Me) {
-      let [qe, ye, Ye] = ee;
-      return [{
-        timeFraction: 0,
-        minColor: [qe, ye, Ye, 0]
-      }, {
-        timeFraction: Ne,
-        minColor: [qe, ye, Ye, Pe]
-      }, {
-        timeFraction: Me,
-        minColor: [qe, ye, Ye, Pe]
-      }, {
-        timeFraction: 1,
-        minColor: [qe, ye, Ye, 0]
-      }]
-    }
-    const Ye = [8, 12],
-      te = .3,
-      le = {
-        box: {
-          half: 20,
-          low: -2,
-          high: 16
-        },
-        desktop: {
-          capacity: 900,
-          perS: 80
-        },
-        touch: {
-          capacity: 360,
-          perS: 34
-        },
-        particles: {
-          texture: {
-            kind: "smokePuff"
-          },
-          minLifeTime: Ye[0] / qe.e,
-          maxLifeTime: Ye[1] / qe.e,
-          minEmitPower: 1.1 * qe.e * .8,
-          maxEmitPower: 1.1 * qe.e * 1.2,
-          minSize: .05,
-          maxSize: .13,
-          gravity: [0, 0, 0],
-          dir1: [-.3, -1, -.3],
-          dir2: [te, -1, te],
-          colorGradients: ye([245, 250, 255], .9, .12, .85),
-          blendMode: Me.i.Standard
-        },
-        prefill: !0,
-        roofThickness: 4
-      },
-      se = [.9, 1.2],
-      Qe = [.04, .1],
-      xe = {
-        box: {
-          half: 16,
-          low: -2,
-          high: 14
-        },
-        desktop: {
-          capacity: 1200,
-          perS: 900
-        },
-        touch: {
-          capacity: 480,
-          perS: 360
-        },
-        particles: {
-          texture: "square_particle",
-          minLifeTime: se[0] / qe.e,
-          maxLifeTime: se[1] / qe.e,
-          minEmitPower: 14 * qe.e * .9,
-          maxEmitPower: 14 * qe.e * 1.1,
-          minSize: .04,
-          maxSize: .07,
-          gravity: [0, 0, 0],
-          dir1: [Qe[0], -1, Qe[0]],
-          dir2: [Qe[1], -1, Qe[1]],
-          colorGradients: ye([190, 210, 235], .6, .08, .9),
-          blendMode: Me.i.Standard
-        },
-        prefill: !1,
-        roofThickness: 1
-      }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

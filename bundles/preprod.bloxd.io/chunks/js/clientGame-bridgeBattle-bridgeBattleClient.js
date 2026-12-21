@@ -1,22 +1,22 @@
-export const id = 12;
-export const ids = [12];
+export const id = 11;
+export const ids = [11];
 export const modules = {
-  66005: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      default: () => Me
+  64577: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      default: () => uE
     });
-    const Me = function(ee, Pe, Ne) {
-      let Me;
+    const uE = function(EE, mE, XE) {
+      let uE;
       return {
-        onCreate: ee => {
-          Me = ee
+        onCreate: EE => {
+          uE = EE
         },
-        onPlayerAltAction: (ee, Pe, Ne, qe, ye, Ye) => {
-          Ye && "Mesh" === Me.getEntityType(Ye) && ("Permanent Upgrades" === Me.getEntityName(Ye) ? Me.openShop(ee, !1, "Upgrades") : "Items" === Me.getEntityName(Ye) ? Me.openShop(ee, !1, "Items") : "Prestige" === Me.getEntityName(Ye) && Me.openShop(ee, !1, "Prestige"))
+        onPlayerAltAction: (EE, mE, XE, OE, pE, lE) => {
+          lE && "Mesh" === uE.getEntityType(lE) && ("Permanent Upgrades" === uE.getEntityName(lE) ? uE.openShop(EE, !1, "Upgrades") : "Items" === uE.getEntityName(lE) ? uE.openShop(EE, !1, "Items") : "Prestige" === uE.getEntityName(lE) && uE.openShop(EE, !1, "Prestige"))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

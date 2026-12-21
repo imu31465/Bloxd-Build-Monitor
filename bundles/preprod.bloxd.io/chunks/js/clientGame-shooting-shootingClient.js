@@ -1,251 +1,232 @@
-export const id = 32;
-export const ids = [32];
+export const id = 31;
+export const ids = [31];
 export const modules = {
-  7976: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Re
+  7961: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => cE
     });
-    var Me = Ne(1373),
-      qe = Ne.n(Me),
-      ye = Ne(1874),
-      Ye = Ne(1982),
-      te = Ne(5186),
-      le = Ne(846),
-      se = Ne(5119),
-      Qe = Ne(6578),
-      xe = Ne(1411);
+    var uE = XE(1392),
+      OE = XE.n(uE),
+      pE = XE(1897),
+      lE = XE(2001),
+      UE = XE(5207),
+      DE = XE(848),
+      qE = XE(5154),
+      CE = XE(6553),
+      IE = XE(1412);
 
-    function Re(ee) {
+    function cE(EE) {
       let {
-        game: Pe
-      } = ee;
-      const Ne = (0, le.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        Me = (0, se.g)(Pe, Ne),
-        Re = (0, te.f)(Me),
-        Le = void 0 !== Re.blurhash;
-      return (0, xe.jsxs)("div", {
+        game: mE
+      } = EE;
+      const XE = (0, DE.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        uE = (0, qE.e)(mE, XE),
+        cE = (0, UE.g)(uE),
+        LE = void 0 !== cE.blurhash;
+      return (0, IE.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Re.isLoading && !Le && (0, xe.jsx)(Ye.b, {
+        children: [cE.isLoading && !LE && (0, IE.jsx)(lE.b, {
           loaderType: "Secondary"
-        }), !Re.failed && (null !== Re.src || Le) && (0, xe.jsx)("div", {
-          className: qe()("SchematicImage", Qe.e, {
-            SchematicImageFadeIn: Re.fadeIn && !Le
+        }), !cE.failed && (null !== cE.src || LE) && (0, IE.jsx)("div", {
+          className: OE()("SchematicImage", CE.k, {
+            SchematicImageFadeIn: cE.fadeIn && !LE
           }),
-          style: (0, Qe.c)(Re),
-          children: (0, xe.jsx)(Qe.b, {
-            image: Re
+          style: (0, CE.g)(cE),
+          children: (0, IE.jsx)(CE.d, {
+            image: cE
           })
-        }), Re.failed && (0, xe.jsx)("div", {
+        }), cE.failed && (0, IE.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, xe.jsx)(ye.b, {
+          children: (0, IE.jsx)(pE.d, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  38885: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => ye
+  65077: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      default: () => km
     });
-    var Me = Ne(7038),
-      qe = Ne(7020);
-
-    function ye(ee) {
-      let {
-        children: Pe,
-        showing: Ne,
-        globallyUniqueKey: ye,
-        alwaysMountChildren: Ye = !1,
-        doGameplayStartStopOnShow: te = !0,
-        keepsMovement: le = !1
-      } = ee;
-      return (0, qe.e)(!0, Ne, ye, le), (0, Me.d)(te, Ne), Ne || Ye ? Pe : null
-    }
-  },
-  66492: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      default: () => fP
-    });
-    var Me = Ne(64);
-    const qe = "shootingLobby",
-      ye = {
+    var uE = XE(86);
+    const OE = "shootingLobby",
+      pE = {
         Red: "#ee6f6f",
         Blue: "#5899f1"
       };
-    var Ye = Ne(4286),
-      te = Ne(66246),
-      le = Ne(66241),
-      se = Ne(65899),
-      Qe = Ne(1373),
-      xe = Ne.n(Qe),
-      Re = Ne(1874),
-      Le = Ne(42015),
-      me = Ne(1535),
-      he = Ne(65905),
-      ue = Ne(65913),
-      He = Ne(459);
-    const Xe = "shootingOverlays:";
+    var lE = XE(4274),
+      UE = XE(64849),
+      DE = XE(64840),
+      qE = XE(64473),
+      CE = XE(1392),
+      IE = XE.n(CE),
+      cE = XE(1897),
+      LE = XE(41962),
+      ME = XE(1530),
+      eE = XE(64479),
+      AE = XE(64488),
+      PE = XE(460);
+    const oE = "shootingOverlays:";
 
-    function de(ee, Pe) {
-      var Ne;
-      return "tdm" === Pe && Ze(ee) ? ye[ee] : null !== (Ne = (0, He.ob)(ee)) && void 0 !== Ne ? Ne : "#ffffff"
+    function JE(EE, mE) {
+      var XE;
+      return "tdm" === mE && HE(EE) ? pE[EE] : null !== (XE = (0, PE.$)(EE)) && void 0 !== XE ? XE : "#ffffff"
     }
 
-    function Ve(ee, Pe) {
+    function TE(EE, mE) {
       return {
-        "--team": de(ee, Pe)
+        "--team": JE(EE, mE)
       }
     }
-    const Fe = {
-        Red: `${Xe}teamRed`,
-        Blue: `${Xe}teamBlue`
+    const yE = {
+        Red: `${oE}teamRed`,
+        Blue: `${oE}teamBlue`
       },
-      Se = {
-        diamonds: `${Xe}mutation_diamonds`,
-        explosives: `${Xe}mutation_explosives`,
-        gungame: `${Xe}mutation_gungame`
+      bE = {
+        diamonds: `${oE}mutation_diamonds`,
+        explosives: `${oE}mutation_explosives`,
+        gungame: `${oE}mutation_gungame`
       };
 
-    function Ze(ee) {
-      return Object.hasOwn(ye, ee)
+    function HE(EE) {
+      return Object.hasOwn(pE, EE)
     }
-    const je = {
+    const hE = {
       normal: "streak",
       explosives: "streak",
       diamonds: "diamonds",
       gungame: "kills"
     };
 
-    function Ke(ee) {
-      return je[ee]
+    function jE(EE) {
+      return hE[EE]
     }
-    var ze = Ne(65917),
-      We = Ne(1411);
-    const ke = ["Red", "Blue"],
-      De = {
-        streak: `${Xe}scoreIs_streak`,
-        diamonds: `${Xe}scoreIs_diamonds`,
-        kills: `${Xe}scoreIs_kills`
+    var zE = XE(64497),
+      QE = XE(1412);
+    const SE = ["Red", "Blue"],
+      iE = {
+        streak: `${oE}scoreIs_streak`,
+        diamonds: `${oE}scoreIs_diamonds`,
+        kills: `${oE}scoreIs_kills`
       };
 
-    function Je(ee) {
-      var Pe;
+    function sE(EE) {
+      var mE;
       let {
-        store: Ne,
-        variation: Me
-      } = ee;
+        store: XE,
+        variation: uE
+      } = EE;
       const {
-        t: qe
-      } = (0, me.D)(), ye = (0, ze.f)(Ne, "leaderboard"), Ye = (0, ze.f)(Ne, "hud"), [, te = "lobby", , le = "normal", , , se = "", , , Qe = null] = null !== (Pe = Ye.wire) && void 0 !== Pe ? Pe : [], He = (0, Le.j)("match" === te ? Ye.endsAt : 0), de = (0, ue.g)(), Ve = "tdm" === Me, Ze = "normal" === le ? null : Se[le], je = "Blue" === se ? [...ke].reverse() : ke, Je = ee => "tdm" !== (null === Qe || void 0 === Qe ? void 0 : Qe[0]) ? 0 : "Red" === ee ? Qe[1] : Qe[2];
-      return (0, We.jsxs)(he.h, {
+        t: OE
+      } = (0, ME.F)(), pE = (0, zE.f)(XE, "leaderboard"), lE = (0, zE.f)(XE, "hud"), [, UE = "lobby", , DE = "normal", , , qE = "", , , CE = null] = null !== (mE = lE.wire) && void 0 !== mE ? mE : [], PE = (0, LE.f)("match" === UE ? lE.endsAt : 0), JE = (0, AE.i)(), TE = "tdm" === uE, HE = "normal" === DE ? null : bE[DE], hE = "Blue" === qE ? [...SE].reverse() : SE, sE = EE => "tdm" !== (null === CE || void 0 === CE ? void 0 : CE[0]) ? 0 : "Red" === EE ? CE[1] : CE[2];
+      return (0, QE.jsxs)(eE.g, {
         titleId: "shootingBoardTitle",
-        title: qe(Ve ? `${Xe}teamDeathmatch` : `${Xe}freeForAll`),
-        className: xe()({
-          ShootingBoardFfa: !Ve
+        title: OE(TE ? `${oE}teamDeathmatch` : `${oE}freeForAll`),
+        className: IE()({
+          ShootingBoardFfa: !TE
         }),
-        meta: (0, We.jsxs)(We.Fragment, {
-          children: [Ze && (0, We.jsx)("span", {
-            children: qe(Ze)
-          }), "match" === te && (0, We.jsxs)("span", {
-            children: [(0, We.jsx)(Re.b, {
+        meta: (0, QE.jsxs)(QE.Fragment, {
+          children: [HE && (0, QE.jsx)("span", {
+            children: OE(HE)
+          }), "match" === UE && (0, QE.jsxs)("span", {
+            children: [(0, QE.jsx)(cE.d, {
               name: "stopwatch"
-            }), " ", (0, Le.d)(He)]
+            }), " ", (0, LE.c)(PE)]
           })]
         }),
-        footer: (0, We.jsxs)(We.Fragment, {
-          children: [(0, We.jsx)("span", {
-            children: qe(De[Ke(le)])
-          }), (0, We.jsx)("span", {
-            children: qe(`${Xe}kdLegend`)
+        footer: (0, QE.jsxs)(QE.Fragment, {
+          children: [(0, QE.jsx)("span", {
+            children: OE(iE[jE(DE)])
+          }), (0, QE.jsx)("span", {
+            children: OE(`${oE}kdLegend`)
           })]
         }),
-        children: [Ve && je.map((ee => (0, We.jsx)(ve, {
-          title: qe(Fe[ee]),
+        children: [TE && hE.map((EE => (0, QE.jsx)(RE, {
+          title: OE(yE[EE]),
           team: {
-            id: ee,
-            score: Je(ee),
-            mine: ee === se
+            id: EE,
+            score: sE(EE),
+            mine: EE === qE
           },
-          rows: ye.filter((Pe => Pe[2] === ee)),
-          localId: de
-        }, ee))), !Ve && (0, We.jsx)(ve, {
-          title: qe(`${Xe}players`),
+          rows: pE.filter((mE => mE[2] === EE)),
+          localId: JE
+        }, EE))), !TE && (0, QE.jsx)(RE, {
+          title: OE(`${oE}players`),
           team: null,
-          rows: ye,
-          localId: de
+          rows: pE,
+          localId: JE
         })]
       })
     }
 
-    function ve(ee) {
+    function RE(EE) {
       let {
-        title: Pe,
-        team: Ne,
-        rows: Me,
-        localId: qe
-      } = ee;
+        title: mE,
+        team: XE,
+        rows: uE,
+        localId: OE
+      } = EE;
       const {
-        t: ye
-      } = (0, me.D)(), Ye = (0, ue.l)(), te = [{
+        t: pE
+      } = (0, ME.F)(), lE = (0, AE.l)(), UE = [{
         key: "name",
-        header: (0, We.jsxs)("span", {
+        header: (0, QE.jsxs)("span", {
           className: "MatchBoardTeam",
-          children: [(0, We.jsxs)("span", {
-            children: [Pe, (null === Ne || void 0 === Ne ? void 0 : Ne.mine) && (0, We.jsxs)("span", {
+          children: [(0, QE.jsxs)("span", {
+            children: [mE, (null === XE || void 0 === XE ? void 0 : XE.mine) && (0, QE.jsxs)("span", {
               className: "MatchBoardYou",
-              children: [" \xb7 ", ye(`${Xe}you`)]
+              children: [" \xb7 ", pE(`${oE}you`)]
             })]
-          }), Ne && (0, We.jsx)("b", {
-            children: Ne.score
+          }), XE && (0, QE.jsx)("b", {
+            children: XE.score
           })]
         })
       }, {
         key: "kills",
-        header: (0, We.jsx)("abbr", {
-          title: ye(`${Xe}kills`),
-          children: ye(`${Xe}killsShort`)
+        header: (0, QE.jsx)("abbr", {
+          title: pE(`${oE}kills`),
+          children: pE(`${oE}killsShort`)
         })
       }, {
         key: "deaths",
-        header: (0, We.jsx)("abbr", {
-          title: ye(`${Xe}deaths`),
-          children: ye(`${Xe}deathsShort`)
+        header: (0, QE.jsx)("abbr", {
+          title: pE(`${oE}deaths`),
+          children: pE(`${oE}deathsShort`)
         })
       }, {
         key: "score",
-        header: ye(`${Xe}score`)
+        header: pE(`${oE}score`)
       }];
-      return (0, We.jsx)(he.e, {
-        columns: te,
-        teamStyle: Ne ? Ve(Ne.id, "tdm") : void 0,
-        rows: Me,
-        getRowKey: ee => ee[0],
-        renderRow: (ee, Pe) => {
-          const [Me, ye, te, le, se, Qe, Re] = ee, Le = Pe + 1;
-          return (0, We.jsx)(he.c, {
-            playerId: Me,
-            name: Ye(ye),
-            mine: Me === qe,
-            dead: !Re,
-            style: Ne ? void 0 : Ve(te, "ffa"),
-            lead: !Ne && (0, We.jsx)("span", {
-              className: xe()("ShootingBoardPlace", `Place${Le}`),
-              children: Le
+      return (0, QE.jsx)(eE.e, {
+        columns: UE,
+        teamStyle: XE ? TE(XE.id, "tdm") : void 0,
+        rows: uE,
+        getRowKey: EE => EE[0],
+        renderRow: (EE, mE) => {
+          const [uE, pE, UE, DE, qE, CE, cE] = EE, LE = mE + 1;
+          return (0, QE.jsx)(eE.c, {
+            playerId: uE,
+            name: lE(pE),
+            mine: uE === OE,
+            dead: !cE,
+            style: XE ? void 0 : TE(UE, "ffa"),
+            lead: !XE && (0, QE.jsx)("span", {
+              className: IE()("ShootingBoardPlace", `Place${LE}`),
+              children: LE
             }),
-            values: [le, se, Qe]
+            values: [DE, qE, CE]
           })
         }
       })
     }
-    var pe = Ne(65923);
+    var BE = XE(64500);
 
-    function Ae(ee) {
-      return `shooting:${ee}`
+    function fE(EE) {
+      return `shooting:${EE}`
     }
-    class ne extends ze.c {
+    class KE extends zE.d {
       constructor() {
-        super(Ae, {
+        super(fE, {
           hud: {
             wire: null,
             endsAt: 0,
@@ -266,740 +247,740 @@ export const modules = {
           death: null
         })
       }
-      qR(ee, Pe) {
-        switch (ee) {
+      RI(EE, mE) {
+        switch (EE) {
           case "shootingHud":
-            return this.receiveHud(Pe), !0;
-          case qe: {
-            const ee = Pe;
+            return this.receiveHud(mE), !0;
+          case OE: {
+            const EE = mE;
             return this.set("lobby", {
-              wire: ee,
-              startsAt: "lobby" === ee[0] ? (0, pe.b)(ee[2], this.get("lobby").startsAt) : 0
+              wire: EE,
+              startsAt: "lobby" === EE[0] ? (0, BE.b)(EE[2], this.get("lobby").startsAt) : 0
             }), !0
           }
           case "shootingRoundEnd": {
-            const ee = Pe;
+            const EE = mE;
             return this.set("roundEnd", {
-              wire: ee,
-              lobbyAt: "roundEnd" === ee[0] ? performance.now() + ee[17] : 0
+              wire: EE,
+              lobbyAt: "roundEnd" === EE[0] ? performance.now() + EE[17] : 0
             }), !0
           }
           case "shootingLeaderboard":
-            return this.set("leaderboard", Pe), !0;
+            return this.set("leaderboard", mE), !0;
           case "shootingKillfeed":
-            return this.set("killfeed", [...this.get("killfeed").slice(-11), this.entry(Pe)]), !0;
+            return this.set("killfeed", [...this.get("killfeed").slice(-11), this.entry(mE)]), !0;
           case "shootingEvent":
-            return this.receiveEvent(Pe), !0;
+            return this.receiveEvent(mE), !0;
           default:
             return !1
         }
       }
-      receiveHud(ee) {
-        var Pe;
-        const Ne = this.get("hud"),
-          Me = (null === (Pe = Ne.wire) || void 0 === Pe ? void 0 : Pe[1]) === ee[1];
-        Ne.wire && !Me && (this.set("kill", null), this.set("tier", null), this.set("death", null)), this.set("hud", {
-          wire: ee,
-          endsAt: (0, pe.b)(ee[4], Me ? Ne.endsAt : 0),
-          spawnProtectionEndsAt: 0 === ee[13] ? 0 : (0, pe.b)(ee[13], Ne.spawnProtectionEndsAt)
+      receiveHud(EE) {
+        var mE;
+        const XE = this.get("hud"),
+          uE = (null === (mE = XE.wire) || void 0 === mE ? void 0 : mE[1]) === EE[1];
+        XE.wire && !uE && (this.set("kill", null), this.set("tier", null), this.set("death", null)), this.set("hud", {
+          wire: EE,
+          endsAt: (0, BE.b)(EE[4], uE ? XE.endsAt : 0),
+          spawnProtectionEndsAt: 0 === EE[13] ? 0 : (0, BE.b)(EE[13], XE.spawnProtectionEndsAt)
         })
       }
-      receiveEvent(ee) {
-        switch (ee[0]) {
+      receiveEvent(EE) {
+        switch (EE[0]) {
           case "kill":
-            this.set("kill", this.entry(ee));
+            this.set("kill", this.entry(EE));
             break;
           case "tier":
-            this.set("tier", this.entry(ee));
+            this.set("tier", this.entry(EE));
             break;
           case "death":
-            this.set("death", this.entry(ee))
+            this.set("death", this.entry(EE))
         }
       }
     }
-    var Ue = Ne(65928),
-      we = Ne(65935),
-      Ee = Ne(65956);
+    var gE = XE(64507),
+      WE = XE(64512),
+      xE = XE(64527);
 
-    function Te(ee) {
-      var Pe;
+    function NE(EE) {
+      var mE;
       let {
-        store: Ne,
-        votes: Me,
-        variation: qe
-      } = ee;
+        store: XE,
+        votes: uE,
+        variation: OE
+      } = EE;
       const {
-        t: ye
-      } = (0, me.D)(), Ye = (0, ze.f)(Ne, "lobby");
-      if ("lobby" !== Ye.wire[0]) return null;
-      const te = Ye.wire;
-      return (0, We.jsx)(Ue.b, {
-        status: (0, We.jsx)(oe, {
-          wire: te,
-          startsAt: Ye.startsAt,
-          variation: qe
+        t: pE
+      } = (0, ME.F)(), lE = (0, zE.f)(XE, "lobby");
+      if ("lobby" !== lE.wire[0]) return null;
+      const UE = lE.wire;
+      return (0, QE.jsx)(gE.e, {
+        status: (0, QE.jsx)(FE, {
+          wire: UE,
+          startsAt: lE.startsAt,
+          variation: OE
         }),
-        cards: te[9].length > 0 && (0, We.jsx)(Ee.d, {
-          maps: te[9],
-          myVoteWeight: null !== (Pe = te[10]) && void 0 !== Pe ? Pe : 1,
-          mapAdd: te[11],
-          votes: Me,
+        cards: UE[9].length > 0 && (0, QE.jsx)(xE.b, {
+          maps: UE[9],
+          myVoteWeight: null !== (mE = UE[10]) && void 0 !== mE ? mE : 1,
+          mapAdd: UE[11],
+          votes: uE,
           imageDir: "shooting",
-          mutationLabel: ee => "normal" === ee ? null : ye(Se[ee])
+          mutationLabel: EE => "normal" === EE ? null : pE(bE[EE])
         })
       })
     }
-    const oe = (0, Me.memo)((function(ee) {
+    const FE = (0, uE.memo)((function(EE) {
       let {
-        wire: Pe,
-        startsAt: Ne,
-        variation: Me
-      } = ee;
+        wire: mE,
+        startsAt: XE,
+        variation: uE
+      } = EE;
       const {
-        t: qe
-      } = (0, me.D)(), [, ye, , Ye, te, le, se, Qe, xe] = Pe;
-      return (0, We.jsxs)(we.k, {
-        waiting: "waiting" === ye,
-        startsAt: Ne,
-        children: ["tdm" === Me && (0, We.jsxs)(We.Fragment, {
-          children: [(0, We.jsx)(we.d, {
-            label: qe(Fe.Blue),
-            count: se,
-            cap: Qe,
-            mine: "Blue" === xe,
-            style: Ve("Blue", "tdm")
-          }), (0, We.jsx)(we.m, {
-            onPad: "" !== xe
-          }), (0, We.jsx)(we.d, {
-            label: qe(Fe.Red),
-            count: le,
-            cap: Qe,
-            mine: "Red" === xe,
-            style: Ve("Red", "tdm")
+        t: OE
+      } = (0, ME.F)(), [, pE, , lE, UE, DE, qE, CE, IE] = mE;
+      return (0, QE.jsxs)(WE.e, {
+        waiting: "waiting" === pE,
+        startsAt: XE,
+        children: ["tdm" === uE && (0, QE.jsxs)(QE.Fragment, {
+          children: [(0, QE.jsx)(WE.b, {
+            label: OE(yE.Blue),
+            count: qE,
+            cap: CE,
+            mine: "Blue" === IE,
+            style: TE("Blue", "tdm")
+          }), (0, QE.jsx)(WE.i, {
+            onPad: "" !== IE
+          }), (0, QE.jsx)(WE.b, {
+            label: OE(yE.Red),
+            count: DE,
+            cap: CE,
+            mine: "Red" === IE,
+            style: TE("Red", "tdm")
           })]
-        }), "ffa" === Me && (0, We.jsx)(we.g, {
-          count: Ye,
-          max: te
+        }), "ffa" === uE && (0, QE.jsx)(WE.d, {
+          count: lE,
+          max: UE
         })]
       })
     }));
-    var ge = Ne(23),
-      Ge = Ne(1966),
-      re = Ne(41820),
-      Be = Ne(42034),
-      Ce = Ne(2814),
-      fe = Ne(1623),
-      Ie = Ne(65964);
-    const ie = (0, Me.memo)((function(ee) {
+    var wE = XE(25),
+      GE = XE(1979),
+      vE = XE(41747),
+      nE = XE(12805),
+      VE = XE(2778),
+      YE = XE(1607),
+      kE = XE(64530);
+    const rE = (0, uE.memo)((function(EE) {
       let {
-        wire: Pe,
-        endsAt: Ne,
-        leaderboard: qe
-      } = ee;
+        wire: mE,
+        endsAt: XE,
+        leaderboard: OE
+      } = EE;
       const {
-        t: ye
-      } = (0, me.D)(), {
-        isTouchScreen: Ye
-      } = (0, ge.m)(["isTouchScreen"]), [te, le] = (0, Me.useState)(null), [se, Qe] = (0, Me.useState)(null), {
-        top: xe
-      } = (0, Be.E)(se, te, Ye);
-      (0, Ie.c)(te, xe);
-      const [, , Re, Le, , he, ue, He, Xe, de, Ve] = Pe, Fe = he > 0 ? ye("cubeWarfareHud:firstTo", {
-        target: he
-      }) : ye("cubeWarfareHud:timeLeft");
-      return (0, We.jsxs)("div", {
-        ref: le,
+        t: pE
+      } = (0, ME.F)(), {
+        isTouchScreen: lE
+      } = (0, wE.m)(["isTouchScreen"]), [UE, DE] = (0, uE.useState)(null), [qE, CE] = (0, uE.useState)(null), {
+        top: IE
+      } = (0, nE.M)(qE, UE, lE);
+      (0, kE.e)(UE, IE);
+      const [, , cE, LE, , eE, AE, PE, oE, JE, TE] = mE, yE = eE > 0 ? pE("cubeWarfareHud:firstTo", {
+        target: eE
+      }) : pE("cubeWarfareHud:timeLeft");
+      return (0, QE.jsxs)("div", {
+        ref: DE,
         className: "CubeWarfareScoreBarContainer",
-        style: null === xe ? void 0 : {
-          top: xe
+        style: null === IE ? void 0 : {
+          top: IE
         },
-        children: [(0, We.jsxs)("div", {
-          ref: Qe,
+        children: [(0, QE.jsxs)("div", {
+          ref: CE,
           className: "CubeWarfareScoreBar",
-          children: ["tdm" === de[0] && (0, We.jsx)(ae, {
-            myTeam: ue,
-            redScore: de[1],
-            blueScore: de[2],
-            leaderboard: qe,
-            target: "diamonds" === Le ? he : 0,
-            clock: (0, We.jsx)(ce, {
-              endsAt: Ne,
-              label: Fe
+          children: ["tdm" === JE[0] && (0, QE.jsx)(aE, {
+            myTeam: AE,
+            redScore: JE[1],
+            blueScore: JE[2],
+            leaderboard: OE,
+            target: "diamonds" === LE ? eE : 0,
+            clock: (0, QE.jsx)(dE, {
+              endsAt: XE,
+              label: yE
             })
-          }), "ffa" === de[0] && (0, We.jsx)(be, {
-            myTeam: ue,
-            myScore: Xe,
-            myRank: de[1],
-            playerCount: de[2],
-            leader: de[3],
-            second: de[4],
-            spectating: He,
-            target: he,
-            clock: (0, We.jsx)(ce, {
-              endsAt: Ne,
-              label: Fe
+          }), "ffa" === JE[0] && (0, QE.jsx)(tE, {
+            myTeam: AE,
+            myScore: oE,
+            myRank: JE[1],
+            playerCount: JE[2],
+            leader: JE[3],
+            second: JE[4],
+            spectating: PE,
+            target: eE,
+            clock: (0, QE.jsx)(dE, {
+              endsAt: XE,
+              label: yE
             })
           })]
-        }), null !== Ve && (0, We.jsxs)(Oe, {
-          children: [(0, We.jsx)("span", {
-            children: ye("cubeWarfareHud:gungameKills", {
-              kills: Ve[0],
-              target: he
+        }), null !== TE && (0, QE.jsxs)(ZE, {
+          children: [(0, QE.jsx)("span", {
+            children: pE("cubeWarfareHud:gungameKills", {
+              kills: TE[0],
+              target: eE
             })
-          }), "" !== Ve[2] && (0, We.jsxs)(We.Fragment, {
-            children: [(0, We.jsx)("span", {
+          }), "" !== TE[2] && (0, QE.jsxs)(QE.Fragment, {
+            children: [(0, QE.jsx)("span", {
               "aria-hidden": !0,
               children: "\xb7"
-            }), (0, We.jsx)("span", {
-              children: ye("cubeWarfareHud:nextWeapon")
-            }), (0, We.jsx)("span", {
+            }), (0, QE.jsx)("span", {
+              children: pE("cubeWarfareHud:nextWeapon")
+            }), (0, QE.jsx)("span", {
               className: "CubeWarfareScoreLineItem",
-              children: (0, We.jsx)(Ce.c, {
-                itemName: Ve[2],
+              children: (0, QE.jsx)(VE.e, {
+                itemName: TE[2],
                 amount: 0,
                 gunTransform: "none"
               })
             })]
           })]
-        }), null === Ve && "diamonds" === Le && (0, We.jsxs)(Oe, {
-          children: [(0, We.jsx)("span", {
+        }), null === TE && "diamonds" === LE && (0, QE.jsxs)(ZE, {
+          children: [(0, QE.jsx)("span", {
             className: "CubeWarfareScoreLineItem",
-            children: (0, We.jsx)(Ce.c, {
+            children: (0, QE.jsx)(VE.e, {
               itemName: "Diamond",
               amount: 0
             })
-          }), (0, We.jsx)("span", {
-            children: ye("cubeWarfareHud:collectDiamonds")
+          }), (0, QE.jsx)("span", {
+            children: pE("cubeWarfareHud:collectDiamonds")
           })]
-        }), null === Ve && "diamonds" !== Le && "tdm" === Re && !He && (0, We.jsxs)(Oe, {
-          children: [(0, We.jsx)("span", {
-            children: ye("cubeWarfareHud:yourScore")
-          }), (0, We.jsx)("b", {
-            children: Xe
+        }), null === TE && "diamonds" !== LE && "tdm" === cE && !PE && (0, QE.jsxs)(ZE, {
+          children: [(0, QE.jsx)("span", {
+            children: pE("cubeWarfareHud:yourScore")
+          }), (0, QE.jsx)("b", {
+            children: oE
           })]
         })]
       })
     }));
 
-    function Oe(ee) {
+    function ZE(EE) {
       let {
-        children: Pe
-      } = ee;
-      return (0, We.jsx)(fe.e, {
+        children: mE
+      } = EE;
+      return (0, QE.jsx)(YE.e, {
         level: 3,
         surface: "hud",
         className: "CubeWarfareScoreLine SmallTextBold",
-        children: Pe
+        children: mE
       })
     }
 
-    function ce(ee) {
+    function dE(EE) {
       let {
-        endsAt: Pe,
-        label: Ne
-      } = ee;
-      const Me = (0, Le.j)(Pe);
-      return (0, We.jsxs)(fe.e, {
+        endsAt: mE,
+        label: XE
+      } = EE;
+      const uE = (0, LE.f)(mE);
+      return (0, QE.jsxs)(YE.e, {
         level: 3,
         className: "CubeWarfareClock",
-        children: [(0, We.jsx)("div", {
-          className: xe()("CubeWarfareClockTime", {
-            Urgent: Me < 60
+        children: [(0, QE.jsx)("div", {
+          className: IE()("CubeWarfareClockTime", {
+            Urgent: uE < 60
           }),
-          children: (0, Le.d)(Me)
-        }), (0, We.jsx)("div", {
+          children: (0, LE.c)(uE)
+        }), (0, QE.jsx)("div", {
           className: "CubeWarfareClockLabel",
-          children: Ne
+          children: XE
         })]
       })
     }
 
-    function ae(ee) {
+    function aE(EE) {
       const {
-        t: Pe
-      } = (0, me.D)(), Ne = Pe => ee.leaderboard.filter((ee => ee[2] === Pe)), Me = {
+        t: mE
+      } = (0, ME.F)(), XE = mE => EE.leaderboard.filter((EE => EE[2] === mE)), uE = {
         team: "Red",
-        name: Pe(Fe.Red),
-        score: ee.redScore,
-        members: Ne("Red")
-      }, qe = {
+        name: mE(yE.Red),
+        score: EE.redScore,
+        members: XE("Red")
+      }, OE = {
         team: "Blue",
-        name: Pe(Fe.Blue),
-        score: ee.blueScore,
-        members: Ne("Blue")
-      }, [ye, Ye] = "Blue" === ee.myTeam ? [qe, Me] : [Me, qe], te = (Ne, Me) => (0, We.jsxs)(fe.e, {
+        name: mE(yE.Blue),
+        score: EE.blueScore,
+        members: XE("Blue")
+      }, [pE, lE] = "Blue" === EE.myTeam ? [OE, uE] : [uE, OE], UE = (XE, uE) => (0, QE.jsxs)(YE.e, {
         level: 3,
         surface: "hud",
-        className: xe()("CubeWarfareSide", Me, `Team-${Ne.team}`, {
-          Mine: Ne.team === ee.myTeam
+        className: IE()("CubeWarfareSide", uE, `Team-${XE.team}`, {
+          Mine: XE.team === EE.myTeam
         }),
-        style: Ve(Ne.team, "tdm"),
-        children: [Ne.team === ee.myTeam && (0, We.jsx)("span", {
+        style: TE(XE.team, "tdm"),
+        children: [XE.team === EE.myTeam && (0, QE.jsx)("span", {
           className: "CubeWarfareYouTag",
-          children: Pe("shootingOverlays:you")
-        }), (0, We.jsx)("div", {
+          children: mE("shootingOverlays:you")
+        }), (0, QE.jsx)("div", {
           className: "CubeWarfareHeads",
-          children: Ne.members.map((ee => {
-            let [Pe, , , , , , Ne] = ee;
-            return (0, We.jsx)("span", {
-              className: xe()("CubeWarfareHead", {
-                Dead: !Ne
+          children: XE.members.map((EE => {
+            let [mE, , , , , , XE] = EE;
+            return (0, QE.jsx)("span", {
+              className: IE()("CubeWarfareHead", {
+                Dead: !XE
               }),
-              children: (0, We.jsx)(ue.b, {
-                playerId: Pe
+              children: (0, QE.jsx)(AE.e, {
+                playerId: mE
               })
-            }, Pe)
+            }, mE)
           }))
-        }), (0, We.jsxs)("div", {
+        }), (0, QE.jsxs)("div", {
           className: "CubeWarfareSideText",
-          children: [(0, We.jsx)("div", {
+          children: [(0, QE.jsx)("div", {
             className: "CubeWarfareSideName",
-            children: (0, We.jsx)("span", {
+            children: (0, QE.jsx)("span", {
               className: "CubeWarfareSideLabel",
-              children: Ne.name
+              children: XE.name
             })
-          }), (0, We.jsx)("div", {
+          }), (0, QE.jsx)("div", {
             className: "CubeWarfareSideScore SmallTextBold",
-            children: Ne.score
+            children: XE.score
           })]
-        }), (0, We.jsx)(eP, {
-          score: Ne.score,
-          target: ee.target
+        }), (0, QE.jsx)(Em, {
+          score: XE.score,
+          target: EE.target
         })]
       });
-      return (0, We.jsxs)(We.Fragment, {
-        children: [te(ye, "Left"), ee.clock, te(Ye, "Right")]
+      return (0, QE.jsxs)(QE.Fragment, {
+        children: [UE(pE, "Left"), EE.clock, UE(lE, "Right")]
       })
     }
 
-    function be(ee) {
-      var Pe;
+    function tE(EE) {
+      var mE;
       const {
-        t: Ne
-      } = (0, me.D)(), Me = (0, ue.l)(), qe = null !== (Pe = ee.second) && void 0 !== Pe ? Pe : ee.spectating || ee.playerCount > 1 ? ee.leader : null;
-      return (0, We.jsxs)(We.Fragment, {
-        children: [!ee.spectating && (0, We.jsxs)(fe.e, {
+        t: XE
+      } = (0, ME.F)(), uE = (0, AE.l)(), OE = null !== (mE = EE.second) && void 0 !== mE ? mE : EE.spectating || EE.playerCount > 1 ? EE.leader : null;
+      return (0, QE.jsxs)(QE.Fragment, {
+        children: [!EE.spectating && (0, QE.jsxs)(YE.e, {
           level: 3,
           surface: "hud",
-          className: xe()("CubeWarfareSide", "Left", "Mine", "Ffa"),
+          className: IE()("CubeWarfareSide", "Left", "Mine", "Ffa"),
           style: {
-            "--team": (0, He.ob)(ee.myTeam)
+            "--team": (0, PE.$)(EE.myTeam)
           },
-          children: [(0, We.jsx)("span", {
+          children: [(0, QE.jsx)("span", {
             className: "CubeWarfareYouTag",
-            children: Ne("shootingOverlays:you")
-          }), (0, We.jsxs)("div", {
+            children: XE("shootingOverlays:you")
+          }), (0, QE.jsxs)("div", {
             className: "CubeWarfareSideText",
-            children: [(0, We.jsx)("div", {
+            children: [(0, QE.jsx)("div", {
               className: "CubeWarfareSideName",
-              children: (0, We.jsx)("span", {
+              children: (0, QE.jsx)("span", {
                 className: "CubeWarfareSideLabel",
-                children: Ne("cubeWarfareHud:rank", {
-                  rank: ee.myRank
+                children: XE("cubeWarfareHud:rank", {
+                  rank: EE.myRank
                 })
               })
-            }), (0, We.jsx)("div", {
+            }), (0, QE.jsx)("div", {
               className: "CubeWarfareSideScore SmallTextBold",
-              children: ee.myScore
+              children: EE.myScore
             })]
-          }), (0, We.jsx)(eP, {
-            score: ee.myScore,
-            target: ee.target
+          }), (0, QE.jsx)(Em, {
+            score: EE.myScore,
+            target: EE.target
           })]
-        }), ee.clock, null !== qe && (0, We.jsxs)(fe.e, {
+        }), EE.clock, null !== OE && (0, QE.jsxs)(YE.e, {
           level: 3,
           surface: "hud",
-          className: xe()("CubeWarfareSide", "Right", "Ffa"),
-          children: [(0, We.jsxs)("div", {
+          className: IE()("CubeWarfareSide", "Right", "Ffa"),
+          children: [(0, QE.jsxs)("div", {
             className: "CubeWarfareSideText",
-            children: [(0, We.jsxs)("div", {
+            children: [(0, QE.jsxs)("div", {
               className: "CubeWarfareSideName",
-              children: [(0, We.jsx)("span", {
+              children: [(0, QE.jsx)("span", {
                 className: "CubeWarfareSideLabel",
-                children: null !== ee.second ? Ne("cubeWarfareHud:second") : Ne("cubeWarfareHud:leader")
-              }), (0, We.jsx)("span", {
+                children: null !== EE.second ? XE("cubeWarfareHud:second") : XE("cubeWarfareHud:leader")
+              }), (0, QE.jsx)("span", {
                 className: "CubeWarfareSideWho",
-                children: Me(qe[1])
+                children: uE(OE[1])
               })]
-            }), (0, We.jsx)("div", {
+            }), (0, QE.jsx)("div", {
               className: "CubeWarfareSideScore SmallTextBold",
-              children: qe[2]
+              children: OE[2]
             })]
-          }), (0, We.jsx)(eP, {
-            score: qe[2],
-            target: ee.target
+          }), (0, QE.jsx)(Em, {
+            score: OE[2],
+            target: EE.target
           })]
         })]
       })
     }
 
-    function eP(ee) {
+    function Em(EE) {
       let {
-        score: Pe,
-        target: Ne
-      } = ee;
-      return (0, We.jsx)("div", {
-        className: xe()("CubeWarfareStrip", {
-          Progress: Ne > 0
+        score: mE,
+        target: XE
+      } = EE;
+      return (0, QE.jsx)("div", {
+        className: IE()("CubeWarfareStrip", {
+          Progress: XE > 0
         }),
-        children: Ne > 0 && (0, We.jsx)("i", {
+        children: XE > 0 && (0, QE.jsx)("i", {
           style: {
-            transform: `scaleX(${Math.min(1,Pe/Ne)})`
+            transform: `scaleX(${Math.min(1,mE/XE)})`
           }
         })
       })
     }
-    var PP = Ne(41984);
-    const NP = (0, Me.memo)((function(ee) {
+    var mm = XE(41932);
+    const Xm = (0, uE.memo)((function(EE) {
       let {
-        wire: Pe
-      } = ee;
+        wire: mE
+      } = EE;
       const {
-        isTouchScreen: Ne
-      } = (0, ge.m)(["isTouchScreen"]);
-      return Ne ? (0, We.jsx)("div", {
+        isTouchScreen: XE
+      } = (0, wE.m)(["isTouchScreen"]);
+      return XE ? (0, QE.jsx)("div", {
         className: "CubeWarfarePerkColumnTouch",
-        children: (0, We.jsx)(MP, {
-          wire: Pe,
+        children: (0, QE.jsx)(um, {
+          wire: mE,
           touch: !0
         })
-      }) : (0, We.jsx)(PP.f, {
+      }) : (0, QE.jsx)(mm.g, {
         placement: "bottomLeft",
-        children: (0, We.jsx)(MP, {
-          wire: Pe
+        children: (0, QE.jsx)(um, {
+          wire: mE
         })
       })
     }));
 
-    function MP(ee) {
+    function um(EE) {
       let {
-        wire: Pe,
-        touch: Ne = !1
-      } = ee;
+        wire: mE,
+        touch: XE = !1
+      } = EE;
       const {
-        t: Me
-      } = (0, me.D)(), qe = Pe[11], ye = Pe[12], Ye = ye.findIndex((ee => {
-        let [, Pe] = ee;
-        return qe < Pe
+        t: uE
+      } = (0, ME.F)(), OE = mE[11], pE = mE[12], lE = pE.findIndex((EE => {
+        let [, mE] = EE;
+        return OE < mE
       }));
-      return (0, We.jsxs)("div", {
+      return (0, QE.jsxs)("div", {
         className: "CubeWarfarePerkColumn",
-        children: [(0, We.jsxs)("div", {
+        children: [(0, QE.jsxs)("div", {
           className: "CubeWarfarePerkPoints SmallTextBold",
-          children: [(0, We.jsx)(Re.b, {
+          children: [(0, QE.jsx)(cE.d, {
             name: "crosshairs"
-          }), qe]
-        }), ye.map(((ee, Pe) => {
-          let [te, le, se, Qe, Le] = ee;
-          const me = qe >= le,
-            he = 0 === Pe ? 0 : ye[Pe - 1][1],
-            ue = me ? 1 : Pe === Ye ? Math.max(0, (qe - he) / (le - he)) : 0;
-          return (0, We.jsxs)("div", {
-            className: xe()("CubeWarfarePerk", {
-              Active: Le,
-              Reached: me,
-              Next: Pe === Ye
+          }), OE]
+        }), pE.map(((EE, mE) => {
+          let [UE, DE, qE, CE, LE] = EE;
+          const ME = OE >= DE,
+            eE = 0 === mE ? 0 : pE[mE - 1][1],
+            AE = ME ? 1 : mE === lE ? Math.max(0, (OE - eE) / (DE - eE)) : 0;
+          return (0, QE.jsxs)("div", {
+            className: IE()("CubeWarfarePerk", {
+              Active: LE,
+              Reached: ME,
+              Next: mE === lE
             }),
-            children: [(0, We.jsxs)(fe.e, {
+            children: [(0, QE.jsxs)(YE.e, {
               level: 3,
               surface: "hud",
               className: "CubeWarfarePerkTile",
-              children: [!me && (0, We.jsx)("div", {
+              children: [!ME && (0, QE.jsx)("div", {
                 className: "CubeWarfarePerkFill",
                 style: {
-                  transform: `scaleY(${ue})`
+                  transform: `scaleY(${AE})`
                 }
-              }), (0, We.jsx)(Re.b, {
-                name: Qe || "lock"
+              }), (0, QE.jsx)(cE.d, {
+                name: CE || "lock"
               })]
-            }), (0, We.jsxs)("div", {
+            }), (0, QE.jsxs)("div", {
               className: "CubeWarfarePerkText SmallTextBold",
-              children: [(0, We.jsx)("span", {
+              children: [(0, QE.jsx)("span", {
                 className: "CubeWarfarePerkName",
-                children: se || Me("cubeWarfareHud:tier", {
-                  tier: te
+                children: qE || uE("cubeWarfareHud:tier", {
+                  tier: UE
                 })
-              }), (0, We.jsxs)("small", {
-                children: [me && Me(Le ? "cubeWarfareHud:active" : "cubeWarfareHud:noPerk"), !me && !Ne && Me("cubeWarfareHud:toGo", {
-                  count: le - qe
-                }), !me && Ne && (0, We.jsxs)(We.Fragment, {
-                  children: [(0, We.jsx)(Re.b, {
+              }), (0, QE.jsxs)("small", {
+                children: [ME && uE(LE ? "cubeWarfareHud:active" : "cubeWarfareHud:noPerk"), !ME && !XE && uE("cubeWarfareHud:toGo", {
+                  count: DE - OE
+                }), !ME && XE && (0, QE.jsxs)(QE.Fragment, {
+                  children: [(0, QE.jsx)(cE.d, {
                     name: "crosshairs"
-                  }), " ", le]
+                  }), " ", DE]
                 })]
               })]
             })]
-          }, te)
+          }, UE)
         }))]
       })
     }
-    var qP = Ne(65973);
-    const yP = ["", "", "cubeWarfareHud:doubleKill", "cubeWarfareHud:tripleKill", "cubeWarfareHud:quadKill", "cubeWarfareHud:rampage"];
+    var Om = XE(64545);
+    const pm = ["", "", "cubeWarfareHud:doubleKill", "cubeWarfareHud:tripleKill", "cubeWarfareHud:quadKill", "cubeWarfareHud:rampage"];
 
-    function YP(ee) {
+    function lm(EE) {
       let {
-        store: Pe
-      } = ee;
-      const Ne = QP((0, ze.f)(Pe, "kill"), 2500),
-        Me = (0, ue.l)();
-      return Ne ? (0, We.jsx)(lP, {
-        victimName: Me(Ne.wire[2]),
-        headshot: Ne.wire[4],
-        killsThisLife: Ne.wire[5],
-        gold: Ne.wire[6]
-      }, Ne.seq) : null
+        store: mE
+      } = EE;
+      const XE = Cm((0, zE.f)(mE, "kill"), 2500),
+        uE = (0, AE.l)();
+      return XE ? (0, QE.jsx)(Dm, {
+        victimName: uE(XE.wire[2]),
+        headshot: XE.wire[4],
+        killsThisLife: XE.wire[5],
+        gold: XE.wire[6]
+      }, XE.seq) : null
     }
 
-    function tP(ee) {
+    function Um(EE) {
       let {
-        store: Pe
-      } = ee;
-      const Ne = QP((0, ze.f)(Pe, "tier"), 3500);
-      return Ne ? (0, We.jsx)(sP, {
-        tier: Ne.wire[1],
-        perk: Ne.wire[2],
-        icon: Ne.wire[3]
-      }, Ne.seq) : null
+        store: mE
+      } = EE;
+      const XE = Cm((0, zE.f)(mE, "tier"), 3500);
+      return XE ? (0, QE.jsx)(qm, {
+        tier: XE.wire[1],
+        perk: XE.wire[2],
+        icon: XE.wire[3]
+      }, XE.seq) : null
     }
 
-    function lP(ee) {
+    function Dm(EE) {
       let {
-        victimName: Pe,
-        headshot: Ne,
-        killsThisLife: Me,
-        gold: qe
-      } = ee;
+        victimName: mE,
+        headshot: XE,
+        killsThisLife: uE,
+        gold: OE
+      } = EE;
       const {
-        t: ye
-      } = (0, me.D)(), Ye = yP[Math.min(Me, yP.length - 1)];
-      return (0, We.jsxs)("div", {
+        t: pE
+      } = (0, ME.F)(), lE = pm[Math.min(uE, pm.length - 1)];
+      return (0, QE.jsxs)("div", {
         className: "CubeWarfareKillPop",
-        children: [Ye && (0, We.jsx)("div", {
+        children: [lE && (0, QE.jsx)("div", {
           className: "CubeWarfareMultiKill SmallTextBold",
-          children: ye(Ye)
-        }), (0, We.jsxs)(fe.e, {
+          children: pE(lE)
+        }), (0, QE.jsxs)(YE.e, {
           level: 3,
           surface: "hud",
           className: "CubeWarfareKillLine SmallTextBold",
-          children: [(0, We.jsx)("span", {
+          children: [(0, QE.jsx)("span", {
             className: "CubeWarfareKillTag",
-            children: ye("cubeWarfareHud:eliminated")
-          }), (0, We.jsx)("span", {
+            children: pE("cubeWarfareHud:eliminated")
+          }), (0, QE.jsx)("span", {
             className: "CubeWarfareKillName",
-            children: Pe
+            children: mE
           })]
-        }), (0, We.jsxs)("div", {
+        }), (0, QE.jsxs)("div", {
           className: "CubeWarfareKillRewards",
-          children: [qe > 0 && (0, We.jsxs)(fe.e, {
+          children: [OE > 0 && (0, QE.jsxs)(YE.e, {
             as: "span",
             level: 3,
             surface: "hud",
             className: "CubeWarfareReward Gold SmallTextBold",
-            children: [`+${qe}`, (0, We.jsx)(Re.b, {
+            children: [`+${OE}`, (0, QE.jsx)(cE.d, {
               name: "coins",
               className: "CubeWarfareCoin"
             })]
-          }), Ne && (0, We.jsxs)(fe.e, {
+          }), XE && (0, QE.jsxs)(YE.e, {
             as: "span",
             level: 3,
             surface: "hud",
             className: "CubeWarfareReward Headshot SmallTextBold",
-            children: [(0, We.jsx)(Re.b, {
+            children: [(0, QE.jsx)(cE.d, {
               name: "crosshairs"
-            }), ye("shootingOverlays:headshot")]
+            }), pE("shootingOverlays:headshot")]
           })]
         })]
       })
     }
 
-    function sP(ee) {
+    function qm(EE) {
       let {
-        tier: Pe,
-        perk: Ne,
-        icon: Me
-      } = ee;
+        tier: mE,
+        perk: XE,
+        icon: uE
+      } = EE;
       const {
-        t: qe
-      } = (0, me.D)();
-      return (0, We.jsxs)(fe.e, {
+        t: OE
+      } = (0, ME.F)();
+      return (0, QE.jsxs)(YE.e, {
         level: 3,
         surface: "hud",
         className: "CubeWarfareTierBanner",
-        children: [(0, We.jsx)(fe.e, {
+        children: [(0, QE.jsx)(YE.e, {
           level: 3,
           className: "CubeWarfareTierIcon",
-          children: (0, We.jsx)(Re.b, {
-            name: Me || "crosshairs"
+          children: (0, QE.jsx)(cE.d, {
+            name: uE || "crosshairs"
           })
-        }), (0, We.jsxs)("div", {
-          children: [(0, We.jsx)("div", {
+        }), (0, QE.jsxs)("div", {
+          children: [(0, QE.jsx)("div", {
             className: "CubeWarfareTierTitle",
-            children: qe("cubeWarfareHud:tierReached", {
-              tier: Pe
+            children: OE("cubeWarfareHud:tierReached", {
+              tier: mE
             })
-          }), (0, We.jsx)("div", {
+          }), (0, QE.jsx)("div", {
             className: "CubeWarfareTierPerk SmallTextBold",
-            children: Ne ? qe("cubeWarfareHud:perkActive", {
-              perk: Ne
-            }) : qe("cubeWarfareHud:noPerk")
+            children: XE ? OE("cubeWarfareHud:perkActive", {
+              perk: XE
+            }) : OE("cubeWarfareHud:noPerk")
           })]
         })]
       })
     }
 
-    function QP(ee, Pe) {
-      return (0, qP.c)(ee ? ee.at + Pe : 0), ee && performance.now() - ee.at < Pe ? ee : null
+    function Cm(EE, mE) {
+      return (0, Om.e)(EE ? EE.at + mE : 0), EE && performance.now() - EE.at < mE ? EE : null
     }
-    var xP = Ne(4262);
+    var Im = XE(4247);
 
-    function RP() {
-      var ee, Pe;
-      const Ne = null === (ee = (0, xP.j)("currencyAmounts")) || void 0 === ee || null === (Pe = ee.gold) || void 0 === Pe ? void 0 : Pe.amount,
-        [qe, ye] = (0, Me.useState)(0),
-        Ye = (0, Me.useRef)(Ne);
-      return (0, Me.useEffect)((() => {
-        void 0 !== Ne && void 0 !== Ye.current && Ne > Ye.current && ye((ee => ee + 1)), Ye.current = Ne
-      }), [Ne]), void 0 === Ne ? null : (0, We.jsx)(PP.f, {
+    function cm() {
+      var EE, mE;
+      const XE = null === (EE = (0, Im.l)("currencyAmounts")) || void 0 === EE || null === (mE = EE.gold) || void 0 === mE ? void 0 : mE.amount,
+        [OE, pE] = (0, uE.useState)(0),
+        lE = (0, uE.useRef)(XE);
+      return (0, uE.useEffect)((() => {
+        void 0 !== XE && void 0 !== lE.current && XE > lE.current && pE((EE => EE + 1)), lE.current = XE
+      }), [XE]), void 0 === XE ? null : (0, QE.jsx)(mm.g, {
         placement: "statBars",
-        children: (0, We.jsxs)(fe.e, {
+        children: (0, QE.jsxs)(YE.e, {
           level: 3,
           surface: "hud",
-          className: xe()("CubeWarfareWallet SmallTextBold", {
-            Bump: qe > 0
+          className: IE()("CubeWarfareWallet SmallTextBold", {
+            Bump: OE > 0
           }),
-          children: [(0, We.jsx)(Re.b, {
+          children: [(0, QE.jsx)(cE.d, {
             name: "coins",
             className: "CubeWarfareCoin"
-          }), Ne]
-        }, qe)
+          }), XE]
+        }, OE)
       })
     }
 
-    function LP(ee) {
+    function Lm(EE) {
       let {
-        endsAt: Pe
-      } = ee;
-      return 0 === Pe ? null : (0, We.jsx)(hP, {
-        endsAt: Pe
-      }, Pe)
+        endsAt: mE
+      } = EE;
+      return 0 === mE ? null : (0, QE.jsx)(em, {
+        endsAt: mE
+      }, mE)
     }
 
-    function mP(ee) {
+    function Mm(EE) {
       let {
-        endsAt: Pe
-      } = ee;
-      return (0, qP.c)(Pe), Pe <= performance.now() ? null : (0, We.jsx)("div", {
+        endsAt: mE
+      } = EE;
+      return (0, Om.e)(mE), mE <= performance.now() ? null : (0, QE.jsx)("div", {
         className: "CubeWarfareProtectionEdge"
       })
     }
 
-    function hP(ee) {
+    function em(EE) {
       let {
-        endsAt: Pe
-      } = ee;
+        endsAt: mE
+      } = EE;
       const {
-        t: Ne
-      } = (0, me.D)(), [qe] = (0, Me.useState)((() => Math.max(0, Pe - performance.now())));
-      return (0, qP.c)(Pe), Pe <= performance.now() ? null : (0, We.jsxs)(fe.e, {
+        t: XE
+      } = (0, ME.F)(), [OE] = (0, uE.useState)((() => Math.max(0, mE - performance.now())));
+      return (0, Om.e)(mE), mE <= performance.now() ? null : (0, QE.jsxs)(YE.e, {
         level: 3,
         surface: "hud",
         className: "CubeWarfareProtection",
-        children: [(0, We.jsx)(Re.b, {
+        children: [(0, QE.jsx)(cE.d, {
           name: "shield-halved",
           className: "CubeWarfareProtectionIcon"
-        }), (0, We.jsxs)("div", {
+        }), (0, QE.jsxs)("div", {
           className: "CubeWarfareProtectionText SmallTextBold",
-          children: [Ne("cubeWarfareHud:spawnProtected"), (0, We.jsx)("small", {
-            children: Ne("cubeWarfareHud:spawnProtectedHint")
+          children: [XE("cubeWarfareHud:spawnProtected"), (0, QE.jsx)("small", {
+            children: XE("cubeWarfareHud:spawnProtectedHint")
           })]
-        }), (0, We.jsx)("div", {
+        }), (0, QE.jsx)("div", {
           className: "CubeWarfareProtectionDrain",
           style: {
-            "--cubeWarfareDrainMs": `${qe}ms`
+            "--cubeWarfareDrainMs": `${OE}ms`
           }
         })]
       })
     }
-    var uP = Ne(65967),
-      HP = Ne(2614);
-    const XP = ee => {
-      var Pe;
-      const Ne = null === (Pe = ee.attributes.customAttributes) || void 0 === Pe ? void 0 : Pe.shotsLeft;
-      return "number" === typeof Ne && ee.clipSize ? (0, We.jsx)(dP, {
-        item: ee,
-        shotsLeft: Ne,
-        clipSize: ee.clipSize
+    var Am = XE(64539),
+      Pm = XE(2603);
+    const om = EE => {
+      var mE;
+      const XE = null === (mE = EE.attributes.customAttributes) || void 0 === mE ? void 0 : mE.shotsLeft;
+      return "number" === typeof XE && EE.clipSize ? (0, QE.jsx)(Jm, {
+        item: EE,
+        shotsLeft: XE,
+        clipSize: EE.clipSize
       }) : null
     };
 
-    function dP(ee) {
+    function Jm(EE) {
       let {
-        item: Pe,
-        shotsLeft: Ne,
-        clipSize: qe
-      } = ee;
+        item: mE,
+        shotsLeft: XE,
+        clipSize: OE
+      } = EE;
       const {
-        t: ye
-      } = (0, me.D)(), Ye = function(ee, Pe, Ne) {
-        const [qe, ye] = (0, Me.useState)(null), Ye = (0, Me.useRef)(ee), te = (0, Me.useRef)(0);
-        return (0, Ge.i)("middleScreenBarInitiate", (ee => {
+        t: pE
+      } = (0, ME.F)(), lE = function(EE, mE, XE) {
+        const [OE, pE] = (0, uE.useState)(null), lE = (0, uE.useRef)(EE), UE = (0, uE.useRef)(0);
+        return (0, GE.c)("middleScreenBarInitiate", (EE => {
           let {
-            duration: Ne
-          } = ee;
-          Ne >= 400 && Ye.current < Pe && ye({
-            key: ++te.current,
-            ms: Ne
+            duration: XE
+          } = EE;
+          XE >= 400 && lE.current < mE && pE({
+            key: ++UE.current,
+            ms: XE
           })
-        })), (0, Ge.i)("middleScreenBarRemove", (() => {
-          ye(null)
-        })), (0, Me.useEffect)((() => {
-          const Pe = ee > Ye.current;
-          Ye.current = ee, Pe && ye(null)
-        }), [ee]), (0, Me.useEffect)((() => {
-          ye(null)
-        }), [Ne]), (0, Me.useEffect)((() => {
-          if (!qe) return;
-          const ee = window.setTimeout((() => {
-            ye(null)
-          }), qe.ms);
+        })), (0, GE.c)("middleScreenBarRemove", (() => {
+          pE(null)
+        })), (0, uE.useEffect)((() => {
+          const mE = EE > lE.current;
+          lE.current = EE, mE && pE(null)
+        }), [EE]), (0, uE.useEffect)((() => {
+          pE(null)
+        }), [XE]), (0, uE.useEffect)((() => {
+          if (!OE) return;
+          const EE = window.setTimeout((() => {
+            pE(null)
+          }), OE.ms);
           return () => {
-            window.clearTimeout(ee)
+            window.clearTimeout(EE)
           }
-        }), [qe]), qe
-      }(Ne, qe, Pe.instance), te = Ne <= Math.ceil(.25 * qe);
-      return (0, We.jsx)(PP.f, {
+        }), [OE]), OE
+      }(XE, OE, mE.instance), UE = XE <= Math.ceil(.25 * OE);
+      return (0, QE.jsx)(mm.g, {
         placement: "statBars",
-        children: (0, We.jsxs)(fe.e, {
+        children: (0, QE.jsxs)(YE.e, {
           level: 3,
           surface: "hud",
-          className: xe()("CubeWarfareAmmo", {
-            Low: te,
-            Reloading: null !== Ye
+          className: IE()("CubeWarfareAmmo", {
+            Low: UE,
+            Reloading: null !== lE
           }),
-          children: [null === Ye && (0, We.jsxs)(We.Fragment, {
-            children: [(0, We.jsx)("span", {
+          children: [null === lE && (0, QE.jsxs)(QE.Fragment, {
+            children: [(0, QE.jsx)("span", {
               className: "CubeWarfareAmmoMag SmallTextBold",
-              children: Ne
-            }), (0, We.jsx)("span", {
+              children: XE
+            }), (0, QE.jsx)("span", {
               className: "CubeWarfareAmmoClip SmallTextBold",
-              children: `/ ${qe}`
+              children: `/ ${OE}`
             })]
-          }), null !== Ye && (0, We.jsxs)("span", {
+          }), null !== lE && (0, QE.jsxs)("span", {
             className: "CubeWarfareAmmoReloading SmallTextBold",
-            children: [ye("cubeWarfareHud:reloading"), (0, We.jsx)("i", {
+            children: [pE("cubeWarfareHud:reloading"), (0, QE.jsx)("i", {
               className: "CubeWarfareAmmoReloadBar",
               style: {
-                "--cubeWarfareReloadMs": `${Ye.ms}ms`
+                "--cubeWarfareReloadMs": `${lE.ms}ms`
               }
-            }, Ye.key)]
-          }), (0, We.jsx)("span", {
+            }, lE.key)]
+          }), (0, QE.jsx)("span", {
             className: "CubeWarfareAmmoGun",
-            children: (0, We.jsx)(Ce.c, {
-              itemName: Pe.name,
+            children: (0, QE.jsx)(VE.e, {
+              itemName: mE.name,
               amount: 0,
               gunTransform: "none"
             })
-          }), te && null === Ye && (0, We.jsx)(HP.e, {
+          }), UE && null === lE && (0, QE.jsx)(Pm.c, {
             noaAction: "ReloadGun",
             className: "CubeWarfareAmmoKey",
             padHidesKey: !0
@@ -1008,745 +989,462 @@ export const modules = {
       })
     }
 
-    function VP(ee) {
+    function Tm(EE) {
       let {
-        store: Pe
-      } = ee;
-      const Ne = (0, ze.f)(Pe, "hud"),
-        qe = (0, ze.f)(Pe, "leaderboard"),
-        ye = (0, ue.j)();
-      ! function(ee) {
-        (0, Me.useEffect)((() => {
-          const Pe = (0, re.w)({
-              headshot: (Pe, Ne) => {
-                var Me;
-                const qe = performance.now(),
-                  ye = ee.get("killfeed").findLast((ee => {
+        store: mE
+      } = EE;
+      const XE = (0, zE.f)(mE, "hud"),
+        OE = (0, zE.f)(mE, "leaderboard"),
+        pE = (0, AE.k)();
+      ! function(EE) {
+        (0, uE.useEffect)((() => {
+          const mE = (0, vE.v)({
+              headshot: (mE, XE) => {
+                var uE;
+                const OE = performance.now(),
+                  pE = EE.get("killfeed").findLast((EE => {
                     let {
-                      at: Me,
-                      wire: ye
-                    } = ee;
-                    return ye[0] === Pe && ye[1] === Ne && qe - Me < 3e3
+                      at: uE,
+                      wire: pE
+                    } = EE;
+                    return pE[0] === mE && pE[1] === XE && OE - uE < 3e3
                   }));
-                return null !== (Me = null === ye || void 0 === ye ? void 0 : ye.wire[3]) && void 0 !== Me && Me
+                return null !== (uE = null === pE || void 0 === pE ? void 0 : pE.wire[3]) && void 0 !== uE && uE
               },
-              streakLabel: ee => `\xd7${ee}`
+              streakLabel: EE => `\xd7${EE}`
             }),
-            Ne = (0, re.t)(XP);
+            XE = (0, vE.r)(om);
           return () => {
-            Pe(), Ne()
+            mE(), XE()
           }
-        }), [ee])
-      }(Pe);
-      const Ye = Ne.wire;
-      if (!Ye || "match" !== Ye[1] || ye) return null;
-      const te = !Ye[7];
-      return (0, We.jsxs)("div", {
+        }), [EE])
+      }(mE);
+      const lE = XE.wire;
+      if (!lE || "match" !== lE[1] || pE) return null;
+      const UE = !lE[7];
+      return (0, QE.jsxs)("div", {
         className: "CubeWarfareHud",
-        children: [(0, We.jsx)(ie, {
-          wire: Ye,
-          endsAt: Ne.endsAt,
-          leaderboard: qe
-        }), te && (0, We.jsxs)(We.Fragment, {
-          children: [(0, We.jsx)(NP, {
-            wire: Ye
-          }), (0, We.jsx)(FP, {
-            store: Pe,
-            protectionEndsAt: Ne.spawnProtectionEndsAt
-          }), (0, We.jsx)(RP, {}), (0, We.jsx)(mP, {
-            endsAt: Ne.spawnProtectionEndsAt
+        children: [(0, QE.jsx)(rE, {
+          wire: lE,
+          endsAt: XE.endsAt,
+          leaderboard: OE
+        }), UE && (0, QE.jsxs)(QE.Fragment, {
+          children: [(0, QE.jsx)(Xm, {
+            wire: lE
+          }), (0, QE.jsx)(ym, {
+            store: mE,
+            protectionEndsAt: XE.spawnProtectionEndsAt
+          }), (0, QE.jsx)(cm, {}), (0, QE.jsx)(Mm, {
+            endsAt: XE.spawnProtectionEndsAt
           })]
         })]
       })
     }
 
-    function FP(ee) {
+    function ym(EE) {
       let {
-        store: Pe,
-        protectionEndsAt: Ne
-      } = ee;
+        store: mE,
+        protectionEndsAt: XE
+      } = EE;
       const {
-        isTouchScreen: Me
-      } = (0, ge.m)(["isTouchScreen"]), qe = (0, Ge.k)("aimingOverlay", "none"), ye = (0, We.jsx)(LP, {
-        endsAt: Ne
-      }), Ye = (0, We.jsx)(tP, {
-        store: Pe
-      }), te = (0, We.jsx)(YP, {
-        store: Pe
+        isTouchScreen: uE
+      } = (0, wE.m)(["isTouchScreen"]), OE = (0, GE.f)("aimingOverlay", "none"), pE = (0, QE.jsx)(Lm, {
+        endsAt: XE
+      }), lE = (0, QE.jsx)(Um, {
+        store: mE
+      }), UE = (0, QE.jsx)(lm, {
+        store: mE
       });
-      if (!Me) return (0, We.jsxs)(uP.d, {
+      if (!uE) return (0, QE.jsxs)(Am.b, {
         place: "OverHotbar",
-        children: [ye, Ye, te]
+        children: [pE, lE, UE]
       });
-      const le = "sniper" === qe;
-      return (0, We.jsxs)(We.Fragment, {
-        children: [(0, We.jsxs)(uP.d, {
+      const DE = "sniper" === OE;
+      return (0, QE.jsxs)(QE.Fragment, {
+        children: [(0, QE.jsxs)(Am.b, {
           place: "AboveCrosshair",
-          hidden: le,
-          children: [ye, te]
-        }), (0, We.jsx)(uP.d, {
+          hidden: DE,
+          children: [pE, UE]
+        }), (0, QE.jsx)(Am.b, {
           place: "BelowCrosshair",
-          hidden: le,
-          children: Ye
+          hidden: DE,
+          children: lE
         })]
       })
     }
-    var SP = Ne(65988),
-      ZP = Ne(449),
-      jP = Ne(1381),
-      KP = Ne(1974),
-      zP = Ne(65993),
-      WP = Ne(65979);
+    var bm = XE(64552),
+      Hm = XE(452),
+      hm = XE(1394),
+      jm = XE(1991),
+      zm = XE(64561),
+      Qm = XE(64547);
 
-    function kP(ee) {
-      var Pe;
+    function Sm(EE) {
+      var mE;
       let {
-        store: Ne,
-        variation: Me,
-        state: qe
-      } = ee;
+        store: XE,
+        variation: uE,
+        state: OE
+      } = EE;
       const {
-        t: ye
-      } = (0, me.D)(), Ye = (0, ze.f)(Ne, "death"), te = (0, ze.f)(Ne, "leaderboard"), le = (0, ue.l)(), se = (0, WP.f)(Ye, qe.alive), [, Qe, xe, Le, he, He, Ve, Fe, Se] = null !== se && void 0 !== se ? se : [], Ze = "player" === Qe && "" !== xe, je = null === (Pe = te.find((ee => ee[0] === xe))) || void 0 === Pe ? void 0 : Pe[2];
-      return (0, We.jsxs)("div", {
+        t: pE
+      } = (0, ME.F)(), lE = (0, zE.f)(XE, "death"), UE = (0, zE.f)(XE, "leaderboard"), DE = (0, AE.l)(), qE = (0, Qm.f)(lE, OE.alive), [, CE, IE, LE, eE, PE, TE, yE, bE] = null !== qE && void 0 !== qE ? qE : [], HE = "player" === CE && "" !== IE, hE = null === (mE = UE.find((EE => EE[0] === IE))) || void 0 === mE ? void 0 : mE[2];
+      return (0, QE.jsxs)("div", {
         className: "ShootingDeathCard MatchDeathCard",
         style: {
-          "--team": Ze && je ? de(je, Me) : void 0
+          "--team": HE && hE ? JE(hE, uE) : void 0
         },
-        children: [(0, We.jsx)(zP.e, {
-          killerId: Ze && null !== xe && void 0 !== xe ? xe : null,
-          eyebrow: Ze && ye(`${Xe}killedBy`),
-          title: Ze ? le(null !== Le && void 0 !== Le ? Le : "") : ye(DP(Qe)),
-          detail: he && (0, We.jsxs)(We.Fragment, {
-            children: [(0, We.jsx)("span", {
+        children: [(0, QE.jsx)(zm.b, {
+          killerId: HE && null !== IE && void 0 !== IE ? IE : null,
+          eyebrow: HE && pE(`${oE}killedBy`),
+          title: HE ? DE(null !== LE && void 0 !== LE ? LE : "") : pE(im(CE)),
+          detail: eE && (0, QE.jsxs)(QE.Fragment, {
+            children: [(0, QE.jsx)("span", {
               className: "ShootingDeathGun",
-              children: (0, We.jsx)(Ce.c, {
-                itemName: he,
+              children: (0, QE.jsx)(VE.e, {
+                itemName: eE,
                 amount: 0,
                 gunTransform: "none"
               })
-            }), (0, We.jsx)("span", {
-              children: he
-            }), He && (0, We.jsxs)("span", {
+            }), (0, QE.jsx)("span", {
+              children: eE
+            }), PE && (0, QE.jsxs)("span", {
               className: "ShootingDeathHeadshot",
-              children: [(0, We.jsx)(Re.b, {
+              children: [(0, QE.jsx)(cE.d, {
                 name: "crosshairs"
-              }), " ", ye(`${Xe}headshot`)]
+              }), " ", pE(`${oE}headshot`)]
             })]
           }),
-          state: qe
-        }), se && (0, We.jsxs)("div", {
+          state: OE
+        }), qE && (0, QE.jsxs)("div", {
           className: "ShootingDeathLife",
-          children: [(0, We.jsx)(ue.e, {
+          children: [(0, QE.jsx)(AE.h, {
             surface: "card",
-            value: String(Ve),
-            label: ye(`${Xe}killsThisLife`)
-          }), (0, We.jsx)(ue.e, {
+            value: String(TE),
+            label: pE(`${oE}killsThisLife`)
+          }), (0, QE.jsx)(AE.h, {
             surface: "card",
-            icon: (0, We.jsx)(Re.b, {
+            icon: (0, QE.jsx)(cE.d, {
               name: "crosshairs"
             }),
-            value: String(Fe),
-            label: ye(`${Xe}streakPoints`)
-          }), (0, We.jsx)(ue.e, {
+            value: String(yE),
+            label: pE(`${oE}streakPoints`)
+          }), (0, QE.jsx)(AE.h, {
             surface: "card",
-            icon: (0, We.jsx)(Re.b, {
+            icon: (0, QE.jsx)(cE.d, {
               name: "coins"
             }),
-            value: `+${Se}`,
-            label: ye(`${Xe}goldEarned`),
+            value: `+${bE}`,
+            label: pE(`${oE}goldEarned`),
             gold: !0
           })]
-        }), (0, We.jsxs)("div", {
+        }), (0, QE.jsxs)("div", {
           className: "ShootingDeathActions",
-          children: [(0, We.jsx)(KP.e, {
+          children: [(0, QE.jsx)(jm.f, {
             className: "ShootingDeathLoadout",
             onClick: () => {
-              jP.h.openPage(ZP.k.SHOP)
+              hm.f.openPage(Hm.o.SHOP)
             },
             touchPressOn: "pointerup",
-            children: (0, We.jsxs)("span", {
+            children: (0, QE.jsxs)("span", {
               className: "ShootingDeathLoadoutText",
-              children: [ye(`${Xe}changeLoadout`), (0, We.jsx)(HP.e, {
+              children: [pE(`${oE}changeLoadout`), (0, QE.jsx)(Pm.c, {
                 noaAction: "OpenShop",
                 padHidesKey: !0
               })]
             })
-          }), (0, We.jsx)("div", {
+          }), (0, QE.jsx)("div", {
             className: "ShootingDeathStatus FullyFancyText",
-            children: qe.status
+            children: OE.status
           })]
         })]
       })
     }
 
-    function DP(ee) {
-      switch (ee) {
+    function im(EE) {
+      switch (EE) {
         case "self":
-          return `${Xe}diedSelf`;
+          return `${oE}diedSelf`;
         case "void":
-          return `${Xe}diedVoid`;
+          return `${oE}diedVoid`;
         default:
           return "respawnPage:youDied"
       }
     }
-    var JP = Ne(2705);
-    const vP = [1, 0, 2],
-      pP = [`${Xe}place1`, `${Xe}place2`, `${Xe}place3`],
-      AP = [`${Xe}place1Short`, `${Xe}place2Short`, `${Xe}place3Short`],
-      nP = {
-        streak: `${Xe}reasonTimeUp_streak`,
-        diamonds: `${Xe}reasonTimeUp_diamonds`,
-        kills: `${Xe}reasonTimeUp_kills`
+    var sm = XE(2682);
+    const Rm = [1, 0, 2],
+      Bm = [`${oE}place1`, `${oE}place2`, `${oE}place3`],
+      fm = [`${oE}place1Short`, `${oE}place2Short`, `${oE}place3Short`],
+      Km = {
+        streak: `${oE}reasonTimeUp_streak`,
+        diamonds: `${oE}reasonTimeUp_diamonds`,
+        kills: `${oE}reasonTimeUp_kills`
       },
-      UP = {
+      gm = {
         streak: null,
-        diamonds: `${Xe}reasonTarget_diamonds`,
-        kills: `${Xe}reasonTarget_kills`
+        diamonds: `${oE}reasonTarget_diamonds`,
+        kills: `${oE}reasonTarget_kills`
       };
 
-    function wP(ee) {
+    function Wm(EE) {
       let {
-        store: Pe
-      } = ee;
-      const Ne = (0, ze.f)(Pe, "roundEnd"),
-        Me = (0, ze.f)(Pe, "hud").wire,
-        qe = (0, JP.m)("localPlayerAlive"),
-        ye = (0, Le.j)(Ne.lobbyAt),
-        Ye = (0, ue.j)();
-      return "roundEnd" !== Ne.wire[0] || !Me || !qe || ye <= 0 || Ye ? null : (0, We.jsx)(EP, {
-        wire: Ne.wire,
-        hud: Me,
-        lobbyAt: Ne.lobbyAt,
-        secondsLeft: ye
-      }, Ne.lobbyAt)
+        store: mE
+      } = EE;
+      const XE = (0, zE.f)(mE, "roundEnd"),
+        uE = (0, zE.f)(mE, "hud").wire,
+        OE = (0, sm.k)("localPlayerAlive"),
+        pE = (0, LE.f)(XE.lobbyAt),
+        lE = (0, AE.k)();
+      return "roundEnd" !== XE.wire[0] || !uE || !OE || pE <= 0 || lE ? null : (0, QE.jsx)(xm, {
+        wire: XE.wire,
+        hud: uE,
+        lobbyAt: XE.lobbyAt,
+        secondsLeft: pE
+      }, XE.lobbyAt)
     }
-    const EP = (0, Me.memo)((function(ee) {
+    const xm = (0, uE.memo)((function(EE) {
       let {
-        wire: Pe,
-        hud: Ne,
-        lobbyAt: qe,
-        secondsLeft: ye
-      } = ee;
+        wire: mE,
+        hud: XE,
+        lobbyAt: OE,
+        secondsLeft: pE
+      } = EE;
       const {
-        t: Ye
-      } = (0, me.D)(), [te] = (0, Me.useState)((() => Math.max(0, qe - performance.now()))), le = (0, ue.l)(), [, se, Qe, Le, , he, He, de, Se, Ze, , je, ze, ke, De, Je, ve, pe] = Pe, [, , Ae, ne, , Ue, we, Ee] = Ne, Te = "tdm" === Ae, oe = ee => ee === we ? Ye(`${Xe}teamYours`, {
-        team: Ye(Fe[ee])
-      }) : Ye(Fe[ee]);
-      return (0, We.jsxs)("div", {
-        className: xe()("ShootingResults", "win" === se ? "Won" : "Lost"),
+        t: lE
+      } = (0, ME.F)(), [UE] = (0, uE.useState)((() => Math.max(0, OE - performance.now()))), DE = (0, AE.l)(), [, qE, CE, LE, , eE, PE, JE, bE, HE, , hE, zE, SE, iE, sE, RE, BE] = mE, [, , fE, KE, , gE, WE, xE] = XE, NE = "tdm" === fE, FE = EE => EE === WE ? lE(`${oE}teamYours`, {
+        team: lE(yE[EE])
+      }) : lE(yE[EE]);
+      return (0, QE.jsxs)("div", {
+        className: IE()("ShootingResults", "win" === qE ? "Won" : "Lost"),
         style: {
-          "--lobbyMs": `${pe}ms`,
-          "--lobbyElapsedMs": `${Math.max(0,pe-te)}ms`
+          "--lobbyMs": `${BE}ms`,
+          "--lobbyElapsedMs": `${Math.max(0,BE-UE)}ms`
         },
-        children: [(0, We.jsx)(ue.d, {
-          children: TP(Ye, Pe, Te, Ee, le)
-        }), (0, We.jsxs)("div", {
+        children: [(0, QE.jsx)(AE.f, {
+          children: Nm(lE, mE, NE, xE, DE)
+        }), (0, QE.jsxs)("div", {
           className: "ShootingResultsScore FullyFancyText",
-          children: [Te && (0, We.jsxs)(We.Fragment, {
-            children: [(0, We.jsx)("span", {
+          children: [NE && (0, QE.jsxs)(QE.Fragment, {
+            children: [(0, QE.jsx)("span", {
               className: "ShootingResultsTeam",
-              children: oe("Red")
-            }), (0, We.jsx)("b", {
-              style: Ve("Red", "tdm"),
-              children: de
-            }), (0, We.jsx)("span", {
+              children: FE("Red")
+            }), (0, QE.jsx)("b", {
+              style: TE("Red", "tdm"),
+              children: JE
+            }), (0, QE.jsx)("span", {
               className: "ShootingResultsDash",
               children: "\u2013"
-            }), (0, We.jsx)("b", {
-              style: Ve("Blue", "tdm"),
-              children: Se
-            }), (0, We.jsx)("span", {
+            }), (0, QE.jsx)("b", {
+              style: TE("Blue", "tdm"),
+              children: bE
+            }), (0, QE.jsx)("span", {
               className: "ShootingResultsTeam",
-              children: oe("Blue")
+              children: FE("Blue")
             })]
-          }), !Te && ("win" === se || "" !== he) && (0, We.jsxs)(We.Fragment, {
-            children: [(0, We.jsx)("span", {
+          }), !NE && ("win" === qE || "" !== eE) && (0, QE.jsxs)(QE.Fragment, {
+            children: [(0, QE.jsx)("span", {
               className: "ShootingResultsTeam",
-              children: "win" === se ? Ye(`${Xe}youWonWith`) : Ye(`${Xe}playerWonWith`, {
-                name: le(he)
+              children: "win" === qE ? lE(`${oE}youWonWith`) : lE(`${oE}playerWonWith`, {
+                name: DE(eE)
               })
-            }), (0, We.jsx)("b", {
-              style: Ve(Le, "ffa"),
-              children: Ze
+            }), (0, QE.jsx)("b", {
+              style: TE(LE, "ffa"),
+              children: HE
             })]
           })]
-        }), (0, We.jsx)("div", {
+        }), (0, QE.jsx)("div", {
           className: "ShootingResultsWhy SmallTextBold",
-          children: oP(Ye, He, Te, Ke(ne), Ue)
-        }), je.length > 0 && (0, We.jsx)("div", {
+          children: Fm(lE, PE, NE, jE(KE), gE)
+        }), hE.length > 0 && (0, QE.jsx)("div", {
           className: "ShootingResultsPodium",
-          children: vP.filter((ee => ee < je.length)).map((ee => (0, We.jsx)(gP, {
-            entry: je[ee],
-            place: ee,
-            mvp: je[ee][0] === ze,
-            tdm: Te
-          }, ee)))
-        }), !Ee && (0, We.jsxs)("div", {
+          children: Rm.filter((EE => EE < hE.length)).map((EE => (0, QE.jsx)(wm, {
+            entry: hE[EE],
+            place: EE,
+            mvp: hE[EE][0] === zE,
+            tdm: NE
+          }, EE)))
+        }), !xE && (0, QE.jsxs)("div", {
           className: "ShootingResultsYou",
-          children: [(0, We.jsx)(ue.e, {
+          children: [(0, QE.jsx)(AE.h, {
             surface: "hud",
-            value: String(ke),
-            label: Ye(`${Xe}kills`)
-          }), (0, We.jsx)(ue.e, {
+            value: String(SE),
+            label: lE(`${oE}kills`)
+          }), (0, QE.jsx)(AE.h, {
             surface: "hud",
-            value: String(De),
-            label: Ye(`${Xe}deaths`)
-          }), (0, We.jsx)(ue.e, {
+            value: String(iE),
+            label: lE(`${oE}deaths`)
+          }), (0, QE.jsx)(AE.h, {
             surface: "hud",
-            icon: (0, We.jsx)(Re.b, {
+            icon: (0, QE.jsx)(cE.d, {
               name: "crosshairs"
             }),
-            value: String(Je),
-            label: Ye(`${Xe}bestStreak`)
-          }), (0, We.jsx)(ue.e, {
+            value: String(sE),
+            label: lE(`${oE}bestStreak`)
+          }), (0, QE.jsx)(AE.h, {
             surface: "hud",
-            icon: (0, We.jsx)(Re.b, {
+            icon: (0, QE.jsx)(cE.d, {
               name: "coins"
             }),
-            value: `+${ve}`,
-            label: Ye(`${Xe}goldEarned`),
+            value: `+${RE}`,
+            label: lE(`${oE}goldEarned`),
             gold: !0
           })]
-        }), (0, We.jsxs)("div", {
+        }), (0, QE.jsxs)("div", {
           className: "ShootingResultsNext SmallTextBold",
-          children: [(0, We.jsx)("span", {
-            children: Ye(`${Xe}backToLobby`, {
-              seconds: String(ye)
+          children: [(0, QE.jsx)("span", {
+            children: lE(`${oE}backToLobby`, {
+              seconds: String(pE)
             })
-          }), (0, We.jsx)("span", {
+          }), (0, QE.jsx)("span", {
             className: "ShootingResultsBar",
-            children: (0, We.jsx)("i", {})
+            children: (0, QE.jsx)("i", {})
           })]
         })]
       })
     }));
 
-    function TP(ee, Pe, Ne, Me, qe) {
-      const [, ye, Ye, te, , le] = Pe;
-      return Me && Ne ? ee(`${Xe}teamWins`, {
-        team: Ze(te) ? ee(Fe[te]) : te
-      }) : Me ? "" === le ? ee(`${Xe}matchOver`) : ee(`${Xe}playerWins`, {
-        name: qe(le)
-      }) : "win" === ye ? ee(`${Xe}victory`) : Ne || 0 === Ye ? ee(`${Xe}defeat`) : Ye <= pP.length ? ee(pP[Ye - 1]) : ee(`${Xe}placeNth`, {
-        place: String(Ye)
+    function Nm(EE, mE, XE, uE, OE) {
+      const [, pE, lE, UE, , DE] = mE;
+      return uE && XE ? EE(`${oE}teamWins`, {
+        team: HE(UE) ? EE(yE[UE]) : UE
+      }) : uE ? "" === DE ? EE(`${oE}matchOver`) : EE(`${oE}playerWins`, {
+        name: OE(DE)
+      }) : "win" === pE ? EE(`${oE}victory`) : XE || 0 === lE ? EE(`${oE}defeat`) : lE <= Bm.length ? EE(Bm[lE - 1]) : EE(`${oE}placeNth`, {
+        place: String(lE)
       })
     }
 
-    function oP(ee, Pe, Ne, Me, qe) {
-      switch (Pe) {
+    function Fm(EE, mE, XE, uE, OE) {
+      switch (mE) {
         case "timeUp":
-          return ee(nP[Me]);
+          return EE(Km[uE]);
         case "target": {
-          const Pe = UP[Me];
-          return Pe && qe > 0 ? ee(Pe, {
-            target: String(qe)
-          }) : ee(`${Xe}reasonTarget`)
+          const mE = gm[uE];
+          return mE && OE > 0 ? EE(mE, {
+            target: String(OE)
+          }) : EE(`${oE}reasonTarget`)
         }
         case "lastTeam":
-          return ee(Ne ? `${Xe}reasonLastTeam` : `${Xe}reasonLastPlayer`)
+          return EE(XE ? `${oE}reasonLastTeam` : `${oE}reasonLastPlayer`)
       }
     }
 
-    function gP(ee) {
+    function wm(EE) {
       let {
-        entry: Pe,
-        place: Ne,
-        mvp: Me,
-        tdm: qe
-      } = ee;
+        entry: mE,
+        place: XE,
+        mvp: uE,
+        tdm: OE
+      } = EE;
       const {
-        t: ye
-      } = (0, me.D)(), Ye = (0, ue.l)(), [te, le, se, Qe, Le] = Pe, he = (0, ue.g)();
-      return (0, We.jsxs)(fe.e, {
+        t: pE
+      } = (0, ME.F)(), lE = (0, AE.l)(), [UE, DE, qE, CE, LE] = mE, eE = (0, AE.i)();
+      return (0, QE.jsxs)(YE.e, {
         level: 3,
         surface: "page",
-        className: xe()("ShootingPodiumCard", `Place${Ne+1}`, {
-          Mvp: Me,
-          Mine: te === he,
-          Team: qe
+        className: IE()("ShootingPodiumCard", `Place${XE+1}`, {
+          Mvp: uE,
+          Mine: UE === eE,
+          Team: OE
         }),
-        style: qe ? Ve(se, "tdm") : void 0,
-        children: [Me && (0, We.jsx)("span", {
+        style: OE ? TE(qE, "tdm") : void 0,
+        children: [uE && (0, QE.jsx)("span", {
           className: "ShootingPodiumCrown",
-          children: (0, We.jsx)(Re.b, {
+          children: (0, QE.jsx)(cE.d, {
             name: "crown"
           })
-        }), (0, We.jsx)("div", {
+        }), (0, QE.jsx)("div", {
           className: "ShootingPodiumHead",
-          children: (0, We.jsx)(ue.b, {
-            playerId: te
+          children: (0, QE.jsx)(AE.e, {
+            playerId: UE
           })
-        }), (0, We.jsxs)("div", {
+        }), (0, QE.jsxs)("div", {
           className: "ShootingPodiumPlace SmallTextBold",
-          children: [ye(AP[Ne]), Me && ` \xb7 ${ye(`${Xe}mvp`)}`]
-        }), (0, We.jsx)("div", {
+          children: [pE(fm[XE]), uE && ` \xb7 ${pE(`${oE}mvp`)}`]
+        }), (0, QE.jsx)("div", {
           className: "ShootingPodiumName SmallTextBold",
-          children: Ye(le)
-        }), (0, We.jsx)("div", {
+          children: lE(DE)
+        }), (0, QE.jsx)("div", {
           className: "ShootingPodiumStats SmallTextBold",
-          children: ye(`${Xe}podiumStats`, {
-            kills: String(Qe),
-            score: String(Le)
+          children: pE(`${oE}podiumStats`, {
+            kills: String(CE),
+            score: String(LE)
           })
         })]
       })
     }
 
-    function GP(ee) {
-      var Pe, Ne;
+    function Gm(EE) {
+      var mE, XE;
       let {
-        store: qe,
-        variation: ye
-      } = ee;
-      const te = "lobby" !== (null !== (Pe = null === (Ne = (0, ze.f)(qe, "hud").wire) || void 0 === Ne ? void 0 : Ne[1]) && void 0 !== Pe ? Pe : "lobby");
-      return (0, SP.b)(te), (0, Me.useEffect)((() => (0, Ye.O)((ee => (0, We.jsx)(kP, {
-        store: qe,
-        variation: ye,
-        state: ee
-      })))), [qe, ye]), (0, We.jsx)(wP, {
-        store: qe
+        store: OE,
+        variation: pE
+      } = EE;
+      const UE = "lobby" !== (null !== (mE = null === (XE = (0, zE.f)(OE, "hud").wire) || void 0 === XE ? void 0 : XE[1]) && void 0 !== mE ? mE : "lobby");
+      return (0, bm.d)(UE), (0, uE.useEffect)((() => (0, lE.M)((EE => (0, QE.jsx)(Sm, {
+        store: OE,
+        variation: pE,
+        state: EE
+      })))), [OE, pE]), (0, QE.jsx)(Wm, {
+        store: OE
       })
     }
 
-    function rP(ee) {
-      return (0, We.jsxs)(We.Fragment, {
-        children: [(0, We.jsx)(VP, {
-          ...ee
-        }), (0, We.jsx)(GP, {
-          ...ee
-        }), (0, We.jsx)(Te, {
-          ...ee
+    function nm(EE) {
+      return (0, QE.jsxs)(QE.Fragment, {
+        children: [(0, QE.jsx)(Tm, {
+          ...EE
+        }), (0, QE.jsx)(Gm, {
+          ...EE
+        }), (0, QE.jsx)(NE, {
+          ...EE
         })]
       })
     }
-    const BP = "CubeWarfareUi",
-      CP = "CubeWarfareFfa",
-      fP = function(ee, Pe, Ne, ye) {
+    const Vm = "CubeWarfareUi",
+      Ym = "CubeWarfareFfa",
+      km = function(EE, mE, XE, pE) {
         let {
-          localPlayerId: Qe
-        } = ye;
-        const xe = new ne,
-          Re = "tdm" === Ne ? "tdm" : "ffa";
-        let Le = null,
-          me = null,
-          he = null;
+          localPlayerId: CE
+        } = pE;
+        const IE = new KE,
+          cE = "tdm" === XE ? "tdm" : "ffa";
+        let LE = null,
+          ME = null,
+          eE = null;
         return {
-          onCreate: ee => {
-            document.body.classList.add(BP), document.body.classList.toggle(CP, "ffa" === Re), me = new le.b(ee, Qe), he = (0, se.f)(ee), Le = (0, Ye.P)((0, Me.createElement)(Me.Fragment, null, (0, Me.createElement)(te.d, {
-              controller: me
-            }), (0, Me.createElement)(rP, {
-              store: xe,
-              votes: he,
-              variation: Re
+          onCreate: EE => {
+            document.body.classList.add(Vm), document.body.classList.toggle(Ym, "ffa" === cE), ME = new DE.d(EE, CE), eE = (0, qE.f)(EE), LE = (0, lE.P)((0, uE.createElement)(uE.Fragment, null, (0, uE.createElement)(UE.d, {
+              controller: ME
+            }), (0, uE.createElement)(nm, {
+              store: IE,
+              votes: eE,
+              variation: cE
             })), {
-              content: (0, Me.createElement)(Je, {
-                store: xe,
-                variation: Re
+              content: (0, uE.createElement)(sE, {
+                store: IE,
+                variation: cE
               })
             })
           },
           onClose: () => {
-            var ee, Pe, Ne;
-            document.body.classList.remove(BP, CP), null === (ee = Le) || void 0 === ee || ee(), Le = null, null === (Pe = me) || void 0 === Pe || Pe.dispose(), me = null, null === (Ne = he) || void 0 === Ne || Ne.dispose(), he = null
+            var EE, mE, XE;
+            document.body.classList.remove(Vm, Ym), null === (EE = LE) || void 0 === EE || EE(), LE = null, null === (mE = ME) || void 0 === mE || mE.dispose(), ME = null, null === (XE = eE) || void 0 === XE || XE.dispose(), eE = null
           },
-          onAfterRender: (ee, Pe) => {
-            var Ne;
-            null === (Ne = me) || void 0 === Ne || Ne.frame(Pe.cameraHeading)
+          onAfterRender: (EE, mE) => {
+            var XE;
+            null === (XE = ME) || void 0 === XE || XE.frame(mE.cameraHeading)
           },
-          onReceivedMessageFromServer: (ee, Pe) => {
-            if (xe.qR(ee, Pe), ee === qe) {
-              var Ne;
-              const ee = xe.get("lobby").wire;
-              null === (Ne = he) || void 0 === Ne || Ne.onCards("lobby" === ee[0] ? ee[9] : [])
+          onReceivedMessageFromServer: (EE, mE) => {
+            if (IE.RI(EE, mE), EE === OE) {
+              var XE;
+              const EE = IE.get("lobby").wire;
+              null === (XE = eE) || void 0 === XE || XE.onCards("lobby" === EE[0] ? EE[9] : [])
             }
           }
         }
       }
-  },
-  66246: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => ye
-    });
-    var Me = Ne(64),
-      qe = Ne(1411);
-    const ye = (0, Me.memo)((function(ee) {
-      let {
-        controller: Pe
-      } = ee;
-      return (0, qe.jsxs)("div", {
-        className: "DamageFeedback",
-        ref: Pe.bindElement,
-        children: [(0, qe.jsx)("div", {
-          className: "DamageFeedbackLow",
-          children: (0, qe.jsx)("div", {
-            className: "DamageFeedbackShade"
-          })
-        }), (0, qe.jsx)("div", {
-          className: "DamageFeedbackArcs"
-        })]
-      })
-    }))
-  },
-  66241: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => se
-    });
-    var Me = Ne(4272),
-      qe = Ne(29);
-    const ye = "DamageFeedbackArcsShown",
-      Ye = "DamageFeedbackLowShown",
-      te = .45,
-      le = .2;
-    class se {
-      constructor(ee, Pe) {
-        let {
-          arcs: Ne = !0,
-          edgeGlow: Me = !0,
-          lowHealthShade: ye = !0,
-          enabled: Ye = !0
-        } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.api = ee, this.localPlayerId = Pe, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
-          frac: 0,
-          at: -1 / 0
-        }, this.maxHealth = null, this.Pq = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.readWatching = void 0, this.bindElement = ee => {
-          var Pe, Ne;
-          this.clearHits(), this.root = ee, this.lowLayer = null !== (Pe = null === ee || void 0 === ee ? void 0 : ee.querySelector(".DamageFeedbackLow")) && void 0 !== Pe ? Pe : null, this.arcLayer = null !== (Ne = null === ee || void 0 === ee ? void 0 : ee.querySelector(".DamageFeedbackArcs")) && void 0 !== Ne ? Ne : null, this.showRoot(), this.drawLow()
-        }, this.parts = {
-          arcs: Ne,
-          edgeGlow: Me,
-          lowHealthShade: ye
-        }, this.enabled = Ye, this.token = qe.l.subscribe("damagedByOtherPlayer", (ee => {
-          let {
-            direction: Pe,
-            bM: Ne
-          } = ee;
-          this.onHurt(Pe, Ne)
-        })), this.syncHealth(), this.showBodyClasses()
-      }
-      bZ(ee) {
-        ee !== this.enabled && (this.enabled = ee, this.showBodyClasses(), ee || this.clearHits(), this.showRoot())
-      }
-      frame(ee) {
-        this.syncHealth(), this.cameraHeading = ee;
-        for (const Pe of this.arcs) this.drawArcAngle(Pe)
-      }
-      dispose() {
-        qe.l.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(ye, Ye)
-      }
-      showBodyClasses() {
-        document.body.classList.toggle(ye, this.enabled && this.parts.arcs), document.body.classList.toggle(Ye, this.enabled && this.parts.lowHealthShade)
-      }
-      showRoot() {
-        this.root && (this.root.style.display = this.enabled ? "" : "none")
-      }
-      syncHealth() {
-        var ee;
-        const Pe = this.api.getClientOption(this.localPlayerId, "_spectatorHud"),
-          Ne = null !== (ee = null === Pe || void 0 === Pe ? void 0 : Pe.watchingId) && void 0 !== ee ? ee : null;
-        Ne !== this.readWatching && (void 0 !== this.readWatching && (this.readHealth = NaN, this.lastHealthPool = null, this.lastDrop = {
-          frac: 0,
-          at: -1 / 0
-        }, this.clearHits()), this.readWatching = Ne);
-        const qe = (0, Me.f)(Pe, "_health", this.api.getClientOption(this.localPlayerId, "_health")),
-          ye = (0, Me.f)(Pe, "_shield", this.api.getClientOption(this.localPlayerId, "_shield")),
-          Ye = (0, Me.f)(Pe, "_totalMaxHealth", this.api.getClientOption(this.localPlayerId, "_totalMaxHealth"));
-        if (Object.is(qe, this.readHealth) && Object.is(ye, this.readShield) && Object.is(Ye, this.readMaxHealth)) return;
-        if (this.readHealth = qe, this.readShield = ye, this.readMaxHealth = Ye, null === qe || void 0 === qe || !Ye) return this.lastHealthPool = null, this.maxHealth = null, this.Pq = 1, this.dead = !1, void this.drawLow();
-        const te = qe + (null !== ye && void 0 !== ye ? ye : 0);
-        if (null !== this.lastHealthPool && te < this.lastHealthPool) {
-          const ee = performance.now(),
-            Pe = (this.lastHealthPool - te) / Ye;
-          this.lastDrop = ee - this.lastDrop.at < 300 ? {
-            frac: this.lastDrop.frac + Pe,
-            at: this.lastDrop.at
-          } : {
-            frac: Pe,
-            at: ee
-          }
-        }
-        this.dead = qe <= 0, this.dead && this.clearHits(), this.lastHealthPool = te, this.maxHealth = Ye, this.Pq = qe > 0 ? qe / Ye : 1, this.drawLow()
-      }
-      onHurt(ee, Pe) {
-        if (this.syncHealth(), this.dead || !this.enabled) return;
-        const Ne = Math.min(1, this.takeDamageFrac(Pe) / .3);
-        null !== ee && this.parts.arcs && this.showArc(ee, Ne), this.parts.edgeGlow && this.flashEdge(null === ee ? null : ee - this.cameraHeading, .4 + .6 * Ne)
-      }
-      takeDamageFrac(ee) {
-        if (void 0 !== ee && this.maxHealth) return ee / this.maxHealth;
-        if (performance.now() - this.lastDrop.at >= 300) return .12;
-        const {
-          frac: Pe
-        } = this.lastDrop;
-        return this.lastDrop = {
-          frac: 0,
-          at: -1 / 0
-        }, Pe
-      }
-      drawLow() {
-        if (!this.lowLayer || !this.parts.lowHealthShade) return;
-        const ee = xe((te - this.Pq) / .25),
-          Pe = xe((le - this.Pq) / .15000000000000002),
-          Ne = this.Pq < te;
-        this.lowLayer.classList.toggle("Active", Ne), this.lowLayer.classList.toggle("Critical", this.Pq < le), this.lowLayer.style.opacity = String(Ne ? .55 + .3 * ee + .15 * Pe : 0)
-      }
-      showArc(ee, Pe) {
-        var Ne, Me;
-        if (!this.arcLayer) return;
-        let qe = this.arcs.find((Pe => Qe(Pe.direction, ee) < .6));
-        if (!qe) {
-          const Pe = document.createElement("div");
-          Pe.className = "DamageFeedbackArc", Pe.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(Pe), qe = {
-            element: Pe,
-            direction: ee,
-            drawnAngle: null,
-            fade: null,
-            pop: null
-          }, this.arcs.push(qe)
-        }
-        qe.direction = ee, this.drawArcAngle(qe);
-        const ye = qe.fade ? Number(getComputedStyle(qe.element).opacity) : 0;
-        null === (Ne = qe.fade) || void 0 === Ne || Ne.cancel(), null === (Me = qe.pop) || void 0 === Me || Me.cancel(), qe.element.style.opacity = "1";
-        const Ye = qe.element.animate([{
-          opacity: ye
-        }, {
-          opacity: 1
-        }], 144);
-        qe.fade = Ye, qe.pop = qe.element.animate([{
-          scale: 1.1 + (1.16 - 1.1) * Pe
-        }, {
-          scale: 1
-        }], {
-          duration: 160,
-          easing: "cubic-bezier(0.2, 0.7, 0.3, 1)"
-        });
-        const te = qe;
-        Ye.onfinish = () => {
-          if (te.fade !== Ye) return;
-          const ee = te.element.animate([{
-            opacity: 1
-          }, {
-            opacity: 0
-          }], {
-            delay: 936,
-            duration: 864,
-            easing: "cubic-bezier(0.4, 0, 0.7, 1)",
-            fill: "forwards"
-          });
-          ee.startTime = Ye.startTime, te.fade = ee, ee.onfinish = () => {
-            te.fade === ee && (te.element.remove(), Re(this.arcs, te))
-          }
-        }
-      }
-      drawArcAngle(ee) {
-        const Pe = ee.direction - this.cameraHeading;
-        (null === ee.drawnAngle || Math.abs(Pe - ee.drawnAngle) > .005) && (ee.drawnAngle = Pe, ee.element.style.rotate = `${Pe}rad`)
-      }
-      flashEdge(ee, Pe) {
-        var Ne, Me, qe;
-        if (!this.root) return;
-        let ye = this.flashes.find((Pe => null === Pe.angle || null === ee ? Pe.angle === ee : Qe(Pe.angle, ee) < .5));
-        if (!ye) {
-          const Pe = document.createElement("div");
-          Pe.className = "DamageFeedbackFlash";
-          const Ne = Pe.appendChild(document.createElement("div"));
-          Ne.className = "DamageFeedbackFlashGlow", this.root.insertBefore(Pe, this.arcLayer), ye = {
-            element: Pe,
-            glow: Ne,
-            angle: ee,
-            level: 0,
-            animation: null
-          }, this.flashes.push(ye)
-        }
-        const Ye = null === (Ne = ye.animation) || void 0 === Ne || null === (Me = Ne.effect) || void 0 === Me ? void 0 : Me.getComputedTiming().progress,
-          te = null === Ye || void 0 === Ye ? 0 : ye.level * (1 - Ye);
-        ye.level = Math.min(1, Math.max(Pe, te + .6 * Pe)), ye.angle = ee;
-        const {
-          x: le,
-          y: se,
-          rx: xe,
-          ry: Le
-        } = function(ee, Pe) {
-          const Ne = window.innerWidth,
-            Me = window.innerHeight;
-          if (null === ee) return {
-            x: Ne / 2,
-            y: Me / 2,
-            rx: 0,
-            ry: 0
-          };
-          const qe = Math.sin(ee),
-            ye = -Math.cos(ee),
-            Ye = Ne / 2 / Math.max(1e-6, Math.abs(qe)),
-            te = Me / 2 / Math.max(1e-6, Math.abs(ye)),
-            le = Math.min(Ye, te),
-            se = Math.round(Ne / 2 + qe * le),
-            Qe = Math.round(Me / 2 + ye * le),
-            xe = Me / 100 * (.85 + .25 * Pe),
-            Re = Ye <= te,
-            Le = Math.round((Re ? 30 : 74) * xe),
-            me = Math.round((Re ? 58 : 26) * xe);
-          return {
-            x: se,
-            y: Qe,
-            rx: Le,
-            ry: me
-          }
-        }(ee, ye.level), {
-          style: me
-        } = ye.glow;
-        ye.glow.classList.toggle("Everywhere", null === ee), me.setProperty("--glowX", `${le}px`), me.setProperty("--glowY", `${se}px`), me.setProperty("--glowRx", `${xe}px`), me.setProperty("--glowRy", `${Le}px`), ye.element.style.transformOrigin = `${le}px ${se}px`, null === (qe = ye.animation) || void 0 === qe || qe.cancel();
-        const he = ye.element.animate([{
-          opacity: 0,
-          scale: .82,
-          easing: "cubic-bezier(0.2, 0.8, 0.3, 1)"
-        }, {
-          opacity: ye.level,
-          scale: 1,
-          offset: .12,
-          easing: "linear"
-        }, {
-          opacity: .8 * ye.level,
-          offset: .38,
-          easing: "cubic-bezier(0.4, 0, 0.7, 1)"
-        }, {
-          opacity: 0,
-          scale: .92
-        }], {
-          duration: 520 + 180 * ye.level
-        });
-        ye.animation = he;
-        const ue = ye;
-        he.onfinish = () => {
-          ue.animation === he && (ue.element.remove(), Re(this.flashes, ue))
-        }
-      }
-      clearHits() {
-        for (const Me of this.arcs) {
-          var ee, Pe;
-          null === (ee = Me.fade) || void 0 === ee || ee.cancel(), Me.fade = null, null === (Pe = Me.pop) || void 0 === Pe || Pe.cancel(), Me.element.remove()
-        }
-        this.arcs.length = 0;
-        for (const Me of this.flashes) {
-          var Ne;
-          null === (Ne = Me.animation) || void 0 === Ne || Ne.cancel(), Me.element.remove()
-        }
-        this.flashes.length = 0
-      }
-    }
-
-    function Qe(ee, Pe) {
-      return Math.abs(Math.atan2(Math.sin(ee - Pe), Math.cos(ee - Pe)))
-    }
-
-    function xe(ee) {
-      return Math.max(0, Math.min(1, ee))
-    }
-
-    function Re(ee, Pe) {
-      const Ne = ee.indexOf(Pe); - 1 !== Ne && ee.splice(Ne, 1)
-    }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

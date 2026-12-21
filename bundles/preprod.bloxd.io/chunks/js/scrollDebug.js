@@ -1,25 +1,25 @@
-export const id = 73;
-export const ids = [73];
+export const id = 69;
+export const ids = [69];
 export const modules = {
-  7669: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      MAX_LINES: () => te,
-      MAX_SETTLE_MS: () => Ye,
-      SETTLE_MS: () => ye,
-      ScrollDebugLog: () => Ve,
-      changeText: () => ue,
-      elementText: () => Xe,
-      fullStateText: () => he,
-      startScrollDebug: () => Fe,
-      touchedText: () => de
+  7640: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      MAX_LINES: () => UE,
+      MAX_SETTLE_MS: () => lE,
+      SETTLE_MS: () => pE,
+      ScrollDebugLog: () => TE,
+      changeText: () => AE,
+      elementText: () => oE,
+      fullStateText: () => eE,
+      startScrollDebug: () => yE,
+      touchedText: () => JE
     });
-    var Me = Ne(23),
-      qe = Ne(1723);
-    const ye = 300,
-      Ye = 2e3,
-      te = 40,
-      le = 2,
-      se = {
+    var uE = XE(25),
+      OE = XE(1726);
+    const pE = 300,
+      lE = 2e3,
+      UE = 40,
+      DE = 2,
+      qE = {
         vvOffsetTop: "vv offsetTop",
         vvOffsetLeft: "vv offsetLeft",
         vvPageTop: "vv pageTop",
@@ -31,142 +31,142 @@ export const modules = {
         scrollHeight: "scrollHeight",
         innerHeight: "innerHeight"
       },
-      Qe = Object.keys(se),
-      xe = new Set(["scrollHeight", "innerHeight"]);
+      CE = Object.keys(qE),
+      IE = new Set(["scrollHeight", "innerHeight"]);
 
-    function Re(ee, Pe) {
-      const Ne = 10 ** Pe;
-      return Math.round(ee * Ne) / Ne
+    function cE(EE, mE) {
+      const XE = 10 ** mE;
+      return Math.round(EE * XE) / XE
     }
 
-    function Le() {
-      const ee = window.visualViewport;
+    function LE() {
+      const EE = window.visualViewport;
       return {
-        vvOffsetTop: Re(ee.offsetTop, 1),
-        vvOffsetLeft: Re(ee.offsetLeft, 1),
-        vvPageTop: Re(ee.pageTop, 1),
-        vvPageLeft: Re(ee.pageLeft, 1),
-        vvHeight: Re(ee.height, 1),
-        vvScale: Re(ee.scale, 3),
-        scrollX: Re(window.scrollX, 1),
-        scrollY: Re(window.scrollY, 1),
+        vvOffsetTop: cE(EE.offsetTop, 1),
+        vvOffsetLeft: cE(EE.offsetLeft, 1),
+        vvPageTop: cE(EE.pageTop, 1),
+        vvPageLeft: cE(EE.pageLeft, 1),
+        vvHeight: cE(EE.height, 1),
+        vvScale: cE(EE.scale, 3),
+        scrollX: cE(window.scrollX, 1),
+        scrollY: cE(window.scrollY, 1),
         scrollHeight: document.documentElement.scrollHeight,
         innerHeight: window.innerHeight
       }
     }
 
-    function me(ee, Pe) {
-      return `${se[ee]} ${Pe}`
+    function ME(EE, mE) {
+      return `${qE[EE]} ${mE}`
     }
 
-    function he(ee) {
-      return Qe.map((Pe => me(Pe, String(ee[Pe])))).join(", ")
+    function eE(EE) {
+      return CE.map((mE => ME(mE, String(EE[mE])))).join(", ")
     }
 
-    function ue(ee, Pe, Ne, Me) {
-      return Qe.flatMap((qe => {
-        const ye = ee[qe] !== Pe[qe],
-          Ye = Ne[qe] < Math.min(ee[qe], Pe[qe]) || Me[qe] > Math.max(ee[qe], Pe[qe]);
-        if (!ye && !Ye && !xe.has(qe)) return [];
-        return [me(qe, `${ye?`${ee[qe]} -> ${Pe[qe]}`:String(Pe[qe])}${Ye?` (via ${Ne[qe]}..${Me[qe]})`:""}`)]
+    function AE(EE, mE, XE, uE) {
+      return CE.flatMap((OE => {
+        const pE = EE[OE] !== mE[OE],
+          lE = XE[OE] < Math.min(EE[OE], mE[OE]) || uE[OE] > Math.max(EE[OE], mE[OE]);
+        if (!pE && !lE && !IE.has(OE)) return [];
+        return [ME(OE, `${pE?`${EE[OE]} -> ${mE[OE]}`:String(mE[OE])}${lE?` (via ${XE[OE]}..${uE[OE]})`:""}`)]
       })).join(", ")
     }
 
-    function He(ee, Pe, Ne) {
-      return Object.fromEntries(Qe.map((Me => [Me, Ne(ee[Me], Pe[Me])])))
+    function PE(EE, mE, XE) {
+      return Object.fromEntries(CE.map((uE => [uE, XE(EE[uE], mE[uE])])))
     }
 
-    function Xe(ee) {
-      var Pe;
-      const Ne = (null !== (Pe = ee.getAttribute("class")) && void 0 !== Pe ? Pe : "").trim().replace(/\s+/g, ".").slice(0, 40);
-      return `${ee.tagName.toLowerCase()}${Ne?`.${Ne}`:""}`
+    function oE(EE) {
+      var mE;
+      const XE = (null !== (mE = EE.getAttribute("class")) && void 0 !== mE ? mE : "").trim().replace(/\s+/g, ".").slice(0, 40);
+      return `${EE.tagName.toLowerCase()}${XE?`.${XE}`:""}`
     }
 
-    function de(ee, Pe) {
-      const Ne = [];
-      for (let Me = ee.parentElement; null !== Me && Ne.length < le; Me = Me.parentElement) {
-        const ee = Pe(Me);
-        "auto" !== ee && Ne.push(`${ee} on ${Xe(Me)}`)
+    function JE(EE, mE) {
+      const XE = [];
+      for (let uE = EE.parentElement; null !== uE && XE.length < DE; uE = uE.parentElement) {
+        const EE = mE(uE);
+        "auto" !== EE && XE.push(`${EE} on ${oE(uE)}`)
       }
-      return `${Xe(ee)} touch-action ${Pe(ee)}${Ne.length>0?` (${Ne.join(", ")})`:""}`
+      return `${oE(EE)} touch-action ${mE(EE)}${XE.length>0?` (${XE.join(", ")})`:""}`
     }
-    class Ve {
-      constructor(ee) {
-        this.deps = ee, this.last = void 0, this.low = void 0, this.high = void 0, this.innerScrolled = null, this.burstInGame = !1, this.burstTouch = null, this.lines = 0, this.capped = !1, this.burstStartMs = 0, this.lastEventMs = 0, this.timer = null, this.settle = () => {
-          const ee = this.deps.now(),
-            Pe = ee - this.lastEventMs;
-          if (Pe < ye && ee - this.burstStartMs < Ye) return void(this.timer = setTimeout(this.settle, ye - Pe));
+    class TE {
+      constructor(EE) {
+        this.deps = EE, this.last = void 0, this.low = void 0, this.high = void 0, this.innerScrolled = null, this.burstInGame = !1, this.burstTouch = null, this.lines = 0, this.capped = !1, this.burstStartMs = 0, this.lastEventMs = 0, this.timer = null, this.settle = () => {
+          const EE = this.deps.now(),
+            mE = EE - this.lastEventMs;
+          if (mE < pE && EE - this.burstStartMs < lE) return void(this.timer = setTimeout(this.settle, pE - mE));
           this.timer = null;
-          const Ne = this.deps.read(),
+          const XE = this.deps.read(),
             {
-              last: Me,
-              innerScrolled: qe,
-              burstTouch: le
+              last: uE,
+              innerScrolled: OE,
+              burstTouch: DE
             } = this,
-            se = He(this.low, Ne, Math.min),
-            xe = He(this.high, Ne, Math.max);
-          if (this.last = Ne, this.low = Ne, this.high = Ne, this.innerScrolled = null, Le = se, me = xe, Qe.every((ee => Le[ee] === me[ee])) || !this.burstInGame || !this.deps.inGame()) return;
-          var Le, me;
-          if (this.lines === te) return this.capped = !0, void this.deps.log(`further changes unlogged: ${te} lines logged`);
+            qE = PE(this.low, XE, Math.min),
+            IE = PE(this.high, XE, Math.max);
+          if (this.last = XE, this.low = XE, this.high = XE, this.innerScrolled = null, LE = qE, ME = IE, CE.every((EE => LE[EE] === ME[EE])) || !this.burstInGame || !this.deps.inGame()) return;
+          var LE, ME;
+          if (this.lines === UE) return this.capped = !0, void this.deps.log(`further changes unlogged: ${UE} lines logged`);
           this.lines++;
-          const he = null === le ? "no touch yet" : `touch on ${le.text}, ${Math.round(this.burstStartMs-le.atMs)} ms before`,
-            de = null === qe ? "" : `; inner scroll ${Xe(qe)} scrollTop ${Re(qe.scrollTop,1)}`;
-          this.deps.log(`moved over ${Math.round(ee-this.burstStartMs)} ms; ${he}${de}: ${ue(Me,Ne,se,xe)}`)
-        }, this.last = ee.read(), this.low = this.last, this.high = this.last, ee.log(`start: ${he(this.last)}`)
+          const eE = null === DE ? "no touch yet" : `touch on ${DE.text}, ${Math.round(this.burstStartMs-DE.atMs)} ms before`,
+            JE = null === OE ? "" : `; inner scroll ${oE(OE)} scrollTop ${cE(OE.scrollTop,1)}`;
+          this.deps.log(`moved over ${Math.round(EE-this.burstStartMs)} ms; ${eE}${JE}: ${AE(uE,XE,qE,IE)}`)
+        }, this.last = EE.read(), this.low = this.last, this.high = this.last, EE.log(`start: ${eE(this.last)}`)
       }
       moved() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
         if (this.capped) return;
-        const Pe = null === this.timer ? this.deps.lastTouch() : this.burstTouch;
-        if (null !== ee && (null === Pe || !ee.contains(Pe.target))) return;
-        const Ne = this.deps.now();
-        this.lastEventMs = Ne, null === this.timer && (this.burstStartMs = Ne, this.burstInGame = this.deps.inGame(), this.burstTouch = Pe, this.timer = setTimeout(this.settle, ye));
-        const Me = this.deps.read();
-        this.low = He(this.low, Me, Math.min), this.high = He(this.high, Me, Math.max), this.innerScrolled = null !== ee && void 0 !== ee ? ee : this.innerScrolled
+        const mE = null === this.timer ? this.deps.lastTouch() : this.burstTouch;
+        if (null !== EE && (null === mE || !EE.contains(mE.target))) return;
+        const XE = this.deps.now();
+        this.lastEventMs = XE, null === this.timer && (this.burstStartMs = XE, this.burstInGame = this.deps.inGame(), this.burstTouch = mE, this.timer = setTimeout(this.settle, pE));
+        const uE = this.deps.read();
+        this.low = PE(this.low, uE, Math.min), this.high = PE(this.high, uE, Math.max), this.innerScrolled = null !== EE && void 0 !== EE ? EE : this.innerScrolled
       }
     }
 
-    function Fe() {
-      let ee = null;
-      const Pe = new Ve({
-        read: Le,
-        inGame: () => "inGame" === Me.d.get("gameState"),
-        lastTouch: () => ee,
-        log: ee => {
-          (0, qe.l)("scroll", ee)
+    function yE() {
+      let EE = null;
+      const mE = new TE({
+        read: LE,
+        inGame: () => "inGame" === uE.e.get("gameState"),
+        lastTouch: () => EE,
+        log: EE => {
+          (0, OE.f)("scroll", EE)
         },
         now: () => performance.now()
       });
-      document.addEventListener("touchstart", (Pe => {
-        if (Pe.target instanceof Element) {
-          const Ne = de(Pe.target, (ee => getComputedStyle(ee).touchAction));
-          ee = {
-            target: Pe.target,
-            text: Ne,
+      document.addEventListener("touchstart", (mE => {
+        if (mE.target instanceof Element) {
+          const XE = JE(mE.target, (EE => getComputedStyle(EE).touchAction));
+          EE = {
+            target: mE.target,
+            text: XE,
             atMs: performance.now()
           }
         }
       }), {
         capture: !0,
         passive: !0
-      }), document.addEventListener("scroll", (ee => {
-        Pe.moved(ee.target instanceof Element ? ee.target : null)
+      }), document.addEventListener("scroll", (EE => {
+        mE.moved(EE.target instanceof Element ? EE.target : null)
       }), {
         capture: !0,
         passive: !0
       });
-      const Ne = () => {
-        Pe.moved()
+      const XE = () => {
+        mE.moved()
       };
-      window.addEventListener("resize", Ne, {
+      window.addEventListener("resize", XE, {
         passive: !0
-      }), window.visualViewport.addEventListener("scroll", Ne, {
+      }), window.visualViewport.addEventListener("scroll", XE, {
         passive: !0
-      }), window.visualViewport.addEventListener("resize", Ne, {
+      }), window.visualViewport.addEventListener("resize", XE, {
         passive: !0
       })
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

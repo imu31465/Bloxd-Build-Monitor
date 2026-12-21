@@ -1,296 +1,234 @@
 export const id = 354;
 export const ids = [354];
 export const modules = {
-  43888: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => Se,
-      d: () => Re,
-      g: () => de,
-      j: () => Fe,
-      k: () => Ve,
-      n: () => Ze
+  54076: (EE, mE, XE) => {
+    function uE() {
+      return uE = Object.assign ? Object.assign.bind() : function(EE) {
+        for (var mE = 1; mE < arguments.length; mE++) {
+          var XE = arguments[mE];
+          for (var uE in XE)({}).hasOwnProperty.call(XE, uE) && (EE[uE] = XE[uE])
+        }
+        return EE
+      }, uE.apply(null, arguments)
+    }
+    XE.d(mE, {
+      c: () => cE,
+      g: () => UE
     });
-    var Me = Ne(900),
-      qe = Ne(23),
-      ye = Ne(29),
-      Ye = Ne(5919),
-      te = Ne(1668),
-      le = Ne(38817),
-      se = Ne(979),
-      Qe = Ne(99),
-      xe = Ne(898);
+    var OE = !1;
+    try {
+      OE = "undefined" !== typeof localStorage
+    } catch (ME) {}
+    var pE = "undefined" !== typeof process,
+      lE = OE && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || pE && {
+        NODE_ENV: "production",
+        PUBLIC_URL: "",
+        WDS_SOCKET_HOST: void 0,
+        WDS_SOCKET_PATH: void 0,
+        WDS_SOCKET_PORT: void 0,
+        FAST_REFRESH: !0,
+        REACT_APP_DEV_URLS: "false"
+      }.DEBUG ? console.log : function(EE) {
+        return ""
+      };
 
-    function Re() {
-      var ee;
-      const Pe = (0, Ye.K)(),
-        Ne = function(ee, Pe) {
-          return {
-            sampleCount: ee.antiAliasing ? 4 : 1,
-            n: (0, Ye.B)(ee.pixelScale, Pe),
-            pixelated: (0, Ye.y)(ee.pixelSmoothing)
-          }
-        }(qe.d.get("clientEscMenuOptions"), Pe);
-      return Ne.sampleCount > 1 && (0, le.c)() && (Ne.sampleCount = 1), Ne.n = null !== (ee = (0, le.o)()) && void 0 !== ee ? ee : Ne.n, Me.h.includes((0, Qe.getSoftwareRenderer)()) && (Ne.sampleCount = 1, Ne.n = Math.max(Ne.n, (0, Ye.B)(xe.r.pixelScale, Pe))), Ne
-    }
-    let Le = null,
-      me = null;
-    const he = new Set;
-    let ue = null;
-
-    function He() {
-      for (const ee of he) ee()
-    }
-
-    function Xe() {
-      if (null === Le) {
-        const ee = document.createElement("div");
-        ee.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", ee.setAttribute("aria-hidden", "true"), document.body.append(ee), me = ee, Le = new Ye.e(ee, He)
-      }
-      return Le
-    }
-
-    function de(ee) {
-      const Pe = (0, Ye.m)(),
-        [Ne, Me] = Xe().size(Pe);
-      return (0, Ye.j)(Ne, Me, Pe, ee.n)
-    }
-
-    function Ve(ee) {
-      var Pe, Ne, Me, qe;
-      const ye = (0, Ye.m)(),
-        [le, se] = Xe().size(ye);
-      if (le <= 0 || se <= 0) return null;
-      const Qe = (0, Ye.j)(le, se, ye, Re().n);
-      return (0, Ye.i)(ee, Qe), ee.style.left = `${null!==(Pe=null===(Ne=ue)||void 0===Ne?void 0:Ne.rect.left)&&void 0!==Pe?Pe:0}px`, ee.style.top = `${null!==(Me=null===(qe=ue)||void 0===qe?void 0:qe.rect.top)&&void 0!==Me?Me:0}px`, (0, te.mb)(ee.style, ue), Qe
-    }
-
-    function Fe(ee) {
-      ue = ee, Xe(), (0, te.ib)(me.style, ee, ""), He()
-    }
-
-    function Se(ee, Pe) {
-      ee.style.imageRendering = (0, Ye.N)(Pe.pixelated)
-    }
-
-    function Ze(ee, Pe) {
-      const Ne = (0, ye.m)("appManagerUpdated|clientEscMenuOptions", (() => {
-          Se(ee, Re()), Pe()
-        })),
-        Me = (0, le.A)(Pe),
-        qe = (0, se.o)(Pe);
-      return Xe(), he.add(Pe), () => {
-        Ne(), Me(), qe(), he.delete(Pe)
-      }
-    }
-  },
-  43960: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => se,
-      e: () => Se,
-      g: () => Qe,
-      h: () => De,
-      k: () => Le,
-      m: () => ke,
-      q: () => We,
-      r: () => ve,
-      v: () => pe,
-      z: () => ze
-    });
-    var Me = Ne(3402),
-      qe = Ne(5858);
-    const ye = 8388608,
-      Ye = 65536;
-    const te = 1e3,
-      le = 3e4;
-    class se extends Error {
-      constructor(ee, Pe, Ne) {
-        super(`${"fetch"===ee?"fetching":"decoding"} ${Pe} failed`, Ne), this.stage = ee, this.source = Pe, this.name = "ShellImageError"
-      }
-    }
-    async function Qe(ee) {
-      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Me.y,
-        Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
-      return me(await xe(ee, Pe), "string" === typeof ee ? ee : null, Ne)
-    }
-    async function xe(ee, Pe) {
-      if ("string" !== typeof ee) return ee;
-      try {
-        return await Pe(ee)
-      } catch (Ne) {
-        throw new se("fetch", ee, {
-          cause: Ne
-        })
-      }
-    }
-    let Re = null;
-
-    function Le(ee) {
-      Re = ee
-    }
-    async function me(ee, Pe, Ne) {
-      const Me = Re,
-        qe = null === Me ? 0 : performance.now();
-      let ye, Ye = 0;
-      try {
-        const Pe = new Blob([ee.slice()], {
-            type: "image/png"
-          }),
-          qe = createImageBitmap(Pe, {
-            premultiplyAlpha: "none",
-            colorSpaceConversion: "none",
-            imageOrientation: Ne
-          });
-        Ye = null === Me ? 0 : performance.now(), ye = await qe
-      } catch (te) {
-        throw new se("decode", null !== Pe && void 0 !== Pe ? Pe : `${ee.byteLength} bytes`, {
-          cause: te
-        })
-      }
-      if (null !== Me) try {
-        Me({
-          url: Pe,
-          bytes: ee.byteLength,
-          width: ye.width,
-          height: ye.height,
-          startMs: qe,
-          returnedMs: Ye,
-          resolvedMs: performance.now()
-        })
-      } catch (le) {
-        console.warn("an image decode listener threw", le)
-      }
-      return ye
-    }
-    let he = null;
-    const ue = new Map;
-    let He = 1;
-    const Xe = new Map,
-      de = new Map,
-      Ve = new Map;
-    let Fe = null;
-
-    function Se(ee) {
-      var Pe;
-      if (he = ee, null !== ee) {
-        null === (Pe = ee.I5) || void 0 === Pe || Pe.call(ee, Ke);
-        for (const [Pe, Ne] of ue) Ze(ee, Pe, Ne);
-        ue.clear()
-      }
-    }
-
-    function Ze(ee, Pe, Ne) {
-      Xe.has(Pe) && void 0 !== ee.y_ ? ee.y_(Pe, Ne) : ee.N_(Pe, Ne)
-    }
-
-    function je(ee, Pe) {
-      he ? Ze(he, ee, Pe) : ue.set(ee, Pe)
-    }
-
-    function Ke(ee) {
-      const Pe = Xe.get(ee);
-      void 0 === Pe || Pe.decoding || (Pe.decoding = !0, me(Pe.bytes, Pe.url, Pe.orientation).then((Ne => {
-        Pe.decoding = !1, Xe.get(ee) === Pe ? (Pe.failures = 0, je(ee, Ne)) : Ne.close()
-      }), (Ne => {
-        Pe.decoding = !1, Pe.failures++, 1 === Pe.failures && console.warn(`shellImages: decoding image ${ee} again failed; trying again until it decodes`, Ne), setTimeout((() => {
-          Ke(ee)
-        }), Math.min(te * 2 ** (Pe.failures - 1), le))
-      })))
-    }
-
-    function ze() {
-      var ee;
-      return "function" === typeof(null === (ee = he) || void 0 === ee ? void 0 : ee.fPe)
-    }
-
-    function We(ee, Pe, Ne) {
-      const Me = he;
-      if (void 0 === (null === Me || void 0 === Me ? void 0 : Me.fPe)) return null;
-      const qe = He++;
-      return Me.fPe(qe, Pe, Ne, ee), qe
-    }
-
-    function ke(ee) {
-      const Pe = He++;
-      return je(Pe, ee), Pe
-    }
-    async function De(ee, Pe) {
-      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Me.y,
-        qe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
-        ye = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-      if (ye && "string" === typeof Pe && function() {
-          if (null === Fe) {
-            if ("undefined" === typeof window) return !1;
-            let ee = new URLSearchParams(window.location.search).get("labAtlasReuse");
-            if (null === ee) try {
-              ee = window.localStorage.getItem("labAtlasReuse")
-            } catch {}
-            Fe = "off" !== ee
-          }
-          return Fe
-        }()) {
-        const Me = function(ee, Pe, Ne, Me) {
-          const qe = `${Ne} ${ee}`,
-            ye = de.get(qe);
-          if (void 0 === ye) {
-            const ye = {
-              key: qe,
-              holders: new Set([Me]),
-              loaded: Je(ee, Pe, Ne, !0)
+    function UE(EE, mE, XE, OE, pE) {
+      void 0 === OE && (OE = {});
+      var lE = uE({}, CE(XE), OE),
+        UE = function(EE, mE, XE, OE, pE) {
+          var lE = [].concat(mE),
+            UE = LE(EE, XE, OE),
+            DE = UE.compilerHost,
+            qE = UE.updateFile,
+            CE = UE.deleteFile,
+            IE = new Map,
+            cE = 0,
+            ME = uE({}, DE, {
+              getProjectVersion: function() {
+                return cE.toString()
+              },
+              getCompilationSettings: function() {
+                return XE
+              },
+              getCustomTransformers: function() {
+                return pE
+              },
+              getScriptFileNames: function() {
+                return lE.slice()
+              },
+              getScriptSnapshot: function(mE) {
+                var XE = EE.readFile(mE);
+                if (XE && "string" === typeof XE) return OE.ScriptSnapshot.fromString(XE)
+              },
+              getScriptVersion: function(EE) {
+                return IE.get(EE) || "0"
+              },
+              writeFile: EE.writeFile
+            }),
+            eE = {
+              languageServiceHost: ME,
+              updateFile: function(EE) {
+                cE++, IE.set(EE.fileName, cE.toString()), lE.includes(EE.fileName) || lE.push(EE.fileName), qE(EE)
+              },
+              deleteFile: function(EE) {
+                cE++, IE.set(EE.fileName, cE.toString());
+                var mE = lE.indexOf(EE.fileName); - 1 !== mE && lE.splice(mE, 1), CE(EE)
+              }
             };
-            return de.set(qe, ye), ye.loaded.then((ee => {
-              Ve.set(ee.id, ye)
-            }), (() => {
-              de.get(qe) === ye && de.delete(qe)
-            })), ye.loaded
+          return eE
+        }(EE, mE, lE, XE, pE),
+        DE = UE.languageServiceHost,
+        qE = UE.updateFile,
+        IE = UE.deleteFile,
+        cE = XE.createLanguageService(DE),
+        ME = cE.getCompilerOptionsDiagnostics();
+      if (ME.length) {
+        var eE = LE(EE, OE, XE);
+        throw new Error(XE.formatDiagnostics(ME, eE.compilerHost))
+      }
+      return {
+        name: "vfs",
+        sys: EE,
+        languageService: cE,
+        getSourceFile: function(EE) {
+          var mE;
+          return null == (mE = cE.getProgram()) ? void 0 : mE.getSourceFile(EE)
+        },
+        createFile: function(EE, mE) {
+          qE(XE.createSourceFile(EE, mE, lE.target, !1))
+        },
+        updateFile: function(EE, mE, uE) {
+          var OE = cE.getProgram().getSourceFile(EE);
+          if (!OE) throw new Error("Did not find a source file for " + EE);
+          var pE = OE.text,
+            lE = null != uE ? uE : XE.createTextSpan(0, pE.length),
+            UE = pE.slice(0, lE.start) + mE + pE.slice(lE.start + lE.length),
+            DE = XE.updateSourceFile(OE, UE, {
+              span: lE,
+              newLength: mE.length
+            });
+          qE(DE)
+        },
+        deleteFile: function(EE) {
+          var mE = cE.getProgram().getSourceFile(EE);
+          mE && IE(mE)
+        }
+      }
+    }
+
+    function DE(EE) {
+      throw new Error("Method '" + EE + "' is not implemented.")
+    }
+
+    function qE(EE, mE) {
+      return function() {
+        for (var XE = arguments.length, uE = new Array(XE), OE = 0; OE < XE; OE++) uE[OE] = arguments[OE];
+        var pE = mE.apply(void 0, uE),
+          UE = "string" === typeof pE ? pE.slice(0, 80) + "..." : pE;
+        return lE.apply(void 0, ["> " + EE].concat(uE)), lE("< " + UE), pE
+      }
+    }
+    var CE = function(EE) {
+        return uE({}, EE.getDefaultCompilerOptions(), {
+          jsx: EE.JsxEmit.React,
+          strict: !0,
+          esModuleInterop: !0,
+          module: EE.ModuleKind.ESNext,
+          suppressOutputPathCheck: !0,
+          skipLibCheck: !0,
+          skipDefaultLibCheck: !0
+        }, EE.versionMajorMinor && Number(EE.versionMajorMinor.split(".")[0]) >= 6 ? {
+          ignoreDeprecations: "6.0"
+        } : {
+          moduleResolution: EE.ModuleResolutionKind.NodeJs
+        })
+      },
+      IE = function(EE) {
+        return EE.replace("/", "/lib.").toLowerCase()
+      };
+
+    function cE(EE) {
+      return {
+        args: [],
+        createDirectory: function() {
+          return DE("createDirectory")
+        },
+        directoryExists: qE("directoryExists", (function(mE) {
+          return Array.from(EE.keys()).some((function(EE) {
+            return EE.startsWith(mE)
+          }))
+        })),
+        exit: function() {
+          return DE("exit")
+        },
+        fileExists: qE("fileExists", (function(mE) {
+          return EE.has(mE) || EE.has(IE(mE))
+        })),
+        getCurrentDirectory: function() {
+          return "/"
+        },
+        getDirectories: function() {
+          return []
+        },
+        getExecutingFilePath: function() {
+          return DE("getExecutingFilePath")
+        },
+        readDirectory: qE("readDirectory", (function(mE) {
+          return "/" === mE ? Array.from(EE.keys()) : []
+        })),
+        readFile: qE("readFile", (function(mE) {
+          var XE;
+          return null != (XE = EE.get(mE)) ? XE : EE.get(IE(mE))
+        })),
+        resolvePath: function(EE) {
+          return EE
+        },
+        newLine: "\n",
+        useCaseSensitiveFileNames: !0,
+        write: function() {
+          return DE("write")
+        },
+        writeFile: function(mE, XE) {
+          EE.set(mE, XE)
+        },
+        deleteFile: function(mE) {
+          EE.delete(mE)
+        }
+      }
+    }
+
+    function LE(EE, mE, XE) {
+      var OE = new Map;
+      return {
+        compilerHost: uE({}, EE, {
+          getCanonicalFileName: function(EE) {
+            return EE
+          },
+          getDefaultLibFileName: function() {
+            return "/" + XE.getDefaultLibFileName(mE)
+          },
+          getNewLine: function() {
+            return EE.newLine
+          },
+          getSourceFile: function(uE, pE) {
+            var lE, UE;
+            return OE.get(uE) || (UE = XE.createSourceFile(uE, EE.readFile(uE), null != (lE = null != pE ? pE : mE.target) ? lE : CE(XE).target, !1), OE.set(UE.fileName, UE), UE)
+          },
+          useCaseSensitiveFileNames: function() {
+            return EE.useCaseSensitiveFileNames
           }
-          if (ye.holders.has(Me)) return null;
-          return ye.holders.add(Me), ye.loaded.catch((() => Je(ee, Pe, Ne, !0)))
-        }(Pe, Ne, qe, ee);
-        if (null !== Me) return Me
+        }),
+        updateFile: function(mE) {
+          var XE = OE.has(mE.fileName);
+          return EE.writeFile(mE.fileName, mE.text), OE.set(mE.fileName, mE), XE
+        },
+        deleteFile: function(mE) {
+          var XE = OE.has(mE.fileName);
+          return OE.delete(mE.fileName), EE.deleteFile(mE.fileName), XE
+        }
       }
-      return Je(Pe, Ne, qe, ye)
-    }
-    async function Je(ee, Pe, Ne, Me) {
-      const te = "string" === typeof ee ? ee : null,
-        le = await xe(ee, Pe),
-        se = await me(le, te, Ne),
-        {
-          width: Qe,
-          height: Re
-        } = se,
-        Le = He++;
-      return Me && Qe * Re * 4 >= ((0, qe.i)() ? Ye : ye) && Xe.set(Le, {
-        bytes: le.slice(),
-        url: te,
-        orientation: Ne,
-        decoding: !1,
-        failures: 0
-      }), je(Le, se), {
-        id: Le,
-        width: Qe,
-        height: Re
-      }
-    }
-
-    function ve(ee, Pe) {
-      const Ne = Ve.get(Pe);
-      void 0 !== Ne && (!Ne.holders.delete(ee) || Ne.holders.size > 0) || Ae(Pe)
-    }
-
-    function pe(ee) {
-      const Pe = Ve.get(ee);
-      void 0 !== Pe && Pe.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${ee} is shared: releaseHeldImage releases it once its last holder does`) : Ae(ee)
-    }
-
-    function Ae(ee) {
-      var Pe;
-      const Ne = Ve.get(ee);
-      void 0 !== Ne && (Ve.delete(ee), de.get(Ne.key) === Ne && de.delete(Ne.key)), Xe.delete(ee);
-      const Me = ue.get(ee);
-      if (Me) return Me.close(), void ue.delete(ee);
-      null === (Pe = he) || void 0 === Pe || Pe.Y_(ee)
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

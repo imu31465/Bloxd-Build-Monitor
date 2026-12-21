@@ -1,1193 +1,1926 @@
 export const id = 167;
 export const ids = [167];
 export const modules = {
-    9572: (ee, Pe, Ne) => {
-      Ne.d(Pe, {
-        e: () => ne,
-        g: () => se,
-        h: () => Re,
-        l: () => ze,
-        o: () => oe,
-        s: () => He,
-        t: () => xe,
-        u: () => le,
-        x: () => he,
-        y: () => Je
+  54377: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      onCreatorPurchaseGameMessage: () => Bm
+    });
+    var uE = XE(2630),
+      OE = XE(3406),
+      pE = XE(1850),
+      lE = XE(2018),
+      UE = XE(4904),
+      DE = XE(3223),
+      qE = XE(5605),
+      CE = (XE(4690), XE(1530)),
+      IE = XE(4636),
+      cE = XE(4216),
+      LE = XE(86),
+      ME = XE(1392),
+      eE = XE.n(ME),
+      AE = XE(1991);
+    class PE {
+      constructor(EE, mE) {
+        this.delayMs = EE, this.now = mE, this.readyAt = null, this.pressStartedAt = null
+      }
+      open() {
+        this.readyAt = this.now() + this.delayMs
+      }
+      isReady() {
+        return null !== this.readyAt && this.now() >= this.readyAt
+      }
+      pressStarted() {
+        this.pressStartedAt = this.now()
+      }
+      takeClick() {
+        const EE = this.pressStartedAt;
+        return this.pressStartedAt = null, !(null === this.readyAt || !this.isReady()) && (null === EE || EE >= this.readyAt)
+      }
+    }
+
+    function oE(EE) {
+      const [mE, XE] = (0, LE.useState)(!1);
+      return (0, LE.useEffect)((() => {
+        EE.open();
+        const mE = setTimeout((() => {
+          XE(!0)
+        }), EE.delayMs);
+        return () => {
+          clearTimeout(mE)
+        }
+      }), [EE]), {
+        ready: mE,
+        wrapperProps: {
+          "data-pad-arming": mE ? void 0 : "",
+          onPointerDownCapture: () => {
+            EE.pressStarted()
+          },
+          onKeyDownCapture: mE => {
+            if ("Enter" === mE.key || " " === mE.key) return mE.repeat || !EE.isReady() ? (mE.preventDefault(), void mE.stopPropagation()) : void EE.pressStarted()
+          }
+        }
+      }
+    }
+    var JE = XE(1412);
+    const TE = 3e3;
+
+    function yE(EE) {
+      let {
+        disabled: mE = !1,
+        loading: XE = !1,
+        onBuy: uE,
+        analyticsClick: OE,
+        children: pE
+      } = EE;
+      const [UE] = (0, LE.useState)((() => new PE(TE, (() => performance.now())))), {
+        ready: DE,
+        wrapperProps: qE
+      } = oE(UE);
+      return (0, JE.jsxs)("div", {
+        className: eE()("CreatorPurchaseBuy", {
+          CreatorPurchaseBuyFilling: !DE
+        }),
+        ...qE,
+        children: [(0, JE.jsx)(AE.o, {
+          disabled: mE,
+          loading: XE,
+          padDefaultFocus: !0,
+          onClick: () => {
+            UE.takeClick() && null === document.pointerLockElement && (OE && (0, lE.reportAnalyticsClick)(OE), uE())
+          },
+          children: pE
+        }), (0, JE.jsx)("div", {
+          className: "CreatorPurchaseBuyBar",
+          style: {
+            animationDuration: `${TE}ms`
+          }
+        })]
+      })
+    }
+    var bE = XE(4721),
+      HE = XE(4866),
+      hE = XE(4998),
+      jE = XE(5026),
+      zE = XE(2936),
+      QE = XE(9682),
+      SE = XE(1640),
+      iE = XE(1897),
+      sE = XE(2778),
+      RE = XE(2001);
+
+    function BE(EE) {
+      let {
+        title: mE,
+        aside: XE
+      } = EE;
+      return (0, JE.jsxs)(SE.b, {
+        className: "CreatorPurchaseHeader",
+        children: [(0, JE.jsx)("span", {
+          className: "CreatorPurchaseTitle",
+          children: mE
+        }), XE]
+      })
+    }
+
+    function fE(EE) {
+      let {
+        kind: mE
+      } = EE;
+      const {
+        t: XE
+      } = (0, CE.F)();
+      return (0, JE.jsxs)("div", {
+        className: "CreatorPurchaseTestNotice",
+        children: [(0, JE.jsx)("div", {
+          children: XE("creatorPurchase:testFree")
+        }), "membership" === mE && (0, JE.jsx)("div", {
+          children: XE("creatorPurchase:testMembershipEnds")
+        })]
+      })
+    }
+
+    function KE(EE) {
+      let {
+        icon: mE,
+        className: XE
+      } = EE;
+      return (0, JE.jsxs)("div", {
+        className: XE,
+        children: [(0, QE.k)(mE) && (0, JE.jsx)(iE.d, {
+          name: mE
+        }), !(0, QE.k)(mE) && (0, JE.jsx)(sE.e, {
+          itemName: mE,
+          amount: 0
+        })]
+      })
+    }
+
+    function gE(EE) {
+      let {
+        prompt: mE,
+        price: XE
+      } = EE;
+      return (0, JE.jsxs)("div", {
+        className: eE()("PremiumCurrencyPurchaseCard", {
+          CreatorPurchaseCardPriced: Boolean(XE)
+        }),
+        children: [(0, JE.jsx)(KE, {
+          icon: mE.icon,
+          className: "PremiumCurrencyPurchaseIcon CreatorPurchaseIcon"
+        }), (0, JE.jsxs)("div", {
+          className: "PremiumCurrencyPurchaseCardText",
+          children: [(0, JE.jsx)("b", {
+            children: mE.name
+          }), "" !== mE.description && (0, JE.jsx)("span", {
+            className: "CreatorPurchaseDescription",
+            children: mE.description
+          })]
+        }), XE]
+      })
+    }
+
+    function WE(EE) {
+      let {
+        hint: mE,
+        label: XE
+      } = EE;
+      return (0, JE.jsxs)(JE.Fragment, {
+        children: [(0, JE.jsx)("div", {
+          className: "CreatorPurchaseHint",
+          children: mE
+        }), (0, JE.jsx)(AE.o, {
+          loading: !0,
+          className: "CreatorPurchaseWait",
+          children: XE
+        })]
+      })
+    }
+
+    function xE(EE) {
+      let {
+        messageKey: mE,
+        onRetry: XE
+      } = EE;
+      return (0, JE.jsx)(jE.i, {
+        messageKey: mE,
+        retry: XE,
+        unwrapped: !0,
+        noticeClassName: "CreatorPurchaseNotice",
+        buttonClassName: "CreatorPurchaseRetry",
+        padDefaultFocus: !0
+      })
+    }
+
+    function NE() {
+      return (0, JE.jsx)("div", {
+        className: "CreatorPurchaseBundlesLoading",
+        children: (0, JE.jsx)(RE.b, {})
+      })
+    }
+
+    function FE(EE) {
+      let {
+        ending: {
+          messageKey: mE,
+          tone: XE
+        },
+        item: uE
+      } = EE;
+      const {
+        t: OE
+      } = (0, CE.F)();
+      return (0, JE.jsx)("div", {
+        className: eE()("CreatorPurchaseNotice", {
+          CreatorPurchaseFailed: "failed" === XE
+        }),
+        children: OE(mE, {
+          item: uE
+        })
+      })
+    }
+
+    function wE(EE) {
+      var mE;
+      let {
+        shortBy: XE,
+        source: uE,
+        onPaid: OE,
+        onLogIn: pE,
+        onOpenStore: lE
+      } = EE;
+      const {
+        t: UE
+      } = (0, CE.F)(), {
+        bundles: DE,
+        loadFailed: qE,
+        retry: IE,
+        purchaseUnderWay: ME,
+        notice: AE,
+        buyBundle: PE
+      } = (0, bE.c)(pE), [oE, TE] = (0, LE.useState)(null), QE = (0, JE.jsx)("div", {
+        className: "CreatorPurchaseShort SmallTextBold",
+        children: UE("creatorPurchase:shortBy", {
+          amount: XE.toLocaleString()
+        })
       });
-      var Me = Ne(9540),
-        qe = Ne(9574);
-      const ye = {
-          sendMessage: 1,
-          broadcastMessage: 0,
-          sendFlyingMiddleMessage: 1,
-          sendTopRightHelper: 2
-        },
-        Ye = new Set(["giveItem", "applyEffect"]);
+      if (qE) return (0, JE.jsxs)(JE.Fragment, {
+        children: [QE, (0, JE.jsx)(xE, {
+          messageKey: "homePage:premiumCurrencyBundlesUnavailable",
+          onRetry: IE
+        })]
+      });
+      if (!DE) return (0, JE.jsxs)(JE.Fragment, {
+        children: [QE, (0, JE.jsx)(NE, {})]
+      });
+      const {
+        suggested: SE,
+        covers: iE
+      } = (0, HE.d)(DE, XE), sE = null !== (mE = SE.find((EE => EE.sku === oE))) && void 0 !== mE ? mE : SE[0], RE = sE.amount - XE, BE = iE ? sE === SE[0] ? "covers" : "upsell" : "short";
+      return (0, JE.jsxs)(JE.Fragment, {
+        children: [QE, (0, JE.jsx)("div", {
+          className: "CreatorPurchaseBundles",
+          children: SE.map((EE => {
+            const mE = EE === sE;
+            return (0, JE.jsxs)("button", {
+              type: "button",
+              className: eE()("CreatorPurchaseBundle", {
+                Selected: mE
+              }),
+              "aria-pressed": mE,
+              disabled: ME,
+              onClick: () => {
+                TE(EE.sku)
+              },
+              children: [(0, JE.jsxs)("span", {
+                className: "CreatorPurchaseBundleGems",
+                children: [(0, JE.jsx)(cE.f, {
+                  amount: EE.amount,
+                  className: "CreatorPurchaseBundleAmount"
+                }), iE && EE !== SE[0] && (0, JE.jsx)("span", {
+                  className: "CreatorPurchaseBundleRecommended",
+                  children: UE("creatorPurchase:recommended")
+                })]
+              }), (0, JE.jsx)("span", {
+                className: "CreatorPurchaseBundlePrice",
+                children: (0, hE.g)(EE.package)
+              })]
+            }, EE.sku)
+          }))
+        }), iE && RE > 0 && (0, JE.jsx)("div", {
+          className: "CreatorPurchaseHint",
+          children: UE("creatorPurchase:leftOver", {
+            amount: RE.toLocaleString()
+          })
+        }), !iE && (0, JE.jsx)(zE.e, {
+          className: "CreatorPurchaseMoreGems",
+          onClick: lE,
+          children: UE("creatorPurchase:getMoreGems")
+        }), (0, JE.jsx)(jE.e, {
+          notice: AE,
+          className: "CreatorPurchaseNotice"
+        }), (0, JE.jsx)(yE, {
+          loading: ME,
+          analyticsClick: {
+            id: "creator_purchase.bundle_suggestion",
+            value: `${sE.sku}:${BE}`
+          },
+          onBuy: () => {
+            !async function(EE) {
+              const mE = await PE(EE, uE);
+              iE && "completed" === mE.kind && OE()
+            }(sE)
+          },
+          children: UE("general:buy")
+        })]
+      })
+    }
+    var GE = XE(2978);
+    const vE = 2e3,
+      nE = 10;
 
-      function te(ee) {
-        return ee.toLowerCase().replace(/\s+/g, " ").replace(/[\s.!]+$/, "").trim()
-      }
-
-      function le(ee, Pe) {
-        const Ne = [];
-        let Me = 0,
-          qe = null,
-          ye = Pe;
-        for (let Ye = Pe; Ye < ee.length; Ye++) {
-          const Pe = ee[Ye];
-          if (null !== qe) "\\" === Pe ? Ye++ : Pe === qe && (qe = null);
-          else if ('"' === Pe || "'" === Pe || "`" === Pe) qe = Pe;
-          else if ("([{".includes(Pe)) Me++;
-          else if (")]}".includes(Pe)) {
-            if (0 === Me) return Ne.push(ee.slice(ye, Ye).trim()), Ne;
-            Me--
-          } else "," === Pe && 0 === Me && (Ne.push(ee.slice(ye, Ye).trim()), ye = Ye + 1)
-        }
-        return null
-      }
-
-      function se(ee, Pe) {
-        var Ne, Me, qe, ye;
-        const Ye = null !== (Ne = null !== (Me = null === (qe = /^\[\s*(.*?)\s*\]$/.exec(null !== ee && void 0 !== ee ? ee : "")) || void 0 === qe ? void 0 : qe[1]) && void 0 !== Me ? Me : ee) && void 0 !== Ne ? Ne : "",
-          te = /^(["'`])((?:(?!\1)[^\\$]|\\.)*)\1$/.exec(Ye);
-        return null !== te ? te[2] : null !== (ye = Pe.get(Ye)) && void 0 !== ye ? ye : null
-      }
-
-      function Qe(ee) {
-        const Pe = /\bapi\.\w+\s*\(/.exec(ee);
-        return null === Pe ? null : le(ee, Pe.index + Pe[0].length)
-      }
-
-      function xe(ee, Pe, Ne, Me) {
-        var qe, ye;
-        const Ye = null === (qe = Qe(Pe)) || void 0 === qe ? void 0 : qe[0];
-        if (void 0 === ee || void 0 === Ye) return !1;
-        if (ee.replace(/\s+/g, "") === Ye.replace(/\s+/g, "")) return !0;
-        const te = null === (ye = Me.callbacks.find((ee => {
-            let {
-              name: Pe
-            } = ee;
-            return Pe === Ne
-          }))) || void 0 === ye ? void 0 : ye.params,
-          le = (null !== te && void 0 !== te ? te : []).filter((ee => null !== ee && /player|id$|^p$/i.test(ee)));
-        return void 0 !== te && 1 === le.length
-      }
-
-      function Re(ee, Pe, Ne) {
-        let Qe = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        if (null === ee || null === Pe || null === Ne || void 0 === Ne || ee.length > Me.r || /\breplace\b/i.test(Pe)) return null;
-        const Re = new Set(Ne.callbacks.map((ee => {
-            let {
-              name: Pe
-            } = ee;
-            return Pe
-          }))),
-          Le = [...Pe.matchAll(qe.d)].map((ee => {
-            let [Pe] = ee;
-            return Pe
-          })).filter((ee => Re.has(ee)));
-        if (1 !== new Set(Le).size) return null;
-        const me = Le[0],
-          he = ge(Ne.constants);
-        for (const Me of ee.matchAll(/\bapi\.(\w+)\s*\(/g)) {
-          var ue;
-          const Pe = Me[1],
-            Re = le(ee, Me.index + Me[0].length);
-          if (null === Re) continue;
-          const Le = Object.hasOwn(ye, Pe) ? ye[Pe] : void 0;
-          if (void 0 !== Le) {
-            var He;
-            const ee = se(Re[Le], he),
-              Me = null === ee ? void 0 : (null !== (He = Ne.messages) && void 0 !== He ? He : []).find((Ne => {
-                var Me;
-                const ye = void 0 === Ne.line || null === (Me = /\bapi\.(\w+)/.exec(Ne.line)) || void 0 === Me ? void 0 : Me[1];
-                return (0, qe.f)(Ne.where) === me && !Ne.text.includes("\u2026") && te(Ne.text) === te(ee) && (void 0 === ye || ye === Pe)
-              }));
-            var Xe;
-            if (void 0 !== Me) return {
-              where: Me.where,
-              line: null !== (Xe = Me.line) && void 0 !== Xe ? Xe : null,
-              text: Me.text
-            };
-            continue
-          }
-          if (!Ye.has(Pe)) continue;
-          const Fe = Re.flatMap((ee => {
-              const Pe = se(ee, he);
-              return null === Pe ? [] : [Pe]
-            })),
-            Se = 0 === Fe.length ? void 0 : (null !== (ue = Ne.calls) && void 0 !== ue ? ue : []).find((ee => ee.name === Pe && (0, qe.f)(ee.where) === me && ee.strings.join("\n") === Fe.join("\n") && (void 0 === ee.line || xe(Re[0], ee.line, me, Ne)) && (Qe || void 0 === ee.line || Ve(Re, ee.line, he, !0))));
-          var de;
-          if (void 0 !== Se) return {
-            where: Se.where,
-            line: null !== (de = Se.line) && void 0 !== de ? de : null,
-            text: Se.strings.join(", ")
-          }
-        }
-        return null
-      }
-      const Le = /^\s*api\.\w+\s*\(/,
-        me = /^(?:\}\s*)?(?:if|else|for|while|do)\b/;
-
-      function he(ee, Pe, Ne) {
-        if (null === ee || ee.length > Me.r) return null;
-        const qe = ee.split("\n"),
-          ye = [],
-          Ye = [];
-        let te = "";
-        for (const Me of qe) {
-          const ee = ue(Me) && !Xe(te) ? Re(Me, Pe, Ne) : null;
-          null !== ee && de(Me, ee, Ne) ? ye.push({
-            line: Me.trim(),
-            done: ee
-          }) : Ye.push(Me), "" === Me.trim() || /^\s*\/\//.test(Me) || (te = Me)
-        }
-        const le = Ye.join("\n").trim(),
-          se = le.replace(/\/\/.*$/gm, "").replace(/(^|[\n;{}])\s*(?:(?:async\s+)?function\s*[\w$]*\s*\([^()]*\)|[\w$.]+\s*=\s*(?:async\s+)?(?:function\s*[\w$]*\s*\([^()]*\)|\([^()]*\)\s*=>|[\w$]+\s*=>))/g, "$1").replace(/\b(?:if|while|for)\s*\((?:[^()]|\([^()]*\))*\)/g, "").replace(/\belse\b/g, ""),
-          Qe = /[\w$\]]\s*\(|[^=!<>]=(?!=)|\+\+|--/.test(se);
-        return 0 !== ye.length && Qe ? {
-          code: le,
-          leftOut: ye
-        } : null
-      }
-
-      function ue(ee) {
-        const Pe = Le.exec(ee);
-        if (null === Pe) return !1;
-        const Ne = He(ee, Pe[0].length);
-        return null !== Ne && /^\s*;?\s*(?:\/\/.*)?$/.test(ee.slice(Ne + 1))
-      }
-
-      function He(ee, Pe) {
-        let Ne = 0,
-          Me = null;
-        for (let qe = Pe; qe < ee.length; qe++) {
-          const Pe = ee[qe];
-          if (null !== Me) "\\" === Pe ? qe++ : Pe === Me && (Me = null);
-          else if ('"' === Pe || "'" === Pe || "`" === Pe) Me = Pe;
-          else if ("([{".includes(Pe)) Ne++;
-          else if (")]}".includes(Pe)) {
-            if (0 === Ne) return qe;
-            Ne--
-          }
-        }
-        return null
-      }
-
-      function Xe(ee) {
-        const Pe = ee.replace(/\/\/.*$/, "").trim();
-        return me.test(Pe) && !/[{;]$/.test(Pe)
-      }
-
-      function de(ee, Pe, Ne) {
-        var Me, qe;
-        if (!Ye.has(null !== (Me = Ue(ee)) && void 0 !== Me ? Me : "") || null === Pe.line) return !0;
-        const ye = Qe(ee),
-          te = ge(null !== (qe = null === Ne || void 0 === Ne ? void 0 : Ne.constants) && void 0 !== qe ? qe : []);
-        return null !== ye && Ve(ye, Pe.line, te)
-      }
-
-      function Ve(ee, Pe, Ne) {
-        var Me, qe;
-        let ye = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const Ye = Qe(Pe);
-        if (null === Ye) return !1;
-        const te = null !== (Me = Fe[null !== (qe = Ue(Pe)) && void 0 !== qe ? qe : ""]) && void 0 !== Me ? Me : [],
-          le = ee => {
-            var Pe;
-            return null !== (Pe = se(ee, Ne)) && void 0 !== Pe ? Pe : ee.replace(/\s+/g, "").replace(/'/g, '"')
-          };
-        for (let Qe = 1; Qe < Math.max(ee.length, Ye.length); Qe++) {
-          var xe, Re;
-          const Pe = null !== (xe = ee[Qe]) && void 0 !== xe ? xe : te[Qe],
-            Me = null !== (Re = Ye[Qe]) && void 0 !== Re ? Re : te[Qe];
-          if (void 0 === Pe || void 0 === Me) return !1;
-          if ((!ye || null === se(Pe, Ne)) && le(Pe) !== le(Me)) return !1
-        }
-        return !0
-      }
-      const Fe = {
-          giveItem: [void 0, void 0, "1"]
-        },
-        Se = {
-          giveItem: 1,
-          applyEffect: 1
-        },
-        Ze = /\bjoin|\bnew players?\b|\bstarter\b|\bspawn|\bstart with\b|\bat the start\b(?!\s+of\b)/i,
-        je = /`([^`\n]+)`/g,
-        Ke = 1e3;
-
-      function ze(ee, Pe) {
-        if (null === Pe || void 0 === Pe || ee.length > Ke || !ee.includes("api.")) return null;
-        const Ne = new Set([...ee.matchAll(qe.d)].map((ee => {
-          let [Pe] = ee;
-          return Pe
-        })));
-        if (Ne.size > 1 || 0 === Ne.size && !Ze.test(ee)) return null;
-        const Me = 1 === Ne.size ? [...Ne][0] : "onPlayerJoin",
-          ye = ge(Pe.constants);
-        for (const [, Qe] of ee.matchAll(je))
-          for (const ee of Qe.matchAll(/\bapi\.(\w+)\s*\(/g)) {
-            var Ye;
-            const Ne = ee[1],
-              xe = Object.hasOwn(Se, Ne) ? Se[Ne] : void 0,
-              Re = void 0 === xe ? null : le(Qe, ee.index + ee[0].length),
-              Le = null === Re || void 0 === xe ? null : se(Re[xe], ye);
-            if (null === Le) continue;
-            const me = (null !== (Ye = Pe.calls) && void 0 !== Ye ? Ye : []).find((ee => {
-              var Pe;
-              return ee.name === Ne && (0, qe.f)(ee.where) === Me && (null === (Pe = ee.strings[0]) || void 0 === Pe ? void 0 : Pe.trim().toLowerCase()) === Le.trim().toLowerCase()
-            }));
-            var te;
-            if (void 0 !== me) return {
-              where: me.where,
-              line: null !== (te = me.line) && void 0 !== te ? te : null,
-              text: me.strings[0]
+    function VE(EE) {
+      let {
+        prompt: mE,
+        buy: XE,
+        store: uE,
+        data: OE,
+        spendable: pE,
+        shortOutcome: lE,
+        endings: UE,
+        gaveUp: DE,
+        onShort: qE
+      } = EE;
+      const CE = (0, GE.c)(),
+        [IE, cE] = (0, LE.useState)({
+          kind: "choose"
+        }),
+        ME = (0, LE.useCallback)((() => {
+          (async () => {
+            let EE;
+            cE({
+              kind: "buying"
+            });
+            try {
+              EE = await XE(mE.price)
+            } catch (OE) {
+              console.error("Creator purchase: sending failed", mE.sku, OE), EE = "failed"
             }
+            if ("purchased" !== EE) {
+              if (CE.current) EE === lE ? (await qE(), CE.current && cE({
+                kind: "choose"
+              })) : cE({
+                kind: "ended",
+                ending: UE[EE]
+              })
+            } else mE.isTest || uE.refresh()
+          })()
+        }), [XE, UE, CE, qE, mE.isTest, mE.price, mE.sku, lE, uE]);
+      ! function(EE) {
+        let {
+          waiting: mE,
+          store: XE,
+          data: uE,
+          arrived: OE,
+          onArrived: pE,
+          onGaveUp: lE
+        } = EE;
+        const UE = (0, LE.useRef)({
+          arrived: OE,
+          onArrived: pE,
+          onGaveUp: lE
+        });
+        UE.current = {
+          arrived: OE,
+          onArrived: pE,
+          onGaveUp: lE
+        }, (0, LE.useEffect)((() => {
+          mE && UE.current.arrived(uE) && UE.current.onArrived()
+        }), [mE, uE]), (0, LE.useEffect)((() => {
+          if (!mE) return;
+          let EE, uE = !1,
+            OE = 0;
+          const pE = () => {
+              EE = setTimeout((() => {
+                lE()
+              }), vE)
+            },
+            lE = async () => {
+              OE++, await XE.refresh(), uE || UE.current.arrived(XE.getState().data) || (OE >= nE ? UE.current.onGaveUp() : pE())
+            };
+          return pE(), () => {
+            uE = !0, clearTimeout(EE)
           }
-        return null
-      }
-      const We = 4,
-        ke = 2,
-        De = 50;
-
-      function Je(ee) {
-        var Pe, Ne;
-        if (null === ee || void 0 === ee) return null;
-        const Me = (null !== (Pe = ee.calls) && void 0 !== Pe ? Pe : []).flatMap((ee => {
-            let {
-              name: Pe,
-              strings: Ne,
-              where: Me
-            } = ee;
-            return "onPlayerJoin" !== (0, qe.f)(Me) || void 0 === Ne[0] ? [] : "giveItem" === Pe ? [Ne[0]] : "applyEffect" === Pe ? [`the ${Ne[0]} effect`] : []
-          })),
-          ye = (null !== (Ne = ee.messages) && void 0 !== Ne ? Ne : []).filter((ee => {
-            let {
-              where: Pe
-            } = ee;
-            return "onPlayerJoin" === (0, qe.f)(Pe)
-          })).slice(0, ke).map((ee => {
-            let {
-              text: Pe
-            } = ee;
-            return JSON.stringify(Pe.length > De ? `${Pe.slice(0,De-1).trimEnd()}\u2026` : Pe)
-          })),
-          Ye = [...new Set(Me)].slice(0, We),
-          te = [...0 === Ye.length ? [] : [`gives ${ve(Ye)}`], ...0 === ye.length ? [] : [`says ${ve(ye)}`]];
-        return 0 === te.length ? null : te.join(", and ")
-      }
-
-      function ve(ee) {
-        var Pe;
-        return ee.length <= 1 ? null !== (Pe = ee[0]) && void 0 !== Pe ? Pe : "" : `${ee.slice(0,-1).join(", ")} and ${ee[ee.length-1]}`
-      }
-      const pe = new Set("a an the to and or of in on at for is are be been you your youre u ur it its this that these with now just get gets got all so do does if then here there will can from by as i we our my me lol now let lets go up out into more very really".split(" "));
-
-      function Ae(ee) {
-        return new Set(ee.toLowerCase().replace(/'/g, "").replace(/([+-])(\d)/g, " $1$2").split(/(?:[^a-z\d+-]|[+-](?!\d))+/).flatMap((ee => "" === ee || pe.has(ee) ? [] : /^(?:minutes?|mins?)$/.test(ee) ? ["min"] : /^(?:seconds?|secs?)$/.test(ee) ? ["sec"] : [ee.length > 3 && ee.endsWith("s") && !ee.endsWith("ss") ? ee.slice(0, -1) : ee])))
-      }
-
-      function ne(ee, Pe) {
-        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        const Me = Ae(ee),
-          qe = Ae(Pe);
-        return Me.size >= 2 && Me.size >= Ne * qe.size && [...Me].every((ee => qe.has(ee)))
-      }
-
-      function Ue(ee) {
-        var Pe, Ne;
-        return void 0 === ee ? null : null !== (Pe = null === (Ne = /\bapi\.(\w+)/.exec(ee)) || void 0 === Ne ? void 0 : Ne[1]) && void 0 !== Pe ? Pe : null
-      }
-      const we = .7,
-        Ee = /\b(?:change|changes|changing|replace|update|rewrite|edit|reword)\b[^.\n]{0,40}\b(?:message|text|welcome)\b/i,
-        Te = /\b(?:starter|starting|items?|kits?|loot|gear)\b/i;
-
-      function oe(ee, Pe, Ne, Ye, Qe) {
-        var xe, Le;
-        if (null === ee || null === Pe || null === Qe || void 0 === Qe || ee.length > Me.r) return null;
-        const me = (null !== (xe = Qe.messages) && void 0 !== xe ? xe : []).filter((ee => !ee.text.includes("\u2026"))),
-          he = ge(Qe.constants),
-          ue = [];
-        for (const Me of ee.matchAll(/\bapi\.(\w+)\s*\(/g)) {
-          const Pe = Me[1],
-            Ne = Object.hasOwn(ye, Pe) ? ye[Pe] : void 0,
-            qe = void 0 === Ne ? null : le(ee, Me.index + Me[0].length),
-            Ye = null === qe || void 0 === Ne ? null : se(qe[Ne], he);
-          null !== Ye && ue.push({
-            name: Pe,
-            text: Ye
+        }), [mE, XE])
+      }({
+        waiting: "awaiting" === IE.kind,
+        store: uE,
+        data: OE,
+        arrived: EE => null !== EE && pE(EE) >= mE.price,
+        onArrived: ME,
+        onGaveUp: () => {
+          cE({
+            kind: "ended",
+            ending: DE
           })
         }
-        if (/\breplace\b/i.test(Pe)) {
-          var He, Xe, de;
-          const ee = null === (He = /`([^`\n]+)`/.exec(Pe)) || void 0 === He || null === (Xe = He[1]) || void 0 === Xe ? void 0 : Xe.replace(/\s+/g, " ").trim(),
-            Ne = void 0 === ee ? void 0 : me.find((Pe => void 0 !== Pe.line && Pe.line.replace(/\s+/g, " ").trim() === ee));
-          return void 0 !== Ne && 1 === ue.length && Ue(Ne.line) === ue[0].name && ne(ue[0].text, Ne.text, we) && te(ue[0].text) !== te(Ne.text) ? {
-            kind: "sameWords",
-            where: Ne.where,
-            line: null !== (de = Ne.line) && void 0 !== de ? de : null,
-            text: Ne.text
-          } : null
-        }
-        const Ve = new Set(Qe.callbacks.map((ee => {
-            let {
-              name: Pe
-            } = ee;
-            return Pe
-          }))),
-          Fe = new Set([...Pe.matchAll(qe.d)].map((ee => {
-            let [Pe] = ee;
-            return Pe
-          })).filter((ee => Ve.has(ee))));
-        if (1 !== Fe.size) return null;
-        const Se = [...Fe][0],
-          Ze = me.filter((ee => (0, qe.f)(ee.where) === Se));
-        for (const {
-            name: Me,
-            text: qe
-          }
-          of ue) {
-          const ee = Ze.find((ee => Ue(ee.line) === Me && ne(qe, ee.text) && te(qe) !== te(ee.text)));
-          var je;
-          if (void 0 !== ee) return {
-            kind: "sameWords",
-            where: ee.where,
-            line: null !== (je = ee.line) && void 0 !== je ? je : null,
-            text: ee.text
-          }
-        }
-        const Ke = Ze.find((ee => void 0 !== ee.line && /\bapi\.sendMessage\b/.test(ee.line))),
-          ze = Ee.test(`${null!==Ne&&void 0!==Ne?Ne:""}\n${Ye}`);
-        var We;
-        if ("onPlayerJoin" === Se && void 0 !== Ke && ze && ue.some((ee => {
-            let {
-              name: Pe
-            } = ee;
-            return "sendMessage" === Pe
-          }))) return {
-          kind: "secondMessage",
-          where: Ke.where,
-          line: null !== (We = Ke.line) && void 0 !== We ? We : null,
-          text: Ke.text
-        };
-        const ke = (null !== (Le = Qe.calls) && void 0 !== Le ? Le : []).filter((ee => "giveItem" === ee.name && (0, qe.f)(ee.where) === Se && void 0 !== ee.strings[0]));
-        return Te.test(null !== Ne && void 0 !== Ne ? Ne : "") && ee.split("\n").some((ee => /\bapi\.giveItem\s*\(/.test(ee) && null !== Re(ee, Pe, Qe, !0))) && ke.length > 0 ? {
-          kind: "gives",
-          where: Se,
-          items: [...new Set(ke.map((ee => ee.strings[0])))]
-        } : null
+      });
+      const eE = (0, LE.useCallback)((() => {
+        cE((EE => "choose" === EE.kind ? {
+          kind: "awaiting"
+        } : EE))
+      }), []);
+      return {
+        step: IE,
+        purchase: ME,
+        onPaid: eE
       }
+    }
 
-      function ge(ee) {
-        return new Map(ee.flatMap((ee => {
-          var Pe;
-          let {
-            name: Ne,
-            value: Me
-          } = ee;
-          const qe = null === (Pe = /^(["'`])(.*)\1$/.exec(Me)) || void 0 === Pe ? void 0 : Pe[2];
-          return void 0 === qe ? [] : [
-            [Ne, qe]
-          ]
+    function YE(EE) {
+      let {
+        skip: mE = !1,
+        watch: XE
+      } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      const uE = (0, GE.c)(),
+        [OE, pE] = (0, LE.useState)(!mE),
+        lE = (0, LE.useCallback)((async () => {
+          pE(!0), await EE.refresh(), uE.current && pE(!1)
+        }), [uE, EE]);
+      return (0, LE.useEffect)((() => {
+        mE || lE()
+      }), [lE, mE]), (0, LE.useEffect)((() => mE || null === XE || void 0 === XE ? void 0 : XE()), [mE, XE]), {
+        reading: OE,
+        read: lE
+      }
+    }
+    const kE = {
+        priceChanged: {
+          messageKey: "creatorPurchase:priceChanged",
+          tone: "failed"
+        },
+        unavailable: {
+          messageKey: "creatorPurchase:notForSale",
+          tone: "failed"
+        },
+        failed: {
+          messageKey: "creatorPurchase:failed",
+          tone: "failed"
+        }
+      },
+      rE = {
+        messageKey: "creatorPurchase:gemsOnTheWay",
+        tone: "info"
+      };
+
+    function ZE() {
+      return IE.premiumCurrencyWalletStore.refresh()
+    }
+
+    function dE(EE) {
+      var mE, XE;
+      let {
+        prompt: uE,
+        buy: OE,
+        onLogIn: pE,
+        onOpenStore: lE
+      } = EE;
+      const {
+        t: UE
+      } = (0, CE.F)(), DE = (0, IE.usePremiumCurrencyWalletState)(), qE = null !== (mE = null === (XE = DE.data) || void 0 === XE ? void 0 : XE.balance) && void 0 !== mE ? mE : null, LE = YE(IE.premiumCurrencyWalletStore, {
+        skip: uE.isTest
+      }), {
+        step: ME,
+        purchase: eE,
+        onPaid: AE
+      } = VE({
+        prompt: uE,
+        buy: OE,
+        store: IE.premiumCurrencyWalletStore,
+        data: DE.data,
+        spendable: EE => EE.balance,
+        shortOutcome: "notEnough",
+        endings: kE,
+        gaveUp: rE,
+        onShort: ZE
+      }), PE = uE.isTest || null === qE ? 0 : uE.price - qE, oE = null === qE && !uE.isTest, TE = "choose" === ME.kind && oE && DE.failed && !LE.reading, bE = uE.name, HE = "choose" === ME.kind && PE <= 0 && !TE, hE = ("choose" === ME.kind || "awaiting" === ME.kind) && !HE;
+      return (0, JE.jsxs)("div", {
+        className: "PremiumCurrencyPurchase CreatorPurchase",
+        children: [(0, JE.jsx)(BE, {
+          title: UE("creatorPurchase:title", {
+            item: bE
+          }),
+          aside: !uE.isTest && (0, JE.jsx)(cE.f, {
+            amount: qE,
+            className: "CreatorPurchaseBalance"
+          })
+        }), (0, JE.jsx)(gE, {
+          prompt: uE,
+          price: hE && (0, JE.jsx)(cE.f, {
+            amount: uE.price,
+            className: "CreatorPurchasePrice"
+          })
+        }), uE.isTest && (0, JE.jsx)(fE, {
+          kind: "product"
+        }), TE && (0, JE.jsx)(xE, {
+          messageKey: "creatorPurchase:balanceFailed",
+          onRetry: () => {
+            LE.read()
+          }
+        }), "choose" === ME.kind && PE > 0 && (0, JE.jsx)(wE, {
+          shortBy: PE,
+          source: `creatorProduct:${uE.sku}`,
+          onPaid: AE,
+          onLogIn: pE,
+          onOpenStore: lE
+        }), HE && (0, JE.jsx)(yE, {
+          disabled: oE,
+          loading: oE,
+          analyticsClick: {
+            id: "creator_purchase.confirm",
+            value: uE.sku
+          },
+          onBuy: eE,
+          children: (0, JE.jsxs)("span", {
+            className: "PremiumCurrencyPurchaseBuy",
+            children: [UE("general:buy"), (0, JE.jsx)("span", {
+              children: "\xb7"
+            }), (0, JE.jsx)(cE.f, {
+              amount: uE.price
+            })]
+          })
+        }, oE ? "awaitingBalance" : "ready"), ("awaiting" === ME.kind || "buying" === ME.kind) && (0, JE.jsx)(WE, {
+          hint: "awaiting" === ME.kind ? UE("creatorPurchase:awaitingGems") : UE("creatorPurchase:buying", {
+            item: bE
+          }),
+          label: UE("general:buy")
+        }), "ended" === ME.kind && (0, JE.jsx)(FE, {
+          ending: ME.ending,
+          item: bE
+        })]
+      })
+    }
+    var aE = XE(2739),
+      tE = XE(9945),
+      Em = XE(4642),
+      mm = XE(5663),
+      Xm = XE(9980),
+      um = XE(3162),
+      Om = XE(9950),
+      pm = XE(9956),
+      lm = XE(9958),
+      Um = XE(5295);
+
+    function Dm(EE) {
+      let {
+        item: mE,
+        coresNeeded: XE,
+        sku: uE,
+        upgrading: OE,
+        onPaid: pE,
+        onLogIn: lE
+      } = EE;
+      const {
+        t: UE
+      } = (0, CE.F)(), {
+        plans: DE,
+        loadFailed: qE,
+        retry: IE,
+        purchaseUnderWay: cE,
+        notice: LE,
+        subscribePlan: ME,
+        changePlan: eE
+      } = (0, pm.e)(lE);
+      if (qE) return (0, JE.jsx)(xE, {
+        messageKey: "memberCores:plansLoadFailed",
+        onRetry: IE
+      });
+      if (null === DE) return (0, JE.jsx)(NE, {});
+      const AE = null === OE ? (0, Om.p)(DE, XE) : (0, Om.p)((0, Om.h)(DE, OE.from.levels), OE.cores);
+      if (null === AE) return null;
+      const PE = (0, hE.g)(AE.pkg),
+        oE = 1 === XE ? "creatorPurchase:planNeeds_one" : "creatorPurchase:planNeeds_other";
+      return (0, JE.jsxs)(JE.Fragment, {
+        children: [null === OE && (0, JE.jsx)("div", {
+          className: "CreatorPurchaseHint",
+          children: UE(AE.cores === XE ? oE : "creatorPurchase:planNeedsBigger", {
+            item: mE,
+            count: XE,
+            cores: AE.cores,
+            price: PE
+          })
+        }), null !== OE && (0, JE.jsx)("div", {
+          className: "CreatorPurchaseHint",
+          children: UE("creatorPurchase:planUpgrade", {
+            cores: AE.cores,
+            price: PE
+          })
+        }), (0, JE.jsx)("div", {
+          className: "CreatorPurchaseHint",
+          children: UE(1 === XE ? "creatorPurchase:planCoresStay_one" : "creatorPurchase:planCoresStay_other", {
+            item: mE
+          })
+        }), (0, JE.jsx)(jE.e, {
+          notice: LE,
+          className: "CreatorPurchaseNotice"
+        }), (0, JE.jsx)(yE, {
+          loading: cE,
+          analyticsClick: {
+            id: "creator_purchase.upgrade_cores",
+            value: `${uE}:${AE.cores}`
+          },
+          onBuy: () => {
+            !async function() {
+              const EE = `creatorMembership:${uE}`,
+                mE = await (null === OE ? ME(AE, EE) : eE(OE.from, AE, EE));
+              "completed" === (null === mE || void 0 === mE ? void 0 : mE.kind) && pE()
+            }()
+          },
+          children: (0, JE.jsx)("span", {
+            className: "CreatorPurchaseSubscribe",
+            children: (0, JE.jsx)(Um.b, {
+              label: UE(null === OE ? "payments:subscribe" : "payments:upgrade", {
+                price: PE
+              }),
+              price: PE
+            })
+          })
+        })]
+      })
+    }
+
+    function qm(EE) {
+      let {
+        cores: mE,
+        ...XE
+      } = EE;
+      const uE = (0, lm.f)(Om.m, !0),
+        OE = (0, pm.m)(uE);
+      return uE.loading ? (0, JE.jsx)(NE, {}) : uE.loadFailed && !uE.loaded ? (0, JE.jsx)(xE, {
+        messageKey: "creatorPurchase:planLoadFailed",
+        onRetry: uE.reload
+      }) : null === OE ? null : (0, JE.jsx)(Dm, {
+        ...XE,
+        upgrading: {
+          from: OE,
+          cores: mE
+        }
+      })
+    }
+    const Cm = {
+      more: {
+        one: "creatorPurchase:shortByCores_one",
+        other: "creatorPurchase:shortByCores_other"
+      },
+      free: {
+        one: "creatorPurchase:shortByFreeCores_one",
+        other: "creatorPurchase:shortByFreeCores_other"
+      },
+      freeHint: {
+        one: "creatorPurchase:freeCoresHint_one",
+        other: "creatorPurchase:freeCoresHint_other"
+      }
+    };
+
+    function Im(EE) {
+      let {
+        shortfall: mE,
+        price: XE,
+        item: uE,
+        sku: OE,
+        onOpenMemberCores: pE,
+        onPaid: lE,
+        onLogIn: UE
+      } = EE;
+      const {
+        t: DE,
+        selectedLanguage: qE
+      } = (0, CE.F)();
+      if (function(EE) {
+          return "ownTooFew" === (null === EE || void 0 === EE ? void 0 : EE.kind) && 0 === EE.owned && 0 === EE.delegated
+        }(mE)) return (0, JE.jsx)(Dm, {
+        item: uE,
+        coresNeeded: XE,
+        sku: OE,
+        upgrading: null,
+        onPaid: lE,
+        onLogIn: UE
+      });
+      const IE = 1 === mE.shortBy ? "one" : "other",
+        cE = Cm["ownTooFew" === mE.kind ? "more" : "free"][IE];
+      return (0, JE.jsxs)(JE.Fragment, {
+        children: [(0, JE.jsx)("div", {
+          className: "CreatorPurchaseShort SmallTextBold",
+          children: DE(cE, {
+            count: mE.shortBy
+          })
+        }), "ownTooFew" === mE.kind && (0, JE.jsx)(qm, {
+          cores: mE.upgradeTo,
+          item: uE,
+          coresNeeded: XE,
+          sku: OE,
+          onPaid: lE,
+          onLogIn: UE
+        }), "locked" === mE.kind && (0, JE.jsx)("div", {
+          className: "CreatorPurchaseHint",
+          children: DE("creatorPurchase:coresLockedUntil", {
+            date: (0, Xm.d)(qE.code, "creatorPurchase:coresLockedUntil", mE.until)
+          })
+        }), "freeable" === mE.kind && (0, JE.jsxs)(JE.Fragment, {
+          children: [(0, JE.jsx)("div", {
+            className: "CreatorPurchaseHint",
+            children: DE(Cm.freeHint[IE])
+          }), (0, JE.jsx)(AE.V, {
+            className: "CreatorPurchaseMemberCores",
+            href: um.f,
+            showPress: !0,
+            analyticsClick: {
+              id: "creator_purchase.open_membercores",
+              value: OE
+            },
+            onClick: pE,
+            children: DE("memberCores:title")
+          })]
+        })]
+      })
+    }
+    const cm = {
+        alreadyMember: {
+          messageKey: "creatorPurchase:alreadyMember",
+          tone: "info"
+        },
+        priceChanged: {
+          messageKey: "creatorPurchase:membershipPriceChanged",
+          tone: "failed"
+        },
+        unavailable: {
+          messageKey: "creatorPurchase:membershipUnavailable",
+          tone: "failed"
+        },
+        failed: {
+          messageKey: "creatorPurchase:joinFailed",
+          tone: "failed"
+        }
+      },
+      Lm = {
+        messageKey: "creatorPurchase:coresOnTheWay",
+        tone: "info"
+      },
+      Mm = {
+        messageKey: "creatorPurchase:membershipNotLaunched",
+        tone: "info"
+      };
+
+    function em() {
+      return tE.e.refetchWhileShown()
+    }
+
+    function Am(EE) {
+      let {
+        price: mE,
+        item: XE
+      } = EE;
+      const {
+        t: uE,
+        selectedLanguage: OE
+      } = (0, CE.F)(), pE = (0, mm.b)(6e4), lE = 1 === mE ? "creatorPurchase:coresStay_one" : "creatorPurchase:coresStay_other";
+      return (0, JE.jsx)("div", {
+        className: "CreatorPurchaseHint",
+        children: uE(lE, {
+          count: mE,
+          item: XE,
+          date: (0, Xm.d)(OE.code, lE, pE + aE.c)
+        })
+      })
+    }
+
+    function Pm(EE) {
+      return EE.prompt.isTest || aE.e ? (0, JE.jsx)(Jm, {
+        ...EE
+      }) : (0, JE.jsx)(om, {
+        prompt: EE.prompt
+      })
+    }
+
+    function om(EE) {
+      let {
+        prompt: mE
+      } = EE;
+      const {
+        t: XE
+      } = (0, CE.F)();
+      return (0, JE.jsxs)("div", {
+        className: "PremiumCurrencyPurchase CreatorPurchase",
+        children: [(0, JE.jsx)(BE, {
+          title: XE("creatorPurchase:titleJoin", {
+            item: mE.name
+          }),
+          aside: null
+        }), (0, JE.jsx)(gE, {
+          prompt: mE,
+          price: !1
+        }), (0, JE.jsx)(FE, {
+          ending: Mm,
+          item: mE.name
+        })]
+      })
+    }
+
+    function Jm(EE) {
+      var mE;
+      let {
+        prompt: XE,
+        buy: uE,
+        onOpenMemberCores: OE,
+        onLogIn: pE
+      } = EE;
+      const {
+        t: lE
+      } = (0, CE.F)(), UE = (0, Em.h)(tE.e, !1), {
+        reading: DE,
+        read: qE
+      } = YE(tE.e, {
+        skip: XE.isTest,
+        watch: em
+      }), IE = (0, LE.useCallback)((() => {
+        qE()
+      }), [qE]), {
+        step: ME,
+        purchase: eE,
+        onPaid: AE
+      } = VE({
+        prompt: XE,
+        buy: uE,
+        store: tE.e,
+        data: UE.data,
+        spendable: EE => EE.freeCores,
+        shortOutcome: "notEnoughCores",
+        endings: cm,
+        gaveUp: Lm,
+        onShort: IE
+      }), PE = DE || UE.failed ? null : UE.data, oE = null === PE && !XE.isTest, TE = XE.isTest || null === PE ? null : function(EE, mE, XE) {
+        const uE = mE - EE.freeCores;
+        if (uE <= 0) return null;
+        if (EE.ownedCores < mE) {
+          const XE = EE.active.reduce(((EE, mE) => EE + mE.cores), 0);
+          return {
+            shortBy: uE,
+            kind: "ownTooFew",
+            owned: EE.ownedCores,
+            delegated: XE,
+            upgradeTo: mE + XE
+          }
+        }
+        let OE = mE - EE.ownedCores,
+          pE = 0;
+        const lE = [];
+        for (const DE of EE.active) OE += DE.cores, DE.unlocked || DE.lockedUntil <= XE ? pE += DE.cores : lE.push(DE);
+        if (pE >= OE) return {
+          shortBy: uE,
+          kind: "freeable"
+        };
+        lE.sort(((EE, mE) => EE.lockedUntil - mE.lockedUntil));
+        let UE = XE;
+        for (const DE of lE)
+          if (UE = DE.lockedUntil, pE += DE.cores, pE >= OE) break;
+        return {
+          shortBy: uE,
+          kind: "locked",
+          until: UE
+        }
+      }(PE, XE.price, Date.now()), bE = "choose" === ME.kind && oE && UE.failed && !DE, HE = XE.name, hE = !XE.isTest && (DE || !UE.failed) && "ended" !== ME.kind, jE = "choose" === ME.kind && null === TE && !bE, zE = ("choose" === ME.kind || "awaiting" === ME.kind) && !jE;
+      return (0, JE.jsxs)("div", {
+        className: "PremiumCurrencyPurchase CreatorPurchase",
+        children: [(0, JE.jsx)(BE, {
+          title: lE("creatorPurchase:titleJoin", {
+            item: HE
+          }),
+          aside: hE && (0, JE.jsx)(cE.b, {
+            amount: null !== (mE = null === PE || void 0 === PE ? void 0 : PE.freeCores) && void 0 !== mE ? mE : null,
+            className: "CreatorPurchaseBalance CreatorPurchaseCores",
+            children: (0, JE.jsx)("span", {
+              children: lE("creatorPurchase:free")
+            })
+          })
+        }), (0, JE.jsx)(gE, {
+          prompt: XE,
+          price: zE && (0, JE.jsx)(cE.b, {
+            amount: XE.price,
+            className: "CreatorPurchasePrice"
+          })
+        }), XE.isTest && (0, JE.jsx)(fE, {
+          kind: "membership"
+        }), bE && (0, JE.jsx)(xE, {
+          messageKey: "creatorPurchase:coresFailed",
+          onRetry: () => {
+            qE()
+          }
+        }), "choose" === ME.kind && null !== TE && (0, JE.jsx)(Im, {
+          shortfall: TE,
+          price: XE.price,
+          item: HE,
+          sku: XE.sku,
+          onOpenMemberCores: OE,
+          onPaid: AE,
+          onLogIn: pE
+        }), jE && (0, JE.jsxs)(JE.Fragment, {
+          children: [!XE.isTest && (0, JE.jsx)(Am, {
+            price: XE.price,
+            item: HE
+          }), (0, JE.jsx)(yE, {
+            disabled: oE,
+            loading: oE,
+            analyticsClick: {
+              id: "creator_purchase.confirm",
+              value: XE.sku
+            },
+            onBuy: eE,
+            children: (0, JE.jsxs)("span", {
+              className: "PremiumCurrencyPurchaseBuy",
+              children: [lE("creatorPurchase:join"), (0, JE.jsx)("span", {
+                children: "\xb7"
+              }), (0, JE.jsx)(cE.b, {
+                amount: XE.price
+              })]
+            })
+          }, oE ? "awaitingCores" : "ready")]
+        }), ("awaiting" === ME.kind || "buying" === ME.kind) && (0, JE.jsx)(WE, {
+          hint: "awaiting" === ME.kind ? lE("creatorPurchase:awaitingCores") : lE("creatorPurchase:joining", {
+            item: HE
+          }),
+          label: lE("creatorPurchase:join")
+        }), "ended" === ME.kind && (0, JE.jsx)(FE, {
+          ending: ME.ending,
+          item: HE
+        })]
+      })
+    }
+    const Tm = 600,
+      ym = [{
+        angle: 0,
+        reach: 1.1,
+        delayMs: 0,
+        colour: 0,
+        size: 1.2,
+        spin: 540
+      }, {
+        angle: 180,
+        reach: 1.1,
+        delayMs: 0,
+        colour: 1,
+        size: 1.2,
+        spin: -540
+      }, {
+        angle: -15,
+        reach: .8,
+        delayMs: 30,
+        colour: 2,
+        size: .8,
+        spin: -360
+      }, {
+        angle: -165,
+        reach: .8,
+        delayMs: 30,
+        colour: 3,
+        size: .8,
+        spin: 360
+      }, {
+        angle: 15,
+        reach: .95,
+        delayMs: 60,
+        colour: 4,
+        size: 1,
+        spin: 450
+      }, {
+        angle: 165,
+        reach: .95,
+        delayMs: 60,
+        colour: 0,
+        size: 1,
+        spin: -450
+      }, {
+        angle: -30,
+        reach: 1,
+        delayMs: 20,
+        colour: 1,
+        size: 1.4,
+        spin: 300
+      }, {
+        angle: -150,
+        reach: 1,
+        delayMs: 20,
+        colour: 4,
+        size: 1.4,
+        spin: -300
+      }, {
+        angle: 30,
+        reach: .75,
+        delayMs: 100,
+        colour: 3,
+        size: .7,
+        spin: -540
+      }, {
+        angle: 150,
+        reach: .75,
+        delayMs: 100,
+        colour: 2,
+        size: .7,
+        spin: 540
+      }, {
+        angle: -60,
+        reach: .6,
+        delayMs: 50,
+        colour: 0,
+        size: .9,
+        spin: 420
+      }, {
+        angle: -120,
+        reach: .6,
+        delayMs: 50,
+        colour: 1,
+        size: .9,
+        spin: -420
+      }, {
+        angle: 55,
+        reach: .6,
+        delayMs: 40,
+        colour: 2,
+        size: 1.1,
+        spin: 360
+      }, {
+        angle: 125,
+        reach: .6,
+        delayMs: 40,
+        colour: 4,
+        size: 1.1,
+        spin: -360
+      }, {
+        angle: -90,
+        reach: .5,
+        delayMs: 120,
+        colour: 3,
+        size: 1,
+        spin: 600
+      }, {
+        angle: 90,
+        reach: .5,
+        delayMs: 120,
+        colour: 0,
+        size: .8,
+        spin: -600
+      }];
+
+    function bm(EE) {
+      let {
+        prompt: mE,
+        gate: XE,
+        close: uE
+      } = EE;
+      const {
+        t: OE
+      } = (0, CE.F)(), {
+        wrapperProps: pE
+      } = oE(XE);
+      return (0, JE.jsxs)("div", {
+        className: "CreatorPurchaseSuccess",
+        style: {
+          "--okDelay": `${Tm}ms`
+        },
+        children: [(0, JE.jsx)(BE, {
+          title: OE("creatorPurchase:got", {
+            item: mE.name
+          }),
+          aside: mE.isTest && (0, JE.jsx)("span", {
+            className: "CreatorPurchaseTestBadge",
+            children: OE("creatorPurchase:testBadge")
+          })
+        }), (0, JE.jsxs)("div", {
+          className: "CreatorPurchaseSuccessBody",
+          children: [(0, JE.jsxs)("div", {
+            className: "CreatorPurchaseSuccessStage",
+            children: [(0, JE.jsx)("div", {
+              className: "CreatorPurchaseSuccessRays"
+            }), (0, JE.jsx)("div", {
+              className: "CreatorPurchaseSuccessConfetti",
+              "aria-hidden": !0,
+              children: ym.map(((EE, mE) => {
+                let {
+                  angle: XE,
+                  reach: uE,
+                  delayMs: OE,
+                  colour: pE,
+                  size: lE,
+                  spin: UE
+                } = EE;
+                const DE = XE * Math.PI / 180;
+                return (0, JE.jsx)("i", {
+                  className: `CreatorPurchaseSuccessPiece Colour${pE}`,
+                  style: {
+                    "--x": Math.cos(DE) * uE,
+                    "--y": Math.sin(DE) * uE,
+                    "--angle": `${XE}deg`,
+                    "--delay": `${OE}ms`,
+                    "--size": lE,
+                    "--spin": `${UE}deg`
+                  }
+                }, mE)
+              }))
+            }), (0, JE.jsx)(KE, {
+              icon: mE.icon,
+              className: "CreatorPurchaseSuccessIcon"
+            })]
+          }), (0, JE.jsxs)("div", {
+            className: "CreatorPurchaseSuccessText",
+            children: ["" !== mE.description && (0, JE.jsx)("div", {
+              className: "CreatorPurchaseSuccessDescription",
+              children: mE.description
+            }), (0, JE.jsx)("div", {
+              className: "CreatorPurchaseSuccessOk",
+              ...pE,
+              children: (0, JE.jsx)(AE.o, {
+                padDefaultFocus: !0,
+                onClick: () => {
+                  XE.takeClick() && uE()
+                },
+                children: OE("creatorPurchase:ok")
+              })
+            })]
+          })]
+        })]
+      })
+    }
+
+    function Hm(EE) {
+      const {
+        prompt: mE
+      } = EE;
+      let XE = !1,
+        uE = !1,
+        OE = () => {},
+        CE = null;
+      const IE = () => {
+          CE ??= function(EE) {
+            const mE = new PE(Tm, (() => performance.now())),
+              XE = pE.NotificationProvider.showCustomPopup({
+                body: XE => (0, JE.jsx)(bm, {
+                  prompt: EE,
+                  gate: mE,
+                  close: XE
+                }),
+                middleScreenPopupContainerClassName: "CreatorPurchaseSuccessScreen",
+                middleScreenPopupClassName: "CreatorPurchaseSuccessPopup",
+                disableExitButton: !0,
+                dismiss: () => {
+                  mE.isReady() && XE.tearDownNotification()
+                },
+                unlockPointerKey: "CreatorPurchaseSuccess"
+              });
+            return XE.tearDownNotification
+          }(mE)
+        },
+        cE = () => {
+          uE || OE()
+        };
+
+      function LE(EE) {
+        return async mE => {
+          uE = !0;
+          try {
+            const uE = await EE(mE);
+            return "purchased" === uE && (XE = !0, IE(), OE()), uE
+          } finally {
+            uE = !1
+          }
+        }
+      }
+      const ME = pE.NotificationProvider.showCustomPopup({
+        body: mE => {
+          OE = mE;
+          const XE = () => {
+            mE(), (0, UE.b)()
+          };
+          return "membership" === EE.kind ? (0, JE.jsx)(Pm, {
+            prompt: EE.prompt,
+            buy: LE(EE.buy),
+            onOpenMemberCores: () => {
+              mE(), (0, qE.b)(EE.prompt)
+            },
+            onLogIn: XE
+          }) : (0, JE.jsx)(dE, {
+            prompt: EE.prompt,
+            buy: LE(EE.buy),
+            onLogIn: XE,
+            onOpenStore: () => {
+              mE(), (0, DE.i)({
+                mode: "self",
+                source: "creatorPurchase"
+              })
+            }
+          })
+        },
+        middleScreenPopupClassName: "PremiumCurrencyPurchasePopup",
+        dismiss: cE,
+        onExitButton: cE,
+        unlockPointerKey: "CreatorPurchase"
+      });
+      return {
+        result: ME.getResult().then((() => (XE || (0, lE.reportAnalyticsClick)({
+          id: "creator_purchase.decline",
+          value: mE.sku
+        }), XE ? "purchased" : "declined"))),
+        showSuccess: IE,
+        close: () => {
+          var EE;
+          ME.tearDownNotification(), null === (EE = CE) || void 0 === EE || EE()
+        }
+      }
+    }
+    const hm = 24e4;
+    let jm = null;
+
+    function zm(EE, mE) {
+      const XE = EE.waitingBuy;
+      EE.waitingBuy = null, null === XE || void 0 === XE || XE.settle(mE)
+    }
+
+    function Qm(EE, mE) {
+      uE.gameBridge.send("answerCreatorPurchase", {
+        mC: EE,
+        accepted: !0,
+        XC: mE
+      })
+    }
+
+    function Sm(EE) {
+      uE.gameBridge.send("answerCreatorPurchase", {
+        mC: EE,
+        accepted: !1,
+        XC: 0
+      })
+    }
+
+    function im(EE) {
+      return "notEnoughCores" === EE || "alreadyMember" === EE ? (console.warn(`Creator purchase: a product prompt got the membership state ${EE}`), "failed") : EE
+    }
+
+    function sm(EE) {
+      return "notEnough" === EE ? (console.warn("Creator purchase: a membership prompt got the product state notEnough"), "failed") : EE
+    }
+
+    function Rm(EE, mE) {
+      const XE = {
+          sku: EE.cpSku,
+          name: EE.cpName,
+          description: EE.cpDescription,
+          icon: EE.cpIcon,
+          price: EE.cpPrice,
+          gameName: EE.cpGameName,
+          isTest: EE.cpIsTest
+        },
+        uE = EE => XE => function(EE, mE, XE) {
+          return new Promise((uE => {
+            const OE = setTimeout((() => {
+              console.warn(`Creator purchase: no answer to Buy on prompt ${EE.mC}`), zm(EE, "failed")
+            }), hm);
+            EE.waitingBuy = {
+              XC: mE,
+              settle: EE => {
+                clearTimeout(OE), uE(XE(EE))
+              }
+            }, Qm(EE.mC, mE)
+          }))
+        }(mE, XE, EE);
+      return "product" === EE.cpProductKind ? {
+        kind: "product",
+        prompt: XE,
+        buy: uE(im)
+      } : {
+        kind: "membership",
+        prompt: XE,
+        buy: uE(sm)
+      }
+    }
+
+    function Bm(EE) {
+      const mE = EE;
+      "prompt" === mE.cpMsg ? function(EE) {
+        var mE;
+        if ((null === (mE = jm) || void 0 === mE ? void 0 : mE.mC) === EE.cpPromptId) return void(jm.declined ? Sm(jm.mC) : null !== jm.waitingBuy && Qm(jm.mC, jm.waitingBuy.XC));
+        const XE = {
+            mC: EE.cpPromptId,
+            close: () => {},
+            showSuccess: () => {},
+            ended: !1,
+            declined: !1,
+            waitingBuy: null
+          },
+          uE = Hm(Rm(EE, XE));
+        XE.close = uE.close, XE.showSuccess = uE.showSuccess, jm = XE, (0, OE.e)((() => {
+          XE.ended = !0, uE.close(), zm(XE, "failed"), jm === XE && (jm = null)
+        })), uE.result.then((EE => {
+          "declined" !== EE || XE.ended || (XE.declined = !0, Sm(XE.mC))
+        }))
+      }(mE) : "state" === mE.cpMsg ? function(EE) {
+        const {
+          cpPromptId: mE,
+          cpState: XE
+        } = EE, uE = jm, OE = "notEnough" === XE || "notEnoughCores" === XE;
+        (null === uE || void 0 === uE ? void 0 : uE.mC) !== mE || uE.ended || OE && null === uE.waitingBuy || (OE || (uE.ended = !0), "closed" === XE || null === uE.waitingBuy ? uE.close() : "purchased" === XE && uE.showSuccess(), zm(uE, "closed" === XE ? "failed" : XE))
+      }(mE) : console.warn("Creator purchase: unknown game message", EE)
+    }
+  },
+  9980: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => OE
+    });
+    var uE = XE(1530);
+
+    function OE(EE, mE, XE) {
+      return (0, uE.e)(EE, mE, function(EE) {
+        return 6e4 * Math.ceil(EE / 6e4)
+      }(XE), {
+        month: "short",
+        day: "numeric"
+      })
+    }
+  },
+  9945: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => CE,
+      i: () => cE,
+      j: () => IE
+    });
+    var uE = XE(86),
+      OE = XE(4642),
+      pE = XE(2032),
+      lE = XE(2210),
+      UE = XE(1441),
+      DE = XE(1448);
+    class qE extends OE.e {
+      constructor() {
+        super("MemberCore delegations", ((EE, mE) => pE.b.makeSocialApiRequest("/social/membercores/mine", EE, {}, {
+          retries: mE ? 0 : 1,
+          minTimeout: 3e3
         })))
       }
-    },
-    9574: (ee, Pe, Ne) => {
-      Ne.d(Pe, {
-        c: () => qe,
-        d: () => Me,
-        f: () => ye,
-        g: () => Ye,
-        h: () => te
-      });
-      const Me = /\b(?:on[A-Z]\w*|tick)\b/g,
-        qe = /tick|loop|update/i;
-
-      function ye(ee) {
-        return ee.split(" > ")[0].trim()
+      refetchWhileShown() {
+        return this.watchAccount(), this.refreshOnPush(lE.e, "memberships")
       }
-
-      function Ye(ee) {
-        return ee.replace(/\s*\(\+\d+ more\)\s*$/, "").split(";").map((ee => ee.split(">").map((ee => ee.trim()))))
-      }
-
-      function te(ee) {
-        var Pe;
-        const Ne = ee.trim(),
-          Me = null === (Pe = /^\((.*)\)$/.exec(Ne)) || void 0 === Pe ? void 0 : Pe[1];
-        if (void 0 === Me) return Ne;
-        let qe = 0;
-        for (const ye of Me)
-          if (qe += "(" === ye ? 1 : ")" === ye ? -1 : 0, qe < 0) return Ne;
-        return Me.trim()
-      }
-    },
-    9570: (ee, Pe, Ne) => {
-      Ne.d(Pe, {
-        c: () => Ke,
-        e: () => ze
-      });
-      var Me = Ne(9540),
-        qe = Ne(7932);
-      const ye = /(?:_MS|_MILLIS|_SECS?|_SECONDS|_TIME|_DURATION|_TICKS|[a-z](?:Ms|Millis|Secs?|Seconds|Time|Duration|Ticks))$/,
-        Ye = /(<=|>=|<|>)\s*$/,
-        te = /^\s*(<=|>=|<|>)(?![<>=])/,
-        le = /^\s*(?:$|[)\]};,?:]|&&|\|\||[=!]==?)/,
-        se = /(?:^|[([{};,?:]|&&|\|\||(?:^|[^<>=!])=|[=!]==?|\breturn)\s*$/,
-        Qe = 50,
-        xe = /^(?:now|Date\.now\(\)|\w*(?:[Tt]ime|[Tt]ick)\w*)\s*-\s*[\w$.[\]]+$/;
-
-      function Re(ee) {
-        return ye.test(ee.split(".").pop())
-      }
-
-      function Le(ee, Pe, Ne) {
-        let Me = 0,
-          qe = Pe;
-        for (; qe >= 0 && qe < ee.length; qe += Ne) {
-          const Pe = ee[qe],
-            ye = 1 === Ne ? ")]}" : "([{";
-          if ((1 === Ne ? "([{" : ")]}").includes(Pe)) Me++;
-          else if (ye.includes(Pe)) {
-            if (0 === Me) break;
-            Me--
-          } else if (0 === Me) {
-            const Me = 1 === Ne ? ee.slice(qe, qe + 2) : ee.slice(qe - 1, qe + 1),
-              ye = ">" === Pe && "=" === ee[qe - 1];
-            if ("&&" === Me || "||" === Me || "?:,;".includes(Pe) || "=" === Pe && "<=" !== Me && ">=" !== Me || ye) break;
-            if ("!" === Pe && -1 === Ne && "=" !== ee[qe + 1]) return null
-          }
-        }
-        const ye = (1 === Ne ? ee.slice(Pe, qe) : ee.slice(qe + 1, Pe + 1)).trim();
-        return "" === ye || ye.includes("\u2026") || 0 !== Me ? null : ye
-      }
-      const me = {
-          bigger: "bigger = lasts longer",
-          smaller: "smaller = ends sooner"
-        },
-        he = {
-          bigger: "bigger = waits longer",
-          smaller: "smaller = waits less"
-        },
-        ue = {
-          bigger: "bigger = happens more often",
-          smaller: "smaller = happens less often"
-        },
-        He = /^Math\.random\(\)(?:\s*\*\s*[\w$.]+)?$/;
-
-      function Xe(ee) {
-        return ee.split(".").pop().replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/)
-      }
-
-      function de(ee) {
-        const Pe = Xe(ee);
-        return /^(?:cost|price)$/.test(Pe.at(-1)) ? {
-          bigger: "bigger = costs more",
-          smaller: "smaller = costs less"
-        } : /^(?:need|needed|required)$/.test(Pe[0]) || /^(?:needed|required)$/.test(Pe.at(-1)) ? {
-          bigger: "bigger = players need more",
-          smaller: "smaller = players need less"
-        } : null
-      }
-      const Ve = /^[^;{}()]*\)\s*\{?\s*(?:continue\b|return(?=[ \t]*(?:[;}\n]|$)))/;
-      const Fe = /^(?:[\w$.]*\[1\]|(?:[\w$]+\.)*y)$/,
-        Se = /^(void|height|kill|death|dead|fall|floor|min|max|limit|lava|reset|respawn)$/;
-
-      function Ze(ee, Pe, Ne) {
-        let Me = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-          ye = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-          Ye = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        if (Pe.length > Qe) return null;
-        if (Me) return {
-          hint: `a bigger ${ee} makes \`${Pe}\` true later, so it lasts longer`,
-          ...me
-        };
-        const te = `a bigger ${ee} makes \`${Pe}\` true ${Ne?"more":"less"} often`,
-          le = function(ee, Pe, Ne, Me) {
-            var qe, ye;
-            if (null === Pe || ! function(ee) {
-                const Pe = Xe(ee);
-                return Pe.includes("void") || Pe.includes("height") || "y" === Pe.at(-1) && Pe.some((ee => Se.test(ee)))
-              }(ee) || !Fe.test(Pe)) return null;
-            const [Ye, te] = Me ? ["sooner", "later"] : ["later", "sooner"], le = null !== Ne && /^-?\d+(?:\.\d+)?$/.test(Ne.trim()) ? Number(Ne) : null, se = null !== (qe = null === Ne || void 0 === Ne || null === (ye = Ne.trim().split(".")[1]) || void 0 === ye ? void 0 : ye.length) && void 0 !== qe ? qe : 0, Qe = ee => Number(((null !== le && void 0 !== le ? le : 0) + ee).toFixed(se)), xe = null === le ? "" : ` (${Qe(3)} ${Ye} than ${le}, ${Qe(-3)} ${te})`;
-            return {
-              bigger: `higher = players are caught ${Ye}`,
-              smaller: `lower = players are caught ${te}`,
-              example: xe
-            }
-          }(ee, qe, ye, Ne !== Ye);
-        var se;
-        return null === le ? Ne && null !== qe && He.test(qe) ? {
-          hint: te,
-          ...ue
-        } : {
-          hint: te,
-          ...null !== (se = de(ee)) && void 0 !== se ? se : {
-            bigger: null,
-            smaller: null
-          }
-        } : {
-          hint: `${te}: ${le.bigger}${le.example}`,
-          bigger: le.bigger,
-          smaller: le.smaller
-        }
-      }
-
-      function je(ee, Pe) {
-        const Ne = (0, Me.f)(ee);
-        if (function(ee, Pe) {
-            const Ne = new RegExp(`^\\s*${(0,Me.f)(ee)}\\s*(?:\\*\\s*\\d+\\s*)?$`);
-            return [...Pe.matchAll(/\bsetTimeout\s*\(/g)].some((ee => {
-              const Me = function(ee, Pe) {
-                let Ne = 0,
-                  Me = null,
-                  qe = -1;
-                for (let ye = Pe; ye < ee.length; ye++) {
-                  const Pe = ee[ye];
-                  if (null !== Me) "\\" === Pe ? ye++ : Pe === Me && (Me = null);
-                  else if ('"' === Pe || "'" === Pe || "`" === Pe) Me = Pe;
-                  else if ("([{".includes(Pe)) Ne++;
-                  else if (")]}".includes(Pe)) {
-                    if (0 === Ne) return -1 === qe ? null : ee.slice(qe + 1, ye);
-                    Ne--
-                  } else "," === Pe && 0 === Ne && (qe = ye)
-                }
-                return null
-              }(Pe, ee.index + ee[0].length);
-              return null !== Me && Ne.test(Me)
-            }))
-          }(ee, Pe)) return {
-          hint: `a bigger ${ee} makes the wait before it runs longer`,
-          ...he
-        };
-        const qe = new RegExp(`\\b(?:now|Date\\.now\\(\\)|\\w*(?:[Tt]ime|[Tt]ick)\\w*)\\s*\\+\\s*\\(?(?:[^+-]*[^+\\-\\w$.])?${Ne}(?![\\w$])(?!\\s*[/-])`);
-        return Re(ee) && qe.test(Pe) ? {
-          hint: `a bigger ${ee} makes it last longer`,
-          ...me
-        } : null
-      }
-
-      function Ke(ee, Pe) {
-        var Ne;
-        return null !== (Ne = function(ee, Pe, Ne) {
-          const ye = `${(0,Me.f)(ee)}(?![\\w$])`,
-            Qe = ee => (0, qe.h)(ee, new RegExp(ye), qe.n).length > 0;
-          for (const Me of (0, qe.h)(Pe, new RegExp(ye, "g"), qe.n)) {
-            const ye = Pe.slice(0, Me.index),
-              me = Pe.slice(Me.index + ee.length),
-              he = (0, qe.h)(ye, Ye, (0, qe.m)("<>=!"))[0];
-            if (void 0 !== he && le.test(me)) {
-              const Me = he[1],
-                qe = Le(Pe, ye.length - he[0].length - 1, -1);
-              if (null !== qe && !Qe(qe)) {
-                const Pe = Me.startsWith(">") && Re(ee) && xe.test(qe);
-                return Ze(ee, `${qe} ${Me} ${ee}`, Me.startsWith("<"), Pe, qe, Ne, Ve.test(me))
-              }
-            }
-            const ue = te.exec(me);
-            if (null !== ue && se.test(ye)) {
-              const qe = ue[1],
-                ye = Le(Pe, Me.index + ee.length + ue[0].length, 1);
-              if (null !== ye && !Qe(ye)) return Ze(ee, `${ee} ${qe} ${ye}`, qe.startsWith(">"), !1, ye, Ne, Ve.test(me))
-            }
-          }
-          return null
-        }(ee, Pe, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) && void 0 !== Ne ? Ne : je(ee, Pe)
-      }
-
-      function ze(ee, Pe) {
-        var Ne, Me;
-        return null !== (Ne = null === (Me = Ke(ee, Pe, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) || void 0 === Me ? void 0 : Me.hint) && void 0 !== Ne ? Ne : null
-      }
-    },
-    9566: (ee, Pe, Ne) => {
-        Ne.d(Pe, {
-          B: () => ce,
-          D: () => ne,
-          F: () => he,
-          G: () => ue,
-          H: () => re,
-          L: () => Xe,
-          c: () => me,
-          e: () => Qe,
-          g: () => ge,
-          h: () => we,
-          l: () => le,
-          p: () => De,
-          t: () => ve,
-          x: () => Se
-        });
-        var Me = Ne(9570),
-          qe = Ne(9572),
-          ye = Ne(9576);
-        const Ye = /[\u00ad\u061c\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]/g,
-          te = /[\u0000-\u001f\u007f-\u009f]/g;
-
-        function le(ee, Pe) {
-          const Ne = ee.replace(Ye, "").replace(te, " ").replace(/\s+/g, " ").trim();
-          return Ne.length > Pe ? `${se(Ne,Pe-1).trimEnd()}\u2026` : Ne
-        }
-
-        function se(ee, Pe) {
-          const Ne = ee.charCodeAt(Pe - 1);
-          return ee.slice(0, Ne >= 55296 && Ne <= 56319 ? Pe - 1 : Pe)
-        }
-
-        function Qe(ee, Pe) {
-          return ee.length <= Pe ? ee : `${se(ee,Math.max(0,Pe-1))}\u2026`
-        }
-        const xe = /\b(updated?s?|upd|patch(es|ed)?|changelog|changes?|version|v\d+(\.\d+)*|\d+\.\d+(\.\d+)?|added|adds|new:|fixed|fix(es)?|bug ?fix(es)?|nerf(ed)?|buff(ed)?|removed|reworked|hotfix)\b/gi,
-          Re = /^\W*(new )?(update|upd|patch|changelog|v\d|\d+\.\d+|added|fixed|removed|hotfix)/i,
-          Le = /\b(play(ers?|ing)?|collect|survive|build|fight|win|escape|explore|parkour|obby|levels?|race|shoot|kill|teams?|rounds?|maps?|quests?|find|reach|beat|jump|defend|craft|mine|farm|trade|battle|pvp|tycoon|simulator|story|adventure|puzzle|horror|friends)\b/gi;
-
-        function me(ee) {
-          var Pe, Ne, Me, qe;
-          const ye = le(ee, 1 / 0);
-          if ("" === ye) return "empty";
-          const Ye = null !== (Pe = null === (Ne = ye.match(xe)) || void 0 === Ne ? void 0 : Ne.length) && void 0 !== Pe ? Pe : 0,
-            te = null !== (Me = null === (qe = ye.match(Le)) || void 0 === qe ? void 0 : qe.length) && void 0 !== Me ? Me : 0;
-          return Ye > 0 && (Re.test(ye) ? Ye >= te : Ye >= 2 && Ye > te) ? "updateNotes" : "description"
-        }
-
-        function he(ee) {
-          return `game-text-${ee}`
-        }
-
-        function ue() {
-          return Array.from({
-            length: 6
-          }, (() => String.fromCharCode(97 + Math.floor(26 * Math.random())))).join("")
-        }
-        const He = /<\s*\/?\s*game-text[^>]*>|game-text-[a-z0-9]*/gi;
-
-        function Xe(ee, Pe) {
-          let Ne = Pe;
-          for (let Me = ""; Ne !== Me;) Me = Ne, Ne = Ne.replace(He, "");
-          return `<${ee}>\n${Ne}\n</${ee}>`
-        }
-        const de = {
-            sources: .08,
-            events: .38,
-            codeOnlyEvents: .08,
-            callbacks: .15,
-            playerText: .17,
-            constants: .1,
-            notes: .04
+      async end(EE) {
+        const mE = {
+            delegationId: EE
           },
-          Ve = .15,
-          Fe = 100,
-          Se = "Messages my game sends";
+          XE = await this.send("/social/membercores/end", mE);
+        return "ended" === XE.outcome && this.refresh(), XE
+      }
+      async endLockNow(EE) {
+        const mE = {
+          delegationId: EE
+        };
+        await this.send("/social/membercores/end-lock-now", mE), this.refresh()
+      }
+      async send(EE, mE) {
+        return await pE.b.makeSocialApiRequest(EE, await DE.userContextManager.getCurrentUserContext(), mE, {
+          retries: 0,
+          minTimeout: 3e3
+        })
+      }
+    }
+    const CE = new qE;
 
-        function Ze(ee) {
-          return ee.map((ee => {
-                let {
-                  text: Pe,
-                  where: Ne,
-                  line: Me
-                } = ee;
-                return void 0 === Me ? `- ${Ne}: ${JSON.stringify(Qe(Pe,Fe))}` : `- ${Ne}, current line ${qe=Me,qe.includes("`")?`\`\` ${qe} \`\``: `\`${qe}\``
-              }
-              `;var qe}))}const je=/[<>*/%+]|-\s*[\w(]|[!=]==?/,Ke=.2;function ze(ee){return ee>=1e3?Math.round(ee/100)/10+"k":String(ee)}function We(ee,Pe){return ee.length>Pe?`
-              $ {
-                se(ee, Pe - 2)
-              }
-              \u2026.
-              `:ee}function ke(ee,Pe,Ne){const Me=[];let qe=0;for(const[ye,Ye]of ee.entries()){const te=ee.length-ye-1,le=te>0?Ne(te).length+1:0;if(qe+Ye.length+1+le>Pe){const qe=ee.length-ye;return 0===Me.length&&Ne(qe).length>Pe?[]:[...Me,Ne(qe)]}Me.push(Ye),qe+=Ye.length+1}return Me}const De=new Map([["tick","every game tick, many times a second"],["onPlayerJoin","when a player joins"],["onPlayerLeave","when a player leaves"],["onPlayerJump","when a player jumps"],["onRespawnRequest","when a player respawns"],["playerCommand","when a player types a /command"],["onPlayerChat","when a player chats"],["onPlayerAttemptChangeBlock","when a player tries to place or break a block"],["onPlayerChangeBlock","when a player places or breaks a block"],["onPlayerDropItem","when a player drops an item"],["onPlayerPickedUpItem","when a player picks up an item"],["onPlayerSelectInventorySlot","when a player picks a hotbar slot"],["onBlockStand","when a player stands on a block"],["onBlockStandStart","when a player steps onto a block"],["onBlockStandStop","when a player steps off a block"],["onPlayerCraft","when a player crafts"],["onPlayerOpenedChest","when a player opens a chest"],["onPlayerAttemptAltAction","when a player tries to right-click"],["onPlayerAltAction","when a player right-clicks"],["onPlayerClick","when a player clicks"],["onWorldChangeBlock","when a block changes"],["onPlayerAttack","when a player attacks"],["onPlayerDamagingOtherPlayer","when a player hits another player"],["onPlayerDamagingMob","when a player hits a mob"],["onMobDamagingPlayer","when a mob hits a player"],["onAttemptKillPlayer","when a player is about to die"],["onPlayerKilledOtherPlayer","when a player kills another player"],["onMobKilledPlayer","when a mob kills a player"],["onPlayerKilledMob","when a player kills a mob"],["onPlayerUsedThrowable","when a player throws something"],["onPlayerFinishChargingItem","when a player finishes eating or charging an item"],["onPlayerFinishQTE","when a player finishes a quick-time event"],["onPlayerToggledShopMenu","when a player opens or closes the shop"],["onPlayerBoughtShopItem","when a player buys from the shop"],["onPlayerPressedButton","when a player presses a custom button"],["onPlayerPlayedEmote","when a player emotes"],["onPlayerEnteredVehicle","when a player gets in a vehicle"],["onTouchscreenActionButton","when a player taps the touchscreen action button"],["onTaskClaimed","when a player claims a task"]]),Je=[{callback:"onPlayerJoin",action:"joining",params:["playerId"]},{callback:"tick",action:"timers",params:[]},{callback:"onRespawnRequest",action:"respawning",params:["playerId"],pattern:/death|die|dead|respawn|void|lava|fall/i},{callback:"onPlayerKilledMob",action:"mob kills",params:["attackingPlayer","killedMob"],pattern:/mob|zombie|monster|boss/i},{callback:"onPlayerKilledOtherPlayer",action:"player kills",params:["attackingPlayer","killedPlayer"],pattern:/pvp|duel|player_?kill|elimination/i},{callback:"onPlayerChat",action:"only chat",params:["playerId","chatMessage"],isOnlyDefined:!0},{callback:"playerCommand",action:"only /commands",params:["playerId","command"],isOnlyDefined:!0}],ve=Object.fromEntries(Je.map((ee=>{let{callback:Pe,params:Ne}=ee;return[Pe,Ne]}))),pe=2;function Ae(ee,Pe){const Ne=[];for(const Me of(null!==Pe&&void 0!==Pe?Pe:[]).slice(0,pe)){if(null===Me)break;Ne.push(Me)}return 0===Ne.length?ee:`
-              $ {
-                ee
-              }($ {
-                Ne.join(", ")
-              })`}function ne(ee,Pe){let Ne=arguments.length>2&&void 0!==arguments[2]&&arguments[2];const Me=new Map(ee.callbacks.map((ee=>{let{name:Pe,params:Ne}=ee;return[Pe,Ne]}))),qe=[...Pe,...Me.keys()].join(" "),ye=Je.filter((ee=>{let{callback:Pe,pattern:ye,isOnlyDefined:Ye}=ee;return(!Ne||"tick"!==Pe)&&(Me.has(Pe)||!0!==Ye&&(void 0===ye||ye.test(qe)))})),Ye=we(ee),te=ye.map((ee=>{let{callback:Pe,action:Ne,params:qe}=ee;const ye=Me.has(Pe),te=Me.get(Pe),le=Ae(Pe,ye?te:qe),se=ye&&0===(null===te||void 0===te?void 0:te.length)&&qe.length>0?`, add its parameter$ {
-                1 === qe.length ? "" : "s"
-              }
-              $ {
-                qe.join(", ")
-              }
-              `:"";return`
-              $ {
-                le
-              }($ {
-                  Ne
-                }
-                $ {
-                  ye || Ye ? "" : ", not in my code yet"
-                }
-                $ {
-                  se
-                })`})),le=Ne?"Never put code in tick: it runs many times a second.":"Code in tick runs many times a second, with no player: prefer an event's callback, or loop over api.getPlayerIds() with a check.";return`
-              Code goes in the callback
-              for what it does, naming its parameters as here: $ {
-                te.join(", ")
-              }.$ {
-                le
-              }
-              Prefer changing what my game already has: a callback, a message, a constant.World Code has no setTimeout: for an idea after some minutes, write no timer code; use a sign, a message on an event my game has, or a constant.Keep each player 's state keyed by player id, never one flag.`}const Ue=/past \d+k characters|don'
-              t parse / ;
+    function IE() {
+      const {
+        userContext: EE
+      } = (0, UE.d)();
+      (0, uE.useEffect)((() => CE.refetchWhileShown()), []);
+      const mE = (0, OE.h)(CE, !0);
+      return mE.accountId === EE.whamm ? mE : {
+        ...mE,
+        data: null
+      }
+    }
 
-              function we(ee) {
-                return ee.omitted.some((ee => Ue.test(ee)))
-              }
-              const Ee = new Set(["onPlayerJoin", "onPlayerLeave", "doPeriodicSave", "onClose"]), Te = /%|interval|Date\.now|elapsed|timer|every|lastLog|lastSave/i, oe = /snapshot|balance|heartbeat|periodic|autosave/i;
+    function cE(EE, mE) {
+      return null !== EE && 0 === EE.ownedCores && mE.loaded && null === mE.subscription
+    }
+  },
+  9950: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => UE,
+      h: () => DE,
+      j: () => pE,
+      m: () => lE,
+      p: () => OE
+    });
+    var uE = XE(2742);
 
-              function ge(ee, Pe, Ne) {
-                var Me;
-                const qe = (null !== (Me = null === Ne || void 0 === Ne ? void 0 : Ne.events) && void 0 !== Me ? Me : []).filter((Pe => Pe.isLiteralType && Pe.eventType.toLowerCase() === ee.toLowerCase()));
-                return qe.length > 0 && qe.every((ee => {
-                  let {
-                    where: Pe,
-                    guard: Ne
-                  } = ee;
-                  const Me = Pe.split(" > ")[0];
-                  return Ee.has(Me) || "tick" === Pe && (null === Ne || Te.test(Ne))
-                })) ? "timed" : oe.test(ee) || oe.test(Pe) ? "named" : null
-              }
+    function OE(EE, mE) {
+      var XE;
+      return null !== (XE = EE.find((EE => EE.cores >= mE))) && void 0 !== XE ? XE : null
+    }
 
-              function Ge(ee) {
-                return `fires when: ${ee.where}${null===ee.guard?"":` if ${ee.guard}`}`
-              }
+    function pE(EE) {
+      return EE.flatMap((EE => {
+        const mE = (0, uE.K)(EE.productId);
+        return null === mE ? (console.warn(`Billing: the MemberCores placement sells ${EE.productId}, which is no MemberCore plan`), []) : [{
+          cores: mE,
+          pkg: EE
+        }]
+      })).sort(((EE, mE) => EE.cores - mE.cores))
+    }
+    const lE = {
+      entitlementId: uE.F,
+      placementId: uE.N
+    };
 
-              function re(ee, Pe, Ne) {
-                var qe;
-                let Ye = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Pe.length;
-                const te = ee => Math.floor(Ne * de[ee]),
-                  le = [],
-                  se = ee.sources.map((ee => `${ee.name} (${ze(ee.chars)} characters)`)),
-                  xe = `Code: ${ze(ee.totalChars)} characters, ${ee.codeBlockCount} code block${1===ee.codeBlockCount?"":"s"}, ${ee.style}. Largest: ${se.join(", ")}.`;
-                le.push(We(xe, te("sources")));
-                const Re = new Map;
-                for (const Me of ee.events) {
-                  var Le;
-                  const ee = Me.isLiteralType ? Me.eventType : `(${Me.eventType})`;
-                  Re.set(ee, [...null !== (Le = Re.get(ee)) && void 0 !== Le ? Le : [], Me])
-                }
-                const me = new Map([...Re].map((ee => {
-                    let [Pe, Ne] = ee;
-                    return [Pe.toLowerCase(), {
-                      eventType: Pe,
-                      events: Ne
-                    }]
-                  }))),
-                  he = new Set;
-                let ue = !1;
-                const He = ee => {
-                    const Pe = Re.has(ee) ? {
-                      eventType: ee,
-                      events: Re.get(ee)
-                    } : me.get(ee.toLowerCase());
-                    return void 0 === Pe ? ue = !0 : he.add(Pe.eventType), Pe
-                  },
-                  Xe = Pe.slice(0, Ye).map((ee => {
-                    let {
-                      eventType: Pe
-                    } = ee;
-                    const Ne = He(Pe);
-                    return void 0 === Ne ? `- ${Pe}: not in the current code` : `- ${Pe}: ${function(ee){const Pe=ee.map(Ge),Ne=[...new Set(ee.flatMap((ee=>null===ee.numberExpression?[]:[ee.numberExpression])))],Me=[...new Set(ee.flatMap((ee=>null===ee.valueExpression?[]:[ee.valueExpression])))];return[...Pe,...Me.length>0?[`value = ${Me.join(" or ")}`]:[],...Ne.length>0?[`number = ${Ne.join(" or ")}`]:[],...ee.some((ee=>!ee.hasPosition))?[]:["with a position"]].join("; ")}(Ne.events)}`
-                  }));
-                for (const {
-                    eventType: Me
-                  }
-                  of Pe.slice(Ye)) He(Me);
-                Xe.length > 0 && le.push("Events in my data, and where my code sends them:", ...ke(Xe, te("events"), (ee => `- and ${ee} more`)));
-                const Je = [...Re.keys()].filter((ee => !he.has(ee) && (!ue || Re.get(ee).some((ee => ee.isLiteralType)))));
-                if (Je.length > 0) {
-                  const ee = `Events my code already sends that my data doesn't show yet, so they are built already: ${Je.join(", ")}.`;
-                  le.push(We(ee, te("codeOnlyEvents")))
-                }
-                if (ee.analyticsHelpers.length > 0 && le.push(`My code sends events through its own function${1===ee.analyticsHelpers.length?"":"s"} ${ee.analyticsHelpers.join(", ")}.`), le.push(ee.tracksPlayerPositions ? "My code records where players are, for the heatmaps." : "My code doesn't record where players are."), ee.callbacks.length > 0) {
-                  const Pe = `Game callbacks my code defines, with their parameters and what runs them, the largest first: ${ee.callbacks.map((ee=>{const Pe=[De.get(ee.name),ee.chars>0?`${ze(ee.chars)} characters`:void 0].filter((ee=>void 0!==ee)),Ne=Ae(ee.name,ee.params);return Pe.length>0?`${Ne} (${Pe.join(", ")})`:Ne})).join(", ")}.`;
-                  le.push(We(Pe, te("callbacks")))
-                } else le.push("My code defines no game callbacks.");
-                const ve = null !== (qe = ee.messages) && void 0 !== qe ? qe : [];
-                let pe = te("playerText");
-                if (ve.length > 0) {
-                  const ee = [`${Se} players, with where and its current line if known:`, ...ke(Ze(ve), Math.floor(Ne * Ve), (ee => `- and ${ee} more`))];
-                  le.push(...ee), pe -= ee.join("\n").length + 1
-                }
-                const ne = ve.map((ee => {
-                    let {
-                      text: Pe
-                    } = ee;
-                    return Pe.toLowerCase()
-                  })),
-                  Ue = ee.playerText.filter((ee => {
-                    const Pe = ee.toLowerCase().trim();
-                    return !ne.some((ee => ee.includes(Pe)))
-                  })).map((ee => `- ${JSON.stringify(Qe(ee,Fe))}`)),
-                  we = ve.length > 0 ? "Other text my game shows players:" : "Text my game shows players, the most useful first:";
-                Ue.length > 0 && pe > we.length && le.push(we, ...ke(Ue, pe, (ee => `- and ${ee} more`)));
-                const Ee = 0 === ee.omitted.length ? null : We(`Left out of this summary of my code: ${ee.omitted.join("; ")}.`, te("notes")),
-                  Te = Ne - le.join("\n").length - 1 - (null === Ee ? 0 : Ee.length + 1);
-                return le.push(... function(ee, Pe) {
-                  let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Pe;
-                  const qe = ee.map((ee => {
-                      let {
-                        name: Pe,
-                        value: Ne,
-                        declaredWith: Me
-                      } = ee;
-                      const qe = (0, ye.k)(Pe);
-                      return null !== qe ? `${qe.object} { ${qe.key}: ${Ne} }` : `${void 0===Me?"":`${Me} `}${Pe} = ${Ne}`
-                    })),
-                    Ye = ee.map((ee => void 0 === ee.usedIn ? null : (0, Me.e)(ee.name, ee.usedIn, ee.value))),
-                    te = Pe => null !== Ye[Pe] ? 2 : Number(je.test(ee[Pe].usedIn)),
-                    le = ee.map(((ee, Pe) => ({
-                      index: Pe,
-                      usedIn: ee.usedIn
-                    }))).filter((ee => {
-                      let {
-                        usedIn: Pe
-                      } = ee;
-                      return void 0 !== Pe
-                    })).sort(((ee, Pe) => te(ee.index) - te(Pe.index) || Pe.index - ee.index)),
-                    se = "Constants my code is tuned by, each with the first code that reads it, which shows what a bigger or smaller number does:";
-                  for (let Me = 0; Me < le.length; Me++) {
-                    const Ne = new Set(le.slice(0, Me).map((ee => {
-                        let {
-                          index: Pe
-                        } = ee;
-                        return Pe
-                      }))),
-                      ye = ee.map(((ee, Pe) => {
-                        if (void 0 === ee.usedIn || Ne.has(Pe)) return `- ${qe[Pe]}`;
-                        const Me = Ye[Pe];
-                        return null === Me ? `- ${qe[Pe]}, used in: ${ee.usedIn}` : `- ${qe[Pe]}, used in: ${ee.usedIn.replace(/;$/,"")}. So ${Me}`
-                      }));
-                    if ([se, ...ye].join("\n").length <= Pe) return [se, ...ye]
-                  }
-                  const Qe = ke(qe, Math.min(Pe, Ne) - 40, (ee => `and ${ee} more`));
-                  return 0 === Qe.length ? [] : [`Constants my code is tuned by: ${Ce(Qe).join("; ")}.`]
-                }(ee.constants, Math.max(te("constants"), Math.min(Te, Math.floor(Ne * Ke))), te("constants"))), null !== Ee && le.push(Ee), le
-              }
-              const Be = /^(.+?) \{ (.*) \}$/;
+    function UE(EE) {
+      return EE.flatMap((EE => {
+        const mE = (0, uE.K)(EE);
+        return null === mE ? (console.warn(`Billing: a MemberCore subscription can change to ${EE}, which is no MemberCore plan`), []) : [mE]
+      }))
+    }
 
-              function Ce(ee) {
-                const Pe = [];
-                let Ne = null;
-                for (const qe of ee) {
-                  var Me;
-                  const ee = Be.exec(qe);
-                  null === ee || (null === (Me = Ne) || void 0 === Me ? void 0 : Me.object) !== ee[1] ? (Ne = null === ee ? null : {
-                    object: ee[1],
-                    properties: [ee[2]]
-                  }, Pe.push(qe)) : (Ne.properties.push(ee[2]), Pe[Pe.length - 1] = `${Ne.object} { ${Ne.properties.join(", ")} }`)
-                }
-                return Pe
-              }
-              const fe = 8, Ie = 4, ie = 4, Oe = 60;
+    function DE(EE, mE) {
+      return EE.filter((EE => mE.includes(EE.cores)))
+    }
+  },
+  9956: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => LE,
+      i: () => IE,
+      m: () => CE
+    });
+    var uE = XE(86),
+      OE = XE(2742),
+      pE = XE(2714),
+      lE = XE(9950),
+      UE = XE(5285);
 
-              function ce(ee, Pe) {
-                var Ne, Me, ye;
-                const Ye = [],
-                  te = Pe.slice(0, fe).map((ee => {
-                    let {
-                      eventType: Pe,
-                      values: Ne
-                    } = ee;
-                    const Me = (null !== Ne && void 0 !== Ne ? Ne : []).filter((ee => "" !== ee)),
-                      qe = Me.slice(0, Ie).join(", ");
-                    return 0 === Me.length ? Pe : `${Pe} (${qe}${Me.length>Ie?", \u2026":""})`
-                  })),
-                  le = new Set(Pe.map((ee => {
-                    let {
-                      eventType: Pe
-                    } = ee;
-                    return Pe.toLowerCase()
-                  }))),
-                  se = (null !== (Ne = null === ee || void 0 === ee ? void 0 : ee.events) && void 0 !== Ne ? Ne : []).filter((ee => ee.isLiteralType && !le.has(ee.eventType.toLowerCase()))).map((ee => ee.eventType)),
-                  xe = [...te, ...new Set(se)].slice(0, fe + 2);
-                xe.length > 0 && Ye.push(`- Logs these custom events: ${xe.join(", ")}.`);
-                const Re = (0, qe.y)(ee);
-                if (null !== Re && Ye.push(`- When a player joins (onPlayerJoin), my code already ${Re}.`), null !== ee && 0 === (null !== (Me = null === (ye = ee.messages) || void 0 === ye ? void 0 : ye.length) && void 0 !== Me ? Me : 0)) {
-                  const Pe = ee.playerText.slice(0, ie).map((ee => JSON.stringify(Qe(ee, Oe))));
-                  Pe.length > 0 && Ye.push(`- Already shows players messages like ${Pe.join(", ")}: an idea can change one, rather than add it again.`)
-                }
-                return Ye
-              }
-            }, 9576: (ee, Pe, Ne) => {
-              Ne.d(Pe, {
-                d: () => le,
-                h: () => Se,
-                j: () => ue,
-                k: () => te,
-                l: () => qe,
-                o: () => Ye,
-                q: () => Le,
-                u: () => Qe,
-                x: () => Re,
-                y: () => se
-              });
-              const Me = [{
-                  call: 'api.sendMessage(playerId, "Text", { color: "gold" })',
-                  does: "chat to one player"
-                }, {
-                  call: 'api.broadcastMessage("Text", { color: "gold" })',
-                  does: "chat to all"
-                }, {
-                  call: 'api.sendFlyingMiddleMessage(playerId, ["Text"], 100)',
-                  does: "big text on screen"
-                }, {
-                  call: 'api.giveItem(playerId, "Item Name", 1)',
-                  does: "an item my code or data names, by its Bloxd name"
-                }, {
-                  call: "api.setPosition(playerId, x, y, z)",
-                  does: "teleport"
-                }, {
-                  call: 'api.applyEffect(playerId, "Speed", 10000, { inbuiltLevel: 1 })',
-                  does: '10 s of "Speed", "Jump Boost" or "Health Regen"'
-                }, {
-                  call: "api.setHealth(playerId, 100)",
-                  does: "health"
-                }, {
-                  call: 'api.setClientOption(playerId, "speedMultiplier", 1.5)',
-                  does: "walk speed"
-                }, {
-                  call: "api.getPlayerIds()",
-                  does: "all players, for tick"
-                }],
-                qe = new Set(Me.map((ee => {
-                  let {
-                    call: Pe
-                  } = ee;
-                  return /^api\.(\w+)/.exec(Pe)[1]
-                }))),
-                ye = "Game API calls";
+    function DE(EE) {
+      return null !== EE && EE.info.store === (0, pE.getBillingStore)()
+    }
 
-              function Ye() {
-                return [`${ye}, the only ones your code may use (playerId: the player, as my callback names it):`, ...Me.map((ee => {
-                  let {
-                    call: Pe,
-                    does: Ne
-                  } = ee;
-                  return `- \`${Pe}\`: ${Ne}`
-                }))]
-              }
+    function qE(EE) {
+      return (0, uE.useMemo)((() => null === EE ? [] : (0, lE.d)(EE)), [EE])
+    }
 
-              function te(ee) {
-                const Pe = ee.lastIndexOf(".");
-                return -1 === Pe ? null : {
-                  object: ee.slice(0, Pe),
-                  key: ee.slice(Pe + 1)
-                }
-              }
+    function CE(EE) {
+      let {
+        subscription: mE,
+        reload: XE
+      } = EE;
+      const uE = qE(DE(mE) ? mE.actions.changeTo : null);
+      return null === mE || 0 === uE.length ? null : {
+        subscription: mE,
+        levels: uE,
+        reload: XE
+      }
+    }
 
-              function le(ee) {
-                const Pe = new Map;
-                for (const {
-                    name: ye
-                  }
-                  of ee) {
-                  var Ne, Me, qe;
-                  const ee = null !== (Ne = null === (Me = te(ye)) || void 0 === Me ? void 0 : Me.key) && void 0 !== Ne ? Ne : ye;
-                  Pe.set(ee, (null !== (qe = Pe.get(ee)) && void 0 !== qe ? qe : 0) + 1)
-                }
-                return Pe
-              }
+    function IE(EE) {
+      var mE;
+      let {
+        subscription: XE
+      } = EE;
+      const uE = DE(XE),
+        pE = qE(uE ? XE.actions.changeAtRenewalTo : null),
+        lE = uE ? XE.info.pendingProductId : null,
+        UE = null === lE ? null : null !== (mE = (0, OE.K)(lE)) && void 0 !== mE ? mE : null;
+      return null === XE || 0 === pE.length && null === UE ? null : {
+        subscription: XE,
+        levels: pE,
+        movingTo: UE
+      }
+    }
+    const cE = {
+      placementId: OE.N,
+      plan: {
+        item: OE.N
+      },
+      loadPreview: null
+    };
 
-              function se(ee, Pe) {
-                var Ne;
-                const Me = null === (Ne = te(ee)) || void 0 === Ne ? void 0 : Ne.key;
-                return void 0 !== Me && 1 === Pe.get(Me) ? Me : null
-              }
+    function LE(EE) {
+      const mE = (0, pE.useMemberCorePlansSold)(),
+        {
+          offer: XE,
+          purchaseUnderWay: uE,
+          notice: OE,
+          subscribeHeld: DE,
+          mountedRef: qE,
+          checkOut: CE,
+          retry: IE
+        } = (0, UE.h)(cE, EE);
+      let LE = null;
+      return mE && "unavailable" !== (null === XE || void 0 === XE ? void 0 : XE.kind) ? "loaded" === (null === XE || void 0 === XE ? void 0 : XE.kind) && (LE = (0, lE.j)(XE.packages)) : LE = [], {
+        plans: LE,
+        loadFailed: mE && "loadFailed" === (null === XE || void 0 === XE ? void 0 : XE.kind),
+        retry: IE,
+        purchaseUnderWay: uE || DE,
+        notice: OE,
+        subscribePlan: function(EE, mE) {
+          return CE(EE.pkg, mE)
+        },
+        changePlan: async function(EE, mE, XE) {
+          const uE = await CE(mE.pkg, XE, EE.subscription.key);
+          return qE.current && "completed" === (null === uE || void 0 === uE ? void 0 : uE.kind) && EE.reload(), uE
+        }
+      }
+    }
+  },
+  9958: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => PE,
+      f: () => oE
+    });
+    var uE = XE(86),
+      OE = XE(4753),
+      pE = XE(4745),
+      lE = XE(170),
+      UE = XE(1441),
+      DE = XE(2210),
+      qE = XE(2714),
+      CE = XE(4803),
+      IE = XE(5088),
+      cE = XE(5096),
+      LE = XE(5080),
+      ME = XE(4731),
+      eE = XE(4735);
 
-              function Qe(ee) {
-                const Pe = ee.trim();
-                return /^[-+]?\d[\d_]*(?:\.\d+)?$/.test(Pe) ? Number(Pe.replace(/_/g, "")) : null
-              }
+    function AE(EE, mE) {
+      let {
+        customerInfo: XE
+      } = EE;
+      const uE = (0, lE.e)(XE.entitlements, mE);
+      if (void 0 !== uE) return Object.entries(XE.subscriptions).find((EE => {
+        let [, mE] = EE;
+        return mE.productId === uE.productId && mE.store === uE.store && !(0, OE.p)(mE.status)
+      }))
+    }
 
-              function xe(ee) {
-                const {
-                  name: Pe,
-                  value: Ne,
-                  declaredWith: Me,
-                  isOwnLine: qe
-                } = ee;
-                if (void 0 === Me || !0 !== qe || Ne.includes("\u2026") || /^["'`]/.test(Ne)) return null;
-                const ye = te(Pe);
-                return null === ye ? `${Me} ${Pe} = ${Ne}` : `${ye.key}: ${Ne},`
-              }
+    function PE(EE) {
+      var mE;
+      return null !== (mE = EE.pendingProductId) && void 0 !== mE ? mE : EE.productId
+    }
 
-              function Re(ee) {
-                return null === ee || void 0 === ee ? null : new Map(ee.constants.flatMap((ee => {
-                  const Pe = xe(ee);
-                  return null === Pe ? [] : [
-                    [ee.name, Pe]
-                  ]
-                })))
+    function oE(EE, mE) {
+      var XE;
+      const {
+        userContext: OE
+      } = (0, UE.d)(), oE = (0, qE.usePurchasesAllowed)(), JE = mE && oE, TE = null !== (XE = null === EE || void 0 === EE ? void 0 : EE.placementId) && void 0 !== XE ? XE : null, yE = (0, uE.useRef)(EE);
+      yE.current = EE;
+      const [bE, HE] = (0, uE.useState)(null), [hE, jE] = (0, uE.useState)(!1), [zE, QE] = (0, uE.useState)(!1), [SE, iE] = (0, uE.useState)(null), [sE, RE] = (0, uE.useState)(0);
+      (0, uE.useEffect)((() => {
+        if (!JE) return;
+        let EE = !1;
+        const mE = () => {
+          (async function(EE) {
+            var mE, XE;
+            const [uE, OE] = await Promise.all([(0, eE.getBillingClient)().getSubscriptions(), null === EE ? [] : (0, ME.h)(EE.placementId)]), pE = void 0 === (null === EE || void 0 === EE ? void 0 : EE.renewalPlacementIdOf) ? void 0 : AE(uE, EE.entitlementId), lE = void 0 === pE ? null : null !== (mE = null === EE || void 0 === EE || null === (XE = EE.renewalPlacementIdOf) || void 0 === XE ? void 0 : XE.call(EE, PE(pE[1]))) && void 0 !== mE ? mE : null;
+            return [uE, null === lE ? OE : await (0, ME.h)(lE)]
+          })(yE.current).then((mE => {
+            let [XE, uE] = mE;
+            EE || (HE({
+              for: OE,
+              answer: XE,
+              packages: uE
+            }), jE(!1))
+          }), (mE => {
+            console.error("Billing: loading the player's subscriptions failed:", mE), EE || jE(!0)
+          }))
+        };
+        mE();
+        const XE = DE.e.addRefetchListener("billing", mE);
+        return () => {
+          EE = !0, XE()
+        }
+      }), [JE, OE, TE, sE]);
+      const BE = JE && null !== EE && null !== bE && bE.for === OE,
+        fE = BE ? function(EE, mE, XE, uE) {
+          var OE, UE;
+          const DE = (0, LE.e)(EE.customerInfo, mE, uE),
+            CE = null === DE ? void 0 : AE(EE, mE);
+          if (null === DE || void 0 === CE) return null;
+          const [cE, ME] = CE, eE = (0, qE.getBillingStore)(), oE = PE(ME), JE = ME.store === eE && null !== (OE = XE.find((EE => EE.productId === oE))) && void 0 !== OE ? OE : null;
+          return {
+            key: cE,
+            info: ME,
+            actions: null !== (UE = (0, lE.e)(EE.actions, cE)) && void 0 !== UE ? UE : pE.q,
+            date: DE,
+            pkg: JE,
+            storePage: (0, IE.d)(ME, eE)
+          }
+        }(bE.answer, EE.entitlementId, bE.packages, Date.now()) : null;
+      const KE = JE && null !== EE && hE;
+      return {
+        subscription: fE,
+        loaded: BE,
+        loading: JE && null !== EE && !BE && !KE,
+        loadFailed: KE,
+        busy: zE,
+        errorKey: SE,
+        change: async function(EE, mE) {
+          if (null === fE || zE || (0, cE.e)(OE)) return !1;
+          if (void 0 !== mE && !await mE()) return !1;
+          QE(!0), iE(null);
+          try {
+            const mE = await
+            function(EE, mE) {
+              const XE = (0, eE.getBillingClient)();
+              switch (mE) {
+                case "cancel":
+                  return XE.cancelSubscription(EE);
+                case "resume":
+                  return XE.resumeSubscription(EE);
+                default:
+                  return XE.changeSubscriptionAtRenewal(EE, mE.changeAtRenewalTo)
               }
-
-              function Le(ee) {
-                const Pe = xe(ee);
-                if (null === Pe) return null;
-                const Ne = te(ee.name);
-                return `current line \`${Pe}\`${null===Ne?"":` inside \`${Ne.object}\``}`
-              }
-              const me = /^(?:(const|let|var)\s+)?([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)\s*[:=]\s*([-+\d.\s*/()_]*\d[-+\d.\s*/()_]*?)\s*[;,]?\s*(?:\/\/.*)?$/,
-                he = 200;
-
-              function ue(ee) {
-                const Pe = ee.length > he ? null : me.exec(ee.trim());
-                return null === Pe ? null : {
-                  path: Pe[2],
-                  value: Pe[3].trim()
-                }
-              }
-              const He = /replace the line `([A-Za-z_$][\w$]*)\s*:[^`]*`/i,
-                Xe = /replace the line `(const|let|var)\s+([A-Za-z_$][\w$]*)\s*=[^`]*`/i,
-                de = /\binside `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)`/i,
-                Ve = /replace the line `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)+)\s*=\s*([^`;]+?)\s*;?\s*`/i,
-                Fe = /[A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*/g;
-
-              function Se(ee, Pe, Ne, Me) {
-                var qe, ye, Ye;
-                let le = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-                const se = ee.split("\n").filter((ee => "" !== ee.trim())),
-                  Qe = 1 === se.length ? se[0].trim() : "",
-                  xe = Qe.length > he ? null : me.exec(Qe);
-                if (null === xe) return {
-                  code: ee,
-                  where: Pe
-                };
-                const [, Re, Le, ue] = xe, Se = te(Le), je = null !== (qe = null === Se || void 0 === Se ? void 0 : Se.key) && void 0 !== qe ? qe : Le, Ke = `${je}: ${ue.trim()},`, ze = null === Pe || null === (ye = de.exec(Pe)) || void 0 === ye ? void 0 : ye[1];
-                if (null !== Se && void 0 !== ze && !Ze(ze, Se.object)) return {
-                  code: ee,
-                  where: Pe
-                };
-                if (null !== Pe && (null === (Ye = He.exec(Pe)) || void 0 === Ye ? void 0 : Ye[1]) === je) return {
-                  code: Ke,
-                  where: Pe
-                };
-                const We = null === Pe ? null : Xe.exec(Pe);
-                if (null === Se && void 0 === Re && (null === We || void 0 === We ? void 0 : We[2]) === Le) return {
-                  code: `${We[1]} ${Le} = ${ue.trim()}`,
-                  where: Pe
-                };
-                if (null === Se || !0 !== (null === Ne || void 0 === Ne ? void 0 : Ne.has(Le))) return {
-                  code: ee,
-                  where: Pe
-                };
-                if (!(null === Pe || /\breplace the line\b/i.test(Pe) || [...Pe.matchAll(Fe)].some((ee => {
-                    let [Pe] = ee;
-                    return Ze(Pe, Se.object)
-                  })))) return {
-                  code: ee,
-                  where: Pe
-                };
-                const ke = null === le || void 0 === le ? void 0 : le.get(Le),
-                  De = null === Pe ? null : Ve.exec(Pe),
-                  Je = void 0 !== ke && ke.startsWith(`${je}:`) ? ke : null !== De && De[1] === Le ? `${je}: ${De[2].trim()},` : null;
-                return null !== Je ? {
-                  code: Ke,
-                  where: `${Me("Replace the line")} \`${Je}\` ${Me("inside")} \`${Se.object}\``
-                } : {
-                  code: Ke,
-                  where: void 0 === ze ? `${Me("Replace the line starting")} \`${je}:\` ${Me("inside")} \`${Se.object}\`` : Pe
-                }
-              }
-
-              function Ze(ee, Pe) {
-                return ee === Pe || Pe.startsWith(`${ee}.`)
-              }
-            }, 9540: (ee, Pe, Ne) => {
-              Ne.d(Pe, {
-                A: () => ue,
-                E: () => de,
-                G: () => Fe,
-                H: () => Xe,
-                J: () => xe,
-                L: () => se,
-                M: () => Le,
-                b: () => me,
-                e: () => te,
-                f: () => Ye,
-                h: () => he,
-                i: () => Re,
-                k: () => Qe,
-                n: () => ye,
-                r: () => qe,
-                u: () => Ve,
-                x: () => Se
-              });
-              var Me = Ne(7932);
-              const qe = 2e3,
-                ye = 2e4;
-
-              function Ye(ee) {
-                return ee.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
-              }
-
-              function te(ee) {
-                return ee.replace(/\$/g, "\\$")
-              }
-              const le = /[.!?](?=\s|\*|_|$)|\n|$/g;
-
-              function se(ee, Pe) {
-                le.lastIndex = Pe;
-                const Ne = le.exec(ee);
-                return Ne.index + Ne[0].length
-              }
-
-              function Qe(ee) {
-                return (0, Me.u)(ee, /\s+/g, (0, Me.p)(".!?")).flatMap((ee => ee.split("\n")))
-              }
-
-              function xe(ee, Pe) {
-                let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Pe;
-                const Me = [...ee.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((ee => ee.index)),
-                  qe = Me.filter((ee => ee < Pe)),
-                  ye = Me.find((ee => ee >= Ne));
-                return [0 === qe.length ? 0 : qe.at(-1) + 1, void 0 === ye ? ee.length : ye + 1]
-              }
-
-              function Re(ee, Pe) {
-                const Ne = ee.charCodeAt(Pe - 1);
-                return ee.slice(0, Pe > 0 && Pe < ee.length && Ne >= 55296 && Ne <= 56319 ? Pe - 1 : Pe)
-              }
-
-              function Le(ee, Pe) {
-                return `${Pe}${ee.replace(/\\/g,"\\\\").split(Pe).join(`\\${Pe}`)}${Pe}`
-              }
-
-              function me(ee) {
-                return ee.charAt(0).toUpperCase() + ee.slice(1)
-              }
-
-              function he(ee) {
-                return Math.round(ee).toLocaleString("en-US")
-              }
-
-              function ue(ee) {
-                return ee.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((ee => "" !== ee))
-              }
-              const He = 3;
-
-              function Xe(ee, Pe) {
-                return ue(ee).filter((ee => ee.length >= He && !/\d/.test(ee))).map((ee => `${ee} ${Pe}`))
-              }
-
-              function de(ee) {
-                return ee.split(/[\s:_]+/).filter((ee => "" !== ee)).map(Ye).join("[`:_\\s]+")
-              }
-
-              function Ve(ee) {
-                return ue(ee.split(".").pop())
-              }
-
-              function Fe(ee) {
-                return ee.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
-              }
-
-              function Se(ee) {
-                let Pe = null;
-                return () => {
-                  const Ne = Pe ??= ee();
-                  return Ne.catch((() => {
-                    Pe === Ne && (Pe = null)
-                  })), Ne
-                }
-              }
+            }(fE.key, EE);
+            return HE((EE => null === EE ? null : {
+              ...EE,
+              for: OE,
+              answer: mE
+            })), (0, CE.h)(), !1
+          } catch (XE) {
+            return (0, cE.j)(XE, iE), !0
+          } finally {
+            QE(!1)
+          }
+        },
+        openManagePage: async function() {
+          if (null !== fE && !zE && !(0, cE.e)(OE)) {
+            QE(!0), iE(null);
+            try {
+              await (0, cE.i)(fE.key)
+            } catch (EE) {
+              (0, cE.j)(EE, iE)
+            } finally {
+              QE(!1)
             }
-          };
-          Object.freeze(modules);
-          for (const ee in modules) Object.freeze(modules[ee]);
+          }
+        },
+        reload: function() {
+          jE(!1), RE((EE => EE + 1))
+        }
+      }
+    }
+  },
+  9696: (EE, mE, XE) => {
+    function uE(EE) {
+      let mE = pE[EE];
+      const XE = EE.split(" ");
+      if (XE.splice(XE.length - 2, 2), XE.length > 0) {
+        const EE = XE.join(" "),
+          uE = OE[EE];
+        uE && (mE = uE)
+      }
+      return mE
+    }
+    XE.d(mE, {
+      d: () => pE,
+      f: () => uE
+    });
+    const OE = {
+        Black: [29, 29, 33],
+        Red: [176, 46, 38],
+        Green: [94, 124, 22],
+        Brown: [131, 84, 50],
+        Blue: [60, 68, 170],
+        Purple: [137, 50, 184],
+        Cyan: [22, 156, 156],
+        "Light Gray": [157, 157, 151],
+        Gray: [71, 79, 82],
+        Pink: [243, 139, 170],
+        Lime: [128, 199, 31],
+        Yellow: [254, 216, 61],
+        "Light Blue": [58, 179, 218],
+        Magenta: [199, 78, 189],
+        Orange: [249, 128, 29],
+        White: [249, 255, 254]
+      },
+      pE = {
+        "Wood Helmet": [163, 120, 69],
+        "Wood Chestplate": [163, 120, 69],
+        "Wood Leggings": [163, 120, 69],
+        "Wood Boots": [163, 120, 69],
+        "Wood Gauntlets": [163, 120, 69]
+      }
+  },
+  9835: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => uE
+    });
+    const uE = {
+      "skyblock:forged:astral-astral-astral": {
+        name: "Heart of the Cosmos",
+        lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
+        damageMultiplier: 1.8,
+        cooldownMultiplier: .8,
+        ability: "starfall"
+      },
+      "skyblock:forged:astral-moonstone-sanguine": {
+        name: "Eclipse Edge",
+        lore: "Moonlight over starlight over blood: the sky goes dark wherever it is drawn.",
+        damageMultiplier: 1.7,
+        cooldownMultiplier: .81,
+        ability: "eclipseField"
+      },
+      "skyblock:forged:astral-diamond-moonstone": {
+        name: "Starcutter",
+        lore: "A blade so sharp the Forge Mother swears it once cut a falling star in two.",
+        damageMultiplier: 1.65,
+        cooldownMultiplier: .83,
+        ability: "starfall"
+      },
+      "skyblock:forged:astral-sanguine-magmasteel": {
+        name: "Triune Flame",
+        lore: "Each of Lord Vulcan's three faces, bound into one burning edge.",
+        damageMultiplier: 1.65,
+        cooldownMultiplier: .83,
+        ability: "magmaWave"
+      },
+      "skyblock:forged:magmasteel-magmasteel-magmasteel": {
+        name: "Vulcan's Bane",
+        lore: "Forged in the heat of his own rift. It remembers the way down.",
+        damageMultiplier: 1.56,
+        cooldownMultiplier: .83,
+        ability: "magmaWave"
+      },
+      "skyblock:forged:magmasteel-astral-sanguine": {
+        name: "Comet's Wake",
+        lore: "It leaves a trail of fire through the air, like something falling from very far up.",
+        damageMultiplier: 1.56,
+        cooldownMultiplier: .83,
+        ability: "starfall"
+      },
+      "skyblock:forged:magmasteel-sanguine-astral": {
+        name: "Vulcan's Ruin",
+        lore: "The Forge Mother made only one, then sat down for a long while.",
+        damageMultiplier: 1.6,
+        cooldownMultiplier: .83,
+        ability: "warcry"
+      },
+      "skyblock:forged:magmasteel-iron-stone": {
+        name: "Forgehand",
+        lore: "A smith's sword: plain to look at, and it hits like a hammer.",
+        damageMultiplier: 1.4,
+        cooldownMultiplier: .9,
+        ability: "quake"
+      },
+      "skyblock:forged:sanguine-sanguine-sanguine": {
+        name: "Crimson Covenant",
+        lore: "It drinks, and so do you.",
+        damageMultiplier: 1.53,
+        cooldownMultiplier: .83,
+        ability: "bloodPact"
+      },
+      "skyblock:forged:sanguine-astral-moonstone": {
+        name: "Nightbloom",
+        lore: "A red flower that only opens after dark.",
+        damageMultiplier: 1.56,
+        cooldownMultiplier: .83,
+        ability: "eclipseField"
+      },
+      "skyblock:forged:sanguine-iron-wood": {
+        name: "Butcher's Oath",
+        lore: "Heavy, honest and always hungry.",
+        damageMultiplier: 1.35,
+        cooldownMultiplier: .95,
+        ability: "bloodPact"
+      },
+      "skyblock:forged:moonstone-moonstone-moonstone": {
+        name: "Lunar Requiem",
+        lore: "Swung, it leaves a pale arc that lingers like a second moon.",
+        damageMultiplier: 1.35,
+        cooldownMultiplier: .85,
+        ability: "moonDash"
+      },
+      "skyblock:forged:moonstone-astral-moonstone": {
+        name: "Silver Tide",
+        lore: "Pulled by the same moon that pulls the sea.",
+        damageMultiplier: 1.4,
+        cooldownMultiplier: .84,
+        ability: "moonDash"
+      },
+      "skyblock:forged:diamond-diamond-diamond": {
+        name: "Prism Fang",
+        lore: "Every facet catches a different light, and every strike finds a different weakness.",
+        damageMultiplier: 1.29,
+        cooldownMultiplier: .88,
+        ability: "gildedEdge",
+        traits: {
+          crit: 1.8
+        }
+      },
+      "skyblock:forged:diamond-moonstone-gold": {
+        name: "Jeweller's Pride",
+        lore: "Too pretty to fight with. Fight with it anyway.",
+        damageMultiplier: 1.24,
+        cooldownMultiplier: .91,
+        ability: "gildedEdge"
+      },
+      "skyblock:forged:gold-gold-gold": {
+        name: "King's Ransom",
+        lore: "Worth more than the treasure it guards.",
+        damageMultiplier: 1.18,
+        cooldownMultiplier: .91,
+        ability: "gildedEdge",
+        traits: {
+          coins: 2.5
+        }
+      },
+      "skyblock:forged:gold-moonstone-gold": {
+        name: "Midas Moon",
+        lore: "Mobs it fells seem to rattle with coins.",
+        damageMultiplier: 1.18,
+        cooldownMultiplier: .92,
+        ability: "gildedEdge",
+        traits: {
+          coins: 2,
+          bossBane: .6
+        }
+      },
+      "skyblock:forged:iron-iron-iron": {
+        name: "Old Faithful",
+        lore: "It has never let anyone down. It never will.",
+        damageMultiplier: 1.15,
+        cooldownMultiplier: .94,
+        ability: "warcry"
+      },
+      "skyblock:forged:iron-wood-wood": {
+        name: "Militia Blade",
+        lore: "Handed out at the outpost gate when the rift first opened.",
+        damageMultiplier: 1.09,
+        cooldownMultiplier: .97,
+        ability: "warcry"
+      },
+      "skyblock:forged:stone-stone-stone": {
+        name: "Quarryman's Cleaver",
+        lore: "Chipped from one block of stone, handle and all.",
+        damageMultiplier: 1.09,
+        cooldownMultiplier: .97,
+        ability: "quake"
+      },
+      "skyblock:forged:wood-wood-wood": {
+        name: "Lorenzo's Lesson",
+        lore: "Courage matters more than the blade. This one is mostly courage.",
+        damageMultiplier: 1.06,
+        cooldownMultiplier: .97,
+        ability: "warcry"
+      }
+    }
+  },
+  9682: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => AE,
+      f: () => PE,
+      h: () => ME,
+      k: () => IE,
+      l: () => cE
+    });
+    var uE = XE(9691),
+      OE = XE(9701),
+      pE = XE(9696),
+      lE = XE(170);
+    const UE = new Set(["Air", "Unloaded", "temp"]),
+      DE = /[|_]|^Caught Mob |^Reserved|^UNUSED |Projectile$|placeholder/i,
+      qE = new Set(uE.f);
+
+    function CE(EE) {
+      var mE;
+      return !UE.has(EE) && !DE.test(EE) && (null === (mE = (0, lE.e)(OE.f, EE)) || void 0 === mE ? void 0 : mE.name) === EE
+    }
+
+    function IE(EE) {
+      return qE.has(EE)
+    }
+
+    function cE(EE) {
+      return CE(EE) || IE(EE)
+    }
+    const LE = ["SuperGem", "MemberCore"];
+
+    function ME(EE) {
+      return LE.includes(EE)
+    }
+    let eE = null;
+
+    function AE() {
+      return eE ??= Object.keys(OE.f).filter(CE).sort(((EE, mE) => Number(void 0 === OE.f[EE].type) - Number(void 0 === OE.f[mE].type))), eE
+    }
+
+    function PE(EE) {
+      var mE, XE;
+      return ("GrayscaleArmour" === (null === (mE = (0, lE.e)(OE.f, EE)) || void 0 === mE ? void 0 : mE.type) || Object.hasOwn(pE.d, EE)) && null !== (XE = (0, pE.f)(EE)) && void 0 !== XE ? XE : null
+    }
+  },
+  9691: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => uE,
+      f: () => OE
+    });
+    const uE = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "message-lines", "minus", "minus-square", "mitten", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
+      OE = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "message-lines", "minus", "mitten", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wifi", "wrench", "x", "xmark"]
+  }
+};
+Object.freeze(modules);
+for (const EE in modules) Object.freeze(modules[EE]);

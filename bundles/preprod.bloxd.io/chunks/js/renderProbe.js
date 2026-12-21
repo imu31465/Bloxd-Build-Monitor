@@ -1,17 +1,17 @@
-export const id = 71;
-export const ids = [71];
+export const id = 67;
+export const ids = [67];
 export const modules = {
-  56046: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      startRenderProbe: () => xe
+  54804: (EE, mE, XE) => {
+    XE.d(mE, {
+      startRenderProbe: () => IE
     });
-    var Me = Ne(760),
-      qe = Ne(6871),
-      ye = Ne(1723),
-      Ye = Ne(6993);
-    const te = 1e3,
-      le = 36e5,
-      se = [{
+    var uE = XE(765),
+      OE = XE(6863),
+      pE = XE(1726),
+      lE = XE(6978);
+    const UE = 1e3,
+      DE = 36e5,
+      qE = [{
         field: "decodeProbe",
         name: "decode probe"
       }, {
@@ -19,32 +19,32 @@ export const modules = {
         name: "particle probe"
       }];
 
-    function Qe(ee, Pe, Ne) {
-      var qe, ye;
-      return `${ee}; ${Ne?`os ${Ne.os}, gpu ${null!==(qe=Ne.gpuFamily)&&void 0!==qe?qe:"unknown"} ${null!==(ye=Ne.gpuModel)&&void 0!==ye?ye:"unknown"}`:"device unknown"}, version ${Me.b}; ${Pe}`
+    function CE(EE, mE, XE) {
+      var OE, pE;
+      return `${EE}; ${XE?`os ${XE.os}, gpu ${null!==(OE=XE.gpuFamily)&&void 0!==OE?OE:"unknown"} ${null!==(pE=XE.gpuModel)&&void 0!==pE?pE:"unknown"}`:"device unknown"}, version ${uE.d}; ${mE}`
     }
 
-    function xe(ee) {
-      var Pe;
-      const Ne = null !== (Pe = null === ee || void 0 === ee ? void 0 : ee.backend) && void 0 !== Pe ? Pe : "none";
-      if ("webgl" !== Ne) {
-        const ee = (0, Ye.f)();
+    function IE(EE) {
+      var mE;
+      const XE = null !== (mE = null === EE || void 0 === EE ? void 0 : EE.backend) && void 0 !== mE ? mE : "none";
+      if ("webgl" !== XE) {
+        const EE = (0, lE.d)();
         for (const {
-            field: Pe
+            field: mE
           }
-          of se) delete ee[Pe];
-        return void(0, ye.l)("renderprobe", `decode and particle probes not run: the renderer is ${Ne}, and they read WebGL2's draws`)
+          of qE) delete EE[mE];
+        return void(0, pE.f)("renderprobe", `decode and particle probes not run: the renderer is ${XE}, and they read WebGL2's draws`)
       }
-      const Me = (0, Ye.f)();
+      const uE = (0, lE.d)();
       for (const {
-          field: xe,
-          name: Re
+          field: IE,
+          name: cE
         }
-        of se)(0, Ye.j)(Me, xe, ["1", "pending"], le, te).then((ee => {
-        void 0 !== ee && (0, ye.l)("renderprobe", Qe(Re, ee, (0, qe.e)(!1)))
+        of qE)(0, lE.e)(uE, IE, ["1", "pending"], DE, UE).then((EE => {
+        void 0 !== EE && (0, pE.f)("renderprobe", CE(cE, EE, (0, OE.e)(!1)))
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);

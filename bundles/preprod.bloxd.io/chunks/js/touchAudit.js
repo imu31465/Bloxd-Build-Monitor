@@ -1,303 +1,303 @@
-export const id = 83;
-export const ids = [83];
+export const id = 79;
+export const ids = [79];
 export const modules = {
-  7690: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      startTouchAudit: () => je
+  7673: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      startTouchAudit: () => hE
     });
-    var Me = Ne(23),
-      qe = Ne(1663),
-      ye = Ne(7697);
+    var uE = XE(25),
+      OE = XE(1649),
+      pE = XE(7681);
 
-    function Ye(ee, Pe) {
+    function lE(EE, mE) {
       return {
-        x: Math.round(.3 * ee),
-        y: Math.round(.2 * Pe),
-        w: Math.round(.4 * ee),
-        h: Math.round(.55 * Pe)
+        x: Math.round(.3 * EE),
+        y: Math.round(.2 * mE),
+        w: Math.round(.4 * EE),
+        h: Math.round(.55 * mE)
       }
     }
 
-    function te(ee, Pe) {
-      const Ne = Math.max(ee.x - (Pe.x + Pe.w), Pe.x - (ee.x + ee.w), 0),
-        Me = Math.max(ee.y - (Pe.y + Pe.h), Pe.y - (ee.y + ee.h), 0);
-      return Math.hypot(Ne, Me)
+    function UE(EE, mE) {
+      const XE = Math.max(EE.x - (mE.x + mE.w), mE.x - (EE.x + EE.w), 0),
+        uE = Math.max(EE.y - (mE.y + mE.h), mE.y - (EE.y + EE.h), 0);
+      return Math.hypot(XE, uE)
     }
 
-    function le(ee, Pe) {
-      const Ne = Math.min(ee.x + ee.w, Pe.x + Pe.w) - Math.max(ee.x, Pe.x),
-        Me = Math.min(ee.y + ee.h, Pe.y + Pe.h) - Math.max(ee.y, Pe.y);
-      return Ne > 0 && Me > 0 ? Ne * Me : 0
+    function DE(EE, mE) {
+      const XE = Math.min(EE.x + EE.w, mE.x + mE.w) - Math.max(EE.x, mE.x),
+        uE = Math.min(EE.y + EE.h, mE.y + mE.h) - Math.max(EE.y, mE.y);
+      return XE > 0 && uE > 0 ? XE * uE : 0
     }
 
-    function se(ee, Pe) {
-      let Ne = "ok";
-      for (const Me of Pe)
-        if (Me.id === ee) {
-          if ("error" === Me.severity) return "error";
-          Ne = "warn"
-        } return Ne
+    function qE(EE, mE) {
+      let XE = "ok";
+      for (const uE of mE)
+        if (uE.id === EE) {
+          if ("error" === uE.severity) return "error";
+          XE = "warn"
+        } return XE
     }
-    var Qe = Ne(2830);
-    const xe = ["button", "a[href]", "input:not([type=hidden])", "select", "textarea", "[role=button]", "[role=link]", "[role=tab]", "[role=checkbox]", "[role=switch]", "[role=menuitem]", "[data-pad-focusable]", ".TouchKeyHit", ".InvenItem", ".TouchInventoryKey", ".TopRightIcon", ".ChatIconWrapper", ".CustomIcon .UiItemIcon"].join(", "),
-      Re = ".TouchKeyHit.CanvasZone",
-      Le = ".JumpKey, .CrouchKey, .TouchActionKey",
-      me = "touchAuditLayer",
-      he = `#${me}, .HudPreviewInGameUi`;
+    var CE = XE(2795);
+    const IE = ["button", "a[href]", "input:not([type=hidden])", "select", "textarea", "[role=button]", "[role=link]", "[role=tab]", "[role=checkbox]", "[role=switch]", "[role=menuitem]", "[data-pad-focusable]", ".TouchKeyHit", ".InvenItem", ".TouchInventoryKey", ".TopRightIcon", ".ChatIconWrapper", ".CustomIcon .UiItemIcon"].join(", "),
+      cE = ".TouchKeyHit.CanvasZone",
+      LE = ".JumpKey, .CrouchKey, .TouchActionKey",
+      ME = "touchAuditLayer",
+      eE = `#${ME}, .HudPreviewInGameUi`;
 
-    function ue(ee) {
-      var Pe, Ne;
-      const Me = [...ee.classList].slice(0, 2).map((ee => `.${ee}`)).join(""),
-        qe = (null !== (Pe = null !== (Ne = ee.getAttribute("aria-label")) && void 0 !== Ne ? Ne : ee.textContent) && void 0 !== Pe ? Pe : "").trim().replace(/\s+/g, " ").slice(0, 24);
-      return `${ee.tagName.toLowerCase()}${Me}${qe?` "${qe}"`:""}`
+    function AE(EE) {
+      var mE, XE;
+      const uE = [...EE.classList].slice(0, 2).map((EE => `.${EE}`)).join(""),
+        OE = (null !== (mE = null !== (XE = EE.getAttribute("aria-label")) && void 0 !== XE ? XE : EE.textContent) && void 0 !== mE ? mE : "").trim().replace(/\s+/g, " ").slice(0, 24);
+      return `${EE.tagName.toLowerCase()}${uE}${OE?` "${OE}"`:""}`
     }
 
-    function He(ee) {
-      const Pe = Math.round(ee.left),
-        Ne = Math.round(ee.top);
+    function PE(EE) {
+      const mE = Math.round(EE.left),
+        XE = Math.round(EE.top);
       return {
-        x: Pe,
-        y: Ne,
-        w: Math.round(ee.right) - Pe,
-        h: Math.round(ee.bottom) - Ne
+        x: mE,
+        y: XE,
+        w: Math.round(EE.right) - mE,
+        h: Math.round(EE.bottom) - XE
       }
     }
 
-    function Xe(ee, Pe, Ne) {
-      if (!(0, Qe.b)(ee)) return null;
-      const Me = ee.getBoundingClientRect(),
-        qe = Me.right <= 0 || Me.bottom <= 0 || Me.left >= Pe || Me.top >= Ne;
-      return Me.width < 1 || Me.height < 1 || qe ? null : function(ee, Pe) {
-        const Ne = {
-          left: Pe.left,
-          top: Pe.top,
-          right: Pe.right,
-          bottom: Pe.bottom
+    function oE(EE, mE, XE) {
+      if (!(0, CE.d)(EE)) return null;
+      const uE = EE.getBoundingClientRect(),
+        OE = uE.right <= 0 || uE.bottom <= 0 || uE.left >= mE || uE.top >= XE;
+      return uE.width < 1 || uE.height < 1 || OE ? null : function(EE, mE) {
+        const XE = {
+          left: mE.left,
+          top: mE.top,
+          right: mE.right,
+          bottom: mE.bottom
         };
-        for (let Me = ee.parentElement; Me && Me !== document.body; Me = Me.parentElement) {
-          const ee = getComputedStyle(Me);
-          if ("visible" === ee.overflowX && "visible" === ee.overflowY) continue;
-          const qe = Me.getBoundingClientRect();
-          if ("auto" !== ee.overflowX && "scroll" !== ee.overflowX && "auto" !== ee.overflowY && "scroll" !== ee.overflowY) {
-            if (Ne.left = Math.max(Ne.left, qe.left), Ne.top = Math.max(Ne.top, qe.top), Ne.right = Math.min(Ne.right, qe.right), Ne.bottom = Math.min(Ne.bottom, qe.bottom), Ne.right - Ne.left < 1 || Ne.bottom - Ne.top < 1) return null
-          } else if (Pe.left < qe.left - 1 || Pe.top < qe.top - 1 || Pe.right > qe.right + 1 || Pe.bottom > qe.bottom + 1) return null
+        for (let uE = EE.parentElement; uE && uE !== document.body; uE = uE.parentElement) {
+          const EE = getComputedStyle(uE);
+          if ("visible" === EE.overflowX && "visible" === EE.overflowY) continue;
+          const OE = uE.getBoundingClientRect();
+          if ("auto" !== EE.overflowX && "scroll" !== EE.overflowX && "auto" !== EE.overflowY && "scroll" !== EE.overflowY) {
+            if (XE.left = Math.max(XE.left, OE.left), XE.top = Math.max(XE.top, OE.top), XE.right = Math.min(XE.right, OE.right), XE.bottom = Math.min(XE.bottom, OE.bottom), XE.right - XE.left < 1 || XE.bottom - XE.top < 1) return null
+          } else if (mE.left < OE.left - 1 || mE.top < OE.top - 1 || mE.right > OE.right + 1 || mE.bottom > OE.bottom + 1) return null
         }
-        return Ne
-      }(ee, Me)
+        return XE
+      }(EE, uE)
     }
 
-    function de(ee, Pe, Ne) {
-      return document.elementFromPoint(Math.min(Pe - 1, Math.max(0, ee.x + ee.w / 2)), Math.min(Ne - 1, Math.max(0, ee.y + ee.h / 2)))
+    function JE(EE, mE, XE) {
+      return document.elementFromPoint(Math.min(mE - 1, Math.max(0, EE.x + EE.w / 2)), Math.min(XE - 1, Math.max(0, EE.y + EE.h / 2)))
     }
 
-    function Ve(ee, Pe, Ne, Me) {
-      for (let qe = ee; qe && !qe.contains(Pe); qe = qe.parentElement) {
-        if ("none" === getComputedStyle(qe).pointerEvents) continue;
-        const ee = qe.getBoundingClientRect();
-        if (ee.width * ee.height > Ne * Me * .5) return !0
+    function TE(EE, mE, XE, uE) {
+      for (let OE = EE; OE && !OE.contains(mE); OE = OE.parentElement) {
+        if ("none" === getComputedStyle(OE).pointerEvents) continue;
+        const EE = OE.getBoundingClientRect();
+        if (EE.width * EE.height > XE * uE * .5) return !0
       }
       return !1
     }
 
-    function Fe(ee) {
-      const Pe = document.createRange(),
-        Ne = [];
-      for (const qe of ee.childNodes) {
-        var Me;
-        if (qe.nodeType === Node.TEXT_NODE && null !== (Me = qe.textContent) && void 0 !== Me && Me.trim()) {
-          Pe.selectNodeContents(qe);
-          for (const ee of Pe.getClientRects()) ee.width >= 1 && ee.height >= 1 && Ne.push(He(ee))
+    function yE(EE) {
+      const mE = document.createRange(),
+        XE = [];
+      for (const OE of EE.childNodes) {
+        var uE;
+        if (OE.nodeType === Node.TEXT_NODE && null !== (uE = OE.textContent) && void 0 !== uE && uE.trim()) {
+          mE.selectNodeContents(OE);
+          for (const EE of mE.getClientRects()) EE.width >= 1 && EE.height >= 1 && XE.push(PE(EE))
         }
       }
-      return Ne
+      return XE
     }
-    var Se = Ne(1723);
-    const Ze = {
+    var bE = XE(1726);
+    const HE = {
       error: "#ff3b30",
       warn: "#ffcc00",
       ok: "#34c759"
     };
 
-    function je() {
-      const ee = document.createElement("div");
-      ee.id = me, ee.style.cssText = "position:fixed;inset:0;pointer-events:none;z-index:2147483647;font:bold 10px sans-serif";
-      const Pe = document.createElement("div"),
-        Ne = document.createElement("pre");
-      Ne.id = "touchAuditReport", Ne.style.cssText = "position:fixed;left:-10000px;top:0", ee.append(Pe, Ne), document.body.append(ee);
-      let Qe = "";
-      (0, Se.h)("touch", (() => Ne.textContent));
-      const je = () => {
-        const ee = !(0, qe.E)(),
-          me = function(ee) {
-            const Pe = window.innerWidth,
-              Ne = window.innerHeight,
-              Me = new Set(document.querySelectorAll(xe)),
-              qe = [],
-              ye = [];
-            for (const xe of document.body.querySelectorAll("*")) {
-              if (xe.closest(he)) continue;
-              if ([...xe.childNodes].some((ee => {
-                  var Pe;
-                  return ee.nodeType === Node.TEXT_NODE && (null === (Pe = ee.textContent) || void 0 === Pe ? void 0 : Pe.trim())
-                })) && !xe.closest("input, textarea, select") && ye.push(xe), xe.matches(Re)) {
-                qe.push(xe);
+    function hE() {
+      const EE = document.createElement("div");
+      EE.id = ME, EE.style.cssText = "position:fixed;inset:0;pointer-events:none;z-index:2147483647;font:bold 10px sans-serif";
+      const mE = document.createElement("div"),
+        XE = document.createElement("pre");
+      XE.id = "touchAuditReport", XE.style.cssText = "position:fixed;left:-10000px;top:0", EE.append(mE, XE), document.body.append(EE);
+      let CE = "";
+      (0, bE.e)("touch", (() => XE.textContent));
+      const hE = () => {
+        const EE = !(0, OE.u)(),
+          ME = function(EE) {
+            const mE = window.innerWidth,
+              XE = window.innerHeight,
+              uE = new Set(document.querySelectorAll(IE)),
+              OE = [],
+              pE = [];
+            for (const IE of document.body.querySelectorAll("*")) {
+              if (IE.closest(eE)) continue;
+              if ([...IE.childNodes].some((EE => {
+                  var mE;
+                  return EE.nodeType === Node.TEXT_NODE && (null === (mE = EE.textContent) || void 0 === mE ? void 0 : mE.trim())
+                })) && !IE.closest("input, textarea, select") && pE.push(IE), IE.matches(cE)) {
+                OE.push(IE);
                 continue
               }
-              const ee = getComputedStyle(xe);
-              if ("none" === ee.pointerEvents) continue;
-              const Pe = "pointer" === ee.cursor && (null === xe.parentElement || "pointer" !== getComputedStyle(xe.parentElement).cursor);
-              (Me.has(xe) || Pe) && qe.push(xe)
+              const EE = getComputedStyle(IE);
+              if ("none" === EE.pointerEvents) continue;
+              const mE = "pointer" === EE.cursor && (null === IE.parentElement || "pointer" !== getComputedStyle(IE.parentElement).cursor);
+              (uE.has(IE) || mE) && OE.push(IE)
             }
-            const Ye = [],
-              te = [],
-              le = new Map,
-              se = new Map;
-            for (const xe of qe) {
-              const Me = Xe(xe, Pe, Ne);
-              if (!Me) continue;
-              const ye = He(Me),
-                Qe = de(ye, Pe, Ne);
-              let me = null;
-              const he = xe.matches(Re) && Qe instanceof HTMLCanvasElement;
-              if (Qe && !xe.contains(Qe) && !he) {
-                const Me = qe.find((ee => ee !== xe && ee.contains(Qe) && !ee.contains(xe)));
-                if (ee && !Me || Ve(Qe, xe, Pe, Ne)) {
-                  te.push(`${ue(xe)} under ${ue(Qe)}`);
+            const lE = [],
+              UE = [],
+              DE = new Map,
+              qE = new Map;
+            for (const IE of OE) {
+              const uE = oE(IE, mE, XE);
+              if (!uE) continue;
+              const pE = PE(uE),
+                CE = JE(pE, mE, XE);
+              let ME = null;
+              const eE = IE.matches(cE) && CE instanceof HTMLCanvasElement;
+              if (CE && !IE.contains(CE) && !eE) {
+                const uE = OE.find((EE => EE !== IE && EE.contains(CE) && !EE.contains(IE)));
+                if (EE && !uE || TE(CE, IE, mE, XE)) {
+                  UE.push(`${AE(IE)} under ${AE(CE)}`);
                   continue
                 }
-                me = ue(null !== Me && void 0 !== Me ? Me : Qe)
+                ME = AE(null !== uE && void 0 !== uE ? uE : CE)
               }
-              let Fe = se.get(xe.parentElement);
-              void 0 === Fe && (Fe = se.size, se.set(xe.parentElement, Fe)), le.set(xe, Ye.length), Ye.push({
-                id: Ye.length,
-                label: ue(xe),
-                ...ye,
-                frequent: xe.matches(Le),
-                parent: Fe,
+              let yE = qE.get(IE.parentElement);
+              void 0 === yE && (yE = qE.size, qE.set(IE.parentElement, yE)), DE.set(IE, lE.length), lE.push({
+                id: lE.length,
+                label: AE(IE),
+                ...pE,
+                frequent: IE.matches(LE),
+                parent: yE,
                 ancestors: [],
-                coveredBy: me
+                coveredBy: ME
               })
             }
-            for (const [xe, Re] of le)
-              for (let ee = xe.parentElement; ee; ee = ee.parentElement) {
-                const Pe = le.get(ee);
-                void 0 !== Pe && Ye[Re].ancestors.push(Pe)
+            for (const [IE, cE] of DE)
+              for (let EE = IE.parentElement; EE; EE = EE.parentElement) {
+                const mE = DE.get(EE);
+                void 0 !== mE && lE[cE].ancestors.push(mE)
               }
-            const Qe = [];
-            for (const xe of ye) {
-              if (!Xe(xe, Pe, Ne)) continue;
-              const ee = Fe(xe);
-              if (0 === ee.length) continue;
-              const Me = de(ee[0], Pe, Ne);
-              if (Me && !xe.contains(Me) && !(Me instanceof HTMLCanvasElement) && Ve(Me, xe, Pe, Ne)) continue;
-              const qe = [];
-              for (let Pe = xe; Pe; Pe = Pe.parentElement) {
-                const ee = le.get(Pe);
-                void 0 !== ee && qe.push(ee)
+            const CE = [];
+            for (const IE of pE) {
+              if (!oE(IE, mE, XE)) continue;
+              const EE = yE(IE);
+              if (0 === EE.length) continue;
+              const uE = JE(EE[0], mE, XE);
+              if (uE && !IE.contains(uE) && !(uE instanceof HTMLCanvasElement) && TE(uE, IE, mE, XE)) continue;
+              const OE = [];
+              for (let mE = IE; mE; mE = mE.parentElement) {
+                const EE = DE.get(mE);
+                void 0 !== EE && OE.push(EE)
               }
-              const ye = "currentCSSZoom" in xe ? xe.currentCSSZoom : 1,
-                Ye = Math.round(parseFloat(getComputedStyle(xe).fontSize) * ye * 10) / 10;
-              Qe.push({
-                label: ue(xe),
-                size: Ye,
-                lines: ee,
-                within: qe
+              const pE = "currentCSSZoom" in IE ? IE.currentCSSZoom : 1,
+                lE = Math.round(parseFloat(getComputedStyle(IE).fontSize) * pE * 10) / 10;
+              CE.push({
+                label: AE(IE),
+                size: lE,
+                lines: EE,
+                within: OE
               })
             }
             return {
-              vw: Pe,
-              vh: Ne,
-              targets: Ye,
-              texts: Qe,
-              underOverlay: te
+              vw: mE,
+              vh: XE,
+              targets: lE,
+              texts: CE,
+              underOverlay: UE
             }
-          }(ee),
+          }(EE),
           {
-            vw: je,
-            vh: Ke,
-            targets: ze
-          } = me,
-          We = "inGame" === Me.d.get("gameState") && !ee && je > Ke,
-          ke = function(ee, Pe) {
+            vw: hE,
+            vh: jE,
+            targets: zE
+          } = ME,
+          QE = "inGame" === uE.e.get("gameState") && !EE && hE > jE,
+          SE = function(EE, mE) {
             let {
-              vw: Ne,
-              vh: Me,
-              targets: qe,
-              texts: se
-            } = ee;
-            const Qe = [],
-              xe = (ee, Pe, Ne, Me) => {
-                Qe.push({
-                  rule: ee,
-                  severity: Pe,
-                  label: Ne.label,
-                  id: Ne.id,
-                  detail: Me
+              vw: XE,
+              vh: uE,
+              targets: OE,
+              texts: qE
+            } = EE;
+            const CE = [],
+              IE = (EE, mE, XE, uE) => {
+                CE.push({
+                  rule: EE,
+                  severity: mE,
+                  label: XE.label,
+                  id: XE.id,
+                  detail: uE
                 })
               },
-              Re = Ye(Ne, Me);
-            for (const Ye of qe) {
-              const ee = Math.min(Ye.w, Ye.h);
-              if ((Ye.x < -1 || Ye.y < -1 || Ye.x + Ye.w > Ne + 1 || Ye.y + Ye.h > Me + 1) && xe("off-screen", "error", Ye, `${Ye.w}\xd7${Ye.h} at ${Ye.x},${Ye.y} runs off the ${Ne}\xd7${Me} screen`), null !== Ye.coveredBy && xe("covered", "error", Ye, `a tap on its centre lands on ${Ye.coveredBy}`), ee < ye.d.minTarget ? xe("too-small", Ye.ancestors.length > 0 ? "warn" : "error", Ye, `${Ye.w}\xd7${Ye.h}, under ${ye.d.minTarget} px`) : Ye.frequent && ee < ye.d.minFrequent && xe("small-frequent", "warn", Ye, `pressed constantly but ${Ye.w}\xd7${Ye.h}, under ${ye.d.minFrequent} px`), Pe && Ye.frequent) {
-                const ee = Ye.x + Ye.w / 2,
-                  Pe = Ye.y + Ye.h / 2,
-                  qe = Math.min(Math.hypot(ee, Me - Pe), Math.hypot(Ne - ee, Me - Pe));
-                qe > ye.d.reachPx && xe("out-of-reach", "warn", Ye, `centre ${Math.round(qe)} px from the nearer thumb, beyond ${ye.d.reachPx} px`)
+              cE = lE(XE, uE);
+            for (const lE of OE) {
+              const EE = Math.min(lE.w, lE.h);
+              if ((lE.x < -1 || lE.y < -1 || lE.x + lE.w > XE + 1 || lE.y + lE.h > uE + 1) && IE("off-screen", "error", lE, `${lE.w}\xd7${lE.h} at ${lE.x},${lE.y} runs off the ${XE}\xd7${uE} screen`), null !== lE.coveredBy && IE("covered", "error", lE, `a tap on its centre lands on ${lE.coveredBy}`), EE < pE.d.minTarget ? IE("too-small", lE.ancestors.length > 0 ? "warn" : "error", lE, `${lE.w}\xd7${lE.h}, under ${pE.d.minTarget} px`) : lE.frequent && EE < pE.d.minFrequent && IE("small-frequent", "warn", lE, `pressed constantly but ${lE.w}\xd7${lE.h}, under ${pE.d.minFrequent} px`), mE && lE.frequent) {
+                const EE = lE.x + lE.w / 2,
+                  mE = lE.y + lE.h / 2,
+                  OE = Math.min(Math.hypot(EE, uE - mE), Math.hypot(XE - EE, uE - mE));
+                OE > pE.d.reachPx && IE("out-of-reach", "warn", lE, `centre ${Math.round(OE)} px from the nearer thumb, beyond ${pE.d.reachPx} px`)
               }
-              Pe && le(Ye, Re) > 0 && xe("in-play-area", "warn", Ye, "in the middle of the screen, where players look and tap to play")
+              mE && DE(lE, cE) > 0 && IE("in-play-area", "warn", lE, "in the middle of the screen, where players look and tap to play")
             }
-            for (let Ye = 0; Ye < qe.length; Ye++)
-              for (let ee = Ye + 1; ee < qe.length; ee++) {
-                const Pe = qe[Ye],
-                  Ne = qe[ee];
-                if (Pe.ancestors.includes(Ne.id) || Ne.ancestors.includes(Pe.id)) continue;
-                const Me = Math.round(te(Pe, Ne)),
-                  se = Pe.parent === Ne.parent && (0 === Me || Pe.w === Ne.w && Pe.h === Ne.h);
-                le(Pe, Ne) > 1 ? (xe("overlap", "error", Pe, `overlaps ${Ne.label}: a tap there is ambiguous`), xe("overlap", "error", Ne, `overlaps ${Pe.label}: a tap there is ambiguous`)) : !se && Me < ye.d.minGap && (xe("crowded", "warn", Pe, `${Me} px from ${Ne.label}, under ${ye.d.minGap} px`), xe("crowded", "warn", Ne, `${Me} px from ${Pe.label}, under ${ye.d.minGap} px`))
+            for (let lE = 0; lE < OE.length; lE++)
+              for (let EE = lE + 1; EE < OE.length; EE++) {
+                const mE = OE[lE],
+                  XE = OE[EE];
+                if (mE.ancestors.includes(XE.id) || XE.ancestors.includes(mE.id)) continue;
+                const uE = Math.round(UE(mE, XE)),
+                  qE = mE.parent === XE.parent && (0 === uE || mE.w === XE.w && mE.h === XE.h);
+                DE(mE, XE) > 1 ? (IE("overlap", "error", mE, `overlaps ${XE.label}: a tap there is ambiguous`), IE("overlap", "error", XE, `overlaps ${mE.label}: a tap there is ambiguous`)) : !qE && uE < pE.d.minGap && (IE("crowded", "warn", mE, `${uE} px from ${XE.label}, under ${pE.d.minGap} px`), IE("crowded", "warn", XE, `${uE} px from ${mE.label}, under ${pE.d.minGap} px`))
               }
-            for (const Ye of se) {
-              Ye.size < ye.d.minText && Qe.push({
+            for (const lE of qE) {
+              lE.size < pE.d.minText && CE.push({
                 rule: "small-text",
                 severity: "warn",
-                label: Ye.label,
+                label: lE.label,
                 id: null,
-                detail: `${Ye.size} px text, under ${ye.d.minText} px`
+                detail: `${lE.size} px text, under ${pE.d.minText} px`
               });
-              for (const ee of qe) {
-                const Pe = Ye.lines.some((Pe => le(Pe, ee) > 1));
-                !Ye.within.includes(ee.id) && Pe && xe("text-over-target", "warn", ee, `${Ye.label} lies over it: a tap there may miss, and the text hides the control`)
+              for (const EE of OE) {
+                const mE = lE.lines.some((mE => DE(mE, EE) > 1));
+                !lE.within.includes(EE.id) && mE && IE("text-over-target", "warn", EE, `${lE.label} lies over it: a tap there may miss, and the text hides the control`)
               }
             }
-            return Qe
-          }(me, We);
-        let De = `<svg width="${je}" height="${Ke}" style="position:absolute;inset:0">`;
-        if (We) {
-          for (const Pe of [0, je]) De += `<circle cx="${Pe}" cy="${Ke}" r="${ye.d.reachPx}" fill="rgba(52,199,89,0.1)" stroke="#34c759" stroke-dasharray="6 4"/>`;
-          const ee = Ye(je, Ke);
-          De += `<rect x="${ee.x}" y="${ee.y}" width="${ee.w}" height="${ee.h}" fill="none" stroke="#fff" stroke-dasharray="4 4"/>`
+            return CE
+          }(ME, QE);
+        let iE = `<svg width="${hE}" height="${jE}" style="position:absolute;inset:0">`;
+        if (QE) {
+          for (const mE of [0, hE]) iE += `<circle cx="${mE}" cy="${jE}" r="${pE.d.reachPx}" fill="rgba(52,199,89,0.1)" stroke="#34c759" stroke-dasharray="6 4"/>`;
+          const EE = lE(hE, jE);
+          iE += `<rect x="${EE.x}" y="${EE.y}" width="${EE.w}" height="${EE.h}" fill="none" stroke="#fff" stroke-dasharray="4 4"/>`
         }
-        Pe.innerHTML = `${De}</svg>`;
-        for (const Ne of ze) {
-          const ee = Ze[se(Ne.id, ke)],
-            Me = document.createElement("div");
-          Me.style.cssText = `position:absolute;left:${Ne.x}px;top:${Ne.y}px;width:${Ne.w}px;height:${Ne.h}px;box-sizing:border-box;border:2px solid ${ee}`;
-          const qe = document.createElement("span");
-          qe.textContent = `${Ne.w}\xd7${Ne.h}`, qe.style.cssText = `position:absolute;left:0;top:0;padding:0 2px;background:${ee};color:#000`, Me.append(qe), Pe.append(Me)
+        mE.innerHTML = `${iE}</svg>`;
+        for (const XE of zE) {
+          const EE = HE[qE(XE.id, SE)],
+            uE = document.createElement("div");
+          uE.style.cssText = `position:absolute;left:${XE.x}px;top:${XE.y}px;width:${XE.w}px;height:${XE.h}px;box-sizing:border-box;border:2px solid ${EE}`;
+          const OE = document.createElement("span");
+          OE.textContent = `${XE.w}\xd7${XE.h}`, OE.style.cssText = `position:absolute;left:0;top:0;padding:0 2px;background:${EE};color:#000`, uE.append(OE), mE.append(uE)
         }
-        const Je = ke.filter((ee => "error" === ee.severity)),
-          ve = ke.filter((ee => "warn" === ee.severity)),
-          pe = ze.map((ee => Math.min(ee.w, ee.h))),
-          Ae = `touch audit ${je}\xd7${Ke}${We?", game HUD":""}: ${ze.length} targets${pe.length>0?`, smallest ${Math.min(...pe)} px`:""}, ${Je.length} errors, ${ve.length} warnings`;
-        Ne.textContent = [Ae, ...[...Je, ...ve].map((ee => `${ee.severity} ${ee.rule}: ${ee.label}: ${ee.detail}`)), ...me.underOverlay.map((ee => `left out: ${ee}`)), "targets:", ...ze.map((ee => `${ee.label} ${ee.w}\xd7${ee.h} at ${ee.x},${ee.y}${ee.frequent?" (frequent)":""}`))].join("\n"), Ae !== Qe && (Qe = Ae, (0, Se.l)("touch", Ae))
+        const sE = SE.filter((EE => "error" === EE.severity)),
+          RE = SE.filter((EE => "warn" === EE.severity)),
+          BE = zE.map((EE => Math.min(EE.w, EE.h))),
+          fE = `touch audit ${hE}\xd7${jE}${QE?", game HUD":""}: ${zE.length} targets${BE.length>0?`, smallest ${Math.min(...BE)} px`:""}, ${sE.length} errors, ${RE.length} warnings`;
+        XE.textContent = [fE, ...[...sE, ...RE].map((EE => `${EE.severity} ${EE.rule}: ${EE.label}: ${EE.detail}`)), ...ME.underOverlay.map((EE => `left out: ${EE}`)), "targets:", ...zE.map((EE => `${EE.label} ${EE.w}\xd7${EE.h} at ${EE.x},${EE.y}${EE.frequent?" (frequent)":""}`))].join("\n"), fE !== CE && (CE = fE, (0, bE.f)("touch", fE))
       };
-      je(), setInterval(je, 2e3)
+      hE(), setInterval(hE, 2e3)
     }
   },
-  7697: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Me
+  7681: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => uE
     });
-    const Me = {
+    const uE = {
       minTarget: 44,
       minFrequent: 60,
       minGap: 8,
@@ -307,4 +307,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const EE in modules) Object.freeze(modules[EE]);
