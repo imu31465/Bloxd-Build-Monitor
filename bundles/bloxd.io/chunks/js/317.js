@@ -1,229 +1,229 @@
 export const id = 317;
 export const ids = [317];
 export const modules = {
-  41157: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      rasterNametag: () => Ye
+  41406: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      rasterNametag: () => wk
     });
-    var Me = Ne(41166),
-      qe = Ne(41175),
-      ye = Ne(41278);
-    async function Ye(ee) {
-      var Pe;
-      await ye.k.load();
-      const Ne = {
-          name: ee.name,
+    var rk = jk(41415),
+      Yk = jk(41420),
+      Qk = jk(41522);
+    async function wk(kk) {
+      var Rk;
+      await Qk.k.load();
+      const jk = {
+          name: kk.name,
           info: null,
-          colour: null !== (Pe = ee.nameColour) && void 0 !== Pe ? Pe : "default",
-          ranks: ee.ranks,
+          colour: null !== (Rk = kk.nameColour) && void 0 !== Rk ? Rk : "default",
+          ranks: kk.ranks,
           effects: [],
           health: null,
-          sl: null,
+          MT: null,
           hideNameSeed: null,
-          player: !ee.isYou && void 0 === ee.relation
+          player: !kk.isYou && void 0 === kk.relation
         },
-        Ye = document.createElement("canvas");
-      Ye.getContext("2d", {
+        wk = document.createElement("canvas");
+      wk.getContext("2d", {
         willReadFrequently: !0
       });
-      const [te, le] = (0, qe.c)((0, qe.f)(Me.b.Nametag, Ne), Ye, !0);
-      return 0 === te || 0 === le ? null : {
-        src: Ye.toDataURL("image/png"),
-        width: te,
-        height: le
+      const [Tk, ck] = (0, Yk.d)((0, Yk.f)(rk.d.Nametag, jk), wk, !0);
+      return 0 === Tk || 0 === ck ? null : {
+        src: wk.toDataURL("image/png"),
+        width: Tk,
+        height: ck
       }
     }
   },
-  41121: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      capturePreviewPicture: () => We,
-      holdPreviewsLow: () => ye.d,
-      openLiveFigure: () => ze,
-      pageRenderBackend: () => Ve.Q,
-      rasterNametag: () => de.rasterNametag,
-      yoursOnly: () => Fe
+  41371: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      capturePreviewPicture: () => pk,
+      holdPreviewsLow: () => Qk.g,
+      openLiveFigure: () => ak,
+      pageRenderBackend: () => dk.K,
+      rasterNametag: () => Ik.rasterNametag,
+      yoursOnly: () => lk
     });
-    var Me = Ne(4885),
-      qe = Ne(38992),
-      ye = Ne(41129),
-      Ye = Ne(41137),
-      te = Ne(5667),
-      le = Ne(6479);
-    var se = Ne(41143),
-      Qe = Ne(41147);
-    const xe = 16,
-      Re = 40;
-    let Le = null;
+    var rk = jk(4904),
+      Yk = jk(39173),
+      Qk = jk(41380),
+      wk = jk(41384),
+      Tk = jk(5612),
+      ck = jk(6469);
+    var yk = jk(41393),
+      Uk = jk(41396);
+    const Ak = 16,
+      Ck = 40;
+    let Ek = null;
 
-    function me(ee, Pe) {
+    function Gk(kk, Rk) {
       let {
-        canvas: Ne,
-        x: Me,
-        width: qe
-      } = ee;
-      if (0 === qe || 0 === Ne.height) return null;
-      if (Le ??= document.createElement("canvas").getContext("2d", {
+        canvas: jk,
+        x: rk,
+        width: Yk
+      } = kk;
+      if (0 === Yk || 0 === jk.height) return null;
+      if (Ek ??= document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
-        }), null === Le) return null;
-      const ye = Le.canvas;
-      ye.height = Math.min(Ne.height, Pe), ye.width = Math.max(1, Math.round(qe * ye.height / Ne.height));
-      const Ye = Le;
-      return Ye.imageSmoothingQuality = "high", Ye.drawImage(Ne, Me, 0, qe, Ne.height, 0, 0, ye.width, ye.height), {
-        cols: ye.width,
-        rows: ye.height,
-        pixels: Ye.getImageData(0, 0, ye.width, ye.height).data
+        }), null === Ek) return null;
+      const Qk = Ek.canvas;
+      Qk.height = Math.min(jk.height, Rk), Qk.width = Math.max(1, Math.round(Yk * Qk.height / jk.height));
+      const wk = Ek;
+      return wk.imageSmoothingQuality = "high", wk.drawImage(jk, rk, 0, Yk, jk.height, 0, 0, Qk.width, Qk.height), {
+        cols: Qk.width,
+        rows: Qk.height,
+        pixels: wk.getImageData(0, 0, Qk.width, Qk.height).data
       }
     }
-    var he = Ne(792),
-      ue = Ne(4578);
-    const He = 30,
-      Xe = 1e4;
-    var de = Ne(41157),
-      Ve = Ne(41307);
-    const Fe = !1,
-      Se = (Ze = {
-        joinedAt: ye.C,
-        playable: ye.G
+    var Lk = jk(791),
+      Dk = jk(4602);
+    const bk = 30,
+      Bk = 1e4;
+    var Ik = jk(41406),
+      dk = jk(41548);
+    const lk = !1,
+      Sk = (qk = {
+        joinedAt: Qk.x,
+        playable: Qk.B
       }, {
         minGapMs: () => {
-          const ee = Ze.joinedAt();
-          return null !== ee && je() - ee >= 1500 && !Ze.playable() ? 1e3 : 250
+          const kk = qk.joinedAt();
+          return null !== kk && nk() - kk >= 1500 && !qk.playable() ? 1e3 : 250
         },
-        now: je = () => performance.now()
+        now: nk = () => performance.now()
       });
-    var Ze, je;
-    const Ke = Ye.b * le.f / le.d;
+    var qk, nk;
+    const Kk = wk.d * ck.e / ck.c;
 
-    function ze(ee, Pe, Ne, le) {
-      const Le = qe.f.openCharacter(ee, "player");
-      let de = !1,
-        Ve = !1,
-        Fe = null,
-        Ze = {
-          alpha: Me.d.player.yaw,
-          beta: Me.d.player.pitch
+    function ak(kk, Rk, jk, ck) {
+      const Ek = Yk.f.openCharacter(kk, "player");
+      let Ik = !1,
+        dk = !1,
+        lk = null,
+        qk = {
+          alpha: rk.e.player.yaw,
+          beta: rk.e.player.pitch
         };
-      let je = null,
-        ze = null;
-      const We = async () => {
-        const ee = Le.dev.canvas(),
-          Pe = await (Me = () => ee.isConnected && function(ee) {
-            const Pe = me((0, se.d)(ee), xe);
-            return null !== Pe && (0, Qe.d)(Pe.pixels)
-          }(ee), qe = ye.c, Ye = () => !de && Le.isReady(), te = Se, new Promise((ee => {
-            let Pe = Number.NEGATIVE_INFINITY;
-            const Ne = () => {
-              qe((() => {
+      let nk = null,
+        ak = null;
+      const pk = async () => {
+        const kk = Ek.dev.canvas(),
+          Rk = await (rk = () => kk.isConnected && function(kk) {
+            const Rk = Gk((0, yk.b)(kk), Ak);
+            return null !== Rk && (0, Uk.d)(Rk.pixels)
+          }(kk), Yk = Qk.e, wk = () => !Ik && Ek.isReady(), Tk = Sk, new Promise((kk => {
+            let Rk = Number.NEGATIVE_INFINITY;
+            const jk = () => {
+              Yk((() => {
                 try {
-                  if (!Ye()) return void ee(!1);
-                  const qe = te.now(),
-                    ye = "function" === typeof te.minGapMs ? te.minGapMs() : te.minGapMs;
-                  if (qe - Pe >= ye && (Pe = qe, Me())) return void ee(!0);
-                  Ne()
-                } catch (qe) {
-                  console.warn("[loading-character] couldn't read a figure's frame", qe), ee(!1)
+                  if (!wk()) return void kk(!1);
+                  const Yk = Tk.now(),
+                    Qk = "function" === typeof Tk.minGapMs ? Tk.minGapMs() : Tk.minGapMs;
+                  if (Yk - Rk >= Qk && (Rk = Yk, rk())) return void kk(!0);
+                  jk()
+                } catch (Yk) {
+                  console.warn("[loading-character] couldn't read a figure's frame", Yk), kk(!1)
                 }
               }))
             };
-            Ne()
+            jk()
           })));
-        var Me, qe, Ye, te;
-        return !Pe || de || Ve || (Ve = !0, Ne(!0)), Pe
+        var rk, Yk, wk, Tk;
+        return !Rk || Ik || dk || (dk = !0, jk(!0)), Rk
       };
-      return Le.ready.then((() => !de && function(ee, Pe, Ne) {
-        for (const Ye of he.p) {
-          var Me;
-          ee.setCosmetic(Ye, null !== (Me = Pe.cosmetics[Ye]) && void 0 !== Me ? Me : (0, ue.b)(Ye))
+      return Ek.ready.then((() => !Ik && function(kk, Rk, jk) {
+        for (const wk of Lk.u) {
+          var rk;
+          kk.setCosmetic(wk, null !== (rk = Rk.cosmetics[wk]) && void 0 !== rk ? rk : (0, Dk.c)(wk))
         }
-        const qe = Promise.all(he.p.map((Pe => ee.untilDrawn(Pe)))).then((() => !0)),
-          ye = new Promise((ee => {
+        const Yk = Promise.all(Lk.u.map((Rk => kk.untilDrawn(Rk)))).then((() => !0)),
+          Qk = new Promise((kk => {
             setTimeout((() => {
-              Ne((() => {
-                ee(!1)
+              jk((() => {
+                kk(!1)
               }))
-            }), Xe)
+            }), Bk)
           }));
-        return Promise.race([qe, ye])
-      }(Le, Pe, ye.c))).then((async ee => {
-        if (!de && Le.isReady() && await We() && ee) return (0, se.g)(Le.dev.canvas(), (() => !de && Le.isReady()), le, He)
-      })).catch((ee => {
-        console.warn("[loading-character] a figure couldn't draw", ee)
+        return Promise.race([Yk, Qk])
+      }(Ek, Rk, Qk.e))).then((async kk => {
+        if (!Ik && Ek.isReady() && await pk() && kk) return (0, yk.c)(Ek.dev.canvas(), (() => !Ik && Ek.isReady()), ck, bk)
+      })).catch((kk => {
+        console.warn("[loading-character] a figure couldn't draw", kk)
       })), {
-        resize: (ee, Pe) => {
-          const Me = (0, Ye.d)(ee, Pe, window.devicePixelRatio, void 0, Ke),
-            qe = null !== Fe && (Fe[0] !== Me[0] || Fe[1] !== Me[1]);
-          Fe = Me, Le.resize(ee, Pe, Ke), qe && Ve && (Ve = !1, Ne(!1), We())
+        resize: (kk, Rk) => {
+          const rk = (0, wk.f)(kk, Rk, window.devicePixelRatio, void 0, Kk),
+            Yk = null !== lk && (lk[0] !== rk[0] || lk[1] !== rk[1]);
+          lk = rk, Ek.resize(kk, Rk, Kk), Yk && dk && (dk = !1, jk(!1), pk())
         },
-        turn: (ee, Pe) => {
-          !de && Le.isReady() && ((ee, Pe) => {
-            Ze = (0, te.i)(Ze, ee, Pe), Le.setOrbit({
-              yaw: Ze.alpha,
-              pitch: Ze.beta
+        turn: (kk, Rk) => {
+          !Ik && Ek.isReady() && ((kk, Rk) => {
+            qk = (0, Tk.h)(qk, kk, Rk), Ek.setOrbit({
+              yaw: qk.alpha,
+              pitch: qk.beta
             })
-          })(ee, Pe)
+          })(kk, Rk)
         },
         readHitMask: () => {
-          var ee;
-          null === (ee = ze) || void 0 === ee || ee();
-          const Pe = ee => {
-            ze = (0, ye.c)((() => {
-              ze = null;
-              const Ne = Le.dev.canvas(),
-                Me = !de && Le.isReady() && Ne.isConnected ? function(ee) {
-                  const Pe = me({
-                    canvas: ee,
+          var kk;
+          null === (kk = ak) || void 0 === kk || kk();
+          const Rk = kk => {
+            ak = (0, Qk.e)((() => {
+              ak = null;
+              const jk = Ek.dev.canvas(),
+                rk = !Ik && Ek.isReady() && jk.isConnected ? function(kk) {
+                  const Rk = Gk({
+                    canvas: kk,
                     x: 0,
-                    width: ee.width
-                  }, Re);
-                  if (null === Pe || !(0, Qe.d)(Pe.pixels)) return null;
-                  const Ne = new Uint8Array(Pe.cols * Pe.rows);
-                  for (let Me = 0; Me < Ne.length; Me++) Ne[Me] = 0 !== Pe.pixels[4 * Me + 3] ? 1 : 0;
+                    width: kk.width
+                  }, Ck);
+                  if (null === Rk || !(0, Uk.d)(Rk.pixels)) return null;
+                  const jk = new Uint8Array(Rk.cols * Rk.rows);
+                  for (let rk = 0; rk < jk.length; rk++) jk[rk] = 0 !== Rk.pixels[4 * rk + 3] ? 1 : 0;
                   return {
-                    cols: Pe.cols,
-                    rows: Pe.rows,
-                    drawn: Ne
+                    cols: Rk.cols,
+                    rows: Rk.rows,
+                    drawn: jk
                   }
-                }(Ne) : null;
-              null !== Me ? je = Me : ee > 1 && !de && Pe(ee - 1)
+                }(jk) : null;
+              null !== rk ? nk = rk : kk > 1 && !Ik && Rk(kk - 1)
             }))
           };
-          Pe(He)
+          Rk(bk)
         },
-        hitMask: () => je,
+        hitMask: () => nk,
         close: () => {
-          var ee;
-          de = !0, null === (ee = ze) || void 0 === ee || ee(), Le.close()
+          var kk;
+          Ik = !0, null === (kk = ak) || void 0 === kk || kk(), Ek.close()
         }
       }
     }
 
-    function We(ee, Pe) {
-      return new Promise((Ne => {
-        const Me = qe => {
-          (0, ye.c)((() => {
-            if (!Pe()) return void Ne(null);
-            const ye = ee.isConnected ? (0, se.j)((0, se.d)(ee)) : null;
-            null !== ye || qe <= 1 || !ee.isConnected ? Ne(ye) : Me(qe - 1)
+    function pk(kk, Rk) {
+      return new Promise((jk => {
+        const rk = Yk => {
+          (0, Qk.e)((() => {
+            if (!Rk()) return void jk(null);
+            const Qk = kk.isConnected ? (0, yk.f)((0, yk.b)(kk)) : null;
+            null !== Qk || Yk <= 1 || !kk.isConnected ? jk(Qk) : rk(Yk - 1)
           }))
         };
-        Me(He)
+        rk(bk)
       }))
     }
   },
-  41137: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => Me,
-      d: () => ye
+  41384: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => rk,
+      f: () => Qk
     });
-    const Me = 4e5,
-      qe = 2;
+    const rk = 4e5,
+      Yk = 2;
 
-    function ye(ee, Pe, Ne) {
-      let [ye, Ye] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [ee, Pe], te = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Me, le = Math.min(Number.isFinite(Ne) && Ne > 0 ? Ne : 1, qe);
-      const se = Math.max(0, ye, ee) * Math.max(0, Ye, Pe) * le * le;
-      return se > te && (le *= Math.sqrt(te / se)), [Math.max(1, Math.floor(Math.max(0, ee) * le)), Math.max(1, Math.floor(Math.max(0, Pe) * le))]
+    function Qk(kk, Rk, jk) {
+      let [Qk, wk] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [kk, Rk], Tk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : rk, ck = Math.min(Number.isFinite(jk) && jk > 0 ? jk : 1, Yk);
+      const yk = Math.max(0, Qk, kk) * Math.max(0, wk, Rk) * ck * ck;
+      return yk > Tk && (ck *= Math.sqrt(Tk / yk)), [Math.max(1, Math.floor(Math.max(0, kk) * ck)), Math.max(1, Math.floor(Math.max(0, Rk) * ck))]
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

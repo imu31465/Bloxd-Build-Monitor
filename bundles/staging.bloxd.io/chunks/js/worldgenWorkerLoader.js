@@ -1,48 +1,48 @@
 export const id = 101;
 export const ids = [101];
 export const modules = {
-  56072: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => ye,
-      e: () => qe
+  56353: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Qk,
+      f: () => Yk
     });
-    let Me = 0;
+    let rk = 0;
 
-    function qe() {
-      return Me
+    function Yk() {
+      return rk
     }
 
-    function ye(ee) {
-      Me++;
-      let Pe = !1;
-      const Ne = ee.terminate.bind(ee);
-      return ee.terminate = () => {
-        Pe || (Pe = !0, Me--), Ne()
-      }, ee
+    function Qk(kk) {
+      rk++;
+      let Rk = !1;
+      const jk = kk.terminate.bind(kk);
+      return kk.terminate = () => {
+        Rk || (Rk = !0, rk--), jk()
+      }, kk
     }
   },
-  41152: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => qe
+  41398: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => Yk
     });
-    const Me = {
-      wait: function(ee) {
-        return new Promise((Pe => {
-          setTimeout(Pe, ee)
+    const rk = {
+      wait: function(kk) {
+        return new Promise((Rk => {
+          setTimeout(Rk, kk)
         }))
       },
       stallMs: 2e4
     };
-    class qe {
-      constructor(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Me;
-        this.url = ee, this.options = Pe, this.timing = Ne, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = ee
+    class Yk {
+      constructor(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : rk;
+        this.url = kk, this.options = Rk, this.timing = jk, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = kk
       }
       ready() {
         if (null === this.fetched) {
-          const ee = new AbortController;
-          this.fetchAbort = ee, this.fetched = this.fetchWithRetries(ee.signal).then((Pe => (this.fetchAbort === ee && (this.fetchAbort = null), Pe)))
+          const kk = new AbortController;
+          this.fetchAbort = kk, this.fetched = this.fetchWithRetries(kk.signal).then((Rk => (this.fetchAbort === kk && (this.fetchAbort = null), Rk)))
         }
         return this.fetched
       }
@@ -58,87 +58,87 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(ee) {
-        for (let Pe = 0;; Pe++) {
-          const Ne = new URL(this.url);
-          if (Pe > 0 && Ne.searchParams.set("cache-bust", `${Date.now()}-${Pe}`), await this.fetchWhole(Ne, ee)) return this.scriptUrl = Ne, !0;
-          if (Pe >= 3 || ee.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** Pe), ee.aborted) return !1
+      async fetchWithRetries(kk) {
+        for (let Rk = 0;; Rk++) {
+          const jk = new URL(this.url);
+          if (Rk > 0 && jk.searchParams.set("cache-bust", `${Date.now()}-${Rk}`), await this.fetchWhole(jk, kk)) return this.scriptUrl = jk, !0;
+          if (Rk >= 3 || kk.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** Rk), kk.aborted) return !1
         }
       }
-      async fetchWhole(ee, Pe) {
-        const Ne = new AbortController;
-        let Me;
-        const qe = () => {
-            clearTimeout(Me), Me = setTimeout((() => {
-              Ne.abort()
+      async fetchWhole(kk, Rk) {
+        const jk = new AbortController;
+        let rk;
+        const Yk = () => {
+            clearTimeout(rk), rk = setTimeout((() => {
+              jk.abort()
             }), this.timing.stallMs)
           },
-          ye = () => {
-            Ne.abort()
+          Qk = () => {
+            jk.abort()
           };
-        Pe.addEventListener("abort", ye, {
+        Rk.addEventListener("abort", Qk, {
           once: !0
-        }), qe();
+        }), Yk();
         try {
-          var Ye;
-          const Pe = await fetch(ee, {
-            signal: Ne.signal
+          var wk;
+          const Rk = await fetch(kk, {
+            signal: jk.signal
           });
-          if (!Pe.ok) return !1;
-          const Me = null === (Ye = Pe.body) || void 0 === Ye ? void 0 : Ye.getReader();
-          if (!Me) return !1;
+          if (!Rk.ok) return !1;
+          const rk = null === (wk = Rk.body) || void 0 === wk ? void 0 : wk.getReader();
+          if (!rk) return !1;
           for (;;) {
             const {
-              done: ee
-            } = await Me.read();
-            if (ee) return !0;
-            qe()
+              done: kk
+            } = await rk.read();
+            if (kk) return !0;
+            Yk()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(Me), Pe.removeEventListener("abort", ye)
+          clearTimeout(rk), Rk.removeEventListener("abort", Qk)
         }
       }
     }
   },
-  56069: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      createWorldgenWorker: () => xe,
-      prefetchWorldgenWorker: () => le,
-      stopWorldgenWorkerPrefetch: () => se,
-      worldgenWorkerReady: () => te,
-      worldgenWorkerScriptUrl: () => Qe
+  56351: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      createWorldgenWorker: () => Ak,
+      prefetchWorldgenWorker: () => ck,
+      stopWorldgenWorkerPrefetch: () => yk,
+      worldgenWorkerReady: () => Tk,
+      worldgenWorkerScriptUrl: () => Uk
     });
-    var Me = Ne(56072);
-    const qe = new(Ne(41152).c)(new URL(Ne.p + Ne.u(100), Ne.b), {
+    var rk = jk(56353);
+    const Yk = new(jk(41398).c)(new URL(jk.p + jk.u(100), jk.b), {
       name: "worldgenWorker",
       type: "module"
     });
-    let ye = !1,
-      Ye = !1;
+    let Qk = !1,
+      wk = !1;
 
-    function te() {
-      return ye = !0, qe.ready()
+    function Tk() {
+      return Qk = !0, Yk.ready()
     }
 
-    function le() {
-      qe.ready()
+    function ck() {
+      Yk.ready()
     }
 
-    function se() {
-      ye || Ye || (Ye = !0, qe.cancel())
+    function yk() {
+      Qk || wk || (wk = !0, Yk.cancel())
     }
 
-    function Qe() {
-      return qe.href
+    function Uk() {
+      return Yk.href
     }
 
-    function xe() {
-      return (0, Me.d)(qe.start())
+    function Ak() {
+      return (0, rk.d)(Yk.start())
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

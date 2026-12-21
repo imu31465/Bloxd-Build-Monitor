@@ -1,46 +1,46 @@
 export const id = 376;
 export const ids = [376];
 export const modules = {
-  55405: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      handleLobbyPromoMessage: () => Qe
+  55665: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      handleLobbyPromoMessage: () => Uk
     });
-    var Me = Ne(1005),
-      qe = Ne(42172),
-      ye = Ne(2640),
-      Ye = Ne(1775);
-    const te = 6e5;
+    var rk = jk(1018),
+      Yk = jk(42392),
+      Qk = jk(2604),
+      wk = jk(1760);
+    const Tk = 6e5;
 
-    function le(ee) {
-      null !== (0, qe.q)(ee) && (0, Ye.u)(Me.r, {
-        maxAgeMs: te
-      }).catch((() => null)).then((ee => {
-        null !== ee && ye.gameBridge.send("setLobbyPromoShown", ee)
+    function ck(kk) {
+      null !== (0, Yk.n)(kk) && (0, wk.x)(rk.w, {
+        maxAgeMs: Tk
+      }).catch((() => null)).then((kk => {
+        null !== kk && Qk.gameBridge.send("setLobbyPromoShown", kk)
       }))
     }
-    let se = !1;
+    let yk = !1;
 
-    function Qe(ee, Pe) {
-      ee === qe.g ? le(Pe) : ee === qe.j ? function(ee) {
-        const Pe = (0, qe.q)(ee);
-        null !== Pe && (se = !0, Ne.e(263).then((() => Ne(66615))).then((ee => {
+    function Uk(kk, Rk) {
+      kk === Yk.f ? ck(Rk) : kk === Yk.g ? function(kk) {
+        const Rk = (0, Yk.n)(kk);
+        null !== Rk && (yk = !0, jk.e(263).then((() => jk(66913))).then((kk => {
           let {
-            openLobbyPromoPopup: Ne
-          } = ee;
-          Ne(Pe.pack)
-        })).catch((ee => {
-          console.error("Lobby promo popup failed to load", ee)
+            openLobbyPromoPopup: jk
+          } = kk;
+          jk(Rk.pack)
+        })).catch((kk => {
+          console.error("Lobby promo popup failed to load", kk)
         })))
-      }(Pe) : ee === qe.e && se && Ne.e(263).then((() => Ne(66615))).then((ee => {
+      }(Rk) : kk === Yk.c && yk && jk.e(263).then((() => jk(66913))).then((kk => {
         let {
-          closeLobbyPromoPopup: Pe
-        } = ee;
-        Pe()
-      })).catch((ee => {
-        console.error("Lobby promo popup failed to load", ee)
+          closeLobbyPromoPopup: Rk
+        } = kk;
+        Rk()
+      })).catch((kk => {
+        console.error("Lobby promo popup failed to load", kk)
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

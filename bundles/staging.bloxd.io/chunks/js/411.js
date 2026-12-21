@@ -1,336 +1,336 @@
 export const id = 411;
 export const ids = [411];
 export const modules = {
-  66605: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      WorldCodeAiOutOfUsage: () => Ke
+  66898: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      WorldCodeAiOutOfUsage: () => Kk
     });
-    var Me = Ne(64),
-      qe = Ne(1373),
-      ye = Ne.n(qe),
-      Ye = Ne(1535),
-      te = Ne(1974),
-      le = Ne(2842),
-      se = Ne(1658),
-      Qe = Ne(1449),
-      xe = Ne(1874),
-      Re = Ne(55356),
-      Le = Ne(55349),
-      me = Ne(2006),
-      he = Ne(1464),
-      ue = Ne(4620);
-    const He = new class {
+    var rk = jk(76),
+      Yk = jk(1383),
+      Qk = jk.n(Yk),
+      wk = jk(1528),
+      Tk = jk(1970),
+      ck = jk(2782),
+      yk = jk(1642),
+      Uk = jk(1445),
+      Ak = jk(1867),
+      Ck = jk(55608),
+      Ek = jk(55603),
+      Gk = jk(2015),
+      Lk = jk(1463),
+      Dk = jk(4655);
+    const bk = new class {
       constructor() {
         this.unanswered = new Map
       }
-      async buy(ee, Pe) {
-        const Ne = await he.userContextManager.getCurrentUserContext(),
-          Me = this.unanswered.get(Ne.whamm),
-          qe = (null === Me || void 0 === Me ? void 0 : Me.gems) === ee && Me.usagePointsPerGem === Pe ? Me : {
+      async buy(kk, Rk) {
+        const jk = await Lk.userContextManager.getCurrentUserContext(),
+          rk = this.unanswered.get(jk.whamm),
+          Yk = (null === rk || void 0 === rk ? void 0 : rk.gems) === kk && rk.usagePointsPerGem === Rk ? rk : {
             purchaseId: crypto.randomUUID(),
-            gems: ee,
-            usagePointsPerGem: Pe
+            gems: kk,
+            usagePointsPerGem: Rk
           };
-        let ye;
-        this.unanswered.set(Ne.whamm, qe);
+        let Qk;
+        this.unanswered.set(jk.whamm, Yk);
         try {
-          ye = await me.c.makeSocialApiRequest("/social/super-bot-xd/top-up", Ne, qe, {
+          Qk = await Gk.d.makeSocialApiRequest("/social/super-bot-xd/top-up", jk, Yk, {
             retries: 2
           })
-        } catch (Ye) {
-          console.warn("AI Helper: a Super Bot.xd top-up got no answer", Ye), ye = {
+        } catch (wk) {
+          console.warn("AI Helper: a Super Bot.xd top-up got no answer", wk), Qk = {
             outcome: "unreachable"
           }
         }
-        switch ("failed" !== ye.outcome && "unreachable" !== ye.outcome && this.unanswered.get(Ne.whamm) === qe && this.unanswered.delete(Ne.whamm), ye.outcome) {
+        switch ("failed" !== Qk.outcome && "unreachable" !== Qk.outcome && this.unanswered.get(jk.whamm) === Yk && this.unanswered.delete(jk.whamm), Qk.outcome) {
           case "toppedUp": {
-            ue.premiumCurrencyWalletStore.refresh();
-            const ee = await Re.Y.refresh({
+            Dk.premiumCurrencyWalletStore.refresh();
+            const kk = await Ck.T.refresh({
               fresh: !0
             });
             return {
-              ...ye,
-              usageLeft: null === ee ? null : (0, Re.U)(ee)
+              ...Qk,
+              usageLeft: null === kk ? null : (0, Ck.P)(kk)
             }
           }
           case "notEnoughGems":
-            await ue.premiumCurrencyWalletStore.refresh();
+            await Dk.premiumCurrencyWalletStore.refresh();
             break;
           case "rateChanged":
-            await Re.Y.refresh({
+            await Ck.T.refresh({
               fresh: !0
             });
             break;
           case "failed":
           case "unreachable":
-            ue.premiumCurrencyWalletStore.refresh(), Re.Y.refresh()
+            Dk.premiumCurrencyWalletStore.refresh(), Ck.T.refresh()
         }
-        return ye
+        return Qk
       }
     };
-    var Xe = Ne(55380),
-      de = Ne(2327),
-      Ve = Ne(4217),
-      Fe = Ne(1411);
-    const Se = {
+    var Bk = jk(55635),
+      Ik = jk(2307),
+      dk = jk(4277),
+      lk = jk(1413);
+    const Sk = {
       rateChanged: "superBotXdTopUp:rateChanged",
       failed: "superBotXdTopUp:failed",
       unreachable: "superBotXdTopUp:unreachable"
     };
 
-    function Ze(ee) {
+    function qk(kk) {
       let {
-        title: Pe,
-        typedGems: Ne,
-        usagePointsPerGem: qe,
-        topUp: le,
-        extraButtons: se,
-        onToppedUp: Qe,
-        onNotEnoughGems: xe
-      } = ee;
+        title: Rk,
+        typedGems: jk,
+        usagePointsPerGem: Yk,
+        topUp: ck,
+        extraButtons: yk,
+        onToppedUp: Uk,
+        onNotEnoughGems: Ak
+      } = kk;
       const {
-        t: Re
-      } = (0, Ye.D)(), me = (0, ue.usePremiumCurrencyBalance)(), he = (0, Me.useRef)(null), [He, Xe] = (0, Me.useState)(null === Ne ? null : String(Ne)), Ze = null !== He && void 0 !== He ? He : String(function(ee) {
-        return Math.max(Le.g, Math.min(100, null !== ee && void 0 !== ee ? ee : 100))
-      }(me));
-      (0, Me.useEffect)((() => {
-        null === He && null !== me && null !== he.current && (he.current.value = Ze, Xe(Ze))
-      }), [He, me, Ze]);
-      const [je, Ke] = (0, Me.useState)(!1), [ze, We] = (0, Me.useState)(null), ke = function(ee) {
-        return /^\d+$/.test(ee.trim()) ? Number(ee.trim()) : 0
-      }(Ze), De = ke < Le.g, Je = async () => {
-        if (De || null === qe || je) return;
-        Ke(!0), We(null), Xe(Ze);
-        const ee = await le.buy(ke, qe);
-        switch (Ke(!1), ee.outcome) {
+        t: Ck
+      } = (0, wk.D)(), Gk = (0, Dk.usePremiumCurrencyBalance)(), Lk = (0, rk.useRef)(null), [bk, Bk] = (0, rk.useState)(null === jk ? null : String(jk)), qk = null !== bk && void 0 !== bk ? bk : String(function(kk) {
+        return Math.max(Ek.i, Math.min(100, null !== kk && void 0 !== kk ? kk : 100))
+      }(Gk));
+      (0, rk.useEffect)((() => {
+        null === bk && null !== Gk && null !== Lk.current && (Lk.current.value = qk, Bk(qk))
+      }), [bk, Gk, qk]);
+      const [nk, Kk] = (0, rk.useState)(!1), [ak, pk] = (0, rk.useState)(null), zk = function(kk) {
+        return /^\d+$/.test(kk.trim()) ? Number(kk.trim()) : 0
+      }(qk), Fk = zk < Ek.i, Hk = async () => {
+        if (Fk || null === Yk || nk) return;
+        Kk(!0), pk(null), Bk(qk);
+        const kk = await ck.buy(zk, Yk);
+        switch (Kk(!1), kk.outcome) {
           case "toppedUp":
-            return void Qe(ee.usageLeft);
+            return void Uk(kk.usageLeft);
           case "notEnoughGems":
-            return void xe(ke);
+            return void Ak(zk);
           default:
-            We(ee.outcome)
+            pk(kk.outcome)
         }
       };
-      return (0, Fe.jsxs)("div", {
+      return (0, lk.jsxs)("div", {
         className: "WorldCodeAiTopUp",
-        children: [(0, Fe.jsxs)("div", {
+        children: [(0, lk.jsxs)("div", {
           className: "WorldCodeAiTopUpHead",
-          children: [(0, Fe.jsx)("span", {
+          children: [(0, lk.jsx)("span", {
             className: "WorldCodeAiTopUpTitle",
-            children: Pe
-          }), (0, Fe.jsxs)("span", {
+            children: Rk
+          }), (0, lk.jsxs)("span", {
             className: "WorldCodeAiTopUpBalance",
-            children: [Re("superBotXdTopUp:youHave"), " ", (0, Fe.jsx)(Ve.d, {
+            children: [Ck("superBotXdTopUp:youHave"), " ", (0, lk.jsx)(dk.g, {
               className: "WorldCodeAiGemAmount",
-              amount: me
+              amount: Gk
             })]
           })]
-        }), (0, Fe.jsxs)("div", {
+        }), (0, lk.jsxs)("div", {
           className: "WorldCodeAiTopUpEntry",
-          children: [(0, Fe.jsx)(Ve.h, {
+          children: [(0, lk.jsx)(dk.h, {
             className: "WorldCodeAiTopUpGem"
-          }), (0, Fe.jsx)(de.b, {
-            domRef: he,
+          }), (0, lk.jsx)(Ik.d, {
+            domRef: Lk,
             className: "WorldCodeAiTopUpInput",
             inputMode: "numeric",
             maxLength: 9,
-            defaultValue: Ze,
-            ariaLabel: Re("superBotXdTopUp:gemsToSpend"),
-            onValueChange: ee => {
-              Xe(ee), We(null)
+            defaultValue: qk,
+            ariaLabel: Ck("superBotXdTopUp:gemsToSpend"),
+            onValueChange: kk => {
+              Bk(kk), pk(null)
             },
             onEnter: () => {
-              Je()
+              Hk()
             }
-          }), null !== qe && (0, Fe.jsx)("span", {
+          }), null !== Yk && (0, lk.jsx)("span", {
             className: "WorldCodeAiTopUpPreview",
-            children: Re("superBotXdTopUp:usagePreview", {
-              usage: (ve = ke * qe, (Math.round(100 * ve) / 100).toLocaleString())
+            children: Ck("superBotXdTopUp:usagePreview", {
+              usage: (Zk = zk * Yk, (Math.round(100 * Zk) / 100).toLocaleString())
             })
           })]
-        }), (0, Fe.jsx)("div", {
-          className: ye()("WorldCodeAiTopUpRule", De && "WorldCodeAiTopUpRule-warning"),
-          children: Re("superBotXdTopUp:rule", {
-            min: Le.g
+        }), (0, lk.jsx)("div", {
+          className: Qk()("WorldCodeAiTopUpRule", Fk && "WorldCodeAiTopUpRule-warning"),
+          children: Ck("superBotXdTopUp:rule", {
+            min: Ek.i
           })
-        }), null === qe && (0, Fe.jsx)("div", {
+        }), null === Yk && (0, lk.jsx)("div", {
           className: "WorldCodeAiTopUpProblem",
-          children: Re("superBotXdTopUp:notSold")
-        }), null !== ze && null !== qe && (0, Fe.jsx)("div", {
+          children: Ck("superBotXdTopUp:notSold")
+        }), null !== ak && null !== Yk && (0, lk.jsx)("div", {
           className: "WorldCodeAiTopUpProblem",
-          children: Re(Se[ze])
-        }), (0, Fe.jsxs)("div", {
+          children: Ck(Sk[ak])
+        }), (0, lk.jsxs)("div", {
           className: "WorldCodeAiTopUpButtons",
-          children: [se, (0, Fe.jsx)(te.m, {
+          children: [yk, (0, lk.jsx)(Tk.j, {
             className: "WorldCodeAiTopUpBuy",
-            disabled: De || null === qe,
-            loading: je,
+            disabled: Fk || null === Yk,
+            loading: nk,
             padDefaultFocus: !0,
             analyticsClick: {
               id: "ai_helper.super_bot_top_up"
             },
             onClick: () => {
-              Je()
+              Hk()
             },
-            children: (0, Fe.jsxs)("span", {
-              className: ye()("WorldCodeAiTopUpBuyLabel", je && "WorldCodeAiTopUpBuyLabel-hidden"),
-              children: [Re("superBotXdTopUp:topUp"), (0, Fe.jsx)("span", {
+            children: (0, lk.jsxs)("span", {
+              className: Qk()("WorldCodeAiTopUpBuyLabel", nk && "WorldCodeAiTopUpBuyLabel-hidden"),
+              children: [Ck("superBotXdTopUp:topUp"), (0, lk.jsx)("span", {
                 children: "\xb7"
-              }), (0, Fe.jsx)(Ve.d, {
-                amount: ke
+              }), (0, lk.jsx)(dk.g, {
+                amount: zk
               })]
             })
           })]
         })]
       });
-      var ve
+      var Zk
     }
-    var je = Ne(55397);
-    Ne(66610);
+    var nk = jk(55659);
+    jk(66903);
 
-    function Ke(ee) {
-      var Pe, Ne;
+    function Kk(kk) {
+      var Rk, jk;
       let {
-        kind: qe,
-        typedGems: Le,
-        onGetHyperRank: me,
-        onNotEnoughGems: he,
-        onUseBotXd: ue,
-        onAskChatGpt: de,
-        onAsk: Ve
-      } = ee;
+        kind: Yk,
+        typedGems: Ek,
+        onGetHyperRank: Gk,
+        onNotEnoughGems: Lk,
+        onUseBotXd: Dk,
+        onAskChatGpt: Ik,
+        onAsk: dk
+      } = kk;
       const {
-        t: Se
-      } = (0, Ye.D)(), Ke = (0, Re.Z)(), {
-        status: ze,
-        canBuySuperRank: We
-      } = Ke, ke = null !== (Pe = null === (Ne = (0, Xe.t)()) || void 0 === Ne ? void 0 : Ne.availability) && void 0 !== Pe ? Pe : "unavailable", De = "ok" === ke, Je = null !== de && je.k[ke], ve = (0, Qe.q)(), [pe, Ae] = (0, Me.useState)(null);
-      if (null !== pe) return (0, Fe.jsxs)("div", {
+        t: Sk
+      } = (0, wk.D)(), Kk = (0, Ck.W)(), {
+        status: ak,
+        canBuySuperRank: pk
+      } = Kk, zk = null !== (Rk = null === (jk = (0, Bk.u)()) || void 0 === jk ? void 0 : jk.availability) && void 0 !== Rk ? Rk : "unavailable", Fk = "ok" === zk, Hk = null !== Ik && nk.h[zk], Zk = (0, Uk.u)(), [tk, Xk] = (0, rk.useState)(null);
+      if (null !== tk) return (0, lk.jsxs)("div", {
         className: "WorldCodeAiOutOfUsage",
-        children: [(0, Fe.jsx)(se.b, {
-          children: Se("superBotXdTopUp:topUpTitle")
-        }), (0, Fe.jsxs)("div", {
+        children: [(0, lk.jsx)(yk.c, {
+          children: Sk("superBotXdTopUp:topUpTitle")
+        }), (0, lk.jsxs)("div", {
           className: "WorldCodeAiOutOfUsageDone",
-          children: [(0, Fe.jsx)(xe.b, {
+          children: [(0, lk.jsx)(Ak.e, {
             name: "check",
             className: "WorldCodeAiOutOfUsageDoneIcon"
-          }), (0, Fe.jsx)("span", {
-            children: null === pe.usageLeft ? Se("superBotXdTopUp:doneNoCount") : Se("superBotXdTopUp:done", {
-              left: pe.usageLeft
+          }), (0, lk.jsx)("span", {
+            children: null === tk.usageLeft ? Sk("superBotXdTopUp:doneNoCount") : Sk("superBotXdTopUp:done", {
+              left: tk.usageLeft
             })
           })]
-        }), (0, Fe.jsx)(te.m, {
+        }), (0, lk.jsx)(Tk.j, {
           className: "WorldCodeAiOutOfUsageButton",
           padDefaultFocus: !0,
-          onClick: Ve,
-          children: Se("superBotXdTopUp:ask")
+          onClick: dk,
+          children: Sk("superBotXdTopUp:ask")
         })]
       });
-      const ne = (0, Re.Q)(ze, Ke),
-        Ue = (ee, Pe) => (0, Fe.jsx)(Ze, {
-          title: ee,
-          typedGems: Le,
-          usagePointsPerGem: ne ? ze.usagePointsPerGem : null,
-          topUp: He,
-          onToppedUp: ee => {
-            Ae({
-              usageLeft: ee
+      const xk = (0, Ck.O)(ak, Kk),
+        Jk = (kk, Rk) => (0, lk.jsx)(qk, {
+          title: kk,
+          typedGems: Ek,
+          usagePointsPerGem: xk ? ak.usagePointsPerGem : null,
+          topUp: bk,
+          onToppedUp: kk => {
+            Xk({
+              usageLeft: kk
             })
           },
-          onNotEnoughGems: he,
-          extraButtons: Pe && we
+          onNotEnoughGems: Lk,
+          extraButtons: Rk && Nk
         }),
-        we = (De || Je) && (0, Fe.jsxs)(Fe.Fragment, {
-          children: [De && (0, Fe.jsx)(te.i, {
+        Nk = (Fk || Hk) && (0, lk.jsxs)(lk.Fragment, {
+          children: [Fk && (0, lk.jsx)(Tk.e, {
             analyticsClick: {
               id: "ai_helper.super_bot_use_bot_xd"
             },
-            onClick: ue,
-            children: Se("superBotXdTopUp:useBotXd")
-          }), Je && (0, Fe.jsx)(te.i, {
+            onClick: Dk,
+            children: Sk("superBotXdTopUp:useBotXd")
+          }), Hk && (0, lk.jsx)(Tk.e, {
             analyticsClick: {
               id: "ai_helper.super_bot_ask_chatgpt"
             },
-            onClick: de,
-            children: Se("superBotXdTopUp:askChatGpt")
+            onClick: Ik,
+            children: Sk("superBotXdTopUp:askChatGpt")
           })]
         }),
-        Ee = (0, Fe.jsxs)(te.v, {
+        vk = (0, lk.jsxs)(Tk.t, {
           className: "WorldCodeAiOutOfUsageButton",
           analyticsClick: {
             id: "ai_helper.super_bot_get_hyper_rank"
           },
-          onClick: me,
-          children: [(0, Fe.jsx)(le.b, {}), " ", Se("homePage:getHyperRank")]
+          onClick: Gk,
+          children: [(0, lk.jsx)(ck.e, {}), " ", Sk("homePage:getHyperRank")]
         }),
-        Te = "outOfUsage" === qe && !1 === (null === ze || void 0 === ze ? void 0 : ze.isSuper) && !0 === We,
-        oe = Te && ne,
-        ge = null !== ze && void 0 !== ze && ze.isSuper ? (0, Re.M)(ze.resetsAt, Date.now()) : null;
-      return (0, Fe.jsxs)("div", {
-        className: ye()("WorldCodeAiOutOfUsage", oe && !ve && "WorldCodeAiOutOfUsage-columns"),
-        children: [(0, Fe.jsx)(se.b, {
-          children: Se("topUp" === qe ? "superBotXdTopUp:topUpTitle" : "superBotXdTopUp:outOfUsageTitle")
-        }), Te && (0, Fe.jsx)("p", {
+        fk = "outOfUsage" === Yk && !1 === (null === ak || void 0 === ak ? void 0 : ak.isSuper) && !0 === pk,
+        ik = fk && xk,
+        Vk = null !== ak && void 0 !== ak && ak.isSuper ? (0, Ck.L)(ak.resetsAt, Date.now()) : null;
+      return (0, lk.jsxs)("div", {
+        className: Qk()("WorldCodeAiOutOfUsage", ik && !Zk && "WorldCodeAiOutOfUsage-columns"),
+        children: [(0, lk.jsx)(yk.c, {
+          children: Sk("topUp" === Yk ? "superBotXdTopUp:topUpTitle" : "superBotXdTopUp:outOfUsageTitle")
+        }), fk && (0, lk.jsx)("p", {
           className: "WorldCodeAiOutOfUsageText",
-          children: Se("noUsageLeft" === ze.availability ? "superBotXdTopUp:outOfUsage" : "superBotXdTopUp:getUsage")
-        }), Te && ve && (0, Fe.jsxs)(Fe.Fragment, {
-          children: [(0, Fe.jsxs)("div", {
+          children: Sk("noUsageLeft" === ak.availability ? "superBotXdTopUp:outOfUsage" : "superBotXdTopUp:getUsage")
+        }), fk && Zk && (0, lk.jsxs)(lk.Fragment, {
+          children: [(0, lk.jsxs)("div", {
             className: "WorldCodeAiOutOfUsageHyper",
-            children: [Ee, (0, Fe.jsx)("span", {
+            children: [vk, (0, lk.jsx)("span", {
               className: "WorldCodeAiOutOfUsageMuted",
-              children: Se("superBotXdTopUp:hyperRankPitch")
+              children: Sk("superBotXdTopUp:hyperRankPitch")
             })]
-          }), oe && (0, Fe.jsxs)(Fe.Fragment, {
-            children: [(0, Fe.jsx)("div", {
+          }), ik && (0, lk.jsxs)(lk.Fragment, {
+            children: [(0, lk.jsx)("div", {
               className: "WorldCodeAiOutOfUsageOr",
-              children: Se("superBotXdTopUp:or")
-            }), Ue(Se("superBotXdTopUp:topUpWithGems"), !1)]
+              children: Sk("superBotXdTopUp:or")
+            }), Jk(Sk("superBotXdTopUp:topUpWithGems"), !1)]
           })]
-        }), Te && !ve && (0, Fe.jsxs)("div", {
+        }), fk && !Zk && (0, lk.jsxs)("div", {
           className: "WorldCodeAiOutOfUsageColumns",
-          children: [(0, Fe.jsxs)("div", {
+          children: [(0, lk.jsxs)("div", {
             className: "WorldCodeAiOutOfUsageColumn",
-            children: [(0, Fe.jsxs)("div", {
+            children: [(0, lk.jsxs)("div", {
               className: "WorldCodeAiOutOfUsageColumnTitle",
-              children: [(0, Fe.jsx)(le.b, {}), " ", Se("homePage:hyperRank")]
-            }), (0, Fe.jsx)("span", {
+              children: [(0, lk.jsx)(ck.e, {}), " ", Sk("homePage:hyperRank")]
+            }), (0, lk.jsx)("span", {
               className: "WorldCodeAiOutOfUsageMuted",
-              children: Se("superBotXdTopUp:hyperRankPitch")
-            }), (0, Fe.jsx)("div", {
+              children: Sk("superBotXdTopUp:hyperRankPitch")
+            }), (0, lk.jsx)("div", {
               className: "WorldCodeAiOutOfUsageColumnFoot",
-              children: Ee
+              children: vk
             })]
-          }), oe && (0, Fe.jsxs)(Fe.Fragment, {
-            children: [(0, Fe.jsx)("div", {
+          }), ik && (0, lk.jsxs)(lk.Fragment, {
+            children: [(0, lk.jsx)("div", {
               className: "WorldCodeAiOutOfUsageOr WorldCodeAiOutOfUsageOr-vertical",
-              children: Se("superBotXdTopUp:or")
-            }), (0, Fe.jsx)("div", {
+              children: Sk("superBotXdTopUp:or")
+            }), (0, lk.jsx)("div", {
               className: "WorldCodeAiOutOfUsageColumn",
-              children: Ue(Se("superBotXdTopUp:superGems"), !1)
+              children: Jk(Sk("superBotXdTopUp:superGems"), !1)
             })]
           })]
-        }), Te && we && (0, Fe.jsx)("div", {
+        }), fk && Nk && (0, lk.jsx)("div", {
           className: "WorldCodeAiOutOfUsageWays",
-          children: we
-        }), "topUp" === qe && Ue(Se("superBotXdTopUp:superGems"), !1), !Te && "outOfUsage" === qe && (0, Fe.jsxs)(Fe.Fragment, {
-          children: [(0, Fe.jsxs)("div", {
+          children: Nk
+        }), "topUp" === Yk && Jk(Sk("superBotXdTopUp:superGems"), !1), !fk && "outOfUsage" === Yk && (0, lk.jsxs)(lk.Fragment, {
+          children: [(0, lk.jsxs)("div", {
             className: "WorldCodeAiOutOfUsageCard",
-            children: [(0, Fe.jsx)(xe.b, {
+            children: [(0, lk.jsx)(Ak.e, {
               name: "hourglass"
-            }), (0, Fe.jsxs)("div", {
+            }), (0, lk.jsxs)("div", {
               className: "WorldCodeAiOutOfUsageCardText",
-              children: [(0, Fe.jsx)("b", {
-                children: Se(null !== ze && void 0 !== ze && ze.isSuper ? "superBotXdTopUp:weekUsedUp" : "superBotXdTopUp:outOfUsage")
-              }), null !== ge && (0, Fe.jsx)("span", {
-                children: ge
+              children: [(0, lk.jsx)("b", {
+                children: Sk(null !== ak && void 0 !== ak && ak.isSuper ? "superBotXdTopUp:weekUsedUp" : "superBotXdTopUp:outOfUsage")
+              }), null !== Vk && (0, lk.jsx)("span", {
+                children: Vk
               })]
             })]
-          }), Ue(Se("superBotXdTopUp:topUpWithGems"), !0)]
+          }), Jk(Sk("superBotXdTopUp:topUpWithGems"), !0)]
         })]
       })
     }
   },
-  66610: () => {}
+  66903: () => {}
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

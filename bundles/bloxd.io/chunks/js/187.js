@@ -1,224 +1,224 @@
 export const id = 187;
 export const ids = [187];
 export const modules = {
-  38367: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      prefetchStoreOffers: () => Ye
+  38570: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      prefetchStoreOffers: () => wk
     });
-    var Me = Ne(23),
-      qe = Ne(4720),
-      ye = Ne(10087);
+    var rk = jk(21),
+      Yk = jk(4738),
+      Qk = jk(9987);
 
-    function Ye() {
-      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "landingPage" === Me.d.get("gameState");
-      (0, qe.m)(), ee && (0, ye.d)()
+    function wk() {
+      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "landingPage" === rk.c.get("gameState");
+      (0, Yk.k)(), kk && (0, Qk.d)()
     }
   },
-  10087: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => me,
-      f: () => He,
-      i: () => ue
+  9987: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Gk,
+      h: () => bk,
+      i: () => Dk
     });
-    var Me = Ne(64),
-      qe = Ne(2775),
-      ye = Ne(2742),
-      Ye = Ne(10040),
-      te = Ne(10047),
-      le = Ne(4720),
-      se = Ne(2006),
-      Qe = Ne(1464),
-      xe = Ne(2770);
+    var rk = jk(76),
+      Yk = jk(2725),
+      Qk = jk(2691),
+      wk = jk(9938),
+      Tk = jk(9945),
+      ck = jk(4738),
+      yk = jk(2015),
+      Uk = jk(1463),
+      Ak = jk(2720);
 
-    function Re(ee, Pe) {
-      var Ne;
-      const Me = null !== (Ne = ee.settledGames) && void 0 !== Ne ? Ne : null;
-      if (null === Me) return null;
-      if (!Pe) return ee.gamesOnly ??= {
-        games: Me,
+    function Ck(kk, Rk) {
+      var jk;
+      const rk = null !== (jk = kk.settledGames) && void 0 !== jk ? jk : null;
+      if (null === rk) return null;
+      if (!Rk) return kk.gamesOnly ??= {
+        games: rk,
         plans: []
-      }, ee.gamesOnly;
-      const qe = ee.settledPlans;
-      return void 0 === qe ? null : (ee.withPlans ??= {
-        games: Me,
-        plans: qe
-      }, ee.withPlans)
+      }, kk.gamesOnly;
+      const Yk = kk.settledPlans;
+      return void 0 === Yk ? null : (kk.withPlans ??= {
+        games: rk,
+        plans: Yk
+      }, kk.withPlans)
     }
-    const Le = new class {
-      constructor(ee, Pe) {
-        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
-        this.fetchGames = ee, this.fetchPlans = Pe, this.now = Ne, this.current = null
+    const Ek = new class {
+      constructor(kk, Rk) {
+        let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
+        this.fetchGames = kk, this.fetchPlans = Rk, this.now = jk, this.current = null
       }
-      peek(ee) {
-        const Pe = this.fresh();
-        return null === Pe ? null : Re(Pe, ee)
+      peek(kk) {
+        const Rk = this.fresh();
+        return null === Rk ? null : Ck(Rk, kk)
       }
-      async load(ee) {
-        var Pe;
-        const Ne = null !== (Pe = this.fresh()) && void 0 !== Pe ? Pe : this.start();
-        return ee && (Ne.plans ??= this.fetchPlans().then((ee => (Ne.settledPlans = ee, ee)))), await Promise.all([Ne.games, ee ? Ne.plans : null]), Re(Ne, ee)
+      async load(kk) {
+        var Rk;
+        const jk = null !== (Rk = this.fresh()) && void 0 !== Rk ? Rk : this.start();
+        return kk && (jk.plans ??= this.fetchPlans().then((kk => (jk.settledPlans = kk, kk)))), await Promise.all([jk.games, kk ? jk.plans : null]), Ck(jk, kk)
       }
       fresh() {
         return null !== this.current && this.now() < this.current.staleAt ? this.current : null
       }
       start() {
-        const ee = {
-          staleAt: this.now() + xe.e,
-          games: this.fetchGames().then((Pe => {
+        const kk = {
+          staleAt: this.now() + Ak.c,
+          games: this.fetchGames().then((Rk => {
             let {
-              games: Ne
-            } = Pe;
-            return ee.settledGames = Ne, Ne
-          }), (Pe => (console.error("MemberCores: loading the games to spend MemberCores in failed:", Pe), ee.settledGames = null, ee.staleAt = this.now() + 6e4, null)))
+              games: jk
+            } = Rk;
+            return kk.settledGames = jk, jk
+          }), (Rk => (console.error("MemberCores: loading the games to spend MemberCores in failed:", Rk), kk.settledGames = null, kk.staleAt = this.now() + 6e4, null)))
         };
-        return this.current = ee, ee
+        return this.current = kk, kk
       }
-    }((async () => await se.c.makeSocialApiRequest("/social/membercore-games", await Qe.userContextManager.getCurrentUserContext(), {}, {
+    }((async () => await yk.d.makeSocialApiRequest("/social/membercore-games", await Uk.userContextManager.getCurrentUserContext(), {}, {
       retries: 1,
       minTimeout: 3e3
-    })), (async () => (0, te.g)(await (0, le.k)(qe.x))));
+    })), (async () => (0, Tk.f)(await (0, ck.g)(Yk.r))));
 
-    function me() {
-      if (!(0, ye.memberCorePlansSold)()) return;
-      Le.load(!0);
+    function Gk() {
+      if (!(0, Qk.memberCorePlansSold)()) return;
+      Ek.load(!0);
       const {
-        data: ee,
-        failed: Pe
-      } = Ye.e.getState();
-      null !== ee || Pe || Ye.e.refreshUnlessFetching()
+        data: kk,
+        failed: Rk
+      } = wk.e.getState();
+      null !== kk || Rk || wk.e.refreshUnlessFetching()
     }
 
-    function he(ee, Pe) {
-      const [Ne, qe] = (0, Me.useState)((() => ee ? Le.peek(Pe) : null));
-      return (0, Me.useEffect)((() => {
-        if (!ee) return;
-        let Ne = !1;
-        return Le.load(Pe).then((ee => {
-          Ne || qe(ee)
+    function Lk(kk, Rk) {
+      const [jk, Yk] = (0, rk.useState)((() => kk ? Ek.peek(Rk) : null));
+      return (0, rk.useEffect)((() => {
+        if (!kk) return;
+        let jk = !1;
+        return Ek.load(Rk).then((kk => {
+          jk || Yk(kk)
         })), () => {
-          Ne = !0
+          jk = !0
         }
-      }), [ee, Pe]), ee ? Ne : null
+      }), [kk, Rk]), kk ? jk : null
     }
 
-    function ue() {
-      let ee = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      const Pe = (0, ye.useMemberCorePlansSold)(),
-        Ne = he(ee && Pe, !0);
-      return (0, Me.useMemo)((() => null === Ne ? null : function(ee, Pe) {
-        const [Ne] = Pe;
-        return 0 === ee.length || void 0 === Ne ? null : {
-          games: ee,
-          smallestPlan: Ne.pkg
+    function Dk() {
+      let kk = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      const Rk = (0, Qk.useMemberCorePlansSold)(),
+        jk = Lk(kk && Rk, !0);
+      return (0, rk.useMemo)((() => null === jk ? null : function(kk, Rk) {
+        const [jk] = Rk;
+        return 0 === kk.length || void 0 === jk ? null : {
+          games: kk,
+          smallestPlan: jk.pkg
         }
-      }(Ne.games, Ne.plans)), [Ne])
+      }(jk.games, jk.plans)), [jk])
     }
 
-    function He() {
-      var ee, Pe;
-      return null !== (ee = null === (Pe = he(!0, !1)) || void 0 === Pe ? void 0 : Pe.games) && void 0 !== ee ? ee : null
+    function bk() {
+      var kk, Rk;
+      return null !== (kk = null === (Rk = Lk(!0, !1)) || void 0 === Rk ? void 0 : Rk.games) && void 0 !== kk ? kk : null
     }
   },
-  10040: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Qe,
-      f: () => Re,
-      h: () => xe
+  9938: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Uk,
+      h: () => Ck,
+      i: () => Ak
     });
-    var Me = Ne(64),
-      qe = Ne(4628),
-      ye = Ne(2006),
-      Ye = Ne(2212),
-      te = Ne(1458),
-      le = Ne(1464);
-    class se extends qe.c {
+    var rk = jk(76),
+      Yk = jk(4660),
+      Qk = jk(2015),
+      wk = jk(2205),
+      Tk = jk(1454),
+      ck = jk(1463);
+    class yk extends Yk.e {
       constructor() {
-        super("MemberCore delegations", ((ee, Pe) => ye.c.makeSocialApiRequest("/social/membercores/mine", ee, {}, {
-          retries: Pe ? 0 : 1,
+        super("MemberCore delegations", ((kk, Rk) => Qk.d.makeSocialApiRequest("/social/membercores/mine", kk, {}, {
+          retries: Rk ? 0 : 1,
           minTimeout: 3e3
         })))
       }
       refetchWhileShown() {
-        return this.watchAccount(), this.refreshOnPush(Ye.d, "memberships")
+        return this.watchAccount(), this.refreshOnPush(wk.d, "memberships")
       }
-      async end(ee) {
-        const Pe = {
-            delegationId: ee
+      async end(kk) {
+        const Rk = {
+            delegationId: kk
           },
-          Ne = await this.send("/social/membercores/end", Pe);
-        return "ended" === Ne.outcome && this.refresh(), Ne
+          jk = await this.send("/social/membercores/end", Rk);
+        return "ended" === jk.outcome && this.refresh(), jk
       }
-      async endLockNow(ee) {
-        const Pe = {
-          delegationId: ee
+      async endLockNow(kk) {
+        const Rk = {
+          delegationId: kk
         };
-        await this.send("/social/membercores/end-lock-now", Pe), this.refresh()
+        await this.send("/social/membercores/end-lock-now", Rk), this.refresh()
       }
-      async send(ee, Pe) {
-        return await ye.c.makeSocialApiRequest(ee, await le.userContextManager.getCurrentUserContext(), Pe, {
+      async send(kk, Rk) {
+        return await Qk.d.makeSocialApiRequest(kk, await ck.userContextManager.getCurrentUserContext(), Rk, {
           retries: 0,
           minTimeout: 3e3
         })
       }
     }
-    const Qe = new se;
+    const Uk = new yk;
 
-    function xe() {
+    function Ak() {
       const {
-        userContext: ee
-      } = (0, te.d)();
-      (0, Me.useEffect)((() => Qe.refetchWhileShown()), []);
-      const Pe = (0, qe.i)(Qe, !0);
-      return Pe.accountId === ee.whamm ? Pe : {
-        ...Pe,
+        userContext: kk
+      } = (0, Tk.d)();
+      (0, rk.useEffect)((() => Uk.refetchWhileShown()), []);
+      const Rk = (0, Yk.m)(Uk, !0);
+      return Rk.accountId === kk.whamm ? Rk : {
+        ...Rk,
         data: null
       }
     }
 
-    function Re(ee, Pe) {
-      return null !== ee && 0 === ee.ownedCores && Pe.loaded && null === Pe.subscription
+    function Ck(kk, Rk) {
+      return null !== kk && 0 === kk.ownedCores && Rk.loaded && null === Rk.subscription
     }
   },
-  10047: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => te,
-      d: () => le,
-      g: () => ye,
-      h: () => Ye,
-      i: () => qe
+  9945: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => Tk,
+      e: () => ck,
+      f: () => Qk,
+      i: () => wk,
+      m: () => Yk
     });
-    var Me = Ne(2775);
+    var rk = jk(2725);
 
-    function qe(ee, Pe) {
-      var Ne;
-      return null !== (Ne = ee.find((ee => ee.cores >= Pe))) && void 0 !== Ne ? Ne : null
+    function Yk(kk, Rk) {
+      var jk;
+      return null !== (jk = kk.find((kk => kk.cores >= Rk))) && void 0 !== jk ? jk : null
     }
 
-    function ye(ee) {
-      return ee.flatMap((ee => {
-        const Pe = (0, Me.t)(ee.productId);
-        return null === Pe ? (console.warn(`Billing: the MemberCores placement sells ${ee.productId}, which is no MemberCore plan`), []) : [{
-          cores: Pe,
-          pkg: ee
+    function Qk(kk) {
+      return kk.flatMap((kk => {
+        const Rk = (0, rk.n)(kk.productId);
+        return null === Rk ? (console.warn(`Billing: the MemberCores placement sells ${kk.productId}, which is no MemberCore plan`), []) : [{
+          cores: Rk,
+          pkg: kk
         }]
-      })).sort(((ee, Pe) => ee.cores - Pe.cores))
+      })).sort(((kk, Rk) => kk.cores - Rk.cores))
     }
-    const Ye = {
-      entitlementId: Me.p,
-      placementId: Me.x
+    const wk = {
+      entitlementId: rk.l,
+      placementId: rk.r
     };
 
-    function te(ee) {
-      return ee.flatMap((ee => {
-        const Pe = (0, Me.t)(ee);
-        return null === Pe ? (console.warn(`Billing: a MemberCore subscription can change to ${ee}, which is no MemberCore plan`), []) : [Pe]
+    function Tk(kk) {
+      return kk.flatMap((kk => {
+        const Rk = (0, rk.n)(kk);
+        return null === Rk ? (console.warn(`Billing: a MemberCore subscription can change to ${kk}, which is no MemberCore plan`), []) : [Rk]
       }))
     }
 
-    function le(ee, Pe) {
-      return ee.filter((ee => Pe.includes(ee.cores)))
+    function ck(kk, Rk) {
+      return kk.filter((kk => Rk.includes(kk.cores)))
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

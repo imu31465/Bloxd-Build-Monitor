@@ -1,543 +1,543 @@
 export const id = 198;
 export const ids = [198, 288];
 export const modules = {
-  38589: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      CAPPED_COUNTS_VISIT_CAP: () => ye,
-      reportCappedWasmFailure: () => le,
-      reportUncappedWasmFailure: () => te,
-      reportWasmCrash: () => qe,
-      reportWasmFailure: () => Ye
+  38815: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      CAPPED_COUNTS_VISIT_CAP: () => Qk,
+      reportCappedWasmFailure: () => ck,
+      reportUncappedWasmFailure: () => Tk,
+      reportWasmCrash: () => Yk,
+      reportWasmFailure: () => wk
     });
-    var Me = Ne(2429);
+    var rk = jk(2421);
 
-    function qe(ee) {
-      (0, Me.reportClientError)("wasm_load", ee.message, ee.code)
+    function Yk(kk) {
+      (0, rk.reportClientError)("wasm_load", kk.message, kk.code)
     }
-    const ye = Me.MAX_ERRORS_PER_VISIT - 4;
+    const Qk = rk.MAX_ERRORS_PER_VISIT - 4;
 
-    function Ye(ee, Pe, Ne, qe) {
-      (0, Me.reportClientError)(ee, Pe, Ne, !1, Me.MAX_ERRORS_PER_VISIT, {
-        context: qe
+    function wk(kk, Rk, jk, Yk) {
+      (0, rk.reportClientError)(kk, Rk, jk, !1, rk.MAX_ERRORS_PER_VISIT, {
+        context: Yk
       })
     }
 
-    function te(ee, Pe, Ne, qe) {
-      (0, Me.reportClientError)(ee, Pe, Ne, !1, 1 / 0, {
-        context: qe
+    function Tk(kk, Rk, jk, Yk) {
+      (0, rk.reportClientError)(kk, Rk, jk, !1, 1 / 0, {
+        context: Yk
       })
     }
 
-    function le(ee, Pe, Ne, qe) {
-      (0, Me.reportClientError)(ee, Pe, Ne, !1, ye, {
-        context: qe
+    function ck(kk, Rk, jk, Yk) {
+      (0, rk.reportClientError)(kk, Rk, jk, !1, Qk, {
+        context: Yk
       })
     }
   },
-  41090: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      WasmTextureWorker: () => je
+  41340: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      WasmTextureWorker: () => nk
     });
-    var Me = Ne(746),
-      qe = Ne(6232),
-      ye = Ne(41092),
-      Ye = Ne.n(ye);
+    var rk = jk(768),
+      Yk = jk(6207),
+      Qk = jk(41346),
+      wk = jk.n(Qk);
 
-    function te() {
-      return Ye()('(()=>{var ee={d:(Pe,Ne)=>{for(var Me in Ne)ee.o(Ne,Me)&&!ee.o(Pe,Me)&&Object.defineProperty(Pe,Me,{enumerable:!0,get:Ne[Me]})},o:(ee,Pe)=>Object.prototype.hasOwnProperty.call(ee,Pe),r:ee=>{"undefined"!==typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(ee,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(ee,"__esModule",{value:!0})}},Pe={};ee.r(Pe),ee.d(Pe,{le:()=>Ne,me:()=>Me,default:()=>Je,initSync:()=>De,We:()=>qe});class Ne{__destroy_into_raw(){const ee=this.__wbg_ptr;return this.__wbg_ptr=0,Ye.unregister(this),ee}free(){const ee=this.__destroy_into_raw();ze.vIih(ee,0)}ve(ee){const Pe=function(ee,Pe){const Ne=Pe(1*ee.length,1)>>>0;return me().set(ee,Ne/1),We=ee.length,Ne}(ee,ze.i5LH),Ne=We;return ze.ysgc(this.__wbg_ptr,Pe,Ne)>>>0}we(){const ee=ze.besI(this.__wbg_ptr);var Pe=te(ee[0],ee[1]).slice();return ze.HVa2(ee[0],4*ee[1],4),Pe}re(){let ee,Pe;try{const Ne=ze.WMBk(this.__wbg_ptr);return ee=Ne[0],Pe=Ne[1],Qe(Ne[0],Ne[1])}finally{ze.HVa2(ee,Pe,1)}}VP(){return ze.WFzA(this.__wbg_ptr)>>>0}pq(){return ze.ZkGc(this.__wbg_ptr)>>>0}sy(){let ee,Pe;try{const Ne=ze.ML95(this.__wbg_ptr);return ee=Ne[0],Pe=Ne[1],Qe(Ne[0],Ne[1])}finally{ze.HVa2(ee,Pe,1)}}qt(){const ee=ze.cQVx(this.__wbg_ptr);var Pe=te(ee[0],ee[1]).slice();return ze.HVa2(ee[0],4*ee[1],4),Pe}At(){const ee=ze.gEaX(this.__wbg_ptr);var Pe,Ne,Me=(Pe=ee[0],Ne=ee[1],Pe>>>=0,se().subarray(Pe/8,Pe/8+Ne)).slice();return ze.HVa2(ee[0],8*ee[1],8),Me}It(){return ze.Mw7Z(this.__wbg_ptr)>>>0}ns(ee){const Pe=ze.AzqV(this.__wbg_ptr,ee);if(Pe[1])throw de(Pe[0])}fs(){ze.czU5(this.__wbg_ptr)}HQ(){ze.U44r(this.__wbg_ptr)}As(){const ee=ze.ipoH(this.__wbg_ptr);if(ee[1])throw de(ee[0])}tx(){return ze.t8ZA(this.__wbg_ptr)>>>0}PQ(){const ee=ze.luaX(this.__wbg_ptr);if(ee[1])throw de(ee[0])}sx(ee,Pe){const Ne=ze.SQZN(this.__wbg_ptr,ee,Pe);if(Ne[1])throw de(Ne[0])}xx(ee){let Pe,Ne;try{const ye=ze.TIaN(this.__wbg_ptr,ee);var Me=ye[0],qe=ye[1];if(ye[3])throw Me=0,qe=0,de(ye[2]);return Pe=Me,Ne=qe,Qe(Me,qe)}finally{ze.HVa2(Pe,Ne,1)}}RR(ee){return ze.XQoG(this.__wbg_ptr,ee)>>>0}LR(ee){return ze.kXIi(this.__wbg_ptr,ee)>>>0}ll(){const ee=ze.CjDW(this.__wbg_ptr);var Pe=te(ee[0],ee[1]).slice();return ze.HVa2(ee[0],4*ee[1],4),Pe}mR(){return 0!==ze.B4mZ(this.__wbg_ptr)}constructor(ee,Pe,Ne,Me,qe,ye){const te=Xe(ee,ze.i5LH,ze.uYWE),le=We,Qe=He(Pe,ze.i5LH),xe=We,Re=function(ee,Pe){const Ne=Pe(8*ee.length,8)>>>0;return se().set(ee,Ne/8),We=ee.length,Ne}(Ne,ze.i5LH),Le=We,me=He(Me,ze.i5LH),he=We,ue=He(qe,ze.i5LH),Ve=We,Fe=ze.jcNf(te,le,Qe,xe,Re,Le,me,he,ue,Ve,ye);if(Fe[2])throw de(Fe[1]);return this.__wbg_ptr=Fe[0],Ye.register(this,this.__wbg_ptr,this),this}hR(){let ee,Pe;try{const Ne=ze.Awjh(this.__wbg_ptr);return ee=Ne[0],Pe=Ne[1],Qe(Ne[0],Ne[1])}finally{ze.HVa2(ee,Pe,1)}}uR(ee,Pe){const Ne=Xe(ee,ze.i5LH,ze.uYWE),Me=We,qe=He(Pe,ze.i5LH),ye=We,Ye=ze.OmGW(this.__wbg_ptr,Ne,Me,qe,ye);if(Ye[1])throw de(Ye[0])}HR(){return ze.hSlN(this.__wbg_ptr)>>>0}XR(){return ze.F5Qt(this.__wbg_ptr)>>>0}XQ(){return ze.Hcht(this.__wbg_ptr)>>>0}us(){return ze.jf7G(this.__wbg_ptr)>>>0}warnings(){let ee,Pe;try{const Ne=ze.y5bc(this.__wbg_ptr);return ee=Ne[0],Pe=Ne[1],Qe(Ne[0],Ne[1])}finally{ze.HVa2(ee,Pe,1)}}}function Me(ee,Pe){const Ne=Xe(ee,ze.i5LH,ze.uYWE),Me=We,qe=ze.iJIN(Ne,Me,Pe);if(qe[1])throw de(qe[0])}function qe(){ze.EqUz()}function ye(){return{__proto__:null,Epm5:{__proto__:null,xUdy:function(ee,Pe){return function(ee){ue===he.length&&he.push(he.length+1);const Pe=ue;return ue=he[Pe],he[Pe]=ee,Pe}(Error(Qe(ee,Pe)))},ImdT:function(ee,Pe){throw new Error(Qe(ee,Pe))},AEID:function(ee,Pe){console.error(Qe(ee,Pe))}}}}Symbol.dispose&&(Ne.prototype[Symbol.dispose]=Ne.prototype.free);const Ye="undefined"===typeof FinalizationRegistry?{register:()=>{},unregister:()=>{}}:new FinalizationRegistry((ee=>ze.vIih(ee,1)));function te(ee,Pe){return ee>>>=0,Re().subarray(ee/4,ee/4+Pe)}let le=null;function se(){return null!==le&&0!==le.byteLength||(le=new Float64Array(ze.memory.buffer)),le}function Qe(ee,Pe){return function(ee,Pe){Se+=Pe,Se>=Fe&&(Ve=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0}),Ve.decode(),Se=Pe);return Ve.decode(me().subarray(ee,ee+Pe))}(ee>>>0,Pe)}let xe=null;function Re(){return null!==xe&&0!==xe.byteLength||(xe=new Uint32Array(ze.memory.buffer)),xe}let Le=null;function me(){return null!==Le&&0!==Le.byteLength||(Le=new Uint8Array(ze.memory.buffer)),Le}let he=new Array(1024).fill(void 0);he.push(void 0,null,!0,!1);let ue=he.length;function He(ee,Pe){const Ne=Pe(4*ee.length,4)>>>0;return Re().set(ee,Ne/4),We=ee.length,Ne}function Xe(ee,Pe,Ne){if(void 0===Ne){const Ne=Ze.encode(ee),Me=Pe(Ne.length,1)>>>0;return me().subarray(Me,Me+Ne.length).set(Ne),We=Ne.length,Me}let Me=ee.length,qe=Pe(Me,1)>>>0;const ye=me();let Ye=0;for(;Ye<Me;Ye++){const Pe=ee.charCodeAt(Ye);if(Pe>127)break;ye[qe+Ye]=Pe}if(Ye!==Me){0!==Ye&&(ee=ee.slice(Ye)),qe=Ne(qe,Me,Me=Ye+3*ee.length,1)>>>0;const Pe=me().subarray(qe+Ye,qe+Me);Ye+=Ze.encodeInto(ee,Pe).written,qe=Ne(qe,Me,Ye,1)>>>0}return We=Ye,qe}function de(ee){const Pe=function(ee){return he[ee]}(ee);return function(ee){ee<1028||(he[ee]=ue,ue=ee)}(ee),Pe}let Ve=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0});Ve.decode();const Fe=2146435072;let Se=0;const Ze=new TextEncoder;"encodeInto"in Ze||(Ze.encodeInto=function(ee,Pe){const Ne=Ze.encode(ee);return Pe.set(Ne),{read:ee.length,written:Ne.length}});let je,Ke,ze,We=0;function ke(ee,Pe){return Ke=ee,ze=ee.exports,je=Pe,le=null,xe=null,Le=null,ze.lqTu(),ze}function De(ee){if(void 0!==ze)return ze;void 0!==ee&&(Object.getPrototypeOf(ee)===Object.prototype?({module:ee}=ee):console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));const Pe=ye();ee instanceof WebAssembly.Module||(ee=new WebAssembly.Module(ee));return ke(new WebAssembly.Instance(ee,Pe),ee)}async function Je(ee){if(void 0!==ze)return ze;void 0!==ee&&(Object.getPrototypeOf(ee)===Object.prototype?({module_or_path:ee}=ee):console.warn("using deprecated parameters for the initialization function; pass a single object instead"));const Pe=ye();("string"===typeof ee||"function"===typeof Request&&ee instanceof Request||"function"===typeof URL&&ee instanceof URL)&&(ee=fetch(ee));const{instance:Ne,module:Me}=await async function(ee,Pe){if("function"===typeof Response&&ee instanceof Response){if(!ee.ok)throw new Error(`failed to fetch Wasm: ${ee.status} ${ee.statusText} fetching \'${ee.url}\'`);if("function"===typeof WebAssembly.instantiateStreaming)try{return await WebAssembly.instantiateStreaming(ee,Pe)}catch(Ne){if(!function(ee){switch(ee){case"basic":case"cors":case"default":return!0}return!1}(ee.type)||"application/wasm"===ee.headers.get("Content-Type"))throw Ne;console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\\n",Ne)}const Me=await ee.arrayBuffer();return await WebAssembly.instantiate(Me,Pe)}{const Ne=await WebAssembly.instantiate(ee,Pe);return Ne instanceof WebAssembly.Instance?{instance:Ne,module:ee}:Ne}}(await ee,Pe);return ke(Ne,Me)}let ve=null,pe=null;function Ae(ee){if(null!==pe)throw pe;if(null===ve)try{const{memory:Ne}=De({module:ee});ve={wasm:Pe,memory:Ne}}catch(Ne){throw pe=function(ee,Pe){return new Error(`${ee}: ${Pe instanceof Error?`${Pe.name}: ${Pe.message}`:String(Pe)}`,{cause:Pe})}("instantiate",Ne),pe}return ve}function ne(ee){return ee instanceof Error?ee.message:String(ee)}const Ue=0,we=1,Ee=2,Te=3,oe=4;Error;function ge(ee){return`the texture module didn\'t load (${ne(ee)})`}function Ge(ee){return""===ee?[]:ee.split("\\0")}const re=self;let Be=null,Ce=null,fe=Ue,Ie=0;function ie(ee){const Pe=performance.now();var Ne,Me;(ee!==fe||Pe-Ie>=1e3)&&(fe=ee,Ie=Pe,re.postMessage({type:"progress",stage:ee,wasmBytes:null!==(Ne=null===(Me=Ce)||void 0===Me?void 0:Me.buffer.byteLength)&&void 0!==Ne?Ne:0}))}const{FileReaderSync:Oe}=self;function ce(ee){return(new Oe).readAsDataURL(new Blob([ee],{type:"image/png"}))}function ae(ee,Pe){re.postMessage({type:"sheet",sheet:ee,pixels:Pe},[Pe.buffer])}function be(ee){let Pe;ie(we);try{Pe=Ae(ee.module)}catch(Ye){return void re.postMessage({type:"failed",reason:ge(Ye),moduleLoad:!0})}Ce=Pe.memory,ie(Ee);const{assets:Ne,layerCap:Me,warnings:qe,generator:ye}=function(ee,Pe,Ne,Me,qe,ye,Ye){var te;const{wasm:le,memory:se}=ee,{strings:Qe,blocks:xe,numbers:Re,index:Le,armour:me}=Pe,he=new le.le(Qe,xe,Re,Le,me,Ne),ue=Me.sources.map((ee=>(null===ye||void 0===ye||ye(Ee),he.ve(ee)))),He=new Uint32Array(2*Me.sourceOfName.length);for(const[We,ke]of Me.sourceOfName.entries())He[2*We]=We,He[2*We+1]=ue[ke];he.uR(Me.names,He),null===ye||void 0===ye||ye(Te),he.sx(qe,null!==(te=null===Ye||void 0===Ye?void 0:Ye.layers)&&void 0!==te?te:0),null===ye||void 0===ye||ye(oe);const Xe={};for(const[We,ke]of Ge(he.hR()).entries())null===ye||void 0===ye||ye(oe),Xe[ke]=he.xx(We);const de={},Ve=he.we(),Fe=new Map;for(const[We,ke]of Ge(he.re()).entries()){const ee=Ve[We];Fe.has(ee)||(null===ye||void 0===ye||ye(oe),Fe.set(ee,he.xx(ee))),de[ke]=Fe.get(ee)}he.fs();const Se=Array.from(he.ll()),Ze=[],je=[],Ke=(ee,Pe)=>new Uint8ClampedArray(se.buffer,ee,Pe).slice();if(Ye){for(let ee=0;ee<Se.length;ee++)null===ye||void 0===ye||ye(oe),he.ns(ee),he.As(),Ze.push(Ye.dataUrl(new Uint8Array(se.buffer,he.XQ(),he.XR()))),Ye.onSheet(ee,Ke(he.us(),he.HR()));he.HQ()}const ze=he.tx();for(let We=ze;We<ze+he.pq();We++)null===ye||void 0===ye||ye(oe),Ze.push(he.xx(We)),je.push(Ke(he.LR(We),he.RR(We)));return{assets:{rotatedBlockTextures:Xe,animatedBlockTextures:de,blockAtlasArr:Ze,blockAtlasPixels:je,armourAtlas:he.xx(he.VP()),imagesPerAtlas:Se,blockAtlasWidth:he.It()},layerCap:he.mR()?qe:0,warnings:he.warnings(),generator:he}}(Pe,ee.inputs,ee.isDefaultPack,{sources:ee.sources,names:ee.names,sourceOfName:ee.sourceOfName},ee.maxLayerWidth,ie,ee.sheetLayers>0?{layers:ee.sheetLayers,onSheet:ae,dataUrl:ce}:void 0);Be=ye,re.postMessage({type:"required",assets:Ne,layerCap:Me,warnings:qe},Ne.blockAtlasPixels.map((ee=>ee.buffer)))}self.onmessageerror=()=>{re.postMessage({type:"failed",reason:"the request couldn\'t be deserialised"})},self.onmessage=ee=>{let{data:Pe}=ee;try{"required"===Pe.type?be(Pe):function(){if(!Be)throw new Error("No required assets to follow");const{colours:ee,warnings:Pe}=function(ee){return ee.PQ(),{colours:{blocks:ee.sy(),counts:ee.qt(),values:ee.At()},warnings:ee.warnings()}}(Be);re.postMessage({type:"optional",...ee,warnings:Pe},[ee.counts.buffer,ee.values.buffer])}()}catch(Ne){const ee=ne(Ne),Pe=Ne instanceof WebAssembly.RuntimeError?`wasm trapped (${ee})`:ee;re.postMessage({type:"failed",reason:Pe,stack:Ne instanceof Error?Ne.stack:void 0})}}})();', "Worker", void 0, Ne.p + "generation.worker.f005e2c5.worker.js")
+    function Tk() {
+      return wk()('(()=>{var kk={d:(Rk,jk)=>{for(var rk in jk)kk.o(jk,rk)&&!kk.o(Rk,rk)&&Object.defineProperty(Rk,rk,{enumerable:!0,get:jk[rk]})},o:(kk,Rk)=>Object.prototype.hasOwnProperty.call(kk,Rk),r:kk=>{"undefined"!==typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(kk,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(kk,"__esModule",{value:!0})}},Rk={};kk.r(Rk),kk.d(Rk,{TR:()=>jk,SR:()=>rk,default:()=>Hk,initSync:()=>Fk,Or:()=>Yk});class jk{__destroy_into_raw(){const kk=this.__wbg_ptr;return this.__wbg_ptr=0,wk.unregister(this),kk}free(){const kk=this.__destroy_into_raw();ak.RH2n(kk,0)}HQ(kk){const Rk=function(kk,Rk){const jk=Rk(1*kk.length,1)>>>0;return Gk().set(kk,jk/1),pk=kk.length,jk}(kk,ak.WEBS),jk=pk;return ak.doEJ(this.__wbg_ptr,Rk,jk)>>>0}XQ(){const kk=ak.NWEP(this.__wbg_ptr);var Rk=Tk(kk[0],kk[1]).slice();return ak.lpIt(kk[0],4*kk[1],4),Rk}PQ(){let kk,Rk;try{const jk=ak.w0pQ(this.__wbg_ptr);return kk=jk[0],Rk=jk[1],Uk(jk[0],jk[1])}finally{ak.lpIt(kk,Rk,1)}}sw(){return ak.uabp(this.__wbg_ptr)>>>0}LT(){return ak.aL8H(this.__wbg_ptr)>>>0}BT(){let kk,Rk;try{const jk=ak.P7Bl(this.__wbg_ptr);return kk=jk[0],Rk=jk[1],Uk(jk[0],jk[1])}finally{ak.lpIt(kk,Rk,1)}}cc(){const kk=ak.DH8L(this.__wbg_ptr);var Rk=Tk(kk[0],kk[1]).slice();return ak.lpIt(kk[0],4*kk[1],4),Rk}ac(){const kk=ak.T6Qa(this.__wbg_ptr);var Rk,jk,rk=(Rk=kk[0],jk=kk[1],Rk>>>=0,yk().subarray(Rk/8,Rk/8+jk)).slice();return ak.lpIt(kk[0],8*kk[1],8),rk}ec(){return ak.BKm7(this.__wbg_ptr)>>>0}hA(kk){const Rk=ak.WXFE(this.__wbg_ptr,kk);if(Rk[1])throw Ik(Rk[0])}gA(){ak.nCaD(this.__wbg_ptr)}WA(){ak.AKXs(this.__wbg_ptr)}mA(){const kk=ak.MkFd(this.__wbg_ptr);if(kk[1])throw Ik(kk[0])}MA(){return ak.Idsl(this.__wbg_ptr)>>>0}eA(){const kk=ak.WBpt(this.__wbg_ptr);if(kk[1])throw Ik(kk[0])}kC(kk,Rk){const jk=ak.m2q6(this.__wbg_ptr,kk,Rk);if(jk[1])throw Ik(jk[0])}RC(kk){let Rk,jk;try{const Qk=ak.tkVP(this.__wbg_ptr,kk);var rk=Qk[0],Yk=Qk[1];if(Qk[3])throw rk=0,Yk=0,Ik(Qk[2]);return Rk=rk,jk=Yk,Uk(rk,Yk)}finally{ak.lpIt(Rk,jk,1)}}jC(kk){return ak.QFsp(this.__wbg_ptr,kk)>>>0}rC(kk){return ak.dJGl(this.__wbg_ptr,kk)>>>0}sy(){const kk=ak.LEIH(this.__wbg_ptr);var Rk=Tk(kk[0],kk[1]).slice();return ak.lpIt(kk[0],4*kk[1],4),Rk}YC(){return 0!==ak.kKLF(this.__wbg_ptr)}constructor(kk,Rk,jk,rk,Yk,Qk){const Tk=Bk(kk,ak.WEBS,ak.U0yH),ck=pk,Uk=bk(Rk,ak.WEBS),Ak=pk,Ck=function(kk,Rk){const jk=Rk(8*kk.length,8)>>>0;return yk().set(kk,jk/8),pk=kk.length,jk}(jk,ak.WEBS),Ek=pk,Gk=bk(rk,ak.WEBS),Lk=pk,Dk=bk(Yk,ak.WEBS),dk=pk,lk=ak.mcLi(Tk,ck,Uk,Ak,Ck,Ek,Gk,Lk,Dk,dk,Qk);if(lk[2])throw Ik(lk[1]);return this.__wbg_ptr=lk[0],wk.register(this,this.__wbg_ptr,this),this}QC(){let kk,Rk;try{const jk=ak.Fv8z(this.__wbg_ptr);return kk=jk[0],Rk=jk[1],Uk(jk[0],jk[1])}finally{ak.lpIt(kk,Rk,1)}}wC(kk,Rk){const jk=Bk(kk,ak.WEBS,ak.U0yH),rk=pk,Yk=bk(Rk,ak.WEBS),Qk=pk,wk=ak.Sy2P(this.__wbg_ptr,jk,rk,Yk,Qk);if(wk[1])throw Ik(wk[0])}TC(){return ak.O0FO(this.__wbg_ptr)>>>0}cC(){return ak.nV1G(this.__wbg_ptr)>>>0}OA(){return ak.SowM(this.__wbg_ptr)>>>0}fA(){return ak.E8Ii(this.__wbg_ptr)>>>0}warnings(){let kk,Rk;try{const jk=ak.FKDC(this.__wbg_ptr);return kk=jk[0],Rk=jk[1],Uk(jk[0],jk[1])}finally{ak.lpIt(kk,Rk,1)}}}function rk(kk,Rk){const jk=Bk(kk,ak.WEBS,ak.U0yH),rk=pk,Yk=ak.EGT8(jk,rk,Rk);if(Yk[1])throw Ik(Yk[0])}function Yk(){ak.e0nV()}function Qk(){return{__proto__:null,IlmZ:{__proto__:null,Mexg:function(kk,Rk){return function(kk){Dk===Lk.length&&Lk.push(Lk.length+1);const Rk=Dk;return Dk=Lk[Rk],Lk[Rk]=kk,Rk}(Error(Uk(kk,Rk)))},ybhg:function(kk,Rk){throw new Error(Uk(kk,Rk))},fQbi:function(kk,Rk){console.error(Uk(kk,Rk))}}}}Symbol.dispose&&(jk.prototype[Symbol.dispose]=jk.prototype.free);const wk="undefined"===typeof FinalizationRegistry?{register:()=>{},unregister:()=>{}}:new FinalizationRegistry((kk=>ak.RH2n(kk,1)));function Tk(kk,Rk){return kk>>>=0,Ck().subarray(kk/4,kk/4+Rk)}let ck=null;function yk(){return null!==ck&&0!==ck.byteLength||(ck=new Float64Array(ak.memory.buffer)),ck}function Uk(kk,Rk){return function(kk,Rk){Sk+=Rk,Sk>=lk&&(dk=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0}),dk.decode(),Sk=Rk);return dk.decode(Gk().subarray(kk,kk+Rk))}(kk>>>0,Rk)}let Ak=null;function Ck(){return null!==Ak&&0!==Ak.byteLength||(Ak=new Uint32Array(ak.memory.buffer)),Ak}let Ek=null;function Gk(){return null!==Ek&&0!==Ek.byteLength||(Ek=new Uint8Array(ak.memory.buffer)),Ek}let Lk=new Array(1024).fill(void 0);Lk.push(void 0,null,!0,!1);let Dk=Lk.length;function bk(kk,Rk){const jk=Rk(4*kk.length,4)>>>0;return Ck().set(kk,jk/4),pk=kk.length,jk}function Bk(kk,Rk,jk){if(void 0===jk){const jk=qk.encode(kk),rk=Rk(jk.length,1)>>>0;return Gk().subarray(rk,rk+jk.length).set(jk),pk=jk.length,rk}let rk=kk.length,Yk=Rk(rk,1)>>>0;const Qk=Gk();let wk=0;for(;wk<rk;wk++){const Rk=kk.charCodeAt(wk);if(Rk>127)break;Qk[Yk+wk]=Rk}if(wk!==rk){0!==wk&&(kk=kk.slice(wk)),Yk=jk(Yk,rk,rk=wk+3*kk.length,1)>>>0;const Rk=Gk().subarray(Yk+wk,Yk+rk);wk+=qk.encodeInto(kk,Rk).written,Yk=jk(Yk,rk,wk,1)>>>0}return pk=wk,Yk}function Ik(kk){const Rk=function(kk){return Lk[kk]}(kk);return function(kk){kk<1028||(Lk[kk]=Dk,Dk=kk)}(kk),Rk}let dk=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0});dk.decode();const lk=2146435072;let Sk=0;const qk=new TextEncoder;"encodeInto"in qk||(qk.encodeInto=function(kk,Rk){const jk=qk.encode(kk);return Rk.set(jk),{read:kk.length,written:jk.length}});let nk,Kk,ak,pk=0;function zk(kk,Rk){return Kk=kk,ak=kk.exports,nk=Rk,ck=null,Ak=null,Ek=null,ak.vmhX(),ak}function Fk(kk){if(void 0!==ak)return ak;void 0!==kk&&(Object.getPrototypeOf(kk)===Object.prototype?({module:kk}=kk):console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));const Rk=Qk();kk instanceof WebAssembly.Module||(kk=new WebAssembly.Module(kk));return zk(new WebAssembly.Instance(kk,Rk),kk)}async function Hk(kk){if(void 0!==ak)return ak;void 0!==kk&&(Object.getPrototypeOf(kk)===Object.prototype?({module_or_path:kk}=kk):console.warn("using deprecated parameters for the initialization function; pass a single object instead"));const Rk=Qk();("string"===typeof kk||"function"===typeof Request&&kk instanceof Request||"function"===typeof URL&&kk instanceof URL)&&(kk=fetch(kk));const{instance:jk,module:rk}=await async function(kk,Rk){if("function"===typeof Response&&kk instanceof Response){if(!kk.ok)throw new Error(`failed to fetch Wasm: ${kk.status} ${kk.statusText} fetching \'${kk.url}\'`);if("function"===typeof WebAssembly.instantiateStreaming)try{return await WebAssembly.instantiateStreaming(kk,Rk)}catch(jk){if(!function(kk){switch(kk){case"basic":case"cors":case"default":return!0}return!1}(kk.type)||"application/wasm"===kk.headers.get("Content-Type"))throw jk;console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\\n",jk)}const rk=await kk.arrayBuffer();return await WebAssembly.instantiate(rk,Rk)}{const jk=await WebAssembly.instantiate(kk,Rk);return jk instanceof WebAssembly.Instance?{instance:jk,module:kk}:jk}}(await kk,Rk);return zk(jk,rk)}let Zk=null,tk=null;function Xk(kk){if(null!==tk)throw tk;if(null===Zk)try{const{memory:jk}=Fk({module:kk});Zk={wasm:Rk,memory:jk}}catch(jk){throw tk=function(kk,Rk){return new Error(`${kk}: ${Rk instanceof Error?`${Rk.name}: ${Rk.message}`:String(Rk)}`,{cause:Rk})}("instantiate",jk),tk}return Zk}function xk(kk){return kk instanceof Error?kk.message:String(kk)}const Jk=0,Nk=1,vk=2,fk=3,ik=4;Error;function Vk(kk){return`the texture module didn\'t load (${xk(kk)})`}function sk(kk){return""===kk?[]:kk.split("\\0")}const uk=self;let Pk=null,mk=null,hk=Jk,gk=0;function ek(kk){const Rk=performance.now();var jk,rk;(kk!==hk||Rk-gk>=1e3)&&(hk=kk,gk=Rk,uk.postMessage({type:"progress",stage:kk,wasmBytes:null!==(jk=null===(rk=mk)||void 0===rk?void 0:rk.buffer.byteLength)&&void 0!==jk?jk:0}))}const{FileReaderSync:Wk}=self;function Ok(kk){return(new Wk).readAsDataURL(new Blob([kk],{type:"image/png"}))}function Mk(kk,Rk){uk.postMessage({type:"sheet",sheet:kk,pixels:Rk},[Rk.buffer])}function kR(kk){let Rk;ek(Nk);try{Rk=Xk(kk.module)}catch(wk){return void uk.postMessage({type:"failed",reason:Vk(wk),moduleLoad:!0})}mk=Rk.memory,ek(vk);const{assets:jk,layerCap:rk,warnings:Yk,generator:Qk}=function(kk,Rk,jk,rk,Yk,Qk,wk){var Tk;const{wasm:ck,memory:yk}=kk,{strings:Uk,blocks:Ak,numbers:Ck,index:Ek,armour:Gk}=Rk,Lk=new ck.TR(Uk,Ak,Ck,Ek,Gk,jk),Dk=rk.sources.map((kk=>(null===Qk||void 0===Qk||Qk(vk),Lk.HQ(kk)))),bk=new Uint32Array(2*rk.sourceOfName.length);for(const[pk,zk]of rk.sourceOfName.entries())bk[2*pk]=pk,bk[2*pk+1]=Dk[zk];Lk.wC(rk.names,bk),null===Qk||void 0===Qk||Qk(fk),Lk.kC(Yk,null!==(Tk=null===wk||void 0===wk?void 0:wk.layers)&&void 0!==Tk?Tk:0),null===Qk||void 0===Qk||Qk(ik);const Bk={};for(const[pk,zk]of sk(Lk.QC()).entries())null===Qk||void 0===Qk||Qk(ik),Bk[zk]=Lk.RC(pk);const Ik={},dk=Lk.XQ(),lk=new Map;for(const[pk,zk]of sk(Lk.PQ()).entries()){const kk=dk[pk];lk.has(kk)||(null===Qk||void 0===Qk||Qk(ik),lk.set(kk,Lk.RC(kk))),Ik[zk]=lk.get(kk)}Lk.gA();const Sk=Array.from(Lk.sy()),qk=[],nk=[],Kk=(kk,Rk)=>new Uint8ClampedArray(yk.buffer,kk,Rk).slice();if(wk){for(let kk=0;kk<Sk.length;kk++)null===Qk||void 0===Qk||Qk(ik),Lk.hA(kk),Lk.mA(),qk.push(wk.dataUrl(new Uint8Array(yk.buffer,Lk.OA(),Lk.cC()))),wk.onSheet(kk,Kk(Lk.fA(),Lk.TC()));Lk.WA()}const ak=Lk.MA();for(let pk=ak;pk<ak+Lk.LT();pk++)null===Qk||void 0===Qk||Qk(ik),qk.push(Lk.RC(pk)),nk.push(Kk(Lk.rC(pk),Lk.jC(pk)));return{assets:{rotatedBlockTextures:Bk,animatedBlockTextures:Ik,blockAtlasArr:qk,blockAtlasPixels:nk,armourAtlas:Lk.RC(Lk.sw()),imagesPerAtlas:Sk,blockAtlasWidth:Lk.ec()},layerCap:Lk.YC()?Yk:0,warnings:Lk.warnings(),generator:Lk}}(Rk,kk.inputs,kk.isDefaultPack,{sources:kk.sources,names:kk.names,sourceOfName:kk.sourceOfName},kk.maxLayerWidth,ek,kk.sheetLayers>0?{layers:kk.sheetLayers,onSheet:Mk,dataUrl:Ok}:void 0);Pk=Qk,uk.postMessage({type:"required",assets:jk,layerCap:rk,warnings:Yk},jk.blockAtlasPixels.map((kk=>kk.buffer)))}self.onmessageerror=()=>{uk.postMessage({type:"failed",reason:"the request couldn\'t be deserialised"})},self.onmessage=kk=>{let{data:Rk}=kk;try{"required"===Rk.type?kR(Rk):function(){if(!Pk)throw new Error("No required assets to follow");const{colours:kk,warnings:Rk}=function(kk){return kk.eA(),{colours:{blocks:kk.BT(),counts:kk.cc(),values:kk.ac()},warnings:kk.warnings()}}(Pk);uk.postMessage({type:"optional",...kk,warnings:Rk},[kk.counts.buffer,kk.values.buffer])}()}catch(jk){const kk=xk(jk),Rk=jk instanceof WebAssembly.RuntimeError?`wasm trapped (${kk})`:kk;uk.postMessage({type:"failed",reason:Rk,stack:jk instanceof Error?jk.stack:void 0})}}})();', "Worker", void 0, jk.p + "generation.worker.db0cafef.worker.js")
     }
-    var le = Ne(3402),
-      se = Ne(41106),
-      Qe = Ne(10224);
-    let xe = null;
+    var ck = jk(3373),
+      yk = jk(41356),
+      Uk = jk(10114);
+    let Ak = null;
 
-    function Re() {
-      return xe ??= (async () => (0, se.e)((() => (0, le.v)(new URL(new URL(new Ne.U(Ne(41111)).href, globalThis.location?.href).href), (0, Qe.e)("bloxd_wasm_textures", "optional")))))().catch((ee => {
-        throw function(ee, Pe) {
-          return new Error(`${ee}: ${Pe instanceof Error?`${Pe.name}: ${Pe.message}`:String(Pe)}`, {
-            cause: Pe
+    function Ck() {
+      return Ak ??= (async () => (0, yk.c)((() => (0, ck.D)(new URL(new URL(new jk.U(jk(41363)).href, globalThis.location?.href).href), (0, Uk.d)("bloxd_wasm_textures", "optional")))))().catch((kk => {
+        throw function(kk, Rk) {
+          return new Error(`${kk}: ${Rk instanceof Error?`${Rk.name}: ${Rk.message}`:String(Rk)}`, {
+            cause: Rk
           })
-        }((0, le.A)(ee), ee)
-      })), xe
+        }((0, ck.F)(kk), kk)
+      })), Ak
     }
-    var Le = Ne(3393),
-      me = (Ne(38589), Ne(6280), Ne(6278));
-    Ne(2429), Ne(41098), Ne(41100);
-    Ne(1014);
+    var Ek = jk(3369),
+      Gk = (jk(38815), jk(6265), jk(6257));
+    jk(2421), jk(41349), jk(41354);
+    jk(1026);
 
-    function he() {
+    function Lk() {
       return "undefined" === typeof WebAssembly
     }
-    var ue = Ne(6287),
-      He = Ne(6283),
-      Xe = Ne(6266);
+    var Dk = jk(6277),
+      bk = jk(6272),
+      Bk = jk(6246);
 
-    function de(ee) {
-      return "" === ee ? [] : ee.split("\0")
+    function Ik(kk) {
+      return "" === kk ? [] : kk.split("\0")
     }
 
-    function Ve(ee) {
-      if ("" !== ee)
-        for (const Pe of ee.split("\n")) console.error(Pe)
+    function dk(kk) {
+      if ("" !== kk)
+        for (const Rk of kk.split("\n")) console.error(Rk)
     }
 
-    function Fe(ee, Pe) {
-      return async function(ee, Pe) {
-        const Ne = Object.keys(ee),
-          Me = [],
-          qe = new Map,
-          ye = new Uint32Array(Ne.length);
-        for (const [Ye, te] of Ne.entries()) {
+    function lk(kk, Rk) {
+      return async function(kk, Rk) {
+        const jk = Object.keys(kk),
+          rk = [],
+          Yk = new Map,
+          Qk = new Uint32Array(jk.length);
+        for (const [wk, Tk] of jk.entries()) {
           const {
-            url: Pe
-          } = ee[te];
-          qe.has(Pe) || (qe.set(Pe, Me.length), Me.push(Pe)), ye[Ye] = qe.get(Pe)
+            url: Rk
+          } = kk[Tk];
+          Yk.has(Rk) || (Yk.set(Rk, rk.length), rk.push(Rk)), Qk[wk] = Yk.get(Rk)
         }
         return {
-          sources: await Pe(Me),
-          names: Ne.join("\0"),
-          sourceOfName: ye
+          sources: await Rk(rk),
+          names: jk.join("\0"),
+          sourceOfName: Qk
         }
-      }(ee, (async ee => {
-        const Ne = await async function(ee, Pe) {
-          const Ne = new AbortController,
-            Me = () => {
-              Ne.abort()
+      }(kk, (async kk => {
+        const jk = await async function(kk, Rk) {
+          const jk = new AbortController,
+            rk = () => {
+              jk.abort()
             };
-          Pe.addEventListener("abort", Me);
+          Rk.addEventListener("abort", rk);
           try {
-            const Pe = await Promise.all(ee.map((async ee => {
+            const Rk = await Promise.all(kk.map((async kk => {
               try {
-                const Pe = await fetch(ee, {
-                  signal: Ne.signal
+                const Rk = await fetch(kk, {
+                  signal: jk.signal
                 });
-                if (!Pe.ok) throw new Error(`HTTP ${Pe.status}`);
-                return [ee, await Pe.blob()]
-              } catch (Pe) {
-                throw Ne.abort(), new ue.i(ue.h.Fetch, `fetching ${ee} failed: ${(0,He.e)(Pe)}`)
+                if (!Rk.ok) throw new Error(`HTTP ${Rk.status}`);
+                return [kk, await Rk.blob()]
+              } catch (Rk) {
+                throw jk.abort(), new Dk.p(Dk.l.Fetch, `fetching ${kk} failed: ${(0,bk.d)(Rk)}`)
               }
             })));
-            return new Map(Pe)
+            return new Map(Rk)
           } finally {
-            Pe.removeEventListener("abort", Me)
+            Rk.removeEventListener("abort", rk)
           }
-        }(ee.filter((ee => !ee.startsWith("data:"))), Pe);
-        return Promise.all(ee.map((ee => {
-          var Pe;
-          return (0, Xe.f)(null !== (Pe = Ne.get(ee)) && void 0 !== Pe ? Pe : ee)
+        }(kk.filter((kk => !kk.startsWith("data:"))), Rk);
+        return Promise.all(kk.map((kk => {
+          var Rk;
+          return (0, Bk.d)(null !== (Rk = jk.get(kk)) && void 0 !== Rk ? Rk : kk)
         })))
       }))
     }
 
-    function Se(ee, Pe) {
-      const Ne = ue.i.from(ee, Pe ? ue.h.Optional : ue.h.Error);
-      return Ne.code !== ue.h.Fetch && Ne.code !== ue.h.Error && (0, me.g)(Ne.message), Ne
+    function Sk(kk, Rk) {
+      const jk = Dk.p.from(kk, Rk ? Dk.l.Optional : Dk.l.Error);
+      return jk.code !== Dk.l.Fetch && jk.code !== Dk.l.Error && (0, Gk.e)(jk.message), jk
     }
 
-    function Ze(ee) {
-      return ee.message ? new Error(`the texture worker failed: ${ee.message}`) : new ue.i(ue.h.Load, "the texture worker failed to start")
+    function qk(kk) {
+      return kk.message ? new Error(`the texture worker failed: ${kk.message}`) : new Dk.p(Dk.l.Load, "the texture worker failed to start")
     }
-    class je {
-      constructor(ee) {
-        this.worker = ee, this.failure = void 0, this.abandonStep = null, ee.addEventListener("error", (ee => {
-          ee.preventDefault(), this.failure ??= Ze(ee)
+    class nk {
+      constructor(kk) {
+        this.worker = kk, this.failure = void 0, this.abandonStep = null, kk.addEventListener("error", (kk => {
+          kk.preventDefault(), this.failure ??= qk(kk)
         }))
       }
-      static async generateRequired(ee, Pe, Ne, ye) {
-        let Ye = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : ue.b,
-          le = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
-        const se = function() {
-          if (he()) return "this browser has no WebAssembly";
-          const ee = (0, Le.p)();
-          return "compile" === ee || "instantiate" === ee ? `the core wasm didn't load here (${(0,Le.i)()})` : null
+      static async generateRequired(kk, Rk, jk, Qk) {
+        let wk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Dk.e,
+          ck = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+        const yk = function() {
+          if (Lk()) return "this browser has no WebAssembly";
+          const kk = (0, Ek.m)();
+          return "compile" === kk || "instantiate" === kk ? `the core wasm didn't load here (${(0,Ek.g)()})` : null
         }();
-        if (null !== se) throw Se(new ue.i(ue.h.Load, se), !1);
-        let Qe;
-        const xe = new AbortController;
+        if (null !== yk) throw Sk(new Dk.p(Dk.l.Load, yk), !1);
+        let Uk;
+        const Ak = new AbortController;
         try {
-          Qe = new je(function() {
+          Uk = new nk(function() {
             try {
-              return new te
-            } catch (ee) {
-              throw new ue.i(ue.h.Load, `the texture worker failed to start: ${(0,He.e)(ee)}`)
+              return new Tk
+            } catch (kk) {
+              throw new Dk.p(Dk.l.Load, `the texture worker failed to start: ${(0,bk.d)(kk)}`)
             }
           }());
-          const se = Re().catch((ee => {
-              throw new ue.i(ue.h.Load, function(ee) {
-                return `the texture module didn't load (${(0,He.e)(ee)})`
-              }(ee))
+          const yk = Ck().catch((kk => {
+              throw new Dk.p(Dk.l.Load, function(kk) {
+                return `the texture module didn't load (${(0,bk.d)(kk)})`
+              }(kk))
             })),
-            Le = (async () => {
-              const ye = function(ee, Pe, Ne) {
-                const Me = [],
-                  qe = new Map,
-                  ye = ee => {
-                    let Pe = qe.get(ee);
-                    return void 0 === Pe && (Pe = Me.length, Me.push(ee), qe.set(ee, Pe)), Pe
+            Ek = (async () => {
+              const Qk = function(kk, Rk, jk) {
+                const rk = [],
+                  Yk = new Map,
+                  Qk = kk => {
+                    let Rk = Yk.get(kk);
+                    return void 0 === Rk && (Rk = rk.length, rk.push(kk), Yk.set(kk, Rk)), Rk
                   },
-                  Ye = [],
-                  te = [],
-                  le = new Map,
-                  se = (ee, Pe) => {
-                    const Ne = "object" === typeof ee && null !== ee && "animTextures" in ee ? ee.animTextures : void 0;
-                    if (!Array.isArray(Ne) || !Ne.every((ee => "string" === typeof ee))) throw new Error(`Block ${Pe} has textureInfo the encoding doesn't cover`);
-                    Ye.push(Ne.length, ...Ne.map(ye))
+                  wk = [],
+                  Tk = [],
+                  ck = new Map,
+                  yk = (kk, Rk) => {
+                    const jk = "object" === typeof kk && null !== kk && "animTextures" in kk ? kk.animTextures : void 0;
+                    if (!Array.isArray(jk) || !jk.every((kk => "string" === typeof kk))) throw new Error(`Block ${Rk} has textureInfo the encoding doesn't cover`);
+                    wk.push(jk.length, ...jk.map(Qk))
                   };
-                let Qe = 0;
-                for (const Le in ee) {
-                  const Pe = ee[Le];
-                  Ye.push(ye(Le));
-                  const Ne = (Pe.transTex ? 1 : 0) | (Pe.dR ? 2 : 0) | (Pe.particlesIgnoreBlack ? 4 : 0),
-                    Me = "string" === typeof Pe.itemTexture ? ye(Pe.itemTexture) : 4294967295,
-                    qe = `${Ne},${Me}`,
-                    xe = Pe.textureInfo,
-                    Re = le.get(xe);
-                  if ((null === Re || void 0 === Re ? void 0 : Re.fields) !== qe)
-                    if (le.set(xe, {
-                        entry: Qe++,
-                        fields: qe
-                      }), Ye.push(1, Ne, Me), "string" === typeof xe) Ye.push(1, ye(xe));
-                    else if (Array.isArray(xe)) {
-                    Ye.push(3, xe.length);
-                    for (const ee of xe) "string" === typeof ee ? Ye.push(0, ye(ee)) : "number" === typeof ee ? (Ye.push(2, te.length), te.push(ee)) : (Ye.push(1), se(ee, Le))
-                  } else xe ? (Ye.push(2), se(xe, Le)) : Ye.push(0);
-                  else Ye.push(0, Re.entry), Qe++
+                let Uk = 0;
+                for (const Ek in kk) {
+                  const Rk = kk[Ek];
+                  wk.push(Qk(Ek));
+                  const jk = (Rk.transTex ? 1 : 0) | (Rk.yC ? 2 : 0) | (Rk.particlesIgnoreBlack ? 4 : 0),
+                    rk = "string" === typeof Rk.itemTexture ? Qk(Rk.itemTexture) : 4294967295,
+                    Yk = `${jk},${rk}`,
+                    Ak = Rk.textureInfo,
+                    Ck = ck.get(Ak);
+                  if ((null === Ck || void 0 === Ck ? void 0 : Ck.fields) !== Yk)
+                    if (ck.set(Ak, {
+                        entry: Uk++,
+                        fields: Yk
+                      }), wk.push(1, jk, rk), "string" === typeof Ak) wk.push(1, Qk(Ak));
+                    else if (Array.isArray(Ak)) {
+                    wk.push(3, Ak.length);
+                    for (const kk of Ak) "string" === typeof kk ? wk.push(0, Qk(kk)) : "number" === typeof kk ? (wk.push(2, Tk.length), Tk.push(kk)) : (wk.push(1), yk(kk, Ek))
+                  } else Ak ? (wk.push(2), yk(Ak, Ek)) : wk.push(0);
+                  else wk.push(0, Ck.entry), Uk++
                 }
-                const xe = [];
-                for (const Le in Pe) xe.push(ye(Le), Pe[Le]);
-                const Re = new Uint32Array(Ne.map(ye));
+                const Ak = [];
+                for (const Ek in Rk) Ak.push(Qk(Ek), Rk[Ek]);
+                const Ck = new Uint32Array(jk.map(Qk));
                 return {
-                  strings: Me.join("\0"),
-                  blocks: new Uint32Array(Ye),
-                  numbers: new Float64Array(te),
-                  index: new Uint32Array(xe),
-                  armour: Re
+                  strings: rk.join("\0"),
+                  blocks: new Uint32Array(wk),
+                  numbers: new Float64Array(Tk),
+                  index: new Uint32Array(Ak),
+                  armour: Ck
                 }
-              }(ee, Pe, Me.d.map(qe.e));
+              }(kk, Rk, rk.d.map(Yk.h));
               return {
-                inputs: ye,
-                sources: await Fe(Ne, xe.signal)
+                inputs: Qk,
+                sources: await lk(jk, Ak.signal)
               }
             })(),
-            [me, {
-              inputs: he,
-              sources: Xe
-            }] = await Promise.all([se, Le]),
-            de = [he.blocks.buffer, he.numbers.buffer, he.index.buffer, he.armour.buffer, Xe.sourceOfName.buffer];
-          for (const ee of Xe.sources) de.push(ee.buffer);
-          const Se = [],
+            [Gk, {
+              inputs: Lk,
+              sources: Bk
+            }] = await Promise.all([yk, Ek]),
+            Ik = [Lk.blocks.buffer, Lk.numbers.buffer, Lk.index.buffer, Lk.armour.buffer, Bk.sourceOfName.buffer];
+          for (const kk of Bk.sources) Ik.push(kk.buffer);
+          const Sk = [],
             {
-              assets: Ze,
-              layerCap: Ke,
-              warnings: ze
-            } = await Qe.request({
+              assets: qk,
+              layerCap: Kk,
+              warnings: ak
+            } = await Uk.request({
               type: "required",
-              module: me,
-              inputs: he,
-              isDefaultPack: ye,
-              maxLayerWidth: Ye,
-              sheetLayers: le,
-              ...Xe
-            }, de, ((ee, Pe) => {
-              Se[ee] = Pe
+              module: Gk,
+              inputs: Lk,
+              isDefaultPack: Qk,
+              maxLayerWidth: wk,
+              sheetLayers: ck,
+              ...Bk
+            }, Ik, ((kk, Rk) => {
+              Sk[kk] = Rk
             }));
-          return le > 0 && (Ze.blockAtlasPixels = function(ee, Pe) {
-            const Ne = [];
-            for (let Me = 0; Me < Pe; Me++) {
-              const qe = ee[Me];
-              if (void 0 === qe) throw new Error(`the texture worker's sheet ${Me} of ${Pe} didn't arrive`);
-              Ne.push(qe)
+          return ck > 0 && (qk.blockAtlasPixels = function(kk, Rk) {
+            const jk = [];
+            for (let rk = 0; rk < Rk; rk++) {
+              const Yk = kk[rk];
+              if (void 0 === Yk) throw new Error(`the texture worker's sheet ${rk} of ${Rk} didn't arrive`);
+              jk.push(Yk)
             }
-            return Ne
-          }(Se, Ze.imagesPerAtlas.length)), Ve(ze), {
-            assets: Ze,
-            layerCap: Ke,
-            worker: Qe
+            return jk
+          }(Sk, qk.imagesPerAtlas.length)), dk(ak), {
+            assets: qk,
+            layerCap: Kk,
+            worker: Uk
           }
-        } catch (Xe) {
-          var me;
-          throw xe.abort(), null === (me = Qe) || void 0 === me || me.terminate(), Se(Xe, !1)
+        } catch (Bk) {
+          var Gk;
+          throw Ak.abort(), null === (Gk = Uk) || void 0 === Gk || Gk.terminate(), Sk(Bk, !1)
         }
       }
       async generateOptional() {
-        let ee;
+        let kk;
         try {
-          ee = await this.request({
+          kk = await this.request({
             type: "optional"
           }, [])
-        } catch (Pe) {
-          throw Se(Pe, !0)
+        } catch (Rk) {
+          throw Sk(Rk, !0)
         } finally {
           this.terminate()
         }
-        return Ve(ee.warnings),
-          function(ee) {
+        return dk(kk.warnings),
+          function(kk) {
             let {
-              blocks: Pe,
-              counts: Ne,
-              values: Me
-            } = ee;
-            const qe = {};
-            let ye = 0;
-            for (const [Ye, te] of de(Pe).entries()) {
-              const ee = [];
-              for (let Pe = 0; Pe < Ne[Ye]; Pe++, ye += 3) ee.push([Me[ye], Me[ye + 1], Me[ye + 2]]);
-              qe[te] = ee
+              blocks: Rk,
+              counts: jk,
+              values: rk
+            } = kk;
+            const Yk = {};
+            let Qk = 0;
+            for (const [wk, Tk] of Ik(Rk).entries()) {
+              const kk = [];
+              for (let Rk = 0; Rk < jk[wk]; Rk++, Qk += 3) kk.push([rk[Qk], rk[Qk + 1], rk[Qk + 2]]);
+              Yk[Tk] = kk
             }
-            return qe
-          }(ee)
+            return Yk
+          }(kk)
       }
       terminate() {
-        var ee;
-        this.worker.terminate(), null === (ee = this.abandonStep) || void 0 === ee || ee.call(this)
+        var kk;
+        this.worker.terminate(), null === (kk = this.abandonStep) || void 0 === kk || kk.call(this)
       }
-      request(ee, Pe, Ne) {
-        return new Promise(((Me, qe) => {
-          if (void 0 !== this.failure) return void qe(this.failure);
-          let ye = ue.l.None,
-            Ye = 0,
-            te = null;
-          const le = () => {
-            var ee;
-            null === (ee = te) || void 0 === ee || ee.stop(), this.abandonStep = null, this.worker.onmessage = null, this.worker.onerror = null, this.worker.onmessageerror = null
+      request(kk, Rk, jk) {
+        return new Promise(((rk, Yk) => {
+          if (void 0 !== this.failure) return void Yk(this.failure);
+          let Qk = Dk.q.None,
+            wk = 0,
+            Tk = null;
+          const ck = () => {
+            var kk;
+            null === (kk = Tk) || void 0 === kk || kk.stop(), this.abandonStep = null, this.worker.onmessage = null, this.worker.onerror = null, this.worker.onmessageerror = null
           };
           this.abandonStep = () => {
-            le(), qe(new Error("the texture worker was terminated"))
-          }, this.worker.onmessage = Pe => {
+            ck(), Yk(new Error("the texture worker was terminated"))
+          }, this.worker.onmessage = Rk => {
             let {
-              data: se
-            } = Pe;
-            var Qe;
-            if ("progress" === se.type) return ye = se.stage, Ye = se.wasmBytes, void(null === (Qe = te) || void 0 === Qe || Qe.restart(ye === ue.l.Generating ? ue.d : ue.f));
-            "sheet" === se.type && Ne ? Ne(se.sheet, se.pixels) : (le(), "failed" === se.type ? qe(se.moduleLoad ? new ue.i(ue.h.Load, se.reason) : function(ee, Pe) {
+              data: yk
+            } = Rk;
+            var Uk;
+            if ("progress" === yk.type) return Qk = yk.stage, wk = yk.wasmBytes, void(null === (Uk = Tk) || void 0 === Uk || Uk.restart(Qk === Dk.q.Generating ? Dk.g : Dk.h));
+            "sheet" === yk.type && jk ? jk(yk.sheet, yk.pixels) : (ck(), "failed" === yk.type ? Yk(yk.moduleLoad ? new Dk.p(Dk.l.Load, yk.reason) : function(kk, Rk) {
               let {
-                reason: Ne,
-                stack: Me
-              } = ee;
-              const qe = new Error(Ke(Ne, Pe));
-              void 0 !== Me && (qe.stack = Me);
-              return qe
-            }(se, Ye)) : se.type !== ee.type ? qe(new Error(`the texture worker answered ${se.type} to ${ee.type}`)) : Me(se))
-          }, this.worker.onerror = ee => {
-            le(), qe(Ze(ee))
+                reason: jk,
+                stack: rk
+              } = kk;
+              const Yk = new Error(Kk(jk, Rk));
+              void 0 !== rk && (Yk.stack = rk);
+              return Yk
+            }(yk, wk)) : yk.type !== kk.type ? Yk(new Error(`the texture worker answered ${yk.type} to ${kk.type}`)) : rk(yk))
+          }, this.worker.onerror = kk => {
+            ck(), Yk(qk(kk))
           }, this.worker.onmessageerror = () => {
-            le(), qe(new Error("the texture worker's answer couldn't be read"))
+            ck(), Yk(new Error("the texture worker's answer couldn't be read"))
           };
           try {
-            this.worker.postMessage(ee, Pe), te = (0, ue.p)((() => {
-              le();
-              const Pe = new ue.i("required" === ee.type ? `${ue.h.Stalled}${ye}` : ue.h.Optional, Ke("the texture worker stopped responding", Ye));
-              qe(Pe)
+            this.worker.postMessage(kk, Rk), Tk = (0, Dk.t)((() => {
+              ck();
+              const Rk = new Dk.p("required" === kk.type ? `${Dk.l.Stalled}${Qk}` : Dk.l.Optional, Kk("the texture worker stopped responding", wk));
+              Yk(Rk)
             }))
-          } catch (se) {
-            le(), qe(se)
+          } catch (yk) {
+            ck(), Yk(yk)
           }
         }))
       }
     }
 
-    function Ke(ee, Pe) {
-      return Pe > 0 ? `${ee}, its module's memory ${Math.round(Pe/2**20)} MiB` : ee
+    function Kk(kk, Rk) {
+      return Rk > 0 ? `${kk}, its module's memory ${Math.round(Rk/2**20)} MiB` : kk
     }
   },
-  41098: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => Me,
-      d: () => qe,
-      f: () => ye
+  41349: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => rk,
+      d: () => Yk,
+      f: () => Qk
     });
-    const Me = 1024,
-      qe = 1024 * Me;
+    const rk = 1024,
+      Yk = 1024 * rk;
 
-    function ye(ee) {
-      return (ee / qe).toFixed(1)
+    function Qk(kk) {
+      return (kk / Yk).toFixed(1)
     }
   },
-  41100: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => te,
-      i: () => ye,
-      l: () => se
+  41354: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => Tk,
+      g: () => Qk,
+      k: () => yk
     });
-    var Me = Ne(6);
-    const qe = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
+    var rk = jk(12);
+    const Yk = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
 
-    function ye(ee) {
-      if (ee instanceof WebAssembly.RuntimeError) return !0;
-      const Pe = ee instanceof Error ? ee.stack : void 0;
-      return "string" === typeof Pe && qe.test(Pe)
+    function Qk(kk) {
+      if (kk instanceof WebAssembly.RuntimeError) return !0;
+      const Rk = kk instanceof Error ? kk.stack : void 0;
+      return "string" === typeof Rk && Yk.test(Rk)
     }
-    const Ye = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
+    const wk = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
 
-    function te(ee) {
-      var Pe;
-      let Ne = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
-      if (!(ee instanceof Error) || !Ye.test(ee.message)) return {};
-      if (!("detached" in Ne)) return {
+    function Tk(kk) {
+      var Rk;
+      let jk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
+      if (!(kk instanceof Error) || !wk.test(kk.message)) return {};
+      if (!("detached" in jk)) return {
         arrayBufferDetached: "absent"
       };
       return {
-        arrayBufferDetached: (0, Me.$)(null === (Pe = (0, Me.Q)(Ne, "detached")) || void 0 === Pe ? void 0 : Pe.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
+        arrayBufferDetached: (0, rk.ab)(null === (Rk = (0, rk.V)(jk, "detached")) || void 0 === Rk ? void 0 : Rk.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
       }
     }
-    const le = 500;
+    const ck = 500;
 
-    function se(ee) {
-      let Pe = "[object Object]";
+    function yk(kk) {
+      let Rk = "[object Object]";
       try {
-        Pe = String(ee)
+        Rk = String(kk)
       } catch {}
-      if ("[object Object]" !== Pe) return Pe;
+      if ("[object Object]" !== Rk) return Rk;
       try {
-        var Ne, Me;
-        return null !== (Ne = null === (Me = JSON.stringify(ee)) || void 0 === Me ? void 0 : Me.slice(0, le)) && void 0 !== Ne ? Ne : Pe
+        var jk, rk;
+        return null !== (jk = null === (rk = JSON.stringify(kk)) || void 0 === rk ? void 0 : rk.slice(0, ck)) && void 0 !== jk ? jk : Rk
       } catch {
-        return Pe
+        return Rk
       }
     }
   },
-  41092: ee => {
-    ee.exports = function(ee, Pe, Ne, Me) {
-      var qe = self || window;
+  41346: kk => {
+    kk.exports = function(kk, Rk, jk, rk) {
+      var Yk = self || window;
       try {
         try {
-          var ye;
+          var Qk;
           try {
-            ye = new qe.Blob([ee])
-          } catch (se) {
-            (ye = new(qe.BlobBuilder || qe.WebKitBlobBuilder || qe.MozBlobBuilder || qe.MSBlobBuilder)).append(ee), ye = ye.getBlob()
+            Qk = new Yk.Blob([kk])
+          } catch (yk) {
+            (Qk = new(Yk.BlobBuilder || Yk.WebKitBlobBuilder || Yk.MozBlobBuilder || Yk.MSBlobBuilder)).append(kk), Qk = Qk.getBlob()
           }
-          var Ye = qe.URL || qe.webkitURL,
-            te = Ye.createObjectURL(ye),
-            le = new qe[Pe](te, Ne);
-          return Ye.revokeObjectURL(te), le
-        } catch (se) {
-          return new qe[Pe]("data:application/javascript,".concat(encodeURIComponent(ee)), Ne)
+          var wk = Yk.URL || Yk.webkitURL,
+            Tk = wk.createObjectURL(Qk),
+            ck = new Yk[Rk](Tk, jk);
+          return wk.revokeObjectURL(Tk), ck
+        } catch (yk) {
+          return new Yk[Rk]("data:application/javascript,".concat(encodeURIComponent(kk)), jk)
         }
-      } catch (se) {
-        if (!Me) throw Error("Inline worker is not supported");
-        return new qe[Pe](Me, Ne)
+      } catch (yk) {
+        if (!rk) throw Error("Inline worker is not supported");
+        return new Yk[Rk](rk, jk)
       }
     }
   },
-  41111: (ee, Pe, Ne) => {
-    ee.exports = Ne.p + "static/media/bloxd_wasm_textures_bg.1bfee4e8eb1599aac01a.wasm"
+  41363: (kk, Rk, jk) => {
+    kk.exports = jk.p + "static/media/bloxd_wasm_textures_bg.e49aa7c0ccee4dcd66e8.wasm"
   },
-  41106: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => le,
-      i: () => se,
-      l: () => Qe,
-      p: () => ye
+  41356: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => ck,
+      d: () => yk,
+      g: () => Uk,
+      j: () => Qk
     });
-    var Me = Ne(3412);
-    let qe = null;
+    var rk = jk(3390);
+    let Yk = null;
 
-    function ye() {
-      if (null === qe) {
-        const ee = (0, Me.i)((ee => {
-          ee()
+    function Qk() {
+      if (null === Yk) {
+        const kk = (0, rk.f)((kk => {
+          kk()
         }));
-        qe = {
-          core: ee,
-          optional: ee
+        Yk = {
+          core: kk,
+          optional: kk
         }
       }
     }
 
-    function Ye(ee) {
-      return (0, Me.i)((Pe => {
-        const Ne = () => {
-          Pe()
+    function wk(kk) {
+      return (0, rk.f)((Rk => {
+        const jk = () => {
+          Rk()
         };
-        (0, Me.t)(ee, Ne, Ne)
+        (0, rk.m)(kk, jk, jk)
       }))
     }
 
-    function te(ee, Pe) {
-      return (0, Me.i)(((Ne, qe) => {
-        const ye = () => {
-          let ee;
+    function Tk(kk, Rk) {
+      return (0, rk.f)(((jk, Yk) => {
+        const Qk = () => {
+          let kk;
           try {
-            ee = Pe()
-          } catch (ye) {
-            return void qe(ye)
-          }(0, Me.t)(ee, Ne, qe)
+            kk = Rk()
+          } catch (Qk) {
+            return void Yk(Qk)
+          }(0, rk.m)(kk, jk, Yk)
         };
-        (0, Me.t)(ee, ye, ye)
+        (0, rk.m)(kk, Qk, Qk)
       }))
     }
 
-    function le(ee) {
-      if (null === qe) return ee();
-      const Pe = te(qe.core, ee);
-      return qe.core = Ye(Pe), Pe
+    function ck(kk) {
+      if (null === Yk) return kk();
+      const Rk = Tk(Yk.core, kk);
+      return Yk.core = wk(Rk), Rk
     }
 
-    function se(ee) {
-      if (null === qe) return ee();
-      const Pe = qe.optional,
-        Ne = te((0, Me.i)((ee => {
-          const Ne = () => {
-              ee()
+    function yk(kk) {
+      if (null === Yk) return kk();
+      const Rk = Yk.optional,
+        jk = Tk((0, rk.f)((kk => {
+          const jk = () => {
+              kk()
             },
-            ye = () => {
-              (0, Me.t)((0, Me.i)((ee => {
-                const Pe = () => {
-                  const Ne = qe?.core;
-                  if (void 0 === Ne) return void ee();
-                  const ye = () => {
-                    qe?.core === Ne ? ee() : Pe()
+            Qk = () => {
+              (0, rk.m)((0, rk.f)((kk => {
+                const Rk = () => {
+                  const jk = Yk?.core;
+                  if (void 0 === jk) return void kk();
+                  const Qk = () => {
+                    Yk?.core === jk ? kk() : Rk()
                   };
-                  (0, Me.t)(Ne, ye, ye)
+                  (0, rk.m)(jk, Qk, Qk)
                 };
-                Pe()
-              })), Ne, Ne)
+                Rk()
+              })), jk, jk)
             };
-          (0, Me.t)(Pe, ye, ye)
-        })), ee);
-      return qe.optional = Ye(Ne), Ne
+          (0, rk.m)(Rk, Qk, Qk)
+        })), kk);
+      return Yk.optional = wk(jk), jk
     }
 
-    function Qe() {
-      return null !== qe
+    function Uk() {
+      return null !== Yk
     }
   },
-  10224: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Ye
+  10114: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => wk
     });
-    var Me = Ne(3402);
-    const qe = {
-      bloxd_wasm: () => "c29cda870fbf8c68c4256b5ea72c13b2b67e5c4b2c167cb6036a7d371e065595",
-      bloxd_wasm_client: () => "e316433488805d2c497b619a72c7156abb244aa0cbda935575250f61e6eaa7a0",
-      bloxd_wasm_workers: () => "75ca46cf634e7522200aaee11e0b239c751595852561419e0b5d56ef324ede15",
-      bloxd_wasm_models: () => "582077d26572e56e7d3c9e2508b97855fc7be2d66b4c521816999b25488b41f6",
-      bloxd_wasm_webgpu: () => "57b2d91ff87d1aff48dc696717bdcd8d7b7ccb35eb8152b2dde6821631eb8485",
-      bloxd_wasm_webgl: () => "8fe1c74ae90d84f7e5375da766bd11e224e46319ae201902e24cfd85479b9654",
-      bloxd_wasm_webgl1: () => "912866e0401b143afb6a5802dd7ca9929468b4b5719dc50ee5dfea682124d788",
-      bloxd_wasm_replay: () => "55ea8e13478fe8dc94e9e6b85ec53a948345dbe69be24487aad2d226e2922c34",
-      bloxd_wasm_recorder: () => "cdc35545851eb7158cd0db0608dd14827d974fac57bfd0ad96ea36b6da1285d3",
-      bloxd_wasm_anim: () => "28862d2ce78c0e16fd17d8ffad415700c021be7f74cdf5781334f547f3d9dd28",
-      bloxd_wasm_textures: () => "d457f62bb4b60a6db8d02b7fe0bdfaf67d1383190520ce5b200519f9c93caec7",
-      bloxd_wasm_shader_pack: () => "2a1dce98d16f0b33e67c473e7d2d51459807c035552048d268c09d8e34da63b2"
+    var rk = jk(3373);
+    const Yk = {
+      bloxd_wasm: () => "98d28265b77a5057e373a661f7a2caa0678147d4d47e3da4620a942b4ed0429d",
+      bloxd_wasm_client: () => "cc40583641b5bee0d03c64c3d1a0ef81fd378238a797cf5d20d5ad6349b535f5",
+      bloxd_wasm_workers: () => "14ff90a2cf0672bb8906091e2285e1c13241fb57ce88eb51e2b3d8a1fd3a9272",
+      bloxd_wasm_models: () => "6b98ce6a128c9a234fc14273598ec118b7ffbe4a697bd5eb6e4c9825a9af51e1",
+      bloxd_wasm_webgpu: () => "da83e0b83a9ca19a4500cdd444647d6bed25eacd5af9927dd35f47e3022aa7af",
+      bloxd_wasm_webgl: () => "5cfe6f748879e889d8af50f31ee0da7ac8af4bea5e23baa841718d049a3daad8",
+      bloxd_wasm_webgl1: () => "57c35e645e7655ace7a199497f3ec667b9519c2f8e40b437d5f5b147ef39391e",
+      bloxd_wasm_replay: () => "3ed44889e63edad7fd7cc3effc96a628c53304f539792417fd701bd63b9b2662",
+      bloxd_wasm_recorder: () => "8ba45dde72694ba340c2709962dfb03b33930b0677f76dfa4605ba8466e11f60",
+      bloxd_wasm_anim: () => "4c020fadd517db97192de43dc408576a662cd60620f91da78aed06591106e044",
+      bloxd_wasm_textures: () => "cb0d618701161dd5ebf7e60d031094649b287fc3147a75f27b6993cdf2df5627",
+      bloxd_wasm_shader_pack: () => "afa960d6520746def8bc5c13c32ce0538aed015788e3831f5235bf0fbe83d084"
     };
-    var ye = Ne(7653);
+    var Qk = jk(7623);
 
-    function Ye(ee, Pe) {
-      const Ne = Object.prototype.hasOwnProperty.call(qe, ee) ? qe[ee]() : void 0;
-      if (void 0 !== Ne) return {
-        sha256: Ne,
+    function wk(kk, Rk) {
+      const jk = Object.prototype.hasOwnProperty.call(Yk, kk) ? Yk[kk]() : void 0;
+      if (void 0 !== jk) return {
+        sha256: jk,
         onMismatch: () => {
-          (0, ye.n)(ee, Pe)
+          (0, Qk.o)(kk, Rk)
         },
         onReloaded: () => {
-          (0, ye.n)(ee, "reload")
+          (0, Qk.o)(kk, "reload")
         }
       };
-      throw new Me.e(`${ee} has no release digest, so this build refuses it`)
+      throw new rk.j(`${kk} has no release digest, so this build refuses it`)
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

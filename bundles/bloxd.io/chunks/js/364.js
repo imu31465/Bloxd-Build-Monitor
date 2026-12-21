@@ -1,80 +1,80 @@
 export const id = 364;
 export const ids = [364];
 export const modules = {
-  45348: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => xe,
-      e: () => Me,
-      i: () => se,
-      l: () => qe,
-      p: () => Ye,
-      r: () => te,
-      u: () => le
+  45514: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Ak,
+      h: () => rk,
+      k: () => yk,
+      m: () => Yk,
+      n: () => wk,
+      p: () => Tk,
+      s: () => ck
     });
-    const Me = 1.001,
-      qe = .501,
-      ye = .025,
-      Ye = .75,
-      te = .375,
-      le = 1 - (1 - Ye) / (1 - te);
-    const se = .08,
-      Qe = 4;
+    const rk = 1.001,
+      Yk = .501,
+      Qk = .025,
+      wk = .75,
+      Tk = .375,
+      ck = 1 - (1 - wk) / (1 - Tk);
+    const yk = .08,
+      Uk = 4;
 
-    function xe() {
-      const ee = qe,
-        Pe = ye,
-        Ne = ee - Pe / 2,
-        Me = (2 * ee - 2 * Pe) / (2 * Qe - 1),
-        Ye = [];
-      for (const qe of [-Ne, Ne])
-        for (const ye of [-Ne, Ne])
-          for (let Ne = 0; Ne < Qe; Ne++) {
-            const te = -ee + Pe + Me * (2 * Ne + .5);
-            Ye.push([Me, Pe, Pe, te, qe, ye]), Ye.push([Pe, Me, Pe, qe, te, ye]), Ye.push([Pe, Pe, Me, qe, ye, te])
+    function Ak() {
+      const kk = Yk,
+        Rk = Qk,
+        jk = kk - Rk / 2,
+        rk = (2 * kk - 2 * Rk) / (2 * Uk - 1),
+        wk = [];
+      for (const Yk of [-jk, jk])
+        for (const Qk of [-jk, jk])
+          for (let jk = 0; jk < Uk; jk++) {
+            const Tk = -kk + Rk + rk * (2 * jk + .5);
+            wk.push([rk, Rk, Rk, Tk, Yk, Qk]), wk.push([Rk, rk, Rk, Yk, Tk, Qk]), wk.push([Rk, Rk, rk, Yk, Qk, Tk])
           }
-      for (const qe of [-Ne, Ne])
-        for (const ee of [-Ne, Ne])
-          for (const Me of [-Ne, Ne]) Ye.push([Pe, Pe, Pe, qe, ee, Me]);
-      return Ye
+      for (const Yk of [-jk, jk])
+        for (const kk of [-jk, jk])
+          for (const rk of [-jk, jk]) wk.push([Rk, Rk, Rk, Yk, kk, rk]);
+      return wk
     }
   },
-  45392: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      A: () => Ze,
-      D: () => Fe,
-      F: () => Ve,
-      G: () => Re,
-      I: () => he,
-      L: () => He,
-      N: () => qe,
-      d: () => Qe,
-      f: () => le,
-      h: () => de,
-      i: () => se,
-      m: () => te,
-      p: () => Ye,
-      r: () => ye,
-      s: () => Le,
-      w: () => Se
+  45557: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      C: () => dk,
+      G: () => Ck,
+      H: () => Lk,
+      L: () => bk,
+      N: () => Yk,
+      d: () => Uk,
+      f: () => ck,
+      i: () => Ik,
+      j: () => yk,
+      n: () => Tk,
+      p: () => wk,
+      q: () => Qk,
+      r: () => Ek,
+      u: () => Sk,
+      y: () => qk,
+      z: () => lk
     });
-    var Me = Ne(9827);
+    var rk = jk(9755);
 
-    function qe(ee) {
-      return Math.floor(ee).toLocaleString("en-US")
+    function Yk(kk) {
+      return Math.floor(kk).toLocaleString("en-US")
     }
-    const ye = 2e3,
-      Ye = .005,
-      te = .001,
-      le = 2,
-      se = "Fluid Tank",
-      Qe = "Coolant Mixer",
-      xe = 144;
+    const Qk = 2e3,
+      wk = .005,
+      Tk = .001,
+      ck = 2,
+      yk = "Fluid Tank",
+      Uk = "Coolant Mixer",
+      Ak = 144;
 
-    function Re(ee) {
-      const Pe = ee.split("|")[0];
-      return (0, Me.o)(Pe) ? Pe === Me.e ? "cryo" : "water" : null
+    function Ck(kk) {
+      const Rk = kk.split("|")[0];
+      return (0, rk.i)(Rk) ? Rk === rk.b ? "cryo" : "water" : null
     }
-    const Le = [
+    const Ek = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 1, 0],
@@ -82,43 +82,43 @@ export const modules = {
         [0, 0, 1],
         [0, 0, -1]
       ],
-      me = 63;
+      Gk = 63;
 
-    function he(ee) {
-      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const Ne = Pe ? function(ee, Pe, Ne) {
-        const Me = Le.findIndex((Me => {
-          let [qe, ye, Ye] = Me;
-          return qe === ee && ye === Pe && Ye === Ne
+    function Lk(kk) {
+      let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const jk = Rk ? function(kk, Rk, jk) {
+        const rk = Ek.findIndex((rk => {
+          let [Yk, Qk, wk] = rk;
+          return Yk === kk && Qk === Rk && wk === jk
         }));
-        return Me < 0 ? 0 : 1 << Me
-      }(Pe[0], Pe[1], Pe[2]) : 0;
-      return "maker" === ee ? {
-        kind: ee,
-        faces: Ne
-      } : "user" === ee ? {
-        kind: ee,
-        faces: me & ~Ne
+        return rk < 0 ? 0 : 1 << rk
+      }(Rk[0], Rk[1], Rk[2]) : 0;
+      return "maker" === kk ? {
+        kind: kk,
+        faces: jk
+      } : "user" === kk ? {
+        kind: kk,
+        faces: Gk & ~jk
       } : {
-        kind: ee,
-        faces: me
+        kind: kk,
+        faces: Gk
       }
     }
 
-    function ue(ee) {
-      return "pipe" === ee || "tank" === ee || "maker" === ee
+    function Dk(kk) {
+      return "pipe" === kk || "tank" === kk || "maker" === kk
     }
 
-    function He(ee, Pe, Ne) {
-      return 0 !== (ee.faces & 1 << Ne) && 0 !== (Pe.faces & 1 << (1 ^ Ne)) && (ue(ee.kind) || ue(Pe.kind))
+    function bk(kk, Rk, jk) {
+      return 0 !== (kk.faces & 1 << jk) && 0 !== (Rk.faces & 1 << (1 ^ jk)) && (Dk(kk.kind) || Dk(Rk.kind))
     }
-    const Xe = (ee, Pe, Ne, Me) => ({
-        input: ee,
-        inputAmount: Me,
-        output: Pe,
-        outputAmount: Ne
+    const Bk = (kk, Rk, jk, rk) => ({
+        input: kk,
+        inputAmount: rk,
+        output: Rk,
+        outputAmount: jk
       }),
-      de = {
+      Ik = {
         Condenser: {
           kind: "Condenser",
           opMs: 2e3,
@@ -137,7 +137,7 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [1, 2, 3],
-          recipes: [Xe("Uranium Grit", "Uranium Pellet", 1, 12), Xe("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          recipes: [Bk("Uranium Grit", "Uranium Pellet", 1, 12), Bk("Spent Pellet", "Plutonium Pellet", 1, 4)],
           powerPerOp: 600,
           waterPerOp: 24
         },
@@ -158,35 +158,35 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [],
-          recipes: [Xe("Biomass", "", 0, 1)],
+          recipes: [Bk("Biomass", "", 0, 1)],
           powerPerOp: 720,
           waterPerOp: 144,
-          cryoMade: xe,
+          cryoMade: Ak,
           couplable: !0,
           couplerSlot: 1
         }
       };
 
-    function Ve(ee, Pe) {
-      return 1e3 * (null !== Pe && void 0 !== Pe ? Pe : 0) / ee.opMs
+    function dk(kk, Rk) {
+      return 1e3 * (null !== Rk && void 0 !== Rk ? Rk : 0) / kk.opMs
     }
 
-    function Fe(ee) {
-      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const Ne = Ve(de["Coolant Mixer"], xe) * Pe;
-      return ee <= 0 ? 0 : Math.ceil(ee / Ne - 1e-9)
+    function lk(kk) {
+      let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const jk = dk(Ik["Coolant Mixer"], Ak) * Rk;
+      return kk <= 0 ? 0 : Math.ceil(kk / jk - 1e-9)
     }
-    const Se = "baf2Water",
-      Ze = "baf2WaterRequest"
+    const Sk = "baf2Water",
+      qk = "baf2WaterRequest"
   },
-  45379: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Ee,
-      g: () => Te
+  45546: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => vk,
+      f: () => fk
     });
-    var Me = Ne(9736),
-      qe = Ne(9776);
-    const ye = [
+    var rk = jk(9674),
+      Yk = jk(9708);
+    const Qk = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
@@ -194,45 +194,45 @@ export const modules = {
       [0, 1, 0],
       [0, -1, 0]
     ];
-    var Ye = Ne(9792),
-      te = Ne(45249),
-      le = Ne(9787);
-    const se = {
+    var wk = jk(9722),
+      Tk = jk(45397),
+      ck = jk(9713);
+    const yk = {
       1: [0, -1],
       2: [-1, 0],
       3: [0, 1],
       4: [1, 0]
     };
 
-    function Qe(ee) {
-      let [Pe, Ne] = ee;
-      return [-Ne, Pe]
+    function Uk(kk) {
+      let [Rk, jk] = kk;
+      return [-jk, Rk]
     }
 
-    function xe(ee, Pe) {
-      return ee[0] === Pe[0] && ee[1] === Pe[1]
+    function Ak(kk, Rk) {
+      return kk[0] === Rk[0] && kk[1] === Rk[1]
     }
 
-    function Re(ee, Pe) {
-      return ee[0] * Pe[0] + ee[1] * Pe[1] === 0
+    function Ck(kk, Rk) {
+      return kk[0] * Rk[0] + kk[1] * Rk[1] === 0
     }
-    const Le = [
+    const Ek = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
       [0, 0, -1]
     ];
-    var me = Ne(9812);
+    var Gk = jk(9749);
 
-    function he(ee, Pe, Ne, Me, qe) {
-      return Pe < me.o || Pe >= me.o + me.q || Math.floor(ee / me.y) === Math.floor(Me / me.y) && Math.floor(Ne / me.y) === Math.floor(qe / me.y)
+    function Lk(kk, Rk, jk, rk, Yk) {
+      return Rk < Gk.q || Rk >= Gk.q + Gk.r || Math.floor(kk / Gk.t) === Math.floor(rk / Gk.t) && Math.floor(jk / Gk.t) === Math.floor(Yk / Gk.t)
     }
-    const ue = "Splitter",
-      He = "Sorting Gate",
-      Xe = new Set(me.K),
-      de = new Set([...me.K, "Belt Loader", "Fast Loader", He]),
-      Ve = new Set(me.u),
-      Fe = [
+    const Dk = "Splitter",
+      bk = "Sorting Gate",
+      Bk = new Set(Gk.G),
+      Ik = new Set([...Gk.G, "Belt Loader", "Fast Loader", bk]),
+      dk = new Set(Gk.s),
+      lk = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 0, 1],
@@ -241,242 +241,242 @@ export const modules = {
         [0, -1, 0]
       ];
 
-    function Se(ee) {
-      var Pe, Ne;
-      return null !== (Pe = null === (Ne = Me.e[ee]) || void 0 === Ne ? void 0 : Ne.meta.rootName) && void 0 !== Pe ? Pe : ""
+    function Sk(kk) {
+      var Rk, jk;
+      return null !== (Rk = null === (jk = rk.h[kk]) || void 0 === jk ? void 0 : jk.meta.rootName) && void 0 !== Rk ? Rk : ""
     }
 
-    function Ze(ee) {
-      return Se(ee) === me.i && (0, me.T)(Me.e[ee].name)
+    function qk(kk) {
+      return Sk(kk) === Gk.j && (0, Gk.O)(rk.h[kk].name)
     }
-    var je = Ne(9778),
-      Ke = Ne(9802);
-    const ze = [
+    var nk = jk(9711),
+      Kk = jk(9730);
+    const ak = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
       [0, 0, -1]
     ];
 
-    function We(ee) {
-      var Pe, Ne;
-      const qe = null === (Pe = Me.e[ee]) || void 0 === Pe ? void 0 : Pe.meta;
-      return (null === qe || void 0 === qe ? void 0 : qe.rootName) !== Ke.l ? null : {
-        rot: null !== (Ne = qe.rot) && void 0 !== Ne ? Ne : 1,
-        half: (0, Ke.h)(qe.rootName, qe.metaStr)
+    function pk(kk) {
+      var Rk, jk;
+      const Yk = null === (Rk = rk.h[kk]) || void 0 === Rk ? void 0 : Rk.meta;
+      return (null === Yk || void 0 === Yk ? void 0 : Yk.rootName) !== Kk.s ? null : {
+        rot: null !== (jk = Yk.rot) && void 0 !== jk ? jk : 1,
+        half: (0, Kk.i)(Yk.rootName, Yk.metaStr)
       }
     }
 
-    function ke(ee, Pe, Ne, Me) {
-      return We(ee(Pe, Ne, Me))
+    function zk(kk, Rk, jk, rk) {
+      return pk(kk(Rk, jk, rk))
     }
 
-    function De(ee, Pe) {
-      return null !== Pe ? (0, Ke.e)(Ke.l, ee, Pe) : 1 === ee ? Ke.l : `${Ke.l}|meta|rot${ee}`
+    function Fk(kk, Rk) {
+      return null !== Rk ? (0, Kk.e)(Kk.s, kk, Rk) : 1 === kk ? Kk.s : `${Kk.s}|meta|rot${kk}`
     }
 
-    function Je(ee, Pe, Ne, Me, qe) {
+    function Hk(kk, Rk, jk, rk, Yk) {
       let {
-        rot: ye,
-        half: Ye
-      } = qe;
-      const [te, le] = (0, Ke.k)(ye, Ye), se = ke(ee, Pe + te, Ne, Me + le);
-      return null !== se && se.rot === ye && se.half === Ke.m[Ye]
+        rot: Qk,
+        half: wk
+      } = Yk;
+      const [Tk, ck] = (0, Kk.q)(Qk, wk), yk = zk(kk, Rk + Tk, jk, rk + ck);
+      return null !== yk && yk.rot === Qk && yk.half === Kk.u[wk]
     }
-    var ve = Ne(9855);
-    var pe = Ne(45387),
-      Ae = Ne(6263);
+    var Zk = jk(9778);
+    var tk = jk(45552),
+      Xk = jk(6242);
 
-    function ne(ee) {
-      const Pe = Me.e[ee];
-      if (void 0 === Pe || 0 === ee) return null;
+    function xk(kk) {
+      const Rk = rk.h[kk];
+      if (void 0 === Rk || 0 === kk) return null;
       const {
-        rootName: Ne,
-        rot: qe,
-        open: ye,
-        metaStr: Ye
-      } = Pe.meta;
-      return "door" !== Me.e[Ne].model || Ne.startsWith("_") || null === qe || null === ye ? null : {
-        root: Ne,
-        rot: qe,
-        open: ye,
-        hingeRight: (0, Ae.l)(Ye)
+        rootName: jk,
+        rot: Yk,
+        open: Qk,
+        metaStr: wk
+      } = Rk.meta;
+      return "door" !== rk.h[jk].model || jk.startsWith("_") || null === Yk || null === Qk ? null : {
+        root: jk,
+        rot: Yk,
+        open: Qk,
+        hingeRight: (0, Xk.f)(wk)
       }
     }
 
-    function Ue(ee) {
+    function Jk(kk) {
       let {
-        root: Pe,
-        rot: Ne,
-        open: qe,
-        hingeRight: ye
-      } = ee;
-      return ye ? (0, Me.h)((0, Ae.q)(Pe, Ne, qe)) : 1 !== Ne || qe ? (0, Me.h)(`${Pe}|meta|rot${Ne}|${qe?"open":"closed"}`) : (0, Me.h)(Pe)
+        root: Rk,
+        rot: jk,
+        open: Yk,
+        hingeRight: Qk
+      } = kk;
+      return Qk ? (0, rk.j)((0, Xk.j)(Rk, jk, Yk)) : 1 !== jk || Yk ? (0, rk.j)(`${Rk}|meta|rot${jk}|${Yk?"open":"closed"}`) : (0, rk.j)(Rk)
     }
-    const we = [new class {
+    const Nk = [new class {
       constructor() {
-        this.reshapeOffsets = Le
+        this.reshapeOffsets = Ek
       }
-      handles(ee) {
-        var Pe;
-        return "Stairs" === (null === (Pe = Me.e[ee]) || void 0 === Pe ? void 0 : Pe.model)
+      handles(kk) {
+        var Rk;
+        return "Stairs" === (null === (Rk = rk.h[kk]) || void 0 === Rk ? void 0 : Rk.model)
       }
-      affects(ee) {
-        return this.handles(ee)
+      affects(kk) {
+        return this.handles(kk)
       }
-      shape(ee, Pe, Ne, qe, ye) {
-        const Ye = this.stairsOf(ye),
-          te = this.cornerAt(ee, Pe, Ne, qe, Ye),
-          se = Ye.half === le.d.top ? "top" : "bot";
-        return (0, Me.h)(`${Me.e[ye].meta.rootName}|meta|rot${Ye.rot}|${se}${null===te?"":`|${te}`}`)
+      shape(kk, Rk, jk, Yk, Qk) {
+        const wk = this.stairsOf(Qk),
+          Tk = this.cornerAt(kk, Rk, jk, Yk, wk),
+          yk = wk.half === ck.d.top ? "top" : "bot";
+        return (0, rk.j)(`${rk.h[Qk].meta.rootName}|meta|rot${wk.rot}|${yk}${null===Tk?"":`|${Tk}`}`)
       }
-      stairsOf(ee) {
+      stairsOf(kk) {
         const {
-          rot: Pe,
-          halfblockPlacement: Ne
-        } = Me.e[ee].meta;
+          rot: Rk,
+          halfblockPlacement: jk
+        } = rk.h[kk].meta;
         return {
-          rot: Pe,
-          half: Ne
+          rot: Rk,
+          half: jk
         }
       }
-      stairsAt(ee, Pe, Ne, Me) {
-        const qe = ee(Pe, Ne, Me);
-        return this.handles(qe) ? this.stairsOf(qe) : null
+      stairsAt(kk, Rk, jk, rk) {
+        const Yk = kk(Rk, jk, rk);
+        return this.handles(Yk) ? this.stairsOf(Yk) : null
       }
-      cornerAt(ee, Pe, Ne, Me, qe) {
+      cornerAt(kk, Rk, jk, rk, Yk) {
         let {
-          rot: ye,
-          half: Ye
-        } = qe;
-        const te = se[ye],
-          le = qe => {
-            let [te, le] = qe;
-            const se = this.stairsAt(ee, Pe + te, Ne, Me + le);
-            return null !== se && se.rot === ye && se.half === Ye
+          rot: Qk,
+          half: wk
+        } = Yk;
+        const Tk = yk[Qk],
+          ck = Yk => {
+            let [Tk, ck] = Yk;
+            const yk = this.stairsAt(kk, Rk + Tk, jk, rk + ck);
+            return null !== yk && yk.rot === Qk && yk.half === wk
           },
-          Le = this.stairsAt(ee, Pe + te[0], Ne, Me + te[1]);
-        if (null !== Le && Le.half === Ye) {
-          const ee = se[Le.rot];
-          if (Re(te, ee) && !le([-ee[0], -ee[1]])) return xe(ee, Qe(te)) ? "outerLeft" : "outerRight"
+          Ek = this.stairsAt(kk, Rk + Tk[0], jk, rk + Tk[1]);
+        if (null !== Ek && Ek.half === wk) {
+          const kk = yk[Ek.rot];
+          if (Ck(Tk, kk) && !ck([-kk[0], -kk[1]])) return Ak(kk, Uk(Tk)) ? "outerLeft" : "outerRight"
         }
-        const me = this.stairsAt(ee, Pe - te[0], Ne, Me - te[1]);
-        if (null !== me && me.half === Ye) {
-          const ee = se[me.rot];
-          if (Re(te, ee) && !le(ee)) return xe(ee, Qe(te)) ? "innerLeft" : "innerRight"
+        const Gk = this.stairsAt(kk, Rk - Tk[0], jk, rk - Tk[1]);
+        if (null !== Gk && Gk.half === wk) {
+          const kk = yk[Gk.rot];
+          if (Ck(Tk, kk) && !ck(kk)) return Ak(kk, Uk(Tk)) ? "innerLeft" : "innerRight"
         }
         return null
       }
     }, new class {
       constructor() {
-        this.reshapeOffsets = ye, this.rootIds = new Set(qe.g.map((ee => (0, Me.h)(ee))))
+        this.reshapeOffsets = Qk, this.rootIds = new Set(Yk.j.map((kk => (0, rk.j)(kk))))
       }
-      handles(ee) {
-        var Pe;
-        const Ne = null === (Pe = Me.e[ee]) || void 0 === Pe ? void 0 : Pe.meta;
-        return void 0 !== Ne && this.rootIds.has(Ne.rootId)
+      handles(kk) {
+        var Rk;
+        const jk = null === (Rk = rk.h[kk]) || void 0 === Rk ? void 0 : Rk.meta;
+        return void 0 !== jk && this.rootIds.has(jk.rootId)
       }
-      affects(ee) {
-        return this.handles(ee)
+      affects(kk) {
+        return this.handles(kk)
       }
-      placedBy(ee) {
-        return Me.e[ee].meta.rootName === qe.o ? null : qe.o
+      placedBy(kk) {
+        return rk.h[kk].meta.rootName === Yk.t ? null : Yk.t
       }
-      shape(ee, Pe, Ne, ye, Ye) {
+      shape(kk, Rk, jk, Qk, wk) {
         const {
-          rootId: te,
-          rootName: le,
-          rot: se
-        } = Me.e[Ye].meta;
-        let Qe = 0;
-        return qe.u[se].forEach(((qe, Ye) => {
-          var le;
-          let [xe, Re, Le] = qe;
-          const me = null === (le = Me.e[ee(Pe + xe, Ne + Re, ye + Le)]) || void 0 === le ? void 0 : le.meta;
-          (null === me || void 0 === me ? void 0 : me.rootId) === te && me.rot === se && (Qe |= 1 << Ye)
-        })), (0, Me.h)((0, qe.f)(le, se, Qe))
+          rootId: Tk,
+          rootName: ck,
+          rot: yk
+        } = rk.h[wk].meta;
+        let Uk = 0;
+        return Yk.y[yk].forEach(((Yk, wk) => {
+          var ck;
+          let [Ak, Ck, Ek] = Yk;
+          const Gk = null === (ck = rk.h[kk(Rk + Ak, jk + Ck, Qk + Ek)]) || void 0 === ck ? void 0 : ck.meta;
+          (null === Gk || void 0 === Gk ? void 0 : Gk.rootId) === Tk && Gk.rot === yk && (Uk |= 1 << wk)
+        })), (0, rk.j)((0, Yk.h)(ck, yk, Uk))
       }
-    }, ...Ye.d.map((ee => new te.d(ee))), new class {
+    }, ...wk.d.map((kk => new Tk.b(kk))), new class {
       constructor() {
-        this.reshapeOffsets = Fe
+        this.reshapeOffsets = lk
       }
-      handles(ee) {
-        const Pe = Se(ee);
-        return Xe.has(Pe) || Pe === me.i
+      handles(kk) {
+        const Rk = Sk(kk);
+        return Bk.has(Rk) || Rk === Gk.j
       }
-      affects(ee) {
-        const Pe = Se(ee);
-        return de.has(Pe) || Ve.has(Pe) || Pe === ue || Pe === me.i || void 0 !== me.c[Pe]
+      affects(kk) {
+        const Rk = Sk(kk);
+        return Ik.has(Rk) || dk.has(Rk) || Rk === Dk || Rk === Gk.j || void 0 !== Gk.b[Rk]
       }
-      shape(ee, Pe, Ne, qe, ye, Ye) {
+      shape(kk, Rk, jk, Yk, Qk, wk) {
         const {
-          rootName: te,
-          rot: le
-        } = Me.e[ye].meta;
-        return te === me.i ? Ye ? ye : function(ee, Pe, Ne, qe, ye) {
-          const [Ye, te] = me.f[ye - 1];
-          for (let le = 1; le <= me.H; le++) {
-            const [se, Qe] = [Pe - Ye * le, qe - te * le], xe = ee(se, Ne, Qe);
-            if (Se(xe) === me.i && Me.e[xe].meta.rot === ye && he(Pe, Ne, qe, se, Qe)) return (0, Me.h)((0, me.ab)(ye, !Ze(xe)))
+          rootName: Tk,
+          rot: ck
+        } = rk.h[Qk].meta;
+        return Tk === Gk.j ? wk ? Qk : function(kk, Rk, jk, Yk, Qk) {
+          const [wk, Tk] = Gk.f[Qk - 1];
+          for (let ck = 1; ck <= Gk.D; ck++) {
+            const [yk, Uk] = [Rk - wk * ck, Yk - Tk * ck], Ak = kk(yk, jk, Uk);
+            if (Sk(Ak) === Gk.j && rk.h[Ak].meta.rot === Qk && Lk(Rk, jk, Yk, yk, Uk)) return (0, rk.j)((0, Gk.T)(Qk, !qk(Ak)))
           }
-          return (0, Me.h)((0, me.ab)(ye, !1))
-        }(ee, Pe, Ne, qe, le) : (0, Me.h)((0, me.O)(te, le, function(ee, Pe, Ne, qe, ye) {
-          const [Ye, te] = me.f[ye - 1], le = (ye, Ye) => function(ee, Pe, Ne) {
-            var qe;
-            const ye = null === (qe = Me.e[ee]) || void 0 === qe ? void 0 : qe.meta;
-            if (!ye) return !1;
-            const Ye = ye.rootName,
-              te = de.has(Ye) || Ze(ee);
-            if (!te && !Ve.has(Ye) && Ye !== ue) return !1;
-            const [le, se] = me.f[ye.rot - 1];
-            if (te && le === -Pe && se === -Ne) return !0;
-            if (Ve.has(Ye)) return le === Pe && se === Ne;
-            const Qe = Me.e[ee].name;
-            return (Ye === ue ? (0, me.Y)(Qe, le, se) : Ye === He ? [(0, me.P)(Qe, le, se)] : []).some((ee => {
-              let [Me, qe] = ee;
-              return Me === -Pe && qe === -Ne
+          return (0, rk.j)((0, Gk.T)(Qk, !1))
+        }(kk, Rk, jk, Yk, ck) : (0, rk.j)((0, Gk.I)(Tk, ck, function(kk, Rk, jk, Yk, Qk) {
+          const [wk, Tk] = Gk.f[Qk - 1], ck = (Qk, wk) => function(kk, Rk, jk) {
+            var Yk;
+            const Qk = null === (Yk = rk.h[kk]) || void 0 === Yk ? void 0 : Yk.meta;
+            if (!Qk) return !1;
+            const wk = Qk.rootName,
+              Tk = Ik.has(wk) || qk(kk);
+            if (!Tk && !dk.has(wk) && wk !== Dk) return !1;
+            const [ck, yk] = Gk.f[Qk.rot - 1];
+            if (Tk && ck === -Rk && yk === -jk) return !0;
+            if (dk.has(wk)) return ck === Rk && yk === jk;
+            const Uk = rk.h[kk].name;
+            return (wk === Dk ? (0, Gk.S)(Uk, ck, yk) : wk === bk ? [(0, Gk.K)(Uk, ck, yk)] : []).some((kk => {
+              let [rk, Yk] = kk;
+              return rk === -Rk && Yk === -jk
             }))
-          }(ee(Pe + ye, Ne, qe + Ye), ye, Ye), se = ee(Pe - Ye, Ne, qe - te), Qe = Se(se) === ue && Me.e[se].meta.rot === ye, xe = 1 === me.c[Se(ee(Pe, Ne - 1, qe))] || -1 === me.c[Se(ee(Pe, Ne + 1, qe))];
-          if (xe || Qe || le(-Ye, -te)) return null;
-          const Re = le(-te, Ye),
-            Le = le(te, -Ye);
-          if (Re === Le) return null;
-          return Re ? "turnLeft" : "turnRight"
-        }(ee, Pe, Ne, qe, le)))
+          }(kk(Rk + Qk, jk, Yk + wk), Qk, wk), yk = kk(Rk - wk, jk, Yk - Tk), Uk = Sk(yk) === Dk && rk.h[yk].meta.rot === Qk, Ak = 1 === Gk.b[Sk(kk(Rk, jk - 1, Yk))] || -1 === Gk.b[Sk(kk(Rk, jk + 1, Yk))];
+          if (Ak || Uk || ck(-wk, -Tk)) return null;
+          const Ck = ck(-Tk, wk),
+            Ek = ck(Tk, -wk);
+          if (Ck === Ek) return null;
+          return Ck ? "turnLeft" : "turnRight"
+        }(kk, Rk, jk, Yk, ck)))
       }
     }, new class {
       constructor() {
-        this.reshapeOffsets = ze, this.rootId = (0, Me.h)(Ke.l)
+        this.reshapeOffsets = ak, this.rootId = (0, rk.j)(Kk.s)
       }
-      handles(ee) {
-        var Pe;
-        return (null === (Pe = Me.e[ee]) || void 0 === Pe ? void 0 : Pe.meta.rootId) === this.rootId
+      handles(kk) {
+        var Rk;
+        return (null === (Rk = rk.h[kk]) || void 0 === Rk ? void 0 : Rk.meta.rootId) === this.rootId
       }
-      affects(ee) {
-        return this.handles(ee)
+      affects(kk) {
+        return this.handles(kk)
       }
-      shape(ee, Pe, Ne, qe, ye, Ye, te) {
-        const le = We(ye);
-        return Ye ? (0, Me.h)(De(le.rot, this.reshapedHalf(ee, Pe, Ne, qe, le))) : (0, Me.h)(De(le.rot, te ? null : this.placedHalf(ee, Pe, Ne, qe, le.rot)))
+      shape(kk, Rk, jk, Yk, Qk, wk, Tk) {
+        const ck = pk(Qk);
+        return wk ? (0, rk.j)(Fk(ck.rot, this.reshapedHalf(kk, Rk, jk, Yk, ck))) : (0, rk.j)(Fk(ck.rot, Tk ? null : this.placedHalf(kk, Rk, jk, Yk, ck.rot)))
       }
-      placedHalf(ee, Pe, Ne, Me, qe) {
-        const [ye, Ye] = je.d[qe];
-        for (const [te, le] of [
+      placedHalf(kk, Rk, jk, rk, Yk) {
+        const [Qk, wk] = nk.c[Yk];
+        for (const [Tk, ck] of [
             ["right", 1],
             ["left", -1]
           ]) {
-          const se = Pe + le * ye,
-            Qe = Me + le * Ye,
-            xe = ke(ee, se, Ne, Qe);
-          if (null !== xe && xe.rot === qe && (null === xe.half || !Je(ee, se, Ne, Qe, xe))) return te
+          const yk = Rk + ck * Qk,
+            Uk = rk + ck * wk,
+            Ak = zk(kk, yk, jk, Uk);
+          if (null !== Ak && Ak.rot === Yk && (null === Ak.half || !Hk(kk, yk, jk, Uk, Ak))) return Tk
         }
         return null
       }
-      reshapedHalf(ee, Pe, Ne, Me, qe) {
-        if (null !== qe.half && Je(ee, Pe, Ne, Me, qe)) return qe.half;
-        for (const ye of ["right", "left"]) {
-          const [Ye, te] = (0, Ke.k)(qe.rot, ye), le = ke(ee, Pe + Ye, Ne, Me + te);
-          if (null !== le && le.rot === qe.rot && le.half === Ke.m[ye]) return ye
+      reshapedHalf(kk, Rk, jk, rk, Yk) {
+        if (null !== Yk.half && Hk(kk, Rk, jk, rk, Yk)) return Yk.half;
+        for (const Qk of ["right", "left"]) {
+          const [wk, Tk] = (0, Kk.q)(Yk.rot, Qk), ck = zk(kk, Rk + wk, jk, rk + Tk);
+          if (null !== ck && ck.rot === Yk.rot && ck.half === Kk.u[Qk]) return Qk
         }
         return null
       }
@@ -484,88 +484,88 @@ export const modules = {
       constructor() {
         this.reshapeOffsets = []
       }
-      handles(ee) {
-        var Pe;
-        const Ne = null === (Pe = Me.e[ee]) || void 0 === Pe ? void 0 : Pe.meta;
-        return void 0 !== Ne && (0, ve.d)(Ne.rootName, Me.e)
+      handles(kk) {
+        var Rk;
+        const jk = null === (Rk = rk.h[kk]) || void 0 === Rk ? void 0 : Rk.meta;
+        return void 0 !== jk && (0, Zk.d)(jk.rootName, rk.h)
       }
       affects() {
         return !1
       }
-      shape(ee, Pe, Ne, qe, ye, Ye, te) {
-        if (Ye) return ye;
+      shape(kk, Rk, jk, Yk, Qk, wk, Tk) {
+        if (wk) return Qk;
         const {
-          rootId: le,
-          rootName: se
-        } = Me.e[ye].meta;
-        return te ? (0, Me.h)((0, ve.e)(se)) : le
+          rootId: ck,
+          rootName: yk
+        } = rk.h[Qk].meta;
+        return Tk ? (0, rk.j)((0, Zk.e)(yk)) : ck
       }
-    }, new pe.e, new class {
+    }, new tk.d, new class {
       constructor() {
         this.reshapeOffsets = []
       }
-      handles(ee) {
-        return null !== ne(ee)
+      handles(kk) {
+        return null !== xk(kk)
       }
       affects() {
         return !1
       }
-      shape(ee, Pe, Ne, Me, qe, ye, Ye) {
-        const te = ne(qe);
-        if (ye || null === te) return qe;
-        const [le, se] = je.d[te.rot], Qe = ne(ee(Pe + le, Ne, Me + se)), xe = !Ye && null !== Qe && Qe.root === te.root && Qe.rot === te.rot && !Qe.hingeRight;
-        return Ue({
-          ...te,
-          hingeRight: xe
+      shape(kk, Rk, jk, rk, Yk, Qk, wk) {
+        const Tk = xk(Yk);
+        if (Qk || null === Tk) return Yk;
+        const [ck, yk] = nk.c[Tk.rot], Uk = xk(kk(Rk + ck, jk, rk + yk)), Ak = !wk && null !== Uk && Uk.root === Tk.root && Uk.rot === Tk.rot && !Uk.hingeRight;
+        return Jk({
+          ...Tk,
+          hingeRight: Ak
         })
       }
     }];
 
-    function Ee(ee, Pe, Ne, Me, qe) {
-      let ye = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        Ye = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-      for (const te of we)
-        if (te.handles(qe)) return te.shape(ee, Pe, Ne, Me, qe, ye, Ye);
-      return qe
+    function vk(kk, Rk, jk, rk, Yk) {
+      let Qk = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        wk = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+      for (const Tk of Nk)
+        if (Tk.handles(Yk)) return Tk.shape(kk, Rk, jk, rk, Yk, Qk, wk);
+      return Yk
     }
 
-    function Te(ee) {
-      for (const Me of we) {
-        var Pe, Ne;
-        if (Me.handles(ee)) return null !== (Pe = null === (Ne = Me.placedBy) || void 0 === Ne ? void 0 : Ne.call(Me, ee)) && void 0 !== Pe ? Pe : null
+    function fk(kk) {
+      for (const rk of Nk) {
+        var Rk, jk;
+        if (rk.handles(kk)) return null !== (Rk = null === (jk = rk.placedBy) || void 0 === jk ? void 0 : jk.call(rk, kk)) && void 0 !== Rk ? Rk : null
       }
       return null
     }
   },
-  45387: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Ke,
-      g: () => Ve,
-      h: () => de
+  45552: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Kk,
+      f: () => dk,
+      g: () => Ik
     });
-    var Me = Ne(9736),
-      qe = Ne(9764),
-      ye = Ne(9827),
-      Ye = Ne(45392),
-      te = Ne(9812);
-    const le = (0, Ye.I)("pipe"),
-      se = (0, Ye.I)("tank"),
-      Qe = (0, Ye.I)("port"),
-      xe = "Reactor Port";
+    var rk = jk(9674),
+      Yk = jk(9701),
+      Qk = jk(9755),
+      wk = jk(45557),
+      Tk = jk(9749);
+    const ck = (0, wk.H)("pipe"),
+      yk = (0, wk.H)("tank"),
+      Uk = (0, wk.H)("port"),
+      Ak = "Reactor Port";
 
-    function Re(ee, Pe, Ne) {
-      const Me = new Set([ye.g, ye.e, xe, ...Pe, ...Ne, ...ee ? [Ye.i] : []]);
+    function Ck(kk, Rk, jk) {
+      const rk = new Set([Qk.f, Qk.b, Ak, ...Rk, ...jk, ...kk ? [wk.j] : []]);
       return {
-        makers: new Set(Pe),
-        roots: Me
+        makers: new Set(Rk),
+        roots: rk
       }
     }
-    const Le = {
-        water: Re(!0, ["Condenser"], ["Centrifuge", "Synthesizer", Ye.d]),
-        cryo: Re(!1, [Ye.d], [])
+    const Ek = {
+        water: Ck(!0, ["Condenser"], ["Centrifuge", "Synthesizer", wk.d]),
+        cryo: Ck(!1, [wk.d], [])
       },
-      me = new Set([...Le.water.roots, ...Le.cryo.roots]),
-      he = {
+      Gk = new Set([...Ek.water.roots, ...Ek.cryo.roots]),
+      Lk = {
         nx: [-1, 0, 0],
         ny: [0, -1, 0],
         nz: [0, 0, -1],
@@ -573,127 +573,127 @@ export const modules = {
         py: [0, 1, 0],
         pz: [0, 0, 1]
       },
-      ue = qe.f.map((ee => he[ee])),
-      He = ue.map((ee => {
-        let [Pe, Ne, Me] = ee;
-        return Ye.s.findIndex((ee => {
-          let [qe, ye, Ye] = ee;
-          return qe === Pe && ye === Ne && Ye === Me
+      Dk = Yk.f.map((kk => Lk[kk])),
+      bk = Dk.map((kk => {
+        let [Rk, jk, rk] = kk;
+        return wk.r.findIndex((kk => {
+          let [Yk, Qk, wk] = kk;
+          return Yk === Rk && Qk === jk && wk === rk
         }))
       }));
 
-    function Xe(ee) {
-      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const Ne = Me.e[ee],
-        qe = null === Ne || void 0 === Ne ? void 0 : Ne.meta.rootName,
-        Re = Le[Pe];
-      if (!qe || !Re.roots.has(qe)) return null;
-      if ((0, ye.o)(qe)) return (0, Ye.G)(Ne.name) === Pe ? le : null;
-      if (qe === Ye.i) return se;
-      if (qe === xe) return Ne.name.endsWith("|Water") ? Qe : null;
-      const [me, he] = te.f[(Ne.meta.rot || 1) - 1];
-      return (0, Ye.I)(Re.makers.has(qe) ? "maker" : "user", [-me, 0, -he])
+    function Bk(kk) {
+      let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const jk = rk.h[kk],
+        Yk = null === jk || void 0 === jk ? void 0 : jk.meta.rootName,
+        Ck = Ek[Rk];
+      if (!Yk || !Ck.roots.has(Yk)) return null;
+      if ((0, Qk.i)(Yk)) return (0, wk.G)(jk.name) === Rk ? ck : null;
+      if (Yk === wk.j) return yk;
+      if (Yk === Ak) return jk.name.endsWith("|Water") ? Uk : null;
+      const [Gk, Lk] = Tk.f[(jk.meta.rot || 1) - 1];
+      return (0, wk.H)(Ck.makers.has(Yk) ? "maker" : "user", [-Gk, 0, -Lk])
     }
 
-    function de(ee, Pe, Ne, qe) {
-      let ye = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function Ik(kk, Rk, jk, Yk) {
+      let Qk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
       const {
-        makers: te
-      } = Le[ye];
-      return ue.some(((se, Qe) => {
-        var xe, Re;
-        let [Le, me, he] = se;
-        const ue = ee(Pe + Le, Ne + me, qe + he),
-          de = Xe(ue, ye);
-        return null !== de && te.has(null !== (xe = null === (Re = Me.e[ue]) || void 0 === Re ? void 0 : Re.meta.rootName) && void 0 !== xe ? xe : "") && !(0, Ye.L)(le, de, He[Qe])
+        makers: Tk
+      } = Ek[Qk];
+      return Dk.some(((yk, Uk) => {
+        var Ak, Ck;
+        let [Ek, Gk, Lk] = yk;
+        const Dk = kk(Rk + Ek, jk + Gk, Yk + Lk),
+          Ik = Bk(Dk, Qk);
+        return null !== Ik && Tk.has(null !== (Ak = null === (Ck = rk.h[Dk]) || void 0 === Ck ? void 0 : Ck.meta.rootName) && void 0 !== Ak ? Ak : "") && !(0, wk.L)(ck, Ik, bk[Uk])
       }))
     }
 
-    function Ve(ee) {
-      const Pe = Me.e[ee];
-      return Pe ? (0, Ye.G)(Pe.name) : null
+    function dk(kk) {
+      const Rk = rk.h[kk];
+      return Rk ? (0, wk.G)(Rk.name) : null
     }
-    let Fe = null;
+    let lk = null;
 
-    function Se(ee) {
-      if (!Fe) {
-        Fe = new Map;
-        for (const ee of ["water", "cryo"])
-          for (let Pe = 0; Pe < 64; Pe++)
-            for (const Ne of [!1, !0]) Fe.set((0, ye.q)(ee, Pe, Ne), {
-              dR: ee,
-              mask: Pe,
-              full: Ne
+    function Sk(kk) {
+      if (!lk) {
+        lk = new Map;
+        for (const kk of ["water", "cryo"])
+          for (let Rk = 0; Rk < 64; Rk++)
+            for (const jk of [!1, !0]) lk.set((0, Qk.k)(kk, Rk, jk), {
+              yC: kk,
+              mask: Rk,
+              full: jk
             })
       }
-      return Fe.get(ee)
+      return lk.get(kk)
     }
-    const Ze = new Map(Array.from({
-      length: ye.k + 1
-    }, ((ee, Pe) => [(0, ye.r)(Pe), Pe])));
+    const qk = new Map(Array.from({
+      length: Qk.g + 1
+    }, ((kk, Rk) => [(0, Qk.m)(Rk), Rk])));
 
-    function je(ee, Pe, Ne, qe, ye, Ye) {
-      return ue.some(((te, le) => {
-        var se, Qe, xe;
-        let [Re, Le, me] = te;
-        if (0 === (Ye >> le & 1)) return !1;
-        const he = null !== (se = null === (Qe = Me.e[ee(Pe + Re, Ne + Le, qe + me)]) || void 0 === Qe ? void 0 : Qe.name) && void 0 !== se ? se : "",
-          ue = Se(he);
-        return ue ? ue.dR === ye && ue.full : (null !== (xe = function(ee) {
-          var Pe;
-          return null !== (Pe = Ze.get(ee)) && void 0 !== Pe ? Pe : null
-        }(he)) && void 0 !== xe ? xe : 0) > 0
+    function nk(kk, Rk, jk, Yk, Qk, wk) {
+      return Dk.some(((Tk, ck) => {
+        var yk, Uk, Ak;
+        let [Ck, Ek, Gk] = Tk;
+        if (0 === (wk >> ck & 1)) return !1;
+        const Lk = null !== (yk = null === (Uk = rk.h[kk(Rk + Ck, jk + Ek, Yk + Gk)]) || void 0 === Uk ? void 0 : Uk.name) && void 0 !== yk ? yk : "",
+          Dk = Sk(Lk);
+        return Dk ? Dk.yC === Qk && Dk.full : (null !== (Ak = function(kk) {
+          var Rk;
+          return null !== (Rk = qk.get(kk)) && void 0 !== Rk ? Rk : null
+        }(Lk)) && void 0 !== Ak ? Ak : 0) > 0
       }))
     }
-    class Ke {
+    class Kk {
       constructor() {
-        this.reshapeOffsets = ue
+        this.reshapeOffsets = Dk
       }
-      handles(ee) {
-        return null !== Ve(ee)
+      handles(kk) {
+        return null !== dk(kk)
       }
-      affects(ee) {
-        var Pe, Ne;
-        return me.has(null !== (Pe = null === (Ne = Me.e[ee]) || void 0 === Ne ? void 0 : Ne.meta.rootName) && void 0 !== Pe ? Pe : "")
+      affects(kk) {
+        var Rk, jk;
+        return Gk.has(null !== (Rk = null === (jk = rk.h[kk]) || void 0 === jk ? void 0 : jk.meta.rootName) && void 0 !== Rk ? Rk : "")
       }
-      placedBy(ee) {
-        var Pe;
-        return (null === (Pe = Me.e[ee]) || void 0 === Pe ? void 0 : Pe.meta.rootName) === ye.e ? ye.g : null
+      placedBy(kk) {
+        var Rk;
+        return (null === (Rk = rk.h[kk]) || void 0 === Rk ? void 0 : Rk.meta.rootName) === Qk.b ? Qk.f : null
       }
-      shape(ee, Pe, Ne, qe, te, se) {
-        var Qe, xe, Re;
-        const Le = null !== (Qe = null === (xe = Me.e[te]) || void 0 === xe ? void 0 : xe.name) && void 0 !== Qe ? Qe : "",
-          me = se || Le !== ye.g ? null !== (Re = (0, Ye.G)(Le)) && void 0 !== Re ? Re : "water" : function(ee, Pe, Ne, Me) {
-            return ue.some(((qe, ye) => {
-              let [te, se, Qe] = qe;
-              const xe = Xe(ee(Pe + te, Ne + se, Me + Qe), "cryo");
-              return null !== xe && "port" !== xe.kind && (0, Ye.L)(le, xe, He[ye])
+      shape(kk, Rk, jk, Yk, Tk, yk) {
+        var Uk, Ak, Ck;
+        const Ek = null !== (Uk = null === (Ak = rk.h[Tk]) || void 0 === Ak ? void 0 : Ak.name) && void 0 !== Uk ? Uk : "",
+          Gk = yk || Ek !== Qk.f ? null !== (Ck = (0, wk.G)(Ek)) && void 0 !== Ck ? Ck : "water" : function(kk, Rk, jk, rk) {
+            return Dk.some(((Yk, Qk) => {
+              let [Tk, yk, Uk] = Yk;
+              const Ak = Bk(kk(Rk + Tk, jk + yk, rk + Uk), "cryo");
+              return null !== Ak && "port" !== Ak.kind && (0, wk.L)(ck, Ak, bk[Qk])
             })) ? "cryo" : "water"
-          }(ee, Pe, Ne, qe),
-          he = function(ee, Pe, Ne, Me) {
-            let qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              ye = 0;
-            return ue.forEach(((te, se) => {
-              let [Qe, xe, Re] = te;
-              const Le = Xe(ee(Pe + Qe, Ne + xe, Me + Re), qe);
-              Le && (0, Ye.L)(le, Le, He[se]) && (ye |= 1 << se)
-            })), ye
-          }(ee, Pe, Ne, qe, me),
-          de = se ? function(ee) {
-            var Pe;
-            return !0 === (null === (Pe = Se(ee)) || void 0 === Pe ? void 0 : Pe.full)
-          }(Le) : je(ee, Pe, Ne, qe, me, he);
-        return (0, Me.h)((0, ye.q)(me, he, de))
+          }(kk, Rk, jk, Yk),
+          Lk = function(kk, Rk, jk, rk) {
+            let Yk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              Qk = 0;
+            return Dk.forEach(((Tk, yk) => {
+              let [Uk, Ak, Ck] = Tk;
+              const Ek = Bk(kk(Rk + Uk, jk + Ak, rk + Ck), Yk);
+              Ek && (0, wk.L)(ck, Ek, bk[yk]) && (Qk |= 1 << yk)
+            })), Qk
+          }(kk, Rk, jk, Yk, Gk),
+          Ik = yk ? function(kk) {
+            var Rk;
+            return !0 === (null === (Rk = Sk(kk)) || void 0 === Rk ? void 0 : Rk.full)
+          }(Ek) : nk(kk, Rk, jk, Yk, Gk, Lk);
+        return (0, rk.j)((0, Qk.k)(Gk, Lk, Ik))
       }
     }
   },
-  45191: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => Me,
-      c: () => ye
+  45361: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => rk,
+      d: () => Qk
     });
-    const Me = ["Chest", "Loot Chest", "Moonstone Chest"],
-      qe = [{
+    const rk = ["Chest", "Loot Chest", "Moonstone Chest"],
+      Yk = [{
         name: "Workbench",
         exactMatch: !0
       }, {
@@ -713,10 +713,10 @@ export const modules = {
         exactMatch: !1
       }];
 
-    function ye(ee) {
-      return qe.find((Pe => Pe.exactMatch ? ee === Pe.name : ee.includes(Pe.name)))
+    function Qk(kk) {
+      return Yk.find((Rk => Rk.exactMatch ? kk === Rk.name : kk.includes(Rk.name)))
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

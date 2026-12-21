@@ -1,4 +1,4 @@
-Bloxd build update — 2026-12-19T01:32 JST (bloxd.io=wnn0nb.b9159c50, staging.bloxd.io=wnn0nb.b9159c50)
+Bloxd build update — 2026-12-21T13:26 JST (bloxd.io=dgk76.0ac415f8, staging.bloxd.io=dgk76.0ac415f8)
 
 Bundle files use stable Webpack paths; original CDN names and hashes remain in .monitor-state.json.
 Fixed reports: [Added](changes/added.md) · [Removed](changes/removed.md) · [Changed](changes/changed.md) · [Build History](HISTORY.md)
@@ -7,52 +7,48 @@ Readable per-file diff: [changes/changed.md](changes/changed.md)
 
 | Environment | Previous Build | Current Build | Added | Removed | Changed | Size Delta | GitHub Diff |
 |---|---|---|---:|---:|---:|---:|---|
-| bloxd.io | `a7xjci.ad8fa6df` | `wnn0nb.b9159c50` | [476](changes/added.md) | [449](changes/removed.md) | [54435](changes/changed.md) | +53.79 KB | [Compare](https://github.com/imu31465/Bloxd-Build-Monitor/compare/812ec1d247461a8d940e1371f7b40fc7f497b14b...build/bloxd.io/wnn0nb.b9159c50) · [Snapshot](https://github.com/imu31465/Bloxd-Build-Monitor/tree/build/bloxd.io/wnn0nb.b9159c50) |
-| staging.bloxd.io | `a7xjci.ad8fa6df` | `wnn0nb.b9159c50` | [476](changes/added.md) | [449](changes/removed.md) | [54435](changes/changed.md) | +53.79 KB | [Compare](https://github.com/imu31465/Bloxd-Build-Monitor/compare/812ec1d247461a8d940e1371f7b40fc7f497b14b...build/staging.bloxd.io/wnn0nb.b9159c50) · [Snapshot](https://github.com/imu31465/Bloxd-Build-Monitor/tree/build/staging.bloxd.io/wnn0nb.b9159c50) |
+| bloxd.io | `wnn0nb.b9159c50` | `dgk76.0ac415f8` | [274](changes/added.md) | [288](changes/removed.md) | [62866](changes/changed.md) | +58.72 KB | [Compare](https://github.com/imu31465/Bloxd-Build-Monitor/compare/01324ce2ac292a5049dec08ebe53f5ef867ff6b1...build/bloxd.io/dgk76.0ac415f8) · [Snapshot](https://github.com/imu31465/Bloxd-Build-Monitor/tree/build/bloxd.io/dgk76.0ac415f8) |
+| staging.bloxd.io | `wnn0nb.b9159c50` | `dgk76.0ac415f8` | [274](changes/added.md) | [288](changes/removed.md) | [62866](changes/changed.md) | +58.72 KB | [Compare](https://github.com/imu31465/Bloxd-Build-Monitor/compare/01324ce2ac292a5049dec08ebe53f5ef867ff6b1...build/staging.bloxd.io/dgk76.0ac415f8) · [Snapshot](https://github.com/imu31465/Bloxd-Build-Monitor/tree/build/staging.bloxd.io/dgk76.0ac415f8) |
 
-## bloxd.io — a7xjci.ad8fa6df → wnn0nb.b9159c50
+## bloxd.io — wnn0nb.b9159c50 → dgk76.0ac415f8
 
 ```diff
-- Files: 813 files
-+ Files: 817 files (changed 735, added 19, removed 15, unchanged 63)
-- Total size: 57.53 MB
-+ Total size: 57.58 MB (+53.79 KB)
-+ Diff items (2-char JS identifiers filtered): Added 476, Removed 449, Changed 54435
+- Files: 817 files
++ Files: 817 files (changed 727, added 0, removed 0, unchanged 90)
+- Total size: 57.58 MB
++ Total size: 57.64 MB (+58.72 KB)
++ Diff items (2-char JS identifiers filtered): Added 274, Removed 288, Changed 62866
 + Largest changes:
-+ chunks/js/373.js increased 5.41 MB (0899fa15 → d8f4abd0)
-- chunks/js/371.js decreased 5.12 MB (ea5dafb0 → e96b53aa)
-- chunks/js/367.js decreased 703.46 KB (d6e2c013 → 80a4d1e9)
-+ chunks/js/369.js increased 393.37 KB (fd2eda00 → 888f9b6a)
-+ chunks/js/265.js increased 350.14 KB (fe4adb92 → b1257aec)
-+ chunks/js/409.js increased 260.42 KB (ea96b33c → ac985ab5)
-- chunks/js/406.js decreased 257.71 KB (2b866cf2 → 688e61f2)
-- chunks/js/258.js decreased 211.03 KB (6c141bca → 6a05d5b0)
-- chunks/js/260.js decreased 207.25 KB (3c557721 → 2785c527)
-+ chunks/css/266.css increased 182.71 KB (7440ed93 → 515203c6)
-+ Added files: chunks/css/261.css, chunks/css/262.css, chunks/css/265.css, chunks/css/298.css, chunks/css/302.css, chunks/css/345.css, chunks/css/360.css, chunks/css/361.css (+11 more)
-- Removed files: chunks/css/258.css, chunks/css/259.css, chunks/css/264.css, chunks/css/300.css, chunks/css/303.css, chunks/css/357.css, chunks/css/358.css, chunks/css/366.css (+7 more)
++ main.js increased 48.53 KB (b9159c50 → 0ac415f8)
++ chunks/js/127.js increased 15.78 KB (6482c8b3 → c2b6600a)
++ chunks/js/153.js increased 11.53 KB (af031cbe → 19b04d07)
+- chunks/js/wasmPlay.js decreased 10.16 KB (5bd5bcf0 → 989905e4)
+- chunks/js/311.js decreased 6.89 KB (49783008 → 87301a51)
+- chunks/js/369.js decreased 57 B (888f9b6a → efbb545c)
++ chunks/js/341.js increased 30 B (dd8831a7 → 8400ef2b)
++ chunks/js/bloxd-wasm-webgl.js increased 26 B (e530d2be → 309f8fab)
++ chunks/js/bloxd-wasm-webgl1.js increased 26 B (acc9e8cd → af917571)
++ chunks/js/bloxd-wasm-webgpu.js increased 26 B (dafaed1e → 98bb605a)
 ```
 
 
-## staging.bloxd.io — a7xjci.ad8fa6df → wnn0nb.b9159c50
+## staging.bloxd.io — wnn0nb.b9159c50 → dgk76.0ac415f8
 
 ```diff
-- Files: 813 files
-+ Files: 817 files (changed 735, added 19, removed 15, unchanged 63)
-- Total size: 57.53 MB
-+ Total size: 57.58 MB (+53.79 KB)
-+ Diff items (2-char JS identifiers filtered): Added 476, Removed 449, Changed 54435
+- Files: 817 files
++ Files: 817 files (changed 727, added 0, removed 0, unchanged 90)
+- Total size: 57.58 MB
++ Total size: 57.64 MB (+58.72 KB)
++ Diff items (2-char JS identifiers filtered): Added 274, Removed 288, Changed 62866
 + Largest changes:
-+ chunks/js/373.js increased 5.41 MB (0899fa15 → d8f4abd0)
-- chunks/js/371.js decreased 5.12 MB (ea5dafb0 → e96b53aa)
-- chunks/js/367.js decreased 703.46 KB (d6e2c013 → 80a4d1e9)
-+ chunks/js/369.js increased 393.37 KB (fd2eda00 → 888f9b6a)
-+ chunks/js/265.js increased 350.14 KB (fe4adb92 → b1257aec)
-+ chunks/js/409.js increased 260.42 KB (ea96b33c → ac985ab5)
-- chunks/js/406.js decreased 257.71 KB (2b866cf2 → 688e61f2)
-- chunks/js/258.js decreased 211.03 KB (6c141bca → 6a05d5b0)
-- chunks/js/260.js decreased 207.25 KB (3c557721 → 2785c527)
-+ chunks/css/266.css increased 182.71 KB (7440ed93 → 515203c6)
-+ Added files: chunks/css/261.css, chunks/css/262.css, chunks/css/265.css, chunks/css/298.css, chunks/css/302.css, chunks/css/345.css, chunks/css/360.css, chunks/css/361.css (+11 more)
-- Removed files: chunks/css/258.css, chunks/css/259.css, chunks/css/264.css, chunks/css/300.css, chunks/css/303.css, chunks/css/357.css, chunks/css/358.css, chunks/css/366.css (+7 more)
++ main.js increased 48.53 KB (b9159c50 → 0ac415f8)
++ chunks/js/127.js increased 15.78 KB (6482c8b3 → c2b6600a)
++ chunks/js/153.js increased 11.53 KB (af031cbe → 19b04d07)
+- chunks/js/wasmPlay.js decreased 10.16 KB (5bd5bcf0 → 989905e4)
+- chunks/js/311.js decreased 6.89 KB (49783008 → 87301a51)
+- chunks/js/369.js decreased 57 B (888f9b6a → efbb545c)
++ chunks/js/341.js increased 30 B (dd8831a7 → 8400ef2b)
++ chunks/js/bloxd-wasm-webgl.js increased 26 B (e530d2be → 309f8fab)
++ chunks/js/bloxd-wasm-webgl1.js increased 26 B (acc9e8cd → af917571)
++ chunks/js/bloxd-wasm-webgpu.js increased 26 B (dafaed1e → 98bb605a)
 ```

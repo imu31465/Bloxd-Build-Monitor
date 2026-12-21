@@ -1,181 +1,181 @@
 export const id = 370;
 export const ids = [370];
 export const modules = {
-  55060: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => XP,
-      i: () => ve,
-      ChangeSet: () => pe,
-      m: () => DP,
-      q: () => ge,
-      u: () => AP,
-      y: () => Be,
-      B: () => Je,
-      D: () => qP,
-      H: () => gP,
-      E: () => GP,
-      I: () => UP,
-      L: () => FP,
-      M: () => ae,
-      Q: () => he,
-      S: () => SP,
-      W: () => ze,
-      Y: () => ke,
-      ab: () => nP,
-      db: () => eN,
-      fb: () => Ke,
-      jb: () => PN,
-      kb: () => We
+  55297: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => IR,
+      f: () => Zk,
+      ChangeSet: () => tk,
+      j: () => HR,
+      n: () => Vk,
+      p: () => XR,
+      s: () => Pk,
+      u: () => Hk,
+      v: () => QR,
+      A: () => VR,
+      y: () => sR,
+      B: () => JR,
+      F: () => SR,
+      H: () => Mk,
+      K: () => Lk,
+      N: () => qR,
+      O: () => ak,
+      R: () => zk,
+      T: () => xR,
+      V: () => Rj,
+      X: () => Kk,
+      _: () => jj,
+      cb: () => pk
     });
-    let Me = [],
-      qe = [];
+    let rk = [],
+      Yk = [];
 
-    function ye(ee) {
-      if (ee < 768) return !1;
-      for (let Pe = 0, Ne = Me.length;;) {
-        let ye = Pe + Ne >> 1;
-        if (ee < Me[ye]) Ne = ye;
+    function Qk(kk) {
+      if (kk < 768) return !1;
+      for (let Rk = 0, jk = rk.length;;) {
+        let Qk = Rk + jk >> 1;
+        if (kk < rk[Qk]) jk = Qk;
         else {
-          if (!(ee >= qe[ye])) return !0;
-          Pe = ye + 1
+          if (!(kk >= Yk[Qk])) return !0;
+          Rk = Qk + 1
         }
-        if (Pe == Ne) return !1
+        if (Rk == jk) return !1
       }
     }
 
-    function Ye(ee) {
-      return ee >= 127462 && ee <= 127487
+    function wk(kk) {
+      return kk >= 127462 && kk <= 127487
     }(() => {
-      let ee = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((ee => ee ? parseInt(ee, 36) : 1));
-      for (let Pe = 0, Ne = 0; Pe < ee.length; Pe++)(Pe % 2 ? qe : Me).push(Ne += ee[Pe])
+      let kk = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((kk => kk ? parseInt(kk, 36) : 1));
+      for (let Rk = 0, jk = 0; Rk < kk.length; Rk++)(Rk % 2 ? Yk : rk).push(jk += kk[Rk])
     })();
-    const te = 8205;
+    const Tk = 8205;
 
-    function le(ee, Pe) {
-      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? se : Qe)(ee, Pe, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
+    function ck(kk, Rk) {
+      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? yk : Uk)(kk, Rk, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
     }
 
-    function se(ee, Pe, Ne) {
-      if (Pe == ee.length) return Pe;
-      Pe && Re(ee.charCodeAt(Pe)) && Le(ee.charCodeAt(Pe - 1)) && Pe--;
-      let Me = xe(ee, Pe);
-      for (Pe += me(Me); Pe < ee.length;) {
-        let qe = xe(ee, Pe);
-        if (Me == te || qe == te || Ne && ye(qe)) Pe += me(qe), Me = qe;
+    function yk(kk, Rk, jk) {
+      if (Rk == kk.length) return Rk;
+      Rk && Ck(kk.charCodeAt(Rk)) && Ek(kk.charCodeAt(Rk - 1)) && Rk--;
+      let rk = Ak(kk, Rk);
+      for (Rk += Gk(rk); Rk < kk.length;) {
+        let Yk = Ak(kk, Rk);
+        if (rk == Tk || Yk == Tk || jk && Qk(Yk)) Rk += Gk(Yk), rk = Yk;
         else {
-          if (!Ye(qe)) break;
+          if (!wk(Yk)) break;
           {
-            let Ne = 0,
-              Me = Pe - 2;
-            for (; Me >= 0 && Ye(xe(ee, Me));) Ne++, Me -= 2;
-            if (Ne % 2 == 0) break;
-            Pe += 2
+            let jk = 0,
+              rk = Rk - 2;
+            for (; rk >= 0 && wk(Ak(kk, rk));) jk++, rk -= 2;
+            if (jk % 2 == 0) break;
+            Rk += 2
           }
         }
       }
-      return Pe
+      return Rk
     }
 
-    function Qe(ee, Pe, Ne) {
-      for (; Pe > 0;) {
-        let Me = se(ee, Pe - 2, Ne);
-        if (Me < Pe) return Me;
-        Pe--
+    function Uk(kk, Rk, jk) {
+      for (; Rk > 0;) {
+        let rk = yk(kk, Rk - 2, jk);
+        if (rk < Rk) return rk;
+        Rk--
       }
       return 0
     }
 
-    function xe(ee, Pe) {
-      let Ne = ee.charCodeAt(Pe);
-      if (!Le(Ne) || Pe + 1 == ee.length) return Ne;
-      let Me = ee.charCodeAt(Pe + 1);
-      return Re(Me) ? Me - 56320 + (Ne - 55296 << 10) + 65536 : Ne
+    function Ak(kk, Rk) {
+      let jk = kk.charCodeAt(Rk);
+      if (!Ek(jk) || Rk + 1 == kk.length) return jk;
+      let rk = kk.charCodeAt(Rk + 1);
+      return Ck(rk) ? rk - 56320 + (jk - 55296 << 10) + 65536 : jk
     }
 
-    function Re(ee) {
-      return ee >= 56320 && ee < 57344
+    function Ck(kk) {
+      return kk >= 56320 && kk < 57344
     }
 
-    function Le(ee) {
-      return ee >= 55296 && ee < 56320
+    function Ek(kk) {
+      return kk >= 55296 && kk < 56320
     }
 
-    function me(ee) {
-      return ee < 65536 ? 1 : 2
+    function Gk(kk) {
+      return kk < 65536 ? 1 : 2
     }
-    class he {
-      lineAt(ee) {
-        if (ee < 0 || ee > this.length) throw new RangeError(`Invalid position ${ee} in document of length ${this.length}`);
-        return this.lineInner(ee, !1, 1, 0)
+    class Lk {
+      lineAt(kk) {
+        if (kk < 0 || kk > this.length) throw new RangeError(`Invalid position ${kk} in document of length ${this.length}`);
+        return this.lineInner(kk, !1, 1, 0)
       }
-      line(ee) {
-        if (ee < 1 || ee > this.lines) throw new RangeError(`Invalid line number ${ee} in ${this.lines}-line document`);
-        return this.lineInner(ee, !0, 1, 0)
+      line(kk) {
+        if (kk < 1 || kk > this.lines) throw new RangeError(`Invalid line number ${kk} in ${this.lines}-line document`);
+        return this.lineInner(kk, !0, 1, 0)
       }
-      replace(ee, Pe, Ne) {
-        [ee, Pe] = je(this, ee, Pe);
-        let Me = [];
-        return this.decompose(0, ee, Me, 2), Ne.length && Ne.decompose(0, Ne.length, Me, 3), this.decompose(Pe, this.length, Me, 1), He.from(Me, this.length - (Pe - ee) + Ne.length)
+      replace(kk, Rk, jk) {
+        [kk, Rk] = nk(this, kk, Rk);
+        let rk = [];
+        return this.decompose(0, kk, rk, 2), jk.length && jk.decompose(0, jk.length, rk, 3), this.decompose(Rk, this.length, rk, 1), bk.from(rk, this.length - (Rk - kk) + jk.length)
       }
-      append(ee) {
-        return this.replace(this.length, this.length, ee)
+      append(kk) {
+        return this.replace(this.length, this.length, kk)
       }
-      slice(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        [ee, Pe] = je(this, ee, Pe);
-        let Ne = [];
-        return this.decompose(ee, Pe, Ne, 0), He.from(Ne, Pe - ee)
+      slice(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
+        [kk, Rk] = nk(this, kk, Rk);
+        let jk = [];
+        return this.decompose(kk, Rk, jk, 0), bk.from(jk, Rk - kk)
       }
-      eq(ee) {
-        if (ee == this) return !0;
-        if (ee.length != this.length || ee.lines != this.lines) return !1;
-        let Pe = this.scanIdentical(ee, 1),
-          Ne = this.length - this.scanIdentical(ee, -1),
-          Me = new Ve(this),
-          qe = new Ve(ee);
-        for (let ye = Pe, Ye = Pe;;) {
-          if (Me.next(ye), qe.next(ye), ye = 0, Me.lineBreak != qe.lineBreak || Me.done != qe.done || Me.value != qe.value) return !1;
-          if (Ye += Me.value.length, Me.done || Ye >= Ne) return !0
+      eq(kk) {
+        if (kk == this) return !0;
+        if (kk.length != this.length || kk.lines != this.lines) return !1;
+        let Rk = this.scanIdentical(kk, 1),
+          jk = this.length - this.scanIdentical(kk, -1),
+          rk = new dk(this),
+          Yk = new dk(kk);
+        for (let Qk = Rk, wk = Rk;;) {
+          if (rk.next(Qk), Yk.next(Qk), Qk = 0, rk.lineBreak != Yk.lineBreak || rk.done != Yk.done || rk.value != Yk.value) return !1;
+          if (wk += rk.value.length, rk.done || wk >= jk) return !0
         }
       }
       iter() {
-        return new Ve(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
+        return new dk(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
       }
-      iterRange(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        return new Fe(this, ee, Pe)
+      iterRange(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
+        return new lk(this, kk, Rk)
       }
-      iterLines(ee, Pe) {
-        let Ne;
-        if (null == ee) Ne = this.iter();
+      iterLines(kk, Rk) {
+        let jk;
+        if (null == kk) jk = this.iter();
         else {
-          null == Pe && (Pe = this.lines + 1);
-          let Me = this.line(ee).from;
-          Ne = this.iterRange(Me, Math.max(Me, Pe == this.lines + 1 ? this.length : Pe <= 1 ? 0 : this.line(Pe - 1).to))
+          null == Rk && (Rk = this.lines + 1);
+          let rk = this.line(kk).from;
+          jk = this.iterRange(rk, Math.max(rk, Rk == this.lines + 1 ? this.length : Rk <= 1 ? 0 : this.line(Rk - 1).to))
         }
-        return new Se(Ne)
+        return new Sk(jk)
       }
       toString() {
         return this.sliceString(0)
       }
       toJSON() {
-        let ee = [];
-        return this.flatten(ee), ee
+        let kk = [];
+        return this.flatten(kk), kk
       }
       constructor() {}
-      static of (ee) {
-        if (0 == ee.length) throw new RangeError("A document must have at least one line");
-        return 1 != ee.length || ee[0] ? ee.length <= 32 ? new ue(ee) : He.from(ue.split(ee, [])) : he.empty
+      static of (kk) {
+        if (0 == kk.length) throw new RangeError("A document must have at least one line");
+        return 1 != kk.length || kk[0] ? kk.length <= 32 ? new Dk(kk) : bk.from(Dk.split(kk, [])) : Lk.empty
       }
     }
-    class ue extends he {
-      constructor(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(ee) {
-          let Pe = -1;
-          for (let Ne of ee) Pe += Ne.length + 1;
-          return Pe
-        }(ee);
-        super(), this.text = ee, this.length = Pe
+    class Dk extends Lk {
+      constructor(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(kk) {
+          let Rk = -1;
+          for (let jk of kk) Rk += jk.length + 1;
+          return Rk
+        }(kk);
+        super(), this.text = kk, this.length = Rk
       }
       get lines() {
         return this.text.length
@@ -183,629 +183,629 @@ export const modules = {
       get children() {
         return null
       }
-      lineInner(ee, Pe, Ne, Me) {
-        for (let qe = 0;; qe++) {
-          let ye = this.text[qe],
-            Ye = Me + ye.length;
-          if ((Pe ? Ne : Ye) >= ee) return new Ze(Me, Ye, Ne, ye);
-          Me = Ye + 1, Ne++
+      lineInner(kk, Rk, jk, rk) {
+        for (let Yk = 0;; Yk++) {
+          let Qk = this.text[Yk],
+            wk = rk + Qk.length;
+          if ((Rk ? jk : wk) >= kk) return new qk(rk, wk, jk, Qk);
+          rk = wk + 1, jk++
         }
       }
-      decompose(ee, Pe, Ne, Me) {
-        let qe = ee <= 0 && Pe >= this.length ? this : new ue(de(this.text, ee, Pe), Math.min(Pe, this.length) - Math.max(0, ee));
-        if (1 & Me) {
-          let ee = Ne.pop(),
-            Pe = Xe(qe.text, ee.text.slice(), 0, qe.length);
-          if (Pe.length <= 32) Ne.push(new ue(Pe, ee.length + qe.length));
+      decompose(kk, Rk, jk, rk) {
+        let Yk = kk <= 0 && Rk >= this.length ? this : new Dk(Ik(this.text, kk, Rk), Math.min(Rk, this.length) - Math.max(0, kk));
+        if (1 & rk) {
+          let kk = jk.pop(),
+            Rk = Bk(Yk.text, kk.text.slice(), 0, Yk.length);
+          if (Rk.length <= 32) jk.push(new Dk(Rk, kk.length + Yk.length));
           else {
-            let ee = Pe.length >> 1;
-            Ne.push(new ue(Pe.slice(0, ee)), new ue(Pe.slice(ee)))
+            let kk = Rk.length >> 1;
+            jk.push(new Dk(Rk.slice(0, kk)), new Dk(Rk.slice(kk)))
           }
-        } else Ne.push(qe)
+        } else jk.push(Yk)
       }
-      replace(ee, Pe, Ne) {
-        if (!(Ne instanceof ue)) return super.replace(ee, Pe, Ne);
-        [ee, Pe] = je(this, ee, Pe);
-        let Me = Xe(this.text, Xe(Ne.text, de(this.text, 0, ee)), Pe),
-          qe = this.length + Ne.length - (Pe - ee);
-        return Me.length <= 32 ? new ue(Me, qe) : He.from(ue.split(Me, []), qe)
+      replace(kk, Rk, jk) {
+        if (!(jk instanceof Dk)) return super.replace(kk, Rk, jk);
+        [kk, Rk] = nk(this, kk, Rk);
+        let rk = Bk(this.text, Bk(jk.text, Ik(this.text, 0, kk)), Rk),
+          Yk = this.length + jk.length - (Rk - kk);
+        return rk.length <= 32 ? new Dk(rk, Yk) : bk.from(Dk.split(rk, []), Yk)
       }
-      sliceString(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [ee, Pe] = je(this, ee, Pe);
-        let Me = "";
-        for (let qe = 0, ye = 0; qe <= Pe && ye < this.text.length; ye++) {
-          let Ye = this.text[ye],
-            te = qe + Ye.length;
-          qe > ee && ye && (Me += Ne), ee < te && Pe > qe && (Me += Ye.slice(Math.max(0, ee - qe), Pe - qe)), qe = te + 1
+      sliceString(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
+          jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
+        [kk, Rk] = nk(this, kk, Rk);
+        let rk = "";
+        for (let Yk = 0, Qk = 0; Yk <= Rk && Qk < this.text.length; Qk++) {
+          let wk = this.text[Qk],
+            Tk = Yk + wk.length;
+          Yk > kk && Qk && (rk += jk), kk < Tk && Rk > Yk && (rk += wk.slice(Math.max(0, kk - Yk), Rk - Yk)), Yk = Tk + 1
         }
-        return Me
+        return rk
       }
-      flatten(ee) {
-        for (let Pe of this.text) ee.push(Pe)
+      flatten(kk) {
+        for (let Rk of this.text) kk.push(Rk)
       }
       scanIdentical() {
         return 0
       }
-      static split(ee, Pe) {
-        let Ne = [],
-          Me = -1;
-        for (let qe of ee) Ne.push(qe), Me += qe.length + 1, 32 == Ne.length && (Pe.push(new ue(Ne, Me)), Ne = [], Me = -1);
-        return Me > -1 && Pe.push(new ue(Ne, Me)), Pe
+      static split(kk, Rk) {
+        let jk = [],
+          rk = -1;
+        for (let Yk of kk) jk.push(Yk), rk += Yk.length + 1, 32 == jk.length && (Rk.push(new Dk(jk, rk)), jk = [], rk = -1);
+        return rk > -1 && Rk.push(new Dk(jk, rk)), Rk
       }
     }
-    class He extends he {
-      constructor(ee, Pe) {
-        super(), this.children = ee, this.length = Pe, this.lines = 0;
-        for (let Ne of ee) this.lines += Ne.lines
+    class bk extends Lk {
+      constructor(kk, Rk) {
+        super(), this.children = kk, this.length = Rk, this.lines = 0;
+        for (let jk of kk) this.lines += jk.lines
       }
-      lineInner(ee, Pe, Ne, Me) {
-        for (let qe = 0;; qe++) {
-          let ye = this.children[qe],
-            Ye = Me + ye.length,
-            te = Ne + ye.lines - 1;
-          if ((Pe ? te : Ye) >= ee) return ye.lineInner(ee, Pe, Ne, Me);
-          Me = Ye + 1, Ne = te + 1
+      lineInner(kk, Rk, jk, rk) {
+        for (let Yk = 0;; Yk++) {
+          let Qk = this.children[Yk],
+            wk = rk + Qk.length,
+            Tk = jk + Qk.lines - 1;
+          if ((Rk ? Tk : wk) >= kk) return Qk.lineInner(kk, Rk, jk, rk);
+          rk = wk + 1, jk = Tk + 1
         }
       }
-      decompose(ee, Pe, Ne, Me) {
-        for (let qe = 0, ye = 0; ye <= Pe && qe < this.children.length; qe++) {
-          let Ye = this.children[qe],
-            te = ye + Ye.length;
-          if (ee <= te && Pe >= ye) {
-            let qe = Me & ((ye <= ee ? 1 : 0) | (te >= Pe ? 2 : 0));
-            ye >= ee && te <= Pe && !qe ? Ne.push(Ye) : Ye.decompose(ee - ye, Pe - ye, Ne, qe)
+      decompose(kk, Rk, jk, rk) {
+        for (let Yk = 0, Qk = 0; Qk <= Rk && Yk < this.children.length; Yk++) {
+          let wk = this.children[Yk],
+            Tk = Qk + wk.length;
+          if (kk <= Tk && Rk >= Qk) {
+            let Yk = rk & ((Qk <= kk ? 1 : 0) | (Tk >= Rk ? 2 : 0));
+            Qk >= kk && Tk <= Rk && !Yk ? jk.push(wk) : wk.decompose(kk - Qk, Rk - Qk, jk, Yk)
           }
-          ye = te + 1
+          Qk = Tk + 1
         }
       }
-      replace(ee, Pe, Ne) {
-        if ([ee, Pe] = je(this, ee, Pe), Ne.lines < this.lines)
-          for (let Me = 0, qe = 0; Me < this.children.length; Me++) {
-            let ye = this.children[Me],
-              Ye = qe + ye.length;
-            if (ee >= qe && Pe <= Ye) {
-              let te = ye.replace(ee - qe, Pe - qe, Ne),
-                le = this.lines - ye.lines + te.lines;
-              if (te.lines < le >> 4 && te.lines > le >> 6) {
-                let qe = this.children.slice();
-                return qe[Me] = te, new He(qe, this.length - (Pe - ee) + Ne.length)
+      replace(kk, Rk, jk) {
+        if ([kk, Rk] = nk(this, kk, Rk), jk.lines < this.lines)
+          for (let rk = 0, Yk = 0; rk < this.children.length; rk++) {
+            let Qk = this.children[rk],
+              wk = Yk + Qk.length;
+            if (kk >= Yk && Rk <= wk) {
+              let Tk = Qk.replace(kk - Yk, Rk - Yk, jk),
+                ck = this.lines - Qk.lines + Tk.lines;
+              if (Tk.lines < ck >> 4 && Tk.lines > ck >> 6) {
+                let Yk = this.children.slice();
+                return Yk[rk] = Tk, new bk(Yk, this.length - (Rk - kk) + jk.length)
               }
-              return super.replace(qe, Ye, te)
+              return super.replace(Yk, wk, Tk)
             }
-            qe = Ye + 1
+            Yk = wk + 1
           }
-        return super.replace(ee, Pe, Ne)
+        return super.replace(kk, Rk, jk)
       }
-      sliceString(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [ee, Pe] = je(this, ee, Pe);
-        let Me = "";
-        for (let qe = 0, ye = 0; qe < this.children.length && ye <= Pe; qe++) {
-          let Ye = this.children[qe],
-            te = ye + Ye.length;
-          ye > ee && qe && (Me += Ne), ee < te && Pe > ye && (Me += Ye.sliceString(ee - ye, Pe - ye, Ne)), ye = te + 1
+      sliceString(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
+          jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
+        [kk, Rk] = nk(this, kk, Rk);
+        let rk = "";
+        for (let Yk = 0, Qk = 0; Yk < this.children.length && Qk <= Rk; Yk++) {
+          let wk = this.children[Yk],
+            Tk = Qk + wk.length;
+          Qk > kk && Yk && (rk += jk), kk < Tk && Rk > Qk && (rk += wk.sliceString(kk - Qk, Rk - Qk, jk)), Qk = Tk + 1
         }
-        return Me
+        return rk
       }
-      flatten(ee) {
-        for (let Pe of this.children) Pe.flatten(ee)
+      flatten(kk) {
+        for (let Rk of this.children) Rk.flatten(kk)
       }
-      scanIdentical(ee, Pe) {
-        if (!(ee instanceof He)) return 0;
-        let Ne = 0,
-          [Me, qe, ye, Ye] = Pe > 0 ? [0, 0, this.children.length, ee.children.length] : [this.children.length - 1, ee.children.length - 1, -1, -1];
-        for (;; Me += Pe, qe += Pe) {
-          if (Me == ye || qe == Ye) return Ne;
-          let te = this.children[Me],
-            le = ee.children[qe];
-          if (te != le) return Ne + te.scanIdentical(le, Pe);
-          Ne += te.length + 1
+      scanIdentical(kk, Rk) {
+        if (!(kk instanceof bk)) return 0;
+        let jk = 0,
+          [rk, Yk, Qk, wk] = Rk > 0 ? [0, 0, this.children.length, kk.children.length] : [this.children.length - 1, kk.children.length - 1, -1, -1];
+        for (;; rk += Rk, Yk += Rk) {
+          if (rk == Qk || Yk == wk) return jk;
+          let Tk = this.children[rk],
+            ck = kk.children[Yk];
+          if (Tk != ck) return jk + Tk.scanIdentical(ck, Rk);
+          jk += Tk.length + 1
         }
       }
-      static from(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ee.reduce(((ee, Pe) => ee + Pe.length + 1), -1),
-          Ne = 0;
-        for (let Re of ee) Ne += Re.lines;
-        if (Ne < 32) {
-          let Ne = [];
-          for (let Pe of ee) Pe.flatten(Ne);
-          return new ue(Ne, Pe)
+      static from(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kk.reduce(((kk, Rk) => kk + Rk.length + 1), -1),
+          jk = 0;
+        for (let Ck of kk) jk += Ck.lines;
+        if (jk < 32) {
+          let jk = [];
+          for (let Rk of kk) Rk.flatten(jk);
+          return new Dk(jk, Rk)
         }
-        let Me = Math.max(32, Ne >> 5),
-          qe = Me << 1,
-          ye = Me >> 1,
-          Ye = [],
-          te = 0,
-          le = -1,
-          se = [];
+        let rk = Math.max(32, jk >> 5),
+          Yk = rk << 1,
+          Qk = rk >> 1,
+          wk = [],
+          Tk = 0,
+          ck = -1,
+          yk = [];
 
-        function Qe(ee) {
-          let Pe;
-          if (ee.lines > qe && ee instanceof He)
-            for (let Ne of ee.children) Qe(Ne);
-          else ee.lines > ye && (te > ye || !te) ? (xe(), Ye.push(ee)) : ee instanceof ue && te && (Pe = se[se.length - 1]) instanceof ue && ee.lines + Pe.lines <= 32 ? (te += ee.lines, le += ee.length + 1, se[se.length - 1] = new ue(Pe.text.concat(ee.text), Pe.length + 1 + ee.length)) : (te + ee.lines > Me && xe(), te += ee.lines, le += ee.length + 1, se.push(ee))
+        function Uk(kk) {
+          let Rk;
+          if (kk.lines > Yk && kk instanceof bk)
+            for (let jk of kk.children) Uk(jk);
+          else kk.lines > Qk && (Tk > Qk || !Tk) ? (Ak(), wk.push(kk)) : kk instanceof Dk && Tk && (Rk = yk[yk.length - 1]) instanceof Dk && kk.lines + Rk.lines <= 32 ? (Tk += kk.lines, ck += kk.length + 1, yk[yk.length - 1] = new Dk(Rk.text.concat(kk.text), Rk.length + 1 + kk.length)) : (Tk + kk.lines > rk && Ak(), Tk += kk.lines, ck += kk.length + 1, yk.push(kk))
         }
 
-        function xe() {
-          0 != te && (Ye.push(1 == se.length ? se[0] : He.from(se, le)), le = -1, te = se.length = 0)
+        function Ak() {
+          0 != Tk && (wk.push(1 == yk.length ? yk[0] : bk.from(yk, ck)), ck = -1, Tk = yk.length = 0)
         }
-        for (let Re of ee) Qe(Re);
-        return xe(), 1 == Ye.length ? Ye[0] : new He(Ye, Pe)
+        for (let Ck of kk) Uk(Ck);
+        return Ak(), 1 == wk.length ? wk[0] : new bk(wk, Rk)
       }
     }
 
-    function Xe(ee, Pe) {
-      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
-      for (let qe = 0, ye = 0, Ye = !0; ye < ee.length && qe <= Me; ye++) {
-        let te = ee[ye],
-          le = qe + te.length;
-        le >= Ne && (le > Me && (te = te.slice(0, Me - qe)), qe < Ne && (te = te.slice(Ne - qe)), Ye ? (Pe[Pe.length - 1] += te, Ye = !1) : Pe.push(te)), qe = le + 1
+    function Bk(kk, Rk) {
+      let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        rk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
+      for (let Yk = 0, Qk = 0, wk = !0; Qk < kk.length && Yk <= rk; Qk++) {
+        let Tk = kk[Qk],
+          ck = Yk + Tk.length;
+        ck >= jk && (ck > rk && (Tk = Tk.slice(0, rk - Yk)), Yk < jk && (Tk = Tk.slice(jk - Yk)), wk ? (Rk[Rk.length - 1] += Tk, wk = !1) : Rk.push(Tk)), Yk = ck + 1
       }
-      return Pe
+      return Rk
     }
 
-    function de(ee, Pe, Ne) {
-      return Xe(ee, [""], Pe, Ne)
+    function Ik(kk, Rk, jk) {
+      return Bk(kk, [""], Rk, jk)
     }
-    he.empty = new ue([""], 0);
-    class Ve {
-      constructor(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.dir = Pe, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [ee], this.offsets = [Pe > 0 ? 1 : (ee instanceof ue ? ee.text.length : ee.children.length) << 1]
+    Lk.empty = new Dk([""], 0);
+    class dk {
+      constructor(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.dir = Rk, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [kk], this.offsets = [Rk > 0 ? 1 : (kk instanceof Dk ? kk.text.length : kk.children.length) << 1]
       }
-      nextInner(ee, Pe) {
+      nextInner(kk, Rk) {
         for (this.done = this.lineBreak = !1;;) {
-          let Ne = this.nodes.length - 1,
-            Me = this.nodes[Ne],
-            qe = this.offsets[Ne],
-            ye = qe >> 1,
-            Ye = Me instanceof ue ? Me.text.length : Me.children.length;
-          if (ye == (Pe > 0 ? Ye : 0)) {
-            if (0 == Ne) return this.done = !0, this.value = "", this;
-            Pe > 0 && this.offsets[Ne - 1]++, this.nodes.pop(), this.offsets.pop()
-          } else if ((1 & qe) == (Pe > 0 ? 0 : 1)) {
-            if (this.offsets[Ne] += Pe, 0 == ee) return this.lineBreak = !0, this.value = "\n", this;
-            ee--
-          } else if (Me instanceof ue) {
-            let qe = Me.text[ye + (Pe < 0 ? -1 : 0)];
-            if (this.offsets[Ne] += Pe, qe.length > Math.max(0, ee)) return this.value = 0 == ee ? qe : Pe > 0 ? qe.slice(ee) : qe.slice(0, qe.length - ee), this;
-            ee -= qe.length
+          let jk = this.nodes.length - 1,
+            rk = this.nodes[jk],
+            Yk = this.offsets[jk],
+            Qk = Yk >> 1,
+            wk = rk instanceof Dk ? rk.text.length : rk.children.length;
+          if (Qk == (Rk > 0 ? wk : 0)) {
+            if (0 == jk) return this.done = !0, this.value = "", this;
+            Rk > 0 && this.offsets[jk - 1]++, this.nodes.pop(), this.offsets.pop()
+          } else if ((1 & Yk) == (Rk > 0 ? 0 : 1)) {
+            if (this.offsets[jk] += Rk, 0 == kk) return this.lineBreak = !0, this.value = "\n", this;
+            kk--
+          } else if (rk instanceof Dk) {
+            let Yk = rk.text[Qk + (Rk < 0 ? -1 : 0)];
+            if (this.offsets[jk] += Rk, Yk.length > Math.max(0, kk)) return this.value = 0 == kk ? Yk : Rk > 0 ? Yk.slice(kk) : Yk.slice(0, Yk.length - kk), this;
+            kk -= Yk.length
           } else {
-            let qe = Me.children[ye + (Pe < 0 ? -1 : 0)];
-            ee > qe.length ? (ee -= qe.length, this.offsets[Ne] += Pe) : (Pe < 0 && this.offsets[Ne]--, this.nodes.push(qe), this.offsets.push(Pe > 0 ? 1 : (qe instanceof ue ? qe.text.length : qe.children.length) << 1))
+            let Yk = rk.children[Qk + (Rk < 0 ? -1 : 0)];
+            kk > Yk.length ? (kk -= Yk.length, this.offsets[jk] += Rk) : (Rk < 0 && this.offsets[jk]--, this.nodes.push(Yk), this.offsets.push(Rk > 0 ? 1 : (Yk instanceof Dk ? Yk.text.length : Yk.children.length) << 1))
           }
         }
       }
       next() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return ee < 0 && (this.nextInner(-ee, -this.dir), ee = this.value.length), this.nextInner(ee, this.dir)
+        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return kk < 0 && (this.nextInner(-kk, -this.dir), kk = this.value.length), this.nextInner(kk, this.dir)
       }
     }
-    class Fe {
-      constructor(ee, Pe, Ne) {
-        this.value = "", this.done = !1, this.cursor = new Ve(ee, Pe > Ne ? -1 : 1), this.pos = Pe > Ne ? ee.length : 0, this.from = Math.min(Pe, Ne), this.to = Math.max(Pe, Ne)
+    class lk {
+      constructor(kk, Rk, jk) {
+        this.value = "", this.done = !1, this.cursor = new dk(kk, Rk > jk ? -1 : 1), this.pos = Rk > jk ? kk.length : 0, this.from = Math.min(Rk, jk), this.to = Math.max(Rk, jk)
       }
-      nextInner(ee, Pe) {
-        if (Pe < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
-        ee += Math.max(0, Pe < 0 ? this.pos - this.to : this.from - this.pos);
-        let Ne = Pe < 0 ? this.pos - this.from : this.to - this.pos;
-        ee > Ne && (ee = Ne), Ne -= ee;
+      nextInner(kk, Rk) {
+        if (Rk < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
+        kk += Math.max(0, Rk < 0 ? this.pos - this.to : this.from - this.pos);
+        let jk = Rk < 0 ? this.pos - this.from : this.to - this.pos;
+        kk > jk && (kk = jk), jk -= kk;
         let {
-          value: Me
-        } = this.cursor.next(ee);
-        return this.pos += (Me.length + ee) * Pe, this.value = Me.length <= Ne ? Me : Pe < 0 ? Me.slice(Me.length - Ne) : Me.slice(0, Ne), this.done = !this.value, this
+          value: rk
+        } = this.cursor.next(kk);
+        return this.pos += (rk.length + kk) * Rk, this.value = rk.length <= jk ? rk : Rk < 0 ? rk.slice(rk.length - jk) : rk.slice(0, jk), this.done = !this.value, this
       }
       next() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return ee < 0 ? ee = Math.max(ee, this.from - this.pos) : ee > 0 && (ee = Math.min(ee, this.to - this.pos)), this.nextInner(ee, this.cursor.dir)
+        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return kk < 0 ? kk = Math.max(kk, this.from - this.pos) : kk > 0 && (kk = Math.min(kk, this.to - this.pos)), this.nextInner(kk, this.cursor.dir)
       }
       get lineBreak() {
         return this.cursor.lineBreak && "" != this.value
       }
     }
-    class Se {
-      constructor(ee) {
-        this.inner = ee, this.afterBreak = !0, this.value = "", this.done = !1
+    class Sk {
+      constructor(kk) {
+        this.inner = kk, this.afterBreak = !0, this.value = "", this.done = !1
       }
       next() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
           {
-            done: Pe,
-            lineBreak: Ne,
-            value: Me
-          } = this.inner.next(ee);
-        return Pe && this.afterBreak ? (this.value = "", this.afterBreak = !1) : Pe ? (this.done = !0, this.value = "") : Ne ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = Me, this.afterBreak = !1), this
+            done: Rk,
+            lineBreak: jk,
+            value: rk
+          } = this.inner.next(kk);
+        return Rk && this.afterBreak ? (this.value = "", this.afterBreak = !1) : Rk ? (this.done = !0, this.value = "") : jk ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = rk, this.afterBreak = !1), this
       }
       get lineBreak() {
         return !1
       }
     }
-    "undefined" != typeof Symbol && (he.prototype[Symbol.iterator] = function() {
+    "undefined" != typeof Symbol && (Lk.prototype[Symbol.iterator] = function() {
       return this.iter()
-    }, Ve.prototype[Symbol.iterator] = Fe.prototype[Symbol.iterator] = Se.prototype[Symbol.iterator] = function() {
+    }, dk.prototype[Symbol.iterator] = lk.prototype[Symbol.iterator] = Sk.prototype[Symbol.iterator] = function() {
       return this
     });
-    class Ze {
-      constructor(ee, Pe, Ne, Me) {
-        this.from = ee, this.to = Pe, this.number = Ne, this.text = Me
+    class qk {
+      constructor(kk, Rk, jk, rk) {
+        this.from = kk, this.to = Rk, this.number = jk, this.text = rk
       }
       get length() {
         return this.to - this.from
       }
     }
 
-    function je(ee, Pe, Ne) {
-      return [Pe = Math.max(0, Math.min(ee.length, Pe)), Math.max(Pe, Math.min(ee.length, Ne))]
+    function nk(kk, Rk, jk) {
+      return [Rk = Math.max(0, Math.min(kk.length, Rk)), Math.max(Rk, Math.min(kk.length, jk))]
     }
 
-    function Ke(ee, Pe) {
-      return le(ee, Pe, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
+    function Kk(kk, Rk) {
+      return ck(kk, Rk, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
     }
 
-    function ze(ee, Pe) {
-      let Ne = ee.charCodeAt(Pe);
-      if (!((Me = Ne) >= 55296 && Me < 56320) || Pe + 1 == ee.length) return Ne;
-      var Me;
-      let qe = ee.charCodeAt(Pe + 1);
-      return function(ee) {
-        return ee >= 56320 && ee < 57344
-      }(qe) ? qe - 56320 + (Ne - 55296 << 10) + 65536 : Ne
+    function ak(kk, Rk) {
+      let jk = kk.charCodeAt(Rk);
+      if (!((rk = jk) >= 55296 && rk < 56320) || Rk + 1 == kk.length) return jk;
+      var rk;
+      let Yk = kk.charCodeAt(Rk + 1);
+      return function(kk) {
+        return kk >= 56320 && kk < 57344
+      }(Yk) ? Yk - 56320 + (jk - 55296 << 10) + 65536 : jk
     }
 
-    function We(ee) {
-      return ee <= 65535 ? String.fromCharCode(ee) : (ee -= 65536, String.fromCharCode(55296 + (ee >> 10), 56320 + (1023 & ee)))
+    function pk(kk) {
+      return kk <= 65535 ? String.fromCharCode(kk) : (kk -= 65536, String.fromCharCode(55296 + (kk >> 10), 56320 + (1023 & kk)))
     }
 
-    function ke(ee) {
-      return ee < 65536 ? 1 : 2
+    function zk(kk) {
+      return kk < 65536 ? 1 : 2
     }
-    const De = /\r\n?|\n/;
-    var Je = function(ee) {
-      return ee[ee.Simple = 0] = "Simple", ee[ee.TrackDel = 1] = "TrackDel", ee[ee.TrackBefore = 2] = "TrackBefore", ee[ee.TrackAfter = 3] = "TrackAfter", ee
-    }(Je || (Je = {}));
-    class ve {
-      constructor(ee) {
-        this.sections = ee
+    const Fk = /\r\n?|\n/;
+    var Hk = function(kk) {
+      return kk[kk.Simple = 0] = "Simple", kk[kk.TrackDel = 1] = "TrackDel", kk[kk.TrackBefore = 2] = "TrackBefore", kk[kk.TrackAfter = 3] = "TrackAfter", kk
+    }(Hk || (Hk = {}));
+    class Zk {
+      constructor(kk) {
+        this.sections = kk
       }
       get length() {
-        let ee = 0;
-        for (let Pe = 0; Pe < this.sections.length; Pe += 2) ee += this.sections[Pe];
-        return ee
+        let kk = 0;
+        for (let Rk = 0; Rk < this.sections.length; Rk += 2) kk += this.sections[Rk];
+        return kk
       }
       get newLength() {
-        let ee = 0;
-        for (let Pe = 0; Pe < this.sections.length; Pe += 2) {
-          let Ne = this.sections[Pe + 1];
-          ee += Ne < 0 ? this.sections[Pe] : Ne
+        let kk = 0;
+        for (let Rk = 0; Rk < this.sections.length; Rk += 2) {
+          let jk = this.sections[Rk + 1];
+          kk += jk < 0 ? this.sections[Rk] : jk
         }
-        return ee
+        return kk
       }
       get empty() {
         return 0 == this.sections.length || 2 == this.sections.length && this.sections[1] < 0
       }
-      iterGaps(ee) {
-        for (let Pe = 0, Ne = 0, Me = 0; Pe < this.sections.length;) {
-          let qe = this.sections[Pe++],
-            ye = this.sections[Pe++];
-          ye < 0 ? (ee(Ne, Me, qe), Me += qe) : Me += ye, Ne += qe
+      iterGaps(kk) {
+        for (let Rk = 0, jk = 0, rk = 0; Rk < this.sections.length;) {
+          let Yk = this.sections[Rk++],
+            Qk = this.sections[Rk++];
+          Qk < 0 ? (kk(jk, rk, Yk), rk += Yk) : rk += Qk, jk += Yk
         }
       }
-      iterChangedRanges(ee) {
-        Ue(this, ee, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
+      iterChangedRanges(kk) {
+        Jk(this, kk, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
       }
       get invertedDesc() {
-        let ee = [];
-        for (let Pe = 0; Pe < this.sections.length;) {
-          let Ne = this.sections[Pe++],
-            Me = this.sections[Pe++];
-          Me < 0 ? ee.push(Ne, Me) : ee.push(Me, Ne)
+        let kk = [];
+        for (let Rk = 0; Rk < this.sections.length;) {
+          let jk = this.sections[Rk++],
+            rk = this.sections[Rk++];
+          rk < 0 ? kk.push(jk, rk) : kk.push(rk, jk)
         }
-        return new ve(ee)
+        return new Zk(kk)
       }
-      composeDesc(ee) {
-        return this.empty ? ee : ee.empty ? this : Ee(this, ee)
+      composeDesc(kk) {
+        return this.empty ? kk : kk.empty ? this : vk(this, kk)
       }
-      mapDesc(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return ee.empty ? this : we(this, ee, Pe)
+      mapDesc(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return kk.empty ? this : Nk(this, kk, Rk)
       }
-      mapPos(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Je.Simple,
-          Me = 0,
-          qe = 0;
-        for (let ye = 0; ye < this.sections.length;) {
-          let Ye = this.sections[ye++],
-            te = this.sections[ye++],
-            le = Me + Ye;
-          if (te < 0) {
-            if (le > ee) return qe + (ee - Me);
-            qe += Ye
+      mapPos(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Hk.Simple,
+          rk = 0,
+          Yk = 0;
+        for (let Qk = 0; Qk < this.sections.length;) {
+          let wk = this.sections[Qk++],
+            Tk = this.sections[Qk++],
+            ck = rk + wk;
+          if (Tk < 0) {
+            if (ck > kk) return Yk + (kk - rk);
+            Yk += wk
           } else {
-            if (Ne != Je.Simple && le >= ee && (Ne == Je.TrackDel && Me < ee && le > ee || Ne == Je.TrackBefore && Me < ee || Ne == Je.TrackAfter && le > ee)) return null;
-            if (le > ee || le == ee && Pe < 0 && !Ye) return ee == Me || Pe < 0 ? qe : qe + te;
-            qe += te
+            if (jk != Hk.Simple && ck >= kk && (jk == Hk.TrackDel && rk < kk && ck > kk || jk == Hk.TrackBefore && rk < kk || jk == Hk.TrackAfter && ck > kk)) return null;
+            if (ck > kk || ck == kk && Rk < 0 && !wk) return kk == rk || Rk < 0 ? Yk : Yk + Tk;
+            Yk += Tk
           }
-          Me = le
+          rk = ck
         }
-        if (ee > Me) throw new RangeError(`Position ${ee} is out of range for changeset of length ${Me}`);
-        return qe
+        if (kk > rk) throw new RangeError(`Position ${kk} is out of range for changeset of length ${rk}`);
+        return Yk
       }
-      touchesRange(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ee;
-        for (let Ne = 0, Me = 0; Ne < this.sections.length && Me <= Pe;) {
-          let qe = Me + this.sections[Ne++];
-          if (this.sections[Ne++] >= 0 && Me <= Pe && qe >= ee) return !(Me < ee && qe > Pe) || "cover";
-          Me = qe
+      touchesRange(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kk;
+        for (let jk = 0, rk = 0; jk < this.sections.length && rk <= Rk;) {
+          let Yk = rk + this.sections[jk++];
+          if (this.sections[jk++] >= 0 && rk <= Rk && Yk >= kk) return !(rk < kk && Yk > Rk) || "cover";
+          rk = Yk
         }
         return !1
       }
       toString() {
-        let ee = "";
-        for (let Pe = 0; Pe < this.sections.length;) {
-          let Ne = this.sections[Pe++],
-            Me = this.sections[Pe++];
-          ee += (ee ? " " : "") + Ne + (Me >= 0 ? ":" + Me : "")
+        let kk = "";
+        for (let Rk = 0; Rk < this.sections.length;) {
+          let jk = this.sections[Rk++],
+            rk = this.sections[Rk++];
+          kk += (kk ? " " : "") + jk + (rk >= 0 ? ":" + rk : "")
         }
-        return ee
+        return kk
       }
       toJSON() {
         return this.sections
       }
-      static fromJSON(ee) {
-        if (!Array.isArray(ee) || ee.length % 2 || ee.some((ee => "number" != typeof ee))) throw new RangeError("Invalid JSON representation of ChangeDesc");
-        return new ve(ee)
+      static fromJSON(kk) {
+        if (!Array.isArray(kk) || kk.length % 2 || kk.some((kk => "number" != typeof kk))) throw new RangeError("Invalid JSON representation of ChangeDesc");
+        return new Zk(kk)
       }
-      static create(ee) {
-        return new ve(ee)
+      static create(kk) {
+        return new Zk(kk)
       }
     }
-    class pe extends ve {
-      constructor(ee, Pe) {
-        super(ee), this.inserted = Pe
+    class tk extends Zk {
+      constructor(kk, Rk) {
+        super(kk), this.inserted = Rk
       }
-      apply(ee) {
-        if (this.length != ee.length) throw new RangeError("Applying change set to a document with the wrong length");
-        return Ue(this, ((Pe, Ne, Me, qe, ye) => ee = ee.replace(Me, Me + (Ne - Pe), ye)), !1), ee
+      apply(kk) {
+        if (this.length != kk.length) throw new RangeError("Applying change set to a document with the wrong length");
+        return Jk(this, ((Rk, jk, rk, Yk, Qk) => kk = kk.replace(rk, rk + (jk - Rk), Qk)), !1), kk
       }
-      mapDesc(ee) {
-        return we(this, ee, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
+      mapDesc(kk) {
+        return Nk(this, kk, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
       }
-      invert(ee) {
-        let Pe = this.sections.slice(),
-          Ne = [];
-        for (let Me = 0, qe = 0; Me < Pe.length; Me += 2) {
-          let ye = Pe[Me],
-            Ye = Pe[Me + 1];
-          if (Ye >= 0) {
-            Pe[Me] = Ye, Pe[Me + 1] = ye;
-            let te = Me >> 1;
-            for (; Ne.length < te;) Ne.push(he.empty);
-            Ne.push(ye ? ee.slice(qe, qe + ye) : he.empty)
+      invert(kk) {
+        let Rk = this.sections.slice(),
+          jk = [];
+        for (let rk = 0, Yk = 0; rk < Rk.length; rk += 2) {
+          let Qk = Rk[rk],
+            wk = Rk[rk + 1];
+          if (wk >= 0) {
+            Rk[rk] = wk, Rk[rk + 1] = Qk;
+            let Tk = rk >> 1;
+            for (; jk.length < Tk;) jk.push(Lk.empty);
+            jk.push(Qk ? kk.slice(Yk, Yk + Qk) : Lk.empty)
           }
-          qe += ye
+          Yk += Qk
         }
-        return new pe(Pe, Ne)
+        return new tk(Rk, jk)
       }
-      compose(ee) {
-        return this.empty ? ee : ee.empty ? this : Ee(this, ee, !0)
+      compose(kk) {
+        return this.empty ? kk : kk.empty ? this : vk(this, kk, !0)
       }
-      map(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return ee.empty ? this : we(this, ee, Pe, !0)
+      map(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return kk.empty ? this : Nk(this, kk, Rk, !0)
       }
-      iterChanges(ee) {
-        Ue(this, ee, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
+      iterChanges(kk) {
+        Jk(this, kk, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
       }
       get desc() {
-        return ve.create(this.sections)
+        return Zk.create(this.sections)
       }
-      filter(ee) {
-        let Pe = [],
-          Ne = [],
-          Me = [],
-          qe = new Te(this);
-        ee: for (let ye = 0, Ye = 0;;) {
-          let te = ye == ee.length ? 1e9 : ee[ye++];
-          for (; Ye < te || Ye == te && 0 == qe.len;) {
-            if (qe.done) break ee;
-            let ee = Math.min(qe.len, te - Ye);
-            Ae(Me, ee, -1);
-            let ye = -1 == qe.ins ? -1 : 0 == qe.off ? qe.ins : 0;
-            Ae(Pe, ee, ye), ye > 0 && ne(Ne, Pe, qe.text), qe.forward(ee), Ye += ee
+      filter(kk) {
+        let Rk = [],
+          jk = [],
+          rk = [],
+          Yk = new fk(this);
+        kk: for (let Qk = 0, wk = 0;;) {
+          let Tk = Qk == kk.length ? 1e9 : kk[Qk++];
+          for (; wk < Tk || wk == Tk && 0 == Yk.len;) {
+            if (Yk.done) break kk;
+            let kk = Math.min(Yk.len, Tk - wk);
+            Xk(rk, kk, -1);
+            let Qk = -1 == Yk.ins ? -1 : 0 == Yk.off ? Yk.ins : 0;
+            Xk(Rk, kk, Qk), Qk > 0 && xk(jk, Rk, Yk.text), Yk.forward(kk), wk += kk
           }
-          let le = ee[ye++];
-          for (; Ye < le;) {
-            if (qe.done) break ee;
-            let ee = Math.min(qe.len, le - Ye);
-            Ae(Pe, ee, -1), Ae(Me, ee, -1 == qe.ins ? -1 : 0 == qe.off ? qe.ins : 0), qe.forward(ee), Ye += ee
+          let ck = kk[Qk++];
+          for (; wk < ck;) {
+            if (Yk.done) break kk;
+            let kk = Math.min(Yk.len, ck - wk);
+            Xk(Rk, kk, -1), Xk(rk, kk, -1 == Yk.ins ? -1 : 0 == Yk.off ? Yk.ins : 0), Yk.forward(kk), wk += kk
           }
         }
         return {
-          changes: new pe(Pe, Ne),
-          filtered: ve.create(Me)
+          changes: new tk(Rk, jk),
+          filtered: Zk.create(rk)
         }
       }
       toJSON() {
-        let ee = [];
-        for (let Pe = 0; Pe < this.sections.length; Pe += 2) {
-          let Ne = this.sections[Pe],
-            Me = this.sections[Pe + 1];
-          Me < 0 ? ee.push(Ne) : 0 == Me ? ee.push([Ne]) : ee.push([Ne].concat(this.inserted[Pe >> 1].toJSON()))
+        let kk = [];
+        for (let Rk = 0; Rk < this.sections.length; Rk += 2) {
+          let jk = this.sections[Rk],
+            rk = this.sections[Rk + 1];
+          rk < 0 ? kk.push(jk) : 0 == rk ? kk.push([jk]) : kk.push([jk].concat(this.inserted[Rk >> 1].toJSON()))
         }
-        return ee
+        return kk
       }
-      static of (ee, Pe, Ne) {
-        let Me = [],
-          qe = [],
-          ye = 0,
-          Ye = null;
+      static of (kk, Rk, jk) {
+        let rk = [],
+          Yk = [],
+          Qk = 0,
+          wk = null;
 
-        function te() {
-          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !Me.length) return;
-          ye < Pe && Ae(Me, Pe - ye, -1);
-          let ee = new pe(Me, qe);
-          Ye = Ye ? Ye.compose(ee.map(Ye)) : ee, Me = [], qe = [], ye = 0
+        function Tk() {
+          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !rk.length) return;
+          Qk < Rk && Xk(rk, Rk - Qk, -1);
+          let kk = new tk(rk, Yk);
+          wk = wk ? wk.compose(kk.map(wk)) : kk, rk = [], Yk = [], Qk = 0
         }
-        return function ee(le) {
-          if (Array.isArray(le))
-            for (let Pe of le) ee(Pe);
-          else if (le instanceof pe) {
-            if (le.length != Pe) throw new RangeError(`Mismatched change set length (got ${le.length}, expected ${Pe})`);
-            te(), Ye = Ye ? Ye.compose(le.map(Ye)) : le
+        return function kk(ck) {
+          if (Array.isArray(ck))
+            for (let Rk of ck) kk(Rk);
+          else if (ck instanceof tk) {
+            if (ck.length != Rk) throw new RangeError(`Mismatched change set length (got ${ck.length}, expected ${Rk})`);
+            Tk(), wk = wk ? wk.compose(ck.map(wk)) : ck
           } else {
             let {
-              from: ee,
-              to: Ye = ee,
-              insert: se
-            } = le;
-            if (ee > Ye || ee < 0 || Ye > Pe) throw new RangeError(`Invalid change range ${ee} to ${Ye} (in doc of length ${Pe})`);
-            let Qe = se ? "string" == typeof se ? he.of(se.split(Ne || De)) : se : he.empty,
-              xe = Qe.length;
-            if (ee == Ye && 0 == xe) return;
-            ee < ye && te(), ee > ye && Ae(Me, ee - ye, -1), Ae(Me, Ye - ee, xe), ne(qe, Me, Qe), ye = Ye
+              from: kk,
+              to: wk = kk,
+              insert: yk
+            } = ck;
+            if (kk > wk || kk < 0 || wk > Rk) throw new RangeError(`Invalid change range ${kk} to ${wk} (in doc of length ${Rk})`);
+            let Uk = yk ? "string" == typeof yk ? Lk.of(yk.split(jk || Fk)) : yk : Lk.empty,
+              Ak = Uk.length;
+            if (kk == wk && 0 == Ak) return;
+            kk < Qk && Tk(), kk > Qk && Xk(rk, kk - Qk, -1), Xk(rk, wk - kk, Ak), xk(Yk, rk, Uk), Qk = wk
           }
-        }(ee), te(!Ye), Ye
+        }(kk), Tk(!wk), wk
       }
-      static empty(ee) {
-        return new pe(ee ? [ee, -1] : [], [])
+      static empty(kk) {
+        return new tk(kk ? [kk, -1] : [], [])
       }
-      static fromJSON(ee) {
-        if (!Array.isArray(ee)) throw new RangeError("Invalid JSON representation of ChangeSet");
-        let Pe = [],
-          Ne = [];
-        for (let Me = 0; Me < ee.length; Me++) {
-          let qe = ee[Me];
-          if ("number" == typeof qe) Pe.push(qe, -1);
+      static fromJSON(kk) {
+        if (!Array.isArray(kk)) throw new RangeError("Invalid JSON representation of ChangeSet");
+        let Rk = [],
+          jk = [];
+        for (let rk = 0; rk < kk.length; rk++) {
+          let Yk = kk[rk];
+          if ("number" == typeof Yk) Rk.push(Yk, -1);
           else {
-            if (!Array.isArray(qe) || "number" != typeof qe[0] || qe.some(((ee, Pe) => Pe && "string" != typeof ee))) throw new RangeError("Invalid JSON representation of ChangeSet");
-            if (1 == qe.length) Pe.push(qe[0], 0);
+            if (!Array.isArray(Yk) || "number" != typeof Yk[0] || Yk.some(((kk, Rk) => Rk && "string" != typeof kk))) throw new RangeError("Invalid JSON representation of ChangeSet");
+            if (1 == Yk.length) Rk.push(Yk[0], 0);
             else {
-              for (; Ne.length < Me;) Ne.push(he.empty);
-              Ne[Me] = he.of(qe.slice(1)), Pe.push(qe[0], Ne[Me].length)
+              for (; jk.length < rk;) jk.push(Lk.empty);
+              jk[rk] = Lk.of(Yk.slice(1)), Rk.push(Yk[0], jk[rk].length)
             }
           }
         }
-        return new pe(Pe, Ne)
+        return new tk(Rk, jk)
       }
-      static createSet(ee, Pe) {
-        return new pe(ee, Pe)
+      static createSet(kk, Rk) {
+        return new tk(kk, Rk)
       }
     }
 
-    function Ae(ee, Pe, Ne) {
-      let Me = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      if (0 == Pe && Ne <= 0) return;
-      let qe = ee.length - 2;
-      qe >= 0 && Ne <= 0 && Ne == ee[qe + 1] ? ee[qe] += Pe : qe >= 0 && 0 == Pe && 0 == ee[qe] ? ee[qe + 1] += Ne : Me ? (ee[qe] += Pe, ee[qe + 1] += Ne) : ee.push(Pe, Ne)
+    function Xk(kk, Rk, jk) {
+      let rk = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      if (0 == Rk && jk <= 0) return;
+      let Yk = kk.length - 2;
+      Yk >= 0 && jk <= 0 && jk == kk[Yk + 1] ? kk[Yk] += Rk : Yk >= 0 && 0 == Rk && 0 == kk[Yk] ? kk[Yk + 1] += jk : rk ? (kk[Yk] += Rk, kk[Yk + 1] += jk) : kk.push(Rk, jk)
     }
 
-    function ne(ee, Pe, Ne) {
-      if (0 == Ne.length) return;
-      let Me = Pe.length - 2 >> 1;
-      if (Me < ee.length) ee[ee.length - 1] = ee[ee.length - 1].append(Ne);
+    function xk(kk, Rk, jk) {
+      if (0 == jk.length) return;
+      let rk = Rk.length - 2 >> 1;
+      if (rk < kk.length) kk[kk.length - 1] = kk[kk.length - 1].append(jk);
       else {
-        for (; ee.length < Me;) ee.push(he.empty);
-        ee.push(Ne)
+        for (; kk.length < rk;) kk.push(Lk.empty);
+        kk.push(jk)
       }
     }
 
-    function Ue(ee, Pe, Ne) {
-      let Me = ee.inserted;
-      for (let qe = 0, ye = 0, Ye = 0; Ye < ee.sections.length;) {
-        let te = ee.sections[Ye++],
-          le = ee.sections[Ye++];
-        if (le < 0) qe += te, ye += te;
+    function Jk(kk, Rk, jk) {
+      let rk = kk.inserted;
+      for (let Yk = 0, Qk = 0, wk = 0; wk < kk.sections.length;) {
+        let Tk = kk.sections[wk++],
+          ck = kk.sections[wk++];
+        if (ck < 0) Yk += Tk, Qk += Tk;
         else {
-          let se = qe,
-            Qe = ye,
-            xe = he.empty;
-          for (; se += te, Qe += le, le && Me && (xe = xe.append(Me[Ye - 2 >> 1])), !(Ne || Ye == ee.sections.length || ee.sections[Ye + 1] < 0);) te = ee.sections[Ye++], le = ee.sections[Ye++];
-          Pe(qe, se, ye, Qe, xe), qe = se, ye = Qe
+          let yk = Yk,
+            Uk = Qk,
+            Ak = Lk.empty;
+          for (; yk += Tk, Uk += ck, ck && rk && (Ak = Ak.append(rk[wk - 2 >> 1])), !(jk || wk == kk.sections.length || kk.sections[wk + 1] < 0);) Tk = kk.sections[wk++], ck = kk.sections[wk++];
+          Rk(Yk, yk, Qk, Uk, Ak), Yk = yk, Qk = Uk
         }
       }
     }
 
-    function we(ee, Pe, Ne) {
-      let Me = [],
-        qe = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
-        ye = new Te(ee),
-        Ye = new Te(Pe),
-        te = 0;
-      for (let le = -1;;) {
-        if (++te > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
-        if (ye.done && Ye.len || Ye.done && ye.len) throw new Error("Mismatched change set lengths");
-        if (-1 == ye.ins && -1 == Ye.ins) {
-          let ee = Math.min(ye.len, Ye.len);
-          Ae(Me, ee, -1), ye.forward(ee), Ye.forward(ee)
-        } else if (Ye.ins >= 0 && (ye.ins < 0 || le == ye.i || 0 == ye.off && (Ye.len < ye.len || Ye.len == ye.len && !Ne))) {
-          let ee = Ye.len;
-          for (Ae(Me, Ye.ins, -1); ee;) {
-            if (++te > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
-            let Pe = Math.min(ye.len, ee);
-            ye.ins >= 0 && le < ye.i && ye.len <= Pe && (Ae(Me, 0, ye.ins), qe && ne(qe, Me, ye.text), le = ye.i), ye.forward(Pe), ee -= Pe
+    function Nk(kk, Rk, jk) {
+      let rk = [],
+        Yk = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
+        Qk = new fk(kk),
+        wk = new fk(Rk),
+        Tk = 0;
+      for (let ck = -1;;) {
+        if (++Tk > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
+        if (Qk.done && wk.len || wk.done && Qk.len) throw new Error("Mismatched change set lengths");
+        if (-1 == Qk.ins && -1 == wk.ins) {
+          let kk = Math.min(Qk.len, wk.len);
+          Xk(rk, kk, -1), Qk.forward(kk), wk.forward(kk)
+        } else if (wk.ins >= 0 && (Qk.ins < 0 || ck == Qk.i || 0 == Qk.off && (wk.len < Qk.len || wk.len == Qk.len && !jk))) {
+          let kk = wk.len;
+          for (Xk(rk, wk.ins, -1); kk;) {
+            if (++Tk > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
+            let Rk = Math.min(Qk.len, kk);
+            Qk.ins >= 0 && ck < Qk.i && Qk.len <= Rk && (Xk(rk, 0, Qk.ins), Yk && xk(Yk, rk, Qk.text), ck = Qk.i), Qk.forward(Rk), kk -= Rk
           }
-          Ye.next()
+          wk.next()
         } else {
-          if (!(ye.ins >= 0)) {
-            if (ye.done && Ye.done) return qe ? pe.createSet(Me, qe) : ve.create(Me);
+          if (!(Qk.ins >= 0)) {
+            if (Qk.done && wk.done) return Yk ? tk.createSet(rk, Yk) : Zk.create(rk);
             throw new Error("Mismatched change set lengths")
           } {
-            let ee = 0,
-              Pe = ye.len;
-            for (; Pe;) {
-              if (++te > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
-              if (-1 == Ye.ins) {
-                let Ne = Math.min(Pe, Ye.len);
-                ee += Ne, Pe -= Ne, Ye.forward(Ne)
+            let kk = 0,
+              Rk = Qk.len;
+            for (; Rk;) {
+              if (++Tk > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
+              if (-1 == wk.ins) {
+                let jk = Math.min(Rk, wk.len);
+                kk += jk, Rk -= jk, wk.forward(jk)
               } else {
-                if (!(0 == Ye.ins && Ye.len < Pe)) break;
-                Pe -= Ye.len, Ye.next()
+                if (!(0 == wk.ins && wk.len < Rk)) break;
+                Rk -= wk.len, wk.next()
               }
             }
-            Ae(Me, ee, le < ye.i ? ye.ins : 0), qe && le < ye.i && ne(qe, Me, ye.text), le = ye.i, ye.forward(ye.len - Pe)
+            Xk(rk, kk, ck < Qk.i ? Qk.ins : 0), Yk && ck < Qk.i && xk(Yk, rk, Qk.text), ck = Qk.i, Qk.forward(Qk.len - Rk)
           }
         }
       }
     }
 
-    function Ee(ee, Pe) {
-      let Ne = [],
-        Me = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
-        qe = new Te(ee),
-        ye = new Te(Pe),
-        Ye = 0;
-      for (let te = !1;;) {
-        if (++Ye > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
-        if (qe.done && ye.done) return Me ? pe.createSet(Ne, Me) : ve.create(Ne);
-        if (0 == qe.ins) Ae(Ne, qe.len, 0, te), qe.next();
-        else if (0 != ye.len || ye.done) {
-          if (qe.done || ye.done) throw new Error("Mismatched change set lengths");
+    function vk(kk, Rk) {
+      let jk = [],
+        rk = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
+        Yk = new fk(kk),
+        Qk = new fk(Rk),
+        wk = 0;
+      for (let Tk = !1;;) {
+        if (++wk > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
+        if (Yk.done && Qk.done) return rk ? tk.createSet(jk, rk) : Zk.create(jk);
+        if (0 == Yk.ins) Xk(jk, Yk.len, 0, Tk), Yk.next();
+        else if (0 != Qk.len || Qk.done) {
+          if (Yk.done || Qk.done) throw new Error("Mismatched change set lengths");
           {
-            let ee = Math.min(qe.len2, ye.len),
-              Pe = Ne.length;
-            if (-1 == qe.ins) {
-              let Pe = -1 == ye.ins ? -1 : ye.off ? 0 : ye.ins;
-              Ae(Ne, ee, Pe, te), Me && Pe && ne(Me, Ne, ye.text)
-            } else - 1 == ye.ins ? (Ae(Ne, qe.off ? 0 : qe.len, ee, te), Me && ne(Me, Ne, qe.textBit(ee))) : (Ae(Ne, qe.off ? 0 : qe.len, ye.off ? 0 : ye.ins, te), Me && !ye.off && ne(Me, Ne, ye.text));
-            te = (qe.ins > ee || ye.ins >= 0 && ye.len > ee) && (te || Ne.length > Pe), qe.forward2(ee), ye.forward(ee)
+            let kk = Math.min(Yk.len2, Qk.len),
+              Rk = jk.length;
+            if (-1 == Yk.ins) {
+              let Rk = -1 == Qk.ins ? -1 : Qk.off ? 0 : Qk.ins;
+              Xk(jk, kk, Rk, Tk), rk && Rk && xk(rk, jk, Qk.text)
+            } else - 1 == Qk.ins ? (Xk(jk, Yk.off ? 0 : Yk.len, kk, Tk), rk && xk(rk, jk, Yk.textBit(kk))) : (Xk(jk, Yk.off ? 0 : Yk.len, Qk.off ? 0 : Qk.ins, Tk), rk && !Qk.off && xk(rk, jk, Qk.text));
+            Tk = (Yk.ins > kk || Qk.ins >= 0 && Qk.len > kk) && (Tk || jk.length > Rk), Yk.forward2(kk), Qk.forward(kk)
           }
-        } else Ae(Ne, 0, ye.ins, te), Me && ne(Me, Ne, ye.text), ye.next()
+        } else Xk(jk, 0, Qk.ins, Tk), rk && xk(rk, jk, Qk.text), Qk.next()
       }
     }
-    class Te {
-      constructor(ee) {
-        this.set = ee, this.i = 0, this.next()
+    class fk {
+      constructor(kk) {
+        this.set = kk, this.i = 0, this.next()
       }
       next() {
         let {
-          sections: ee
+          sections: kk
         } = this.set;
-        this.i < ee.length ? (this.len = ee[this.i++], this.ins = ee[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
+        this.i < kk.length ? (this.len = kk[this.i++], this.ins = kk[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
       }
       get done() {
         return -2 == this.ins
@@ -815,26 +815,26 @@ export const modules = {
       }
       get text() {
         let {
-          inserted: ee
-        } = this.set, Pe = this.i - 2 >> 1;
-        return Pe >= ee.length ? he.empty : ee[Pe]
+          inserted: kk
+        } = this.set, Rk = this.i - 2 >> 1;
+        return Rk >= kk.length ? Lk.empty : kk[Rk]
       }
-      textBit(ee) {
+      textBit(kk) {
         let {
-          inserted: Pe
-        } = this.set, Ne = this.i - 2 >> 1;
-        return Ne >= Pe.length && !ee ? he.empty : Pe[Ne].slice(this.off, null == ee ? void 0 : this.off + ee)
+          inserted: Rk
+        } = this.set, jk = this.i - 2 >> 1;
+        return jk >= Rk.length && !kk ? Lk.empty : Rk[jk].slice(this.off, null == kk ? void 0 : this.off + kk)
       }
-      forward(ee) {
-        ee == this.len ? this.next() : (this.len -= ee, this.off += ee)
+      forward(kk) {
+        kk == this.len ? this.next() : (this.len -= kk, this.off += kk)
       }
-      forward2(ee) {
-        -1 == this.ins ? this.forward(ee) : ee == this.ins ? this.next() : (this.ins -= ee, this.off += ee)
+      forward2(kk) {
+        -1 == this.ins ? this.forward(kk) : kk == this.ins ? this.next() : (this.ins -= kk, this.off += kk)
       }
     }
-    class oe {
-      constructor(ee, Pe, Ne) {
-        this.from = ee, this.to = Pe, this.flags = Ne
+    class ik {
+      constructor(kk, Rk, jk) {
+        this.from = kk, this.to = Rk, this.flags = jk
       }
       get anchor() {
         return 32 & this.flags ? this.to : this.from
@@ -849,27 +849,27 @@ export const modules = {
         return 8 & this.flags ? -1 : 16 & this.flags ? 1 : 0
       }
       get bidiLevel() {
-        let ee = 7 & this.flags;
-        return 7 == ee ? null : ee
+        let kk = 7 & this.flags;
+        return 7 == kk ? null : kk
       }
       get goalColumn() {
-        let ee = this.flags >> 6;
-        return 16777215 == ee ? void 0 : ee
+        let kk = this.flags >> 6;
+        return 16777215 == kk ? void 0 : kk
       }
-      map(ee) {
-        let Pe, Ne, Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return this.empty ? Pe = Ne = ee.mapPos(this.from, Me) : (Pe = ee.mapPos(this.from, 1), Ne = ee.mapPos(this.to, -1)), Pe == this.from && Ne == this.to ? this : new oe(Pe, Ne, this.flags)
+      map(kk) {
+        let Rk, jk, rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        return this.empty ? Rk = jk = kk.mapPos(this.from, rk) : (Rk = kk.mapPos(this.from, 1), jk = kk.mapPos(this.to, -1)), Rk == this.from && jk == this.to ? this : new ik(Rk, jk, this.flags)
       }
-      extend(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ee,
-          Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        if (ee <= this.anchor && Pe >= this.anchor) return ge.range(ee, Pe, void 0, void 0, Ne);
-        let Me = Math.abs(ee - this.anchor) > Math.abs(Pe - this.anchor) ? ee : Pe;
-        return ge.range(this.anchor, Me, void 0, void 0, Ne)
+      extend(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kk,
+          jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        if (kk <= this.anchor && Rk >= this.anchor) return Vk.range(kk, Rk, void 0, void 0, jk);
+        let rk = Math.abs(kk - this.anchor) > Math.abs(Rk - this.anchor) ? kk : Rk;
+        return Vk.range(this.anchor, rk, void 0, void 0, jk)
       }
-      eq(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.anchor == ee.anchor && this.head == ee.head && this.goalColumn == ee.goalColumn && (!Pe || !this.empty || this.assoc == ee.assoc)
+      eq(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.anchor == kk.anchor && this.head == kk.head && this.goalColumn == kk.goalColumn && (!Rk || !this.empty || this.assoc == kk.assoc)
       }
       toJSON() {
         return {
@@ -877,447 +877,447 @@ export const modules = {
           head: this.head
         }
       }
-      static fromJSON(ee) {
-        if (!ee || "number" != typeof ee.anchor || "number" != typeof ee.head) throw new RangeError("Invalid JSON representation for SelectionRange");
-        return ge.range(ee.anchor, ee.head)
+      static fromJSON(kk) {
+        if (!kk || "number" != typeof kk.anchor || "number" != typeof kk.head) throw new RangeError("Invalid JSON representation for SelectionRange");
+        return Vk.range(kk.anchor, kk.head)
       }
-      static create(ee, Pe, Ne) {
-        return new oe(ee, Pe, Ne)
+      static create(kk, Rk, jk) {
+        return new ik(kk, Rk, jk)
       }
     }
-    class ge {
-      constructor(ee, Pe) {
-        this.FR = ee, this.mainIndex = Pe
+    class Vk {
+      constructor(kk, Rk) {
+        this.AC = kk, this.mainIndex = Rk
       }
-      map(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return ee.empty ? this : ge.create(this.FR.map((Ne => Ne.map(ee, Pe))), this.mainIndex)
+      map(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        return kk.empty ? this : Vk.create(this.AC.map((jk => jk.map(kk, Rk))), this.mainIndex)
       }
-      eq(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        if (this.FR.length != ee.FR.length || this.mainIndex != ee.mainIndex) return !1;
-        for (let Ne = 0; Ne < this.FR.length; Ne++)
-          if (!this.FR[Ne].eq(ee.FR[Ne], Pe)) return !1;
+      eq(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        if (this.AC.length != kk.AC.length || this.mainIndex != kk.mainIndex) return !1;
+        for (let jk = 0; jk < this.AC.length; jk++)
+          if (!this.AC[jk].eq(kk.AC[jk], Rk)) return !1;
         return !0
       }
       get main() {
-        return this.FR[this.mainIndex]
+        return this.AC[this.mainIndex]
       }
       asSingle() {
-        return 1 == this.FR.length ? this : new ge([this.main], 0)
+        return 1 == this.AC.length ? this : new Vk([this.main], 0)
       }
-      addRange(ee) {
-        let Pe = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        return ge.create([ee].concat(this.FR), Pe ? 0 : this.mainIndex + 1)
+      addRange(kk) {
+        let Rk = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        return Vk.create([kk].concat(this.AC), Rk ? 0 : this.mainIndex + 1)
       }
-      replaceRange(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
-          Ne = this.FR.slice();
-        return Ne[Pe] = ee, ge.create(Ne, this.mainIndex)
+      replaceRange(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
+          jk = this.AC.slice();
+        return jk[Rk] = kk, Vk.create(jk, this.mainIndex)
       }
       toJSON() {
         return {
-          FR: this.FR.map((ee => ee.toJSON())),
+          AC: this.AC.map((kk => kk.toJSON())),
           main: this.mainIndex
         }
       }
-      static fromJSON(ee) {
-        if (!ee || !Array.isArray(ee.FR) || "number" != typeof ee.main || ee.main >= ee.FR.length) throw new RangeError("Invalid JSON representation for EditorSelection");
-        return new ge(ee.FR.map((ee => oe.fromJSON(ee))), ee.main)
+      static fromJSON(kk) {
+        if (!kk || !Array.isArray(kk.AC) || "number" != typeof kk.main || kk.main >= kk.AC.length) throw new RangeError("Invalid JSON representation for EditorSelection");
+        return new Vk(kk.AC.map((kk => ik.fromJSON(kk))), kk.main)
       }
-      static single(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ee;
-        return new ge([ge.range(ee, Pe)], 0)
+      static single(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kk;
+        return new Vk([Vk.range(kk, Rk)], 0)
       }
-      static create(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        if (0 == ee.length) throw new RangeError("A selection needs at least one range");
-        for (let Ne = 0, Me = 0; Me < ee.length; Me++) {
-          let qe = ee[Me];
-          if (qe.empty ? qe.from <= Ne : qe.from < Ne) return ge.normalized(ee.slice(), Pe);
-          Ne = qe.to
+      static create(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        if (0 == kk.length) throw new RangeError("A selection needs at least one range");
+        for (let jk = 0, rk = 0; rk < kk.length; rk++) {
+          let Yk = kk[rk];
+          if (Yk.empty ? Yk.from <= jk : Yk.from < jk) return Vk.normalized(kk.slice(), Rk);
+          jk = Yk.to
         }
-        return new ge(ee, Pe)
+        return new Vk(kk, Rk)
       }
-      static cursor(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          Ne = arguments.length > 2 ? arguments[2] : void 0,
-          Me = arguments.length > 3 ? arguments[3] : void 0;
-        return oe.create(ee, ee, (0 == Pe ? 0 : Pe < 0 ? 8 : 16) | (null == Ne ? 7 : Math.min(6, Ne)) | (null !== Me && void 0 !== Me ? Me : 16777215) << 6)
+      static cursor(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          jk = arguments.length > 2 ? arguments[2] : void 0,
+          rk = arguments.length > 3 ? arguments[3] : void 0;
+        return ik.create(kk, kk, (0 == Rk ? 0 : Rk < 0 ? 8 : 16) | (null == jk ? 7 : Math.min(6, jk)) | (null !== rk && void 0 !== rk ? rk : 16777215) << 6)
       }
-      static range(ee, Pe, Ne, Me, qe) {
-        let ye = (null !== Ne && void 0 !== Ne ? Ne : 16777215) << 6 | (null == Me ? 7 : Math.min(6, Me));
-        return qe || ee == Pe || (qe = Pe < ee ? 1 : -1), Pe < ee ? oe.create(Pe, ee, 48 | ye) : oe.create(ee, Pe, (qe ? qe < 0 ? 8 : 16 : 0) | ye)
+      static range(kk, Rk, jk, rk, Yk) {
+        let Qk = (null !== jk && void 0 !== jk ? jk : 16777215) << 6 | (null == rk ? 7 : Math.min(6, rk));
+        return Yk || kk == Rk || (Yk = Rk < kk ? 1 : -1), Rk < kk ? ik.create(Rk, kk, 48 | Qk) : ik.create(kk, Rk, (Yk ? Yk < 0 ? 8 : 16 : 0) | Qk)
       }
-      static normalized(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          Ne = ee[Pe];
-        ee.sort(((ee, Pe) => ee.from - Pe.from)), Pe = ee.indexOf(Ne);
-        for (let Me = 1; Me < ee.length; Me++) {
-          let Ne = ee[Me],
-            qe = ee[Me - 1];
-          if (Ne.empty ? Ne.from <= qe.to : Ne.from < qe.to) {
-            let ye = qe.from,
-              Ye = Math.max(Ne.to, qe.to);
-            Me <= Pe && Pe--, ee.splice(--Me, 2, Ne.anchor > Ne.head ? ge.range(Ye, ye) : ge.range(ye, Ye))
+      static normalized(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          jk = kk[Rk];
+        kk.sort(((kk, Rk) => kk.from - Rk.from)), Rk = kk.indexOf(jk);
+        for (let rk = 1; rk < kk.length; rk++) {
+          let jk = kk[rk],
+            Yk = kk[rk - 1];
+          if (jk.empty ? jk.from <= Yk.to : jk.from < Yk.to) {
+            let Qk = Yk.from,
+              wk = Math.max(jk.to, Yk.to);
+            rk <= Rk && Rk--, kk.splice(--rk, 2, jk.anchor > jk.head ? Vk.range(wk, Qk) : Vk.range(Qk, wk))
           }
         }
-        return new ge(ee, Pe)
+        return new Vk(kk, Rk)
       }
     }
 
-    function Ge(ee, Pe) {
-      for (let Ne of ee.FR)
-        if (Ne.to > Pe) throw new RangeError("Selection points outside of document")
+    function sk(kk, Rk) {
+      for (let jk of kk.AC)
+        if (jk.to > Rk) throw new RangeError("Selection points outside of document")
     }
-    let re = 0;
-    class Be {
-      constructor(ee, Pe, Ne, Me, qe) {
-        this.combine = ee, this.compareInput = Pe, this.compare = Ne, this.isStatic = Me, this.id = re++, this.default = ee([]), this.extensions = "function" == typeof qe ? qe(this) : qe
+    let uk = 0;
+    class Pk {
+      constructor(kk, Rk, jk, rk, Yk) {
+        this.combine = kk, this.compareInput = Rk, this.compare = jk, this.isStatic = rk, this.id = uk++, this.default = kk([]), this.extensions = "function" == typeof Yk ? Yk(this) : Yk
       }
       get reader() {
         return this
       }
       static define() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        return new Be(ee.combine || (ee => ee), ee.compareInput || ((ee, Pe) => ee === Pe), ee.compare || (ee.combine ? (ee, Pe) => ee === Pe : Ce), !!ee.static, ee.enables)
+        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        return new Pk(kk.combine || (kk => kk), kk.compareInput || ((kk, Rk) => kk === Rk), kk.compare || (kk.combine ? (kk, Rk) => kk === Rk : mk), !!kk.static, kk.enables)
       }
-      of(ee) {
-        return new fe([], this, 0, ee)
+      of(kk) {
+        return new hk([], this, 0, kk)
       }
-      compute(ee, Pe) {
+      compute(kk, Rk) {
         if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new fe(ee, this, 1, Pe)
+        return new hk(kk, this, 1, Rk)
       }
-      computeN(ee, Pe) {
+      computeN(kk, Rk) {
         if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new fe(ee, this, 2, Pe)
+        return new hk(kk, this, 2, Rk)
       }
-      from(ee, Pe) {
-        return Pe || (Pe = ee => ee), this.compute([ee], (Ne => Pe(Ne.field(ee))))
+      from(kk, Rk) {
+        return Rk || (Rk = kk => kk), this.compute([kk], (jk => Rk(jk.field(kk))))
       }
     }
 
-    function Ce(ee, Pe) {
-      return ee == Pe || ee.length == Pe.length && ee.every(((ee, Ne) => ee === Pe[Ne]))
+    function mk(kk, Rk) {
+      return kk == Rk || kk.length == Rk.length && kk.every(((kk, jk) => kk === Rk[jk]))
     }
-    class fe {
-      constructor(ee, Pe, Ne, Me) {
-        this.dependencies = ee, this.facet = Pe, this.type = Ne, this.value = Me, this.id = re++
+    class hk {
+      constructor(kk, Rk, jk, rk) {
+        this.dependencies = kk, this.facet = Rk, this.type = jk, this.value = rk, this.id = uk++
       }
-      dynamicSlot(ee) {
-        var Pe;
-        let Ne = this.value,
-          Me = this.facet.compareInput,
-          qe = this.id,
-          ye = ee[qe] >> 1,
-          Ye = 2 == this.type,
-          te = !1,
-          le = !1,
-          se = [];
-        for (let Qe of this.dependencies) "doc" == Qe ? te = !0 : "selection" == Qe ? le = !0 : 0 == (1 & (null !== (Pe = ee[Qe.id]) && void 0 !== Pe ? Pe : 1)) && se.push(ee[Qe.id]);
+      dynamicSlot(kk) {
+        var Rk;
+        let jk = this.value,
+          rk = this.facet.compareInput,
+          Yk = this.id,
+          Qk = kk[Yk] >> 1,
+          wk = 2 == this.type,
+          Tk = !1,
+          ck = !1,
+          yk = [];
+        for (let Uk of this.dependencies) "doc" == Uk ? Tk = !0 : "selection" == Uk ? ck = !0 : 0 == (1 & (null !== (Rk = kk[Uk.id]) && void 0 !== Rk ? Rk : 1)) && yk.push(kk[Uk.id]);
         return {
-          create: ee => (ee.values[ye] = Ne(ee), 1),
-          update(ee, Pe) {
-            if (te && Pe.docChanged || le && (Pe.docChanged || Pe.selection) || ie(ee, se)) {
-              let Pe = Ne(ee);
-              if (Ye ? !Ie(Pe, ee.values[ye], Me) : !Me(Pe, ee.values[ye])) return ee.values[ye] = Pe, 1
+          create: kk => (kk.values[Qk] = jk(kk), 1),
+          update(kk, Rk) {
+            if (Tk && Rk.docChanged || ck && (Rk.docChanged || Rk.selection) || ek(kk, yk)) {
+              let Rk = jk(kk);
+              if (wk ? !gk(Rk, kk.values[Qk], rk) : !rk(Rk, kk.values[Qk])) return kk.values[Qk] = Rk, 1
             }
             return 0
           },
-          reconfigure: (ee, Pe) => {
-            let te, le = Pe.config.address[qe];
-            if (null != le) {
-              let qe = QP(Pe, le);
-              if (this.dependencies.every((Ne => Ne instanceof Be ? Pe.facet(Ne) === ee.facet(Ne) : !(Ne instanceof ae) || Pe.field(Ne, !1) == ee.field(Ne, !1))) || (Ye ? Ie(te = Ne(ee), qe, Me) : Me(te = Ne(ee), qe))) return ee.values[ye] = qe, 0
-            } else te = Ne(ee);
-            return ee.values[ye] = te, 1
+          reconfigure: (kk, Rk) => {
+            let Tk, ck = Rk.config.address[Yk];
+            if (null != ck) {
+              let Yk = AR(Rk, ck);
+              if (this.dependencies.every((jk => jk instanceof Pk ? Rk.facet(jk) === kk.facet(jk) : !(jk instanceof Mk) || Rk.field(jk, !1) == kk.field(jk, !1))) || (wk ? gk(Tk = jk(kk), Yk, rk) : rk(Tk = jk(kk), Yk))) return kk.values[Qk] = Yk, 0
+            } else Tk = jk(kk);
+            return kk.values[Qk] = Tk, 1
           }
         }
       }
     }
 
-    function Ie(ee, Pe, Ne) {
-      if (ee.length != Pe.length) return !1;
-      for (let Me = 0; Me < ee.length; Me++)
-        if (!Ne(ee[Me], Pe[Me])) return !1;
+    function gk(kk, Rk, jk) {
+      if (kk.length != Rk.length) return !1;
+      for (let rk = 0; rk < kk.length; rk++)
+        if (!jk(kk[rk], Rk[rk])) return !1;
       return !0
     }
 
-    function ie(ee, Pe) {
-      let Ne = !1;
-      for (let Me of Pe) 1 & sP(ee, Me) && (Ne = !0);
-      return Ne
+    function ek(kk, Rk) {
+      let jk = !1;
+      for (let rk of Rk) 1 & UR(kk, rk) && (jk = !0);
+      return jk
     }
 
-    function Oe(ee, Pe, Ne) {
-      let Me = Ne.map((Pe => ee[Pe.id])),
-        qe = Ne.map((ee => ee.type)),
-        ye = Me.filter((ee => !(1 & ee))),
-        Ye = ee[Pe.id] >> 1;
+    function Wk(kk, Rk, jk) {
+      let rk = jk.map((Rk => kk[Rk.id])),
+        Yk = jk.map((kk => kk.type)),
+        Qk = rk.filter((kk => !(1 & kk))),
+        wk = kk[Rk.id] >> 1;
 
-      function te(ee) {
-        let Ne = [];
-        for (let Pe = 0; Pe < Me.length; Pe++) {
-          let ye = QP(ee, Me[Pe]);
-          if (2 == qe[Pe])
-            for (let ee of ye) Ne.push(ee);
-          else Ne.push(ye)
+      function Tk(kk) {
+        let jk = [];
+        for (let Rk = 0; Rk < rk.length; Rk++) {
+          let Qk = AR(kk, rk[Rk]);
+          if (2 == Yk[Rk])
+            for (let kk of Qk) jk.push(kk);
+          else jk.push(Qk)
         }
-        return Pe.combine(Ne)
+        return Rk.combine(jk)
       }
       return {
-        create(ee) {
-          for (let Pe of Me) sP(ee, Pe);
-          return ee.values[Ye] = te(ee), 1
+        create(kk) {
+          for (let Rk of rk) UR(kk, Rk);
+          return kk.values[wk] = Tk(kk), 1
         },
-        update(ee, Ne) {
-          if (!ie(ee, ye)) return 0;
-          let Me = te(ee);
-          return Pe.compare(Me, ee.values[Ye]) ? 0 : (ee.values[Ye] = Me, 1)
+        update(kk, jk) {
+          if (!ek(kk, Qk)) return 0;
+          let rk = Tk(kk);
+          return Rk.compare(rk, kk.values[wk]) ? 0 : (kk.values[wk] = rk, 1)
         },
-        reconfigure(ee, qe) {
-          let ye = ie(ee, Me),
-            le = qe.config.facets[Pe.id],
-            se = qe.facet(Pe);
-          if (le && !ye && Ce(Ne, le)) return ee.values[Ye] = se, 0;
-          let Qe = te(ee);
-          return Pe.compare(Qe, se) ? (ee.values[Ye] = se, 0) : (ee.values[Ye] = Qe, 1)
+        reconfigure(kk, Yk) {
+          let Qk = ek(kk, rk),
+            ck = Yk.config.facets[Rk.id],
+            yk = Yk.facet(Rk);
+          if (ck && !Qk && mk(jk, ck)) return kk.values[wk] = yk, 0;
+          let Uk = Tk(kk);
+          return Rk.compare(Uk, yk) ? (kk.values[wk] = yk, 0) : (kk.values[wk] = Uk, 1)
         }
       }
     }
-    const ce = Be.define({
+    const Ok = Pk.define({
       static: !0
     });
-    class ae {
-      constructor(ee, Pe, Ne, Me, qe) {
-        this.id = ee, this.createF = Pe, this.updateF = Ne, this.compareF = Me, this.spec = qe, this.provides = void 0
+    class Mk {
+      constructor(kk, Rk, jk, rk, Yk) {
+        this.id = kk, this.createF = Rk, this.updateF = jk, this.compareF = rk, this.spec = Yk, this.provides = void 0
       }
-      static define(ee) {
-        let Pe = new ae(re++, ee.create, ee.update, ee.compare || ((ee, Pe) => ee === Pe), ee);
-        return ee.provide && (Pe.provides = ee.provide(Pe)), Pe
+      static define(kk) {
+        let Rk = new Mk(uk++, kk.create, kk.update, kk.compare || ((kk, Rk) => kk === Rk), kk);
+        return kk.provide && (Rk.provides = kk.provide(Rk)), Rk
       }
-      create(ee) {
-        let Pe = ee.facet(ce).find((ee => ee.field == this));
-        return ((null === Pe || void 0 === Pe ? void 0 : Pe.create) || this.createF)(ee)
+      create(kk) {
+        let Rk = kk.facet(Ok).find((kk => kk.field == this));
+        return ((null === Rk || void 0 === Rk ? void 0 : Rk.create) || this.createF)(kk)
       }
-      slot(ee) {
-        let Pe = ee[this.id] >> 1;
+      slot(kk) {
+        let Rk = kk[this.id] >> 1;
         return {
-          create: ee => (ee.values[Pe] = this.create(ee), 1),
-          update: (ee, Ne) => {
-            let Me = ee.values[Pe],
-              qe = this.updateF(Me, Ne);
-            return this.compareF(Me, qe) ? 0 : (ee.values[Pe] = qe, 1)
+          create: kk => (kk.values[Rk] = this.create(kk), 1),
+          update: (kk, jk) => {
+            let rk = kk.values[Rk],
+              Yk = this.updateF(rk, jk);
+            return this.compareF(rk, Yk) ? 0 : (kk.values[Rk] = Yk, 1)
           },
-          reconfigure: (ee, Ne) => {
-            let Me, qe = ee.facet(ce),
-              ye = Ne.facet(ce);
-            return (Me = qe.find((ee => ee.field == this))) && Me != ye.find((ee => ee.field == this)) ? (ee.values[Pe] = Me.create(ee), 1) : null != Ne.config.address[this.id] ? (ee.values[Pe] = Ne.field(this), 0) : (ee.values[Pe] = this.create(ee), 1)
+          reconfigure: (kk, jk) => {
+            let rk, Yk = kk.facet(Ok),
+              Qk = jk.facet(Ok);
+            return (rk = Yk.find((kk => kk.field == this))) && rk != Qk.find((kk => kk.field == this)) ? (kk.values[Rk] = rk.create(kk), 1) : null != jk.config.address[this.id] ? (kk.values[Rk] = jk.field(this), 0) : (kk.values[Rk] = this.create(kk), 1)
           }
         }
       }
-      init(ee) {
-        return [this, ce.of({
+      init(kk) {
+        return [this, Ok.of({
           field: this,
-          create: ee
+          create: kk
         })]
       }
       get extension() {
         return this
       }
     }
-    const be = 4,
-      eP = 3,
-      PP = 2,
-      NP = 1;
+    const kR = 4,
+      RR = 3,
+      jR = 2,
+      rR = 1;
 
-    function MP(ee) {
-      return Pe => new yP(Pe, ee)
+    function YR(kk) {
+      return Rk => new wR(Rk, kk)
     }
-    const qP = {
-      highest: MP(0),
-      high: MP(NP),
-      default: MP(PP),
-      low: MP(eP),
-      lowest: MP(be)
+    const QR = {
+      highest: YR(0),
+      high: YR(rR),
+      default: YR(jR),
+      low: YR(RR),
+      lowest: YR(kR)
     };
-    class yP {
-      constructor(ee, Pe) {
-        this.inner = ee, this.prec = Pe
+    class wR {
+      constructor(kk, Rk) {
+        this.inner = kk, this.prec = Rk
       }
     }
-    class YP {
-      of(ee) {
-        return new tP(this, ee)
+    class TR {
+      of(kk) {
+        return new cR(this, kk)
       }
-      reconfigure(ee) {
-        return YP.reconfigure.of({
+      reconfigure(kk) {
+        return TR.reconfigure.of({
           compartment: this,
-          extension: ee
+          extension: kk
         })
       }
-      get(ee) {
-        return ee.config.compartments.get(this)
+      get(kk) {
+        return kk.config.compartments.get(this)
       }
     }
-    class tP {
-      constructor(ee, Pe) {
-        this.compartment = ee, this.inner = Pe
+    class cR {
+      constructor(kk, Rk) {
+        this.compartment = kk, this.inner = Rk
       }
     }
-    class lP {
-      constructor(ee, Pe, Ne, Me, qe, ye) {
-        for (this.base = ee, this.compartments = Pe, this.dynamicSlots = Ne, this.address = Me, this.staticValues = qe, this.facets = ye, this.statusTemplate = []; this.statusTemplate.length < Ne.length;) this.statusTemplate.push(0)
+    class yR {
+      constructor(kk, Rk, jk, rk, Yk, Qk) {
+        for (this.base = kk, this.compartments = Rk, this.dynamicSlots = jk, this.address = rk, this.staticValues = Yk, this.facets = Qk, this.statusTemplate = []; this.statusTemplate.length < jk.length;) this.statusTemplate.push(0)
       }
-      staticFacet(ee) {
-        let Pe = this.address[ee.id];
-        return null == Pe ? ee.default : this.staticValues[Pe >> 1]
+      staticFacet(kk) {
+        let Rk = this.address[kk.id];
+        return null == Rk ? kk.default : this.staticValues[Rk >> 1]
       }
-      static resolve(ee, Pe, Ne) {
-        let Me = [],
-          qe = Object.create(null),
-          ye = new Map;
-        for (let xe of function(ee, Pe, Ne) {
-            let Me = [
+      static resolve(kk, Rk, jk) {
+        let rk = [],
+          Yk = Object.create(null),
+          Qk = new Map;
+        for (let Ak of function(kk, Rk, jk) {
+            let rk = [
                 [],
                 [],
                 [],
                 [],
                 []
               ],
-              qe = new Map;
+              Yk = new Map;
 
-            function ye(ee, Ye) {
-              let te = qe.get(ee);
-              if (null != te) {
-                if (te <= Ye) return;
-                let Pe = Me[te].indexOf(ee);
-                Pe > -1 && Me[te].splice(Pe, 1), ee instanceof tP && Ne.delete(ee.compartment)
+            function Qk(kk, wk) {
+              let Tk = Yk.get(kk);
+              if (null != Tk) {
+                if (Tk <= wk) return;
+                let Rk = rk[Tk].indexOf(kk);
+                Rk > -1 && rk[Tk].splice(Rk, 1), kk instanceof cR && jk.delete(kk.compartment)
               }
-              if (qe.set(ee, Ye), Array.isArray(ee))
-                for (let Pe of ee) ye(Pe, Ye);
-              else if (ee instanceof tP) {
-                if (Ne.has(ee.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
-                let Me = Pe.get(ee.compartment) || ee.inner;
-                Ne.set(ee.compartment, Me), ye(Me, Ye)
-              } else if (ee instanceof yP) ye(ee.inner, ee.prec);
-              else if (ee instanceof ae) Me[Ye].push(ee), ee.provides && ye(ee.provides, Ye);
-              else if (ee instanceof fe) Me[Ye].push(ee), ee.facet.extensions && ye(ee.facet.extensions, PP);
+              if (Yk.set(kk, wk), Array.isArray(kk))
+                for (let Rk of kk) Qk(Rk, wk);
+              else if (kk instanceof cR) {
+                if (jk.has(kk.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
+                let rk = Rk.get(kk.compartment) || kk.inner;
+                jk.set(kk.compartment, rk), Qk(rk, wk)
+              } else if (kk instanceof wR) Qk(kk.inner, kk.prec);
+              else if (kk instanceof Mk) rk[wk].push(kk), kk.provides && Qk(kk.provides, wk);
+              else if (kk instanceof hk) rk[wk].push(kk), kk.facet.extensions && Qk(kk.facet.extensions, jR);
               else {
-                let Pe = ee.extension;
-                if (!Pe) throw new Error(`Unrecognized extension value in extension set (${ee}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
-                ye(Pe, Ye)
+                let Rk = kk.extension;
+                if (!Rk) throw new Error(`Unrecognized extension value in extension set (${kk}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
+                Qk(Rk, wk)
               }
             }
-            return ye(ee, PP), Me.reduce(((ee, Pe) => ee.concat(Pe)))
-          }(ee, Pe, ye)) xe instanceof ae ? Me.push(xe) : (qe[xe.facet.id] || (qe[xe.facet.id] = [])).push(xe);
-        let Ye = Object.create(null),
-          te = [],
-          le = [];
-        for (let xe of Me) Ye[xe.id] = le.length << 1, le.push((ee => xe.slot(ee)));
-        let se = null === Ne || void 0 === Ne ? void 0 : Ne.config.facets;
-        for (let xe in qe) {
-          let ee = qe[xe],
-            Pe = ee[0].facet,
-            Me = se && se[xe] || [];
-          if (ee.every((ee => 0 == ee.type)))
-            if (Ye[Pe.id] = te.length << 1 | 1, Ce(Me, ee)) te.push(Ne.facet(Pe));
+            return Qk(kk, jR), rk.reduce(((kk, Rk) => kk.concat(Rk)))
+          }(kk, Rk, Qk)) Ak instanceof Mk ? rk.push(Ak) : (Yk[Ak.facet.id] || (Yk[Ak.facet.id] = [])).push(Ak);
+        let wk = Object.create(null),
+          Tk = [],
+          ck = [];
+        for (let Ak of rk) wk[Ak.id] = ck.length << 1, ck.push((kk => Ak.slot(kk)));
+        let yk = null === jk || void 0 === jk ? void 0 : jk.config.facets;
+        for (let Ak in Yk) {
+          let kk = Yk[Ak],
+            Rk = kk[0].facet,
+            rk = yk && yk[Ak] || [];
+          if (kk.every((kk => 0 == kk.type)))
+            if (wk[Rk.id] = Tk.length << 1 | 1, mk(rk, kk)) Tk.push(jk.facet(Rk));
             else {
-              let Me = Pe.combine(ee.map((ee => ee.value)));
-              te.push(Ne && Pe.compare(Me, Ne.facet(Pe)) ? Ne.facet(Pe) : Me)
+              let rk = Rk.combine(kk.map((kk => kk.value)));
+              Tk.push(jk && Rk.compare(rk, jk.facet(Rk)) ? jk.facet(Rk) : rk)
             }
           else {
-            for (let Pe of ee) 0 == Pe.type ? (Ye[Pe.id] = te.length << 1 | 1, te.push(Pe.value)) : (Ye[Pe.id] = le.length << 1, le.push((ee => Pe.dynamicSlot(ee))));
-            Ye[Pe.id] = le.length << 1, le.push((Ne => Oe(Ne, Pe, ee)))
+            for (let Rk of kk) 0 == Rk.type ? (wk[Rk.id] = Tk.length << 1 | 1, Tk.push(Rk.value)) : (wk[Rk.id] = ck.length << 1, ck.push((kk => Rk.dynamicSlot(kk))));
+            wk[Rk.id] = ck.length << 1, ck.push((jk => Wk(jk, Rk, kk)))
           }
         }
-        let Qe = le.map((ee => ee(Ye)));
-        return new lP(ee, ye, Qe, Ye, te, qe)
+        let Uk = ck.map((kk => kk(wk)));
+        return new yR(kk, Qk, Uk, wk, Tk, Yk)
       }
     }
 
-    function sP(ee, Pe) {
-      if (1 & Pe) return 2;
-      let Ne = Pe >> 1,
-        Me = ee.status[Ne];
-      if (4 == Me) throw new Error("Cyclic dependency between fields and/or facets");
-      if (2 & Me) return Me;
-      ee.status[Ne] = 4;
-      let qe = ee.computeSlot(ee, ee.config.dynamicSlots[Ne]);
-      return ee.status[Ne] = 2 | qe
+    function UR(kk, Rk) {
+      if (1 & Rk) return 2;
+      let jk = Rk >> 1,
+        rk = kk.status[jk];
+      if (4 == rk) throw new Error("Cyclic dependency between fields and/or facets");
+      if (2 & rk) return rk;
+      kk.status[jk] = 4;
+      let Yk = kk.computeSlot(kk, kk.config.dynamicSlots[jk]);
+      return kk.status[jk] = 2 | Yk
     }
 
-    function QP(ee, Pe) {
-      return 1 & Pe ? ee.config.staticValues[Pe >> 1] : ee.values[Pe >> 1]
+    function AR(kk, Rk) {
+      return 1 & Rk ? kk.config.staticValues[Rk >> 1] : kk.values[Rk >> 1]
     }
-    const xP = Be.define(),
-      RP = Be.define({
-        combine: ee => ee.some((ee => ee)),
+    const CR = Pk.define(),
+      ER = Pk.define({
+        combine: kk => kk.some((kk => kk)),
         static: !0
       }),
-      LP = Be.define({
-        combine: ee => ee.length ? ee[0] : void 0,
+      GR = Pk.define({
+        combine: kk => kk.length ? kk[0] : void 0,
         static: !0
       }),
-      mP = Be.define(),
-      hP = Be.define(),
-      uP = Be.define(),
-      HP = Be.define({
-        combine: ee => !!ee.length && ee[0]
+      LR = Pk.define(),
+      DR = Pk.define(),
+      bR = Pk.define(),
+      BR = Pk.define({
+        combine: kk => !!kk.length && kk[0]
       });
-    class XP {
-      constructor(ee, Pe) {
-        this.type = ee, this.value = Pe
+    class IR {
+      constructor(kk, Rk) {
+        this.type = kk, this.value = Rk
       }
       static define() {
-        return new dP
+        return new dR
       }
     }
-    class dP {
-      of(ee) {
-        return new XP(this, ee)
+    class dR {
+      of(kk) {
+        return new IR(this, kk)
       }
     }
-    class VP {
-      constructor(ee) {
-        this.map = ee
+    class lR {
+      constructor(kk) {
+        this.map = kk
       }
-      of(ee) {
-        return new FP(this, ee)
+      of(kk) {
+        return new SR(this, kk)
       }
     }
-    class FP {
-      constructor(ee, Pe) {
-        this.type = ee, this.value = Pe
+    class SR {
+      constructor(kk, Rk) {
+        this.type = kk, this.value = Rk
       }
-      map(ee) {
-        let Pe = this.type.map(this.value, ee);
-        return void 0 === Pe ? void 0 : Pe == this.value ? this : new FP(this.type, Pe)
+      map(kk) {
+        let Rk = this.type.map(this.value, kk);
+        return void 0 === Rk ? void 0 : Rk == this.value ? this : new SR(this.type, Rk)
       }
-      is(ee) {
-        return this.type == ee
+      is(kk) {
+        return this.type == kk
       }
       static define() {
-        return new VP((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (ee => ee))
+        return new lR((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (kk => kk))
       }
-      static mapEffects(ee, Pe) {
-        if (!ee.length) return ee;
-        let Ne = [];
-        for (let Me of ee) {
-          let ee = Me.map(Pe);
-          ee && Ne.push(ee)
+      static mapEffects(kk, Rk) {
+        if (!kk.length) return kk;
+        let jk = [];
+        for (let rk of kk) {
+          let kk = rk.map(Rk);
+          kk && jk.push(kk)
         }
-        return Ne
+        return jk
       }
     }
-    FP.reconfigure = FP.define(), FP.appendConfig = FP.define();
-    class SP {
-      constructor(ee, Pe, Ne, Me, qe, ye) {
-        this.startState = ee, this.changes = Pe, this.selection = Ne, this.effects = Me, this.annotations = qe, this.scrollIntoView = ye, this._doc = null, this._state = null, Ne && Ge(Ne, Pe.newLength), qe.some((ee => ee.type == SP.time)) || (this.annotations = qe.concat(SP.time.of(Date.now())))
+    SR.reconfigure = SR.define(), SR.appendConfig = SR.define();
+    class qR {
+      constructor(kk, Rk, jk, rk, Yk, Qk) {
+        this.startState = kk, this.changes = Rk, this.selection = jk, this.effects = rk, this.annotations = Yk, this.scrollIntoView = Qk, this._doc = null, this._state = null, jk && sk(jk, Rk.newLength), Yk.some((kk => kk.type == qR.time)) || (this.annotations = Yk.concat(qR.time.of(Date.now())))
       }
-      static create(ee, Pe, Ne, Me, qe, ye) {
-        return new SP(ee, Pe, Ne, Me, qe, ye)
+      static create(kk, Rk, jk, rk, Yk, Qk) {
+        return new qR(kk, Rk, jk, rk, Yk, Qk)
       }
       get newDoc() {
         return this._doc || (this._doc = this.changes.apply(this.startState.doc))
@@ -1328,9 +1328,9 @@ export const modules = {
       get state() {
         return this._state || this.startState.applyTransaction(this), this._state
       }
-      annotation(ee) {
-        for (let Pe of this.annotations)
-          if (Pe.type == ee) return Pe.value
+      annotation(kk) {
+        for (let Rk of this.annotations)
+          if (Rk.type == kk) return Rk.value
       }
       get docChanged() {
         return !this.changes.empty
@@ -1338,584 +1338,584 @@ export const modules = {
       get reconfigured() {
         return this.startState.config != this.state.config
       }
-      isUserEvent(ee) {
-        let Pe = this.annotation(SP.userEvent);
-        return !(!Pe || !(Pe == ee || Pe.length > ee.length && Pe.slice(0, ee.length) == ee && "." == Pe[ee.length]))
+      isUserEvent(kk) {
+        let Rk = this.annotation(qR.userEvent);
+        return !(!Rk || !(Rk == kk || Rk.length > kk.length && Rk.slice(0, kk.length) == kk && "." == Rk[kk.length]))
       }
     }
 
-    function ZP(ee, Pe) {
-      let Ne = [];
-      for (let Me = 0, qe = 0;;) {
-        let ye, Ye;
-        if (Me < ee.length && (qe == Pe.length || Pe[qe] >= ee[Me])) ye = ee[Me++], Ye = ee[Me++];
+    function nR(kk, Rk) {
+      let jk = [];
+      for (let rk = 0, Yk = 0;;) {
+        let Qk, wk;
+        if (rk < kk.length && (Yk == Rk.length || Rk[Yk] >= kk[rk])) Qk = kk[rk++], wk = kk[rk++];
         else {
-          if (!(qe < Pe.length)) return Ne;
-          ye = Pe[qe++], Ye = Pe[qe++]
-        }!Ne.length || Ne[Ne.length - 1] < ye ? Ne.push(ye, Ye) : Ne[Ne.length - 1] < Ye && (Ne[Ne.length - 1] = Ye)
+          if (!(Yk < Rk.length)) return jk;
+          Qk = Rk[Yk++], wk = Rk[Yk++]
+        }!jk.length || jk[jk.length - 1] < Qk ? jk.push(Qk, wk) : jk[jk.length - 1] < wk && (jk[jk.length - 1] = wk)
       }
     }
 
-    function jP(ee, Pe, Ne) {
-      var Me;
-      let qe, ye, Ye;
-      return Ne ? (qe = Pe.changes, ye = pe.empty(Pe.changes.length), Ye = ee.changes.compose(Pe.changes)) : (qe = Pe.changes.map(ee.changes), ye = ee.changes.mapDesc(Pe.changes, !0), Ye = ee.changes.compose(qe)), {
-        changes: Ye,
-        selection: Pe.selection ? Pe.selection.map(ye) : null === (Me = ee.selection) || void 0 === Me ? void 0 : Me.map(qe),
-        effects: FP.mapEffects(ee.effects, qe).concat(FP.mapEffects(Pe.effects, ye)),
-        annotations: ee.annotations.length ? ee.annotations.concat(Pe.annotations) : Pe.annotations,
-        scrollIntoView: ee.scrollIntoView || Pe.scrollIntoView
+    function KR(kk, Rk, jk) {
+      var rk;
+      let Yk, Qk, wk;
+      return jk ? (Yk = Rk.changes, Qk = tk.empty(Rk.changes.length), wk = kk.changes.compose(Rk.changes)) : (Yk = Rk.changes.map(kk.changes), Qk = kk.changes.mapDesc(Rk.changes, !0), wk = kk.changes.compose(Yk)), {
+        changes: wk,
+        selection: Rk.selection ? Rk.selection.map(Qk) : null === (rk = kk.selection) || void 0 === rk ? void 0 : rk.map(Yk),
+        effects: SR.mapEffects(kk.effects, Yk).concat(SR.mapEffects(Rk.effects, Qk)),
+        annotations: kk.annotations.length ? kk.annotations.concat(Rk.annotations) : Rk.annotations,
+        scrollIntoView: kk.scrollIntoView || Rk.scrollIntoView
       }
     }
 
-    function KP(ee, Pe, Ne) {
-      let Me = Pe.selection,
-        qe = kP(Pe.annotations);
-      return Pe.userEvent && (qe = qe.concat(SP.userEvent.of(Pe.userEvent))), {
-        changes: Pe.changes instanceof pe ? Pe.changes : pe.of(Pe.changes || [], Ne, ee.facet(LP)),
-        selection: Me && (Me instanceof ge ? Me : ge.single(Me.anchor, Me.head)),
-        effects: kP(Pe.effects),
-        annotations: qe,
-        scrollIntoView: !!Pe.scrollIntoView
+    function aR(kk, Rk, jk) {
+      let rk = Rk.selection,
+        Yk = FR(Rk.annotations);
+      return Rk.userEvent && (Yk = Yk.concat(qR.userEvent.of(Rk.userEvent))), {
+        changes: Rk.changes instanceof tk ? Rk.changes : tk.of(Rk.changes || [], jk, kk.facet(GR)),
+        selection: rk && (rk instanceof Vk ? rk : Vk.single(rk.anchor, rk.head)),
+        effects: FR(Rk.effects),
+        annotations: Yk,
+        scrollIntoView: !!Rk.scrollIntoView
       }
     }
 
-    function zP(ee, Pe, Ne) {
-      let Me = KP(ee, Pe.length ? Pe[0] : {}, ee.doc.length);
-      Pe.length && !1 === Pe[0].filter && (Ne = !1);
-      for (let ye = 1; ye < Pe.length; ye++) {
-        !1 === Pe[ye].filter && (Ne = !1);
-        let qe = !!Pe[ye].sequential;
-        Me = jP(Me, KP(ee, Pe[ye], qe ? Me.changes.newLength : ee.doc.length), qe)
+    function pR(kk, Rk, jk) {
+      let rk = aR(kk, Rk.length ? Rk[0] : {}, kk.doc.length);
+      Rk.length && !1 === Rk[0].filter && (jk = !1);
+      for (let Qk = 1; Qk < Rk.length; Qk++) {
+        !1 === Rk[Qk].filter && (jk = !1);
+        let Yk = !!Rk[Qk].sequential;
+        rk = KR(rk, aR(kk, Rk[Qk], Yk ? rk.changes.newLength : kk.doc.length), Yk)
       }
-      let qe = SP.create(ee, Me.changes, Me.selection, Me.effects, Me.annotations, Me.scrollIntoView);
-      return function(ee) {
-        let Pe = ee.startState,
-          Ne = Pe.facet(uP),
-          Me = ee;
-        for (let qe = Ne.length - 1; qe >= 0; qe--) {
-          let ye = Ne[qe](ee);
-          ye && Object.keys(ye).length && (Me = jP(Me, KP(Pe, ye, ee.changes.newLength), !0))
+      let Yk = qR.create(kk, rk.changes, rk.selection, rk.effects, rk.annotations, rk.scrollIntoView);
+      return function(kk) {
+        let Rk = kk.startState,
+          jk = Rk.facet(bR),
+          rk = kk;
+        for (let Yk = jk.length - 1; Yk >= 0; Yk--) {
+          let Qk = jk[Yk](kk);
+          Qk && Object.keys(Qk).length && (rk = KR(rk, aR(Rk, Qk, kk.changes.newLength), !0))
         }
-        return Me == ee ? ee : SP.create(Pe, ee.changes, ee.selection, Me.effects, Me.annotations, Me.scrollIntoView)
-      }(Ne ? function(ee) {
-        let Pe = ee.startState,
-          Ne = !0;
-        for (let qe of Pe.facet(mP)) {
-          let Pe = qe(ee);
-          if (!1 === Pe) {
-            Ne = !1;
+        return rk == kk ? kk : qR.create(Rk, kk.changes, kk.selection, rk.effects, rk.annotations, rk.scrollIntoView)
+      }(jk ? function(kk) {
+        let Rk = kk.startState,
+          jk = !0;
+        for (let Yk of Rk.facet(LR)) {
+          let Rk = Yk(kk);
+          if (!1 === Rk) {
+            jk = !1;
             break
           }
-          Array.isArray(Pe) && (Ne = !0 === Ne ? Pe : ZP(Ne, Pe))
+          Array.isArray(Rk) && (jk = !0 === jk ? Rk : nR(jk, Rk))
         }
-        if (!0 !== Ne) {
-          let Me, qe;
-          if (!1 === Ne) qe = ee.changes.invertedDesc, Me = pe.empty(Pe.doc.length);
+        if (!0 !== jk) {
+          let rk, Yk;
+          if (!1 === jk) Yk = kk.changes.invertedDesc, rk = tk.empty(Rk.doc.length);
           else {
-            let Pe = ee.changes.filter(Ne);
-            Me = Pe.changes, qe = Pe.filtered.mapDesc(Pe.changes).invertedDesc
+            let Rk = kk.changes.filter(jk);
+            rk = Rk.changes, Yk = Rk.filtered.mapDesc(Rk.changes).invertedDesc
           }
-          ee = SP.create(Pe, Me, ee.selection && ee.selection.map(qe), FP.mapEffects(ee.effects, qe), ee.annotations, ee.scrollIntoView)
+          kk = qR.create(Rk, rk, kk.selection && kk.selection.map(Yk), SR.mapEffects(kk.effects, Yk), kk.annotations, kk.scrollIntoView)
         }
-        let Me = Pe.facet(hP);
-        for (let qe = Me.length - 1; qe >= 0; qe--) {
-          let Ne = Me[qe](ee);
-          ee = Ne instanceof SP ? Ne : Array.isArray(Ne) && 1 == Ne.length && Ne[0] instanceof SP ? Ne[0] : zP(Pe, kP(Ne), !1)
+        let rk = Rk.facet(DR);
+        for (let Yk = rk.length - 1; Yk >= 0; Yk--) {
+          let jk = rk[Yk](kk);
+          kk = jk instanceof qR ? jk : Array.isArray(jk) && 1 == jk.length && jk[0] instanceof qR ? jk[0] : pR(Rk, FR(jk), !1)
         }
-        return ee
-      }(qe) : qe)
+        return kk
+      }(Yk) : Yk)
     }
-    SP.time = XP.define(), SP.userEvent = XP.define(), SP.addToHistory = XP.define(), SP.remote = XP.define();
-    const WP = [];
+    qR.time = IR.define(), qR.userEvent = IR.define(), qR.addToHistory = IR.define(), qR.remote = IR.define();
+    const zR = [];
 
-    function kP(ee) {
-      return null == ee ? WP : Array.isArray(ee) ? ee : [ee]
+    function FR(kk) {
+      return null == kk ? zR : Array.isArray(kk) ? kk : [kk]
     }
-    var DP = function(ee) {
-      return ee[ee.Word = 0] = "Word", ee[ee.Space = 1] = "Space", ee[ee.Other = 2] = "Other", ee
-    }(DP || (DP = {}));
-    const JP = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
-    let vP;
+    var HR = function(kk) {
+      return kk[kk.Word = 0] = "Word", kk[kk.Space = 1] = "Space", kk[kk.Other = 2] = "Other", kk
+    }(HR || (HR = {}));
+    const ZR = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
+    let oR;
     try {
-      vP = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
-    } catch (NN) {}
+      oR = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
+    } catch (rj) {}
 
-    function pP(ee) {
-      return Pe => {
-        if (!/\S/.test(Pe)) return DP.Space;
-        if (function(ee) {
-            if (vP) return vP.test(ee);
-            for (let Pe = 0; Pe < ee.length; Pe++) {
-              let Ne = ee[Pe];
-              if (/\w/.test(Ne) || Ne > "\x80" && (Ne.toUpperCase() != Ne.toLowerCase() || JP.test(Ne))) return !0
+    function tR(kk) {
+      return Rk => {
+        if (!/\S/.test(Rk)) return HR.Space;
+        if (function(kk) {
+            if (oR) return oR.test(kk);
+            for (let Rk = 0; Rk < kk.length; Rk++) {
+              let jk = kk[Rk];
+              if (/\w/.test(jk) || jk > "\x80" && (jk.toUpperCase() != jk.toLowerCase() || ZR.test(jk))) return !0
             }
             return !1
-          }(Pe)) return DP.Word;
-        for (let Ne = 0; Ne < ee.length; Ne++)
-          if (Pe.indexOf(ee[Ne]) > -1) return DP.Word;
-        return DP.Other
+          }(Rk)) return HR.Word;
+        for (let jk = 0; jk < kk.length; jk++)
+          if (Rk.indexOf(kk[jk]) > -1) return HR.Word;
+        return HR.Other
       }
     }
-    class AP {
-      constructor(ee, Pe, Ne, Me, qe, ye) {
-        this.config = ee, this.doc = Pe, this.selection = Ne, this.values = Me, this.status = ee.statusTemplate.slice(), this.computeSlot = qe, ye && (ye._state = this);
-        for (let Ye = 0; Ye < this.config.dynamicSlots.length; Ye++) sP(this, Ye << 1);
+    class XR {
+      constructor(kk, Rk, jk, rk, Yk, Qk) {
+        this.config = kk, this.doc = Rk, this.selection = jk, this.values = rk, this.status = kk.statusTemplate.slice(), this.computeSlot = Yk, Qk && (Qk._state = this);
+        for (let wk = 0; wk < this.config.dynamicSlots.length; wk++) UR(this, wk << 1);
         this.computeSlot = null
       }
-      field(ee) {
-        let Pe = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          Ne = this.config.address[ee.id];
-        if (null != Ne) return sP(this, Ne), QP(this, Ne);
-        if (Pe) throw new RangeError("Field is not present in this state")
+      field(kk) {
+        let Rk = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          jk = this.config.address[kk.id];
+        if (null != jk) return UR(this, jk), AR(this, jk);
+        if (Rk) throw new RangeError("Field is not present in this state")
       }
       update() {
-        for (var ee = arguments.length, Pe = new Array(ee), Ne = 0; Ne < ee; Ne++) Pe[Ne] = arguments[Ne];
-        return zP(this, Pe, !0)
+        for (var kk = arguments.length, Rk = new Array(kk), jk = 0; jk < kk; jk++) Rk[jk] = arguments[jk];
+        return pR(this, Rk, !0)
       }
-      applyTransaction(ee) {
-        let Pe, Ne = this.config,
+      applyTransaction(kk) {
+        let Rk, jk = this.config,
           {
-            base: Me,
-            compartments: qe
-          } = Ne;
-        for (let Ye of ee.effects) Ye.is(YP.reconfigure) ? (Ne && (qe = new Map, Ne.compartments.forEach(((ee, Pe) => qe.set(Pe, ee))), Ne = null), qe.set(Ye.value.compartment, Ye.value.extension)) : Ye.is(FP.reconfigure) ? (Ne = null, Me = Ye.value) : Ye.is(FP.appendConfig) && (Ne = null, Me = kP(Me).concat(Ye.value));
-        if (Ne) Pe = ee.startState.values.slice();
+            base: rk,
+            compartments: Yk
+          } = jk;
+        for (let wk of kk.effects) wk.is(TR.reconfigure) ? (jk && (Yk = new Map, jk.compartments.forEach(((kk, Rk) => Yk.set(Rk, kk))), jk = null), Yk.set(wk.value.compartment, wk.value.extension)) : wk.is(SR.reconfigure) ? (jk = null, rk = wk.value) : wk.is(SR.appendConfig) && (jk = null, rk = FR(rk).concat(wk.value));
+        if (jk) Rk = kk.startState.values.slice();
         else {
-          Ne = lP.resolve(Me, qe, this), Pe = new AP(Ne, this.doc, this.selection, Ne.dynamicSlots.map((() => null)), ((ee, Pe) => Pe.reconfigure(ee, this)), null).values
+          jk = yR.resolve(rk, Yk, this), Rk = new XR(jk, this.doc, this.selection, jk.dynamicSlots.map((() => null)), ((kk, Rk) => Rk.reconfigure(kk, this)), null).values
         }
-        let ye = ee.startState.facet(RP) ? ee.newSelection : ee.newSelection.asSingle();
-        new AP(Ne, ee.newDoc, ye, Pe, ((Pe, Ne) => Ne.update(Pe, ee)), ee)
+        let Qk = kk.startState.facet(ER) ? kk.newSelection : kk.newSelection.asSingle();
+        new XR(jk, kk.newDoc, Qk, Rk, ((Rk, jk) => jk.update(Rk, kk)), kk)
       }
-      replaceSelection(ee) {
-        return "string" == typeof ee && (ee = this.toText(ee)), this.changeByRange((Pe => ({
+      replaceSelection(kk) {
+        return "string" == typeof kk && (kk = this.toText(kk)), this.changeByRange((Rk => ({
           changes: {
-            from: Pe.from,
-            to: Pe.to,
-            insert: ee
+            from: Rk.from,
+            to: Rk.to,
+            insert: kk
           },
-          range: ge.cursor(Pe.from + ee.length)
+          range: Vk.cursor(Rk.from + kk.length)
         })))
       }
-      changeByRange(ee) {
-        let Pe = this.selection,
-          Ne = ee(Pe.FR[0]),
-          Me = this.changes(Ne.changes),
-          qe = [Ne.range],
-          ye = kP(Ne.effects);
-        for (let Ye = 1; Ye < Pe.FR.length; Ye++) {
-          let Ne = ee(Pe.FR[Ye]),
-            te = this.changes(Ne.changes),
-            le = te.map(Me);
-          for (let ee = 0; ee < Ye; ee++) qe[ee] = qe[ee].map(le);
-          let se = Me.mapDesc(te, !0);
-          qe.push(Ne.range.map(se)), Me = Me.compose(le), ye = FP.mapEffects(ye, le).concat(FP.mapEffects(kP(Ne.effects), se))
+      changeByRange(kk) {
+        let Rk = this.selection,
+          jk = kk(Rk.AC[0]),
+          rk = this.changes(jk.changes),
+          Yk = [jk.range],
+          Qk = FR(jk.effects);
+        for (let wk = 1; wk < Rk.AC.length; wk++) {
+          let jk = kk(Rk.AC[wk]),
+            Tk = this.changes(jk.changes),
+            ck = Tk.map(rk);
+          for (let kk = 0; kk < wk; kk++) Yk[kk] = Yk[kk].map(ck);
+          let yk = rk.mapDesc(Tk, !0);
+          Yk.push(jk.range.map(yk)), rk = rk.compose(ck), Qk = SR.mapEffects(Qk, ck).concat(SR.mapEffects(FR(jk.effects), yk))
         }
         return {
-          changes: Me,
-          selection: ge.create(qe, Pe.mainIndex),
-          effects: ye
+          changes: rk,
+          selection: Vk.create(Yk, Rk.mainIndex),
+          effects: Qk
         }
       }
       changes() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-        return ee instanceof pe ? ee : pe.of(ee, this.doc.length, this.facet(AP.lineSeparator))
+        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+        return kk instanceof tk ? kk : tk.of(kk, this.doc.length, this.facet(XR.lineSeparator))
       }
-      toText(ee) {
-        return he.of(ee.split(this.facet(AP.lineSeparator) || De))
+      toText(kk) {
+        return Lk.of(kk.split(this.facet(XR.lineSeparator) || Fk))
       }
       sliceDoc() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
-        return this.doc.sliceString(ee, Pe, this.lineBreak)
+        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
+        return this.doc.sliceString(kk, Rk, this.lineBreak)
       }
-      facet(ee) {
-        let Pe = this.config.address[ee.id];
-        return null == Pe ? ee.default : (sP(this, Pe), QP(this, Pe))
+      facet(kk) {
+        let Rk = this.config.address[kk.id];
+        return null == Rk ? kk.default : (UR(this, Rk), AR(this, Rk))
       }
-      toJSON(ee) {
-        let Pe = {
+      toJSON(kk) {
+        let Rk = {
           doc: this.sliceDoc(),
           selection: this.selection.toJSON()
         };
-        if (ee)
-          for (let Ne in ee) {
-            let Me = ee[Ne];
-            Me instanceof ae && null != this.config.address[Me.id] && (Pe[Ne] = Me.spec.toJSON(this.field(ee[Ne]), this))
+        if (kk)
+          for (let jk in kk) {
+            let rk = kk[jk];
+            rk instanceof Mk && null != this.config.address[rk.id] && (Rk[jk] = rk.spec.toJSON(this.field(kk[jk]), this))
           }
-        return Pe
+        return Rk
       }
-      static fromJSON(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          Ne = arguments.length > 2 ? arguments[2] : void 0;
-        if (!ee || "string" != typeof ee.doc) throw new RangeError("Invalid JSON representation for EditorState");
-        let Me = [];
-        if (Ne)
-          for (let qe in Ne)
-            if (Object.prototype.hasOwnProperty.call(ee, qe)) {
-              let Pe = Ne[qe],
-                ye = ee[qe];
-              Me.push(Pe.init((ee => Pe.spec.fromJSON(ye, ee))))
-            } return AP.create({
-          doc: ee.doc,
-          selection: ge.fromJSON(ee.selection),
-          extensions: Pe.extensions ? Me.concat([Pe.extensions]) : Me
+      static fromJSON(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          jk = arguments.length > 2 ? arguments[2] : void 0;
+        if (!kk || "string" != typeof kk.doc) throw new RangeError("Invalid JSON representation for EditorState");
+        let rk = [];
+        if (jk)
+          for (let Yk in jk)
+            if (Object.prototype.hasOwnProperty.call(kk, Yk)) {
+              let Rk = jk[Yk],
+                Qk = kk[Yk];
+              rk.push(Rk.init((kk => Rk.spec.fromJSON(Qk, kk))))
+            } return XR.create({
+          doc: kk.doc,
+          selection: Vk.fromJSON(kk.selection),
+          extensions: Rk.extensions ? rk.concat([Rk.extensions]) : rk
         })
       }
       static create() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-          Pe = lP.resolve(ee.extensions || [], new Map),
-          Ne = ee.doc instanceof he ? ee.doc : he.of((ee.doc || "").split(Pe.staticFacet(AP.lineSeparator) || De)),
-          Me = ee.selection ? ee.selection instanceof ge ? ee.selection : ge.single(ee.selection.anchor, ee.selection.head) : ge.single(0);
-        return Ge(Me, Ne.length), Pe.staticFacet(RP) || (Me = Me.asSingle()), new AP(Pe, Ne, Me, Pe.dynamicSlots.map((() => null)), ((ee, Pe) => Pe.create(ee)), null)
+        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+          Rk = yR.resolve(kk.extensions || [], new Map),
+          jk = kk.doc instanceof Lk ? kk.doc : Lk.of((kk.doc || "").split(Rk.staticFacet(XR.lineSeparator) || Fk)),
+          rk = kk.selection ? kk.selection instanceof Vk ? kk.selection : Vk.single(kk.selection.anchor, kk.selection.head) : Vk.single(0);
+        return sk(rk, jk.length), Rk.staticFacet(ER) || (rk = rk.asSingle()), new XR(Rk, jk, rk, Rk.dynamicSlots.map((() => null)), ((kk, Rk) => Rk.create(kk)), null)
       }
       get tabSize() {
-        return this.facet(AP.tabSize)
+        return this.facet(XR.tabSize)
       }
       get lineBreak() {
-        return this.facet(AP.lineSeparator) || "\n"
+        return this.facet(XR.lineSeparator) || "\n"
       }
       get readOnly() {
-        return this.facet(HP)
+        return this.facet(BR)
       }
-      phrase(ee) {
-        for (var Pe = arguments.length, Ne = new Array(Pe > 1 ? Pe - 1 : 0), Me = 1; Me < Pe; Me++) Ne[Me - 1] = arguments[Me];
-        for (let qe of this.facet(AP.phrases))
-          if (Object.prototype.hasOwnProperty.call(qe, ee)) {
-            ee = qe[ee];
+      phrase(kk) {
+        for (var Rk = arguments.length, jk = new Array(Rk > 1 ? Rk - 1 : 0), rk = 1; rk < Rk; rk++) jk[rk - 1] = arguments[rk];
+        for (let Yk of this.facet(XR.phrases))
+          if (Object.prototype.hasOwnProperty.call(Yk, kk)) {
+            kk = Yk[kk];
             break
-          } return Ne.length && (ee = ee.replace(/\$(\$|\d*)/g, ((ee, Pe) => {
-          if ("$" == Pe) return "$";
-          let Me = +(Pe || 1);
-          return !Me || Me > Ne.length ? ee : Ne[Me - 1]
-        }))), ee
+          } return jk.length && (kk = kk.replace(/\$(\$|\d*)/g, ((kk, Rk) => {
+          if ("$" == Rk) return "$";
+          let rk = +(Rk || 1);
+          return !rk || rk > jk.length ? kk : jk[rk - 1]
+        }))), kk
       }
-      languageDataAt(ee, Pe) {
-        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          Me = [];
-        for (let qe of this.facet(xP))
-          for (let ye of qe(this, Pe, Ne)) Object.prototype.hasOwnProperty.call(ye, ee) && Me.push(ye[ee]);
-        return Me
+      languageDataAt(kk, Rk) {
+        let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          rk = [];
+        for (let Yk of this.facet(CR))
+          for (let Qk of Yk(this, Rk, jk)) Object.prototype.hasOwnProperty.call(Qk, kk) && rk.push(Qk[kk]);
+        return rk
       }
-      charCategorizer(ee) {
-        let Pe = this.languageDataAt("wordChars", ee);
-        return pP(Pe.length ? Pe[0] : "")
+      charCategorizer(kk) {
+        let Rk = this.languageDataAt("wordChars", kk);
+        return tR(Rk.length ? Rk[0] : "")
       }
-      wordAt(ee) {
+      wordAt(kk) {
         let {
-          text: Pe,
-          from: Ne,
-          length: Me
-        } = this.doc.lineAt(ee), qe = this.charCategorizer(ee), ye = ee - Ne, Ye = ee - Ne;
-        for (; ye > 0;) {
-          let ee = Ke(Pe, ye, !1);
-          if (qe(Pe.slice(ee, ye)) != DP.Word) break;
-          ye = ee
+          text: Rk,
+          from: jk,
+          length: rk
+        } = this.doc.lineAt(kk), Yk = this.charCategorizer(kk), Qk = kk - jk, wk = kk - jk;
+        for (; Qk > 0;) {
+          let kk = Kk(Rk, Qk, !1);
+          if (Yk(Rk.slice(kk, Qk)) != HR.Word) break;
+          Qk = kk
         }
-        for (; Ye < Me;) {
-          let ee = Ke(Pe, Ye);
-          if (qe(Pe.slice(Ye, ee)) != DP.Word) break;
-          Ye = ee
+        for (; wk < rk;) {
+          let kk = Kk(Rk, wk);
+          if (Yk(Rk.slice(wk, kk)) != HR.Word) break;
+          wk = kk
         }
-        return ye == Ye ? null : ge.range(ye + Ne, Ye + Ne)
+        return Qk == wk ? null : Vk.range(Qk + jk, wk + jk)
       }
     }
 
-    function nP(ee, Pe) {
-      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        Me = {};
-      for (let qe of ee)
-        for (let ee of Object.keys(qe)) {
-          let Pe = qe[ee],
-            ye = Me[ee];
-          if (void 0 === ye) Me[ee] = Pe;
-          else if (ye === Pe || void 0 === Pe);
+    function xR(kk, Rk) {
+      let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        rk = {};
+      for (let Yk of kk)
+        for (let kk of Object.keys(Yk)) {
+          let Rk = Yk[kk],
+            Qk = rk[kk];
+          if (void 0 === Qk) rk[kk] = Rk;
+          else if (Qk === Rk || void 0 === Rk);
           else {
-            if (!Object.hasOwnProperty.call(Ne, ee)) throw new Error("Config merge conflict for field " + ee);
-            Me[ee] = Ne[ee](ye, Pe)
+            if (!Object.hasOwnProperty.call(jk, kk)) throw new Error("Config merge conflict for field " + kk);
+            rk[kk] = jk[kk](Qk, Rk)
           }
         }
-      for (let qe in Pe) void 0 === Me[qe] && (Me[qe] = Pe[qe]);
-      return Me
+      for (let Yk in Rk) void 0 === rk[Yk] && (rk[Yk] = Rk[Yk]);
+      return rk
     }
-    AP.allowMultipleSelections = RP, AP.tabSize = Be.define({
-      combine: ee => ee.length ? ee[0] : 4
-    }), AP.lineSeparator = LP, AP.readOnly = HP, AP.phrases = Be.define({
-      compare(ee, Pe) {
-        let Ne = Object.keys(ee),
-          Me = Object.keys(Pe);
-        return Ne.length == Me.length && Ne.every((Ne => ee[Ne] == Pe[Ne]))
+    XR.allowMultipleSelections = ER, XR.tabSize = Pk.define({
+      combine: kk => kk.length ? kk[0] : 4
+    }), XR.lineSeparator = GR, XR.readOnly = BR, XR.phrases = Pk.define({
+      compare(kk, Rk) {
+        let jk = Object.keys(kk),
+          rk = Object.keys(Rk);
+        return jk.length == rk.length && jk.every((jk => kk[jk] == Rk[jk]))
       }
-    }), AP.languageData = xP, AP.changeFilter = mP, AP.transactionFilter = hP, AP.transactionExtender = uP, YP.reconfigure = FP.define();
-    class UP {
-      eq(ee) {
-        return this == ee
+    }), XR.languageData = CR, XR.changeFilter = LR, XR.transactionFilter = DR, XR.transactionExtender = bR, TR.reconfigure = SR.define();
+    class JR {
+      eq(kk) {
+        return this == kk
       }
-      range(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ee;
-        return EP.create(ee, Pe, this)
-      }
-    }
-
-    function wP(ee, Pe) {
-      return ee == Pe || ee.constructor == Pe.constructor && ee.eq(Pe)
-    }
-    UP.prototype.startSide = UP.prototype.endSide = 0, UP.prototype.point = !1, UP.prototype.mapMode = Je.TrackDel;
-    class EP {
-      constructor(ee, Pe, Ne) {
-        this.from = ee, this.to = Pe, this.value = Ne
-      }
-      static create(ee, Pe, Ne) {
-        return new EP(ee, Pe, Ne)
+      range(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kk;
+        return vR.create(kk, Rk, this)
       }
     }
 
-    function TP(ee, Pe) {
-      return ee.from - Pe.from || ee.value.startSide - Pe.value.startSide
+    function NR(kk, Rk) {
+      return kk == Rk || kk.constructor == Rk.constructor && kk.eq(Rk)
     }
-    class oP {
-      constructor(ee, Pe, Ne, Me) {
-        this.from = ee, this.to = Pe, this.value = Ne, this.ENe = Me
+    JR.prototype.startSide = JR.prototype.endSide = 0, JR.prototype.point = !1, JR.prototype.mapMode = Hk.TrackDel;
+    class vR {
+      constructor(kk, Rk, jk) {
+        this.from = kk, this.to = Rk, this.value = jk
+      }
+      static create(kk, Rk, jk) {
+        return new vR(kk, Rk, jk)
+      }
+    }
+
+    function fR(kk, Rk) {
+      return kk.from - Rk.from || kk.value.startSide - Rk.value.startSide
+    }
+    class iR {
+      constructor(kk, Rk, jk, rk) {
+        this.from = kk, this.to = Rk, this.value = jk, this.Mjk = rk
       }
       get length() {
         return this.to[this.to.length - 1]
       }
-      findIndex(ee, Pe, Ne) {
-        let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          qe = Ne ? this.to : this.from;
-        for (let ye = Me, Ye = qe.length;;) {
-          if (ye == Ye) return ye;
-          let Me = ye + Ye >> 1,
-            te = qe[Me] - ee || (Ne ? this.value[Me].endSide : this.value[Me].startSide) - Pe;
-          if (Me == ye) return te >= 0 ? ye : Ye;
-          te >= 0 ? Ye = Me : ye = Me + 1
+      findIndex(kk, Rk, jk) {
+        let rk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          Yk = jk ? this.to : this.from;
+        for (let Qk = rk, wk = Yk.length;;) {
+          if (Qk == wk) return Qk;
+          let rk = Qk + wk >> 1,
+            Tk = Yk[rk] - kk || (jk ? this.value[rk].endSide : this.value[rk].startSide) - Rk;
+          if (rk == Qk) return Tk >= 0 ? Qk : wk;
+          Tk >= 0 ? wk = rk : Qk = rk + 1
         }
       }
-      between(ee, Pe, Ne, Me) {
-        for (let qe = this.findIndex(Pe, -1e9, !0), ye = this.findIndex(Ne, 1e9, !1, qe); qe < ye; qe++)
-          if (!1 === Me(this.from[qe] + ee, this.to[qe] + ee, this.value[qe])) return !1
+      between(kk, Rk, jk, rk) {
+        for (let Yk = this.findIndex(Rk, -1e9, !0), Qk = this.findIndex(jk, 1e9, !1, Yk); Yk < Qk; Yk++)
+          if (!1 === rk(this.from[Yk] + kk, this.to[Yk] + kk, this.value[Yk])) return !1
       }
-      map(ee, Pe) {
-        let Ne = [],
-          Me = [],
-          qe = [],
-          ye = -1,
-          Ye = -1;
-        for (let te = 0; te < this.value.length; te++) {
-          let le, se, Qe = this.value[te],
-            xe = this.from[te] + ee,
-            Re = this.to[te] + ee;
-          if (xe == Re) {
-            let ee = Pe.mapPos(xe, Qe.startSide, Qe.mapMode);
-            if (null == ee) continue;
-            if (le = se = ee, Qe.startSide != Qe.endSide && (se = Pe.mapPos(xe, Qe.endSide), se < le)) continue
-          } else if (le = Pe.mapPos(xe, Qe.startSide), se = Pe.mapPos(Re, Qe.endSide), le > se || le == se && Qe.startSide > 0 && Qe.endSide <= 0) continue;
-          (se - le || Qe.endSide - Qe.startSide) < 0 || (ye < 0 && (ye = le), Qe.point && (Ye = Math.max(Ye, se - le)), Ne.push(Qe), Me.push(le - ye), qe.push(se - ye))
+      map(kk, Rk) {
+        let jk = [],
+          rk = [],
+          Yk = [],
+          Qk = -1,
+          wk = -1;
+        for (let Tk = 0; Tk < this.value.length; Tk++) {
+          let ck, yk, Uk = this.value[Tk],
+            Ak = this.from[Tk] + kk,
+            Ck = this.to[Tk] + kk;
+          if (Ak == Ck) {
+            let kk = Rk.mapPos(Ak, Uk.startSide, Uk.mapMode);
+            if (null == kk) continue;
+            if (ck = yk = kk, Uk.startSide != Uk.endSide && (yk = Rk.mapPos(Ak, Uk.endSide), yk < ck)) continue
+          } else if (ck = Rk.mapPos(Ak, Uk.startSide), yk = Rk.mapPos(Ck, Uk.endSide), ck > yk || ck == yk && Uk.startSide > 0 && Uk.endSide <= 0) continue;
+          (yk - ck || Uk.endSide - Uk.startSide) < 0 || (Qk < 0 && (Qk = ck), Uk.point && (wk = Math.max(wk, yk - ck)), jk.push(Uk), rk.push(ck - Qk), Yk.push(yk - Qk))
         }
         return {
-          mapped: Ne.length ? new oP(Me, qe, Ne, Ye) : null,
-          pos: ye
+          mapped: jk.length ? new iR(rk, Yk, jk, wk) : null,
+          pos: Qk
         }
       }
     }
-    class gP {
-      constructor(ee, Pe, Ne, Me) {
-        this.chunkPos = ee, this.chunk = Pe, this.nextLayer = Ne, this.ENe = Me
+    class VR {
+      constructor(kk, Rk, jk, rk) {
+        this.chunkPos = kk, this.chunk = Rk, this.nextLayer = jk, this.Mjk = rk
       }
-      static create(ee, Pe, Ne, Me) {
-        return new gP(ee, Pe, Ne, Me)
+      static create(kk, Rk, jk, rk) {
+        return new VR(kk, Rk, jk, rk)
       }
       get length() {
-        let ee = this.chunk.length - 1;
-        return ee < 0 ? 0 : Math.max(this.chunkEnd(ee), this.nextLayer.length)
+        let kk = this.chunk.length - 1;
+        return kk < 0 ? 0 : Math.max(this.chunkEnd(kk), this.nextLayer.length)
       }
       get size() {
         if (this.isEmpty) return 0;
-        let ee = this.nextLayer.size;
-        for (let Pe of this.chunk) ee += Pe.value.length;
-        return ee
+        let kk = this.nextLayer.size;
+        for (let Rk of this.chunk) kk += Rk.value.length;
+        return kk
       }
-      chunkEnd(ee) {
-        return this.chunkPos[ee] + this.chunk[ee].length
+      chunkEnd(kk) {
+        return this.chunkPos[kk] + this.chunk[kk].length
       }
-      update(ee) {
+      update(kk) {
         let {
-          add: Pe = [],
-          sort: Ne = !1,
-          filterFrom: Me = 0,
-          filterTo: qe = this.length
-        } = ee, ye = ee.filter;
-        if (0 == Pe.length && !ye) return this;
-        if (Ne && (Pe = Pe.slice().sort(TP)), this.isEmpty) return Pe.length ? gP.of(Pe) : this;
-        let Ye = new BP(this, null, -1).goto(0),
-          te = 0,
-          le = [],
-          se = new GP;
-        for (; Ye.value || te < Pe.length;)
-          if (te < Pe.length && (Ye.from - Pe[te].from || Ye.startSide - Pe[te].value.startSide) >= 0) {
-            let ee = Pe[te++];
-            se.addInner(ee.from, ee.to, ee.value) || le.push(ee)
-          } else 1 == Ye.rangeIndex && Ye.chunkIndex < this.chunk.length && (te == Pe.length || this.chunkEnd(Ye.chunkIndex) < Pe[te].from) && (!ye || Me > this.chunkEnd(Ye.chunkIndex) || qe < this.chunkPos[Ye.chunkIndex]) && se.addChunk(this.chunkPos[Ye.chunkIndex], this.chunk[Ye.chunkIndex]) ? Ye.nextChunk() : ((!ye || Me > Ye.to || qe < Ye.from || ye(Ye.from, Ye.to, Ye.value)) && (se.addInner(Ye.from, Ye.to, Ye.value) || le.push(EP.create(Ye.from, Ye.to, Ye.value))), Ye.next());
-        return se.finishInner(this.nextLayer.isEmpty && !le.length ? gP.empty : this.nextLayer.update({
-          add: le,
-          filter: ye,
-          filterFrom: Me,
-          filterTo: qe
+          add: Rk = [],
+          sort: jk = !1,
+          filterFrom: rk = 0,
+          filterTo: Yk = this.length
+        } = kk, Qk = kk.filter;
+        if (0 == Rk.length && !Qk) return this;
+        if (jk && (Rk = Rk.slice().sort(fR)), this.isEmpty) return Rk.length ? VR.of(Rk) : this;
+        let wk = new PR(this, null, -1).goto(0),
+          Tk = 0,
+          ck = [],
+          yk = new sR;
+        for (; wk.value || Tk < Rk.length;)
+          if (Tk < Rk.length && (wk.from - Rk[Tk].from || wk.startSide - Rk[Tk].value.startSide) >= 0) {
+            let kk = Rk[Tk++];
+            yk.addInner(kk.from, kk.to, kk.value) || ck.push(kk)
+          } else 1 == wk.rangeIndex && wk.chunkIndex < this.chunk.length && (Tk == Rk.length || this.chunkEnd(wk.chunkIndex) < Rk[Tk].from) && (!Qk || rk > this.chunkEnd(wk.chunkIndex) || Yk < this.chunkPos[wk.chunkIndex]) && yk.addChunk(this.chunkPos[wk.chunkIndex], this.chunk[wk.chunkIndex]) ? wk.nextChunk() : ((!Qk || rk > wk.to || Yk < wk.from || Qk(wk.from, wk.to, wk.value)) && (yk.addInner(wk.from, wk.to, wk.value) || ck.push(vR.create(wk.from, wk.to, wk.value))), wk.next());
+        return yk.finishInner(this.nextLayer.isEmpty && !ck.length ? VR.empty : this.nextLayer.update({
+          add: ck,
+          filter: Qk,
+          filterFrom: rk,
+          filterTo: Yk
         }))
       }
-      map(ee) {
-        if (ee.empty || this.isEmpty) return this;
-        let Pe = [],
-          Ne = [],
-          Me = -1;
-        for (let ye = 0; ye < this.chunk.length; ye++) {
-          let qe = this.chunkPos[ye],
-            Ye = this.chunk[ye],
-            te = ee.touchesRange(qe, qe + Ye.length);
-          if (!1 === te) Me = Math.max(Me, Ye.ENe), Pe.push(Ye), Ne.push(ee.mapPos(qe));
-          else if (!0 === te) {
+      map(kk) {
+        if (kk.empty || this.isEmpty) return this;
+        let Rk = [],
+          jk = [],
+          rk = -1;
+        for (let Qk = 0; Qk < this.chunk.length; Qk++) {
+          let Yk = this.chunkPos[Qk],
+            wk = this.chunk[Qk],
+            Tk = kk.touchesRange(Yk, Yk + wk.length);
+          if (!1 === Tk) rk = Math.max(rk, wk.Mjk), Rk.push(wk), jk.push(kk.mapPos(Yk));
+          else if (!0 === Tk) {
             let {
-              mapped: ye,
-              pos: te
-            } = Ye.map(qe, ee);
-            ye && (Me = Math.max(Me, ye.ENe), Pe.push(ye), Ne.push(te))
+              mapped: Qk,
+              pos: Tk
+            } = wk.map(Yk, kk);
+            Qk && (rk = Math.max(rk, Qk.Mjk), Rk.push(Qk), jk.push(Tk))
           }
         }
-        let qe = this.nextLayer.map(ee);
-        return 0 == Pe.length ? qe : new gP(Ne, Pe, qe || gP.empty, Me)
+        let Yk = this.nextLayer.map(kk);
+        return 0 == Rk.length ? Yk : new VR(jk, Rk, Yk || VR.empty, rk)
       }
-      between(ee, Pe, Ne) {
+      between(kk, Rk, jk) {
         if (!this.isEmpty) {
-          for (let Me = 0; Me < this.chunk.length; Me++) {
-            let qe = this.chunkPos[Me],
-              ye = this.chunk[Me];
-            if (Pe >= qe && ee <= qe + ye.length && !1 === ye.between(qe, ee - qe, Pe - qe, Ne)) return
+          for (let rk = 0; rk < this.chunk.length; rk++) {
+            let Yk = this.chunkPos[rk],
+              Qk = this.chunk[rk];
+            if (Rk >= Yk && kk <= Yk + Qk.length && !1 === Qk.between(Yk, kk - Yk, Rk - Yk, jk)) return
           }
-          this.nextLayer.between(ee, Pe, Ne)
+          this.nextLayer.between(kk, Rk, jk)
         }
       }
       iter() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return CP.from([this]).goto(ee)
+        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return mR.from([this]).goto(kk)
       }
       get isEmpty() {
         return this.nextLayer == this
       }
-      static iter(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return CP.from(ee).goto(Pe)
+      static iter(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return mR.from(kk).goto(Rk)
       }
-      static compare(ee, Pe, Ne, Me) {
-        let qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-          ye = ee.filter((ee => ee.ENe > 0 || !ee.isEmpty && ee.ENe >= qe)),
-          Ye = Pe.filter((ee => ee.ENe > 0 || !ee.isEmpty && ee.ENe >= qe)),
-          te = rP(ye, Ye, Ne),
-          le = new IP(ye, te, qe),
-          se = new IP(Ye, te, qe);
-        Ne.iterGaps(((ee, Pe, Ne) => iP(le, ee, se, Pe, Ne, Me))), Ne.empty && 0 == Ne.length && iP(le, 0, se, 0, 0, Me)
+      static compare(kk, Rk, jk, rk) {
+        let Yk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+          Qk = kk.filter((kk => kk.Mjk > 0 || !kk.isEmpty && kk.Mjk >= Yk)),
+          wk = Rk.filter((kk => kk.Mjk > 0 || !kk.isEmpty && kk.Mjk >= Yk)),
+          Tk = uR(Qk, wk, jk),
+          ck = new gR(Qk, Tk, Yk),
+          yk = new gR(wk, Tk, Yk);
+        jk.iterGaps(((kk, Rk, jk) => eR(ck, kk, yk, Rk, jk, rk))), jk.empty && 0 == jk.length && eR(ck, 0, yk, 0, 0, rk)
       }
-      static eq(ee, Pe) {
-        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          Me = arguments.length > 3 ? arguments[3] : void 0;
-        null == Me && (Me = 999999999);
-        let qe = ee.filter((ee => !ee.isEmpty && Pe.indexOf(ee) < 0)),
-          ye = Pe.filter((Pe => !Pe.isEmpty && ee.indexOf(Pe) < 0));
-        if (qe.length != ye.length) return !1;
-        if (!qe.length) return !0;
-        let Ye = rP(qe, ye),
-          te = new IP(qe, Ye, 0).goto(Ne),
-          le = new IP(ye, Ye, 0).goto(Ne);
+      static eq(kk, Rk) {
+        let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          rk = arguments.length > 3 ? arguments[3] : void 0;
+        null == rk && (rk = 999999999);
+        let Yk = kk.filter((kk => !kk.isEmpty && Rk.indexOf(kk) < 0)),
+          Qk = Rk.filter((Rk => !Rk.isEmpty && kk.indexOf(Rk) < 0));
+        if (Yk.length != Qk.length) return !1;
+        if (!Yk.length) return !0;
+        let wk = uR(Yk, Qk),
+          Tk = new gR(Yk, wk, 0).goto(jk),
+          ck = new gR(Qk, wk, 0).goto(jk);
         for (;;) {
-          if (te.to != le.to || !OP(te.active, le.active) || te.point && (!le.point || !wP(te.point, le.point))) return !1;
-          if (te.to > Me) return !0;
-          te.next(), le.next()
+          if (Tk.to != ck.to || !WR(Tk.active, ck.active) || Tk.point && (!ck.point || !NR(Tk.point, ck.point))) return !1;
+          if (Tk.to > rk) return !0;
+          Tk.next(), ck.next()
         }
       }
-      static spans(ee, Pe, Ne, Me) {
-        let qe = new IP(ee, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(Pe),
-          ye = Pe,
-          Ye = qe.openStart;
+      static spans(kk, Rk, jk, rk) {
+        let Yk = new gR(kk, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(Rk),
+          Qk = Rk,
+          wk = Yk.openStart;
         for (;;) {
-          let ee = Math.min(qe.to, Ne);
-          if (qe.point) {
-            let Ne = qe.activeForPoint(qe.to),
-              te = qe.pointFrom < Pe ? Ne.length + 1 : qe.point.startSide < 0 ? Ne.length : Math.min(Ne.length, Ye);
-            Me.point(ye, ee, qe.point, Ne, te, qe.pointRank), Ye = Math.min(qe.openEnd(ee), Ne.length)
-          } else ee > ye && (Me.span(ye, ee, qe.active, Ye), Ye = qe.openEnd(ee));
-          if (qe.to > Ne) return Ye + (qe.point && qe.to > Ne ? 1 : 0);
-          ye = qe.to, qe.next()
+          let kk = Math.min(Yk.to, jk);
+          if (Yk.point) {
+            let jk = Yk.activeForPoint(Yk.to),
+              Tk = Yk.pointFrom < Rk ? jk.length + 1 : Yk.point.startSide < 0 ? jk.length : Math.min(jk.length, wk);
+            rk.point(Qk, kk, Yk.point, jk, Tk, Yk.pointRank), wk = Math.min(Yk.openEnd(kk), jk.length)
+          } else kk > Qk && (rk.span(Qk, kk, Yk.active, wk), wk = Yk.openEnd(kk));
+          if (Yk.to > jk) return wk + (Yk.point && Yk.to > jk ? 1 : 0);
+          Qk = Yk.to, Yk.next()
         }
       }
-      static of (ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Ne = new GP;
-        for (let Me of ee instanceof EP ? [ee] : Pe ? function(ee) {
-            if (ee.length > 1)
-              for (let Pe = ee[0], Ne = 1; Ne < ee.length; Ne++) {
-                let Me = ee[Ne];
-                if (TP(Pe, Me) > 0) return ee.slice().sort(TP);
-                Pe = Me
+      static of (kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          jk = new sR;
+        for (let rk of kk instanceof vR ? [kk] : Rk ? function(kk) {
+            if (kk.length > 1)
+              for (let Rk = kk[0], jk = 1; jk < kk.length; jk++) {
+                let rk = kk[jk];
+                if (fR(Rk, rk) > 0) return kk.slice().sort(fR);
+                Rk = rk
               }
-            return ee
-          }(ee) : ee) Ne.add(Me.from, Me.to, Me.value);
-        return Ne.finish()
+            return kk
+          }(kk) : kk) jk.add(rk.from, rk.to, rk.value);
+        return jk.finish()
       }
-      static join(ee) {
-        if (!ee.length) return gP.empty;
-        let Pe = ee[ee.length - 1];
-        for (let Ne = ee.length - 2; Ne >= 0; Ne--)
-          for (let Me = ee[Ne]; Me != gP.empty; Me = Me.nextLayer) Pe = new gP(Me.chunkPos, Me.chunk, Pe, Math.max(Me.ENe, Pe.ENe));
-        return Pe
+      static join(kk) {
+        if (!kk.length) return VR.empty;
+        let Rk = kk[kk.length - 1];
+        for (let jk = kk.length - 2; jk >= 0; jk--)
+          for (let rk = kk[jk]; rk != VR.empty; rk = rk.nextLayer) Rk = new VR(rk.chunkPos, rk.chunk, Rk, Math.max(rk.Mjk, Rk.Mjk));
+        return Rk
       }
     }
-    gP.empty = new gP([], [], null, -1), gP.empty.nextLayer = gP.empty;
-    class GP {
-      finishChunk(ee) {
-        this.chunks.push(new oP(this.from, this.to, this.value, this.ENe)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.ENe), this.ENe = -1, ee && (this.from = [], this.to = [], this.value = [])
+    VR.empty = new VR([], [], null, -1), VR.empty.nextLayer = VR.empty;
+    class sR {
+      finishChunk(kk) {
+        this.chunks.push(new iR(this.from, this.to, this.value, this.Mjk)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.Mjk), this.Mjk = -1, kk && (this.from = [], this.to = [], this.value = [])
       }
       constructor() {
-        this.chunks = [], this.chunkPos = [], this.chunkStart = -1, this.last = null, this.lastFrom = -1e9, this.lastTo = -1e9, this.from = [], this.to = [], this.value = [], this.ENe = -1, this.setMaxPoint = -1, this.nextLayer = null
+        this.chunks = [], this.chunkPos = [], this.chunkStart = -1, this.last = null, this.lastFrom = -1e9, this.lastTo = -1e9, this.from = [], this.to = [], this.value = [], this.Mjk = -1, this.setMaxPoint = -1, this.nextLayer = null
       }
-      add(ee, Pe, Ne) {
-        this.addInner(ee, Pe, Ne) || (this.nextLayer || (this.nextLayer = new GP)).add(ee, Pe, Ne)
+      add(kk, Rk, jk) {
+        this.addInner(kk, Rk, jk) || (this.nextLayer || (this.nextLayer = new sR)).add(kk, Rk, jk)
       }
-      addInner(ee, Pe, Ne) {
-        let Me = ee - this.lastTo || Ne.startSide - this.last.endSide;
-        if (Me <= 0 && (ee - this.lastFrom || Ne.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
-        return !(Me < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = ee), this.from.push(ee - this.chunkStart), this.to.push(Pe - this.chunkStart), this.last = Ne, this.lastFrom = ee, this.lastTo = Pe, this.value.push(Ne), Ne.point && (this.ENe = Math.max(this.ENe, Pe - ee)), !0)
+      addInner(kk, Rk, jk) {
+        let rk = kk - this.lastTo || jk.startSide - this.last.endSide;
+        if (rk <= 0 && (kk - this.lastFrom || jk.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
+        return !(rk < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = kk), this.from.push(kk - this.chunkStart), this.to.push(Rk - this.chunkStart), this.last = jk, this.lastFrom = kk, this.lastTo = Rk, this.value.push(jk), jk.point && (this.Mjk = Math.max(this.Mjk, Rk - kk)), !0)
       }
-      addChunk(ee, Pe) {
-        if ((ee - this.lastTo || Pe.value[0].startSide - this.last.endSide) < 0) return !1;
-        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, Pe.ENe), this.chunks.push(Pe), this.chunkPos.push(ee);
-        let Ne = Pe.value.length - 1;
-        return this.last = Pe.value[Ne], this.lastFrom = Pe.from[Ne] + ee, this.lastTo = Pe.to[Ne] + ee, !0
+      addChunk(kk, Rk) {
+        if ((kk - this.lastTo || Rk.value[0].startSide - this.last.endSide) < 0) return !1;
+        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, Rk.Mjk), this.chunks.push(Rk), this.chunkPos.push(kk);
+        let jk = Rk.value.length - 1;
+        return this.last = Rk.value[jk], this.lastFrom = Rk.from[jk] + kk, this.lastTo = Rk.to[jk] + kk, !0
       }
       finish() {
-        return this.finishInner(gP.empty)
+        return this.finishInner(VR.empty)
       }
-      finishInner(ee) {
-        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return ee;
-        let Pe = gP.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(ee) : ee, this.setMaxPoint);
-        return this.from = null, Pe
+      finishInner(kk) {
+        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return kk;
+        let Rk = VR.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(kk) : kk, this.setMaxPoint);
+        return this.from = null, Rk
       }
     }
 
-    function rP(ee, Pe, Ne) {
-      let Me = new Map;
-      for (let ye of ee)
-        for (let ee = 0; ee < ye.chunk.length; ee++) ye.chunk[ee].ENe <= 0 && Me.set(ye.chunk[ee], ye.chunkPos[ee]);
-      let qe = new Set;
-      for (let ye of Pe)
-        for (let ee = 0; ee < ye.chunk.length; ee++) {
-          let Pe = Me.get(ye.chunk[ee]);
-          null == Pe || (Ne ? Ne.mapPos(Pe) : Pe) != ye.chunkPos[ee] || (null === Ne || void 0 === Ne ? void 0 : Ne.touchesRange(Pe, Pe + ye.chunk[ee].length)) || qe.add(ye.chunk[ee])
+    function uR(kk, Rk, jk) {
+      let rk = new Map;
+      for (let Qk of kk)
+        for (let kk = 0; kk < Qk.chunk.length; kk++) Qk.chunk[kk].Mjk <= 0 && rk.set(Qk.chunk[kk], Qk.chunkPos[kk]);
+      let Yk = new Set;
+      for (let Qk of Rk)
+        for (let kk = 0; kk < Qk.chunk.length; kk++) {
+          let Rk = rk.get(Qk.chunk[kk]);
+          null == Rk || (jk ? jk.mapPos(Rk) : Rk) != Qk.chunkPos[kk] || (null === jk || void 0 === jk ? void 0 : jk.touchesRange(Rk, Rk + Qk.chunk[kk].length)) || Yk.add(Qk.chunk[kk])
         }
-      return qe
+      return Yk
     }
-    class BP {
-      constructor(ee, Pe, Ne) {
-        let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.layer = ee, this.skip = Pe, this.TNe = Ne, this.rank = Me
+    class PR {
+      constructor(kk, Rk, jk) {
+        let rk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.layer = kk, this.skip = Rk, this.krk = jk, this.rank = rk
       }
       get startSide() {
         return this.value ? this.value.startSide : 0
@@ -1923,24 +1923,24 @@ export const modules = {
       get endSide() {
         return this.value ? this.value.endSide : 0
       }
-      goto(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(ee, Pe, !1), this
+      goto(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(kk, Rk, !1), this
       }
-      gotoInner(ee, Pe, Ne) {
+      gotoInner(kk, Rk, jk) {
         for (; this.chunkIndex < this.layer.chunk.length;) {
-          let Pe = this.layer.chunk[this.chunkIndex];
-          if (!(this.skip && this.skip.has(Pe) || this.layer.chunkEnd(this.chunkIndex) < ee || Pe.ENe < this.TNe)) break;
-          this.chunkIndex++, Ne = !1
+          let Rk = this.layer.chunk[this.chunkIndex];
+          if (!(this.skip && this.skip.has(Rk) || this.layer.chunkEnd(this.chunkIndex) < kk || Rk.Mjk < this.krk)) break;
+          this.chunkIndex++, jk = !1
         }
         if (this.chunkIndex < this.layer.chunk.length) {
-          let Me = this.layer.chunk[this.chunkIndex].findIndex(ee - this.layer.chunkPos[this.chunkIndex], Pe, !0);
-          (!Ne || this.rangeIndex < Me) && this.setRangeIndex(Me)
+          let rk = this.layer.chunk[this.chunkIndex].findIndex(kk - this.layer.chunkPos[this.chunkIndex], Rk, !0);
+          (!jk || this.rangeIndex < rk) && this.setRangeIndex(rk)
         }
         this.next()
       }
-      forward(ee, Pe) {
-        (this.to - ee || this.endSide - Pe) < 0 && this.gotoInner(ee, Pe, !0)
+      forward(kk, Rk) {
+        (this.to - kk || this.endSide - Rk) < 0 && this.gotoInner(kk, Rk, !0)
       }
       next() {
         for (;;) {
@@ -1948,203 +1948,203 @@ export const modules = {
             this.from = this.to = 1e9, this.value = null;
             break
           } {
-            let ee = this.layer.chunkPos[this.chunkIndex],
-              Pe = this.layer.chunk[this.chunkIndex],
-              Ne = ee + Pe.from[this.rangeIndex];
-            if (this.from = Ne, this.to = ee + Pe.to[this.rangeIndex], this.value = Pe.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.TNe < 0 || this.value.point && this.to - this.from >= this.TNe) break
+            let kk = this.layer.chunkPos[this.chunkIndex],
+              Rk = this.layer.chunk[this.chunkIndex],
+              jk = kk + Rk.from[this.rangeIndex];
+            if (this.from = jk, this.to = kk + Rk.to[this.rangeIndex], this.value = Rk.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.krk < 0 || this.value.point && this.to - this.from >= this.krk) break
           }
         }
       }
-      setRangeIndex(ee) {
-        if (ee == this.layer.chunk[this.chunkIndex].value.length) {
+      setRangeIndex(kk) {
+        if (kk == this.layer.chunk[this.chunkIndex].value.length) {
           if (this.chunkIndex++, this.skip)
             for (; this.chunkIndex < this.layer.chunk.length && this.skip.has(this.layer.chunk[this.chunkIndex]);) this.chunkIndex++;
           this.rangeIndex = 0
-        } else this.rangeIndex = ee
+        } else this.rangeIndex = kk
       }
       nextChunk() {
         this.chunkIndex++, this.rangeIndex = 0, this.next()
       }
-      compare(ee) {
-        return this.from - ee.from || this.startSide - ee.startSide || this.rank - ee.rank || this.to - ee.to || this.endSide - ee.endSide
+      compare(kk) {
+        return this.from - kk.from || this.startSide - kk.startSide || this.rank - kk.rank || this.to - kk.to || this.endSide - kk.endSide
       }
     }
-    class CP {
-      constructor(ee) {
-        this.heap = ee
+    class mR {
+      constructor(kk) {
+        this.heap = kk
       }
-      static from(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          Me = [];
-        for (let qe = 0; qe < ee.length; qe++)
-          for (let ye = ee[qe]; !ye.isEmpty; ye = ye.nextLayer) ye.ENe >= Ne && Me.push(new BP(ye, Pe, Ne, qe));
-        return 1 == Me.length ? Me[0] : new CP(Me)
+      static from(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          rk = [];
+        for (let Yk = 0; Yk < kk.length; Yk++)
+          for (let Qk = kk[Yk]; !Qk.isEmpty; Qk = Qk.nextLayer) Qk.Mjk >= jk && rk.push(new PR(Qk, Rk, jk, Yk));
+        return 1 == rk.length ? rk[0] : new mR(rk)
       }
       get startSide() {
         return this.value ? this.value.startSide : 0
       }
-      goto(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        for (let Ne of this.heap) Ne.goto(ee, Pe);
-        for (let Ne = this.heap.length >> 1; Ne >= 0; Ne--) fP(this.heap, Ne);
+      goto(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        for (let jk of this.heap) jk.goto(kk, Rk);
+        for (let jk = this.heap.length >> 1; jk >= 0; jk--) hR(this.heap, jk);
         return this.next(), this
       }
-      forward(ee, Pe) {
-        for (let Ne of this.heap) Ne.forward(ee, Pe);
-        for (let Ne = this.heap.length >> 1; Ne >= 0; Ne--) fP(this.heap, Ne);
-        (this.to - ee || this.value.endSide - Pe) < 0 && this.next()
+      forward(kk, Rk) {
+        for (let jk of this.heap) jk.forward(kk, Rk);
+        for (let jk = this.heap.length >> 1; jk >= 0; jk--) hR(this.heap, jk);
+        (this.to - kk || this.value.endSide - Rk) < 0 && this.next()
       }
       next() {
         if (0 == this.heap.length) this.from = this.to = 1e9, this.value = null, this.rank = -1;
         else {
-          let ee = this.heap[0];
-          this.from = ee.from, this.to = ee.to, this.value = ee.value, this.rank = ee.rank, ee.value && ee.next(), fP(this.heap, 0)
+          let kk = this.heap[0];
+          this.from = kk.from, this.to = kk.to, this.value = kk.value, this.rank = kk.rank, kk.value && kk.next(), hR(this.heap, 0)
         }
       }
     }
 
-    function fP(ee, Pe) {
-      for (let Ne = ee[Pe];;) {
-        let Me = 1 + (Pe << 1);
-        if (Me >= ee.length) break;
-        let qe = ee[Me];
-        if (Me + 1 < ee.length && qe.compare(ee[Me + 1]) >= 0 && (qe = ee[Me + 1], Me++), Ne.compare(qe) < 0) break;
-        ee[Me] = Ne, ee[Pe] = qe, Pe = Me
+    function hR(kk, Rk) {
+      for (let jk = kk[Rk];;) {
+        let rk = 1 + (Rk << 1);
+        if (rk >= kk.length) break;
+        let Yk = kk[rk];
+        if (rk + 1 < kk.length && Yk.compare(kk[rk + 1]) >= 0 && (Yk = kk[rk + 1], rk++), jk.compare(Yk) < 0) break;
+        kk[rk] = jk, kk[Rk] = Yk, Rk = rk
       }
     }
-    class IP {
-      constructor(ee, Pe, Ne) {
-        this.TNe = Ne, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = CP.from(ee, Pe, Ne)
+    class gR {
+      constructor(kk, Rk, jk) {
+        this.krk = jk, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = mR.from(kk, Rk, jk)
       }
-      goto(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.cursor.goto(ee, Pe), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = ee, this.endSide = Pe, this.openStart = -1, this.next(), this
+      goto(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        return this.cursor.goto(kk, Rk), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = kk, this.endSide = Rk, this.openStart = -1, this.next(), this
       }
-      forward(ee, Pe) {
-        for (; this.minActive > -1 && (this.activeTo[this.minActive] - ee || this.active[this.minActive].endSide - Pe) < 0;) this.removeActive(this.minActive);
-        this.cursor.forward(ee, Pe)
+      forward(kk, Rk) {
+        for (; this.minActive > -1 && (this.activeTo[this.minActive] - kk || this.active[this.minActive].endSide - Rk) < 0;) this.removeActive(this.minActive);
+        this.cursor.forward(kk, Rk)
       }
-      removeActive(ee) {
-        cP(this.active, ee), cP(this.activeTo, ee), cP(this.activeRank, ee), this.minActive = bP(this.active, this.activeTo)
+      removeActive(kk) {
+        OR(this.active, kk), OR(this.activeTo, kk), OR(this.activeRank, kk), this.minActive = kj(this.active, this.activeTo)
       }
-      addActive(ee) {
-        let Pe = 0,
+      addActive(kk) {
+        let Rk = 0,
           {
-            value: Ne,
-            to: Me,
-            rank: qe
+            value: jk,
+            to: rk,
+            rank: Yk
           } = this.cursor;
-        for (; Pe < this.activeRank.length && (qe - this.activeRank[Pe] || Me - this.activeTo[Pe]) > 0;) Pe++;
-        aP(this.active, Pe, Ne), aP(this.activeTo, Pe, Me), aP(this.activeRank, Pe, qe), ee && aP(ee, Pe, this.cursor.from), this.minActive = bP(this.active, this.activeTo)
+        for (; Rk < this.activeRank.length && (Yk - this.activeRank[Rk] || rk - this.activeTo[Rk]) > 0;) Rk++;
+        MR(this.active, Rk, jk), MR(this.activeTo, Rk, rk), MR(this.activeRank, Rk, Yk), kk && MR(kk, Rk, this.cursor.from), this.minActive = kj(this.active, this.activeTo)
       }
       next() {
-        let ee = this.to,
-          Pe = this.point;
+        let kk = this.to,
+          Rk = this.point;
         this.point = null;
-        let Ne = this.openStart < 0 ? [] : null;
+        let jk = this.openStart < 0 ? [] : null;
         for (;;) {
-          let Me = this.minActive;
-          if (Me > -1 && (this.activeTo[Me] - this.cursor.from || this.active[Me].endSide - this.cursor.startSide) < 0) {
-            if (this.activeTo[Me] > ee) {
-              this.to = this.activeTo[Me], this.endSide = this.active[Me].endSide;
+          let rk = this.minActive;
+          if (rk > -1 && (this.activeTo[rk] - this.cursor.from || this.active[rk].endSide - this.cursor.startSide) < 0) {
+            if (this.activeTo[rk] > kk) {
+              this.to = this.activeTo[rk], this.endSide = this.active[rk].endSide;
               break
             }
-            this.removeActive(Me), Ne && cP(Ne, Me)
+            this.removeActive(rk), jk && OR(jk, rk)
           } else {
             if (!this.cursor.value) {
               this.to = this.endSide = 1e9;
               break
             }
-            if (this.cursor.from > ee) {
+            if (this.cursor.from > kk) {
               this.to = this.cursor.from, this.endSide = this.cursor.startSide;
               break
             } {
-              let ee = this.cursor.value;
-              if (ee.point) {
-                if (!(Pe && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
-                  this.point = ee, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = ee.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
+              let kk = this.cursor.value;
+              if (kk.point) {
+                if (!(Rk && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
+                  this.point = kk, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = kk.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
                   break
                 }
                 this.cursor.next()
-              } else this.addActive(Ne), this.cursor.next()
+              } else this.addActive(jk), this.cursor.next()
             }
           }
         }
-        if (Ne) {
+        if (jk) {
           this.openStart = 0;
-          for (let Pe = Ne.length - 1; Pe >= 0 && Ne[Pe] < ee; Pe--) this.openStart++
+          for (let Rk = jk.length - 1; Rk >= 0 && jk[Rk] < kk; Rk--) this.openStart++
         }
       }
-      activeForPoint(ee) {
+      activeForPoint(kk) {
         if (!this.active.length) return this.active;
-        let Pe = [];
-        for (let Ne = this.active.length - 1; Ne >= 0 && !(this.activeRank[Ne] < this.pointRank); Ne--)(this.activeTo[Ne] > ee || this.activeTo[Ne] == ee && this.active[Ne].endSide >= this.point.endSide) && Pe.push(this.active[Ne]);
-        return Pe.reverse()
+        let Rk = [];
+        for (let jk = this.active.length - 1; jk >= 0 && !(this.activeRank[jk] < this.pointRank); jk--)(this.activeTo[jk] > kk || this.activeTo[jk] == kk && this.active[jk].endSide >= this.point.endSide) && Rk.push(this.active[jk]);
+        return Rk.reverse()
       }
-      openEnd(ee) {
-        let Pe = 0;
-        for (let Ne = this.activeTo.length - 1; Ne >= 0 && this.activeTo[Ne] > ee; Ne--) Pe++;
-        return Pe
-      }
-    }
-
-    function iP(ee, Pe, Ne, Me, qe, ye) {
-      ee.goto(Pe), Ne.goto(Me);
-      let Ye = Me + qe,
-        te = Me,
-        le = Me - Pe,
-        se = !!ye.boundChange;
-      for (let Qe = !1;;) {
-        let Pe = ee.to + le - Ne.to,
-          Me = Pe || ee.endSide - Ne.endSide,
-          qe = Me < 0 ? ee.to + le : Ne.to,
-          xe = Math.min(qe, Ye);
-        if (ee.point || Ne.point ? (ee.point && Ne.point && wP(ee.point, Ne.point) && OP(ee.activeForPoint(ee.to), Ne.activeForPoint(Ne.to)) || ye.comparePoint(te, xe, ee.point, Ne.point), Qe = !1) : (Qe && ye.boundChange(te), xe > te && !OP(ee.active, Ne.active) && ye.compareRange(te, xe, ee.active, Ne.active), se && xe < Ye && (Pe || ee.openEnd(qe) != Ne.openEnd(qe)) && (Qe = !0)), qe > Ye) break;
-        te = qe, Me <= 0 && ee.next(), Me >= 0 && Ne.next()
+      openEnd(kk) {
+        let Rk = 0;
+        for (let jk = this.activeTo.length - 1; jk >= 0 && this.activeTo[jk] > kk; jk--) Rk++;
+        return Rk
       }
     }
 
-    function OP(ee, Pe) {
-      if (ee.length != Pe.length) return !1;
-      for (let Ne = 0; Ne < ee.length; Ne++)
-        if (ee[Ne] != Pe[Ne] && !wP(ee[Ne], Pe[Ne])) return !1;
+    function eR(kk, Rk, jk, rk, Yk, Qk) {
+      kk.goto(Rk), jk.goto(rk);
+      let wk = rk + Yk,
+        Tk = rk,
+        ck = rk - Rk,
+        yk = !!Qk.boundChange;
+      for (let Uk = !1;;) {
+        let Rk = kk.to + ck - jk.to,
+          rk = Rk || kk.endSide - jk.endSide,
+          Yk = rk < 0 ? kk.to + ck : jk.to,
+          Ak = Math.min(Yk, wk);
+        if (kk.point || jk.point ? (kk.point && jk.point && NR(kk.point, jk.point) && WR(kk.activeForPoint(kk.to), jk.activeForPoint(jk.to)) || Qk.comparePoint(Tk, Ak, kk.point, jk.point), Uk = !1) : (Uk && Qk.boundChange(Tk), Ak > Tk && !WR(kk.active, jk.active) && Qk.compareRange(Tk, Ak, kk.active, jk.active), yk && Ak < wk && (Rk || kk.openEnd(Yk) != jk.openEnd(Yk)) && (Uk = !0)), Yk > wk) break;
+        Tk = Yk, rk <= 0 && kk.next(), rk >= 0 && jk.next()
+      }
+    }
+
+    function WR(kk, Rk) {
+      if (kk.length != Rk.length) return !1;
+      for (let jk = 0; jk < kk.length; jk++)
+        if (kk[jk] != Rk[jk] && !NR(kk[jk], Rk[jk])) return !1;
       return !0
     }
 
-    function cP(ee, Pe) {
-      for (let Ne = Pe, Me = ee.length - 1; Ne < Me; Ne++) ee[Ne] = ee[Ne + 1];
-      ee.pop()
+    function OR(kk, Rk) {
+      for (let jk = Rk, rk = kk.length - 1; jk < rk; jk++) kk[jk] = kk[jk + 1];
+      kk.pop()
     }
 
-    function aP(ee, Pe, Ne) {
-      for (let Me = ee.length - 1; Me >= Pe; Me--) ee[Me + 1] = ee[Me];
-      ee[Pe] = Ne
+    function MR(kk, Rk, jk) {
+      for (let rk = kk.length - 1; rk >= Rk; rk--) kk[rk + 1] = kk[rk];
+      kk[Rk] = jk
     }
 
-    function bP(ee, Pe) {
-      let Ne = -1,
-        Me = 1e9;
-      for (let qe = 0; qe < Pe.length; qe++)(Pe[qe] - Me || ee[qe].endSide - ee[Ne].endSide) < 0 && (Ne = qe, Me = Pe[qe]);
-      return Ne
+    function kj(kk, Rk) {
+      let jk = -1,
+        rk = 1e9;
+      for (let Yk = 0; Yk < Rk.length; Yk++)(Rk[Yk] - rk || kk[Yk].endSide - kk[jk].endSide) < 0 && (jk = Yk, rk = Rk[Yk]);
+      return jk
     }
 
-    function eN(ee, Pe) {
-      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ee.length,
-        Me = 0;
-      for (let qe = 0; qe < Ne && qe < ee.length;) 9 == ee.charCodeAt(qe) ? (Me += Pe - Me % Pe, qe++) : (Me++, qe = Ke(ee, qe));
-      return Me
+    function Rj(kk, Rk) {
+      let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : kk.length,
+        rk = 0;
+      for (let Yk = 0; Yk < jk && Yk < kk.length;) 9 == kk.charCodeAt(Yk) ? (rk += Rk - rk % Rk, Yk++) : (rk++, Yk = Kk(kk, Yk));
+      return rk
     }
 
-    function PN(ee, Pe, Ne, Me) {
-      for (let qe = 0, ye = 0;;) {
-        if (ye >= Pe) return qe;
-        if (qe == ee.length) break;
-        ye += 9 == ee.charCodeAt(qe) ? Ne - ye % Ne : 1, qe = Ke(ee, qe)
+    function jj(kk, Rk, jk, rk) {
+      for (let Yk = 0, Qk = 0;;) {
+        if (Qk >= Rk) return Yk;
+        if (Yk == kk.length) break;
+        Qk += 9 == kk.charCodeAt(Yk) ? jk - Qk % jk : 1, Yk = Kk(kk, Yk)
       }
-      return !0 === Me ? -1 : ee.length
+      return !0 === rk ? -1 : kk.length
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

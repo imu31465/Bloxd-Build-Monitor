@@ -1,349 +1,349 @@
 export const id = 48;
 export const ids = [48, 272, 276];
 export const modules = {
-  38421: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => He,
-      g: () => Le
+  38625: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => bk,
+      d: () => Ek
     });
-    var Me = Ne(64),
-      qe = Ne(1373),
-      ye = Ne.n(qe),
-      Ye = Ne(38434),
-      te = Ne(4450),
-      le = Ne(38426),
-      se = Ne(1874),
-      Qe = Ne(3258),
-      xe = Ne(1411);
-    const Re = new Map;
+    var rk = jk(76),
+      Yk = jk(1383),
+      Qk = jk.n(Yk),
+      wk = jk(38636),
+      Tk = jk(4484),
+      ck = jk(38628),
+      yk = jk(1867),
+      Uk = jk(3242),
+      Ak = jk(1413);
+    const Ck = new Map;
 
-    function Le(ee) {
-      return (0, le.g)(ee).then((Pe => {
-        if (null !== Pe) {
-          Re.set(ee, Pe);
-          for (const ee of Object.values(Pe))(0, Qe.j)(ee)
+    function Ek(kk) {
+      return (0, ck.h)(kk).then((Rk => {
+        if (null !== Rk) {
+          Ck.set(kk, Rk);
+          for (const kk of Object.values(Rk))(0, Uk.j)(kk)
         }
       }))
     }
-    const me = 128;
-    let he = 0;
+    const Gk = 128;
+    let Lk = 0;
 
-    function ue(ee) {
+    function Dk(kk) {
       let {
-        src: Pe,
-        silhouette: Ne
-      } = ee;
-      const [qe] = (0, Me.useState)((() => he++)), [ye, Ye] = (0, Me.useState)(!1);
-      if (ye) return null;
-      const te = `AchievementArtOutline${qe}${Ne?"Silhouette":""}`;
-      return (0, xe.jsxs)("svg", {
+        src: Rk,
+        silhouette: jk
+      } = kk;
+      const [Yk] = (0, rk.useState)((() => Lk++)), [Qk, wk] = (0, rk.useState)(!1);
+      if (Qk) return null;
+      const Tk = `AchievementArtOutline${Yk}${jk?"Silhouette":""}`;
+      return (0, Ak.jsxs)("svg", {
         className: "AchievementIconArt",
         viewBox: "-8 -8 144 144",
-        children: [(0, xe.jsxs)("filter", {
-          id: te,
+        children: [(0, Ak.jsxs)("filter", {
+          id: Tk,
           colorInterpolationFilters: "sRGB",
-          children: [(0, xe.jsx)("feComponentTransfer", {
-            in: Ne ? "SourceAlpha" : "SourceGraphic",
+          children: [(0, Ak.jsx)("feComponentTransfer", {
+            in: jk ? "SourceAlpha" : "SourceGraphic",
             result: "art",
-            children: (0, xe.jsx)("feFuncA", {
+            children: (0, Ak.jsx)("feFuncA", {
               type: "table",
               tableValues: "0 1 1 1"
             })
-          }), (0, xe.jsx)("feMorphology", {
+          }), (0, Ak.jsx)("feMorphology", {
             in: "SourceAlpha",
             operator: "dilate",
             radius: 8,
             result: "outline"
-          }), Ne ? (0, xe.jsxs)(xe.Fragment, {
-            children: [(0, xe.jsx)("feComposite", {
+          }), jk ? (0, Ak.jsxs)(Ak.Fragment, {
+            children: [(0, Ak.jsx)("feComposite", {
               in: "outline",
               in2: "art",
               operator: "out",
               result: "ring"
-            }), (0, xe.jsx)("feComponentTransfer", {
+            }), (0, Ak.jsx)("feComponentTransfer", {
               in: "art",
-              children: (0, xe.jsx)("feFuncA", {
+              children: (0, Ak.jsx)("feFuncA", {
                 type: "linear",
                 slope: .55
               })
-            }), (0, xe.jsx)("feComposite", {
+            }), (0, Ak.jsx)("feComposite", {
               in2: "ring",
               operator: "over"
             })]
-          }) : (0, xe.jsx)("feComposite", {
+          }) : (0, Ak.jsx)("feComposite", {
             in: "art",
             in2: "outline",
             operator: "over"
           })]
-        }, te), (0, xe.jsx)("image", {
-          href: Pe,
-          width: me,
-          height: me,
-          filter: `url(#${te})`,
+        }, Tk), (0, Ak.jsx)("image", {
+          href: Rk,
+          width: Gk,
+          height: Gk,
+          filter: `url(#${Tk})`,
           onError: () => {
-            Ye(!0)
+            wk(!0)
           }
         })]
       })
     }
-    const He = (0, Me.memo)((function(ee) {
+    const bk = (0, rk.memo)((function(kk) {
       let {
-        scope: Pe,
-        id: Ne,
-        locked: qe,
-        hidden: Qe = !1,
-        lockBadge: Le = !0,
-        className: me
-      } = ee;
-      const he = function(ee) {
-          var Pe;
-          const [Ne, qe] = (0, Me.useState)(null);
-          return (0, Me.useEffect)((() => {
-            if (null === ee || Re.has(ee) || !(0, le.d)(ee)) return;
-            let Pe = !0;
-            return (0, le.g)(ee).then((Ne => {
-              null !== Ne && (Re.set(ee, Ne), Pe && qe({
-                scope: ee,
-                art: Ne
+        scope: Rk,
+        id: jk,
+        locked: Yk,
+        hidden: Uk = !1,
+        lockBadge: Ek = !0,
+        className: Gk
+      } = kk;
+      const Lk = function(kk) {
+          var Rk;
+          const [jk, Yk] = (0, rk.useState)(null);
+          return (0, rk.useEffect)((() => {
+            if (null === kk || Ck.has(kk) || !(0, ck.e)(kk)) return;
+            let Rk = !0;
+            return (0, ck.h)(kk).then((jk => {
+              null !== jk && (Ck.set(kk, jk), Rk && Yk({
+                scope: kk,
+                art: jk
               }))
             })), () => {
-              Pe = !1
+              Rk = !1
             }
-          }), [ee]), null === ee ? null : (null === Ne || void 0 === Ne ? void 0 : Ne.scope) === ee ? Ne.art : null !== (Pe = Re.get(ee)) && void 0 !== Pe ? Pe : null
-        }(Qe ? null : Pe),
-        He = he && Object.hasOwn(he, Ne) ? he[Ne] : null,
-        Xe = Qe ? null : function(ee, Pe) {
-          var Ne, Me;
-          return null !== (Ne = null === (Me = Ye.c.getDefinition((0, te.h)(ee, Pe))) || void 0 === Me ? void 0 : Me.category) && void 0 !== Ne ? Ne : null
-        }(Pe, Ne);
-      return (0, xe.jsxs)("span", {
-        className: ye()("AchievementIcon", Xe && `AchievementTile-${Xe}`, me, {
-          AchievementIconLocked: qe
+          }), [kk]), null === kk ? null : (null === jk || void 0 === jk ? void 0 : jk.scope) === kk ? jk.art : null !== (Rk = Ck.get(kk)) && void 0 !== Rk ? Rk : null
+        }(Uk ? null : Rk),
+        bk = Lk && Object.hasOwn(Lk, jk) ? Lk[jk] : null,
+        Bk = Uk ? null : function(kk, Rk) {
+          var jk, rk;
+          return null !== (jk = null === (rk = wk.f.getDefinition((0, Tk.g)(kk, Rk))) || void 0 === rk ? void 0 : rk.category) && void 0 !== jk ? jk : null
+        }(Rk, jk);
+      return (0, Ak.jsxs)("span", {
+        className: Qk()("AchievementIcon", Bk && `AchievementTile-${Bk}`, Gk, {
+          AchievementIconLocked: Yk
         }),
         "aria-hidden": "true",
-        children: [(0, xe.jsxs)("span", {
+        children: [(0, Ak.jsxs)("span", {
           className: "AchievementIconFace",
-          children: [Qe && (0, xe.jsx)("span", {
+          children: [Uk && (0, Ak.jsx)("span", {
             className: "AchievementIconSecretMark",
             children: "?"
-          }), null !== He && (0, xe.jsx)(ue, {
-            src: He,
-            silhouette: qe
-          }, He)]
-        }), qe && Le && (0, xe.jsx)("span", {
+          }), null !== bk && (0, Ak.jsx)(Dk, {
+            src: bk,
+            silhouette: Yk
+          }, bk)]
+        }), Yk && Ek && (0, Ak.jsx)("span", {
           className: "AchievementIconLockBadge",
-          children: (0, xe.jsx)(se.b, {
+          children: (0, Ak.jsx)(yk.e, {
             name: "lock"
           })
         })]
       })
     }))
   },
-  38426: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => ye,
-      g: () => Ye
+  38628: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Qk,
+      h: () => wk
     });
-    var Me = Ne(4456);
-    const qe = new Map([
-      [Me.ob, () => Ne.e(358).then((() => Ne(44201))).then((ee => ee.default))]
+    var rk = jk(4490);
+    const Yk = new Map([
+      [rk.V, () => jk.e(358).then((() => jk(44395))).then((kk => kk.default))]
     ]);
 
-    function ye(ee) {
-      return qe.has(ee)
+    function Qk(kk) {
+      return Yk.has(kk)
     }
-    async function Ye(ee) {
-      const Pe = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qe).get(ee);
-      return Pe ? Pe().catch((Pe => (console.error(`Failed to load achievement art for ${ee}`, Pe), null))) : null
+    async function wk(kk) {
+      const Rk = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Yk).get(kk);
+      return Rk ? Rk().catch((Rk => (console.error(`Failed to load achievement art for ${kk}`, Rk), null))) : null
     }
   },
-  38457: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      showInterestPopup: () => se
+  38653: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      showInterestPopup: () => yk
     });
-    Ne(7160);
-    var Me = Ne(64),
-      qe = Ne(1834),
-      ye = Ne(4525),
-      Ye = Ne(7163),
-      te = Ne(6776),
-      le = Ne(1411);
+    jk(7108);
+    var rk = jk(76),
+      Yk = jk(1828),
+      Qk = jk(4553),
+      wk = jk(7114),
+      Tk = jk(6733),
+      ck = jk(1413);
 
-    function se() {
-      var ee;
-      const Pe = {
+    function yk() {
+      var kk;
+      const Rk = {
         saved: !1
       };
-      return qe.NotificationProvider.showCustomPopup({
-        body: ee => (0, le.jsx)(Qe, {
-          onSave: Ne => {
-            Pe.saved = !0, (0, te.r)(Ne), ee()
+      return Yk.NotificationProvider.showCustomPopup({
+        body: kk => (0, ck.jsx)(Uk, {
+          onSave: jk => {
+            Rk.saved = !0, (0, Tk.m)(jk), kk()
           },
-          onSkip: ee
+          onSkip: kk
         }),
         middleScreenPopupClassName: "InterestPopup",
-        disableExitButton: !0 !== (null === (ee = (0, ye.p)()) || void 0 === ee ? void 0 : ee.pickerCloseButton),
+        disableExitButton: !0 !== (null === (kk = (0, Qk.n)()) || void 0 === kk ? void 0 : kk.pickerCloseButton),
         ignoreBackgroundPress: !0,
         onClose: () => {
-          Pe.saved || (0, te.v)("popup")
+          Rk.saved || (0, Tk.p)("popup")
         }
       })
     }
 
-    function Qe(ee) {
+    function Uk(kk) {
       let {
-        onSave: Pe,
-        onSkip: Ne
-      } = ee;
-      return (0, Me.useEffect)((() => {
-        (0, te.p)()
-      }), []), (0, le.jsx)(Ye.c, {
-        onSave: Pe,
-        onSkip: Ne,
+        onSave: Rk,
+        onSkip: jk
+      } = kk;
+      return (0, rk.useEffect)((() => {
+        (0, Tk.j)()
+      }), []), (0, ck.jsx)(wk.d, {
+        onSave: Rk,
+        onSkip: jk,
         padDefaultFocus: !0
       })
     }
   },
-  38416: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => se
+  38617: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => yk
     });
-    var Me = Ne(1535),
-      qe = Ne(1874),
-      ye = Ne(5379),
-      Ye = Ne(5643),
-      te = Ne(5531),
-      le = Ne(1411);
+    var rk = jk(1528),
+      Yk = jk(1867),
+      Qk = jk(5358),
+      wk = jk(5580),
+      Tk = jk(5503),
+      ck = jk(1413);
 
-    function se(ee) {
+    function yk(kk) {
       let {
-        children: Pe
-      } = ee;
+        children: Rk
+      } = kk;
       const {
-        t: Ne
-      } = (0, Me.D)();
-      return (0, le.jsxs)(Ye.b, {
+        t: jk
+      } = (0, rk.D)();
+      return (0, ck.jsxs)(wk.c, {
         className: "SocialMenuBox SocialMenuParty",
-        children: [(0, le.jsx)(te.f, {
-          label: (0, le.jsxs)(le.Fragment, {
-            children: [(0, le.jsx)(qe.b, {
+        children: [(0, ck.jsx)(Tk.f, {
+          label: (0, ck.jsxs)(ck.Fragment, {
+            children: [(0, ck.jsx)(Yk.e, {
               name: "user-group"
-            }), " ", Ne("socialBar:party")]
+            }), " ", jk("socialBar:party")]
           })
-        }), (0, le.jsx)(ye.c, {}), Pe]
+        }), (0, ck.jsx)(Qk.c, {}), Rk]
       })
     }
   },
-  38462: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => le,
-      h: () => se,
-      l: () => Qe
+  38659: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => ck,
+      d: () => yk,
+      e: () => Uk
     });
-    var Me = Ne(2072),
-      qe = Ne(449),
-      ye = Ne(1381);
-    const Ye = 60;
-    let te = !1;
+    var rk = jk(2075),
+      Yk = jk(460),
+      Qk = jk(1386);
+    const wk = 60;
+    let Tk = !1;
 
-    function le(ee) {
-      if (!(0, Me.g)(window.location.pathname)) return void ee();
-      let Pe = 0;
-      const Ne = () => {
-        Pe++, (0, Me.g)(window.location.pathname) && Pe < Ye ? requestAnimationFrame(Ne) : ((0, Me.g)(window.location.pathname) && console.warn("Store: its URL stayed after it closed"), requestAnimationFrame(ee))
+    function ck(kk) {
+      if (!(0, rk.m)(window.location.pathname)) return void kk();
+      let Rk = 0;
+      const jk = () => {
+        Rk++, (0, rk.m)(window.location.pathname) && Rk < wk ? requestAnimationFrame(jk) : ((0, rk.m)(window.location.pathname) && console.warn("Store: its URL stayed after it closed"), requestAnimationFrame(kk))
       };
-      requestAnimationFrame(Ne)
+      requestAnimationFrame(jk)
     }
 
-    function se() {
-      te = !0, ye.h.closePage(qe.k.COSMETIC_SHOP)
+    function yk() {
+      Tk = !0, Qk.g.closePage(Yk.r.COSMETIC_SHOP)
     }
 
-    function Qe() {
-      const ee = te;
-      return te = !1, ee
+    function Uk() {
+      const kk = Tk;
+      return Tk = !1, kk
     }
   },
-  38471: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => xe
+  38674: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Ak
     });
-    var Me = Ne(64),
-      qe = Ne(7312),
-      ye = Ne(948),
-      Ye = Ne(4724),
-      te = Ne(1889);
-    const le = 2e3,
-      se = 5e3,
-      Qe = ["pointerdown", "pointermove", "keydown", "wheel", "touchstart", "scroll", "blur", "focus"];
+    var rk = jk(76),
+      Yk = jk(7294),
+      Qk = jk(961),
+      wk = jk(4742),
+      Tk = jk(1888);
+    const ck = 2e3,
+      yk = 5e3,
+      Uk = ["pointerdown", "pointermove", "keydown", "wheel", "touchstart", "scroll", "blur", "focus"];
 
-    function xe(ee) {
-      const Pe = (0, te.v)(),
-        xe = ee && !Pe;
-      (0, Me.useEffect)((() => {
-        if (!xe) return;
-        let ee = null,
-          Pe = null,
-          Me = null;
-        const te = () => !document.hasFocus() || document.activeElement instanceof HTMLIFrameElement || (0, Ye.getBillingClient)().purchaseUnderWay,
-          Re = () => {
-            var Ne;
-            null === (Ne = Me) || void 0 === Ne || Ne(), Me = null, null !== ee && (clearTimeout(ee), ee = null), null !== Pe && (clearTimeout(Pe), Pe = null)
+    function Ak(kk) {
+      const Rk = (0, Tk.z)(),
+        Ak = kk && !Rk;
+      (0, rk.useEffect)((() => {
+        if (!Ak) return;
+        let kk = null,
+          Rk = null,
+          rk = null;
+        const Tk = () => !document.hasFocus() || document.activeElement instanceof HTMLIFrameElement || (0, wk.getBillingClient)().purchaseUnderWay,
+          Ck = () => {
+            var jk;
+            null === (jk = rk) || void 0 === jk || jk(), rk = null, null !== kk && (clearTimeout(kk), kk = null), null !== Rk && (clearTimeout(Rk), Rk = null)
           },
-          Le = () => {
-            (0, qe.k)(!1), (0, qe.j)(!1), Re(), ee = setTimeout((() => {
-              ee = null, Me = (0, ye.d)((() => {
-                Me = null, te() ? Le() : ((0, qe.k)(!0), Pe = setTimeout((() => {
-                  Pe = null, Me = (0, ye.d)((() => {
-                    Me = null, te() ? Le() : (0, qe.j)(!0)
+          Ek = () => {
+            (0, Yk.n)(!1), (0, Yk.m)(!1), Ck(), kk = setTimeout((() => {
+              kk = null, rk = (0, Qk.d)((() => {
+                rk = null, Tk() ? Ek() : ((0, Yk.n)(!0), Rk = setTimeout((() => {
+                  Rk = null, rk = (0, Qk.d)((() => {
+                    rk = null, Tk() ? Ek() : (0, Yk.m)(!0)
                   }))
-                }), se - le), Promise.resolve().then((() => Ne(7308))).then((ee => {
-                  ee.startBackgroundGameSetup()
-                }), (ee => {
-                  console.warn("Background game setup: its chunk failed to load", ee)
+                }), yk - ck), Promise.resolve().then((() => jk(7281))).then((kk => {
+                  kk.startBackgroundGameSetup()
+                }), (kk => {
+                  console.warn("Background game setup: its chunk failed to load", kk)
                 })))
               }))
-            }), le)
+            }), ck)
           };
-        for (const Ne of Qe) window.addEventListener(Ne, Le, {
+        for (const jk of Uk) window.addEventListener(jk, Ek, {
           capture: !0,
           passive: !0
         });
-        return Le(), () => {
-          for (const ee of Qe) window.removeEventListener(ee, Le, {
+        return Ek(), () => {
+          for (const kk of Uk) window.removeEventListener(kk, Ek, {
             capture: !0
           });
-          Re(), (0, qe.k)(!1), (0, qe.j)(!1)
+          Ck(), (0, Yk.n)(!1), (0, Yk.m)(!1)
         }
-      }), [xe])
+      }), [Ak])
     }
   },
-  13201: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => he,
-      f: () => He,
-      h: () => ue,
-      l: () => de,
-      n: () => Xe,
-      q: () => Ve
+  13105: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Lk,
+      h: () => bk,
+      l: () => Dk,
+      o: () => Ik,
+      s: () => Bk,
+      t: () => dk
     });
-    var Me = Ne(767),
-      qe = Ne(437),
-      ye = Ne(127),
-      Ye = Ne(13210),
-      te = Ne(459);
-    const le = {
-      skyblock: [Ye.e]
+    var rk = jk(782),
+      Yk = jk(446),
+      Qk = jk(152),
+      wk = jk(13113),
+      Tk = jk(472);
+    const ck = {
+      skyblock: [wk.c]
     };
-    var se = Ne(755),
-      Qe = Ne(124),
-      xe = Ne(5119),
-      Re = Ne(37),
-      Le = Ne(2398),
-      me = Ne(3123);
-    const he = {
+    var yk = jk(776),
+      Uk = jk(147),
+      Ak = jk(5114),
+      Ck = jk(39),
+      Ek = jk(2375),
+      Gk = jk(3109);
+    const Lk = {
       listedVariations: null,
-      backgroundImage: xe.r,
+      backgroundImage: Ak.r,
       badges: [],
       category: null,
       title: null,
@@ -359,157 +359,157 @@ export const modules = {
       countdownInformation: null
     };
 
-    function ue(ee, Pe, Ne) {
-      var Me, qe;
-      const ye = Qe.d[ee];
-      return (0, se.B)(ye) ? null : {
-        listedVariations: de(ee),
-        backgroundImage: (0, xe.l)(ee, (0, xe.c)(ye)),
-        badges: (0, Le.filterBadges)(ye.badges),
-        category: ye.type,
-        title: Ne(ye.title),
-        variationTitle: ye.variationTitle ? Ne(ye.variationTitle) : null,
-        description: Ne(ye.description),
+    function Dk(kk, Rk, jk) {
+      var rk, Yk;
+      const Qk = Uk.c[kk];
+      return (0, yk.B)(Qk) ? null : {
+        listedVariations: Ik(kk),
+        backgroundImage: (0, Ak.j)(kk, (0, Ak.c)(Qk)),
+        badges: (0, Ek.filterBadges)(Qk.badges),
+        category: Qk.type,
+        title: jk(Qk.title),
+        variationTitle: Qk.variationTitle ? jk(Qk.variationTitle) : null,
+        description: jk(Qk.description),
         ownerSocialPreviewWithoutLocation: null,
-        ccu: null !== Pe ? null !== (Me = Pe[ee]) && void 0 !== Me ? Me : 0 : null,
+        ccu: null !== Rk ? null !== (rk = Rk[kk]) && void 0 !== rk ? rk : 0 : null,
         favourites: null,
         isFavourite: null,
-        useRejoinLastLobbyButton: ye.useRejoinLastLobbyButton,
-        showWorldsInsteadOfCustomLobbies: ye.showWorldsInsteadOfCustomLobbies,
-        canCreateCustomLobbies: null === (qe = ye.canCreateCustomLobbies) || void 0 === qe || qe,
-        countdownInformation: (0, me.h)(ee)
+        useRejoinLastLobbyButton: Qk.useRejoinLastLobbyButton,
+        showWorldsInsteadOfCustomLobbies: Qk.showWorldsInsteadOfCustomLobbies,
+        canCreateCustomLobbies: null === (Yk = Qk.canCreateCustomLobbies) || void 0 === Yk || Yk,
+        countdownInformation: (0, Gk.j)(kk)
       }
     }
 
-    function He(ee, Pe) {
-      const Ne = Qe.i[ee.schematicId];
+    function bk(kk, Rk) {
+      const jk = Uk.f[kk.schematicId];
       return {
         listedVariations: [],
-        backgroundImage: (0, xe.g)(ee, "large"),
+        backgroundImage: (0, Ak.g)(kk, "large"),
         badges: [],
-        category: ee.gameCategory,
-        title: void 0 !== (null === Ne || void 0 === Ne ? void 0 : Ne.title) ? Pe(Ne.title) : ee.name,
+        category: kk.gameCategory,
+        title: void 0 !== (null === jk || void 0 === jk ? void 0 : jk.title) ? Rk(jk.title) : kk.name,
         variationTitle: null,
-        description: void 0 !== (null === Ne || void 0 === Ne ? void 0 : Ne.description) ? Pe(Ne.description) : ee.description,
-        ownerSocialPreviewWithoutLocation: "owner" in ee ? ee.owner : null,
-        ccu: ee.ccu,
-        favourites: ee.favourites,
+        description: void 0 !== (null === jk || void 0 === jk ? void 0 : jk.description) ? Rk(jk.description) : kk.description,
+        ownerSocialPreviewWithoutLocation: "owner" in kk ? kk.owner : null,
+        ccu: kk.ccu,
+        favourites: kk.favourites,
         isFavourite: null,
-        useRejoinLastLobbyButton: "persistWorld" in ee ? ee.persistWorld : null,
+        useRejoinLastLobbyButton: "persistWorld" in kk ? kk.persistWorld : null,
         showWorldsInsteadOfCustomLobbies: !1,
         canCreateCustomLobbies: !0,
         countdownInformation: null
       }
     }
 
-    function Xe(ee, Pe, Ne, ye) {
-      var Ye;
-      const te = ee => {
-          const Ne = (0, Me.w)(ee),
-            qe = Pe.find((Pe => "custom" === Pe.type ? Pe.schematicId === Ne : Pe.gameNameWithVariation === ee));
-          return qe ? [...qe.recentLobbies] : []
+    function Bk(kk, Rk, jk, Qk) {
+      var wk;
+      const Tk = kk => {
+          const jk = (0, rk.t)(kk),
+            Yk = Rk.find((Rk => "custom" === Rk.type ? Rk.schematicId === jk : Rk.gameNameWithVariation === kk));
+          return Yk ? [...Yk.recentLobbies] : []
         },
-        le = (0, Le.getRecentGameNameWithVariationLobbiesKey)(ee),
-        se = null !== (Ye = Re.k.getItem(le)) && void 0 !== Ye ? Ye : [],
-        Qe = [...te(ee), ...se],
-        xe = [];
-      for (const Me of Qe)(0, qe.z)(Me) && !xe.includes(Me) && xe.push(Me);
-      let me = Qe;
-      if (Ne) {
-        const ee = te("classic_worlds"),
-          Pe = Qe.filter((Pe => !ee.includes(Pe)));
-        me = [...ee, ...Pe]
+        ck = (0, Ek.getRecentGameNameWithVariationLobbiesKey)(kk),
+        yk = null !== (wk = Ck.k.getItem(ck)) && void 0 !== wk ? wk : [],
+        Uk = [...Tk(kk), ...yk],
+        Ak = [];
+      for (const rk of Uk)(0, Yk.F)(rk) && !Ak.includes(rk) && Ak.push(rk);
+      let Gk = Uk;
+      if (jk) {
+        const kk = Tk("classic_worlds"),
+          Rk = Uk.filter((Rk => !kk.includes(Rk)));
+        Gk = [...kk, ...Rk]
       }
-      const he = [],
-        ue = !1 === ye ? [] : me;
-      for (const Me of ue)(0, qe.z)(Me) || he.includes(Me) || he.push(Me);
+      const Lk = [],
+        Dk = !1 === Qk ? [] : Gk;
+      for (const rk of Dk)(0, Yk.F)(rk) || Lk.includes(rk) || Lk.push(rk);
       return {
-        recentlyPlayedPublicLobbies: xe,
-        recentlyPlayedCustomLobbies: he
+        recentlyPlayedPublicLobbies: Ak,
+        recentlyPlayedCustomLobbies: Lk
       }
     }
 
-    function de(ee) {
-      var Pe, Ne, Me;
-      return null !== (Pe = null !== (Ne = (0, ye.j)() ? function(ee) {
-        for (const [Pe, Ne] of Object.entries(le)) {
-          const Me = [Pe, ...Ne.map((ee => (0, te.Nb)(Pe, ee)))];
-          if (Me.includes(ee)) return Me
+    function Ik(kk) {
+      var Rk, jk, rk;
+      return null !== (Rk = null !== (jk = (0, Qk.i)() ? function(kk) {
+        for (const [Rk, jk] of Object.entries(ck)) {
+          const rk = [Rk, ...jk.map((kk => (0, Tk.Rb)(Rk, kk)))];
+          if (rk.includes(kk)) return rk
         }
         return null
-      }(ee) : null) && void 0 !== Ne ? Ne : null === (Me = Qe.d[ee]) || void 0 === Me ? void 0 : Me.listedVariations) && void 0 !== Pe ? Pe : null
+      }(kk) : null) && void 0 !== jk ? jk : null === (rk = Uk.c[kk]) || void 0 === rk ? void 0 : rk.listedVariations) && void 0 !== Rk ? Rk : null
     }
 
-    function Ve(ee) {
-      var Pe, Ne;
-      const Me = de(ee);
-      if (!Me || 0 === Me.length || Me.includes(ee)) return ee;
-      const qe = Re.k.getItem((0, me.l)(ee));
-      return qe && Me.includes(qe) ? qe : null !== (Pe = null === (Ne = Qe.d[ee]) || void 0 === Ne ? void 0 : Ne.defaultListedVariation) && void 0 !== Pe ? Pe : Me[0]
+    function dk(kk) {
+      var Rk, jk;
+      const rk = Ik(kk);
+      if (!rk || 0 === rk.length || rk.includes(kk)) return kk;
+      const Yk = Ck.k.getItem((0, Gk.n)(kk));
+      return Yk && rk.includes(Yk) ? Yk : null !== (Rk = null === (jk = Uk.c[kk]) || void 0 === jk ? void 0 : jk.defaultListedVariation) && void 0 !== Rk ? Rk : rk[0]
     }
   },
-  38399: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => se
+  38606: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => yk
     });
-    var Me = Ne(64),
-      qe = Ne(23),
-      ye = Ne(1535),
-      Ye = Ne(5023),
-      te = Ne(4525),
-      le = Ne(1411);
+    var rk = jk(76),
+      Yk = jk(21),
+      Qk = jk(1528),
+      wk = jk(5029),
+      Tk = jk(4553),
+      ck = jk(1413);
 
-    function se(ee) {
-      var Pe, Ne;
+    function yk(kk) {
+      var Rk, jk;
       let {
-        page: Me
-      } = ee;
+        page: rk
+      } = kk;
       const {
-        t: Ye
-      } = (0, ye.D)(), {
-        gameState: se
-      } = (0, qe.m)(["gameState"]), xe = null === (Pe = (0, te.p)()) || void 0 === Pe || null === (Ne = Pe.pageTitles) || void 0 === Ne ? void 0 : Ne[Me];
-      return void 0 === xe || "inGame" === se ? null : (0, le.jsx)(Qe, {
-        text: Ye(xe)
+        t: wk
+      } = (0, Qk.D)(), {
+        gameState: yk
+      } = (0, Yk.p)(["gameState"]), Ak = null === (Rk = (0, Tk.n)()) || void 0 === Rk || null === (jk = Rk.pageTitles) || void 0 === jk ? void 0 : jk[rk];
+      return void 0 === Ak || "inGame" === yk ? null : (0, ck.jsx)(Uk, {
+        text: wk(Ak)
       })
     }
 
-    function Qe(ee) {
+    function Uk(kk) {
       let {
-        text: Pe
-      } = ee;
-      const Ne = (0, Me.useRef)(null);
-      return (0, Ye.b)(Ne, {
+        text: Rk
+      } = kk;
+      const jk = (0, rk.useRef)(null);
+      return (0, wk.e)(jk, {
         minScale: .7,
         tooLong: "hide"
-      }), (0, le.jsx)("h1", {
-        ref: Ne,
+      }), (0, ck.jsx)("h1", {
+        ref: jk,
         className: "HomeDesignPageTitle",
-        children: Pe
+        children: Rk
       })
     }
   },
-  38397: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      default: () => rq,
-      shippedHomeDesignId: () => Bq
+  38600: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      default: () => uY,
+      shippedHomeDesignId: () => PY
     });
-    var Me = Ne(449),
-      qe = Ne(1373),
-      ye = Ne.n(qe),
-      Ye = Ne(64),
-      te = Ne(2034),
-      le = Ne(23),
-      se = Ne(1381),
-      Qe = Ne(1389),
-      xe = Ne(2398),
-      Re = Ne(5706),
-      Le = Ne(6113),
-      me = Ne(1427),
-      he = Ne(1159),
-      ue = Ne(1449);
-    const He = 16,
-      Xe = {
+    var rk = jk(460),
+      Yk = jk(1383),
+      Qk = jk.n(Yk),
+      wk = jk(76),
+      Tk = jk(2044),
+      ck = jk(21),
+      yk = jk(1386),
+      Uk = jk(1397),
+      Ak = jk(2375),
+      Ck = jk(5668),
+      Ek = jk(6086),
+      Gk = jk(1426),
+      Lk = jk(1178),
+      Dk = jk(1445);
+    const bk = 16,
+      Bk = {
         "320x50": [320, 50],
         "320x100": [320, 100],
         "300x250": [300, 250],
@@ -517,522 +517,522 @@ export const modules = {
         "160x600": [160, 600]
       };
 
-    function de(ee, Pe) {
-      return Pe.tab + Pe.down + Xe[ee][1]
+    function Ik(kk, Rk) {
+      return Rk.tab + Rk.down + Bk[kk][1]
     }
 
-    function Ve(ee, Pe) {
-      return He + de(ee, Pe)
+    function dk(kk, Rk) {
+      return bk + Ik(kk, Rk)
     }
 
-    function Fe(ee, Pe) {
-      return Xe[ee][0] + 32 <= Pe
+    function lk(kk, Rk) {
+      return Bk[kk][0] + 32 <= Rk
     }
 
-    function Se(ee, Pe, Ne, Me) {
-      let qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "on",
-        ye = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Pe;
-      const Ye = (0, ue.e)(Pe, Ne),
-        te = "off" === qe ? null : function(ee, Pe, Ne, Me) {
-          var qe;
-          return null !== (qe = ("tablet" === ee ? ["728x90", "320x100", "320x50"] : ["320x50"]).find((ee => Xe[ee][0] + Me.across <= Pe && Xe[ee][1] <= .2 * Ne && de(ee, Me) <= .3 * Ne))) && void 0 !== qe ? qe : null
-        }(ee, ye, Ne, Me);
-      if (!Ye) {
-        const Pe = "tablet" === ee ? "fitBox" : null;
-        if ("railInstead" === qe && "tablet" === ee && 664 <= Ne) return {
+    function Sk(kk, Rk, jk, rk) {
+      let Yk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "on",
+        Qk = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Rk;
+      const wk = (0, Dk.g)(Rk, jk),
+        Tk = "off" === Yk ? null : function(kk, Rk, jk, rk) {
+          var Yk;
+          return null !== (Yk = ("tablet" === kk ? ["728x90", "320x100", "320x50"] : ["320x50"]).find((kk => Bk[kk][0] + rk.across <= Rk && Bk[kk][1] <= .2 * jk && Ik(kk, rk) <= .3 * jk))) && void 0 !== Yk ? Yk : null
+        }(kk, Qk, jk, rk);
+      if (!wk) {
+        const Rk = "tablet" === kk ? "fitBox" : null;
+        if ("railInstead" === Yk && "tablet" === kk && 664 <= jk) return {
           anchor: null,
           rail: "160x600",
           inFlow: null,
           tile: "native",
-          page: Pe
+          page: Rk
         };
-        const ye = null === te ? 0 : Ve(te, Me);
+        const Qk = null === Tk ? 0 : dk(Tk, rk);
         return {
-          anchor: te,
-          rail: "tablet" === ee && 664 + ye <= Ne ? "160x600" : null,
+          anchor: Tk,
+          rail: "tablet" === kk && 664 + Qk <= jk ? "160x600" : null,
           inFlow: null,
           tile: "native",
-          page: Pe
+          page: Rk
         }
       }
-      let le = null;
-      return "tablet" === ee && Fe("728x90", Pe) ? le = "728x90" : Fe("320x100", Pe) && (le = "320x100"), {
-        anchor: te,
+      let ck = null;
+      return "tablet" === kk && lk("728x90", Rk) ? ck = "728x90" : lk("320x100", Rk) && (ck = "320x100"), {
+        anchor: Tk,
         rail: null,
-        inFlow: le,
+        inFlow: ck,
         tile: "native",
         page: null
       }
     }
-    var Ze = Ne(4525),
-      je = Ne(1289),
-      Ke = Ne(1411);
-    const ze = {
+    var qk = jk(4553),
+      nk = jk(1301),
+      Kk = jk(1413);
+    const ak = {
       adType: "leaderboard",
       adId: 3,
       adAlias: "banner_homepage"
     };
 
-    function We(ee, Pe) {
-      var Ne, Me, qe;
-      const ye = "/" === (0, te.s)().pathname && null !== (Ne = null === (Me = (0, Ze.p)()) || void 0 === Me || null === (qe = Me.ads) || void 0 === qe ? void 0 : qe.anchor) && void 0 !== Ne ? Ne : "on";
-      return (0, he.l)(((Ne, Me) => null === Pe ? "none" : function(ee, Pe, Ne, Me, qe, ye, Ye) {
-        var te;
-        return "desktop" === ee ? "none" : null !== (te = Se(ee, Ne, Me, qe, ye, Ye)[Pe]) && void 0 !== te ? te : "none"
-      }((0, je.e)(), "anchor", Ne, Me, ee, ye, Pe)), [ee, ye, Pe])
+    function pk(kk, Rk) {
+      var jk, rk, Yk;
+      const Qk = "/" === (0, Tk.v)().pathname && null !== (jk = null === (rk = (0, qk.n)()) || void 0 === rk || null === (Yk = rk.ads) || void 0 === Yk ? void 0 : Yk.anchor) && void 0 !== jk ? jk : "on";
+      return (0, Lk.o)(((jk, rk) => null === Rk ? "none" : function(kk, Rk, jk, rk, Yk, Qk, wk) {
+        var Tk;
+        return "desktop" === kk ? "none" : null !== (Tk = Sk(kk, jk, rk, Yk, Qk, wk)[Rk]) && void 0 !== Tk ? Tk : "none"
+      }((0, nk.e)(), "anchor", jk, rk, kk, Qk, Rk)), [kk, Qk, Rk])
     }
 
-    function ke(ee) {
-      var Pe, Ne;
+    function zk(kk) {
+      var Rk, jk;
       let {
-        covered: qe = !1
-      } = ee;
-      const te = function() {
+        covered: Yk = !1
+      } = kk;
+      const Tk = function() {
           const {
-            hideAds: ee
-          } = (0, le.m)(["hideAds"]), Pe = (0, Qe.j)((0, se.n)(), Me.k.SEASON_PASS);
-          return (0, me.d)() && !ee && !Pe
+            hideAds: kk
+          } = (0, ck.p)(["hideAds"]), Rk = (0, Uk.h)((0, yk.l)(), rk.r.SEASON_PASS);
+          return (0, Gk.b)() && !kk && !Rk
         }(),
-        he = function() {
-          var ee, Pe;
+        Lk = function() {
+          var kk, Rk;
           const {
-            menuCoversPage: Ne,
-            gameState: Me
-          } = (0, le.m)(["menuCoversPage", "gameState"]), qe = (0, se.k)();
-          return (!0 === (null === (ee = (0, Ze.p)()) || void 0 === ee || null === (Pe = ee.ads) || void 0 === Pe ? void 0 : Pe.everyPage) || !qe && !Ne) && ("landingPage" === Me || "studio" === Me)
+            menuCoversPage: jk,
+            gameState: rk
+          } = (0, ck.p)(["menuCoversPage", "gameState"]), Yk = (0, yk.k)();
+          return (!0 === (null === (kk = (0, qk.n)()) || void 0 === kk || null === (Rk = kk.ads) || void 0 === Rk ? void 0 : Rk.everyPage) || !Yk && !jk) && ("landingPage" === rk || "studio" === rk)
         }(),
-        ue = (0, Ye.useRef)(null),
-        de = (0, Ye.useRef)(null),
-        Fe = function(ee, Pe) {
-          const [Ne, Me] = (0, Ye.useState)(null);
-          return (0, Ye.useEffect)((() => {
-            const Ne = ee.current,
-              qe = Pe.current;
-            let ye = 0,
-              Ye = 0;
-            const te = new ResizeObserver((ee => {
-              for (const Pe of ee) Pe.target === Ne ? ye = Pe.contentRect.width : Ye = Pe.contentRect.width;
-              ye > 0 && Ye > 0 && Me((ee => (null === ee || void 0 === ee ? void 0 : ee.band) === ye && ee.remPx === Ye ? ee : {
-                band: ye,
-                remPx: Ye
+        Dk = (0, wk.useRef)(null),
+        Ik = (0, wk.useRef)(null),
+        lk = function(kk, Rk) {
+          const [jk, rk] = (0, wk.useState)(null);
+          return (0, wk.useEffect)((() => {
+            const jk = kk.current,
+              Yk = Rk.current;
+            let Qk = 0,
+              wk = 0;
+            const Tk = new ResizeObserver((kk => {
+              for (const Rk of kk) Rk.target === jk ? Qk = Rk.contentRect.width : wk = Rk.contentRect.width;
+              Qk > 0 && wk > 0 && rk((kk => (null === kk || void 0 === kk ? void 0 : kk.band) === Qk && kk.remPx === wk ? kk : {
+                band: Qk,
+                remPx: wk
               }))
             }));
-            return te.observe(Ne), te.observe(qe), () => {
-              te.disconnect()
+            return Tk.observe(jk), Tk.observe(Yk), () => {
+              Tk.disconnect()
             }
-          }), [ee, Pe]), Ne
-        }(ue, de),
-        [Se] = (0, Ye.useState)(xe.getRemInPx),
-        je = (ke = null !== (Pe = null === Fe || void 0 === Fe ? void 0 : Fe.remPx) && void 0 !== Pe ? Pe : Se, (0, Ye.useMemo)((() => (0, Le.c)(ke, .5)), [ke]));
-      var ke;
-      const De = We(je, null !== (Ne = null === Fe || void 0 === Fe ? void 0 : Fe.band) && void 0 !== Ne ? Ne : null),
-        Je = te && "none" !== De,
-        ve = Je ? Ve(De, je) : null,
-        [pe, Ae] = "none" === De ? [0, 0] : function(ee) {
-          return Xe[ee]
-        }(De),
-        ne = Math.ceil(pe + je.across),
-        Ue = Math.ceil(Ae + je.down),
-        we = (0, Ye.useMemo)((() => ({
+          }), [kk, Rk]), jk
+        }(Dk, Ik),
+        [Sk] = (0, wk.useState)(Ak.getRemInPx),
+        nk = (zk = null !== (Rk = null === lk || void 0 === lk ? void 0 : lk.remPx) && void 0 !== Rk ? Rk : Sk, (0, wk.useMemo)((() => (0, Ek.b)(zk, .5)), [zk]));
+      var zk;
+      const Fk = pk(nk, null !== (jk = null === lk || void 0 === lk ? void 0 : lk.band) && void 0 !== jk ? jk : null),
+        Hk = Tk && "none" !== Fk,
+        Zk = Hk ? dk(Fk, nk) : null,
+        [tk, Xk] = "none" === Fk ? [0, 0] : function(kk) {
+          return Bk[kk]
+        }(Fk),
+        xk = Math.ceil(tk + nk.across),
+        Jk = Math.ceil(Xk + nk.down),
+        Nk = (0, wk.useMemo)((() => ({
           maxDims: {
-            width: ne,
-            height: Ue
+            width: xk,
+            height: Jk
           }
-        })), [ne, Ue]),
-        Ee = (0, Ye.useRef)(null),
-        Te = (0, Ye.useRef)(null),
-        oe = (0, Ye.useRef)(null),
-        ge = (0, Ye.useCallback)((ee => {
-          var Pe;
-          const Ne = Te.current,
-            Me = Ee.current,
-            qe = ue.current;
-          if (null === Ne || null === Me || null === qe) return;
-          let ye = null;
-          if (null !== ee) {
-            var Ye;
-            const Pe = Me.getBoundingClientRect(),
+        })), [xk, Jk]),
+        vk = (0, wk.useRef)(null),
+        fk = (0, wk.useRef)(null),
+        ik = (0, wk.useRef)(null),
+        Vk = (0, wk.useCallback)((kk => {
+          var Rk;
+          const jk = fk.current,
+            rk = vk.current,
+            Yk = Dk.current;
+          if (null === jk || null === rk || null === Yk) return;
+          let Qk = null;
+          if (null !== kk) {
+            var wk;
+            const Rk = rk.getBoundingClientRect(),
               {
-                ad: Ne
-              } = ee,
-              te = null !== (Ye = ee.tab) && void 0 !== Ye ? Ye : Ne,
-              le = Math.min(Ne.left, te.left) - He,
-              se = Math.min(Ne.top, te.top) - He,
-              Qe = Math.min(Ne.bottom + He, qe.getBoundingClientRect().bottom);
-            ye = {
-              left: le - Pe.left,
-              top: se - Pe.top,
-              width: Math.max(Ne.right, te.right) + He - le,
-              height: Qe - se
+                ad: jk
+              } = kk,
+              Tk = null !== (wk = kk.tab) && void 0 !== wk ? wk : jk,
+              ck = Math.min(jk.left, Tk.left) - bk,
+              yk = Math.min(jk.top, Tk.top) - bk,
+              Uk = Math.min(jk.bottom + bk, Yk.getBoundingClientRect().bottom);
+            Qk = {
+              left: ck - Rk.left,
+              top: yk - Rk.top,
+              width: Math.max(jk.right, Tk.right) + bk - ck,
+              height: Uk - yk
             }
           }
-          const te = null === ye ? "none" : `${ye.left} ${ye.top} ${ye.width} ${ye.height}`;
-          (null === (Pe = oe.current) || void 0 === Pe ? void 0 : Pe.ring) === Ne && oe.current.place === te || (oe.current = {
-            ring: Ne,
-            place: te
-          }, null !== ye ? (Ne.style.display = "", Ne.style.left = `${ye.left}px`, Ne.style.top = `${ye.top}px`, Ne.style.width = `${ye.width}px`, Ne.style.height = `${ye.height}px`) : Ne.style.display = "none")
+          const Tk = null === Qk ? "none" : `${Qk.left} ${Qk.top} ${Qk.width} ${Qk.height}`;
+          (null === (Rk = ik.current) || void 0 === Rk ? void 0 : Rk.ring) === jk && ik.current.place === Tk || (ik.current = {
+            ring: jk,
+            place: Tk
+          }, null !== Qk ? (jk.style.display = "", jk.style.left = `${Qk.left}px`, jk.style.top = `${Qk.top}px`, jk.style.width = `${Qk.width}px`, jk.style.height = `${Qk.height}px`) : jk.style.display = "none")
         }), []);
-      return (0, Ye.useLayoutEffect)((() => {
-        const ee = document.documentElement.classList;
-        return ee.add("HomeDesignAnchorAd"), () => {
-          ee.remove("HomeDesignAnchorAd")
+      return (0, wk.useLayoutEffect)((() => {
+        const kk = document.documentElement.classList;
+        return kk.add("HomeDesignAnchorAd"), () => {
+          kk.remove("HomeDesignAnchorAd")
         }
-      }), []), (0, Ye.useLayoutEffect)((() => {
-        if (null === ve) return;
-        const ee = document.documentElement.style;
-        return ee.setProperty("--home-ad-anchor-clearance", `calc(${ve}px + var(--home-ad-foot))`), () => {
-          ee.removeProperty("--home-ad-anchor-clearance")
+      }), []), (0, wk.useLayoutEffect)((() => {
+        if (null === Zk) return;
+        const kk = document.documentElement.style;
+        return kk.setProperty("--home-ad-anchor-clearance", `calc(${Zk}px + var(--home-ad-foot))`), () => {
+          kk.removeProperty("--home-ad-anchor-clearance")
         }
-      }), [ve]), (0, Ke.jsxs)("aside", {
-        ref: ue,
-        className: ye()("HomeDesignAd", "HomeDesignAd-anchor", {
-          HomeDesignAdHidden: !Je || !he
+      }), [Zk]), (0, Kk.jsxs)("aside", {
+        ref: Dk,
+        className: Qk()("HomeDesignAd", "HomeDesignAd-anchor", {
+          HomeDesignAdHidden: !Hk || !Lk
         }),
-        "aria-label": Je ? "Advertisement" : void 0,
-        children: [(0, Ke.jsx)("span", {
-          ref: de,
+        "aria-label": Hk ? "Advertisement" : void 0,
+        children: [(0, Kk.jsx)("span", {
+          ref: Ik,
           className: "HomeDesignAdRemProbe"
-        }), Je && (0, Ke.jsxs)("div", {
-          ref: Ee,
+        }), Hk && (0, Kk.jsxs)("div", {
+          ref: vk,
           className: "HomeDesignAdHolder",
-          children: [(0, Ke.jsx)("div", {
-            ref: Te,
+          children: [(0, Kk.jsx)("div", {
+            ref: fk,
             className: "HomeDesignAdRing"
-          }), (0, Ke.jsx)(Re.e, {
-            info: ze,
-            sizeInfo: we,
-            showing: he,
-            covered: qe,
+          }), (0, Kk.jsx)(Ck.d, {
+            info: ak,
+            sizeInfo: Nk,
+            showing: Lk,
+            covered: Yk,
             verticalAlign: "end",
             horizontalAlign: "center",
             noFillShowBloxdAdProbability: 0,
             extraContrastBackgroundBox: "bottom",
             contrastFrameScale: .5,
             holdFramedSize: !0,
-            onFramedAd: ge
+            onFramedAd: Vk
           })]
         })]
       })
     }
-    var De = Ne(80),
-      Je = Ne(5372),
-      ve = Ne(7219),
-      pe = Ne(6617),
-      Ae = Ne(6622),
-      ne = Ne(38399),
-      Ue = Ne(1968),
-      we = Ne(5490),
-      Ee = (Ne(38408), Ne(2212)),
-      Te = Ne(38416);
+    var Fk = jk(94),
+      Hk = jk(5349),
+      Zk = jk(7183),
+      tk = jk(6591),
+      Xk = jk(6600),
+      xk = jk(38606),
+      Jk = jk(1967),
+      Nk = jk(5469),
+      vk = (jk(38610), jk(2205)),
+      fk = jk(38617);
 
-    function oe() {
-      return (0, Ee.k)(), (0, Ke.jsx)("div", {
+    function ik() {
+      return (0, vk.g)(), (0, Kk.jsx)("div", {
         className: "SocialMenu PartyHomeOldPage",
-        children: (0, Ke.jsx)("div", {
+        children: (0, Kk.jsx)("div", {
           className: "SocialMenuSide",
-          children: (0, Ke.jsx)(Te.b, {})
+          children: (0, Kk.jsx)(fk.b, {})
         })
       })
     }
-    let ge = !1;
-    const Ge = new Set;
+    let Vk = !1;
+    const sk = new Set;
 
-    function re(ee) {
-      ge = ee;
-      for (const Pe of Ge) Pe()
+    function uk(kk) {
+      Vk = kk;
+      for (const Rk of sk) Rk()
     }
 
-    function Be() {
-      se.h.close(), re(!0)
+    function Pk() {
+      yk.g.close(), uk(!0)
     }
 
-    function Ce() {
-      re(!1)
+    function mk() {
+      uk(!1)
     }
 
-    function fe() {
-      const [ee, Pe] = (0, Ye.useState)(ge);
-      return (0, Ye.useEffect)((() => {
-        const ee = () => {
-          Pe(ge)
+    function hk() {
+      const [kk, Rk] = (0, wk.useState)(Vk);
+      return (0, wk.useEffect)((() => {
+        const kk = () => {
+          Rk(Vk)
         };
-        return Ge.add(ee), ee(), () => {
-          Ge.delete(ee)
+        return sk.add(kk), kk(), () => {
+          sk.delete(kk)
         }
-      }), []), ee
+      }), []), kk
     }
 
-    function Ie() {
-      var ee;
-      const Pe = fe();
-      (0, Ye.useLayoutEffect)((() => {
-        if (Pe) return le.d.set({
+    function gk() {
+      var kk;
+      const Rk = hk();
+      (0, wk.useLayoutEffect)((() => {
+        if (Rk) return ck.c.set({
           menuCoversPage: !0
         }), () => {
-          le.d.set({
+          ck.c.set({
             menuCoversPage: !1
           })
         }
-      }), [Pe]);
-      const Ne = !0 === (null === (ee = (0, Ze.p)()) || void 0 === ee ? void 0 : ee.partyPageUnderPopups),
-        Me = (0, se.s)(),
-        qe = (0, Ye.useRef)(Me);
-      return (0, Ye.useEffect)((() => {
-        const ee = null === qe.current && null !== Me;
-        qe.current = Me, Pe && Ne && ee && Ce()
-      }), [Pe, Ne, Me]), Pe ? (0, De.createPortal)((0, Ke.jsxs)("div", {
+      }), [Rk]);
+      const jk = !0 === (null === (kk = (0, qk.n)()) || void 0 === kk ? void 0 : kk.partyPageUnderPopups),
+        rk = (0, yk.o)(),
+        Yk = (0, wk.useRef)(rk);
+      return (0, wk.useEffect)((() => {
+        const kk = null === Yk.current && null !== rk;
+        Yk.current = rk, Rk && jk && kk && mk()
+      }), [Rk, jk, rk]), Rk ? (0, Fk.createPortal)((0, Kk.jsxs)("div", {
         className: "H16PartyPage",
-        children: [(0, Ke.jsxs)("div", {
+        children: [(0, Kk.jsxs)("div", {
           className: "H16PartyPageBody",
-          children: [(0, we.e)() && (0, Ke.jsx)(oe, {}), !(0, we.e)() && (0, Ke.jsx)(Je.c, {
-            close: Ce,
+          children: [(0, Nk.b)() && (0, Kk.jsx)(ik, {}), !(0, Nk.b)() && (0, Kk.jsx)(Hk.e, {
+            close: mk,
             error: null,
-            partyTop: (0, Ke.jsx)(ve.c, {
+            partyTop: (0, Kk.jsx)(Zk.c, {
               onPartyPage: !0
             }),
-            givesWay: !Ne
+            givesWay: !jk
           })]
-        }), (0, Ke.jsx)(ne.c, {
+        }), (0, Kk.jsx)(xk.d, {
           page: "party"
-        }), (0, Ke.jsx)(Ae.c, {
+        }), (0, Kk.jsx)(Xk.d, {
           inPage: !0
-        }), (0, Ke.jsx)(pe.g, {
+        }), (0, Kk.jsx)(tk.f, {
           overMenu: !0,
-          onClick: Ce,
+          onClick: mk,
           balance: !1
         })]
-      }), Ne ? (0, Ue.e)() : document.body) : null
+      }), jk ? (0, Jk.d)() : document.body) : null
     }
-    var ie = Ne(2960);
-    let Oe = !1;
-    const ce = new Set;
+    var ek = jk(2910);
+    let Wk = !1;
+    const Ok = new Set;
 
-    function ae(ee) {
-      Oe = ee;
-      for (const Pe of ce) Pe()
-    }
-
-    function be() {
-      ae(!1)
+    function Mk(kk) {
+      Wk = kk;
+      for (const Rk of Ok) Rk()
     }
 
-    function eP() {
-      const [ee, Pe] = (0, Ye.useState)(Oe);
-      return (0, Ye.useEffect)((() => {
-        const ee = () => {
-          Pe(Oe)
+    function kR() {
+      Mk(!1)
+    }
+
+    function RR() {
+      const [kk, Rk] = (0, wk.useState)(Wk);
+      return (0, wk.useEffect)((() => {
+        const kk = () => {
+          Rk(Wk)
         };
-        return ce.add(ee), ee(), () => {
-          ce.delete(ee)
+        return Ok.add(kk), kk(), () => {
+          Ok.delete(kk)
         }
-      }), []), ee
+      }), []), kk
     }
 
-    function PP() {
-      const ee = eP(),
-        Pe = (0, Ye.useRef)(null);
-      return (0, Ye.useLayoutEffect)((() => {
-        if (ee) return le.d.set({
+    function jR() {
+      const kk = RR(),
+        Rk = (0, wk.useRef)(null);
+      return (0, wk.useLayoutEffect)((() => {
+        if (kk) return ck.c.set({
           menuCoversPage: !0
         }), () => {
-          le.d.set({
+          ck.c.set({
             menuCoversPage: !1
           })
         }
-      }), [ee]), ee ? (0, De.createPortal)((0, Ke.jsxs)("div", {
+      }), [kk]), kk ? (0, Fk.createPortal)((0, Kk.jsxs)("div", {
         className: "H20AlertsPage",
-        children: [(0, Ke.jsx)(ie.c, {
-          containerRef: Pe,
+        children: [(0, Kk.jsx)(ek.b, {
+          containerRef: Rk,
           anchor: null,
-          close: be
-        }), (0, Ke.jsx)(pe.g, {
+          close: kR
+        }), (0, Kk.jsx)(tk.f, {
           overMenu: !0,
-          onClick: be
+          onClick: kR
         })]
-      }), (0, Ue.e)()) : null
+      }), (0, Jk.d)()) : null
     }
-    var NP = Ne(4464),
-      MP = Ne(4456),
-      qP = Ne(948),
-      yP = Ne(38421),
-      YP = Ne(2028),
-      tP = Ne(6135),
-      lP = Ne(4499),
-      sP = Ne(6141);
-    let QP = 0;
-    var xP = Ne(846),
-      RP = Ne(2987),
-      LP = Ne(99),
-      mP = Ne(2939),
-      hP = Ne(3228),
-      uP = Ne(1834),
-      HP = Ne(3129),
-      XP = Ne(4407),
-      dP = Ne(3235),
-      VP = Ne(4534),
-      FP = Ne(6776),
-      SP = Ne(4471),
-      ZP = Ne(1535),
-      jP = Ne(5113),
-      KP = Ne(5338),
-      zP = Ne(5318);
-    const WP = 2 * Math.PI * 13;
+    var rR = jk(4494),
+      YR = jk(4490),
+      QR = jk(961),
+      wR = jk(38625),
+      TR = jk(2034),
+      cR = jk(6103),
+      yR = jk(4523),
+      UR = jk(6105);
+    let AR = 0;
+    var CR = jk(835),
+      ER = jk(2949),
+      GR = jk(117),
+      LR = jk(2881),
+      DR = jk(3212),
+      bR = jk(1828),
+      BR = jk(3112),
+      IR = jk(4449),
+      dR = jk(3224),
+      lR = jk(4561),
+      SR = jk(6733),
+      qR = jk(4496),
+      nR = jk(1528),
+      KR = jk(5110),
+      aR = jk(5323),
+      pR = jk(5307);
+    const zR = 2 * Math.PI * 13;
 
-    function kP(ee) {
+    function FR(kk) {
       let {
-        pass: Pe
-      } = ee;
-      return (0, Ke.jsxs)("span", {
+        pass: Rk
+      } = kk;
+      return (0, Kk.jsxs)("span", {
         className: "H1PassRing",
         role: "img",
-        "aria-label": `Tier ${Pe.tier}`,
-        children: [(0, Ke.jsxs)("svg", {
+        "aria-label": `Tier ${Rk.tier}`,
+        children: [(0, Kk.jsxs)("svg", {
           viewBox: "0 0 32 32",
           "aria-hidden": "true",
-          children: [(0, Ke.jsx)("circle", {
+          children: [(0, Kk.jsx)("circle", {
             className: "H1PassRingTrack",
             cx: "16",
             cy: "16",
             r: 13
-          }), (0, Ke.jsx)("circle", {
+          }), (0, Kk.jsx)("circle", {
             className: "H1PassRingFill",
             cx: "16",
             cy: "16",
             r: 13,
-            strokeDasharray: `${WP*Pe.progress} ${WP}`,
+            strokeDasharray: `${zR*Rk.progress} ${zR}`,
             transform: "rotate(-90 16 16)"
           })]
-        }), (0, Ke.jsx)("span", {
+        }), (0, Kk.jsx)("span", {
           className: "H1PassRingTier",
-          children: Pe.tier
+          children: Rk.tier
         })]
       })
     }
 
-    function DP(ee, Pe, Ne) {
-      uP.NotificationProvider.showCustomPopup({
-        body: () => (0, Ke.jsx)(XP.d, {
-          title: ee,
-          subtitle: Pe,
-          links: Ne
+    function HR(kk, Rk, jk) {
+      bR.NotificationProvider.showCustomPopup({
+        body: () => (0, Kk.jsx)(IR.b, {
+          title: kk,
+          subtitle: Rk,
+          links: jk
         })
       })
     }
-    const JP = "mobileIos" !== xP.siteUsed && "mobileAndroid" !== xP.siteUsed && "crazygames" !== xP.siteUsed && "desktopMicrosoftStore" !== xP.siteUsed && "msnPlay" !== xP.siteUsed;
+    const ZR = "mobileIos" !== CR.siteUsed && "mobileAndroid" !== CR.siteUsed && "crazygames" !== CR.siteUsed && "desktopMicrosoftStore" !== CR.siteUsed && "msnPlay" !== CR.siteUsed;
 
-    function vP(ee) {
+    function oR(kk) {
       let {
-        openFriends: Pe,
-        goHome: Ne,
-        scrollToVideos: qe,
-        isHomeRoot: ye,
-        tablet: Ye
-      } = ee;
+        openFriends: Rk,
+        goHome: jk,
+        scrollToVideos: Yk,
+        isHomeRoot: Qk,
+        tablet: wk
+      } = kk;
       const {
-        t: te
-      } = (0, ZP.D)(), {
-        friends: Qe,
-        requests: xe,
-        invites: Re
-      } = (0, Ee.q)(), {
-        partyInformation: Le
-      } = (0, HP.l)(), {
-        unreadCount: me
-      } = (0, mP.j)(), he = (0, dP.J)(), {
-        storeShown: ue,
-        pointing: He
-      } = (0, VP.j)(), {
-        state: Xe
-      } = (0, FP.B)(), de = function() {
-        var ee, Pe, Ne;
-        const Me = (0, KP.f)(),
-          qe = (0, KP.d)();
-        if (null === Me || "noSeason" === qe.status) return null;
-        const ye = "loaded" === qe.status ? qe.view : null,
-          Ye = Date.now(),
-          te = null === ye ? Ye < Me.endsAtMs : (0, zP.k)(ye, Ye);
+        t: Tk
+      } = (0, nR.D)(), {
+        friends: Uk,
+        requests: Ak,
+        invites: Ck
+      } = (0, vk.k)(), {
+        partyInformation: Ek
+      } = (0, BR.h)(), {
+        unreadCount: Gk
+      } = (0, LR.i)(), Lk = (0, dR.O)(), {
+        storeShown: Dk,
+        pointing: bk
+      } = (0, lR.i)(), {
+        state: Bk
+      } = (0, SR.A)(), Ik = function() {
+        var kk, Rk, jk;
+        const rk = (0, aR.l)(),
+          Yk = (0, aR.i)();
+        if (null === rk || "noSeason" === Yk.status) return null;
+        const Qk = "loaded" === Yk.status ? Yk.view : null,
+          wk = Date.now(),
+          Tk = null === Qk ? wk < rk.endsAtMs : (0, pR.n)(Qk, wk);
         return {
-          tier: null !== (ee = null === ye || void 0 === ye ? void 0 : ye.tier) && void 0 !== ee ? ee : 0,
-          progress: null === ye || ye.xpForNextTier <= 0 ? 0 : ye.xpIntoTier / ye.xpForNextTier,
-          claimable: null !== (Pe = null === ye || void 0 === ye ? void 0 : ye.claimable.length) && void 0 !== Pe ? Pe : 0,
-          timeLeft: te ? `${(0,jP.d)(((null!==(Ne=null===ye||void 0===ye?void 0:ye.endsAtMs)&&void 0!==Ne?Ne:Me.endsAtMs)-Ye)/6e4).split(" ")[0]} left` : null,
-          gifting: null !== Me.gifting
+          tier: null !== (kk = null === Qk || void 0 === Qk ? void 0 : Qk.tier) && void 0 !== kk ? kk : 0,
+          progress: null === Qk || Qk.xpForNextTier <= 0 ? 0 : Qk.xpIntoTier / Qk.xpForNextTier,
+          claimable: null !== (Rk = null === Qk || void 0 === Qk ? void 0 : Qk.claimable.length) && void 0 !== Rk ? Rk : 0,
+          timeLeft: Tk ? `${(0,KR.b)(((null!==(jk=null===Qk||void 0===Qk?void 0:Qk.endsAtMs)&&void 0!==jk?jk:rk.endsAtMs)-wk)/6e4).split(" ")[0]} left` : null,
+          gifting: null !== rk.gifting
         }
-      }(), Ve = (0, SP.h)(), Fe = (0, Ee.g)(Qe).length, Se = [];
-      let Ze;
-      Re.length > 0 && Se.push({
-        text: 1 === Re.length ? te("socialBar:inviteCountShortOne") : te("socialBar:inviteCountShort", {
-          count: Re.length
+      }(), dk = (0, qR.e)(), lk = (0, vk.e)(Uk).length, Sk = [];
+      let qk;
+      Ck.length > 0 && Sk.push({
+        text: 1 === Ck.length ? Tk("socialBar:inviteCountShortOne") : Tk("socialBar:inviteCountShort", {
+          count: Ck.length
         })
-      }), xe.length > 0 && Se.push({
-        text: 1 === xe.length ? te("socialBar:friendRequestCountShortOne") : te("socialBar:friendRequestCountShort", {
-          count: xe.length
+      }), Ak.length > 0 && Sk.push({
+        text: 1 === Ak.length ? Tk("socialBar:friendRequestCountShortOne") : Tk("socialBar:friendRequestCountShort", {
+          count: Ak.length
         })
-      }), Fe > 0 && Se.push({
-        text: te("socialBar:onlineFriendCountShort", {
-          count: Fe
+      }), lk > 0 && Sk.push({
+        text: Tk("socialBar:onlineFriendCountShort", {
+          count: lk
         }),
         online: !0
-      }), null !== de && de.claimable > 0 ? Ze = {
-        text: `Claim ${de.claimable}`
-      } : null !== de && Ye && null !== de.timeLeft && (Ze = {
-        text: de.timeLeft
+      }), null !== Ik && Ik.claimable > 0 ? qk = {
+        text: `Claim ${Ik.claimable}`
+      } : null !== Ik && wk && null !== Ik.timeLeft && (qk = {
+        text: Ik.timeLeft
       });
-      return [null === de ? null : {
+      return [null === Ik ? null : {
         id: "pass",
         label: "Pass",
         icon: "star",
-        glyph: (0, Ke.jsx)(kP, {
-          pass: de
+        glyph: (0, Kk.jsx)(FR, {
+          pass: Ik
         }),
-        badge: Ze,
+        badge: qk,
         railRank: 4,
         run: () => {
-          (0, hP.d)("homeStrip")
+          (0, DR.e)("homeStrip")
         }
       }, {
         id: "home",
         label: "Home",
         icon: "house",
         railRank: 1,
-        current: ye,
+        current: Qk,
         to: "/",
-        run: Ne
-      }, LP.featureFlags.useSocialFeatures ? {
+        run: jk
+      }, GR.featureFlags.useSocialFeatures ? {
         id: "friends",
-        label: null === Le ? "Friends" : `Party (${Le.memberSocialPreviews.length+1})`,
+        label: null === Ek ? "Friends" : `Party (${Ek.memberSocialPreviews.length+1})`,
         icon: "user-group",
-        badge: Se.at(0),
-        secondBadge: Se.at(1),
+        badge: Sk.at(0),
+        secondBadge: Sk.at(1),
         railRank: 2,
-        run: Pe
+        run: Rk
       } : null, {
         id: "create",
-        label: te("general:create"),
+        label: Tk("general:create"),
         icon: "hammer",
         railRank: 3,
         to: "/studio"
-      }, ue ? {
+      }, Dk ? {
         id: "shop",
         label: "Shop",
         icon: "store",
-        badge: null !== he || He ? {
+        badge: null !== Lk || bk ? {
           text: "New"
         } : void 0,
         railRank: 5,
         run: () => {
-          (0, dP.o)({
+          (0, dR.u)({
             mode: "self",
             source: "homeHeader"
           })
         }
       } : null, {
         id: "search",
-        label: te("general:search"),
+        label: Tk("general:search"),
         icon: "magnifying-glass",
         railRank: 6,
         run: () => {
-          le.d.set({
+          ck.c.set({
             searchOpen: !0
           })
         }
@@ -1040,8 +1040,8 @@ export const modules = {
         id: "alerts",
         label: "Alerts",
         icon: "bell",
-        badge: me > 0 ? {
-          text: `${me} new`
+        badge: Gk > 0 ? {
+          text: `${Gk} new`
         } : void 0,
         railRank: null
       }, {
@@ -1050,634 +1050,634 @@ export const modules = {
         icon: "gear",
         railRank: null,
         run: () => {
-          se.h.openPage(Me.k.SETTINGS)
+          yk.g.openPage(rk.r.SETTINGS)
         }
-      }, null !== de && de.gifting ? {
+      }, null !== Ik && Ik.gifting ? {
         id: "gifting",
         label: "Gifting",
         icon: "gift",
         railRank: null,
         run: () => {
-          (0, hP.d)("homeStripGifting", "gifting")
+          (0, DR.e)("homeStripGifting", "gifting")
         }
-      } : null, ye && (0, FP.j)(Xe) ? {
+      } : null, Qk && (0, SR.g)(Bk) ? {
         id: "picks",
         label: "Change picks",
         icon: "gamepad",
         railRank: null,
-        run: FP.n
-      } : null, LP.featureFlags.canUseYoutubeHomepage && ye ? {
+        run: SR.h
+      } : null, GR.featureFlags.canUseYoutubeHomepage && Qk ? {
         id: "videos",
         label: "Videos",
         icon: "video",
         railRank: null,
-        run: qe
+        run: Yk
       } : null, {
         id: "socials",
         label: "Follow us",
         icon: "comment-dots",
         railRank: null,
         run: () => {
-          DP(te("homePage:socialsPopupTitle"), te("homePage:socialsPopupSubtitle"), Me.ac)
+          HR(Tk("homePage:socialsPopupTitle"), Tk("homePage:socialsPopupSubtitle"), rk.pc)
         }
-      }, JP ? {
+      }, ZR ? {
         id: "apps",
         label: "Get the app",
         icon: "download",
         railRank: null,
         run: () => {
-          DP(te("homePage:appsPopupTitle"), te("homePage:appsPopupSubtitle"), (0, Me.Z)("home_mobile_popup", RP.b))
+          HR(Tk("homePage:appsPopupTitle"), Tk("homePage:appsPopupSubtitle"), (0, rk.jb)("home_mobile_popup", ER.e))
         }
-      } : null, Ve ? {
+      } : null, dk ? {
         id: "install",
-        label: te("general:install"),
+        label: Tk("general:install"),
         icon: "download",
         railRank: null,
         run: () => {
-          (0, SP.e)()
+          (0, qR.c)()
         }
-      } : null].filter((ee => null !== ee))
+      } : null].filter((kk => null !== kk))
     }
 
-    function pP(ee, Pe) {
-      return `${ee<600&&Pe>=ee?"bar":"rail"} ${Pe>500&&ee>=600?"tablet":"phone"} ${ee>Pe?"sideways":"upright"} ${Pe}`
+    function tR(kk, Rk) {
+      return `${kk<600&&Rk>=kk?"bar":"rail"} ${Rk>500&&kk>=600?"tablet":"phone"} ${kk>Rk?"sideways":"upright"} ${Rk}`
     }
 
-    function AP() {
-      const [ee, Pe, Ne, Me] = (0, he.l)(pP).split(" ");
+    function XR() {
+      const [kk, Rk, jk, rk] = (0, Lk.o)(tR).split(" ");
       return {
-        bar: "bar" === ee,
-        tablet: "tablet" === Pe,
-        sideways: "sideways" === Ne,
-        height: Number(Me)
+        bar: "bar" === kk,
+        tablet: "tablet" === Rk,
+        sideways: "sideways" === jk,
+        height: Number(rk)
       }
     }
 
-    function nP() {
-      const [ee, Pe] = (0, Ye.useState)({
+    function xR() {
+      const [kk, Rk] = (0, wk.useState)({
         left: 0,
         right: 0,
         bottom: 0
       });
-      return [ee, (0, Ye.useMemo)((() => {
-        const ee = ee => {
-          let Ne = null;
-          return Me => {
-            var qe;
-            null === (qe = Ne) || void 0 === qe || qe.disconnect(), Ne = null, null !== Me && (Ne = new ResizeObserver((() => {
-              const Ne = "bottom" === ee ? Me.offsetHeight : Me.offsetWidth;
-              Pe((Pe => Pe[ee] === Ne ? Pe : {
-                ...Pe,
-                [ee]: Ne
+      return [kk, (0, wk.useMemo)((() => {
+        const kk = kk => {
+          let jk = null;
+          return rk => {
+            var Yk;
+            null === (Yk = jk) || void 0 === Yk || Yk.disconnect(), jk = null, null !== rk && (jk = new ResizeObserver((() => {
+              const jk = "bottom" === kk ? rk.offsetHeight : rk.offsetWidth;
+              Rk((Rk => Rk[kk] === jk ? Rk : {
+                ...Rk,
+                [kk]: jk
               }))
-            })), Ne.observe(Me, {
+            })), jk.observe(rk, {
               box: "border-box"
             }))
           }
         };
         return {
-          left: ee("left"),
-          right: ee("right"),
-          bottom: ee("bottom")
+          left: kk("left"),
+          right: kk("right"),
+          bottom: kk("bottom")
         }
       }), [])]
     }
 
-    function UP() {
-      var ee, Pe;
-      const Ne = null !== (ee = null === (Pe = screen.orientation) || void 0 === Pe ? void 0 : Pe.angle) && void 0 !== ee ? ee : "number" === typeof window.orientation ? window.orientation : 0;
-      return 90 === Ne ? "left" : 270 === Ne || -90 === Ne ? "right" : null
+    function JR() {
+      var kk, Rk;
+      const jk = null !== (kk = null === (Rk = screen.orientation) || void 0 === Rk ? void 0 : Rk.angle) && void 0 !== kk ? kk : "number" === typeof window.orientation ? window.orientation : 0;
+      return 90 === jk ? "left" : 270 === jk || -90 === jk ? "right" : null
     }
 
-    function wP() {
-      const [ee, Pe] = (0, Ye.useState)(UP);
-      return (0, Ye.useEffect)((() => (0, he.p)((() => {
-        Pe(UP())
-      }))), []), ee
+    function NR() {
+      const [kk, Rk] = (0, wk.useState)(JR);
+      return (0, wk.useEffect)((() => (0, Lk.p)((() => {
+        Rk(JR())
+      }))), []), kk
     }
 
-    function EP(ee, Pe) {
-      return ee.left !== ee.right ? ee.right > ee.left ? "right" : "left" : ee.left > 0 && null !== Pe ? Pe : "left"
+    function vR(kk, Rk) {
+      return kk.left !== kk.right ? kk.right > kk.left ? "right" : "left" : kk.left > 0 && null !== Rk ? Rk : "left"
     }
-    var TP = Ne(1874),
-      oP = Ne(1632);
+    var fR = jk(1867),
+      iR = jk(1612);
 
-    function gP(ee) {
+    function VR(kk) {
       let {
-        badge: Pe
-      } = ee;
-      return (0, Ke.jsxs)("span", {
-        className: ye()("H1ActionBadge", {
-          H1ActionBadgeOnline: !0 === Pe.online
+        badge: Rk
+      } = kk;
+      return (0, Kk.jsxs)("span", {
+        className: Qk()("H1ActionBadge", {
+          H1ActionBadgeOnline: !0 === Rk.online
         }),
-        children: [void 0 !== Pe.icon && (0, Ke.jsx)(TP.b, {
+        children: [void 0 !== Rk.icon && (0, Kk.jsx)(fR.e, {
           className: "H1ActionBadgeIcon",
-          name: Pe.icon
-        }), Pe.text]
+          name: Rk.icon
+        }), Rk.text]
       })
     }
 
-    function GP(ee) {
-      var Pe;
+    function sR(kk) {
+      var Rk;
       let {
-        action: Ne,
-        look: Me,
-        expanded: qe,
-        selected: Ye = !1
-      } = ee;
-      const te = [];
-      void 0 !== Ne.badge && te.push(Ne.badge), void 0 !== Ne.secondBadge && te.push(Ne.secondBadge);
-      const le = te.length > 1,
-        se = ye()({
+        action: jk,
+        look: rk,
+        expanded: Yk,
+        selected: wk = !1
+      } = kk;
+      const Tk = [];
+      void 0 !== jk.badge && Tk.push(jk.badge), void 0 !== jk.secondBadge && Tk.push(jk.secondBadge);
+      const ck = Tk.length > 1,
+        yk = Qk()({
           nav: "H1NavItem",
           tile: "H1Tile",
           head: "H1HeadLink"
-        } [Me], `H1Action-${Ne.id}`, {
-          H1NavItemCurrent: Ye,
-          H1ActionStacked: le
+        } [rk], `H1Action-${jk.id}`, {
+          H1NavItemCurrent: wk,
+          H1ActionStacked: ck
         }),
-        Qe = (0, Ke.jsxs)(Ke.Fragment, {
-          children: [!le && (0, Ke.jsx)("span", {
+        Uk = (0, Kk.jsxs)(Kk.Fragment, {
+          children: [!ck && (0, Kk.jsx)("span", {
             className: "H1ActionGlyph",
-            children: null !== (Pe = Ne.glyph) && void 0 !== Pe ? Pe : (0, Ke.jsx)(TP.b, {
-              name: Ne.icon
+            children: null !== (Rk = jk.glyph) && void 0 !== Rk ? Rk : (0, Kk.jsx)(fR.e, {
+              name: jk.icon
             })
-          }), le && (0, Ke.jsx)("span", {
+          }), ck && (0, Kk.jsx)("span", {
             className: "H1ActionBadges",
-            children: te.map((ee => (0, Ke.jsx)(gP, {
-              badge: ee
-            }, ee.text)))
-          }), (0, Ke.jsx)("span", {
+            children: Tk.map((kk => (0, Kk.jsx)(VR, {
+              badge: kk
+            }, kk.text)))
+          }), (0, Kk.jsx)("span", {
             className: "H1ActionLabel",
-            children: Ne.label
-          }), 1 === te.length && (0, Ke.jsx)(gP, {
-            badge: te[0]
+            children: jk.label
+          }), 1 === Tk.length && (0, Kk.jsx)(VR, {
+            badge: Tk[0]
           })]
         });
-      return void 0 !== Ne.to ? (0, Ke.jsx)(YP.LinkPreserveSearch, {
-        to: Ne.to,
-        className: se,
-        "aria-current": !0 === Ne.current ? "page" : void 0,
+      return void 0 !== jk.to ? (0, Kk.jsx)(TR.LinkPreserveSearch, {
+        to: jk.to,
+        className: yk,
+        "aria-current": !0 === jk.current ? "page" : void 0,
         "data-pad-focusable": !0,
         showPress: !0,
-        onClick: ee => {
-          var Pe;
-          !0 === Ne.current && ee.preventDefault(), null === (Pe = Ne.run) || void 0 === Pe || Pe.call(Ne)
+        onClick: kk => {
+          var Rk;
+          !0 === jk.current && kk.preventDefault(), null === (Rk = jk.run) || void 0 === Rk || Rk.call(jk)
         },
-        children: Qe
-      }) : (0, Ke.jsx)("button", {
+        children: Uk
+      }) : (0, Kk.jsx)("button", {
         type: "button",
-        className: se,
-        "aria-expanded": qe,
+        className: yk,
+        "aria-expanded": Yk,
         "data-pad-focusable": !0,
-        ...oP.f,
-        onClick: Ne.run,
-        children: Qe
+        ...iR.e,
+        onClick: jk.run,
+        children: Uk
       })
     }
 
-    function rP(ee) {
+    function uR(kk) {
       let {
-        actions: Pe,
-        moreBadge: Ne,
-        open: Me,
-        onMore: qe
-      } = ee;
-      return (0, Ke.jsxs)("nav", {
+        actions: Rk,
+        moreBadge: jk,
+        open: rk,
+        onMore: Yk
+      } = kk;
+      return (0, Kk.jsxs)("nav", {
         className: "H1Nav",
         "aria-label": "Home",
-        children: [Pe.map((ee => {
-          const Pe = "friends" === ee.id ? "friends" === Me : void 0;
-          return (0, Ke.jsx)(GP, {
-            action: ee,
+        children: [Rk.map((kk => {
+          const Rk = "friends" === kk.id ? "friends" === rk : void 0;
+          return (0, Kk.jsx)(sR, {
+            action: kk,
             look: "nav",
-            expanded: Pe,
-            selected: null === Me ? !0 === ee.current : !0 === Pe
-          }, ee.id)
-        })), (0, Ke.jsx)(GP, {
+            expanded: Rk,
+            selected: null === rk ? !0 === kk.current : !0 === Rk
+          }, kk.id)
+        })), (0, Kk.jsx)(sR, {
           action: {
             id: "more",
             label: "More",
             icon: "ellipsis",
-            badge: Ne,
+            badge: jk,
             railRank: null,
-            run: qe
+            run: Yk
           },
           look: "nav",
-          expanded: "more" === Me,
-          selected: "more" === Me
+          expanded: "more" === rk,
+          selected: "more" === rk
         })]
       })
     }
-    var BP = Ne(1639),
-      CP = Ne(4479),
-      fP = Ne(2931),
-      IP = Ne(5360),
-      iP = Ne(4639),
-      OP = Ne(4650),
-      cP = Ne(4155),
-      aP = Ne(2742),
-      bP = Ne(1974);
+    var PR = jk(1618),
+      mR = jk(4500),
+      hR = jk(2872),
+      gR = jk(5339),
+      eR = jk(4675),
+      WR = jk(4684),
+      OR = jk(4203),
+      MR = jk(2691),
+      kj = jk(1970);
 
-    function eN(ee) {
+    function Rj(kk) {
       let {
-        action: Pe
-      } = ee;
-      return (0, Ke.jsxs)("div", {
+        action: Rk
+      } = kk;
+      return (0, Kk.jsxs)("div", {
         className: "H1Tile H1TileAlerts",
-        children: [(0, Ke.jsx)(fP.e, {
+        children: [(0, Kk.jsx)(hR.c, {
           placement: "socialBar"
-        }), (0, Ke.jsx)("span", {
+        }), (0, Kk.jsx)("span", {
           className: "H1ActionLabel",
-          children: Pe.label
-        }), void 0 !== Pe.badge && (0, Ke.jsx)(gP, {
-          badge: Pe.badge
+          children: Rk.label
+        }), void 0 !== Rk.badge && (0, Kk.jsx)(VR, {
+          badge: Rk.badge
         })]
       })
     }
 
-    function PN(ee) {
+    function jj(kk) {
       let {
-        actions: Pe,
-        close: Ne,
-        label: Me = "More"
-      } = ee;
-      const qe = (0, Ye.useRef)(null);
-      (0, BP.m)("overlay", qe, Ne);
-      const ye = (0, iP.i)(),
-        te = (0, aP.usePurchasesAllowed)();
-      return (0, Ke.jsxs)("div", {
-        ref: qe,
+        actions: Rk,
+        close: jk,
+        label: rk = "More"
+      } = kk;
+      const Yk = (0, wk.useRef)(null);
+      (0, PR.y)("overlay", Yk, jk);
+      const Qk = (0, eR.d)(),
+        Tk = (0, MR.usePurchasesAllowed)();
+      return (0, Kk.jsxs)("div", {
+        ref: Yk,
         className: "H1Sheet H1MoreSheet",
         role: "dialog",
-        "aria-label": Me,
-        children: [(0, Ke.jsxs)("div", {
+        "aria-label": rk,
+        children: [(0, Kk.jsxs)("div", {
           className: "H1SheetHead",
-          children: [(0, Ke.jsx)(CP.c, {}), (0, Ke.jsxs)(bP.R, {
+          children: [(0, Kk.jsx)(mR.b, {}), (0, Kk.jsxs)(kj.T, {
             className: "H1SheetClose",
-            onClick: Ne,
-            children: [(0, Ke.jsx)(TP.b, {
+            onClick: jk,
+            children: [(0, Kk.jsx)(fR.e, {
               name: "xmark"
-            }), (0, Ke.jsx)("span", {
+            }), (0, Kk.jsx)("span", {
               children: "Close"
             })]
           })]
-        }), (0, Ke.jsxs)("div", {
+        }), (0, Kk.jsxs)("div", {
           className: "H1SheetBody",
-          children: [(0, Ke.jsxs)("div", {
+          children: [(0, Kk.jsxs)("div", {
             className: "H1MoreProfile",
-            children: [(0, Ke.jsx)(IP.c, {}), te && null !== ye && (0, Ke.jsx)(OP.d, {
-              kind: ye,
-              labelKeys: (0, cP.z)(Date.now()).socialBarKeys,
+            children: [(0, Kk.jsx)(gR.c, {}), Tk && null !== Qk && (0, Kk.jsx)(WR.b, {
+              kind: Qk,
+              labelKeys: (0, OR.t)(Date.now()).socialBarKeys,
               className: "H1MoreRank",
               source: "socialBar"
             })]
-          }), (0, Ke.jsx)("div", {
+          }), (0, Kk.jsx)("div", {
             className: "H1Tiles",
-            children: Pe.map((ee => "alerts" === ee.id ? (0, Ke.jsx)(eN, {
-              action: ee
-            }, ee.id) : (0, Ke.jsx)(GP, {
-              action: ee,
+            children: Rk.map((kk => "alerts" === kk.id ? (0, Kk.jsx)(Rj, {
+              action: kk
+            }, kk.id) : (0, Kk.jsx)(sR, {
+              action: kk,
               look: "tile"
-            }, ee.id)))
-          }), (0, Ke.jsxs)("footer", {
+            }, kk.id)))
+          }), (0, Kk.jsxs)("footer", {
             className: "H1SheetFooter",
-            children: [(0, Ke.jsx)(YP.LinkPreserveSearch, {
+            children: [(0, Kk.jsx)(TR.LinkPreserveSearch, {
               to: "/terms-of-service",
-              onClick: Ne,
+              onClick: jk,
               children: "Terms of Service"
-            }), (0, Ke.jsx)(YP.LinkPreserveSearch, {
+            }), (0, Kk.jsx)(TR.LinkPreserveSearch, {
               to: "/privacy-policy",
-              onClick: Ne,
+              onClick: jk,
               children: "Privacy Policy"
             })]
           })]
         })]
       })
     }
-    var NN = Ne(1982),
-      MN = Ne(5499),
-      qN = Ne(5549),
-      yN = Ne(5368),
-      YN = Ne(5388),
-      tN = Ne(5554),
-      lN = Ne(5547),
-      sN = Ne(5523);
+    var rj = jk(1982),
+      Yj = jk(5477),
+      Qj = jk(5517),
+      wj = jk(5347),
+      Tj = jk(5367),
+      cj = jk(5519),
+      yj = jk(5515),
+      Uj = jk(5497);
 
-    function QN() {
-      se.h.openPage(Me.k.SOCIAL)
+    function Aj() {
+      yk.g.openPage(rk.r.SOCIAL)
     }
 
-    function xN(ee) {
+    function Cj(kk) {
       let {
-        close: Pe,
-        children: Ne
-      } = ee;
-      const Me = (0, Ye.useRef)(null);
-      (0, BP.m)("overlay", Me, Pe);
+        close: Rk,
+        children: jk
+      } = kk;
+      const rk = (0, wk.useRef)(null);
+      (0, PR.y)("overlay", rk, Rk);
       const {
-        followsLeader: qe
-      } = (0, HP.l)(), {
-        loading: ye,
-        friends: te,
-        requests: le,
-        sameNetwork: se
-      } = (0, Ee.q)(), {
-        leftGame: Qe,
-        coPlayers: xe
-      } = (0, tN.k)(!0), Re = (0, qN.d)(te, se);
-      return (0, Ke.jsxs)("div", {
-        ref: Me,
+        followsLeader: Yk
+      } = (0, BR.h)(), {
+        loading: Qk,
+        friends: Tk,
+        requests: ck,
+        sameNetwork: yk
+      } = (0, vk.k)(), {
+        leftGame: Uk,
+        coPlayers: Ak
+      } = (0, cj.i)(!0), Ck = (0, Qj.c)(Tk, yk);
+      return (0, Kk.jsxs)("div", {
+        ref: rk,
         className: "H1Sheet H1FriendsDrawer",
         role: "dialog",
         "aria-label": "Friends",
-        children: [(0, Ke.jsxs)("div", {
+        children: [(0, Kk.jsxs)("div", {
           className: "H1SheetHead",
-          children: [(0, Ke.jsx)(yN.b, {
+          children: [(0, Kk.jsx)(wj.d, {
             surface: "sidebar",
             wide: !0
-          }), (0, Ke.jsxs)(bP.R, {
+          }), (0, Kk.jsxs)(kj.T, {
             className: "H1SheetClose",
-            onClick: Pe,
-            children: [(0, Ke.jsx)(TP.b, {
+            onClick: Rk,
+            children: [(0, Kk.jsx)(fR.e, {
               name: "xmark"
-            }), (0, Ke.jsx)("span", {
+            }), (0, Kk.jsx)("span", {
               children: "Close"
             })]
           })]
-        }), (0, Ke.jsxs)("div", {
+        }), (0, Kk.jsxs)("div", {
           className: "H1FriendsMain",
-          children: [Ne, (0, Ke.jsxs)("div", {
+          children: [jk, (0, Kk.jsxs)("div", {
             className: "H1FriendsTop",
-            children: [(0, Ke.jsx)(ve.c, {}), le.length > 0 && (0, Ke.jsxs)(bP.Z, {
+            children: [(0, Kk.jsx)(Zk.c, {}), ck.length > 0 && (0, Kk.jsxs)(kj._, {
               className: "H1FriendsRequests",
               showPress: !0,
-              onClick: QN,
+              onClick: Aj,
               analyticsClick: {
                 id: "social.open_menu",
                 value: "friends_header"
               },
-              children: [(0, Ke.jsx)(TP.b, {
+              children: [(0, Kk.jsx)(fR.e, {
                 name: "user-plus"
-              }), " ", 1 === le.length ? "1 friend request" : `${le.length} friend requests`]
+              }), " ", 1 === ck.length ? "1 friend request" : `${ck.length} friend requests`]
             })]
-          }), (0, Ke.jsxs)("div", {
+          }), (0, Kk.jsxs)("div", {
             className: "H1FriendsList",
-            children: [null !== Qe && xe.length > 0 && (0, Ke.jsx)(tN.g, {
-              leftGame: Qe,
-              coPlayers: xe,
+            children: [null !== Uk && Ak.length > 0 && (0, Kk.jsx)(cj.g, {
+              leftGame: Uk,
+              coPlayers: Ak,
               inSidebar: !0
-            }), ye && (0, Ke.jsx)(NN.b, {}), !ye && se.length > 0 && (0, Ke.jsxs)("section", {
+            }), Qk && (0, Kk.jsx)(rj.c, {}), !Qk && yk.length > 0 && (0, Kk.jsxs)("section", {
               className: "H1FriendsSection",
-              children: [(0, Ke.jsxs)("h3", {
+              children: [(0, Kk.jsxs)("h3", {
                 className: "H1FriendsSectionTitle",
-                children: [(0, Ke.jsx)(TP.b, {
+                children: [(0, Kk.jsx)(fR.e, {
                   name: "wifi"
                 }), " On your network"]
-              }), (0, Ke.jsx)(lN.c, {
-                players: se,
-                friends: te,
-                followsLeader: qe
+              }), (0, Kk.jsx)(yj.d, {
+                players: yk,
+                friends: Tk,
+                followsLeader: Yk
               })]
-            }), !ye && Re.length > 0 && (0, Ke.jsxs)("section", {
+            }), !Qk && Ck.length > 0 && (0, Kk.jsxs)("section", {
               className: "H1FriendsSection",
-              children: [(0, Ke.jsxs)("h3", {
+              children: [(0, Kk.jsxs)("h3", {
                 className: "H1FriendsSectionTitle",
-                children: ["All friends (", te.length, ")"]
-              }), (0, Ke.jsx)(sN.d, {
+                children: ["All friends (", Tk.length, ")"]
+              }), (0, Kk.jsx)(Uj.e, {
                 lazyLoadedClassName: "PlayerRows",
-                observerUpdateDeps: [te, se],
+                observerUpdateDeps: [Tk, yk],
                 observerRoot: "H1FriendsMain",
-                children: Re.map(((ee, Pe) => (0, Ke.jsx)(YN.i, {
-                  playerSocialPreview: ee,
+                children: Ck.map(((kk, Rk) => (0, Kk.jsx)(Tj.d, {
+                  playerSocialPreview: kk,
                   isFriend: !0,
                   hideFriendBadge: !0,
-                  onFriendRemoved: ee => {
-                    Ee.d.removeFriendFromState(ee)
+                  onFriendRemoved: kk => {
+                    vk.d.removeFriendFromState(kk)
                   },
-                  zIndex: Re.length - Pe,
-                  children: (0, Ke.jsx)(YN.e, {
-                    friend: ee,
-                    followsLeader: qe,
+                  zIndex: Ck.length - Rk,
+                  children: (0, Kk.jsx)(Tj.c, {
+                    friend: kk,
+                    followsLeader: Yk,
                     analyticsSurface: "social_bar"
                   })
-                }, `${ee.name}_${ee.isError}`)))
+                }, `${kk.name}_${kk.isError}`)))
               })]
             })]
-          }), (0, Ke.jsxs)("div", {
+          }), (0, Kk.jsxs)("div", {
             className: "H1FriendsFoot",
-            children: [(0, Ke.jsxs)(bP.Z, {
+            children: [(0, Kk.jsxs)(kj._, {
               className: "H1FriendsFootButton",
               showPress: !0,
-              onClick: QN,
+              onClick: Aj,
               analyticsClick: {
                 id: "social.open_menu",
                 value: "no_friends_add"
               },
-              children: [(0, Ke.jsx)(TP.b, {
+              children: [(0, Kk.jsx)(fR.e, {
                 name: "user-plus"
               }), " Add friend"]
-            }), (0, Ke.jsx)(MN.c, {
+            }), (0, Kk.jsx)(Yj.e, {
               surface: "home_no_friends"
             })]
           })]
         })]
       })
     }
-    var RN = Ne(3090),
-      LN = Ne(4198),
-      mN = Ne(6670);
+    var Ej = jk(3068),
+      Gj = jk(4251),
+      Lj = jk(6643);
 
-    function hN(ee) {
+    function Dj(kk) {
       let {
-        invite: Pe
-      } = ee;
+        invite: Rk
+      } = kk;
       const {
-        t: Ne
-      } = (0, ZP.D)();
-      return (0, Ke.jsxs)("li", {
+        t: jk
+      } = (0, nR.D)();
+      return (0, Kk.jsxs)("li", {
         className: "H1Invite",
-        children: [(0, Ke.jsx)("span", {
+        children: [(0, Kk.jsx)("span", {
           className: "H1InviteFace",
-          children: (0, Ke.jsx)(LN.b, {
-            invite: Pe
+          children: (0, Kk.jsx)(Gj.e, {
+            invite: Rk
           })
-        }), (0, Ke.jsx)("span", {
+        }), (0, Kk.jsx)("span", {
           className: "H1InviteText",
-          children: (0, Ke.jsx)(LN.c, {
-            invite: Pe
+          children: (0, Kk.jsx)(Gj.i, {
+            invite: Rk
           })
-        }), "playRequest" === Pe.destination.kind && (0, Ke.jsx)("span", {
+        }), "playRequest" === Rk.destination.kind && (0, Kk.jsx)("span", {
           className: "H1InviteAnswers",
-          children: (0, Ke.jsx)(mN.h, {
-            invite: Pe,
+          children: (0, Kk.jsx)(Lj.g, {
+            invite: Rk,
             showKeys: !1,
             surface: "toast"
           })
-        }), "playRequest" !== Pe.destination.kind && (0, Ke.jsx)(bP.m, {
+        }), "playRequest" !== Rk.destination.kind && (0, Kk.jsx)(kj.j, {
           className: "H1InviteJoin",
-          analyticsClick: (0, RN.j)(Pe, !0, "social_menu"),
+          analyticsClick: (0, Ej.g)(Rk, !0, "social_menu"),
           onClick: () => {
-            (0, RN.g)(Pe)
+            (0, Ej.e)(Rk)
           },
-          children: Ne("general:join")
+          children: jk("general:join")
         })]
       })
     }
 
-    function uN() {
+    function bj() {
       const {
-        invites: ee
-      } = (0, Ee.q)();
-      return 0 === ee.length ? null : (0, Ke.jsx)("ul", {
+        invites: kk
+      } = (0, vk.k)();
+      return 0 === kk.length ? null : (0, Kk.jsx)("ul", {
         className: "H1Invites",
         "aria-label": "Invites",
-        children: ee.map((ee => (0, Ke.jsx)(hN, {
-          invite: ee
-        }, ee.id)))
+        children: kk.map((kk => (0, Kk.jsx)(Dj, {
+          invite: kk
+        }, kk.id)))
       })
     }
 
-    function HN(ee) {
+    function Bj(kk) {
       const {
-        t: Pe
-      } = (0, ZP.D)(), {
-        friends: Ne,
-        requests: Me,
-        invites: qe
-      } = (0, Ee.q)(), {
-        leftGame: ye,
-        coPlayers: Ye
-      } = (0, tN.k)(!0);
-      if (qe.length > 0) return {
-        text: ee ? String(qe.length) : 1 === qe.length ? Pe("socialBar:inviteCountShortOne") : Pe("socialBar:inviteCountShort", {
-          count: qe.length
+        t: Rk
+      } = (0, nR.D)(), {
+        friends: jk,
+        requests: rk,
+        invites: Yk
+      } = (0, vk.k)(), {
+        leftGame: Qk,
+        coPlayers: wk
+      } = (0, cj.i)(!0);
+      if (Yk.length > 0) return {
+        text: kk ? String(Yk.length) : 1 === Yk.length ? Rk("socialBar:inviteCountShortOne") : Rk("socialBar:inviteCountShort", {
+          count: Yk.length
         })
       };
-      if (null !== ye && Ye.length > 0) return {
+      if (null !== Qk && wk.length > 0) return {
         text: "Add players"
       };
-      if (Me.length > 0) {
-        const Ne = 1 === Me.length ? Pe("socialBar:friendRequestCountShortOne") : Pe("socialBar:friendRequestCountShort", {
-          count: Me.length
+      if (rk.length > 0) {
+        const jk = 1 === rk.length ? Rk("socialBar:friendRequestCountShortOne") : Rk("socialBar:friendRequestCountShort", {
+          count: rk.length
         });
         return {
-          text: ee ? String(Me.length) : Ne
+          text: kk ? String(rk.length) : jk
         }
       }
-      const te = (0, Ee.g)(Ne).length;
-      return te > 0 ? {
-        text: Pe("socialBar:onlineFriendCountShort", {
-          count: te
+      const Tk = (0, vk.e)(jk).length;
+      return Tk > 0 ? {
+        text: Rk("socialBar:onlineFriendCountShort", {
+          count: Tk
         }),
         online: !0
       } : void 0
     }
-    var XN = Ne(120),
-      dN = Ne(1349),
-      VN = Ne(124),
-      FN = Ne(3123),
-      SN = Ne(7211),
-      ZN = Ne(2066),
-      jN = Ne(37),
-      KN = Ne(3120),
-      zN = Ne(7310),
-      WN = Ne(13201),
-      kN = Ne(7026),
-      DN = Ne(2197),
-      JN = Ne(1163);
+    var Ij = jk(138),
+      dj = jk(1359),
+      lj = jk(147),
+      Sj = jk(3109),
+      qj = jk(7174),
+      nj = jk(2069),
+      Kj = jk(39),
+      aj = jk(3100),
+      pj = jk(7286),
+      zj = jk(13105),
+      Fj = jk(6983),
+      Hj = jk(2194),
+      Zj = jk(1184);
 
-    function vN(ee, Pe) {
-      var Ne;
-      const Me = VN.d[Pe];
-      return ee(null !== (Ne = Me.variationTitle) && void 0 !== Ne ? Ne : Me.title)
+    function oj(kk, Rk) {
+      var jk;
+      const rk = lj.c[Rk];
+      return kk(null !== (jk = rk.variationTitle) && void 0 !== jk ? jk : rk.title)
     }
 
-    function pN(ee) {
-      var Pe;
+    function tj(kk) {
+      var Rk;
       let {
-        flip: Ne,
-        close: Me
-      } = ee;
+        flip: jk,
+        close: rk
+      } = kk;
       const {
-        t: qe
-      } = (0, ZP.D)(), te = (0, YP.useNavigatePreserveSearch)(), {
-        game: le,
-        flippedAt: se
-      } = Ne, Qe = null !== (Pe = (0, WN.l)(le)) && void 0 !== Pe ? Pe : [], [xe, Re] = (0, Ye.useState)((() => (0, WN.q)(le))), Le = (0, KN.o)({
+        t: Yk
+      } = (0, nR.D)(), Tk = (0, TR.useNavigatePreserveSearch)(), {
+        game: ck,
+        flippedAt: yk
+      } = jk, Uk = null !== (Rk = (0, zj.o)(ck)) && void 0 !== Rk ? Rk : [], [Ak, Ck] = (0, wk.useState)((() => (0, zj.t)(ck))), Ek = (0, aj.o)({
         kind: "play",
-        gameNameWithVariation: xe,
+        gameNameWithVariation: Ak,
         lobbyName: null
-      }), me = (0, Ye.useRef)(null), [he, ue] = (0, Ye.useState)(!1);
-      return (0, Ye.useEffect)((() => {
-        const ee = window.setTimeout((() => {
-          ue(!0)
-        }), 250 - (performance.now() - se));
+      }), Gk = (0, wk.useRef)(null), [Lk, Dk] = (0, wk.useState)(!1);
+      return (0, wk.useEffect)((() => {
+        const kk = window.setTimeout((() => {
+          Dk(!0)
+        }), 250 - (performance.now() - yk));
         return () => {
-          window.clearTimeout(ee)
+          window.clearTimeout(kk)
         }
-      }), [se]), (0, Ye.useEffect)((() => {
-        const ee = () => {
-          me.current.scrollIntoView({
+      }), [yk]), (0, wk.useEffect)((() => {
+        const kk = () => {
+          Gk.current.scrollIntoView({
             block: "nearest",
             behavior: "smooth"
           })
         };
-        return ee(), (0, JN.k)("(orientation: portrait)", ee)
-      }), []), (0, BP.m)("overlay", me, Me), (0, Ye.useEffect)((() => (0, DN.q)(Me)), [Me]), (0, Ke.jsx)("div", {
-        ref: me,
-        className: ye()("H10Face", {
-          H10FaceModes: Qe.length > 1,
-          H10FaceArming: !he
+        return kk(), (0, Zj.k)("(orientation: portrait)", kk)
+      }), []), (0, PR.y)("overlay", Gk, rk), (0, wk.useEffect)((() => (0, Hj.s)(rk)), [rk]), (0, Kk.jsx)("div", {
+        ref: Gk,
+        className: Qk()("H10Face", {
+          H10FaceModes: Uk.length > 1,
+          H10FaceArming: !Lk
         }),
         role: "group",
-        "aria-label": vN(qe, le),
-        children: (0, Ke.jsxs)("div", {
+        "aria-label": oj(Yk, ck),
+        children: (0, Kk.jsxs)("div", {
           className: "H10FaceBody",
-          children: [(0, Ke.jsx)("span", {
+          children: [(0, Kk.jsx)("span", {
             className: "H10FaceTitle",
-            children: vN(qe, le)
-          }), (0, Ke.jsx)(bP.m, {
+            children: oj(Yk, ck)
+          }), (0, Kk.jsx)(kj.j, {
             className: "H10FacePlay",
             padDefaultFocus: !0,
-            disabled: Le.requested,
-            analyticsClick: (0, kN.g)("tile_flip", xe),
+            disabled: Ek.requested,
+            analyticsClick: (0, Fj.f)("tile_flip", Ak),
             onClick: function() {
-              he && !(0, KN.l)(xe, null, "game_page", !1) && ((0, zN.g)(), te((0, XN.c)(xe)))
+              Lk && !(0, aj.l)(Ak, null, "game_page", !1) && ((0, pj.e)(), Tk((0, Ij.e)(Ak)))
             },
-            children: (0, Ke.jsxs)("span", {
+            children: (0, Kk.jsxs)("span", {
               className: "H10FacePlayInner",
-              children: [!Le.asksLeader && !Le.requested && (0, Ke.jsx)(TP.b, {
+              children: [!Ek.asksLeader && !Ek.requested && (0, Kk.jsx)(fR.e, {
                 name: "play"
-              }), (0, KN.b)(qe, Le, "general:play")]
+              }), (0, aj.c)(Yk, Ek, "general:play")]
             })
-          }), (0, Ke.jsxs)("div", {
+          }), (0, Kk.jsxs)("div", {
             className: "H10FaceRow",
-            children: [Qe.length > 1 && (0, Ke.jsxs)("label", {
+            children: [Uk.length > 1 && (0, Kk.jsxs)("label", {
               className: "H10FaceMode",
-              children: [(0, Ke.jsx)("span", {
+              children: [(0, Kk.jsx)("span", {
                 className: "VisuallyHidden",
                 children: "Mode"
-              }), (0, Ke.jsx)("select", {
-                value: xe,
+              }), (0, Kk.jsx)("select", {
+                value: Ak,
                 "data-pad-focusable": !0,
-                onChange: ee => {
-                  const Pe = ee.target.value;
-                  Re(Pe), jN.k.setItem((0, FN.l)(Pe), Pe)
+                onChange: kk => {
+                  const Rk = kk.target.value;
+                  Ck(Rk), Kj.k.setItem((0, Sj.n)(Rk), Rk)
                 },
-                children: Qe.map((ee => (0, Ke.jsx)("option", {
-                  value: ee,
-                  children: vN(qe, ee)
-                }, ee)))
-              }), (0, Ke.jsx)(TP.b, {
+                children: Uk.map((kk => (0, Kk.jsx)("option", {
+                  value: kk,
+                  children: oj(Yk, kk)
+                }, kk)))
+              }), (0, Kk.jsx)(fR.e, {
                 name: "caret-down"
               })]
-            }), (0, Ke.jsxs)(YP.LinkPreserveSearch, {
-              to: (0, ZN.y)(xe),
+            }), (0, Kk.jsxs)(TR.LinkPreserveSearch, {
+              to: (0, nj.z)(Ak),
               className: "H10FaceInfo",
               "data-pad-focusable": !0,
               showPress: !0,
-              children: [(0, Ke.jsx)(TP.b, {
+              children: [(0, Kk.jsx)(fR.e, {
                 name: "circle-info"
               }), "Info"]
             })]
@@ -1686,1045 +1686,1045 @@ export const modules = {
       })
     }
 
-    function AN(ee) {
-      var Pe, Ne;
-      const Me = null === (Pe = /^\/game\/([^/]+)$/.exec(ee.pathname)) || void 0 === Pe ? void 0 : Pe[1];
-      if (void 0 === Me) return null;
-      const qe = (0, XN.l)(decodeURIComponent(Me));
-      return void 0 === VN.d[qe] || dN.e.includes(qe) || "classic_worlds" === qe || "releaseCountdown" === (null === (Ne = (0, FN.h)(qe)) || void 0 === Ne ? void 0 : Ne.type) || (0, SN.f)(qe) ? null : qe
+    function Xj(kk) {
+      var Rk, jk;
+      const rk = null === (Rk = /^\/game\/([^/]+)$/.exec(kk.pathname)) || void 0 === Rk ? void 0 : Rk[1];
+      if (void 0 === rk) return null;
+      const Yk = (0, Ij.m)(decodeURIComponent(rk));
+      return void 0 === lj.c[Yk] || dj.c.includes(Yk) || "classic_worlds" === Yk || "releaseCountdown" === (null === (jk = (0, Sj.j)(Yk)) || void 0 === jk ? void 0 : jk.type) || (0, qj.e)(Yk) ? null : Yk
     }
 
-    function nN(ee, Pe) {
-      return [...ee.querySelectorAll("a.AvailableGameInner")].filter((ee => AN(ee) === Pe)).map((ee => ee.closest(".GameCardContainer")))
+    function xj(kk, Rk) {
+      return [...kk.querySelectorAll("a.AvailableGameInner")].filter((kk => Xj(kk) === Rk)).map((kk => kk.closest(".GameCardContainer")))
     }
 
-    function UN(ee) {
-      var Pe, Ne;
+    function Jj(kk) {
+      var Rk, jk;
       let {
-        page: Me,
-        scrollRef: qe,
-        showing: le,
-        menuCoversPage: se,
-        isHomeRoot: Qe,
-        isGamePage: xe,
-        look: Re
-      } = ee;
-      (0, lP.d)(le);
-      const Le = AP(),
-        [me, he] = nP(),
-        ue = wP(),
-        [He, Xe] = (0, Ye.useState)(null),
+        page: rk,
+        scrollRef: Yk,
+        showing: ck,
+        menuCoversPage: yk,
+        isHomeRoot: Uk,
+        isGamePage: Ak,
+        look: Ck
+      } = kk;
+      (0, yR.e)(ck);
+      const Ek = XR(),
+        [Gk, Lk] = xR(),
+        Dk = NR(),
+        [bk, Bk] = (0, wk.useState)(null),
         {
-          pathname: de
-        } = (0, te.s)(),
-        Ve = (0, Ye.useRef)(null),
-        [Fe, Se] = (0, Ye.useState)(null),
-        Ze = Qe && le,
-        je = function(ee, Pe) {
-          const [Ne, Me] = (0, Ye.useState)(null), qe = (0, Ye.useCallback)((() => {
-            Me(null)
+          pathname: Ik
+        } = (0, Tk.v)(),
+        dk = (0, wk.useRef)(null),
+        [lk, Sk] = (0, wk.useState)(null),
+        qk = Uk && ck,
+        nk = function(kk, Rk) {
+          const [jk, rk] = (0, wk.useState)(null), Yk = (0, wk.useCallback)((() => {
+            rk(null)
           }), []);
-          return (0, Ye.useLayoutEffect)((() => {
-            Me((Pe => {
-              if (null === Pe || Pe.tile.isConnected || null === ee) return Pe;
-              if (Pe.page === ee || !Pe.page.contains(Pe.tile)) return null;
-              const Ne = nN(ee, Pe.game).at(Pe.copy);
-              return void 0 === Ne ? null : {
-                ...Pe,
-                tile: Ne,
-                page: ee
+          return (0, wk.useLayoutEffect)((() => {
+            rk((Rk => {
+              if (null === Rk || Rk.tile.isConnected || null === kk) return Rk;
+              if (Rk.page === kk || !Rk.page.contains(Rk.tile)) return null;
+              const jk = xj(kk, Rk.game).at(Rk.copy);
+              return void 0 === jk ? null : {
+                ...Rk,
+                tile: jk,
+                page: kk
               }
             }))
-          }), [ee]), (0, Ye.useEffect)((() => {
-            if (!Pe || null === ee) return void Me(null);
-            const Ne = Pe => {
-              if (0 !== Pe.button || Pe.metaKey || Pe.ctrlKey || Pe.shiftKey || Pe.altKey || !(Pe.target instanceof Element)) return;
-              const Ne = Pe.target.closest("a.AvailableGameInner"),
-                qe = null === Ne || void 0 === Ne ? void 0 : Ne.closest(".GameCardContainer"),
-                ye = Ne ? AN(Ne) : null;
-              qe && null !== ye && (Pe.preventDefault(), Me({
-                game: ye,
-                tile: qe,
-                copy: nN(ee, ye).indexOf(qe),
-                page: ee,
+          }), [kk]), (0, wk.useEffect)((() => {
+            if (!Rk || null === kk) return void rk(null);
+            const jk = Rk => {
+              if (0 !== Rk.button || Rk.metaKey || Rk.ctrlKey || Rk.shiftKey || Rk.altKey || !(Rk.target instanceof Element)) return;
+              const jk = Rk.target.closest("a.AvailableGameInner"),
+                Yk = null === jk || void 0 === jk ? void 0 : jk.closest(".GameCardContainer"),
+                Qk = jk ? Xj(jk) : null;
+              Yk && null !== Qk && (Rk.preventDefault(), rk({
+                game: Qk,
+                tile: Yk,
+                copy: xj(kk, Qk).indexOf(Yk),
+                page: kk,
                 flippedAt: performance.now()
               }))
             };
-            return ee.addEventListener("click", Ne, !0), () => {
-              ee.removeEventListener("click", Ne, !0)
+            return kk.addEventListener("click", jk, !0), () => {
+              kk.removeEventListener("click", jk, !0)
             }
-          }), [ee, Pe]), (0, Ye.useEffect)((() => {
-            if (null === Ne) return;
-            const Pe = ee => {
-                ee.target instanceof Node && Ne.tile.contains(ee.target) || qe()
+          }), [kk, Rk]), (0, wk.useEffect)((() => {
+            if (null === jk) return;
+            const Rk = kk => {
+                kk.target instanceof Node && jk.tile.contains(kk.target) || Yk()
               },
-              Me = Pe => {
-                Pe.target instanceof Element && Pe.target !== ee && Pe.target.contains(Ne.tile) && qe()
+              rk = Rk => {
+                Rk.target instanceof Element && Rk.target !== kk && Rk.target.contains(jk.tile) && Yk()
               };
-            return document.addEventListener("click", Pe, !0), document.addEventListener("scroll", Me, !0), () => {
-              document.removeEventListener("click", Pe, !0), document.removeEventListener("scroll", Me, !0)
+            return document.addEventListener("click", Rk, !0), document.addEventListener("scroll", rk, !0), () => {
+              document.removeEventListener("click", Rk, !0), document.removeEventListener("scroll", rk, !0)
             }
-          }), [Ne, qe, ee]), null !== Ne && Ne.tile.isConnected ? (0, De.createPortal)((0, Ke.jsx)(pN, {
-            flip: Ne,
-            close: qe
-          }, Ne.flippedAt), Ne.tile) : null
-        }(Fe, !1 !== (null === Re || void 0 === Re ? void 0 : Re.tileFlips) && Ze && !se && null === He),
-        ze = Ze && !Le.bar && !Le.tablet && !1 !== (null === Re || void 0 === Re ? void 0 : Re.documentScrolls);
-      (0, Ye.useLayoutEffect)((() => {
-        const ee = document.documentElement.classList;
-        return ee.toggle("H10DocumentScrolls", ze), () => {
-          ee.remove("H10DocumentScrolls")
+          }), [jk, Yk, kk]), null !== jk && jk.tile.isConnected ? (0, Fk.createPortal)((0, Kk.jsx)(tj, {
+            flip: jk,
+            close: Yk
+          }, jk.flippedAt), jk.tile) : null
+        }(lk, !1 !== (null === Ck || void 0 === Ck ? void 0 : Ck.tileFlips) && qk && !yk && null === bk),
+        ak = qk && !Ek.bar && !Ek.tablet && !1 !== (null === Ck || void 0 === Ck ? void 0 : Ck.documentScrolls);
+      (0, wk.useLayoutEffect)((() => {
+        const kk = document.documentElement.classList;
+        return kk.toggle("H10DocumentScrolls", ak), () => {
+          kk.remove("H10DocumentScrolls")
         }
-      }), [ze]), (0, Ye.useEffect)((() => {
-        Xe(null), window.scrollTo(0, 0)
-      }), [de]), (0, Ye.useEffect)((() => {
-        !se && le || Xe(null)
-      }), [se, le]);
-      const We = EP(me, ue);
-      var Je;
-      ! function(ee, Pe) {
+      }), [ak]), (0, wk.useEffect)((() => {
+        Bk(null), window.scrollTo(0, 0)
+      }), [Ik]), (0, wk.useEffect)((() => {
+        !yk && ck || Bk(null)
+      }), [yk, ck]);
+      const pk = vR(Gk, Dk);
+      var Hk;
+      ! function(kk, Rk) {
         let {
-          railOn: Ne,
-          wideRail: Me,
-          panelOpen: qe,
-          shown: ye
-        } = Pe;
-        (0, Ye.useEffect)((() => {
-          const ee = document.documentElement.classList;
-          return ee.toggle("H1HomeShown", ye), ee.toggle("H1RailOnLeft", "left" === Ne), ee.toggle("H1RailOnRight", "right" === Ne), ee.toggle("H1RailWide", Me), ee.toggle("H1PanelOpen", qe), () => {
-            ee.remove("H1HomeShown", "H1RailOnLeft", "H1RailOnRight", "H1RailWide", "H1PanelOpen")
+          railOn: jk,
+          wideRail: rk,
+          panelOpen: Yk,
+          shown: Qk
+        } = Rk;
+        (0, wk.useEffect)((() => {
+          const kk = document.documentElement.classList;
+          return kk.toggle("H1HomeShown", Qk), kk.toggle("H1RailOnLeft", "left" === jk), kk.toggle("H1RailOnRight", "right" === jk), kk.toggle("H1RailWide", rk), kk.toggle("H1PanelOpen", Yk), () => {
+            kk.remove("H1HomeShown", "H1RailOnLeft", "H1RailOnRight", "H1RailWide", "H1PanelOpen")
           }
-        }), [Ne, Me, qe, ye]), (0, Ye.useEffect)((() => {
-          const Pe = ee.current,
-            Ne = document.documentElement,
-            Me = () => {
-              Ne.style.setProperty("--h1-under-games", `${Math.max(0,window.innerHeight-Pe.getBoundingClientRect().bottom)}px`)
+        }), [jk, rk, Yk, Qk]), (0, wk.useEffect)((() => {
+          const Rk = kk.current,
+            jk = document.documentElement,
+            rk = () => {
+              jk.style.setProperty("--h1-under-games", `${Math.max(0,window.innerHeight-Rk.getBoundingClientRect().bottom)}px`)
             },
-            qe = new ResizeObserver(Me);
-          return qe.observe(Pe), window.addEventListener("resize", Me), () => {
-            qe.disconnect(), window.removeEventListener("resize", Me), Ne.style.removeProperty("--h1-under-games")
+            Yk = new ResizeObserver(rk);
+          return Yk.observe(Rk), window.addEventListener("resize", rk), () => {
+            Yk.disconnect(), window.removeEventListener("resize", rk), jk.style.removeProperty("--h1-under-games")
           }
-        }), [ee])
-      }(Ve, {
-        railOn: Le.bar ? null : We,
-        wideRail: Le.tablet && !Le.bar,
-        panelOpen: null !== He,
-        shown: le && !se
-      }), Je = null !== He, (0, Ye.useLayoutEffect)((() => {
-        if (Je) return QP++, document.documentElement.classList.add("HomeDesignModalOpen"), () => {
-          QP--, 0 === QP && document.documentElement.classList.remove("HomeDesignModalOpen")
+        }), [kk])
+      }(dk, {
+        railOn: Ek.bar ? null : pk,
+        wideRail: Ek.tablet && !Ek.bar,
+        panelOpen: null !== bk,
+        shown: ck && !yk
+      }), Hk = null !== bk, (0, wk.useLayoutEffect)((() => {
+        if (Hk) return AR++, document.documentElement.classList.add("HomeDesignModalOpen"), () => {
+          AR--, 0 === AR && document.documentElement.classList.remove("HomeDesignModalOpen")
         }
-      }), [Je]);
-      const ve = (0, Ye.useCallback)((() => {
-          Xe(null)
+      }), [Hk]);
+      const Zk = (0, wk.useCallback)((() => {
+          Bk(null)
         }), []),
-        pe = ee => {
-          Xe((Pe => Pe === ee ? null : ee))
+        tk = kk => {
+          Bk((Rk => Rk === kk ? null : kk))
         },
-        Ae = HN(!0 === (null === Re || void 0 === Re ? void 0 : Re.friendsBadgeCounts)),
-        ne = vP({
-          isHomeRoot: Qe,
-          tablet: Le.tablet && !Le.bar,
+        Xk = Bj(!0 === (null === Ck || void 0 === Ck ? void 0 : Ck.friendsBadgeCounts)),
+        xk = oR({
+          isHomeRoot: Uk,
+          tablet: Ek.tablet && !Ek.bar,
           openFriends: () => {
-            pe("friends")
+            tk("friends")
           },
           goHome: () => {
-            if (Qe) {
-              const ee = ze ? window : Fe;
-              null === ee || void 0 === ee || ee.scrollTo({
+            if (Uk) {
+              const kk = ak ? window : lk;
+              null === kk || void 0 === kk || kk.scrollTo({
                 top: 0,
                 behavior: "smooth"
               })
             }
           },
           scrollToVideos: () => {
-            var ee;
-            null === Fe || void 0 === Fe || null === (ee = Fe.querySelector(".YoutubeSubsectionHeader")) || void 0 === ee || ee.scrollIntoView({
+            var kk;
+            null === lk || void 0 === lk || null === (kk = lk.querySelector(".YoutubeSubsectionHeader")) || void 0 === kk || kk.scrollIntoView({
               behavior: "smooth",
               block: "start"
             })
           }
         }),
-        Ue = () => {
-          pe("more")
+        Jk = () => {
+          tk("more")
         },
-        we = (null !== (Pe = null === Re || void 0 === Re ? void 0 : Re.mapActions(ne, Ue)) && void 0 !== Pe ? Pe : ne).map((ee => {
-          if ("friends" === ee.id) return {
-            ...ee,
-            badge: Ae,
+        Nk = (null !== (Rk = null === Ck || void 0 === Ck ? void 0 : Ck.mapActions(xk, Jk)) && void 0 !== Rk ? Rk : xk).map((kk => {
+          if ("friends" === kk.id) return {
+            ...kk,
+            badge: Xk,
             secondBadge: void 0
           };
           const {
-            run: Pe
-          } = ee;
-          return void 0 === Pe || "more" === ee.id ? ee : {
-            ...ee,
+            run: Rk
+          } = kk;
+          return void 0 === Rk || "more" === kk.id ? kk : {
+            ...kk,
             run: () => {
-              ve(), Pe()
+              Zk(), Rk()
             }
           }
         })),
-        Ee = null !== (Ne = null === Re || void 0 === Re ? void 0 : Re.inSheet) && void 0 !== Ne ? Ne : [],
+        vk = null !== (jk = null === Ck || void 0 === Ck ? void 0 : Ck.inSheet) && void 0 !== jk ? jk : [],
         {
-          rail: Te,
-          more: oe
-        } = void 0 === Re ? function(ee, Pe) {
-          const Ne = ee.filter((ee => null !== ee.railRank)).sort(((ee, Pe) => ee.railRank - Pe.railRank)).slice(0, Math.max(0, Pe - 1));
+          rail: fk,
+          more: ik
+        } = void 0 === Ck ? function(kk, Rk) {
+          const jk = kk.filter((kk => null !== kk.railRank)).sort(((kk, Rk) => kk.railRank - Rk.railRank)).slice(0, Math.max(0, Rk - 1));
           return {
-            rail: ee.filter((ee => Ne.includes(ee))),
-            more: ee.filter((ee => !Ne.includes(ee)))
+            rail: kk.filter((kk => jk.includes(kk))),
+            more: kk.filter((kk => !jk.includes(kk)))
           }
-        }(we, function(ee, Pe) {
-          return ee.bar ? 5 : ee.tablet ? Math.min(7, Math.floor((ee.height - Math.max(48, Pe) - 8 + 9) / 75)) : Math.min(7, Math.floor((ee.height - Pe - 4 + 9) / 53))
-        }(Le, me.bottom)) : {
-          rail: we.filter((ee => !Ee.includes(ee.id))),
-          more: Ee.flatMap((ee => we.filter((Pe => Pe.id === ee))))
+        }(Nk, function(kk, Rk) {
+          return kk.bar ? 5 : kk.tablet ? Math.min(7, Math.floor((kk.height - Math.max(48, Rk) - 8 + 9) / 75)) : Math.min(7, Math.floor((kk.height - Rk - 4 + 9) / 53))
+        }(Ek, Gk.bottom)) : {
+          rail: Nk.filter((kk => !vk.includes(kk.id))),
+          more: vk.flatMap((kk => Nk.filter((Rk => Rk.id === kk))))
         },
-        ge = oe.some((ee => void 0 !== ee.badge)),
-        Ge = (0, Ye.useCallback)((ee => {
-          Se(ee), qe.current = null !== ee && void 0 !== ee ? ee : void 0
-        }), [qe]);
-      return (0, Ke.jsxs)(Ke.Fragment, {
-        children: [(0, Ke.jsx)("div", {
+        Vk = ik.some((kk => void 0 !== kk.badge)),
+        sk = (0, wk.useCallback)((kk => {
+          Sk(kk), Yk.current = null !== kk && void 0 !== kk ? kk : void 0
+        }), [Yk]);
+      return (0, Kk.jsxs)(Kk.Fragment, {
+        children: [(0, Kk.jsx)("div", {
           className: "HomePageBackgroundContainer"
-        }), (0, Ke.jsx)("div", {
+        }), (0, Kk.jsx)("div", {
           className: "H1InsetProbe H1InsetProbeLeft",
-          ref: he.left
-        }), (0, Ke.jsx)("div", {
+          ref: Lk.left
+        }), (0, Kk.jsx)("div", {
           className: "H1InsetProbe H1InsetProbeRight",
-          ref: he.right
-        }), (0, Ke.jsx)("div", {
+          ref: Lk.right
+        }), (0, Kk.jsx)("div", {
           className: "H1InsetProbe H1InsetProbeBottom",
-          ref: he.bottom
-        }), (0, Ke.jsxs)("div", {
-          className: ye()("HomePageInner H1Shell H10Shell", "H1Rail" + ("left" === We ? "Left" : "Right"), {
-            H1ShellBar: Le.bar,
-            H1ShellTablet: Le.tablet,
-            H10DocScroll: ze,
-            HomePageInnerUnderMenu: se
+          ref: Lk.bottom
+        }), (0, Kk.jsxs)("div", {
+          className: Qk()("HomePageInner H1Shell H10Shell", "H1Rail" + ("left" === pk ? "Left" : "Right"), {
+            H1ShellBar: Ek.bar,
+            H1ShellTablet: Ek.tablet,
+            H10DocScroll: ak,
+            HomePageInnerUnderMenu: yk
           }),
-          children: [void 0 === Re && (0, Ke.jsx)(rP, {
-            actions: Te,
-            moreBadge: ge ? {
+          children: [void 0 === Ck && (0, Kk.jsx)(uR, {
+            actions: fk,
+            moreBadge: Vk ? {
               text: "New"
             } : void 0,
-            open: He,
-            onMore: Ue
-          }), void 0 !== Re && (0, Ke.jsx)(Re.Nav, {
-            actions: Te,
-            open: He
-          }), (0, Ke.jsxs)("div", {
+            open: bk,
+            onMore: Jk
+          }), void 0 !== Ck && (0, Kk.jsx)(Ck.Nav, {
+            actions: fk,
+            open: bk
+          }), (0, Kk.jsxs)("div", {
             className: "H1Column",
-            children: [(0, Ke.jsxs)("div", {
-              ref: Ve,
+            children: [(0, Kk.jsxs)("div", {
+              ref: dk,
               className: "H10Layer",
-              children: [null !== He && (0, Ke.jsx)("button", {
+              children: [null !== bk && (0, Kk.jsx)("button", {
                 type: "button",
                 className: "H1Scrim",
                 "aria-label": "Close",
-                onClick: ve
-              }), "friends" === He && (0, Ke.jsx)(xN, {
-                close: ve,
-                children: (0, Ke.jsx)(uN, {})
-              }), "more" === He && (0, Ke.jsx)(PN, {
-                actions: oe,
-                close: ve,
-                label: null === Re || void 0 === Re ? void 0 : Re.sheetLabel
+                onClick: Zk
+              }), "friends" === bk && (0, Kk.jsx)(Cj, {
+                close: Zk,
+                children: (0, Kk.jsx)(bj, {})
+              }), "more" === bk && (0, Kk.jsx)(jj, {
+                actions: ik,
+                close: Zk,
+                label: null === Ck || void 0 === Ck ? void 0 : Ck.sheetLabel
               })]
-            }), (0, Ke.jsx)("div", {
-              ref: Ge,
-              className: ze ? "H10Page" : "HomePageInnerRight H1Scroll",
-              children: (0, Ke.jsxs)("div", {
+            }), (0, Kk.jsx)("div", {
+              ref: sk,
+              className: ak ? "H10Page" : "HomePageInnerRight H1Scroll",
+              children: (0, Kk.jsxs)("div", {
                 className: "HomePageInnerRightBody",
-                children: [(0, Ke.jsx)("main", {
+                children: [(0, Kk.jsx)("main", {
                   "data-pad-initial-area": !0,
-                  children: Me
-                }), !xe && (0, Ke.jsxs)("footer", {
+                  children: rk
+                }), !Ak && (0, Kk.jsxs)("footer", {
                   className: "HomePageFooter",
-                  ...sP.h,
-                  children: [(0, Ke.jsx)(YP.LinkPreserveSearch, {
+                  ...UR.d,
+                  children: [(0, Kk.jsx)(TR.LinkPreserveSearch, {
                     to: "/terms-of-service",
                     children: "Terms of Service"
-                  }), (0, Ke.jsx)(YP.LinkPreserveSearch, {
+                  }), (0, Kk.jsx)(TR.LinkPreserveSearch, {
                     to: "/privacy-policy",
                     children: "Privacy Policy"
-                  }), (0, Ke.jsx)(tP.c, {}), void 0 !== (null === Re || void 0 === Re ? void 0 : Re.FooterLinks) && (0, Ke.jsx)(Re.FooterLinks, {})]
+                  }), (0, Kk.jsx)(cR.d, {}), void 0 !== (null === Ck || void 0 === Ck ? void 0 : Ck.FooterLinks) && (0, Kk.jsx)(Ck.FooterLinks, {})]
                 })]
               })
-            }, ze ? "document" : "box")]
+            }, ak ? "document" : "box")]
           })]
-        }), je, (0, Ke.jsx)(ke, {})]
+        }), nk, (0, Kk.jsx)(zk, {})]
       })
     }
-    var wN = Ne(767),
-      EN = Ne(1247),
-      TN = Ne(2006),
-      oN = Ne(6541),
-      gN = Ne(6544),
-      GN = Ne(7081),
-      rN = Ne(6628),
-      BN = Ne(4541),
-      CN = Ne(6780);
+    var Nj = jk(782),
+      vj = jk(1251),
+      fj = jk(2015),
+      ij = jk(6534),
+      Vj = jk(6536),
+      sj = jk(7043),
+      uj = jk(6602),
+      Pj = jk(4569),
+      mj = jk(6739);
 
-    function fN() {
-      var ee;
+    function hj() {
+      var kk;
       const {
-        t: Pe
-      } = (0, ZP.D)(), {
-        state: Ne,
-        stripAsks: Me,
-        readyToReport: qe
-      } = (0, FP.B)(), te = (0, BN.g)(), {
-        partySheetShown: se
-      } = (0, le.m)(["partySheetShown"]), [Qe, xe] = (0, Ye.useState)(null !== (ee = null === Ne || void 0 === Ne ? void 0 : Ne.picks) && void 0 !== ee ? ee : []);
-      return (0, Ye.useLayoutEffect)((() => {
-        var ee;
-        Me && xe(null !== (ee = null === Ne || void 0 === Ne ? void 0 : Ne.picks) && void 0 !== ee ? ee : [])
-      }), [Me]), (0, Ye.useEffect)((() => {
-        Me && qe && !te && !se && (0, FP.p)()
-      }), [Me, qe, te, se]), !Me || se ? null : (0, Ke.jsxs)("div", {
+        t: Rk
+      } = (0, nR.D)(), {
+        state: jk,
+        stripAsks: rk,
+        readyToReport: Yk
+      } = (0, SR.A)(), Tk = (0, Pj.j)(), {
+        partySheetShown: yk
+      } = (0, ck.p)(["partySheetShown"]), [Uk, Ak] = (0, wk.useState)(null !== (kk = null === jk || void 0 === jk ? void 0 : jk.picks) && void 0 !== kk ? kk : []);
+      return (0, wk.useLayoutEffect)((() => {
+        var kk;
+        rk && Ak(null !== (kk = null === jk || void 0 === jk ? void 0 : jk.picks) && void 0 !== kk ? kk : [])
+      }), [rk]), (0, wk.useEffect)((() => {
+        rk && Yk && !Tk && !yk && (0, SR.j)()
+      }), [rk, Yk, Tk, yk]), !rk || yk ? null : (0, Kk.jsxs)("div", {
         className: "H1Chips",
         role: "group",
-        "aria-label": Pe("homePage:interestsTitle"),
-        children: [(0, Ke.jsxs)("div", {
+        "aria-label": Rk("homePage:interestsTitle"),
+        children: [(0, Kk.jsxs)("div", {
           className: "H1ChipsScroll",
-          children: [(0, Ke.jsx)("span", {
+          children: [(0, Kk.jsx)("span", {
             className: "H1ChipsQuestion",
-            children: Pe("homePage:interestsTitle")
-          }), CN.g.map((ee => {
-            const Ne = Qe.includes(ee.id);
-            return (0, Ke.jsxs)("button", {
+            children: Rk("homePage:interestsTitle")
+          }), mj.c.map((kk => {
+            const jk = Uk.includes(kk.id);
+            return (0, Kk.jsxs)("button", {
               type: "button",
-              className: ye()("H1Chip", {
-                H1ChipPicked: Ne
+              className: Qk()("H1Chip", {
+                H1ChipPicked: jk
               }),
-              "aria-pressed": Ne,
+              "aria-pressed": jk,
               "data-pad-focusable": !0,
               onClick: () => {
-                xe((Pe => Ne ? Pe.filter((Pe => Pe !== ee.id)) : [...Pe, ee.id]))
+                Ak((Rk => jk ? Rk.filter((Rk => Rk !== kk.id)) : [...Rk, kk.id]))
               },
-              children: [Ne && (0, Ke.jsx)(TP.b, {
+              children: [jk && (0, Kk.jsx)(fR.e, {
                 name: "check"
-              }), Pe(`homePage:interest_${ee.id}`)]
-            }, ee.id)
+              }), Rk(`homePage:interest_${kk.id}`)]
+            }, kk.id)
           }))]
-        }), (0, Ke.jsx)(bP.Z, {
+        }), (0, Kk.jsx)(kj._, {
           className: "H1ChipAction",
           onClick: () => {
-            (0, FP.v)("strip")
+            (0, SR.p)("strip")
           },
-          children: Pe("homePage:interestsSkip")
-        }), Qe.length > 0 && (0, Ke.jsx)(bP.m, {
+          children: Rk("homePage:interestsSkip")
+        }), Uk.length > 0 && (0, Kk.jsx)(kj.j, {
           className: "H1ChipAction",
           onClick: () => {
-            (0, FP.r)(Qe)
+            (0, SR.m)(Uk)
           },
-          children: Pe("homePage:interestsDone")
+          children: Rk("homePage:interestsDone")
         })]
       })
     }
 
-    function IN(ee) {
+    function gj(kk) {
       let {
-        games: Pe
-      } = ee;
-      return (0, Ke.jsx)(Ke.Fragment, {
-        children: Pe.map(((ee, Pe) => (0, Ke.jsxs)("div", {
+        games: Rk
+      } = kk;
+      return (0, Kk.jsx)(Kk.Fragment, {
+        children: Rk.map(((kk, Rk) => (0, Kk.jsxs)("div", {
           className: "H10Continue",
-          children: [(0, Ke.jsx)(oN.h, {
+          children: [(0, Kk.jsx)(ij.e, {
             source: {
               type: "game",
-              gameNameWithVariation: ee
+              gameNameWithVariation: kk
             },
             imageFetchPriority: "high",
             hideCcu: !0,
             entrySource: "homePageRecentlyPlayed",
-            analyticsClick: (0, kN.e)("continue", Pe, ee)
-          }), (0, Ke.jsx)("span", {
+            analyticsClick: (0, Fj.e)("continue", Rk, kk)
+          }), (0, Kk.jsx)("span", {
             className: "H10ContinueChip",
             children: "Continue"
           })]
-        }, ee)))
+        }, kk)))
       })
     }
 
-    function iN(ee) {
+    function ej(kk) {
       let {
-        tilePages: Pe,
-        pickedForYouTiles: Ne,
-        asksInline: Me = !0
-      } = ee;
+        tilePages: Rk,
+        pickedForYouTiles: jk,
+        asksInline: rk = !0
+      } = kk;
       const {
-        t: qe
-      } = (0, ZP.D)(), ye = function() {
-        const ee = [];
-        for (const Me of (0, GN.g)()) {
-          var Pe, Ne;
-          if ("custom" === Me.type && TN.c.isTakenDown(Me.schematicId)) continue;
-          const qe = "bloxd" === Me.type ? null !== (Pe = null === (Ne = VN.d[Me.gameNameWithVariation]) || void 0 === Ne ? void 0 : Ne.recentlyPlayedAs) && void 0 !== Pe ? Pe : Me.gameNameWithVariation : (0, wN.y)(Me.schematicId);
-          "classic_worlds" === qe || "custom" !== Me.type && void 0 === VN.d[qe] || ee.includes(qe) || ee.push(qe)
+        t: Yk
+      } = (0, nR.D)(), Qk = function() {
+        const kk = [];
+        for (const rk of (0, sj.e)()) {
+          var Rk, jk;
+          if ("custom" === rk.type && fj.d.isTakenDown(rk.schematicId)) continue;
+          const Yk = "bloxd" === rk.type ? null !== (Rk = null === (jk = lj.c[rk.gameNameWithVariation]) || void 0 === jk ? void 0 : jk.recentlyPlayedAs) && void 0 !== Rk ? Rk : rk.gameNameWithVariation : (0, Nj.B)(rk.schematicId);
+          "classic_worlds" === Yk || "custom" !== rk.type && void 0 === lj.c[Yk] || kk.includes(Yk) || kk.push(Yk)
         }
-        return ee.slice(0, 2)
-      }(), te = (0, rN.d)(), le = (0, rN.d)(), se = ee => !ye.includes(ee.key), Qe = Ne.length > 0;
-      return (0, Ke.jsxs)(gN.f.Provider, {
-        value: (0, EN.t)(),
-        children: [Me && (0, Ke.jsx)("div", {
+        return kk.slice(0, 2)
+      }(), Tk = (0, uj.f)(), ck = (0, uj.f)(), yk = kk => !Qk.includes(kk.key), Uk = jk.length > 0;
+      return (0, Kk.jsxs)(Vj.e.Provider, {
+        value: (0, vj.v)(),
+        children: [rk && (0, Kk.jsx)("div", {
           className: "H1RowHead",
-          children: (0, Ke.jsx)(fN, {})
-        }), Qe && (0, Ke.jsxs)("section", {
+          children: (0, Kk.jsx)(hj, {})
+        }), Uk && (0, Kk.jsxs)("section", {
           className: "TopCustomGameList H10Section",
-          children: [(0, Ke.jsx)("h2", {
+          children: [(0, Kk.jsx)("h2", {
             className: "H10Heading",
-            children: qe("homePage:interestsPickedForYou")
-          }), (0, Ke.jsxs)("div", {
-            ref: te,
+            children: Yk("homePage:interestsPickedForYou")
+          }), (0, Kk.jsxs)("div", {
+            ref: Tk,
             className: "H10Grid",
-            children: [(0, Ke.jsx)(IN, {
-              games: ye
-            }), Ne.filter(se)]
+            children: [(0, Kk.jsx)(gj, {
+              games: Qk
+            }), jk.filter(yk)]
           })]
-        }), (0, Ke.jsxs)("section", {
+        }), (0, Kk.jsxs)("section", {
           className: "TopCustomGameList H10Section",
-          children: [(0, Ke.jsx)("h2", {
+          children: [(0, Kk.jsx)("h2", {
             className: "H10Heading H10TopHeading",
-            ...(0, sP.j)(sP.d),
+            ...(0, UR.g)(UR.c),
             children: "Top Games"
-          }), (0, Ke.jsxs)("div", {
-            ref: le,
+          }), (0, Kk.jsxs)("div", {
+            ref: ck,
             className: "H10Grid",
-            children: [!Qe && (0, Ke.jsx)(IN, {
-              games: ye
-            }), Pe.map(((ee, Pe) => ee.map(((ee, Ne) => {
-              const Me = ee.thumbnails.map((ee => 0 === Pe ? ee : (0, Ye.cloneElement)(ee, {
+            children: [!Uk && (0, Kk.jsx)(gj, {
+              games: Qk
+            }), Rk.map(((kk, Rk) => kk.map(((kk, jk) => {
+              const rk = kk.thumbnails.map((kk => 0 === Rk ? kk : (0, wk.cloneElement)(kk, {
                 loadWhenNear: "card"
               })));
-              return (0, Ke.jsxs)(Ye.Fragment, {
-                children: [ee.leading, Qe ? Me : Me.filter(se)]
-              }, `${Pe}-${Ne}`)
+              return (0, Kk.jsxs)(wk.Fragment, {
+                children: [kk.leading, Uk ? rk : rk.filter(yk)]
+              }, `${Rk}-${jk}`)
             }))))]
           })]
         })]
       })
     }
 
-    function ON() {
+    function Wj() {
       return null
     }
-    var cN = Ne(38457);
-    const aN = "h4InterestPopupAsked";
+    var Oj = jk(38653);
+    const Mj = "h4InterestPopupAsked";
 
-    function bN() {
-      jN.k.setItem(aN, !0), (0, FP.n)(), (0, cN.showInterestPopup)()
+    function kr() {
+      Kj.k.setItem(Mj, !0), (0, SR.h)(), (0, Oj.showInterestPopup)()
     }
-    var eM = Ne(4205),
-      PM = Ne(1458),
-      NM = Ne(4421),
-      MM = Ne(7086);
+    var Rr = jk(4260),
+      jr = jk(1454),
+      rr = jk(4461),
+      Yr = jk(7047);
 
-    function qM(ee) {
+    function Qr(kk) {
       let {
-        action: Pe
-      } = ee;
-      return (0, Ke.jsxs)("div", {
+        action: Rk
+      } = kk;
+      return (0, Kk.jsxs)("div", {
         className: "H1NavItem H1Action-alerts H12NavAlerts",
-        children: [(0, Ke.jsx)(fP.e, {
+        children: [(0, Kk.jsx)(hR.c, {
           placement: "socialBar"
-        }), (0, Ke.jsx)("span", {
+        }), (0, Kk.jsx)("span", {
           className: "H1ActionLabel",
-          children: Pe.label
-        }), void 0 !== Pe.badge && (0, Ke.jsx)(gP, {
-          badge: Pe.badge
+          children: Rk.label
+        }), void 0 !== Rk.badge && (0, Kk.jsx)(VR, {
+          badge: Rk.badge
         })]
       })
     }
 
-    function yM(ee) {
-      var Pe;
+    function wr(kk) {
+      var Rk;
       let {
-        actions: Ne,
-        open: Me,
-        revealSelected: qe = !1
-      } = ee;
-      const te = (0, Ye.useRef)(null),
-        le = (0, Ye.useRef)(null),
-        se = (0, Ye.useRef)(null),
+        actions: jk,
+        open: rk,
+        revealSelected: Yk = !1
+      } = kk;
+      const Tk = (0, wk.useRef)(null),
+        ck = (0, wk.useRef)(null),
+        yk = (0, wk.useRef)(null),
         {
-          bar: Qe,
-          tablet: xe
-        } = AP(),
-        Re = xe && !Qe,
-        Le = Ne.find((ee => "home" === ee.id)),
-        me = Ne.filter((ee => ee !== Le)),
-        he = (0, MM.e)(le, Qe ? "x" : "y", me.map((ee => ee.id)).join());
-      (0, Ye.useLayoutEffect)((() => {
-        const ee = te.current;
-        if (null === ee) return;
-        const Pe = document.documentElement.style,
-          Ne = new ResizeObserver((() => {
-            Pe.setProperty("--h12-nav-width", `${ee.offsetWidth}px`), Pe.setProperty("--h12-nav-height", `${ee.offsetHeight}px`)
+          bar: Uk,
+          tablet: Ak
+        } = XR(),
+        Ck = Ak && !Uk,
+        Ek = jk.find((kk => "home" === kk.id)),
+        Gk = jk.filter((kk => kk !== Ek)),
+        Lk = (0, Yr.g)(ck, Uk ? "x" : "y", Gk.map((kk => kk.id)).join());
+      (0, wk.useLayoutEffect)((() => {
+        const kk = Tk.current;
+        if (null === kk) return;
+        const Rk = document.documentElement.style,
+          jk = new ResizeObserver((() => {
+            Rk.setProperty("--h12-nav-width", `${kk.offsetWidth}px`), Rk.setProperty("--h12-nav-height", `${kk.offsetHeight}px`)
           }));
-        return Ne.observe(ee, {
+        return jk.observe(kk, {
           box: "border-box"
         }), () => {
-          Ne.disconnect(), Pe.removeProperty("--h12-nav-width"), Pe.removeProperty("--h12-nav-height")
+          jk.disconnect(), Rk.removeProperty("--h12-nav-width"), Rk.removeProperty("--h12-nav-height")
         }
       }), []);
-      const ue = (0, Ye.useRef)(Qe);
-      (0, Ye.useLayoutEffect)((() => {
-        ue.current !== Qe && (ue.current = Qe, le.current.scrollTo({
+      const Dk = (0, wk.useRef)(Uk);
+      (0, wk.useLayoutEffect)((() => {
+        Dk.current !== Uk && (Dk.current = Uk, ck.current.scrollTo({
           left: 0,
           top: 0,
           behavior: "instant"
         }))
-      }), [Qe]), (0, Ye.useLayoutEffect)((() => {
-        const ee = le.current;
-        let Pe = 0;
-        const Ne = () => {
-          const Ne = Math.min(Math.round(Qe ? ee.scrollLeft : ee.scrollTop), 40);
-          Ne !== Pe && (Pe = Ne, ee.style.setProperty("--h12-nav-scrolled", `${Ne}px`))
+      }), [Uk]), (0, wk.useLayoutEffect)((() => {
+        const kk = ck.current;
+        let Rk = 0;
+        const jk = () => {
+          const jk = Math.min(Math.round(Uk ? kk.scrollLeft : kk.scrollTop), 40);
+          jk !== Rk && (Rk = jk, kk.style.setProperty("--h12-nav-scrolled", `${jk}px`))
         };
-        return ee.addEventListener("scroll", Ne, {
+        return kk.addEventListener("scroll", jk, {
           passive: !0
         }), () => {
-          ee.removeEventListener("scroll", Ne), ee.style.removeProperty("--h12-nav-scrolled")
+          kk.removeEventListener("scroll", jk), kk.style.removeProperty("--h12-nav-scrolled")
         }
-      }), [Qe]);
-      const He = null === Me ? null === (Pe = Ne.find((ee => !0 === ee.current))) || void 0 === Pe ? void 0 : Pe.id : Me;
-      (0, Ye.useLayoutEffect)((() => {
-        const ee = le.current;
-        if (!qe || void 0 === He || He === (null === Le || void 0 === Le ? void 0 : Le.id) || null === ee) return;
-        const Pe = ee.querySelector(`.H1Action-${He}`);
-        if (null === Pe) return void console.warn(`H12Nav: no item for the selected ${He}`);
-        const Ne = ee.getBoundingClientRect(),
-          Me = Pe.getBoundingClientRect();
-        ee.scrollTo({
-          left: Qe ? ee.scrollLeft + Me.left - Ne.left - (Ne.width - Me.width) / 2 : 0,
-          top: Qe ? 0 : ee.scrollTop + Me.top - Ne.top - (Ne.height - Me.height) / 2,
-          behavior: se.current === Qe ? "smooth" : "instant"
-        }), se.current = Qe
-      }), [qe, He, Qe, null === Le || void 0 === Le ? void 0 : Le.id]), (0, Ye.useLayoutEffect)((() => {
-        const ee = le.current;
-        if (!Re || null === ee) return;
-        const Pe = new ResizeObserver((() => {
-          const Pe = Math.max(1, Math.floor((ee.clientHeight - 6 + 9) / 79));
-          ee.style.setProperty("--h12-nav-rows", String(Pe))
+      }), [Uk]);
+      const bk = null === rk ? null === (Rk = jk.find((kk => !0 === kk.current))) || void 0 === Rk ? void 0 : Rk.id : rk;
+      (0, wk.useLayoutEffect)((() => {
+        const kk = ck.current;
+        if (!Yk || void 0 === bk || bk === (null === Ek || void 0 === Ek ? void 0 : Ek.id) || null === kk) return;
+        const Rk = kk.querySelector(`.H1Action-${bk}`);
+        if (null === Rk) return void console.warn(`H12Nav: no item for the selected ${bk}`);
+        const jk = kk.getBoundingClientRect(),
+          rk = Rk.getBoundingClientRect();
+        kk.scrollTo({
+          left: Uk ? kk.scrollLeft + rk.left - jk.left - (jk.width - rk.width) / 2 : 0,
+          top: Uk ? 0 : kk.scrollTop + rk.top - jk.top - (jk.height - rk.height) / 2,
+          behavior: yk.current === Uk ? "smooth" : "instant"
+        }), yk.current = Uk
+      }), [Yk, bk, Uk, null === Ek || void 0 === Ek ? void 0 : Ek.id]), (0, wk.useLayoutEffect)((() => {
+        const kk = ck.current;
+        if (!Ck || null === kk) return;
+        const Rk = new ResizeObserver((() => {
+          const Rk = Math.max(1, Math.floor((kk.clientHeight - 6 + 9) / 79));
+          kk.style.setProperty("--h12-nav-rows", String(Rk))
         }));
-        return Pe.observe(ee), () => {
-          Pe.disconnect(), ee.style.removeProperty("--h12-nav-rows")
+        return Rk.observe(kk), () => {
+          Rk.disconnect(), kk.style.removeProperty("--h12-nav-rows")
         }
-      }), [Re]);
-      const Xe = ee => {
-        if ("alerts" === ee.id && void 0 === ee.run) return (0, Ke.jsx)(qM, {
-          action: ee
-        }, ee.id);
-        const Pe = "friends" === ee.id || "more" === ee.id ? Me === ee.id : void 0;
-        return (0, Ke.jsx)(GP, {
-          action: ee,
+      }), [Ck]);
+      const Bk = kk => {
+        if ("alerts" === kk.id && void 0 === kk.run) return (0, Kk.jsx)(Qr, {
+          action: kk
+        }, kk.id);
+        const Rk = "friends" === kk.id || "more" === kk.id ? rk === kk.id : void 0;
+        return (0, Kk.jsx)(sR, {
+          action: kk,
           look: "nav",
-          expanded: Pe,
-          selected: null === Me ? !0 === ee.current : !0 === Pe
-        }, ee.id)
+          expanded: Rk,
+          selected: null === rk ? !0 === kk.current : !0 === Rk
+        }, kk.id)
       };
-      return (0, Ke.jsxs)("nav", {
-        ref: te,
-        className: ye()("H1Nav H12Nav", {
-          H12NavMoreBefore: he.before,
-          H12NavMoreAfter: he.after
+      return (0, Kk.jsxs)("nav", {
+        ref: Tk,
+        className: Qk()("H1Nav H12Nav", {
+          H12NavMoreBefore: Lk.before,
+          H12NavMoreAfter: Lk.after
         }),
         "aria-label": "Home",
-        children: [void 0 !== Le && Xe(Le), (0, Ke.jsx)("div", {
+        children: [void 0 !== Ek && Bk(Ek), (0, Kk.jsx)("div", {
           className: "H12NavBody",
-          children: (0, Ke.jsx)("div", {
-            ref: le,
+          children: (0, Kk.jsx)("div", {
+            ref: ck,
             className: "H12NavScroll",
-            children: me.map(Xe)
+            children: Gk.map(Bk)
           })
         })]
       })
     }
-    const YM = {
-      Nav: yM,
+    const Tr = {
+      Nav: wr,
       documentScrolls: !1,
       sheetLabel: "Profile"
     };
 
-    function tM(ee) {
+    function cr(kk) {
       let {
-        giftingInBar: Pe = !1,
-        friendsBadgeCounts: Ne = !1,
-        party: Me = !1,
-        order: qe = [],
-        inSheet: ye = [],
-        ...Ye
-      } = ee;
-      const te = function() {
+        giftingInBar: Rk = !1,
+        friendsBadgeCounts: jk = !1,
+        party: rk = !1,
+        order: Yk = [],
+        inSheet: Qk = [],
+        ...wk
+      } = kk;
+      const Tk = function() {
           const {
-            state: ee
-          } = (0, FP.B)();
-          return null !== ee && (0, FP.A)(ee)
-        }() && Ye.isHomeRoot,
-        le = !AP().bar && !Pe,
+            state: kk
+          } = (0, SR.A)();
+          return null !== kk && (0, SR.w)(kk)
+        }() && wk.isHomeRoot,
+        ck = !XR().bar && !Rk,
         {
-          userContext: se
-        } = (0, PM.d)(),
-        Qe = (0, Ke.jsx)(eM.e, {
+          userContext: yk
+        } = (0, jr.d)(),
+        Uk = (0, Kk.jsx)(Rr.d, {
           cosmetics: {
-            ...se.getPlayerCosmetics()
+            ...yk.getPlayerCosmetics()
           }
         });
-      return (0, Ke.jsx)(UN, {
-        ...Ye,
+      return (0, Kk.jsx)(Jj, {
+        ...wk,
         look: {
-          ...YM,
-          friendsBadgeCounts: Ne,
-          inSheet: ye,
-          mapActions: (ee, Pe) => function(ee, Pe) {
-            const Ne = ee => {
-              const Ne = Pe.indexOf(ee.id);
-              return -1 === Ne ? Pe.length : Ne
+          ...Tr,
+          friendsBadgeCounts: jk,
+          inSheet: Qk,
+          mapActions: (kk, Rk) => function(kk, Rk) {
+            const jk = kk => {
+              const jk = Rk.indexOf(kk.id);
+              return -1 === jk ? Rk.length : jk
             };
-            return ee.map(((ee, Pe) => ({
-              action: ee,
-              index: Pe
-            }))).sort(((ee, Pe) => Ne(ee.action) - Ne(Pe.action) || ee.index - Pe.index)).map((ee => {
+            return kk.map(((kk, Rk) => ({
+              action: kk,
+              index: Rk
+            }))).sort(((kk, Rk) => jk(kk.action) - jk(Rk.action) || kk.index - Rk.index)).map((kk => {
               let {
-                action: Pe
-              } = ee;
-              return Pe
+                action: Rk
+              } = kk;
+              return Rk
             }))
-          }(function(ee, Pe, Ne) {
+          }(function(kk, Rk, jk) {
             let {
-              canChangePicks: Me,
-              stripShowsGifting: qe,
-              profileGlyph: ye,
-              party: Ye
-            } = Ne;
-            const te = ee.flatMap((ee => {
-              switch (ee.id) {
+              canChangePicks: rk,
+              stripShowsGifting: Yk,
+              profileGlyph: Qk,
+              party: wk
+            } = jk;
+            const Tk = kk.flatMap((kk => {
+              switch (kk.id) {
                 case "pass":
                 case "picks":
                   return [];
                 case "gifting":
-                  return qe ? [] : [ee];
+                  return Yk ? [] : [kk];
                 case "home":
                   return [{
-                    ...ee,
-                    glyph: (0, Ke.jsx)(NN.b, {
+                    ...kk,
+                    glyph: (0, Kk.jsx)(rj.c, {
                       loading: !1,
                       showFace: !0
                     })
                   }];
                 case "shop":
                   return [{
-                    ...ee,
-                    glyph: (0, Ke.jsxs)(Ke.Fragment, {
-                      children: [(0, Ke.jsx)(bP.M, {}), (0, Ke.jsx)(TP.b, {
+                    ...kk,
+                    glyph: (0, Kk.jsxs)(Kk.Fragment, {
+                      children: [(0, Kk.jsx)(kj.M, {}), (0, Kk.jsx)(fR.e, {
                         name: "store"
                       })]
                     })
                   }];
                 case "create":
                   return [{
-                    ...ee,
+                    ...kk,
                     icon: "star-christmas"
                   }];
                 case "socials":
                   return [{
-                    ...ee,
+                    ...kk,
                     icon: "arrow-up-right-from-square"
                   }];
                 case "videos":
                   return [{
-                    ...ee,
-                    glyph: (0, Ke.jsx)(NM.c, {})
+                    ...kk,
+                    glyph: (0, Kk.jsx)(rr.b, {})
                   }];
                 case "friends":
-                  return Ye ? [ee, {
+                  return wk ? [kk, {
                     id: "party",
                     label: "Party",
                     icon: "party-horn",
                     railRank: null,
-                    run: Je.e
-                  }] : [ee];
+                    run: Hk.i
+                  }] : [kk];
                 default:
-                  return [ee]
+                  return [kk]
               }
             }));
-            if (Me) {
-              const ee = te.findIndex((ee => "videos" === ee.id || "socials" === ee.id));
-              te.splice(-1 === ee ? te.length : ee, 0, {
+            if (rk) {
+              const kk = Tk.findIndex((kk => "videos" === kk.id || "socials" === kk.id));
+              Tk.splice(-1 === kk ? Tk.length : kk, 0, {
                 id: "picks",
                 label: "Change picks",
                 icon: "gamepad",
                 railRank: null,
-                run: bN
+                run: kr
               })
             }
-            return te.push({
+            return Tk.push({
               id: "more",
               label: "Profile",
               icon: "user",
-              glyph: ye,
+              glyph: Qk,
               railRank: null,
-              run: Pe
-            }), te
-          }(ee, Pe, {
-            canChangePicks: te,
-            stripShowsGifting: le,
-            profileGlyph: Qe,
-            party: Me
-          }), qe)
+              run: Rk
+            }), Tk
+          }(kk, Rk, {
+            canChangePicks: Tk,
+            stripShowsGifting: ck,
+            profileGlyph: Uk,
+            party: rk
+          }), Yk)
         }
       })
     }
-    var lM;
-    const sM = function(ee) {
+    var yr;
+    const Ur = function(kk) {
         let {
-          denseTablets: Pe
-        } = ee;
-        return document.documentElement.classList.add("HomeDesign-H1", "HomeDesign-H10"), document.documentElement.classList.toggle("H10DenseTablets", Pe), {
+          denseTablets: Rk
+        } = kk;
+        return document.documentElement.classList.add("HomeDesign-H1", "HomeDesign-H10"), document.documentElement.classList.toggle("H10DenseTablets", Rk), {
           slots: {
-            Home: UN,
-            PassStrip: ON,
-            InterestStrip: ON,
-            RecentlyPlayed: ON,
-            LeftGamePrompt: ON,
-            GameRows: iN
+            Home: Jj,
+            PassStrip: Wj,
+            InterestStrip: Wj,
+            RecentlyPlayed: Wj,
+            LeftGamePrompt: Wj,
+            GameRows: ej
           }
         }
       }({
         denseTablets: !1
       }),
       {
-        PassStrip: QM,
-        ...xM
-      } = null !== (lM = sM.slots) && void 0 !== lM ? lM : {},
-      RM = {
-        ...sM,
+        PassStrip: Ar,
+        ...Cr
+      } = null !== (yr = Ur.slots) && void 0 !== yr ? yr : {},
+      Er = {
+        ...Ur,
         slots: {
-          ...xM,
-          Home: tM,
+          ...Cr,
+          Home: cr,
           InterestStrip: function() {
             const {
-              stripAsks: ee
-            } = (0, FP.B)(), Pe = (0, BN.g)(), {
-              partySheetShown: Ne
-            } = (0, le.m)(["partySheetShown"]), Me = (0, se.k)();
-            return (0, Ye.useEffect)((() => {
-              !ee || Pe || Ne || Me || !0 !== jN.k.getItem(aN) && (jN.k.setItem(aN, !0), (0, cN.showInterestPopup)())
-            }), [ee, Pe, Ne, Me]), null
+              stripAsks: kk
+            } = (0, SR.A)(), Rk = (0, Pj.j)(), {
+              partySheetShown: jk
+            } = (0, ck.p)(["partySheetShown"]), rk = (0, yk.k)();
+            return (0, wk.useEffect)((() => {
+              !kk || Rk || jk || rk || !0 !== Kj.k.getItem(Mj) && (Kj.k.setItem(Mj, !0), (0, Oj.showInterestPopup)())
+            }), [kk, Rk, jk, rk]), null
           },
-          GameRows: function(ee) {
-            return (0, Ke.jsx)(iN, {
-              ...ee,
+          GameRows: function(kk) {
+            return (0, Kk.jsx)(ej, {
+              ...kk,
               asksInline: !1
             })
           }
         }
       };
-    var LM = Ne(1296);
+    var Gr = jk(1308);
 
-    function mM(ee) {
-      var Pe, Ne, Me;
-      const qe = LM.e["tablet" === (0, je.e)() ? "tablet" : "phone"],
-        ye = ee => {
-          const Pe = qe.indexOf(String(ee.key));
-          return -1 === Pe ? qe.length : Pe
+    function Lr(kk) {
+      var Rk, jk, rk;
+      const Yk = Gr.b["tablet" === (0, nk.e)() ? "tablet" : "phone"],
+        Qk = kk => {
+          const Rk = Yk.indexOf(String(kk.key));
+          return -1 === Rk ? Yk.length : Rk
         },
-        Ye = ee.flat(),
-        te = Ye.flatMap((ee => ee.thumbnails)).map(((ee, Pe) => ({
-          tile: ee,
-          index: Pe,
-          rank: ye(ee)
-        }))).sort(((ee, Pe) => ee.rank - Pe.rank || ee.index - Pe.index)).map((ee => {
+        wk = kk.flat(),
+        Tk = wk.flatMap((kk => kk.thumbnails)).map(((kk, Rk) => ({
+          tile: kk,
+          index: Rk,
+          rank: Qk(kk)
+        }))).sort(((kk, Rk) => kk.rank - Rk.rank || kk.index - Rk.index)).map((kk => {
           let {
-            tile: Pe
-          } = ee;
-          return Pe
+            tile: Rk
+          } = kk;
+          return Rk
         })),
-        le = (null !== (Pe = ee[0]) && void 0 !== Pe ? Pe : []).reduce(((ee, Pe) => ee + Pe.thumbnails.length), 0);
+        ck = (null !== (Rk = kk[0]) && void 0 !== Rk ? Rk : []).reduce(((kk, Rk) => kk + Rk.thumbnails.length), 0);
       return [
         [{
-          leading: null !== (Ne = null === (Me = Ye.find((ee => null !== ee.leading))) || void 0 === Me ? void 0 : Me.leading) && void 0 !== Ne ? Ne : null,
-          thumbnails: te.slice(0, le)
+          leading: null !== (jk = null === (rk = wk.find((kk => null !== kk.leading))) || void 0 === rk ? void 0 : rk.leading) && void 0 !== jk ? jk : null,
+          thumbnails: Tk.slice(0, ck)
         }],
         [{
           leading: null,
-          thumbnails: te.slice(le)
+          thumbnails: Tk.slice(ck)
         }]
       ]
     }
-    const hM = ["home", "friends", "shop", "more", "party", "search", "create", "alerts", "gifting"],
-      uM = ["settings", "videos", "socials", "apps", "install", "picks"];
+    const Dr = ["home", "friends", "shop", "more", "party", "search", "create", "alerts", "gifting"],
+      br = ["settings", "videos", "socials", "apps", "install", "picks"];
     document.documentElement.classList.add("HomeDesign-H12");
-    const HM = {
-      ...RM,
+    const Br = {
+      ...Er,
       slots: {
-        ...RM.slots,
-        Home: function(ee) {
-          return (0, Ke.jsx)(tM, {
-            ...ee,
+        ...Er.slots,
+        Home: function(kk) {
+          return (0, Kk.jsx)(cr, {
+            ...kk,
             giftingInBar: !0,
             friendsBadgeCounts: !0,
             party: !0,
-            order: hM,
-            inSheet: uM
+            order: Dr,
+            inSheet: br
           })
         },
-        GameRows: function(ee) {
-          return (0, Ke.jsx)(iN, {
-            ...ee,
-            tilePages: mM(ee.tilePages),
+        GameRows: function(kk) {
+          return (0, Kk.jsx)(ej, {
+            ...kk,
+            tilePages: Lr(kk.tilePages),
             asksInline: !1
           })
         }
       }
     };
-    var XM = Ne(437),
-      dM = Ne(4488);
-    const VM = {
+    var Ir = jk(446),
+      dr = jk(4508);
+    const lr = {
         revealSelected: !1,
         navOnPages: !0,
         ccuBadge: !1
       },
-      FM = (0, Ye.createContext)(VM);
+      Sr = (0, wk.createContext)(lr);
 
-    function SM() {
-      return (0, Ye.useContext)(FM)
+    function qr() {
+      return (0, wk.useContext)(Sr)
     }
 
-    function ZM(ee, Pe) {
+    function nr(kk, Rk) {
       let {
-        homePaths: Ne = []
-      } = Pe;
-      return "/" === ee || Ne.some((Pe => ee.startsWith(Pe)))
+        homePaths: jk = []
+      } = Rk;
+      return "/" === kk || jk.some((Rk => kk.startsWith(Rk)))
     }
-    const jM = ["home", "friends", "shop", "player", "party", "search", "create", "alerts", "gifting", "settings", "achievements"],
-      KM = (0, Ye.createContext)(null);
+    const Kr = ["home", "friends", "shop", "player", "party", "search", "create", "alerts", "gifting", "settings", "achievements"],
+      ar = (0, wk.createContext)(null);
 
-    function zM(ee) {
+    function pr(kk) {
       let {
-        ccu: Pe
-      } = ee;
-      return (0, Ke.jsxs)(Ke.Fragment, {
-        children: [(0, Ke.jsx)(NN.b, {
+        ccu: Rk
+      } = kk;
+      return (0, Kk.jsxs)(Kk.Fragment, {
+        children: [(0, Kk.jsx)(rj.c, {
           loading: !1,
           showFace: !0
-        }), null !== Pe && (0, Ke.jsxs)("span", {
+        }), null !== Rk && (0, Kk.jsxs)("span", {
           className: "H16Ccu",
-          children: [(0, Ke.jsx)("span", {
+          children: [(0, Kk.jsx)("span", {
             className: "H16CcuDot"
-          }), Pe]
+          }), Rk]
         })]
       })
     }
 
-    function WM(ee) {
-      Ce(), se.h.openPage(ee)
+    function zr(kk) {
+      mk(), yk.g.openPage(kk)
     }
 
-    function kM() {
-      Ce(), se.h.close()
+    function Fr() {
+      mk(), yk.g.close()
     }
 
-    function DM(ee) {
+    function Hr(kk) {
       let {
-        fixed: Pe
-      } = ee;
-      const Ne = function() {
+        fixed: Rk
+      } = kk;
+      const jk = function() {
           const {
-            t: ee
-          } = (0, ZP.D)(), {
-            pathname: Pe
-          } = (0, te.s)(), Ne = (0, se.k)(), qe = (0, se.s)(), ye = fe(), le = (0, hP.i)(), Qe = (0, Ye.useContext)(KM), xe = AP(), {
-            userContext: Re
-          } = (0, PM.d)(), Le = HN(!0), me = SM(), {
-            ccuBadge: he,
-            adjustActions: ue
-          } = me, He = (0, dM.m)(), Xe = null === He ? "-" : (0, XM.I)((0, dM.f)(He)), de = "/" === Pe, Ve = Ne || ye, Fe = ee => qe === ee && !ye, Se = vP({
-            isHomeRoot: de,
-            tablet: xe.tablet && !xe.bar,
+            t: kk
+          } = (0, nR.D)(), {
+            pathname: Rk
+          } = (0, Tk.v)(), jk = (0, yk.k)(), Yk = (0, yk.o)(), Qk = hk(), ck = (0, DR.j)(), Uk = (0, wk.useContext)(ar), Ak = XR(), {
+            userContext: Ck
+          } = (0, jr.d)(), Ek = Bj(!0), Gk = qr(), {
+            ccuBadge: Lk,
+            adjustActions: Dk
+          } = Gk, bk = (0, dr.l)(), Bk = null === bk ? "-" : (0, Ir.N)((0, dr.d)(bk)), Ik = "/" === Rk, dk = jk || Qk, lk = kk => Yk === kk && !Qk, Sk = oR({
+            isHomeRoot: Ik,
+            tablet: Ak.tablet && !Ak.bar,
             openFriends: () => {
-              WM(Me.k.SOCIAL)
+              zr(rk.r.SOCIAL)
             },
             goHome: () => {
-              var ee;
-              de && !Ve && (null === Qe || void 0 === Qe || null === (ee = Qe.current) || void 0 === ee || ee.scrollTo({
+              var kk;
+              Ik && !dk && (null === Uk || void 0 === Uk || null === (kk = Uk.current) || void 0 === kk || kk.scrollTo({
                 top: 0,
                 behavior: "smooth"
-              })), kM()
+              })), Fr()
             },
             scrollToVideos: () => {}
-          }).flatMap((Ne => {
-            switch (Ne.id) {
+          }).flatMap((jk => {
+            switch (jk.id) {
               case "home":
                 return [{
-                  ...Ne,
+                  ...jk,
                   label: "bloxd.io",
-                  glyph: (0, Ke.jsx)(zM, {
-                    ccu: he ? null : Xe
+                  glyph: (0, Kk.jsx)(pr, {
+                    ccu: Lk ? null : Bk
                   }),
-                  badge: he ? {
-                    text: Xe,
+                  badge: Lk ? {
+                    text: Bk,
                     online: !0,
                     icon: "user"
                   } : void 0,
-                  current: ZM(Pe, me) && !Ve
+                  current: nr(Rk, Gk) && !dk
                 }];
               case "friends":
                 return [{
-                  ...Ne,
+                  ...jk,
                   label: "Friends",
-                  badge: Le,
+                  badge: Ek,
                   secondBadge: void 0,
-                  current: Fe(Me.k.SOCIAL)
+                  current: lk(rk.r.SOCIAL)
                 }];
               case "shop":
                 return [{
-                  ...Ne,
-                  label: ee("store:title"),
-                  glyph: (0, Ke.jsxs)(Ke.Fragment, {
-                    children: [(0, Ke.jsx)(bP.M, {}), (0, Ke.jsx)(TP.b, {
+                  ...jk,
+                  label: kk("store:title"),
+                  glyph: (0, Kk.jsxs)(Kk.Fragment, {
+                    children: [(0, Kk.jsx)(kj.M, {}), (0, Kk.jsx)(fR.e, {
                       name: "store"
                     })]
                   }),
-                  current: Fe(Me.k.COSMETIC_SHOP),
+                  current: lk(rk.r.COSMETIC_SHOP),
                   run: () => {
-                    var ee;
-                    Ce(), null === (ee = Ne.run) || void 0 === ee || ee.call(Ne)
+                    var kk;
+                    mk(), null === (kk = jk.run) || void 0 === kk || kk.call(jk)
                   }
                 }];
               case "create":
                 return [{
-                  ...Ne,
+                  ...jk,
                   icon: "star-christmas",
-                  current: Pe.startsWith("/studio") && !Ve,
-                  run: kM
+                  current: Rk.startsWith("/studio") && !dk,
+                  run: Fr
                 }];
               case "settings":
                 return [{
-                  ...Ne,
-                  current: Fe(Me.k.SETTINGS),
+                  ...jk,
+                  current: lk(rk.r.SETTINGS),
                   run: () => {
-                    WM(Me.k.SETTINGS)
+                    zr(rk.r.SETTINGS)
                   }
                 }];
               case "search":
                 return [{
-                  ...Ne,
+                  ...jk,
                   run: () => {
-                    var ee;
-                    kM(), null === (ee = Ne.run) || void 0 === ee || ee.call(Ne)
+                    var kk;
+                    Fr(), null === (kk = jk.run) || void 0 === kk || kk.call(jk)
                   }
                 }];
               case "gifting":
                 return [{
-                  ...Ne,
-                  current: Fe(Me.k.SEASON_PASS) && "gifting" === le,
+                  ...jk,
+                  current: lk(rk.r.SEASON_PASS) && "gifting" === ck,
                   run: () => {
-                    var ee;
-                    Ce(), null === (ee = Ne.run) || void 0 === ee || ee.call(Ne)
+                    var kk;
+                    mk(), null === (kk = jk.run) || void 0 === kk || kk.call(jk)
                   }
                 }];
               case "alerts":
-                return [Ne];
+                return [jk];
               default:
                 return []
             }
           }));
-          Se.push({
+          Sk.push({
             id: "player",
             label: "Player",
             icon: "user",
-            glyph: (0, Ke.jsx)(eM.e, {
+            glyph: (0, Kk.jsx)(Rr.d, {
               cosmetics: {
-                ...Re.getPlayerCosmetics()
+                ...Ck.getPlayerCosmetics()
               }
             }),
             railRank: null,
-            current: Fe(Me.k.CUSTOMISATION),
+            current: lk(rk.r.CUSTOMISATION),
             run: () => {
-              WM(Me.k.CUSTOMISATION)
+              zr(rk.r.CUSTOMISATION)
             }
           }, {
             id: "party",
             label: "Party",
             icon: "party-horn",
             railRank: null,
-            current: ye,
-            run: Be
+            current: Qk,
+            run: Pk
           }, {
             id: "achievements",
             label: "Achieve\xadments",
             icon: "trophy",
             railRank: null,
-            current: Fe(Me.w),
+            current: lk(rk.C),
             run: () => {
-              WM(Me.w)
+              zr(rk.C)
             }
           });
-          const Ze = jM.flatMap((ee => Se.filter((Pe => Pe.id === ee))));
-          return void 0 === ue ? Ze : ue(Ze)
+          const qk = Kr.flatMap((kk => Sk.filter((Rk => Rk.id === kk))));
+          return void 0 === Dk ? qk : Dk(qk)
         }(),
         {
-          revealSelected: qe,
-          navHidden: le
-        } = SM(),
-        Qe = void 0 !== le && le(),
-        xe = AP(),
-        [Re, Le] = nP(),
-        me = EP(Re, wP());
-      if ((0, Ye.useLayoutEffect)((() => {
-          if (Qe) return;
-          const ee = document.documentElement.classList;
-          return ee.toggle("H16NavOnBottom", xe.bar), ee.toggle("H16NavOnLeft", !xe.bar && "left" === me), ee.toggle("H16NavOnRight", !xe.bar && "right" === me), () => {
-            ee.remove("H16NavOnBottom", "H16NavOnLeft", "H16NavOnRight")
+          revealSelected: Yk,
+          navHidden: ck
+        } = qr(),
+        Uk = void 0 !== ck && ck(),
+        Ak = XR(),
+        [Ck, Ek] = xR(),
+        Gk = vR(Ck, NR());
+      if ((0, wk.useLayoutEffect)((() => {
+          if (Uk) return;
+          const kk = document.documentElement.classList;
+          return kk.toggle("H16NavOnBottom", Ak.bar), kk.toggle("H16NavOnLeft", !Ak.bar && "left" === Gk), kk.toggle("H16NavOnRight", !Ak.bar && "right" === Gk), () => {
+            kk.remove("H16NavOnBottom", "H16NavOnLeft", "H16NavOnRight")
           }
-        }), [xe.bar, me, Qe]), Qe) return null;
-      const he = (0, Ke.jsxs)(Ke.Fragment, {
-        children: [(0, Ke.jsx)("div", {
+        }), [Ak.bar, Gk, Uk]), Uk) return null;
+      const Lk = (0, Kk.jsxs)(Kk.Fragment, {
+        children: [(0, Kk.jsx)("div", {
           className: "H1InsetProbe H1InsetProbeLeft",
-          ref: Le.left
-        }), (0, Ke.jsx)("div", {
+          ref: Ek.left
+        }), (0, Kk.jsx)("div", {
           className: "H1InsetProbe H1InsetProbeRight",
-          ref: Le.right
-        }), (0, Ke.jsx)("div", {
+          ref: Ek.right
+        }), (0, Kk.jsx)("div", {
           className: "H1InsetProbe H1InsetProbeBottom",
-          ref: Le.bottom
-        }), (0, Ke.jsx)(yM, {
-          actions: Ne,
+          ref: Ek.bottom
+        }), (0, Kk.jsx)(wr, {
+          actions: jk,
           open: null,
-          revealSelected: qe
+          revealSelected: Yk
         })]
       });
-      return Pe ? (0, De.createPortal)((0, Ke.jsx)("div", {
-        className: ye()("H16NavFrame", "left" === me ? "H1RailLeft" : "H1RailRight", {
-          H1ShellBar: xe.bar,
-          H1ShellTablet: xe.tablet
+      return Rk ? (0, Fk.createPortal)((0, Kk.jsx)("div", {
+        className: Qk()("H16NavFrame", "left" === Gk ? "H1RailLeft" : "H1RailRight", {
+          H1ShellBar: Ak.bar,
+          H1ShellTablet: Ak.tablet
         }),
-        children: he
-      }), document.body) : he
+        children: Lk
+      }), document.body) : Lk
     }
 
-    function JM(ee) {
+    function Zr(kk) {
       let {
-        options: Pe
-      } = ee;
-      return (0, Ke.jsxs)(FM.Provider, {
-        value: Pe,
-        children: [Pe.navOnPages && (0, Ke.jsx)(DM, {
+        options: Rk
+      } = kk;
+      return (0, Kk.jsxs)(Sr.Provider, {
+        value: Rk,
+        children: [Rk.navOnPages && (0, Kk.jsx)(Hr, {
           fixed: !0
-        }), (0, Ke.jsx)(Ie, {})]
+        }), (0, Kk.jsx)(gk, {})]
       })
     }
-    const vM = {
-      Nav: function(ee) {
+    const or = {
+      Nav: function(kk) {
         const {
-          menuCoversPage: Pe
-        } = (0, le.m)(["menuCoversPage"]), Ne = SM(), {
-          pathname: Me
-        } = (0, te.s)();
-        return Pe || !Ne.navOnPages && !ZM(Me, Ne) ? null : (0, Ke.jsx)(DM, {
+          menuCoversPage: Rk
+        } = (0, ck.p)(["menuCoversPage"]), jk = qr(), {
+          pathname: rk
+        } = (0, Tk.v)();
+        return Rk || !jk.navOnPages && !nr(rk, jk) ? null : (0, Kk.jsx)(Hr, {
           fixed: !1
         })
       },
@@ -2734,174 +2734,174 @@ export const modules = {
       mapActions: () => []
     };
 
-    function pM(ee) {
+    function tr(kk) {
       let {
-        options: Pe = VM,
-        ...Ne
-      } = ee;
+        options: Rk = lr,
+        ...jk
+      } = kk;
       const {
-        FooterLinks: Me
-      } = Pe, qe = (0, Ye.useMemo)((() => ({
-        ...vM,
-        FooterLinks: Me
-      })), [Me]);
-      return (0, Ke.jsx)(FM.Provider, {
-        value: Pe,
-        children: (0, Ke.jsxs)(KM.Provider, {
-          value: Ne.scrollRef,
-          children: [(0, Ke.jsx)(UN, {
-            ...Ne,
-            look: qe
-          }), Ne.menuCoversPage && Pe.navOnPages && (0, Ke.jsx)(DM, {
+        FooterLinks: rk
+      } = Rk, Yk = (0, wk.useMemo)((() => ({
+        ...or,
+        FooterLinks: rk
+      })), [rk]);
+      return (0, Kk.jsx)(Sr.Provider, {
+        value: Rk,
+        children: (0, Kk.jsxs)(ar.Provider, {
+          value: jk.scrollRef,
+          children: [(0, Kk.jsx)(Jj, {
+            ...jk,
+            look: Yk
+          }), jk.menuCoversPage && Rk.navOnPages && (0, Kk.jsx)(Hr, {
             fixed: !0
-          }), (0, Ke.jsx)(Ie, {})]
+          }), (0, Kk.jsx)(gk, {})]
         })
       })
     }
     document.documentElement.classList.add("HomeDesign-H12", "HomeDesign-H14");
-    const AM = {
-      ...HM,
+    const Xr = {
+      ...Br,
       slots: {
-        ...HM.slots,
-        Home: pM
+        ...Br.slots,
+        Home: tr
       },
       closeButtons: !0,
       pageNav: function() {
-        return (0, Ke.jsx)(JM, {
-          options: VM
+        return (0, Kk.jsx)(Zr, {
+          options: lr
         })
       }
     };
     document.documentElement.classList.add("HomeDesign-H16");
-    const nM = {
+    const xr = {
       revealSelected: !0,
       navOnPages: !0,
       ccuBadge: !1
     };
-    const UM = {
-      ...AM,
+    const Jr = {
+      ...Xr,
       slots: {
-        ...AM.slots,
-        Home: function(ee) {
-          return (0, Ke.jsx)(pM, {
-            ...ee,
-            options: nM
+        ...Xr.slots,
+        Home: function(kk) {
+          return (0, Kk.jsx)(tr, {
+            ...kk,
+            options: xr
           })
         }
       },
       pageNav: function() {
-        return (0, Ke.jsx)(JM, {
-          options: nM
+        return (0, Kk.jsx)(Zr, {
+          options: xr
         })
       }
     };
     document.documentElement.classList.add("HomeDesign-H17");
-    const wM = {
+    const Nr = {
       revealSelected: !0,
       navOnPages: !1,
       ccuBadge: !1
     };
-    const EM = {
-      ...UM,
+    const vr = {
+      ...Jr,
       slots: {
-        ...UM.slots,
-        Home: function(ee) {
-          return (0, Ke.jsx)(pM, {
-            ...ee,
-            options: wM
+        ...Jr.slots,
+        Home: function(kk) {
+          return (0, Kk.jsx)(tr, {
+            ...kk,
+            options: Nr
           })
         }
       },
       pageNav: function() {
-        return (0, Ke.jsx)(JM, {
-          options: wM
+        return (0, Kk.jsx)(Zr, {
+          options: Nr
         })
       }
     };
     document.documentElement.classList.add("HomeDesign-H18", "HomeDesign-H17");
-    const TM = {
+    const fr = {
       revealSelected: !0,
       navOnPages: !1,
       ccuBadge: !0
     };
-    const oM = {
-        ...EM,
+    const ir = {
+        ...vr,
         slots: {
-          ...EM.slots,
-          Home: function(ee) {
-            return (0, Ke.jsx)(pM, {
-              ...ee,
-              options: TM
+          ...vr.slots,
+          Home: function(kk) {
+            return (0, Kk.jsx)(tr, {
+              ...kk,
+              options: fr
             })
           }
         },
         pageNav: function() {
-          return (0, Ke.jsx)(JM, {
-            options: TM
+          return (0, Kk.jsx)(Zr, {
+            options: fr
           })
         },
         closeToHome: function() {
-          Ce(), se.h.close(), "/" !== window.location.pathname && (0, YP.navigatePreserveSearch)("/")
+          mk(), yk.g.close(), "/" !== window.location.pathname && (0, TR.navigatePreserveSearch)("/")
         }
       },
-      gM = ["home", "friends", "shop", "player", "achievements", "party", "search", "gifting", "create", "settings", "alerts"],
-      GM = ["home", "friends", "shop", "player", "gifting", "achievements", "party", "search", "create", "settings", "alerts"];
+      Vr = ["home", "friends", "shop", "player", "achievements", "party", "search", "gifting", "create", "settings", "alerts"],
+      sr = ["home", "friends", "shop", "player", "gifting", "achievements", "party", "search", "create", "settings", "alerts"];
 
-    function rM(ee) {
+    function ur(kk) {
       const {
-        tablet: Pe
-      } = AP(), Ne = eP();
-      return (Pe ? GM : gM).flatMap((Pe => ee.filter((ee => ee.id === Pe)).map((ee => "alerts" === ee.id ? {
-        ...ee,
-        current: Ne,
+        tablet: Rk
+      } = XR(), jk = RR();
+      return (Rk ? sr : Vr).flatMap((Rk => kk.filter((kk => kk.id === Rk)).map((kk => "alerts" === kk.id ? {
+        ...kk,
+        current: jk,
         run: () => {
-          Ce(), se.h.close(), ae(!0)
+          mk(), yk.g.close(), Mk(!0)
         }
       } : {
-        ...ee,
-        current: !0 === ee.current && !Ne,
+        ...kk,
+        current: !0 === kk.current && !jk,
         run: () => {
-          var Pe;
-          be(), null === (Pe = ee.run) || void 0 === Pe || Pe.call(ee)
+          var Rk;
+          kR(), null === (Rk = kk.run) || void 0 === Rk || Rk.call(kk)
         }
       }))))
     }
 
-    function BM() {
+    function Pr() {
       const {
-        menuCoversPage: ee
-      } = (0, le.m)(["menuCoversPage"]);
-      return (0, Ye.useLayoutEffect)((() => {
-        const Pe = document.documentElement.classList;
-        return Pe.toggle("H20MenuOnHome", ee), () => {
-          Pe.remove("H20MenuOnHome")
+        menuCoversPage: kk
+      } = (0, ck.p)(["menuCoversPage"]);
+      return (0, wk.useLayoutEffect)((() => {
+        const Rk = document.documentElement.classList;
+        return Rk.toggle("H20MenuOnHome", kk), () => {
+          Rk.remove("H20MenuOnHome")
         }
-      }), [ee]), null
+      }), [kk]), null
     }
-    var CM = Ne(4405);
+    var mr = jk(4441);
     document.documentElement.classList.add("HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17");
-    const fM = {
+    const hr = {
       revealSelected: !0,
       navOnPages: !1,
       ccuBadge: !0,
-      adjustActions: rM,
+      adjustActions: ur,
       FooterLinks: function() {
         const {
-          t: ee
-        } = (0, ZP.D)(), Pe = (0, SP.h)();
-        return (0, Ke.jsxs)(Ke.Fragment, {
-          children: [CM.i && (0, Ke.jsx)("button", {
+          t: kk
+        } = (0, nR.D)(), Rk = (0, qR.e)();
+        return (0, Kk.jsxs)(Kk.Fragment, {
+          children: [mr.m && (0, Kk.jsx)("button", {
             type: "button",
             className: "H20FooterLink",
             onClick: () => {
-              (0, CM.f)(ee, Pe, "home_mobile_popup")
+              (0, mr.i)(kk, Rk, "home_mobile_popup")
             },
             children: "Get the app"
-          }), (0, Ke.jsx)("button", {
+          }), (0, Kk.jsx)("button", {
             type: "button",
             className: "H20FooterLink",
             onClick: () => {
-              (0, CM.h)(ee)
+              (0, mr.k)(kk)
             },
             children: "Follow us"
           })]
@@ -2910,145 +2910,145 @@ export const modules = {
       homePaths: ["/custom-games"]
     };
 
-    function IM(ee) {
+    function gr(kk) {
       let {
-        options: Pe,
-        ...Ne
-      } = ee;
-      return (0, Ke.jsxs)(Ke.Fragment, {
-        children: [(0, Ke.jsx)(pM, {
-          ...Ne,
-          options: Pe
-        }), (0, Ke.jsx)(PP, {}), (0, Ke.jsx)(BM, {})]
+        options: Rk,
+        ...jk
+      } = kk;
+      return (0, Kk.jsxs)(Kk.Fragment, {
+        children: [(0, Kk.jsx)(tr, {
+          ...jk,
+          options: Rk
+        }), (0, Kk.jsx)(jR, {}), (0, Kk.jsx)(Pr, {})]
       })
     }
 
-    function iM(ee) {
+    function er(kk) {
       let {
-        options: Pe
-      } = ee;
-      return (0, Ke.jsxs)(Ke.Fragment, {
-        children: [(0, Ke.jsx)(JM, {
-          options: Pe
-        }), (0, Ke.jsx)(PP, {}), (0, Ke.jsx)(BM, {})]
+        options: Rk
+      } = kk;
+      return (0, Kk.jsxs)(Kk.Fragment, {
+        children: [(0, Kk.jsx)(Zr, {
+          options: Rk
+        }), (0, Kk.jsx)(jR, {}), (0, Kk.jsx)(Pr, {})]
       })
     }
-    const OM = {
-      ...oM,
+    const Wr = {
+      ...ir,
       slots: {
-        ...oM.slots,
-        Home: function(ee) {
-          return (0, Ke.jsx)(IM, {
-            ...ee,
-            options: fM
+        ...ir.slots,
+        Home: function(kk) {
+          return (0, Kk.jsx)(gr, {
+            ...kk,
+            options: hr
           })
         },
         LeftGamePrompt: void 0
       },
       pageNav: function() {
-        return (0, Ke.jsx)(iM, {
-          options: fM
+        return (0, Kk.jsx)(er, {
+          options: hr
         })
       },
       closeToHome: () => {
-        var ee;
-        be(), null === (ee = oM.closeToHome) || void 0 === ee || ee.call(oM)
+        var kk;
+        kR(), null === (kk = ir.closeToHome) || void 0 === kk || kk.call(ir)
       },
       menusHoldHomeExtras: !0
     };
 
-    function cM(ee) {
+    function Or(kk) {
       const {
-        t: Pe
-      } = (0, ZP.D)(), Ne = {
+        t: Rk
+      } = (0, nR.D)(), jk = {
         id: "socials",
         label: "Follow us",
         icon: "arrow-up-right-from-square",
         railRank: null,
         run: () => {
-          Ce(), be(), se.h.close(), (0, CM.h)(Pe)
+          mk(), kR(), yk.g.close(), (0, mr.k)(Rk)
         }
       };
-      return [...rM(ee), Ne]
+      return [...ur(kk), jk]
     }
     document.documentElement.classList.add("HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17");
-    const aM = {
+    const Mr = {
       revealSelected: !0,
       navOnPages: !1,
       ccuBadge: !0,
-      adjustActions: cM,
+      adjustActions: Or,
       FooterLinks: function() {
         const {
-          t: ee
-        } = (0, ZP.D)(), Pe = (0, SP.h)();
-        return CM.i ? (0, Ke.jsx)("button", {
+          t: kk
+        } = (0, nR.D)(), Rk = (0, qR.e)();
+        return mr.m ? (0, Kk.jsx)("button", {
           type: "button",
           className: "H20FooterLink",
           onClick: () => {
-            (0, CM.f)(ee, Pe, "home_mobile_popup")
+            (0, mr.i)(kk, Rk, "home_mobile_popup")
           },
           children: "Get the app"
         }) : null
       },
       homePaths: ["/custom-games"]
     };
-    const bM = {
-      ...OM,
+    const kY = {
+      ...Wr,
       slots: {
-        ...OM.slots,
-        Home: function(ee) {
-          return (0, Ke.jsx)(IM, {
-            ...ee,
-            options: aM
+        ...Wr.slots,
+        Home: function(kk) {
+          return (0, Kk.jsx)(gr, {
+            ...kk,
+            options: Mr
           })
         }
       },
       pageNav: function() {
-        return (0, Ke.jsx)(iM, {
-          options: aM
+        return (0, Kk.jsx)(er, {
+          options: Mr
         })
       }
     };
     document.documentElement.classList.add("HomeDesign-H21", "HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17");
-    const eq = {
-        ...bM
+    const RY = {
+        ...kY
       },
-      Pq = "h23BackDepth";
+      jY = "h23BackDepth";
 
-    function Nq(ee) {
-      const Pe = "object" === typeof ee && null !== ee ? Reflect.get(ee, Pq) : void 0;
-      return "number" === typeof Pe ? Pe : 0
+    function rY(kk) {
+      const Rk = "object" === typeof kk && null !== kk ? Reflect.get(kk, jY) : void 0;
+      return "number" === typeof Rk ? Rk : 0
     }
-    const Mq = new class {
+    const YY = new class {
       constructor() {
         this.layers = [], this.dropQueued = !1, this.skipStale = !1, this.handOver = !1, this.backToHome = !1, this.closedThisTask = 0, this.held = !1, this.entryless = 0, this.onPopState = () => {
           if (this.held) return;
-          const ee = Nq(window.history.state),
-            Pe = this.layers.length > ee;
-          let Ne = !1;
-          for (; this.layers.length > ee;) {
-            var Me;
-            !1 === (null === (Me = this.layers.pop()) || void 0 === Me ? void 0 : Me.close()) && (Ne = !0)
+          const kk = rY(window.history.state),
+            Rk = this.layers.length > kk;
+          let jk = !1;
+          for (; this.layers.length > kk;) {
+            var rk;
+            !1 === (null === (rk = this.layers.pop()) || void 0 === rk ? void 0 : rk.close()) && (jk = !0)
           }
-          Ne || (this.backToHome && Pe && ee > 0 && ee === this.layers.length ? setTimeout((() => {
-            const ee = window.history.state,
-              Pe = "object" === typeof ee && null !== ee ? Reflect.get(ee, "idx") : void 0;
-            window.history.go(-(Nq(ee) + ("number" === typeof Pe ? Pe : 0)))
-          }), 0) : this.skipStale && ee > this.layers.length && window.history.go(this.layers.length - ee))
+          jk || (this.backToHome && Rk && kk > 0 && kk === this.layers.length ? setTimeout((() => {
+            const kk = window.history.state,
+              Rk = "object" === typeof kk && null !== kk ? Reflect.get(kk, "idx") : void 0;
+            window.history.go(-(rY(kk) + ("number" === typeof Rk ? Rk : 0)))
+          }), 0) : this.skipStale && kk > this.layers.length && window.history.go(this.layers.length - kk))
         }, window.addEventListener("popstate", this.onPopState)
       }
-      open(ee) {
-        const Pe = {
-          close: ee
+      open(kk) {
+        const Rk = {
+          close: kk
         };
-        if (this.held) return this.layers.push(Pe), this.entryless++, Pe;
-        const Ne = this.handOver && this.closedThisTask > 0 && Nq(window.history.state) === this.layers.length + this.closedThisTask;
-        this.layers.push(Pe);
-        const Me = {
+        if (this.held) return this.layers.push(Rk), this.entryless++, Rk;
+        const jk = this.handOver && this.closedThisTask > 0 && rY(window.history.state) === this.layers.length + this.closedThisTask;
+        this.layers.push(Rk);
+        const rk = {
           ...window.history.state,
-          [Pq]: this.layers.length
+          [jY]: this.layers.length
         };
-        return Ne ? (this.closedThisTask--, window.history.replaceState(Me, "")) : window.history.pushState(Me, ""), Pe
+        return jk ? (this.closedThisTask--, window.history.replaceState(rk, "")) : window.history.pushState(rk, ""), Rk
       }
       skipStaleEntries() {
         this.skipStale = !0
@@ -3056,17 +3056,17 @@ export const modules = {
       handOverClosedEntries() {
         this.handOver = !0
       }
-      backClosesToHome(ee) {
-        this.backToHome = ee
+      backClosesToHome(kk) {
+        this.backToHome = kk
       }
-      closed(ee) {
-        const Pe = this.layers.indexOf(ee);
-        if (-1 === Pe) return;
-        const Ne = Pe >= this.layers.length - this.entryless;
-        this.layers.splice(Pe, 1), Ne ? this.entryless-- : (this.closedThisTask++, this.dropQueued || (this.dropQueued = !0, queueMicrotask((() => {
+      closed(kk) {
+        const Rk = this.layers.indexOf(kk);
+        if (-1 === Rk) return;
+        const jk = Rk >= this.layers.length - this.entryless;
+        this.layers.splice(Rk, 1), jk ? this.entryless-- : (this.closedThisTask++, this.dropQueued || (this.dropQueued = !0, queueMicrotask((() => {
           this.dropQueued = !1, this.closedThisTask = 0;
-          const ee = Nq(window.history.state) - (this.layers.length - this.entryless);
-          ee > 0 && window.history.go(-ee)
+          const kk = rY(window.history.state) - (this.layers.length - this.entryless);
+          kk > 0 && window.history.go(-kk)
         }))))
       }
       hold() {
@@ -3075,12 +3075,12 @@ export const modules = {
       release() {
         if (!this.held) return;
         this.held = !1, this.entryless = 0;
-        const ee = Nq(window.history.state);
-        if (ee > this.layers.length) window.history.go(this.layers.length - ee);
+        const kk = rY(window.history.state);
+        if (kk > this.layers.length) window.history.go(this.layers.length - kk);
         else
-          for (let Pe = ee + 1; Pe <= this.layers.length; Pe++) window.history.pushState({
+          for (let Rk = kk + 1; Rk <= this.layers.length; Rk++) window.history.pushState({
             ...window.history.state,
-            [Pq]: Pe
+            [jY]: Rk
           }, "")
       }
       isHeld() {
@@ -3088,146 +3088,146 @@ export const modules = {
       }
     };
 
-    function qq() {
-      Mq.release()
+    function QY() {
+      YY.release()
     }
 
-    function yq(ee) {
-      Mq.backClosesToHome(ee)
+    function wY(kk) {
+      YY.backClosesToHome(kk)
     }
 
-    function Yq(ee, Pe) {
-      const Ne = (0, Ye.useRef)(Pe);
-      Ne.current = Pe;
-      const [Me, qe] = (0, Ye.useState)(0);
-      (0, Ye.useEffect)((() => {
-        if (!ee) return;
-        const Pe = Mq.open((() => {
-          const ee = !1 !== Ne.current();
-          return qe((ee => ee + 1)), ee
+    function TY(kk, Rk) {
+      const jk = (0, wk.useRef)(Rk);
+      jk.current = Rk;
+      const [rk, Yk] = (0, wk.useState)(0);
+      (0, wk.useEffect)((() => {
+        if (!kk) return;
+        const Rk = YY.open((() => {
+          const kk = !1 !== jk.current();
+          return Yk((kk => kk + 1)), kk
         }));
         return () => {
-          Mq.closed(Pe)
+          YY.closed(Rk)
         }
-      }), [ee, Me])
+      }), [kk, rk])
     }
 
-    function tq() {
-      se.h.back()
+    function cY() {
+      yk.g.back()
     }
 
-    function lq() {
-      le.d.set({
+    function yY() {
+      ck.c.set({
         searchOpen: !1
       })
     }
 
-    function sq() {
+    function UY() {
       const {
-        menuStack: ee,
-        searchOpen: Pe,
-        gameState: Ne
-      } = (0, le.m)(["menuStack", "searchOpen", "gameState"]), Me = "inGame" !== Ne;
-      return Yq(Me && ee.length > 0, tq), Yq(fe(), Ce), Yq(eP(), be), Yq(Me && Pe, lq), Yq(function() {
-        const [ee, Pe] = (0, Ye.useState)(uP.NotificationProvider.hasPopup());
-        return (0, Ye.useEffect)((() => {
-          const ee = () => {
-            Pe(uP.NotificationProvider.hasPopup())
+        menuStack: kk,
+        searchOpen: Rk,
+        gameState: jk
+      } = (0, ck.p)(["menuStack", "searchOpen", "gameState"]), rk = "inGame" !== jk;
+      return TY(rk && kk.length > 0, cY), TY(hk(), mk), TY(RR(), kR), TY(rk && Rk, yY), TY(function() {
+        const [kk, Rk] = (0, wk.useState)(bR.NotificationProvider.hasPopup());
+        return (0, wk.useEffect)((() => {
+          const kk = () => {
+            Rk(bR.NotificationProvider.hasPopup())
           };
-          return ee(), uP.NotificationProvider.subscribePopupChanges(ee)
-        }), []), ee
-      }(), DN.j), null
+          return kk(), bR.NotificationProvider.subscribePopupChanges(kk)
+        }), []), kk
+      }(), Hj.m), null
     }
     document.documentElement.classList.add("HomeDesign-H22", "HomeDesign-H21", "HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17");
-    const Qq = {
-      ...eq,
+    const AY = {
+      ...RY,
       slots: {
-        ...eq.slots,
-        Home: function(ee) {
-          return (0, Ke.jsxs)(Ke.Fragment, {
-            children: [(0, Ke.jsx)(IM, {
-              ...ee,
-              options: aM
-            }), (0, Ke.jsx)(sq, {})]
+        ...RY.slots,
+        Home: function(kk) {
+          return (0, Kk.jsxs)(Kk.Fragment, {
+            children: [(0, Kk.jsx)(gr, {
+              ...kk,
+              options: Mr
+            }), (0, Kk.jsx)(UY, {})]
           })
         }
       },
       pageNav: function() {
-        return (0, Ke.jsxs)(Ke.Fragment, {
-          children: [(0, Ke.jsx)(iM, {
-            options: aM
-          }), (0, Ke.jsx)(sq, {})]
+        return (0, Kk.jsxs)(Kk.Fragment, {
+          children: [(0, Kk.jsx)(er, {
+            options: Mr
+          }), (0, Kk.jsx)(UY, {})]
         })
       }
     };
-    document.documentElement.classList.add("HomeDesign-H23", "HomeDesign-H22", "HomeDesign-H21", "HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17"), Mq.skipStaleEntries();
-    const xq = {
-      ...Qq,
+    document.documentElement.classList.add("HomeDesign-H23", "HomeDesign-H22", "HomeDesign-H21", "HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17"), YY.skipStaleEntries();
+    const CY = {
+      ...AY,
       noSidebar: !0,
-      changePicks: bN,
+      changePicks: kr,
       searchCloseButton: !0,
       closeToHome: () => {
-        var ee;
-        le.d.set({
+        var kk;
+        ck.c.set({
           searchOpen: !1
-        }), null === (ee = Qq.closeToHome) || void 0 === ee || ee.call(Qq)
+        }), null === (kk = AY.closeToHome) || void 0 === kk || kk.call(AY)
       }
     };
-    document.documentElement.classList.add("HomeDesign-H24", "HomeDesign-H23", "HomeDesign-H22", "HomeDesign-H21", "HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17"), Mq.handOverClosedEntries(), (0, qP.d)((() => {
-      (0, NP.c)() && Promise.all([Ne.e(105), Ne.e(158), Ne.e(161), Ne.e(296), Ne.e(152), Ne.e(227), Ne.e(113), Ne.e(294), Ne.e(111), Ne.e(205), Ne.e(307), Ne.e(186), Ne.e(292), Ne.e(266)]).then((() => Ne(38644))).then((ee => ee.preloadAchievementsBody())).then((() => (0, yP.g)(MP.ob))).catch((ee => {
-        console.error("H25: failed to preload the achievements page", ee)
+    document.documentElement.classList.add("HomeDesign-H24", "HomeDesign-H23", "HomeDesign-H22", "HomeDesign-H21", "HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17"), YY.handOverClosedEntries(), (0, QR.d)((() => {
+      (0, rR.b)() && Promise.all([jk.e(105), jk.e(158), jk.e(161), jk.e(296), jk.e(152), jk.e(227), jk.e(113), jk.e(294), jk.e(111), jk.e(205), jk.e(307), jk.e(186), jk.e(292), jk.e(266)]).then((() => jk(38865))).then((kk => kk.preloadAchievementsBody())).then((() => (0, wR.d)(YR.V))).catch((kk => {
+        console.error("H25: failed to preload the achievements page", kk)
       }))
     }));
-    const Rq = {
-      ...xq,
+    const EY = {
+      ...CY,
       badgePickScrollsOnlyUnderSheet: !0
     };
-    document.documentElement.classList.add("HomeDesign-H25", "HomeDesign-H24", "HomeDesign-H23", "HomeDesign-H22", "HomeDesign-H21", "HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17"), yq(!0);
-    const Lq = {
-      ...Rq,
+    document.documentElement.classList.add("HomeDesign-H25", "HomeDesign-H24", "HomeDesign-H23", "HomeDesign-H22", "HomeDesign-H21", "HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17"), wY(!0);
+    const GY = {
+      ...EY,
       pickerCloseButton: !0
     };
     document.documentElement.classList.add("HomeDesign-H26");
-    const mq = {
-      ...Lq
+    const LY = {
+      ...GY
     };
     document.documentElement.classList.add("HomeDesign-H27");
-    const hq = "/" === window.location.pathname;
+    const DY = "/" === window.location.pathname;
 
-    function uq(ee) {
-      const Pe = window.history.state,
-        Ne = "object" === typeof Pe && null !== Pe ? Reflect.get(Pe, ee) : void 0;
-      return "number" === typeof Ne ? Ne : 0
+    function bY(kk) {
+      const Rk = window.history.state,
+        jk = "object" === typeof Rk && null !== Rk ? Reflect.get(Rk, kk) : void 0;
+      return "number" === typeof jk ? jk : 0
     }
 
-    function Hq() {
-      return uq("idx")
+    function BY() {
+      return bY("idx")
     }
 
-    function Xq() {
-      return uq("h23BackDepth")
+    function IY() {
+      return bY("h23BackDepth")
     }
-    const dq = {
-      ...mq,
+    const dY = {
+      ...LY,
       closeToHome: function() {
-        const ee = "/" === window.location.pathname,
-          Pe = Xq();
-        le.d.set({
+        const kk = "/" === window.location.pathname,
+          Rk = IY();
+        ck.c.set({
           searchOpen: !1
-        }), be(), Ce(), se.h.close(), ee || setTimeout((() => {
-          if (hq) return void("/" !== window.location.pathname && Hq() > 0 && window.history.go(-Hq()));
-          const ee = "/" === window.location.pathname ? Pe : Xq();
-          if (ee > 0) {
-            const Pe = window.history.state;
+        }), kR(), mk(), yk.g.close(), kk || setTimeout((() => {
+          if (DY) return void("/" !== window.location.pathname && BY() > 0 && window.history.go(-BY()));
+          const kk = "/" === window.location.pathname ? Rk : IY();
+          if (kk > 0) {
+            const Rk = window.history.state;
             window.addEventListener("popstate", (() => {
-              ! function(ee) {
-                window.history.replaceState(ee, "", `/${window.location.search}`)
-              }(Pe)
+              ! function(kk) {
+                window.history.replaceState(kk, "", `/${window.location.search}`)
+              }(Rk)
             }), {
               once: !0,
               capture: !0
-            }), window.history.go(-ee)
-          } else "/" !== window.location.pathname && le.d.get("router").navigate({
+            }), window.history.go(-kk)
+          } else "/" !== window.location.pathname && ck.c.get("router").navigate({
             pathname: "/",
             search: window.location.search
           }, {
@@ -3237,98 +3237,98 @@ export const modules = {
       }
     };
     document.documentElement.classList.add("HomeDesign-H28");
-    const Vq = {
-      ...dq
+    const lY = {
+      ...dY
     };
-    var Fq = Ne(2072),
-      Sq = Ne(38462);
-    const Zq = ["home", "settings"],
-      jq = ["search", "socials"];
+    var SY = jk(2075),
+      qY = jk(38659);
+    const nY = ["home", "settings"],
+      KY = ["search", "socials"];
 
-    function Kq(ee) {
-      Mq.hold(), (0, Sq.h)(), queueMicrotask(ee), (0, Sq.d)(qq)
+    function aY(kk) {
+      YY.hold(), (0, qY.d)(), queueMicrotask(kk), (0, qY.b)(QY)
     }
 
-    function zq() {
+    function pY() {
       const {
-        searchOpen: ee
-      } = (0, le.m)(["searchOpen"]);
-      (0, Ye.useLayoutEffect)((() => {
-        const Pe = document.documentElement.classList;
-        return Pe.toggle("H31SearchOpen", ee), () => {
-          Pe.remove("H31SearchOpen")
+        searchOpen: kk
+      } = (0, ck.p)(["searchOpen"]);
+      (0, wk.useLayoutEffect)((() => {
+        const Rk = document.documentElement.classList;
+        return Rk.toggle("H31SearchOpen", kk), () => {
+          Rk.remove("H31SearchOpen")
         }
-      }), [ee])
+      }), [kk])
     }
 
-    function Wq(ee) {
+    function zY(kk) {
       let {
-        options: Pe
-      } = ee;
+        options: Rk
+      } = kk;
       const {
-        t: Ne
-      } = (0, ZP.D)(), {
-        pathname: Me
-      } = (0, te.s)(), {
-        menuCoversPage: qe,
-        searchOpen: ye
-      } = (0, le.m)(["menuCoversPage", "searchOpen"]), se = !qe && !ye && ZM(Me, Pe);
-      return zq(), (0, Ye.useLayoutEffect)((() => (document.documentElement.classList.toggle("H31SearchBoxShown", se), () => {
+        t: jk
+      } = (0, nR.D)(), {
+        pathname: rk
+      } = (0, Tk.v)(), {
+        menuCoversPage: Yk,
+        searchOpen: Qk
+      } = (0, ck.p)(["menuCoversPage", "searchOpen"]), yk = !Yk && !Qk && nr(rk, Rk);
+      return pY(), (0, wk.useLayoutEffect)((() => (document.documentElement.classList.toggle("H31SearchBoxShown", yk), () => {
         document.documentElement.classList.remove("H31SearchBoxShown")
-      })), [se]), se ? (0, Ke.jsxs)("button", {
+      })), [yk]), yk ? (0, Kk.jsxs)("button", {
         type: "button",
         className: "H31SearchBox",
         onClick: () => {
-          le.d.set({
+          ck.c.set({
             searchOpen: !0
           })
         },
-        children: [(0, Ke.jsx)(TP.b, {
+        children: [(0, Kk.jsx)(fR.e, {
           name: "magnifying-glass"
-        }), (0, Ke.jsx)("span", {
+        }), (0, Kk.jsx)("span", {
           className: "H31SearchBoxLabel",
-          children: Ne("general:search")
+          children: jk("general:search")
         })]
       }) : null
     }
     document.documentElement.classList.add("HomeDesign-H29", "HomeDesign-H28");
-    const kq = {
-      ...aM,
+    const FY = {
+      ...Mr,
       navOnPages: !0,
-      adjustActions: function(ee) {
-        const Pe = cM(ee).map((ee => {
+      adjustActions: function(kk) {
+        const Rk = Or(kk).map((kk => {
             const {
-              run: Pe
-            } = ee;
-            return "shop" === ee.id || void 0 === Pe || void 0 !== ee.to ? ee : {
-              ...ee,
+              run: Rk
+            } = kk;
+            return "shop" === kk.id || void 0 === Rk || void 0 !== kk.to ? kk : {
+              ...kk,
               run: () => {
-                (0, Qe.j)(se.h.stack(), Me.k.COSMETIC_SHOP) && (0, Fq.g)(window.location.pathname) ? Kq(Pe): Pe()
+                (0, Uk.h)(yk.g.stack(), rk.r.COSMETIC_SHOP) && (0, SY.m)(window.location.pathname) ? aY(Rk): Rk()
               }
             }
           })),
-          Ne = ee => ee.flatMap((ee => Pe.filter((Pe => Pe.id === ee)))),
-          qe = Ne(Zq),
-          ye = Ne(jq);
-        return [...qe, ...Pe.filter((ee => !qe.includes(ee) && !ye.includes(ee))), ...ye]
+          jk = kk => kk.flatMap((kk => Rk.filter((Rk => Rk.id === kk)))),
+          Yk = jk(nY),
+          Qk = jk(KY);
+        return [...Yk, ...Rk.filter((kk => !Yk.includes(kk) && !Qk.includes(kk))), ...Qk]
       },
       navHidden: function() {
-        const ee = (0, se.s)(),
-          Pe = (0, he.l)(ue.e);
-        return ee === Me.k.CUSTOMISATION || ee === Me.k.SETTINGS && !Pe
+        const kk = (0, yk.o)(),
+          Rk = (0, Lk.o)(Dk.g);
+        return kk === rk.r.CUSTOMISATION || kk === rk.r.SETTINGS && !Rk
       }
     };
-    const Dq = {
-      ...Vq,
+    const HY = {
+      ...lY,
       slots: {
-        ...Vq.slots,
-        Home: function(ee) {
-          return (0, Ke.jsxs)(Ke.Fragment, {
-            children: [(0, Ke.jsx)(IM, {
-              ...ee,
-              options: kq
-            }), (0, Ke.jsx)(sq, {}), (0, Ke.jsx)(Wq, {
-              options: kq
+        ...lY.slots,
+        Home: function(kk) {
+          return (0, Kk.jsxs)(Kk.Fragment, {
+            children: [(0, Kk.jsx)(gr, {
+              ...kk,
+              options: FY
+            }), (0, Kk.jsx)(UY, {}), (0, Kk.jsx)(zY, {
+              options: FY
             })]
           })
         }
@@ -3337,87 +3337,87 @@ export const modules = {
         anchor: "on"
       },
       pageNav: function() {
-        return (0, Ke.jsxs)(Ke.Fragment, {
-          children: [(0, Ke.jsx)(iM, {
-            options: kq
-          }), (0, Ke.jsx)(sq, {})]
+        return (0, Kk.jsxs)(Kk.Fragment, {
+          children: [(0, Kk.jsx)(er, {
+            options: FY
+          }), (0, Kk.jsx)(UY, {})]
         })
       },
       navigationKeepsSearch: function() {
-        return Mq.isHeld()
+        return YY.isHeld()
       }
     };
     document.documentElement.classList.add("HomeDesign-H31", "HomeDesign-H29", "HomeDesign-H28");
-    const Jq = {
-        ...Dq,
+    const ZY = {
+        ...HY,
         slots: {
-          ...Dq.slots,
-          Home: function(ee) {
-            return zq(), (0, Ke.jsxs)(Ke.Fragment, {
-              children: [(0, Ke.jsx)(IM, {
-                ...ee,
-                options: kq
-              }), (0, Ke.jsx)(sq, {})]
+          ...HY.slots,
+          Home: function(kk) {
+            return pY(), (0, Kk.jsxs)(Kk.Fragment, {
+              children: [(0, Kk.jsx)(gr, {
+                ...kk,
+                options: FY
+              }), (0, Kk.jsx)(UY, {})]
             })
           }
         }
       },
-      vq = {
-        ...kq,
+      oY = {
+        ...FY,
         navHidden: void 0
       };
-    var pq = Ne(4615);
+    var tY = jk(4648);
 
-    function Aq() {
-      const ee = function() {
-        const ee = (0, se.s)() === Me.k.COSMETIC_SHOP,
-          [Pe, Ne] = (0, Ye.useState)(null);
-        return (0, Ye.useEffect)((() => {
-          var Pe;
-          if (!ee) return void Ne(null);
-          const Me = () => {
-            Ne(document.querySelector(".EverythingMenuContainer .CosmeticShopGiftToggle"))
+    function XY() {
+      const kk = function() {
+        const kk = (0, yk.o)() === rk.r.COSMETIC_SHOP,
+          [Rk, jk] = (0, wk.useState)(null);
+        return (0, wk.useEffect)((() => {
+          var Rk;
+          if (!kk) return void jk(null);
+          const rk = () => {
+            jk(document.querySelector(".EverythingMenuContainer .CosmeticShopGiftToggle"))
           };
-          Me();
-          const qe = new MutationObserver(Me);
-          return qe.observe(null !== (Pe = document.querySelector(".EverythingMenuContainer")) && void 0 !== Pe ? Pe : document.body, {
+          rk();
+          const Yk = new MutationObserver(rk);
+          return Yk.observe(null !== (Rk = document.querySelector(".EverythingMenuContainer")) && void 0 !== Rk ? Rk : document.body, {
             childList: !0,
             subtree: !0
           }), () => {
-            qe.disconnect()
+            Yk.disconnect()
           }
-        }), [ee]), Pe
+        }), [kk]), Rk
       }();
-      return (0, Ye.useLayoutEffect)((() => {
-        if (null === ee) return;
-        const Pe = document.documentElement.classList;
-        return Pe.add("H35GiftRowBalanceShown"), () => {
-          Pe.remove("H35GiftRowBalanceShown")
+      return (0, wk.useLayoutEffect)((() => {
+        if (null === kk) return;
+        const Rk = document.documentElement.classList;
+        return Rk.add("H35GiftRowBalanceShown"), () => {
+          Rk.remove("H35GiftRowBalanceShown")
         }
-      }), [ee]), null === ee ? null : (0, De.createPortal)((0, Ke.jsx)(pq.c, {
+      }), [kk]), null === kk ? null : (0, Fk.createPortal)((0, Kk.jsx)(tY.d, {
         source: "menuWallet",
         className: "MenuBarWallet H35GiftRowWallet"
-      }), ee)
+      }), kk)
     }
     document.documentElement.classList.add("HomeDesign-H33", "HomeDesign-H31", "HomeDesign-H29", "HomeDesign-H28");
-    const nq = {
-      ...Jq,
+    const xY = {
+      ...ZY,
       slots: {
-        ...Jq.slots,
-        Home: function(ee) {
-          return zq(), (0, Ke.jsxs)(Ke.Fragment, {
-            children: [(0, Ke.jsx)(IM, {
-              ...ee,
-              options: vq
-            }), (0, Ke.jsx)(sq, {}), (0, Ke.jsx)(Aq, {})]
+        ...ZY.slots,
+        Home: function(kk) {
+          return pY(), (0, Kk.jsxs)(Kk.Fragment, {
+            children: [(0, Kk.jsx)(gr, {
+              ...kk,
+              options: oY
+            }), (0, Kk.jsx)(UY, {}), (0, Kk.jsx)(XY, {})]
           })
         }
       },
       pageNav: function() {
-        return zq(), (0, Ke.jsxs)(Ke.Fragment, {
-          children: [(0, Ke.jsx)(iM, {
-            options: vq
-          }), (0, Ke.jsx)(sq, {}), (0, Ke.jsx)(ke, {})]
+        return pY(), (0, Kk.jsxs)(Kk.Fragment, {
+          children: [(0, Kk.jsx)(er, {
+            options: oY
+          }), (0, Kk.jsx)(UY, {}), (0, Kk.jsx)(zk, {})]
         })
       },
       ads: {
@@ -3428,59 +3428,59 @@ export const modules = {
       tabbedMenusInBar: !0
     };
 
-    function Uq(ee) {
+    function JY(kk) {
       let {
-        options: Pe
-      } = ee;
-      const Ne = (0, aP.usePurchasesAllowed)(),
+        options: Rk
+      } = kk;
+      const jk = (0, MR.usePurchasesAllowed)(),
         {
-          pathname: Me
-        } = (0, te.s)(),
+          pathname: rk
+        } = (0, Tk.v)(),
         {
-          menuCoversPage: qe,
-          searchOpen: ye
-        } = (0, le.m)(["menuCoversPage", "searchOpen"]),
-        se = function(ee) {
-          const [Pe, Ne] = (0, Ye.useState)(null);
-          return (0, Ye.useLayoutEffect)((() => {
-            if (!ee) return void Ne(null);
-            let Pe = 0,
-              Me = 0;
-            const qe = () => {
-              const ee = document.querySelector(".HomePage .CenteredDivMiddle > .SeasonPassStripBar");
-              null !== ee || ++Pe >= 60 ? Ne(ee) : Me = requestAnimationFrame(qe)
+          menuCoversPage: Yk,
+          searchOpen: Qk
+        } = (0, ck.p)(["menuCoversPage", "searchOpen"]),
+        yk = function(kk) {
+          const [Rk, jk] = (0, wk.useState)(null);
+          return (0, wk.useLayoutEffect)((() => {
+            if (!kk) return void jk(null);
+            let Rk = 0,
+              rk = 0;
+            const Yk = () => {
+              const kk = document.querySelector(".HomePage .CenteredDivMiddle > .SeasonPassStripBar");
+              null !== kk || ++Rk >= 60 ? jk(kk) : rk = requestAnimationFrame(Yk)
             };
-            return qe(), () => {
-              cancelAnimationFrame(Me)
+            return Yk(), () => {
+              cancelAnimationFrame(rk)
             }
-          }), [ee]), Pe
-        }(Ne && !qe && !ye && ZM(Me, Pe));
-      return null === se ? null : (0, De.createPortal)((0, Ke.jsx)(pq.c, {
+          }), [kk]), Rk
+        }(jk && !Yk && !Qk && nr(rk, Rk));
+      return null === yk ? null : (0, Fk.createPortal)((0, Kk.jsx)(tY.d, {
         source: "menuWallet",
         className: "H37StripBalance",
         boxed: !0
-      }), se)
+      }), yk)
     }
-    const wq = {
+    const NY = {
       full: 2 / 3,
       square: 1
     };
-    var Eq = Ne(38466),
-      Tq = Ne(3152),
-      oq = Ne(38471),
-      gq = Ne(7223);
+    var vY = jk(38665),
+      fY = jk(3134),
+      iY = jk(38674),
+      VY = jk(7192);
 
-    function Gq() {
-      Promise.resolve().then((() => Ne(7308))).then((ee => ee.matchmakingLibrariesPromise)).then((ee => ee.loadCharacterCustomisationUI())).catch((ee => {
-        console.warn("The Player page's chunk didn't load ahead: its open loads it", ee)
+    function sY() {
+      Promise.resolve().then((() => jk(7281))).then((kk => kk.matchmakingLibrariesPromise)).then((kk => kk.loadCharacterCustomisationUI())).catch((kk => {
+        console.warn("The Player page's chunk didn't load ahead: its open loads it", kk)
       }))
     }
-    yq(!1), document.documentElement.classList.add("HomeDesign-H35", "HomeDesign-H33", "HomeDesign-H31", "HomeDesign-H29", "HomeDesign-H28"),
-      function(ee) {
-        const Pe = document.documentElement.style;
-        for (const [Ne, Me] of Object.entries(ee))
-          for (const [ee, qe] of Object.entries(Me)) Pe.setProperty(`--home-tile-target-${Ne}-${ee}`, `${qe.tileWidth}px`), Pe.setProperty(`--home-tile-height-per-width-${Ne}-${ee}`, String(wq[qe.shape]));
-        (0, rN.c)()
+    wY(!1), document.documentElement.classList.add("HomeDesign-H35", "HomeDesign-H33", "HomeDesign-H31", "HomeDesign-H29", "HomeDesign-H28"),
+      function(kk) {
+        const Rk = document.documentElement.style;
+        for (const [jk, rk] of Object.entries(kk))
+          for (const [kk, Yk] of Object.entries(rk)) Rk.setProperty(`--home-tile-target-${jk}-${kk}`, `${Yk.tileWidth}px`), Rk.setProperty(`--home-tile-height-per-width-${jk}-${kk}`, String(NY[Yk.shape]));
+        (0, uj.b)()
       }({
         phone: {
           portrait: {
@@ -3503,26 +3503,26 @@ export const modules = {
           }
         }
       });
-    const rq = {
-        ...nq,
+    const uY = {
+        ...xY,
         slots: {
-          ...nq.slots,
-          Home: function(ee) {
-            return zq(),
+          ...xY.slots,
+          Home: function(kk) {
+            return pY(),
               function() {
-                const [ee] = (0, Ye.useState)(Eq.d), [Pe] = (0, Ye.useState)((() => !(0, Tq.i)())), Ne = (0, gq.d)(), Me = (0, se.k)(), {
-                  gameState: qe
-                } = (0, le.m)(["gameState"]), ye = ee && Ne;
-                (0, Ye.useEffect)((() => {
-                  if (ye) return (0, qP.d)(Gq)
-                }), [ye]), (0, oq.c)(ye && Pe && !Me && "landingPage" === qe)
-              }(), (0, Ke.jsxs)(Ke.Fragment, {
-                children: [(0, Ke.jsx)(IM, {
-                  ...ee,
-                  options: vq
-                }), (0, Ke.jsx)(sq, {}), (0, Ke.jsx)(Uq, {
-                  options: vq
-                }), (0, Ke.jsx)(Aq, {})]
+                const [kk] = (0, wk.useState)(vY.g), [Rk] = (0, wk.useState)((() => !(0, fY.h)())), jk = (0, VY.e)(), rk = (0, yk.k)(), {
+                  gameState: Yk
+                } = (0, ck.p)(["gameState"]), Qk = kk && jk;
+                (0, wk.useEffect)((() => {
+                  if (Qk) return (0, QR.d)(sY)
+                }), [Qk]), (0, iY.d)(Qk && Rk && !rk && "landingPage" === Yk)
+              }(), (0, Kk.jsxs)(Kk.Fragment, {
+                children: [(0, Kk.jsx)(gr, {
+                  ...kk,
+                  options: oY
+                }), (0, Kk.jsx)(UY, {}), (0, Kk.jsx)(JY, {
+                  options: oY
+                }), (0, Kk.jsx)(XY, {})]
               })
           }
         },
@@ -3532,45 +3532,45 @@ export const modules = {
         partyPageUnderPopups: !0,
         backOnGameAndCreatePages: !0,
         pageTitles: {
-          [Me.k.SOCIAL]: "socialBar:friends",
-          [Me.k.CUSTOMISATION]: "general:player",
+          [rk.r.SOCIAL]: "socialBar:friends",
+          [rk.r.CUSTOMISATION]: "general:player",
           party: "socialBar:party",
-          [Me.k.SETTINGS]: "general:settings"
+          [rk.r.SETTINGS]: "general:settings"
         }
       },
-      Bq = "H37"
+      PY = "H37"
   },
-  38466: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => Ye,
-      d: () => ye
+  38665: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => wk,
+      g: () => Qk
     });
-    const Me = 2;
+    const rk = 2;
 
-    function qe(ee) {
-      var Pe;
-      return !0 !== (null === ee || void 0 === ee ? void 0 : ee.saveData) && !/2g$/.test(null !== (Pe = null === ee || void 0 === ee ? void 0 : ee.effectiveType) && void 0 !== Pe ? Pe : "")
+    function Yk(kk) {
+      var Rk;
+      return !0 !== (null === kk || void 0 === kk ? void 0 : kk.saveData) && !/2g$/.test(null !== (Rk = null === kk || void 0 === kk ? void 0 : kk.effectiveType) && void 0 !== Rk ? Rk : "")
     }
 
-    function ye() {
-      return qe(navigator.connection)
+    function Qk() {
+      return Yk(navigator.connection)
     }
 
-    function Ye(ee) {
-      return function(ee, Pe, Ne) {
-        return void 0 !== ee && qe(ee) && "cellular" !== ee.type && (Ne || void 0 !== Pe && Pe > 0 && Pe <= Me)
-      }(navigator.connection, navigator.hardwareConcurrency, ee)
+    function wk(kk) {
+      return function(kk, Rk, jk) {
+        return void 0 !== kk && Yk(kk) && "cellular" !== kk.type && (jk || void 0 !== Rk && Rk > 0 && Rk <= rk)
+      }(navigator.connection, navigator.hardwareConcurrency, kk)
     }
   },
-  13210: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => qe,
-      h: () => Me
+  13113: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => Yk,
+      f: () => rk
     });
-    const Me = "skyblockSkills",
-      qe = "skills_test_gym"
+    const rk = "skyblockSkills",
+      Yk = "skills_test_gym"
   },
-  38408: () => {}
+  38610: () => {}
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

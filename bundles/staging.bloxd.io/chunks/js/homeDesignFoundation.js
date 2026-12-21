@@ -1,26 +1,26 @@
 export const id = 49;
 export const ids = [49];
 export const modules = {
-  38392: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      applyHomeDesignFoundation: () => Ye
+  38592: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      applyHomeDesignFoundation: () => wk
     });
-    const Me = 400;
-    let qe = 0;
+    const rk = 400;
+    let Yk = 0;
 
-    function ye(ee) {
-      let Pe = ee.state.location.pathname;
-      ee.subscribe((ee => {
-        ee.location.pathname !== Pe && (Pe = ee.location.pathname, qe = performance.now() + Me)
-      })), document.addEventListener("click", (ee => {
-        performance.now() < qe && (ee.preventDefault(), ee.stopPropagation())
+    function Qk(kk) {
+      let Rk = kk.state.location.pathname;
+      kk.subscribe((kk => {
+        kk.location.pathname !== Rk && (Rk = kk.location.pathname, Yk = performance.now() + rk)
+      })), document.addEventListener("click", (kk => {
+        performance.now() < Yk && (kk.preventDefault(), kk.stopPropagation())
       }), !0)
     }
 
-    function Ye(ee, Pe, Ne) {
-      document.documentElement.classList.add("HomeDesign", `HomeDesign-${ee}`, "phone" === Pe ? "HomeDevicePhone" : "HomeDeviceTablet"), ye(Ne)
+    function wk(kk, Rk, jk) {
+      document.documentElement.classList.add("HomeDesign", `HomeDesign-${kk}`, "phone" === Rk ? "HomeDevicePhone" : "HomeDeviceTablet"), Qk(jk)
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

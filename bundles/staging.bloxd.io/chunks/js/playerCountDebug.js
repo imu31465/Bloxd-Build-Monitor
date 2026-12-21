@@ -1,163 +1,163 @@
 export const id = 67;
 export const ids = [67];
 export const modules = {
-  56037: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      startPlayerCountDebug: () => te
+  56312: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      startPlayerCountDebug: () => Tk
     });
-    var Me = Ne(44052),
-      qe = Ne(1723);
-    let ye = 0,
-      Ye = !1;
+    var rk = jk(44229),
+      Yk = jk(1720);
+    let Qk = 0,
+      wk = !1;
 
-    function te() {
-      Ye || (Ye = !0, (0, Me.e)((ee => {
-        "reset" !== ee.kind || ee.resume || (ye = 0), le()
-      })), le())
+    function Tk() {
+      wk || (wk = !0, (0, rk.d)((kk => {
+        "reset" !== kk.kind || kk.resume || (Qk = 0), ck()
+      })), ck())
     }
 
-    function le() {
-      const ee = Me.f.ids().length;
-      0 !== ee && ee !== ye && (ye = ee, (0, qe.l)("playercount", `players ${ee}`))
+    function ck() {
+      const kk = rk.g.ids().length;
+      0 !== kk && kk !== Qk && (Qk = kk, (0, Yk.k)("playercount", `players ${kk}`))
     }
   },
-  44052: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Re,
-      f: () => le,
-      g: () => Qe
+  44229: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Ck,
+      g: () => ck,
+      i: () => Uk
     });
-    var Me = Ne(2645),
-      qe = Ne(1665),
-      ye = Ne(43694),
-      Ye = Ne(43698),
-      te = Ne(43713);
-    const le = new class {
+    var rk = jk(2613),
+      Yk = jk(1655),
+      Qk = jk(43886),
+      wk = jk(43894),
+      Tk = jk(43912);
+    const ck = new class {
       constructor() {
         this.members = new Map
       }
-      apply(ee) {
-        const Pe = {
+      apply(kk) {
+        const Rk = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const Me of ee.ge) {
-          let ee = this.members.get(Me.Ge);
-          if (ee || (ee = {
+        for (const rk of kk.Jk) {
+          let kk = this.members.get(rk.Nk);
+          if (kk || (kk = {
               name: null,
               settings: {}
-            }, this.members.set(Me.Ge, ee), Pe.added.push(Me.Ge)), null !== Me.Be && (ee.name = Me.Be), null !== Me.Ce || Me.fe.length > 0) {
-            const Ne = null === Me.Ce ? {} : JSON.parse(Me.Ce);
-            Object.assign(ee.settings, Ne);
-            for (const Pe of Me.fe) delete ee.settings[Pe], Ne[Pe] = void 0;
-            Pe.settingChanges.push({
-              playerId: Me.Ge,
-              settings: Ne
+            }, this.members.set(rk.Nk, kk), Rk.added.push(rk.Nk)), null !== rk.vk && (kk.name = rk.vk), null !== rk.fk || rk.ik.length > 0) {
+            const jk = null === rk.fk ? {} : JSON.parse(rk.fk);
+            Object.assign(kk.settings, jk);
+            for (const Rk of rk.ik) delete kk.settings[Rk], jk[Rk] = void 0;
+            Rk.settingChanges.push({
+              playerId: rk.Nk,
+              settings: jk
             })
           }
         }
-        for (const Me of ee.Ie) {
-          const ee = this.members.get(Me);
-          var Ne;
-          if (ee) this.members.delete(Me), Pe.removed.push({
-            playerId: Me,
-            name: null !== (Ne = ee.name) && void 0 !== Ne ? Ne : void 0
+        for (const rk of kk.Vk) {
+          const kk = this.members.get(rk);
+          var jk;
+          if (kk) this.members.delete(rk), Rk.removed.push({
+            playerId: rk,
+            name: null !== (jk = kk.name) && void 0 !== jk ? jk : void 0
           })
         }
-        return Pe
+        return Rk
       }
-      has(ee) {
-        return this.members.has(ee)
+      has(kk) {
+        return this.members.has(kk)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(ee) {
-        var Pe, Ne;
-        return null !== (Pe = null === (Ne = this.members.get(ee)) || void 0 === Ne ? void 0 : Ne.name) && void 0 !== Pe ? Pe : void 0
+      getName(kk) {
+        var Rk, jk;
+        return null !== (Rk = null === (jk = this.members.get(kk)) || void 0 === jk ? void 0 : jk.name) && void 0 !== Rk ? Rk : void 0
       }
-      getSettings(ee) {
-        var Pe;
-        return null === (Pe = this.members.get(ee)) || void 0 === Pe ? void 0 : Pe.settings
+      getSettings(kk) {
+        var Rk;
+        return null === (Rk = this.members.get(kk)) || void 0 === Rk ? void 0 : Rk.settings
       }
-      getSetting(ee, Pe) {
-        var Ne;
-        return null === (Ne = this.members.get(ee)) || void 0 === Ne ? void 0 : Ne.settings[Pe]
+      getSetting(kk, Rk) {
+        var jk;
+        return null === (jk = this.members.get(kk)) || void 0 === jk ? void 0 : jk.settings[Rk]
       }
       clear() {
         this.members.clear()
       }
     };
-    let se = {};
+    let yk = {};
 
-    function Qe(ee) {
-      return se[ee]
+    function Uk(kk) {
+      return yk[kk]
     }
-    const xe = new qe.e;
+    const Ak = new Yk.d;
 
-    function Re(ee) {
-      return xe.add(ee)
+    function Ck(kk) {
+      return Ak.add(kk)
     }
 
-    function Le(ee) {
-      xe.callEach(ee, "a roster listener")
-    }(0, te.o)(ye.bb, (ee => {
-      const Pe = (0, Ye.g)(ye.bb, ee);
-      if (void 0 === Pe) return;
-      const Ne = Pe.ge.some((ee => {
+    function Ek(kk) {
+      Ak.callEach(kk, "a roster listener")
+    }(0, Tk.l)(Qk.U, (kk => {
+      const Rk = (0, wk.e)(Qk.U, kk);
+      if (void 0 === Rk) return;
+      const jk = Rk.Jk.some((kk => {
           let {
-            Ge: Pe,
-            Be: Ne
-          } = ee;
-          return null !== Ne && le.has(Pe) && le.getName(Pe) !== Ne
+            Nk: Rk,
+            vk: jk
+          } = kk;
+          return null !== jk && ck.has(Rk) && ck.getName(Rk) !== jk
         })),
         {
-          added: qe,
-          removed: te,
-          settingChanges: se
-        } = le.apply(Pe),
-        Qe = new Set;
-      for (const Me of se)
-        for (const ee in Me.settings) Qe.add(ee);
-      const xe = Ne || qe.length > 0 || te.length > 0;
-      (xe || Qe.has("hideNameSeed")) && function() {
-        const ee = new Map;
-        for (const Pe of le.ids()) {
-          const Ne = le.getName(Pe),
-            Me = le.getSetting(Pe, "hideNameSeed");
-          void 0 !== Ne && void 0 !== Me && null !== Me && ee.set(Ne, Me)
+          added: Yk,
+          removed: Tk,
+          settingChanges: yk
+        } = ck.apply(Rk),
+        Uk = new Set;
+      for (const rk of yk)
+        for (const kk in rk.settings) Uk.add(kk);
+      const Ak = jk || Yk.length > 0 || Tk.length > 0;
+      (Ak || Uk.has("hideNameSeed")) && function() {
+        const kk = new Map;
+        for (const Rk of ck.ids()) {
+          const jk = ck.getName(Rk),
+            rk = ck.getSetting(Rk, "hideNameSeed");
+          void 0 !== jk && void 0 !== rk && null !== rk && kk.set(jk, rk)
         }
-        Me.d.replaceAll(ee)
-      }(), Le({
+        rk.e.replaceAll(kk)
+      }(), Ek({
         kind: "roster",
-        members: xe,
-        settings: Qe
+        members: Ak,
+        settings: Uk
       })
-    })), (0, te.o)(ye.U, (ee => {
-      const Pe = (0, Ye.g)(ye.U, ee);
-      if (void 0 !== Pe) {
+    })), (0, Tk.l)(Qk.I, (kk => {
+      const Rk = (0, wk.e)(Qk.I, kk);
+      if (void 0 !== Rk) {
         for (const {
-            jN: ee,
-            KN: Ne,
-            zN: Me
+            dj: kk,
+            lj: jk,
+            Sj: rk
           }
-          of Pe) se[ee] = {
-          ...se[ee],
-          [Ne]: Me
+          of Rk) yk[kk] = {
+          ...yk[kk],
+          [jk]: rk
         };
-        Le({
+        Ek({
           kind: "cosmetics",
-          updates: Pe
+          updates: Rk
         })
       }
-    })), (0, te.h)((() => {
-      le.clear(), se = {}, Me.d.clear(), Le({
+    })), (0, Tk.f)((() => {
+      ck.clear(), yk = {}, rk.e.clear(), Ek({
         kind: "reset",
         resume: !1
       })
-    })), (0, te.k)((() => {
-      le.clear(), Le({
+    })), (0, Tk.j)((() => {
+      ck.clear(), Ek({
         kind: "reset",
         resume: !0
       })
@@ -165,4 +165,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

@@ -1,673 +1,673 @@
 export const id = 167;
 export const ids = [167];
 export const modules = {
-    9572: (ee, Pe, Ne) => {
-      Ne.d(Pe, {
-        e: () => ne,
-        g: () => se,
-        h: () => Re,
-        l: () => ze,
-        o: () => oe,
-        s: () => He,
-        t: () => xe,
-        u: () => le,
-        x: () => he,
-        y: () => Je
+    9522: (kk, Rk, jk) => {
+      jk.d(Rk, {
+        c: () => xk,
+        e: () => yk,
+        i: () => Ck,
+        m: () => ak,
+        n: () => ik,
+        o: () => bk,
+        q: () => Ak,
+        r: () => ck,
+        s: () => Lk,
+        v: () => Hk
       });
-      var Me = Ne(9540),
-        qe = Ne(9574);
-      const ye = {
+      var rk = jk(9469),
+        Yk = jk(9527);
+      const Qk = {
           sendMessage: 1,
           broadcastMessage: 0,
           sendFlyingMiddleMessage: 1,
           sendTopRightHelper: 2
         },
-        Ye = new Set(["giveItem", "applyEffect"]);
+        wk = new Set(["giveItem", "applyEffect"]);
 
-      function te(ee) {
-        return ee.toLowerCase().replace(/\s+/g, " ").replace(/[\s.!]+$/, "").trim()
+      function Tk(kk) {
+        return kk.toLowerCase().replace(/\s+/g, " ").replace(/[\s.!]+$/, "").trim()
       }
 
-      function le(ee, Pe) {
-        const Ne = [];
-        let Me = 0,
-          qe = null,
-          ye = Pe;
-        for (let Ye = Pe; Ye < ee.length; Ye++) {
-          const Pe = ee[Ye];
-          if (null !== qe) "\\" === Pe ? Ye++ : Pe === qe && (qe = null);
-          else if ('"' === Pe || "'" === Pe || "`" === Pe) qe = Pe;
-          else if ("([{".includes(Pe)) Me++;
-          else if (")]}".includes(Pe)) {
-            if (0 === Me) return Ne.push(ee.slice(ye, Ye).trim()), Ne;
-            Me--
-          } else "," === Pe && 0 === Me && (Ne.push(ee.slice(ye, Ye).trim()), ye = Ye + 1)
+      function ck(kk, Rk) {
+        const jk = [];
+        let rk = 0,
+          Yk = null,
+          Qk = Rk;
+        for (let wk = Rk; wk < kk.length; wk++) {
+          const Rk = kk[wk];
+          if (null !== Yk) "\\" === Rk ? wk++ : Rk === Yk && (Yk = null);
+          else if ('"' === Rk || "'" === Rk || "`" === Rk) Yk = Rk;
+          else if ("([{".includes(Rk)) rk++;
+          else if (")]}".includes(Rk)) {
+            if (0 === rk) return jk.push(kk.slice(Qk, wk).trim()), jk;
+            rk--
+          } else "," === Rk && 0 === rk && (jk.push(kk.slice(Qk, wk).trim()), Qk = wk + 1)
         }
         return null
       }
 
-      function se(ee, Pe) {
-        var Ne, Me, qe, ye;
-        const Ye = null !== (Ne = null !== (Me = null === (qe = /^\[\s*(.*?)\s*\]$/.exec(null !== ee && void 0 !== ee ? ee : "")) || void 0 === qe ? void 0 : qe[1]) && void 0 !== Me ? Me : ee) && void 0 !== Ne ? Ne : "",
-          te = /^(["'`])((?:(?!\1)[^\\$]|\\.)*)\1$/.exec(Ye);
-        return null !== te ? te[2] : null !== (ye = Pe.get(Ye)) && void 0 !== ye ? ye : null
+      function yk(kk, Rk) {
+        var jk, rk, Yk, Qk;
+        const wk = null !== (jk = null !== (rk = null === (Yk = /^\[\s*(.*?)\s*\]$/.exec(null !== kk && void 0 !== kk ? kk : "")) || void 0 === Yk ? void 0 : Yk[1]) && void 0 !== rk ? rk : kk) && void 0 !== jk ? jk : "",
+          Tk = /^(["'`])((?:(?!\1)[^\\$]|\\.)*)\1$/.exec(wk);
+        return null !== Tk ? Tk[2] : null !== (Qk = Rk.get(wk)) && void 0 !== Qk ? Qk : null
       }
 
-      function Qe(ee) {
-        const Pe = /\bapi\.\w+\s*\(/.exec(ee);
-        return null === Pe ? null : le(ee, Pe.index + Pe[0].length)
+      function Uk(kk) {
+        const Rk = /\bapi\.\w+\s*\(/.exec(kk);
+        return null === Rk ? null : ck(kk, Rk.index + Rk[0].length)
       }
 
-      function xe(ee, Pe, Ne, Me) {
-        var qe, ye;
-        const Ye = null === (qe = Qe(Pe)) || void 0 === qe ? void 0 : qe[0];
-        if (void 0 === ee || void 0 === Ye) return !1;
-        if (ee.replace(/\s+/g, "") === Ye.replace(/\s+/g, "")) return !0;
-        const te = null === (ye = Me.callbacks.find((ee => {
+      function Ak(kk, Rk, jk, rk) {
+        var Yk, Qk;
+        const wk = null === (Yk = Uk(Rk)) || void 0 === Yk ? void 0 : Yk[0];
+        if (void 0 === kk || void 0 === wk) return !1;
+        if (kk.replace(/\s+/g, "") === wk.replace(/\s+/g, "")) return !0;
+        const Tk = null === (Qk = rk.callbacks.find((kk => {
             let {
-              name: Pe
-            } = ee;
-            return Pe === Ne
-          }))) || void 0 === ye ? void 0 : ye.params,
-          le = (null !== te && void 0 !== te ? te : []).filter((ee => null !== ee && /player|id$|^p$/i.test(ee)));
-        return void 0 !== te && 1 === le.length
+              name: Rk
+            } = kk;
+            return Rk === jk
+          }))) || void 0 === Qk ? void 0 : Qk.params,
+          ck = (null !== Tk && void 0 !== Tk ? Tk : []).filter((kk => null !== kk && /player|id$|^p$/i.test(kk)));
+        return void 0 !== Tk && 1 === ck.length
       }
 
-      function Re(ee, Pe, Ne) {
-        let Qe = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        if (null === ee || null === Pe || null === Ne || void 0 === Ne || ee.length > Me.r || /\breplace\b/i.test(Pe)) return null;
-        const Re = new Set(Ne.callbacks.map((ee => {
+      function Ck(kk, Rk, jk) {
+        let Uk = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        if (null === kk || null === Rk || null === jk || void 0 === jk || kk.length > rk.s || /\breplace\b/i.test(Rk)) return null;
+        const Ck = new Set(jk.callbacks.map((kk => {
             let {
-              name: Pe
-            } = ee;
-            return Pe
+              name: Rk
+            } = kk;
+            return Rk
           }))),
-          Le = [...Pe.matchAll(qe.d)].map((ee => {
-            let [Pe] = ee;
-            return Pe
-          })).filter((ee => Re.has(ee)));
-        if (1 !== new Set(Le).size) return null;
-        const me = Le[0],
-          he = ge(Ne.constants);
-        for (const Me of ee.matchAll(/\bapi\.(\w+)\s*\(/g)) {
-          var ue;
-          const Pe = Me[1],
-            Re = le(ee, Me.index + Me[0].length);
-          if (null === Re) continue;
-          const Le = Object.hasOwn(ye, Pe) ? ye[Pe] : void 0;
-          if (void 0 !== Le) {
-            var He;
-            const ee = se(Re[Le], he),
-              Me = null === ee ? void 0 : (null !== (He = Ne.messages) && void 0 !== He ? He : []).find((Ne => {
-                var Me;
-                const ye = void 0 === Ne.line || null === (Me = /\bapi\.(\w+)/.exec(Ne.line)) || void 0 === Me ? void 0 : Me[1];
-                return (0, qe.f)(Ne.where) === me && !Ne.text.includes("\u2026") && te(Ne.text) === te(ee) && (void 0 === ye || ye === Pe)
+          Ek = [...Rk.matchAll(Yk.c)].map((kk => {
+            let [Rk] = kk;
+            return Rk
+          })).filter((kk => Ck.has(kk)));
+        if (1 !== new Set(Ek).size) return null;
+        const Gk = Ek[0],
+          Lk = Vk(jk.constants);
+        for (const rk of kk.matchAll(/\bapi\.(\w+)\s*\(/g)) {
+          var Dk;
+          const Rk = rk[1],
+            Ck = ck(kk, rk.index + rk[0].length);
+          if (null === Ck) continue;
+          const Ek = Object.hasOwn(Qk, Rk) ? Qk[Rk] : void 0;
+          if (void 0 !== Ek) {
+            var bk;
+            const kk = yk(Ck[Ek], Lk),
+              rk = null === kk ? void 0 : (null !== (bk = jk.messages) && void 0 !== bk ? bk : []).find((jk => {
+                var rk;
+                const Qk = void 0 === jk.line || null === (rk = /\bapi\.(\w+)/.exec(jk.line)) || void 0 === rk ? void 0 : rk[1];
+                return (0, Yk.e)(jk.where) === Gk && !jk.text.includes("\u2026") && Tk(jk.text) === Tk(kk) && (void 0 === Qk || Qk === Rk)
               }));
-            var Xe;
-            if (void 0 !== Me) return {
-              where: Me.where,
-              line: null !== (Xe = Me.line) && void 0 !== Xe ? Xe : null,
-              text: Me.text
+            var Bk;
+            if (void 0 !== rk) return {
+              where: rk.where,
+              line: null !== (Bk = rk.line) && void 0 !== Bk ? Bk : null,
+              text: rk.text
             };
             continue
           }
-          if (!Ye.has(Pe)) continue;
-          const Fe = Re.flatMap((ee => {
-              const Pe = se(ee, he);
-              return null === Pe ? [] : [Pe]
+          if (!wk.has(Rk)) continue;
+          const lk = Ck.flatMap((kk => {
+              const Rk = yk(kk, Lk);
+              return null === Rk ? [] : [Rk]
             })),
-            Se = 0 === Fe.length ? void 0 : (null !== (ue = Ne.calls) && void 0 !== ue ? ue : []).find((ee => ee.name === Pe && (0, qe.f)(ee.where) === me && ee.strings.join("\n") === Fe.join("\n") && (void 0 === ee.line || xe(Re[0], ee.line, me, Ne)) && (Qe || void 0 === ee.line || Ve(Re, ee.line, he, !0))));
-          var de;
-          if (void 0 !== Se) return {
-            where: Se.where,
-            line: null !== (de = Se.line) && void 0 !== de ? de : null,
-            text: Se.strings.join(", ")
+            Sk = 0 === lk.length ? void 0 : (null !== (Dk = jk.calls) && void 0 !== Dk ? Dk : []).find((kk => kk.name === Rk && (0, Yk.e)(kk.where) === Gk && kk.strings.join("\n") === lk.join("\n") && (void 0 === kk.line || Ak(Ck[0], kk.line, Gk, jk)) && (Uk || void 0 === kk.line || dk(Ck, kk.line, Lk, !0))));
+          var Ik;
+          if (void 0 !== Sk) return {
+            where: Sk.where,
+            line: null !== (Ik = Sk.line) && void 0 !== Ik ? Ik : null,
+            text: Sk.strings.join(", ")
           }
         }
         return null
       }
-      const Le = /^\s*api\.\w+\s*\(/,
-        me = /^(?:\}\s*)?(?:if|else|for|while|do)\b/;
+      const Ek = /^\s*api\.\w+\s*\(/,
+        Gk = /^(?:\}\s*)?(?:if|else|for|while|do)\b/;
 
-      function he(ee, Pe, Ne) {
-        if (null === ee || ee.length > Me.r) return null;
-        const qe = ee.split("\n"),
-          ye = [],
-          Ye = [];
-        let te = "";
-        for (const Me of qe) {
-          const ee = ue(Me) && !Xe(te) ? Re(Me, Pe, Ne) : null;
-          null !== ee && de(Me, ee, Ne) ? ye.push({
-            line: Me.trim(),
-            done: ee
-          }) : Ye.push(Me), "" === Me.trim() || /^\s*\/\//.test(Me) || (te = Me)
+      function Lk(kk, Rk, jk) {
+        if (null === kk || kk.length > rk.s) return null;
+        const Yk = kk.split("\n"),
+          Qk = [],
+          wk = [];
+        let Tk = "";
+        for (const rk of Yk) {
+          const kk = Dk(rk) && !Bk(Tk) ? Ck(rk, Rk, jk) : null;
+          null !== kk && Ik(rk, kk, jk) ? Qk.push({
+            line: rk.trim(),
+            done: kk
+          }) : wk.push(rk), "" === rk.trim() || /^\s*\/\//.test(rk) || (Tk = rk)
         }
-        const le = Ye.join("\n").trim(),
-          se = le.replace(/\/\/.*$/gm, "").replace(/(^|[\n;{}])\s*(?:(?:async\s+)?function\s*[\w$]*\s*\([^()]*\)|[\w$.]+\s*=\s*(?:async\s+)?(?:function\s*[\w$]*\s*\([^()]*\)|\([^()]*\)\s*=>|[\w$]+\s*=>))/g, "$1").replace(/\b(?:if|while|for)\s*\((?:[^()]|\([^()]*\))*\)/g, "").replace(/\belse\b/g, ""),
-          Qe = /[\w$\]]\s*\(|[^=!<>]=(?!=)|\+\+|--/.test(se);
-        return 0 !== ye.length && Qe ? {
-          code: le,
-          leftOut: ye
+        const ck = wk.join("\n").trim(),
+          yk = ck.replace(/\/\/.*$/gm, "").replace(/(^|[\n;{}])\s*(?:(?:async\s+)?function\s*[\w$]*\s*\([^()]*\)|[\w$.]+\s*=\s*(?:async\s+)?(?:function\s*[\w$]*\s*\([^()]*\)|\([^()]*\)\s*=>|[\w$]+\s*=>))/g, "$1").replace(/\b(?:if|while|for)\s*\((?:[^()]|\([^()]*\))*\)/g, "").replace(/\belse\b/g, ""),
+          Uk = /[\w$\]]\s*\(|[^=!<>]=(?!=)|\+\+|--/.test(yk);
+        return 0 !== Qk.length && Uk ? {
+          code: ck,
+          leftOut: Qk
         } : null
       }
 
-      function ue(ee) {
-        const Pe = Le.exec(ee);
-        if (null === Pe) return !1;
-        const Ne = He(ee, Pe[0].length);
-        return null !== Ne && /^\s*;?\s*(?:\/\/.*)?$/.test(ee.slice(Ne + 1))
+      function Dk(kk) {
+        const Rk = Ek.exec(kk);
+        if (null === Rk) return !1;
+        const jk = bk(kk, Rk[0].length);
+        return null !== jk && /^\s*;?\s*(?:\/\/.*)?$/.test(kk.slice(jk + 1))
       }
 
-      function He(ee, Pe) {
-        let Ne = 0,
-          Me = null;
-        for (let qe = Pe; qe < ee.length; qe++) {
-          const Pe = ee[qe];
-          if (null !== Me) "\\" === Pe ? qe++ : Pe === Me && (Me = null);
-          else if ('"' === Pe || "'" === Pe || "`" === Pe) Me = Pe;
-          else if ("([{".includes(Pe)) Ne++;
-          else if (")]}".includes(Pe)) {
-            if (0 === Ne) return qe;
-            Ne--
+      function bk(kk, Rk) {
+        let jk = 0,
+          rk = null;
+        for (let Yk = Rk; Yk < kk.length; Yk++) {
+          const Rk = kk[Yk];
+          if (null !== rk) "\\" === Rk ? Yk++ : Rk === rk && (rk = null);
+          else if ('"' === Rk || "'" === Rk || "`" === Rk) rk = Rk;
+          else if ("([{".includes(Rk)) jk++;
+          else if (")]}".includes(Rk)) {
+            if (0 === jk) return Yk;
+            jk--
           }
         }
         return null
       }
 
-      function Xe(ee) {
-        const Pe = ee.replace(/\/\/.*$/, "").trim();
-        return me.test(Pe) && !/[{;]$/.test(Pe)
+      function Bk(kk) {
+        const Rk = kk.replace(/\/\/.*$/, "").trim();
+        return Gk.test(Rk) && !/[{;]$/.test(Rk)
       }
 
-      function de(ee, Pe, Ne) {
-        var Me, qe;
-        if (!Ye.has(null !== (Me = Ue(ee)) && void 0 !== Me ? Me : "") || null === Pe.line) return !0;
-        const ye = Qe(ee),
-          te = ge(null !== (qe = null === Ne || void 0 === Ne ? void 0 : Ne.constants) && void 0 !== qe ? qe : []);
-        return null !== ye && Ve(ye, Pe.line, te)
+      function Ik(kk, Rk, jk) {
+        var rk, Yk;
+        if (!wk.has(null !== (rk = Jk(kk)) && void 0 !== rk ? rk : "") || null === Rk.line) return !0;
+        const Qk = Uk(kk),
+          Tk = Vk(null !== (Yk = null === jk || void 0 === jk ? void 0 : jk.constants) && void 0 !== Yk ? Yk : []);
+        return null !== Qk && dk(Qk, Rk.line, Tk)
       }
 
-      function Ve(ee, Pe, Ne) {
-        var Me, qe;
-        let ye = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const Ye = Qe(Pe);
-        if (null === Ye) return !1;
-        const te = null !== (Me = Fe[null !== (qe = Ue(Pe)) && void 0 !== qe ? qe : ""]) && void 0 !== Me ? Me : [],
-          le = ee => {
-            var Pe;
-            return null !== (Pe = se(ee, Ne)) && void 0 !== Pe ? Pe : ee.replace(/\s+/g, "").replace(/'/g, '"')
+      function dk(kk, Rk, jk) {
+        var rk, Yk;
+        let Qk = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const wk = Uk(Rk);
+        if (null === wk) return !1;
+        const Tk = null !== (rk = lk[null !== (Yk = Jk(Rk)) && void 0 !== Yk ? Yk : ""]) && void 0 !== rk ? rk : [],
+          ck = kk => {
+            var Rk;
+            return null !== (Rk = yk(kk, jk)) && void 0 !== Rk ? Rk : kk.replace(/\s+/g, "").replace(/'/g, '"')
           };
-        for (let Qe = 1; Qe < Math.max(ee.length, Ye.length); Qe++) {
-          var xe, Re;
-          const Pe = null !== (xe = ee[Qe]) && void 0 !== xe ? xe : te[Qe],
-            Me = null !== (Re = Ye[Qe]) && void 0 !== Re ? Re : te[Qe];
-          if (void 0 === Pe || void 0 === Me) return !1;
-          if ((!ye || null === se(Pe, Ne)) && le(Pe) !== le(Me)) return !1
+        for (let Uk = 1; Uk < Math.max(kk.length, wk.length); Uk++) {
+          var Ak, Ck;
+          const Rk = null !== (Ak = kk[Uk]) && void 0 !== Ak ? Ak : Tk[Uk],
+            rk = null !== (Ck = wk[Uk]) && void 0 !== Ck ? Ck : Tk[Uk];
+          if (void 0 === Rk || void 0 === rk) return !1;
+          if ((!Qk || null === yk(Rk, jk)) && ck(Rk) !== ck(rk)) return !1
         }
         return !0
       }
-      const Fe = {
+      const lk = {
           giveItem: [void 0, void 0, "1"]
         },
-        Se = {
+        Sk = {
           giveItem: 1,
           applyEffect: 1
         },
-        Ze = /\bjoin|\bnew players?\b|\bstarter\b|\bspawn|\bstart with\b|\bat the start\b(?!\s+of\b)/i,
-        je = /`([^`\n]+)`/g,
-        Ke = 1e3;
+        qk = /\bjoin|\bnew players?\b|\bstarter\b|\bspawn|\bstart with\b|\bat the start\b(?!\s+of\b)/i,
+        nk = /`([^`\n]+)`/g,
+        Kk = 1e3;
 
-      function ze(ee, Pe) {
-        if (null === Pe || void 0 === Pe || ee.length > Ke || !ee.includes("api.")) return null;
-        const Ne = new Set([...ee.matchAll(qe.d)].map((ee => {
-          let [Pe] = ee;
-          return Pe
+      function ak(kk, Rk) {
+        if (null === Rk || void 0 === Rk || kk.length > Kk || !kk.includes("api.")) return null;
+        const jk = new Set([...kk.matchAll(Yk.c)].map((kk => {
+          let [Rk] = kk;
+          return Rk
         })));
-        if (Ne.size > 1 || 0 === Ne.size && !Ze.test(ee)) return null;
-        const Me = 1 === Ne.size ? [...Ne][0] : "onPlayerJoin",
-          ye = ge(Pe.constants);
-        for (const [, Qe] of ee.matchAll(je))
-          for (const ee of Qe.matchAll(/\bapi\.(\w+)\s*\(/g)) {
-            var Ye;
-            const Ne = ee[1],
-              xe = Object.hasOwn(Se, Ne) ? Se[Ne] : void 0,
-              Re = void 0 === xe ? null : le(Qe, ee.index + ee[0].length),
-              Le = null === Re || void 0 === xe ? null : se(Re[xe], ye);
-            if (null === Le) continue;
-            const me = (null !== (Ye = Pe.calls) && void 0 !== Ye ? Ye : []).find((ee => {
-              var Pe;
-              return ee.name === Ne && (0, qe.f)(ee.where) === Me && (null === (Pe = ee.strings[0]) || void 0 === Pe ? void 0 : Pe.trim().toLowerCase()) === Le.trim().toLowerCase()
+        if (jk.size > 1 || 0 === jk.size && !qk.test(kk)) return null;
+        const rk = 1 === jk.size ? [...jk][0] : "onPlayerJoin",
+          Qk = Vk(Rk.constants);
+        for (const [, Uk] of kk.matchAll(nk))
+          for (const kk of Uk.matchAll(/\bapi\.(\w+)\s*\(/g)) {
+            var wk;
+            const jk = kk[1],
+              Ak = Object.hasOwn(Sk, jk) ? Sk[jk] : void 0,
+              Ck = void 0 === Ak ? null : ck(Uk, kk.index + kk[0].length),
+              Ek = null === Ck || void 0 === Ak ? null : yk(Ck[Ak], Qk);
+            if (null === Ek) continue;
+            const Gk = (null !== (wk = Rk.calls) && void 0 !== wk ? wk : []).find((kk => {
+              var Rk;
+              return kk.name === jk && (0, Yk.e)(kk.where) === rk && (null === (Rk = kk.strings[0]) || void 0 === Rk ? void 0 : Rk.trim().toLowerCase()) === Ek.trim().toLowerCase()
             }));
-            var te;
-            if (void 0 !== me) return {
-              where: me.where,
-              line: null !== (te = me.line) && void 0 !== te ? te : null,
-              text: me.strings[0]
+            var Tk;
+            if (void 0 !== Gk) return {
+              where: Gk.where,
+              line: null !== (Tk = Gk.line) && void 0 !== Tk ? Tk : null,
+              text: Gk.strings[0]
             }
           }
         return null
       }
-      const We = 4,
-        ke = 2,
-        De = 50;
+      const pk = 4,
+        zk = 2,
+        Fk = 50;
 
-      function Je(ee) {
-        var Pe, Ne;
-        if (null === ee || void 0 === ee) return null;
-        const Me = (null !== (Pe = ee.calls) && void 0 !== Pe ? Pe : []).flatMap((ee => {
+      function Hk(kk) {
+        var Rk, jk;
+        if (null === kk || void 0 === kk) return null;
+        const rk = (null !== (Rk = kk.calls) && void 0 !== Rk ? Rk : []).flatMap((kk => {
             let {
-              name: Pe,
-              strings: Ne,
-              where: Me
-            } = ee;
-            return "onPlayerJoin" !== (0, qe.f)(Me) || void 0 === Ne[0] ? [] : "giveItem" === Pe ? [Ne[0]] : "applyEffect" === Pe ? [`the ${Ne[0]} effect`] : []
+              name: Rk,
+              strings: jk,
+              where: rk
+            } = kk;
+            return "onPlayerJoin" !== (0, Yk.e)(rk) || void 0 === jk[0] ? [] : "giveItem" === Rk ? [jk[0]] : "applyEffect" === Rk ? [`the ${jk[0]} effect`] : []
           })),
-          ye = (null !== (Ne = ee.messages) && void 0 !== Ne ? Ne : []).filter((ee => {
+          Qk = (null !== (jk = kk.messages) && void 0 !== jk ? jk : []).filter((kk => {
             let {
-              where: Pe
-            } = ee;
-            return "onPlayerJoin" === (0, qe.f)(Pe)
-          })).slice(0, ke).map((ee => {
+              where: Rk
+            } = kk;
+            return "onPlayerJoin" === (0, Yk.e)(Rk)
+          })).slice(0, zk).map((kk => {
             let {
-              text: Pe
-            } = ee;
-            return JSON.stringify(Pe.length > De ? `${Pe.slice(0,De-1).trimEnd()}\u2026` : Pe)
+              text: Rk
+            } = kk;
+            return JSON.stringify(Rk.length > Fk ? `${Rk.slice(0,Fk-1).trimEnd()}\u2026` : Rk)
           })),
-          Ye = [...new Set(Me)].slice(0, We),
-          te = [...0 === Ye.length ? [] : [`gives ${ve(Ye)}`], ...0 === ye.length ? [] : [`says ${ve(ye)}`]];
-        return 0 === te.length ? null : te.join(", and ")
+          wk = [...new Set(rk)].slice(0, pk),
+          Tk = [...0 === wk.length ? [] : [`gives ${Zk(wk)}`], ...0 === Qk.length ? [] : [`says ${Zk(Qk)}`]];
+        return 0 === Tk.length ? null : Tk.join(", and ")
       }
 
-      function ve(ee) {
-        var Pe;
-        return ee.length <= 1 ? null !== (Pe = ee[0]) && void 0 !== Pe ? Pe : "" : `${ee.slice(0,-1).join(", ")} and ${ee[ee.length-1]}`
+      function Zk(kk) {
+        var Rk;
+        return kk.length <= 1 ? null !== (Rk = kk[0]) && void 0 !== Rk ? Rk : "" : `${kk.slice(0,-1).join(", ")} and ${kk[kk.length-1]}`
       }
-      const pe = new Set("a an the to and or of in on at for is are be been you your youre u ur it its this that these with now just get gets got all so do does if then here there will can from by as i we our my me lol now let lets go up out into more very really".split(" "));
+      const tk = new Set("a an the to and or of in on at for is are be been you your youre u ur it its this that these with now just get gets got all so do does if then here there will can from by as i we our my me lol now let lets go up out into more very really".split(" "));
 
-      function Ae(ee) {
-        return new Set(ee.toLowerCase().replace(/'/g, "").replace(/([+-])(\d)/g, " $1$2").split(/(?:[^a-z\d+-]|[+-](?!\d))+/).flatMap((ee => "" === ee || pe.has(ee) ? [] : /^(?:minutes?|mins?)$/.test(ee) ? ["min"] : /^(?:seconds?|secs?)$/.test(ee) ? ["sec"] : [ee.length > 3 && ee.endsWith("s") && !ee.endsWith("ss") ? ee.slice(0, -1) : ee])))
-      }
-
-      function ne(ee, Pe) {
-        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        const Me = Ae(ee),
-          qe = Ae(Pe);
-        return Me.size >= 2 && Me.size >= Ne * qe.size && [...Me].every((ee => qe.has(ee)))
+      function Xk(kk) {
+        return new Set(kk.toLowerCase().replace(/'/g, "").replace(/([+-])(\d)/g, " $1$2").split(/(?:[^a-z\d+-]|[+-](?!\d))+/).flatMap((kk => "" === kk || tk.has(kk) ? [] : /^(?:minutes?|mins?)$/.test(kk) ? ["min"] : /^(?:seconds?|secs?)$/.test(kk) ? ["sec"] : [kk.length > 3 && kk.endsWith("s") && !kk.endsWith("ss") ? kk.slice(0, -1) : kk])))
       }
 
-      function Ue(ee) {
-        var Pe, Ne;
-        return void 0 === ee ? null : null !== (Pe = null === (Ne = /\bapi\.(\w+)/.exec(ee)) || void 0 === Ne ? void 0 : Ne[1]) && void 0 !== Pe ? Pe : null
+      function xk(kk, Rk) {
+        let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        const rk = Xk(kk),
+          Yk = Xk(Rk);
+        return rk.size >= 2 && rk.size >= jk * Yk.size && [...rk].every((kk => Yk.has(kk)))
       }
-      const we = .7,
-        Ee = /\b(?:change|changes|changing|replace|update|rewrite|edit|reword)\b[^.\n]{0,40}\b(?:message|text|welcome)\b/i,
-        Te = /\b(?:starter|starting|items?|kits?|loot|gear)\b/i;
 
-      function oe(ee, Pe, Ne, Ye, Qe) {
-        var xe, Le;
-        if (null === ee || null === Pe || null === Qe || void 0 === Qe || ee.length > Me.r) return null;
-        const me = (null !== (xe = Qe.messages) && void 0 !== xe ? xe : []).filter((ee => !ee.text.includes("\u2026"))),
-          he = ge(Qe.constants),
-          ue = [];
-        for (const Me of ee.matchAll(/\bapi\.(\w+)\s*\(/g)) {
-          const Pe = Me[1],
-            Ne = Object.hasOwn(ye, Pe) ? ye[Pe] : void 0,
-            qe = void 0 === Ne ? null : le(ee, Me.index + Me[0].length),
-            Ye = null === qe || void 0 === Ne ? null : se(qe[Ne], he);
-          null !== Ye && ue.push({
-            name: Pe,
-            text: Ye
+      function Jk(kk) {
+        var Rk, jk;
+        return void 0 === kk ? null : null !== (Rk = null === (jk = /\bapi\.(\w+)/.exec(kk)) || void 0 === jk ? void 0 : jk[1]) && void 0 !== Rk ? Rk : null
+      }
+      const Nk = .7,
+        vk = /\b(?:change|changes|changing|replace|update|rewrite|edit|reword)\b[^.\n]{0,40}\b(?:message|text|welcome)\b/i,
+        fk = /\b(?:starter|starting|items?|kits?|loot|gear)\b/i;
+
+      function ik(kk, Rk, jk, wk, Uk) {
+        var Ak, Ek;
+        if (null === kk || null === Rk || null === Uk || void 0 === Uk || kk.length > rk.s) return null;
+        const Gk = (null !== (Ak = Uk.messages) && void 0 !== Ak ? Ak : []).filter((kk => !kk.text.includes("\u2026"))),
+          Lk = Vk(Uk.constants),
+          Dk = [];
+        for (const rk of kk.matchAll(/\bapi\.(\w+)\s*\(/g)) {
+          const Rk = rk[1],
+            jk = Object.hasOwn(Qk, Rk) ? Qk[Rk] : void 0,
+            Yk = void 0 === jk ? null : ck(kk, rk.index + rk[0].length),
+            wk = null === Yk || void 0 === jk ? null : yk(Yk[jk], Lk);
+          null !== wk && Dk.push({
+            name: Rk,
+            text: wk
           })
         }
-        if (/\breplace\b/i.test(Pe)) {
-          var He, Xe, de;
-          const ee = null === (He = /`([^`\n]+)`/.exec(Pe)) || void 0 === He || null === (Xe = He[1]) || void 0 === Xe ? void 0 : Xe.replace(/\s+/g, " ").trim(),
-            Ne = void 0 === ee ? void 0 : me.find((Pe => void 0 !== Pe.line && Pe.line.replace(/\s+/g, " ").trim() === ee));
-          return void 0 !== Ne && 1 === ue.length && Ue(Ne.line) === ue[0].name && ne(ue[0].text, Ne.text, we) && te(ue[0].text) !== te(Ne.text) ? {
+        if (/\breplace\b/i.test(Rk)) {
+          var bk, Bk, Ik;
+          const kk = null === (bk = /`([^`\n]+)`/.exec(Rk)) || void 0 === bk || null === (Bk = bk[1]) || void 0 === Bk ? void 0 : Bk.replace(/\s+/g, " ").trim(),
+            jk = void 0 === kk ? void 0 : Gk.find((Rk => void 0 !== Rk.line && Rk.line.replace(/\s+/g, " ").trim() === kk));
+          return void 0 !== jk && 1 === Dk.length && Jk(jk.line) === Dk[0].name && xk(Dk[0].text, jk.text, Nk) && Tk(Dk[0].text) !== Tk(jk.text) ? {
             kind: "sameWords",
-            where: Ne.where,
-            line: null !== (de = Ne.line) && void 0 !== de ? de : null,
-            text: Ne.text
+            where: jk.where,
+            line: null !== (Ik = jk.line) && void 0 !== Ik ? Ik : null,
+            text: jk.text
           } : null
         }
-        const Ve = new Set(Qe.callbacks.map((ee => {
+        const dk = new Set(Uk.callbacks.map((kk => {
             let {
-              name: Pe
-            } = ee;
-            return Pe
+              name: Rk
+            } = kk;
+            return Rk
           }))),
-          Fe = new Set([...Pe.matchAll(qe.d)].map((ee => {
-            let [Pe] = ee;
-            return Pe
-          })).filter((ee => Ve.has(ee))));
-        if (1 !== Fe.size) return null;
-        const Se = [...Fe][0],
-          Ze = me.filter((ee => (0, qe.f)(ee.where) === Se));
+          lk = new Set([...Rk.matchAll(Yk.c)].map((kk => {
+            let [Rk] = kk;
+            return Rk
+          })).filter((kk => dk.has(kk))));
+        if (1 !== lk.size) return null;
+        const Sk = [...lk][0],
+          qk = Gk.filter((kk => (0, Yk.e)(kk.where) === Sk));
         for (const {
-            name: Me,
-            text: qe
+            name: rk,
+            text: Yk
           }
-          of ue) {
-          const ee = Ze.find((ee => Ue(ee.line) === Me && ne(qe, ee.text) && te(qe) !== te(ee.text)));
-          var je;
-          if (void 0 !== ee) return {
+          of Dk) {
+          const kk = qk.find((kk => Jk(kk.line) === rk && xk(Yk, kk.text) && Tk(Yk) !== Tk(kk.text)));
+          var nk;
+          if (void 0 !== kk) return {
             kind: "sameWords",
-            where: ee.where,
-            line: null !== (je = ee.line) && void 0 !== je ? je : null,
-            text: ee.text
+            where: kk.where,
+            line: null !== (nk = kk.line) && void 0 !== nk ? nk : null,
+            text: kk.text
           }
         }
-        const Ke = Ze.find((ee => void 0 !== ee.line && /\bapi\.sendMessage\b/.test(ee.line))),
-          ze = Ee.test(`${null!==Ne&&void 0!==Ne?Ne:""}\n${Ye}`);
-        var We;
-        if ("onPlayerJoin" === Se && void 0 !== Ke && ze && ue.some((ee => {
+        const Kk = qk.find((kk => void 0 !== kk.line && /\bapi\.sendMessage\b/.test(kk.line))),
+          ak = vk.test(`${null!==jk&&void 0!==jk?jk:""}\n${wk}`);
+        var pk;
+        if ("onPlayerJoin" === Sk && void 0 !== Kk && ak && Dk.some((kk => {
             let {
-              name: Pe
-            } = ee;
-            return "sendMessage" === Pe
+              name: Rk
+            } = kk;
+            return "sendMessage" === Rk
           }))) return {
           kind: "secondMessage",
-          where: Ke.where,
-          line: null !== (We = Ke.line) && void 0 !== We ? We : null,
-          text: Ke.text
+          where: Kk.where,
+          line: null !== (pk = Kk.line) && void 0 !== pk ? pk : null,
+          text: Kk.text
         };
-        const ke = (null !== (Le = Qe.calls) && void 0 !== Le ? Le : []).filter((ee => "giveItem" === ee.name && (0, qe.f)(ee.where) === Se && void 0 !== ee.strings[0]));
-        return Te.test(null !== Ne && void 0 !== Ne ? Ne : "") && ee.split("\n").some((ee => /\bapi\.giveItem\s*\(/.test(ee) && null !== Re(ee, Pe, Qe, !0))) && ke.length > 0 ? {
+        const zk = (null !== (Ek = Uk.calls) && void 0 !== Ek ? Ek : []).filter((kk => "giveItem" === kk.name && (0, Yk.e)(kk.where) === Sk && void 0 !== kk.strings[0]));
+        return fk.test(null !== jk && void 0 !== jk ? jk : "") && kk.split("\n").some((kk => /\bapi\.giveItem\s*\(/.test(kk) && null !== Ck(kk, Rk, Uk, !0))) && zk.length > 0 ? {
           kind: "gives",
-          where: Se,
-          items: [...new Set(ke.map((ee => ee.strings[0])))]
+          where: Sk,
+          items: [...new Set(zk.map((kk => kk.strings[0])))]
         } : null
       }
 
-      function ge(ee) {
-        return new Map(ee.flatMap((ee => {
-          var Pe;
+      function Vk(kk) {
+        return new Map(kk.flatMap((kk => {
+          var Rk;
           let {
-            name: Ne,
-            value: Me
-          } = ee;
-          const qe = null === (Pe = /^(["'`])(.*)\1$/.exec(Me)) || void 0 === Pe ? void 0 : Pe[2];
-          return void 0 === qe ? [] : [
-            [Ne, qe]
+            name: jk,
+            value: rk
+          } = kk;
+          const Yk = null === (Rk = /^(["'`])(.*)\1$/.exec(rk)) || void 0 === Rk ? void 0 : Rk[2];
+          return void 0 === Yk ? [] : [
+            [jk, Yk]
           ]
         })))
       }
     },
-    9574: (ee, Pe, Ne) => {
-      Ne.d(Pe, {
-        c: () => qe,
-        d: () => Me,
-        f: () => ye,
-        g: () => Ye,
-        h: () => te
+    9527: (kk, Rk, jk) => {
+      jk.d(Rk, {
+        b: () => Yk,
+        c: () => rk,
+        e: () => Qk,
+        f: () => wk,
+        h: () => Tk
       });
-      const Me = /\b(?:on[A-Z]\w*|tick)\b/g,
-        qe = /tick|loop|update/i;
+      const rk = /\b(?:on[A-Z]\w*|tick)\b/g,
+        Yk = /tick|loop|update/i;
 
-      function ye(ee) {
-        return ee.split(" > ")[0].trim()
+      function Qk(kk) {
+        return kk.split(" > ")[0].trim()
       }
 
-      function Ye(ee) {
-        return ee.replace(/\s*\(\+\d+ more\)\s*$/, "").split(";").map((ee => ee.split(">").map((ee => ee.trim()))))
+      function wk(kk) {
+        return kk.replace(/\s*\(\+\d+ more\)\s*$/, "").split(";").map((kk => kk.split(">").map((kk => kk.trim()))))
       }
 
-      function te(ee) {
-        var Pe;
-        const Ne = ee.trim(),
-          Me = null === (Pe = /^\((.*)\)$/.exec(Ne)) || void 0 === Pe ? void 0 : Pe[1];
-        if (void 0 === Me) return Ne;
-        let qe = 0;
-        for (const ye of Me)
-          if (qe += "(" === ye ? 1 : ")" === ye ? -1 : 0, qe < 0) return Ne;
-        return Me.trim()
+      function Tk(kk) {
+        var Rk;
+        const jk = kk.trim(),
+          rk = null === (Rk = /^\((.*)\)$/.exec(jk)) || void 0 === Rk ? void 0 : Rk[1];
+        if (void 0 === rk) return jk;
+        let Yk = 0;
+        for (const Qk of rk)
+          if (Yk += "(" === Qk ? 1 : ")" === Qk ? -1 : 0, Yk < 0) return jk;
+        return rk.trim()
       }
     },
-    9570: (ee, Pe, Ne) => {
-      Ne.d(Pe, {
-        c: () => Ke,
-        e: () => ze
+    9513: (kk, Rk, jk) => {
+      jk.d(Rk, {
+        c: () => Kk,
+        e: () => ak
       });
-      var Me = Ne(9540),
-        qe = Ne(7932);
-      const ye = /(?:_MS|_MILLIS|_SECS?|_SECONDS|_TIME|_DURATION|_TICKS|[a-z](?:Ms|Millis|Secs?|Seconds|Time|Duration|Ticks))$/,
-        Ye = /(<=|>=|<|>)\s*$/,
-        te = /^\s*(<=|>=|<|>)(?![<>=])/,
-        le = /^\s*(?:$|[)\]};,?:]|&&|\|\||[=!]==?)/,
-        se = /(?:^|[([{};,?:]|&&|\|\||(?:^|[^<>=!])=|[=!]==?|\breturn)\s*$/,
-        Qe = 50,
-        xe = /^(?:now|Date\.now\(\)|\w*(?:[Tt]ime|[Tt]ick)\w*)\s*-\s*[\w$.[\]]+$/;
+      var rk = jk(9469),
+        Yk = jk(7881);
+      const Qk = /(?:_MS|_MILLIS|_SECS?|_SECONDS|_TIME|_DURATION|_TICKS|[a-z](?:Ms|Millis|Secs?|Seconds|Time|Duration|Ticks))$/,
+        wk = /(<=|>=|<|>)\s*$/,
+        Tk = /^\s*(<=|>=|<|>)(?![<>=])/,
+        ck = /^\s*(?:$|[)\]};,?:]|&&|\|\||[=!]==?)/,
+        yk = /(?:^|[([{};,?:]|&&|\|\||(?:^|[^<>=!])=|[=!]==?|\breturn)\s*$/,
+        Uk = 50,
+        Ak = /^(?:now|Date\.now\(\)|\w*(?:[Tt]ime|[Tt]ick)\w*)\s*-\s*[\w$.[\]]+$/;
 
-      function Re(ee) {
-        return ye.test(ee.split(".").pop())
+      function Ck(kk) {
+        return Qk.test(kk.split(".").pop())
       }
 
-      function Le(ee, Pe, Ne) {
-        let Me = 0,
-          qe = Pe;
-        for (; qe >= 0 && qe < ee.length; qe += Ne) {
-          const Pe = ee[qe],
-            ye = 1 === Ne ? ")]}" : "([{";
-          if ((1 === Ne ? "([{" : ")]}").includes(Pe)) Me++;
-          else if (ye.includes(Pe)) {
-            if (0 === Me) break;
-            Me--
-          } else if (0 === Me) {
-            const Me = 1 === Ne ? ee.slice(qe, qe + 2) : ee.slice(qe - 1, qe + 1),
-              ye = ">" === Pe && "=" === ee[qe - 1];
-            if ("&&" === Me || "||" === Me || "?:,;".includes(Pe) || "=" === Pe && "<=" !== Me && ">=" !== Me || ye) break;
-            if ("!" === Pe && -1 === Ne && "=" !== ee[qe + 1]) return null
+      function Ek(kk, Rk, jk) {
+        let rk = 0,
+          Yk = Rk;
+        for (; Yk >= 0 && Yk < kk.length; Yk += jk) {
+          const Rk = kk[Yk],
+            Qk = 1 === jk ? ")]}" : "([{";
+          if ((1 === jk ? "([{" : ")]}").includes(Rk)) rk++;
+          else if (Qk.includes(Rk)) {
+            if (0 === rk) break;
+            rk--
+          } else if (0 === rk) {
+            const rk = 1 === jk ? kk.slice(Yk, Yk + 2) : kk.slice(Yk - 1, Yk + 1),
+              Qk = ">" === Rk && "=" === kk[Yk - 1];
+            if ("&&" === rk || "||" === rk || "?:,;".includes(Rk) || "=" === Rk && "<=" !== rk && ">=" !== rk || Qk) break;
+            if ("!" === Rk && -1 === jk && "=" !== kk[Yk + 1]) return null
           }
         }
-        const ye = (1 === Ne ? ee.slice(Pe, qe) : ee.slice(qe + 1, Pe + 1)).trim();
-        return "" === ye || ye.includes("\u2026") || 0 !== Me ? null : ye
+        const Qk = (1 === jk ? kk.slice(Rk, Yk) : kk.slice(Yk + 1, Rk + 1)).trim();
+        return "" === Qk || Qk.includes("\u2026") || 0 !== rk ? null : Qk
       }
-      const me = {
+      const Gk = {
           bigger: "bigger = lasts longer",
           smaller: "smaller = ends sooner"
         },
-        he = {
+        Lk = {
           bigger: "bigger = waits longer",
           smaller: "smaller = waits less"
         },
-        ue = {
+        Dk = {
           bigger: "bigger = happens more often",
           smaller: "smaller = happens less often"
         },
-        He = /^Math\.random\(\)(?:\s*\*\s*[\w$.]+)?$/;
+        bk = /^Math\.random\(\)(?:\s*\*\s*[\w$.]+)?$/;
 
-      function Xe(ee) {
-        return ee.split(".").pop().replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/)
+      function Bk(kk) {
+        return kk.split(".").pop().replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/)
       }
 
-      function de(ee) {
-        const Pe = Xe(ee);
-        return /^(?:cost|price)$/.test(Pe.at(-1)) ? {
+      function Ik(kk) {
+        const Rk = Bk(kk);
+        return /^(?:cost|price)$/.test(Rk.at(-1)) ? {
           bigger: "bigger = costs more",
           smaller: "smaller = costs less"
-        } : /^(?:need|needed|required)$/.test(Pe[0]) || /^(?:needed|required)$/.test(Pe.at(-1)) ? {
+        } : /^(?:need|needed|required)$/.test(Rk[0]) || /^(?:needed|required)$/.test(Rk.at(-1)) ? {
           bigger: "bigger = players need more",
           smaller: "smaller = players need less"
         } : null
       }
-      const Ve = /^[^;{}()]*\)\s*\{?\s*(?:continue\b|return(?=[ \t]*(?:[;}\n]|$)))/;
-      const Fe = /^(?:[\w$.]*\[1\]|(?:[\w$]+\.)*y)$/,
-        Se = /^(void|height|kill|death|dead|fall|floor|min|max|limit|lava|reset|respawn)$/;
+      const dk = /^[^;{}()]*\)\s*\{?\s*(?:continue\b|return(?=[ \t]*(?:[;}\n]|$)))/;
+      const lk = /^(?:[\w$.]*\[1\]|(?:[\w$]+\.)*y)$/,
+        Sk = /^(void|height|kill|death|dead|fall|floor|min|max|limit|lava|reset|respawn)$/;
 
-      function Ze(ee, Pe, Ne) {
-        let Me = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-          ye = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-          Ye = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        if (Pe.length > Qe) return null;
-        if (Me) return {
-          hint: `a bigger ${ee} makes \`${Pe}\` true later, so it lasts longer`,
-          ...me
+      function qk(kk, Rk, jk) {
+        let rk = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          Yk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+          Qk = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+          wk = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        if (Rk.length > Uk) return null;
+        if (rk) return {
+          hint: `a bigger ${kk} makes \`${Rk}\` true later, so it lasts longer`,
+          ...Gk
         };
-        const te = `a bigger ${ee} makes \`${Pe}\` true ${Ne?"more":"less"} often`,
-          le = function(ee, Pe, Ne, Me) {
-            var qe, ye;
-            if (null === Pe || ! function(ee) {
-                const Pe = Xe(ee);
-                return Pe.includes("void") || Pe.includes("height") || "y" === Pe.at(-1) && Pe.some((ee => Se.test(ee)))
-              }(ee) || !Fe.test(Pe)) return null;
-            const [Ye, te] = Me ? ["sooner", "later"] : ["later", "sooner"], le = null !== Ne && /^-?\d+(?:\.\d+)?$/.test(Ne.trim()) ? Number(Ne) : null, se = null !== (qe = null === Ne || void 0 === Ne || null === (ye = Ne.trim().split(".")[1]) || void 0 === ye ? void 0 : ye.length) && void 0 !== qe ? qe : 0, Qe = ee => Number(((null !== le && void 0 !== le ? le : 0) + ee).toFixed(se)), xe = null === le ? "" : ` (${Qe(3)} ${Ye} than ${le}, ${Qe(-3)} ${te})`;
+        const Tk = `a bigger ${kk} makes \`${Rk}\` true ${jk?"more":"less"} often`,
+          ck = function(kk, Rk, jk, rk) {
+            var Yk, Qk;
+            if (null === Rk || ! function(kk) {
+                const Rk = Bk(kk);
+                return Rk.includes("void") || Rk.includes("height") || "y" === Rk.at(-1) && Rk.some((kk => Sk.test(kk)))
+              }(kk) || !lk.test(Rk)) return null;
+            const [wk, Tk] = rk ? ["sooner", "later"] : ["later", "sooner"], ck = null !== jk && /^-?\d+(?:\.\d+)?$/.test(jk.trim()) ? Number(jk) : null, yk = null !== (Yk = null === jk || void 0 === jk || null === (Qk = jk.trim().split(".")[1]) || void 0 === Qk ? void 0 : Qk.length) && void 0 !== Yk ? Yk : 0, Uk = kk => Number(((null !== ck && void 0 !== ck ? ck : 0) + kk).toFixed(yk)), Ak = null === ck ? "" : ` (${Uk(3)} ${wk} than ${ck}, ${Uk(-3)} ${Tk})`;
             return {
-              bigger: `higher = players are caught ${Ye}`,
-              smaller: `lower = players are caught ${te}`,
-              example: xe
+              bigger: `higher = players are caught ${wk}`,
+              smaller: `lower = players are caught ${Tk}`,
+              example: Ak
             }
-          }(ee, qe, ye, Ne !== Ye);
-        var se;
-        return null === le ? Ne && null !== qe && He.test(qe) ? {
-          hint: te,
-          ...ue
+          }(kk, Yk, Qk, jk !== wk);
+        var yk;
+        return null === ck ? jk && null !== Yk && bk.test(Yk) ? {
+          hint: Tk,
+          ...Dk
         } : {
-          hint: te,
-          ...null !== (se = de(ee)) && void 0 !== se ? se : {
+          hint: Tk,
+          ...null !== (yk = Ik(kk)) && void 0 !== yk ? yk : {
             bigger: null,
             smaller: null
           }
         } : {
-          hint: `${te}: ${le.bigger}${le.example}`,
-          bigger: le.bigger,
-          smaller: le.smaller
+          hint: `${Tk}: ${ck.bigger}${ck.example}`,
+          bigger: ck.bigger,
+          smaller: ck.smaller
         }
       }
 
-      function je(ee, Pe) {
-        const Ne = (0, Me.f)(ee);
-        if (function(ee, Pe) {
-            const Ne = new RegExp(`^\\s*${(0,Me.f)(ee)}\\s*(?:\\*\\s*\\d+\\s*)?$`);
-            return [...Pe.matchAll(/\bsetTimeout\s*\(/g)].some((ee => {
-              const Me = function(ee, Pe) {
-                let Ne = 0,
-                  Me = null,
-                  qe = -1;
-                for (let ye = Pe; ye < ee.length; ye++) {
-                  const Pe = ee[ye];
-                  if (null !== Me) "\\" === Pe ? ye++ : Pe === Me && (Me = null);
-                  else if ('"' === Pe || "'" === Pe || "`" === Pe) Me = Pe;
-                  else if ("([{".includes(Pe)) Ne++;
-                  else if (")]}".includes(Pe)) {
-                    if (0 === Ne) return -1 === qe ? null : ee.slice(qe + 1, ye);
-                    Ne--
-                  } else "," === Pe && 0 === Ne && (qe = ye)
+      function nk(kk, Rk) {
+        const jk = (0, rk.e)(kk);
+        if (function(kk, Rk) {
+            const jk = new RegExp(`^\\s*${(0,rk.e)(kk)}\\s*(?:\\*\\s*\\d+\\s*)?$`);
+            return [...Rk.matchAll(/\bsetTimeout\s*\(/g)].some((kk => {
+              const rk = function(kk, Rk) {
+                let jk = 0,
+                  rk = null,
+                  Yk = -1;
+                for (let Qk = Rk; Qk < kk.length; Qk++) {
+                  const Rk = kk[Qk];
+                  if (null !== rk) "\\" === Rk ? Qk++ : Rk === rk && (rk = null);
+                  else if ('"' === Rk || "'" === Rk || "`" === Rk) rk = Rk;
+                  else if ("([{".includes(Rk)) jk++;
+                  else if (")]}".includes(Rk)) {
+                    if (0 === jk) return -1 === Yk ? null : kk.slice(Yk + 1, Qk);
+                    jk--
+                  } else "," === Rk && 0 === jk && (Yk = Qk)
                 }
                 return null
-              }(Pe, ee.index + ee[0].length);
-              return null !== Me && Ne.test(Me)
+              }(Rk, kk.index + kk[0].length);
+              return null !== rk && jk.test(rk)
             }))
-          }(ee, Pe)) return {
-          hint: `a bigger ${ee} makes the wait before it runs longer`,
-          ...he
+          }(kk, Rk)) return {
+          hint: `a bigger ${kk} makes the wait before it runs longer`,
+          ...Lk
         };
-        const qe = new RegExp(`\\b(?:now|Date\\.now\\(\\)|\\w*(?:[Tt]ime|[Tt]ick)\\w*)\\s*\\+\\s*\\(?(?:[^+-]*[^+\\-\\w$.])?${Ne}(?![\\w$])(?!\\s*[/-])`);
-        return Re(ee) && qe.test(Pe) ? {
-          hint: `a bigger ${ee} makes it last longer`,
-          ...me
+        const Yk = new RegExp(`\\b(?:now|Date\\.now\\(\\)|\\w*(?:[Tt]ime|[Tt]ick)\\w*)\\s*\\+\\s*\\(?(?:[^+-]*[^+\\-\\w$.])?${jk}(?![\\w$])(?!\\s*[/-])`);
+        return Ck(kk) && Yk.test(Rk) ? {
+          hint: `a bigger ${kk} makes it last longer`,
+          ...Gk
         } : null
       }
 
-      function Ke(ee, Pe) {
-        var Ne;
-        return null !== (Ne = function(ee, Pe, Ne) {
-          const ye = `${(0,Me.f)(ee)}(?![\\w$])`,
-            Qe = ee => (0, qe.h)(ee, new RegExp(ye), qe.n).length > 0;
-          for (const Me of (0, qe.h)(Pe, new RegExp(ye, "g"), qe.n)) {
-            const ye = Pe.slice(0, Me.index),
-              me = Pe.slice(Me.index + ee.length),
-              he = (0, qe.h)(ye, Ye, (0, qe.m)("<>=!"))[0];
-            if (void 0 !== he && le.test(me)) {
-              const Me = he[1],
-                qe = Le(Pe, ye.length - he[0].length - 1, -1);
-              if (null !== qe && !Qe(qe)) {
-                const Pe = Me.startsWith(">") && Re(ee) && xe.test(qe);
-                return Ze(ee, `${qe} ${Me} ${ee}`, Me.startsWith("<"), Pe, qe, Ne, Ve.test(me))
+      function Kk(kk, Rk) {
+        var jk;
+        return null !== (jk = function(kk, Rk, jk) {
+          const Qk = `${(0,rk.e)(kk)}(?![\\w$])`,
+            Uk = kk => (0, Yk.e)(kk, new RegExp(Qk), Yk.k).length > 0;
+          for (const rk of (0, Yk.e)(Rk, new RegExp(Qk, "g"), Yk.k)) {
+            const Qk = Rk.slice(0, rk.index),
+              Gk = Rk.slice(rk.index + kk.length),
+              Lk = (0, Yk.e)(Qk, wk, (0, Yk.i)("<>=!"))[0];
+            if (void 0 !== Lk && ck.test(Gk)) {
+              const rk = Lk[1],
+                Yk = Ek(Rk, Qk.length - Lk[0].length - 1, -1);
+              if (null !== Yk && !Uk(Yk)) {
+                const Rk = rk.startsWith(">") && Ck(kk) && Ak.test(Yk);
+                return qk(kk, `${Yk} ${rk} ${kk}`, rk.startsWith("<"), Rk, Yk, jk, dk.test(Gk))
               }
             }
-            const ue = te.exec(me);
-            if (null !== ue && se.test(ye)) {
-              const qe = ue[1],
-                ye = Le(Pe, Me.index + ee.length + ue[0].length, 1);
-              if (null !== ye && !Qe(ye)) return Ze(ee, `${ee} ${qe} ${ye}`, qe.startsWith(">"), !1, ye, Ne, Ve.test(me))
+            const Dk = Tk.exec(Gk);
+            if (null !== Dk && yk.test(Qk)) {
+              const Yk = Dk[1],
+                Qk = Ek(Rk, rk.index + kk.length + Dk[0].length, 1);
+              if (null !== Qk && !Uk(Qk)) return qk(kk, `${kk} ${Yk} ${Qk}`, Yk.startsWith(">"), !1, Qk, jk, dk.test(Gk))
             }
           }
           return null
-        }(ee, Pe, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) && void 0 !== Ne ? Ne : je(ee, Pe)
+        }(kk, Rk, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) && void 0 !== jk ? jk : nk(kk, Rk)
       }
 
-      function ze(ee, Pe) {
-        var Ne, Me;
-        return null !== (Ne = null === (Me = Ke(ee, Pe, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) || void 0 === Me ? void 0 : Me.hint) && void 0 !== Ne ? Ne : null
+      function ak(kk, Rk) {
+        var jk, rk;
+        return null !== (jk = null === (rk = Kk(kk, Rk, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) || void 0 === rk ? void 0 : rk.hint) && void 0 !== jk ? jk : null
       }
     },
-    9566: (ee, Pe, Ne) => {
-        Ne.d(Pe, {
-          B: () => ce,
-          D: () => ne,
-          F: () => he,
-          G: () => ue,
-          H: () => re,
-          L: () => Xe,
-          c: () => me,
-          e: () => Qe,
-          g: () => ge,
-          h: () => we,
-          l: () => le,
-          p: () => De,
-          t: () => ve,
-          x: () => Se
+    9508: (kk, Rk, jk) => {
+        jk.d(Rk, {
+          C: () => xk,
+          D: () => Lk,
+          E: () => Dk,
+          H: () => uk,
+          L: () => Bk,
+          e: () => Gk,
+          i: () => Uk,
+          l: () => Vk,
+          m: () => Nk,
+          o: () => ck,
+          r: () => Fk,
+          t: () => Zk,
+          x: () => Sk,
+          z: () => Ok
         });
-        var Me = Ne(9570),
-          qe = Ne(9572),
-          ye = Ne(9576);
-        const Ye = /[\u00ad\u061c\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]/g,
-          te = /[\u0000-\u001f\u007f-\u009f]/g;
+        var rk = jk(9513),
+          Yk = jk(9522),
+          Qk = jk(9529);
+        const wk = /[\u00ad\u061c\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]/g,
+          Tk = /[\u0000-\u001f\u007f-\u009f]/g;
 
-        function le(ee, Pe) {
-          const Ne = ee.replace(Ye, "").replace(te, " ").replace(/\s+/g, " ").trim();
-          return Ne.length > Pe ? `${se(Ne,Pe-1).trimEnd()}\u2026` : Ne
+        function ck(kk, Rk) {
+          const jk = kk.replace(wk, "").replace(Tk, " ").replace(/\s+/g, " ").trim();
+          return jk.length > Rk ? `${yk(jk,Rk-1).trimEnd()}\u2026` : jk
         }
 
-        function se(ee, Pe) {
-          const Ne = ee.charCodeAt(Pe - 1);
-          return ee.slice(0, Ne >= 55296 && Ne <= 56319 ? Pe - 1 : Pe)
+        function yk(kk, Rk) {
+          const jk = kk.charCodeAt(Rk - 1);
+          return kk.slice(0, jk >= 55296 && jk <= 56319 ? Rk - 1 : Rk)
         }
 
-        function Qe(ee, Pe) {
-          return ee.length <= Pe ? ee : `${se(ee,Math.max(0,Pe-1))}\u2026`
+        function Uk(kk, Rk) {
+          return kk.length <= Rk ? kk : `${yk(kk,Math.max(0,Rk-1))}\u2026`
         }
-        const xe = /\b(updated?s?|upd|patch(es|ed)?|changelog|changes?|version|v\d+(\.\d+)*|\d+\.\d+(\.\d+)?|added|adds|new:|fixed|fix(es)?|bug ?fix(es)?|nerf(ed)?|buff(ed)?|removed|reworked|hotfix)\b/gi,
-          Re = /^\W*(new )?(update|upd|patch|changelog|v\d|\d+\.\d+|added|fixed|removed|hotfix)/i,
-          Le = /\b(play(ers?|ing)?|collect|survive|build|fight|win|escape|explore|parkour|obby|levels?|race|shoot|kill|teams?|rounds?|maps?|quests?|find|reach|beat|jump|defend|craft|mine|farm|trade|battle|pvp|tycoon|simulator|story|adventure|puzzle|horror|friends)\b/gi;
+        const Ak = /\b(updated?s?|upd|patch(es|ed)?|changelog|changes?|version|v\d+(\.\d+)*|\d+\.\d+(\.\d+)?|added|adds|new:|fixed|fix(es)?|bug ?fix(es)?|nerf(ed)?|buff(ed)?|removed|reworked|hotfix)\b/gi,
+          Ck = /^\W*(new )?(update|upd|patch|changelog|v\d|\d+\.\d+|added|fixed|removed|hotfix)/i,
+          Ek = /\b(play(ers?|ing)?|collect|survive|build|fight|win|escape|explore|parkour|obby|levels?|race|shoot|kill|teams?|rounds?|maps?|quests?|find|reach|beat|jump|defend|craft|mine|farm|trade|battle|pvp|tycoon|simulator|story|adventure|puzzle|horror|friends)\b/gi;
 
-        function me(ee) {
-          var Pe, Ne, Me, qe;
-          const ye = le(ee, 1 / 0);
-          if ("" === ye) return "empty";
-          const Ye = null !== (Pe = null === (Ne = ye.match(xe)) || void 0 === Ne ? void 0 : Ne.length) && void 0 !== Pe ? Pe : 0,
-            te = null !== (Me = null === (qe = ye.match(Le)) || void 0 === qe ? void 0 : qe.length) && void 0 !== Me ? Me : 0;
-          return Ye > 0 && (Re.test(ye) ? Ye >= te : Ye >= 2 && Ye > te) ? "updateNotes" : "description"
-        }
-
-        function he(ee) {
-          return `game-text-${ee}`
+        function Gk(kk) {
+          var Rk, jk, rk, Yk;
+          const Qk = ck(kk, 1 / 0);
+          if ("" === Qk) return "empty";
+          const wk = null !== (Rk = null === (jk = Qk.match(Ak)) || void 0 === jk ? void 0 : jk.length) && void 0 !== Rk ? Rk : 0,
+            Tk = null !== (rk = null === (Yk = Qk.match(Ek)) || void 0 === Yk ? void 0 : Yk.length) && void 0 !== rk ? rk : 0;
+          return wk > 0 && (Ck.test(Qk) ? wk >= Tk : wk >= 2 && wk > Tk) ? "updateNotes" : "description"
         }
 
-        function ue() {
+        function Lk(kk) {
+          return `game-text-${kk}`
+        }
+
+        function Dk() {
           return Array.from({
             length: 6
           }, (() => String.fromCharCode(97 + Math.floor(26 * Math.random())))).join("")
         }
-        const He = /<\s*\/?\s*game-text[^>]*>|game-text-[a-z0-9]*/gi;
+        const bk = /<\s*\/?\s*game-text[^>]*>|game-text-[a-z0-9]*/gi;
 
-        function Xe(ee, Pe) {
-          let Ne = Pe;
-          for (let Me = ""; Ne !== Me;) Me = Ne, Ne = Ne.replace(He, "");
-          return `<${ee}>\n${Ne}\n</${ee}>`
+        function Bk(kk, Rk) {
+          let jk = Rk;
+          for (let rk = ""; jk !== rk;) rk = jk, jk = jk.replace(bk, "");
+          return `<${kk}>\n${jk}\n</${kk}>`
         }
-        const de = {
+        const Ik = {
             sources: .08,
             events: .38,
             codeOnlyEvents: .08,
@@ -676,249 +676,249 @@ export const modules = {
             constants: .1,
             notes: .04
           },
-          Ve = .15,
-          Fe = 100,
-          Se = "Messages my game sends";
+          dk = .15,
+          lk = 100,
+          Sk = "Messages my game sends";
 
-        function Ze(ee) {
-          return ee.map((ee => {
+        function qk(kk) {
+          return kk.map((kk => {
                 let {
-                  text: Pe,
-                  where: Ne,
-                  line: Me
-                } = ee;
-                return void 0 === Me ? `- ${Ne}: ${JSON.stringify(Qe(Pe,Fe))}` : `- ${Ne}, current line ${qe=Me,qe.includes("`")?`\`\` ${qe} \`\``: `\`${qe}\``
+                  text: Rk,
+                  where: jk,
+                  line: rk
+                } = kk;
+                return void 0 === rk ? `- ${jk}: ${JSON.stringify(Uk(Rk,lk))}` : `- ${jk}, current line ${Yk=rk,Yk.includes("`")?`\`\` ${Yk} \`\``: `\`${Yk}\``
               }
-              `;var qe}))}const je=/[<>*/%+]|-\s*[\w(]|[!=]==?/,Ke=.2;function ze(ee){return ee>=1e3?Math.round(ee/100)/10+"k":String(ee)}function We(ee,Pe){return ee.length>Pe?`
+              `;var Yk}))}const nk=/[<>*/%+]|-\s*[\w(]|[!=]==?/,Kk=.2;function ak(kk){return kk>=1e3?Math.round(kk/100)/10+"k":String(kk)}function pk(kk,Rk){return kk.length>Rk?`
               $ {
-                se(ee, Pe - 2)
+                yk(kk, Rk - 2)
               }
               \u2026.
-              `:ee}function ke(ee,Pe,Ne){const Me=[];let qe=0;for(const[ye,Ye]of ee.entries()){const te=ee.length-ye-1,le=te>0?Ne(te).length+1:0;if(qe+Ye.length+1+le>Pe){const qe=ee.length-ye;return 0===Me.length&&Ne(qe).length>Pe?[]:[...Me,Ne(qe)]}Me.push(Ye),qe+=Ye.length+1}return Me}const De=new Map([["tick","every game tick, many times a second"],["onPlayerJoin","when a player joins"],["onPlayerLeave","when a player leaves"],["onPlayerJump","when a player jumps"],["onRespawnRequest","when a player respawns"],["playerCommand","when a player types a /command"],["onPlayerChat","when a player chats"],["onPlayerAttemptChangeBlock","when a player tries to place or break a block"],["onPlayerChangeBlock","when a player places or breaks a block"],["onPlayerDropItem","when a player drops an item"],["onPlayerPickedUpItem","when a player picks up an item"],["onPlayerSelectInventorySlot","when a player picks a hotbar slot"],["onBlockStand","when a player stands on a block"],["onBlockStandStart","when a player steps onto a block"],["onBlockStandStop","when a player steps off a block"],["onPlayerCraft","when a player crafts"],["onPlayerOpenedChest","when a player opens a chest"],["onPlayerAttemptAltAction","when a player tries to right-click"],["onPlayerAltAction","when a player right-clicks"],["onPlayerClick","when a player clicks"],["onWorldChangeBlock","when a block changes"],["onPlayerAttack","when a player attacks"],["onPlayerDamagingOtherPlayer","when a player hits another player"],["onPlayerDamagingMob","when a player hits a mob"],["onMobDamagingPlayer","when a mob hits a player"],["onAttemptKillPlayer","when a player is about to die"],["onPlayerKilledOtherPlayer","when a player kills another player"],["onMobKilledPlayer","when a mob kills a player"],["onPlayerKilledMob","when a player kills a mob"],["onPlayerUsedThrowable","when a player throws something"],["onPlayerFinishChargingItem","when a player finishes eating or charging an item"],["onPlayerFinishQTE","when a player finishes a quick-time event"],["onPlayerToggledShopMenu","when a player opens or closes the shop"],["onPlayerBoughtShopItem","when a player buys from the shop"],["onPlayerPressedButton","when a player presses a custom button"],["onPlayerPlayedEmote","when a player emotes"],["onPlayerEnteredVehicle","when a player gets in a vehicle"],["onTouchscreenActionButton","when a player taps the touchscreen action button"],["onTaskClaimed","when a player claims a task"]]),Je=[{callback:"onPlayerJoin",action:"joining",params:["playerId"]},{callback:"tick",action:"timers",params:[]},{callback:"onRespawnRequest",action:"respawning",params:["playerId"],pattern:/death|die|dead|respawn|void|lava|fall/i},{callback:"onPlayerKilledMob",action:"mob kills",params:["attackingPlayer","killedMob"],pattern:/mob|zombie|monster|boss/i},{callback:"onPlayerKilledOtherPlayer",action:"player kills",params:["attackingPlayer","killedPlayer"],pattern:/pvp|duel|player_?kill|elimination/i},{callback:"onPlayerChat",action:"only chat",params:["playerId","chatMessage"],isOnlyDefined:!0},{callback:"playerCommand",action:"only /commands",params:["playerId","command"],isOnlyDefined:!0}],ve=Object.fromEntries(Je.map((ee=>{let{callback:Pe,params:Ne}=ee;return[Pe,Ne]}))),pe=2;function Ae(ee,Pe){const Ne=[];for(const Me of(null!==Pe&&void 0!==Pe?Pe:[]).slice(0,pe)){if(null===Me)break;Ne.push(Me)}return 0===Ne.length?ee:`
+              `:kk}function zk(kk,Rk,jk){const rk=[];let Yk=0;for(const[Qk,wk]of kk.entries()){const Tk=kk.length-Qk-1,ck=Tk>0?jk(Tk).length+1:0;if(Yk+wk.length+1+ck>Rk){const Yk=kk.length-Qk;return 0===rk.length&&jk(Yk).length>Rk?[]:[...rk,jk(Yk)]}rk.push(wk),Yk+=wk.length+1}return rk}const Fk=new Map([["tick","every game tick, many times a second"],["onPlayerJoin","when a player joins"],["onPlayerLeave","when a player leaves"],["onPlayerJump","when a player jumps"],["onRespawnRequest","when a player respawns"],["playerCommand","when a player types a /command"],["onPlayerChat","when a player chats"],["onPlayerAttemptChangeBlock","when a player tries to place or break a block"],["onPlayerChangeBlock","when a player places or breaks a block"],["onPlayerDropItem","when a player drops an item"],["onPlayerPickedUpItem","when a player picks up an item"],["onPlayerSelectInventorySlot","when a player picks a hotbar slot"],["onBlockStand","when a player stands on a block"],["onBlockStandStart","when a player steps onto a block"],["onBlockStandStop","when a player steps off a block"],["onPlayerCraft","when a player crafts"],["onPlayerOpenedChest","when a player opens a chest"],["onPlayerAttemptAltAction","when a player tries to right-click"],["onPlayerAltAction","when a player right-clicks"],["onPlayerClick","when a player clicks"],["onWorldChangeBlock","when a block changes"],["onPlayerAttack","when a player attacks"],["onPlayerDamagingOtherPlayer","when a player hits another player"],["onPlayerDamagingMob","when a player hits a mob"],["onMobDamagingPlayer","when a mob hits a player"],["onAttemptKillPlayer","when a player is about to die"],["onPlayerKilledOtherPlayer","when a player kills another player"],["onMobKilledPlayer","when a mob kills a player"],["onPlayerKilledMob","when a player kills a mob"],["onPlayerUsedThrowable","when a player throws something"],["onPlayerFinishChargingItem","when a player finishes eating or charging an item"],["onPlayerFinishQTE","when a player finishes a quick-time event"],["onPlayerToggledShopMenu","when a player opens or closes the shop"],["onPlayerBoughtShopItem","when a player buys from the shop"],["onPlayerPressedButton","when a player presses a custom button"],["onPlayerPlayedEmote","when a player emotes"],["onPlayerEnteredVehicle","when a player gets in a vehicle"],["onTouchscreenActionButton","when a player taps the touchscreen action button"],["onTaskClaimed","when a player claims a task"]]),Hk=[{callback:"onPlayerJoin",action:"joining",params:["playerId"]},{callback:"tick",action:"timers",params:[]},{callback:"onRespawnRequest",action:"respawning",params:["playerId"],pattern:/death|die|dead|respawn|void|lava|fall/i},{callback:"onPlayerKilledMob",action:"mob kills",params:["attackingPlayer","killedMob"],pattern:/mob|zombie|monster|boss/i},{callback:"onPlayerKilledOtherPlayer",action:"player kills",params:["attackingPlayer","killedPlayer"],pattern:/pvp|duel|player_?kill|elimination/i},{callback:"onPlayerChat",action:"only chat",params:["playerId","chatMessage"],isOnlyDefined:!0},{callback:"playerCommand",action:"only /commands",params:["playerId","command"],isOnlyDefined:!0}],Zk=Object.fromEntries(Hk.map((kk=>{let{callback:Rk,params:jk}=kk;return[Rk,jk]}))),tk=2;function Xk(kk,Rk){const jk=[];for(const rk of(null!==Rk&&void 0!==Rk?Rk:[]).slice(0,tk)){if(null===rk)break;jk.push(rk)}return 0===jk.length?kk:`
               $ {
-                ee
+                kk
               }($ {
-                Ne.join(", ")
-              })`}function ne(ee,Pe){let Ne=arguments.length>2&&void 0!==arguments[2]&&arguments[2];const Me=new Map(ee.callbacks.map((ee=>{let{name:Pe,params:Ne}=ee;return[Pe,Ne]}))),qe=[...Pe,...Me.keys()].join(" "),ye=Je.filter((ee=>{let{callback:Pe,pattern:ye,isOnlyDefined:Ye}=ee;return(!Ne||"tick"!==Pe)&&(Me.has(Pe)||!0!==Ye&&(void 0===ye||ye.test(qe)))})),Ye=we(ee),te=ye.map((ee=>{let{callback:Pe,action:Ne,params:qe}=ee;const ye=Me.has(Pe),te=Me.get(Pe),le=Ae(Pe,ye?te:qe),se=ye&&0===(null===te||void 0===te?void 0:te.length)&&qe.length>0?`, add its parameter$ {
-                1 === qe.length ? "" : "s"
+                jk.join(", ")
+              })`}function xk(kk,Rk){let jk=arguments.length>2&&void 0!==arguments[2]&&arguments[2];const rk=new Map(kk.callbacks.map((kk=>{let{name:Rk,params:jk}=kk;return[Rk,jk]}))),Yk=[...Rk,...rk.keys()].join(" "),Qk=Hk.filter((kk=>{let{callback:Rk,pattern:Qk,isOnlyDefined:wk}=kk;return(!jk||"tick"!==Rk)&&(rk.has(Rk)||!0!==wk&&(void 0===Qk||Qk.test(Yk)))})),wk=Nk(kk),Tk=Qk.map((kk=>{let{callback:Rk,action:jk,params:Yk}=kk;const Qk=rk.has(Rk),Tk=rk.get(Rk),ck=Xk(Rk,Qk?Tk:Yk),yk=Qk&&0===(null===Tk||void 0===Tk?void 0:Tk.length)&&Yk.length>0?`, add its parameter$ {
+                1 === Yk.length ? "" : "s"
               }
               $ {
-                qe.join(", ")
+                Yk.join(", ")
               }
               `:"";return`
               $ {
-                le
+                ck
               }($ {
-                  Ne
+                  jk
                 }
                 $ {
-                  ye || Ye ? "" : ", not in my code yet"
+                  Qk || wk ? "" : ", not in my code yet"
                 }
                 $ {
-                  se
-                })`})),le=Ne?"Never put code in tick: it runs many times a second.":"Code in tick runs many times a second, with no player: prefer an event's callback, or loop over api.getPlayerIds() with a check.";return`
+                  yk
+                })`})),ck=jk?"Never put code in tick: it runs many times a second.":"Code in tick runs many times a second, with no player: prefer an event's callback, or loop over api.getPlayerIds() with a check.";return`
               Code goes in the callback
               for what it does, naming its parameters as here: $ {
-                te.join(", ")
+                Tk.join(", ")
               }.$ {
-                le
+                ck
               }
-              Prefer changing what my game already has: a callback, a message, a constant.World Code has no setTimeout: for an idea after some minutes, write no timer code; use a sign, a message on an event my game has, or a constant.Keep each player 's state keyed by player id, never one flag.`}const Ue=/past \d+k characters|don'
+              Prefer changing what my game already has: a callback, a message, a constant.World Code has no setTimeout: for an idea after some minutes, write no timer code; use a sign, a message on an event my game has, or a constant.Keep each player 's state keyed by player id, never one flag.`}const Jk=/past \d+k characters|don'
               t parse / ;
 
-              function we(ee) {
-                return ee.omitted.some((ee => Ue.test(ee)))
+              function Nk(kk) {
+                return kk.omitted.some((kk => Jk.test(kk)))
               }
-              const Ee = new Set(["onPlayerJoin", "onPlayerLeave", "doPeriodicSave", "onClose"]), Te = /%|interval|Date\.now|elapsed|timer|every|lastLog|lastSave/i, oe = /snapshot|balance|heartbeat|periodic|autosave/i;
+              const vk = new Set(["onPlayerJoin", "onPlayerLeave", "doPeriodicSave", "onClose"]), fk = /%|interval|Date\.now|elapsed|timer|every|lastLog|lastSave/i, ik = /snapshot|balance|heartbeat|periodic|autosave/i;
 
-              function ge(ee, Pe, Ne) {
-                var Me;
-                const qe = (null !== (Me = null === Ne || void 0 === Ne ? void 0 : Ne.events) && void 0 !== Me ? Me : []).filter((Pe => Pe.isLiteralType && Pe.eventType.toLowerCase() === ee.toLowerCase()));
-                return qe.length > 0 && qe.every((ee => {
+              function Vk(kk, Rk, jk) {
+                var rk;
+                const Yk = (null !== (rk = null === jk || void 0 === jk ? void 0 : jk.events) && void 0 !== rk ? rk : []).filter((Rk => Rk.isLiteralType && Rk.eventType.toLowerCase() === kk.toLowerCase()));
+                return Yk.length > 0 && Yk.every((kk => {
                   let {
-                    where: Pe,
-                    guard: Ne
-                  } = ee;
-                  const Me = Pe.split(" > ")[0];
-                  return Ee.has(Me) || "tick" === Pe && (null === Ne || Te.test(Ne))
-                })) ? "timed" : oe.test(ee) || oe.test(Pe) ? "named" : null
+                    where: Rk,
+                    guard: jk
+                  } = kk;
+                  const rk = Rk.split(" > ")[0];
+                  return vk.has(rk) || "tick" === Rk && (null === jk || fk.test(jk))
+                })) ? "timed" : ik.test(kk) || ik.test(Rk) ? "named" : null
               }
 
-              function Ge(ee) {
-                return `fires when: ${ee.where}${null===ee.guard?"":` if ${ee.guard}`}`
+              function sk(kk) {
+                return `fires when: ${kk.where}${null===kk.guard?"":` if ${kk.guard}`}`
               }
 
-              function re(ee, Pe, Ne) {
-                var qe;
-                let Ye = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Pe.length;
-                const te = ee => Math.floor(Ne * de[ee]),
-                  le = [],
-                  se = ee.sources.map((ee => `${ee.name} (${ze(ee.chars)} characters)`)),
-                  xe = `Code: ${ze(ee.totalChars)} characters, ${ee.codeBlockCount} code block${1===ee.codeBlockCount?"":"s"}, ${ee.style}. Largest: ${se.join(", ")}.`;
-                le.push(We(xe, te("sources")));
-                const Re = new Map;
-                for (const Me of ee.events) {
-                  var Le;
-                  const ee = Me.isLiteralType ? Me.eventType : `(${Me.eventType})`;
-                  Re.set(ee, [...null !== (Le = Re.get(ee)) && void 0 !== Le ? Le : [], Me])
+              function uk(kk, Rk, jk) {
+                var Yk;
+                let wk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Rk.length;
+                const Tk = kk => Math.floor(jk * Ik[kk]),
+                  ck = [],
+                  yk = kk.sources.map((kk => `${kk.name} (${ak(kk.chars)} characters)`)),
+                  Ak = `Code: ${ak(kk.totalChars)} characters, ${kk.codeBlockCount} code block${1===kk.codeBlockCount?"":"s"}, ${kk.style}. Largest: ${yk.join(", ")}.`;
+                ck.push(pk(Ak, Tk("sources")));
+                const Ck = new Map;
+                for (const rk of kk.events) {
+                  var Ek;
+                  const kk = rk.isLiteralType ? rk.eventType : `(${rk.eventType})`;
+                  Ck.set(kk, [...null !== (Ek = Ck.get(kk)) && void 0 !== Ek ? Ek : [], rk])
                 }
-                const me = new Map([...Re].map((ee => {
-                    let [Pe, Ne] = ee;
-                    return [Pe.toLowerCase(), {
-                      eventType: Pe,
-                      events: Ne
+                const Gk = new Map([...Ck].map((kk => {
+                    let [Rk, jk] = kk;
+                    return [Rk.toLowerCase(), {
+                      eventType: Rk,
+                      events: jk
                     }]
                   }))),
-                  he = new Set;
-                let ue = !1;
-                const He = ee => {
-                    const Pe = Re.has(ee) ? {
-                      eventType: ee,
-                      events: Re.get(ee)
-                    } : me.get(ee.toLowerCase());
-                    return void 0 === Pe ? ue = !0 : he.add(Pe.eventType), Pe
+                  Lk = new Set;
+                let Dk = !1;
+                const bk = kk => {
+                    const Rk = Ck.has(kk) ? {
+                      eventType: kk,
+                      events: Ck.get(kk)
+                    } : Gk.get(kk.toLowerCase());
+                    return void 0 === Rk ? Dk = !0 : Lk.add(Rk.eventType), Rk
                   },
-                  Xe = Pe.slice(0, Ye).map((ee => {
+                  Bk = Rk.slice(0, wk).map((kk => {
                     let {
-                      eventType: Pe
-                    } = ee;
-                    const Ne = He(Pe);
-                    return void 0 === Ne ? `- ${Pe}: not in the current code` : `- ${Pe}: ${function(ee){const Pe=ee.map(Ge),Ne=[...new Set(ee.flatMap((ee=>null===ee.numberExpression?[]:[ee.numberExpression])))],Me=[...new Set(ee.flatMap((ee=>null===ee.valueExpression?[]:[ee.valueExpression])))];return[...Pe,...Me.length>0?[`value = ${Me.join(" or ")}`]:[],...Ne.length>0?[`number = ${Ne.join(" or ")}`]:[],...ee.some((ee=>!ee.hasPosition))?[]:["with a position"]].join("; ")}(Ne.events)}`
+                      eventType: Rk
+                    } = kk;
+                    const jk = bk(Rk);
+                    return void 0 === jk ? `- ${Rk}: not in the current code` : `- ${Rk}: ${function(kk){const Rk=kk.map(sk),jk=[...new Set(kk.flatMap((kk=>null===kk.numberExpression?[]:[kk.numberExpression])))],rk=[...new Set(kk.flatMap((kk=>null===kk.valueExpression?[]:[kk.valueExpression])))];return[...Rk,...rk.length>0?[`value = ${rk.join(" or ")}`]:[],...jk.length>0?[`number = ${jk.join(" or ")}`]:[],...kk.some((kk=>!kk.hasPosition))?[]:["with a position"]].join("; ")}(jk.events)}`
                   }));
                 for (const {
-                    eventType: Me
+                    eventType: rk
                   }
-                  of Pe.slice(Ye)) He(Me);
-                Xe.length > 0 && le.push("Events in my data, and where my code sends them:", ...ke(Xe, te("events"), (ee => `- and ${ee} more`)));
-                const Je = [...Re.keys()].filter((ee => !he.has(ee) && (!ue || Re.get(ee).some((ee => ee.isLiteralType)))));
-                if (Je.length > 0) {
-                  const ee = `Events my code already sends that my data doesn't show yet, so they are built already: ${Je.join(", ")}.`;
-                  le.push(We(ee, te("codeOnlyEvents")))
+                  of Rk.slice(wk)) bk(rk);
+                Bk.length > 0 && ck.push("Events in my data, and where my code sends them:", ...zk(Bk, Tk("events"), (kk => `- and ${kk} more`)));
+                const Hk = [...Ck.keys()].filter((kk => !Lk.has(kk) && (!Dk || Ck.get(kk).some((kk => kk.isLiteralType)))));
+                if (Hk.length > 0) {
+                  const kk = `Events my code already sends that my data doesn't show yet, so they are built already: ${Hk.join(", ")}.`;
+                  ck.push(pk(kk, Tk("codeOnlyEvents")))
                 }
-                if (ee.analyticsHelpers.length > 0 && le.push(`My code sends events through its own function${1===ee.analyticsHelpers.length?"":"s"} ${ee.analyticsHelpers.join(", ")}.`), le.push(ee.tracksPlayerPositions ? "My code records where players are, for the heatmaps." : "My code doesn't record where players are."), ee.callbacks.length > 0) {
-                  const Pe = `Game callbacks my code defines, with their parameters and what runs them, the largest first: ${ee.callbacks.map((ee=>{const Pe=[De.get(ee.name),ee.chars>0?`${ze(ee.chars)} characters`:void 0].filter((ee=>void 0!==ee)),Ne=Ae(ee.name,ee.params);return Pe.length>0?`${Ne} (${Pe.join(", ")})`:Ne})).join(", ")}.`;
-                  le.push(We(Pe, te("callbacks")))
-                } else le.push("My code defines no game callbacks.");
-                const ve = null !== (qe = ee.messages) && void 0 !== qe ? qe : [];
-                let pe = te("playerText");
-                if (ve.length > 0) {
-                  const ee = [`${Se} players, with where and its current line if known:`, ...ke(Ze(ve), Math.floor(Ne * Ve), (ee => `- and ${ee} more`))];
-                  le.push(...ee), pe -= ee.join("\n").length + 1
+                if (kk.analyticsHelpers.length > 0 && ck.push(`My code sends events through its own function${1===kk.analyticsHelpers.length?"":"s"} ${kk.analyticsHelpers.join(", ")}.`), ck.push(kk.tracksPlayerPositions ? "My code records where players are, for the heatmaps." : "My code doesn't record where players are."), kk.callbacks.length > 0) {
+                  const Rk = `Game callbacks my code defines, with their parameters and what runs them, the largest first: ${kk.callbacks.map((kk=>{const Rk=[Fk.get(kk.name),kk.chars>0?`${ak(kk.chars)} characters`:void 0].filter((kk=>void 0!==kk)),jk=Xk(kk.name,kk.params);return Rk.length>0?`${jk} (${Rk.join(", ")})`:jk})).join(", ")}.`;
+                  ck.push(pk(Rk, Tk("callbacks")))
+                } else ck.push("My code defines no game callbacks.");
+                const Zk = null !== (Yk = kk.messages) && void 0 !== Yk ? Yk : [];
+                let tk = Tk("playerText");
+                if (Zk.length > 0) {
+                  const kk = [`${Sk} players, with where and its current line if known:`, ...zk(qk(Zk), Math.floor(jk * dk), (kk => `- and ${kk} more`))];
+                  ck.push(...kk), tk -= kk.join("\n").length + 1
                 }
-                const ne = ve.map((ee => {
+                const xk = Zk.map((kk => {
                     let {
-                      text: Pe
-                    } = ee;
-                    return Pe.toLowerCase()
+                      text: Rk
+                    } = kk;
+                    return Rk.toLowerCase()
                   })),
-                  Ue = ee.playerText.filter((ee => {
-                    const Pe = ee.toLowerCase().trim();
-                    return !ne.some((ee => ee.includes(Pe)))
-                  })).map((ee => `- ${JSON.stringify(Qe(ee,Fe))}`)),
-                  we = ve.length > 0 ? "Other text my game shows players:" : "Text my game shows players, the most useful first:";
-                Ue.length > 0 && pe > we.length && le.push(we, ...ke(Ue, pe, (ee => `- and ${ee} more`)));
-                const Ee = 0 === ee.omitted.length ? null : We(`Left out of this summary of my code: ${ee.omitted.join("; ")}.`, te("notes")),
-                  Te = Ne - le.join("\n").length - 1 - (null === Ee ? 0 : Ee.length + 1);
-                return le.push(... function(ee, Pe) {
-                  let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Pe;
-                  const qe = ee.map((ee => {
+                  Jk = kk.playerText.filter((kk => {
+                    const Rk = kk.toLowerCase().trim();
+                    return !xk.some((kk => kk.includes(Rk)))
+                  })).map((kk => `- ${JSON.stringify(Uk(kk,lk))}`)),
+                  Nk = Zk.length > 0 ? "Other text my game shows players:" : "Text my game shows players, the most useful first:";
+                Jk.length > 0 && tk > Nk.length && ck.push(Nk, ...zk(Jk, tk, (kk => `- and ${kk} more`)));
+                const vk = 0 === kk.omitted.length ? null : pk(`Left out of this summary of my code: ${kk.omitted.join("; ")}.`, Tk("notes")),
+                  fk = jk - ck.join("\n").length - 1 - (null === vk ? 0 : vk.length + 1);
+                return ck.push(... function(kk, Rk) {
+                  let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Rk;
+                  const Yk = kk.map((kk => {
                       let {
-                        name: Pe,
-                        value: Ne,
-                        declaredWith: Me
-                      } = ee;
-                      const qe = (0, ye.k)(Pe);
-                      return null !== qe ? `${qe.object} { ${qe.key}: ${Ne} }` : `${void 0===Me?"":`${Me} `}${Pe} = ${Ne}`
+                        name: Rk,
+                        value: jk,
+                        declaredWith: rk
+                      } = kk;
+                      const Yk = (0, Qk.j)(Rk);
+                      return null !== Yk ? `${Yk.object} { ${Yk.key}: ${jk} }` : `${void 0===rk?"":`${rk} `}${Rk} = ${jk}`
                     })),
-                    Ye = ee.map((ee => void 0 === ee.usedIn ? null : (0, Me.e)(ee.name, ee.usedIn, ee.value))),
-                    te = Pe => null !== Ye[Pe] ? 2 : Number(je.test(ee[Pe].usedIn)),
-                    le = ee.map(((ee, Pe) => ({
-                      index: Pe,
-                      usedIn: ee.usedIn
-                    }))).filter((ee => {
+                    wk = kk.map((kk => void 0 === kk.usedIn ? null : (0, rk.e)(kk.name, kk.usedIn, kk.value))),
+                    Tk = Rk => null !== wk[Rk] ? 2 : Number(nk.test(kk[Rk].usedIn)),
+                    ck = kk.map(((kk, Rk) => ({
+                      index: Rk,
+                      usedIn: kk.usedIn
+                    }))).filter((kk => {
                       let {
-                        usedIn: Pe
-                      } = ee;
-                      return void 0 !== Pe
-                    })).sort(((ee, Pe) => te(ee.index) - te(Pe.index) || Pe.index - ee.index)),
-                    se = "Constants my code is tuned by, each with the first code that reads it, which shows what a bigger or smaller number does:";
-                  for (let Me = 0; Me < le.length; Me++) {
-                    const Ne = new Set(le.slice(0, Me).map((ee => {
+                        usedIn: Rk
+                      } = kk;
+                      return void 0 !== Rk
+                    })).sort(((kk, Rk) => Tk(kk.index) - Tk(Rk.index) || Rk.index - kk.index)),
+                    yk = "Constants my code is tuned by, each with the first code that reads it, which shows what a bigger or smaller number does:";
+                  for (let rk = 0; rk < ck.length; rk++) {
+                    const jk = new Set(ck.slice(0, rk).map((kk => {
                         let {
-                          index: Pe
-                        } = ee;
-                        return Pe
+                          index: Rk
+                        } = kk;
+                        return Rk
                       }))),
-                      ye = ee.map(((ee, Pe) => {
-                        if (void 0 === ee.usedIn || Ne.has(Pe)) return `- ${qe[Pe]}`;
-                        const Me = Ye[Pe];
-                        return null === Me ? `- ${qe[Pe]}, used in: ${ee.usedIn}` : `- ${qe[Pe]}, used in: ${ee.usedIn.replace(/;$/,"")}. So ${Me}`
+                      Qk = kk.map(((kk, Rk) => {
+                        if (void 0 === kk.usedIn || jk.has(Rk)) return `- ${Yk[Rk]}`;
+                        const rk = wk[Rk];
+                        return null === rk ? `- ${Yk[Rk]}, used in: ${kk.usedIn}` : `- ${Yk[Rk]}, used in: ${kk.usedIn.replace(/;$/,"")}. So ${rk}`
                       }));
-                    if ([se, ...ye].join("\n").length <= Pe) return [se, ...ye]
+                    if ([yk, ...Qk].join("\n").length <= Rk) return [yk, ...Qk]
                   }
-                  const Qe = ke(qe, Math.min(Pe, Ne) - 40, (ee => `and ${ee} more`));
-                  return 0 === Qe.length ? [] : [`Constants my code is tuned by: ${Ce(Qe).join("; ")}.`]
-                }(ee.constants, Math.max(te("constants"), Math.min(Te, Math.floor(Ne * Ke))), te("constants"))), null !== Ee && le.push(Ee), le
+                  const Uk = zk(Yk, Math.min(Rk, jk) - 40, (kk => `and ${kk} more`));
+                  return 0 === Uk.length ? [] : [`Constants my code is tuned by: ${mk(Uk).join("; ")}.`]
+                }(kk.constants, Math.max(Tk("constants"), Math.min(fk, Math.floor(jk * Kk))), Tk("constants"))), null !== vk && ck.push(vk), ck
               }
-              const Be = /^(.+?) \{ (.*) \}$/;
+              const Pk = /^(.+?) \{ (.*) \}$/;
 
-              function Ce(ee) {
-                const Pe = [];
-                let Ne = null;
-                for (const qe of ee) {
-                  var Me;
-                  const ee = Be.exec(qe);
-                  null === ee || (null === (Me = Ne) || void 0 === Me ? void 0 : Me.object) !== ee[1] ? (Ne = null === ee ? null : {
-                    object: ee[1],
-                    properties: [ee[2]]
-                  }, Pe.push(qe)) : (Ne.properties.push(ee[2]), Pe[Pe.length - 1] = `${Ne.object} { ${Ne.properties.join(", ")} }`)
+              function mk(kk) {
+                const Rk = [];
+                let jk = null;
+                for (const Yk of kk) {
+                  var rk;
+                  const kk = Pk.exec(Yk);
+                  null === kk || (null === (rk = jk) || void 0 === rk ? void 0 : rk.object) !== kk[1] ? (jk = null === kk ? null : {
+                    object: kk[1],
+                    properties: [kk[2]]
+                  }, Rk.push(Yk)) : (jk.properties.push(kk[2]), Rk[Rk.length - 1] = `${jk.object} { ${jk.properties.join(", ")} }`)
                 }
-                return Pe
+                return Rk
               }
-              const fe = 8, Ie = 4, ie = 4, Oe = 60;
+              const hk = 8, gk = 4, ek = 4, Wk = 60;
 
-              function ce(ee, Pe) {
-                var Ne, Me, ye;
-                const Ye = [],
-                  te = Pe.slice(0, fe).map((ee => {
+              function Ok(kk, Rk) {
+                var jk, rk, Qk;
+                const wk = [],
+                  Tk = Rk.slice(0, hk).map((kk => {
                     let {
-                      eventType: Pe,
-                      values: Ne
-                    } = ee;
-                    const Me = (null !== Ne && void 0 !== Ne ? Ne : []).filter((ee => "" !== ee)),
-                      qe = Me.slice(0, Ie).join(", ");
-                    return 0 === Me.length ? Pe : `${Pe} (${qe}${Me.length>Ie?", \u2026":""})`
+                      eventType: Rk,
+                      values: jk
+                    } = kk;
+                    const rk = (null !== jk && void 0 !== jk ? jk : []).filter((kk => "" !== kk)),
+                      Yk = rk.slice(0, gk).join(", ");
+                    return 0 === rk.length ? Rk : `${Rk} (${Yk}${rk.length>gk?", \u2026":""})`
                   })),
-                  le = new Set(Pe.map((ee => {
+                  ck = new Set(Rk.map((kk => {
                     let {
-                      eventType: Pe
-                    } = ee;
-                    return Pe.toLowerCase()
+                      eventType: Rk
+                    } = kk;
+                    return Rk.toLowerCase()
                   }))),
-                  se = (null !== (Ne = null === ee || void 0 === ee ? void 0 : ee.events) && void 0 !== Ne ? Ne : []).filter((ee => ee.isLiteralType && !le.has(ee.eventType.toLowerCase()))).map((ee => ee.eventType)),
-                  xe = [...te, ...new Set(se)].slice(0, fe + 2);
-                xe.length > 0 && Ye.push(`- Logs these custom events: ${xe.join(", ")}.`);
-                const Re = (0, qe.y)(ee);
-                if (null !== Re && Ye.push(`- When a player joins (onPlayerJoin), my code already ${Re}.`), null !== ee && 0 === (null !== (Me = null === (ye = ee.messages) || void 0 === ye ? void 0 : ye.length) && void 0 !== Me ? Me : 0)) {
-                  const Pe = ee.playerText.slice(0, ie).map((ee => JSON.stringify(Qe(ee, Oe))));
-                  Pe.length > 0 && Ye.push(`- Already shows players messages like ${Pe.join(", ")}: an idea can change one, rather than add it again.`)
+                  yk = (null !== (jk = null === kk || void 0 === kk ? void 0 : kk.events) && void 0 !== jk ? jk : []).filter((kk => kk.isLiteralType && !ck.has(kk.eventType.toLowerCase()))).map((kk => kk.eventType)),
+                  Ak = [...Tk, ...new Set(yk)].slice(0, hk + 2);
+                Ak.length > 0 && wk.push(`- Logs these custom events: ${Ak.join(", ")}.`);
+                const Ck = (0, Yk.v)(kk);
+                if (null !== Ck && wk.push(`- When a player joins (onPlayerJoin), my code already ${Ck}.`), null !== kk && 0 === (null !== (rk = null === (Qk = kk.messages) || void 0 === Qk ? void 0 : Qk.length) && void 0 !== rk ? rk : 0)) {
+                  const Rk = kk.playerText.slice(0, ek).map((kk => JSON.stringify(Uk(kk, Wk))));
+                  Rk.length > 0 && wk.push(`- Already shows players messages like ${Rk.join(", ")}: an idea can change one, rather than add it again.`)
                 }
-                return Ye
+                return wk
               }
-            }, 9576: (ee, Pe, Ne) => {
-              Ne.d(Pe, {
-                d: () => le,
-                h: () => Se,
-                j: () => ue,
-                k: () => te,
-                l: () => qe,
-                o: () => Ye,
-                q: () => Le,
-                u: () => Qe,
-                x: () => Re,
-                y: () => se
+            }, 9529: (kk, Rk, jk) => {
+              jk.d(Rk, {
+                c: () => ck,
+                g: () => Sk,
+                i: () => Dk,
+                j: () => Tk,
+                m: () => Yk,
+                o: () => wk,
+                r: () => Ek,
+                s: () => Uk,
+                v: () => Ck,
+                z: () => yk
               });
-              const Me = [{
+              const rk = [{
                   call: 'api.sendMessage(playerId, "Text", { color: "gold" })',
                   does: "chat to one player"
                 }, {
@@ -946,248 +946,248 @@ export const modules = {
                   call: "api.getPlayerIds()",
                   does: "all players, for tick"
                 }],
-                qe = new Set(Me.map((ee => {
+                Yk = new Set(rk.map((kk => {
                   let {
-                    call: Pe
-                  } = ee;
-                  return /^api\.(\w+)/.exec(Pe)[1]
+                    call: Rk
+                  } = kk;
+                  return /^api\.(\w+)/.exec(Rk)[1]
                 }))),
-                ye = "Game API calls";
+                Qk = "Game API calls";
 
-              function Ye() {
-                return [`${ye}, the only ones your code may use (playerId: the player, as my callback names it):`, ...Me.map((ee => {
+              function wk() {
+                return [`${Qk}, the only ones your code may use (playerId: the player, as my callback names it):`, ...rk.map((kk => {
                   let {
-                    call: Pe,
-                    does: Ne
-                  } = ee;
-                  return `- \`${Pe}\`: ${Ne}`
+                    call: Rk,
+                    does: jk
+                  } = kk;
+                  return `- \`${Rk}\`: ${jk}`
                 }))]
               }
 
-              function te(ee) {
-                const Pe = ee.lastIndexOf(".");
-                return -1 === Pe ? null : {
-                  object: ee.slice(0, Pe),
-                  key: ee.slice(Pe + 1)
+              function Tk(kk) {
+                const Rk = kk.lastIndexOf(".");
+                return -1 === Rk ? null : {
+                  object: kk.slice(0, Rk),
+                  key: kk.slice(Rk + 1)
                 }
               }
 
-              function le(ee) {
-                const Pe = new Map;
+              function ck(kk) {
+                const Rk = new Map;
                 for (const {
-                    name: ye
+                    name: Qk
                   }
-                  of ee) {
-                  var Ne, Me, qe;
-                  const ee = null !== (Ne = null === (Me = te(ye)) || void 0 === Me ? void 0 : Me.key) && void 0 !== Ne ? Ne : ye;
-                  Pe.set(ee, (null !== (qe = Pe.get(ee)) && void 0 !== qe ? qe : 0) + 1)
+                  of kk) {
+                  var jk, rk, Yk;
+                  const kk = null !== (jk = null === (rk = Tk(Qk)) || void 0 === rk ? void 0 : rk.key) && void 0 !== jk ? jk : Qk;
+                  Rk.set(kk, (null !== (Yk = Rk.get(kk)) && void 0 !== Yk ? Yk : 0) + 1)
                 }
-                return Pe
+                return Rk
               }
 
-              function se(ee, Pe) {
-                var Ne;
-                const Me = null === (Ne = te(ee)) || void 0 === Ne ? void 0 : Ne.key;
-                return void 0 !== Me && 1 === Pe.get(Me) ? Me : null
+              function yk(kk, Rk) {
+                var jk;
+                const rk = null === (jk = Tk(kk)) || void 0 === jk ? void 0 : jk.key;
+                return void 0 !== rk && 1 === Rk.get(rk) ? rk : null
               }
 
-              function Qe(ee) {
-                const Pe = ee.trim();
-                return /^[-+]?\d[\d_]*(?:\.\d+)?$/.test(Pe) ? Number(Pe.replace(/_/g, "")) : null
+              function Uk(kk) {
+                const Rk = kk.trim();
+                return /^[-+]?\d[\d_]*(?:\.\d+)?$/.test(Rk) ? Number(Rk.replace(/_/g, "")) : null
               }
 
-              function xe(ee) {
+              function Ak(kk) {
                 const {
-                  name: Pe,
-                  value: Ne,
-                  declaredWith: Me,
-                  isOwnLine: qe
-                } = ee;
-                if (void 0 === Me || !0 !== qe || Ne.includes("\u2026") || /^["'`]/.test(Ne)) return null;
-                const ye = te(Pe);
-                return null === ye ? `${Me} ${Pe} = ${Ne}` : `${ye.key}: ${Ne},`
+                  name: Rk,
+                  value: jk,
+                  declaredWith: rk,
+                  isOwnLine: Yk
+                } = kk;
+                if (void 0 === rk || !0 !== Yk || jk.includes("\u2026") || /^["'`]/.test(jk)) return null;
+                const Qk = Tk(Rk);
+                return null === Qk ? `${rk} ${Rk} = ${jk}` : `${Qk.key}: ${jk},`
               }
 
-              function Re(ee) {
-                return null === ee || void 0 === ee ? null : new Map(ee.constants.flatMap((ee => {
-                  const Pe = xe(ee);
-                  return null === Pe ? [] : [
-                    [ee.name, Pe]
+              function Ck(kk) {
+                return null === kk || void 0 === kk ? null : new Map(kk.constants.flatMap((kk => {
+                  const Rk = Ak(kk);
+                  return null === Rk ? [] : [
+                    [kk.name, Rk]
                   ]
                 })))
               }
 
-              function Le(ee) {
-                const Pe = xe(ee);
-                if (null === Pe) return null;
-                const Ne = te(ee.name);
-                return `current line \`${Pe}\`${null===Ne?"":` inside \`${Ne.object}\``}`
+              function Ek(kk) {
+                const Rk = Ak(kk);
+                if (null === Rk) return null;
+                const jk = Tk(kk.name);
+                return `current line \`${Rk}\`${null===jk?"":` inside \`${jk.object}\``}`
               }
-              const me = /^(?:(const|let|var)\s+)?([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)\s*[:=]\s*([-+\d.\s*/()_]*\d[-+\d.\s*/()_]*?)\s*[;,]?\s*(?:\/\/.*)?$/,
-                he = 200;
+              const Gk = /^(?:(const|let|var)\s+)?([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)\s*[:=]\s*([-+\d.\s*/()_]*\d[-+\d.\s*/()_]*?)\s*[;,]?\s*(?:\/\/.*)?$/,
+                Lk = 200;
 
-              function ue(ee) {
-                const Pe = ee.length > he ? null : me.exec(ee.trim());
-                return null === Pe ? null : {
-                  path: Pe[2],
-                  value: Pe[3].trim()
+              function Dk(kk) {
+                const Rk = kk.length > Lk ? null : Gk.exec(kk.trim());
+                return null === Rk ? null : {
+                  path: Rk[2],
+                  value: Rk[3].trim()
                 }
               }
-              const He = /replace the line `([A-Za-z_$][\w$]*)\s*:[^`]*`/i,
-                Xe = /replace the line `(const|let|var)\s+([A-Za-z_$][\w$]*)\s*=[^`]*`/i,
-                de = /\binside `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)`/i,
-                Ve = /replace the line `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)+)\s*=\s*([^`;]+?)\s*;?\s*`/i,
-                Fe = /[A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*/g;
+              const bk = /replace the line `([A-Za-z_$][\w$]*)\s*:[^`]*`/i,
+                Bk = /replace the line `(const|let|var)\s+([A-Za-z_$][\w$]*)\s*=[^`]*`/i,
+                Ik = /\binside `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)`/i,
+                dk = /replace the line `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)+)\s*=\s*([^`;]+?)\s*;?\s*`/i,
+                lk = /[A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*/g;
 
-              function Se(ee, Pe, Ne, Me) {
-                var qe, ye, Ye;
-                let le = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-                const se = ee.split("\n").filter((ee => "" !== ee.trim())),
-                  Qe = 1 === se.length ? se[0].trim() : "",
-                  xe = Qe.length > he ? null : me.exec(Qe);
-                if (null === xe) return {
-                  code: ee,
-                  where: Pe
+              function Sk(kk, Rk, jk, rk) {
+                var Yk, Qk, wk;
+                let ck = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+                const yk = kk.split("\n").filter((kk => "" !== kk.trim())),
+                  Uk = 1 === yk.length ? yk[0].trim() : "",
+                  Ak = Uk.length > Lk ? null : Gk.exec(Uk);
+                if (null === Ak) return {
+                  code: kk,
+                  where: Rk
                 };
-                const [, Re, Le, ue] = xe, Se = te(Le), je = null !== (qe = null === Se || void 0 === Se ? void 0 : Se.key) && void 0 !== qe ? qe : Le, Ke = `${je}: ${ue.trim()},`, ze = null === Pe || null === (ye = de.exec(Pe)) || void 0 === ye ? void 0 : ye[1];
-                if (null !== Se && void 0 !== ze && !Ze(ze, Se.object)) return {
-                  code: ee,
-                  where: Pe
+                const [, Ck, Ek, Dk] = Ak, Sk = Tk(Ek), nk = null !== (Yk = null === Sk || void 0 === Sk ? void 0 : Sk.key) && void 0 !== Yk ? Yk : Ek, Kk = `${nk}: ${Dk.trim()},`, ak = null === Rk || null === (Qk = Ik.exec(Rk)) || void 0 === Qk ? void 0 : Qk[1];
+                if (null !== Sk && void 0 !== ak && !qk(ak, Sk.object)) return {
+                  code: kk,
+                  where: Rk
                 };
-                if (null !== Pe && (null === (Ye = He.exec(Pe)) || void 0 === Ye ? void 0 : Ye[1]) === je) return {
-                  code: Ke,
-                  where: Pe
+                if (null !== Rk && (null === (wk = bk.exec(Rk)) || void 0 === wk ? void 0 : wk[1]) === nk) return {
+                  code: Kk,
+                  where: Rk
                 };
-                const We = null === Pe ? null : Xe.exec(Pe);
-                if (null === Se && void 0 === Re && (null === We || void 0 === We ? void 0 : We[2]) === Le) return {
-                  code: `${We[1]} ${Le} = ${ue.trim()}`,
-                  where: Pe
+                const pk = null === Rk ? null : Bk.exec(Rk);
+                if (null === Sk && void 0 === Ck && (null === pk || void 0 === pk ? void 0 : pk[2]) === Ek) return {
+                  code: `${pk[1]} ${Ek} = ${Dk.trim()}`,
+                  where: Rk
                 };
-                if (null === Se || !0 !== (null === Ne || void 0 === Ne ? void 0 : Ne.has(Le))) return {
-                  code: ee,
-                  where: Pe
+                if (null === Sk || !0 !== (null === jk || void 0 === jk ? void 0 : jk.has(Ek))) return {
+                  code: kk,
+                  where: Rk
                 };
-                if (!(null === Pe || /\breplace the line\b/i.test(Pe) || [...Pe.matchAll(Fe)].some((ee => {
-                    let [Pe] = ee;
-                    return Ze(Pe, Se.object)
+                if (!(null === Rk || /\breplace the line\b/i.test(Rk) || [...Rk.matchAll(lk)].some((kk => {
+                    let [Rk] = kk;
+                    return qk(Rk, Sk.object)
                   })))) return {
-                  code: ee,
-                  where: Pe
+                  code: kk,
+                  where: Rk
                 };
-                const ke = null === le || void 0 === le ? void 0 : le.get(Le),
-                  De = null === Pe ? null : Ve.exec(Pe),
-                  Je = void 0 !== ke && ke.startsWith(`${je}:`) ? ke : null !== De && De[1] === Le ? `${je}: ${De[2].trim()},` : null;
-                return null !== Je ? {
-                  code: Ke,
-                  where: `${Me("Replace the line")} \`${Je}\` ${Me("inside")} \`${Se.object}\``
+                const zk = null === ck || void 0 === ck ? void 0 : ck.get(Ek),
+                  Fk = null === Rk ? null : dk.exec(Rk),
+                  Hk = void 0 !== zk && zk.startsWith(`${nk}:`) ? zk : null !== Fk && Fk[1] === Ek ? `${nk}: ${Fk[2].trim()},` : null;
+                return null !== Hk ? {
+                  code: Kk,
+                  where: `${rk("Replace the line")} \`${Hk}\` ${rk("inside")} \`${Sk.object}\``
                 } : {
-                  code: Ke,
-                  where: void 0 === ze ? `${Me("Replace the line starting")} \`${je}:\` ${Me("inside")} \`${Se.object}\`` : Pe
+                  code: Kk,
+                  where: void 0 === ak ? `${rk("Replace the line starting")} \`${nk}:\` ${rk("inside")} \`${Sk.object}\`` : Rk
                 }
               }
 
-              function Ze(ee, Pe) {
-                return ee === Pe || Pe.startsWith(`${ee}.`)
+              function qk(kk, Rk) {
+                return kk === Rk || Rk.startsWith(`${kk}.`)
               }
-            }, 9540: (ee, Pe, Ne) => {
-              Ne.d(Pe, {
-                A: () => ue,
-                E: () => de,
-                G: () => Fe,
-                H: () => Xe,
-                J: () => xe,
-                L: () => se,
-                M: () => Le,
-                b: () => me,
-                e: () => te,
-                f: () => Ye,
-                h: () => he,
-                i: () => Re,
-                k: () => Qe,
-                n: () => ye,
-                r: () => qe,
-                u: () => Ve,
-                x: () => Se
+            }, 9469: (kk, Rk, jk) => {
+              jk.d(Rk, {
+                B: () => Ik,
+                F: () => lk,
+                G: () => Bk,
+                K: () => Ak,
+                N: () => yk,
+                R: () => Ek,
+                c: () => Gk,
+                d: () => Tk,
+                e: () => wk,
+                h: () => Lk,
+                l: () => Ck,
+                o: () => Uk,
+                p: () => Qk,
+                s: () => Yk,
+                t: () => dk,
+                v: () => Sk,
+                x: () => Dk
               });
-              var Me = Ne(7932);
-              const qe = 2e3,
-                ye = 2e4;
+              var rk = jk(7881);
+              const Yk = 2e3,
+                Qk = 2e4;
 
-              function Ye(ee) {
-                return ee.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+              function wk(kk) {
+                return kk.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
               }
 
-              function te(ee) {
-                return ee.replace(/\$/g, "\\$")
+              function Tk(kk) {
+                return kk.replace(/\$/g, "\\$")
               }
-              const le = /[.!?](?=\s|\*|_|$)|\n|$/g;
+              const ck = /[.!?](?=\s|\*|_|$)|\n|$/g;
 
-              function se(ee, Pe) {
-                le.lastIndex = Pe;
-                const Ne = le.exec(ee);
-                return Ne.index + Ne[0].length
-              }
-
-              function Qe(ee) {
-                return (0, Me.u)(ee, /\s+/g, (0, Me.p)(".!?")).flatMap((ee => ee.split("\n")))
+              function yk(kk, Rk) {
+                ck.lastIndex = Rk;
+                const jk = ck.exec(kk);
+                return jk.index + jk[0].length
               }
 
-              function xe(ee, Pe) {
-                let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Pe;
-                const Me = [...ee.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((ee => ee.index)),
-                  qe = Me.filter((ee => ee < Pe)),
-                  ye = Me.find((ee => ee >= Ne));
-                return [0 === qe.length ? 0 : qe.at(-1) + 1, void 0 === ye ? ee.length : ye + 1]
+              function Uk(kk) {
+                return (0, rk.v)(kk, /\s+/g, (0, rk.q)(".!?")).flatMap((kk => kk.split("\n")))
               }
 
-              function Re(ee, Pe) {
-                const Ne = ee.charCodeAt(Pe - 1);
-                return ee.slice(0, Pe > 0 && Pe < ee.length && Ne >= 55296 && Ne <= 56319 ? Pe - 1 : Pe)
+              function Ak(kk, Rk) {
+                let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Rk;
+                const rk = [...kk.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((kk => kk.index)),
+                  Yk = rk.filter((kk => kk < Rk)),
+                  Qk = rk.find((kk => kk >= jk));
+                return [0 === Yk.length ? 0 : Yk.at(-1) + 1, void 0 === Qk ? kk.length : Qk + 1]
               }
 
-              function Le(ee, Pe) {
-                return `${Pe}${ee.replace(/\\/g,"\\\\").split(Pe).join(`\\${Pe}`)}${Pe}`
+              function Ck(kk, Rk) {
+                const jk = kk.charCodeAt(Rk - 1);
+                return kk.slice(0, Rk > 0 && Rk < kk.length && jk >= 55296 && jk <= 56319 ? Rk - 1 : Rk)
               }
 
-              function me(ee) {
-                return ee.charAt(0).toUpperCase() + ee.slice(1)
+              function Ek(kk, Rk) {
+                return `${Rk}${kk.replace(/\\/g,"\\\\").split(Rk).join(`\\${Rk}`)}${Rk}`
               }
 
-              function he(ee) {
-                return Math.round(ee).toLocaleString("en-US")
+              function Gk(kk) {
+                return kk.charAt(0).toUpperCase() + kk.slice(1)
               }
 
-              function ue(ee) {
-                return ee.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((ee => "" !== ee))
-              }
-              const He = 3;
-
-              function Xe(ee, Pe) {
-                return ue(ee).filter((ee => ee.length >= He && !/\d/.test(ee))).map((ee => `${ee} ${Pe}`))
+              function Lk(kk) {
+                return Math.round(kk).toLocaleString("en-US")
               }
 
-              function de(ee) {
-                return ee.split(/[\s:_]+/).filter((ee => "" !== ee)).map(Ye).join("[`:_\\s]+")
+              function Dk(kk) {
+                return kk.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((kk => "" !== kk))
+              }
+              const bk = 3;
+
+              function Bk(kk, Rk) {
+                return Dk(kk).filter((kk => kk.length >= bk && !/\d/.test(kk))).map((kk => `${kk} ${Rk}`))
               }
 
-              function Ve(ee) {
-                return ue(ee.split(".").pop())
+              function Ik(kk) {
+                return kk.split(/[\s:_]+/).filter((kk => "" !== kk)).map(wk).join("[`:_\\s]+")
               }
 
-              function Fe(ee) {
-                return ee.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+              function dk(kk) {
+                return Dk(kk.split(".").pop())
               }
 
-              function Se(ee) {
-                let Pe = null;
+              function lk(kk) {
+                return kk.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+              }
+
+              function Sk(kk) {
+                let Rk = null;
                 return () => {
-                  const Ne = Pe ??= ee();
-                  return Ne.catch((() => {
-                    Pe === Ne && (Pe = null)
-                  })), Ne
+                  const jk = Rk ??= kk();
+                  return jk.catch((() => {
+                    Rk === jk && (Rk = null)
+                  })), jk
                 }
               }
             }
           };
           Object.freeze(modules);
-          for (const ee in modules) Object.freeze(modules[ee]);
+          for (const kk in modules) Object.freeze(modules[kk]);

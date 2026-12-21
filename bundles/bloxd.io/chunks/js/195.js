@@ -1,280 +1,280 @@
 export const id = 195;
 export const ids = [195];
 export const modules = {
-  10286: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => He,
-      e: () => Ze,
-      i: () => Xe,
-      m: () => Se
+  10170: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => bk,
+      f: () => qk,
+      g: () => Bk,
+      k: () => Sk
     });
-    var Me = Ne(64),
-      qe = Ne(10293),
-      ye = Ne(6840),
-      Ye = Ne(1847),
-      te = Ne(5060),
-      le = Ne(1373),
-      se = Ne.n(le),
-      Qe = Ne(23),
-      xe = Ne(2197),
-      Re = Ne(1834),
-      Le = Ne(2398),
-      me = Ne(10280),
-      he = Ne(10322),
-      ue = Ne(1411);
+    var rk = jk(76),
+      Yk = jk(10174),
+      Qk = jk(6816),
+      wk = jk(1842),
+      Tk = jk(5055),
+      ck = jk(1383),
+      yk = jk.n(ck),
+      Uk = jk(21),
+      Ak = jk(2194),
+      Ck = jk(1828),
+      Ek = jk(2375),
+      Gk = jk(10164),
+      Lk = jk(10195),
+      Dk = jk(1413);
 
-    function He(ee) {
+    function bk(kk) {
       let {
-        label: Pe,
-        onClick: Ne,
-        checked: Me,
-        circleInfoText: qe,
-        className: te,
-        disabled: le,
-        note: Qe
-      } = ee;
-      return (0, ue.jsxs)("div", {
-        "aria-disabled": le || void 0,
+        label: Rk,
+        onClick: jk,
+        checked: rk,
+        circleInfoText: Yk,
+        className: Tk,
+        disabled: ck,
+        note: Uk
+      } = kk;
+      return (0, Dk.jsxs)("div", {
+        "aria-disabled": ck || void 0,
         "data-pad-focusable": !0,
-        className: se()("SettingBox CheckboxContainer", {
-          [te]: te,
-          SettingBoxDisabled: le
+        className: yk()("SettingBox CheckboxContainer", {
+          [Tk]: Tk,
+          SettingBoxDisabled: ck
         }),
         onClick: () => {
-          le || Ne(!Me)
+          ck || jk(!rk)
         },
-        children: [(0, ue.jsxs)("div", {
+        children: [(0, Dk.jsxs)("div", {
           className: "CheckboxInputAndText",
-          children: [(0, ue.jsx)("label", {
+          children: [(0, Dk.jsx)("label", {
             className: "CheckboxClickableLabel",
-            children: (0, ue.jsx)(ye.e, {
+            children: (0, Dk.jsx)(Qk.c, {
               className: "SettingsCheckbox",
-              checked: Me,
-              disabled: le,
+              checked: rk,
+              disabled: ck,
               onChange: () => {}
             })
-          }), (0, ue.jsxs)("div", {
+          }), (0, Dk.jsxs)("div", {
             className: "CheckboxText",
-            children: [Pe, qe && (0, ue.jsx)("span", {
-              onClick: ee => ee.stopPropagation(),
-              children: (0, ue.jsx)(Ye.e, {
+            children: [Rk, Yk && (0, Dk.jsx)("span", {
+              onClick: kk => kk.stopPropagation(),
+              children: (0, Dk.jsx)(wk.b, {
                 className: "SettingsTextInputCircleInfo",
-                hoverInfo: qe
+                hoverInfo: Yk
               })
             })]
           })]
-        }), Qe && (0, ue.jsx)("div", {
+        }), Uk && (0, Dk.jsx)("div", {
           className: "SettingNote",
-          children: Qe
+          children: Uk
         })]
       })
     }
 
-    function Xe(ee) {
+    function Bk(kk) {
       let {
-        name: Pe,
-        onChange: Ne,
-        min: qe,
-        max: ye,
-        step: te,
-        initValue: le,
-        circleInfoText: Qe,
-        format: xe,
-        formatLabel: Re = xe,
-        className: Le,
-        padStep: me,
-        disabled: he = !1,
-        selectableMax: He,
-        cappedNote: Xe,
-        cappedNoteOnPush: de = !1,
-        note: Ve,
-        onChangeComplete: Se,
-        labelAction: Ze
-      } = ee;
-      const [je, Ke] = (0, Me.useState)(le), ze = (0, Me.useRef)(le), [We, ke] = (0, Me.useState)(!1);
-      (0, Me.useEffect)((() => {
-        le !== ze.current && ke(!1), ze.current = le, Ke(le)
-      }), [le]), (0, Me.useEffect)((() => {
-        ke(!1)
-      }), [He]);
-      const De = void 0 !== He && He < ye,
-        Je = De ? {
-          "--slider-selectable": (He - qe) / (ye - qe)
+        name: Rk,
+        onChange: jk,
+        min: Yk,
+        max: Qk,
+        step: Tk,
+        initValue: ck,
+        circleInfoText: Uk,
+        format: Ak,
+        formatLabel: Ck = Ak,
+        className: Ek,
+        padStep: Gk,
+        disabled: Lk = !1,
+        selectableMax: bk,
+        cappedNote: Bk,
+        cappedNoteOnPush: Ik = !1,
+        note: dk,
+        onChangeComplete: Sk,
+        labelAction: qk
+      } = kk;
+      const [nk, Kk] = (0, rk.useState)(ck), ak = (0, rk.useRef)(ck), [pk, zk] = (0, rk.useState)(!1);
+      (0, rk.useEffect)((() => {
+        ck !== ak.current && zk(!1), ak.current = ck, Kk(ck)
+      }), [ck]), (0, rk.useEffect)((() => {
+        zk(!1)
+      }), [bk]);
+      const Fk = void 0 !== bk && bk < Qk,
+        Hk = Fk ? {
+          "--slider-selectable": (bk - Yk) / (Qk - Yk)
         } : void 0,
-        ve = De && Xe && (!de || We) ? Xe : Ve,
-        pe = (0, ue.jsxs)("div", {
+        Zk = Fk && Bk && (!Ik || pk) ? Bk : dk,
+        tk = (0, Dk.jsxs)("div", {
           className: "SliderText",
-          children: [`${Pe}: ${Re?Re(je):je}`, Qe && (0, ue.jsx)(Ye.e, {
+          children: [`${Rk}: ${Ck?Ck(nk):nk}`, Uk && (0, Dk.jsx)(wk.b, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: Qe
+            hoverInfo: Uk
           })]
         });
-      return (0, ue.jsxs)("div", {
-        className: se()("SettingBox SettingsSliderDiv", {
-          [Le]: Le,
-          SettingBoxDisabled: he,
-          SliderCapped: De
+      return (0, Dk.jsxs)("div", {
+        className: yk()("SettingBox SettingsSliderDiv", {
+          [Ek]: Ek,
+          SettingBoxDisabled: Lk,
+          SliderCapped: Fk
         }),
-        style: Je,
-        children: [void 0 === Ze && pe, void 0 !== Ze && (0, ue.jsxs)("div", {
+        style: Hk,
+        children: [void 0 === qk && tk, void 0 !== qk && (0, Dk.jsxs)("div", {
           className: "SliderHeader",
-          children: [pe, Ze]
-        }), (0, ue.jsx)("div", {
+          children: [tk, qk]
+        }), (0, Dk.jsx)("div", {
           className: "SliderDiv",
-          children: (0, ue.jsx)(Fe, {
-            value: je,
-            min: qe,
-            max: ye,
-            step: te,
-            onChange: ee => {
-              if (De && ee > He && ke(!0), De && ee >= He && je === He) return;
-              const Pe = De ? Math.min(ee, He) : ee;
-              De && Pe < He && ke(!1), ze.current = Pe, Ke(Pe), Ne(Pe)
+          children: (0, Dk.jsx)(lk, {
+            value: nk,
+            min: Yk,
+            max: Qk,
+            step: Tk,
+            onChange: kk => {
+              if (Fk && kk > bk && zk(!0), Fk && kk >= bk && nk === bk) return;
+              const Rk = Fk ? Math.min(kk, bk) : kk;
+              Fk && Rk < bk && zk(!1), ak.current = Rk, Kk(Rk), jk(Rk)
             },
-            onChangeComplete: Se && (() => {
-              Se(ze.current)
+            onChangeComplete: Sk && (() => {
+              Sk(ak.current)
             }),
-            format: xe,
-            padStep: me,
-            disabled: he
+            format: Ak,
+            padStep: Gk,
+            disabled: Lk
           })
-        }), ve && (0, ue.jsx)("div", {
+        }), Zk && (0, Dk.jsx)("div", {
           className: "SettingNote",
-          children: ve
+          children: Zk
         })]
       })
     }
-    const de = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
+    const Ik = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
 
-    function Ve(ee) {
-      var Pe;
-      return (null !== (Pe = String(ee).split(".")[1]) && void 0 !== Pe ? Pe : "").length
+    function dk(kk) {
+      var Rk;
+      return (null !== (Rk = String(kk).split(".")[1]) && void 0 !== Rk ? Rk : "").length
     }
 
-    function Fe(ee) {
+    function lk(kk) {
       let {
-        value: Pe,
-        min: Ne,
-        max: ye,
-        step: Ye,
-        onChange: te,
-        orientation: le,
-        reverse: se,
-        setIsChanging: Qe,
-        tooltip: xe,
-        labels: Re,
-        handleLabel: Le,
-        format: He,
-        onChangeStart: Xe,
-        onChangeComplete: Fe,
-        padStep: Se,
-        disabled: Ze = !1
-      } = ee;
-      const je = (0, Me.useRef)(null),
-        Ke = (0, Me.useRef)(null);
-      (0, Me.useLayoutEffect)((() => {
-        var ee, Pe, Ne;
-        const Me = null !== (ee = null === (Pe = je.current) || void 0 === Pe ? void 0 : Pe.querySelector(".rangeslider")) && void 0 !== ee ? ee : null;
-        null === Me || void 0 === Me || Me.setAttribute("data-pad-slider", ""), null === Me || void 0 === Me || Me.setAttribute("data-pad-focusable", ""), null === Me || void 0 === Me || null === (Ne = Me.querySelector(".rangeslider__handle")) || void 0 === Ne || Ne.setAttribute("data-pad-slider-handle", ""), Ke.current = Me
-      }), []), (0, Me.useLayoutEffect)((() => {
-        var ee, Pe;
-        Ze ? null === (ee = Ke.current) || void 0 === ee || ee.setAttribute("aria-disabled", "true") : null === (Pe = Ke.current) || void 0 === Pe || Pe.removeAttribute("aria-disabled")
-      }), [Ze]);
-      const ze = Math.max(Ve(Ye), Ve(Ne)),
-        We = ee => {
-          if (ee >= ye) return ye;
-          if (ee <= Ne) return Ne;
-          const Pe = Number((Math.round((ee - Ne) / Ye) * Ye + Ne).toFixed(ze));
-          return Math.min(ye, Math.max(Ne, Pe))
+        value: Rk,
+        min: jk,
+        max: Qk,
+        step: wk,
+        onChange: Tk,
+        orientation: ck,
+        reverse: yk,
+        setIsChanging: Uk,
+        tooltip: Ak,
+        labels: Ck,
+        handleLabel: Ek,
+        format: bk,
+        onChangeStart: Bk,
+        onChangeComplete: lk,
+        padStep: Sk,
+        disabled: qk = !1
+      } = kk;
+      const nk = (0, rk.useRef)(null),
+        Kk = (0, rk.useRef)(null);
+      (0, rk.useLayoutEffect)((() => {
+        var kk, Rk, jk;
+        const rk = null !== (kk = null === (Rk = nk.current) || void 0 === Rk ? void 0 : Rk.querySelector(".rangeslider")) && void 0 !== kk ? kk : null;
+        null === rk || void 0 === rk || rk.setAttribute("data-pad-slider", ""), null === rk || void 0 === rk || rk.setAttribute("data-pad-focusable", ""), null === rk || void 0 === rk || null === (jk = rk.querySelector(".rangeslider__handle")) || void 0 === jk || jk.setAttribute("data-pad-slider-handle", ""), Kk.current = rk
+      }), []), (0, rk.useLayoutEffect)((() => {
+        var kk, Rk;
+        qk ? null === (kk = Kk.current) || void 0 === kk || kk.setAttribute("aria-disabled", "true") : null === (Rk = Kk.current) || void 0 === Rk || Rk.removeAttribute("aria-disabled")
+      }), [qk]);
+      const ak = Math.max(dk(wk), dk(jk)),
+        pk = kk => {
+          if (kk >= Qk) return Qk;
+          if (kk <= jk) return jk;
+          const Rk = Number((Math.round((kk - jk) / wk) * wk + jk).toFixed(ak));
+          return Math.min(Qk, Math.max(jk, Rk))
         },
-        ke = (0, Me.useRef)(Fe);
-      ke.current = Fe, (0, Me.useEffect)((() => {
-        const ee = je.current;
-        if (!ee) return;
-        const Pe = ee => {
-          var Pe;
-          de.has(ee.key) && (null === (Pe = ke.current) || void 0 === Pe || Pe.call(ke))
+        zk = (0, rk.useRef)(lk);
+      zk.current = lk, (0, rk.useEffect)((() => {
+        const kk = nk.current;
+        if (!kk) return;
+        const Rk = kk => {
+          var Rk;
+          Ik.has(kk.key) && (null === (Rk = zk.current) || void 0 === Rk || Rk.call(zk))
         };
-        return ee.addEventListener("keyup", Pe), () => {
-          ee.removeEventListener("keyup", Pe)
+        return kk.addEventListener("keyup", Rk), () => {
+          kk.removeEventListener("keyup", Rk)
         }
       }), []);
-      const De = (0, Me.useRef)(null),
-        Je = (0, Me.useRef)((() => {}));
-      Je.current = () => {
-        null === Qe || void 0 === Qe || Qe(!1), null === Fe || void 0 === Fe || Fe()
-      }, (0, Me.useLayoutEffect)((() => {
-        const ee = De.current,
-          Pe = je.current;
-        let Ne = !1;
-        const Me = () => {
-            ee.state.active && ee.handleEnd()
+      const Fk = (0, rk.useRef)(null),
+        Hk = (0, rk.useRef)((() => {}));
+      Hk.current = () => {
+        null === Uk || void 0 === Uk || Uk(!1), null === lk || void 0 === lk || lk()
+      }, (0, rk.useLayoutEffect)((() => {
+        const kk = Fk.current,
+          Rk = nk.current;
+        let jk = !1;
+        const rk = () => {
+            kk.state.active && kk.handleEnd()
           },
-          qe = ee => {
-            Ne = Array.from(ee.touches).some((ee => ee.target instanceof Node && Pe.contains(ee.target))), "touchcancel" !== ee.type || Ne || Me()
+          Yk = kk => {
+            jk = Array.from(kk.touches).some((kk => kk.target instanceof Node && Rk.contains(kk.target))), "touchcancel" !== kk.type || jk || rk()
           },
-          ye = () => {
-            Ne || document.hasFocus() || Me()
+          Qk = () => {
+            jk || document.hasFocus() || rk()
           },
-          Ye = ee => {
-            Ne || ee.buttons !== 1 << [0, 2, 1][ee.button] || Me()
+          wk = kk => {
+            jk || kk.buttons !== 1 << [0, 2, 1][kk.button] || rk()
           };
-        return Pe.addEventListener("touchstart", qe, !0), Pe.addEventListener("touchend", qe, !0), Pe.addEventListener("touchcancel", qe, !0), window.addEventListener("blur", ye), document.addEventListener("mousedown", Ye, !0), () => {
-          Pe.removeEventListener("touchstart", qe, !0), Pe.removeEventListener("touchend", qe, !0), Pe.removeEventListener("touchcancel", qe, !0), window.removeEventListener("blur", ye), document.removeEventListener("mousedown", Ye, !0), document.removeEventListener("mousemove", ee.handleDrag), document.removeEventListener("mouseup", ee.handleEnd), ee.state.active && Je.current()
+        return Rk.addEventListener("touchstart", Yk, !0), Rk.addEventListener("touchend", Yk, !0), Rk.addEventListener("touchcancel", Yk, !0), window.addEventListener("blur", Qk), document.addEventListener("mousedown", wk, !0), () => {
+          Rk.removeEventListener("touchstart", Yk, !0), Rk.removeEventListener("touchend", Yk, !0), Rk.removeEventListener("touchcancel", Yk, !0), window.removeEventListener("blur", Qk), document.removeEventListener("mousedown", wk, !0), document.removeEventListener("mousemove", kk.handleDrag), document.removeEventListener("mouseup", kk.handleEnd), kk.state.active && Hk.current()
         }
       }), []);
-      const ve = (0, Me.useRef)(!1);
-      return (0, me.f)(Ke, {
-        adjust: ee => {
-          if (Ze) return;
-          const Me = null !== Se && void 0 !== Se ? Se : Math.max(Ye, Math.round((ye - Ne) / 20 / Ye) * Ye),
-            qe = We(Pe + ee * Me * (se ? -1 : 1));
-          qe !== Pe && (null === Xe || void 0 === Xe || Xe(), te(qe), null === Fe || void 0 === Fe || Fe())
+      const Zk = (0, rk.useRef)(!1);
+      return (0, Gk.c)(Kk, {
+        adjust: kk => {
+          if (qk) return;
+          const rk = null !== Sk && void 0 !== Sk ? Sk : Math.max(wk, Math.round((Qk - jk) / 20 / wk) * wk),
+            Yk = pk(Rk + kk * rk * (yk ? -1 : 1));
+          Yk !== Rk && (null === Bk || void 0 === Bk || Bk(), Tk(Yk), null === lk || void 0 === lk || lk())
         },
-        setFraction: ee => {
-          if (Ze) return;
-          const Me = We(Ne + (se ? 1 - ee : ee) * (ye - Ne));
-          Me !== Pe && (ve.current || (ve.current = !0, null === Xe || void 0 === Xe || Xe()), te(Me))
+        setFraction: kk => {
+          if (qk) return;
+          const rk = pk(jk + (yk ? 1 - kk : kk) * (Qk - jk));
+          rk !== Rk && (Zk.current || (Zk.current = !0, null === Bk || void 0 === Bk || Bk()), Tk(rk))
         },
         endDrag: () => {
-          ve.current && (ve.current = !1, null === Fe || void 0 === Fe || Fe())
+          Zk.current && (Zk.current = !1, null === lk || void 0 === lk || lk())
         }
-      }), (0, ue.jsx)("div", {
-        ref: je,
+      }), (0, Dk.jsx)("div", {
+        ref: nk,
         style: {
           display: "contents"
         },
-        ...he.b,
-        children: (0, ue.jsx)(qe.e, {
-          ref: De,
-          value: Pe,
-          min: Ne,
-          max: ye,
-          step: Ye,
-          onChange: (ee, Pe) => {
-            if ("keydown" !== Pe.type) {
-              if ("mousemove" === Pe.type && 0 === Pe.buttons) return void De.current.handleEnd();
-              if (De.current.state.limit <= 0) return
+        ...Lk.d,
+        children: (0, Dk.jsx)(Yk.b, {
+          ref: Fk,
+          value: Rk,
+          min: jk,
+          max: Qk,
+          step: wk,
+          onChange: (kk, Rk) => {
+            if ("keydown" !== Rk.type) {
+              if ("mousemove" === Rk.type && 0 === Rk.buttons) return void Fk.current.handleEnd();
+              if (Fk.current.state.limit <= 0) return
             }
-            te(We(ee))
+            Tk(pk(kk))
           },
-          orientation: le,
-          reverse: se,
-          tooltip: xe,
-          labels: Re,
-          handleLabel: Le,
-          format: He,
+          orientation: ck,
+          reverse: yk,
+          tooltip: Ak,
+          labels: Ck,
+          handleLabel: Ek,
+          format: bk,
           onChangeStart: () => {
-            null === Xe || void 0 === Xe || Xe(), null === Qe || void 0 === Qe || Qe(!0)
+            null === Bk || void 0 === Bk || Bk(), null === Uk || void 0 === Uk || Uk(!0)
           },
           onChangeComplete: () => {
-            Je.current()
+            Hk.current()
           }
         })
       })
     }
-    async function Se() {
-      const ee = Re.NotificationProvider.showPromptPopup({
+    async function Sk() {
+      const kk = Ck.NotificationProvider.showPromptPopup({
         title: "settingsMenu:reloadPagePopupTitle",
         subtitle: "settingsMenu:reloadPagePopupSubtitle",
         confirmText: "settingsMenu:reloadPagePopupConfirm",
@@ -282,466 +282,466 @@ export const modules = {
         cancelText: "general:cancel",
         cancelTooltip: "",
         unlockPointerKey: "reloadToApplyPopup",
-        padStartsOn: "inGame" !== Qe.d.get("gameState") || (0, xe.r)() ? "confirm" : "cancel"
+        padStartsOn: "inGame" !== Uk.c.get("gameState") || (0, Ak.w)() ? "confirm" : "cancel"
       });
-      !0 === await ee.getResult() && (0, Le.reloadBloxd)()
+      !0 === await kk.getResult() && (0, Ek.reloadBloxd)()
     }
 
-    function Ze(ee) {
+    function qk(kk) {
       let {
-        label: Pe,
-        options: Ne,
-        value: Me,
-        onChange: qe,
-        circleInfoText: ye
-      } = ee;
-      return (0, ue.jsxs)("div", {
+        label: Rk,
+        options: jk,
+        value: rk,
+        onChange: Yk,
+        circleInfoText: Qk
+      } = kk;
+      return (0, Dk.jsxs)("div", {
         className: "SettingBox SegmentedSettingRow",
-        children: [(0, ue.jsxs)("div", {
+        children: [(0, Dk.jsxs)("div", {
           className: "SliderText",
-          children: [Pe, ye && (0, ue.jsx)(Ye.e, {
+          children: [Rk, Qk && (0, Dk.jsx)(wk.b, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: ye
+            hoverInfo: Qk
           })]
-        }), (0, ue.jsx)(te.d, {
-          ariaLabel: Pe,
-          options: Ne,
-          value: Me,
-          onChange: qe
+        }), (0, Dk.jsx)(Tk.c, {
+          ariaLabel: Rk,
+          options: jk,
+          value: rk,
+          onChange: Yk
         })]
       })
     }
   },
-  10265: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      default: () => eP
+  10154: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      default: () => RR
     });
-    var Me = Ne(64),
-      qe = Ne(2034),
-      ye = Ne(7942),
-      Ye = Ne(437),
-      te = Ne(459),
-      le = Ne(2066),
-      se = Ne(1982),
-      Qe = Ne(2028),
-      xe = Ne(1974),
-      Re = Ne(6617),
-      Le = Ne(1847),
-      me = Ne(2162),
-      he = Ne(4928),
-      ue = Ne(5567),
-      He = Ne(7061),
-      Xe = Ne(1458),
-      de = Ne(2006),
-      Ve = Ne(99),
-      Fe = Ne(1535);
-    const Se = Ne.p + "static/media/bloxdhubLogo.6a6c367af2ad6e6f1eb3.webp";
-    var Ze = Ne(1373),
-      je = Ne.n(Ze),
-      Ke = Ne(1874),
-      ze = Ne(1834),
-      We = Ne(7938),
-      ke = Ne(1411);
-    const De = (0, Me.lazy)((() => Promise.all([Ne.e(158), Ne.e(110), Ne.e(196), Ne.e(197), Ne.e(165), Ne.e(730)]).then((() => Ne(10195))).then((ee => ({
-      default: ee.ShaderPackPublishForm
+    var rk = jk(76),
+      Yk = jk(2044),
+      Qk = jk(7891),
+      wk = jk(446),
+      Tk = jk(472),
+      ck = jk(2069),
+      yk = jk(1982),
+      Uk = jk(2034),
+      Ak = jk(1970),
+      Ck = jk(6591),
+      Ek = jk(1842),
+      Gk = jk(2152),
+      Lk = jk(4940),
+      Dk = jk(5524),
+      bk = jk(7022),
+      Bk = jk(1454),
+      Ik = jk(2015),
+      dk = jk(117),
+      lk = jk(1528);
+    const Sk = jk.p + "static/media/bloxdhubLogo.6a6c367af2ad6e6f1eb3.webp";
+    var qk = jk(1383),
+      nk = jk.n(qk),
+      Kk = jk(1867),
+      ak = jk(1828),
+      pk = jk(7887),
+      zk = jk(1413);
+    const Fk = (0, rk.lazy)((() => Promise.all([jk.e(158), jk.e(110), jk.e(196), jk.e(197), jk.e(165), jk.e(730)]).then((() => jk(10088))).then((kk => ({
+      default: kk.ShaderPackPublishForm
     })))));
 
-    function Je(ee) {
+    function Hk(kk) {
       let {
-        details: Pe,
-        owner: Ne,
-        onChanged: qe
-      } = ee;
+        details: Rk,
+        owner: jk,
+        onChanged: Yk
+      } = kk;
       const {
-        t: Ye
-      } = (0, Fe.D)(), te = (0, Qe.useNavigatePreserveSearch)(), {
-        userContext: le
-      } = (0, Xe.d)(), [Re, Le] = (0, Me.useState)(!1), [me, he] = (0, Me.useState)(null), [ue, He] = (0, Me.useState)(!1), {
-        packId: Ve,
-        name: Se,
-        description: Ze,
-        live: Je
-      } = Pe;
-      async function ve(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qe;
-        Le(!0), he(null);
+        t: wk
+      } = (0, lk.D)(), Tk = (0, Uk.useNavigatePreserveSearch)(), {
+        userContext: ck
+      } = (0, Bk.d)(), [Ck, Ek] = (0, rk.useState)(!1), [Gk, Lk] = (0, rk.useState)(null), [Dk, bk] = (0, rk.useState)(!1), {
+        packId: dk,
+        name: Sk,
+        description: qk,
+        live: Hk
+      } = Rk;
+      async function Zk(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Yk;
+        Ek(!0), Lk(null);
         try {
-          await ee(), Pe()
-        } catch (Ne) {
-          console.error("Failed to change a shader pack", Ne), he((0, We.C)(Ne, Ye, "shaderPackListing:ownerActionFailed"))
+          await kk(), Rk()
+        } catch (jk) {
+          console.error("Failed to change a shader pack", jk), Lk((0, pk.D)(jk, wk, "shaderPackListing:ownerActionFailed"))
         } finally {
-          Le(!1)
+          Ek(!1)
         }
       }
-      const pe = (0, We.z)(le);
-      return (0, ke.jsxs)("section", {
+      const tk = (0, pk.A)(ck);
+      return (0, zk.jsxs)("section", {
         className: "ShaderPackOwnerPanel",
-        children: [(0, ke.jsx)("h2", {
+        children: [(0, zk.jsx)("h2", {
           className: "ShaderPackSectionTitle",
-          children: Ye("general:manage")
-        }), (0, We.bb)(Ne, !(null === Je || void 0 === Je || !Je.renderId), Date.now(), Ye).map((ee => (0, ke.jsxs)("div", {
-          className: je()("ShaderPackOwnerNotice", {
-            Warning: "warning" === ee.tone
+          children: wk("general:manage")
+        }), (0, pk._)(jk, !(null === Hk || void 0 === Hk || !Hk.renderId), Date.now(), wk).map((kk => (0, zk.jsxs)("div", {
+          className: nk()("ShaderPackOwnerNotice", {
+            Warning: "warning" === kk.tone
           }),
-          children: [(0, ke.jsx)(Ke.b, {
-            name: "warning" === ee.tone ? "triangle-exclamation" : "circle-info"
-          }), (0, ke.jsxs)("div", {
-            children: [ee.text, ee.detail && (0, ke.jsx)("pre", {
+          children: [(0, zk.jsx)(Kk.e, {
+            name: "warning" === kk.tone ? "triangle-exclamation" : "circle-info"
+          }), (0, zk.jsxs)("div", {
+            children: [kk.text, kk.detail && (0, zk.jsx)("pre", {
               className: "ShaderPackOwnerNoticeDetail",
-              children: ee.detail
+              children: kk.detail
             })]
           })]
-        }, ee.text))), Pe.ban && (0, ke.jsxs)("div", {
+        }, kk.text))), Rk.ban && (0, zk.jsxs)("div", {
           className: "ShaderPackOwnerNotice Warning",
-          children: [(0, ke.jsx)(Ke.b, {
+          children: [(0, zk.jsx)(Kk.e, {
             name: "ban"
-          }), (0, ke.jsxs)("div", {
-            children: ["Banned by ", Pe.ban.byName, " on ", new Date(Pe.ban.at).toLocaleString()]
+          }), (0, zk.jsxs)("div", {
+            children: ["Banned by ", Rk.ban.byName, " on ", new Date(Rk.ban.at).toLocaleString()]
           })]
-        }), me && (0, ke.jsx)("div", {
+        }), Gk && (0, zk.jsx)("div", {
           className: "ShaderPackOwnerError",
-          children: me
-        }), (0, ke.jsxs)("div", {
+          children: Gk
+        }), (0, zk.jsxs)("div", {
           className: "ShaderPackOwnerActions",
-          children: [(0, ke.jsxs)(xe.Z, {
-            disabled: Re,
+          children: [(0, zk.jsxs)(Ak._, {
+            disabled: Ck,
             onClick: () => {
               !async function() {
-                const ee = await ze.NotificationProvider.showInputPopup({
+                const kk = await ak.NotificationProvider.showInputPopup({
                   title: "shaderPackListing:renameTitle",
-                  initialValue: Se,
-                  maxLength: ye.E,
+                  initialValue: Sk,
+                  maxLength: Qk.F,
                   submitText: "general:save",
-                  validate: ee => ee.trim().length < ye.F ? Ye("shaderPackListing:nameTooShort", {
-                    min: String(ye.F)
+                  validate: kk => kk.trim().length < Qk.I ? wk("shaderPackListing:nameTooShort", {
+                    min: String(Qk.I)
                   }) : null
                 }).getResult();
-                "notificationTornDown" !== ee && "submit" === (null === ee || void 0 === ee ? void 0 : ee.type) && ee.value.trim() !== Se && await ve((() => de.c.updateShaderPack(le, {
-                  packId: Ve,
-                  name: ee.value.trim()
+                "notificationTornDown" !== kk && "submit" === (null === kk || void 0 === kk ? void 0 : kk.type) && kk.value.trim() !== Sk && await Zk((() => Ik.d.updateShaderPack(ck, {
+                  packId: dk,
+                  name: kk.value.trim()
                 })))
               }()
             },
-            children: [(0, ke.jsx)(Ke.b, {
+            children: [(0, zk.jsx)(Kk.e, {
               name: "pen"
-            }), " ", Ye("shaderPackListing:rename")]
-          }), (0, ke.jsxs)(xe.Z, {
-            disabled: Re,
+            }), " ", wk("shaderPackListing:rename")]
+          }), (0, zk.jsxs)(Ak._, {
+            disabled: Ck,
             onClick: () => {
               !async function() {
-                const ee = await ze.NotificationProvider.showInputPopup({
+                const kk = await ak.NotificationProvider.showInputPopup({
                   title: "shaderPackListing:editDescription",
-                  initialValue: Ze,
-                  maxLength: ye.u,
+                  initialValue: qk,
+                  maxLength: Qk.x,
                   multiline: !0,
                   allowEmptySubmit: !0,
                   submitText: "general:save"
                 }).getResult();
-                "notificationTornDown" !== ee && "submit" === (null === ee || void 0 === ee ? void 0 : ee.type) && ee.value.trim() !== Ze && await ve((() => de.c.updateShaderPack(le, {
-                  packId: Ve,
-                  description: ee.value.trim()
+                "notificationTornDown" !== kk && "submit" === (null === kk || void 0 === kk ? void 0 : kk.type) && kk.value.trim() !== qk && await Zk((() => Ik.d.updateShaderPack(ck, {
+                  packId: dk,
+                  description: kk.value.trim()
                 })))
               }()
             },
-            children: [(0, ke.jsx)(Ke.b, {
+            children: [(0, zk.jsx)(Kk.e, {
               name: "file-lines"
-            }), " ", Ye("shaderPackListing:editDescription")]
-          }), (0, ke.jsxs)(xe.Z, {
-            disabled: Re || Ne.isBanned && !Ne.listed,
+            }), " ", wk("shaderPackListing:editDescription")]
+          }), (0, zk.jsxs)(Ak._, {
+            disabled: Ck || jk.isBanned && !jk.listed,
             onClick: () => {
-              ve((() => de.c.updateShaderPack(le, {
-                packId: Ve,
-                listed: !Ne.listed
+              Zk((() => Ik.d.updateShaderPack(ck, {
+                packId: dk,
+                listed: !jk.listed
               })))
             },
-            children: [(0, ke.jsx)(Ke.b, {
-              name: Ne.listed ? "eye-slash" : "eye"
-            }), " ", Ye(Ne.listed ? "shaderPackListing:unlist" : "shaderPackListing:relist")]
-          }), !Ne.isBanned && (0, ke.jsxs)(xe.e, {
-            disabled: Re,
+            children: [(0, zk.jsx)(Kk.e, {
+              name: jk.listed ? "eye-slash" : "eye"
+            }), " ", wk(jk.listed ? "shaderPackListing:unlist" : "shaderPackListing:relist")]
+          }), !jk.isBanned && (0, zk.jsxs)(Ak.d, {
+            disabled: Ck,
             onClick: () => {
-              He(!ue)
+              bk(!Dk)
             },
-            children: [(0, ke.jsx)(Ke.b, {
+            children: [(0, zk.jsx)(Kk.e, {
               name: "upload"
-            }), " ", Ye("shaderPackListing:uploadVersion")]
-          }), (0, ke.jsxs)(xe.V, {
-            disabled: Re || Ne.isBanned,
+            }), " ", wk("shaderPackListing:uploadVersion")]
+          }), (0, zk.jsxs)(Ak.V, {
+            disabled: Ck || jk.isBanned,
             onClick: () => {
               !async function() {
-                !0 === await ze.NotificationProvider.showPromptPopup({
+                !0 === await ak.NotificationProvider.showPromptPopup({
                   title: "shaderPackListing:deleteTitle",
                   subtitle: "shaderPackListing:deleteSubtitle",
                   confirmText: "general:delete",
                   cancelText: "general:cancel",
                   tone: "destructive"
-                }).getResult() && await ve((() => de.c.deleteShaderPack(le, Ve)), (() => {
-                  te(`${We.Z}?section=mine`, {
+                }).getResult() && await Zk((() => Ik.d.deleteShaderPack(ck, dk)), (() => {
+                  Tk(`${pk.X}?section=mine`, {
                     replace: !0
                   })
                 }))
               }()
             },
-            children: [(0, ke.jsx)(Ke.b, {
+            children: [(0, zk.jsx)(Kk.e, {
               name: "trash-can"
-            }), " ", Ye("general:delete")]
-          }), pe && (0, ke.jsxs)(xe.V, {
-            disabled: Re,
+            }), " ", wk("general:delete")]
+          }), tk && (0, zk.jsxs)(Ak.V, {
+            disabled: Ck,
             onClick: () => {
-              ve((() => de.c.setShaderPackBanned(le, Ve, !Ne.isBanned)))
+              Zk((() => Ik.d.setShaderPackBanned(ck, dk, !jk.isBanned)))
             },
-            children: [(0, ke.jsx)(Ke.b, {
-              name: Ne.isBanned ? "circle-check" : "ban"
-            }), " ", Ne.isBanned ? "Unban" : "Ban"]
+            children: [(0, zk.jsx)(Kk.e, {
+              name: jk.isBanned ? "circle-check" : "ban"
+            }), " ", jk.isBanned ? "Unban" : "Ban"]
           })]
-        }), ue && (0, ke.jsx)(Me.Suspense, {
-          fallback: (0, ke.jsx)(se.b, {}),
-          children: (0, ke.jsx)(De, {
+        }), Dk && (0, zk.jsx)(rk.Suspense, {
+          fallback: (0, zk.jsx)(yk.c, {}),
+          children: (0, zk.jsx)(Fk, {
             existing: {
-              packId: Ve,
-              name: Se,
-              description: Ze
+              packId: dk,
+              name: Sk,
+              description: qk
             },
             onPublished: () => {
-              He(!1), qe()
+              bk(!1), Yk()
             }
           })
         })]
       })
     }
-    var ve = Ne(80),
-      pe = Ne(2608),
-      Ae = Ne(1639),
-      ne = Ne(10280),
-      Ue = Ne(1541),
-      we = Ne(10179),
-      Ee = Ne(10177),
-      Te = Ne(10189),
-      oe = Ne(1623);
+    var Zk = jk(94),
+      tk = jk(2567),
+      Xk = jk(1618),
+      xk = jk(10164),
+      Jk = jk(1543),
+      Nk = jk(10068),
+      vk = jk(10064),
+      fk = jk(10078),
+      ik = jk(1606);
 
-    function ge(ee) {
+    function Vk(kk) {
       let {
-        item: Pe
-      } = ee;
+        item: Rk
+      } = kk;
       const {
-        t: Ne
-      } = (0, Fe.D)(), [qe] = (0, we.j)(), [Ye, te] = (0, Me.useState)(qe), [le, se] = (0, Me.useState)(!1), [Qe, xe] = (0, Me.useState)(!1), {
-        s3Url: Re
-      } = Ue.clientSideServerUrls, {
-        width: Le,
-        height: me
-      } = ye.w.large, he = (0, ye.z)(Re, Pe, Ye, "large"), {
-        renderVersion: ue
-      } = Pe;
-      return (0, ke.jsxs)("div", {
+        t: jk
+      } = (0, lk.D)(), [Yk] = (0, Nk.k)(), [wk, Tk] = (0, rk.useState)(Yk), [ck, yk] = (0, rk.useState)(!1), [Uk, Ak] = (0, rk.useState)(!1), {
+        s3Url: Ck
+      } = Jk.clientSideServerUrls, {
+        width: Ek,
+        height: Gk
+      } = Qk.y.large, Lk = (0, Qk.C)(Ck, Rk, wk, "large"), {
+        renderVersion: Dk
+      } = Rk;
+      return (0, zk.jsxs)("div", {
         className: "ShaderPackPreviews",
-        children: [(0, ke.jsx)(Te.c, {
-          selected: Ye,
-          onSelect: ee => {
-            te(ee), se(!1)
+        children: [(0, zk.jsx)(fk.c, {
+          selected: wk,
+          onSelect: kk => {
+            Tk(kk), yk(!1)
           },
-          imageUrl: ee => (0, ye.z)(Re, Pe, ee, "thumb")
-        }), (0, ke.jsxs)("div", {
+          imageUrl: kk => (0, Qk.C)(Ck, Rk, kk, "thumb")
+        }), (0, zk.jsxs)("div", {
           className: "ShaderPackPreviewStage",
-          children: [!le && (0, ke.jsxs)(oe.e, {
+          children: [!ck && (0, zk.jsxs)(ik.b, {
             as: "button",
             level: 3,
             surface: "raised",
             type: "button",
             className: "ShaderPackPreviewMain",
-            title: null === ue ? void 0 : Ne("shaderPackListing:fullSize"),
-            disabled: null === ue,
+            title: null === Dk ? void 0 : jk("shaderPackListing:fullSize"),
+            disabled: null === Dk,
             onClick: () => {
-              xe(!0)
+              Ak(!0)
             },
-            children: [(0, ke.jsx)("img", {
-              src: he,
-              width: Le,
-              height: me,
-              alt: Ne(We.pb[Ye]),
+            children: [(0, zk.jsx)("img", {
+              src: Lk,
+              width: Ek,
+              height: Gk,
+              alt: jk(pk.eb[wk]),
               draggable: !1
-            }), (0, ke.jsx)(Ee.e, {
-              item: Pe
+            }), (0, zk.jsx)(vk.d, {
+              item: Rk
             })]
-          }), !le && null !== ue && (0, ke.jsxs)(Ce, {
+          }), !ck && null !== Dk && (0, zk.jsxs)(mk, {
             side: "Right",
             onClick: () => {
-              se(!0)
+              yk(!0)
             },
-            children: [(0, ke.jsx)(Ke.b, {
+            children: [(0, zk.jsx)(Kk.e, {
               name: "arrows-left-right"
-            }), " ", Ne("shaderPackListing:compare")]
-          }), le && null !== ue && (0, ke.jsx)(Be, {
-            item: Pe,
-            packUrl: he,
-            baselineUrl: (0, ye.r)(Re, ue, Ye, "large")
-          }), le && (0, ke.jsx)(Ce, {
+            }), " ", jk("shaderPackListing:compare")]
+          }), ck && null !== Dk && (0, zk.jsx)(Pk, {
+            item: Rk,
+            packUrl: Lk,
+            baselineUrl: (0, Qk.t)(Ck, Dk, wk, "large")
+          }), ck && (0, zk.jsx)(mk, {
             side: "Left",
             onClick: () => {
-              se(!1)
+              yk(!1)
             },
-            children: Ne("shaderPackListing:withPack")
-          }), le && (0, ke.jsx)(Ce, {
+            children: jk("shaderPackListing:withPack")
+          }), ck && (0, zk.jsx)(mk, {
             side: "Right",
             onClick: () => {
-              se(!1)
+              yk(!1)
             },
-            children: Ne("shaderPackListing:withoutPack")
+            children: jk("shaderPackListing:withoutPack")
           })]
-        }), Qe && (0, ke.jsx)(Ge, {
-          fullUrl: (0, ye.z)(Re, Pe, Ye, "full"),
-          largeUrl: he,
-          alt: Ne(We.pb[Ye]),
+        }), Uk && (0, zk.jsx)(sk, {
+          fullUrl: (0, Qk.C)(Ck, Rk, wk, "full"),
+          largeUrl: Lk,
+          alt: jk(pk.eb[wk]),
           onClose: () => {
-            xe(!1)
+            Ak(!1)
           }
         })]
       })
     }
 
-    function Ge(ee) {
+    function sk(kk) {
       let {
-        fullUrl: Pe,
-        largeUrl: Ne,
-        alt: qe,
-        onClose: ye
-      } = ee;
-      const Ye = (0, Me.useRef)(null);
-      return (0, Ae.m)("popup", Ye, ye), (0, Me.useEffect)((() => {
-        function ee(ee) {
-          "Escape" === ee.key && (ee.stopPropagation(), ye())
+        fullUrl: Rk,
+        largeUrl: jk,
+        alt: Yk,
+        onClose: Qk
+      } = kk;
+      const wk = (0, rk.useRef)(null);
+      return (0, Xk.y)("popup", wk, Qk), (0, rk.useEffect)((() => {
+        function kk(kk) {
+          "Escape" === kk.key && (kk.stopPropagation(), Qk())
         }
-        return window.addEventListener("keydown", ee, !0), () => {
-          window.removeEventListener("keydown", ee, !0)
+        return window.addEventListener("keydown", kk, !0), () => {
+          window.removeEventListener("keydown", kk, !0)
         }
-      }), [ye]), (0, ve.createPortal)((0, ke.jsxs)("div", {
-        ref: Ye,
+      }), [Qk]), (0, Zk.createPortal)((0, zk.jsxs)("div", {
+        ref: wk,
         className: "ShaderPackFullSize",
-        onClick: ye,
-        children: [(0, ke.jsx)("img", {
+        onClick: Qk,
+        children: [(0, zk.jsx)("img", {
           className: "ShaderPackFullSizeImage",
-          src: Pe,
-          alt: qe,
+          src: Rk,
+          alt: Yk,
           draggable: !1,
           style: {
-            backgroundImage: `url(${Ne})`
+            backgroundImage: `url(${jk})`
           }
-        }), (0, ke.jsx)(xe.l, {
+        }), (0, zk.jsx)(Ak.f, {
           className: "ShaderPackFullSizeClose",
-          onClick: ye
+          onClick: Qk
         })]
       }), document.body)
     }
-    const re = 5;
+    const uk = 5;
 
-    function Be(ee) {
+    function Pk(kk) {
       let {
-        item: Pe,
-        packUrl: Ne,
-        baselineUrl: qe
-      } = ee;
+        item: Rk,
+        packUrl: jk,
+        baselineUrl: Yk
+      } = kk;
       const {
-        t: Ye
-      } = (0, Fe.D)(), [te, le] = (0, Me.useState)(50), se = (0, Me.useRef)(!1), Qe = (0, Me.useRef)(null), {
-        width: xe,
-        height: Re
-      } = ye.w.large;
+        t: wk
+      } = (0, lk.D)(), [Tk, ck] = (0, rk.useState)(50), yk = (0, rk.useRef)(!1), Uk = (0, rk.useRef)(null), {
+        width: Ak,
+        height: Ck
+      } = Qk.y.large;
 
-      function Le(ee) {
-        le((Pe => (0, pe.h)(Pe + ee, 0, 100)))
+      function Ek(kk) {
+        ck((Rk => (0, tk.e)(Rk + kk, 0, 100)))
       }
 
-      function me(ee) {
-        const Pe = ee.currentTarget.getBoundingClientRect();
-        le((0, pe.h)((ee.clientX - Pe.left) / Pe.width * 100, 0, 100))
+      function Gk(kk) {
+        const Rk = kk.currentTarget.getBoundingClientRect();
+        ck((0, tk.e)((kk.clientX - Rk.left) / Rk.width * 100, 0, 100))
       }
-      return (0, ne.f)(Qe, {
-        adjust: ee => {
-          Le(ee * re)
+      return (0, xk.c)(Uk, {
+        adjust: kk => {
+          Ek(kk * uk)
         },
-        setFraction: ee => {
-          le(100 * ee)
+        setFraction: kk => {
+          ck(100 * kk)
         },
         endDrag: () => {}
-      }), (0, ke.jsxs)(oe.e, {
+      }), (0, zk.jsxs)(ik.b, {
         level: 3,
         surface: "raised",
-        ref: Qe,
+        ref: Uk,
         className: "ShaderPackCompare",
         "data-pad-slider": "",
         "data-pad-focusable": "",
         role: "slider",
         tabIndex: 0,
-        "aria-label": Ye("shaderPackListing:compare"),
+        "aria-label": wk("shaderPackListing:compare"),
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": Math.round(te),
+        "aria-valuenow": Math.round(Tk),
         style: {
-          "--split": `${te}%`
+          "--split": `${Tk}%`
         },
-        onKeyDown: function(ee) {
-          const Pe = "ArrowLeft" === ee.key ? -re : "ArrowRight" === ee.key ? re : 0;
-          0 !== Pe && (ee.preventDefault(), Le(Pe))
+        onKeyDown: function(kk) {
+          const Rk = "ArrowLeft" === kk.key ? -uk : "ArrowRight" === kk.key ? uk : 0;
+          0 !== Rk && (kk.preventDefault(), Ek(Rk))
         },
-        onPointerDown: ee => {
-          se.current = !0, ee.currentTarget.setPointerCapture(ee.pointerId), me(ee)
+        onPointerDown: kk => {
+          yk.current = !0, kk.currentTarget.setPointerCapture(kk.pointerId), Gk(kk)
         },
-        onPointerMove: ee => {
-          se.current && me(ee)
+        onPointerMove: kk => {
+          yk.current && Gk(kk)
         },
         onPointerUp: () => {
-          se.current = !1
+          yk.current = !1
         },
         onPointerCancel: () => {
-          se.current = !1
+          yk.current = !1
         },
-        children: [(0, ke.jsx)("img", {
+        children: [(0, zk.jsx)("img", {
           className: "ShaderPackCompareBaseline",
-          src: qe,
-          width: xe,
-          height: Re,
+          src: Yk,
+          width: Ak,
+          height: Ck,
           alt: "",
           draggable: !1,
           style: {
-            backgroundImage: `url(${Ne})`
+            backgroundImage: `url(${jk})`
           }
-        }), (0, ke.jsx)("div", {
+        }), (0, zk.jsx)("div", {
           className: "ShaderPackCompareLine"
-        }), (0, ke.jsx)("img", {
+        }), (0, zk.jsx)("img", {
           className: "ShaderPackComparePack",
-          src: Ne,
-          width: xe,
-          height: Re,
+          src: jk,
+          width: Ak,
+          height: Ck,
           alt: "",
           draggable: !1
-        }), (0, ke.jsx)(Ee.e, {
-          item: Pe,
+        }), (0, zk.jsx)(vk.d, {
+          item: Rk,
           className: "ShaderPackCompareNotice"
         })]
       })
     }
 
-    function Ce(ee) {
+    function mk(kk) {
       let {
-        side: Pe,
-        onClick: Ne,
-        children: Me
-      } = ee;
-      return (0, ke.jsx)("button", {
+        side: Rk,
+        onClick: jk,
+        children: rk
+      } = kk;
+      return (0, zk.jsx)("button", {
         type: "button",
-        className: `ShaderPackStageButton ${Pe}`,
-        onClick: Ne,
-        children: (0, ke.jsx)("span", {
+        className: `ShaderPackStageButton ${Rk}`,
+        onClick: jk,
+        children: (0, zk.jsx)("span", {
           className: "ShaderPackStageButtonFace SmallTextBold",
-          children: Me
+          children: rk
         })
       })
     }
-    var fe = Ne(10286),
-      Ie = Ne(1024),
-      ie = Ne(1089),
-      Oe = Ne(5822);
-    const ce = {
+    var hk = jk(10170),
+      gk = jk(1032),
+      ek = jk(1096),
+      Wk = jk(5775);
+    const Ok = {
       compiler: "shaderPack:compilerUnavailable",
       download: "shaderPackListing:useDownloadFailed",
       apiVersion: "shaderPackListing:useOtherApiVersion",
@@ -750,472 +750,472 @@ export const modules = {
       save: "shaderPack:saveFailed"
     };
 
-    function ae(ee) {
+    function Mk(kk) {
       const {
-        userContext: Pe
-      } = (0, Xe.d)(), [qe, ye] = (0, Me.useState)(null), [Ye, te] = (0, Me.useState)(!1), [le, se] = (0, Me.useState)(!1), [Qe, xe] = (0, Me.useState)(null), Re = null === ee || void 0 === ee ? void 0 : ee.packId, Le = null === ee || void 0 === ee ? void 0 : ee.sourceHash;
-      return (0, Me.useEffect)((() => {
-        if (te(!1), xe(null), void 0 === Re) return;
-        let ee = !1;
-        return Promise.all([(0, Ve.hasUsableWebGpuAdapter)(), (0, Oe.f)()]).then((Pe => {
-          let [Ne, Me] = Pe;
-          var qe;
-          ee || (ye(Ne), te((null === Me || void 0 === Me || null === (qe = Me.listing) || void 0 === qe ? void 0 : qe.packId) === Re && Me.listing.sourceHash === Le))
-        })).catch((Pe => {
-          console.error("Failed to check whether this shader pack can be used", Pe), ee || ye(!1)
+        userContext: Rk
+      } = (0, Bk.d)(), [Yk, Qk] = (0, rk.useState)(null), [wk, Tk] = (0, rk.useState)(!1), [ck, yk] = (0, rk.useState)(!1), [Uk, Ak] = (0, rk.useState)(null), Ck = null === kk || void 0 === kk ? void 0 : kk.packId, Ek = null === kk || void 0 === kk ? void 0 : kk.sourceHash;
+      return (0, rk.useEffect)((() => {
+        if (Tk(!1), Ak(null), void 0 === Ck) return;
+        let kk = !1;
+        return Promise.all([(0, dk.hasUsableWebGpuAdapter)(), (0, Wk.h)()]).then((Rk => {
+          let [jk, rk] = Rk;
+          var Yk;
+          kk || (Qk(jk), Tk((null === rk || void 0 === rk || null === (Yk = rk.listing) || void 0 === Yk ? void 0 : Yk.packId) === Ck && rk.listing.sourceHash === Ek))
+        })).catch((Rk => {
+          console.error("Failed to check whether this shader pack can be used", Rk), kk || Qk(!1)
         })), () => {
-          ee = !0
+          kk = !0
         }
-      }), [Re, Le]), {
-        webGpuUsable: qe,
-        inUse: Ye,
-        busy: le,
-        errorKey: Qe,
+      }), [Ck, Ek]), {
+        webGpuUsable: Yk,
+        inUse: wk,
+        busy: ck,
+        errorKey: Uk,
         use: () => {
-          null !== ee && async function(ee) {
-            se(!0), xe(null);
+          null !== kk && async function(kk) {
+            yk(!0), Ak(null);
             try {
               const {
-                installListedShaderPack: Me
-              } = await Promise.all([Ne.e(110), Ne.e(196), Ne.e(197), Ne.e(203)]).then((() => Ne(43607))), qe = await Me({
-                packId: ee.packId,
-                sourceHash: ee.sourceHash,
-                name: ee.name,
-                ownerName: ee.ownerName,
-                description: ee.description
+                installListedShaderPack: rk
+              } = await Promise.all([jk.e(110), jk.e(196), jk.e(197), jk.e(203)]).then((() => jk(43802))), Yk = await rk({
+                packId: kk.packId,
+                sourceHash: kk.sourceHash,
+                name: kk.name,
+                ownerName: kk.ownerName,
+                description: kk.description
               });
-              if ("failed" === qe.kind) return void xe(ce[qe.reason]);
-              te(!0), de.c.recordShaderPackDownload(Pe, ee.packId).catch((ee => {
-                console.error("Failed to count a shader pack's download", ee)
-              })), (0, fe.m)()
-            } catch (Me) {
-              console.error("Failed to use the shader pack", Me), xe("shaderPack:unexpectedError")
+              if ("failed" === Yk.kind) return void Ak(Ok[Yk.reason]);
+              Tk(!0), Ik.d.recordShaderPackDownload(Rk, kk.packId).catch((kk => {
+                console.error("Failed to count a shader pack's download", kk)
+              })), (0, hk.k)()
+            } catch (rk) {
+              console.error("Failed to use the shader pack", rk), Ak("shaderPack:unexpectedError")
             } finally {
-              se(!1)
+              yk(!1)
             }
-          }(ee)
+          }(kk)
         }
       }
     }
 
-    function be(ee) {
+    function kR(kk) {
       let {
-        packUse: Pe
-      } = ee;
+        packUse: Rk
+      } = kk;
       const {
-        t: Ne
-      } = (0, Fe.D)(), {
-        webGpuUsable: Me,
-        inUse: qe,
-        busy: ye,
-        errorKey: Ye,
-        use: te
-      } = Pe, le = (0, ie.e)(), se = qe && !le;
-      return (0, ke.jsxs)("div", {
+        t: jk
+      } = (0, lk.D)(), {
+        webGpuUsable: rk,
+        inUse: Yk,
+        busy: Qk,
+        errorKey: wk,
+        use: Tk
+      } = Rk, ck = (0, ek.b)(), yk = Yk && !ck;
+      return (0, zk.jsxs)("div", {
         className: "ShaderPackUse",
-        children: [(0, ke.jsxs)(xe.m, {
-          disabled: !0 !== Me || qe || le,
-          loading: ye,
-          onClick: te,
-          children: [(0, ke.jsx)(Ke.b, {
-            name: se ? "check" : "download"
-          }), " ", Ne(se ? "shaderPackListing:inUse" : "shaderPackListing:use")]
-        }), le && (0, ke.jsx)("div", {
+        children: [(0, zk.jsxs)(Ak.j, {
+          disabled: !0 !== rk || Yk || ck,
+          loading: Qk,
+          onClick: Tk,
+          children: [(0, zk.jsx)(Kk.e, {
+            name: yk ? "check" : "download"
+          }), " ", jk(yk ? "shaderPackListing:inUse" : "shaderPackListing:use")]
+        }), ck && (0, zk.jsx)("div", {
           className: "ShaderPackUseNote",
-          children: Ne("shaderPack:pausedOnIos")
-        }), !le && !1 === Me && (0, ke.jsx)("div", {
+          children: jk("shaderPack:pausedOnIos")
+        }), !ck && !1 === rk && (0, zk.jsx)("div", {
           className: "ShaderPackUseNote",
-          children: Ne((0, Ie.g)() ? "shaderPack:needsWebGpuDisabledUntilRestart" : "shaderPack:needsWebGpu")
-        }), Ye && (0, ke.jsx)("div", {
+          children: jk((0, gk.m)() ? "shaderPack:needsWebGpuDisabledUntilRestart" : "shaderPack:needsWebGpu")
+        }), wk && (0, zk.jsx)("div", {
           className: "ShaderPackUseNote Error",
-          children: Ne(Ye)
+          children: jk(wk)
         })]
       })
     }
 
-    function eP() {
-      var ee;
+    function RR() {
+      var kk;
       const {
-        t: Pe
-      } = (0, Fe.D)(), Ne = (0, Qe.useNavigatePreserveSearch)(), {
-        packId: ye
-      } = (0, qe.C)(), {
-        userContext: Ye,
-        isUserContextUpdating: te
-      } = (0, Xe.d)(), [Le, he] = (0, Me.useState)(null), [ue, Ve] = (0, Me.useState)(null), [Se, Ze] = (0, Me.useState)(0), je = (0, Me.useRef)(0);
+        t: Rk
+      } = (0, lk.D)(), jk = (0, Uk.useNavigatePreserveSearch)(), {
+        packId: Qk
+      } = (0, Yk.E)(), {
+        userContext: wk,
+        isUserContextUpdating: Tk
+      } = (0, Bk.d)(), [Ek, Lk] = (0, rk.useState)(null), [Dk, dk] = (0, rk.useState)(null), [Sk, qk] = (0, rk.useState)(0), nk = (0, rk.useRef)(0);
 
-      function Ke() {
-        var ee;
-        null !== (ee = (0, Qe.getPreviousLocation)()) && void 0 !== ee && ee.startsWith(We.Z) ? Ne(-1) : Ne(We.Z)
-      }(0, He.c)(Ke), (0, we.b)(), (0, Me.useEffect)((() => {
-        if (te || void 0 === ye) return;
-        const ee = ++je.current;
-        Ve(null), de.c.getShaderPack(Ye, ye).then((Pe => {
-          je.current === ee && he(Pe)
-        })).catch((Pe => {
-          je.current === ee && (console.error("Failed to get the shader pack", Pe), he(null), Ve({
-            error: Pe
+      function Kk() {
+        var kk;
+        null !== (kk = (0, Uk.getPreviousLocation)()) && void 0 !== kk && kk.startsWith(pk.X) ? jk(-1) : jk(pk.X)
+      }(0, bk.e)(Kk), (0, Nk.e)(), (0, rk.useEffect)((() => {
+        if (Tk || void 0 === Qk) return;
+        const kk = ++nk.current;
+        dk(null), Ik.d.getShaderPack(wk, Qk).then((Rk => {
+          nk.current === kk && Lk(Rk)
+        })).catch((Rk => {
+          nk.current === kk && (console.error("Failed to get the shader pack", Rk), Lk(null), dk({
+            error: Rk
           }))
         }))
-      }), [ye, Ye, te, Se]);
-      const ze = () => {
-          Ze((ee => ee + 1))
+      }), [Qk, wk, Tk, Sk]);
+      const ak = () => {
+          qk((kk => kk + 1))
         },
-        De = (null === Le || void 0 === Le ? void 0 : Le.packId) === ye ? Le : null,
-        ve = (0, we.m)(),
-        pe = ae(null !== (ee = null === De || void 0 === De ? void 0 : De.live) && void 0 !== ee ? ee : null),
-        Ae = null !== De && void 0 !== De && De.live ? (0, ke.jsx)(PP, {
-          item: De.live,
-          favourites: ve,
-          packUse: pe
+        Fk = (null === Ek || void 0 === Ek ? void 0 : Ek.packId) === Qk ? Ek : null,
+        Zk = (0, Nk.n)(),
+        tk = Mk(null !== (kk = null === Fk || void 0 === Fk ? void 0 : Fk.live) && void 0 !== kk ? kk : null),
+        Xk = null !== Fk && void 0 !== Fk && Fk.live ? (0, zk.jsx)(jR, {
+          item: Fk.live,
+          favourites: Zk,
+          packUse: tk
         }) : null;
-      return (0, ke.jsxs)("article", {
+      return (0, zk.jsxs)("article", {
         className: "ShaderPackInformation AnimFadeIn",
-        children: [null !== De && (0, ke.jsx)(me.b, {
-          meta: (0, le.cb)(De.name)
-        }), (0, ke.jsx)(Re.b, {
-          onClick: Ke,
-          children: Pe("shaderPackListing:backToPacks")
-        }), null === De && null === ue && (0, ke.jsx)("div", {
+        children: [null !== Fk && (0, zk.jsx)(Gk.c, {
+          meta: (0, ck.Z)(Fk.name)
+        }), (0, zk.jsx)(Ck.b, {
+          onClick: Kk,
+          children: Rk("shaderPackListing:backToPacks")
+        }), null === Fk && null === Dk && (0, zk.jsx)("div", {
           className: "ShaderPackInformationMessage",
-          children: (0, ke.jsx)(se.b, {})
-        }), null !== ue && (0, ke.jsxs)("div", {
+          children: (0, zk.jsx)(yk.c, {})
+        }), null !== Dk && (0, zk.jsxs)("div", {
           className: "ShaderPackInformationMessage",
-          children: [(0, We.C)(ue.error, Pe, "shaderPackListing:loadPackFailed"), (0, ke.jsx)(xe.e, {
-            onClick: ze,
-            children: Pe("general:tryAgain")
+          children: [(0, pk.D)(Dk.error, Rk, "shaderPackListing:loadPackFailed"), (0, zk.jsx)(Ak.d, {
+            onClick: ak,
+            children: Rk("general:tryAgain")
           })]
-        }), null !== De && null === ue && (0, ke.jsxs)("div", {
+        }), null !== Fk && null === Dk && (0, zk.jsxs)("div", {
           className: "ShaderPackInformationBody",
-          children: [(0, ke.jsxs)("header", {
+          children: [(0, zk.jsxs)("header", {
             className: "ShaderPackInformationHeader",
-            children: [(0, ke.jsx)("h1", {
+            children: [(0, zk.jsx)("h1", {
               className: "FullyFancyText",
-              children: De.name
-            }), Ae]
-          }), De.live && (0, ke.jsx)(ge, {
-            item: De.live
-          }), De.live && (0, ke.jsx)(NP, {
-            item: De.live,
-            ownerPreview: De.ownerPreview,
-            bloxdhubSlug: De.bloxdhubSlug,
-            actions: Ae
-          }), De.owner && (0, ke.jsx)(Je, {
-            details: De,
-            owner: De.owner,
-            onChanged: ze
+              children: Fk.name
+            }), Xk]
+          }), Fk.live && (0, zk.jsx)(Vk, {
+            item: Fk.live
+          }), Fk.live && (0, zk.jsx)(rR, {
+            item: Fk.live,
+            ownerPreview: Fk.ownerPreview,
+            bloxdhubSlug: Fk.bloxdhubSlug,
+            actions: Xk
+          }), Fk.owner && (0, zk.jsx)(Hk, {
+            details: Fk,
+            owner: Fk.owner,
+            onChanged: ak
           })]
         })]
       })
     }
 
-    function PP(ee) {
+    function jR(kk) {
       let {
-        item: Pe,
-        favourites: Ne,
-        packUse: Me
-      } = ee;
-      const qe = Ne.isFavourite(Pe.packId);
-      return (0, ke.jsxs)("div", {
+        item: Rk,
+        favourites: jk,
+        packUse: rk
+      } = kk;
+      const Yk = jk.isFavourite(Rk.packId);
+      return (0, zk.jsxs)("div", {
         className: "ShaderPackInformationActions",
-        children: [Ve.featureFlags.settings.canUseShaderPacks && (0, ke.jsx)(be, {
-          packUse: Me
-        }), (0, ke.jsx)(xe.x, {
+        children: [dk.featureFlags.settings.canUseShaderPacks && (0, zk.jsx)(kR, {
+          packUse: rk
+        }), (0, zk.jsx)(Ak.x, {
           className: "ShaderPackInformationLike",
           onClick: () => {
-            Ne.toggle(Pe.packId)
+            jk.toggle(Rk.packId)
           },
-          isLiked: !0 === qe,
-          isLoading: null === qe
+          isLiked: !0 === Yk,
+          isLoading: null === Yk
         })]
       })
     }
 
-    function NP(ee) {
+    function rR(kk) {
       let {
-        item: Pe,
-        ownerPreview: Ne,
-        bloxdhubSlug: Me,
-        actions: qe
-      } = ee;
+        item: Rk,
+        ownerPreview: jk,
+        bloxdhubSlug: rk,
+        actions: Yk
+      } = kk;
       const {
-        t: te
-      } = (0, Fe.D)(), le = (0, ue.r)(), se = null === Me ? null : (0, ye.f)(Me);
-      return (0, ke.jsxs)("div", {
+        t: Tk
+      } = (0, lk.D)(), ck = (0, Dk.n)(), yk = null === rk ? null : (0, Qk.g)(rk);
+      return (0, zk.jsxs)("div", {
         className: "ShaderPackFacts",
-        children: [Pe.description && (0, ke.jsx)("p", {
+        children: [Rk.description && (0, zk.jsx)("p", {
           className: "ShaderPackDescription",
-          children: Pe.description
-        }), (0, ke.jsxs)("div", {
+          children: Rk.description
+        }), (0, zk.jsxs)("div", {
           className: "ShaderPackFeatureList",
-          children: [(null !== Ne || null !== se) && (0, ke.jsx)("div", {
+          children: [(null !== jk || null !== yk) && (0, zk.jsx)("div", {
             className: "ShaderPackAuthor",
-            children: null !== Ne ? (0, ke.jsxs)(ke.Fragment, {
-              children: [(0, ke.jsx)(he.f, {
-                playerSocialPreview: Ne,
+            children: null !== jk ? (0, zk.jsxs)(zk.Fragment, {
+              children: [(0, zk.jsx)(Lk.e, {
+                playerSocialPreview: jk,
                 showLocation: !1,
                 linkToProfile: !0
-              }), null !== se && (0, ke.jsx)("a", {
+              }), null !== yk && (0, zk.jsx)("a", {
                 className: "ShaderPackBloxdhubLogo",
-                href: se,
+                href: yk,
                 target: "_blank",
                 rel: "noopener noreferrer",
-                children: (0, ke.jsx)("img", {
-                  src: Se,
-                  alt: ye.e
+                children: (0, zk.jsx)("img", {
+                  src: Sk,
+                  alt: Qk.c
                 })
               })]
-            }) : (0, ke.jsxs)("a", {
+            }) : (0, zk.jsxs)("a", {
               className: "ShaderPackBloxdhubName",
-              href: se,
+              href: yk,
               target: "_blank",
               rel: "noopener noreferrer",
-              children: [ye.e, (0, ke.jsx)("img", {
-                src: Se,
+              children: [Qk.c, (0, zk.jsx)("img", {
+                src: Sk,
                 alt: ""
               })]
             })
-          }), We.F.filter((ee => Pe.features.includes(ee))).map((ee => (0, ke.jsx)(Qe.LinkPreserveSearch, {
+          }), pk.E.filter((kk => Rk.features.includes(kk))).map((kk => (0, zk.jsx)(Uk.LinkPreserveSearch, {
             className: "ShaderPackFeature",
-            to: (0, We.P)(ee),
-            children: te(We.Q[ee])
-          }, ee)))]
-        }), qe, (0, ke.jsxs)("dl", {
+            to: (0, pk.N)(kk),
+            children: Tk(pk.R[kk])
+          }, kk)))]
+        }), Yk, (0, zk.jsxs)("dl", {
           className: "ShaderPackFactList",
-          children: [(0, ke.jsxs)("div", {
-            children: [(0, ke.jsx)("dt", {
-              children: te("shaderPackListing:downloads")
-            }), (0, ke.jsx)("dd", {
-              children: (0, Ye.I)(Pe.downloads)
+          children: [(0, zk.jsxs)("div", {
+            children: [(0, zk.jsx)("dt", {
+              children: Tk("shaderPackListing:downloads")
+            }), (0, zk.jsx)("dd", {
+              children: (0, wk.N)(Rk.downloads)
             })]
-          }), (0, ke.jsx)(MP, {
-            label: te("shaderPackListing:updated"),
-            time: Pe.listedUpdatedAt,
-            now: le
-          }), (0, ke.jsx)(MP, {
-            label: te("shaderPackListing:created"),
-            time: Pe.publishedAt,
-            now: le
-          }), null !== Pe.gpuCost && (0, ke.jsxs)("div", {
-            children: [(0, ke.jsx)("dt", {
-              children: te("shaderPackListing:lag")
-            }), (0, ke.jsx)("dd", {
-              children: te("shaderPackListing:lagPercent", {
-                percent: String((0, We.V)(Pe.gpuCost))
+          }), (0, zk.jsx)(YR, {
+            label: Tk("shaderPackListing:updated"),
+            time: Rk.listedUpdatedAt,
+            now: ck
+          }), (0, zk.jsx)(YR, {
+            label: Tk("shaderPackListing:created"),
+            time: Rk.publishedAt,
+            now: ck
+          }), null !== Rk.gpuCost && (0, zk.jsxs)("div", {
+            children: [(0, zk.jsx)("dt", {
+              children: Tk("shaderPackListing:lag")
+            }), (0, zk.jsx)("dd", {
+              children: Tk("shaderPackListing:lagPercent", {
+                percent: String((0, pk.W)(Rk.gpuCost))
               })
             })]
-          }), (0, ke.jsxs)("div", {
-            children: [(0, ke.jsx)("dt", {
-              children: te("shaderPackListing:size")
-            }), (0, ke.jsx)("dd", {
-              children: te("shaderPackListing:sizeValue", {
-                kilobytes: String((0, We.S)(Pe.sourceBytes))
+          }), (0, zk.jsxs)("div", {
+            children: [(0, zk.jsx)("dt", {
+              children: Tk("shaderPackListing:size")
+            }), (0, zk.jsx)("dd", {
+              children: Tk("shaderPackListing:sizeValue", {
+                kilobytes: String((0, pk.U)(Rk.sourceBytes))
               })
             })]
-          }), (0, ke.jsxs)("div", {
-            children: [(0, ke.jsx)("dt", {
-              children: te("shaderPackListing:files")
-            }), (0, ke.jsx)("dd", {
-              children: Pe.fileCount
+          }), (0, zk.jsxs)("div", {
+            children: [(0, zk.jsx)("dt", {
+              children: Tk("shaderPackListing:files")
+            }), (0, zk.jsx)("dd", {
+              children: Rk.fileCount
             })]
           })]
         })]
       })
     }
 
-    function MP(ee) {
+    function YR(kk) {
       let {
-        label: Pe,
-        time: Ne,
-        now: Me
-      } = ee;
+        label: Rk,
+        time: jk,
+        now: rk
+      } = kk;
       const {
-        t: qe,
-        selectedLanguage: ye
-      } = (0, Fe.D)(), Ye = new Date(Ne);
-      let le = Ye.toLocaleDateString();
-      if (Me - Ne <= 30 * te.i) {
-        const ee = (0, Fe.s)(ye.code, "shaderPackListing:timeAgo");
-        le = qe("shaderPackListing:timeAgo", {
-          time: (0, te.db)(ee, Ne, Me)
+        t: Yk,
+        selectedLanguage: Qk
+      } = (0, lk.D)(), wk = new Date(jk);
+      let ck = wk.toLocaleDateString();
+      if (rk - jk <= 30 * Tk.m) {
+        const kk = (0, lk.n)(Qk.code, "shaderPackListing:timeAgo");
+        ck = Yk("shaderPackListing:timeAgo", {
+          time: (0, Tk.ab)(kk, jk, rk)
         })
       }
-      return (0, ke.jsx)(Le.i, {
-        tooltipInner: Ye.toLocaleString(),
-        children: (0, ke.jsxs)("div", {
-          children: [(0, ke.jsx)("dt", {
-            children: Pe
-          }), (0, ke.jsx)("dd", {
-            children: le
+      return (0, zk.jsx)(Ek.c, {
+        tooltipInner: wk.toLocaleString(),
+        children: (0, zk.jsxs)("div", {
+          children: [(0, zk.jsx)("dt", {
+            children: Rk
+          }), (0, zk.jsx)("dd", {
+            children: ck
           })]
         })
       })
     }
   },
-  10177: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => te
+  10064: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Tk
     });
-    var Me = Ne(1373),
-      qe = Ne.n(Me),
-      ye = Ne(1535),
-      Ye = Ne(1411);
+    var rk = jk(1383),
+      Yk = jk.n(rk),
+      Qk = jk(1528),
+      wk = jk(1413);
 
-    function te(ee) {
+    function Tk(kk) {
       let {
-        item: Pe,
-        className: Ne
-      } = ee;
+        item: Rk,
+        className: jk
+      } = kk;
       const {
-        t: Me
-      } = (0, ye.D)();
-      return null === Pe.renderId || Pe.previewsOutdated ? (0, Ye.jsx)("div", {
-        className: qe()("ShaderPackPreviewsNotice", Ne),
-        children: (0, Ye.jsx)("span", {
-          children: Me(null === Pe.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
+        t: rk
+      } = (0, Qk.D)();
+      return null === Rk.renderId || Rk.previewsOutdated ? (0, wk.jsx)("div", {
+        className: Yk()("ShaderPackPreviewsNotice", jk),
+        children: (0, wk.jsx)("span", {
+          children: rk(null === Rk.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
         })
       }) : null
     }
   },
-  10189: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => se
+  10078: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => yk
     });
-    var Me = Ne(1373),
-      qe = Ne.n(Me),
-      ye = Ne(7942),
-      Ye = Ne(1535),
-      te = Ne(7938),
-      le = Ne(1411);
+    var rk = jk(1383),
+      Yk = jk.n(rk),
+      Qk = jk(7891),
+      wk = jk(1528),
+      Tk = jk(7887),
+      ck = jk(1413);
 
-    function se(ee) {
+    function yk(kk) {
       let {
-        selected: Pe,
-        onSelect: Ne,
-        imageUrl: Me
-      } = ee;
+        selected: Rk,
+        onSelect: jk,
+        imageUrl: rk
+      } = kk;
       const {
-        t: se
-      } = (0, Ye.D)();
-      return (0, le.jsx)("div", {
+        t: yk
+      } = (0, wk.D)();
+      return (0, ck.jsx)("div", {
         className: "ShaderPackViewPicker",
-        children: ye.J.map((ee => {
-          const ye = Me(ee);
-          return (0, le.jsxs)("button", {
+        children: Qk.L.map((kk => {
+          const Qk = rk(kk);
+          return (0, ck.jsxs)("button", {
             type: "button",
-            "aria-pressed": ee === Pe,
-            className: qe()("ShaderPackViewOption", {
-              Selected: ee === Pe
+            "aria-pressed": kk === Rk,
+            className: Yk()("ShaderPackViewOption", {
+              Selected: kk === Rk
             }),
             onClick: () => {
-              Ne(ee)
+              jk(kk)
             },
-            children: [null !== ye && (0, le.jsx)("img", {
-              src: ye,
+            children: [null !== Qk && (0, ck.jsx)("img", {
+              src: Qk,
               alt: "",
               loading: "lazy",
               draggable: !1
-            }), (0, le.jsx)("span", {
+            }), (0, ck.jsx)("span", {
               className: "SmallTextBold",
-              children: se(te.pb[ee])
+              children: yk(Tk.eb[kk])
             })]
-          }, ee)
+          }, kk)
         }))
       })
     }
   },
-  10322: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => ye,
-      d: () => xe
+  10195: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Qk,
+      f: () => Ak
     });
-    var Me = Ne(64);
-    const qe = "data-tab-swipe-ignore",
-      ye = {
-        [qe]: ""
+    var rk = jk(76);
+    const Yk = "data-tab-swipe-ignore",
+      Qk = {
+        [Yk]: ""
       },
-      Ye = 60,
-      te = 2.5,
-      le = 700,
-      se = 24,
-      Qe = `input, textarea, select, [contenteditable], [${qe}]`;
+      wk = 60,
+      Tk = 2.5,
+      ck = 700,
+      yk = 24,
+      Uk = `input, textarea, select, [contenteditable], [${Yk}]`;
 
-    function xe(ee, Pe, Ne) {
-      const qe = (0, Me.useRef)(Ne);
-      qe.current = Ne, (0, Me.useEffect)((() => {
-        const Ne = ee.current;
-        if (!Pe || null === Ne) return;
-        let Me = null;
-        const ye = ee => {
-            Me = null;
-            const Pe = ee.touches[0];
-            1 !== ee.touches.length || !(ee.target instanceof Element) || Pe.clientX < se || Pe.clientX > window.innerWidth - se || null !== ee.target.closest(Qe) || (Me = {
-              x: Pe.clientX,
-              y: Pe.clientY,
-              time: ee.timeStamp,
-              target: ee.target
+    function Ak(kk, Rk, jk) {
+      const Yk = (0, rk.useRef)(jk);
+      Yk.current = jk, (0, rk.useEffect)((() => {
+        const jk = kk.current;
+        if (!Rk || null === jk) return;
+        let rk = null;
+        const Qk = kk => {
+            rk = null;
+            const Rk = kk.touches[0];
+            1 !== kk.touches.length || !(kk.target instanceof Element) || Rk.clientX < yk || Rk.clientX > window.innerWidth - yk || null !== kk.target.closest(Uk) || (rk = {
+              x: Rk.clientX,
+              y: Rk.clientY,
+              time: kk.timeStamp,
+              target: kk.target
             })
           },
-          xe = ee => {
-            const Pe = Me;
-            if (Me = null, null === Pe || ee.touches.length > 0 || ee.timeStamp - Pe.time > le) return;
-            const ye = ee.changedTouches[0],
-              se = ye.clientX - Pe.x,
-              Qe = ye.clientY - Pe.y;
-            Math.abs(se) >= Ye && Math.abs(se) >= te * Math.abs(Qe) && ! function(ee, Pe) {
-              for (let Ne = ee; null !== Ne && Ne !== Pe; Ne = Ne.parentElement)
-                if (Ne.scrollWidth > Ne.clientWidth + 1) {
-                  const ee = getComputedStyle(Ne).overflowX;
-                  if ("auto" === ee || "scroll" === ee) return !0
+          Ak = kk => {
+            const Rk = rk;
+            if (rk = null, null === Rk || kk.touches.length > 0 || kk.timeStamp - Rk.time > ck) return;
+            const Qk = kk.changedTouches[0],
+              yk = Qk.clientX - Rk.x,
+              Uk = Qk.clientY - Rk.y;
+            Math.abs(yk) >= wk && Math.abs(yk) >= Tk * Math.abs(Uk) && ! function(kk, Rk) {
+              for (let jk = kk; null !== jk && jk !== Rk; jk = jk.parentElement)
+                if (jk.scrollWidth > jk.clientWidth + 1) {
+                  const kk = getComputedStyle(jk).overflowX;
+                  if ("auto" === kk || "scroll" === kk) return !0
                 } return !1
-            }(Pe.target, Ne) && qe.current(se < 0 ? 1 : -1)
+            }(Rk.target, jk) && Yk.current(yk < 0 ? 1 : -1)
           },
-          Re = () => {
-            Me = null
+          Ck = () => {
+            rk = null
           };
-        return Ne.addEventListener("touchstart", ye, {
+        return jk.addEventListener("touchstart", Qk, {
           passive: !0
-        }), Ne.addEventListener("touchend", xe, {
+        }), jk.addEventListener("touchend", Ak, {
           passive: !0
-        }), Ne.addEventListener("touchcancel", Re, {
+        }), jk.addEventListener("touchcancel", Ck, {
           passive: !0
         }), () => {
-          Ne.removeEventListener("touchstart", ye), Ne.removeEventListener("touchend", xe), Ne.removeEventListener("touchcancel", Re)
+          jk.removeEventListener("touchstart", Qk), jk.removeEventListener("touchend", Ak), jk.removeEventListener("touchcancel", Ck)
         }
-      }), [ee, Pe])
+      }), [kk, Rk])
     }
   },
-  10280: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => ye,
-      f: () => Ye
+  10164: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => Qk,
+      c: () => wk
     });
-    var Me = Ne(64);
-    const qe = new WeakMap,
-      ye = ee => {
-        var Pe;
-        const Ne = ee.closest("[data-pad-slider]");
-        return Ne && null !== (Pe = qe.get(Ne)) && void 0 !== Pe ? Pe : null
+    var rk = jk(76);
+    const Yk = new WeakMap,
+      Qk = kk => {
+        var Rk;
+        const jk = kk.closest("[data-pad-slider]");
+        return jk && null !== (Rk = Yk.get(jk)) && void 0 !== Rk ? Rk : null
       },
-      Ye = (ee, Pe) => {
-        const Ne = (0, Me.useRef)(Pe);
-        Ne.current = Pe, (0, Me.useEffect)((() => {
-          if (ee.current) return ((ee, Pe) => (qe.set(ee, Pe), () => {
-            qe.get(ee) === Pe && qe.delete(ee)
-          }))(ee.current, {
-            adjust: ee => {
-              Ne.current.adjust(ee)
+      wk = (kk, Rk) => {
+        const jk = (0, rk.useRef)(Rk);
+        jk.current = Rk, (0, rk.useEffect)((() => {
+          if (kk.current) return ((kk, Rk) => (Yk.set(kk, Rk), () => {
+            Yk.get(kk) === Rk && Yk.delete(kk)
+          }))(kk.current, {
+            adjust: kk => {
+              jk.current.adjust(kk)
             },
-            setFraction: ee => {
-              Ne.current.setFraction(ee)
+            setFraction: kk => {
+              jk.current.setFraction(kk)
             },
             endDrag: () => {
-              Ne.current.endDrag()
+              jk.current.endDrag()
             }
           })
-        }), [ee])
+        }), [kk])
       }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

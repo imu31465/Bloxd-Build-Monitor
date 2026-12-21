@@ -1,265 +1,265 @@
 export const id = 322;
 export const ids = [322];
 export const modules = {
-  41374: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => De,
-      f: () => Ie,
-      h: () => fe,
-      i: () => Ce,
-      k: () => Ee,
-      n: () => Be,
-      r: () => Ge
+  41620: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Fk,
+      i: () => gk,
+      j: () => hk,
+      k: () => mk,
+      l: () => vk,
+      o: () => Pk,
+      r: () => sk
     });
-    var Me = Ne(923),
-      qe = Ne(99),
-      ye = Ne(846),
-      Ye = Ne(973),
-      te = Ne(5993),
-      le = Ne(6874),
-      se = Ne(1227),
-      Qe = Ne(1680),
-      xe = Ne(6877),
-      Re = Ne(3152),
-      Le = Ne(6891),
-      me = Ne(41382),
-      he = Ne(41390),
-      ue = Ne(41396);
-    const He = 1048576,
-      Xe = 1024 * He,
-      de = 400 * He,
-      Ve = 147456,
-      Fe = .5,
-      Se = 2048,
-      Ze = 1.5 * Xe,
-      je = 768 * He,
-      Ke = 560 * He;
+    var rk = jk(933),
+      Yk = jk(117),
+      Qk = jk(835),
+      wk = jk(989),
+      Tk = jk(5962),
+      ck = jk(6863),
+      yk = jk(1239),
+      Uk = jk(1678),
+      Ak = jk(6871),
+      Ck = jk(3134),
+      Ek = jk(6883),
+      Gk = jk(41625),
+      Lk = jk(41627),
+      Dk = jk(41631);
+    const bk = 1048576,
+      Bk = 1024 * bk,
+      Ik = 400 * bk,
+      dk = 147456,
+      lk = .5,
+      Sk = 2048,
+      qk = 1.5 * Bk,
+      nk = 768 * bk,
+      Kk = 560 * bk;
 
-    function ze(ee, Pe) {
+    function ak(kk, Rk) {
       const {
-        os: Ne,
-        deviceMemory: Me
-      } = ee;
-      if (ee.oldIosLowMem) return {
-        footprintBytes: Ke,
+        os: jk,
+        deviceMemory: rk
+      } = kk;
+      if (kk.oldIosLowMem) return {
+        footprintBytes: Kk,
         basis: "ios-old",
         namesLimit: !0
       };
-      if ("ios" === Ne) switch ((0, Ye.d)(ee)) {
+      if ("ios" === jk) switch ((0, wk.d)(kk)) {
         case "ipad_m":
           return {
-            footprintBytes: ke(me.e, Pe), basis: "ipad-m", namesLimit: !1
+            footprintBytes: zk(Gk.e, Rk), basis: "ipad-m", namesLimit: !1
           };
         case "ipad":
           return {
-            footprintBytes: je, basis: "ipad", namesLimit: !0
+            footprintBytes: nk, basis: "ipad", namesLimit: !0
           };
         case "iphone_6gb":
           return {
-            footprintBytes: Ze, basis: "iphone-6gb", namesLimit: !0
+            footprintBytes: qk, basis: "iphone-6gb", namesLimit: !0
           };
         case "iphone":
           return {
-            footprintBytes: je, basis: "iphone", namesLimit: !0
+            footprintBytes: nk, basis: "iphone", namesLimit: !0
           }
       }
-      return "number" === typeof Me && Number.isFinite(Me) && Me > 0 ? {
-        footprintBytes: Me * Xe * Fe,
-        basis: `memory-${Me}`,
+      return "number" === typeof rk && Number.isFinite(rk) && rk > 0 ? {
+        footprintBytes: rk * Bk * lk,
+        basis: `memory-${rk}`,
         namesLimit: !0
-      } : "android" === Ne ? {
-        footprintBytes: je,
+      } : "android" === jk ? {
+        footprintBytes: nk,
         basis: "android",
         namesLimit: !0
       } : {
-        footprintBytes: ke(me.m, Pe),
+        footprintBytes: zk(Gk.o, Rk),
         basis: "unreported",
         namesLimit: !1
       }
     }
 
-    function We(ee) {
-      var Pe;
-      return de + (0, he.l)(null !== (Pe = ee.jsFloor) && void 0 !== Pe ? Pe : null) - he.h
+    function pk(kk) {
+      var Rk;
+      return Ik + (0, Lk.j)(null !== (Rk = kk.jsFloor) && void 0 !== Rk ? Rk : null) - Lk.g
     }
 
-    function ke(ee) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : de) + ee * Ve
+    function zk(kk) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ik) + kk * dk
     }
 
-    function De() {
-      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ue(),
-        Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ye.siteUsed;
-      if ("android" !== ee.os || "mobileAndroid" === Pe) return !0;
+    function Fk() {
+      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Jk(),
+        Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Qk.siteUsed;
+      if ("android" !== kk.os || "mobileAndroid" === Rk) return !0;
       const {
-        footprintBytes: Ne,
-        basis: Me
-      } = ze(ee, We(ee));
-      return "android" === Me || Ne > 2 * Xe
+        footprintBytes: jk,
+        basis: rk
+      } = ak(kk, pk(kk));
+      return "android" === rk || jk > 2 * Bk
     }
 
-    function Je(ee, Pe) {
-      const Ne = Math.min(ee, ke(me.e, Pe));
-      return Pe + Math.max(0, Ne - Pe) / 2
+    function Hk(kk, Rk) {
+      const jk = Math.min(kk, zk(Gk.e, Rk));
+      return Rk + Math.max(0, jk - Rk) / 2
     }
 
-    function ve(ee, Pe, Ne) {
-      var qe, ye, Ye, le, se;
-      let Qe = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const Re = We(ee);
+    function Zk(kk, Rk, jk) {
+      var Yk, Qk, wk, ck, yk;
+      let Uk = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const Ck = pk(kk);
       let {
-        footprintBytes: he,
-        basis: ue,
-        namesLimit: He
-      } = ze(ee, Re);
-      Ne && (he = Je(he, Re), ue += "+killed", He = !0), null !== Pe && ke(Pe, Re) < he && (he = ke(Pe, Re), ue += "+learned", He = !0), ue += (0, Le.p)(null !== (qe = ee.x32) && void 0 !== qe ? qe : null) + (0, xe.e)(null !== (ye = ee.lowRam) && void 0 !== ye ? ye : null) + (0, te.f)(null !== (Ye = ee.jsFloor) && void 0 !== Ye ? Ye : null), "fix" === ee.x32 && ke(Se, Re) < he && (he = ke(Se, Re), He = !0), Qe && (he = Je(he, Re), ue += "+refused", He = !0);
-      const Xe = function(ee) {
-          let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : de;
-          const Ne = Math.floor((ee - Pe) / Ve);
-          return Math.min(me.e, Math.max(me.l, Ne))
-        }(he, Re),
-        Fe = He && Xe < me.e ? Math.min(Xe, me.h) : Xe,
-        Ze = (0, me.t)(Fe);
+        footprintBytes: Lk,
+        basis: Dk,
+        namesLimit: bk
+      } = ak(kk, Ck);
+      jk && (Lk = Hk(Lk, Ck), Dk += "+killed", bk = !0), null !== Rk && zk(Rk, Ck) < Lk && (Lk = zk(Rk, Ck), Dk += "+learned", bk = !0), Dk += (0, Ek.D)(null !== (Yk = kk.x32) && void 0 !== Yk ? Yk : null) + (0, Ak.k)(null !== (Qk = kk.lowRam) && void 0 !== Qk ? Qk : null) + (0, Tk.g)(null !== (wk = kk.jsFloor) && void 0 !== wk ? wk : null), "fix" === kk.x32 && zk(Sk, Ck) < Lk && (Lk = zk(Sk, Ck), bk = !0), Uk && (Lk = Hk(Lk, Ck), Dk += "+refused", bk = !0);
+      const Bk = function(kk) {
+          let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ik;
+          const jk = Math.floor((kk - Rk) / dk);
+          return Math.min(Gk.e, Math.max(Gk.k, jk))
+        }(Lk, Ck),
+        lk = bk && Bk < Gk.e ? Math.min(Bk, Gk.i) : Bk,
+        qk = (0, Gk.t)(lk);
       return {
-        footprintBytes: he,
-        shedFootprintBytes: He ? Math.max(he, ke(Fe, Re)) : null,
-        chunkCap: Fe,
-        maxHorizDistance: null !== (le = null === Ze || void 0 === Ze ? void 0 : Ze.horizontal) && void 0 !== le ? le : Me.d.maxChunkHorizAddDistance,
-        maxVertDistance: null !== (se = null === Ze || void 0 === Ze ? void 0 : Ze.vertical) && void 0 !== se ? se : Me.d.maxChunkVertAddDistance,
-        basis: ue
+        footprintBytes: Lk,
+        shedFootprintBytes: bk ? Math.max(Lk, zk(lk, Ck)) : null,
+        chunkCap: lk,
+        maxHorizDistance: null !== (ck = null === qk || void 0 === qk ? void 0 : qk.horizontal) && void 0 !== ck ? ck : rk.e.maxChunkHorizAddDistance,
+        maxVertDistance: null !== (yk = null === qk || void 0 === qk ? void 0 : qk.vertical) && void 0 !== yk ? yk : rk.e.maxChunkVertAddDistance,
+        basis: Dk
       }
     }
-    let pe = null,
-      Ae = null,
-      ne = null;
+    let tk = null,
+      Xk = null,
+      xk = null;
 
-    function Ue() {
-      var ee, Pe, Ne;
-      return pe ??= {
-        os: (0, qe.getOperatingSystem)(),
+    function Jk() {
+      var kk, Rk, jk;
+      return tk ??= {
+        os: (0, Yk.getOperatingSystem)(),
         deviceMemory: navigator.deviceMemory,
-        ...(0, Ye.g)(),
-        oldIosLowMem: (0, Re.i)()
+        ...(0, wk.h)(),
+        oldIosLowMem: (0, Ck.h)()
       }, {
-        ...pe,
-        x32: null !== (ee = (0, Le.o)()) && void 0 !== ee ? ee : void 0,
-        lowRam: null !== (Pe = (0, xe.d)()) && void 0 !== Pe ? Pe : void 0,
-        jsFloor: null !== (Ne = (0, te.e)()) && void 0 !== Ne ? Ne : void 0
+        ...tk,
+        x32: null !== (kk = (0, Ek.z)()) && void 0 !== kk ? kk : void 0,
+        lowRam: null !== (Rk = (0, Ak.g)()) && void 0 !== Rk ? Rk : void 0,
+        jsFloor: null !== (jk = (0, Tk.d)()) && void 0 !== jk ? jk : void 0
       }
     }
 
-    function we() {
-      return ve(Ue(), (0, le.f)(), (0, se.S)("wasm").length > 0, Ge())
+    function Nk() {
+      return Zk(Jk(), (0, ck.i)(), (0, yk.W)("wasm").length > 0, sk())
     }
 
-    function Ee() {
-      return ne ??= (0, ue.m)(ve(Ue(), null, !1, Ge()).chunkCap), ne
+    function vk() {
+      return xk ??= (0, Dk.l)(Zk(Jk(), null, !1, sk()).chunkCap), xk
     }
-    const Te = "wasmMemoryRecord",
-      oe = {
+    const fk = "wasmMemoryRecord",
+      ik = {
         halvedAt: null,
         reloadSpent: !1
       };
 
-    function ge() {
-      let ee = null;
+    function Vk() {
+      let kk = null;
       try {
-        var Pe;
-        ee = JSON.parse(null !== (Pe = (0, Qe.o)((0, Qe.A)(), Te)) && void 0 !== Pe ? Pe : "null")
+        var Rk;
+        kk = JSON.parse(null !== (Rk = (0, Uk.r)((0, Uk.y)(), fk)) && void 0 !== Rk ? Rk : "null")
       } catch {
-        return oe
+        return ik
       }
-      if ("object" !== typeof ee || null === ee) return oe;
+      if ("object" !== typeof kk || null === kk) return ik;
       const {
-        halvedAt: Ne,
-        reloadSpent: Me
-      } = ee;
+        halvedAt: jk,
+        reloadSpent: rk
+      } = kk;
       return {
-        halvedAt: "number" === typeof Ne && Number.isFinite(Ne) ? Ne : null,
-        reloadSpent: !0 === Me
+        halvedAt: "number" === typeof jk && Number.isFinite(jk) ? jk : null,
+        reloadSpent: !0 === rk
       }
     }
 
-    function Ge() {
-      return null !== ge().halvedAt
+    function sk() {
+      return null !== Vk().halvedAt
     }
 
-    function re(ee) {
-      const Pe = (0, Qe.A)(),
-        Ne = JSON.stringify(ee);
+    function uk(kk) {
+      const Rk = (0, Uk.y)(),
+        jk = JSON.stringify(kk);
       try {
-        null === Pe || void 0 === Pe || Pe.setItem(Te, Ne)
+        null === Rk || void 0 === Rk || Rk.setItem(fk, jk)
       } catch {
         return !1
       }
-      return (0, Qe.o)(Pe, Te) === Ne
+      return (0, Uk.r)(Rk, fk) === jk
     }
 
-    function Be() {
-      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
-        Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const Ne = ge();
-      return null === Ne.halvedAt ? re({
-        halvedAt: ee,
-        reloadSpent: Pe
-      }) ? (ne = null, Ae = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : Ne.reloadSpent ? "spent" : re({
-        ...Ne,
+    function Pk() {
+      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
+        Rk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const jk = Vk();
+      return null === jk.halvedAt ? uk({
+        halvedAt: kk,
+        reloadSpent: Rk
+      }) ? (xk = null, Xk = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : jk.reloadSpent ? "spent" : uk({
+        ...jk,
         reloadSpent: !0
       }) ? "reload" : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent")
     }
 
-    function Ce() {
-      return Ae ??= we(), Ae
+    function mk() {
+      return Xk ??= Nk(), Xk
     }
 
-    function fe() {
-      var ee;
-      return (null !== (ee = Ae) && void 0 !== ee ? ee : we()).basis
+    function hk() {
+      var kk;
+      return (null !== (kk = Xk) && void 0 !== kk ? kk : Nk()).basis
     }
 
-    function Ie(ee, Pe) {
-      return ee.setChunkCap(Pe.chunkCap)
+    function gk(kk, Rk) {
+      return kk.setChunkCap(Rk.chunkCap)
     }
   },
-  41390: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => xe,
-      h: () => Ye,
-      l: () => Qe,
-      p: () => se
+  41627: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Ak,
+      g: () => wk,
+      j: () => Uk,
+      m: () => yk
     });
-    var Me = Ne(41098);
-    const qe = 216 * Me.d,
-      ye = 92 * Me.b,
-      Ye = 64 * Me.d,
-      te = 136 * Me.d,
-      le = 16 * Me.d;
+    var rk = jk(41349);
+    const Yk = 216 * rk.d,
+      Qk = 92 * rk.b,
+      wk = 64 * rk.d,
+      Tk = 136 * rk.d,
+      ck = 16 * rk.d;
 
-    function se() {
-      var ee, Pe;
-      return null !== (ee = null === (Pe = performance.memory) || void 0 === Pe ? void 0 : Pe.yV) && void 0 !== ee ? ee : null
+    function yk() {
+      var kk, Rk;
+      return null !== (kk = null === (Rk = performance.memory) || void 0 === Rk ? void 0 : Rk.uB) && void 0 !== kk ? kk : null
     }
 
-    function Qe(ee) {
-      return "floor" === ee ? te : Ye
+    function Uk(kk) {
+      return "floor" === kk ? Tk : wk
     }
-    class xe {
-      constructor(ee, Pe) {
-        this.budgetBytes = ee, this.reads = Pe, this.estimate = null, this.shedAt = null, this.peak = null
+    class Ak {
+      constructor(kk, Rk) {
+        this.budgetBytes = kk, this.reads = Rk, this.estimate = null, this.shedAt = null, this.peak = null
       }
-      read(ee) {
-        var Pe, Ne;
-        const Me = this.reads.storedChunks(),
-          Ye = this.reads.gpuBytes(),
-          te = Math.max(null !== (Pe = this.reads.jsHeapBytes()) && void 0 !== Pe ? Pe : 0, this.reads.jsHeapFloorBytes),
-          le = qe + ee + te + Ye + Me * ye;
+      read(kk) {
+        var Rk, jk;
+        const rk = this.reads.storedChunks(),
+          wk = this.reads.gpuBytes(),
+          Tk = Math.max(null !== (Rk = this.reads.jsHeapBytes()) && void 0 !== Rk ? Rk : 0, this.reads.jsHeapFloorBytes),
+          ck = Yk + kk + Tk + wk + rk * Qk;
         this.estimate = {
-          wasmBytes: ee,
-          jsHeapBytes: te,
-          gpuBytes: Ye,
-          storedChunks: Me,
-          totalBytes: le
-        }, this.peak = Math.max(null !== (Ne = this.peak) && void 0 !== Ne ? Ne : 0, le)
+          wasmBytes: kk,
+          jsHeapBytes: Tk,
+          gpuBytes: wk,
+          storedChunks: rk,
+          totalBytes: ck
+        }, this.peak = Math.max(null !== (jk = this.peak) && void 0 !== jk ? jk : 0, ck)
       }
       peakBytes() {
         return this.peak
@@ -269,36 +269,36 @@ export const modules = {
       }
       takeShed() {
         const {
-          estimate: ee,
-          budgetBytes: Pe,
-          shedAt: Ne
+          estimate: kk,
+          budgetBytes: Rk,
+          shedAt: jk
         } = this;
-        return !(null === ee || null === Pe || ee.totalBytes < Pe || null !== Ne && ee.totalBytes < Ne + le) && (this.shedAt = ee.totalBytes, !0)
+        return !(null === kk || null === Rk || kk.totalBytes < Rk || null !== jk && kk.totalBytes < jk + ck) && (this.shedAt = kk.totalBytes, !0)
       }
       describe() {
         const {
-          estimate: ee,
-          budgetBytes: Pe
+          estimate: kk,
+          budgetBytes: Rk
         } = this;
-        return null === ee ? null : `estimate ${(0,Me.f)(ee.totalBytes)} MiB of budget ${null===Pe?"none":(0,Me.f)(Pe)}: wasm ${(0,Me.f)(ee.wasmBytes)} js ${(0,Me.f)(ee.jsHeapBytes)} gpu ${(0,Me.f)(ee.gpuBytes)} chunks ${ee.storedChunks}`
+        return null === kk ? null : `estimate ${(0,rk.f)(kk.totalBytes)} MiB of budget ${null===Rk?"none":(0,rk.f)(Rk)}: wasm ${(0,rk.f)(kk.wasmBytes)} js ${(0,rk.f)(kk.jsHeapBytes)} gpu ${(0,rk.f)(kk.gpuBytes)} chunks ${kk.storedChunks}`
       }
       snapshot() {
         const {
-          estimate: ee,
-          budgetBytes: Pe
+          estimate: kk,
+          budgetBytes: Rk
         } = this;
         return {
-          ...null === ee ? {} : {
-            footprintMiB: Number((0, Me.f)(ee.totalBytes)),
-            footprintJsMiB: Number((0, Me.f)(ee.jsHeapBytes)),
-            gpuMiB: Number((0, Me.f)(ee.gpuBytes)),
-            storedChunks: ee.storedChunks
+          ...null === kk ? {} : {
+            footprintMiB: Number((0, rk.f)(kk.totalBytes)),
+            footprintJsMiB: Number((0, rk.f)(kk.jsHeapBytes)),
+            gpuMiB: Number((0, rk.f)(kk.gpuBytes)),
+            storedChunks: kk.storedChunks
           },
-          footprintBudgetMiB: null === Pe ? -1 : Number((0, Me.f)(Pe))
+          footprintBudgetMiB: null === Rk ? -1 : Number((0, rk.f)(Rk))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

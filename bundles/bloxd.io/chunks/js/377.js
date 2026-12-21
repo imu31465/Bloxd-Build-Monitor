@@ -1,34 +1,34 @@
 export const id = 377;
 export const ids = [377];
 export const modules = {
-  55412: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      openSeasonPassRewardsCreditedPopup: () => Ye
+  55672: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      openSeasonPassRewardsCreditedPopup: () => wk
     });
-    var Me = Ne(1834),
-      qe = Ne(1838),
-      ye = Ne(1411);
+    var rk = jk(1828),
+      Yk = jk(1833),
+      Qk = jk(1413);
 
-    function Ye(ee) {
-      Me.NotificationProvider.showCustomPopup({
-        body: Pe => (0, ye.jsx)(qe.m, {
+    function wk(kk) {
+      rk.NotificationProvider.showCustomPopup({
+        body: Rk => (0, Qk.jsx)(Yk.k, {
           className: "SeasonPassRewardsCreditedPopup",
           title: "seasonPass:rewardsCreditedTitle",
           subtitle: "seasonPass:rewardsCreditedText",
           confirm: {
             text: "general:ok",
-            onClick: Pe
+            onClick: Rk
           },
-          children: (0, ye.jsx)("ul", {
+          children: (0, Qk.jsx)("ul", {
             className: "SeasonPassRewardsCreditedList",
-            children: ee.map((ee => {
+            children: kk.map((kk => {
               let {
-                name: Pe,
-                amount: Ne
-              } = ee;
-              return (0, ye.jsx)("li", {
-                children: `+${Ne.toLocaleString()} ${Pe}`
-              }, Pe)
+                name: Rk,
+                amount: jk
+              } = kk;
+              return (0, Qk.jsx)("li", {
+                children: `+${jk.toLocaleString()} ${Rk}`
+              }, Rk)
             }))
           })
         }),
@@ -38,4 +38,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

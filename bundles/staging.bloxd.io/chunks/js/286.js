@@ -1,16 +1,16 @@
 export const id = 286;
 export const ids = [286];
 export const modules = {
-  38565: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      RENDERER_STORAGE_KEY: () => le,
-      checkShaderPackPreset: () => me,
-      parseHarnessParams: () => Qe,
-      parseShaderPack: () => he,
-      sceneWithWorldParams: () => Xe
+  38791: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      RENDERER_STORAGE_KEY: () => ck,
+      checkShaderPackPreset: () => Gk,
+      parseHarnessParams: () => Uk,
+      parseShaderPack: () => Lk,
+      sceneWithWorldParams: () => Bk
     });
-    const Me = 72e4,
-      qe = {
+    const rk = 72e4,
+      Yk = {
         dawn: 675,
         sunrise: 697.5,
         day: 0,
@@ -23,172 +23,172 @@ export const modules = {
         midnight: 555
       };
 
-    function ye(ee) {
-      if (null === ee) return null;
-      const Pe = ee.trim().toLowerCase();
-      if (Object.hasOwn(qe, Pe)) return qe[Pe];
-      const Ne = Number(Pe);
-      if ("" === Pe || !Number.isFinite(Ne)) throw new Error(`Expected skyTime= as seconds from the start of day or one of ${Object.keys(qe).join(", ")}, got "${ee}"`);
-      const ye = Me / 1e3;
-      return (Ne % ye + ye) % ye
+    function Qk(kk) {
+      if (null === kk) return null;
+      const Rk = kk.trim().toLowerCase();
+      if (Object.hasOwn(Yk, Rk)) return Yk[Rk];
+      const jk = Number(Rk);
+      if ("" === Rk || !Number.isFinite(jk)) throw new Error(`Expected skyTime= as seconds from the start of day or one of ${Object.keys(Yk).join(", ")}, got "${kk}"`);
+      const Qk = rk / 1e3;
+      return (jk % Qk + Qk) % Qk
     }
 
-    function Ye(ee) {
-      const Pe = ee.get("skyTimePerFrame");
-      if (null === Pe) return null;
-      const Ne = Number(Pe);
-      if ("" === Pe || !Number.isFinite(Ne) || Ne <= 0) throw new Error(`Expected skyTimePerFrame= in seconds, above 0, got "${Pe}"`);
-      if (!ee.has("skyTime")) throw new Error("skyTimePerFrame= needs skyTime=, the time it starts from");
-      if (ee.has("sunDegreesPerFrame")) throw new Error("skyTimePerFrame= and sunDegreesPerFrame= both move the sky: use one");
-      return Ne
+    function wk(kk) {
+      const Rk = kk.get("skyTimePerFrame");
+      if (null === Rk) return null;
+      const jk = Number(Rk);
+      if ("" === Rk || !Number.isFinite(jk) || jk <= 0) throw new Error(`Expected skyTimePerFrame= in seconds, above 0, got "${Rk}"`);
+      if (!kk.has("skyTime")) throw new Error("skyTimePerFrame= needs skyTime=, the time it starts from");
+      if (kk.has("sunDegreesPerFrame")) throw new Error("skyTimePerFrame= and sunDegreesPerFrame= both move the sky: use one");
+      return jk
     }
-    var te = Ne(5766);
-    const le = "bloxdRenderer";
+    var Tk = jk(5722);
+    const ck = "bloxdRenderer";
 
-    function se(ee) {
-      return "babylon" !== ee
+    function yk(kk) {
+      return "babylon" !== kk
     }
 
-    function Qe(ee) {
-      var Pe, Ne, Me, qe, te, Qe;
-      const me = new URLSearchParams(ee);
-      if (me.has("layers")) throw new Error("layers= is not supported: this build has no render-layer mask");
-      const ue = me.get("renderer"),
-        He = null !== ue && void 0 !== ue ? ue : "babylon";
-      if ("babylon" !== He && "lite" !== He) throw new Error(`Unknown renderer "${He}" - use babylon or lite`);
-      const Xe = null !== (Pe = me.get("backend")) && void 0 !== Pe ? Pe : se(He) ? "webgpu" : "webgl";
-      if ("webgl" !== Xe && "webgpu" !== Xe) throw new Error(`Unknown backend "${Xe}" - use webgl or webgpu`);
-      if (se(He) && "webgpu" !== Xe) throw new Error(`renderer=${He} is WebGPU only: drop backend=${Xe} or use backend=webgpu`);
-      if ("babylon" === He && "webgl" !== Xe) throw new Error(`Babylon draws only on WebGL: drop backend=${Xe}, or use renderer=lite for WebGPU`);
-      const Ze = {};
-      for (const [ye, Ye] of me)
-        if (ye.startsWith("ls.")) {
-          if (ye.slice(3) === le) throw new Error(`ls.${le} is not allowed: use renderer=babylon|lite`);
+    function Uk(kk) {
+      var Rk, jk, rk, Yk, Tk, Uk;
+      const Gk = new URLSearchParams(kk);
+      if (Gk.has("layers")) throw new Error("layers= is not supported: this build has no render-layer mask");
+      const Dk = Gk.get("renderer"),
+        bk = null !== Dk && void 0 !== Dk ? Dk : "babylon";
+      if ("babylon" !== bk && "lite" !== bk) throw new Error(`Unknown renderer "${bk}" - use babylon or lite`);
+      const Bk = null !== (Rk = Gk.get("backend")) && void 0 !== Rk ? Rk : yk(bk) ? "webgpu" : "webgl";
+      if ("webgl" !== Bk && "webgpu" !== Bk) throw new Error(`Unknown backend "${Bk}" - use webgl or webgpu`);
+      if (yk(bk) && "webgpu" !== Bk) throw new Error(`renderer=${bk} is WebGPU only: drop backend=${Bk} or use backend=webgpu`);
+      if ("babylon" === bk && "webgl" !== Bk) throw new Error(`Babylon draws only on WebGL: drop backend=${Bk}, or use renderer=lite for WebGPU`);
+      const qk = {};
+      for (const [Qk, wk] of Gk)
+        if (Qk.startsWith("ls.")) {
+          if (Qk.slice(3) === ck) throw new Error(`ls.${ck} is not allowed: use renderer=babylon|lite`);
           try {
-            Ze[ye.slice(3)] = JSON.parse(Ye)
+            qk[Qk.slice(3)] = JSON.parse(wk)
           } catch {
-            Ze[ye.slice(3)] = Ye
+            qk[Qk.slice(3)] = wk
           }
         } return {
-        AN: null !== (Ne = me.get("AN")) && void 0 !== Ne ? Ne : "smoke",
-        backend: Xe,
-        renderer: He,
-        width: de(me.get("w")),
-        height: de(me.get("h")),
-        KU: Se(me.get("aa")),
-        freeRun: null !== (Me = Se(me.get("freeRun"))) && void 0 !== Me && Me,
-        rigOverlay: null !== (qe = Se(me.get("rigOverlay"))) && void 0 !== qe && qe,
-        meshWorkers: null !== (te = de(me.get("meshWorkers"))) && void 0 !== te ? te : 1,
-        worldSeed: me.get("worldSeed"),
-        worldCenter: Ve(me.get("worldCenter")),
-        worldDistance: Fe(me.get("worldDistance")),
-        storageOverrides: Ze,
-        fR: he(me),
-        packSeconds: Re(me, "packSeconds", He),
-        packSecondsPerFrame: Le(me, He),
-        sunDegreesPerFrame: xe(me.get("sunDegreesPerFrame")),
-        skyTime: ye(me.get("skyTime")),
-        skyTimePerFrame: Ye(me),
-        skyCellsBench: null !== (Qe = Se(me.get("skyCellsBench"))) && void 0 !== Qe && Qe
+        OR: null !== (jk = Gk.get("OR")) && void 0 !== jk ? jk : "smoke",
+        backend: Bk,
+        renderer: bk,
+        width: Ik(Gk.get("w")),
+        height: Ik(Gk.get("h")),
+        oN: Sk(Gk.get("aa")),
+        freeRun: null !== (rk = Sk(Gk.get("freeRun"))) && void 0 !== rk && rk,
+        rigOverlay: null !== (Yk = Sk(Gk.get("rigOverlay"))) && void 0 !== Yk && Yk,
+        meshWorkers: null !== (Tk = Ik(Gk.get("meshWorkers"))) && void 0 !== Tk ? Tk : 1,
+        worldSeed: Gk.get("worldSeed"),
+        worldCenter: dk(Gk.get("worldCenter")),
+        worldDistance: lk(Gk.get("worldDistance")),
+        storageOverrides: qk,
+        ZC: Lk(Gk),
+        packSeconds: Ck(Gk, "packSeconds", bk),
+        packSecondsPerFrame: Ek(Gk, bk),
+        sunDegreesPerFrame: Ak(Gk.get("sunDegreesPerFrame")),
+        skyTime: Qk(Gk.get("skyTime")),
+        skyTimePerFrame: wk(Gk),
+        skyCellsBench: null !== (Uk = Sk(Gk.get("skyCellsBench"))) && void 0 !== Uk && Uk
       }
     }
 
-    function xe(ee) {
-      if (null === ee) return null;
-      const Pe = Number(ee);
-      if ("" === ee || !Number.isFinite(Pe) || Pe <= 0 || Pe > 90) throw new Error(`Expected sunDegreesPerFrame= in degrees, above 0 and at most 90, got "${ee}"`);
-      return Pe
+    function Ak(kk) {
+      if (null === kk) return null;
+      const Rk = Number(kk);
+      if ("" === kk || !Number.isFinite(Rk) || Rk <= 0 || Rk > 90) throw new Error(`Expected sunDegreesPerFrame= in degrees, above 0 and at most 90, got "${kk}"`);
+      return Rk
     }
 
-    function Re(ee, Pe, Ne) {
-      const Me = ee.get(Pe);
-      if (null === Me) return null;
-      if ("lite" !== Ne) throw new Error(`${Pe}= needs renderer=lite: shader packs run on Lite only`);
-      const qe = Number(Me);
-      if ("" === Me || !Number.isFinite(qe) || qe < 0) throw new Error(`Expected ${Pe}= in seconds, 0 or more, got "${Me}"`);
-      return qe
+    function Ck(kk, Rk, jk) {
+      const rk = kk.get(Rk);
+      if (null === rk) return null;
+      if ("lite" !== jk) throw new Error(`${Rk}= needs renderer=lite: shader packs run on Lite only`);
+      const Yk = Number(rk);
+      if ("" === rk || !Number.isFinite(Yk) || Yk < 0) throw new Error(`Expected ${Rk}= in seconds, 0 or more, got "${rk}"`);
+      return Yk
     }
 
-    function Le(ee, Pe) {
-      const Ne = Re(ee, "packSecondsPerFrame", Pe);
-      if (null !== Ne && !ee.has("packSeconds")) throw new Error("packSecondsPerFrame= needs packSeconds=, the time it starts from");
-      return Ne
+    function Ek(kk, Rk) {
+      const jk = Ck(kk, "packSecondsPerFrame", Rk);
+      if (null !== jk && !kk.has("packSeconds")) throw new Error("packSecondsPerFrame= needs packSeconds=, the time it starts from");
+      return jk
     }
 
-    function me(ee) {
-      if (!ee.has("shaderPackPreset")) return;
-      if (null === (0, te.s)(ee)) throw new Error(`Unknown shaderPackPreset "${ee.get("shaderPackPreset")}" - use ${te.b.join(", ")}`);
-      const Pe = (0, te.i)(ee);
-      if (void 0 !== Pe) throw new Error(`shaderPackPreset= runs its own pack: drop ${Pe}`)
+    function Gk(kk) {
+      if (!kk.has("shaderPackPreset")) return;
+      if (null === (0, Tk.x)(kk)) throw new Error(`Unknown shaderPackPreset "${kk.get("shaderPackPreset")}" - use ${Tk.b.join(", ")}`);
+      const Rk = (0, Tk.m)(kk);
+      if (void 0 !== Rk) throw new Error(`shaderPackPreset= runs its own pack: drop ${Rk}`)
     }
 
-    function he(ee) {
-      var Pe;
-      const Ne = ee.get("shaderPackUrl"),
-        Me = null !== (Pe = ee.get("shaderPackMode")) && void 0 !== Pe ? Pe : "strict";
-      if (null === Ne) {
-        if (ee.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
+    function Lk(kk) {
+      var Rk;
+      const jk = kk.get("shaderPackUrl"),
+        rk = null !== (Rk = kk.get("shaderPackMode")) && void 0 !== Rk ? Rk : "strict";
+      if (null === jk) {
+        if (kk.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
         return null
       }
-      if ("lite" !== ee.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on Lite only");
-      if (! function(ee) {
-          return "strict" === ee || "allow" === ee
-        }(Me)) throw new Error(`Unknown shaderPackMode "${Me}" - use strict or allow`);
-      const qe = (0, te.m)(ee);
-      if (void 0 !== qe) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${qe.trim()}`);
+      if ("lite" !== kk.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on Lite only");
+      if (! function(kk) {
+          return "strict" === kk || "allow" === kk
+        }(rk)) throw new Error(`Unknown shaderPackMode "${rk}" - use strict or allow`);
+      const Yk = (0, Tk.q)(kk);
+      if (void 0 !== Yk) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${Yk.trim()}`);
       return {
-        url: Ne,
-        mode: Me
+        url: jk,
+        mode: rk
       }
     }
-    const ue = [2, 10],
-      He = [2, 3];
+    const Dk = [2, 10],
+      bk = [2, 3];
 
-    function Xe(ee, Pe) {
-      var Ne, Me, qe, ye;
-      const Ye = Pe.worldDistance;
-      if (null !== Ye) {
-        if ("worldgen" !== ee.xR.type) throw new Error(`worldDistance= needs a worldgen scene (groundTruth): ${ee.name}'s world is ${ee.xR.type}`);
-        const [Pe, Ne] = Ye, [Me, qe] = ue, [ye, te] = He;
-        if (Pe < Me || Pe > qe || Ne < ye || Ne > te) throw new Error(`worldDistance=${Pe},${Ne} is outside the client's clamp (horizontal ${Me}-${qe}, vertical ${ye}-${te})`)
+    function Bk(kk, Rk) {
+      var jk, rk, Yk, Qk;
+      const wk = Rk.worldDistance;
+      if (null !== wk) {
+        if ("worldgen" !== kk.uA.type) throw new Error(`worldDistance= needs a worldgen scene (groundTruth): ${kk.name}'s world is ${kk.uA.type}`);
+        const [Rk, jk] = wk, [rk, Yk] = Dk, [Qk, Tk] = bk;
+        if (Rk < rk || Rk > Yk || jk < Qk || jk > Tk) throw new Error(`worldDistance=${Rk},${jk} is outside the client's clamp (horizontal ${rk}-${Yk}, vertical ${Qk}-${Tk})`)
       }
-      return "worldgen" !== ee.xR.type || null === Pe.worldSeed && null === Pe.worldCenter && null === Ye ? ee : {
-        ...ee,
-        xR: {
-          ...ee.xR,
-          seed: null !== (Ne = Pe.worldSeed) && void 0 !== Ne ? Ne : ee.xR.seed,
-          center: null !== (Me = Pe.worldCenter) && void 0 !== Me ? Me : ee.xR.center,
-          horizontalDistance: null !== (qe = null === Ye || void 0 === Ye ? void 0 : Ye[0]) && void 0 !== qe ? qe : ee.xR.horizontalDistance,
-          verticalDistance: null !== (ye = null === Ye || void 0 === Ye ? void 0 : Ye[1]) && void 0 !== ye ? ye : ee.xR.verticalDistance
+      return "worldgen" !== kk.uA.type || null === Rk.worldSeed && null === Rk.worldCenter && null === wk ? kk : {
+        ...kk,
+        uA: {
+          ...kk.uA,
+          seed: null !== (jk = Rk.worldSeed) && void 0 !== jk ? jk : kk.uA.seed,
+          center: null !== (rk = Rk.worldCenter) && void 0 !== rk ? rk : kk.uA.center,
+          horizontalDistance: null !== (Yk = null === wk || void 0 === wk ? void 0 : wk[0]) && void 0 !== Yk ? Yk : kk.uA.horizontalDistance,
+          verticalDistance: null !== (Qk = null === wk || void 0 === wk ? void 0 : wk[1]) && void 0 !== Qk ? Qk : kk.uA.verticalDistance
         }
       }
     }
 
-    function de(ee) {
-      if (null === ee) return null;
-      const Pe = Number(ee);
-      if (!Number.isInteger(Pe) || Pe <= 0) throw new Error(`Expected a positive integer, got "${ee}"`);
-      return Pe
+    function Ik(kk) {
+      if (null === kk) return null;
+      const Rk = Number(kk);
+      if (!Number.isInteger(Rk) || Rk <= 0) throw new Error(`Expected a positive integer, got "${kk}"`);
+      return Rk
     }
 
-    function Ve(ee) {
-      if (null === ee) return null;
-      const Pe = ee.split(",").map(Number);
-      if (3 !== Pe.length || Pe.some((ee => !Number.isFinite(ee)))) throw new Error(`Expected x,y,z, got "${ee}"`);
-      return [Pe[0], Pe[1], Pe[2]]
+    function dk(kk) {
+      if (null === kk) return null;
+      const Rk = kk.split(",").map(Number);
+      if (3 !== Rk.length || Rk.some((kk => !Number.isFinite(kk)))) throw new Error(`Expected x,y,z, got "${kk}"`);
+      return [Rk[0], Rk[1], Rk[2]]
     }
 
-    function Fe(ee) {
-      if (null === ee) return null;
-      const Pe = ee.split(",").map(Number);
-      if (2 !== Pe.length || Pe.some((ee => !Number.isInteger(ee) || ee <= 0))) throw new Error(`Expected worldDistance=horizontal,vertical in whole chunks, got "${ee}"`);
-      return [Pe[0], Pe[1]]
+    function lk(kk) {
+      if (null === kk) return null;
+      const Rk = kk.split(",").map(Number);
+      if (2 !== Rk.length || Rk.some((kk => !Number.isInteger(kk) || kk <= 0))) throw new Error(`Expected worldDistance=horizontal,vertical in whole chunks, got "${kk}"`);
+      return [Rk[0], Rk[1]]
     }
 
-    function Se(ee) {
-      return null === ee || "" === ee ? null : "0" !== ee && "false" !== ee
+    function Sk(kk) {
+      return null === kk || "" === kk ? null : "0" !== kk && "false" !== kk
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

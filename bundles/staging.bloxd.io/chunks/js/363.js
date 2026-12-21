@@ -1,16 +1,16 @@
 export const id = 363;
 export const ids = [363];
 export const modules = {
-  45104: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => Re,
-      f: () => te
+  45286: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => Ck,
+      f: () => Tk
     });
-    var Me = Ne(9764),
-      qe = Ne(9736),
-      ye = Ne(459),
-      Ye = Ne(6263);
-    const te = {
+    var rk = jk(9701),
+      Yk = jk(9674),
+      Qk = jk(472),
+      wk = jk(6242);
+    const Tk = {
       "Maple Door": {
         positions: [{
           block: "Maple Door",
@@ -2949,52 +2949,52 @@ export const modules = {
           z: 0
         }]
       },
-      ...le("White"),
-      ...le("Orange"),
-      ...le("Magenta"),
-      ...le("Light Blue"),
-      ...le("Yellow"),
-      ...le("Lime"),
-      ...le("Pink"),
-      ...le("Gray"),
-      ...le("Light Gray"),
-      ...le("Cyan"),
-      ...le("Purple"),
-      ...le("Blue"),
-      ...le("Brown"),
-      ...le("Green"),
-      ...le("Red"),
-      ...le("Black"),
-      ...le("Draugr"),
-      ...le("Skull"),
-      ...le("Rainbow"),
-      ...se("Sheep"),
-      ...se("Cow"),
-      ...se("Pig"),
-      ...se("Horse"),
-      ...se("Camel"),
-      ...se("Wolf"),
-      ...se("Deer"),
-      ...se("Wildcat"),
-      ...Qe("Radar"),
-      ...Qe("Inactive Radar"),
-      ...Qe("Active Radar"),
-      ...xe("Magenta"),
-      ...xe("Light Gray"),
-      ...xe("Red"),
-      ...xe("White"),
-      ...xe("Orange"),
-      ...xe("Light Blue"),
-      ...xe("Yellow"),
-      ...xe("Lime"),
-      ...xe("Pink"),
-      ...xe("Gray"),
-      ...xe("Cyan"),
-      ...xe("Purple"),
-      ...xe("Blue"),
-      ...xe("Brown"),
-      ...xe("Green"),
-      ...xe("Black"),
+      ...ck("White"),
+      ...ck("Orange"),
+      ...ck("Magenta"),
+      ...ck("Light Blue"),
+      ...ck("Yellow"),
+      ...ck("Lime"),
+      ...ck("Pink"),
+      ...ck("Gray"),
+      ...ck("Light Gray"),
+      ...ck("Cyan"),
+      ...ck("Purple"),
+      ...ck("Blue"),
+      ...ck("Brown"),
+      ...ck("Green"),
+      ...ck("Red"),
+      ...ck("Black"),
+      ...ck("Draugr"),
+      ...ck("Skull"),
+      ...ck("Rainbow"),
+      ...yk("Sheep"),
+      ...yk("Cow"),
+      ...yk("Pig"),
+      ...yk("Horse"),
+      ...yk("Camel"),
+      ...yk("Wolf"),
+      ...yk("Deer"),
+      ...yk("Wildcat"),
+      ...Uk("Radar"),
+      ...Uk("Inactive Radar"),
+      ...Uk("Active Radar"),
+      ...Ak("Magenta"),
+      ...Ak("Light Gray"),
+      ...Ak("Red"),
+      ...Ak("White"),
+      ...Ak("Orange"),
+      ...Ak("Light Blue"),
+      ...Ak("Yellow"),
+      ...Ak("Lime"),
+      ...Ak("Pink"),
+      ...Ak("Gray"),
+      ...Ak("Cyan"),
+      ...Ak("Purple"),
+      ...Ak("Blue"),
+      ...Ak("Brown"),
+      ...Ak("Green"),
+      ...Ak("Black"),
       "Auto Miner": {
         positions: [{
           block: "Auto Miner",
@@ -3108,11 +3108,11 @@ export const modules = {
         }]
       },
       ... function() {
-        const ee = "Lunite Auto Miner";
+        const kk = "Lunite Auto Miner";
         return {
-          [ee]: {
+          [kk]: {
             positions: [{
-              block: ee,
+              block: kk,
               x: 0,
               y: 0,
               z: 0
@@ -3138,9 +3138,9 @@ export const modules = {
               z: -2
             }]
           },
-          [`${ee}|meta|rot2`]: {
+          [`${kk}|meta|rot2`]: {
             positions: [{
-              block: `${ee}|meta|rot2`,
+              block: `${kk}|meta|rot2`,
               x: 0,
               y: 0,
               z: 0
@@ -3166,9 +3166,9 @@ export const modules = {
               z: 0
             }]
           },
-          [`${ee}|meta|rot3`]: {
+          [`${kk}|meta|rot3`]: {
             positions: [{
-              block: `${ee}|meta|rot3`,
+              block: `${kk}|meta|rot3`,
               x: 0,
               y: 0,
               z: 0
@@ -3194,9 +3194,9 @@ export const modules = {
               z: 2
             }]
           },
-          [`${ee}|meta|rot4`]: {
+          [`${kk}|meta|rot4`]: {
             positions: [{
-              block: `${ee}|meta|rot4`,
+              block: `${kk}|meta|rot4`,
               x: 0,
               y: 0,
               z: 0
@@ -3225,74 +3225,74 @@ export const modules = {
         }
       }(),
       ... function() {
-        const ee = {
-            1: ee => ({
+        const kk = {
+            1: kk => ({
               x: 0,
-              z: ee
+              z: kk
             }),
-            2: ee => ({
-              x: ee,
+            2: kk => ({
+              x: kk,
               z: 0
             }),
-            3: ee => ({
+            3: kk => ({
               x: 0,
-              z: -ee
+              z: -kk
             }),
-            4: ee => ({
-              x: -ee,
+            4: kk => ({
+              x: -kk,
               z: 0
             })
           },
-          Pe = {};
-        for (let Ne = 1; Ne <= 4; Ne++) {
-          const qe = 1 === Ne ? "" : `|meta|rot${Ne}`;
-          Pe[`${Me.b[0].block}${qe}`] = {
-            positions: Me.b.map((Pe => {
+          Rk = {};
+        for (let jk = 1; jk <= 4; jk++) {
+          const Yk = 1 === jk ? "" : `|meta|rot${jk}`;
+          Rk[`${rk.b[0].block}${Yk}`] = {
+            positions: rk.b.map((Rk => {
               let {
-                block: Me,
-                y: ye,
-                z: Ye
-              } = Pe;
+                block: rk,
+                y: Qk,
+                z: wk
+              } = Rk;
               return {
-                block: `${Me}${qe}`,
-                y: ye,
-                ...ee[Ne](Ye)
+                block: `${rk}${Yk}`,
+                y: Qk,
+                ...kk[jk](wk)
               }
             }))
           }
         }
-        return Pe
+        return Rk
       }(),
       ... function() {
-        const ee = {};
-        for (let Pe = 1; Pe <= Me.m; Pe++) {
-          const Ne = (0, Me.ec)(Pe),
-            qe = Me.o[Pe - 1],
-            ye = [{
-              block: Ne,
+        const kk = {};
+        for (let Rk = 1; Rk <= rk.p; Rk++) {
+          const jk = (0, rk.Yb)(Rk),
+            Yk = rk.r[Rk - 1],
+            Qk = [{
+              block: jk,
               x: 0,
               y: 0,
               z: 0
             }];
-          for (const ee of Me.h)
-            for (let Pe = 1; Pe <= qe; Pe++) {
-              if ("southwest" === ee && 1 === Pe) continue;
+          for (const kk of rk.i)
+            for (let Rk = 1; Rk <= Yk; Rk++) {
+              if ("southwest" === kk && 1 === Rk) continue;
               const {
-                x: Ne,
-                z: qe
-              } = Me.j[ee];
-              ye.push({
-                block: (0, Me.ac)(ee, Pe),
-                x: Ne,
-                y: Pe - 1,
-                z: qe
+                x: jk,
+                z: Yk
+              } = rk.l[kk];
+              Qk.push({
+                block: (0, rk.Vb)(kk, Rk),
+                x: jk,
+                y: Rk - 1,
+                z: Yk
               })
             }
-          ee[Ne] = {
-            positions: ye
+          kk[jk] = {
+            positions: Qk
           }
         }
-        return ee
+        return kk
       }(),
       "Solar Panel": {
         positions: [{
@@ -3387,24 +3387,24 @@ export const modules = {
         }]
       },
       ... function() {
-        const ee = {};
-        for (const Pe in qe.e) {
+        const kk = {};
+        for (const Rk in Yk.h) {
           const {
-            model: Ne,
-            meta: Me
-          } = qe.e[Pe];
-          if ("door" === Ne && !Pe.includes("|") && !Pe.startsWith("_") && Pe === Me.rootName)
-            for (let qe = 1; qe <= 4; qe++)
-              for (const Ne of [!1, !0]) {
-                const Me = (0, Ye.q)(Pe, qe, Ne);
-                ee[Me] = {
+            model: jk,
+            meta: rk
+          } = Yk.h[Rk];
+          if ("door" === jk && !Rk.includes("|") && !Rk.startsWith("_") && Rk === rk.rootName)
+            for (let Yk = 1; Yk <= 4; Yk++)
+              for (const jk of [!1, !0]) {
+                const rk = (0, wk.j)(Rk, Yk, jk);
+                kk[rk] = {
                   positions: [{
-                    block: Me,
+                    block: rk,
                     x: 0,
                     y: 0,
                     z: 0
                   }, {
-                    block: (0, Ye.q)(`_${Pe} Top`, qe, Ne),
+                    block: (0, wk.j)(`_${Rk} Top`, Yk, jk),
                     x: 0,
                     y: 1,
                     z: 0
@@ -3412,7 +3412,7 @@ export const modules = {
                 }
               }
         }
-        return ee
+        return kk
       }(),
       "Homestead Core": {
         positions: [{
@@ -3434,159 +3434,159 @@ export const modules = {
       }
     };
 
-    function le(ee) {
+    function ck(kk) {
       return {
-        [`${ee} Banner`]: {
+        [`${kk} Banner`]: {
           positions: [{
-            block: `${ee} Banner`,
+            block: `${kk} Banner`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ee} Banner Flag|meta|rot1|bot`,
+            block: `_${kk} Banner Flag|meta|rot1|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${ee} Banner|meta|rot2|bot`]: {
+        [`${kk} Banner|meta|rot2|bot`]: {
           positions: [{
-            block: `${ee} Banner|meta|rot2|bot`,
+            block: `${kk} Banner|meta|rot2|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ee} Banner Flag|meta|rot2|bot`,
+            block: `_${kk} Banner Flag|meta|rot2|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${ee} Banner|meta|rot3|bot`]: {
+        [`${kk} Banner|meta|rot3|bot`]: {
           positions: [{
-            block: `${ee} Banner|meta|rot3|bot`,
+            block: `${kk} Banner|meta|rot3|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ee} Banner Flag|meta|rot3|bot`,
+            block: `_${kk} Banner Flag|meta|rot3|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${ee} Banner|meta|rot4|bot`]: {
+        [`${kk} Banner|meta|rot4|bot`]: {
           positions: [{
-            block: `${ee} Banner|meta|rot4|bot`,
+            block: `${kk} Banner|meta|rot4|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ee} Banner Flag|meta|rot4|bot`,
+            block: `_${kk} Banner Flag|meta|rot4|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${ee} Banner|meta|rot1|side`]: {
+        [`${kk} Banner|meta|rot1|side`]: {
           positions: [{
-            block: `${ee} Banner|meta|rot1|side`,
+            block: `${kk} Banner|meta|rot1|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ee} Banner Flag|meta|rot1|side`,
+            block: `_${kk} Banner Flag|meta|rot1|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${ee} Banner|meta|rot2|side`]: {
+        [`${kk} Banner|meta|rot2|side`]: {
           positions: [{
-            block: `${ee} Banner|meta|rot2|side`,
+            block: `${kk} Banner|meta|rot2|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ee} Banner Flag|meta|rot2|side`,
+            block: `_${kk} Banner Flag|meta|rot2|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${ee} Banner|meta|rot3|side`]: {
+        [`${kk} Banner|meta|rot3|side`]: {
           positions: [{
-            block: `${ee} Banner|meta|rot3|side`,
+            block: `${kk} Banner|meta|rot3|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ee} Banner Flag|meta|rot3|side`,
+            block: `_${kk} Banner Flag|meta|rot3|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${ee} Banner|meta|rot4|side`]: {
+        [`${kk} Banner|meta|rot4|side`]: {
           positions: [{
-            block: `${ee} Banner|meta|rot4|side`,
+            block: `${kk} Banner|meta|rot4|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ee} Banner Flag|meta|rot4|side`,
+            block: `_${kk} Banner Flag|meta|rot4|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${ee} Banner|meta|rot1|top`]: {
+        [`${kk} Banner|meta|rot1|top`]: {
           positions: [{
-            block: `${ee} Banner|meta|rot1|top`,
+            block: `${kk} Banner|meta|rot1|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ee} Banner Flag`,
+            block: `_${kk} Banner Flag`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${ee} Banner|meta|rot2|top`]: {
+        [`${kk} Banner|meta|rot2|top`]: {
           positions: [{
-            block: `${ee} Banner|meta|rot2|top`,
+            block: `${kk} Banner|meta|rot2|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ee} Banner Flag|meta|rot2|top`,
+            block: `_${kk} Banner Flag|meta|rot2|top`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${ee} Banner|meta|rot3|top`]: {
+        [`${kk} Banner|meta|rot3|top`]: {
           positions: [{
-            block: `${ee} Banner|meta|rot3|top`,
+            block: `${kk} Banner|meta|rot3|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ee} Banner Flag|meta|rot3|top`,
+            block: `_${kk} Banner Flag|meta|rot3|top`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${ee} Banner|meta|rot4|top`]: {
+        [`${kk} Banner|meta|rot4|top`]: {
           positions: [{
-            block: `${ee} Banner|meta|rot4|top`,
+            block: `${kk} Banner|meta|rot4|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ee} Banner Flag|meta|rot4|top`,
+            block: `_${kk} Banner Flag|meta|rot4|top`,
             x: 0,
             y: -1,
             z: 0
@@ -3595,96 +3595,96 @@ export const modules = {
       }
     }
 
-    function se(ee) {
-      const Pe = (0, ye.Xb)(ee);
+    function yk(kk) {
+      const Rk = (0, Qk.ac)(kk);
       return {
-        [Pe]: {
+        [Rk]: {
           positions: [{
-            block: Pe,
+            block: Rk,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${Pe} Top Left`,
+            block: `_${Rk} Top Left`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${Pe} Top Right`,
+            block: `_${Rk} Top Right`,
             x: -1,
             y: 1,
             z: 0
           }, {
-            block: `_${Pe} Bottom Right`,
+            block: `_${Rk} Bottom Right`,
             x: -1,
             y: 0,
             z: 0
           }]
         },
-        [`${Pe}|meta|rot2`]: {
+        [`${Rk}|meta|rot2`]: {
           positions: [{
-            block: `${Pe}|meta|rot2`,
+            block: `${Rk}|meta|rot2`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${Pe} Top Left|meta|rot2`,
+            block: `_${Rk} Top Left|meta|rot2`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${Pe} Top Right|meta|rot2`,
+            block: `_${Rk} Top Right|meta|rot2`,
             x: 0,
             y: 1,
             z: 1
           }, {
-            block: `_${Pe} Bottom Right|meta|rot2`,
+            block: `_${Rk} Bottom Right|meta|rot2`,
             x: 0,
             y: 0,
             z: 1
           }]
         },
-        [`${Pe}|meta|rot3`]: {
+        [`${Rk}|meta|rot3`]: {
           positions: [{
-            block: `${Pe}|meta|rot3`,
+            block: `${Rk}|meta|rot3`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${Pe} Top Left|meta|rot3`,
+            block: `_${Rk} Top Left|meta|rot3`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${Pe} Top Right|meta|rot3`,
+            block: `_${Rk} Top Right|meta|rot3`,
             x: 1,
             y: 1,
             z: 0
           }, {
-            block: `_${Pe} Bottom Right|meta|rot3`,
+            block: `_${Rk} Bottom Right|meta|rot3`,
             x: 1,
             y: 0,
             z: 0
           }]
         },
-        [`${Pe}|meta|rot4`]: {
+        [`${Rk}|meta|rot4`]: {
           positions: [{
-            block: `${Pe}|meta|rot4`,
+            block: `${Rk}|meta|rot4`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${Pe} Top Left|meta|rot4`,
+            block: `_${Rk} Top Left|meta|rot4`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${Pe} Top Right|meta|rot4`,
+            block: `_${Rk} Top Right|meta|rot4`,
             x: 0,
             y: 1,
             z: -1
           }, {
-            block: `_${Pe} Bottom Right|meta|rot4`,
+            block: `_${Rk} Bottom Right|meta|rot4`,
             x: 0,
             y: 0,
             z: -1
@@ -3693,77 +3693,77 @@ export const modules = {
       }
     }
 
-    function Qe(ee) {
-      const Pe = `_${ee} Back`,
-        Ne = `_${ee} Dish`;
+    function Uk(kk) {
+      const Rk = `_${kk} Back`,
+        jk = `_${kk} Dish`;
       return {
-        [ee]: {
+        [kk]: {
           positions: [{
-            block: ee,
+            block: kk,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: Pe,
+            block: Rk,
             x: 0,
             y: 0,
             z: -1
           }, {
-            block: Ne,
+            block: jk,
             x: 0,
             y: 1,
             z: -1
           }]
         },
-        [`${ee}|meta|rot2`]: {
+        [`${kk}|meta|rot2`]: {
           positions: [{
-            block: `${ee}|meta|rot2`,
+            block: `${kk}|meta|rot2`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${Pe}|meta|rot2`,
+            block: `${Rk}|meta|rot2`,
             x: -1,
             y: 0,
             z: 0
           }, {
-            block: `${Ne}|meta|rot2`,
+            block: `${jk}|meta|rot2`,
             x: -1,
             y: 1,
             z: 0
           }]
         },
-        [`${ee}|meta|rot3`]: {
+        [`${kk}|meta|rot3`]: {
           positions: [{
-            block: `${ee}|meta|rot3`,
+            block: `${kk}|meta|rot3`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${Pe}|meta|rot3`,
+            block: `${Rk}|meta|rot3`,
             x: 0,
             y: 0,
             z: 1
           }, {
-            block: `${Ne}|meta|rot3`,
+            block: `${jk}|meta|rot3`,
             x: 0,
             y: 1,
             z: 1
           }]
         },
-        [`${ee}|meta|rot4`]: {
+        [`${kk}|meta|rot4`]: {
           positions: [{
-            block: `${ee}|meta|rot4`,
+            block: `${kk}|meta|rot4`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${Pe}|meta|rot4`,
+            block: `${Rk}|meta|rot4`,
             x: 1,
             y: 0,
             z: 0
           }, {
-            block: `${Ne}|meta|rot4`,
+            block: `${jk}|meta|rot4`,
             x: 1,
             y: 1,
             z: 0
@@ -3772,22 +3772,22 @@ export const modules = {
       }
     }
 
-    function xe(ee) {
-      const Pe = `Small ${ee} Pod`;
+    function Ak(kk) {
+      const Rk = `Small ${kk} Pod`;
       return {
-        [Pe]: {
+        [Rk]: {
           positions: [{
-            block: Pe,
+            block: Rk,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_Small ${ee} Pod Mid`,
+            block: `_Small ${kk} Pod Mid`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_Small ${ee} Pod Top`,
+            block: `_Small ${kk} Pod Top`,
             x: 0,
             y: 2,
             z: 0
@@ -3795,257 +3795,257 @@ export const modules = {
         }
       }
     }
-    for (const Le in te) {
-      for (const ee of te[Le].positions)
-        if (ee.id = qe.e[ee.block].id, Le === ee.block && (0 !== ee.x || 0 !== ee.y || 0 !== ee.z)) throw new Error(`Multiblock "${Le}" has main block "${ee.block}" at non-origin position (${ee.x}, ${ee.y}, ${ee.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
-      te[qe.e[Le].id] = te[Le]
+    for (const Ek in Tk) {
+      for (const kk of Tk[Ek].positions)
+        if (kk.id = Yk.h[kk.block].id, Ek === kk.block && (0 !== kk.x || 0 !== kk.y || 0 !== kk.z)) throw new Error(`Multiblock "${Ek}" has main block "${kk.block}" at non-origin position (${kk.x}, ${kk.y}, ${kk.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
+      Tk[Yk.h[Ek].id] = Tk[Ek]
     }
-    const Re = {};
-    for (const Le in te)
+    const Ck = {};
+    for (const Ek in Tk)
       for (const {
-          block: ee,
-          x: Pe,
-          y: Ne,
-          z: Me
+          block: kk,
+          x: Rk,
+          y: jk,
+          z: rk
         }
-        of te[Le].positions) {
-        const ye = {
-          mainMultiblock: Le,
-          compX: Pe,
-          compY: Ne,
-          compZ: Me
+        of Tk[Ek].positions) {
+        const Qk = {
+          mainMultiblock: Ek,
+          compX: Rk,
+          compY: jk,
+          compZ: rk
         };
-        Re[ee] = ye, Re[qe.e[ee].id] = ye
+        Ck[kk] = Qk, Ck[Yk.h[kk].id] = Qk
       }
   },
-  45249: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => le,
-      f: () => te
+  45397: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => ck,
+      d: () => Tk
     });
-    var Me = Ne(9736),
-      qe = Ne(9792),
-      ye = Ne(9798);
-    const Ye = qe.p.map((ee => {
+    var rk = jk(9674),
+      Yk = jk(9722),
+      Qk = jk(9725);
+    const wk = Yk.m.map((kk => {
       let {
-        dx: Pe,
-        dz: Ne
-      } = ee;
-      return [Pe, 0, Ne]
+        dx: Rk,
+        dz: jk
+      } = kk;
+      return [Rk, 0, jk]
     }));
 
-    function te(ee) {
-      const Pe = Me.e[ee];
-      return !!Pe && ee !== Me.c && !Pe.model && !Pe.dR && !1 !== Pe.solid && !Pe.Lu
+    function Tk(kk) {
+      const Rk = rk.h[kk];
+      return !!Rk && kk !== rk.e && !Rk.model && !Rk.yC && !1 !== Rk.solid && !Rk.WL
     }
-    class le {
-      constructor(ee) {
-        this.model = ee, this.reshapeOffsets = [...Ye, [0, -1, 0]]
+    class ck {
+      constructor(kk) {
+        this.model = kk, this.reshapeOffsets = [...wk, [0, -1, 0]]
       }
-      handles(ee) {
-        const Pe = Me.e[ee];
-        return (null === Pe || void 0 === Pe ? void 0 : Pe.model) === this.model && void 0 !== Pe.attachedTop
+      handles(kk) {
+        const Rk = rk.h[kk];
+        return (null === Rk || void 0 === Rk ? void 0 : Rk.model) === this.model && void 0 !== Rk.attachedTop
       }
-      affects(ee) {
-        return this.handles(ee) || te(ee) || (0, ye.t)(Me.e[ee])
+      affects(kk) {
+        return this.handles(kk) || Tk(kk) || (0, Qk.v)(rk.h[kk])
       }
-      shape(ee, Pe, Ne, Ye, le) {
-        let se = this.handles(ee(Pe, Ne + 1, Ye)) ? qe.g : 0;
-        return qe.p.forEach(((le, Qe) => {
+      shape(kk, Rk, jk, wk, ck) {
+        let yk = this.handles(kk(Rk, jk + 1, wk)) ? Yk.g : 0;
+        return Yk.m.forEach(((ck, Uk) => {
           let {
-            dx: xe,
-            dz: Re
-          } = le;
-          const Le = ee(Pe + xe, Ne, Ye + Re);
-          (this.handles(Le) || te(Le) || function(ee, Pe) {
-            const Ne = Me.e[ee];
-            return (0, ye.t)(Ne) && (0, ye.p)(Ne.meta.rot) === (0 !== qe.p[Pe].dx)
-          }(Le, Qe)) && (se |= 1 << Qe)
-        })), (0, Me.h)((0, qe.j)(Me.e[le].meta.rootName, se))
+            dx: Ak,
+            dz: Ck
+          } = ck;
+          const Ek = kk(Rk + Ak, jk, wk + Ck);
+          (this.handles(Ek) || Tk(Ek) || function(kk, Rk) {
+            const jk = rk.h[kk];
+            return (0, Qk.v)(jk) && (0, Qk.n)(jk.meta.rot) === (0 !== Yk.m[Rk].dx)
+          }(Ek, Uk)) && (yk |= 1 << Uk)
+        })), (0, rk.j)((0, Yk.h)(rk.h[ck].meta.rootName, yk))
       }
     }
   },
-  45217: (ee, Pe, Ne) => {
-    function Me(ee, Pe) {
-      var Ne;
-      Pe || (Pe = {});
-      const Me = null !== (Ne = Pe.customAttributes) && void 0 !== Ne ? Ne : {};
-      var qe, ye, Ye;
-      "Gun" === (null === ee || void 0 === ee ? void 0 : ee.type) && (Me.shotsLeft = null !== (qe = null !== (ye = Me.shotsLeft) && void 0 !== ye ? ye : null === (Ye = Me.gunStats) || void 0 === Ye ? void 0 : Ye.clipSize) && void 0 !== qe ? qe : ee.clipSize);
-      if (Me.enchantmentTier && (Me.enchantmentTier = Me.enchantmentTier.toString()), Me.enchantments)
-        for (const xe in Me.enchantments) {
-          const ee = Me.enchantments[xe];
-          if ("number" !== typeof ee) {
-            const Pe = parseInt(ee);
-            isNaN(Pe) || Pe < 0 ? Me.enchantments[xe] = void 0 : Me.enchantments[xe] = Pe > 1e9 ? 1e9 : Pe
+  45379: (kk, Rk, jk) => {
+    function rk(kk, Rk) {
+      var jk;
+      Rk || (Rk = {});
+      const rk = null !== (jk = Rk.customAttributes) && void 0 !== jk ? jk : {};
+      var Yk, Qk, wk;
+      "Gun" === (null === kk || void 0 === kk ? void 0 : kk.type) && (rk.shotsLeft = null !== (Yk = null !== (Qk = rk.shotsLeft) && void 0 !== Qk ? Qk : null === (wk = rk.gunStats) || void 0 === wk ? void 0 : wk.clipSize) && void 0 !== Yk ? Yk : kk.clipSize);
+      if (rk.enchantmentTier && (rk.enchantmentTier = rk.enchantmentTier.toString()), rk.enchantments)
+        for (const Ak in rk.enchantments) {
+          const kk = rk.enchantments[Ak];
+          if ("number" !== typeof kk) {
+            const Rk = parseInt(kk);
+            isNaN(Rk) || Rk < 0 ? rk.enchantments[Ak] = void 0 : rk.enchantments[Ak] = Rk > 1e9 ? 1e9 : Rk
           }
         }
-      if (Me.enchantmentData)
-        for (const xe in Me.enchantmentData) {
-          const ee = Me.enchantmentData[xe];
-          if (!ee) continue;
-          if ("object" !== typeof ee) {
-            Me.enchantmentData[xe] = void 0;
+      if (rk.enchantmentData)
+        for (const Ak in rk.enchantmentData) {
+          const kk = rk.enchantmentData[Ak];
+          if (!kk) continue;
+          if ("object" !== typeof kk) {
+            rk.enchantmentData[Ak] = void 0;
             continue
           }
-          const Pe = ee.icon,
-            Ne = ee.description;
-          var te, le, se, Qe;
-          if ("string" !== typeof Pe) Me.enchantmentData[xe].icon = null !== (te = null === Pe || void 0 === Pe || null === (le = Pe.toString) || void 0 === le ? void 0 : le.call(Pe)) && void 0 !== te ? te : void 0;
-          if ("string" !== typeof Ne) Me.enchantmentData[xe].description = null !== (se = null === Ne || void 0 === Ne || null === (Qe = Ne.toString) || void 0 === Qe ? void 0 : Qe.call(Ne)) && void 0 !== se ? se : void 0
+          const Rk = kk.icon,
+            jk = kk.description;
+          var Tk, ck, yk, Uk;
+          if ("string" !== typeof Rk) rk.enchantmentData[Ak].icon = null !== (Tk = null === Rk || void 0 === Rk || null === (ck = Rk.toString) || void 0 === ck ? void 0 : ck.call(Rk)) && void 0 !== Tk ? Tk : void 0;
+          if ("string" !== typeof jk) rk.enchantmentData[Ak].description = null !== (yk = null === jk || void 0 === jk || null === (Uk = jk.toString) || void 0 === Uk ? void 0 : Uk.call(jk)) && void 0 !== yk ? yk : void 0
         }
-      return Pe.customAttributes = Me, Pe
+      return Rk.customAttributes = rk, Rk
     }
-    Ne.d(Pe, {
-      c: () => Me
+    jk.d(Rk, {
+      d: () => rk
     })
   },
-  45242: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Se,
-      e: () => le,
-      i: () => Ze
+  45395: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => Sk,
+      d: () => ck,
+      h: () => qk
     });
-    var Me = Ne(9736),
-      qe = Ne(9776),
-      ye = Ne(45249);
-    const Ye = (0, Me.h)("Noticeboard"),
-      te = (0, Me.h)("Standing Noticeboard|meta|rot4|lrud");
+    var rk = jk(9674),
+      Yk = jk(9708),
+      Qk = jk(45397);
+    const wk = (0, rk.j)("Noticeboard"),
+      Tk = (0, rk.j)("Standing Noticeboard|meta|rot4|lrud");
 
-    function le(ee) {
-      return Ye <= ee && ee <= te
+    function ck(kk) {
+      return wk <= kk && kk <= Tk
     }
-    const se = new Uint8Array(te - Ye + 1);
-    for (let je = Ye; je <= te; je++) se[je - Ye] = (0, qe.p)(Me.e[je].meta.metaStr);
-    const Qe = 64,
-      xe = Qe * Qe,
-      [Re, Le, me, he] = [0, 1, 2, 3];
+    const yk = new Uint8Array(Tk - wk + 1);
+    for (let nk = wk; nk <= Tk; nk++) yk[nk - wk] = (0, Yk.v)(rk.h[nk].meta.metaStr);
+    const Uk = 64,
+      Ak = Uk * Uk,
+      [Ck, Ek, Gk, Lk] = [0, 1, 2, 3];
 
-    function ue(ee) {
-      var Pe, Ne;
-      return "string" === typeof(null === ee || void 0 === ee || null === (Pe = ee.persisted) || void 0 === Pe || null === (Ne = Pe.shared) || void 0 === Ne ? void 0 : Ne.text)
-    }
-
-    function He(ee, Pe) {
-      let [Ne, , Me] = Pe;
-      const [ye, , Ye] = qe.u[ee][Le];
-      return Ne * ye + Me * Ye
+    function Dk(kk) {
+      var Rk, jk;
+      return "string" === typeof(null === kk || void 0 === kk || null === (Rk = kk.persisted) || void 0 === Rk || null === (jk = Rk.shared) || void 0 === jk ? void 0 : jk.text)
     }
 
-    function Xe(ee, Pe, Ne) {
-      return Ne[1] - Pe[1] || He(ee, Pe) - He(ee, Ne)
+    function bk(kk, Rk) {
+      let [jk, , rk] = Rk;
+      const [Qk, , wk] = Yk.y[kk][Ek];
+      return jk * Qk + rk * wk
     }
 
-    function de(ee, Pe, Ne, ye, te) {
-      var le;
-      let Qe = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : ee(Pe[0], Pe[1], Pe[2]);
-      if (!(se[Qe - Ye] & 1 << Ne)) return null;
-      const [xe, Re, Le] = qe.u[te][Ne], me = [Pe[0] + xe, Pe[1] + Re, Pe[2] + Le], he = ee(me[0], me[1], me[2]), ue = null === (le = Me.e[he]) || void 0 === le ? void 0 : le.meta;
-      return (null === ue || void 0 === ue ? void 0 : ue.rootId) === ye && ue.rot === te && se[he - Ye] & 1 << (1 ^ Ne) ? me : null
+    function Bk(kk, Rk, jk) {
+      return jk[1] - Rk[1] || bk(kk, Rk) - bk(kk, jk)
     }
 
-    function Ve(ee, Pe, Ne, ye) {
-      const Ye = ee(Pe, Ne, ye);
-      if (!le(Ye)) return null;
+    function Ik(kk, Rk, jk, Qk, Tk) {
+      var ck;
+      let Uk = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : kk(Rk[0], Rk[1], Rk[2]);
+      if (!(yk[Uk - wk] & 1 << jk)) return null;
+      const [Ak, Ck, Ek] = Yk.y[Tk][jk], Gk = [Rk[0] + Ak, Rk[1] + Ck, Rk[2] + Ek], Lk = kk(Gk[0], Gk[1], Gk[2]), Dk = null === (ck = rk.h[Lk]) || void 0 === ck ? void 0 : ck.meta;
+      return (null === Dk || void 0 === Dk ? void 0 : Dk.rootId) === Qk && Dk.rot === Tk && yk[Lk - wk] & 1 << (1 ^ jk) ? Gk : null
+    }
+
+    function dk(kk, Rk, jk, Qk) {
+      const wk = kk(Rk, jk, Qk);
+      if (!ck(wk)) return null;
       const {
-        rootId: te,
-        rot: se
-      } = Me.e[Ye].meta, xe = (Pe, Ne) => {
-        let Me = Pe,
-          qe = 1;
-        for (let ye = de(ee, Me, Ne, te, se); ye && qe < Qe; ye = de(ee, Me, Ne, te, se)) Me = ye, qe++;
+        rootId: Tk,
+        rot: yk
+      } = rk.h[wk].meta, Ak = (Rk, jk) => {
+        let rk = Rk,
+          Yk = 1;
+        for (let Qk = Ik(kk, rk, jk, Tk, yk); Qk && Yk < Uk; Qk = Ik(kk, rk, jk, Tk, yk)) rk = Qk, Yk++;
         return {
-          end: Me,
-          cells: qe
+          end: rk,
+          cells: Yk
         }
-      }, ue = xe(xe([Pe, Ne, ye], Re).end, me).end, He = xe(ue, Le).cells, [Xe, , Ve] = qe.u[se][Le];
-      let Fe = 1;
-      ee: for (; Fe < Qe; Fe++)
-        for (let Pe = 0; Pe < He; Pe++)
-          if (!de(ee, [ue[0] + Xe * Pe, ue[1] - Fe + 1, ue[2] + Ve * Pe], he, te, se)) break ee;
+      }, Dk = Ak(Ak([Rk, jk, Qk], Ck).end, Gk).end, bk = Ak(Dk, Ek).cells, [Bk, , dk] = Yk.y[yk][Ek];
+      let lk = 1;
+      kk: for (; lk < Uk; lk++)
+        for (let Rk = 0; Rk < bk; Rk++)
+          if (!Ik(kk, [Dk[0] + Bk * Rk, Dk[1] - lk + 1, Dk[2] + dk * Rk], Lk, Tk, yk)) break kk;
       return {
-        anchor: ue,
-        rootId: te,
-        rot: se,
-        width: He,
-        height: Fe
+        anchor: Dk,
+        rootId: Tk,
+        rot: yk,
+        width: bk,
+        height: lk
       }
     }
 
-    function Fe(ee, Pe) {
-      for (const Ne of function(ee) {
+    function lk(kk, Rk) {
+      for (const jk of function(kk) {
           let {
-            anchor: Pe,
-            rot: Ne,
-            width: Me,
-            height: ye
-          } = ee;
-          const [Ye, , te] = qe.u[Ne][Le], le = [];
-          for (let qe = 0; qe < ye; qe++)
-            for (let ee = 0; ee < Me; ee++) le.push([Pe[0] + Ye * ee, Pe[1] - qe, Pe[2] + te * ee]);
-          return le
-        }(ee))
-        if (ue(Pe(Ne[0], Ne[1], Ne[2]))) return Ne;
+            anchor: Rk,
+            rot: jk,
+            width: rk,
+            height: Qk
+          } = kk;
+          const [wk, , Tk] = Yk.y[jk][Ek], ck = [];
+          for (let Yk = 0; Yk < Qk; Yk++)
+            for (let kk = 0; kk < rk; kk++) ck.push([Rk[0] + wk * kk, Rk[1] - Yk, Rk[2] + Tk * kk]);
+          return ck
+        }(kk))
+        if (Dk(Rk(jk[0], jk[1], jk[2]))) return jk;
       return null
     }
 
-    function Se(ee, Pe, Ne, qe, ye) {
-      const Ye = ee(Ne, qe, ye);
-      if (!le(Ye)) return null;
+    function Sk(kk, Rk, jk, Yk, Qk) {
+      const wk = kk(jk, Yk, Qk);
+      if (!ck(wk)) return null;
       const {
-        rootId: te,
-        rot: se
-      } = Me.e[Ye].meta, Qe = [
-        [Ne, qe, ye]
-      ], Re = new Set([Qe[0].join()]);
-      let Le = Qe[0],
-        me = null;
-      for (let Me = 0; Me < Qe.length; Me++) {
-        const Ne = Qe[Me];
-        if (Xe(se, Ne, Le) < 0 && (Le = Ne), ue(Pe(Ne[0], Ne[1], Ne[2]))) {
-          const Pe = Ve(ee, Ne[0], Ne[1], Ne[2]);
-          (!me || Xe(se, Pe.anchor, me.anchor) < 0) && (me = Pe)
+        rootId: Tk,
+        rot: yk
+      } = rk.h[wk].meta, Uk = [
+        [jk, Yk, Qk]
+      ], Ck = new Set([Uk[0].join()]);
+      let Ek = Uk[0],
+        Gk = null;
+      for (let rk = 0; rk < Uk.length; rk++) {
+        const jk = Uk[rk];
+        if (Bk(yk, jk, Ek) < 0 && (Ek = jk), Dk(Rk(jk[0], jk[1], jk[2]))) {
+          const Rk = dk(kk, jk[0], jk[1], jk[2]);
+          (!Gk || Bk(yk, Rk.anchor, Gk.anchor) < 0) && (Gk = Rk)
         }
-        for (let Pe = 0; Pe < 4 && Qe.length < xe; Pe++) {
-          const Me = de(ee, Ne, Pe, te, se);
-          Me && !Re.has(Me.join()) && (Re.add(Me.join()), Qe.push(Me))
+        for (let Rk = 0; Rk < 4 && Uk.length < Ak; Rk++) {
+          const rk = Ik(kk, jk, Rk, Tk, yk);
+          rk && !Ck.has(rk.join()) && (Ck.add(rk.join()), Uk.push(rk))
         }
       }
-      return me ??= Ve(ee, Le[0], Le[1], Le[2]), {
-        cells: Qe,
-        topLeft: Le,
-        rect: me,
-        textCell: Fe(me, Pe)
+      return Gk ??= dk(kk, Ek[0], Ek[1], Ek[2]), {
+        cells: Uk,
+        topLeft: Ek,
+        rect: Gk,
+        textCell: lk(Gk, Rk)
       }
     }
 
-    function Ze(ee, Pe, Ne, Ye, te) {
-      if (null !== Ne && le(Ne)) {
+    function qk(kk, Rk, jk, wk, Tk) {
+      if (null !== jk && ck(jk)) {
         const {
-          rootName: ee,
-          rot: Pe
-        } = Me.e[Ne].meta;
-        if (qe.u[Pe].some((ee => {
-            let [Pe, Ne, Me] = ee;
-            return Pe === Ye[0] && Ne === Ye[1] && Me === Ye[2]
+          rootName: kk,
+          rot: Rk
+        } = rk.h[jk].meta;
+        if (Yk.y[Rk].some((kk => {
+            let [Rk, jk, rk] = kk;
+            return Rk === wk[0] && jk === wk[1] && rk === wk[2]
           }))) return {
-          root: ee,
-          rot: Pe
+          root: kk,
+          rot: Rk
         }
       }
-      const [se, Qe] = qe.n[te], xe = ee(Pe[0] - se, Pe[1], Pe[2] - Qe);
+      const [yk, Uk] = Yk.p[Tk], Ak = kk(Rk[0] - yk, Rk[1], Rk[2] - Uk);
       return {
-        root: (0, ye.f)(xe) ? qe.B : qe.y,
-        rot: te
+        root: (0, Qk.d)(Ak) ? Yk.E : Yk.B,
+        rot: Tk
       }
     }
   },
-  45237: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Me
+  45390: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => rk
     });
-    const Me = {
-      Nx: 1,
+    const rk = {
+      sU: 1,
       fluidDrag: -1,
       fluidDragHorizontal: -1,
       fluidDragVertical: -1,
@@ -4084,20 +4084,20 @@ export const modules = {
       airborneFallSpeedLimit: null
     }
   },
-  45232: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => re,
-      f: () => oe,
-      g: () => Ee,
-      k: () => Oe,
-      n: () => Te
+  45385: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => uk,
+      d: () => ik,
+      e: () => vk,
+      f: () => Wk,
+      h: () => fk
     });
-    var Me = Ne(9560),
-      qe = Ne(9736),
-      ye = Ne(45237),
-      Ye = Ne(459);
-    const te = {
-        Nx: .25,
+    var rk = jk(9500),
+      Yk = jk(9674),
+      Qk = jk(45390),
+      wk = jk(472);
+    const Tk = {
+        sU: .25,
         fluidDrag: 2,
         fluidDragHorizontal: 0,
         fluidDragVertical: 2,
@@ -4107,7 +4107,7 @@ export const modules = {
         canRun: !1,
         jumpMultiplier: 0,
         canAutoStep: !1,
-        canAutoStepByBlock: Object.fromEntries(Ye.kc.map((ee => [ee, !0]))),
+        canAutoStepByBlock: Object.fromEntries(wk.Bc.map((kk => [kk, !0]))),
         pose: "sitting",
         effect: {
           name: "Boating",
@@ -4116,21 +4116,21 @@ export const modules = {
         speedMultiplier: .25,
         fluidSpeedMultiplier: 40,
         airSpeedMultiplier: 32,
-        speedMultiplierByBlock: Object.fromEntries(Ye.kc.map((ee => [ee, 40]))),
+        speedMultiplierByBlock: Object.fromEntries(wk.Bc.map((kk => [kk, 40]))),
         movementForceMultiplier: .03,
         maxPushDistance: 7.3,
         standingFriction: .4,
         disableFootstepSounds: !0
       },
-      le = {
-        [Me.e.WOOD]: {},
-        [Me.e.OBSIDIAN]: {
+      ck = {
+        [rk.d.WOOD]: {},
+        [rk.d.OBSIDIAN]: {
           effect: {
             name: "Boating",
             icon: "Obsidian Boating"
           }
         },
-        [Me.e.SPEED]: {
+        [rk.d.SPEED]: {
           fluidSpeedMultiplier: 60,
           airSpeedMultiplier: 56,
           movementForceMultiplier: .07,
@@ -4149,14 +4149,14 @@ export const modules = {
           }
         }
       },
-      se = {
+      yk = {
         turnRate: 3,
         corneringSpeedDamping: .25,
         gripStrength: 10,
         gripInFluid: !1
       },
-      Qe = {
-        Nx: 2.5,
+      Uk = {
+        sU: 2.5,
         fluidDrag: 1,
         fluidDragHorizontal: 1,
         fluidDragVertical: 0,
@@ -4179,15 +4179,15 @@ export const modules = {
         standingFriction: 2,
         disableFootstepSounds: !0,
         horizontalBounciness: .6,
-        steering: se
+        steering: yk
       },
-      xe = {
-        ...se,
+      Ak = {
+        ...yk,
         gripStrength: 5,
         turnRate: 2.2
       },
-      Re = {
-        Nx: 3,
+      Ck = {
+        sU: 3,
         gravityMultiplier: 4,
         jumpMultiplier: 3,
         speedMultiplier: 10,
@@ -4199,7 +4199,7 @@ export const modules = {
         },
         horizontalBounciness: .3,
         verticalBounciness: .4,
-        steering: xe,
+        steering: Ak,
         minVerticalSpeedToBounce: 2,
         verticalImpactCameraShake: {
           minSpeed: 4,
@@ -4209,27 +4209,27 @@ export const modules = {
         }
       };
 
-    function Le(ee, Pe) {
+    function Ek(kk, Rk) {
       return {
-        ...Re,
-        speedMultiplier: Pe,
+        ...Ck,
+        speedMultiplier: Rk,
         fluidSpeedMultiplier: .02,
         effect: {
           name: "Driving",
-          icon: ee
+          icon: kk
         },
         horizontalBounciness: 0,
         steering: {
-          ...xe,
+          ...Ak,
           turnRate: 1.65
         }
       }
     }
-    const me = {
-      [Me.f.KART]: {},
-      [Me.f.OFF_ROADER]: Re,
-      [Me.f.CAR]: {
-        Nx: 2.75,
+    const Gk = {
+      [rk.f.KART]: {},
+      [rk.f.OFF_ROADER]: Ck,
+      [rk.f.CAR]: {
+        sU: 2.75,
         gravityMultiplier: 3.5,
         jumpMultiplier: 2.625,
         speedMultiplier: 11,
@@ -4241,7 +4241,7 @@ export const modules = {
         },
         horizontalBounciness: .45,
         steering: {
-          ...se,
+          ...yk,
           gripStrength: 7.5,
           turnRate: 2.6
         },
@@ -4252,14 +4252,14 @@ export const modules = {
           maxIntensity: .25,
           durationMs: 250
         },
-        speedMultiplierByBlock: Object.fromEntries(["Dirt", "Messy Dirt", "Rocky Dirt", "Grass Block", "Pine Grass Block", "Jungle Grass Block", "Overgrown Grass Block", "Overgrown Pine Grass Block", "Overgrown Jungle Grass Block", "Dry Grass Block", "Overgrown Dry Grass Block", "Sand", "Red Sand", "Gravel", "Clay", "Snow", "Packed Snow"].map((ee => [ee, .6])))
+        speedMultiplierByBlock: Object.fromEntries(["Dirt", "Messy Dirt", "Rocky Dirt", "Grass Block", "Pine Grass Block", "Jungle Grass Block", "Overgrown Grass Block", "Overgrown Pine Grass Block", "Overgrown Jungle Grass Block", "Dry Grass Block", "Overgrown Dry Grass Block", "Sand", "Red Sand", "Gravel", "Clay", "Snow", "Packed Snow"].map((kk => [kk, .6])))
       },
-      [Me.f.GOLD_MINING_DRILL]: Le("Gold Mining Drill", 5),
-      [Me.f.IRON_MINING_DRILL]: Le("Iron Mining Drill", 4),
-      [Me.f.DIAMOND_MINING_DRILL]: Le("Diamond Mining Drill", 6),
-      [Me.f.MOONSTONE_MINING_DRILL]: Le("Moonstone Mining Drill", 7),
-      [Me.f.ARMORED_CAR]: {
-        Nx: 4.5,
+      [rk.f.GOLD_MINING_DRILL]: Ek("Gold Mining Drill", 5),
+      [rk.f.IRON_MINING_DRILL]: Ek("Iron Mining Drill", 4),
+      [rk.f.DIAMOND_MINING_DRILL]: Ek("Diamond Mining Drill", 6),
+      [rk.f.MOONSTONE_MINING_DRILL]: Ek("Moonstone Mining Drill", 7),
+      [rk.f.ARMORED_CAR]: {
+        sU: 4.5,
         gravityMultiplier: 4,
         jumpMultiplier: 2.5,
         speedMultiplier: 9,
@@ -4273,7 +4273,7 @@ export const modules = {
         horizontalBounciness: .15,
         verticalBounciness: .15,
         steering: {
-          ...se,
+          ...yk,
           gripStrength: 6,
           turnRate: 1.6,
           corneringSpeedDamping: .35
@@ -4288,10 +4288,10 @@ export const modules = {
       }
     };
 
-    function he(ee) {
+    function Lk(kk) {
       return {
         model: "cameraDirection",
-        maxSpeed: ee,
+        maxSpeed: kk,
         minSpeed: .5,
         pitchAcceleration: .0125,
         friction: 0,
@@ -4300,7 +4300,7 @@ export const modules = {
         excessVelocityBleedPerTick: .5
       }
     }
-    const ue = {
+    const Dk = {
         gravityMultiplier: 0,
         width: .5,
         height: 1.4,
@@ -4312,30 +4312,30 @@ export const modules = {
           icon: "Gliding"
         },
         airborneMode: {
-          activeMovementType: Me.j.GLIDING,
+          activeMovementType: rk.m.GLIDING,
           durationMs: null,
           exitsVehicleOnEnd: !1
         },
-        airborneMovement: he(13)
+        airborneMovement: Lk(13)
       },
-      He = {
-        [Me.i.WOOD]: {},
-        [Me.i.IRON]: {
-          airborneMovement: he(17)
+      bk = {
+        [rk.j.WOOD]: {},
+        [rk.j.IRON]: {
+          airborneMovement: Lk(17)
         },
-        [Me.i.GOLD]: {
-          airborneMovement: he(21)
+        [rk.j.GOLD]: {
+          airborneMovement: Lk(21)
         },
-        [Me.i.DIAMOND]: {
-          airborneMovement: he(25)
+        [rk.j.DIAMOND]: {
+          airborneMovement: Lk(25)
         }
       },
-      Xe = {
+      Bk = {
         gravityMultiplier: 0,
         upwardImpulseOnUse: 20,
-        ...Ve("Red"),
+        ...dk("Red"),
         airborneMode: {
-          activeMovementType: Me.j.FLOATING,
+          activeMovementType: rk.m.FLOATING,
           durationMs: 16e3,
           exitsVehicleOnEnd: !0
         },
@@ -4348,149 +4348,149 @@ export const modules = {
           compensateGravity: !0
         }
       },
-      de = {
-        [Me.c.YELLOW]: Ve("Yellow"),
-        [Me.c.WHITE]: Ve("White"),
-        [Me.c.RED]: Ve("Red"),
-        [Me.c.PURPLE]: Ve("Purple"),
-        [Me.c.PINK]: Ve("Pink"),
-        [Me.c.ORANGE]: Ve("Orange"),
-        [Me.c.MAGENTA]: Ve("Magenta"),
-        [Me.c.LIME]: Ve("Lime"),
-        [Me.c.LIGHT_GRAY]: Ve("Light Gray"),
-        [Me.c.LIGHT_BLUE]: Ve("Light Blue"),
-        [Me.c.GREEN]: Ve("Green"),
-        [Me.c.GRAY]: Ve("Gray"),
-        [Me.c.CYAN]: Ve("Cyan"),
-        [Me.c.BROWN]: Ve("Brown"),
-        [Me.c.BLUE]: Ve("Blue"),
-        [Me.c.BLACK]: Ve("Black")
+      Ik = {
+        [rk.b.YELLOW]: dk("Yellow"),
+        [rk.b.WHITE]: dk("White"),
+        [rk.b.RED]: dk("Red"),
+        [rk.b.PURPLE]: dk("Purple"),
+        [rk.b.PINK]: dk("Pink"),
+        [rk.b.ORANGE]: dk("Orange"),
+        [rk.b.MAGENTA]: dk("Magenta"),
+        [rk.b.LIME]: dk("Lime"),
+        [rk.b.LIGHT_GRAY]: dk("Light Gray"),
+        [rk.b.LIGHT_BLUE]: dk("Light Blue"),
+        [rk.b.GREEN]: dk("Green"),
+        [rk.b.GRAY]: dk("Gray"),
+        [rk.b.CYAN]: dk("Cyan"),
+        [rk.b.BROWN]: dk("Brown"),
+        [rk.b.BLUE]: dk("Blue"),
+        [rk.b.BLACK]: dk("Black")
       };
 
-    function Ve(ee) {
+    function dk(kk) {
       return {
         effect: {
           name: "Floating",
-          icon: `${ee} Balloon`,
+          icon: `${kk} Balloon`,
           duration: 16e3
         }
       }
     }
-    const Fe = {
-      [Me.p.ROTATION_1]: {
+    const lk = {
+      [rk.s.ROTATION_1]: {
         fixedHeading: 0
       },
-      [Me.p.ROTATION_2]: {
+      [rk.s.ROTATION_2]: {
         fixedHeading: Math.PI / 2
       },
-      [Me.p.ROTATION_3]: {
+      [rk.s.ROTATION_3]: {
         fixedHeading: Math.PI
       },
-      [Me.p.ROTATION_4]: {
+      [rk.s.ROTATION_4]: {
         fixedHeading: -Math.PI / 2
       }
     };
-    var Se = function(ee) {
-      return ee[ee.Unset = 0] = "Unset", ee[ee.Off = 1] = "Off", ee[ee.On = 2] = "On", ee
-    }(Se || {});
-    class Ze {
-      constructor(ee, Pe) {
+    var Sk = function(kk) {
+      return kk[kk.Unset = 0] = "Unset", kk[kk.Off = 1] = "Off", kk[kk.On = 2] = "On", kk
+    }(Sk || {});
+    class qk {
+      constructor(kk, Rk) {
         this.baseSettings = void 0, this.tierSettings = void 0, this.minSettings = void 0, this.maxSettings = void 0, this.baseBlockLookups = void 0, this.tierBlockLookups = void 0, this.baseSettings = {
-          ...ye.e,
-          ...ee
+          ...Qk.d,
+          ...kk
         };
-        const Ne = {};
-        for (const ye in Pe) {
-          const ee = Number(ye);
-          Ne[ee] = {
+        const jk = {};
+        for (const Qk in Rk) {
+          const kk = Number(Qk);
+          jk[kk] = {
             ...this.baseSettings,
-            ...Pe[ee]
+            ...Rk[kk]
           }
         }
         this.tierSettings = {
-          ...Ne
+          ...jk
         };
-        const Me = {},
-          qe = {};
-        for (const ye in this.baseSettings) {
-          const ee = this.baseSettings[ye];
-          if ("number" !== typeof ee) continue;
-          let Pe = ee,
-            Ne = ee;
-          for (const Me in this.tierSettings) {
-            const ee = this.tierSettings[Me][ye];
-            "number" === typeof ee && (ee > Ne && (Ne = ee), ee < Pe && (Pe = ee))
+        const rk = {},
+          Yk = {};
+        for (const Qk in this.baseSettings) {
+          const kk = this.baseSettings[Qk];
+          if ("number" !== typeof kk) continue;
+          let Rk = kk,
+            jk = kk;
+          for (const rk in this.tierSettings) {
+            const kk = this.tierSettings[rk][Qk];
+            "number" === typeof kk && (kk > jk && (jk = kk), kk < Rk && (Rk = kk))
           }
-          Me[ye] = Pe, qe[ye] = Ne
+          rk[Qk] = Rk, Yk[Qk] = jk
         }
         this.minSettings = {
-          ...Me
+          ...rk
         }, this.maxSettings = {
-          ...qe
+          ...Yk
         };
-        const Ye = this.buildTierLookups((ee => ee.speedMultiplierByBlock), je),
-          te = this.buildTierLookups((ee => ee.canAutoStepByBlock), Ke);
+        const wk = this.buildTierLookups((kk => kk.speedMultiplierByBlock), nk),
+          Tk = this.buildTierLookups((kk => kk.canAutoStepByBlock), Kk);
         this.baseBlockLookups = {
-          speedMultiplier: Ye.base,
-          canAutoStep: te.base
+          speedMultiplier: wk.base,
+          canAutoStep: Tk.base
         };
-        const le = {};
-        for (const ye in this.tierSettings) {
-          const ee = Number(ye);
-          le[ee] = {
-            speedMultiplier: Ye.tiers[ee],
-            canAutoStep: te.tiers[ee]
+        const ck = {};
+        for (const Qk in this.tierSettings) {
+          const kk = Number(Qk);
+          ck[kk] = {
+            speedMultiplier: wk.tiers[kk],
+            canAutoStep: Tk.tiers[kk]
           }
         }
-        this.tierBlockLookups = le
+        this.tierBlockLookups = ck
       }
-      getAllSettingsForTier(ee) {
-        return null === ee ? this.baseSettings : this.tierSettings[ee]
+      getAllSettingsForTier(kk) {
+        return null === kk ? this.baseSettings : this.tierSettings[kk]
       }
-      getBlockLookupsForTier(ee) {
-        return null === ee ? this.baseBlockLookups : this.tierBlockLookups[ee]
+      getBlockLookupsForTier(kk) {
+        return null === kk ? this.baseBlockLookups : this.tierBlockLookups[kk]
       }
-      getMinSetting(ee) {
-        return this.minSettings[ee]
+      getMinSetting(kk) {
+        return this.minSettings[kk]
       }
-      getMaxSetting(ee) {
-        return this.maxSettings[ee]
+      getMaxSetting(kk) {
+        return this.maxSettings[kk]
       }
-      buildTierLookups(ee, Pe) {
-        const Ne = ee(this.baseSettings),
-          Me = Pe(Ne),
-          qe = {};
-        for (const ye in this.tierSettings) {
-          const Ye = Number(ye),
-            te = ee(this.tierSettings[Ye]);
-          qe[Ye] = te === Ne ? Me : Pe(te)
+      buildTierLookups(kk, Rk) {
+        const jk = kk(this.baseSettings),
+          rk = Rk(jk),
+          Yk = {};
+        for (const Qk in this.tierSettings) {
+          const wk = Number(Qk),
+            Tk = kk(this.tierSettings[wk]);
+          Yk[wk] = Tk === jk ? rk : Rk(Tk)
         }
         return {
-          base: Me,
-          tiers: qe
+          base: rk,
+          tiers: Yk
         }
       }
     }
 
-    function je(ee) {
-      return (0, Ye.sc)(ee) ? null : (0, Ye.Z)(qe.j, (Pe => {
-        var Ne;
-        return null !== (Ne = ee[(0, qe.d)(Pe)]) && void 0 !== Ne ? Ne : 1
+    function nk(kk) {
+      return (0, wk.Ic)(kk) ? null : (0, wk.V)(Yk.l, (Rk => {
+        var jk;
+        return null !== (jk = kk[(0, Yk.f)(Rk)]) && void 0 !== jk ? jk : 1
       }), Float64Array)
     }
 
-    function Ke(ee) {
-      return (0, Ye.sc)(ee) ? null : (0, Ye.Z)(qe.j, (Pe => {
-        const Ne = ee[(0, qe.d)(Pe)];
-        return void 0 === Ne ? Se.Unset : Ne ? Se.On : Se.Off
+    function Kk(kk) {
+      return (0, wk.Ic)(kk) ? null : (0, wk.V)(Yk.l, (Rk => {
+        const jk = kk[(0, Yk.f)(Rk)];
+        return void 0 === jk ? Sk.Unset : jk ? Sk.On : Sk.Off
       }), Uint8Array)
     }
-    const ze = {
-      [Me.n.DEFAULT]: new Ze(ye.e, {}),
-      [Me.n.BOAT]: new Ze(te, le),
-      [Me.n.GLIDER]: new Ze(ue, He),
-      [Me.n.BALLOON]: new Ze(Xe, de),
-      [Me.n.SLEEPING]: new Ze({
+    const ak = {
+      [rk.p.DEFAULT]: new qk(Qk.d, {}),
+      [rk.p.BOAT]: new qk(Tk, ck),
+      [rk.p.GLIDER]: new qk(Dk, bk),
+      [rk.p.BALLOON]: new qk(Bk, Ik),
+      [rk.p.SLEEPING]: new qk({
         canRun: !1,
         jumpMultiplier: 0,
         speedMultiplier: 0,
@@ -4501,9 +4501,9 @@ export const modules = {
         },
         movementForceMultiplier: 0,
         disableBaseMovement: !0
-      }, Fe),
-      [Me.n.RIDING_MOB]: new Ze({
-        Nx: 1,
+      }, lk),
+      [rk.p.RIDING_MOB]: new qk({
+        sU: 1,
         fluidDrag: 4,
         gravityMultiplier: 6,
         canRun: !0,
@@ -4518,9 +4518,9 @@ export const modules = {
         speedMultiplier: 2.25,
         movementForceMultiplier: .9
       }, {}),
-      [Me.n.CAR]: new Ze(Qe, me),
-      [Me.n.HOVERCRAFT]: new Ze({
-        Nx: .5,
+      [rk.p.CAR]: new qk(Uk, Gk),
+      [rk.p.HOVERCRAFT]: new qk({
+        sU: .5,
         fluidDrag: 2,
         fluidDragHorizontal: 0,
         fluidDragVertical: 2,
@@ -4543,20 +4543,20 @@ export const modules = {
         disableFootstepSounds: !0
       }, {})
     };
-    const We = (0, qe.h)("Water"),
-      ke = (0, qe.h)("Lava"),
-      De = (0, qe.h)("Air"),
-      Je = (0, qe.h)("River Water"),
-      ve = {
+    const pk = (0, Yk.j)("Water"),
+      zk = (0, Yk.j)("Lava"),
+      Fk = (0, Yk.j)("Air"),
+      Hk = (0, Yk.j)("River Water"),
+      Zk = {
         physicsState: {
-          type: Me.n.CAR,
-          tier: Me.f.KART
+          type: rk.p.CAR,
+          tier: rk.f.KART
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null
       },
-      pe = {
+      tk = {
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null,
@@ -4566,12 +4566,12 @@ export const modules = {
         }]
       };
 
-    function Ae(ee, Pe, Ne) {
+    function Xk(kk, Rk, jk) {
       return {
-        meshItemName: `INTERNAL_MESH_${ee}`,
+        meshItemName: `INTERNAL_MESH_${kk}`,
         physicsState: {
-          type: Me.n.CAR,
-          tier: Pe
+          type: rk.p.CAR,
+          tier: Rk
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
@@ -4583,49 +4583,49 @@ export const modules = {
         settings: {
           effect: {
             name: "Driving",
-            icon: ee
+            icon: kk
           },
-          ...Ne
+          ...jk
         }
       }
     }
-    const ne = (Ue = Me.n.CAR, we = Me.f.OFF_ROADER, ze[Ue].getAllSettingsForTier(we));
-    var Ue, we;
-    const Ee = {
+    const xk = (Jk = rk.p.CAR, Nk = rk.f.OFF_ROADER, ak[Jk].getAllSettingsForTier(Nk));
+    var Jk, Nk;
+    const vk = {
         Boat: {
           meshItemName: "INTERNAL_MESH_Boat",
           physicsState: {
-            type: Me.n.BOAT,
-            tier: Me.e.WOOD
+            type: rk.p.BOAT,
+            tier: rk.d.WOOD
           },
-          validBlockIds: [We, ke],
+          validBlockIds: [pk, zk],
           meshSize: 1.2,
           placeSound: "splash1"
         },
         "Obsidian Boat": {
           meshItemName: "INTERNAL_MESH_Obsidian Boat",
           physicsState: {
-            type: Me.n.BOAT,
-            tier: Me.e.OBSIDIAN
+            type: rk.p.BOAT,
+            tier: rk.d.OBSIDIAN
           },
-          validBlockIds: [We, ke],
+          validBlockIds: [pk, zk],
           meshSize: 1.2,
           placeSound: "splash1"
         },
         Speedboat: {
           meshItemName: "INTERNAL_MESH_Speedboat",
           physicsState: {
-            type: Me.n.BOAT,
-            tier: Me.e.SPEED
+            type: rk.p.BOAT,
+            tier: rk.d.SPEED
           },
-          validBlockIds: [We],
+          validBlockIds: [pk],
           meshSize: 1.2,
           placeSound: "splash1"
         },
         Hovercraft: {
           meshItemName: "INTERNAL_MESH_Hovercraft",
           physicsState: {
-            type: Me.n.HOVERCRAFT,
+            type: rk.p.HOVERCRAFT,
             tier: null
           },
           validBlockIds: "solidBlocksOrFluid",
@@ -4633,74 +4633,74 @@ export const modules = {
           placeSound: null
         },
         "Yellow Kart": {
-          ...ve,
+          ...Zk,
           meshItemName: "INTERNAL_MESH_Yellow Kart"
         },
         "White Kart": {
-          ...ve,
+          ...Zk,
           meshItemName: "INTERNAL_MESH_White Kart"
         },
         "Red Kart": {
-          ...ve,
+          ...Zk,
           meshItemName: "INTERNAL_MESH_Red Kart"
         },
         "Purple Kart": {
-          ...ve,
+          ...Zk,
           meshItemName: "INTERNAL_MESH_Purple Kart"
         },
         "Pink Kart": {
-          ...ve,
+          ...Zk,
           meshItemName: "INTERNAL_MESH_Pink Kart"
         },
         "Orange Kart": {
-          ...ve,
+          ...Zk,
           meshItemName: "INTERNAL_MESH_Orange Kart"
         },
         "Magenta Kart": {
-          ...ve,
+          ...Zk,
           meshItemName: "INTERNAL_MESH_Magenta Kart"
         },
         "Lime Kart": {
-          ...ve,
+          ...Zk,
           meshItemName: "INTERNAL_MESH_Lime Kart"
         },
         "Light Gray Kart": {
-          ...ve,
+          ...Zk,
           meshItemName: "INTERNAL_MESH_Light Gray Kart"
         },
         "Light Blue Kart": {
-          ...ve,
+          ...Zk,
           meshItemName: "INTERNAL_MESH_Light Blue Kart"
         },
         "Green Kart": {
-          ...ve,
+          ...Zk,
           meshItemName: "INTERNAL_MESH_Green Kart"
         },
         "Gray Kart": {
-          ...ve,
+          ...Zk,
           meshItemName: "INTERNAL_MESH_Gray Kart"
         },
         "Cyan Kart": {
-          ...ve,
+          ...Zk,
           meshItemName: "INTERNAL_MESH_Cyan Kart"
         },
         "Brown Kart": {
-          ...ve,
+          ...Zk,
           meshItemName: "INTERNAL_MESH_Brown Kart"
         },
         "Blue Kart": {
-          ...ve,
+          ...Zk,
           meshItemName: "INTERNAL_MESH_Blue Kart"
         },
         "Black Kart": {
-          ...ve,
+          ...Zk,
           meshItemName: "INTERNAL_MESH_Black Kart"
         },
         "Off Roader": {
           meshItemName: "INTERNAL_MESH_Off Roader",
           physicsState: {
-            type: Me.n.CAR,
-            tier: Me.f.OFF_ROADER
+            type: rk.p.CAR,
+            tier: rk.f.OFF_ROADER
           },
           validBlockIds: "solidBlocks",
           meshSize: 4,
@@ -4714,42 +4714,42 @@ export const modules = {
           }]
         },
         "Gold Mining Drill": {
-          ...pe,
+          ...tk,
           meshItemName: "INTERNAL_MESH_Gold Mining Drill",
           physicsState: {
-            type: Me.n.CAR,
-            tier: Me.f.GOLD_MINING_DRILL
+            type: rk.p.CAR,
+            tier: rk.f.GOLD_MINING_DRILL
           }
         },
         "Iron Mining Drill": {
-          ...pe,
+          ...tk,
           meshItemName: "INTERNAL_MESH_Iron Mining Drill",
           physicsState: {
-            type: Me.n.CAR,
-            tier: Me.f.IRON_MINING_DRILL
+            type: rk.p.CAR,
+            tier: rk.f.IRON_MINING_DRILL
           }
         },
         "Diamond Mining Drill": {
-          ...pe,
+          ...tk,
           meshItemName: "INTERNAL_MESH_Diamond Mining Drill",
           physicsState: {
-            type: Me.n.CAR,
-            tier: Me.f.DIAMOND_MINING_DRILL
+            type: rk.p.CAR,
+            tier: rk.f.DIAMOND_MINING_DRILL
           }
         },
         "Moonstone Mining Drill": {
-          ...pe,
+          ...tk,
           meshItemName: "INTERNAL_MESH_Moonstone Mining Drill",
           physicsState: {
-            type: Me.n.CAR,
-            tier: Me.f.MOONSTONE_MINING_DRILL
+            type: rk.p.CAR,
+            tier: rk.f.MOONSTONE_MINING_DRILL
           }
         },
         "Armored Car": {
           meshItemName: "INTERNAL_MESH_Armored Car",
           physicsState: {
-            type: Me.n.CAR,
-            tier: Me.f.ARMORED_CAR
+            type: rk.p.CAR,
+            tier: rk.f.ARMORED_CAR
           },
           validBlockIds: "solidBlocks",
           meshSize: 4,
@@ -4765,28 +4765,28 @@ export const modules = {
         "Light Blue Car": {
           meshItemName: "INTERNAL_MESH_Car",
           physicsState: {
-            type: Me.n.CAR,
-            tier: Me.f.CAR
+            type: rk.p.CAR,
+            tier: rk.f.CAR
           },
           validBlockIds: "solidBlocks",
           meshSize: 4,
           placeSound: null
         },
-        "City Mini": Ae("City Mini", Me.f.CAR),
-        "Muscle Car": Ae("Muscle Car", Me.f.CAR),
-        "Police Car": Ae("Police Car", Me.f.CAR),
-        "F1 Racer": Ae("F1 Racer", Me.f.KART),
-        Truck: Ae("Truck", Me.f.ARMORED_CAR),
-        "Monster Truck": Ae("Monster Truck", Me.f.OFF_ROADER),
+        "City Mini": Xk("City Mini", rk.f.CAR),
+        "Muscle Car": Xk("Muscle Car", rk.f.CAR),
+        "Police Car": Xk("Police Car", rk.f.CAR),
+        "F1 Racer": Xk("F1 Racer", rk.f.KART),
+        Truck: Xk("Truck", rk.f.ARMORED_CAR),
+        "Monster Truck": Xk("Monster Truck", rk.f.OFF_ROADER),
         "Amphibious Buggy": {
-          ...Ae("Amphibious Buggy", Me.f.OFF_ROADER, {
-            Nx: .5,
-            jumpMultiplier: .5 * ne.jumpMultiplier / ne.Nx,
+          ...Xk("Amphibious Buggy", rk.f.OFF_ROADER, {
+            sU: .5,
+            jumpMultiplier: .5 * xk.jumpMultiplier / xk.sU,
             fluidDragVertical: 2,
             fluidDragHorizontal: .5,
             fluidSpeedMultiplier: .6,
             steering: {
-              ...ne.steering,
+              ...xk.steering,
               gripInFluid: !0
             }
           }),
@@ -4796,217 +4796,217 @@ export const modules = {
             height: 1.2
           }
         },
-        Motorcycle: Ae("Motorcycle", Me.f.KART)
+        Motorcycle: Xk("Motorcycle", rk.f.KART)
       },
-      Te = Object.values(Ee).map((ee => ee.meshItemName));
+      fk = Object.values(vk).map((kk => kk.meshItemName));
 
-    function oe(ee, Pe) {
-      const Ne = ee.validBlockIds;
-      if (Array.isArray(Ne)) return Ne.includes(Pe) || Pe === Je && Ne.includes(We);
-      if (Pe === De) return !1;
-      if ("solidBlocks" === Ne) return !0 !== qe.e[Pe].dR;
-      if ("solidBlocksOrFluid" === Ne) return !0;
-      throw new Error(`Unsupported validBlockIds for ${Pe}: ${JSON.stringify(Ne)}`)
+    function ik(kk, Rk) {
+      const jk = kk.validBlockIds;
+      if (Array.isArray(jk)) return jk.includes(Rk) || Rk === Hk && jk.includes(pk);
+      if (Rk === Fk) return !1;
+      if ("solidBlocks" === jk) return !0 !== Yk.h[Rk].yC;
+      if ("solidBlocksOrFluid" === jk) return !0;
+      throw new Error(`Unsupported validBlockIds for ${Rk}: ${JSON.stringify(jk)}`)
     }
-    const ge = {
+    const Vk = {
         meshAttachment: {
           size: .12,
           offset: [0, 1.8, -.24],
           rotation: [0, 0, 0]
         }
       },
-      Ge = {
+      sk = {
         "Yellow Balloon": {
-          ...ge,
+          ...Vk,
           physicsState: {
-            type: Me.n.BALLOON,
-            tier: Me.c.YELLOW
+            type: rk.p.BALLOON,
+            tier: rk.b.YELLOW
           }
         },
         "White Balloon": {
-          ...ge,
+          ...Vk,
           physicsState: {
-            type: Me.n.BALLOON,
-            tier: Me.c.WHITE
+            type: rk.p.BALLOON,
+            tier: rk.b.WHITE
           }
         },
         "Red Balloon": {
-          ...ge,
+          ...Vk,
           physicsState: {
-            type: Me.n.BALLOON,
-            tier: Me.c.RED
+            type: rk.p.BALLOON,
+            tier: rk.b.RED
           }
         },
         "Purple Balloon": {
-          ...ge,
+          ...Vk,
           physicsState: {
-            type: Me.n.BALLOON,
-            tier: Me.c.PURPLE
+            type: rk.p.BALLOON,
+            tier: rk.b.PURPLE
           }
         },
         "Pink Balloon": {
-          ...ge,
+          ...Vk,
           physicsState: {
-            type: Me.n.BALLOON,
-            tier: Me.c.PINK
+            type: rk.p.BALLOON,
+            tier: rk.b.PINK
           }
         },
         "Orange Balloon": {
-          ...ge,
+          ...Vk,
           physicsState: {
-            type: Me.n.BALLOON,
-            tier: Me.c.ORANGE
+            type: rk.p.BALLOON,
+            tier: rk.b.ORANGE
           }
         },
         "Magenta Balloon": {
-          ...ge,
+          ...Vk,
           physicsState: {
-            type: Me.n.BALLOON,
-            tier: Me.c.MAGENTA
+            type: rk.p.BALLOON,
+            tier: rk.b.MAGENTA
           }
         },
         "Lime Balloon": {
-          ...ge,
+          ...Vk,
           physicsState: {
-            type: Me.n.BALLOON,
-            tier: Me.c.LIME
+            type: rk.p.BALLOON,
+            tier: rk.b.LIME
           }
         },
         "Light Gray Balloon": {
-          ...ge,
+          ...Vk,
           physicsState: {
-            type: Me.n.BALLOON,
-            tier: Me.c.LIGHT_GRAY
+            type: rk.p.BALLOON,
+            tier: rk.b.LIGHT_GRAY
           }
         },
         "Light Blue Balloon": {
-          ...ge,
+          ...Vk,
           physicsState: {
-            type: Me.n.BALLOON,
-            tier: Me.c.LIGHT_BLUE
+            type: rk.p.BALLOON,
+            tier: rk.b.LIGHT_BLUE
           }
         },
         "Green Balloon": {
-          ...ge,
+          ...Vk,
           physicsState: {
-            type: Me.n.BALLOON,
-            tier: Me.c.GREEN
+            type: rk.p.BALLOON,
+            tier: rk.b.GREEN
           }
         },
         "Gray Balloon": {
-          ...ge,
+          ...Vk,
           physicsState: {
-            type: Me.n.BALLOON,
-            tier: Me.c.GRAY
+            type: rk.p.BALLOON,
+            tier: rk.b.GRAY
           }
         },
         "Cyan Balloon": {
-          ...ge,
+          ...Vk,
           physicsState: {
-            type: Me.n.BALLOON,
-            tier: Me.c.CYAN
+            type: rk.p.BALLOON,
+            tier: rk.b.CYAN
           }
         },
         "Brown Balloon": {
-          ...ge,
+          ...Vk,
           physicsState: {
-            type: Me.n.BALLOON,
-            tier: Me.c.BROWN
+            type: rk.p.BALLOON,
+            tier: rk.b.BROWN
           }
         },
         "Blue Balloon": {
-          ...ge,
+          ...Vk,
           physicsState: {
-            type: Me.n.BALLOON,
-            tier: Me.c.BLUE
+            type: rk.p.BALLOON,
+            tier: rk.b.BLUE
           }
         },
         "Black Balloon": {
-          ...ge,
+          ...Vk,
           physicsState: {
-            type: Me.n.BALLOON,
-            tier: Me.c.BLACK
+            type: rk.p.BALLOON,
+            tier: rk.b.BLACK
           }
         }
       };
 
-    function re(ee) {
-      var Pe;
-      return null === ee || void 0 === ee ? null : null !== (Pe = Ge[ee]) && void 0 !== Pe ? Pe : null
+    function uk(kk) {
+      var Rk;
+      return null === kk || void 0 === kk ? null : null !== (Rk = sk[kk]) && void 0 !== Rk ? Rk : null
     }
-    const Be = {
+    const Pk = {
         meshAttachment: {
           size: 3,
           offset: [0, .72, .3],
           rotation: [-Math.PI / 2, Math.PI, Math.PI]
         }
       },
-      Ce = {
+      mk = {
         "Wood Hang Glider": {
-          ...Be,
+          ...Pk,
           physicsState: {
-            type: Me.n.GLIDER,
-            tier: Me.i.WOOD
+            type: rk.p.GLIDER,
+            tier: rk.j.WOOD
           }
         },
         "Iron Hang Glider": {
-          ...Be,
+          ...Pk,
           physicsState: {
-            type: Me.n.GLIDER,
-            tier: Me.i.IRON
+            type: rk.p.GLIDER,
+            tier: rk.j.IRON
           }
         },
         "Gold Hang Glider": {
-          ...Be,
+          ...Pk,
           physicsState: {
-            type: Me.n.GLIDER,
-            tier: Me.i.GOLD
+            type: rk.p.GLIDER,
+            tier: rk.j.GOLD
           }
         },
         "Diamond Hang Glider": {
-          ...Be,
+          ...Pk,
           physicsState: {
-            type: Me.n.GLIDER,
-            tier: Me.i.DIAMOND
+            type: rk.p.GLIDER,
+            tier: rk.j.DIAMOND
           }
         }
       };
-    const fe = new Set(Object.values(Ge).map((ee => ee.physicsState.type))),
-      Ie = new Set(Object.values(Ce).map((ee => ee.physicsState.type)));
+    const hk = new Set(Object.values(sk).map((kk => kk.physicsState.type))),
+      gk = new Set(Object.values(mk).map((kk => kk.physicsState.type)));
 
-    function ie(ee) {
-      return ee === Me.n.DEFAULT || function(ee) {
-        return fe.has(ee) || Ie.has(ee)
-      }(ee)
+    function ek(kk) {
+      return kk === rk.p.DEFAULT || function(kk) {
+        return hk.has(kk) || gk.has(kk)
+      }(kk)
     }
 
-    function Oe(ee) {
-      return !ie(ee) && ee !== Me.n.SLEEPING
+    function Wk(kk) {
+      return !ek(kk) && kk !== rk.p.SLEEPING
     }
   },
-  45251: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => ye,
-      h: () => Ye,
-      k: () => qe,
-      o: () => te
+  45401: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => Qk,
+      c: () => wk,
+      f: () => Yk,
+      h: () => Tk
     });
-    var Me = Ne(465);
-    const qe = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...Ne(749).s.map((ee => `${ee} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...Me.i, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
-      ye = ["Obby RPG"];
+    var rk = jk(477);
+    const Yk = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...jk(774).t.map((kk => `${kk} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...rk.h, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
+      Qk = ["Obby RPG"];
 
-    function Ye(ee) {
-      const Pe = ee.indexOf("|");
-      return -1 === Pe ? {
-        item: ee,
+    function wk(kk) {
+      const Rk = kk.indexOf("|");
+      return -1 === Rk ? {
+        item: kk,
         clientPredictedThrower: null
       } : {
-        item: ee.slice(0, Pe),
-        clientPredictedThrower: ee.slice(Pe + 1)
+        item: kk.slice(0, Rk),
+        clientPredictedThrower: kk.slice(Rk + 1)
       }
     }
-    const te = [...qe, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
+    const Tk = [...Yk, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

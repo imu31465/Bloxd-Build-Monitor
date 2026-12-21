@@ -1,256 +1,256 @@
 export const id = 136;
 export const ids = [134, 136];
 export const modules = {
-  38486: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      countDecodesAs: () => xe,
-      decodedAudio: () => Re
+  38692: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      countDecodesAs: () => Ak,
+      decodedAudio: () => Ck
     });
-    var Me = Ne(6032),
-      qe = Ne(7918);
-    const ye = qe.Howler,
-      Ye = new Map;
-    let te = 0;
-    const le = {
+    var rk = jk(6012),
+      Yk = jk(7872);
+    const Qk = Yk.Howler,
+      wk = new Map;
+    let Tk = 0;
+    const ck = {
         song: 0,
         sound: 0
       },
-      se = new WeakMap,
-      Qe = new WeakSet;
+      yk = new WeakMap,
+      Uk = new WeakSet;
 
-    function xe(ee, Pe) {
-      return se.set(ee, Pe), ee
+    function Ak(kk, Rk) {
+      return yk.set(kk, Rk), kk
     }
 
-    function Re() {
+    function Ck() {
       return {
-        bytes: te,
-        songsDecoded: le.song,
-        soundsDecoded: le.sound
+        bytes: Tk,
+        songsDecoded: ck.song,
+        soundsDecoded: ck.sound
       }
     }
 
-    function Le(ee) {
-      if (Qe.has(ee)) return;
-      Qe.add(ee);
-      const Pe = 1 === ee.decodeAudioData.length,
-        Ne = ee.decodeAudioData.bind(ee);
-      ee.decodeAudioData = (ee, Me, qe) => {
-        const Qe = ee => {
-          const Pe = ye._howls.filter((ee => "loaded" !== ee._state));
+    function Ek(kk) {
+      if (Uk.has(kk)) return;
+      Uk.add(kk);
+      const Rk = 1 === kk.decodeAudioData.length,
+        jk = kk.decodeAudioData.bind(kk);
+      kk.decodeAudioData = (kk, rk, Yk) => {
+        const Uk = kk => {
+          const Rk = Qk._howls.filter((kk => "loaded" !== kk._state));
           try {
-            null === Me || void 0 === Me || Me(ee)
+            null === rk || void 0 === rk || rk(kk)
           } finally {
-            const Ne = Pe.find((ee => "loaded" === ee._state));
-            void 0 !== Ne && "string" === typeof Ne._src && function(ee, Pe, Ne) {
-              var Me;
-              te += Ne - (null !== (Me = Ye.get(Pe)) && void 0 !== Me ? Me : 0), Ye.set(Pe, Ne);
-              const qe = se.get(ee);
-              void 0 !== qe && le[qe]++
-            }(Ne, Ne._src, ee.length * ee.numberOfChannels * Float32Array.BYTES_PER_ELEMENT)
+            const jk = Rk.find((kk => "loaded" === kk._state));
+            void 0 !== jk && "string" === typeof jk._src && function(kk, Rk, jk) {
+              var rk;
+              Tk += jk - (null !== (rk = wk.get(Rk)) && void 0 !== rk ? rk : 0), wk.set(Rk, jk);
+              const Yk = yk.get(kk);
+              void 0 !== Yk && ck[Yk]++
+            }(jk, jk._src, kk.length * kk.numberOfChannels * Float32Array.BYTES_PER_ELEMENT)
           }
-          return ee
+          return kk
         };
-        if (!Pe) return Ne(ee, Qe, qe);
-        const xe = Ne(ee).then(Qe);
-        return xe.catch((ee => {
-          null === qe || void 0 === qe || qe(ee)
-        })), xe
+        if (!Rk) return jk(kk, Uk, Yk);
+        const Ak = jk(kk).then(Uk);
+        return Ak.catch((kk => {
+          null === Yk || void 0 === Yk || Yk(kk)
+        })), Ak
       }
-    }(0, Me.d)(Re);
-    const me = qe.Howl.prototype,
-      he = me.init;
-    me.init = function(ee) {
-      return qe.Howler.volume(), ye.ctx && Le(ye.ctx), he.call(this, ee)
+    }(0, rk.d)(Ck);
+    const Gk = Yk.Howl.prototype,
+      Lk = Gk.init;
+    Gk.init = function(kk) {
+      return Yk.Howler.volume(), Qk.ctx && Ek(Qk.ctx), Lk.call(this, kk)
     };
-    const ue = me.unload;
-    me.unload = function() {
-      const ee = this._src,
-        Pe = ue.call(this);
-      if ("string" !== typeof ee) return Pe;
-      const Ne = Ye.get(ee);
-      return void 0 !== Ne && function(ee) {
-        return !ye._howls.some((Pe => Pe._src === ee || "string" === typeof Pe._src && ee.indexOf(Pe._src) >= 0))
-      }(ee) && (Ye.delete(ee), te -= Ne), Pe
+    const Dk = Gk.unload;
+    Gk.unload = function() {
+      const kk = this._src,
+        Rk = Dk.call(this);
+      if ("string" !== typeof kk) return Rk;
+      const jk = wk.get(kk);
+      return void 0 !== jk && function(kk) {
+        return !Qk._howls.some((Rk => Rk._src === kk || "string" === typeof Rk._src && kk.indexOf(Rk._src) >= 0))
+      }(kk) && (wk.delete(kk), Tk -= jk), Rk
     }
   },
-  7918: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      Howl: () => qe.Howl,
-      Howler: () => qe.Howler,
-      howlerOutput: () => le,
-      howlerResumed: () => Ze,
-      musicOutput: () => Ve,
-      readyAudioContext: () => Ke,
-      resumeHowler: () => Se,
-      whenAudioOutput: () => ue
+  7872: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      Howl: () => Yk.Howl,
+      Howler: () => Yk.Howler,
+      howlerOutput: () => ck,
+      howlerResumed: () => qk,
+      musicOutput: () => dk,
+      readyAudioContext: () => Kk,
+      resumeHowler: () => Sk,
+      whenAudioOutput: () => Dk
     });
-    var Me, qe = Ne(7924),
-      ye = Ne(2187),
-      Ye = Ne(7276);
-    const te = qe.Howler,
-      le = te;
+    var rk, Yk = jk(7877),
+      Qk = jk(2177),
+      wk = jk(7252);
+    const Tk = Yk.Howler,
+      ck = Tk;
 
-    function se() {
-      var ee, Pe;
-      if (te.ctx || !te.usingWebAudio || "undefined" === typeof AudioContext || !(0, Ye.k)()) return;
-      const Ne = navigator.audioSession;
-      let Me;
-      "auto" === (null === Ne || void 0 === Ne ? void 0 : Ne.type) && (Ne.type = "ambient");
+    function yk() {
+      var kk, Rk;
+      if (Tk.ctx || !Tk.usingWebAudio || "undefined" === typeof AudioContext || !(0, wk.m)()) return;
+      const jk = navigator.audioSession;
+      let rk;
+      "auto" === (null === jk || void 0 === jk ? void 0 : jk.type) && (jk.type = "ambient");
       try {
-        Me = new AudioContext({
+        rk = new AudioContext({
           sampleRate: 44100
         })
       } catch {
         return
       }
-      const qe = Me.createGain();
-      qe.gain.setValueAtTime(te._muted ? 0 : null !== (ee = te._volume) && void 0 !== ee ? ee : 1, Me.currentTime), qe.connect(Me.destination), te.ctx = Me, te.masterGain = qe, null === (Pe = te._setup) || void 0 === Pe || Pe.call(te)
+      const Yk = rk.createGain();
+      Yk.gain.setValueAtTime(Tk._muted ? 0 : null !== (kk = Tk._volume) && void 0 !== kk ? kk : 1, rk.currentTime), Yk.connect(rk.destination), Tk.ctx = rk, Tk.masterGain = Yk, null === (Rk = Tk._setup) || void 0 === Rk || Rk.call(Tk)
     }
-    te._mobileUnloaded = !0;
-    const Qe = te.volume.bind(qe.Howler);
-    te.volume = function() {
-      return se(), Qe(...arguments)
+    Tk._mobileUnloaded = !0;
+    const Uk = Tk.volume.bind(Yk.Howler);
+    Tk.volume = function() {
+      return yk(), Uk(...arguments)
     };
-    const xe = te.mute.bind(qe.Howler);
-    te.mute = ee => (se(), xe(ee));
-    const Re = qe.Howl.prototype,
-      Le = Re.init;
-    Re.init = function(ee) {
-      return se(), Le.call(this, ee)
+    const Ak = Tk.mute.bind(Yk.Howler);
+    Tk.mute = kk => (yk(), Ak(kk));
+    const Ck = Yk.Howl.prototype,
+      Ek = Ck.init;
+    Ck.init = function(kk) {
+      return yk(), Ek.call(this, kk)
     };
-    let me = [];
-    const he = te._setup;
+    let Gk = [];
+    const Lk = Tk._setup;
 
-    function ue(ee) {
-      te.ctx && te.masterGain ? ee() : me.push(ee)
+    function Dk(kk) {
+      Tk.ctx && Tk.masterGain ? kk() : Gk.push(kk)
     }
 
-    function He() {
-      for (; te._html5AudioPool.length < te.html5PoolSize;) {
-        const ee = new Audio;
-        ee._unlocked = !0, te._releaseHtml5Audio(ee)
+    function bk() {
+      for (; Tk._html5AudioPool.length < Tk.html5PoolSize;) {
+        const kk = new Audio;
+        kk._unlocked = !0, Tk._releaseHtml5Audio(kk)
       }
-      for (const Pe of te._howls)
-        if (!Pe._webAudio)
-          for (const Ne of Pe._getSoundIds()) {
-            var ee;
-            const Me = null === (ee = Pe._soundById(Ne)) || void 0 === ee ? void 0 : ee._node;
-            Me && !Me._unlocked && (Me._unlocked = !0, Me.load())
+      for (const Rk of Tk._howls)
+        if (!Rk._webAudio)
+          for (const jk of Rk._getSoundIds()) {
+            var kk;
+            const rk = null === (kk = Rk._soundById(jk)) || void 0 === kk ? void 0 : kk._node;
+            rk && !rk._unlocked && (rk._unlocked = !0, rk.load())
           }
     }
-    te._setup = function() {
-      if (null === he || void 0 === he || he.call(this), te.ctx && te.masterGain && me.length > 0) {
-        const Pe = me;
-        me = [];
-        for (const Ne of Pe) try {
-          Ne()
-        } catch (ee) {
-          console.error("Audio output waiter failed", ee)
+    Tk._setup = function() {
+      if (null === Lk || void 0 === Lk || Lk.call(this), Tk.ctx && Tk.masterGain && Gk.length > 0) {
+        const Rk = Gk;
+        Gk = [];
+        for (const jk of Rk) try {
+          jk()
+        } catch (kk) {
+          console.error("Audio output waiter failed", kk)
         }
       }
-    }, (0, Ye.k)() && (te._unlockAudio = () => {
-      const ee = te.ctx;
-      if (te._audioUnlocked || !ee) return;
-      te.autoUnlock = !1;
-      const Pe = ee.createBuffer(1, 1, 22050);
-      te._scratchBuffer = Pe;
-      const Ne = new AbortController;
-      let Me = "afterPaint";
-      const qe = () => {
-          var Me;
-          if (te._audioUnlocked) return;
-          null === (Me = te._autoResume) || void 0 === Me || Me.call(te);
-          const qe = ee.createBufferSource();
-          qe.buffer = Pe, qe.connect(ee.destination), qe.start(0), ee.resume().catch((() => {})), qe.onended = () => {
-            qe.disconnect(0), te._audioUnlocked = !0, Ne.abort();
-            for (const ee of te._howls) ee._emit("unlock")
+    }, (0, wk.m)() && (Tk._unlockAudio = () => {
+      const kk = Tk.ctx;
+      if (Tk._audioUnlocked || !kk) return;
+      Tk.autoUnlock = !1;
+      const Rk = kk.createBuffer(1, 1, 22050);
+      Tk._scratchBuffer = Rk;
+      const jk = new AbortController;
+      let rk = "afterPaint";
+      const Yk = () => {
+          var rk;
+          if (Tk._audioUnlocked) return;
+          null === (rk = Tk._autoResume) || void 0 === rk || rk.call(Tk);
+          const Yk = kk.createBufferSource();
+          Yk.buffer = Rk, Yk.connect(kk.destination), Yk.start(0), kk.resume().catch((() => {})), Yk.onended = () => {
+            Yk.disconnect(0), Tk._audioUnlocked = !0, jk.abort();
+            for (const kk of Tk._howls) kk._emit("unlock")
           }
         },
-        le = () => {
-          He(), qe()
+        ck = () => {
+          bk(), Yk()
         },
-        se = Pe => {
-          if (He(), "inTap" === Me) {
-            if ("running" === ee.state) return;
-            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), qe()
-          } else "afterPaint" === Me && (Me = "queued", (0, ye.d)(Pe.timeStamp, (() => {
-            Me = "inTap", qe()
+        yk = Rk => {
+          if (bk(), "inTap" === rk) {
+            if ("running" === kk.state) return;
+            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), Yk()
+          } else "afterPaint" === rk && (rk = "queued", (0, Qk.e)(Rk.timeStamp, (() => {
+            rk = "inTap", Yk()
           })))
         };
-      for (const ye of ["touchstart", "touchend"]) document.addEventListener(ye, le, {
+      for (const Qk of ["touchstart", "touchend"]) document.addEventListener(Qk, ck, {
         capture: !0,
-        signal: Ne.signal
+        signal: jk.signal
       });
-      for (const ye of Ye.e) document.addEventListener(ye, se, {
+      for (const Qk of wk.c) document.addEventListener(Qk, yk, {
         capture: !0,
-        signal: Ne.signal
+        signal: jk.signal
       })
     });
-    let Xe = 0;
-    const de = null === (Me = te._autoSuspend) || void 0 === Me ? void 0 : Me.bind(qe.Howler);
+    let Bk = 0;
+    const Ik = null === (rk = Tk._autoSuspend) || void 0 === rk ? void 0 : rk.bind(Yk.Howler);
 
-    function Ve() {
-      Ke();
+    function dk() {
+      Kk();
       const {
-        ctx: ee,
-        masterGain: Pe
-      } = te;
-      return ee && Pe ? {
-        ctx: ee,
-        destination: Pe,
-        holdAwake: ee => {
-          var Pe, Ne;
-          (Xe += ee ? 1 : -1, ee) ? null === (Pe = te._autoResume) || void 0 === Pe || Pe.call(te): null === (Ne = te._autoSuspend) || void 0 === Ne || Ne.call(te)
+        ctx: kk,
+        masterGain: Rk
+      } = Tk;
+      return kk && Rk ? {
+        ctx: kk,
+        destination: Rk,
+        holdAwake: kk => {
+          var Rk, jk;
+          (Bk += kk ? 1 : -1, kk) ? null === (Rk = Tk._autoResume) || void 0 === Rk || Rk.call(Tk): null === (jk = Tk._autoSuspend) || void 0 === jk || jk.call(Tk)
         },
         sleep: () => {
-          var Pe;
-          if (Xe > 0 || "suspending" === te.state || "running" !== ee.state) return;
-          Fe(), null === (Pe = te._autoSuspend) || void 0 === Pe || Pe.call(te);
-          const Ne = te._suspendTimer;
-          if (null === Ne || void 0 === Ne) return;
-          clearTimeout(Ne), te._suspendTimer = null, te.state = "suspending";
-          const Me = () => {
-            var ee, Pe;
-            (te.state = "suspended", te._resumeAfterSuspend) && (delete te._resumeAfterSuspend, null === (ee = te._autoResume) || void 0 === ee || ee.call(te), null === (Pe = te._autoSuspend) || void 0 === Pe || Pe.call(te))
+          var Rk;
+          if (Bk > 0 || "suspending" === Tk.state || "running" !== kk.state) return;
+          lk(), null === (Rk = Tk._autoSuspend) || void 0 === Rk || Rk.call(Tk);
+          const jk = Tk._suspendTimer;
+          if (null === jk || void 0 === jk) return;
+          clearTimeout(jk), Tk._suspendTimer = null, Tk.state = "suspending";
+          const rk = () => {
+            var kk, Rk;
+            (Tk.state = "suspended", Tk._resumeAfterSuspend) && (delete Tk._resumeAfterSuspend, null === (kk = Tk._autoResume) || void 0 === kk || kk.call(Tk), null === (Rk = Tk._autoSuspend) || void 0 === Rk || Rk.call(Tk))
           };
-          ee.suspend().then(Me, Me)
+          kk.suspend().then(rk, rk)
         },
-        wake: Se
+        wake: Sk
       } : null
     }
 
-    function Fe() {
-      te._suspendTimer && (clearTimeout(te._suspendTimer), te._suspendTimer = null)
+    function lk() {
+      Tk._suspendTimer && (clearTimeout(Tk._suspendTimer), Tk._suspendTimer = null)
     }
 
-    function Se() {
-      const ee = te.ctx;
-      if (ee && "running" !== ee.state) {
-        if ("suspending" === te.state) return te._resumeAfterSuspend = !0, void ee.resume().catch((() => {}));
-        Fe(), ee.resume().then(je, (() => {}))
+    function Sk() {
+      const kk = Tk.ctx;
+      if (kk && "running" !== kk.state) {
+        if ("suspending" === Tk.state) return Tk._resumeAfterSuspend = !0, void kk.resume().catch((() => {}));
+        lk(), kk.resume().then(nk, (() => {}))
       }
     }
 
-    function Ze() {
-      "suspending" !== te.state ? je() : te._resumeAfterSuspend = !0
+    function qk() {
+      "suspending" !== Tk.state ? nk() : Tk._resumeAfterSuspend = !0
     }
 
-    function je() {
-      var ee;
-      te.state = "running";
-      for (const Pe of te._howls) Pe._emit("resume");
-      null === (ee = te._autoSuspend) || void 0 === ee || ee.call(te)
+    function nk() {
+      var kk;
+      Tk.state = "running";
+      for (const Rk of Tk._howls) Rk._emit("resume");
+      null === (kk = Tk._autoSuspend) || void 0 === kk || kk.call(Tk)
     }
 
-    function Ke() {
-      var ee;
-      (te.volume(), te.ctx && te.autoUnlock) && (null === (ee = te._unlockAudio) || void 0 === ee || ee.call(te))
+    function Kk() {
+      var kk;
+      (Tk.volume(), Tk.ctx && Tk.autoUnlock) && (null === (kk = Tk._unlockAudio) || void 0 === kk || kk.call(Tk))
     }
-    de && (te._autoSuspend = () => Xe > 0 ? qe.Howler : de()), Promise.all([Ne.e(260), Ne.e(259)]).then((() => Ne(13342))).catch((ee => {
-      console.error("Button click sound failed to load", ee)
+    Ik && (Tk._autoSuspend = () => Bk > 0 ? Yk.Howler : Ik()), Promise.all([jk.e(260), jk.e(259)]).then((() => jk(13230))).catch((kk => {
+      console.error("Button click sound failed to load", kk)
     }))
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

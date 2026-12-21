@@ -1,196 +1,196 @@
 export const id = 356;
 export const ids = [356];
 export const modules = {
-  44052: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Re,
-      f: () => le,
-      g: () => Qe
+  44229: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Ck,
+      g: () => ck,
+      i: () => Uk
     });
-    var Me = Ne(2645),
-      qe = Ne(1665),
-      ye = Ne(43694),
-      Ye = Ne(43698),
-      te = Ne(43713);
-    const le = new class {
+    var rk = jk(2613),
+      Yk = jk(1655),
+      Qk = jk(43886),
+      wk = jk(43894),
+      Tk = jk(43912);
+    const ck = new class {
       constructor() {
         this.members = new Map
       }
-      apply(ee) {
-        const Pe = {
+      apply(kk) {
+        const Rk = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const Me of ee.ge) {
-          let ee = this.members.get(Me.Ge);
-          if (ee || (ee = {
+        for (const rk of kk.Jk) {
+          let kk = this.members.get(rk.Nk);
+          if (kk || (kk = {
               name: null,
               settings: {}
-            }, this.members.set(Me.Ge, ee), Pe.added.push(Me.Ge)), null !== Me.Be && (ee.name = Me.Be), null !== Me.Ce || Me.fe.length > 0) {
-            const Ne = null === Me.Ce ? {} : JSON.parse(Me.Ce);
-            Object.assign(ee.settings, Ne);
-            for (const Pe of Me.fe) delete ee.settings[Pe], Ne[Pe] = void 0;
-            Pe.settingChanges.push({
-              playerId: Me.Ge,
-              settings: Ne
+            }, this.members.set(rk.Nk, kk), Rk.added.push(rk.Nk)), null !== rk.vk && (kk.name = rk.vk), null !== rk.fk || rk.ik.length > 0) {
+            const jk = null === rk.fk ? {} : JSON.parse(rk.fk);
+            Object.assign(kk.settings, jk);
+            for (const Rk of rk.ik) delete kk.settings[Rk], jk[Rk] = void 0;
+            Rk.settingChanges.push({
+              playerId: rk.Nk,
+              settings: jk
             })
           }
         }
-        for (const Me of ee.Ie) {
-          const ee = this.members.get(Me);
-          var Ne;
-          if (ee) this.members.delete(Me), Pe.removed.push({
-            playerId: Me,
-            name: null !== (Ne = ee.name) && void 0 !== Ne ? Ne : void 0
+        for (const rk of kk.Vk) {
+          const kk = this.members.get(rk);
+          var jk;
+          if (kk) this.members.delete(rk), Rk.removed.push({
+            playerId: rk,
+            name: null !== (jk = kk.name) && void 0 !== jk ? jk : void 0
           })
         }
-        return Pe
+        return Rk
       }
-      has(ee) {
-        return this.members.has(ee)
+      has(kk) {
+        return this.members.has(kk)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(ee) {
-        var Pe, Ne;
-        return null !== (Pe = null === (Ne = this.members.get(ee)) || void 0 === Ne ? void 0 : Ne.name) && void 0 !== Pe ? Pe : void 0
+      getName(kk) {
+        var Rk, jk;
+        return null !== (Rk = null === (jk = this.members.get(kk)) || void 0 === jk ? void 0 : jk.name) && void 0 !== Rk ? Rk : void 0
       }
-      getSettings(ee) {
-        var Pe;
-        return null === (Pe = this.members.get(ee)) || void 0 === Pe ? void 0 : Pe.settings
+      getSettings(kk) {
+        var Rk;
+        return null === (Rk = this.members.get(kk)) || void 0 === Rk ? void 0 : Rk.settings
       }
-      getSetting(ee, Pe) {
-        var Ne;
-        return null === (Ne = this.members.get(ee)) || void 0 === Ne ? void 0 : Ne.settings[Pe]
+      getSetting(kk, Rk) {
+        var jk;
+        return null === (jk = this.members.get(kk)) || void 0 === jk ? void 0 : jk.settings[Rk]
       }
       clear() {
         this.members.clear()
       }
     };
-    let se = {};
+    let yk = {};
 
-    function Qe(ee) {
-      return se[ee]
+    function Uk(kk) {
+      return yk[kk]
     }
-    const xe = new qe.e;
+    const Ak = new Yk.d;
 
-    function Re(ee) {
-      return xe.add(ee)
+    function Ck(kk) {
+      return Ak.add(kk)
     }
 
-    function Le(ee) {
-      xe.callEach(ee, "a roster listener")
-    }(0, te.o)(ye.bb, (ee => {
-      const Pe = (0, Ye.g)(ye.bb, ee);
-      if (void 0 === Pe) return;
-      const Ne = Pe.ge.some((ee => {
+    function Ek(kk) {
+      Ak.callEach(kk, "a roster listener")
+    }(0, Tk.l)(Qk.U, (kk => {
+      const Rk = (0, wk.e)(Qk.U, kk);
+      if (void 0 === Rk) return;
+      const jk = Rk.Jk.some((kk => {
           let {
-            Ge: Pe,
-            Be: Ne
-          } = ee;
-          return null !== Ne && le.has(Pe) && le.getName(Pe) !== Ne
+            Nk: Rk,
+            vk: jk
+          } = kk;
+          return null !== jk && ck.has(Rk) && ck.getName(Rk) !== jk
         })),
         {
-          added: qe,
-          removed: te,
-          settingChanges: se
-        } = le.apply(Pe),
-        Qe = new Set;
-      for (const Me of se)
-        for (const ee in Me.settings) Qe.add(ee);
-      const xe = Ne || qe.length > 0 || te.length > 0;
-      (xe || Qe.has("hideNameSeed")) && function() {
-        const ee = new Map;
-        for (const Pe of le.ids()) {
-          const Ne = le.getName(Pe),
-            Me = le.getSetting(Pe, "hideNameSeed");
-          void 0 !== Ne && void 0 !== Me && null !== Me && ee.set(Ne, Me)
+          added: Yk,
+          removed: Tk,
+          settingChanges: yk
+        } = ck.apply(Rk),
+        Uk = new Set;
+      for (const rk of yk)
+        for (const kk in rk.settings) Uk.add(kk);
+      const Ak = jk || Yk.length > 0 || Tk.length > 0;
+      (Ak || Uk.has("hideNameSeed")) && function() {
+        const kk = new Map;
+        for (const Rk of ck.ids()) {
+          const jk = ck.getName(Rk),
+            rk = ck.getSetting(Rk, "hideNameSeed");
+          void 0 !== jk && void 0 !== rk && null !== rk && kk.set(jk, rk)
         }
-        Me.d.replaceAll(ee)
-      }(), Le({
+        rk.e.replaceAll(kk)
+      }(), Ek({
         kind: "roster",
-        members: xe,
-        settings: Qe
+        members: Ak,
+        settings: Uk
       })
-    })), (0, te.o)(ye.U, (ee => {
-      const Pe = (0, Ye.g)(ye.U, ee);
-      if (void 0 !== Pe) {
+    })), (0, Tk.l)(Qk.I, (kk => {
+      const Rk = (0, wk.e)(Qk.I, kk);
+      if (void 0 !== Rk) {
         for (const {
-            jN: ee,
-            KN: Ne,
-            zN: Me
+            dj: kk,
+            lj: jk,
+            Sj: rk
           }
-          of Pe) se[ee] = {
-          ...se[ee],
-          [Ne]: Me
+          of Rk) yk[kk] = {
+          ...yk[kk],
+          [jk]: rk
         };
-        Le({
+        Ek({
           kind: "cosmetics",
-          updates: Pe
+          updates: Rk
         })
       }
-    })), (0, te.h)((() => {
-      le.clear(), se = {}, Me.d.clear(), Le({
+    })), (0, Tk.f)((() => {
+      ck.clear(), yk = {}, rk.e.clear(), Ek({
         kind: "reset",
         resume: !1
       })
-    })), (0, te.k)((() => {
-      le.clear(), Le({
+    })), (0, Tk.j)((() => {
+      ck.clear(), Ek({
         kind: "reset",
         resume: !0
       })
     }))
   },
-  56054: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      packetTapSource: () => Re
+  56328: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      packetTapSource: () => Ck
     });
-    var Me = Ne(2676),
-      qe = Ne(43666),
-      ye = Ne(7832),
-      Ye = Ne(44052),
-      te = Ne(41496),
-      le = Ne(23),
-      se = (Ne(1818), Ne(41968), Ne(7847));
+    var rk = jk(2633),
+      Yk = jk(43858),
+      Qk = jk(7786),
+      wk = jk(44229),
+      Tk = jk(41718),
+      ck = jk(21),
+      yk = (jk(1802), jk(42216), jk(7800));
 
-    function Qe(ee) {
-      const Pe = ee.host(),
-        Ne = [],
-        Me = [NaN, NaN, NaN];
-      let ye = Number.MAX_SAFE_INTEGER,
-        Ye = !1;
-      if (null !== Pe && void 0 !== Pe && Pe.isCoreRunning)
-        if (Pe.api.readPosition(Pe.api.localId, Me)) {
-          Ye = Pe.chunks.isLoaded(Me[0], Me[1], Me[2]);
-          const ee = Pe.api.apiView;
-          ye = Math.max(Math.abs(qe.u.localVel(ee, 0, 0)), Math.abs(qe.u.localVel(ee, 0, 1)), Math.abs(qe.u.localVel(ee, 0, 2))), Ye || Ne.push("the player's chunk isn't stored")
-        } else Ne.push("the local player hasn't spawned");
-      else Ne.push("no game session");
-      const te = ee.header();
-      let Qe = !0;
-      if (ee.rendererBound()) {
-        var xe, Re;
-        const ee = null !== (xe = null === te || void 0 === te ? void 0 : te.firstView) && void 0 !== xe ? xe : se._.NotYet,
-          Pe = null !== (Re = null === te || void 0 === te ? void 0 : te.renderPending) && void 0 !== Re ? Re : 0;
-        ee === se._.NotYet && (Qe = !1, Ne.push("the first view hasn't drawn")), 0 !== Pe && (Qe = !1, Ne.push(`${Pe} renderer jobs pending`))
+    function Uk(kk) {
+      const Rk = kk.host(),
+        jk = [],
+        rk = [NaN, NaN, NaN];
+      let Qk = Number.MAX_SAFE_INTEGER,
+        wk = !1;
+      if (null !== Rk && void 0 !== Rk && Rk.isCoreRunning)
+        if (Rk.api.readPosition(Rk.api.localId, rk)) {
+          wk = Rk.chunks.isLoaded(rk[0], rk[1], rk[2]);
+          const kk = Rk.api.apiView;
+          Qk = Math.max(Math.abs(Yk.s.localVel(kk, 0, 0)), Math.abs(Yk.s.localVel(kk, 0, 1)), Math.abs(Yk.s.localVel(kk, 0, 2))), wk || jk.push("the player's chunk isn't stored")
+        } else jk.push("the local player hasn't spawned");
+      else jk.push("no game session");
+      const Tk = kk.header();
+      let Uk = !0;
+      if (kk.rendererBound()) {
+        var Ak, Ck;
+        const kk = null !== (Ak = null === Tk || void 0 === Tk ? void 0 : Tk.firstView) && void 0 !== Ak ? Ak : yk.S.NotYet,
+          Rk = null !== (Ck = null === Tk || void 0 === Tk ? void 0 : Tk.renderPending) && void 0 !== Ck ? Ck : 0;
+        kk === yk.S.NotYet && (Uk = !1, jk.push("the first view hasn't drawn")), 0 !== Rk && (Uk = !1, jk.push(`${Rk} renderer jobs pending`))
       }
-      const Le = Ye ? 0 : 1;
+      const Ek = wk ? 0 : 1;
       return {
-        gameState: le.d.get("gameState"),
-        playerChunkReady: Ye,
-        pendingChunks: Le,
+        gameState: ck.c.get("gameState"),
+        playerChunkReady: wk,
+        pendingChunks: Ek,
         pendingByQueue: {
-          playerChunk: Le
+          playerChunk: Ek
         },
-        sceneReady: Qe,
-        notReady: Ne,
-        playerPosition: Me,
-        playerSpeed: ye
+        sceneReady: Uk,
+        notReady: jk,
+        playerPosition: rk,
+        playerSpeed: Qk
       }
     }
-    const xe = [
+    const Ak = [
       [0, 0, 0],
       [1, 0, 0],
       [-1, 0, 0],
@@ -200,80 +200,80 @@ export const modules = {
       [0, 0, -1]
     ];
 
-    function Re(ee) {
-      const Pe = () => {
-          const ee = (0, te.i)();
-          return null !== ee && void 0 !== ee && ee.isCoreRunning ? ee : null
+    function Ck(kk) {
+      const Rk = () => {
+          const kk = (0, Tk.i)();
+          return null !== kk && void 0 !== kk && kk.isCoreRunning ? kk : null
         },
-        Ne = [0, 0, 0];
+        jk = [0, 0, 0];
       return {
         loadState: () => {
-          const Ne = Qe({
-              host: te.i,
-              ...ee
+          const jk = Uk({
+              host: Tk.i,
+              ...kk
             }),
-            Me = Pe(),
-            [ye, Ye, le] = Ne.playerPosition;
-          let se = 0;
-          if (Me && Number.isFinite(ye) && Number.isFinite(Ye) && Number.isFinite(le))
-            for (const [ee, Pe, te] of xe) Me.chunks.isLoaded(ye + ee * qe.B, Ye + Pe * qe.B, le + te * qe.B) || se++;
-          else se = 1;
+            rk = Rk(),
+            [Qk, wk, ck] = jk.playerPosition;
+          let yk = 0;
+          if (rk && Number.isFinite(Qk) && Number.isFinite(wk) && Number.isFinite(ck))
+            for (const [kk, Rk, Tk] of Ak) rk.chunks.isLoaded(Qk + kk * Yk.C, wk + Rk * Yk.C, ck + Tk * Yk.C) || yk++;
+          else yk = 1;
           return {
-            ...Ne,
-            pendingChunks: se,
+            ...jk,
+            pendingChunks: yk,
             pendingByQueue: {
-              ...Ne.pendingByQueue,
-              toRequest: se,
+              ...jk.pendingByQueue,
+              toRequest: yk,
               pending: 0
             }
           }
         },
         ticksRun: () => {
-          var Pe, Ne;
-          return null !== (Pe = null === (Ne = ee.header()) || void 0 === Ne ? void 0 : Ne.tickIndex) && void 0 !== Pe ? Pe : null
+          var Rk, jk;
+          return null !== (Rk = null === (jk = kk.header()) || void 0 === jk ? void 0 : jk.tickIndex) && void 0 !== Rk ? Rk : null
         },
         pose: () => {
-          const ee = Pe();
-          if (null === ee || void 0 === ee || !ee.api.readPosition(ee.api.localId, Ne)) return null;
-          const Me = ee.api.apiView;
+          const kk = Rk();
+          if (null === kk || void 0 === kk || !kk.api.readPosition(kk.api.localId, jk)) return null;
+          const rk = kk.api.apiView;
           return {
-            p: [Ne[0], Ne[1], Ne[2]],
-            h: qe.u.heading(Me, 0),
-            pi: qe.u.pitch(Me, 0)
+            p: [jk[0], jk[1], jk[2]],
+            h: Yk.s.heading(rk, 0),
+            pi: Yk.s.pitch(rk, 0)
           }
         },
         eye: () => {
-          const ee = Pe();
-          if (!ee) return null;
-          const Ne = ee.api.apiView;
-          return [qe.u.NNe(Ne, 0, 0), qe.u.NNe(Ne, 0, 1), qe.u.NNe(Ne, 0, 2)]
+          const kk = Rk();
+          if (!kk) return null;
+          const jk = kk.api.apiView;
+          return [Yk.s.Djk(jk, 0, 0), Yk.s.Djk(jk, 0, 1), Yk.s.Djk(jk, 0, 2)]
         },
-        look: ee => {
-          const Ne = Pe();
-          return !!Ne && (Ne.clientApi.turnCamera([ee[0], ee[1], ee[2]], 0), !0)
+        look: kk => {
+          const jk = Rk();
+          return !!jk && (jk.clientApi.turnCamera([kk[0], kk[1], kk[2]], 0), !0)
         },
-        move: ee => {
-          var Ne;
-          const Me = Pe();
-          return null !== (Ne = null === Me || void 0 === Me ? void 0 : Me.padMove(ee.x, ee.y, ee.speed, ee.headingOffset, ee.padBits, 0)) && void 0 !== Ne && Ne
+        move: kk => {
+          var jk;
+          const rk = Rk();
+          return null !== (jk = null === rk || void 0 === rk ? void 0 : rk.padMove(kk.x, kk.y, kk.speed, kk.headingOffset, kk.padBits, 0)) && void 0 !== jk && jk
         },
-        blockAt: (ee, Ne, Me) => {
-          const qe = Pe();
-          return qe ? qe.chunks.xt(ee, Ne, Me) : null
+        blockAt: (kk, jk, rk) => {
+          const Yk = Rk();
+          return Yk ? Yk.chunks.wT(kk, jk, rk) : null
         },
-        roomPlayers: () => Ye.f.ids().length,
+        roomPlayers: () => wk.g.ids().length,
         otherPlayerNames: () => {
-          var ee;
-          const Ne = null === (ee = Pe()) || void 0 === ee ? void 0 : ee.api.localId;
-          return Ye.f.ids().filter((ee => +ee !== Ne)).map((ee => Ye.f.getName(ee))).filter((ee => !!ee))
+          var kk;
+          const jk = null === (kk = Rk()) || void 0 === kk ? void 0 : kk.api.localId;
+          return wk.g.ids().filter((kk => +kk !== jk)).map((kk => wk.g.getName(kk))).filter((kk => !!kk))
         },
-        clientOption: ee => Me.b.values[ee],
-        onTicks: ee => (0, ye.x)((Pe => {
-          Pe > 0 && ee()
+        clientOption: kk => rk.c.values[kk],
+        onTicks: kk => (0, Qk.x)((Rk => {
+          Rk > 0 && kk()
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

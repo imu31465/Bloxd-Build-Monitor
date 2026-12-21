@@ -1,96 +1,96 @@
 export const id = 132;
 export const ids = [132, 303, 321];
 export const modules = {
-  41301: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => te,
-      e: () => Ye
+  41544: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Tk,
+      h: () => wk
     });
-    var Me = Ne(6318);
-    let qe = null,
-      ye = null;
+    var rk = jk(6312);
+    let Yk = null,
+      Qk = null;
 
-    function Ye() {
-      return ye ??= Ne.e(316).then((() => Ne(41117))).then((ee => {
+    function wk() {
+      return Qk ??= jk.e(316).then((() => jk(41367))).then((kk => {
         let {
-          ITEM_SPRITES: Pe,
-          ITEM_SPRITES_WITHOUT_FILE: Ne,
-          ITEM_FILES_WITHOUT_SPRITE: ye
-        } = ee;
-        qe = function(ee, Pe, Ne) {
-          const qe = new Set,
-            ye = (0, Me.s)(Pe);
-          let Ye = 0;
-          for (const [Me, te] of ee.entries()) Me === ye[Ye] ? Ye++ : qe.add(te);
-          if ("" !== Ne)
-            for (const te of Ne.split(Me.o)) qe.add(te);
-          return qe
-        }(Pe.split(Me.o), Ne, ye)
-      }), (ee => {
-        throw ye = null, ee
-      })), ye
+          ITEM_SPRITES: Rk,
+          ITEM_SPRITES_WITHOUT_FILE: jk,
+          ITEM_FILES_WITHOUT_SPRITE: Qk
+        } = kk;
+        Yk = function(kk, Rk, jk) {
+          const Yk = new Set,
+            Qk = (0, rk.w)(Rk);
+          let wk = 0;
+          for (const [rk, Tk] of kk.entries()) rk === Qk[wk] ? wk++ : Yk.add(Tk);
+          if ("" !== jk)
+            for (const Tk of jk.split(rk.r)) Yk.add(Tk);
+          return Yk
+        }(Rk.split(rk.r), jk, Qk)
+      }), (kk => {
+        throw Qk = null, kk
+      })), Qk
     }
 
-    function te(ee) {
-      var Pe, Ne;
-      return null !== (Pe = null === (Ne = qe) || void 0 === Ne ? void 0 : Ne.has(ee)) && void 0 !== Pe && Pe
+    function Tk(kk) {
+      var Rk, jk;
+      return null !== (Rk = null === (jk = Yk) || void 0 === jk ? void 0 : jk.has(kk)) && void 0 !== Rk && Rk
     }
   },
-  41220: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Se,
-      h: () => We,
-      k: () => ke,
-      n: () => De
+  41449: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => Sk,
+      d: () => pk,
+      g: () => zk,
+      i: () => Fk
     });
-    var Me = Ne(41225),
-      qe = Ne(10578),
-      ye = Ne(10673),
-      Ye = Ne(41232),
-      te = Ne(41238),
-      le = Ne(41246),
-      se = Ne(11007),
-      Qe = Ne(11142),
-      xe = Ne(41250),
-      Re = Ne(11367),
-      Le = Ne(10440),
-      me = Ne(11607),
-      he = Ne(41256),
-      ue = Ne(41263),
-      He = Ne(11639),
-      Xe = Ne(41265),
-      de = Ne(41273),
-      Ve = Ne(459);
-    const Fe = {
-        redTeam: ye.h,
-        blueTeam: ue.h,
-        greenTeam: de.d,
-        yellowTeam: He.e,
-        cyanTeam: le.f,
-        whiteTeam: Le.faPlus,
-        pinkTeam: Qe.e,
-        grayTeam: xe.e,
-        blackTeam: he.c,
-        orangeTeam: Xe.d,
-        lilacTeam: Ye.e,
-        purpleTeam: Re.f,
-        magentaTeam: te.e,
-        brownTeam: Me.g,
-        limeTeam: qe.faBolt,
-        lightGrayTeam: se.e,
-        lightBlueTeam: me.d
+    var rk = jk(41457),
+      Yk = jk(10500),
+      Qk = jk(10591),
+      wk = jk(41465),
+      Tk = jk(41470),
+      ck = jk(41478),
+      yk = jk(10928),
+      Uk = jk(11073),
+      Ak = jk(41487),
+      Ck = jk(11295),
+      Ek = jk(10343),
+      Gk = jk(11519),
+      Lk = jk(41495),
+      Dk = jk(41504),
+      bk = jk(11543),
+      Bk = jk(41506),
+      Ik = jk(41513),
+      dk = jk(472);
+    const lk = {
+        redTeam: Qk.e,
+        blueTeam: Dk.i,
+        greenTeam: Ik.e,
+        yellowTeam: bk.f,
+        cyanTeam: ck.i,
+        whiteTeam: Ek.faPlus,
+        pinkTeam: Uk.d,
+        grayTeam: Ak.f,
+        blackTeam: Lk.f,
+        orangeTeam: Bk.i,
+        lilacTeam: wk.f,
+        purpleTeam: Ck.f,
+        magentaTeam: Tk.e,
+        brownTeam: rk.f,
+        limeTeam: Yk.faBolt,
+        lightGrayTeam: yk.f,
+        lightBlueTeam: Gk.g
       },
-      Se = Object.fromEntries(Object.values(Fe).map((ee => [Ze(ee), ee])));
+      Sk = Object.fromEntries(Object.values(lk).map((kk => [qk(kk), kk])));
 
-    function Ze(ee) {
-      return `team-${ee.iconName}`
+    function qk(kk) {
+      return `team-${kk.iconName}`
     }
-    const je = new Map;
-    for (const [Je, ve] of Object.entries(Fe)) {
-      const ee = Ze(ve),
-        Pe = Ve.x[Je];
-      Pe && je.set(Pe.toLowerCase(), {
-        icon: ee,
+    const nk = new Map;
+    for (const [Hk, Zk] of Object.entries(lk)) {
+      const kk = qk(Zk),
+        Rk = dk.B[Hk];
+      Rk && nk.set(Rk.toLowerCase(), {
+        icon: kk,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -100,142 +100,142 @@ export const modules = {
         visible: !0
       })
     }
-    let Ke = !1;
-    const ze = new Set;
+    let Kk = !1;
+    const ak = new Set;
 
-    function We(ee) {
-      if (ee !== Ke) {
-        Ke = ee;
-        for (const ee of ze) ee()
+    function pk(kk) {
+      if (kk !== Kk) {
+        Kk = kk;
+        for (const kk of ak) kk()
       }
     }
 
-    function ke(ee) {
-      var Pe;
-      return "string" === typeof ee && Ke && null !== (Pe = je.get(ee.toLowerCase())) && void 0 !== Pe ? Pe : null
+    function zk(kk) {
+      var Rk;
+      return "string" === typeof kk && Kk && null !== (Rk = nk.get(kk.toLowerCase())) && void 0 !== Rk ? Rk : null
     }
 
-    function De(ee) {
-      return ze.add(ee), () => {
-        ze.delete(ee)
+    function Fk(kk) {
+      return ak.add(kk), () => {
+        ak.delete(kk)
       }
     }
   },
-  41195: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => te,
-      i: () => se,
-      j: () => Re,
-      k: () => xe,
-      n: () => Le
+  41432: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => Tk,
+      e: () => yk,
+      g: () => Ck,
+      i: () => Ak,
+      l: () => Ek
     });
-    var Me = Ne(11750),
-      qe = Ne(9714),
-      ye = Ne(41202),
-      Ye = Ne(1886);
+    var rk = jk(11636),
+      Yk = jk(9663),
+      Qk = jk(41436),
+      wk = jk(1884);
 
-    function te(ee) {
-      const [Pe, Ne, , , Me] = ee.icon;
+    function Tk(kk) {
+      const [Rk, jk, , , rk] = kk.icon;
       return {
-        width: Pe,
-        height: Ne,
-        path: "string" === typeof Me ? Me : Me.join(" ")
+        width: Rk,
+        height: jk,
+        path: "string" === typeof rk ? rk : rk.join(" ")
       }
     }
-    const le = new Map([
-      ["trophy", te(Me.c)]
+    const ck = new Map([
+      ["trophy", Tk(rk.h)]
     ]);
 
-    function se(ee) {
-      var Pe;
-      return null !== (Pe = le.get(ee)) && void 0 !== Pe ? Pe : null
+    function yk(kk) {
+      var Rk;
+      return null !== (Rk = ck.get(kk)) && void 0 !== Rk ? Rk : null
     }
-    const Qe = new Set(qe.e.filter((ee => ee !== ye.g)));
+    const Uk = new Set(Yk.e.filter((kk => kk !== Qk.f)));
 
-    function xe(ee, Pe) {
-      return Qe.has(ee) && !Pe(ee)
-    }
-
-    function Re() {
-      return void 0 !== (0, Ye.g)("brands") && void 0 !== (0, Ye.g)("solid")
+    function Ak(kk, Rk) {
+      return Uk.has(kk) && !Rk(kk)
     }
 
-    function Le(ee) {
-      const Pe = (0, Ye.c)(ee, (0, Ye.h)(ee));
-      return Pe ? te(Pe) : null
+    function Ck() {
+      return void 0 !== (0, wk.f)("brands") && void 0 !== (0, wk.f)("solid")
+    }
+
+    function Ek(kk) {
+      const Rk = (0, wk.d)(kk, (0, wk.i)(kk));
+      return Rk ? Tk(Rk) : null
     }
   },
-  41280: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Qe,
-      h: () => le,
-      l: () => te,
-      p: () => se
+  41528: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => Uk,
+      e: () => ck,
+      h: () => Tk,
+      k: () => yk
     });
-    var Me = Ne(2653);
-    let qe = null,
-      ye = 0;
-    const Ye = new Set;
+    var rk = jk(2617);
+    let Yk = null,
+      Qk = 0;
+    const wk = new Set;
 
-    function te() {
-      return qe
+    function Tk() {
+      return Yk
     }
 
-    function le() {
-      return ye
+    function ck() {
+      return Qk
     }
 
-    function se(ee) {
-      qe = ee, ye++, (0, Me.b)();
-      for (const Pe of Ye) Pe()
+    function yk(kk) {
+      Yk = kk, Qk++, (0, rk.d)();
+      for (const Rk of wk) Rk()
     }
 
-    function Qe(ee) {
-      Ye.add(ee)
+    function Uk(kk) {
+      wk.add(kk)
     }
   },
-  41297: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Ye,
-      h: () => te
+  41537: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => wk,
+      g: () => Tk
     });
-    var Me = Ne(41301);
-    let qe = null,
-      ye = null;
+    var rk = jk(41544);
+    let Yk = null,
+      Qk = null;
 
-    function Ye() {
-      return qe ??= Ne.e(89).then((() => Ne(45541))).catch((ee => {
-        throw qe = null, ee
-      })), qe
+    function wk() {
+      return Yk ??= jk.e(89).then((() => jk(45700))).catch((kk => {
+        throw Yk = null, kk
+      })), Yk
     }
 
-    function te() {
-      return ye ??= Promise.all([Ye(), (0, Me.e)()]).then((ee => {
-        let [Pe] = ee;
-        return Pe
-      }), (ee => {
-        throw ye = null, ee
-      })), ye
+    function Tk() {
+      return Qk ??= Promise.all([wk(), (0, rk.h)()]).then((kk => {
+        let [Rk] = kk;
+        return Rk
+      }), (kk => {
+        throw Qk = null, kk
+      })), Qk
     }
   },
-  41211: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Ke
+  41444: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Kk
     });
-    var Me = Ne(7881),
-      qe = Ne(1609),
-      ye = Ne(738),
-      Ye = Ne(2851),
-      te = Ne(2849);
-    const le = "#22283b",
-      se = "#1a1e2d",
-      Qe = 10,
-      xe = 3,
-      Re = 3;
-    var Le = Ne(2714),
-      me = Ne(41220),
-      he = Ne(41192);
-    const ue = [{
+    var rk = jk(7841),
+      Yk = jk(1593),
+      Qk = jk(757),
+      wk = jk(2807),
+      Tk = jk(2798);
+    const ck = "#22283b",
+      yk = "#1a1e2d",
+      Uk = 10,
+      Ak = 3,
+      Ck = 3;
+    var Ek = jk(2672),
+      Gk = jk(41449),
+      Lk = jk(41429);
+    const Dk = [{
         healthFraction: .25,
         colour: "#ff0000"
       }, {
@@ -245,207 +245,207 @@ export const modules = {
         healthFraction: 1,
         colour: "#00ff00"
       }],
-      He = 64,
-      Xe = 69;
+      bk = 64,
+      Bk = 69;
 
-    function de(ee) {
-      return "object" !== typeof ee || null === ee || Array.isArray(ee) ? void 0 : ee
+    function Ik(kk) {
+      return "object" !== typeof kk || null === kk || Array.isArray(kk) ? void 0 : kk
     }
-    const Ve = new Set(Me.b);
+    const dk = new Set(rk.b);
 
-    function Fe(ee, Pe) {
-      return "string" === typeof ee ? (0, he.p)(ee, Pe) : Pe
-    }
-
-    function Se(ee) {
-      return Fe(ee.width, xe)
+    function lk(kk, Rk) {
+      return "string" === typeof kk ? (0, Lk.t)(kk, Rk) : Rk
     }
 
-    function Ze(ee, Pe) {
-      var Ne;
-      const Me = null !== (Ne = ee.applyTo) && void 0 !== Ne ? Ne : "both";
-      return "both" === Me || Me === Pe
+    function Sk(kk) {
+      return lk(kk.width, Ak)
     }
 
-    function je(ee) {
-      const Pe = Se(ee);
-      return "glow" === ee.style ? Pe * Re : Math.ceil(Pe / 2) + 1
+    function qk(kk, Rk) {
+      var jk;
+      const rk = null !== (jk = kk.applyTo) && void 0 !== jk ? jk : "both";
+      return "both" === rk || rk === Rk
     }
 
-    function Ke(ee, Pe, Ne) {
-      var Me, xe;
-      const Ke = null !== (Me = de(ee.info)) && void 0 !== Me ? Me : {},
-        ze = "string" === typeof ee.name ? ee.name : "",
-        We = Ke.subtitle;
-      if (Array.isArray(Ke.content) && 0 === Ke.content.length && !(Array.isArray(We) && We.length > 0)) return null;
-      const ke = "number" === typeof ee.hideNameSeed ? ee.hideNameSeed : null,
-        De = "" === ze || !0 === ee.mesh ? ze : (0, qe.d)(ze, !Ne.canSeeRealPlayerNames, ke);
-      if (!De && !Ke.content) return null;
-      const Je = "string" === typeof ee.colour ? ee.colour : "default",
-        ve = Object.hasOwn(ye.u, Je) ? ye.u[Je] : void 0,
-        pe = Ke.content ? (0, he.h)(Ke.content, he.d.DEFAULT_FONT_SIZE, Ne, ve) : [{
+    function nk(kk) {
+      const Rk = Sk(kk);
+      return "glow" === kk.style ? Rk * Ck : Math.ceil(Rk / 2) + 1
+    }
+
+    function Kk(kk, Rk, jk) {
+      var rk, Ak;
+      const Kk = null !== (rk = Ik(kk.info)) && void 0 !== rk ? rk : {},
+        ak = "string" === typeof kk.name ? kk.name : "",
+        pk = Kk.subtitle;
+      if (Array.isArray(Kk.content) && 0 === Kk.content.length && !(Array.isArray(pk) && pk.length > 0)) return null;
+      const zk = "number" === typeof kk.hideNameSeed ? kk.hideNameSeed : null,
+        Fk = "" === ak || !0 === kk.mesh ? ak : (0, Yk.d)(ak, !jk.canSeeRealPlayerNames, zk);
+      if (!Fk && !Kk.content) return null;
+      const Hk = "string" === typeof kk.colour ? kk.colour : "default",
+        Zk = Object.hasOwn(Qk.t, Hk) ? Qk.t[Hk] : void 0,
+        tk = Kk.content ? (0, Lk.j)(Kk.content, Lk.d.DEFAULT_FONT_SIZE, jk, Zk) : [{
           kind: "text",
-          text: De,
-          size: he.d.DEFAULT_FONT_SIZE,
-          colour: ve
+          text: Fk,
+          size: Lk.d.DEFAULT_FONT_SIZE,
+          colour: Zk
         }],
-        Ae = [],
-        ne = "boolean" === typeof ee.player ? ee.player : Array.isArray(ee.ranks),
-        Ue = ne ? (0, me.k)(Ke.backgroundColor) : null;
-      Ue && Ae.push({
+        Xk = [],
+        xk = "boolean" === typeof kk.player ? kk.player : Array.isArray(kk.ranks),
+        Jk = xk ? (0, Gk.g)(Kk.backgroundColor) : null;
+      Jk && Xk.push({
         kind: "rank",
-        rank: Ue
+        rank: Jk
       });
-      for (const qe of Array.isArray(ee.ranks) ? ee.ranks : []) {
-        const ee = (0, he.t)(qe);
-        null !== ee && void 0 !== ee && ee.nameTag && ee.visible && Ae.push({
+      for (const Yk of Array.isArray(kk.ranks) ? kk.ranks : []) {
+        const kk = (0, Lk.u)(Yk);
+        null !== kk && void 0 !== kk && kk.nameTag && kk.visible && Xk.push({
           kind: "rank",
-          rank: ee
+          rank: kk
         })
       }
-      Ae.push(...pe);
-      const we = ne && "" !== ze ? Ne.socialBadge(ze) : null;
-      null !== we && Ae.push({
+      Xk.push(...tk);
+      const Nk = xk && "" !== ak ? jk.socialBadge(ak) : null;
+      null !== Nk && Xk.push({
         kind: "rank",
-        rank: Le.h[we]
-      }), "number" === typeof ee.sl && Ae.push({
+        rank: Ek.g[Nk]
+      }), "number" === typeof kk.MT && Xk.push({
         kind: "text",
-        text: ` ${ee.sl}m`,
-        size: he.d.DEFAULT_FONT_SIZE,
+        text: ` ${kk.MT}m`,
+        size: Lk.d.DEFAULT_FONT_SIZE,
         colour: "#cef3ff"
       });
-      const Ee = We ? (0, he.h)(We, he.d.DEFAULT_SUBTITLE_FONT_SIZE, Ne) : null,
-        Te = de(Ke.healthbar),
-        oe = de(Ke.border),
-        ge = Array.isArray(ee.effects) ? ee.effects.filter((ee => "string" === typeof ee && Ve.has(ee))) : [],
-        Ge = "number" === typeof ee.health ? Math.max(0, Math.min(1, ee.health)) : null,
-        re = (0, he.f)(Ae, Pe, Ne),
-        Be = (0, he.f)(null !== Ee && void 0 !== Ee ? Ee : [], Pe, Ne),
-        Ce = {
-          width: he.d.EFFECT_ICON_SIZE * ge.length,
-          height: ge.length > 0 ? he.d.EFFECT_ICON_SIZE : 0
+      const vk = pk ? (0, Lk.j)(pk, Lk.d.DEFAULT_SUBTITLE_FONT_SIZE, jk) : null,
+        fk = Ik(Kk.healthbar),
+        ik = Ik(Kk.border),
+        Vk = Array.isArray(kk.effects) ? kk.effects.filter((kk => "string" === typeof kk && dk.has(kk))) : [],
+        sk = "number" === typeof kk.health ? Math.max(0, Math.min(1, kk.health)) : null,
+        uk = (0, Lk.h)(Xk, Rk, jk),
+        Pk = (0, Lk.h)(null !== vk && void 0 !== vk ? vk : [], Rk, jk),
+        mk = {
+          width: Lk.d.EFFECT_ICON_SIZE * Vk.length,
+          height: Vk.length > 0 ? Lk.d.EFFECT_ICON_SIZE : 0
         },
-        fe = oe && Ze(oe, "nametag") ? je(oe) : 0,
-        Ie = Fe(null === Te || void 0 === Te ? void 0 : Te.height, Qe),
-        ie = oe && Ze(oe, "healthbar") ? je(oe) : 0,
-        Oe = "never" === (null !== (xe = null === Te || void 0 === Te ? void 0 : Te.display) && void 0 !== xe ? xe : "onDamage") ? 0 : Ie + ie,
-        ce = Math.max(Ce.height, fe),
-        ae = Math.max(he.d.VERTICAL_PADDING, Oe, fe);
-      let be = Math.max(re.width, Be.width, Ce.width);
-      if (oe) {
-        const ee = je(oe) + he.d.HORIZONTAL_PADDING / 2;
-        be = Math.max(be, Math.max(re.width, Be.width) + he.d.HORIZONTAL_PADDING + 2 * ee)
+        hk = ik && qk(ik, "nametag") ? nk(ik) : 0,
+        gk = lk(null === fk || void 0 === fk ? void 0 : fk.height, Uk),
+        ek = ik && qk(ik, "healthbar") ? nk(ik) : 0,
+        Wk = "never" === (null !== (Ak = null === fk || void 0 === fk ? void 0 : fk.display) && void 0 !== Ak ? Ak : "onDamage") ? 0 : gk + ek,
+        Ok = Math.max(mk.height, hk),
+        Mk = Math.max(Lk.d.VERTICAL_PADDING, Wk, hk);
+      let kR = Math.max(uk.width, Pk.width, mk.width);
+      if (ik) {
+        const kk = nk(ik) + Lk.d.HORIZONTAL_PADDING / 2;
+        kR = Math.max(kR, Math.max(uk.width, Pk.width) + Lk.d.HORIZONTAL_PADDING + 2 * kk)
       }
-      const eP = re.height + Be.height + ce + ae,
-        PP = re.width + he.d.HORIZONTAL_PADDING,
-        NP = Be.width + he.d.HORIZONTAL_PADDING,
-        MP = Math.max(PP, NP),
-        qP = (be - MP) / 2,
-        yP = Math.max(Ce.height, fe);
+      const RR = uk.height + Pk.height + Ok + Mk,
+        jR = uk.width + Lk.d.HORIZONTAL_PADDING,
+        rR = Pk.width + Lk.d.HORIZONTAL_PADDING,
+        YR = Math.max(jR, rR),
+        QR = (kR - YR) / 2,
+        wR = Math.max(mk.height, hk);
       return {
-        width: be,
-        height: eP,
-        draw: ee => {
-          const Pe = [],
-            Me = {
-              x: qP,
-              y: yP,
-              width: MP,
-              height: re.height
+        width: kR,
+        height: RR,
+        draw: kk => {
+          const Rk = [],
+            rk = {
+              x: QR,
+              y: wR,
+              width: YR,
+              height: uk.height
             };
-          if ((0, te.v)(ee, Ke.backgroundColor, Me, le), (0, he.n)(Ae, (be - PP) / 2 + he.d.HORIZONTAL_PADDING / 2, yP, re.height, ee, Ne, Pe), Ee) {
-            const Me = yP + re.height,
-              qe = {
-                x: qP,
-                y: Me,
-                width: MP,
-                height: Be.height
+          if ((0, Tk.p)(kk, Kk.backgroundColor, rk, ck), (0, Lk.r)(Xk, (kR - jR) / 2 + Lk.d.HORIZONTAL_PADDING / 2, wR, uk.height, kk, jk, Rk), vk) {
+            const rk = wR + uk.height,
+              Yk = {
+                x: QR,
+                y: rk,
+                width: YR,
+                height: Pk.height
               };
-            (0, te.v)(ee, Ke.subtitleBackgroundColor, qe, se), (0, he.n)(Ee, (be - NP) / 2 + he.d.HORIZONTAL_PADDING / 2, Me, Be.height, ee, Ne, Pe)
+            (0, Tk.p)(kk, Kk.subtitleBackgroundColor, Yk, yk), (0, Lk.r)(vk, (kR - rR) / 2 + Lk.d.HORIZONTAL_PADDING / 2, rk, Pk.height, kk, jk, Rk)
           }
-          let qe = null;
-          if (null !== Ge) {
-            const Pe = eP - Ie - ie;
-            null !== Te && void 0 !== Te && Te.backgroundColour && (ee.fillStyle = Te.backgroundColour, ee.fillRect(qP, Pe, MP, Ie)), ee.fillStyle = function(ee, Pe) {
-              const Ne = null === ee || void 0 === ee ? void 0 : ee.foregroundColour;
-              if ("string" === typeof Ne) return Ne;
-              const Me = [...Array.isArray(Ne) && Ne.length > 0 ? Ne : ue].sort(((ee, Pe) => ee.healthFraction - Pe.healthFraction)),
-                qe = Me.find((ee => Pe <= ee.healthFraction));
-              return (null !== qe && void 0 !== qe ? qe : Me[Me.length - 1]).colour
-            }(Te, Ge), ee.fillRect(qP, Pe, Math.round(MP * Ge), Ie), qe = {
-              x: qP,
-              y: Pe,
-              width: MP,
-              height: Ie
+          let Yk = null;
+          if (null !== sk) {
+            const Rk = RR - gk - ek;
+            null !== fk && void 0 !== fk && fk.backgroundColour && (kk.fillStyle = fk.backgroundColour, kk.fillRect(QR, Rk, YR, gk)), kk.fillStyle = function(kk, Rk) {
+              const jk = null === kk || void 0 === kk ? void 0 : kk.foregroundColour;
+              if ("string" === typeof jk) return jk;
+              const rk = [...Array.isArray(jk) && jk.length > 0 ? jk : Dk].sort(((kk, Rk) => kk.healthFraction - Rk.healthFraction)),
+                Yk = rk.find((kk => Rk <= kk.healthFraction));
+              return (null !== Yk && void 0 !== Yk ? Yk : rk[rk.length - 1]).colour
+            }(fk, sk), kk.fillRect(QR, Rk, Math.round(YR * sk), gk), Yk = {
+              x: QR,
+              y: Rk,
+              width: YR,
+              height: gk
             }
           }
-          if (oe) {
-            const Pe = [];
-            Ze(oe, "nametag") && Pe.push({
-              x: qP,
-              y: yP,
-              width: MP,
-              height: re.height + (Ee ? Be.height : 0)
-            }), qe && Ze(oe, "healthbar") && Pe.push(qe), Pe.length > 0 && function(ee, Pe, Ne) {
-              const Me = Se(Pe),
-                qe = Me / 2,
-                ye = ee => ee.width > 0 && ee.height > 0,
-                le = Ne.map((ee => ({
-                  x: ee.x + qe,
-                  y: ee.y + qe,
-                  width: ee.width - Me,
-                  height: ee.height - Me
-                }))).filter(ye);
-              if (0 === le.length) return;
-              const se = Pe => {
-                const Ne = Pe.filter(ye);
-                if (0 !== Ne.length) {
-                  ee.beginPath();
-                  for (const Pe of Ne) ee.rect(Pe.x, Pe.y, Pe.width, Pe.height);
-                  ee.stroke()
+          if (ik) {
+            const Rk = [];
+            qk(ik, "nametag") && Rk.push({
+              x: QR,
+              y: wR,
+              width: YR,
+              height: uk.height + (vk ? Pk.height : 0)
+            }), Yk && qk(ik, "healthbar") && Rk.push(Yk), Rk.length > 0 && function(kk, Rk, jk) {
+              const rk = Sk(Rk),
+                Yk = rk / 2,
+                Qk = kk => kk.width > 0 && kk.height > 0,
+                ck = jk.map((kk => ({
+                  x: kk.x + Yk,
+                  y: kk.y + Yk,
+                  width: kk.width - rk,
+                  height: kk.height - rk
+                }))).filter(Qk);
+              if (0 === ck.length) return;
+              const yk = Rk => {
+                const jk = Rk.filter(Qk);
+                if (0 !== jk.length) {
+                  kk.beginPath();
+                  for (const Rk of jk) kk.rect(Rk.x, Rk.y, Rk.width, Rk.height);
+                  kk.stroke()
                 }
               };
-              if (ee.save(), (0, te.A)(ee, "strokeStyle", (0, te.n)(ee, Pe.colour, (0, te.h)(le), "black"), "black"), ee.lineWidth = Me, ee.lineJoin = "round", "glow" === Pe.style) {
-                var Qe;
-                (0, te.A)(ee, "shadowColor", null !== (Qe = (0, Ye.f)(Pe.colour)) && void 0 !== Qe ? Qe : "black", "black"), ee.shadowBlur = Me * Re, se(le), se(le)
-              } else if ("double" === Pe.style) {
-                se(le);
-                const ee = Me + 2;
-                se(le.map((Pe => ({
-                  x: Pe.x + ee,
-                  y: Pe.y + ee,
-                  width: Pe.width - 2 * ee,
-                  height: Pe.height - 2 * ee
+              if (kk.save(), (0, Tk.u)(kk, "strokeStyle", (0, Tk.k)(kk, Rk.colour, (0, Tk.e)(ck), "black"), "black"), kk.lineWidth = rk, kk.lineJoin = "round", "glow" === Rk.style) {
+                var Uk;
+                (0, Tk.u)(kk, "shadowColor", null !== (Uk = (0, wk.f)(Rk.colour)) && void 0 !== Uk ? Uk : "black", "black"), kk.shadowBlur = rk * Ck, yk(ck), yk(ck)
+              } else if ("double" === Rk.style) {
+                yk(ck);
+                const kk = rk + 2;
+                yk(ck.map((Rk => ({
+                  x: Rk.x + kk,
+                  y: Rk.y + kk,
+                  width: Rk.width - 2 * kk,
+                  height: Rk.height - 2 * kk
                 }))))
-              } else se(le);
-              ee.restore()
-            }(ee, oe, Pe)
-          }(0, he.j)(Pe, ee);
-          for (let ye = 0; ye < ge.length; ye++) {
-            const Pe = Ne.effectImage(ge[ye]);
-            Pe && (ee.imageSmoothingEnabled = !1, ee.drawImage(Pe, 5 + Xe * ye, 5, He, He))
+              } else yk(ck);
+              kk.restore()
+            }(kk, ik, Rk)
+          }(0, Lk.k)(Rk, kk);
+          for (let Qk = 0; Qk < Vk.length; Qk++) {
+            const Rk = jk.effectImage(Vk[Qk]);
+            Rk && (kk.imageSmoothingEnabled = !1, kk.drawImage(Rk, 5 + Bk * Qk, 5, bk, bk))
           }
         }
       }
     }
   },
-  41192: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => le,
-      f: () => Fe,
-      h: () => ue,
-      j: () => je,
-      m: () => Ze,
-      n: () => Se,
-      p: () => Re,
-      t: () => me
+  41429: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => ck,
+      h: () => lk,
+      j: () => Dk,
+      k: () => nk,
+      n: () => qk,
+      r: () => Sk,
+      t: () => Ck,
+      u: () => Gk
     });
-    var Me = Ne(738),
-      qe = Ne(449),
-      ye = Ne(2849),
-      Ye = Ne(2844),
-      te = Ne(41195);
-    const le = {
+    var rk = jk(757),
+      Yk = jk(460),
+      Qk = jk(2798),
+      wk = jk(2790),
+      Tk = jk(41432);
+    const ck = {
         DEFAULT_FONT_SIZE: 47,
         DEFAULT_SUBTITLE_FONT_SIZE: 30,
         HORIZONTAL_PADDING: 30,
@@ -454,581 +454,581 @@ export const modules = {
         LINE_SPACING: 8,
         EFFECT_ICON_SIZE: 70
       },
-      se = 41;
+      yk = 41;
 
-    function Qe(ee) {
-      return (0, ye.q)(ee.size, ee.face)
+    function Uk(kk) {
+      return (0, Qk.m)(kk.size, kk.face)
     }
 
-    function xe(ee) {
-      return "object" === typeof ee && null !== ee
+    function Ak(kk) {
+      return "object" === typeof kk && null !== kk
     }
 
-    function Re(ee, Pe) {
-      const Ne = "number" === typeof ee ? ee : "string" === typeof ee ? Number(ee.replace("px", "")) : NaN;
-      return Number.isFinite(Ne) && Ne > 0 ? Ne : Pe
+    function Ck(kk, Rk) {
+      const jk = "number" === typeof kk ? kk : "string" === typeof kk ? Number(kk.replace("px", "")) : NaN;
+      return Number.isFinite(jk) && jk > 0 ? jk : Rk
     }
 
-    function Le(ee) {
-      return xe(ee) ? ee : void 0
+    function Ek(kk) {
+      return Ak(kk) ? kk : void 0
     }
 
-    function me(ee) {
-      const Pe = "number" === typeof ee ? Me.y[ee] : ee;
-      return "string" === typeof Pe && Object.hasOwn(Me.g, Pe) ? Me.g[Pe] : void 0
+    function Gk(kk) {
+      const Rk = "number" === typeof kk ? rk.u[kk] : kk;
+      return "string" === typeof Rk && Object.hasOwn(rk.l, Rk) ? rk.l[Rk] : void 0
     }
 
-    function he(ee, Pe) {
-      return "string" === typeof ee ? ee : xe(ee) ? "string" === typeof ee.translationKey ? Pe.translate(ee.translationKey, ee.params).map((ee => "string" === typeof ee ? ee : ee.icon)).join("") : "string" === typeof ee.entityName ? Pe.shownPlayerName(ee.entityName) : "" : void 0 === ee || null === ee ? "" : String(ee)
+    function Lk(kk, Rk) {
+      return "string" === typeof kk ? kk : Ak(kk) ? "string" === typeof kk.translationKey ? Rk.translate(kk.translationKey, kk.params).map((kk => "string" === typeof kk ? kk : kk.icon)).join("") : "string" === typeof kk.entityName ? Rk.shownPlayerName(kk.entityName) : "" : void 0 === kk || null === kk ? "" : String(kk)
     }
 
-    function ue(ee, Pe, Ne, Me) {
-      if (!Array.isArray(ee)) return [];
-      const Ye = [];
-      for (const He of ee) {
-        var te, se, Qe, me, ue;
-        if (xe(He) && "chatTag" in He) {
-          Ye.push({
+    function Dk(kk, Rk, jk, rk) {
+      if (!Array.isArray(kk)) return [];
+      const wk = [];
+      for (const bk of kk) {
+        var Tk, yk, Uk, Gk, Dk;
+        if (Ak(bk) && "chatTag" in bk) {
+          wk.push({
             kind: "rank",
-            rank: He
+            rank: bk
           });
           continue
         }
-        if (xe(He) && "icon" in He && !("mainRGB" in He)) {
-          const ee = Le(He.style);
-          Ye.push({
+        if (Ak(bk) && "icon" in bk && !("mainRGB" in bk)) {
+          const kk = Ek(bk.style);
+          wk.push({
             kind: "icon",
-            icon: String(He.icon),
-            size: Re(null === ee || void 0 === ee ? void 0 : ee.fontSize, le.DEFAULT_FONT_SIZE),
-            colour: (0, qe.Yb)(ee),
-            opacity: (0, ye.j)(null === ee || void 0 === ee ? void 0 : ee.opacity)
+            icon: String(bk.icon),
+            size: Ck(null === kk || void 0 === kk ? void 0 : kk.fontSize, ck.DEFAULT_FONT_SIZE),
+            colour: (0, Yk.mc)(kk),
+            opacity: (0, Qk.g)(null === kk || void 0 === kk ? void 0 : kk.opacity)
           });
           continue
         }
-        if (xe(He) && (0, qe.tb)(He)) {
-          const ee = He;
-          Ye.push({
+        if (Ak(bk) && (0, Yk.Ib)(bk)) {
+          const kk = bk;
+          wk.push({
             kind: "bar",
-            bar: ee,
-            ...(0, ye.w)(ee, Pe)
+            bar: kk,
+            ...(0, Qk.q)(kk, Rk)
           });
           continue
         }
-        let ee, Xe;
-        xe(He) && (0, qe.qb)(He) ? (ee = Ne.keyBindingText(String(He.action)), Xe = Le(He.style)) : xe(He) && "str" in He ? (ee = He.str, Xe = Le(He.style)) : (ee = He, Xe = xe(He) && "entityName" in He ? {
-          color: (0, qe.Yb)(Le(He.style))
+        let kk, Bk;
+        Ak(bk) && (0, Yk.Gb)(bk) ? (kk = jk.keyBindingText(String(bk.action)), Bk = Ek(bk.style)) : Ak(bk) && "str" in bk ? (kk = bk.str, Bk = Ek(bk.style)) : (kk = bk, Bk = Ak(bk) && "entityName" in bk ? {
+          color: (0, Yk.mc)(Ek(bk.style))
         } : void 0);
-        const de = Re(null === (te = Xe) || void 0 === te ? void 0 : te.fontSize, Pe),
-          Ve = null !== (se = (0, qe.Yb)(Xe)) && void 0 !== se ? se : Me,
-          Fe = {
-            fontWeight: null === (Qe = Xe) || void 0 === Qe ? void 0 : Qe.fontWeight,
-            fontStyle: null === (me = Xe) || void 0 === me ? void 0 : me.fontStyle
+        const Ik = Ck(null === (Tk = Bk) || void 0 === Tk ? void 0 : Tk.fontSize, Rk),
+          dk = null !== (yk = (0, Yk.mc)(Bk)) && void 0 !== yk ? yk : rk,
+          lk = {
+            fontWeight: null === (Uk = Bk) || void 0 === Uk ? void 0 : Uk.fontWeight,
+            fontStyle: null === (Gk = Bk) || void 0 === Gk ? void 0 : Gk.fontStyle
           },
-          Se = (0, ye.j)(null === (ue = Xe) || void 0 === ue ? void 0 : ue.opacity);
-        if (xe(ee) && "string" === typeof ee.translationKey) {
-          const Pe = Ne.translate(ee.translationKey, ee.params);
-          if (Pe.some((ee => "string" !== typeof ee))) {
-            for (const ee of Pe) Ye.push("string" === typeof ee ? {
+          Sk = (0, Qk.g)(null === (Dk = Bk) || void 0 === Dk ? void 0 : Dk.opacity);
+        if (Ak(kk) && "string" === typeof kk.translationKey) {
+          const Rk = jk.translate(kk.translationKey, kk.params);
+          if (Rk.some((kk => "string" !== typeof kk))) {
+            for (const kk of Rk) wk.push("string" === typeof kk ? {
               kind: "text",
-              text: ee,
-              size: de,
-              colour: Ve,
-              face: Fe,
-              opacity: Se
+              text: kk,
+              size: Ik,
+              colour: dk,
+              face: lk,
+              opacity: Sk
             } : {
               kind: "icon",
-              icon: ee.icon,
-              size: de,
-              opacity: Se
+              icon: kk.icon,
+              size: Ik,
+              opacity: Sk
             });
             continue
           }
         }
-        Ye.push({
+        wk.push({
           kind: "text",
-          text: he(ee, Ne),
-          size: de,
-          colour: Ve,
-          face: Fe,
-          opacity: Se
+          text: Lk(kk, jk),
+          size: Ik,
+          colour: dk,
+          face: lk,
+          opacity: Sk
         })
       }
-      return Ye
+      return wk
     }
 
-    function He(ee) {
-      return void 0 !== ee && "rank" !== ee.kind
+    function bk(kk) {
+      return void 0 !== kk && "rank" !== kk.kind
     }
 
-    function Xe(ee, Pe) {
-      const Ne = He(ee),
-        Me = He(Pe);
-      return void 0 === ee && !Me || !Ne && void 0 === Pe ? 0 : Ne !== Me ? .5 * le.HORIZONTAL_PADDING : 0
+    function Bk(kk, Rk) {
+      const jk = bk(kk),
+        rk = bk(Rk);
+      return void 0 === kk && !rk || !jk && void 0 === Rk ? 0 : jk !== rk ? .5 * ck.HORIZONTAL_PADDING : 0
     }
 
-    function de(ee) {
-      return "bar" === ee.kind ? ee.height : "rank" === ee.kind ? le.DEFAULT_FONT_SIZE : ee.size
+    function Ik(kk) {
+      return "bar" === kk.kind ? kk.height : "rank" === kk.kind ? ck.DEFAULT_FONT_SIZE : kk.size
     }
 
-    function Ve(ee, Pe, Ne) {
-      return "icon" === ee.kind ? ee.size : "bar" === ee.kind ? ee.width : "rank" === ee.kind ? ee.rank.icon === Me.k ? Ye.e + le.HORIZONTAL_PADDING : function(ee, Pe) {
-        const Ne = Pe.rankIcon(ee.rank.icon);
-        return Ne ? se * (Ne.width / Ne.height) : se
-      }(ee, Ne) + le.HORIZONTAL_PADDING : (Ne.glyphsShown(ee.text), Pe.font = Qe(ee), Pe.measureText(ee.text).width)
+    function dk(kk, Rk, jk) {
+      return "icon" === kk.kind ? kk.size : "bar" === kk.kind ? kk.width : "rank" === kk.kind ? kk.rank.icon === rk.o ? wk.d + ck.HORIZONTAL_PADDING : function(kk, Rk) {
+        const jk = Rk.rankIcon(kk.rank.icon);
+        return jk ? yk * (jk.width / jk.height) : yk
+      }(kk, jk) + ck.HORIZONTAL_PADDING : (jk.glyphsShown(kk.text), Rk.font = Uk(kk), Rk.measureText(kk.text).width)
     }
 
-    function Fe(ee, Pe, Ne) {
-      if (0 === ee.length) return {
+    function lk(kk, Rk, jk) {
+      if (0 === kk.length) return {
         width: 0,
         height: 0,
         sizes: []
       };
-      let Me = 0;
-      for (const Ye of ee) Me = Math.max(Me, de(Ye));
-      const qe = [];
-      let ye = Xe(void 0, ee[0]);
-      for (let Ye = 0; Ye < ee.length; Ye++) {
-        const Me = ye;
-        ye += Ve(ee[Ye], Pe, Ne), ye += Xe(ee[Ye], ee[Ye + 1]), qe.push({
-          x: Me,
-          width: ye - Me
+      let rk = 0;
+      for (const wk of kk) rk = Math.max(rk, Ik(wk));
+      const Yk = [];
+      let Qk = Bk(void 0, kk[0]);
+      for (let wk = 0; wk < kk.length; wk++) {
+        const rk = Qk;
+        Qk += dk(kk[wk], Rk, jk), Qk += Bk(kk[wk], kk[wk + 1]), Yk.push({
+          x: rk,
+          width: Qk - rk
         })
       }
       return {
-        width: ye,
-        height: Me + le.VERTICAL_PADDING,
-        sizes: qe
+        width: Qk,
+        height: rk + ck.VERTICAL_PADDING,
+        sizes: Yk
       }
     }
 
-    function Se(ee, Pe, Ne, Me, qe, ye, Ye) {
-      Pe += Xe(void 0, ee[0]);
-      for (let te = 0; te < ee.length; te++) {
-        const le = Ze(ee[te], Pe, Ne, Me, qe, ye, Ye);
-        Pe += 0 === le ? 0 : le + Xe(ee[te], ee[te + 1])
+    function Sk(kk, Rk, jk, rk, Yk, Qk, wk) {
+      Rk += Bk(void 0, kk[0]);
+      for (let Tk = 0; Tk < kk.length; Tk++) {
+        const ck = qk(kk[Tk], Rk, jk, rk, Yk, Qk, wk);
+        Rk += 0 === ck ? 0 : ck + Bk(kk[Tk], kk[Tk + 1])
       }
     }
 
-    function Ze(ee, Pe, Ne, qe, xe, Re, Le, me) {
-      var he;
-      if ("icon" === ee.kind) {
-        var ue;
-        const Me = Ne + le.VERTICAL_PADDING / 2,
-          qe = null !== (ue = ee.opacity) && void 0 !== ue ? ue : 1,
-          ye = (0, te.i)(ee.icon);
-        var He;
-        if (ye) return Ke(ye, Pe, Me, ee.size, null !== (He = ee.colour) && void 0 !== He ? He : "white", qe, xe), ee.size;
-        if ((0, te.k)(ee.icon, Re.isItemName)) {
-          const Ne = Re.rankIcon(ee.icon);
-          var Xe;
-          if (Ne) Ke(Ne, Pe, Me, ee.size, null !== (Xe = ee.colour) && void 0 !== Xe ? Xe : "white", qe, xe);
-          return ee.size
+    function qk(kk, Rk, jk, Yk, Ak, Ck, Ek, Gk) {
+      var Lk;
+      if ("icon" === kk.kind) {
+        var Dk;
+        const rk = jk + ck.VERTICAL_PADDING / 2,
+          Yk = null !== (Dk = kk.opacity) && void 0 !== Dk ? Dk : 1,
+          Qk = (0, Tk.e)(kk.icon);
+        var bk;
+        if (Qk) return Kk(Qk, Rk, rk, kk.size, null !== (bk = kk.colour) && void 0 !== bk ? bk : "white", Yk, Ak), kk.size;
+        if ((0, Tk.i)(kk.icon, Ck.isItemName)) {
+          const jk = Ck.rankIcon(kk.icon);
+          var Bk;
+          if (jk) Kk(jk, Rk, rk, kk.size, null !== (Bk = kk.colour) && void 0 !== Bk ? Bk : "white", Yk, Ak);
+          return kk.size
         }
-        const Ye = Re.iconImage(ee.icon);
-        return Ye && Le.push({
-          image: Ye,
-          x: Pe,
-          y: Me,
-          size: ee.size,
-          opacity: qe
-        }), ee.size
+        const wk = Ck.iconImage(kk.icon);
+        return wk && Ek.push({
+          image: wk,
+          x: Rk,
+          y: rk,
+          size: kk.size,
+          opacity: Yk
+        }), kk.size
       }
-      if ("bar" === ee.kind) return (0, ye.u)(xe, ee.bar, {
-        x: Pe,
-        y: Ne + (qe - ee.height) / 2,
-        width: ee.width,
-        height: ee.height
-      }), ee.width;
-      if ("rank" === ee.kind) {
-        const ye = null !== me && void 0 !== me ? me : Ve(ee, xe, Re);
-        return function(ee, Pe, Ne, qe, ye, te, le) {
-          var Qe, xe;
+      if ("bar" === kk.kind) return (0, Qk.n)(Ak, kk.bar, {
+        x: Rk,
+        y: jk + (Yk - kk.height) / 2,
+        width: kk.width,
+        height: kk.height
+      }), kk.width;
+      if ("rank" === kk.kind) {
+        const Qk = null !== Gk && void 0 !== Gk ? Gk : dk(kk, Ak, Ck);
+        return function(kk, Rk, jk, Yk, Qk, Tk, ck) {
+          var Uk, Ak;
           const {
-            rank: Re
-          } = ee;
-          if (Re.icon === Me.k) return void(0, Ye.i)(te, Pe, Ne, qe, ye, ((ee, Pe, Ne, Me, qe, ye) => {
-            ze(te, ee, Pe, Ne, Me, qe, ye)
+            rank: Ck
+          } = kk;
+          if (Ck.icon === rk.o) return void(0, wk.h)(Tk, Rk, jk, Yk, Qk, ((kk, Rk, jk, rk, Yk, Qk) => {
+            ak(Tk, kk, Rk, jk, rk, Yk, Qk)
           }));
-          te.fillStyle = Re.mainRGB, te.fillRect(Pe, Ne, qe, ye);
-          const Le = le.rankIcon(Re.icon);
-          if (!Le) return;
-          const me = se / Le.height,
-            he = Pe + (qe - Le.width * me) / 2,
-            ue = Ne + (ye - se) / 2;
-          ze(te, new Path2D(Le.path), he, ue, me, (null === (Qe = Re.nameTag) || void 0 === Qe ? void 0 : Qe.iconRGB) || "white", (null === (xe = Re.nameTag) || void 0 === xe ? void 0 : xe.iconShadowRGB) || "black")
-        }(ee, Pe, Ne, ye, qe, xe, Re), ye
+          Tk.fillStyle = Ck.mainRGB, Tk.fillRect(Rk, jk, Yk, Qk);
+          const Ek = ck.rankIcon(Ck.icon);
+          if (!Ek) return;
+          const Gk = yk / Ek.height,
+            Lk = Rk + (Yk - Ek.width * Gk) / 2,
+            Dk = jk + (Qk - yk) / 2;
+          ak(Tk, new Path2D(Ek.path), Lk, Dk, Gk, (null === (Uk = Ck.nameTag) || void 0 === Uk ? void 0 : Uk.iconRGB) || "white", (null === (Ak = Ck.nameTag) || void 0 === Ak ? void 0 : Ak.iconShadowRGB) || "black")
+        }(kk, Rk, jk, Qk, Yk, Ak, Ck), Qk
       }
-      if (0 === ee.text.length) return 0;
-      const de = Qe(ee);
-      xe.font = de;
-      const Fe = null !== me && void 0 !== me ? me : xe.measureText(ee.text).width;
-      return (0, ye.D)(xe, null !== (he = ee.opacity) && void 0 !== he ? he : 1, (() => {
-        var Me;
-        ! function(ee, Pe, Ne, Me, qe, ye) {
-          const Ye = le.TEXT_SHADOW_WIDTH;
-          ye.font = Me, ye.fillStyle = "black";
-          for (const te of [-1, 1])
-            for (const Me of [-1, 1]) ye.fillText(ee, Pe + Ye * te, Ne + Ye * Me);
-          ye.fillStyle = qe, ye.fillText(ee, Pe, Ne)
-        }(ee.text, Pe, Ne + qe - le.VERTICAL_PADDING + 5, de, null !== (Me = ee.colour) && void 0 !== Me ? Me : "white", xe)
-      })), Fe
+      if (0 === kk.text.length) return 0;
+      const Ik = Uk(kk);
+      Ak.font = Ik;
+      const lk = null !== Gk && void 0 !== Gk ? Gk : Ak.measureText(kk.text).width;
+      return (0, Qk.y)(Ak, null !== (Lk = kk.opacity) && void 0 !== Lk ? Lk : 1, (() => {
+        var rk;
+        ! function(kk, Rk, jk, rk, Yk, Qk) {
+          const wk = ck.TEXT_SHADOW_WIDTH;
+          Qk.font = rk, Qk.fillStyle = "black";
+          for (const Tk of [-1, 1])
+            for (const rk of [-1, 1]) Qk.fillText(kk, Rk + wk * Tk, jk + wk * rk);
+          Qk.fillStyle = Yk, Qk.fillText(kk, Rk, jk)
+        }(kk.text, Rk, jk + Yk - ck.VERTICAL_PADDING + 5, Ik, null !== (rk = kk.colour) && void 0 !== rk ? rk : "white", Ak)
+      })), lk
     }
 
-    function je(ee, Pe) {
+    function nk(kk, Rk) {
       for (const {
-          image: Ne,
-          x: Me,
-          y: qe,
-          size: Ye,
-          opacity: te
+          image: jk,
+          x: rk,
+          y: Yk,
+          size: wk,
+          opacity: Tk
         }
-        of ee) Pe.imageSmoothingEnabled = !1, (0, ye.D)(Pe, te, (() => {
-        Pe.drawImage(Ne, Me, qe, Ye, Ye)
+        of kk) Rk.imageSmoothingEnabled = !1, (0, Qk.y)(Rk, Tk, (() => {
+        Rk.drawImage(jk, rk, Yk, wk, wk)
       }))
     }
 
-    function Ke(ee, Pe, Ne, Me, qe, Ye, te) {
-      const le = Me / Math.max(ee.width, ee.height);
-      (0, ye.D)(te, Ye, (() => {
-        ze(te, new Path2D(ee.path), Pe + (Me - ee.width * le) / 2, Ne + (Me - ee.height * le) / 2, le, qe, "black")
+    function Kk(kk, Rk, jk, rk, Yk, wk, Tk) {
+      const ck = rk / Math.max(kk.width, kk.height);
+      (0, Qk.y)(Tk, wk, (() => {
+        ak(Tk, new Path2D(kk.path), Rk + (rk - kk.width * ck) / 2, jk + (rk - kk.height * ck) / 2, ck, Yk, "black")
       }))
     }
 
-    function ze(ee, Pe, Ne, Me, qe, ye, Ye) {
-      const te = le.TEXT_SHADOW_WIDTH;
-      for (const le of [-1, 1])
-        for (const ye of [-1, 1]) We(ee, Pe, Ne + te * le, Me + te * ye, qe, Ye);
-      We(ee, Pe, Ne, Me, qe, ye)
+    function ak(kk, Rk, jk, rk, Yk, Qk, wk) {
+      const Tk = ck.TEXT_SHADOW_WIDTH;
+      for (const ck of [-1, 1])
+        for (const Qk of [-1, 1]) pk(kk, Rk, jk + Tk * ck, rk + Tk * Qk, Yk, wk);
+      pk(kk, Rk, jk, rk, Yk, Qk)
     }
 
-    function We(ee, Pe, Ne, Me, qe, ye) {
-      ee.save(), ee.translate(Ne, Me), ee.scale(qe, qe), ee.fillStyle = ye, ee.fill(Pe), ee.restore()
+    function pk(kk, Rk, jk, rk, Yk, Qk) {
+      kk.save(), kk.translate(jk, rk), kk.scale(Yk, Yk), kk.fillStyle = Qk, kk.fill(Rk), kk.restore()
     }
   },
-  41278: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => PP,
-      f: () => tP,
-      h: () => Oe,
-      k: () => ae,
-      l: () => be,
-      o: () => eP,
-      p: () => QP,
-      q: () => ce,
-      r: () => Ie
+  41522: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => jR,
+      g: () => cR,
+      j: () => Wk,
+      k: () => Mk,
+      n: () => kR,
+      r: () => RR,
+      t: () => AR,
+      x: () => Ok,
+      z: () => gk
     });
-    var Me = Ne(7881),
-      qe = Ne(9722),
-      ye = Ne(38923),
-      Ye = Ne(6316),
-      te = Ne(6314),
-      le = Ne(1886),
-      se = Ne(41183),
-      Qe = Ne(99),
-      xe = Ne(1600),
-      Re = Ne(41220),
-      Le = Ne(41280),
-      me = Ne(459),
-      he = Ne(41282);
-    const ue = "Jetbrains Mono",
-      He = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
-      Xe = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
+    var rk = jk(7841),
+      Yk = jk(9668),
+      Qk = jk(39112),
+      wk = jk(6308),
+      Tk = jk(6304),
+      ck = jk(1884),
+      yk = jk(41422),
+      Uk = jk(117),
+      Ak = jk(1591),
+      Ck = jk(41449),
+      Ek = jk(41528),
+      Gk = jk(472),
+      Lk = jk(41530);
+    const Dk = "Jetbrains Mono",
+      bk = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
+      Bk = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
 
-    function de(ee) {
-      return ee.split(",").map((ee => {
-        const [Pe, Ne = Pe] = ee.slice(2).split("-");
-        return [parseInt(Pe, 16), parseInt(Ne, 16)]
+    function Ik(kk) {
+      return kk.split(",").map((kk => {
+        const [Rk, jk = Rk] = kk.slice(2).split("-");
+        return [parseInt(Rk, 16), parseInt(jk, 16)]
       }))
     }
-    const Ve = {
-        latin: de(He),
-        rest: de(Xe)
+    const dk = {
+        latin: Ik(bk),
+        rest: Ik(Bk)
       },
-      Fe = new RegExp(`[${Ve.rest.map((ee=>{let[Pe,Ne]=ee;return`\\u{${Pe.toString(16)}}-\\u{${Ne.toString(16)}}`})).join("")}]`, "u");
+      lk = new RegExp(`[${dk.rest.map((kk=>{let[Rk,jk]=kk;return`\\u{${Rk.toString(16)}}-\\u{${jk.toString(16)}}`})).join("")}]`, "u");
 
-    function Se(ee) {
-      return Pe => {
-        console.warn(`[bloxd-wasm-client] the text font's ${ee} file did not load`, Pe)
+    function Sk(kk) {
+      return Rk => {
+        console.warn(`[bloxd-wasm-client] the text font's ${kk} file did not load`, Rk)
       }
     }
-    const Ze = ["latin", "rest"];
-    const je = new Set,
-      Ke = new Set;
-    let ze = !1;
-    var We = Ne(41297),
-      ke = Ne(12094),
-      De = Ne(11457),
-      Je = Ne(11619),
-      ve = Ne(11778),
-      pe = Ne(11915),
-      Ae = Ne(11925),
-      ne = Ne(11947),
-      Ue = Ne(41195);
-    const we = {
-        youtube: ke.g,
-        "person-military-pointing": De.e,
-        sparkle: Je.h,
-        user: ve.e,
-        wifi: pe.faWifi,
-        wrench: Ae.e,
-        zap: ne.g,
-        ...Re.e
+    const qk = ["latin", "rest"];
+    const nk = new Set,
+      Kk = new Set;
+    let ak = !1;
+    var pk = jk(41537),
+      zk = jk(11939),
+      Fk = jk(11371),
+      Hk = jk(11532),
+      Zk = jk(11659),
+      tk = jk(11773),
+      Xk = jk(11786),
+      xk = jk(11803),
+      Jk = jk(41432);
+    const Nk = {
+        youtube: zk.h,
+        "person-military-pointing": Fk.d,
+        sparkle: Hk.c,
+        user: Zk.e,
+        wifi: tk.faWifi,
+        wrench: Xk.g,
+        zap: xk.e,
+        ...Ck.b
       },
-      Ee = new Map(Object.entries(we).map((ee => {
-        let [Pe, Ne] = ee;
-        return [Pe, (0, Ue.e)(Ne)]
+      vk = new Map(Object.entries(Nk).map((kk => {
+        let [Rk, jk] = kk;
+        return [Rk, (0, Jk.b)(jk)]
       })));
-    let Te = !1;
-    const oe = new Set;
-    const ge = 397,
-      Ge = 1,
-      re = {
-        translate: ee => [ee],
-        keyBindingText: ee => ee,
+    let fk = !1;
+    const ik = new Set;
+    const Vk = 397,
+      sk = 1,
+      uk = {
+        translate: kk => [kk],
+        keyBindingText: kk => kk,
         socialBadge: () => null,
         hiddenNames: {},
         loadsFontRest: !1
       };
-    let Be = null,
-      Ce = 0,
-      fe = "none";
+    let Pk = null,
+      mk = 0,
+      hk = "none";
 
-    function Ie() {
-      return Ce
+    function gk() {
+      return mk
     }
-    const ie = new Set;
+    const ek = new Set;
 
-    function Oe(ee) {
-      return ie.add(ee), () => {
-        ie.delete(ee)
+    function Wk(kk) {
+      return ek.add(kk), () => {
+        ek.delete(kk)
       }
     }
 
-    function ce() {
-      Ce++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? (je.clear(), Ke.clear(), ze = !1, fe = "all") : "none" === fe && (fe = "notBoards");
-      for (const ee of ie) ee()
-    }(0, Re.n)((() => {
-      ce(!1)
-    })), (0, le.q)((() => {
+    function Ok() {
+      mk++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? (nk.clear(), Kk.clear(), ak = !1, hk = "all") : "none" === hk && (hk = "notBoards");
+      for (const kk of ek) kk()
+    }(0, Ck.i)((() => {
+      Ok(!1)
+    })), (0, ck.r)((() => {
       (function() {
-        const ee = Te;
-        return Te = !1, ee
-      })() && ce(!1)
+        const kk = fk;
+        return fk = !1, kk
+      })() && Ok(!1)
     }));
-    const ae = new class {
-      constructor(ee) {
-        this.loaded = ee, this.latin = null, this.landed = new Set, this.rest = null, this.restWanted = !1
+    const Mk = new class {
+      constructor(kk) {
+        this.loaded = kk, this.latin = null, this.landed = new Set, this.rest = null, this.restWanted = !1
       }
       load() {
         if (null === this.latin) {
-          this.latin = new FontFace(ue, `url(${(0,he.e)()}) format("woff2")`, {
-            unicodeRange: He
-          }).load().then((ee => {
-            document.fonts.add(ee), this.land("latin")
-          }), Se("Latin"));
-          const ee = new FontFace(ue, `url(${(0,he.f)()}) format("woff2")`, {
-            unicodeRange: Xe,
+          this.latin = new FontFace(Dk, `url(${(0,Lk.d)()}) format("woff2")`, {
+            unicodeRange: bk
+          }).load().then((kk => {
+            document.fonts.add(kk), this.land("latin")
+          }), Sk("Latin"));
+          const kk = new FontFace(Dk, `url(${(0,Lk.h)()}) format("woff2")`, {
+            unicodeRange: Bk,
             display: "swap"
           });
-          document.fonts.add(ee), ee.loaded.then((() => {
+          document.fonts.add(kk), kk.loaded.then((() => {
             this.land("rest")
-          }), Se("rest")), this.rest = ee, this.restWanted && ee.load()
+          }), Sk("rest")), this.rest = kk, this.restWanted && kk.load()
         }
         return this.latin
       }
-      land(ee) {
-        this.landed.add(ee), this.loaded(ee)
+      land(kk) {
+        this.landed.add(kk), this.loaded(kk)
       }
-      drawsWithout(ee, Pe) {
-        return !this.landed.has(ee) && ("latin" === ee || Fe.test(Pe) || Pe.includes("\\u"))
+      drawsWithout(kk, Rk) {
+        return !this.landed.has(kk) && ("latin" === kk || lk.test(Rk) || Rk.includes("\\u"))
       }
       loadRest() {
-        var ee;
-        this.restWanted || (this.restWanted = !0, null === (ee = this.rest) || void 0 === ee || ee.load())
+        var kk;
+        this.restWanted || (this.restWanted = !0, null === (kk = this.rest) || void 0 === kk || kk.load())
       }
-      async untilLoadedFor(ee) {
-        await this.load(), this.loadFor(ee), await document.fonts.load(`16px '${ue}'`, ee).catch((Pe => {
-          console.warn("[bloxd-wasm-client] the text font did not load for", ee, Pe)
+      async untilLoadedFor(kk) {
+        await this.load(), this.loadFor(kk), await document.fonts.load(`16px '${Dk}'`, kk).catch((Rk => {
+          console.warn("[bloxd-wasm-client] the text font did not load for", kk, Rk)
         }))
       }
-      loadFor(ee) {
-        !this.restWanted && Fe.test(ee) && this.loadRest()
+      loadFor(kk) {
+        !this.restWanted && lk.test(kk) && this.loadRest()
       }
-    }((ee => {
-      ce(function(ee) {
-        return je.has(ee)
-      }(ee))
+    }((kk => {
+      Ok(function(kk) {
+        return nk.has(kk)
+      }(kk))
     }));
 
-    function be(ee) {
-      Object.assign(re, ee), re.loadsFontRest && ae.loadRest(), ce(!1)
+    function kR(kk) {
+      Object.assign(uk, kk), uk.loadsFontRest && Mk.loadRest(), Ok(!1)
     }
 
-    function eP(ee) {
-      if (ee === Be) return;
-      const Pe = Be;
-      Be = ee,
-        function(ee) {
-          if (ze) return !0;
-          const Pe = ee.flatMap((ee => null === ee ? [] : [(0, me.gc)(ee)]));
-          for (const Ne of Ke)
-            for (const ee of Pe)
-              if (Ne.includes(ee)) return !0;
+    function RR(kk) {
+      if (kk === Pk) return;
+      const Rk = Pk;
+      Pk = kk,
+        function(kk) {
+          if (ak) return !0;
+          const Rk = kk.flatMap((kk => null === kk ? [] : [(0, Gk.wc)(kk)]));
+          for (const jk of Kk)
+            for (const kk of Rk)
+              if (jk.includes(kk)) return !0;
           return !1
-        }([Pe, ee]) && ce()
+        }([Rk, kk]) && Ok()
     }
 
-    function PP(ee) {
-      if ("none" === fe || null === ee) return;
-      ee(ge, "all" === fe ? 0 : Ge, new Uint8Array(0)) && (fe = "none")
+    function jR(kk) {
+      if ("none" === hk || null === kk) return;
+      kk(Vk, "all" === hk ? 0 : sk, new Uint8Array(0)) && (hk = "none")
     }
-    const NP = new Map,
-      MP = new Map;
+    const rR = new Map,
+      YR = new Map;
 
-    function qP(ee, Pe, Ne) {
-      var Me;
-      const qe = Ne ? `${ee}#${Ne.join(",")}` : ee,
-        ye = NP.get(qe);
-      if (ye) return ye.image;
-      const Ye = {
-        image: null !== (Me = MP.get(qe)) && void 0 !== Me ? Me : null
+    function QR(kk, Rk, jk) {
+      var rk;
+      const Yk = jk ? `${kk}#${jk.join(",")}` : kk,
+        Qk = rR.get(Yk);
+      if (Qk) return Qk.image;
+      const wk = {
+        image: null !== (rk = YR.get(Yk)) && void 0 !== rk ? rk : null
       };
-      return NP.set(qe, Ye), Pe().then((async ee => {
-        if (null === ee) return null;
-        const Pe = new Image;
-        Pe.crossOrigin = "anonymous", Pe.src = ee, await Pe.decode();
-        const Me = await createImageBitmap(Pe);
-        if (!Ne) return Me;
+      return rR.set(Yk, wk), Rk().then((async kk => {
+        if (null === kk) return null;
+        const Rk = new Image;
+        Rk.crossOrigin = "anonymous", Rk.src = kk, await Rk.decode();
+        const rk = await createImageBitmap(Rk);
+        if (!jk) return rk;
         try {
-          return function(ee, Pe) {
-            let [Ne, Me, qe] = Pe;
-            const ye = (0, se.h)(ee.width, ee.height),
+          return function(kk, Rk) {
+            let [jk, rk, Yk] = Rk;
+            const Qk = (0, yk.e)(kk.width, kk.height),
               {
-                canvas: Ye
-              } = ye;
-            return ye.drawImage(ee, 0, 0), ye.globalCompositeOperation = "multiply", ye.fillStyle = `rgb(${Ne}, ${Me}, ${qe})`, ye.fillRect(0, 0, Ye.width, Ye.height), ye.globalCompositeOperation = "destination-in", ye.drawImage(ee, 0, 0), Ye
-          }(Me, Ne)
+                canvas: wk
+              } = Qk;
+            return Qk.drawImage(kk, 0, 0), Qk.globalCompositeOperation = "multiply", Qk.fillStyle = `rgb(${jk}, ${rk}, ${Yk})`, Qk.fillRect(0, 0, wk.width, wk.height), Qk.globalCompositeOperation = "destination-in", Qk.drawImage(kk, 0, 0), wk
+          }(rk, jk)
         } finally {
-          Me.close()
+          rk.close()
         }
-      })).then((ee => {
-        NP.get(qe) === Ye && MP.delete(qe), ee !== Ye.image && (Ye.image = ee, ce(!1))
-      }), (Pe => {
-        console.warn(`[bloxd-wasm-client] text icon ${ee} did not load`, Pe), NP.get(qe) === Ye && (NP.delete(qe), MP.delete(qe), null !== Ye.image && ce(!1))
-      })), Ye.image
-    }(0, Le.e)((() => {
-      MP.clear();
-      for (const [ee, {
-          image: Pe
-        }] of NP) null !== Pe && MP.set(ee, Pe);
-      NP.clear(), ce(!1)
+      })).then((kk => {
+        rR.get(Yk) === wk && YR.delete(Yk), kk !== wk.image && (wk.image = kk, Ok(!1))
+      }), (Rk => {
+        console.warn(`[bloxd-wasm-client] text icon ${kk} did not load`, Rk), rR.get(Yk) === wk && (rR.delete(Yk), YR.delete(Yk), null !== wk.image && Ok(!1))
+      })), wk.image
+    }(0, Ek.b)((() => {
+      YR.clear();
+      for (const [kk, {
+          image: Rk
+        }] of rR) null !== Rk && YR.set(kk, Rk);
+      rR.clear(), Ok(!1)
     }));
-    const yP = new Set(Me.b),
-      YP = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
+    const wR = new Set(rk.b),
+      TR = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
 
-    function tP() {
-      (0, We.h)().catch((() => {}))
+    function cR() {
+      (0, pk.g)().catch((() => {}))
     }
 
-    function lP(ee) {
-      return yP.has(ee) ? qP(`icon:${ee}`, (async () => {
-        var Pe, Ne;
-        return null !== (Pe = null === (Ne = (0, Le.l)()) || void 0 === Ne ? void 0 : Ne.textureUrl(ee)) && void 0 !== Pe ? Pe : (await (0, We.d)()).ingameIconUrl(ee)
+    function yR(kk) {
+      return wR.has(kk) ? QR(`icon:${kk}`, (async () => {
+        var Rk, jk;
+        return null !== (Rk = null === (jk = (0, Ek.h)()) || void 0 === jk ? void 0 : jk.textureUrl(kk)) && void 0 !== Rk ? Rk : (await (0, pk.e)()).ingameIconUrl(kk)
       })) : null
     }
-    let sP = "unasked";
-    const QP = {
+    let UR = "unasked";
+    const AR = {
       get canSeeRealPlayerNames() {
-        return Qe.featureFlags.canSeeRealPlayerNames
+        return Uk.featureFlags.canSeeRealPlayerNames
       },
       get canSeePlayerWrittenText() {
-        return Qe.featureFlags.canSeePlayerWrittenText
+        return Uk.featureFlags.canSeePlayerWrittenText
       },
       get localPlayerDbId() {
-        return Be
+        return Pk
       },
-      shownPlayerName: ee => (0, xe.g)(ee, re.hiddenNames),
-      translate: (ee, Pe) => {
-        const Ne = "object" === typeof Pe && null !== Pe ? Pe : void 0;
-        return re.translate(ee, (0, xe.i)(Ne, re.hiddenNames))
+      shownPlayerName: kk => (0, Ak.e)(kk, uk.hiddenNames),
+      translate: (kk, Rk) => {
+        const jk = "object" === typeof Rk && null !== Rk ? Rk : void 0;
+        return uk.translate(kk, (0, Ak.f)(jk, uk.hiddenNames))
       },
-      keyBindingText: ee => re.keyBindingText(ee),
-      socialBadge: ee => re.socialBadge(ee, re.hiddenNames),
-      iconImage: function(ee) {
-        if (yP.has(ee)) return lP(ee);
-        if ("unasked" === sP && (sP = "loading", (0, te.d)().then((() => {
-            sP = "in", ce(!1)
-          }), (ee => {
-            sP = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", ee)
-          }))), "in" !== sP) return null;
-        const Pe = (0, Ye.c)(ee),
-          Ne = void 0 === Pe ? void 0 : (0, ye.itemTypeNameOf)(Pe);
-        if ("Gun" === Ne) return null;
-        const Me = (0, te.b)(ee),
-          le = void 0 !== Ne && YP.has(Ne);
-        if (le && void 0 === Me) return null;
-        const se = void 0 !== Pe && "GrayscaleArmour" === (0, ye.itemTypeOf)(Pe) || Object.hasOwn(qe.c, ee),
-          Qe = null !== Me && void 0 !== Me ? Me : ee;
-        return qP(le ? `block:${Qe}` : `item:${Qe}`, (async () => {
-          var ee, Pe;
-          const Ne = (0, Le.l)(),
-            Me = await (0, We.h)();
-          return null !== (ee = null !== (Pe = null === Ne || void 0 === Ne ? void 0 : Ne.textureUrl(Qe)) && void 0 !== Pe ? Pe : Me.itemSpriteUrl(Qe)) && void 0 !== ee ? ee : le ? null : Me.notFoundUrl()
-        }), se ? (0, qe.g)(ee) : void 0)
+      keyBindingText: kk => uk.keyBindingText(kk),
+      socialBadge: kk => uk.socialBadge(kk, uk.hiddenNames),
+      iconImage: function(kk) {
+        if (wR.has(kk)) return yR(kk);
+        if ("unasked" === UR && (UR = "loading", (0, Tk.d)().then((() => {
+            UR = "in", Ok(!1)
+          }), (kk => {
+            UR = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", kk)
+          }))), "in" !== UR) return null;
+        const Rk = (0, wk.d)(kk),
+          jk = void 0 === Rk ? void 0 : (0, Qk.itemTypeNameOf)(Rk);
+        if ("Gun" === jk) return null;
+        const rk = (0, Tk.c)(kk),
+          ck = void 0 !== jk && TR.has(jk);
+        if (ck && void 0 === rk) return null;
+        const yk = void 0 !== Rk && "GrayscaleArmour" === (0, Qk.itemTypeOf)(Rk) || Object.hasOwn(Yk.c, kk),
+          Uk = null !== rk && void 0 !== rk ? rk : kk;
+        return QR(ck ? `block:${Uk}` : `item:${Uk}`, (async () => {
+          var kk, Rk;
+          const jk = (0, Ek.h)(),
+            rk = await (0, pk.g)();
+          return null !== (kk = null !== (Rk = null === jk || void 0 === jk ? void 0 : jk.textureUrl(Uk)) && void 0 !== Rk ? Rk : rk.itemSpriteUrl(Uk)) && void 0 !== kk ? kk : ck ? null : rk.notFoundUrl()
+        }), yk ? (0, Yk.f)(kk) : void 0)
       },
-      effectImage: lP,
-      rankIcon: function(ee) {
-        const Pe = Ee.get(ee);
-        if (Pe) return Pe;
-        const Ne = (0, Ue.n)(ee);
-        return Ne ? (Ee.set(ee, Ne), Ne) : ((0, Ue.j)() ? oe.has(ee) || (oe.add(ee), console.warn(`[bloxd-wasm-client] unknown rank icon "${ee}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : Te = !0, null)
+      effectImage: yR,
+      rankIcon: function(kk) {
+        const Rk = vk.get(kk);
+        if (Rk) return Rk;
+        const jk = (0, Jk.l)(kk);
+        return jk ? (vk.set(kk, jk), jk) : ((0, Jk.g)() ? ik.has(kk) || (ik.add(kk), console.warn(`[bloxd-wasm-client] unknown rank icon "${kk}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : fk = !0, null)
       },
-      isItemName: ee => void 0 !== (0, Ye.c)(ee),
-      glyphsShown: ee => {
-        ae.loadFor(ee)
+      isItemName: kk => void 0 !== (0, wk.d)(kk),
+      glyphsShown: kk => {
+        Mk.loadFor(kk)
       },
-      boardDrawn: (ee, Pe) => {
-        ! function(ee, Pe, Ne) {
-          for (const Me of Ze) Ne.drawsWithout(Me, ee) && je.add(Me);
-          !Pe || ze || Ke.has(ee) || (Ke.add(ee), Ke.size > 64 && (Ke.clear(), ze = !0))
-        }(ee, Pe, ae)
+      boardDrawn: (kk, Rk) => {
+        ! function(kk, Rk, jk) {
+          for (const rk of qk) jk.drawsWithout(rk, kk) && nk.add(rk);
+          !Rk || ak || Kk.has(kk) || (Kk.add(kk), Kk.size > 64 && (Kk.clear(), ak = !0))
+        }(kk, Rk, Mk)
       }
     }
   },
-  41282: (ee, Pe, Ne) => {
-    function Me() {
-      return Ne(41290)
+  41530: (kk, Rk, jk) => {
+    function rk() {
+      return jk(41532)
     }
 
-    function qe() {
-      return Ne(41292)
+    function Yk() {
+      return jk(41534)
     }
 
-    function ye(ee) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(ee)
+    function Qk(kk) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(kk)
     }
-    Ne.d(Pe, {
-      b: () => ye,
-      e: () => Me,
-      f: () => qe
+    jk.d(Rk, {
+      b: () => Qk,
+      d: () => rk,
+      h: () => Yk
     })
   },
-  9722: (ee, Pe, Ne) => {
-    function Me(ee) {
-      let Pe = ye[ee];
-      const Ne = ee.split(" ");
-      if (Ne.splice(Ne.length - 2, 2), Ne.length > 0) {
-        const ee = Ne.join(" "),
-          Me = qe[ee];
-        Me && (Pe = Me)
+  9668: (kk, Rk, jk) => {
+    function rk(kk) {
+      let Rk = Qk[kk];
+      const jk = kk.split(" ");
+      if (jk.splice(jk.length - 2, 2), jk.length > 0) {
+        const kk = jk.join(" "),
+          rk = Yk[kk];
+        rk && (Rk = rk)
       }
-      return Pe
+      return Rk
     }
-    Ne.d(Pe, {
-      c: () => ye,
-      g: () => Me
+    jk.d(Rk, {
+      c: () => Qk,
+      f: () => rk
     });
-    const qe = {
+    const Yk = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -1046,7 +1046,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      ye = {
+      Qk = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -1054,46 +1054,46 @@ export const modules = {
         "Wood Gauntlets": [163, 120, 69]
       }
   },
-  41202: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => qe,
-      g: () => he,
-      k: () => me,
-      n: () => xe
+  41436: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Yk,
+      f: () => Lk,
+      j: () => Gk,
+      k: () => Ak
     });
-    var Me = Ne(39051);
-    const qe = !1,
-      ye = 12e3,
-      Ye = 101,
-      te = Me.c,
-      le = (() => {
-        const ee = (ye / 1e3) ** (1 / (Ye - 2)),
-          Pe = 1e3 / te,
-          Ne = [0, 0];
-        for (let Me = 2; Me <= Ye; Me++) Ne.push(Ne[Me - 1] + Math.round(Pe * ee ** (Me - 2)) * te);
-        return Ne
+    var rk = jk(39237);
+    const Yk = !1,
+      Qk = 12e3,
+      wk = 101,
+      Tk = rk.e,
+      ck = (() => {
+        const kk = (Qk / 1e3) ** (1 / (wk - 2)),
+          Rk = 1e3 / Tk,
+          jk = [0, 0];
+        for (let rk = 2; rk <= wk; rk++) jk.push(jk[rk - 1] + Math.round(Rk * kk ** (rk - 2)) * Tk);
+        return jk
       })();
 
-    function se(ee) {
-      return ee < Ye ? le[ee + 1] - le[ee] : ye
+    function yk(kk) {
+      return kk < wk ? ck[kk + 1] - ck[kk] : Qk
     }
 
-    function Qe(ee) {
-      return ee <= Ye ? le[Math.max(ee, 1)] : le[Ye] + (ee - Ye) * ye
+    function Uk(kk) {
+      return kk <= wk ? ck[Math.max(kk, 1)] : ck[wk] + (kk - wk) * Qk
     }
 
-    function xe(ee) {
-      let Pe;
-      if (ee >= le[Ye]) Pe = Ye + Math.floor((ee - le[Ye]) / ye);
+    function Ak(kk) {
+      let Rk;
+      if (kk >= ck[wk]) Rk = wk + Math.floor((kk - ck[wk]) / Qk);
       else
-        for (Pe = 1; le[Pe + 1] <= ee;) Pe++;
+        for (Rk = 1; ck[Rk + 1] <= kk;) Rk++;
       return {
-        level: Pe,
-        xpIntoLevel: ee - Qe(Pe),
-        xpForNextLevel: se(Pe)
+        level: Rk,
+        xpIntoLevel: kk - Uk(Rk),
+        xpForNextLevel: yk(Rk)
       }
     }
-    const Re = [
+    const Ck = [
         ["plain", 1],
         ["bronze", 10],
         ["silver", 20],
@@ -1103,7 +1103,7 @@ export const modules = {
         ["amethyst", 80],
         ["ruby", 100]
       ],
-      Le = {
+      Ek = {
         plain: "#959eab",
         bronze: "#e3965a",
         silver: "#aac6ea",
@@ -1114,43 +1114,43 @@ export const modules = {
         ruby: "#ff6b81"
       };
 
-    function me(ee) {
-      return Le[function(ee) {
-        var Pe;
-        return (null !== (Pe = Re.findLast((Pe => {
-          let [, Ne] = Pe;
-          return ee >= Ne
-        }))) && void 0 !== Pe ? Pe : Re[0])[0]
-      }(ee)]
+    function Gk(kk) {
+      return Ek[function(kk) {
+        var Rk;
+        return (null !== (Rk = Ck.findLast((Rk => {
+          let [, jk] = Rk;
+          return kk >= jk
+        }))) && void 0 !== Rk ? Rk : Ck[0])[0]
+      }(kk)]
     }
-    const he = "trophy"
+    const Lk = "trophy"
   },
-  9714: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Me,
-      h: () => qe
+  9663: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => rk,
+      f: () => Yk
     });
-    const Me = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "minus", "minus-square", "mitten", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
-      qe = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "minus", "mitten", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wifi", "wrench", "x", "xmark"]
+    const rk = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "minus", "minus-square", "mitten", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
+      Yk = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "minus", "mitten", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wifi", "wrench", "x", "xmark"]
   },
-  39051: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => Me
+  39237: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => rk
     });
-    const Me = 10
+    const rk = 10
   },
-  7881: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => Me
+  7841: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => rk
     });
-    const Me = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
+    const rk = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
   },
-  41290: (ee, Pe, Ne) => {
-    ee.exports = Ne.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  41532: (kk, Rk, jk) => {
+    kk.exports = jk.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
   },
-  41292: (ee, Pe, Ne) => {
-    ee.exports = Ne.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
+  41534: (kk, Rk, jk) => {
+    kk.exports = jk.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

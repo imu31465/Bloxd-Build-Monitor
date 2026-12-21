@@ -1,375 +1,375 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var ee = __webpack_require__.u,
-        Pe = __webpack_require__.e,
-        Ne = {},
-        Me = {};
-      __webpack_require__.u = function(Pe) {
-        return ee(Pe) + (Ne.hasOwnProperty(Pe) ? "?" + Ne[Pe] : "")
-      }, __webpack_require__.e = function(qe) {
-        return Pe(qe).catch((function(Pe) {
-          var ye = Me.hasOwnProperty(qe) ? Me[qe] : 4;
-          if (ye < 1) {
-            var Ye = ee(qe);
-            if (Pe.message = "Loading chunk " + qe + " failed after 4 retries.\n(" + Ye + ")", Pe.request = Ye, Ne[qe] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete Me[qe]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === Pe.code) {
-              var te = __webpack_require__.miniCssF(qe);
-              Pe.message = Pe.message.replace("Loading chunk", "Loading CSS chunk").replace(Ye, te), Pe.request = te, "function" === typeof reportError ? reportError(Pe) : console.error(Pe);
-              var le = [];
-              return __webpack_require__.f.j(qe, le), Promise.all(le)
+      var kk = __webpack_require__.u,
+        Rk = __webpack_require__.e,
+        jk = {},
+        rk = {};
+      __webpack_require__.u = function(Rk) {
+        return kk(Rk) + (jk.hasOwnProperty(Rk) ? "?" + jk[Rk] : "")
+      }, __webpack_require__.e = function(Yk) {
+        return Rk(Yk).catch((function(Rk) {
+          var Qk = rk.hasOwnProperty(Yk) ? rk[Yk] : 4;
+          if (Qk < 1) {
+            var wk = kk(Yk);
+            if (Rk.message = "Loading chunk " + Yk + " failed after 4 retries.\n(" + wk + ")", Rk.request = wk, jk[Yk] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete rk[Yk]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === Rk.code) {
+              var Tk = __webpack_require__.miniCssF(Yk);
+              Rk.message = Rk.message.replace("Loading chunk", "Loading CSS chunk").replace(wk, Tk), Rk.request = Tk, "function" === typeof reportError ? reportError(Rk) : console.error(Rk);
+              var ck = [];
+              return __webpack_require__.f.j(Yk, ck), Promise.all(ck)
             }
-            throw Pe
+            throw Rk
           }
-          return new Promise((function(ee) {
-            var Pe = 4 - ye + 1;
+          return new Promise((function(kk) {
+            var Rk = 4 - Qk + 1;
             setTimeout((function() {
-              var Pe = "cache-bust=" + Date.now();
-              Ne[qe] = Pe, Me[qe] = ye - 1, ee(__webpack_require__.e(qe))
-            }), function(ee) {
-              return 500 * Math.pow(2, ee)
-            }(Pe))
+              var Rk = "cache-bust=" + Date.now();
+              jk[Yk] = Rk, rk[Yk] = Qk - 1, kk(__webpack_require__.e(Yk))
+            }), function(kk) {
+              return 500 * Math.pow(2, kk)
+            }(Rk))
           }))
         }))
       }
     }
   })();
 
-  function ee(ee) {
-    return ee instanceof Error ? ee.message : String(ee)
+  function kk(kk) {
+    return kk instanceof Error ? kk.message : String(kk)
   }
-  const Pe = ArrayBuffer,
-    Ne = Uint8Array,
-    Me = Uint16Array,
-    qe = Int16Array,
-    ye = Int32Array,
-    Ye = (ee, Pe, Me) => {
-      if (Ne.prototype.slice) return Ne.prototype.slice.call(ee, Pe, Me);
-      (null == Pe || Pe < 0) && (Pe = 0), (null == Me || Me > ee.length) && (Me = ee.length);
-      const qe = new Ne(Me - Pe);
-      return qe.set(ee.subarray(Pe, Me)), qe
+  const Rk = ArrayBuffer,
+    jk = Uint8Array,
+    rk = Uint16Array,
+    Yk = Int16Array,
+    Qk = Int32Array,
+    wk = (kk, Rk, rk) => {
+      if (jk.prototype.slice) return jk.prototype.slice.call(kk, Rk, rk);
+      (null == Rk || Rk < 0) && (Rk = 0), (null == rk || rk > kk.length) && (rk = kk.length);
+      const Yk = new jk(rk - Rk);
+      return Yk.set(kk.subarray(Rk, rk)), Yk
     },
-    te = (ee, Pe, Me, qe) => {
-      if (Ne.prototype.fill) return Ne.prototype.fill.call(ee, Pe, Me, qe);
-      for ((null == Me || Me < 0) && (Me = 0), (null == qe || qe > ee.length) && (qe = ee.length); Me < qe; ++Me) ee[Me] = Pe;
-      return ee
+    Tk = (kk, Rk, rk, Yk) => {
+      if (jk.prototype.fill) return jk.prototype.fill.call(kk, Rk, rk, Yk);
+      for ((null == rk || rk < 0) && (rk = 0), (null == Yk || Yk > kk.length) && (Yk = kk.length); rk < Yk; ++rk) kk[rk] = Rk;
+      return kk
     },
-    le = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
-    se = (ee, Pe, Ne) => {
-      const Me = new Error(Pe || le[ee]);
-      if (Me.code = ee, Error.captureStackTrace && Error.captureStackTrace(Me, se), !Ne) throw Me;
-      return Me
+    ck = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
+    yk = (kk, Rk, jk) => {
+      const rk = new Error(Rk || ck[kk]);
+      if (rk.code = kk, Error.captureStackTrace && Error.captureStackTrace(rk, yk), !jk) throw rk;
+      return rk
     },
-    Qe = (ee, Pe, Ne) => {
-      let Me = 0,
-        qe = 0;
-      for (; Me < Ne; ++Me) qe |= ee[Pe++] << (Me << 3);
-      return qe
+    Uk = (kk, Rk, jk) => {
+      let rk = 0,
+        Yk = 0;
+      for (; rk < jk; ++rk) Yk |= kk[Rk++] << (rk << 3);
+      return Yk
     },
-    xe = (ee, Pe) => {
-      const Me = ee[0] | ee[1] << 8 | ee[2] << 16;
-      if (3126568 == Me && 253 == ee[3]) {
-        const Me = ee[4],
-          qe = Me >> 5 & 1,
-          Ye = Me >> 2 & 1,
-          te = 3 & Me,
-          le = Me >> 6;
-        8 & Me && se(0);
-        let xe = 6 - qe;
-        const Re = 3 == te ? 4 : te,
-          Le = Qe(ee, xe, Re);
-        xe += Re;
-        const me = le ? 1 << le : qe,
-          he = Qe(ee, xe, me) + (1 == le && 256);
-        let ue = he;
-        if (!qe) {
-          const Pe = 1 << 10 + (ee[5] >> 3);
-          ue = Pe + (Pe >> 3) * (7 & ee[5])
+    Ak = (kk, Rk) => {
+      const rk = kk[0] | kk[1] << 8 | kk[2] << 16;
+      if (3126568 == rk && 253 == kk[3]) {
+        const rk = kk[4],
+          Yk = rk >> 5 & 1,
+          wk = rk >> 2 & 1,
+          Tk = 3 & rk,
+          ck = rk >> 6;
+        8 & rk && yk(0);
+        let Ak = 6 - Yk;
+        const Ck = 3 == Tk ? 4 : Tk,
+          Ek = Uk(kk, Ak, Ck);
+        Ak += Ck;
+        const Gk = ck ? 1 << ck : Yk,
+          Lk = Uk(kk, Ak, Gk) + (1 == ck && 256);
+        let Dk = Lk;
+        if (!Yk) {
+          const Rk = 1 << 10 + (kk[5] >> 3);
+          Dk = Rk + (Rk >> 3) * (7 & kk[5])
         }
-        ue > 2145386496 && se(1);
-        const He = new Ne((1 == Pe ? he || ue : Pe ? 0 : ue) + 12);
-        return He[0] = 1, He[4] = 4, He[8] = 8, {
-          b: xe + me,
+        Dk > 2145386496 && yk(1);
+        const bk = new jk((1 == Rk ? Lk || Dk : Rk ? 0 : Dk) + 12);
+        return bk[0] = 1, bk[4] = 4, bk[8] = 8, {
+          b: Ak + Gk,
           y: 0,
           l: 0,
-          d: Le,
-          w: Pe && 1 != Pe ? Pe : He.subarray(12),
-          e: ue,
-          o: new ye(He.buffer, 0, 3),
-          u: he,
-          c: Ye,
-          m: Math.min(131072, ue)
+          d: Ek,
+          w: Rk && 1 != Rk ? Rk : bk.subarray(12),
+          e: Dk,
+          o: new Qk(bk.buffer, 0, 3),
+          u: Lk,
+          c: wk,
+          m: Math.min(131072, Dk)
         }
       }
-      if (25481893 == (Me >> 4 | ee[3] << 20)) return 8 + (((qe = ee)[Ye = 4] | qe[Ye + 1] << 8 | qe[Ye + 2] << 16 | qe[Ye + 3] << 24) >>> 0);
-      var qe, Ye;
-      se(0)
+      if (25481893 == (rk >> 4 | kk[3] << 20)) return 8 + (((Yk = kk)[wk = 4] | Yk[wk + 1] << 8 | Yk[wk + 2] << 16 | Yk[wk + 3] << 24) >>> 0);
+      var Yk, wk;
+      yk(0)
     },
-    Re = ee => {
-      let Pe = 0;
-      for (; 1 << Pe <= ee; ++Pe);
-      return Pe - 1
+    Ck = kk => {
+      let Rk = 0;
+      for (; 1 << Rk <= kk; ++Rk);
+      return Rk - 1
     },
-    Le = (ee, ye, Ye) => {
-      let te = 4 + (ye << 3);
-      const le = 5 + (15 & ee[ye]);
-      le > Ye && se(3);
-      const Qe = 1 << le;
-      let xe = Qe,
-        Le = -1,
-        me = -1,
-        he = -1,
-        ue = Qe;
-      const He = new Pe(512 + (Qe << 2)),
-        Xe = new qe(He, 0, 256),
-        de = new Me(He, 0, 256),
-        Ve = new Me(He, 512, Qe),
-        Fe = 512 + (Qe << 1),
-        Se = new Ne(He, Fe, Qe),
-        Ze = new Ne(He, Fe + Qe);
-      for (; Le < 255 && xe > 0;) {
-        const Pe = Re(xe + 1),
-          Ne = te >> 3,
-          Me = (1 << Pe + 1) - 1;
-        let qe = (ee[Ne] | ee[Ne + 1] << 8 | ee[Ne + 2] << 16) >> (7 & te) & Me;
-        const ye = (1 << Pe) - 1,
-          Ye = Me - xe - 1,
-          le = qe & ye;
-        if (le < Ye ? (te += Pe, qe = le) : (te += Pe + 1, qe > ye && (qe -= Ye)), Xe[++Le] = --qe, -1 == qe ? (xe += qe, Se[--ue] = Le) : xe -= qe, !qe)
+    Ek = (kk, Qk, wk) => {
+      let Tk = 4 + (Qk << 3);
+      const ck = 5 + (15 & kk[Qk]);
+      ck > wk && yk(3);
+      const Uk = 1 << ck;
+      let Ak = Uk,
+        Ek = -1,
+        Gk = -1,
+        Lk = -1,
+        Dk = Uk;
+      const bk = new Rk(512 + (Uk << 2)),
+        Bk = new Yk(bk, 0, 256),
+        Ik = new rk(bk, 0, 256),
+        dk = new rk(bk, 512, Uk),
+        lk = 512 + (Uk << 1),
+        Sk = new jk(bk, lk, Uk),
+        qk = new jk(bk, lk + Uk);
+      for (; Ek < 255 && Ak > 0;) {
+        const Rk = Ck(Ak + 1),
+          jk = Tk >> 3,
+          rk = (1 << Rk + 1) - 1;
+        let Yk = (kk[jk] | kk[jk + 1] << 8 | kk[jk + 2] << 16) >> (7 & Tk) & rk;
+        const Qk = (1 << Rk) - 1,
+          wk = rk - Ak - 1,
+          ck = Yk & Qk;
+        if (ck < wk ? (Tk += Rk, Yk = ck) : (Tk += Rk + 1, Yk > Qk && (Yk -= wk)), Bk[++Ek] = --Yk, -1 == Yk ? (Ak += Yk, Sk[--Dk] = Ek) : Ak -= Yk, !Yk)
           do {
-            const Pe = te >> 3;
-            me = (ee[Pe] | ee[Pe + 1] << 8) >> (7 & te) & 3, te += 2, Le += me
-          } while (3 == me)
-      }(Le > 255 || xe) && se(0);
-      let je = 0;
-      const Ke = (Qe >> 1) + (Qe >> 3) + 3,
-        ze = Qe - 1;
-      for (let Pe = 0; Pe <= Le; ++Pe) {
-        const ee = Xe[Pe];
-        if (ee < 1) de[Pe] = -ee;
+            const Rk = Tk >> 3;
+            Gk = (kk[Rk] | kk[Rk + 1] << 8) >> (7 & Tk) & 3, Tk += 2, Ek += Gk
+          } while (3 == Gk)
+      }(Ek > 255 || Ak) && yk(0);
+      let nk = 0;
+      const Kk = (Uk >> 1) + (Uk >> 3) + 3,
+        ak = Uk - 1;
+      for (let Rk = 0; Rk <= Ek; ++Rk) {
+        const kk = Bk[Rk];
+        if (kk < 1) Ik[Rk] = -kk;
         else
-          for (he = 0; he < ee; ++he) {
-            Se[je] = Pe;
+          for (Lk = 0; Lk < kk; ++Lk) {
+            Sk[nk] = Rk;
             do {
-              je = je + Ke & ze
-            } while (je >= ue)
+              nk = nk + Kk & ak
+            } while (nk >= Dk)
           }
       }
-      for (je && se(0), he = 0; he < Qe; ++he) {
-        const ee = de[Se[he]]++,
-          Pe = Ze[he] = le - Re(ee);
-        Ve[he] = (ee << Pe) - Qe
+      for (nk && yk(0), Lk = 0; Lk < Uk; ++Lk) {
+        const kk = Ik[Sk[Lk]]++,
+          Rk = qk[Lk] = ck - Ck(kk);
+        dk[Lk] = (kk << Rk) - Uk
       }
-      return [te + 7 >> 3, {
-        b: le,
-        s: Se,
-        n: Ze,
-        t: Ve
+      return [Tk + 7 >> 3, {
+        b: ck,
+        s: Sk,
+        n: qk,
+        t: dk
       }]
     },
-    me = Le(new Ne([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
-    he = Le(new Ne([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
-    ue = Le(new Ne([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
-    He = (ee, Pe) => {
-      const Ne = ee.length,
-        Me = new ye(Ne);
-      for (let qe = 0; qe < Ne; ++qe) Me[qe] = Pe, Pe += 1 << ee[qe];
-      return Me
+    Gk = Ek(new jk([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
+    Lk = Ek(new jk([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
+    Dk = Ek(new jk([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
+    bk = (kk, Rk) => {
+      const jk = kk.length,
+        rk = new Qk(jk);
+      for (let Yk = 0; Yk < jk; ++Yk) rk[Yk] = Rk, Rk += 1 << kk[Yk];
+      return rk
     },
-    Xe = new Ne(new ye([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
-    de = He(Xe, 0),
-    Ve = new Ne(new ye([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
-    Fe = He(Ve, 3),
-    Se = (ee, Pe, Ne) => {
-      const Me = ee.length,
-        qe = Pe.length,
-        ye = ee[Me - 1],
-        Ye = (1 << Ne.b) - 1,
-        te = -Ne.b;
-      ye || se(0);
-      let le = 0,
-        Qe = Ne.b,
-        xe = (Me << 3) - 8 + Re(ye) - Qe,
-        Le = -1;
-      for (; xe > te && Le < qe;) {
-        const Me = xe >> 3;
-        le = (le << Qe | (ee[Me] | ee[Me + 1] << 8 | ee[Me + 2] << 16) >> (7 & xe)) & Ye, Pe[++Le] = Ne.s[le], xe -= Qe = Ne.n[le]
+    Bk = new jk(new Qk([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
+    Ik = bk(Bk, 0),
+    dk = new jk(new Qk([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
+    lk = bk(dk, 3),
+    Sk = (kk, Rk, jk) => {
+      const rk = kk.length,
+        Yk = Rk.length,
+        Qk = kk[rk - 1],
+        wk = (1 << jk.b) - 1,
+        Tk = -jk.b;
+      Qk || yk(0);
+      let ck = 0,
+        Uk = jk.b,
+        Ak = (rk << 3) - 8 + Ck(Qk) - Uk,
+        Ek = -1;
+      for (; Ak > Tk && Ek < Yk;) {
+        const rk = Ak >> 3;
+        ck = (ck << Uk | (kk[rk] | kk[rk + 1] << 8 | kk[rk + 2] << 16) >> (7 & Ak)) & wk, Rk[++Ek] = jk.s[ck], Ak -= Uk = jk.n[ck]
       }
-      xe == te && Le + 1 == qe || se(0)
+      Ak == Tk && Ek + 1 == Yk || yk(0)
     },
-    Ze = (ee, Pe, Ne) => {
-      let Me = 6;
-      const qe = Pe.length + 3 >> 2,
-        ye = qe << 1,
-        Ye = qe + ye;
-      Se(ee.subarray(Me, Me += ee[0] | ee[1] << 8), Pe.subarray(0, qe), Ne), Se(ee.subarray(Me, Me += ee[2] | ee[3] << 8), Pe.subarray(qe, ye), Ne), Se(ee.subarray(Me, Me += ee[4] | ee[5] << 8), Pe.subarray(ye, Ye), Ne), Se(ee.subarray(Me), Pe.subarray(Ye), Ne)
+    qk = (kk, Rk, jk) => {
+      let rk = 6;
+      const Yk = Rk.length + 3 >> 2,
+        Qk = Yk << 1,
+        wk = Yk + Qk;
+      Sk(kk.subarray(rk, rk += kk[0] | kk[1] << 8), Rk.subarray(0, Yk), jk), Sk(kk.subarray(rk, rk += kk[2] | kk[3] << 8), Rk.subarray(Yk, Qk), jk), Sk(kk.subarray(rk, rk += kk[4] | kk[5] << 8), Rk.subarray(Qk, wk), jk), Sk(kk.subarray(rk), Rk.subarray(wk), jk)
     },
-    je = (ee, Pe, qe) => {
-      let ye = Pe.b;
-      const le = ee[ye],
-        Qe = le >> 1 & 3;
-      Pe.l = 1 & le;
-      const xe = le >> 3 | ee[ye + 1] << 5 | ee[ye + 2] << 13,
-        He = (ye += 3) + xe;
-      if (1 == Qe) {
-        if (ye >= ee.length) return;
-        return Pe.b = ye + 1, qe ? (te(qe, ee[ye], Pe.y, Pe.y += xe), qe) : te(new Ne(xe), ee[ye])
+    nk = (kk, Rk, Yk) => {
+      let Qk = Rk.b;
+      const ck = kk[Qk],
+        Uk = ck >> 1 & 3;
+      Rk.l = 1 & ck;
+      const Ak = ck >> 3 | kk[Qk + 1] << 5 | kk[Qk + 2] << 13,
+        bk = (Qk += 3) + Ak;
+      if (1 == Uk) {
+        if (Qk >= kk.length) return;
+        return Rk.b = Qk + 1, Yk ? (Tk(Yk, kk[Qk], Rk.y, Rk.y += Ak), Yk) : Tk(new jk(Ak), kk[Qk])
       }
-      if (!(He > ee.length)) {
-        if (0 == Qe) return Pe.b = He, qe ? (qe.set(ee.subarray(ye, He), Pe.y), Pe.y += xe, qe) : Ye(ee, ye, He);
-        if (2 == Qe) {
-          const le = ee[ye],
-            Qe = 3 & le,
-            xe = le >> 2 & 3;
-          let je = le >> 4,
-            Ke = 0,
-            ze = 0;
-          Qe < 2 ? 1 & xe ? je |= ee[++ye] << 4 | (2 & xe && ee[++ye] << 12) : je = le >> 3 : (ze = xe, xe < 2 ? (je |= (63 & ee[++ye]) << 4, Ke = ee[ye] >> 6 | ee[++ye] << 2) : 2 == xe ? (je |= ee[++ye] << 4 | (3 & ee[++ye]) << 12, Ke = ee[ye] >> 2 | ee[++ye] << 6) : (je |= ee[++ye] << 4 | (63 & ee[++ye]) << 12, Ke = ee[ye] >> 6 | ee[++ye] << 2 | ee[++ye] << 10)), ++ye;
-          let We = qe ? qe.subarray(Pe.y, Pe.y + Pe.m) : new Ne(Pe.m),
-            ke = We.length - je;
-          if (ke < 0 && se(0), 0 == Qe) We.set(ee.subarray(ye, ye += je), ke);
-          else if (1 == Qe) te(We, ee[ye++], ke);
+      if (!(bk > kk.length)) {
+        if (0 == Uk) return Rk.b = bk, Yk ? (Yk.set(kk.subarray(Qk, bk), Rk.y), Rk.y += Ak, Yk) : wk(kk, Qk, bk);
+        if (2 == Uk) {
+          const ck = kk[Qk],
+            Uk = 3 & ck,
+            Ak = ck >> 2 & 3;
+          let nk = ck >> 4,
+            Kk = 0,
+            ak = 0;
+          Uk < 2 ? 1 & Ak ? nk |= kk[++Qk] << 4 | (2 & Ak && kk[++Qk] << 12) : nk = ck >> 3 : (ak = Ak, Ak < 2 ? (nk |= (63 & kk[++Qk]) << 4, Kk = kk[Qk] >> 6 | kk[++Qk] << 2) : 2 == Ak ? (nk |= kk[++Qk] << 4 | (3 & kk[++Qk]) << 12, Kk = kk[Qk] >> 2 | kk[++Qk] << 6) : (nk |= kk[++Qk] << 4 | (63 & kk[++Qk]) << 12, Kk = kk[Qk] >> 6 | kk[++Qk] << 2 | kk[++Qk] << 10)), ++Qk;
+          let pk = Yk ? Yk.subarray(Rk.y, Rk.y + Rk.m) : new jk(Rk.m),
+            zk = pk.length - nk;
+          if (zk < 0 && yk(0), 0 == Uk) pk.set(kk.subarray(Qk, Qk += nk), zk);
+          else if (1 == Uk) Tk(pk, kk[Qk++], zk);
           else {
-            let qe = Pe.h;
-            if (2 == Qe) {
-              const Ye = ((ee, Pe) => {
-                let qe = 0,
-                  ye = -1;
-                const Ye = new Ne(292),
-                  le = ee[Pe],
-                  Qe = Ye.subarray(0, 256),
-                  xe = Ye.subarray(256, 268),
-                  me = new Me(Ye.buffer, 268);
-                if (le < 128) {
-                  const [Ne, Me] = Le(ee, Pe + 1, 6), qe = Ne << 3, Ye = ee[Pe += le];
-                  Ye || se(0);
-                  let te = 0,
-                    xe = 0,
-                    me = Me.b,
-                    he = me,
-                    ue = (++Pe << 3) - 8 + Re(Ye);
-                  for (; ye > 254 && se(0), ue -= me, !(ue < qe);) {
-                    let Pe = ue >> 3;
-                    if (te += (ee[Pe] | ee[Pe + 1] << 8) >> (7 & ue) & (1 << me) - 1, Qe[++ye] = Me.s[te], ue -= he, ue < qe) break;
-                    Pe = ue >> 3, xe += (ee[Pe] | ee[Pe + 1] << 8) >> (7 & ue) & (1 << he) - 1, Qe[++ye] = Me.s[xe], me = Me.n[te], te = Me.t[te], he = Me.n[xe], xe = Me.t[xe]
-                  }++ye > 255 && se(0)
+            let Yk = Rk.h;
+            if (2 == Uk) {
+              const wk = ((kk, Rk) => {
+                let Yk = 0,
+                  Qk = -1;
+                const wk = new jk(292),
+                  ck = kk[Rk],
+                  Uk = wk.subarray(0, 256),
+                  Ak = wk.subarray(256, 268),
+                  Gk = new rk(wk.buffer, 268);
+                if (ck < 128) {
+                  const [jk, rk] = Ek(kk, Rk + 1, 6), Yk = jk << 3, wk = kk[Rk += ck];
+                  wk || yk(0);
+                  let Tk = 0,
+                    Ak = 0,
+                    Gk = rk.b,
+                    Lk = Gk,
+                    Dk = (++Rk << 3) - 8 + Ck(wk);
+                  for (; Qk > 254 && yk(0), Dk -= Gk, !(Dk < Yk);) {
+                    let Rk = Dk >> 3;
+                    if (Tk += (kk[Rk] | kk[Rk + 1] << 8) >> (7 & Dk) & (1 << Gk) - 1, Uk[++Qk] = rk.s[Tk], Dk -= Lk, Dk < Yk) break;
+                    Rk = Dk >> 3, Ak += (kk[Rk] | kk[Rk + 1] << 8) >> (7 & Dk) & (1 << Lk) - 1, Uk[++Qk] = rk.s[Ak], Gk = rk.n[Tk], Tk = rk.t[Tk], Lk = rk.n[Ak], Ak = rk.t[Ak]
+                  }++Qk > 255 && yk(0)
                 } else {
-                  for (ye = le - 127; qe < ye; qe += 2) {
-                    const Ne = ee[++Pe];
-                    Qe[qe] = Ne >> 4, Qe[qe + 1] = 15 & Ne
-                  }++Pe
+                  for (Qk = ck - 127; Yk < Qk; Yk += 2) {
+                    const jk = kk[++Rk];
+                    Uk[Yk] = jk >> 4, Uk[Yk + 1] = 15 & jk
+                  }++Rk
                 }
-                let he = 0;
-                for (qe = 0; qe < ye; ++qe) {
-                  const ee = Qe[qe];
-                  ee > 11 && se(0), he += ee && 1 << ee - 1
+                let Lk = 0;
+                for (Yk = 0; Yk < Qk; ++Yk) {
+                  const kk = Uk[Yk];
+                  kk > 11 && yk(0), Lk += kk && 1 << kk - 1
                 }
-                const ue = Re(he) + 1,
-                  He = 1 << ue,
-                  Xe = He - he;
-                for (Xe & Xe - 1 && se(0), Qe[ye++] = Re(Xe) + 1, qe = 0; qe < ye; ++qe) {
-                  const ee = Qe[qe];
-                  ++xe[Qe[qe] = ee && ue + 1 - ee]
+                const Dk = Ck(Lk) + 1,
+                  bk = 1 << Dk,
+                  Bk = bk - Lk;
+                for (Bk & Bk - 1 && yk(0), Uk[Qk++] = Ck(Bk) + 1, Yk = 0; Yk < Qk; ++Yk) {
+                  const kk = Uk[Yk];
+                  ++Ak[Uk[Yk] = kk && Dk + 1 - kk]
                 }
-                const de = new Ne(He << 1),
-                  Ve = de.subarray(0, He),
-                  Fe = de.subarray(He);
-                for (me[ue] = 0, qe = ue; qe > 0; --qe) {
-                  const ee = me[qe];
-                  te(Fe, qe, ee, me[qe - 1] = ee + xe[qe] * (1 << ue - qe))
+                const Ik = new jk(bk << 1),
+                  dk = Ik.subarray(0, bk),
+                  lk = Ik.subarray(bk);
+                for (Gk[Dk] = 0, Yk = Dk; Yk > 0; --Yk) {
+                  const kk = Gk[Yk];
+                  Tk(lk, Yk, kk, Gk[Yk - 1] = kk + Ak[Yk] * (1 << Dk - Yk))
                 }
-                for (me[0] != He && se(0), qe = 0; qe < ye; ++qe) {
-                  const ee = Qe[qe];
-                  if (ee) {
-                    const Pe = me[ee];
-                    te(Ve, qe, Pe, me[ee] = Pe + (1 << ue - ee))
+                for (Gk[0] != bk && yk(0), Yk = 0; Yk < Qk; ++Yk) {
+                  const kk = Uk[Yk];
+                  if (kk) {
+                    const Rk = Gk[kk];
+                    Tk(dk, Yk, Rk, Gk[kk] = Rk + (1 << Dk - kk))
                   }
                 }
-                return [Pe, {
-                  n: Fe,
-                  b: ue,
-                  s: Ve
+                return [Rk, {
+                  n: lk,
+                  b: Dk,
+                  s: dk
                 }]
-              })(ee, ye);
-              Ke += ye - (ye = Ye[0]), Pe.h = qe = Ye[1]
-            } else qe || se(0);
-            (ze ? Ze : Se)(ee.subarray(ye, ye += Ke), We.subarray(ke), qe)
+              })(kk, Qk);
+              Kk += Qk - (Qk = wk[0]), Rk.h = Yk = wk[1]
+            } else Yk || yk(0);
+            (ak ? qk : Sk)(kk.subarray(Qk, Qk += Kk), pk.subarray(zk), Yk)
           }
-          let De = ee[ye++];
-          if (De) {
-            255 == De ? De = 32512 + (ee[ye++] | ee[ye++] << 8) : De > 127 && (De = De - 128 << 8 | ee[ye++]);
-            const te = ee[ye++];
-            3 & te && se(0);
-            const le = [he, ue, me];
-            for (let qe = 2; qe > -1; --qe) {
-              const Ye = te >> 2 + (qe << 1) & 3;
-              if (1 == Ye) {
-                const Pe = new Ne([0, 0, ee[ye++]]);
-                le[qe] = {
-                  s: Pe.subarray(2, 3),
-                  n: Pe.subarray(0, 1),
-                  t: new Me(Pe.buffer, 0, 1),
+          let Fk = kk[Qk++];
+          if (Fk) {
+            255 == Fk ? Fk = 32512 + (kk[Qk++] | kk[Qk++] << 8) : Fk > 127 && (Fk = Fk - 128 << 8 | kk[Qk++]);
+            const Tk = kk[Qk++];
+            3 & Tk && yk(0);
+            const ck = [Lk, Dk, Gk];
+            for (let Yk = 2; Yk > -1; --Yk) {
+              const wk = Tk >> 2 + (Yk << 1) & 3;
+              if (1 == wk) {
+                const Rk = new jk([0, 0, kk[Qk++]]);
+                ck[Yk] = {
+                  s: Rk.subarray(2, 3),
+                  n: Rk.subarray(0, 1),
+                  t: new rk(Rk.buffer, 0, 1),
                   b: 0
                 }
-              } else 2 == Ye ? [ye, le[qe]] = Le(ee, ye, 9 - (1 & qe)) : 3 == Ye && (Pe.t || se(0), le[qe] = Pe.t[qe])
+              } else 2 == wk ? [Qk, ck[Yk]] = Ek(kk, Qk, 9 - (1 & Yk)) : 3 == wk && (Rk.t || yk(0), ck[Yk] = Rk.t[Yk])
             }
-            const [Qe, xe, Se] = Pe.t = le, Ze = ee[He - 1];
-            Ze || se(0);
-            let je = (He << 3) - 8 + Re(Ze) - Se.b,
-              Ke = je >> 3,
-              ze = 0,
-              Je = (ee[Ke] | ee[Ke + 1] << 8) >> (7 & je) & (1 << Se.b) - 1;
-            Ke = (je -= xe.b) >> 3;
-            let ve = (ee[Ke] | ee[Ke + 1] << 8) >> (7 & je) & (1 << xe.b) - 1;
-            Ke = (je -= Qe.b) >> 3;
-            let pe = (ee[Ke] | ee[Ke + 1] << 8) >> (7 & je) & (1 << Qe.b) - 1;
-            for (++De; --De;) {
-              const Ne = Se.s[Je],
-                Me = Se.n[Je],
-                qe = Qe.s[pe],
-                ye = Qe.n[pe],
-                Ye = xe.s[ve],
-                te = xe.n[ve];
-              Ke = (je -= Ye) >> 3;
-              const le = 1 << Ye;
-              let Re = le + ((ee[Ke] | ee[Ke + 1] << 8 | ee[Ke + 2] << 16 | ee[Ke + 3] << 24) >>> (7 & je) & le - 1);
-              Ke = (je -= Ve[qe]) >> 3;
-              let Le = Fe[qe] + ((ee[Ke] | ee[Ke + 1] << 8 | ee[Ke + 2] << 16) >> (7 & je) & (1 << Ve[qe]) - 1);
-              Ke = (je -= Xe[Ne]) >> 3;
-              const me = de[Ne] + ((ee[Ke] | ee[Ke + 1] << 8 | ee[Ke + 2] << 16) >> (7 & je) & (1 << Xe[Ne]) - 1);
-              if ((je < 0 || ke + me > We.length || ze + me + Le > We.length) && se(0), Ke = (je -= Me) >> 3, Je = Se.t[Je] + ((ee[Ke] | ee[Ke + 1] << 8) >> (7 & je) & (1 << Me) - 1), Ke = (je -= ye) >> 3, pe = Qe.t[pe] + ((ee[Ke] | ee[Ke + 1] << 8) >> (7 & je) & (1 << ye) - 1), Ke = (je -= te) >> 3, ve = xe.t[ve] + ((ee[Ke] | ee[Ke + 1] << 8) >> (7 & je) & (1 << te) - 1), Re > 3) Pe.o[2] = Pe.o[1], Pe.o[1] = Pe.o[0], Pe.o[0] = Re -= 3;
+            const [Uk, Ak, Sk] = Rk.t = ck, qk = kk[bk - 1];
+            qk || yk(0);
+            let nk = (bk << 3) - 8 + Ck(qk) - Sk.b,
+              Kk = nk >> 3,
+              ak = 0,
+              Hk = (kk[Kk] | kk[Kk + 1] << 8) >> (7 & nk) & (1 << Sk.b) - 1;
+            Kk = (nk -= Ak.b) >> 3;
+            let Zk = (kk[Kk] | kk[Kk + 1] << 8) >> (7 & nk) & (1 << Ak.b) - 1;
+            Kk = (nk -= Uk.b) >> 3;
+            let tk = (kk[Kk] | kk[Kk + 1] << 8) >> (7 & nk) & (1 << Uk.b) - 1;
+            for (++Fk; --Fk;) {
+              const jk = Sk.s[Hk],
+                rk = Sk.n[Hk],
+                Yk = Uk.s[tk],
+                Qk = Uk.n[tk],
+                wk = Ak.s[Zk],
+                Tk = Ak.n[Zk];
+              Kk = (nk -= wk) >> 3;
+              const ck = 1 << wk;
+              let Ck = ck + ((kk[Kk] | kk[Kk + 1] << 8 | kk[Kk + 2] << 16 | kk[Kk + 3] << 24) >>> (7 & nk) & ck - 1);
+              Kk = (nk -= dk[Yk]) >> 3;
+              let Ek = lk[Yk] + ((kk[Kk] | kk[Kk + 1] << 8 | kk[Kk + 2] << 16) >> (7 & nk) & (1 << dk[Yk]) - 1);
+              Kk = (nk -= Bk[jk]) >> 3;
+              const Gk = Ik[jk] + ((kk[Kk] | kk[Kk + 1] << 8 | kk[Kk + 2] << 16) >> (7 & nk) & (1 << Bk[jk]) - 1);
+              if ((nk < 0 || zk + Gk > pk.length || ak + Gk + Ek > pk.length) && yk(0), Kk = (nk -= rk) >> 3, Hk = Sk.t[Hk] + ((kk[Kk] | kk[Kk + 1] << 8) >> (7 & nk) & (1 << rk) - 1), Kk = (nk -= Qk) >> 3, tk = Uk.t[tk] + ((kk[Kk] | kk[Kk + 1] << 8) >> (7 & nk) & (1 << Qk) - 1), Kk = (nk -= Tk) >> 3, Zk = Ak.t[Zk] + ((kk[Kk] | kk[Kk + 1] << 8) >> (7 & nk) & (1 << Tk) - 1), Ck > 3) Rk.o[2] = Rk.o[1], Rk.o[1] = Rk.o[0], Rk.o[0] = Ck -= 3;
               else {
-                const ee = Re - (0 != me);
-                ee ? (Re = 3 == ee ? Pe.o[0] - 1 : Pe.o[ee], ee > 1 && (Pe.o[2] = Pe.o[1]), Pe.o[1] = Pe.o[0], Pe.o[0] = Re) : Re = Pe.o[0]
+                const kk = Ck - (0 != Gk);
+                kk ? (Ck = 3 == kk ? Rk.o[0] - 1 : Rk.o[kk], kk > 1 && (Rk.o[2] = Rk.o[1]), Rk.o[1] = Rk.o[0], Rk.o[0] = Ck) : Ck = Rk.o[0]
               }
-              for (let ee = 0; ee < me; ++ee) We[ze + ee] = We[ke + ee];
-              ze += me, ke += me;
-              let he = ze - Re;
-              if (he < 0) {
-                let ee = -he;
-                const Ne = Pe.e + he;
-                Ne < 0 && se(4), ee > Le && (ee = Le);
-                for (let Me = 0; Me < ee; ++Me) We[ze + Me] = Pe.w[Ne + Me];
-                ze += ee, Le -= ee, he = 0
+              for (let kk = 0; kk < Gk; ++kk) pk[ak + kk] = pk[zk + kk];
+              ak += Gk, zk += Gk;
+              let Lk = ak - Ck;
+              if (Lk < 0) {
+                let kk = -Lk;
+                const jk = Rk.e + Lk;
+                jk < 0 && yk(4), kk > Ek && (kk = Ek);
+                for (let rk = 0; rk < kk; ++rk) pk[ak + rk] = Rk.w[jk + rk];
+                ak += kk, Ek -= kk, Lk = 0
               }
-              for (let ee = 0; ee < Le; ++ee) We[ze + ee] = We[he + ee];
-              ze += Le
+              for (let kk = 0; kk < Ek; ++kk) pk[ak + kk] = pk[Lk + kk];
+              ak += Ek
             }
-            if (ze != ke)
-              for (; ke < We.length;) We[ze++] = We[ke++];
-            else ze = We.length;
-            qe ? Pe.y += ze : We = Ye(We, 0, ze)
-          } else if (qe) {
-            if (Pe.y += je, ke)
-              for (let ee = 0; ee < je; ++ee) We[ee] = We[ke + ee]
-          } else ke && (We = Ye(We, ke));
-          return Pe.b = He, We
+            if (ak != zk)
+              for (; zk < pk.length;) pk[ak++] = pk[zk++];
+            else ak = pk.length;
+            Yk ? Rk.y += ak : pk = wk(pk, 0, ak)
+          } else if (Yk) {
+            if (Rk.y += nk, zk)
+              for (let kk = 0; kk < nk; ++kk) pk[kk] = pk[zk + kk]
+          } else zk && (pk = wk(pk, zk));
+          return Rk.b = bk, pk
         }
-        se(2)
+        yk(2)
       }
     };
-  class Ke {
+  class Kk {
     output = null;
     decoded = 0;
     done = !1;
@@ -378,102 +378,102 @@
     held = 0;
     needed = 18;
     size;
-    constructor(ee) {
-      this.size = ee
+    constructor(kk) {
+      this.size = kk
     }
-    push(ee) {
+    push(kk) {
       if (this.done) return;
-      if (this.parts.push(ee), this.held += ee.length, this.held < this.needed) return;
-      const Pe = ((ee, Pe) => {
-        if (1 == ee.length) return ee[0];
-        const Me = new Ne(Pe);
-        for (let Ne = 0, qe = 0; Ne < ee.length; ++Ne) {
-          const Pe = ee[Ne];
-          Me.set(Pe, qe), qe += Pe.length
+      if (this.parts.push(kk), this.held += kk.length, this.held < this.needed) return;
+      const Rk = ((kk, Rk) => {
+        if (1 == kk.length) return kk[0];
+        const rk = new jk(Rk);
+        for (let jk = 0, Yk = 0; jk < kk.length; ++jk) {
+          const Rk = kk[jk];
+          rk.set(Rk, Yk), Yk += Rk.length
         }
-        return Me
+        return rk
       })(this.parts, this.held);
-      let Me = this.st;
-      if (!Me) {
-        const ee = xe(Pe, new Ne(0));
-        "number" != typeof ee && ee.u === this.size || se(0, `not a zstd frame of ${this.size} bytes`), Me = this.st = xe(Pe, 1), Me.e = 0, this.output = Me.w
+      let rk = this.st;
+      if (!rk) {
+        const kk = Ak(Rk, new jk(0));
+        "number" != typeof kk && kk.u === this.size || yk(0, `not a zstd frame of ${this.size} bytes`), rk = this.st = Ak(Rk, 1), rk.e = 0, this.output = rk.w
       }
       for (;;) {
-        const ee = Pe.length - Me.b;
-        if (ee < 3) {
+        const kk = Rk.length - rk.b;
+        if (kk < 3) {
           this.needed = 3;
           break
         }
-        const Ne = Pe[Me.b],
-          qe = Ne >> 1 & 3;
-        3 == qe && se(2);
-        const ye = Ne >> 3 | Pe[Me.b + 1] << 5 | Pe[Me.b + 2] << 13;
-        ye > Me.m && se(0), 0 == qe && Me.y + ye > Me.u && se(0);
-        const Ye = 1 == qe ? 4 : 3 + ye;
-        if (ee < Ye) {
-          this.needed = Ye;
+        const jk = Rk[rk.b],
+          Yk = jk >> 1 & 3;
+        3 == Yk && yk(2);
+        const Qk = jk >> 3 | Rk[rk.b + 1] << 5 | Rk[rk.b + 2] << 13;
+        Qk > rk.m && yk(0), 0 == Yk && rk.y + Qk > rk.u && yk(0);
+        const wk = 1 == Yk ? 4 : 3 + Qk;
+        if (kk < wk) {
+          this.needed = wk;
           break
         }
-        if (je(Pe, Me, Me.w) || se(5), Me.e = Me.y, (Me.y > Me.u || Me.l && Me.y != Me.u) && se(0), Me.l) {
+        if (nk(Rk, rk, rk.w) || yk(5), rk.e = rk.y, (rk.y > rk.u || rk.l && rk.y != rk.u) && yk(0), rk.l) {
           this.done = !0;
           break
         }
       }
-      this.decoded = Me.y;
-      const qe = Pe.subarray(Me.b);
-      this.parts = qe.length ? [qe] : [], this.held = qe.length, Me.b = 0
+      this.decoded = rk.y;
+      const Yk = Rk.subarray(rk.b);
+      this.parts = Yk.length ? [Yk] : [], this.held = Yk.length, rk.b = 0
     }
   }
-  class ze {
+  class ak {
     post;
     href = "";
-    ox = null;
+    SA = null;
     given = 0;
     stopped = !1;
-    constructor(ee) {
-      this.post = ee
+    constructor(kk) {
+      this.post = kk
     }
-    take(Pe) {
+    take(Rk) {
       if (!this.stopped) try {
-        this.answer(Pe)
-      } catch (Ne) {
-        this.stop(Ne instanceof RangeError ? `out of memory decoding ${this.href}: ${ee(Ne)}` : `${this.href} did not decode: ${ee(Ne)}`)
+        this.answer(Rk)
+      } catch (jk) {
+        this.stop(jk instanceof RangeError ? `out of memory decoding ${this.href}: ${kk(jk)}` : `${this.href} did not decode: ${kk(jk)}`)
       }
     }
-    answer(ee) {
-      if (null === this.ox) {
-        const [Pe, Ne] = ee;
-        return this.href = Pe, void(this.ox = new Ke(Ne))
+    answer(kk) {
+      if (null === this.SA) {
+        const [Rk, jk] = kk;
+        return this.href = Rk, void(this.SA = new Kk(jk))
       }
-      if (null === ee) return void this.stop(`${this.href} ended before its module did`);
-      const Pe = this.ox;
-      Pe.push(ee);
+      if (null === kk) return void this.stop(`${this.href} ended before its module did`);
+      const Rk = this.SA;
+      Rk.push(kk);
       const {
-        output: Ne,
-        decoded: Me
-      } = Pe;
-      if (null !== Ne && Me > this.given) {
-        const ee = Ne.slice(this.given, Me).buffer;
-        this.given = Me, this.post(ee, [ee])
+        output: jk,
+        decoded: rk
+      } = Rk;
+      if (null !== jk && rk > this.given) {
+        const kk = jk.slice(this.given, rk).buffer;
+        this.given = rk, this.post(kk, [kk])
       }
-      Pe.done && this.stop(!0)
+      Rk.done && this.stop(!0)
     }
-    stop(ee) {
-      this.stopped = !0, this.post(ee)
+    stop(kk) {
+      this.stopped = !0, this.post(kk)
     }
   }
-  const We = globalThis.WorkerGlobalScope;
-  if (void 0 !== We && globalThis instanceof We) {
-    const ee = globalThis,
-      Pe = new ze((function(Pe) {
-        let Ne = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-        ee.postMessage(Pe, Ne)
+  const pk = globalThis.WorkerGlobalScope;
+  if (void 0 !== pk && globalThis instanceof pk) {
+    const kk = globalThis,
+      Rk = new ak((function(Rk) {
+        let jk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+        kk.postMessage(Rk, jk)
       }));
-    ee.addEventListener("message", (ee => {
+    kk.addEventListener("message", (kk => {
       let {
-        data: Ne
-      } = ee;
-      Pe.take(Ne)
+        data: jk
+      } = kk;
+      Rk.take(jk)
     }))
   }
 })();

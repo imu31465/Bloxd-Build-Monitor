@@ -1,276 +1,276 @@
 export const id = 75;
 export const ids = [75];
 export const modules = {
-  42518: () => {
+  42758: () => {
     ! function() {
-      function ee(Pe) {
-        return (ee = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(ee) {
-          return typeof ee
-        } : function(ee) {
-          return ee && "function" == typeof Symbol && ee.constructor === Symbol && ee !== Symbol.prototype ? "symbol" : typeof ee
-        })(Pe)
+      function kk(Rk) {
+        return (kk = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(kk) {
+          return typeof kk
+        } : function(kk) {
+          return kk && "function" == typeof Symbol && kk.constructor === Symbol && kk !== Symbol.prototype ? "symbol" : typeof kk
+        })(Rk)
       }
 
-      function Pe(Pe, Ne, Me) {
-        return (Ne = function(Pe) {
-          var Ne = function(Pe) {
-            if ("object" != ee(Pe) || !Pe) return Pe;
-            var Ne = Pe[Symbol.toPrimitive];
-            if (void 0 !== Ne) {
-              var Me = Ne.call(Pe, "string");
-              if ("object" != ee(Me)) return Me;
+      function Rk(Rk, jk, rk) {
+        return (jk = function(Rk) {
+          var jk = function(Rk) {
+            if ("object" != kk(Rk) || !Rk) return Rk;
+            var jk = Rk[Symbol.toPrimitive];
+            if (void 0 !== jk) {
+              var rk = jk.call(Rk, "string");
+              if ("object" != kk(rk)) return rk;
               throw new TypeError("@@toPrimitive must return a primitive value.")
             }
-            return String(Pe)
-          }(Pe);
-          return "symbol" == ee(Ne) ? Ne : Ne + ""
-        }(Ne)) in Pe ? Object.defineProperty(Pe, Ne, {
-          value: Me,
+            return String(Rk)
+          }(Rk);
+          return "symbol" == kk(jk) ? jk : jk + ""
+        }(jk)) in Rk ? Object.defineProperty(Rk, jk, {
+          value: rk,
           enumerable: !0,
           configurable: !0,
           writable: !0
-        }) : Pe[Ne] = Me, Pe
+        }) : Rk[jk] = rk, Rk
       }
 
-      function Ne(ee, Pe) {
-        var Ne = Object.keys(ee);
+      function jk(kk, Rk) {
+        var jk = Object.keys(kk);
         if (Object.getOwnPropertySymbols) {
-          var Me = Object.getOwnPropertySymbols(ee);
-          Pe && (Me = Me.filter((function(Pe) {
-            return Object.getOwnPropertyDescriptor(ee, Pe).enumerable
-          }))), Ne.push.apply(Ne, Me)
+          var rk = Object.getOwnPropertySymbols(kk);
+          Rk && (rk = rk.filter((function(Rk) {
+            return Object.getOwnPropertyDescriptor(kk, Rk).enumerable
+          }))), jk.push.apply(jk, rk)
         }
-        return Ne
+        return jk
       }
 
-      function Me(ee) {
-        for (var Me = 1; arguments.length > Me; Me++) {
-          var qe = null != arguments[Me] ? arguments[Me] : {};
-          Me % 2 ? Ne(Object(qe), !0).forEach((function(Ne) {
-            Pe(ee, Ne, qe[Ne])
-          })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(ee, Object.getOwnPropertyDescriptors(qe)) : Ne(Object(qe)).forEach((function(Pe) {
-            Object.defineProperty(ee, Pe, Object.getOwnPropertyDescriptor(qe, Pe))
+      function rk(kk) {
+        for (var rk = 1; arguments.length > rk; rk++) {
+          var Yk = null != arguments[rk] ? arguments[rk] : {};
+          rk % 2 ? jk(Object(Yk), !0).forEach((function(jk) {
+            Rk(kk, jk, Yk[jk])
+          })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(kk, Object.getOwnPropertyDescriptors(Yk)) : jk(Object(Yk)).forEach((function(Rk) {
+            Object.defineProperty(kk, Rk, Object.getOwnPropertyDescriptor(Yk, Rk))
           }))
         }
-        return ee
+        return kk
       }
 
-      function qe(ee, Pe, Ne, Me, qe, ye, Ye) {
+      function Yk(kk, Rk, jk, rk, Yk, Qk, wk) {
         try {
-          var te = ee[ye](Ye),
-            le = te.value
-        } catch (ee) {
-          return void Ne(ee)
+          var Tk = kk[Qk](wk),
+            ck = Tk.value
+        } catch (kk) {
+          return void jk(kk)
         }
-        te.done ? Pe(le) : Promise.resolve(le).then(Me, qe)
+        Tk.done ? Rk(ck) : Promise.resolve(ck).then(rk, Yk)
       }
 
-      function ye(ee) {
+      function Qk(kk) {
         return function() {
-          var Pe = this,
-            Ne = arguments;
-          return new Promise((function(Me, ye) {
-            var Ye = ee.apply(Pe, Ne);
+          var Rk = this,
+            jk = arguments;
+          return new Promise((function(rk, Qk) {
+            var wk = kk.apply(Rk, jk);
 
-            function te(ee) {
-              qe(Ye, Me, ye, te, le, "next", ee)
+            function Tk(kk) {
+              Yk(wk, rk, Qk, Tk, ck, "next", kk)
             }
 
-            function le(ee) {
-              qe(Ye, Me, ye, te, le, "throw", ee)
+            function ck(kk) {
+              Yk(wk, rk, Qk, Tk, ck, "throw", kk)
             }
-            te(void 0)
+            Tk(void 0)
           }))
         }
       }
-      const Ye = ["type"];
-      var te = function(ee) {
-          return ee[ee.DomContentLoaded = 0] = "DomContentLoaded", ee[ee.Load = 1] = "Load", ee[ee.FullSnapshot = 2] = "FullSnapshot", ee[ee.IncrementalSnapshot = 3] = "IncrementalSnapshot", ee[ee.Meta = 4] = "Meta", ee[ee.Custom = 5] = "Custom", ee[ee.Plugin = 6] = "Plugin", ee
+      const wk = ["type"];
+      var Tk = function(kk) {
+          return kk[kk.DomContentLoaded = 0] = "DomContentLoaded", kk[kk.Load = 1] = "Load", kk[kk.FullSnapshot = 2] = "FullSnapshot", kk[kk.IncrementalSnapshot = 3] = "IncrementalSnapshot", kk[kk.Meta = 4] = "Meta", kk[kk.Custom = 5] = "Custom", kk[kk.Plugin = 6] = "Plugin", kk
         }({}),
-        le = function(ee) {
-          return ee[ee.Mutation = 0] = "Mutation", ee[ee.MouseMove = 1] = "MouseMove", ee[ee.MouseInteraction = 2] = "MouseInteraction", ee[ee.Scroll = 3] = "Scroll", ee[ee.ViewportResize = 4] = "ViewportResize", ee[ee.Input = 5] = "Input", ee[ee.TouchMove = 6] = "TouchMove", ee[ee.MediaInteraction = 7] = "MediaInteraction", ee[ee.StyleSheetRule = 8] = "StyleSheetRule", ee[ee.CanvasMutation = 9] = "CanvasMutation", ee[ee.Font = 10] = "Font", ee[ee.Log = 11] = "Log", ee[ee.Drag = 12] = "Drag", ee[ee.StyleDeclaration = 13] = "StyleDeclaration", ee[ee.Selection = 14] = "Selection", ee[ee.AdoptedStyleSheet = 15] = "AdoptedStyleSheet", ee[ee.CustomElement = 16] = "CustomElement", ee
+        ck = function(kk) {
+          return kk[kk.Mutation = 0] = "Mutation", kk[kk.MouseMove = 1] = "MouseMove", kk[kk.MouseInteraction = 2] = "MouseInteraction", kk[kk.Scroll = 3] = "Scroll", kk[kk.ViewportResize = 4] = "ViewportResize", kk[kk.Input = 5] = "Input", kk[kk.TouchMove = 6] = "TouchMove", kk[kk.MediaInteraction = 7] = "MediaInteraction", kk[kk.StyleSheetRule = 8] = "StyleSheetRule", kk[kk.CanvasMutation = 9] = "CanvasMutation", kk[kk.Font = 10] = "Font", kk[kk.Log = 11] = "Log", kk[kk.Drag = 12] = "Drag", kk[kk.StyleDeclaration = 13] = "StyleDeclaration", kk[kk.Selection = 14] = "Selection", kk[kk.AdoptedStyleSheet = 15] = "AdoptedStyleSheet", kk[kk.CustomElement = 16] = "CustomElement", kk
         }({}),
-        se = function(ee) {
-          return ee[ee.MouseUp = 0] = "MouseUp", ee[ee.MouseDown = 1] = "MouseDown", ee[ee.Click = 2] = "Click", ee[ee.ContextMenu = 3] = "ContextMenu", ee[ee.DblClick = 4] = "DblClick", ee[ee.Focus = 5] = "Focus", ee[ee.Blur = 6] = "Blur", ee[ee.TouchStart = 7] = "TouchStart", ee[ee.TouchMove_Departed = 8] = "TouchMove_Departed", ee[ee.TouchEnd = 9] = "TouchEnd", ee[ee.TouchCancel = 10] = "TouchCancel", ee
+        yk = function(kk) {
+          return kk[kk.MouseUp = 0] = "MouseUp", kk[kk.MouseDown = 1] = "MouseDown", kk[kk.Click = 2] = "Click", kk[kk.ContextMenu = 3] = "ContextMenu", kk[kk.DblClick = 4] = "DblClick", kk[kk.Focus = 5] = "Focus", kk[kk.Blur = 6] = "Blur", kk[kk.TouchStart = 7] = "TouchStart", kk[kk.TouchMove_Departed = 8] = "TouchMove_Departed", kk[kk.TouchEnd = 9] = "TouchEnd", kk[kk.TouchCancel = 10] = "TouchCancel", kk
         }({}),
-        Qe = function(ee) {
-          return ee[ee.Mouse = 0] = "Mouse", ee[ee.Pen = 1] = "Pen", ee[ee.Touch = 2] = "Touch", ee
+        Uk = function(kk) {
+          return kk[kk.Mouse = 0] = "Mouse", kk[kk.Pen = 1] = "Pen", kk[kk.Touch = 2] = "Touch", kk
         }({}),
-        xe = function(ee) {
-          return ee[ee["2D"] = 0] = "2D", ee[ee.WebGL = 1] = "WebGL", ee[ee.WebGL2 = 2] = "WebGL2", ee
+        Ak = function(kk) {
+          return kk[kk["2D"] = 0] = "2D", kk[kk.WebGL = 1] = "WebGL", kk[kk.WebGL2 = 2] = "WebGL2", kk
         }({}),
-        Re = function(ee) {
-          return ee[ee.Play = 0] = "Play", ee[ee.Pause = 1] = "Pause", ee[ee.Seeked = 2] = "Seeked", ee[ee.VolumeChange = 3] = "VolumeChange", ee[ee.RateChange = 4] = "RateChange", ee
+        Ck = function(kk) {
+          return kk[kk.Play = 0] = "Play", kk[kk.Pause = 1] = "Pause", kk[kk.Seeked = 2] = "Seeked", kk[kk.VolumeChange = 3] = "VolumeChange", kk[kk.RateChange = 4] = "RateChange", kk
         }({}),
-        Le = function(ee) {
-          return ee[ee.Document = 0] = "Document", ee[ee.DocumentType = 1] = "DocumentType", ee[ee.Element = 2] = "Element", ee[ee.Text = 3] = "Text", ee[ee.CDATA = 4] = "CDATA", ee[ee.Comment = 5] = "Comment", ee
+        Ek = function(kk) {
+          return kk[kk.Document = 0] = "Document", kk[kk.DocumentType = 1] = "DocumentType", kk[kk.Element = 2] = "Element", kk[kk.Text = 3] = "Text", kk[kk.CDATA = 4] = "CDATA", kk[kk.Comment = 5] = "Comment", kk
         }({});
 
-      function me(ee, Pe) {
-        return -1 !== ee.indexOf(Pe)
+      function Gk(kk, Rk) {
+        return -1 !== kk.indexOf(Rk)
       }
       "Mobile".toLowerCase(), "Tablet".toLowerCase(), new RegExp("Xbox", "i"), new RegExp("Nintendo", "i"), new RegExp("PlayStation", "i"), new RegExp("Windows", "i"), Date, Date, new RegExp(/[a-z][a-z0-9+.-]{0,63}:[^\s<>"]+/gi.source, "i");
-      var he = /[a-z][a-z0-9+.-]{0,63}:\/\//i;
-      new RegExp(`^${he.source}`, "i"), new RegExp(he.source, "gi"), "0".repeat(32), "0".repeat(16);
-      var ue = {
+      var Lk = /[a-z][a-z0-9+.-]{0,63}:\/\//i;
+      new RegExp(`^${Lk.source}`, "i"), new RegExp(Lk.source, "gi"), "0".repeat(32), "0".repeat(16);
+      var Dk = {
           Node: ["childNodes", "parentNode", "parentElement", "textContent"],
           ShadowRoot: ["host", "styleSheets"],
           Element: ["shadowRoot"],
           MutationObserver: []
         },
-        He = {
+        bk = {
           Node: ["contains", "getRootNode"],
           ShadowRoot: ["getSelection"],
           Element: ["querySelector", "querySelectorAll"],
           MutationObserver: ["constructor"]
         },
-        Xe = {};
+        Bk = {};
 
-      function de(ee) {
-        if (Xe[ee]) return Xe[ee];
-        const Pe = function(ee) {
-            var Pe, Ne;
-            const Me = null === (Pe = globalThis) || void 0 === Pe || null === (Pe = Pe.Zone) || void 0 === Pe || null === (Ne = Pe.__symbol__) || void 0 === Ne ? void 0 : Ne.call(Pe, ee);
-            return Me && globalThis[Me] ? globalThis[Me] : void 0
-          }(ee) || globalThis[ee],
-          Ne = Pe.prototype,
-          Me = ee in ue ? ue[ee] : void 0,
-          qe = Boolean(Me && Me.every((ee => {
-            var Pe;
-            return Boolean(null === (Pe = Object.getOwnPropertyDescriptor(Ne, ee)) || void 0 === Pe || null === (Pe = Pe.get) || void 0 === Pe ? void 0 : Pe.toString().includes("[native code]"))
+      function Ik(kk) {
+        if (Bk[kk]) return Bk[kk];
+        const Rk = function(kk) {
+            var Rk, jk;
+            const rk = null === (Rk = globalThis) || void 0 === Rk || null === (Rk = Rk.Zone) || void 0 === Rk || null === (jk = Rk.__symbol__) || void 0 === jk ? void 0 : jk.call(Rk, kk);
+            return rk && globalThis[rk] ? globalThis[rk] : void 0
+          }(kk) || globalThis[kk],
+          jk = Rk.prototype,
+          rk = kk in Dk ? Dk[kk] : void 0,
+          Yk = Boolean(rk && rk.every((kk => {
+            var Rk;
+            return Boolean(null === (Rk = Object.getOwnPropertyDescriptor(jk, kk)) || void 0 === Rk || null === (Rk = Rk.get) || void 0 === Rk ? void 0 : Rk.toString().includes("[native code]"))
           }))),
-          ye = ee in He ? He[ee] : void 0,
-          Ye = Boolean(ye && ye.every((ee => {
-            var Pe;
-            return "function" == typeof Ne[ee] && (null === (Pe = Ne[ee]) || void 0 === Pe ? void 0 : Pe.toString().includes("[native code]"))
+          Qk = kk in bk ? bk[kk] : void 0,
+          wk = Boolean(Qk && Qk.every((kk => {
+            var Rk;
+            return "function" == typeof jk[kk] && (null === (Rk = jk[kk]) || void 0 === Rk ? void 0 : Rk.toString().includes("[native code]"))
           })));
-        if (qe && Ye) return Xe[ee] = Pe.prototype, Pe.prototype;
-        const te = document.createElement("iframe");
-        te.style.display = "none";
-        let le = !1;
+        if (Yk && wk) return Bk[kk] = Rk.prototype, Rk.prototype;
+        const Tk = document.createElement("iframe");
+        Tk.style.display = "none";
+        let ck = !1;
         try {
-          document.body.appendChild(te);
-          const Me = te.contentWindow;
-          if (!Me) return Pe.prototype;
-          const qe = Me[ee].prototype;
-          return qe ? (me(se = navigator.userAgent, "AppleWebKit") && !me(se, "Chrome") && (te.classList.add("rr-block", "ph-no-capture"), te.setAttribute("__rrwebUntaintedPrototype", ee), le = !0), Xe[ee] = qe) : Ne
-        } catch (ee) {
-          return Ne
+          document.body.appendChild(Tk);
+          const rk = Tk.contentWindow;
+          if (!rk) return Rk.prototype;
+          const Yk = rk[kk].prototype;
+          return Yk ? (Gk(yk = navigator.userAgent, "AppleWebKit") && !Gk(yk, "Chrome") && (Tk.classList.add("rr-block", "ph-no-capture"), Tk.setAttribute("__rrwebUntaintedPrototype", kk), ck = !0), Bk[kk] = Yk) : jk
+        } catch (kk) {
+          return jk
         } finally {
-          !le && te.parentNode && document.body.removeChild(te)
+          !ck && Tk.parentNode && document.body.removeChild(Tk)
         }
-        var se
+        var yk
       }
-      var Ve = Object.create(null);
+      var dk = Object.create(null);
 
-      function Fe(ee, Pe, Ne) {
-        var Me;
-        const qe = Ve[ee],
-          ye = qe[Ne];
-        if (ye) return ye.call(Pe);
-        const Ye = de(ee),
-          te = null === (Me = Object.getOwnPropertyDescriptor(Ye, Ne)) || void 0 === Me ? void 0 : Me.get;
-        return te ? (qe[Ne] = te, te.call(Pe)) : Pe[Ne]
+      function lk(kk, Rk, jk) {
+        var rk;
+        const Yk = dk[kk],
+          Qk = Yk[jk];
+        if (Qk) return Qk.call(Rk);
+        const wk = Ik(kk),
+          Tk = null === (rk = Object.getOwnPropertyDescriptor(wk, jk)) || void 0 === rk ? void 0 : rk.get;
+        return Tk ? (Yk[jk] = Tk, Tk.call(Rk)) : Rk[jk]
       }
-      Ve.Node = Object.create(null), Ve.ShadowRoot = Object.create(null), Ve.MutationObserver = Object.create(null), Ve.Element = Object.create(null);
-      var Se, Ze = {};
+      dk.Node = Object.create(null), dk.ShadowRoot = Object.create(null), dk.MutationObserver = Object.create(null), dk.Element = Object.create(null);
+      var Sk, qk = {};
 
-      function je(ee, Pe, Ne) {
-        const Me = `${ee}.${String(Ne)}`;
-        if (Ze[Me]) return Ze[Me].bind(Pe);
-        const qe = de(ee)[Ne];
-        return "function" != typeof qe ? Pe[Ne] : (Ze[Me] = qe, qe.bind(Pe))
-      }
-
-      function Ke() {
-        return de("MutationObserver").constructor
+      function nk(kk, Rk, jk) {
+        const rk = `${kk}.${String(jk)}`;
+        if (qk[rk]) return qk[rk].bind(Rk);
+        const Yk = Ik(kk)[jk];
+        return "function" != typeof Yk ? Rk[jk] : (qk[rk] = Yk, Yk.bind(Rk))
       }
 
-      function ze(ee, Pe, Ne) {
+      function Kk() {
+        return Ik("MutationObserver").constructor
+      }
+
+      function ak(kk, Rk, jk) {
         try {
-          if (!(Pe in ee)) return () => {};
-          const Me = ee[Pe],
-            qe = {
-              next: Me
+          if (!(Rk in kk)) return () => {};
+          const rk = kk[Rk],
+            Yk = {
+              next: rk
             },
-            ye = Ne((function() {
-              for (var ee = arguments.length, Pe = new Array(ee), Ne = 0; Ne < ee; Ne++) Pe[Ne] = arguments[Ne];
-              return qe.next.apply(this, Pe)
+            Qk = jk((function() {
+              for (var kk = arguments.length, Rk = new Array(kk), jk = 0; jk < kk; jk++) Rk[jk] = arguments[jk];
+              return Yk.next.apply(this, Rk)
             }));
-          return "function" == typeof ye && (ye.prototype = ye.prototype || {}, Object.defineProperties(ye, {
+          return "function" == typeof Qk && (Qk.prototype = Qk.prototype || {}, Object.defineProperties(Qk, {
             __rrweb_original__: {
               enumerable: !1,
-              value: Me
+              value: rk
             },
             __rrweb_layer__: {
               enumerable: !1,
-              value: qe
+              value: Yk
             }
-          })), ee[Pe] = ye, () => {
-            if (ee[Pe] === ye) return void(ee[Pe] = qe.next);
-            const Ne = ee => {
-              var Pe;
-              return "function" == typeof ee ? null !== (Pe = ee.__rrweb_layer__) && void 0 !== Pe ? Pe : ee.__posthog_layer__ : void 0
+          })), kk[Rk] = Qk, () => {
+            if (kk[Rk] === Qk) return void(kk[Rk] = Yk.next);
+            const jk = kk => {
+              var Rk;
+              return "function" == typeof kk ? null !== (Rk = kk.__rrweb_layer__) && void 0 !== Rk ? Rk : kk.__posthog_layer__ : void 0
             };
-            let Me = ee[Pe],
-              Ye = Ne(Me);
-            for (; Ye;) {
-              if (Ye.next === ye) return void(Ye.next = qe.next);
-              Me = Ye.next, Ye = Ne(Me)
+            let rk = kk[Rk],
+              wk = jk(rk);
+            for (; wk;) {
+              if (wk.next === Qk) return void(wk.next = Yk.next);
+              rk = wk.next, wk = jk(rk)
             }
           }
-        } catch (ee) {
+        } catch (kk) {
           return () => {}
         }
       }
-      var We = {
-        childNodes: ee => Fe("Node", ee, "childNodes"),
-        parentNode: ee => Fe("Node", ee, "parentNode"),
-        parentElement: ee => Fe("Node", ee, "parentElement"),
-        textContent: ee => Fe("Node", ee, "textContent"),
-        isConnected(ee) {
-          if (void 0 === Se) {
-            var Pe;
-            const ee = null === (Pe = Object.getOwnPropertyDescriptor(de("Node"), "isConnected")) || void 0 === Pe ? void 0 : Pe.get;
-            Se = (null == ee ? void 0 : ee.toString().includes("[native code]")) ? ee : null
+      var pk = {
+        childNodes: kk => lk("Node", kk, "childNodes"),
+        parentNode: kk => lk("Node", kk, "parentNode"),
+        parentElement: kk => lk("Node", kk, "parentElement"),
+        textContent: kk => lk("Node", kk, "textContent"),
+        isConnected(kk) {
+          if (void 0 === Sk) {
+            var Rk;
+            const kk = null === (Rk = Object.getOwnPropertyDescriptor(Ik("Node"), "isConnected")) || void 0 === Rk ? void 0 : Rk.get;
+            Sk = (null == kk ? void 0 : kk.toString().includes("[native code]")) ? kk : null
           }
-          return null == Se ? void 0 : Se.call(ee)
+          return null == Sk ? void 0 : Sk.call(kk)
         },
-        contains: (ee, Pe) => je("Node", ee, "contains")(Pe),
-        getRootNode: ee => je("Node", ee, "getRootNode")(),
-        host: ee => ee && "host" in ee ? Fe("ShadowRoot", ee, "host") : null,
-        styleSheets: ee => ee.styleSheets,
-        shadowRoot: ee => ee && "shadowRoot" in ee ? Fe("Element", ee, "shadowRoot") : null,
-        querySelector: (ee, Pe) => je("Element", ee, "querySelector")(Pe),
-        querySelectorAll: (ee, Pe) => je("Element", ee, "querySelectorAll")(Pe),
-        mutationObserver: Ke,
-        patch: ze
+        contains: (kk, Rk) => nk("Node", kk, "contains")(Rk),
+        getRootNode: kk => nk("Node", kk, "getRootNode")(),
+        host: kk => kk && "host" in kk ? lk("ShadowRoot", kk, "host") : null,
+        styleSheets: kk => kk.styleSheets,
+        shadowRoot: kk => kk && "shadowRoot" in kk ? lk("Element", kk, "shadowRoot") : null,
+        querySelector: (kk, Rk) => nk("Element", kk, "querySelector")(Rk),
+        querySelectorAll: (kk, Rk) => nk("Element", kk, "querySelectorAll")(Rk),
+        mutationObserver: Kk,
+        patch: ak
       };
 
-      function ke() {
+      function zk() {
         try {
           if ("undefined" != typeof performance && performance.now) return performance.now()
-        } catch (ee) {}
+        } catch (kk) {}
         return Date.now()
       }
-      var De = 0,
-        Je = 0;
+      var Fk = 0,
+        Hk = 0;
 
-      function ve() {
-        De += 1
+      function Zk() {
+        Fk += 1
       }
 
-      function pe() {
-        return De
+      function tk() {
+        return Fk
       }
 
-      function Ae(ee, Pe) {
-        return (Pe !== De || ee > 6e4) && (Je += 1, !0)
+      function Xk(kk, Rk) {
+        return (Rk !== Fk || kk > 6e4) && (Hk += 1, !0)
       }
-      var ne = 0,
-        Ue = 0,
-        we = 0,
-        Ee = {
+      var xk = 0,
+        Jk = 0,
+        Nk = 0,
+        vk = {
           durationMs: 0,
           stylesheetMs: 0,
           nodeCount: 0,
@@ -278,15 +278,15 @@ export const modules = {
           nonDeferrableCssRuleCount: 0,
           deferredStylesheetCount: 0
         },
-        Te = null,
-        oe = null,
-        ge = [],
-        Ge = 0,
-        re = 0,
-        Be = {
+        fk = null,
+        ik = null,
+        Vk = [],
+        sk = 0,
+        uk = 0,
+        Pk = {
           slowestBatchMs: 0
         },
-        Ce = {
+        mk = {
           deferredCount: 0,
           failedCount: 0,
           abandonedCount: 0,
@@ -294,1040 +294,1040 @@ export const modules = {
           slowestSliceMs: 0
         };
 
-      function fe(ee) {
-        var Pe;
-        (ne += 1) > 1 || (Ee = {
+      function hk(kk) {
+        var Rk;
+        (xk += 1) > 1 || (vk = {
           durationMs: 0,
           stylesheetMs: 0,
           nodeCount: 0,
           cssRuleCount: 0,
           nonDeferrableCssRuleCount: 0,
           deferredStylesheetCount: 0
-        }, ge = [], Ge = 0, oe = (Pe = ee) && Pe > 0 ? Pe : null, Ue = ke(), we = De)
+        }, Vk = [], sk = 0, ik = (Rk = kk) && Rk > 0 ? Rk : null, Jk = zk(), Nk = Fk)
       }
 
-      function Ie() {
-        return 0 === ne ? Te || {
+      function gk() {
+        return 0 === xk ? fk || {
           durationMs: 0,
           stylesheetMs: 0,
           nodeCount: 0,
           cssRuleCount: 0,
           nonDeferrableCssRuleCount: 0,
           deferredStylesheetCount: 0
-        } : (ne -= 1) > 0 ? Ee : (Ee.durationMs = ke() - Ue, Ee.deferredStylesheetCount = Ge, Ce.deferredCount += Ge, oe = null, Ae(Ee.durationMs, we) ? Ee : Te = Ee)
+        } : (xk -= 1) > 0 ? vk : (vk.durationMs = zk() - Jk, vk.deferredStylesheetCount = sk, mk.deferredCount += sk, ik = null, Xk(vk.durationMs, Nk) ? vk : fk = vk)
       }
 
-      function ie(ee, Pe, Ne) {
-        let Me = ee.length;
-        if (Ne >= 32) return Me;
-        for (let qe = 0; ee.length > qe; qe++) {
-          const ye = ee[qe];
+      function ek(kk, Rk, jk) {
+        let rk = kk.length;
+        if (jk >= 32) return rk;
+        for (let Yk = 0; kk.length > Yk; Yk++) {
+          const Qk = kk[Yk];
           try {
-            const ee = ye.cssRules;
-            if (ee && ee.length) Me += ie(ee, Pe, Ne + 1);
-            else if (Pe && ye.styleSheet) {
-              const ee = ye.styleSheet;
-              if (!Pe.has(ee)) {
-                Pe.add(ee);
-                const qe = ee.rules || ee.cssRules;
-                qe && (Me += ie(qe, Pe, Ne + 1))
+            const kk = Qk.cssRules;
+            if (kk && kk.length) rk += ek(kk, Rk, jk + 1);
+            else if (Rk && Qk.styleSheet) {
+              const kk = Qk.styleSheet;
+              if (!Rk.has(kk)) {
+                Rk.add(kk);
+                const Yk = kk.rules || kk.cssRules;
+                Yk && (rk += ek(Yk, Rk, jk + 1))
               }
             }
-          } catch (ee) {}
+          } catch (kk) {}
         }
-        return Me
+        return rk
       }
 
-      function Oe(ee) {
-        if (0 === ne) return;
-        const Pe = ie(ee, null, 0);
-        Ee.cssRuleCount += Pe, re > 0 && (Ee.nonDeferrableCssRuleCount += Pe)
+      function Wk(kk) {
+        if (0 === xk) return;
+        const Rk = ek(kk, null, 0);
+        vk.cssRuleCount += Rk, uk > 0 && (vk.nonDeferrableCssRuleCount += Rk)
       }
 
-      function ce(ee) {
-        re += 1;
+      function Ok(kk) {
+        uk += 1;
         try {
-          return ee()
+          return kk()
         } finally {
-          re -= 1
+          uk -= 1
         }
       }
 
-      function ae(ee) {
-        ne > 0 && (Ee.stylesheetMs += ee)
+      function Mk(kk) {
+        xk > 0 && (vk.stylesheetMs += kk)
       }
 
-      function be(ee) {
-        if (0 === ne || null === oe) return !1;
-        const Pe = Ee.cssRuleCount - Ee.nonDeferrableCssRuleCount;
-        return Pe >= oe || Pe + function(ee) {
+      function kR(kk) {
+        if (0 === xk || null === ik) return !1;
+        const Rk = vk.cssRuleCount - vk.nonDeferrableCssRuleCount;
+        return Rk >= ik || Rk + function(kk) {
           try {
-            const Pe = ee && (ee.rules || ee.cssRules);
-            if (!Pe) return 0;
-            const Ne = new WeakSet;
-            return Ne.add(ee), ie(Pe, Ne, 0)
-          } catch (ee) {
+            const Rk = kk && (kk.rules || kk.cssRules);
+            if (!Rk) return 0;
+            const jk = new WeakSet;
+            return jk.add(kk), ek(Rk, jk, 0)
+          } catch (kk) {
             return 0
           }
-        }(ee) > oe
+        }(kk) > ik
       }
 
-      function eP() {
-        const ee = ge;
-        return ge = [], ee
+      function RR() {
+        const kk = Vk;
+        return Vk = [], kk
       }
 
-      function PP() {
-        Ce.failedCount += 1
+      function jR() {
+        mk.failedCount += 1
       }
 
-      function NP(ee) {
-        ee > 0 && (Ce.abandonedCount += ee)
+      function rR(kk) {
+        kk > 0 && (mk.abandonedCount += kk)
       }
 
-      function MP(ee) {
-        return MP = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(ee) {
-          return typeof ee
-        } : function(ee) {
-          return ee && "function" == typeof Symbol && ee.constructor === Symbol && ee !== Symbol.prototype ? "symbol" : typeof ee
-        }, MP(ee)
+      function YR(kk) {
+        return YR = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(kk) {
+          return typeof kk
+        } : function(kk) {
+          return kk && "function" == typeof Symbol && kk.constructor === Symbol && kk !== Symbol.prototype ? "symbol" : typeof kk
+        }, YR(kk)
       }
 
-      function qP(ee, Pe, Ne) {
-        return (Pe = function(ee) {
-          var Pe = function(ee) {
-            if ("object" != MP(ee) || !ee) return ee;
-            var Pe = ee[Symbol.toPrimitive];
-            if (void 0 !== Pe) {
-              var Ne = Pe.call(ee, "string");
-              if ("object" != MP(Ne)) return Ne;
+      function QR(kk, Rk, jk) {
+        return (Rk = function(kk) {
+          var Rk = function(kk) {
+            if ("object" != YR(kk) || !kk) return kk;
+            var Rk = kk[Symbol.toPrimitive];
+            if (void 0 !== Rk) {
+              var jk = Rk.call(kk, "string");
+              if ("object" != YR(jk)) return jk;
               throw new TypeError("@@toPrimitive must return a primitive value.")
             }
-            return String(ee)
-          }(ee);
-          return "symbol" == MP(Pe) ? Pe : Pe + ""
-        }(Pe)) in ee ? Object.defineProperty(ee, Pe, {
-          value: Ne,
+            return String(kk)
+          }(kk);
+          return "symbol" == YR(Rk) ? Rk : Rk + ""
+        }(Rk)) in kk ? Object.defineProperty(kk, Rk, {
+          value: jk,
           enumerable: !0,
           configurable: !0,
           writable: !0
-        }) : ee[Pe] = Ne, ee
+        }) : kk[Rk] = jk, kk
       }
 
-      function yP(ee) {
-        return ee.nodeType === ee.ELEMENT_NODE
+      function wR(kk) {
+        return kk.nodeType === kk.ELEMENT_NODE
       }
 
-      function YP(ee) {
-        const Pe = ee && "host" in ee && "mode" in ee && We.host(ee) || null;
-        return Boolean(Pe && "shadowRoot" in Pe && We.shadowRoot(Pe) === ee)
+      function TR(kk) {
+        const Rk = kk && "host" in kk && "mode" in kk && pk.host(kk) || null;
+        return Boolean(Rk && "shadowRoot" in Rk && pk.shadowRoot(Rk) === kk)
       }
 
-      function tP(ee) {
-        return "[object ShadowRoot]" === {}.toString.call(ee)
+      function cR(kk) {
+        return "[object ShadowRoot]" === {}.toString.call(kk)
       }
 
-      function lP(ee) {
-        return ee.includes(" background-clip: text;") && !ee.includes(" -webkit-background-clip: text;") && (ee = ee.replace(/\sbackground-clip:\s*text;/g, " -webkit-background-clip: text; background-clip: text;")), ee
+      function yR(kk) {
+        return kk.includes(" background-clip: text;") && !kk.includes(" -webkit-background-clip: text;") && (kk = kk.replace(/\sbackground-clip:\s*text;/g, " -webkit-background-clip: text; background-clip: text;")), kk
       }
 
-      function sP(ee) {
+      function UR(kk) {
         const {
-          cssText: Pe
-        } = ee;
-        if (3 > Pe.split('"').length) return Pe;
-        const Ne = ["@import", `url(${JSON.stringify(ee.href)})`];
-        return "" === ee.layerName ? Ne.push("layer") : ee.layerName && Ne.push(`layer(${ee.layerName})`), ee.supportsText && Ne.push(`supports(${ee.supportsText})`), ee.media.length && Ne.push(ee.media.mediaText), Ne.join(" ") + ";"
+          cssText: Rk
+        } = kk;
+        if (3 > Rk.split('"').length) return Rk;
+        const jk = ["@import", `url(${JSON.stringify(kk.href)})`];
+        return "" === kk.layerName ? jk.push("layer") : kk.layerName && jk.push(`layer(${kk.layerName})`), kk.supportsText && jk.push(`supports(${kk.supportsText})`), kk.media.length && jk.push(kk.media.mediaText), jk.join(" ") + ";"
       }
-      var QP = 0;
+      var AR = 0;
 
-      function xP(ee) {
-        const Pe = 0 === QP,
-          Ne = Pe ? ke() : 0;
-        QP += 1;
+      function CR(kk) {
+        const Rk = 0 === AR,
+          jk = Rk ? zk() : 0;
+        AR += 1;
         try {
-          const Pe = ee.rules || ee.cssRules;
-          if (!Pe) return null;
-          Oe(Pe);
-          let Ne = ee.href;
-          return !Ne && ee.ownerNode && (Ne = ee.ownerNode.baseURI), lP(Array.from(Pe, (ee => RP(ee, Ne))).join(""))
-        } catch (ee) {
+          const Rk = kk.rules || kk.cssRules;
+          if (!Rk) return null;
+          Wk(Rk);
+          let jk = kk.href;
+          return !jk && kk.ownerNode && (jk = kk.ownerNode.baseURI), yR(Array.from(Rk, (kk => ER(kk, jk))).join(""))
+        } catch (kk) {
           return null
         } finally {
-          QP -= 1, Pe && ae(ke() - Ne)
+          AR -= 1, Rk && Mk(zk() - jk)
         }
       }
 
-      function RP(ee, Pe) {
-        if (mP(ee)) {
-          let Pe;
+      function ER(kk, Rk) {
+        if (LR(kk)) {
+          let Rk;
           try {
-            Pe = xP(ee.styleSheet) || sP(ee)
-          } catch (Ne) {
-            Pe = ee.cssText
+            Rk = CR(kk.styleSheet) || UR(kk)
+          } catch (jk) {
+            Rk = kk.cssText
           }
           try {
-            var Ne;
-            if (Pe && (null === (Ne = ee.styleSheet) || void 0 === Ne ? void 0 : Ne.href)) return DP(Pe, ee.styleSheet.href)
-          } catch (ee) {}
-          return Pe
+            var jk;
+            if (Rk && (null === (jk = kk.styleSheet) || void 0 === jk ? void 0 : jk.href)) return HR(Rk, kk.styleSheet.href)
+          } catch (kk) {}
+          return Rk
         } {
-          let Ne = ee.cssText;
-          return hP(ee) && ee.selectorText.includes(":") && (Ne = LP(Ne)), Pe ? DP(Ne, Pe) : Ne
+          let jk = kk.cssText;
+          return DR(kk) && kk.selectorText.includes(":") && (jk = GR(jk)), Rk ? HR(jk, Rk) : jk
         }
       }
 
-      function LP(ee) {
-        return ee.replace(/(\[(?:[\w-]+)[^\\])(:(?:[\w-]+)\])/gm, "$1\\$2")
+      function GR(kk) {
+        return kk.replace(/(\[(?:[\w-]+)[^\\])(:(?:[\w-]+)\])/gm, "$1\\$2")
       }
 
-      function mP(ee) {
-        return "styleSheet" in ee
+      function LR(kk) {
+        return "styleSheet" in kk
       }
 
-      function hP(ee) {
-        return "selectorText" in ee
+      function DR(kk) {
+        return "selectorText" in kk
       }
-      var uP = /^-?[A-Za-z_][\w-]*$/,
-        HP = /^-?[A-Za-z_][\w-]*(\.-?[A-Za-z_][\w-]*)*$/;
-      var XP = class {
+      var bR = /^-?[A-Za-z_][\w-]*$/,
+        BR = /^-?[A-Za-z_][\w-]*(\.-?[A-Za-z_][\w-]*)*$/;
+      var IR = class {
         constructor() {
-          qP(this, "idNodeMap", new Map), qP(this, "nodeMetaMap", new WeakMap)
+          QR(this, "idNodeMap", new Map), QR(this, "nodeMetaMap", new WeakMap)
         }
-        getId(ee) {
-          var Pe, Ne;
-          return ee && null !== (Pe = null === (Ne = this.getMeta(ee)) || void 0 === Ne ? void 0 : Ne.id) && void 0 !== Pe ? Pe : -1
+        getId(kk) {
+          var Rk, jk;
+          return kk && null !== (Rk = null === (jk = this.getMeta(kk)) || void 0 === jk ? void 0 : jk.id) && void 0 !== Rk ? Rk : -1
         }
-        WU(ee) {
-          return this.idNodeMap.get(ee) || null
+        JN(kk) {
+          return this.idNodeMap.get(kk) || null
         }
         getIds() {
           return Array.from(this.idNodeMap.keys())
         }
-        getMeta(ee) {
-          return this.nodeMetaMap.get(ee) || null
+        getMeta(kk) {
+          return this.nodeMetaMap.get(kk) || null
         }
-        removeNodeFromMap(ee) {
-          const Pe = this.getId(ee);
-          if (this.idNodeMap.delete(Pe), ee.childNodes && ee.childNodes.forEach((ee => this.removeNodeFromMap(ee))), yP(ee)) {
-            const Pe = We.shadowRoot(ee);
-            Pe && this.removeNodeFromMap(Pe), "IFRAME" === ee.nodeName && ee.contentDocument && this.removeNodeFromMap(ee.contentDocument)
+        removeNodeFromMap(kk) {
+          const Rk = this.getId(kk);
+          if (this.idNodeMap.delete(Rk), kk.childNodes && kk.childNodes.forEach((kk => this.removeNodeFromMap(kk))), wR(kk)) {
+            const Rk = pk.shadowRoot(kk);
+            Rk && this.removeNodeFromMap(Rk), "IFRAME" === kk.nodeName && kk.contentDocument && this.removeNodeFromMap(kk.contentDocument)
           }
         }
-        has(ee) {
-          return this.idNodeMap.has(ee)
+        has(kk) {
+          return this.idNodeMap.has(kk)
         }
-        hasNode(ee) {
-          return this.nodeMetaMap.has(ee)
+        hasNode(kk) {
+          return this.nodeMetaMap.has(kk)
         }
-        add(ee, Pe) {
-          this.idNodeMap.set(Pe.id, ee), this.nodeMetaMap.set(ee, Pe)
+        add(kk, Rk) {
+          this.idNodeMap.set(Rk.id, kk), this.nodeMetaMap.set(kk, Rk)
         }
-        replace(ee, Pe) {
-          const Ne = this.WU(ee);
-          if (Ne) {
-            const ee = this.nodeMetaMap.get(Ne);
-            ee && this.nodeMetaMap.set(Pe, ee)
+        replace(kk, Rk) {
+          const jk = this.JN(kk);
+          if (jk) {
+            const kk = this.nodeMetaMap.get(jk);
+            kk && this.nodeMetaMap.set(Rk, kk)
           }
-          this.idNodeMap.set(ee, Pe)
+          this.idNodeMap.set(kk, Rk)
         }
         reset() {
           this.idNodeMap = new Map, this.nodeMetaMap = new WeakMap
         }
       };
 
-      function dP(ee) {
+      function dR(kk) {
         let {
-          element: Pe,
-          maskInputOptions: Ne,
-          tagName: Me,
-          type: qe,
-          value: ye,
-          maskInputFn: Ye
-        } = ee, te = ye || "";
-        const le = qe && VP(qe);
-        return (Ne[Me.toLowerCase()] || le && Ne[le]) && (te = Ye ? Ye(te, Pe) : "*".repeat(te.length)), te
+          element: Rk,
+          maskInputOptions: jk,
+          tagName: rk,
+          type: Yk,
+          value: Qk,
+          maskInputFn: wk
+        } = kk, Tk = Qk || "";
+        const ck = Yk && lR(Yk);
+        return (jk[rk.toLowerCase()] || ck && jk[ck]) && (Tk = wk ? wk(Tk, Rk) : "*".repeat(Tk.length)), Tk
       }
 
-      function VP(ee) {
-        return ee.toLowerCase()
+      function lR(kk) {
+        return kk.toLowerCase()
       }
-      var FP = new Set(["rr_width", "rr_height", "rr_left", "rr_top", "rr_position", "rr_transform", "rr_display", "rr_scrollleft", "rr_scrolltop", "rr_mediastate", "rr_open_mode"]);
+      var SR = new Set(["rr_width", "rr_height", "rr_left", "rr_top", "rr_position", "rr_transform", "rr_display", "rr_scrollleft", "rr_scrolltop", "rr_mediastate", "rr_open_mode"]);
 
-      function SP(ee) {
+      function qR(kk) {
         let {
-          element: Pe,
-          name: Ne,
-          value: Me,
-          maskAllElementAttributes: qe,
-          maskAttributeFn: ye,
-          isGenerated: Ye = !1
-        } = ee;
-        return Me ? qe ? Ye && FP.has(VP(Ne)) ? Me : "*".repeat(Me.length) : ye ? ye(Ne, Me, Pe) : Me : Me
+          element: Rk,
+          name: jk,
+          value: rk,
+          maskAllElementAttributes: Yk,
+          maskAttributeFn: Qk,
+          isGenerated: wk = !1
+        } = kk;
+        return rk ? Yk ? wk && SR.has(lR(jk)) ? rk : "*".repeat(rk.length) : Qk ? Qk(jk, rk, Rk) : rk : rk
       }
-      var ZP = "__rrweb_original__";
+      var nR = "__rrweb_original__";
 
-      function jP(ee) {
+      function KR(kk) {
         try {
-          const Pe = ee.type;
-          return ee.hasAttribute("data-rr-is-password") ? "password" : Pe ? VP(Pe) : null
-        } catch (ee) {
+          const Rk = kk.type;
+          return kk.hasAttribute("data-rr-is-password") ? "password" : Rk ? lR(Rk) : null
+        } catch (kk) {
           return null
         }
       }
-      var KP = /url\((?:(')([^']*)'|(")(.*?)"|([^)]*))\)/gm,
-        zP = /^(?:[a-z+]+:)?\/\//i,
-        WP = /^www\..*/i,
-        kP = /^(data:)([^,]*),(.*)/i;
+      var aR = /url\((?:(')([^']*)'|(")(.*?)"|([^)]*))\)/gm,
+        pR = /^(?:[a-z+]+:)?\/\//i,
+        zR = /^www\..*/i,
+        FR = /^(data:)([^,]*),(.*)/i;
 
-      function DP(ee, Pe) {
-        return (ee || "").replace(KP, ((ee, Ne, Me, qe, ye, Ye) => {
-          const te = Me || ye || Ye,
-            le = Ne || qe || "";
-          if (!te) return ee;
-          if (zP.test(te) || WP.test(te)) return `url(${le}${te}${le})`;
-          if (kP.test(te)) return `url(${le}${te}${le})`;
-          if ("/" === te[0]) return `url(${le}${function(ee){let Pe="";return Pe=ee.indexOf("//")>-1?ee.split("/").slice(0,3).join("/"):ee.split("/")[0],Pe=Pe.split("?")[0],Pe}(Pe)+te}${le})`;
-          const se = Pe.split("/"),
-            Qe = te.split("/");
-          se.pop();
-          for (const Pe of Qe) "." !== Pe && (".." === Pe ? se.pop() : se.push(Pe));
-          return `url(${le}${se.join("/")}${le})`
+      function HR(kk, Rk) {
+        return (kk || "").replace(aR, ((kk, jk, rk, Yk, Qk, wk) => {
+          const Tk = rk || Qk || wk,
+            ck = jk || Yk || "";
+          if (!Tk) return kk;
+          if (pR.test(Tk) || zR.test(Tk)) return `url(${ck}${Tk}${ck})`;
+          if (FR.test(Tk)) return `url(${ck}${Tk}${ck})`;
+          if ("/" === Tk[0]) return `url(${ck}${function(kk){let Rk="";return Rk=kk.indexOf("//")>-1?kk.split("/").slice(0,3).join("/"):kk.split("/")[0],Rk=Rk.split("?")[0],Rk}(Rk)+Tk}${ck})`;
+          const yk = Rk.split("/"),
+            Uk = Tk.split("/");
+          yk.pop();
+          for (const Rk of Uk) "." !== Rk && (".." === Rk ? yk.pop() : yk.push(Rk));
+          return `url(${ck}${yk.join("/")}${ck})`
         }))
       }
-      var JP, vP, pP = new Map,
-        AP = 1,
-        nP = new RegExp("[^a-z0-9-_:]");
+      var ZR, oR, tR = new Map,
+        XR = 1,
+        xR = new RegExp("[^a-z0-9-_:]");
 
-      function UP() {
-        return AP++
+      function JR() {
+        return XR++
       }
-      var wP = !1,
-        EP = /^[^ \t\n\r\u000c]+/,
-        TP = /^[, \t\n\r\u000c]+/,
-        oP = new WeakMap;
+      var NR = !1,
+        vR = /^[^ \t\n\r\u000c]+/,
+        fR = /^[, \t\n\r\u000c]+/,
+        iR = new WeakMap;
 
-      function gP(ee, Pe) {
-        return Pe && "" !== Pe.trim() ? GP(ee, Pe) : Pe
-      }
-
-      function GP(ee, Pe) {
-        let Ne = oP.get(ee);
-        if (Ne || (Ne = ee.createElement("a"), oP.set(ee, Ne)), Pe) {
-          if (Pe.startsWith("blob:") || Pe.startsWith("data:")) return Pe
-        } else Pe = "";
-        return Ne.setAttribute("href", Pe), Ne.href
+      function VR(kk, Rk) {
+        return Rk && "" !== Rk.trim() ? sR(kk, Rk) : Rk
       }
 
-      function rP(ee, Pe) {
-        return (null == Pe ? void 0 : Pe.maxBase64ImageLength) ? function(ee, Pe) {
-          return Pe && ee.length > Pe ? "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogIDxkZWZzPgogICAgPHBhdHRlcm4gaWQ9InN0cmlwZXMiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiI+CiAgICAgIDxyZWN0IHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0iYmxhY2siLz4KICAgICAgPHBhdGggZD0iTTggMEgxNkwwIDE2VjhMOCAwWiIgZmlsbD0iIzJEMkQyRCIvPgogICAgICA8cGF0aCBkPSJNMTYgOFYxNkg4TDE2IDhaIiBmaWxsPSIjMkQyRDJEIi8+CiAgICA8L3BhdHRlcm4+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9InVybCgjc3RyaXBlcykiLz4KPC9zdmc+Cg==" : ee
-        }(ee, Pe.maxBase64ImageLength) : ee
+      function sR(kk, Rk) {
+        let jk = iR.get(kk);
+        if (jk || (jk = kk.createElement("a"), iR.set(kk, jk)), Rk) {
+          if (Rk.startsWith("blob:") || Rk.startsWith("data:")) return Rk
+        } else Rk = "";
+        return jk.setAttribute("href", Rk), jk.href
       }
 
-      function BP(ee, Pe, Ne, Me, qe, ye) {
-        if (!Me) return Me;
-        if ("src" === Ne || "href" === Ne && ("use" !== Pe || "#" !== Me[0])) {
-          if ("link" === Pe && qe) {
-            var Ye;
-            const ee = null === (Ye = qe.sheet) || void 0 === Ye ? void 0 : Ye.href;
-            if (ee) return ee
+      function uR(kk, Rk) {
+        return (null == Rk ? void 0 : Rk.maxBase64ImageLength) ? function(kk, Rk) {
+          return Rk && kk.length > Rk ? "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogIDxkZWZzPgogICAgPHBhdHRlcm4gaWQ9InN0cmlwZXMiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiI+CiAgICAgIDxyZWN0IHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0iYmxhY2siLz4KICAgICAgPHBhdGggZD0iTTggMEgxNkwwIDE2VjhMOCAwWiIgZmlsbD0iIzJEMkQyRCIvPgogICAgICA8cGF0aCBkPSJNMTYgOFYxNkg4TDE2IDhaIiBmaWxsPSIjMkQyRDJEIi8+CiAgICA8L3BhdHRlcm4+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9InVybCgjc3RyaXBlcykiLz4KPC9zdmc+Cg==" : kk
+        }(kk, Rk.maxBase64ImageLength) : kk
+      }
+
+      function PR(kk, Rk, jk, rk, Yk, Qk) {
+        if (!rk) return rk;
+        if ("src" === jk || "href" === jk && ("use" !== Rk || "#" !== rk[0])) {
+          if ("link" === Rk && Yk) {
+            var wk;
+            const kk = null === (wk = Yk.sheet) || void 0 === wk ? void 0 : wk.href;
+            if (kk) return kk
           }
-          const Ne = gP(ee, Me);
-          if (Ne.startsWith("data:")) {
-            if ("img" === Pe && qe) {
-              let ee = Ne;
-              return ((null == ye ? void 0 : ye.type) || void 0 !== (null == ye ? void 0 : ye.quality)) && (ee = function(ee, Pe, Ne, Me) {
-                if (1e5 > Pe.length) return Pe;
-                if (!ee.complete || 0 === ee.naturalWidth) return Pe;
-                if (ee.naturalWidth > 4096 || ee.naturalHeight > 4096) return Pe;
-                const qe = pP.get(Pe);
-                if (qe && qe.type === Ne && qe.quality === Me) return qe.result;
+          const jk = VR(kk, rk);
+          if (jk.startsWith("data:")) {
+            if ("img" === Rk && Yk) {
+              let kk = jk;
+              return ((null == Qk ? void 0 : Qk.type) || void 0 !== (null == Qk ? void 0 : Qk.quality)) && (kk = function(kk, Rk, jk, rk) {
+                if (1e5 > Rk.length) return Rk;
+                if (!kk.complete || 0 === kk.naturalWidth) return Rk;
+                if (kk.naturalWidth > 4096 || kk.naturalHeight > 4096) return Rk;
+                const Yk = tR.get(Rk);
+                if (Yk && Yk.type === jk && Yk.quality === rk) return Yk.result;
                 try {
-                  const qe = document.createElement("canvas");
-                  qe.width = ee.naturalWidth, qe.height = ee.naturalHeight;
-                  const ye = qe.getContext("2d");
-                  if (!ye) return Pe;
-                  ye.drawImage(ee, 0, 0);
-                  const Ye = qe.toDataURL(Ne || "image/webp", null != Me ? Me : .4),
-                    te = Pe.length > Ye.length ? Ye : Pe;
-                  if (pP.size >= 10) {
-                    const ee = pP.keys().next().value;
-                    void 0 !== ee && pP.delete(ee)
+                  const Yk = document.createElement("canvas");
+                  Yk.width = kk.naturalWidth, Yk.height = kk.naturalHeight;
+                  const Qk = Yk.getContext("2d");
+                  if (!Qk) return Rk;
+                  Qk.drawImage(kk, 0, 0);
+                  const wk = Yk.toDataURL(jk || "image/webp", null != rk ? rk : .4),
+                    Tk = Rk.length > wk.length ? wk : Rk;
+                  if (tR.size >= 10) {
+                    const kk = tR.keys().next().value;
+                    void 0 !== kk && tR.delete(kk)
                   }
-                  return pP.set(Pe, {
-                    type: Ne,
-                    quality: Me,
-                    result: te
-                  }), te
-                } catch (ee) {
-                  return Pe
+                  return tR.set(Rk, {
+                    type: jk,
+                    quality: rk,
+                    result: Tk
+                  }), Tk
+                } catch (kk) {
+                  return Rk
                 }
-              }(qe, Ne, ye.type, ye.quality)), rP(ee, ye)
+              }(Yk, jk, Qk.type, Qk.quality)), uR(kk, Qk)
             }
-            if ("image" === Pe) return rP(Ne, ye)
+            if ("image" === Rk) return uR(jk, Qk)
           }
-          return Ne
+          return jk
         }
-        if ("xlink:href" === Ne && "#" !== Me[0]) {
-          const Ne = gP(ee, Me);
-          return "image" === Pe && Ne.startsWith("data:") ? rP(Ne, ye) : Ne
+        if ("xlink:href" === jk && "#" !== rk[0]) {
+          const jk = VR(kk, rk);
+          return "image" === Rk && jk.startsWith("data:") ? uR(jk, Qk) : jk
         }
-        return "background" !== Ne || "table" !== Pe && "td" !== Pe && "th" !== Pe ? "srcset" === Ne ? function(ee, Pe) {
-          if ("" === Pe.trim()) return Pe;
-          let Ne = 0;
+        return "background" !== jk || "table" !== Rk && "td" !== Rk && "th" !== Rk ? "srcset" === jk ? function(kk, Rk) {
+          if ("" === Rk.trim()) return Rk;
+          let jk = 0;
 
-          function Me(ee) {
-            let Me;
-            const qe = ee.exec(Pe.substring(Ne));
-            return qe ? (Me = qe[0], Ne += Me.length, Me) : ""
+          function rk(kk) {
+            let rk;
+            const Yk = kk.exec(Rk.substring(jk));
+            return Yk ? (rk = Yk[0], jk += rk.length, rk) : ""
           }
-          const qe = [];
-          for (; Me(TP), Pe.length > Ne;) {
-            let ye = Me(EP);
-            if ("," === ye.slice(-1)) ye = gP(ee, ye.substring(0, ye.length - 1)), qe.push(ye);
+          const Yk = [];
+          for (; rk(fR), Rk.length > jk;) {
+            let Qk = rk(vR);
+            if ("," === Qk.slice(-1)) Qk = VR(kk, Qk.substring(0, Qk.length - 1)), Yk.push(Qk);
             else {
-              let Me = "";
-              ye = gP(ee, ye);
-              let Ye = !1;
+              let rk = "";
+              Qk = VR(kk, Qk);
+              let wk = !1;
               for (;;) {
-                const ee = Pe.charAt(Ne);
-                if ("" === ee) {
-                  qe.push((ye + Me).trim());
+                const kk = Rk.charAt(jk);
+                if ("" === kk) {
+                  Yk.push((Qk + rk).trim());
                   break
                 }
-                if (Ye) ")" === ee && (Ye = !1);
+                if (wk) ")" === kk && (wk = !1);
                 else {
-                  if ("," === ee) {
-                    Ne += 1, qe.push((ye + Me).trim());
+                  if ("," === kk) {
+                    jk += 1, Yk.push((Qk + rk).trim());
                     break
                   }
-                  "(" === ee && (Ye = !0)
+                  "(" === kk && (wk = !0)
                 }
-                Me += ee, Ne += 1
+                rk += kk, jk += 1
               }
             }
           }
-          return qe.join(", ")
-        }(ee, Me) : "style" === Ne ? DP(Me, GP(ee)) : "object" === Pe && "data" === Ne ? gP(ee, Me) : Me : gP(ee, Me)
+          return Yk.join(", ")
+        }(kk, rk) : "style" === jk ? HR(rk, sR(kk)) : "object" === Rk && "data" === jk ? VR(kk, rk) : rk : VR(kk, rk)
       }
 
-      function CP(ee, Pe, Ne) {
-        return ("video" === ee || "audio" === ee) && "autoplay" === VP(Pe)
+      function mR(kk, Rk, jk) {
+        return ("video" === kk || "audio" === kk) && "autoplay" === lR(Rk)
       }
 
-      function fP(ee) {
-        return "string" == typeof ee && VP(ee).split(/\s+/).includes("stylesheet")
+      function hR(kk) {
+        return "string" == typeof kk && lR(kk).split(/\s+/).includes("stylesheet")
       }
 
-      function IP(ee, Pe, Ne) {
-        if (!ee) return !1;
-        if (ee.nodeType !== ee.ELEMENT_NODE) return !!Ne && IP(We.parentNode(ee), Pe, Ne);
-        for (let Me = ee.classList.length; Me--;)
-          if (Pe.test(ee.classList[Me])) return !0;
-        return !!Ne && IP(We.parentNode(ee), Pe, Ne)
+      function gR(kk, Rk, jk) {
+        if (!kk) return !1;
+        if (kk.nodeType !== kk.ELEMENT_NODE) return !!jk && gR(pk.parentNode(kk), Rk, jk);
+        for (let rk = kk.classList.length; rk--;)
+          if (Rk.test(kk.classList[rk])) return !0;
+        return !!jk && gR(pk.parentNode(kk), Rk, jk)
       }
 
-      function iP(ee, Pe, Ne, Me) {
-        let qe;
-        if (yP(ee)) {
-          if (qe = ee, !We.childNodes(qe).length) return !1
+      function eR(kk, Rk, jk, rk) {
+        let Yk;
+        if (wR(kk)) {
+          if (Yk = kk, !pk.childNodes(Yk).length) return !1
         } else {
-          if (null === We.parentElement(ee)) return !1;
-          qe = We.parentElement(ee)
+          if (null === pk.parentElement(kk)) return !1;
+          Yk = pk.parentElement(kk)
         }
         try {
-          if ("string" == typeof Pe) {
-            if (Me) {
-              if (qe.closest(`.${Pe}`)) return !0
-            } else if (qe.classList.contains(Pe)) return !0
-          } else if (IP(qe, Pe, Me)) return !0;
-          if (Ne)
-            if (Me) {
-              if (qe.closest(Ne)) return !0
-            } else if (qe.matches(Ne)) return !0
-        } catch (ee) {}
+          if ("string" == typeof Rk) {
+            if (rk) {
+              if (Yk.closest(`.${Rk}`)) return !0
+            } else if (Yk.classList.contains(Rk)) return !0
+          } else if (gR(Yk, Rk, rk)) return !0;
+          if (jk)
+            if (rk) {
+              if (Yk.closest(jk)) return !0
+            } else if (Yk.matches(jk)) return !0
+        } catch (kk) {}
         return !1
       }
 
-      function OP(ee, Pe, Ne) {
-        const Me = ee.removeEventListener;
-        "function" == typeof Me && Me.call(ee, Pe, Ne)
+      function WR(kk, Rk, jk) {
+        const rk = kk.removeEventListener;
+        "function" == typeof rk && rk.call(kk, Rk, jk)
       }
-      var cP = new Map;
+      var OR = new Map;
 
-      function aP(ee, Pe) {
-        return Array.from(ee.styleSheets).find((ee => ee.href === Pe))
+      function MR(kk, Rk) {
+        return Array.from(kk.styleSheets).find((kk => kk.href === Rk))
       }
 
-      function bP(ee) {
-        return null == ee ? "" : ee.toLowerCase()
+      function kj(kk) {
+        return null == kk ? "" : kk.toLowerCase()
       }
-      var eN = !1,
-        PN = !1;
+      var Rj = !1,
+        jj = !1;
 
-      function NN(ee, Pe) {
+      function rj(kk, Rk) {
         const {
-          doc: Ne,
-          mirror: Me,
-          blockClass: qe,
-          blockSelector: ye,
-          maskTextClass: Ye,
-          maskTextSelector: te,
-          skipChild: le = !1,
-          inlineStylesheet: se = !0,
-          maskInputOptions: Qe = {},
-          maskTextFn: xe,
-          maskInputFn: Re,
-          maskAllElementAttributes: me = !1,
-          maskAttributeFn: he,
-          slimDOMOptions: ue,
-          dataURLOptions: He = {},
-          inlineImages: Xe = !1,
-          recordCanvas: de = !1,
-          canvasMaskingConfigured: Ve,
-          onSerialize: Fe,
-          onIframeLoad: Se,
-          iframeLoadTimeout: Ze = 5e3,
-          onIframeListenerRegistered: je,
-          onStylesheetLoad: Ke,
-          stylesheetLoadTimeout: ze = 5e3,
-          keepIframeSrcFn: ke = () => !1,
-          newlyAddedElement: De = !1,
-          depth: Je = 0,
-          maxDepth: ve = 50
-        } = Pe;
+          doc: jk,
+          mirror: rk,
+          blockClass: Yk,
+          blockSelector: Qk,
+          maskTextClass: wk,
+          maskTextSelector: Tk,
+          skipChild: ck = !1,
+          inlineStylesheet: yk = !0,
+          maskInputOptions: Uk = {},
+          maskTextFn: Ak,
+          maskInputFn: Ck,
+          maskAllElementAttributes: Gk = !1,
+          maskAttributeFn: Lk,
+          slimDOMOptions: Dk,
+          dataURLOptions: bk = {},
+          inlineImages: Bk = !1,
+          recordCanvas: Ik = !1,
+          canvasMaskingConfigured: dk,
+          onSerialize: lk,
+          onIframeLoad: Sk,
+          iframeLoadTimeout: qk = 5e3,
+          onIframeListenerRegistered: nk,
+          onStylesheetLoad: Kk,
+          stylesheetLoadTimeout: ak = 5e3,
+          keepIframeSrcFn: zk = () => !1,
+          newlyAddedElement: Fk = !1,
+          depth: Hk = 0,
+          maxDepth: Zk = 50
+        } = Rk;
         let {
-          needsMask: pe
-        } = Pe, {
-          preserveWhiteSpace: Ae = !0
-        } = Pe;
-        if (Je >= ve) return PN = !0, eN || (eN = !0, console.warn(`[rrweb-snapshot] DOM tree depth exceeded max depth of ${ve}. Children beyond this depth will not be recorded. This may indicate deeply nested DOM structures.`)), null;
-        pe || (pe = iP(ee, Ye, te, void 0 === pe)), ne > 0 && (Ee.nodeCount += 1);
-        const Ue = function(ee, Pe) {
+          needsMask: tk
+        } = Rk, {
+          preserveWhiteSpace: Xk = !0
+        } = Rk;
+        if (Hk >= Zk) return jj = !0, Rj || (Rj = !0, console.warn(`[rrweb-snapshot] DOM tree depth exceeded max depth of ${Zk}. Children beyond this depth will not be recorded. This may indicate deeply nested DOM structures.`)), null;
+        tk || (tk = eR(kk, wk, Tk, void 0 === tk)), xk > 0 && (vk.nodeCount += 1);
+        const Jk = function(kk, Rk) {
           const {
-            doc: Ne,
-            mirror: Me,
-            blockClass: qe,
-            blockSelector: ye,
-            needsMask: Ye,
-            inlineStylesheet: te,
-            maskInputOptions: le = {},
-            maskTextFn: se,
-            maskInputFn: Qe,
-            maskAllElementAttributes: xe = !1,
-            maskAttributeFn: Re,
-            dataURLOptions: me = {},
-            inlineImages: he,
-            recordCanvas: ue,
-            canvasMaskingConfigured: He,
-            keepIframeSrcFn: Xe,
-            newlyAddedElement: de = !1
-          } = Pe, Ve = function(ee, Pe) {
-            if (!Pe.hasNode(ee)) return;
-            const Ne = Pe.getId(ee);
-            return 1 === Ne ? void 0 : Ne
-          }(Ne, Me);
-          switch (ee.nodeType) {
-            case ee.DOCUMENT_NODE:
-              return "CSS1Compat" !== ee.compatMode ? {
-                type: Le.Document,
+            doc: jk,
+            mirror: rk,
+            blockClass: Yk,
+            blockSelector: Qk,
+            needsMask: wk,
+            inlineStylesheet: Tk,
+            maskInputOptions: ck = {},
+            maskTextFn: yk,
+            maskInputFn: Uk,
+            maskAllElementAttributes: Ak = !1,
+            maskAttributeFn: Ck,
+            dataURLOptions: Gk = {},
+            inlineImages: Lk,
+            recordCanvas: Dk,
+            canvasMaskingConfigured: bk,
+            keepIframeSrcFn: Bk,
+            newlyAddedElement: Ik = !1
+          } = Rk, dk = function(kk, Rk) {
+            if (!Rk.hasNode(kk)) return;
+            const jk = Rk.getId(kk);
+            return 1 === jk ? void 0 : jk
+          }(jk, rk);
+          switch (kk.nodeType) {
+            case kk.DOCUMENT_NODE:
+              return "CSS1Compat" !== kk.compatMode ? {
+                type: Ek.Document,
                 childNodes: [],
-                compatMode: ee.compatMode
+                compatMode: kk.compatMode
               } : {
-                type: Le.Document,
+                type: Ek.Document,
                 childNodes: []
               };
-            case ee.DOCUMENT_TYPE_NODE:
+            case kk.DOCUMENT_TYPE_NODE:
               return {
-                type: Le.DocumentType, name: ee.name, publicId: ee.publicId, systemId: ee.systemId, rootId: Ve
+                type: Ek.DocumentType, name: kk.name, publicId: kk.publicId, systemId: kk.systemId, rootId: dk
               };
-            case ee.ELEMENT_NODE:
-              return function(ee, Pe) {
+            case kk.ELEMENT_NODE:
+              return function(kk, Rk) {
                 const {
-                  doc: Ne,
-                  blockClass: Me,
-                  blockSelector: qe,
-                  inlineStylesheet: ye,
-                  maskInputOptions: Ye = {},
-                  maskInputFn: te,
-                  maskAllElementAttributes: le = !1,
-                  maskAttributeFn: se,
-                  dataURLOptions: Qe = {},
-                  inlineImages: xe,
-                  recordCanvas: Re,
-                  canvasMaskingConfigured: me,
-                  keepIframeSrcFn: he,
-                  newlyAddedElement: ue = !1,
-                  rootId: He
-                } = Pe, Xe = function(ee, Pe, Ne) {
+                  doc: jk,
+                  blockClass: rk,
+                  blockSelector: Yk,
+                  inlineStylesheet: Qk,
+                  maskInputOptions: wk = {},
+                  maskInputFn: Tk,
+                  maskAllElementAttributes: ck = !1,
+                  maskAttributeFn: yk,
+                  dataURLOptions: Uk = {},
+                  inlineImages: Ak,
+                  recordCanvas: Ck,
+                  canvasMaskingConfigured: Gk,
+                  keepIframeSrcFn: Lk,
+                  newlyAddedElement: Dk = !1,
+                  rootId: bk
+                } = Rk, Bk = function(kk, Rk, jk) {
                   try {
-                    if ("string" == typeof Pe) {
-                      if (ee.classList.contains(Pe)) return !0
+                    if ("string" == typeof Rk) {
+                      if (kk.classList.contains(Rk)) return !0
                     } else
-                      for (let Ne = ee.classList.length; Ne--;)
-                        if (Pe.test(ee.classList[Ne])) return !0;
-                    if (Ne) return ee.matches(Ne)
-                  } catch (ee) {}
+                      for (let jk = kk.classList.length; jk--;)
+                        if (Rk.test(kk.classList[jk])) return !0;
+                    if (jk) return kk.matches(jk)
+                  } catch (kk) {}
                   return !1
-                }(ee, Me, qe), de = function(ee) {
-                  if (ee instanceof HTMLFormElement) return "form";
-                  const Pe = VP(ee.tagName);
-                  return nP.test(Pe) ? "div" : Pe
-                }(ee), Ve = new Set;
-                let Fe = {};
-                const Se = ee.attributes.length;
-                for (let Le = 0; Se > Le; Le++) {
-                  const Pe = ee.attributes[Le];
-                  CP(de, Pe.name) || (Fe[Pe.name] = BP(Ne, de, VP(Pe.name), Pe.value, ee, Qe))
+                }(kk, rk, Yk), Ik = function(kk) {
+                  if (kk instanceof HTMLFormElement) return "form";
+                  const Rk = lR(kk.tagName);
+                  return xR.test(Rk) ? "div" : Rk
+                }(kk), dk = new Set;
+                let lk = {};
+                const Sk = kk.attributes.length;
+                for (let Ek = 0; Sk > Ek; Ek++) {
+                  const Rk = kk.attributes[Ek];
+                  mR(Ik, Rk.name) || (lk[Rk.name] = PR(jk, Ik, lR(Rk.name), Rk.value, kk, Uk))
                 }
-                if ("link" === de && ye && !Xe && fP(Fe.rel)) {
-                  let Pe = ee.sheet;
-                  if (!Pe) {
-                    const Me = function(ee) {
-                      return ee.href
-                    }(ee);
-                    Me && (Pe = aP(Ne, Me), !Pe && Me.includes(".css")) && (Pe = aP(Ne, window.location.origin + "/" + Me.replace(window.location.href, "")))
+                if ("link" === Ik && Qk && !Bk && hR(lk.rel)) {
+                  let Rk = kk.sheet;
+                  if (!Rk) {
+                    const rk = function(kk) {
+                      return kk.href
+                    }(kk);
+                    rk && (Rk = MR(jk, rk), !Rk && rk.includes(".css")) && (Rk = MR(jk, window.location.origin + "/" + rk.replace(window.location.href, "")))
                   }
-                  let Me = null;
-                  Pe && (be(Pe) ? ne > 0 && (ge.push(ee), Ge += 1) : Me = xP(Pe)), Me && (delete Fe.rel, delete Fe.href, Fe._cssText = Me)
+                  let rk = null;
+                  Rk && (kR(Rk) ? xk > 0 && (Vk.push(kk), sk += 1) : rk = CR(Rk)), rk && (delete lk.rel, delete lk.href, lk._cssText = rk)
                 }
-                var Ze;
-                if ("style" === de && ee.sheet && !(ee.innerText || We.textContent(ee) || "").trim().length) {
-                  const Pe = ce((() => xP(ee.sheet)));
-                  Pe && (Fe._cssText = Pe)
+                var qk;
+                if ("style" === Ik && kk.sheet && !(kk.innerText || pk.textContent(kk) || "").trim().length) {
+                  const Rk = Ok((() => CR(kk.sheet)));
+                  Rk && (lk._cssText = Rk)
                 }
-                if ("input" === de || "textarea" === de || "select" === de) {
-                  const Pe = ee.value,
-                    Ne = ee.checked;
-                  "radio" !== Fe.type && "checkbox" !== Fe.type && "submit" !== Fe.type && "button" !== Fe.type && Pe ? Fe.value = dP({
-                    element: ee,
-                    type: jP(ee),
-                    tagName: de,
-                    value: Pe,
-                    maskInputOptions: Ye,
-                    maskInputFn: te
-                  }) : Ne && (Fe.checked = Ne)
+                if ("input" === Ik || "textarea" === Ik || "select" === Ik) {
+                  const Rk = kk.value,
+                    jk = kk.checked;
+                  "radio" !== lk.type && "checkbox" !== lk.type && "submit" !== lk.type && "button" !== lk.type && Rk ? lk.value = dR({
+                    element: kk,
+                    type: KR(kk),
+                    tagName: Ik,
+                    value: Rk,
+                    maskInputOptions: wk,
+                    maskInputFn: Tk
+                  }) : jk && (lk.checked = jk)
                 }
-                if ("option" === de && (ee.selected && !Ye.select ? Fe.selected = !0 : delete Fe.selected), "dialog" === de && ee.open) {
+                if ("option" === Ik && (kk.selected && !wk.select ? lk.selected = !0 : delete lk.selected), "dialog" === Ik && kk.open) {
                   try {
-                    Fe.rr_open_mode = ee.matches("dialog:modal") ? "modal" : "non-modal"
-                  } catch (ee) {
-                    Fe.rr_open_mode = "modal", Fe.ph_rr_could_not_detect_modal = !0
+                    lk.rr_open_mode = kk.matches("dialog:modal") ? "modal" : "non-modal"
+                  } catch (kk) {
+                    lk.rr_open_mode = "modal", lk.ph_rr_could_not_detect_modal = !0
                   }
-                  Ve.add("rr_open_mode")
+                  dk.add("rr_open_mode")
                 }
-                if ("canvas" === de && Re && !(null == me ? void 0 : me())) try {
-                  if ("2d" === ee.__context)(function(ee) {
-                    const Pe = ee.getContext("2d");
-                    if (!Pe) return !0;
-                    for (let Ne = 0; ee.width > Ne; Ne += 50)
-                      for (let Me = 0; ee.height > Me; Me += 50) {
-                        const qe = Pe.getImageData,
-                          ye = ZP in qe ? qe[ZP] : qe;
-                        let Ye;
+                if ("canvas" === Ik && Ck && !(null == Gk ? void 0 : Gk())) try {
+                  if ("2d" === kk.__context)(function(kk) {
+                    const Rk = kk.getContext("2d");
+                    if (!Rk) return !0;
+                    for (let jk = 0; kk.width > jk; jk += 50)
+                      for (let rk = 0; kk.height > rk; rk += 50) {
+                        const Yk = Rk.getImageData,
+                          Qk = nR in Yk ? Yk[nR] : Yk;
+                        let wk;
                         try {
-                          Ye = ye.call(Pe, Ne, Me, Math.min(50, ee.width - Ne), Math.min(50, ee.height - Me))
-                        } catch (ee) {
+                          wk = Qk.call(Rk, jk, rk, Math.min(50, kk.width - jk), Math.min(50, kk.height - rk))
+                        } catch (kk) {
                           return !1
                         }
-                        if (new Uint32Array(Ye.data.buffer).some((ee => 0 !== ee))) return !1
+                        if (new Uint32Array(wk.data.buffer).some((kk => 0 !== kk))) return !1
                       }
                     return !0
-                  })(ee) || (Fe.rr_dataURL = ee.toDataURL(Qe.type, Qe.quality));
-                  else if (!("__context" in ee)) {
-                    const Pe = ee.toDataURL(Qe.type, Qe.quality),
-                      Me = Ne.createElement("canvas");
-                    Me.width = ee.width, Me.height = ee.height, Pe !== Me.toDataURL(Qe.type, Qe.quality) && (Fe.rr_dataURL = Pe)
+                  })(kk) || (lk.rr_dataURL = kk.toDataURL(Uk.type, Uk.quality));
+                  else if (!("__context" in kk)) {
+                    const Rk = kk.toDataURL(Uk.type, Uk.quality),
+                      rk = jk.createElement("canvas");
+                    rk.width = kk.width, rk.height = kk.height, Rk !== rk.toDataURL(Uk.type, Uk.quality) && (lk.rr_dataURL = Rk)
                   }
-                } catch (ee) {
-                  "SecurityError" === (null == (Ze = ee) ? void 0 : Ze.name) ? wP || (wP = !0, console.warn("Cannot read canvas pixels, so this canvas is left out of the recording. A cross-origin image or video drawn into it taints it.", Ze)): console.warn("Cannot read canvas pixels, so this canvas is left out of the recording.", Ze)
+                } catch (kk) {
+                  "SecurityError" === (null == (qk = kk) ? void 0 : qk.name) ? NR || (NR = !0, console.warn("Cannot read canvas pixels, so this canvas is left out of the recording. A cross-origin image or video drawn into it taints it.", qk)): console.warn("Cannot read canvas pixels, so this canvas is left out of the recording.", qk)
                 }
-                let je, Ke = !1;
-                if ("img" === de && xe) {
-                  JP || (JP = Ne.createElement("canvas"), vP = JP.getContext("2d"));
-                  const Pe = ee,
-                    Me = Pe.currentSrc || Pe.getAttribute("src") || "<unknown-src>",
-                    qe = Pe.crossOrigin,
-                    ye = (Pe, Ne) => Ke ? SP({
-                      element: ee,
-                      name: Pe,
-                      value: Ne,
-                      maskAllElementAttributes: le,
-                      maskAttributeFn: se
-                    }) : Ne,
-                    Ye = () => {
-                      OP(Pe, "load", Ye);
+                let nk, Kk = !1;
+                if ("img" === Ik && Ak) {
+                  ZR || (ZR = jk.createElement("canvas"), oR = ZR.getContext("2d"));
+                  const Rk = kk,
+                    rk = Rk.currentSrc || Rk.getAttribute("src") || "<unknown-src>",
+                    Yk = Rk.crossOrigin,
+                    Qk = (Rk, jk) => Kk ? qR({
+                      element: kk,
+                      name: Rk,
+                      value: jk,
+                      maskAllElementAttributes: ck,
+                      maskAttributeFn: yk
+                    }) : jk,
+                    wk = () => {
+                      WR(Rk, "load", wk);
                       try {
-                        JP.width = Pe.naturalWidth, JP.height = Pe.naturalHeight, vP.drawImage(Pe, 0, 0);
-                        const ee = JP.toDataURL(Qe.type, Qe.quality);
-                        Fe.rr_dataURL = ye("rr_dataURL", ee)
-                      } catch (ee) {
-                        if ("anonymous" !== Pe.crossOrigin) return Pe.crossOrigin = "anonymous", void(Pe.complete && 0 !== Pe.naturalWidth ? Ye() : Pe.addEventListener("load", Ye));
-                        console.warn(`Cannot inline img src=${Me}! Error: ${ee}`)
+                        ZR.width = Rk.naturalWidth, ZR.height = Rk.naturalHeight, oR.drawImage(Rk, 0, 0);
+                        const kk = ZR.toDataURL(Uk.type, Uk.quality);
+                        lk.rr_dataURL = Qk("rr_dataURL", kk)
+                      } catch (kk) {
+                        if ("anonymous" !== Rk.crossOrigin) return Rk.crossOrigin = "anonymous", void(Rk.complete && 0 !== Rk.naturalWidth ? wk() : Rk.addEventListener("load", wk));
+                        console.warn(`Cannot inline img src=${rk}! Error: ${kk}`)
                       }
-                      "anonymous" === Pe.crossOrigin && (qe ? Fe.crossOrigin = ye("crossOrigin", qe) : Pe.removeAttribute("crossorigin"))
+                      "anonymous" === Rk.crossOrigin && (Yk ? lk.crossOrigin = Qk("crossOrigin", Yk) : Rk.removeAttribute("crossorigin"))
                     };
-                  Pe.complete && 0 !== Pe.naturalWidth ? Ye() : Pe.addEventListener("load", Ye)
+                  Rk.complete && 0 !== Rk.naturalWidth ? wk() : Rk.addEventListener("load", wk)
                 }
-                if ("audio" === de || "video" === de) {
-                  const Pe = Fe;
-                  Pe.rr_mediaState = ee.paused ? "paused" : "played", Ve.add("rr_mediaState"), Pe.rr_mediaCurrentTime = ee.currentTime, Pe.rr_mediaPlaybackRate = ee.playbackRate, Pe.rr_mediaMuted = ee.muted, Pe.rr_mediaLoop = ee.loop, Pe.rr_mediaVolume = ee.volume
+                if ("audio" === Ik || "video" === Ik) {
+                  const Rk = lk;
+                  Rk.rr_mediaState = kk.paused ? "paused" : "played", dk.add("rr_mediaState"), Rk.rr_mediaCurrentTime = kk.currentTime, Rk.rr_mediaPlaybackRate = kk.playbackRate, Rk.rr_mediaMuted = kk.muted, Rk.rr_mediaLoop = kk.loop, Rk.rr_mediaVolume = kk.volume
                 }
-                if (ue || (ee.scrollLeft && (Fe.rr_scrollLeft = ee.scrollLeft), ee.scrollTop && (Fe.rr_scrollTop = ee.scrollTop)), Xe) {
-                  var ze, ke, De;
+                if (Dk || (kk.scrollLeft && (lk.rr_scrollLeft = kk.scrollLeft), kk.scrollTop && (lk.rr_scrollTop = kk.scrollTop)), Bk) {
+                  var ak, zk, Fk;
                   const {
-                    width: Pe,
-                    height: Me,
-                    left: qe,
-                    top: ye
-                  } = ee.getBoundingClientRect(), Ye = null === (ze = Ne.defaultView) || void 0 === ze ? void 0 : ze.getComputedStyle(ee);
-                  Fe = {
-                    class: Fe.class,
-                    rr_width: `${Pe}px`,
-                    rr_height: `${Me}px`,
-                    rr_left: `${Math.floor(qe+((null===(ke=Ne.defaultView)||void 0===ke?void 0:ke.scrollX)||0))}px`,
-                    rr_top: `${Math.floor(ye+((null===(De=Ne.defaultView)||void 0===De?void 0:De.scrollY)||0))}px`
-                  }, Ve.add("rr_width"), Ve.add("rr_height"), Ve.add("rr_left"), Ve.add("rr_top"), Ye && (Fe.rr_position = Ye.position || "static", Ve.add("rr_position"), Ye.transform && "none" !== Ye.transform && (Fe.rr_transform = Ye.transform, Ve.add("rr_transform")), Ye.display && Ye.display.startsWith("inline") && (Fe.rr_display = Ye.display, Ve.add("rr_display")))
+                    width: Rk,
+                    height: rk,
+                    left: Yk,
+                    top: Qk
+                  } = kk.getBoundingClientRect(), wk = null === (ak = jk.defaultView) || void 0 === ak ? void 0 : ak.getComputedStyle(kk);
+                  lk = {
+                    class: lk.class,
+                    rr_width: `${Rk}px`,
+                    rr_height: `${rk}px`,
+                    rr_left: `${Math.floor(Yk+((null===(zk=jk.defaultView)||void 0===zk?void 0:zk.scrollX)||0))}px`,
+                    rr_top: `${Math.floor(Qk+((null===(Fk=jk.defaultView)||void 0===Fk?void 0:Fk.scrollY)||0))}px`
+                  }, dk.add("rr_width"), dk.add("rr_height"), dk.add("rr_left"), dk.add("rr_top"), wk && (lk.rr_position = wk.position || "static", dk.add("rr_position"), wk.transform && "none" !== wk.transform && (lk.rr_transform = wk.transform, dk.add("rr_transform")), wk.display && wk.display.startsWith("inline") && (lk.rr_display = wk.display, dk.add("rr_display")))
                 }
-                if ("iframe" !== de || he(Fe.src) || (ee.contentDocument || (Fe.rr_src = Fe.src), delete Fe.src), le || se)
-                  for (const [Le, We] of Object.entries(Fe)) "string" != typeof We && null !== We || (Fe[Le] = SP({
-                    element: ee,
-                    name: Le,
-                    value: We,
-                    maskAllElementAttributes: le,
-                    maskAttributeFn: se,
-                    isGenerated: Ve.has(Le)
+                if ("iframe" !== Ik || Lk(lk.src) || (kk.contentDocument || (lk.rr_src = lk.src), delete lk.src), ck || yk)
+                  for (const [Ek, pk] of Object.entries(lk)) "string" != typeof pk && null !== pk || (lk[Ek] = qR({
+                    element: kk,
+                    name: Ek,
+                    value: pk,
+                    maskAllElementAttributes: ck,
+                    maskAttributeFn: yk,
+                    isGenerated: dk.has(Ek)
                   }));
-                Ke = !0;
+                Kk = !0;
                 try {
-                  customElements.get(de) && (je = !0)
-                } catch (ee) {}
+                  customElements.get(Ik) && (nk = !0)
+                } catch (kk) {}
                 return {
-                  type: Le.Element,
-                  tagName: de,
-                  attributes: Fe,
+                  type: Ek.Element,
+                  tagName: Ik,
+                  attributes: lk,
                   childNodes: [],
-                  isSVG: (Je = ee, Boolean("svg" === Je.tagName || Je.ownerSVGElement) || void 0),
-                  needBlock: Xe,
-                  rootId: He,
-                  isCustom: je
+                  isSVG: (Hk = kk, Boolean("svg" === Hk.tagName || Hk.ownerSVGElement) || void 0),
+                  needBlock: Bk,
+                  rootId: bk,
+                  isCustom: nk
                 };
-                var Je
-              }(ee, {
-                doc: Ne,
-                blockClass: qe,
-                blockSelector: ye,
-                inlineStylesheet: te,
-                maskInputOptions: le,
-                maskInputFn: Qe,
-                maskAllElementAttributes: xe,
-                maskAttributeFn: Re,
-                dataURLOptions: me,
-                inlineImages: he,
-                recordCanvas: ue,
-                canvasMaskingConfigured: He,
-                keepIframeSrcFn: Xe,
-                newlyAddedElement: de,
-                rootId: Ve
+                var Hk
+              }(kk, {
+                doc: jk,
+                blockClass: Yk,
+                blockSelector: Qk,
+                inlineStylesheet: Tk,
+                maskInputOptions: ck,
+                maskInputFn: Uk,
+                maskAllElementAttributes: Ak,
+                maskAttributeFn: Ck,
+                dataURLOptions: Gk,
+                inlineImages: Lk,
+                recordCanvas: Dk,
+                canvasMaskingConfigured: bk,
+                keepIframeSrcFn: Bk,
+                newlyAddedElement: Ik,
+                rootId: dk
               });
-            case ee.TEXT_NODE:
-              return function(ee, Pe) {
+            case kk.TEXT_NODE:
+              return function(kk, Rk) {
                 const {
-                  needsMask: Ne,
-                  maskTextFn: Me,
-                  rootId: qe
-                } = Pe, ye = We.parentNode(ee), Ye = ye && ye.tagName;
-                let te = We.textContent(ee);
-                const le = "STYLE" === Ye || void 0,
-                  se = "SCRIPT" === Ye || void 0;
-                if (le && te) {
+                  needsMask: jk,
+                  maskTextFn: rk,
+                  rootId: Yk
+                } = Rk, Qk = pk.parentNode(kk), wk = Qk && Qk.tagName;
+                let Tk = pk.textContent(kk);
+                const ck = "STYLE" === wk || void 0,
+                  yk = "SCRIPT" === wk || void 0;
+                if (ck && Tk) {
                   try {
-                    var Qe;
-                    if (ee.nextSibling || ee.previousSibling);
-                    else if (be(ye.sheet));
-                    else if (null === (Qe = ye.sheet) || void 0 === Qe ? void 0 : Qe.cssRules) {
-                      const ee = xP(ye.sheet);
-                      ee && !/(?:^|[\s;{}])-?[a-zA-Z][\w-]*\s*:\s*;/.test(ee) && (te = ee)
+                    var Uk;
+                    if (kk.nextSibling || kk.previousSibling);
+                    else if (kR(Qk.sheet));
+                    else if (null === (Uk = Qk.sheet) || void 0 === Uk ? void 0 : Uk.cssRules) {
+                      const kk = CR(Qk.sheet);
+                      kk && !/(?:^|[\s;{}])-?[a-zA-Z][\w-]*\s*:\s*;/.test(kk) && (Tk = kk)
                     }
-                  } catch (Pe) {
-                    console.warn(`Cannot get CSS styles from text's parentNode. Error: ${Pe}`, ee)
+                  } catch (Rk) {
+                    console.warn(`Cannot get CSS styles from text's parentNode. Error: ${Rk}`, kk)
                   }
-                  te = DP(te, GP(Pe.doc))
+                  Tk = HR(Tk, sR(Rk.doc))
                 }
-                return se && (te = "SCRIPT_PLACEHOLDER"), !le && !se && te && Ne && (te = Me ? Me(te, We.parentElement(ee)) : te.replace(/[\S]/g, "*")), {
-                  type: Le.Text,
-                  textContent: te || "",
-                  isStyle: le,
-                  rootId: qe
+                return yk && (Tk = "SCRIPT_PLACEHOLDER"), !ck && !yk && Tk && jk && (Tk = rk ? rk(Tk, pk.parentElement(kk)) : Tk.replace(/[\S]/g, "*")), {
+                  type: Ek.Text,
+                  textContent: Tk || "",
+                  isStyle: ck,
+                  rootId: Yk
                 }
-              }(ee, {
-                doc: Ne,
-                needsMask: Ye,
-                maskTextFn: se,
-                rootId: Ve
+              }(kk, {
+                doc: jk,
+                needsMask: wk,
+                maskTextFn: yk,
+                rootId: dk
               });
-            case ee.CDATA_SECTION_NODE:
+            case kk.CDATA_SECTION_NODE:
               return {
-                type: Le.CDATA, textContent: "", rootId: Ve
+                type: Ek.CDATA, textContent: "", rootId: dk
               };
-            case ee.COMMENT_NODE:
+            case kk.COMMENT_NODE:
               return {
-                type: Le.Comment, textContent: We.textContent(ee) || "", rootId: Ve
+                type: Ek.Comment, textContent: pk.textContent(kk) || "", rootId: dk
               };
             default:
               return !1
           }
-        }(ee, {
-          doc: Ne,
-          mirror: Me,
-          blockClass: qe,
-          blockSelector: ye,
-          needsMask: pe,
-          inlineStylesheet: se,
-          maskInputOptions: Qe,
-          maskTextFn: xe,
-          maskInputFn: Re,
-          maskAllElementAttributes: me,
-          maskAttributeFn: he,
-          dataURLOptions: He,
-          inlineImages: Xe,
-          recordCanvas: de,
-          canvasMaskingConfigured: Ve,
-          keepIframeSrcFn: ke,
-          newlyAddedElement: De
+        }(kk, {
+          doc: jk,
+          mirror: rk,
+          blockClass: Yk,
+          blockSelector: Qk,
+          needsMask: tk,
+          inlineStylesheet: yk,
+          maskInputOptions: Uk,
+          maskTextFn: Ak,
+          maskInputFn: Ck,
+          maskAllElementAttributes: Gk,
+          maskAttributeFn: Lk,
+          dataURLOptions: bk,
+          inlineImages: Bk,
+          recordCanvas: Ik,
+          canvasMaskingConfigured: dk,
+          keepIframeSrcFn: zk,
+          newlyAddedElement: Fk
         });
-        if (!Ue) return console.warn(ee, "not serialized"), null;
-        let we;
-        we = Me.hasNode(ee) ? Me.getId(ee) : function(ee, Pe) {
-          if (Pe.comment && ee.type === Le.Comment) return !0;
-          if (ee.type === Le.Element) {
-            if (Pe.script && ("script" === ee.tagName || "link" === ee.tagName && ("preload" === ee.attributes.rel && "script" === ee.attributes.as || "modulepreload" === ee.attributes.rel) || "link" === ee.tagName && "prefetch" === ee.attributes.rel && "string" == typeof ee.attributes.href && "js" === function(ee) {
-                var Pe;
-                let Ne;
+        if (!Jk) return console.warn(kk, "not serialized"), null;
+        let Nk;
+        Nk = rk.hasNode(kk) ? rk.getId(kk) : function(kk, Rk) {
+          if (Rk.comment && kk.type === Ek.Comment) return !0;
+          if (kk.type === Ek.Element) {
+            if (Rk.script && ("script" === kk.tagName || "link" === kk.tagName && ("preload" === kk.attributes.rel && "script" === kk.attributes.as || "modulepreload" === kk.attributes.rel) || "link" === kk.tagName && "prefetch" === kk.attributes.rel && "string" == typeof kk.attributes.href && "js" === function(kk) {
+                var Rk;
+                let jk;
                 try {
-                  Ne = new URL(ee, window.location.href)
-                } catch (ee) {
+                  jk = new URL(kk, window.location.href)
+                } catch (kk) {
                   return null
                 }
-                const Me = Ne.pathname.match(/\.([0-9a-z]+)(?:$)/i);
-                return null !== (Pe = null == Me ? void 0 : Me[1]) && void 0 !== Pe ? Pe : null
-              }(ee.attributes.href))) return !0;
-            if (Pe.headFavicon && ("link" === ee.tagName && "shortcut icon" === ee.attributes.rel || "meta" === ee.tagName && (bP(ee.attributes.name).match(/^msapplication-tile(image|color)$/) || "application-name" === bP(ee.attributes.name) || ["icon", "apple-touch-icon", "shortcut icon"].includes(bP(ee.attributes.rel))))) return !0;
-            if ("meta" === ee.tagName) {
-              if (Pe.headMetaDescKeywords && bP(ee.attributes.name).match(/^description|keywords$/)) return !0;
-              if (Pe.headMetaSocial && (bP(ee.attributes.property).match(/^(og|twitter|fb):/) || bP(ee.attributes.name).match(/^(og|twitter):/) || "pinterest" === bP(ee.attributes.name))) return !0;
-              if (Pe.headMetaRobots && ["robots", "googlebot", "bingbot"].includes(bP(ee.attributes.name))) return !0;
-              if (Pe.headMetaHttpEquiv && void 0 !== ee.attributes["http-equiv"]) return !0;
-              if (Pe.headMetaAuthorship && (["author", "generator", "framework", "publisher", "progid"].includes(bP(ee.attributes.name)) || bP(ee.attributes.property).match(/^article:/) || bP(ee.attributes.property).match(/^product:/))) return !0;
-              if (Pe.headMetaVerification && ["google-site-verification", "yandex-verification", "csrf-token", "p:domain_verify", "verify-v1", "verification", "shopify-checkout-api-token"].includes(bP(ee.attributes.name))) return !0
+                const rk = jk.pathname.match(/\.([0-9a-z]+)(?:$)/i);
+                return null !== (Rk = null == rk ? void 0 : rk[1]) && void 0 !== Rk ? Rk : null
+              }(kk.attributes.href))) return !0;
+            if (Rk.headFavicon && ("link" === kk.tagName && "shortcut icon" === kk.attributes.rel || "meta" === kk.tagName && (kj(kk.attributes.name).match(/^msapplication-tile(image|color)$/) || "application-name" === kj(kk.attributes.name) || ["icon", "apple-touch-icon", "shortcut icon"].includes(kj(kk.attributes.rel))))) return !0;
+            if ("meta" === kk.tagName) {
+              if (Rk.headMetaDescKeywords && kj(kk.attributes.name).match(/^description|keywords$/)) return !0;
+              if (Rk.headMetaSocial && (kj(kk.attributes.property).match(/^(og|twitter|fb):/) || kj(kk.attributes.name).match(/^(og|twitter):/) || "pinterest" === kj(kk.attributes.name))) return !0;
+              if (Rk.headMetaRobots && ["robots", "googlebot", "bingbot"].includes(kj(kk.attributes.name))) return !0;
+              if (Rk.headMetaHttpEquiv && void 0 !== kk.attributes["http-equiv"]) return !0;
+              if (Rk.headMetaAuthorship && (["author", "generator", "framework", "publisher", "progid"].includes(kj(kk.attributes.name)) || kj(kk.attributes.property).match(/^article:/) || kj(kk.attributes.property).match(/^product:/))) return !0;
+              if (Rk.headMetaVerification && ["google-site-verification", "yandex-verification", "csrf-token", "p:domain_verify", "verify-v1", "verification", "shopify-checkout-api-token"].includes(kj(kk.attributes.name))) return !0
             }
           }
           return !1
-        }(Ue, ue) || !Ae && Ue.type === Le.Text && !Ue.isStyle && !Ue.textContent.replace(/^\s+|\s+$/gm, "").length ? -2 : UP();
-        const Te = Object.assign(Ue, {
-          id: we
+        }(Jk, Dk) || !Xk && Jk.type === Ek.Text && !Jk.isStyle && !Jk.textContent.replace(/^\s+|\s+$/gm, "").length ? -2 : JR();
+        const fk = Object.assign(Jk, {
+          id: Nk
         });
-        if (Me.add(ee, Te), -2 === we) return null;
-        Fe && Fe(ee);
-        let oe = !le;
-        if (Te.type === Le.Element) {
-          oe = oe && !Te.needBlock, delete Te.needBlock;
-          const Pe = We.shadowRoot(ee);
-          Pe && tP(Pe) && (Te.isShadowHost = !0)
+        if (rk.add(kk, fk), -2 === Nk) return null;
+        lk && lk(kk);
+        let ik = !ck;
+        if (fk.type === Ek.Element) {
+          ik = ik && !fk.needBlock, delete fk.needBlock;
+          const Rk = pk.shadowRoot(kk);
+          Rk && cR(Rk) && (fk.isShadowHost = !0)
         }
-        if ((Te.type === Le.Document || Te.type === Le.Element) && oe) {
-          ue.headWhitespace && Te.type === Le.Element && "head" === Te.tagName && (Ae = !1);
-          const Pe = {
-            doc: Ne,
-            mirror: Me,
-            blockClass: qe,
-            blockSelector: ye,
-            needsMask: pe,
-            maskTextClass: Ye,
-            maskTextSelector: te,
-            skipChild: le,
-            inlineStylesheet: se,
-            maskInputOptions: Qe,
-            maskTextFn: xe,
-            maskInputFn: Re,
-            maskAllElementAttributes: me,
-            maskAttributeFn: he,
-            slimDOMOptions: ue,
-            dataURLOptions: He,
-            inlineImages: Xe,
-            recordCanvas: de,
-            canvasMaskingConfigured: Ve,
-            preserveWhiteSpace: Ae,
-            onSerialize: Fe,
-            onIframeLoad: Se,
-            iframeLoadTimeout: Ze,
-            onIframeListenerRegistered: je,
-            onStylesheetLoad: Ke,
-            stylesheetLoadTimeout: ze,
-            keepIframeSrcFn: ke,
-            depth: Je + 1,
-            maxDepth: ve
+        if ((fk.type === Ek.Document || fk.type === Ek.Element) && ik) {
+          Dk.headWhitespace && fk.type === Ek.Element && "head" === fk.tagName && (Xk = !1);
+          const Rk = {
+            doc: jk,
+            mirror: rk,
+            blockClass: Yk,
+            blockSelector: Qk,
+            needsMask: tk,
+            maskTextClass: wk,
+            maskTextSelector: Tk,
+            skipChild: ck,
+            inlineStylesheet: yk,
+            maskInputOptions: Uk,
+            maskTextFn: Ak,
+            maskInputFn: Ck,
+            maskAllElementAttributes: Gk,
+            maskAttributeFn: Lk,
+            slimDOMOptions: Dk,
+            dataURLOptions: bk,
+            inlineImages: Bk,
+            recordCanvas: Ik,
+            canvasMaskingConfigured: dk,
+            preserveWhiteSpace: Xk,
+            onSerialize: lk,
+            onIframeLoad: Sk,
+            iframeLoadTimeout: qk,
+            onIframeListenerRegistered: nk,
+            onStylesheetLoad: Kk,
+            stylesheetLoadTimeout: ak,
+            keepIframeSrcFn: zk,
+            depth: Hk + 1,
+            maxDepth: Zk
           };
-          if (Te.type === Le.Element && "textarea" === Te.tagName && void 0 !== Te.attributes.value);
+          if (fk.type === Ek.Element && "textarea" === fk.tagName && void 0 !== fk.attributes.value);
           else
-            for (const Ne of Array.from(We.childNodes(ee))) {
-              const ee = NN(Ne, Pe);
-              ee && Te.childNodes.push(ee)
+            for (const jk of Array.from(pk.childNodes(kk))) {
+              const kk = rj(jk, Rk);
+              kk && fk.childNodes.push(kk)
             }
-          let De = null;
-          if (yP(ee) && (De = We.shadowRoot(ee)))
-            for (const ee of Array.from(We.childNodes(De))) {
-              const Ne = NN(ee, Pe);
-              Ne && (tP(De) && (Ne.isShadow = !0), Te.childNodes.push(Ne))
+          let Fk = null;
+          if (wR(kk) && (Fk = pk.shadowRoot(kk)))
+            for (const kk of Array.from(pk.childNodes(Fk))) {
+              const jk = rj(kk, Rk);
+              jk && (cR(Fk) && (jk.isShadow = !0), fk.childNodes.push(jk))
             }
         }
-        const re = We.parentNode(ee);
-        if (re && YP(re) && tP(re) && (Te.isShadow = !0), Te.type === Le.Element && "iframe" === Te.tagName) {
-          const Pe = function(ee, Pe, Ne) {
-            const Me = () => {},
-              qe = ee.contentWindow;
-            if (!qe) return Me;
-            let ye;
+        const uk = pk.parentNode(kk);
+        if (uk && TR(uk) && cR(uk) && (fk.isShadow = !0), fk.type === Ek.Element && "iframe" === fk.tagName) {
+          const Rk = function(kk, Rk, jk) {
+            const rk = () => {},
+              Yk = kk.contentWindow;
+            if (!Yk) return rk;
+            let Qk;
             try {
-              ye = qe.document.readyState
-            } catch (ee) {
-              return Me
+              Qk = Yk.document.readyState
+            } catch (kk) {
+              return rk
             }
-            const Ye = () => Pe();
-            if ("complete" !== ye) {
-              let Me = !1,
-                qe = null;
-              const ye = () => {
-                  Me || (Me = !0, null !== qe && (clearTimeout(qe), qe = null), OP(ee, "load", te), ee.addEventListener("load", Ye), Pe())
+            const wk = () => Rk();
+            if ("complete" !== Qk) {
+              let rk = !1,
+                Yk = null;
+              const Qk = () => {
+                  rk || (rk = !0, null !== Yk && (clearTimeout(Yk), Yk = null), WR(kk, "load", Tk), kk.addEventListener("load", wk), Rk())
                 },
-                te = () => ye();
-              return qe = setTimeout(ye, Ne), ee.addEventListener("load", te), () => {
-                null !== qe && (clearTimeout(qe), qe = null), Me ? OP(ee, "load", Ye) : (Me = !0, OP(ee, "load", te))
+                Tk = () => Qk();
+              return Yk = setTimeout(Qk, jk), kk.addEventListener("load", Tk), () => {
+                null !== Yk && (clearTimeout(Yk), Yk = null), rk ? WR(kk, "load", wk) : (rk = !0, WR(kk, "load", Tk))
               }
             }
-            const te = "about:blank";
-            let le;
+            const Tk = "about:blank";
+            let ck;
             try {
-              le = qe.location.href
-            } catch (ee) {
-              return Me
+              ck = Yk.location.href
+            } catch (kk) {
+              return rk
             }
-            if (le !== te || ee.src === te || "" === ee.src) {
-              const Ne = setTimeout(Pe, 0);
-              return ee.addEventListener("load", Ye), () => {
-                clearTimeout(Ne), OP(ee, "load", Ye)
+            if (ck !== Tk || kk.src === Tk || "" === kk.src) {
+              const jk = setTimeout(Rk, 0);
+              return kk.addEventListener("load", wk), () => {
+                clearTimeout(jk), WR(kk, "load", wk)
               }
             }
-            return ee.addEventListener("load", Ye), () => {
-              OP(ee, "load", Ye)
+            return kk.addEventListener("load", wk), () => {
+              WR(kk, "load", wk)
             }
-          }(ee, (() => {
-            const Pe = ee.contentDocument;
-            if (Pe && Se) {
-              const Ne = NN(Pe, {
-                doc: Pe,
-                mirror: Me,
-                blockClass: qe,
-                blockSelector: ye,
-                needsMask: pe,
-                maskTextClass: Ye,
-                maskTextSelector: te,
+          }(kk, (() => {
+            const Rk = kk.contentDocument;
+            if (Rk && Sk) {
+              const jk = rj(Rk, {
+                doc: Rk,
+                mirror: rk,
+                blockClass: Yk,
+                blockSelector: Qk,
+                needsMask: tk,
+                maskTextClass: wk,
+                maskTextSelector: Tk,
                 skipChild: !1,
-                inlineStylesheet: se,
-                maskInputOptions: Qe,
-                maskTextFn: xe,
-                maskInputFn: Re,
-                maskAllElementAttributes: me,
-                maskAttributeFn: he,
-                slimDOMOptions: ue,
-                dataURLOptions: He,
-                inlineImages: Xe,
-                recordCanvas: de,
-                canvasMaskingConfigured: Ve,
-                preserveWhiteSpace: Ae,
-                onSerialize: Fe,
-                onIframeLoad: Se,
-                iframeLoadTimeout: Ze,
-                onIframeListenerRegistered: je,
-                onStylesheetLoad: Ke,
-                stylesheetLoadTimeout: ze,
-                keepIframeSrcFn: ke,
-                depth: Je + 1,
-                maxDepth: ve
+                inlineStylesheet: yk,
+                maskInputOptions: Uk,
+                maskTextFn: Ak,
+                maskInputFn: Ck,
+                maskAllElementAttributes: Gk,
+                maskAttributeFn: Lk,
+                slimDOMOptions: Dk,
+                dataURLOptions: bk,
+                inlineImages: Bk,
+                recordCanvas: Ik,
+                canvasMaskingConfigured: dk,
+                preserveWhiteSpace: Xk,
+                onSerialize: lk,
+                onIframeLoad: Sk,
+                iframeLoadTimeout: qk,
+                onIframeListenerRegistered: nk,
+                onStylesheetLoad: Kk,
+                stylesheetLoadTimeout: ak,
+                keepIframeSrcFn: zk,
+                depth: Hk + 1,
+                maxDepth: Zk
               });
-              Ne && Se(ee, Ne)
+              jk && Sk(kk, jk)
             }
-          }), Ze);
-          null == je || je(ee, Pe)
+          }), qk);
+          null == nk || nk(kk, Rk)
         }
-        return Te.type === Le.Element && "link" === Te.tagName && fP(Te.attributes.rel) && function(Pe, le, Le) {
-          if (cP.has(Pe)) return;
-          let je;
+        return fk.type === Ek.Element && "link" === fk.tagName && hR(fk.attributes.rel) && function(Rk, ck, Ek) {
+          if (OR.has(Rk)) return;
+          let nk;
           try {
-            je = Pe.sheet
-          } catch (ee) {
+            nk = Rk.sheet
+          } catch (kk) {
             return
           }
-          if (je) return;
-          const We = new AbortController;
-          let De = !1;
-          const ne = () => {
-              if (!De) {
-                De = !0;
+          if (nk) return;
+          const pk = new AbortController;
+          let Fk = !1;
+          const xk = () => {
+              if (!Fk) {
+                Fk = !0;
                 try {
                   (() => {
-                    if (Ke) {
-                      const Pe = NN(ee, {
-                        doc: Ne,
-                        mirror: Me,
-                        blockClass: qe,
-                        blockSelector: ye,
-                        needsMask: pe,
-                        maskTextClass: Ye,
-                        maskTextSelector: te,
+                    if (Kk) {
+                      const Rk = rj(kk, {
+                        doc: jk,
+                        mirror: rk,
+                        blockClass: Yk,
+                        blockSelector: Qk,
+                        needsMask: tk,
+                        maskTextClass: wk,
+                        maskTextSelector: Tk,
                         skipChild: !1,
-                        inlineStylesheet: se,
-                        maskInputOptions: Qe,
-                        maskTextFn: xe,
-                        maskInputFn: Re,
-                        maskAllElementAttributes: me,
-                        maskAttributeFn: he,
-                        slimDOMOptions: ue,
-                        dataURLOptions: He,
-                        inlineImages: Xe,
-                        recordCanvas: de,
-                        canvasMaskingConfigured: Ve,
-                        preserveWhiteSpace: Ae,
-                        onSerialize: Fe,
-                        onIframeLoad: Se,
-                        iframeLoadTimeout: Ze,
-                        onStylesheetLoad: Ke,
-                        stylesheetLoadTimeout: ze,
-                        keepIframeSrcFn: ke,
-                        depth: Je,
-                        maxDepth: ve
+                        inlineStylesheet: yk,
+                        maskInputOptions: Uk,
+                        maskTextFn: Ak,
+                        maskInputFn: Ck,
+                        maskAllElementAttributes: Gk,
+                        maskAttributeFn: Lk,
+                        slimDOMOptions: Dk,
+                        dataURLOptions: bk,
+                        inlineImages: Bk,
+                        recordCanvas: Ik,
+                        canvasMaskingConfigured: dk,
+                        preserveWhiteSpace: Xk,
+                        onSerialize: lk,
+                        onIframeLoad: Sk,
+                        iframeLoadTimeout: qk,
+                        onStylesheetLoad: Kk,
+                        stylesheetLoadTimeout: ak,
+                        keepIframeSrcFn: zk,
+                        depth: Hk,
+                        maxDepth: Zk
                       });
-                      Pe && Ke(ee, Pe)
+                      Rk && Kk(kk, Rk)
                     }
                   })()
                 } finally {
-                  cP.delete(Pe), We.abort()
+                  OR.delete(Rk), pk.abort()
                 }
               }
             },
-            Ue = setTimeout(ne, Le);
-          We.signal.addEventListener("abort", (() => clearTimeout(Ue)), {
+            Jk = setTimeout(xk, Ek);
+          pk.signal.addEventListener("abort", (() => clearTimeout(Jk)), {
             once: !0
-          }), Pe.addEventListener("load", ne, {
-            signal: We.signal,
+          }), Rk.addEventListener("load", xk, {
+            signal: pk.signal,
             once: !0
-          }), cP.set(Pe, We)
-        }(ee, 0, ze), Te
+          }), OR.set(Rk, pk)
+        }(kk, 0, ak), fk
       }
 
-      function MN(ee) {
-        return !0 === ee || "all" === ee ? {
+      function Yj(kk) {
+        return !0 === kk || "all" === kk ? {
           script: !0,
           comment: !0,
           headFavicon: !0,
@@ -1336,38 +1336,38 @@ export const modules = {
           headMetaRobots: !0,
           headMetaHttpEquiv: !0,
           headMetaVerification: !0,
-          headMetaAuthorship: "all" === ee,
-          headMetaDescKeywords: "all" === ee,
-          headTitleMutations: "all" === ee
-        } : !1 === ee ? {} : ee
+          headMetaAuthorship: "all" === kk,
+          headMetaDescKeywords: "all" === kk,
+          headTitleMutations: "all" === kk
+        } : !1 === kk ? {} : kk
       }
-      var qN = class ee {
+      var Qj = class kk {
         constructor() {
-          qP(this, "parentElement", null), qP(this, "parentNode", null), qP(this, "ownerDocument", void 0), qP(this, "firstChild", null), qP(this, "lastChild", null), qP(this, "previousSibling", null), qP(this, "nextSibling", null), qP(this, "ELEMENT_NODE", 1), qP(this, "TEXT_NODE", 3), qP(this, "nodeType", void 0), qP(this, "nodeName", void 0), qP(this, "RRNodeType", void 0)
+          QR(this, "parentElement", null), QR(this, "parentNode", null), QR(this, "ownerDocument", void 0), QR(this, "firstChild", null), QR(this, "lastChild", null), QR(this, "previousSibling", null), QR(this, "nextSibling", null), QR(this, "ELEMENT_NODE", 1), QR(this, "TEXT_NODE", 3), QR(this, "nodeType", void 0), QR(this, "nodeName", void 0), QR(this, "RRNodeType", void 0)
         }
         get childNodes() {
-          const ee = [];
-          let Pe = this.firstChild;
-          for (; Pe;) ee.push(Pe), Pe = Pe.nextSibling;
-          return ee
+          const kk = [];
+          let Rk = this.firstChild;
+          for (; Rk;) kk.push(Rk), Rk = Rk.nextSibling;
+          return kk
         }
-        contains(Pe) {
-          if (!(Pe instanceof ee)) return !1;
-          if (Pe.ownerDocument !== this.ownerDocument) return !1;
-          if (Pe === this) return !0;
-          for (; Pe.parentNode;) {
-            if (Pe.parentNode === this) return !0;
-            Pe = Pe.parentNode
+        contains(Rk) {
+          if (!(Rk instanceof kk)) return !1;
+          if (Rk.ownerDocument !== this.ownerDocument) return !1;
+          if (Rk === this) return !0;
+          for (; Rk.parentNode;) {
+            if (Rk.parentNode === this) return !0;
+            Rk = Rk.parentNode
           }
           return !1
         }
-        appendChild(ee) {
+        appendChild(kk) {
           throw new Error("RRDomException: Failed to execute 'appendChild' on 'RRNode': This RRNode type does not support this method.")
         }
-        insertBefore(ee, Pe) {
+        insertBefore(kk, Rk) {
           throw new Error("RRDomException: Failed to execute 'insertBefore' on 'RRNode': This RRNode type does not support this method.")
         }
-        removeChild(ee) {
+        removeChild(kk) {
           throw new Error("RRDomException: Failed to execute 'removeChild' on 'RRNode': This RRNode type does not support this method.")
         }
         toString() {
@@ -1375,194 +1375,194 @@ export const modules = {
         }
       };
 
-      function yN(ee, Pe) {
-        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : document;
-        const Me = {
+      function wj(kk, Rk) {
+        let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : document;
+        const rk = {
           capture: !0,
           passive: !0
         };
-        return Ne.addEventListener(ee, Pe, Me), () => YN(Ne, ee, Pe, Me)
+        return jk.addEventListener(kk, Rk, rk), () => Tj(jk, kk, Rk, rk)
       }
 
-      function YN(ee, Pe, Ne, Me) {
-        tN((() => {
-          const qe = ee.removeEventListener;
-          "function" == typeof qe && (void 0 !== Me ? qe.call(ee, Pe, Ne, Me) : qe.call(ee, Pe, Ne))
+      function Tj(kk, Rk, jk, rk) {
+        cj((() => {
+          const Yk = kk.removeEventListener;
+          "function" == typeof Yk && (void 0 !== rk ? Yk.call(kk, Rk, jk, rk) : Yk.call(kk, Rk, jk))
         }))
       }
 
-      function tN(ee) {
+      function cj(kk) {
         try {
-          ee()
-        } catch (ee) {
-          if (!(ee instanceof DOMException && "SecurityError" === ee.name)) throw ee
+          kk()
+        } catch (kk) {
+          if (!(kk instanceof DOMException && "SecurityError" === kk.name)) throw kk
         }
       }
 
-      function lN(ee) {
-        ee.forEach((ee => {
-          if ("function" == typeof ee) try {
-            ee()
-          } catch (ee) {}
+      function yj(kk) {
+        kk.forEach((kk => {
+          if ("function" == typeof kk) try {
+            kk()
+          } catch (kk) {}
         }))
       }
-      var sN = "Please stop import mirror directly. Instead of that,\r\nnow you can use replayer.getMirror() to access the mirror instance of a replayer,\r\nor you can use record.mirror to access the mirror instance during recording.",
-        QN = {
+      var Uj = "Please stop import mirror directly. Instead of that,\r\nnow you can use replayer.getMirror() to access the mirror instance of a replayer,\r\nor you can use record.mirror to access the mirror instance during recording.",
+        Aj = {
           map: {},
-          getId: () => (console.warn(sN), -1),
-          WU: () => (console.warn(sN), null),
+          getId: () => (console.warn(Uj), -1),
+          JN: () => (console.warn(Uj), null),
           removeNodeFromMap() {
-            console.warn(sN)
+            console.warn(Uj)
           },
-          has: () => (console.warn(sN), !1),
+          has: () => (console.warn(Uj), !1),
           reset() {
-            console.warn(sN)
+            console.warn(Uj)
           }
         };
 
-      function xN(ee, Pe) {
-        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-          Me = null,
-          qe = 0;
+      function Cj(kk, Rk) {
+        let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+          rk = null,
+          Yk = 0;
         return function() {
-          for (var ye = arguments.length, Ye = new Array(ye), te = 0; te < ye; te++) Ye[te] = arguments[te];
-          const le = Date.now();
-          qe || !1 !== Ne.leading || (qe = le);
-          const se = Pe - (le - qe),
-            Qe = this;
-          0 >= se || se > Pe ? (Me && (clearTimeout(Me), Me = null), qe = le, ee.apply(Qe, Ye)) : Me || !1 === Ne.trailing || (Me = setTimeout((() => {
-            qe = !1 === Ne.leading ? 0 : Date.now(), Me = null, ee.apply(Qe, Ye)
-          }), se))
+          for (var Qk = arguments.length, wk = new Array(Qk), Tk = 0; Tk < Qk; Tk++) wk[Tk] = arguments[Tk];
+          const ck = Date.now();
+          Yk || !1 !== jk.leading || (Yk = ck);
+          const yk = Rk - (ck - Yk),
+            Uk = this;
+          0 >= yk || yk > Rk ? (rk && (clearTimeout(rk), rk = null), Yk = ck, kk.apply(Uk, wk)) : rk || !1 === jk.trailing || (rk = setTimeout((() => {
+            Yk = !1 === jk.leading ? 0 : Date.now(), rk = null, kk.apply(Uk, wk)
+          }), yk))
         }
       }
 
-      function RN(ee, Pe, Ne, Me) {
-        let qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : window;
-        const ye = qe.Object.getOwnPropertyDescriptor(ee, Pe),
-          Ye = () => RN(ee, Pe, ye || {}, !0);
-        if (Me) return qe.Object.defineProperty(ee, Pe, Ne), Ye;
-        const te = function(ee) {
-          let Pe = "function" == typeof ee.setTimeout ? ee.setTimeout : void 0;
+      function Ej(kk, Rk, jk, rk) {
+        let Yk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : window;
+        const Qk = Yk.Object.getOwnPropertyDescriptor(kk, Rk),
+          wk = () => Ej(kk, Rk, Qk || {}, !0);
+        if (rk) return Yk.Object.defineProperty(kk, Rk, jk), wk;
+        const Tk = function(kk) {
+          let Rk = "function" == typeof kk.setTimeout ? kk.setTimeout : void 0;
           try {
-            var Ne, Me;
-            const qe = null === (Ne = ee.Zone) || void 0 === Ne || null === (Me = Ne.__symbol__) || void 0 === Me ? void 0 : Me.call(Ne, "setTimeout"),
-              ye = qe ? ee[qe] : void 0;
-            "function" == typeof ye && (Pe = ye)
-          } catch (ee) {}
-          if (!Pe) return () => {};
-          const qe = Pe;
-          return Pe => {
+            var jk, rk;
+            const Yk = null === (jk = kk.Zone) || void 0 === jk || null === (rk = jk.__symbol__) || void 0 === rk ? void 0 : rk.call(jk, "setTimeout"),
+              Qk = Yk ? kk[Yk] : void 0;
+            "function" == typeof Qk && (Rk = Qk)
+          } catch (kk) {}
+          if (!Rk) return () => {};
+          const Yk = Rk;
+          return Rk => {
             try {
-              qe.call(ee, Pe, 0)
-            } catch (ee) {}
+              Yk.call(kk, Rk, 0)
+            } catch (kk) {}
           }
-        }(qe);
-        return qe.Object.defineProperty(ee, Pe, {
-          set(ee) {
-            if (te((() => {
+        }(Yk);
+        return Yk.Object.defineProperty(kk, Rk, {
+          set(kk) {
+            if (Tk((() => {
                 try {
-                  Ne.set.call(this, ee)
-                } catch (ee) {}
-              })), ye && ye.set) {
-              if (ye.get) try {
-                ye.get.call(this)
-              } catch (ee) {
+                  jk.set.call(this, kk)
+                } catch (kk) {}
+              })), Qk && Qk.set) {
+              if (Qk.get) try {
+                Qk.get.call(this)
+              } catch (kk) {
                 return
               }
-              ye.set.call(this, ee)
+              Qk.set.call(this, kk)
             }
           }
-        }), Ye
+        }), wk
       }
-      "undefined" != typeof window && window.Proxy && window.Reflect && (QN = new Proxy(QN, {
-        get: (ee, Pe, Ne) => ("map" === Pe && console.warn(sN), Reflect.get(ee, Pe, Ne))
+      "undefined" != typeof window && window.Proxy && window.Reflect && (Aj = new Proxy(Aj, {
+        get: (kk, Rk, jk) => ("map" === Rk && console.warn(Uj), Reflect.get(kk, Rk, jk))
       }));
-      var LN = Date.now;
+      var Gj = Date.now;
 
-      function mN(ee) {
-        var Pe, Ne, Me, qe;
-        const ye = ee.document;
+      function Lj(kk) {
+        var Rk, jk, rk, Yk;
+        const Qk = kk.document;
         return {
-          left: ye.scrollingElement ? ye.scrollingElement.scrollLeft : void 0 !== ee.pageXOffset ? ee.pageXOffset : ye.documentElement.scrollLeft || (null == ye ? void 0 : ye.body) && (null === (Pe = We.parentElement(ye.body)) || void 0 === Pe ? void 0 : Pe.scrollLeft) || (null == ye || null === (Ne = ye.body) || void 0 === Ne ? void 0 : Ne.scrollLeft) || 0,
-          top: ye.scrollingElement ? ye.scrollingElement.scrollTop : void 0 !== ee.pageYOffset ? ee.pageYOffset : (null == ye ? void 0 : ye.documentElement.scrollTop) || (null == ye ? void 0 : ye.body) && (null === (Me = We.parentElement(ye.body)) || void 0 === Me ? void 0 : Me.scrollTop) || (null == ye || null === (qe = ye.body) || void 0 === qe ? void 0 : qe.scrollTop) || 0
+          left: Qk.scrollingElement ? Qk.scrollingElement.scrollLeft : void 0 !== kk.pageXOffset ? kk.pageXOffset : Qk.documentElement.scrollLeft || (null == Qk ? void 0 : Qk.body) && (null === (Rk = pk.parentElement(Qk.body)) || void 0 === Rk ? void 0 : Rk.scrollLeft) || (null == Qk || null === (jk = Qk.body) || void 0 === jk ? void 0 : jk.scrollLeft) || 0,
+          top: Qk.scrollingElement ? Qk.scrollingElement.scrollTop : void 0 !== kk.pageYOffset ? kk.pageYOffset : (null == Qk ? void 0 : Qk.documentElement.scrollTop) || (null == Qk ? void 0 : Qk.body) && (null === (rk = pk.parentElement(Qk.body)) || void 0 === rk ? void 0 : rk.scrollTop) || (null == Qk || null === (Yk = Qk.body) || void 0 === Yk ? void 0 : Yk.scrollTop) || 0
         }
       }
 
-      function hN() {
+      function Dj() {
         return window.innerHeight || document.documentElement && document.documentElement.clientHeight || document.body && document.body.clientHeight
       }
 
-      function uN() {
+      function bj() {
         return window.innerWidth || document.documentElement && document.documentElement.clientWidth || document.body && document.body.clientWidth
       }
 
-      function HN(ee) {
-        return ee ? ee.nodeType === ee.ELEMENT_NODE ? ee : We.parentElement(ee) : null
+      function Bj(kk) {
+        return kk ? kk.nodeType === kk.ELEMENT_NODE ? kk : pk.parentElement(kk) : null
       }
 
-      function XN(ee, Pe, Ne, Me) {
-        if (!ee) return !1;
-        const qe = HN(ee);
-        if (!qe) return !1;
+      function Ij(kk, Rk, jk, rk) {
+        if (!kk) return !1;
+        const Yk = Bj(kk);
+        if (!Yk) return !1;
         try {
-          if ("string" == typeof Pe) {
-            if (qe.classList.contains(Pe)) return !0;
-            if (Me && null !== qe.closest("." + Pe)) return !0
-          } else if (IP(qe, Pe, Me)) return !0
-        } catch (ee) {}
-        if (Ne) {
-          if (qe.matches(Ne)) return !0;
-          if (Me && null !== qe.closest(Ne)) return !0
+          if ("string" == typeof Rk) {
+            if (Yk.classList.contains(Rk)) return !0;
+            if (rk && null !== Yk.closest("." + Rk)) return !0
+          } else if (gR(Yk, Rk, rk)) return !0
+        } catch (kk) {}
+        if (jk) {
+          if (Yk.matches(jk)) return !0;
+          if (rk && null !== Yk.closest(jk)) return !0
         }
         return !1
       }
 
-      function dN(ee, Pe, Ne) {
-        return !("TITLE" !== ee.tagName || !Ne.headTitleMutations) || -2 === Pe.getId(ee)
+      function dj(kk, Rk, jk) {
+        return !("TITLE" !== kk.tagName || !jk.headTitleMutations) || -2 === Rk.getId(kk)
       }
 
-      function VN(ee, Pe) {
-        if (YP(ee)) return !1;
-        const Ne = Pe.getId(ee);
-        if (!Pe.has(Ne)) return !0;
-        const Me = We.parentNode(ee);
-        return (!Me || Me.nodeType !== ee.DOCUMENT_NODE) && (!Me || VN(Me, Pe))
+      function lj(kk, Rk) {
+        if (TR(kk)) return !1;
+        const jk = Rk.getId(kk);
+        if (!Rk.has(jk)) return !0;
+        const rk = pk.parentNode(kk);
+        return (!rk || rk.nodeType !== kk.DOCUMENT_NODE) && (!rk || lj(rk, Rk))
       }
 
-      function FN(ee) {
-        return Boolean(ee.changedTouches)
+      function Sj(kk) {
+        return Boolean(kk.changedTouches)
       }
 
-      function SN(ee, Pe) {
-        return Boolean("IFRAME" === ee.nodeName && Pe.getMeta(ee))
+      function qj(kk, Rk) {
+        return Boolean("IFRAME" === kk.nodeName && Rk.getMeta(kk))
       }
 
-      function ZN(ee, Pe) {
-        return Boolean("LINK" === ee.nodeName && ee.nodeType === ee.ELEMENT_NODE && ee.getAttribute && "stylesheet" === ee.getAttribute("rel") && Pe.getMeta(ee))
+      function nj(kk, Rk) {
+        return Boolean("LINK" === kk.nodeName && kk.nodeType === kk.ELEMENT_NODE && kk.getAttribute && "stylesheet" === kk.getAttribute("rel") && Rk.getMeta(kk))
       }
 
-      function jN(ee) {
-        return !!ee && (ee instanceof qN && "shadowRoot" in ee ? Boolean(ee.shadowRoot) : Boolean(We.shadowRoot(ee)))
+      function Kj(kk) {
+        return !!kk && (kk instanceof Qj && "shadowRoot" in kk ? Boolean(kk.shadowRoot) : Boolean(pk.shadowRoot(kk)))
       }
-      /[1-9][0-9]{12}/.test(Date.now().toString()) || (LN = () => (new Date).getTime());
-      var KN = class {
+      /[1-9][0-9]{12}/.test(Date.now().toString()) || (Gj = () => (new Date).getTime());
+      var aj = class {
         constructor() {
-          qP(this, "id", 1), qP(this, "styleIDMap", new WeakMap), qP(this, "idStyleMap", new Map)
+          QR(this, "id", 1), QR(this, "styleIDMap", new WeakMap), QR(this, "idStyleMap", new Map)
         }
-        getId(ee) {
-          var Pe;
-          return null !== (Pe = this.styleIDMap.get(ee)) && void 0 !== Pe ? Pe : -1
+        getId(kk) {
+          var Rk;
+          return null !== (Rk = this.styleIDMap.get(kk)) && void 0 !== Rk ? Rk : -1
         }
-        has(ee) {
-          return this.styleIDMap.has(ee)
+        has(kk) {
+          return this.styleIDMap.has(kk)
         }
-        add(ee, Pe) {
-          if (this.has(ee)) return this.getId(ee);
-          let Ne;
-          return Ne = void 0 === Pe ? this.id++ : Pe, this.styleIDMap.set(ee, Ne), this.idStyleMap.set(Ne, ee), Ne
+        add(kk, Rk) {
+          if (this.has(kk)) return this.getId(kk);
+          let jk;
+          return jk = void 0 === Rk ? this.id++ : Rk, this.styleIDMap.set(kk, jk), this.idStyleMap.set(jk, kk), jk
         }
-        getStyle(ee) {
-          return this.idStyleMap.get(ee) || null
+        getStyle(kk) {
+          return this.idStyleMap.get(kk) || null
         }
         reset() {
           this.styleIDMap = new WeakMap, this.idStyleMap = new Map, this.id = 1
@@ -1572,97 +1572,97 @@ export const modules = {
         }
       };
 
-      function zN(ee) {
-        var Pe;
-        let Ne = null;
-        return "getRootNode" in ee && (null === (Pe = We.getRootNode(ee)) || void 0 === Pe ? void 0 : Pe.nodeType) === Node.DOCUMENT_FRAGMENT_NODE && We.host(We.getRootNode(ee)) && (Ne = We.host(We.getRootNode(ee))), Ne
+      function pj(kk) {
+        var Rk;
+        let jk = null;
+        return "getRootNode" in kk && (null === (Rk = pk.getRootNode(kk)) || void 0 === Rk ? void 0 : Rk.nodeType) === Node.DOCUMENT_FRAGMENT_NODE && pk.host(pk.getRootNode(kk)) && (jk = pk.host(pk.getRootNode(kk))), jk
       }
 
-      function WN(ee) {
-        const Pe = ee.ownerDocument;
-        if (!Pe) return !1;
-        if (We.contains(Pe, ee)) return !0;
-        const Ne = We.isConnected(ee);
-        return "boolean" == typeof Ne ? Ne : function(ee) {
-          const Pe = ee.ownerDocument;
-          if (!Pe) return !1;
-          const Ne = function(ee) {
-            let Pe, Ne = ee;
-            for (; Pe = zN(Ne);) Ne = Pe;
-            return Ne
-          }(ee);
-          return We.contains(Pe, Ne)
-        }(ee)
+      function zj(kk) {
+        const Rk = kk.ownerDocument;
+        if (!Rk) return !1;
+        if (pk.contains(Rk, kk)) return !0;
+        const jk = pk.isConnected(kk);
+        return "boolean" == typeof jk ? jk : function(kk) {
+          const Rk = kk.ownerDocument;
+          if (!Rk) return !1;
+          const jk = function(kk) {
+            let Rk, jk = kk;
+            for (; Rk = pj(jk);) jk = Rk;
+            return jk
+          }(kk);
+          return pk.contains(Rk, jk)
+        }(kk)
       }
 
-      function kN(ee) {
-        return "__ln" in ee
+      function Fj(kk) {
+        return "__ln" in kk
       }
-      var DN, JN = class {
+      var Hj, Zj = class {
           constructor() {
-            qP(this, "length", 0), qP(this, "head", null), qP(this, "tail", null)
+            QR(this, "length", 0), QR(this, "head", null), QR(this, "tail", null)
           }
-          get(ee) {
-            if (ee >= this.length) throw new Error("Position outside of list range");
-            let Pe = this.head;
-            for (let Ne = 0; ee > Ne; Ne++) Pe = (null == Pe ? void 0 : Pe.next) || null;
-            return Pe
+          get(kk) {
+            if (kk >= this.length) throw new Error("Position outside of list range");
+            let Rk = this.head;
+            for (let jk = 0; kk > jk; jk++) Rk = (null == Rk ? void 0 : Rk.next) || null;
+            return Rk
           }
-          addNode(ee) {
-            const Pe = {
-              value: ee,
+          addNode(kk) {
+            const Rk = {
+              value: kk,
               previous: null,
               next: null
             };
-            if (ee.__ln = Pe, ee.previousSibling && kN(ee.previousSibling)) {
-              const Ne = ee.previousSibling.__ln.next;
-              Pe.next = Ne, Pe.previous = ee.previousSibling.__ln, ee.previousSibling.__ln.next = Pe, Ne && (Ne.previous = Pe)
-            } else if (ee.nextSibling && kN(ee.nextSibling) && ee.nextSibling.__ln.previous) {
-              const Ne = ee.nextSibling.__ln.previous;
-              Pe.previous = Ne, Pe.next = ee.nextSibling.__ln, ee.nextSibling.__ln.previous = Pe, Ne && (Ne.next = Pe)
-            } else this.head && (this.head.previous = Pe), Pe.next = this.head, this.head = Pe;
-            null === Pe.next && (this.tail = Pe), this.length++
+            if (kk.__ln = Rk, kk.previousSibling && Fj(kk.previousSibling)) {
+              const jk = kk.previousSibling.__ln.next;
+              Rk.next = jk, Rk.previous = kk.previousSibling.__ln, kk.previousSibling.__ln.next = Rk, jk && (jk.previous = Rk)
+            } else if (kk.nextSibling && Fj(kk.nextSibling) && kk.nextSibling.__ln.previous) {
+              const jk = kk.nextSibling.__ln.previous;
+              Rk.previous = jk, Rk.next = kk.nextSibling.__ln, kk.nextSibling.__ln.previous = Rk, jk && (jk.next = Rk)
+            } else this.head && (this.head.previous = Rk), Rk.next = this.head, this.head = Rk;
+            null === Rk.next && (this.tail = Rk), this.length++
           }
-          removeNode(ee) {
-            const Pe = ee.__ln;
-            this.head && (Pe.previous ? (Pe.previous.next = Pe.next, Pe.next ? Pe.next.previous = Pe.previous : this.tail = Pe.previous) : (this.head = Pe.next, this.head ? this.head.previous = null : this.tail = null), ee.__ln && delete ee.__ln, this.length--)
+          removeNode(kk) {
+            const Rk = kk.__ln;
+            this.head && (Rk.previous ? (Rk.previous.next = Rk.next, Rk.next ? Rk.next.previous = Rk.previous : this.tail = Rk.previous) : (this.head = Rk.next, this.head ? this.head.previous = null : this.tail = null), kk.__ln && delete kk.__ln, this.length--)
           }
         },
-        vN = (ee, Pe) => `${ee}@${Pe}`,
-        pN = class {
+        oj = (kk, Rk) => `${kk}@${Rk}`,
+        tj = class {
           constructor() {
-            qP(this, "frozen", !1), qP(this, "locked", !1), qP(this, "texts", []), qP(this, "attributes", []), qP(this, "attributeMap", new WeakMap), qP(this, "generatedAttributes", new WeakMap), qP(this, "removes", []), qP(this, "mapRemoves", new Set), qP(this, "movedMap", {}), qP(this, "addedSet", new Set), qP(this, "movedSet", new Set), qP(this, "droppedSet", new Set), qP(this, "removesSubTreeCache", new Set), qP(this, "mutationCb", void 0), qP(this, "blockClass", void 0), qP(this, "blockSelector", void 0), qP(this, "maskTextClass", void 0), qP(this, "maskTextSelector", void 0), qP(this, "inlineStylesheet", void 0), qP(this, "maskInputOptions", void 0), qP(this, "maskTextFn", void 0), qP(this, "maskInputFn", void 0), qP(this, "maskAllElementAttributes", void 0), qP(this, "maskAttributeFn", void 0), qP(this, "keepIframeSrcFn", void 0), qP(this, "recordCanvas", void 0), qP(this, "canvasMaskingConfigured", void 0), qP(this, "inlineImages", void 0), qP(this, "slimDOMOptions", void 0), qP(this, "dataURLOptions", void 0), qP(this, "doc", void 0), qP(this, "mirror", void 0), qP(this, "iframeManager", void 0), qP(this, "stylesheetManager", void 0), qP(this, "shadowDomManager", void 0), qP(this, "canvasManager", void 0), qP(this, "processedNodeManager", void 0), qP(this, "unattachedDoc", void 0), qP(this, "canvasManagerReleased", !1), qP(this, "processMutations", (ee => {
-              ee.forEach(this.processMutation), this.emit()
-            })), qP(this, "emit", (() => {
+            QR(this, "frozen", !1), QR(this, "locked", !1), QR(this, "texts", []), QR(this, "attributes", []), QR(this, "attributeMap", new WeakMap), QR(this, "generatedAttributes", new WeakMap), QR(this, "removes", []), QR(this, "mapRemoves", new Set), QR(this, "movedMap", {}), QR(this, "addedSet", new Set), QR(this, "movedSet", new Set), QR(this, "droppedSet", new Set), QR(this, "removesSubTreeCache", new Set), QR(this, "mutationCb", void 0), QR(this, "blockClass", void 0), QR(this, "blockSelector", void 0), QR(this, "maskTextClass", void 0), QR(this, "maskTextSelector", void 0), QR(this, "inlineStylesheet", void 0), QR(this, "maskInputOptions", void 0), QR(this, "maskTextFn", void 0), QR(this, "maskInputFn", void 0), QR(this, "maskAllElementAttributes", void 0), QR(this, "maskAttributeFn", void 0), QR(this, "keepIframeSrcFn", void 0), QR(this, "recordCanvas", void 0), QR(this, "canvasMaskingConfigured", void 0), QR(this, "inlineImages", void 0), QR(this, "slimDOMOptions", void 0), QR(this, "dataURLOptions", void 0), QR(this, "doc", void 0), QR(this, "mirror", void 0), QR(this, "iframeManager", void 0), QR(this, "stylesheetManager", void 0), QR(this, "shadowDomManager", void 0), QR(this, "canvasManager", void 0), QR(this, "processedNodeManager", void 0), QR(this, "unattachedDoc", void 0), QR(this, "canvasManagerReleased", !1), QR(this, "processMutations", (kk => {
+              kk.forEach(this.processMutation), this.emit()
+            })), QR(this, "emit", (() => {
               if (this.frozen || this.locked) return;
-              const ee = ke(),
-                Pe = pe();
+              const kk = zk(),
+                Rk = tk();
               try {
                 this.processBufferedMutations()
               } finally {
-                Ne = ke() - ee, Me = Pe, ne > 0 || Ae(Ne, null != Me ? Me : De) || Ne > Be.slowestBatchMs && (Be.slowestBatchMs = Ne)
+                jk = zk() - kk, rk = Rk, xk > 0 || Xk(jk, null != rk ? rk : Fk) || jk > Pk.slowestBatchMs && (Pk.slowestBatchMs = jk)
               }
-              var Ne, Me
-            })), qP(this, "processBufferedMutations", (() => {
-              const ee = [],
-                Pe = new Set,
-                Ne = new JN,
-                Me = ee => {
-                  let Pe = ee,
-                    Ne = -2;
-                  for (; - 2 === Ne;) Pe = Pe && Pe.nextSibling, Ne = Pe && this.mirror.getId(Pe);
-                  return Ne
+              var jk, rk
+            })), QR(this, "processBufferedMutations", (() => {
+              const kk = [],
+                Rk = new Set,
+                jk = new Zj,
+                rk = kk => {
+                  let Rk = kk,
+                    jk = -2;
+                  for (; - 2 === jk;) Rk = Rk && Rk.nextSibling, jk = Rk && this.mirror.getId(Rk);
+                  return jk
                 };
-              let qe;
-              const ye = ye => {
-                var Ye;
-                const te = We.parentNode(ye);
-                if (!te || !WN(ye) || "TEXTAREA" === te.tagName) return;
-                if (this.isBlockedAtEmission(te)) return;
-                const le = YP(te) ? this.mirror.getId(zN(ye)) : this.mirror.getId(te),
-                  se = Me(ye);
-                if (-1 === le || -1 === se) return Ne.addNode(ye);
-                null !== (Ye = qe) && void 0 !== Ye || (qe = {
+              let Yk;
+              const Qk = Qk => {
+                var wk;
+                const Tk = pk.parentNode(Qk);
+                if (!Tk || !zj(Qk) || "TEXTAREA" === Tk.tagName) return;
+                if (this.isBlockedAtEmission(Tk)) return;
+                const ck = TR(Tk) ? this.mirror.getId(pj(Qk)) : this.mirror.getId(Tk),
+                  yk = rk(Qk);
+                if (-1 === ck || -1 === yk) return jk.addNode(Qk);
+                null !== (wk = Yk) && void 0 !== wk || (Yk = {
                   doc: this.doc,
                   mirror: this.mirror,
                   blockClass: this.blockClass,
@@ -1682,52 +1682,52 @@ export const modules = {
                   recordCanvas: this.recordCanvas,
                   canvasMaskingConfigured: this.canvasMaskingConfigured,
                   inlineImages: this.inlineImages,
-                  onSerialize: ee => {
-                    SN(ee, this.mirror) && this.iframeManager.addIframe(ee), ZN(ee, this.mirror) && this.stylesheetManager.trackLinkElement(ee), jN(ee) && !XN(ee, this.blockClass, this.blockSelector, !0) && this.shadowDomManager.addShadowRoot(We.shadowRoot(ee), this.doc)
+                  onSerialize: kk => {
+                    qj(kk, this.mirror) && this.iframeManager.addIframe(kk), nj(kk, this.mirror) && this.stylesheetManager.trackLinkElement(kk), Kj(kk) && !Ij(kk, this.blockClass, this.blockSelector, !0) && this.shadowDomManager.addShadowRoot(pk.shadowRoot(kk), this.doc)
                   },
-                  onIframeLoad: (ee, Pe) => {
-                    this.iframeManager.attachIframe(ee, Pe), this.shadowDomManager.observeAttachShadow(ee)
+                  onIframeLoad: (kk, Rk) => {
+                    this.iframeManager.attachIframe(kk, Rk), this.shadowDomManager.observeAttachShadow(kk)
                   },
-                  onIframeListenerRegistered: (ee, Pe) => {
-                    this.iframeManager.registerLoadListenerDisposer(ee, Pe)
+                  onIframeListenerRegistered: (kk, Rk) => {
+                    this.iframeManager.registerLoadListenerDisposer(kk, Rk)
                   },
-                  onStylesheetLoad: (ee, Pe) => {
-                    this.stylesheetManager.attachLinkElement(ee, Pe)
+                  onStylesheetLoad: (kk, Rk) => {
+                    this.stylesheetManager.attachLinkElement(kk, Rk)
                   }
                 });
-                const Qe = NN(ye, qe);
-                Qe && (ee.push({
-                  parentId: le,
-                  nextId: se,
-                  node: Qe
-                }), Pe.add(Qe.id))
+                const Uk = rj(Qk, Yk);
+                Uk && (kk.push({
+                  parentId: ck,
+                  nextId: yk,
+                  node: Uk
+                }), Rk.add(Uk.id))
               };
-              for (const le of this.mapRemoves) this.mapRemoves.delete(le), this.mirror.removeNodeFromMap(le);
-              for (const le of this.movedSet) nN(this.removesSubTreeCache, le) && !this.movedSet.has(We.parentNode(le)) || ye(le);
-              for (const le of this.addedSet) UN(this.droppedSet, le) || nN(this.removesSubTreeCache, le) ? UN(this.movedSet, le) ? ye(le) : this.droppedSet.add(le) : ye(le);
-              let Ye = null;
-              for (; Ne.length;) {
-                let ee = null;
-                if (Ye) {
-                  const Pe = this.mirror.getId(We.parentNode(Ye.value)),
-                    Ne = Me(Ye.value); - 1 !== Pe && -1 !== Ne && (ee = Ye)
+              for (const ck of this.mapRemoves) this.mapRemoves.delete(ck), this.mirror.removeNodeFromMap(ck);
+              for (const ck of this.movedSet) xj(this.removesSubTreeCache, ck) && !this.movedSet.has(pk.parentNode(ck)) || Qk(ck);
+              for (const ck of this.addedSet) Jj(this.droppedSet, ck) || xj(this.removesSubTreeCache, ck) ? Jj(this.movedSet, ck) ? Qk(ck) : this.droppedSet.add(ck) : Qk(ck);
+              let wk = null;
+              for (; jk.length;) {
+                let kk = null;
+                if (wk) {
+                  const Rk = this.mirror.getId(pk.parentNode(wk.value)),
+                    jk = rk(wk.value); - 1 !== Rk && -1 !== jk && (kk = wk)
                 }
-                if (!ee) {
-                  let Pe = Ne.tail;
-                  for (; Pe;) {
-                    const Ne = Pe;
-                    if (Pe = Pe.previous, Ne) {
-                      const Pe = this.mirror.getId(We.parentNode(Ne.value));
-                      if (-1 === Me(Ne.value)) continue;
-                      if (-1 !== Pe) {
-                        ee = Ne;
+                if (!kk) {
+                  let Rk = jk.tail;
+                  for (; Rk;) {
+                    const jk = Rk;
+                    if (Rk = Rk.previous, jk) {
+                      const Rk = this.mirror.getId(pk.parentNode(jk.value));
+                      if (-1 === rk(jk.value)) continue;
+                      if (-1 !== Rk) {
+                        kk = jk;
                         break
                       } {
-                        const Pe = We.parentNode(Ne.value);
-                        if (Pe && Pe.nodeType === Node.DOCUMENT_FRAGMENT_NODE) {
-                          const Me = We.host(Pe);
-                          if (-1 !== this.mirror.getId(Me)) {
-                            ee = Ne;
+                        const Rk = pk.parentNode(jk.value);
+                        if (Rk && Rk.nodeType === Node.DOCUMENT_FRAGMENT_NODE) {
+                          const rk = pk.host(Rk);
+                          if (-1 !== this.mirror.getId(rk)) {
+                            kk = jk;
                             break
                           }
                         }
@@ -1735,186 +1735,186 @@ export const modules = {
                     }
                   }
                 }
-                if (!ee) {
-                  for (; Ne.head;) Ne.removeNode(Ne.head.value);
+                if (!kk) {
+                  for (; jk.head;) jk.removeNode(jk.head.value);
                   break
                 }
-                Ye = ee.previous, Ne.removeNode(ee.value), ye(ee.value)
+                wk = kk.previous, jk.removeNode(kk.value), Qk(kk.value)
               }
-              const te = {
-                texts: this.texts.filter((ee => !this.isBlockedAtEmission(ee.node))).map((ee => {
-                  const Pe = ee.node,
-                    Ne = We.parentNode(Pe);
-                  return Ne && "TEXTAREA" === Ne.tagName && this.genTextAreaValueMutation(Ne), {
-                    id: this.mirror.getId(Pe),
-                    value: ee.value
+              const Tk = {
+                texts: this.texts.filter((kk => !this.isBlockedAtEmission(kk.node))).map((kk => {
+                  const Rk = kk.node,
+                    jk = pk.parentNode(Rk);
+                  return jk && "TEXTAREA" === jk.tagName && this.genTextAreaValueMutation(jk), {
+                    id: this.mirror.getId(Rk),
+                    value: kk.value
                   }
-                })).filter((ee => !Pe.has(ee.id))).filter((ee => this.mirror.has(ee.id))),
-                attributes: this.attributes.filter((ee => !this.isBlockedAtEmission(ee.node))).map((ee => {
+                })).filter((kk => !Rk.has(kk.id))).filter((kk => this.mirror.has(kk.id))),
+                attributes: this.attributes.filter((kk => !this.isBlockedAtEmission(kk.node))).map((kk => {
                   const {
-                    attributes: Pe
-                  } = ee;
-                  if (!this.maskAllElementAttributes && !this.maskAttributeFn && "string" == typeof Pe.style) {
-                    const Ne = JSON.stringify(ee.styleDiff),
-                      Me = JSON.stringify(ee._unchangedStyles);
-                    Pe.style.length > Ne.length && (Ne + Me).split("var(").length === Pe.style.split("var(").length && (Pe.style = ee.styleDiff)
+                    attributes: Rk
+                  } = kk;
+                  if (!this.maskAllElementAttributes && !this.maskAttributeFn && "string" == typeof Rk.style) {
+                    const jk = JSON.stringify(kk.styleDiff),
+                      rk = JSON.stringify(kk._unchangedStyles);
+                    Rk.style.length > jk.length && (jk + rk).split("var(").length === Rk.style.split("var(").length && (Rk.style = kk.styleDiff)
                   }
                   if (this.maskAllElementAttributes || this.maskAttributeFn)
-                    for (const [Me, qe] of Object.entries(Pe))
-                      if ("string" == typeof qe || null === qe) {
-                        var Ne;
-                        Pe[Me] = SP({
-                          element: ee.node,
-                          name: Me,
-                          value: qe,
+                    for (const [rk, Yk] of Object.entries(Rk))
+                      if ("string" == typeof Yk || null === Yk) {
+                        var jk;
+                        Rk[rk] = qR({
+                          element: kk.node,
+                          name: rk,
+                          value: Yk,
                           maskAllElementAttributes: this.maskAllElementAttributes,
                           maskAttributeFn: this.maskAttributeFn,
-                          isGenerated: null === (Ne = this.generatedAttributes.get(ee.node)) || void 0 === Ne ? void 0 : Ne.has(Me)
+                          isGenerated: null === (jk = this.generatedAttributes.get(kk.node)) || void 0 === jk ? void 0 : jk.has(rk)
                         })
                       } return {
-                    id: this.mirror.getId(ee.node),
-                    attributes: Pe
+                    id: this.mirror.getId(kk.node),
+                    attributes: Rk
                   }
-                })).filter((ee => !Pe.has(ee.id))).filter((ee => this.mirror.has(ee.id))),
+                })).filter((kk => !Rk.has(kk.id))).filter((kk => this.mirror.has(kk.id))),
                 removes: this.removes,
-                adds: ee
+                adds: kk
               };
-              this.texts = [], this.attributes = [], this.attributeMap = new WeakMap, this.generatedAttributes = new WeakMap, this.removes = [], this.addedSet = new Set, this.movedSet = new Set, this.droppedSet = new Set, this.removesSubTreeCache = new Set, this.movedMap = {}, (te.texts.length || te.attributes.length || te.removes.length || te.adds.length) && this.mutationCb(te)
-            })), qP(this, "bufferBelongsToIframe", (ee => this.doc === ee.contentDocument)), qP(this, "genTextAreaValueMutation", (ee => {
-              let Pe = this.attributeMap.get(ee);
-              Pe || (Pe = {
-                node: ee,
+              this.texts = [], this.attributes = [], this.attributeMap = new WeakMap, this.generatedAttributes = new WeakMap, this.removes = [], this.addedSet = new Set, this.movedSet = new Set, this.droppedSet = new Set, this.removesSubTreeCache = new Set, this.movedMap = {}, (Tk.texts.length || Tk.attributes.length || Tk.removes.length || Tk.adds.length) && this.mutationCb(Tk)
+            })), QR(this, "bufferBelongsToIframe", (kk => this.doc === kk.contentDocument)), QR(this, "genTextAreaValueMutation", (kk => {
+              let Rk = this.attributeMap.get(kk);
+              Rk || (Rk = {
+                node: kk,
                 attributes: {},
                 styleDiff: {},
                 _unchangedStyles: {}
-              }, this.attributes.push(Pe), this.attributeMap.set(ee, Pe));
-              const Ne = Array.from(We.childNodes(ee), (ee => We.textContent(ee) || "")).join("");
-              Pe.attributes.value = dP({
-                element: ee,
+              }, this.attributes.push(Rk), this.attributeMap.set(kk, Rk));
+              const jk = Array.from(pk.childNodes(kk), (kk => pk.textContent(kk) || "")).join("");
+              Rk.attributes.value = dR({
+                element: kk,
                 maskInputOptions: this.maskInputOptions,
-                tagName: ee.tagName,
-                type: jP(ee),
-                value: Ne,
+                tagName: kk.tagName,
+                type: KR(kk),
+                value: jk,
                 maskInputFn: this.maskInputFn
               })
-            })), qP(this, "processMutation", (ee => {
-              if (!dN(ee.target, this.mirror, this.slimDOMOptions)) switch (ee.type) {
+            })), QR(this, "processMutation", (kk => {
+              if (!dj(kk.target, this.mirror, this.slimDOMOptions)) switch (kk.type) {
                 case "characterData": {
-                  const Pe = We.textContent(ee.target);
-                  XN(ee.target, this.blockClass, this.blockSelector, !1) || Pe === ee.oldValue || this.texts.push({
-                    value: iP(ee.target, this.maskTextClass, this.maskTextSelector, !0) && Pe ? this.maskTextFn ? this.maskTextFn(Pe, HN(ee.target)) : Pe.replace(/[\S]/g, "*") : Pe,
-                    node: ee.target
+                  const Rk = pk.textContent(kk.target);
+                  Ij(kk.target, this.blockClass, this.blockSelector, !1) || Rk === kk.oldValue || this.texts.push({
+                    value: eR(kk.target, this.maskTextClass, this.maskTextSelector, !0) && Rk ? this.maskTextFn ? this.maskTextFn(Rk, Bj(kk.target)) : Rk.replace(/[\S]/g, "*") : Rk,
+                    node: kk.target
                   });
                   break
                 }
                 case "attributes": {
-                  var Pe;
-                  const Me = ee.target,
-                    qe = VP(Me.tagName),
-                    ye = ee.attributeName,
-                    Ye = null !== (Pe = ee.attributeNamespace) && void 0 !== Pe ? Pe : null;
-                  let te = function(ee, Pe, Ne) {
-                      if (!Ne) return Pe;
-                      const Me = ee.getAttributeNodeNS(Ne, Pe);
-                      if (Me) return Me.name;
-                      if ("http://www.w3.org/1999/xlink" === Ne) return `xlink:${Pe}`;
-                      if ("http://www.w3.org/XML/1998/namespace" === Ne) return `xml:${Pe}`;
-                      if ("http://www.w3.org/2000/xmlns/" === Ne) return "xmlns" === Pe ? Pe : `xmlns:${Pe}`;
-                      const qe = ee.lookupPrefix(Ne);
-                      return qe ? `${qe}:${Pe}` : Pe
-                    }(Me, ye, Ye),
-                    le = Ye ? Me.getAttributeNS(Ye, ye) : ee.target.getAttribute(ye);
-                  if ("value" === te) {
-                    const ee = Me,
-                      Pe = jP(ee);
-                    le = dP({
-                      element: ee,
+                  var Rk;
+                  const rk = kk.target,
+                    Yk = lR(rk.tagName),
+                    Qk = kk.attributeName,
+                    wk = null !== (Rk = kk.attributeNamespace) && void 0 !== Rk ? Rk : null;
+                  let Tk = function(kk, Rk, jk) {
+                      if (!jk) return Rk;
+                      const rk = kk.getAttributeNodeNS(jk, Rk);
+                      if (rk) return rk.name;
+                      if ("http://www.w3.org/1999/xlink" === jk) return `xlink:${Rk}`;
+                      if ("http://www.w3.org/XML/1998/namespace" === jk) return `xml:${Rk}`;
+                      if ("http://www.w3.org/2000/xmlns/" === jk) return "xmlns" === Rk ? Rk : `xmlns:${Rk}`;
+                      const Yk = kk.lookupPrefix(jk);
+                      return Yk ? `${Yk}:${Rk}` : Rk
+                    }(rk, Qk, wk),
+                    ck = wk ? rk.getAttributeNS(wk, Qk) : kk.target.getAttribute(Qk);
+                  if ("value" === Tk) {
+                    const kk = rk,
+                      Rk = KR(kk);
+                    ck = dR({
+                      element: kk,
                       maskInputOptions: this.maskInputOptions,
-                      tagName: Me.tagName,
-                      type: Pe,
-                      value: le,
+                      tagName: rk.tagName,
+                      type: Rk,
+                      value: ck,
                       maskInputFn: this.maskInputFn
                     })
                   }
-                  if (XN(ee.target, this.blockClass, this.blockSelector, !1) || le === ee.oldValue) return;
-                  let se = this.attributeMap.get(ee.target);
-                  const Qe = "iframe" === qe && "src" === te;
-                  if (Qe && !this.keepIframeSrcFn(le) && Me.contentDocument) return;
-                  if ("type" === te && "input" === qe && "password" === (ee.oldValue || "").toLowerCase() && Me.setAttribute("data-rr-is-password", "true"), !CP(qe, te)) {
-                    var Ne;
-                    se || (se = {
-                      node: ee.target,
+                  if (Ij(kk.target, this.blockClass, this.blockSelector, !1) || ck === kk.oldValue) return;
+                  let yk = this.attributeMap.get(kk.target);
+                  const Uk = "iframe" === Yk && "src" === Tk;
+                  if (Uk && !this.keepIframeSrcFn(ck) && rk.contentDocument) return;
+                  if ("type" === Tk && "input" === Yk && "password" === (kk.oldValue || "").toLowerCase() && rk.setAttribute("data-rr-is-password", "true"), !mR(Yk, Tk)) {
+                    var jk;
+                    yk || (yk = {
+                      node: kk.target,
                       attributes: {},
                       styleDiff: {},
                       _unchangedStyles: {}
-                    }, this.attributes.push(se), this.attributeMap.set(ee.target, se));
-                    const Pe = BP(this.doc, qe, VP(te), le, Me, this.dataURLOptions);
-                    if (Qe && !this.keepIframeSrcFn(le) && (te = "rr_src"), se.attributes[te] = Pe, null === (Ne = this.generatedAttributes.get(ee.target)) || void 0 === Ne || Ne.delete(te), "style" === te) {
+                    }, this.attributes.push(yk), this.attributeMap.set(kk.target, yk));
+                    const Rk = PR(this.doc, Yk, lR(Tk), ck, rk, this.dataURLOptions);
+                    if (Uk && !this.keepIframeSrcFn(ck) && (Tk = "rr_src"), yk.attributes[Tk] = Rk, null === (jk = this.generatedAttributes.get(kk.target)) || void 0 === jk || jk.delete(Tk), "style" === Tk) {
                       if (!this.unattachedDoc) try {
                         this.unattachedDoc = document.implementation.createHTMLDocument()
-                      } catch (ee) {
+                      } catch (kk) {
                         this.unattachedDoc = this.doc
                       }
-                      const Pe = this.unattachedDoc.createElement("span"),
-                        Ne = Me.style;
-                      ee.oldValue && (Pe.style.cssText = ee.oldValue);
-                      for (const ee of Array.from(Ne)) {
-                        const Me = Ne.getPropertyValue(ee),
-                          qe = Ne.getPropertyPriority(ee);
-                        Me !== Pe.style.getPropertyValue(ee) || qe !== Pe.style.getPropertyPriority(ee) ? se.styleDiff[ee] = "" === qe ? Me : [Me, qe] : se._unchangedStyles[ee] = [Me, qe]
+                      const Rk = this.unattachedDoc.createElement("span"),
+                        jk = rk.style;
+                      kk.oldValue && (Rk.style.cssText = kk.oldValue);
+                      for (const kk of Array.from(jk)) {
+                        const rk = jk.getPropertyValue(kk),
+                          Yk = jk.getPropertyPriority(kk);
+                        rk !== Rk.style.getPropertyValue(kk) || Yk !== Rk.style.getPropertyPriority(kk) ? yk.styleDiff[kk] = "" === Yk ? rk : [rk, Yk] : yk._unchangedStyles[kk] = [rk, Yk]
                       }
-                      for (const ee of Array.from(Pe.style)) "" === Ne.getPropertyValue(ee) && (se.styleDiff[ee] = !1)
-                    } else if ("open" === te && "dialog" === qe) {
-                      se.attributes.rr_open_mode = Me.matches("dialog:modal") ? "modal" : "non-modal";
-                      let Pe = this.generatedAttributes.get(ee.target);
-                      Pe || (Pe = new Set, this.generatedAttributes.set(ee.target, Pe)), Pe.add("rr_open_mode")
+                      for (const kk of Array.from(Rk.style)) "" === jk.getPropertyValue(kk) && (yk.styleDiff[kk] = !1)
+                    } else if ("open" === Tk && "dialog" === Yk) {
+                      yk.attributes.rr_open_mode = rk.matches("dialog:modal") ? "modal" : "non-modal";
+                      let Rk = this.generatedAttributes.get(kk.target);
+                      Rk || (Rk = new Set, this.generatedAttributes.set(kk.target, Rk)), Rk.add("rr_open_mode")
                     }
                   }
                   break
                 }
                 case "childList":
-                  if (XN(ee.target, this.blockClass, this.blockSelector, !0)) return;
-                  if ("TEXTAREA" === ee.target.tagName) return void this.genTextAreaValueMutation(ee.target);
-                  ee.addedNodes.forEach((Pe => this.genAdds(Pe, ee.target))), ee.removedNodes.forEach((Pe => {
-                    const Ne = this.mirror.getId(Pe),
-                      Me = YP(ee.target) ? this.mirror.getId(We.host(ee.target)) : this.mirror.getId(ee.target);
-                    XN(ee.target, this.blockClass, this.blockSelector, !1) || dN(Pe, this.mirror, this.slimDOMOptions) || ! function(ee, Pe) {
-                      return -1 !== Pe.getId(ee)
-                    }(Pe, this.mirror) || (this.addedSet.has(Pe) ? (AN(this.addedSet, Pe), this.droppedSet.add(Pe)) : this.addedSet.has(ee.target) && -1 === Ne || VN(ee.target, this.mirror) || (this.movedSet.has(Pe) && this.movedMap[vN(Ne, Me)] ? AN(this.movedSet, Pe) : (this.removes.push({
-                      parentId: Me,
-                      id: Ne,
-                      isShadow: !(!YP(ee.target) || !tP(ee.target)) || void 0
-                    }), function(ee, Pe) {
-                      const Ne = [ee];
-                      for (; Ne.length;) {
-                        const ee = Ne.pop();
-                        Pe.has(ee) || (Pe.add(ee), We.childNodes(ee).forEach((ee => Ne.push(ee))))
+                  if (Ij(kk.target, this.blockClass, this.blockSelector, !0)) return;
+                  if ("TEXTAREA" === kk.target.tagName) return void this.genTextAreaValueMutation(kk.target);
+                  kk.addedNodes.forEach((Rk => this.genAdds(Rk, kk.target))), kk.removedNodes.forEach((Rk => {
+                    const jk = this.mirror.getId(Rk),
+                      rk = TR(kk.target) ? this.mirror.getId(pk.host(kk.target)) : this.mirror.getId(kk.target);
+                    Ij(kk.target, this.blockClass, this.blockSelector, !1) || dj(Rk, this.mirror, this.slimDOMOptions) || ! function(kk, Rk) {
+                      return -1 !== Rk.getId(kk)
+                    }(Rk, this.mirror) || (this.addedSet.has(Rk) ? (Xj(this.addedSet, Rk), this.droppedSet.add(Rk)) : this.addedSet.has(kk.target) && -1 === jk || lj(kk.target, this.mirror) || (this.movedSet.has(Rk) && this.movedMap[oj(jk, rk)] ? Xj(this.movedSet, Rk) : (this.removes.push({
+                      parentId: rk,
+                      id: jk,
+                      isShadow: !(!TR(kk.target) || !cR(kk.target)) || void 0
+                    }), function(kk, Rk) {
+                      const jk = [kk];
+                      for (; jk.length;) {
+                        const kk = jk.pop();
+                        Rk.has(kk) || (Rk.add(kk), pk.childNodes(kk).forEach((kk => jk.push(kk))))
                       }
-                    }(Pe, this.removesSubTreeCache))), this.mapRemoves.add(Pe))
+                    }(Rk, this.removesSubTreeCache))), this.mapRemoves.add(Rk))
                   }))
               }
-            })), qP(this, "genAdds", ((ee, Pe) => {
-              if (!this.processedNodeManager.inOtherBuffer(ee, this)) {
-                if (this.addedSet.has(ee)) return this.addedSet.delete(ee), void this.addedSet.add(ee);
-                if (!this.movedSet.has(ee)) {
-                  if (this.mirror.hasNode(ee)) {
-                    if (dN(ee, this.mirror, this.slimDOMOptions)) return;
-                    this.movedSet.add(ee);
-                    let Ne = null;
-                    Pe && this.mirror.hasNode(Pe) && (Ne = this.mirror.getId(Pe)), Ne && -1 !== Ne && (this.movedMap[vN(this.mirror.getId(ee), Ne)] = !0)
-                  } else this.addedSet.add(ee), this.droppedSet.delete(ee);
-                  if (!XN(ee, this.blockClass, this.blockSelector, !1)) {
-                    if (ee.nodeType === ee.TEXT_NODE) return;
-                    const Pe = We.childNodes(ee);
-                    for (let ee = 0, Ne = Pe.length; Ne > ee; ee++) {
-                      const Ne = Pe[ee];
-                      Ne && this.genAdds(Ne)
+            })), QR(this, "genAdds", ((kk, Rk) => {
+              if (!this.processedNodeManager.inOtherBuffer(kk, this)) {
+                if (this.addedSet.has(kk)) return this.addedSet.delete(kk), void this.addedSet.add(kk);
+                if (!this.movedSet.has(kk)) {
+                  if (this.mirror.hasNode(kk)) {
+                    if (dj(kk, this.mirror, this.slimDOMOptions)) return;
+                    this.movedSet.add(kk);
+                    let jk = null;
+                    Rk && this.mirror.hasNode(Rk) && (jk = this.mirror.getId(Rk)), jk && -1 !== jk && (this.movedMap[oj(this.mirror.getId(kk), jk)] = !0)
+                  } else this.addedSet.add(kk), this.droppedSet.delete(kk);
+                  if (!Ij(kk, this.blockClass, this.blockSelector, !1)) {
+                    if (kk.nodeType === kk.TEXT_NODE) return;
+                    const Rk = pk.childNodes(kk);
+                    for (let kk = 0, jk = Rk.length; jk > kk; kk++) {
+                      const jk = Rk[kk];
+                      jk && this.genAdds(jk)
                     }
-                    if (jN(ee)) {
-                      const Pe = We.childNodes(We.shadowRoot(ee));
-                      for (let Ne = 0, Me = Pe.length; Me > Ne; Ne++) {
-                        const Me = Pe[Ne];
-                        Me && (this.processedNodeManager.add(Me, this), this.genAdds(Me, ee))
+                    if (Kj(kk)) {
+                      const Rk = pk.childNodes(pk.shadowRoot(kk));
+                      for (let jk = 0, rk = Rk.length; rk > jk; jk++) {
+                        const rk = Rk[jk];
+                        rk && (this.processedNodeManager.add(rk, this), this.genAdds(rk, kk))
                       }
                     }
                   }
@@ -1922,9 +1922,9 @@ export const modules = {
               }
             }))
           }
-          init(ee) {
-            ["mutationCb", "blockClass", "blockSelector", "maskTextClass", "maskTextSelector", "inlineStylesheet", "maskInputOptions", "maskTextFn", "maskInputFn", "maskAllElementAttributes", "maskAttributeFn", "keepIframeSrcFn", "recordCanvas", "canvasMaskingConfigured", "inlineImages", "slimDOMOptions", "dataURLOptions", "doc", "mirror", "iframeManager", "stylesheetManager", "shadowDomManager", "canvasManager", "processedNodeManager"].forEach((Pe => {
-              this[Pe] = ee[Pe]
+          init(kk) {
+            ["mutationCb", "blockClass", "blockSelector", "maskTextClass", "maskTextSelector", "inlineStylesheet", "maskInputOptions", "maskTextFn", "maskInputFn", "maskAllElementAttributes", "maskAttributeFn", "keepIframeSrcFn", "recordCanvas", "canvasMaskingConfigured", "inlineImages", "slimDOMOptions", "dataURLOptions", "doc", "mirror", "iframeManager", "stylesheetManager", "shadowDomManager", "canvasManager", "processedNodeManager"].forEach((Rk => {
+              this[Rk] = kk[Rk]
             })), this.canvasManager.acquire()
           }
           freeze() {
@@ -1952,79 +1952,79 @@ export const modules = {
             return this.doc
           }
           destroy() {
-            for (const ee of this.mapRemoves) this.mapRemoves.delete(ee), this.mirror.removeNodeFromMap(ee)
+            for (const kk of this.mapRemoves) this.mapRemoves.delete(kk), this.mirror.removeNodeFromMap(kk)
           }
-          isBlockedAtEmission(ee) {
-            const Pe = this.blockClass,
-              Ne = Pe && "string" != typeof Pe && (Pe.global || Pe.sticky) ? new RegExp(Pe) : null;
-            for (; ee;) {
-              if (Ne && (Ne.lastIndex = 0), XN(ee, Ne || Pe, this.blockSelector, !0)) return !0;
-              const Me = "getRootNode" in ee ? We.getRootNode(ee) : null;
-              ee = (null == Me ? void 0 : Me.nodeType) === Node.DOCUMENT_FRAGMENT_NODE ? We.host(Me) : null
+          isBlockedAtEmission(kk) {
+            const Rk = this.blockClass,
+              jk = Rk && "string" != typeof Rk && (Rk.global || Rk.sticky) ? new RegExp(Rk) : null;
+            for (; kk;) {
+              if (jk && (jk.lastIndex = 0), Ij(kk, jk || Rk, this.blockSelector, !0)) return !0;
+              const rk = "getRootNode" in kk ? pk.getRootNode(kk) : null;
+              kk = (null == rk ? void 0 : rk.nodeType) === Node.DOCUMENT_FRAGMENT_NODE ? pk.host(rk) : null
             }
             return !1
           }
         };
 
-      function AN(ee, Pe) {
-        const Ne = [Pe];
-        for (; Ne.length;) {
-          const Pe = Ne.pop();
-          if (ee.delete(Pe), Pe.nodeType === Pe.TEXT_NODE) continue;
-          const Me = We.childNodes(Pe);
-          for (let ee = 0, qe = Me.length; qe > ee; ee++) {
-            const Pe = Me[ee];
-            Pe && Ne.push(Pe)
+      function Xj(kk, Rk) {
+        const jk = [Rk];
+        for (; jk.length;) {
+          const Rk = jk.pop();
+          if (kk.delete(Rk), Rk.nodeType === Rk.TEXT_NODE) continue;
+          const rk = pk.childNodes(Rk);
+          for (let kk = 0, Yk = rk.length; Yk > kk; kk++) {
+            const Rk = rk[kk];
+            Rk && jk.push(Rk)
           }
         }
       }
 
-      function nN(ee, Pe, Ne) {
-        return 0 !== ee.size && function(ee, Pe) {
-          const Ne = We.parentNode(Pe);
-          return !!Ne && ee.has(Ne)
-        }(ee, Pe)
+      function xj(kk, Rk, jk) {
+        return 0 !== kk.size && function(kk, Rk) {
+          const jk = pk.parentNode(Rk);
+          return !!jk && kk.has(jk)
+        }(kk, Rk)
       }
 
-      function UN(ee, Pe) {
-        if (0 === ee.size) return !1;
-        let Ne = We.parentNode(Pe);
-        for (; Ne;) {
-          if (ee.has(Ne)) return !0;
-          Ne = We.parentNode(Ne)
+      function Jj(kk, Rk) {
+        if (0 === kk.size) return !1;
+        let jk = pk.parentNode(Rk);
+        for (; jk;) {
+          if (kk.has(jk)) return !0;
+          jk = pk.parentNode(jk)
         }
         return !1
       }
-      var wN = function(ee) {
-          let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "rrweb";
-          return DN ? function() {
+      var Nj = function(kk) {
+          let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "rrweb";
+          return Hj ? function() {
             try {
-              return ee(...arguments)
-            } catch (ee) {
-              if (DN && !0 === DN(ee, Pe)) return;
-              throw ee
+              return kk(...arguments)
+            } catch (kk) {
+              if (Hj && !0 === Hj(kk, Rk)) return;
+              throw kk
             }
-          } : ee
+          } : kk
         },
-        EN = [];
+        vj = [];
 
-      function TN(ee) {
+      function fj(kk) {
         try {
-          if ("composedPath" in ee) {
-            const Pe = ee.composedPath();
-            if (Pe.length) return Pe[0]
-          } else if ("path" in ee && ee.path.length) return ee.path[0]
-        } catch (ee) {}
-        return ee && ee.target
+          if ("composedPath" in kk) {
+            const Rk = kk.composedPath();
+            if (Rk.length) return Rk[0]
+          } else if ("path" in kk && kk.path.length) return kk.path[0]
+        } catch (kk) {}
+        return kk && kk.target
       }
 
-      function oN(ee, Pe) {
-        const Ne = new pN;
-        let Me;
-        Ne.init(ee);
+      function ij(kk, Rk) {
+        const jk = new tj;
+        let rk;
+        jk.init(kk);
         try {
-          Me = new(Ke())(wN(Ne.processMutations.bind(Ne)));
-          const qe = {
+          rk = new(Kk())(Nj(jk.processMutations.bind(jk)));
+          const Yk = {
             attributes: !0,
             attributeOldValue: !0,
             characterData: !0,
@@ -2032,979 +2032,979 @@ export const modules = {
             childList: !0,
             subtree: !0
           };
-          return ee.attributeFilter && ee.attributeFilter.length > 0 && (qe.attributeFilter = ee.attributeFilter), Me.observe(Pe, qe), EN.push(Ne), {
-            observer: Me,
-            buffer: Ne
+          return kk.attributeFilter && kk.attributeFilter.length > 0 && (Yk.attributeFilter = kk.attributeFilter), rk.observe(Rk, Yk), vj.push(jk), {
+            observer: rk,
+            buffer: jk
           }
-        } catch (ee) {
+        } catch (kk) {
           try {
-            null == Me || Me.disconnect(), Ne.destroy(), Ne.reset()
-          } catch (ee) {}
-          throw ee
+            null == rk || rk.disconnect(), jk.destroy(), jk.reset()
+          } catch (kk) {}
+          throw kk
         }
       }
 
-      function gN(ee) {
+      function Vj(kk) {
         let {
-          scrollCb: Pe,
-          doc: Ne,
-          mirror: Me,
-          blockClass: qe,
-          blockSelector: ye,
-          sampling: Ye
-        } = ee;
-        const te = new Map,
-          le = ee => {
-            const Ye = TN(ee);
-            if (!Ye || XN(Ye, qe, ye, !0)) return;
-            const le = Me.getId(Ye);
-            let se, Qe;
-            if (Ye === Ne && Ne.defaultView) {
-              const ee = mN(Ne.defaultView);
-              se = ee.left, Qe = ee.top
-            } else se = Ye.scrollLeft, Qe = Ye.scrollTop;
-            const xe = `${se},${Qe}`;
-            te.get(le) !== xe && (te.set(le, xe), Pe({
-              id: le,
-              x: se,
-              y: Qe
+          scrollCb: Rk,
+          doc: jk,
+          mirror: rk,
+          blockClass: Yk,
+          blockSelector: Qk,
+          sampling: wk
+        } = kk;
+        const Tk = new Map,
+          ck = kk => {
+            const wk = fj(kk);
+            if (!wk || Ij(wk, Yk, Qk, !0)) return;
+            const ck = rk.getId(wk);
+            let yk, Uk;
+            if (wk === jk && jk.defaultView) {
+              const kk = Lj(jk.defaultView);
+              yk = kk.left, Uk = kk.top
+            } else yk = wk.scrollLeft, Uk = wk.scrollTop;
+            const Ak = `${yk},${Uk}`;
+            Tk.get(ck) !== Ak && (Tk.set(ck, Ak), Rk({
+              id: ck,
+              x: yk,
+              y: Uk
             }))
           },
-          se = [yN("scroll", wN(xN(wN((ee => le(ee))), Ye.scroll || 100)), Ne)];
-        return "onscrollend" in Ne && se.push(yN("scrollend", wN(le), Ne)), () => se.forEach((ee => ee()))
+          yk = [wj("scroll", Nj(Cj(Nj((kk => ck(kk))), wk.scroll || 100)), jk)];
+        return "onscrollend" in jk && yk.push(wj("scrollend", Nj(ck), jk)), () => yk.forEach((kk => kk()))
       }
 
-      function GN(ee, Pe) {
-        for (let Ne = EN.length - 1; Ne >= 0; Ne--) {
-          const Me = EN[Ne];
-          if (!Me) continue;
-          let qe = Me.bufferBelongsToIframe(ee);
-          !qe && Pe && Pe.has(Me.bufferDoc()) && (qe = !0), qe && (Me.reset(), EN.splice(Ne, 1))
+      function sj(kk, Rk) {
+        for (let jk = vj.length - 1; jk >= 0; jk--) {
+          const rk = vj[jk];
+          if (!rk) continue;
+          let Yk = rk.bufferBelongsToIframe(kk);
+          !Yk && Rk && Rk.has(rk.bufferDoc()) && (Yk = !0), Yk && (rk.reset(), vj.splice(jk, 1))
         }
       }
-      var rN = ["INPUT", "TEXTAREA", "SELECT"],
-        BN = new WeakMap;
+      var uj = ["INPUT", "TEXTAREA", "SELECT"],
+        Pj = new WeakMap;
 
-      function CN(ee) {
-        return function ee(Pe, Ne) {
-          if (cN("CSSGroupingRule") && Pe.parentRule instanceof CSSGroupingRule || cN("CSSMediaRule") && Pe.parentRule instanceof CSSMediaRule || cN("CSSSupportsRule") && Pe.parentRule instanceof CSSSupportsRule || cN("CSSConditionRule") && Pe.parentRule instanceof CSSConditionRule) {
-            const Me = Array.from(Pe.parentRule.cssRules).indexOf(Pe);
-            return Ne.unshift(Me), ee(Pe.parentRule, Ne)
+      function mj(kk) {
+        return function kk(Rk, jk) {
+          if (Oj("CSSGroupingRule") && Rk.parentRule instanceof CSSGroupingRule || Oj("CSSMediaRule") && Rk.parentRule instanceof CSSMediaRule || Oj("CSSSupportsRule") && Rk.parentRule instanceof CSSSupportsRule || Oj("CSSConditionRule") && Rk.parentRule instanceof CSSConditionRule) {
+            const rk = Array.from(Rk.parentRule.cssRules).indexOf(Rk);
+            return jk.unshift(rk), kk(Rk.parentRule, jk)
           }
-          if (Pe.parentStyleSheet) {
-            const ee = Array.from(Pe.parentStyleSheet.cssRules).indexOf(Pe);
-            Ne.unshift(ee)
+          if (Rk.parentStyleSheet) {
+            const kk = Array.from(Rk.parentStyleSheet.cssRules).indexOf(Rk);
+            jk.unshift(kk)
           }
-          return Ne
-        }(ee, [])
+          return jk
+        }(kk, [])
       }
 
-      function fN(ee, Pe, Ne) {
-        let Me, qe;
-        return ee ? (ee.ownerNode ? Me = Pe.getId(ee.ownerNode) : qe = Ne.getId(ee), {
-          styleId: qe,
-          id: Me
+      function hj(kk, Rk, jk) {
+        let rk, Yk;
+        return kk ? (kk.ownerNode ? rk = Rk.getId(kk.ownerNode) : Yk = jk.getId(kk), {
+          styleId: Yk,
+          id: rk
         }) : {}
       }
 
-      function IN(ee, Pe) {
+      function gj(kk, Rk) {
         let {
-          mirror: Ne,
-          stylesheetManager: Me
-        } = ee;
-        var qe, ye;
-        let Ye = null;
-        Ye = Ne.getId("#document" === Pe.nodeName ? Pe : We.host(Pe));
-        const te = "#document" === Pe.nodeName ? null === (qe = Pe.defaultView) || void 0 === qe ? void 0 : qe.Document : null === (ye = Pe.ownerDocument) || void 0 === ye || null === (ye = ye.defaultView) || void 0 === ye ? void 0 : ye.ShadowRoot,
-          le = (null == te ? void 0 : te.prototype) ? Object.getOwnPropertyDescriptor(null == te ? void 0 : te.prototype, "adoptedStyleSheets") : void 0;
-        return null !== Ye && -1 !== Ye && te && le ? (Object.defineProperty(Pe, "adoptedStyleSheets", {
-          configurable: le.configurable,
-          enumerable: le.enumerable,
+          mirror: jk,
+          stylesheetManager: rk
+        } = kk;
+        var Yk, Qk;
+        let wk = null;
+        wk = jk.getId("#document" === Rk.nodeName ? Rk : pk.host(Rk));
+        const Tk = "#document" === Rk.nodeName ? null === (Yk = Rk.defaultView) || void 0 === Yk ? void 0 : Yk.Document : null === (Qk = Rk.ownerDocument) || void 0 === Qk || null === (Qk = Qk.defaultView) || void 0 === Qk ? void 0 : Qk.ShadowRoot,
+          ck = (null == Tk ? void 0 : Tk.prototype) ? Object.getOwnPropertyDescriptor(null == Tk ? void 0 : Tk.prototype, "adoptedStyleSheets") : void 0;
+        return null !== wk && -1 !== wk && Tk && ck ? (Object.defineProperty(Rk, "adoptedStyleSheets", {
+          configurable: ck.configurable,
+          enumerable: ck.enumerable,
           get() {
-            var ee;
-            return null === (ee = le.get) || void 0 === ee ? void 0 : ee.call(this)
+            var kk;
+            return null === (kk = ck.get) || void 0 === kk ? void 0 : kk.call(this)
           },
-          set(ee) {
-            let Pe;
+          set(kk) {
+            let Rk;
             try {
-              var Ne;
-              Pe = null === (Ne = le.set) || void 0 === Ne ? void 0 : Ne.call(this, ee)
-            } catch (ee) {
-              if (ee && "object" == typeof ee && "NotAllowedError" === ee.name) return;
-              throw ee
+              var jk;
+              Rk = null === (jk = ck.set) || void 0 === jk ? void 0 : jk.call(this, kk)
+            } catch (kk) {
+              if (kk && "object" == typeof kk && "NotAllowedError" === kk.name) return;
+              throw kk
             }
-            if (null !== Ye && -1 !== Ye) try {
-              Me.adoptStyleSheets(ee, Ye)
-            } catch (ee) {}
-            return Pe
+            if (null !== wk && -1 !== wk) try {
+              rk.adoptStyleSheets(kk, wk)
+            } catch (kk) {}
+            return Rk
           }
-        }), wN((() => {
-          Object.defineProperty(Pe, "adoptedStyleSheets", {
-            configurable: le.configurable,
-            enumerable: le.enumerable,
-            get: le.get,
-            set: le.set
+        }), Nj((() => {
+          Object.defineProperty(Rk, "adoptedStyleSheets", {
+            configurable: ck.configurable,
+            enumerable: ck.enumerable,
+            get: ck.get,
+            set: ck.set
           })
         }))) : () => {}
       }
-      var iN = new Set;
+      var ej = new Set;
 
-      function ON(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const Ne = ee.doc.defaultView;
-        if (!Ne) return () => {};
-        let qe, ye;
-        ! function(ee, Pe) {
+      function Wj(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const jk = kk.doc.defaultView;
+        if (!jk) return () => {};
+        let Yk, Qk;
+        ! function(kk, Rk) {
           const {
-            mutationCb: Ne,
-            mousemoveCb: Me,
-            mouseInteractionCb: qe,
-            scrollCb: ye,
-            viewportResizeCb: Ye,
-            inputCb: te,
-            mediaInteractionCb: le,
-            styleSheetRuleCb: se,
-            styleDeclarationCb: Qe,
-            canvasMutationCb: xe,
-            fontCb: Re,
-            selectionCb: Le,
-            customElementCb: me
-          } = ee;
-          ee.mutationCb = function() {
-            Pe.mutation && Pe.mutation(...arguments), Ne(...arguments)
-          }, ee.mousemoveCb = function() {
-            Pe.mousemove && Pe.mousemove(...arguments), Me(...arguments)
-          }, ee.mouseInteractionCb = function() {
-            Pe.mouseInteraction && Pe.mouseInteraction(...arguments), qe(...arguments)
-          }, ee.scrollCb = function() {
-            Pe.scroll && Pe.scroll(...arguments), ye(...arguments)
-          }, ee.viewportResizeCb = function() {
-            Pe.viewportResize && Pe.viewportResize(...arguments), Ye(...arguments)
-          }, ee.inputCb = function() {
-            Pe.input && Pe.input(...arguments), te(...arguments)
-          }, ee.mediaInteractionCb = function() {
-            Pe.mediaInteaction && Pe.mediaInteaction(...arguments), le(...arguments)
-          }, ee.styleSheetRuleCb = function() {
-            Pe.styleSheetRule && Pe.styleSheetRule(...arguments), se(...arguments)
-          }, ee.styleDeclarationCb = function() {
-            Pe.styleDeclaration && Pe.styleDeclaration(...arguments), Qe(...arguments)
-          }, ee.canvasMutationCb = function() {
-            Pe.canvasMutation && Pe.canvasMutation(...arguments), xe(...arguments)
-          }, ee.fontCb = function() {
-            Pe.font && Pe.font(...arguments), Re(...arguments)
-          }, ee.selectionCb = function() {
-            Pe.selection && Pe.selection(...arguments), Le(...arguments)
-          }, ee.customElementCb = function() {
-            Pe.customElement && Pe.customElement(...arguments), me(...arguments)
+            mutationCb: jk,
+            mousemoveCb: rk,
+            mouseInteractionCb: Yk,
+            scrollCb: Qk,
+            viewportResizeCb: wk,
+            inputCb: Tk,
+            mediaInteractionCb: ck,
+            styleSheetRuleCb: yk,
+            styleDeclarationCb: Uk,
+            canvasMutationCb: Ak,
+            fontCb: Ck,
+            selectionCb: Ek,
+            customElementCb: Gk
+          } = kk;
+          kk.mutationCb = function() {
+            Rk.mutation && Rk.mutation(...arguments), jk(...arguments)
+          }, kk.mousemoveCb = function() {
+            Rk.mousemove && Rk.mousemove(...arguments), rk(...arguments)
+          }, kk.mouseInteractionCb = function() {
+            Rk.mouseInteraction && Rk.mouseInteraction(...arguments), Yk(...arguments)
+          }, kk.scrollCb = function() {
+            Rk.scroll && Rk.scroll(...arguments), Qk(...arguments)
+          }, kk.viewportResizeCb = function() {
+            Rk.viewportResize && Rk.viewportResize(...arguments), wk(...arguments)
+          }, kk.inputCb = function() {
+            Rk.input && Rk.input(...arguments), Tk(...arguments)
+          }, kk.mediaInteractionCb = function() {
+            Rk.mediaInteaction && Rk.mediaInteaction(...arguments), ck(...arguments)
+          }, kk.styleSheetRuleCb = function() {
+            Rk.styleSheetRule && Rk.styleSheetRule(...arguments), yk(...arguments)
+          }, kk.styleDeclarationCb = function() {
+            Rk.styleDeclaration && Rk.styleDeclaration(...arguments), Uk(...arguments)
+          }, kk.canvasMutationCb = function() {
+            Rk.canvasMutation && Rk.canvasMutation(...arguments), Ak(...arguments)
+          }, kk.fontCb = function() {
+            Rk.font && Rk.font(...arguments), Ck(...arguments)
+          }, kk.selectionCb = function() {
+            Rk.selection && Rk.selection(...arguments), Ek(...arguments)
+          }, kk.customElementCb = function() {
+            Rk.customElement && Rk.customElement(...arguments), Gk(...arguments)
           }
-        }(ee, Pe);
-        const Ye = [],
-          te = wN((() => {
+        }(kk, Rk);
+        const wk = [],
+          Tk = Nj((() => {
             try {
-              if (ye) try {
-                ye.destroy(), ye.reset()
+              if (Qk) try {
+                Qk.destroy(), Qk.reset()
               } finally {
-                const ee = EN.indexOf(ye); - 1 !== ee && EN.splice(ee, 1)
+                const kk = vj.indexOf(Qk); - 1 !== kk && vj.splice(kk, 1)
               }
-              ee.shadowDomManager.resetForDoc(ee.doc), null == qe || qe.disconnect()
+              kk.shadowDomManager.resetForDoc(kk.doc), null == Yk || Yk.disconnect()
             } finally {
-              lN(Ye)
+              yj(wk)
             }
           })),
-          xe = (ee, Pe) => {
-            const Ne = wN((() => {
+          Ak = (kk, Rk) => {
+            const jk = Nj((() => {
               try {
-                return Pe()
-              } catch (Pe) {
-                throw iN.add(ee), Pe
+                return Rk()
+              } catch (Rk) {
+                throw ej.add(kk), Rk
               }
             }))();
-            "function" == typeof Ne && Ye.push(Ne)
+            "function" == typeof jk && wk.push(jk)
           };
         try {
-          if (ee.recordDOM && xe("mutation", (() => {
-              const Pe = oN(ee, ee.doc);
-              qe = Pe.observer, ye = Pe.buffer
-            })), xe("move", (() => function(ee) {
+          if (kk.recordDOM && Ak("mutation", (() => {
+              const Rk = ij(kk, kk.doc);
+              Yk = Rk.observer, Qk = Rk.buffer
+            })), Ak("move", (() => function(kk) {
               let {
-                mousemoveCb: Pe,
-                sampling: Ne,
-                doc: Me,
-                mirror: qe
-              } = ee;
-              if (!1 === Ne.mousemove) return () => {};
-              const ye = "number" == typeof Ne.mousemove ? Ne.mousemove : 50,
-                Ye = "number" == typeof Ne.mousemoveCallback ? Ne.mousemoveCallback : 500;
-              let te, se = [];
-              const Qe = xN(wN((ee => {
-                  const Ne = Date.now() - te;
-                  Pe(se.map((ee => (ee.timeOffset -= Ne, ee))), ee), se = [], te = null
-                })), Ye),
-                xe = wN(xN(wN((ee => {
-                  const Pe = TN(ee),
+                mousemoveCb: Rk,
+                sampling: jk,
+                doc: rk,
+                mirror: Yk
+              } = kk;
+              if (!1 === jk.mousemove) return () => {};
+              const Qk = "number" == typeof jk.mousemove ? jk.mousemove : 50,
+                wk = "number" == typeof jk.mousemoveCallback ? jk.mousemoveCallback : 500;
+              let Tk, yk = [];
+              const Uk = Cj(Nj((kk => {
+                  const jk = Date.now() - Tk;
+                  Rk(yk.map((kk => (kk.timeOffset -= jk, kk))), kk), yk = [], Tk = null
+                })), wk),
+                Ak = Nj(Cj(Nj((kk => {
+                  const Rk = fj(kk),
                     {
-                      clientX: Ne,
-                      clientY: Me
-                    } = FN(ee) ? ee.changedTouches[0] : ee;
-                  te || (te = LN()), se.push({
-                    x: Ne,
-                    y: Me,
-                    id: qe.getId(Pe),
-                    timeOffset: LN() - te
-                  }), Qe("undefined" != typeof DragEvent && ee instanceof DragEvent ? le.Drag : ee instanceof MouseEvent ? le.MouseMove : le.TouchMove)
-                })), ye, {
+                      clientX: jk,
+                      clientY: rk
+                    } = Sj(kk) ? kk.changedTouches[0] : kk;
+                  Tk || (Tk = Gj()), yk.push({
+                    x: jk,
+                    y: rk,
+                    id: Yk.getId(Rk),
+                    timeOffset: Gj() - Tk
+                  }), Uk("undefined" != typeof DragEvent && kk instanceof DragEvent ? ck.Drag : kk instanceof MouseEvent ? ck.MouseMove : ck.TouchMove)
+                })), Qk, {
                   trailing: !1
                 })),
-                Re = [yN("mousemove", xe, Me), yN("touchmove", xe, Me), yN("drag", xe, Me)];
-              return wN((() => {
-                Re.forEach((ee => ee()))
+                Ck = [wj("mousemove", Ak, rk), wj("touchmove", Ak, rk), wj("drag", Ak, rk)];
+              return Nj((() => {
+                Ck.forEach((kk => kk()))
               }))
-            }(ee))), xe("mouseInteraction", (() => function(ee) {
+            }(kk))), Ak("mouseInteraction", (() => function(kk) {
               let {
-                mouseInteractionCb: Pe,
-                doc: Ne,
-                mirror: qe,
-                blockClass: ye,
-                blockSelector: Ye,
-                sampling: te
-              } = ee;
-              if (!1 === te.mouseInteraction) return () => {};
-              const le = !0 === te.mouseInteraction || void 0 === te.mouseInteraction ? {} : te.mouseInteraction,
-                xe = [];
-              let Re = null;
-              return Object.keys(se).filter((ee => Number.isNaN(Number(ee)) && !ee.endsWith("_Departed") && !1 !== le[ee])).forEach((ee => {
-                let te = VP(ee);
-                const le = (ee => Ne => {
-                  const te = TN(Ne);
-                  if (XN(te, ye, Ye, !0)) return;
-                  let le = null,
-                    xe = ee;
-                  if ("pointerType" in Ne) {
-                    switch (Ne.pointerType) {
+                mouseInteractionCb: Rk,
+                doc: jk,
+                mirror: Yk,
+                blockClass: Qk,
+                blockSelector: wk,
+                sampling: Tk
+              } = kk;
+              if (!1 === Tk.mouseInteraction) return () => {};
+              const ck = !0 === Tk.mouseInteraction || void 0 === Tk.mouseInteraction ? {} : Tk.mouseInteraction,
+                Ak = [];
+              let Ck = null;
+              return Object.keys(yk).filter((kk => Number.isNaN(Number(kk)) && !kk.endsWith("_Departed") && !1 !== ck[kk])).forEach((kk => {
+                let Tk = lR(kk);
+                const ck = (kk => jk => {
+                  const Tk = fj(jk);
+                  if (Ij(Tk, Qk, wk, !0)) return;
+                  let ck = null,
+                    Ak = kk;
+                  if ("pointerType" in jk) {
+                    switch (jk.pointerType) {
                       case "mouse":
-                        le = Qe.Mouse;
+                        ck = Uk.Mouse;
                         break;
                       case "touch":
-                        le = Qe.Touch;
+                        ck = Uk.Touch;
                         break;
                       case "pen":
-                        le = Qe.Pen
+                        ck = Uk.Pen
                     }
-                    le === Qe.Touch && (se[ee] === se.MouseDown ? xe = "TouchStart" : se[ee] === se.MouseUp && (xe = "TouchEnd"))
-                  } else FN(Ne) && (le = Qe.Touch);
-                  null !== le ? (Re = le, (xe.startsWith("Touch") && le === Qe.Touch || xe.startsWith("Mouse") && le === Qe.Mouse) && (le = null)) : se[ee] === se.Click && (le = Re, Re = null);
-                  const Le = FN(Ne) ? Ne.changedTouches[0] : Ne;
-                  if (!Le) return;
-                  const me = qe.getId(te),
+                    ck === Uk.Touch && (yk[kk] === yk.MouseDown ? Ak = "TouchStart" : yk[kk] === yk.MouseUp && (Ak = "TouchEnd"))
+                  } else Sj(jk) && (ck = Uk.Touch);
+                  null !== ck ? (Ck = ck, (Ak.startsWith("Touch") && ck === Uk.Touch || Ak.startsWith("Mouse") && ck === Uk.Mouse) && (ck = null)) : yk[kk] === yk.Click && (ck = Ck, Ck = null);
+                  const Ek = Sj(jk) ? jk.changedTouches[0] : jk;
+                  if (!Ek) return;
+                  const Gk = Yk.getId(Tk),
                     {
-                      clientX: he,
-                      clientY: ue
-                    } = Le;
-                  wN(Pe)(Me({
-                    type: se[xe],
-                    id: me,
-                    x: he,
-                    y: ue
-                  }, null !== le && {
-                    pointerType: le
+                      clientX: Lk,
+                      clientY: Dk
+                    } = Ek;
+                  Nj(Rk)(rk({
+                    type: yk[Ak],
+                    id: Gk,
+                    x: Lk,
+                    y: Dk
+                  }, null !== ck && {
+                    pointerType: ck
                   }))
-                })(ee);
-                if (window.PointerEvent) switch (se[ee]) {
-                  case se.MouseDown:
-                  case se.MouseUp:
-                    te = te.replace("mouse", "pointer");
+                })(kk);
+                if (window.PointerEvent) switch (yk[kk]) {
+                  case yk.MouseDown:
+                  case yk.MouseUp:
+                    Tk = Tk.replace("mouse", "pointer");
                     break;
-                  case se.TouchStart:
-                  case se.TouchEnd:
+                  case yk.TouchStart:
+                  case yk.TouchEnd:
                     return
                 }
-                xe.push(yN(te, le, Ne))
-              })), wN((() => {
-                xe.forEach((ee => ee()))
+                Ak.push(wj(Tk, ck, jk))
+              })), Nj((() => {
+                Ak.forEach((kk => kk()))
               }))
-            }(ee))), xe("scroll", (() => gN(ee))), xe("viewportResize", (() => function(ee, Pe) {
+            }(kk))), Ak("scroll", (() => Vj(kk))), Ak("viewportResize", (() => function(kk, Rk) {
               let {
-                viewportResizeCb: Ne
-              } = ee, {
-                win: Me
-              } = Pe, qe = -1, ye = -1;
-              return yN("resize", wN(xN(wN((() => {
-                const ee = hN(),
-                  Pe = uN();
-                qe === ee && ye === Pe || (Ne({
-                  width: Number(Pe),
-                  height: Number(ee)
-                }), qe = ee, ye = Pe)
-              })), 200)), Me)
-            }(ee, {
-              win: Ne
-            }))), xe("input", (() => function(ee) {
+                viewportResizeCb: jk
+              } = kk, {
+                win: rk
+              } = Rk, Yk = -1, Qk = -1;
+              return wj("resize", Nj(Cj(Nj((() => {
+                const kk = Dj(),
+                  Rk = bj();
+                Yk === kk && Qk === Rk || (jk({
+                  width: Number(Rk),
+                  height: Number(kk)
+                }), Yk = kk, Qk = Rk)
+              })), 200)), rk)
+            }(kk, {
+              win: jk
+            }))), Ak("input", (() => function(kk) {
               let {
-                inputCb: Pe,
-                doc: Ne,
-                mirror: qe,
-                blockClass: ye,
-                blockSelector: Ye,
-                ignoreClass: te,
-                ignoreSelector: le,
-                maskInputOptions: se,
-                maskInputFn: Qe,
-                sampling: xe,
-                userTriggeredOnInput: Re
-              } = ee;
+                inputCb: Rk,
+                doc: jk,
+                mirror: Yk,
+                blockClass: Qk,
+                blockSelector: wk,
+                ignoreClass: Tk,
+                ignoreSelector: ck,
+                maskInputOptions: yk,
+                maskInputFn: Uk,
+                sampling: Ak,
+                userTriggeredOnInput: Ck
+              } = kk;
 
-              function Le(ee) {
-                let Pe = TN(ee);
-                const Me = ee.isTrusted,
-                  qe = Ne.defaultView;
-                if (Pe && qe && !(Pe instanceof qe.HTMLElement)) return;
-                const xe = Pe && Pe.tagName;
-                if (Pe && "OPTION" === xe && (Pe = We.parentElement(Pe)), !Pe || !xe || 0 > rN.indexOf(xe) || XN(Pe, ye, Ye, !0)) return;
-                if (Pe.classList.contains(te) || le && Pe.matches(le)) return;
-                let Le = Pe.value,
-                  he = !1;
-                const ue = jP(Pe) || "";
-                "radio" === ue || "checkbox" === ue ? he = Pe.checked : (se[xe.toLowerCase()] || se[ue]) && (Le = dP({
-                  element: Pe,
-                  maskInputOptions: se,
-                  tagName: xe,
-                  type: ue,
-                  value: Le,
-                  maskInputFn: Qe
-                })), me(Pe, Re ? {
-                  text: Le,
-                  isChecked: he,
-                  userTriggered: Me
+              function Ek(kk) {
+                let Rk = fj(kk);
+                const rk = kk.isTrusted,
+                  Yk = jk.defaultView;
+                if (Rk && Yk && !(Rk instanceof Yk.HTMLElement)) return;
+                const Ak = Rk && Rk.tagName;
+                if (Rk && "OPTION" === Ak && (Rk = pk.parentElement(Rk)), !Rk || !Ak || 0 > uj.indexOf(Ak) || Ij(Rk, Qk, wk, !0)) return;
+                if (Rk.classList.contains(Tk) || ck && Rk.matches(ck)) return;
+                let Ek = Rk.value,
+                  Lk = !1;
+                const Dk = KR(Rk) || "";
+                "radio" === Dk || "checkbox" === Dk ? Lk = Rk.checked : (yk[Ak.toLowerCase()] || yk[Dk]) && (Ek = dR({
+                  element: Rk,
+                  maskInputOptions: yk,
+                  tagName: Ak,
+                  type: Dk,
+                  value: Ek,
+                  maskInputFn: Uk
+                })), Gk(Rk, Ck ? {
+                  text: Ek,
+                  isChecked: Lk,
+                  userTriggered: rk
                 } : {
-                  text: Le,
-                  isChecked: he
+                  text: Ek,
+                  isChecked: Lk
                 });
-                const He = Pe.name;
-                "radio" === ue && He && he && Ne.querySelectorAll(`input[type="radio"][name="${He}"]`).forEach((ee => {
-                  if (ee !== Pe) {
-                    const Pe = ee.value;
-                    me(ee, Re ? {
-                      text: Pe,
-                      isChecked: !he,
+                const bk = Rk.name;
+                "radio" === Dk && bk && Lk && jk.querySelectorAll(`input[type="radio"][name="${bk}"]`).forEach((kk => {
+                  if (kk !== Rk) {
+                    const Rk = kk.value;
+                    Gk(kk, Ck ? {
+                      text: Rk,
+                      isChecked: !Lk,
                       userTriggered: !1
                     } : {
-                      text: Pe,
-                      isChecked: !he
+                      text: Rk,
+                      isChecked: !Lk
                     })
                   }
                 }))
               }
 
-              function me(ee, Ne) {
-                const ye = BN.get(ee);
-                if (!ye || ye.text !== Ne.text || ye.isChecked !== Ne.isChecked) {
-                  BN.set(ee, Ne);
-                  const ye = qe.getId(ee);
-                  wN(Pe)(Me(Me({}, Ne), {}, {
-                    id: ye
+              function Gk(kk, jk) {
+                const Qk = Pj.get(kk);
+                if (!Qk || Qk.text !== jk.text || Qk.isChecked !== jk.isChecked) {
+                  Pj.set(kk, jk);
+                  const Qk = Yk.getId(kk);
+                  Nj(Rk)(rk(rk({}, jk), {}, {
+                    id: Qk
                   }))
                 }
               }
-              const he = ("last" === xe.input ? ["change"] : ["input", "change"]).map((ee => yN(ee, wN(Le), Ne))),
-                ue = Ne.defaultView;
-              if (!ue) return () => {
-                he.forEach((ee => ee()))
+              const Lk = ("last" === Ak.input ? ["change"] : ["input", "change"]).map((kk => wj(kk, Nj(Ek), jk))),
+                Dk = jk.defaultView;
+              if (!Dk) return () => {
+                Lk.forEach((kk => kk()))
               };
-              const He = ue.Object.getOwnPropertyDescriptor(ue.HTMLInputElement.prototype, "value");
-              return He && He.set && he.push(...[
-                [ue.HTMLInputElement.prototype, "value"],
-                [ue.HTMLInputElement.prototype, "checked"],
-                [ue.HTMLSelectElement.prototype, "value"],
-                [ue.HTMLTextAreaElement.prototype, "value"],
-                [ue.HTMLSelectElement.prototype, "selectedIndex"],
-                [ue.HTMLOptionElement.prototype, "selected"]
-              ].map((ee => RN(ee[0], ee[1], {
+              const bk = Dk.Object.getOwnPropertyDescriptor(Dk.HTMLInputElement.prototype, "value");
+              return bk && bk.set && Lk.push(...[
+                [Dk.HTMLInputElement.prototype, "value"],
+                [Dk.HTMLInputElement.prototype, "checked"],
+                [Dk.HTMLSelectElement.prototype, "value"],
+                [Dk.HTMLTextAreaElement.prototype, "value"],
+                [Dk.HTMLSelectElement.prototype, "selectedIndex"],
+                [Dk.HTMLOptionElement.prototype, "selected"]
+              ].map((kk => Ej(kk[0], kk[1], {
                 set() {
-                  wN(Le)({
+                  Nj(Ek)({
                     target: this,
                     isTrusted: !1
                   })
                 }
-              }, !1, ue)))), wN((() => {
-                lN(he)
+              }, !1, Dk)))), Nj((() => {
+                yj(Lk)
               }))
-            }(ee))), xe("mediaInteraction", (() => function(ee) {
+            }(kk))), Ak("mediaInteraction", (() => function(kk) {
               let {
-                mediaInteractionCb: Pe,
-                blockClass: Ne,
-                blockSelector: Me,
-                mirror: qe,
-                sampling: ye,
-                doc: Ye
-              } = ee;
-              const te = wN((ee => xN(wN((ye => {
-                  const Ye = TN(ye);
-                  if (!Ye || XN(Ye, Ne, Me, !0)) return;
+                mediaInteractionCb: Rk,
+                blockClass: jk,
+                blockSelector: rk,
+                mirror: Yk,
+                sampling: Qk,
+                doc: wk
+              } = kk;
+              const Tk = Nj((kk => Cj(Nj((Qk => {
+                  const wk = fj(Qk);
+                  if (!wk || Ij(wk, jk, rk, !0)) return;
                   const {
-                    currentTime: te,
-                    volume: le,
-                    muted: se,
-                    playbackRate: Qe,
-                    loop: xe
-                  } = Ye;
-                  Pe({
-                    type: ee,
-                    id: qe.getId(Ye),
-                    currentTime: te,
-                    volume: le,
-                    muted: se,
-                    playbackRate: Qe,
-                    loop: xe
+                    currentTime: Tk,
+                    volume: ck,
+                    muted: yk,
+                    playbackRate: Uk,
+                    loop: Ak
+                  } = wk;
+                  Rk({
+                    type: kk,
+                    id: Yk.getId(wk),
+                    currentTime: Tk,
+                    volume: ck,
+                    muted: yk,
+                    playbackRate: Uk,
+                    loop: Ak
                   })
-                })), ye.media || 500))),
-                le = [yN("play", te(Re.Play), Ye), yN("pause", te(Re.Pause), Ye), yN("seeked", te(Re.Seeked), Ye), yN("volumechange", te(Re.VolumeChange), Ye), yN("ratechange", te(Re.RateChange), Ye)];
-              return wN((() => {
-                le.forEach((ee => ee()))
+                })), Qk.media || 500))),
+                ck = [wj("play", Tk(Ck.Play), wk), wj("pause", Tk(Ck.Pause), wk), wj("seeked", Tk(Ck.Seeked), wk), wj("volumechange", Tk(Ck.VolumeChange), wk), wj("ratechange", Tk(Ck.RateChange), wk)];
+              return Nj((() => {
+                ck.forEach((kk => kk()))
               }))
-            }(ee))), ee.recordDOM) {
-            const Pe = function(ee) {
-              const Pe = new Map,
-                Ne = new Set;
-              let Me = !0;
-              const qe = ee => {
-                  if (Me) try {
-                    ee()
-                  } catch (ee) {}
+            }(kk))), kk.recordDOM) {
+            const Rk = function(kk) {
+              const Rk = new Map,
+                jk = new Set;
+              let rk = !0;
+              const Yk = kk => {
+                  if (rk) try {
+                    kk()
+                  } catch (kk) {}
                 },
-                ye = ee => {
-                  var Ne;
-                  const Me = Pe.get(ee);
-                  if (Me) {
-                    for (; null === (Ne = Me[0]) || void 0 === Ne ? void 0 : Ne.ready;) {
-                      const ee = Me.shift();
-                      (null == ee ? void 0 : ee.emit) && qe(ee.emit)
+                Qk = kk => {
+                  var jk;
+                  const rk = Rk.get(kk);
+                  if (rk) {
+                    for (; null === (jk = rk[0]) || void 0 === jk ? void 0 : jk.ready;) {
+                      const kk = rk.shift();
+                      (null == kk ? void 0 : kk.emit) && Yk(kk.emit)
                     }
-                    0 === Me.length && Pe.delete(ee)
+                    0 === rk.length && Rk.delete(kk)
                   }
                 };
               return {
-                queueMutation(ee, Ne) {
-                  if (!ee) return void qe(Ne);
-                  const Me = Pe.get(ee);
-                  Me ? (Me.push({
-                    emit: Ne,
+                queueMutation(kk, jk) {
+                  if (!kk) return void Yk(jk);
+                  const rk = Rk.get(kk);
+                  rk ? (rk.push({
+                    emit: jk,
                     ready: !0
-                  }), ye(ee)) : qe(Ne)
+                  }), Qk(kk)) : Yk(jk)
                 },
-                queuePendingMutation(Ye, te, le) {
-                  if (!Me) return () => {};
-                  let se = Pe.get(Ye);
-                  se || (se = [], Pe.set(Ye, se));
-                  const Qe = {
-                    emit: te,
+                queuePendingMutation(wk, Tk, ck) {
+                  if (!rk) return () => {};
+                  let yk = Rk.get(wk);
+                  yk || (yk = [], Rk.set(wk, yk));
+                  const Uk = {
+                    emit: Tk,
                     ready: !1
                   };
-                  se.push(Qe);
-                  let xe, Re = !1,
-                    Le = !1;
-                  const me = () => {
-                    Re || Le || (Re = !0, void 0 !== xe && Ne.delete(xe), Qe.ready = !0, Qe.emit = void 0, ye(Ye))
+                  yk.push(Uk);
+                  let Ak, Ck = !1,
+                    Ek = !1;
+                  const Gk = () => {
+                    Ck || Ek || (Ck = !0, void 0 !== Ak && jk.delete(Ak), Uk.ready = !0, Uk.emit = void 0, Qk(wk))
                   };
                   try {
-                    xe = ee.setTimeout(me, 5e3), Re || Le ? ee.clearTimeout(xe) : Ne.add(xe)
-                  } catch (ee) {
-                    me()
+                    Ak = kk.setTimeout(Gk, 5e3), Ck || Ek ? kk.clearTimeout(Ak) : jk.add(Ak)
+                  } catch (kk) {
+                    Gk()
                   }
-                  return Pe => {
-                    !Le && Me && (Le = !0, void 0 !== xe && (ee.clearTimeout(xe), Ne.delete(xe)), Re ? Pe && qe(le) : (Qe.ready = !0, Pe || (Qe.emit = void 0), ye(Ye)))
+                  return Rk => {
+                    !Ek && rk && (Ek = !0, void 0 !== Ak && (kk.clearTimeout(Ak), jk.delete(Ak)), Ck ? Rk && Yk(ck) : (Uk.ready = !0, Rk || (Uk.emit = void 0), Qk(wk)))
                   }
                 },
                 reset() {
-                  Me = !1, Ne.forEach((Pe => ee.clearTimeout(Pe))), Ne.clear(), Pe.clear()
+                  rk = !1, jk.forEach((Rk => kk.clearTimeout(Rk))), jk.clear(), Rk.clear()
                 }
               }
-            }(Ne);
-            Ye.push(Pe.reset), xe("styleSheet", (() => function(ee, Pe) {
+            }(jk);
+            wk.push(Rk.reset), Ak("styleSheet", (() => function(kk, Rk) {
               let {
-                styleSheetRuleCb: Ne,
-                mirror: Me,
-                stylesheetManager: qe
-              } = ee, {
-                win: ye,
-                mutationQueue: Ye
-              } = Pe;
-              if (!ye.CSSStyleSheet || !ye.CSSStyleSheet.prototype) return () => {};
-              const te = ye.CSSStyleSheet.prototype.insertRule;
-              ye.CSSStyleSheet.prototype.insertRule = new Proxy(te, {
-                apply: wN(((ee, Pe, ye) => {
-                  const [te] = ye, le = ee.apply(Pe, ye);
-                  qe.onCssomSheetMutation(Pe);
+                styleSheetRuleCb: jk,
+                mirror: rk,
+                stylesheetManager: Yk
+              } = kk, {
+                win: Qk,
+                mutationQueue: wk
+              } = Rk;
+              if (!Qk.CSSStyleSheet || !Qk.CSSStyleSheet.prototype) return () => {};
+              const Tk = Qk.CSSStyleSheet.prototype.insertRule;
+              Qk.CSSStyleSheet.prototype.insertRule = new Proxy(Tk, {
+                apply: Nj(((kk, Rk, Qk) => {
+                  const [Tk] = Qk, ck = kk.apply(Rk, Qk);
+                  Yk.onCssomSheetMutation(Rk);
                   const {
-                    id: se,
-                    styleId: Qe
-                  } = fN(Pe, Me, qe.styleMirror);
-                  return (se && -1 !== se || Qe && -1 !== Qe) && Ye.queueMutation(Pe, (() => Ne({
-                    id: se,
-                    styleId: Qe,
+                    id: yk,
+                    styleId: Uk
+                  } = hj(Rk, rk, Yk.styleMirror);
+                  return (yk && -1 !== yk || Uk && -1 !== Uk) && wk.queueMutation(Rk, (() => jk({
+                    id: yk,
+                    styleId: Uk,
                     adds: [{
-                      rule: te,
-                      index: le
+                      rule: Tk,
+                      index: ck
                     }]
-                  }))), le
+                  }))), ck
                 }), "host")
-              }), ye.CSSStyleSheet.prototype.addRule = function(ee, Pe) {
-                let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.cssRules.length;
-                return ye.CSSStyleSheet.prototype.insertRule.apply(this, [`${ee} { ${Pe} }`, Ne])
+              }), Qk.CSSStyleSheet.prototype.addRule = function(kk, Rk) {
+                let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.cssRules.length;
+                return Qk.CSSStyleSheet.prototype.insertRule.apply(this, [`${kk} { ${Rk} }`, jk])
               };
-              const le = ye.CSSStyleSheet.prototype.deleteRule;
-              let se, Qe;
-              ye.CSSStyleSheet.prototype.deleteRule = new Proxy(le, {
-                apply: wN(((ee, Pe, ye) => {
-                  const [te] = ye, le = ee.apply(Pe, ye);
-                  qe.onCssomSheetMutation(Pe);
+              const ck = Qk.CSSStyleSheet.prototype.deleteRule;
+              let yk, Uk;
+              Qk.CSSStyleSheet.prototype.deleteRule = new Proxy(ck, {
+                apply: Nj(((kk, Rk, Qk) => {
+                  const [Tk] = Qk, ck = kk.apply(Rk, Qk);
+                  Yk.onCssomSheetMutation(Rk);
                   const {
-                    id: se,
-                    styleId: Qe
-                  } = fN(Pe, Me, qe.styleMirror);
-                  return (se && -1 !== se || Qe && -1 !== Qe) && Ye.queueMutation(Pe, (() => Ne({
-                    id: se,
-                    styleId: Qe,
+                    id: yk,
+                    styleId: Uk
+                  } = hj(Rk, rk, Yk.styleMirror);
+                  return (yk && -1 !== yk || Uk && -1 !== Uk) && wk.queueMutation(Rk, (() => jk({
+                    id: yk,
+                    styleId: Uk,
                     removes: [{
-                      index: te
+                      index: Tk
                     }]
-                  }))), le
+                  }))), ck
                 }), "host")
-              }), ye.CSSStyleSheet.prototype.removeRule = function(ee) {
-                return ye.CSSStyleSheet.prototype.deleteRule.apply(this, [ee])
-              }, ye.CSSStyleSheet.prototype.replace && (se = ye.CSSStyleSheet.prototype.replace, ye.CSSStyleSheet.prototype.replace = new Proxy(se, {
-                apply: wN(((ee, Pe, ye) => {
-                  const [te] = ye, le = ee.apply(Pe, ye);
+              }), Qk.CSSStyleSheet.prototype.removeRule = function(kk) {
+                return Qk.CSSStyleSheet.prototype.deleteRule.apply(this, [kk])
+              }, Qk.CSSStyleSheet.prototype.replace && (yk = Qk.CSSStyleSheet.prototype.replace, Qk.CSSStyleSheet.prototype.replace = new Proxy(yk, {
+                apply: Nj(((kk, Rk, Qk) => {
+                  const [Tk] = Qk, ck = kk.apply(Rk, Qk);
                   try {
-                    const ee = null == le ? void 0 : le.then;
-                    if (Pe.ownerNode || !le || "function" != typeof ee) return le;
-                    qe.onCssomSheetMutation(Pe);
+                    const kk = null == ck ? void 0 : ck.then;
+                    if (Rk.ownerNode || !ck || "function" != typeof kk) return ck;
+                    Yk.onCssomSheetMutation(Rk);
                     const {
-                      id: ye,
-                      styleId: se
-                    } = fN(Pe, Me, qe.styleMirror);
-                    if (!(ye && -1 !== ye || se && -1 !== se)) return le;
-                    const Qe = Ye.queuePendingMutation(Pe, (() => Ne({
-                      id: ye,
-                      styleId: se,
-                      replace: te
+                      id: Qk,
+                      styleId: yk
+                    } = hj(Rk, rk, Yk.styleMirror);
+                    if (!(Qk && -1 !== Qk || yk && -1 !== yk)) return ck;
+                    const Uk = wk.queuePendingMutation(Rk, (() => jk({
+                      id: Qk,
+                      styleId: yk,
+                      replace: Tk
                     })), (() => {
-                      const ee = xP(Pe);
-                      null !== ee && Ne({
-                        id: ye,
-                        styleId: se,
-                        replace: ee
+                      const kk = CR(Rk);
+                      null !== kk && jk({
+                        id: Qk,
+                        styleId: yk,
+                        replace: kk
                       })
                     }));
                     try {
-                      ee.call(le, (() => Qe(!0)), (() => Qe(!1)))
-                    } catch (Ne) {
-                      Qe(!1)
+                      kk.call(ck, (() => Uk(!0)), (() => Uk(!1)))
+                    } catch (jk) {
+                      Uk(!1)
                     }
-                  } catch (Ne) {}
-                  return le
+                  } catch (jk) {}
+                  return ck
                 }), "host")
-              })), ye.CSSStyleSheet.prototype.replaceSync && (Qe = ye.CSSStyleSheet.prototype.replaceSync, ye.CSSStyleSheet.prototype.replaceSync = new Proxy(Qe, {
-                apply: wN(((ee, Pe, ye) => {
-                  const [te] = ye, le = ee.apply(Pe, ye);
-                  qe.onCssomSheetMutation(Pe);
+              })), Qk.CSSStyleSheet.prototype.replaceSync && (Uk = Qk.CSSStyleSheet.prototype.replaceSync, Qk.CSSStyleSheet.prototype.replaceSync = new Proxy(Uk, {
+                apply: Nj(((kk, Rk, Qk) => {
+                  const [Tk] = Qk, ck = kk.apply(Rk, Qk);
+                  Yk.onCssomSheetMutation(Rk);
                   const {
-                    id: se,
-                    styleId: Qe
-                  } = fN(Pe, Me, qe.styleMirror);
-                  return (se && -1 !== se || Qe && -1 !== Qe) && Ye.queueMutation(Pe, (() => Ne({
-                    id: se,
-                    styleId: Qe,
-                    replaceSync: te
-                  }))), le
+                    id: yk,
+                    styleId: Uk
+                  } = hj(Rk, rk, Yk.styleMirror);
+                  return (yk && -1 !== yk || Uk && -1 !== Uk) && wk.queueMutation(Rk, (() => jk({
+                    id: yk,
+                    styleId: Uk,
+                    replaceSync: Tk
+                  }))), ck
                 }), "host")
               }));
-              const xe = {};
-              aN("CSSGroupingRule") ? xe.CSSGroupingRule = ye.CSSGroupingRule : (aN("CSSMediaRule") && (xe.CSSMediaRule = ye.CSSMediaRule), aN("CSSConditionRule") && (xe.CSSConditionRule = ye.CSSConditionRule), aN("CSSSupportsRule") && (xe.CSSSupportsRule = ye.CSSSupportsRule));
-              const Re = {};
-              return Object.entries(xe).forEach((ee => {
-                let [Pe, ye] = ee;
-                Re[Pe] = {
-                  insertRule: ye.prototype.insertRule,
-                  deleteRule: ye.prototype.deleteRule
-                }, ye.prototype.insertRule = new Proxy(Re[Pe].insertRule, {
-                  apply: wN(((ee, Pe, ye) => {
-                    const [te] = ye, le = ee.apply(Pe, ye);
-                    qe.onCssomSheetMutation(Pe.parentStyleSheet);
+              const Ak = {};
+              Mj("CSSGroupingRule") ? Ak.CSSGroupingRule = Qk.CSSGroupingRule : (Mj("CSSMediaRule") && (Ak.CSSMediaRule = Qk.CSSMediaRule), Mj("CSSConditionRule") && (Ak.CSSConditionRule = Qk.CSSConditionRule), Mj("CSSSupportsRule") && (Ak.CSSSupportsRule = Qk.CSSSupportsRule));
+              const Ck = {};
+              return Object.entries(Ak).forEach((kk => {
+                let [Rk, Qk] = kk;
+                Ck[Rk] = {
+                  insertRule: Qk.prototype.insertRule,
+                  deleteRule: Qk.prototype.deleteRule
+                }, Qk.prototype.insertRule = new Proxy(Ck[Rk].insertRule, {
+                  apply: Nj(((kk, Rk, Qk) => {
+                    const [Tk] = Qk, ck = kk.apply(Rk, Qk);
+                    Yk.onCssomSheetMutation(Rk.parentStyleSheet);
                     const {
-                      id: se,
-                      styleId: Qe
-                    } = fN(Pe.parentStyleSheet, Me, qe.styleMirror);
-                    if (Pe.parentStyleSheet && (se && -1 !== se || Qe && -1 !== Qe)) {
-                      const ee = [...CN(Pe), le];
-                      Ye.queueMutation(Pe.parentStyleSheet, (() => Ne({
-                        id: se,
-                        styleId: Qe,
+                      id: yk,
+                      styleId: Uk
+                    } = hj(Rk.parentStyleSheet, rk, Yk.styleMirror);
+                    if (Rk.parentStyleSheet && (yk && -1 !== yk || Uk && -1 !== Uk)) {
+                      const kk = [...mj(Rk), ck];
+                      wk.queueMutation(Rk.parentStyleSheet, (() => jk({
+                        id: yk,
+                        styleId: Uk,
                         adds: [{
-                          rule: te,
-                          index: ee
+                          rule: Tk,
+                          index: kk
                         }]
                       })))
                     }
-                    return le
+                    return ck
                   }), "host")
-                }), ye.prototype.deleteRule = new Proxy(Re[Pe].deleteRule, {
-                  apply: wN(((ee, Pe, ye) => {
-                    const [te] = ye, le = ee.apply(Pe, ye);
-                    qe.onCssomSheetMutation(Pe.parentStyleSheet);
+                }), Qk.prototype.deleteRule = new Proxy(Ck[Rk].deleteRule, {
+                  apply: Nj(((kk, Rk, Qk) => {
+                    const [Tk] = Qk, ck = kk.apply(Rk, Qk);
+                    Yk.onCssomSheetMutation(Rk.parentStyleSheet);
                     const {
-                      id: se,
-                      styleId: Qe
-                    } = fN(Pe.parentStyleSheet, Me, qe.styleMirror);
-                    if (Pe.parentStyleSheet && (se && -1 !== se || Qe && -1 !== Qe)) {
-                      const ee = [...CN(Pe), te];
-                      Ye.queueMutation(Pe.parentStyleSheet, (() => Ne({
-                        id: se,
-                        styleId: Qe,
+                      id: yk,
+                      styleId: Uk
+                    } = hj(Rk.parentStyleSheet, rk, Yk.styleMirror);
+                    if (Rk.parentStyleSheet && (yk && -1 !== yk || Uk && -1 !== Uk)) {
+                      const kk = [...mj(Rk), Tk];
+                      wk.queueMutation(Rk.parentStyleSheet, (() => jk({
+                        id: yk,
+                        styleId: Uk,
                         removes: [{
-                          index: ee
+                          index: kk
                         }]
                       })))
                     }
-                    return le
+                    return ck
                   }), "host")
                 })
-              })), wN((() => {
-                ye.CSSStyleSheet.prototype.insertRule = te, ye.CSSStyleSheet.prototype.deleteRule = le, se && (ye.CSSStyleSheet.prototype.replace = se), Qe && (ye.CSSStyleSheet.prototype.replaceSync = Qe), Object.entries(xe).forEach((ee => {
-                  let [Pe, Ne] = ee;
-                  Ne.prototype.insertRule = Re[Pe].insertRule, Ne.prototype.deleteRule = Re[Pe].deleteRule
+              })), Nj((() => {
+                Qk.CSSStyleSheet.prototype.insertRule = Tk, Qk.CSSStyleSheet.prototype.deleteRule = ck, yk && (Qk.CSSStyleSheet.prototype.replace = yk), Uk && (Qk.CSSStyleSheet.prototype.replaceSync = Uk), Object.entries(Ak).forEach((kk => {
+                  let [Rk, jk] = kk;
+                  jk.prototype.insertRule = Ck[Rk].insertRule, jk.prototype.deleteRule = Ck[Rk].deleteRule
                 }))
               }))
-            }(ee, {
-              win: Ne,
-              mutationQueue: Pe
-            }))), xe("adoptedStyleSheet", (() => IN(ee, ee.doc))), xe("styleDeclaration", (() => function(ee, Pe) {
+            }(kk, {
+              win: jk,
+              mutationQueue: Rk
+            }))), Ak("adoptedStyleSheet", (() => gj(kk, kk.doc))), Ak("styleDeclaration", (() => function(kk, Rk) {
               let {
-                styleDeclarationCb: Ne,
-                mirror: Me,
-                ignoreCSSAttributes: qe,
-                stylesheetManager: ye
-              } = ee, {
-                win: Ye,
-                mutationQueue: te
-              } = Pe;
-              const le = Ye.CSSStyleDeclaration.prototype.setProperty;
-              Ye.CSSStyleDeclaration.prototype.setProperty = new Proxy(le, {
-                apply: wN(((ee, Pe, Ye) => {
-                  var le;
-                  const [se, Qe, xe] = Ye, Re = ee.apply(Pe, Ye);
-                  if (qe.has(se)) return Re;
-                  const Le = null === (le = Pe.parentRule) || void 0 === le ? void 0 : le.parentStyleSheet;
-                  ye.onCssomSheetMutation(Le);
+                styleDeclarationCb: jk,
+                mirror: rk,
+                ignoreCSSAttributes: Yk,
+                stylesheetManager: Qk
+              } = kk, {
+                win: wk,
+                mutationQueue: Tk
+              } = Rk;
+              const ck = wk.CSSStyleDeclaration.prototype.setProperty;
+              wk.CSSStyleDeclaration.prototype.setProperty = new Proxy(ck, {
+                apply: Nj(((kk, Rk, wk) => {
+                  var ck;
+                  const [yk, Uk, Ak] = wk, Ck = kk.apply(Rk, wk);
+                  if (Yk.has(yk)) return Ck;
+                  const Ek = null === (ck = Rk.parentRule) || void 0 === ck ? void 0 : ck.parentStyleSheet;
+                  Qk.onCssomSheetMutation(Ek);
                   const {
-                    id: me,
-                    styleId: he
-                  } = fN(Le, Me, ye.styleMirror);
-                  if (me && -1 !== me || he && -1 !== he) {
-                    const ee = CN(Pe.parentRule);
-                    te.queueMutation(Le, (() => Ne({
-                      id: me,
-                      styleId: he,
+                    id: Gk,
+                    styleId: Lk
+                  } = hj(Ek, rk, Qk.styleMirror);
+                  if (Gk && -1 !== Gk || Lk && -1 !== Lk) {
+                    const kk = mj(Rk.parentRule);
+                    Tk.queueMutation(Ek, (() => jk({
+                      id: Gk,
+                      styleId: Lk,
                       set: {
-                        property: se,
-                        value: Qe,
-                        priority: xe
+                        property: yk,
+                        value: Uk,
+                        priority: Ak
                       },
-                      index: ee
+                      index: kk
                     })))
                   }
-                  return Re
+                  return Ck
                 }), "host")
               });
-              const se = Ye.CSSStyleDeclaration.prototype.removeProperty;
-              return Ye.CSSStyleDeclaration.prototype.removeProperty = new Proxy(se, {
-                apply: wN(((ee, Pe, Ye) => {
-                  var le;
-                  const [se] = Ye, Qe = ee.apply(Pe, Ye);
-                  if (qe.has(se)) return Qe;
-                  const xe = null === (le = Pe.parentRule) || void 0 === le ? void 0 : le.parentStyleSheet;
-                  ye.onCssomSheetMutation(xe);
+              const yk = wk.CSSStyleDeclaration.prototype.removeProperty;
+              return wk.CSSStyleDeclaration.prototype.removeProperty = new Proxy(yk, {
+                apply: Nj(((kk, Rk, wk) => {
+                  var ck;
+                  const [yk] = wk, Uk = kk.apply(Rk, wk);
+                  if (Yk.has(yk)) return Uk;
+                  const Ak = null === (ck = Rk.parentRule) || void 0 === ck ? void 0 : ck.parentStyleSheet;
+                  Qk.onCssomSheetMutation(Ak);
                   const {
-                    id: Re,
-                    styleId: Le
-                  } = fN(xe, Me, ye.styleMirror);
-                  if (Re && -1 !== Re || Le && -1 !== Le) {
-                    const ee = CN(Pe.parentRule);
-                    te.queueMutation(xe, (() => Ne({
-                      id: Re,
-                      styleId: Le,
+                    id: Ck,
+                    styleId: Ek
+                  } = hj(Ak, rk, Qk.styleMirror);
+                  if (Ck && -1 !== Ck || Ek && -1 !== Ek) {
+                    const kk = mj(Rk.parentRule);
+                    Tk.queueMutation(Ak, (() => jk({
+                      id: Ck,
+                      styleId: Ek,
                       remove: {
-                        property: se
+                        property: yk
                       },
-                      index: ee
+                      index: kk
                     })))
                   }
-                  return Qe
+                  return Uk
                 }), "host")
-              }), wN((() => {
-                Ye.CSSStyleDeclaration.prototype.setProperty = le, Ye.CSSStyleDeclaration.prototype.removeProperty = se
+              }), Nj((() => {
+                wk.CSSStyleDeclaration.prototype.setProperty = ck, wk.CSSStyleDeclaration.prototype.removeProperty = yk
               }))
-            }(ee, {
-              win: Ne,
-              mutationQueue: Pe
-            }))), ee.collectFonts && xe("font", (() => function(ee) {
+            }(kk, {
+              win: jk,
+              mutationQueue: Rk
+            }))), kk.collectFonts && Ak("font", (() => function(kk) {
               let {
-                fontCb: Pe,
-                doc: Ne
-              } = ee;
-              const Me = Ne.defaultView;
-              if (!Me) return () => {};
-              const qe = [],
-                ye = new WeakMap,
-                Ye = Me.FontFace;
-              Me.FontFace = function(ee, Pe, Ne) {
-                const Me = new Ye(ee, Pe, Ne);
-                return ye.set(Me, {
-                  family: ee,
-                  buffer: "string" != typeof Pe,
-                  descriptors: Ne,
-                  fontSource: "string" == typeof Pe ? Pe : JSON.stringify(Array.from(new Uint8Array(Pe)))
-                }), Me
+                fontCb: Rk,
+                doc: jk
+              } = kk;
+              const rk = jk.defaultView;
+              if (!rk) return () => {};
+              const Yk = [],
+                Qk = new WeakMap,
+                wk = rk.FontFace;
+              rk.FontFace = function(kk, Rk, jk) {
+                const rk = new wk(kk, Rk, jk);
+                return Qk.set(rk, {
+                  family: kk,
+                  buffer: "string" != typeof Rk,
+                  descriptors: jk,
+                  fontSource: "string" == typeof Rk ? Rk : JSON.stringify(Array.from(new Uint8Array(Rk)))
+                }), rk
               };
-              const te = ze(Ne.fonts, "add", (function(ee) {
-                return function(Ne) {
-                  return setTimeout(wN((() => {
-                    const ee = ye.get(Ne);
-                    ee && (Pe(ee), ye.delete(Ne))
-                  })), 0), ee.apply(this, [Ne])
+              const Tk = ak(jk.fonts, "add", (function(kk) {
+                return function(jk) {
+                  return setTimeout(Nj((() => {
+                    const kk = Qk.get(jk);
+                    kk && (Rk(kk), Qk.delete(jk))
+                  })), 0), kk.apply(this, [jk])
                 }
               }));
-              return qe.push((() => {
-                Me.FontFace = Ye
-              })), qe.push(te), wN((() => {
-                qe.forEach((ee => ee()))
+              return Yk.push((() => {
+                rk.FontFace = wk
+              })), Yk.push(Tk), Nj((() => {
+                Yk.forEach((kk => kk()))
               }))
-            }(ee)))
+            }(kk)))
           }
-          xe("selection", (() => function(ee) {
+          Ak("selection", (() => function(kk) {
             const {
-              doc: Pe,
-              mirror: Ne,
-              blockClass: Me,
-              blockSelector: qe,
-              selectionCb: ye
-            } = ee;
-            let Ye = !0;
-            const te = wN((() => {
-              const ee = Pe.getSelection();
-              if (!ee || Ye && (null == ee ? void 0 : ee.isCollapsed)) return;
-              Ye = ee.isCollapsed || !1;
-              const te = [],
-                le = ee.rangeCount || 0;
-              for (let Pe = 0; le > Pe; Pe++) {
+              doc: Rk,
+              mirror: jk,
+              blockClass: rk,
+              blockSelector: Yk,
+              selectionCb: Qk
+            } = kk;
+            let wk = !0;
+            const Tk = Nj((() => {
+              const kk = Rk.getSelection();
+              if (!kk || wk && (null == kk ? void 0 : kk.isCollapsed)) return;
+              wk = kk.isCollapsed || !1;
+              const Tk = [],
+                ck = kk.rangeCount || 0;
+              for (let Rk = 0; ck > Rk; Rk++) {
                 const {
-                  startContainer: ye,
-                  startOffset: Ye,
-                  endContainer: le,
-                  endOffset: se
-                } = ee.getRangeAt(Pe);
-                XN(ye, Me, qe, !0) || XN(le, Me, qe, !0) || te.push({
-                  start: Ne.getId(ye),
-                  startOffset: Ye,
-                  end: Ne.getId(le),
-                  endOffset: se
+                  startContainer: Qk,
+                  startOffset: wk,
+                  endContainer: ck,
+                  endOffset: yk
+                } = kk.getRangeAt(Rk);
+                Ij(Qk, rk, Yk, !0) || Ij(ck, rk, Yk, !0) || Tk.push({
+                  start: jk.getId(Qk),
+                  startOffset: wk,
+                  end: jk.getId(ck),
+                  endOffset: yk
                 })
               }
-              ye({
-                FR: te
+              Qk({
+                AC: Tk
               })
             }));
-            return te(), yN("selectionchange", te)
-          }(ee))), xe("customElement", (() => function(ee) {
+            return Tk(), wj("selectionchange", Tk)
+          }(kk))), Ak("customElement", (() => function(kk) {
             let {
-              doc: Pe,
-              customElementCb: Ne
-            } = ee;
-            const Me = Pe.defaultView;
-            return Me && Me.customElements ? ze(Me.customElements, "define", (function(ee) {
-              return function(Pe, Me, qe) {
+              doc: Rk,
+              customElementCb: jk
+            } = kk;
+            const rk = Rk.defaultView;
+            return rk && rk.customElements ? ak(rk.customElements, "define", (function(kk) {
+              return function(Rk, rk, Yk) {
                 try {
-                  Ne({
+                  jk({
                     define: {
-                      name: Pe
+                      name: Rk
                     }
                   })
-                } catch (ee) {
-                  console.warn(`Custom element callback failed for ${Pe}`)
+                } catch (kk) {
+                  console.warn(`Custom element callback failed for ${Rk}`)
                 }
-                return ee.apply(this, [Pe, Me, qe])
+                return kk.apply(this, [Rk, rk, Yk])
               }
             })) : () => {}
-          }(ee)));
-          for (const Pe of ee.plugins) xe(`plugin:${Pe.name}`, (() => Pe.observer(Pe.callback, Ne, Pe.options)))
-        } catch (ee) {
+          }(kk)));
+          for (const Rk of kk.plugins) Ak(`plugin:${Rk.name}`, (() => Rk.observer(Rk.callback, jk, Rk.options)))
+        } catch (kk) {
           try {
-            te()
-          } catch (ee) {}
-          throw ee
+            Tk()
+          } catch (kk) {}
+          throw kk
         }
-        return te
+        return Tk
       }
 
-      function cN(ee) {
-        return void 0 !== window[ee]
+      function Oj(kk) {
+        return void 0 !== window[kk]
       }
 
-      function aN(ee) {
-        return Boolean(void 0 !== window[ee] && window[ee].prototype && "insertRule" in window[ee].prototype && "deleteRule" in window[ee].prototype)
+      function Mj(kk) {
+        return Boolean(void 0 !== window[kk] && window[kk].prototype && "insertRule" in window[kk].prototype && "deleteRule" in window[kk].prototype)
       }
-      var bN = class {
-          constructor(ee) {
-            qP(this, "generateIdFn", void 0), qP(this, "iframeRemoteIdToLocalIdMap", new WeakMap), qP(this, "iframeLocalIdToRemoteIdMap", new WeakMap), this.generateIdFn = ee
+      var kr = class {
+          constructor(kk) {
+            QR(this, "generateIdFn", void 0), QR(this, "iframeRemoteIdToLocalIdMap", new WeakMap), QR(this, "iframeLocalIdToRemoteIdMap", new WeakMap), this.generateIdFn = kk
           }
-          getId(ee, Pe, Ne, Me) {
-            if (0 > Pe) return Pe;
-            const qe = Ne || this.getRemoteIdToLocalIdMap(ee),
-              ye = Me || this.getLocalIdToRemoteIdMap(ee);
-            let Ye = qe.get(Pe);
-            return void 0 === Ye && (Ye = this.generateIdFn(), qe.set(Pe, Ye), ye.set(Ye, Pe)), Ye
+          getId(kk, Rk, jk, rk) {
+            if (0 > Rk) return Rk;
+            const Yk = jk || this.getRemoteIdToLocalIdMap(kk),
+              Qk = rk || this.getLocalIdToRemoteIdMap(kk);
+            let wk = Yk.get(Rk);
+            return void 0 === wk && (wk = this.generateIdFn(), Yk.set(Rk, wk), Qk.set(wk, Rk)), wk
           }
-          getIds(ee, Pe) {
-            const Ne = this.getRemoteIdToLocalIdMap(ee),
-              Me = this.getLocalIdToRemoteIdMap(ee);
-            return Pe.map((Pe => this.getId(ee, Pe, Ne, Me)))
+          getIds(kk, Rk) {
+            const jk = this.getRemoteIdToLocalIdMap(kk),
+              rk = this.getLocalIdToRemoteIdMap(kk);
+            return Rk.map((Rk => this.getId(kk, Rk, jk, rk)))
           }
-          getRemoteId(ee, Pe, Ne) {
-            var Me;
-            return "number" != typeof Pe || 0 > Pe ? Pe : null !== (Me = (Ne || this.getLocalIdToRemoteIdMap(ee)).get(Pe)) && void 0 !== Me ? Me : -1
+          getRemoteId(kk, Rk, jk) {
+            var rk;
+            return "number" != typeof Rk || 0 > Rk ? Rk : null !== (rk = (jk || this.getLocalIdToRemoteIdMap(kk)).get(Rk)) && void 0 !== rk ? rk : -1
           }
-          getRemoteIds(ee, Pe) {
-            const Ne = this.getLocalIdToRemoteIdMap(ee);
-            return Pe.map((Pe => this.getRemoteId(ee, Pe, Ne)))
+          getRemoteIds(kk, Rk) {
+            const jk = this.getLocalIdToRemoteIdMap(kk);
+            return Rk.map((Rk => this.getRemoteId(kk, Rk, jk)))
           }
-          reset(ee) {
-            if (!ee) return this.iframeRemoteIdToLocalIdMap = new WeakMap, void(this.iframeLocalIdToRemoteIdMap = new WeakMap);
-            this.iframeRemoteIdToLocalIdMap.delete(ee), this.iframeLocalIdToRemoteIdMap.delete(ee)
+          reset(kk) {
+            if (!kk) return this.iframeRemoteIdToLocalIdMap = new WeakMap, void(this.iframeLocalIdToRemoteIdMap = new WeakMap);
+            this.iframeRemoteIdToLocalIdMap.delete(kk), this.iframeLocalIdToRemoteIdMap.delete(kk)
           }
-          getRemoteIdToLocalIdMap(ee) {
-            let Pe = this.iframeRemoteIdToLocalIdMap.get(ee);
-            return Pe || (Pe = new Map, this.iframeRemoteIdToLocalIdMap.set(ee, Pe)), Pe
+          getRemoteIdToLocalIdMap(kk) {
+            let Rk = this.iframeRemoteIdToLocalIdMap.get(kk);
+            return Rk || (Rk = new Map, this.iframeRemoteIdToLocalIdMap.set(kk, Rk)), Rk
           }
-          getLocalIdToRemoteIdMap(ee) {
-            let Pe = this.iframeLocalIdToRemoteIdMap.get(ee);
-            return Pe || (Pe = new Map, this.iframeLocalIdToRemoteIdMap.set(ee, Pe)), Pe
+          getLocalIdToRemoteIdMap(kk) {
+            let Rk = this.iframeLocalIdToRemoteIdMap.get(kk);
+            return Rk || (Rk = new Map, this.iframeLocalIdToRemoteIdMap.set(kk, Rk)), Rk
           }
         },
-        eM = class {
-          constructor(ee) {
-            qP(this, "iframes", new WeakMap), qP(this, "crossOriginIframeMap", new WeakMap), qP(this, "crossOriginIframeMirror", new bN(UP)), qP(this, "crossOriginIframeStyleMirror", void 0), qP(this, "crossOriginIframeRootIdMap", new WeakMap), qP(this, "mirror", void 0), qP(this, "mutationCb", void 0), qP(this, "wrappedEmit", void 0), qP(this, "loadListener", void 0), qP(this, "pageHideListener", void 0), qP(this, "stylesheetManager", void 0), qP(this, "recordCrossOriginIframes", void 0), qP(this, "messageHandler", void 0), qP(this, "nestedIframeListeners", new Map), qP(this, "attachedWindows", new WeakMap), qP(this, "attachedDocuments", new WeakMap), qP(this, "attachedIframes", new Map), qP(this, "loadListenerDisposers", new WeakMap), qP(this, "iframeElementsById", new Map), qP(this, "pageHideHandlers", new WeakMap), this.mutationCb = ee.mutationCb, this.wrappedEmit = ee.wrappedEmit, this.stylesheetManager = ee.stylesheetManager, this.recordCrossOriginIframes = ee.recordCrossOriginIframes, this.crossOriginIframeStyleMirror = new bN(this.stylesheetManager.styleMirror.generateId.bind(this.stylesheetManager.styleMirror)), this.mirror = ee.mirror, this.messageHandler = this.handleMessage.bind(this), this.recordCrossOriginIframes && window.addEventListener("message", this.messageHandler)
+        Rr = class {
+          constructor(kk) {
+            QR(this, "iframes", new WeakMap), QR(this, "crossOriginIframeMap", new WeakMap), QR(this, "crossOriginIframeMirror", new kr(JR)), QR(this, "crossOriginIframeStyleMirror", void 0), QR(this, "crossOriginIframeRootIdMap", new WeakMap), QR(this, "mirror", void 0), QR(this, "mutationCb", void 0), QR(this, "wrappedEmit", void 0), QR(this, "loadListener", void 0), QR(this, "pageHideListener", void 0), QR(this, "stylesheetManager", void 0), QR(this, "recordCrossOriginIframes", void 0), QR(this, "messageHandler", void 0), QR(this, "nestedIframeListeners", new Map), QR(this, "attachedWindows", new WeakMap), QR(this, "attachedDocuments", new WeakMap), QR(this, "attachedIframes", new Map), QR(this, "loadListenerDisposers", new WeakMap), QR(this, "iframeElementsById", new Map), QR(this, "pageHideHandlers", new WeakMap), this.mutationCb = kk.mutationCb, this.wrappedEmit = kk.wrappedEmit, this.stylesheetManager = kk.stylesheetManager, this.recordCrossOriginIframes = kk.recordCrossOriginIframes, this.crossOriginIframeStyleMirror = new kr(this.stylesheetManager.styleMirror.generateId.bind(this.stylesheetManager.styleMirror)), this.mirror = kk.mirror, this.messageHandler = this.handleMessage.bind(this), this.recordCrossOriginIframes && window.addEventListener("message", this.messageHandler)
           }
-          addIframe(ee) {
-            this.iframes.set(ee, !0), ee.contentWindow && this.crossOriginIframeMap.set(ee.contentWindow, ee)
+          addIframe(kk) {
+            this.iframes.set(kk, !0), kk.contentWindow && this.crossOriginIframeMap.set(kk.contentWindow, kk)
           }
-          registerLoadListenerDisposer(ee, Pe) {
-            let Ne = this.loadListenerDisposers.get(ee);
-            Ne || (Ne = new Set, this.loadListenerDisposers.set(ee, Ne)), Ne.add(Pe);
-            const Me = this.mirror.getId(ee); - 1 !== Me && this.iframeElementsById.set(Me, ee)
+          registerLoadListenerDisposer(kk, Rk) {
+            let jk = this.loadListenerDisposers.get(kk);
+            jk || (jk = new Set, this.loadListenerDisposers.set(kk, jk)), jk.add(Rk);
+            const rk = this.mirror.getId(kk); - 1 !== rk && this.iframeElementsById.set(rk, kk)
           }
-          getIframeElementById(ee) {
-            var Pe, Ne, Me;
-            return null !== (Pe = null !== (Ne = null === (Me = this.attachedIframes.get(ee)) || void 0 === Me ? void 0 : Me.element) && void 0 !== Ne ? Ne : this.iframeElementsById.get(ee)) && void 0 !== Pe ? Pe : null
+          getIframeElementById(kk) {
+            var Rk, jk, rk;
+            return null !== (Rk = null !== (jk = null === (rk = this.attachedIframes.get(kk)) || void 0 === rk ? void 0 : rk.element) && void 0 !== jk ? jk : this.iframeElementsById.get(kk)) && void 0 !== Rk ? Rk : null
           }
-          forgetIframeId(ee) {
-            this.attachedIframes.delete(ee), this.iframeElementsById.delete(ee)
+          forgetIframeId(kk) {
+            this.attachedIframes.delete(kk), this.iframeElementsById.delete(kk)
           }
-          disposeLoadListeners(ee) {
-            const Pe = this.loadListenerDisposers.get(ee);
-            Pe && (Pe.forEach((ee => tN(ee))), this.loadListenerDisposers.delete(ee))
+          disposeLoadListeners(kk) {
+            const Rk = this.loadListenerDisposers.get(kk);
+            Rk && (Rk.forEach((kk => cj(kk))), this.loadListenerDisposers.delete(kk))
           }
-          removePageHideListener(ee) {
-            const Pe = this.pageHideHandlers.get(ee);
-            Pe && (Pe.forEach((ee => {
+          removePageHideListener(kk) {
+            const Rk = this.pageHideHandlers.get(kk);
+            Rk && (Rk.forEach((kk => {
               let {
-                win: Pe,
-                handler: Ne
-              } = ee;
-              YN(Pe, "pagehide", Ne)
-            })), this.pageHideHandlers.delete(ee))
+                win: Rk,
+                handler: jk
+              } = kk;
+              Tj(Rk, "pagehide", jk)
+            })), this.pageHideHandlers.delete(kk))
           }
-          addLoadListener(ee) {
-            this.loadListener = ee
+          addLoadListener(kk) {
+            this.loadListener = kk
           }
-          addPageHideListener(ee) {
-            this.pageHideListener = ee
+          addPageHideListener(kk) {
+            this.pageHideListener = kk
           }
           removeLoadListener() {
             this.loadListener = void 0
           }
-          trackIframeContent(ee, Pe) {
-            const Ne = this.mirror.getId(ee);
-            return this.attachedIframes.set(Ne, {
-              element: ee,
-              content: Pe
-            }), Ne
+          trackIframeContent(kk, Rk) {
+            const jk = this.mirror.getId(kk);
+            return this.attachedIframes.set(jk, {
+              element: kk,
+              content: Rk
+            }), jk
           }
-          attachIframe(ee, Pe) {
-            var Ne;
-            const Me = this.trackIframeContent(ee, Pe);
-            if (ee.contentDocument) {
-              let Pe = this.attachedDocuments.get(ee);
-              Pe || (Pe = new Set, this.attachedDocuments.set(ee, Pe)), Pe.add(ee.contentDocument)
+          attachIframe(kk, Rk) {
+            var jk;
+            const rk = this.trackIframeContent(kk, Rk);
+            if (kk.contentDocument) {
+              let Rk = this.attachedDocuments.get(kk);
+              Rk || (Rk = new Set, this.attachedDocuments.set(kk, Rk)), Rk.add(kk.contentDocument)
             }
             this.mutationCb({
               adds: [{
-                parentId: Me,
+                parentId: rk,
                 nextId: null,
-                node: Pe
+                node: Rk
               }],
               removes: [],
               texts: [],
               attributes: [],
               isAttachIframe: !0
             });
-            const qe = ee.contentWindow;
-            if (this.recordCrossOriginIframes && qe && !this.nestedIframeListeners.has(qe)) {
-              const Pe = this.handleMessage.bind(this);
-              tN((() => {
-                qe.addEventListener("message", Pe), this.nestedIframeListeners.set(qe, Pe);
-                let Ne = this.attachedWindows.get(ee);
-                Ne || (Ne = new Set, this.attachedWindows.set(ee, Ne)), Ne.add(qe)
+            const Yk = kk.contentWindow;
+            if (this.recordCrossOriginIframes && Yk && !this.nestedIframeListeners.has(Yk)) {
+              const Rk = this.handleMessage.bind(this);
+              cj((() => {
+                Yk.addEventListener("message", Rk), this.nestedIframeListeners.set(Yk, Rk);
+                let jk = this.attachedWindows.get(kk);
+                jk || (jk = new Set, this.attachedWindows.set(kk, jk)), jk.add(Yk)
               }))
             }
-            tN((() => {
-              const Pe = ee.contentWindow;
-              if (!Pe) return;
-              let Ne = this.pageHideHandlers.get(ee);
-              if (Ne)
-                for (const ee of Ne)
-                  if (ee.win === Pe) return;
-              const Me = () => {
-                var Pe;
-                null === (Pe = this.pageHideListener) || void 0 === Pe || Pe.call(this, ee), ee.contentDocument && this.mirror.removeNodeFromMap(ee.contentDocument)
+            cj((() => {
+              const Rk = kk.contentWindow;
+              if (!Rk) return;
+              let jk = this.pageHideHandlers.get(kk);
+              if (jk)
+                for (const kk of jk)
+                  if (kk.win === Rk) return;
+              const rk = () => {
+                var Rk;
+                null === (Rk = this.pageHideListener) || void 0 === Rk || Rk.call(this, kk), kk.contentDocument && this.mirror.removeNodeFromMap(kk.contentDocument)
               };
-              Pe.addEventListener("pagehide", Me), Ne || (Ne = new Set, this.pageHideHandlers.set(ee, Ne)), Ne.add({
-                win: Pe,
-                handler: Me
+              Rk.addEventListener("pagehide", rk), jk || (jk = new Set, this.pageHideHandlers.set(kk, jk)), jk.add({
+                win: Rk,
+                handler: rk
               })
-            })), null === (Ne = this.loadListener) || void 0 === Ne || Ne.call(this, ee), ee.contentDocument && ee.contentDocument.adoptedStyleSheets && ee.contentDocument.adoptedStyleSheets.length > 0 && this.stylesheetManager.adoptStyleSheets(ee.contentDocument.adoptedStyleSheets, this.mirror.getId(ee.contentDocument))
+            })), null === (jk = this.loadListener) || void 0 === jk || jk.call(this, kk), kk.contentDocument && kk.contentDocument.adoptedStyleSheets && kk.contentDocument.adoptedStyleSheets.length > 0 && this.stylesheetManager.adoptStyleSheets(kk.contentDocument.adoptedStyleSheets, this.mirror.getId(kk.contentDocument))
           }
-          handleMessage(ee) {
-            const Pe = ee;
-            if ("rrweb" !== Pe.data.type || Pe.origin !== Pe.data.origin) return;
-            if (!ee.source) return;
-            const Ne = this.crossOriginIframeMap.get(ee.source);
-            if (!Ne) return;
-            const Me = this.transformCrossOriginEvent(Ne, Pe.data.event);
-            Me && this.wrappedEmit(Me, Pe.data.isCheckout)
+          handleMessage(kk) {
+            const Rk = kk;
+            if ("rrweb" !== Rk.data.type || Rk.origin !== Rk.data.origin) return;
+            if (!kk.source) return;
+            const jk = this.crossOriginIframeMap.get(kk.source);
+            if (!jk) return;
+            const rk = this.transformCrossOriginEvent(jk, Rk.data.event);
+            rk && this.wrappedEmit(rk, Rk.data.isCheckout)
           }
-          transformCrossOriginEvent(ee, Pe) {
-            switch (Pe.type) {
-              case te.FullSnapshot: {
-                this.crossOriginIframeMirror.reset(ee), this.crossOriginIframeStyleMirror.reset(ee), this.replaceIdOnNode(Pe.data.node, ee);
-                const Ne = Pe.data.node.id;
-                return this.crossOriginIframeRootIdMap.set(ee, Ne), this.patchRootIdOnNode(Pe.data.node, Ne), this.trackIframeContent(ee, Pe.data.node), {
-                  timestamp: Pe.timestamp,
-                  type: te.IncrementalSnapshot,
+          transformCrossOriginEvent(kk, Rk) {
+            switch (Rk.type) {
+              case Tk.FullSnapshot: {
+                this.crossOriginIframeMirror.reset(kk), this.crossOriginIframeStyleMirror.reset(kk), this.replaceIdOnNode(Rk.data.node, kk);
+                const jk = Rk.data.node.id;
+                return this.crossOriginIframeRootIdMap.set(kk, jk), this.patchRootIdOnNode(Rk.data.node, jk), this.trackIframeContent(kk, Rk.data.node), {
+                  timestamp: Rk.timestamp,
+                  type: Tk.IncrementalSnapshot,
                   data: {
-                    source: le.Mutation,
+                    source: ck.Mutation,
                     adds: [{
-                      parentId: this.mirror.getId(ee),
+                      parentId: this.mirror.getId(kk),
                       nextId: null,
-                      node: Pe.data.node
+                      node: Rk.data.node
                     }],
                     removes: [],
                     texts: [],
@@ -3013,436 +3013,436 @@ export const modules = {
                   }
                 }
               }
-              case te.Meta:
-              case te.Load:
-              case te.DomContentLoaded:
+              case Tk.Meta:
+              case Tk.Load:
+              case Tk.DomContentLoaded:
                 return !1;
-              case te.Plugin:
-                return Pe;
-              case te.Custom:
-                return this.replaceIds(Pe.data.payload, ee, ["id", "parentId", "previousId", "nextId"]), Pe;
-              case te.IncrementalSnapshot:
-                switch (Pe.data.source) {
-                  case le.Mutation:
-                    return Pe.data.adds.forEach((Pe => {
-                      this.replaceIds(Pe, ee, ["parentId", "nextId", "previousId"]), this.replaceIdOnNode(Pe.node, ee);
-                      const Ne = this.crossOriginIframeRootIdMap.get(ee);
-                      Ne && this.patchRootIdOnNode(Pe.node, Ne)
-                    })), Pe.data.removes.forEach((Pe => {
-                      this.replaceIds(Pe, ee, ["parentId", "id"])
-                    })), Pe.data.attributes.forEach((Pe => {
-                      this.replaceIds(Pe, ee, ["id"])
-                    })), Pe.data.texts.forEach((Pe => {
-                      this.replaceIds(Pe, ee, ["id"])
-                    })), Pe;
-                  case le.Drag:
-                  case le.TouchMove:
-                  case le.MouseMove:
-                    return Pe.data.positions.forEach((Pe => {
-                      this.replaceIds(Pe, ee, ["id"])
-                    })), Pe;
-                  case le.ViewportResize:
+              case Tk.Plugin:
+                return Rk;
+              case Tk.Custom:
+                return this.replaceIds(Rk.data.payload, kk, ["id", "parentId", "previousId", "nextId"]), Rk;
+              case Tk.IncrementalSnapshot:
+                switch (Rk.data.source) {
+                  case ck.Mutation:
+                    return Rk.data.adds.forEach((Rk => {
+                      this.replaceIds(Rk, kk, ["parentId", "nextId", "previousId"]), this.replaceIdOnNode(Rk.node, kk);
+                      const jk = this.crossOriginIframeRootIdMap.get(kk);
+                      jk && this.patchRootIdOnNode(Rk.node, jk)
+                    })), Rk.data.removes.forEach((Rk => {
+                      this.replaceIds(Rk, kk, ["parentId", "id"])
+                    })), Rk.data.attributes.forEach((Rk => {
+                      this.replaceIds(Rk, kk, ["id"])
+                    })), Rk.data.texts.forEach((Rk => {
+                      this.replaceIds(Rk, kk, ["id"])
+                    })), Rk;
+                  case ck.Drag:
+                  case ck.TouchMove:
+                  case ck.MouseMove:
+                    return Rk.data.positions.forEach((Rk => {
+                      this.replaceIds(Rk, kk, ["id"])
+                    })), Rk;
+                  case ck.ViewportResize:
                     return !1;
-                  case le.MediaInteraction:
-                  case le.MouseInteraction:
-                  case le.Scroll:
-                  case le.CanvasMutation:
-                  case le.Input:
-                    return this.replaceIds(Pe.data, ee, ["id"]), Pe;
-                  case le.StyleSheetRule:
-                  case le.StyleDeclaration:
-                    return this.replaceIds(Pe.data, ee, ["id"]), this.replaceStyleIds(Pe.data, ee, ["styleId"]), Pe;
-                  case le.Font:
-                    return Pe;
-                  case le.Selection:
-                    return Pe.data.FR.forEach((Pe => {
-                      this.replaceIds(Pe, ee, ["start", "end"])
-                    })), Pe;
-                  case le.AdoptedStyleSheet:
-                    var Ne;
-                    return this.replaceIds(Pe.data, ee, ["id"]), this.replaceStyleIds(Pe.data, ee, ["styleIds"]), null === (Ne = Pe.data.styles) || void 0 === Ne || Ne.forEach((Pe => {
-                      this.replaceStyleIds(Pe, ee, ["styleId"])
-                    })), Pe
+                  case ck.MediaInteraction:
+                  case ck.MouseInteraction:
+                  case ck.Scroll:
+                  case ck.CanvasMutation:
+                  case ck.Input:
+                    return this.replaceIds(Rk.data, kk, ["id"]), Rk;
+                  case ck.StyleSheetRule:
+                  case ck.StyleDeclaration:
+                    return this.replaceIds(Rk.data, kk, ["id"]), this.replaceStyleIds(Rk.data, kk, ["styleId"]), Rk;
+                  case ck.Font:
+                    return Rk;
+                  case ck.Selection:
+                    return Rk.data.AC.forEach((Rk => {
+                      this.replaceIds(Rk, kk, ["start", "end"])
+                    })), Rk;
+                  case ck.AdoptedStyleSheet:
+                    var jk;
+                    return this.replaceIds(Rk.data, kk, ["id"]), this.replaceStyleIds(Rk.data, kk, ["styleIds"]), null === (jk = Rk.data.styles) || void 0 === jk || jk.forEach((Rk => {
+                      this.replaceStyleIds(Rk, kk, ["styleId"])
+                    })), Rk
                 }
             }
             return !1
           }
-          replace(ee, Pe, Ne, Me) {
-            for (const qe of Me)(Array.isArray(Pe[qe]) || "number" == typeof Pe[qe]) && (Pe[qe] = Array.isArray(Pe[qe]) ? ee.getIds(Ne, Pe[qe]) : ee.getId(Ne, Pe[qe]));
-            return Pe
+          replace(kk, Rk, jk, rk) {
+            for (const Yk of rk)(Array.isArray(Rk[Yk]) || "number" == typeof Rk[Yk]) && (Rk[Yk] = Array.isArray(Rk[Yk]) ? kk.getIds(jk, Rk[Yk]) : kk.getId(jk, Rk[Yk]));
+            return Rk
           }
-          replaceIds(ee, Pe, Ne) {
-            return this.replace(this.crossOriginIframeMirror, ee, Pe, Ne)
+          replaceIds(kk, Rk, jk) {
+            return this.replace(this.crossOriginIframeMirror, kk, Rk, jk)
           }
-          replaceStyleIds(ee, Pe, Ne) {
-            return this.replace(this.crossOriginIframeStyleMirror, ee, Pe, Ne)
+          replaceStyleIds(kk, Rk, jk) {
+            return this.replace(this.crossOriginIframeStyleMirror, kk, Rk, jk)
           }
-          replaceIdOnNode(ee, Pe) {
-            this.replaceIds(ee, Pe, ["id", "rootId"]), "childNodes" in ee && ee.childNodes.forEach((ee => {
-              this.replaceIdOnNode(ee, Pe)
+          replaceIdOnNode(kk, Rk) {
+            this.replaceIds(kk, Rk, ["id", "rootId"]), "childNodes" in kk && kk.childNodes.forEach((kk => {
+              this.replaceIdOnNode(kk, Rk)
             }))
           }
-          patchRootIdOnNode(ee, Pe) {
-            ee.type === Le.Document || ee.rootId || (ee.rootId = Pe), "childNodes" in ee && ee.childNodes.forEach((ee => {
-              this.patchRootIdOnNode(ee, Pe)
+          patchRootIdOnNode(kk, Rk) {
+            kk.type === Ek.Document || kk.rootId || (kk.rootId = Rk), "childNodes" in kk && kk.childNodes.forEach((kk => {
+              this.patchRootIdOnNode(kk, Rk)
             }))
           }
-          removeIframeById(ee) {
-            const Pe = this.attachedIframes.get(ee),
-              Ne = (null == Pe ? void 0 : Pe.element) || this.iframeElementsById.get(ee) || this.mirror.WU(ee);
-            if (this.iframeElementsById.delete(ee), Ne) {
-              const ee = Ne.contentWindow,
-                Pe = this.attachedWindows.get(Ne);
-              Pe && (Pe.forEach((ee => {
-                const Pe = this.nestedIframeListeners.get(ee);
-                Pe && (YN(ee, "message", Pe), this.nestedIframeListeners.delete(ee)), this.crossOriginIframeMap.delete(ee)
-              })), this.attachedWindows.delete(Ne)), ee && this.nestedIframeListeners.has(ee) && (YN(ee, "message", this.nestedIframeListeners.get(ee)), this.nestedIframeListeners.delete(ee)), ee && this.crossOriginIframeMap.delete(ee), this.iframes.delete(Ne), this.disposeLoadListeners(Ne), this.removePageHideListener(Ne);
-              const Me = this.attachedDocuments.get(Ne);
-              Me && (Me.forEach((ee => {
-                tN((() => this.mirror.removeNodeFromMap(ee)))
-              })), tN((() => GN(Ne, Me))), this.attachedDocuments.delete(Ne))
+          removeIframeById(kk) {
+            const Rk = this.attachedIframes.get(kk),
+              jk = (null == Rk ? void 0 : Rk.element) || this.iframeElementsById.get(kk) || this.mirror.JN(kk);
+            if (this.iframeElementsById.delete(kk), jk) {
+              const kk = jk.contentWindow,
+                Rk = this.attachedWindows.get(jk);
+              Rk && (Rk.forEach((kk => {
+                const Rk = this.nestedIframeListeners.get(kk);
+                Rk && (Tj(kk, "message", Rk), this.nestedIframeListeners.delete(kk)), this.crossOriginIframeMap.delete(kk)
+              })), this.attachedWindows.delete(jk)), kk && this.nestedIframeListeners.has(kk) && (Tj(kk, "message", this.nestedIframeListeners.get(kk)), this.nestedIframeListeners.delete(kk)), kk && this.crossOriginIframeMap.delete(kk), this.iframes.delete(jk), this.disposeLoadListeners(jk), this.removePageHideListener(jk);
+              const rk = this.attachedDocuments.get(jk);
+              rk && (rk.forEach((kk => {
+                cj((() => this.mirror.removeNodeFromMap(kk)))
+              })), cj((() => sj(jk, rk))), this.attachedDocuments.delete(jk))
             }
-            Pe && this.attachedIframes.delete(ee)
+            Rk && this.attachedIframes.delete(kk)
           }
           cleanupDetachedIframes() {
             if (0 === this.attachedIframes.size) return;
-            const ee = [];
-            this.attachedIframes.forEach(((Pe, Ne) => {
-              this.mirror.has(Ne) || ee.push(Ne)
-            })), ee.forEach((ee => this.removeIframeById(ee)))
+            const kk = [];
+            this.attachedIframes.forEach(((Rk, jk) => {
+              this.mirror.has(jk) || kk.push(jk)
+            })), kk.forEach((kk => this.removeIframeById(kk)))
           }
           reattachIframes() {
-            this.attachedIframes.forEach(((ee, Pe) => {
+            this.attachedIframes.forEach(((kk, Rk) => {
               let {
-                content: Ne
-              } = ee;
-              this.mirror.has(Pe) ? this.mutationCb({
+                content: jk
+              } = kk;
+              this.mirror.has(Rk) ? this.mutationCb({
                 adds: [{
-                  parentId: Pe,
+                  parentId: Rk,
                   nextId: null,
-                  node: Ne
+                  node: jk
                 }],
                 removes: [],
                 texts: [],
                 attributes: [],
                 isAttachIframe: !0
-              }) : this.attachedIframes.delete(Pe)
+              }) : this.attachedIframes.delete(Rk)
             }))
           }
           destroy() {
-            this.recordCrossOriginIframes && YN(window, "message", this.messageHandler), this.nestedIframeListeners.forEach(((ee, Pe) => {
-              YN(Pe, "message", ee)
+            this.recordCrossOriginIframes && Tj(window, "message", this.messageHandler), this.nestedIframeListeners.forEach(((kk, Rk) => {
+              Tj(Rk, "message", kk)
             })), this.nestedIframeListeners.clear();
-            const ee = new Set;
-            this.iframeElementsById.forEach((Pe => ee.add(Pe))), this.attachedIframes.forEach((Pe => {
+            const kk = new Set;
+            this.iframeElementsById.forEach((Rk => kk.add(Rk))), this.attachedIframes.forEach((Rk => {
               let {
-                element: Ne
-              } = Pe;
-              return ee.add(Ne)
-            })), ee.forEach((ee => {
-              this.disposeLoadListeners(ee), this.removePageHideListener(ee)
+                element: jk
+              } = Rk;
+              return kk.add(jk)
+            })), kk.forEach((kk => {
+              this.disposeLoadListeners(kk), this.removePageHideListener(kk)
             })), this.crossOriginIframeMirror.reset(), this.crossOriginIframeStyleMirror.reset(), this.attachedIframes.clear(), this.crossOriginIframeMap = new WeakMap, this.iframes = new WeakMap, this.crossOriginIframeRootIdMap = new WeakMap, this.loadListenerDisposers = new WeakMap, this.pageHideHandlers = new WeakMap, this.attachedDocuments = new WeakMap, this.attachedWindows = new WeakMap, this.iframeElementsById = new Map
           }
         },
-        PM = class {
-          constructor(ee) {
-            qP(this, "shadowDoms", new WeakSet), qP(this, "mutationCb", void 0), qP(this, "scrollCb", void 0), qP(this, "bypassOptions", void 0), qP(this, "mirror", void 0), qP(this, "restoreHandlers", []), this.mutationCb = ee.mutationCb, this.scrollCb = ee.scrollCb, this.bypassOptions = ee.bypassOptions, this.mirror = ee.mirror, this.init()
+        jr = class {
+          constructor(kk) {
+            QR(this, "shadowDoms", new WeakSet), QR(this, "mutationCb", void 0), QR(this, "scrollCb", void 0), QR(this, "bypassOptions", void 0), QR(this, "mirror", void 0), QR(this, "restoreHandlers", []), this.mutationCb = kk.mutationCb, this.scrollCb = kk.scrollCb, this.bypassOptions = kk.bypassOptions, this.mirror = kk.mirror, this.init()
           }
           init() {
             this.reset(), this.patchAttachShadow(Element, document)
           }
-          addShadowRoot(ee, Pe) {
-            var Ne, qe;
-            if (!tP(ee)) return;
-            if (this.shadowDoms.has(ee)) return;
-            this.shadowDoms.add(ee);
-            const ye = null !== (Ne = null === (qe = We.host(ee)) || void 0 === qe ? void 0 : qe.ownerDocument) && void 0 !== Ne ? Ne : Pe,
+          addShadowRoot(kk, Rk) {
+            var jk, Yk;
+            if (!cR(kk)) return;
+            if (this.shadowDoms.has(kk)) return;
+            this.shadowDoms.add(kk);
+            const Qk = null !== (jk = null === (Yk = pk.host(kk)) || void 0 === Yk ? void 0 : Yk.ownerDocument) && void 0 !== jk ? jk : Rk,
               {
-                observer: Ye,
-                buffer: te
-              } = oN(Me(Me({}, this.bypassOptions), {}, {
-                doc: ye,
+                observer: wk,
+                buffer: Tk
+              } = ij(rk(rk({}, this.bypassOptions), {}, {
+                doc: Qk,
                 mutationCb: this.mutationCb,
                 mirror: this.mirror,
                 shadowDomManager: this
-              }), ee);
+              }), kk);
             this.restoreHandlers.push({
-              doc: ye,
+              doc: Qk,
               handler() {
-                Ye.disconnect(), te.destroy(), te.releaseCanvasManager();
-                const ee = EN.indexOf(te); - 1 !== ee && EN.splice(ee, 1)
+                wk.disconnect(), Tk.destroy(), Tk.releaseCanvasManager();
+                const kk = vj.indexOf(Tk); - 1 !== kk && vj.splice(kk, 1)
               }
             }), this.restoreHandlers.push({
-              doc: ye,
-              handler: gN(Me(Me({}, this.bypassOptions), {}, {
+              doc: Qk,
+              handler: Vj(rk(rk({}, this.bypassOptions), {}, {
                 scrollCb: this.scrollCb,
-                doc: ee,
+                doc: kk,
                 mirror: this.mirror
               }))
             }), setTimeout((() => {
-              ee.adoptedStyleSheets && ee.adoptedStyleSheets.length > 0 && this.bypassOptions.stylesheetManager.adoptStyleSheets(ee.adoptedStyleSheets, this.mirror.getId(We.host(ee))), this.restoreHandlers.push({
-                doc: ye,
-                handler: IN({
+              kk.adoptedStyleSheets && kk.adoptedStyleSheets.length > 0 && this.bypassOptions.stylesheetManager.adoptStyleSheets(kk.adoptedStyleSheets, this.mirror.getId(pk.host(kk))), this.restoreHandlers.push({
+                doc: Qk,
+                handler: gj({
                   mirror: this.mirror,
                   stylesheetManager: this.bypassOptions.stylesheetManager
-                }, ee)
+                }, kk)
               })
             }), 0)
           }
-          observeAttachShadow(ee) {
-            tN((() => {
-              const Pe = ee.contentWindow,
-                Ne = ee.contentDocument;
-              Pe && Ne && this.patchAttachShadow(Pe.Element, Ne)
+          observeAttachShadow(kk) {
+            cj((() => {
+              const Rk = kk.contentWindow,
+                jk = kk.contentDocument;
+              Rk && jk && this.patchAttachShadow(Rk.Element, jk)
             }))
           }
-          patchAttachShadow(ee, Pe) {
-            const Ne = this;
+          patchAttachShadow(kk, Rk) {
+            const jk = this;
             this.restoreHandlers.push({
-              doc: Pe,
-              handler: ze(ee.prototype, "attachShadow", (function(ee) {
-                return function(Me) {
-                  const qe = ee.call(this, Me),
-                    ye = We.shadowRoot(this);
-                  return ye && WN(this) && Ne.addShadowRoot(ye, Pe), qe
+              doc: Rk,
+              handler: ak(kk.prototype, "attachShadow", (function(kk) {
+                return function(rk) {
+                  const Yk = kk.call(this, rk),
+                    Qk = pk.shadowRoot(this);
+                  return Qk && zj(this) && jk.addShadowRoot(Qk, Rk), Yk
                 }
               }))
             })
           }
           reset() {
-            this.restoreHandlers.forEach((ee => {
+            this.restoreHandlers.forEach((kk => {
               let {
-                handler: Pe
-              } = ee;
+                handler: Rk
+              } = kk;
               try {
-                Pe()
-              } catch (Pe) {}
+                Rk()
+              } catch (Rk) {}
             })), this.restoreHandlers = [], this.shadowDoms = new WeakSet
           }
-          resetForDoc(ee) {
-            const Pe = [];
-            for (const Ne of this.restoreHandlers)
-              if (Ne.doc === ee) try {
-                Ne.handler()
-              } catch (ee) {} else Pe.push(Ne);
-            this.restoreHandlers = Pe
+          resetForDoc(kk) {
+            const Rk = [];
+            for (const jk of this.restoreHandlers)
+              if (jk.doc === kk) try {
+                jk.handler()
+              } catch (kk) {} else Rk.push(jk);
+            this.restoreHandlers = Rk
           }
         },
-        NM = "skip-frame";
+        rr = "skip-frame";
 
-      function MM(ee) {
-        if ("object" != typeof ee || null === ee) return !1;
+      function Yr(kk) {
+        if ("object" != typeof kk || null === kk) return !1;
         const {
-          x: Pe,
-          y: Ne,
-          width: Me,
-          height: qe
-        } = ee;
-        return Number.isFinite(Pe) && Number.isFinite(Ne) && Number.isFinite(Me) && Number.isFinite(qe) && Me >= 0 && qe >= 0
+          x: Rk,
+          y: jk,
+          width: rk,
+          height: Yk
+        } = kk;
+        return Number.isFinite(Rk) && Number.isFinite(jk) && Number.isFinite(rk) && Number.isFinite(Yk) && rk >= 0 && Yk >= 0
       }
-      for (var qM = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/", yM = "undefined" == typeof Uint8Array ? [] : new Uint8Array(256), YM = 0; 64 > YM; YM++) yM[qM.charCodeAt(YM)] = YM;
-      var tM = function(ee) {
-          var Pe, Ne = new Uint8Array(ee),
-            Me = Ne.length,
-            qe = "";
-          for (Pe = 0; Me > Pe; Pe += 3) qe += qM[Ne[Pe] >> 2], qe += qM[(3 & Ne[Pe]) << 4 | Ne[Pe + 1] >> 4], qe += qM[(15 & Ne[Pe + 1]) << 2 | Ne[Pe + 2] >> 6], qe += qM[63 & Ne[Pe + 2]];
-          return Me % 3 == 2 ? qe = qe.substring(0, qe.length - 1) + "=" : Me % 3 == 1 && (qe = qe.substring(0, qe.length - 2) + "=="), qe
+      for (var Qr = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/", wr = "undefined" == typeof Uint8Array ? [] : new Uint8Array(256), Tr = 0; 64 > Tr; Tr++) wr[Qr.charCodeAt(Tr)] = Tr;
+      var cr = function(kk) {
+          var Rk, jk = new Uint8Array(kk),
+            rk = jk.length,
+            Yk = "";
+          for (Rk = 0; rk > Rk; Rk += 3) Yk += Qr[jk[Rk] >> 2], Yk += Qr[(3 & jk[Rk]) << 4 | jk[Rk + 1] >> 4], Yk += Qr[(15 & jk[Rk + 1]) << 2 | jk[Rk + 2] >> 6], Yk += Qr[63 & jk[Rk + 2]];
+          return rk % 3 == 2 ? Yk = Yk.substring(0, Yk.length - 1) + "=" : rk % 3 == 1 && (Yk = Yk.substring(0, Yk.length - 2) + "=="), Yk
         },
-        lM = !1,
-        sM = new Map,
-        QM = (ee, Pe, Ne) => {
-          if (!ee || !LM(ee, Pe) && "object" != typeof ee) return;
-          const Me = function(ee, Pe) {
-            let Ne = sM.get(ee);
-            return Ne || (Ne = new Map, sM.set(ee, Ne)), Ne.has(Pe) || Ne.set(Pe, []), Ne.get(Pe)
-          }(Ne, ee.constructor.name);
-          let qe = Me.indexOf(ee);
-          return -1 === qe && (qe = Me.length, Me.push(ee)), qe
+        yr = !1,
+        Ur = new Map,
+        Ar = (kk, Rk, jk) => {
+          if (!kk || !Gr(kk, Rk) && "object" != typeof kk) return;
+          const rk = function(kk, Rk) {
+            let jk = Ur.get(kk);
+            return jk || (jk = new Map, Ur.set(kk, jk)), jk.has(Rk) || jk.set(Rk, []), jk.get(Rk)
+          }(jk, kk.constructor.name);
+          let Yk = rk.indexOf(kk);
+          return -1 === Yk && (Yk = rk.length, rk.push(kk)), Yk
         };
 
-      function xM(ee, Pe, Ne, Me) {
-        if (ee instanceof Array) return ee.map((ee => xM(ee, Pe, Ne, Me)));
-        if (null === ee) return ee;
-        if (ee instanceof Float32Array || ee instanceof Float64Array || ee instanceof Int32Array || ee instanceof Uint32Array || ee instanceof Uint8Array || ee instanceof Uint16Array || ee instanceof Int16Array || ee instanceof Int8Array || ee instanceof Uint8ClampedArray) return {
-          rr_type: ee.constructor.name,
-          args: [Object.values(ee)]
+      function Cr(kk, Rk, jk, rk) {
+        if (kk instanceof Array) return kk.map((kk => Cr(kk, Rk, jk, rk)));
+        if (null === kk) return kk;
+        if (kk instanceof Float32Array || kk instanceof Float64Array || kk instanceof Int32Array || kk instanceof Uint32Array || kk instanceof Uint8Array || kk instanceof Uint16Array || kk instanceof Int16Array || kk instanceof Int8Array || kk instanceof Uint8ClampedArray) return {
+          rr_type: kk.constructor.name,
+          args: [Object.values(kk)]
         };
-        if (ee instanceof ArrayBuffer) return {
-          rr_type: ee.constructor.name,
-          base64: tM(ee)
+        if (kk instanceof ArrayBuffer) return {
+          rr_type: kk.constructor.name,
+          base64: cr(kk)
         };
-        if (ee instanceof DataView) return {
-          rr_type: ee.constructor.name,
-          args: [xM(ee.buffer, Pe, Ne, Me), ee.byteOffset, ee.byteLength]
+        if (kk instanceof DataView) return {
+          rr_type: kk.constructor.name,
+          args: [Cr(kk.buffer, Rk, jk, rk), kk.byteOffset, kk.byteLength]
         };
-        if (ee instanceof HTMLImageElement) {
-          const Pe = ee.constructor.name,
+        if (kk instanceof HTMLImageElement) {
+          const Rk = kk.constructor.name,
             {
-              src: Ne
-            } = ee;
+              src: jk
+            } = kk;
           return {
-            rr_type: Pe,
-            src: Ne
+            rr_type: Rk,
+            src: jk
           }
         }
-        if (ee instanceof HTMLCanvasElement) {
-          const Pe = "HTMLImageElement";
-          let Ne;
+        if (kk instanceof HTMLCanvasElement) {
+          const Rk = "HTMLImageElement";
+          let jk;
           try {
-            Ne = ee.toDataURL(Me.type, Me.quality)
-          } catch (ee) {
-            throw function(ee) {
-              "SecurityError" === (null == ee ? void 0 : ee.name) ? lM || (lM = !0, console.warn("[replay] canvas capture: skipping a canvas draw because its pixels cannot be read. A cross-origin image or video drawn into it taints it.", ee)): console.warn("[replay] canvas capture: skipping a canvas draw because its pixels cannot be read.", ee)
-            }(ee), ee
+            jk = kk.toDataURL(rk.type, rk.quality)
+          } catch (kk) {
+            throw function(kk) {
+              "SecurityError" === (null == kk ? void 0 : kk.name) ? yr || (yr = !0, console.warn("[replay] canvas capture: skipping a canvas draw because its pixels cannot be read. A cross-origin image or video drawn into it taints it.", kk)): console.warn("[replay] canvas capture: skipping a canvas draw because its pixels cannot be read.", kk)
+            }(kk), kk
           }
           return {
-            rr_type: Pe,
-            src: Ne
+            rr_type: Rk,
+            src: jk
           }
         }
-        return ee instanceof ImageData ? {
-          rr_type: ee.constructor.name,
-          args: [xM(ee.data, Pe, Ne, Me), ee.width, ee.height]
-        } : LM(ee, Pe) || "object" == typeof ee ? {
-          rr_type: ee.constructor.name,
-          index: QM(ee, Pe, Ne)
-        } : ee
+        return kk instanceof ImageData ? {
+          rr_type: kk.constructor.name,
+          args: [Cr(kk.data, Rk, jk, rk), kk.width, kk.height]
+        } : Gr(kk, Rk) || "object" == typeof kk ? {
+          rr_type: kk.constructor.name,
+          index: Ar(kk, Rk, jk)
+        } : kk
       }
-      var RM = (ee, Pe, Ne, Me) => ee.map((ee => xM(ee, Pe, Ne, Me))),
-        LM = (ee, Pe) => {
-          const Ne = ["WebGLActiveInfo", "WebGLBuffer", "WebGLFramebuffer", "WebGLProgram", "WebGLRenderbuffer", "WebGLShader", "WebGLShaderPrecisionFormat", "WebGLTexture", "WebGLUniformLocation", "WebGLVertexArrayObject", "WebGLVertexArrayObjectOES"].filter((ee => "function" == typeof Pe[ee]));
-          return Boolean(Ne.find((Ne => ee instanceof Pe[Ne])))
+      var Er = (kk, Rk, jk, rk) => kk.map((kk => Cr(kk, Rk, jk, rk))),
+        Gr = (kk, Rk) => {
+          const jk = ["WebGLActiveInfo", "WebGLBuffer", "WebGLFramebuffer", "WebGLProgram", "WebGLRenderbuffer", "WebGLShader", "WebGLShaderPrecisionFormat", "WebGLTexture", "WebGLUniformLocation", "WebGLVertexArrayObject", "WebGLVertexArrayObjectOES"].filter((kk => "function" == typeof Rk[kk]));
+          return Boolean(jk.find((jk => kk instanceof Rk[jk])))
         },
-        mM = ["webgl", "webgl2"];
+        Lr = ["webgl", "webgl2"];
 
-      function hM(ee) {
-        return "nodeType" in ee
+      function Dr(kk) {
+        return "nodeType" in kk
       }
 
-      function uM(ee, Pe, Ne, qe) {
-        const ye = [];
+      function br(kk, Rk, jk, Yk) {
+        const Qk = [];
         try {
-          if (qe) {
-            const qe = function(ee, Pe, Ne) {
-              const qe = ee.GPUCanvasContext;
-              if ((null == qe ? void 0 : qe.prototype) && "function" == typeof qe.prototype.configure) return ze(qe.prototype, "configure", (function(qe) {
-                return function(ye) {
-                  const Ye = function(ee) {
+          if (Yk) {
+            const Yk = function(kk, Rk, jk) {
+              const Yk = kk.GPUCanvasContext;
+              if ((null == Yk ? void 0 : Yk.prototype) && "function" == typeof Yk.prototype.configure) return ak(Yk.prototype, "configure", (function(Yk) {
+                return function(Qk) {
+                  const wk = function(kk) {
                     const {
-                      canvas: Pe
-                    } = ee;
-                    return Pe && "object" == typeof Pe ? Pe : null
+                      canvas: Rk
+                    } = kk;
+                    return Rk && "object" == typeof Rk ? Rk : null
                   }(this);
-                  if (!Ye || hM(Ye) && XN(Ye, Pe, Ne, !0)) return qe.call(this, ye);
-                  hM(Ye) && !("__context" in Ye) && (Ye.__context = "webgpu");
-                  const te = function(ee) {
-                    const Pe = ee.GPUTextureUsage;
-                    return Pe ? Pe.COPY_SRC | Pe.RENDER_ATTACHMENT : null
-                  }(ee);
-                  return qe.call(this, null !== te && ye ? Me(Me({}, ye), {}, {
-                    usage: "number" == typeof ye.usage ? ye.usage | te : te
-                  }) : ye)
+                  if (!wk || Dr(wk) && Ij(wk, Rk, jk, !0)) return Yk.call(this, Qk);
+                  Dr(wk) && !("__context" in wk) && (wk.__context = "webgpu");
+                  const Tk = function(kk) {
+                    const Rk = kk.GPUTextureUsage;
+                    return Rk ? Rk.COPY_SRC | Rk.RENDER_ATTACHMENT : null
+                  }(kk);
+                  return Yk.call(this, null !== Tk && Qk ? rk(rk({}, Qk), {}, {
+                    usage: "number" == typeof Qk.usage ? Qk.usage | Tk : Tk
+                  }) : Qk)
                 }
               }))
-            }(ee, Pe, Ne);
-            qe && ye.push(qe)
+            }(kk, Rk, jk);
+            Yk && Qk.push(Yk)
           }
-          const Ye = ze(ee.HTMLCanvasElement.prototype, "getContext", (function(ee) {
-            return function(Me) {
-              const ye = function(ee) {
-                return "experimental-webgl" === ee ? "webgl" : ee
-              }(Me);
-              for (var Ye = arguments.length, te = new Array(Ye > 1 ? Ye - 1 : 0), le = 1; le < Ye; le++) te[le - 1] = arguments[le];
-              if (!XN(this, Pe, Ne, !0) && ("__context" in this || (this.__context = ye), qe && mM.includes(ye)))
-                if (te[0] && "object" == typeof te[0]) {
-                  const ee = te[0];
-                  ee.preserveDrawingBuffer || (ee.preserveDrawingBuffer = !0)
-                } else te.splice(0, 1, {
+          const wk = ak(kk.HTMLCanvasElement.prototype, "getContext", (function(kk) {
+            return function(rk) {
+              const Qk = function(kk) {
+                return "experimental-webgl" === kk ? "webgl" : kk
+              }(rk);
+              for (var wk = arguments.length, Tk = new Array(wk > 1 ? wk - 1 : 0), ck = 1; ck < wk; ck++) Tk[ck - 1] = arguments[ck];
+              if (!Ij(this, Rk, jk, !0) && ("__context" in this || (this.__context = Qk), Yk && Lr.includes(Qk)))
+                if (Tk[0] && "object" == typeof Tk[0]) {
+                  const kk = Tk[0];
+                  kk.preserveDrawingBuffer || (kk.preserveDrawingBuffer = !0)
+                } else Tk.splice(0, 1, {
                   preserveDrawingBuffer: !0
                 });
-              return ee.apply(this, [Me, ...te])
+              return kk.apply(this, [rk, ...Tk])
             }
           }));
-          ye.push(Ye)
-        } catch (ee) {
+          Qk.push(wk)
+        } catch (kk) {
           console.warn("failed to patch HTMLCanvasElement.prototype.getContext")
         }
         return () => {
-          ye.forEach((ee => ee()))
+          Qk.forEach((kk => kk()))
         }
       }
 
-      function HM(ee, Pe, Ne, Me, qe, ye, Ye) {
-        const te = [],
-          le = Object.getOwnPropertyNames(ee);
-        for (const se of le)
-          if (!["isContextLost", "canvas", "drawingBufferWidth", "drawingBufferHeight"].includes(se)) try {
-            if ("function" != typeof ee[se]) continue;
-            const le = ze(ee, se, (function(ee) {
+      function Br(kk, Rk, jk, rk, Yk, Qk, wk) {
+        const Tk = [],
+          ck = Object.getOwnPropertyNames(kk);
+        for (const yk of ck)
+          if (!["isContextLost", "canvas", "drawingBufferWidth", "drawingBufferHeight"].includes(yk)) try {
+            if ("function" != typeof kk[yk]) continue;
+            const ck = ak(kk, yk, (function(kk) {
               return function() {
-                for (var te = arguments.length, le = new Array(te), Qe = 0; Qe < te; Qe++) le[Qe] = arguments[Qe];
-                const xe = ee.apply(this, le);
-                if (QM(xe, ye, this), this.canvas && "tagName" in this.canvas && !XN(this.canvas, Me, qe, !0)) {
-                  let Me;
+                for (var Tk = arguments.length, ck = new Array(Tk), Uk = 0; Uk < Tk; Uk++) ck[Uk] = arguments[Uk];
+                const Ak = kk.apply(this, ck);
+                if (Ar(Ak, Qk, this), this.canvas && "tagName" in this.canvas && !Ij(this.canvas, rk, Yk, !0)) {
+                  let rk;
                   try {
-                    Me = RM(le, ye, this, Ye)
-                  } catch (ee) {}
-                  Me && Ne(this.canvas, {
-                    type: Pe,
-                    property: se,
-                    args: Me
+                    rk = Er(ck, Qk, this, wk)
+                  } catch (kk) {}
+                  rk && jk(this.canvas, {
+                    type: Rk,
+                    property: yk,
+                    args: rk
                   })
                 }
-                return xe
+                return Ak
               }
             }));
-            te.push(le)
-          } catch (ye) {
-            const Ye = RN(ee, se, {
-              set(ee) {
-                this.canvas && "tagName" in this.canvas && !XN(this.canvas, Me, qe, !0) && Ne(this.canvas, {
-                  type: Pe,
-                  property: se,
-                  args: [ee],
+            Tk.push(ck)
+          } catch (Qk) {
+            const wk = Ej(kk, yk, {
+              set(kk) {
+                this.canvas && "tagName" in this.canvas && !Ij(this.canvas, rk, Yk, !0) && jk(this.canvas, {
+                  type: Rk,
+                  property: yk,
+                  args: [kk],
                   setter: !0
                 })
               }
             });
-            te.push(Ye)
+            Tk.push(wk)
           }
-        return te
+        return Tk
       }
-      var XM = '(function() {\n\t//#region ../../../../../../setup-pnpm/node_modules/.bin/store/v11/links/@/base64-arraybuffer/1.0.2/f63fa6b5c318cf1c9f6bdd1d4292ad2f15f76f2ec78475025a2d44070e896fe9/node_modules/base64-arraybuffer/dist/base64-arraybuffer.es5.js\n\tvar chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";\n\tvar lookup = typeof Uint8Array === "undefined" ? [] : /* @__PURE__ */ new Uint8Array(256);\n\tfor (var i = 0; i < chars.length; i++) lookup[chars.charCodeAt(i)] = i;\n\tvar encode = function(arraybuffer) {\n\t\tvar bytes = new Uint8Array(arraybuffer), i, len = bytes.length, base64 = "";\n\t\tfor (i = 0; i < len; i += 3) {\n\t\t\tbase64 += chars[bytes[i] >> 2];\n\t\t\tbase64 += chars[(bytes[i] & 3) << 4 | bytes[i + 1] >> 4];\n\t\t\tbase64 += chars[(bytes[i + 1] & 15) << 2 | bytes[i + 2] >> 6];\n\t\t\tbase64 += chars[bytes[i + 2] & 63];\n\t\t}\n\t\tif (len % 3 === 2) base64 = base64.substring(0, base64.length - 1) + "=";\n\t\telse if (len % 3 === 1) base64 = base64.substring(0, base64.length - 2) + "==";\n\t\treturn base64;\n\t};\n\t//#endregion\n\t//#region ../rrweb/src/record/workers/image-bitmap-data-url-worker.ts\n\tconst lastFingerprintMap = /* @__PURE__ */ new Map();\n\tconst transparentFingerprintMap = /* @__PURE__ */ new Map();\n\tconst lastSentAtMap = /* @__PURE__ */ new Map();\n\tconst PROVIDER_KEYFRAME_INTERVAL_MS = 3e4;\n\tfunction hashPixels(data) {\n\t\tconst view = new Uint32Array(data.buffer, data.byteOffset, data.byteLength >>> 2);\n\t\tlet primaryHash = 2166136261;\n\t\tlet secondaryHash = 2654435769;\n\t\tfor (let i = 0; i < view.length; i++) {\n\t\t\tprimaryHash ^= view[i];\n\t\t\tprimaryHash = Math.imul(primaryHash, 16777619);\n\t\t\tsecondaryHash ^= view[i];\n\t\t\tsecondaryHash = Math.imul(secondaryHash, 2246822507);\n\t\t}\n\t\treturn `${(primaryHash >>> 0).toString(16)}:${(secondaryHash >>> 0).toString(16)}`;\n\t}\n\tfunction frameFingerprint(width, height, data) {\n\t\treturn `${width}x${height}:${hashPixels(data)}`;\n\t}\n\tfunction transparentFingerprint(width, height) {\n\t\tconst pixelCount = width * height;\n\t\tlet hash = transparentFingerprintMap.get(pixelCount);\n\t\tif (hash === void 0) {\n\t\t\thash = hashPixels(new Uint8ClampedArray(pixelCount * 4));\n\t\t\ttransparentFingerprintMap.set(pixelCount, hash);\n\t\t}\n\t\treturn `${width}x${height}:${hash}`;\n\t}\n\tconst worker = self;\n\tlet reusableCanvas = null;\n\tlet reusableCtx = null;\n\tworker.onmessage = async function(e) {\n\t\tif ("resetFrameDedup" in e.data) {\n\t\t\tlastFingerprintMap.clear();\n\t\t\treturn;\n\t\t}\n\t\tif ("OffscreenCanvas" in globalThis) {\n\t\t\tconst { id, bitmap, width, height, displayWidth, displayHeight, dataURLOptions, maskRegions } = e.data;\n\t\t\ttry {\n\t\t\t\tif (!reusableCanvas || reusableCanvas.width !== width || reusableCanvas.height !== height) {\n\t\t\t\t\treusableCanvas = new OffscreenCanvas(width, height);\n\t\t\t\t\treusableCtx = reusableCanvas.getContext("2d", { willReadFrequently: true });\n\t\t\t\t}\n\t\t\t\tconst ctx = reusableCtx;\n\t\t\t\tctx.clearRect(0, 0, width, height);\n\t\t\t\tctx.drawImage(bitmap, 0, 0);\n\t\t\t\tbitmap.close();\n\t\t\t\tif (maskRegions) {\n\t\t\t\t\tctx.fillStyle = "black";\n\t\t\t\t\tfor (const region of maskRegions) ctx.fillRect(region.x, region.y, region.width, region.height);\n\t\t\t\t}\n\t\t\t\tconst fingerprint = frameFingerprint(width, height, ctx.getImageData(0, 0, width, height).data);\n\t\t\t\tif (fingerprint === (lastFingerprintMap.get(id) ?? transparentFingerprint(width, height))) {\n\t\t\t\t\tconst lastSentAt = lastSentAtMap.get(id);\n\t\t\t\t\tif (!(maskRegions !== void 0 && lastSentAt !== void 0 && Date.now() - lastSentAt >= PROVIDER_KEYFRAME_INTERVAL_MS)) return worker.postMessage({ id });\n\t\t\t\t}\n\t\t\t\tconst blob = await reusableCanvas.convertToBlob(dataURLOptions);\n\t\t\t\tconst arrayBuffer = await blob.arrayBuffer();\n\t\t\t\tworker.postMessage({\n\t\t\t\t\tid,\n\t\t\t\t\ttype: blob.type,\n\t\t\t\t\tbase64: encode(arrayBuffer),\n\t\t\t\t\tdisplayWidth,\n\t\t\t\t\tdisplayHeight\n\t\t\t\t});\n\t\t\t\tlastFingerprintMap.set(id, fingerprint);\n\t\t\t\tlastSentAtMap.set(id, Date.now());\n\t\t\t} catch {\n\t\t\t\tworker.postMessage({ id });\n\t\t\t}\n\t\t} else {\n\t\t\te.data.bitmap.close();\n\t\t\treturn worker.postMessage({ id: e.data.id });\n\t\t}\n\t};\n\t//#endregion\n})();\n',
-        dM = "undefined" != typeof self && self.Blob && new Blob(["(self.URL || self.webkitURL).revokeObjectURL(self.location.href);", XM], {
+      var Ir = '(function() {\n\t//#region ../../../../../../setup-pnpm/node_modules/.bin/store/v11/links/@/base64-arraybuffer/1.0.2/f63fa6b5c318cf1c9f6bdd1d4292ad2f15f76f2ec78475025a2d44070e896fe9/node_modules/base64-arraybuffer/dist/base64-arraybuffer.es5.js\n\tvar chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";\n\tvar lookup = typeof Uint8Array === "undefined" ? [] : /* @__PURE__ */ new Uint8Array(256);\n\tfor (var i = 0; i < chars.length; i++) lookup[chars.charCodeAt(i)] = i;\n\tvar encode = function(arraybuffer) {\n\t\tvar bytes = new Uint8Array(arraybuffer), i, len = bytes.length, base64 = "";\n\t\tfor (i = 0; i < len; i += 3) {\n\t\t\tbase64 += chars[bytes[i] >> 2];\n\t\t\tbase64 += chars[(bytes[i] & 3) << 4 | bytes[i + 1] >> 4];\n\t\t\tbase64 += chars[(bytes[i + 1] & 15) << 2 | bytes[i + 2] >> 6];\n\t\t\tbase64 += chars[bytes[i + 2] & 63];\n\t\t}\n\t\tif (len % 3 === 2) base64 = base64.substring(0, base64.length - 1) + "=";\n\t\telse if (len % 3 === 1) base64 = base64.substring(0, base64.length - 2) + "==";\n\t\treturn base64;\n\t};\n\t//#endregion\n\t//#region ../rrweb/src/record/workers/image-bitmap-data-url-worker.ts\n\tconst lastFingerprintMap = /* @__PURE__ */ new Map();\n\tconst transparentFingerprintMap = /* @__PURE__ */ new Map();\n\tconst lastSentAtMap = /* @__PURE__ */ new Map();\n\tconst PROVIDER_KEYFRAME_INTERVAL_MS = 3e4;\n\tfunction hashPixels(data) {\n\t\tconst view = new Uint32Array(data.buffer, data.byteOffset, data.byteLength >>> 2);\n\t\tlet primaryHash = 2166136261;\n\t\tlet secondaryHash = 2654435769;\n\t\tfor (let i = 0; i < view.length; i++) {\n\t\t\tprimaryHash ^= view[i];\n\t\t\tprimaryHash = Math.imul(primaryHash, 16777619);\n\t\t\tsecondaryHash ^= view[i];\n\t\t\tsecondaryHash = Math.imul(secondaryHash, 2246822507);\n\t\t}\n\t\treturn `${(primaryHash >>> 0).toString(16)}:${(secondaryHash >>> 0).toString(16)}`;\n\t}\n\tfunction frameFingerprint(width, height, data) {\n\t\treturn `${width}x${height}:${hashPixels(data)}`;\n\t}\n\tfunction transparentFingerprint(width, height) {\n\t\tconst pixelCount = width * height;\n\t\tlet hash = transparentFingerprintMap.get(pixelCount);\n\t\tif (hash === void 0) {\n\t\t\thash = hashPixels(new Uint8ClampedArray(pixelCount * 4));\n\t\t\ttransparentFingerprintMap.set(pixelCount, hash);\n\t\t}\n\t\treturn `${width}x${height}:${hash}`;\n\t}\n\tconst worker = self;\n\tlet reusableCanvas = null;\n\tlet reusableCtx = null;\n\tworker.onmessage = async function(e) {\n\t\tif ("resetFrameDedup" in e.data) {\n\t\t\tlastFingerprintMap.clear();\n\t\t\treturn;\n\t\t}\n\t\tif ("OffscreenCanvas" in globalThis) {\n\t\t\tconst { id, bitmap, width, height, displayWidth, displayHeight, dataURLOptions, maskRegions } = e.data;\n\t\t\ttry {\n\t\t\t\tif (!reusableCanvas || reusableCanvas.width !== width || reusableCanvas.height !== height) {\n\t\t\t\t\treusableCanvas = new OffscreenCanvas(width, height);\n\t\t\t\t\treusableCtx = reusableCanvas.getContext("2d", { willReadFrequently: true });\n\t\t\t\t}\n\t\t\t\tconst ctx = reusableCtx;\n\t\t\t\tctx.clearRect(0, 0, width, height);\n\t\t\t\tctx.drawImage(bitmap, 0, 0);\n\t\t\t\tbitmap.close();\n\t\t\t\tif (maskRegions) {\n\t\t\t\t\tctx.fillStyle = "black";\n\t\t\t\t\tfor (const region of maskRegions) ctx.fillRect(region.x, region.y, region.width, region.height);\n\t\t\t\t}\n\t\t\t\tconst fingerprint = frameFingerprint(width, height, ctx.getImageData(0, 0, width, height).data);\n\t\t\t\tif (fingerprint === (lastFingerprintMap.get(id) ?? transparentFingerprint(width, height))) {\n\t\t\t\t\tconst lastSentAt = lastSentAtMap.get(id);\n\t\t\t\t\tif (!(maskRegions !== void 0 && lastSentAt !== void 0 && Date.now() - lastSentAt >= PROVIDER_KEYFRAME_INTERVAL_MS)) return worker.postMessage({ id });\n\t\t\t\t}\n\t\t\t\tconst blob = await reusableCanvas.convertToBlob(dataURLOptions);\n\t\t\t\tconst arrayBuffer = await blob.arrayBuffer();\n\t\t\t\tworker.postMessage({\n\t\t\t\t\tid,\n\t\t\t\t\ttype: blob.type,\n\t\t\t\t\tbase64: encode(arrayBuffer),\n\t\t\t\t\tdisplayWidth,\n\t\t\t\t\tdisplayHeight\n\t\t\t\t});\n\t\t\t\tlastFingerprintMap.set(id, fingerprint);\n\t\t\t\tlastSentAtMap.set(id, Date.now());\n\t\t\t} catch {\n\t\t\t\tworker.postMessage({ id });\n\t\t\t}\n\t\t} else {\n\t\t\te.data.bitmap.close();\n\t\t\treturn worker.postMessage({ id: e.data.id });\n\t\t}\n\t};\n\t//#endregion\n})();\n',
+        dr = "undefined" != typeof self && self.Blob && new Blob(["(self.URL || self.webkitURL).revokeObjectURL(self.location.href);", Ir], {
           type: "text/javascript;charset=utf-8"
         });
 
-      function VM(ee) {
-        let Pe;
+      function lr(kk) {
+        let Rk;
         try {
-          if (Pe = dM && (self.URL || self.webkitURL).createObjectURL(dM), !Pe) throw "";
-          const Ne = new Worker(Pe, {
-            name: null == ee ? void 0 : ee.name
+          if (Rk = dr && (self.URL || self.webkitURL).createObjectURL(dr), !Rk) throw "";
+          const jk = new Worker(Rk, {
+            name: null == kk ? void 0 : kk.name
           });
-          return Ne.addEventListener("error", (() => {
-            (self.URL || self.webkitURL).revokeObjectURL(Pe)
-          })), Ne
-        } catch (Pe) {
-          return new Worker("data:text/javascript;charset=utf-8," + encodeURIComponent(XM), {
-            name: null == ee ? void 0 : ee.name
+          return jk.addEventListener("error", (() => {
+            (self.URL || self.webkitURL).revokeObjectURL(Rk)
+          })), jk
+        } catch (Rk) {
+          return new Worker("data:text/javascript;charset=utf-8," + encodeURIComponent(Ir), {
+            name: null == kk ? void 0 : kk.name
           })
         }
       }
-      var FM = "A page CSP that omits blob: from worker-src or script-src blocks it";
+      var Sr = "A page CSP that omits blob: from worker-src or script-src blocks it";
 
-      function SM(ee) {
-        for (var Pe = arguments.length, Ne = new Array(Pe > 1 ? Pe - 1 : 0), Me = 1; Me < Pe; Me++) Ne[Me - 1] = arguments[Me];
-        console.warn(`[replay] canvas capture: ${ee}`, ...Ne)
+      function qr(kk) {
+        for (var Rk = arguments.length, jk = new Array(Rk > 1 ? Rk - 1 : 0), rk = 1; rk < Rk; rk++) jk[rk - 1] = arguments[rk];
+        console.warn(`[replay] canvas capture: ${kk}`, ...jk)
       }
-      var ZM, jM, KM, zM = class {
+      var nr, Kr, ar, pr = class {
           onFullSnapshot() {
-            var ee;
-            null === (ee = this.resetFrameDedup) || void 0 === ee || ee.call(this)
+            var kk;
+            null === (kk = this.resetFrameDedup) || void 0 === kk || kk.call(this)
           }
           acquire() {
             this.refCount += 1
@@ -3465,66 +3465,66 @@ export const modules = {
           unlock() {
             this.locked = !1
           }
-          constructor(ee) {
-            qP(this, "pendingCanvasMutations", new Map), qP(this, "rafStamps", {
+          constructor(kk) {
+            QR(this, "pendingCanvasMutations", new Map), QR(this, "rafStamps", {
               latestId: 0,
               invokeId: null
-            }), qP(this, "mirror", void 0), qP(this, "mutationCb", void 0), qP(this, "resetObservers", void 0), qP(this, "frozen", !1), qP(this, "locked", !1), qP(this, "rafIdTimestamp", null), qP(this, "rafIdFlush", null), qP(this, "refCount", 0), qP(this, "torndown", !1), qP(this, "resetFrameDedup", null), qP(this, "processMutation", ((ee, Pe) => {
-              (this.rafStamps.invokeId && this.rafStamps.latestId !== this.rafStamps.invokeId || !this.rafStamps.invokeId) && (this.rafStamps.invokeId = this.rafStamps.latestId), this.pendingCanvasMutations.has(ee) || this.pendingCanvasMutations.set(ee, []), this.pendingCanvasMutations.get(ee).push(Pe)
+            }), QR(this, "mirror", void 0), QR(this, "mutationCb", void 0), QR(this, "resetObservers", void 0), QR(this, "frozen", !1), QR(this, "locked", !1), QR(this, "rafIdTimestamp", null), QR(this, "rafIdFlush", null), QR(this, "refCount", 0), QR(this, "torndown", !1), QR(this, "resetFrameDedup", null), QR(this, "processMutation", ((kk, Rk) => {
+              (this.rafStamps.invokeId && this.rafStamps.latestId !== this.rafStamps.invokeId || !this.rafStamps.invokeId) && (this.rafStamps.invokeId = this.rafStamps.latestId), this.pendingCanvasMutations.has(kk) || this.pendingCanvasMutations.set(kk, []), this.pendingCanvasMutations.get(kk).push(Rk)
             }));
             const {
-              sampling: Pe = "all",
-              win: Ne,
-              blockClass: Me,
-              blockSelector: qe,
-              recordCanvas: ye,
-              dataURLOptions: Ye,
-              resolutionScale: te,
-              canvasMasking: le
-            } = ee;
-            this.mutationCb = ee.mutationCb, this.mirror = ee.mirror, ye && "all" === Pe && this.initCanvasMutationObserver(Ne, Me, qe, Ye), ye && "number" == typeof Pe && this.initCanvasFPSObserver(Pe, Ne, Me, qe, {
-              dataURLOptions: Ye,
-              resolutionScale: te,
-              canvasMasking: le
+              sampling: Rk = "all",
+              win: jk,
+              blockClass: rk,
+              blockSelector: Yk,
+              recordCanvas: Qk,
+              dataURLOptions: wk,
+              resolutionScale: Tk,
+              canvasMasking: ck
+            } = kk;
+            this.mutationCb = kk.mutationCb, this.mirror = kk.mirror, Qk && "all" === Rk && this.initCanvasMutationObserver(jk, rk, Yk, wk), Qk && "number" == typeof Rk && this.initCanvasFPSObserver(Rk, jk, rk, Yk, {
+              dataURLOptions: wk,
+              resolutionScale: Tk,
+              canvasMasking: ck
             })
           }
-          initCanvasFPSObserver(ee, Pe, Ne, Me, qe) {
-            var Ye = this;
-            if (!("OffscreenCanvas" in Pe)) return void SM("disabled because this browser does not support OffscreenCanvas");
-            const te = "number" == typeof qe.resolutionScale && Number.isFinite(qe.resolutionScale) ? Math.min(1, Math.max(.1, qe.resolutionScale)) : 1,
-              le = uM(Pe, Ne, Me, !0),
-              se = new Map;
-            let Qe;
+          initCanvasFPSObserver(kk, Rk, jk, rk, Yk) {
+            var wk = this;
+            if (!("OffscreenCanvas" in Rk)) return void qr("disabled because this browser does not support OffscreenCanvas");
+            const Tk = "number" == typeof Yk.resolutionScale && Number.isFinite(Yk.resolutionScale) ? Math.min(1, Math.max(.1, Yk.resolutionScale)) : 1,
+              ck = br(Rk, jk, rk, !0),
+              yk = new Map;
+            let Uk;
             try {
-              Qe = new VM
-            } catch (ee) {
-              return SM(`disabled because the encode worker did not start. ${FM}`, ee), void le()
+              Uk = new lr
+            } catch (kk) {
+              return qr(`disabled because the encode worker did not start. ${Sr}`, kk), void ck()
             }
-            let Re = !1;
-            Qe.onerror = ee => {
-              var Pe;
-              Re = !0, SM(`stopped because the encode worker failed. ${FM}`, ee), cancelAnimationFrame(ue), null === (Pe = Qe.terminate) || void 0 === Pe || Pe.call(Qe), this.resetFrameDedup = null
+            let Ck = !1;
+            Uk.onerror = kk => {
+              var Rk;
+              Ck = !0, qr(`stopped because the encode worker failed. ${Sr}`, kk), cancelAnimationFrame(Dk), null === (Rk = Uk.terminate) || void 0 === Rk || Rk.call(Uk), this.resetFrameDedup = null
             }, this.resetFrameDedup = () => {
-              Qe.postMessage({
+              Uk.postMessage({
                 resetFrameDedup: !0
               })
-            }, Qe.onmessage = ee => {
+            }, Uk.onmessage = kk => {
               const {
-                id: Pe
-              } = ee.data;
-              if (se.set(Pe, !1), !("base64" in ee.data)) return;
+                id: Rk
+              } = kk.data;
+              if (yk.set(Rk, !1), !("base64" in kk.data)) return;
               const {
-                base64: Ne,
-                type: Me,
-                displayWidth: qe,
-                displayHeight: ye
-              } = ee.data;
+                base64: jk,
+                type: rk,
+                displayWidth: Yk,
+                displayHeight: Qk
+              } = kk.data;
               this.mutationCb({
-                id: Pe,
-                type: xe["2D"],
+                id: Rk,
+                type: Ak["2D"],
                 commands: [{
                   property: "clearRect",
-                  args: [0, 0, qe, ye]
+                  args: [0, 0, Yk, Qk]
                 }, {
                   property: "drawImage",
                   args: [{
@@ -3533,481 +3533,481 @@ export const modules = {
                       rr_type: "Blob",
                       data: [{
                         rr_type: "ArrayBuffer",
-                        base64: Ne
+                        base64: jk
                       }],
-                      type: Me
+                      type: rk
                     }]
-                  }, 0, 0, qe, ye]
+                  }, 0, 0, Yk, Qk]
                 }],
-                displayWidth: qe,
-                displayHeight: ye
+                displayWidth: Yk,
+                displayHeight: Qk
               })
             };
-            let Le = !1,
-              me = !1;
-            const he = 1e3 / ee;
-            let ue, He = 0;
-            const Xe = ee => {
-              var le;
-              Re || (He && he > ee - He || (He = ee, (() => {
-                const ee = [],
-                  qe = Pe => {
+            let Ek = !1,
+              Gk = !1;
+            const Lk = 1e3 / kk;
+            let Dk, bk = 0;
+            const Bk = kk => {
+              var ck;
+              Ck || (bk && Lk > kk - bk || (bk = kk, (() => {
+                const kk = [],
+                  Yk = Rk => {
                     try {
-                      Pe.querySelectorAll("canvas").forEach((Pe => {
-                        XN(Pe, Ne, Me, !0) || ee.push(Pe)
-                      })), Pe.querySelectorAll("*").forEach((ee => {
-                        ee.shadowRoot && qe(ee.shadowRoot)
+                      Rk.querySelectorAll("canvas").forEach((Rk => {
+                        Ij(Rk, jk, rk, !0) || kk.push(Rk)
+                      })), Rk.querySelectorAll("*").forEach((kk => {
+                        kk.shadowRoot && Yk(kk.shadowRoot)
                       }))
-                    } catch (ee) {}
+                    } catch (kk) {}
                   };
-                return qe(Pe.document), ee
-              })().forEach((le = ye((function*(ee) {
-                const Pe = Ye.mirror.getId(ee);
-                if (-1 !== Pe && !se.get(Pe) && 0 !== ee.width && 0 !== ee.height) {
-                  se.set(Pe, !0);
+                return Yk(Rk.document), kk
+              })().forEach((ck = Qk((function*(kk) {
+                const Rk = wk.mirror.getId(kk);
+                if (-1 !== Rk && !yk.get(Rk) && 0 !== kk.width && 0 !== kk.height) {
+                  yk.set(Rk, !0);
                   try {
-                    if (["webgl", "webgl2"].includes(ee.__context)) {
-                      var Ne, Me;
-                      const qe = ee.getContext(ee.__context);
-                      if (null == qe || null === (Ne = qe.isContextLost) || void 0 === Ne ? void 0 : Ne.call(qe)) return void se.set(Pe, !1);
-                      !1 === (null == qe || null === (Me = qe.getContextAttributes()) || void 0 === Me ? void 0 : Me.preserveDrawingBuffer) && qe.clear(qe.COLOR_BUFFER_BIT)
+                    if (["webgl", "webgl2"].includes(kk.__context)) {
+                      var jk, rk;
+                      const Yk = kk.getContext(kk.__context);
+                      if (null == Yk || null === (jk = Yk.isContextLost) || void 0 === jk ? void 0 : jk.call(Yk)) return void yk.set(Rk, !1);
+                      !1 === (null == Yk || null === (rk = Yk.getContextAttributes()) || void 0 === rk ? void 0 : rk.preserveDrawingBuffer) && Yk.clear(Yk.COLOR_BUFFER_BIT)
                     }
-                    const ye = ee.clientWidth || ee.width,
-                      Ye = ee.clientHeight || ee.height,
-                      le = Math.max(1, Math.round(ye * te)),
-                      xe = Math.max(1, Math.round(Ye * te)),
-                      Re = function(ee, Pe, Ne, Me, qe, ye) {
-                        if (!ee || "function" != typeof ee.regionsFn) return;
-                        let Ye;
+                    const Qk = kk.clientWidth || kk.width,
+                      wk = kk.clientHeight || kk.height,
+                      ck = Math.max(1, Math.round(Qk * Tk)),
+                      Ak = Math.max(1, Math.round(wk * Tk)),
+                      Ck = function(kk, Rk, jk, rk, Yk, Qk) {
+                        if (!kk || "function" != typeof kk.regionsFn) return;
+                        let wk;
                         try {
-                          Ye = ee.regionsFn(Pe)
-                        } catch (ee) {
-                          return NM
+                          wk = kk.regionsFn(Rk)
+                        } catch (kk) {
+                          return rr
                         }
-                        if (void 0 === Ye) return;
-                        if (!Array.isArray(Ye) || !Ye.every(MM)) return NM;
-                        const te = Ne / qe,
-                          le = Me / ye;
-                        return Ye.filter((ee => ee.width > 0 && ee.height > 0)).map((ee => {
-                          const Pe = Math.floor(ee.x * te),
-                            Ne = Math.floor(ee.y * le);
+                        if (void 0 === wk) return;
+                        if (!Array.isArray(wk) || !wk.every(Yr)) return rr;
+                        const Tk = jk / Yk,
+                          ck = rk / Qk;
+                        return wk.filter((kk => kk.width > 0 && kk.height > 0)).map((kk => {
+                          const Rk = Math.floor(kk.x * Tk),
+                            jk = Math.floor(kk.y * ck);
                           return {
-                            x: Pe,
-                            y: Ne,
-                            width: Math.ceil((ee.x + ee.width) * te) - Pe,
-                            height: Math.ceil((ee.y + ee.height) * le) - Ne
+                            x: Rk,
+                            y: jk,
+                            width: Math.ceil((kk.x + kk.width) * Tk) - Rk,
+                            height: Math.ceil((kk.y + kk.height) * ck) - jk
                           }
                         }))
-                      }(qe.canvasMasking, ee, le, xe, ye, Ye);
-                    if ("skip-frame" === Re) return Le || (Le = !0, SM("dropped a frame because the mask provider did not return valid regions. A provider that always fails records no canvas frames at all")), void se.set(Pe, !1);
-                    const me = yield createImageBitmap(ee, 1 > te ? {
-                      resizeWidth: le,
-                      resizeHeight: xe,
+                      }(Yk.canvasMasking, kk, ck, Ak, Qk, wk);
+                    if ("skip-frame" === Ck) return Ek || (Ek = !0, qr("dropped a frame because the mask provider did not return valid regions. A provider that always fails records no canvas frames at all")), void yk.set(Rk, !1);
+                    const Gk = yield createImageBitmap(kk, 1 > Tk ? {
+                      resizeWidth: ck,
+                      resizeHeight: Ak,
                       resizeQuality: "medium"
                     } : {
-                      resizeWidth: le,
-                      resizeHeight: xe
+                      resizeWidth: ck,
+                      resizeHeight: Ak
                     });
-                    Qe.postMessage({
-                      id: Pe,
-                      bitmap: me,
-                      width: le,
-                      height: xe,
-                      displayWidth: ye,
-                      displayHeight: Ye,
-                      dataURLOptions: qe.dataURLOptions,
-                      maskRegions: Re
-                    }, [me])
-                  } catch (ee) {
-                    me || (me = !0, SM("dropped a frame because the snapshot failed. A canvas that fails every frame records no canvas frames at all", ee)), se.set(Pe, !1)
+                    Uk.postMessage({
+                      id: Rk,
+                      bitmap: Gk,
+                      width: ck,
+                      height: Ak,
+                      displayWidth: Qk,
+                      displayHeight: wk,
+                      dataURLOptions: Yk.dataURLOptions,
+                      maskRegions: Ck
+                    }, [Gk])
+                  } catch (kk) {
+                    Gk || (Gk = !0, qr("dropped a frame because the snapshot failed. A canvas that fails every frame records no canvas frames at all", kk)), yk.set(Rk, !1)
                   }
                 }
-              })), function(ee) {
-                return le.apply(this, arguments)
-              }))), ue = requestAnimationFrame(Xe))
+              })), function(kk) {
+                return ck.apply(this, arguments)
+              }))), Dk = requestAnimationFrame(Bk))
             };
-            ue = requestAnimationFrame(Xe), this.resetObservers = () => {
-              var ee;
-              le(), cancelAnimationFrame(ue), null === (ee = Qe.terminate) || void 0 === ee || ee.call(Qe), this.resetFrameDedup = null
+            Dk = requestAnimationFrame(Bk), this.resetObservers = () => {
+              var kk;
+              ck(), cancelAnimationFrame(Dk), null === (kk = Uk.terminate) || void 0 === kk || kk.call(Uk), this.resetFrameDedup = null
             }
           }
-          initCanvasMutationObserver(ee, Pe, Ne, Me) {
+          initCanvasMutationObserver(kk, Rk, jk, rk) {
             this.startRAFTimestamping(), this.startPendingCanvasMutationFlusher();
-            const qe = uM(ee, Pe, Ne, !1),
-              ye = function(ee, Pe, Ne, Me, qe) {
-                const ye = [],
-                  Ye = Object.getOwnPropertyNames(Pe.CanvasRenderingContext2D.prototype);
-                for (const te of Ye) try {
-                  if ("function" != typeof Pe.CanvasRenderingContext2D.prototype[te]) continue;
-                  const Ye = ze(Pe.CanvasRenderingContext2D.prototype, te, (function(ye) {
+            const Yk = br(kk, Rk, jk, !1),
+              Qk = function(kk, Rk, jk, rk, Yk) {
+                const Qk = [],
+                  wk = Object.getOwnPropertyNames(Rk.CanvasRenderingContext2D.prototype);
+                for (const Tk of wk) try {
+                  if ("function" != typeof Rk.CanvasRenderingContext2D.prototype[Tk]) continue;
+                  const wk = ak(Rk.CanvasRenderingContext2D.prototype, Tk, (function(Qk) {
                     return function() {
-                      for (var Ye = arguments.length, le = new Array(Ye), se = 0; se < Ye; se++) le[se] = arguments[se];
-                      return XN(this.canvas, Ne, Me, !0) || setTimeout((() => {
-                        let Ne;
+                      for (var wk = arguments.length, ck = new Array(wk), yk = 0; yk < wk; yk++) ck[yk] = arguments[yk];
+                      return Ij(this.canvas, jk, rk, !0) || setTimeout((() => {
+                        let jk;
                         try {
-                          Ne = RM(le, Pe, this, qe)
-                        } catch (ee) {
+                          jk = Er(ck, Rk, this, Yk)
+                        } catch (kk) {
                           return
                         }
-                        ee(this.canvas, {
-                          type: xe["2D"],
-                          property: te,
-                          args: Ne
+                        kk(this.canvas, {
+                          type: Ak["2D"],
+                          property: Tk,
+                          args: jk
                         })
-                      }), 0), ye.apply(this, le)
+                      }), 0), Qk.apply(this, ck)
                     }
                   }));
-                  ye.push(Ye)
-                } catch (qe) {
-                  const Ye = RN(Pe.CanvasRenderingContext2D.prototype, te, {
-                    set(Pe) {
-                      XN(this.canvas, Ne, Me, !0) || ee(this.canvas, {
-                        type: xe["2D"],
-                        property: te,
-                        args: [Pe],
+                  Qk.push(wk)
+                } catch (Yk) {
+                  const wk = Ej(Rk.CanvasRenderingContext2D.prototype, Tk, {
+                    set(Rk) {
+                      Ij(this.canvas, jk, rk, !0) || kk(this.canvas, {
+                        type: Ak["2D"],
+                        property: Tk,
+                        args: [Rk],
                         setter: !0
                       })
                     }
                   });
-                  ye.push(Ye)
+                  Qk.push(wk)
                 }
                 return () => {
-                  ye.forEach((ee => ee()))
+                  Qk.forEach((kk => kk()))
                 }
-              }(this.processMutation.bind(this), ee, Pe, Ne, Me),
-              Ye = function(ee, Pe, Ne, Me, qe) {
-                const ye = [];
-                return void 0 !== Pe.WebGLRenderingContext && ye.push(...HM(Pe.WebGLRenderingContext.prototype, xe.WebGL, ee, Ne, Me, Pe, qe)), void 0 !== Pe.WebGL2RenderingContext && ye.push(...HM(Pe.WebGL2RenderingContext.prototype, xe.WebGL2, ee, Ne, Me, Pe, qe)), () => {
-                  ye.forEach((ee => ee()))
+              }(this.processMutation.bind(this), kk, Rk, jk, rk),
+              wk = function(kk, Rk, jk, rk, Yk) {
+                const Qk = [];
+                return void 0 !== Rk.WebGLRenderingContext && Qk.push(...Br(Rk.WebGLRenderingContext.prototype, Ak.WebGL, kk, jk, rk, Rk, Yk)), void 0 !== Rk.WebGL2RenderingContext && Qk.push(...Br(Rk.WebGL2RenderingContext.prototype, Ak.WebGL2, kk, jk, rk, Rk, Yk)), () => {
+                  Qk.forEach((kk => kk()))
                 }
-              }(this.processMutation.bind(this), ee, Pe, Ne, Me);
+              }(this.processMutation.bind(this), kk, Rk, jk, rk);
             this.resetObservers = () => {
-              qe(), ye(), Ye()
+              Yk(), Qk(), wk()
             }
           }
           startPendingCanvasMutationFlusher() {
             this.rafIdFlush = requestAnimationFrame((() => this.flushPendingCanvasMutations()))
           }
           startRAFTimestamping() {
-            const ee = Pe => {
-              this.rafStamps.latestId = Pe, this.rafIdTimestamp = requestAnimationFrame(ee)
+            const kk = Rk => {
+              this.rafStamps.latestId = Rk, this.rafIdTimestamp = requestAnimationFrame(kk)
             };
-            this.rafIdTimestamp = requestAnimationFrame(ee)
+            this.rafIdTimestamp = requestAnimationFrame(kk)
           }
           flushPendingCanvasMutations() {
-            this.pendingCanvasMutations.forEach(((ee, Pe) => {
-              const Ne = this.mirror.getId(Pe);
-              this.flushPendingCanvasMutationFor(Pe, Ne)
+            this.pendingCanvasMutations.forEach(((kk, Rk) => {
+              const jk = this.mirror.getId(Rk);
+              this.flushPendingCanvasMutationFor(Rk, jk)
             })), this.rafIdFlush = requestAnimationFrame((() => this.flushPendingCanvasMutations()))
           }
-          flushPendingCanvasMutationFor(ee, Pe) {
+          flushPendingCanvasMutationFor(kk, Rk) {
             if (this.frozen || this.locked) return;
-            const Ne = this.pendingCanvasMutations.get(ee);
-            if (!Ne || -1 === Pe) return;
-            const Me = Ne.map((ee => function(ee, Pe) {
-                if (null == ee) return {};
-                var Ne, Me, qe = function(ee, Pe) {
-                  if (null == ee) return {};
-                  var Ne = {};
-                  for (var Me in ee)
-                    if ({}.hasOwnProperty.call(ee, Me)) {
-                      if (Pe.includes(Me)) continue;
-                      Ne[Me] = ee[Me]
-                    } return Ne
-                }(ee, Pe);
+            const jk = this.pendingCanvasMutations.get(kk);
+            if (!jk || -1 === Rk) return;
+            const rk = jk.map((kk => function(kk, Rk) {
+                if (null == kk) return {};
+                var jk, rk, Yk = function(kk, Rk) {
+                  if (null == kk) return {};
+                  var jk = {};
+                  for (var rk in kk)
+                    if ({}.hasOwnProperty.call(kk, rk)) {
+                      if (Rk.includes(rk)) continue;
+                      jk[rk] = kk[rk]
+                    } return jk
+                }(kk, Rk);
                 if (Object.getOwnPropertySymbols) {
-                  var ye = Object.getOwnPropertySymbols(ee);
-                  for (Me = 0; ye.length > Me; Me++) Pe.includes(Ne = ye[Me]) || {}.propertyIsEnumerable.call(ee, Ne) && (qe[Ne] = ee[Ne])
+                  var Qk = Object.getOwnPropertySymbols(kk);
+                  for (rk = 0; Qk.length > rk; rk++) Rk.includes(jk = Qk[rk]) || {}.propertyIsEnumerable.call(kk, jk) && (Yk[jk] = kk[jk])
                 }
-                return qe
-              }(ee, Ye))),
+                return Yk
+              }(kk, wk))),
               {
-                type: qe
-              } = Ne[0];
+                type: Yk
+              } = jk[0];
             this.mutationCb({
-              id: Pe,
-              type: qe,
-              commands: Me
-            }), this.pendingCanvasMutations.delete(ee)
+              id: Rk,
+              type: Yk,
+              commands: rk
+            }), this.pendingCanvasMutations.delete(kk)
           }
         },
-        WM = class {
-          constructor(ee) {
-            var Pe;
-            qP(this, "trackedLinkElements", new WeakSet), qP(this, "pendingDeferredSheets", new Set), qP(this, "mutationCb", void 0), qP(this, "adoptedStyleSheetCb", void 0), qP(this, "maskAllElementAttributes", void 0), qP(this, "maskAttributeFn", void 0), qP(this, "styleMirror", new KN), this.mutationCb = ee.mutationCb, this.adoptedStyleSheetCb = ee.adoptedStyleSheetCb, this.maskAllElementAttributes = null !== (Pe = ee.maskAllElementAttributes) && void 0 !== Pe && Pe, this.maskAttributeFn = ee.maskAttributeFn
+        zr = class {
+          constructor(kk) {
+            var Rk;
+            QR(this, "trackedLinkElements", new WeakSet), QR(this, "pendingDeferredSheets", new Set), QR(this, "mutationCb", void 0), QR(this, "adoptedStyleSheetCb", void 0), QR(this, "maskAllElementAttributes", void 0), QR(this, "maskAttributeFn", void 0), QR(this, "styleMirror", new aj), this.mutationCb = kk.mutationCb, this.adoptedStyleSheetCb = kk.adoptedStyleSheetCb, this.maskAllElementAttributes = null !== (Rk = kk.maskAllElementAttributes) && void 0 !== Rk && Rk, this.maskAttributeFn = kk.maskAttributeFn
           }
-          attachLinkElement(ee, Pe) {
-            "_cssText" in Pe.attributes && this.mutationCb({
+          attachLinkElement(kk, Rk) {
+            "_cssText" in Rk.attributes && this.mutationCb({
               adds: [],
               removes: [],
               texts: [],
               attributes: [{
-                id: Pe.id,
-                attributes: Pe.attributes
+                id: Rk.id,
+                attributes: Rk.attributes
               }]
-            }), this.trackLinkElement(ee)
+            }), this.trackLinkElement(kk)
           }
-          beginDeferredLinkInlining(ee, Pe) {
-            if (-1 === Pe || !ee.isConnected) return null;
-            let Ne = null,
-              Me = null;
+          beginDeferredLinkInlining(kk, Rk) {
+            if (-1 === Rk || !kk.isConnected) return null;
+            let jk = null,
+              rk = null;
             try {
-              Me = ee.sheet, Me && (Ne = function(ee) {
-                const Pe = [];
-                let Ne = !1,
-                  Me = null;
-                const qe = new Map;
+              rk = kk.sheet, rk && (jk = function(kk) {
+                const Rk = [];
+                let jk = !1,
+                  rk = null;
+                const Yk = new Map;
 
-                function ye(ee) {
-                  const qe = Pe.pop();
-                  if ("group" === qe.kind) {
-                    if (null === ee) {
-                      for (; Pe.length > 0 && "group" === Pe[Pe.length - 1].kind;) Pe.pop();
-                      return void ye(null)
+                function Qk(kk) {
+                  const Yk = Rk.pop();
+                  if ("group" === Yk.kind) {
+                    if (null === kk) {
+                      for (; Rk.length > 0 && "group" === Rk[Rk.length - 1].kind;) Rk.pop();
+                      return void Qk(null)
                     }
-                    const Ne = Pe[Pe.length - 1];
-                    return Ne.parts.push(ee), void(Ne.index += 1)
+                    const jk = Rk[Rk.length - 1];
+                    return jk.parts.push(kk), void(jk.index += 1)
                   }
-                  if (!qe.importRule) return Ne = !0, void(Me = ee);
-                  Ye(Pe[Pe.length - 1], qe.importRule, ee)
+                  if (!Yk.importRule) return jk = !0, void(rk = kk);
+                  wk(Rk[Rk.length - 1], Yk.importRule, kk)
                 }
 
-                function Ye(ee, Pe, Ne) {
+                function wk(kk, Rk, jk) {
                   try {
-                    let qe;
+                    let Yk;
                     try {
-                      qe = Ne || sP(Pe)
-                    } catch (ee) {
-                      qe = Pe.cssText
+                      Yk = jk || UR(Rk)
+                    } catch (kk) {
+                      Yk = Rk.cssText
                     }
                     try {
-                      var Me;
-                      qe && (null === (Me = Pe.styleSheet) || void 0 === Me ? void 0 : Me.href) && (qe = DP(qe, Pe.styleSheet.href))
-                    } catch (ee) {}
-                    qe && ee.parts.push(qe), ee.index += 1
-                  } catch (ee) {
-                    ye(null)
+                      var rk;
+                      Yk && (null === (rk = Rk.styleSheet) || void 0 === rk ? void 0 : rk.href) && (Yk = HR(Yk, Rk.styleSheet.href))
+                    } catch (kk) {}
+                    Yk && kk.parts.push(Yk), kk.index += 1
+                  } catch (kk) {
+                    Qk(null)
                   }
                 }
 
-                function te(ee) {
-                  const Ne = ee.rules[ee.index];
-                  if ("sheet" === ee.kind && mP(Ne)) {
-                    const Me = qe.get(Ne);
-                    return null === Me ? (ee.parts.push(Ne.cssText), void(ee.index += 1)) : Me ? void Pe.push({
+                function Tk(kk) {
+                  const jk = kk.rules[kk.index];
+                  if ("sheet" === kk.kind && LR(jk)) {
+                    const rk = Yk.get(jk);
+                    return null === rk ? (kk.parts.push(jk.cssText), void(kk.index += 1)) : rk ? void Rk.push({
                       kind: "sheet",
-                      sheet: Me.sheet,
-                      rules: Me.rules,
-                      sheetHref: Me.sheetHref,
+                      sheet: rk.sheet,
+                      rules: rk.rules,
+                      sheetHref: rk.sheetHref,
                       index: 0,
                       parts: [],
-                      importRule: Ne
-                    }) : void Ye(ee, Ne, null)
+                      importRule: jk
+                    }) : void wk(kk, jk, null)
                   }
-                  if (function(ee, Ne) {
+                  if (function(kk, jk) {
                       try {
-                        const Me = function(ee) {
-                          const Pe = ee;
-                          if (!Pe.cssRules || 0 === Pe.cssRules.length) return null;
-                          if (Pe.media && "string" == typeof Pe.media.mediaText) return `@media ${Pe.media.mediaText} {`;
-                          if (hP(ee)) {
-                            if ("number" == typeof Pe.type && 1 !== Pe.type) return null;
-                            const Ne = Pe.style ? Pe.style.cssText : "";
-                            return `${ee.selectorText} {${Ne?" "+Ne:""}`
+                        const rk = function(kk) {
+                          const Rk = kk;
+                          if (!Rk.cssRules || 0 === Rk.cssRules.length) return null;
+                          if (Rk.media && "string" == typeof Rk.media.mediaText) return `@media ${Rk.media.mediaText} {`;
+                          if (DR(kk)) {
+                            if ("number" == typeof Rk.type && 1 !== Rk.type) return null;
+                            const jk = Rk.style ? Rk.style.cssText : "";
+                            return `${kk.selectorText} {${jk?" "+jk:""}`
                           }
-                          if ("containerName" in Pe) return "string" != typeof Pe.containerQuery || Pe.containerName && !uP.test(Pe.containerName) ? null : `@container ${Pe.containerName?`${Pe.containerName} `:""}${Pe.containerQuery} {`;
-                          if ("string" == typeof Pe.conditionText) {
-                            let Me = "";
+                          if ("containerName" in Rk) return "string" != typeof Rk.containerQuery || Rk.containerName && !bR.test(Rk.containerName) ? null : `@container ${Rk.containerName?`${Rk.containerName} `:""}${Rk.containerQuery} {`;
+                          if ("string" == typeof Rk.conditionText) {
+                            let rk = "";
                             try {
-                              var Ne;
-                              Me = (null === (Ne = ee.constructor) || void 0 === Ne ? void 0 : Ne.name) || ""
-                            } catch (ee) {
+                              var jk;
+                              rk = (null === (jk = kk.constructor) || void 0 === jk ? void 0 : jk.name) || ""
+                            } catch (kk) {
                               return null
                             }
-                            return "" === Me || "Object" === Me || "CSSSupportsRule" === Me ? `@supports ${Pe.conditionText} {` : null
+                            return "" === rk || "Object" === rk || "CSSSupportsRule" === rk ? `@supports ${Rk.conditionText} {` : null
                           }
-                          return "string" == typeof Pe.name ? "keyText" in Pe.cssRules[0] ? uP.test(Pe.name) ? `@keyframes ${Pe.name} {` : null : "" === Pe.name ? "@layer {" : HP.test(Pe.name) ? `@layer ${Pe.name} {` : null : null
-                        }(ee);
-                        if (null === Me) return !1;
-                        const qe = Ne.sheetHref;
-                        return Pe.push({
+                          return "string" == typeof Rk.name ? "keyText" in Rk.cssRules[0] ? bR.test(Rk.name) ? `@keyframes ${Rk.name} {` : null : "" === Rk.name ? "@layer {" : BR.test(Rk.name) ? `@layer ${Rk.name} {` : null : null
+                        }(kk);
+                        if (null === rk) return !1;
+                        const Yk = jk.sheetHref;
+                        return Rk.push({
                           kind: "group",
-                          rules: Array.from(ee.cssRules),
-                          sheetHref: qe,
+                          rules: Array.from(kk.cssRules),
+                          sheetHref: Yk,
                           index: 0,
                           parts: [],
-                          prelude: qe ? DP(Me, qe) : Me,
-                          fixColons: "sheet" === Ne.kind && hP(ee) && ee.selectorText.includes(":")
+                          prelude: Yk ? HR(rk, Yk) : rk,
+                          fixColons: "sheet" === jk.kind && DR(kk) && kk.selectorText.includes(":")
                         }), !0
-                      } catch (ee) {
+                      } catch (kk) {
                         return !1
                       }
-                    }(Ne, ee)) return;
-                  let Me = Ne.cssText;
-                  "sheet" === ee.kind && hP(Ne) && Ne.selectorText.includes(":") && (Me = LP(Me)), ee.parts.push(ee.sheetHref ? DP(Me, ee.sheetHref) : Me), ee.index += 1
+                    }(jk, kk)) return;
+                  let rk = jk.cssText;
+                  "sheet" === kk.kind && DR(jk) && jk.selectorText.includes(":") && (rk = GR(rk)), kk.parts.push(kk.sheetHref ? HR(rk, kk.sheetHref) : rk), kk.index += 1
                 }
-                return function(ee) {
+                return function(kk) {
                   try {
-                    const Ne = ee.rules || ee.cssRules;
-                    if (!Ne) return !1;
-                    Oe(Ne);
-                    let Me = ee.href;
-                    !Me && ee.ownerNode && (Me = ee.ownerNode.baseURI);
-                    const ye = Array.from(Ne);
-                    return Pe.push({
+                    const jk = kk.rules || kk.cssRules;
+                    if (!jk) return !1;
+                    Wk(jk);
+                    let rk = kk.href;
+                    !rk && kk.ownerNode && (rk = kk.ownerNode.baseURI);
+                    const Qk = Array.from(jk);
+                    return Rk.push({
                         kind: "sheet",
-                        sheet: ee,
-                        rules: ye,
-                        sheetHref: Me,
+                        sheet: kk,
+                        rules: Qk,
+                        sheetHref: rk,
                         index: 0,
                         parts: [],
                         importRule: null
                       }),
-                      function(ee, Pe) {
-                        const Ne = [{
-                          sheet: Pe,
-                          rules: ee,
+                      function(kk, Rk) {
+                        const jk = [{
+                          sheet: Rk,
+                          rules: kk,
                           index: 0
                         }];
-                        for (; Ne.length > 0;) {
-                          const Pe = Ne[Ne.length - 1];
-                          if (Pe.index >= Pe.rules.length) {
-                            Ne.pop();
+                        for (; jk.length > 0;) {
+                          const Rk = jk[jk.length - 1];
+                          if (Rk.index >= Rk.rules.length) {
+                            jk.pop();
                             continue
                           }
-                          const Me = Pe.rules[Pe.index];
-                          if (Pe.index += 1, !mP(Me) || qe.has(Me)) continue;
-                          let ye = null;
+                          const rk = Rk.rules[Rk.index];
+                          if (Rk.index += 1, !LR(rk) || Yk.has(rk)) continue;
+                          let Qk = null;
                           try {
-                            ye = Me.styleSheet
-                          } catch (ee) {
-                            qe.set(Me, null);
+                            Qk = rk.styleSheet
+                          } catch (kk) {
+                            Yk.set(rk, null);
                             continue
                           }
-                          if (ye && !Ne.some((ee => ee.sheet === ye))) try {
-                            const ee = ye.rules || ye.cssRules;
-                            if (!ee) continue;
-                            Oe(ee);
-                            let Pe = ye.href;
-                            !Pe && ye.ownerNode && (Pe = ye.ownerNode.baseURI);
-                            const Ye = Array.from(ee);
-                            qe.set(Me, {
-                              sheet: ye,
-                              rules: Ye,
-                              sheetHref: Pe
-                            }), Ne.push({
-                              sheet: ye,
-                              rules: Ye,
+                          if (Qk && !jk.some((kk => kk.sheet === Qk))) try {
+                            const kk = Qk.rules || Qk.cssRules;
+                            if (!kk) continue;
+                            Wk(kk);
+                            let Rk = Qk.href;
+                            !Rk && Qk.ownerNode && (Rk = Qk.ownerNode.baseURI);
+                            const wk = Array.from(kk);
+                            Yk.set(rk, {
+                              sheet: Qk,
+                              rules: wk,
+                              sheetHref: Rk
+                            }), jk.push({
+                              sheet: Qk,
+                              rules: wk,
                               index: 0
                             })
-                          } catch (ee) {}
+                          } catch (kk) {}
                         }
-                      }(ye, ee), !0
-                  } catch (ee) {
+                      }(Qk, kk), !0
+                  } catch (kk) {
                     return !1
                   }
-                }(ee) || (Ne = !0), {
-                  advance(ee) {
-                    if (Ne) return !0;
-                    const qe = ke();
-                    let Ye = ee > 0 ? ee : 1;
+                }(kk) || (jk = !0), {
+                  advance(kk) {
+                    if (jk) return !0;
+                    const Yk = zk();
+                    let wk = kk > 0 ? kk : 1;
                     try {
-                      for (; !Ne && Ye > 0;) {
-                        const Ne = Pe[Pe.length - 1];
-                        if (Ne.index >= Ne.rules.length) {
-                          let Pe = null;
+                      for (; !jk && wk > 0;) {
+                        const jk = Rk[Rk.length - 1];
+                        if (jk.index >= jk.rules.length) {
+                          let Rk = null;
                           try {
-                            if ("group" === Ne.kind) {
-                              const ee = Ne.prelude + Ne.parts.join("") + "}";
-                              Pe = Ne.fixColons ? LP(ee) : ee
-                            } else Pe = lP(Ne.parts.join(""))
-                          } catch (ee) {}
-                          ye(Pe)
+                            if ("group" === jk.kind) {
+                              const kk = jk.prelude + jk.parts.join("") + "}";
+                              Rk = jk.fixColons ? GR(kk) : kk
+                            } else Rk = yR(jk.parts.join(""))
+                          } catch (kk) {}
+                          Qk(Rk)
                         } else {
-                          Ye -= 1;
+                          wk -= 1;
                           try {
-                            te(Ne)
-                          } catch (ee) {
-                            ye(null)
+                            Tk(jk)
+                          } catch (kk) {
+                            Qk(null)
                           }
                         }
                       }
-                    } catch (ee) {
-                      Ne = !0, Me = null
+                    } catch (kk) {
+                      jk = !0, rk = null
                     } finally {
-                      ae(ke() - qe)
+                      Mk(zk() - Yk)
                     }
-                    return Ne
+                    return jk
                   },
-                  text: () => Ne ? Me : null,
+                  text: () => jk ? rk : null,
                   remainingRules() {
-                    if (Ne) return 0;
-                    let ee = 0;
-                    for (const Ne of Pe) ee += Ne.rules.length - Ne.index;
-                    return ee
+                    if (jk) return 0;
+                    let kk = 0;
+                    for (const jk of Rk) kk += jk.rules.length - jk.index;
+                    return kk
                   }
                 }
-              }(Me))
-            } catch (ee) {}
-            if (!Ne || !Me) return PP(), null;
-            const qe = Ne;
-            let ye = !1;
-            const Ye = {
-              sheet: Me,
+              }(rk))
+            } catch (kk) {}
+            if (!jk || !rk) return jR(), null;
+            const Yk = jk;
+            let Qk = !1;
+            const wk = {
+              sheet: rk,
               invalidate() {
-                ye = !0
+                Qk = !0
               }
             };
-            this.pendingDeferredSheets.add(Ye);
-            let te = !1;
+            this.pendingDeferredSheets.add(wk);
+            let Tk = !1;
             return {
-              advance: Ne => {
-                if (te) return !0;
-                const le = ke(),
-                  se = pe();
-                let Qe = !0;
+              advance: jk => {
+                if (Tk) return !0;
+                const ck = zk(),
+                  yk = tk();
+                let Uk = !0;
                 try {
-                  if (ye) return te = !0, PP(), !0;
-                  if (!qe.advance(Ne)) return Qe = !1, !1;
-                  te = !0;
-                  const Ye = qe.text();
-                  if (!ee.isConnected) return !0;
-                  let le = null;
+                  if (Qk) return Tk = !0, jR(), !0;
+                  if (!Yk.advance(jk)) return Uk = !1, !1;
+                  Tk = !0;
+                  const wk = Yk.text();
+                  if (!kk.isConnected) return !0;
+                  let ck = null;
                   try {
-                    le = ee.sheet
-                  } catch (ee) {}
-                  return le !== Me ? (PP(), !0) : Ye ? (this.emitCssTextMutation(ee, Pe, Ye), !0) : (PP(), !0)
+                    ck = kk.sheet
+                  } catch (kk) {}
+                  return ck !== rk ? (jR(), !0) : wk ? (this.emitCssTextMutation(kk, Rk, wk), !0) : (jR(), !0)
                 } finally {
-                  Qe && this.pendingDeferredSheets.delete(Ye), Ae(xe = ke() - le, null != (Re = se) ? Re : De) || (Ce.totalMs += xe, xe > Ce.slowestSliceMs && (Ce.slowestSliceMs = xe))
+                  Uk && this.pendingDeferredSheets.delete(wk), Xk(Ak = zk() - ck, null != (Ck = yk) ? Ck : Fk) || (mk.totalMs += Ak, Ak > mk.slowestSliceMs && (mk.slowestSliceMs = Ak))
                 }
-                var xe, Re
+                var Ak, Ck
               },
-              remainingRules: () => qe.remainingRules(),
+              remainingRules: () => Yk.remainingRules(),
               discard: () => {
-                this.pendingDeferredSheets.delete(Ye)
+                this.pendingDeferredSheets.delete(wk)
               }
             }
           }
-          onCssomSheetMutation(ee) {
-            if (ee && 0 !== this.pendingDeferredSheets.size)
-              for (const Pe of this.pendingDeferredSheets) Pe.sheet === ee && (this.pendingDeferredSheets.delete(Pe), Pe.invalidate())
+          onCssomSheetMutation(kk) {
+            if (kk && 0 !== this.pendingDeferredSheets.size)
+              for (const Rk of this.pendingDeferredSheets) Rk.sheet === kk && (this.pendingDeferredSheets.delete(Rk), Rk.invalidate())
           }
-          inlineDeferredLinkElement(ee, Pe) {
-            var Ne;
-            null === (Ne = this.beginDeferredLinkInlining(ee, Pe)) || void 0 === Ne || Ne.advance(1 / 0)
+          inlineDeferredLinkElement(kk, Rk) {
+            var jk;
+            null === (jk = this.beginDeferredLinkInlining(kk, Rk)) || void 0 === jk || jk.advance(1 / 0)
           }
-          emitCssTextMutation(ee, Pe, Ne) {
+          emitCssTextMutation(kk, Rk, jk) {
             this.mutationCb({
               adds: [],
               removes: [],
               texts: [],
               attributes: [{
-                id: Pe,
+                id: Rk,
                 attributes: {
-                  _cssText: SP({
-                    element: ee,
+                  _cssText: qR({
+                    element: kk,
                     name: "_cssText",
-                    value: Ne,
+                    value: jk,
                     maskAllElementAttributes: this.maskAllElementAttributes,
                     maskAttributeFn: this.maskAttributeFn
                   })
@@ -4015,159 +4015,159 @@ export const modules = {
               }]
             })
           }
-          trackLinkElement(ee) {
-            this.trackedLinkElements.has(ee) || (this.trackedLinkElements.add(ee), this.trackStylesheetInLinkElement(ee))
+          trackLinkElement(kk) {
+            this.trackedLinkElements.has(kk) || (this.trackedLinkElements.add(kk), this.trackStylesheetInLinkElement(kk))
           }
-          adoptStyleSheets(ee, Pe) {
-            if (0 === ee.length) return;
-            const Ne = {
-                id: Pe,
+          adoptStyleSheets(kk, Rk) {
+            if (0 === kk.length) return;
+            const jk = {
+                id: Rk,
                 styleIds: []
               },
-              Me = [];
-            for (const qe of ee) {
-              let ee;
-              if (this.styleMirror.has(qe)) ee = this.styleMirror.getId(qe);
+              rk = [];
+            for (const Yk of kk) {
+              let kk;
+              if (this.styleMirror.has(Yk)) kk = this.styleMirror.getId(Yk);
               else {
-                const Pe = this.styleMirror.add(qe);
-                ee = Pe;
-                const Ne = ke();
+                const Rk = this.styleMirror.add(Yk);
+                kk = Rk;
+                const jk = zk();
                 try {
-                  ce((() => {
+                  Ok((() => {
                     try {
-                      const ee = qe.rules || qe.cssRules;
-                      ee && Oe(ee)
-                    } catch (ee) {}
-                    Me.push({
-                      styleId: Pe,
-                      rules: Array.from(qe.rules || CSSRule, ((ee, Pe) => ({
-                        rule: RP(ee, qe.href),
-                        index: Pe
+                      const kk = Yk.rules || Yk.cssRules;
+                      kk && Wk(kk)
+                    } catch (kk) {}
+                    rk.push({
+                      styleId: Rk,
+                      rules: Array.from(Yk.rules || CSSRule, ((kk, Rk) => ({
+                        rule: ER(kk, Yk.href),
+                        index: Rk
                       })))
                     })
                   }))
                 } finally {
-                  ae(ke() - Ne)
+                  Mk(zk() - jk)
                 }
               }
-              Ne.styleIds.push(ee)
+              jk.styleIds.push(kk)
             }
-            Me.length > 0 && (Ne.styles = Me), this.adoptedStyleSheetCb(Ne)
+            rk.length > 0 && (jk.styles = rk), this.adoptedStyleSheetCb(jk)
           }
           reset() {
-            this.styleMirror.reset(), this.trackedLinkElements = new WeakSet, this.pendingDeferredSheets.clear(), cP.forEach((ee => ee.abort())), cP.clear()
+            this.styleMirror.reset(), this.trackedLinkElements = new WeakSet, this.pendingDeferredSheets.clear(), OR.forEach((kk => kk.abort())), OR.clear()
           }
-          trackStylesheetInLinkElement(ee) {}
+          trackStylesheetInLinkElement(kk) {}
         },
-        kM = class {
+        Fr = class {
           constructor() {
-            qP(this, "nodeMap", new WeakMap), qP(this, "active", !1)
+            QR(this, "nodeMap", new WeakMap), QR(this, "active", !1)
           }
-          inOtherBuffer(ee, Pe) {
-            const Ne = this.nodeMap.get(ee);
-            return Ne && Array.from(Ne).some((ee => ee !== Pe))
+          inOtherBuffer(kk, Rk) {
+            const jk = this.nodeMap.get(kk);
+            return jk && Array.from(jk).some((kk => kk !== Rk))
           }
-          add(ee, Pe) {
+          add(kk, Rk) {
             this.active || (this.active = !0, requestAnimationFrame((() => {
               this.nodeMap = new WeakMap, this.active = !1
-            }))), this.nodeMap.set(ee, (this.nodeMap.get(ee) || new Set).add(Pe))
+            }))), this.nodeMap.set(kk, (this.nodeMap.get(kk) || new Set).add(Rk))
           }
           destroy() {}
         },
-        DM = !1;
+        Hr = !1;
       try {
-        if (2 !== Array.from([1], (ee => 2 * ee))[0]) {
-          var JM;
-          const ee = document.createElement("iframe");
-          document.body.appendChild(ee), Array.from = (null === (JM = ee.contentWindow) || void 0 === JM ? void 0 : JM.Array.from) || Array.from, document.body.removeChild(ee)
+        if (2 !== Array.from([1], (kk => 2 * kk))[0]) {
+          var Zr;
+          const kk = document.createElement("iframe");
+          document.body.appendChild(kk), Array.from = (null === (Zr = kk.contentWindow) || void 0 === Zr ? void 0 : Zr.Array.from) || Array.from, document.body.removeChild(kk)
         }
-      } catch (ee) {
-        console.debug("Unable to override Array.from", ee)
+      } catch (kk) {
+        console.debug("Unable to override Array.from", kk)
       }
-      var vM = new XP,
-        pM = new Set([le.Mutation, le.MediaInteraction, le.StyleSheetRule, le.CanvasMutation, le.Font, le.Log, le.StyleDeclaration, le.AdoptedStyleSheet]);
+      var or = new IR,
+        tr = new Set([ck.Mutation, ck.MediaInteraction, ck.StyleSheetRule, ck.CanvasMutation, ck.Font, ck.Log, ck.StyleDeclaration, ck.AdoptedStyleSheet]);
 
-      function AM(ee) {
-        const Pe = window;
-        if ("function" == typeof Pe.requestIdleCallback) {
-          const Ne = Pe.requestIdleCallback(ee, {
+      function Xr(kk) {
+        const Rk = window;
+        if ("function" == typeof Rk.requestIdleCallback) {
+          const jk = Rk.requestIdleCallback(kk, {
             timeout: 2e3
           });
           return {
             cancel() {
-              var ee;
-              return null === (ee = Pe.cancelIdleCallback) || void 0 === ee ? void 0 : ee.call(Pe, Ne)
+              var kk;
+              return null === (kk = Rk.cancelIdleCallback) || void 0 === kk ? void 0 : kk.call(Rk, jk)
             }
           }
         }
-        const Ne = setTimeout(ee, 250);
+        const jk = setTimeout(kk, 250);
         return {
-          cancel: () => clearTimeout(Ne)
+          cancel: () => clearTimeout(jk)
         }
       }
 
-      function nM() {
-        let ee, Pe = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-          Ne = !1,
-          qe = !1;
+      function xr() {
+        let kk, Rk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+          jk = !1,
+          Yk = !1;
         const {
-          emit: ye,
-          checkoutEveryNms: Ye,
-          checkoutEveryNth: se,
-          blockClass: Qe = "rr-block",
-          blockSelector: xe = null,
-          ignoreClass: Re = "rr-ignore",
-          ignoreSelector: Le = null,
-          maskTextClass: me = "rr-mask",
-          maskTextSelector: he = null,
-          inlineStylesheet: ue = !0,
-          inlineStylesheetBudgetRules: He,
-          maskAllInputs: Xe,
-          maskInputOptions: de,
-          slimDOMOptions: Ve,
-          maskInputFn: Fe,
-          maskTextFn: Se,
-          maskAllElementAttributes: Ze = !1,
-          maskAttributeFn: je,
-          hooks: Ke,
-          packFn: ze,
-          sampling: ke = {},
-          dataURLOptions: De = {},
-          canvasResolutionScale: Je,
-          canvasMasking: pe,
-          mousemoveWait: Ae,
-          recordDOM: ne = !0,
-          recordCanvas: Ue = !1,
-          recordCrossOriginIframes: we = !1,
-          recordAfter: Ee = ("DOMContentLoaded" === Pe.recordAfter ? Pe.recordAfter : "load"),
-          userTriggeredOnInput: Te = !1,
-          collectFonts: oe = !1,
-          inlineImages: ge = !1,
-          plugins: Ge,
-          keepIframeSrcFn: re = () => !1,
-          ignoreCSSAttributes: Be = new Set([]),
-          attributeFilter: Ce,
-          errorHandler: ie
-        } = Pe;
-        ! function(ee) {
-          DN = ee
-        }(ie);
-        const Oe = Me({
+          emit: Qk,
+          checkoutEveryNms: wk,
+          checkoutEveryNth: yk,
+          blockClass: Uk = "rr-block",
+          blockSelector: Ak = null,
+          ignoreClass: Ck = "rr-ignore",
+          ignoreSelector: Ek = null,
+          maskTextClass: Gk = "rr-mask",
+          maskTextSelector: Lk = null,
+          inlineStylesheet: Dk = !0,
+          inlineStylesheetBudgetRules: bk,
+          maskAllInputs: Bk,
+          maskInputOptions: Ik,
+          slimDOMOptions: dk,
+          maskInputFn: lk,
+          maskTextFn: Sk,
+          maskAllElementAttributes: qk = !1,
+          maskAttributeFn: nk,
+          hooks: Kk,
+          packFn: ak,
+          sampling: zk = {},
+          dataURLOptions: Fk = {},
+          canvasResolutionScale: Hk,
+          canvasMasking: tk,
+          mousemoveWait: Xk,
+          recordDOM: xk = !0,
+          recordCanvas: Jk = !1,
+          recordCrossOriginIframes: Nk = !1,
+          recordAfter: vk = ("DOMContentLoaded" === Rk.recordAfter ? Rk.recordAfter : "load"),
+          userTriggeredOnInput: fk = !1,
+          collectFonts: ik = !1,
+          inlineImages: Vk = !1,
+          plugins: sk,
+          keepIframeSrcFn: uk = () => !1,
+          ignoreCSSAttributes: Pk = new Set([]),
+          attributeFilter: mk,
+          errorHandler: ek
+        } = Rk;
+        ! function(kk) {
+          Hj = kk
+        }(ek);
+        const Wk = rk({
             type: "image/webp",
             quality: .4,
             maxBase64ImageLength: 1048576
-          }, De),
-          ce = !we || window.parent === window;
-        let ae = !1;
-        if (!ce) try {
-          window.parent.document && (ae = !1)
-        } catch (Pe) {
-          ae = !0
+          }, Fk),
+          Ok = !Nk || window.parent === window;
+        let Mk = !1;
+        if (!Ok) try {
+          window.parent.document && (Mk = !1)
+        } catch (Rk) {
+          Mk = !0
         }
-        if (ce && !ye) throw new Error("emit function is required");
-        if (!ce && !ae) return () => {};
-        void 0 !== Ae && void 0 === ke.mousemove && (ke.mousemove = Ae), vM.reset();
-        const be = !0 === Xe ? {
+        if (Ok && !Qk) throw new Error("emit function is required");
+        if (!Ok && !Mk) return () => {};
+        void 0 !== Xk && void 0 === zk.mousemove && (zk.mousemove = Xk), or.reset();
+        const kR = !0 === Bk ? {
             color: !0,
             date: !0,
             "datetime-local": !0,
@@ -4184,190 +4184,190 @@ export const modules = {
             textarea: !0,
             select: !0,
             password: !0
-          } : void 0 !== de ? de : {
+          } : void 0 !== Ik ? Ik : {
             password: !0
           },
-          PP = MN(void 0 !== Ve && Ve);
-        let MP;
+          jR = Yj(void 0 !== dk && dk);
+        let YR;
         ! function() {
-          let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
-          "NodeList" in ee && !ee.NodeList.prototype.forEach && (ee.NodeList.prototype.forEach = [].forEach), "DOMTokenList" in ee && !ee.DOMTokenList.prototype.forEach && (ee.DOMTokenList.prototype.forEach = [].forEach)
+          let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
+          "NodeList" in kk && !kk.NodeList.prototype.forEach && (kk.NodeList.prototype.forEach = [].forEach), "DOMTokenList" in kk && !kk.DOMTokenList.prototype.forEach && (kk.DOMTokenList.prototype.forEach = [].forEach)
         }();
-        let qP = 0;
-        const yP = new Map;
-        let YP, tP;
-        const lP = ee => {
-          for (const Pe of Ge || []) Pe.eventProcessor && (ee = Pe.eventProcessor(ee));
-          return ze && !ae && (ee = ze(ee)), ee
+        let QR = 0;
+        const wR = new Map;
+        let TR, cR;
+        const yR = kk => {
+          for (const Rk of sk || []) Rk.eventProcessor && (kk = Rk.eventProcessor(kk));
+          return ak && !Mk && (kk = ak(kk)), kk
         };
-        ZM = (ee, Pe) => {
-          var Ne;
-          const Me = ee;
-          if (Me.timestamp = LN(), !(null === (Ne = EN[0]) || void 0 === Ne ? void 0 : Ne.isFrozen()) || Me.type === te.FullSnapshot || Me.type === te.IncrementalSnapshot && pM.has(Me.data.source) || EN.forEach((ee => ee.unfreeze())), ce) null == ye || ye(lP(Me), Pe);
-          else if (ae) {
-            const ee = {
+        nr = (kk, Rk) => {
+          var jk;
+          const rk = kk;
+          if (rk.timestamp = Gj(), !(null === (jk = vj[0]) || void 0 === jk ? void 0 : jk.isFrozen()) || rk.type === Tk.FullSnapshot || rk.type === Tk.IncrementalSnapshot && tr.has(rk.data.source) || vj.forEach((kk => kk.unfreeze())), Ok) null == Qk || Qk(yR(rk), Rk);
+          else if (Mk) {
+            const kk = {
               type: "rrweb",
-              event: lP(Me),
+              event: yR(rk),
               origin: window.location.origin,
-              isCheckout: Pe
+              isCheckout: Rk
             };
-            window.parent.postMessage(ee, "*")
+            window.parent.postMessage(kk, "*")
           }
-          if (Me.type === te.FullSnapshot) MP = Me, qP = 0;
-          else if (Me.type === te.IncrementalSnapshot) {
-            if (Me.data.source === le.Mutation && Me.data.isAttachIframe) return;
-            qP++, (se && qP >= se || Ye && Me.timestamp - MP.timestamp > Ye) && jM(!0)
+          if (rk.type === Tk.FullSnapshot) YR = rk, QR = 0;
+          else if (rk.type === Tk.IncrementalSnapshot) {
+            if (rk.data.source === ck.Mutation && rk.data.isAttachIframe) return;
+            QR++, (yk && QR >= yk || wk && rk.timestamp - YR.timestamp > wk) && Kr(!0)
           }
         };
-        const sP = ee => {
-            if (ee.removes && ee.removes.length > 0) {
-              const Pe = ee.adds.length > 0 ? new Set(ee.adds.map((ee => ee.node.id))) : null,
-                Ne = new Set;
-              if (ee.adds.length > 0)
-                for (const Me of ee.adds) {
-                  const ee = vM.WU(Me.node.id);
-                  ee && "IFRAME" === ee.nodeName && Ne.add(ee)
+        const UR = kk => {
+            if (kk.removes && kk.removes.length > 0) {
+              const Rk = kk.adds.length > 0 ? new Set(kk.adds.map((kk => kk.node.id))) : null,
+                jk = new Set;
+              if (kk.adds.length > 0)
+                for (const rk of kk.adds) {
+                  const kk = or.JN(rk.node.id);
+                  kk && "IFRAME" === kk.nodeName && jk.add(kk)
                 }
-              ee.removes.forEach((ee => {
+              kk.removes.forEach((kk => {
                 let {
-                  id: Me
-                } = ee;
-                if (Pe && Pe.has(Me)) return;
-                const qe = LP.getIframeElementById(Me);
-                qe && Ne.has(qe) ? LP.forgetIframeId(Me) : (null == YP || YP(Me), LP.removeIframeById(Me))
-              })), null == tP || tP(), LP.cleanupDetachedIframes()
+                  id: rk
+                } = kk;
+                if (Rk && Rk.has(rk)) return;
+                const Yk = GR.getIframeElementById(rk);
+                Yk && jk.has(Yk) ? GR.forgetIframeId(rk) : (null == TR || TR(rk), GR.removeIframeById(rk))
+              })), null == cR || cR(), GR.cleanupDetachedIframes()
             }
-            ZM({
-              type: te.IncrementalSnapshot,
-              data: Me({
-                source: le.Mutation
-              }, ee)
+            nr({
+              type: Tk.IncrementalSnapshot,
+              data: rk({
+                source: ck.Mutation
+              }, kk)
             })
           },
-          QP = ee => ZM({
-            type: te.IncrementalSnapshot,
-            data: Me({
-              source: le.Scroll
-            }, ee)
+          AR = kk => nr({
+            type: Tk.IncrementalSnapshot,
+            data: rk({
+              source: ck.Scroll
+            }, kk)
           }),
-          xP = ee => ZM({
-            type: te.IncrementalSnapshot,
-            data: Me({
-              source: le.CanvasMutation
-            }, ee)
+          CR = kk => nr({
+            type: Tk.IncrementalSnapshot,
+            data: rk({
+              source: ck.CanvasMutation
+            }, kk)
           }),
-          RP = new WM({
-            mutationCb: sP,
-            adoptedStyleSheetCb: ee => ZM({
-              type: te.IncrementalSnapshot,
-              data: Me({
-                source: le.AdoptedStyleSheet
-              }, ee)
+          ER = new zr({
+            mutationCb: UR,
+            adoptedStyleSheetCb: kk => nr({
+              type: Tk.IncrementalSnapshot,
+              data: rk({
+                source: ck.AdoptedStyleSheet
+              }, kk)
             }),
-            maskAllElementAttributes: Ze,
-            maskAttributeFn: je
+            maskAllElementAttributes: qk,
+            maskAttributeFn: nk
           }),
-          LP = new eM({
-            mirror: vM,
-            mutationCb: sP,
-            stylesheetManager: RP,
-            recordCrossOriginIframes: we,
-            wrappedEmit: ZM
+          GR = new Rr({
+            mirror: or,
+            mutationCb: UR,
+            stylesheetManager: ER,
+            recordCrossOriginIframes: Nk,
+            wrappedEmit: nr
           });
-        for (const Me of Ge || []) Me.getMirror && Me.getMirror({
-          nodeMirror: vM,
-          crossOriginIframeMirror: LP.crossOriginIframeMirror,
-          crossOriginIframeStyleMirror: LP.crossOriginIframeStyleMirror
+        for (const rk of sk || []) rk.getMirror && rk.getMirror({
+          nodeMirror: or,
+          crossOriginIframeMirror: GR.crossOriginIframeMirror,
+          crossOriginIframeStyleMirror: GR.crossOriginIframeStyleMirror
         });
-        const mP = new kM,
-          hP = null == pe ? void 0 : pe.configured;
-        KM = new zM({
-          recordCanvas: Ue,
-          mutationCb: xP,
+        const LR = new Fr,
+          DR = null == tk ? void 0 : tk.configured;
+        ar = new pr({
+          recordCanvas: Jk,
+          mutationCb: CR,
           win: window,
-          blockClass: Qe,
-          blockSelector: xe,
-          mirror: vM,
-          sampling: ke.canvas,
-          dataURLOptions: Oe,
-          resolutionScale: Je,
-          canvasMasking: pe
+          blockClass: Uk,
+          blockSelector: Ak,
+          mirror: or,
+          sampling: zk.canvas,
+          dataURLOptions: Wk,
+          resolutionScale: Hk,
+          canvasMasking: tk
         });
-        const uP = new PM({
-          mutationCb: sP,
-          scrollCb: QP,
+        const bR = new jr({
+          mutationCb: UR,
+          scrollCb: AR,
           bypassOptions: {
-            blockClass: Qe,
-            blockSelector: xe,
-            maskTextClass: me,
-            maskTextSelector: he,
-            inlineStylesheet: ue,
-            maskInputOptions: be,
-            dataURLOptions: Oe,
-            maskTextFn: Se,
-            maskInputFn: Fe,
-            maskAllElementAttributes: Ze,
-            maskAttributeFn: je,
-            recordCanvas: Ue,
-            canvasMaskingConfigured: hP,
-            inlineImages: ge,
-            sampling: ke,
-            slimDOMOptions: PP,
-            iframeManager: LP,
-            stylesheetManager: RP,
-            canvasManager: KM,
-            keepIframeSrcFn: re,
-            processedNodeManager: mP,
-            attributeFilter: Ce
+            blockClass: Uk,
+            blockSelector: Ak,
+            maskTextClass: Gk,
+            maskTextSelector: Lk,
+            inlineStylesheet: Dk,
+            maskInputOptions: kR,
+            dataURLOptions: Wk,
+            maskTextFn: Sk,
+            maskInputFn: lk,
+            maskAllElementAttributes: qk,
+            maskAttributeFn: nk,
+            recordCanvas: Jk,
+            canvasMaskingConfigured: DR,
+            inlineImages: Vk,
+            sampling: zk,
+            slimDOMOptions: jR,
+            iframeManager: GR,
+            stylesheetManager: ER,
+            canvasManager: ar,
+            keepIframeSrcFn: uk,
+            processedNodeManager: LR,
+            attributeFilter: mk
           },
-          mirror: vM
+          mirror: or
         });
-        jM = function() {
-          let Pe = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          if (ne) {
-            fe(He);
+        Kr = function() {
+          let Rk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          if (xk) {
+            hk(bk);
             try {
-              if (ZM({
-                  type: te.Meta,
+              if (nr({
+                  type: Tk.Meta,
                   data: {
                     href: window.location.href,
-                    width: uN(),
-                    height: hN()
+                    width: bj(),
+                    height: Dj()
                   }
-                }, Pe), Ne) return;
-              null == ee || ee.cancel(), ee = void 0, RP.reset(), uP.init(), EN.forEach((ee => ee.lock()));
-              let Me = null,
-                qe = [];
+                }, Rk), jk) return;
+              null == kk || kk.cancel(), kk = void 0, ER.reset(), bR.init(), vj.forEach((kk => kk.lock()));
+              let rk = null,
+                Yk = [];
               try {
-                Me = function(ee, Pe) {
+                rk = function(kk, Rk) {
                   const {
-                    mirror: Ne = new XP,
-                    blockClass: Me = "rr-block",
-                    blockSelector: qe = null,
-                    maskTextClass: ye = "rr-mask",
-                    maskTextSelector: Ye = null,
-                    inlineStylesheet: te = !0,
-                    inlineImages: le = !1,
-                    recordCanvas: se = !1,
-                    canvasMaskingConfigured: Qe,
-                    maskAllInputs: xe = !1,
-                    maskTextFn: Re,
-                    maskInputFn: Le,
-                    maskAllElementAttributes: me = !1,
-                    maskAttributeFn: he,
-                    slimDOM: ue = !1,
-                    dataURLOptions: He,
-                    preserveWhiteSpace: Xe,
-                    onSerialize: de,
-                    onIframeLoad: Ve,
-                    iframeLoadTimeout: Fe,
-                    onIframeListenerRegistered: Se,
-                    onStylesheetLoad: Ze,
-                    stylesheetLoadTimeout: je,
-                    keepIframeSrcFn: Ke = () => !1,
-                    maxDepth: ze,
-                    inlineStylesheetBudgetRules: We
-                  } = Pe || {}, ke = !0 === xe ? {
+                    mirror: jk = new IR,
+                    blockClass: rk = "rr-block",
+                    blockSelector: Yk = null,
+                    maskTextClass: Qk = "rr-mask",
+                    maskTextSelector: wk = null,
+                    inlineStylesheet: Tk = !0,
+                    inlineImages: ck = !1,
+                    recordCanvas: yk = !1,
+                    canvasMaskingConfigured: Uk,
+                    maskAllInputs: Ak = !1,
+                    maskTextFn: Ck,
+                    maskInputFn: Ek,
+                    maskAllElementAttributes: Gk = !1,
+                    maskAttributeFn: Lk,
+                    slimDOM: Dk = !1,
+                    dataURLOptions: bk,
+                    preserveWhiteSpace: Bk,
+                    onSerialize: Ik,
+                    onIframeLoad: dk,
+                    iframeLoadTimeout: lk,
+                    onIframeListenerRegistered: Sk,
+                    onStylesheetLoad: qk,
+                    stylesheetLoadTimeout: nk,
+                    keepIframeSrcFn: Kk = () => !1,
+                    maxDepth: ak,
+                    inlineStylesheetBudgetRules: pk
+                  } = Rk || {}, zk = !0 === Ak ? {
                     color: !0,
                     date: !0,
                     "datetime-local": !0,
@@ -4384,1403 +4384,1403 @@ export const modules = {
                     textarea: !0,
                     select: !0,
                     password: !0
-                  } : !1 === xe ? {
+                  } : !1 === Ak ? {
                     password: !0
-                  } : xe, De = MN(ue);
-                  fe(We);
+                  } : Ak, Fk = Yj(Dk);
+                  hk(pk);
                   try {
-                    return NN(ee, {
-                      doc: ee,
-                      mirror: Ne,
-                      blockClass: Me,
-                      blockSelector: qe,
-                      maskTextClass: ye,
-                      maskTextSelector: Ye,
+                    return rj(kk, {
+                      doc: kk,
+                      mirror: jk,
+                      blockClass: rk,
+                      blockSelector: Yk,
+                      maskTextClass: Qk,
+                      maskTextSelector: wk,
                       skipChild: !1,
-                      inlineStylesheet: te,
-                      maskInputOptions: ke,
-                      maskTextFn: Re,
-                      maskInputFn: Le,
-                      maskAllElementAttributes: me,
-                      maskAttributeFn: he,
-                      slimDOMOptions: De,
-                      dataURLOptions: He,
-                      inlineImages: le,
-                      recordCanvas: se,
-                      canvasMaskingConfigured: Qe,
-                      preserveWhiteSpace: Xe,
-                      onSerialize: de,
-                      onIframeLoad: Ve,
-                      iframeLoadTimeout: Fe,
-                      onIframeListenerRegistered: Se,
-                      onStylesheetLoad: Ze,
-                      stylesheetLoadTimeout: je,
-                      keepIframeSrcFn: Ke,
+                      inlineStylesheet: Tk,
+                      maskInputOptions: zk,
+                      maskTextFn: Ck,
+                      maskInputFn: Ek,
+                      maskAllElementAttributes: Gk,
+                      maskAttributeFn: Lk,
+                      slimDOMOptions: Fk,
+                      dataURLOptions: bk,
+                      inlineImages: ck,
+                      recordCanvas: yk,
+                      canvasMaskingConfigured: Uk,
+                      preserveWhiteSpace: Bk,
+                      onSerialize: Ik,
+                      onIframeLoad: dk,
+                      iframeLoadTimeout: lk,
+                      onIframeListenerRegistered: Sk,
+                      onStylesheetLoad: qk,
+                      stylesheetLoadTimeout: nk,
+                      keepIframeSrcFn: Kk,
                       newlyAddedElement: !1,
-                      maxDepth: ze
+                      maxDepth: ak
                     })
                   } finally {
-                    Ie()
+                    gk()
                   }
                 }(document, {
-                  mirror: vM,
-                  blockClass: Qe,
-                  blockSelector: xe,
-                  maskTextClass: me,
-                  maskTextSelector: he,
-                  inlineStylesheet: ue,
-                  maskAllInputs: be,
-                  inlineStylesheetBudgetRules: He,
-                  maskTextFn: Se,
-                  maskInputFn: Fe,
-                  maskAllElementAttributes: Ze,
-                  maskAttributeFn: je,
-                  slimDOM: PP,
-                  dataURLOptions: Oe,
-                  recordCanvas: Ue,
-                  canvasMaskingConfigured: hP,
-                  inlineImages: ge,
-                  onSerialize(ee) {
-                    SN(ee, vM) && LP.addIframe(ee), ZN(ee, vM) && RP.trackLinkElement(ee), jN(ee) && uP.addShadowRoot(We.shadowRoot(ee), document)
+                  mirror: or,
+                  blockClass: Uk,
+                  blockSelector: Ak,
+                  maskTextClass: Gk,
+                  maskTextSelector: Lk,
+                  inlineStylesheet: Dk,
+                  maskAllInputs: kR,
+                  inlineStylesheetBudgetRules: bk,
+                  maskTextFn: Sk,
+                  maskInputFn: lk,
+                  maskAllElementAttributes: qk,
+                  maskAttributeFn: nk,
+                  slimDOM: jR,
+                  dataURLOptions: Wk,
+                  recordCanvas: Jk,
+                  canvasMaskingConfigured: DR,
+                  inlineImages: Vk,
+                  onSerialize(kk) {
+                    qj(kk, or) && GR.addIframe(kk), nj(kk, or) && ER.trackLinkElement(kk), Kj(kk) && bR.addShadowRoot(pk.shadowRoot(kk), document)
                   },
-                  onIframeLoad(ee, Pe) {
-                    LP.attachIframe(ee, Pe), uP.observeAttachShadow(ee)
+                  onIframeLoad(kk, Rk) {
+                    GR.attachIframe(kk, Rk), bR.observeAttachShadow(kk)
                   },
-                  onIframeListenerRegistered(ee, Pe) {
-                    LP.registerLoadListenerDisposer(ee, Pe)
+                  onIframeListenerRegistered(kk, Rk) {
+                    GR.registerLoadListenerDisposer(kk, Rk)
                   },
-                  onStylesheetLoad(ee, Pe) {
-                    RP.attachLinkElement(ee, Pe)
+                  onStylesheetLoad(kk, Rk) {
+                    ER.attachLinkElement(kk, Rk)
                   },
-                  keepIframeSrcFn: re
+                  keepIframeSrcFn: uk
                 })
               } finally {
-                qe = eP()
+                Yk = RR()
               }
-              if (Ne) return;
-              if (!Me) return console.warn("Failed to snapshot the document");
-              if (ZM({
-                  type: te.FullSnapshot,
+              if (jk) return;
+              if (!rk) return console.warn("Failed to snapshot the document");
+              if (nr({
+                  type: Tk.FullSnapshot,
                   data: {
-                    node: Me,
-                    initialOffset: mN(window)
+                    node: rk,
+                    initialOffset: Lj(window)
                   }
-                }, Pe), Ne) return;
-              if (EN.forEach((ee => ee.unlock())), KM.onFullSnapshot(), qe.length) {
-                const Pe = function(ee, Pe, Ne) {
-                  let Me = !1,
-                    qe = null,
-                    ye = 0,
-                    Ye = null;
-                  const te = () => null !== Ye || ee.length > ye,
-                    le = () => {
-                      const Ne = ee[ye];
-                      ee[ye] = null, ye += 1, Ne && tN((() => {
-                        Ye = Pe.beginDeferredLinkInlining(Ne, vM.getId(Ne))
+                }, Rk), jk) return;
+              if (vj.forEach((kk => kk.unlock())), ar.onFullSnapshot(), Yk.length) {
+                const Rk = function(kk, Rk, jk) {
+                  let rk = !1,
+                    Yk = null,
+                    Qk = 0,
+                    wk = null;
+                  const Tk = () => null !== wk || kk.length > Qk,
+                    ck = () => {
+                      const jk = kk[Qk];
+                      kk[Qk] = null, Qk += 1, jk && cj((() => {
+                        wk = Rk.beginDeferredLinkInlining(jk, or.getId(jk))
                       }))
                     },
-                    se = () => {
-                      if (!Ye) return;
-                      const ee = Ye;
-                      let Pe = !0;
-                      tN((() => {
-                        Pe = ee.advance(200)
-                      })), Pe && (Ye = null)
+                    yk = () => {
+                      if (!wk) return;
+                      const kk = wk;
+                      let Rk = !0;
+                      cj((() => {
+                        Rk = kk.advance(200)
+                      })), Rk && (wk = null)
                     },
-                    Qe = ee => {
-                      if (qe = null, Me) return;
-                      let Pe = 0;
+                    Uk = kk => {
+                      if (Yk = null, rk) return;
+                      let Rk = 0;
                       do {
                         try {
-                          Ye || le(), se()
-                        } catch (ee) {
-                          null == Ye || Ye.discard(), Ye = null, NP(1)
+                          wk || ck(), yk()
+                        } catch (kk) {
+                          null == wk || wk.discard(), wk = null, rR(1)
                         }
-                        Pe += 1
-                      } while (!Me && te() && (ee ? !ee.didTimeout && ee.timeRemaining() > 5 : 10 > Pe));
-                      Me || (te() ? qe = AM(Qe) : Ne())
+                        Rk += 1
+                      } while (!rk && Tk() && (kk ? !kk.didTimeout && kk.timeRemaining() > 5 : 10 > Rk));
+                      rk || (Tk() ? Yk = Xr(Uk) : jk())
                     };
-                  return qe = AM(Qe), {
+                  return Yk = Xr(Uk), {
                     cancel() {
-                      Me = !0, null == Ye || Ye.discard(), Ye = null, null == qe || qe.cancel(), qe = null
+                      rk = !0, null == wk || wk.discard(), wk = null, null == Yk || Yk.cancel(), Yk = null
                     },
                     flush() {
-                      if (Me) return;
-                      Me = !0, null == qe || qe.cancel(), qe = null;
-                      let Pe = 0,
-                        Qe = 0;
-                      for (; te() && 50 > Pe;) {
-                        Ye || le();
-                        const Ne = Ye;
-                        if (Ne)
-                          if (Math.floor(Ne.remainingRules() / 200) + 1 > 50 - Pe) Ne.discard(), Ye = null, Qe += 1;
+                      if (rk) return;
+                      rk = !0, null == Yk || Yk.cancel(), Yk = null;
+                      let Rk = 0,
+                        Uk = 0;
+                      for (; Tk() && 50 > Rk;) {
+                        wk || ck();
+                        const jk = wk;
+                        if (jk)
+                          if (Math.floor(jk.remainingRules() / 200) + 1 > 50 - Rk) jk.discard(), wk = null, Uk += 1;
                           else {
                             try {
-                              se()
-                            } catch (ee) {
-                              null == Ye || Ye.discard(), Ye = null, Qe += 1
+                              yk()
+                            } catch (kk) {
+                              null == wk || wk.discard(), wk = null, Uk += 1
                             }
-                            Pe += 1
+                            Rk += 1
                           }
                       }
-                      if (te() || Qe > 0) {
-                        let Pe = Qe + (null !== Ye ? 1 : 0);
-                        for (let Ne = ye; ee.length > Ne; Ne++) null !== ee[Ne] && (Pe += 1);
-                        NP(Pe), null == Ye || Ye.discard(), Ye = null
+                      if (Tk() || Uk > 0) {
+                        let Rk = Uk + (null !== wk ? 1 : 0);
+                        for (let jk = Qk; kk.length > jk; jk++) null !== kk[jk] && (Rk += 1);
+                        rR(Rk), null == wk || wk.discard(), wk = null
                       }
-                      Ne()
+                      jk()
                     }
                   }
-                }(qe, RP, (() => {
-                  ee === Pe && (ee = void 0)
+                }(Yk, ER, (() => {
+                  kk === Rk && (kk = void 0)
                 }));
-                ee = Pe
+                kk = Rk
               }
-              we && LP.reattachIframes(), document.adoptedStyleSheets && document.adoptedStyleSheets.length > 0 && RP.adoptStyleSheets(document.adoptedStyleSheets, vM.getId(document))
+              Nk && GR.reattachIframes(), document.adoptedStyleSheets && document.adoptedStyleSheets.length > 0 && ER.adoptStyleSheets(document.adoptedStyleSheets, or.getId(document))
             } finally {
-              Ie()
+              gk()
             }
           }
         };
         try {
-          const Pe = [];
-          Pe.push(yN("pagehide", (() => {
+          const Rk = [];
+          Rk.push(wj("pagehide", (() => {
             try {
-              null == ee || ee.flush()
-            } catch (Pe) {}
-            ee = void 0
+              null == kk || kk.flush()
+            } catch (Rk) {}
+            kk = void 0
           }), window));
-          for (const ee of ["visibilitychange", "freeze", "resume"]) Pe.push(yN(ee, ve, document));
-          YP = ee => {
-            const Ne = yP.get(ee);
-            Ne && (Ne.forEach((ee => {
-              tN(ee);
-              const Ne = Pe.indexOf(ee); - 1 !== Ne && Pe.splice(Ne, 1)
-            })), yP.delete(ee))
-          }, tP = () => {
-            for (const [Pe] of yP) {
-              const Ne = vM.WU(Pe);
-              if (Ne) try {
-                Ne.contentDocument && Ne.contentDocument.defaultView || null == YP || YP(Pe)
-              } catch (ee) {
-                null == YP || YP(Pe)
-              } else null == YP || YP(Pe)
+          for (const kk of ["visibilitychange", "freeze", "resume"]) Rk.push(wj(kk, Zk, document));
+          TR = kk => {
+            const jk = wR.get(kk);
+            jk && (jk.forEach((kk => {
+              cj(kk);
+              const jk = Rk.indexOf(kk); - 1 !== jk && Rk.splice(jk, 1)
+            })), wR.delete(kk))
+          }, cR = () => {
+            for (const [Rk] of wR) {
+              const jk = or.JN(Rk);
+              if (jk) try {
+                jk.contentDocument && jk.contentDocument.defaultView || null == TR || TR(Rk)
+              } catch (kk) {
+                null == TR || TR(Rk)
+              } else null == TR || TR(Rk)
             }
           };
-          const ye = ee => {
-            var Pe;
-            return wN(ON)({
-              mutationCb: sP,
-              mousemoveCb: (ee, Pe) => ZM({
-                type: te.IncrementalSnapshot,
+          const Qk = kk => {
+            var Rk;
+            return Nj(Wj)({
+              mutationCb: UR,
+              mousemoveCb: (kk, Rk) => nr({
+                type: Tk.IncrementalSnapshot,
                 data: {
-                  source: Pe,
-                  positions: ee
+                  source: Rk,
+                  positions: kk
                 }
               }),
-              mouseInteractionCb: ee => ZM({
-                type: te.IncrementalSnapshot,
-                data: Me({
-                  source: le.MouseInteraction
-                }, ee)
+              mouseInteractionCb: kk => nr({
+                type: Tk.IncrementalSnapshot,
+                data: rk({
+                  source: ck.MouseInteraction
+                }, kk)
               }),
-              scrollCb: QP,
-              viewportResizeCb: ee => ZM({
-                type: te.IncrementalSnapshot,
-                data: Me({
-                  source: le.ViewportResize
-                }, ee)
+              scrollCb: AR,
+              viewportResizeCb: kk => nr({
+                type: Tk.IncrementalSnapshot,
+                data: rk({
+                  source: ck.ViewportResize
+                }, kk)
               }),
-              inputCb: ee => ZM({
-                type: te.IncrementalSnapshot,
-                data: Me({
-                  source: le.Input
-                }, ee)
+              inputCb: kk => nr({
+                type: Tk.IncrementalSnapshot,
+                data: rk({
+                  source: ck.Input
+                }, kk)
               }),
-              mediaInteractionCb: ee => ZM({
-                type: te.IncrementalSnapshot,
-                data: Me({
-                  source: le.MediaInteraction
-                }, ee)
+              mediaInteractionCb: kk => nr({
+                type: Tk.IncrementalSnapshot,
+                data: rk({
+                  source: ck.MediaInteraction
+                }, kk)
               }),
-              styleSheetRuleCb: ee => ZM({
-                type: te.IncrementalSnapshot,
-                data: Me({
-                  source: le.StyleSheetRule
-                }, ee)
+              styleSheetRuleCb: kk => nr({
+                type: Tk.IncrementalSnapshot,
+                data: rk({
+                  source: ck.StyleSheetRule
+                }, kk)
               }),
-              styleDeclarationCb: ee => ZM({
-                type: te.IncrementalSnapshot,
-                data: Me({
-                  source: le.StyleDeclaration
-                }, ee)
+              styleDeclarationCb: kk => nr({
+                type: Tk.IncrementalSnapshot,
+                data: rk({
+                  source: ck.StyleDeclaration
+                }, kk)
               }),
-              canvasMutationCb: xP,
-              fontCb: ee => ZM({
-                type: te.IncrementalSnapshot,
-                data: Me({
-                  source: le.Font
-                }, ee)
+              canvasMutationCb: CR,
+              fontCb: kk => nr({
+                type: Tk.IncrementalSnapshot,
+                data: rk({
+                  source: ck.Font
+                }, kk)
               }),
-              selectionCb(ee) {
-                ZM({
-                  type: te.IncrementalSnapshot,
-                  data: Me({
-                    source: le.Selection
-                  }, ee)
+              selectionCb(kk) {
+                nr({
+                  type: Tk.IncrementalSnapshot,
+                  data: rk({
+                    source: ck.Selection
+                  }, kk)
                 })
               },
-              customElementCb(ee) {
-                ZM({
-                  type: te.IncrementalSnapshot,
-                  data: Me({
-                    source: le.CustomElement
-                  }, ee)
+              customElementCb(kk) {
+                nr({
+                  type: Tk.IncrementalSnapshot,
+                  data: rk({
+                    source: ck.CustomElement
+                  }, kk)
                 })
               },
-              blockClass: Qe,
-              ignoreClass: Re,
-              ignoreSelector: Le,
-              maskTextClass: me,
-              maskTextSelector: he,
-              maskInputOptions: be,
-              inlineStylesheet: ue,
-              sampling: ke,
-              recordDOM: ne,
-              recordCanvas: Ue,
-              canvasMaskingConfigured: hP,
-              inlineImages: ge,
-              userTriggeredOnInput: Te,
-              collectFonts: oe,
-              doc: ee,
-              maskInputFn: Fe,
-              maskTextFn: Se,
-              maskAllElementAttributes: Ze,
-              maskAttributeFn: je,
-              keepIframeSrcFn: re,
-              blockSelector: xe,
-              slimDOMOptions: PP,
-              dataURLOptions: Oe,
-              mirror: vM,
-              iframeManager: LP,
-              stylesheetManager: RP,
-              shadowDomManager: uP,
-              processedNodeManager: mP,
-              canvasManager: KM,
-              ignoreCSSAttributes: Be,
-              attributeFilter: Ce,
-              plugins: (null == Ge || null === (Pe = Ge.filter((ee => ee.observer))) || void 0 === Pe ? void 0 : Pe.map((ee => ({
-                name: ee.name,
-                observer: ee.observer,
-                options: ee.options,
-                callback: Pe => ZM({
-                  type: te.Plugin,
+              blockClass: Uk,
+              ignoreClass: Ck,
+              ignoreSelector: Ek,
+              maskTextClass: Gk,
+              maskTextSelector: Lk,
+              maskInputOptions: kR,
+              inlineStylesheet: Dk,
+              sampling: zk,
+              recordDOM: xk,
+              recordCanvas: Jk,
+              canvasMaskingConfigured: DR,
+              inlineImages: Vk,
+              userTriggeredOnInput: fk,
+              collectFonts: ik,
+              doc: kk,
+              maskInputFn: lk,
+              maskTextFn: Sk,
+              maskAllElementAttributes: qk,
+              maskAttributeFn: nk,
+              keepIframeSrcFn: uk,
+              blockSelector: Ak,
+              slimDOMOptions: jR,
+              dataURLOptions: Wk,
+              mirror: or,
+              iframeManager: GR,
+              stylesheetManager: ER,
+              shadowDomManager: bR,
+              processedNodeManager: LR,
+              canvasManager: ar,
+              ignoreCSSAttributes: Pk,
+              attributeFilter: mk,
+              plugins: (null == sk || null === (Rk = sk.filter((kk => kk.observer))) || void 0 === Rk ? void 0 : Rk.map((kk => ({
+                name: kk.name,
+                observer: kk.observer,
+                options: kk.options,
+                callback: Rk => nr({
+                  type: Tk.Plugin,
                   data: {
-                    plugin: ee.name,
-                    payload: Pe
+                    plugin: kk.name,
+                    payload: Rk
                   }
                 })
               })))) || []
-            }, Ke)
+            }, Kk)
           };
-          LP.addLoadListener((ee => {
+          GR.addLoadListener((kk => {
             try {
-              const Ne = vM.getId(ee),
-                Me = ye(ee.contentDocument);
-              if ("function" == typeof Me && (Pe.push(Me), -1 !== Ne)) {
-                let ee = yP.get(Ne);
-                ee || (ee = new Set, yP.set(Ne, ee)), ee.add(Me)
+              const jk = or.getId(kk),
+                rk = Qk(kk.contentDocument);
+              if ("function" == typeof rk && (Rk.push(rk), -1 !== jk)) {
+                let kk = wR.get(jk);
+                kk || (kk = new Set, wR.set(jk, kk)), kk.add(rk)
               }
-            } catch (Pe) {
-              console.warn(Pe)
+            } catch (Rk) {
+              console.warn(Rk)
             }
-          })), LP.addPageHideListener((ee => {
-            const Pe = vM.getId(ee);
-            null == YP || YP(Pe), GN(ee)
+          })), GR.addPageHideListener((kk => {
+            const Rk = or.getId(kk);
+            null == TR || TR(Rk), sj(kk)
           }));
-          let Ye = -1;
-          const se = ee => ZM({
-              type: te.Custom,
+          let wk = -1;
+          const yk = kk => nr({
+              type: Tk.Custom,
               data: {
                 tag: "rrweb/fullscreen",
-                payload: ee
+                payload: kk
               }
             }),
-            He = () => {
-              var ee, Pe, Ne, Me;
-              const qe = document,
-                ye = null !== (ee = null !== (Pe = null !== (Ne = null !== (Me = qe.fullscreenElement) && void 0 !== Me ? Me : qe.webkitFullscreenElement) && void 0 !== Ne ? Ne : qe.mozFullScreenElement) && void 0 !== Pe ? Pe : qe.msFullscreenElement) && void 0 !== ee ? ee : null,
-                te = ye ? vM.getId(ye) : -1;
-              te !== Ye && (-1 !== Ye && se({
-                id: Ye,
+            bk = () => {
+              var kk, Rk, jk, rk;
+              const Yk = document,
+                Qk = null !== (kk = null !== (Rk = null !== (jk = null !== (rk = Yk.fullscreenElement) && void 0 !== rk ? rk : Yk.webkitFullscreenElement) && void 0 !== jk ? jk : Yk.mozFullScreenElement) && void 0 !== Rk ? Rk : Yk.msFullscreenElement) && void 0 !== kk ? kk : null,
+                Tk = Qk ? or.getId(Qk) : -1;
+              Tk !== wk && (-1 !== wk && yk({
+                id: wk,
                 enter: !1
-              }), Ye = te, -1 !== te && se({
-                id: te,
+              }), wk = Tk, -1 !== Tk && yk({
+                id: Tk,
                 enter: !0
               }))
             },
-            Xe = () => {
-              if (Ne || qe) return;
-              if (qe = !0, jM(), Ne) return;
-              const ee = ye(document);
-              Ne ? "function" == typeof ee && lN([ee]) : ("function" == typeof ee && Pe.push(ee), Pe.push(yN("fullscreenchange", He)), Pe.push(yN("webkitfullscreenchange", He)), Pe.push(yN("mozfullscreenchange", He)), Pe.push(yN("MSFullscreenChange", He)), DM = !0)
+            Bk = () => {
+              if (jk || Yk) return;
+              if (Yk = !0, Kr(), jk) return;
+              const kk = Qk(document);
+              jk ? "function" == typeof kk && yj([kk]) : ("function" == typeof kk && Rk.push(kk), Rk.push(wj("fullscreenchange", bk)), Rk.push(wj("webkitfullscreenchange", bk)), Rk.push(wj("mozfullscreenchange", bk)), Rk.push(wj("MSFullscreenChange", bk)), Hr = !0)
             };
-          return ["interactive", "complete"].includes(document.readyState) ? Xe() : (Pe.push(yN("DOMContentLoaded", (() => {
-            ZM({
-              type: te.DomContentLoaded,
+          return ["interactive", "complete"].includes(document.readyState) ? Bk() : (Rk.push(wj("DOMContentLoaded", (() => {
+            nr({
+              type: Tk.DomContentLoaded,
               data: {}
-            }), "DOMContentLoaded" === Ee && setTimeout(Xe, 0)
-          }))), Pe.push(yN("load", (() => {
-            ZM({
-              type: te.Load,
+            }), "DOMContentLoaded" === vk && setTimeout(Bk, 0)
+          }))), Rk.push(wj("load", (() => {
+            nr({
+              type: Tk.Load,
               data: {}
-            }), "load" === Ee && Xe()
+            }), "load" === vk && Bk()
           }), window))), () => {
-            Ne = !0;
+            jk = !0;
             try {
-              null == ee || ee.flush()
-            } catch (Pe) {}
-            ee = void 0, lN(Pe), mP.destroy(), LP.removeLoadListener(), LP.destroy(), yP.clear(), uP.reset(), vM.reset(), DM = !1, DN = void 0
+              null == kk || kk.flush()
+            } catch (Rk) {}
+            kk = void 0, yj(Rk), LR.destroy(), GR.removeLoadListener(), GR.destroy(), wR.clear(), bR.reset(), or.reset(), Hr = !1, Hj = void 0
           }
-        } catch (Pe) {
-          console.warn(Pe)
+        } catch (Rk) {
+          console.warn(Rk)
         }
       }
-      nM.addCustomEvent = (ee, Pe) => {
-        if (!DM) throw new Error("please add custom event after start recording");
-        ZM({
-          type: te.Custom,
+      xr.addCustomEvent = (kk, Rk) => {
+        if (!Hr) throw new Error("please add custom event after start recording");
+        nr({
+          type: Tk.Custom,
           data: {
-            tag: ee,
-            payload: Pe
+            tag: kk,
+            payload: Rk
           }
         })
-      }, nM.freezePage = () => {
-        EN.forEach((ee => ee.freeze()))
-      }, nM.takeFullSnapshot = ee => {
-        if (!DM) throw new Error("please take full snapshot after start recording");
-        jM(ee)
-      }, nM.isRecording = () => DM, nM.mirror = vM, "Mobile".toLowerCase(), "Tablet".toLowerCase(), new RegExp("Xbox", "i"), new RegExp("Nintendo", "i"), new RegExp("PlayStation", "i"), new RegExp("Windows", "i"), Date, Date, new RegExp(/[a-z][a-z0-9+.-]{0,63}:[^\s<>"]+/gi.source, "i");
-      var UM = /[a-z][a-z0-9+.-]{0,63}:\/\//i;
-      new RegExp(`^${UM.source}`, "i"), new RegExp(UM.source, "gi"), "0".repeat(32), "0".repeat(16);
-      var wM = Object.create(null);
+      }, xr.freezePage = () => {
+        vj.forEach((kk => kk.freeze()))
+      }, xr.takeFullSnapshot = kk => {
+        if (!Hr) throw new Error("please take full snapshot after start recording");
+        Kr(kk)
+      }, xr.isRecording = () => Hr, xr.mirror = or, "Mobile".toLowerCase(), "Tablet".toLowerCase(), new RegExp("Xbox", "i"), new RegExp("Nintendo", "i"), new RegExp("PlayStation", "i"), new RegExp("Windows", "i"), Date, Date, new RegExp(/[a-z][a-z0-9+.-]{0,63}:[^\s<>"]+/gi.source, "i");
+      var Jr = /[a-z][a-z0-9+.-]{0,63}:\/\//i;
+      new RegExp(`^${Jr.source}`, "i"), new RegExp(Jr.source, "gi"), "0".repeat(32), "0".repeat(16);
+      var Nr = Object.create(null);
 
-      function EM(ee) {
-        return EM = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(ee) {
-          return typeof ee
-        } : function(ee) {
-          return ee && "function" == typeof Symbol && ee.constructor === Symbol && ee !== Symbol.prototype ? "symbol" : typeof ee
-        }, EM(ee)
+      function vr(kk) {
+        return vr = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(kk) {
+          return typeof kk
+        } : function(kk) {
+          return kk && "function" == typeof Symbol && kk.constructor === Symbol && kk !== Symbol.prototype ? "symbol" : typeof kk
+        }, vr(kk)
       }
 
-      function TM(ee, Pe, Ne) {
-        return (Pe = function(ee) {
-          var Pe = function(ee) {
-            if ("object" != EM(ee) || !ee) return ee;
-            var Pe = ee[Symbol.toPrimitive];
-            if (void 0 !== Pe) {
-              var Ne = Pe.call(ee, "string");
-              if ("object" != EM(Ne)) return Ne;
+      function fr(kk, Rk, jk) {
+        return (Rk = function(kk) {
+          var Rk = function(kk) {
+            if ("object" != vr(kk) || !kk) return kk;
+            var Rk = kk[Symbol.toPrimitive];
+            if (void 0 !== Rk) {
+              var jk = Rk.call(kk, "string");
+              if ("object" != vr(jk)) return jk;
               throw new TypeError("@@toPrimitive must return a primitive value.")
             }
-            return String(ee)
-          }(ee);
-          return "symbol" == EM(Pe) ? Pe : Pe + ""
-        }(Pe)) in ee ? Object.defineProperty(ee, Pe, {
-          value: Ne,
+            return String(kk)
+          }(kk);
+          return "symbol" == vr(Rk) ? Rk : Rk + ""
+        }(Rk)) in kk ? Object.defineProperty(kk, Rk, {
+          value: jk,
           enumerable: !0,
           configurable: !0,
           writable: !0
-        }) : ee[Pe] = Ne, ee
+        }) : kk[Rk] = jk, kk
       }
-      wM.Node = Object.create(null), wM.ShadowRoot = Object.create(null), wM.MutationObserver = Object.create(null), wM.Element = Object.create(null);
-      var oM = class {
-          constructor(ee) {
-            TM(this, "fileName", void 0), TM(this, "functionName", void 0), TM(this, "lineNumber", void 0), TM(this, "columnNumber", void 0), this.fileName = ee.fileName || "", this.functionName = ee.functionName || "", this.lineNumber = ee.lineNumber, this.columnNumber = ee.columnNumber
+      Nr.Node = Object.create(null), Nr.ShadowRoot = Object.create(null), Nr.MutationObserver = Object.create(null), Nr.Element = Object.create(null);
+      var ir = class {
+          constructor(kk) {
+            fr(this, "fileName", void 0), fr(this, "functionName", void 0), fr(this, "lineNumber", void 0), fr(this, "columnNumber", void 0), this.fileName = kk.fileName || "", this.functionName = kk.functionName || "", this.lineNumber = kk.lineNumber, this.columnNumber = kk.columnNumber
           }
           toString() {
-            const ee = this.lineNumber || "",
-              Pe = this.columnNumber || "";
-            return this.functionName ? `${this.functionName} (${this.fileName}:${ee}:${Pe})` : `${this.fileName}:${ee}:${Pe}`
+            const kk = this.lineNumber || "",
+              Rk = this.columnNumber || "";
+            return this.functionName ? `${this.functionName} (${this.fileName}:${kk}:${Rk})` : `${this.fileName}:${kk}:${Rk}`
           }
         },
-        gM = /(^|@)\S+:\d+/,
-        GM = /^\s*at .*(\S+:\d+|\(native\))/m,
-        rM = /^(eval@)?(\[native code])?$/,
-        BM = {
-          parse(ee) {
-            return ee ? void 0 !== ee.stacktrace || void 0 !== ee["opera#sourceloc"] ? this.parseOpera(ee) : ee.stack && ee.stack.match(GM) ? this.parseV8OrIE(ee) : ee.stack ? this.parseFFOrSafari(ee) : [] : []
+        Vr = /(^|@)\S+:\d+/,
+        sr = /^\s*at .*(\S+:\d+|\(native\))/m,
+        ur = /^(eval@)?(\[native code])?$/,
+        Pr = {
+          parse(kk) {
+            return kk ? void 0 !== kk.stacktrace || void 0 !== kk["opera#sourceloc"] ? this.parseOpera(kk) : kk.stack && kk.stack.match(sr) ? this.parseV8OrIE(kk) : kk.stack ? this.parseFFOrSafari(kk) : [] : []
           },
-          extractLocation(ee) {
-            if (-1 === ee.indexOf(":")) return [ee];
-            const Pe = /(.+?)(?::(\d+))?(?::(\d+))?$/.exec(ee.replace(/[()]/g, ""));
-            if (!Pe) throw new Error(`Cannot parse given url: ${ee}`);
-            return [Pe[1], Pe[2] || void 0, Pe[3] || void 0]
+          extractLocation(kk) {
+            if (-1 === kk.indexOf(":")) return [kk];
+            const Rk = /(.+?)(?::(\d+))?(?::(\d+))?$/.exec(kk.replace(/[()]/g, ""));
+            if (!Rk) throw new Error(`Cannot parse given url: ${kk}`);
+            return [Rk[1], Rk[2] || void 0, Rk[3] || void 0]
           },
-          parseV8OrIE(ee) {
-            return ee.stack.split("\n").filter((function(ee) {
-              return !!ee.match(GM)
-            }), this).map((function(ee) {
-              ee.indexOf("(eval ") > -1 && (ee = ee.replace(/eval code/g, "eval").replace(/(\(eval at [^()]*)|(\),.*$)/g, ""));
-              let Pe = ee.replace(/^\s+/, "").replace(/\(eval code/g, "(");
-              const Ne = Pe.match(/ (\((.+):(\d+):(\d+)\)$)/);
-              Pe = Ne ? Pe.replace(Ne[0], "") : Pe;
-              const Me = Pe.split(/\s+/).slice(1),
-                qe = this.extractLocation(Ne ? Ne[1] : Me.pop());
-              return new oM({
-                functionName: Me.join(" ") || void 0,
-                fileName: ["eval", "<anonymous>"].indexOf(qe[0]) > -1 ? void 0 : qe[0],
-                lineNumber: qe[1],
-                columnNumber: qe[2]
+          parseV8OrIE(kk) {
+            return kk.stack.split("\n").filter((function(kk) {
+              return !!kk.match(sr)
+            }), this).map((function(kk) {
+              kk.indexOf("(eval ") > -1 && (kk = kk.replace(/eval code/g, "eval").replace(/(\(eval at [^()]*)|(\),.*$)/g, ""));
+              let Rk = kk.replace(/^\s+/, "").replace(/\(eval code/g, "(");
+              const jk = Rk.match(/ (\((.+):(\d+):(\d+)\)$)/);
+              Rk = jk ? Rk.replace(jk[0], "") : Rk;
+              const rk = Rk.split(/\s+/).slice(1),
+                Yk = this.extractLocation(jk ? jk[1] : rk.pop());
+              return new ir({
+                functionName: rk.join(" ") || void 0,
+                fileName: ["eval", "<anonymous>"].indexOf(Yk[0]) > -1 ? void 0 : Yk[0],
+                lineNumber: Yk[1],
+                columnNumber: Yk[2]
               })
             }), this)
           },
-          parseFFOrSafari(ee) {
-            return ee.stack.split("\n").filter((function(ee) {
-              return !ee.match(rM)
-            }), this).map((function(ee) {
-              if (ee.indexOf(" > eval") > -1 && (ee = ee.replace(/ line (\d+)(?: > eval line \d+)* > eval:\d+:\d+/g, ":$1")), -1 === ee.indexOf("@") && -1 === ee.indexOf(":")) return new oM({
-                functionName: ee
+          parseFFOrSafari(kk) {
+            return kk.stack.split("\n").filter((function(kk) {
+              return !kk.match(ur)
+            }), this).map((function(kk) {
+              if (kk.indexOf(" > eval") > -1 && (kk = kk.replace(/ line (\d+)(?: > eval line \d+)* > eval:\d+:\d+/g, ":$1")), -1 === kk.indexOf("@") && -1 === kk.indexOf(":")) return new ir({
+                functionName: kk
               });
               {
-                const Pe = /((.*".+"[^@]*)?[^@]*)(?:@)/,
-                  Ne = ee.match(Pe),
-                  Me = Ne && Ne[1] ? Ne[1] : void 0,
-                  qe = this.extractLocation(ee.replace(Pe, ""));
-                return new oM({
-                  functionName: Me,
-                  fileName: qe[0],
-                  lineNumber: qe[1],
-                  columnNumber: qe[2]
+                const Rk = /((.*".+"[^@]*)?[^@]*)(?:@)/,
+                  jk = kk.match(Rk),
+                  rk = jk && jk[1] ? jk[1] : void 0,
+                  Yk = this.extractLocation(kk.replace(Rk, ""));
+                return new ir({
+                  functionName: rk,
+                  fileName: Yk[0],
+                  lineNumber: Yk[1],
+                  columnNumber: Yk[2]
                 })
               }
             }), this)
           },
-          parseOpera(ee) {
-            return !ee.stacktrace || ee.message.indexOf("\n") > -1 && ee.message.split("\n").length > ee.stacktrace.split("\n").length ? this.parseOpera9(ee) : ee.stack ? this.parseOpera11(ee) : this.parseOpera10(ee)
+          parseOpera(kk) {
+            return !kk.stacktrace || kk.message.indexOf("\n") > -1 && kk.message.split("\n").length > kk.stacktrace.split("\n").length ? this.parseOpera9(kk) : kk.stack ? this.parseOpera11(kk) : this.parseOpera10(kk)
           },
-          parseOpera9(ee) {
-            const Pe = /Line (\d+).*script (?:in )?(\S+)/i,
-              Ne = ee.message.split("\n"),
-              Me = [];
-            for (let qe = 2, ye = Ne.length; ye > qe; qe += 2) {
-              const ee = Pe.exec(Ne[qe]);
-              ee && Me.push(new oM({
-                fileName: ee[2],
-                lineNumber: parseFloat(ee[1])
+          parseOpera9(kk) {
+            const Rk = /Line (\d+).*script (?:in )?(\S+)/i,
+              jk = kk.message.split("\n"),
+              rk = [];
+            for (let Yk = 2, Qk = jk.length; Qk > Yk; Yk += 2) {
+              const kk = Rk.exec(jk[Yk]);
+              kk && rk.push(new ir({
+                fileName: kk[2],
+                lineNumber: parseFloat(kk[1])
               }))
             }
-            return Me
+            return rk
           },
-          parseOpera10(ee) {
-            const Pe = /Line (\d+).*script (?:in )?(\S+)(?:: In function (\S+))?$/i,
-              Ne = ee.stacktrace.split("\n"),
-              Me = [];
-            for (let qe = 0, ye = Ne.length; ye > qe; qe += 2) {
-              const ee = Pe.exec(Ne[qe]);
-              ee && Me.push(new oM({
-                functionName: ee[3] || void 0,
-                fileName: ee[2],
-                lineNumber: parseFloat(ee[1])
+          parseOpera10(kk) {
+            const Rk = /Line (\d+).*script (?:in )?(\S+)(?:: In function (\S+))?$/i,
+              jk = kk.stacktrace.split("\n"),
+              rk = [];
+            for (let Yk = 0, Qk = jk.length; Qk > Yk; Yk += 2) {
+              const kk = Rk.exec(jk[Yk]);
+              kk && rk.push(new ir({
+                functionName: kk[3] || void 0,
+                fileName: kk[2],
+                lineNumber: parseFloat(kk[1])
               }))
             }
-            return Me
+            return rk
           },
-          parseOpera11(ee) {
-            return ee.stack.split("\n").filter((function(ee) {
-              return !!ee.match(gM) && !ee.match(/^Error created at/)
-            }), this).map((function(ee) {
-              const Pe = ee.split("@"),
-                Ne = this.extractLocation(Pe.pop());
-              return new oM({
-                functionName: (Pe.shift() || "").replace(/<anonymous function(: (\w+))?>/, "$2").replace(/\([^)]*\)/g, "") || void 0,
-                fileName: Ne[0],
-                lineNumber: Ne[1],
-                columnNumber: Ne[2]
+          parseOpera11(kk) {
+            return kk.stack.split("\n").filter((function(kk) {
+              return !!kk.match(Vr) && !kk.match(/^Error created at/)
+            }), this).map((function(kk) {
+              const Rk = kk.split("@"),
+                jk = this.extractLocation(Rk.pop());
+              return new ir({
+                functionName: (Rk.shift() || "").replace(/<anonymous function(: (\w+))?>/, "$2").replace(/\([^)]*\)/g, "") || void 0,
+                fileName: jk[0],
+                lineNumber: jk[1],
+                columnNumber: jk[2]
               })
             }), this)
           }
         };
 
-      function CM(ee) {
-        if (!ee || !ee.outerHTML) return "";
-        let Pe = "";
-        for (; ee.parentElement;) {
-          let Ne = ee.localName;
-          if (!Ne) break;
-          Ne = Ne.toLowerCase();
-          const Me = ee.parentElement,
-            qe = [];
-          if (Me.children && Me.children.length > 0)
-            for (let ee = 0; Me.children.length > ee; ee++) {
-              const Pe = Me.children[ee];
-              Pe.localName && Pe.localName.toLowerCase && Pe.localName.toLowerCase() === Ne && qe.push(Pe)
+      function mr(kk) {
+        if (!kk || !kk.outerHTML) return "";
+        let Rk = "";
+        for (; kk.parentElement;) {
+          let jk = kk.localName;
+          if (!jk) break;
+          jk = jk.toLowerCase();
+          const rk = kk.parentElement,
+            Yk = [];
+          if (rk.children && rk.children.length > 0)
+            for (let kk = 0; rk.children.length > kk; kk++) {
+              const Rk = rk.children[kk];
+              Rk.localName && Rk.localName.toLowerCase && Rk.localName.toLowerCase() === jk && Yk.push(Rk)
             }
-          qe.length > 1 && (Ne += `:eq(${qe.indexOf(ee)})`), Pe = Ne + (Pe ? ">" + Pe : ""), ee = Me
+          Yk.length > 1 && (jk += `:eq(${Yk.indexOf(kk)})`), Rk = jk + (Rk ? ">" + Rk : ""), kk = rk
         }
-        return Pe
+        return Rk
       }
 
-      function fM(ee) {
-        return Array.isArray(ee)
+      function hr(kk) {
+        return Array.isArray(kk)
       }
 
-      function IM(ee) {
-        return "object" == typeof ee && null !== ee && !fM(ee)
+      function gr(kk) {
+        return "object" == typeof kk && null !== kk && !hr(kk)
       }
 
-      function iM(ee, Pe) {
-        if (0 === Pe) return !0;
-        const Ne = Object.keys(ee);
-        for (const Me of Ne)
-          if (IM(ee[Me]) && iM(ee[Me], Pe - 1)) return !0;
+      function er(kk, Rk) {
+        if (0 === Rk) return !0;
+        const jk = Object.keys(kk);
+        for (const rk of jk)
+          if (gr(kk[rk]) && er(kk[rk], Rk - 1)) return !0;
         return !1
       }
 
-      function OM(ee, Pe) {
-        const Ne = {
+      function Wr(kk, Rk) {
+        const jk = {
           numOfKeysLimit: 50,
           depthOfLimit: 4
         };
-        Object.assign(Ne, Pe);
-        const Me = [],
-          qe = [];
-        return JSON.stringify(ee, (function(ee, Pe) {
-          if (Me.length > 0) {
-            const Ne = Me.indexOf(this);
-            ~Ne ? Me.splice(Ne + 1) : Me.push(this), ~Ne ? qe.splice(Ne, 1 / 0, ee) : qe.push(ee), ~Me.indexOf(Pe) && (Pe = Me[0] === Pe ? "[Circular ~]" : "[Circular ~." + qe.slice(0, Me.indexOf(Pe)).join(".") + "]")
-          } else Me.push(Pe);
-          if (null === Pe) return Pe;
-          if (void 0 === Pe) return "undefined";
-          if (IM(ye = Pe) && Object.keys(ye).length > Ne.numOfKeysLimit || "function" == typeof ye || IM(ye) && iM(ye, Ne.depthOfLimit)) return function(ee) {
-            let Pe = ee.toString();
-            return Ne.stringLengthLimit && Pe.length > Ne.stringLengthLimit && (Pe = `${Pe.slice(0,Ne.stringLengthLimit)}...`), Pe
-          }(Pe);
-          var ye;
-          if ("bigint" == typeof Pe) return Pe.toString() + "n";
-          if (Pe instanceof Event) {
-            const ee = {};
-            for (const Ne in Pe) {
-              const Me = Pe[Ne];
-              ee[Ne] = fM(Me) ? CM(Me.length ? Me[0] : null) : Me
+        Object.assign(jk, Rk);
+        const rk = [],
+          Yk = [];
+        return JSON.stringify(kk, (function(kk, Rk) {
+          if (rk.length > 0) {
+            const jk = rk.indexOf(this);
+            ~jk ? rk.splice(jk + 1) : rk.push(this), ~jk ? Yk.splice(jk, 1 / 0, kk) : Yk.push(kk), ~rk.indexOf(Rk) && (Rk = rk[0] === Rk ? "[Circular ~]" : "[Circular ~." + Yk.slice(0, rk.indexOf(Rk)).join(".") + "]")
+          } else rk.push(Rk);
+          if (null === Rk) return Rk;
+          if (void 0 === Rk) return "undefined";
+          if (gr(Qk = Rk) && Object.keys(Qk).length > jk.numOfKeysLimit || "function" == typeof Qk || gr(Qk) && er(Qk, jk.depthOfLimit)) return function(kk) {
+            let Rk = kk.toString();
+            return jk.stringLengthLimit && Rk.length > jk.stringLengthLimit && (Rk = `${Rk.slice(0,jk.stringLengthLimit)}...`), Rk
+          }(Rk);
+          var Qk;
+          if ("bigint" == typeof Rk) return Rk.toString() + "n";
+          if (Rk instanceof Event) {
+            const kk = {};
+            for (const jk in Rk) {
+              const rk = Rk[jk];
+              kk[jk] = hr(rk) ? mr(rk.length ? rk[0] : null) : rk
             }
-            return ee
+            return kk
           }
-          return Pe instanceof Node ? Pe instanceof HTMLElement ? Pe ? Pe.outerHTML : "" : Pe.nodeName : Pe instanceof Error ? Pe.stack ? Pe.stack + "\nEnd of stack for Error object" : Pe.name + ": " + Pe.message : Pe
+          return Rk instanceof Node ? Rk instanceof HTMLElement ? Rk ? Rk.outerHTML : "" : Rk.nodeName : Rk instanceof Error ? Rk.stack ? Rk.stack + "\nEnd of stack for Error object" : Rk.name + ": " + Rk.message : Rk
         }))
       }
-      var cM = {
+      var Or = {
         level: ["assert", "clear", "count", "countReset", "debug", "dir", "dirxml", "error", "group", "groupCollapsed", "groupEnd", "info", "log", "table", "time", "timeEnd", "timeLog", "trace", "warn"],
         lengthThreshold: 1e3,
         logger: "console"
       };
 
-      function aM(ee, Pe, Ne) {
-        const Me = Ne ? Object.assign({}, cM, Ne) : cM,
-          qe = Me.logger;
-        if (!qe) return () => {};
-        let ye;
-        ye = "string" == typeof qe ? Pe[qe] : qe;
-        let Ye = 0,
-          te = !1,
-          le = !0;
-        const se = [];
-        if (Me.level.includes("error")) {
-          const Ne = Pe => {
-            const Ne = Pe.message;
-            ee({
+      function Mr(kk, Rk, jk) {
+        const rk = jk ? Object.assign({}, Or, jk) : Or,
+          Yk = rk.logger;
+        if (!Yk) return () => {};
+        let Qk;
+        Qk = "string" == typeof Yk ? Rk[Yk] : Yk;
+        let wk = 0,
+          Tk = !1,
+          ck = !0;
+        const yk = [];
+        if (rk.level.includes("error")) {
+          const jk = Rk => {
+            const jk = Rk.message;
+            kk({
               level: "error",
-              trace: BM.parse(Pe.error).map((ee => ee.toString())),
-              payload: [OM(Ne, Me.stringifyOptions)]
+              trace: Pr.parse(Rk.error).map((kk => kk.toString())),
+              payload: [Wr(jk, rk.stringifyOptions)]
             })
           };
-          Pe.addEventListener("error", Ne), se.push((() => {
-            Pe.removeEventListener("error", Ne)
+          Rk.addEventListener("error", jk), yk.push((() => {
+            Rk.removeEventListener("error", jk)
           }));
-          const qe = Pe => {
-            let Ne, qe;
-            Pe.reason instanceof Error ? (Ne = Pe.reason, qe = [OM(`Uncaught (in promise) ${Ne.name}: ${Ne.message}`, Me.stringifyOptions)]) : (Ne = new Error, qe = [OM("Uncaught (in promise)", Me.stringifyOptions), OM(Pe.reason, Me.stringifyOptions)]), ee({
+          const Yk = Rk => {
+            let jk, Yk;
+            Rk.reason instanceof Error ? (jk = Rk.reason, Yk = [Wr(`Uncaught (in promise) ${jk.name}: ${jk.message}`, rk.stringifyOptions)]) : (jk = new Error, Yk = [Wr("Uncaught (in promise)", rk.stringifyOptions), Wr(Rk.reason, rk.stringifyOptions)]), kk({
               level: "error",
-              trace: BM.parse(Ne).map((ee => ee.toString())),
-              payload: qe
+              trace: Pr.parse(jk).map((kk => kk.toString())),
+              payload: Yk
             })
           };
-          Pe.addEventListener("unhandledrejection", qe), se.push((() => {
-            Pe.removeEventListener("unhandledrejection", qe)
+          Rk.addEventListener("unhandledrejection", Yk), yk.push((() => {
+            Rk.removeEventListener("unhandledrejection", Yk)
           }))
         }
-        for (const xe of Me.level) se.push(Qe(ye, xe));
+        for (const Ak of rk.level) yk.push(Uk(Qk, Ak));
         return () => {
-          le = !1, se.forEach((ee => ee()))
+          ck = !1, yk.forEach((kk => kk()))
         };
 
-        function Qe(Pe, Ne) {
-          return Pe[Ne] ? function(qe, ye) {
+        function Uk(Rk, jk) {
+          return Rk[jk] ? function(Yk, Qk) {
             try {
-              if (!(ye in qe)) return () => {};
-              const se = qe[ye],
-                Qe = {
-                  next: se
+              if (!(Qk in Yk)) return () => {};
+              const yk = Yk[Qk],
+                Uk = {
+                  next: yk
                 },
-                xe = (qe => function() {
-                  for (var ye = arguments.length, se = new Array(ye), Qe = 0; Qe < ye; Qe++) se[Qe] = arguments[Qe];
-                  if (qe.apply(Pe, se), le && !("assert" === Ne && se[0] || te)) {
-                    te = !0;
+                Ak = (Yk => function() {
+                  for (var Qk = arguments.length, yk = new Array(Qk), Uk = 0; Uk < Qk; Uk++) yk[Uk] = arguments[Uk];
+                  if (Yk.apply(Rk, yk), ck && !("assert" === jk && yk[0] || Tk)) {
+                    Tk = !0;
                     try {
-                      const Pe = BM.parse(new Error).map((ee => ee.toString())).splice(1),
-                        qe = ("assert" === Ne ? se.slice(1) : se).map((ee => OM(ee, Me.stringifyOptions)));
-                      Ye++, Me.lengthThreshold > Ye ? ee({
-                        level: Ne,
-                        trace: Pe,
-                        payload: qe
-                      }) : Ye === Me.lengthThreshold && ee({
+                      const Rk = Pr.parse(new Error).map((kk => kk.toString())).splice(1),
+                        Yk = ("assert" === jk ? yk.slice(1) : yk).map((kk => Wr(kk, rk.stringifyOptions)));
+                      wk++, rk.lengthThreshold > wk ? kk({
+                        level: jk,
+                        trace: Rk,
+                        payload: Yk
+                      }) : wk === rk.lengthThreshold && kk({
                         level: "warn",
                         trace: [],
-                        payload: [OM("The number of log records reached the threshold.")]
+                        payload: [Wr("The number of log records reached the threshold.")]
                       })
-                    } catch (ee) {
-                      qe.apply(Pe, ["rrweb logger error:", ee, ...se])
+                    } catch (kk) {
+                      Yk.apply(Rk, ["rrweb logger error:", kk, ...yk])
                     } finally {
-                      te = !1
+                      Tk = !1
                     }
                   }
                 })((function() {
-                  for (var ee = arguments.length, Pe = new Array(ee), Ne = 0; Ne < ee; Ne++) Pe[Ne] = arguments[Ne];
-                  return Qe.next.apply(this, Pe)
+                  for (var kk = arguments.length, Rk = new Array(kk), jk = 0; jk < kk; jk++) Rk[jk] = arguments[jk];
+                  return Uk.next.apply(this, Rk)
                 }));
-              return "function" == typeof xe && (xe.prototype = xe.prototype || {}, Object.defineProperties(xe, {
+              return "function" == typeof Ak && (Ak.prototype = Ak.prototype || {}, Object.defineProperties(Ak, {
                 __rrweb_original__: {
                   enumerable: !1,
-                  value: se
+                  value: yk
                 },
                 __rrweb_layer__: {
                   enumerable: !1,
-                  value: Qe
+                  value: Uk
                 }
-              })), qe[ye] = xe, () => {
-                if (qe[ye] === xe) return void(qe[ye] = Qe.next);
-                const ee = ee => {
-                  var Pe;
-                  return "function" == typeof ee ? null !== (Pe = ee.__rrweb_layer__) && void 0 !== Pe ? Pe : ee.__posthog_layer__ : void 0
+              })), Yk[Qk] = Ak, () => {
+                if (Yk[Qk] === Ak) return void(Yk[Qk] = Uk.next);
+                const kk = kk => {
+                  var Rk;
+                  return "function" == typeof kk ? null !== (Rk = kk.__rrweb_layer__) && void 0 !== Rk ? Rk : kk.__posthog_layer__ : void 0
                 };
-                let Pe = qe[ye],
-                  Ne = ee(Pe);
-                for (; Ne;) {
-                  if (Ne.next === xe) return void(Ne.next = Qe.next);
-                  Pe = Ne.next, Ne = ee(Pe)
+                let Rk = Yk[Qk],
+                  jk = kk(Rk);
+                for (; jk;) {
+                  if (jk.next === Ak) return void(jk.next = Uk.next);
+                  Rk = jk.next, jk = kk(Rk)
                 }
               }
-            } catch (ee) {
+            } catch (kk) {
               return () => {}
             }
-          }(Pe, Ne) : () => {}
+          }(Rk, jk) : () => {}
         }
       }
-      const bM = "u" > typeof window ? window : void 0,
-        eq = "u" > typeof globalThis ? globalThis : bM,
-        Pq = null == eq ? void 0 : eq.document,
-        Nq = null == eq ? void 0 : eq.location;
-      null != eq && eq.XMLHttpRequest && new eq.XMLHttpRequest;
-      const Mq = "undefined" != typeof globalThis ? globalThis : bM;
-      Mq && "undefined" == typeof self && (Mq.self = Mq), Mq && "undefined" == typeof File && (Mq.File = function() {});
-      const qq = null != bM ? bM : {},
-        yq = Object.prototype,
-        Yq = yq.hasOwnProperty,
-        tq = yq.toString,
-        lq = Array.isArray || function(ee) {
-          return "[object Array]" === tq.call(ee)
+      const kY = "u" > typeof window ? window : void 0,
+        RY = "u" > typeof globalThis ? globalThis : kY,
+        jY = null == RY ? void 0 : RY.document,
+        rY = null == RY ? void 0 : RY.location;
+      null != RY && RY.XMLHttpRequest && new RY.XMLHttpRequest;
+      const YY = "undefined" != typeof globalThis ? globalThis : kY;
+      YY && "undefined" == typeof self && (YY.self = YY), YY && "undefined" == typeof File && (YY.File = function() {});
+      const QY = null != kY ? kY : {},
+        wY = Object.prototype,
+        TY = wY.hasOwnProperty,
+        cY = wY.toString,
+        yY = Array.isArray || function(kk) {
+          return "[object Array]" === cY.call(kk)
         },
-        sq = ee => "function" == typeof ee,
-        Qq = ee => ee === Object(ee) && !lq(ee),
-        xq = ee => void 0 === ee,
-        Rq = ee => "[object String]" == tq.call(ee),
-        Lq = ee => null === ee,
-        mq = ee => xq(ee) || Lq(ee),
-        hq = ee => "[object Number]" == tq.call(ee) && ee == ee,
-        uq = ee => "[object Boolean]" === tq.call(ee),
-        Hq = ee => ee instanceof FormData;
+        UY = kk => "function" == typeof kk,
+        AY = kk => kk === Object(kk) && !yY(kk),
+        CY = kk => void 0 === kk,
+        EY = kk => "[object String]" == cY.call(kk),
+        GY = kk => null === kk,
+        LY = kk => CY(kk) || GY(kk),
+        DY = kk => "[object Number]" == cY.call(kk) && kk == kk,
+        bY = kk => "[object Boolean]" === cY.call(kk),
+        BY = kk => kk instanceof FormData;
 
-      function Xq(ee, Pe, Ne, Me, qe) {
-        return Pe > Ne && (Me.warn("min cannot be greater than max."), Pe = Ne), hq(ee) ? ee > Ne ? (Me.warn(" cannot be  greater than max: " + Ne + ". Using max value instead."), Ne) : Pe > ee ? (Me.warn(" cannot be less than min: " + Pe + ". Using min value instead."), Pe) : ee : (Me.warn(" must be a number. using max or fallback. max: " + Ne + ", fallback: " + qe), Xq(null != qe ? qe : Ne, Pe, Ne, Me))
+      function IY(kk, Rk, jk, rk, Yk) {
+        return Rk > jk && (rk.warn("min cannot be greater than max."), Rk = jk), DY(kk) ? kk > jk ? (rk.warn(" cannot be  greater than max: " + jk + ". Using max value instead."), jk) : Rk > kk ? (rk.warn(" cannot be less than min: " + Rk + ". Using min value instead."), Rk) : kk : (rk.warn(" must be a number. using max or fallback. max: " + jk + ", fallback: " + Yk), IY(null != Yk ? Yk : jk, Rk, jk, rk))
       }
-      var dq = class {
-        constructor(ee) {
-          this.C = {}, this.I = ee.I, this.R = Xq(ee.bucketSize, 0, 100, ee.A), this.$ = Xq(ee.refillRate, 0, this.R, ee.A), this.O = Xq(ee.refillInterval, 0, 864e5, ee.A)
+      var dY = class {
+        constructor(kk) {
+          this.C = {}, this.I = kk.I, this.R = IY(kk.bucketSize, 0, 100, kk.A), this.$ = IY(kk.refillRate, 0, this.R, kk.A), this.O = IY(kk.refillInterval, 0, 864e5, kk.A)
         }
-        F(ee, Pe) {
-          const Ne = Math.floor((Pe - ee.lastAccess) / this.O);
-          Ne > 0 && (ee.tokens = Math.min(ee.tokens + Ne * this.$, this.R), ee.lastAccess = ee.lastAccess + Ne * this.O)
+        F(kk, Rk) {
+          const jk = Math.floor((Rk - kk.lastAccess) / this.O);
+          jk > 0 && (kk.tokens = Math.min(kk.tokens + jk * this.$, this.R), kk.lastAccess = kk.lastAccess + jk * this.O)
         }
-        consumeRateLimit(ee) {
-          var Pe;
-          const Ne = Date.now(),
-            Me = String(ee);
-          let qe = this.C[Me];
-          return qe ? this.F(qe, Ne) : (qe = {
+        consumeRateLimit(kk) {
+          var Rk;
+          const jk = Date.now(),
+            rk = String(kk);
+          let Yk = this.C[rk];
+          return Yk ? this.F(Yk, jk) : (Yk = {
             tokens: this.R,
-            lastAccess: Ne
-          }, this.C[Me] = qe), 0 === qe.tokens || (qe.tokens--, 0 === qe.tokens && (null === (Pe = this.I) || void 0 === Pe || Pe.call(this, ee)), 0 === qe.tokens)
+            lastAccess: jk
+          }, this.C[rk] = Yk), 0 === Yk.tokens || (Yk.tokens--, 0 === Yk.tokens && (null === (Rk = this.I) || void 0 === Rk || Rk.call(this, kk)), 0 === Yk.tokens)
         }
         stop() {
           this.C = {}
         }
       };
 
-      function Vq(ee) {
-        return ee ? ee.split("#")[0] : ee
+      function lY(kk) {
+        return kk ? kk.split("#")[0] : kk
       }
-      const Fq = "NativeGzipValidationError";
-      let Sq;
-      const Zq = ee => {
-          throw function(ee, Pe) {
-            const Ne = new Error(Pe);
+      const SY = "NativeGzipValidationError";
+      let qY;
+      const nY = kk => {
+          throw function(kk, Rk) {
+            const jk = new Error(Rk);
             try {
-              Object.defineProperty(Ne, "name", {
-                value: ee,
+              Object.defineProperty(jk, "name", {
+                value: kk,
                 writable: !0,
                 enumerable: !0,
                 configurable: !0
               })
-            } catch (ee) {}
-            return Ne
-          }(Fq, `Native gzip produced invalid output: ${ee}`)
+            } catch (kk) {}
+            return jk
+          }(SY, `Native gzip produced invalid output: ${kk}`)
         },
-        jq = (Kq = ye((function*(ee, Pe) {
-          18 > ee.size && Zq("too-short");
-          const Ne = new Uint8Array(yield ee.slice(0, 10).arrayBuffer());
-          var Me;
-          (2 > (Me = Ne).length || 31 !== Me[0] || 139 !== Me[1] || 8 !== Ne[2]) && Zq("invalid-header");
-          const qe = new DataView(yield ee.slice(ee.size - 8).arrayBuffer());
-          qe.getUint32(0, !0) !== (ee => {
-            const Pe = (() => {
-              if (Sq) return Sq;
-              Sq = [];
-              for (let ee = 0; 256 > ee; ee++) {
-                let Pe = ee;
-                for (let ee = 0; 8 > ee; ee++) Pe = 1 & Pe ? 3988292384 ^ Pe >>> 1 : Pe >>> 1;
-                Sq[ee] = Pe >>> 0
+        KY = (aY = Qk((function*(kk, Rk) {
+          18 > kk.size && nY("too-short");
+          const jk = new Uint8Array(yield kk.slice(0, 10).arrayBuffer());
+          var rk;
+          (2 > (rk = jk).length || 31 !== rk[0] || 139 !== rk[1] || 8 !== jk[2]) && nY("invalid-header");
+          const Yk = new DataView(yield kk.slice(kk.size - 8).arrayBuffer());
+          Yk.getUint32(0, !0) !== (kk => {
+            const Rk = (() => {
+              if (qY) return qY;
+              qY = [];
+              for (let kk = 0; 256 > kk; kk++) {
+                let Rk = kk;
+                for (let kk = 0; 8 > kk; kk++) Rk = 1 & Rk ? 3988292384 ^ Rk >>> 1 : Rk >>> 1;
+                qY[kk] = Rk >>> 0
               }
-              return Sq
+              return qY
             })();
-            let Ne = 4294967295;
-            for (let Me = 0; ee.length > Me; Me++) Ne = Pe[255 & (Ne ^ ee[Me])] ^ Ne >>> 8;
-            return (4294967295 ^ Ne) >>> 0
-          })(Pe) && Zq("invalid-crc");
-          const ye = Pe.length >>> 0;
-          qe.getUint32(4, !0) !== ye && Zq("invalid-size")
-        })), function(ee, Pe) {
-          return Kq.apply(this, arguments)
+            let jk = 4294967295;
+            for (let rk = 0; kk.length > rk; rk++) jk = Rk[255 & (jk ^ kk[rk])] ^ jk >>> 8;
+            return (4294967295 ^ jk) >>> 0
+          })(Rk) && nY("invalid-crc");
+          const Qk = Rk.length >>> 0;
+          Yk.getUint32(4, !0) !== Qk && nY("invalid-size")
+        })), function(kk, Rk) {
+          return aY.apply(this, arguments)
         });
-      var Kq;
+      var aY;
 
-      function zq() {
-        return zq = ye((function*(ee) {
-          let Pe = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-            Ne = arguments.length > 2 ? arguments[2] : void 0;
+      function pY() {
+        return pY = Qk((function*(kk) {
+          let Rk = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+            jk = arguments.length > 2 ? arguments[2] : void 0;
           try {
-            const Pe = (new TextEncoder).encode(ee),
-              Ne = new globalThis.CompressionStream("gzip"),
-              qe = Ne.writable.getWriter(),
-              Ye = qe.write(Pe).then((() => qe.close())).catch((Me = ye((function*(ee) {
+            const Rk = (new TextEncoder).encode(kk),
+              jk = new globalThis.CompressionStream("gzip"),
+              Yk = jk.writable.getWriter(),
+              wk = Yk.write(Rk).then((() => Yk.close())).catch((rk = Qk((function*(kk) {
                 try {
-                  yield qe.abort(ee)
-                } catch (ee) {}
-                throw ee
-              })), function(ee) {
-                return Me.apply(this, arguments)
+                  yield Yk.abort(kk)
+                } catch (kk) {}
+                throw kk
+              })), function(kk) {
+                return rk.apply(this, arguments)
               })),
-              te = new Response(Ne.readable).blob(),
-              [le] = yield Promise.all([te, Ye]);
-            return yield jq(le, Pe), le
-          } catch (ee) {
-            if (null == Ne ? void 0 : Ne.rethrow) throw ee;
-            return Pe && console.error("Failed to gzip compress data", ee), null
+              Tk = new Response(jk.readable).blob(),
+              [ck] = yield Promise.all([Tk, wk]);
+            return yield KY(ck, Rk), ck
+          } catch (kk) {
+            if (null == jk ? void 0 : jk.rethrow) throw kk;
+            return Rk && console.error("Failed to gzip compress data", kk), null
           }
-          var Me
-        })), zq.apply(this, arguments)
+          var rk
+        })), pY.apply(this, arguments)
       }
-      const Wq = "0.9.4",
-        kq = {
+      const zY = "0.9.4",
+        FY = {
           DEBUG: !1,
-          LIB_VERSION: Wq,
+          LIB_VERSION: zY,
           LIB_NAME: "browser-common",
-          JS_SDK_VERSION: Wq
+          JS_SDK_VERSION: zY
         },
-        Dq = function(ee) {
+        HY = function(kk) {
           let {
-            debugEnabled: Pe
+            debugEnabled: Rk
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          const Ne = {
-            N(Ne) {
-              let Me;
+          const jk = {
+            N(jk) {
+              let rk;
               try {
-                Me = typeof window > "u" ? void 0 : window
-              } catch (ee) {
+                rk = typeof window > "u" ? void 0 : window
+              } catch (kk) {
                 return
               }
-              for (var qe = arguments.length, ye = new Array(qe > 1 ? qe - 1 : 0), Ye = 1; Ye < qe; Ye++) ye[Ye - 1] = arguments[Ye];
-              Me && (kq.DEBUG || Me.POSTHOG_DEBUG || Pe) && !xq(Me.console) && Me.console && ("__rrweb_original__" in Me.console[Ne] ? Me.console[Ne].__rrweb_original__ : Me.console[Ne])(ee, ...ye)
+              for (var Yk = arguments.length, Qk = new Array(Yk > 1 ? Yk - 1 : 0), wk = 1; wk < Yk; wk++) Qk[wk - 1] = arguments[wk];
+              rk && (FY.DEBUG || rk.POSTHOG_DEBUG || Rk) && !CY(rk.console) && rk.console && ("__rrweb_original__" in rk.console[jk] ? rk.console[jk].__rrweb_original__ : rk.console[jk])(kk, ...Qk)
             },
             debug() {
-              for (var ee = arguments.length, Pe = new Array(ee), Me = 0; Me < ee; Me++) Pe[Me] = arguments[Me];
-              Ne.N("debug", ...Pe)
+              for (var kk = arguments.length, Rk = new Array(kk), rk = 0; rk < kk; rk++) Rk[rk] = arguments[rk];
+              jk.N("debug", ...Rk)
             },
             info() {
-              for (var ee = arguments.length, Pe = new Array(ee), Me = 0; Me < ee; Me++) Pe[Me] = arguments[Me];
-              Ne.N("log", ...Pe)
+              for (var kk = arguments.length, Rk = new Array(kk), rk = 0; rk < kk; rk++) Rk[rk] = arguments[rk];
+              jk.N("log", ...Rk)
             },
             warn() {
-              for (var ee = arguments.length, Pe = new Array(ee), Me = 0; Me < ee; Me++) Pe[Me] = arguments[Me];
-              Ne.N("warn", ...Pe)
+              for (var kk = arguments.length, Rk = new Array(kk), rk = 0; rk < kk; rk++) Rk[rk] = arguments[rk];
+              jk.N("warn", ...Rk)
             },
             error() {
-              for (var ee = arguments.length, Pe = new Array(ee), Me = 0; Me < ee; Me++) Pe[Me] = arguments[Me];
-              Ne.N("error", ...Pe)
+              for (var kk = arguments.length, Rk = new Array(kk), rk = 0; rk < kk; rk++) Rk[rk] = arguments[rk];
+              jk.N("error", ...Rk)
             },
             critical() {
-              for (var Pe = arguments.length, Ne = new Array(Pe), Me = 0; Me < Pe; Me++) Ne[Me] = arguments[Me];
-              console.error(ee, ...Ne)
+              for (var Rk = arguments.length, jk = new Array(Rk), rk = 0; rk < Rk; rk++) jk[rk] = arguments[rk];
+              console.error(kk, ...jk)
             },
-            uninitializedWarning(ee) {
-              Ne.error(`You must initialize PostHog before calling ${ee}`)
+            uninitializedWarning(kk) {
+              jk.error(`You must initialize PostHog before calling ${kk}`)
             },
-            createLogger: (Pe, Ne) => Dq(`${ee} ${Pe}`, Ne)
+            createLogger: (Rk, jk) => HY(`${kk} ${Rk}`, jk)
           };
-          return Ne
+          return jk
         },
-        Jq = Dq("[PostHog.js]"),
-        vq = Jq.createLogger;
+        ZY = HY("[PostHog.js]"),
+        oY = ZY.createLogger;
 
-      function pq(ee, Pe) {
-        if (!mq(ee))
-          if (lq(ee)) ee.forEach(Pe);
-          else if (Hq(ee)) ee.forEach(((ee, Ne) => Pe(ee, Ne)));
+      function tY(kk, Rk) {
+        if (!LY(kk))
+          if (yY(kk)) kk.forEach(Rk);
+          else if (BY(kk)) kk.forEach(((kk, jk) => Rk(kk, jk)));
         else
-          for (const Ne in ee) Yq.call(ee, Ne) && Pe(ee[Ne], Ne)
+          for (const jk in kk) TY.call(kk, jk) && Rk(kk[jk], jk)
       }
 
-      function Aq(ee, Pe, Ne, Me) {
+      function XY(kk, Rk, jk, rk) {
         const {
-          capture: qe = !1,
-          passive: ye = !0
-        } = null != Me ? Me : {};
-        null == ee || ee.addEventListener(Pe, Ne, {
-          capture: qe,
-          passive: ye
+          capture: Yk = !1,
+          passive: Qk = !0
+        } = null != rk ? rk : {};
+        null == kk || kk.addEventListener(Rk, jk, {
+          capture: Yk,
+          passive: Qk
         })
       }
-      const nq = ["localhost", "127.0.0.1"],
-        Uq = ee => {
-          const Pe = null == Pq ? void 0 : Pq.createElement("a");
-          return xq(Pe) ? null : (Pe.href = ee, Pe)
+      const xY = ["localhost", "127.0.0.1"],
+        JY = kk => {
+          const Rk = null == jY ? void 0 : jY.createElement("a");
+          return CY(Rk) ? null : (Rk.href = kk, Rk)
         },
-        wq = () => {},
-        Eq = ee => {
-          var Pe;
-          if (sq(ee)) return null !== (Pe = ee.__posthog_layer__) && void 0 !== Pe ? Pe : ee.__rrweb_layer__
+        NY = () => {},
+        vY = kk => {
+          var Rk;
+          if (UY(kk)) return null !== (Rk = kk.__posthog_layer__) && void 0 !== Rk ? Rk : kk.__rrweb_layer__
         };
 
-      function Tq(ee, Pe, Ne) {
+      function fY(kk, Rk, jk) {
         try {
-          if (!(Pe in ee)) return wq;
-          const Me = {
-              next: ee[Pe]
+          if (!(Rk in kk)) return NY;
+          const rk = {
+              next: kk[Rk]
             },
-            qe = Ne((function() {
-              for (var ee = arguments.length, Pe = new Array(ee), Ne = 0; Ne < ee; Ne++) Pe[Ne] = arguments[Ne];
-              return Me.next.apply(this, Pe)
+            Yk = jk((function() {
+              for (var kk = arguments.length, Rk = new Array(kk), jk = 0; jk < kk; jk++) Rk[jk] = arguments[jk];
+              return rk.next.apply(this, Rk)
             }));
-          return sq(qe) && (qe.prototype = qe.prototype || {}, Object.defineProperties(qe, {
+          return UY(Yk) && (Yk.prototype = Yk.prototype || {}, Object.defineProperties(Yk, {
             __posthog_wrapped__: {
               enumerable: !1,
               value: !0
             },
             __posthog_layer__: {
               enumerable: !1,
-              value: Me
+              value: rk
             }
-          })), ee[Pe] = qe, () => {
-            if (ee[Pe] === qe) return void(ee[Pe] = Me.next);
-            let Ne = ee[Pe],
-              ye = Eq(Ne);
-            for (; ye;) {
-              if (ye.next === qe) return void(ye.next = Me.next);
-              Ne = ye.next, ye = Eq(Ne)
+          })), kk[Rk] = Yk, () => {
+            if (kk[Rk] === Yk) return void(kk[Rk] = rk.next);
+            let jk = kk[Rk],
+              Qk = vY(jk);
+            for (; Qk;) {
+              if (Qk.next === Yk) return void(Qk.next = rk.next);
+              jk = Qk.next, Qk = vY(jk)
             }
           }
-        } catch (ee) {
-          return wq
+        } catch (kk) {
+          return NY
         }
       }
 
-      function oq(ee, Pe) {
-        var Ne;
-        const Me = function(ee) {
+      function iY(kk, Rk) {
+        var jk;
+        const rk = function(kk) {
             try {
-              return "string" == typeof ee ? new URL(ee).hostname : "url" in ee ? new URL(ee.url).hostname : ee.hostname
-            } catch (ee) {
+              return "string" == typeof kk ? new URL(kk).hostname : "url" in kk ? new URL(kk.url).hostname : kk.hostname
+            } catch (kk) {
               return null
             }
-          }(ee),
-          qe = {
-            hostname: Me,
+          }(kk),
+          Yk = {
+            hostname: rk,
             isHostDenied: !1
           };
-        if (!(null === (Ne = Pe.payloadHostDenyList) || void 0 === Ne ? void 0 : Ne.length) || !(null == Me ? void 0 : Me.trim().length)) return qe;
-        for (const ye of Pe.payloadHostDenyList)
-          if (Me.endsWith(ye)) return {
-            hostname: Me,
+        if (!(null === (jk = Rk.payloadHostDenyList) || void 0 === jk ? void 0 : jk.length) || !(null == rk ? void 0 : rk.trim().length)) return Yk;
+        for (const Qk of Rk.payloadHostDenyList)
+          if (rk.endsWith(Qk)) return {
+            hostname: rk,
             isHostDenied: !0
           };
-        return qe
+        return Yk
       }
 
-      function gq(ee) {
-        var Pe;
-        const Ne = null == bM || null === (Pe = bM.location) || void 0 === Pe ? void 0 : Pe.href;
-        return xq(Ne) ? void 0 : function(ee, Pe) {
-          var Ne;
-          const Me = null == ee || null === (Ne = ee.config) || void 0 === Ne ? void 0 : Ne.get_current_url;
-          if (!sq(Me)) return Pe;
+      function VY(kk) {
+        var Rk;
+        const jk = null == kY || null === (Rk = kY.location) || void 0 === Rk ? void 0 : Rk.href;
+        return CY(jk) ? void 0 : function(kk, Rk) {
+          var jk;
+          const rk = null == kk || null === (jk = kk.config) || void 0 === jk ? void 0 : jk.get_current_url;
+          if (!UY(rk)) return Rk;
           try {
-            const ee = Me(Pe);
-            return Rq(ee) && ee ? ee : Pe
-          } catch (ee) {
-            return Jq.error("Error in get_current_url, falling back to window.location.href", ee), Pe
+            const kk = rk(Rk);
+            return EY(kk) && kk ? kk : Rk
+          } catch (kk) {
+            return ZY.error("Error in get_current_url, falling back to window.location.href", kk), Rk
           }
-        }(ee, Ne)
+        }(kk, jk)
       }
-      const Gq = "$stored_person_properties",
-        rq = new RegExp("^(?:(4[0-9]{12}(?:[0-9]{3})?)|(5[1-5][0-9]{14})|(6(?:011|5[0-9]{2})[0-9]{12})|(3[47][0-9]{13})|(3(?:0[0-5]|[68][0-9])[0-9]{11})|((?:2131|1800|35[0-9]{3})[0-9]{11}))$"),
-        Bq = /(^|[^0-9A-Za-z_])([0-9][0-9 -]*[0-9])(?=$|[^0-9A-Za-z_])/g,
-        Cq = [16, 15, 14, 13],
-        fq = new RegExp("^(\\d{3}-?\\d{2}-?\\d{4})$"),
-        Iq = new RegExp("(^|[^0-9])((?!000|666)[0-9]{3}-?(?!00)[0-9]{2}-?(?!0000)[0-9]{4})(?=$|([^0-9]))", "g"),
-        iq = /[0-9A-Za-z_]/;
+      const sY = "$stored_person_properties",
+        uY = new RegExp("^(?:(4[0-9]{12}(?:[0-9]{3})?)|(5[1-5][0-9]{14})|(6(?:011|5[0-9]{2})[0-9]{12})|(3[47][0-9]{13})|(3(?:0[0-5]|[68][0-9])[0-9]{11})|((?:2131|1800|35[0-9]{3})[0-9]{11}))$"),
+        PY = /(^|[^0-9A-Za-z_])([0-9][0-9 -]*[0-9])(?=$|[^0-9A-Za-z_])/g,
+        mY = [16, 15, 14, 13],
+        hY = new RegExp("^(\\d{3}-?\\d{2}-?\\d{4})$"),
+        gY = new RegExp("(^|[^0-9])((?!000|666)[0-9]{3}-?(?!00)[0-9]{2}-?(?!0000)[0-9]{4})(?=$|([^0-9]))", "g"),
+        eY = /[0-9A-Za-z_]/;
 
-      function Oq(ee) {
-        let Pe = 0,
-          Ne = !1;
-        for (let Me = ee.length - 1; Me >= 0; Me--) {
-          let qe = ee.charCodeAt(Me) - 48;
-          Ne && (qe *= 2, qe > 9 && (qe -= 9)), Pe += qe, Ne = !Ne
+      function WY(kk) {
+        let Rk = 0,
+          jk = !1;
+        for (let rk = kk.length - 1; rk >= 0; rk--) {
+          let Yk = kk.charCodeAt(rk) - 48;
+          jk && (Yk *= 2, Yk > 9 && (Yk -= 9)), Rk += Yk, jk = !jk
         }
-        return Pe % 10 == 0
+        return Rk % 10 == 0
       }
-      const cq = 1e6;
+      const OY = 1e6;
 
-      function aq(ee) {
-        var Pe;
-        return Math.min(cq, null !== (Pe = ee.payloadSizeLimitBytes) && void 0 !== Pe ? Pe : cq)
+      function MY(kk) {
+        var Rk;
+        return Math.min(OY, null !== (Rk = kk.payloadSizeLimitBytes) && void 0 !== Rk ? Rk : OY)
       }
-      const bq = {
+      const kQ = {
           initiatorTypes: ["audio", "beacon", "body", "css", "early-hint", "embed", "fetch", "frame", "iframe", "icon", "image", "img", "input", "link", "navigation", "object", "ping", "script", "track", "video", "xmlhttprequest"],
-          maskRequestFn: ee => ee,
+          maskRequestFn: kk => kk,
           recordHeaders: !1,
           recordBody: !1,
           recordInitialRequests: !1,
           recordPerformance: !1,
           performanceEntryTypeToObserve: ["first-input", "navigation", "paint", "resource"],
-          payloadSizeLimitBytes: cq,
+          payloadSizeLimitBytes: OY,
           payloadHostDenyList: [".lr-ingest.io", ".ingest.sentry.io", ".clarity.ms", "google-analytics.com", "analytics.google.com", "nr-data.net", "datadoghq.com", "datadoghq.eu", "ddog-gov.com", "segment.io", "rudderstack.com", "amplitude.com", "mixpanel.com", "hotjar.com", "hotjar.io", "fullstory.com"],
           streamNetworkBody: !1
         },
-        ey = ["authorization", "x-forwarded-for", "authorization", "cookie", "set-cookie", "x-api-key", "x-real-ip", "remote-addr", "forwarded", "proxy-authorization", "x-csrf-token", "x-csrftoken", "x-xsrf-token"],
-        Py = ["password", "secret", "passwd", "api_key", "apikey", "auth", "credentials", "mysql_pwd", "privatekey", "private_key", "token"],
-        Ny = ["auth", "token", "secret", "session", "api-key", "apikey", "api_key", "credential", "password", "passwd", "cookie", "csrf", "xsrf"],
-        My = ee => {
-          mq(ee) || pq(Object.keys(ee), (Pe => {
-            (ee => {
-              const Pe = ee.toLowerCase();
-              return ey.includes(Pe) || Ny.some((ee => Pe.includes(ee)))
-            })(Pe) && (ee[Pe] = "redacted")
+        RQ = ["authorization", "x-forwarded-for", "authorization", "cookie", "set-cookie", "x-api-key", "x-real-ip", "remote-addr", "forwarded", "proxy-authorization", "x-csrf-token", "x-csrftoken", "x-xsrf-token"],
+        jQ = ["password", "secret", "passwd", "api_key", "apikey", "auth", "credentials", "mysql_pwd", "privatekey", "private_key", "token"],
+        rQ = ["auth", "token", "secret", "session", "api-key", "apikey", "api_key", "credential", "password", "passwd", "cookie", "csrf", "xsrf"],
+        YQ = kk => {
+          LY(kk) || tY(Object.keys(kk), (Rk => {
+            (kk => {
+              const Rk = kk.toLowerCase();
+              return RQ.includes(Rk) || rQ.some((kk => Rk.includes(kk)))
+            })(Rk) && (kk[Rk] = "redacted")
           }))
         },
-        qy = ["/s/", "/e/", "/i/"];
+        QQ = ["/s/", "/e/", "/i/"];
 
-      function yy(ee, Pe, Ne, Me) {
-        if (mq(ee)) return ee;
-        let qe = (null == Pe ? void 0 : Pe["content-length"]) || function(ee) {
-          return new Blob([ee]).size
-        }(ee);
-        return Rq(qe) && (qe = parseInt(qe)), qe > Ne ? `[SessionRecording] ${Me} body too large to record (${qe} bytes)` : ee
+      function wQ(kk, Rk, jk, rk) {
+        if (LY(kk)) return kk;
+        let Yk = (null == Rk ? void 0 : Rk["content-length"]) || function(kk) {
+          return new Blob([kk]).size
+        }(kk);
+        return EY(Yk) && (Yk = parseInt(Yk)), Yk > jk ? `[SessionRecording] ${rk} body too large to record (${Yk} bytes)` : kk
       }
 
-      function Yy(ee, Pe) {
-        if (mq(ee)) return ee;
-        let Ne = ee;
-        return function(ee) {
-          let Pe = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-          if (mq(ee)) return !1;
-          if (Rq(ee)) {
-            if (ee = ee.trim(), Pe ? rq.test((ee || "").replace(/[- ]/g, "")) : function(ee) {
-                let Pe;
-                for (Bq.lastIndex = 0; Pe = Bq.exec(ee);) {
-                  const ee = Pe[2];
-                  if (!ee) continue;
-                  const Ne = ee.replace(/[- ]/g, "");
-                  for (let Pe = 0; Ne.length > Pe; Pe++)
-                    for (const ee of Cq) {
-                      const Me = Pe + ee;
-                      if (Ne.length >= Me) {
-                        const ee = Ne.slice(Pe, Me);
-                        if (rq.test(ee) && Oq(ee)) return !0
+      function TQ(kk, Rk) {
+        if (LY(kk)) return kk;
+        let jk = kk;
+        return function(kk) {
+          let Rk = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+          if (LY(kk)) return !1;
+          if (EY(kk)) {
+            if (kk = kk.trim(), Rk ? uY.test((kk || "").replace(/[- ]/g, "")) : function(kk) {
+                let Rk;
+                for (PY.lastIndex = 0; Rk = PY.exec(kk);) {
+                  const kk = Rk[2];
+                  if (!kk) continue;
+                  const jk = kk.replace(/[- ]/g, "");
+                  for (let Rk = 0; jk.length > Rk; Rk++)
+                    for (const kk of mY) {
+                      const rk = Rk + kk;
+                      if (jk.length >= rk) {
+                        const kk = jk.slice(Rk, rk);
+                        if (uY.test(kk) && WY(kk)) return !0
                       }
                     }
                 }
                 return !1
-              }(ee)) return !1;
-            if (Pe ? fq.test(ee) : function(ee) {
-                let Pe;
-                for (Iq.lastIndex = 0; Pe = Iq.exec(ee);) {
-                  const ee = Pe[1],
-                    Ne = Pe[3];
-                  if (!(ee && Ne && iq.test(ee) && iq.test(Ne))) return !0
+              }(kk)) return !1;
+            if (Rk ? hY.test(kk) : function(kk) {
+                let Rk;
+                for (gY.lastIndex = 0; Rk = gY.exec(kk);) {
+                  const kk = Rk[1],
+                    jk = Rk[3];
+                  if (!(kk && jk && eY.test(kk) && eY.test(jk))) return !0
                 }
                 return !1
-              }(ee)) return !1
+              }(kk)) return !1
           }
           return !0
-        }(Ne, !1) || (Ne = "[SessionRecording] " + Pe + " body redacted"), pq(Py, (ee => {
-          (null == Ne ? void 0 : Ne.length) && -1 !== (null == Ne ? void 0 : Ne.indexOf(ee)) && (Ne = "[SessionRecording] " + Pe + " body redacted as might contain: " + ee)
-        })), Ne
+        }(jk, !1) || (jk = "[SessionRecording] " + Rk + " body redacted"), tY(jQ, (kk => {
+          (null == jk ? void 0 : jk.length) && -1 !== (null == jk ? void 0 : jk.indexOf(kk)) && (jk = "[SessionRecording] " + Rk + " body redacted as might contain: " + kk)
+        })), jk
       }
-      const ty = new WeakSet,
-        ly = vq("[Recorder]"),
-        sy = ee => "navigation" === ee.entryType,
-        Qy = ee => "resource" === ee.entryType,
-        xy = () => {};
+      const cQ = new WeakSet,
+        yQ = oY("[Recorder]"),
+        UQ = kk => "navigation" === kk.entryType,
+        AQ = kk => "resource" === kk.entryType,
+        CQ = () => {};
 
-      function Ry(ee, Pe) {
-        var Ne;
-        return sy(Pe) && "complete" === (null === (Ne = ee.document) || void 0 === Ne ? void 0 : Ne.readyState) && Pe.loadEventEnd > 0
-      }
-
-      function Ly(ee, Pe) {
-        return Pe.recordInitialRequests ? ee.performance.getEntries().filter((Ne => Ry(ee, Ne) || Qy(Ne) && Pe.initiatorTypes.includes(Ne.initiatorType))) : Pe.performanceEntryTypeToObserve.includes("navigation") ? function(ee) {
-          var Pe;
-          return "complete" !== (null === (Pe = ee.document) || void 0 === Pe ? void 0 : Pe.readyState) ? [] : ee.performance.getEntriesByType("navigation").filter((Pe => Ry(ee, Pe)))
-        }(ee) : []
+      function EQ(kk, Rk) {
+        var jk;
+        return UQ(Rk) && "complete" === (null === (jk = kk.document) || void 0 === jk ? void 0 : jk.readyState) && Rk.loadEventEnd > 0
       }
 
-      function my(ee, Pe) {
-        return !!Pe && (uq(Pe) || Pe[ee])
+      function GQ(kk, Rk) {
+        return Rk.recordInitialRequests ? kk.performance.getEntries().filter((jk => EQ(kk, jk) || AQ(jk) && Rk.initiatorTypes.includes(jk.initiatorType))) : Rk.performanceEntryTypeToObserve.includes("navigation") ? function(kk) {
+          var Rk;
+          return "complete" !== (null === (Rk = kk.document) || void 0 === Rk ? void 0 : Rk.readyState) ? [] : kk.performance.getEntriesByType("navigation").filter((Rk => EQ(kk, Rk)))
+        }(kk) : []
       }
 
-      function hy(ee) {
+      function LQ(kk, Rk) {
+        return !!Rk && (bY(Rk) || Rk[kk])
+      }
+
+      function DQ(kk) {
         if ("undefined" == typeof Request) return !1;
-        if (ee instanceof Request) return !0;
+        if (kk instanceof Request) return !0;
         try {
-          return "[object Request]" === {}.toString.call(ee)
-        } catch (ee) {
+          return "[object Request]" === {}.toString.call(kk)
+        } catch (kk) {
           return !1
         }
       }
-      const uy = ["image/", "video/", "audio/", "font/", "application/octet-stream", "application/pdf", "application/zip", "application/wasm"];
+      const bQ = ["image/", "video/", "audio/", "font/", "application/octet-stream", "application/pdf", "application/zip", "application/wasm"];
 
-      function Hy(ee) {
+      function BQ(kk) {
         let {
-          type: Pe,
-          recordBody: Ne,
-          headers: Me,
-          url: qe
-        } = ee;
+          type: Rk,
+          recordBody: jk,
+          headers: rk,
+          url: Yk
+        } = kk;
 
-        function ye(ee) {
-          const Pe = Object.keys(Me).find((ee => "content-type" === ee.toLowerCase())),
-            Ne = Pe && Me[Pe];
-          return ee.some((ee => null == Ne ? void 0 : Ne.toLowerCase().includes(ee)))
+        function Qk(kk) {
+          const Rk = Object.keys(rk).find((kk => "content-type" === kk.toLowerCase())),
+            jk = Rk && rk[Rk];
+          return kk.some((kk => null == jk ? void 0 : jk.toLowerCase().includes(kk)))
         }
-        if (!Ne) return !1;
-        if (function ee(Pe) {
+        if (!jk) return !1;
+        if (function kk(Rk) {
             try {
-              return "string" == typeof Pe ? Pe.startsWith("blob:") : Pe instanceof URL ? "blob:" === Pe.protocol : !!hy(Pe) && ee(Pe.url)
-            } catch (ee) {
+              return "string" == typeof Rk ? Rk.startsWith("blob:") : Rk instanceof URL ? "blob:" === Rk.protocol : !!DQ(Rk) && kk(Rk.url)
+            } catch (kk) {
               return !1
             }
-          }(qe)) return !1;
-        if (ye(uy)) return !1;
-        if (uq(Ne)) return !0;
-        if (lq(Ne)) return ye(Ne);
-        const Ye = Ne[Pe];
-        return uq(Ye) ? Ye : ye(Ye)
+          }(Yk)) return !1;
+        if (Qk(bQ)) return !1;
+        if (bY(jk)) return !0;
+        if (yY(jk)) return Qk(jk);
+        const wk = jk[Rk];
+        return bY(wk) ? wk : Qk(wk)
       }
 
-      function Xy(ee, Pe, Ne, Me, qe) {
-        return dy.apply(this, arguments)
+      function IQ(kk, Rk, jk, rk, Yk) {
+        return dQ.apply(this, arguments)
       }
 
-      function dy() {
-        return dy = ye((function*(ee, Pe, Ne, Me, qe) {
-          let ye = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
-          if (ye > 10) return ly.warn("Failed to get performance entry for request", {
-            url: Ne,
-            initiatorType: Pe
+      function dQ() {
+        return dQ = Qk((function*(kk, Rk, jk, rk, Yk) {
+          let Qk = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+          if (Qk > 10) return yQ.warn("Failed to get performance entry for request", {
+            url: jk,
+            initiatorType: Rk
           }), null;
-          const Ye = function(ee, Pe) {
-            for (let Ne = ee.length - 1; Ne >= 0; Ne -= 1)
-              if (Pe(ee[Ne])) return ee[Ne]
-          }(ee.performance.getEntriesByName(Ne), (ee => Qy(ee) && ee.initiatorType === Pe && (xq(Me) || ee.startTime >= Me) && (xq(qe) || qe >= ee.startTime)));
-          return Ye || (yield new Promise((ee => setTimeout(ee, 50 * ye))), Xy(ee, Pe, Ne, Me, qe, ye + 1))
-        })), dy.apply(this, arguments)
+          const wk = function(kk, Rk) {
+            for (let jk = kk.length - 1; jk >= 0; jk -= 1)
+              if (Rk(kk[jk])) return kk[jk]
+          }(kk.performance.getEntriesByName(jk), (kk => AQ(kk) && kk.initiatorType === Rk && (CY(rk) || kk.startTime >= rk) && (CY(Yk) || Yk >= kk.startTime)));
+          return wk || (yield new Promise((kk => setTimeout(kk, 50 * Qk))), IQ(kk, Rk, jk, rk, Yk, Qk + 1))
+        })), dQ.apply(this, arguments)
       }
 
-      function Vy(ee) {
+      function lQ(kk) {
         let {
-          body: Pe,
-          options: Ne,
-          url: Me
-        } = ee;
-        if (mq(Pe)) return null;
+          body: Rk,
+          options: jk,
+          url: rk
+        } = kk;
+        if (LY(Rk)) return null;
         const {
-          hostname: qe,
-          isHostDenied: ye
-        } = oq(Me, Ne);
-        if (ye) return qe + " is in deny list";
-        if (Rq(Pe)) return Pe;
-        if ((ee => "u" > typeof Document && ee instanceof Document)(Pe)) return Pe.textContent;
-        if (Hq(Pe)) return function(ee) {
-          let Pe, Ne, Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "&";
-          const qe = [];
-          return pq(ee, (function(ee, Me) {
-            xq(ee) || xq(Me) || "undefined" === Me || (Pe = encodeURIComponent((ee => ee instanceof File)(ee) ? ee.name : ee.toString()), Ne = encodeURIComponent(Me), qe[qe.length] = Ne + "=" + Pe)
-          })), qe.join(Me)
-        }(Pe);
-        if (Qq(Pe)) try {
-          return JSON.stringify(Pe)
-        } catch (Pe) {
+          hostname: Yk,
+          isHostDenied: Qk
+        } = iY(rk, jk);
+        if (Qk) return Yk + " is in deny list";
+        if (EY(Rk)) return Rk;
+        if ((kk => "u" > typeof Document && kk instanceof Document)(Rk)) return Rk.textContent;
+        if (BY(Rk)) return function(kk) {
+          let Rk, jk, rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "&";
+          const Yk = [];
+          return tY(kk, (function(kk, rk) {
+            CY(kk) || CY(rk) || "undefined" === rk || (Rk = encodeURIComponent((kk => kk instanceof File)(kk) ? kk.name : kk.toString()), jk = encodeURIComponent(rk), Yk[Yk.length] = jk + "=" + Rk)
+          })), Yk.join(rk)
+        }(Rk);
+        if (AY(Rk)) try {
+          return JSON.stringify(Rk)
+        } catch (Rk) {
           return "[SessionReplay] Failed to stringify response object"
         }
-        return "[SessionReplay] Cannot read body of type " + toString.call(Pe)
+        return "[SessionReplay] Cannot read body of type " + toString.call(Rk)
       }
 
-      function Fy(ee, Pe) {
+      function SQ(kk, Rk) {
         let {
-          entry: Ne,
-          method: qe,
-          status: ye,
-          networkRequest: Ye,
-          isInitial: te,
-          start: le,
-          end: se,
-          url: Qe,
-          initiatorType: xe
-        } = Pe;
-        le = Ne ? Ne.startTime : le, se = Ne ? Ne.responseEnd : se;
-        const Re = Math.floor(Date.now() - ee.performance.now()),
-          Le = Math.floor(Re + (le || 0)),
-          me = [Me(Me({}, Ne ? JSON.parse(JSON.stringify(Ne.toJSON())) : {
-            name: Qe
+          entry: jk,
+          method: Yk,
+          status: Qk,
+          networkRequest: wk,
+          isInitial: Tk,
+          start: ck,
+          end: yk,
+          url: Uk,
+          initiatorType: Ak
+        } = Rk;
+        ck = jk ? jk.startTime : ck, yk = jk ? jk.responseEnd : yk;
+        const Ck = Math.floor(Date.now() - kk.performance.now()),
+          Ek = Math.floor(Ck + (ck || 0)),
+          Gk = [rk(rk({}, jk ? JSON.parse(JSON.stringify(jk.toJSON())) : {
+            name: Uk
           }), {}, {
-            startTime: xq(le) ? void 0 : Math.round(le),
-            endTime: xq(se) ? void 0 : Math.round(se),
-            timeOrigin: Re,
-            timestamp: Le,
-            method: qe,
-            initiatorType: xe || (Ne ? Ne.initiatorType : void 0),
-            status: ye,
-            requestHeaders: Ye.requestHeaders,
-            requestBody: Ye.requestBody,
-            responseHeaders: Ye.responseHeaders,
-            responseBody: Ye.responseBody,
-            isInitial: te
+            startTime: CY(ck) ? void 0 : Math.round(ck),
+            endTime: CY(yk) ? void 0 : Math.round(yk),
+            timeOrigin: Ck,
+            timestamp: Ek,
+            method: Yk,
+            initiatorType: Ak || (jk ? jk.initiatorType : void 0),
+            status: Qk,
+            requestHeaders: wk.requestHeaders,
+            requestBody: wk.requestBody,
+            responseHeaders: wk.responseHeaders,
+            responseBody: wk.responseBody,
+            isInitial: Tk
           })];
-        if ((ee => !Lq(ee) && ("navigation" === ee.entryType || "resource" === ee.entryType))(Ne))
-          for (const Me of Ne.serverTiming || []) me.push({
-            timeOrigin: Re,
-            timestamp: Le,
-            startTime: Math.round(Ne.startTime),
-            name: Me.name,
-            duration: Me.duration,
+        if ((kk => !GY(kk) && ("navigation" === kk.entryType || "resource" === kk.entryType))(jk))
+          for (const rk of jk.serverTiming || []) Gk.push({
+            timeOrigin: Ck,
+            timestamp: Ek,
+            startTime: Math.round(jk.startTime),
+            name: rk.name,
+            duration: rk.duration,
             entryType: "serverTiming"
           });
-        return me
+        return Gk
       }
-      const Sy = ["video/", "audio/"];
+      const qQ = ["video/", "audio/"];
 
-      function Zy(ee) {
-        return Qq(ee) && sq(ee.getReader) && sq(ee.tee)
+      function nQ(kk) {
+        return AY(kk) && UY(kk.getReader) && UY(kk.tee)
       }
-      const jy = "[SessionReplay] Timeout while trying to read body",
-        Ky = "[SessionReplay] Failed to read body";
+      const KQ = "[SessionReplay] Timeout while trying to read body",
+        aQ = "[SessionReplay] Failed to read body";
 
-      function zy(ee) {
-        return `${Ky}: ${ee}`
-      }
-
-      function Wy(ee) {
-        return `[SessionReplay] Body too large to record (> ${ee} bytes)`
+      function pQ(kk) {
+        return `${aQ}: ${kk}`
       }
 
-      function ky(ee, Pe) {
-        if (!Pe.streamNetworkBody) return function(ee) {
-          return new Promise((Pe => {
-            const Ne = setTimeout((() => Pe(jy)), 500);
+      function zQ(kk) {
+        return `[SessionReplay] Body too large to record (> ${kk} bytes)`
+      }
+
+      function FQ(kk, Rk) {
+        if (!Rk.streamNetworkBody) return function(kk) {
+          return new Promise((Rk => {
+            const jk = setTimeout((() => Rk(KQ)), 500);
             try {
-              ee.clone().text().then((ee => Pe(ee)), (ee => Pe(zy(ee)))).finally((() => clearTimeout(Ne)))
-            } catch (ee) {
-              clearTimeout(Ne), Pe(Ky)
+              kk.clone().text().then((kk => Rk(kk)), (kk => Rk(pQ(kk)))).finally((() => clearTimeout(jk)))
+            } catch (kk) {
+              clearTimeout(jk), Rk(aQ)
             }
           }))
-        }(ee);
-        const Ne = aq(Pe);
-        return function(ee, Pe) {
+        }(kk);
+        const jk = MY(Rk);
+        return function(kk, Rk) {
           try {
-            var Ne, Me;
-            const qe = null === (Ne = ee.headers) || void 0 === Ne || null === (Me = Ne.get) || void 0 === Me ? void 0 : Me.call(Ne, "content-length");
-            if (!qe) return !1;
-            const ye = parseInt(qe, 10);
-            return Number.isFinite(ye) && ye > Pe
-          } catch (ee) {
+            var jk, rk;
+            const Yk = null === (jk = kk.headers) || void 0 === jk || null === (rk = jk.get) || void 0 === rk ? void 0 : rk.call(jk, "content-length");
+            if (!Yk) return !1;
+            const Qk = parseInt(Yk, 10);
+            return Number.isFinite(Qk) && Qk > Rk
+          } catch (kk) {
             return !1
           }
-        }(ee, Ne) ? Promise.resolve(Wy(Ne)) : function(ee, Pe) {
-          return new Promise((Ne => {
-            let Me, qe = !1;
+        }(kk, jk) ? Promise.resolve(zQ(jk)) : function(kk, Rk) {
+          return new Promise((jk => {
+            let rk, Yk = !1;
 
-            function ye() {
+            function Qk() {
               try {
-                null == Me || Me.cancel().catch((() => {}))
-              } catch (ee) {}
+                null == rk || rk.cancel().catch((() => {}))
+              } catch (kk) {}
             }
 
-            function Ye(ee) {
-              qe || (qe = !0, clearTimeout(te), ye(), Ne(ee))
+            function wk(kk) {
+              Yk || (Yk = !0, clearTimeout(Tk), Qk(), jk(kk))
             }
-            const te = setTimeout((() => Ye(jy)), 500);
-            let le;
+            const Tk = setTimeout((() => wk(KQ)), 500);
+            let ck;
             try {
-              le = ee.clone()
-            } catch (ee) {
-              return void Ye(Ky)
+              ck = kk.clone()
+            } catch (kk) {
+              return void wk(aQ)
             }
-            const se = le.body;
-            if (!Zy(se) || "undefined" == typeof TextDecoder) {
+            const yk = ck.body;
+            if (!nQ(yk) || "undefined" == typeof TextDecoder) {
               try {
-                le.text().then((ee => Ye(ee)), (ee => Ye(zy(ee))))
-              } catch (ee) {
-                Ye(Ky)
+                ck.text().then((kk => wk(kk)), (kk => wk(pQ(kk))))
+              } catch (kk) {
+                wk(aQ)
               }
               return
             }
             try {
-              Me = se.getReader()
-            } catch (ee) {
-              return void Ye(Ky)
+              rk = yk.getReader()
+            } catch (kk) {
+              return void wk(aQ)
             }
-            const Qe = [];
-            let xe = 0;
-            ! function ee() {
-              Me.read().then((Ne => {
+            const Uk = [];
+            let Ak = 0;
+            ! function kk() {
+              rk.read().then((jk => {
                 let {
-                  done: Me,
-                  value: te
-                } = Ne;
-                if (qe) ye();
-                else if (Me) Ye((new TextDecoder).decode(function(ee, Pe) {
-                  const Ne = new Uint8Array(Pe);
-                  let Me = 0;
-                  for (const qe of ee) Ne.set(qe, Me), Me += qe.byteLength;
-                  return Ne
-                }(Qe, xe)));
+                  done: rk,
+                  value: Tk
+                } = jk;
+                if (Yk) Qk();
+                else if (rk) wk((new TextDecoder).decode(function(kk, Rk) {
+                  const jk = new Uint8Array(Rk);
+                  let rk = 0;
+                  for (const Yk of kk) jk.set(Yk, rk), rk += Yk.byteLength;
+                  return jk
+                }(Uk, Ak)));
                 else {
-                  if (te) {
-                    if (xe + te.byteLength > Pe) return void Ye(Wy(Pe));
-                    xe += te.byteLength, Qe.push(te)
+                  if (Tk) {
+                    if (Ak + Tk.byteLength > Rk) return void wk(zQ(Rk));
+                    Ak += Tk.byteLength, Uk.push(Tk)
                   }
-                  ee()
+                  kk()
                 }
-              }), (ee => Ye(zy(ee))))
+              }), (kk => wk(pQ(kk))))
             }()
           }))
-        }(ee, Ne)
+        }(kk, jk)
       }
 
-      function Dy(ee) {
-        return Jy.apply(this, arguments)
+      function HQ(kk) {
+        return ZQ.apply(this, arguments)
       }
 
-      function Jy() {
-        return (Jy = ye((function*(ee) {
+      function ZQ() {
+        return (ZQ = Qk((function*(kk) {
           let {
-            r: Pe,
-            options: Ne,
-            url: Me
-          } = ee;
+            r: Rk,
+            options: jk,
+            url: rk
+          } = kk;
           const {
-            hostname: qe,
-            isHostDenied: ye
-          } = oq(Me, Ne);
-          return ye ? Promise.resolve(qe + " is in deny list") : ky(Pe, Ne)
+            hostname: Yk,
+            isHostDenied: Qk
+          } = iY(rk, jk);
+          return Qk ? Promise.resolve(Yk + " is in deny list") : FQ(Rk, jk)
         }))).apply(this, arguments)
       }
 
-      function vy(ee) {
-        return py.apply(this, arguments)
+      function oQ(kk) {
+        return tQ.apply(this, arguments)
       }
 
-      function py() {
-        return (py = ye((function*(ee) {
+      function tQ() {
+        return (tQ = Qk((function*(kk) {
           let {
-            r: Pe,
-            options: Ne,
-            url: Me
-          } = ee;
-          const qe = function(ee) {
+            r: Rk,
+            options: jk,
+            url: rk
+          } = kk;
+          const Yk = function(kk) {
             let {
-              r: Pe,
-              options: Ne,
-              url: Me
-            } = ee;
-            var qe;
-            if ("chunked" === Pe.headers.get("Transfer-Encoding")) return "Chunked Transfer-Encoding is not supported";
-            const ye = null === (qe = Pe.headers.get("Content-Type")) || void 0 === qe ? void 0 : qe.toLowerCase(),
-              Ye = Sy.some((ee => null == ye ? void 0 : ye.startsWith(ee)));
-            if (ye && Ye) return `Content-Type ${ye} is not supported`;
+              r: Rk,
+              options: jk,
+              url: rk
+            } = kk;
+            var Yk;
+            if ("chunked" === Rk.headers.get("Transfer-Encoding")) return "Chunked Transfer-Encoding is not supported";
+            const Qk = null === (Yk = Rk.headers.get("Content-Type")) || void 0 === Yk ? void 0 : Yk.toLowerCase(),
+              wk = qQ.some((kk => null == Qk ? void 0 : Qk.startsWith(kk)));
+            if (Qk && wk) return `Content-Type ${Qk} is not supported`;
             const {
-              hostname: te,
-              isHostDenied: le
-            } = oq(Me, Ne);
-            return le ? te + " is in deny list" : null
+              hostname: Tk,
+              isHostDenied: ck
+            } = iY(rk, jk);
+            return ck ? Tk + " is in deny list" : null
           }({
-            r: Pe,
-            options: Ne,
-            url: Me
+            r: Rk,
+            options: jk,
+            url: rk
           });
-          return Lq(qe) ? ky(Pe, Ne) : Promise.resolve(qe)
+          return GY(Yk) ? FQ(Rk, jk) : Promise.resolve(Yk)
         }))).apply(this, arguments)
       }
-      let Ay = null;
+      let XQ = null;
 
-      function ny(ee, Pe, Ne) {
-        if (!("performance" in Pe)) return () => {};
-        if (Ay) return ly.warn("Network observer already initialised, doing nothing"), () => {};
-        const qe = Ne ? Object.assign({}, bq, Ne) : bq;
-        let Ye = !0,
-          te = !1;
-        const le = Pe => {
-            if (!Ye) return;
-            const Ne = [];
-            let ye = !1;
-            Pe.requests.forEach((ee => {
-              const Pe = "serverTiming" === ee.entryType;
-              if (Pe && ye) return;
-              let Me;
+      function xQ(kk, Rk, jk) {
+        if (!("performance" in Rk)) return () => {};
+        if (XQ) return yQ.warn("Network observer already initialised, doing nothing"), () => {};
+        const Yk = jk ? Object.assign({}, kQ, jk) : kQ;
+        let wk = !0,
+          Tk = !1;
+        const ck = Rk => {
+            if (!wk) return;
+            const jk = [];
+            let Qk = !1;
+            Rk.requests.forEach((kk => {
+              const Rk = "serverTiming" === kk.entryType;
+              if (Rk && Qk) return;
+              let rk;
               try {
-                Me = qe.maskRequestFn(ee)
-              } catch (ee) {
-                return te || (te = !0, ly.warn("Network capture masking callback failed; dropping the record. Further masking failures will not be logged for this observer.")), void(Pe || (ye = !0))
+                rk = Yk.maskRequestFn(kk)
+              } catch (kk) {
+                return Tk || (Tk = !0, yQ.warn("Network capture masking callback failed; dropping the record. Further masking failures will not be logged for this observer.")), void(Rk || (Qk = !0))
               }
-              Pe || (ye = !Me || (ee => !!ee && ty.has(ee))(Me)), Me && Ne.push(Me)
-            })), Ne.length > 0 && ee(Me(Me({}, Pe), {}, {
-              requests: Ne
+              Rk || (Qk = !rk || (kk => !!kk && cQ.has(kk))(rk)), rk && jk.push(rk)
+            })), jk.length > 0 && kk(rk(rk({}, Rk), {}, {
+              requests: jk
             }))
           },
-          se = function(ee, Pe, Ne) {
+          yk = function(kk, Rk, jk) {
             try {
-              ee({
-                requests: Ly(Pe, Ne).flatMap((ee => Fy(Pe, {
-                  entry: ee,
+              kk({
+                requests: GQ(Rk, jk).flatMap((kk => SQ(Rk, {
+                  entry: kk,
                   method: void 0,
                   status: void 0,
                   networkRequest: {},
@@ -5788,582 +5788,582 @@ export const modules = {
                 }))),
                 isInitial: !0
               })
-            } catch (ee) {
-              ly.error("Failed to capture initial performance entries for network capture", ee)
+            } catch (kk) {
+              yQ.error("Failed to capture initial performance entries for network capture", kk)
             }
-            const Me = Pe.PerformanceObserver,
-              qe = null == Me ? void 0 : Me.supportedEntryTypes;
-            if (!Me || !lq(qe)) return;
-            const ye = qe.filter((ee => Ne.performanceEntryTypeToObserve.includes(ee)));
-            if (!ye.length) return;
-            const Ye = new Me((Me => {
-              ee({
-                requests: Me.getEntries().filter((ee => sy(ee) || Qy(ee) && Ne.initiatorTypes.includes(ee.initiatorType) && (ee => !Ne.recordBody && !Ne.recordHeaders || "xmlhttprequest" !== ee.initiatorType && "fetch" !== ee.initiatorType)(ee))).flatMap((ee => Fy(Pe, {
-                  entry: ee,
+            const rk = Rk.PerformanceObserver,
+              Yk = null == rk ? void 0 : rk.supportedEntryTypes;
+            if (!rk || !yY(Yk)) return;
+            const Qk = Yk.filter((kk => jk.performanceEntryTypeToObserve.includes(kk)));
+            if (!Qk.length) return;
+            const wk = new rk((rk => {
+              kk({
+                requests: rk.getEntries().filter((kk => UQ(kk) || AQ(kk) && jk.initiatorTypes.includes(kk.initiatorType) && (kk => !jk.recordBody && !jk.recordHeaders || "xmlhttprequest" !== kk.initiatorType && "fetch" !== kk.initiatorType)(kk))).flatMap((kk => SQ(Rk, {
+                  entry: kk,
                   method: void 0,
                   status: void 0,
                   networkRequest: {}
                 })))
               })
             }));
-            return Ye.observe({
-              entryTypes: ye
+            return wk.observe({
+              entryTypes: Qk
             }), () => {
-              Ye.disconnect()
+              wk.disconnect()
             }
-          }(le, Pe, qe),
-          Qe = qe.recordHeaders || qe.recordBody;
-        if (!se && !Qe) return Ye = !1, xy;
-        let xe = () => {},
-          Re = () => {};
-        return Qe && (xe = function(ee, Pe, Ne) {
-          if (!Ne.initiatorTypes.includes("xmlhttprequest")) return () => {};
-          const Me = my("request", Ne.recordHeaders),
-            qe = my("response", Ne.recordHeaders),
-            ye = Tq(Pe.XMLHttpRequest.prototype, "open", (ye => function(Ye, te) {
-              let le = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
-                se = arguments.length > 3 ? arguments[3] : void 0,
-                Qe = arguments.length > 4 ? arguments[4] : void 0;
-              const xe = this;
+          }(ck, Rk, Yk),
+          Uk = Yk.recordHeaders || Yk.recordBody;
+        if (!yk && !Uk) return wk = !1, CQ;
+        let Ak = () => {},
+          Ck = () => {};
+        return Uk && (Ak = function(kk, Rk, jk) {
+          if (!jk.initiatorTypes.includes("xmlhttprequest")) return () => {};
+          const rk = LQ("request", jk.recordHeaders),
+            Yk = LQ("response", jk.recordHeaders),
+            Qk = fY(Rk.XMLHttpRequest.prototype, "open", (Qk => function(wk, Tk) {
+              let ck = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
+                yk = arguments.length > 3 ? arguments[3] : void 0,
+                Uk = arguments.length > 4 ? arguments[4] : void 0;
+              const Ak = this;
               try {
-                const ye = new Request(te),
-                  le = {};
-                let se, Qe;
-                const Re = {},
-                  Le = xe.setRequestHeader.bind(xe);
-                xe.setRequestHeader = (ee, Pe) => (Re[ee] = Pe, Le(ee, Pe)), Me && (le.requestHeaders = Re);
-                const me = xe.send.bind(xe);
-                xe.send = ee => (Hy({
+                const Qk = new Request(Tk),
+                  ck = {};
+                let yk, Uk;
+                const Ck = {},
+                  Ek = Ak.setRequestHeader.bind(Ak);
+                Ak.setRequestHeader = (kk, Rk) => (Ck[kk] = Rk, Ek(kk, Rk)), rk && (ck.requestHeaders = Ck);
+                const Gk = Ak.send.bind(Ak);
+                Ak.send = kk => (BQ({
                   type: "request",
-                  headers: Re,
-                  url: te,
-                  recordBody: Ne.recordBody
-                }) && (le.requestBody = Vy({
-                  body: ee,
-                  options: Ne,
-                  url: te
-                })), se = Pe.performance.now(), me(ee));
-                const he = () => {
-                    xe.removeEventListener("readystatechange", ue), xe.removeEventListener("error", he), xe.removeEventListener("abort", he), xe.removeEventListener("timeout", he)
+                  headers: Ck,
+                  url: Tk,
+                  recordBody: jk.recordBody
+                }) && (ck.requestBody = lQ({
+                  body: kk,
+                  options: jk,
+                  url: Tk
+                })), yk = Rk.performance.now(), Gk(kk));
+                const Lk = () => {
+                    Ak.removeEventListener("readystatechange", Dk), Ak.removeEventListener("error", Lk), Ak.removeEventListener("abort", Lk), Ak.removeEventListener("timeout", Lk)
                   },
-                  ue = () => {
-                    if (xe.readyState !== xe.DONE) return;
-                    he(), Qe = Pe.performance.now();
-                    const Me = {};
-                    xe.getAllResponseHeaders().trim().split(/[\r\n]+/).forEach((ee => {
-                      const Pe = ee.split(": "),
-                        Ne = Pe.shift(),
-                        qe = Pe.join(": ");
-                      Ne && (Me[Ne] = qe)
-                    })), qe && (le.responseHeaders = Me), Hy({
+                  Dk = () => {
+                    if (Ak.readyState !== Ak.DONE) return;
+                    Lk(), Uk = Rk.performance.now();
+                    const rk = {};
+                    Ak.getAllResponseHeaders().trim().split(/[\r\n]+/).forEach((kk => {
+                      const Rk = kk.split(": "),
+                        jk = Rk.shift(),
+                        Yk = Rk.join(": ");
+                      jk && (rk[jk] = Yk)
+                    })), Yk && (ck.responseHeaders = rk), BQ({
                       type: "response",
-                      headers: Me,
-                      url: te,
-                      recordBody: Ne.recordBody
-                    }) && (le.responseBody = Vy({
-                      body: xe.response,
-                      options: Ne,
-                      url: te
-                    })), Xy(Pe, "xmlhttprequest", ye.url, se, Qe).then((Ne => {
-                      ee({
-                        requests: Fy(Pe, {
-                          entry: Ne,
-                          method: Ye,
-                          status: null == xe ? void 0 : xe.status,
-                          networkRequest: le,
-                          start: se,
-                          end: Qe,
-                          url: te.toString(),
+                      headers: rk,
+                      url: Tk,
+                      recordBody: jk.recordBody
+                    }) && (ck.responseBody = lQ({
+                      body: Ak.response,
+                      options: jk,
+                      url: Tk
+                    })), IQ(Rk, "xmlhttprequest", Qk.url, yk, Uk).then((jk => {
+                      kk({
+                        requests: SQ(Rk, {
+                          entry: jk,
+                          method: wk,
+                          status: null == Ak ? void 0 : Ak.status,
+                          networkRequest: ck,
+                          start: yk,
+                          end: Uk,
+                          url: Tk.toString(),
                           initiatorType: "xmlhttprequest"
                         })
                       })
                     })).catch((() => {}))
                   };
-                xe.addEventListener("readystatechange", ue), xe.addEventListener("error", he), xe.addEventListener("abort", he), xe.addEventListener("timeout", he)
-              } catch (ee) {
-                ly.error("Failed to instrument XHR for network capture", ee)
+                Ak.addEventListener("readystatechange", Dk), Ak.addEventListener("error", Lk), Ak.addEventListener("abort", Lk), Ak.addEventListener("timeout", Lk)
+              } catch (kk) {
+                yQ.error("Failed to instrument XHR for network capture", kk)
               }
-              ye.call(xe, Ye, te.toString(), le, se, Qe)
+              Qk.call(Ak, wk, Tk.toString(), ck, yk, Uk)
             }));
           return () => {
-            ye()
+            Qk()
           }
-        }(le, Pe, qe), Re = !0 === qe.captureFetchSynchronously ? function(ee, Pe, Ne) {
-          if (!Ne.initiatorTypes.includes("fetch")) return () => {};
-          const Me = my("request", Ne.recordHeaders),
-            qe = my("response", Ne.recordHeaders),
-            Ye = Tq(Pe, "fetch", (Ye => function(te, le) {
-              let se;
+        }(ck, Rk, Yk), Ck = !0 === Yk.captureFetchSynchronously ? function(kk, Rk, jk) {
+          if (!jk.initiatorTypes.includes("fetch")) return () => {};
+          const rk = LQ("request", jk.recordHeaders),
+            Yk = LQ("response", jk.recordHeaders),
+            wk = fY(Rk, "fetch", (wk => function(Tk, ck) {
+              let yk;
               try {
-                se = new Request(te, le)
-              } catch (ee) {
-                ly.error("Failed to instrument fetch for network capture", ee);
+                yk = new Request(Tk, ck)
+              } catch (kk) {
+                yQ.error("Failed to instrument fetch for network capture", kk);
                 try {
-                  return Promise.resolve(Ye(te, le))
-                } catch (ee) {
-                  return new Promise(((Ne, Me) => Me(ee)))
+                  return Promise.resolve(wk(Tk, ck))
+                } catch (kk) {
+                  return new Promise(((jk, rk) => rk(kk)))
                 }
               }
-              const Qe = {};
-              let xe, Re;
-              const Le = ye((function*() {
+              const Uk = {};
+              let Ak, Ck;
+              const Ek = Qk((function*() {
                   try {
-                    const ee = {};
-                    se.headers.forEach(((Pe, Ne) => {
-                      ee[Ne] = Pe
-                    })), Me && (Qe.requestHeaders = ee), !Zy(null == le ? void 0 : le.body) && Hy({
+                    const kk = {};
+                    yk.headers.forEach(((Rk, jk) => {
+                      kk[jk] = Rk
+                    })), rk && (Uk.requestHeaders = kk), !nQ(null == ck ? void 0 : ck.body) && BQ({
                       type: "request",
-                      headers: ee,
-                      url: te,
-                      recordBody: Ne.recordBody
-                    }) && (Qe.requestBody = yield Dy({
-                      r: se,
-                      options: Ne,
-                      url: te
+                      headers: kk,
+                      url: Tk,
+                      recordBody: jk.recordBody
+                    }) && (Uk.requestBody = yield HQ({
+                      r: yk,
+                      options: jk,
+                      url: Tk
                     }))
-                  } catch (ee) {
-                    ly.error("Failed to record fetch request for network capture", ee)
+                  } catch (kk) {
+                    yQ.error("Failed to record fetch request for network capture", kk)
                   }
                 }))(),
-                me = (he = ye((function*(ee) {
+                Gk = (Lk = Qk((function*(kk) {
                   try {
-                    const Pe = {};
-                    ee.headers.forEach(((ee, Ne) => {
-                      Pe[Ne] = ee
-                    })), qe && (Qe.responseHeaders = Pe), Hy({
+                    const Rk = {};
+                    kk.headers.forEach(((kk, jk) => {
+                      Rk[jk] = kk
+                    })), Yk && (Uk.responseHeaders = Rk), BQ({
                       type: "response",
-                      headers: Pe,
-                      url: te,
-                      recordBody: Ne.recordBody
-                    }) && (Qe.responseBody = yield vy({
-                      r: ee,
-                      options: Ne,
-                      url: te
+                      headers: Rk,
+                      url: Tk,
+                      recordBody: jk.recordBody
+                    }) && (Uk.responseBody = yield oQ({
+                      r: kk,
+                      options: jk,
+                      url: Tk
                     }))
-                  } catch (ee) {
-                    ly.error("Failed to record fetch response for network capture", ee)
+                  } catch (kk) {
+                    yQ.error("Failed to record fetch response for network capture", kk)
                   }
-                })), function(ee) {
-                  return he.apply(this, arguments)
+                })), function(kk) {
+                  return Lk.apply(this, arguments)
                 });
-              var he;
+              var Lk;
               try {
-                xe = Pe.performance.now()
-              } catch (ee) {}
-              let ue;
+                Ak = Rk.performance.now()
+              } catch (kk) {}
+              let Dk;
               try {
-                ue = hy(te) ? Ye(se) : Ye(te, le)
-              } catch (ee) {
-                ue = new Promise(((Ne, Me) => Me(ee)))
+                Dk = DQ(Tk) ? wk(yk) : wk(Tk, ck)
+              } catch (kk) {
+                Dk = new Promise(((jk, rk) => rk(kk)))
               }
-              const He = Promise.resolve(ue).then((ee => {
+              const bk = Promise.resolve(Dk).then((kk => {
                 try {
-                  Re = Pe.performance.now()
-                } catch (ee) {}
+                  Ck = Rk.performance.now()
+                } catch (kk) {}
                 return {
                   status: "fulfilled",
-                  response: ee
+                  response: kk
                 }
-              }), (ee => ({
+              }), (kk => ({
                 status: "rejected",
-                error: ee
+                error: kk
               })));
-              return ye((function*() {
-                let Ne;
+              return Qk((function*() {
+                let jk;
                 try {
-                  yield Le;
-                  const ee = yield He;
-                  if ("rejected" === ee.status) throw ee.error;
-                  return Ne = ee.response, yield me(Ne), Ne
+                  yield Ek;
+                  const kk = yield bk;
+                  if ("rejected" === kk.status) throw kk.error;
+                  return jk = kk.response, yield Gk(jk), jk
                 } finally {
-                  (Me = Ne, Xy(Pe, "fetch", se.url, xe, Re).then((Ne => {
-                    ee({
-                      requests: Fy(Pe, {
-                        entry: Ne,
-                        method: se.method,
-                        status: null == Me ? void 0 : Me.status,
-                        networkRequest: Qe,
-                        start: xe,
-                        end: Re,
-                        url: se.url,
+                  (rk = jk, IQ(Rk, "fetch", yk.url, Ak, Ck).then((jk => {
+                    kk({
+                      requests: SQ(Rk, {
+                        entry: jk,
+                        method: yk.method,
+                        status: null == rk ? void 0 : rk.status,
+                        networkRequest: Uk,
+                        start: Ak,
+                        end: Ck,
+                        url: yk.url,
                         initiatorType: "fetch"
                       })
                     })
                   }))).catch((() => {}))
                 }
-                var Me
+                var rk
               }))()
             }));
           return () => {
-            Ye()
+            wk()
           }
-        }(le, Pe, qe) : function(ee, Pe, Ne) {
-          if (!Ne.initiatorTypes.includes("fetch")) return () => {};
-          const Me = my("request", Ne.recordHeaders),
-            qe = my("response", Ne.recordHeaders),
-            Ye = Tq(Pe, "fetch", (Ye => function() {
-              var te = ye((function*(ye, te) {
-                let le, se;
+        }(ck, Rk, Yk) : function(kk, Rk, jk) {
+          if (!jk.initiatorTypes.includes("fetch")) return () => {};
+          const rk = LQ("request", jk.recordHeaders),
+            Yk = LQ("response", jk.recordHeaders),
+            wk = fY(Rk, "fetch", (wk => function() {
+              var Tk = Qk((function*(Qk, Tk) {
+                let ck, yk;
                 try {
-                  le = new Request(ye, te)
-                } catch (ee) {
-                  return ly.error("Failed to instrument fetch for network capture", ee), Ye(ye, te)
+                  ck = new Request(Qk, Tk)
+                } catch (kk) {
+                  return yQ.error("Failed to instrument fetch for network capture", kk), wk(Qk, Tk)
                 }
-                const Qe = {};
-                let xe, Re;
+                const Uk = {};
+                let Ak, Ck;
                 try {
                   try {
-                    const ee = {};
-                    le.headers.forEach(((Pe, Ne) => {
-                      ee[Ne] = Pe
-                    })), Me && (Qe.requestHeaders = ee), !Zy(null == te ? void 0 : te.body) && Hy({
+                    const kk = {};
+                    ck.headers.forEach(((Rk, jk) => {
+                      kk[jk] = Rk
+                    })), rk && (Uk.requestHeaders = kk), !nQ(null == Tk ? void 0 : Tk.body) && BQ({
                       type: "request",
-                      headers: ee,
-                      url: ye,
-                      recordBody: Ne.recordBody
-                    }) && (Qe.requestBody = yield Dy({
-                      r: le,
-                      options: Ne,
-                      url: ye
+                      headers: kk,
+                      url: Qk,
+                      recordBody: jk.recordBody
+                    }) && (Uk.requestBody = yield HQ({
+                      r: ck,
+                      options: jk,
+                      url: Qk
                     }))
-                  } catch (ee) {
-                    ly.error("Failed to record fetch request for network capture", ee)
+                  } catch (kk) {
+                    yQ.error("Failed to record fetch request for network capture", kk)
                   }
-                  xe = Pe.performance.now(), se = hy(ye) ? yield Ye(le): yield Ye(ye, te), Re = Pe.performance.now();
+                  Ak = Rk.performance.now(), yk = DQ(Qk) ? yield wk(ck): yield wk(Qk, Tk), Ck = Rk.performance.now();
                   try {
-                    const ee = {};
-                    se.headers.forEach(((Pe, Ne) => {
-                      ee[Ne] = Pe
-                    })), qe && (Qe.responseHeaders = ee), Hy({
+                    const kk = {};
+                    yk.headers.forEach(((Rk, jk) => {
+                      kk[jk] = Rk
+                    })), Yk && (Uk.responseHeaders = kk), BQ({
                       type: "response",
-                      headers: ee,
-                      url: ye,
-                      recordBody: Ne.recordBody
-                    }) && (Qe.responseBody = yield vy({
-                      r: se,
-                      options: Ne,
-                      url: ye
+                      headers: kk,
+                      url: Qk,
+                      recordBody: jk.recordBody
+                    }) && (Uk.responseBody = yield oQ({
+                      r: yk,
+                      options: jk,
+                      url: Qk
                     }))
-                  } catch (ee) {
-                    ly.error("Failed to record fetch response for network capture", ee)
+                  } catch (kk) {
+                    yQ.error("Failed to record fetch response for network capture", kk)
                   }
-                  return se
+                  return yk
                 } finally {
-                  Xy(Pe, "fetch", le.url, xe, Re).then((Ne => {
-                    ee({
-                      requests: Fy(Pe, {
-                        entry: Ne,
-                        method: le.method,
-                        status: null == se ? void 0 : se.status,
-                        networkRequest: Qe,
-                        start: xe,
-                        end: Re,
-                        url: le.url,
+                  IQ(Rk, "fetch", ck.url, Ak, Ck).then((jk => {
+                    kk({
+                      requests: SQ(Rk, {
+                        entry: jk,
+                        method: ck.method,
+                        status: null == yk ? void 0 : yk.status,
+                        networkRequest: Uk,
+                        start: Ak,
+                        end: Ck,
+                        url: ck.url,
                         initiatorType: "fetch"
                       })
                     })
                   })).catch((() => {}))
                 }
               }));
-              return function(ee, Pe) {
-                return te.apply(this, arguments)
+              return function(kk, Rk) {
+                return Tk.apply(this, arguments)
               }
             }()));
           return () => {
-            Ye()
+            wk()
           }
-        }(le, Pe, qe)), Ay = () => {
-          Ye = !1, null == se || se(), xe(), Re(), Ay = null
-        }, Ay
+        }(ck, Rk, Yk)), XQ = () => {
+          wk = !1, null == yk || yk(), Ak(), Ck(), XQ = null
+        }, XQ
       }
-      const Uy = "$replay_override_sampling",
-        wy = "$replay_override_linked_flag",
-        Ey = "$replay_override_url_trigger",
-        Ty = "$replay_override_event_trigger",
-        oy = "$session_is_sampled",
-        gy = "$session_recording_url_trigger_activated_session",
-        Gy = "$session_recording_event_trigger_activated_session",
-        ry = "$posthog_sr_group_event_trigger_",
-        By = "$posthog_sr_group_url_trigger_",
-        Cy = "$sess_rec_flush_size",
-        fy = "$sdk_debug_replay_event_trigger_status",
-        Iy = "$sdk_debug_replay_linked_flag_trigger_status",
-        iy = "$sdk_debug_replay_matched_recording_trigger_groups",
-        Oy = "$sdk_debug_replay_pending_trigger_conditions",
-        cy = "$sdk_debug_replay_remote_trigger_matching_config",
-        ay = "$sdk_debug_replay_trigger_groups_count",
-        by = "$sdk_debug_replay_url_trigger_status",
-        eY = "$sdk_debug_rrweb_attached",
-        PY = "$sdk_debug_rrweb_start_attempted",
-        NY = "$session_recording_start_reason",
-        MY = "disabled",
-        qY = "sampled",
-        yY = "active",
-        YY = "buffering",
-        tY = "paused",
-        lY = "rrweb_error",
-        sY = "trigger_activated",
-        QY = "trigger_pending",
-        xY = "trigger_disabled";
+      const JQ = "$replay_override_sampling",
+        NQ = "$replay_override_linked_flag",
+        vQ = "$replay_override_url_trigger",
+        fQ = "$replay_override_event_trigger",
+        iQ = "$session_is_sampled",
+        VQ = "$session_recording_url_trigger_activated_session",
+        sQ = "$session_recording_event_trigger_activated_session",
+        uQ = "$posthog_sr_group_event_trigger_",
+        PQ = "$posthog_sr_group_url_trigger_",
+        mQ = "$sess_rec_flush_size",
+        hQ = "$sdk_debug_replay_event_trigger_status",
+        gQ = "$sdk_debug_replay_linked_flag_trigger_status",
+        eQ = "$sdk_debug_replay_matched_recording_trigger_groups",
+        WQ = "$sdk_debug_replay_pending_trigger_conditions",
+        OQ = "$sdk_debug_replay_remote_trigger_matching_config",
+        MQ = "$sdk_debug_replay_trigger_groups_count",
+        kw = "$sdk_debug_replay_url_trigger_status",
+        Rw = "$sdk_debug_rrweb_attached",
+        jw = "$sdk_debug_rrweb_start_attempted",
+        rw = "$session_recording_start_reason",
+        Yw = "disabled",
+        Qw = "sampled",
+        ww = "active",
+        Tw = "buffering",
+        yw = "paused",
+        Uw = "rrweb_error",
+        Aw = "trigger_activated",
+        Cw = "trigger_pending",
+        Ew = "trigger_disabled";
 
-      function RY(ee, Pe, Ne, Me, qe, ye) {
-        return 0 === Pe ? xY : (null == ee ? void 0 : ee.get_property(Ne ? Me + Ne : qe)) === ye ? sY : QY
+      function Gw(kk, Rk, jk, rk, Yk, Qk) {
+        return 0 === Rk ? Ew : (null == kk ? void 0 : kk.get_property(jk ? rk + jk : Yk)) === Qk ? Aw : Cw
       }
 
-      function LY(ee, Pe, Ne) {
-        return Pe.some((Pe => {
-          var Me;
-          return "regex" === Pe.matching && (null !== (Me = null == Ne ? void 0 : Ne.get(Pe.url)) && void 0 !== Me ? Me : new RegExp(Pe.url)).test(ee)
+      function Lw(kk, Rk, jk) {
+        return Rk.some((Rk => {
+          var rk;
+          return "regex" === Rk.matching && (null !== (rk = null == jk ? void 0 : jk.get(Rk.url)) && void 0 !== rk ? rk : new RegExp(Rk.url)).test(kk)
         }))
       }
 
-      function mY(ee) {
-        return ee.includes("trigger_activated") ? sY : ee.includes("trigger_pending") ? QY : xY
+      function Dw(kk) {
+        return kk.includes("trigger_activated") ? Aw : kk.includes("trigger_pending") ? Cw : Ew
       }
 
-      function hY(ee) {
-        const Pe = new Set(ee);
-        switch (Pe.delete(xY), Pe.size) {
+      function bw(kk) {
+        const Rk = new Set(kk);
+        switch (Rk.delete(Ew), Rk.size) {
           case 0:
-            return xY;
+            return Ew;
           case 1:
-            return Array.from(Pe)[0];
+            return Array.from(Rk)[0];
           default:
-            return QY
+            return Cw
         }
       }
-      var uY = class {
-          constructor(ee) {
-            this.q = ee
+      var Bw = class {
+          constructor(kk) {
+            this.q = kk
           }
-          triggerStatus(ee) {
-            return mY(this.q.map((Pe => Pe.triggerStatus(ee))))
+          triggerStatus(kk) {
+            return Dw(this.q.map((Rk => Rk.triggerStatus(kk))))
           }
-          triggerStatusNoSideEffects(ee) {
-            return mY(this.q.map((Pe => Pe.triggerStatusNoSideEffects(ee))))
-          }
-          stop() {
-            this.q.forEach((ee => ee.stop()))
-          }
-        },
-        HY = class {
-          constructor(ee) {
-            this.q = ee
-          }
-          triggerStatus(ee) {
-            return hY(this.q.map((Pe => Pe.triggerStatus(ee))))
-          }
-          triggerStatusNoSideEffects(ee) {
-            return hY(this.q.map((Pe => Pe.triggerStatusNoSideEffects(ee))))
+          triggerStatusNoSideEffects(kk) {
+            return Dw(this.q.map((Rk => Rk.triggerStatusNoSideEffects(kk))))
           }
           stop() {
-            this.q.forEach((ee => ee.stop()))
+            this.q.forEach((kk => kk.stop()))
           }
         },
-        XY = class {
+        Iw = class {
+          constructor(kk) {
+            this.q = kk
+          }
+          triggerStatus(kk) {
+            return bw(this.q.map((Rk => Rk.triggerStatus(kk))))
+          }
+          triggerStatusNoSideEffects(kk) {
+            return bw(this.q.map((Rk => Rk.triggerStatusNoSideEffects(kk))))
+          }
+          stop() {
+            this.q.forEach((kk => kk.stop()))
+          }
+        },
+        dw = class {
           triggerStatus() {
             return this.triggerStatusNoSideEffects()
           }
           triggerStatusNoSideEffects() {
-            return sY
+            return Aw
           }
           stop() {}
         };
-      const dY = ee => "sessionRecording" in ee;
-      var VY = class {
-          constructor(ee, Pe) {
-            this._instance = ee, this.j = [], this.B = [], this.H = new Map, this.U = new Map, this.W = "", this.urlBlocked = !1, this.V = Pe
+      const lw = kk => "sessionRecording" in kk;
+      var Sw = class {
+          constructor(kk, Rk) {
+            this._instance = kk, this.j = [], this.B = [], this.H = new Map, this.U = new Map, this.W = "", this.urlBlocked = !1, this.V = Rk
           }
-          onConfig(ee) {
-            var Pe, Ne;
-            this.j = (dY(ee) ? Qq(ee.sessionRecording) ? null === (Pe = ee.sessionRecording) || void 0 === Pe ? void 0 : Pe.urlTriggers : [] : null == ee ? void 0 : ee.urlTriggers) || [], this.B = (dY(ee) ? Qq(ee.sessionRecording) ? null === (Ne = ee.sessionRecording) || void 0 === Ne ? void 0 : Ne.urlBlocklist : [] : null == ee ? void 0 : ee.urlBlocklist) || [], this.G()
+          onConfig(kk) {
+            var Rk, jk;
+            this.j = (lw(kk) ? AY(kk.sessionRecording) ? null === (Rk = kk.sessionRecording) || void 0 === Rk ? void 0 : Rk.urlTriggers : [] : null == kk ? void 0 : kk.urlTriggers) || [], this.B = (lw(kk) ? AY(kk.sessionRecording) ? null === (jk = kk.sessionRecording) || void 0 === jk ? void 0 : jk.urlBlocklist : [] : null == kk ? void 0 : kk.urlBlocklist) || [], this.G()
           }
           G() {
             this.H.clear(), this.U.clear();
-            for (const ee of this.j)
-              if ("regex" === ee.matching && !this.H.has(ee.url)) try {
-                this.H.set(ee.url, new RegExp(ee.url))
-              } catch (Pe) {
-                Jq.error("Invalid URL trigger regex pattern:", ee.url, Pe)
+            for (const kk of this.j)
+              if ("regex" === kk.matching && !this.H.has(kk.url)) try {
+                this.H.set(kk.url, new RegExp(kk.url))
+              } catch (Rk) {
+                ZY.error("Invalid URL trigger regex pattern:", kk.url, Rk)
               }
-            for (const ee of this.B)
-              if ("regex" === ee.matching && !this.U.has(ee.url)) try {
-                this.U.set(ee.url, new RegExp(ee.url))
-              } catch (Pe) {
-                Jq.error("Invalid URL blocklist regex pattern:", ee.url, Pe)
+            for (const kk of this.B)
+              if ("regex" === kk.matching && !this.U.has(kk.url)) try {
+                this.U.set(kk.url, new RegExp(kk.url))
+              } catch (Rk) {
+                ZY.error("Invalid URL blocklist regex pattern:", kk.url, Rk)
               }
           }
-          onRemoteConfig(ee) {
-            this.onConfig(ee)
+          onRemoteConfig(kk) {
+            this.onConfig(kk)
           }
-          Z(ee) {
-            return RY(this._instance, this.j.length, this.V, By, gy, ee)
+          Z(kk) {
+            return Gw(this._instance, this.j.length, this.V, PQ, VQ, kk)
           }
-          triggerStatus(ee) {
-            const Pe = this.triggerStatusNoSideEffects(ee);
+          triggerStatus(kk) {
+            const Rk = this.triggerStatusNoSideEffects(kk);
             return this._instance.register_for_session({
-              [by]: Pe
-            }), Pe
+              [kw]: Rk
+            }), Rk
           }
-          triggerStatusNoSideEffects(ee) {
-            return this.Z(ee)
+          triggerStatusNoSideEffects(kk) {
+            return this.Z(kk)
           }
           isCurrentUrlBlocked() {
-            const ee = gq(this._instance);
-            if (!ee) return !1;
+            const kk = VY(this._instance);
+            if (!kk) return !1;
             try {
-              return LY(ee, this.B, this.U)
-            } catch (ee) {
+              return Lw(kk, this.B, this.U)
+            } catch (kk) {
               return !0
             }
           }
-          checkUrlBlocklist(ee, Pe) {
-            const Ne = gq(this._instance);
-            if (!Ne) return;
-            if (Ne === this.W) return;
-            this.W = Ne;
-            const Me = this.urlBlocked,
-              qe = LY(Ne, this.B, this.U);
-            Me && qe || (qe && !Me ? ee() : !qe && Me && Pe())
+          checkUrlBlocklist(kk, Rk) {
+            const jk = VY(this._instance);
+            if (!jk) return;
+            if (jk === this.W) return;
+            this.W = jk;
+            const rk = this.urlBlocked,
+              Yk = Lw(jk, this.B, this.U);
+            rk && Yk || (Yk && !rk ? kk() : !Yk && rk && Rk())
           }
-          checkUrlTriggerConditions(ee, Pe, Ne, Me) {
-            const qe = gq(this._instance);
-            if (!qe) return;
-            if (qe === this.W) return;
-            this.W = qe;
-            const ye = this.urlBlocked,
-              Ye = LY(qe, this.B, this.U);
-            Ye && !ye ? ee() : !Ye && ye && Pe();
-            const te = this.Z(Me) === sY,
-              le = LY(qe, this.j, this.H);
-            !te && le && Ne("url", qe)
+          checkUrlTriggerConditions(kk, Rk, jk, rk) {
+            const Yk = VY(this._instance);
+            if (!Yk) return;
+            if (Yk === this.W) return;
+            this.W = Yk;
+            const Qk = this.urlBlocked,
+              wk = Lw(Yk, this.B, this.U);
+            wk && !Qk ? kk() : !wk && Qk && Rk();
+            const Tk = this.Z(rk) === Aw,
+              ck = Lw(Yk, this.j, this.H);
+            !Tk && ck && jk("url", Yk)
           }
           stop() {
             this.W = ""
           }
         },
-        FY = class {
-          constructor(ee) {
-            this._instance = ee, this.linkedFlag = null, this.linkedFlagSeen = !1, this.J = () => {}
+        qw = class {
+          constructor(kk) {
+            this._instance = kk, this.linkedFlag = null, this.linkedFlagSeen = !1, this.J = () => {}
           }
           triggerStatus() {
-            const ee = this.triggerStatusNoSideEffects();
+            const kk = this.triggerStatusNoSideEffects();
             return this._instance.register_for_session({
-              [Iy]: ee
-            }), ee
+              [gQ]: kk
+            }), kk
           }
           triggerStatusNoSideEffects() {
-            let ee = QY;
-            return mq(this.linkedFlag) && (ee = xY), this.linkedFlagSeen && (ee = sY), ee
+            let kk = Cw;
+            return LY(this.linkedFlag) && (kk = Ew), this.linkedFlagSeen && (kk = Aw), kk
           }
-          onConfig(ee, Pe) {
-            var Ne;
-            if (this.linkedFlag = (dY(ee) ? Qq(ee.sessionRecording) ? null === (Ne = ee.sessionRecording) || void 0 === Ne ? void 0 : Ne.linkedFlag : null : null == ee ? void 0 : ee.linkedFlag) || null, !mq(this.linkedFlag) && !this.linkedFlagSeen) {
-              const ee = Rq(this.linkedFlag) ? this.linkedFlag : this.linkedFlag.flag,
-                Ne = Rq(this.linkedFlag) ? null : this.linkedFlag.variant;
-              this.J = this._instance.onFeatureFlags(((Me, qe) => {
-                let ye = !1;
-                if (Qq(qe) && ee in qe) {
-                  const Pe = qe[ee];
-                  ye = uq(Pe) ? !0 === Pe : Ne ? Pe === Ne : !!Pe
+          onConfig(kk, Rk) {
+            var jk;
+            if (this.linkedFlag = (lw(kk) ? AY(kk.sessionRecording) ? null === (jk = kk.sessionRecording) || void 0 === jk ? void 0 : jk.linkedFlag : null : null == kk ? void 0 : kk.linkedFlag) || null, !LY(this.linkedFlag) && !this.linkedFlagSeen) {
+              const kk = EY(this.linkedFlag) ? this.linkedFlag : this.linkedFlag.flag,
+                jk = EY(this.linkedFlag) ? null : this.linkedFlag.variant;
+              this.J = this._instance.onFeatureFlags(((rk, Yk) => {
+                let Qk = !1;
+                if (AY(Yk) && kk in Yk) {
+                  const Rk = Yk[kk];
+                  Qk = bY(Rk) ? !0 === Rk : jk ? Rk === jk : !!Rk
                 }
-                const Ye = ye && !this.linkedFlagSeen;
-                this.linkedFlagSeen = ye, Ye && Pe(ee, Ne)
+                const wk = Qk && !this.linkedFlagSeen;
+                this.linkedFlagSeen = Qk, wk && Rk(kk, jk)
               }))
             }
           }
-          onRemoteConfig(ee, Pe) {
-            this.onConfig(ee, Pe)
+          onRemoteConfig(kk, Rk) {
+            this.onConfig(kk, Rk)
           }
           stop() {
             this.J()
           }
         },
-        SY = class {
-          constructor(ee, Pe) {
-            this._instance = ee, this.K = [], this.V = Pe
+        nw = class {
+          constructor(kk, Rk) {
+            this._instance = kk, this.K = [], this.V = Rk
           }
-          onConfig(ee) {
-            var Pe;
-            this.K = (dY(ee) ? Qq(ee.sessionRecording) ? null === (Pe = ee.sessionRecording) || void 0 === Pe ? void 0 : Pe.eventTriggers : [] : null == ee ? void 0 : ee.eventTriggers) || []
+          onConfig(kk) {
+            var Rk;
+            this.K = (lw(kk) ? AY(kk.sessionRecording) ? null === (Rk = kk.sessionRecording) || void 0 === Rk ? void 0 : Rk.eventTriggers : [] : null == kk ? void 0 : kk.eventTriggers) || []
           }
-          onRemoteConfig(ee) {
-            this.onConfig(ee)
+          onRemoteConfig(kk) {
+            this.onConfig(kk)
           }
-          X(ee) {
-            return RY(this._instance, this.K.length, this.V, ry, Gy, ee)
+          X(kk) {
+            return Gw(this._instance, this.K.length, this.V, uQ, sQ, kk)
           }
-          triggerStatus(ee) {
-            const Pe = this.triggerStatusNoSideEffects(ee);
+          triggerStatus(kk) {
+            const Rk = this.triggerStatusNoSideEffects(kk);
             return this._instance.register_for_session({
-              [fy]: Pe
-            }), Pe
+              [hQ]: Rk
+            }), Rk
           }
-          triggerStatusNoSideEffects(ee) {
-            return this.X(ee)
+          triggerStatusNoSideEffects(kk) {
+            return this.X(kk)
           }
-          checkEventTriggerConditions(ee, Pe, Ne) {
+          checkEventTriggerConditions(kk, Rk, jk) {
             if (0 === this.K.length) return;
-            const Me = this.X(Ne) === sY,
-              qe = this.K.includes(ee);
-            !Me && qe && Pe("event", ee)
+            const rk = this.X(jk) === Aw,
+              Yk = this.K.includes(kk);
+            !rk && Yk && Rk("event", kk)
           }
           stop() {}
         },
-        ZY = class {
-          constructor(ee, Pe, Ne) {
-            if (this._instance = ee, this.group = Pe, this.Y = new VY(ee, Pe.id), this.tt = new SY(ee, Pe.id), this.et = new FY(ee), Pe.conditions.events && Pe.conditions.events.length > 0 || Pe.conditions.urls && Pe.conditions.urls.length > 0 || Pe.conditions.flag) {
-              const ee = (Pe.conditions.events || []).map((ee => ee.name)),
-                Me = {
-                  urlTriggers: Pe.conditions.urls || [],
-                  eventTriggers: ee,
-                  linkedFlag: Pe.conditions.flag || null,
+        Kw = class {
+          constructor(kk, Rk, jk) {
+            if (this._instance = kk, this.group = Rk, this.Y = new Sw(kk, Rk.id), this.tt = new nw(kk, Rk.id), this.et = new qw(kk), Rk.conditions.events && Rk.conditions.events.length > 0 || Rk.conditions.urls && Rk.conditions.urls.length > 0 || Rk.conditions.flag) {
+              const kk = (Rk.conditions.events || []).map((kk => kk.name)),
+                rk = {
+                  urlTriggers: Rk.conditions.urls || [],
+                  eventTriggers: kk,
+                  linkedFlag: Rk.conditions.flag || null,
                   urlBlocklist: []
                 };
-              this.Y.onConfig(Me), this.tt.onConfig(Me), this.et.onConfig(Me, Ne);
-              const qe = [this.tt, this.Y, this.et];
-              this.nt = "any" === Pe.conditions.matchType ? new uY(qe) : new HY(qe)
-            } else this.nt = new XY
+              this.Y.onConfig(rk), this.tt.onConfig(rk), this.et.onConfig(rk, jk);
+              const Yk = [this.tt, this.Y, this.et];
+              this.nt = "any" === Rk.conditions.matchType ? new Bw(Yk) : new Iw(Yk)
+            } else this.nt = new dw
           }
-          triggerStatus(ee) {
-            return this.nt.triggerStatus(ee)
+          triggerStatus(kk) {
+            return this.nt.triggerStatus(kk)
           }
-          triggerStatusNoSideEffects(ee) {
-            return this.nt.triggerStatusNoSideEffects(ee)
+          triggerStatusNoSideEffects(kk) {
+            return this.nt.triggerStatusNoSideEffects(kk)
           }
-          getPendingTriggerConditions(ee) {
-            return "trigger_pending" !== this.triggerStatusNoSideEffects(ee) ? [] : [{
+          getPendingTriggerConditions(kk) {
+            return "trigger_pending" !== this.triggerStatusNoSideEffects(kk) ? [] : [{
               label: "URL condition not matched",
-              status: this.Y.triggerStatusNoSideEffects(ee)
+              status: this.Y.triggerStatusNoSideEffects(kk)
             }, {
               label: "event condition not matched",
-              status: this.tt.triggerStatusNoSideEffects(ee)
+              status: this.tt.triggerStatusNoSideEffects(kk)
             }, {
               label: "linked flag condition not matched",
               status: this.et.triggerStatusNoSideEffects()
-            }].filter((ee => {
+            }].filter((kk => {
               let {
-                status: Pe
-              } = ee;
-              return Pe === QY
-            })).map((ee => {
+                status: Rk
+              } = kk;
+              return Rk === Cw
+            })).map((kk => {
               let {
-                label: Pe
-              } = ee;
-              return Pe
+                label: Rk
+              } = kk;
+              return Rk
             }))
           }
-          checkEventTriggerConditions(ee, Pe, Ne) {
-            this.tt.checkEventTriggerConditions(ee, Pe, Ne)
+          checkEventTriggerConditions(kk, Rk, jk) {
+            this.tt.checkEventTriggerConditions(kk, Rk, jk)
           }
-          checkUrlTriggerConditions(ee, Pe, Ne, Me) {
-            this.Y.checkUrlTriggerConditions(ee, Pe, Ne, Me)
+          checkUrlTriggerConditions(kk, Rk, jk, rk) {
+            this.Y.checkUrlTriggerConditions(kk, Rk, jk, rk)
           }
-          activateTrigger(ee, Pe) {
-            var Ne;
-            const Me = "url" === ee ? By + this.group.id : ry + this.group.id;
-            null === (Ne = this._instance.persistence) || void 0 === Ne || Ne.register({
-              [Me]: Pe
+          activateTrigger(kk, Rk) {
+            var jk;
+            const rk = "url" === kk ? PQ + this.group.id : uQ + this.group.id;
+            null === (jk = this._instance.persistence) || void 0 === jk || jk.register({
+              [rk]: Rk
             })
           }
           stop() {
@@ -6371,368 +6371,368 @@ export const modules = {
           }
         };
 
-      function jY(ee) {
-        if (ee.rrwebError) return lY;
-        if (!ee.receivedFlags) return YY;
-        if (!ee.isRecordingEnabled) return MY;
-        if (ee.urlTriggerMatching.urlBlocked) return tY;
-        const Pe = !0 === ee.isSampled,
-          Ne = new uY([ee.eventTriggerMatching, ee.urlTriggerMatching, ee.linkedFlagMatching]).triggerStatus(ee.sessionId);
-        return Pe ? qY : "trigger_activated" === Ne ? yY : "trigger_pending" === Ne ? YY : !1 === ee.isSampled ? MY : yY
+      function aw(kk) {
+        if (kk.rrwebError) return Uw;
+        if (!kk.receivedFlags) return Tw;
+        if (!kk.isRecordingEnabled) return Yw;
+        if (kk.urlTriggerMatching.urlBlocked) return yw;
+        const Rk = !0 === kk.isSampled,
+          jk = new Bw([kk.eventTriggerMatching, kk.urlTriggerMatching, kk.linkedFlagMatching]).triggerStatus(kk.sessionId);
+        return Rk ? Qw : "trigger_activated" === jk ? ww : "trigger_pending" === jk ? Tw : !1 === kk.isSampled ? Yw : ww
       }
 
-      function KY(ee) {
-        if (ee.rrwebError) return lY;
-        if (!ee.receivedFlags) return YY;
-        if (!ee.isRecordingEnabled) return MY;
-        if (ee.urlTriggerMatching.urlBlocked) return tY;
-        const Pe = new HY([ee.eventTriggerMatching, ee.urlTriggerMatching, ee.linkedFlagMatching]).triggerStatus(ee.sessionId),
-          Ne = Pe !== xY,
-          Me = uq(ee.isSampled);
-        return Ne && "trigger_pending" === Pe ? YY : Ne && "trigger_disabled" === Pe || Me && !ee.isSampled ? MY : !0 === ee.isSampled ? qY : yY
+      function pw(kk) {
+        if (kk.rrwebError) return Uw;
+        if (!kk.receivedFlags) return Tw;
+        if (!kk.isRecordingEnabled) return Yw;
+        if (kk.urlTriggerMatching.urlBlocked) return yw;
+        const Rk = new Iw([kk.eventTriggerMatching, kk.urlTriggerMatching, kk.linkedFlagMatching]).triggerStatus(kk.sessionId),
+          jk = Rk !== Ew,
+          rk = bY(kk.isSampled);
+        return jk && "trigger_pending" === Rk ? Tw : jk && "trigger_disabled" === Rk || rk && !kk.isSampled ? Yw : !0 === kk.isSampled ? Qw : ww
       }
 
-      function zY() {
-        const ee = [];
-        return function(Pe, Ne) {
-          if (Qq(Ne) || lq(Ne)) {
-            for (; ee.length > 0 && ee[ee.length - 1] !== this;) ee.pop();
-            return ee.includes(Ne) ? "[Circular]" : (ee.push(Ne), Ne)
+      function zw() {
+        const kk = [];
+        return function(Rk, jk) {
+          if (AY(jk) || yY(jk)) {
+            for (; kk.length > 0 && kk[kk.length - 1] !== this;) kk.pop();
+            return kk.includes(jk) ? "[Circular]" : (kk.push(jk), jk)
           }
-          return Ne
+          return jk
         }
       }
 
-      function WY(ee) {
+      function Fw(kk) {
         try {
-          const Pe = JSON.stringify(ee, zY());
-          return Pe ? new Blob([Pe]).size : 0
-        } catch (ee) {
+          const Rk = JSON.stringify(kk, zw());
+          return Rk ? new Blob([Rk]).size : 0
+        } catch (kk) {
           return -1
         }
       }
 
-      function kY(ee) {
-        if (Lq(ee)) return 4;
-        if (xq(ee)) return 0;
-        switch (typeof ee) {
+      function Hw(kk) {
+        if (GY(kk)) return 4;
+        if (CY(kk)) return 0;
+        switch (typeof kk) {
           case "string":
-            return ee.length + 2;
+            return kk.length + 2;
           case "number":
-            return String(ee).length;
+            return String(kk).length;
           case "boolean":
-            return ee ? 4 : 5;
+            return kk ? 4 : 5;
           case "object": {
-            if (lq(ee)) {
-              let Pe = 2;
-              for (let Ne = 0; ee.length > Ne; Ne++) {
-                Ne > 0 && (Pe += 1);
-                const Me = ee[Ne];
-                Pe += xq(Me) || Lq(Me) ? 4 : kY(Me)
+            if (yY(kk)) {
+              let Rk = 2;
+              for (let jk = 0; kk.length > jk; jk++) {
+                jk > 0 && (Rk += 1);
+                const rk = kk[jk];
+                Rk += CY(rk) || GY(rk) ? 4 : Hw(rk)
               }
-              return Pe
+              return Rk
             }
-            const Pe = ee;
-            let Ne = 2,
-              Me = !0;
-            for (const ee in Pe) {
-              if (!{}.hasOwnProperty.call(Pe, ee)) continue;
-              const qe = Pe[ee];
-              xq(qe) || (Me || (Ne += 1), Me = !1, Ne += ee.length + 3 + kY(qe))
+            const Rk = kk;
+            let jk = 2,
+              rk = !0;
+            for (const kk in Rk) {
+              if (!{}.hasOwnProperty.call(Rk, kk)) continue;
+              const Yk = Rk[kk];
+              CY(Yk) || (rk || (jk += 1), rk = !1, jk += kk.length + 3 + Hw(Yk))
             }
-            return Ne
+            return jk
           }
           default:
             return 0
         }
       }
 
-      function DY(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 6606028.8;
-        if (ee.size >= Pe && ee.data.length > 1) {
-          const Pe = Math.floor(ee.data.length / 2),
-            Ne = ee.sizes.slice(0, Pe),
-            Me = ee.sizes.slice(Pe);
-          return [DY({
-            size: Ne.reduce(((ee, Pe) => ee + Pe), 0),
-            data: ee.data.slice(0, Pe),
-            sizes: Ne,
-            sessionId: ee.sessionId,
-            windowId: ee.windowId
-          }), DY({
-            size: Me.reduce(((ee, Pe) => ee + Pe), 0),
-            data: ee.data.slice(Pe),
-            sizes: Me,
-            sessionId: ee.sessionId,
-            windowId: ee.windowId
-          })].flatMap((ee => ee))
+      function Zw(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 6606028.8;
+        if (kk.size >= Rk && kk.data.length > 1) {
+          const Rk = Math.floor(kk.data.length / 2),
+            jk = kk.sizes.slice(0, Rk),
+            rk = kk.sizes.slice(Rk);
+          return [Zw({
+            size: jk.reduce(((kk, Rk) => kk + Rk), 0),
+            data: kk.data.slice(0, Rk),
+            sizes: jk,
+            sessionId: kk.sessionId,
+            windowId: kk.windowId
+          }), Zw({
+            size: rk.reduce(((kk, Rk) => kk + Rk), 0),
+            data: kk.data.slice(Rk),
+            sizes: rk,
+            sessionId: kk.sessionId,
+            windowId: kk.windowId
+          })].flatMap((kk => kk))
         }
-        return [ee]
+        return [kk]
       }
-      var JY = Uint8Array,
-        vY = Uint16Array,
-        pY = Uint32Array,
-        AY = new JY([0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 0, 0, 0, 0]),
-        nY = new JY([0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 13, 0, 0]),
-        UY = new JY([16, 17, 18, 0, 8, 7, 9, 6, 10, 5, 11, 4, 12, 3, 13, 2, 14, 1, 15]),
-        wY = function(ee, Pe) {
-          for (var Ne = new vY(31), Me = 0; 31 > Me; ++Me) Ne[Me] = Pe += 1 << ee[Me - 1];
-          var qe = new pY(Ne[30]);
-          for (Me = 1; 30 > Me; ++Me)
-            for (var ye = Ne[Me]; Ne[Me + 1] > ye; ++ye) qe[ye] = ye - Ne[Me] << 5 | Me;
-          return [Ne, qe]
+      var ow = Uint8Array,
+        tw = Uint16Array,
+        Xw = Uint32Array,
+        xw = new ow([0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 0, 0, 0, 0]),
+        Jw = new ow([0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 13, 0, 0]),
+        Nw = new ow([16, 17, 18, 0, 8, 7, 9, 6, 10, 5, 11, 4, 12, 3, 13, 2, 14, 1, 15]),
+        vw = function(kk, Rk) {
+          for (var jk = new tw(31), rk = 0; 31 > rk; ++rk) jk[rk] = Rk += 1 << kk[rk - 1];
+          var Yk = new Xw(jk[30]);
+          for (rk = 1; 30 > rk; ++rk)
+            for (var Qk = jk[rk]; jk[rk + 1] > Qk; ++Qk) Yk[Qk] = Qk - jk[rk] << 5 | rk;
+          return [jk, Yk]
         },
-        EY = wY(AY, 2),
-        TY = EY[1];
-      EY[0][28] = 258, TY[258] = 28;
-      for (var oY = wY(nY, 0)[1], gY = new vY(32768), GY = 0; 32768 > GY; ++GY) {
-        var rY = (43690 & GY) >>> 1 | (21845 & GY) << 1;
-        gY[GY] = ((65280 & (rY = (61680 & (rY = (52428 & rY) >>> 2 | (13107 & rY) << 2)) >>> 4 | (3855 & rY) << 4)) >>> 8 | (255 & rY) << 8) >>> 1
+        fw = vw(xw, 2),
+        iw = fw[1];
+      fw[0][28] = 258, iw[258] = 28;
+      for (var Vw = vw(Jw, 0)[1], sw = new tw(32768), uw = 0; 32768 > uw; ++uw) {
+        var Pw = (43690 & uw) >>> 1 | (21845 & uw) << 1;
+        sw[uw] = ((65280 & (Pw = (61680 & (Pw = (52428 & Pw) >>> 2 | (13107 & Pw) << 2)) >>> 4 | (3855 & Pw) << 4)) >>> 8 | (255 & Pw) << 8) >>> 1
       }
-      var BY = function(ee, Pe, Ne) {
-          for (var Me = ee.length, qe = 0, ye = new vY(Pe); Me > qe; ++qe) ++ye[ee[qe] - 1];
-          var Ye, te = new vY(Pe);
-          for (qe = 0; Pe > qe; ++qe) te[qe] = te[qe - 1] + ye[qe - 1] << 1;
-          if (Ne) {
-            Ye = new vY(1 << Pe);
-            var le = 15 - Pe;
-            for (qe = 0; Me > qe; ++qe)
-              if (ee[qe])
-                for (var se = qe << 4 | ee[qe], Qe = Pe - ee[qe], xe = te[ee[qe] - 1]++ << Qe, Re = xe | (1 << Qe) - 1; Re >= xe; ++xe) Ye[gY[xe] >>> le] = se
+      var mw = function(kk, Rk, jk) {
+          for (var rk = kk.length, Yk = 0, Qk = new tw(Rk); rk > Yk; ++Yk) ++Qk[kk[Yk] - 1];
+          var wk, Tk = new tw(Rk);
+          for (Yk = 0; Rk > Yk; ++Yk) Tk[Yk] = Tk[Yk - 1] + Qk[Yk - 1] << 1;
+          if (jk) {
+            wk = new tw(1 << Rk);
+            var ck = 15 - Rk;
+            for (Yk = 0; rk > Yk; ++Yk)
+              if (kk[Yk])
+                for (var yk = Yk << 4 | kk[Yk], Uk = Rk - kk[Yk], Ak = Tk[kk[Yk] - 1]++ << Uk, Ck = Ak | (1 << Uk) - 1; Ck >= Ak; ++Ak) wk[sw[Ak] >>> ck] = yk
           } else
-            for (Ye = new vY(Me), qe = 0; Me > qe; ++qe) Ye[qe] = gY[te[ee[qe] - 1]++] >>> 15 - ee[qe];
-          return Ye
+            for (wk = new tw(rk), Yk = 0; rk > Yk; ++Yk) wk[Yk] = sw[Tk[kk[Yk] - 1]++] >>> 15 - kk[Yk];
+          return wk
         },
-        CY = new JY(288);
-      for (GY = 0; 144 > GY; ++GY) CY[GY] = 8;
-      for (GY = 144; 256 > GY; ++GY) CY[GY] = 9;
-      for (GY = 256; 280 > GY; ++GY) CY[GY] = 7;
-      for (GY = 280; 288 > GY; ++GY) CY[GY] = 8;
-      var fY = new JY(32);
-      for (GY = 0; 32 > GY; ++GY) fY[GY] = 5;
-      var IY = BY(CY, 9, 0),
-        iY = BY(fY, 5, 0),
-        OY = function(ee) {
-          return (ee / 8 | 0) + (7 & ee && 1)
+        hw = new ow(288);
+      for (uw = 0; 144 > uw; ++uw) hw[uw] = 8;
+      for (uw = 144; 256 > uw; ++uw) hw[uw] = 9;
+      for (uw = 256; 280 > uw; ++uw) hw[uw] = 7;
+      for (uw = 280; 288 > uw; ++uw) hw[uw] = 8;
+      var gw = new ow(32);
+      for (uw = 0; 32 > uw; ++uw) gw[uw] = 5;
+      var ew = mw(hw, 9, 0),
+        Ww = mw(gw, 5, 0),
+        Ow = function(kk) {
+          return (kk / 8 | 0) + (7 & kk && 1)
         },
-        cY = function(ee, Pe, Ne) {
-          (null == Pe || 0 > Pe) && (Pe = 0), (null == Ne || Ne > ee.length) && (Ne = ee.length);
-          var Me = new(ee instanceof vY ? vY : ee instanceof pY ? pY : JY)(Ne - Pe);
-          return Me.set(ee.subarray(Pe, Ne)), Me
+        Mw = function(kk, Rk, jk) {
+          (null == Rk || 0 > Rk) && (Rk = 0), (null == jk || jk > kk.length) && (jk = kk.length);
+          var rk = new(kk instanceof tw ? tw : kk instanceof Xw ? Xw : ow)(jk - Rk);
+          return rk.set(kk.subarray(Rk, jk)), rk
         },
-        aY = function(ee, Pe, Ne) {
-          var Me = Pe / 8 | 0;
-          ee[Me] |= Ne <<= 7 & Pe, ee[Me + 1] |= Ne >>> 8
+        kT = function(kk, Rk, jk) {
+          var rk = Rk / 8 | 0;
+          kk[rk] |= jk <<= 7 & Rk, kk[rk + 1] |= jk >>> 8
         },
-        bY = function(ee, Pe, Ne) {
-          var Me = Pe / 8 | 0;
-          ee[Me] |= Ne <<= 7 & Pe, ee[Me + 1] |= Ne >>> 8, ee[Me + 2] |= Ne >>> 16
+        RT = function(kk, Rk, jk) {
+          var rk = Rk / 8 | 0;
+          kk[rk] |= jk <<= 7 & Rk, kk[rk + 1] |= jk >>> 8, kk[rk + 2] |= jk >>> 16
         },
-        et = function(ee, Pe) {
-          for (var Ne = [], Me = 0; ee.length > Me; ++Me) ee[Me] && Ne.push({
-            s: Me,
-            f: ee[Me]
+        jT = function(kk, Rk) {
+          for (var jk = [], rk = 0; kk.length > rk; ++rk) kk[rk] && jk.push({
+            s: rk,
+            f: kk[rk]
           });
-          var qe = Ne.length,
-            ye = Ne.slice();
-          if (!qe) return [new JY(0), 0];
-          if (1 == qe) {
-            var Ye = new JY(Ne[0].s + 1);
-            return Ye[Ne[0].s] = 1, [Ye, 1]
+          var Yk = jk.length,
+            Qk = jk.slice();
+          if (!Yk) return [new ow(0), 0];
+          if (1 == Yk) {
+            var wk = new ow(jk[0].s + 1);
+            return wk[jk[0].s] = 1, [wk, 1]
           }
-          Ne.sort((function(ee, Pe) {
-            return ee.f - Pe.f
-          })), Ne.push({
+          jk.sort((function(kk, Rk) {
+            return kk.f - Rk.f
+          })), jk.push({
             s: -1,
             f: 25001
           });
-          var te = Ne[0],
-            le = Ne[1],
-            se = 0,
-            Qe = 1,
-            xe = 2;
-          for (Ne[0] = {
+          var Tk = jk[0],
+            ck = jk[1],
+            yk = 0,
+            Uk = 1,
+            Ak = 2;
+          for (jk[0] = {
               s: -1,
-              f: te.f + le.f,
-              l: te,
-              r: le
-            }; Qe != qe - 1;) te = Ne[Ne[xe].f > Ne[se].f ? se++ : xe++], le = Ne[se != Qe && Ne[xe].f > Ne[se].f ? se++ : xe++], Ne[Qe++] = {
+              f: Tk.f + ck.f,
+              l: Tk,
+              r: ck
+            }; Uk != Yk - 1;) Tk = jk[jk[Ak].f > jk[yk].f ? yk++ : Ak++], ck = jk[yk != Uk && jk[Ak].f > jk[yk].f ? yk++ : Ak++], jk[Uk++] = {
             s: -1,
-            f: te.f + le.f,
-            l: te,
-            r: le
+            f: Tk.f + ck.f,
+            l: Tk,
+            r: ck
           };
-          var Re = ye[0].s;
-          for (Me = 1; qe > Me; ++Me) ye[Me].s > Re && (Re = ye[Me].s);
-          var Le = new vY(Re + 1),
-            me = Pt(Ne[Qe - 1], Le, 0);
-          if (me > Pe) {
-            Me = 0;
-            var he = 0,
-              ue = me - Pe,
-              He = 1 << ue;
-            for (ye.sort((function(ee, Pe) {
-                return Le[Pe.s] - Le[ee.s] || ee.f - Pe.f
-              })); qe > Me; ++Me) {
-              var Xe = ye[Me].s;
-              if (Pe >= Le[Xe]) break;
-              he += He - (1 << me - Le[Xe]), Le[Xe] = Pe
+          var Ck = Qk[0].s;
+          for (rk = 1; Yk > rk; ++rk) Qk[rk].s > Ck && (Ck = Qk[rk].s);
+          var Ek = new tw(Ck + 1),
+            Gk = rT(jk[Uk - 1], Ek, 0);
+          if (Gk > Rk) {
+            rk = 0;
+            var Lk = 0,
+              Dk = Gk - Rk,
+              bk = 1 << Dk;
+            for (Qk.sort((function(kk, Rk) {
+                return Ek[Rk.s] - Ek[kk.s] || kk.f - Rk.f
+              })); Yk > rk; ++rk) {
+              var Bk = Qk[rk].s;
+              if (Rk >= Ek[Bk]) break;
+              Lk += bk - (1 << Gk - Ek[Bk]), Ek[Bk] = Rk
             }
-            for (he >>>= ue; he > 0;) {
-              var de = ye[Me].s;
-              Pe > Le[de] ? he -= 1 << Pe - Le[de]++ - 1 : ++Me
+            for (Lk >>>= Dk; Lk > 0;) {
+              var Ik = Qk[rk].s;
+              Rk > Ek[Ik] ? Lk -= 1 << Rk - Ek[Ik]++ - 1 : ++rk
             }
-            for (; Me >= 0 && he; --Me) {
-              var Ve = ye[Me].s;
-              Le[Ve] == Pe && (--Le[Ve], ++he)
+            for (; rk >= 0 && Lk; --rk) {
+              var dk = Qk[rk].s;
+              Ek[dk] == Rk && (--Ek[dk], ++Lk)
             }
-            me = Pe
+            Gk = Rk
           }
-          return [new JY(Le), me]
+          return [new ow(Ek), Gk]
         },
-        Pt = function(ee, Pe, Ne) {
-          return -1 == ee.s ? Math.max(Pt(ee.l, Pe, Ne + 1), Pt(ee.r, Pe, Ne + 1)) : Pe[ee.s] = Ne
+        rT = function(kk, Rk, jk) {
+          return -1 == kk.s ? Math.max(rT(kk.l, Rk, jk + 1), rT(kk.r, Rk, jk + 1)) : Rk[kk.s] = jk
         },
-        Nt = function(ee) {
-          for (var Pe = ee.length; Pe && !ee[--Pe];);
-          for (var Ne = new vY(++Pe), Me = 0, qe = ee[0], ye = 1, Ye = function(ee) {
-              Ne[Me++] = ee
-            }, te = 1; Pe >= te; ++te)
-            if (ee[te] == qe && te != Pe) ++ye;
+        YT = function(kk) {
+          for (var Rk = kk.length; Rk && !kk[--Rk];);
+          for (var jk = new tw(++Rk), rk = 0, Yk = kk[0], Qk = 1, wk = function(kk) {
+              jk[rk++] = kk
+            }, Tk = 1; Rk >= Tk; ++Tk)
+            if (kk[Tk] == Yk && Tk != Rk) ++Qk;
             else {
-              if (!qe && ye > 2) {
-                for (; ye > 138; ye -= 138) Ye(32754);
-                ye > 2 && (Ye(ye > 10 ? ye - 11 << 5 | 28690 : ye - 3 << 5 | 12305), ye = 0)
-              } else if (ye > 3) {
-                for (Ye(qe), --ye; ye > 6; ye -= 6) Ye(8304);
-                ye > 2 && (Ye(ye - 3 << 5 | 8208), ye = 0)
+              if (!Yk && Qk > 2) {
+                for (; Qk > 138; Qk -= 138) wk(32754);
+                Qk > 2 && (wk(Qk > 10 ? Qk - 11 << 5 | 28690 : Qk - 3 << 5 | 12305), Qk = 0)
+              } else if (Qk > 3) {
+                for (wk(Yk), --Qk; Qk > 6; Qk -= 6) wk(8304);
+                Qk > 2 && (wk(Qk - 3 << 5 | 8208), Qk = 0)
               }
-              for (; ye--;) Ye(qe);
-              ye = 1, qe = ee[te]
-            } return [Ne.subarray(0, Me), Pe]
+              for (; Qk--;) wk(Yk);
+              Qk = 1, Yk = kk[Tk]
+            } return [jk.subarray(0, rk), Rk]
         },
-        Mt = function(ee, Pe) {
-          for (var Ne = 0, Me = 0; Pe.length > Me; ++Me) Ne += ee[Me] * Pe[Me];
-          return Ne
+        QT = function(kk, Rk) {
+          for (var jk = 0, rk = 0; Rk.length > rk; ++rk) jk += kk[rk] * Rk[rk];
+          return jk
         },
-        qt = function(ee, Pe, Ne) {
-          var Me = Ne.length,
-            qe = OY(Pe + 2);
-          ee[qe] = 255 & Me, ee[qe + 1] = Me >>> 8, ee[qe + 2] = 255 ^ ee[qe], ee[qe + 3] = 255 ^ ee[qe + 1];
-          for (var ye = 0; Me > ye; ++ye) ee[qe + ye + 4] = Ne[ye];
-          return 8 * (qe + 4 + Me)
+        wT = function(kk, Rk, jk) {
+          var rk = jk.length,
+            Yk = Ow(Rk + 2);
+          kk[Yk] = 255 & rk, kk[Yk + 1] = rk >>> 8, kk[Yk + 2] = 255 ^ kk[Yk], kk[Yk + 3] = 255 ^ kk[Yk + 1];
+          for (var Qk = 0; rk > Qk; ++Qk) kk[Yk + Qk + 4] = jk[Qk];
+          return 8 * (Yk + 4 + rk)
         },
-        yt = function(ee, Pe, Ne, Me, qe, ye, Ye, te, le, se, Qe) {
-          aY(Pe, Qe++, Ne), ++qe[256];
-          for (var xe = et(qe, 15), Re = xe[0], Le = xe[1], me = et(ye, 15), he = me[0], ue = me[1], He = Nt(Re), Xe = He[0], de = He[1], Ve = Nt(he), Fe = Ve[0], Se = Ve[1], Ze = new vY(19), je = 0; Xe.length > je; ++je) Ze[31 & Xe[je]]++;
-          for (je = 0; Fe.length > je; ++je) Ze[31 & Fe[je]]++;
-          for (var Ke = et(Ze, 7), ze = Ke[0], We = Ke[1], ke = 19; ke > 4 && !ze[UY[ke - 1]]; --ke);
-          var De, Je, ve, pe, Ae = se + 5 << 3,
-            ne = Mt(qe, CY) + Mt(ye, fY) + Ye,
-            Ue = Mt(qe, Re) + Mt(ye, he) + Ye + 14 + 3 * ke + Mt(Ze, ze) + (2 * Ze[16] + 3 * Ze[17] + 7 * Ze[18]);
-          if (ne >= Ae && Ue >= Ae) return qt(Pe, Qe, ee.subarray(le, le + se));
-          if (aY(Pe, Qe, 1 + (ne > Ue)), Qe += 2, ne > Ue) {
-            De = BY(Re, Le, 0), Je = Re, ve = BY(he, ue, 0), pe = he;
-            var we = BY(ze, We, 0);
-            for (aY(Pe, Qe, de - 257), aY(Pe, Qe + 5, Se - 1), aY(Pe, Qe + 10, ke - 4), Qe += 14, je = 0; ke > je; ++je) aY(Pe, Qe + 3 * je, ze[UY[je]]);
-            Qe += 3 * ke;
-            for (var Ee = [Xe, Fe], Te = 0; 2 > Te; ++Te) {
-              var oe = Ee[Te];
-              for (je = 0; oe.length > je; ++je) aY(Pe, Qe, we[ge = 31 & oe[je]]), Qe += ze[ge], ge > 15 && (aY(Pe, Qe, oe[je] >>> 5 & 127), Qe += oe[je] >>> 12)
+        TT = function(kk, Rk, jk, rk, Yk, Qk, wk, Tk, ck, yk, Uk) {
+          kT(Rk, Uk++, jk), ++Yk[256];
+          for (var Ak = jT(Yk, 15), Ck = Ak[0], Ek = Ak[1], Gk = jT(Qk, 15), Lk = Gk[0], Dk = Gk[1], bk = YT(Ck), Bk = bk[0], Ik = bk[1], dk = YT(Lk), lk = dk[0], Sk = dk[1], qk = new tw(19), nk = 0; Bk.length > nk; ++nk) qk[31 & Bk[nk]]++;
+          for (nk = 0; lk.length > nk; ++nk) qk[31 & lk[nk]]++;
+          for (var Kk = jT(qk, 7), ak = Kk[0], pk = Kk[1], zk = 19; zk > 4 && !ak[Nw[zk - 1]]; --zk);
+          var Fk, Hk, Zk, tk, Xk = yk + 5 << 3,
+            xk = QT(Yk, hw) + QT(Qk, gw) + wk,
+            Jk = QT(Yk, Ck) + QT(Qk, Lk) + wk + 14 + 3 * zk + QT(qk, ak) + (2 * qk[16] + 3 * qk[17] + 7 * qk[18]);
+          if (xk >= Xk && Jk >= Xk) return wT(Rk, Uk, kk.subarray(ck, ck + yk));
+          if (kT(Rk, Uk, 1 + (xk > Jk)), Uk += 2, xk > Jk) {
+            Fk = mw(Ck, Ek, 0), Hk = Ck, Zk = mw(Lk, Dk, 0), tk = Lk;
+            var Nk = mw(ak, pk, 0);
+            for (kT(Rk, Uk, Ik - 257), kT(Rk, Uk + 5, Sk - 1), kT(Rk, Uk + 10, zk - 4), Uk += 14, nk = 0; zk > nk; ++nk) kT(Rk, Uk + 3 * nk, ak[Nw[nk]]);
+            Uk += 3 * zk;
+            for (var vk = [Bk, lk], fk = 0; 2 > fk; ++fk) {
+              var ik = vk[fk];
+              for (nk = 0; ik.length > nk; ++nk) kT(Rk, Uk, Nk[Vk = 31 & ik[nk]]), Uk += ak[Vk], Vk > 15 && (kT(Rk, Uk, ik[nk] >>> 5 & 127), Uk += ik[nk] >>> 12)
             }
-          } else De = IY, Je = CY, ve = iY, pe = fY;
-          for (je = 0; te > je; ++je)
-            if (Me[je] > 255) {
-              var ge;
-              bY(Pe, Qe, De[257 + (ge = Me[je] >>> 18 & 31)]), Qe += Je[ge + 257], ge > 7 && (aY(Pe, Qe, Me[je] >>> 23 & 31), Qe += AY[ge]);
-              var Ge = 31 & Me[je];
-              bY(Pe, Qe, ve[Ge]), Qe += pe[Ge], Ge > 3 && (bY(Pe, Qe, Me[je] >>> 5 & 8191), Qe += nY[Ge])
-            } else bY(Pe, Qe, De[Me[je]]), Qe += Je[Me[je]];
-          return bY(Pe, Qe, De[256]), Qe + Je[256]
+          } else Fk = ew, Hk = hw, Zk = Ww, tk = gw;
+          for (nk = 0; Tk > nk; ++nk)
+            if (rk[nk] > 255) {
+              var Vk;
+              RT(Rk, Uk, Fk[257 + (Vk = rk[nk] >>> 18 & 31)]), Uk += Hk[Vk + 257], Vk > 7 && (kT(Rk, Uk, rk[nk] >>> 23 & 31), Uk += xw[Vk]);
+              var sk = 31 & rk[nk];
+              RT(Rk, Uk, Zk[sk]), Uk += tk[sk], sk > 3 && (RT(Rk, Uk, rk[nk] >>> 5 & 8191), Uk += Jw[sk])
+            } else RT(Rk, Uk, Fk[rk[nk]]), Uk += Hk[rk[nk]];
+          return RT(Rk, Uk, Fk[256]), Uk + Hk[256]
         },
-        Yt = new pY([65540, 131080, 131088, 131104, 262176, 1048704, 1048832, 2114560, 2117632]),
-        tt = (new JY(0), function() {
-          for (var ee = new pY(256), Pe = 0; 256 > Pe; ++Pe) {
-            for (var Ne = Pe, Me = 9; --Me;) Ne = (1 & Ne && 3988292384) ^ Ne >>> 1;
-            ee[Pe] = Ne
+        cT = new Xw([65540, 131080, 131088, 131104, 262176, 1048704, 1048832, 2114560, 2117632]),
+        yT = (new ow(0), function() {
+          for (var kk = new Xw(256), Rk = 0; 256 > Rk; ++Rk) {
+            for (var jk = Rk, rk = 9; --rk;) jk = (1 & jk && 3988292384) ^ jk >>> 1;
+            kk[Rk] = jk
           }
-          return ee
+          return kk
         }()),
-        lt = function(ee, Pe, Ne) {
-          for (; Ne; ++Pe) ee[Pe] = Ne, Ne >>>= 8
+        UT = function(kk, Rk, jk) {
+          for (; jk; ++Rk) kk[Rk] = jk, jk >>>= 8
         };
 
-      function st(ee, Pe) {
-        var Ne = "";
-        if (!Pe && "undefined" != typeof TextDecoder) return (new TextDecoder).decode(ee);
-        for (var Me = 0; ee.length > Me;) {
-          var qe = ee[Me++];
-          128 > qe || Pe ? Ne += String.fromCharCode(qe) : 224 > qe ? Ne += String.fromCharCode((31 & qe) << 6 | 63 & ee[Me++]) : 240 > qe ? Ne += String.fromCharCode((15 & qe) << 12 | (63 & ee[Me++]) << 6 | 63 & ee[Me++]) : (qe = ((15 & qe) << 18 | (63 & ee[Me++]) << 12 | (63 & ee[Me++]) << 6 | 63 & ee[Me++]) - 65536, Ne += String.fromCharCode(55296 | qe >> 10, 56320 | 1023 & qe))
+      function AT(kk, Rk) {
+        var jk = "";
+        if (!Rk && "undefined" != typeof TextDecoder) return (new TextDecoder).decode(kk);
+        for (var rk = 0; kk.length > rk;) {
+          var Yk = kk[rk++];
+          128 > Yk || Rk ? jk += String.fromCharCode(Yk) : 224 > Yk ? jk += String.fromCharCode((31 & Yk) << 6 | 63 & kk[rk++]) : 240 > Yk ? jk += String.fromCharCode((15 & Yk) << 12 | (63 & kk[rk++]) << 6 | 63 & kk[rk++]) : (Yk = ((15 & Yk) << 18 | (63 & kk[rk++]) << 12 | (63 & kk[rk++]) << 6 | 63 & kk[rk++]) - 65536, jk += String.fromCharCode(55296 | Yk >> 10, 56320 | 1023 & Yk))
         }
-        return Ne
+        return jk
       }
-      var Qt = class {
-        constructor(ee) {
-          let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          var Ne, Me, qe, ye;
-          this._rrweb = ee, this.it = Pe, this.rt = {}, this.ot = Date.now(), this.st = -1 / 0, this.ut = () => {
-            const ee = Date.now(),
-              Pe = ee - this.ot;
-            Pe > 0 ? (this.ct = Math.min(this.dt, this.ct + Pe / 1e3 * this.ht), this.ot = ee) : this.ot = ee
-          }, this.ft = ee => {
-            if (!this.rt[ee]) {
-              var Pe, Ne;
-              this.rt[ee] = !0;
-              const Me = this.vt(ee);
-              null === (Pe = (Ne = this.it).onBlockedNode) || void 0 === Pe || Pe.call(Ne, ee, Me)
+      var CT = class {
+        constructor(kk) {
+          let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          var jk, rk, Yk, Qk;
+          this._rrweb = kk, this.it = Rk, this.rt = {}, this.ot = Date.now(), this.st = -1 / 0, this.ut = () => {
+            const kk = Date.now(),
+              Rk = kk - this.ot;
+            Rk > 0 ? (this.ct = Math.min(this.dt, this.ct + Rk / 1e3 * this.ht), this.ot = kk) : this.ot = kk
+          }, this.ft = kk => {
+            if (!this.rt[kk]) {
+              var Rk, jk;
+              this.rt[kk] = !0;
+              const rk = this.vt(kk);
+              null === (Rk = (jk = this.it).onBlockedNode) || void 0 === Rk || Rk.call(jk, kk, rk)
             }
-          }, this.yt = ee => {
-            const Pe = this.vt(ee);
-            if ("svg" !== (null == Pe ? void 0 : Pe.nodeName) && Pe instanceof Element) {
-              const ee = Pe.closest("svg");
-              if (ee) return [this._rrweb.mirror.getId(ee), ee]
+          }, this.yt = kk => {
+            const Rk = this.vt(kk);
+            if ("svg" !== (null == Rk ? void 0 : Rk.nodeName) && Rk instanceof Element) {
+              const kk = Rk.closest("svg");
+              if (kk) return [this._rrweb.mirror.getId(kk), kk]
             }
-            return [ee, Pe]
-          }, this.vt = ee => this._rrweb.mirror.WU(ee), this.bt = ee => {
-            var Pe, Ne, Me, qe, ye, Ye, te, le;
-            return (null !== (Pe = null === (Ne = ee.removes) || void 0 === Ne ? void 0 : Ne.length) && void 0 !== Pe ? Pe : 0) + (null !== (Me = null === (qe = ee.attributes) || void 0 === qe ? void 0 : qe.length) && void 0 !== Me ? Me : 0) + (null !== (ye = null === (Ye = ee.texts) || void 0 === Ye ? void 0 : Ye.length) && void 0 !== ye ? ye : 0) + (null !== (te = null === (le = ee.adds) || void 0 === le ? void 0 : le.length) && void 0 !== te ? te : 0)
-          }, this.throttleMutations = ee => {
-            if (3 !== ee.type || 0 !== ee.data.source) return ee;
-            const Pe = ee.data,
-              Ne = this.bt(Pe);
-            if (Pe.attributes) {
-              const ee = Pe.attributes.length;
-              Pe.attributes = Pe.attributes.filter((ee => {
-                const [Pe] = this.yt(ee.id);
-                return !this.wt.consumeRateLimit(Pe) && ee
+            return [kk, Rk]
+          }, this.vt = kk => this._rrweb.mirror.JN(kk), this.bt = kk => {
+            var Rk, jk, rk, Yk, Qk, wk, Tk, ck;
+            return (null !== (Rk = null === (jk = kk.removes) || void 0 === jk ? void 0 : jk.length) && void 0 !== Rk ? Rk : 0) + (null !== (rk = null === (Yk = kk.attributes) || void 0 === Yk ? void 0 : Yk.length) && void 0 !== rk ? rk : 0) + (null !== (Qk = null === (wk = kk.texts) || void 0 === wk ? void 0 : wk.length) && void 0 !== Qk ? Qk : 0) + (null !== (Tk = null === (ck = kk.adds) || void 0 === ck ? void 0 : ck.length) && void 0 !== Tk ? Tk : 0)
+          }, this.throttleMutations = kk => {
+            if (3 !== kk.type || 0 !== kk.data.source) return kk;
+            const Rk = kk.data,
+              jk = this.bt(Rk);
+            if (Rk.attributes) {
+              const kk = Rk.attributes.length;
+              Rk.attributes = Rk.attributes.filter((kk => {
+                const [Rk] = this.yt(kk.id);
+                return !this.wt.consumeRateLimit(Rk) && kk
               }));
-              const Ne = ee - Pe.attributes.length;
-              var Me, qe;
-              Ne > 0 && (null === (Me = (qe = this.it).onDroppedAttributeMutations) || void 0 === Me || Me.call(qe, Ne))
+              const jk = kk - Rk.attributes.length;
+              var rk, Yk;
+              jk > 0 && (null === (rk = (Yk = this.it).onDroppedAttributeMutations) || void 0 === rk || rk.call(Yk, jk))
             }
-            const ye = this.bt(Pe);
-            if (0 === ye && Ne !== ye) return;
-            if (this.kt) return ee;
+            const Qk = this.bt(Rk);
+            if (0 === Qk && jk !== Qk) return;
+            if (this.kt) return kk;
             this.ut();
-            const Ye = kY(ee);
-            var te, le;
-            return Ye > this.ct ? (null === (te = (le = this.it).onDroppedOversizedMutation) || void 0 === te || te.call(le, Ye), void this._t()) : (this.ct -= Ye, ee)
+            const wk = Hw(kk);
+            var Tk, ck;
+            return wk > this.ct ? (null === (Tk = (ck = this.it).onDroppedOversizedMutation) || void 0 === Tk || Tk.call(ck, wk), void this._t()) : (this.ct -= wk, kk)
           }, this._t = () => {
             if (this.St) return;
-            const ee = Math.max(0, this.xt - (Date.now() - this.st));
+            const kk = Math.max(0, this.xt - (Date.now() - this.st));
             this.St = setTimeout((() => {
-              var ee, Pe;
-              this.St = void 0, this.st = Date.now(), null === (ee = (Pe = this.it).requestFullSnapshot) || void 0 === ee || ee.call(Pe)
-            }), ee)
-          }, this.wt = new dq({
-            bucketSize: null !== (Ne = this.it.bucketSize) && void 0 !== Ne ? Ne : 100,
-            refillRate: null !== (Me = this.it.refillRate) && void 0 !== Me ? Me : 10,
+              var kk, Rk;
+              this.St = void 0, this.st = Date.now(), null === (kk = (Rk = this.it).requestFullSnapshot) || void 0 === kk || kk.call(Rk)
+            }), kk)
+          }, this.wt = new dY({
+            bucketSize: null !== (jk = this.it.bucketSize) && void 0 !== jk ? jk : 100,
+            refillRate: null !== (rk = this.it.refillRate) && void 0 !== rk ? rk : 10,
             refillInterval: 1e3,
             I: this.ft,
-            A: Jq
-          }), this.dt = null !== (qe = this.it.bytesBucketSize) && void 0 !== qe ? qe : 0, this.ht = null !== (ye = this.it.bytesRefillRate) && void 0 !== ye ? ye : 25600, this.kt = !Number.isFinite(this.dt) || 0 >= this.dt, this.ct = this.dt;
-          const Ye = this.it.resyncIntervalMs;
-          this.xt = hq(Ye) && Number.isFinite(Ye) && Ye > 0 ? Ye : 3e5
+            A: ZY
+          }), this.dt = null !== (Yk = this.it.bytesBucketSize) && void 0 !== Yk ? Yk : 0, this.ht = null !== (Qk = this.it.bytesRefillRate) && void 0 !== Qk ? Qk : 25600, this.kt = !Number.isFinite(this.dt) || 0 >= this.dt, this.ct = this.dt;
+          const wk = this.it.resyncIntervalMs;
+          this.xt = DY(wk) && Number.isFinite(wk) && wk > 0 ? wk : 3e5
         }
         reset() {
           this.rt = {}, this.St && (clearTimeout(this.St), this.St = void 0), this.st = Date.now()
@@ -6741,422 +6741,422 @@ export const modules = {
           this.wt.stop(), this.reset(), this.ct = this.dt, this.ot = Date.now(), this.st = -1 / 0
         }
       };
-      Math.trunc || (Math.trunc = function(ee) {
-        return 0 > ee ? Math.ceil(ee) : Math.floor(ee)
-      }), Number.isInteger || (Number.isInteger = function(ee) {
-        return hq(ee) && isFinite(ee) && Math.floor(ee) === ee
-      }), bM && !xq(bM.crypto) && crypto;
-      let xt = null;
-      const Rt = {
+      Math.trunc || (Math.trunc = function(kk) {
+        return 0 > kk ? Math.ceil(kk) : Math.floor(kk)
+      }), Number.isInteger || (Number.isInteger = function(kk) {
+        return DY(kk) && isFinite(kk) && Math.floor(kk) === kk
+      }), kY && !CY(kY.crypto) && crypto;
+      let ET = null;
+      const GT = {
         At() {
-          if (!Lq(xt)) return xt;
-          if (xt = !0, xq(bM)) xt = !1;
+          if (!GY(ET)) return ET;
+          if (ET = !0, CY(kY)) ET = !1;
           else try {
-            const ee = "__support__";
-            Rt.$t(ee, "xyz"), '"xyz"' !== Rt.Ot(ee) && (xt = !1), Rt.Pt(ee)
-          } catch (ee) {
-            xt = !1
+            const kk = "__support__";
+            GT.$t(kk, "xyz"), '"xyz"' !== GT.Ot(kk) && (ET = !1), GT.Pt(kk)
+          } catch (kk) {
+            ET = !1
           }
-          return xt
+          return ET
         },
-        Lt(ee) {
-          Jq.error("sessionStorage error: ", ee)
+        Lt(kk) {
+          ZY.error("sessionStorage error: ", kk)
         },
-        Ot(ee) {
+        Ot(kk) {
           try {
-            return null == bM ? void 0 : bM.sessionStorage.getItem(ee)
-          } catch (ee) {
-            Rt.Lt(ee)
+            return null == kY ? void 0 : kY.sessionStorage.getItem(kk)
+          } catch (kk) {
+            GT.Lt(kk)
           }
           return null
         },
-        Dt(ee) {
+        Dt(kk) {
           try {
-            return JSON.parse(Rt.Ot(ee)) || null
-          } catch (ee) {}
+            return JSON.parse(GT.Ot(kk)) || null
+          } catch (kk) {}
           return null
         },
-        $t(ee, Pe) {
+        $t(kk, Rk) {
           try {
-            return null == bM || bM.sessionStorage.setItem(ee, JSON.stringify(Pe)), !0
-          } catch (ee) {
-            Rt.Lt(ee)
+            return null == kY || kY.sessionStorage.setItem(kk, JSON.stringify(Rk)), !0
+          } catch (kk) {
+            GT.Lt(kk)
           }
           return !1
         },
-        Pt(ee) {
+        Pt(kk) {
           try {
-            null == bM || bM.sessionStorage.removeItem(ee)
-          } catch (ee) {
-            Rt.Lt(ee)
+            null == kY || kY.sessionStorage.removeItem(kk)
+          } catch (kk) {
+            GT.Lt(kk)
           }
         }
       };
-      kq.DEBUG = !1, kq.LIB_VERSION = "1.438.7", kq.LIB_NAME = "web";
-      var Lt = kq,
-        mt = class {
-          constructor(ee) {
-            if (!ee.persistence) throw new Error("it is not valid to not have persistence and be this far into setting up the application");
-            this.Ft = ee.get_property.bind(ee), this.Nt = ee.persistence.set_property.bind(ee.persistence)
+      FY.DEBUG = !1, FY.LIB_VERSION = "1.438.7", FY.LIB_NAME = "web";
+      var LT = FY,
+        DT = class {
+          constructor(kk) {
+            if (!kk.persistence) throw new Error("it is not valid to not have persistence and be this far into setting up the application");
+            this.Ft = kk.get_property.bind(kk), this.Nt = kk.persistence.set_property.bind(kk.persistence)
           }
-          trackSize(ee, Pe) {
-            this.Nt(Cy, {
-              sessionId: ee,
-              size: this.currentTrackedSize(ee) + Pe
+          trackSize(kk, Rk) {
+            this.Nt(mQ, {
+              sessionId: kk,
+              size: this.currentTrackedSize(kk) + Rk
             })
           }
-          currentTrackedSize(ee) {
-            const Pe = this.Ft(Cy);
-            return Qq(Ne = Pe) && Rq(Ne.sessionId) && hq(Ne.size) && Pe.sessionId === ee ? Pe.size : 0;
-            var Ne
+          currentTrackedSize(kk) {
+            const Rk = this.Ft(mQ);
+            return AY(jk = Rk) && EY(jk.sessionId) && DY(jk.size) && Rk.sessionId === kk ? Rk.size : 0;
+            var jk
           }
         };
 
-      function ht(ee, Pe) {
-        return function(ee) {
-          let Pe = 0;
-          for (let Ne = 0; ee.length > Ne; Ne++) Pe = (Pe << 5) - Pe + ee.charCodeAt(Ne), Pe |= 0;
-          return Math.abs(Pe)
-        }(ee) % 100 < Xq(100 * Pe, 0, 100, Jq)
+      function bT(kk, Rk) {
+        return function(kk) {
+          let Rk = 0;
+          for (let jk = 0; kk.length > jk; jk++) Rk = (Rk << 5) - Rk + kk.charCodeAt(jk), Rk |= 0;
+          return Math.abs(Rk)
+        }(kk) % 100 < IY(100 * Rk, 0, 100, ZY)
       }
-      const ut = (ee, Pe) => {
-          if (!(ee => {
+      const BT = (kk, Rk) => {
+          if (!(kk => {
               try {
-                new RegExp(ee)
-              } catch (ee) {
+                new RegExp(kk)
+              } catch (kk) {
                 return !1
               }
               return !0
-            })(Pe)) return !1;
+            })(Rk)) return !1;
           try {
-            return new RegExp(Pe).test(ee)
-          } catch (ee) {
+            return new RegExp(Rk).test(kk)
+          } catch (kk) {
             return !1
           }
         },
-        Ht = ee => ee.toLowerCase(),
-        Xt = {
-          exact: (ee, Pe) => Pe.some((Pe => ee.some((ee => Pe === ee)))),
-          is_not: (ee, Pe) => Pe.every((Pe => ee.every((ee => Pe !== ee)))),
-          regex: (ee, Pe) => Pe.some((Pe => ee.some((ee => ut(Pe, ee))))),
-          not_regex: (ee, Pe) => Pe.every((Pe => ee.every((ee => !ut(Pe, ee))))),
-          icontains: (ee, Pe) => Pe.map(Ht).some((Pe => ee.map(Ht).some((ee => Pe.includes(ee))))),
-          not_icontains: (ee, Pe) => Pe.map(Ht).every((Pe => ee.map(Ht).every((ee => !Pe.includes(ee))))),
-          gt: (ee, Pe) => Pe.some((Pe => {
-            const Ne = parseFloat(Pe);
-            return !isNaN(Ne) && ee.some((ee => Ne > parseFloat(ee)))
+        IT = kk => kk.toLowerCase(),
+        dT = {
+          exact: (kk, Rk) => Rk.some((Rk => kk.some((kk => Rk === kk)))),
+          is_not: (kk, Rk) => Rk.every((Rk => kk.every((kk => Rk !== kk)))),
+          regex: (kk, Rk) => Rk.some((Rk => kk.some((kk => BT(Rk, kk))))),
+          not_regex: (kk, Rk) => Rk.every((Rk => kk.every((kk => !BT(Rk, kk))))),
+          icontains: (kk, Rk) => Rk.map(IT).some((Rk => kk.map(IT).some((kk => Rk.includes(kk))))),
+          not_icontains: (kk, Rk) => Rk.map(IT).every((Rk => kk.map(IT).every((kk => !Rk.includes(kk))))),
+          gt: (kk, Rk) => Rk.some((Rk => {
+            const jk = parseFloat(Rk);
+            return !isNaN(jk) && kk.some((kk => jk > parseFloat(kk)))
           })),
-          lt: (ee, Pe) => Pe.some((Pe => {
-            const Ne = parseFloat(Pe);
-            return !isNaN(Ne) && ee.some((ee => Ne < parseFloat(ee)))
+          lt: (kk, Rk) => Rk.some((Rk => {
+            const jk = parseFloat(Rk);
+            return !isNaN(jk) && kk.some((kk => jk < parseFloat(kk)))
           }))
         },
-        dt = new Set(["is_not", "not_icontains", "not_regex"]);
+        lT = new Set(["is_not", "not_icontains", "not_regex"]);
 
-      function Vt(ee, Pe, Ne) {
-        return !ee || 0 === ee.length || ee.every((ee => {
-          const Me = "person" === ee.type ? Ne : Pe,
-            qe = null == Me ? void 0 : Me[ee.key],
-            ye = ee.operator || "exact";
-          if (xq(qe) || Lq(qe)) return dt.has(ye);
-          const Ye = Xt[ye];
-          return !!Ye && !xq(ee.value) && !Lq(ee.value) && Ye(lq(ee.value) ? ee.value.map(String) : [String(ee.value)], lq(qe) ? qe.map(String) : [String(qe)])
+      function ST(kk, Rk, jk) {
+        return !kk || 0 === kk.length || kk.every((kk => {
+          const rk = "person" === kk.type ? jk : Rk,
+            Yk = null == rk ? void 0 : rk[kk.key],
+            Qk = kk.operator || "exact";
+          if (CY(Yk) || GY(Yk)) return lT.has(Qk);
+          const wk = dT[Qk];
+          return !!wk && !CY(kk.value) && !GY(kk.value) && wk(yY(kk.value) ? kk.value.map(String) : [String(kk.value)], yY(Yk) ? Yk.map(String) : [String(Yk)])
         }))
       }
-      const Ft = vq("[SessionRecording]");
+      const qT = oY("[SessionRecording]");
 
-      function St(ee, Pe) {
-        return Pe ? ee : "!" + ee
+      function nT(kk, Rk) {
+        return Rk ? kk : "!" + kk
       }
 
-      function Zt(ee, Pe) {
-        return ee === Pe || ee !== "!" + Pe && null
+      function KT(kk, Rk) {
+        return kk === Rk || kk !== "!" + Rk && null
       }
-      var jt = class {
-          constructor(ee, Pe, Ne, Me, qe, ye, Ye) {
-            this._instance = ee, this.Y = Pe, this.tt = Ne, this.et = Me, this.qt = qe, this.jt = ye, this.Bt = Ye, this.zt = null, this.Ht = KY
+      var aT = class {
+          constructor(kk, Rk, jk, rk, Yk, Qk, wk) {
+            this._instance = kk, this.Y = Rk, this.tt = jk, this.et = rk, this.qt = Yk, this.jt = Qk, this.Bt = wk, this.zt = null, this.Ht = pw
           }
-          onRemoteConfig(ee) {
-            this.zt = hq(ee.sampleRate) ? ee.sampleRate : null, "any" === ee.triggerMatchType ? (this.Ut = new uY([this.tt, this.Y]), this.Ht = jY) : (this.Ut = new HY([this.tt, this.Y]), this.Ht = KY), this._instance.register_for_session({
-              [cy]: ee.triggerMatchType
-            }), this.Y.onConfig(ee), this.tt.onConfig(ee), this.et.onConfig(ee, ((ee, Pe) => {
+          onRemoteConfig(kk) {
+            this.zt = DY(kk.sampleRate) ? kk.sampleRate : null, "any" === kk.triggerMatchType ? (this.Ut = new Bw([this.tt, this.Y]), this.Ht = aw) : (this.Ut = new Iw([this.tt, this.Y]), this.Ht = pw), this._instance.register_for_session({
+              [OQ]: kk.triggerMatchType
+            }), this.Y.onConfig(kk), this.tt.onConfig(kk), this.et.onConfig(kk, ((kk, Rk) => {
               this.qt("linked_flag_matched", {
-                flag: ee,
-                variant: Pe
+                flag: kk,
+                variant: Rk
               }), this.Bt()
             }))
           }
-          getStatus(ee) {
+          getStatus(kk) {
             return this.Ht({
               receivedFlags: !0,
               isRecordingEnabled: !0,
-              isSampled: ee.isSampled,
-              rrwebError: ee.rrwebError,
-              urlTriggerMatching: ee.urlTriggerMatching,
-              eventTriggerMatching: ee.eventTriggerMatching,
-              linkedFlagMatching: ee.linkedFlagMatching,
-              sessionId: ee.sessionId
+              isSampled: kk.isSampled,
+              rrwebError: kk.rrwebError,
+              urlTriggerMatching: kk.urlTriggerMatching,
+              eventTriggerMatching: kk.eventTriggerMatching,
+              linkedFlagMatching: kk.linkedFlagMatching,
+              sessionId: kk.sessionId
             })
           }
-          getMinimumDuration(ee) {
-            const Pe = this._instance.get_property("$session_recording_remote_config"),
-              Ne = null == Pe ? void 0 : Pe.minimumDurationMilliseconds;
-            return hq(Ne) ? Ne : null
+          getMinimumDuration(kk) {
+            const Rk = this._instance.get_property("$session_recording_remote_config"),
+              jk = null == Rk ? void 0 : Rk.minimumDurationMilliseconds;
+            return DY(jk) ? jk : null
           }
-          checkUrlTriggers(ee, Pe, Ne, Me) {
-            this.Y.checkUrlTriggerConditions(Pe, Ne, Me, ee)
+          checkUrlTriggers(kk, Rk, jk, rk) {
+            this.Y.checkUrlTriggerConditions(Rk, jk, rk, kk)
           }
-          setupEventTriggerListeners(ee, Pe, Ne) {
-            if (0 !== this.tt.K.length && mq(this.Wt)) return this.Wt = ee((ee => {
+          setupEventTriggerListeners(kk, Rk, jk) {
+            if (0 !== this.tt.K.length && LY(this.Wt)) return this.Wt = kk((kk => {
               try {
-                this.tt.checkEventTriggerConditions(ee.event, Ne, Pe)
-              } catch (ee) {
-                Ft.error("Could not activate event trigger", ee)
+                this.tt.checkEventTriggerConditions(kk.event, jk, Rk)
+              } catch (kk) {
+                qT.error("Could not activate event trigger", kk)
               }
             })), this.Wt
           }
-          makeSamplingDecisions(ee) {
-            var Pe;
-            const Ne = this.zt;
-            var Me, qe;
-            if (!hq(Ne)) return null === (Me = this._instance.persistence) || void 0 === Me || Me.unregister("$session_is_sampled"), void(null === (qe = this._instance.persistence) || void 0 === qe || qe.unregister("$replay_sample_rate"));
-            const ye = this._instance.get_property(oy),
-              Ye = this._instance.get_property("$replay_sample_rate"),
-              te = Zt(ye, ee),
-              le = hq(Ye) && Ye !== Ne,
-              se = xq(Ye) && ye === ee,
-              Qe = le || se || !uq(te),
-              xe = Qe ? ht(ee, Ne) : te;
-            Qe && (xe ? this.qt("sampled") : Ft.warn(`Sample rate (${Ne}) has determined that this sessionId (${ee}) will not be sent to the server.`)), null === (Pe = this._instance.persistence) || void 0 === Pe || Pe.register({
-              $session_is_sampled: St(ee, xe),
-              $replay_sample_rate: Lq(Ye) && ye === ee ? null : Ne
+          makeSamplingDecisions(kk) {
+            var Rk;
+            const jk = this.zt;
+            var rk, Yk;
+            if (!DY(jk)) return null === (rk = this._instance.persistence) || void 0 === rk || rk.unregister("$session_is_sampled"), void(null === (Yk = this._instance.persistence) || void 0 === Yk || Yk.unregister("$replay_sample_rate"));
+            const Qk = this._instance.get_property(iQ),
+              wk = this._instance.get_property("$replay_sample_rate"),
+              Tk = KT(Qk, kk),
+              ck = DY(wk) && wk !== jk,
+              yk = CY(wk) && Qk === kk,
+              Uk = ck || yk || !bY(Tk),
+              Ak = Uk ? bT(kk, jk) : Tk;
+            Uk && (Ak ? this.qt("sampled") : qT.warn(`Sample rate (${jk}) has determined that this sessionId (${kk}) will not be sent to the server.`)), null === (Rk = this._instance.persistence) || void 0 === Rk || Rk.register({
+              $session_is_sampled: nT(kk, Ak),
+              $replay_sample_rate: GY(wk) && Qk === kk ? null : jk
             })
           }
-          ensureSamplingDecision(ee) {
-            if (!hq(this.zt)) return;
-            const Pe = this._instance.get_property(oy);
-            uq(Zt(Pe, ee)) || this.makeSamplingDecisions(ee)
+          ensureSamplingDecision(kk) {
+            if (!DY(this.zt)) return;
+            const Rk = this._instance.get_property(iQ);
+            bY(KT(Rk, kk)) || this.makeSamplingDecisions(kk)
           }
           onFlushComplete() {}
           clearConditionalRecordingPersistence() {
-            var ee, Pe, Ne, Me, qe;
-            null === (ee = this._instance.persistence) || void 0 === ee || ee.unregister("$session_recording_event_trigger_activated_session"), null === (Pe = this._instance.persistence) || void 0 === Pe || Pe.unregister("$session_recording_url_trigger_activated_session"), null === (Ne = this._instance.persistence) || void 0 === Ne || Ne.unregister("$session_is_sampled"), null === (Me = this._instance.persistence) || void 0 === Me || Me.unregister("$replay_sample_rate"), null === (qe = this._instance.persistence) || void 0 === qe || qe.unregister("$session_past_minimum_duration")
+            var kk, Rk, jk, rk, Yk;
+            null === (kk = this._instance.persistence) || void 0 === kk || kk.unregister("$session_recording_event_trigger_activated_session"), null === (Rk = this._instance.persistence) || void 0 === Rk || Rk.unregister("$session_recording_url_trigger_activated_session"), null === (jk = this._instance.persistence) || void 0 === jk || jk.unregister("$session_is_sampled"), null === (rk = this._instance.persistence) || void 0 === rk || rk.unregister("$replay_sample_rate"), null === (Yk = this._instance.persistence) || void 0 === Yk || Yk.unregister("$session_past_minimum_duration")
           }
-          updateActiveTriggers(ee) {}
-          hasPendingTriggers(ee) {
-            var Pe;
-            return (null === (Pe = this.Ut) || void 0 === Pe ? void 0 : Pe.triggerStatus(ee)) === QY
+          updateActiveTriggers(kk) {}
+          hasPendingTriggers(kk) {
+            var Rk;
+            return (null === (Rk = this.Ut) || void 0 === Rk ? void 0 : Rk.triggerStatus(kk)) === Cw
           }
-          getPendingTriggerConditions(ee) {
+          getPendingTriggerConditions(kk) {
             return [{
               label: "URL condition not matched",
-              status: this.Y.triggerStatusNoSideEffects(ee)
+              status: this.Y.triggerStatusNoSideEffects(kk)
             }, {
               label: "event condition not matched",
-              status: this.tt.triggerStatusNoSideEffects(ee)
+              status: this.tt.triggerStatusNoSideEffects(kk)
             }, {
               label: "linked flag condition not matched",
               status: this.et.triggerStatusNoSideEffects()
-            }].filter((ee => {
+            }].filter((kk => {
               let {
-                status: Pe
-              } = ee;
-              return Pe === QY
-            })).map((ee => {
+                status: Rk
+              } = kk;
+              return Rk === Cw
+            })).map((kk => {
               let {
-                label: Pe
-              } = ee;
-              return Pe
+                label: Rk
+              } = kk;
+              return Rk
             }))
           }
           stop() {
-            var ee;
-            null === (ee = this.Wt) || void 0 === ee || ee.call(this), this.Wt = void 0, this.tt.stop(), this.Y.stop(), this.et.stop()
+            var kk;
+            null === (kk = this.Wt) || void 0 === kk || kk.call(this), this.Wt = void 0, this.tt.stop(), this.Y.stop(), this.et.stop()
           }
         },
-        Kt = class {
-          constructor(ee, Pe, Ne, Me, qe) {
-            this._instance = ee, this.Y = Pe, this.qt = Ne, this.Vt = Me, this.Bt = qe, this.Gt = [], this.Qt = new Map, this.Zt = !1
+        pT = class {
+          constructor(kk, Rk, jk, rk, Yk) {
+            this._instance = kk, this.Y = Rk, this.qt = jk, this.Vt = rk, this.Bt = Yk, this.Gt = [], this.Qt = new Map, this.Zt = !1
           }
-          onRemoteConfig(ee) {
-            ee.triggerGroups && 0 !== ee.triggerGroups.length ? (this.Jt(ee.triggerGroups), this._instance.register_for_session({
-              [cy]: "v2_trigger_groups",
-              [ay]: ee.triggerGroups.length
-            }), this.Y.onConfig(ee)) : Ft.warn("[V2Strategy] No trigger groups configured")
+          onRemoteConfig(kk) {
+            kk.triggerGroups && 0 !== kk.triggerGroups.length ? (this.Jt(kk.triggerGroups), this._instance.register_for_session({
+              [OQ]: "v2_trigger_groups",
+              [MQ]: kk.triggerGroups.length
+            }), this.Y.onConfig(kk)) : qT.warn("[V2Strategy] No trigger groups configured")
           }
-          getStatus(ee) {
-            return function(ee) {
-              if (ee.rrwebError) return lY;
-              if (!ee.receivedFlags) return YY;
-              if (!ee.isRecordingEnabled) return MY;
-              if (ee.urlTriggerMatching.urlBlocked) return tY;
-              const Pe = ee.triggerGroupMatchers,
-                Ne = ee.triggerGroupSamplingResults;
-              if (0 === Pe.length) return MY;
-              let Me = !1,
-                qe = !1;
-              for (const ye of Pe) {
-                const Pe = ye.triggerStatus(ee.sessionId);
-                if ("trigger_activated" === Pe) {
-                  const ee = ye.group.id,
-                    Pe = Ne.get(ee);
-                  xq(Pe) ? Jq.warn("[V2 Triggers] Group activated but no sampling decision found", {
-                    groupId: ee
-                  }) : !0 === Pe && (qe = !0)
-                } else "trigger_pending" === Pe && (Me = !0)
+          getStatus(kk) {
+            return function(kk) {
+              if (kk.rrwebError) return Uw;
+              if (!kk.receivedFlags) return Tw;
+              if (!kk.isRecordingEnabled) return Yw;
+              if (kk.urlTriggerMatching.urlBlocked) return yw;
+              const Rk = kk.triggerGroupMatchers,
+                jk = kk.triggerGroupSamplingResults;
+              if (0 === Rk.length) return Yw;
+              let rk = !1,
+                Yk = !1;
+              for (const Qk of Rk) {
+                const Rk = Qk.triggerStatus(kk.sessionId);
+                if ("trigger_activated" === Rk) {
+                  const kk = Qk.group.id,
+                    Rk = jk.get(kk);
+                  CY(Rk) ? ZY.warn("[V2 Triggers] Group activated but no sampling decision found", {
+                    groupId: kk
+                  }) : !0 === Rk && (Yk = !0)
+                } else "trigger_pending" === Rk && (rk = !0)
               }
-              return qe ? qY : Me ? YY : MY
+              return Yk ? Qw : rk ? Tw : Yw
             }({
               receivedFlags: !0,
               isRecordingEnabled: !0,
-              isSampled: ee.isSampled,
-              rrwebError: ee.rrwebError,
-              urlTriggerMatching: ee.urlTriggerMatching,
-              eventTriggerMatching: ee.eventTriggerMatching,
-              linkedFlagMatching: ee.linkedFlagMatching,
-              sessionId: ee.sessionId,
+              isSampled: kk.isSampled,
+              rrwebError: kk.rrwebError,
+              urlTriggerMatching: kk.urlTriggerMatching,
+              eventTriggerMatching: kk.eventTriggerMatching,
+              linkedFlagMatching: kk.linkedFlagMatching,
+              sessionId: kk.sessionId,
               triggerGroupMatchers: this.Gt,
               triggerGroupSamplingResults: this.Qt,
-              minimumDuration: this.getMinimumDuration(ee.sessionId)
+              minimumDuration: this.getMinimumDuration(kk.sessionId)
             })
           }
-          getMinimumDuration(ee) {
-            let Pe = null;
-            for (const Ne of this.Gt)
-              if ("trigger_activated" === Ne.triggerStatus(ee)) {
-                const ee = Ne.group.minDurationMs;
-                hq(ee) && (Lq(Pe) || Pe > ee) && (Pe = ee)
-              } return Pe
+          getMinimumDuration(kk) {
+            let Rk = null;
+            for (const jk of this.Gt)
+              if ("trigger_activated" === jk.triggerStatus(kk)) {
+                const kk = jk.group.minDurationMs;
+                DY(kk) && (GY(Rk) || Rk > kk) && (Rk = kk)
+              } return Rk
           }
-          checkUrlTriggers(ee, Pe, Ne, Me) {
-            this.Y.checkUrlBlocklist(Pe, Ne);
-            for (const qe of this.Gt) qe.checkUrlTriggerConditions(Pe, Ne, (Pe => {
-              this.Kt(qe, void 0) && (qe.activateTrigger(Pe, ee), this.updateActiveTriggers(ee), this.Bt(Pe))
-            }), ee)
+          checkUrlTriggers(kk, Rk, jk, rk) {
+            this.Y.checkUrlBlocklist(Rk, jk);
+            for (const Yk of this.Gt) Yk.checkUrlTriggerConditions(Rk, jk, (Rk => {
+              this.Kt(Yk, void 0) && (Yk.activateTrigger(Rk, kk), this.updateActiveTriggers(kk), this.Bt(Rk))
+            }), kk)
           }
-          setupEventTriggerListeners(ee, Pe, Ne) {
-            return this.Wt = ee((ee => {
-              var Ne;
-              if (this.Zt) return Ft.info("[SessionRecorder] Stopping trigger checks - initial buffer flushed"), null === (Ne = this.Wt) || void 0 === Ne || Ne.call(this), void(this.Wt = void 0);
+          setupEventTriggerListeners(kk, Rk, jk) {
+            return this.Wt = kk((kk => {
+              var jk;
+              if (this.Zt) return qT.info("[SessionRecorder] Stopping trigger checks - initial buffer flushed"), null === (jk = this.Wt) || void 0 === jk || jk.call(this), void(this.Wt = void 0);
               try {
-                for (const Ne of this.Gt) Ne.checkEventTriggerConditions(ee.event, (Me => {
-                  if (!this.Kt(Ne, ee.properties)) return;
-                  const qe = (Ne.group.conditions.events || []).filter((Pe => Pe.name === ee.event)),
-                    ye = this._instance.get_property(Gq);
-                  qe.some((Pe => !Pe.properties || 0 === Pe.properties.length || Vt(Pe.properties, ee.properties, ye))) && (Ne.activateTrigger(Me, Pe), this.updateActiveTriggers(Pe), this.Bt(Me))
-                }), Pe)
-              } catch (ee) {
-                Ft.error("Could not activate event trigger for trigger groups", ee)
+                for (const jk of this.Gt) jk.checkEventTriggerConditions(kk.event, (rk => {
+                  if (!this.Kt(jk, kk.properties)) return;
+                  const Yk = (jk.group.conditions.events || []).filter((Rk => Rk.name === kk.event)),
+                    Qk = this._instance.get_property(sY);
+                  Yk.some((Rk => !Rk.properties || 0 === Rk.properties.length || ST(Rk.properties, kk.properties, Qk))) && (jk.activateTrigger(rk, Rk), this.updateActiveTriggers(Rk), this.Bt(rk))
+                }), Rk)
+              } catch (kk) {
+                qT.error("Could not activate event trigger for trigger groups", kk)
               }
             })), this.Wt
           }
-          makeSamplingDecisions(ee) {
-            for (const Ne of this.Gt) {
-              var Pe;
-              const Me = Ne.group,
-                qe = Me.id,
-                ye = Me.sampleRate,
-                Ye = "$posthog_sr_group_sampling_" + qe,
-                te = this._instance.get_property(Ye);
-              let le = null,
-                se = !1,
-                Qe = !1,
-                xe = !1;
-              if (Qq(te)) {
-                const Pe = te.sessionId,
-                  Ne = te.sampleRate,
-                  Me = te.sampled;
-                se = "string" == typeof Pe && Pe !== ee, Qe = hq(Ne) && Ne !== ye, le = Pe === ee && hq(Ne) && Ne === ye && uq(Me) ? Me : null
-              } else le = te === ee || null, se = "string" == typeof te && te !== ee, xe = te === ee;
-              const Re = se || Qe || xe || !uq(le),
-                Le = Re ? ht(ee + qe, ye) : le;
-              Re && this.Vt("triggerGroupSamplingDecisionMade", {
-                group_id: qe,
-                group_name: Me.name,
-                sampleRate: ye,
-                isSampled: Le
-              }), this.Qt.set(qe, Le), null === (Pe = this._instance.persistence) || void 0 === Pe || Pe.register({
-                [Ye]: {
-                  sessionId: ee,
-                  sampleRate: ye,
-                  sampled: Le
+          makeSamplingDecisions(kk) {
+            for (const jk of this.Gt) {
+              var Rk;
+              const rk = jk.group,
+                Yk = rk.id,
+                Qk = rk.sampleRate,
+                wk = "$posthog_sr_group_sampling_" + Yk,
+                Tk = this._instance.get_property(wk);
+              let ck = null,
+                yk = !1,
+                Uk = !1,
+                Ak = !1;
+              if (AY(Tk)) {
+                const Rk = Tk.sessionId,
+                  jk = Tk.sampleRate,
+                  rk = Tk.sampled;
+                yk = "string" == typeof Rk && Rk !== kk, Uk = DY(jk) && jk !== Qk, ck = Rk === kk && DY(jk) && jk === Qk && bY(rk) ? rk : null
+              } else ck = Tk === kk || null, yk = "string" == typeof Tk && Tk !== kk, Ak = Tk === kk;
+              const Ck = yk || Uk || Ak || !bY(ck),
+                Ek = Ck ? bT(kk + Yk, Qk) : ck;
+              Ck && this.Vt("triggerGroupSamplingDecisionMade", {
+                group_id: Yk,
+                group_name: rk.name,
+                sampleRate: Qk,
+                isSampled: Ek
+              }), this.Qt.set(Yk, Ek), null === (Rk = this._instance.persistence) || void 0 === Rk || Rk.register({
+                [wk]: {
+                  sessionId: kk,
+                  sampleRate: Qk,
+                  sampled: Ek
                 }
               })
             }
-            this.updateActiveTriggers(ee)
+            this.updateActiveTriggers(kk)
           }
-          ensureSamplingDecision(ee) {}
+          ensureSamplingDecision(kk) {}
           onFlushComplete() {
             this.Zt = !0
           }
           clearConditionalRecordingPersistence() {
-            var ee, Pe, Ne;
-            null === (ee = this._instance.persistence) || void 0 === ee || ee.unregister("$session_is_sampled"), null === (Pe = this._instance.persistence) || void 0 === Pe || Pe.unregister("$replay_sample_rate"), null === (Ne = this._instance.persistence) || void 0 === Ne || Ne.unregister("$session_past_minimum_duration");
-            for (const Ye of this.Gt) {
-              var Me, qe, ye;
-              const ee = Ye.group.id;
-              null === (Me = this._instance.persistence) || void 0 === Me || Me.unregister("$posthog_sr_group_event_trigger_" + ee), null === (qe = this._instance.persistence) || void 0 === qe || qe.unregister("$posthog_sr_group_url_trigger_" + ee), null === (ye = this._instance.persistence) || void 0 === ye || ye.unregister("$posthog_sr_group_sampling_" + ee)
+            var kk, Rk, jk;
+            null === (kk = this._instance.persistence) || void 0 === kk || kk.unregister("$session_is_sampled"), null === (Rk = this._instance.persistence) || void 0 === Rk || Rk.unregister("$replay_sample_rate"), null === (jk = this._instance.persistence) || void 0 === jk || jk.unregister("$session_past_minimum_duration");
+            for (const wk of this.Gt) {
+              var rk, Yk, Qk;
+              const kk = wk.group.id;
+              null === (rk = this._instance.persistence) || void 0 === rk || rk.unregister("$posthog_sr_group_event_trigger_" + kk), null === (Yk = this._instance.persistence) || void 0 === Yk || Yk.unregister("$posthog_sr_group_url_trigger_" + kk), null === (Qk = this._instance.persistence) || void 0 === Qk || Qk.unregister("$posthog_sr_group_sampling_" + kk)
             }
           }
-          updateActiveTriggers(ee) {
-            const Pe = [];
-            for (const Ne of this.Gt) {
-              const Me = Ne.group,
-                qe = Me.id,
-                ye = "trigger_activated" === Ne.triggerStatus(ee),
-                Ye = !0 === this.Qt.get(qe);
-              ye && Pe.push({
-                id: qe,
-                name: Me.name,
+          updateActiveTriggers(kk) {
+            const Rk = [];
+            for (const jk of this.Gt) {
+              const rk = jk.group,
+                Yk = rk.id,
+                Qk = "trigger_activated" === jk.triggerStatus(kk),
+                wk = !0 === this.Qt.get(Yk);
+              Qk && Rk.push({
+                id: Yk,
+                name: rk.name,
                 matched: !0,
-                sampled: Ye
+                sampled: wk
               })
             }
             this._instance.register_for_session({
-              [iy]: Pe
+              [eQ]: Rk
             })
           }
-          hasPendingTriggers(ee) {
-            for (const Pe of this.Gt)
-              if ("trigger_pending" === Pe.triggerStatus(ee)) return !0;
+          hasPendingTriggers(kk) {
+            for (const Rk of this.Gt)
+              if ("trigger_pending" === Rk.triggerStatus(kk)) return !0;
             return !1
           }
-          getPendingTriggerConditions(ee) {
-            return this.Gt.flatMap((Pe => "trigger_pending" !== Pe.triggerStatusNoSideEffects(ee) ? [] : Pe.getPendingTriggerConditions(ee).map((ee => `trigger group "${Pe.group.name}": ${ee}`))))
+          getPendingTriggerConditions(kk) {
+            return this.Gt.flatMap((Rk => "trigger_pending" !== Rk.triggerStatusNoSideEffects(kk) ? [] : Rk.getPendingTriggerConditions(kk).map((kk => `trigger group "${Rk.group.name}": ${kk}`))))
           }
           stop() {
-            var ee;
-            null === (ee = this.Wt) || void 0 === ee || ee.call(this), this.Wt = void 0, this.Gt.forEach((ee => ee.stop())), this.Gt = [], this.Qt.clear(), this.Y.stop()
+            var kk;
+            null === (kk = this.Wt) || void 0 === kk || kk.call(this), this.Wt = void 0, this.Gt.forEach((kk => kk.stop())), this.Gt = [], this.Qt.clear(), this.Y.stop()
           }
-          Kt(ee, Pe) {
-            const Ne = ee.group.conditions.properties;
-            return !Ne || 0 === Ne.length || Vt(Ne, Pe, this._instance.get_property(Gq))
+          Kt(kk, Rk) {
+            const jk = kk.group.conditions.properties;
+            return !jk || 0 === jk.length || ST(jk, Rk, this._instance.get_property(sY))
           }
-          Jt(ee) {
-            this.Gt.forEach((ee => ee.stop())), this.Gt = [], this.Qt.clear();
-            for (const Pe of ee) {
-              const ee = new ZY(this._instance, Pe, ((ee, Ne) => {
+          Jt(kk) {
+            this.Gt.forEach((kk => kk.stop())), this.Gt = [], this.Qt.clear();
+            for (const Rk of kk) {
+              const kk = new Kw(this._instance, Rk, ((kk, jk) => {
                 this.qt("linked_flag_matched", {
-                  flag: ee,
-                  variant: Ne,
-                  group_id: Pe.id,
-                  group_name: Pe.name
+                  flag: kk,
+                  variant: jk,
+                  group_id: Rk.id,
+                  group_name: Rk.name
                 }), this.Bt()
               }));
-              this.Gt.push(ee)
+              this.Gt.push(kk)
             }
           }
         };
-      const zt = ["gclid", "gclsrc", "dclid", "gbraid", "wbraid", "fbclid", "msclkid", "twclid", "li_fat_id", "igshid", "ttclid", "rdt_cid", "epik", "qclid", "sccid", "oppref", "irclid", "_kx"],
-        Wt = 1e5,
-        kt = /^[A-Za-z0-9]*[A-Za-z][A-Za-z0-9]*$/,
-        Dt = [],
-        Jt = () => !1,
-        vt = "@type @id actionStatus availability bestRating contentRating encodingFormat eventAttendanceMode eventStatus highPrice inLanguage isAccessibleForFree isFamilyFriendly itemCondition itemListOrder lowPrice maximumAttendeeCapacity nonprofitStatus numberOfItems offerCount position price priceCurrency priceValidUntil publicAccess ratingCount ratingValue reviewCount smokingAllowed worstRating".split(" "),
-        pt = "Action BorrowAction ReadAction SearchAction SeekToAction SolveMathAction WatchAction".split(" "),
-        At = "AutoDealer Bakery BarOrPub CafeOrCoffeeShop CollegeOrUniversity Corporation DaySpa Dentist EducationalOrganization Electrician FoodEstablishment GovernmentOrganization HealthClub Hotel LegalService Library LibrarySystem LocalBusiness Locksmith LodgingBusiness MedicalBusiness NGO OnlineStore Organization PerformingGroup Pharmacy Physician Plumber RealEstateAgent Restaurant School SportsOrganization Store".split(" "),
-        nt = "Accommodation AdministrativeArea Country Place State".split(" "),
-        Ut = {
+      const zT = ["gclid", "gclsrc", "dclid", "gbraid", "wbraid", "fbclid", "msclkid", "twclid", "li_fat_id", "igshid", "ttclid", "rdt_cid", "epik", "qclid", "sccid", "oppref", "irclid", "_kx"],
+        FT = 1e5,
+        HT = /^[A-Za-z0-9]*[A-Za-z][A-Za-z0-9]*$/,
+        ZT = [],
+        oT = () => !1,
+        tT = "@type @id actionStatus availability bestRating contentRating encodingFormat eventAttendanceMode eventStatus highPrice inLanguage isAccessibleForFree isFamilyFriendly itemCondition itemListOrder lowPrice maximumAttendeeCapacity nonprofitStatus numberOfItems offerCount position price priceCurrency priceValidUntil publicAccess ratingCount ratingValue reviewCount smokingAllowed worstRating".split(" "),
+        XT = "Action BorrowAction ReadAction SearchAction SeekToAction SolveMathAction WatchAction".split(" "),
+        xT = "AutoDealer Bakery BarOrPub CafeOrCoffeeShop CollegeOrUniversity Corporation DaySpa Dentist EducationalOrganization Electrician FoodEstablishment GovernmentOrganization HealthClub Hotel LegalService Library LibrarySystem LocalBusiness Locksmith LodgingBusiness MedicalBusiness NGO OnlineStore Organization PerformingGroup Pharmacy Physician Plumber RealEstateAgent Restaurant School SportsOrganization Store".split(" "),
+        JT = "Accommodation AdministrativeArea Country Place State".split(" "),
+        NT = {
           AggregateOffer: {
             offers: ["Offer"]
           },
@@ -7177,8 +7177,8 @@ export const modules = {
             educationalUse: !0,
             interactivityType: !0,
             aggregateRating: ["AggregateRating"],
-            potentialAction: pt,
-            publisher: At
+            potentialAction: XT,
+            publisher: xT
           },
           Event: {
             startDate: !0,
@@ -7191,10 +7191,10 @@ export const modules = {
             itemListElement: ["ListItem"]
           },
           ListItem: {
-            item: Dt
+            item: ZT
           },
           Offer: {
-            seller: At
+            seller: xT
           },
           Organization: {
             name: !0,
@@ -7228,7 +7228,7 @@ export const modules = {
             productionDate: !0,
             releaseDate: !0,
             brand: ["Brand", "Organization"],
-            manufacturer: At,
+            manufacturer: xT,
             offers: ["Offer", "AggregateOffer"],
             aggregateRating: ["AggregateRating"]
           },
@@ -7236,416 +7236,416 @@ export const modules = {
             name: !0,
             serviceType: !0,
             category: !0,
-            provider: At,
-            areaServed: nt,
+            provider: xT,
+            areaServed: JT,
             offers: ["AggregateOffer", "Offer"],
             aggregateRating: ["AggregateRating"]
           },
           OfferCatalog: {
             name: !0,
-            itemListElement: Dt
+            itemListElement: ZT
           }
         },
-        wt = [
-          ["3DModel AboutPage Answer Article AudioObject Blog BlogPosting Book Clip CollectionPage Comment ContactPage Course CreativeWorkSeason CreativeWorkSeries DataCatalog DataDownload DataFeed Dataset DiscussionForumPosting Episode FAQPage Game HowTo HowToDirection HowToSection HowToStep HowToTip ImageObject LearningResource MediaObject Message MobileApplication Movie MusicPlaylist MusicRecording NewsArticle Photograph PodcastEpisode PodcastSeries ProfilePage QAPage Question Quiz Recipe Review ScholarlyArticle SearchResultsPage SiteNavigationElement SocialMediaPosting SoftwareApplication TVEpisode TVSeries TechArticle VacationRental VideoGame VideoObject WebApplication WebPage WebPageElement WebSite".split(" "), Ut.CreativeWork],
-          ["BroadcastEvent BusinessEvent EducationEvent Festival MusicEvent SportsEvent TheaterEvent".split(" "), Ut.Event],
-          [At, Ut.Organization],
-          [nt, Ut.Place],
-          ["Car IndividualProduct ProductGroup ProductModel".split(" "), Ut.Product]
+        vT = [
+          ["3DModel AboutPage Answer Article AudioObject Blog BlogPosting Book Clip CollectionPage Comment ContactPage Course CreativeWorkSeason CreativeWorkSeries DataCatalog DataDownload DataFeed Dataset DiscussionForumPosting Episode FAQPage Game HowTo HowToDirection HowToSection HowToStep HowToTip ImageObject LearningResource MediaObject Message MobileApplication Movie MusicPlaylist MusicRecording NewsArticle Photograph PodcastEpisode PodcastSeries ProfilePage QAPage Question Quiz Recipe Review ScholarlyArticle SearchResultsPage SiteNavigationElement SocialMediaPosting SoftwareApplication TVEpisode TVSeries TechArticle VacationRental VideoGame VideoObject WebApplication WebPage WebPageElement WebSite".split(" "), NT.CreativeWork],
+          ["BroadcastEvent BusinessEvent EducationEvent Festival MusicEvent SportsEvent TheaterEvent".split(" "), NT.Event],
+          [xT, NT.Organization],
+          [JT, NT.Place],
+          ["Car IndividualProduct ProductGroup ProductModel".split(" "), NT.Product]
         ];
 
-      function Et(ee, Pe) {
-        return Yq.call(ee, Pe) ? ee[Pe] : void 0
+      function fT(kk, Rk) {
+        return TY.call(kk, Rk) ? kk[Rk] : void 0
       }
 
-      function Tt(ee) {
-        const Pe = typeof ee;
-        return Lq(ee) || "string" === Pe || "number" === Pe || "boolean" === Pe
+      function iT(kk) {
+        const Rk = typeof kk;
+        return GY(kk) || "string" === Rk || "number" === Rk || "boolean" === Rk
       }
 
-      function ot(ee, Pe) {
-        return Pe && function(ee) {
-          return Rq(ee) && /^(https?:\/\/|\/|\.\.?\/)/i.test(ee.trim())
-        }(ee) ? Pe(ee.trim()) || void 0 : ee
+      function VT(kk, Rk) {
+        return Rk && function(kk) {
+          return EY(kk) && /^(https?:\/\/|\/|\.\.?\/)/i.test(kk.trim())
+        }(kk) ? Rk(kk.trim()) || void 0 : kk
       }
 
-      function gt(ee, Pe) {
-        return lq(ee) && ee.every(Tt) ? ee.map((ee => ot(ee, Pe))).filter((ee => !xq(ee))) : Tt(ee) ? ot(ee, Pe) : void 0
+      function sT(kk, Rk) {
+        return yY(kk) && kk.every(iT) ? kk.map((kk => VT(kk, Rk))).filter((kk => !CY(kk))) : iT(kk) ? VT(kk, Rk) : void 0
       }
 
-      function Gt(ee, Pe) {
-        if ("string" != typeof ee) return;
-        const Ne = ee.trim(),
-          Me = Ne.indexOf("#"),
-          qe = 0 > Me ? Ne : Ne.slice(Me + 1);
-        if (qe && !(0 > Me && (/^[a-z][a-z\d+.-]*:/i.test(Ne) || Ne.includes("/") || Ne.includes("?")))) try {
-          return Pe(qe) ? qe : void 0
-        } catch (ee) {
+      function uT(kk, Rk) {
+        if ("string" != typeof kk) return;
+        const jk = kk.trim(),
+          rk = jk.indexOf("#"),
+          Yk = 0 > rk ? jk : jk.slice(rk + 1);
+        if (Yk && !(0 > rk && (/^[a-z][a-z\d+.-]*:/i.test(jk) || jk.includes("/") || jk.includes("?")))) try {
+          return Rk(Yk) ? Yk : void 0
+        } catch (kk) {
           return
         }
       }
 
-      function rt(ee) {
-        if (Yq.call(Ut, ee)) return Ut[ee];
-        for (const [Pe, Ne] of wt)
-          if (Pe.includes(ee)) return Ne
+      function PT(kk) {
+        if (TY.call(NT, kk)) return NT[kk];
+        for (const [Rk, jk] of vT)
+          if (Rk.includes(kk)) return jk
       }
 
-      function Bt(ee, Pe, Ne) {
-        Object.defineProperty(ee, Pe, {
+      function mT(kk, Rk, jk) {
+        Object.defineProperty(kk, Rk, {
           configurable: !0,
           enumerable: !0,
-          value: Ne,
+          value: jk,
           writable: !0
         })
       }
 
-      function Ct(ee, Pe, Ne, Me) {
-        if (lq(ee)) {
-          const qe = ee.map((ee => Ct(ee, Pe, Ne, Me))).filter((ee => !xq(ee)));
-          return qe.length ? qe : void 0
+      function hT(kk, Rk, jk, rk) {
+        if (yY(kk)) {
+          const Yk = kk.map((kk => hT(kk, Rk, jk, rk))).filter((kk => !CY(kk)));
+          return Yk.length ? Yk : void 0
         }
-        return ft(ee, Pe, Ne, Me) || void 0
+        return gT(kk, Rk, jk, rk) || void 0
       }
 
-      function ft(ee, Pe, Ne, Me) {
-        if (!Qq(ee) || ! function(ee) {
-            return ee.remainingNodes ? (ee.remainingNodes--, !0) : (ee.exceeded = !0, !1)
-          }(Ne)) return null;
-        const qe = Et(ee, "@type"),
-          ye = function(ee) {
-            const Pe = new Set,
-              Ne = "string" == typeof ee ? [ee] : lq(ee) ? ee : [],
-              Me = [];
-            for (const qe of Ne) {
-              if ("string" != typeof qe) continue;
-              const ee = qe.replace(/^https?:\/\/schema\.org\//, "");
-              if (100 >= ee.length && kt.test(ee) && !Pe.has(ee) && (Pe.add(ee), Me.push(ee), 20 === Me.length)) break
+      function gT(kk, Rk, jk, rk) {
+        if (!AY(kk) || ! function(kk) {
+            return kk.remainingNodes ? (kk.remainingNodes--, !0) : (kk.exceeded = !0, !1)
+          }(jk)) return null;
+        const Yk = fT(kk, "@type"),
+          Qk = function(kk) {
+            const Rk = new Set,
+              jk = "string" == typeof kk ? [kk] : yY(kk) ? kk : [],
+              rk = [];
+            for (const Yk of jk) {
+              if ("string" != typeof Yk) continue;
+              const kk = Yk.replace(/^https?:\/\/schema\.org\//, "");
+              if (100 >= kk.length && HT.test(kk) && !Rk.has(kk) && (Rk.add(kk), rk.push(kk), 20 === rk.length)) break
             }
-            return Me
-          }(qe),
-          Ye = ye.filter((ee => !!rt(ee) && (!Me || !Me.length || Me.includes(ee)))),
-          te = {};
-        for (const se of vt) {
-          const Me = "@type" === se ? ye.length ? "string" == typeof qe ? ye[0] : ye : void 0 : "@id" === se ? Gt(Et(ee, se), Pe) : gt(Et(ee, se), Ne.maskUrl);
-          xq(Me) || Bt(te, se, Me)
+            return rk
+          }(Yk),
+          wk = Qk.filter((kk => !!PT(kk) && (!rk || !rk.length || rk.includes(kk)))),
+          Tk = {};
+        for (const yk of tT) {
+          const rk = "@type" === yk ? Qk.length ? "string" == typeof Yk ? Qk[0] : Qk : void 0 : "@id" === yk ? uT(fT(kk, yk), Rk) : sT(fT(kk, yk), jk.maskUrl);
+          CY(rk) || mT(Tk, yk, rk)
         }
-        for (const se of Ye) {
-          const Me = rt(se);
-          for (const qe of Object.keys(Me)) {
-            const ye = Et(ee, qe),
-              Ye = Me[qe];
-            if (!0 === Ye) {
-              const ee = gt(ye, Ne.maskUrl);
-              xq(ee) || Bt(te, qe, ee)
+        for (const yk of wk) {
+          const rk = PT(yk);
+          for (const Yk of Object.keys(rk)) {
+            const Qk = fT(kk, Yk),
+              wk = rk[Yk];
+            if (!0 === wk) {
+              const kk = sT(Qk, jk.maskUrl);
+              CY(kk) || mT(Tk, Yk, kk)
             } else {
-              const ee = Ct(ye, Pe, Ne, Ye);
-              xq(ee) || Bt(te, qe, ee)
+              const kk = hT(Qk, Rk, jk, wk);
+              CY(kk) || mT(Tk, Yk, kk)
             }
           }
         }
-        const le = Ct(Et(ee, "@graph"), Pe, Ne);
-        return xq(le) || Bt(te, "@graph", le), Object.keys(te).length ? te : null
+        const ck = hT(fT(kk, "@graph"), Rk, jk);
+        return CY(ck) || mT(Tk, "@graph", ck), Object.keys(Tk).length ? Tk : null
       }
 
-      function It(ee, Pe, Ne) {
-        if (!Qq(ee)) return null;
-        const qe = Et(ee, "@context");
-        if ("string" != typeof qe || !/^https?:\/\/schema\.org\/?$/.test(qe)) return null;
-        const ye = ft(ee, Pe, Ne);
-        return ye ? Me({
+      function eT(kk, Rk, jk) {
+        if (!AY(kk)) return null;
+        const Yk = fT(kk, "@context");
+        if ("string" != typeof Yk || !/^https?:\/\/schema\.org\/?$/.test(Yk)) return null;
+        const Qk = gT(kk, Rk, jk);
+        return Qk ? rk({
           "@context": "https://schema.org"
-        }, ye) : null
+        }, Qk) : null
       }
 
-      function it(ee) {
-        var Pe;
-        return "SCRIPT" === ee.nodeName && "application/ld+json" === (null === (Pe = ee.getAttribute("type")) || void 0 === Pe ? void 0 : Pe.trim().toLowerCase())
+      function WT(kk) {
+        var Rk;
+        return "SCRIPT" === kk.nodeName && "application/ld+json" === (null === (Rk = kk.getAttribute("type")) || void 0 === Rk ? void 0 : Rk.trim().toLowerCase())
       }
 
-      function Ot(ee, Pe, Ne) {
-        if ("string" == typeof Pe ? ee.classList.contains(Pe) : Pe && Array.from(ee.classList).some((ee => (Pe.lastIndex = 0, Pe.test(ee))))) return !0;
+      function OT(kk, Rk, jk) {
+        if ("string" == typeof Rk ? kk.classList.contains(Rk) : Rk && Array.from(kk.classList).some((kk => (Rk.lastIndex = 0, Rk.test(kk))))) return !0;
         try {
-          return !!Ne && ee.matches(Ne)
-        } catch (ee) {
+          return !!jk && kk.matches(jk)
+        } catch (kk) {
           return !1
         }
       }
 
-      function ct(ee, Pe, Ne) {
-        for (let Me = ee; Me;) {
-          if (Ot(Me, Pe, Ne)) return !0;
-          const ee = Me.parentNode;
-          Me = Me.parentElement || (ee && ee.nodeType === ee.DOCUMENT_FRAGMENT_NODE ? ee.host : null)
+      function MT(kk, Rk, jk) {
+        for (let rk = kk; rk;) {
+          if (OT(rk, Rk, jk)) return !0;
+          const kk = rk.parentNode;
+          rk = rk.parentElement || (kk && kk.nodeType === kk.DOCUMENT_FRAGMENT_NODE ? kk.host : null)
         }
         return !1
       }
 
-      function bt(ee) {
-        return it(ee) ? [ee] : ee.nodeType !== ee.ELEMENT_NODE ? [] : Array.from(ee.querySelectorAll("script")).filter(it)
+      function kc(kk) {
+        return WT(kk) ? [kk] : kk.nodeType !== kk.ELEMENT_NODE ? [] : Array.from(kk.querySelectorAll("script")).filter(WT)
       }
 
-      function el(ee) {
-        return Qq(ee) ? ee.network_timing : ee
+      function Rc(kk) {
+        return AY(kk) ? kk.network_timing : kk
       }
-      const Pl = vq("[SessionRecording]"),
-        Nl = [1, 2, 3, 4, 5, 6, 7, 12],
-        Ml = ee => ({
-          rrwebMethod: ee,
+      const jc = oY("[SessionRecording]"),
+        rc = [1, 2, 3, 4, 5, 6, 7, 12],
+        Yc = kk => ({
+          rrwebMethod: kk,
           enqueuedAt: Date.now(),
           attempt: 1
         });
 
-      function ql() {
-        var ee;
-        return null == qq || null === (ee = qq.__PosthogExtensions__) || void 0 === ee ? void 0 : ee.rrweb
+      function Qc() {
+        var kk;
+        return null == QY || null === (kk = QY.__PosthogExtensions__) || void 0 === kk ? void 0 : kk.rrweb
       }
 
-      function yl() {
-        var ee;
-        return null === (ee = ql()) || void 0 === ee ? void 0 : ee.record
+      function wc() {
+        var kk;
+        return null === (kk = Qc()) || void 0 === kk ? void 0 : kk.record
       }
 
-      function Yl(ee) {
+      function Tc(kk) {
         try {
-          return JSON.stringify(ee)
-        } catch (Pe) {
-          if (Pe instanceof RangeError) throw Pe;
-          return JSON.stringify(ee, zY())
+          return JSON.stringify(kk)
+        } catch (Rk) {
+          if (Rk instanceof RangeError) throw Rk;
+          return JSON.stringify(kk, zw())
         }
       }
 
-      function tl(ee) {
-        return st(function(ee, Pe) {
-          void 0 === Pe && (Pe = {});
-          var Ne = function() {
-              var ee = 4294967295;
+      function cc(kk) {
+        return AT(function(kk, Rk) {
+          void 0 === Rk && (Rk = {});
+          var jk = function() {
+              var kk = 4294967295;
               return {
-                p(Pe) {
-                  for (var Ne = ee, Me = 0; Pe.length > Me; ++Me) Ne = tt[255 & Ne ^ Pe[Me]] ^ Ne >>> 8;
-                  ee = Ne
+                p(Rk) {
+                  for (var jk = kk, rk = 0; Rk.length > rk; ++rk) jk = yT[255 & jk ^ Rk[rk]] ^ jk >>> 8;
+                  kk = jk
                 },
-                d: () => 4294967295 ^ ee
+                d: () => 4294967295 ^ kk
               }
             }(),
-            Me = ee.length;
-          Ne.p(ee);
-          var qe, ye, Ye, te, le = (te = 10 + ((qe = Pe).filename && qe.filename.length + 1 || 0), function(ee, Pe, Ne, Me, qe, ye) {
-              var Ye = ee.length,
-                te = new JY(Me + Ye + 5 * (1 + Math.floor(Ye / 7e3)) + 8),
-                le = te.subarray(Me, te.length - 8),
-                se = 0;
-              if (!Pe || 8 > Ye)
-                for (var Qe = 0; Ye >= Qe; Qe += 65535) {
-                  var xe = Qe + 65535;
-                  Ye > xe ? se = qt(le, se, ee.subarray(Qe, xe)) : (le[Qe] = ye, se = qt(le, se, ee.subarray(Qe, Ye)))
+            rk = kk.length;
+          jk.p(kk);
+          var Yk, Qk, wk, Tk, ck = (Tk = 10 + ((Yk = Rk).filename && Yk.filename.length + 1 || 0), function(kk, Rk, jk, rk, Yk, Qk) {
+              var wk = kk.length,
+                Tk = new ow(rk + wk + 5 * (1 + Math.floor(wk / 7e3)) + 8),
+                ck = Tk.subarray(rk, Tk.length - 8),
+                yk = 0;
+              if (!Rk || 8 > wk)
+                for (var Uk = 0; wk >= Uk; Uk += 65535) {
+                  var Ak = Uk + 65535;
+                  wk > Ak ? yk = wT(ck, yk, kk.subarray(Uk, Ak)) : (ck[Uk] = Qk, yk = wT(ck, yk, kk.subarray(Uk, wk)))
                 } else {
-                  for (var Re = Yt[Pe - 1], Le = Re >>> 13, me = 8191 & Re, he = (1 << Ne) - 1, ue = new vY(32768), He = new vY(he + 1), Xe = Math.ceil(Ne / 3), de = 2 * Xe, Ve = function(Pe) {
-                      return (ee[Pe] ^ ee[Pe + 1] << Xe ^ ee[Pe + 2] << de) & he
-                    }, Fe = new pY(25e3), Se = new vY(288), Ze = new vY(32), je = 0, Ke = 0, ze = (Qe = 0, 0), We = 0, ke = 0; Ye > Qe; ++Qe) {
-                    var De = Ve(Qe),
-                      Je = 32767 & Qe,
-                      ve = He[De];
-                    if (ue[Je] = ve, He[De] = Je, Qe >= We) {
-                      var pe = Ye - Qe;
-                      if ((je > 7e3 || ze > 24576) && pe > 423) {
-                        se = yt(ee, le, 0, Fe, Se, Ze, Ke, ze, ke, Qe - ke, se), ze = je = Ke = 0, ke = Qe;
-                        for (var Ae = 0; 286 > Ae; ++Ae) Se[Ae] = 0;
-                        for (Ae = 0; 30 > Ae; ++Ae) Ze[Ae] = 0
+                  for (var Ck = cT[Rk - 1], Ek = Ck >>> 13, Gk = 8191 & Ck, Lk = (1 << jk) - 1, Dk = new tw(32768), bk = new tw(Lk + 1), Bk = Math.ceil(jk / 3), Ik = 2 * Bk, dk = function(Rk) {
+                      return (kk[Rk] ^ kk[Rk + 1] << Bk ^ kk[Rk + 2] << Ik) & Lk
+                    }, lk = new Xw(25e3), Sk = new tw(288), qk = new tw(32), nk = 0, Kk = 0, ak = (Uk = 0, 0), pk = 0, zk = 0; wk > Uk; ++Uk) {
+                    var Fk = dk(Uk),
+                      Hk = 32767 & Uk,
+                      Zk = bk[Fk];
+                    if (Dk[Hk] = Zk, bk[Fk] = Hk, Uk >= pk) {
+                      var tk = wk - Uk;
+                      if ((nk > 7e3 || ak > 24576) && tk > 423) {
+                        yk = TT(kk, ck, 0, lk, Sk, qk, Kk, ak, zk, Uk - zk, yk), ak = nk = Kk = 0, zk = Uk;
+                        for (var Xk = 0; 286 > Xk; ++Xk) Sk[Xk] = 0;
+                        for (Xk = 0; 30 > Xk; ++Xk) qk[Xk] = 0
                       }
-                      var ne = 2,
-                        Ue = 0,
-                        we = me,
-                        Ee = Je - ve & 32767;
-                      if (pe > 2 && De == Ve(Qe - Ee))
-                        for (var Te = Math.min(Le, pe) - 1, oe = Math.min(32767, Qe), ge = Math.min(258, pe); oe >= Ee && --we && Je != ve;) {
-                          if (ee[Qe + ne] == ee[Qe + ne - Ee]) {
-                            for (var Ge = 0; ge > Ge && ee[Qe + Ge] == ee[Qe + Ge - Ee]; ++Ge);
-                            if (Ge > ne) {
-                              if (ne = Ge, Ue = Ee, Ge > Te) break;
-                              var re = Math.min(Ee, Ge - 2),
-                                Be = 0;
-                              for (Ae = 0; re > Ae; ++Ae) {
-                                var Ce = Qe - Ee + Ae + 32768 & 32767,
-                                  fe = Ce - ue[Ce] + 32768 & 32767;
-                                fe > Be && (Be = fe, ve = Ce)
+                      var xk = 2,
+                        Jk = 0,
+                        Nk = Gk,
+                        vk = Hk - Zk & 32767;
+                      if (tk > 2 && Fk == dk(Uk - vk))
+                        for (var fk = Math.min(Ek, tk) - 1, ik = Math.min(32767, Uk), Vk = Math.min(258, tk); ik >= vk && --Nk && Hk != Zk;) {
+                          if (kk[Uk + xk] == kk[Uk + xk - vk]) {
+                            for (var sk = 0; Vk > sk && kk[Uk + sk] == kk[Uk + sk - vk]; ++sk);
+                            if (sk > xk) {
+                              if (xk = sk, Jk = vk, sk > fk) break;
+                              var uk = Math.min(vk, sk - 2),
+                                Pk = 0;
+                              for (Xk = 0; uk > Xk; ++Xk) {
+                                var mk = Uk - vk + Xk + 32768 & 32767,
+                                  hk = mk - Dk[mk] + 32768 & 32767;
+                                hk > Pk && (Pk = hk, Zk = mk)
                               }
                             }
                           }
-                          Ee += (Je = ve) - (ve = ue[Je]) + 32768 & 32767
+                          vk += (Hk = Zk) - (Zk = Dk[Hk]) + 32768 & 32767
                         }
-                      if (Ue) {
-                        Fe[ze++] = 268435456 | TY[ne] << 18 | oY[Ue];
-                        var Ie = 31 & TY[ne],
-                          ie = 31 & oY[Ue];
-                        Ke += AY[Ie] + nY[ie], ++Se[257 + Ie], ++Ze[ie], We = Qe + ne, ++je
-                      } else Fe[ze++] = ee[Qe], ++Se[ee[Qe]]
+                      if (Jk) {
+                        lk[ak++] = 268435456 | iw[xk] << 18 | Vw[Jk];
+                        var gk = 31 & iw[xk],
+                          ek = 31 & Vw[Jk];
+                        Kk += xw[gk] + Jw[ek], ++Sk[257 + gk], ++qk[ek], pk = Uk + xk, ++nk
+                      } else lk[ak++] = kk[Uk], ++Sk[kk[Uk]]
                     }
                   }
-                  se = yt(ee, le, ye, Fe, Se, Ze, Ke, ze, ke, Qe - ke, se)
+                  yk = TT(kk, ck, Qk, lk, Sk, qk, Kk, ak, zk, Uk - zk, yk)
                 }
-              return cY(te, 0, Me + OY(se) + 8)
-            }(ye = ee, null == (Ye = Pe).level ? 6 : Ye.level, null == Ye.mem ? Math.ceil(1.5 * Math.max(8, Math.min(13, Math.log(ye.length)))) : 12 + Ye.mem, te, 0, !0)),
-            se = le.length;
-          return function(ee, Pe) {
-            var Ne = Pe.filename;
-            if (ee[0] = 31, ee[1] = 139, ee[2] = 8, ee[8] = 2 > Pe.level ? 4 : 9 == Pe.level ? 2 : 0, ee[9] = 3, 0 != Pe.mtime && lt(ee, 4, Math.floor(new Date(Pe.mtime || Date.now()) / 1e3)), Ne) {
-              ee[3] = 8;
-              for (var Me = 0; Ne.length >= Me; ++Me) ee[Me + 10] = Ne.charCodeAt(Me)
+              return Mw(Tk, 0, rk + Ow(yk) + 8)
+            }(Qk = kk, null == (wk = Rk).level ? 6 : wk.level, null == wk.mem ? Math.ceil(1.5 * Math.max(8, Math.min(13, Math.log(Qk.length)))) : 12 + wk.mem, Tk, 0, !0)),
+            yk = ck.length;
+          return function(kk, Rk) {
+            var jk = Rk.filename;
+            if (kk[0] = 31, kk[1] = 139, kk[2] = 8, kk[8] = 2 > Rk.level ? 4 : 9 == Rk.level ? 2 : 0, kk[9] = 3, 0 != Rk.mtime && UT(kk, 4, Math.floor(new Date(Rk.mtime || Date.now()) / 1e3)), jk) {
+              kk[3] = 8;
+              for (var rk = 0; jk.length >= rk; ++rk) kk[rk + 10] = jk.charCodeAt(rk)
             }
-          }(le, Pe), lt(le, se - 8, Ne.d()), lt(le, se - 4, Me), le
-        }(function(ee) {
-          var Pe = ee.length;
-          if ("undefined" != typeof TextEncoder) return (new TextEncoder).encode(ee);
-          for (var Ne = new JY(ee.length + (ee.length >>> 1)), Me = 0, qe = function(ee) {
-              Ne[Me++] = ee
-            }, ye = 0; Pe > ye; ++ye) {
-            if (Me + 5 > Ne.length) {
-              var Ye = new JY(Me + 8 + (Pe - ye << 1));
-              Ye.set(Ne), Ne = Ye
+          }(ck, Rk), UT(ck, yk - 8, jk.d()), UT(ck, yk - 4, rk), ck
+        }(function(kk) {
+          var Rk = kk.length;
+          if ("undefined" != typeof TextEncoder) return (new TextEncoder).encode(kk);
+          for (var jk = new ow(kk.length + (kk.length >>> 1)), rk = 0, Yk = function(kk) {
+              jk[rk++] = kk
+            }, Qk = 0; Rk > Qk; ++Qk) {
+            if (rk + 5 > jk.length) {
+              var wk = new ow(rk + 8 + (Rk - Qk << 1));
+              wk.set(jk), jk = wk
             }
-            var te = ee.charCodeAt(ye);
-            128 > te ? qe(te) : 2048 > te ? (qe(192 | te >>> 6), qe(128 | 63 & te)) : te > 55295 && 57344 > te ? (qe(240 | (te = 65536 + (1047552 & te) | 1023 & ee.charCodeAt(++ye)) >>> 18), qe(128 | te >>> 12 & 63), qe(128 | te >>> 6 & 63), qe(128 | 63 & te)) : (qe(224 | te >>> 12), qe(128 | te >>> 6 & 63), qe(128 | 63 & te))
+            var Tk = kk.charCodeAt(Qk);
+            128 > Tk ? Yk(Tk) : 2048 > Tk ? (Yk(192 | Tk >>> 6), Yk(128 | 63 & Tk)) : Tk > 55295 && 57344 > Tk ? (Yk(240 | (Tk = 65536 + (1047552 & Tk) | 1023 & kk.charCodeAt(++Qk)) >>> 18), Yk(128 | Tk >>> 12 & 63), Yk(128 | Tk >>> 6 & 63), Yk(128 | 63 & Tk)) : (Yk(224 | Tk >>> 12), Yk(128 | Tk >>> 6 & 63), Yk(128 | 63 & Tk))
           }
-          return cY(Ne, 0, Me)
-        }(Yl(ee))), !0)
+          return Mw(jk, 0, rk)
+        }(Tc(kk))), !0)
       }
 
-      function ll(ee) {
-        return sl.apply(this, arguments)
+      function yc(kk) {
+        return Uc.apply(this, arguments)
       }
 
-      function sl() {
-        return sl = ye((function*(ee) {
-          const Pe = yield function(ee) {
-            return zq.apply(this, arguments)
-          }(Yl(ee), Lt.DEBUG, {
+      function Uc() {
+        return Uc = Qk((function*(kk) {
+          const Rk = yield function(kk) {
+            return pY.apply(this, arguments)
+          }(Tc(kk), LT.DEBUG, {
             rethrow: !0
           });
-          return st(new Uint8Array(yield Pe.arrayBuffer()), !0)
-        })), sl.apply(this, arguments)
+          return AT(new Uint8Array(yield Rk.arrayBuffer()), !0)
+        })), Uc.apply(this, arguments)
       }
-      let Ql, xl;
-      const Rl = "undefined" != typeof globalThis && "CompressionStream" in globalThis && "TextEncoder" in globalThis && "Response" in globalThis && "function" == typeof Response.prototype.blob;
-      let Ll = !1;
+      let Ac, Cc;
+      const Ec = "undefined" != typeof globalThis && "CompressionStream" in globalThis && "TextEncoder" in globalThis && "Response" in globalThis && "function" == typeof Response.prototype.blob;
+      let Gc = !1;
 
-      function ml(ee) {
-        var Pe;
-        return lq(ee) && 0 === ee.length ? (Ql = null !== (Pe = Ql) && void 0 !== Pe ? Pe : tl([]), Ql) : tl(ee)
-      }
-
-      function hl(ee) {
-        return ul.apply(this, arguments)
+      function Lc(kk) {
+        var Rk;
+        return yY(kk) && 0 === kk.length ? (Ac = null !== (Rk = Ac) && void 0 !== Rk ? Rk : cc([]), Ac) : cc(kk)
       }
 
-      function ul() {
-        return (ul = ye((function*(ee) {
-          var Pe;
-          return lq(ee) && 0 === ee.length ? Ql || (xl = null !== (Pe = xl) && void 0 !== Pe ? Pe : ll([]).then((ee => (Ql = ee, ee))).catch((ee => {
-            throw Ql = void 0, xl = void 0, ee
-          })), xl) : ll(ee)
+      function Dc(kk) {
+        return bc.apply(this, arguments)
+      }
+
+      function bc() {
+        return (bc = Qk((function*(kk) {
+          var Rk;
+          return yY(kk) && 0 === kk.length ? Ac || (Cc = null !== (Rk = Cc) && void 0 !== Rk ? Rk : yc([]).then((kk => (Ac = kk, kk))).catch((kk => {
+            throw Ac = void 0, Cc = void 0, kk
+          })), Cc) : yc(kk)
         }))).apply(this, arguments)
       }
 
-      function Hl(ee) {
-        return Rl && !Ll && function(ee) {
-          return 2 === ee.type || 3 === ee.type && (0 === ee.data.source || 8 === ee.data.source)
-        }(ee)
+      function Bc(kk) {
+        return Ec && !Gc && function(kk) {
+          return 2 === kk.type || 3 === kk.type && (0 === kk.data.source || 8 === kk.data.source)
+        }(kk)
       }
 
-      function Xl(ee) {
+      function Ic(kk) {
         return {
-          event: ee,
-          size: kY(ee)
+          event: kk,
+          size: Hw(kk)
         }
       }
 
-      function dl(ee, Pe) {
-        return Me(Me({}, ee), {}, {
-          data: Pe,
+      function dc(kk, Rk) {
+        return rk(rk({}, kk), {}, {
+          data: Rk,
           cv: "2024-10"
         })
       }
 
-      function Vl(ee, Pe) {
-        return Me(Me({}, ee), {}, {
+      function lc(kk, Rk) {
+        return rk(rk({}, kk), {}, {
           cv: "2024-10",
-          data: Me(Me({}, ee.data), Pe)
+          data: rk(rk({}, kk.data), Rk)
         })
       }
 
-      function Fl(ee) {
+      function Sc(kk) {
         try {
-          if (2 === ee.type) return Xl(dl(ee, tl(ee.data)));
-          if (3 === ee.type && 0 === ee.data.source) return Xl(Vl(ee, {
-            texts: ml(ee.data.texts),
-            attributes: ml(ee.data.attributes),
-            removes: ml(ee.data.removes),
-            adds: ml(ee.data.adds)
+          if (2 === kk.type) return Ic(dc(kk, cc(kk.data)));
+          if (3 === kk.type && 0 === kk.data.source) return Ic(lc(kk, {
+            texts: Lc(kk.data.texts),
+            attributes: Lc(kk.data.attributes),
+            removes: Lc(kk.data.removes),
+            adds: Lc(kk.data.adds)
           }));
-          if (3 === ee.type && 8 === ee.data.source) return Xl(Vl(ee, {
-            adds: ee.data.adds ? tl(ee.data.adds) : void 0,
-            removes: ee.data.removes ? tl(ee.data.removes) : void 0
+          if (3 === kk.type && 8 === kk.data.source) return Ic(lc(kk, {
+            adds: kk.data.adds ? cc(kk.data.adds) : void 0,
+            removes: kk.data.removes ? cc(kk.data.removes) : void 0
           }))
-        } catch (ee) {
-          Pl.warn("could not compress event - will use uncompressed event", ee)
+        } catch (kk) {
+          jc.warn("could not compress event - will use uncompressed event", kk)
         }
         return {
-          event: ee,
-          size: WY(ee)
+          event: kk,
+          size: Fw(kk)
         }
       }
 
-      function Sl() {
-        return (Sl = ye((function*(ee) {
+      function qc() {
+        return (qc = Qk((function*(kk) {
           try {
-            if (2 === ee.type) return Xl(dl(ee, yield ll(ee.data)));
-            if (3 === ee.type && 0 === ee.data.source) {
-              const [Pe, Ne, Me, qe] = yield Promise.all([hl(ee.data.texts), hl(ee.data.attributes), hl(ee.data.removes), hl(ee.data.adds)]);
-              return Xl(Vl(ee, {
-                texts: Pe,
-                attributes: Ne,
-                removes: Me,
-                adds: qe
+            if (2 === kk.type) return Ic(dc(kk, yield yc(kk.data)));
+            if (3 === kk.type && 0 === kk.data.source) {
+              const [Rk, jk, rk, Yk] = yield Promise.all([Dc(kk.data.texts), Dc(kk.data.attributes), Dc(kk.data.removes), Dc(kk.data.adds)]);
+              return Ic(lc(kk, {
+                texts: Rk,
+                attributes: jk,
+                removes: rk,
+                adds: Yk
               }))
             }
-            if (3 === ee.type && 8 === ee.data.source) {
-              const [Pe, Ne] = yield Promise.all([ee.data.adds ? ll(ee.data.adds) : void 0, ee.data.removes ? ll(ee.data.removes) : void 0]);
-              return Xl(Vl(ee, {
-                adds: Pe,
-                removes: Ne
+            if (3 === kk.type && 8 === kk.data.source) {
+              const [Rk, jk] = yield Promise.all([kk.data.adds ? yc(kk.data.adds) : void 0, kk.data.removes ? yc(kk.data.removes) : void 0]);
+              return Ic(lc(kk, {
+                adds: Rk,
+                removes: jk
               }))
             }
-          } catch (Pe) {
-            return (ee => {
-              if (!ee || "object" != typeof ee) return !1;
-              const Pe = "name" in ee ? String(ee.name) : "";
-              return (ee => !(!ee || "object" != typeof ee) && "NotReadableError" === ("name" in ee ? String(ee.name) : ""))(ee) || Pe === Fq
-            })(Pe) && (Ll = !0), Pl.warn("could not compress event asynchronously - trying synchronous compression", Pe), Fl(ee)
+          } catch (Rk) {
+            return (kk => {
+              if (!kk || "object" != typeof kk) return !1;
+              const Rk = "name" in kk ? String(kk.name) : "";
+              return (kk => !(!kk || "object" != typeof kk) && "NotReadableError" === ("name" in kk ? String(kk.name) : ""))(kk) || Rk === SY
+            })(Rk) && (Gc = !0), jc.warn("could not compress event asynchronously - trying synchronous compression", Rk), Sc(kk)
           }
           return {
-            event: ee,
-            size: WY(ee)
+            event: kk,
+            size: Fw(kk)
           }
         }))).apply(this, arguments)
       }
 
-      function Zl(ee, Pe) {
-        return 5 === ee.type && ee.data.tag === Pe
+      function nc(kk, Rk) {
+        return 5 === kk.type && kk.data.tag === Rk
       }
 
-      function jl(ee) {
-        return Zl(ee, "sessionIdle")
+      function Kc(kk) {
+        return nc(kk, "sessionIdle")
       }
 
-      function Kl(ee) {
-        return Zl(ee, "$session_ending")
+      function ac(kk) {
+        return nc(kk, "$session_ending")
       }
 
-      function zl(ee) {
-        return Zl(ee, "$session_starting")
+      function pc(kk) {
+        return nc(kk, "$session_starting")
       }
-      var Wl = class {
+      var zc = class {
         get sessionId() {
           return this.Xt
         }
@@ -7657,73 +7657,73 @@ export const modules = {
           return this._instance.config.session_recording.session_idle_threshold_ms || 3e5
         }
         get ee() {
-          return Zt(this._instance.get_property(oy), this.sessionId)
+          return KT(this._instance.get_property(iQ), this.sessionId)
         }
         get zt() {
-          var ee;
-          const Pe = null === (ee = this.ne) || void 0 === ee ? void 0 : ee.sampleRate;
-          return hq(Pe) ? Pe : null
+          var kk;
+          const Rk = null === (kk = this.ne) || void 0 === kk ? void 0 : kk.sampleRate;
+          return DY(Rk) ? Rk : null
         }
         get ie() {
-          var ee, Pe;
-          return null !== (ee = null === (Pe = this.re) || void 0 === Pe ? void 0 : Pe.getMinimumDuration(this.sessionId)) && void 0 !== ee ? ee : null
+          var kk, Rk;
+          return null !== (kk = null === (Rk = this.re) || void 0 === Rk ? void 0 : Rk.getMinimumDuration(this.sessionId)) && void 0 !== kk ? kk : null
         }
-        constructor(ee, Pe) {
-          this._instance = ee, this.oe = "/s/", this._forceAllowLocalhostNetworkCapture = !1, this.se = void 0, this.ae = !1, this.le = Date.now(), this.ue = !1, this.ce = [], this.de = "unknown", this.he = 0, this.fe = 0, this.ve = 0, this.pe = 0, this.me = 0, this.ge = !1, this.ye = !1, this.be = !1, this.we = !1, this.ke = !1, this._e = !1, this.Se = !1, this.xe = !1, this.Ce = !1, this.Ie = !1, this.Me = !1, this.Te = void 0, this.Re = void 0, this.Ee = !1, this.Ae = [], this.$e = 0, this.Oe = 0, this.Pe = !1, this.Le = void 0, this.Wt = void 0, this.De = void 0, this.Fe = void 0, this.Ne = void 0, this.qe = (ee, Pe, Ne) => {
-            var Me, qe, ye, Ye;
-            if (!Ne) return;
-            if (ee === this.Xt && Pe === this.je) return;
-            const te = !Ne.noSessionId && (Ne.activityTimeout || Ne.sessionPastMaximumLength),
-              le = this.Xt,
-              se = this.je;
-            var Qe;
-            if (te && this.Vt("$session_ending", {
-                currentSessionId: le,
-                currentWindowId: se,
-                nextSessionId: ee,
-                nextWindowId: Pe,
-                changeReason: Ne,
+        constructor(kk, Rk) {
+          this._instance = kk, this.oe = "/s/", this._forceAllowLocalhostNetworkCapture = !1, this.se = void 0, this.ae = !1, this.le = Date.now(), this.ue = !1, this.ce = [], this.de = "unknown", this.he = 0, this.fe = 0, this.ve = 0, this.pe = 0, this.me = 0, this.ge = !1, this.ye = !1, this.be = !1, this.we = !1, this.ke = !1, this._e = !1, this.Se = !1, this.xe = !1, this.Ce = !1, this.Ie = !1, this.Me = !1, this.Te = void 0, this.Re = void 0, this.Ee = !1, this.Ae = [], this.$e = 0, this.Oe = 0, this.Pe = !1, this.Le = void 0, this.Wt = void 0, this.De = void 0, this.Fe = void 0, this.Ne = void 0, this.qe = (kk, Rk, jk) => {
+            var rk, Yk, Qk, wk;
+            if (!jk) return;
+            if (kk === this.Xt && Rk === this.je) return;
+            const Tk = !jk.noSessionId && (jk.activityTimeout || jk.sessionPastMaximumLength),
+              ck = this.Xt,
+              yk = this.je;
+            var Uk;
+            if (Tk && this.Vt("$session_ending", {
+                currentSessionId: ck,
+                currentWindowId: yk,
+                nextSessionId: kk,
+                nextWindowId: Rk,
+                changeReason: jk,
                 lastActivityTimestamp: this.le,
-                flushed_size: null === (Qe = this.Be) || void 0 === Qe ? void 0 : Qe.currentTrackedSize(le)
-              }), null === (Me = this._instance.persistence) || void 0 === Me || Me.unregister("$debug_first_full_snapshot_timestamp"), null === (qe = ql()) || void 0 === qe || null === (ye = qe.resetMaxDepthState) || void 0 === ye || ye.call(qe), this.Vt("$session_id_change", {
-                sessionId: ee,
-                windowId: Pe,
-                changeReason: Ne
-              }), this.ze(), !(!1 === this.de && this.isStarted || this.Xt === ee && this.je === Pe)) {
-              const Pe = this.Xt !== ee && !1 !== this.de;
-              this.de = "unknown", this.He(Pe)
+                flushed_size: null === (Uk = this.Be) || void 0 === Uk ? void 0 : Uk.currentTrackedSize(ck)
+              }), null === (rk = this._instance.persistence) || void 0 === rk || rk.unregister("$debug_first_full_snapshot_timestamp"), null === (Yk = Qc()) || void 0 === Yk || null === (Qk = Yk.resetMaxDepthState) || void 0 === Qk || Qk.call(Yk), this.Vt("$session_id_change", {
+                sessionId: kk,
+                windowId: Rk,
+                changeReason: jk
+              }), this.ze(), !(!1 === this.de && this.isStarted || this.Xt === kk && this.je === Rk)) {
+              const Rk = this.Xt !== kk && !1 !== this.de;
+              this.de = "unknown", this.He(Rk)
             }
-            te && this.Vt("$session_starting", {
-              previousSessionId: le,
-              previousWindowId: se,
-              nextSessionId: ee,
-              nextWindowId: Pe,
-              changeReason: Ne,
+            Tk && this.Vt("$session_starting", {
+              previousSessionId: ck,
+              previousWindowId: yk,
+              nextSessionId: kk,
+              nextWindowId: Rk,
+              changeReason: jk,
               lastActivityTimestamp: this.le
-            }), null === (Ye = this.re) || void 0 === Ye || Ye.makeSamplingDecisions(ee)
+            }), null === (wk = this.re) || void 0 === wk || wk.makeSamplingDecisions(kk)
           }, this.Ue = !1, this.We = () => {
-            var ee;
-            return (null === (ee = this._instance.persistence) || void 0 === ee ? void 0 : ee.props.$session_past_minimum_duration) === this.Xt
+            var kk;
+            return (null === (kk = this._instance.persistence) || void 0 === kk ? void 0 : kk.props.$session_past_minimum_duration) === this.Xt
           }, this.Ve = () => {
-            var ee, Pe;
+            var kk, Rk;
             if (0 === this.Rt.data.length) return null;
-            const Ne = null === (ee = this.Rt.data[0]) || void 0 === ee ? void 0 : ee.timestamp,
-              Me = null === (Pe = this.Rt.data[this.Rt.data.length - 1]) || void 0 === Pe ? void 0 : Pe.timestamp;
-            return hq(Ne) && hq(Me) ? Me - Ne : null
+            const jk = null === (kk = this.Rt.data[0]) || void 0 === kk ? void 0 : kk.timestamp,
+              rk = null === (Rk = this.Rt.data[this.Rt.data.length - 1]) || void 0 === Rk ? void 0 : Rk.timestamp;
+            return DY(jk) && DY(rk) ? rk - jk : null
           }, this.Ge = () => {
-            var ee, Pe;
-            const Ne = this.ie;
-            if (!hq(Ne)) return !1;
-            if (null === (ee = null === (Pe = this._instance.config.session_recording) || void 0 === Pe ? void 0 : Pe.strictMinimumDuration) || void 0 === ee || !ee) {
-              const ee = this.Qe;
-              return hq(ee) && ee >= 0 && Ne > ee
+            var kk, Rk;
+            const jk = this.ie;
+            if (!DY(jk)) return !1;
+            if (null === (kk = null === (Rk = this._instance.config.session_recording) || void 0 === Rk ? void 0 : Rk.strictMinimumDuration) || void 0 === kk || !kk) {
+              const kk = this.Qe;
+              return DY(kk) && kk >= 0 && jk > kk
             }
             if (this.We()) return !1;
-            const Me = this.Ve();
-            return !!Lq(Me) || Ne > Me || (null === (qe = this._instance.persistence) || void 0 === qe || qe.register({
+            const rk = this.Ve();
+            return !!GY(rk) || jk > rk || (null === (Yk = this._instance.persistence) || void 0 === Yk || Yk.register({
               $session_past_minimum_duration: this.Xt
             }), !1);
-            var qe
+            var Yk
           }, this.Ze = () => {
             "buffering" !== this.status ? (this.ge && this.ye && this.Je && (this.Ke(void 0), this.be && (this.be = !1, this.jt())), this.Xe(), this.Ye(!0)) : this.tn()
           }, this.en = () => {
@@ -7733,314 +7733,314 @@ export const modules = {
           }, this.rn = () => {
             this.Vt("browser online", {})
           }, this.sn = () => {
-            (null == Pq ? void 0 : Pq.visibilityState) && ("visible" === Pq.visibilityState && (this.Je = !0), this.Vt("window " + Pq.visibilityState, {}))
-          }, this.Je = null == Pe || Pe;
+            (null == jY ? void 0 : jY.visibilityState) && ("visible" === jY.visibilityState && (this.Je = !0), this.Vt("window " + jY.visibilityState, {}))
+          }, this.Je = null == Rk || Rk;
           const {
-            sessionId: Ne,
-            windowId: Me,
-            sessionStartTimestamp: qe
+            sessionId: jk,
+            windowId: rk,
+            sessionStartTimestamp: Yk
           } = this.Yt.checkAndGetSessionAndWindowId();
-          this.Xt = Ne, this.je = Me, this._sessionStartTimestamp = qe, this.et = new FY(this._instance), this.Y = new VY(this._instance), this.tt = new SY(this._instance), this.Rt = this.tn(), this.an = "ph_replay_pending_buffer_" + JSON.stringify([this._instance.config.persistence_name || this._instance.config.token, this._instance.config.token]), this.Yt.sessionTimeoutMs > this.te || Pl.warn(`session_idle_threshold_ms (${this.te}) is greater than the session timeout (${this.Yt.sessionTimeoutMs}). Session will never be detected as idle`), this.Be = new mt(this._instance)
+          this.Xt = jk, this.je = rk, this._sessionStartTimestamp = Yk, this.et = new qw(this._instance), this.Y = new Sw(this._instance), this.tt = new nw(this._instance), this.Rt = this.tn(), this.an = "ph_replay_pending_buffer_" + JSON.stringify([this._instance.config.persistence_name || this._instance.config.token, this._instance.config.token]), this.Yt.sessionTimeoutMs > this.te || jc.warn(`session_idle_threshold_ms (${this.te}) is greater than the session timeout (${this.Yt.sessionTimeoutMs}). Session will never be detected as idle`), this.Be = new DT(this._instance)
         }
-        setDocumentWasEverVisible(ee) {
-          ee && (this.Je = !0)
+        setDocumentWasEverVisible(kk) {
+          kk && (this.Je = !0)
         }
         get ln() {
-          var ee, Pe, Ne, Me, qe, ye, Ye, te, le;
-          const se = null === (ee = this.ne) || void 0 === ee ? void 0 : ee.masking,
-            Qe = {
-              maskAllInputs: null === (Pe = this._instance.config.session_recording) || void 0 === Pe ? void 0 : Pe.maskAllInputs,
-              maskTextSelector: null === (Ne = this._instance.config.session_recording) || void 0 === Ne ? void 0 : Ne.maskTextSelector,
-              blockSelector: null === (Me = this._instance.config.session_recording) || void 0 === Me ? void 0 : Me.blockSelector,
-              maskAllElementAttributes: null === (qe = this._instance.config.session_recording) || void 0 === qe ? void 0 : qe.maskAllElementAttributes
+          var kk, Rk, jk, rk, Yk, Qk, wk, Tk, ck;
+          const yk = null === (kk = this.ne) || void 0 === kk ? void 0 : kk.masking,
+            Uk = {
+              maskAllInputs: null === (Rk = this._instance.config.session_recording) || void 0 === Rk ? void 0 : Rk.maskAllInputs,
+              maskTextSelector: null === (jk = this._instance.config.session_recording) || void 0 === jk ? void 0 : jk.maskTextSelector,
+              blockSelector: null === (rk = this._instance.config.session_recording) || void 0 === rk ? void 0 : rk.blockSelector,
+              maskAllElementAttributes: null === (Yk = this._instance.config.session_recording) || void 0 === Yk ? void 0 : Yk.maskAllElementAttributes
             },
-            xe = null !== (ye = null == Qe ? void 0 : Qe.maskAllInputs) && void 0 !== ye ? ye : null == se ? void 0 : se.maskAllInputs,
-            Re = null !== (Ye = null == Qe ? void 0 : Qe.maskTextSelector) && void 0 !== Ye ? Ye : null == se ? void 0 : se.maskTextSelector,
-            Le = null !== (te = null == Qe ? void 0 : Qe.blockSelector) && void 0 !== te ? te : null == se ? void 0 : se.blockSelector,
-            me = null !== (le = null == Qe ? void 0 : Qe.maskAllElementAttributes) && void 0 !== le ? le : null == se ? void 0 : se.maskAllElementAttributes;
-          return xq(xe) && xq(Re) && xq(Le) && xq(me) ? void 0 : {
-            maskAllInputs: null == xe || xe,
-            maskTextSelector: Re,
-            blockSelector: Le,
-            maskAllElementAttributes: me
+            Ak = null !== (Qk = null == Uk ? void 0 : Uk.maskAllInputs) && void 0 !== Qk ? Qk : null == yk ? void 0 : yk.maskAllInputs,
+            Ck = null !== (wk = null == Uk ? void 0 : Uk.maskTextSelector) && void 0 !== wk ? wk : null == yk ? void 0 : yk.maskTextSelector,
+            Ek = null !== (Tk = null == Uk ? void 0 : Uk.blockSelector) && void 0 !== Tk ? Tk : null == yk ? void 0 : yk.blockSelector,
+            Gk = null !== (ck = null == Uk ? void 0 : Uk.maskAllElementAttributes) && void 0 !== ck ? ck : null == yk ? void 0 : yk.maskAllElementAttributes;
+          return CY(Ak) && CY(Ck) && CY(Ek) && CY(Gk) ? void 0 : {
+            maskAllInputs: null == Ak || Ak,
+            maskTextSelector: Ck,
+            blockSelector: Ek,
+            maskAllElementAttributes: Gk
           }
         }
         un() {
-          var ee;
+          var kk;
           if (this.xe) return;
-          const Pe = null === (ee = this.ne) || void 0 === ee ? void 0 : ee.masking;
-          if (mq(Pe)) return;
-          const Ne = this._instance.config.session_recording,
-            Me = ["maskAllInputs", "maskTextSelector", "blockSelector", "maskAllElementAttributes"].filter((ee => {
-              const Me = null == Ne ? void 0 : Ne[ee],
-                qe = Pe[ee];
-              return !xq(Me) && Me !== qe
+          const Rk = null === (kk = this.ne) || void 0 === kk ? void 0 : kk.masking;
+          if (LY(Rk)) return;
+          const jk = this._instance.config.session_recording,
+            rk = ["maskAllInputs", "maskTextSelector", "blockSelector", "maskAllElementAttributes"].filter((kk => {
+              const rk = null == jk ? void 0 : jk[kk],
+                Yk = Rk[kk];
+              return !CY(rk) && rk !== Yk
             }));
-          0 !== Me.length && (this.xe = !0, Pl.warn('Session recording masking is configured both in `posthog.init` and in your project settings, and they differ. The `session_recording` options in `posthog.init` take precedence, so the project ("Privacy and masking") setting is ignored for: ' + Me.join(", ") + ". Remove these masking options from `posthog.init` to use the project setting instead. See https://posthog.com/docs/session-replay/privacy", {
+          0 !== rk.length && (this.xe = !0, jc.warn('Session recording masking is configured both in `posthog.init` and in your project settings, and they differ. The `session_recording` options in `posthog.init` take precedence, so the project ("Privacy and masking") setting is ignored for: ' + rk.join(", ") + ". Remove these masking options from `posthog.init` to use the project setting instead. See https://posthog.com/docs/session-replay/privacy", {
             client: {
-              maskAllInputs: null == Ne ? void 0 : Ne.maskAllInputs,
-              maskTextSelector: null == Ne ? void 0 : Ne.maskTextSelector,
-              blockSelector: null == Ne ? void 0 : Ne.blockSelector,
-              maskAllElementAttributes: null == Ne ? void 0 : Ne.maskAllElementAttributes
+              maskAllInputs: null == jk ? void 0 : jk.maskAllInputs,
+              maskTextSelector: null == jk ? void 0 : jk.maskTextSelector,
+              blockSelector: null == jk ? void 0 : jk.blockSelector,
+              maskAllElementAttributes: null == jk ? void 0 : jk.maskAllElementAttributes
             },
-            project: Pe
+            project: Rk
           }))
         }
         get cn() {
-          var ee;
-          return Xq(null === (ee = this._instance.config.session_recording.canvasCapture) || void 0 === ee ? void 0 : ee.resolutionScale, .1, 1, vq("canvas recording resolution scale"), 1)
+          var kk;
+          return IY(null === (kk = this._instance.config.session_recording.canvasCapture) || void 0 === kk ? void 0 : kk.resolutionScale, .1, 1, oY("canvas recording resolution scale"), 1)
         }
         get dn() {
-          var ee, Pe, Ne, Me, qe, ye, Ye;
-          const te = this._instance.config.session_recording.captureCanvas,
-            le = null === (ee = this.ne) || void 0 === ee ? void 0 : ee.canvasRecording,
-            se = null !== (Pe = null !== (Ne = null == te ? void 0 : te.recordCanvas) && void 0 !== Ne ? Ne : null == le ? void 0 : le.enabled) && void 0 !== Pe && Pe,
-            Qe = null !== (Me = null !== (qe = null == te ? void 0 : te.canvasFps) && void 0 !== qe ? qe : null == le ? void 0 : le.fps) && void 0 !== Me ? Me : 4;
-          let xe = null !== (ye = null !== (Ye = null == te ? void 0 : te.canvasQuality) && void 0 !== Ye ? Ye : null == le ? void 0 : le.quality) && void 0 !== ye ? ye : .4;
-          if ("string" == typeof xe) {
-            const ee = parseFloat(xe);
-            xe = isNaN(ee) ? .4 : ee
+          var kk, Rk, jk, rk, Yk, Qk, wk;
+          const Tk = this._instance.config.session_recording.captureCanvas,
+            ck = null === (kk = this.ne) || void 0 === kk ? void 0 : kk.canvasRecording,
+            yk = null !== (Rk = null !== (jk = null == Tk ? void 0 : Tk.recordCanvas) && void 0 !== jk ? jk : null == ck ? void 0 : ck.enabled) && void 0 !== Rk && Rk,
+            Uk = null !== (rk = null !== (Yk = null == Tk ? void 0 : Tk.canvasFps) && void 0 !== Yk ? Yk : null == ck ? void 0 : ck.fps) && void 0 !== rk ? rk : 4;
+          let Ak = null !== (Qk = null !== (wk = null == Tk ? void 0 : Tk.canvasQuality) && void 0 !== wk ? wk : null == ck ? void 0 : ck.quality) && void 0 !== Qk ? Qk : .4;
+          if ("string" == typeof Ak) {
+            const kk = parseFloat(Ak);
+            Ak = isNaN(kk) ? .4 : kk
           }
           return {
-            enabled: se,
-            fps: Xq(Qe, 0, 12, vq("canvas recording fps"), 4),
-            quality: Xq(xe, 0, 1, vq("canvas recording quality"), .4)
+            enabled: yk,
+            fps: IY(Uk, 0, 12, oY("canvas recording fps"), 4),
+            quality: IY(Ak, 0, 1, oY("canvas recording quality"), .4)
           }
         }
         get hn() {
-          var ee;
-          const Pe = !!(null === (ee = this.ne) || void 0 === ee ? void 0 : ee.consoleLogRecordingEnabled),
-            Ne = this._instance.config.enable_recording_console_log;
-          return null != Ne ? Ne : Pe
+          var kk;
+          const Rk = !!(null === (kk = this.ne) || void 0 === kk ? void 0 : kk.consoleLogRecordingEnabled),
+            jk = this._instance.config.enable_recording_console_log;
+          return null != jk ? jk : Rk
         }
-        get Ex() {
-          var ee, Pe, Ne;
-          const Me = null === (ee = this.ne) || void 0 === ee ? void 0 : ee.networkPayloadCapture,
-            qe = {
-              recordHeaders: null === (Pe = this._instance.config.session_recording) || void 0 === Pe ? void 0 : Pe.recordHeaders,
-              recordBody: null === (Ne = this._instance.config.session_recording) || void 0 === Ne ? void 0 : Ne.recordBody
+        get dA() {
+          var kk, Rk, jk;
+          const rk = null === (kk = this.ne) || void 0 === kk ? void 0 : kk.networkPayloadCapture,
+            Yk = {
+              recordHeaders: null === (Rk = this._instance.config.session_recording) || void 0 === Rk ? void 0 : Rk.recordHeaders,
+              recordBody: null === (jk = this._instance.config.session_recording) || void 0 === jk ? void 0 : jk.recordBody
             },
-            ye = (null == qe ? void 0 : qe.recordHeaders) || (null == Me ? void 0 : Me.recordHeaders),
-            Ye = (null == qe ? void 0 : qe.recordBody) || (null == Me ? void 0 : Me.recordBody),
-            te = el(this._instance.config.capture_performance),
-            le = el(null == Me ? void 0 : Me.capturePerformance),
-            se = !!(uq(te) ? te : le);
-          return ye || Ye || se ? {
-            recordHeaders: ye,
-            recordBody: Ye,
-            recordPerformance: se
+            Qk = (null == Yk ? void 0 : Yk.recordHeaders) || (null == rk ? void 0 : rk.recordHeaders),
+            wk = (null == Yk ? void 0 : Yk.recordBody) || (null == rk ? void 0 : rk.recordBody),
+            Tk = Rc(this._instance.config.capture_performance),
+            ck = Rc(null == rk ? void 0 : rk.capturePerformance),
+            yk = !!(bY(Tk) ? Tk : ck);
+          return Qk || wk || yk ? {
+            recordHeaders: Qk,
+            recordBody: wk,
+            recordPerformance: yk
           } : void 0
         }
         vn() {
-          var ee, Pe;
-          const Ne = [],
-            qe = null === (ee = qq.__PosthogExtensions__) || void 0 === ee || null === (ee = ee.rrwebPlugins) || void 0 === ee ? void 0 : ee.getRecordConsolePlugin;
-          qe && this.hn && Ne.push(qe());
-          const ye = null === (Pe = qq.__PosthogExtensions__) || void 0 === Pe || null === (Pe = Pe.rrwebPlugins) || void 0 === Pe ? void 0 : Pe.getRecordNetworkPlugin;
-          if (this.Ex && sq(ye))
-            if (!nq.includes(Nq.hostname) || this._forceAllowLocalhostNetworkCapture) {
-              const ee = sq(this._instance.requestRouter.isIngestionEndpoint) ? this._instance.requestRouter.isIngestionEndpoint.bind(this._instance.requestRouter) : void 0;
-              Ne.push(ye(Me(Me({}, ((ee, Pe, Ne) => {
-                const qe = {
-                    payloadSizeLimitBytes: bq.payloadSizeLimitBytes,
-                    performanceEntryTypeToObserve: [...bq.performanceEntryTypeToObserve],
-                    payloadHostDenyList: [...Pe.payloadHostDenyList || [], ...bq.payloadHostDenyList]
+          var kk, Rk;
+          const jk = [],
+            Yk = null === (kk = QY.__PosthogExtensions__) || void 0 === kk || null === (kk = kk.rrwebPlugins) || void 0 === kk ? void 0 : kk.getRecordConsolePlugin;
+          Yk && this.hn && jk.push(Yk());
+          const Qk = null === (Rk = QY.__PosthogExtensions__) || void 0 === Rk || null === (Rk = Rk.rrwebPlugins) || void 0 === Rk ? void 0 : Rk.getRecordNetworkPlugin;
+          if (this.dA && UY(Qk))
+            if (!xY.includes(rY.hostname) || this._forceAllowLocalhostNetworkCapture) {
+              const kk = UY(this._instance.requestRouter.isIngestionEndpoint) ? this._instance.requestRouter.isIngestionEndpoint.bind(this._instance.requestRouter) : void 0;
+              jk.push(Qk(rk(rk({}, ((kk, Rk, jk) => {
+                const Yk = {
+                    payloadSizeLimitBytes: kQ.payloadSizeLimitBytes,
+                    performanceEntryTypeToObserve: [...kQ.performanceEntryTypeToObserve],
+                    payloadHostDenyList: [...Rk.payloadHostDenyList || [], ...kQ.payloadHostDenyList]
                   },
-                  ye = !1 !== ee.session_recording.recordHeaders && Pe.recordHeaders,
-                  Ye = !1 !== ee.session_recording.recordBody && Pe.recordBody,
-                  te = !1 !== ee.capture_performance && Pe.recordPerformance,
-                  le = (ee => {
-                    const Pe = aq(ee);
-                    return ee => ((null == ee ? void 0 : ee.requestBody) && (ee.requestBody = yy(ee.requestBody, ee.requestHeaders, Pe, "Request")), (null == ee ? void 0 : ee.responseBody) && (ee.responseBody = yy(ee.responseBody, ee.responseHeaders, Pe, "Response")), ee)
-                  })(qe),
-                  se = Pe => {
-                    return le(((ee, Pe, Ne) => {
-                      var Me;
-                      if (null == Ne ? void 0 : Ne(ee.name)) return;
-                      const qe = Uq(ee.name);
-                      let ye = 0 === Pe.indexOf("http") ? null === (Me = Uq(Pe)) || void 0 === Me ? void 0 : Me.pathname : Pe;
-                      "/" === ye && (ye = "");
-                      const Ye = null == qe ? void 0 : qe.pathname.replace(ye || "", "");
-                      return qe && Ye && qy.some((ee => 0 === Ye.indexOf(ee))) ? void 0 : ee
-                    })((My((Me = Pe).requestHeaders), My(Me.responseHeaders), Me), ee.api_host, Ne));
-                    var Me
+                  Qk = !1 !== kk.session_recording.recordHeaders && Rk.recordHeaders,
+                  wk = !1 !== kk.session_recording.recordBody && Rk.recordBody,
+                  Tk = !1 !== kk.capture_performance && Rk.recordPerformance,
+                  ck = (kk => {
+                    const Rk = MY(kk);
+                    return kk => ((null == kk ? void 0 : kk.requestBody) && (kk.requestBody = wQ(kk.requestBody, kk.requestHeaders, Rk, "Request")), (null == kk ? void 0 : kk.responseBody) && (kk.responseBody = wQ(kk.responseBody, kk.responseHeaders, Rk, "Response")), kk)
+                  })(Yk),
+                  yk = Rk => {
+                    return ck(((kk, Rk, jk) => {
+                      var rk;
+                      if (null == jk ? void 0 : jk(kk.name)) return;
+                      const Yk = JY(kk.name);
+                      let Qk = 0 === Rk.indexOf("http") ? null === (rk = JY(Rk)) || void 0 === rk ? void 0 : rk.pathname : Rk;
+                      "/" === Qk && (Qk = "");
+                      const wk = null == Yk ? void 0 : Yk.pathname.replace(Qk || "", "");
+                      return Yk && wk && QQ.some((kk => 0 === wk.indexOf(kk))) ? void 0 : kk
+                    })((YQ((rk = Rk).requestHeaders), YQ(rk.responseHeaders), rk), kk.api_host, jk));
+                    var rk
                   },
-                  Qe = sq(ee.session_recording.maskNetworkRequestFn);
-                return Qe && sq(ee.session_recording.maskCapturedNetworkRequestFn) ? Jq.warn("Both `maskNetworkRequestFn` and `maskCapturedNetworkRequestFn` are defined. `maskNetworkRequestFn` will be ignored.") : Qe && (ee.session_recording.maskCapturedNetworkRequestFn = Pe => {
-                  const Ne = ee.session_recording.maskNetworkRequestFn({
-                    url: Pe.name
+                  Uk = UY(kk.session_recording.maskNetworkRequestFn);
+                return Uk && UY(kk.session_recording.maskCapturedNetworkRequestFn) ? ZY.warn("Both `maskNetworkRequestFn` and `maskCapturedNetworkRequestFn` are defined. `maskNetworkRequestFn` will be ignored.") : Uk && (kk.session_recording.maskCapturedNetworkRequestFn = Rk => {
+                  const jk = kk.session_recording.maskNetworkRequestFn({
+                    url: Rk.name
                   });
-                  return !Ne && Pe.isInitial ? Ne : Me(Me({}, Pe), {}, {
-                    name: null == Ne ? void 0 : Ne.url
+                  return !jk && Rk.isInitial ? jk : rk(rk({}, Rk), {}, {
+                    name: null == jk ? void 0 : jk.url
                   })
-                }), qe.maskRequestFn = sq(ee.session_recording.maskCapturedNetworkRequestFn) ? Pe => {
-                  var Ne, Me;
-                  const qe = se(Pe);
-                  if (!qe) return;
-                  const ye = qe.isInitial ? {
+                }), Yk.maskRequestFn = UY(kk.session_recording.maskCapturedNetworkRequestFn) ? Rk => {
+                  var jk, rk;
+                  const Yk = yk(Rk);
+                  if (!Yk) return;
+                  const Qk = Yk.isInitial ? {
                       name: "",
-                      entryType: qe.entryType,
-                      startTime: qe.startTime,
-                      duration: qe.duration,
-                      endTime: qe.endTime,
-                      timeOrigin: qe.timeOrigin,
-                      timestamp: qe.timestamp,
+                      entryType: Yk.entryType,
+                      startTime: Yk.startTime,
+                      duration: Yk.duration,
+                      endTime: Yk.endTime,
+                      timeOrigin: Yk.timeOrigin,
+                      timestamp: Yk.timestamp,
                       isInitial: !0
                     } : void 0,
-                    Ye = null === (Ne = (Me = ee.session_recording).maskCapturedNetworkRequestFn) || void 0 === Ne ? void 0 : Ne.call(Me, qe);
-                  return mq(Ye) && ye ? (ty.add(ye), ye) : null != Ye ? Ye : void 0
-                } : ee => function(ee) {
-                  if (!xq(ee)) return ee.requestBody = Yy(ee.requestBody, "Request"), ee.responseBody = Yy(ee.responseBody, "Response"), ee
-                }(se(ee)), Me(Me(Me({}, bq), qe), {}, {
-                  recordHeaders: ye,
-                  recordBody: Ye,
-                  recordPerformance: te,
-                  recordInitialRequests: te,
-                  streamNetworkBody: !0 === ee.session_recording.streamNetworkBody
+                    wk = null === (jk = (rk = kk.session_recording).maskCapturedNetworkRequestFn) || void 0 === jk ? void 0 : jk.call(rk, Yk);
+                  return LY(wk) && Qk ? (cQ.add(Qk), Qk) : null != wk ? wk : void 0
+                } : kk => function(kk) {
+                  if (!CY(kk)) return kk.requestBody = TQ(kk.requestBody, "Request"), kk.responseBody = TQ(kk.responseBody, "Response"), kk
+                }(yk(kk)), rk(rk(rk({}, kQ), Yk), {}, {
+                  recordHeaders: Qk,
+                  recordBody: wk,
+                  recordPerformance: Tk,
+                  recordInitialRequests: Tk,
+                  streamNetworkBody: !0 === kk.session_recording.streamNetworkBody
                 })
-              })(this._instance.config, this.Ex, ee)), {}, {
+              })(this._instance.config, this.dA, kk)), {}, {
                 captureFetchSynchronously: !0 === this._instance.config.__preview_replay_sync_fetch
               })))
-            } else Pl.info("NetworkCapture not started because we are on localhost.");
-          return Ne
+            } else jc.info("NetworkCapture not started because we are on localhost.");
+          return jk
         }
-        pn(ee) {
-          return this._instance.config.disable_capture_url_hashes ? Vq(ee) : ee
+        pn(kk) {
+          return this._instance.config.disable_capture_url_hashes ? lY(kk) : kk
         }
-        mn(ee) {
-          const Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? Vq(ee) : this.pn(ee),
-            Ne = this._instance.config.mask_personal_data_properties ? [...zt, ...this._instance.config.custom_personal_data_properties || []] : [];
-          return this.gn(function(ee, Pe) {
-            if (!ee || !Pe || !Pe.length) return ee;
-            const Ne = ee.split("#"),
-              Me = Ne[1],
-              qe = (Ne[0] || "").split("?"),
-              ye = qe[1],
-              Ye = qe[0],
-              te = (ye || "").split("&"),
-              le = [];
-            for (let Qe = 0; te.length > Qe; Qe++) {
-              const ee = te[Qe].split("=");
-              lq(ee) && (Pe.includes(ee[0]) ? le.push(ee[0] + "=<masked>") : le.push(te[Qe]))
+        mn(kk) {
+          const Rk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? lY(kk) : this.pn(kk),
+            jk = this._instance.config.mask_personal_data_properties ? [...zT, ...this._instance.config.custom_personal_data_properties || []] : [];
+          return this.gn(function(kk, Rk) {
+            if (!kk || !Rk || !Rk.length) return kk;
+            const jk = kk.split("#"),
+              rk = jk[1],
+              Yk = (jk[0] || "").split("?"),
+              Qk = Yk[1],
+              wk = Yk[0],
+              Tk = (Qk || "").split("&"),
+              ck = [];
+            for (let Uk = 0; Tk.length > Uk; Uk++) {
+              const kk = Tk[Uk].split("=");
+              yY(kk) && (Rk.includes(kk[0]) ? ck.push(kk[0] + "=<masked>") : ck.push(Tk[Uk]))
             }
-            let se = Ye;
-            return null != ye && (se += "?" + le.join("&")), null != Me && (se += "#" + Me), se
-          }(Pe, Ne))
+            let yk = wk;
+            return null != Qk && (yk += "?" + ck.join("&")), null != rk && (yk += "#" + rk), yk
+          }(Rk, jk))
         }
-        gn(ee) {
-          const Pe = this._instance.config.session_recording;
-          if (Pe.maskCapturedNetworkRequestFn) {
-            var Ne;
-            const Me = Pe.maskCapturedNetworkRequestFn({
-              name: ee
+        gn(kk) {
+          const Rk = this._instance.config.session_recording;
+          if (Rk.maskCapturedNetworkRequestFn) {
+            var jk;
+            const rk = Rk.maskCapturedNetworkRequestFn({
+              name: kk
             });
-            return null !== (Ne = null == Me ? void 0 : Me.name) && void 0 !== Ne ? Ne : null == Me ? void 0 : Me.url
+            return null !== (jk = null == rk ? void 0 : rk.name) && void 0 !== jk ? jk : null == rk ? void 0 : rk.url
           }
-          if (Pe.maskNetworkRequestFn) {
-            const Ne = Pe.maskNetworkRequestFn({
-              url: ee
+          if (Rk.maskNetworkRequestFn) {
+            const jk = Rk.maskNetworkRequestFn({
+              url: kk
             });
-            return null == Ne ? void 0 : Ne.url
+            return null == jk ? void 0 : jk.url
           }
-          return ee
+          return kk
         }
-        yn(ee) {
+        yn(kk) {
           try {
-            return ee.rrwebMethod(), !0
-          } catch (Pe) {
+            return kk.rrwebMethod(), !0
+          } catch (Rk) {
             return 10 > this.ce.length ? this.ce.push({
-              enqueuedAt: ee.enqueuedAt || Date.now(),
-              attempt: ee.attempt + 1,
-              rrwebMethod: ee.rrwebMethod
-            }) : Pl.warn("could not emit queued rrweb event.", Pe, ee), !1
+              enqueuedAt: kk.enqueuedAt || Date.now(),
+              attempt: kk.attempt + 1,
+              rrwebMethod: kk.rrwebMethod
+            }) : jc.warn("could not emit queued rrweb event.", Rk, kk), !1
           }
         }
-        Vt(ee, Pe) {
-          return this.yn(Ml((() => yl().addCustomEvent(ee, Pe))))
+        Vt(kk, Rk) {
+          return this.yn(Yc((() => wc().addCustomEvent(kk, Rk))))
         }
         bn() {
-          var ee;
-          return this.ae && !0 === (null === (ee = this._instance.config.session_recording) || void 0 === ee ? void 0 : ee.captureJsonLd) && !this.Y.urlBlocked && !0 !== this.de
+          var kk;
+          return this.ae && !0 === (null === (kk = this._instance.config.session_recording) || void 0 === kk ? void 0 : kk.captureJsonLd) && !this.Y.urlBlocked && !0 !== this.de
         }
-        wn(ee) {
+        wn(kk) {
           if (!this.bn()) return !1;
           try {
-            const Pe = yl();
-            return !!Pe && (Pe.addCustomEvent("$json_ld", ee), this.bn())
-          } catch (ee) {
+            const Rk = wc();
+            return !!Rk && (Rk.addCustomEvent("$json_ld", kk), this.bn())
+          } catch (kk) {
             return !1
           }
         }
         kn() {
-          let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          let kk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
           Promise.resolve().then((() => {
-            var Pe;
-            return null === (Pe = this._n) || void 0 === Pe ? void 0 : Pe.scan(ee)
+            var Rk;
+            return null === (Rk = this._n) || void 0 === Rk ? void 0 : Rk.scan(kk)
           }))
         }
         Sn() {
           try {
-            if (this._instance.config.capture_pageview || !bM) return;
-            const ee = new URL(bM.location.href),
-              Pe = this.mn(ee.origin + ee.pathname + ee.search);
-            this.xn !== Pe && (this.xn = Pe, this.Vt("$url_changed", {
-              href: Pe
+            if (this._instance.config.capture_pageview || !kY) return;
+            const kk = new URL(kY.location.href),
+              Rk = this.mn(kk.origin + kk.pathname + kk.search);
+            this.xn !== Rk && (this.xn = Rk, this.Vt("$url_changed", {
+              href: Rk
             }))
-          } catch (ee) {}
+          } catch (kk) {}
         }
         Cn() {
           if (this.ce.length) {
-            const ee = [...this.ce];
-            this.ce = [], ee.forEach((ee => {
-              Date.now() - ee.enqueuedAt > 2e3 || this.yn(ee)
+            const kk = [...this.ce];
+            this.ce = [], kk.forEach((kk => {
+              Date.now() - kk.enqueuedAt > 2e3 || this.yn(kk)
             }))
           }
         }
         jt() {
-          return this.yn(Ml((() => yl().takeFullSnapshot())))
+          return this.yn(Yc((() => wc().takeFullSnapshot())))
         }
         get In() {
-          var ee, Pe, Ne;
-          if ((null === (ee = this.re) || void 0 === ee ? void 0 : ee.hasPendingTriggers(this.sessionId)) && !["sampled", "active"].includes(this.status)) {
-            var Me;
-            const ee = null === (Me = this._instance.config.session_recording) || void 0 === Me ? void 0 : Me.trigger_pending_buffer_interval_millis;
-            return hq(ee) && Number.isFinite(ee) && ee >= 1e3 && 36e5 >= ee ? ee : 6e4
+          var kk, Rk, jk;
+          if ((null === (kk = this.re) || void 0 === kk ? void 0 : kk.hasPendingTriggers(this.sessionId)) && !["sampled", "active"].includes(this.status)) {
+            var rk;
+            const kk = null === (rk = this._instance.config.session_recording) || void 0 === rk ? void 0 : rk.trigger_pending_buffer_interval_millis;
+            return DY(kk) && Number.isFinite(kk) && kk >= 1e3 && 36e5 >= kk ? kk : 6e4
           }
-          return null !== (Pe = null === (Ne = this._instance.config.session_recording) || void 0 === Ne ? void 0 : Ne.full_snapshot_interval_millis) && void 0 !== Pe ? Pe : 3e5
+          return null !== (Rk = null === (jk = this._instance.config.session_recording) || void 0 === jk ? void 0 : jk.full_snapshot_interval_millis) && void 0 !== Rk ? Rk : 3e5
         }
         Mn() {
           if (this.Tn && clearInterval(this.Tn), !0 === this.de) return;
-          const ee = this.In;
-          ee && (this.Tn = setInterval((() => {
+          const kk = this.In;
+          kk && (this.Tn = setInterval((() => {
             this.jt()
-          }), ee))
+          }), kk))
         }
-        Bt(ee) {
-          "event" === ee && this.Rn(), !this.Y.urlBlocked && ["sampled", "active"].includes(this.status) && this.Mn()
+        Bt(kk) {
+          "event" === kk && this.Rn(), !this.Y.urlBlocked && ["sampled", "active"].includes(this.status) && this.Mn()
         }
         En() {
-          var ee;
-          this.Y.urlBlocked || (this.Y.urlBlocked = !0, null === (ee = this._n) || void 0 === ee || ee.scan(), clearInterval(this.Tn), Pl.info("recording paused due to URL blocker"), this.Vt("recording paused", {
+          var kk;
+          this.Y.urlBlocked || (this.Y.urlBlocked = !0, null === (kk = this._n) || void 0 === kk || kk.scan(), clearInterval(this.Tn), jc.info("recording paused due to URL blocker"), this.Vt("recording paused", {
             reason: "url blocker"
           }))
         }
         An() {
-          var ee;
-          this.Y.urlBlocked && (null === (ee = this._n) || void 0 === ee || ee.scan(), this.Y.urlBlocked = !1, this.jt(), this.kn(), this.Mn(), this.Vt("recording resumed", {
+          var kk;
+          this.Y.urlBlocked && (null === (kk = this._n) || void 0 === kk || kk.scan(), this.Y.urlBlocked = !1, this.jt(), this.kn(), this.Mn(), this.Vt("recording resumed", {
             reason: "left blocked url"
-          }), Pl.info("recording resumed"))
+          }), jc.info("recording resumed"))
         }
-        $n(ee, Pe) {
-          var Ne;
-          if ("event" === ee && this.Rn(), !this.ue && (null === (Ne = this.re) || void 0 === Ne ? void 0 : Ne.hasPendingTriggers(this.sessionId))) {
+        $n(kk, Rk) {
+          var jk;
+          if ("event" === kk && this.Rn(), !this.ue && (null === (jk = this.re) || void 0 === jk ? void 0 : jk.hasPendingTriggers(this.sessionId))) {
             this.ue = !0;
             try {
-              var Me, qe;
-              const Ne = "url" === ee ? gy : Gy;
-              null === (Me = this._instance.persistence) || void 0 === Me || Me.register({
-                [Ne]: this.sessionId
-              }), null === (qe = this.re) || void 0 === qe || qe.updateActiveTriggers(this.sessionId), this.Bt(), this.Ye(), this.qt(ee + "_trigger_matched", {
-                ["url" === ee ? "matchedUrl" : "matchedEvent"]: Pe
+              var rk, Yk;
+              const jk = "url" === kk ? VQ : sQ;
+              null === (rk = this._instance.persistence) || void 0 === rk || rk.register({
+                [jk]: this.sessionId
+              }), null === (Yk = this.re) || void 0 === Yk || Yk.updateActiveTriggers(this.sessionId), this.Bt(), this.Ye(), this.qt(kk + "_trigger_matched", {
+                ["url" === kk ? "matchedUrl" : "matchedEvent"]: Rk
               })
             } finally {
               this.ue = !1
@@ -8051,95 +8051,95 @@ export const modules = {
           return !!this.se
         }
         get ne() {
-          const ee = this._instance.get_property("$session_recording_remote_config");
-          if (!ee) return;
-          let Pe;
+          const kk = this._instance.get_property("$session_recording_remote_config");
+          if (!kk) return;
+          let Rk;
           try {
-            Pe = Qq(ee) ? ee : JSON.parse(ee)
-          } catch (ee) {
-            return void Pl.warn("persisted remote config for session recording is invalid and will be ignored", ee)
+            Rk = AY(kk) ? kk : JSON.parse(kk)
+          } catch (kk) {
+            return void jc.warn("persisted remote config for session recording is invalid and will be ignored", kk)
           }
           if (!this.isStarted && !this.Ue) {
-            var Ne;
-            const Me = null !== (Ne = Pe.cache_timestamp) && void 0 !== Ne ? Ne : Date.now();
-            if (Date.now() - Me > 36e5) return void Pl.info("persisted remote config for session recording is stale and will be ignored", {
-              cacheTimestamp: Me,
-              persistedConfig: ee
+            var jk;
+            const rk = null !== (jk = Rk.cache_timestamp) && void 0 !== jk ? jk : Date.now();
+            if (Date.now() - rk > 36e5) return void jc.info("persisted remote config for session recording is stale and will be ignored", {
+              cacheTimestamp: rk,
+              persistedConfig: kk
             })
           }
-          return Pe
+          return Rk
         }
-        On(ee, Pe, Ne) {
-          this._instance.get_property(ee) && (Pe(), Ne())
+        On(kk, Rk, jk) {
+          this._instance.get_property(kk) && (Rk(), jk())
         }
-        start(ee) {
-          var Pe, Ne;
-          const Me = this.ne;
-          if (!Me) return void Pl.info("remote config must be stored in persistence before recording can start");
+        start(kk) {
+          var Rk, jk;
+          const rk = this.ne;
+          if (!rk) return void jc.info("remote config must be stored in persistence before recording can start");
           if (!this.isStarted) {
-            const ee = !1 !== this.de && !this.we;
-            this.Ke(ee ? "no_interaction_since_recording_started" : void 0), this.we = !1, this.ye = ee, this.be = !1
+            const kk = !1 !== this.de && !this.we;
+            this.Ke(kk ? "no_interaction_since_recording_started" : void 0), this.we = !1, this.ye = kk, this.be = !1
           }
           this.Pe && (this.Pn(), this.tn());
           const {
-            sessionId: qe,
-            windowId: ye,
-            sessionStartTimestamp: Ye
+            sessionId: Yk,
+            windowId: Qk,
+            sessionStartTimestamp: wk
           } = this.Yt.checkAndGetSessionAndWindowId();
-          this.Xt = qe, this.je = ye, this._sessionStartTimestamp = Ye, this.Ln(), null === (Pe = this._instance.persistence) || void 0 === Pe || Pe.unregister("$debug_first_full_snapshot_timestamp"), (null == Me ? void 0 : Me.endpoint) && (this.oe = null == Me ? void 0 : Me.endpoint), this.re = 2 === (null == Me ? void 0 : Me.version) && (null == Me ? void 0 : Me.triggerGroups) && Me.triggerGroups.length > 0 ? new Kt(this._instance, this.Y, this.qt.bind(this), this.Vt.bind(this), this.Bt.bind(this)) : new jt(this._instance, this.Y, this.tt, this.et, this.qt.bind(this), this.jt.bind(this), this.Bt.bind(this)), this.re.onRemoteConfig(Me), null === (Ne = this.Wt) || void 0 === Ne || Ne.call(this), this.Wt = this.re.setupEventTriggerListeners(this._instance.on.bind(this._instance, "eventCaptured"), this.sessionId, ((ee, Pe) => this.$n(ee, Pe))), this.On(Uy, (() => {
+          this.Xt = Yk, this.je = Qk, this._sessionStartTimestamp = wk, this.Ln(), null === (Rk = this._instance.persistence) || void 0 === Rk || Rk.unregister("$debug_first_full_snapshot_timestamp"), (null == rk ? void 0 : rk.endpoint) && (this.oe = null == rk ? void 0 : rk.endpoint), this.re = 2 === (null == rk ? void 0 : rk.version) && (null == rk ? void 0 : rk.triggerGroups) && rk.triggerGroups.length > 0 ? new pT(this._instance, this.Y, this.qt.bind(this), this.Vt.bind(this), this.Bt.bind(this)) : new aT(this._instance, this.Y, this.tt, this.et, this.qt.bind(this), this.jt.bind(this), this.Bt.bind(this)), this.re.onRemoteConfig(rk), null === (jk = this.Wt) || void 0 === jk || jk.call(this), this.Wt = this.re.setupEventTriggerListeners(this._instance.on.bind(this._instance, "eventCaptured"), this.sessionId, ((kk, Rk) => this.$n(kk, Rk))), this.On(JQ, (() => {
             this.overrideSampling()
           }), (() => {
-            var ee;
-            return null === (ee = this._instance.persistence) || void 0 === ee ? void 0 : ee.unregister(Uy)
-          })), this.On(wy, (() => {
+            var kk;
+            return null === (kk = this._instance.persistence) || void 0 === kk ? void 0 : kk.unregister(JQ)
+          })), this.On(NQ, (() => {
             this.overrideLinkedFlag()
           }), (() => {
-            var ee;
-            return null === (ee = this._instance.persistence) || void 0 === ee ? void 0 : ee.unregister(wy)
-          })), this.On(Ty, (() => {
+            var kk;
+            return null === (kk = this._instance.persistence) || void 0 === kk ? void 0 : kk.unregister(NQ)
+          })), this.On(fQ, (() => {
             this.overrideTrigger("event")
           }), (() => {
-            var ee;
-            return null === (ee = this._instance.persistence) || void 0 === ee ? void 0 : ee.unregister(Ty)
-          })), this.On(Ey, (() => {
+            var kk;
+            return null === (kk = this._instance.persistence) || void 0 === kk ? void 0 : kk.unregister(fQ)
+          })), this.On(vQ, (() => {
             this.overrideTrigger("url")
           }), (() => {
-            var ee;
-            return null === (ee = this._instance.persistence) || void 0 === ee ? void 0 : ee.unregister(Ey)
-          })), this.re.makeSamplingDecisions(this.sessionId), this.Dn(), this.ke || (Aq(bM, "beforeunload", this.Ze), Aq(bM, "pagehide", this.en), Aq(bM, "offline", this.nn), Aq(bM, "online", this.rn), Aq(Pq, "visibilitychange", this.sn), !this.De && sq(this.Yt.onSessionId) && (this.De = this.Yt.onSessionId(this.qe)), !this.Fe && sq(this.Yt.on) ? this.Fe = this.Yt.on("forcedIdleReset", (() => {
-            this.ze(), this.de = "unknown", this.stop(), this.Ne = this.Yt.onSessionId(((ee, Pe, Ne) => {
-              var Me;
-              null === (Me = this.Ne) || void 0 === Me || Me.call(this), this.Ne = void 0, this.qe(ee, Pe, Ne)
+            var kk;
+            return null === (kk = this._instance.persistence) || void 0 === kk ? void 0 : kk.unregister(vQ)
+          })), this.re.makeSamplingDecisions(this.sessionId), this.Dn(), this.ke || (XY(kY, "beforeunload", this.Ze), XY(kY, "pagehide", this.en), XY(kY, "offline", this.nn), XY(kY, "online", this.rn), XY(jY, "visibilitychange", this.sn), !this.De && UY(this.Yt.onSessionId) && (this.De = this.Yt.onSessionId(this.qe)), !this.Fe && UY(this.Yt.on) ? this.Fe = this.Yt.on("forcedIdleReset", (() => {
+            this.ze(), this.de = "unknown", this.stop(), this.Ne = this.Yt.onSessionId(((kk, Rk, jk) => {
+              var rk;
+              null === (rk = this.Ne) || void 0 === rk || rk.call(this), this.Ne = void 0, this.qe(kk, Rk, jk)
             }))
-          })) : sq(this.Yt.on) || Pl.warn("bundled core has no SessionIdManager.on (requires posthog-js >= 1.268.6); recording will start but skip forced-idle-reset handling"), mq(this.Le) && (this.Le = this._instance.on("eventCaptured", (ee => {
+          })) : UY(this.Yt.on) || jc.warn("bundled core has no SessionIdManager.on (requires posthog-js >= 1.268.6); recording will start but skip forced-idle-reset handling"), LY(this.Le) && (this.Le = this._instance.on("eventCaptured", (kk => {
             try {
-              if ("$pageview" === ee.event) {
-                const Pe = (null == ee ? void 0 : ee.properties.$current_url) ? this.mn(ee.properties.$current_url) : "";
-                if (!Pe) return;
+              if ("$pageview" === kk.event) {
+                const Rk = (null == kk ? void 0 : kk.properties.$current_url) ? this.mn(kk.properties.$current_url) : "";
+                if (!Rk) return;
                 this.Vt("$pageview", {
-                  href: Pe
+                  href: Rk
                 })
               }
-            } catch (ee) {
-              Pl.error("Could not add $pageview to rrweb session", ee)
+            } catch (kk) {
+              jc.error("Could not add $pageview to rrweb session", kk)
             }
-          }))), "active" === this.status && this.qt(ee || "recording_initialized"))
+          }))), "active" === this.status && this.qt(kk || "recording_initialized"))
         }
         Fn() {
-          var ee, Pe, Ne, Me, qe, ye;
-          null == bM || bM.removeEventListener("beforeunload", this.Ze), null == bM || bM.removeEventListener("pagehide", this.en), null == bM || bM.removeEventListener("offline", this.nn), null == bM || bM.removeEventListener("online", this.rn), null == Pq || Pq.removeEventListener("visibilitychange", this.sn), clearInterval(this.Tn), this.Nn(), null === (ee = this.Le) || void 0 === ee || ee.call(this), this.Le = void 0, null === (Pe = this.Wt) || void 0 === Pe || Pe.call(this), this.Wt = void 0, null === (Ne = this.De) || void 0 === Ne || Ne.call(this), this.De = void 0, null === (Me = this.Fe) || void 0 === Me || Me.call(this), this.Fe = void 0, null === (qe = this.Ne) || void 0 === qe || qe.call(this), this.Ne = void 0, null === (ye = this.re) || void 0 === ye || ye.stop(), this.qn(), this.Pn()
+          var kk, Rk, jk, rk, Yk, Qk;
+          null == kY || kY.removeEventListener("beforeunload", this.Ze), null == kY || kY.removeEventListener("pagehide", this.en), null == kY || kY.removeEventListener("offline", this.nn), null == kY || kY.removeEventListener("online", this.rn), null == jY || jY.removeEventListener("visibilitychange", this.sn), clearInterval(this.Tn), this.Nn(), null === (kk = this.Le) || void 0 === kk || kk.call(this), this.Le = void 0, null === (Rk = this.Wt) || void 0 === Rk || Rk.call(this), this.Wt = void 0, null === (jk = this.De) || void 0 === jk || jk.call(this), this.De = void 0, null === (rk = this.Fe) || void 0 === rk || rk.call(this), this.Fe = void 0, null === (Yk = this.Ne) || void 0 === Yk || Yk.call(this), this.Ne = void 0, null === (Qk = this.re) || void 0 === Qk || Qk.stop(), this.qn(), this.Pn()
         }
         Pn() {
           this.Oe += 1, this.Ae = [], this.$e = 0, this.jn = void 0, this.Pe = !1
         }
         qn() {
-          var ee, Pe;
-          null === (ee = this.Bn) || void 0 === ee || ee.stop(), this.ce = [], null === (Pe = this._n) || void 0 === Pe || Pe.stop(), this._n = void 0, this.ae = !1;
+          var kk, Rk;
+          null === (kk = this.Bn) || void 0 === kk || kk.stop(), this.ce = [], null === (Rk = this._n) || void 0 === Rk || Rk.stop(), this._n = void 0, this.ae = !1;
           try {
-            var Ne;
-            null === (Ne = this.se) || void 0 === Ne || Ne.call(this)
-          } catch (ee) {
-            Pl.warn("could not stop rrweb", ee)
+            var jk;
+            null === (jk = this.se) || void 0 === jk || jk.call(this)
+          } catch (kk) {
+            jc.warn("could not stop rrweb", kk)
           }
           this.se = void 0
         }
@@ -8147,17 +8147,17 @@ export const modules = {
           if (!this.jn || 0 === this.$e) return !1;
           if (this.Pe) return !0;
           this.Pe = !0, this.Hn = void 0;
-          const ee = this.Oe;
+          const kk = this.Oe;
           return this.Nn(), this.qn(), this.jn.catch((() => {})).then((() => {
-            ee === this.Oe && (this.Pe = !1, this.Ye(), this.tn(), this.Un(), this.Fn(), Pl.info("stopped"))
+            kk === this.Oe && (this.Pe = !1, this.Ye(), this.tn(), this.Un(), this.Fn(), jc.info("stopped"))
           })).catch((() => {
-            this.Pe = !1, this.Un(), this.Fn(), Pl.info("stopped")
+            this.Pe = !1, this.Un(), this.Fn(), jc.info("stopped")
           })), !0
         }
         stop() {
           if (this.qn(), this.Ue) this.Xe();
           else if (this.zn()) return;
-          this.Ye(), this.tn(), this.Un(), this.Fn(), Pl.info("stopped")
+          this.Ye(), this.tn(), this.Un(), this.Fn(), jc.info("stopped")
         }
         Un() {
           this.Ke(void 0, {
@@ -8167,205 +8167,205 @@ export const modules = {
         flushBeforeIdentityReset() {
           (this.isStarted || this.Pe) && (this.Xe(), this.Ye())
         }
-        He(ee) {
+        He(kk) {
           this.Ue = !0, this.le = Date.now();
           try {
-            var Pe, Ne;
-            this.stop(), this.Wn = void 0, this.me = 0, this.fe = 0, this.ve = 0, this.pe = 0, null === (Pe = ql()) || void 0 === Pe || null === (Ne = Pe.resetSnapshotCostState) || void 0 === Ne || Ne.call(Pe), this.start("session_id_changed")
+            var Rk, jk;
+            this.stop(), this.Wn = void 0, this.me = 0, this.fe = 0, this.ve = 0, this.pe = 0, null === (Rk = Qc()) || void 0 === Rk || null === (jk = Rk.resetSnapshotCostState) || void 0 === jk || jk.call(Rk), this.start("session_id_changed")
           } finally {
             this.Ue = !1
           }
-          this.Ke(ee ? "no_interaction_since_session_rotated" : void 0), this.ye = !1
+          this.Ke(kk ? "no_interaction_since_session_rotated" : void 0), this.ye = !1
         }
-        Ke(ee) {
+        Ke(kk) {
           let {
-            preserveLogDedup: Pe = !1
+            preserveLogDedup: Rk = !1
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          if (this.ge = !xq(ee), this.Hn = ee, xq(ee)) return void(Pe || (this.Vn = void 0));
+          if (this.ge = !CY(kk), this.Hn = kk, CY(kk)) return void(Rk || (this.Vn = void 0));
           if (this.Ue) return;
-          const Ne = `${this.sessionId}:${ee}`;
-          Ne !== this.Vn && (this.Vn = Ne, Pl.info(`holding buffer: ${ee}. nothing is uploaded until the user interacts with the page`))
+          const jk = `${this.sessionId}:${kk}`;
+          jk !== this.Vn && (this.Vn = jk, jc.info(`holding buffer: ${kk}. nothing is uploaded until the user interacts with the page`))
         }
         Rn() {
           this.isStarted || (this.we = !0), this.ge && (this.Ke(void 0), this.ye = !1, this.be && (this.be = !1, this.jt()), this.Gn())
         }
         discard() {
           let {
-            discardProducerEvents: ee = !1
+            discardProducerEvents: kk = !1
           } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          this.ge = !0, ee && (this.tn(), this.qn()), this.tn(), this.Fn(), this.tn(), this.Un(), Pl.info("discarded")
+          this.ge = !0, kk && (this.tn(), this.qn()), this.tn(), this.Fn(), this.tn(), this.Un(), jc.info("discarded")
         }
-        Qn(ee, Pe, Ne, Me, qe) {
-          if (-1 === Ne) return this.me += 1, void Pl.warn("could not stringify event - dropping it to keep the rest of the recording");
-          const ye = {
-            $snapshot_bytes: Ne,
-            $snapshot_data: Pe,
-            $session_id: Me,
-            $window_id: qe
+        Qn(kk, Rk, jk, rk, Yk) {
+          if (-1 === jk) return this.me += 1, void jc.warn("could not stringify event - dropping it to keep the rest of the recording");
+          const Qk = {
+            $snapshot_bytes: jk,
+            $snapshot_data: Rk,
+            $session_id: rk,
+            $window_id: Yk
           };
-          "disabled" !== this.status ? (this.Zn(ee, Me), this.Jn(ye)) : this.tn()
+          "disabled" !== this.status ? (this.Zn(kk, rk), this.Jn(Qk)) : this.tn()
         }
         Kn() {
           try {
             this.Xn()
-          } catch (ee) {
-            this.Se || (this.Se = !0, Pl.error("could not track full snapshot cost", ee))
+          } catch (kk) {
+            this.Se || (this.Se = !0, jc.error("could not track full snapshot cost", kk))
           }
         }
         Xn() {
-          var ee, Pe;
-          const Ne = null === (ee = ql()) || void 0 === ee || null === (Pe = ee.getLastSnapshotCost) || void 0 === Pe ? void 0 : Pe.call(ee);
-          Ne && Ne !== this.Wn && (this.Wn = Ne, 500 > Ne.durationMs || Pl.warn("full snapshot was slow, the page may have been unresponsive while it ran", {
-            durationMs: Math.round(Ne.durationMs),
-            stylesheetMs: Math.round(Ne.stylesheetMs),
-            nodeCount: Ne.nodeCount,
-            cssRuleCount: Ne.cssRuleCount,
-            nonDeferrableCssRuleCount: Ne.nonDeferrableCssRuleCount,
-            deferredStylesheetCount: Ne.deferredStylesheetCount
+          var kk, Rk;
+          const jk = null === (kk = Qc()) || void 0 === kk || null === (Rk = kk.getLastSnapshotCost) || void 0 === Rk ? void 0 : Rk.call(kk);
+          jk && jk !== this.Wn && (this.Wn = jk, 500 > jk.durationMs || jc.warn("full snapshot was slow, the page may have been unresponsive while it ran", {
+            durationMs: Math.round(jk.durationMs),
+            stylesheetMs: Math.round(jk.stylesheetMs),
+            nodeCount: jk.nodeCount,
+            cssRuleCount: jk.cssRuleCount,
+            nonDeferrableCssRuleCount: jk.nonDeferrableCssRuleCount,
+            deferredStylesheetCount: jk.deferredStylesheetCount
           }))
         }
-        Zn(ee, Pe) {
-          2 !== ee.type ? 3 === ee.type && (xq(this.Te) || this.Te === Pe || this.Re === Pe || (this.Re = Pe, Pl.info("incremental snapshot for a session with no full snapshot - requesting one", {
-            sessionId: Pe
-          }), this.jt())) : this.Te = Pe
+        Zn(kk, Rk) {
+          2 !== kk.type ? 3 === kk.type && (CY(this.Te) || this.Te === Rk || this.Re === Rk || (this.Re = Rk, jc.info("incremental snapshot for a session with no full snapshot - requesting one", {
+            sessionId: Rk
+          }), this.jt())) : this.Te = Rk
         }
-        Yn(ee) {
-          ee.counted && ee.generation === this.Oe && (this.$e = Math.max(0, this.$e - 1)), ee.counted = !1, this.Ae = this.Ae.filter((Pe => Pe !== ee))
+        Yn(kk) {
+          kk.counted && kk.generation === this.Oe && (this.$e = Math.max(0, this.$e - 1)), kk.counted = !1, this.Ae = this.Ae.filter((Rk => Rk !== kk))
         }
-        ti(ee, Pe, Ne) {
-          ee.processed || ee.generation !== this.Oe || (ee.processed = !0, this.Qn(ee.event, Pe, Ne, ee.targetSessionId, ee.targetWindowId))
+        ti(kk, Rk, jk) {
+          kk.processed || kk.generation !== this.Oe || (kk.processed = !0, this.Qn(kk.event, Rk, jk, kk.targetSessionId, kk.targetWindowId))
         }
-        ei(ee) {
+        ei(kk) {
           try {
-            let Pe, Ne = ee.event;
-            if (ee.compressionEnabled) try {
+            let Rk, jk = kk.event;
+            if (kk.compressionEnabled) try {
               ({
-                event: Ne,
-                size: Pe
-              } = Fl(ee.event))
-            } catch (ee) {
-              Pl.warn("could not process queued compression event - will use uncompressed event", ee)
+                event: jk,
+                size: Rk
+              } = Sc(kk.event))
+            } catch (kk) {
+              jc.warn("could not process queued compression event - will use uncompressed event", kk)
             }
-            xq(Pe) && (Pe = WY(ee.event));
+            CY(Rk) && (Rk = Fw(kk.event));
             try {
-              this.ti(ee, Ne, Pe)
-            } catch (ee) {
-              Pl.warn("could not capture queued compression event", ee)
+              this.ti(kk, jk, Rk)
+            } catch (kk) {
+              jc.warn("could not capture queued compression event", kk)
             }
           } finally {
-            this.Yn(ee)
+            this.Yn(kk)
           }
         }
         Xe() {
-          [...this.Ae].forEach((ee => {
+          [...this.Ae].forEach((kk => {
             try {
-              this.ei(ee)
-            } catch (ee) {
-              Pl.warn("could not drain queued compression event", ee)
+              this.ei(kk)
+            } catch (kk) {
+              jc.warn("could not drain queued compression event", kk)
             }
           }))
         }
-        ni(ee, Pe, Ne, Me) {
-          var qe = this;
-          const Ye = {
-            event: ee,
-            compressionEnabled: Pe,
-            targetSessionId: Ne,
-            targetWindowId: Me,
+        ni(kk, Rk, jk, rk) {
+          var Yk = this;
+          const wk = {
+            event: kk,
+            compressionEnabled: Rk,
+            targetSessionId: jk,
+            targetWindowId: rk,
             generation: this.Oe,
             processed: !1,
             counted: !0
           };
-          this.Ae.push(Ye), this.$e += 1;
-          const te = (le = ye((function*() {
+          this.Ae.push(wk), this.$e += 1;
+          const Tk = (ck = Qk((function*() {
             try {
-              if (Ye.processed) return;
-              let Ne, Me;
+              if (wk.processed) return;
+              let jk, rk;
               try {
-                const qe = Pe ? Hl(ee) ? yield function(ee) {
-                  return Sl.apply(this, arguments)
-                }(ee): Fl(ee): {
-                  event: ee,
-                  size: WY(ee)
+                const Yk = Rk ? Bc(kk) ? yield function(kk) {
+                  return qc.apply(this, arguments)
+                }(kk): Sc(kk): {
+                  event: kk,
+                  size: Fw(kk)
                 };
-                Ne = qe.event, Me = qe.size
-              } catch (Pe) {
-                Pl.warn("could not process queued compression event - will use uncompressed event", Pe), Ne = ee, Me = WY(ee)
+                jk = Yk.event, rk = Yk.size
+              } catch (Rk) {
+                jc.warn("could not process queued compression event - will use uncompressed event", Rk), jk = kk, rk = Fw(kk)
               }
-              qe.ti(Ye, Ne, Me)
+              Yk.ti(wk, jk, rk)
             } finally {
-              qe.Yn(Ye)
+              Yk.Yn(wk)
             }
           })), function() {
-            return le.apply(this, arguments)
+            return ck.apply(this, arguments)
           });
-          var le;
-          this.jn = this.jn ? this.jn.catch((() => {})).then(te) : te()
+          var ck;
+          this.jn = this.jn ? this.jn.catch((() => {})).then(Tk) : Tk()
         }
-        onRRwebEmit(ee) {
-          var Pe, Ne, Me, qe, ye, Ye, te, le, se, Qe, xe, Re;
+        onRRwebEmit(kk) {
+          var Rk, jk, rk, Yk, Qk, wk, Tk, ck, yk, Uk, Ak, Ck;
           if (!this._instance.sessionManager) return;
-          if (this.Cn(), !ee || !Qq(ee)) return;
-          if (4 === ee.type) {
-            const Pe = this.mn(ee.data.href);
-            if (this.xn = Pe, !Pe) return;
-            ee.data.href = Pe
+          if (this.Cn(), !kk || !AY(kk)) return;
+          if (4 === kk.type) {
+            const Rk = this.mn(kk.data.href);
+            if (this.xn = Rk, !Rk) return;
+            kk.data.href = Rk
           } else this.Sn();
-          if (null === (Pe = this.re) || void 0 === Pe || Pe.checkUrlTriggers(this.sessionId, (() => this.En()), (() => this.An()), ((ee, Pe) => this.$n(ee, Pe))), this.Y.urlBlocked && (5 !== (Qe = ee).type || "recording paused" !== Qe.data.tag)) return;
-          2 === ee.type && (this.Kn(), Promise.resolve().then((() => this.Kn())), this.Mn(), null === (xe = this.Bn) || void 0 === xe || xe.reset(), null === (Re = this._instance.persistence) || void 0 === Re || Re.register_once({
-            $debug_first_full_snapshot_timestamp: ee.timestamp
+          if (null === (Rk = this.re) || void 0 === Rk || Rk.checkUrlTriggers(this.sessionId, (() => this.En()), (() => this.An()), ((kk, Rk) => this.$n(kk, Rk))), this.Y.urlBlocked && (5 !== (Uk = kk).type || "recording paused" !== Uk.data.tag)) return;
+          2 === kk.type && (this.Kn(), Promise.resolve().then((() => this.Kn())), this.Mn(), null === (Ak = this.Bn) || void 0 === Ak || Ak.reset(), null === (Ck = this._instance.persistence) || void 0 === Ck || Ck.register_once({
+            $debug_first_full_snapshot_timestamp: kk.timestamp
           }, void 0));
-          const Le = 2 === ee.type && (null === (Ne = this.re) || void 0 === Ne ? void 0 : Ne.hasPendingTriggers(this.sessionId));
-          Le && this.ii();
-          const me = this.Bn ? this.Bn.throttleMutations(ee) : ee;
-          if (!me) return void(!0 === this.de && this.he++);
-          const he = function(ee) {
-              const Pe = ee;
-              if (Pe && Qq(Pe) && 6 === Pe.type && Qq(Pe.data) && "rrweb/console@1" === Pe.data.plugin) {
-                Pe.data.payload.payload.length > 10 && (Pe.data.payload.payload = Pe.data.payload.payload.slice(0, 10), Pe.data.payload.payload.push("...[truncated]"));
-                const Ne = [];
-                for (let ee = 0; Pe.data.payload.payload.length > ee; ee++) Ne.push(Pe.data.payload.payload[ee] && Pe.data.payload.payload[ee].length > 2e3 ? Pe.data.payload.payload[ee].slice(0, 2e3) + "...[truncated]" : Pe.data.payload.payload[ee]);
-                return Pe.data.payload.payload = Ne, ee
+          const Ek = 2 === kk.type && (null === (jk = this.re) || void 0 === jk ? void 0 : jk.hasPendingTriggers(this.sessionId));
+          Ek && this.ii();
+          const Gk = this.Bn ? this.Bn.throttleMutations(kk) : kk;
+          if (!Gk) return void(!0 === this.de && this.he++);
+          const Lk = function(kk) {
+              const Rk = kk;
+              if (Rk && AY(Rk) && 6 === Rk.type && AY(Rk.data) && "rrweb/console@1" === Rk.data.plugin) {
+                Rk.data.payload.payload.length > 10 && (Rk.data.payload.payload = Rk.data.payload.payload.slice(0, 10), Rk.data.payload.payload.push("...[truncated]"));
+                const jk = [];
+                for (let kk = 0; Rk.data.payload.payload.length > kk; kk++) jk.push(Rk.data.payload.payload[kk] && Rk.data.payload.payload[kk].length > 2e3 ? Rk.data.payload.payload[kk].slice(0, 2e3) + "...[truncated]" : Rk.data.payload.payload[kk]);
+                return Rk.data.payload.payload = jk, kk
               }
-              return ee
-            }(me),
-            ue = function(ee) {
-              return Kl(ee) ? ee.data.payload : null
-            }(he),
-            He = function(ee) {
-              return zl(ee) ? ee.data.payload : null
-            }(he),
-            Xe = function(ee) {
-              return jl(ee) ? ee.data.payload : null
-            }(he);
-          ue || He ? (null == ue ? void 0 : ue.lastActivityTimestamp) && (he.timestamp = ue.lastActivityTimestamp) : (null == Xe ? void 0 : Xe.sessionId) || this.ri(he);
-          const de = null !== (Me = null !== (qe = null !== (ye = null == ue ? void 0 : ue.currentSessionId) && void 0 !== ye ? ye : null == He ? void 0 : He.nextSessionId) && void 0 !== qe ? qe : null == Xe ? void 0 : Xe.sessionId) && void 0 !== Me ? Me : this.Xt,
-            Ve = null !== (Ye = null !== (te = null !== (le = null == ue ? void 0 : ue.currentWindowId) && void 0 !== le ? le : null == He ? void 0 : He.nextWindowId) && void 0 !== te ? te : null == Xe ? void 0 : Xe.windowId) && void 0 !== Ye ? Ye : this.je;
-          if (!0 === this.de && ! function(ee) {
-              return jl(ee) || Kl(ee) || zl(ee)
-            }(he)) return void(function(ee) {
-            return 2 === ee.type || 4 === ee.type || 3 === ee.type && 9 !== ee.data.source
-          }(he) && this.he++);
-          2 === he.type && (this.he = 0), Xe && (he.timestamp = Xe.lastActivityTimestamp + Xe.threshold);
-          const Fe = this.ae;
-          this.ae = !0, Le ? this.kn(!0) : Fe || this.kn();
-          const Se = null === (se = this._instance.config.session_recording.compress_events) || void 0 === se || se;
-          if (5 === he.type && "$json_ld" === he.data.tag) {
-            let Pe;
+              return kk
+            }(Gk),
+            Dk = function(kk) {
+              return ac(kk) ? kk.data.payload : null
+            }(Lk),
+            bk = function(kk) {
+              return pc(kk) ? kk.data.payload : null
+            }(Lk),
+            Bk = function(kk) {
+              return Kc(kk) ? kk.data.payload : null
+            }(Lk);
+          Dk || bk ? (null == Dk ? void 0 : Dk.lastActivityTimestamp) && (Lk.timestamp = Dk.lastActivityTimestamp) : (null == Bk ? void 0 : Bk.sessionId) || this.ri(Lk);
+          const Ik = null !== (rk = null !== (Yk = null !== (Qk = null == Dk ? void 0 : Dk.currentSessionId) && void 0 !== Qk ? Qk : null == bk ? void 0 : bk.nextSessionId) && void 0 !== Yk ? Yk : null == Bk ? void 0 : Bk.sessionId) && void 0 !== rk ? rk : this.Xt,
+            dk = null !== (wk = null !== (Tk = null !== (ck = null == Dk ? void 0 : Dk.currentWindowId) && void 0 !== ck ? ck : null == bk ? void 0 : bk.nextWindowId) && void 0 !== Tk ? Tk : null == Bk ? void 0 : Bk.windowId) && void 0 !== wk ? wk : this.je;
+          if (!0 === this.de && ! function(kk) {
+              return Kc(kk) || ac(kk) || pc(kk)
+            }(Lk)) return void(function(kk) {
+            return 2 === kk.type || 4 === kk.type || 3 === kk.type && 9 !== kk.data.source
+          }(Lk) && this.he++);
+          2 === Lk.type && (this.he = 0), Bk && (Lk.timestamp = Bk.lastActivityTimestamp + Bk.threshold);
+          const lk = this.ae;
+          this.ae = !0, Ek ? this.kn(!0) : lk || this.kn();
+          const Sk = null === (yk = this._instance.config.session_recording.compress_events) || void 0 === yk || yk;
+          if (5 === Lk.type && "$json_ld" === Lk.data.tag) {
+            let Rk;
             try {
-              Pe = bM ? this.mn(bM.location.href) : void 0
-            } catch (ee) {}
-            he.data.href = Pe
+              Rk = kY ? this.mn(kY.location.href) : void 0
+            } catch (kk) {}
+            Lk.data.href = Rk
           }
-          if (this.$e > 0 || Se && Hl(he)) return void this.ni(he, Se, de, Ve);
+          if (this.$e > 0 || Sk && Bc(Lk)) return void this.ni(Lk, Sk, Ik, dk);
           const {
-            event: Ze,
-            size: je
-          } = Se ? Fl(he) : {
-            event: he,
-            size: WY(he)
+            event: qk,
+            size: nk
+          } = Sk ? Sc(Lk) : {
+            event: Lk,
+            size: Fw(Lk)
           };
-          this.Qn(he, Ze, je, de, Ve)
+          this.Qn(Lk, qk, nk, Ik, dk)
         }
         get status() {
           return this.re ? this.re.getStatus({
@@ -8377,19 +8377,19 @@ export const modules = {
             eventTriggerMatching: this.tt,
             linkedFlagMatching: this.et,
             remoteConfig: this.ne
-          }) : MY
+          }) : Yw
         }
-        log(ee) {
-          let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "log";
-          var Ne;
-          null === (Ne = this._instance.sessionRecording) || void 0 === Ne || Ne.onRRwebEmit({
+        log(kk) {
+          let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "log";
+          var jk;
+          null === (jk = this._instance.sessionRecording) || void 0 === jk || jk.onRRwebEmit({
             type: 6,
             data: {
               plugin: "rrweb/console@1",
               payload: {
-                level: Pe,
+                level: Rk,
                 trace: [],
-                payload: [JSON.stringify(ee)]
+                payload: [JSON.stringify(kk)]
               }
             },
             timestamp: Date.now()
@@ -8399,24 +8399,24 @@ export const modules = {
           this.et.linkedFlagSeen = !0, this.jt(), this.Rn(), this.qt("linked_flag_overridden")
         }
         overrideSampling() {
-          var ee;
-          null === (ee = this._instance.persistence) || void 0 === ee || ee.register({
+          var kk;
+          null === (kk = this._instance.persistence) || void 0 === kk || kk.register({
             $session_is_sampled: this.sessionId,
             $replay_sample_rate: null
           }), this.jt(), this.Rn(), this.qt("sampling_overridden")
         }
-        overrideTrigger(ee) {
-          this.$n(ee), this.Rn()
+        overrideTrigger(kk) {
+          this.$n(kk), this.Rn()
         }
         oi() {
           try {
-            var ee;
-            const Pe = null == bM || null === (ee = bM.location) || void 0 === ee ? void 0 : ee.href;
-            if (!Pe) return;
-            const Ne = this.mn(Pe);
-            if (!Ne) return;
-            return new URL(Ne).hostname || void 0
-          } catch (ee) {
+            var kk;
+            const Rk = null == kY || null === (kk = kY.location) || void 0 === kk ? void 0 : kk.href;
+            if (!Rk) return;
+            const jk = this.mn(Rk);
+            if (!jk) return;
+            return new URL(jk).hostname || void 0
+          } catch (kk) {
             return
           }
         }
@@ -8429,64 +8429,64 @@ export const modules = {
           }), 2e3))
         }
         ai() {
-          return this.Te !== this.Rt.sessionId && 0 !== this.Rt.data.length && this.Rt.data.every((ee => 5 === (null == ee ? void 0 : ee.type) && !Kl(ee) && !zl(ee)))
+          return this.Te !== this.Rt.sessionId && 0 !== this.Rt.data.length && this.Rt.data.every((kk => 5 === (null == kk ? void 0 : kk.type) && !ac(kk) && !pc(kk)))
         }
         li() {
-          var ee, Pe;
-          return null !== (ee = null === (Pe = this.re) || void 0 === Pe ? void 0 : Pe.getPendingTriggerConditions(this.sessionId)) && void 0 !== ee ? ee : []
+          var kk, Rk;
+          return null !== (kk = null === (Rk = this.re) || void 0 === Rk ? void 0 : Rk.getPendingTriggerConditions(this.sessionId)) && void 0 !== kk ? kk : []
         }
-        ui(ee) {
-          if ("buffering" !== ee) return xq(this.ci) || this._instance.register_for_session({
-            [Oy]: []
+        ui(kk) {
+          if ("buffering" !== kk) return CY(this.ci) || this._instance.register_for_session({
+            [WQ]: []
           }), void(this.ci = void 0);
-          const Pe = this.li();
-          if (0 === Pe.length) return xq(this.ci) || this._instance.register_for_session({
-            [Oy]: []
+          const Rk = this.li();
+          if (0 === Rk.length) return CY(this.ci) || this._instance.register_for_session({
+            [WQ]: []
           }), void(this.ci = void 0);
-          const Ne = Pe.join(", "),
-            Me = `${this.sessionId}:${Ne}`;
-          Me !== this.ci && (this.ci = Me, this._instance.register_for_session({
-            [Oy]: Pe
-          }), Pl.info(`buffering: ${Ne}`))
+          const jk = Rk.join(", "),
+            rk = `${this.sessionId}:${jk}`;
+          rk !== this.ci && (this.ci = rk, this._instance.register_for_session({
+            [WQ]: Rk
+          }), jc.info(`buffering: ${jk}`))
         }
         di() {
-          var ee;
-          return "memory" !== this._instance.config.persistence && !0 !== (null === (ee = this._instance.persistence) || void 0 === ee ? void 0 : ee.hi) && Rt.At()
+          var kk;
+          return "memory" !== this._instance.config.persistence && !0 !== (null === (kk = this._instance.persistence) || void 0 === kk ? void 0 : kk.hi) && GT.At()
         }
         fi() {
-          0 !== this.Rt.data.length && this.Rt.size !== this.pi && 943718.4 >= this.Rt.size && this.di() && (this.pi = this.Rt.size, Rt.$t(this.an, this.Rt))
+          0 !== this.Rt.data.length && this.Rt.size !== this.pi && 943718.4 >= this.Rt.size && this.di() && (this.pi = this.Rt.size, GT.$t(this.an, this.Rt))
         }
         Ln() {
           if (this.Ee || !this.di()) return;
           this.Ee = !0;
-          const ee = Rt.Dt(this.an);
-          Rt.Pt(this.an), Qq(ee) && lq(ee.data) && 0 !== ee.data.length && lq(ee.sizes) && ee.sizes.length === ee.data.length && hq(ee.size) && ee.sessionId === this.Xt && ee.windowId === this.je && (this.Rt.data.length > 0 || (this.Rt = ee))
+          const kk = GT.Dt(this.an);
+          GT.Pt(this.an), AY(kk) && yY(kk.data) && 0 !== kk.data.length && yY(kk.sizes) && kk.sizes.length === kk.data.length && DY(kk.size) && kk.sessionId === this.Xt && kk.windowId === this.je && (this.Rt.data.length > 0 || (this.Rt = kk))
         }
         Ye() {
-          let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          var Pe;
+          let kk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          var Rk;
           if (this.Nn(), this.ge) return this.Rt;
-          if (this.ai()) return this.Rt.size > 943718.4 ? this.tn() : (ee && this.fi(), this.Rt);
-          const Ne = this.Rt;
-          null === (Pe = this.re) || void 0 === Pe || Pe.ensureSamplingDecision(this.sessionId);
-          const qe = this.Ge(),
-            ye = this.status;
-          if (this.ui(ye), "buffering" === ye || "paused" === ye || "disabled" === ye || qe) return !ee || "active" !== ye && "sampled" !== ye || this.fi(), this.Gn(), this.Rt;
-          if (this.Rt !== Ne) return this.Rt;
-          if (Ne.data.length > 0) {
-            var Ye;
-            const ee = this.oi();
-            DY(Ne).forEach((Pe => {
+          if (this.ai()) return this.Rt.size > 943718.4 ? this.tn() : (kk && this.fi(), this.Rt);
+          const jk = this.Rt;
+          null === (Rk = this.re) || void 0 === Rk || Rk.ensureSamplingDecision(this.sessionId);
+          const Yk = this.Ge(),
+            Qk = this.status;
+          if (this.ui(Qk), "buffering" === Qk || "paused" === Qk || "disabled" === Qk || Yk) return !kk || "active" !== Qk && "sampled" !== Qk || this.fi(), this.Gn(), this.Rt;
+          if (this.Rt !== jk) return this.Rt;
+          if (jk.data.length > 0) {
+            var wk;
+            const kk = this.oi();
+            Zw(jk).forEach((Rk => {
               try {
-                var Ne;
-                null === (Ne = this.Be) || void 0 === Ne || Ne.trackSize(Pe.sessionId, Pe.size), this.mi(Me(Me(Me(Me({
-                  $snapshot_bytes: Pe.size,
-                  $snapshot_data: Pe.data,
-                  $session_id: Pe.sessionId,
-                  $window_id: Pe.windowId,
-                  $lib: Lt.LIB_NAME,
-                  $lib_version: Lt.LIB_VERSION,
-                  $snapshot_host: ee
+                var jk;
+                null === (jk = this.Be) || void 0 === jk || jk.trackSize(Rk.sessionId, Rk.size), this.mi(rk(rk(rk(rk({
+                  $snapshot_bytes: Rk.size,
+                  $snapshot_data: Rk.data,
+                  $session_id: Rk.sessionId,
+                  $window_id: Rk.windowId,
+                  $lib: LT.LIB_NAME,
+                  $lib_version: LT.LIB_VERSION,
+                  $snapshot_host: kk
                 }, this.fe > 0 ? {
                   $sdk_debug_replay_throttled_mutations_dropped: this.fe
                 } : {}), this.ve > 0 ? {
@@ -8496,27 +8496,27 @@ export const modules = {
                 } : {}), this.me > 0 ? {
                   $sdk_debug_replay_unstringifiable_events_dropped: this.me
                 } : {}))
-              } catch (ee) {
-                Pl.warn("could not capture snapshot chunk - skipping it", ee)
+              } catch (kk) {
+                jc.warn("could not capture snapshot chunk - skipping it", kk)
               }
-            })), xq(this.pi) || (Rt.Pt(this.an), this.pi = void 0), null === (Ye = this.re) || void 0 === Ye || Ye.onFlushComplete()
+            })), CY(this.pi) || (GT.Pt(this.an), this.pi = void 0), null === (wk = this.re) || void 0 === wk || wk.onFlushComplete()
           }
           return this.tn()
         }
-        Jn(ee) {
-          var Pe;
-          const Ne = 2 + ((null === (Pe = this.Rt) || void 0 === Pe ? void 0 : Pe.data.length) || 0),
-            Me = ee.$session_id,
-            qe = this.Rt.sessionId !== Me;
-          if (qe || !0 !== this.de && !this.ge && this.Rt.size + ee.$snapshot_bytes + Ne > 943718.4) {
-            const Pe = this.Xt;
-            if (this.Rt = this.Ye(), this.Xt !== Pe) return;
-            qe && this.Rt.data.length > 0 && (this.Rt = this.tn()), this.Rt.sessionId = Me, this.Rt.windowId = ee.$window_id
+        Jn(kk) {
+          var Rk;
+          const jk = 2 + ((null === (Rk = this.Rt) || void 0 === Rk ? void 0 : Rk.data.length) || 0),
+            rk = kk.$session_id,
+            Yk = this.Rt.sessionId !== rk;
+          if (Yk || !0 !== this.de && !this.ge && this.Rt.size + kk.$snapshot_bytes + jk > 943718.4) {
+            const Rk = this.Xt;
+            if (this.Rt = this.Ye(), this.Xt !== Rk) return;
+            Yk && this.Rt.data.length > 0 && (this.Rt = this.tn()), this.Rt.sessionId = rk, this.Rt.windowId = kk.$window_id
           }
-          this.ge && (this.be || this.Rt.size + ee.$snapshot_bytes + Ne > 943718.4) ? this.be = !0 : (this.Rt.size += ee.$snapshot_bytes, this.Rt.data.push(ee.$snapshot_data), this.Rt.sizes.push(ee.$snapshot_bytes), !0 === this.de || this.ge || this.Gn())
+          this.ge && (this.be || this.Rt.size + kk.$snapshot_bytes + jk > 943718.4) ? this.be = !0 : (this.Rt.size += kk.$snapshot_bytes, this.Rt.data.push(kk.$snapshot_data), this.Rt.sizes.push(kk.$snapshot_bytes), !0 === this.de || this.ge || this.Gn())
         }
-        mi(ee) {
-          this._instance.capture("$snapshot", ee, {
+        mi(kk) {
+          this._instance.capture("$snapshot", kk, {
             _url: this._instance.requestRouter.endpointFor("api", this.oe),
             _noTruncate: !0,
             _batchKey: "recordings",
@@ -8524,18 +8524,18 @@ export const modules = {
           })
         }
         get Qe() {
-          var ee, Pe;
-          const Ne = null === (ee = this.Rt) || void 0 === ee ? void 0 : ee.data[(null === (Pe = this.Rt) || void 0 === Pe ? void 0 : Pe.data.length) - 1];
-          return Ne ? Ne.timestamp - this._sessionStartTimestamp : null
+          var kk, Rk;
+          const jk = null === (kk = this.Rt) || void 0 === kk ? void 0 : kk.data[(null === (Rk = this.Rt) || void 0 === Rk ? void 0 : Rk.data.length) - 1];
+          return jk ? jk.timestamp - this._sessionStartTimestamp : null
         }
         ii() {
           if (!this.Rt || 0 === this.Rt.data.length) return this.tn();
-          let ee = -1;
-          for (let Pe = this.Rt.data.length - 1; Pe >= 0; Pe--)
-            if (4 === this.Rt.data[Pe].type) {
-              ee = Pe;
+          let kk = -1;
+          for (let Rk = this.Rt.data.length - 1; Rk >= 0; Rk--)
+            if (4 === this.Rt.data[Rk].type) {
+              kk = Rk;
               break
-            } return 0 > ee ? this.tn() : (this.Rt.data = this.Rt.data.slice(ee), this.Rt.sizes = this.Rt.sizes.slice(ee), this.Rt.size = this.Rt.sizes.reduce(((ee, Pe) => ee + Pe), 0), this.Rt)
+            } return 0 > kk ? this.tn() : (this.Rt.data = this.Rt.data.slice(kk), this.Rt.sizes = this.Rt.sizes.slice(kk), this.Rt.size = this.Rt.sizes.reduce(((kk, Rk) => kk + Rk), 0), this.Rt)
         }
         tn() {
           return this.Rt = {
@@ -8546,21 +8546,21 @@ export const modules = {
             windowId: this.je
           }, this.Rt
         }
-        qt(ee, Pe) {
+        qt(kk, Rk) {
           this._instance.register_for_session({
-            [NY]: ee
-          }), Pl.info(ee.replace("_", " "), Pe), "session_id_changed" !== ee && this.Vt("$recording_started", Me({
-            reason: ee
-          }, Pe))
+            [rw]: kk
+          }), jc.info(kk.replace("_", " "), Rk), "session_id_changed" !== kk && this.Vt("$recording_started", rk({
+            reason: kk
+          }, Rk))
         }
-        gi(ee) {
-          var Pe;
-          return 3 === ee.type && -1 !== Nl.indexOf(null === (Pe = ee.data) || void 0 === Pe ? void 0 : Pe.source)
+        gi(kk) {
+          var Rk;
+          return 3 === kk.type && -1 !== rc.indexOf(null === (Rk = kk.data) || void 0 === Rk ? void 0 : Rk.source)
         }
-        ri(ee) {
-          const Pe = this.gi(ee);
-          Pe || !0 === this.de || ee.timestamp - this.le > this.te && (this.de = !0, clearInterval(this.Tn), this.Vt("sessionIdle", {
-            eventTimestamp: ee.timestamp,
+        ri(kk) {
+          const Rk = this.gi(kk);
+          Rk || !0 === this.de || kk.timestamp - this.le > this.te && (this.de = !0, clearInterval(this.Tn), this.Vt("sessionIdle", {
+            eventTimestamp: kk.timestamp,
             lastActivityTimestamp: this.le,
             threshold: this.te,
             bufferLength: this.Rt.data.length,
@@ -8569,55 +8569,55 @@ export const modules = {
             windowId: this.je
           }), this.Ye());
           const {
-            windowId: Ne,
-            sessionId: Me
-          } = this.Yt.checkAndGetSessionAndWindowId(!Pe, ee.timestamp);
-          let qe = !1;
-          if (Pe && (this.le = ee.timestamp, this.de)) {
-            const Pe = "unknown" === this.de;
-            this.de = !1, Pe || (this.Vt("sessionNoLongerIdle", {
+            windowId: jk,
+            sessionId: rk
+          } = this.Yt.checkAndGetSessionAndWindowId(!Rk, kk.timestamp);
+          let Yk = !1;
+          if (Rk && (this.le = kk.timestamp, this.de)) {
+            const Rk = "unknown" === this.de;
+            this.de = !1, Rk || (this.Vt("sessionNoLongerIdle", {
               reason: "user activity",
-              type: ee.type
-            }), qe = !0)
+              type: kk.type
+            }), Yk = !0)
           }
-          const ye = this.Xt !== Me,
-            Ye = this.je !== Ne;
-          if (this.je = Ne, this.Xt = Me, ye || Ye) {
-            const ee = ye && !1 !== this.de;
-            ee && (this.de = "unknown"), this.He(ee)
-          } else if (Pe && this.Rn(), qe) {
-            var te;
-            const ee = ["sampled", "active"].includes(this.status) || (null === (te = this.re) || void 0 === te ? void 0 : te.hasPendingTriggers(this.sessionId));
-            this.he > 0 && ee && this.jt(), this.kn(), this.Mn()
+          const Qk = this.Xt !== rk,
+            wk = this.je !== jk;
+          if (this.je = jk, this.Xt = rk, Qk || wk) {
+            const kk = Qk && !1 !== this.de;
+            kk && (this.de = "unknown"), this.He(kk)
+          } else if (Rk && this.Rn(), Yk) {
+            var Tk;
+            const kk = ["sampled", "active"].includes(this.status) || (null === (Tk = this.re) || void 0 === Tk ? void 0 : Tk.hasPendingTriggers(this.sessionId));
+            this.he > 0 && kk && this.jt(), this.kn(), this.Mn()
           }
         }
         ze() {
-          var ee;
-          null === (ee = this.re) || void 0 === ee || ee.clearConditionalRecordingPersistence()
+          var kk;
+          null === (kk = this.re) || void 0 === kk || kk.clearConditionalRecordingPersistence()
         }
         get sdkDebugProperties() {
-          var ee;
+          var kk;
           return {
             $recording_status: this.status,
             $sdk_debug_replay_flush_hold_reason: this.Hn,
             $sdk_debug_replay_internal_buffer_length: this.Rt.data.length,
             $sdk_debug_replay_internal_buffer_size: this.Rt.size,
             $sdk_debug_session_start: this._sessionStartTimestamp,
-            $sdk_debug_replay_flushed_size: null === (ee = this.Be) || void 0 === ee ? void 0 : ee.currentTrackedSize(this.sessionId),
+            $sdk_debug_replay_flushed_size: null === (kk = this.Be) || void 0 === kk ? void 0 : kk.currentTrackedSize(this.sessionId),
             $sdk_debug_replay_rrweb_error: this.ke,
-            [eY]: this.yi,
-            [PY]: this._e
+            [Rw]: this.yi,
+            [jw]: this._e
           }
         }
         get yi() {
-          var ee, Pe, Ne;
-          return !!this.se && (null === (ee = null === (Pe = yl()) || void 0 === Pe || null === (Ne = Pe.isRecording) || void 0 === Ne ? void 0 : Ne.call(Pe)) || void 0 === ee || ee)
+          var kk, Rk, jk;
+          return !!this.se && (null === (kk = null === (Rk = wc()) || void 0 === Rk || null === (jk = Rk.isRecording) || void 0 === jk ? void 0 : jk.call(Rk)) || void 0 === kk || kk)
         }
         Dn() {
-          var ee;
+          var kk;
           if (this.se) return;
           this._e = !0;
-          const Pe = {
+          const Rk = {
               blockClass: "ph-no-capture",
               blockSelector: void 0,
               ignoreClass: "ph-ignore-input",
@@ -8639,136 +8639,136 @@ export const modules = {
               sampling: void 0,
               attributeFilter: void 0
             },
-            Ne = this._instance.config.session_recording;
-          for (const [Qe, xe] of Object.entries(Ne || {}))
-            if (Qe in Pe)
-              if ("maskInputOptions" === Qe) Pe.maskInputOptions = Me({
+            jk = this._instance.config.session_recording;
+          for (const [Uk, Ak] of Object.entries(jk || {}))
+            if (Uk in Rk)
+              if ("maskInputOptions" === Uk) Rk.maskInputOptions = rk({
                 password: !0
-              }, xe);
-              else if ("sampling" === Qe) {
-            const ee = null != xe ? xe : {},
-              Ne = {};
-            xq(ee.mousemove) || (Ne.mousemove = ee.mousemove), xq(ee.mouseInteraction) || (Ne.mouseInteraction = ee.mouseInteraction), Pe.sampling = Ne
-          } else Pe[Qe] = xe;
-          var qe, ye, Ye, te;
-          !0 === (null == Ne ? void 0 : Ne.captureJsonLd) && !0 !== Pe.slimDOMOptions && "all" !== Pe.slimDOMOptions && (Pe.slimDOMOptions = Me(Me({}, Pe.slimDOMOptions), {}, {
+              }, Ak);
+              else if ("sampling" === Uk) {
+            const kk = null != Ak ? Ak : {},
+              jk = {};
+            CY(kk.mousemove) || (jk.mousemove = kk.mousemove), CY(kk.mouseInteraction) || (jk.mouseInteraction = kk.mouseInteraction), Rk.sampling = jk
+          } else Rk[Uk] = Ak;
+          var Yk, Qk, wk, Tk;
+          !0 === (null == jk ? void 0 : jk.captureJsonLd) && !0 !== Rk.slimDOMOptions && "all" !== Rk.slimDOMOptions && (Rk.slimDOMOptions = rk(rk({}, Rk.slimDOMOptions), {}, {
             script: !0
-          })), this.dn && this.dn.enabled && (Pe.recordCanvas = !0, Pe.sampling = Me(Me({}, Pe.sampling), {}, {
+          })), this.dn && this.dn.enabled && (Rk.recordCanvas = !0, Rk.sampling = rk(rk({}, Rk.sampling), {}, {
             canvas: this.dn.fps
-          }), Pe.dataURLOptions = {
+          }), Rk.dataURLOptions = {
             type: "image/webp",
             quality: this.dn.quality
-          }, Pe.canvasResolutionScale = this.cn, Pe.canvasMasking = {
+          }, Rk.canvasResolutionScale = this.cn, Rk.canvasMasking = {
             configured: () => {
-              var ee;
-              return sq(null === (ee = this._instance.config.session_recording) || void 0 === ee || null === (ee = ee.canvasCapture) || void 0 === ee ? void 0 : ee.maskRegionsFn)
+              var kk;
+              return UY(null === (kk = this._instance.config.session_recording) || void 0 === kk || null === (kk = kk.canvasCapture) || void 0 === kk ? void 0 : kk.maskRegionsFn)
             },
-            regionsFn: ee => {
-              var Pe;
-              const Ne = null === (Pe = this._instance.config.session_recording) || void 0 === Pe || null === (Pe = Pe.canvasCapture) || void 0 === Pe ? void 0 : Pe.maskRegionsFn;
-              if (sq(Ne)) try {
-                var Me;
-                return null !== (Me = Ne(ee)) && void 0 !== Me ? Me : null
-              } catch (ee) {
-                return this.Ie || (this.Ie = !0, Pl.warn("canvasCapture.maskRegionsFn threw, canvas frames will be skipped", ee)), null
+            regionsFn: kk => {
+              var Rk;
+              const jk = null === (Rk = this._instance.config.session_recording) || void 0 === Rk || null === (Rk = Rk.canvasCapture) || void 0 === Rk ? void 0 : Rk.maskRegionsFn;
+              if (UY(jk)) try {
+                var rk;
+                return null !== (rk = jk(kk)) && void 0 !== rk ? rk : null
+              } catch (kk) {
+                return this.Ie || (this.Ie = !0, jc.warn("canvasCapture.maskRegionsFn threw, canvas frames will be skipped", kk)), null
               }
             }
-          }), this.ln && (Pe.maskAllInputs = null === (qe = this.ln.maskAllInputs) || void 0 === qe || qe, Pe.maskTextSelector = null !== (ye = this.ln.maskTextSelector) && void 0 !== ye ? ye : void 0, Pe.blockSelector = null !== (Ye = this.ln.blockSelector) && void 0 !== Ye ? Ye : void 0, Pe.maskAllElementAttributes = null !== (te = this.ln.maskAllElementAttributes) && void 0 !== te && te), Pe.maskAllElementAttributes && Pe.maskAttributeFn && (Pe.maskAttributeFn = void 0, this.Ce || (this.Ce = !0, Pl.warn('`maskAllElementAttributes` and `maskAttributeFn` are mutually exclusive, and `maskAttributeFn` is being ignored. Remove one of the two. Note that `maskAllElementAttributes` can also come from your project\'s "Privacy and masking" settings. See https://posthog.com/docs/session-replay/privacy'))), this.un();
-          const le = yl();
-          if (!le) return void Pl.error("_startRecorder was called but rrwebRecord is not available. This indicates something has gone wrong.");
-          this.Bn = null !== (ee = this.Bn) && void 0 !== ee ? ee : new Qt(le, {
+          }), this.ln && (Rk.maskAllInputs = null === (Yk = this.ln.maskAllInputs) || void 0 === Yk || Yk, Rk.maskTextSelector = null !== (Qk = this.ln.maskTextSelector) && void 0 !== Qk ? Qk : void 0, Rk.blockSelector = null !== (wk = this.ln.blockSelector) && void 0 !== wk ? wk : void 0, Rk.maskAllElementAttributes = null !== (Tk = this.ln.maskAllElementAttributes) && void 0 !== Tk && Tk), Rk.maskAllElementAttributes && Rk.maskAttributeFn && (Rk.maskAttributeFn = void 0, this.Ce || (this.Ce = !0, jc.warn('`maskAllElementAttributes` and `maskAttributeFn` are mutually exclusive, and `maskAttributeFn` is being ignored. Remove one of the two. Note that `maskAllElementAttributes` can also come from your project\'s "Privacy and masking" settings. See https://posthog.com/docs/session-replay/privacy'))), this.un();
+          const ck = wc();
+          if (!ck) return void jc.error("_startRecorder was called but rrwebRecord is not available. This indicates something has gone wrong.");
+          this.Bn = null !== (kk = this.Bn) && void 0 !== kk ? kk : new CT(ck, {
             refillRate: this._instance.config.session_recording.__mutationThrottlerRefillRate,
             bucketSize: this._instance.config.session_recording.__mutationThrottlerBucketSize,
-            onBlockedNode: (ee, Pe) => {
-              const Ne = `Too many mutations on node '${ee}'. Rate limiting. This could be due to SVG animations or something similar`;
-              Pl.info(Ne, {
-                node: Pe
-              }), this.log("[SessionRecording] " + Ne, "warn")
+            onBlockedNode: (kk, Rk) => {
+              const jk = `Too many mutations on node '${kk}'. Rate limiting. This could be due to SVG animations or something similar`;
+              jc.info(jk, {
+                node: Rk
+              }), this.log("[SessionRecording] " + jk, "warn")
             },
-            onDroppedAttributeMutations: ee => this.fe += ee,
+            onDroppedAttributeMutations: kk => this.fe += kk,
             bytesRefillRate: this._instance.config.session_recording.__mutationBytesRefillRate,
             bytesBucketSize: this._instance.config.session_recording.__mutationBytesBucketSize,
             resyncIntervalMs: this.In,
-            onDroppedOversizedMutation: ee => {
-              0 === this.ve && this.log("[SessionRecording] Dropped an oversized DOM mutation to keep the recording playable. The recording will resync with a full snapshot.", "warn"), this.ve += 1, this.pe += ee
+            onDroppedOversizedMutation: kk => {
+              0 === this.ve && this.log("[SessionRecording] Dropped an oversized DOM mutation to keep the recording playable. The recording will resync with a full snapshot.", "warn"), this.ve += 1, this.pe += kk
             },
             requestFullSnapshot: () => this.jt()
           });
-          const se = this.vn();
-          if (this.se = le(Me(Me({
-              emit: ee => {
-                this.onRRwebEmit(ee)
+          const yk = this.vn();
+          if (this.se = ck(rk(rk({
+              emit: kk => {
+                this.onRRwebEmit(kk)
               },
-              plugins: se,
-              errorHandler: (ee, Pe) => "rrweb" === Pe && (this.Me || (this.Me = !0, Pl.error("rrweb internal error - recording will continue but may be incomplete", ee)), !0)
-            }, Pe), {}, {
+              plugins: yk,
+              errorHandler: (kk, Rk) => "rrweb" === Rk && (this.Me || (this.Me = !0, jc.error("rrweb internal error - recording will continue but may be incomplete", kk)), !0)
+            }, Rk), {}, {
               recordAfter: "DOMContentLoaded"
-            })), !this.se) return this.ke = !0, void Pl.error("rrweb failed to start - Loss of recording data is possible. Check the browser console for rrweb errors.");
-          this.ke = !1, !0 === (null == Ne ? void 0 : Ne.captureJsonLd) && Pq && (null == bM ? void 0 : bM.MutationObserver) && !this._n && (this._n = function(ee, Pe, Ne) {
-            const Me = new WeakMap,
-              qe = Ne.getCaptureState || (() => !0);
-            let ye = Wt;
-            const Ye = function(ee, Pe) {
-                const Ne = Pe.attributeFilter;
-                return Pe.maskAllElementAttributes || Pe.maskAttributeFn || (null == Ne ? void 0 : Ne.length) && !Ne.includes("id") ? Jt : Ne => {
-                  const Me = ee.getElementById(Ne);
-                  return !!Me && "SCRIPT" !== Me.nodeName && (!Pe.isRecordedElement || Pe.isRecordedElement(Me)) && !ct(Me, Pe.blockClass, Pe.blockSelector)
+            })), !this.se) return this.ke = !0, void jc.error("rrweb failed to start - Loss of recording data is possible. Check the browser console for rrweb errors.");
+          this.ke = !1, !0 === (null == jk ? void 0 : jk.captureJsonLd) && jY && (null == kY ? void 0 : kY.MutationObserver) && !this._n && (this._n = function(kk, Rk, jk) {
+            const rk = new WeakMap,
+              Yk = jk.getCaptureState || (() => !0);
+            let Qk = FT;
+            const wk = function(kk, Rk) {
+                const jk = Rk.attributeFilter;
+                return Rk.maskAllElementAttributes || Rk.maskAttributeFn || (null == jk ? void 0 : jk.length) && !jk.includes("id") ? oT : jk => {
+                  const rk = kk.getElementById(jk);
+                  return !!rk && "SCRIPT" !== rk.nodeName && (!Rk.isRecordedElement || Rk.isRecordedElement(rk)) && !MT(rk, Rk.blockClass, Rk.blockSelector)
                 }
-              }(ee, Ne),
-              te = Pe => {
+              }(kk, jk),
+              Tk = Rk => {
                 try {
-                  const te = qe();
-                  if (!ye || !1 === te || !Pe.isConnected || Pe.ownerDocument !== ee || function(ee, Pe) {
-                      return ct(ee, Pe.blockClass, Pe.blockSelector) || ct(ee, Pe.maskTextClass, Pe.maskTextSelector)
-                    }(Pe, Ne)) return;
-                  const le = function(ee) {
-                    let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Jt,
-                      Ne = arguments.length > 2 ? arguments[2] : void 0;
-                    if (!ee || ee.length > Wt) return null;
+                  const Tk = Yk();
+                  if (!Qk || !1 === Tk || !Rk.isConnected || Rk.ownerDocument !== kk || function(kk, Rk) {
+                      return MT(kk, Rk.blockClass, Rk.blockSelector) || MT(kk, Rk.maskTextClass, Rk.maskTextSelector)
+                    }(Rk, jk)) return;
+                  const ck = function(kk) {
+                    let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : oT,
+                      jk = arguments.length > 2 ? arguments[2] : void 0;
+                    if (!kk || kk.length > FT) return null;
                     try {
-                      const Me = JSON.parse(ee),
-                        qe = {
-                          maskUrl: Ne,
+                      const rk = JSON.parse(kk),
+                        Yk = {
+                          maskUrl: jk,
                           remainingNodes: 2048,
                           exceeded: !1
                         },
-                        ye = lq(Me) ? Me.map((ee => It(ee, Pe, qe))) : It(Me, Pe, qe);
-                      if (qe.exceeded || Lq(ye) || lq(ye) && (!ye.length || ye.some(Lq))) return null;
-                      const Ye = JSON.stringify(ye);
-                      return Ye.length > 2e4 ? null : [ye, Ye]
-                    } catch (ee) {
+                        Qk = yY(rk) ? rk.map((kk => eT(kk, Rk, Yk))) : eT(rk, Rk, Yk);
+                      if (Yk.exceeded || GY(Qk) || yY(Qk) && (!Qk.length || Qk.some(GY))) return null;
+                      const wk = JSON.stringify(Qk);
+                      return wk.length > 2e4 ? null : [Qk, wk]
+                    } catch (kk) {
                       return null
                     }
-                  }(Pe.text, Ye, Ne.maskUrl);
-                  if (!le) return void Me.delete(Pe);
-                  const [se, Qe] = le;
-                  if (Lq(te)) return void Me.set(Pe, Qe);
-                  if (Me.get(Pe) !== Qe) {
-                    if (Qe.length > ye) return void(ye = 0);
-                    Ne.emit(se) && (Me.set(Pe, Qe), ye -= Qe.length)
+                  }(Rk.text, wk, jk.maskUrl);
+                  if (!ck) return void rk.delete(Rk);
+                  const [yk, Uk] = ck;
+                  if (GY(Tk)) return void rk.set(Rk, Uk);
+                  if (rk.get(Rk) !== Uk) {
+                    if (Uk.length > Qk) return void(Qk = 0);
+                    jk.emit(yk) && (rk.set(Rk, Uk), Qk -= Uk.length)
                   }
-                } catch (ee) {
+                } catch (kk) {
                   return
                 }
               };
             try {
-              const Ne = new Pe((ee => {
+              const jk = new Rk((kk => {
                 try {
-                  if (!ye || !1 === qe()) return;
-                  const Pe = ee => {
-                    for (const Pe of bt(ee)) te(Pe)
+                  if (!Qk || !1 === Yk()) return;
+                  const Rk = kk => {
+                    for (const Rk of kc(kk)) Tk(Rk)
                   };
-                  for (const Ne of ee)
-                    if ("childList" === Ne.type) it(Ne.target) && te(Ne.target), Ne.addedNodes.forEach(Pe);
-                    else if ("characterData" === Ne.type) {
-                    const ee = Ne.target.parentNode;
-                    ee && it(ee) && te(ee)
-                  } else "attributes" === Ne.type && it(Ne.target) && te(Ne.target)
-                } catch (ee) {
+                  for (const jk of kk)
+                    if ("childList" === jk.type) WT(jk.target) && Tk(jk.target), jk.addedNodes.forEach(Rk);
+                    else if ("characterData" === jk.type) {
+                    const kk = jk.target.parentNode;
+                    kk && WT(kk) && Tk(kk)
+                  } else "attributes" === jk.type && WT(jk.target) && Tk(jk.target)
+                } catch (kk) {
                   return
                 }
               }));
-              return Ne.observe(ee, {
+              return jk.observe(kk, {
                 attributes: !0,
                 attributeFilter: ["type"],
                 characterData: !0,
@@ -8776,79 +8776,79 @@ export const modules = {
                 subtree: !0
               }), {
                 scan() {
-                  let Pe = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-                  ye && !1 !== qe() && bt(ee.documentElement).forEach((ee => {
-                    Pe && Me.delete(ee), te(ee)
+                  let Rk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+                  Qk && !1 !== Yk() && kc(kk.documentElement).forEach((kk => {
+                    Rk && rk.delete(kk), Tk(kk)
                   }))
                 },
-                stop: () => Ne.disconnect()
+                stop: () => jk.disconnect()
               }
-            } catch (ee) {
+            } catch (kk) {
               return {
                 scan() {},
                 stop() {}
               }
             }
-          }(Pq, bM.MutationObserver, {
-            maskUrl: ee => this.mn(ee),
-            attributeFilter: Pe.attributeFilter,
-            blockClass: Pe.blockClass,
-            blockSelector: Pe.blockSelector,
-            isRecordedElement: ee => le.mirror.getId(ee) > 0,
-            maskAllElementAttributes: Pe.maskAllElementAttributes,
-            maskAttributeFn: Pe.maskAttributeFn,
-            maskTextClass: Pe.maskTextClass,
-            maskTextSelector: Pe.maskTextSelector,
+          }(jY, kY.MutationObserver, {
+            maskUrl: kk => this.mn(kk),
+            attributeFilter: Rk.attributeFilter,
+            blockClass: Rk.blockClass,
+            blockSelector: Rk.blockSelector,
+            isRecordedElement: kk => ck.mirror.getId(kk) > 0,
+            maskAllElementAttributes: Rk.maskAllElementAttributes,
+            maskAttributeFn: Rk.maskAttributeFn,
+            maskTextClass: Rk.maskTextClass,
+            maskTextSelector: Rk.maskTextSelector,
             getCaptureState: () => {
-              var ee;
-              return !0 !== (null === (ee = this._instance.config.session_recording) || void 0 === ee ? void 0 : ee.captureJsonLd) || this.Y.urlBlocked || this.Y.isCurrentUrlBlocked() ? null : this.bn()
+              var kk;
+              return !0 !== (null === (kk = this._instance.config.session_recording) || void 0 === kk ? void 0 : kk.captureJsonLd) || this.Y.urlBlocked || this.Y.isCurrentUrlBlocked() ? null : this.bn()
             },
-            emit: ee => this.wn(ee)
-          }), this.Y.isCurrentUrlBlocked() && this._n.scan()), this.le = Date.now(), this.de = uq(this.de) ? this.de : "unknown", this.tryAddCustomEvent("$remote_config_received", this.ne), this.Vt("$session_options", {
-            sessionRecordingOptions: Pe,
-            activePlugins: se.map((ee => null == ee ? void 0 : ee.name))
+            emit: kk => this.wn(kk)
+          }), this.Y.isCurrentUrlBlocked() && this._n.scan()), this.le = Date.now(), this.de = bY(this.de) ? this.de : "unknown", this.tryAddCustomEvent("$remote_config_received", this.ne), this.Vt("$session_options", {
+            sessionRecordingOptions: Rk,
+            activePlugins: yk.map((kk => null == kk ? void 0 : kk.name))
           }), this.Vt("$posthog_config", {
             config: this._instance.config
           })
         }
-        tryAddCustomEvent(ee, Pe) {
-          return this.Vt(ee, Pe)
+        tryAddCustomEvent(kk, Rk) {
+          return this.Vt(kk, Rk)
         }
       };
-      qq.__PosthogExtensions__ = qq.__PosthogExtensions__ || {}, qq.__PosthogExtensions__.rrwebPlugins = {
-        getRecordConsolePlugin: ee => ({
+      QY.__PosthogExtensions__ = QY.__PosthogExtensions__ || {}, QY.__PosthogExtensions__.rrwebPlugins = {
+        getRecordConsolePlugin: kk => ({
           name: "rrweb/console@1",
-          observer: aM,
-          options: ee
+          observer: Mr,
+          options: kk
         }),
-        getRecordNetworkPlugin: ee => ({
+        getRecordNetworkPlugin: kk => ({
           name: "rrweb/network@1",
-          observer: ny,
-          options: ee
+          observer: xQ,
+          options: kk
         })
-      }, qq.__PosthogExtensions__.rrweb = {
-        record: nM,
+      }, QY.__PosthogExtensions__.rrweb = {
+        record: xr,
         version: "v2",
-        wasMaxDepthReached: () => PN,
+        wasMaxDepthReached: () => jj,
         resetMaxDepthState() {
-          PN = !1, eN = !1
+          jj = !1, Rj = !1
         },
-        getLastSnapshotCost: () => Te,
-        getMutationCost: () => Me({}, Be),
-        getDeferredStylesheetStats: () => Me({}, Ce),
-        getDiscardedDurationSamples: () => Je,
-        getObserverInitFailures: () => iN.size ? Array.from(iN) : void 0,
+        getLastSnapshotCost: () => fk,
+        getMutationCost: () => rk({}, Pk),
+        getDeferredStylesheetStats: () => rk({}, mk),
+        getDiscardedDurationSamples: () => Hk,
+        getObserverInitFailures: () => ej.size ? Array.from(ej) : void 0,
         resetSnapshotCostState() {
-          ne = 0, Ue = 0, we = 0, De = 0, Je = 0, Ee = {
+          xk = 0, Jk = 0, Nk = 0, Fk = 0, Hk = 0, vk = {
             durationMs: 0,
             stylesheetMs: 0,
             nodeCount: 0,
             cssRuleCount: 0,
             nonDeferrableCssRuleCount: 0,
             deferredStylesheetCount: 0
-          }, Te = null, oe = null, ge = [], Ge = 0, re = 0, Be = {
+          }, fk = null, ik = null, Vk = [], sk = 0, uk = 0, Pk = {
             slowestBatchMs: 0
-          }, Ce = {
+          }, mk = {
             deferredCount: 0,
             failedCount: 0,
             abandonedCount: 0,
@@ -8856,9 +8856,9 @@ export const modules = {
             slowestSliceMs: 0
           }
         }
-      }, qq.__PosthogExtensions__.initSessionRecording = (ee, Pe) => new Wl(ee, Pe)
+      }, QY.__PosthogExtensions__.initSessionRecording = (kk, Rk) => new zc(kk, Rk)
     }()
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

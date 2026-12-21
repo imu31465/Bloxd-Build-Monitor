@@ -1,90 +1,90 @@
 export const id = 181;
 export const ids = [181];
 export const modules = {
-  42633: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      getBlockFaces: () => Re,
-      getBlockTextureUrl: () => Le,
-      getIngameIconUrl: () => ue,
-      getItemIconUrl: () => he,
-      getItemTextureUrl: () => me,
-      getParticleTextureUrl: () => He
+  42902: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      getBlockFaces: () => Ck,
+      getBlockTextureUrl: () => Ek,
+      getIngameIconUrl: () => Dk,
+      getItemIconUrl: () => Lk,
+      getItemTextureUrl: () => Gk,
+      getParticleTextureUrl: () => bk
     });
-    var Me = Ne(9818),
-      qe = Ne(9731),
-      ye = Ne(13373),
-      Ye = Ne(6199);
-    const te = new Set,
-      le = new Set;
-    let se = null;
+    var rk = jk(9751),
+      Yk = jk(9670),
+      Qk = jk(13264),
+      wk = jk(6173);
+    const Tk = new Set,
+      ck = new Set;
+    let yk = null;
 
-    function Qe(ee) {
-      te.has(ee) || (te.add(ee), le.add(ee), se ??= setTimeout((() => {
-        console.warn(`Default textures: no default texture for ${le.size} names`, [...le]), le.clear(), se = null
+    function Uk(kk) {
+      Tk.has(kk) || (Tk.add(kk), ck.add(kk), yk ??= setTimeout((() => {
+        console.warn(`Default textures: no default texture for ${ck.size} names`, [...ck]), ck.clear(), yk = null
       }), 1e3))
     }
 
-    function xe(ee, Pe) {
+    function Ak(kk, Rk) {
       try {
-        return (0, ye.getDefaultTexture)(ee, Pe).url
+        return (0, Qk.getDefaultTexture)(kk, Rk).url
       } catch {
-        return Qe(ee), null
+        return Uk(kk), null
       }
     }
 
-    function Re(ee) {
-      var Pe, Ne;
-      const ye = qe.t[ee];
-      if (!ye || ye.itemTexture || !ye.textureInfo) return null;
+    function Ck(kk) {
+      var Rk, jk;
+      const Qk = Yk.l[kk];
+      if (!Qk || Qk.itemTexture || !Qk.textureInfo) return null;
       const {
-        textureInfo: te,
-        texturePerSide: le
-      } = ye, se = ee => {
-        return "string" === typeof(Pe = le && Array.isArray(te) ? te[le[ee]] : te) ? xe(Pe, Ye.f.BLOCK) : Pe && "object" === typeof Pe && "animTextures" in Pe ? xe((0, Me.k)(Pe), Ye.f.BLOCK) : null;
-        var Pe
-      }, Qe = se(2);
-      return Qe ? {
-        top: Qe,
-        left: null !== (Pe = se(4)) && void 0 !== Pe ? Pe : Qe,
-        right: null !== (Ne = se(0)) && void 0 !== Ne ? Ne : Qe
+        textureInfo: Tk,
+        texturePerSide: ck
+      } = Qk, yk = kk => {
+        return "string" === typeof(Rk = ck && Array.isArray(Tk) ? Tk[ck[kk]] : Tk) ? Ak(Rk, wk.j.BLOCK) : Rk && "object" === typeof Rk && "animTextures" in Rk ? Ak((0, rk.k)(Rk), wk.j.BLOCK) : null;
+        var Rk
+      }, Uk = yk(2);
+      return Uk ? {
+        top: Uk,
+        left: null !== (Rk = yk(4)) && void 0 !== Rk ? Rk : Uk,
+        right: null !== (jk = yk(0)) && void 0 !== jk ? jk : Uk
       } : null
     }
 
-    function Le(ee) {
-      return xe(ee.replace(/\.png$/, ""), Ye.f.BLOCK)
+    function Ek(kk) {
+      return Ak(kk.replace(/\.png$/, ""), wk.j.BLOCK)
     }
 
-    function me(ee) {
-      var Pe;
-      const Ne = qe.t[ee];
-      return xe(null !== (Pe = null === Ne || void 0 === Ne ? void 0 : Ne.itemTexture) && void 0 !== Pe ? Pe : "string" === typeof(null === Ne || void 0 === Ne ? void 0 : Ne.textureInfo) ? Ne.textureInfo : ee, Ye.f.ITEM)
+    function Gk(kk) {
+      var Rk;
+      const jk = Yk.l[kk];
+      return Ak(null !== (Rk = null === jk || void 0 === jk ? void 0 : jk.itemTexture) && void 0 !== Rk ? Rk : "string" === typeof(null === jk || void 0 === jk ? void 0 : jk.textureInfo) ? jk.textureInfo : kk, wk.j.ITEM)
     }
 
-    function he(ee) {
-      var Pe, Ne;
-      return qe.t[ee] ? null !== (Pe = null === (Ne = Re(ee)) || void 0 === Ne ? void 0 : Ne.top) && void 0 !== Pe ? Pe : me(ee) : null
+    function Lk(kk) {
+      var Rk, jk;
+      return Yk.l[kk] ? null !== (Rk = null === (jk = Ck(kk)) || void 0 === jk ? void 0 : jk.top) && void 0 !== Rk ? Rk : Gk(kk) : null
     }
 
-    function ue(ee) {
-      return xe(ee, Ye.f.ICON)
+    function Dk(kk) {
+      return Ak(kk, wk.j.ICON)
     }
 
-    function He(ee) {
+    function bk(kk) {
       try {
         return Object(function() {
-          var ee = new Error("Cannot find module 'undefined'");
-          throw ee.code = "MODULE_NOT_FOUND", ee
+          var kk = new Error("Cannot find module 'undefined'");
+          throw kk.code = "MODULE_NOT_FOUND", kk
         }())
       } catch {
-        return Qe(ee), null
+        return Uk(kk), null
       }
     }
   },
-  9924: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Me
+  9832: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => rk
     });
-    const Me = {
+    const rk = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -246,4 +246,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

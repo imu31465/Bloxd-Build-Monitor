@@ -1,83 +1,83 @@
 export const id = 287;
 export const ids = [287, 288];
 export const modules = {
-  38583: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      reportJsMainStall: () => te,
-      resetJsMainStallReport: () => le
+  38810: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      reportJsMainStall: () => Tk,
+      resetJsMainStallReport: () => ck
     });
-    var Me = Ne(38589),
-      qe = Ne(2429),
-      ye = Ne(38596);
-    let Ye = !1;
+    var rk = jk(38815),
+      Yk = jk(2421),
+      Qk = jk(38822);
+    let wk = !1;
 
-    function te(ee, Pe, Ne, te) {
-      Ye || (Ye = !0, (0, qe.reportClientError)("wasm_load", (0, ye.e)(ee, Pe, Ne, te, (0, ye.f)()), "JS-mainStall", !0, Me.CAPPED_COUNTS_VISIT_CAP))
+    function Tk(kk, Rk, jk, Tk) {
+      wk || (wk = !0, (0, Yk.reportClientError)("wasm_load", (0, Qk.d)(kk, Rk, jk, Tk, (0, Qk.e)()), "JS-mainStall", !0, rk.CAPPED_COUNTS_VISIT_CAP))
     }
 
-    function le() {
-      Ye = !1
+    function ck() {
+      wk = !1
     }
   },
-  38596: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Ye,
-      f: () => ye
+  38822: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => wk,
+      e: () => Qk
     });
-    var Me = Ne(961),
-      qe = Ne(38598);
+    var rk = jk(975),
+      Yk = jk(38831);
 
-    function ye() {
-      var ee;
-      return null !== (ee = (0, Me.A)()) && void 0 !== ee ? ee : "unknown"
+    function Qk() {
+      var kk;
+      return null !== (kk = (0, rk.w)()) && void 0 !== kk ? kk : "unknown"
     }
 
-    function Ye(ee, Pe, Ne, Me, ye) {
-      const Ye = null === Pe ? "untimed" : `${Math.round(Pe)} ms`;
-      return `frames stalled, ${Ne}, gpu ${(0,qe.e)(ye)}, blocking ${Ye}, drawn ${Math.round(ee)} ms apart, timers ${Me.timers}, timer gap ${Math.round(Me.longestGapMs)} ms`
+    function wk(kk, Rk, jk, rk, Qk) {
+      const wk = null === Rk ? "untimed" : `${Math.round(Rk)} ms`;
+      return `frames stalled, ${jk}, gpu ${(0,Yk.c)(Qk)}, blocking ${wk}, drawn ${Math.round(kk)} ms apart, timers ${rk.timers}, timer gap ${Math.round(rk.longestGapMs)} ms`
     }
   },
-  38589: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      CAPPED_COUNTS_VISIT_CAP: () => ye,
-      reportCappedWasmFailure: () => le,
-      reportUncappedWasmFailure: () => te,
-      reportWasmCrash: () => qe,
-      reportWasmFailure: () => Ye
+  38815: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      CAPPED_COUNTS_VISIT_CAP: () => Qk,
+      reportCappedWasmFailure: () => ck,
+      reportUncappedWasmFailure: () => Tk,
+      reportWasmCrash: () => Yk,
+      reportWasmFailure: () => wk
     });
-    var Me = Ne(2429);
+    var rk = jk(2421);
 
-    function qe(ee) {
-      (0, Me.reportClientError)("wasm_load", ee.message, ee.code)
+    function Yk(kk) {
+      (0, rk.reportClientError)("wasm_load", kk.message, kk.code)
     }
-    const ye = Me.MAX_ERRORS_PER_VISIT - 4;
+    const Qk = rk.MAX_ERRORS_PER_VISIT - 4;
 
-    function Ye(ee, Pe, Ne, qe) {
-      (0, Me.reportClientError)(ee, Pe, Ne, !1, Me.MAX_ERRORS_PER_VISIT, {
-        context: qe
+    function wk(kk, Rk, jk, Yk) {
+      (0, rk.reportClientError)(kk, Rk, jk, !1, rk.MAX_ERRORS_PER_VISIT, {
+        context: Yk
       })
     }
 
-    function te(ee, Pe, Ne, qe) {
-      (0, Me.reportClientError)(ee, Pe, Ne, !1, 1 / 0, {
-        context: qe
+    function Tk(kk, Rk, jk, Yk) {
+      (0, rk.reportClientError)(kk, Rk, jk, !1, 1 / 0, {
+        context: Yk
       })
     }
 
-    function le(ee, Pe, Ne, qe) {
-      (0, Me.reportClientError)(ee, Pe, Ne, !1, ye, {
-        context: qe
+    function ck(kk, Rk, jk, Yk) {
+      (0, rk.reportClientError)(kk, Rk, jk, !1, Qk, {
+        context: Yk
       })
     }
   },
-  38598: (ee, Pe, Ne) => {
-    function Me(ee) {
-      return String(ee).replace(/\d/g, (ee => String.fromCharCode(97 + Number(ee))))
+  38831: (kk, Rk, jk) => {
+    function rk(kk) {
+      return String(kk).replace(/\d/g, (kk => String.fromCharCode(97 + Number(kk))))
     }
-    Ne.d(Pe, {
-      e: () => Me
+    jk.d(Rk, {
+      c: () => rk
     })
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

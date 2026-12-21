@@ -1,42 +1,42 @@
 export const id = 343;
 export const ids = [343];
 export const modules = {
-  43589: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      default: () => EN
+  43780: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      default: () => vj
     });
-    var Me = Ne(64),
-      qe = Ne(1373),
-      ye = Ne.n(qe);
-    const Ye = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"],
-      te = 3e3;
+    var rk = jk(76),
+      Yk = jk(1383),
+      Qk = jk.n(Yk);
+    const wk = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"],
+      Tk = 3e3;
 
-    function le(ee) {
-      return ee.down && ee.inPlay && !ee.bound
+    function ck(kk) {
+      return kk.down && kk.inPlay && !kk.bound
     }
 
-    function se(ee, Pe) {
-      let Ne = 0,
-        Me = ee.length;
-      for (; Ne < Me;) {
-        const qe = Ne + Me >> 1;
-        ee[qe].atMs <= Pe ? Ne = qe + 1 : Me = qe
+    function yk(kk, Rk) {
+      let jk = 0,
+        rk = kk.length;
+      for (; jk < rk;) {
+        const Yk = jk + rk >> 1;
+        kk[Yk].atMs <= Rk ? jk = Yk + 1 : rk = Yk
       }
-      return Ne - 1
+      return jk - 1
     }
 
-    function Qe(ee) {
+    function Uk(kk) {
       let {
-        code: Pe,
-        unbound: Ne
-      } = ee;
-      return `${Pe}:${Ne}`
+        code: Rk,
+        unbound: jk
+      } = kk;
+      return `${Rk}:${jk}`
     }
 
-    function xe(ee, Pe) {
-      return Pe[1] - ee[1] || (ee[0] < Pe[0] ? -1 : 1)
+    function Ak(kk, Rk) {
+      return Rk[1] - kk[1] || (kk[0] < Rk[0] ? -1 : 1)
     }
-    const Re = {
+    const Ck = {
       Mouse1: "Left click",
       Mouse2: "Middle click",
       Mouse3: "Right click",
@@ -71,370 +71,370 @@ export const modules = {
       Unidentified: "Another key"
     };
 
-    function Le(ee) {
-      var Pe;
-      const Ne = Re[ee];
-      if (void 0 !== Ne) return Ne;
-      const Me = null !== (Pe = /^(?:Key|Digit)(.)$/.exec(ee)) && void 0 !== Pe ? Pe : /^Numpad(.+)$/.exec(ee);
-      return null !== Me ? ee.startsWith("Numpad") ? `Num ${Me[1]}` : Me[1] : ee
+    function Ek(kk) {
+      var Rk;
+      const jk = Ck[kk];
+      if (void 0 !== jk) return jk;
+      const rk = null !== (Rk = /^(?:Key|Digit)(.)$/.exec(kk)) && void 0 !== Rk ? Rk : /^Numpad(.+)$/.exec(kk);
+      return null !== rk ? kk.startsWith("Numpad") ? `Num ${rk[1]}` : rk[1] : kk
     }
-    const me = 250,
-      he = 60;
-    var ue = Ne(1411);
-    const He = 6;
+    const Gk = 250,
+      Lk = 60;
+    var Dk = jk(1413);
+    const bk = 6;
 
-    function Xe(ee) {
-      const Pe = Math.max(0, Math.floor(ee / 1e3)),
-        Ne = Math.floor(Pe / 3600),
-        Me = Math.floor(Pe % 3600 / 60),
-        qe = String(Pe % 60).padStart(2, "0");
-      return Ne > 0 ? `${Ne}:${String(Me).padStart(2,"0")}:${qe}` : `${Me}:${qe}`
-    }
-
-    function de(ee, Pe) {
-      return getComputedStyle(ee).getPropertyValue(Pe).trim()
+    function Bk(kk) {
+      const Rk = Math.max(0, Math.floor(kk / 1e3)),
+        jk = Math.floor(Rk / 3600),
+        rk = Math.floor(Rk % 3600 / 60),
+        Yk = String(Rk % 60).padStart(2, "0");
+      return jk > 0 ? `${jk}:${String(rk).padStart(2,"0")}:${Yk}` : `${rk}:${Yk}`
     }
 
-    function Ve(ee, Pe) {
-      switch (ee.kind) {
+    function Ik(kk, Rk) {
+      return getComputedStyle(kk).getPropertyValue(Rk).trim()
+    }
+
+    function dk(kk, Rk) {
+      switch (kk.kind) {
         case "note":
-          return ee.label;
+          return kk.label;
         case "hidden":
-          return Pe.tabHidden;
+          return Rk.tabHidden;
         default:
-          return Pe[ee.kind]
+          return Rk[kk.kind]
       }
     }
 
-    function Fe(ee) {
+    function lk(kk) {
       let {
-        draw: Pe,
-        className: Ne
-      } = ee;
-      const qe = (0, Me.useRef)(null);
-      return (0, Me.useEffect)((() => {
-        const ee = qe.current,
-          Ne = ee.getContext("2d");
-        if (null === Pe || null === Ne) return;
+        draw: Rk,
+        className: jk
+      } = kk;
+      const Yk = (0, rk.useRef)(null);
+      return (0, rk.useEffect)((() => {
+        const kk = Yk.current,
+          jk = kk.getContext("2d");
+        if (null === Rk || null === jk) return;
         const {
-          clientWidth: Me,
-          clientHeight: ye
-        } = ee, Ye = window.devicePixelRatio;
-        ee.width = Math.round(Me * Ye), ee.height = Math.round(ye * Ye), Ne.setTransform(Ye, 0, 0, Ye, 0, 0), Pe(Ne, Me, ye, ee)
-      }), [Pe]), (0, ue.jsx)("canvas", {
-        ref: qe,
-        className: Ne
+          clientWidth: rk,
+          clientHeight: Qk
+        } = kk, wk = window.devicePixelRatio;
+        kk.width = Math.round(rk * wk), kk.height = Math.round(Qk * wk), jk.setTransform(wk, 0, 0, wk, 0, 0), Rk(jk, rk, Qk, kk)
+      }), [Rk]), (0, Dk.jsx)("canvas", {
+        ref: Yk,
+        className: jk
       })
     }
 
-    function Se(ee) {
+    function Sk(kk) {
       let {
-        controller: Pe,
-        frames: Ne,
-        input: qe,
-        markers: ye,
-        inactiveRanges: Ye,
-        videoGaps: se,
-        labels: Qe
-      } = ee;
+        controller: Rk,
+        frames: jk,
+        input: Yk,
+        markers: Qk,
+        inactiveRanges: wk,
+        videoGaps: yk,
+        labels: Uk
+      } = kk;
       const {
-        timeline: Re
-      } = Pe, Se = (0, Me.useRef)(null), [Ze, je] = (0, Me.useState)(0), [Ke, ze] = (0, Me.useState)(null), We = (0, Me.useRef)(null), ke = Math.max(1, Re.durationMs);
-      ! function(ee, Pe, Ne) {
-        (0, Me.useEffect)((() => {
-          let Me = 0,
-            qe = NaN;
-          const ye = () => {
-            var Ye;
-            Me = requestAnimationFrame(ye);
-            const te = (null !== (Ye = Pe.current) && void 0 !== Ye ? Ye : ee.getPositionMs()) / Math.max(1, ee.timeline.durationMs) * 100;
-            te !== qe && (qe = te, Ne.current.style.setProperty("--brv-position", `${te}%`))
+        timeline: Ck
+      } = Rk, Sk = (0, rk.useRef)(null), [qk, nk] = (0, rk.useState)(0), [Kk, ak] = (0, rk.useState)(null), pk = (0, rk.useRef)(null), zk = Math.max(1, Ck.durationMs);
+      ! function(kk, Rk, jk) {
+        (0, rk.useEffect)((() => {
+          let rk = 0,
+            Yk = NaN;
+          const Qk = () => {
+            var wk;
+            rk = requestAnimationFrame(Qk);
+            const Tk = (null !== (wk = Rk.current) && void 0 !== wk ? wk : kk.getPositionMs()) / Math.max(1, kk.timeline.durationMs) * 100;
+            Tk !== Yk && (Yk = Tk, jk.current.style.setProperty("--brv-position", `${Tk}%`))
           };
-          return ye(), () => {
-            cancelAnimationFrame(Me)
+          return Qk(), () => {
+            cancelAnimationFrame(rk)
           }
-        }), [ee])
-      }(Pe, We, Se), (0, Me.useEffect)((() => {
-        const ee = Se.current,
-          Pe = new ResizeObserver((() => {
-            je(ee.clientWidth)
+        }), [kk])
+      }(Rk, pk, Sk), (0, rk.useEffect)((() => {
+        const kk = Sk.current,
+          Rk = new ResizeObserver((() => {
+            nk(kk.clientWidth)
           }));
-        return Pe.observe(ee), () => {
-          Pe.disconnect()
+        return Rk.observe(kk), () => {
+          Rk.disconnect()
         }
       }), []);
-      const De = (0, Me.useMemo)((() => 0 === Ze ? null : function(ee, Pe, Ne) {
-          const Me = Math.max(1, Math.min(Ne, Math.floor(Pe.durationMs / me))),
-            qe = Pe.durationMs / Me,
-            ye = new Array(Me).fill(0);
-          for (const Ye of ee) Pe.contains(Ye.atMs) && ye[Math.min(Me - 1, Math.floor(Pe.toPosition(Ye.atMs) / qe))]++;
+      const Fk = (0, rk.useMemo)((() => 0 === qk ? null : function(kk, Rk, jk) {
+          const rk = Math.max(1, Math.min(jk, Math.floor(Rk.durationMs / Gk))),
+            Yk = Rk.durationMs / rk,
+            Qk = new Array(rk).fill(0);
+          for (const wk of kk) Rk.contains(wk.atMs) && Qk[Math.min(rk - 1, Math.floor(Rk.toPosition(wk.atMs) / Yk))]++;
           return {
-            bucketMs: qe,
-            fps: ye.map((ee => 0 === ee ? null : 1e3 * ee / qe))
+            bucketMs: Yk,
+            fps: Qk.map((kk => 0 === kk ? null : 1e3 * kk / Yk))
           }
-        }(Ne, Re, Math.round(Ze))), [Ne, Re, Ze]),
-        Je = Pe.lowFps,
-        ve = (0, Me.useMemo)((() => null === De ? null : (ee, Pe, Ne, Me) => {
-          ! function(ee, Pe, Ne, Me, qe, ye) {
-            ee.clearRect(0, 0, Ne, Me);
-            const Ye = Ne / Pe.fps.length;
-            Pe.fps.forEach(((Pe, Ne) => {
-              if (null === Pe) return;
-              const te = Math.max(1, Math.min(Pe, he) / he * Me);
-              ee.fillStyle = Pe < qe ? ye.lowFps : ye.fps, ee.fillRect(Ne * Ye, Me - te, Math.max(1, Ye), te)
+        }(jk, Ck, Math.round(qk))), [jk, Ck, qk]),
+        Hk = Rk.lowFps,
+        Zk = (0, rk.useMemo)((() => null === Fk ? null : (kk, Rk, jk, rk) => {
+          ! function(kk, Rk, jk, rk, Yk, Qk) {
+            kk.clearRect(0, 0, jk, rk);
+            const wk = jk / Rk.fps.length;
+            Rk.fps.forEach(((Rk, jk) => {
+              if (null === Rk) return;
+              const Tk = Math.max(1, Math.min(Rk, Lk) / Lk * rk);
+              kk.fillStyle = Rk < Yk ? Qk.lowFps : Qk.fps, kk.fillRect(jk * wk, rk - Tk, Math.max(1, wk), Tk)
             }))
-          }(ee, De, Pe, Ne, Je, {
-            fps: de(Me, "--brv-fps"),
-            lowFps: de(Me, "--brv-low-fps")
+          }(kk, Fk, Rk, jk, Hk, {
+            fps: Ik(rk, "--brv-fps"),
+            lowFps: Ik(rk, "--brv-low-fps")
           })
-        }), [De, Je]),
-        pe = (0, Me.useMemo)((() => {
-          if (0 === Ze || !qe.inputRecorded) return null;
-          const ee = function(ee, Pe, Ne) {
-            const Me = Math.max(1, Pe.durationMs) / Ne,
-              qe = new Array(Ne).fill(0),
-              ye = new Array(Ne).fill(0);
-            for (const Ye of ee) {
-              if (!Ye.down || !Pe.contains(Ye.atMs)) continue;
-              const ee = Math.min(Ne - 1, Math.floor(Pe.toPosition(Ye.atMs) / Me));
-              qe[ee]++, le(Ye) && ye[ee]++
+        }), [Fk, Hk]),
+        tk = (0, rk.useMemo)((() => {
+          if (0 === qk || !Yk.inputRecorded) return null;
+          const kk = function(kk, Rk, jk) {
+            const rk = Math.max(1, Rk.durationMs) / jk,
+              Yk = new Array(jk).fill(0),
+              Qk = new Array(jk).fill(0);
+            for (const wk of kk) {
+              if (!wk.down || !Rk.contains(wk.atMs)) continue;
+              const kk = Math.min(jk - 1, Math.floor(Rk.toPosition(wk.atMs) / rk));
+              Yk[kk]++, ck(wk) && Qk[kk]++
             }
             return {
-              presses: qe,
-              unbound: ye
+              presses: Yk,
+              unbound: Qk
             }
-          }(qe.keys, Re, Math.max(1, Math.round(Ze)));
-          return (Pe, Ne, Me, qe) => {
-            ! function(ee, Pe, Ne, Me, qe) {
-              ee.clearRect(0, 0, Ne, Me);
-              const ye = Ne / Pe.presses.length;
-              Pe.presses.forEach(((Ne, Ye) => {
-                if (0 === Ne) return;
-                const te = Pe.unbound[Ye] > 0;
-                ee.globalAlpha = te ? 1 : Math.min(1, .35 + .15 * Ne), ee.fillStyle = te ? qe.unbound : qe.presses, ee.fillRect(Ye * ye, 0, Math.max(te ? 2 : 1, ye), Me)
-              })), ee.globalAlpha = 1
-            }(Pe, ee, Ne, Me, {
-              presses: de(qe, "--brv-key-press"),
-              unbound: de(qe, "--brv-key-unbound")
+          }(Yk.keys, Ck, Math.max(1, Math.round(qk)));
+          return (Rk, jk, rk, Yk) => {
+            ! function(kk, Rk, jk, rk, Yk) {
+              kk.clearRect(0, 0, jk, rk);
+              const Qk = jk / Rk.presses.length;
+              Rk.presses.forEach(((jk, wk) => {
+                if (0 === jk) return;
+                const Tk = Rk.unbound[wk] > 0;
+                kk.globalAlpha = Tk ? 1 : Math.min(1, .35 + .15 * jk), kk.fillStyle = Tk ? Yk.unbound : Yk.presses, kk.fillRect(wk * Qk, 0, Math.max(Tk ? 2 : 1, Qk), rk)
+              })), kk.globalAlpha = 1
+            }(Rk, kk, jk, rk, {
+              presses: Ik(Yk, "--brv-key-press"),
+              unbound: Ik(Yk, "--brv-key-unbound")
             })
           }
-        }), [qe, Re, Ze]),
-        Ae = (0, Me.useMemo)((() => function(ee) {
-          const Pe = [];
-          for (const Me of ee) {
-            var Ne;
-            if (!le(Me)) continue;
-            let ee = Pe.at(-1);
-            (void 0 === ee || Me.atMs - ee.endMs > te) && (ee = {
-              startMs: Me.atMs,
-              endMs: Me.atMs,
+        }), [Yk, Ck, qk]),
+        Xk = (0, rk.useMemo)((() => function(kk) {
+          const Rk = [];
+          for (const rk of kk) {
+            var jk;
+            if (!ck(rk)) continue;
+            let kk = Rk.at(-1);
+            (void 0 === kk || rk.atMs - kk.endMs > Tk) && (kk = {
+              startMs: rk.atMs,
+              endMs: rk.atMs,
               counts: new Map
-            }, Pe.push(ee)), ee.endMs = Me.atMs, ee.counts.set(Me.code, (null !== (Ne = ee.counts.get(Me.code)) && void 0 !== Ne ? Ne : 0) + 1)
+            }, Rk.push(kk)), kk.endMs = rk.atMs, kk.counts.set(rk.code, (null !== (jk = kk.counts.get(rk.code)) && void 0 !== jk ? jk : 0) + 1)
           }
-          return Pe.map((ee => {
+          return Rk.map((kk => {
             let {
-              startMs: Pe,
-              endMs: Ne,
-              counts: Me
-            } = ee;
+              startMs: Rk,
+              endMs: jk,
+              counts: rk
+            } = kk;
             return {
-              startMs: Pe,
-              endMs: Ne,
-              keys: [...Me].sort(xe)
+              startMs: Rk,
+              endMs: jk,
+              keys: [...rk].sort(Ak)
             }
           }))
-        }(qe.keys.filter((ee => Re.contains(ee.atMs))))), [qe.keys, Re]),
-        ne = ee => Re.toPosition(ee) / ke * 100,
-        Ue = ee => ne(ee) / 100 * Ze,
-        we = ee => {
-          const Pe = Se.current.getBoundingClientRect();
+        }(Yk.keys.filter((kk => Ck.contains(kk.atMs))))), [Yk.keys, Ck]),
+        xk = kk => Ck.toPosition(kk) / zk * 100,
+        Jk = kk => xk(kk) / 100 * qk,
+        Nk = kk => {
+          const Rk = Sk.current.getBoundingClientRect();
           return {
-            px: ee - Pe.left,
-            positionMs: Math.max(0, Math.min(Pe.width, ee - Pe.left)) / Pe.width * ke
+            px: kk - Rk.left,
+            positionMs: Math.max(0, Math.min(Rk.width, kk - Rk.left)) / Rk.width * zk
           }
         },
-        Ee = null === Ke || 0 === Ze ? null : {
-          px: Ke,
-          positionMs: Math.max(0, Math.min(Ze, Ke)) / Ze * ke
+        vk = null === Kk || 0 === qk ? null : {
+          px: Kk,
+          positionMs: Math.max(0, Math.min(qk, Kk)) / qk * zk
         },
-        Te = null === Ee || null === De ? null : function(ee, Pe) {
-          const Ne = Math.max(0, Math.min(ee.fps.length - 1, Math.floor(Pe / ee.bucketMs))),
-            Me = ee.fps[Ne];
-          return null === Me ? null : Math.round(Me)
-        }(De, Ee.positionMs),
-        oe = null !== Ee && se.some((ee => Ee.px >= Ue(ee.startMs) && Ee.px < Ue(ee.endMs))),
-        ge = null === Ee ? void 0 : ye.find((ee => {
-          var Pe;
-          return Ee.px >= Ue(ee.atMs) - He && Ee.px <= Ue(null !== (Pe = ee.endMs) && void 0 !== Pe ? Pe : ee.atMs) + He
+        fk = null === vk || null === Fk ? null : function(kk, Rk) {
+          const jk = Math.max(0, Math.min(kk.fps.length - 1, Math.floor(Rk / kk.bucketMs))),
+            rk = kk.fps[jk];
+          return null === rk ? null : Math.round(rk)
+        }(Fk, vk.positionMs),
+        ik = null !== vk && yk.some((kk => vk.px >= Jk(kk.startMs) && vk.px < Jk(kk.endMs))),
+        Vk = null === vk ? void 0 : Qk.find((kk => {
+          var Rk;
+          return vk.px >= Jk(kk.atMs) - bk && vk.px <= Jk(null !== (Rk = kk.endMs) && void 0 !== Rk ? Rk : kk.atMs) + bk
         })),
-        Ge = null === Ee ? void 0 : Ae.find((ee => Ee.px >= Ue(ee.startMs) - He && Ee.px <= Ue(ee.endMs) + He));
-      return (0, ue.jsxs)("div", {
-        ref: Se,
-        className: qe.inputRecorded ? "brv-seekbar brv-seekbar-with-input" : "brv-seekbar",
-        onPointerDown: ee => {
-          ee.currentTarget.setPointerCapture(ee.pointerId);
-          const Pe = we(ee.clientX);
-          ze(Pe.px), We.current = Pe.positionMs
+        sk = null === vk ? void 0 : Xk.find((kk => vk.px >= Jk(kk.startMs) - bk && vk.px <= Jk(kk.endMs) + bk));
+      return (0, Dk.jsxs)("div", {
+        ref: Sk,
+        className: Yk.inputRecorded ? "brv-seekbar brv-seekbar-with-input" : "brv-seekbar",
+        onPointerDown: kk => {
+          kk.currentTarget.setPointerCapture(kk.pointerId);
+          const Rk = Nk(kk.clientX);
+          ak(Rk.px), pk.current = Rk.positionMs
         },
-        onPointerMove: ee => {
-          const Pe = we(ee.clientX);
-          ze(Pe.px), null !== We.current && (We.current = Pe.positionMs)
+        onPointerMove: kk => {
+          const Rk = Nk(kk.clientX);
+          ak(Rk.px), null !== pk.current && (pk.current = Rk.positionMs)
         },
-        onPointerUp: ee => {
-          null !== We.current && (Pe.seekToPosition(we(ee.clientX).positionMs), We.current = null)
+        onPointerUp: kk => {
+          null !== pk.current && (Rk.seekToPosition(Nk(kk.clientX).positionMs), pk.current = null)
         },
         onPointerCancel: () => {
-          We.current = null, ze(null)
+          pk.current = null, ak(null)
         },
         onPointerLeave: () => {
-          ze(null)
+          ak(null)
         },
-        children: [(0, ue.jsxs)("div", {
+        children: [(0, Dk.jsxs)("div", {
           className: "brv-seekbar-track",
-          children: [(0, ue.jsx)(Fe, {
-            draw: ve,
+          children: [(0, Dk.jsx)(lk, {
+            draw: Zk,
             className: "brv-seekbar-canvas"
-          }), Ye.map((ee => {
-            const Pe = ne(ee.startMs);
-            return (0, ue.jsx)("div", {
+          }), wk.map((kk => {
+            const Rk = xk(kk.startMs);
+            return (0, Dk.jsx)("div", {
               className: "brv-seekbar-inactive",
               style: {
-                left: `${Pe}%`,
-                width: ne(ee.endMs) - Pe + "%"
+                left: `${Rk}%`,
+                width: xk(kk.endMs) - Rk + "%"
               }
-            }, ee.startMs)
-          })), se.map((ee => {
-            const Pe = ne(ee.startMs);
-            return (0, ue.jsx)("div", {
+            }, kk.startMs)
+          })), yk.map((kk => {
+            const Rk = xk(kk.startMs);
+            return (0, Dk.jsx)("div", {
               className: "brv-seekbar-video-gap",
               style: {
-                left: `${Pe}%`,
-                width: ne(ee.endMs) - Pe + "%"
+                left: `${Rk}%`,
+                width: xk(kk.endMs) - Rk + "%"
               }
-            }, ee.startMs)
-          })), (0, ue.jsx)("div", {
+            }, kk.startMs)
+          })), (0, Dk.jsx)("div", {
             className: "brv-seekbar-progress"
-          }), null !== Ee && (0, ue.jsx)("div", {
+          }), null !== vk && (0, Dk.jsx)("div", {
             className: "brv-seekbar-hover",
             style: {
-              left: Ee.px
+              left: vk.px
             }
           })]
-        }), qe.inputRecorded && (0, ue.jsx)(Fe, {
-          draw: pe,
+        }), Yk.inputRecorded && (0, Dk.jsx)(lk, {
+          draw: tk,
           className: "brv-seekbar-input"
-        }), (0, ue.jsx)("div", {
+        }), (0, Dk.jsx)("div", {
           className: "brv-seekbar-markers",
-          children: ye.map(((ee, Pe) => {
-            var Ne;
-            const Me = ne(ee.atMs),
-              qe = void 0 !== ee.endMs;
-            return (0, ue.jsx)("div", {
-              className: `brv-marker brv-marker-${ee.kind}${qe?" brv-marker-range":""}`,
+          children: Qk.map(((kk, Rk) => {
+            var jk;
+            const rk = xk(kk.atMs),
+              Yk = void 0 !== kk.endMs;
+            return (0, Dk.jsx)("div", {
+              className: `brv-marker brv-marker-${kk.kind}${Yk?" brv-marker-range":""}`,
               style: {
-                left: `${Me}%`,
-                width: qe ? ne(null !== (Ne = ee.endMs) && void 0 !== Ne ? Ne : ee.atMs) - Me + "%" : void 0
+                left: `${rk}%`,
+                width: Yk ? xk(null !== (jk = kk.endMs) && void 0 !== jk ? jk : kk.atMs) - rk + "%" : void 0
               }
-            }, Pe)
+            }, Rk)
           }))
-        }), (0, ue.jsx)("div", {
+        }), (0, Dk.jsx)("div", {
           className: "brv-seekbar-playhead"
-        }), null !== Ee && (0, ue.jsxs)("div", {
+        }), null !== vk && (0, Dk.jsxs)("div", {
           className: "brv-tooltip",
           style: {
-            left: Ee.px
+            left: vk.px
           },
-          children: [Xe(Ee.positionMs), null !== Te && ` \xb7 ${Qe.fps(Te)}`, void 0 !== ge && ` \xb7 ${Ve(ge,Qe)}`, oe && ` \xb7 ${Qe.videoGap}`, void 0 !== Ge && ` \xb7 ${Qe.unboundKeys((re=Ge.keys,re.map((ee=>{let[Pe,Ne]=ee;return Ne>1?`${Le(Pe)} \xd7${Ne}`:Le(Pe)})).join(", ")))}`]
+          children: [Bk(vk.positionMs), null !== fk && ` \xb7 ${Uk.fps(fk)}`, void 0 !== Vk && ` \xb7 ${dk(Vk,Uk)}`, ik && ` \xb7 ${Uk.videoGap}`, void 0 !== sk && ` \xb7 ${Uk.unboundKeys((uk=sk.keys,uk.map((kk=>{let[Rk,jk]=kk;return jk>1?`${Ek(Rk)} \xd7${jk}`:Ek(Rk)})).join(", ")))}`]
         })]
       });
-      var re
+      var uk
     }
-    var Ze = Ne(7321),
-      je = Ne(1535),
-      Ke = Ne(7068),
-      ze = Ne(1982),
-      We = Ne(1974),
-      ke = Ne(1874),
-      De = Ne(9633),
-      Je = Ne(8146),
-      ve = Ne(8139);
-    const pe = [.5, 1, 2, 4, 8, 16];
-    var Ae = Ne(43595);
+    var qk = jk(7303),
+      nk = jk(1528),
+      Kk = jk(7029),
+      ak = jk(1982),
+      pk = jk(1970),
+      zk = jk(1867),
+      Fk = jk(9582),
+      Hk = jk(8077),
+      Zk = jk(8074);
+    const tk = [.5, 1, 2, 4, 8, 16];
+    var Xk = jk(43785);
 
-    function ne(ee) {
-      const Pe = ee.filter((ee => ee.endMs > ee.startMs)).sort(((ee, Pe) => ee.startMs - Pe.startMs)),
-        Ne = [];
-      for (const Me of Pe) {
-        const ee = Ne.at(-1);
-        void 0 !== ee && Me.startMs <= ee.endMs ? ee.endMs = Math.max(ee.endMs, Me.endMs) : Ne.push({
-          ...Me
+    function xk(kk) {
+      const Rk = kk.filter((kk => kk.endMs > kk.startMs)).sort(((kk, Rk) => kk.startMs - Rk.startMs)),
+        jk = [];
+      for (const rk of Rk) {
+        const kk = jk.at(-1);
+        void 0 !== kk && rk.startMs <= kk.endMs ? kk.endMs = Math.max(kk.endMs, rk.endMs) : jk.push({
+          ...rk
         })
       }
-      return Ne
+      return jk
     }
-    class Ue {
-      constructor(ee) {
-        this.FR = void 0, this.durationMs = void 0, this.positionStarts = void 0, this.FR = ne(ee), this.positionStarts = [];
-        let Pe = 0;
-        for (const Ne of this.FR) this.positionStarts.push(Pe), Pe += Ne.endMs - Ne.startMs;
-        this.durationMs = Pe
+    class Jk {
+      constructor(kk) {
+        this.AC = void 0, this.durationMs = void 0, this.positionStarts = void 0, this.AC = xk(kk), this.positionStarts = [];
+        let Rk = 0;
+        for (const jk of this.AC) this.positionStarts.push(Rk), Rk += jk.endMs - jk.startMs;
+        this.durationMs = Rk
       }
       get startMs() {
-        var ee, Pe;
-        return null !== (ee = null === (Pe = this.FR[0]) || void 0 === Pe ? void 0 : Pe.startMs) && void 0 !== ee ? ee : 0
+        var kk, Rk;
+        return null !== (kk = null === (Rk = this.AC[0]) || void 0 === Rk ? void 0 : Rk.startMs) && void 0 !== kk ? kk : 0
       }
       get endMs() {
-        var ee, Pe;
-        return null !== (ee = null === (Pe = this.FR.at(-1)) || void 0 === Pe ? void 0 : Pe.endMs) && void 0 !== ee ? ee : 0
+        var kk, Rk;
+        return null !== (kk = null === (Rk = this.AC.at(-1)) || void 0 === Rk ? void 0 : Rk.endMs) && void 0 !== kk ? kk : 0
       }
-      toPosition(ee) {
-        for (let Pe = 0; Pe < this.FR.length; Pe++) {
-          const Ne = this.FR[Pe];
-          if (ee < Ne.endMs) return this.positionStarts[Pe] + Math.max(0, ee - Ne.startMs)
+      toPosition(kk) {
+        for (let Rk = 0; Rk < this.AC.length; Rk++) {
+          const jk = this.AC[Rk];
+          if (kk < jk.endMs) return this.positionStarts[Rk] + Math.max(0, kk - jk.startMs)
         }
         return this.durationMs
       }
-      toTime(ee) {
-        const Pe = Math.max(0, Math.min(this.durationMs, ee));
-        for (let Ne = this.FR.length - 1; Ne >= 0; Ne--)
-          if (Pe >= this.positionStarts[Ne]) return this.FR[Ne].startMs + (Pe - this.positionStarts[Ne]);
+      toTime(kk) {
+        const Rk = Math.max(0, Math.min(this.durationMs, kk));
+        for (let jk = this.AC.length - 1; jk >= 0; jk--)
+          if (Rk >= this.positionStarts[jk]) return this.AC[jk].startMs + (Rk - this.positionStarts[jk]);
         return this.startMs
       }
-      contains(ee) {
-        return this.FR.some((Pe => ee >= Pe.startMs && ee < Pe.endMs))
+      contains(kk) {
+        return this.AC.some((Rk => kk >= Rk.startMs && kk < Rk.endMs))
       }
-      nextPlayableTime(ee) {
-        for (const Pe of this.FR) {
-          if (ee < Pe.startMs) return Pe.startMs;
-          if (ee < Pe.endMs) return ee
+      nextPlayableTime(kk) {
+        for (const Rk of this.AC) {
+          if (kk < Rk.startMs) return Rk.startMs;
+          if (kk < Rk.endMs) return kk
         }
         return null
       }
     }
 
-    function we(ee) {
-      return [...ee].sort(((ee, Pe) => ee.startMs - Pe.startMs))
+    function Nk(kk) {
+      return [...kk].sort(((kk, Rk) => kk.startMs - Rk.startMs))
     }
 
-    function Ee(ee, Pe) {
-      let Ne = 1 / 0,
-        Me = -1 / 0;
-      const qe = ee => {
-        Ne = Math.min(Ne, ee), Me = Math.max(Me, ee)
+    function vk(kk, Rk) {
+      let jk = 1 / 0,
+        rk = -1 / 0;
+      const Yk = kk => {
+        jk = Math.min(jk, kk), rk = Math.max(rk, kk)
       };
-      for (const ye of [...ee.videoSegments, ...ee.telemetryChunks]) qe(ye.startMs), qe(ye.endMs);
-      for (const ye of ee.domEvents) qe(Pe.toEpoch(ye.timestamp));
-      return Ne < Me ? {
-        startMs: Ne,
-        endMs: Me
+      for (const Qk of [...kk.videoSegments, ...kk.telemetryChunks]) Yk(Qk.startMs), Yk(Qk.endMs);
+      for (const Qk of kk.domEvents) Yk(Rk.toEpoch(Qk.timestamp));
+      return jk < rk ? {
+        startMs: jk,
+        endMs: rk
       } : {
         startMs: 0,
         endMs: 0
       }
     }
-    class Te {
-      constructor(ee, Pe) {
-        this.wallNowMs = Pe, this.anchorTimeMs = void 0, this.anchorWallMs = void 0, this.playingState = !1, this.speedState = 1, this.anchorTimeMs = ee, this.anchorWallMs = Pe()
+    class fk {
+      constructor(kk, Rk) {
+        this.wallNowMs = Rk, this.anchorTimeMs = void 0, this.anchorWallMs = void 0, this.playingState = !1, this.speedState = 1, this.anchorTimeMs = kk, this.anchorWallMs = Rk()
       }
       get playing() {
         return this.playingState
@@ -445,8 +445,8 @@ export const modules = {
       timeMs() {
         return this.timeAtWall(this.wallNowMs())
       }
-      timeAtWall(ee) {
-        return this.playingState ? this.anchorTimeMs + (ee - this.anchorWallMs) * this.speedState : this.anchorTimeMs
+      timeAtWall(kk) {
+        return this.playingState ? this.anchorTimeMs + (kk - this.anchorWallMs) * this.speedState : this.anchorTimeMs
       }
       play() {
         this.reanchor(), this.playingState = !0
@@ -454,180 +454,180 @@ export const modules = {
       pause() {
         this.reanchor(), this.playingState = !1
       }
-      seek(ee) {
-        this.anchorTimeMs = ee, this.anchorWallMs = this.wallNowMs()
+      seek(kk) {
+        this.anchorTimeMs = kk, this.anchorWallMs = this.wallNowMs()
       }
-      setSpeed(ee) {
-        this.reanchor(), this.speedState = ee
+      setSpeed(kk) {
+        this.reanchor(), this.speedState = kk
       }
       reanchor() {
-        const ee = this.wallNowMs();
-        this.anchorTimeMs = this.timeAtWall(ee), this.anchorWallMs = ee
+        const kk = this.wallNowMs();
+        this.anchorTimeMs = this.timeAtWall(kk), this.anchorWallMs = kk
       }
     }
-    const oe = "bloxd-clock";
-    class ge {
-      constructor(ee) {
+    const ik = "bloxd-clock";
+    class Vk {
+      constructor(kk) {
         this.samples = void 0, this.samples = [];
-        for (const Ne of ee) {
-          var Pe;
-          const ee = Ne.data;
-          Ne.type === Ae.e.Custom && (null === ee || void 0 === ee ? void 0 : ee.tag) === oe && "number" === typeof(null === (Pe = ee.payload) || void 0 === Pe ? void 0 : Pe.epochMs) && this.samples.push({
-            domMs: Ne.timestamp,
-            offsetMs: ee.payload.epochMs - Ne.timestamp
+        for (const jk of kk) {
+          var Rk;
+          const kk = jk.data;
+          jk.type === Xk.e.Custom && (null === kk || void 0 === kk ? void 0 : kk.tag) === ik && "number" === typeof(null === (Rk = kk.payload) || void 0 === Rk ? void 0 : Rk.epochMs) && this.samples.push({
+            domMs: jk.timestamp,
+            offsetMs: kk.payload.epochMs - jk.timestamp
           })
         }
-        this.samples.sort(((ee, Pe) => ee.domMs - Pe.domMs))
+        this.samples.sort(((kk, Rk) => kk.domMs - Rk.domMs))
       }
-      toEpoch(ee) {
-        return ee + this.offsetAtDom(ee)
+      toEpoch(kk) {
+        return kk + this.offsetAtDom(kk)
       }
-      toDom(ee) {
-        return ee - this.offsetAtDom(ee)
+      toDom(kk) {
+        return kk - this.offsetAtDom(kk)
       }
-      offsetAtDom(ee) {
-        var Pe, Ne;
-        let Me = 0,
-          qe = this.samples.length - 1;
-        for (; Me < qe;) {
-          const Pe = Math.ceil((Me + qe) / 2);
-          this.samples[Pe].domMs <= ee ? Me = Pe : qe = Pe - 1
+      offsetAtDom(kk) {
+        var Rk, jk;
+        let rk = 0,
+          Yk = this.samples.length - 1;
+        for (; rk < Yk;) {
+          const Rk = Math.ceil((rk + Yk) / 2);
+          this.samples[Rk].domMs <= kk ? rk = Rk : Yk = Rk - 1
         }
-        return null !== (Pe = null === (Ne = this.samples[Me]) || void 0 === Ne ? void 0 : Ne.offsetMs) && void 0 !== Pe ? Pe : 0
+        return null !== (Rk = null === (jk = this.samples[rk]) || void 0 === jk ? void 0 : jk.offsetMs) && void 0 !== Rk ? Rk : 0
       }
     }
-    const Ge = new Set([Ae.i.MouseMove, Ae.i.MouseInteraction, Ae.i.Scroll, Ae.i.Input, Ae.i.TouchMove, Ae.i.Drag]),
-      re = "bloxd-active",
-      Be = "player_death",
-      Ce = "error",
-      fe = {
+    const sk = new Set([Xk.f.MouseMove, Xk.f.MouseInteraction, Xk.f.Scroll, Xk.f.Input, Xk.f.TouchMove, Xk.f.Drag]),
+      uk = "bloxd-active",
+      Pk = "player_death",
+      mk = "error",
+      hk = {
         $exception: "error",
-        [Ce]: "error",
+        [mk]: "error",
         death: "death",
-        [Be]: "death"
+        [Pk]: "death"
       };
 
-    function Ie(ee, Pe, Ne) {
-      return function(ee, Pe) {
-        const Ne = [];
-        for (const Me of ee) {
-          let ee = Me.startMs;
-          for (const qe of Pe) qe.endMs <= ee || qe.startMs >= Me.endMs || (qe.startMs > ee && Ne.push({
-            startMs: ee,
-            endMs: qe.startMs
-          }), ee = Math.max(ee, qe.endMs));
-          ee < Me.endMs && Ne.push({
-            startMs: ee,
-            endMs: Me.endMs
+    function gk(kk, Rk, jk) {
+      return function(kk, Rk) {
+        const jk = [];
+        for (const rk of kk) {
+          let kk = rk.startMs;
+          for (const Yk of Rk) Yk.endMs <= kk || Yk.startMs >= rk.endMs || (Yk.startMs > kk && jk.push({
+            startMs: kk,
+            endMs: Yk.startMs
+          }), kk = Math.max(kk, Yk.endMs));
+          kk < rk.endMs && jk.push({
+            startMs: kk,
+            endMs: rk.endMs
           })
         }
-        return Ne
-      }(function(ee) {
-        const Pe = [];
-        for (const Ne of ee) {
-          const ee = Pe.at(-1);
-          void 0 !== ee && Ne.atMs - ee.endMs <= 5e3 ? ee.endMs = Ne.atMs : Pe.push({
-            startMs: Ne.atMs,
-            endMs: Ne.atMs
+        return jk
+      }(function(kk) {
+        const Rk = [];
+        for (const jk of kk) {
+          const kk = Rk.at(-1);
+          void 0 !== kk && jk.atMs - kk.endMs <= 5e3 ? kk.endMs = jk.atMs : Rk.push({
+            startMs: jk.atMs,
+            endMs: jk.atMs
           })
         }
-        return Pe
-      }(ee), ne([...Pe, ...Ne])).filter((ee => ee.endMs - ee.startMs >= 1e3))
+        return Rk
+      }(kk), xk([...Rk, ...jk])).filter((kk => kk.endMs - kk.startMs >= 1e3))
     }
 
-    function ie(ee) {
-      var Pe, Ne, Me;
-      return ee.type === Ae.e.IncrementalSnapshot ? Ge.has(null !== (Ne = null === (Me = ee.data) || void 0 === Me ? void 0 : Me.source) && void 0 !== Ne ? Ne : -1) : ee.type === Ae.e.Custom && (null === (Pe = ee.data) || void 0 === Pe ? void 0 : Pe.tag) === re
+    function ek(kk) {
+      var Rk, jk, rk;
+      return kk.type === Xk.e.IncrementalSnapshot ? sk.has(null !== (jk = null === (rk = kk.data) || void 0 === rk ? void 0 : rk.source) && void 0 !== jk ? jk : -1) : kk.type === Xk.e.Custom && (null === (Rk = kk.data) || void 0 === Rk ? void 0 : Rk.tag) === uk
     }
-    const Oe = {
-        [Ae.k.MouseDown]: "mouse",
-        [Ae.k.TouchStart]: "touch"
+    const Wk = {
+        [Xk.j.MouseDown]: "mouse",
+        [Xk.j.TouchStart]: "touch"
       },
-      ce = {
-        [Ae.k.MouseUp]: "mouse",
-        [Ae.k.TouchEnd]: "touch",
-        [Ae.k.TouchCancel]: "touch"
+      Ok = {
+        [Xk.j.MouseUp]: "mouse",
+        [Xk.j.TouchEnd]: "touch",
+        [Xk.j.TouchCancel]: "touch"
       };
 
-    function ae(ee) {
-      var Pe, Ne;
-      const Me = ee.data;
-      if (ee.type !== Ae.e.IncrementalSnapshot || (null === Me || void 0 === Me ? void 0 : Me.source) !== Ae.i.MouseInteraction) return null;
-      const qe = Oe[null !== (Pe = Me.type) && void 0 !== Pe ? Pe : -1],
-        ye = null !== qe && void 0 !== qe ? qe : ce[null !== (Ne = Me.type) && void 0 !== Ne ? Ne : -1];
-      return void 0 === ye ? null : {
-        kind: 1 === Me.pointerType ? "touch" : ye,
-        change: void 0 === qe ? -1 : 1
+    function Mk(kk) {
+      var Rk, jk;
+      const rk = kk.data;
+      if (kk.type !== Xk.e.IncrementalSnapshot || (null === rk || void 0 === rk ? void 0 : rk.source) !== Xk.f.MouseInteraction) return null;
+      const Yk = Wk[null !== (Rk = rk.type) && void 0 !== Rk ? Rk : -1],
+        Qk = null !== Yk && void 0 !== Yk ? Yk : Ok[null !== (jk = rk.type) && void 0 !== jk ? jk : -1];
+      return void 0 === Qk ? null : {
+        kind: 1 === rk.pointerType ? "touch" : Qk,
+        change: void 0 === Yk ? -1 : 1
       }
     }
 
-    function be(ee) {
-      var Pe;
-      return ee.type === Ae.e.IncrementalSnapshot && (null === (Pe = ee.data) || void 0 === Pe ? void 0 : Pe.source) === Ae.i.Scroll
+    function kR(kk) {
+      var Rk;
+      return kk.type === Xk.e.IncrementalSnapshot && (null === (Rk = kk.data) || void 0 === Rk ? void 0 : Rk.source) === Xk.f.Scroll
     }
 
-    function eP(ee, Pe, Ne) {
-      const Me = [],
-        qe = {},
-        ye = (ee, Pe) => {
-          const Ne = qe[ee];
-          void 0 !== Ne && (Me.push({
-            startMs: Ne.sinceMs,
-            endMs: Math.min(Pe, Ne.sinceMs + 6e4)
-          }), delete qe[ee])
+    function RR(kk, Rk, jk) {
+      const rk = [],
+        Yk = {},
+        Qk = (kk, Rk) => {
+          const jk = Yk[kk];
+          void 0 !== jk && (rk.push({
+            startMs: jk.sinceMs,
+            endMs: Math.min(Rk, jk.sinceMs + 6e4)
+          }), delete Yk[kk])
         };
-      let Ye = 0;
-      const te = ee => {
-        for (; Ye < Ne.length && Ne[Ye].startMs <= ee; Ye++) ye("mouse", Ne[Ye].startMs), ye("touch", Ne[Ye].startMs)
+      let wk = 0;
+      const Tk = kk => {
+        for (; wk < jk.length && jk[wk].startMs <= kk; wk++) Qk("mouse", jk[wk].startMs), Qk("touch", jk[wk].startMs)
       };
-      for (const le of ee) {
-        const ee = Pe.toEpoch(le.timestamp);
-        te(ee);
-        for (const Pe of ["mouse", "touch"]) void 0 !== qe[Pe] && ee - qe[Pe].sinceMs > 6e4 && ye(Pe, ee);
-        if (be(le)) ye("touch", ee);
+      for (const ck of kk) {
+        const kk = Rk.toEpoch(ck.timestamp);
+        Tk(kk);
+        for (const Rk of ["mouse", "touch"]) void 0 !== Yk[Rk] && kk - Yk[Rk].sinceMs > 6e4 && Qk(Rk, kk);
+        if (kR(ck)) Qk("touch", kk);
         else {
-          const Pe = ae(le),
-            Ne = null === Pe ? void 0 : qe[Pe.kind];
-          1 === (null === Pe || void 0 === Pe ? void 0 : Pe.change) && void 0 === Ne ? qe[Pe.kind] = {
+          const Rk = Mk(ck),
+            jk = null === Rk ? void 0 : Yk[Rk.kind];
+          1 === (null === Rk || void 0 === Rk ? void 0 : Rk.change) && void 0 === jk ? Yk[Rk.kind] = {
             count: 1,
-            sinceMs: ee
-          } : null !== Pe && void 0 !== Ne && (Ne.count += Pe.change, 0 === Ne.count && ye(Pe.kind, ee))
+            sinceMs: kk
+          } : null !== Rk && void 0 !== jk && (jk.count += Rk.change, 0 === jk.count && Qk(Rk.kind, kk))
         }
-        ie(le) && Me.push({
-          startMs: ee,
-          endMs: ee
+        ek(ck) && rk.push({
+          startMs: kk,
+          endMs: kk
         })
       }
-      return te(1 / 0), ye("mouse", 1 / 0), ye("touch", 1 / 0), Me.sort(((ee, Pe) => ee.startMs - Pe.startMs))
+      return Tk(1 / 0), Qk("mouse", 1 / 0), Qk("touch", 1 / 0), rk.sort(((kk, Rk) => kk.startMs - Rk.startMs))
     }
 
-    function PP(ee, Pe) {
-      const Ne = [];
-      for (const Ye of ee)
-        if (Ye.type === Ae.e.Custom) {
-          var Me;
-          const ee = null === (Me = Ye.data) || void 0 === Me ? void 0 : Me.tag,
-            qe = void 0 === ee ? void 0 : fe[ee];
-          void 0 !== qe && Ne.push({
-            kind: qe,
-            atMs: Pe.toEpoch(Ye.timestamp)
+    function jR(kk, Rk) {
+      const jk = [];
+      for (const wk of kk)
+        if (wk.type === Xk.e.Custom) {
+          var rk;
+          const kk = null === (rk = wk.data) || void 0 === rk ? void 0 : rk.tag,
+            Yk = void 0 === kk ? void 0 : hk[kk];
+          void 0 !== Yk && jk.push({
+            kind: Yk,
+            atMs: Rk.toEpoch(wk.timestamp)
           })
-        } else if (Ye.type === Ae.e.Plugin) {
-        var qe, ye;
-        const ee = Ye.data;
-        "rrweb/console@1" !== (null === ee || void 0 === ee ? void 0 : ee.plugin) || "error" !== (null === (qe = ee.payload) || void 0 === qe ? void 0 : qe.level) && "assert" !== (null === (ye = ee.payload) || void 0 === ye ? void 0 : ye.level) || Ne.push({
+        } else if (wk.type === Xk.e.Plugin) {
+        var Yk, Qk;
+        const kk = wk.data;
+        "rrweb/console@1" !== (null === kk || void 0 === kk ? void 0 : kk.plugin) || "error" !== (null === (Yk = kk.payload) || void 0 === Yk ? void 0 : Yk.level) && "assert" !== (null === (Qk = kk.payload) || void 0 === Qk ? void 0 : Qk.level) || jk.push({
           kind: "error",
-          atMs: Pe.toEpoch(Ye.timestamp)
+          atMs: Rk.toEpoch(wk.timestamp)
         })
       }
-      return Ne
+      return jk
     }
-    const NP = 3e6;
-    class MP {
-      constructor(ee, Pe) {
-        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now,
-          Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : NP;
-        this.fetchUrls = ee, this.onUrls = Pe, this.wallNowMs = Ne, this.refreshableAfterMs = Me, this.lastRefreshWallMs = -1 / 0, this.urlsFetchedAtWallMs = void 0, this.inFlight = !1, this.timer = null, this.destroyed = !1, this.urlsFetchedAtWallMs = Ne()
+    const rR = 3e6;
+    class YR {
+      constructor(kk, Rk) {
+        let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now,
+          rk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : rR;
+        this.fetchUrls = kk, this.onUrls = Rk, this.wallNowMs = jk, this.refreshableAfterMs = rk, this.lastRefreshWallMs = -1 / 0, this.urlsFetchedAtWallMs = void 0, this.inFlight = !1, this.timer = null, this.destroyed = !1, this.urlsFetchedAtWallMs = jk()
       }
       get refreshing() {
         return this.inFlight
@@ -635,91 +635,91 @@ export const modules = {
       request() {
         if (null === this.fetchUrls || this.destroyed || null !== this.timer || this.inFlight) return;
         if (this.wallNowMs() - this.urlsFetchedAtWallMs < this.refreshableAfterMs) return;
-        const ee = this.lastRefreshWallMs + 6e4 - this.wallNowMs();
-        ee > 0 ? this.timer = setTimeout((() => {
+        const kk = this.lastRefreshWallMs + 6e4 - this.wallNowMs();
+        kk > 0 ? this.timer = setTimeout((() => {
           this.timer = null, this.request()
-        }), ee) : this.start(this.fetchUrls)
+        }), kk) : this.start(this.fetchUrls)
       }
       destroy() {
         this.destroyed = !0, null !== this.timer && clearTimeout(this.timer)
       }
-      start(ee) {
+      start(kk) {
         this.inFlight = !0;
-        const Pe = this.wallNowMs();
-        this.lastRefreshWallMs = Pe;
-        let Ne = !1;
-        ee().then((ee => {
-          this.destroyed || (this.urlsFetchedAtWallMs = Pe, this.onUrls(ee))
-        })).catch((ee => {
-          console.error("Failed to refresh the replay's URLs.", ee), Ne = !0
+        const Rk = this.wallNowMs();
+        this.lastRefreshWallMs = Rk;
+        let jk = !1;
+        kk().then((kk => {
+          this.destroyed || (this.urlsFetchedAtWallMs = Rk, this.onUrls(kk))
+        })).catch((kk => {
+          console.error("Failed to refresh the replay's URLs.", kk), jk = !0
         })).finally((() => {
-          this.inFlight = !1, Ne && this.request()
+          this.inFlight = !1, jk && this.request()
         }))
       }
     }
-    class qP {
-      constructor(ee, Pe) {
-        let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now,
-          Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : NP;
-        this.source = ee, this.description = Pe, this.wallNowMs = Ne, this.refreshableAfterMs = Me, this.entries = new Map, this.unavailable = new Set, this.inFlight = !1, this.failedFetches = 0, this.retryAtWallMs = -1 / 0, this.destroyed = !1
+    class QR {
+      constructor(kk, Rk) {
+        let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now,
+          rk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : rR;
+        this.source = kk, this.description = Rk, this.wallNowMs = jk, this.refreshableAfterMs = rk, this.entries = new Map, this.unavailable = new Set, this.inFlight = !1, this.failedFetches = 0, this.retryAtWallMs = -1 / 0, this.destroyed = !1
       }
-      reset(ee) {
+      reset(kk) {
         this.entries.clear(), this.unavailable.clear(), this.failedFetches = 0, this.retryAtWallMs = -1 / 0;
-        const Pe = this.wallNowMs();
-        for (const Ne of ee) this.entries.set(Ne.sequence, {
-          urls: Ne,
-          fetchedAtWallMs: Pe
+        const Rk = this.wallNowMs();
+        for (const jk of kk) this.entries.set(jk.sequence, {
+          urls: jk,
+          fetchedAtWallMs: Rk
         })
       }
-      get(ee) {
-        const Pe = this.getFresh(ee);
-        return null !== Pe ? Pe : null === this.source || this.unavailable.has(ee) || this.failedFetches > 0 ? "failed" : "pending"
+      get(kk) {
+        const Rk = this.getFresh(kk);
+        return null !== Rk ? Rk : null === this.source || this.unavailable.has(kk) || this.failedFetches > 0 ? "failed" : "pending"
       }
-      needs(ee) {
-        return null === this.getFresh(ee) && !this.unavailable.has(ee)
+      needs(kk) {
+        return null === this.getFresh(kk) && !this.unavailable.has(kk)
       }
-      request(ee) {
+      request(kk) {
         if (null === this.source || this.inFlight || this.failedFetches >= 3 || this.wallNowMs() < this.retryAtWallMs) return;
-        const Pe = ee.filter((ee => this.needs(ee)));
-        Pe.length > 0 && this.fetch(this.source, Pe.slice(0, this.source.maxSequences))
+        const Rk = kk.filter((kk => this.needs(kk)));
+        Rk.length > 0 && this.fetch(this.source, Rk.slice(0, this.source.maxSequences))
       }
       destroy() {
         this.destroyed = !0
       }
-      getFresh(ee) {
-        const Pe = this.entries.get(ee);
-        return void 0 === Pe ? null : null === this.source || this.wallNowMs() - Pe.fetchedAtWallMs < this.refreshableAfterMs ? Pe.urls : null
+      getFresh(kk) {
+        const Rk = this.entries.get(kk);
+        return void 0 === Rk ? null : null === this.source || this.wallNowMs() - Rk.fetchedAtWallMs < this.refreshableAfterMs ? Rk.urls : null
       }
-      fetch(ee, Pe) {
+      fetch(kk, Rk) {
         this.inFlight = !0;
-        const Ne = this.wallNowMs();
-        ee.load(Pe).then((ee => {
+        const jk = this.wallNowMs();
+        kk.load(Rk).then((kk => {
           if (this.destroyed) return;
           this.failedFetches = 0;
-          const Me = new Set;
-          for (const Pe of ee) this.entries.set(Pe.sequence, {
-            urls: Pe,
-            fetchedAtWallMs: Ne
-          }), Me.add(Pe.sequence);
-          for (const Ne of Pe) Me.has(Ne) || (console.warn(`Replay sequence ${Ne} has no ${this.description}.`), this.unavailable.add(Ne))
-        })).catch((ee => {
-          console.error(`Failed to fetch the replay's ${this.description}.`, ee), this.failedFetches++, this.retryAtWallMs = this.wallNowMs() + 6e4
+          const rk = new Set;
+          for (const Rk of kk) this.entries.set(Rk.sequence, {
+            urls: Rk,
+            fetchedAtWallMs: jk
+          }), rk.add(Rk.sequence);
+          for (const jk of Rk) rk.has(jk) || (console.warn(`Replay sequence ${jk} has no ${this.description}.`), this.unavailable.add(jk))
+        })).catch((kk => {
+          console.error(`Failed to fetch the replay's ${this.description}.`, kk), this.failedFetches++, this.retryAtWallMs = this.wallNowMs() + 6e4
         })).finally((() => {
           this.inFlight = !1
         }))
       }
     }
-    class yP {
-      constructor(ee, Pe, Ne, Me) {
-        let qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-          ye = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Date.now,
-          Ye = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : NP;
-        this.load = Pe, this.onLoaded = Ne, this.onFailed = Me, this.chunks = void 0, this.urls = void 0, this.loading = 0, this.merged = YP([]), this.hidden = [], this.destroyed = !1, this.chunks = [...ee].sort(((ee, Pe) => ee.startMs - Pe.startMs)).map((ee => ({
-          chunk: ee,
+    class wR {
+      constructor(kk, Rk, jk, rk) {
+        let Yk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+          Qk = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Date.now,
+          wk = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : rR;
+        this.load = Rk, this.onLoaded = jk, this.onFailed = rk, this.chunks = void 0, this.urls = void 0, this.loading = 0, this.merged = TR([]), this.hidden = [], this.destroyed = !1, this.chunks = [...kk].sort(((kk, Rk) => kk.startMs - Rk.startMs)).map((kk => ({
+          chunk: kk,
           status: "idle",
           attempts: 0,
           telemetry: null
-        }))), this.urls = new qP(qe, "telemetry URLs", ye, Ye), this.urls.reset(sP(ee))
+        }))), this.urls = new QR(Yk, "telemetry URLs", Qk, wk), this.urls.reset(UR(kk))
       }
       get telemetry() {
         return this.merged
@@ -728,149 +728,149 @@ export const modules = {
         return this.hidden
       }
       get loadedCount() {
-        return this.chunks.filter((ee => "loaded" === ee.status)).length
+        return this.chunks.filter((kk => "loaded" === kk.status)).length
       }
-      update(ee, Pe, Ne) {
+      update(kk, Rk, jk) {
         if (null === this.load || this.destroyed) return;
-        const Me = Pe.toPosition(ee),
-          qe = Pe.toTime(Me - 1e4),
-          ye = Pe.toTime(Me + 6e4 * Math.max(1, Ne)),
-          Ye = Pe.toTime(Me + 12e4 * Math.max(1, Ne)),
-          te = this.chunks.filter((ee => "idle" === ee.status && ee.chunk.endMs >= qe && ee.chunk.startMs <= Ye)).sort(((Pe, Ne) => QP(ee, Pe.chunk) - QP(ee, Ne.chunk)));
-        this.urls.request(te.flatMap((ee => {
-          var Pe;
+        const rk = Rk.toPosition(kk),
+          Yk = Rk.toTime(rk - 1e4),
+          Qk = Rk.toTime(rk + 6e4 * Math.max(1, jk)),
+          wk = Rk.toTime(rk + 12e4 * Math.max(1, jk)),
+          Tk = this.chunks.filter((kk => "idle" === kk.status && kk.chunk.endMs >= Yk && kk.chunk.startMs <= wk)).sort(((Rk, jk) => AR(kk, Rk.chunk) - AR(kk, jk.chunk)));
+        this.urls.request(Tk.flatMap((kk => {
+          var Rk;
           let {
-            chunk: Ne
-          } = ee;
-          return null !== (Pe = Ne.sequence) && void 0 !== Pe ? Pe : []
+            chunk: jk
+          } = kk;
+          return null !== (Rk = jk.sequence) && void 0 !== Rk ? Rk : []
         })));
-        for (const le of te) {
+        for (const ck of Tk) {
           if (this.loading >= 3) return;
-          const ee = le.chunk.startMs <= ye ? this.getUrl(le.chunk) : null;
-          null !== ee && this.startLoad(le, ee, this.load)
+          const kk = ck.chunk.startMs <= Qk ? this.getUrl(ck.chunk) : null;
+          null !== kk && this.startLoad(ck, kk, this.load)
         }
       }
-      replaceUrls(ee) {
-        this.urls.reset(sP(ee));
-        for (const Pe of this.chunks) {
-          const Ne = ee.find((ee => ee.startMs === Pe.chunk.startMs && ee.endMs === Pe.chunk.endMs));
-          void 0 !== Ne && (Pe.chunk = Ne, "failed" === Pe.status && (Pe.status = "idle"))
+      replaceUrls(kk) {
+        this.urls.reset(UR(kk));
+        for (const Rk of this.chunks) {
+          const jk = kk.find((kk => kk.startMs === Rk.chunk.startMs && kk.endMs === Rk.chunk.endMs));
+          void 0 !== jk && (Rk.chunk = jk, "failed" === Rk.status && (Rk.status = "idle"))
         }
       }
       destroy() {
         this.destroyed = !0, this.urls.destroy()
       }
-      getUrl(ee) {
-        var Pe;
-        if (void 0 === ee.sequence) return null !== (Pe = ee.url) && void 0 !== Pe ? Pe : null;
-        const Ne = this.urls.get(ee.sequence);
-        return "string" === typeof Ne ? null : Ne.url
+      getUrl(kk) {
+        var Rk;
+        if (void 0 === kk.sequence) return null !== (Rk = kk.url) && void 0 !== Rk ? Rk : null;
+        const jk = this.urls.get(kk.sequence);
+        return "string" === typeof jk ? null : jk.url
       }
-      startLoad(ee, Pe, Ne) {
-        ee.status = "loading", ee.attempts++, this.loading++, Ne(Pe).then((Pe => {
-          this.destroyed || (ee.status = "loaded", ee.telemetry = Pe, this.merge(), this.onLoaded())
-        })).catch((Pe => {
-          this.destroyed || (console.error(`Failed to load replay telemetry for ${ee.chunk.startMs}-${ee.chunk.endMs}.`, Pe), ee.status = ee.attempts < 2 ? "idle" : "failed", this.onFailed())
+      startLoad(kk, Rk, jk) {
+        kk.status = "loading", kk.attempts++, this.loading++, jk(Rk).then((Rk => {
+          this.destroyed || (kk.status = "loaded", kk.telemetry = Rk, this.merge(), this.onLoaded())
+        })).catch((Rk => {
+          this.destroyed || (console.error(`Failed to load replay telemetry for ${kk.chunk.startMs}-${kk.chunk.endMs}.`, Rk), kk.status = kk.attempts < 2 ? "idle" : "failed", this.onFailed())
         })).finally((() => {
           this.loading--
         }))
       }
       merge() {
-        const ee = function(ee) {
-          const Pe = [];
-          let Ne = !1;
-          for (const Me of ee) {
-            const ee = Pe.at(-1);
-            if (null === Me.telemetry) {
-              Ne = !1;
+        const kk = function(kk) {
+          const Rk = [];
+          let jk = !1;
+          for (const rk of kk) {
+            const kk = Rk.at(-1);
+            if (null === rk.telemetry) {
+              jk = !1;
               continue
             }
-            const qe = tP(Me.telemetry, Me.chunk);
-            void 0 !== ee && Ne && Me.chunk.startMs <= ee.endMs + 1e3 ? (ee.telemetry.push(qe), ee.endMs = Me.chunk.endMs) : (Pe.push({
-              telemetry: [qe],
-              endMs: Me.chunk.endMs
-            }), Ne = !0)
+            const Yk = cR(rk.telemetry, rk.chunk);
+            void 0 !== kk && jk && rk.chunk.startMs <= kk.endMs + 1e3 ? (kk.telemetry.push(Yk), kk.endMs = rk.chunk.endMs) : (Rk.push({
+              telemetry: [Yk],
+              endMs: rk.chunk.endMs
+            }), jk = !0)
           }
-          return Pe.map((ee => ({
-            telemetry: lP(YP(ee.telemetry), ee.endMs),
-            endMs: ee.endMs
+          return Rk.map((kk => ({
+            telemetry: yR(TR(kk.telemetry), kk.endMs),
+            endMs: kk.endMs
           })))
         }(this.chunks);
-        this.merged = YP(ee.map((ee => ee.telemetry))), this.hidden = ee.flatMap((ee => function(ee, Pe) {
-          const Ne = [];
-          let Me = null;
+        this.merged = TR(kk.map((kk => kk.telemetry))), this.hidden = kk.flatMap((kk => function(kk, Rk) {
+          const jk = [];
+          let rk = null;
           for (const {
-              atMs: qe,
-              event: ye
+              atMs: Yk,
+              event: Qk
             }
-            of ee.events) "hidden" === ye && null === Me ? Me = qe : "visible" === ye && null !== Me && (Ne.push({
-            startMs: Me,
-            endMs: qe
-          }), Me = null);
-          return null !== Me && Ne.push({
-            startMs: Me,
-            endMs: Pe
-          }), ne(Ne)
-        }(ee.telemetry, ee.endMs)))
+            of kk.events) "hidden" === Qk && null === rk ? rk = Yk : "visible" === Qk && null !== rk && (jk.push({
+            startMs: rk,
+            endMs: Yk
+          }), rk = null);
+          return null !== rk && jk.push({
+            startMs: rk,
+            endMs: Rk
+          }), xk(jk)
+        }(kk.telemetry, kk.endMs)))
       }
     }
 
-    function YP(ee) {
+    function TR(kk) {
       return {
-        inputRecorded: ee.some((ee => ee.keys.length > 0)),
-        frames: ee.flatMap((ee => ee.frames)),
-        states: ee.flatMap((ee => ee.states)),
-        events: ee.flatMap((ee => ee.events)),
-        actions: ee.flatMap((ee => ee.actions)),
-        keys: ee.flatMap((ee => ee.keys))
+        inputRecorded: kk.some((kk => kk.keys.length > 0)),
+        frames: kk.flatMap((kk => kk.frames)),
+        states: kk.flatMap((kk => kk.states)),
+        events: kk.flatMap((kk => kk.events)),
+        actions: kk.flatMap((kk => kk.actions)),
+        keys: kk.flatMap((kk => kk.keys))
       }
     }
 
-    function tP(ee, Pe) {
+    function cR(kk, Rk) {
       const {
-        actions: Ne
-      } = ee;
-      return !ee.inputRecorded || Ne.length > 0 && Ne[0].atMs <= Pe.startMs + 1 ? ee : {
-        ...ee,
+        actions: jk
+      } = kk;
+      return !kk.inputRecorded || jk.length > 0 && jk[0].atMs <= Rk.startMs + 1 ? kk : {
+        ...kk,
         actions: [{
-          atMs: Pe.startMs,
+          atMs: Rk.startMs,
           bits: 0
-        }, ...Ne]
+        }, ...jk]
       }
     }
 
-    function lP(ee, Pe) {
-      const Ne = ee.actions.at(-1);
-      return void 0 === Ne || 0 === Ne.bits ? ee : {
-        ...ee,
-        actions: [...ee.actions, {
-          atMs: Pe,
+    function yR(kk, Rk) {
+      const jk = kk.actions.at(-1);
+      return void 0 === jk || 0 === jk.bits ? kk : {
+        ...kk,
+        actions: [...kk.actions, {
+          atMs: Rk,
           bits: 0
         }]
       }
     }
 
-    function sP(ee) {
-      return ee.flatMap((ee => {
+    function UR(kk) {
+      return kk.flatMap((kk => {
         let {
-          sequence: Pe,
-          url: Ne
-        } = ee;
-        return void 0 === Pe || void 0 === Ne ? [] : [{
-          sequence: Pe,
-          url: Ne
+          sequence: Rk,
+          url: jk
+        } = kk;
+        return void 0 === Rk || void 0 === jk ? [] : [{
+          sequence: Rk,
+          url: jk
         }]
       }))
     }
 
-    function QP(ee, Pe) {
-      return ee < Pe.startMs ? Pe.startMs - ee : ee > Pe.endMs ? 2 * (ee - Pe.endMs) : 0
+    function AR(kk, Rk) {
+      return kk < Rk.startMs ? Rk.startMs - kk : kk > Rk.endMs ? 2 * (kk - Rk.endMs) : 0
     }
-    class xP {
-      constructor(ee, Pe, Ne, Me) {
-        this.data = ee, this.domClock = Pe, this.timeline = Ne, this.options = Me, this.telemetry = void 0, this.activity = null, this.markerList = [], this.inactiveRangeList = [], this.videoGapRanges = [], this.telemetry = new yP(ee.telemetryChunks, Me.loadTelemetryChunk, (() => {
+    class CR {
+      constructor(kk, Rk, jk, rk) {
+        this.data = kk, this.domClock = Rk, this.timeline = jk, this.options = rk, this.telemetry = void 0, this.activity = null, this.markerList = [], this.inactiveRangeList = [], this.videoGapRanges = [], this.telemetry = new wR(kk.telemetryChunks, rk.loadTelemetryChunk, (() => {
           this.rebuild()
-        }), Me.onTelemetryFailed, Me.telemetryUrls), this.rebuild()
+        }), rk.onTelemetryFailed, rk.telemetryUrls), this.rebuild()
       }
       get markers() {
         return this.markerList
@@ -890,263 +890,263 @@ export const modules = {
       get telemetryChunksLoaded() {
         return this.telemetry.loadedCount
       }
-      update(ee, Pe) {
-        this.telemetry.update(ee, this.timeline, Pe)
+      update(kk, Rk) {
+        this.telemetry.update(kk, this.timeline, Rk)
       }
-      replaceTelemetryUrls(ee) {
-        this.telemetry.replaceUrls(ee)
+      replaceTelemetryUrls(kk) {
+        this.telemetry.replaceUrls(kk)
       }
       destroy() {
         this.telemetry.destroy()
       }
-      isHiddenAt(ee) {
-        return this.telemetry.hiddenRanges.some(RP(ee))
+      isHiddenAt(kk) {
+        return this.telemetry.hiddenRanges.some(ER(kk))
       }
-      isVideoGapAt(ee) {
-        return this.videoGapRanges.some(RP(ee))
+      isVideoGapAt(kk) {
+        return this.videoGapRanges.some(ER(kk))
       }
       rebuild() {
-        const ee = this.telemetry.telemetry,
-          Pe = this.telemetry.hiddenRanges;
-        var Ne, Me;
-        this.videoGapRanges = Ie(ee.frames, this.data.videoSegments, Pe), null !== this.activity && (Ne = this.activity.hidden, Me = Pe, Ne.length === Me.length && Ne.every(((ee, Pe) => ee.startMs === Me[Pe].startMs && ee.endMs === Me[Pe].endMs))) || (this.activity = {
-          hidden: Pe,
-          FR: eP(this.data.domEvents, this.domClock, Pe)
-        }), this.inactiveRangeList = function(ee, Pe, Ne, Me) {
-          const qe = [...Pe];
-          if (ee.length > 0) {
-            let Pe = Ne.startMs;
-            for (const ye of [...ee, {
-                startMs: Ne.endMs,
-                endMs: Ne.endMs
+        const kk = this.telemetry.telemetry,
+          Rk = this.telemetry.hiddenRanges;
+        var jk, rk;
+        this.videoGapRanges = gk(kk.frames, this.data.videoSegments, Rk), null !== this.activity && (jk = this.activity.hidden, rk = Rk, jk.length === rk.length && jk.every(((kk, Rk) => kk.startMs === rk[Rk].startMs && kk.endMs === rk[Rk].endMs))) || (this.activity = {
+          hidden: Rk,
+          AC: RR(this.data.domEvents, this.domClock, Rk)
+        }), this.inactiveRangeList = function(kk, Rk, jk, rk) {
+          const Yk = [...Rk];
+          if (kk.length > 0) {
+            let Rk = jk.startMs;
+            for (const Qk of [...kk, {
+                startMs: jk.endMs,
+                endMs: jk.endMs
               }]) {
-              const ee = ye.startMs - 1e3;
-              ee - Pe >= Me && qe.push({
-                startMs: Pe,
-                endMs: ee
-              }), Pe = Math.max(Pe, ye.endMs)
+              const kk = Qk.startMs - 1e3;
+              kk - Rk >= rk && Yk.push({
+                startMs: Rk,
+                endMs: kk
+              }), Rk = Math.max(Rk, Qk.endMs)
             }
           }
-          return ne(qe).filter((ee => ee.endMs - ee.startMs >= Me))
-        }(this.activity.FR, Pe, this.timeline, this.options.inactivityThresholdMs), this.markerList = function(ee) {
+          return xk(Yk).filter((kk => kk.endMs - kk.startMs >= rk))
+        }(this.activity.AC, Rk, this.timeline, this.options.inactivityThresholdMs), this.markerList = function(kk) {
           const {
-            timeline: Pe
-          } = ee;
-          return [...PP(ee.domEvents, ee.domClock), ...ee.telemetry.events.filter((ee => {
+            timeline: Rk
+          } = kk;
+          return [...jR(kk.domEvents, kk.domClock), ...kk.telemetry.events.filter((kk => {
             let {
-              event: Pe
-            } = ee;
-            return "contextLost" === Pe
-          })).map((ee => {
+              event: Rk
+            } = kk;
+            return "contextLost" === Rk
+          })).map((kk => {
             let {
-              atMs: Pe
-            } = ee;
+              atMs: Rk
+            } = kk;
             return {
               kind: "graphicsCrash",
-              atMs: Pe
+              atMs: Rk
             }
-          })), ...ee.hidden.map((ee => ({
+          })), ...kk.hidden.map((kk => ({
             kind: "hidden",
-            atMs: ee.startMs,
-            endMs: ee.endMs
-          }))), ...ee.extraMarkers].filter((ee => ee.atMs >= Pe.startMs && ee.atMs <= Pe.endMs && (Pe.contains(ee.atMs) || Pe.contains(ee.atMs - 1)))).sort(((ee, Pe) => ee.atMs - Pe.atMs))
+            atMs: kk.startMs,
+            endMs: kk.endMs
+          }))), ...kk.extraMarkers].filter((kk => kk.atMs >= Rk.startMs && kk.atMs <= Rk.endMs && (Rk.contains(kk.atMs) || Rk.contains(kk.atMs - 1)))).sort(((kk, Rk) => kk.atMs - Rk.atMs))
         }({
           domEvents: this.data.domEvents,
           domClock: this.domClock,
-          telemetry: ee,
+          telemetry: kk,
           extraMarkers: this.data.markers,
-          hidden: Pe,
+          hidden: Rk,
           timeline: this.timeline
         })
       }
     }
 
-    function RP(ee) {
-      return Pe => ee >= Pe.startMs && ee < Pe.endMs
+    function ER(kk) {
+      return Rk => kk >= Rk.startMs && kk < Rk.endMs
     }
-    class LP {
+    class GR {
       constructor() {
         this.addedAt = new Map, this.settleQueued = !1, this.plugin = {
-          handler: (ee, Pe, Ne) => {
+          handler: (kk, Rk, jk) => {
             let {
-              replayer: Me
-            } = Ne;
-            this.record(ee), Pe && !this.settleQueued && (this.settleQueued = !0, queueMicrotask((() => {
-              this.settleQueued = !1, this.settle(Me)
+              replayer: rk
+            } = jk;
+            this.record(kk), Rk && !this.settleQueued && (this.settleQueued = !0, queueMicrotask((() => {
+              this.settleQueued = !1, this.settle(rk)
             })))
           }
         }
       }
-      settle(ee) {
-        const Pe = ee.iframe.contentDocument;
-        if (null === Pe || void 0 === Pe || !Pe.documentElement.classList.contains("rrweb-paused")) return;
-        const Ne = ee.getMetaData().startTime + ee.getCurrentTime();
-        ! function(ee, Pe, Ne, Me) {
-          for (const qe of ee) {
-            const ee = qe.effect,
-              ye = Ne.get(Pe.getId(ee.target)),
-              Ye = void 0 === ye ? 1 / 0 : Me - ye,
-              te = Math.min(Math.max(Ye, Number(qe.currentTime)), Number(ee.getComputedTiming().endTime));
-            Number.isFinite(te) && (qe.currentTime = te)
+      settle(kk) {
+        const Rk = kk.iframe.contentDocument;
+        if (null === Rk || void 0 === Rk || !Rk.documentElement.classList.contains("rrweb-paused")) return;
+        const jk = kk.getMetaData().startTime + kk.getCurrentTime();
+        ! function(kk, Rk, jk, rk) {
+          for (const Yk of kk) {
+            const kk = Yk.effect,
+              Qk = jk.get(Rk.getId(kk.target)),
+              wk = void 0 === Qk ? 1 / 0 : rk - Qk,
+              Tk = Math.min(Math.max(wk, Number(Yk.currentTime)), Number(kk.getComputedTiming().endTime));
+            Number.isFinite(Tk) && (Yk.currentTime = Tk)
           }
-        }(Pe.getAnimations(), ee.getMirror(), this.addedAt, Ne)
+        }(Rk.getAnimations(), kk.getMirror(), this.addedAt, jk)
       }
-      record(ee) {
-        if (ee.type === Ae.e.FullSnapshot) this.addedAt.clear();
-        else if (ee.type === Ae.e.IncrementalSnapshot && ee.data.source === Ae.i.Mutation) {
+      record(kk) {
+        if (kk.type === Xk.e.FullSnapshot) this.addedAt.clear();
+        else if (kk.type === Xk.e.IncrementalSnapshot && kk.data.source === Xk.f.Mutation) {
           for (const {
-              id: Pe
+              id: Rk
             }
-            of ee.data.removes) this.addedAt.delete(Pe);
+            of kk.data.removes) this.addedAt.delete(Rk);
           for (const {
-              node: Pe
+              node: Rk
             }
-            of ee.data.adds) this.addedAt.set(Pe.id, ee.timestamp)
+            of kk.data.adds) this.addedAt.set(Rk.id, kk.timestamp)
         }
       }
     }
-    const mP = new Set(["src", "href", "xlink:href", "poster", "data", "background", "lowsrc", "dynsrc", "manifest", "icon", "action", "formaction", "ping", "codebase", "archive", "longdesc", "rr_src", "rr_dataurl"]),
-      hP = new Set(["srcset", "imagesrcset"]),
-      uP = new Set(["to", "from", "by", "values"]),
-      HP = new Set(["srcdoc", "http-equiv", "attributionsrc"]),
-      XP = /url\(\s*(?:"([^"]*)"|'([^']*)'|([^"')\s]*))\s*\)|@import\s*(?:"([^"]*)"|'([^']*)')|"\s*((?:[a-z][a-z\d+.-]*:|\/\/)[^"]*)"|'\s*((?:[a-z][a-z\d+.-]*:|\/\/)[^']*)'/gi,
-      dP = /url\(|@import|image-set|\\|["']\s*(?:[a-z][a-z\d+.-]*:|\/\/)/i,
-      VP = /\\(?:([\da-f]{1,6})\s?|(.))/gis,
-      FP = /url\(|@import(?!\s*"")|\/\\|\\[/\\]/i,
-      SP = /^(?:[a-z][a-z\d+.-]*:|\/\/|\\\\)/i,
-      ZP = /^data:image\/(?!svg)/i,
-      jP = "about:invalid";
+    const LR = new Set(["src", "href", "xlink:href", "poster", "data", "background", "lowsrc", "dynsrc", "manifest", "icon", "action", "formaction", "ping", "codebase", "archive", "longdesc", "rr_src", "rr_dataurl"]),
+      DR = new Set(["srcset", "imagesrcset"]),
+      bR = new Set(["to", "from", "by", "values"]),
+      BR = new Set(["srcdoc", "http-equiv", "attributionsrc"]),
+      IR = /url\(\s*(?:"([^"]*)"|'([^']*)'|([^"')\s]*))\s*\)|@import\s*(?:"([^"]*)"|'([^']*)')|"\s*((?:[a-z][a-z\d+.-]*:|\/\/)[^"]*)"|'\s*((?:[a-z][a-z\d+.-]*:|\/\/)[^']*)'/gi,
+      dR = /url\(|@import|image-set|\\|["']\s*(?:[a-z][a-z\d+.-]*:|\/\/)/i,
+      lR = /\\(?:([\da-f]{1,6})\s?|(.))/gis,
+      SR = /url\(|@import(?!\s*"")|\/\\|\\[/\\]/i,
+      qR = /^(?:[a-z][a-z\d+.-]*:|\/\/|\\\\)/i,
+      nR = /^data:image\/(?!svg)/i,
+      KR = "about:invalid";
 
-    function KP(ee, Pe) {
+    function aR(kk, Rk) {
       let {
-        hosts: Ne
-      } = Pe, Me = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const qe = ee.trim();
-      if (/[\\\u0000-\u001f]/.test(qe)) return !1;
-      if (!SP.test(qe)) return !0;
-      let ye;
+        hosts: jk
+      } = Rk, rk = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const Yk = kk.trim();
+      if (/[\\\u0000-\u001f]/.test(Yk)) return !1;
+      if (!qR.test(Yk)) return !0;
+      let Qk;
       try {
-        ye = new URL(qe.startsWith("//") ? `https:${qe}` : qe)
+        Qk = new URL(Yk.startsWith("//") ? `https:${Yk}` : Yk)
       } catch {
         return !1
       }
-      return "data:" === ye.protocol ? Me ? "text/css" !== qe.slice(5).split(/[,;]/)[0].trim().toLowerCase() : ZP.test(qe) : "blob:" === ye.protocol || ("http:" === ye.protocol || "https:" === ye.protocol) && Ne.some((ee => ye.hostname === ee || ye.hostname.endsWith(`.${ee}`)))
+      return "data:" === Qk.protocol ? rk ? "text/css" !== Yk.slice(5).split(/[,;]/)[0].trim().toLowerCase() : nR.test(Yk) : "blob:" === Qk.protocol || ("http:" === Qk.protocol || "https:" === Qk.protocol) && jk.some((kk => Qk.hostname === kk || Qk.hostname.endsWith(`.${kk}`)))
     }
 
-    function zP(ee, Pe) {
-      return ee.replace(XP, (function(ee) {
-        for (var Ne = arguments.length, Me = new Array(Ne > 1 ? Ne - 1 : 0), qe = 1; qe < Ne; qe++) Me[qe - 1] = arguments[qe];
-        if (KP(Me.slice(0, 7).find((ee => "string" === typeof ee)), Pe, !0)) return ee;
-        const ye = ee.slice(0, 4).toLowerCase();
-        return "url(" === ye ? `url("${jP}")` : "@imp" === ye ? `@import "${jP}"` : `"${jP}"`
+    function pR(kk, Rk) {
+      return kk.replace(IR, (function(kk) {
+        for (var jk = arguments.length, rk = new Array(jk > 1 ? jk - 1 : 0), Yk = 1; Yk < jk; Yk++) rk[Yk - 1] = arguments[Yk];
+        if (aR(rk.slice(0, 7).find((kk => "string" === typeof kk)), Rk, !0)) return kk;
+        const Qk = kk.slice(0, 4).toLowerCase();
+        return "url(" === Qk ? `url("${KR}")` : "@imp" === Qk ? `@import "${KR}"` : `"${KR}"`
       }))
     }
 
-    function WP(ee) {
-      return FP.test(ee.replace(XP, '""'))
+    function zR(kk) {
+      return SR.test(kk.replace(IR, '""'))
     }
 
-    function kP(ee) {
-      let Pe = "between";
-      for (let Ne = 0; Ne < ee.length; Ne++) {
-        const Me = ee[Ne];
-        if ("/" === Me && "*" === ee[Ne + 1]) {
-          if (Ne = ee.indexOf("*/", Ne + 2), -1 === Ne) return "open";
-          Ne++, Pe = "between"
-        } else if ('"' === Me || "'" === Me) {
-          for (Ne++; Ne < ee.length && ee[Ne] !== Me && !/[\n\r\f]/.test(ee[Ne]); Ne++) "\\" === ee[Ne] && Ne++;
-          if (Ne >= ee.length) return "open";
-          Pe = "token"
-        } else "\\" === Me ? (Ne++, Pe = "token") : ";" === Me || "{" === Me || "}" === Me ? Pe = "between" : /\s/.test(Me) || (Pe = "token")
+    function FR(kk) {
+      let Rk = "between";
+      for (let jk = 0; jk < kk.length; jk++) {
+        const rk = kk[jk];
+        if ("/" === rk && "*" === kk[jk + 1]) {
+          if (jk = kk.indexOf("*/", jk + 2), -1 === jk) return "open";
+          jk++, Rk = "between"
+        } else if ('"' === rk || "'" === rk) {
+          for (jk++; jk < kk.length && kk[jk] !== rk && !/[\n\r\f]/.test(kk[jk]); jk++) "\\" === kk[jk] && jk++;
+          if (jk >= kk.length) return "open";
+          Rk = "token"
+        } else "\\" === rk ? (jk++, Rk = "token") : ";" === rk || "{" === rk || "}" === rk ? Rk = "between" : /\s/.test(rk) || (Rk = "token")
       }
-      return Pe
+      return Rk
     }
 
-    function DP(ee, Pe) {
-      const Ne = zP(ee, Pe);
-      if (WP(Ne) || "open" === kP(Ne)) return "";
-      if (!Ne.includes("\\")) return Ne;
-      const Me = function(ee) {
-        return ee.replace(VP, ((ee, Pe, Ne) => void 0 !== Pe ? String.fromCodePoint(Math.min(parseInt(Pe, 16), 1114111)) : null !== Ne && void 0 !== Ne ? Ne : ""))
-      }(Ne);
-      return zP(Me, Pe) !== Me || WP(Me) ? "" : Ne
+    function HR(kk, Rk) {
+      const jk = pR(kk, Rk);
+      if (zR(jk) || "open" === FR(jk)) return "";
+      if (!jk.includes("\\")) return jk;
+      const rk = function(kk) {
+        return kk.replace(lR, ((kk, Rk, jk) => void 0 !== Rk ? String.fromCodePoint(Math.min(parseInt(Rk, 16), 1114111)) : null !== jk && void 0 !== jk ? jk : ""))
+      }(jk);
+      return pR(rk, Rk) !== rk || zR(rk) ? "" : jk
     }
 
-    function JP(ee, Pe) {
-      const Ne = dP.test(ee) ? DP(ee, Pe) : ee;
-      return Ne.split("/* rr_split */").every((ee => "between" === kP(ee))) ? Ne : ""
+    function ZR(kk, Rk) {
+      const jk = dR.test(kk) ? HR(kk, Rk) : kk;
+      return jk.split("/* rr_split */").every((kk => "between" === FR(kk))) ? jk : ""
     }
 
-    function vP(ee, Pe, Ne) {
-      if ("string" === typeof Pe) {
-        const Me = ee.toLowerCase();
-        if (HP.has(Me)) return null;
-        if (hP.has(Me)) return function(ee, Pe) {
-          return ee.split(",").every((ee => {
-            const Ne = ee.trim().split(/\s+/)[0];
-            return void 0 === Ne || "" === Ne || KP(Ne, Pe)
+    function oR(kk, Rk, jk) {
+      if ("string" === typeof Rk) {
+        const rk = kk.toLowerCase();
+        if (BR.has(rk)) return null;
+        if (DR.has(rk)) return function(kk, Rk) {
+          return kk.split(",").every((kk => {
+            const jk = kk.trim().split(/\s+/)[0];
+            return void 0 === jk || "" === jk || aR(jk, Rk)
           }))
-        }(Pe, Ne) ? Pe : null;
-        if (uP.has(Me)) {
-          return Pe.split(";").every((ee => KP(ee, Ne))) ? vP("", Pe, Ne) : null
+        }(Rk, jk) ? Rk : null;
+        if (bR.has(rk)) {
+          return Rk.split(";").every((kk => aR(kk, jk))) ? oR("", Rk, jk) : null
         }
-        return mP.has(Me) ? KP(Pe, Ne) ? Pe : null : "_csstext" === Me ? JP(Pe, Ne) : dP.test(Pe) ? DP(Pe, Ne) : Pe
+        return LR.has(rk) ? aR(Rk, jk) ? Rk : null : "_csstext" === rk ? ZR(Rk, jk) : dR.test(Rk) ? HR(Rk, jk) : Rk
       }
-      if (Array.isArray(Pe)) return Pe.map((ee => vP("", ee, Ne)));
-      if (null !== Pe && "object" === typeof Pe) {
-        const Me = "style" === ee.toLowerCase(),
-          qe = {};
-        for (const [ee, Ye] of Object.entries(Pe)) qe[ee] = vP(Me ? "" : ee, Ye, Ne);
+      if (Array.isArray(Rk)) return Rk.map((kk => oR("", kk, jk)));
+      if (null !== Rk && "object" === typeof Rk) {
+        const rk = "style" === kk.toLowerCase(),
+          Yk = {};
+        for (const [kk, wk] of Object.entries(Rk)) Yk[kk] = oR(rk ? "" : kk, wk, jk);
         const {
-          id: ye
-        } = qe;
-        if ("number" === typeof ye && Ne.styleTextIds.has(ye))
-          for (const ee of ["textContent", "value"]) {
-            const Pe = qe[ee];
-            "string" === typeof Pe && (qe[ee] = JP(Pe, Ne))
+          id: Qk
+        } = Yk;
+        if ("number" === typeof Qk && jk.styleTextIds.has(Qk))
+          for (const kk of ["textContent", "value"]) {
+            const Rk = Yk[kk];
+            "string" === typeof Rk && (Yk[kk] = ZR(Rk, jk))
           }
-        return qe
+        return Yk
       }
-      return Pe
+      return Rk
     }
 
-    function pP(ee, Pe) {
-      const Ne = (ee, Me) => {
-        if (null === ee || "object" !== typeof ee) return;
-        const qe = ee;
-        if (Pe(qe, Me), Array.isArray(qe.childNodes))
-          for (const Pe of qe.childNodes) Ne(Pe, qe.id)
+    function tR(kk, Rk) {
+      const jk = (kk, rk) => {
+        if (null === kk || "object" !== typeof kk) return;
+        const Yk = kk;
+        if (Rk(Yk, rk), Array.isArray(Yk.childNodes))
+          for (const Rk of Yk.childNodes) jk(Rk, Yk.id)
       };
-      for (const Me of ee) {
-        const ee = Me.data;
-        if (Me.type === Ae.e.FullSnapshot) Ne(null === ee || void 0 === ee ? void 0 : ee.node, null);
-        else if (Me.type === Ae.e.IncrementalSnapshot && Array.isArray(null === ee || void 0 === ee ? void 0 : ee.adds))
-          for (const Pe of ee.adds) Ne(null === Pe || void 0 === Pe ? void 0 : Pe.node, null === Pe || void 0 === Pe ? void 0 : Pe.parentId)
+      for (const rk of kk) {
+        const kk = rk.data;
+        if (rk.type === Xk.e.FullSnapshot) jk(null === kk || void 0 === kk ? void 0 : kk.node, null);
+        else if (rk.type === Xk.e.IncrementalSnapshot && Array.isArray(null === kk || void 0 === kk ? void 0 : kk.adds))
+          for (const Rk of kk.adds) jk(null === Rk || void 0 === Rk ? void 0 : Rk.node, null === Rk || void 0 === Rk ? void 0 : Rk.parentId)
       }
     }
 
-    function AP(ee) {
-      const Pe = new Set,
-        Ne = [];
-      pP(ee, ((ee, Me) => {
+    function XR(kk) {
+      const Rk = new Set,
+        jk = [];
+      tR(kk, ((kk, rk) => {
         let {
-          id: qe,
-          tagName: ye
-        } = ee;
-        "number" === typeof qe && ("string" === typeof ye && "style" === ye.toLowerCase() && Pe.add(qe), Ne.push({
-          id: qe,
-          parentId: Me
+          id: Yk,
+          tagName: Qk
+        } = kk;
+        "number" === typeof Yk && ("string" === typeof Qk && "style" === Qk.toLowerCase() && Rk.add(Yk), jk.push({
+          id: Yk,
+          parentId: rk
         }))
       }));
-      const Me = new Set;
+      const rk = new Set;
       for (const {
-          id: qe,
-          parentId: ye
+          id: Yk,
+          parentId: Qk
         }
-        of Ne) "number" === typeof ye && Pe.has(ye) && Me.add(qe);
-      return Me
+        of jk) "number" === typeof Qk && Rk.has(Qk) && rk.add(Yk);
+      return rk
     }
-    const nP = {
+    const xR = {
         coarse: {
           pointer: "coarse",
           "any-pointer": "coarse",
@@ -1160,133 +1160,133 @@ export const modules = {
           "any-hover": "hover"
         }
       },
-      UP = {
+      JR = {
         pointer: ["none", "coarse", "fine"],
         "any-pointer": ["none", "coarse", "fine"],
         hover: ["none", "hover"],
         "any-hover": ["none", "hover"]
       },
-      wP = "(min-width: 0px)",
-      EP = "(not (min-width: 0px))",
-      TP = /@media\b[^{;]*/gi,
-      oP = /\(\s*((?:any-)?(?:pointer|hover))\s*(?::\s*([a-z]+)\s*)?\)/gi,
-      gP = /([{;]\s*)(mask-clip\s*:\s*([^;}]*\btext\b[^;}]*))/gi,
-      GP = new Set(["_cssText", "rule", "replace", "replaceSync"]);
+      NR = "(min-width: 0px)",
+      vR = "(not (min-width: 0px))",
+      fR = /@media\b[^{;]*/gi,
+      iR = /\(\s*((?:any-)?(?:pointer|hover))\s*(?::\s*([a-z]+)\s*)?\)/gi,
+      VR = /([{;]\s*)(mask-clip\s*:\s*([^;}]*\btext\b[^;}]*))/gi,
+      sR = new Set(["_cssText", "rule", "replace", "replaceSync"]);
 
-    function rP(ee) {
-      const Pe = ee.attributes,
-        Ne = null === Pe || void 0 === Pe ? void 0 : Pe.rel,
-        Me = null === Pe || void 0 === Pe ? void 0 : Pe.href;
-      return "link" === ee.tagName && "string" === typeof Ne && Ne.toLowerCase().split(/\s+/).includes("stylesheet") && "string" === typeof Me ? Me : null
+    function uR(kk) {
+      const Rk = kk.attributes,
+        jk = null === Rk || void 0 === Rk ? void 0 : Rk.rel,
+        rk = null === Rk || void 0 === Rk ? void 0 : Rk.href;
+      return "link" === kk.tagName && "string" === typeof jk && jk.toLowerCase().split(/\s+/).includes("stylesheet") && "string" === typeof rk ? rk : null
     }
 
-    function BP(ee) {
-      const Pe = new Map;
-      pP(ee, (ee => {
-        const Ne = rP(ee);
-        null !== Ne && Pe.set(ee.id, Ne)
+    function PR(kk) {
+      const Rk = new Map;
+      tR(kk, (kk => {
+        const jk = uR(kk);
+        null !== jk && Rk.set(kk.id, jk)
       }));
-      const Ne = new Map;
-      for (const qe of ee) {
-        const ee = qe.data;
-        if (qe.type === Ae.e.IncrementalSnapshot && (null === ee || void 0 === ee ? void 0 : ee.source) === Ae.i.Mutation)
-          for (const qe of null !== (Me = ee.attributes) && void 0 !== Me ? Me : []) {
-            var Me;
-            const ee = qe.attributes._cssText,
-              ye = Pe.get(qe.id);
-            "string" !== typeof ee || void 0 === ye || Ne.has(ye) || Ne.set(ye, ee)
+      const jk = new Map;
+      for (const Yk of kk) {
+        const kk = Yk.data;
+        if (Yk.type === Xk.e.IncrementalSnapshot && (null === kk || void 0 === kk ? void 0 : kk.source) === Xk.f.Mutation)
+          for (const Yk of null !== (rk = kk.attributes) && void 0 !== rk ? rk : []) {
+            var rk;
+            const kk = Yk.attributes._cssText,
+              Qk = Rk.get(Yk.id);
+            "string" !== typeof kk || void 0 === Qk || jk.has(Qk) || jk.set(Qk, kk)
           }
       }
-      return Ne
+      return jk
     }
 
-    function CP(ee, Pe, Ne) {
-      var Me;
-      if ("string" === typeof ee) {
-        if (!Pe) return ee;
-        const Me = function(ee) {
-          return ee.replace(gP, "$1-webkit-mask-clip: $3; $2")
-        }(ee);
-        return null === Ne.pointer ? Me : function(ee, Pe) {
-          return ee.replace(TP, (ee => ee.replace(oP, ((ee, Ne, Me) => {
-            const qe = Ne.toLowerCase(),
-              ye = nP[Pe][qe];
-            if (void 0 === Me) return "none" === ye ? EP : wP;
-            const Ye = Me.toLowerCase();
-            return UP[qe].includes(Ye) ? Ye === ye ? wP : EP : ee
+    function mR(kk, Rk, jk) {
+      var rk;
+      if ("string" === typeof kk) {
+        if (!Rk) return kk;
+        const rk = function(kk) {
+          return kk.replace(VR, "$1-webkit-mask-clip: $3; $2")
+        }(kk);
+        return null === jk.pointer ? rk : function(kk, Rk) {
+          return kk.replace(fR, (kk => kk.replace(iR, ((kk, jk, rk) => {
+            const Yk = jk.toLowerCase(),
+              Qk = xR[Rk][Yk];
+            if (void 0 === rk) return "none" === Qk ? vR : NR;
+            const wk = rk.toLowerCase();
+            return JR[Yk].includes(wk) ? wk === Qk ? NR : vR : kk
           }))))
-        }(Me, Ne.pointer)
+        }(rk, jk.pointer)
       }
-      if (Array.isArray(ee)) {
-        let Pe = !1;
-        const Me = ee.map((ee => {
-          const Me = CP(ee, !1, Ne);
-          return Pe ||= Me !== ee, Me
+      if (Array.isArray(kk)) {
+        let Rk = !1;
+        const rk = kk.map((kk => {
+          const rk = mR(kk, !1, jk);
+          return Rk ||= rk !== kk, rk
         }));
-        return Pe ? Me : ee
+        return Rk ? rk : kk
       }
-      if (null === ee || "object" !== typeof ee) return ee;
-      const qe = function(ee, Pe) {
-          const Ne = ee.attributes,
-            Me = rP(ee),
-            qe = null !== Me && void 0 === (null === Ne || void 0 === Ne ? void 0 : Ne._cssText) ? Pe.sheets.get(Me) : void 0;
-          return void 0 === qe ? ee : {
-            ...ee,
+      if (null === kk || "object" !== typeof kk) return kk;
+      const Yk = function(kk, Rk) {
+          const jk = kk.attributes,
+            rk = uR(kk),
+            Yk = null !== rk && void 0 === (null === jk || void 0 === jk ? void 0 : jk._cssText) ? Rk.sheets.get(rk) : void 0;
+          return void 0 === Yk ? kk : {
+            ...kk,
             attributes: {
-              ...Ne,
-              _cssText: qe
+              ...jk,
+              _cssText: Yk
             }
           }
-        }(ee, Ne),
+        }(kk, jk),
         {
-          id: ye
-        } = qe,
-        Ye = "number" === typeof ye && Ne.styleTextIds.has(ye);
-      let te = null;
-      for (const [le, se] of Object.entries(qe)) {
-        const ee = CP(se, GP.has(le) || Ye && ("textContent" === le || "value" === le), Ne);
-        ee !== se && (te ??= {
-          ...qe
-        }, te[le] = ee)
+          id: Qk
+        } = Yk,
+        wk = "number" === typeof Qk && jk.styleTextIds.has(Qk);
+      let Tk = null;
+      for (const [ck, yk] of Object.entries(Yk)) {
+        const kk = mR(yk, sR.has(ck) || wk && ("textContent" === ck || "value" === ck), jk);
+        kk !== yk && (Tk ??= {
+          ...Yk
+        }, Tk[ck] = kk)
       }
-      return null !== (Me = te) && void 0 !== Me ? Me : qe
+      return null !== (rk = Tk) && void 0 !== rk ? rk : Yk
     }
-    const fP = "brv-styles",
-      IP = [".brv-video-layer { position: absolute !important; margin: 0 !important; padding: 0 !important; border: 0 !important; }", ".brv-video-layer { overflow: hidden !important; pointer-events: none !important; background: none !important; transform: none !important; }", ".brv-video { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }", ".brv-video { object-fit: fill !important; visibility: hidden !important; }", ".brv-video.brv-video-shown { visibility: visible !important; }", ".brv-still { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }", ".brv-still { object-fit: fill !important; visibility: hidden !important; max-width: none !important; }", ".brv-still.brv-still-shown { visibility: visible !important; }"],
-      iP = `\n.brv-player {\n\t--brv-bg: #22283b;\n\t--brv-panel: #2b3249;\n\t--brv-text: #f2f2f2;\n\t--brv-muted: #a4a4a4;\n\t--brv-accent: #ffb914;\n\t--brv-track: #3c4b68;\n\t--brv-fps: #1dd06d;\n\t--brv-low-fps: #e34f4f;\n\t--brv-inactive: rgba(164, 164, 164, 0.18);\n\t--brv-video-gap: rgba(10, 12, 20, 0.62);\n\t--brv-marker-error: #fc6464;\n\t--brv-marker-death: #6ec1ff;\n\t--brv-marker-note: #fcd373;\n\t--brv-key-press: #a4a4a4;\n\t--brv-key-unbound: #ff5a5a;\n\tdisplay: flex;\n\tflex-direction: column;\n\tmin-height: 0;\n\tbackground: var(--brv-bg);\n\tcolor: var(--brv-text);\n\tfont: inherit;\n\toutline: none;\n\tuser-select: none;\n}\n.brv-player:focus-visible { box-shadow: inset 0 0 0 2px var(--brv-accent); }\n.brv-player:fullscreen { width: 100%; height: 100%; }\n.brv-viewport { position: relative; flex: 1 1 auto; min-height: 12rem; overflow: hidden; background: #000; cursor: pointer; }\n.brv-stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; }\n.brv-stage .replayer-wrapper { position: relative; }\n.brv-stage .replayer-wrapper > iframe { position: relative; z-index: 1; display: block; border: 0; background: transparent; color-scheme: normal; pointer-events: none; }\n.brv-stage .replayer-mouse { position: absolute; z-index: 2; width: 20px; height: 20px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 2l15 11-7 1 4 8-3 1-4-8-5 5z' fill='%23fff' stroke='%23000' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat center / contain; transition: left 0.05s linear, top 0.05s linear; }\n.brv-stage .replayer-mouse.touch-device { width: 48px; height: 48px; margin: -24px 0 0 -24px; background: none; border: 3px solid transparent; border-radius: 50%; }\n.brv-stage .replayer-mouse.touch-device.touch-active { border-color: color-mix(in srgb, var(--brv-accent) 90%, transparent); }\n.brv-stage .replayer-mouse-tail { position: absolute; pointer-events: none; }\n${IP.join("\n")}\n.brv-video-layer { z-index: 0; }\n.brv-stage-video-only .brv-video-layer { inset: 0; }\n.brv-overlay { position: absolute; inset: 0; z-index: 3; display: flex; align-items: center; justify-content: center; padding: 1rem; text-align: center; color: var(--brv-text); background: rgba(0, 0, 0, 0.55); pointer-events: none; }\n.brv-seekbar { position: relative; height: 2.75rem; margin: 0.5rem 0.75rem 0; cursor: pointer; touch-action: none; }\n.brv-seekbar-track { position: absolute; left: 0; right: 0; top: 0; height: 1.75rem; background: var(--brv-track); overflow: hidden; }\n.brv-seekbar-canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.85; }\n.brv-seekbar-video-gap { position: absolute; top: 0; bottom: 0; background: var(--brv-video-gap); box-shadow: inset 0 -2px 0 var(--brv-muted); }\n.brv-seekbar-inactive { position: absolute; top: 0; bottom: 0; background: repeating-linear-gradient(135deg, var(--brv-inactive) 0 4px, transparent 4px 8px); }\n.brv-seekbar-progress { position: absolute; left: 0; top: 0; bottom: 0; width: var(--brv-position, 0); background: color-mix(in srgb, var(--brv-accent) 18%, transparent); pointer-events: none; }\n.brv-seekbar-hover { position: absolute; top: 0; bottom: 0; width: 1px; background: rgba(255, 255, 255, 0.6); pointer-events: none; }\n.brv-seekbar-playhead { position: absolute; left: var(--brv-position, 0); top: -3px; bottom: -3px; width: 3px; margin-left: -1px; background: var(--brv-accent); pointer-events: none; }\n.brv-seekbar-markers { position: absolute; left: 0; right: 0; top: 1.75rem; height: 1rem; }\n.brv-seekbar-with-input { height: 3.25rem; }\n.brv-seekbar-input { position: absolute; left: 0; top: calc(1.75rem + 2px); width: 100%; height: 0.4rem; background: color-mix(in srgb, var(--brv-track) 55%, transparent); }\n.brv-seekbar-with-input .brv-seekbar-markers { top: calc(2.15rem + 4px); }\n.brv-input { position: absolute; right: 0.75rem; bottom: 0.75rem; z-index: 3; display: flex; flex-direction: column; align-items: flex-end; gap: 0.4rem; pointer-events: none; font-size: 0.8rem; }\n.brv-input-slot { display: flex; flex-direction: column; align-items: flex-end; gap: 0.2rem; }\n.brv-input-press { padding: 0.15rem 0.5rem; color: var(--brv-text); background: rgba(0, 0, 0, 0.7); white-space: nowrap; }\n.brv-input-press-unbound { background: color-mix(in srgb, var(--brv-key-unbound) 85%, black); font-weight: bold; }\n.brv-input-devices { display: flex; align-items: flex-end; gap: 0.5rem; padding: 0.4rem; background: rgba(0, 0, 0, 0.7); }\n.brv-keys { display: flex; flex-direction: column; align-items: center; gap: 0.2rem; }\n.brv-keys-row { display: flex; gap: 0.2rem; }\n.brv-key { min-width: 1.6rem; height: 1.6rem; padding: 0 0.3rem; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; color: var(--brv-muted); border: 1px solid var(--brv-muted); font-size: 0.7rem; }\n.brv-key-wide { min-width: 4.5rem; }\n.brv-key-held { color: #000; background: var(--brv-accent); border-color: var(--brv-accent); }\n.brv-mouse { position: relative; width: 2.4rem; height: 3.4rem; border: 1px solid var(--brv-muted); border-radius: 1.05rem 1.05rem 0.9rem 0.9rem; overflow: hidden; } /* round by design: the mouse's body */\n.brv-mouse-left, .brv-mouse-right { position: absolute; top: 0; width: 50%; height: 45%; box-sizing: border-box; border-bottom: 1px solid var(--brv-muted); }\n.brv-mouse-left { left: 0; border-right: 1px solid var(--brv-muted); }\n.brv-mouse-right { right: 0; }\n.brv-mouse-middle { position: absolute; left: calc(50% - 0.2rem); top: 0.35rem; z-index: 1; width: 0.4rem; height: 0.7rem; box-sizing: border-box; border: 1px solid var(--brv-muted); border-radius: 0.2rem; background: var(--brv-bg); } /* round by design: the scroll wheel */\n.brv-mouse .brv-key-held { background: var(--brv-accent); }\n.brv-marker { position: absolute; top: 2px; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; background: var(--brv-marker-note); }\n.brv-marker-range { margin-left: 0; height: 4px; top: 4px; min-width: 3px; }\n.brv-marker-error, .brv-marker-graphicsCrash { background: var(--brv-marker-error); }\n.brv-marker-death { background: var(--brv-marker-death); }\n.brv-marker-hidden { background: var(--brv-muted); }\n.brv-tooltip { position: absolute; bottom: calc(100% + 6px); transform: translateX(-50%); padding: 0.2rem 0.45rem; white-space: nowrap; font-size: 0.75rem; background: rgba(0, 0, 0, 0.85); pointer-events: none; z-index: 4; }\n.brv-chapters { display: flex; gap: 0.35rem; flex-wrap: wrap; margin: 0.25rem 0.75rem 0; }\n.brv-chapter { padding: 0.15rem 0.5rem; font: inherit; font-size: 0.75rem; color: var(--brv-text); background: var(--brv-panel); border: 1px solid transparent; cursor: pointer; }\n.brv-chapter.brv-chapter-current { border-color: var(--brv-accent); }\n.brv-controls { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; padding: 0.5rem 0.75rem 0.75rem; }\n.brv-button { display: inline-flex; align-items: center; justify-content: center; gap: 0.3rem; min-width: 2.25rem; height: 2.25rem; padding: 0 0.55rem; font: inherit; font-size: 0.85rem; color: var(--brv-text); background: var(--brv-panel); border: 0; cursor: pointer; }\n.brv-button:hover { filter: brightness(1.2); }\n.brv-button svg { width: 1.1rem; height: 1.1rem; fill: currentColor; }\n.brv-time { font-variant-numeric: tabular-nums; font-size: 0.85rem; color: var(--brv-muted); margin-right: auto; }\n.brv-speed { height: 2.25rem; padding: 0 0.4rem; font: inherit; font-size: 0.85rem; font-variant-numeric: tabular-nums; color: var(--brv-text); background: var(--brv-panel); border: 0; cursor: pointer; }\n.brv-speed:hover { filter: brightness(1.2); }\n.brv-speed option { color: var(--brv-text); background: var(--brv-bg); }\n.brv-switch { display: inline-flex; align-items: center; gap: 0.45rem; height: 2.25rem; padding: 0 0.6rem; font: inherit; font-size: 0.85rem; color: var(--brv-muted); background: transparent; border: 0; cursor: pointer; }\n.brv-switch:hover { color: var(--brv-text); }\n.brv-switch[aria-checked="true"] { color: var(--brv-text); }\n.brv-switch-track { position: relative; width: 1.9rem; height: 1.05rem; background: var(--brv-track); transition: background 0.15s; }\n.brv-switch-track::after { content: ""; position: absolute; top: 2px; left: 2px; width: calc(1.05rem - 4px); height: calc(1.05rem - 4px); background: var(--brv-text); transition: transform 0.15s; }\n.brv-switch[aria-checked="true"] .brv-switch-track { background: var(--brv-accent); }\n.brv-switch[aria-checked="true"] .brv-switch-track::after { transform: translateX(0.85rem); }\n.brv-player button:focus-visible, .brv-speed:focus-visible { outline: 2px solid var(--brv-accent); outline-offset: 1px; }\n`;
-    class OP {
-      static create(ee, Pe, Ne, Me, qe, ye, Ye, te) {
-        if (!Pe.some((ee => ee.type === Ae.e.FullSnapshot))) return null;
-        const le = function(ee, Pe) {
-          const Ne = {
-            sheets: BP(ee),
-            styleTextIds: AP(ee),
-            pointer: Pe
+    const hR = "brv-styles",
+      gR = [".brv-video-layer { position: absolute !important; margin: 0 !important; padding: 0 !important; border: 0 !important; }", ".brv-video-layer { overflow: hidden !important; pointer-events: none !important; background: none !important; transform: none !important; }", ".brv-video { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }", ".brv-video { object-fit: fill !important; visibility: hidden !important; }", ".brv-video.brv-video-shown { visibility: visible !important; }", ".brv-still { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }", ".brv-still { object-fit: fill !important; visibility: hidden !important; max-width: none !important; }", ".brv-still.brv-still-shown { visibility: visible !important; }"],
+      eR = `\n.brv-player {\n\t--brv-bg: #22283b;\n\t--brv-panel: #2b3249;\n\t--brv-text: #f2f2f2;\n\t--brv-muted: #a4a4a4;\n\t--brv-accent: #ffb914;\n\t--brv-track: #3c4b68;\n\t--brv-fps: #1dd06d;\n\t--brv-low-fps: #e34f4f;\n\t--brv-inactive: rgba(164, 164, 164, 0.18);\n\t--brv-video-gap: rgba(10, 12, 20, 0.62);\n\t--brv-marker-error: #fc6464;\n\t--brv-marker-death: #6ec1ff;\n\t--brv-marker-note: #fcd373;\n\t--brv-key-press: #a4a4a4;\n\t--brv-key-unbound: #ff5a5a;\n\tdisplay: flex;\n\tflex-direction: column;\n\tmin-height: 0;\n\tbackground: var(--brv-bg);\n\tcolor: var(--brv-text);\n\tfont: inherit;\n\toutline: none;\n\tuser-select: none;\n}\n.brv-player:focus-visible { box-shadow: inset 0 0 0 2px var(--brv-accent); }\n.brv-player:fullscreen { width: 100%; height: 100%; }\n.brv-viewport { position: relative; flex: 1 1 auto; min-height: 12rem; overflow: hidden; background: #000; cursor: pointer; }\n.brv-stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; }\n.brv-stage .replayer-wrapper { position: relative; }\n.brv-stage .replayer-wrapper > iframe { position: relative; z-index: 1; display: block; border: 0; background: transparent; color-scheme: normal; pointer-events: none; }\n.brv-stage .replayer-mouse { position: absolute; z-index: 2; width: 20px; height: 20px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 2l15 11-7 1 4 8-3 1-4-8-5 5z' fill='%23fff' stroke='%23000' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat center / contain; transition: left 0.05s linear, top 0.05s linear; }\n.brv-stage .replayer-mouse.touch-device { width: 48px; height: 48px; margin: -24px 0 0 -24px; background: none; border: 3px solid transparent; border-radius: 50%; }\n.brv-stage .replayer-mouse.touch-device.touch-active { border-color: color-mix(in srgb, var(--brv-accent) 90%, transparent); }\n.brv-stage .replayer-mouse-tail { position: absolute; pointer-events: none; }\n${gR.join("\n")}\n.brv-video-layer { z-index: 0; }\n.brv-stage-video-only .brv-video-layer { inset: 0; }\n.brv-overlay { position: absolute; inset: 0; z-index: 3; display: flex; align-items: center; justify-content: center; padding: 1rem; text-align: center; color: var(--brv-text); background: rgba(0, 0, 0, 0.55); pointer-events: none; }\n.brv-seekbar { position: relative; height: 2.75rem; margin: 0.5rem 0.75rem 0; cursor: pointer; touch-action: none; }\n.brv-seekbar-track { position: absolute; left: 0; right: 0; top: 0; height: 1.75rem; background: var(--brv-track); overflow: hidden; }\n.brv-seekbar-canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.85; }\n.brv-seekbar-video-gap { position: absolute; top: 0; bottom: 0; background: var(--brv-video-gap); box-shadow: inset 0 -2px 0 var(--brv-muted); }\n.brv-seekbar-inactive { position: absolute; top: 0; bottom: 0; background: repeating-linear-gradient(135deg, var(--brv-inactive) 0 4px, transparent 4px 8px); }\n.brv-seekbar-progress { position: absolute; left: 0; top: 0; bottom: 0; width: var(--brv-position, 0); background: color-mix(in srgb, var(--brv-accent) 18%, transparent); pointer-events: none; }\n.brv-seekbar-hover { position: absolute; top: 0; bottom: 0; width: 1px; background: rgba(255, 255, 255, 0.6); pointer-events: none; }\n.brv-seekbar-playhead { position: absolute; left: var(--brv-position, 0); top: -3px; bottom: -3px; width: 3px; margin-left: -1px; background: var(--brv-accent); pointer-events: none; }\n.brv-seekbar-markers { position: absolute; left: 0; right: 0; top: 1.75rem; height: 1rem; }\n.brv-seekbar-with-input { height: 3.25rem; }\n.brv-seekbar-input { position: absolute; left: 0; top: calc(1.75rem + 2px); width: 100%; height: 0.4rem; background: color-mix(in srgb, var(--brv-track) 55%, transparent); }\n.brv-seekbar-with-input .brv-seekbar-markers { top: calc(2.15rem + 4px); }\n.brv-input { position: absolute; right: 0.75rem; bottom: 0.75rem; z-index: 3; display: flex; flex-direction: column; align-items: flex-end; gap: 0.4rem; pointer-events: none; font-size: 0.8rem; }\n.brv-input-slot { display: flex; flex-direction: column; align-items: flex-end; gap: 0.2rem; }\n.brv-input-press { padding: 0.15rem 0.5rem; color: var(--brv-text); background: rgba(0, 0, 0, 0.7); white-space: nowrap; }\n.brv-input-press-unbound { background: color-mix(in srgb, var(--brv-key-unbound) 85%, black); font-weight: bold; }\n.brv-input-devices { display: flex; align-items: flex-end; gap: 0.5rem; padding: 0.4rem; background: rgba(0, 0, 0, 0.7); }\n.brv-keys { display: flex; flex-direction: column; align-items: center; gap: 0.2rem; }\n.brv-keys-row { display: flex; gap: 0.2rem; }\n.brv-key { min-width: 1.6rem; height: 1.6rem; padding: 0 0.3rem; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; color: var(--brv-muted); border: 1px solid var(--brv-muted); font-size: 0.7rem; }\n.brv-key-wide { min-width: 4.5rem; }\n.brv-key-held { color: #000; background: var(--brv-accent); border-color: var(--brv-accent); }\n.brv-mouse { position: relative; width: 2.4rem; height: 3.4rem; border: 1px solid var(--brv-muted); border-radius: 1.05rem 1.05rem 0.9rem 0.9rem; overflow: hidden; } /* round by design: the mouse's body */\n.brv-mouse-left, .brv-mouse-right { position: absolute; top: 0; width: 50%; height: 45%; box-sizing: border-box; border-bottom: 1px solid var(--brv-muted); }\n.brv-mouse-left { left: 0; border-right: 1px solid var(--brv-muted); }\n.brv-mouse-right { right: 0; }\n.brv-mouse-middle { position: absolute; left: calc(50% - 0.2rem); top: 0.35rem; z-index: 1; width: 0.4rem; height: 0.7rem; box-sizing: border-box; border: 1px solid var(--brv-muted); border-radius: 0.2rem; background: var(--brv-bg); } /* round by design: the scroll wheel */\n.brv-mouse .brv-key-held { background: var(--brv-accent); }\n.brv-marker { position: absolute; top: 2px; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; background: var(--brv-marker-note); }\n.brv-marker-range { margin-left: 0; height: 4px; top: 4px; min-width: 3px; }\n.brv-marker-error, .brv-marker-graphicsCrash { background: var(--brv-marker-error); }\n.brv-marker-death { background: var(--brv-marker-death); }\n.brv-marker-hidden { background: var(--brv-muted); }\n.brv-tooltip { position: absolute; bottom: calc(100% + 6px); transform: translateX(-50%); padding: 0.2rem 0.45rem; white-space: nowrap; font-size: 0.75rem; background: rgba(0, 0, 0, 0.85); pointer-events: none; z-index: 4; }\n.brv-chapters { display: flex; gap: 0.35rem; flex-wrap: wrap; margin: 0.25rem 0.75rem 0; }\n.brv-chapter { padding: 0.15rem 0.5rem; font: inherit; font-size: 0.75rem; color: var(--brv-text); background: var(--brv-panel); border: 1px solid transparent; cursor: pointer; }\n.brv-chapter.brv-chapter-current { border-color: var(--brv-accent); }\n.brv-controls { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; padding: 0.5rem 0.75rem 0.75rem; }\n.brv-button { display: inline-flex; align-items: center; justify-content: center; gap: 0.3rem; min-width: 2.25rem; height: 2.25rem; padding: 0 0.55rem; font: inherit; font-size: 0.85rem; color: var(--brv-text); background: var(--brv-panel); border: 0; cursor: pointer; }\n.brv-button:hover { filter: brightness(1.2); }\n.brv-button svg { width: 1.1rem; height: 1.1rem; fill: currentColor; }\n.brv-time { font-variant-numeric: tabular-nums; font-size: 0.85rem; color: var(--brv-muted); margin-right: auto; }\n.brv-speed { height: 2.25rem; padding: 0 0.4rem; font: inherit; font-size: 0.85rem; font-variant-numeric: tabular-nums; color: var(--brv-text); background: var(--brv-panel); border: 0; cursor: pointer; }\n.brv-speed:hover { filter: brightness(1.2); }\n.brv-speed option { color: var(--brv-text); background: var(--brv-bg); }\n.brv-switch { display: inline-flex; align-items: center; gap: 0.45rem; height: 2.25rem; padding: 0 0.6rem; font: inherit; font-size: 0.85rem; color: var(--brv-muted); background: transparent; border: 0; cursor: pointer; }\n.brv-switch:hover { color: var(--brv-text); }\n.brv-switch[aria-checked="true"] { color: var(--brv-text); }\n.brv-switch-track { position: relative; width: 1.9rem; height: 1.05rem; background: var(--brv-track); transition: background 0.15s; }\n.brv-switch-track::after { content: ""; position: absolute; top: 2px; left: 2px; width: calc(1.05rem - 4px); height: calc(1.05rem - 4px); background: var(--brv-text); transition: transform 0.15s; }\n.brv-switch[aria-checked="true"] .brv-switch-track { background: var(--brv-accent); }\n.brv-switch[aria-checked="true"] .brv-switch-track::after { transform: translateX(0.85rem); }\n.brv-player button:focus-visible, .brv-speed:focus-visible { outline: 2px solid var(--brv-accent); outline-offset: 1px; }\n`;
+    class WR {
+      static create(kk, Rk, jk, rk, Yk, Qk, wk, Tk) {
+        if (!Rk.some((kk => kk.type === Xk.e.FullSnapshot))) return null;
+        const ck = function(kk, Rk) {
+          const jk = {
+            sheets: PR(kk),
+            styleTextIds: XR(kk),
+            pointer: Rk
           };
-          return ee.map((ee => {
-            if (ee.type !== Ae.e.FullSnapshot && ee.type !== Ae.e.IncrementalSnapshot) return ee;
-            const Pe = CP(ee.data, !1, Ne);
-            return Pe === ee.data ? ee : {
-              ...ee,
-              data: Pe
+          return kk.map((kk => {
+            if (kk.type !== Xk.e.FullSnapshot && kk.type !== Xk.e.IncrementalSnapshot) return kk;
+            const Rk = mR(kk.data, !1, jk);
+            return Rk === kk.data ? kk : {
+              ...kk,
+              data: Rk
             }
           }))
-        }(function(ee, Pe) {
-          const Ne = {
-            hosts: Pe,
-            styleTextIds: AP(ee)
+        }(function(kk, Rk) {
+          const jk = {
+            hosts: Rk,
+            styleTextIds: XR(kk)
           };
-          return ee.map((ee => ee.type === Ae.e.Meta ? ee : {
-            ...ee,
-            data: vP("data", ee.data, Ne)
+          return kk.map((kk => kk.type === Xk.e.Meta ? kk : {
+            ...kk,
+            data: oR("data", kk.data, jk)
           }))
-        }(Pe, ye), Ne);
-        return new OP(ee, le, Me, qe, Ye, te)
+        }(Rk, Qk), jk);
+        return new WR(kk, ck, rk, Yk, wk, Tk)
       }
-      constructor(ee, Pe, Ne, Me, qe, ye) {
-        var Ye, te, le, se;
-        this.domClock = Ne, this.canvasSelectors = Me, this.videoLayer = qe, this.replayer = void 0, this.pausedAnimations = new LP, this.firstDomMs = void 0, this.lastDomMs = void 0, this.lastCanvasRectMs = -1 / 0, this.lastDomCheckMs = -1 / 0, this.firstDomMs = null !== (Ye = null === (te = Pe[0]) || void 0 === te ? void 0 : te.timestamp) && void 0 !== Ye ? Ye : 0, this.lastDomMs = null !== (le = null === (se = Pe.at(-1)) || void 0 === se ? void 0 : se.timestamp) && void 0 !== le ? le : 0, this.replayer = new Ae.o(Pe, {
-          root: ee,
+      constructor(kk, Rk, jk, rk, Yk, Qk) {
+        var wk, Tk, ck, yk;
+        this.domClock = jk, this.canvasSelectors = rk, this.videoLayer = Yk, this.replayer = void 0, this.pausedAnimations = new GR, this.firstDomMs = void 0, this.lastDomMs = void 0, this.lastCanvasRectMs = -1 / 0, this.lastDomCheckMs = -1 / 0, this.firstDomMs = null !== (wk = null === (Tk = Rk[0]) || void 0 === Tk ? void 0 : Tk.timestamp) && void 0 !== wk ? wk : 0, this.lastDomMs = null !== (ck = null === (yk = Rk.at(-1)) || void 0 === yk ? void 0 : yk.timestamp) && void 0 !== ck ? ck : 0, this.replayer = new Xk.k(Rk, {
+          root: kk,
           speed: 1,
           skipInactive: !1,
           mouseTail: !1,
@@ -1294,30 +1294,30 @@ export const modules = {
           triggerFocus: !1,
           pauseAnimation: !0,
           plugins: [this.pausedAnimations.plugin],
-          insertStyleRules: IP
-        }), this.replayer.on("resize", (ee => {
+          insertStyleRules: gR
+        }), this.replayer.on("resize", (kk => {
           const {
-            width: Pe,
-            height: Ne
-          } = ee;
-          ye({
-            width: Pe,
-            height: Ne
+            width: Rk,
+            height: jk
+          } = kk;
+          Qk({
+            width: Rk,
+            height: jk
           })
         })), this.replayer.on("fullsnapshot-rebuilded", (() => {
           this.invalidateCanvasRect(), this.pausedAnimations.settle(this.replayer)
         }))
       }
-      sync(ee, Pe) {
-        const Ne = this.domOffsetAt(ee);
-        Pe ? this.replayer.play(Ne) : this.replayer.pause(Ne), this.lastDomCheckMs = performance.now()
+      sync(kk, Rk) {
+        const jk = this.domOffsetAt(kk);
+        Rk ? this.replayer.play(jk) : this.replayer.pause(jk), this.lastDomCheckMs = performance.now()
       }
-      update(ee, Pe, Ne) {
-        Ne - this.lastCanvasRectMs >= 250 && (this.lastCanvasRectMs = Ne, this.placeVideoOverCanvas()), Pe && Ne - this.lastDomCheckMs >= 500 && (this.lastDomCheckMs = Ne, this.checkDrift(ee))
+      update(kk, Rk, jk) {
+        jk - this.lastCanvasRectMs >= 250 && (this.lastCanvasRectMs = jk, this.placeVideoOverCanvas()), Rk && jk - this.lastDomCheckMs >= 500 && (this.lastDomCheckMs = jk, this.checkDrift(kk))
       }
-      setSpeed(ee) {
+      setSpeed(kk) {
         this.replayer.setConfig({
-          speed: ee
+          speed: kk
         })
       }
       invalidateCanvasRect() {
@@ -1326,283 +1326,283 @@ export const modules = {
       destroy() {
         this.replayer.destroy()
       }
-      domOffsetAt(ee) {
-        return Math.max(0, Math.min(this.lastDomMs + 1, this.domClock.toDom(ee)) - this.firstDomMs)
+      domOffsetAt(kk) {
+        return Math.max(0, Math.min(this.lastDomMs + 1, this.domClock.toDom(kk)) - this.firstDomMs)
       }
-      checkDrift(ee) {
-        const Pe = this.domOffsetAt(ee);
-        Pe >= this.lastDomMs - this.firstDomMs || Math.abs(this.replayer.getCurrentTime() - Pe) > 400 && this.replayer.play(Pe)
+      checkDrift(kk) {
+        const Rk = this.domOffsetAt(kk);
+        Rk >= this.lastDomMs - this.firstDomMs || Math.abs(this.replayer.getCurrentTime() - Rk) > 400 && this.replayer.play(Rk)
       }
       placeVideoOverCanvas() {
-        const ee = this.replayer.iframe.contentDocument,
-          Pe = null === ee ? null : function(ee, Pe) {
-            for (const Ne of Pe) {
-              const Pe = ee.querySelector(Ne);
-              if (null !== Pe) return Pe
+        const kk = this.replayer.iframe.contentDocument,
+          Rk = null === kk ? null : function(kk, Rk) {
+            for (const jk of Rk) {
+              const Rk = kk.querySelector(jk);
+              if (null !== Rk) return Rk
             }
             return null
-          }(ee, this.canvasSelectors),
-          Ne = this.videoLayer.element;
-        null !== Pe ? (Ne.previousSibling !== Pe && Pe.after(Ne), Ne.style.display = "", Ne.style.left = `${Pe.offsetLeft}px`, Ne.style.top = `${Pe.offsetTop}px`, Ne.style.width = `${Pe.offsetWidth}px`, Ne.style.height = `${Pe.offsetHeight}px`) : Ne.style.display = "none"
+          }(kk, this.canvasSelectors),
+          jk = this.videoLayer.element;
+        null !== Rk ? (jk.previousSibling !== Rk && Rk.after(jk), jk.style.display = "", jk.style.left = `${Rk.offsetLeft}px`, jk.style.top = `${Rk.offsetTop}px`, jk.style.width = `${Rk.offsetWidth}px`, jk.style.height = `${Rk.offsetHeight}px`) : jk.style.display = "none"
       }
     }
-    const cP = {
+    const OR = {
       width: 1280,
       height: 720
     };
-    class aP {
-      constructor(ee, Pe) {
-        this.root = ee, this.onViewportChanged = Pe, this.element = void 0, this.viewport = null, this.resizeObserver = void 0, this.element = document.createElement("div"), this.element.className = "brv-stage", ee.appendChild(this.element), this.resizeObserver = new ResizeObserver((() => {
+    class MR {
+      constructor(kk, Rk) {
+        this.root = kk, this.onViewportChanged = Rk, this.element = void 0, this.viewport = null, this.resizeObserver = void 0, this.element = document.createElement("div"), this.element.className = "brv-stage", kk.appendChild(this.element), this.resizeObserver = new ResizeObserver((() => {
           this.fit()
-        })), this.resizeObserver.observe(ee)
+        })), this.resizeObserver.observe(kk)
       }
-      setViewport(ee) {
-        var Pe;
-        null === ee || ee.width <= 0 || ee.height <= 0 || ee.width === (null === (Pe = this.viewport) || void 0 === Pe ? void 0 : Pe.width) && ee.height === this.viewport.height || (this.viewport = ee, this.element.style.width = `${ee.width}px`, this.element.style.height = `${ee.height}px`, this.onViewportChanged(), this.fit())
+      setViewport(kk) {
+        var Rk;
+        null === kk || kk.width <= 0 || kk.height <= 0 || kk.width === (null === (Rk = this.viewport) || void 0 === Rk ? void 0 : Rk.width) && kk.height === this.viewport.height || (this.viewport = kk, this.element.style.width = `${kk.width}px`, this.element.style.height = `${kk.height}px`, this.onViewportChanged(), this.fit())
       }
       destroy() {
         this.resizeObserver.disconnect(), this.element.remove()
       }
       fit() {
-        var ee;
-        const Pe = null !== (ee = this.viewport) && void 0 !== ee ? ee : cP,
-          Ne = this.root.getBoundingClientRect(),
-          Me = Math.min(Ne.width / Pe.width, Ne.height / Pe.height),
-          qe = (Ne.width - Pe.width * Me) / 2,
-          ye = (Ne.height - Pe.height * Me) / 2;
-        this.element.style.transform = `translate(${qe}px, ${ye}px) scale(${Me})`
+        var kk;
+        const Rk = null !== (kk = this.viewport) && void 0 !== kk ? kk : OR,
+          jk = this.root.getBoundingClientRect(),
+          rk = Math.min(jk.width / Rk.width, jk.height / Rk.height),
+          Yk = (jk.width - Rk.width * rk) / 2,
+          Qk = (jk.height - Rk.height * rk) / 2;
+        this.element.style.transform = `translate(${Yk}px, ${Qk}px) scale(${rk})`
       }
     }
-    class bP {
-      constructor(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now,
-          Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : NP;
-        this.urls = void 0, this.urls = new qP(ee, "video URLs", Pe, Ne)
+    class kj {
+      constructor(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now,
+          jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : rR;
+        this.urls = void 0, this.urls = new QR(kk, "video URLs", Rk, jk)
       }
-      reset(ee) {
-        this.urls.reset(ee.flatMap((ee => {
-          var Pe;
-          return null !== (Pe = function(ee) {
-            return "url" in ee ? null === ee.url ? null : {
-              sequence: ee.sequence,
-              url: ee.url
-            } : void 0 === ee.partUrls ? null : {
-              sequence: ee.sequence,
-              partUrls: ee.partUrls
+      reset(kk) {
+        this.urls.reset(kk.flatMap((kk => {
+          var Rk;
+          return null !== (Rk = function(kk) {
+            return "url" in kk ? null === kk.url ? null : {
+              sequence: kk.sequence,
+              url: kk.url
+            } : void 0 === kk.partUrls ? null : {
+              sequence: kk.sequence,
+              partUrls: kk.partUrls
             }
-          }(ee)) && void 0 !== Pe ? Pe : []
+          }(kk)) && void 0 !== Rk ? Rk : []
         })))
       }
-      get(ee) {
-        return this.urls.get(ee)
+      get(kk) {
+        return this.urls.get(kk)
       }
-      update(ee, Pe, Ne) {
-        this.urls.request(function(ee, Pe, Ne, Me) {
-          return ee.filter((ee => ee.endMs > Pe && ee.startMs < Pe + Ne && Me(ee.sequence))).map((ee => ee.sequence))
-        }(ee, Pe, 12e4 * Math.max(1, Ne), (ee => this.urls.needs(ee))))
+      update(kk, Rk, jk) {
+        this.urls.request(function(kk, Rk, jk, rk) {
+          return kk.filter((kk => kk.endMs > Rk && kk.startMs < Rk + jk && rk(kk.sequence))).map((kk => kk.sequence))
+        }(kk, Rk, 12e4 * Math.max(1, jk), (kk => this.urls.needs(kk))))
       }
       destroy() {
         this.urls.destroy()
       }
     }
-    async function eN(ee, Pe, Ne) {
-      const Me = [];
-      let qe = ee.length,
-        ye = 0;
+    async function Rj(kk, Rk, jk) {
+      const rk = [];
+      let Yk = kk.length,
+        Qk = 0;
       return await Promise.all(Array.from({
-        length: Math.min(3, ee.length)
+        length: Math.min(3, kk.length)
       }, (() => (async () => {
-        for (; ye < qe;) {
-          const te = ye++;
+        for (; Qk < Yk;) {
+          const Tk = Qk++;
           try {
-            Me[te] = await Pe(ee[te], Ne)
-          } catch (Ye) {
-            if (Ne.aborted) throw Ye;
-            console.warn(`Replay video part ${te} failed to load; playing the parts before it.`, Ye), qe = Math.min(qe, te)
+            rk[Tk] = await Rk(kk[Tk], jk)
+          } catch (wk) {
+            if (jk.aborted) throw wk;
+            console.warn(`Replay video part ${Tk} failed to load; playing the parts before it.`, wk), Yk = Math.min(Yk, Tk)
           }
         }
-      })()))), Me.slice(0, qe)
+      })()))), rk.slice(0, Yk)
     }
 
-    function PN(ee) {
-      const Pe = [];
-      let Ne = 0;
-      for (const Qe of ee) Pe.push(Ne), Ne += Qe.byteLength;
-      let Me = 0;
-      const qe = Ne => {
-          for (; Pe[Me] > Ne;) Me--;
-          for (; Me + 1 < Pe.length && Pe[Me + 1] <= Ne;) Me++;
-          return ee[Me][Ne - Pe[Me]]
+    function jj(kk) {
+      const Rk = [];
+      let jk = 0;
+      for (const Uk of kk) Rk.push(jk), jk += Uk.byteLength;
+      let rk = 0;
+      const Yk = jk => {
+          for (; Rk[rk] > jk;) rk--;
+          for (; rk + 1 < Rk.length && Rk[rk + 1] <= jk;) rk++;
+          return kk[rk][jk - Rk[rk]]
         },
-        ye = ee => qe(ee) * 2 ** 24 + 65536 * qe(ee + 1) + 256 * qe(ee + 2) + qe(ee + 3);
-      let Ye = 0,
-        te = !1,
-        le = !1,
-        se = 0;
-      for (; Ye + 8 <= Ne;) {
-        const ee = String.fromCharCode(qe(Ye + 4), qe(Ye + 5), qe(Ye + 6), qe(Ye + 7));
-        let Pe = ye(Ye);
-        if (1 === Pe) {
-          if (Ye + 16 > Ne) break;
-          Pe = ye(Ye + 8) * 2 ** 32 + ye(Ye + 12)
-        } else 0 === Pe && (Pe = Ne - Ye);
-        if (Pe < 8 || Ye + Pe > Ne) break;
-        Ye += Pe, "moov" === ee ? te = !0 : "moof" === ee ? le = !0 : "mdat" === ee && le ? (le = !1, se = Ye) : !le && se > 0 && (se = Ye)
+        Qk = kk => Yk(kk) * 2 ** 24 + 65536 * Yk(kk + 1) + 256 * Yk(kk + 2) + Yk(kk + 3);
+      let wk = 0,
+        Tk = !1,
+        ck = !1,
+        yk = 0;
+      for (; wk + 8 <= jk;) {
+        const kk = String.fromCharCode(Yk(wk + 4), Yk(wk + 5), Yk(wk + 6), Yk(wk + 7));
+        let Rk = Qk(wk);
+        if (1 === Rk) {
+          if (wk + 16 > jk) break;
+          Rk = Qk(wk + 8) * 2 ** 32 + Qk(wk + 12)
+        } else 0 === Rk && (Rk = jk - wk);
+        if (Rk < 8 || wk + Rk > jk) break;
+        wk += Rk, "moov" === kk ? Tk = !0 : "moof" === kk ? ck = !0 : "mdat" === kk && ck ? (ck = !1, yk = wk) : !ck && yk > 0 && (yk = wk)
       }
-      return te && se > 0 ? se : null
+      return Tk && yk > 0 ? yk : null
     }
-    async function NN(ee, Pe) {
-      const Ne = await fetch(ee, {
-        signal: Pe
+    async function rj(kk, Rk) {
+      const jk = await fetch(kk, {
+        signal: Rk
       });
-      if (!Ne.ok) throw new Error(`HTTP ${Ne.status}`);
-      return Ne.arrayBuffer()
+      if (!jk.ok) throw new Error(`HTTP ${jk.status}`);
+      return jk.arrayBuffer()
     }
-    class MN {
+    class Yj {
       constructor() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : NN,
-          Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
-        this.fetchPart = ee, this.capacity = Pe, this.blobs = new Map
+        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : rj,
+          Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
+        this.fetchPart = kk, this.capacity = Rk, this.blobs = new Map
       }
-      get(ee, Pe) {
-        const Ne = qN(ee, Pe),
-          Me = this.blobs.get(Ne);
-        return void 0 === Me ? null : (this.remember(Ne, Me), Me)
+      get(kk, Rk) {
+        const jk = Qj(kk, Rk),
+          rk = this.blobs.get(jk);
+        return void 0 === rk ? null : (this.remember(jk, rk), rk)
       }
-      async load(ee, Pe, Ne) {
-        const Me = await eN(Pe, this.fetchPart, Ne),
-          qe = function(ee) {
-            const Pe = ee.map((ee => new Uint8Array(ee))),
-              Ne = PN(Pe);
-            return null === Ne ? null : new Blob(function(ee, Pe) {
-              const Ne = [];
-              let Me = Pe;
-              for (const qe of ee) {
-                if (Me <= 0) break;
-                Ne.push(qe.byteLength <= Me ? qe : qe.subarray(0, Me)), Me -= qe.byteLength
+      async load(kk, Rk, jk) {
+        const rk = await Rj(Rk, this.fetchPart, jk),
+          Yk = function(kk) {
+            const Rk = kk.map((kk => new Uint8Array(kk))),
+              jk = jj(Rk);
+            return null === jk ? null : new Blob(function(kk, Rk) {
+              const jk = [];
+              let rk = Rk;
+              for (const Yk of kk) {
+                if (rk <= 0) break;
+                jk.push(Yk.byteLength <= rk ? Yk : Yk.subarray(0, rk)), rk -= Yk.byteLength
               }
-              return Ne
-            }(Pe, Ne), {
+              return jk
+            }(Rk, jk), {
               type: "video/mp4"
             })
-          }(Me);
-        return null !== qe && Me.length === Pe.length && this.remember(qN(ee, Pe.length), qe), qe
+          }(rk);
+        return null !== Yk && rk.length === Rk.length && this.remember(Qj(kk, Rk.length), Yk), Yk
       }
-      remember(ee, Pe) {
-        this.blobs.delete(ee), this.blobs.set(ee, Pe), this.blobs.size > this.capacity && this.blobs.delete(this.blobs.keys().next().value)
+      remember(kk, Rk) {
+        this.blobs.delete(kk), this.blobs.set(kk, Rk), this.blobs.size > this.capacity && this.blobs.delete(this.blobs.keys().next().value)
       }
     }
 
-    function qN(ee, Pe) {
-      return `${ee}/${Pe}`
+    function Qj(kk, Rk) {
+      return `${kk}/${Rk}`
     }
 
-    function yN(ee) {
-      const Pe = function(ee) {
-        return ee.map(((Pe, Ne) => {
-          const Me = ee[Ne + 1];
-          return void 0 === Me ? Pe.endMs : Math.min(Pe.endMs, Me.startMs)
+    function wj(kk) {
+      const Rk = function(kk) {
+        return kk.map(((Rk, jk) => {
+          const rk = kk[jk + 1];
+          return void 0 === rk ? Rk.endMs : Math.min(Rk.endMs, rk.startMs)
         }))
-      }(ee);
-      return ee.map(((ee, Ne) => ({
-        ...ee,
-        endMs: Pe[Ne]
-      }))).filter((ee => ee.endMs > ee.startMs))
+      }(kk);
+      return kk.map(((kk, jk) => ({
+        ...kk,
+        endMs: Rk[jk]
+      }))).filter((kk => kk.endMs > kk.startMs))
     }
 
-    function YN(ee, Pe) {
-      let Ne = 0,
-        Me = ee.length - 1;
-      for (; Ne <= Me;) {
-        const qe = Ne + Me >> 1,
-          ye = ee[qe];
-        if (Pe < ye.startMs) Me = qe - 1;
+    function Tj(kk, Rk) {
+      let jk = 0,
+        rk = kk.length - 1;
+      for (; jk <= rk;) {
+        const Yk = jk + rk >> 1,
+          Qk = kk[Yk];
+        if (Rk < Qk.startMs) rk = Yk - 1;
         else {
-          if (!(Pe >= ye.endMs)) return ye;
-          Ne = qe + 1
+          if (!(Rk >= Qk.endMs)) return Qk;
+          jk = Yk + 1
         }
       }
       return null
     }
 
-    function tN(ee, Pe) {
-      return (Pe - ee.startMs) / 1e3
+    function cj(kk, Rk) {
+      return (Rk - kk.startMs) / 1e3
     }
 
-    function lN(ee) {
-      return Math.max(.4, .1 * ee)
+    function yj(kk) {
+      return Math.max(.4, .1 * kk)
     }
 
-    function sN(ee) {
-      return Math.max(.0625, Math.min(16, ee))
+    function Uj(kk) {
+      return Math.max(.0625, Math.min(16, kk))
     }
-    class QN {
-      constructor(ee, Pe, Ne, Me, qe, ye, Ye) {
-        this.still = Pe, this.clock = Ne, this.frameDurationS = Me, this.wallNowMs = qe, this.onLoadFailed = Ye, this.element = void 0, this.slots = new Map, this.shown = null, this.seekLatencyS = .15, this.lastSeekWallMs = -1 / 0, this.lastPresented = null, this.stats = {
+    class Aj {
+      constructor(kk, Rk, jk, rk, Yk, Qk, wk) {
+        this.still = Rk, this.clock = jk, this.frameDurationS = rk, this.wallNowMs = Yk, this.onLoadFailed = wk, this.element = void 0, this.slots = new Map, this.shown = null, this.seekLatencyS = .15, this.lastSeekWallMs = -1 / 0, this.lastPresented = null, this.stats = {
           frames: 0,
           sumAbsDriftMs: 0,
           maxAbsDriftMs: 0,
           withinOneFrame: 0,
           seeks: 0
-        }, this.failed = new Set, this.segments = void 0, this.segmentUrls = void 0, this.blobs = new MN, this.stillImage = void 0, this.stillShown = !1, this.failedStillUrl = null, this.segments = yN(ee), this.segmentUrls = new bP(ye), this.segmentUrls.reset(this.segments), this.element = document.createElement("div"), this.element.className = "brv-video-layer", this.stillImage = document.createElement("img"), this.stillImage.className = "brv-still", this.stillImage.alt = "", this.stillImage.addEventListener("error", (() => {
+        }, this.failed = new Set, this.segments = void 0, this.segmentUrls = void 0, this.blobs = new Yj, this.stillImage = void 0, this.stillShown = !1, this.failedStillUrl = null, this.segments = wj(kk), this.segmentUrls = new kj(Qk), this.segmentUrls.reset(this.segments), this.element = document.createElement("div"), this.element.className = "brv-video-layer", this.stillImage = document.createElement("img"), this.stillImage.className = "brv-still", this.stillImage.alt = "", this.stillImage.addEventListener("error", (() => {
           console.warn("Replay still failed to load."), this.failedStillUrl = this.stillImage.getAttribute("src"), this.stillImage.removeAttribute("src"), this.onLoadFailed()
         })), this.element.appendChild(this.stillImage)
       }
       get visible() {
         return null !== this.shown || this.stillShown
       }
-      getVideoSizeAt(ee) {
-        var Pe, Ne;
-        const Me = null !== (Pe = null !== (Ne = YN(this.segments, ee)) && void 0 !== Ne ? Ne : this.segments.find((Pe => Pe.startMs > ee))) && void 0 !== Pe ? Pe : this.segments.at(-1);
-        return void 0 === Me ? null : {
-          width: Me.width,
-          height: Me.height
+      getVideoSizeAt(kk) {
+        var Rk, jk;
+        const rk = null !== (Rk = null !== (jk = Tj(this.segments, kk)) && void 0 !== jk ? jk : this.segments.find((Rk => Rk.startMs > kk))) && void 0 !== Rk ? Rk : this.segments.at(-1);
+        return void 0 === rk ? null : {
+          width: rk.width,
+          height: rk.height
         }
       }
-      failedAt(ee) {
-        const Pe = YN(this.segments, ee);
-        return null !== Pe && this.failed.has(Pe.sequence)
+      failedAt(kk) {
+        const Rk = Tj(this.segments, kk);
+        return null !== Rk && this.failed.has(Rk.sequence)
       }
-      replaceSegments(ee, Pe) {
-        for (const Ne of this.slots.values()) this.release(Ne);
-        this.slots.clear(), this.failed.clear(), this.segments = yN(ee), this.segmentUrls.reset(this.segments), this.still = Pe
+      replaceSegments(kk, Rk) {
+        for (const jk of this.slots.values()) this.release(jk);
+        this.slots.clear(), this.failed.clear(), this.segments = wj(kk), this.segmentUrls.reset(this.segments), this.still = Rk
       }
-      update(ee) {
-        var Pe, Ne;
-        this.segmentUrls.update(this.segments, ee, this.clock.speed);
-        const Me = YN(this.segments, ee),
-          qe = function(ee, Pe) {
-            const Ne = ee.find((ee => ee.startMs > Pe));
-            return void 0 === Ne ? null : Ne.startMs - Pe <= ("parts" in Ne ? 15e3 : 8e3) ? Ne : null
-          }(this.segments, ee);
-        this.evictExcept([Me, qe, null !== (Pe = null === (Ne = this.shown) || void 0 === Ne ? void 0 : Ne.segment) && void 0 !== Pe ? Pe : null]), null !== qe && this.getSlot(qe), this.showStill(null === Me ? function(ee, Pe, Ne) {
-          if (null === Pe) return null;
-          const Me = ee.at(-1);
-          return void 0 === Me ? Ne >= Pe.atMs - 1e4 ? Pe : null : Ne >= Me.endMs && Math.abs(Pe.atMs - Me.endMs) <= 1e4 ? Pe : null
-        }(this.segments, this.still, ee) : null);
-        const ye = null === Me ? null : this.getSlot(Me);
-        if (null !== ye) {
-          this.sync(ye, tN(ye.segment, ee)), ye.video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA && !ye.video.seeking && this.show(ye);
-          for (const ee of this.slots.values()) ee === ye || ee.video.paused || ee.video.pause()
+      update(kk) {
+        var Rk, jk;
+        this.segmentUrls.update(this.segments, kk, this.clock.speed);
+        const rk = Tj(this.segments, kk),
+          Yk = function(kk, Rk) {
+            const jk = kk.find((kk => kk.startMs > Rk));
+            return void 0 === jk ? null : jk.startMs - Rk <= ("parts" in jk ? 15e3 : 8e3) ? jk : null
+          }(this.segments, kk);
+        this.evictExcept([rk, Yk, null !== (Rk = null === (jk = this.shown) || void 0 === jk ? void 0 : jk.segment) && void 0 !== Rk ? Rk : null]), null !== Yk && this.getSlot(Yk), this.showStill(null === rk ? function(kk, Rk, jk) {
+          if (null === Rk) return null;
+          const rk = kk.at(-1);
+          return void 0 === rk ? jk >= Rk.atMs - 1e4 ? Rk : null : jk >= rk.endMs && Math.abs(Rk.atMs - rk.endMs) <= 1e4 ? Rk : null
+        }(this.segments, this.still, kk) : null);
+        const Qk = null === rk ? null : this.getSlot(rk);
+        if (null !== Qk) {
+          this.sync(Qk, cj(Qk.segment, kk)), Qk.video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA && !Qk.video.seeking && this.show(Qk);
+          for (const kk of this.slots.values()) kk === Qk || kk.video.paused || kk.video.pause()
         } else {
-          null === Me && this.show(null);
-          for (const ee of this.slots.values()) ee.video.pause()
+          null === rk && this.show(null);
+          for (const kk of this.slots.values()) kk.video.pause()
         }
       }
       getSyncStats() {
         const {
-          frames: ee,
-          sumAbsDriftMs: Pe,
-          maxAbsDriftMs: Ne,
-          withinOneFrame: Me,
-          seeks: qe
+          frames: kk,
+          sumAbsDriftMs: Rk,
+          maxAbsDriftMs: jk,
+          withinOneFrame: rk,
+          seeks: Yk
         } = this.stats;
         return {
-          frames: ee,
-          meanAbsDriftMs: 0 === ee ? 0 : Pe / ee,
-          maxAbsDriftMs: Ne,
-          withinOneFrame: 0 === ee ? 1 : Me / ee,
-          seeks: qe
+          frames: kk,
+          meanAbsDriftMs: 0 === kk ? 0 : Rk / kk,
+          maxAbsDriftMs: jk,
+          withinOneFrame: 0 === kk ? 1 : rk / kk,
+          seeks: Yk
         }
       }
       resetSyncStats() {
@@ -1618,181 +1618,181 @@ export const modules = {
         this.lastSeekWallMs = this.wallNowMs(), this.lastPresented = null
       }
       destroy() {
-        for (const ee of this.slots.values()) this.release(ee);
+        for (const kk of this.slots.values()) this.release(kk);
         this.slots.clear(), this.segmentUrls.destroy(), this.element.remove()
       }
-      sync(ee, Pe) {
+      sync(kk, Rk) {
         const {
-          video: Ne
-        } = ee;
-        if (Ne.seeking) return;
+          video: jk
+        } = kk;
+        if (jk.seeking) return;
         const {
-          playing: Me,
-          speed: qe
-        } = this.clock, ye = Me && qe < 16, Ye = function(ee) {
+          playing: rk,
+          speed: Yk
+        } = this.clock, Qk = rk && Yk < 16, wk = function(kk) {
           let {
-            targetS: Pe,
-            currentS: Ne,
-            playing: Me,
-            speed: qe,
-            frameDurationS: ye
-          } = ee;
-          const Ye = Ne - Pe;
-          if (!Me) return Math.abs(Ye) > ye / 2 ? {
+            targetS: Rk,
+            currentS: jk,
+            playing: rk,
+            speed: Yk,
+            frameDurationS: Qk
+          } = kk;
+          const wk = jk - Rk;
+          if (!rk) return Math.abs(wk) > Qk / 2 ? {
             kind: "seek",
-            mediaTimeS: Pe
+            mediaTimeS: Rk
           } : {
             kind: "none"
           };
-          if (Math.abs(Ye) > lN(qe)) return {
+          if (Math.abs(wk) > yj(Yk)) return {
             kind: "seek",
-            mediaTimeS: Pe
+            mediaTimeS: Rk
           };
-          if (Math.abs(Ye) < ye / 4) return {
+          if (Math.abs(wk) < Qk / 4) return {
             kind: "rate",
-            playbackRate: sN(qe)
+            playbackRate: Uj(Yk)
           };
-          const te = qe - Ye / .5;
+          const Tk = Yk - wk / .5;
           return {
             kind: "rate",
-            playbackRate: sN(Math.max(.5 * qe, Math.min(1.5 * qe, te)))
+            playbackRate: Uj(Math.max(.5 * Yk, Math.min(1.5 * Yk, Tk)))
           }
         }({
-          targetS: Pe,
-          currentS: Ne.currentTime,
-          playing: ye,
-          speed: qe,
+          targetS: Rk,
+          currentS: jk.currentTime,
+          playing: Qk,
+          speed: Yk,
           frameDurationS: this.frameDurationS
         });
-        if ("seek" === Ye.kind) {
-          const Pe = this.seekLatencyS * qe,
-            te = Me ? ye ? Math.min(Pe, lN(qe) / 2) : Pe : 0;
-          ee.seekStartedWallMs = this.wallNowMs(), this.stats.seeks++, ye && (this.lastSeekWallMs = this.wallNowMs(), this.lastPresented = null), Ne.currentTime = Math.max(0, Ye.mediaTimeS + te)
-        } else "rate" === Ye.kind && Math.abs(Ne.playbackRate - Ye.playbackRate) > .001 && (Ne.playbackRate = Ye.playbackRate);
-        ye && Ne.paused && Ne.currentTime < Ne.duration ? (Ne.playbackRate = sN(qe), Ne.play().catch((ee => {
-          console.warn("Replay video refused to play.", ee)
-        }))) : ye || Ne.paused || Ne.pause()
+        if ("seek" === wk.kind) {
+          const Rk = this.seekLatencyS * Yk,
+            Tk = rk ? Qk ? Math.min(Rk, yj(Yk) / 2) : Rk : 0;
+          kk.seekStartedWallMs = this.wallNowMs(), this.stats.seeks++, Qk && (this.lastSeekWallMs = this.wallNowMs(), this.lastPresented = null), jk.currentTime = Math.max(0, wk.mediaTimeS + Tk)
+        } else "rate" === wk.kind && Math.abs(jk.playbackRate - wk.playbackRate) > .001 && (jk.playbackRate = wk.playbackRate);
+        Qk && jk.paused && jk.currentTime < jk.duration ? (jk.playbackRate = Uj(Yk), jk.play().catch((kk => {
+          console.warn("Replay video refused to play.", kk)
+        }))) : Qk || jk.paused || jk.pause()
       }
-      getSlot(ee) {
-        const Pe = this.slots.get(ee.sequence);
-        if (void 0 !== Pe) return Pe;
-        const Ne = "parts" in ee ? this.blobs.get(ee.sequence, ee.parts) : null,
-          Me = null === Ne ? this.segmentUrls.get(ee.sequence) : null;
-        if ("pending" === Me) return null;
-        if ("failed" === Me) return this.failed.has(ee.sequence) || (console.error(`Replay video segment ${ee.sequence} has no URLs to load.`), this.markFailed(ee)), null;
-        const qe = document.createElement("video");
-        qe.className = "brv-video", qe.muted = !0, qe.playsInline = !0, qe.preload = "auto", qe.disablePictureInPicture = !0;
-        const ye = {
-          segment: ee,
-          video: qe,
+      getSlot(kk) {
+        const Rk = this.slots.get(kk.sequence);
+        if (void 0 !== Rk) return Rk;
+        const jk = "parts" in kk ? this.blobs.get(kk.sequence, kk.parts) : null,
+          rk = null === jk ? this.segmentUrls.get(kk.sequence) : null;
+        if ("pending" === rk) return null;
+        if ("failed" === rk) return this.failed.has(kk.sequence) || (console.error(`Replay video segment ${kk.sequence} has no URLs to load.`), this.markFailed(kk)), null;
+        const Yk = document.createElement("video");
+        Yk.className = "brv-video", Yk.muted = !0, Yk.playsInline = !0, Yk.preload = "auto", Yk.disablePictureInPicture = !0;
+        const Qk = {
+          segment: kk,
+          video: Yk,
           seekStartedWallMs: null,
           objectUrl: null,
           abort: new AbortController
         };
-        return null !== Ne ? this.playBlob(ye, Ne) : null !== Me && ("url" in Me ? qe.src = Me.url : this.loadParts(ye, Me.partUrls)), qe.addEventListener("seeked", (() => {
-          if (null !== ye.seekStartedWallMs) {
-            const ee = (this.wallNowMs() - ye.seekStartedWallMs) / 1e3;
-            this.seekLatencyS = .7 * this.seekLatencyS + .3 * Math.min(1, ee), ye.seekStartedWallMs = null
+        return null !== jk ? this.playBlob(Qk, jk) : null !== rk && ("url" in rk ? Yk.src = rk.url : this.loadParts(Qk, rk.partUrls)), Yk.addEventListener("seeked", (() => {
+          if (null !== Qk.seekStartedWallMs) {
+            const kk = (this.wallNowMs() - Qk.seekStartedWallMs) / 1e3;
+            this.seekLatencyS = .7 * this.seekLatencyS + .3 * Math.min(1, kk), Qk.seekStartedWallMs = null
           }
-        })), qe.addEventListener("loadeddata", (() => {
-          this.slots.get(ee.sequence) === ye && this.failed.delete(ee.sequence)
-        })), qe.addEventListener("error", (() => {
-          this.slots.get(ee.sequence) === ye && (console.error(`Replay video segment ${ee.sequence} failed to load.`, qe.error), this.markFailed(ee))
-        })), this.watchFrames(ye), this.element.appendChild(qe), this.slots.set(ee.sequence, ye), ye
+        })), Yk.addEventListener("loadeddata", (() => {
+          this.slots.get(kk.sequence) === Qk && this.failed.delete(kk.sequence)
+        })), Yk.addEventListener("error", (() => {
+          this.slots.get(kk.sequence) === Qk && (console.error(`Replay video segment ${kk.sequence} failed to load.`, Yk.error), this.markFailed(kk))
+        })), this.watchFrames(Qk), this.element.appendChild(Yk), this.slots.set(kk.sequence, Qk), Qk
       }
-      loadParts(ee, Pe) {
-        this.blobs.load(ee.segment.sequence, Pe, ee.abort.signal).then((Pe => {
-          if (this.slots.get(ee.segment.sequence) === ee) return null === Pe ? (console.error(`Replay video segment ${ee.segment.sequence} has no playable parts.`), void this.markFailed(ee.segment)) : void this.playBlob(ee, Pe)
-        }), (Pe => {
-          this.slots.get(ee.segment.sequence) === ee && (console.error(`Replay video segment ${ee.segment.sequence} failed to load.`, Pe), this.markFailed(ee.segment))
+      loadParts(kk, Rk) {
+        this.blobs.load(kk.segment.sequence, Rk, kk.abort.signal).then((Rk => {
+          if (this.slots.get(kk.segment.sequence) === kk) return null === Rk ? (console.error(`Replay video segment ${kk.segment.sequence} has no playable parts.`), void this.markFailed(kk.segment)) : void this.playBlob(kk, Rk)
+        }), (Rk => {
+          this.slots.get(kk.segment.sequence) === kk && (console.error(`Replay video segment ${kk.segment.sequence} failed to load.`, Rk), this.markFailed(kk.segment))
         }))
       }
-      playBlob(ee, Pe) {
-        ee.objectUrl = URL.createObjectURL(Pe), ee.video.src = ee.objectUrl
+      playBlob(kk, Rk) {
+        kk.objectUrl = URL.createObjectURL(Rk), kk.video.src = kk.objectUrl
       }
-      markFailed(ee) {
-        this.failed.add(ee.sequence), this.onLoadFailed()
+      markFailed(kk) {
+        this.failed.add(kk.sequence), this.onLoadFailed()
       }
-      showStill(ee) {
-        const Pe = null !== ee && ee.url !== this.failedStillUrl ? ee : null;
-        null !== Pe && this.stillImage.getAttribute("src") !== Pe.url && (this.stillImage.src = Pe.url);
-        const Ne = null !== Pe && this.stillImage.complete && this.stillImage.naturalWidth > 0;
-        Ne !== this.stillShown && (this.stillImage.classList.toggle("brv-still-shown", Ne), this.stillShown = Ne)
+      showStill(kk) {
+        const Rk = null !== kk && kk.url !== this.failedStillUrl ? kk : null;
+        null !== Rk && this.stillImage.getAttribute("src") !== Rk.url && (this.stillImage.src = Rk.url);
+        const jk = null !== Rk && this.stillImage.complete && this.stillImage.naturalWidth > 0;
+        jk !== this.stillShown && (this.stillImage.classList.toggle("brv-still-shown", jk), this.stillShown = jk)
       }
-      show(ee) {
-        var Pe;
-        this.shown !== ee && (null === (Pe = this.shown) || void 0 === Pe || Pe.video.classList.remove("brv-video-shown"), null === ee || void 0 === ee || ee.video.classList.add("brv-video-shown"), this.shown = ee)
+      show(kk) {
+        var Rk;
+        this.shown !== kk && (null === (Rk = this.shown) || void 0 === Rk || Rk.video.classList.remove("brv-video-shown"), null === kk || void 0 === kk || kk.video.classList.add("brv-video-shown"), this.shown = kk)
       }
-      evictExcept(ee) {
-        for (const [Pe, Ne] of this.slots) ee.includes(Ne.segment) || (this.release(Ne), this.slots.delete(Pe))
+      evictExcept(kk) {
+        for (const [Rk, jk] of this.slots) kk.includes(jk.segment) || (this.release(jk), this.slots.delete(Rk))
       }
-      release(ee) {
-        this.shown === ee && (this.shown = null), ee.abort.abort(), ee.video.pause(), ee.video.removeAttribute("src"), ee.video.load(), ee.video.remove(), null !== ee.objectUrl && URL.revokeObjectURL(ee.objectUrl)
+      release(kk) {
+        this.shown === kk && (this.shown = null), kk.abort.abort(), kk.video.pause(), kk.video.removeAttribute("src"), kk.video.load(), kk.video.remove(), null !== kk.objectUrl && URL.revokeObjectURL(kk.objectUrl)
       }
-      watchFrames(ee) {
+      watchFrames(kk) {
         const {
-          video: Pe
-        } = ee;
-        if ("function" !== typeof Pe.requestVideoFrameCallback) return;
-        const Ne = (Me, qe) => {
-          if (!this.slots.has(ee.segment.sequence)) return;
-          const ye = Pe.ownerDocument.defaultView,
-            Ye = null === ye ? 0 : ye.performance.timeOrigin - performance.timeOrigin,
-            te = tN(ee.segment, this.clock.timeAtWall(qe.expectedDisplayTime + Ye)),
-            le = this.lastPresented,
-            se = this.wallNowMs() - this.lastSeekWallMs > 1e3;
-          if (null !== le && le.slot === ee && se && this.clock.playing && qe.mediaTime > le.mediaTimeS) {
-            const ee = Math.abs(function(ee, Pe, Ne) {
-              return Ne < ee ? 1e3 * (Ne - ee) : 1e3 * Math.max(0, Ne - Pe)
-            }(le.mediaTimeS, qe.mediaTime, le.clockMediaTimeS));
-            this.stats.frames++, this.stats.sumAbsDriftMs += ee, this.stats.maxAbsDriftMs = Math.max(this.stats.maxAbsDriftMs, ee), ee <= 1e3 * this.frameDurationS && this.stats.withinOneFrame++
+          video: Rk
+        } = kk;
+        if ("function" !== typeof Rk.requestVideoFrameCallback) return;
+        const jk = (rk, Yk) => {
+          if (!this.slots.has(kk.segment.sequence)) return;
+          const Qk = Rk.ownerDocument.defaultView,
+            wk = null === Qk ? 0 : Qk.performance.timeOrigin - performance.timeOrigin,
+            Tk = cj(kk.segment, this.clock.timeAtWall(Yk.expectedDisplayTime + wk)),
+            ck = this.lastPresented,
+            yk = this.wallNowMs() - this.lastSeekWallMs > 1e3;
+          if (null !== ck && ck.slot === kk && yk && this.clock.playing && Yk.mediaTime > ck.mediaTimeS) {
+            const kk = Math.abs(function(kk, Rk, jk) {
+              return jk < kk ? 1e3 * (jk - kk) : 1e3 * Math.max(0, jk - Rk)
+            }(ck.mediaTimeS, Yk.mediaTime, ck.clockMediaTimeS));
+            this.stats.frames++, this.stats.sumAbsDriftMs += kk, this.stats.maxAbsDriftMs = Math.max(this.stats.maxAbsDriftMs, kk), kk <= 1e3 * this.frameDurationS && this.stats.withinOneFrame++
           }
           this.lastPresented = {
-            slot: ee,
-            mediaTimeS: qe.mediaTime,
-            clockMediaTimeS: te
-          }, Pe.requestVideoFrameCallback(Ne)
+            slot: kk,
+            mediaTimeS: Yk.mediaTime,
+            clockMediaTimeS: Tk
+          }, Rk.requestVideoFrameCallback(jk)
         };
-        Pe.requestVideoFrameCallback(Ne)
+        Rk.requestVideoFrameCallback(jk)
       }
     }
-    const xN = 1 / 30,
-      RN = ["#noa-canvas", "#noa-container"];
-    class LN {
-      constructor(ee, Pe) {
-        var Ne, Me, qe, ye, Ye, te, le, se;
-        let Qe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.timeline = void 0, this.chapters = void 0, this.lowFps = void 0, this.stage = void 0, this.clock = void 0, this.annotations = void 0, this.videoLayer = void 0, this.domLayer = void 0, this.listeners = new Set, this.skipInactive = !0, this.ended = !1, this.frame = 0, this.lastState = null, this.urlRefresher = void 0, this.tR = () => {
-          this.frame = requestAnimationFrame(this.tR);
-          const ee = performance.now();
+    const Cj = 1 / 30,
+      Ej = ["#noa-canvas", "#noa-container"];
+    class Gj {
+      constructor(kk, Rk) {
+        var jk, rk, Yk, Qk, wk, Tk, ck, yk;
+        let Uk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.timeline = void 0, this.chapters = void 0, this.lowFps = void 0, this.stage = void 0, this.clock = void 0, this.annotations = void 0, this.videoLayer = void 0, this.domLayer = void 0, this.listeners = new Set, this.skipInactive = !0, this.ended = !1, this.frame = 0, this.lastState = null, this.urlRefresher = void 0, this.vA = () => {
+          this.frame = requestAnimationFrame(this.vA);
+          const kk = performance.now();
           this.applySkips();
-          const Pe = this.clock.timeMs();
-          this.annotations.update(Pe, this.clock.speed), this.videoLayer.update(Pe), null === this.domLayer ? this.stage.setViewport(this.videoLayer.getVideoSizeAt(Pe)) : this.domLayer.update(Pe, this.clock.playing, ee);
-          const Ne = this.getState();
-          (null === this.lastState || function(ee, Pe) {
-            return Object.keys(ee).some((Ne => "positionMs" === Ne ? Math.floor(ee.positionMs / 1e3) !== Math.floor(Pe.positionMs / 1e3) : ee[Ne] !== Pe[Ne]))
-          }(Ne, this.lastState)) && this.emitState(Ne)
+          const Rk = this.clock.timeMs();
+          this.annotations.update(Rk, this.clock.speed), this.videoLayer.update(Rk), null === this.domLayer ? this.stage.setViewport(this.videoLayer.getVideoSizeAt(Rk)) : this.domLayer.update(Rk, this.clock.playing, kk);
+          const jk = this.getState();
+          (null === this.lastState || function(kk, Rk) {
+            return Object.keys(kk).some((jk => "positionMs" === jk ? Math.floor(kk.positionMs / 1e3) !== Math.floor(Rk.positionMs / 1e3) : kk[jk] !== Rk[jk]))
+          }(jk, this.lastState)) && this.emitState(jk)
         };
-        const xe = () => performance.now();
-        this.lowFps = null !== (Ne = Qe.lowFps) && void 0 !== Ne ? Ne : 25;
-        const Re = new ge(Pe.domEvents);
-        this.timeline = new Ue(Pe.windows.length > 0 ? Pe.windows : [Ee(Pe, Re)]), this.chapters = [...Pe.chapters].sort(((ee, Pe) => ee.startMs - Pe.startMs)), this.annotations = new xP(Pe, Re, this.timeline, {
-          inactivityThresholdMs: null !== (Me = Qe.inactivityThresholdMs) && void 0 !== Me ? Me : 1e4,
-          loadTelemetryChunk: null !== (qe = Qe.loadTelemetryChunk) && void 0 !== qe ? qe : null,
-          telemetryUrls: null !== (ye = Qe.telemetryUrls) && void 0 !== ye ? ye : null,
+        const Ak = () => performance.now();
+        this.lowFps = null !== (jk = Uk.lowFps) && void 0 !== jk ? jk : 25;
+        const Ck = new Vk(Rk.domEvents);
+        this.timeline = new Jk(Rk.windows.length > 0 ? Rk.windows : [vk(Rk, Ck)]), this.chapters = [...Rk.chapters].sort(((kk, Rk) => kk.startMs - Rk.startMs)), this.annotations = new CR(Rk, Ck, this.timeline, {
+          inactivityThresholdMs: null !== (rk = Uk.inactivityThresholdMs) && void 0 !== rk ? rk : 1e4,
+          loadTelemetryChunk: null !== (Yk = Uk.loadTelemetryChunk) && void 0 !== Yk ? Yk : null,
+          telemetryUrls: null !== (Qk = Uk.telemetryUrls) && void 0 !== Qk ? Qk : null,
           onTelemetryFailed: () => {
             this.urlRefresher.request()
           }
-        }), this.urlRefresher = new MP(null !== (Ye = Qe.refreshUrls) && void 0 !== Ye ? Ye : null, (ee => {
-          this.videoLayer.replaceSegments(we(ee.videoSegments), ee.still), this.videoLayer.noteClockJump(), this.annotations.replaceTelemetryUrls(ee.telemetryChunks)
-        })), this.clock = new Te(this.timeline.startMs, xe), this.stage = new aP(ee, (() => {
-          var ee;
-          null === (ee = this.domLayer) || void 0 === ee || ee.invalidateCanvasRect()
-        })), this.videoLayer = new QN(we(Pe.videoSegments), Pe.still, this.clock, xN, xe, null !== (te = Qe.segmentUrls) && void 0 !== te ? te : null, (() => {
+        }), this.urlRefresher = new YR(null !== (wk = Uk.refreshUrls) && void 0 !== wk ? wk : null, (kk => {
+          this.videoLayer.replaceSegments(Nk(kk.videoSegments), kk.still), this.videoLayer.noteClockJump(), this.annotations.replaceTelemetryUrls(kk.telemetryChunks)
+        })), this.clock = new fk(this.timeline.startMs, Ak), this.stage = new MR(kk, (() => {
+          var kk;
+          null === (kk = this.domLayer) || void 0 === kk || kk.invalidateCanvasRect()
+        })), this.videoLayer = new Aj(Nk(Rk.videoSegments), Rk.still, this.clock, Cj, Ak, null !== (Tk = Uk.segmentUrls) && void 0 !== Tk ? Tk : null, (() => {
           this.urlRefresher.request()
-        })), this.domLayer = OP.create(this.stage.element, Pe.domEvents, Pe.recordedPointer, Re, null !== (le = Qe.canvasSelectors) && void 0 !== le ? le : RN, null !== (se = Qe.resourceHosts) && void 0 !== se ? se : [], this.videoLayer, (ee => {
-          this.stage.setViewport(ee)
-        })), null === this.domLayer && (this.stage.element.classList.add("brv-stage-video-only"), this.stage.element.appendChild(this.videoLayer.element)), this.syncDom(), this.tR()
+        })), this.domLayer = WR.create(this.stage.element, Rk.domEvents, Rk.recordedPointer, Ck, null !== (ck = Uk.canvasSelectors) && void 0 !== ck ? ck : Ej, null !== (yk = Uk.resourceHosts) && void 0 !== yk ? yk : [], this.videoLayer, (kk => {
+          this.stage.setViewport(kk)
+        })), null === this.domLayer && (this.stage.element.classList.add("brv-stage-video-only"), this.stage.element.appendChild(this.videoLayer.element)), this.syncDom(), this.vA()
       }
       get markers() {
         return this.annotations.markers
@@ -1809,21 +1809,21 @@ export const modules = {
       get input() {
         return this.annotations.input
       }
-      subscribe(ee) {
-        return this.listeners.add(ee), ee(this.getState()), () => {
-          this.listeners.delete(ee)
+      subscribe(kk) {
+        return this.listeners.add(kk), kk(this.getState()), () => {
+          this.listeners.delete(kk)
         }
       }
       getState() {
-        const ee = this.clock.timeMs();
+        const kk = this.clock.timeMs();
         return {
-          positionMs: this.timeline.toPosition(ee),
+          positionMs: this.timeline.toPosition(kk),
           durationMs: this.timeline.durationMs,
           playing: this.clock.playing,
           speed: this.clock.speed,
           skipInactive: this.skipInactive,
           ended: this.ended,
-          notice: this.getNotice(ee),
+          notice: this.getNotice(kk),
           telemetryChunksLoaded: this.annotations.telemetryChunksLoaded
         }
       }
@@ -1845,74 +1845,74 @@ export const modules = {
       togglePlay() {
         this.clock.playing ? this.pause() : this.play()
       }
-      seekToPosition(ee) {
-        this.seekToTime(this.timeline.toTime(ee))
+      seekToPosition(kk) {
+        this.seekToTime(this.timeline.toTime(kk))
       }
-      seekBy(ee) {
-        this.seekToPosition(this.timeline.toPosition(this.clock.timeMs()) + ee)
+      seekBy(kk) {
+        this.seekToPosition(this.timeline.toPosition(this.clock.timeMs()) + kk)
       }
-      stepFrame(ee) {
-        this.clock.pause(), this.seekBy(ee * xN * 1e3)
+      stepFrame(kk) {
+        this.clock.pause(), this.seekBy(kk * Cj * 1e3)
       }
-      setSpeed(ee) {
-        var Pe;
-        this.clock.setSpeed(ee), null === (Pe = this.domLayer) || void 0 === Pe || Pe.setSpeed(ee), this.emit()
+      setSpeed(kk) {
+        var Rk;
+        this.clock.setSpeed(kk), null === (Rk = this.domLayer) || void 0 === Rk || Rk.setSpeed(kk), this.emit()
       }
-      setSkipInactive(ee) {
-        this.skipInactive = ee, this.emit()
+      setSkipInactive(kk) {
+        this.skipInactive = kk, this.emit()
       }
-      goToChapter(ee) {
-        const Pe = this.clock.timeMs(),
-          Ne = 1 === ee ? this.chapters.find((ee => ee.startMs > Pe + 500)) : this.chapters.findLast((ee => ee.startMs < Pe - 2e3));
-        void 0 !== Ne && this.seekToTime(Ne.startMs)
+      goToChapter(kk) {
+        const Rk = this.clock.timeMs(),
+          jk = 1 === kk ? this.chapters.find((kk => kk.startMs > Rk + 500)) : this.chapters.findLast((kk => kk.startMs < Rk - 2e3));
+        void 0 !== jk && this.seekToTime(jk.startMs)
       }
       destroy() {
-        var ee;
-        cancelAnimationFrame(this.frame), this.urlRefresher.destroy(), this.annotations.destroy(), null === (ee = this.domLayer) || void 0 === ee || ee.destroy(), this.videoLayer.destroy(), this.stage.destroy(), this.listeners.clear()
+        var kk;
+        cancelAnimationFrame(this.frame), this.urlRefresher.destroy(), this.annotations.destroy(), null === (kk = this.domLayer) || void 0 === kk || kk.destroy(), this.videoLayer.destroy(), this.stage.destroy(), this.listeners.clear()
       }
-      getNotice(ee) {
-        return this.annotations.isHiddenAt(ee) ? "tabHidden" : this.videoLayer.failedAt(ee) && !this.urlRefresher.refreshing ? "videoFailed" : null !== this.domLayer || this.videoLayer.visible ? this.annotations.isVideoGapAt(ee) ? "videoGap" : null : "nothingToShow"
+      getNotice(kk) {
+        return this.annotations.isHiddenAt(kk) ? "tabHidden" : this.videoLayer.failedAt(kk) && !this.urlRefresher.refreshing ? "videoFailed" : null !== this.domLayer || this.videoLayer.visible ? this.annotations.isVideoGapAt(kk) ? "videoGap" : null : "nothingToShow"
       }
       applySkips() {
-        var ee;
+        var kk;
         if (!this.clock.playing) return;
-        const Pe = this.clock.timeMs(),
-          Ne = this.timeline.nextPlayableTime(Pe);
-        if (null === Ne) return this.clock.pause(), this.clock.seek(this.timeline.endMs), this.ended = !0, this.syncDom(), void this.emit();
-        const Me = this.skipInactive ? this.annotations.inactiveRanges.find((ee => Ne >= ee.startMs && Ne < ee.endMs - 500)) : void 0,
-          qe = null !== (ee = null === Me || void 0 === Me ? void 0 : Me.endMs) && void 0 !== ee ? ee : Ne;
-        qe !== Pe && this.seekToTime(qe)
+        const Rk = this.clock.timeMs(),
+          jk = this.timeline.nextPlayableTime(Rk);
+        if (null === jk) return this.clock.pause(), this.clock.seek(this.timeline.endMs), this.ended = !0, this.syncDom(), void this.emit();
+        const rk = this.skipInactive ? this.annotations.inactiveRanges.find((kk => jk >= kk.startMs && jk < kk.endMs - 500)) : void 0,
+          Yk = null !== (kk = null === rk || void 0 === rk ? void 0 : rk.endMs) && void 0 !== kk ? kk : jk;
+        Yk !== Rk && this.seekToTime(Yk)
       }
-      seekToTime(ee) {
-        this.ended = !1, this.clock.seek(Math.max(this.timeline.startMs, Math.min(this.timeline.endMs, ee))), this.videoLayer.noteClockJump(), this.syncDom(), this.emit()
+      seekToTime(kk) {
+        this.ended = !1, this.clock.seek(Math.max(this.timeline.startMs, Math.min(this.timeline.endMs, kk))), this.videoLayer.noteClockJump(), this.syncDom(), this.emit()
       }
       syncDom() {
-        var ee;
-        null === (ee = this.domLayer) || void 0 === ee || ee.sync(this.clock.timeMs(), this.clock.playing)
+        var kk;
+        null === (kk = this.domLayer) || void 0 === kk || kk.sync(this.clock.timeMs(), this.clock.playing)
       }
       emit() {
         this.emitState(this.getState())
       }
-      emitState(ee) {
-        this.lastState = ee;
-        for (const Pe of this.listeners) Pe(ee)
+      emitState(kk) {
+        this.lastState = kk;
+        for (const Rk of this.listeners) Rk(kk)
       }
     }
-    const mN = 2500,
-      hN = 5;
+    const Lj = 2500,
+      Dj = 5;
 
-    function uN(ee) {
+    function bj(kk) {
       let {
-        label: Pe,
-        held: Ne,
-        wide: Me = !1
-      } = ee;
-      return (0, ue.jsx)("span", {
-        className: `brv-key${Ne?" brv-key-held":""}${Me?" brv-key-wide":""}`,
-        children: Pe
+        label: Rk,
+        held: jk,
+        wide: rk = !1
+      } = kk;
+      return (0, Dk.jsx)("span", {
+        className: `brv-key${jk?" brv-key-held":""}${rk?" brv-key-wide":""}`,
+        children: Rk
       })
     }
-    const HN = [{
+    const Bj = [{
       action: "primary",
       className: "brv-mouse-left"
     }, {
@@ -1923,136 +1923,136 @@ export const modules = {
       className: "brv-mouse-right"
     }];
 
-    function XN(ee) {
-      const [Pe, Ne] = (0, Me.useState)({
+    function Ij(kk) {
+      const [Rk, jk] = (0, rk.useState)({
         bits: 0,
         presses: []
       });
-      return (0, Me.useEffect)((() => {
-        let Pe = 0,
-          Me = "";
-        const qe = () => {
-          Pe = requestAnimationFrame(qe);
-          const ye = ee.timeline.toTime(ee.getPositionMs()),
+      return (0, rk.useEffect)((() => {
+        let Rk = 0,
+          rk = "";
+        const Yk = () => {
+          Rk = requestAnimationFrame(Yk);
+          const Qk = kk.timeline.toTime(kk.getPositionMs()),
             {
-              actions: Ye,
-              keys: te
-            } = ee.input,
-            Re = function(ee, Pe) {
-              const Ne = se(ee, Pe);
-              return Ne < 0 ? 0 : ee[Ne].bits
-            }(Ye, ye),
-            Le = function(ee, Pe, Ne, Me) {
-              const qe = Math.floor(Pe / Ne) * Ne,
-                ye = new Map;
-              for (let Ye = se(ee, qe + Ne); Ye >= 0 && ee[Ye].atMs >= qe; Ye--) {
-                const Pe = ee[Ye];
-                if (!Pe.down || !Pe.inPlay || Pe.atMs === qe + Ne) continue;
-                const Me = {
-                    code: Pe.code,
-                    unbound: le(Pe)
+              actions: wk,
+              keys: Tk
+            } = kk.input,
+            Ck = function(kk, Rk) {
+              const jk = yk(kk, Rk);
+              return jk < 0 ? 0 : kk[jk].bits
+            }(wk, Qk),
+            Ek = function(kk, Rk, jk, rk) {
+              const Yk = Math.floor(Rk / jk) * jk,
+                Qk = new Map;
+              for (let wk = yk(kk, Yk + jk); wk >= 0 && kk[wk].atMs >= Yk; wk--) {
+                const Rk = kk[wk];
+                if (!Rk.down || !Rk.inPlay || Rk.atMs === Yk + jk) continue;
+                const rk = {
+                    code: Rk.code,
+                    unbound: ck(Rk)
                   },
-                  te = Qe(Me),
-                  se = ye.get(te);
-                void 0 === se ? ye.set(te, {
-                  key: Me,
+                  Tk = Uk(rk),
+                  yk = Qk.get(Tk);
+                void 0 === yk ? Qk.set(Tk, {
+                  key: rk,
                   presses: 1
-                }) : se.presses++
+                }) : yk.presses++
               }
-              return [...ye].sort(((ee, Pe) => xe([ee[0], ee[1].presses], [Pe[0], Pe[1].presses]))).slice(0, Me).map((ee => {
+              return [...Qk].sort(((kk, Rk) => Ak([kk[0], kk[1].presses], [Rk[0], Rk[1].presses]))).slice(0, rk).map((kk => {
                 let [, {
-                  key: Pe
-                }] = ee;
-                return Pe
+                  key: Rk
+                }] = kk;
+                return Rk
               }))
-            }(te, ye, mN, hN),
-            me = `${Re};${Le.map((ee=>Qe(ee))).join(",")}`;
-          me !== Me && (Me = me, Ne({
-            bits: Re,
-            presses: Le
+            }(Tk, Qk, Lj, Dj),
+            Gk = `${Ck};${Ek.map((kk=>Uk(kk))).join(",")}`;
+          Gk !== rk && (rk = Gk, jk({
+            bits: Ck,
+            presses: Ek
           }))
         };
-        return qe(), () => {
-          cancelAnimationFrame(Pe)
+        return Yk(), () => {
+          cancelAnimationFrame(Rk)
         }
-      }), [ee]), Pe
+      }), [kk]), Rk
     }
 
-    function dN(ee) {
+    function dj(kk) {
       let {
-        controller: Pe,
-        labels: Ne
-      } = ee;
+        controller: Rk,
+        labels: jk
+      } = kk;
       const {
-        bits: Me,
-        presses: qe
-      } = XN(Pe), ye = ee => function(ee, Pe) {
-        return 0 !== (ee & 1 << Ye.indexOf(Pe))
-      }(Me, ee);
-      return (0, ue.jsxs)("div", {
+        bits: rk,
+        presses: Yk
+      } = Ij(Rk), Qk = kk => function(kk, Rk) {
+        return 0 !== (kk & 1 << wk.indexOf(Rk))
+      }(rk, kk);
+      return (0, Dk.jsxs)("div", {
         className: "brv-input",
         "aria-hidden": !0,
-        children: [(0, ue.jsx)("div", {
+        children: [(0, Dk.jsx)("div", {
           className: "brv-input-slot",
-          children: qe.map((ee => {
-            const Pe = Le(ee.code);
-            return (0, ue.jsx)("span", {
-              className: ee.unbound ? "brv-input-press brv-input-press-unbound" : "brv-input-press",
-              children: ee.unbound ? Ne.unboundKey(Pe) : Pe
-            }, Qe(ee))
+          children: Yk.map((kk => {
+            const Rk = Ek(kk.code);
+            return (0, Dk.jsx)("span", {
+              className: kk.unbound ? "brv-input-press brv-input-press-unbound" : "brv-input-press",
+              children: kk.unbound ? jk.unboundKey(Rk) : Rk
+            }, Uk(kk))
           }))
-        }), (0, ue.jsxs)("div", {
+        }), (0, Dk.jsxs)("div", {
           className: "brv-input-devices",
-          children: [(0, ue.jsxs)("div", {
+          children: [(0, Dk.jsxs)("div", {
             className: "brv-keys",
-            children: [(0, ue.jsx)("div", {
+            children: [(0, Dk.jsx)("div", {
               className: "brv-keys-row",
-              children: (0, ue.jsx)(uN, {
+              children: (0, Dk.jsx)(bj, {
                 label: "W",
-                held: ye("forward")
+                held: Qk("forward")
               })
-            }), (0, ue.jsxs)("div", {
+            }), (0, Dk.jsxs)("div", {
               className: "brv-keys-row",
-              children: [(0, ue.jsx)(uN, {
+              children: [(0, Dk.jsx)(bj, {
                 label: "A",
-                held: ye("left")
-              }), (0, ue.jsx)(uN, {
+                held: Qk("left")
+              }), (0, Dk.jsx)(bj, {
                 label: "S",
-                held: ye("backward")
-              }), (0, ue.jsx)(uN, {
+                held: Qk("backward")
+              }), (0, Dk.jsx)(bj, {
                 label: "D",
-                held: ye("right")
+                held: Qk("right")
               })]
-            }), (0, ue.jsxs)("div", {
+            }), (0, Dk.jsxs)("div", {
               className: "brv-keys-row",
-              children: [(0, ue.jsx)(uN, {
+              children: [(0, Dk.jsx)(bj, {
                 label: "Shift",
-                held: ye("sprint")
-              }), (0, ue.jsx)(uN, {
+                held: Qk("sprint")
+              }), (0, Dk.jsx)(bj, {
                 label: "Ctrl",
-                held: ye("crouch")
-              }), (0, ue.jsx)(uN, {
+                held: Qk("crouch")
+              }), (0, Dk.jsx)(bj, {
                 label: "Space",
-                held: ye("jump"),
+                held: Qk("jump"),
                 wide: !0
               })]
             })]
-          }), (0, ue.jsx)("div", {
+          }), (0, Dk.jsx)("div", {
             className: "brv-mouse",
-            children: HN.map((ee => {
+            children: Bj.map((kk => {
               let {
-                action: Pe,
-                className: Ne
-              } = ee;
-              return (0, ue.jsx)("span", {
-                className: `${Ne}${ye(Pe)?" brv-key-held":""}`
-              }, Pe)
+                action: Rk,
+                className: jk
+              } = kk;
+              return (0, Dk.jsx)("span", {
+                className: `${jk}${Qk(Rk)?" brv-key-held":""}`
+              }, Rk)
             }))
           })]
         })]
       })
     }
-    const VN = {
+    const lj = {
       play: "Play (space)",
       pause: "Pause (space)",
       speed: "Playback speed",
@@ -2065,113 +2065,113 @@ export const modules = {
       error: "Error",
       graphicsCrash: "The game's graphics crashed",
       death: "Died",
-      fps: ee => `${ee} FPS`,
+      fps: kk => `${kk} FPS`,
       keys: "Keys",
-      unboundKey: ee => `${ee} does nothing here`,
-      unboundKeys: ee => `${ee} did nothing`
+      unboundKey: kk => `${kk} does nothing here`,
+      unboundKeys: kk => `${kk} did nothing`
     };
 
-    function FN(ee) {
+    function Sj(kk) {
       let {
-        path: Pe
-      } = ee;
-      return (0, ue.jsx)("svg", {
+        path: Rk
+      } = kk;
+      return (0, Dk.jsx)("svg", {
         viewBox: "0 0 24 24",
         "aria-hidden": !0,
-        children: (0, ue.jsx)("path", {
-          d: Pe
+        children: (0, Dk.jsx)("path", {
+          d: Rk
         })
       })
     }
-    const SN = {
+    const qj = {
       play: "M7 4v16l13-8z",
       pause: "M6 4h4v16H6zm8 0h4v16h-4z",
       fullscreen: "M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z"
     };
 
-    function ZN(ee) {
+    function nj(kk) {
       let {
-        label: Pe,
-        onClick: Ne,
-        children: Me
-      } = ee;
-      return (0, ue.jsx)("button", {
+        label: Rk,
+        onClick: jk,
+        children: rk
+      } = kk;
+      return (0, Dk.jsx)("button", {
         type: "button",
         className: "brv-button",
-        title: Pe,
-        "aria-label": Pe,
-        onClick: Ne,
-        children: Me
+        title: Rk,
+        "aria-label": Rk,
+        onClick: jk,
+        children: rk
       })
     }
 
-    function jN(ee) {
+    function Kj(kk) {
       if (!document.fullscreenEnabled) return;
-      (document.fullscreenElement === ee ? document.exitFullscreen() : ee.requestFullscreen()).catch((ee => {
-        console.warn("Couldn't toggle fullscreen.", ee)
+      (document.fullscreenElement === kk ? document.exitFullscreen() : kk.requestFullscreen()).catch((kk => {
+        console.warn("Couldn't toggle fullscreen.", kk)
       }))
     }
 
-    function KN(ee) {
+    function aj(kk) {
       let {
-        data: Pe,
-        className: Ne,
-        autoPlay: qe = !1,
-        options: ye,
-        labels: Ye = VN,
-        onController: te
-      } = ee;
-      const le = (0, Me.useRef)(null),
-        se = (0, Me.useRef)(null),
-        Qe = (0, Me.useRef)(ye);
-      Qe.current = ye;
-      const xe = (0, Me.useRef)(qe);
-      xe.current = qe;
-      const Re = (0, Me.useRef)(te);
-      Re.current = te;
-      const [Le, me] = (0, Me.useState)(null), [he, He] = (0, Me.useState)(null), [de, Ve] = (0, Me.useState)(!0), Fe = () => {
-        Ve((ee => !ee))
+        data: Rk,
+        className: jk,
+        autoPlay: Yk = !1,
+        options: Qk,
+        labels: wk = lj,
+        onController: Tk
+      } = kk;
+      const ck = (0, rk.useRef)(null),
+        yk = (0, rk.useRef)(null),
+        Uk = (0, rk.useRef)(Qk);
+      Uk.current = Qk;
+      const Ak = (0, rk.useRef)(Yk);
+      Ak.current = Yk;
+      const Ck = (0, rk.useRef)(Tk);
+      Ck.current = Tk;
+      const [Ek, Gk] = (0, rk.useState)(null), [Lk, bk] = (0, rk.useState)(null), [Ik, dk] = (0, rk.useState)(!0), lk = () => {
+        dk((kk => !kk))
       };
-      (0, Me.useEffect)((() => {
-        var ee;
-        ! function(ee) {
-          if (null !== ee.getElementById(fP)) return;
-          const Pe = ee.createElement("style");
-          Pe.id = fP, Pe.textContent = iP, ee.head.appendChild(Pe)
+      (0, rk.useEffect)((() => {
+        var kk;
+        ! function(kk) {
+          if (null !== kk.getElementById(hR)) return;
+          const Rk = kk.createElement("style");
+          Rk.id = hR, Rk.textContent = eR, kk.head.appendChild(Rk)
         }(document);
-        const Ne = new LN(le.current, Pe, Qe.current),
-          Me = Ne.subscribe(He);
-        return me(Ne), null === (ee = Re.current) || void 0 === ee || ee.call(Re, Ne), xe.current && Ne.play(), se.current.focus({
+        const jk = new Gj(ck.current, Rk, Uk.current),
+          rk = jk.subscribe(bk);
+        return Gk(jk), null === (kk = Ck.current) || void 0 === kk || kk.call(Ck, jk), Ak.current && jk.play(), yk.current.focus({
           preventScroll: !0
         }), () => {
-          var ee;
-          Me(), Ne.destroy(), null === (ee = Re.current) || void 0 === ee || ee.call(Re, null)
+          var kk;
+          rk(), jk.destroy(), null === (kk = Ck.current) || void 0 === kk || kk.call(Ck, null)
         }
-      }), [Pe]);
-      const Ze = null !== Le && Le.input.inputRecorded,
-        je = null === Le || null === he ? void 0 : Le.chapters.findLast((ee => Le.timeline.toPosition(ee.startMs) <= he.positionMs));
-      return (0, ue.jsxs)("div", {
-        ref: se,
-        className: void 0 === Ne ? "brv-player" : `brv-player ${Ne}`,
+      }), [Rk]);
+      const qk = null !== Ek && Ek.input.inputRecorded,
+        nk = null === Ek || null === Lk ? void 0 : Ek.chapters.findLast((kk => Ek.timeline.toPosition(kk.startMs) <= Lk.positionMs));
+      return (0, Dk.jsxs)("div", {
+        ref: yk,
+        className: void 0 === jk ? "brv-player" : `brv-player ${jk}`,
         tabIndex: 0,
-        onKeyDown: ee => {
-          if (ee.target instanceof HTMLSelectElement) return;
-          if (" " === ee.key && ee.target !== ee.currentTarget && ee.target instanceof HTMLButtonElement) return;
-          const Pe = function(ee) {
+        onKeyDown: kk => {
+          if (kk.target instanceof HTMLSelectElement) return;
+          if (" " === kk.key && kk.target !== kk.currentTarget && kk.target instanceof HTMLButtonElement) return;
+          const Rk = function(kk) {
             let {
-              key: Pe,
-              shiftKey: Ne,
-              ctrlKey: Me,
-              metaKey: qe,
-              altKey: ye
-            } = ee;
-            if (Me || qe || ye) return null;
-            const Ye = Number(Pe) - 1;
-            if (/^[1-9]$/.test(Pe) && Ye < pe.length) return {
+              key: Rk,
+              shiftKey: jk,
+              ctrlKey: rk,
+              metaKey: Yk,
+              altKey: Qk
+            } = kk;
+            if (rk || Yk || Qk) return null;
+            const wk = Number(Rk) - 1;
+            if (/^[1-9]$/.test(Rk) && wk < tk.length) return {
               type: "setSpeed",
-              speed: pe[Ye]
+              speed: tk[wk]
             };
-            switch (Pe.toLowerCase()) {
+            switch (Rk.toLowerCase()) {
               case " ":
               case "k":
                 return {
@@ -2179,11 +2179,11 @@ export const modules = {
                 };
               case "arrowleft":
                 return {
-                  type: "seekBy", deltaMs: Ne ? -1e3 : -5e3
+                  type: "seekBy", deltaMs: jk ? -1e3 : -5e3
                 };
               case "arrowright":
                 return {
-                  type: "seekBy", deltaMs: Ne ? 1e3 : 5e3
+                  type: "seekBy", deltaMs: jk ? 1e3 : 5e3
                 };
               case "j":
                 return {
@@ -2203,7 +2203,7 @@ export const modules = {
                 };
               case "n":
                 return {
-                  type: "chapter", direction: Ne ? -1 : 1
+                  type: "chapter", direction: jk ? -1 : 1
                 };
               case "s":
                 return {
@@ -2220,266 +2220,266 @@ export const modules = {
               default:
                 return null
             }
-          }(ee);
-          null !== Pe && null !== Le && null !== he && (ee.preventDefault(), function(ee, Pe, Ne, Me) {
-            switch (Pe.type) {
+          }(kk);
+          null !== Rk && null !== Ek && null !== Lk && (kk.preventDefault(), function(kk, Rk, jk, rk) {
+            switch (Rk.type) {
               case "togglePlay":
-                ee.togglePlay();
+                kk.togglePlay();
                 break;
               case "seekBy":
-                ee.seekBy(Pe.deltaMs);
+                kk.seekBy(Rk.deltaMs);
                 break;
               case "stepFrame":
-                ee.stepFrame(Pe.direction);
+                kk.stepFrame(Rk.direction);
                 break;
               case "setSpeed":
-                ee.setSpeed(Pe.speed);
+                kk.setSpeed(Rk.speed);
                 break;
               case "chapter":
-                ee.goToChapter(Pe.direction);
+                kk.goToChapter(Rk.direction);
                 break;
               case "toggleSkipInactive":
-                ee.setSkipInactive(!Ne.skipInactive);
+                kk.setSkipInactive(!jk.skipInactive);
                 break;
               case "toggleFullscreen":
-                jN(Me.root);
+                Kj(rk.root);
                 break;
               case "toggleKeys":
-                Me.toggleKeys()
+                rk.toggleKeys()
             }
-          }(Le, Pe, he, {
-            root: ee.currentTarget,
-            toggleKeys: Fe
+          }(Ek, Rk, Lk, {
+            root: kk.currentTarget,
+            toggleKeys: lk
           }))
         },
-        children: [(0, ue.jsxs)("div", {
-          ref: le,
+        children: [(0, Dk.jsxs)("div", {
+          ref: ck,
           className: "brv-viewport",
           onClick: () => {
-            null === Le || void 0 === Le || Le.togglePlay()
+            null === Ek || void 0 === Ek || Ek.togglePlay()
           },
-          children: [null !== he && null !== he.notice && (0, ue.jsx)("div", {
+          children: [null !== Lk && null !== Lk.notice && (0, Dk.jsx)("div", {
             className: "brv-overlay",
-            children: Ye[he.notice]
-          }), null !== Le && de && Ze && (0, ue.jsx)(dN, {
-            controller: Le,
-            labels: Ye
+            children: wk[Lk.notice]
+          }), null !== Ek && Ik && qk && (0, Dk.jsx)(dj, {
+            controller: Ek,
+            labels: wk
           })]
-        }), null !== Le && null !== he && (0, ue.jsxs)(ue.Fragment, {
-          children: [(0, ue.jsx)(Se, {
-            controller: Le,
-            frames: Le.frames,
-            input: Le.input,
-            markers: Le.markers,
-            inactiveRanges: Le.inactiveRanges,
-            videoGaps: Le.videoGaps,
-            labels: Ye
-          }), Le.chapters.length > 1 && (0, ue.jsx)("div", {
+        }), null !== Ek && null !== Lk && (0, Dk.jsxs)(Dk.Fragment, {
+          children: [(0, Dk.jsx)(Sk, {
+            controller: Ek,
+            frames: Ek.frames,
+            input: Ek.input,
+            markers: Ek.markers,
+            inactiveRanges: Ek.inactiveRanges,
+            videoGaps: Ek.videoGaps,
+            labels: wk
+          }), Ek.chapters.length > 1 && (0, Dk.jsx)("div", {
             className: "brv-chapters",
-            children: Le.chapters.map((ee => (0, ue.jsxs)("button", {
+            children: Ek.chapters.map((kk => (0, Dk.jsxs)("button", {
               type: "button",
-              className: ee === je ? "brv-chapter brv-chapter-current" : "brv-chapter",
+              className: kk === nk ? "brv-chapter brv-chapter-current" : "brv-chapter",
               onClick: () => {
-                Le.seekToPosition(Le.timeline.toPosition(ee.startMs))
+                Ek.seekToPosition(Ek.timeline.toPosition(kk.startMs))
               },
-              children: [ee.label, " \xb7 ", Xe(ee.endMs - ee.startMs)]
-            }, ee.startMs)))
-          }), (0, ue.jsxs)("div", {
+              children: [kk.label, " \xb7 ", Bk(kk.endMs - kk.startMs)]
+            }, kk.startMs)))
+          }), (0, Dk.jsxs)("div", {
             className: "brv-controls",
-            children: [(0, ue.jsx)(ZN, {
-              label: he.playing ? Ye.pause : Ye.play,
+            children: [(0, Dk.jsx)(nj, {
+              label: Lk.playing ? wk.pause : wk.play,
               onClick: () => {
-                Le.togglePlay()
+                Ek.togglePlay()
               },
-              children: (0, ue.jsx)(FN, {
-                path: he.playing ? SN.pause : SN.play
+              children: (0, Dk.jsx)(Sj, {
+                path: Lk.playing ? qj.pause : qj.play
               })
-            }), (0, ue.jsxs)("span", {
+            }), (0, Dk.jsxs)("span", {
               className: "brv-time",
-              children: [Xe(he.positionMs), " / ", Xe(he.durationMs)]
-            }), (0, ue.jsx)("select", {
+              children: [Bk(Lk.positionMs), " / ", Bk(Lk.durationMs)]
+            }), (0, Dk.jsx)("select", {
               className: "brv-speed",
-              value: he.speed,
-              title: `${Ye.speed} (1-${pe.length})`,
-              "aria-label": Ye.speed,
-              onChange: ee => {
-                Le.setSpeed(Number(ee.target.value))
+              value: Lk.speed,
+              title: `${wk.speed} (1-${tk.length})`,
+              "aria-label": wk.speed,
+              onChange: kk => {
+                Ek.setSpeed(Number(kk.target.value))
               },
-              children: pe.map((ee => (0, ue.jsxs)("option", {
-                value: ee,
-                children: [ee, "x"]
-              }, ee)))
-            }), (0, ue.jsxs)("button", {
+              children: tk.map((kk => (0, Dk.jsxs)("option", {
+                value: kk,
+                children: [kk, "x"]
+              }, kk)))
+            }), (0, Dk.jsxs)("button", {
               type: "button",
               role: "switch",
               className: "brv-switch",
-              "aria-checked": he.skipInactive,
-              title: `${Ye.skipInactive} (S)`,
+              "aria-checked": Lk.skipInactive,
+              title: `${wk.skipInactive} (S)`,
               onClick: () => {
-                Le.setSkipInactive(!he.skipInactive)
+                Ek.setSkipInactive(!Lk.skipInactive)
               },
-              children: [(0, ue.jsx)("span", {
+              children: [(0, Dk.jsx)("span", {
                 className: "brv-switch-track",
                 "aria-hidden": !0
-              }), Ye.skipInactive]
-            }), Ze && (0, ue.jsxs)("button", {
+              }), wk.skipInactive]
+            }), qk && (0, Dk.jsxs)("button", {
               type: "button",
               role: "switch",
               className: "brv-switch",
-              "aria-checked": de,
-              title: `${Ye.keys} (I)`,
-              onClick: Fe,
-              children: [(0, ue.jsx)("span", {
+              "aria-checked": Ik,
+              title: `${wk.keys} (I)`,
+              onClick: lk,
+              children: [(0, Dk.jsx)("span", {
                 className: "brv-switch-track",
                 "aria-hidden": !0
-              }), Ye.keys]
-            }), document.fullscreenEnabled && (0, ue.jsx)(ZN, {
-              label: Ye.fullscreen,
+              }), wk.keys]
+            }), document.fullscreenEnabled && (0, Dk.jsx)(nj, {
+              label: wk.fullscreen,
               onClick: () => {
-                jN(se.current)
+                Kj(yk.current)
               },
-              children: (0, ue.jsx)(FN, {
-                path: SN.fullscreen
+              children: (0, Dk.jsx)(Sj, {
+                path: qj.fullscreen
               })
             })]
           })]
         })]
       })
     }
-    var zN = Ne(8133);
-    const WN = ["bloxd.io", window.location.hostname];
+    var pj = jk(8070);
+    const zj = ["bloxd.io", window.location.hostname];
 
-    function kN(ee) {
+    function Fj(kk) {
       let {
-        gameAnalyticsId: Pe,
-        recordingId: Ne,
-        userContext: qe,
-        autoPlay: ye
-      } = ee;
+        gameAnalyticsId: Rk,
+        recordingId: jk,
+        userContext: Yk,
+        autoPlay: Qk
+      } = kk;
       const {
-        t: Ye
-      } = (0, je.D)(), [te, le] = (0, Me.useState)({
+        t: wk
+      } = (0, nk.D)(), [Tk, ck] = (0, rk.useState)({
         status: "loading"
-      }), [se, Qe] = (0, Me.useState)(0), xe = (0, Me.useMemo)((() => function(ee) {
+      }), [yk, Uk] = (0, rk.useState)(0), Ak = (0, rk.useMemo)((() => function(kk) {
         return {
-          play: ee("studio:replayPlay"),
-          pause: ee("studio:replayPause"),
-          speed: ee("studio:replaySpeed"),
-          skipInactive: ee("studio:replaySkipIdle"),
-          fullscreen: ee("studio:replayFullscreen"),
-          tabHidden: ee("studio:replayTabHidden"),
-          videoFailed: ee("studio:replayVideoFailed"),
-          nothingToShow: ee("studio:replayNothingToShow"),
-          videoGap: ee("studio:replayVideoGap"),
-          error: ee("general:error"),
-          graphicsCrash: ee("studio:replayMarkerGraphicsCrash"),
-          death: ee("studio:replayMarkerDeath"),
-          fps: Pe => ee("studio:replayFps", {
-            fps: Pe
+          play: kk("studio:replayPlay"),
+          pause: kk("studio:replayPause"),
+          speed: kk("studio:replaySpeed"),
+          skipInactive: kk("studio:replaySkipIdle"),
+          fullscreen: kk("studio:replayFullscreen"),
+          tabHidden: kk("studio:replayTabHidden"),
+          videoFailed: kk("studio:replayVideoFailed"),
+          nothingToShow: kk("studio:replayNothingToShow"),
+          videoGap: kk("studio:replayVideoGap"),
+          error: kk("general:error"),
+          graphicsCrash: kk("studio:replayMarkerGraphicsCrash"),
+          death: kk("studio:replayMarkerDeath"),
+          fps: Rk => kk("studio:replayFps", {
+            fps: Rk
           }),
-          keys: ee("studio:replayKeys"),
-          unboundKey: Pe => ee("studio:replayUnboundKey", {
-            key: Pe
+          keys: kk("studio:replayKeys"),
+          unboundKey: Rk => kk("studio:replayUnboundKey", {
+            key: Rk
           }),
-          unboundKeys: Pe => ee("studio:replayUnboundKeys", {
-            keys: Pe
+          unboundKeys: Rk => kk("studio:replayUnboundKeys", {
+            keys: Rk
           })
         }
-      }(Ye)), [Ye]), Re = (0, Me.useMemo)((() => ({
-        resourceHosts: WN,
-        loadTelemetryChunk: De.A,
-        refreshUrls: async () => (0, De.s)(await zN.d.getReplay(qe, Pe, Ne)),
+      }(wk)), [wk]), Ck = (0, rk.useMemo)((() => ({
+        resourceHosts: zj,
+        loadTelemetryChunk: Fk.A,
+        refreshUrls: async () => (0, Fk.p)(await pj.b.getReplay(Yk, Rk, jk)),
         segmentUrls: {
-          load: async ee => (await zN.d.getReplaySegmentUrls(qe, Pe, Ne, ee, [])).videoSegments,
-          maxSequences: ve.e
+          load: async kk => (await pj.b.getReplaySegmentUrls(Yk, Rk, jk, kk, [])).videoSegments,
+          maxSequences: Zk.b
         },
         telemetryUrls: {
-          load: async ee => (await zN.d.getReplaySegmentUrls(qe, Pe, Ne, [], ee)).telemetrySegments,
-          maxSequences: ve.j
+          load: async kk => (await pj.b.getReplaySegmentUrls(Yk, Rk, jk, [], kk)).telemetrySegments,
+          maxSequences: Zk.f
         }
-      })), [Pe, Ne]);
-      return (0, Me.useEffect)((() => {
-        let ee = !1;
-        return le({
+      })), [Rk, jk]);
+      return (0, rk.useEffect)((() => {
+        let kk = !1;
+        return ck({
           status: "loading"
-        }), (0, De.E)({
-          getReplay: () => zN.d.getReplay(qe, Pe, Ne),
-          loadDomEvents: De.y,
+        }), (0, Fk.C)({
+          getReplay: () => pj.b.getReplay(Yk, Rk, jk),
+          loadDomEvents: Fk.w,
           onPreparing: () => {
-            le({
+            ck({
               status: "preparing"
             })
           },
-          wait: ee => new Promise((Pe => {
-            setTimeout(Pe, ee)
+          wait: kk => new Promise((Rk => {
+            setTimeout(Rk, kk)
           })),
-          isCancelled: () => ee
-        }).then((Pe => {
-          if (!ee && null !== Pe) {
-            const ee = (0, De.v)(Pe.replay, Pe.domEvents, (ee => Ye("studio:replayVisit", {
-              number: ee
+          isCancelled: () => kk
+        }).then((Rk => {
+          if (!kk && null !== Rk) {
+            const kk = (0, Fk.s)(Rk.replay, Rk.domEvents, (kk => wk("studio:replayVisit", {
+              number: kk
             })));
-            le({
+            ck({
               status: "loaded",
-              value: ee
+              value: kk
             })
           }
-        })).catch((Pe => {
-          console.error("Failed to load studio replay", Pe), ee || le({
+        })).catch((Rk => {
+          console.error("Failed to load studio replay", Rk), kk || ck({
             status: "error",
-            message: (0, De.l)(Pe, Ye("studio:replayLoadFailed"))
+            message: (0, Fk.l)(Rk, wk("studio:replayLoadFailed"))
           })
         })), () => {
-          ee = !0
+          kk = !0
         }
-      }), [Pe, Ne, se]), "loading" === te.status ? (0, ue.jsx)("div", {
+      }), [Rk, jk, yk]), "loading" === Tk.status ? (0, Dk.jsx)("div", {
         className: "StudioReplaysMessage",
-        children: (0, ue.jsx)(ze.b, {})
-      }) : "preparing" === te.status ? (0, ue.jsxs)("div", {
+        children: (0, Dk.jsx)(ak.c, {})
+      }) : "preparing" === Tk.status ? (0, Dk.jsxs)("div", {
         className: "StudioReplaysMessage",
-        children: [(0, ue.jsx)(ze.b, {}), Ye("studio:replayPreparing")]
-      }) : "error" === te.status ? (0, ue.jsxs)("div", {
+        children: [(0, Dk.jsx)(ak.c, {}), wk("studio:replayPreparing")]
+      }) : "error" === Tk.status ? (0, Dk.jsxs)("div", {
         className: "StudioReplaysMessage",
-        children: [te.message, (0, ue.jsx)(We.Z, {
+        children: [Tk.message, (0, Dk.jsx)(pk._, {
           onClick: () => {
-            Qe((ee => ee + 1))
+            Uk((kk => kk + 1))
           },
-          children: Ye("general:tryAgain")
+          children: wk("general:tryAgain")
         })]
-      }) : (0, ue.jsx)(KN, {
+      }) : (0, Dk.jsx)(aj, {
         className: "StudioReplayPlayer",
-        data: te.value,
-        labels: xe,
-        options: Re,
-        autoPlay: ye || se > 0
+        data: Tk.value,
+        labels: Ak,
+        options: Ck,
+        autoPlay: Qk || yk > 0
       })
     }
 
-    function DN(ee) {
+    function Hj(kk) {
       let {
-        onPlay: Pe
-      } = ee;
+        onPlay: Rk
+      } = kk;
       const {
-        t: Ne
-      } = (0, je.D)();
-      return (0, ue.jsx)("button", {
+        t: jk
+      } = (0, nk.D)();
+      return (0, Dk.jsx)("button", {
         type: "button",
         className: "StudioReplayPlaceholder",
-        "aria-label": Ne("general:play"),
-        onClick: Pe,
-        children: (0, ue.jsx)("span", {
+        "aria-label": jk("general:play"),
+        onClick: Rk,
+        children: (0, Dk.jsx)("span", {
           className: "StudioReplayPlaceholderPlay",
-          children: (0, ue.jsx)(ke.b, {
+          children: (0, Dk.jsx)(zk.e, {
             name: "play"
           })
         })
       })
     }
-    var JN = Ne(1623);
-    const vN = De.R.replay,
-      pN = De.R.filters,
-      AN = De.R.endedAt,
-      nN = {
+    var Zj = jk(1606);
+    const oj = Fk.P.replay,
+      tj = Fk.P.filters,
+      Xj = Fk.P.endedAt,
+      xj = {
         newPlayers: "studio:replaysFilterNewPlayers",
         quickQuits: "studio:replaysFilterQuickQuits",
         neverMoved: "studio:replaysFilterNeverMoved",
@@ -2490,7 +2490,7 @@ export const modules = {
         chromebooks: "studio:replaysFilterChromebooks",
         errors: "studio:replaysFilterErrors"
       },
-      UN = {
+      Jj = {
         mobile: "studio:replayTagMobile",
         tablet: "studio:replayTagTablet",
         chromebook: "studio:replayTagChromebook",
@@ -2503,206 +2503,206 @@ export const modules = {
         error: "studio:replayTagError"
       };
 
-    function wN(ee) {
+    function Nj(kk) {
       let {
-        item: Pe,
-        selected: Ne,
-        onSelect: Me
-      } = ee;
+        item: Rk,
+        selected: jk,
+        onSelect: rk
+      } = kk;
       const {
-        t: qe
-      } = (0, je.D)(), Ye = (0, De.o)(Pe);
-      return (0, ue.jsxs)("button", {
+        t: Yk
+      } = (0, nk.D)(), wk = (0, Fk.n)(Rk);
+      return (0, Dk.jsxs)("button", {
         type: "button",
-        className: ye()("StudioReplayListItem", {
-          StudioReplayListItemSelected: Ne
+        className: Qk()("StudioReplayListItem", {
+          StudioReplayListItemSelected: jk
         }),
-        onClick: Me,
-        children: [(0, ue.jsxs)("div", {
+        onClick: rk,
+        children: [(0, Dk.jsxs)("div", {
           className: "StudioReplayListItemTop",
-          children: [(0, ue.jsx)("span", {
-            children: (0, De.i)(Pe.startedAtMs)
-          }), (0, ue.jsx)("span", {
+          children: [(0, Dk.jsx)("span", {
+            children: (0, Fk.k)(Rk.startedAtMs)
+          }), (0, Dk.jsx)("span", {
             className: "StudioReplayListItemDuration",
-            children: Xe(Pe.inGameDurationMs)
+            children: Bk(Rk.inGameDurationMs)
           })]
-        }), Ye.length > 0 && (0, ue.jsx)("div", {
+        }), wk.length > 0 && (0, Dk.jsx)("div", {
           className: "StudioReplayListItemTags",
-          children: Ye.map((ee => (0, ue.jsx)("span", {
-            className: ye()("StudioReplayTag", `StudioReplayTag-${ee}`),
-            children: qe(UN[ee])
-          }, ee)))
+          children: wk.map((kk => (0, Dk.jsx)("span", {
+            className: Qk()("StudioReplayTag", `StudioReplayTag-${kk}`),
+            children: Yk(Jj[kk])
+          }, kk)))
         })]
       })
     }
 
-    function EN(ee) {
+    function vj(kk) {
       let {
-        gameAnalyticsId: Pe,
-        userContext: Ne,
-        availability: Me
-      } = ee;
+        gameAnalyticsId: Rk,
+        userContext: jk,
+        availability: rk
+      } = kk;
       const {
-        t: qe
-      } = (0, je.D)();
-      return "on" === Me ? (0, ue.jsx)(TN, {
-        gameAnalyticsId: Pe,
-        userContext: Ne
-      }) : "failed" === Me ? (0, ue.jsxs)("div", {
+        t: Yk
+      } = (0, nk.D)();
+      return "on" === rk ? (0, Dk.jsx)(fj, {
+        gameAnalyticsId: Rk,
+        userContext: jk
+      }) : "failed" === rk ? (0, Dk.jsxs)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: [(0, ue.jsx)(ke.b, {
+        children: [(0, Dk.jsx)(zk.e, {
           name: "face-dizzy"
-        }), qe("studio:replaysStartFailed"), (0, ue.jsx)(We.Z, {
+        }), Yk("studio:replaysStartFailed"), (0, Dk.jsx)(pk._, {
           onClick: () => {
-            Ze.d.startNow()
+            qk.b.startNow()
           },
-          children: qe("general:tryAgain")
+          children: Yk("general:tryAgain")
         })]
-      }) : (0, ue.jsx)("div", {
+      }) : (0, Dk.jsx)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: (0, ue.jsx)(ze.b, {})
+        children: (0, Dk.jsx)(ak.c, {})
       })
     }
 
-    function TN(ee) {
-      var Pe, Ne;
+    function fj(kk) {
+      var Rk, jk;
       let {
-        gameAnalyticsId: qe,
-        userContext: Ye
-      } = ee;
+        gameAnalyticsId: Yk,
+        userContext: wk
+      } = kk;
       const {
-        t: te
-      } = (0, je.D)(), le = function(ee, Pe) {
+        t: Tk
+      } = (0, nk.D)(), ck = function(kk, Rk) {
         const {
-          t: Ne
-        } = (0, je.D)(), [qe, ye] = (0, Me.useState)({
+          t: jk
+        } = (0, nk.D)(), [Yk, Qk] = (0, rk.useState)({
           status: "loading"
         });
-        return (0, Me.useEffect)((() => {
-          let Me = !1;
-          return ye({
+        return (0, rk.useEffect)((() => {
+          let rk = !1;
+          return Qk({
             status: "loading"
-          }), zN.d.listReplays(Pe, ee).then((ee => {
-            Me || ye({
+          }), pj.b.listReplays(Rk, kk).then((kk => {
+            rk || Qk({
               status: "loaded",
-              value: ee
+              value: kk
             })
-          })).catch((ee => {
-            console.error("Failed to list studio replays", ee), Me || ye({
+          })).catch((kk => {
+            console.error("Failed to list studio replays", kk), rk || Qk({
               status: "error",
-              message: (0, De.l)(ee, Ne("studio:replaysLoadFailed"))
+              message: (0, Fk.l)(kk, jk("studio:replaysLoadFailed"))
             })
           })), () => {
-            Me = !0
+            rk = !0
           }
-        }), [ee]), qe
-      }(qe, Ye), [se, Qe] = (0, Ke.m)(), xe = (0, De.N)(se.get(pN)), Re = (0, De.J)(se.get(AN)), Le = se.get(vN), me = "loaded" === le.status ? (0, De.b)(le.value.recordings, xe, Re) : [], he = "loaded" === le.status ? (0, De.S)(le.value.recordings, me, Le) : [], He = null !== (Pe = null !== Le && void 0 !== Le ? Le : null === (Ne = he[0]) || void 0 === Ne ? void 0 : Ne.recordingId) && void 0 !== Pe ? Pe : null, [Xe, de] = (0, Me.useState)(Le), [Ve, Fe] = (0, Me.useState)(!1), Se = (0, Me.useRef)(null), Ze = (0, Me.useRef)(null !== Le), ve = (0, Me.useRef)(null);
+        }), [kk]), Yk
+      }(Yk, wk), [yk, Uk] = (0, Kk.n)(), Ak = (0, Fk.L)(yk.get(tj)), Ck = (0, Fk.I)(yk.get(Xj)), Ek = yk.get(oj), Gk = "loaded" === ck.status ? (0, Fk.d)(ck.value.recordings, Ak, Ck) : [], Lk = "loaded" === ck.status ? (0, Fk.Q)(ck.value.recordings, Gk, Ek) : [], bk = null !== (Rk = null !== Ek && void 0 !== Ek ? Ek : null === (jk = Lk[0]) || void 0 === jk ? void 0 : jk.recordingId) && void 0 !== Rk ? Rk : null, [Bk, Ik] = (0, rk.useState)(Ek), [dk, lk] = (0, rk.useState)(!1), Sk = (0, rk.useRef)(null), qk = (0, rk.useRef)(null !== Ek), Zk = (0, rk.useRef)(null);
 
-      function pe(ee) {
-        ee === Xe && ee === He || (ve.current = null, Ze.current = !0, Fe(!0), de(ee), Qe((Pe => {
-          (0, Ke.h)(Pe, vN, ee)
+      function tk(kk) {
+        kk === Bk && kk === bk || (Zk.current = null, qk.current = !0, lk(!0), Ik(kk), Uk((Rk => {
+          (0, Kk.j)(Rk, oj, kk)
         }), {
           push: !0
         }))
       }
 
-      function Ae(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        He !== Xe && (ve.current = He), Qe((Ne => {
-          (0, Ke.h)(Ne, vN, He), (0, Ke.h)(Ne, pN, (0, De.g)(ee)), Pe && (0, Ke.h)(Ne, AN, null)
+      function Xk(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        bk !== Bk && (Zk.current = bk), Uk((jk => {
+          (0, Kk.j)(jk, oj, bk), (0, Kk.j)(jk, tj, (0, Fk.j)(kk)), Rk && (0, Kk.j)(jk, Xj, null)
         }))
       }
-      if ((0, Me.useEffect)((() => {
-          null !== Le && Le !== ve.current && de(Le)
-        }), [Le]), (0, Me.useEffect)((() => {
-          Ze.current && null !== Se.current && (Ze.current = !1, Se.current.scrollIntoView({
+      if ((0, rk.useEffect)((() => {
+          null !== Ek && Ek !== Zk.current && Ik(Ek)
+        }), [Ek]), (0, rk.useEffect)((() => {
+          qk.current && null !== Sk.current && (qk.current = !1, Sk.current.scrollIntoView({
             block: "nearest",
             behavior: "smooth"
           }))
-        }), [Xe, le.status]), "loading" === le.status) return (0, ue.jsx)("div", {
+        }), [Bk, ck.status]), "loading" === ck.status) return (0, Dk.jsx)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: (0, ue.jsx)(ze.b, {})
+        children: (0, Dk.jsx)(ak.c, {})
       });
-      if ("error" === le.status) return (0, ue.jsxs)("div", {
+      if ("error" === ck.status) return (0, Dk.jsxs)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: [(0, ue.jsx)(ke.b, {
+        children: [(0, Dk.jsx)(zk.e, {
           name: "face-dizzy"
-        }), le.message]
+        }), ck.message]
       });
       const {
-        recordings: ne,
-        dailyQuota: Ue
-      } = le.value;
-      if (0 === ne.length) return (0, ue.jsxs)("div", {
+        recordings: xk,
+        dailyQuota: Jk
+      } = ck.value;
+      if (0 === xk.length) return (0, Dk.jsxs)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: [(0, ue.jsx)(ke.b, {
+        children: [(0, Dk.jsx)(zk.e, {
           name: "video"
-        }), te(0 === Ue ? "studio:replaysOff" : "studio:replaysEmpty")]
+        }), Tk(0 === Jk ? "studio:replaysOff" : "studio:replaysEmpty")]
       });
-      const we = De.Q.filter((ee => ne.some((Pe => (0, De.H)(Pe, ee))))),
-        Ee = He !== Xe;
-      return (0, ue.jsxs)("div", {
+      const Nk = Fk.N.filter((kk => xk.some((Rk => (0, Fk.G)(Rk, kk))))),
+        vk = bk !== Bk;
+      return (0, Dk.jsxs)("div", {
         className: "StudioReplaysTab",
-        children: [(0, ue.jsxs)("div", {
+        children: [(0, Dk.jsxs)("div", {
           className: "StudioReplaysToolbar",
-          children: [null !== Re && (0, ue.jsxs)(We.Z, {
+          children: [null !== Ck && (0, Dk.jsxs)(pk._, {
             active: !0,
             onClick: () => {
-              Ae(xe, !0)
+              Xk(Ak, !0)
             },
-            children: [te("studio:replaysFilterEndedAt", {
-              minutes: (0, Je.y)(Re.minute, Re.orLonger ? Re.minute : 1 / 0)
-            }), (0, ue.jsx)(ke.b, {
+            children: [Tk("studio:replaysFilterEndedAt", {
+              minutes: (0, Hk.w)(Ck.minute, Ck.orLonger ? Ck.minute : 1 / 0)
+            }), (0, Dk.jsx)(zk.e, {
               name: "xmark"
             })]
-          }), we.map((ee => (0, ue.jsx)(We.Z, {
-            active: xe.includes(ee),
+          }), Nk.map((kk => (0, Dk.jsx)(pk._, {
+            active: Ak.includes(kk),
             onClick: () => {
-              ! function(ee) {
-                Ae(xe.includes(ee) ? xe.filter((Pe => Pe !== ee)) : [...xe, ee])
-              }(ee)
+              ! function(kk) {
+                Xk(Ak.includes(kk) ? Ak.filter((Rk => Rk !== kk)) : [...Ak, kk])
+              }(kk)
             },
-            children: te(nN[ee])
-          }, ee))), Ue > 0 && (0, ue.jsx)("span", {
+            children: Tk(xj[kk])
+          }, kk))), Jk > 0 && (0, Dk.jsx)("span", {
             className: "StudioReplaysQuota",
-            children: te("studio:replaysQuota", {
-              count: Ue
+            children: Tk("studio:replaysQuota", {
+              count: Jk
             })
           })]
-        }), (0, ue.jsxs)("div", {
+        }), (0, Dk.jsxs)("div", {
           className: "StudioReplaysBody",
-          children: [(0, ue.jsxs)("div", {
+          children: [(0, Dk.jsxs)("div", {
             className: "StudioReplaysList",
-            children: [0 === me.length && (0, ue.jsxs)("div", {
+            children: [0 === Gk.length && (0, Dk.jsxs)("div", {
               className: "StudioReplaysListEmpty",
-              children: [te("studio:replaysNoMatch"), (0, ue.jsx)(We.Z, {
+              children: [Tk("studio:replaysNoMatch"), (0, Dk.jsx)(pk._, {
                 onClick: () => {
-                  Ae([], !0)
+                  Xk([], !0)
                 },
-                children: te("studio:replaysClearFilters")
+                children: Tk("studio:replaysClearFilters")
               })]
-            }), he.map((ee => (0, ue.jsx)(wN, {
-              item: ee,
-              selected: ee.recordingId === He,
+            }), Lk.map((kk => (0, Dk.jsx)(Nj, {
+              item: kk,
+              selected: kk.recordingId === bk,
               onSelect: () => {
-                pe(ee.recordingId)
+                tk(kk.recordingId)
               }
-            }, ee.recordingId)))]
-          }), null !== He && (0, ue.jsxs)(JN.e, {
+            }, kk.recordingId)))]
+          }), null !== bk && (0, Dk.jsxs)(Zj.b, {
             level: 2,
             surface: "page",
-            ref: Se,
-            className: ye()("StudioReplayViewer", {
-              StudioReplayViewerWaiting: Ee
+            ref: Sk,
+            className: Qk()("StudioReplayViewer", {
+              StudioReplayViewerWaiting: vk
             }),
-            children: [!Ee && (0, ue.jsx)(kN, {
-              gameAnalyticsId: qe,
-              recordingId: He,
-              userContext: Ye,
-              autoPlay: Ve
-            }, He), Ee && (0, ue.jsx)(DN, {
+            children: [!vk && (0, Dk.jsx)(Fj, {
+              gameAnalyticsId: Yk,
+              recordingId: bk,
+              userContext: wk,
+              autoPlay: dk
+            }, bk), vk && (0, Dk.jsx)(Hj, {
               onPlay: () => {
-                pe(He)
+                tk(bk)
               }
             })]
           })]
@@ -2712,4 +2712,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

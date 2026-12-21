@@ -1,74 +1,74 @@
 export const id = 298;
 export const ids = [298];
 export const modules = {
-  55007: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      CharacterCustomisationUI: () => FP
+  55234: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      CharacterCustomisationUI: () => SR
     });
-    var Me = Ne(64),
-      qe = Ne(3982),
-      ye = Ne(6526),
-      Ye = Ne(6483),
-      te = Ne(1458),
-      le = Ne(1464),
-      se = Ne(1373),
-      Qe = Ne.n(se),
-      xe = Ne(792),
-      Re = Ne(738),
-      Le = Ne(722),
-      me = Ne(449),
-      he = Ne(1535),
-      ue = Ne(3302),
-      He = Ne(2080),
-      Xe = Ne(4578),
-      de = Ne(7263),
-      Ve = Ne(4964),
-      Fe = Ne(2705),
-      Se = Ne(1974),
-      Ze = Ne(4155),
-      je = Ne(23),
-      Ke = Ne(55012),
-      ze = Ne(2077),
-      We = Ne(3300),
-      ke = Ne(4924),
-      De = Ne(3237),
-      Je = Ne(1874);
-    Ne(4885), Ne(38992), Ne(4971);
+    var rk = jk(76),
+      Yk = jk(4009),
+      Qk = jk(6521),
+      wk = jk(6477),
+      Tk = jk(1454),
+      ck = jk(1463),
+      yk = jk(1383),
+      Uk = jk.n(yk),
+      Ak = jk(791),
+      Ck = jk(757),
+      Ek = jk(745),
+      Gk = jk(460),
+      Lk = jk(1528),
+      Dk = jk(3284),
+      bk = jk(2082),
+      Bk = jk(4602),
+      Ik = jk(7228),
+      dk = jk(4977),
+      lk = jk(2663),
+      Sk = jk(1970),
+      qk = jk(4203),
+      nk = jk(21),
+      Kk = jk(55243),
+      ak = jk(2080),
+      pk = jk(3282),
+      zk = jk(4937),
+      Fk = jk(3228),
+      Hk = jk(1867);
+    jk(4904), jk(39173), jk(4983);
     Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI;
-    Ne(5188);
-    var ve = Ne(2742),
-      pe = Ne(4999),
-      Ae = Ne(4205),
-      ne = Ne(4628),
-      Ue = Ne(2006),
-      we = Ne(2225);
-    class Ee {
+    jk(5166);
+    var Zk = jk(2691),
+      tk = jk(5008),
+      Xk = jk(4260),
+      xk = jk(4660),
+      Jk = jk(2015),
+      Nk = jk(2220);
+    class vk {
       constructor() {
         this.slots = new Map, this.before = new Map, this.accountId = null
       }
-      moveTo(ee) {
-        null !== ee && ee !== this.accountId && (null !== this.accountId && this.slots.size > 0 && (console.warn("saved_outfits_dropped_on_account_switch", this.slots.size), this.slots.clear()), null !== this.accountId && this.before.clear(), this.accountId = ee)
+      moveTo(kk) {
+        null !== kk && kk !== this.accountId && (null !== this.accountId && this.slots.size > 0 && (console.warn("saved_outfits_dropped_on_account_switch", this.slots.size), this.slots.clear()), null !== this.accountId && this.before.clear(), this.accountId = kk)
       }
-      isFor(ee) {
-        return null === this.accountId || this.accountId === ee
+      isFor(kk) {
+        return null === this.accountId || this.accountId === kk
       }
-      overlay(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Map;
-        return ee.map(((ee, Ne) => {
-          var Me, qe;
-          return null !== (Me = null !== (qe = this.slots.get(Ne)) && void 0 !== qe ? qe : Pe.get(Ne)) && void 0 !== Me ? Me : ee
+      overlay(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Map;
+        return kk.map(((kk, jk) => {
+          var rk, Yk;
+          return null !== (rk = null !== (Yk = this.slots.get(jk)) && void 0 !== Yk ? Yk : Rk.get(jk)) && void 0 !== rk ? rk : kk
         }))
       }
     }
-    class Te extends ne.c {
+    class fk extends xk.e {
       constructor() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new Ee;
-        super("saved outfits", (async Pe => {
-          const Ne = ee.isFor(Pe.whamm),
-            Me = new Map(ee.slots),
-            qe = await Ue.c.getSavedOutfits(Pe);
-          return Ne ? ee.overlay(qe, Me) : qe
-        })), this.unsaved = ee, this.started = !1, this.sending = !1
+        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new vk;
+        super("saved outfits", (async Rk => {
+          const jk = kk.isFor(Rk.whamm),
+            rk = new Map(kk.slots),
+            Yk = await Jk.d.getSavedOutfits(Rk);
+          return jk ? kk.overlay(Yk, rk) : Yk
+        })), this.unsaved = kk, this.started = !1, this.sending = !1
       }
       ensureLoaded() {
         if (this.started) {
@@ -76,550 +76,550 @@ export const modules = {
         } else this.started = !0, this.watchAccount();
         this.refresh()
       }
-      save(ee, Pe) {
-        var Ne, Me;
-        (this.unsaved.moveTo(this.getState().accountId), this.unsaved.before.has(ee)) || this.unsaved.before.set(ee, null !== (Ne = null === (Me = this.getState().data) || void 0 === Me ? void 0 : Me[ee]) && void 0 !== Ne ? Ne : {});
-        this.unsaved.slots.set(ee, Pe), this.update((Ne => Ne.map(((Ne, Me) => Me === ee ? Pe : Ne)))), this.sending || this.sendUnsaved()
+      save(kk, Rk) {
+        var jk, rk;
+        (this.unsaved.moveTo(this.getState().accountId), this.unsaved.before.has(kk)) || this.unsaved.before.set(kk, null !== (jk = null === (rk = this.getState().data) || void 0 === rk ? void 0 : rk[kk]) && void 0 !== jk ? jk : {});
+        this.unsaved.slots.set(kk, Rk), this.update((jk => jk.map(((jk, rk) => rk === kk ? Rk : jk)))), this.sending || this.sendUnsaved()
       }
-      clear(ee) {
-        this.save(ee, {})
+      clear(kk) {
+        this.save(kk, {})
       }
       async sendUnsaved() {
         this.sending = !0;
-        let ee = !1;
+        let kk = !1;
         for (; this.unsaved.slots.size > 0;) {
-          const Ne = new Map(this.unsaved.slots);
-          let Me = this.getState().accountId;
+          const jk = new Map(this.unsaved.slots);
+          let rk = this.getState().accountId;
           try {
-            const ee = await le.userContextManager.getCurrentUserContext();
-            if (Me = ee.whamm, this.unsaved.moveTo(ee.whamm), 0 === this.unsaved.slots.size) {
+            const kk = await ck.userContextManager.getCurrentUserContext();
+            if (rk = kk.whamm, this.unsaved.moveTo(kk.whamm), 0 === this.unsaved.slots.size) {
               this.refresh();
               break
             }
             const {
-              accountId: Pe,
-              data: qe
+              accountId: Rk,
+              data: Yk
             } = this.getState();
-            let ye = qe;
-            Pe === ee.whamm && null !== ye || (ye = this.unsaved.overlay(await Ue.c.getSavedOutfits(ee)), this.refresh()), await Ue.c.setSavedOutfits(ee, ye), this.unsaved.isFor(ee.whamm) && ye.forEach(((ee, Pe) => {
-              const Me = this.unsaved.slots.get(Pe);
-              void 0 === Me || Me === Ne.get(Pe) ? this.unsaved.before.delete(Pe) : this.unsaved.before.set(Pe, ee)
+            let Qk = Yk;
+            Rk === kk.whamm && null !== Qk || (Qk = this.unsaved.overlay(await Jk.d.getSavedOutfits(kk)), this.refresh()), await Jk.d.setSavedOutfits(kk, Qk), this.unsaved.isFor(kk.whamm) && Qk.forEach(((kk, Rk) => {
+              const rk = this.unsaved.slots.get(Rk);
+              void 0 === rk || rk === jk.get(Rk) ? this.unsaved.before.delete(Rk) : this.unsaved.before.set(Rk, kk)
             }))
-          } catch (Pe) {
-            if (console.error("Failed to save outfits", Pe), this.getState().accountId === Me && [...this.unsaved.slots].every((ee => {
-                let [Pe, Me] = ee;
-                return Ne.get(Pe) === Me
+          } catch (Rk) {
+            if (console.error("Failed to save outfits", Rk), this.getState().accountId === rk && [...this.unsaved.slots].every((kk => {
+                let [Rk, rk] = kk;
+                return jk.get(Rk) === rk
               }))) {
-              const Pe = [...Ne.values()].every(de.n);
-              we.g.showMessage({
-                translationKey: Pe ? "homePage:deleteOutfitFailed" : "homePage:saveOutfitFailed"
+              const Rk = [...jk.values()].every(Ik.i);
+              Nk.e.showMessage({
+                translationKey: Rk ? "homePage:deleteOutfitFailed" : "homePage:saveOutfitFailed"
               });
-              const Me = new Map(this.unsaved.before);
-              this.unsaved.before.clear(), this.update((ee => ee.map(((ee, Pe) => {
-                var Ne;
-                return null !== (Ne = Me.get(Pe)) && void 0 !== Ne ? Ne : ee
-              })))), ee = !0
+              const rk = new Map(this.unsaved.before);
+              this.unsaved.before.clear(), this.update((kk => kk.map(((kk, Rk) => {
+                var jk;
+                return null !== (jk = rk.get(Rk)) && void 0 !== jk ? jk : kk
+              })))), kk = !0
             }
           }
-          for (const [ee, Pe] of Ne) this.unsaved.slots.get(ee) === Pe && this.unsaved.slots.delete(ee)
+          for (const [kk, Rk] of jk) this.unsaved.slots.get(kk) === Rk && this.unsaved.slots.delete(kk)
         }
-        this.sending = !1, ee && this.refresh()
+        this.sending = !1, kk && this.refresh()
       }
     }
-    const oe = new Te;
-    var ge = Ne(1834),
-      Ge = Ne(1411);
+    const ik = new fk;
+    var Vk = jk(1828),
+      sk = jk(1413);
 
-    function re(ee) {
+    function uk(kk) {
       let {
-        wornOutfit: Pe,
-        onApply: Ne
-      } = ee;
+        wornOutfit: Rk,
+        onApply: jk
+      } = kk;
       const {
-        t: qe
-      } = (0, he.D)(), {
-        accountId: ye,
-        data: Ye
-      } = (0, ne.i)(oe, !1), {
-        userContext: le
-      } = (0, te.d)();
+        t: Yk
+      } = (0, Lk.D)(), {
+        accountId: Qk,
+        data: wk
+      } = (0, xk.m)(ik, !1), {
+        userContext: ck
+      } = (0, Tk.d)();
 
-      function se(ee) {
-        var Ne;
-        (0, de.e)(null !== (Ne = oe.getState().data) && void 0 !== Ne ? Ne : [], Pe, ee) ? we.g.showMessage({
+      function yk(kk) {
+        var jk;
+        (0, Ik.b)(null !== (jk = ik.getState().data) && void 0 !== jk ? jk : [], Rk, kk) ? Nk.e.showMessage({
           translationKey: "homePage:outfitAlreadySaved"
-        }): oe.save(ee, Pe)
+        }): ik.save(kk, Rk)
       }
-      return (0, Me.useEffect)((() => {
-        oe.ensureLoaded()
-      }), []), null === Ye || ye !== le.whamm ? null : (0, Ge.jsxs)("div", {
+      return (0, rk.useEffect)((() => {
+        ik.ensureLoaded()
+      }), []), null === wk || Qk !== ck.whamm ? null : (0, sk.jsxs)("div", {
         className: "CharCustomisationGroup SavedOutfits",
-        children: [(0, Ge.jsx)("div", {
+        children: [(0, sk.jsx)("div", {
           className: "CharCustomisationGroupLabel",
-          children: qe("homePage:myOutfits")
-        }), (0, Ge.jsx)("div", {
+          children: Yk("homePage:myOutfits")
+        }), (0, sk.jsx)("div", {
           className: "CharacterPresetsGrid SavedOutfitsGrid",
-          children: Ye.map(((ee, Me) => {
-            const Ye = (0, de.n)(ee);
-            return (0, Ge.jsxs)("div", {
-              className: Qe()("SavedOutfitSlot", {
-                SavedOutfitSlotFilled: !Ye
+          children: wk.map(((kk, rk) => {
+            const wk = (0, Ik.i)(kk);
+            return (0, sk.jsxs)("div", {
+              className: Uk()("SavedOutfitSlot", {
+                SavedOutfitSlotFilled: !wk
               }),
-              children: [(0, Ge.jsxs)("div", {
-                ...(0, Se.jb)(),
-                role: Ye ? "button" : "link",
+              children: [(0, sk.jsxs)("div", {
+                ...(0, Sk.hb)(),
+                role: wk ? "button" : "link",
                 "data-pad-focusable": !0,
-                className: Qe()("CharacterPresetCard SavedOutfitCard", {
-                  SavedOutfitCardEmpty: Ye,
-                  CharacterPresetCardActive: !Ye && (0, de.g)(ee, Pe)
+                className: Uk()("CharacterPresetCard SavedOutfitCard", {
+                  SavedOutfitCardEmpty: wk,
+                  CharacterPresetCardActive: !wk && (0, Ik.e)(kk, Rk)
                 }),
                 onClick: () => {
-                  Ye ? se(Me) : Ne(ee)
+                  wk ? yk(rk) : jk(kk)
                 },
-                children: [Ye && (0, Ge.jsxs)(Ge.Fragment, {
-                  children: [(0, Ge.jsx)(Je.b, {
+                children: [wk && (0, sk.jsxs)(sk.Fragment, {
+                  children: [(0, sk.jsx)(Hk.e, {
                     name: "plus"
-                  }), qe("homePage:saveOutfit")]
-                }), !Ye && (0, Ge.jsxs)(Ge.Fragment, {
-                  children: [(0, Ge.jsx)("div", {
+                  }), Yk("homePage:saveOutfit")]
+                }), !wk && (0, sk.jsxs)(sk.Fragment, {
+                  children: [(0, sk.jsx)("div", {
                     className: "SavedOutfitCardPicture",
-                    children: (0, Ge.jsx)(Ae.e, {
-                      cosmetics: ee
+                    children: (0, sk.jsx)(Xk.d, {
+                      cosmetics: kk
                     })
-                  }), (0, Ge.jsx)(Se.Z, {
+                  }), (0, sk.jsx)(Sk._, {
                     padSecondaryLabelKey: "homePage:saveOutfit",
                     stopPropagation: !0,
                     onClick: () => {
-                      (0, de.g)(Pe, ee) || se(Me)
+                      (0, Ik.e)(Rk, kk) || yk(rk)
                     },
-                    children: qe("general:save")
+                    children: Yk("general:save")
                   })]
                 })]
-              }), !Ye && (0, Ge.jsx)("button", {
+              }), !wk && (0, sk.jsx)("button", {
                 type: "button",
                 className: "SavedOutfitDeleteButton",
                 "data-pad-destructive": !0,
-                "aria-label": qe("general:delete"),
-                title: qe("general:delete"),
+                "aria-label": Yk("general:delete"),
+                title: Yk("general:delete"),
                 onClick: () => {
-                  !async function(ee, Pe) {
-                    const Ne = await ge.NotificationProvider.showPromptPopup({
+                  !async function(kk, Rk) {
+                    const jk = await Vk.NotificationProvider.showPromptPopup({
                         title: "homePage:deleteOutfitConfirm",
                         confirmText: "general:delete",
                         cancelText: "general:cancel",
                         tone: "destructive"
                       }).getResult(),
                       {
-                        accountId: Me,
-                        data: qe
-                      } = oe.getState();
-                    !0 === Ne && Me === ye && null !== qe && (0, de.j)(qe[ee], Pe) && oe.clear(ee)
-                  }(Me, ee)
+                        accountId: rk,
+                        data: Yk
+                      } = ik.getState();
+                    !0 === jk && rk === Qk && null !== Yk && (0, Ik.g)(Yk[kk], Rk) && ik.clear(kk)
+                  }(rk, kk)
                 },
-                children: (0, Ge.jsx)(Je.b, {
+                children: (0, sk.jsx)(Hk.e, {
                   name: "trash-can"
                 })
               })]
-            }, Me)
+            }, rk)
           }))
         })]
       })
     }
-    var Be = Ne(459),
-      Ce = Ne(1838),
-      fe = Ne(3235);
+    var Pk = jk(472),
+      mk = jk(1833),
+      hk = jk(3224);
 
-    function Ie() {
-      (0, fe.o)({
+    function gk() {
+      (0, hk.u)({
         mode: "self",
         source: "characterCustomisation",
         openItem: "superRank"
       })
     }
 
-    function ie(ee) {
+    function ek(kk) {
       let {
-        KN: Pe,
-        zN: Ne,
-        missingRanks: Me,
-        playerRanks: qe,
-        canBuy: ye,
-        closePopup: Ye
-      } = ee;
+        lj: Rk,
+        Sj: jk,
+        missingRanks: rk,
+        playerRanks: Yk,
+        canBuy: Qk,
+        closePopup: wk
+      } = kk;
       const {
-        t: te
-      } = (0, he.D)(), le = (0, Ze.z)(Date.now()), se = Le.n.find((ee => qe.includes(ee.rank))), Qe = te((void 0 === se ? le : (0, Ze.s)(se.id)).nameKey), {
-        title: xe,
-        subtitle: me,
-        textOpts: ue,
-        soldRankUnlocks: He
-      } = function(ee, Pe, Ne, Me) {
-        const qe = ee.find((ee => !(0, Le.j)(Le.n, ee)));
-        if (void 0 === qe) return {
-          title: Ne.unlockWithKey,
+        t: Tk
+      } = (0, Lk.D)(), ck = (0, qk.t)(Date.now()), yk = Ek.p.find((kk => Yk.includes(kk.rank))), Uk = Tk((void 0 === yk ? ck : (0, qk.o)(yk.id)).nameKey), {
+        title: Ak,
+        subtitle: Gk,
+        textOpts: Dk,
+        soldRankUnlocks: bk
+      } = function(kk, Rk, jk, rk) {
+        const Yk = kk.find((kk => !(0, Ek.i)(Ek.p, kk)));
+        if (void 0 === Yk) return {
+          title: jk.unlockWithKey,
           soldRankUnlocks: !0
         };
-        if ("youtuber" === qe) return {
+        if ("youtuber" === Yk) return {
           title: "homePage:youtuberCape",
           subtitle: "homePage:youtuberCapeHow",
           textOpts: {
             subtitle: {
-              tierRank: Me
+              tierRank: rk
             }
           },
           soldRankUnlocks: !1
         };
-        const ye = {
-          rank: Re.g[qe].chatTag[0].str
+        const Qk = {
+          rank: Ck.l[Yk].chatTag[0].str
         };
         return {
           title: "homePage:creatorCape",
-          subtitle: Pe.some(Re.n) ? "homePage:creatorCapeOtherTier" : "homePage:creatorCapeHow",
+          subtitle: Rk.some(Ck.p) ? "homePage:creatorCapeOtherTier" : "homePage:creatorCapeHow",
           textOpts: {
-            title: ye,
+            title: Qk,
             subtitle: {
-              ...ye,
-              tierRank: Me
+              ...Qk,
+              tierRank: rk
             }
           },
           soldRankUnlocks: !1
         }
-      }(Me, qe, le, Qe), Xe = ye && He;
-      return (0, Ge.jsx)(Ce.m, {
+      }(rk, Yk, ck, Uk), Bk = Qk && bk;
+      return (0, sk.jsx)(mk.k, {
         className: "RankLockedCosmeticPopup",
-        title: xe,
-        subtitle: me,
-        textOpts: ue,
-        confirm: Xe ? {
+        title: Ak,
+        subtitle: Gk,
+        textOpts: Dk,
+        confirm: Bk ? {
           text: "general:getItNow",
           onClick: () => {
-            Ye(), Ie()
+            wk(), gk()
           }
         } : {
           text: "general:ok",
-          onClick: Ye
+          onClick: wk
         },
-        cancel: Xe ? {
+        cancel: Bk ? {
           text: "general:cancel",
-          onClick: Ye
+          onClick: wk
         } : void 0,
-        children: (0, Ge.jsx)("div", {
+        children: (0, sk.jsx)("div", {
           className: "RankLockedCosmeticPicture",
-          children: (0, Ge.jsx)(pe.b, {
-            KN: Pe,
-            zN: Ne
+          children: (0, sk.jsx)(tk.e, {
+            lj: Rk,
+            Sj: jk
           })
         })
       })
     }
-    var Oe = Ne(39067),
-      ce = Ne(4552);
+    var Wk = jk(39248),
+      Ok = jk(4580);
 
-    function ae(ee, Pe) {
-      const Ne = (0, ue.j)(ee, Pe);
-      return void 0 === (null === Ne || void 0 === Ne ? void 0 : Ne.colourGroup) ? null : `${Ne.cosmeticPack}_${ee}_${Ne.colourGroup}`
+    function Mk(kk, Rk) {
+      const jk = (0, Dk.l)(kk, Rk);
+      return void 0 === (null === jk || void 0 === jk ? void 0 : jk.colourGroup) ? null : `${jk.cosmeticPack}_${kk}_${jk.colourGroup}`
     }
 
-    function be(ee, Pe) {
-      const Ne = new Set,
-        Me = new Set,
-        qe = new Set;
-      for (const ye of Object.keys(ue.f[ee])) {
-        const Ye = ae(ee, ye);
-        null !== Ye && ((0, ce.u)(ee, ye, Pe) ? (Me.add(Ye), (0, ce.w)((0, ue.j)(ee, ye).cosmeticPack, Pe) || qe.add(Ye)) : Ne.add(Ye))
+    function kR(kk, Rk) {
+      const jk = new Set,
+        rk = new Set,
+        Yk = new Set;
+      for (const Qk of Object.keys(Dk.i[kk])) {
+        const wk = Mk(kk, Qk);
+        null !== wk && ((0, Ok.t)(kk, Qk, Rk) ? (rk.add(wk), (0, Ok.x)((0, Dk.l)(kk, Qk).cosmeticPack, Rk) || Yk.add(wk)) : jk.add(wk))
       }
-      for (const ye of Ne) Me.has(ye) && qe.add(ye);
-      return qe
+      for (const Qk of jk) rk.has(Qk) && Yk.add(Qk);
+      return Yk
     }
 
-    function eP(ee, Pe, Ne) {
-      var Me;
-      const qe = (0, ue.j)(ee, Pe);
-      if (void 0 === (null === qe || void 0 === qe ? void 0 : qe.colourGroup)) return null;
-      const ye = null === (Me = ze.d[qe.cosmeticPack].colourGroups) || void 0 === Me ? void 0 : Me[qe.colourGroup];
-      return !0 !== (null === ye || void 0 === ye ? void 0 : ye.showSwatchSelector) || Ne.has(ae(ee, Pe)) ? null : ye
+    function RR(kk, Rk, jk) {
+      var rk;
+      const Yk = (0, Dk.l)(kk, Rk);
+      if (void 0 === (null === Yk || void 0 === Yk ? void 0 : Yk.colourGroup)) return null;
+      const Qk = null === (rk = ak.c[Yk.cosmeticPack].colourGroups) || void 0 === rk ? void 0 : rk[Yk.colourGroup];
+      return !0 !== (null === Qk || void 0 === Qk ? void 0 : Qk.showSwatchSelector) || jk.has(Mk(kk, Rk)) ? null : Qk
     }
 
-    function PP(ee, Pe, Ne, Me) {
-      return !(0, ce.u)(ee, Pe, Ne) || Me && null !== (0, ce.n)(ee, Pe, Ne)
+    function jR(kk, Rk, jk, rk) {
+      return !(0, Ok.t)(kk, Rk, jk) || rk && null !== (0, Ok.k)(kk, Rk, jk)
     }
 
-    function NP(ee, Pe, Ne, Me) {
-      const qe = be(ee, Pe),
-        ye = [],
-        Ye = Object.keys(ue.f[ee]).sort(((Pe, Ne) => {
-          var Me, qe, ye, Ye;
-          return (null !== (Me = null === (qe = (0, ue.j)(ee, Pe)) || void 0 === qe ? void 0 : qe.clientIdx) && void 0 !== Me ? Me : 0) - (null !== (ye = null === (Ye = (0, ue.j)(ee, Ne)) || void 0 === Ye ? void 0 : Ye.clientIdx) && void 0 !== ye ? ye : 0)
+    function rR(kk, Rk, jk, rk) {
+      const Yk = kR(kk, Rk),
+        Qk = [],
+        wk = Object.keys(Dk.i[kk]).sort(((Rk, jk) => {
+          var rk, Yk, Qk, wk;
+          return (null !== (rk = null === (Yk = (0, Dk.l)(kk, Rk)) || void 0 === Yk ? void 0 : Yk.clientIdx) && void 0 !== rk ? rk : 0) - (null !== (Qk = null === (wk = (0, Dk.l)(kk, jk)) || void 0 === wk ? void 0 : wk.clientIdx) && void 0 !== Qk ? Qk : 0)
         }));
-      for (const le of Ye) {
-        var te;
-        if (!PP(ee, le, Pe, Ne)) continue;
-        const Ye = eP(ee, le, qe),
-          se = (0, ue.h)(le);
-        if (null === Ye || !se) {
-          ye.push({
-            zN: le,
+      for (const ck of wk) {
+        var Tk;
+        if (!jR(kk, ck, Rk, jk)) continue;
+        const wk = RR(kk, ck, Yk),
+          yk = (0, Dk.j)(ck);
+        if (null === wk || !yk) {
+          Qk.push({
+            Sj: ck,
             hasColours: !1
           });
           continue
         }
-        const Qe = (0, ze.f)(Ye.colours),
-          xe = null !== (te = Me[ae(ee, le)]) && void 0 !== te ? te : Qe;
-        (null === (0, ue.j)(ee, `${ee}_${se[0]}_${xe}`) ? Qe : xe).toString() === se[1].toString() && ye.push({
-          zN: le,
+        const Uk = (0, ak.i)(wk.colours),
+          Ak = null !== (Tk = rk[Mk(kk, ck)]) && void 0 !== Tk ? Tk : Uk;
+        (null === (0, Dk.l)(kk, `${kk}_${yk[0]}_${Ak}`) ? Uk : Ak).toString() === yk[1].toString() && Qk.push({
+          Sj: ck,
           hasColours: !0
         })
       }
-      return ye
+      return Qk
     }
-    const MP = CSS.supports("content-visibility", "auto");
+    const YR = CSS.supports("content-visibility", "auto");
 
-    function qP(ee, Pe, Ne) {
-      const qe = (0, Me.useRef)(null),
-        ye = (0, Me.useRef)(new Map),
-        Ye = (0, Me.useRef)(null),
-        te = (0, Me.useRef)(null),
-        [le, se] = (0, Me.useState)(new Set);
+    function QR(kk, Rk, jk) {
+      const Yk = (0, rk.useRef)(null),
+        Qk = (0, rk.useRef)(new Map),
+        wk = (0, rk.useRef)(null),
+        Tk = (0, rk.useRef)(null),
+        [ck, yk] = (0, rk.useState)(new Set);
 
-      function Qe() {
-        null !== te.current && (cancelAnimationFrame(te.current), te.current = null)
+      function Uk() {
+        null !== Tk.current && (cancelAnimationFrame(Tk.current), Tk.current = null)
       }
 
-      function xe(ee, Pe, Ne) {
-        if (0 === Ne) return void(te.current = null);
-        const Me = qe.current,
-          ye = Me.scrollTop;
-        Me.scrollTop += ee.getBoundingClientRect().top - Me.getBoundingClientRect().top;
-        const Ye = Me.scrollTop === ye ? Pe + 1 : 0;
-        te.current = Ye > 2 ? null : requestAnimationFrame((() => {
-          xe(ee, Ye, Ne - 1)
+      function Ak(kk, Rk, jk) {
+        if (0 === jk) return void(Tk.current = null);
+        const rk = Yk.current,
+          Qk = rk.scrollTop;
+        rk.scrollTop += kk.getBoundingClientRect().top - rk.getBoundingClientRect().top;
+        const wk = rk.scrollTop === Qk ? Rk + 1 : 0;
+        Tk.current = wk > 2 ? null : requestAnimationFrame((() => {
+          Ak(kk, wk, jk - 1)
         }))
       }
-      return (0, Me.useEffect)((() => {
-        if (MP) return;
-        const ee = new Map;
-        for (const [Ne, Me] of ye.current) ee.set(Me, Ne);
-        const Pe = new IntersectionObserver((Pe => {
-          const Ne = Pe.filter((ee => ee.isIntersecting));
-          Ne.length > 0 && se((Pe => {
-            const Me = new Set(Pe);
-            for (const qe of Ne) Me.add(ee.get(qe.target));
-            return Me
+      return (0, rk.useEffect)((() => {
+        if (YR) return;
+        const kk = new Map;
+        for (const [jk, rk] of Qk.current) kk.set(rk, jk);
+        const Rk = new IntersectionObserver((Rk => {
+          const jk = Rk.filter((kk => kk.isIntersecting));
+          jk.length > 0 && yk((Rk => {
+            const rk = new Set(Rk);
+            for (const Yk of jk) rk.add(kk.get(Yk.target));
+            return rk
           }))
         }), {
-          root: qe.current,
+          root: Yk.current,
           rootMargin: "100% 0px"
         });
-        for (const Ne of ee.keys()) Pe.observe(Ne);
+        for (const jk of kk.keys()) Rk.observe(jk);
         return () => {
-          Pe.disconnect()
+          Rk.disconnect()
         }
-      }), [ee]), (0, Me.useLayoutEffect)((() => {
-        var Me;
-        const qe = 0 === Pe.seq ? ee[0] : ee.includes(Pe.tab) ? Pe.tab : null !== (Me = Ye.current) && void 0 !== Me ? Me : ee[0];
-        Ye.current = qe, Ne(qe);
-        const te = ye.current.get(Pe.tab);
-        return 0 !== Pe.seq && te && xe(te, 0, 30), Qe
-      }), [Pe]), {
-        listRef: qe,
+      }), [kk]), (0, rk.useLayoutEffect)((() => {
+        var rk;
+        const Yk = 0 === Rk.seq ? kk[0] : kk.includes(Rk.tab) ? Rk.tab : null !== (rk = wk.current) && void 0 !== rk ? rk : kk[0];
+        wk.current = Yk, jk(Yk);
+        const Tk = Qk.current.get(Rk.tab);
+        return 0 !== Rk.seq && Tk && Ak(Tk, 0, 30), Uk
+      }), [Rk]), {
+        listRef: Yk,
         listProps: {
           onScroll: function() {
-            if (null !== te.current) return;
-            const Pe = qe.current,
-              Me = Pe.getBoundingClientRect().top,
-              le = Pe.scrollTop + Pe.clientHeight >= Pe.scrollHeight - 2;
-            let se = ee[0];
-            for (const Ne of ee) {
-              const ee = ye.current.get(Ne);
-              ee && (le || ee.getBoundingClientRect().top <= Me + 48) && (se = Ne)
+            if (null !== Tk.current) return;
+            const Rk = Yk.current,
+              rk = Rk.getBoundingClientRect().top,
+              ck = Rk.scrollTop + Rk.clientHeight >= Rk.scrollHeight - 2;
+            let yk = kk[0];
+            for (const jk of kk) {
+              const kk = Qk.current.get(jk);
+              kk && (ck || kk.getBoundingClientRect().top <= rk + 48) && (yk = jk)
             }
-            se !== Ye.current && (Ye.current = se, Ne(se))
+            yk !== wk.current && (wk.current = yk, jk(yk))
           },
-          onWheel: Qe,
-          onTouchStart: Qe,
-          onPointerDown: Qe,
-          onKeyDown: Qe
+          onWheel: Uk,
+          onTouchStart: Uk,
+          onPointerDown: Uk,
+          onKeyDown: Uk
         },
-        isSectionDrawn: ee => MP || le.has(ee),
-        sectionRef: ee => Pe => {
-          Pe ? ye.current.set(ee, Pe) : ye.current.delete(ee)
+        isSectionDrawn: kk => YR || ck.has(kk),
+        sectionRef: kk => Rk => {
+          Rk ? Qk.current.set(kk, Rk) : Qk.current.delete(kk)
         }
       }
     }
-    var yP = Ne(3309),
-      YP = Ne(4996),
-      tP = Ne(1847);
+    var wR = jk(3287),
+      TR = jk(5e3),
+      cR = jk(1842);
 
-    function lP(ee) {
+    function yR(kk) {
       let {
-        emotes: Pe,
-        equippedEmoteIds: Ne,
-        ownedPacks: Me,
-        onUpdateLoadout: qe,
-        onEmoteSelected: ye,
-        onEquipPreviewSkin: Ye
-      } = ee;
+        emotes: Rk,
+        equippedEmoteIds: jk,
+        ownedPacks: rk,
+        onUpdateLoadout: Yk,
+        onEmoteSelected: Qk,
+        onEquipPreviewSkin: wk
+      } = kk;
       const {
-        t: te
-      } = (0, he.D)(), le = new Set(Ne), se = Ne.length >= xe.j;
-      return (0, Ge.jsxs)(Ge.Fragment, {
-        children: [!1, (0, Ge.jsxs)("div", {
+        t: Tk
+      } = (0, Lk.D)(), ck = new Set(jk), yk = jk.length >= Ak.l;
+      return (0, sk.jsxs)(sk.Fragment, {
+        children: [!1, (0, sk.jsxs)("div", {
           className: "EmoteLoadoutSummary",
-          children: [(0, Ge.jsx)("span", {
+          children: [(0, sk.jsx)("span", {
             className: "EmoteLoadoutSummaryText SmallTextBold",
-            children: te("emotes:equippedCount", {
-              count: Ne.length,
-              max: xe.j
+            children: Tk("emotes:equippedCount", {
+              count: jk.length,
+              max: Ak.l
             })
-          }), (0, Ge.jsx)("span", {
+          }), (0, sk.jsx)("span", {
             className: "EmoteLoadoutSummaryHint SmallTextLight",
-            children: te("emotes:loadoutHint")
+            children: Tk("emotes:loadoutHint")
           })]
-        }), (0, Ge.jsx)("div", {
+        }), (0, sk.jsx)("div", {
           className: "CharCustomisationSectionItems",
-          children: Pe.map((ee => {
-            var Pe, Ye;
+          children: Rk.map((kk => {
+            var Rk, wk;
             let {
-              zN: xe
-            } = ee;
-            const Re = xe,
-              Le = Ne.indexOf(Re),
-              me = -1 !== Le,
-              he = (0, ce.u)("emote", Re, Me),
-              ue = he || !me && se;
-            return (0, Ge.jsxs)("div", {
-              className: Qe()("CharCustomPartWrapper", "EmoteCustomPartWrapper", {
-                SelectedCharCustomPartWrapper: me
+              Sj: Ak
+            } = kk;
+            const Ck = Ak,
+              Ek = jk.indexOf(Ck),
+              Gk = -1 !== Ek,
+              Lk = (0, Ok.t)("emote", Ck, rk),
+              Dk = Lk || !Gk && yk;
+            return (0, sk.jsxs)("div", {
+              className: Uk()("CharCustomPartWrapper", "EmoteCustomPartWrapper", {
+                SelectedCharCustomPartWrapper: Gk
               }),
               onClick: () => {
-                ye(Re)
+                Qk(Ck)
               },
-              children: [(0, Ge.jsxs)("div", {
+              children: [(0, sk.jsxs)("div", {
                 className: "CharCustomPart EmoteCustomPart",
-                children: [(0, Ge.jsx)("div", {
+                children: [(0, sk.jsx)("div", {
                   className: "EmoteCustomPartIcon",
                   style: {
-                    backgroundImage: `url(${(0,YP.g)("emote",Re)})`
+                    backgroundImage: `url(${(0,TR.f)("emote",Ck)})`
                   },
                   "aria-hidden": !0
-                }), (0, Ge.jsx)("span", {
+                }), (0, sk.jsx)("span", {
                   className: "EmoteCustomPartLabel SmallTextBold",
-                  children: null !== (Pe = null === (Ye = (0, yP.e)(Re)) || void 0 === Ye ? void 0 : Ye.displayName) && void 0 !== Pe ? Pe : Re
+                  children: null !== (Rk = null === (wk = (0, wR.j)(Ck)) || void 0 === wk ? void 0 : wk.displayName) && void 0 !== Rk ? Rk : Ck
                 })]
-              }), (0, Ge.jsxs)("div", {
+              }), (0, sk.jsxs)("div", {
                 className: "EmoteCustomPartToggleContainer",
-                children: [me && (0, Ge.jsx)("span", {
+                children: [Gk && (0, sk.jsx)("span", {
                   className: "EmoteCustomPartSlotBadge",
-                  children: Le + 1
-                }), he && (0, Ge.jsx)(Je.b, {
+                  children: Ek + 1
+                }), Lk && (0, sk.jsx)(Hk.e, {
                   name: "lock",
                   className: "LockedCosmeticIcon"
-                }), (0, Ge.jsx)(tP.i, {
-                  tooltipInner: (0, Ge.jsx)(Ge.Fragment, {
-                    children: te(me ? "general:remove" : "general:add")
+                }), (0, sk.jsx)(cR.c, {
+                  tooltipInner: (0, sk.jsx)(sk.Fragment, {
+                    children: Tk(Gk ? "general:remove" : "general:add")
                   }),
                   delayShow: 0,
                   delayHide: 0,
-                  children: (0, Ge.jsx)("div", {
-                    className: Qe()("EmoteCustomPartToggle", {
-                      EmoteCustomPartToggleDisabled: ue,
-                      EmoteCustomPartToggleEquipped: me
+                  children: (0, sk.jsx)("div", {
+                    className: Uk()("EmoteCustomPartToggle", {
+                      EmoteCustomPartToggleDisabled: Dk,
+                      EmoteCustomPartToggleEquipped: Gk
                     }),
-                    onClick: ee => {
-                      ee.stopPropagation(), ue || function(ee) {
-                        le.has(ee) ? qe(Ne.filter((Pe => Pe !== ee))) : se || qe([...Ne, ee])
-                      }(Re)
+                    onClick: kk => {
+                      kk.stopPropagation(), Dk || function(kk) {
+                        ck.has(kk) ? Yk(jk.filter((Rk => Rk !== kk))) : yk || Yk([...jk, kk])
+                      }(Ck)
                     },
-                    children: (0, Ge.jsx)(Je.b, {
-                      name: me ? "minus" : "plus",
+                    children: (0, sk.jsx)(Hk.e, {
+                      name: Gk ? "minus" : "plus",
                       "aria-hidden": !0
                     })
                   })
                 })]
               })]
-            }, Re)
+            }, Ck)
           }))
         })]
       })
     }
-    var sP = Ne(1623);
+    var UR = jk(1606);
 
-    function QP(ee) {
-      var Pe;
+    function AR(kk) {
+      var Rk;
       let {
-        KN: Ne,
-        zN: Me,
-        colourGroup: qe,
-        onPickColour: ye
-      } = ee;
-      const Ye = null === (Pe = (0, ue.h)(Me)) || void 0 === Pe ? void 0 : Pe[1].toString(),
-        te = qe.colours.map(((ee, Pe) => ({
-          colour: ee,
-          index: Pe
-        }))).sort(((ee, Pe) => ee.colour.order - Pe.colour.order));
-      return (0, Ge.jsxs)(sP.e, {
+        lj: jk,
+        Sj: rk,
+        colourGroup: Yk,
+        onPickColour: Qk
+      } = kk;
+      const wk = null === (Rk = (0, Dk.j)(rk)) || void 0 === Rk ? void 0 : Rk[1].toString(),
+        Tk = Yk.colours.map(((kk, Rk) => ({
+          colour: kk,
+          index: Rk
+        }))).sort(((kk, Rk) => kk.colour.order - Rk.colour.order));
+      return (0, sk.jsxs)(UR.b, {
         level: 3,
         size: "medium",
         surface: "panel",
         className: "CharCustomisationPiecePanel",
-        children: [(0, Ge.jsx)(Je.b, {
+        children: [(0, sk.jsx)(Hk.e, {
           className: "CharCustomisationPiecePanelIcon",
-          name: me.B[Ne]
-        }), (0, Ge.jsx)("div", {
+          name: Gk.S[jk]
+        }), (0, sk.jsx)("div", {
           className: "CharCustomisationPiecePanelColours",
-          children: te.map((ee => {
+          children: Tk.map((kk => {
             let {
-              colour: Pe,
-              index: Ne
-            } = ee;
-            return (0, Ge.jsx)("button", {
+              colour: Rk,
+              index: jk
+            } = kk;
+            return (0, sk.jsx)("button", {
               type: "button",
               "data-pad-focusable": !0,
-              "aria-label": `${Ne+1}`,
-              className: Qe()("CosmeticColorOption", {
-                CosmeticColorOptionSelected: Ye === Ne.toString()
+              "aria-label": `${jk+1}`,
+              className: Uk()("CosmeticColorOption", {
+                CosmeticColorOptionSelected: wk === jk.toString()
               }),
               style: {
-                backgroundColor: `rgb(${Pe.rbg.join(",")})`
+                backgroundColor: `rgb(${Rk.rbg.join(",")})`
               },
               onClick: () => {
-                ye(Ne)
+                Qk(jk)
               }
-            }, Pe.rbg.join())
+            }, Rk.rbg.join())
           }))
         })]
       })
     }
-    var xP = Ne(46236),
-      RP = Ne(6840);
+    var CR = jk(46392),
+      ER = jk(6816);
 
-    function LP(ee) {
+    function GR(kk) {
       let {
-        name: Pe
-      } = ee;
+        name: Rk
+      } = kk;
       const {
-        t: Ne
-      } = (0, he.D)(), {
-        clientEscMenuOptions: Me
-      } = (0, je.m)(["clientEscMenuOptions"]), qe = Me.ownCosmeticsInFirstPerson;
-      return (0, Ge.jsxs)("label", {
+        t: jk
+      } = (0, Lk.D)(), {
+        clientEscMenuOptions: rk
+      } = (0, nk.p)(["clientEscMenuOptions"]), Yk = rk.ownCosmeticsInFirstPerson;
+      return (0, sk.jsxs)("label", {
         className: "CharCustomisationFirstPersonToggle",
-        children: [Ne("general:showInFirstPerson"), (0, Ge.jsx)(RP.e, {
-          checked: (0, xP.e)(qe, Pe),
-          onChange: ee => {
-            je.d.setClientEscMenuOptions({
+        children: [jk("general:showInFirstPerson"), (0, sk.jsx)(ER.c, {
+          checked: (0, CR.f)(Yk, Rk),
+          onChange: kk => {
+            nk.c.setClientEscMenuOptions({
               ownCosmeticsInFirstPerson: {
-                ...qe,
-                [Pe]: ee.target.checked
+                ...Yk,
+                [Rk]: kk.target.checked
               }
             })
           }
         })]
       })
     }
-    var mP = Ne(4848),
-      hP = Ne(4036);
-    const uP = {
+    var LR = jk(4860),
+      DR = jk(4070);
+    const bR = {
       skin: "homePage:getTriedOnSkin",
       hat: "homePage:getTriedOnHat",
       head: "homePage:getTriedOnHead",
@@ -639,587 +639,587 @@ export const modules = {
       walk: "homePage:getTriedOnWalk"
     };
 
-    function HP(ee) {
+    function BR(kk) {
       let {
         get: {
-          kind: Pe,
-          pack: Ne
+          kind: Rk,
+          pack: jk
         }
-      } = ee;
+      } = kk;
       const {
-        t: Me
-      } = (0, he.D)();
-      return (0, Ge.jsxs)(Se.Q, {
+        t: rk
+      } = (0, Lk.D)();
+      return (0, sk.jsxs)(Sk.P, {
         className: "CharCustomisationGet",
         onClick: () => {
-          (0, mP.f)(Ne, "triedOnGet")
+          (0, LR.h)(jk, "triedOnGet")
         },
-        children: [(0, Ge.jsx)(Je.b, {
+        children: [(0, sk.jsx)(Hk.e, {
           name: "store"
-        }), "characters" === Pe ? Me("homePage:getPack", {
-          name: (0, hP.j)(Ne)
-        }) : Me(uP[Pe])]
+        }), "characters" === Rk ? rk("homePage:getPack", {
+          name: (0, DR.e)(jk)
+        }) : rk(bR[Rk])]
       })
     }
-    var XP = Ne(4558);
+    var IR = jk(4587);
 
-    function dP(ee) {
+    function dR(kk) {
       let {
-        locked: Pe,
-        children: Ne
-      } = ee;
-      return Pe ? (0, Ge.jsx)(VP, {
-        children: Ne
-      }) : Ne
+        locked: Rk,
+        children: jk
+      } = kk;
+      return Rk ? (0, sk.jsx)(lR, {
+        children: jk
+      }) : jk
     }
 
-    function VP(ee) {
-      var Pe;
+    function lR(kk) {
+      var Rk;
       let {
-        children: Ne
-      } = ee;
+        children: jk
+      } = kk;
       const {
-        t: Me
-      } = (0, he.D)(), {
-        userContext: qe
-      } = (0, te.d)(), ye = null !== (Pe = qe.dailyDrop) && void 0 !== Pe && Pe.hidden ? Me("dailyDrop:lockedFromHidden") : Me("dailyDrop:lockedFrom");
-      return (0, Ge.jsx)(tP.i, {
-        tooltipInner: (0, Ge.jsx)(Ge.Fragment, {
-          children: ye
+        t: rk
+      } = (0, Lk.D)(), {
+        userContext: Yk
+      } = (0, Tk.d)(), Qk = null !== (Rk = Yk.dailyDrop) && void 0 !== Rk && Rk.hidden ? rk("dailyDrop:lockedFromHidden") : rk("dailyDrop:lockedFrom");
+      return (0, sk.jsx)(cR.c, {
+        tooltipInner: (0, sk.jsx)(sk.Fragment, {
+          children: Qk
         }),
-        children: Ne
+        children: jk
       })
     }
-    const FP = (0, Me.memo)((function(ee) {
-      var Pe, Ne;
+    const SR = (0, rk.memo)((function(kk) {
+      var Rk, jk;
       let {
-        sections: se,
-        jump: ne,
-        onSectionShown: Ue
-      } = ee;
+        sections: yk,
+        jump: xk,
+        onSectionShown: Jk
+      } = kk;
       const {
-        t: we
-      } = (0, he.D)(), {
-        userContext: Ee,
-        isUserContextUpdating: Te
-      } = (0, te.d)(), oe = (0, qe.d)(), {
-        gameState: Ce
-      } = (0, je.m)(["gameState"]), [fe, PP] = (0, Me.useState)({}), MP = (0, Me.useRef)(fe);
-      MP.current = fe;
-      const [yP, YP] = (0, Me.useState)({}), [tP, sP] = (0, Me.useState)(null), {
-        previewEmote: RP,
-        triggerEmote: mP
-      } = (0, Ve.i)(), hP = (0, Me.useRef)(xe.p.reduce(((ee, Pe) => (ee[Pe] = (0, Xe.b)(Pe), ee)), {})), uP = (0, Me.useRef)(!1), VP = (0, Me.useRef)(null), {
-        listRef: FP,
-        listProps: SP,
-        isSectionDrawn: ZP,
-        sectionRef: jP
-      } = qP(se, ne, Ue), [KP, zP] = (0, Me.useState)(!1), WP = (0, Me.useRef)(RP);
-      WP.current = RP;
-      const kP = (0, Me.useRef)(null),
-        DP = (0, Me.useRef)(null);
+        t: Nk
+      } = (0, Lk.D)(), {
+        userContext: vk,
+        isUserContextUpdating: fk
+      } = (0, Tk.d)(), ik = (0, Yk.b)(), {
+        gameState: mk
+      } = (0, nk.p)(["gameState"]), [hk, jR] = (0, rk.useState)({}), YR = (0, rk.useRef)(hk);
+      YR.current = hk;
+      const [wR, TR] = (0, rk.useState)({}), [cR, UR] = (0, rk.useState)(null), {
+        previewEmote: ER,
+        triggerEmote: LR
+      } = (0, dk.g)(), DR = (0, rk.useRef)(Ak.u.reduce(((kk, Rk) => (kk[Rk] = (0, Bk.c)(Rk), kk)), {})), bR = (0, rk.useRef)(!1), lR = (0, rk.useRef)(null), {
+        listRef: SR,
+        listProps: qR,
+        isSectionDrawn: nR,
+        sectionRef: KR
+      } = QR(yk, xk, Jk), [aR, pR] = (0, rk.useState)(!1), zR = (0, rk.useRef)(ER);
+      zR.current = ER;
+      const FR = (0, rk.useRef)(null),
+        HR = (0, rk.useRef)(null);
 
-      function JP() {
-        null !== kP.current && (clearTimeout(kP.current), kP.current = null);
-        const ee = DP.current;
-        null !== ee && (DP.current = null, (0, Oe.c)(Ee, [
-          ["emote", ee]
+      function ZR() {
+        null !== FR.current && (clearTimeout(FR.current), FR.current = null);
+        const kk = HR.current;
+        null !== kk && (HR.current = null, (0, Wk.c)(vk, [
+          ["emote", kk]
         ]))
       }
 
-      function vP(ee, Pe, Ne) {
-        var Me;
-        hP.current = {
-          ...hP.current,
-          [ee]: Pe
-        }, oe(), Ne && (0, Oe.c)(Ee, [
-          [ee, Pe]
+      function oR(kk, Rk, jk) {
+        var rk;
+        DR.current = {
+          ...DR.current,
+          [kk]: Rk
+        }, ik(), jk && (0, Wk.c)(vk, [
+          [kk, Rk]
         ]);
-        const qe = (0, ue.h)(Pe),
-          ye = ae(ee, Pe);
-        qe && null !== ye && YP((ee => ({
-          ...ee,
-          [ye]: parseInt(qe[1])
-        }))), null !== (Me = VP.current) && void 0 !== Me && Me.isReady() && VP.current.updateCosmetic(ee, Pe)
+        const Yk = (0, Dk.j)(Rk),
+          Qk = Mk(kk, Rk);
+        Yk && null !== Qk && TR((kk => ({
+          ...kk,
+          [Qk]: parseInt(Yk[1])
+        }))), null !== (rk = lR.current) && void 0 !== rk && rk.isReady() && lR.current.updateCosmetic(kk, Rk)
       }
 
-      function pP(ee) {
-        PP((Pe => {
-          const Ne = {
-            ...Pe
+      function tR(kk) {
+        jR((Rk => {
+          const jk = {
+            ...Rk
           };
-          return delete Ne[ee], Ne
+          return delete jk[kk], jk
         }))
       }
 
-      function AP(ee) {
-        Object.keys(fe).length > 0 && PP({});
-        const Pe = (0, ce.m)(ee, hP.current, nP, wP);
-        for (const [Ne, Me] of Pe) vP(Ne, Me, !1);
-        Pe.length > 0 && (0, Oe.c)(Ee, Pe)
-      }(0, Fe.d)("cosmeticsUpdated", (ee => {
-        let Pe = !1;
+      function XR(kk) {
+        Object.keys(hk).length > 0 && jR({});
+        const Rk = (0, Ok.j)(kk, DR.current, xR, NR);
+        for (const [jk, rk] of Rk) oR(jk, rk, !1);
+        Rk.length > 0 && (0, Wk.c)(vk, Rk)
+      }(0, lk.d)("cosmeticsUpdated", (kk => {
+        let Rk = !1;
         for (const {
-            local: Ne,
-            KN: Me,
-            zN: qe
+            local: jk,
+            lj: rk,
+            Sj: Yk
           }
-          of ee) {
-          if (!Ne) return;
-          Pe = !0, uP.current || vP(Me, qe, !1), oe()
+          of kk) {
+          if (!jk) return;
+          Rk = !0, bR.current || oR(rk, Yk, !1), ik()
         }
-        Pe && (uP.current = !0)
-      })), (0, Me.useEffect)((() => {
-        if (!Te) {
-          for (const [ee, Pe] of Object.entries(Ee.getPlayerCosmetics())) vP(ee, Pe, !1);
-          oe()
+        Rk && (bR.current = !0)
+      })), (0, rk.useEffect)((() => {
+        if (!fk) {
+          for (const [kk, Rk] of Object.entries(vk.getPlayerCosmetics())) oR(kk, Rk, !1);
+          ik()
         }
-      }), [Te]), (0, Me.useEffect)((() => () => {
-        JP()
+      }), [fk]), (0, rk.useEffect)((() => () => {
+        ZR()
       }), []);
-      const nP = Ee.getOwnedCosmeticPacks(),
-        UP = (0, XP.d)(Ee.dailyDrop, nP),
-        wP = (ee, Pe) => (0, XP.e)(UP, ee, Pe),
-        EP = (0, ve.usePurchasesAllowed)(),
-        TP = (0, Me.useMemo)((() => {
-          const ee = new Map;
-          for (const Pe of se) "characters" !== Pe && ee.set(Pe, NP(Pe, nP, EP, yP));
-          return ee
-        }), [se, nP, EP, yP]),
-        oP = Ee.getPlayerRanks(),
-        gP = Ee === le.NULL_USER_CONTEXT ? "" : Ee.getPlayerName(),
-        GP = null !== (Pe = null !== (Ne = fe.nameColour) && void 0 !== Ne ? Ne : Ee.getPlayerCosmetics().nameColour) && void 0 !== Pe ? Pe : Re.c,
-        rP = (0, Me.useMemo)((() => ({
-          name: gP,
-          ranks: oP,
-          nameColour: GP
-        })), [gP, oP, GP]),
-        BP = Object.entries(He.e).filter((ee => {
-          let [Pe, Ne] = ee;
-          const Me = ze.d[Ne.cosmeticPack],
-            qe = (0, We.B)(Ne.cosmetics, nP) || (0, ce.z)(Ne.cosmetics, nP),
-            ye = void 0 !== (0, ce.d)(Pe);
-          return !!(Me.clientSelectable || ye || qe) && !((Me.purchasable || ye) && !qe && !EP)
+      const xR = vk.getOwnedCosmeticPacks(),
+        JR = (0, IR.d)(vk.dailyDrop, xR),
+        NR = (kk, Rk) => (0, IR.g)(JR, kk, Rk),
+        vR = (0, Zk.usePurchasesAllowed)(),
+        fR = (0, rk.useMemo)((() => {
+          const kk = new Map;
+          for (const Rk of yk) "characters" !== Rk && kk.set(Rk, rR(Rk, xR, vR, wR));
+          return kk
+        }), [yk, xR, vR, wR]),
+        iR = vk.getPlayerRanks(),
+        VR = vk === ck.NULL_USER_CONTEXT ? "" : vk.getPlayerName(),
+        sR = null !== (Rk = null !== (jk = hk.nameColour) && void 0 !== jk ? jk : vk.getPlayerCosmetics().nameColour) && void 0 !== Rk ? Rk : Ck.e,
+        uR = (0, rk.useMemo)((() => ({
+          name: VR,
+          ranks: iR,
+          nameColour: sR
+        })), [VR, iR, sR]),
+        PR = Object.entries(bk.d).filter((kk => {
+          let [Rk, jk] = kk;
+          const rk = ak.c[jk.cosmeticPack],
+            Yk = (0, pk.B)(jk.cosmetics, xR) || (0, Ok.z)(jk.cosmetics, xR),
+            Qk = void 0 !== (0, Ok.e)(Rk);
+          return !!(rk.clientSelectable || Qk || Yk) && !((rk.purchasable || Qk) && !Yk && !vR)
         })),
-        CP = "piece" === (null === tP || void 0 === tP ? void 0 : tP.kind) ? tP : null,
-        fP = null !== CP && fe[CP.KN] === CP.zN,
-        IP = null !== CP && !fP && hP.current[CP.KN] === CP.zN,
-        iP = null === CP ? null : function(ee, Pe, Ne) {
-          return eP(ee, Pe, be(ee, Ne))
-        }(CP.KN, CP.zN, nP),
-        OP = (fP || IP) && null !== iP ? CP : null,
-        cP = EP && null !== tP ? (0, ce.h)(tP, nP) : null;
+        mR = "piece" === (null === cR || void 0 === cR ? void 0 : cR.kind) ? cR : null,
+        hR = null !== mR && hk[mR.lj] === mR.Sj,
+        gR = null !== mR && !hR && DR.current[mR.lj] === mR.Sj,
+        eR = null === mR ? null : function(kk, Rk, jk) {
+          return RR(kk, Rk, kR(kk, jk))
+        }(mR.lj, mR.Sj, xR),
+        WR = (hR || gR) && null !== eR ? mR : null,
+        OR = vR && null !== cR ? (0, Ok.h)(cR, xR) : null;
 
-      function aP(ee, Pe) {
+      function MR(kk, Rk) {
         let {
-          KN: Ne,
-          zN: Me
-        } = ee;
-        const qe = `${Ne}_${(0,ue.h)(Me)[0]}_${Pe}`;
-        YP((ee => ({
-          ...ee,
-          [ae(Ne, Me)]: Pe
-        }))), sP({
+          lj: jk,
+          Sj: rk
+        } = kk;
+        const Yk = `${jk}_${(0,Dk.j)(rk)[0]}_${Rk}`;
+        TR((kk => ({
+          ...kk,
+          [Mk(jk, rk)]: Rk
+        }))), UR({
           kind: "piece",
-          KN: Ne,
-          zN: qe
-        }), ((ee, Pe) => (0, ce.u)(ee, Pe, nP) || wP(ee, Pe))(Ne, qe) ? PP((ee => ({
-          ...ee,
-          [Ne]: qe
-        }))) : (fe[Ne] && pP(Ne), vP(Ne, qe, !0))
+          lj: jk,
+          Sj: Yk
+        }), ((kk, Rk) => (0, Ok.t)(kk, Rk, xR) || NR(kk, Rk))(jk, Yk) ? jR((kk => ({
+          ...kk,
+          [jk]: Yk
+        }))) : (hk[jk] && tR(jk), oR(jk, Yk, !0))
       }
 
-      function bP(ee, Pe) {
-        let Ne = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const Me = Pe === hP.current[ee],
-          qe = fe[ee] === Pe,
-          ye = (0, ce.u)(ee, Pe, nP),
-          Ye = !ye && (0, XP.e)(UP, ee, Pe),
-          te = ye || Ye,
-          le = te || Me ? [] : function(ee, Pe, Ne) {
-            if ("cape" === ee) {
+      function kj(kk, Rk) {
+        let jk = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const rk = Rk === DR.current[kk],
+          Yk = hk[kk] === Rk,
+          Qk = (0, Ok.t)(kk, Rk, xR),
+          wk = !Qk && (0, IR.g)(JR, kk, Rk),
+          Tk = Qk || wk,
+          ck = Tk || rk ? [] : function(kk, Rk, jk) {
+            if ("cape" === kk) {
               const {
-                needsSuperRankPerks: ee,
-                rank: Me
-              } = Re.e[Pe];
-              return [...ee && !(0, Le.d)(Ne) ? [Le.q.rank] : [], ...void 0 === Me || Ne.includes(Me) ? [] : [Me]]
+                needsSuperRankPerks: kk,
+                rank: rk
+              } = Ck.j[Rk];
+              return [...kk && !(0, Ek.d)(jk) ? [Ek.s.rank] : [], ...void 0 === rk || jk.includes(rk) ? [] : [rk]]
             }
-            return "nameColour" !== ee || (0, Be.Wc)(Ne, Pe) ? [] : [Le.q.rank]
-          }(ee, Pe, oP),
-          se = 0 === le.length;
-        return (0, Ge.jsx)(dP, {
-          locked: Ye,
-          children: (0, Ge.jsxs)("div", {
+            return "nameColour" !== kk || (0, Pk.wd)(jk, Rk) ? [] : [Ek.s.rank]
+          }(kk, Rk, iR),
+          yk = 0 === ck.length;
+        return (0, sk.jsx)(dR, {
+          locked: wk,
+          children: (0, sk.jsxs)("div", {
             "data-pad-focusable": !0,
-            className: Qe()("CharCustomPartWrapper", {
-              SelectedCharCustomPartWrapper: Me && !qe,
-              TryingOnCharCustomPartWrapper: qe,
-              DisabledCharCustomPartWrapper: !se,
-              CharCustomPartWrapperProfileEffect: "profileEffect" === ee
+            className: Uk()("CharCustomPartWrapper", {
+              SelectedCharCustomPartWrapper: rk && !Yk,
+              TryingOnCharCustomPartWrapper: Yk,
+              DisabledCharCustomPartWrapper: !yk,
+              CharCustomPartWrapperProfileEffect: "profileEffect" === kk
             }),
             onClick: () => {
-              if (!se) return Ne = {
-                KN: ee,
-                zN: Pe,
-                missingRanks: le,
-                playerRanks: oP,
-                canBuy: EP
-              }, void ge.NotificationProvider.showCustomPopup({
-                body: ee => (0, Ge.jsx)(ie, {
-                  ...Ne,
-                  closePopup: ee
+              if (!yk) return jk = {
+                lj: kk,
+                Sj: Rk,
+                missingRanks: ck,
+                playerRanks: iR,
+                canBuy: vR
+              }, void Vk.NotificationProvider.showCustomPopup({
+                body: kk => (0, sk.jsx)(ek, {
+                  ...jk,
+                  closePopup: kk
                 }),
                 disableExitButton: !0
               });
-              var Ne;
-              if (sP({
+              var jk;
+              if (UR({
                   kind: "piece",
-                  KN: ee,
-                  zN: Pe
-                }), te) PP((Ne => {
-                if (Ne[ee] === Pe) {
-                  const Pe = {
-                    ...Ne
+                  lj: kk,
+                  Sj: Rk
+                }), Tk) jR((jk => {
+                if (jk[kk] === Rk) {
+                  const Rk = {
+                    ...jk
                   };
-                  return delete Pe[ee], Pe
+                  return delete Rk[kk], Rk
                 }
                 return {
-                  ...Ne,
-                  [ee]: Pe
+                  ...jk,
+                  [kk]: Rk
                 }
               }));
               else {
-                var Me;
-                if (fe[ee] && pP(ee), Pe === hP.current[ee]) return;
-                (KP || null !== (Me = VP.current) && void 0 !== Me && Me.isReady()) && vP(ee, Pe, !0)
+                var rk;
+                if (hk[kk] && tR(kk), Rk === DR.current[kk]) return;
+                (aR || null !== (rk = lR.current) && void 0 !== rk && rk.isReady()) && oR(kk, Rk, !0)
               }
             },
-            children: ["profileEffect" === ee && (0, Ge.jsx)(ke.d, {
-              profileEffect: Pe,
-              name: Ee.getPlayerName(),
-              cosmetics: Ee.getPlayerCosmetics()
-            }), "profileEffect" !== ee && (0, Ge.jsx)(pe.b, {
-              KN: ee,
-              zN: Pe
-            }), te && (0, Ge.jsx)(Je.b, {
+            children: ["profileEffect" === kk && (0, sk.jsx)(zk.b, {
+              profileEffect: Rk,
+              name: vk.getPlayerName(),
+              cosmetics: vk.getPlayerCosmetics()
+            }), "profileEffect" !== kk && (0, sk.jsx)(tk.e, {
+              lj: kk,
+              Sj: Rk
+            }), Tk && (0, sk.jsx)(Hk.e, {
               name: "lock",
               className: "LockedCosmeticIcon"
-            }), Ne && (0, Ge.jsx)(Je.b, {
+            }), jk && (0, sk.jsx)(Hk.e, {
               name: "palette",
               className: "CharCustomPartColoursIcon"
             })]
           })
-        }, Pe)
+        }, Rk)
       }
 
-      function eN() {
-        return (0, Ge.jsxs)(Ge.Fragment, {
-          children: [!1, (0, Ge.jsx)(re, {
-            wornOutfit: (0, de.p)(hP.current),
-            onApply: ee => {
-              AP(ee)
+      function Rj() {
+        return (0, sk.jsxs)(sk.Fragment, {
+          children: [!1, (0, sk.jsx)(uk, {
+            wornOutfit: (0, Ik.k)(DR.current),
+            onApply: kk => {
+              XR(kk)
             }
-          }), (0, Ge.jsx)("div", {
+          }), (0, sk.jsx)("div", {
             className: "CharacterPresetsGrid",
-            children: BP.map((ee => {
-              let [Pe, Ne] = ee;
+            children: PR.map((kk => {
+              let [Rk, jk] = kk;
               const {
-                cosmetics: Me
-              } = Ne, qe = (0, He.i)(Ne), ye = (0, ce.v)(Me, nP), Ye = !ye && function(ee, Pe) {
-                return Object.entries(Pe).some((Pe => {
-                  let [Ne, Me] = Pe;
-                  return (0, XP.e)(ee, Ne, Me)
+                cosmetics: rk
+              } = jk, Yk = (0, bk.g)(jk), Qk = (0, Ok.w)(rk, xR), wk = !Qk && function(kk, Rk) {
+                return Object.entries(Rk).some((Rk => {
+                  let [jk, rk] = Rk;
+                  return (0, IR.g)(kk, jk, rk)
                 }))
-              }(UP, Me), te = ye || Ye, le = (0, de.g)(qe, fe), se = !le && (0, de.g)(Me, hP.current);
-              return (0, Ge.jsx)(dP, {
-                locked: Ye,
-                children: (0, Ge.jsxs)("div", {
+              }(JR, rk), Tk = Qk || wk, ck = (0, Ik.e)(Yk, hk), yk = !ck && (0, Ik.e)(rk, DR.current);
+              return (0, sk.jsx)(dR, {
+                locked: wk,
+                children: (0, sk.jsxs)("div", {
                   "data-pad-focusable": !0,
-                  className: Qe()("CharacterPresetCard", {
-                    CharacterPresetCardActive: se,
-                    CharacterPresetCardTryingOn: le
+                  className: Uk()("CharacterPresetCard", {
+                    CharacterPresetCardActive: yk,
+                    CharacterPresetCardTryingOn: ck
                   }),
                   onClick: () => {
-                    sP({
+                    UR({
                       kind: "characters",
-                      setName: Pe
-                    }), te && !(0, ce.z)(Me, nP) ? function(ee) {
-                      (0, de.g)(ee, fe) ? PP({}): PP({
-                        ...ee
+                      setName: Rk
+                    }), Tk && !(0, Ok.z)(rk, xR) ? function(kk) {
+                      (0, Ik.e)(kk, hk) ? jR({}): jR({
+                        ...kk
                       })
-                    }(qe) : AP(qe)
+                    }(Yk) : XR(Yk)
                   },
-                  children: [(0, Ge.jsx)("div", {
+                  children: [(0, sk.jsx)("div", {
                     className: "CharacterPresetCardPreview",
                     style: {
-                      backgroundImage: `url(${(0,De.h)(Pe)})`
+                      backgroundImage: `url(${(0,Fk.f)(Rk)})`
                     }
-                  }), te && (0, Ge.jsx)(Je.b, {
+                  }), Tk && (0, sk.jsx)(Hk.e, {
                     name: "lock",
                     className: "LockedCosmeticIcon"
                   })]
                 })
-              }, Pe)
+              }, Rk)
             }))
-          }), BP.map((ee => {
-            let [Pe, {
-              cosmetics: Ne
-            }] = ee;
-            return (0, ce.z)(Ne, nP) && (0, Ge.jsx)("div", {
+          }), PR.map((kk => {
+            let [Rk, {
+              cosmetics: jk
+            }] = kk;
+            return (0, Ok.z)(jk, xR) && (0, sk.jsx)("div", {
               className: "CharCustomisationSectionItems",
-              children: (0, ce.b)(Ne).map((ee => {
-                let [Pe, Ne] = ee;
-                return bP(Pe, Ne)
+              children: (0, Ok.c)(jk).map((kk => {
+                let [Rk, jk] = kk;
+                return kj(Rk, jk)
               }))
-            }, Pe)
+            }, Rk)
           }))]
         })
       }
 
-      function PN(ee) {
-        return (0, Ge.jsxs)(Ge.Fragment, {
-          children: [("cape" === ee || "nameColour" === ee) && !(0, Le.d)(oP) && (0, Ge.jsxs)("div", {
+      function jj(kk) {
+        return (0, sk.jsxs)(sk.Fragment, {
+          children: [("cape" === kk || "nameColour" === kk) && !(0, Ek.d)(iR) && (0, sk.jsxs)("div", {
             className: "CharCustomisationBodyHeader",
-            children: [(0, Ge.jsx)(Ze.l, {}), we((0, Ze.z)(Date.now()).unlockWithKey), EP && (0, Ge.jsx)(Se.m, {
+            children: [(0, sk.jsx)(qk.i, {}), Nk((0, qk.t)(Date.now()).unlockWithKey), vR && (0, sk.jsx)(Sk.j, {
               onClick: () => {
-                Ie()
+                gk()
               },
-              children: we("general:getItNow")
+              children: Nk("general:getItNow")
             })]
-          }), "characters" === ee && eN(), "emote" === ee && (0, Ge.jsx)(lP, {
-            emotes: TP.get("emote"),
-            equippedEmoteIds: (0, ce.p)(hP.current.emote, nP, wP),
-            ownedPacks: nP,
-            onUpdateLoadout: ee => {
-              const Pe = (0, Xe.h)(ee);
-              var Ne;
-              hP.current = {
-                ...hP.current,
-                emote: Pe
-              }, Ee.setPlayerCosmetics("emote", Pe), oe(), Ne = Pe, DP.current = Ne, null !== kP.current && clearTimeout(kP.current), kP.current = setTimeout(JP, 350)
+          }), "characters" === kk && Rj(), "emote" === kk && (0, sk.jsx)(yR, {
+            emotes: fR.get("emote"),
+            equippedEmoteIds: (0, Ok.m)(DR.current.emote, xR, NR),
+            ownedPacks: xR,
+            onUpdateLoadout: kk => {
+              const Rk = (0, Bk.j)(kk);
+              var jk;
+              DR.current = {
+                ...DR.current,
+                emote: Rk
+              }, vk.setPlayerCosmetics("emote", Rk), ik(), jk = Rk, HR.current = jk, null !== FR.current && clearTimeout(FR.current), FR.current = setTimeout(ZR, 350)
             },
-            onEmoteSelected: ee => {
-              mP(ee), sP({
+            onEmoteSelected: kk => {
+              LR(kk), UR({
                 kind: "piece",
-                KN: "emote",
-                zN: ee
+                lj: "emote",
+                Sj: kk
               })
             },
             onEquipPreviewSkin: () => {
-              ! function(ee, Pe) {
-                for (const Ne of xe.p)(0, He.k)(Ne) && ee(Ne, "skin" === Ne ? "skin_preview" : `${Ne}_none`, !1);
-                Pe()
-              }(vP, oe)
+              ! function(kk, Rk) {
+                for (const jk of Ak.u)(0, bk.i)(jk) && kk(jk, "skin" === jk ? "skin_preview" : `${jk}_none`, !1);
+                Rk()
+              }(oR, ik)
             }
-          }), "characters" !== ee && "emote" !== ee && (Pe = ee, (0, Ge.jsxs)(Ge.Fragment, {
-            children: [!1, (0, Ge.jsx)("div", {
-              className: Qe()("CharCustomisationSectionItems", {
-                CharCustomisationSectionItemsWide: "profileEffect" === Pe
+          }), "characters" !== kk && "emote" !== kk && (Rk = kk, (0, sk.jsxs)(sk.Fragment, {
+            children: [!1, (0, sk.jsx)("div", {
+              className: Uk()("CharCustomisationSectionItems", {
+                CharCustomisationSectionItemsWide: "profileEffect" === Rk
               }),
-              children: TP.get(Pe).map((ee => {
+              children: fR.get(Rk).map((kk => {
                 let {
-                  zN: Ne,
-                  hasColours: Me
-                } = ee;
-                return bP(Pe, Ne, Me)
+                  Sj: jk,
+                  hasColours: rk
+                } = kk;
+                return kj(Rk, jk, rk)
               }))
             })]
           }))]
         });
-        var Pe
+        var Rk
       }
-      return (0, Ge.jsx)("div", {
+      return (0, sk.jsx)("div", {
         className: "CharCustomisationBody",
-        children: (0, Ge.jsxs)("div", {
+        children: (0, sk.jsxs)("div", {
           className: "CharCustomisationBodyInner",
-          children: [(0, Ge.jsxs)("div", {
+          children: [(0, sk.jsxs)("div", {
             className: "CharCustomisationPreviewColumn",
-            children: [KP && (0, Ge.jsx)("div", {
+            children: [aR && (0, sk.jsx)("div", {
               className: "CharCustomisationPreview CharCustomisationPreviewFallback",
-              children: (0, Ge.jsx)(Ae.e, {
+              children: (0, sk.jsx)(Xk.d, {
                 cosmetics: {
-                  ...hP.current,
-                  ...fe
+                  ...DR.current,
+                  ...hk
                 }
               })
-            }), !KP && (0, Ge.jsx)(Ke.CharacterPreview, {
-              ref: VP,
-              forcedCosmetics: fe,
-              zx: RP.id,
-              emotePlaySeq: RP.seq,
-              nametag: rP,
-              AN: !0,
-              loadingOutfit: Ee.getPlayerCosmetics(),
+            }), !aR && (0, sk.jsx)(Kk.CharacterPreview, {
+              ref: lR,
+              forcedCosmetics: hk,
+              UA: ER.id,
+              emotePlaySeq: ER.seq,
+              nametag: uR,
+              OR: !0,
+              loadingOutfit: vk.getPlayerCosmetics(),
               onReady: () => {
-                for (const ee of xe.p) vP(ee, hP.current[ee], !1)
+                for (const kk of Ak.u) oR(kk, DR.current[kk], !1)
               },
-              onDrawn: ee => {
-                var Pe, Ne;
-                const Me = null === (Pe = VP.current) || void 0 === Pe || null === (Ne = Pe.getDevTools()) || void 0 === Ne ? void 0 : Ne.canvas(),
-                  qe = (ee, Pe) => 0 === Object.keys(MP.current).length && JSON.stringify(Ee.getPlayerCosmetics()) === ee && WP.current.seq === Pe.seq && null === WP.current.id,
-                  te = JSON.stringify(Ee.getPlayerCosmetics()),
-                  le = WP.current;
-                if (!ye.j || !ee || void 0 === Me || !qe(te, le)) return;
-                const se = (0, Ye.g)(Ee),
-                  Qe = VP.current.hideNametag();
-                (0, Ye.e)(Me, se, (() => qe(te, le))).catch((ee => {
-                  console.warn("[loading-character] couldn't keep your picture from Customise", ee)
-                })).finally(Qe)
+              onDrawn: kk => {
+                var Rk, jk;
+                const rk = null === (Rk = lR.current) || void 0 === Rk || null === (jk = Rk.getDevTools()) || void 0 === jk ? void 0 : jk.canvas(),
+                  Yk = (kk, Rk) => 0 === Object.keys(YR.current).length && JSON.stringify(vk.getPlayerCosmetics()) === kk && zR.current.seq === Rk.seq && null === zR.current.id,
+                  Tk = JSON.stringify(vk.getPlayerCosmetics()),
+                  ck = zR.current;
+                if (!Qk.n || !kk || void 0 === rk || !Yk(Tk, ck)) return;
+                const yk = (0, wk.g)(vk),
+                  Uk = lR.current.hideNametag();
+                (0, wk.e)(rk, yk, (() => Yk(Tk, ck))).catch((kk => {
+                  console.warn("[loading-character] couldn't keep your picture from Customise", kk)
+                })).finally(Uk)
               },
               onSetupFailed: () => {
-                zP(!0)
+                pR(!0)
               }
-            }), null !== OP && (0, Ge.jsx)(QP, {
-              KN: OP.KN,
-              zN: OP.zN,
-              colourGroup: iP,
-              onPickColour: ee => {
-                aP(OP, ee)
+            }), null !== WR && (0, sk.jsx)(AR, {
+              lj: WR.lj,
+              Sj: WR.Sj,
+              colourGroup: eR,
+              onPickColour: kk => {
+                MR(WR, kk)
               }
-            }), null !== cP && (0, Ge.jsx)("div", {
+            }), null !== OR && (0, sk.jsx)("div", {
               className: "CharCustomisationPreviewActions",
-              children: (0, Ge.jsx)(HP, {
-                get: cP
+              children: (0, sk.jsx)(BR, {
+                get: OR
               })
             })]
-          }), (0, Ge.jsx)("div", {
-            ref: FP,
+          }), (0, sk.jsx)("div", {
+            ref: SR,
             className: "CharCustomisPartSelectorWrapper",
-            ...SP,
-            children: se.map((ee => {
-              const Pe = (0, xP.d)(ee, hP.current);
-              return (0, Ge.jsxs)("section", {
-                ref: jP(ee),
-                className: Qe()("CharCustomisationSection", {
-                  CharCustomisationSectionPending: !ZP(ee)
+            ...qR,
+            children: yk.map((kk => {
+              const Rk = (0, CR.c)(kk, DR.current);
+              return (0, sk.jsxs)("section", {
+                ref: KR(kk),
+                className: Uk()("CharCustomisationSection", {
+                  CharCustomisationSectionPending: !nR(kk)
                 }),
-                children: [(0, Ge.jsxs)("h3", {
-                  className: Qe()("CharCustomisationSectionHeading SmallTextBold", {
-                    CharCustomisationSectionHeadingSwitch: null !== Pe
+                children: [(0, sk.jsxs)("h3", {
+                  className: Uk()("CharCustomisationSectionHeading SmallTextBold", {
+                    CharCustomisationSectionHeadingSwitch: null !== Rk
                   }),
-                  children: [(0, Ge.jsx)(Je.b, {
-                    name: me.B[ee]
-                  }), we(me.F[ee]), null !== Pe && (0, Ge.jsx)(LP, {
-                    name: Pe
+                  children: [(0, sk.jsx)(Hk.e, {
+                    name: Gk.S[kk]
+                  }), Nk(Gk.T[kk]), null !== Rk && (0, sk.jsx)(GR, {
+                    name: Rk
                   })]
-                }), ZP(ee) && PN(ee)]
-              }, ee)
+                }), nR(kk) && jj(kk)]
+              }, kk)
             }))
           })]
         })
       })
     }))
   },
-  39067: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => te,
-      f: () => Ye
+  39248: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => Tk,
+      f: () => wk
     });
-    var Me = Ne(2640),
-      qe = Ne(2006);
-    const ye = new class {
+    var rk = jk(2604),
+      Yk = jk(2015);
+    const Qk = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1, this.inFlight = Promise.resolve(!0), this.sendsInFlight = 0, this.heldWaiters = []
       }
-      save(ee, Pe) {
-        ee !== this.userContext && this.sendHeld(), this.userContext = ee;
-        for (const [Me, qe] of Pe) this.pending.set(Me, qe);
+      save(kk, Rk) {
+        kk !== this.userContext && this.sendHeld(), this.userContext = kk;
+        for (const [rk, Yk] of Rk) this.pending.set(rk, Yk);
         if (null !== this.timer) return;
-        const Ne = this.lastSentAt + 1100 - Date.now();
-        Ne <= 0 ? this.send(ee) : (this.timer = setTimeout((() => {
+        const jk = this.lastSentAt + 1100 - Date.now();
+        jk <= 0 ? this.send(kk) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), Ne), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), jk), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(ee) {
-        const Pe = Array.from(this.pending, (ee => {
-          let [Pe, Ne] = ee;
+      send(kk) {
+        const Rk = Array.from(this.pending, (kk => {
+          let [Rk, jk] = kk;
           return {
-            KN: Pe,
-            zN: Ne
+            lj: Rk,
+            Sj: jk
           }
         }));
         this.pending.clear(), this.lastSentAt = Date.now();
-        const Ne = this.heldWaiters;
+        const jk = this.heldWaiters;
         this.heldWaiters = [];
-        const Me = qe.c.updateCosmetics(ee, Pe).then((() => !0), (ee => (console.error("Failed to update cosmetics", ee), !1))),
-          ye = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
-        this.sendsInFlight++, this.inFlight = Promise.all([ye, Me]).then((ee => {
-          let [Pe, Ne] = ee;
-          return this.sendsInFlight--, Pe && Ne
-        })), this.inFlight.then((ee => {
-          for (const Pe of Ne) Pe(ee)
+        const rk = Yk.d.updateCosmetics(kk, Rk).then((() => !0), (kk => (console.error("Failed to update cosmetics", kk), !1))),
+          Qk = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
+        this.sendsInFlight++, this.inFlight = Promise.all([Qk, rk]).then((kk => {
+          let [Rk, jk] = kk;
+          return this.sendsInFlight--, Rk && jk
+        })), this.inFlight.then((kk => {
+          for (const Rk of jk) Rk(kk)
         }))
       }
       whenSaved() {
-        return null === this.timer ? this.inFlight : new Promise((ee => {
-          this.heldWaiters.push(ee)
+        return null === this.timer ? this.inFlight : new Promise((kk => {
+          this.heldWaiters.push(kk)
         }))
       }
     };
 
-    function Ye() {
-      return ye.whenSaved()
+    function wk() {
+      return Qk.whenSaved()
     }
 
-    function te(ee, Pe) {
-      for (const [Ne, Me] of Pe) ee.setPlayerCosmetics(Ne, Me);
-      if (null === Me.gameBridge.latest("connectedGame").websocketUrl) ye.save(ee, Pe);
+    function Tk(kk, Rk) {
+      for (const [jk, rk] of Rk) kk.setPlayerCosmetics(jk, rk);
+      if (null === rk.gameBridge.latest("connectedGame").websocketUrl) Qk.save(kk, Rk);
       else
-        for (const [Ne, qe] of Pe) Me.gameBridge.send("updateMyCosmetic", {
-          KN: Ne,
-          zN: qe
+        for (const [jk, Yk] of Rk) rk.gameBridge.send("updateMyCosmetic", {
+          lj: jk,
+          Sj: Yk
         })
     }
   },
-  38968: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => se,
-      d: () => le,
-      g: () => te
+  39153: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => yk,
+      e: () => ck,
+      i: () => Tk
     });
-    var Me = Ne(141);
-    const qe = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}');
-    let ye = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
-      Ye = qe;
+    var rk = jk(163);
+    const Yk = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}');
+    let Qk = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
+      wk = Yk;
     new Map, new Map, new Map;
 
-    function te(ee) {
-      var Pe;
-      return null !== (Pe = (0, Me.e)(ye, ee)) && void 0 !== Pe ? Pe : null
+    function Tk(kk) {
+      var Rk;
+      return null !== (Rk = (0, rk.b)(Qk, kk)) && void 0 !== Rk ? Rk : null
     }
 
-    function le(ee) {
-      var Pe;
-      return null !== (Pe = (0, Me.e)(Ye, ee)) && void 0 !== Pe ? Pe : null
+    function ck(kk) {
+      var Rk;
+      return null !== (Rk = (0, rk.b)(wk, kk)) && void 0 !== Rk ? Rk : null
     }
 
-    function se(ee, Pe) {
-      const Ne = ee[Pe];
-      return void 0 === Ne || null === ("pet" === Pe ? te(Ne) : le(Ne)) ? null : Ne
+    function yk(kk, Rk) {
+      const jk = kk[Rk];
+      return void 0 === jk || null === ("pet" === Rk ? Tk(jk) : ck(jk)) ? null : jk
     }
   },
-  46236: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => ye,
-      e: () => Ye
+  46392: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => Qk,
+      f: () => wk
     });
-    var Me = Ne(141),
-      qe = Ne(38968);
+    var rk = jk(163),
+      Yk = jk(39153);
 
-    function ye(ee, Pe) {
-      return "pet" === ee || "aura" === ee ? (0, qe.b)(Pe, ee) : null
+    function Qk(kk, Rk) {
+      return "pet" === kk || "aura" === kk ? (0, Yk.c)(Rk, kk) : null
     }
 
-    function Ye(ee, Pe) {
-      var Ne, ye, Ye;
-      return null !== (Ne = null !== (ye = (0, Me.e)(ee, Pe)) && void 0 !== ye ? ye : null === (Ye = (0, qe.d)(Pe)) || void 0 === Ye ? void 0 : Ye.ownInFirstPerson) && void 0 !== Ne && Ne
+    function wk(kk, Rk) {
+      var jk, Qk, wk;
+      return null !== (jk = null !== (Qk = (0, rk.b)(kk, Rk)) && void 0 !== Qk ? Qk : null === (wk = (0, Yk.e)(Rk)) || void 0 === wk ? void 0 : wk.ownInFirstPerson) && void 0 !== jk && jk
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

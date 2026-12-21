@@ -1,79 +1,79 @@
 export const id = 148;
 export const ids = [148];
 export const modules = {
-  7976: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Re
+  7920: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => Ck
     });
-    var Me = Ne(1373),
-      qe = Ne.n(Me),
-      ye = Ne(1874),
-      Ye = Ne(1982),
-      te = Ne(5186),
-      le = Ne(846),
-      se = Ne(5119),
-      Qe = Ne(6578),
-      xe = Ne(1411);
+    var rk = jk(1383),
+      Yk = jk.n(rk),
+      Qk = jk(1867),
+      wk = jk(1982),
+      Tk = jk(5161),
+      ck = jk(835),
+      yk = jk(5114),
+      Uk = jk(6556),
+      Ak = jk(1413);
 
-    function Re(ee) {
+    function Ck(kk) {
       let {
-        game: Pe
-      } = ee;
-      const Ne = (0, le.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        Me = (0, se.g)(Pe, Ne),
-        Re = (0, te.f)(Me),
-        Le = void 0 !== Re.blurhash;
-      return (0, xe.jsxs)("div", {
+        game: Rk
+      } = kk;
+      const jk = (0, ck.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        rk = (0, yk.g)(Rk, jk),
+        Ck = (0, Tk.f)(rk),
+        Ek = void 0 !== Ck.blurhash;
+      return (0, Ak.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Re.isLoading && !Le && (0, xe.jsx)(Ye.b, {
+        children: [Ck.isLoading && !Ek && (0, Ak.jsx)(wk.c, {
           loaderType: "Secondary"
-        }), !Re.failed && (null !== Re.src || Le) && (0, xe.jsx)("div", {
-          className: qe()("SchematicImage", Qe.e, {
-            SchematicImageFadeIn: Re.fadeIn && !Le
+        }), !Ck.failed && (null !== Ck.src || Ek) && (0, Ak.jsx)("div", {
+          className: Yk()("SchematicImage", Uk.g, {
+            SchematicImageFadeIn: Ck.fadeIn && !Ek
           }),
-          style: (0, Qe.c)(Re),
-          children: (0, xe.jsx)(Qe.b, {
-            image: Re
+          style: (0, Uk.f)(Ck),
+          children: (0, Ak.jsx)(Uk.b, {
+            image: Ck
           })
-        }), Re.failed && (0, xe.jsx)("div", {
+        }), Ck.failed && (0, Ak.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, xe.jsx)(ye.b, {
+          children: (0, Ak.jsx)(Qk.e, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  9660: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      default: () => Ee
+  9617: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      default: () => vk
     });
-    Ne(7968);
-    var Me = Ne(64),
-      qe = Ne(1373),
-      ye = Ne.n(qe),
-      Ye = Ne(449),
-      te = Ne(1341),
-      le = Ne(437),
-      se = Ne(1332),
-      Qe = Ne(1535),
-      xe = Ne(2006),
-      Re = Ne(6594),
-      Le = Ne(1458),
-      me = Ne(7976),
-      he = Ne(4928),
-      ue = Ne(1974),
-      He = Ne(7072),
-      Xe = Ne(7982),
-      de = Ne(1982),
-      Ve = Ne(2028),
-      Fe = Ne(7068),
-      Se = Ne(4488),
-      Ze = Ne(7991),
-      je = Ne(9505),
-      Ke = Ne(2058),
-      ze = Ne(1411);
-    const We = [{
+    jk(7911);
+    var rk = jk(76),
+      Yk = jk(1383),
+      Qk = jk.n(Yk),
+      wk = jk(460),
+      Tk = jk(1356),
+      ck = jk(446),
+      yk = jk(1348),
+      Uk = jk(1528),
+      Ak = jk(2015),
+      Ck = jk(6570),
+      Ek = jk(1454),
+      Gk = jk(7920),
+      Lk = jk(4940),
+      Dk = jk(1970),
+      bk = jk(7035),
+      Bk = jk(7922),
+      Ik = jk(1982),
+      dk = jk(2034),
+      lk = jk(7029),
+      Sk = jk(4508),
+      qk = jk(7931),
+      nk = jk(9417),
+      Kk = jk(2061),
+      ak = jk(1413);
+    const pk = [{
         scope: "customGames",
         title: "studio:leaderboardCustomGames"
       }, {
@@ -83,407 +83,407 @@ export const modules = {
         scope: "dormantGames",
         title: "studio:leaderboardDormantGames"
       }],
-      ke = 25,
-      De = "scope",
-      Je = "category",
-      ve = "customGames";
-    const pe = 7,
-      Ae = {
+      zk = 25,
+      Fk = "scope",
+      Hk = "category",
+      Zk = "customGames";
+    const tk = 7,
+      Xk = {
         playsPerDay: null,
         avgPlaytimeMinutes: null,
         retention: null
       };
 
-    function ne(ee) {
+    function xk(kk) {
       let {
-        position: Pe
-      } = ee;
-      const Ne = je.c[Pe];
-      return (0, ze.jsxs)("td", {
-        className: ye()("StudioLeaderboardPosition", {
-          StudioLeaderboardTopPosition: void 0 !== Ne,
-          [`StudioLeaderboardTopPosition${Pe}`]: void 0 !== Ne
+        position: Rk
+      } = kk;
+      const jk = nk.e[Rk];
+      return (0, ak.jsxs)("td", {
+        className: Qk()("StudioLeaderboardPosition", {
+          StudioLeaderboardTopPosition: void 0 !== jk,
+          [`StudioLeaderboardTopPosition${Rk}`]: void 0 !== jk
         }),
-        children: [void 0 !== Ne && (0, ze.jsx)("img", {
+        children: [void 0 !== jk && (0, ak.jsx)("img", {
           className: "StudioLeaderboardPositionItem",
-          src: Ne,
+          src: jk,
           alt: ""
-        }), Pe]
+        }), Rk]
       })
     }
 
-    function Ue(ee) {
+    function Jk(kk) {
       let {
-        discoverability: Pe
-      } = ee;
+        discoverability: Rk
+      } = kk;
       const {
-        playsPerDay: Ne,
-        avgPlaytimeMinutes: qe,
-        retention: ye
-      } = null === Pe ? Ae : (0, Re.l)(Pe);
-      return (0, ze.jsxs)(Me.Fragment, {
-        children: [(0, ze.jsx)("td", {
-          children: null !== Ne ? (0, Re.c)(Ne) : "-"
-        }), (0, ze.jsx)("td", {
-          children: null !== qe ? (0, Re.e)(qe) : "-"
-        }), (0, ze.jsx)("td", {
-          children: null !== ye ? (0, Re.i)(ye) : "-"
+        playsPerDay: jk,
+        avgPlaytimeMinutes: Yk,
+        retention: Qk
+      } = null === Rk ? Xk : (0, Ck.l)(Rk);
+      return (0, ak.jsxs)(rk.Fragment, {
+        children: [(0, ak.jsx)("td", {
+          children: null !== jk ? (0, Ck.b)(jk) : "-"
+        }), (0, ak.jsx)("td", {
+          children: null !== Yk ? (0, Ck.e)(Yk) : "-"
+        }), (0, ak.jsx)("td", {
+          children: null !== Qk ? (0, Ck.h)(Qk) : "-"
         })]
       })
     }
 
-    function we(ee) {
+    function Nk(kk) {
       let {
-        discoverability: Pe
-      } = ee;
-      return (0, ze.jsx)("td", {
+        discoverability: Rk
+      } = kk;
+      return (0, ak.jsx)("td", {
         className: "StudioLeaderboardEngagementScore",
-        children: void 0 !== (null === Pe || void 0 === Pe ? void 0 : Pe.engagementScore) ? (0, le.I)(Math.round(Pe.engagementScore)) : "-"
+        children: void 0 !== (null === Rk || void 0 === Rk ? void 0 : Rk.engagementScore) ? (0, ck.N)(Math.round(Rk.engagementScore)) : "-"
       })
     }
 
-    function Ee() {
-      var ee, Pe;
+    function vk() {
+      var kk, Rk;
       const {
-        t: Ne
-      } = (0, Qe.D)(), qe = (0, Ve.useNavigatePreserveSearch)(), {
-        userContext: ye,
-        isUserContextUpdating: je
-      } = (0, Le.d)(), Ae = (0, Se.m)(), [Ee, Te] = (0, Fe.m)(), oe = (ge = Ee.get(De), We.some((ee => ee.scope === ge)) ? ge : ve);
-      var ge;
-      const Ge = function(ee) {
-          return Ye.T.includes(ee) ? ee : null
-        }(Ee.get(Je)),
-        re = (0, Fe.f)(Ee.get(Fe.e)),
-        [Be, Ce] = (0, Me.useState)(null),
-        [fe, Ie] = (0, Me.useState)(!1);
+        t: jk
+      } = (0, Uk.D)(), Yk = (0, dk.useNavigatePreserveSearch)(), {
+        userContext: Qk,
+        isUserContextUpdating: nk
+      } = (0, Ek.d)(), Xk = (0, Sk.l)(), [vk, fk] = (0, lk.n)(), ik = (Vk = vk.get(Fk), pk.some((kk => kk.scope === Vk)) ? Vk : Zk);
+      var Vk;
+      const sk = function(kk) {
+          return wk.eb.includes(kk) ? kk : null
+        }(vk.get(Hk)),
+        uk = (0, lk.f)(vk.get(lk.c)),
+        [Pk, mk] = (0, rk.useState)(null),
+        [hk, gk] = (0, rk.useState)(!1);
 
-      function ie(ee) {
-        Te((Pe => {
-          (0, Fe.h)(Pe, De, ee.scope === ve ? null : ee.scope), (0, Fe.h)(Pe, Je, ee.category), (0, Fe.i)(Pe, ee.page)
+      function ek(kk) {
+        fk((Rk => {
+          (0, lk.j)(Rk, Fk, kk.scope === Zk ? null : kk.scope), (0, lk.j)(Rk, Hk, kk.category), (0, lk.l)(Rk, kk.page)
         }))
       }
-      const Oe = !je && ye.playerHasRank("developer"),
-        ce = Oe && "allGames" === oe,
-        ae = Oe && "dormantGames" === oe;
-      (0, Me.useEffect)((() => {
-        if (je) return;
-        let ee = !1;
-        return Ce(null), Ie(!1), xe.c.getPublishedGamePreviews(ye, {
+      const Wk = !nk && Qk.playerHasRank("developer"),
+        Ok = Wk && "allGames" === ik,
+        Mk = Wk && "dormantGames" === ik;
+      (0, rk.useEffect)((() => {
+        if (nk) return;
+        let kk = !1;
+        return mk(null), gk(!1), Ak.d.getPublishedGamePreviews(Qk, {
           searchQuery: null,
-          pageNumber: re,
-          pageSize: ke,
+          pageNumber: uk,
+          pageSize: zk,
           onlyFavouriteGames: !1,
           onlyOwnedGames: !1,
           onlyApprovedGames: !1,
           schematicIdsToExclude: [],
-          gameCategories: null !== Ge ? [Ge] : [],
+          gameCategories: null !== sk ? [sk] : [],
           upAndComing: !1,
-          dormantGames: ae,
+          dormantGames: Mk,
           sortByEngagementScore: !0,
-          firstPartyGameNames: ce ? se.d : void 0,
+          firstPartyGameNames: Ok ? yk.e : void 0,
           includeOwners: !0
-        }).then((Pe => {
-          ee || Ce(Pe)
-        })).catch((Pe => {
-          console.error("Failed to load the studio leaderboard", Pe), ee || Ie(!0)
+        }).then((Rk => {
+          kk || mk(Rk)
+        })).catch((Rk => {
+          console.error("Failed to load the studio leaderboard", Rk), kk || gk(!0)
         })), () => {
-          ee = !0
+          kk = !0
         }
-      }), [je, ce, ae, Ge, re, ye]);
-      const be = null !== (ee = null === Be || void 0 === Be ? void 0 : Be.results) && void 0 !== ee ? ee : null,
-        eP = function(ee, Pe, Ne) {
-          const [qe, ye] = (0, Me.useState)({}), Ye = Ne ? (null !== ee && void 0 !== ee ? ee : []).flatMap((ee => "firstPartyGame" === ee.type ? [(0, te.e)(ee.gameNameWithVariation, !0)] : [])).join(",") : "", le = (0, Me.useMemo)((() => "" === Ye ? [] : Ye.split(",")), [Ye]);
-          return (0, Me.useEffect)((() => {
-            if (0 === le.length) return void ye({});
-            let ee = !1;
-            return xe.c.getGamesByAnalyticsIds(Pe, le).then((Pe => {
-              ee || ye(Pe)
-            })).catch((ee => {
-              console.error("Failed to load first party discoverability for the studio leaderboard", ee)
+      }), [nk, Ok, Mk, sk, uk, Qk]);
+      const kR = null !== (kk = null === Pk || void 0 === Pk ? void 0 : Pk.results) && void 0 !== kk ? kk : null,
+        RR = function(kk, Rk, jk) {
+          const [Yk, Qk] = (0, rk.useState)({}), wk = jk ? (null !== kk && void 0 !== kk ? kk : []).flatMap((kk => "firstPartyGame" === kk.type ? [(0, Tk.g)(kk.gameNameWithVariation, !0)] : [])).join(",") : "", ck = (0, rk.useMemo)((() => "" === wk ? [] : wk.split(",")), [wk]);
+          return (0, rk.useEffect)((() => {
+            if (0 === ck.length) return void Qk({});
+            let kk = !1;
+            return Ak.d.getGamesByAnalyticsIds(Rk, ck).then((Rk => {
+              kk || Qk(Rk)
+            })).catch((kk => {
+              console.error("Failed to load first party discoverability for the studio leaderboard", kk)
             })), () => {
-              ee = !0
+              kk = !0
             }
-          }), [le, Pe]), qe
-        }(be, ye, Oe),
-        PP = null !== be ? function(ee, Pe, Ne, Me, qe) {
-          return ee.map(((ee, ye) => {
-            var Ye;
-            const le = Me + ye + 1;
-            if ("customGame" === ee.type) {
-              const Pe = ee.preview;
+          }), [ck, Rk]), Yk
+        }(kR, Qk, Wk),
+        jR = null !== kR ? function(kk, Rk, jk, rk, Yk) {
+          return kk.map(((kk, Qk) => {
+            var wk;
+            const ck = rk + Qk + 1;
+            if ("customGame" === kk.type) {
+              const Rk = kk.preview;
               return {
-                key: Pe.schematicId,
-                position: le,
-                thumbnail: (0, ze.jsx)(me.d, {
-                  game: Pe
+                key: Rk.schematicId,
+                position: ck,
+                thumbnail: (0, ak.jsx)(Gk.b, {
+                  game: Rk
                 }),
-                name: Pe.name,
-                owner: ee.owner,
-                category: Pe.gameCategory,
-                ccu: Pe.ccu,
-                favourites: Pe.favourites,
-                discoverability: (0, Re.n)(Pe) ? Pe : null,
-                url: (0, Ke.s)((0, te.b)(Pe.schematicId))
+                name: Rk.name,
+                owner: kk.owner,
+                category: Rk.gameCategory,
+                ccu: Rk.ccu,
+                favourites: Rk.favourites,
+                discoverability: (0, Ck.m)(Rk) ? Rk : null,
+                url: (0, Kk.n)((0, Tk.c)(Rk.schematicId))
               }
             }
-            const se = ee.gameNameWithVariation,
-              Qe = (0, te.e)(se, !0);
+            const yk = kk.gameNameWithVariation,
+              Uk = (0, Tk.g)(yk, !0);
             return {
-              key: se,
-              position: le,
-              thumbnail: (0, ze.jsx)(Ze.d, {
-                game: se
+              key: yk,
+              position: ck,
+              thumbnail: (0, ak.jsx)(qk.e, {
+                game: yk
               }),
-              name: (0, Ke.q)(se, qe),
+              name: (0, Kk.l)(yk, Yk),
               owner: null,
-              category: (0, Ke.i)(se),
-              ccu: (0, Se.c)(se, Pe),
+              category: (0, Kk.h)(yk),
+              ccu: (0, Sk.c)(yk, Rk),
               favourites: null,
-              discoverability: null !== (Ye = Ne[Qe]) && void 0 !== Ye ? Ye : null,
-              url: (0, Ke.s)(Qe)
+              discoverability: null !== (wk = jk[Uk]) && void 0 !== wk ? wk : null,
+              url: (0, Kk.n)(Uk)
             }
           }))
-        }(be, Ae, eP, (re - 1) * ke, Ne) : [],
-        NP = !fe && null === Be,
-        MP = !NP && !fe && 0 === PP.length,
-        qP = null !== (Pe = null === Be || void 0 === Be ? void 0 : Be.totalPages) && void 0 !== Pe ? Pe : 1;
-      return (0, ze.jsxs)("div", {
+        }(kR, Xk, RR, (uk - 1) * zk, jk) : [],
+        rR = !hk && null === Pk,
+        YR = !rR && !hk && 0 === jR.length,
+        QR = null !== (Rk = null === Pk || void 0 === Pk ? void 0 : Pk.totalPages) && void 0 !== Rk ? Rk : 1;
+      return (0, ak.jsxs)("div", {
         className: "StudioPage StudioLeaderboard",
-        children: [(0, ze.jsx)("div", {
+        children: [(0, ak.jsx)("div", {
           className: "StudioPageHeader",
-          children: (0, ze.jsx)("h1", {
+          children: (0, ak.jsx)("h1", {
             className: "StudioPageTitle",
-            children: Ne("studio:leaderboard")
+            children: jk("studio:leaderboard")
           })
-        }), (0, ze.jsxs)("div", {
+        }), (0, ak.jsxs)("div", {
           className: "StudioLeaderboardBanner",
-          children: [!ae && (0, ze.jsx)("div", {
-            children: Ne("studio:leaderboardBanner")
-          }), ae && (0, ze.jsx)("div", {
-            children: Ne("studio:leaderboardDormantBanner")
-          }), (0, ze.jsx)("div", {
-            children: Ne("studio:leaderboardMetricsBanner", {
-              days: pe
+          children: [!Mk && (0, ak.jsx)("div", {
+            children: jk("studio:leaderboardBanner")
+          }), Mk && (0, ak.jsx)("div", {
+            children: jk("studio:leaderboardDormantBanner")
+          }), (0, ak.jsx)("div", {
+            children: jk("studio:leaderboardMetricsBanner", {
+              days: tk
             })
           })]
-        }), Oe && (0, ze.jsx)("div", {
+        }), Wk && (0, ak.jsx)("div", {
           className: "StudioLeaderboardScopes",
-          children: We.map((ee => (0, ze.jsx)(ue.Z, {
-            active: oe === ee.scope,
+          children: pk.map((kk => (0, ak.jsx)(Dk._, {
+            active: ik === kk.scope,
             onClick: () => {
-              ie({
-                scope: ee.scope,
-                category: Ge,
+              ek({
+                scope: kk.scope,
+                category: sk,
                 page: 1
               })
             },
-            children: Ne(ee.title)
-          }, ee.scope)))
-        }), (0, ze.jsxs)("div", {
+            children: jk(kk.title)
+          }, kk.scope)))
+        }), (0, ak.jsxs)("div", {
           className: "StudioLeaderboardCategories",
-          children: [(0, ze.jsx)(ue.Z, {
-            active: null === Ge,
+          children: [(0, ak.jsx)(Dk._, {
+            active: null === sk,
             onClick: () => {
-              ie({
-                scope: oe,
+              ek({
+                scope: ik,
                 category: null,
                 page: 1
               })
             },
-            children: Ne("studio:leaderboardAllCategories")
-          }), Ye.T.map((ee => (0, ze.jsx)(ue.Z, {
-            active: Ge === ee,
+            children: jk("studio:leaderboardAllCategories")
+          }), wk.eb.map((kk => (0, ak.jsx)(Dk._, {
+            active: sk === kk,
             onClick: () => {
-              ie({
-                scope: oe,
-                category: ee,
+              ek({
+                scope: ik,
+                category: kk,
                 page: 1
               })
             },
-            children: (0, Ye.gb)(ee)
-          }, ee)))]
-        }), NP && (0, ze.jsx)("div", {
+            children: (0, wk.sb)(kk)
+          }, kk)))]
+        }), rR && (0, ak.jsx)("div", {
           className: "StudioPageLoader AnimFadeIn",
-          children: (0, ze.jsx)(de.b, {})
-        }), fe && (0, ze.jsx)("div", {
+          children: (0, ak.jsx)(Ik.c, {})
+        }), hk && (0, ak.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: Ne("studio:failedToLoadLeaderboard")
-        }), MP && (0, ze.jsx)("div", {
+          children: jk("studio:failedToLoadLeaderboard")
+        }), YR && (0, ak.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: Ne("studio:leaderboardEmpty")
-        }), !NP && !fe && !MP && (0, ze.jsx)("div", {
+          children: jk("studio:leaderboardEmpty")
+        }), !rR && !hk && !YR && (0, ak.jsx)("div", {
           className: "StudioLeaderboardTableScroll AnimFadeIn",
-          children: (0, ze.jsx)(Xe.b, {
+          children: (0, ak.jsx)(Bk.e, {
             className: "StudioTable",
             columns: [{
               key: "position",
               header: "#"
             }, {
               key: "game",
-              header: Ne("general:game")
+              header: jk("general:game")
             }, {
               key: "owner",
-              header: Ne("general:owner")
-            }, ...null === Ge ? [{
+              header: jk("general:owner")
+            }, ...null === sk ? [{
               key: "category",
-              header: Ne("general:category")
-            }] : [], ...Oe ? [{
+              header: jk("general:category")
+            }] : [], ...Wk ? [{
               key: "engagementScore",
               header: "engagementScore"
             }] : [], {
               key: "playsPerDay",
-              header: Ne("studio:leaderboardPlaysPerDay")
+              header: jk("studio:leaderboardPlaysPerDay")
             }, {
               key: "sessionLength",
-              header: Ne("studio:leaderboardSessionLength")
+              header: jk("studio:leaderboardSessionLength")
             }, {
               key: "retention",
-              header: Ne("studio:leaderboardSessionsPerPlayer")
-            }, ...ae ? [] : [{
+              header: jk("studio:leaderboardSessionsPerPlayer")
+            }, ...Mk ? [] : [{
               key: "ccu",
-              header: Ne("studio:metricCcu")
+              header: jk("studio:metricCcu")
             }], {
               key: "favourites",
-              header: Ne("general:favourites")
+              header: jk("general:favourites")
             }],
-            rows: PP,
-            getRowKey: ee => ee.key,
-            renderRow: ee => (0, ze.jsxs)("tr", {
+            rows: jR,
+            getRowKey: kk => kk.key,
+            renderRow: kk => (0, ak.jsxs)("tr", {
               onClick: () => {
-                qe(ee.url)
+                Yk(kk.url)
               },
-              children: [(0, ze.jsx)(ne, {
-                position: ee.position
-              }), (0, ze.jsx)("td", {
-                children: (0, ze.jsx)(Ze.f, {
-                  thumbnail: ee.thumbnail,
-                  name: ee.name
+              children: [(0, ak.jsx)(xk, {
+                position: kk.position
+              }), (0, ak.jsx)("td", {
+                children: (0, ak.jsx)(qk.i, {
+                  thumbnail: kk.thumbnail,
+                  name: kk.name
                 })
-              }), (0, ze.jsxs)("td", {
+              }), (0, ak.jsxs)("td", {
                 className: "StudioLeaderboardOwner",
-                children: [null === ee.owner && "-", null !== ee.owner && (0, ze.jsx)(he.f, {
-                  playerSocialPreview: ee.owner,
+                children: [null === kk.owner && "-", null !== kk.owner && (0, ak.jsx)(Lk.e, {
+                  playerSocialPreview: kk.owner,
                   showLocation: !1,
                   opensProfileCard: !1
                 })]
-              }), null === Ge && (0, ze.jsx)("td", {
-                children: (0, Ye.gb)(ee.category)
-              }), Oe && (0, ze.jsx)(we, {
-                discoverability: ee.discoverability
-              }), (0, ze.jsx)(Ue, {
-                discoverability: ee.discoverability
-              }), !ae && (0, ze.jsx)("td", {
-                children: null !== ee.ccu ? (0, le.I)(ee.ccu) : "-"
-              }), (0, ze.jsx)("td", {
-                children: null !== ee.favourites ? (0, le.I)(ee.favourites) : "-"
+              }), null === sk && (0, ak.jsx)("td", {
+                children: (0, wk.sb)(kk.category)
+              }), Wk && (0, ak.jsx)(Nk, {
+                discoverability: kk.discoverability
+              }), (0, ak.jsx)(Jk, {
+                discoverability: kk.discoverability
+              }), !Mk && (0, ak.jsx)("td", {
+                children: null !== kk.ccu ? (0, ck.N)(kk.ccu) : "-"
+              }), (0, ak.jsx)("td", {
+                children: null !== kk.favourites ? (0, ck.N)(kk.favourites) : "-"
               })]
             })
           })
-        }), !fe && (0, ze.jsx)(He.c, {
+        }), !hk && (0, ak.jsx)(bk.e, {
           className: "AnimFadeIn",
-          page: re,
-          totalPages: qP,
-          onSetPage: ee => {
-            ie({
-              scope: oe,
-              category: Ge,
-              page: ee
+          page: uk,
+          totalPages: QR,
+          onSetPage: kk => {
+            ek({
+              scope: ik,
+              category: sk,
+              page: kk
             })
           }
         })]
       })
     }
   },
-  7991: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Ye,
-      f: () => ye
+  7931: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => wk,
+      i: () => Qk
     });
-    var Me = Ne(2058),
-      qe = Ne(1411);
+    var rk = jk(2061),
+      Yk = jk(1413);
 
-    function ye(ee) {
+    function Qk(kk) {
       let {
-        thumbnail: Pe,
-        name: Ne
-      } = ee;
-      return (0, qe.jsxs)("div", {
+        thumbnail: Rk,
+        name: jk
+      } = kk;
+      return (0, Yk.jsxs)("div", {
         className: "StudioTableGameCell",
-        children: [(0, qe.jsx)("div", {
+        children: [(0, Yk.jsx)("div", {
           className: "StudioTableThumbnail",
-          children: Pe
-        }), (0, qe.jsx)("span", {
+          children: Rk
+        }), (0, Yk.jsx)("span", {
           className: "StudioTableGameName",
-          children: Ne
+          children: jk
         })]
       })
     }
 
-    function Ye(ee) {
+    function wk(kk) {
       let {
-        game: Pe
-      } = ee;
-      return (0, qe.jsx)("img", {
+        game: Rk
+      } = kk;
+      return (0, Yk.jsx)("img", {
         className: "StudioTableThumbnailImage",
-        src: (0, Me.n)(Pe),
+        src: (0, rk.k)(Rk),
         alt: ""
       })
     }
   },
-  9505: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => Me
+  9417: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => rk
     });
-    const Me = {
-      1: Ne(9507),
-      2: Ne(9509),
-      3: Ne(9517)
+    const rk = {
+      1: jk(9426),
+      2: jk(9435),
+      3: jk(9442)
     }
   },
-  7982: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => te
+  7922: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Tk
     });
-    var Me = Ne(64),
-      qe = Ne(1373),
-      ye = Ne.n(qe),
-      Ye = Ne(1411);
+    var rk = jk(76),
+      Yk = jk(1383),
+      Qk = jk.n(Yk),
+      wk = jk(1413);
 
-    function te(ee) {
+    function Tk(kk) {
       let {
-        columns: Pe,
-        rows: Ne,
-        getRowKey: qe,
-        renderRow: te,
-        className: le
-      } = ee;
-      return (0, Ye.jsxs)("table", {
-        className: ye()("Table", le),
-        children: [(0, Ye.jsx)("thead", {
-          children: (0, Ye.jsx)("tr", {
-            children: Pe.map((ee => (0, Ye.jsx)("th", {
-              children: ee.header
-            }, ee.key)))
+        columns: Rk,
+        rows: jk,
+        getRowKey: Yk,
+        renderRow: Tk,
+        className: ck
+      } = kk;
+      return (0, wk.jsxs)("table", {
+        className: Qk()("Table", ck),
+        children: [(0, wk.jsx)("thead", {
+          children: (0, wk.jsx)("tr", {
+            children: Rk.map((kk => (0, wk.jsx)("th", {
+              children: kk.header
+            }, kk.key)))
           })
-        }), (0, Ye.jsx)("tbody", {
-          children: Ne.map(((ee, Pe) => (0, Ye.jsx)(Me.Fragment, {
-            children: te(ee, Pe)
-          }, qe(ee))))
+        }), (0, wk.jsx)("tbody", {
+          children: jk.map(((kk, Rk) => (0, wk.jsx)(rk.Fragment, {
+            children: Tk(kk, Rk)
+          }, Yk(kk))))
         })]
       })
     }
   },
-  7968: () => {},
-  9507: ee => {
-    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGVJREFUGJVjYKAZ4LF0YGBgYPiPhrErsn9/8v/Tv5//P/37+b/9+5NYFaMowqaYCaby2Z4fDAwMDAwO684xOKw7hyLGwMDAwIhmKlxSyoWD4aCgOVwNskK4YgYGBhRFuAB2HxMLAPX+QYFf3uJZAAAAAElFTkSuQmCC"
+  7911: () => {},
+  9426: kk => {
+    kk.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGVJREFUGJVjYKAZ4LF0YGBgYPiPhrErsn9/8v/Tv5//P/37+b/9+5NYFaMowqaYCaby2Z4fDAwMDAwO684xOKw7hyLGwMDAwIhmKlxSyoWD4aCgOVwNskK4YgYGBhRFuAB2HxMLAPX+QYFf3uJZAAAAAElFTkSuQmCC"
   },
-  9509: ee => {
-    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAKhJREFUOI1jYBhxgJGQAntrHgYGBgaGg0e//EcWDw0NZWRgYGBYvXo1inom6rkNAjBciMtFv18bQhhCEBexMqtgdSlNXYjXRbgAzKUws6juQhZ0AUIu+7HWA6+BtA9DuAthLtr/GatG3rA7WM2iXRiG+AkwMjAwMLCKnsfqUnQX2WhxMjIwMDAcufYdRZz2OSXET4CBgYGBYc2mDyjpEpeL0AHVXTgCAQAJXjDPnoKDuAAAAABJRU5ErkJggg=="
+  9435: kk => {
+    kk.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAKhJREFUOI1jYBhxgJGQAntrHgYGBgaGg0e//EcWDw0NZWRgYGBYvXo1inom6rkNAjBciMtFv18bQhhCEBexMqtgdSlNXYjXRbgAzKUws6juQhZ0AUIu+7HWA6+BtA9DuAthLtr/GatG3rA7WM2iXRiG+AkwMjAwMLCKnsfqUnQX2WhxMjIwMDAcufYdRZz2OSXET4CBgYGBYc2mDyjpEpeL0AHVXTgCAQAJXjDPnoKDuAAAAABJRU5ErkJggg=="
   },
-  9517: ee => {
-    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAK9JREFUOI3l0zEKwjAYhuE3QY+hWEWQ4lwovYE4WY+pDg7iBURwlrYgWtGD1EGCtk3aJZn6jV9+fh5CAp2LaBuY+zMArklW/PfreCUANttdaV7as31TE5pEyf0BwNQbAdCXUit1KmwUmaKkapd1Ya9atMn2h2PjQvdClVv+BCBNM+15vFxoe3fCKAwEgD8ZF/C7S5PIGw4EQP56uxXWfkoUBgCczpfSuzSJqrEu7GA+v28v0x7vVwcAAAAASUVORK5CYII="
+  9442: kk => {
+    kk.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAK9JREFUOI3l0zEKwjAYhuE3QY+hWEWQ4lwovYE4WY+pDg7iBURwlrYgWtGD1EGCtk3aJZn6jV9+fh5CAp2LaBuY+zMArklW/PfreCUANttdaV7as31TE5pEyf0BwNQbAdCXUit1KmwUmaKkapd1Ya9atMn2h2PjQvdClVv+BCBNM+15vFxoe3fCKAwEgD8ZF/C7S5PIGw4EQP56uxXWfkoUBgCczpfSuzSJqrEu7GA+v28v0x7vVwcAAAAASUVORK5CYII="
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

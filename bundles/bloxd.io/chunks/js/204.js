@@ -1,182 +1,182 @@
 export const id = 204;
 export const ids = [204];
 export const modules = {
-  10258: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      forgetOwnShaderPack: () => Fe,
-      forgetShaderPackActiveHint: () => Ae,
-      isOtherApiVersion: () => De,
-      isShaderPackActive: () => We,
-      loadOwnShaderPack: () => Ve,
-      pageShaderPackValidationVersion: () => Je,
-      reconcileStoredShaderPackHint: () => pe,
-      removeShaderPack: () => Ke,
-      removeShaderPackIf: () => ze,
-      replaceShaderPack: () => Se,
-      restoreOwnShaderPack: () => de,
-      saveShaderPack: () => He,
-      shaderPackNeedsCheck: () => ve,
-      storedPackOutcome: () => ke,
-      storedShaderPackFiles: () => me,
-      switchShaderPack: () => Xe,
-      toStoredShaderPack: () => Le
+  10144: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      forgetOwnShaderPack: () => lk,
+      forgetShaderPackActiveHint: () => Xk,
+      isOtherApiVersion: () => Fk,
+      isShaderPackActive: () => pk,
+      loadOwnShaderPack: () => dk,
+      pageShaderPackValidationVersion: () => Hk,
+      reconcileStoredShaderPackHint: () => tk,
+      removeShaderPack: () => Kk,
+      removeShaderPackIf: () => ak,
+      replaceShaderPack: () => Sk,
+      restoreOwnShaderPack: () => Ik,
+      saveShaderPack: () => bk,
+      shaderPackNeedsCheck: () => Zk,
+      storedPackOutcome: () => zk,
+      storedShaderPackFiles: () => Gk,
+      switchShaderPack: () => Bk,
+      toStoredShaderPack: () => Ek
     });
-    var Me = Ne(5816),
-      qe = Ne(5808),
-      ye = Ne(37),
-      Ye = Ne(5773),
-      te = Ne(1091),
-      le = Ne(5829),
-      se = Ne(5822),
-      Qe = Ne(5842);
-    const xe = "shaderPackOwn";
-    let Re = null;
+    var rk = jk(5760),
+      Yk = jk(5754),
+      Qk = jk(39),
+      wk = jk(5727),
+      Tk = jk(1103),
+      ck = jk(5784),
+      yk = jk(5775),
+      Uk = jk(5810);
+    const Ak = "shaderPackOwn";
+    let Ck = null;
 
-    function Le(ee, Pe, Ne) {
+    function Ek(kk, Rk, jk) {
       return {
-        manifest: ee.manifest,
-        files: (0, Me.v)(ee.files),
-        validation: Pe,
-        ...Ne && {
-          listing: Ne
+        manifest: kk.manifest,
+        files: (0, rk.x)(kk.files),
+        validation: Rk,
+        ...jk && {
+          listing: jk
         }
       }
     }
 
-    function me(ee) {
-      return Object.keys(ee.files).map((Pe => ({
-        path: Pe,
-        source: ee.files[Pe]
+    function Gk(kk) {
+      return Object.keys(kk.files).map((Rk => ({
+        path: Rk,
+        source: kk.files[Rk]
       })))
     }
-    let he = Promise.resolve();
+    let Lk = Promise.resolve();
 
-    function ue(ee) {
-      const Pe = he.then(ee);
-      return he = Pe.catch((() => {})), Pe
+    function Dk(kk) {
+      const Rk = Lk.then(kk);
+      return Lk = Rk.catch((() => {})), Rk
     }
 
-    function He(ee, Pe) {
-      return ue((async () => {
-        const Ne = await Ze(ee, Pe);
-        return Ne && void 0 === ee.preset && await ye.i.removeItem(xe), Ne
+    function bk(kk, Rk) {
+      return Dk((async () => {
+        const jk = await qk(kk, Rk);
+        return jk && void 0 === kk.preset && await Qk.g.removeItem(Ak), jk
       }))
     }
 
-    function Xe(ee, Pe) {
-      return ue((async () => {
-        const Ne = await (0, se.f)(!0);
-        return !(null !== Ne && void 0 === Ne.preset && !await ye.i.setItem(xe, Ne)) && (null === ee ? (await je(), !0) : Ze(ee, Pe))
+    function Bk(kk, Rk) {
+      return Dk((async () => {
+        const jk = await (0, yk.h)(!0);
+        return !(null !== jk && void 0 === jk.preset && !await Qk.g.setItem(Ak, jk)) && (null === kk ? (await nk(), !0) : qk(kk, Rk))
       }))
     }
 
-    function de(ee) {
-      return ue((async () => {
-        var Pe;
-        const Ne = null !== (Pe = await ye.i.getItem(xe)) && void 0 !== Pe ? Pe : null;
-        return null !== Ne && await Ze(Ne, ee) ? (await ye.i.removeItem(xe), Ne) : null
+    function Ik(kk) {
+      return Dk((async () => {
+        var Rk;
+        const jk = null !== (Rk = await Qk.g.getItem(Ak)) && void 0 !== Rk ? Rk : null;
+        return null !== jk && await qk(jk, kk) ? (await Qk.g.removeItem(Ak), jk) : null
       }))
     }
-    async function Ve() {
-      var ee;
-      return null !== (ee = await ye.i.getItem(xe)) && void 0 !== ee ? ee : null
+    async function dk() {
+      var kk;
+      return null !== (kk = await Qk.g.getItem(Ak)) && void 0 !== kk ? kk : null
     }
 
-    function Fe() {
-      return ue((async () => {
-        await ye.i.removeItem(xe)
-      }))
-    }
-
-    function Se(ee, Pe, Ne) {
-      return ue((async () => JSON.stringify(await (0, se.f)()) === JSON.stringify(ee) && (null === Pe ? (await je(), !0) : Ze(Pe, Ne))))
-    }
-    async function Ze(ee, Pe) {
-      const Ne = await ye.i.setItem(se.d, ee);
-      return Ne && ne(ee, Pe), Ne
-    }
-    async function je() {
-      await ye.i.removeItem(se.d), (0, te.l)(null)
-    }
-
-    function Ke() {
-      return ue(je)
-    }
-
-    function ze(ee) {
-      return ue((async () => {
-        const Pe = await (0, se.f)(!0);
-        return !(null === Pe || !ee(Pe)) && (await je(), !0)
+    function lk() {
+      return Dk((async () => {
+        await Qk.g.removeItem(Ak)
       }))
     }
 
-    function We(ee, Pe) {
-      return "active" === ke(ee, Pe).kind
+    function Sk(kk, Rk, jk) {
+      return Dk((async () => JSON.stringify(await (0, yk.h)()) === JSON.stringify(kk) && (null === Rk ? (await nk(), !0) : qk(Rk, jk))))
+    }
+    async function qk(kk, Rk) {
+      const jk = await Qk.g.setItem(yk.e, kk);
+      return jk && xk(kk, Rk), jk
+    }
+    async function nk() {
+      await Qk.g.removeItem(yk.e), (0, Tk.h)(null)
     }
 
-    function ke(ee, Pe) {
-      var Ne;
-      if (null === ee) return {
+    function Kk() {
+      return Dk(nk)
+    }
+
+    function ak(kk) {
+      return Dk((async () => {
+        const Rk = await (0, yk.h)(!0);
+        return !(null === Rk || !kk(Rk)) && (await nk(), !0)
+      }))
+    }
+
+    function pk(kk, Rk) {
+      return "active" === zk(kk, Rk).kind
+    }
+
+    function zk(kk, Rk) {
+      var jk;
+      if (null === kk) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if ((0, Ye.l)(ee)) return {
+      if ((0, wk.j)(kk)) return {
         kind: "active"
       };
-      if (De(ee)) return {
+      if (Fk(kk)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (Ne = ee.validation) || void 0 === Ne ? void 0 : Ne.ok) && (ee.validation.failedInGame || !ee.validation.fromRecheck)) return {
+      if (!1 === (null === (jk = kk.validation) || void 0 === jk ? void 0 : jk.ok) && (kk.validation.failedInGame || !kk.validation.fromRecheck)) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === Pe) return {
+      if (null === Rk) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const Me = ve(ee, Pe);
-      return !Me && ee.validation.ok ? {
+      const rk = Zk(kk, Rk);
+      return !rk && kk.validation.ok ? {
         kind: "active"
-      } : void 0 !== ee.preset ? {
+      } : void 0 !== kk.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: Me ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: rk ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function De(ee) {
-      return !(0, qe.i)(ee.manifest.apiVersion)
+    function Fk(kk) {
+      return !(0, Yk.l)(kk.manifest.apiVersion)
     }
 
-    function Je(ee) {
-      return Re ??= ee.jU((0, Qe.shaderPackTextures)()), Re
+    function Hk(kk) {
+      return Ck ??= kk.pN((0, Uk.shaderPackTextures)()), Ck
     }
 
-    function ve(ee, Pe) {
-      var Ne;
-      return (null === (Ne = ee.validation) || void 0 === Ne ? void 0 : Ne.headerVersion) !== Je(Pe)
+    function Zk(kk, Rk) {
+      var jk;
+      return (null === (jk = kk.validation) || void 0 === jk ? void 0 : jk.headerVersion) !== Hk(Rk)
     }
 
-    function pe(ee) {
-      return ue((async () => {
-        const Pe = await (0, se.f)(!0);
-        (null !== ee || null !== Pe && null !== (0, Ye.m)(Pe)) && ne(Pe, ee)
+    function tk(kk) {
+      return Dk((async () => {
+        const Rk = await (0, yk.h)(!0);
+        (null !== kk || null !== Rk && null !== (0, wk.m)(Rk)) && xk(Rk, kk)
       }))
     }
 
-    function Ae() {
-      return ue((async () => {
-        (0, te.l)(null)
+    function Xk() {
+      return Dk((async () => {
+        (0, Tk.h)(null)
       }))
     }
 
-    function ne(ee, Pe) {
-      null !== ee && We(ee, Pe) && !(0, le.shaderPackPresetTestStopsForcing)(ee) ? (0, te.l)(null !== (0, Ye.m)(ee) ? "builtIn" : "active") : (0, te.l)(null)
+    function xk(kk, Rk) {
+      null !== kk && pk(kk, Rk) && !(0, ck.shaderPackPresetTestStopsForcing)(kk) ? (0, Tk.h)(null !== (0, wk.m)(kk) ? "builtIn" : "active") : (0, Tk.h)(null)
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

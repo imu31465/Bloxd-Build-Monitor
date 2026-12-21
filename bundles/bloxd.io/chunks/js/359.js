@@ -1,206 +1,206 @@
 export const id = 359;
 export const ids = [359];
 export const modules = {
-  44515: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      AchievementsMenuBody: () => ze,
-      AchievementsTabLabel: () => Ve,
-      AchievementsTabShown: () => je,
-      default: () => Se
+  44668: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      AchievementsMenuBody: () => ak,
+      AchievementsTabLabel: () => dk,
+      AchievementsTabShown: () => nk,
+      default: () => Sk
     });
-    Ne(41603);
-    var Me = Ne(64),
-      qe = Ne(449),
-      ye = Ne(1381),
-      Ye = Ne(1535),
-      te = Ne(1993),
-      le = Ne(44136),
-      se = Ne(44133),
-      Qe = Ne(44519),
-      xe = Ne(44527),
-      Re = Ne(44554),
-      Le = Ne(44531),
-      me = Ne(44556),
-      he = Ne(41622),
-      ue = Ne(44570),
-      He = Ne(38675),
-      Xe = Ne(1411);
-    const de = 9;
+    jk(41814);
+    var rk = jk(76),
+      Yk = jk(460),
+      Qk = jk(1386),
+      wk = jk(1528),
+      Tk = jk(1995),
+      ck = jk(44349),
+      yk = jk(44342),
+      Uk = jk(44676),
+      Ak = jk(44692),
+      Ck = jk(44711),
+      Ek = jk(44698),
+      Gk = jk(44720),
+      Lk = jk(41837),
+      Dk = jk(44735),
+      bk = jk(38891),
+      Bk = jk(1413);
+    const Ik = 9;
 
-    function Ve(ee) {
-      var Pe, Ne;
+    function dk(kk) {
+      var Rk, jk;
       let {
-        nameClassName: Me
-      } = ee;
+        nameClassName: rk
+      } = kk;
       const {
-        t: qe,
-        selectedLanguage: ye
-      } = (0, Ye.D)(), {
-        claimable: te
-      } = (0, se.c)(), le = (0, se.g)(), Qe = (0, he.h)(le ? null : me.f), xe = (0, me.h)("loaded" === Qe.status ? Qe.response : null, null), Re = le ? te.length : null !== (Pe = null === (Ne = xe.snapshot) || void 0 === Ne ? void 0 : Ne.claimable.length) && void 0 !== Pe ? Pe : 0, Le = ye.code;
-      return (0, Xe.jsxs)(Xe.Fragment, {
-        children: [(0, Xe.jsx)("span", {
-          className: Me,
-          children: qe("achievements:tab")
-        }), Re > 0 && (0, Xe.jsx)("span", {
+        t: Yk,
+        selectedLanguage: Qk
+      } = (0, wk.D)(), {
+        claimable: Tk
+      } = (0, yk.h)(), ck = (0, yk.l)(), Uk = (0, Lk.e)(ck ? null : Gk.e), Ak = (0, Gk.f)("loaded" === Uk.status ? Uk.response : null, null), Ck = ck ? Tk.length : null !== (Rk = null === (jk = Ak.snapshot) || void 0 === jk ? void 0 : jk.claimable.length) && void 0 !== Rk ? Rk : 0, Ek = Qk.code;
+      return (0, Bk.jsxs)(Bk.Fragment, {
+        children: [(0, Bk.jsx)("span", {
+          className: rk,
+          children: Yk("achievements:tab")
+        }), Ck > 0 && (0, Bk.jsx)("span", {
           className: "AchievementsTabCount",
           role: "img",
-          "aria-label": qe("achievements:toClaim", {
-            count: Re.toLocaleString(Le)
+          "aria-label": Yk("achievements:toClaim", {
+            count: Ck.toLocaleString(Ek)
           }),
-          children: Re > de ? `${de.toLocaleString(Le)}+` : Re.toLocaleString(Le)
+          children: Ck > Ik ? `${Ik.toLocaleString(Ek)}+` : Ck.toLocaleString(Ek)
         })]
       })
     }
-    const Fe = {
-      claim: async ee => {
-        if (!le.achievementClientState.claim(ee)) throw new Error("The claim request wasn't sent");
-        (0, he.g)()
+    const lk = {
+      claim: async kk => {
+        if (!ck.achievementClientState.claim(kk)) throw new Error("The claim request wasn't sent");
+        (0, Lk.c)()
       },
       claimAll: async () => {
-        if (!le.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
-        (0, he.g)()
+        if (!ck.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
+        (0, Lk.c)()
       }
     };
 
-    function Se() {
-      const ee = (0, se.c)(),
-        Pe = !0 === ee.hidden;
-      (0, Me.useEffect)((() => {
-        Pe && ye.h.openPage(qe.k.SETTINGS)
-      }), [Pe]);
-      const Ne = (0, se.g)(),
-        Ye = (0, Le.g)(),
-        [le] = (0, Me.useState)(ue.f);
-      (0, Me.useEffect)((() => {
-        (0, te.reportAnalyticsClick)({
+    function Sk() {
+      const kk = (0, yk.h)(),
+        Rk = !0 === kk.hidden;
+      (0, rk.useEffect)((() => {
+        Rk && Qk.g.openPage(Yk.r.SETTINGS)
+      }), [Rk]);
+      const jk = (0, yk.l)(),
+        wk = (0, Ek.h)(),
+        [ck] = (0, rk.useState)(Dk.h);
+      (0, rk.useEffect)((() => {
+        (0, Tk.reportAnalyticsClick)({
           id: "achievements.open_menu"
-        }), (0, ue.b)()
+        }), (0, Dk.d)()
       }), []);
-      const Qe = (0, he.h)(Ne ? null : me.f),
-        xe = (0, me.h)("loaded" === Qe.status ? Qe.response : null, me.e);
-      return Ne || null !== xe.snapshot ? (0, Xe.jsx)(ze, {
-        snapshot: Ne ? ee : xe.snapshot,
-        canChange: Ne,
-        saveShowcase: Ne ? Ke : xe.saveShowcase,
-        claims: Ne ? Fe : xe.claims,
-        friends: Ye,
-        openOnKey: le
-      }) : (0, Xe.jsx)(Ze, {
-        failed: "loading" !== Qe.status
+      const Uk = (0, Lk.e)(jk ? null : Gk.e),
+        Ak = (0, Gk.f)("loaded" === Uk.status ? Uk.response : null, Gk.c);
+      return jk || null !== Ak.snapshot ? (0, Bk.jsx)(ak, {
+        snapshot: jk ? kk : Ak.snapshot,
+        canChange: jk,
+        saveShowcase: jk ? Kk : Ak.saveShowcase,
+        claims: jk ? lk : Ak.claims,
+        friends: wk,
+        openOnKey: ck
+      }) : (0, Bk.jsx)(qk, {
+        failed: "loading" !== Uk.status
       })
     }
 
-    function Ze(ee) {
+    function qk(kk) {
       let {
-        failed: Pe
-      } = ee;
+        failed: Rk
+      } = kk;
       const {
-        t: Ne
-      } = (0, Ye.D)();
-      return (0, Xe.jsx)(He.b, {
+        t: jk
+      } = (0, wk.D)();
+      return (0, Bk.jsx)(bk.b, {
         className: "AchievementsMenu",
-        children: (0, Xe.jsx)("div", {
+        children: (0, Bk.jsx)("div", {
           className: "AchievementsMenuInner",
-          children: (0, Xe.jsx)("div", {
+          children: (0, Bk.jsx)("div", {
             className: "AchievementsMenuHeader",
-            children: Pe && (0, Xe.jsx)("span", {
+            children: Rk && (0, Bk.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: Ne("achievements:loadFailed")
+              children: jk("achievements:loadFailed")
             })
           })
         })
       })
     }
 
-    function je(ee) {
+    function nk(kk) {
       let {
-        children: Pe
-      } = ee;
+        children: Rk
+      } = kk;
       const {
-        hidden: Ne
-      } = (0, se.c)();
-      return !0 === Ne ? null : (0, Xe.jsx)(Xe.Fragment, {
-        children: Pe
+        hidden: jk
+      } = (0, yk.h)();
+      return !0 === jk ? null : (0, Bk.jsx)(Bk.Fragment, {
+        children: Rk
       })
     }
-    async function Ke(ee) {
-      if (!le.achievementClientState.setShowcase(ee)) throw new Error("The showcase request wasn't sent")
+    async function Kk(kk) {
+      if (!ck.achievementClientState.setShowcase(kk)) throw new Error("The showcase request wasn't sent")
     }
 
-    function ze(ee) {
+    function ak(kk) {
       let {
-        snapshot: Pe,
-        canChange: Ne,
-        saveShowcase: Me = (Ne ? Ke : null),
-        claims: qe = (Ne ? Fe : null),
-        friends: ye,
-        openOnKey: te = null,
-        tabsInMenuBar: le = !0
-      } = ee;
+        snapshot: Rk,
+        canChange: jk,
+        saveShowcase: rk = (jk ? Kk : null),
+        claims: Yk = (jk ? lk : null),
+        friends: Qk,
+        openOnKey: Tk = null,
+        tabsInMenuBar: ck = !0
+      } = kk;
       const {
-        t: Le
-      } = (0, Ye.D)(), me = {
-        claims: qe,
-        saveShowcase: Me,
-        rarities: (0, se.b)(),
-        friends: ye
+        t: Ek
+      } = (0, wk.D)(), Gk = {
+        claims: Yk,
+        saveShowcase: rk,
+        rarities: (0, yk.d)(),
+        friends: Qk
       };
-      return (0, Xe.jsx)(He.b, {
+      return (0, Bk.jsx)(bk.b, {
         className: "AchievementsMenu",
-        children: (0, Xe.jsxs)("div", {
+        children: (0, Bk.jsxs)("div", {
           className: "AchievementsMenuInner",
-          children: [(0, Xe.jsxs)("div", {
+          children: [(0, Bk.jsxs)("div", {
             className: "AchievementsMenuHeader",
-            children: [(0, Xe.jsx)(Re.c, {
-              level: Pe.level,
+            children: [(0, Bk.jsx)(Ck.b, {
+              level: Rk.level,
               wide: !0
-            }), qe && (0, Xe.jsx)(xe.d, {
-              snapshot: Pe,
-              claims: qe,
+            }), Yk && (0, Bk.jsx)(Ak.c, {
+              snapshot: Rk,
+              claims: Yk,
               className: "AchievementsMenuClaimAll",
               failedClassName: "AchievementsMenuNotice"
-            }), !Pe.hasRecord && (0, Xe.jsx)("span", {
+            }), !Rk.hasRecord && (0, Bk.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: Le("achievements:noRecordYet")
-            }), !Ne && 0 === Pe.claimable.length && Pe.unclaimed.length > 0 && (0, Xe.jsx)("span", {
+              children: Ek("achievements:noRecordYet")
+            }), !jk && 0 === Rk.claimable.length && Rk.unclaimed.length > 0 && (0, Bk.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: Le("achievements:readOnly")
+              children: Ek("achievements:readOnly")
             })]
-          }), (0, Xe.jsx)(Qe.b, {
-            snapshot: Pe,
-            context: me,
-            openOnKey: te,
-            tabsInMenuBar: le
+          }), (0, Bk.jsx)(Uk.b, {
+            snapshot: Rk,
+            context: Gk,
+            openOnKey: Tk,
+            tabsInMenuBar: ck
           })]
         })
       })
     }
   },
-  44570: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => te,
-      f: () => Ye,
-      j: () => ye
+  44735: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Tk,
+      h: () => wk,
+      l: () => Qk
     });
-    const Me = 5e3;
-    let qe = null;
+    const rk = 5e3;
+    let Yk = null;
 
-    function ye(ee) {
-      qe = {
-        key: ee,
+    function Qk(kk) {
+      Yk = {
+        key: kk,
         atMs: performance.now()
       }
     }
 
-    function Ye() {
-      return qe && performance.now() - qe.atMs < Me ? qe.key : null
+    function wk() {
+      return Yk && performance.now() - Yk.atMs < rk ? Yk.key : null
     }
 
-    function te() {
-      qe = null
+    function Tk() {
+      Yk = null
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

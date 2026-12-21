@@ -1,68 +1,68 @@
 export const id = 326;
 export const ids = [326];
 export const modules = {
-  41701: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      PartyStripFigures: () => Ve
+  41913: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      PartyStripFigures: () => dk
     });
-    var Me = Ne(64),
-      qe = Ne(7263),
-      ye = Ne(38992),
-      Ye = Ne(41703),
-      te = Ne(41735),
-      le = Ne(7238),
-      se = Ne(41129),
-      Qe = Ne(41143),
-      xe = Ne(7254);
+    var rk = jk(76),
+      Yk = jk(7228),
+      Qk = jk(39173),
+      wk = jk(41919),
+      Tk = jk(41946),
+      ck = jk(7209),
+      yk = jk(41380),
+      Uk = jk(41393),
+      Ak = jk(7225);
 
-    function Re(ee) {
-      return (0, se.c)(ee)
+    function Ck(kk) {
+      return (0, yk.e)(kk)
     }
-    class Le {
-      constructor(ee, Pe, Ne) {
-        this.container = ee, this.onDone = Ne, this.keys = void 0, this.shownSince = new Map, this.frame = 0, this.cancelFrame = void 0, this.timeoutIds = [], this.drawnSeen = !1, this.stopped = !1, this.tR = () => {
+    class Ek {
+      constructor(kk, Rk, jk) {
+        this.container = kk, this.onDone = jk, this.keys = void 0, this.shownSince = new Map, this.frame = 0, this.cancelFrame = void 0, this.timeoutIds = [], this.drawnSeen = !1, this.stopped = !1, this.vA = () => {
           this.frame++;
-          let ee = !1,
-            Pe = 0;
-          if (this.keys.forEach(((Ne, Me) => {
-              var qe;
-              if (void 0 !== xe.h.current().still(Ne)) return;
-              Pe++;
-              const ye = function(ee, Pe, Ne) {
-                const Me = ee.getBoundingClientRect(),
-                  qe = Me.left + Pe * Me.width / Ne,
-                  ye = Me.left + (Pe + 1) * Me.width / Ne,
-                  Ye = (qe + ye) / 2;
-                let te = null;
-                for (const he of ee.querySelectorAll("canvas")) {
-                  const ee = he.getBoundingClientRect();
-                  "hidden" === he.style.visibility || 0 === ee.width || Ye < ee.left || Ye >= ee.right || (null === te || Math.abs(ee.left + ee.width / 2 - Ye) < Math.abs(te.rect.left + te.rect.width / 2 - Ye)) && (te = {
-                    canvas: he,
-                    rect: ee
+          let kk = !1,
+            Rk = 0;
+          if (this.keys.forEach(((jk, rk) => {
+              var Yk;
+              if (void 0 !== Ak.i.current().still(jk)) return;
+              Rk++;
+              const Qk = function(kk, Rk, jk) {
+                const rk = kk.getBoundingClientRect(),
+                  Yk = rk.left + Rk * rk.width / jk,
+                  Qk = rk.left + (Rk + 1) * rk.width / jk,
+                  wk = (Yk + Qk) / 2;
+                let Tk = null;
+                for (const Lk of kk.querySelectorAll("canvas")) {
+                  const kk = Lk.getBoundingClientRect();
+                  "hidden" === Lk.style.visibility || 0 === kk.width || wk < kk.left || wk >= kk.right || (null === Tk || Math.abs(kk.left + kk.width / 2 - wk) < Math.abs(Tk.rect.left + Tk.rect.width / 2 - wk)) && (Tk = {
+                    canvas: Lk,
+                    rect: kk
                   })
                 }
-                if (null === te) return null;
+                if (null === Tk) return null;
                 const {
-                  canvas: le,
-                  rect: se
-                } = te, Qe = le.width / se.width, xe = Math.max(se.top, Me.top), Re = Math.min(se.bottom, Me.bottom), Le = Math.round((Math.max(se.left, qe) - se.left) * Qe), me = Math.round((xe - se.top) * Qe);
+                  canvas: ck,
+                  rect: yk
+                } = Tk, Uk = ck.width / yk.width, Ak = Math.max(yk.top, rk.top), Ck = Math.min(yk.bottom, rk.bottom), Ek = Math.round((Math.max(yk.left, Yk) - yk.left) * Uk), Gk = Math.round((Ak - yk.top) * Uk);
                 return {
-                  canvas: le,
-                  x: Le,
-                  y: me,
-                  width: Math.round((Math.min(se.right, ye) - se.left) * Qe) - Le,
-                  height: Math.round((Re - se.top) * Qe) - me
+                  canvas: ck,
+                  x: Ek,
+                  y: Gk,
+                  width: Math.round((Math.min(yk.right, Qk) - yk.left) * Uk) - Ek,
+                  height: Math.round((Ck - yk.top) * Uk) - Gk
                 }
-              }(this.container, Me, this.keys.length);
-              if (null === ye) return void this.shownSince.delete(Me);
-              const Ye = null !== (qe = this.shownSince.get(Me)) && void 0 !== qe ? qe : this.frame;
-              if (this.shownSince.set(Me, Ye), ee || this.frame - Ye < 20) return;
-              ee = !0;
-              const te = (0, Qe.j)(ye);
-              null !== te ? (xe.h.keep(Ne, te), Pe--) : this.shownSince.set(Me, this.frame)
-            })), 0 === Pe) return this.stop(), void this.onDone();
-          this.cancelFrame = Re(this.tR)
-        }, this.keys = (0, xe.e)(Pe), this.endAfter(6e4), this.cancelFrame = Re(this.tR)
+              }(this.container, rk, this.keys.length);
+              if (null === Qk) return void this.shownSince.delete(rk);
+              const wk = null !== (Yk = this.shownSince.get(rk)) && void 0 !== Yk ? Yk : this.frame;
+              if (this.shownSince.set(rk, wk), kk || this.frame - wk < 20) return;
+              kk = !0;
+              const Tk = (0, Uk.f)(Qk);
+              null !== Tk ? (Ak.i.keep(jk, Tk), Rk--) : this.shownSince.set(rk, this.frame)
+            })), 0 === Rk) return this.stop(), void this.onDone();
+          this.cancelFrame = Ck(this.vA)
+        }, this.keys = (0, Ak.e)(Rk), this.endAfter(6e4), this.cancelFrame = Ck(this.vA)
       }
       drawn() {
         this.drawnSeen || this.stopped || (this.drawnSeen = !0, this.endAfter(1e4))
@@ -70,212 +70,212 @@ export const modules = {
       stop() {
         this.stopped = !0, this.timeoutIds.forEach(clearTimeout), this.cancelFrame()
       }
-      endAfter(ee) {
+      endAfter(kk) {
         this.timeoutIds.push(setTimeout((() => {
           this.stop(), this.onDone()
-        }), ee))
+        }), kk))
       }
     }
-    var me = Ne(4578),
-      he = Ne(3309),
-      ue = Ne(459),
-      He = Ne(4964);
+    var Gk = jk(4602),
+      Lk = jk(3287),
+      Dk = jk(472),
+      bk = jk(4977);
 
-    function Xe(ee, Pe) {
-      const [Ne, qe] = (0, Me.useState)(new Map), ye = (0, Me.useRef)(ee);
-      ye.current = ee;
-      const Ye = JSON.stringify(ee.map((ee => ee.name)));
-      return (0, Me.useEffect)((() => {
-        const ee = ye.current.map((ee => ee.name)).filter((ee => "" !== ee));
-        if (!Pe || 0 === ee.length) return;
-        const Ne = new Set,
-          Me = (ee, Pe) => {
-            const Me = setTimeout((() => {
-              Ne.delete(Me), Pe()
-            }), ee);
-            Ne.add(Me)
+    function Bk(kk, Rk) {
+      const [jk, Yk] = (0, rk.useState)(new Map), Qk = (0, rk.useRef)(kk);
+      Qk.current = kk;
+      const wk = JSON.stringify(kk.map((kk => kk.name)));
+      return (0, rk.useEffect)((() => {
+        const kk = Qk.current.map((kk => kk.name)).filter((kk => "" !== kk));
+        if (!Rk || 0 === kk.length) return;
+        const jk = new Set,
+          rk = (kk, Rk) => {
+            const rk = setTimeout((() => {
+              jk.delete(rk), Rk()
+            }), kk);
+            jk.add(rk)
           },
-          Ye = ee => {
-            Me(2e4 + 2e4 * Math.random(), (() => {
-              const Pe = ye.current.find((Pe => Pe.name === ee));
-              if (void 0 === Pe) return;
-              if (document.hidden) return void Ye(ee);
-              const Ne = (0, ue.ac)(function(ee) {
-                const Pe = (0, me.g)(ee.cosmetics.emote);
-                return Pe.length > 0 ? Pe : he.d
-              }(Pe));
-              qe((Pe => new Map(Pe).set(ee, Ne))), Me((0, He.e)(Ne) + 250, (() => {
-                qe((Pe => {
-                  const Ne = new Map(Pe);
-                  return Ne.delete(ee), Ne
-                })), Ye(ee)
+          wk = kk => {
+            rk(2e4 + 2e4 * Math.random(), (() => {
+              const Rk = Qk.current.find((Rk => Rk.name === kk));
+              if (void 0 === Rk) return;
+              if (document.hidden) return void wk(kk);
+              const jk = (0, Dk.kc)(function(kk) {
+                const Rk = (0, Gk.g)(kk.cosmetics.emote);
+                return Rk.length > 0 ? Rk : Lk.f
+              }(Rk));
+              Yk((Rk => new Map(Rk).set(kk, jk))), rk((0, bk.e)(jk) + 250, (() => {
+                Yk((Rk => {
+                  const jk = new Map(Rk);
+                  return jk.delete(kk), jk
+                })), wk(kk)
               }))
             }))
           };
-        for (const Pe of ee) Ye(Pe);
+        for (const Rk of kk) wk(Rk);
         return () => {
-          for (const ee of Ne) clearTimeout(ee);
-          qe(new Map)
+          for (const kk of jk) clearTimeout(kk);
+          Yk(new Map)
         }
-      }), [Pe, Ye]), (0, Me.useMemo)((() => {
-        if (0 !== Ne.size) return ee.map((ee => {
-          var Pe;
-          return null !== (Pe = Ne.get(ee.name)) && void 0 !== Pe ? Pe : null
+      }), [Rk, wk]), (0, rk.useMemo)((() => {
+        if (0 !== jk.size) return kk.map((kk => {
+          var Rk;
+          return null !== (Rk = jk.get(kk.name)) && void 0 !== Rk ? Rk : null
         }))
-      }), [ee, Ne])
+      }), [kk, jk])
     }
-    var de = Ne(1411);
-    const Ve = (0, Me.memo)((function(ee) {
+    var Ik = jk(1413);
+    const dk = (0, rk.memo)((function(kk) {
       let {
-        people: Pe,
-        onShown: Ne,
-        onStills: se
-      } = ee;
-      const Qe = (0, Me.useRef)(null),
-        xe = (0, Me.useRef)(Ne);
-      xe.current = Ne;
-      const Re = (0, Me.useRef)(!1),
-        me = (0, Me.useRef)(null),
-        he = Pe.map((ee => Object.entries((0, qe.p)(ee.cosmetics)))),
-        ue = JSON.stringify(he),
-        He = (0, Me.useMemo)((() => {
-          const ee = he.map(((ee, Pe) => ({
-            cosmetics: ee,
-            size: 0 === Pe ? le.h : le.k,
-            aK: null,
-            animation: Ye.i,
-            lift: le.d
+        people: Rk,
+        onShown: jk,
+        onStills: yk
+      } = kk;
+      const Uk = (0, rk.useRef)(null),
+        Ak = (0, rk.useRef)(jk);
+      Ak.current = jk;
+      const Ck = (0, rk.useRef)(!1),
+        Gk = (0, rk.useRef)(null),
+        Lk = Rk.map((kk => Object.entries((0, Yk.k)(kk.cosmetics)))),
+        Dk = JSON.stringify(Lk),
+        bk = (0, rk.useMemo)((() => {
+          const kk = Lk.map(((kk, Rk) => ({
+            cosmetics: kk,
+            size: 0 === Rk ? ck.d : ck.f,
+            Cz: null,
+            animation: wk.g,
+            lift: ck.c
           })));
           return {
-            figures: ee,
-            shown: ee.map((() => !0)),
+            figures: kk,
+            shown: kk.map((() => !0)),
             onDrawn: () => {
-              var ee, Pe;
-              Re.current = !0, null === (ee = me.current) || void 0 === ee || ee.drawn(), null === (Pe = xe.current) || void 0 === Pe || Pe.call(xe, !0)
+              var kk, Rk;
+              Ck.current = !0, null === (kk = Gk.current) || void 0 === kk || kk.drawn(), null === (Rk = Ak.current) || void 0 === Rk || Rk.call(Ak, !0)
             }
           }
-        }), [ue]),
-        Ve = void 0 !== se,
-        Fe = Xe(Pe, !Ve),
-        Se = (0, Me.useMemo)((() => void 0 === Fe ? He : {
-          ...He,
-          emotes: Fe
-        }), [He, Fe]);
-      return (0, te.d)(Qe, ye.e, Se), (0, Me.useEffect)((() => {
-        var ee;
-        Re.current = !1, null === (ee = xe.current) || void 0 === ee || ee.call(xe, !1)
-      }), [He]), (0, Me.useEffect)((() => {
-        if (!Ve) return;
-        const ee = new Le(Qe.current, Pe, se);
-        return Re.current && ee.drawn(), me.current = ee, () => {
-          ee.stop(), me.current = null
+        }), [Dk]),
+        dk = void 0 !== yk,
+        lk = Bk(Rk, !dk),
+        Sk = (0, rk.useMemo)((() => void 0 === lk ? bk : {
+          ...bk,
+          emotes: lk
+        }), [bk, lk]);
+      return (0, Tk.d)(Uk, Qk.e, Sk), (0, rk.useEffect)((() => {
+        var kk;
+        Ck.current = !1, null === (kk = Ak.current) || void 0 === kk || kk.call(Ak, !1)
+      }), [bk]), (0, rk.useEffect)((() => {
+        if (!dk) return;
+        const kk = new Ek(Uk.current, Rk, yk);
+        return Ck.current && kk.drawn(), Gk.current = kk, () => {
+          kk.stop(), Gk.current = null
         }
-      }), [Ve, ue]), (0, de.jsx)("div", {
+      }), [dk, Dk]), (0, Ik.jsx)("div", {
         className: "PartyStripFigures",
-        ref: Qe
+        ref: Uk
       })
     }))
   },
-  41735: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => ye
+  41946: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Qk
     });
-    var Me = Ne(64),
-      qe = Ne(5714);
+    var rk = jk(76),
+      Yk = jk(5675);
 
-    function ye(ee, Pe, Ne) {
-      const ye = (0, Me.useRef)(null),
+    function Qk(kk, Rk, jk) {
+      const Qk = (0, rk.useRef)(null),
         {
-          width: Ye,
-          height: te
-        } = (0, qe.b)(ee);
-      (0, Me.useEffect)((() => {
-        const Ne = Pe(ee.current);
-        return ye.current = Ne, () => {
-          Ne.close(), ye.current = null
+          width: wk,
+          height: Tk
+        } = (0, Yk.e)(kk);
+      (0, rk.useEffect)((() => {
+        const jk = Rk(kk.current);
+        return Qk.current = jk, () => {
+          jk.close(), Qk.current = null
         }
-      }), [ee, Pe]), (0, Me.useEffect)((() => {
-        Ye <= 0 || te <= 0 || ye.current.resize(Ye, te)
-      }), [Ye, te]), (0, Me.useEffect)((() => {
-        ye.current.show(Ne)
-      }), [Ne])
+      }), [kk, Rk]), (0, rk.useEffect)((() => {
+        wk <= 0 || Tk <= 0 || Qk.current.resize(wk, Tk)
+      }), [wk, Tk]), (0, rk.useEffect)((() => {
+        Qk.current.show(jk)
+      }), [jk])
     }
   },
-  41703: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Re,
-      f: () => xe,
-      i: () => le
+  41919: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => Ck,
+      d: () => Ak,
+      g: () => ck
     });
-    var Me = Ne(41715),
-      qe = Ne(41709);
+    var rk = jk(41929),
+      Yk = jk(41923);
 
-    function ye(ee, Pe) {
-      let [Ne, Me, qe] = ee;
-      return [0, .5, 1].map((ee => ({
-        timeFraction: ee,
+    function Qk(kk, Rk) {
+      let [jk, rk, Yk] = kk;
+      return [0, .5, 1].map((kk => ({
+        timeFraction: kk,
         rotation: {
-          iy: "catmull-rom-spline",
-          point: [Ne, Me, qe + (.5 === ee ? Pe : 0)]
+          sQ: "catmull-rom-spline",
+          point: [jk, rk, Yk + (.5 === kk ? Rk : 0)]
         }
       })))
     }
 
-    function Ye(ee, Pe, Ne) {
+    function wk(kk, Rk, jk) {
       return {
-        gy: 3200,
+        NQ: 3200,
         loop: !0,
-        By: {
+        fQ: {
           Root: {
-            timeline: [0, .5, 1].map((ee => ({
-              timeFraction: ee,
+            timeline: [0, .5, 1].map((kk => ({
+              timeFraction: kk,
               position: {
-                iy: "catmull-rom-spline",
-                point: [0, .5 === ee ? .18 : 0, 0]
+                sQ: "catmull-rom-spline",
+                point: [0, .5 === kk ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((ee => ({
-              timeFraction: ee,
+            timeline: [0, .25, .75, 1].map((kk => ({
+              timeFraction: kk,
               rotation: {
-                iy: "catmull-rom-spline",
-                point: [0, .25 === ee ? .12 : .75 === ee ? -.12 : 0, 0]
+                sQ: "catmull-rom-spline",
+                point: [0, .25 === kk ? .12 : .75 === kk ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: ye(ee, Ne)
+            timeline: Qk(kk, jk)
           },
           ArmRightMesh: {
-            timeline: ye(Pe, -Ne)
+            timeline: Qk(Rk, -jk)
           }
         }
       }
     }
-    const te = Ye([0, 0, 0], [0, 0, 0], .07),
-      le = (0, qe.e)((0, Me.d)(te), "mobIdle"),
-      se = Ye([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      Qe = Ye([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      xe = (0, qe.e)((0, Me.d)(se), "gunReady"),
-      Re = (0, qe.e)((0, Me.d)(Qe), "gunAimed")
+    const Tk = wk([0, 0, 0], [0, 0, 0], .07),
+      ck = (0, Yk.d)((0, rk.f)(Tk), "mobIdle"),
+      yk = wk([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      Uk = wk([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      Ak = (0, Yk.d)((0, rk.f)(yk), "gunReady"),
+      Ck = (0, Yk.d)((0, rk.f)(Uk), "gunAimed")
   },
-  41709: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => qe,
-      i: () => ye
+  41923: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Yk,
+      e: () => Qk
     });
-    const Me = new WeakMap;
+    const rk = new WeakMap;
 
-    function qe(ee, Pe) {
-      return Me.set(ee, Pe), ee
+    function Yk(kk, Rk) {
+      return rk.set(kk, Rk), kk
     }
 
-    function ye(ee) {
-      var Pe;
-      return null !== (Pe = Me.get(ee)) && void 0 !== Pe ? Pe : null
+    function Qk(kk) {
+      var Rk;
+      return null !== (Rk = rk.get(kk)) && void 0 !== Rk ? Rk : null
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

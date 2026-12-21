@@ -1,67 +1,67 @@
 export const id = 368;
 export const ids = [368];
 export const modules = {
-  55050: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      default: () => MM
+  55285: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      default: () => Yr
     });
-    var Me = Ne(55056),
-      qe = Ne(55097),
-      ye = Ne(55105),
-      Ye = Ne(64),
-      te = Ne(80),
-      le = Ne(55123),
-      se = Ne(55130),
-      Qe = Ne(7814),
-      xe = Ne(55132),
-      Re = Ne(2610),
-      Le = Ne(55137),
-      me = Ne(55151),
-      he = Ne.n(me),
-      ue = Ne(55107),
-      He = Ne(55115),
-      Xe = Ne(1982),
-      de = Ne(42191),
-      Ve = Ne(792),
-      Fe = Ne(4256),
-      Se = Ne(41276),
-      Ze = Ne(1966),
-      je = Ne(755),
-      Ke = Ne(1583),
-      ze = Ne(55214),
-      We = Ne(55060),
-      ke = Ne(55064),
-      De = Ne(2640),
-      Je = Ne(3472),
-      ve = Ne(29),
-      pe = Ne(1464),
-      Ae = Ne(42280);
-    const ne = 1e4,
-      Ue = 250,
-      we = 250;
-    var Ee = Ne(55088);
-    const Te = 50,
-      oe = 100;
-    const ge = 2e3,
-      Ge = We.L.define(),
-      re = We.L.define(),
-      Be = We.L.define();
-    class Ce extends ke.q {
-      constructor(ee, Pe, Ne) {
-        super(), this.colour = ee, this.playerName = Pe, this.showName = Ne
+    var rk = jk(55291),
+      Yk = jk(55339),
+      Qk = jk(55345),
+      wk = jk(76),
+      Tk = jk(94),
+      ck = jk(55367),
+      yk = jk(55370),
+      Uk = jk(7769),
+      Ak = jk(55375),
+      Ck = jk(2571),
+      Ek = jk(55382),
+      Gk = jk(55397),
+      Lk = jk.n(Gk),
+      Dk = jk(55354),
+      bk = jk(55362),
+      Bk = jk(1982),
+      Ik = jk(42416),
+      dk = jk(791),
+      lk = jk(4309),
+      Sk = jk(41517),
+      qk = jk(1963),
+      nk = jk(776),
+      Kk = jk(1576),
+      ak = jk(55454),
+      pk = jk(55297),
+      zk = jk(55306),
+      Fk = jk(2604),
+      Hk = jk(3454),
+      Zk = jk(29),
+      tk = jk(1463),
+      Xk = jk(42504);
+    const xk = 1e4,
+      Jk = 250,
+      Nk = 250;
+    var vk = jk(55324);
+    const fk = 50,
+      ik = 100;
+    const Vk = 2e3,
+      sk = pk.F.define(),
+      uk = pk.F.define(),
+      Pk = pk.F.define();
+    class mk extends zk.q {
+      constructor(kk, Rk, jk) {
+        super(), this.colour = kk, this.playerName = Rk, this.showName = jk
       }
       toDOM() {
-        const ee = document.createElement("span");
-        ee.className = "cm-remote-cursor-wrapper", ee.style.borderLeftColor = this.colour;
-        const Pe = document.createElement("span");
-        if (Pe.className = "cm-remote-cursor", Pe.style.borderLeftColor = this.colour, ee.appendChild(Pe), this.showName) {
-          const Pe = document.createElement("span");
-          Pe.className = "cm-remote-cursor-name", Pe.style.backgroundColor = this.colour, Pe.textContent = this.playerName, ee.appendChild(Pe)
+        const kk = document.createElement("span");
+        kk.className = "cm-remote-cursor-wrapper", kk.style.borderLeftColor = this.colour;
+        const Rk = document.createElement("span");
+        if (Rk.className = "cm-remote-cursor", Rk.style.borderLeftColor = this.colour, kk.appendChild(Rk), this.showName) {
+          const Rk = document.createElement("span");
+          Rk.className = "cm-remote-cursor-name", Rk.style.backgroundColor = this.colour, Rk.textContent = this.playerName, kk.appendChild(Rk)
         }
-        return ee
+        return kk
       }
-      eq(ee) {
-        return this.colour === ee.colour && this.playerName === ee.playerName && this.showName === ee.showName
+      eq(kk) {
+        return this.colour === kk.colour && this.playerName === kk.playerName && this.showName === kk.showName
       }
       get estimatedHeight() {
         return -1
@@ -71,136 +71,136 @@ export const modules = {
       }
     }
 
-    function fe(ee, Pe) {
-      const Ne = [],
-        Me = [];
-      for (const [, Ye] of ee) {
-        const ee = Pe - Ye.lastMoved < ge;
-        if (Ne.push({
-            pos: Ye.head,
-            decoration: ke.c.widget({
-              widget: new Ce(Ye.colour, Ye.playerName, ee),
+    function hk(kk, Rk) {
+      const jk = [],
+        rk = [];
+      for (const [, wk] of kk) {
+        const kk = Rk - wk.lastMoved < Vk;
+        if (jk.push({
+            pos: wk.head,
+            decoration: zk.c.widget({
+              widget: new mk(wk.colour, wk.playerName, kk),
               side: 1
             })
-          }), Ye.anchor !== Ye.head) {
-          const ee = Math.min(Ye.anchor, Ye.head),
-            Pe = Math.max(Ye.anchor, Ye.head);
-          Me.push({
-            from: ee,
-            to: Pe,
-            decoration: ke.c.mark({
+          }), wk.anchor !== wk.head) {
+          const kk = Math.min(wk.anchor, wk.head),
+            Rk = Math.max(wk.anchor, wk.head);
+          rk.push({
+            from: kk,
+            to: Rk,
+            decoration: zk.c.mark({
               class: "cm-remote-selection",
               attributes: {
-                style: `background-color: ${Ye.colour}33`
+                style: `background-color: ${wk.colour}33`
               }
             })
           })
         }
       }
-      const qe = new We.E,
-        ye = [];
-      for (const Ye of Ne) ye.push({
+      const Yk = new pk.y,
+        Qk = [];
+      for (const wk of jk) Qk.push({
         bias: 1,
-        deco: Ye.decoration,
-        from: Ye.pos,
-        to: Ye.pos
+        deco: wk.decoration,
+        from: wk.pos,
+        to: wk.pos
       });
-      for (const Ye of Me) ye.push({
+      for (const wk of rk) Qk.push({
         bias: 0,
-        deco: Ye.decoration,
-        from: Ye.from,
-        to: Ye.to
+        deco: wk.decoration,
+        from: wk.from,
+        to: wk.to
       });
-      ye.sort(((ee, Pe) => ee.from - Pe.from || ee.deco.startSide - Pe.deco.startSide || ee.bias - Pe.bias));
-      for (const Ye of ye) qe.add(Ye.from, Ye.to, Ye.deco);
-      return qe.finish()
+      Qk.sort(((kk, Rk) => kk.from - Rk.from || kk.deco.startSide - Rk.deco.startSide || kk.bias - Rk.bias));
+      for (const wk of Qk) Yk.add(wk.from, wk.to, wk.deco);
+      return Yk.finish()
     }
-    const Ie = We.M.define({
+    const gk = pk.H.define({
       create: () => ({
         cursors: new Map,
-        IP: ke.c.none
+        VR: zk.c.none
       }),
-      update(ee, Pe) {
-        let Ne = ee.cursors,
-          Me = !1;
-        if (Pe.docChanged) {
-          const ee = new Map;
-          for (const [Me, qe] of Ne) ee.set(Me, {
-            ...qe,
-            anchor: Pe.changes.mapPos(qe.anchor, 1),
-            head: Pe.changes.mapPos(qe.head, 1)
+      update(kk, Rk) {
+        let jk = kk.cursors,
+          rk = !1;
+        if (Rk.docChanged) {
+          const kk = new Map;
+          for (const [rk, Yk] of jk) kk.set(rk, {
+            ...Yk,
+            anchor: Rk.changes.mapPos(Yk.anchor, 1),
+            head: Rk.changes.mapPos(Yk.head, 1)
           });
-          Ne = ee, Me = !0
+          jk = kk, rk = !0
         }
-        for (const qe of Pe.effects)
-          if (qe.is(Ge)) {
-            if (!Number.isInteger(qe.value.anchor) || !Number.isInteger(qe.value.head)) {
-              console.warn(`Code Editor: ignored player ${qe.value.playerId}'s cursor at ${qe.value.anchor}-${qe.value.head}`);
+        for (const Yk of Rk.effects)
+          if (Yk.is(sk)) {
+            if (!Number.isInteger(Yk.value.anchor) || !Number.isInteger(Yk.value.head)) {
+              console.warn(`Code Editor: ignored player ${Yk.value.playerId}'s cursor at ${Yk.value.anchor}-${Yk.value.head}`);
               continue
             }
-            const ye = Pe.state.doc.length,
-              Ye = {
-                ...qe.value,
-                anchor: Math.min(qe.value.anchor, ye),
-                head: Math.min(qe.value.head, ye)
+            const Qk = Rk.state.doc.length,
+              wk = {
+                ...Yk.value,
+                anchor: Math.min(Yk.value.anchor, Qk),
+                head: Math.min(Yk.value.head, Qk)
               };
-            Ne === ee.cursors && (Ne = new Map(Ne)), Ne.set(Ye.playerId, Ye), Me = !0
-          } else qe.is(re) ? Ne.has(qe.value) && (Ne === ee.cursors && (Ne = new Map(Ne)), Ne.delete(qe.value), Me = !0) : qe.is(Be) && (Me = !0);
-        return Me ? {
-          cursors: Ne,
-          IP: fe(Ne, Date.now())
-        } : ee
+            jk === kk.cursors && (jk = new Map(jk)), jk.set(wk.playerId, wk), rk = !0
+          } else Yk.is(uk) ? jk.has(Yk.value) && (jk === kk.cursors && (jk = new Map(jk)), jk.delete(Yk.value), rk = !0) : Yk.is(Pk) && (rk = !0);
+        return rk ? {
+          cursors: jk,
+          VR: hk(jk, Date.now())
+        } : kk
       },
-      provide: ee => ke.i.IP.from(ee, (ee => ee.IP))
+      provide: kk => zk.h.VR.from(kk, (kk => kk.VR))
     });
-    const ie = We.L.define(),
-      Oe = ke.c.mark({
+    const ek = pk.F.define(),
+      Wk = zk.c.mark({
         class: "CodeInsertFlash"
       }),
-      ce = We.M.define({
-        create: () => ke.c.none,
-        update(ee, Pe) {
-          let Ne = ee.map(Pe.changes);
-          for (const Me of Pe.effects) Me.is(ie) && (Ne = Me.value ? ke.c.set(Oe.range(Me.value.from, Me.value.to)) : ke.c.none);
-          return Ne
+      Ok = pk.H.define({
+        create: () => zk.c.none,
+        update(kk, Rk) {
+          let jk = kk.map(Rk.changes);
+          for (const rk of Rk.effects) rk.is(ek) && (jk = rk.value ? zk.c.set(Wk.range(rk.value.from, rk.value.to)) : zk.c.none);
+          return jk
         },
-        provide: ee => ke.i.IP.from(ee)
+        provide: kk => zk.h.VR.from(kk)
       }),
-      ae = We.M.define({
+      Mk = pk.H.define({
         create: () => !1,
-        update: (ee, Pe) => ee || void 0 !== Pe.annotation(We.S.userEvent) && !Pe.annotation(We.S.remote)
+        update: (kk, Rk) => kk || void 0 !== Rk.annotation(pk.N.userEvent) && !Rk.annotation(pk.N.remote)
       }),
-      be = [ce, ae];
+      kR = [Ok, Mk];
 
-    function eP(ee) {
-      return ee.field(ae)
+    function RR(kk) {
+      return kk.field(Mk)
     }
-    const PP = We.L.define(),
-      NP = ["CodeLineFlash", "CodeLineFlashAgain"].map((ee => ke.c.line({
+    const jR = pk.F.define(),
+      rR = ["CodeLineFlash", "CodeLineFlashAgain"].map((kk => zk.c.line({
         class: "CodeLineFlash",
         attributes: {
-          style: `animation: ${ee} 1500ms ease-out`
+          style: `animation: ${kk} 1500ms ease-out`
         }
       }))),
-      MP = [We.M.define({
-        create: () => ke.c.none,
-        update(ee, Pe) {
-          let Ne = ee.map(Pe.changes);
-          for (const Me of Pe.effects)
-            if (Me.is(PP)) {
-              const ee = NP[Ne.iter().value === NP[0] ? 1 : 0];
-              Ne = null === Me.value ? ke.c.none : ke.c.set(ee.range(Me.value))
-            } return Ne
+      YR = [pk.H.define({
+        create: () => zk.c.none,
+        update(kk, Rk) {
+          let jk = kk.map(Rk.changes);
+          for (const rk of Rk.effects)
+            if (rk.is(jR)) {
+              const kk = rR[jk.iter().value === rR[0] ? 1 : 0];
+              jk = null === rk.value ? zk.c.none : zk.c.set(kk.range(rk.value))
+            } return jk
         },
-        provide: ee => ke.i.IP.from(ee)
-      }), ke.n.fromClass(class {
-        constructor(ee) {
-          this.view = ee, this.timer = void 0
+        provide: kk => zk.h.VR.from(kk)
+      }), zk.m.fromClass(class {
+        constructor(kk) {
+          this.view = kk, this.timer = void 0
         }
-        update(ee) {
-          ee.transactions.some((ee => ee.effects.some((ee => ee.is(PP) && null !== ee.value)))) && (window.clearTimeout(this.timer), this.timer = window.setTimeout((() => {
+        update(kk) {
+          kk.transactions.some((kk => kk.effects.some((kk => kk.is(jR) && null !== kk.value)))) && (window.clearTimeout(this.timer), this.timer = window.setTimeout((() => {
             this.view.dispatch({
-              effects: PP.of(null)
+              effects: jR.of(null)
             })
           }), 1500))
         }
@@ -208,331 +208,331 @@ export const modules = {
           window.clearTimeout(this.timer)
         }
       })],
-      qP = 3e4;
+      QR = 3e4;
 
-    function yP(ee, Pe) {
-      const Ne = (0, Ye.useRef)(null);
-      (0, Ye.useEffect)((() => {
-        var ee;
-        (null === (ee = Ne.current) || void 0 === ee ? void 0 : ee.path) !== Pe && (Ne.current = null)
-      }), [Pe]);
-      const Me = ee => {
-        var Me;
-        const qe = Ne.current;
-        if (null === ee || void 0 === ee || !ee.dom.isConnected || !qe || qe.path !== Pe) return;
-        Ne.current = null;
+    function wR(kk, Rk) {
+      const jk = (0, wk.useRef)(null);
+      (0, wk.useEffect)((() => {
+        var kk;
+        (null === (kk = jk.current) || void 0 === kk ? void 0 : kk.path) !== Rk && (jk.current = null)
+      }), [Rk]);
+      const rk = kk => {
+        var rk;
+        const Yk = jk.current;
+        if (null === kk || void 0 === kk || !kk.dom.isConnected || !Yk || Yk.path !== Rk) return;
+        jk.current = null;
         const {
-          Ax: Ye
-        } = qe;
-        if (Ye && null !== Ye.text && performance.now() - Ye.at < qP) {
-          const Pe = function(ee, Pe) {
-            if (ee === Pe) return null;
-            const Ne = Math.min(ee.length, Pe.length);
-            let Me = 0;
-            for (; Me < Ne && ee[Me] === Pe[Me];) Me++;
-            let qe = 0;
-            for (; qe < Ne - Me && ee[ee.length - 1 - qe] === Pe[Pe.length - 1 - qe];) qe++;
+          DA: wk
+        } = Yk;
+        if (wk && null !== wk.text && performance.now() - wk.at < QR) {
+          const Rk = function(kk, Rk) {
+            if (kk === Rk) return null;
+            const jk = Math.min(kk.length, Rk.length);
+            let rk = 0;
+            for (; rk < jk && kk[rk] === Rk[rk];) rk++;
+            let Yk = 0;
+            for (; Yk < jk - rk && kk[kk.length - 1 - Yk] === Rk[Rk.length - 1 - Yk];) Yk++;
             return {
-              from: Me,
-              to: ee.length - qe,
-              insert: Pe.slice(Me, Pe.length - qe)
+              from: rk,
+              to: kk.length - Yk,
+              insert: Rk.slice(rk, Rk.length - Yk)
             }
-          }(ee.state.doc.toString(), Ye.text);
-          null !== Pe && ee.dispatch({
-            changes: Pe,
-            userEvent: Ye.placed ? "input" : void 0
+          }(kk.state.doc.toString(), wk.text);
+          null !== Rk && kk.dispatch({
+            changes: Rk,
+            userEvent: wk.placed ? "input" : void 0
           })
         }
         const {
-          doc: te
-        } = ee.state, le = te.line(Math.min(Math.max(qe.line, 1), te.lines)), se = le.from + Math.min(null !== (Me = qe.column) && void 0 !== Me ? Me : 0, le.length), Qe = [ye.b.scrollIntoView(se, {
+          doc: Tk
+        } = kk.state, ck = Tk.line(Math.min(Math.max(Yk.line, 1), Tk.lines)), yk = ck.from + Math.min(null !== (rk = Yk.column) && void 0 !== rk ? rk : 0, ck.length), Uk = [Qk.d.scrollIntoView(yk, {
           y: "center"
-        }), ...Ye ? [] : [PP.of(le.from)]];
-        ee.dispatch({
+        }), ...wk ? [] : [jR.of(ck.from)]];
+        kk.dispatch({
           selection: {
-            anchor: se
+            anchor: yk
           },
-          effects: Qe,
-          userEvent: null !== Ye && void 0 !== Ye && Ye.placed ? "select" : void 0
-        }), !1 !== (null === Ye || void 0 === Ye ? void 0 : Ye.focused) && ee.focus()
+          effects: Uk,
+          userEvent: null !== wk && void 0 !== wk && wk.placed ? "select" : void 0
+        }), !1 !== (null === wk || void 0 === wk ? void 0 : wk.focused) && kk.focus()
       };
-      return (0, Ze.i)("CodeEditorGoToLine", (Pe => {
-        Ne.current = Pe, Me(ee.current)
-      })), (0, Ze.i)("CodeEditorKeepEdits", (() => {
-        const Me = ee.current;
-        if (null === Me || !Me.dom.isConnected || null === Pe) return;
+      return (0, qk.e)("CodeEditorGoToLine", (Rk => {
+        jk.current = Rk, rk(kk.current)
+      })), (0, qk.e)("CodeEditorKeepEdits", (() => {
+        const rk = kk.current;
+        if (null === rk || !rk.dom.isConnected || null === Rk) return;
         const {
-          doc: qe,
-          selection: ye
-        } = Me.state, {
-          head: Ye
-        } = ye.main, te = qe.lineAt(Ye), le = {
-          text: (0, ze.k)(Me.state).length > 0 ? qe.toString() : null,
+          doc: Yk,
+          selection: Qk
+        } = rk.state, {
+          head: wk
+        } = Qk.main, Tk = Yk.lineAt(wk), ck = {
+          text: (0, ak.k)(rk.state).length > 0 ? Yk.toString() : null,
           at: performance.now(),
-          focused: Me.hasFocus,
-          placed: eP(Me.state)
+          focused: rk.hasFocus,
+          placed: RR(rk.state)
         };
-        Ne.current = {
-          path: Pe,
-          line: te.number,
-          column: Ye - te.from,
-          Ax: le
+        jk.current = {
+          path: Rk,
+          line: Tk.number,
+          column: wk - Tk.from,
+          DA: ck
         }
-      })), ee => {
-        var qe;
-        const ye = Ne.current;
-        !1 === (null === ye || void 0 === ye || null === (qe = ye.Ax) || void 0 === qe ? void 0 : qe.focused) && ye.path === Pe || ee.focus(), Me(ee)
+      })), kk => {
+        var Yk;
+        const Qk = jk.current;
+        !1 === (null === Qk || void 0 === Qk || null === (Yk = Qk.DA) || void 0 === Yk ? void 0 : Yk.focused) && Qk.path === Rk || kk.focus(), rk(kk)
       }
     }
-    var YP = Ne(5398),
-      tP = Ne(1535);
+    var TR = jk(5378),
+      cR = jk(1528);
 
-    function lP(ee, Pe) {
+    function yR(kk, Rk) {
       const {
-        t: Ne
-      } = (0, tP.D)();
-      (0, Ze.i)("CodeEditorInsertText", (Me => {
+        t: jk
+      } = (0, cR.D)();
+      (0, qk.e)("CodeEditorInsertText", (rk => {
         let {
-          text: qe,
-          focus: ye
-        } = Me;
-        const Ye = ee.current,
-          te = null !== Ye && void 0 !== Ye && Ye.dom.isConnected ? function(ee, Pe) {
-            if (!eP(ee)) return null;
+          text: Yk,
+          focus: Qk
+        } = rk;
+        const wk = kk.current,
+          Tk = null !== wk && void 0 !== wk && wk.dom.isConnected ? function(kk, Rk) {
+            if (!RR(kk)) return null;
             const {
-              from: Ne,
-              to: Me
-            } = ee.selection.main, qe = Ne + Pe.length;
+              from: jk,
+              to: rk
+            } = kk.selection.main, Yk = jk + Rk.length;
             return {
               changes: {
-                from: Ne,
-                to: Me,
-                insert: Pe
+                from: jk,
+                to: rk,
+                insert: Rk
               },
               selection: {
-                anchor: qe
+                anchor: Yk
               },
-              effects: [ke.i.scrollIntoView(qe, {
+              effects: [zk.h.scrollIntoView(Yk, {
                 y: "center"
-              }), ie.of({
-                from: Ne,
-                to: qe
+              }), ek.of({
+                from: jk,
+                to: Yk
               })],
               userEvent: "input"
             }
-          }(Ye.state, qe) : null;
-        null !== Ye && null !== te ? (Ye.dispatch(te), ye && Ye.focus(), setTimeout((() => {
-          Ye.dom.isConnected && Ye.dispatch({
-            effects: ie.of(null)
+          }(wk.state, Yk) : null;
+        null !== wk && null !== Tk ? (wk.dispatch(Tk), Qk && wk.focus(), setTimeout((() => {
+          wk.dom.isConnected && wk.dispatch({
+            effects: ek.of(null)
           })
-        }), 1500)) : (0, YP.h)(qe).then((() => {
-          Pe({
-            message: Ne("codeEditorWorld:pickCopied", {
-              coords: qe
+        }), 1500)) : (0, TR.j)(Yk).then((() => {
+          Rk({
+            message: jk("codeEditorWorld:pickCopied", {
+              coords: Yk
             }),
             type: "success"
           })
-        }), (ee => {
-          console.error("Pick could not copy the coordinates", ee), Pe({
-            message: Ne("codeEditorWorld:pickPlaceCursor", {
-              coords: qe
+        }), (kk => {
+          console.error("Pick could not copy the coordinates", kk), Rk({
+            message: jk("codeEditorWorld:pickPlaceCursor", {
+              coords: Yk
             }),
             type: "warning"
           })
         }))
       }))
     }
-    var sP = Ne(42274);
+    var UR = jk(42499);
 
-    function QP(ee, Pe) {
-      var Ne;
-      if ("ExportDeclaration" === ee.name) {
-        var Me;
-        const Ne = null !== (Me = ee.getChild("FunctionDeclaration")) && void 0 !== Me ? Me : ee.getChild("VariableDeclaration");
-        return Ne ? QP(Ne, Pe) : []
+    function AR(kk, Rk) {
+      var jk;
+      if ("ExportDeclaration" === kk.name) {
+        var rk;
+        const jk = null !== (rk = kk.getChild("FunctionDeclaration")) && void 0 !== rk ? rk : kk.getChild("VariableDeclaration");
+        return jk ? AR(jk, Rk) : []
       }
-      if ("FunctionDeclaration" === ee.name || "VariableDeclaration" === ee.name) return ee.getChildren("VariableDefinition");
-      const qe = "ExpressionStatement" === ee.name ? null === (Ne = ee.getChild("AssignmentExpression")) || void 0 === Ne ? void 0 : Ne.firstChild : null;
-      return "VariableName" === (null === qe || void 0 === qe ? void 0 : qe.name) ? [qe] : "MemberExpression" === (null === qe || void 0 === qe ? void 0 : qe.name) && "globalThis." === Pe(qe.from, qe.from + 11) && qe.lastChild ? [qe.lastChild] : []
+      if ("FunctionDeclaration" === kk.name || "VariableDeclaration" === kk.name) return kk.getChildren("VariableDefinition");
+      const Yk = "ExpressionStatement" === kk.name ? null === (jk = kk.getChild("AssignmentExpression")) || void 0 === jk ? void 0 : jk.firstChild : null;
+      return "VariableName" === (null === Yk || void 0 === Yk ? void 0 : Yk.name) ? [Yk] : "MemberExpression" === (null === Yk || void 0 === Yk ? void 0 : Yk.name) && "globalThis." === Rk(Yk.from, Yk.from + 11) && Yk.lastChild ? [Yk.lastChild] : []
     }
-    var xP = Ne(42166);
-    const RP = 3e3;
+    var CR = jk(42387);
+    const ER = 3e3;
 
-    function LP(ee) {
-      return ee >= 10 ? 5 * Math.round(ee / 5) : Math.max(1, Math.round(ee))
-    }
-
-    function mP(ee) {
-      return ee < 10 ? Math.round(10 * ee) / 10 : ee < 1e3 ? Math.round(ee) : 100 * Math.round(ee / 100)
+    function GR(kk) {
+      return kk >= 10 ? 5 * Math.round(kk / 5) : Math.max(1, Math.round(kk))
     }
 
-    function hP(ee) {
-      const Pe = Math.floor(ee / 1e3);
-      return Pe < 60 ? {
+    function LR(kk) {
+      return kk < 10 ? Math.round(10 * kk) / 10 : kk < 1e3 ? Math.round(kk) : 100 * Math.round(kk / 100)
+    }
+
+    function DR(kk) {
+      const Rk = Math.floor(kk / 1e3);
+      return Rk < 60 ? {
         unit: "s",
-        count: Pe
+        count: Rk
       } : {
         unit: "min",
-        count: Math.floor(Pe / 60)
+        count: Math.floor(Rk / 60)
       }
     }
-    var uP = Ne(9566),
-      HP = Ne(1590);
+    var bR = jk(9508),
+      BR = jk(1583);
 
-    function XP(ee, Pe) {
-      return (0, tP.z)(HP.h.get().getCurrentLanguageCode(), ee, Pe)
+    function IR(kk, Rk) {
+      return (0, cR.v)(BR.i.get().getCurrentLanguageCode(), kk, Rk)
     }
 
-    function dP() {
-      return HP.h.get().getCurrentLanguageCode() === HP.d.ENGLISH ? uP.p : new Map
+    function dR() {
+      return BR.i.get().getCurrentLanguageCode() === BR.e.ENGLISH ? bR.r : new Map
     }
 
-    function VP(ee, Pe) {
+    function lR(kk, Rk) {
       let {
-        agoMs: Ne
-      } = ee;
-      if (null === Ne || Ne < 1e3) return Pe("codeEditorWhatRan:justNow");
+        agoMs: jk
+      } = kk;
+      if (null === jk || jk < 1e3) return Rk("codeEditorWhatRan:justNow");
       const {
-        unit: Me,
-        count: qe
-      } = hP(Ne);
-      return Pe("s" === Me ? "codeEditorWhatRan:secondsAgo" : "codeEditorWhatRan:minutesAgo", {
-        count: String(qe)
+        unit: rk,
+        count: Yk
+      } = DR(jk);
+      return Rk("s" === rk ? "codeEditorWhatRan:secondsAgo" : "codeEditorWhatRan:minutesAgo", {
+        count: String(Yk)
       })
     }
 
-    function FP(ee, Pe) {
+    function SR(kk, Rk) {
       let {
-        errors: Ne
-      } = ee;
-      return 1 === Ne ? Pe("codeEditorConsole:activityErrorsOne") : Pe("codeEditorConsole:activityErrors", {
-        count: String(Ne)
+        errors: jk
+      } = kk;
+      return 1 === jk ? Rk("codeEditorConsole:activityErrorsOne") : Rk("codeEditorConsole:activityErrors", {
+        count: String(jk)
       })
     }
 
-    function SP(ee, Pe) {
+    function qR(kk, Rk) {
       let {
-        ms: Ne
-      } = ee;
-      const Me = mP(Ne);
-      return Me < 1e3 ? Pe("codeEditorWhatRan:msTotal", {
-        ms: String(Me)
-      }) : Pe("codeEditorWhatRan:secondsTotal", {
-        seconds: (Me / 1e3).toFixed(1)
+        ms: jk
+      } = kk;
+      const rk = LR(jk);
+      return rk < 1e3 ? Rk("codeEditorWhatRan:msTotal", {
+        ms: String(rk)
+      }) : Rk("codeEditorWhatRan:secondsTotal", {
+        seconds: (rk / 1e3).toFixed(1)
       })
     }
 
-    function ZP(ee, Pe) {
-      let Ne;
-      return "waiting" === ee.state ? Pe("codeEditorWhatRan:notYet") : (Ne = "running" === ee.state ? Pe("codeEditorWhatRan:running", {
-        count: String(LP(ee.perSecond))
-      }) : 1 === ee.runs ? Pe("codeEditorWhatRan:ranOnce", {
-        ago: VP(ee, Pe)
-      }) : Pe("codeEditorWhatRan:ranTimes", {
-        count: String(ee.runs),
-        ago: VP(ee, Pe)
-      }), Ne = Pe("codeEditorWhatRan:withTotal", {
-        label: Ne,
-        total: SP(ee, Pe)
-      }), ee.errors > 0 ? Pe("codeEditorWhatRan:withErrors", {
-        label: Ne,
-        errors: FP(ee, Pe)
-      }) : Ne)
+    function nR(kk, Rk) {
+      let jk;
+      return "waiting" === kk.state ? Rk("codeEditorWhatRan:notYet") : (jk = "running" === kk.state ? Rk("codeEditorWhatRan:running", {
+        count: String(GR(kk.perSecond))
+      }) : 1 === kk.runs ? Rk("codeEditorWhatRan:ranOnce", {
+        ago: lR(kk, Rk)
+      }) : Rk("codeEditorWhatRan:ranTimes", {
+        count: String(kk.runs),
+        ago: lR(kk, Rk)
+      }), jk = Rk("codeEditorWhatRan:withTotal", {
+        label: jk,
+        total: qR(kk, Rk)
+      }), kk.errors > 0 ? Rk("codeEditorWhatRan:withErrors", {
+        label: jk,
+        errors: SR(kk, Rk)
+      }) : jk)
     }
 
-    function jP(ee, Pe, Ne) {
-      const Me = Ne.get(ee);
-      return void 0 === Me ? Pe("codeEditorWhatRan:waitsForUnknown") : Pe("codeEditorWhatRan:waitsFor", {
-        when: Me
+    function KR(kk, Rk, jk) {
+      const rk = jk.get(kk);
+      return void 0 === rk ? Rk("codeEditorWhatRan:waitsForUnknown") : Rk("codeEditorWhatRan:waitsFor", {
+        when: rk
       })
     }
-    const KP = 1e3,
-      zP = 3e3,
-      WP = We.L.define(),
-      kP = We.M.define({
+    const aR = 1e3,
+      pR = 3e3,
+      zR = pk.F.define(),
+      FR = pk.H.define({
         create: () => null,
-        update(ee, Pe) {
-          for (const Ne of Pe.effects) Ne.is(WP) && (ee = Ne.value);
-          return ee
+        update(kk, Rk) {
+          for (const jk of Rk.effects) jk.is(zR) && (kk = jk.value);
+          return kk
         }
       });
 
-    function DP(ee) {
-      var Pe;
-      return JSON.stringify(null !== (Pe = null === ee || void 0 === ee ? void 0 : ee.map((ee => {
+    function HR(kk) {
+      var Rk;
+      return JSON.stringify(null !== (Rk = null === kk || void 0 === kk ? void 0 : kk.map((kk => {
         let {
-          callback: Pe,
-          state: Ne,
-          runs: Me,
-          errors: qe,
-          ms: ye,
-          fresh: Ye,
-          perSecond: te,
-          agoMs: le
-        } = ee;
-        return [Pe, Ne, Me, qe, mP(ye), Ye, LP(te), null === le ? null : hP(le)]
-      }))) && void 0 !== Pe ? Pe : null)
+          callback: Rk,
+          state: jk,
+          runs: rk,
+          errors: Yk,
+          ms: Qk,
+          fresh: wk,
+          perSecond: Tk,
+          agoMs: ck
+        } = kk;
+        return [Rk, jk, rk, Yk, LR(Qk), wk, GR(Tk), null === ck ? null : DR(ck)]
+      }))) && void 0 !== Rk ? Rk : null)
     }
 
-    function JP(ee) {
-      var Pe;
+    function ZR(kk) {
+      var Rk;
       let {
-        source: Ne,
-        now: Me
-      } = ee;
+        source: jk,
+        now: rk
+      } = kk;
       const {
-        activity: qe,
-        runs: ye
-      } = Ne.getState();
-      return null === qe || "notStarted" === (null === (Pe = (0, sP.k)(ye)) || void 0 === Pe ? void 0 : Pe.verdict) ? null : function(ee, Pe) {
-        const Ne = Math.max(1, ee.windowMs / 1e3);
-        return ee.callbacks.filter((ee => {
+        activity: Yk,
+        runs: Qk
+      } = jk.getState();
+      return null === Yk || "notStarted" === (null === (Rk = (0, UR.h)(Qk)) || void 0 === Rk ? void 0 : Rk.verdict) ? null : function(kk, Rk) {
+        const jk = Math.max(1, kk.windowMs / 1e3);
+        return kk.callbacks.filter((kk => {
           let {
-            callback: Pe
-          } = ee;
-          return Pe !== xP.f
-        })).map((ee => {
+            callback: Rk
+          } = kk;
+          return Rk !== CR.i
+        })).map((kk => {
           let {
-            callback: Me,
-            runs: qe,
-            recentRuns: ye,
-            errors: Ye,
-            ms: te,
-            lastRanAt: le
-          } = ee;
-          const se = null === le ? null : Math.max(0, Pe - le),
-            Qe = ye / Ne;
-          let xe = "waiting";
-          return null !== se && (xe = Qe > 1 ? "running" : "ran"), {
-            callback: Me,
-            state: xe,
-            runs: qe,
-            errors: Ye,
-            ms: te,
-            fresh: null !== se && se <= RP,
-            perSecond: Qe,
-            agoMs: se
+            callback: rk,
+            runs: Yk,
+            recentRuns: Qk,
+            errors: wk,
+            ms: Tk,
+            lastRanAt: ck
+          } = kk;
+          const yk = null === ck ? null : Math.max(0, Rk - ck),
+            Uk = Qk / jk;
+          let Ak = "waiting";
+          return null !== yk && (Ak = Uk > 1 ? "running" : "ran"), {
+            callback: rk,
+            state: Ak,
+            runs: Yk,
+            errors: wk,
+            ms: Tk,
+            fresh: null !== yk && yk <= ER,
+            perSecond: Uk,
+            agoMs: yk
           }
         }))
-      }(qe, Me())
+      }(Yk, rk())
     }
 
-    function vP(ee) {
-      return ke.n.fromClass(class {
-        constructor(Pe) {
-          this.view = Pe, this.shown = void 0, this.clearedAt = null, this.unsubscribe = void 0, this.clock = void 0, this.shown = DP(Pe.state.field(kP)), this.unsubscribe = ee.source.subscribe((() => {
+    function oR(kk) {
+      return zk.m.fromClass(class {
+        constructor(Rk) {
+          this.view = Rk, this.shown = void 0, this.clearedAt = null, this.unsubscribe = void 0, this.clock = void 0, this.shown = HR(Rk.state.field(FR)), this.unsubscribe = kk.source.subscribe((() => {
             this.refresh()
           })), this.clock = window.setInterval((() => {
             this.refresh()
-          }), KP)
+          }), aR)
         }
         refresh() {
-          let Pe = JP(ee);
-          const Ne = this.view.state.field(kP);
-          null === Pe && null !== Ne ? (this.clearedAt ??= ee.now(), ee.now() - this.clearedAt < zP && (Pe = Ne)) : this.clearedAt = null;
-          const Me = DP(Pe);
-          Me !== this.shown && (this.shown = Me, this.view.dispatch({
-            effects: WP.of(Pe)
+          let Rk = ZR(kk);
+          const jk = this.view.state.field(FR);
+          null === Rk && null !== jk ? (this.clearedAt ??= kk.now(), kk.now() - this.clearedAt < pR && (Rk = jk)) : this.clearedAt = null;
+          const rk = HR(Rk);
+          rk !== this.shown && (this.shown = rk, this.view.dispatch({
+            effects: zR.of(Rk)
           }))
         }
         destroy() {
@@ -540,129 +540,129 @@ export const modules = {
         }
       })
     }
-    class pP extends ke.q {
-      constructor(ee, Pe) {
-        super(), this.text = ee, this.className = Pe
+    class tR extends zk.q {
+      constructor(kk, Rk) {
+        super(), this.text = kk, this.className = Rk
       }
-      eq(ee) {
-        return ee.text === this.text && ee.className === this.className
+      eq(kk) {
+        return kk.text === this.text && kk.className === this.className
       }
       toDOM() {
-        const ee = document.createElement("span");
-        return ee.className = this.className, ee.textContent = this.text, ee
+        const kk = document.createElement("span");
+        return kk.className = this.className, kk.textContent = this.text, kk
       }
     }
-    class AP extends ke.q {
-      constructor(ee, Pe) {
-        super(), this.title = ee, this.text = Pe
+    class XR extends zk.q {
+      constructor(kk, Rk) {
+        super(), this.title = kk, this.text = Rk
       }
-      eq(ee) {
-        return ee.title === this.title && ee.text === this.text
+      eq(kk) {
+        return kk.title === this.title && kk.text === this.text
       }
       toDOM() {
-        const ee = document.createElement("div");
-        ee.className = "WhatRanWaitingBox";
-        const Pe = document.createElement("strong");
-        return Pe.textContent = this.title, ee.append(Pe, ` ${this.text}`), ee
+        const kk = document.createElement("div");
+        kk.className = "WhatRanWaitingBox";
+        const Rk = document.createElement("strong");
+        return Rk.textContent = this.title, kk.append(Rk, ` ${this.text}`), kk
       }
     }
 
-    function nP(ee) {
+    function xR(kk) {
       let {
-        state: Pe,
-        fresh: Ne,
-        errors: Me
-      } = ee;
-      return `WhatRan-${Pe}${Ne?" WhatRanFresh":""}${Me>0?" WhatRanErrors":""}`
+        state: Rk,
+        fresh: jk,
+        errors: rk
+      } = kk;
+      return `WhatRan-${Rk}${jk?" WhatRanFresh":""}${rk>0?" WhatRanErrors":""}`
     }
 
-    function UP(ee, Pe) {
+    function JR(kk, Rk) {
       let {
-        translate: Ne,
-        plainWords: Me
-      } = Pe;
-      const qe = ee.field(kP);
-      if (null === qe) return ke.c.none;
-      const ye = new Map(qe.map((ee => [ee.callback, ee]))),
-        Ye = (Pe, Ne) => ee.sliceDoc(Pe, Ne),
-        te = Me(),
-        le = [];
+        translate: jk,
+        plainWords: rk
+      } = Rk;
+      const Yk = kk.field(FR);
+      if (null === Yk) return zk.c.none;
+      const Qk = new Map(Yk.map((kk => [kk.callback, kk]))),
+        wk = (Rk, jk) => kk.sliceDoc(Rk, jk),
+        Tk = rk(),
+        ck = [];
       for (const {
-          callback: se,
-          from: Qe,
-          to: xe
+          callback: yk,
+          from: Uk,
+          to: Ak
         }
         of
-        function(ee, Pe, Ne) {
-          const Me = new Map;
-          for (let qe = ee.topNode.firstChild; null !== qe; qe = qe.nextSibling)
-            for (const ee of QP(qe, Pe)) {
-              const ye = Pe(ee.from, ee.to);
-              Ne.has(ye) && (Me.delete(ye), Me.set(ye, {
-                callback: ye,
-                from: qe.from,
-                to: qe.to
+        function(kk, Rk, jk) {
+          const rk = new Map;
+          for (let Yk = kk.topNode.firstChild; null !== Yk; Yk = Yk.nextSibling)
+            for (const kk of AR(Yk, Rk)) {
+              const Qk = Rk(kk.from, kk.to);
+              jk.has(Qk) && (rk.delete(Qk), rk.set(Qk, {
+                callback: Qk,
+                from: Yk.from,
+                to: Yk.to
               }))
             }
-          return [...Me.values()]
-        }((0, Ee.nb)(ee), Ye, new Set(ye.keys()))) {
-        const Pe = ye.get(se),
-          Me = nP(Pe),
-          qe = ke.c.line({
-            class: `WhatRanLine ${Me}`
+          return [...rk.values()]
+        }((0, vk.eb)(kk), wk, new Set(Qk.keys()))) {
+        const Rk = Qk.get(yk),
+          rk = xR(Rk),
+          Yk = zk.c.line({
+            class: `WhatRanLine ${rk}`
           }),
-          Ye = ee.doc.lineAt(Qe),
-          Re = ee.doc.lineAt(xe);
-        for (let Ne = Ye.number; Ne <= Re.number; Ne++) le.push(qe.range(ee.doc.line(Ne).from));
-        const Le = new pP(ZP(Pe, Ne), `WhatRanLabel ${Me}`);
-        if (le.push(ke.c.widget({
-            widget: Le,
+          wk = kk.doc.lineAt(Uk),
+          Ck = kk.doc.lineAt(Ak);
+        for (let jk = wk.number; jk <= Ck.number; jk++) ck.push(Yk.range(kk.doc.line(jk).from));
+        const Ek = new tR(nR(Rk, jk), `WhatRanLabel ${rk}`);
+        if (ck.push(zk.c.widget({
+            widget: Ek,
             side: 1
-          }).range(Ye.to)), "waiting" === Pe.state) {
-          const ee = new AP(Ne("codeEditorWhatRan:waitingTitle"), jP(se, Ne, te));
-          le.push(ke.c.widget({
-            widget: ee,
+          }).range(wk.to)), "waiting" === Rk.state) {
+          const kk = new XR(jk("codeEditorWhatRan:waitingTitle"), KR(yk, jk, Tk));
+          ck.push(zk.c.widget({
+            widget: kk,
             block: !0,
             side: 2
-          }).range(Ye.to))
+          }).range(wk.to))
         }
       }
-      return ke.c.set(le, !0)
+      return zk.c.set(ck, !0)
     }
 
-    function wP(ee) {
-      return We.M.define({
-        create: Pe => UP(Pe, ee),
-        update: (Pe, Ne) => Ne.state.field(kP) !== Ne.startState.field(kP, !1) || Ne.docChanged || (0, Ee.nb)(Ne.state) !== (0, Ee.nb)(Ne.startState) ? UP(Ne.state, ee) : Pe,
-        provide: ee => ke.i.IP.from(ee)
+    function NR(kk) {
+      return pk.H.define({
+        create: Rk => JR(Rk, kk),
+        update: (Rk, jk) => jk.state.field(FR) !== jk.startState.field(FR, !1) || jk.docChanged || (0, vk.eb)(jk.state) !== (0, vk.eb)(jk.startState) ? JR(jk.state, kk) : Rk,
+        provide: kk => zk.h.VR.from(kk)
       })
     }
-    var EP = Ne(55095);
-    const TP = "#e45649",
-      oP = "#383a42",
-      gP = "#696c77",
-      GP = "#986801",
-      rP = "#e5e5e6",
-      BP = "#fafafa",
-      CP = "#eaeaeb",
-      fP = "#526fff",
-      IP = ke.i.theme({
+    var vR = jk(55336);
+    const fR = "#e45649",
+      iR = "#383a42",
+      VR = "#696c77",
+      sR = "#986801",
+      uR = "#e5e5e6",
+      PR = "#fafafa",
+      mR = "#eaeaeb",
+      hR = "#526fff",
+      gR = zk.h.theme({
         "&": {
-          color: oP,
-          backgroundColor: BP
+          color: iR,
+          backgroundColor: PR
         },
         ".cm-content": {
-          caretColor: fP
+          caretColor: hR
         },
         ".cm-cursor, .cm-dropCursor": {
-          borderLeftColor: fP
+          borderLeftColor: hR
         },
         "&.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground, .cm-selectionBackground, .cm-content ::selection": {
           backgroundColor: "#d7d8de"
         },
         ".cm-panels": {
           backgroundColor: "#f0f0f1",
-          color: oP
+          color: iR
         },
         ".cm-panels.cm-panels-top": {
           borderBottom: "2px solid #d4d4d6"
@@ -687,12 +687,12 @@ export const modules = {
           backgroundColor: "#4078f233"
         },
         ".cm-gutters": {
-          backgroundColor: BP,
-          color: gP,
+          backgroundColor: PR,
+          color: VR,
           border: "none"
         },
         ".cm-activeLineGutter": {
-          backgroundColor: rP
+          backgroundColor: uR
         },
         ".cm-foldPlaceholder": {
           backgroundColor: "transparent",
@@ -701,88 +701,88 @@ export const modules = {
         },
         ".cm-tooltip": {
           border: "none",
-          backgroundColor: CP
+          backgroundColor: mR
         },
         ".cm-tooltip .cm-tooltip-arrow:before": {
           borderTopColor: "transparent",
           borderBottomColor: "transparent"
         },
         ".cm-tooltip .cm-tooltip-arrow:after": {
-          borderTopColor: CP,
-          borderBottomColor: CP
+          borderTopColor: mR,
+          borderBottomColor: mR
         },
         ".cm-tooltip-autocomplete": {
           "& > ul > li[aria-selected]": {
-            backgroundColor: rP,
-            color: oP
+            backgroundColor: uR,
+            color: iR
           }
         }
       }, {
         dark: !1
       }),
-      iP = Ee.c.define([{
-        tag: EP.l.keyword,
+      eR = vk.d.define([{
+        tag: vR.k.keyword,
         color: "#a626a4"
       }, {
-        tag: [EP.l.name, EP.l.deleted, EP.l.character, EP.l.propertyName, EP.l.macroName],
-        color: TP
+        tag: [vR.k.name, vR.k.deleted, vR.k.character, vR.k.propertyName, vR.k.macroName],
+        color: fR
       }, {
-        tag: [EP.l.function(EP.l.variableName), EP.l.labelName],
+        tag: [vR.k.function(vR.k.variableName), vR.k.labelName],
         color: "#4078f2"
       }, {
-        tag: [EP.l.color, EP.l.constant(EP.l.name), EP.l.standard(EP.l.name)],
-        color: GP
+        tag: [vR.k.color, vR.k.constant(vR.k.name), vR.k.standard(vR.k.name)],
+        color: sR
       }, {
-        tag: [EP.l.definition(EP.l.name), EP.l.separator],
-        color: oP
+        tag: [vR.k.definition(vR.k.name), vR.k.separator],
+        color: iR
       }, {
-        tag: [EP.l.typeName, EP.l.className, EP.l.number, EP.l.changed, EP.l.annotation, EP.l.modifier, EP.l.self, EP.l.namespace],
+        tag: [vR.k.typeName, vR.k.className, vR.k.number, vR.k.changed, vR.k.annotation, vR.k.modifier, vR.k.self, vR.k.namespace],
         color: "#c18401"
       }, {
-        tag: [EP.l.operator, EP.l.operatorKeyword, EP.l.url, EP.l.escape, EP.l.regexp, EP.l.link, EP.l.special(EP.l.string)],
+        tag: [vR.k.operator, vR.k.operatorKeyword, vR.k.url, vR.k.escape, vR.k.regexp, vR.k.link, vR.k.special(vR.k.string)],
         color: "#0184bc"
       }, {
-        tag: [EP.l.meta, EP.l.comment],
-        color: gP
+        tag: [vR.k.meta, vR.k.comment],
+        color: VR
       }, {
-        tag: EP.l.strong,
+        tag: vR.k.strong,
         fontWeight: "bold"
       }, {
-        tag: EP.l.emphasis,
+        tag: vR.k.emphasis,
         fontStyle: "italic"
       }, {
-        tag: EP.l.strikethrough,
+        tag: vR.k.strikethrough,
         textDecoration: "line-through"
       }, {
-        tag: EP.l.link,
-        color: gP,
+        tag: vR.k.link,
+        color: VR,
         textDecoration: "underline"
       }, {
-        tag: EP.l.heading,
+        tag: vR.k.heading,
         fontWeight: "bold",
-        color: TP
+        color: fR
       }, {
-        tag: [EP.l.atom, EP.l.bool, EP.l.special(EP.l.variableName)],
-        color: GP
+        tag: [vR.k.atom, vR.k.bool, vR.k.special(vR.k.variableName)],
+        color: sR
       }, {
-        tag: [EP.l.processingInstruction, EP.l.string, EP.l.inserted],
+        tag: [vR.k.processingInstruction, vR.k.string, vR.k.inserted],
         color: "#50a14f"
       }, {
-        tag: EP.l.invalid,
+        tag: vR.k.invalid,
         color: "#000000"
       }]),
-      OP = [IP, (0, Ee.jb)(iP)];
-    var cP = Ne(42291),
-      aP = Ne(55221);
-    const bP = ye.g.define(),
-      eN = ye.h.define({
+      WR = [gR, (0, vk.bb)(eR)];
+    var OR = jk(42520),
+      MR = jk(55460);
+    const kj = Qk.l.define(),
+      Rj = Qk.o.define({
         create: () => !1,
-        update(ee, Pe) {
-          for (const Ne of Pe.effects) Ne.is(bP) && (ee = Ne.value);
-          return ee
+        update(kk, Rk) {
+          for (const jk of Rk.effects) jk.is(kj) && (kk = jk.value);
+          return kk
         }
       }),
-      PN = [{
+      jj = [{
         action: "explain",
         label: "Explain this"
       }, {
@@ -793,661 +793,661 @@ export const modules = {
         label: "Change this\u2026"
       }];
 
-    function NN(ee, Pe) {
-      return [eN, ye.j.fromClass(class {
-        constructor(ee) {
-          this.view = ee, this.onDown = ee => {
-            const Pe = ee.target instanceof Element && null !== ee.target.closest(".cm-tooltip");
-            0 !== ee.button || Pe || this.view.state.field(eN) || this.view.dispatch({
-              effects: bP.of(!0)
+    function rj(kk, Rk) {
+      return [Rj, Qk.r.fromClass(class {
+        constructor(kk) {
+          this.view = kk, this.onDown = kk => {
+            const Rk = kk.target instanceof Element && null !== kk.target.closest(".cm-tooltip");
+            0 !== kk.button || Rk || this.view.state.field(Rj) || this.view.dispatch({
+              effects: kj.of(!0)
             })
           }, this.onUp = () => {
-            this.view.state.field(eN) && this.view.dispatch({
-              effects: bP.of(!1)
+            this.view.state.field(Rj) && this.view.dispatch({
+              effects: kj.of(!1)
             })
-          }, ee.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
+          }, kk.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
         }
         destroy() {
           this.view.dom.removeEventListener("mousedown", this.onDown), document.removeEventListener("mouseup", this.onUp), window.removeEventListener("blur", this.onUp)
         }
-      }), ye.p.compute(["selection", eN], (Ne => function(ee, Pe, Ne) {
-        const Me = ee.selection.main;
-        return Me.empty || ee.field(eN) || ee.sliceDoc(Me.from, Me.to).trim().length < 2 ? null : {
-          pos: Me.from,
+      }), Qk.w.compute(["selection", Rj], (jk => function(kk, Rk, jk) {
+        const rk = kk.selection.main;
+        return rk.empty || kk.field(Rj) || kk.sliceDoc(rk.from, rk.to).trim().length < 2 ? null : {
+          pos: rk.from,
           above: !0,
-          create: ee => {
-            const Me = document.createElement("div");
-            Me.className = "CodeSelectionActions", Me.setAttribute("role", "toolbar"), Me.setAttribute("aria-label", "AI Helper: picked code");
+          create: kk => {
+            const rk = document.createElement("div");
+            rk.className = "CodeSelectionActions", rk.setAttribute("role", "toolbar"), rk.setAttribute("aria-label", "AI Helper: picked code");
             for (const {
-                action: qe,
-                label: ye
+                action: Yk,
+                label: Qk
               }
-              of PN) {
-              if (!Ne && "explain" !== qe) continue;
-              const Ye = document.createElement("button");
-              Ye.type = "button", Ye.textContent = ye, "change" !== qe && (Ye.title = aP.e, Ye.dataset.asksAi = "true"), Ye.addEventListener("mousedown", (ee => {
-                ee.preventDefault()
-              })), Ye.addEventListener("click", (() => {
-                const Ne = ee.state.selection.main;
-                if (Ne.empty) return;
-                const Me = {
-                  action: qe,
-                  path: Pe,
-                  fromLine: ee.state.doc.lineAt(Ne.from).number,
-                  toLine: ee.state.doc.lineAt(Ne.to > Ne.from && ee.state.doc.lineAt(Ne.to).from === Ne.to ? Ne.to - 1 : Ne.to).number,
-                  text: ee.state.sliceDoc(Ne.from, Ne.to)
+              of jj) {
+              if (!jk && "explain" !== Yk) continue;
+              const wk = document.createElement("button");
+              wk.type = "button", wk.textContent = Qk, "change" !== Yk && (wk.title = MR.b, wk.dataset.asksAi = "true"), wk.addEventListener("mousedown", (kk => {
+                kk.preventDefault()
+              })), wk.addEventListener("click", (() => {
+                const jk = kk.state.selection.main;
+                if (jk.empty) return;
+                const rk = {
+                  action: Yk,
+                  path: Rk,
+                  fromLine: kk.state.doc.lineAt(jk.from).number,
+                  toLine: kk.state.doc.lineAt(jk.to > jk.from && kk.state.doc.lineAt(jk.to).from === jk.to ? jk.to - 1 : jk.to).number,
+                  text: kk.state.sliceDoc(jk.from, jk.to)
                 };
-                ve.l.Dx("WorldCodeAiSelection", Me), ee.dispatch({
+                Zk.l.EA("WorldCodeAiSelection", rk), kk.dispatch({
                   selection: {
-                    anchor: Ne.to
+                    anchor: jk.to
                   }
                 })
-              })), Me.appendChild(Ye)
+              })), rk.appendChild(wk)
             }
             return {
-              dom: Me
+              dom: rk
             }
           }
         }
-      }(Ne, ee, Pe)))]
+      }(jk, kk, Rk)))]
     }
-    var MN = Ne(42265);
-    const qN = /(?:api|console)\s*\.\s*log\s*\(\s*/y,
-      yN = {
+    var Yj = jk(42494);
+    const Qj = /(?:api|console)\s*\.\s*log\s*\(\s*/y,
+      wj = {
         n: "\n",
         t: "\t",
         r: "\r"
       };
 
-    function YN(ee, Pe) {
-      const Ne = ee[Pe];
-      let Me = "",
-        qe = !1,
-        ye = Pe + 1;
-      for (; ye < ee.length && ee[ye] !== Ne && ("`" === Ne || "\n" !== ee[ye]);)
-        if ("\\" !== ee[ye]) "`" === Ne && "$" === ee[ye] && "{" === ee[ye + 1] && (qe = !0), qe || (Me += ee[ye]), ye++;
+    function Tj(kk, Rk) {
+      const jk = kk[Rk];
+      let rk = "",
+        Yk = !1,
+        Qk = Rk + 1;
+      for (; Qk < kk.length && kk[Qk] !== jk && ("`" === jk || "\n" !== kk[Qk]);)
+        if ("\\" !== kk[Qk]) "`" === jk && "$" === kk[Qk] && "{" === kk[Qk + 1] && (Yk = !0), Yk || (rk += kk[Qk]), Qk++;
         else {
-          var Ye;
-          const Pe = null !== (Ye = ee[ye + 1]) && void 0 !== Ye ? Ye : "";
-          var te;
-          qe || (Me += null !== (te = yN[Pe]) && void 0 !== te ? te : Pe), ye += 2
+          var wk;
+          const Rk = null !== (wk = kk[Qk + 1]) && void 0 !== wk ? wk : "";
+          var Tk;
+          Yk || (rk += null !== (Tk = wj[Rk]) && void 0 !== Tk ? Tk : Rk), Qk += 2
         } return {
-        end: ye + 1,
-        text: Me,
-        dynamic: qe
+        end: Qk + 1,
+        text: rk,
+        dynamic: Yk
       }
     }
 
-    function tN(ee) {
-      const Pe = [],
-        Ne = new Map,
-        Me = [];
-      let qe = 1,
-        ye = 0;
-      for (; ye < ee.length;) {
-        const te = ee[ye];
-        if ("\n" === te) qe++, ye++;
-        else if ("/" === te && "/" === ee[ye + 1]) ye = ee.indexOf("\n", ye), ye = -1 === ye ? ee.length : ye;
-        else if ("/" === te && "*" === ee[ye + 1]) {
-          const Pe = ee.indexOf("*/", ye + 2),
-            Ne = -1 === Pe ? ee.length : Pe + 2;
-          qe += ee.slice(ye, Ne).split("\n").length - 1, ye = Ne
-        } else if ("'" === te || '"' === te || "`" === te) {
+    function cj(kk) {
+      const Rk = [],
+        jk = new Map,
+        rk = [];
+      let Yk = 1,
+        Qk = 0;
+      for (; Qk < kk.length;) {
+        const Tk = kk[Qk];
+        if ("\n" === Tk) Yk++, Qk++;
+        else if ("/" === Tk && "/" === kk[Qk + 1]) Qk = kk.indexOf("\n", Qk), Qk = -1 === Qk ? kk.length : Qk;
+        else if ("/" === Tk && "*" === kk[Qk + 1]) {
+          const Rk = kk.indexOf("*/", Qk + 2),
+            jk = -1 === Rk ? kk.length : Rk + 2;
+          Yk += kk.slice(Qk, jk).split("\n").length - 1, Qk = jk
+        } else if ("'" === Tk || '"' === Tk || "`" === Tk) {
           const {
-            end: Pe
-          } = YN(ee, ye);
-          qe += ee.slice(ye, Pe).split("\n").length - 1, ye = Pe
-        } else if ("{" === te) Me.push(ye++);
-        else if ("}" === te) {
-          const ee = Me.pop();
-          void 0 !== ee && Ne.set(ee, ye), ye++
+            end: Rk
+          } = Tj(kk, Qk);
+          Yk += kk.slice(Qk, Rk).split("\n").length - 1, Qk = Rk
+        } else if ("{" === Tk) rk.push(Qk++);
+        else if ("}" === Tk) {
+          const kk = rk.pop();
+          void 0 !== kk && jk.set(kk, Qk), Qk++
         } else {
-          var Ye;
-          qN.lastIndex = ye;
-          if (!(/[\w$.]/.test(null !== (Ye = ee[ye - 1]) && void 0 !== Ye ? Ye : "") ? null : qN.exec(ee))) {
-            ye++;
+          var wk;
+          Qj.lastIndex = Qk;
+          if (!(/[\w$.]/.test(null !== (wk = kk[Qk - 1]) && void 0 !== wk ? wk : "") ? null : Qj.exec(kk))) {
+            Qk++;
             continue
           }
-          const Ne = qN.lastIndex,
-            Me = ee[Ne],
-            te = "'" === Me || '"' === Me || "`" === Me ? YN(ee, Ne).text : "";
-          Pe.push({
-            pos: ye,
-            line: qe,
-            literal: "" === te ? null : te
-          }), ye = Ne
+          const jk = Qj.lastIndex,
+            rk = kk[jk],
+            Tk = "'" === rk || '"' === rk || "`" === rk ? Tj(kk, jk).text : "";
+          Rk.push({
+            pos: Qk,
+            line: Yk,
+            literal: "" === Tk ? null : Tk
+          }), Qk = jk
         }
       }
       return {
-        code: ee,
-        logCalls: Pe,
-        closingBrace: Ne
+        code: kk,
+        logCalls: Rk,
+        closingBrace: jk
       }
     }
 
-    function lN(ee, Pe) {
-      const Ne = new RegExp(`^[ \\t]*(?:export[ \\t]+)?(?:(?:const|let|var|function)[ \\t]+|globalThis[ \\t]*\\.[ \\t]*)?${Me=Pe,Me.replace(/[$.*+?^()[\]{}|\\]/g,"\\$&")}[ \\t]*(?:=(?!=)|\\()`, "gm");
-      var Me;
-      const qe = [...ee.matchAll(Ne)];
-      if (1 !== qe.length) return;
+    function yj(kk, Rk) {
+      const jk = new RegExp(`^[ \\t]*(?:export[ \\t]+)?(?:(?:const|let|var|function)[ \\t]+|globalThis[ \\t]*\\.[ \\t]*)?${rk=Rk,rk.replace(/[$.*+?^()[\]{}|\\]/g,"\\$&")}[ \\t]*(?:=(?!=)|\\()`, "gm");
+      var rk;
+      const Yk = [...kk.matchAll(jk)];
+      if (1 !== Yk.length) return;
       const {
-        index: ye
-      } = qe[0];
+        index: Qk
+      } = Yk[0];
       return {
-        line: ee.slice(0, ye).split("\n").length,
-        index: ye,
-        end: ye + qe[0][0].length
+        line: kk.slice(0, Qk).split("\n").length,
+        index: Qk,
+        end: Qk + Yk[0][0].length
       }
     }
 
-    function sN(ee, Pe) {
-      var Ne;
-      return null === (Ne = lN(ee, Pe)) || void 0 === Ne ? void 0 : Ne.line
+    function Uj(kk, Rk) {
+      var jk;
+      return null === (jk = yj(kk, Rk)) || void 0 === jk ? void 0 : jk.line
     }
 
-    function QN(ee, Pe) {
-      const Ne = lN(ee.code, Pe);
-      if (!Ne) return;
-      const Me = ee.code.indexOf("\n", ee.code.indexOf("\n", Ne.end) + 1),
-        qe = -1 === Me ? ee.code.length : Me;
-      for (const [ye, Ye] of ee.closingBrace)
-        if (ye >= Ne.end && ye < qe) return {
-          from: ye,
-          to: Ye
+    function Aj(kk, Rk) {
+      const jk = yj(kk.code, Rk);
+      if (!jk) return;
+      const rk = kk.code.indexOf("\n", kk.code.indexOf("\n", jk.end) + 1),
+        Yk = -1 === rk ? kk.code.length : rk;
+      for (const [Qk, wk] of kk.closingBrace)
+        if (Qk >= jk.end && Qk < Yk) return {
+          from: Qk,
+          to: wk
         }
     }
 
-    function xN(ee, Pe, Ne, Me) {
-      const qe = new Map;
-      for (const Ye of new Set([...Me, Ne])) {
-        const Pe = QN(ee, Ye);
-        Pe && qe.set(Ye, Pe)
+    function Cj(kk, Rk, jk, rk) {
+      const Yk = new Map;
+      for (const wk of new Set([...rk, jk])) {
+        const Rk = Aj(kk, wk);
+        Rk && Yk.set(wk, Rk)
       }
-      if (Ne !== xP.f && !qe.has(Ne)) return;
-      const ye = ee.logCalls.filter((ee => {
-        if (null !== ee.literal && !Pe.startsWith(`"${ee.literal}`)) return !1;
-        for (const [Pe, Me] of qe)
-          if (Pe !== Ne && ee.pos > Me.from && ee.pos < Me.to) return !1;
+      if (jk !== CR.i && !Yk.has(jk)) return;
+      const Qk = kk.logCalls.filter((kk => {
+        if (null !== kk.literal && !Rk.startsWith(`"${kk.literal}`)) return !1;
+        for (const [Rk, rk] of Yk)
+          if (Rk !== jk && kk.pos > rk.from && kk.pos < rk.to) return !1;
         return !0
       }));
-      return 1 === ye.length ? ye[0].line : void 0
+      return 1 === Qk.length ? Qk[0].line : void 0
     }
 
-    function RN(ee) {
-      var Pe;
-      const Ne = ee.runs.at(-1);
-      return "pending" === (null === Ne || void 0 === Ne ? void 0 : Ne.verdict) ? null : null !== (Pe = null === Ne || void 0 === Ne ? void 0 : Ne.id) && void 0 !== Pe ? Pe : 0
+    function Ej(kk) {
+      var Rk;
+      const jk = kk.runs.at(-1);
+      return "pending" === (null === jk || void 0 === jk ? void 0 : jk.verdict) ? null : null !== (Rk = null === jk || void 0 === jk ? void 0 : jk.id) && void 0 !== Rk ? Rk : 0
     }
 
-    function LN(ee, Pe) {
-      return "notStarted" === ee.kind || "notStarted" !== (null === Pe || void 0 === Pe ? void 0 : Pe.verdict) && ("error" === ee.kind || "log" === ee.kind)
+    function Gj(kk, Rk) {
+      return "notStarted" === kk.kind || "notStarted" !== (null === Rk || void 0 === Rk ? void 0 : Rk.verdict) && ("error" === kk.kind || "log" === kk.kind)
     }
 
-    function mN(ee, Pe, Ne) {
-      const Me = (0, xP.m)(ee.kind);
+    function Lj(kk, Rk, jk) {
+      const rk = (0, CR.m)(kk.kind);
       return {
-        line: Pe,
-        kind: Me ? "error" : "log",
-        anchor: Ne,
-        ...void 0 !== ee.callback ? {
-          callback: ee.callback
+        line: Rk,
+        kind: rk ? "error" : "log",
+        anchor: jk,
+        ...void 0 !== kk.callback ? {
+          callback: kk.callback
         } : {},
-        text: Me ? (0, MN.c)(ee.text).text : ee.text,
-        raw: ee.text,
-        count: ee.count,
-        lastAt: ee.lastAt,
-        emptyValue: Me && /\b(?:undefined|null)\b/.test(ee.text),
-        entryIds: [ee.id]
+        text: rk ? (0, Yj.c)(kk.text).text : kk.text,
+        raw: kk.text,
+        count: kk.count,
+        lastAt: kk.lastAt,
+        emptyValue: rk && /\b(?:undefined|null)\b/.test(kk.text),
+        entryIds: [kk.id]
       }
     }
 
-    function hN(ee) {
-      return ("error" === ee.kind ? 2 : 0) + ("line" === ee.anchor ? 1 : 0)
+    function Dj(kk) {
+      return ("error" === kk.kind ? 2 : 0) + ("line" === kk.anchor ? 1 : 0)
     }
 
-    function uN(ee, Pe, Ne, Me) {
-      var qe;
-      const ye = ee.runs.at(-1),
-        Ye = null !== (qe = null === ye || void 0 === ye ? void 0 : ye.callbacks) && void 0 !== qe ? qe : [],
-        te = new Map,
-        le = ee => {
-          const Pe = te.get(ee.line);
-          te.set(ee.line, Pe ? function(ee, Pe) {
-            const [Ne, Me] = hN(Pe) > hN(ee) || hN(Pe) === hN(ee) && Pe.lastAt >= ee.lastAt ? [Pe, ee] : [ee, Pe];
+    function bj(kk, Rk, jk, rk) {
+      var Yk;
+      const Qk = kk.runs.at(-1),
+        wk = null !== (Yk = null === Qk || void 0 === Qk ? void 0 : Qk.callbacks) && void 0 !== Yk ? Yk : [],
+        Tk = new Map,
+        ck = kk => {
+          const Rk = Tk.get(kk.line);
+          Tk.set(kk.line, Rk ? function(kk, Rk) {
+            const [jk, rk] = Dj(Rk) > Dj(kk) || Dj(Rk) === Dj(kk) && Rk.lastAt >= kk.lastAt ? [Rk, kk] : [kk, Rk];
             return {
-              ...Ne,
-              count: Ne.kind === Me.kind ? Ne.count + Me.count : Ne.count,
-              lastAt: Math.max(Ne.lastAt, Me.lastAt),
-              entryIds: [...Ne.entryIds, ...Me.entryIds]
+              ...jk,
+              count: jk.kind === rk.kind ? jk.count + rk.count : jk.count,
+              lastAt: Math.max(jk.lastAt, rk.lastAt),
+              entryIds: [...jk.entryIds, ...rk.entryIds]
             }
-          }(Pe, ee) : ee)
+          }(Rk, kk) : kk)
         };
-      let se;
-      for (const Qe of function(ee) {
-          const Pe = RN(ee);
-          return ee.entries.filter((ee => ee.runId === Pe))
-        }(ee)) {
-        if (!LN(Qe, ye) || !((0, xP.m)(Qe.kind) ? Me.errors : Me.logs)) continue;
-        if (Qe.location) {
-          Qe.location.path === Pe && le(mN(Qe, Qe.location.line, "line"));
+      let yk;
+      for (const Uk of function(kk) {
+          const Rk = Ej(kk);
+          return kk.entries.filter((kk => kk.runId === Rk))
+        }(kk)) {
+        if (!Gj(Uk, Qk) || !((0, CR.m)(Uk.kind) ? rk.errors : rk.logs)) continue;
+        if (Uk.location) {
+          Uk.location.path === Rk && ck(Lj(Uk, Uk.location.line, "line"));
           continue
         }
-        const ee = Qe.codeBlock && Pe === cP.d ? xP.f : Qe.callback;
-        if (void 0 === ee) continue;
-        if ("log" === Qe.kind) {
-          se ??= tN(Ne);
-          const Pe = xN(se, Qe.text, ee, Ye);
-          void 0 !== Pe && le(mN(Qe, Pe, "line"));
+        const kk = Uk.codeBlock && Rk === OR.c ? CR.i : Uk.callback;
+        if (void 0 === kk) continue;
+        if ("log" === Uk.kind) {
+          yk ??= cj(jk);
+          const Rk = Cj(yk, Uk.text, kk, wk);
+          void 0 !== Rk && ck(Lj(Uk, Rk, "line"));
           continue
         }
-        const qe = ee === xP.f ? void 0 : sN(Ne, ee);
-        void 0 !== qe && le(mN(Qe, qe, "callback"))
+        const Yk = kk === CR.i ? void 0 : Uj(jk, kk);
+        void 0 !== Yk && ck(Lj(Uk, Yk, "callback"))
       }
-      return [...te.values()].sort(((ee, Pe) => ee.line - Pe.line))
+      return [...Tk.values()].sort(((kk, Rk) => kk.line - Rk.line))
     }
 
-    function HN(ee, Pe) {
-      return (0, tP.z)(HP.h.get().getCurrentLanguageCode(), `codeEditorConsoleNotes:${ee}`, Pe)
+    function Bj(kk, Rk) {
+      return (0, cR.v)(BR.i.get().getCurrentLanguageCode(), `codeEditorConsoleNotes:${kk}`, Rk)
     }
 
-    function XN(ee, Pe, Ne) {
-      const Me = document.createElement(ee);
-      return Me.className = Pe, Ne.appendChild(Me), Me
+    function Ij(kk, Rk, jk) {
+      const rk = document.createElement(kk);
+      return rk.className = Rk, jk.appendChild(rk), rk
     }
-    class dN {
-      constructor(ee) {
+    class dj {
+      constructor(kk) {
         this.dom = document.createElement("div"), this.title = void 0, this.value = void 0, this.count = void 0, this.where = void 0, this.stale = void 0, this.raw = void 0, this.rawText = void 0, this.dom.className = "cm-codeNotePopover", this.dom.setAttribute("role", "dialog");
-        const Pe = XN("div", "cm-codeNotePopoverHeader", this.dom);
-        this.title = XN("strong", "cm-codeNotePopoverTitle", Pe);
-        const Ne = XN("button", "cm-codeNotePopoverClose", Pe);
-        Ne.type = "button", Ne.textContent = "\xd7", Ne.setAttribute("aria-label", HN("close")), Ne.addEventListener("mousedown", (ee => {
-          ee.preventDefault()
-        })), Ne.addEventListener("click", ee), this.value = XN("pre", "cm-codeNotePopoverValue", this.dom), this.count = XN("div", "cm-codeNotePopoverCount", this.dom), this.where = XN("div", "cm-codeNotePopoverWhere", this.dom), this.stale = XN("div", "cm-codeNotePopoverStale", this.dom), this.stale.textContent = HN("stale"), this.raw = XN("details", "cm-codeNotePopoverRaw", this.dom), XN("summary", "", this.raw).textContent = HN("raw"), this.rawText = XN("pre", "", this.raw)
+        const Rk = Ij("div", "cm-codeNotePopoverHeader", this.dom);
+        this.title = Ij("strong", "cm-codeNotePopoverTitle", Rk);
+        const jk = Ij("button", "cm-codeNotePopoverClose", Rk);
+        jk.type = "button", jk.textContent = "\xd7", jk.setAttribute("aria-label", Bj("close")), jk.addEventListener("mousedown", (kk => {
+          kk.preventDefault()
+        })), jk.addEventListener("click", kk), this.value = Ij("pre", "cm-codeNotePopoverValue", this.dom), this.count = Ij("div", "cm-codeNotePopoverCount", this.dom), this.where = Ij("div", "cm-codeNotePopoverWhere", this.dom), this.stale = Ij("div", "cm-codeNotePopoverStale", this.dom), this.stale.textContent = Bj("stale"), this.raw = Ij("details", "cm-codeNotePopoverRaw", this.dom), Ij("summary", "", this.raw).textContent = Bj("raw"), this.rawText = Ij("pre", "", this.raw)
       }
-      show(ee) {
-        var Pe;
-        const Ne = "error" === ee.kind;
-        this.dom.classList.toggle("cm-codeNotePopoverError", Ne), this.title.textContent = Ne ? ee.text : HN("logTitle"), this.value.hidden = Ne, this.value.textContent = Ne ? "" : ee.text, this.count.hidden = ee.count < 2, this.count.textContent = HN(Ne ? "happened" : "printed", {
-          count: String(ee.count)
-        }), this.where.textContent = HN(function(ee) {
-          return "log" === ee.kind ? "whereLog" : "callback" === ee.anchor ? "whereCallback" : ee.emptyValue ? "whereEmpty" : "whereLine"
-        }(ee), {
-          callback: null !== (Pe = ee.callback) && void 0 !== Pe ? Pe : ""
-        }), this.stale.hidden = !ee.stale, this.raw.hidden = !Ne || ee.raw === ee.text, this.rawText.textContent = ee.raw
+      show(kk) {
+        var Rk;
+        const jk = "error" === kk.kind;
+        this.dom.classList.toggle("cm-codeNotePopoverError", jk), this.title.textContent = jk ? kk.text : Bj("logTitle"), this.value.hidden = jk, this.value.textContent = jk ? "" : kk.text, this.count.hidden = kk.count < 2, this.count.textContent = Bj(jk ? "happened" : "printed", {
+          count: String(kk.count)
+        }), this.where.textContent = Bj(function(kk) {
+          return "log" === kk.kind ? "whereLog" : "callback" === kk.anchor ? "whereCallback" : kk.emptyValue ? "whereEmpty" : "whereLine"
+        }(kk), {
+          callback: null !== (Rk = kk.callback) && void 0 !== Rk ? Rk : ""
+        }), this.stale.hidden = !kk.stale, this.raw.hidden = !jk || kk.raw === kk.text, this.rawText.textContent = kk.raw
       }
     }
-    const VN = 3,
-      FN = 250,
-      SN = new WeakMap,
-      ZN = We.L.define(),
-      jN = We.L.define();
+    const lj = 3,
+      Sj = 250,
+      qj = new WeakMap,
+      nj = pk.F.define(),
+      Kj = pk.F.define();
 
-    function KN(ee, Pe, Ne) {
-      return Pe.notes.flatMap((Me => {
-        const qe = function(ee, Pe, Ne) {
-          if (Ne < 1 || Ne > ee.lines) return null;
+    function aj(kk, Rk, jk) {
+      return Rk.notes.flatMap((rk => {
+        const Yk = function(kk, Rk, jk) {
+          if (jk < 1 || jk > kk.lines) return null;
           const {
-            from: Me,
-            to: qe
-          } = ee.line(Ne);
+            from: rk,
+            to: Yk
+          } = kk.line(jk);
           return {
-            pos: Pe.mapPos(Me, 1),
-            stale: !1 !== Pe.touchesRange(Me, qe)
+            pos: Rk.mapPos(rk, 1),
+            stale: !1 !== Rk.touchesRange(rk, Yk)
           }
-        }(Pe.ran, Pe.changes, Me.line);
-        return qe ? [{
-          ...Me,
-          path: ee,
-          lineNow: Ne.lineAt(qe.pos).number,
-          stale: qe.stale || Pe.lostEdits
+        }(Rk.ran, Rk.changes, rk.line);
+        return Yk ? [{
+          ...rk,
+          path: kk,
+          lineNow: jk.lineAt(Yk.pos).number,
+          stale: Yk.stale || Rk.lostEdits
         }] : []
       }))
     }
 
-    function zN(ee) {
-      return JSON.stringify(ee.map((ee => {
+    function pj(kk) {
+      return JSON.stringify(kk.map((kk => {
         let {
-          line: Pe,
-          kind: Ne,
-          anchor: Me,
-          count: qe,
-          text: ye
-        } = ee;
-        return [Pe, Ne, Me, qe, ye]
+          line: Rk,
+          kind: jk,
+          anchor: rk,
+          count: Yk,
+          text: Qk
+        } = kk;
+        return [Rk, jk, rk, Yk, Qk]
       })))
     }
-    class WN extends ke.q {
-      constructor(ee, Pe) {
-        super(), this.note = ee, this.toggle = Pe
+    class zj extends zk.q {
+      constructor(kk, Rk) {
+        super(), this.note = kk, this.toggle = Rk
       }
-      eq(ee) {
-        const [Pe, Ne] = [this.note, ee.note];
-        return Pe.line === Ne.line && Pe.kind === Ne.kind && Pe.anchor === Ne.anchor && Pe.text === Ne.text && Pe.count === Ne.count && Pe.stale === Ne.stale
+      eq(kk) {
+        const [Rk, jk] = [this.note, kk.note];
+        return Rk.line === jk.line && Rk.kind === jk.kind && Rk.anchor === jk.anchor && Rk.text === jk.text && Rk.count === jk.count && Rk.stale === jk.stale
       }
       toDOM() {
         const {
-          note: ee
-        } = this, Pe = document.createElement("span");
-        Pe.className = `cm-codeNoteChip cm-codeNote-${ee.kind}`, Pe.classList.toggle("cm-codeNoteSomewhere", "callback" === ee.anchor), Pe.classList.toggle("cm-codeNoteStale", ee.stale), Pe.setAttribute("role", "button"), Pe.title = ee.text;
-        const Ne = document.createElement("span");
-        if (Ne.className = "cm-codeNoteChipText", Ne.textContent = function(ee) {
-            return "log" === ee.kind ? ee.text : (0, MN.c)(ee.raw, void 0, !1).text.replace(/^Your code hit an error: /, "")
-          }(ee), Pe.appendChild(Ne), ee.count > 1) {
-          const Ne = document.createElement("span");
-          Ne.className = "cm-codeNoteChipCount", Ne.textContent = `\xd7${ee.count}`, Pe.appendChild(Ne)
+          note: kk
+        } = this, Rk = document.createElement("span");
+        Rk.className = `cm-codeNoteChip cm-codeNote-${kk.kind}`, Rk.classList.toggle("cm-codeNoteSomewhere", "callback" === kk.anchor), Rk.classList.toggle("cm-codeNoteStale", kk.stale), Rk.setAttribute("role", "button"), Rk.title = kk.text;
+        const jk = document.createElement("span");
+        if (jk.className = "cm-codeNoteChipText", jk.textContent = function(kk) {
+            return "log" === kk.kind ? kk.text : (0, Yj.c)(kk.raw, void 0, !1).text.replace(/^Your code hit an error: /, "")
+          }(kk), Rk.appendChild(jk), kk.count > 1) {
+          const jk = document.createElement("span");
+          jk.className = "cm-codeNoteChipCount", jk.textContent = `\xd7${kk.count}`, Rk.appendChild(jk)
         }
-        return Pe.addEventListener("mousedown", (ee => {
-          ee.preventDefault()
-        })), Pe.addEventListener("click", (() => {
-          this.toggle(ee.line)
-        })), Pe
+        return Rk.addEventListener("mousedown", (kk => {
+          kk.preventDefault()
+        })), Rk.addEventListener("click", (() => {
+          this.toggle(kk.line)
+        })), Rk
       }
     }
-    class kN extends ke.j {
-      constructor(ee) {
-        super(), this.note = ee
+    class Fj extends zk.l {
+      constructor(kk) {
+        super(), this.note = kk
       }
-      eq(ee) {
-        var Pe, Ne, Me, qe, ye, Ye;
-        return (null === (Pe = this.note) || void 0 === Pe ? void 0 : Pe.kind) === (null === (Ne = ee.note) || void 0 === Ne ? void 0 : Ne.kind) && (null === (Me = this.note) || void 0 === Me ? void 0 : Me.anchor) === (null === (qe = ee.note) || void 0 === qe ? void 0 : qe.anchor) && (null === (ye = this.note) || void 0 === ye ? void 0 : ye.stale) === (null === (Ye = ee.note) || void 0 === Ye ? void 0 : Ye.stale)
+      eq(kk) {
+        var Rk, jk, rk, Yk, Qk, wk;
+        return (null === (Rk = this.note) || void 0 === Rk ? void 0 : Rk.kind) === (null === (jk = kk.note) || void 0 === jk ? void 0 : jk.kind) && (null === (rk = this.note) || void 0 === rk ? void 0 : rk.anchor) === (null === (Yk = kk.note) || void 0 === Yk ? void 0 : Yk.anchor) && (null === (Qk = this.note) || void 0 === Qk ? void 0 : Qk.stale) === (null === (wk = kk.note) || void 0 === wk ? void 0 : wk.stale)
       }
       toDOM() {
-        const ee = document.createElement("span"),
+        const kk = document.createElement("span"),
           {
-            note: Pe
+            note: Rk
           } = this;
-        return ee.className = Pe ? `cm-codeNoteDot cm-codeNote-${Pe.kind}` : "cm-codeNoteDot", ee.classList.toggle("cm-codeNoteSomewhere", "callback" === (null === Pe || void 0 === Pe ? void 0 : Pe.anchor)), ee.classList.toggle("cm-codeNoteStale", !0 === (null === Pe || void 0 === Pe ? void 0 : Pe.stale)), ee
+        return kk.className = Rk ? `cm-codeNoteDot cm-codeNote-${Rk.kind}` : "cm-codeNoteDot", kk.classList.toggle("cm-codeNoteSomewhere", "callback" === (null === Rk || void 0 === Rk ? void 0 : Rk.anchor)), kk.classList.toggle("cm-codeNoteStale", !0 === (null === Rk || void 0 === Rk ? void 0 : Rk.stale)), kk
       }
     }
 
-    function DN(ee, Pe, Ne) {
-      var Me;
-      if (!Pe.errors && !Pe.logs) return [];
-      const qe = null !== (Me = SN.get(Ne)) && void 0 !== Me ? Me : new Map;
-      SN.set(Ne, qe);
-      const ye = We.M.define({
-          create(Me) {
-            const ye = Ne.getState(),
-              Ye = RN(ye),
-              te = qe.get(ee),
-              le = {
-                ran: Me.doc,
-                changes: We.ChangeSet.empty(Me.doc.length),
+    function Hj(kk, Rk, jk) {
+      var rk;
+      if (!Rk.errors && !Rk.logs) return [];
+      const Yk = null !== (rk = qj.get(jk)) && void 0 !== rk ? rk : new Map;
+      qj.set(jk, Yk);
+      const Qk = pk.H.define({
+          create(rk) {
+            const Qk = jk.getState(),
+              wk = Ej(Qk),
+              Tk = Yk.get(kk),
+              ck = {
+                ran: rk.doc,
+                changes: pk.ChangeSet.empty(rk.doc.length),
                 lostEdits: !1
               };
-            let se = le;
-            te && te.runKey === Ye && (se = te.changes.apply(te.ran).eq(Me.doc) ? te : {
-              ...le,
+            let yk = ck;
+            Tk && Tk.runKey === wk && (yk = Tk.changes.apply(Tk.ran).eq(rk.doc) ? Tk : {
+              ...ck,
               lostEdits: !0
             });
-            const Qe = null === Ye ? [] : uN(ye, ee, se.ran.toString(), Pe),
-              xe = {
-                runKey: Ye,
-                ran: se.ran,
-                changes: se.changes,
-                lostEdits: se.lostEdits,
-                notes: Qe,
+            const Uk = null === wk ? [] : bj(Qk, kk, yk.ran.toString(), Rk),
+              Ak = {
+                runKey: wk,
+                ran: yk.ran,
+                changes: yk.changes,
+                lostEdits: yk.lostEdits,
+                notes: Uk,
                 openLine: null
               };
             return {
-              ...xe,
-              placed: KN(ee, xe, Me.doc)
+              ...Ak,
+              placed: aj(kk, Ak, rk.doc)
             }
           },
-          update(Pe, Ne) {
-            let Me = Pe;
-            Ne.docChanged && (Me = {
-              ...Me,
-              changes: Me.changes.compose(Ne.changes)
+          update(Rk, jk) {
+            let rk = Rk;
+            jk.docChanged && (rk = {
+              ...rk,
+              changes: rk.changes.compose(jk.changes)
             });
-            for (const ee of Ne.effects)
-              if (ee.is(ZN)) {
+            for (const kk of jk.effects)
+              if (kk.is(nj)) {
                 const {
-                  runKey: Pe,
-                  notes: qe
-                } = ee.value, ye = Pe !== Me.runKey;
-                ye && null !== Me.runKey && (Me = {
-                  ...Me,
-                  ran: Ne.state.doc,
-                  changes: We.ChangeSet.empty(Ne.state.doc.length),
+                  runKey: Rk,
+                  notes: Yk
+                } = kk.value, Qk = Rk !== rk.runKey;
+                Qk && null !== rk.runKey && (rk = {
+                  ...rk,
+                  ran: jk.state.doc,
+                  changes: pk.ChangeSet.empty(jk.state.doc.length),
                   lostEdits: !1
-                }), Me = {
-                  ...Me,
-                  runKey: Pe,
-                  notes: qe,
-                  openLine: ye ? null : Me.openLine
+                }), rk = {
+                  ...rk,
+                  runKey: Rk,
+                  notes: Yk,
+                  openLine: Qk ? null : rk.openLine
                 }
-              } else ee.is(jN) && (Me = {
-                ...Me,
-                openLine: ee.value
+              } else kk.is(Kj) && (rk = {
+                ...rk,
+                openLine: kk.value
               });
-            return Me === Pe ? Pe : {
-              ...Me,
-              placed: KN(ee, Me, Ne.state.doc)
+            return rk === Rk ? Rk : {
+              ...rk,
+              placed: aj(kk, rk, jk.state.doc)
             }
           },
-          provide: ee => ke.hb.compute([ee], (Pe => {
+          provide: kk => zk.cb.compute([kk], (Rk => {
             const {
-              openLine: Ne,
-              placed: Me
-            } = Pe.field(ee), qe = Me.find((ee => ee.line === Ne));
-            return qe ? {
-              pos: Pe.doc.line(qe.lineNow).to,
+              openLine: jk,
+              placed: rk
+            } = Rk.field(kk), Yk = rk.find((kk => kk.line === jk));
+            return Yk ? {
+              pos: Rk.doc.line(Yk.lineNow).to,
               above: !1,
-              create: te(qe.line)
+              create: Tk(Yk.line)
             } : null
           }))
         }),
-        Ye = new Map;
+        wk = new Map;
 
-      function te(ee) {
-        let Pe = Ye.get(ee);
-        return Pe || (Pe = Pe => {
-          const Ne = new dN((() => {
-              Pe.dispatch({
-                effects: jN.of(null)
+      function Tk(kk) {
+        let Rk = wk.get(kk);
+        return Rk || (Rk = Rk => {
+          const jk = new dj((() => {
+              Rk.dispatch({
+                effects: Kj.of(null)
               })
             })),
-            Me = Pe => {
-              const Me = Pe.field(ye).placed.find((Pe => Pe.line === ee));
-              Me && Ne.show(Me)
+            rk = Rk => {
+              const rk = Rk.field(Qk).placed.find((Rk => Rk.line === kk));
+              rk && jk.show(rk)
             };
-          return Me(Pe.state), {
-            dom: Ne.dom,
-            update: ee => {
-              Me(ee.state)
+          return rk(Rk.state), {
+            dom: jk.dom,
+            update: kk => {
+              rk(kk.state)
             }
           }
-        }, Ye.set(ee, Pe)), Pe
+        }, wk.set(kk, Rk)), Rk
       }
-      const le = ke.n.fromClass(class {
-        constructor(ee) {
-          this.view = ee, this.IP = void 0, this.timer = null, this.unsubscribe = void 0, this.toggle = ee => {
-            const Pe = this.view.state.field(ye).openLine;
+      const ck = zk.m.fromClass(class {
+        constructor(kk) {
+          this.view = kk, this.VR = void 0, this.timer = null, this.unsubscribe = void 0, this.toggle = kk => {
+            const Rk = this.view.state.field(Qk).openLine;
             this.view.dispatch({
-              effects: jN.of(Pe === ee ? null : ee)
+              effects: Kj.of(Rk === kk ? null : kk)
             })
-          }, this.IP = this.chips(), this.unsubscribe = Ne.subscribe((() => {
+          }, this.VR = this.chips(), this.unsubscribe = jk.subscribe((() => {
             this.schedule()
           }))
         }
-        update(Pe) {
-          const Ne = Pe.state.field(ye);
-          (Pe.docChanged || Pe.viewportChanged || Pe.startState.field(ye) !== Ne) && (this.IP = this.chips()), Pe.docChanged && this.schedule(), qe.set(ee, Ne)
+        update(Rk) {
+          const jk = Rk.state.field(Qk);
+          (Rk.docChanged || Rk.viewportChanged || Rk.startState.field(Qk) !== jk) && (this.VR = this.chips()), Rk.docChanged && this.schedule(), Yk.set(kk, jk)
         }
         destroy() {
-          var ee;
-          window.clearTimeout(null !== (ee = this.timer) && void 0 !== ee ? ee : void 0), this.unsubscribe()
+          var kk;
+          window.clearTimeout(null !== (kk = this.timer) && void 0 !== kk ? kk : void 0), this.unsubscribe()
         }
         chips() {
           const {
-            state: ee
-          } = this.view, Pe = [... function(ee, Pe, Ne) {
-            const Me = ee.filter(Pe).sort(((ee, Pe) => hN(Pe) - hN(ee) || ee.line - Pe.line));
-            return new Set(Me.slice(0, Ne))
-          }(ee.field(ye).placed, (Pe => {
+            state: kk
+          } = this.view, Rk = [... function(kk, Rk, jk) {
+            const rk = kk.filter(Rk).sort(((kk, Rk) => Dj(Rk) - Dj(kk) || kk.line - Rk.line));
+            return new Set(rk.slice(0, jk))
+          }(kk.field(Qk).placed, (Rk => {
             const {
-              from: Ne,
-              to: Me
-            } = ee.doc.line(Pe.lineNow);
-            return this.view.pNe.some((ee => ee.from <= Me && ee.to >= Ne))
-          }), VN)].map((Pe => ke.c.widget({
-            widget: new WN(Pe, this.toggle),
+              from: jk,
+              to: rk
+            } = kk.doc.line(Rk.lineNow);
+            return this.view.hjk.some((kk => kk.from <= rk && kk.to >= jk))
+          }), lj)].map((Rk => zk.c.widget({
+            widget: new zj(Rk, this.toggle),
             side: 1
-          }).range(ee.doc.line(Pe.lineNow).to)));
-          return ke.c.set(Pe, !0)
+          }).range(kk.doc.line(Rk.lineNow).to)));
+          return zk.c.set(Rk, !0)
         }
         schedule() {
           null === this.timer && (this.timer = window.setTimeout((() => {
             this.timer = null, this.refresh()
-          }), FN))
+          }), Sj))
         }
         refresh() {
-          const Me = Ne.getState(),
-            qe = RN(Me),
-            Ye = this.view.state.field(ye),
-            te = qe !== Ye.runKey && null !== Ye.runKey ? this.view.state.doc : Ye.ran,
-            le = null === qe ? [] : uN(Me, ee, te.toString(), Pe);
-          qe === Ye.runKey && zN(le) === zN(Ye.notes) || this.view.dispatch({
-            effects: ZN.of({
-              runKey: qe,
-              notes: le
+          const rk = jk.getState(),
+            Yk = Ej(rk),
+            wk = this.view.state.field(Qk),
+            Tk = Yk !== wk.runKey && null !== wk.runKey ? this.view.state.doc : wk.ran,
+            ck = null === Yk ? [] : bj(rk, kk, Tk.toString(), Rk);
+          Yk === wk.runKey && pj(ck) === pj(wk.notes) || this.view.dispatch({
+            effects: nj.of({
+              runKey: Yk,
+              notes: ck
             })
           })
         }
       }, {
-        provide: ee => ke.i.IP.of((Pe => {
-          var Ne, Me;
-          return null !== (Ne = null === (Me = Pe.plugin(ee)) || void 0 === Me ? void 0 : Me.IP) && void 0 !== Ne ? Ne : ke.c.none
+        provide: kk => zk.h.VR.of((Rk => {
+          var jk, rk;
+          return null !== (jk = null === (rk = Rk.plugin(kk)) || void 0 === rk ? void 0 : rk.VR) && void 0 !== jk ? jk : zk.c.none
         }))
       });
-      return [ye, le, (0, ke.D)({
+      return [Qk, ck, (0, zk.y)({
         class: "cm-codeNotesGutter",
-        markers: ee => {
+        markers: kk => {
           const {
-            doc: Pe
-          } = ee.state, Ne = ee.state.field(ye).placed.map((ee => new kN(ee).range(Pe.line(ee.lineNow).from)));
-          return We.H.of(Ne, !0)
+            doc: Rk
+          } = kk.state, jk = kk.state.field(Qk).placed.map((kk => new Fj(kk).range(Rk.line(kk.lineNow).from)));
+          return pk.A.of(jk, !0)
         },
-        initialSpacer: () => new kN(null),
+        initialSpacer: () => new Fj(null),
         domEventHandlers: {
-          mousedown: (ee, Pe, Ne) => {
-            const Me = ((ee, Pe) => {
+          mousedown: (kk, Rk, jk) => {
+            const rk = ((kk, Rk) => {
               const {
-                placed: Ne,
-                openLine: Me
-              } = ee.state.field(ye), qe = Ne.find((ee => ee.lineNow === Pe));
-              return !!qe && (ee.dispatch({
-                effects: jN.of(Me === qe.line ? null : qe.line)
+                placed: jk,
+                openLine: rk
+              } = kk.state.field(Qk), Yk = jk.find((kk => kk.lineNow === Rk));
+              return !!Yk && (kk.dispatch({
+                effects: Kj.of(rk === Yk.line ? null : Yk.line)
               }), !0)
-            })(ee, ee.state.doc.lineAt(Pe.from).number);
-            return Me && Ne.preventDefault(), Me
+            })(kk, kk.state.doc.lineAt(Rk.from).number);
+            return rk && jk.preventDefault(), rk
           }
         }
       })]
     }
-    var JN = Ne(42242);
+    var Zj = jk(42470);
 
-    function vN(ee, Pe, Ne) {
-      const Me = Ne || "\n",
-        qe = ee.getSourceFile(Pe);
-      (null === qe || void 0 === qe ? void 0 : qe.text) !== Me && (qe && ee.deleteFile(Pe), ee.createFile(Pe, Me))
+    function oj(kk, Rk, jk) {
+      const rk = jk || "\n",
+        Yk = kk.getSourceFile(Rk);
+      (null === Yk || void 0 === Yk ? void 0 : Yk.text) !== rk && (Yk && kk.deleteFile(Rk), kk.createFile(Rk, rk))
     }
-    const pN = new WeakMap;
+    const tj = new WeakMap;
 
-    function AN(ee, Pe) {
-      let Ne;
-      const Me = new Map;
-      return qe => {
-        var ye, Ye, te;
-        null === (ye = Ne) || void 0 === ye || ye.disconnect(), Ne = new UN;
-        const le = Ne.whenVisible,
-          se = ee.languageService.getCompletionsAtPosition(Pe, qe.pos, {}),
-          Qe = ee.getSourceFile(Pe);
-        if (!se) return {
-          from: qe.pos,
+    function Xj(kk, Rk) {
+      let jk;
+      const rk = new Map;
+      return Yk => {
+        var Qk, wk, Tk;
+        null === (Qk = jk) || void 0 === Qk || Qk.disconnect(), jk = new Jj;
+        const ck = jk.whenVisible,
+          yk = kk.languageService.getCompletionsAtPosition(Rk, Yk.pos, {}),
+          Uk = kk.getSourceFile(Rk);
+        if (!yk) return {
+          from: Yk.pos,
           options: []
         };
-        let xe = null !== (Ye = null === (te = se.optionalReplacementSpan) || void 0 === te ? void 0 : te.start) && void 0 !== Ye ? Ye : qe.pos;
-        if (!se.optionalReplacementSpan) {
-          const ee = qe.state.doc.sliceString(0, qe.pos);
-          for (; xe > 0 && /[\w$]/.test(ee[xe - 1]);) xe--
+        let Ak = null !== (wk = null === (Tk = yk.optionalReplacementSpan) || void 0 === Tk ? void 0 : Tk.start) && void 0 !== wk ? wk : Yk.pos;
+        if (!yk.optionalReplacementSpan) {
+          const kk = Yk.state.doc.sliceString(0, Yk.pos);
+          for (; Ak > 0 && /[\w$]/.test(kk[Ak - 1]);) Ak--
         }
-        const Re = se.entries.filter((ee => ee.kind !== he().ScriptElementKind.warning));
+        const Ck = yk.entries.filter((kk => kk.kind !== Lk().ScriptElementKind.warning));
         return {
-          from: xe,
-          options: Re.map((Ne => {
-            var ye, Ye, te, se;
-            const Re = null !== (ye = null === (Ye = Ne.replacementSpan) || void 0 === Ye ? void 0 : Ye.start) && void 0 !== ye ? ye : xe,
-              Le = Ne.replacementSpan ? Ne.replacementSpan.start + Ne.replacementSpan.length : qe.pos,
-              me = null !== (te = Ne.insertText) && void 0 !== te ? te : Ne.name;
-            let ue;
-            const He = () => (ue || ee.getSourceFile(Pe) !== Qe || (ue = ee.languageService.getCompletionEntryDetails(Pe, qe.pos, Ne.name, {}, Ne.source, {}, Ne.data)), ue),
-              Xe = {
-                label: Ne.name,
+          from: Ak,
+          options: Ck.map((jk => {
+            var Qk, wk, Tk, yk;
+            const Ck = null !== (Qk = null === (wk = jk.replacementSpan) || void 0 === wk ? void 0 : wk.start) && void 0 !== Qk ? Qk : Ak,
+              Ek = jk.replacementSpan ? jk.replacementSpan.start + jk.replacementSpan.length : Yk.pos,
+              Gk = null !== (Tk = jk.insertText) && void 0 !== Tk ? Tk : jk.name;
+            let Dk;
+            const bk = () => (Dk || kk.getSourceFile(Rk) !== Uk || (Dk = kk.languageService.getCompletionEntryDetails(Rk, Yk.pos, jk.name, {}, jk.source, {}, jk.data)), Dk),
+              Bk = {
+                label: jk.name,
                 info: () => {
-                  var ee;
-                  const Pe = he().displayPartsToString(null === (ee = He()) || void 0 === ee ? void 0 : ee.documentation);
-                  return Pe ? document.createTextNode(Pe) : null
+                  var kk;
+                  const Rk = Lk().displayPartsToString(null === (kk = bk()) || void 0 === kk ? void 0 : kk.documentation);
+                  return Rk ? document.createTextNode(Rk) : null
                 },
-                apply: ee => {
-                  ee.dispatch({
+                apply: kk => {
+                  kk.dispatch({
                     changes: {
-                      from: Re,
-                      to: Le,
-                      insert: me
+                      from: Ck,
+                      to: Ek,
+                      insert: Gk
                     },
                     selection: {
-                      anchor: Re + me.length
+                      anchor: Ck + Gk.length
                     }
                   })
                 }
               };
-            return pN.set(Xe, {
-              details: He,
-              whenVisible: le,
-              knownType: Me,
-              typeKey: `${Ne.name}\0${null!==(se=Ne.source)&&void 0!==se?se:""}`
-            }), Xe
+            return tj.set(Bk, {
+              details: bk,
+              whenVisible: ck,
+              knownType: rk,
+              typeKey: `${jk.name}\0${null!==(yk=jk.source)&&void 0!==yk?yk:""}`
+            }), Bk
           }))
         }
       }
     }
-    const nN = {
+    const xj = {
       position: 80,
-      render(ee) {
-        const Pe = pN.get(ee);
-        if (!Pe) return null;
-        const Ne = document.createElement("span");
-        return Ne.className = "cm-completionDetail", Ne.textContent = Pe.knownType.get(Pe.typeKey) || "\xa0", Pe.whenVisible(Ne, (() => {
-          const ee = Pe.details();
-          if (ee) {
-            const Me = he().displayPartsToString(ee.displayParts);
-            Pe.knownType.set(Pe.typeKey, Me), Ne.textContent = Me || "\xa0"
+      render(kk) {
+        const Rk = tj.get(kk);
+        if (!Rk) return null;
+        const jk = document.createElement("span");
+        return jk.className = "cm-completionDetail", jk.textContent = Rk.knownType.get(Rk.typeKey) || "\xa0", Rk.whenVisible(jk, (() => {
+          const kk = Rk.details();
+          if (kk) {
+            const rk = Lk().displayPartsToString(kk.displayParts);
+            Rk.knownType.set(Rk.typeKey, rk), jk.textContent = rk || "\xa0"
           }
-        })), Ne
+        })), jk
       }
     };
-    class UN {
+    class Jj {
       constructor() {
-        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((ee => {
-          for (const Me of ee) {
-            var Pe, Ne;
-            if (Me.isIntersecting) null === (Pe = this.observer) || void 0 === Pe || Pe.unobserve(Me.target), null === (Ne = this.callbacks.get(Me.target)) || void 0 === Ne || Ne()
+        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((kk => {
+          for (const rk of kk) {
+            var Rk, jk;
+            if (rk.isIntersecting) null === (Rk = this.observer) || void 0 === Rk || Rk.unobserve(rk.target), null === (jk = this.callbacks.get(rk.target)) || void 0 === jk || jk()
           }
-        })), this.whenVisible = (ee, Pe) => {
-          this.observer ? (this.callbacks.set(ee, Pe), this.observer.observe(ee)) : Pe()
+        })), this.whenVisible = (kk, Rk) => {
+          this.observer ? (this.callbacks.set(kk, Rk), this.observer.observe(kk)) : Rk()
         }
       }
       disconnect() {
-        var ee;
-        null === (ee = this.observer) || void 0 === ee || ee.disconnect()
+        var kk;
+        null === (kk = this.observer) || void 0 === kk || kk.disconnect()
       }
     }
-    var wN = Ne(1411);
-    const EN = new Set(["(", "{", "[", "<"]),
-      TN = new Set([")", "}", "]", ">"]),
-      oN = {
+    var Nj = jk(1413);
+    const vj = new Set(["(", "{", "[", "<"]),
+      fj = new Set([")", "}", "]", ">"]),
+      ij = {
         text: "var(--codeTooltipText, white)",
         parameterName: "var(--codeTooltipParameterName, orange)",
         parameter: "var(--codeTooltipParameter, cyan)",
@@ -1455,170 +1455,170 @@ export const modules = {
         docs: "var(--codeTooltipDocs, gray)"
       };
 
-    function gN(ee) {
-      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+    function Vj(kk) {
+      let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
 
-      function Ne(ee, Pe) {
-        let Ne = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const Me = [];
-        for (const qe of ee) {
-          let ee;
-          ee = "punctuation" === qe.kind ? oN.text : "parameterName" === qe.kind ? oN.parameterName : Pe, Me.push({
-            str: qe.text,
+      function jk(kk, Rk) {
+        let jk = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const rk = [];
+        for (const Yk of kk) {
+          let kk;
+          kk = "punctuation" === Yk.kind ? ij.text : "parameterName" === Yk.kind ? ij.parameterName : Rk, rk.push({
+            str: Yk.text,
             style: {
-              color: ee,
-              opacity: Ne ? .5 : void 0
+              color: kk,
+              opacity: jk ? .5 : void 0
             }
           })
         }
-        return Me
+        return rk
       }
-      const Me = [];
-      if (Me.push(...Ne(ee.prefixDisplayParts, oN.text)), ee.parameters.length > 0) {
-        Me.push("\n");
-        for (let qe = 0; qe < ee.parameters.length; qe++) {
-          const ye = ee.parameters[qe];
-          Me.push("\t"), Me.push(...Ne(ye.displayParts, oN.parameter, null !== Pe && qe !== Pe)), Me.push("\n")
+      const rk = [];
+      if (rk.push(...jk(kk.prefixDisplayParts, ij.text)), kk.parameters.length > 0) {
+        rk.push("\n");
+        for (let Yk = 0; Yk < kk.parameters.length; Yk++) {
+          const Qk = kk.parameters[Yk];
+          rk.push("\t"), rk.push(...jk(Qk.displayParts, ij.parameter, null !== Rk && Yk !== Rk)), rk.push("\n")
         }
       }
-      return Me.push(...Ne(ee.suffixDisplayParts, oN.suffix)), ee.documentation && (Me.push("\n\n"), Me.push(...Ne(ee.documentation, oN.docs))), Me
+      return rk.push(...jk(kk.suffixDisplayParts, ij.suffix)), kk.documentation && (rk.push("\n\n"), rk.push(...jk(kk.documentation, ij.docs))), rk
     }
-    var GN = function(ee) {
-      return ee[ee.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", ee[ee.DuplicateIdentifier = 2300] = "DuplicateIdentifier", ee
-    }(GN || {});
-    const rN = new Set([GN.DuplicateIdentifier]),
-      BN = new Set([GN.VariableDefinedElsewhere]),
-      CN = new Set([]),
-      fN = "/index.js";
+    var sj = function(kk) {
+      return kk[kk.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", kk[kk.DuplicateIdentifier = 2300] = "DuplicateIdentifier", kk
+    }(sj || {});
+    const uj = new Set([sj.DuplicateIdentifier]),
+      Pj = new Set([sj.VariableDefinedElsewhere]),
+      mj = new Set([]),
+      hj = "/index.js";
 
-    function IN(ee) {
-      return "/" + ee
-    }
-
-    function iN(ee) {
-      return !!ee && ((0, Fe.r)(ee) || (0, Fe.n)(ee))
+    function gj(kk) {
+      return "/" + kk
     }
 
-    function ON(ee, Pe, Ne) {
+    function ej(kk) {
+      return !!kk && ((0, lk.q)(kk) || (0, lk.n)(kk))
+    }
+
+    function Wj(kk, Rk, jk) {
       return () => {
-        let Me = [...Pe.languageService.getSemanticDiagnostics(Ne), ...Pe.languageService.getSyntacticDiagnostics(Ne)];
-        return Me = Me.filter((ee => !(0, je.B)(ee.start) && !(0, je.B)(ee.length) && !rN.has(ee.code))), ee || (Me = Me.filter((ee => !BN.has(ee.code)))), Me.map((ee => ({
-          from: ee.start,
-          to: ee.start + ee.length,
-          message: "string" === typeof ee.messageText ? ee.messageText : ee.messageText.messageText,
-          severity: CN.has(ee.code) ? "warning" : "error"
+        let rk = [...Rk.languageService.getSemanticDiagnostics(jk), ...Rk.languageService.getSyntacticDiagnostics(jk)];
+        return rk = rk.filter((kk => !(0, nk.B)(kk.start) && !(0, nk.B)(kk.length) && !uj.has(kk.code))), kk || (rk = rk.filter((kk => !Pj.has(kk.code)))), rk.map((kk => ({
+          from: kk.start,
+          to: kk.start + kk.length,
+          message: "string" === typeof kk.messageText ? kk.messageText : kk.messageText.messageText,
+          severity: mj.has(kk.code) ? "warning" : "error"
         })))
       }
     }
 
-    function cN(ee) {
-      return Pe => {
-        const Ne = document.createElement("div");
-        Ne.className = "CodeEditorTooltip";
-        let Me = !1;
+    function Oj(kk) {
+      return Rk => {
+        const jk = document.createElement("div");
+        jk.className = "CodeEditorTooltip";
+        let rk = !1;
         return queueMicrotask((() => {
-          Me || (te.render((0, wN.jsx)(Re.b, {
-            text: ee
-          }), Ne), Pe.requestMeasure())
+          rk || (Tk.render((0, Nj.jsx)(Ck.e, {
+            text: kk
+          }), jk), Rk.requestMeasure())
         })), {
-          dom: Ne,
+          dom: jk,
           destroy() {
-            Me = !0, queueMicrotask((() => {
-              te.unmountComponentAtNode(Ne)
+            rk = !0, queueMicrotask((() => {
+              Tk.unmountComponentAtNode(jk)
             }))
           }
         }
       }
     }
 
-    function aN(ee, Pe, Ne) {
-      return Me => {
-        var qe;
-        if (!Pe) return [];
-        const ye = null === (qe = Me.selection.FR[0]) || void 0 === qe ? void 0 : qe.head;
-        if (void 0 === ye) return [];
-        const Ye = ee.languageService.getSignatureHelpItems(Ne, ye, {});
-        if (!Ye || !Ye.items.length) return [];
-        const te = Ye.applicableSpan.start - Ye.items[0].prefixDisplayParts.map((ee => ee.text)).join("").length,
-          le = Ye.applicableSpan.start,
-          se = Me.doc.lineAt(ye),
-          Qe = se.from,
-          xe = Math.min(se.to, ye);
-        let Re, Le;
-        return te < Qe ? (Re = Qe, Le = xe) : (Re = te, Le = le), [{
-          pos: Re,
-          end: Le,
+    function Mj(kk, Rk, jk) {
+      return rk => {
+        var Yk;
+        if (!Rk) return [];
+        const Qk = null === (Yk = rk.selection.AC[0]) || void 0 === Yk ? void 0 : Yk.head;
+        if (void 0 === Qk) return [];
+        const wk = kk.languageService.getSignatureHelpItems(jk, Qk, {});
+        if (!wk || !wk.items.length) return [];
+        const Tk = wk.applicableSpan.start - wk.items[0].prefixDisplayParts.map((kk => kk.text)).join("").length,
+          ck = wk.applicableSpan.start,
+          yk = rk.doc.lineAt(Qk),
+          Uk = yk.from,
+          Ak = Math.min(yk.to, Qk);
+        let Ck, Ek;
+        return Tk < Uk ? (Ck = Uk, Ek = Ak) : (Ck = Tk, Ek = ck), [{
+          pos: Ck,
+          end: Ek,
           above: !1,
-          create: cN(gN(Ye.items[0], Ye.argumentIndex))
+          create: Oj(Vj(wk.items[0], wk.argumentIndex))
         }]
       }
     }
 
-    function bN(ee, Pe) {
-      return (Ne, Me, qe) => {
-        const ye = ee.languageService.getQuickInfoAtPosition(Pe, Me);
-        if (!ye) return [];
-        const Ye = ye.textSpan.start,
-          te = ye.textSpan.start + ye.textSpan.length;
-        if (Me < Ye || Me >= te) return [];
-        if (ye.kind === he().ScriptElementKind.memberFunctionElement || ye.kind === he().ScriptElementKind.variableElement && "declare" === ye.kindModifiers) {
-          const ee = ye.displayParts.findIndex((ee => "space" === ee.kind)); - 1 !== ee && (ye.displayParts = ye.displayParts.slice(ee));
-          const Pe = {
+    function kr(kk, Rk) {
+      return (jk, rk, Yk) => {
+        const Qk = kk.languageService.getQuickInfoAtPosition(Rk, rk);
+        if (!Qk) return [];
+        const wk = Qk.textSpan.start,
+          Tk = Qk.textSpan.start + Qk.textSpan.length;
+        if (rk < wk || rk >= Tk) return [];
+        if (Qk.kind === Lk().ScriptElementKind.memberFunctionElement || Qk.kind === Lk().ScriptElementKind.variableElement && "declare" === Qk.kindModifiers) {
+          const kk = Qk.displayParts.findIndex((kk => "space" === kk.kind)); - 1 !== kk && (Qk.displayParts = Qk.displayParts.slice(kk));
+          const Rk = {
               prefixDisplayParts: [],
               parameters: [],
               suffixDisplayParts: [],
               documentation: []
             },
-            Ne = ye.displayParts.findIndex((ee => "punctuation" === ee.kind && "(" === ee.text)); - 1 !== Ne && (Pe.prefixDisplayParts = ye.displayParts.slice(0, Ne + 1), ye.displayParts = ye.displayParts.slice(Ne + 1));
-          const Me = ye.displayParts.findLastIndex((ee => "punctuation" === ee.kind && ")" === ee.text)); - 1 !== Me && (Pe.suffixDisplayParts = ye.displayParts.slice(Me), ye.displayParts = ye.displayParts.slice(0, Me));
-          let qe = 0,
-            le = [];
-          for (const Ye of ye.displayParts)
-            if (EN.has(Ye.text) ? qe++ : TN.has(Ye.text) && qe--, "lineBreak" !== Ye.kind) {
-              if ("space" === Ye.kind) {
-                if (0 === le.length) continue;
-                le.push({
+            jk = Qk.displayParts.findIndex((kk => "punctuation" === kk.kind && "(" === kk.text)); - 1 !== jk && (Rk.prefixDisplayParts = Qk.displayParts.slice(0, jk + 1), Qk.displayParts = Qk.displayParts.slice(jk + 1));
+          const rk = Qk.displayParts.findLastIndex((kk => "punctuation" === kk.kind && ")" === kk.text)); - 1 !== rk && (Rk.suffixDisplayParts = Qk.displayParts.slice(rk), Qk.displayParts = Qk.displayParts.slice(0, rk));
+          let Yk = 0,
+            ck = [];
+          for (const wk of Qk.displayParts)
+            if (vj.has(wk.text) ? Yk++ : fj.has(wk.text) && Yk--, "lineBreak" !== wk.kind) {
+              if ("space" === wk.kind) {
+                if (0 === ck.length) continue;
+                ck.push({
                   kind: "space",
                   text: " "
                 })
-              } else le.push(Ye);
-              0 === qe && "," === Ye.text && (Pe.parameters.push({
-                displayParts: le
-              }), le = [])
-            } return le.length > 0 && Pe.parameters.push({
-            displayParts: le
-          }), Pe.documentation = ye.documentation, [{
-            pos: Ye,
-            end: te,
+              } else ck.push(wk);
+              0 === Yk && "," === wk.text && (Rk.parameters.push({
+                displayParts: ck
+              }), ck = [])
+            } return ck.length > 0 && Rk.parameters.push({
+            displayParts: ck
+          }), Rk.documentation = Qk.documentation, [{
+            pos: wk,
+            end: Tk,
             above: !0,
-            create: cN(gN(Pe))
+            create: Oj(Vj(Rk))
           }]
         }
-        const le = [];
-        for (const ee of ye.displayParts) le.push({
-          str: ee.text,
+        const ck = [];
+        for (const kk of Qk.displayParts) ck.push({
+          str: kk.text,
           style: {
-            color: oN.text
+            color: ij.text
           }
         });
-        if (ye.documentation) {
-          le.push("\n\n");
-          for (const ee of ye.documentation) le.push({
-            str: ee.text,
+        if (Qk.documentation) {
+          ck.push("\n\n");
+          for (const kk of Qk.documentation) ck.push({
+            str: kk.text,
             style: {
-              color: oN.docs
+              color: ij.docs
             }
           })
         }
         return [{
-          pos: Ye,
-          end: te,
+          pos: wk,
+          end: Tk,
           above: !0,
-          create: cN(le)
+          create: Oj(ck)
         }]
       }
     }
-    const eM = {
+    const Rr = {
       indentSize: 4,
       tabSize: 4,
       newLineCharacter: "\n",
@@ -1637,213 +1637,213 @@ export const modules = {
       insertSpaceAfterTypeAssertion: !1,
       placeOpenBraceOnNewLineForFunctions: !1,
       placeOpenBraceOnNewLineForControlBlocks: !1,
-      semicolons: he().SemicolonPreference.Insert
+      semicolons: Lk().SemicolonPreference.Insert
     };
-    const PM = ye.g.define(),
-      NM = {
+    const jr = Qk.l.define(),
+      rr = {
         lineNumbers: !0,
         tabSize: 4
       };
 
-    function MM(ee) {
+    function Yr(kk) {
       let {
-        isLobbyCode: Pe,
-        code: Ne,
-        onChange: te,
-        canEditCode: Re,
-        setTemporaryMessage: me,
-        onEscape: je,
-        showTooltips: Ce,
-        lightMode: fe,
-        collabState: ie,
-        onRemoteDocChange: Oe,
-        files: ce,
-        activePath: ae,
-        pluginName: eP,
-        pluginFile: PP,
-        pluginSource: NP,
-        setActiveDocReplacer: qP,
-        showAiHints: YP,
-        canAiChangeCode: tP = Re,
-        consoleStore: sP
-      } = ee;
-      const [QP, xP] = (0, Ye.useState)(null), RP = null === ie || void 0 === ie ? void 0 : ie.version, LP = null === ie || void 0 === ie ? void 0 : ie.clientID, mP = (0, Ye.useRef)({
-        isLobbyCode: Pe,
-        files: ce,
-        code: Ne,
-        activePath: ae
-      }), hP = (0, Ye.useRef)(Oe);
-      hP.current = Oe;
-      const uP = (0, Ye.useRef)(null),
-        HP = (0, Ye.useRef)(ie);
-      HP.current = ie;
-      const VP = (0, Ye.useRef)(null),
-        FP = (0, Ye.useRef)(null),
-        SP = (0, Ye.useRef)(null),
-        ZP = (0, Ye.useRef)(je);
-      ZP.current = je;
-      const jP = (0, Ye.useRef)(Ne);
-      jP.current = Ne;
-      const KP = (0, Ye.useRef)(NP);
-      KP.current = NP;
-      const [zP] = (0, JN.C)(JN.p), [WP] = (0, JN.C)(JN.x), [DP] = (0, JN.C)(JN.A), pP = function(ee, Pe, Ne, Me) {
-        return Ne ? `/plugin-preview/${Ne}/${null!==Me&&void 0!==Me?Me:"index.ts"}` : ee ? IN(null !== Pe && void 0 !== Pe ? Pe : Ve.c) : fN
-      }(Pe, ae, eP, PP);
-      (0, Ye.useEffect)((() => {
+        isLobbyCode: Rk,
+        code: jk,
+        onChange: Tk,
+        canEditCode: Ck,
+        setTemporaryMessage: Gk,
+        onEscape: nk,
+        showTooltips: mk,
+        lightMode: hk,
+        collabState: ek,
+        onRemoteDocChange: Wk,
+        files: Ok,
+        activePath: Mk,
+        pluginName: RR,
+        pluginFile: jR,
+        pluginSource: rR,
+        setActiveDocReplacer: QR,
+        showAiHints: TR,
+        canAiChangeCode: cR = Ck,
+        consoleStore: UR
+      } = kk;
+      const [AR, CR] = (0, wk.useState)(null), ER = null === ek || void 0 === ek ? void 0 : ek.version, GR = null === ek || void 0 === ek ? void 0 : ek.clientID, LR = (0, wk.useRef)({
+        isLobbyCode: Rk,
+        files: Ok,
+        code: jk,
+        activePath: Mk
+      }), DR = (0, wk.useRef)(Wk);
+      DR.current = Wk;
+      const bR = (0, wk.useRef)(null),
+        BR = (0, wk.useRef)(ek);
+      BR.current = ek;
+      const lR = (0, wk.useRef)(null),
+        SR = (0, wk.useRef)(null),
+        qR = (0, wk.useRef)(null),
+        nR = (0, wk.useRef)(nk);
+      nR.current = nk;
+      const KR = (0, wk.useRef)(jk);
+      KR.current = jk;
+      const aR = (0, wk.useRef)(rR);
+      aR.current = rR;
+      const [pR] = (0, Zj.y)(Zj.k), [zR] = (0, Zj.y)(Zj.s), [HR] = (0, Zj.y)(Zj.w), tR = function(kk, Rk, jk, rk) {
+        return jk ? `/plugin-preview/${jk}/${null!==rk&&void 0!==rk?rk:"index.ts"}` : kk ? gj(null !== Rk && void 0 !== Rk ? Rk : dk.g) : hj
+      }(Rk, Mk, RR, jR);
+      (0, wk.useEffect)((() => {
         !async function() {
           const {
-            isLobbyCode: ee,
-            files: Pe,
-            code: Ne,
-            activePath: Me
-          } = mP.current, qe = {
+            isLobbyCode: kk,
+            files: Rk,
+            code: jk,
+            activePath: rk
+          } = LR.current, Yk = {
             allowJs: !0,
             checkJs: !1,
             noLib: !0,
             strict: !1,
-            module: he().ModuleKind.ESNext,
-            moduleResolution: he().ModuleResolutionKind.Bundler,
-            target: he().ScriptTarget.ES2015,
+            module: Lk().ModuleKind.ESNext,
+            moduleResolution: Lk().ModuleResolutionKind.Bundler,
+            target: Lk().ScriptTarget.ES2015,
             paths: {
               "@bloxd": ["/node_modules/@bloxd/index.d.ts"],
-              ...Object.fromEntries(Object.values(de.f).map((ee => [ee.specifier, [ee.typesVfsPath]])))
+              ...Object.fromEntries(Object.values(Ik.h).map((kk => [kk.specifier, [kk.typesVfsPath]])))
             }
-          }, ye = new Map, Ye = [];
-          if (ee) {
-            const ee = null !== Pe && void 0 !== Pe ? Pe : {
-              [Ve.c]: Ne || "\n"
+          }, Qk = new Map, wk = [];
+          if (kk) {
+            const kk = null !== Rk && void 0 !== Rk ? Rk : {
+              [dk.g]: jk || "\n"
             };
-            for (const [Pe, Ne] of Object.entries(ee)) {
-              const ee = IN(Pe);
-              ye.set(ee, Ne || "\n"), Ye.push(ee)
+            for (const [Rk, jk] of Object.entries(kk)) {
+              const kk = gj(Rk);
+              Qk.set(kk, jk || "\n"), wk.push(kk)
             }
-            const qe = IN(null !== Me && void 0 !== Me ? Me : Ve.c);
-            ye.has(qe) ? ye.set(qe, Ne || "\n") : (ye.set(qe, Ne || "\n"), Ye.push(qe)), ye.set("/node_modules/@bloxd/index.d.ts", Qe.default), Ye.push("/node_modules/@bloxd/index.d.ts");
-            for (const Pe of Object.values(de.f)) {
-              ye.set(Pe.typesVfsPath, Pe.types), Ye.push(Pe.typesVfsPath);
-              for (const [ee, Ne] of Object.entries(Pe.files)) {
-                const Me = `/plugin-preview/${Pe.name}/${ee}`;
-                ye.set(Me, Ne || "\n"), Ye.push(Me)
+            const Yk = gj(null !== rk && void 0 !== rk ? rk : dk.g);
+            Qk.has(Yk) ? Qk.set(Yk, jk || "\n") : (Qk.set(Yk, jk || "\n"), wk.push(Yk)), Qk.set("/node_modules/@bloxd/index.d.ts", Uk.default), wk.push("/node_modules/@bloxd/index.d.ts");
+            for (const Rk of Object.values(Ik.h)) {
+              Qk.set(Rk.typesVfsPath, Rk.types), wk.push(Rk.typesVfsPath);
+              for (const [kk, jk] of Object.entries(Rk.files)) {
+                const rk = `/plugin-preview/${Rk.name}/${kk}`;
+                Qk.set(rk, jk || "\n"), wk.push(rk)
               }
             }
-          } else ye.set(fN, Ne || "\n"), Ye.push(fN);
-          ye.set("/globals.d.ts", ee ? se.d : le.e), ye.set("/lib.d.ts", xe.c), Ye.push("/globals.d.ts", "/lib.d.ts");
-          const te = Le.e(ye),
-            Re = Le.i(te, Ye, he(), qe);
-          xP({
-            eR: Re,
-            fsMap: ye
+          } else Qk.set(hj, jk || "\n"), wk.push(hj);
+          Qk.set("/globals.d.ts", kk ? yk.b : ck.b), Qk.set("/lib.d.ts", Ak.c), wk.push("/globals.d.ts", "/lib.d.ts");
+          const Tk = Ek.d(Qk),
+            Ck = Ek.e(Tk, wk, Lk(), Yk);
+          CR({
+            ZA: Ck,
+            fsMap: Qk
           })
         }()
-      }), []), (0, Ye.useEffect)((() => {
-        var ee, Me;
-        if (!QP || !Pe) return;
+      }), []), (0, wk.useEffect)((() => {
+        var kk, rk;
+        if (!AR || !Rk) return;
         const {
-          eR: qe,
-          fsMap: ye
-        } = QP;
-        if (function(ee, Pe, Ne) {
-            const Me = new Set;
-            for (const [qe, ye] of Object.entries(Ne)) {
-              const Ne = IN(qe);
-              Me.add(Ne);
-              const Ye = ye || "\n";
-              Pe.get(Ne) !== Ye && (Pe.set(Ne, Ye), vN(ee, Ne, Ye))
+          ZA: Yk,
+          fsMap: Qk
+        } = AR;
+        if (function(kk, Rk, jk) {
+            const rk = new Set;
+            for (const [Yk, Qk] of Object.entries(jk)) {
+              const jk = gj(Yk);
+              rk.add(jk);
+              const wk = Qk || "\n";
+              Rk.get(jk) !== wk && (Rk.set(jk, wk), oj(kk, jk, wk))
             }
-            for (const qe of [...Pe.keys()]) "/globals.d.ts" === qe || "/lib.d.ts" === qe || qe.startsWith("/node_modules/") || qe.startsWith("/plugin-preview/") || Me.has(qe) || (Pe.delete(qe), ee.getSourceFile(qe) && ee.deleteFile(qe))
-          }(qe, ye, null !== ce && void 0 !== ce ? ce : {
-            [Ve.c]: Ne || "\n"
-          }), eP) return void vN(qe, pP, NP || "\n");
-        const Ye = null !== (ee = null === (Me = uP.current) || void 0 === Me ? void 0 : Me.state.doc.toString()) && void 0 !== ee ? ee : Ne;
-        vN(qe, pP, Ye || "\n")
-      }), [ce, ae, QP, eP, NP, pP, Ne, Pe]), (0, Ye.useEffect)((() => {
-        if (!QP) return;
+            for (const Yk of [...Rk.keys()]) "/globals.d.ts" === Yk || "/lib.d.ts" === Yk || Yk.startsWith("/node_modules/") || Yk.startsWith("/plugin-preview/") || rk.has(Yk) || (Rk.delete(Yk), kk.getSourceFile(Yk) && kk.deleteFile(Yk))
+          }(Yk, Qk, null !== Ok && void 0 !== Ok ? Ok : {
+            [dk.g]: jk || "\n"
+          }), RR) return void oj(Yk, tR, rR || "\n");
+        const wk = null !== (kk = null === (rk = bR.current) || void 0 === rk ? void 0 : rk.state.doc.toString()) && void 0 !== kk ? kk : jk;
+        oj(Yk, tR, wk || "\n")
+      }), [Ok, Mk, AR, RR, rR, tR, jk, Rk]), (0, wk.useEffect)((() => {
+        if (!AR) return;
         const {
-          eR: ee
-        } = QP;
-        vN(ee, pP, (eP ? NP : Ne) || "\n")
-      }), [Ne, eP, NP, pP, QP]), (0, Ye.useEffect)((() => () => {
-        FP.current && (FP.current(), FP.current = null)
-      }), []), (0, Ye.useEffect)((() => (qP(((ee, Pe) => {
-        if (eP) return !1;
-        const Ne = uP.current,
-          Me = HP.current,
-          qe = Me ? (0, Fe.A)(Me.docKey) : null;
-        if (!Ne || !Me || VP.current !== Me.clientID || ee !== qe) return !1;
-        const ye = Ne.state.doc.toString();
-        return ye !== Pe && Ne.dispatch({
+          ZA: kk
+        } = AR;
+        oj(kk, tR, (RR ? rR : jk) || "\n")
+      }), [jk, RR, rR, tR, AR]), (0, wk.useEffect)((() => () => {
+        SR.current && (SR.current(), SR.current = null)
+      }), []), (0, wk.useEffect)((() => (QR(((kk, Rk) => {
+        if (RR) return !1;
+        const jk = bR.current,
+          rk = BR.current,
+          Yk = rk ? (0, lk.u)(rk.docKey) : null;
+        if (!jk || !rk || lR.current !== rk.clientID || kk !== Yk) return !1;
+        const Qk = jk.state.doc.toString();
+        return Qk !== Rk && jk.dispatch({
           changes: {
             from: 0,
-            to: ye.length,
-            insert: Pe
+            to: Qk.length,
+            insert: Rk
           }
         }), !0
       })), () => {
-        uP.current = null, VP.current = null, qP(null)
-      })), [qP, eP]);
-      const AP = Pe ? eP ? null : null !== ae && void 0 !== ae ? ae : Ve.c : cP.d,
-        nP = yP(uP, AP);
-      lP(uP, me), (0, Ze.i)("FormatCode", (() => {
-        if (!QP || !uP.current || eP) return;
+        bR.current = null, lR.current = null, QR(null)
+      })), [QR, RR]);
+      const XR = Rk ? RR ? null : null !== Mk && void 0 !== Mk ? Mk : dk.g : OR.c,
+        xR = wR(bR, XR);
+      yR(bR, Gk), (0, qk.e)("FormatCode", (() => {
+        if (!AR || !bR.current || RR) return;
         const {
-          eR: ee,
-          fsMap: Ne
-        } = QP, Me = ee.getSourceFile(pP).getFullText();
-        let qe = 0;
-        if (Pe && ce)
-          for (const [Pe, te] of Object.entries(ce)) Pe !== (null !== ae && void 0 !== ae ? ae : Ve.c) && (qe += te.length);
-        const ye = function(ee, Pe, Ne, Me, qe) {
-          const ye = ee.languageService.getFormattingEditsForDocument(Me, eM);
-          if (!ye.length) return Ke.e.error("Code is already formatted.");
-          ye.sort(((ee, Pe) => Pe.span.start - ee.span.start));
-          let Ye = ee.getSourceFile(Me).getFullText();
-          for (const te of ye) Ye = Ye.slice(0, te.span.start) + te.ft + Ye.slice(te.span.start + te.span.length);
-          return Ye !== (Ne ? (0, Se.m)(Ye, qe) : (0, Se.l)(Ye)) ? Ke.e.error("Formatting the code will go beyond the character limit.") : Ke.e.value(Ye)
-        }(ee, 0, Pe, pP, qe);
-        if (ye.isError()) return void me({
-          message: ye.asError().message,
+          ZA: kk,
+          fsMap: jk
+        } = AR, rk = kk.getSourceFile(tR).getFullText();
+        let Yk = 0;
+        if (Rk && Ok)
+          for (const [Rk, Tk] of Object.entries(Ok)) Rk !== (null !== Mk && void 0 !== Mk ? Mk : dk.g) && (Yk += Tk.length);
+        const Qk = function(kk, Rk, jk, rk, Yk) {
+          const Qk = kk.languageService.getFormattingEditsForDocument(rk, Rr);
+          if (!Qk.length) return Kk.b.error("Code is already formatted.");
+          Qk.sort(((kk, Rk) => Rk.span.start - kk.span.start));
+          let wk = kk.getSourceFile(rk).getFullText();
+          for (const Tk of Qk) wk = wk.slice(0, Tk.span.start) + Tk.fT + wk.slice(Tk.span.start + Tk.span.length);
+          return wk !== (jk ? (0, Sk.p)(wk, Yk) : (0, Sk.m)(wk)) ? Kk.b.error("Formatting the code will go beyond the character limit.") : Kk.b.value(wk)
+        }(kk, 0, Rk, tR, Yk);
+        if (Qk.isError()) return void Gk({
+          message: Qk.asError().message,
           type: "warning"
         });
-        const Ye = ye.getValue();
-        Ye && (uP.current.dispatch({
+        const wk = Qk.getValue();
+        wk && (bR.current.dispatch({
           changes: {
             from: 0,
-            to: Me.length,
-            insert: Ye
+            to: rk.length,
+            insert: wk
           },
           selection: {
-            anchor: Ye.length
+            anchor: wk.length
           }
-        }), vN(ee, pP, Ye), te(Ye))
+        }), oj(kk, tR, wk), Tk(wk))
       }));
-      const UP = (0, Ye.useMemo)((() => {
-        if (!QP) return [];
+      const JR = (0, wk.useMemo)((() => {
+        if (!AR) return [];
         const {
-          eR: ee,
-          fsMap: Ne
-        } = QP;
-        ! function(ee, Pe, Ne, Me) {
-          if (ee.getSourceFile(Ne)) return;
-          const qe = Me || "\n";
-          Pe.set(Ne, qe), ee.createFile(Ne, qe)
-        }(ee, Ne, pP, (eP ? KP.current : jP.current) || "\n");
-        const Ye = Pe && iN(eP ? null !== PP && void 0 !== PP ? PP : "index.ts" : ae),
-          te = [(0, qe.c)({
+          ZA: kk,
+          fsMap: jk
+        } = AR;
+        ! function(kk, Rk, jk, rk) {
+          if (kk.getSourceFile(jk)) return;
+          const Yk = rk || "\n";
+          Rk.set(jk, Yk), kk.createFile(jk, Yk)
+        }(kk, jk, tR, (RR ? aR.current : KR.current) || "\n");
+        const wk = Rk && ej(RR ? null !== jR && void 0 !== jR ? jR : "index.ts" : Mk),
+          Tk = [(0, Yk.e)({
             jsx: !1,
-            typescript: Ye
-          }), ye.d.highest(ye.b.domEventHandlers({
-            keydown: ee => (ee.stopPropagation(), !1)
-          })), ye.d.lowest(ye.b.domEventHandlers({
-            keydown: ee => "Escape" === ee.key && (ZP.current(), !0)
-          })), (0, Me.d)({
-            override: [AN(ee, pP)],
-            addToOptions: [nN]
-          }), ke.n.fromClass(class {
-            constructor(ee) {
-              this.view = ee, this.timeout = null, this.scheduleParse()
+            typescript: wk
+          }), Qk.h.highest(Qk.d.domEventHandlers({
+            keydown: kk => (kk.stopPropagation(), !1)
+          })), Qk.h.lowest(Qk.d.domEventHandlers({
+            keydown: kk => "Escape" === kk.key && (nR.current(), !0)
+          })), (0, rk.e)({
+            override: [Xj(kk, tR)],
+            addToOptions: [xj]
+          }), zk.m.fromClass(class {
+            constructor(kk) {
+              this.view = kk, this.timeout = null, this.scheduleParse()
             }
-            update(ee) {
-              (ee.docChanged || ee.viewportChanged) && this.scheduleParse()
+            update(kk) {
+              (kk.docChanged || kk.viewportChanged) && this.scheduleParse()
             }
             destroy() {
               null !== this.timeout && (clearTimeout(this.timeout), this.timeout = null)
@@ -1851,243 +1851,243 @@ export const modules = {
             scheduleParse() {
               null === this.timeout && (this.timeout = setTimeout((() => {
                 this.timeout = null;
-                const ee = this.view.viewport.to;
-                (0, Ee.lb)(this.view.state, ee) || (0, Ee.K)(this.view, ee, Te) || this.scheduleParse()
-              }), oe))
+                const kk = this.view.viewport.to;
+                (0, vk.cb)(this.view.state, kk) || (0, vk.M)(this.view, kk, fk) || this.scheduleParse()
+              }), ik))
             }
-          }), ...be, ...MP, ye.b.lineWrapping, ye.h.define({
-            create: aN(ee, Ce, pP),
-            update(Pe, Ne) {
-              const Me = Ne.effects.some((ee => ee.is(PM)));
-              return Ne.docChanged || Ne.selection || Me ? (vN(ee, pP, Ne.state.doc.toString()), aN(ee, Ce, pP)(Ne.state)) : Pe
+          }), ...kR, ...YR, Qk.d.lineWrapping, Qk.o.define({
+            create: Mj(kk, mk, tR),
+            update(Rk, jk) {
+              const rk = jk.effects.some((kk => kk.is(jr)));
+              return jk.docChanged || jk.selection || rk ? (oj(kk, tR, jk.state.doc.toString()), Mj(kk, mk, tR)(jk.state)) : Rk
             },
-            provide: ee => ye.p.computeN([ee], (Pe => Pe.field(ee)))
-          }), (0, ye.o)(bN(ee, pP)), (0, He.c)(ON(Pe, ee, pP)), ye.j.fromClass(class {
-            constructor(ee) {
-              this.view = ee, this.searchPanel = null
+            provide: kk => Qk.w.computeN([kk], (Rk => Rk.field(kk)))
+          }), (0, Qk.t)(kr(kk, tR)), (0, bk.d)(Wj(Rk, kk, tR)), Qk.r.fromClass(class {
+            constructor(kk) {
+              this.view = kk, this.searchPanel = null
             }
-            update(ee) {
-              const Pe = ee.view.dom.querySelector(".cm-search");
-              if (Pe !== this.searchPanel) {
-                if (this.searchPanel = Pe, !this.searchPanel) return;
-                this.searchPanel.addEventListener("keydown", (ee => {
-                  "Escape" === ee.key && (0, ue.c)(this.view), ee.stopPropagation()
+            update(kk) {
+              const Rk = kk.view.dom.querySelector(".cm-search");
+              if (Rk !== this.searchPanel) {
+                if (this.searchPanel = Rk, !this.searchPanel) return;
+                this.searchPanel.addEventListener("keydown", (kk => {
+                  "Escape" === kk.key && (0, Dk.b)(this.view), kk.stopPropagation()
                 }))
               }
             }
           })];
-        var le;
-        Pe && !eP && DP && te.push((le = {
-          source: Ae.d,
+        var ck;
+        Rk && !RR && HR && Tk.push((ck = {
+          source: Xk.f,
           now: Date.now,
-          translate: XP,
-          plainWords: dP
-        }, [kP.init((() => JP(le))), vP(le), wP(le)])), YP && !eP && te.push(NN(Pe ? null !== ae && void 0 !== ae ? ae : Ve.c : cP.d, tP)), sP && !eP && te.push(DN(Pe ? null !== ae && void 0 !== ae ? ae : Ve.c : cP.d, {
-          errors: zP,
-          logs: WP
-        }, sP));
-        const se = HP.current;
-        if (se && !eP) {
-          te.push(... function(ee, Pe, Ne, Me, qe) {
-            let ye = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-            const Ye = (0, Fe.A)(Ne),
-              te = ke.n.fromClass(class {
-                constructor(ee) {
-                  this.view = ee, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.queuedRuns = [], this.runToken = void 0, this.subToken = ve.l.subscribe("codeCollab", (ee => {
-                    ee.docKey === Ye && ee.type === Fe.i.Updates && (ee.updates ? this.applyUpdates(ee.updates) : this.pull())
-                  })), this.runToken = ve.l.subscribe("codeCollabRun", (ee => {
-                    ee.docKey === Ye && (this.queuedRuns.push({
-                      runId: ee.runId,
+          translate: IR,
+          plainWords: dR
+        }, [FR.init((() => ZR(ck))), oR(ck), NR(ck)])), TR && !RR && Tk.push(rj(Rk ? null !== Mk && void 0 !== Mk ? Mk : dk.g : OR.c, cR)), UR && !RR && Tk.push(Hj(Rk ? null !== Mk && void 0 !== Mk ? Mk : dk.g : OR.c, {
+          errors: pR,
+          logs: zR
+        }, UR));
+        const yk = BR.current;
+        if (yk && !RR) {
+          Tk.push(... function(kk, Rk, jk, rk, Yk) {
+            let Qk = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+            const wk = (0, lk.u)(jk),
+              Tk = zk.m.fromClass(class {
+                constructor(kk) {
+                  this.view = kk, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.queuedRuns = [], this.runToken = void 0, this.subToken = Zk.l.subscribe("codeCollab", (kk => {
+                    kk.docKey === wk && kk.type === lk.g.Updates && (kk.updates ? this.applyUpdates(kk.updates) : this.pull())
+                  })), this.runToken = Zk.l.subscribe("codeCollabRun", (kk => {
+                    kk.docKey === wk && (this.queuedRuns.push({
+                      runId: kk.runId,
                       queuedAt: Date.now()
                     }), this.sendRuns())
                   })), this.pull()
                 }
                 sendRuns() {
-                  if ((0, ze.k)(this.view.state).length > 0) return;
-                  const ee = Date.now() - Ae.c / 2;
+                  if ((0, ak.k)(this.view.state).length > 0) return;
+                  const kk = Date.now() - Xk.c / 2;
                   for (const {
-                      runId: Pe,
-                      queuedAt: Ne
+                      runId: Rk,
+                      queuedAt: jk
                     }
-                    of this.queuedRuns) Ne >= ee && De.gameBridge.send("sendCodeCollab", {
-                    Aq: Fe.e.Run,
-                    nq: Ye,
-                    Uq: Pe
+                    of this.queuedRuns) jk >= kk && Fk.gameBridge.send("sendCodeCollab", {
+                    HY: lk.e.Run,
+                    ZY: wk,
+                    oY: Rk
                   });
                   this.queuedRuns = []
                 }
-                applyUpdates(ee) {
-                  const Pe = JSON.parse(ee).map((ee => ({
-                    clientID: ee.clientID,
-                    changes: We.ChangeSet.fromJSON(ee.changes)
+                applyUpdates(kk) {
+                  const Rk = JSON.parse(kk).map((kk => ({
+                    clientID: kk.clientID,
+                    changes: pk.ChangeSet.fromJSON(kk.changes)
                   })));
-                  Pe.length > 0 && (this.view.dispatch((0, ze.g)(this.view.state, Pe)), qe && qe(this.view.state.doc.toString())), this.clearPushState(), this.push(), this.sendRuns()
+                  Rk.length > 0 && (this.view.dispatch((0, ak.h)(this.view.state, Rk)), Yk && Yk(this.view.state.doc.toString())), this.clearPushState(), this.push(), this.sendRuns()
                 }
                 clearPushState() {
                   this.pushing = !1, this.pushTimeout && (clearTimeout(this.pushTimeout), this.pushTimeout = null), this.pushDelayTimeout && (clearTimeout(this.pushDelayTimeout), this.pushDelayTimeout = null)
                 }
-                update(ee) {
-                  ye && (ee.docChanged && this.push(), this.sendCursor())
+                update(kk) {
+                  Qk && (kk.docChanged && this.push(), this.sendCursor())
                 }
                 push() {
-                  const ee = (0, ze.k)(this.view.state);
-                  if (this.pushing || !ee.length) return;
-                  const Pe = Date.now() - this.lastPushTime;
-                  if (Pe < we) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
+                  const kk = (0, ak.k)(this.view.state);
+                  if (this.pushing || !kk.length) return;
+                  const Rk = Date.now() - this.lastPushTime;
+                  if (Rk < Nk) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
                     this.pushDelayTimeout = null, this.push()
-                  }), we - Pe)));
+                  }), Nk - Rk)));
                   this.pushing = !0, this.lastPushTime = Date.now(), this.pushTimeout = setTimeout((() => {
                     this.clearPushState(), this.push()
-                  }), ne);
-                  const Ne = (0, ze.e)(this.view.state),
-                    qe = ee.map((ee => ({
-                      clientID: ee.clientID,
-                      changes: ee.changes.toJSON()
+                  }), xk);
+                  const jk = (0, ak.f)(this.view.state),
+                    Yk = kk.map((kk => ({
+                      clientID: kk.clientID,
+                      changes: kk.changes.toJSON()
                     }))),
-                    ye = JSON.stringify(qe);
-                  ye.length <= Fe.j ? De.gameBridge.send("sendCodeCollab", {
-                    Aq: Fe.e.Push,
-                    nq: Ye,
-                    Uq: Ne,
-                    Tq: ye
-                  }) : (0, pe.postJsonWithMetricsCookiesAndJsonResponse)(`${Me.gsUrl}/code/collab-push`, Je.k["collab-push"].toBuffer({
-                    gameNameWithVariation: Me.gameNameWithVariation,
-                    lobbyName: Me.lobbyName,
-                    docKey: Ye,
-                    version: Ne,
-                    updates: ye
+                    Qk = JSON.stringify(Yk);
+                  Qk.length <= lk.i ? Fk.gameBridge.send("sendCodeCollab", {
+                    HY: lk.e.Push,
+                    ZY: wk,
+                    oY: jk,
+                    xY: Qk
+                  }) : (0, tk.postJsonWithMetricsCookiesAndJsonResponse)(`${rk.gsUrl}/code/collab-push`, Hk.i["collab-push"].toBuffer({
+                    gameNameWithVariation: rk.gameNameWithVariation,
+                    lobbyName: rk.lobbyName,
+                    docKey: wk,
+                    version: jk,
+                    updates: Qk
                   }), {
                     retries: 0
-                  }).catch((ee => {
-                    console.error("[CodeCollab] HTTP push failed", ee)
+                  }).catch((kk => {
+                    console.error("[CodeCollab] HTTP push failed", kk)
                   }))
                 }
                 pull() {
                   if (this.destroyed) return;
                   if (this.pulling) return void(this.pullPending = !0);
                   this.pulling = !0, this.pullPending = !1;
-                  const ee = (0, ze.e)(this.view.state);
-                  (0, pe.postJsonWithMetricsCookiesAndJsonResponse)(`${Me.gsUrl}/code/collab-pull`, Je.k["collab-pull"].toBuffer({
-                    gameNameWithVariation: Me.gameNameWithVariation,
-                    lobbyName: Me.lobbyName,
-                    docKey: Ye,
-                    fromVersion: ee
+                  const kk = (0, ak.f)(this.view.state);
+                  (0, tk.postJsonWithMetricsCookiesAndJsonResponse)(`${rk.gsUrl}/code/collab-pull`, Hk.i["collab-pull"].toBuffer({
+                    gameNameWithVariation: rk.gameNameWithVariation,
+                    lobbyName: rk.lobbyName,
+                    docKey: wk,
+                    fromVersion: kk
                   }), {
                     retries: 1
-                  }).then((ee => {
-                    this.destroyed || (ee.fullDoc ? ve.l.Dx("codeCollabRejoin", {
-                      docKey: Ye,
-                      doc: ee.fullDoc,
-                      version: ee.version
-                    }) : this.applyUpdates(ee.updates))
-                  })).catch((ee => {
-                    console.error("[CodeCollab] Pull failed", ee)
+                  }).then((kk => {
+                    this.destroyed || (kk.fullDoc ? Zk.l.EA("codeCollabRejoin", {
+                      docKey: wk,
+                      doc: kk.fullDoc,
+                      version: kk.version
+                    }) : this.applyUpdates(kk.updates))
+                  })).catch((kk => {
+                    console.error("[CodeCollab] Pull failed", kk)
                   })).finally((() => {
                     this.pulling = !1, this.pullPending && this.pull()
                   }))
                 }
                 sendCursor() {
-                  const ee = Date.now();
-                  if (ee - this.lastCursorSent < Ue) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
+                  const kk = Date.now();
+                  if (kk - this.lastCursorSent < Jk) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
                     this.cursorTimeout = null, this.sendCursor()
-                  }), Ue)));
-                  this.lastCursorSent = ee;
-                  const Pe = this.view.state.selection.main;
-                  De.gameBridge.send("sendCodeCollab", {
-                    Aq: Fe.e.Cursor,
-                    nq: Ye,
-                    rq: Pe.anchor,
-                    Bq: Pe.head
+                  }), Jk)));
+                  this.lastCursorSent = kk;
+                  const Rk = this.view.state.selection.main;
+                  Fk.gameBridge.send("sendCodeCollab", {
+                    HY: lk.e.Cursor,
+                    ZY: wk,
+                    fY: Rk.anchor,
+                    iY: Rk.head
                   })
                 }
                 destroy() {
-                  this.destroyed = !0, ve.l.unsubscribe(this.subToken), ve.l.unsubscribe(this.runToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
+                  this.destroyed = !0, Zk.l.unsubscribe(this.subToken), Zk.l.unsubscribe(this.runToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
                 }
               });
-            return [(0, ze.c)({
-              startVersion: ee,
-              clientID: Pe
-            }), te]
-          }(RP, LP, se.docKey, se.httpConfig, (ee => {
-            var Pe;
-            null === (Pe = hP.current) || void 0 === Pe || Pe.call(hP, ee)
-          }), Re));
-          const ee = function(ee, Pe) {
-            const Ne = (0, Fe.A)(ee);
+            return [(0, ak.c)({
+              startVersion: kk,
+              clientID: Rk
+            }), Tk]
+          }(ER, GR, yk.docKey, yk.httpConfig, (kk => {
+            var Rk;
+            null === (Rk = DR.current) || void 0 === Rk || Rk.call(DR, kk)
+          }), Ck));
+          const kk = function(kk, Rk) {
+            const jk = (0, lk.u)(kk);
             return {
-              extensions: [Ie],
-              connect(ee) {
-                if (Pe) {
-                  const Ne = Pe.map((ee => Ge.of({
-                    playerId: ee.playerId,
-                    playerName: ee.playerName,
-                    colour: ee.colour,
-                    anchor: ee.anchor,
-                    head: ee.head,
+              extensions: [gk],
+              connect(kk) {
+                if (Rk) {
+                  const jk = Rk.map((kk => sk.of({
+                    playerId: kk.playerId,
+                    playerName: kk.playerName,
+                    colour: kk.colour,
+                    anchor: kk.anchor,
+                    head: kk.head,
                     lastMoved: Date.now()
                   })));
-                  Ne.length > 0 && ee.dispatch({
-                    effects: Ne
+                  jk.length > 0 && kk.dispatch({
+                    effects: jk
                   })
                 }
-                const Me = ve.l.subscribe("codeCollab", (Pe => {
-                    if (Pe.docKey === Ne)
-                      if (Pe.type === Fe.i.RemoteCursor) ee.dispatch({
-                        effects: Ge.of({
-                          playerId: Pe.playerId,
-                          playerName: Pe.playerName,
-                          colour: Pe.colour,
-                          anchor: Pe.anchor,
-                          head: Pe.head,
+                const rk = Zk.l.subscribe("codeCollab", (Rk => {
+                    if (Rk.docKey === jk)
+                      if (Rk.type === lk.g.RemoteCursor) kk.dispatch({
+                        effects: sk.of({
+                          playerId: Rk.playerId,
+                          playerName: Rk.playerName,
+                          colour: Rk.colour,
+                          anchor: Rk.anchor,
+                          head: Rk.head,
                           lastMoved: Date.now()
                         })
                       });
-                      else if (Pe.type === Fe.i.Presence) {
-                      const Ne = JSON.parse(Pe.peers),
-                        Me = new Set(Ne.map((ee => ee.playerId))),
-                        qe = ee.state.field(Ie),
-                        ye = [];
-                      for (const [ee] of qe.cursors) Me.has(ee) || ye.push(re.of(ee));
-                      ye.length > 0 && ee.dispatch({
-                        effects: ye
+                      else if (Rk.type === lk.g.Presence) {
+                      const jk = JSON.parse(Rk.peers),
+                        rk = new Set(jk.map((kk => kk.playerId))),
+                        Yk = kk.state.field(gk),
+                        Qk = [];
+                      for (const [kk] of Yk.cursors) rk.has(kk) || Qk.push(uk.of(kk));
+                      Qk.length > 0 && kk.dispatch({
+                        effects: Qk
                       })
                     }
                   })),
-                  qe = setInterval((() => {
-                    ee.dom.isConnected ? ee.dispatch({
-                      effects: Be.of(Date.now())
-                    }) : clearInterval(qe)
-                  }), ge);
+                  Yk = setInterval((() => {
+                    kk.dom.isConnected ? kk.dispatch({
+                      effects: Pk.of(Date.now())
+                    }) : clearInterval(Yk)
+                  }), Vk);
                 return () => {
-                  ve.l.unsubscribe(Me), clearInterval(qe)
+                  Zk.l.unsubscribe(rk), clearInterval(Yk)
                 }
               }
             }
-          }(se.docKey, se.existingCursors);
-          te.push(...ee.extensions), SP.current = ee.connect
-        } else SP.current = null;
-        return te
-      }), [Pe, QP, Ce, RP, LP, pP, ae, eP, PP, Re, YP, tP, zP, WP, DP, sP]);
-      if (!QP || !ie && !eP) return (0, wN.jsx)("div", {
+          }(yk.docKey, yk.existingCursors);
+          Tk.push(...kk.extensions), qR.current = kk.connect
+        } else qR.current = null;
+        return Tk
+      }), [Rk, AR, mk, ER, GR, tR, Mk, RR, jR, Ck, TR, cR, pR, zR, HR, UR]);
+      if (!AR || !ek && !RR) return (0, Nj.jsx)("div", {
         className: "CodeEditorContent",
-        children: (0, wN.jsx)(Xe.b, {})
+        children: (0, Nj.jsx)(Bk.c, {})
       });
-      const EP = eP ? `plugin-${eP}-${null!==PP&&void 0!==PP?PP:"index.ts"}` : ie ? `collab-${ie.clientID}` : `local-${Pe}`;
-      return (0, wN.jsx)(ye.m, {
-        value: eP ? null !== NP && void 0 !== NP ? NP : "" : Ne,
-        onChange: te,
-        extensions: UP,
+      const vR = RR ? `plugin-${RR}-${null!==jR&&void 0!==jR?jR:"index.ts"}` : ek ? `collab-${ek.clientID}` : `local-${Rk}`;
+      return (0, Nj.jsx)(Qk.s, {
+        value: RR ? null !== rR && void 0 !== rR ? rR : "" : jk,
+        onChange: Tk,
+        extensions: JR,
         className: "CodeEditorContent",
-        theme: fe ? OP : "dark",
-        editable: Re && !eP,
-        basicSetup: NM,
-        onCreateEditor: ee => {
-          var Pe;
-          uP.current = ee, VP.current = null !== (Pe = null === ie || void 0 === ie ? void 0 : ie.clientID) && void 0 !== Pe ? Pe : null, nP(ee), FP.current && FP.current(), SP.current && (FP.current = SP.current(ee))
+        theme: hk ? WR : "dark",
+        editable: Ck && !RR,
+        basicSetup: rr,
+        onCreateEditor: kk => {
+          var Rk;
+          bR.current = kk, lR.current = null !== (Rk = null === ek || void 0 === ek ? void 0 : ek.clientID) && void 0 !== Rk ? Rk : null, xR(kk), SR.current && SR.current(), qR.current && (SR.current = qR.current(kk))
         }
-      }, EP)
+      }, vR)
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

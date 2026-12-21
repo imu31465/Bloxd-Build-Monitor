@@ -1,37 +1,37 @@
 export const id = 209;
 export const ids = [209];
 export const modules = {
-  10365: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => Ye,
-      e: () => te
+  10243: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => wk,
+      f: () => Tk
     });
-    var Me = Ne(99);
-    const qe = "AW-16469618203",
-      ye = !(0, Me.isMobileApp)();
+    var rk = jk(117);
+    const Yk = "AW-16469618203",
+      Qk = !(0, rk.isMobileApp)();
 
-    function Ye() {
-      ye && window.gtag("config", qe)
+    function wk() {
+      Qk && window.gtag("config", Yk)
     }
 
-    function te() {
-      ye && (window.gtag ? window.gtag("event", "conversion", {
-        send_to: `${qe}/ipUBCJKWoJUZEJvcqa09`
+    function Tk() {
+      Qk && (window.gtag ? window.gtag("event", "conversion", {
+        send_to: `${Yk}/ipUBCJKWoJUZEJvcqa09`
       }) : console.error("window.gtag not defined"))
     }
   },
-  10363: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      BloxdFirebaseSdk: () => Le
+  10234: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      BloxdFirebaseSdk: () => Ek
     });
-    var Me = Ne(1199),
-      qe = Ne(5928),
-      ye = Ne(10365),
-      Ye = Ne(114),
-      te = Ne(99),
-      le = Ne(2351),
-      se = Ne(2870);
-    const Qe = {
+    var rk = jk(1220),
+      Yk = jk(5890),
+      Qk = jk(10243),
+      wk = jk(132),
+      Tk = jk(117),
+      ck = jk(2324),
+      yk = jk(2826);
+    const Uk = {
       apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
       authDomain: "bloxd-ee1aa.firebaseapp.com",
       projectId: "bloxd-ee1aa",
@@ -39,147 +39,147 @@ export const modules = {
       messagingSenderId: "758847442742",
       appId: "1:758847442742:web:7bb74eb261641e30f02d97"
     };
-    var xe = Ne(2429),
-      Re = Ne(2375);
-    class Le {
+    var Ak = jk(2421),
+      Ck = jk(2352);
+    class Ek {
       constructor() {}
       static async setup() {
         try {
-          return await Le.setupInternal()
-        } catch (ee) {
-          return console.error("Failed to setup Firebase SDK:", ee), null
+          return await Ek.setupInternal()
+        } catch (kk) {
+          return console.error("Failed to setup Firebase SDK:", kk), null
         }
       }
       static async setupInternal() {
-        const ee = await Promise.all([Ne.e(347), Ne.e(346)]).then((() => Ne(43615))),
-          Pe = await Promise.all([Ne.e(347), Ne.e(348)]).then((() => Ne(43646))),
-          me = await Promise.all([Ne.e(347), Ne.e(349)]).then((() => Ne(43649))),
-          he = ee.initializeApp({
-            ...Qe,
-            measurementId: qe.bloxdGa4MeasurementId
+        const kk = await Promise.all([jk.e(347), jk.e(346)]).then((() => jk(43808))),
+          Rk = await Promise.all([jk.e(347), jk.e(348)]).then((() => jk(43833))),
+          Gk = await Promise.all([jk.e(347), jk.e(349)]).then((() => jk(43840))),
+          Lk = kk.initializeApp({
+            ...Uk,
+            measurementId: Yk.bloxdGa4MeasurementId
           });
-        (0, qe.setUpGtag)(), window.gtag("config", qe.bloxdGa4MeasurementId), (0, qe.markBloxdGa4Configured)(), (0, ye.b)();
-        const ue = Pe.getAnalytics(he),
-          He = {
-            portal: Ye.currentUrl.getSearchParam("portal") || "root",
+        (0, Yk.setUpGtag)(), window.gtag("config", Yk.bloxdGa4MeasurementId), (0, Yk.markBloxdGa4Configured)(), (0, Qk.c)();
+        const Dk = Rk.getAnalytics(Lk),
+          bk = {
+            portal: wk.currentUrl.getSearchParam("portal") || "root",
             loggedIn: !1
           };
-        Pe.setUserProperties(ue, He);
-        const Xe = me.initializeAuth(he, {
-          persistence: [me.indexedDBLocalPersistence, me.browserLocalPersistence, me.browserSessionPersistence],
-          popupRedirectResolver: (0, te.isMobileApp)() ? void 0 : me.browserPopupRedirectResolver
+        Rk.setUserProperties(Dk, bk);
+        const Bk = Gk.initializeAuth(Lk, {
+          persistence: [Gk.indexedDBLocalPersistence, Gk.browserLocalPersistence, Gk.browserSessionPersistence],
+          popupRedirectResolver: (0, Tk.isMobileApp)() ? void 0 : Gk.browserPopupRedirectResolver
         });
-        me.useDeviceLanguage(Xe);
-        const de = new me.GoogleAuthProvider;
-        de.setCustomParameters({
+        Gk.useDeviceLanguage(Bk);
+        const Ik = new Gk.GoogleAuthProvider;
+        Ik.setCustomParameters({
           prompt: "select_account"
         });
-        const Ve = new me.OAuthProvider(Me.l[Me.d.APPLE]),
-          Fe = new me.OAuthProvider(Me.l[Me.d.MICROSOFT]);
-        Fe.setCustomParameters({
+        const dk = new Gk.OAuthProvider(rk.k[rk.d.APPLE]),
+          lk = new Gk.OAuthProvider(rk.k[rk.d.MICROSOFT]);
+        lk.setCustomParameters({
           prompt: "select_account",
           tenant: "consumers"
         });
-        const Se = {
-          [Me.d.GOOGLE]: de,
-          [Me.d.APPLE]: Ve,
-          [Me.d.MICROSOFT]: Fe
+        const Sk = {
+          [rk.d.GOOGLE]: Ik,
+          [rk.d.APPLE]: dk,
+          [rk.d.MICROSOFT]: lk
         };
         window.gtag("set", {
           cookie_flags: "SameSite=None;Secure"
-        }), await new Promise((ee => {
-          const Pe = me.onIdTokenChanged(Xe, (Ne => {
-            Pe(), ee()
+        }), await new Promise((kk => {
+          const Rk = Gk.onIdTokenChanged(Bk, (jk => {
+            Rk(), kk()
           }))
         }));
-        const Ze = async ee => {
-          const Pe = Xe.currentUser;
-          return null !== Pe && (await Pe.getIdTokenResult(!1)).signInProvider === Me.l[ee] ? Pe : null
-        }, je = async ee => {
-          var Pe;
-          const Ne = await Ze(ee);
-          if (null === Ne) return null;
-          const qe = Ne.providerData.find((Pe => Pe.providerId === Me.l[ee]));
-          return null !== (Pe = null === qe || void 0 === qe ? void 0 : qe.email) && void 0 !== Pe ? Pe : Ne.email
+        const qk = async kk => {
+          const Rk = Bk.currentUser;
+          return null !== Rk && (await Rk.getIdTokenResult(!1)).signInProvider === rk.k[kk] ? Rk : null
+        }, nk = async kk => {
+          var Rk;
+          const jk = await qk(kk);
+          if (null === jk) return null;
+          const Yk = jk.providerData.find((Rk => Rk.providerId === rk.k[kk]));
+          return null !== (Rk = null === Yk || void 0 === Yk ? void 0 : Yk.email) && void 0 !== Rk ? Rk : jk.email
         };
-        class Ke extends Le {
-          setUserProperties(ee) {
-            Pe.setUserProperties(ue, ee)
+        class Kk extends Ek {
+          setUserProperties(kk) {
+            Rk.setUserProperties(Dk, kk)
           }
-          onIdTokenChanged(ee) {
-            me.onIdTokenChanged(Xe, ee)
+          onIdTokenChanged(kk) {
+            Gk.onIdTokenChanged(Bk, kk)
           }
           canSignIn() {
             return !0
           }
-          async signInWithPopup(ee) {
-            var Pe;
-            const Ne = await me.signInWithPopup(Xe, Se[ee]);
-            return null !== (Pe = null === Ne || void 0 === Ne ? void 0 : Ne.user) && void 0 !== Pe ? Pe : null
+          async signInWithPopup(kk) {
+            var Rk;
+            const jk = await Gk.signInWithPopup(Bk, Sk[kk]);
+            return null !== (Rk = null === jk || void 0 === jk ? void 0 : jk.user) && void 0 !== Rk ? Rk : null
           }
-          async getCurrentUser(ee) {
-            return await Ze(ee)
+          async getCurrentUser(kk) {
+            return await qk(kk)
           }
-          async getCurrentUserEmail(ee) {
-            return await je(ee)
+          async getCurrentUserEmail(kk) {
+            return await nk(kk)
           }
-          async signOut(ee) {
-            null !== await this.getCurrentUser(ee) && await me.signOut(Xe)
+          async signOut(kk) {
+            null !== await this.getCurrentUser(kk) && await Gk.signOut(Bk)
           }
         }
-        async function ze(ee, Pe) {
-          const Ne = await le.appBridge.request(`${ee}.${Pe}`, {});
-          if (null === Ne) return null;
-          const Me = "google" === ee ? me.GoogleAuthProvider.credential(Ne.idToken) : Ve.credential({
-            idToken: Ne.idToken
+        async function ak(kk, Rk) {
+          const jk = await ck.appBridge.request(`${kk}.${Rk}`, {});
+          if (null === jk) return null;
+          const rk = "google" === kk ? Gk.GoogleAuthProvider.credential(jk.idToken) : dk.credential({
+            idToken: jk.idToken
           });
-          return (await me.signInWithCredential(Xe, Me)).user
+          return (await Gk.signInWithCredential(Bk, rk)).user
         }
-        class We extends Le {
-          setUserProperties(ee) {
-            Pe.setUserProperties(ue, ee)
+        class pk extends Ek {
+          setUserProperties(kk) {
+            Rk.setUserProperties(Dk, kk)
           }
-          onIdTokenChanged(ee) {
-            me.onIdTokenChanged(Xe, ee)
+          onIdTokenChanged(kk) {
+            Gk.onIdTokenChanged(Bk, kk)
           }
-          canSignIn(ee) {
-            return null !== (0, se.e)(ee)
+          canSignIn(kk) {
+            return null !== (0, yk.b)(kk)
           }
-          async signInWithPopup(ee) {
-            const Pe = (0, se.e)(ee);
-            if (null === Pe) return console.warn(`The app can't sign in with ${ee}; check canSignIn first`), null;
+          async signInWithPopup(kk) {
+            const Rk = (0, yk.b)(kk);
+            if (null === Rk) return console.warn(`The app can't sign in with ${kk}; check canSignIn first`), null;
             try {
-              return await ze(Pe, "signIn")
-            } catch (Ne) {
-              if (Ne instanceof Re.b && "timeout" === Ne.code) return null;
-              throw (0, xe.reportClientError)("login_failed", Ne, `app_${Pe}`), Ne
+              return await ak(Rk, "signIn")
+            } catch (jk) {
+              if (jk instanceof Ck.e && "timeout" === jk.code) return null;
+              throw (0, Ak.reportClientError)("login_failed", jk, `app_${Rk}`), jk
             }
           }
-          async getCurrentUser(ee) {
-            const Pe = await Ze(ee);
-            if (null !== Pe) return Pe;
-            const Ne = (0, se.e)(ee);
-            if (null === Ne) return null;
+          async getCurrentUser(kk) {
+            const Rk = await qk(kk);
+            if (null !== Rk) return Rk;
+            const jk = (0, yk.b)(kk);
+            if (null === jk) return null;
             try {
-              return await ze(Ne, "getCurrentUser")
-            } catch (Me) {
-              return console.error(`Failed to get the current ${ee} user from the app:`, Me), null
+              return await ak(jk, "getCurrentUser")
+            } catch (rk) {
+              return console.error(`Failed to get the current ${kk} user from the app:`, rk), null
             }
           }
-          async getCurrentUserEmail(ee) {
-            return await je(ee)
+          async getCurrentUserEmail(kk) {
+            return await nk(kk)
           }
-          async signOut(ee) {
-            const Pe = (0, se.e)(ee);
-            null !== Pe && le.appBridge.request(`${Pe}.signOut`, {}).catch((Pe => {
-              console.error(`Failed to sign out of ${ee} in the app:`, Pe)
-            })), null !== await Ze(ee) && await me.signOut(Xe)
+          async signOut(kk) {
+            const Rk = (0, yk.b)(kk);
+            null !== Rk && ck.appBridge.request(`${Rk}.signOut`, {}).catch((Rk => {
+              console.error(`Failed to sign out of ${kk} in the app:`, Rk)
+            })), null !== await qk(kk) && await Gk.signOut(Bk)
           }
         }
-        return (0, te.isMobileApp)() ? (await le.appBridge.ready, new We) : new Ke
+        return (0, Tk.isMobileApp)() ? (await ck.appBridge.ready, new pk) : new Kk
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

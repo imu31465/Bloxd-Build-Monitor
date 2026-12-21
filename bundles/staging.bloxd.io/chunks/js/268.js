@@ -1,44 +1,44 @@
 export const id = 268;
 export const ids = [268, 269];
 export const modules = {
-  38375: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      logProfilePictureLayerFailure: () => ye
+  38580: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      logProfilePictureLayerFailure: () => Qk
     });
-    var Me = Ne(1670),
-      qe = Ne(38380);
+    var rk = jk(1671),
+      Yk = jk(38587);
 
-    function ye(ee, Pe, Ne, ye) {
-      (0, Me.logClientLineFromEveryPage)("profile picture layer failed to load", {
+    function Qk(kk, Rk, jk, Qk) {
+      (0, rk.logClientLineFromEveryPage)("profile picture layer failed to load", {
         site: "profilePicture",
-        layer: ee,
-        src: Pe,
-        outcome: Ne,
-        failures: String(ye),
-        ...(0, qe.deviceLogFields)()
+        layer: kk,
+        src: Rk,
+        outcome: jk,
+        failures: String(Qk),
+        ...(0, Yk.deviceLogFields)()
       })
     }
   },
-  38380: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      deviceLogFields: () => Ye
+  38587: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      deviceLogFields: () => wk
     });
-    var Me = Ne(3149),
-      qe = Ne(961);
+    var rk = jk(3125),
+      Yk = jk(975);
 
-    function ye(ee) {
-      return "number" === typeof ee && Number.isFinite(ee) && ee > 0 ? String(ee) : "unknown"
+    function Qk(kk) {
+      return "number" === typeof kk && Number.isFinite(kk) && kk > 0 ? String(kk) : "unknown"
     }
 
-    function Ye() {
-      var ee;
+    function wk() {
+      var kk;
       return {
-        gpu: null !== (ee = (0, qe.A)()) && void 0 !== ee ? ee : "unknown",
-        deviceMemory: ye((0, Me.u)()),
-        cores: ye(navigator.hardwareConcurrency)
+        gpu: null !== (kk = (0, Yk.w)()) && void 0 !== kk ? kk : "unknown",
+        deviceMemory: Qk((0, rk.q)()),
+        cores: Qk(navigator.hardwareConcurrency)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

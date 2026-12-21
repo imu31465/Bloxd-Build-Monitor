@@ -1,773 +1,773 @@
 export const id = 220;
 export const ids = [220];
 export const modules = {
-  12787: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => He,
-      h: () => he,
-      l: () => ue,
-      o: () => me,
-      r: () => Le,
-      s: () => Re
+  12672: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => bk,
+      i: () => Lk,
+      l: () => Dk,
+      m: () => Gk,
+      p: () => Ek,
+      q: () => Ck
     });
-    Ne(64);
-    var Me = Ne(1373),
-      qe = Ne.n(Me),
-      ye = Ne(792),
-      Ye = Ne(3309),
-      te = Ne(1535),
-      le = Ne(4996),
-      se = Ne(12792),
-      Qe = Ne(1411);
+    jk(76);
+    var rk = jk(1383),
+      Yk = jk.n(rk),
+      Qk = jk(791),
+      wk = jk(3287),
+      Tk = jk(1528),
+      ck = jk(5e3),
+      yk = jk(12678),
+      Uk = jk(1413);
 
-    function xe(ee) {
-      return (0, se.t)(ee, ye.j, se.e, se.h, se.k)
+    function Ak(kk) {
+      return (0, yk.u)(kk, Qk.l, yk.f, yk.j, yk.l)
     }
 
-    function Re(ee) {
-      const Pe = [];
-      for (let Me = 0; Me < ye.j; Me++) {
-        var Ne;
-        Pe.push(null !== (Ne = ee[Me]) && void 0 !== Ne ? Ne : null)
+    function Ck(kk) {
+      const Rk = [];
+      for (let rk = 0; rk < Qk.l; rk++) {
+        var jk;
+        Rk.push(null !== (jk = kk[rk]) && void 0 !== jk ? jk : null)
       }
-      return Pe
+      return Rk
     }
 
-    function Le(ee) {
-      return ee.findIndex((ee => null !== ee))
+    function Ek(kk) {
+      return kk.findIndex((kk => null !== kk))
     }
 
-    function me(ee) {
+    function Gk(kk) {
       let {
-        closed: Pe,
-        closedDrawing: Ne,
-        closedHighlight: Me,
-        pad: ye = !1
-      } = ee;
-      return qe()("EmoteWheelOverlay EmoteWheelOverlayInPlace", {
-        EmoteWheelOverlayPad: ye,
-        EmoteWheelOverlayClosed: Pe,
-        EmoteWheelOverlayClosedDrawing: Pe && Ne,
-        EmoteWheelOverlayClosedHighlight: Pe && Me
+        closed: Rk,
+        closedDrawing: jk,
+        closedHighlight: rk,
+        pad: Qk = !1
+      } = kk;
+      return Yk()("EmoteWheelOverlay EmoteWheelOverlayInPlace", {
+        EmoteWheelOverlayPad: Qk,
+        EmoteWheelOverlayClosed: Rk,
+        EmoteWheelOverlayClosedDrawing: Rk && jk,
+        EmoteWheelOverlayClosedHighlight: Rk && rk
       })
     }
 
-    function he(ee) {
-      return ee.flatMap((ee => {
-        const Pe = null !== ee ? (0, le.g)("emote", ee) : null;
-        return null !== Pe ? [Pe] : []
+    function Lk(kk) {
+      return kk.flatMap((kk => {
+        const Rk = null !== kk ? (0, ck.f)("emote", kk) : null;
+        return null !== Rk ? [Rk] : []
       }))
     }
 
-    function ue(ee, Pe, Ne) {
-      const Me = null !== Pe ? ee[Pe] : null;
-      return null !== Me ? (0, Ye.e)(Me).displayName : Ne("emotes:pickEmote")
+    function Dk(kk, Rk, jk) {
+      const rk = null !== Rk ? kk[Rk] : null;
+      return null !== rk ? (0, wk.j)(rk).displayName : jk("emotes:pickEmote")
     }
 
-    function He(ee) {
+    function bk(kk) {
       let {
-        slots: Pe,
-        highlightedSlotIdx: Ne,
-        centreLabel: Me,
-        onSelect: Re
-      } = ee;
+        slots: Rk,
+        highlightedSlotIdx: jk,
+        centreLabel: rk,
+        onSelect: Ck
+      } = kk;
       const {
-        t: Le
-      } = (0, te.D)();
-      return (0, Qe.jsxs)("div", {
+        t: Ek
+      } = (0, Tk.D)();
+      return (0, Uk.jsxs)("div", {
         className: "EmoteWheel",
         style: {
-          width: 2 * se.q + "rem",
-          height: 2 * se.q + "rem"
+          width: 2 * yk.r + "rem",
+          height: 2 * yk.r + "rem"
         },
-        children: [(0, Qe.jsxs)("svg", {
+        children: [(0, Uk.jsxs)("svg", {
           className: "EmoteWheelSvg",
-          viewBox: `0 0 ${se.n} ${se.n}`,
-          children: [Pe.map(((ee, Pe) => (0, Qe.jsx)("path", {
-            d: xe(Pe),
-            className: qe()("EmoteWheelWedge", {
-              EmoteWheelWedgeHighlighted: Pe === Ne,
-              EmoteWheelWedgeDisabled: null === ee
+          viewBox: `0 0 ${yk.p} ${yk.p}`,
+          children: [Rk.map(((kk, Rk) => (0, Uk.jsx)("path", {
+            d: Ak(Rk),
+            className: Yk()("EmoteWheelWedge", {
+              EmoteWheelWedgeHighlighted: Rk === jk,
+              EmoteWheelWedgeDisabled: null === kk
             }),
-            onClick: Pe => {
-              Pe.stopPropagation(), null !== ee && (null === Re || void 0 === Re || Re(ee))
+            onClick: Rk => {
+              Rk.stopPropagation(), null !== kk && (null === Ck || void 0 === Ck || Ck(kk))
             },
-            "aria-label": null !== ee ? (0, Ye.e)(ee).displayName : Le("emotes:emptySlot")
-          }, Pe))), (0, Qe.jsx)("circle", {
+            "aria-label": null !== kk ? (0, wk.j)(kk).displayName : Ek("emotes:emptySlot")
+          }, Rk))), (0, Uk.jsx)("circle", {
             className: "EmoteWheelOuterRing",
-            cx: se.e,
-            cy: se.e,
-            r: se.k
-          }), (0, Qe.jsx)("circle", {
+            cx: yk.f,
+            cy: yk.f,
+            r: yk.l
+          }), (0, Uk.jsx)("circle", {
             className: "EmoteWheelInnerRing",
-            cx: se.e,
-            cy: se.e,
-            r: se.h
-          }), null !== Ne && (0, Qe.jsx)("path", {
+            cx: yk.f,
+            cy: yk.f,
+            r: yk.j
+          }), null !== jk && (0, Uk.jsx)("path", {
             className: "EmoteWheelWedgeOutline",
-            d: xe(Ne)
+            d: Ak(jk)
           })]
-        }), Pe.map(((ee, Pe) => {
-          const Me = (0, se.y)(Pe, ye.j),
-            Ye = se.d * Math.cos(Me),
-            te = se.d * Math.sin(Me);
-          return (0, Qe.jsx)("div", {
-            className: qe()("EmoteWheelSlotIcon", {
-              EmoteWheelSlotIconHighlighted: Pe === Ne,
-              EmoteWheelSlotIconDisabled: null === ee
+        }), Rk.map(((kk, Rk) => {
+          const rk = (0, yk.B)(Rk, Qk.l),
+            wk = yk.e * Math.cos(rk),
+            Tk = yk.e * Math.sin(rk);
+          return (0, Uk.jsx)("div", {
+            className: Yk()("EmoteWheelSlotIcon", {
+              EmoteWheelSlotIconHighlighted: Rk === jk,
+              EmoteWheelSlotIconDisabled: null === kk
             }),
             style: {
-              left: `calc(50% + ${Ye}rem)`,
-              top: `calc(50% + ${te}rem)`,
-              backgroundImage: null !== ee ? `url(${(0,le.g)("emote",ee)})` : void 0
+              left: `calc(50% + ${wk}rem)`,
+              top: `calc(50% + ${Tk}rem)`,
+              backgroundImage: null !== kk ? `url(${(0,ck.f)("emote",kk)})` : void 0
             },
             "aria-hidden": !0
-          }, Pe)
-        })), (0, Qe.jsx)("div", {
+          }, Rk)
+        })), (0, Uk.jsx)("div", {
           className: "EmoteWheelHint SmallTextBold",
-          children: Me
+          children: rk
         })]
       })
     }
   },
-  12781: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => De,
-      d: () => ze,
-      g: () => We
+  12669: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Fk,
+      f: () => ak,
+      h: () => pk
     });
-    var Me = Ne(64),
-      qe = Ne(7020),
-      ye = Ne(1458),
-      Ye = Ne(1966),
-      te = Ne(29),
-      le = Ne(6436),
-      se = Ne(3309),
-      Qe = Ne(792),
-      xe = Ne(2640),
-      Re = Ne(2705),
-      Le = Ne(1535),
-      me = Ne(23),
-      he = Ne(2197),
-      ue = Ne(12787),
-      He = Ne(12801),
-      Xe = Ne(12792),
-      de = Ne(12808),
-      Ve = Ne(12685),
-      Fe = Ne(12812),
-      Se = Ne(4552),
-      Ze = Ne(12818),
-      je = (Ne(12841), Ne(1411));
-    let Ke = null;
+    var rk = jk(76),
+      Yk = jk(6978),
+      Qk = jk(1454),
+      wk = jk(1963),
+      Tk = jk(29),
+      ck = jk(6433),
+      yk = jk(3287),
+      Uk = jk(791),
+      Ak = jk(2604),
+      Ck = jk(2663),
+      Ek = jk(1528),
+      Gk = jk(21),
+      Lk = jk(2194),
+      Dk = jk(12672),
+      bk = jk(12684),
+      Bk = jk(12678),
+      Ik = jk(12692),
+      dk = jk(12569),
+      lk = jk(12697),
+      Sk = jk(4580),
+      qk = jk(12701),
+      nk = (jk(12734), jk(1413));
+    let Kk = null;
 
-    function ze() {
-      return null !== Ke
+    function ak() {
+      return null !== Kk
     }
 
-    function We() {
-      return "pad" === Ke
+    function pk() {
+      return "pad" === Kk
     }
 
-    function ke() {
-      return "inGame" === me.d.get("gameState") && !(0, he.r)()
+    function zk() {
+      return "inGame" === Gk.c.get("gameState") && !(0, Lk.w)()
     }
-    const De = (0, Me.memo)((function() {
+    const Fk = (0, rk.memo)((function() {
       const {
-        t: ee
-      } = (0, Le.D)(), {
-        userContext: Pe
-      } = (0, ye.d)(), [Ne, me] = (0, Me.useState)(null), [We, De] = (0, Me.useState)(null), Je = (0, Me.useRef)(null), ve = (0, Me.useCallback)((ee => {
-        Je.current = ee, De(ee)
-      }), []), pe = (0, Me.useRef)(0), Ae = (0, Me.useRef)(null), ne = (0, Me.useRef)({
+        t: kk
+      } = (0, Ek.D)(), {
+        userContext: Rk
+      } = (0, Qk.d)(), [jk, Gk] = (0, rk.useState)(null), [pk, Fk] = (0, rk.useState)(null), Hk = (0, rk.useRef)(null), Zk = (0, rk.useCallback)((kk => {
+        Hk.current = kk, Fk(kk)
+      }), []), tk = (0, rk.useRef)(0), Xk = (0, rk.useRef)(null), xk = (0, rk.useRef)({
         x: 0,
         y: 0
-      }), Ue = (0, Me.useRef)(null), [we, Ee] = (0, Me.useState)(0), Te = (0, Me.useMemo)((() => {
-        const ee = (0, Se.t)(Pe);
-        return (0, ue.s)(ee)
-      }), [Pe, we, Pe.getOwnedCosmeticPacks(), Pe.dailyDrop]), {
-        keptInPlace: oe,
-        closedDrawing: ge,
-        closedHighlightSlotIdx: Ge,
-        faceKey: re,
-        noteOpen: Be,
-        noteClose: Ce
-      } = (0, Ze.k)(Te, ze);
-      (0, Re.d)("cosmeticsUpdated", (ee => {
-        ee.some((ee => ee.local && "emote" === ee.KN)) && Ee((ee => ee + 1))
+      }), Jk = (0, rk.useRef)(null), [Nk, vk] = (0, rk.useState)(0), fk = (0, rk.useMemo)((() => {
+        const kk = (0, Sk.q)(Rk);
+        return (0, Dk.q)(kk)
+      }), [Rk, Nk, Rk.getOwnedCosmeticPacks(), Rk.dailyDrop]), {
+        keptInPlace: ik,
+        closedDrawing: Vk,
+        closedHighlightSlotIdx: sk,
+        faceKey: uk,
+        noteOpen: Pk,
+        noteClose: mk
+      } = (0, qk.h)(fk, ak);
+      (0, Ck.d)("cosmeticsUpdated", (kk => {
+        kk.some((kk => kk.local && "emote" === kk.lj)) && vk((kk => kk + 1))
       }));
-      const fe = (0, Me.useRef)(!1),
-        Ie = (0, Me.useCallback)((function(ee) {
-          let Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-          "pad" === ee && (0, de.h)(), fe.current = Pe, Be(ee), ne.current = {
+      const hk = (0, rk.useRef)(!1),
+        gk = (0, rk.useCallback)((function(kk) {
+          let Rk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          "pad" === kk && (0, Ik.g)(), hk.current = Rk, Pk(kk), xk.current = {
             x: 0,
             y: 0
-          }, ve(null), me(ee)
-        }), [ve, Be]),
-        ie = (0, Me.useCallback)((() => {
-          Ce(), me(null), ve(null), ne.current = {
+          }, Zk(null), Gk(kk)
+        }), [Zk, Pk]),
+        ek = (0, rk.useCallback)((() => {
+          mk(), Gk(null), Zk(null), xk.current = {
             x: 0,
             y: 0
           }
-        }), [ve, Ce]),
-        Oe = (0, Me.useCallback)((ee => {
-          if (Date.now() < pe.current) return;
-          const Pe = (0, se.e)(ee),
-            Ne = !!Pe.holdUntilMove,
-            Me = Ne ? 600 : Math.ceil(1e3 * Pe.animation.animation_length / se.c) + 200;
-          pe.current = Date.now() + Me, Ae.current = ee, xe.gameBridge.send("playEmote", ee), xe.gameBridge.send("applyTemporaryThirdPerson", Ne ? {} : {
-            durationMs: Me
+        }), [Zk, mk]),
+        Wk = (0, rk.useCallback)((kk => {
+          if (Date.now() < tk.current) return;
+          const Rk = (0, yk.j)(kk),
+            jk = !!Rk.holdUntilMove,
+            rk = jk ? 600 : Math.ceil(1e3 * Rk.animation.animation_length / yk.b) + 200;
+          tk.current = Date.now() + rk, Xk.current = kk, Ak.gameBridge.send("playEmote", kk), Ak.gameBridge.send("applyTemporaryThirdPerson", jk ? {} : {
+            durationMs: rk
           })
         }), []);
-      (0, Ye.i)("requestToggleEmoteWheel", (() => {
-        null === Ne ? ke() && Ie("click") : ie()
-      })), (0, Ye.i)("requestEmoteWheelHoldOpen", (() => {
-        null === Ne && ke() && Ie((0, He.b)() ? "hold" : "click")
-      })), (0, Ye.i)("requestEmoteWheelPadOpen", (ee => {
-        null !== Ne || !ke() || (0, Ve.b)() || (0, Fe.n)() || Ie("pad", ee)
-      })), (0, Ye.i)("requestEmoteRepeatLast", (() => {
-        if (null !== Ne || !ke() || (0, Ve.b)() || (0, Fe.n)()) return;
-        const ee = Ae.current;
-        null !== ee && Te.includes(ee) ? Oe(ee) : Ie("pad", !0)
+      (0, wk.e)("requestToggleEmoteWheel", (() => {
+        null === jk ? zk() && gk("click") : ek()
+      })), (0, wk.e)("requestEmoteWheelHoldOpen", (() => {
+        null === jk && zk() && gk((0, bk.e)() ? "hold" : "click")
+      })), (0, wk.e)("requestEmoteWheelPadOpen", (kk => {
+        null !== jk || !zk() || (0, dk.c)() || (0, lk.l)() || gk("pad", kk)
+      })), (0, wk.e)("requestEmoteRepeatLast", (() => {
+        if (null !== jk || !zk() || (0, dk.c)() || (0, lk.l)()) return;
+        const kk = Xk.current;
+        null !== kk && fk.includes(kk) ? Wk(kk) : gk("pad", !0)
       }));
-      const ce = () => {
-        const ee = Je.current,
-          Pe = null !== ee ? Te[ee] : null;
-        null !== Pe && "pad" === Ne && Date.now() < pe.current || (ie(), null !== Pe && Oe(Pe))
+      const Ok = () => {
+        const kk = Hk.current,
+          Rk = null !== kk ? fk[kk] : null;
+        null !== Rk && "pad" === jk && Date.now() < tk.current || (ek(), null !== Rk && Wk(Rk))
       };
-      (0, Ye.i)("emoteWheelPadAim", (ee => {
-        if ("pad" !== Ne) return;
-        const Pe = (0, Xe.E)(ee, Qe.j, Je.current);
-        ve(null !== Pe && null !== Te[Pe] ? Pe : null)
-      })), (0, Ye.i)("requestEmoteWheelPadCommit", (ee => {
-        "pad" !== Ne || ee && fe.current || ce()
-      })), (0, Ye.i)("appManagerUpdated|activeInputDevice", (ee => {
-        null !== Ne && "pad" === Ne !== ("gamepad" === ee) && ie()
-      })), (0, Me.useLayoutEffect)((() => (Ke = Ne, (0, le.u)("emoteWheel", "pad" === Ne), te.l.Dx(le.m), () => {
-        Ke = null, (0, le.u)("emoteWheel", !1), te.l.Dx(le.m)
-      })), [Ne]), (0, Ye.i)("requestEmoteWheelHoldRelease", (() => {
-        "hold" === Ne && ce()
-      })), (0, Ye.i)("requestEmoteWheelClose", (() => {
-        null !== Ne && ie()
-      })), (0, Ye.i)("appManagerUpdated|gameState", (ee => {
-        "inGame" !== ee && ie()
-      })), (0, Ye.i)("appManagerUpdated|menuStack", (() => {
-        (0, he.r)() && ie()
-      })), (0, Ye.i)("pointerLockUpdate", (ee => {
-        ee || "hold" !== Ne || ie()
-      })), (0, Me.useEffect)((() => {
-        if (null === Ne) return;
-        const ee = ee => {
-          "Escape" === ee.key && (ee.stopImmediatePropagation(), ee.preventDefault(), ie())
+      (0, wk.e)("emoteWheelPadAim", (kk => {
+        if ("pad" !== jk) return;
+        const Rk = (0, Bk.E)(kk, Uk.l, Hk.current);
+        Zk(null !== Rk && null !== fk[Rk] ? Rk : null)
+      })), (0, wk.e)("requestEmoteWheelPadCommit", (kk => {
+        "pad" !== jk || kk && hk.current || Ok()
+      })), (0, wk.e)("appManagerUpdated|activeInputDevice", (kk => {
+        null !== jk && "pad" === jk !== ("gamepad" === kk) && ek()
+      })), (0, rk.useLayoutEffect)((() => (Kk = jk, (0, ck.v)("emoteWheel", "pad" === jk), Tk.l.EA(ck.j), () => {
+        Kk = null, (0, ck.v)("emoteWheel", !1), Tk.l.EA(ck.j)
+      })), [jk]), (0, wk.e)("requestEmoteWheelHoldRelease", (() => {
+        "hold" === jk && Ok()
+      })), (0, wk.e)("requestEmoteWheelClose", (() => {
+        null !== jk && ek()
+      })), (0, wk.e)("appManagerUpdated|gameState", (kk => {
+        "inGame" !== kk && ek()
+      })), (0, wk.e)("appManagerUpdated|menuStack", (() => {
+        (0, Lk.w)() && ek()
+      })), (0, wk.e)("pointerLockUpdate", (kk => {
+        kk || "hold" !== jk || ek()
+      })), (0, rk.useEffect)((() => {
+        if (null === jk) return;
+        const kk = kk => {
+          "Escape" === kk.key && (kk.stopImmediatePropagation(), kk.preventDefault(), ek())
         };
-        return document.addEventListener("keydown", ee, !0), () => {
-          document.removeEventListener("keydown", ee, !0)
+        return document.addEventListener("keydown", kk, !0), () => {
+          document.removeEventListener("keydown", kk, !0)
         }
-      }), [Ne, ie]), (0, qe.e)(!0, "click" === Ne, "EmoteWheelOverlay"), (0, Me.useEffect)((() => {
-        if ("hold" === Ne) return xe.gameBridge.send("holdEmoteWheel", !0), () => {
-          xe.gameBridge.send("holdEmoteWheel", !1)
+      }), [jk, ek]), (0, Yk.d)(!0, "click" === jk, "EmoteWheelOverlay"), (0, rk.useEffect)((() => {
+        if ("hold" === jk) return Ak.gameBridge.send("holdEmoteWheel", !0), () => {
+          Ak.gameBridge.send("holdEmoteWheel", !1)
         }
-      }), [Ne]), (0, Me.useEffect)((() => {
-        if ("hold" !== Ne) return;
-        const ee = parseFloat(window.getComputedStyle(document.documentElement).fontSize),
-          Pe = Xe.q * ee,
-          Me = Xe.p * ee,
-          qe = ee => {
-            let Ne = ne.current.x + ee.movementX,
-              qe = ne.current.y + ee.movementY;
-            const ye = Math.hypot(Ne, qe);
-            if (ye > Pe) {
-              const ee = Pe / ye;
-              Ne *= ee, qe *= ee
+      }), [jk]), (0, rk.useEffect)((() => {
+        if ("hold" !== jk) return;
+        const kk = parseFloat(window.getComputedStyle(document.documentElement).fontSize),
+          Rk = Bk.r * kk,
+          rk = Bk.q * kk,
+          Yk = kk => {
+            let jk = xk.current.x + kk.movementX,
+              Yk = xk.current.y + kk.movementY;
+            const Qk = Math.hypot(jk, Yk);
+            if (Qk > Rk) {
+              const kk = Rk / Qk;
+              jk *= kk, Yk *= kk
             }
-            ne.current = {
-              x: Ne,
-              y: qe
-            }, ve(function(ee, Pe, Ne, Me) {
-              if (Math.hypot(ee, Pe) < Ne) return null;
-              const qe = (0, Xe.x)(ee, Pe, Qe.j);
-              return null === Me[qe] ? null : qe
-            }(Ne, qe, Me, Te))
+            xk.current = {
+              x: jk,
+              y: Yk
+            }, Zk(function(kk, Rk, jk, rk) {
+              if (Math.hypot(kk, Rk) < jk) return null;
+              const Yk = (0, Bk.y)(kk, Rk, Uk.l);
+              return null === rk[Yk] ? null : Yk
+            }(jk, Yk, rk, fk))
           };
-        return document.addEventListener("mousemove", qe), () => {
-          document.removeEventListener("mousemove", qe)
+        return document.addEventListener("mousemove", Yk), () => {
+          document.removeEventListener("mousemove", Yk)
         }
-      }), [Ne, Te, ve]);
-      const ae = null === Ne,
-        be = !ae || oe;
-      if ((0, Me.useLayoutEffect)((() => {
-          var ee;
-          null === (ee = Ue.current) || void 0 === ee || ee.toggleAttribute("inert", ae)
-        }), [ae, be]), !be) return null;
-      const eP = ae ? Ge : "hold" === Ne || "pad" === Ne ? We : null,
-        PP = (0, ue.l)(Te, ae ? Ge : We, ee);
-      return (0, je.jsx)("div", {
-        ref: Ue,
-        className: (0, ue.o)({
-          closed: ae,
-          closedDrawing: ge,
-          closedHighlight: null !== Ge,
-          pad: "pad" === Ne
+      }), [jk, fk, Zk]);
+      const Mk = null === jk,
+        kR = !Mk || ik;
+      if ((0, rk.useLayoutEffect)((() => {
+          var kk;
+          null === (kk = Jk.current) || void 0 === kk || kk.toggleAttribute("inert", Mk)
+        }), [Mk, kR]), !kR) return null;
+      const RR = Mk ? sk : "hold" === jk || "pad" === jk ? pk : null,
+        jR = (0, Dk.l)(fk, Mk ? sk : pk, kk);
+      return (0, nk.jsx)("div", {
+        ref: Jk,
+        className: (0, Dk.m)({
+          closed: Mk,
+          closedDrawing: Vk,
+          closedHighlight: null !== sk,
+          pad: "pad" === jk
         }),
-        "aria-hidden": !!ae || void 0,
-        onMouseDown: ae ? void 0 : ee => {
-          ee.target === ee.currentTarget && ie()
+        "aria-hidden": !!Mk || void 0,
+        onMouseDown: Mk ? void 0 : kk => {
+          kk.target === kk.currentTarget && ek()
         },
-        children: (0, je.jsx)(ue.e, {
-          slots: Te,
-          highlightedSlotIdx: eP,
-          centreLabel: PP,
-          onSelect: ae ? void 0 : ee => {
-            ie(), Oe(ee)
+        children: (0, nk.jsx)(Dk.e, {
+          slots: fk,
+          highlightedSlotIdx: RR,
+          centreLabel: jR,
+          onSelect: Mk ? void 0 : kk => {
+            ek(), Wk(kk)
           }
-        }, re)
+        }, uk)
       })
     }))
   },
-  12741: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Ye,
-      g: () => ye
+  12613: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => wk,
+      f: () => Qk
     });
-    var Me = Ne(2624);
-    const qe = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
-      ye = ee => "string" === typeof ee.icon && "" !== ee.icon && "string" === typeof ee.keycode && qe.test(ee.keycode),
-      Ye = ee => "Space" === ee ? "_" : Me.i[ee]
+    var rk = jk(2588);
+    const Yk = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
+      Qk = kk => "string" === typeof kk.icon && "" !== kk.icon && "string" === typeof kk.keycode && Yk.test(kk.keycode),
+      wk = kk => "Space" === kk ? "_" : rk.h[kk]
   },
-  12801: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => qe
+  12684: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Yk
     });
-    var Me = Ne(23);
+    var rk = jk(21);
 
-    function qe() {
-      return !Me.d.get("isTouchScreen") && null !== document.pointerLockElement
+    function Yk() {
+      return !rk.c.get("isTouchScreen") && null !== document.pointerLockElement
     }
   },
-  12828: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => xe,
-      e: () => he,
-      i: () => me,
-      j: () => de,
-      l: () => ue,
-      n: () => Xe,
-      q: () => He
+  12708: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Ak,
+      f: () => Lk,
+      h: () => Gk,
+      k: () => Ik,
+      n: () => Dk,
+      q: () => Bk,
+      t: () => bk
     });
-    var Me = Ne(64),
-      qe = Ne(4265),
-      ye = Ne(29),
-      Ye = Ne(23),
-      te = Ne(12830),
-      le = Ne(12826),
-      se = Ne(948),
-      Qe = Ne(4959);
-    const xe = 2e3,
-      Re = 2,
-      Le = 8;
+    var rk = jk(76),
+      Yk = jk(4316),
+      Qk = jk(29),
+      wk = jk(21),
+      Tk = jk(12717),
+      ck = jk(12706),
+      yk = jk(961),
+      Uk = jk(4970);
+    const Ak = 2e3,
+      Ck = 2,
+      Ek = 8;
 
-    function me(ee, Pe) {
+    function Gk(kk, Rk) {
       let {
-        lowPriority: Ne = !1
+        lowPriority: jk = !1
       } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Me = ee.map((ee => {
-        const Pe = new Image;
-        return Ne && (Pe.fetchPriority = "low"), Pe.src = ee, Pe.decode().catch((() => {}))
+      const rk = kk.map((kk => {
+        const Rk = new Image;
+        return jk && (Rk.fetchPriority = "low"), Rk.src = kk, Rk.decode().catch((() => {}))
       }));
-      return new Promise((ee => {
-        const Ne = setTimeout((() => {
-          ee("timed out")
-        }), Pe);
-        Promise.all(Me).then((() => {
-          clearTimeout(Ne), ee("decoded")
+      return new Promise((kk => {
+        const jk = setTimeout((() => {
+          kk("timed out")
+        }), Rk);
+        Promise.all(rk).then((() => {
+          clearTimeout(jk), kk("decoded")
         }))
       }))
     }
 
-    function he(ee) {
-      let Pe = 0,
-        Ne = 0;
-      const Me = () => {
-        Pe++, Pe > Re ? ee() : Ne = requestAnimationFrame(Me)
+    function Lk(kk) {
+      let Rk = 0,
+        jk = 0;
+      const rk = () => {
+        Rk++, Rk > Ck ? kk() : jk = requestAnimationFrame(rk)
       };
-      return Ne = requestAnimationFrame(Me), () => {
-        cancelAnimationFrame(Ne)
+      return jk = requestAnimationFrame(rk), () => {
+        cancelAnimationFrame(jk)
       }
     }
 
-    function ue(ee) {
-      let Pe = () => {};
-      const Ne = () => {
-        Pe = (0, se.d)((Pe => {
-          Pe.timeRemaining() < Le ? Ne() : ee()
+    function Dk(kk) {
+      let Rk = () => {};
+      const jk = () => {
+        Rk = (0, yk.d)((Rk => {
+          Rk.timeRemaining() < Ek ? jk() : kk()
         }))
       };
-      return Ne(), () => {
-        Pe()
+      return jk(), () => {
+        Rk()
       }
     }
 
-    function He(ee, Pe) {
-      let Ne = () => {},
-        Me = null;
-      const qe = () => {
-        Ne = ee((() => {
-          const ee = (0, Qe.d)();
-          null !== ee ? (Me = ee, Pe(ee)) : Ne = (0, Qe.s)(qe)
+    function bk(kk, Rk) {
+      let jk = () => {},
+        rk = null;
+      const Yk = () => {
+        jk = kk((() => {
+          const kk = (0, Uk.d)();
+          null !== kk ? (rk = kk, Rk(kk)) : jk = (0, Uk.u)(Yk)
         }))
       };
-      return qe(), () => {
-        var ee;
-        Ne(), null === (ee = Me) || void 0 === ee || ee()
+      return Yk(), () => {
+        var kk;
+        jk(), null === (kk = rk) || void 0 === kk || kk()
       }
     }
 
-    function Xe(ee, Pe) {
-      return He((Pe => function(ee, Pe) {
-        let Ne, Me = !1,
-          qe = () => {};
-        const ye = () => {
-          if (Me) return;
-          const Ye = ee.pollMsUntilIdle();
-          Ye > 0 ? Ne = setTimeout(ye, Ye) : qe = (0, se.d)((Ne => {
-            Me || (Ne.timeRemaining() < Le || ee.pollMsUntilIdle() > 0 ? ye() : Pe())
+    function Bk(kk, Rk) {
+      return bk((Rk => function(kk, Rk) {
+        let jk, rk = !1,
+          Yk = () => {};
+        const Qk = () => {
+          if (rk) return;
+          const wk = kk.pollMsUntilIdle();
+          wk > 0 ? jk = setTimeout(Qk, wk) : Yk = (0, yk.d)((jk => {
+            rk || (jk.timeRemaining() < Ek || kk.pollMsUntilIdle() > 0 ? Qk() : Rk())
           }))
         };
-        return ye(), () => {
-          Me = !0, clearTimeout(Ne), qe()
+        return Qk(), () => {
+          rk = !0, clearTimeout(jk), Yk()
         }
-      }(ee, Pe)), Pe)
+      }(kk, Rk)), Rk)
     }
 
-    function de(ee, Pe) {
+    function Ik(kk, Rk) {
       let {
-        drawsOnShow: Ne = !1,
-        keepsWatching: se = !1
+        drawsOnShow: jk = !1,
+        keepsWatching: yk = !1
       } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Qe = Ne || se,
-        xe = (0, qe.m)(),
-        [Re, Le] = (0, Me.useState)((() => xe.shown || !Qe && Ye.d.get("isAppSkipped"))),
-        [me, ue] = (0, Me.useState)(!1);
-      return (0, Me.useEffect)((() => {
-        if (Re) return;
-        let Ne, Me = !1,
-          qe = () => {},
-          me = performance.now(),
-          He = () => {},
-          de = !Qe,
-          Ve = null,
-          Fe = null,
-          Se = !1,
-          Ze = null,
-          je = () => {};
-        const Ke = () => {
-            var ee;
-            je(), null === (ee = Ze) || void 0 === ee || ee.stop(), Ze = null
+      const Uk = jk || yk,
+        Ak = (0, Yk.i)(),
+        [Ck, Ek] = (0, rk.useState)((() => Ak.shown || !Uk && wk.c.get("isAppSkipped"))),
+        [Gk, Dk] = (0, rk.useState)(!1);
+      return (0, rk.useEffect)((() => {
+        if (Ck) return;
+        let jk, rk = !1,
+          Yk = () => {},
+          Gk = performance.now(),
+          bk = () => {},
+          Ik = !Uk,
+          dk = null,
+          lk = null,
+          Sk = !1,
+          qk = null,
+          nk = () => {};
+        const Kk = () => {
+            var kk;
+            nk(), null === (kk = qk) || void 0 === kk || kk.stop(), qk = null
           },
-          ze = Pe => {
-            Me || (Me = !0, Ke(), Le(!0), (0, te.F)(ee, Pe, performance.now() - me))
+          ak = Rk => {
+            rk || (rk = !0, Kk(), Ek(!0), (0, Tk.D)(kk, Rk, performance.now() - Gk))
           },
-          We = Qe ? () => {} : xe.whenShown((() => {
-            ze("cut short as the in-game UI showed")
+          pk = Uk ? () => {} : Ak.whenShown((() => {
+            ak("cut short as the in-game UI showed")
           })),
-          ke = ye.l.subscribe("appManagerUpdated|isAppSkipped", (Pe => {
-            if (Pe && de && se && null !== Fe) Ne = Fe, de = !1, Se = !0, qe(), qe = () => {}, Ke(), je = () => {}, ue(!0), Ve = Ne, (0, te.F)(ee, "paused by a full-screen prompt", performance.now() - me);
-            else if (Pe && de) ze("cut short by a full-screen prompt");
-            else if (!Pe && null !== Ve) {
-              const ee = Ve;
-              Ve = null, ee()
+          zk = Qk.l.subscribe("appManagerUpdated|isAppSkipped", (Rk => {
+            if (Rk && Ik && yk && null !== lk) jk = lk, Ik = !1, Sk = !0, Yk(), Yk = () => {}, Kk(), nk = () => {}, Dk(!0), dk = jk, (0, Tk.D)(kk, "paused by a full-screen prompt", performance.now() - Gk);
+            else if (Rk && Ik) ak("cut short by a full-screen prompt");
+            else if (!Rk && null !== dk) {
+              const kk = dk;
+              dk = null, kk()
             }
-            var Ne
+            var jk
           }));
-        return de && Ye.d.get("isAppSkipped") && ze("cut short by a full-screen prompt"), Me || Pe({
-          over: () => Me,
-          paused: () => Se,
-          afterFrames: ee => {
-            Se || (qe = he((() => {
-              Me || Se || ee()
+        return Ik && wk.c.get("isAppSkipped") && ak("cut short by a full-screen prompt"), rk || Rk({
+          over: () => rk,
+          paused: () => Sk,
+          afterFrames: kk => {
+            Sk || (Yk = Lk((() => {
+              rk || Sk || kk()
             })))
           },
-          whenShown: ee => {
-            const Pe = () => {
-              Me || (de = !0, Se ? (Se = !1, ee(), ue(!1)) : (me = performance.now(), ee()))
+          whenShown: kk => {
+            const Rk = () => {
+              rk || (Ik = !0, Sk ? (Sk = !1, kk(), Dk(!1)) : (Gk = performance.now(), kk()))
             };
-            se && (Fe = Pe), He = xe.whenShown((() => {
-              Ye.d.get("isAppSkipped") ? Ve = Pe : Pe()
+            yk && (lk = Rk), bk = Ak.whenShown((() => {
+              wk.c.get("isAppSkipped") ? dk = Rk : Rk()
             }))
           },
-          whenIdle: ee => {
-            Se || (je = Xe(Ze ??= (0, le.e)(), (Pe => {
-              Me || Se ? Pe() : ee(Pe)
+          whenIdle: kk => {
+            Sk || (nk = Bk(qk ??= (0, ck.c)(), (Rk => {
+              rk || Sk ? Rk() : kk(Rk)
             })))
           },
-          after: (ee, Pe) => {
-            Ne = setTimeout((() => {
-              Me || Pe()
-            }), ee)
+          after: (kk, Rk) => {
+            jk = setTimeout((() => {
+              rk || Rk()
+            }), kk)
           },
-          finish: ze
+          finish: ak
         }), () => {
-          Me = !0, clearTimeout(Ne), qe(), Ke(), We(), He(), ye.l.unsubscribe(ke)
+          rk = !0, clearTimeout(jk), Yk(), Kk(), pk(), bk(), Qk.l.unsubscribe(zk)
         }
-      }), []), !Re && !me
+      }), []), !Ck && !Gk
     }
   },
-  12792: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      A: () => Re,
-      E: () => Le,
-      d: () => ye,
-      e: () => te,
-      h: () => se,
-      k: () => le,
-      n: () => Ye,
-      p: () => qe,
-      q: () => Me,
-      t: () => me,
-      x: () => xe,
-      y: () => Qe
+  12678: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      B: () => Uk,
+      D: () => Ck,
+      E: () => Ek,
+      e: () => Qk,
+      f: () => Tk,
+      j: () => yk,
+      l: () => ck,
+      p: () => wk,
+      q: () => Yk,
+      r: () => rk,
+      u: () => Gk,
+      y: () => Ak
     });
-    const Me = 14,
-      qe = 6,
-      ye = (Me + qe) / 2,
-      Ye = 200,
-      te = Ye / 2,
-      le = Ye / 2 - 1,
-      se = qe / Me * (Ye / 2),
-      Qe = (ee, Pe) => -Math.PI / 2 + 2 * ee * Math.PI / Pe,
-      xe = (ee, Pe, Ne) => {
-        const Me = 2 * Math.PI / Ne;
-        return (Math.round((Math.atan2(Pe, ee) + Math.PI / 2) / Me) % Ne + Ne) % Ne
+    const rk = 14,
+      Yk = 6,
+      Qk = (rk + Yk) / 2,
+      wk = 200,
+      Tk = wk / 2,
+      ck = wk / 2 - 1,
+      yk = Yk / rk * (wk / 2),
+      Uk = (kk, Rk) => -Math.PI / 2 + 2 * kk * Math.PI / Rk,
+      Ak = (kk, Rk, jk) => {
+        const rk = 2 * Math.PI / jk;
+        return (Math.round((Math.atan2(Rk, kk) + Math.PI / 2) / rk) % jk + jk) % jk
       },
-      Re = .5,
-      Le = (ee, Pe, Ne) => Math.hypot(ee.x, ee.y) < Re ? Ne : xe(ee.x, ee.y, Pe),
-      me = (ee, Pe, Ne, Me, qe) => {
-        const ye = Math.PI / Pe,
-          Ye = Qe(ee, Pe),
-          te = Ye - ye,
-          le = Ye + ye,
-          se = (ee, Pe) => `${Ne+ee*Math.cos(Pe)} ${Ne+ee*Math.sin(Pe)}`;
-        return [`M ${se(Me,te)}`, `L ${se(qe,te)}`, `A ${qe} ${qe} 0 0 1 ${se(qe,le)}`, `L ${se(Me,le)}`, `A ${Me} ${Me} 0 0 0 ${se(Me,te)}`, "Z"].join(" ")
+      Ck = .5,
+      Ek = (kk, Rk, jk) => Math.hypot(kk.x, kk.y) < Ck ? jk : Ak(kk.x, kk.y, Rk),
+      Gk = (kk, Rk, jk, rk, Yk) => {
+        const Qk = Math.PI / Rk,
+          wk = Uk(kk, Rk),
+          Tk = wk - Qk,
+          ck = wk + Qk,
+          yk = (kk, Rk) => `${jk+kk*Math.cos(Rk)} ${jk+kk*Math.sin(Rk)}`;
+        return [`M ${yk(rk,Tk)}`, `L ${yk(Yk,Tk)}`, `A ${Yk} ${Yk} 0 0 1 ${yk(Yk,ck)}`, `L ${yk(rk,ck)}`, `A ${rk} ${rk} 0 0 0 ${yk(rk,Tk)}`, "Z"].join(" ")
       }
   },
-  12818: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => xe,
-      g: () => Le,
-      k: () => me
+  12701: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => Ak,
+      e: () => Ek,
+      h: () => Gk
     });
-    var Me = Ne(64),
-      qe = Ne(23),
-      ye = Ne(12826),
-      Ye = Ne(12828),
-      te = Ne(4959),
-      le = Ne(12787),
-      se = Ne(12830),
-      Qe = Ne(1723);
-    const xe = 150,
-      Re = 1e3;
+    var rk = jk(76),
+      Yk = jk(21),
+      Qk = jk(12706),
+      wk = jk(12708),
+      Tk = jk(4970),
+      ck = jk(12672),
+      yk = jk(12717),
+      Uk = jk(1720);
+    const Ak = 150,
+      Ck = 1e3;
 
-    function Le() {
-      const ee = (0, Qe.n)("wheelClosedDraw");
-      return "zero" === ee || "off" === ee ? ee : "nearZero"
+    function Ek() {
+      const kk = (0, Uk.o)("wheelClosedDraw");
+      return "zero" === kk || "off" === kk ? kk : "nearZero"
     }
 
-    function me(ee, Pe) {
-      const [Ne, Qe] = (0, Me.useState)(!1), [me, he] = (0, Me.useState)(!1), [ue, He] = (0, Me.useState)(null), [Xe, de] = (0, Me.useState)(0), Ve = (0, Me.useRef)(null), Fe = (0, Me.useRef)(ee);
-      Fe.current = ee;
-      const Se = (0, Me.useRef)(Pe);
-      Se.current = Pe;
-      const Ze = (0, Me.useRef)(!1),
-        je = (0, Me.useCallback)((() => {
-          Ze.current && (Ze.current = !1, (0, se.j)(Fe.current))
+    function Gk(kk, Rk) {
+      const [jk, Uk] = (0, rk.useState)(!1), [Gk, Lk] = (0, rk.useState)(!1), [Dk, bk] = (0, rk.useState)(null), [Bk, Ik] = (0, rk.useState)(0), dk = (0, rk.useRef)(null), lk = (0, rk.useRef)(kk);
+      lk.current = kk;
+      const Sk = (0, rk.useRef)(Rk);
+      Sk.current = Rk;
+      const qk = (0, rk.useRef)(!1),
+        nk = (0, rk.useCallback)((() => {
+          qk.current && (qk.current = !1, (0, yk.k)(lk.current))
         }), []);
-      (0, Me.useEffect)((() => je), [je]);
-      const Ke = (0, Me.useCallback)((ee => {
-        const Pe = Ve.current;
-        Ze.current = !0, (0, se.s)(ee, Fe.current, null !== Pe), null !== Pe && (Pe(), de((ee => ee + 1))), Qe(!0)
+      (0, rk.useEffect)((() => nk), [nk]);
+      const Kk = (0, rk.useCallback)((kk => {
+        const Rk = dk.current;
+        qk.current = !0, (0, yk.t)(kk, lk.current, null !== Rk), null !== Rk && (Rk(), Ik((kk => kk + 1))), Uk(!0)
       }), []);
-      return (0, Me.useEffect)((() => {
-        const ee = Le();
-        if ("off" === ee) return void(0, se.g)();
-        const Pe = "nearZero" === ee,
-          Ne = Pe ? "closed draw" : "closed raster at opacity 0",
-          Me = (0, ye.e)(),
-          me = performance.now();
-        let ue, Xe = !1,
-          de = () => {},
-          Ze = () => {};
-        const je = () => {
-            de(), Ze(), clearTimeout(ue)
+      return (0, rk.useEffect)((() => {
+        const kk = Ek();
+        if ("off" === kk) return void(0, yk.i)();
+        const Rk = "nearZero" === kk,
+          jk = Rk ? "closed draw" : "closed raster at opacity 0",
+          rk = (0, Qk.c)(),
+          Gk = performance.now();
+        let Dk, Bk = !1,
+          Ik = () => {},
+          qk = () => {};
+        const nk = () => {
+            Ik(), qk(), clearTimeout(Dk)
           },
-          Ke = ee => {
-            Xe = !0, Me.stop(), (0, se.m)(ee, performance.now() - me, Pe ? .004 : 0)
+          Kk = kk => {
+            Bk = !0, rk.stop(), (0, yk.o)(kk, performance.now() - Gk, Rk ? .004 : 0)
           },
-          ze = ee => {
-            de = (0, Ye.n)(Me, (Pe => {
-              if (Se.current() || qe.d.get("isAppSkipped")) return Pe(), void(ue = setTimeout((() => {
-                ze(ee)
-              }), Re));
-              ee(Pe)
+          ak = kk => {
+            Ik = (0, wk.q)(rk, (Rk => {
+              if (Sk.current() || Yk.c.get("isAppSkipped")) return Rk(), void(Dk = setTimeout((() => {
+                ak(kk)
+              }), Ck));
+              kk(Rk)
             }))
           },
-          We = () => {
-            ze((ee => {
-              if ((0, te.j)("emote wheel highlight")) return ee(), void Ke("its highlight drawn in the join's waits");
-              const Me = (0, le.r)(Fe.current);
-              if (Me < 0) return ee(), void Ke("with no emote to highlight");
-              const qe = () => {
-                Ve.current = null, He(null), he(!1)
+          pk = () => {
+            ak((kk => {
+              if ((0, Tk.k)("emote wheel highlight")) return kk(), void Kk("its highlight drawn in the join's waits");
+              const rk = (0, ck.p)(lk.current);
+              if (rk < 0) return kk(), void Kk("with no emote to highlight");
+              const Yk = () => {
+                dk.current = null, bk(null), Lk(!1)
               };
-              Ve.current = () => {
-                je(), qe(), We()
-              }, he(Pe), He(Me);
-              const ye = (0, te.n)("emote wheel highlight");
-              Ze = (0, Ye.e)((() => {
-                ue = setTimeout((() => {
-                  qe(), (0, se.q)(Ne, Fe.current), Pe && ye(), ee(), Ke("with its highlight")
-                }), xe)
+              dk.current = () => {
+                nk(), Yk(), pk()
+              }, Lk(Rk), bk(rk);
+              const Qk = (0, Tk.n)("emote wheel highlight");
+              qk = (0, wk.f)((() => {
+                Dk = setTimeout((() => {
+                  Yk(), (0, yk.p)(jk, lk.current), Rk && Qk(), kk(), Kk("with its highlight")
+                }), Ak)
               }))
             }))
           };
-        return ze((ee => {
-          Qe(!0), he(Pe);
-          const Me = (0, te.n)("emote wheel closed");
-          Ze = (0, Ye.e)((() => {
-            he(!1), (0, se.q)(Ne, Fe.current), Pe && Me(), ee(), (0, te.j)("emote wheel highlight") ? Ke("its highlight drawn in the join's waits") : (0, Ye.i)((0, le.h)(Fe.current), Ye.b).then((() => {
-              Xe || We()
+        return ak((kk => {
+          Uk(!0), Lk(Rk);
+          const rk = (0, Tk.n)("emote wheel closed");
+          qk = (0, wk.f)((() => {
+            Lk(!1), (0, yk.p)(jk, lk.current), Rk && rk(), kk(), (0, Tk.k)("emote wheel highlight") ? Kk("its highlight drawn in the join's waits") : (0, wk.h)((0, ck.i)(lk.current), wk.d).then((() => {
+              Bk || pk()
             }))
           }))
         })), () => {
-          Xe = !0, je(), Me.stop(), Ve.current = null
+          Bk = !0, nk(), rk.stop(), dk.current = null
         }
       }), []), {
-        keptInPlace: Ne,
-        closedDrawing: me,
-        closedHighlightSlotIdx: ue,
-        faceKey: Xe,
-        noteOpen: Ke,
-        noteClose: je
+        keptInPlace: jk,
+        closedDrawing: Gk,
+        closedHighlightSlotIdx: Dk,
+        faceKey: Bk,
+        noteOpen: Kk,
+        noteClose: nk
       }
     }
   },
-  12849: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => Ye
+  12758: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => wk
     });
-    var Me = Ne(64),
-      qe = Ne(12760),
-      ye = Ne(4262);
+    var rk = jk(76),
+      Yk = jk(12639),
+      Qk = jk(4311);
 
-    function Ye() {
-      const ee = (0, ye.j)("shopInfo"),
-        [, Pe] = (0, Me.useState)((() => (0, qe.e)(ee)));
-      return (0, ye.h)("shopInfo", (ee => {
-        Pe((0, qe.e)(ee))
-      })), !(0, qe.e)(ee)
+    function wk() {
+      const kk = (0, Qk.i)("shopInfo"),
+        [, Rk] = (0, rk.useState)((() => (0, Yk.b)(kk)));
+      return (0, Qk.h)("shopInfo", (kk => {
+        Rk((0, Yk.b)(kk))
+      })), !(0, Yk.b)(kk)
     }
   },
-  12733: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => ye,
-      g: () => Ye,
-      h: () => te,
-      k: () => qe
+  12608: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Qk,
+      h: () => wk,
+      j: () => Tk,
+      l: () => Yk
     });
-    var Me = Ne(12741);
-    const qe = ee => {
-        const Pe = [];
-        ee.holdingGun && Pe.push({
+    var rk = jk(12613);
+    const Yk = kk => {
+        const Rk = [];
+        kk.holdingGun && Rk.push({
           kind: "reload"
-        }), ee.touchscreenActionButton && Pe.push({
+        }), kk.touchscreenActionButton && Rk.push({
           kind: "touchButton",
-          label: ee.touchscreenActionButton
+          label: kk.touchscreenActionButton
         });
-        for (const ye of null !== (Ne = null === (qe = ee.customButtons) || void 0 === qe ? void 0 : qe.filter(Me.g)) && void 0 !== Ne ? Ne : []) {
-          var Ne, qe;
-          Pe.push({
+        for (const Qk of null !== (jk = null === (Yk = kk.customButtons) || void 0 === Yk ? void 0 : Yk.filter(rk.f)) && void 0 !== jk ? jk : []) {
+          var jk, Yk;
+          Rk.push({
             kind: "customButton",
-            id: ye.id,
-            icon: ye.icon,
-            description: ye.description
+            id: Qk.id,
+            icon: Qk.icon,
+            description: Qk.description
           })
         }
-        return Pe
+        return Rk
       },
-      ye = ee => ee.length >= 2,
-      Ye = ee => "specialAction" !== ee.kind,
-      te = (ee, Pe) => {
-        if (null === ee || null === Pe) return ee === Pe;
-        if (ee.kind !== Pe.kind) return !1;
-        switch (ee.kind) {
+      Qk = kk => kk.length >= 2,
+      wk = kk => "specialAction" !== kk.kind,
+      Tk = (kk, Rk) => {
+        if (null === kk || null === Rk) return kk === Rk;
+        if (kk.kind !== Rk.kind) return !1;
+        switch (kk.kind) {
           case "reload":
             return !0;
           case "specialAction":
-            return ee.action === Pe.action;
+            return kk.action === Rk.action;
           case "customButton":
-            return ee.id === Pe.id && ee.icon === Pe.icon;
+            return kk.id === Rk.id && kk.icon === Rk.icon;
           case "touchButton":
-            return ee.label === Pe.label
+            return kk.label === Rk.label
         }
       }
   },
-  12725: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Qe,
-      i: () => Le,
-      m: () => xe,
-      q: () => me
+  12604: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => Uk,
+      g: () => Ek,
+      h: () => Ak,
+      i: () => Gk
     });
-    var Me = Ne(64),
-      qe = Ne(29),
-      ye = Ne(1966),
-      Ye = Ne(12733),
-      te = Ne(12743);
-    let le = null;
-    const se = () => le,
-      Qe = ee => {
-        (0, Ye.h)(le, ee) || (le = ee, qe.l.Dx(te.g, le))
+    var rk = jk(76),
+      Yk = jk(29),
+      Qk = jk(1963),
+      wk = jk(12608),
+      Tk = jk(12621);
+    let ck = null;
+    const yk = () => ck,
+      Uk = kk => {
+        (0, wk.j)(ck, kk) || (ck = kk, Yk.l.EA(Tk.h, ck))
       },
-      xe = () => {
-        const [ee, Pe] = (0, Me.useState)(se);
-        return (0, ye.i)(te.g, Pe), ee
+      Ak = () => {
+        const [kk, Rk] = (0, rk.useState)(yk);
+        return (0, Qk.e)(Tk.h, Rk), kk
       };
-    let Re = !1;
-    const Le = ee => {
-        ee !== Re && (Re = ee, qe.l.Dx(te.k, ee))
+    let Ck = !1;
+    const Ek = kk => {
+        kk !== Ck && (Ck = kk, Yk.l.EA(Tk.l, kk))
       },
-      me = () => {
-        const [ee, Pe] = (0, Me.useState)(Re);
-        return (0, ye.i)(te.k, Pe), ee
+      Gk = () => {
+        const [kk, Rk] = (0, rk.useState)(Ck);
+        return (0, Qk.e)(Tk.l, Rk), kk
       }
   },
-  12743: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => ye,
-      g: () => Me,
-      k: () => qe,
-      n: () => te,
-      r: () => le,
-      u: () => se,
-      y: () => Ye
+  12621: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      A: () => wk,
+      e: () => Qk,
+      h: () => rk,
+      l: () => Yk,
+      p: () => Tk,
+      t: () => ck,
+      x: () => yk
     });
-    const Me = "controllerActionHintChanged",
-      qe = "controllerActionWheelHintChanged",
-      ye = "controllerOpenChat",
-      Ye = "controllerSneakToggledChanged",
-      te = "controllerAttackLatchedChanged",
-      le = "controllerDropStackHoldChanged",
-      se = "controllerPickBlockHintChanged"
+    const rk = "controllerActionHintChanged",
+      Yk = "controllerActionWheelHintChanged",
+      Qk = "controllerOpenChat",
+      wk = "controllerSneakToggledChanged",
+      Tk = "controllerAttackLatchedChanged",
+      ck = "controllerDropStackHoldChanged",
+      yk = "controllerPickBlockHintChanged"
   },
-  12655: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => Ye,
-      c: () => ye,
-      f: () => le,
-      i: () => te
+  12536: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => wk,
+      g: () => Qk,
+      k: () => ck,
+      m: () => Tk
     });
-    var Me = Ne(1966),
-      qe = Ne(1906);
-    const ye = "controllerInventoryCursorChanged",
-      Ye = {
+    var rk = jk(1963),
+      Yk = jk(1907);
+    const Qk = "controllerInventoryCursorChanged",
+      wk = {
         showing: !1,
         kind: null,
         holding: !1,
@@ -781,572 +781,572 @@ export const modules = {
         dropStackHold: null,
         hotbarPicking: !1
       },
-      te = () => {
-        var ee, Pe;
-        return (0, Me.k)(ye, null !== (ee = null === (Pe = (0, qe.d)()) || void 0 === Pe ? void 0 : Pe.getInventoryCursorState()) && void 0 !== ee ? ee : Ye)
+      Tk = () => {
+        var kk, Rk;
+        return (0, rk.h)(Qk, null !== (kk = null === (Rk = (0, Yk.c)()) || void 0 === Rk ? void 0 : Rk.getInventoryCursorState()) && void 0 !== kk ? kk : wk)
       },
-      le = () => {
-        var ee, Pe;
-        return null !== (ee = null === (Pe = (0, qe.d)()) || void 0 === Pe ? void 0 : Pe.isPadSteppingSlots()) && void 0 !== ee && ee
+      ck = () => {
+        var kk, Rk;
+        return null !== (kk = null === (Rk = (0, Yk.c)()) || void 0 === Rk ? void 0 : Rk.isPadSteppingSlots()) && void 0 !== kk && kk
       }
   },
-  12648: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Re,
-      f: () => te,
-      j: () => le,
-      m: () => Ye,
-      o: () => ye,
-      p: () => Qe,
-      t: () => xe
+  12533: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Ck,
+      g: () => Tk,
+      h: () => ck,
+      l: () => wk,
+      o: () => Qk,
+      q: () => Uk,
+      r: () => Ak
     });
-    let Me = null;
-    const qe = new Set,
-      ye = ee => (Me = ee, () => {
-        if (Me === ee) {
-          Me = null;
-          for (const ee of qe) ee()
+    let rk = null;
+    const Yk = new Set,
+      Qk = kk => (rk = kk, () => {
+        if (rk === kk) {
+          rk = null;
+          for (const kk of Yk) kk()
         }
       }),
-      Ye = ee => (qe.add(ee), () => {
-        qe.delete(ee)
+      wk = kk => (Yk.add(kk), () => {
+        Yk.delete(kk)
       }),
-      te = () => Me,
-      le = () => null !== Me;
-    let se = null;
-    const Qe = ee => {
-        se = ee
+      Tk = () => rk,
+      ck = () => null !== rk;
+    let yk = null;
+    const Uk = kk => {
+        yk = kk
       },
-      xe = () => {
-        const ee = se;
-        return se = null, ee
+      Ak = () => {
+        const kk = yk;
+        return yk = null, kk
       },
-      Re = (ee, Pe) => {
-        var Ne, Me;
-        return null !== (Ne = null !== (Me = ee.find((ee => ee.element === Pe))) && void 0 !== Me ? Me : ee.find((ee => ee.element.contains(Pe)))) && void 0 !== Ne ? Ne : null
+      Ck = (kk, Rk) => {
+        var jk, rk;
+        return null !== (jk = null !== (rk = kk.find((kk => kk.element === Rk))) && void 0 !== rk ? rk : kk.find((kk => kk.element.contains(Rk)))) && void 0 !== jk ? jk : null
       }
   },
-  12663: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => ye,
-      c: () => Ye
+  12538: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Qk,
+      h: () => wk
     });
-    var Me = Ne(64);
-    const qe = new WeakMap,
-      ye = ee => {
-        var Pe, Ne;
-        return null !== (Pe = null === (Ne = qe.get(ee)) || void 0 === Ne ? void 0 : Ne.current) && void 0 !== Pe ? Pe : null
+    var rk = jk(76);
+    const Yk = new WeakMap,
+      Qk = kk => {
+        var Rk, jk;
+        return null !== (Rk = null === (jk = Yk.get(kk)) || void 0 === jk ? void 0 : jk.current) && void 0 !== Rk ? Rk : null
       },
-      Ye = (ee, Pe) => {
-        const Ne = (0, Me.useRef)(Pe);
-        Ne.current = Pe;
-        const ye = (0, Me.useRef)(null);
-        (0, Me.useEffect)((() => {
-          const Pe = ee.current,
-            Me = ye.current;
-          Pe !== Me && (Me && qe.get(Me) === Ne && qe.delete(Me), ye.current = Pe, Pe && qe.set(Pe, Ne))
-        })), (0, Me.useEffect)((() => () => {
-          const ee = ye.current;
-          ee && qe.get(ee) === Ne && qe.delete(ee), ye.current = null
+      wk = (kk, Rk) => {
+        const jk = (0, rk.useRef)(Rk);
+        jk.current = Rk;
+        const Qk = (0, rk.useRef)(null);
+        (0, rk.useEffect)((() => {
+          const Rk = kk.current,
+            rk = Qk.current;
+          Rk !== rk && (rk && Yk.get(rk) === jk && Yk.delete(rk), Qk.current = Rk, Rk && Yk.set(Rk, jk))
+        })), (0, rk.useEffect)((() => () => {
+          const kk = Qk.current;
+          kk && Yk.get(kk) === jk && Yk.delete(kk), Qk.current = null
         }), [])
       }
   },
-  12843: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Ye,
-      g: () => le,
-      h: () => te
+  12741: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => wk,
+      e: () => ck,
+      h: () => Tk
     });
-    Ne(29);
-    var Me = Ne(2638),
-      qe = Ne(1906),
-      ye = Ne(1889);
-    const Ye = ee => {
-        var Pe, Ne;
-        return (0, ye.j)() && null !== (Pe = null === (Ne = (0, qe.d)()) || void 0 === Ne ? void 0 : Ne.getGlyphForNoaAction(ee)) && void 0 !== Pe ? Pe : null
+    jk(29);
+    var rk = jk(2602),
+      Yk = jk(1907),
+      Qk = jk(1888);
+    const wk = kk => {
+        var Rk, jk;
+        return (0, Qk.l)() && null !== (Rk = null === (jk = (0, Yk.c)()) || void 0 === jk ? void 0 : jk.getGlyphForNoaAction(kk)) && void 0 !== Rk ? Rk : null
       },
-      te = "controllerGlyph:",
-      le = ee => ee.startsWith(te);
-    ye.b, Me.h, Me.d
+      Tk = "controllerGlyph:",
+      ck = kk => kk.startsWith(Tk);
+    Qk.d, rk.e, rk.b
   },
-  12130: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Ye,
-      i: () => le,
-      m: () => ye
+  11967: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => wk,
+      g: () => ck,
+      k: () => Qk
     });
-    const Me = (ee, Pe) => {
-        var Ne, Me;
-        return null !== (Ne = ee && (null === (Me = Object.getOwnPropertyDescriptor(ee, Pe)) || void 0 === Me ? void 0 : Me.get)) && void 0 !== Ne ? Ne : null
+    const rk = (kk, Rk) => {
+        var jk, rk;
+        return null !== (jk = kk && (null === (rk = Object.getOwnPropertyDescriptor(kk, Rk)) || void 0 === rk ? void 0 : rk.get)) && void 0 !== jk ? jk : null
       },
-      qe = ee => {
-        const Pe = ee.vendorName;
-        return "string" === typeof Pe ? Pe : void 0
+      Yk = kk => {
+        const Rk = kk.vendorName;
+        return "string" === typeof Rk ? Rk : void 0
       },
-      ye = ee => {
-        const Pe = ee;
+      Qk = kk => {
+        const Rk = kk;
         return {
-          index: Pe.index,
-          id: Pe.id,
-          connected: Pe.connected,
-          mapping: Pe.mapping,
-          buttons: Array.from(Pe.buttons, (ee => ({
-            pressed: ee.pressed,
-            value: ee.value
+          index: Rk.index,
+          id: Rk.id,
+          connected: Rk.connected,
+          mapping: Rk.mapping,
+          buttons: Array.from(Rk.buttons, (kk => ({
+            pressed: kk.pressed,
+            value: kk.value
           }))),
-          axes: Array.from(Pe.axes),
-          vendorName: qe(ee)
+          axes: Array.from(Rk.axes),
+          vendorName: Yk(kk)
         }
       },
-      Ye = ((ee, Pe) => {
-        const Ne = Me(ee, "index"),
-          ye = Me(ee, "id"),
-          Ye = Me(ee, "connected"),
-          te = Me(ee, "mapping"),
-          le = Me(ee, "buttons"),
-          se = Me(ee, "axes"),
-          Qe = Me(Pe, "pressed"),
-          xe = Me(Pe, "value");
-        return Ne && ye && Ye && te && le && se && Qe && xe ? ee => {
-          const Pe = le.call(ee),
-            Me = se.call(ee),
-            Re = {
-              index: Number(Ne.call(ee)),
-              id: String(ye.call(ee)),
-              connected: !0 === Ye.call(ee),
-              mapping: String(te.call(ee)),
+      wk = ((kk, Rk) => {
+        const jk = rk(kk, "index"),
+          Qk = rk(kk, "id"),
+          wk = rk(kk, "connected"),
+          Tk = rk(kk, "mapping"),
+          ck = rk(kk, "buttons"),
+          yk = rk(kk, "axes"),
+          Uk = rk(Rk, "pressed"),
+          Ak = rk(Rk, "value");
+        return jk && Qk && wk && Tk && ck && yk && Uk && Ak ? kk => {
+          const Rk = ck.call(kk),
+            rk = yk.call(kk),
+            Ck = {
+              index: Number(jk.call(kk)),
+              id: String(Qk.call(kk)),
+              connected: !0 === wk.call(kk),
+              mapping: String(Tk.call(kk)),
               buttons: [],
               axes: [],
-              vendorName: qe(ee)
+              vendorName: Yk(kk)
             };
-          for (let Ne = 0; Ne < Pe.length; Ne++) Re.buttons.push({
-            pressed: !0 === Qe.call(Pe[Ne]),
-            value: Number(xe.call(Pe[Ne]))
+          for (let jk = 0; jk < Rk.length; jk++) Ck.buttons.push({
+            pressed: !0 === Uk.call(Rk[jk]),
+            value: Number(Ak.call(Rk[jk]))
           });
-          for (let Ne = 0; Ne < Me.length; Ne++) Re.axes.push(Number(Me[Ne]));
-          return Re
+          for (let jk = 0; jk < rk.length; jk++) Ck.axes.push(Number(rk[jk]));
+          return Ck
         } : null
       })("undefined" === typeof Gamepad ? null : Gamepad.prototype, "undefined" === typeof GamepadButton ? null : GamepadButton.prototype),
-      te = "undefined" === typeof Navigator ? null : Navigator.prototype.getGamepads,
-      le = () => te ? te.call(navigator) : []
+      Tk = "undefined" === typeof Navigator ? null : Navigator.prototype.getGamepads,
+      ck = () => Tk ? Tk.call(navigator) : []
   },
-  12121: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Ye,
-      g: () => Me,
-      i: () => ye,
-      j: () => qe
+  11958: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => wk,
+      i: () => rk,
+      j: () => Qk,
+      l: () => Yk
     });
-    const Me = {
+    const rk = {
         min: .1,
         max: .3
       },
-      qe = 1e3,
-      ye = 100;
-    class Ye {
+      Yk = 1e3,
+      Qk = 100;
+    class wk {
       constructor() {
         this.deadzone = 0, this.anchor = null, this.steadyMs = 0, this.lastMs = null, this.returning = !0, this.anchorLearned = !1
       }
-      observe(ee, Pe) {
-        const Ne = null === this.lastMs ? 0 : Math.min(Math.max(0, Pe - this.lastMs), ye);
-        this.lastMs = Pe;
-        const Ye = Math.hypot(ee.x, ee.y);
-        if (Ye >= Me.max) return this.anchor = null, void(this.returning = !0);
-        Ye >= Me.min || (this.returning = !1);
-        const te = this.anchor;
-        if (!te || Math.hypot(ee.x - te.x, ee.y - te.y) > .03) return this.anchorLearned && (this.returning = !1), this.anchor = {
-          x: ee.x,
-          y: ee.y
+      observe(kk, Rk) {
+        const jk = null === this.lastMs ? 0 : Math.min(Math.max(0, Rk - this.lastMs), Qk);
+        this.lastMs = Rk;
+        const wk = Math.hypot(kk.x, kk.y);
+        if (wk >= rk.max) return this.anchor = null, void(this.returning = !0);
+        wk >= rk.min || (this.returning = !1);
+        const Tk = this.anchor;
+        if (!Tk || Math.hypot(kk.x - Tk.x, kk.y - Tk.y) > .03) return this.anchorLearned && (this.returning = !1), this.anchor = {
+          x: kk.x,
+          y: kk.y
         }, this.steadyMs = 0, void(this.anchorLearned = !1);
-        if (this.steadyMs += Ne, this.steadyMs < qe) return;
-        const le = Math.max(Ye, Math.hypot(te.x, te.y));
-        le < Me.min ? this.deadzone = 0 : this.returning && (this.deadzone = le + .05, this.anchorLearned = !0)
+        if (this.steadyMs += jk, this.steadyMs < Yk) return;
+        const ck = Math.max(wk, Math.hypot(Tk.x, Tk.y));
+        ck < rk.min ? this.deadzone = 0 : this.returning && (this.deadzone = ck + .05, this.anchorLearned = !0)
       }
       getDeadzone() {
         return this.deadzone
       }
-      apply(ee) {
-        return Math.hypot(ee.x, ee.y) < this.deadzone ? {
+      apply(kk) {
+        return Math.hypot(kk.x, kk.y) < this.deadzone ? {
           x: 0,
           y: 0
-        } : ee
+        } : kk
       }
     }
   },
-  12135: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => qe
+  11973: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Yk
     });
-    const Me = ee => ({
-        pressed: ee,
-        value: ee ? 1 : 0
+    const rk = kk => ({
+        pressed: kk,
+        value: kk ? 1 : 0
       }),
-      qe = ee => {
-        const Pe = Pe => {
-            var Ne;
-            return null !== (Ne = ee.buttons[Pe]) && void 0 !== Ne ? Ne : Me(!1)
+      Yk = kk => {
+        const Rk = Rk => {
+            var jk;
+            return null !== (jk = kk.buttons[Rk]) && void 0 !== jk ? jk : rk(!1)
           },
-          Ne = Pe => {
-            var Ne;
-            return null !== (Ne = ee.axes[Pe]) && void 0 !== Ne ? Ne : 0
+          jk = Rk => {
+            var jk;
+            return null !== (jk = kk.axes[Rk]) && void 0 !== jk ? jk : 0
           },
-          qe = ee.axes.length > 9,
-          ye = qe ? (ee => {
-            const Pe = 0 !== ee;
+          Yk = kk.axes.length > 9,
+          Qk = Yk ? (kk => {
+            const Rk = 0 !== kk;
             return {
-              up: Pe && (ee >= -1 && ee < -.7 || ee >= .95 && ee <= 1),
-              right: Pe && ee >= -.75 && ee < -.1,
-              down: Pe && ee >= -.2 && ee < .45,
-              left: Pe && ee >= .4 && ee <= 1
+              up: Rk && (kk >= -1 && kk < -.7 || kk >= .95 && kk <= 1),
+              right: Rk && kk >= -.75 && kk < -.1,
+              down: Rk && kk >= -.2 && kk < .45,
+              left: Rk && kk >= .4 && kk <= 1
             }
-          })(Ne(9)) : {
-            up: Ne(5) < -.5,
-            down: Ne(5) > .5,
-            left: Ne(4) < -.5,
-            right: Ne(4) > .5
+          })(jk(9)) : {
+            up: jk(5) < -.5,
+            down: jk(5) > .5,
+            left: jk(4) < -.5,
+            right: jk(4) > .5
           };
         return {
-          ...ee,
+          ...kk,
           mapping: "standard",
-          buttons: [Pe(1), Pe(2), Pe(0), Pe(3), Pe(4), Pe(5), Pe(6), Pe(7), Pe(8), Pe(9), Pe(10), Pe(11), Me(ye.up), Me(ye.down), Me(ye.left), Me(ye.right), Pe(12)],
-          axes: [Ne(0), Ne(1), Ne(2), Ne(qe ? 5 : 3)]
+          buttons: [Rk(1), Rk(2), Rk(0), Rk(3), Rk(4), Rk(5), Rk(6), Rk(7), Rk(8), Rk(9), Rk(10), Rk(11), rk(Qk.up), rk(Qk.down), rk(Qk.left), rk(Qk.right), Rk(12)],
+          axes: [jk(0), jk(1), jk(2), jk(Yk ? 5 : 3)]
         }
       }
   },
-  12690: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => ye,
-      f: () => qe
+  12575: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Qk,
+      g: () => Yk
     });
-    let Me = null;
-    const qe = function(ee) {
-        const Pe = {
-          cycle: ee,
+    let rk = null;
+    const Yk = function(kk) {
+        const Rk = {
+          cycle: kk,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Me = Pe, () => {
-          Me === Pe && (Me = null)
+        return rk = Rk, () => {
+          rk === Rk && (rk = null)
         }
       },
-      ye = () => {
-        var ee;
-        return null !== (ee = Me) && void 0 !== ee && ee.canCycle() ? Me.cycle : null
+      Qk = () => {
+        var kk;
+        return null !== (kk = rk) && void 0 !== kk && kk.canCycle() ? rk.cycle : null
       }
   },
-  12812: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => qe,
-      e: () => Ye,
-      i: () => ye,
-      j: () => Me,
-      k: () => te,
-      n: () => se,
-      o: () => Qe
+  12697: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => Yk,
+      e: () => wk,
+      f: () => Qk,
+      g: () => rk,
+      k: () => Tk,
+      l: () => yk,
+      o: () => Uk
     });
-    const Me = "controllerActionWheelOpen",
-      qe = "controllerActionWheelAim",
-      ye = "controllerActionWheelCommit",
-      Ye = "controllerActionWheelClose",
-      te = "controllerActionWheelPick";
-    let le = !1;
-    const se = () => le,
-      Qe = ee => {
-        le = ee
+    const rk = "controllerActionWheelOpen",
+      Yk = "controllerActionWheelAim",
+      Qk = "controllerActionWheelCommit",
+      wk = "controllerActionWheelClose",
+      Tk = "controllerActionWheelPick";
+    let ck = !1;
+    const yk = () => ck,
+      Uk = kk => {
+        ck = kk
       }
   },
-  12808: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => ye,
-      h: () => qe
+  12692: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => Qk,
+      g: () => Yk
     });
-    let Me = 0;
-    const qe = () => {
-        Me++
+    let rk = 0;
+    const Yk = () => {
+        rk++
       },
-      ye = () => Me
+      Qk = () => rk
   },
-  12685: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => le,
-      e: () => qe,
-      g: () => Ye,
-      k: () => ye,
-      o: () => Me,
-      q: () => se
+  12569: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => ck,
+      f: () => Yk,
+      i: () => wk,
+      k: () => Qk,
+      l: () => rk,
+      m: () => yk
     });
-    const Me = "controllerQuickChatWheelOpen",
-      qe = "controllerQuickChatWheelAim",
-      ye = "controllerQuickChatWheelCommit",
-      Ye = "controllerQuickChatWheelClose";
-    let te = !1;
-    const le = () => te,
-      se = ee => {
-        te = ee
+    const rk = "controllerQuickChatWheelOpen",
+      Yk = "controllerQuickChatWheelAim",
+      Qk = "controllerQuickChatWheelCommit",
+      wk = "controllerQuickChatWheelClose";
+    let Tk = !1;
+    const ck = () => Tk,
+      yk = kk => {
+        Tk = kk
       }
   },
-  12830: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      D: () => de,
-      F: () => me,
-      J: () => De,
-      K: () => Le,
-      b: () => ue,
-      f: () => he,
-      g: () => Ve,
-      j: () => ne,
-      m: () => He,
-      q: () => ve,
-      s: () => Ae,
-      w: () => je,
-      z: () => Xe
+  12717: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      A: () => Ik,
+      D: () => Gk,
+      E: () => Fk,
+      I: () => Ek,
+      e: () => Dk,
+      h: () => Lk,
+      i: () => dk,
+      k: () => xk,
+      o: () => bk,
+      p: () => Zk,
+      t: () => Xk,
+      u: () => nk,
+      w: () => Bk
     });
-    var Me = Ne(29),
-      qe = Ne(12835),
-      ye = Ne(12838),
-      Ye = Ne(1723);
-    const te = 40;
-    let le = !1,
-      se = null,
-      Qe = null,
-      xe = 0;
+    var rk = jk(29),
+      Yk = jk(12719),
+      Qk = jk(12726),
+      wk = jk(1720);
+    const Tk = 40;
+    let ck = !1,
+      yk = null,
+      Uk = null,
+      Ak = 0;
 
-    function Re() {
-      let ee = 0;
-      return Pe => {
-        ee >= te || (ee++, (0, Ye.l)("frame", `${Pe} at ${(0,ye.d)(performance.now())} ms${ee===te?" (last of these lines)":""}`))
+    function Ck() {
+      let kk = 0;
+      return Rk => {
+        kk >= Tk || (kk++, (0, wk.k)("frame", `${Rk} at ${(0,Qk.c)(performance.now())} ms${kk===Tk?" (last of these lines)":""}`))
       }
     }
 
-    function Le() {
-      if (xe = 0, le) return;
-      le = !0, document.hidden && (se = performance.now()), document.addEventListener("visibilitychange", (() => {
-        document.hidden ? (se = performance.now(), Qe = null) : Qe = performance.now()
+    function Ek() {
+      if (Ak = 0, ck) return;
+      ck = !0, document.hidden && (yk = performance.now()), document.addEventListener("visibilitychange", (() => {
+        document.hidden ? (yk = performance.now(), Uk = null) : Uk = performance.now()
       }));
-      const ee = Re();
-      Me.l.subscribe("cameraZoomSet", (Pe => {
-        0 === xe && Pe > 0 ? ee(`zoom left first person (to ${Pe.toFixed(1)})`) : xe > 0 && 0 === Pe && ee("zoom back to first person"), xe = Pe
+      const kk = Ck();
+      rk.l.subscribe("cameraZoomSet", (Rk => {
+        0 === Ak && Rk > 0 ? kk(`zoom left first person (to ${Rk.toFixed(1)})`) : Ak > 0 && 0 === Rk && kk("zoom back to first person"), Ak = Rk
       }));
-      const Pe = Re(),
-        Ne = {
+      const Rk = Ck(),
+        jk = {
           requestEmoteWheelHoldOpen: "held key",
           requestToggleEmoteWheel: "toggle",
           requestEmoteWheelPadOpen: "pad",
           requestEmoteRepeatLast: "pad tap, or the last emote"
         };
-      for (const [qe, ye] of Object.entries(Ne)) Me.l.subscribe(qe, (() => {
-        Pe(`emote wheel asked for (${ye})`)
+      for (const [Yk, Qk] of Object.entries(jk)) rk.l.subscribe(Yk, (() => {
+        Rk(`emote wheel asked for (${Qk})`)
       }))
     }
 
-    function me(ee, Pe, Ne) {
-      (0, Ye.p)("frame") && (0, Ye.l)("frame", `${ee} prewarm ${Pe} after ${Math.round(Ne)} ms, at ${(0,ye.d)(performance.now())} ms`)
+    function Gk(kk, Rk, jk) {
+      (0, wk.s)("frame") && (0, wk.k)("frame", `${kk} prewarm ${Rk} after ${Math.round(jk)} ms, at ${(0,Qk.c)(performance.now())} ms`)
     }
 
-    function he(ee, Pe) {
-      (0, Ye.p)("frame") && (0, Ye.l)("frame", `chat effect prewarm scope ${ee}, worn in the room: [${Pe.join(", ")}], at ${(0,ye.d)(performance.now())} ms`)
+    function Lk(kk, Rk) {
+      (0, wk.s)("frame") && (0, wk.k)("frame", `chat effect prewarm scope ${kk}, worn in the room: [${Rk.join(", ")}], at ${(0,Qk.c)(performance.now())} ms`)
     }
 
-    function ue(ee, Pe, Ne) {
-      if ((0, Ye.p)("frame")) {
-        const Me = "menu" === Ne ? "for the menu's tiles" : "for a player present";
-        (0, Ye.l)("frame", `chat effect prewarm drew ${ee} ${Me} after ${Math.round(Pe)} ms, at ${(0,ye.d)(performance.now())} ms`)
+    function Dk(kk, Rk, jk) {
+      if ((0, wk.s)("frame")) {
+        const rk = "menu" === jk ? "for the menu's tiles" : "for a player present";
+        (0, wk.k)("frame", `chat effect prewarm drew ${kk} ${rk} after ${Math.round(Rk)} ms, at ${(0,Qk.c)(performance.now())} ms`)
       }
     }
 
-    function He(ee, Pe, Ne) {
-      (0, Ye.p)("frame") && (0, Ye.l)("frame", `emote wheel drawn closed (opacity ${Ne}) ${ee} after ${Math.round(Pe)} ms, at ${(0,ye.d)(performance.now())} ms`)
+    function bk(kk, Rk, jk) {
+      (0, wk.s)("frame") && (0, wk.k)("frame", `emote wheel drawn closed (opacity ${jk}) ${kk} after ${Math.round(Rk)} ms, at ${(0,Qk.c)(performance.now())} ms`)
     }
 
-    function Xe(ee, Pe, Ne) {
-      (0, Ye.p)("frame") && (0, Ye.l)("frame", `join wait prewarm ${ee} ${Pe} after ${Math.round(Ne)} ms, at ${(0,ye.d)(performance.now())} ms`)
+    function Bk(kk, Rk, jk) {
+      (0, wk.s)("frame") && (0, wk.k)("frame", `join wait prewarm ${kk} ${Rk} after ${Math.round(jk)} ms, at ${(0,Qk.c)(performance.now())} ms`)
     }
 
-    function de(ee) {
-      (0, Ye.p)("frame") && (0, Ye.l)("frame", `join wait prewarm off (${ee}), at ${(0,ye.d)(performance.now())} ms`)
+    function Ik(kk) {
+      (0, wk.s)("frame") && (0, wk.k)("frame", `join wait prewarm off (${kk}), at ${(0,Qk.c)(performance.now())} ms`)
     }
 
-    function Ve() {
-      (0, Ye.p)("frame") && (0, Ye.l)("frame", `emote wheel closed draw off (wheelClosedDraw=off), at ${(0,ye.d)(performance.now())} ms`)
+    function dk() {
+      (0, wk.s)("frame") && (0, wk.k)("frame", `emote wheel closed draw off (wheelClosedDraw=off), at ${(0,Qk.c)(performance.now())} ms`)
     }
-    const Fe = 1e3,
-      Se = 5e3,
-      Ze = {
+    const lk = 1e3,
+      Sk = 5e3,
+      qk = {
         watching: !1,
         longestMs: 0,
         frames: 0
       };
 
-    function je(ee) {
-      var Pe;
-      Ze.watching && (Ze.frames++, Ze.longestMs = Math.max(Ze.longestMs, ee), null !== (Pe = We) && void 0 !== Pe && Pe.tailOver && pe())
+    function nk(kk) {
+      var Rk;
+      qk.watching && (qk.frames++, qk.longestMs = Math.max(qk.longestMs, kk), null !== (Rk = pk) && void 0 !== Rk && Rk.tailOver && tk())
     }
-    let Ke = "unknown",
-      ze = null,
-      We = null,
-      ke = 0;
+    let Kk = "unknown",
+      ak = null,
+      pk = null,
+      zk = 0;
 
-    function De(ee) {
-      Ke = ee
-    }
-
-    function Je(ee) {
-      return ee.join(",")
+    function Fk(kk) {
+      Kk = kk
     }
 
-    function ve(ee, Pe) {
-      ze = {
+    function Hk(kk) {
+      return kk.join(",")
+    }
+
+    function Zk(kk, Rk) {
+      ak = {
         atMs: performance.now(),
-        by: ee,
-        slots: Je(Pe)
+        by: kk,
+        slots: Hk(Rk)
       }
     }
 
-    function pe() {
-      var ee;
-      const Pe = We;
-      if (null === Pe) return;
-      We = null, null !== Pe.timer && clearTimeout(Pe.timer);
+    function tk() {
+      var kk;
+      const Rk = pk;
+      if (null === Rk) return;
+      pk = null, null !== Rk.timer && clearTimeout(Rk.timer);
       const {
-        longestMs: Ne,
-        frames: Me
-      } = Ze;
-      Ze.watching = !1;
-      const qe = performance.now(),
-        le = null !== (ee = Pe.closedMs) && void 0 !== ee ? ee : qe,
-        se = `to ${Math.round(qe-le)} ms after its close ${Math.round(le-Pe.openedMs)} ms in`,
-        Qe = 0 === Me ? "no drawn frames counted" : `longest frame ${(0,ye.d)(Ne)} ms of ${Me}`;
-      ke++, (0, Ye.l)("frame", `${Pe.text}; ${Qe} ${se}${ke===te?" (last of these lines)":""}`)
+        longestMs: jk,
+        frames: rk
+      } = qk;
+      qk.watching = !1;
+      const Yk = performance.now(),
+        ck = null !== (kk = Rk.closedMs) && void 0 !== kk ? kk : Yk,
+        yk = `to ${Math.round(Yk-ck)} ms after its close ${Math.round(ck-Rk.openedMs)} ms in`,
+        Uk = 0 === rk ? "no drawn frames counted" : `longest frame ${(0,Qk.c)(jk)} ms of ${rk}`;
+      zk++, (0, wk.k)("frame", `${Rk.text}; ${Uk} ${yk}${zk===Tk?" (last of these lines)":""}`)
     }
 
-    function Ae(ee, Pe, Ne) {
-      if (null !== We && null === We.closedMs) return;
-      if (pe(), !(0, Ye.p)("frame") || ke >= te) return;
-      const Me = performance.now(),
-        le = (0, qe.e)(),
-        xe = [`emote wheel opened (${ee}) at ${(0,ye.d)(Me)} ms`];
-      null === ze ? xe.push("never drawn before", null === le ? "no render loss" : "a render loss before") : xe.push(`last drawn ${Math.round(Me-ze.atMs)} ms before (${ze.by})`, ze.slots === Je(Pe) ? "slots same" : "slots changed", null !== le && le >= ze.atMs ? "a render loss since" : "no render loss since"), xe.push(Ne ? "face drawn afresh" : "face same", function(ee) {
-        return null === se ? "page not hidden since the frame topic started" : null === Qe ? `page hidden ${Math.round(ee-se)} ms before, not shown since` : `page last hidden ${Math.round(ee-se)} ms before (for ${Math.round(Qe-se)} ms)`
-      }(Me), `backend ${Ke}`), We = {
-        openedMs: Me,
+    function Xk(kk, Rk, jk) {
+      if (null !== pk && null === pk.closedMs) return;
+      if (tk(), !(0, wk.s)("frame") || zk >= Tk) return;
+      const rk = performance.now(),
+        ck = (0, Yk.b)(),
+        Ak = [`emote wheel opened (${kk}) at ${(0,Qk.c)(rk)} ms`];
+      null === ak ? Ak.push("never drawn before", null === ck ? "no render loss" : "a render loss before") : Ak.push(`last drawn ${Math.round(rk-ak.atMs)} ms before (${ak.by})`, ak.slots === Hk(Rk) ? "slots same" : "slots changed", null !== ck && ck >= ak.atMs ? "a render loss since" : "no render loss since"), Ak.push(jk ? "face drawn afresh" : "face same", function(kk) {
+        return null === yk ? "page not hidden since the frame topic started" : null === Uk ? `page hidden ${Math.round(kk-yk)} ms before, not shown since` : `page last hidden ${Math.round(kk-yk)} ms before (for ${Math.round(Uk-yk)} ms)`
+      }(rk), `backend ${Kk}`), pk = {
+        openedMs: rk,
         closedMs: null,
         tailOver: !1,
-        text: xe.join(", "),
+        text: Ak.join(", "),
         timer: null
-      }, Ze.longestMs = 0, Ze.frames = 0, Ze.watching = !0
+      }, qk.longestMs = 0, qk.frames = 0, qk.watching = !0
     }
 
-    function ne(ee) {
-      ve("open", ee);
-      const Pe = We;
-      null !== Pe && null === Pe.closedMs && (Pe.closedMs = performance.now(), Pe.timer = setTimeout((() => {
-        Pe.tailOver = !0, Pe.timer = setTimeout(pe, Se)
-      }), Fe))
+    function xk(kk) {
+      Zk("open", kk);
+      const Rk = pk;
+      null !== Rk && null === Rk.closedMs && (Rk.closedMs = performance.now(), Rk.timer = setTimeout((() => {
+        Rk.tailOver = !0, Rk.timer = setTimeout(tk, Sk)
+      }), lk))
     }
   },
-  12826: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => me
+  12706: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => Gk
     });
-    var Me = Ne(1663),
-      qe = Ne(2405),
-      ye = Ne(12130),
-      Ye = Ne(1913),
-      te = Ne(12121),
-      le = Ne(1930),
-      se = Ne(12135);
-    const Qe = 2e3,
-      xe = 300,
-      Re = .25,
-      Le = ["keydown", "keyup", "pointermove", "pointerdown", "pointerup", "pointercancel", "touchstart", "touchmove", "wheel"];
+    var rk = jk(1650),
+      Yk = jk(2378),
+      Qk = jk(11967),
+      wk = jk(1916),
+      Tk = jk(11958),
+      ck = jk(1929),
+      yk = jk(11973);
+    const Uk = 2e3,
+      Ak = 300,
+      Ck = .25,
+      Ek = ["keydown", "keyup", "pointermove", "pointerdown", "pointerup", "pointercancel", "touchstart", "touchmove", "wheel"];
 
-    function me() {
-      let ee = performance.now();
-      const Pe = function(ee) {
-          const Pe = new Map,
-            Ne = (Ne, Me, qe) => {
-              var ye;
-              if ("standard" === Ne.mapping) return Ne.axes.slice(0, 4);
-              if (!(0, Ye.b)(Ne, ee)) return [];
-              const le = `${Me}:${Ne.id}`,
-                se = null !== (ye = Pe.get(le)) && void 0 !== ye ? ye : {
+    function Gk() {
+      let kk = performance.now();
+      const Rk = function(kk) {
+          const Rk = new Map,
+            jk = (jk, rk, Yk) => {
+              var Qk;
+              if ("standard" === jk.mapping) return jk.axes.slice(0, 4);
+              if (!(0, wk.d)(jk, kk)) return [];
+              const ck = `${rk}:${jk.id}`,
+                yk = null !== (Qk = Rk.get(ck)) && void 0 !== Qk ? Qk : {
                   sinceMs: [null, null, null, null],
                   counts: [!1, !1, !1, !1]
                 };
-              return Pe.set(le, se), Ne.axes.slice(0, 4).map(((ee, Pe) => {
-                if (!se.counts[Pe]) {
-                  var Ne;
-                  const Me = Math.abs(ee) <= Re ? null !== (Ne = se.sinceMs[Pe]) && void 0 !== Ne ? Ne : qe : null;
-                  se.sinceMs[Pe] = Me, se.counts[Pe] = null !== Me && qe - Me >= te.j
+              return Rk.set(ck, yk), jk.axes.slice(0, 4).map(((kk, Rk) => {
+                if (!yk.counts[Rk]) {
+                  var jk;
+                  const rk = Math.abs(kk) <= Ck ? null !== (jk = yk.sinceMs[Rk]) && void 0 !== jk ? jk : Yk : null;
+                  yk.sinceMs[Rk] = rk, yk.counts[Rk] = null !== rk && Yk - rk >= Tk.l
                 }
-                return se.counts[Pe] ? ee : 0
+                return yk.counts[Rk] ? kk : 0
               }))
             };
-          return () => function(ee) {
-            let Pe = [];
+          return () => function(kk) {
+            let Rk = [];
             try {
-              Pe = "function" === typeof navigator.getGamepads ? navigator.getGamepads() : []
+              Rk = "function" === typeof navigator.getGamepads ? navigator.getGamepads() : []
             } catch {
               return !1
             }
-            const Ne = performance.now();
-            for (const [Me, qe] of Array.from(Pe).entries()) {
-              if (!qe) continue;
-              const Pe = (0, ye.m)(qe),
-                Ye = (0, le.i)(Pe) ? (0, se.b)(Pe) : Pe,
-                te = ee(Ye, Me, Ne);
-              if (Ye.buttons.some((ee => ee.pressed)) || te.some((ee => Math.abs(ee) > Re))) return !0
+            const jk = performance.now();
+            for (const [rk, Yk] of Array.from(Rk).entries()) {
+              if (!Yk) continue;
+              const Rk = (0, Qk.k)(Yk),
+                wk = (0, ck.g)(Rk) ? (0, yk.d)(Rk) : Rk,
+                Tk = kk(wk, rk, jk);
+              if (wk.buttons.some((kk => kk.pressed)) || Tk.some((kk => Math.abs(kk) > Ck))) return !0
             }
             return !1
-          }(Ne)
-        }((0, Ye.d)()),
-        Ne = new Set,
-        me = new Set,
-        he = Pe => {
-          ee = performance.now(), Pe instanceof KeyboardEvent ? "keyup" === Pe.type ? ("Meta" === Pe.key && Ne.clear(), Ne.delete(Pe.code)) : Pe.metaKey || Ne.add(Pe.code) : "pointerdown" === Pe.type ? me.add(Pe.pointerId) : "pointerup" !== Pe.type && "pointercancel" !== Pe.type || me.delete(Pe.pointerId)
+          }(jk)
+        }((0, wk.e)()),
+        jk = new Set,
+        Gk = new Set,
+        Lk = Rk => {
+          kk = performance.now(), Rk instanceof KeyboardEvent ? "keyup" === Rk.type ? ("Meta" === Rk.key && jk.clear(), jk.delete(Rk.code)) : Rk.metaKey || jk.add(Rk.code) : "pointerdown" === Rk.type ? Gk.add(Rk.pointerId) : "pointerup" !== Rk.type && "pointercancel" !== Rk.type || Gk.delete(Rk.pointerId)
         },
-        ue = () => {
-          Ne.clear(), me.clear()
+        Dk = () => {
+          jk.clear(), Gk.clear()
         };
-      for (const Me of Le) window.addEventListener(Me, he, {
+      for (const rk of Ek) window.addEventListener(rk, Lk, {
         capture: !0,
         passive: !0
       });
-      return window.addEventListener("blur", ue), {
+      return window.addEventListener("blur", Dk), {
         pollMsUntilIdle: () => {
-          const ye = performance.now();
-          return (Ne.size > 0 || me.size > 0 || "visible" !== document.visibilityState || (0, qe.h)(document.activeElement) || Pe()) && (ee = ye), Math.max(0, ee + ((0, Me.o)() ? xe : Qe) - ye)
+          const Qk = performance.now();
+          return (jk.size > 0 || Gk.size > 0 || "visible" !== document.visibilityState || (0, Yk.f)(document.activeElement) || Rk()) && (kk = Qk), Math.max(0, kk + ((0, rk.i)() ? Ak : Uk) - Qk)
         },
         stop: () => {
-          for (const ee of Le) window.removeEventListener(ee, he, {
+          for (const kk of Ek) window.removeEventListener(kk, Lk, {
             capture: !0
           });
-          window.removeEventListener("blur", ue)
+          window.removeEventListener("blur", Dk)
         }
       }
     }
   },
-  12760: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Ye
+  12639: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => wk
     });
-    var Me = Ne(12764),
-      qe = Ne(755),
-      ye = Ne(846);
+    var rk = jk(12647),
+      Yk = jk(776),
+      Qk = jk(835);
 
-    function Ye(ee) {
-      var Pe, Ne;
-      if ((0, qe.B)(ee)) return !0;
-      const Ye = null !== (Pe = null === (Ne = ye.siteUsedData[ye.siteUsed]) || void 0 === Ne ? void 0 : Ne.adConfig.showRewardedAds) && void 0 !== Pe && Pe;
-      for (const qe in ee) {
-        const Pe = ee[qe];
-        if (null !== Pe && void 0 !== Pe && Pe.items)
-          for (const ee in Pe.items)
-            if ((0, Me.j)(Pe.items[ee], Ye)) return !1
+    function wk(kk) {
+      var Rk, jk;
+      if ((0, Yk.B)(kk)) return !0;
+      const wk = null !== (Rk = null === (jk = Qk.siteUsedData[Qk.siteUsed]) || void 0 === jk ? void 0 : jk.adConfig.showRewardedAds) && void 0 !== Rk && Rk;
+      for (const Yk in kk) {
+        const Rk = kk[Yk];
+        if (null !== Rk && void 0 !== Rk && Rk.items)
+          for (const kk in Rk.items)
+            if ((0, rk.j)(Rk.items[kk], wk)) return !1
       }
       return !0
     }
   },
-  12841: () => {}
+  12734: () => {}
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

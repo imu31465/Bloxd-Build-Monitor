@@ -1,256 +1,256 @@
 export const id = 223;
 export const ids = [223];
 export const modules = {
-  41984: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => ue,
-      f: () => Xe,
-      h: () => Le,
-      l: () => Ve,
-      p: () => Re,
-      q: () => de,
-      r: () => He
+  42236: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Dk,
+      f: () => Bk,
+      j: () => Ek,
+      l: () => dk,
+      m: () => Ck,
+      o: () => Ik,
+      p: () => bk
     });
-    var Me = Ne(38885),
-      qe = Ne(4286),
-      ye = Ne(4295),
-      Ye = Ne(12690),
-      te = Ne(1966),
-      le = Ne(6700),
-      se = Ne(64),
-      Qe = Ne(80),
-      xe = Ne(1411);
+    var rk = jk(39079),
+      Yk = jk(4343),
+      Qk = jk(4349),
+      wk = jk(12575),
+      Tk = jk(1963),
+      ck = jk(6672),
+      yk = jk(76),
+      Uk = jk(94),
+      Ak = jk(1413);
 
-    function Re() {
-      var ee;
-      return (0, te.k)(qe.d, (0, qe.A)()), (0, xe.jsx)(xe.Fragment, {
-        children: null === (ee = (0, qe.A)()) || void 0 === ee ? void 0 : ee.content
+    function Ck() {
+      var kk;
+      return (0, Tk.h)(Yk.d, (0, Yk.D)()), (0, Ak.jsx)(Ak.Fragment, {
+        children: null === (kk = (0, Yk.D)()) || void 0 === kk ? void 0 : kk.content
       })
     }
 
-    function Le(ee) {
-      var Pe;
+    function Ek(kk) {
+      var Rk;
       let {
-        show: Ne
-      } = ee;
-      (0, te.k)(qe.d, (0, qe.A)());
-      const le = null === (Pe = (0, qe.A)()) || void 0 === Pe ? void 0 : Pe.menu;
-      return (0, se.useEffect)((() => {
-        var ee;
-        Ne || (null === le || void 0 === le || null === (ee = le.onClose) || void 0 === ee || ee.call(le), (0, ye.n)())
-      }), [Ne, le]), (0, se.useEffect)((() => Ne ? (0, Ye.f)(ye.v, ye.e) : void 0), [Ne]), (0, xe.jsx)(Me.d, {
-        showing: Ne,
+        show: jk
+      } = kk;
+      (0, Tk.h)(Yk.d, (0, Yk.D)());
+      const ck = null === (Rk = (0, Yk.D)()) || void 0 === Rk ? void 0 : Rk.menu;
+      return (0, yk.useEffect)((() => {
+        var kk;
+        jk || (null === ck || void 0 === ck || null === (kk = ck.onClose) || void 0 === kk || kk.call(ck), (0, Qk.s)())
+      }), [jk, ck]), (0, yk.useEffect)((() => jk ? (0, wk.g)(Qk.z, Qk.f) : void 0), [jk]), (0, Ak.jsx)(rk.b, {
+        showing: jk,
         globallyUniqueKey: "clientGameMenu",
-        children: null === le || void 0 === le ? void 0 : le.content
+        children: null === ck || void 0 === ck ? void 0 : ck.content
       })
     }
-    const me = new Map;
+    const Gk = new Map;
 
-    function he(ee) {
-      let Pe = me.get(ee);
-      return Pe || (Pe = new le.e, me.set(ee, Pe)), Pe
+    function Lk(kk) {
+      let Rk = Gk.get(kk);
+      return Rk || (Rk = new ck.e, Gk.set(kk, Rk)), Rk
     }
 
-    function ue(ee) {
+    function Dk(kk) {
       let {
-        placement: Pe = "bottom"
-      } = ee;
-      const Ne = (0, se.useRef)(null);
-      return (0, se.useLayoutEffect)((() => he(Pe).claim(Ne.current)), [Pe]), (0, xe.jsx)("div", {
-        ref: Ne,
-        id: `clientGameHud-${Pe}`,
+        placement: Rk = "bottom"
+      } = kk;
+      const jk = (0, yk.useRef)(null);
+      return (0, yk.useLayoutEffect)((() => Lk(Rk).claim(jk.current)), [Rk]), (0, Ak.jsx)("div", {
+        ref: jk,
+        id: `clientGameHud-${Rk}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function He(ee) {
-      return (0, le.h)(he(ee))
+    function bk(kk) {
+      return (0, ck.g)(Lk(kk))
     }
 
-    function Xe(ee) {
+    function Bk(kk) {
       let {
-        children: Pe,
-        placement: Ne = "bottom"
-      } = ee;
-      const Me = He(Ne);
-      return Me ? (0, Qe.createPortal)(Pe, Me) : null
+        children: Rk,
+        placement: jk = "bottom"
+      } = kk;
+      const rk = bk(jk);
+      return rk ? (0, Uk.createPortal)(Rk, rk) : null
     }
-    const de = new le.e;
+    const Ik = new ck.e;
 
-    function Ve() {
-      const ee = (0, le.h)(de);
-      return (0, xe.jsx)("div", {
+    function dk() {
+      const kk = (0, ck.g)(Ik);
+      return (0, Ak.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === ee ? void 0 : {
-          "--top-hud-floor": `${ee}px`
+        style: null === kk ? void 0 : {
+          "--top-hud-floor": `${kk}px`
         },
-        children: (0, xe.jsx)(ue, {
+        children: (0, Ak.jsx)(Dk, {
           placement: "topCentre"
         })
       })
     }
   },
-  38885: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => ye
+  39079: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => Qk
     });
-    var Me = Ne(7038),
-      qe = Ne(7020);
+    var rk = jk(6990),
+      Yk = jk(6978);
 
-    function ye(ee) {
+    function Qk(kk) {
       let {
-        children: Pe,
-        showing: Ne,
-        globallyUniqueKey: ye,
-        alwaysMountChildren: Ye = !1,
-        doGameplayStartStopOnShow: te = !0,
-        keepsMovement: le = !1
-      } = ee;
-      return (0, qe.e)(!0, Ne, ye, le), (0, Me.d)(te, Ne), Ne || Ye ? Pe : null
+        children: Rk,
+        showing: jk,
+        globallyUniqueKey: Qk,
+        alwaysMountChildren: wk = !1,
+        doGameplayStartStopOnShow: Tk = !0,
+        keepsMovement: ck = !1
+      } = kk;
+      return (0, Yk.d)(!0, jk, Qk, ck), (0, rk.e)(Tk, jk), jk || wk ? Rk : null
     }
   },
-  12690: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => ye,
-      f: () => qe
+  12575: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Qk,
+      g: () => Yk
     });
-    let Me = null;
-    const qe = function(ee) {
-        const Pe = {
-          cycle: ee,
+    let rk = null;
+    const Yk = function(kk) {
+        const Rk = {
+          cycle: kk,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Me = Pe, () => {
-          Me === Pe && (Me = null)
+        return rk = Rk, () => {
+          rk === Rk && (rk = null)
         }
       },
-      ye = () => {
-        var ee;
-        return null !== (ee = Me) && void 0 !== ee && ee.canCycle() ? Me.cycle : null
+      Qk = () => {
+        var kk;
+        return null !== (kk = rk) && void 0 !== kk && kk.canCycle() ? rk.cycle : null
       }
   },
-  68512: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      Smp2OnboardingUi: () => ue
+  68704: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      Smp2OnboardingUi: () => Dk
     });
-    var Me = Ne(64),
-      qe = Ne(1373),
-      ye = Ne.n(qe),
-      Ye = Ne(66079),
-      te = Ne(29),
-      le = Ne(41984),
-      se = Ne(4017),
-      Qe = Ne(2814),
-      xe = Ne(1623),
-      Re = Ne(5353),
-      Le = Ne(1381),
-      me = Ne(66071),
-      he = Ne(1411);
+    var rk = jk(76),
+      Yk = jk(1383),
+      Qk = jk.n(Yk),
+      wk = jk(66377),
+      Tk = jk(29),
+      ck = jk(42236),
+      yk = jk(4055),
+      Uk = jk(2757),
+      Ak = jk(1606),
+      Ck = jk(5331),
+      Ek = jk(1386),
+      Gk = jk(66369),
+      Lk = jk(1413);
 
-    function ue(ee) {
+    function Dk(kk) {
       let {
-        store: Pe
-      } = ee;
-      const Ne = function(ee) {
-          const [Pe, Ne] = (0, Me.useState)((() => ee.get()));
-          return (0, Me.useEffect)((() => {
-            const Pe = te.l.subscribe(me.c, (ee => {
-              Ne(ee)
+        store: Rk
+      } = kk;
+      const jk = function(kk) {
+          const [Rk, jk] = (0, rk.useState)((() => kk.get()));
+          return (0, rk.useEffect)((() => {
+            const Rk = Tk.l.subscribe(Gk.c, (kk => {
+              jk(kk)
             }));
-            return Ne(ee.get()), () => {
-              te.l.unsubscribe(Pe)
+            return jk(kk.get()), () => {
+              Tk.l.unsubscribe(Rk)
             }
-          }), [ee]), Pe
-        }(Pe),
-        qe = (0, Re.b)(),
-        ye = (0, Le.n)().length > 0,
-        Ye = !qe && !ye;
-      (0, Me.useEffect)((() => {
-        Pe.setShowing(Ye)
-      }), [Pe, Ye]);
-      const ue = Boolean(Ne.path);
-      return (0, Me.useEffect)((() => {
-        if (ue) return (0, se.f)()
-      }), [ue]), Ye ? (0, he.jsxs)(he.Fragment, {
-        children: [Ne.path && (0, he.jsx)(le.f, {
+          }), [kk]), Rk
+        }(Rk),
+        Yk = (0, Ck.e)(),
+        Qk = (0, Ek.l)().length > 0,
+        wk = !Yk && !Qk;
+      (0, rk.useEffect)((() => {
+        Rk.setShowing(wk)
+      }), [Rk, wk]);
+      const Dk = Boolean(jk.path);
+      return (0, rk.useEffect)((() => {
+        if (Dk) return (0, yk.i)()
+      }), [Dk]), wk ? (0, Lk.jsxs)(Lk.Fragment, {
+        children: [jk.path && (0, Lk.jsx)(ck.f, {
           placement: "topRight",
-          children: (0, he.jsx)(He, {
-            path: Ne.path
+          children: (0, Lk.jsx)(bk, {
+            path: jk.path
           })
-        }), Ne.reward && (0, he.jsxs)(xe.e, {
+        }), jk.reward && (0, Lk.jsxs)(Ak.b, {
           level: 3,
           surface: "hud",
           className: "Smp2RewardCard",
           role: "status",
           style: {
-            "--smp2-reward-show-ms": `${me.d}ms`
+            "--smp2-reward-show-ms": `${Gk.g}ms`
           },
-          children: [(0, he.jsx)("span", {
+          children: [(0, Lk.jsx)("span", {
             className: "Smp2RewardBurst",
             "aria-hidden": "true"
-          }), (0, he.jsx)("div", {
+          }), (0, Lk.jsx)("div", {
             className: "Smp2RewardIcon",
-            children: (0, he.jsx)(Qe.c, {
-              itemName: Ne.reward.icon,
+            children: (0, Lk.jsx)(Uk.c, {
+              itemName: jk.reward.icon,
               amount: 1
             })
-          }), (0, he.jsxs)("div", {
+          }), (0, Lk.jsxs)("div", {
             className: "Smp2RewardText",
-            children: [(0, he.jsx)("strong", {
-              children: Ne.reward.title
-            }), (0, he.jsx)("span", {
-              children: Ne.reward.text
+            children: [(0, Lk.jsx)("strong", {
+              children: jk.reward.title
+            }), (0, Lk.jsx)("span", {
+              children: jk.reward.text
             })]
           })]
-        }, Ne.reward.id)]
+        }, jk.reward.id)]
       }) : null
     }
 
-    function He(ee) {
+    function bk(kk) {
       let {
-        path: Pe
-      } = ee;
-      const Ne = Pe.steps[Pe.step],
-        Me = (0, Ye.p)(Ne);
-      return (0, he.jsxs)(xe.e, {
+        path: Rk
+      } = kk;
+      const jk = Rk.steps[Rk.step],
+        rk = (0, wk.g)(jk);
+      return (0, Lk.jsxs)(Ak.b, {
         level: 2,
         surface: "hud",
         className: "Smp2PathCard",
-        children: [(0, he.jsx)("span", {
+        children: [(0, Lk.jsx)("span", {
           className: "Smp2PathTitle",
-          children: Pe.title
-        }), (0, he.jsx)("div", {
+          children: Rk.title
+        }), (0, Lk.jsx)("div", {
           className: "Smp2PathSegments",
           "aria-hidden": "true",
-          children: Pe.steps.map(((ee, Ne) => (0, he.jsx)("span", {
-            className: ye()("Smp2PathSegment", {
-              Filled: Ne < Pe.step,
-              Current: Ne === Pe.step
+          children: Rk.steps.map(((kk, jk) => (0, Lk.jsx)("span", {
+            className: Qk()("Smp2PathSegment", {
+              Filled: jk < Rk.step,
+              Current: jk === Rk.step
             })
-          }, ee.key)))
-        }), (0, he.jsxs)("div", {
+          }, kk.key)))
+        }), (0, Lk.jsxs)("div", {
           className: "Smp2PathStep",
-          children: [(0, he.jsx)(xe.e, {
+          children: [(0, Lk.jsx)(Ak.b, {
             level: 2,
             surface: "tint",
             className: "Smp2PathStepIcon",
-            children: (0, he.jsx)(Qe.c, {
-              itemName: Ne.icon,
+            children: (0, Lk.jsx)(Uk.c, {
+              itemName: jk.icon,
               amount: 1
             })
-          }), (0, he.jsx)("span", {
+          }), (0, Lk.jsx)("span", {
             className: "Smp2PathStepText",
-            children: Ne.text
-          }), Me > 1 && (0, he.jsxs)("span", {
+            children: jk.text
+          }), rk > 1 && (0, Lk.jsxs)("span", {
             className: "Smp2PathStepProgress",
-            children: [Pe.progress, "/", Me]
+            children: [Rk.progress, "/", rk]
           })]
-        }, `${Pe.step}`)]
+        }, `${Rk.step}`)]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

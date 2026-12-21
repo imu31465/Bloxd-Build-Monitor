@@ -1,512 +1,512 @@
 export const id = 194;
 export const ids = [194];
 export const modules = {
-  10169: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      default: () => Ee
+  10059: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      default: () => vk
     });
-    var Me = Ne(64),
-      qe = Ne(2034),
-      ye = Ne(1373),
-      Ye = Ne.n(ye),
-      te = Ne(449),
-      le = Ne(7942),
-      se = Ne(1874),
-      Qe = Ne(2028),
-      xe = Ne(7068),
-      Re = Ne(1974),
-      Le = Ne(6617),
-      me = Ne(5255),
-      he = Ne(7072),
-      ue = Ne(2327),
-      He = Ne(7061),
-      Xe = Ne(1458),
-      de = Ne(1381),
-      Ve = Ne(2006),
-      Fe = Ne(1541),
-      Se = Ne(99),
-      Ze = Ne(1535),
-      je = Ne(1982),
-      Ke = Ne(437),
-      ze = Ne(7938),
-      We = Ne(10177),
-      ke = Ne(1623),
-      De = Ne(1411);
+    var rk = jk(76),
+      Yk = jk(2044),
+      Qk = jk(1383),
+      wk = jk.n(Qk),
+      Tk = jk(460),
+      ck = jk(7891),
+      yk = jk(1867),
+      Uk = jk(2034),
+      Ak = jk(7029),
+      Ck = jk(1970),
+      Ek = jk(6591),
+      Gk = jk(5237),
+      Lk = jk(7035),
+      Dk = jk(2307),
+      bk = jk(7022),
+      Bk = jk(1454),
+      Ik = jk(1386),
+      dk = jk(2015),
+      lk = jk(1543),
+      Sk = jk(117),
+      qk = jk(1528),
+      nk = jk(1982),
+      Kk = jk(446),
+      ak = jk(7887),
+      pk = jk(10064),
+      zk = jk(1606),
+      Fk = jk(1413);
 
-    function Je(ee) {
+    function Hk(kk) {
       let {
-        pack: Pe,
-        view: Ne,
-        favourite: Me,
-        notice: qe
-      } = ee;
+        pack: Rk,
+        view: jk,
+        favourite: rk,
+        notice: Yk
+      } = kk;
       const {
-        width: ye,
-        height: te
-      } = le.w.thumb, {
-        live: xe
-      } = Pe;
-      return (0, De.jsx)("div", {
+        width: Qk,
+        height: Tk
+      } = ck.y.thumb, {
+        live: Ak
+      } = Rk;
+      return (0, Fk.jsx)("div", {
         className: "ShaderPackCard",
-        children: (0, De.jsx)(ke.e, {
+        children: (0, Fk.jsx)(zk.b, {
           level: 3,
           size: "medium",
           interactive: !0,
           surface: "raised",
           className: "ShaderPackCardTile",
-          children: (0, De.jsxs)("div", {
+          children: (0, Fk.jsxs)("div", {
             className: "ShaderPackCardClip",
-            children: [(0, De.jsxs)(Qe.LinkPreserveSearch, {
-              to: (0, ze.fb)(Pe.packId),
+            children: [(0, Fk.jsxs)(Uk.LinkPreserveSearch, {
+              to: (0, ak.$)(Rk.packId),
               className: "ShaderPackCardLink",
-              children: [xe && (0, De.jsx)("img", {
+              children: [Ak && (0, Fk.jsx)("img", {
                 className: "ShaderPackCardImage",
-                src: (0, le.z)(Fe.clientSideServerUrls.s3Url, xe, Ne, "thumb"),
-                width: ye,
-                height: te,
+                src: (0, ck.C)(lk.clientSideServerUrls.s3Url, Ak, jk, "thumb"),
+                width: Qk,
+                height: Tk,
                 loading: "lazy",
                 alt: "",
                 draggable: !1
-              }), xe && (0, De.jsx)(We.e, {
-                item: xe
-              }), !xe && (0, De.jsx)("div", {
+              }), Ak && (0, Fk.jsx)(pk.d, {
+                item: Ak
+              }), !Ak && (0, Fk.jsx)("div", {
                 className: "ShaderPackCardImage ShaderPackCardImagePending",
-                children: (0, De.jsx)(se.b, {
+                children: (0, Fk.jsx)(yk.e, {
                   name: "hourglass"
                 })
-              }), (0, De.jsxs)("div", {
+              }), (0, Fk.jsxs)("div", {
                 className: "ShaderPackCardText",
-                children: [qe && (0, De.jsx)("div", {
-                  className: Ye()("ShaderPackCardNotice", {
-                    Warning: "warning" === qe.tone
+                children: [Yk && (0, Fk.jsx)("div", {
+                  className: wk()("ShaderPackCardNotice", {
+                    Warning: "warning" === Yk.tone
                   }),
-                  children: qe.text
-                }), (0, De.jsx)("div", {
+                  children: Yk.text
+                }), (0, Fk.jsx)("div", {
                   className: "ShaderPackCardName SmallTextBold",
-                  children: Pe.name
+                  children: Rk.name
                 })]
               })]
-            }), xe && (0, De.jsxs)("div", {
+            }), Ak && (0, Fk.jsxs)("div", {
               className: "ShaderPackCardStats",
-              children: [(0, De.jsxs)("div", {
+              children: [(0, Fk.jsxs)("div", {
                 className: "ShaderPackCardUses SmallTextBold",
-                children: [(0, De.jsx)(se.b, {
+                children: [(0, Fk.jsx)(yk.e, {
                   name: "download"
-                }), (0, Ke.I)(xe.downloads)]
-              }), Me && (0, De.jsx)(Re.x, {
-                onClick: Me.onToggle,
-                isLiked: !0 === Me.isFavourite,
-                isLoading: null === Me.isFavourite
+                }), (0, Kk.N)(Ak.downloads)]
+              }), rk && (0, Fk.jsx)(Ck.x, {
+                onClick: rk.onToggle,
+                isLiked: !0 === rk.isFavourite,
+                isLoading: null === rk.isFavourite
               })]
             })]
           })
         })
       })
     }
-    var ve = Ne(10179);
+    var Zk = jk(10068);
 
-    function pe(ee) {
+    function tk(kk) {
       let {
-        results: Pe,
-        loading: Ne,
-        failed: Me,
-        onRetry: qe,
-        view: ye,
-        previewView: te
-      } = ee;
+        results: Rk,
+        loading: jk,
+        failed: rk,
+        onRetry: Yk,
+        view: Qk,
+        previewView: Tk
+      } = kk;
       const {
-        t: le
-      } = (0, Ze.D)(), se = (0, ve.m)(), Qe = Date.now(), xe = null === Pe ? 0 : "owned" === Pe.kind ? Pe.packs.length : Pe.page.results.length;
-      return (0, De.jsxs)("div", {
-        className: Ye()("ShaderPackBrowseResults", {
-          Loading: Ne && null !== Pe
+        t: ck
+      } = (0, qk.D)(), yk = (0, Zk.n)(), Uk = Date.now(), Ak = null === Rk ? 0 : "owned" === Rk.kind ? Rk.packs.length : Rk.page.results.length;
+      return (0, Fk.jsxs)("div", {
+        className: wk()("ShaderPackBrowseResults", {
+          Loading: jk && null !== Rk
         }),
-        children: [Ne && null === Pe && (0, De.jsx)("div", {
+        children: [jk && null === Rk && (0, Fk.jsx)("div", {
           className: "ShaderPackBrowseMessage",
-          children: (0, De.jsx)(je.b, {})
-        }), Me && (0, De.jsxs)("div", {
+          children: (0, Fk.jsx)(nk.c, {})
+        }), rk && (0, Fk.jsxs)("div", {
           className: "ShaderPackBrowseMessage",
-          children: [le("shaderPackListing:loadFailed"), (0, De.jsx)(Re.e, {
-            onClick: qe,
-            children: le("general:tryAgain")
+          children: [ck("shaderPackListing:loadFailed"), (0, Fk.jsx)(Ck.d, {
+            onClick: Yk,
+            children: ck("general:tryAgain")
           })]
-        }), "listing" === (null === Pe || void 0 === Pe ? void 0 : Pe.kind) && xe > 0 && (0, De.jsx)("div", {
+        }), "listing" === (null === Rk || void 0 === Rk ? void 0 : Rk.kind) && Ak > 0 && (0, Fk.jsx)("div", {
           className: "ShaderPackBrowseGrid",
-          children: Pe.page.results.map((ee => (0, De.jsx)(Je, {
+          children: Rk.page.results.map((kk => (0, Fk.jsx)(Hk, {
             pack: {
-              packId: ee.packId,
-              name: ee.name,
-              live: ee
+              packId: kk.packId,
+              name: kk.name,
+              live: kk
             },
-            view: te,
+            view: Tk,
             favourite: {
-              isFavourite: se.isFavourite(ee.packId),
+              isFavourite: yk.isFavourite(kk.packId),
               onToggle: () => {
-                se.toggle(ee.packId)
+                yk.toggle(kk.packId)
               }
             }
-          }, ee.packId)))
-        }), "owned" === (null === Pe || void 0 === Pe ? void 0 : Pe.kind) && xe > 0 && (0, De.jsx)("div", {
+          }, kk.packId)))
+        }), "owned" === (null === Rk || void 0 === Rk ? void 0 : Rk.kind) && Ak > 0 && (0, Fk.jsx)("div", {
           className: "ShaderPackBrowseGrid",
-          children: Pe.packs.map((ee => {
-            var Pe;
-            return (0, De.jsx)(Je, {
-              pack: ee,
-              view: te,
-              notice: ee.owner ? (0, ze.bb)(ee.owner, !(null === (Pe = ee.live) || void 0 === Pe || !Pe.renderId), Qe, le)[0] : void 0
-            }, ee.packId)
+          children: Rk.packs.map((kk => {
+            var Rk;
+            return (0, Fk.jsx)(Hk, {
+              pack: kk,
+              view: Tk,
+              notice: kk.owner ? (0, ak._)(kk.owner, !(null === (Rk = kk.live) || void 0 === Rk || !Rk.renderId), Uk, ck)[0] : void 0
+            }, kk.packId)
           }))
-        }), null !== Pe && 0 === xe && (0, De.jsx)("div", {
+        }), null !== Rk && 0 === Ak && (0, Fk.jsx)("div", {
           className: "ShaderPackBrowseMessage",
-          children: le(Ae(ye))
+          children: ck(Xk(Qk))
         })]
       })
     }
 
-    function Ae(ee) {
-      return "mine" === ee.section ? "shaderPackListing:noOwnPacks" : (0, ze.A)(ee) ? "general:noResults" : "favourites" === ee.section ? "shaderPackListing:noFavourites" : "general:noResults"
+    function Xk(kk) {
+      return "mine" === kk.section ? "shaderPackListing:noOwnPacks" : (0, ak.C)(kk) ? "general:noResults" : "favourites" === kk.section ? "shaderPackListing:noFavourites" : "general:noResults"
     }
-    var ne = Ne(10189);
-    const Ue = 24,
-      we = {
+    var xk = jk(10078);
+    const Jk = 24,
+      Nk = {
         favourites: "general:favourites",
         mine: "shaderPackListing:mine"
       };
 
-    function Ee() {
-      var ee, Pe, Ne, ye;
+    function vk() {
+      var kk, Rk, jk, Qk;
       const {
-        t: je
-      } = (0, Ze.D)(), Ke = (0, Qe.useNavigatePreserveSearch)(), We = (0, qe.s)(), {
-        userContext: ke,
-        isUserContextUpdating: Je
-      } = (0, Xe.d)(), [Ae, Ee] = (0, ve.j)(), [Te, oe] = (0, ve.f)(), ge = (0, Me.useRef)(!1), [Ge, re] = (0, xe.m)(), Be = (0, ze.L)(Ge), [Ce, fe] = (0, Me.useState)(null !== (ee = Be.searchQuery) && void 0 !== ee ? ee : ""), Ie = (0, Me.useRef)(null), {
-        searchQuery: ie
-      } = Be;
-      (0, Me.useEffect)((() => {
-        fe(null !== ie && void 0 !== ie ? ie : ""), Ie.current && (Ie.current.value = null !== ie && void 0 !== ie ? ie : "")
-      }), [ie]);
-      const [Oe, ce] = (0, Me.useState)(null), [ae, be] = (0, Me.useState)(!1), [eP, PP] = (0, Me.useState)(!1), [NP, MP] = (0, Me.useState)(0), qP = (0, Me.useRef)(0), yP = JSON.stringify(Be), YP = (0, ze.r)();
+        t: nk
+      } = (0, qk.D)(), Kk = (0, Uk.useNavigatePreserveSearch)(), pk = (0, Yk.v)(), {
+        userContext: zk,
+        isUserContextUpdating: Hk
+      } = (0, Bk.d)(), [Xk, vk] = (0, Zk.k)(), [fk, ik] = (0, Zk.i)(), Vk = (0, rk.useRef)(!1), [sk, uk] = (0, Ak.n)(), Pk = (0, ak.H)(sk), [mk, hk] = (0, rk.useState)(null !== (kk = Pk.searchQuery) && void 0 !== kk ? kk : ""), gk = (0, rk.useRef)(null), {
+        searchQuery: ek
+      } = Pk;
+      (0, rk.useEffect)((() => {
+        hk(null !== ek && void 0 !== ek ? ek : ""), gk.current && (gk.current.value = null !== ek && void 0 !== ek ? ek : "")
+      }), [ek]);
+      const [Wk, Ok] = (0, rk.useState)(null), [Mk, kR] = (0, rk.useState)(!1), [RR, jR] = (0, rk.useState)(!1), [rR, YR] = (0, rk.useState)(0), QR = (0, rk.useRef)(0), wR = JSON.stringify(Pk), TR = (0, ak.t)();
 
-      function tP() {
-        null !== YP ? (Ke(YP), de.h.openPage(te.k.SETTINGS, {
-          openSettingsCategory: "fR"
-        })) : Ke("/")
+      function cR() {
+        null !== TR ? (Kk(TR), Ik.g.openPage(Tk.r.SETTINGS, {
+          openSettingsCategory: "ZC"
+        })) : Kk("/")
       }
 
-      function lP(ee) {
-        re((Pe => {
-          (0, ze.ub)(Pe, {
-            ...Be,
+      function yR(kk) {
+        uk((Rk => {
+          (0, ak.jb)(Rk, {
+            ...Pk,
             pageNumber: 1,
-            ...ee
+            ...kk
           })
         }))
       }
 
-      function sP() {
-        const ee = Ce.trim() || null;
-        lP({
-          searchQuery: ee,
-          ...null !== ee && !ge.current && (0, ze.v)(Be) && {
+      function UR() {
+        const kk = mk.trim() || null;
+        yR({
+          searchQuery: kk,
+          ...null !== kk && !Vk.current && (0, ak.x)(Pk) && {
             withFeatures: [],
             withoutFeatures: []
           }
         })
-      }(0, He.c)(tP), (0, ve.b)(), (0, Me.useEffect)((() => {
-        if (Je) return;
-        const ee = ++qP.current,
-          Pe = JSON.parse(yP);
-        be(!0), PP(!1), async function(ee) {
-          if ("mine" === ee.section) return {
+      }(0, bk.e)(cR), (0, Zk.e)(), (0, rk.useEffect)((() => {
+        if (Hk) return;
+        const kk = ++QR.current,
+          Rk = JSON.parse(wR);
+        kR(!0), jR(!1), async function(kk) {
+          if ("mine" === kk.section) return {
             kind: "owned",
-            packs: await Ve.c.getOwnedShaderPacks(ke)
+            packs: await dk.d.getOwnedShaderPacks(zk)
           };
-          const Pe = "favourites" === ee.section,
-            Ne = Pe && (0, ze.v)(ee),
-            Me = await Ve.c.getShaderPacks(ke, {
-              sort: Pe ? ze.h : ee.sort,
-              features: Ne ? [] : ee.withFeatures,
-              withoutFeatures: Ne ? [] : ee.withoutFeatures,
-              searchQuery: ee.searchQuery,
-              pageNumber: ee.pageNumber,
-              pageSize: Ue,
-              onlyFavourites: Pe,
-              banned: (0, ze.z)(ke) ? (0, ze.e)(ee.banned) : void 0
+          const Rk = "favourites" === kk.section,
+            jk = Rk && (0, ak.x)(kk),
+            rk = await dk.d.getShaderPacks(zk, {
+              sort: Rk ? ak.k : kk.sort,
+              features: jk ? [] : kk.withFeatures,
+              withoutFeatures: jk ? [] : kk.withoutFeatures,
+              searchQuery: kk.searchQuery,
+              pageNumber: kk.pageNumber,
+              pageSize: Jk,
+              onlyFavourites: Rk,
+              banned: (0, ak.A)(zk) ? (0, ak.g)(kk.banned) : void 0
             });
           return {
             kind: "listing",
-            page: Me
+            page: rk
           }
-        }(Pe).then((Pe => {
-          qP.current === ee && ce(Pe)
-        })).catch((Pe => {
-          qP.current === ee && (console.error("Failed to get shader packs", Pe), ce(null), PP(!0))
+        }(Rk).then((Rk => {
+          QR.current === kk && Ok(Rk)
+        })).catch((Rk => {
+          QR.current === kk && (console.error("Failed to get shader packs", Rk), Ok(null), jR(!0))
         })).finally((() => {
-          qP.current === ee && be(!1)
+          QR.current === kk && kR(!1)
         }))
-      }), [yP, ke, Je, NP]);
-      const [QP, xP] = (0, Me.useState)(null), RP = null !== (Ne = null === (ye = ("listing" === (null === Oe || void 0 === Oe ? void 0 : Oe.kind) ? Oe.page.results : (null !== (Pe = null === Oe || void 0 === Oe ? void 0 : Oe.packs) && void 0 !== Pe ? Pe : []).flatMap((ee => ee.live ? [ee.live] : [])))[0]) || void 0 === ye ? void 0 : ye.baselineVersion) && void 0 !== Ne ? Ne : null;
-      (0, Me.useEffect)((() => {
-        null !== RP && xP(RP)
-      }), [RP]);
-      const LP = "mine" === Be.section,
-        mP = (0, ze.z)(ke),
-        hP = ee => {
-          "explore" !== Be.section && (ee.stopPropagation(), ee.preventDefault(), lP({
+      }), [wR, zk, Hk, rR]);
+      const [AR, CR] = (0, rk.useState)(null), ER = null !== (jk = null === (Qk = ("listing" === (null === Wk || void 0 === Wk ? void 0 : Wk.kind) ? Wk.page.results : (null !== (Rk = null === Wk || void 0 === Wk ? void 0 : Wk.packs) && void 0 !== Rk ? Rk : []).flatMap((kk => kk.live ? [kk.live] : [])))[0]) || void 0 === Qk ? void 0 : Qk.baselineVersion) && void 0 !== jk ? jk : null;
+      (0, rk.useEffect)((() => {
+        null !== ER && CR(ER)
+      }), [ER]);
+      const GR = "mine" === Pk.section,
+        LR = (0, ak.A)(zk),
+        DR = kk => {
+          "explore" !== Pk.section && (kk.stopPropagation(), kk.preventDefault(), yR({
             section: "explore"
           }))
         };
-      return (0, De.jsxs)("div", {
+      return (0, Fk.jsxs)("div", {
         className: "ShaderPackBrowse AnimFadeIn",
-        children: [(0, De.jsx)(Le.b, {
-          onClick: tP,
-          children: je(null === YP ? "homePage:backToGames" : "shaderPackListing:backToSettings")
-        }), (0, De.jsxs)("div", {
+        children: [(0, Fk.jsx)(Ek.b, {
+          onClick: cR,
+          children: nk(null === TR ? "homePage:backToGames" : "shaderPackListing:backToSettings")
+        }), (0, Fk.jsxs)("div", {
           className: "ShaderPackBrowseHeader",
-          children: [(0, De.jsxs)("div", {
+          children: [(0, Fk.jsxs)("div", {
             className: "ShaderPackBrowseHeaderRow",
-            children: [(0, De.jsx)("h1", {
+            children: [(0, Fk.jsx)("h1", {
               className: "VisuallyHidden",
-              children: je("shaderPackListing:title")
-            }), (0, De.jsxs)("div", {
+              children: nk("shaderPackListing:title")
+            }), (0, Fk.jsxs)("div", {
               className: "ShaderPackBrowseTabs",
-              children: [(0, De.jsx)("div", {
-                className: Ye()("ShaderPackBrowseSort", {
-                  Active: "explore" === Be.section
+              children: [(0, Fk.jsx)("div", {
+                className: wk()("ShaderPackBrowseSort", {
+                  Active: "explore" === Pk.section
                 }),
-                onMouseDownCapture: hP,
-                onTouchEndCapture: hP,
-                children: (0, De.jsx)(me.d, {
-                  options: le.D.map((ee => ({
-                    value: ee,
-                    label: je(ze.nb[ee])
+                onMouseDownCapture: DR,
+                onTouchEndCapture: DR,
+                children: (0, Fk.jsx)(Gk.c, {
+                  options: ck.E.map((kk => ({
+                    value: kk,
+                    label: nk(ak.cb[kk])
                   }))),
-                  value: Be.sort,
-                  onChange: ee => {
-                    lP({
+                  value: Pk.sort,
+                  onChange: kk => {
+                    yR({
                       section: "explore",
-                      sort: ee.value
+                      sort: kk.value
                     })
                   }
                 })
-              }), Object.keys(we).map((ee => (0, De.jsx)(Re.Z, {
-                active: Be.section === ee,
+              }), Object.keys(Nk).map((kk => (0, Fk.jsx)(Ck._, {
+                active: Pk.section === kk,
                 onClick: () => {
-                  lP({
-                    section: ee
+                  yR({
+                    section: kk
                   })
                 },
-                children: je(we[ee])
-              }, ee)))]
-            }), !LP && (0, De.jsx)("div", {
+                children: nk(Nk[kk])
+              }, kk)))]
+            }), !GR && (0, Fk.jsx)("div", {
               className: "ShaderPackBrowseDivider"
-            }), !LP && (0, De.jsxs)("div", {
+            }), !GR && (0, Fk.jsxs)("div", {
               className: "ShaderPackBrowseSearch",
-              children: [(0, De.jsx)("div", {
+              children: [(0, Fk.jsx)("div", {
                 className: "ShaderPackBrowseSearchIcon",
-                children: (0, De.jsx)(se.b, {
+                children: (0, Fk.jsx)(yk.e, {
                   name: "magnifying-glass"
                 })
-              }), (0, De.jsx)(ue.b, {
+              }), (0, Fk.jsx)(Dk.d, {
                 className: "ShaderPackBrowseSearchInput",
-                placeholderText: je("shaderPackListing:searchPlaceholder"),
-                maxLength: le.M,
-                defaultValue: Ce,
-                domRef: Ie,
-                onValueChange: fe,
-                onEnter: sP
-              }), (0, De.jsx)(Re.e, {
-                onClick: sP,
-                children: je("general:search")
+                placeholderText: nk("shaderPackListing:searchPlaceholder"),
+                maxLength: ck.T,
+                defaultValue: mk,
+                domRef: gk,
+                onValueChange: hk,
+                onEnter: UR
+              }), (0, Fk.jsx)(Ck.d, {
+                onClick: UR,
+                children: nk("general:search")
               })]
-            }), !LP && (0, De.jsxs)(Re.Z, {
-              className: Ye()("ShaderPackBrowseFilterToggle", {
-                Open: Te
+            }), !GR && (0, Fk.jsxs)(Ck._, {
+              className: wk()("ShaderPackBrowseFilterToggle", {
+                Open: fk
               }),
-              pressed: Te,
+              pressed: fk,
               onClick: () => {
-                oe(!Te)
+                ik(!fk)
               },
-              children: [je("shaderPackListing:filter"), " ", (0, De.jsx)(se.b, {
-                name: Te ? "angle-up" : "angle-down"
+              children: [nk("shaderPackListing:filter"), " ", (0, Fk.jsx)(yk.e, {
+                name: fk ? "angle-up" : "angle-down"
               })]
-            }), (0, De.jsx)("div", {
+            }), (0, Fk.jsx)("div", {
               className: "ShaderPackBrowseSpace"
-            }), Se.featureFlags.settings.canUseShaderPacks && (0, De.jsxs)(Re.m, {
+            }), Sk.featureFlags.settings.canUseShaderPacks && (0, Fk.jsxs)(Ck.j, {
               onClick: () => {
-                Ke(ze.jb)
+                Kk(ak.ab)
               },
-              children: [(0, De.jsx)(se.b, {
+              children: [(0, Fk.jsx)(yk.e, {
                 name: "upload"
-              }), " ", je("shaderPackListing:publish")]
+              }), " ", nk("shaderPackListing:publish")]
             })]
-          }), !LP && Te && (0, De.jsxs)("div", {
+          }), !GR && fk && (0, Fk.jsxs)("div", {
             className: "ShaderPackBrowseFeatures",
-            children: [ze.F.map((ee => {
-              const Pe = (0, ze.l)(Be, ee),
-                Ne = je(ze.Q[ee]);
-              return (0, De.jsx)(Re.Z, {
-                className: Ye()("ShaderPackBrowseFeature", {
-                  Without: "without" === Pe
+            children: [ak.E.map((kk => {
+              const Rk = (0, ak.m)(Pk, kk),
+                jk = nk(ak.R[kk]);
+              return (0, Fk.jsx)(Ck._, {
+                className: wk()("ShaderPackBrowseFeature", {
+                  Without: "without" === Rk
                 }),
-                active: "with" === Pe,
-                pressed: null !== Pe,
+                active: "with" === Rk,
+                pressed: null !== Rk,
                 onClick: () => {
-                  ge.current = !0, lP((0, ze.tb)(Be, ee))
+                  Vk.current = !0, yR((0, ak.fb)(Pk, kk))
                 },
-                children: (0, De.jsxs)("span", {
+                children: (0, Fk.jsxs)("span", {
                   className: "ShaderPackBrowseFeatureLabel",
-                  children: [(0, De.jsxs)("span", {
+                  children: [(0, Fk.jsxs)("span", {
                     className: "ShaderPackBrowseFeatureReserve",
-                    children: [(0, De.jsx)(se.b, {
+                    children: [(0, Fk.jsx)(yk.e, {
                       name: "check"
-                    }), " ", Ne]
-                  }), (0, De.jsxs)("span", {
-                    children: [null !== Pe && (0, De.jsx)(se.b, {
-                      name: "with" === Pe ? "check" : "xmark"
-                    }), " ", Ne]
+                    }), " ", jk]
+                  }), (0, Fk.jsxs)("span", {
+                    children: [null !== Rk && (0, Fk.jsx)(yk.e, {
+                      name: "with" === Rk ? "check" : "xmark"
+                    }), " ", jk]
                   })]
                 })
-              }, ee)
-            })), mP && (0, De.jsx)(Re.Z, {
-              className: Ye()("ShaderPackBrowseFeature", {
-                Without: "without" === Be.banned
+              }, kk)
+            })), LR && (0, Fk.jsx)(Ck._, {
+              className: wk()("ShaderPackBrowseFeature", {
+                Without: "without" === Pk.banned
               }),
-              active: "with" === Be.banned,
-              pressed: null !== Be.banned,
+              active: "with" === Pk.banned,
+              pressed: null !== Pk.banned,
               onClick: () => {
-                const ee = "without" === Be.banned && !ge.current && (0, ze.v)(Be);
-                lP({
-                  banned: (0, ze.H)(Be.banned),
-                  ...ee && {
+                const kk = "without" === Pk.banned && !Vk.current && (0, ak.x)(Pk);
+                yR({
+                  banned: (0, ak.F)(Pk.banned),
+                  ...kk && {
                     withFeatures: [],
                     withoutFeatures: []
                   }
                 })
               },
-              children: (0, De.jsxs)("span", {
+              children: (0, Fk.jsxs)("span", {
                 className: "ShaderPackBrowseFeatureLabel",
-                children: [(0, De.jsxs)("span", {
+                children: [(0, Fk.jsxs)("span", {
                   className: "ShaderPackBrowseFeatureReserve",
-                  children: [(0, De.jsx)(se.b, {
+                  children: [(0, Fk.jsx)(yk.e, {
                     name: "check"
                   }), " BANNED"]
-                }), (0, De.jsxs)("span", {
-                  children: [null !== Be.banned && (0, De.jsx)(se.b, {
-                    name: "with" === Be.banned ? "check" : "xmark"
+                }), (0, Fk.jsxs)("span", {
+                  children: [null !== Pk.banned && (0, Fk.jsx)(yk.e, {
+                    name: "with" === Pk.banned ? "check" : "xmark"
                   }), " BANNED"]
                 })]
               })
             })]
           })]
-        }), (!LP || null !== QP) && (0, De.jsx)("div", {
+        }), (!GR || null !== AR) && (0, Fk.jsx)("div", {
           className: "ShaderPackBrowseScenes",
-          children: (0, De.jsx)(ne.c, {
-            selected: Ae,
-            onSelect: Ee,
-            imageUrl: ee => null === QP ? null : (0, le.r)(Fe.clientSideServerUrls.s3Url, QP, ee, "thumb")
+          children: (0, Fk.jsx)(xk.c, {
+            selected: Xk,
+            onSelect: vk,
+            imageUrl: kk => null === AR ? null : (0, ck.t)(lk.clientSideServerUrls.s3Url, AR, kk, "thumb")
           })
-        }), (0, De.jsx)(pe, {
-          results: Oe,
-          loading: ae,
-          failed: eP,
+        }), (0, Fk.jsx)(tk, {
+          results: Wk,
+          loading: Mk,
+          failed: RR,
           onRetry: () => {
-            MP((ee => ee + 1))
+            YR((kk => kk + 1))
           },
-          view: Be,
-          previewView: Ae
-        }), "listing" === (null === Oe || void 0 === Oe ? void 0 : Oe.kind) && (0, De.jsx)(he.c, {
+          view: Pk,
+          previewView: Xk
+        }), "listing" === (null === Wk || void 0 === Wk ? void 0 : Wk.kind) && (0, Fk.jsx)(Lk.e, {
           className: "ShaderPackBrowsePagination",
-          page: Oe.page.pageNumber,
-          totalPages: Oe.page.totalPages,
-          onSetPage: ee => {
-            re((Pe => {
-              (0, xe.i)(Pe, ee)
+          page: Wk.page.pageNumber,
+          totalPages: Wk.page.totalPages,
+          onSetPage: kk => {
+            uk((Rk => {
+              (0, Ak.l)(Rk, kk)
             }))
           },
-          getPageHref: function(ee) {
-            const Pe = new URLSearchParams(Ge);
-            (0, xe.i)(Pe, ee);
-            const Ne = Pe.toString();
-            return Ne ? `${We.pathname}?${Ne}` : We.pathname
+          getPageHref: function(kk) {
+            const Rk = new URLSearchParams(sk);
+            (0, Ak.l)(Rk, kk);
+            const jk = Rk.toString();
+            return jk ? `${pk.pathname}?${jk}` : pk.pathname
           }
         })]
       })
     }
   },
-  10177: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => te
+  10064: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Tk
     });
-    var Me = Ne(1373),
-      qe = Ne.n(Me),
-      ye = Ne(1535),
-      Ye = Ne(1411);
+    var rk = jk(1383),
+      Yk = jk.n(rk),
+      Qk = jk(1528),
+      wk = jk(1413);
 
-    function te(ee) {
+    function Tk(kk) {
       let {
-        item: Pe,
-        className: Ne
-      } = ee;
+        item: Rk,
+        className: jk
+      } = kk;
       const {
-        t: Me
-      } = (0, ye.D)();
-      return null === Pe.renderId || Pe.previewsOutdated ? (0, Ye.jsx)("div", {
-        className: qe()("ShaderPackPreviewsNotice", Ne),
-        children: (0, Ye.jsx)("span", {
-          children: Me(null === Pe.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
+        t: rk
+      } = (0, Qk.D)();
+      return null === Rk.renderId || Rk.previewsOutdated ? (0, wk.jsx)("div", {
+        className: Yk()("ShaderPackPreviewsNotice", jk),
+        children: (0, wk.jsx)("span", {
+          children: rk(null === Rk.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
         })
       }) : null
     }
   },
-  10189: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => se
+  10078: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => yk
     });
-    var Me = Ne(1373),
-      qe = Ne.n(Me),
-      ye = Ne(7942),
-      Ye = Ne(1535),
-      te = Ne(7938),
-      le = Ne(1411);
+    var rk = jk(1383),
+      Yk = jk.n(rk),
+      Qk = jk(7891),
+      wk = jk(1528),
+      Tk = jk(7887),
+      ck = jk(1413);
 
-    function se(ee) {
+    function yk(kk) {
       let {
-        selected: Pe,
-        onSelect: Ne,
-        imageUrl: Me
-      } = ee;
+        selected: Rk,
+        onSelect: jk,
+        imageUrl: rk
+      } = kk;
       const {
-        t: se
-      } = (0, Ye.D)();
-      return (0, le.jsx)("div", {
+        t: yk
+      } = (0, wk.D)();
+      return (0, ck.jsx)("div", {
         className: "ShaderPackViewPicker",
-        children: ye.J.map((ee => {
-          const ye = Me(ee);
-          return (0, le.jsxs)("button", {
+        children: Qk.L.map((kk => {
+          const Qk = rk(kk);
+          return (0, ck.jsxs)("button", {
             type: "button",
-            "aria-pressed": ee === Pe,
-            className: qe()("ShaderPackViewOption", {
-              Selected: ee === Pe
+            "aria-pressed": kk === Rk,
+            className: Yk()("ShaderPackViewOption", {
+              Selected: kk === Rk
             }),
             onClick: () => {
-              Ne(ee)
+              jk(kk)
             },
-            children: [null !== ye && (0, le.jsx)("img", {
-              src: ye,
+            children: [null !== Qk && (0, ck.jsx)("img", {
+              src: Qk,
               alt: "",
               loading: "lazy",
               draggable: !1
-            }), (0, le.jsx)("span", {
+            }), (0, ck.jsx)("span", {
               className: "SmallTextBold",
-              children: se(te.pb[ee])
+              children: yk(Tk.eb[kk])
             })]
-          }, ee)
+          }, kk)
         }))
       })
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

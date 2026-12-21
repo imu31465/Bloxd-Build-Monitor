@@ -1,162 +1,162 @@
 export const id = 272;
 export const ids = [272];
 export const modules = {
-  38416: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => se
+  38617: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => yk
     });
-    var Me = Ne(1535),
-      qe = Ne(1874),
-      ye = Ne(5379),
-      Ye = Ne(5643),
-      te = Ne(5531),
-      le = Ne(1411);
+    var rk = jk(1528),
+      Yk = jk(1867),
+      Qk = jk(5358),
+      wk = jk(5580),
+      Tk = jk(5503),
+      ck = jk(1413);
 
-    function se(ee) {
+    function yk(kk) {
       let {
-        children: Pe
-      } = ee;
+        children: Rk
+      } = kk;
       const {
-        t: Ne
-      } = (0, Me.D)();
-      return (0, le.jsxs)(Ye.b, {
+        t: jk
+      } = (0, rk.D)();
+      return (0, ck.jsxs)(wk.c, {
         className: "SocialMenuBox SocialMenuParty",
-        children: [(0, le.jsx)(te.f, {
-          label: (0, le.jsxs)(le.Fragment, {
-            children: [(0, le.jsx)(qe.b, {
+        children: [(0, ck.jsx)(Tk.f, {
+          label: (0, ck.jsxs)(ck.Fragment, {
+            children: [(0, ck.jsx)(Yk.e, {
               name: "user-group"
-            }), " ", Ne("socialBar:party")]
+            }), " ", jk("socialBar:party")]
           })
-        }), (0, le.jsx)(ye.c, {}), Pe]
+        }), (0, ck.jsx)(Qk.c, {}), Rk]
       })
     }
   },
-  38462: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => le,
-      h: () => se,
-      l: () => Qe
+  38659: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => ck,
+      d: () => yk,
+      e: () => Uk
     });
-    var Me = Ne(2072),
-      qe = Ne(449),
-      ye = Ne(1381);
-    const Ye = 60;
-    let te = !1;
+    var rk = jk(2075),
+      Yk = jk(460),
+      Qk = jk(1386);
+    const wk = 60;
+    let Tk = !1;
 
-    function le(ee) {
-      if (!(0, Me.g)(window.location.pathname)) return void ee();
-      let Pe = 0;
-      const Ne = () => {
-        Pe++, (0, Me.g)(window.location.pathname) && Pe < Ye ? requestAnimationFrame(Ne) : ((0, Me.g)(window.location.pathname) && console.warn("Store: its URL stayed after it closed"), requestAnimationFrame(ee))
+    function ck(kk) {
+      if (!(0, rk.m)(window.location.pathname)) return void kk();
+      let Rk = 0;
+      const jk = () => {
+        Rk++, (0, rk.m)(window.location.pathname) && Rk < wk ? requestAnimationFrame(jk) : ((0, rk.m)(window.location.pathname) && console.warn("Store: its URL stayed after it closed"), requestAnimationFrame(kk))
       };
-      requestAnimationFrame(Ne)
+      requestAnimationFrame(jk)
     }
 
-    function se() {
-      te = !0, ye.h.closePage(qe.k.COSMETIC_SHOP)
+    function yk() {
+      Tk = !0, Qk.g.closePage(Yk.r.COSMETIC_SHOP)
     }
 
-    function Qe() {
-      const ee = te;
-      return te = !1, ee
+    function Uk() {
+      const kk = Tk;
+      return Tk = !1, kk
     }
   },
-  38471: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => xe
+  38674: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Ak
     });
-    var Me = Ne(64),
-      qe = Ne(7312),
-      ye = Ne(948),
-      Ye = Ne(4724),
-      te = Ne(1889);
-    const le = 2e3,
-      se = 5e3,
-      Qe = ["pointerdown", "pointermove", "keydown", "wheel", "touchstart", "scroll", "blur", "focus"];
+    var rk = jk(76),
+      Yk = jk(7294),
+      Qk = jk(961),
+      wk = jk(4742),
+      Tk = jk(1888);
+    const ck = 2e3,
+      yk = 5e3,
+      Uk = ["pointerdown", "pointermove", "keydown", "wheel", "touchstart", "scroll", "blur", "focus"];
 
-    function xe(ee) {
-      const Pe = (0, te.v)(),
-        xe = ee && !Pe;
-      (0, Me.useEffect)((() => {
-        if (!xe) return;
-        let ee = null,
-          Pe = null,
-          Me = null;
-        const te = () => !document.hasFocus() || document.activeElement instanceof HTMLIFrameElement || (0, Ye.getBillingClient)().purchaseUnderWay,
-          Re = () => {
-            var Ne;
-            null === (Ne = Me) || void 0 === Ne || Ne(), Me = null, null !== ee && (clearTimeout(ee), ee = null), null !== Pe && (clearTimeout(Pe), Pe = null)
+    function Ak(kk) {
+      const Rk = (0, Tk.z)(),
+        Ak = kk && !Rk;
+      (0, rk.useEffect)((() => {
+        if (!Ak) return;
+        let kk = null,
+          Rk = null,
+          rk = null;
+        const Tk = () => !document.hasFocus() || document.activeElement instanceof HTMLIFrameElement || (0, wk.getBillingClient)().purchaseUnderWay,
+          Ck = () => {
+            var jk;
+            null === (jk = rk) || void 0 === jk || jk(), rk = null, null !== kk && (clearTimeout(kk), kk = null), null !== Rk && (clearTimeout(Rk), Rk = null)
           },
-          Le = () => {
-            (0, qe.k)(!1), (0, qe.j)(!1), Re(), ee = setTimeout((() => {
-              ee = null, Me = (0, ye.d)((() => {
-                Me = null, te() ? Le() : ((0, qe.k)(!0), Pe = setTimeout((() => {
-                  Pe = null, Me = (0, ye.d)((() => {
-                    Me = null, te() ? Le() : (0, qe.j)(!0)
+          Ek = () => {
+            (0, Yk.n)(!1), (0, Yk.m)(!1), Ck(), kk = setTimeout((() => {
+              kk = null, rk = (0, Qk.d)((() => {
+                rk = null, Tk() ? Ek() : ((0, Yk.n)(!0), Rk = setTimeout((() => {
+                  Rk = null, rk = (0, Qk.d)((() => {
+                    rk = null, Tk() ? Ek() : (0, Yk.m)(!0)
                   }))
-                }), se - le), Promise.resolve().then((() => Ne(7308))).then((ee => {
-                  ee.startBackgroundGameSetup()
-                }), (ee => {
-                  console.warn("Background game setup: its chunk failed to load", ee)
+                }), yk - ck), Promise.resolve().then((() => jk(7281))).then((kk => {
+                  kk.startBackgroundGameSetup()
+                }), (kk => {
+                  console.warn("Background game setup: its chunk failed to load", kk)
                 })))
               }))
-            }), le)
+            }), ck)
           };
-        for (const Ne of Qe) window.addEventListener(Ne, Le, {
+        for (const jk of Uk) window.addEventListener(jk, Ek, {
           capture: !0,
           passive: !0
         });
-        return Le(), () => {
-          for (const ee of Qe) window.removeEventListener(ee, Le, {
+        return Ek(), () => {
+          for (const kk of Uk) window.removeEventListener(kk, Ek, {
             capture: !0
           });
-          Re(), (0, qe.k)(!1), (0, qe.j)(!1)
+          Ck(), (0, Yk.n)(!1), (0, Yk.m)(!1)
         }
-      }), [xe])
+      }), [Ak])
     }
   },
-  38399: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => se
+  38606: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => yk
     });
-    var Me = Ne(64),
-      qe = Ne(23),
-      ye = Ne(1535),
-      Ye = Ne(5023),
-      te = Ne(4525),
-      le = Ne(1411);
+    var rk = jk(76),
+      Yk = jk(21),
+      Qk = jk(1528),
+      wk = jk(5029),
+      Tk = jk(4553),
+      ck = jk(1413);
 
-    function se(ee) {
-      var Pe, Ne;
+    function yk(kk) {
+      var Rk, jk;
       let {
-        page: Me
-      } = ee;
+        page: rk
+      } = kk;
       const {
-        t: Ye
-      } = (0, ye.D)(), {
-        gameState: se
-      } = (0, qe.m)(["gameState"]), xe = null === (Pe = (0, te.p)()) || void 0 === Pe || null === (Ne = Pe.pageTitles) || void 0 === Ne ? void 0 : Ne[Me];
-      return void 0 === xe || "inGame" === se ? null : (0, le.jsx)(Qe, {
-        text: Ye(xe)
+        t: wk
+      } = (0, Qk.D)(), {
+        gameState: yk
+      } = (0, Yk.p)(["gameState"]), Ak = null === (Rk = (0, Tk.n)()) || void 0 === Rk || null === (jk = Rk.pageTitles) || void 0 === jk ? void 0 : jk[rk];
+      return void 0 === Ak || "inGame" === yk ? null : (0, ck.jsx)(Uk, {
+        text: wk(Ak)
       })
     }
 
-    function Qe(ee) {
+    function Uk(kk) {
       let {
-        text: Pe
-      } = ee;
-      const Ne = (0, Me.useRef)(null);
-      return (0, Ye.b)(Ne, {
+        text: Rk
+      } = kk;
+      const jk = (0, rk.useRef)(null);
+      return (0, wk.e)(jk, {
         minScale: .7,
         tooLong: "hide"
-      }), (0, le.jsx)("h1", {
-        ref: Ne,
+      }), (0, ck.jsx)("h1", {
+        ref: jk,
         className: "HomeDesignPageTitle",
-        children: Pe
+        children: Rk
       })
     }
   },
-  38408: () => {}
+  38610: () => {}
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

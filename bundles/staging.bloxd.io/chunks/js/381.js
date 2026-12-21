@@ -1,84 +1,84 @@
 export const id = 381;
 export const ids = [381];
 export const modules = {
-  55628: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      _ENVTextureLoader: () => be
+  55884: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      _ENVTextureLoader: () => kR
     });
-    var Me = Ne(43062),
-      qe = Ne(43110),
-      ye = Ne(43127),
-      Ye = Ne(43107),
-      te = Ne(42931),
-      le = Ne(43141),
-      se = (Ne(43234), Ne(43148)),
-      Qe = Ne(43258),
-      xe = Ne(42938),
-      Re = Ne(42948),
-      Le = Ne(43155),
-      me = Ne(43177),
-      he = Ne(43137),
-      ue = Ne(43016),
-      He = Ne(55630);
-    let Xe = (() => {
-        var ee;
-        let Pe, ye, Ye, te, le, Re, ue, Xe, de, Fe, Se, Ze, je, Ke, ze, We, ke = [],
-          De = [],
-          Je = [],
-          ve = [],
-          pe = [],
-          Ae = [],
-          ne = [],
-          Ue = [],
-          we = [],
-          Ee = [],
-          Te = [],
-          oe = [],
-          ge = [],
-          Ge = [],
-          re = [],
-          Be = [],
-          Ce = [],
-          fe = [],
-          Ie = [],
-          ie = [],
-          Oe = [],
-          ce = [],
-          ae = [],
-          be = [],
-          eP = [],
-          PP = [],
-          NP = [],
-          MP = [],
-          qP = [];
-        return ee = class {
+    var rk = jk(43266),
+      Yk = jk(43312),
+      Qk = jk(43326),
+      wk = jk(43307),
+      Tk = jk(43162),
+      ck = jk(43339),
+      yk = (jk(43416), jk(43345)),
+      Uk = jk(43435),
+      Ak = jk(43169),
+      Ck = jk(43181),
+      Ek = jk(43352),
+      Gk = jk(43369),
+      Lk = jk(43336),
+      Dk = jk(43228),
+      bk = jk(55893);
+    let Bk = (() => {
+        var kk;
+        let Rk, Qk, wk, Tk, ck, Ck, Dk, Bk, Ik, lk, Sk, qk, nk, Kk, ak, pk, zk = [],
+          Fk = [],
+          Hk = [],
+          Zk = [],
+          tk = [],
+          Xk = [],
+          xk = [],
+          Jk = [],
+          Nk = [],
+          vk = [],
+          fk = [],
+          ik = [],
+          Vk = [],
+          sk = [],
+          uk = [],
+          Pk = [],
+          mk = [],
+          hk = [],
+          gk = [],
+          ek = [],
+          Wk = [],
+          Ok = [],
+          Mk = [],
+          kR = [],
+          RR = [],
+          jR = [],
+          rR = [],
+          YR = [],
+          QR = [];
+        return kk = class {
           static get ForceGLSL() {
-            return He.d.ForceGLSL
+            return bk.e.ForceGLSL
           }
-          static set ForceGLSL(ee) {
-            He.d.ForceGLSL = ee
+          static set ForceGLSL(kk) {
+            bk.e.ForceGLSL = kk
           }
-          static RegisterShaderCodeProcessing(ee, Pe) {
-            He.d.RegisterShaderCodeProcessing(ee, Pe)
+          static RegisterShaderCodeProcessing(kk, Rk) {
+            bk.e.RegisterShaderCodeProcessing(kk, Rk)
           }
           get name() {
             return this._effectWrapper.name
           }
-          set name(ee) {
-            this._effectWrapper.name = ee
+          set name(kk) {
+            this._effectWrapper.name = kk
           }
           get alphaMode() {
             return this._effectWrapper.alphaMode
           }
-          set alphaMode(ee) {
-            this._effectWrapper.alphaMode = ee
+          set alphaMode(kk) {
+            this._effectWrapper.alphaMode = kk
           }
           get samples() {
             return this._samples
           }
-          set samples(ee) {
-            this._samples = Math.min(ee, this._engine.getCaps().maxMSAASamples), this._textures.forEach((ee => {
-              ee.setSamples(this._samples)
+          set samples(kk) {
+            this._samples = Math.min(kk, this._engine.getCaps().maxMSAASamples), this._textures.forEach((kk => {
+              kk.setSamples(this._samples)
             }))
           }
           get shaderLanguage() {
@@ -87,108 +87,108 @@ export const modules = {
           getEffectName() {
             return this._fragmentUrl
           }
-          set onActivate(ee) {
-            this._onActivateObserver && this.onActivateObservable.remove(this._onActivateObserver), ee && (this._onActivateObserver = this.onActivateObservable.add(ee))
+          set onActivate(kk) {
+            this._onActivateObserver && this.onActivateObservable.remove(this._onActivateObserver), kk && (this._onActivateObserver = this.onActivateObservable.add(kk))
           }
-          set onSizeChanged(ee) {
-            this._onSizeChangedObserver && this.onSizeChangedObservable.remove(this._onSizeChangedObserver), this._onSizeChangedObserver = this.onSizeChangedObservable.add(ee)
+          set onSizeChanged(kk) {
+            this._onSizeChangedObserver && this.onSizeChangedObservable.remove(this._onSizeChangedObserver), this._onSizeChangedObserver = this.onSizeChangedObservable.add(kk)
           }
-          set onApply(ee) {
-            this._onApplyObserver && this.onApplyObservable.remove(this._onApplyObserver), this._onApplyObserver = this.onApplyObservable.add(ee)
+          set onApply(kk) {
+            this._onApplyObserver && this.onApplyObservable.remove(this._onApplyObserver), this._onApplyObserver = this.onApplyObservable.add(kk)
           }
-          set onBeforeRender(ee) {
-            this._onBeforeRenderObserver && this.onBeforeRenderObservable.remove(this._onBeforeRenderObserver), this._onBeforeRenderObserver = this.onBeforeRenderObservable.add(ee)
+          set onBeforeRender(kk) {
+            this._onBeforeRenderObserver && this.onBeforeRenderObservable.remove(this._onBeforeRenderObserver), this._onBeforeRenderObserver = this.onBeforeRenderObservable.add(kk)
           }
-          set onAfterRender(ee) {
-            this._onAfterRenderObserver && this.onAfterRenderObservable.remove(this._onAfterRenderObserver), this._onAfterRenderObserver = this.onAfterRenderObservable.add(ee)
+          set onAfterRender(kk) {
+            this._onAfterRenderObserver && this.onAfterRenderObservable.remove(this._onAfterRenderObserver), this._onAfterRenderObserver = this.onAfterRenderObservable.add(kk)
           }
           get inputTexture() {
             return this._textures.data[this._currentRenderTextureInd]
           }
-          set inputTexture(ee) {
-            this._forcedOutputTexture = ee
+          set inputTexture(kk) {
+            this._forcedOutputTexture = kk
           }
           restoreDefaultInputTexture() {
             this._forcedOutputTexture && (this._forcedOutputTexture = null, this.markTextureDirty())
           }
           getCamera() {
-            return this.oNe
+            return this.Rrk
           }
           get texelSize() {
-            return this._shareOutputWithPostProcess ? this._shareOutputWithPostProcess.texelSize : (this._forcedOutputTexture && this._texelSize.gNe(1 / this._forcedOutputTexture.width, 1 / this._forcedOutputTexture.height), this._texelSize)
+            return this._shareOutputWithPostProcess ? this._shareOutputWithPostProcess.texelSize : (this._forcedOutputTexture && this._texelSize.jrk(1 / this._forcedOutputTexture.width, 1 / this._forcedOutputTexture.height), this._texelSize)
           }
-          constructor(Pe, Ne, Me, ye, Ye, te) {
-            let le = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 1,
-              Re = arguments.length > 7 ? arguments[7] : void 0,
-              Le = arguments.length > 8 ? arguments[8] : void 0,
-              me = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
-              he = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0,
-              ue = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : "postprocess",
-              Xe = arguments.length > 12 ? arguments[12] : void 0,
-              de = arguments.length > 13 && void 0 !== arguments[13] && arguments[13],
-              Fe = arguments.length > 14 && void 0 !== arguments[14] ? arguments[14] : 5,
-              Se = arguments.length > 15 ? arguments[15] : void 0,
-              Ze = arguments.length > 16 ? arguments[16] : void 0;
-            this._parentContainer = ((0, se.l)(this, ke), null), this.uniqueId = (0, se.l)(this, De, void 0), this.width = ((0, se.l)(this, Je), (0, se.l)(this, ve, -1)), this.height = ((0, se.l)(this, pe), (0, se.l)(this, Ae, -1)), this.nodeMaterialSource = ((0, se.l)(this, ne), null), this._outputTexture = null, this.renderTargetSamplingMode = (0, se.l)(this, Ue, void 0), this.clearColor = ((0, se.l)(this, we), (0, se.l)(this, Ee, void 0)), this.autoClear = ((0, se.l)(this, Te), (0, se.l)(this, oe, !0)), this.forceAutoClearInAlphaMode = ((0, se.l)(this, ge), (0, se.l)(this, Ge, !1)), this.alphaConstants = ((0, se.l)(this, re), (0, se.l)(this, Be, void 0)), this.animations = ((0, se.l)(this, Ce), []), this.enablePixelPerfectMode = (0, se.l)(this, fe, !1), this.forceFullscreenViewport = ((0, se.l)(this, Ie), (0, se.l)(this, ie, !0)), this.inspectableCustomProperties = (0, se.l)(this, Oe), this.scaleMode = (0, se.l)(this, ce, 1), this.alwaysForcePOT = ((0, se.l)(this, ae), (0, se.l)(this, be, !1)), this._samples = ((0, se.l)(this, eP), (0, se.l)(this, PP, 1)), this.adaptScaleToCurrentViewport = ((0, se.l)(this, NP), (0, se.l)(this, MP, !1)), this.doNotSerialize = ((0, se.l)(this, qP), !1), this._webGPUReady = !1, this._reusable = !1, this._renderId = 0, this.externalTextureSamplerBinding = !1, this._textures = new Qe.d(2), this._textureCache = [], this._currentRenderTextureInd = 0, this._scaleRatio = new qe.o(1, 1), this._texelSize = qe.o.Zero(), this.onActivateObservable = new xe.b, this.onSizeChangedObservable = new xe.b, this.onApplyObservable = new xe.b, this.onBeforeRenderObservable = new xe.b, this.onAfterRenderObservable = new xe.b, this.K8 = new xe.b, Ve();
-            let je, Ke = 1,
-              ze = null;
-            if (Me && !Array.isArray(Me)) {
-              const ee = Me;
-              Me = ee.uniforms ?? null, ye = ee.samplers ?? null, Ke = ee.size ?? 1, te = ee.camera ?? null, le = ee.samplingMode ?? 1, Re = ee.engine, Le = ee.reusable, me = Array.isArray(ee.defines) ? ee.defines.join("\n") : ee.defines ?? null, he = ee.textureType ?? 0, ue = ee.vertexUrl ?? "postprocess", Xe = ee.indexParameters, de = ee.blockCompilation ?? !1, Fe = ee.textureFormat ?? 5, Se = ee.shaderLanguage ?? 0, ze = ee.uniformBuffers ?? null, Ze = ee.extraInitializations, je = ee.effectWrapper
-            } else Ye && (Ke = "number" === typeof Ye ? Ye : {
-              width: Ye.width,
-              height: Ye.height
+          constructor(Rk, jk, rk, Qk, wk, Tk) {
+            let ck = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 1,
+              Ck = arguments.length > 7 ? arguments[7] : void 0,
+              Ek = arguments.length > 8 ? arguments[8] : void 0,
+              Gk = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
+              Lk = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0,
+              Dk = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : "postprocess",
+              Bk = arguments.length > 12 ? arguments[12] : void 0,
+              Ik = arguments.length > 13 && void 0 !== arguments[13] && arguments[13],
+              lk = arguments.length > 14 && void 0 !== arguments[14] ? arguments[14] : 5,
+              Sk = arguments.length > 15 ? arguments[15] : void 0,
+              qk = arguments.length > 16 ? arguments[16] : void 0;
+            this._parentContainer = ((0, yk.j)(this, zk), null), this.uniqueId = (0, yk.j)(this, Fk, void 0), this.width = ((0, yk.j)(this, Hk), (0, yk.j)(this, Zk, -1)), this.height = ((0, yk.j)(this, tk), (0, yk.j)(this, Xk, -1)), this.nodeMaterialSource = ((0, yk.j)(this, xk), null), this._outputTexture = null, this.renderTargetSamplingMode = (0, yk.j)(this, Jk, void 0), this.clearColor = ((0, yk.j)(this, Nk), (0, yk.j)(this, vk, void 0)), this.autoClear = ((0, yk.j)(this, fk), (0, yk.j)(this, ik, !0)), this.forceAutoClearInAlphaMode = ((0, yk.j)(this, Vk), (0, yk.j)(this, sk, !1)), this.alphaConstants = ((0, yk.j)(this, uk), (0, yk.j)(this, Pk, void 0)), this.animations = ((0, yk.j)(this, mk), []), this.enablePixelPerfectMode = (0, yk.j)(this, hk, !1), this.forceFullscreenViewport = ((0, yk.j)(this, gk), (0, yk.j)(this, ek, !0)), this.inspectableCustomProperties = (0, yk.j)(this, Wk), this.scaleMode = (0, yk.j)(this, Ok, 1), this.alwaysForcePOT = ((0, yk.j)(this, Mk), (0, yk.j)(this, kR, !1)), this._samples = ((0, yk.j)(this, RR), (0, yk.j)(this, jR, 1)), this.adaptScaleToCurrentViewport = ((0, yk.j)(this, rR), (0, yk.j)(this, YR, !1)), this.doNotSerialize = ((0, yk.j)(this, QR), !1), this._webGPUReady = !1, this._reusable = !1, this._renderId = 0, this.externalTextureSamplerBinding = !1, this._textures = new Uk.i(2), this._textureCache = [], this._currentRenderTextureInd = 0, this._scaleRatio = new Yk.n(1, 1), this._texelSize = Yk.n.Zero(), this.onActivateObservable = new Ak.e, this.onSizeChangedObservable = new Ak.e, this.onApplyObservable = new Ak.e, this.onBeforeRenderObservable = new Ak.e, this.onAfterRenderObservable = new Ak.e, this.H6 = new Ak.e, dk();
+            let nk, Kk = 1,
+              ak = null;
+            if (rk && !Array.isArray(rk)) {
+              const kk = rk;
+              rk = kk.uniforms ?? null, Qk = kk.samplers ?? null, Kk = kk.size ?? 1, Tk = kk.camera ?? null, ck = kk.samplingMode ?? 1, Ck = kk.engine, Ek = kk.reusable, Gk = Array.isArray(kk.defines) ? kk.defines.join("\n") : kk.defines ?? null, Lk = kk.textureType ?? 0, Dk = kk.vertexUrl ?? "postprocess", Bk = kk.indexParameters, Ik = kk.blockCompilation ?? !1, lk = kk.textureFormat ?? 5, Sk = kk.shaderLanguage ?? 0, ak = kk.uniformBuffers ?? null, qk = kk.extraInitializations, nk = kk.effectWrapper
+            } else wk && (Kk = "number" === typeof wk ? wk : {
+              width: wk.width,
+              height: wk.height
             });
-            if (this._useExistingThinPostProcess = !!je, this._effectWrapper = je ?? new He.d({
-                name: Pe,
+            if (this._useExistingThinPostProcess = !!nk, this._effectWrapper = nk ?? new bk.e({
+                name: Rk,
                 useShaderStore: !0,
                 useAsPostProcess: !0,
-                fragmentShader: Ne,
-                engine: Re || te?.W4().IH(),
-                uniforms: Me,
-                samplers: ye,
-                uniformBuffers: ze,
-                defines: me,
-                vertexUrl: ue,
-                indexParameters: Xe,
+                fragmentShader: jk,
+                engine: Ck || Tk?.e_().YB(),
+                uniforms: rk,
+                samplers: Qk,
+                uniformBuffers: ak,
+                defines: Gk,
+                vertexUrl: Dk,
+                indexParameters: Bk,
                 blockCompilation: !0,
-                shaderLanguage: Se,
+                shaderLanguage: Sk,
                 extraInitializations: void 0
-              }), this.name = Pe, this.onEffectCreatedObservable = this._effectWrapper.onEffectCreatedObservable, null != te ? (this.oNe = te, this._scene = te.W4(), te.attachPostProcess(this), this._engine = this._scene.IH(), this._scene.addPostProcess(this), this.uniqueId = this._scene.getUniqueId()) : Re && (this._engine = Re, this._engine.postProcesses.push(this)), this._options = Ke, this.renderTargetSamplingMode = le || 1, this._reusable = Le || !1, this._textureType = he, this._textureFormat = Fe, this._shaderLanguage = Se || 0, this._samplers = ye || [], -1 === this._samplers.indexOf("textureSampler") && this._samplers.push("textureSampler"), this._fragmentUrl = Ne, this._vertexUrl = ue, this._parameters = Me || [], -1 === this._parameters.indexOf("scale") && this._parameters.push("scale"), this._uniformBuffers = ze || [], this._indexParameters = Xe, !this._useExistingThinPostProcess) {
+              }), this.name = Rk, this.onEffectCreatedObservable = this._effectWrapper.onEffectCreatedObservable, null != Tk ? (this.Rrk = Tk, this._scene = Tk.e_(), Tk.attachPostProcess(this), this._engine = this._scene.YB(), this._scene.addPostProcess(this), this.uniqueId = this._scene.getUniqueId()) : Ck && (this._engine = Ck, this._engine.postProcesses.push(this)), this._options = Kk, this.renderTargetSamplingMode = ck || 1, this._reusable = Ek || !1, this._textureType = Lk, this._textureFormat = lk, this._shaderLanguage = Sk || 0, this._samplers = Qk || [], -1 === this._samplers.indexOf("textureSampler") && this._samplers.push("textureSampler"), this._fragmentUrl = jk, this._vertexUrl = Dk, this._parameters = rk || [], -1 === this._parameters.indexOf("scale") && this._parameters.push("scale"), this._uniformBuffers = ak || [], this._indexParameters = Bk, !this._useExistingThinPostProcess) {
               this._webGPUReady = 1 === this._shaderLanguage;
-              const Pe = [];
-              this._gatherImports(this._engine.isWebGPU && !ee.ForceGLSL, Pe), this._effectWrapper._webGPUReady = this._webGPUReady, this._effectWrapper._postConstructor(de, me, Ze, Pe)
+              const Rk = [];
+              this._gatherImports(this._engine.isWebGPU && !kk.ForceGLSL, Rk), this._effectWrapper._webGPUReady = this._webGPUReady, this._effectWrapper._postConstructor(Ik, Gk, qk, Rk)
             }
           }
           _gatherImports() {
-            let ee = arguments.length > 1 ? arguments[1] : void 0;
-            arguments.length > 0 && void 0 !== arguments[0] && arguments[0] && this._webGPUReady ? ee.push(Promise.all([Ne.e(413).then((() => Ne(66636)))])) : ee.push(Promise.all([Ne.e(414).then((() => Ne(66644)))]))
+            let kk = arguments.length > 1 ? arguments[1] : void 0;
+            arguments.length > 0 && void 0 !== arguments[0] && arguments[0] && this._webGPUReady ? kk.push(Promise.all([jk.e(413).then((() => jk(66940)))])) : kk.push(Promise.all([jk.e(414).then((() => jk(66944)))]))
           }
           getClassName() {
             return "PostProcess"
           }
-          IH() {
+          YB() {
             return this._engine
           }
           getEffect() {
             return this._effectWrapper.drawWrapper.effect
           }
-          shareOutputWith(ee) {
-            return this._disposeTextures(), this._shareOutputWithPostProcess = ee, this
+          shareOutputWith(kk) {
+            return this._disposeTextures(), this._shareOutputWithPostProcess = kk, this
           }
           useOwnOutput() {
-            0 == this._textures.length && (this._textures = new Qe.d(2)), this._shareOutputWithPostProcess = null
+            0 == this._textures.length && (this._textures = new Uk.i(2)), this._shareOutputWithPostProcess = null
           }
           updateEffect() {
-            let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-              Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-              Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-              Me = arguments.length > 3 ? arguments[3] : void 0,
-              qe = arguments.length > 4 ? arguments[4] : void 0,
-              ye = arguments.length > 5 ? arguments[5] : void 0,
-              Ye = arguments.length > 6 ? arguments[6] : void 0,
-              te = arguments.length > 7 ? arguments[7] : void 0;
-            this._effectWrapper.updateEffect(ee, Pe, Ne, Me, qe, ye, Ye, te), this._postProcessDefines = Array.isArray(this._effectWrapper.options.defines) ? this._effectWrapper.options.defines.join("\n") : this._effectWrapper.options.defines
+            let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+              Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+              jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+              rk = arguments.length > 3 ? arguments[3] : void 0,
+              Yk = arguments.length > 4 ? arguments[4] : void 0,
+              Qk = arguments.length > 5 ? arguments[5] : void 0,
+              wk = arguments.length > 6 ? arguments[6] : void 0,
+              Tk = arguments.length > 7 ? arguments[7] : void 0;
+            this._effectWrapper.updateEffect(kk, Rk, jk, rk, Yk, Qk, wk, Tk), this._postProcessDefines = Array.isArray(this._effectWrapper.options.defines) ? this._effectWrapper.options.defines.join("\n") : this._effectWrapper.options.defines
           }
           isReusable() {
             return this._reusable
@@ -196,93 +196,93 @@ export const modules = {
           markTextureDirty() {
             this.width = -1
           }
-          _createRenderTargetTexture(ee, Pe) {
-            let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-            for (let qe = 0; qe < this._textureCache.length; qe++)
-              if (this._textureCache[qe].texture.width === ee.width && this._textureCache[qe].texture.height === ee.height && this._textureCache[qe].postProcessChannel === Ne && this._textureCache[qe].texture._generateDepthBuffer === Pe.generateDepthBuffer && this._textureCache[qe].texture.samples === Pe.samples) return this._textureCache[qe].texture;
-            const Me = this._engine.createRenderTargetTexture(ee, Pe);
+          _createRenderTargetTexture(kk, Rk) {
+            let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+            for (let Yk = 0; Yk < this._textureCache.length; Yk++)
+              if (this._textureCache[Yk].texture.width === kk.width && this._textureCache[Yk].texture.height === kk.height && this._textureCache[Yk].postProcessChannel === jk && this._textureCache[Yk].texture._generateDepthBuffer === Rk.generateDepthBuffer && this._textureCache[Yk].texture.samples === Rk.samples) return this._textureCache[Yk].texture;
+            const rk = this._engine.createRenderTargetTexture(kk, Rk);
             return this._textureCache.push({
-              texture: Me,
-              postProcessChannel: Ne,
+              texture: rk,
+              postProcessChannel: jk,
               lastUsedRenderId: -1
-            }), Me
+            }), rk
           }
           _flushTextureCache() {
-            const ee = this._renderId;
-            for (let Pe = this._textureCache.length - 1; Pe >= 0; Pe--)
-              if (ee - this._textureCache[Pe].lastUsedRenderId > 100) {
-                let ee = !1;
-                for (let Ne = 0; Ne < this._textures.length; Ne++)
-                  if (this._textures.data[Ne] === this._textureCache[Pe].texture) {
-                    ee = !0;
+            const kk = this._renderId;
+            for (let Rk = this._textureCache.length - 1; Rk >= 0; Rk--)
+              if (kk - this._textureCache[Rk].lastUsedRenderId > 100) {
+                let kk = !1;
+                for (let jk = 0; jk < this._textures.length; jk++)
+                  if (this._textures.data[jk] === this._textureCache[Rk].texture) {
+                    kk = !0;
                     break
-                  } ee || (this._textureCache[Pe].texture.dispose(), this._textureCache.splice(Pe, 1))
+                  } kk || (this._textureCache[Rk].texture.dispose(), this._textureCache.splice(Rk, 1))
               }
           }
-          resize(ee, Pe) {
-            let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-              Me = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-              qe = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-            this._textures.length > 0 && this._textures.reset(), this.width = ee, this.height = Pe;
-            let ye = null;
-            if (Ne)
-              for (let le = 0; le < Ne._postProcesses.length; le++)
-                if (null !== Ne._postProcesses[le]) {
-                  ye = Ne._postProcesses[le];
+          resize(kk, Rk) {
+            let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+              rk = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              Yk = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+            this._textures.length > 0 && this._textures.reset(), this.width = kk, this.height = Rk;
+            let Qk = null;
+            if (jk)
+              for (let ck = 0; ck < jk._postProcesses.length; ck++)
+                if (null !== jk._postProcesses[ck]) {
+                  Qk = jk._postProcesses[ck];
                   break
-                } const Ye = {
+                } const wk = {
                 width: this.width,
                 height: this.height
               },
-              te = {
-                generateMipMaps: Me,
-                generateDepthBuffer: qe || ye === this,
-                generateStencilBuffer: (qe || ye === this) && this._engine.isStencilEnable,
+              Tk = {
+                generateMipMaps: rk,
+                generateDepthBuffer: Yk || Qk === this,
+                generateStencilBuffer: (Yk || Qk === this) && this._engine.isStencilEnable,
                 samplingMode: this.renderTargetSamplingMode,
                 type: this._textureType,
                 format: this._textureFormat,
                 samples: this._samples,
                 label: "PostProcessRTT-" + this.name
               };
-            this._textures.push(this._createRenderTargetTexture(Ye, te, 0)), this._reusable && this._textures.push(this._createRenderTargetTexture(Ye, te, 1)), this._texelSize.gNe(1 / this.width, 1 / this.height), this.onSizeChangedObservable.notifyObservers(this)
+            this._textures.push(this._createRenderTargetTexture(wk, Tk, 0)), this._reusable && this._textures.push(this._createRenderTargetTexture(wk, Tk, 1)), this._texelSize.jrk(1 / this.width, 1 / this.height), this.onSizeChangedObservable.notifyObservers(this)
           }
           _getTarget() {
-            let ee;
-            if (this._shareOutputWithPostProcess) ee = this._shareOutputWithPostProcess.inputTexture;
-            else if (this._forcedOutputTexture) ee = this._forcedOutputTexture, this.width = this._forcedOutputTexture.width, this.height = this._forcedOutputTexture.height;
+            let kk;
+            if (this._shareOutputWithPostProcess) kk = this._shareOutputWithPostProcess.inputTexture;
+            else if (this._forcedOutputTexture) kk = this._forcedOutputTexture, this.width = this._forcedOutputTexture.width, this.height = this._forcedOutputTexture.height;
             else {
-              let Pe;
-              ee = this.inputTexture;
-              for (let Ne = 0; Ne < this._textureCache.length; Ne++)
-                if (this._textureCache[Ne].texture === ee) {
-                  Pe = this._textureCache[Ne];
+              let Rk;
+              kk = this.inputTexture;
+              for (let jk = 0; jk < this._textureCache.length; jk++)
+                if (this._textureCache[jk].texture === kk) {
+                  Rk = this._textureCache[jk];
                   break
-                } Pe && (Pe.lastUsedRenderId = this._renderId)
+                } Rk && (Rk.lastUsedRenderId = this._renderId)
             }
-            return ee
+            return kk
           }
-          activate(ee) {
-            let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-              Ne = arguments.length > 2 ? arguments[2] : void 0;
-            const qe = null === ee || void 0 !== ee.cameraRigMode ? ee || this.oNe : null,
-              ye = qe?.W4() ?? ee,
-              Ye = ye.IH(),
-              te = Ye.getCaps().maxTextureSize,
-              le = (Pe ? Pe.width : this._engine.getRenderWidth(!0)) * this._options | 0,
-              se = (Pe ? Pe.height : this._engine.getRenderHeight(!0)) * this._options | 0;
-            let Qe = this._options.width || le,
-              xe = this._options.height || se;
-            const Re = 7 !== this.renderTargetSamplingMode && 1 !== this.renderTargetSamplingMode && 2 !== this.renderTargetSamplingMode;
-            let Le = null;
+          activate(kk) {
+            let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+              jk = arguments.length > 2 ? arguments[2] : void 0;
+            const Yk = null === kk || void 0 !== kk.cameraRigMode ? kk || this.Rrk : null,
+              Qk = Yk?.e_() ?? kk,
+              wk = Qk.YB(),
+              Tk = wk.getCaps().maxTextureSize,
+              ck = (Rk ? Rk.width : this._engine.getRenderWidth(!0)) * this._options | 0,
+              yk = (Rk ? Rk.height : this._engine.getRenderHeight(!0)) * this._options | 0;
+            let Uk = this._options.width || ck,
+              Ak = this._options.height || yk;
+            const Ck = 7 !== this.renderTargetSamplingMode && 1 !== this.renderTargetSamplingMode && 2 !== this.renderTargetSamplingMode;
+            let Ek = null;
             if (!this._shareOutputWithPostProcess && !this._forcedOutputTexture) {
               if (this.adaptScaleToCurrentViewport) {
-                const ee = Ye.currentViewport;
-                ee && (Qe *= ee.width, xe *= ee.height)
-              }(Re || this.alwaysForcePOT) && (this._options.width || (Qe = Ye.needPOTTextures ? (0, Me.g)(Qe, te, this.scaleMode) : Qe), this._options.height || (xe = Ye.needPOTTextures ? (0, Me.g)(xe, te, this.scaleMode) : xe)), this.width === Qe && this.height === xe && (Le = this._getTarget()) || this.resize(Qe, xe, qe, Re, Ne), this._textures.forEach((ee => {
-                ee.samples !== this.samples && this._engine.updateRenderTargetTextureSampleCount(ee, this.samples)
+                const kk = wk.currentViewport;
+                kk && (Uk *= kk.width, Ak *= kk.height)
+              }(Ck || this.alwaysForcePOT) && (this._options.width || (Uk = wk.needPOTTextures ? (0, rk.g)(Uk, Tk, this.scaleMode) : Uk), this._options.height || (Ak = wk.needPOTTextures ? (0, rk.g)(Ak, Tk, this.scaleMode) : Ak)), this.width === Uk && this.height === Ak && (Ek = this._getTarget()) || this.resize(Uk, Ak, Yk, Ck, jk), this._textures.forEach((kk => {
+                kk.samples !== this.samples && this._engine.updateRenderTargetTextureSampleCount(kk, this.samples)
               })), this._flushTextureCache(), this._renderId++
             }
-            return Le || (Le = this._getTarget()), this.enablePixelPerfectMode ? (this._scaleRatio.gNe(le / Qe, se / xe), this._engine.bindFramebuffer(Le, 0, le, se, this.forceFullscreenViewport)) : (this._scaleRatio.gNe(1, 1), this._engine.bindFramebuffer(Le, 0, void 0, void 0, this.forceFullscreenViewport)), this._engine._debugInsertMarker?.(`post process ${this.name} input`), this.onActivateObservable.notifyObservers(qe), this.autoClear && (0 === this.alphaMode || this.forceAutoClearInAlphaMode) && this._engine.clear(this.clearColor ? this.clearColor : ye.clearColor, ye._allowPostProcessClearColor, !0, !0), this._reusable && (this._currentRenderTextureInd = (this._currentRenderTextureInd + 1) % 2), Le
+            return Ek || (Ek = this._getTarget()), this.enablePixelPerfectMode ? (this._scaleRatio.jrk(ck / Uk, yk / Ak), this._engine.bindFramebuffer(Ek, 0, ck, yk, this.forceFullscreenViewport)) : (this._scaleRatio.jrk(1, 1), this._engine.bindFramebuffer(Ek, 0, void 0, void 0, this.forceFullscreenViewport)), this._engine._debugInsertMarker?.(`post process ${this.name} input`), this.onActivateObservable.notifyObservers(Yk), this.autoClear && (0 === this.alphaMode || this.forceAutoClearInAlphaMode) && this._engine.clear(this.clearColor ? this.clearColor : Qk.clearColor, Qk._allowPostProcessClearColor, !0, !0), this._reusable && (this._currentRenderTextureInd = (this._currentRenderTextureInd + 1) % 2), Ek
           }
           get isSupported() {
             return this._effectWrapper.drawWrapper.effect.isSupported
@@ -295,313 +295,313 @@ export const modules = {
           }
           apply() {
             if (!this._effectWrapper.isReady()) return null;
-            let ee;
-            return this._engine.enableEffect(this._effectWrapper.drawWrapper), this._engine.setState(!1), this._engine.setDepthBuffer(!1), this._engine.setDepthWrite(!1), this.alphaConstants && this.IH().setAlphaConstants(this.alphaConstants.r, this.alphaConstants.g, this.alphaConstants.b, this.alphaConstants.a), this._engine.setAlphaMode(this.alphaMode), ee = this._shareOutputWithPostProcess ? this._shareOutputWithPostProcess.inputTexture : this._forcedOutputTexture ? this._forcedOutputTexture : this.inputTexture, this.externalTextureSamplerBinding || this._effectWrapper.drawWrapper.effect._bindTexture("textureSampler", ee?.texture), this._effectWrapper.drawWrapper.effect.setVector2("scale", this._scaleRatio), this.onApplyObservable.notifyObservers(this._effectWrapper.drawWrapper.effect), this._effectWrapper.bind(!0), this._effectWrapper.drawWrapper.effect
+            let kk;
+            return this._engine.enableEffect(this._effectWrapper.drawWrapper), this._engine.setState(!1), this._engine.setDepthBuffer(!1), this._engine.setDepthWrite(!1), this.alphaConstants && this.YB().setAlphaConstants(this.alphaConstants.r, this.alphaConstants.g, this.alphaConstants.b, this.alphaConstants.a), this._engine.setAlphaMode(this.alphaMode), kk = this._shareOutputWithPostProcess ? this._shareOutputWithPostProcess.inputTexture : this._forcedOutputTexture ? this._forcedOutputTexture : this.inputTexture, this.externalTextureSamplerBinding || this._effectWrapper.drawWrapper.effect._bindTexture("textureSampler", kk?.texture), this._effectWrapper.drawWrapper.effect.setVector2("scale", this._scaleRatio), this.onApplyObservable.notifyObservers(this._effectWrapper.drawWrapper.effect), this._effectWrapper.bind(!0), this._effectWrapper.drawWrapper.effect
           }
           _disposeTextures() {
             this._shareOutputWithPostProcess || this._forcedOutputTexture ? this._disposeTextureCache() : (this._disposeTextureCache(), this._textures.dispose())
           }
           _disposeTextureCache() {
-            for (let ee = this._textureCache.length - 1; ee >= 0; ee--) this._textureCache[ee].texture.dispose();
+            for (let kk = this._textureCache.length - 1; kk >= 0; kk--) this._textureCache[kk].texture.dispose();
             this._textureCache.length = 0
           }
-          setPrePassRenderer(ee) {
-            return !!this._prePassEffectConfiguration && (this._prePassEffectConfiguration = ee.addEffectConfiguration(this._prePassEffectConfiguration), this._prePassEffectConfiguration.enabled = !0, !0)
+          setPrePassRenderer(kk) {
+            return !!this._prePassEffectConfiguration && (this._prePassEffectConfiguration = kk.addEffectConfiguration(this._prePassEffectConfiguration), this._prePassEffectConfiguration.enabled = !0, !0)
           }
-          dispose(ee) {
-            let Pe;
-            if (ee = ee || this.oNe, this._useExistingThinPostProcess || this._effectWrapper.dispose(), this._disposeTextures(), this._scene && this._scene.removePostProcess(this), this._parentContainer && (Pe = this._parentContainer.postProcesses.indexOf(this), Pe > -1 && this._parentContainer.postProcesses.splice(Pe, 1), this._parentContainer = null), Pe = this._engine.postProcesses.indexOf(this), -1 !== Pe && this._engine.postProcesses.splice(Pe, 1), this.K8.notifyObservers(), ee) {
-              if (ee.detachPostProcess(this), Pe = ee._postProcesses.indexOf(this), 0 === Pe && ee._postProcesses.length > 0) {
-                const ee = this.oNe._getFirstPostProcess();
-                ee && ee.markTextureDirty()
+          dispose(kk) {
+            let Rk;
+            if (kk = kk || this.Rrk, this._useExistingThinPostProcess || this._effectWrapper.dispose(), this._disposeTextures(), this._scene && this._scene.removePostProcess(this), this._parentContainer && (Rk = this._parentContainer.postProcesses.indexOf(this), Rk > -1 && this._parentContainer.postProcesses.splice(Rk, 1), this._parentContainer = null), Rk = this._engine.postProcesses.indexOf(this), -1 !== Rk && this._engine.postProcesses.splice(Rk, 1), this.H6.notifyObservers(), kk) {
+              if (kk.detachPostProcess(this), Rk = kk._postProcesses.indexOf(this), 0 === Rk && kk._postProcesses.length > 0) {
+                const kk = this.Rrk._getFirstPostProcess();
+                kk && kk.markTextureDirty()
               }
               this.onActivateObservable.clear(), this.onAfterRenderObservable.clear(), this.onApplyObservable.clear(), this.onBeforeRenderObservable.clear(), this.onSizeChangedObservable.clear(), this.onEffectCreatedObservable.clear()
             }
           }
           serialize() {
-            const ee = me.e.Serialize(this),
-              Pe = this.getCamera() || this._scene && this._scene.activeCamera;
-            return ee.customType = "BABYLON." + this.getClassName(), ee.cameraId = Pe ? Pe.id : null, ee.reusable = this._reusable, ee.textureType = this._textureType, ee.fragmentUrl = this._fragmentUrl, ee.parameters = this._parameters, ee.samplers = this._samplers, ee.uniformBuffers = this._uniformBuffers, ee.options = this._options, ee.defines = this._postProcessDefines, ee.textureFormat = this._textureFormat, ee.vertexUrl = this._vertexUrl, ee.indexParameters = this._indexParameters, ee
+            const kk = Gk.d.Serialize(this),
+              Rk = this.getCamera() || this._scene && this._scene.activeCamera;
+            return kk.customType = "BABYLON." + this.getClassName(), kk.cameraId = Rk ? Rk.id : null, kk.reusable = this._reusable, kk.textureType = this._textureType, kk.fragmentUrl = this._fragmentUrl, kk.parameters = this._parameters, kk.samplers = this._samplers, kk.uniformBuffers = this._uniformBuffers, kk.options = this._options, kk.defines = this._postProcessDefines, kk.textureFormat = this._textureFormat, kk.vertexUrl = this._vertexUrl, kk.indexParameters = this._indexParameters, kk
           }
           clone() {
-            const Pe = this.serialize();
-            Pe._engine = this._engine, Pe.cameraId = null;
-            const Ne = ee.Parse(Pe, this._scene, "");
-            return Ne ? (Ne.onActivateObservable = this.onActivateObservable.clone(), Ne.onSizeChangedObservable = this.onSizeChangedObservable.clone(), Ne.onApplyObservable = this.onApplyObservable.clone(), Ne.onBeforeRenderObservable = this.onBeforeRenderObservable.clone(), Ne.onAfterRenderObservable = this.onAfterRenderObservable.clone(), Ne._prePassEffectConfiguration = this._prePassEffectConfiguration, Ne) : null
+            const Rk = this.serialize();
+            Rk._engine = this._engine, Rk.cameraId = null;
+            const jk = kk.Parse(Rk, this._scene, "");
+            return jk ? (jk.onActivateObservable = this.onActivateObservable.clone(), jk.onSizeChangedObservable = this.onSizeChangedObservable.clone(), jk.onApplyObservable = this.onApplyObservable.clone(), jk.onBeforeRenderObservable = this.onBeforeRenderObservable.clone(), jk.onAfterRenderObservable = this.onAfterRenderObservable.clone(), jk._prePassEffectConfiguration = this._prePassEffectConfiguration, jk) : null
           }
-          static Parse(ee, Pe, Ne) {
-            const Me = (0, he.d)(ee.customType);
-            if (!Me || !Me._Parse) return null;
-            const qe = Pe ? Pe.getCameraById(ee.cameraId) : null;
-            return Me._Parse(ee, qe, Pe, Ne)
+          static Parse(kk, Rk, jk) {
+            const rk = (0, Lk.c)(kk.customType);
+            if (!rk || !rk._Parse) return null;
+            const Yk = Rk ? Rk.getCameraById(kk.cameraId) : null;
+            return rk._Parse(kk, Yk, Rk, jk)
           }
-          static _Parse(Pe, Ne, Me, qe) {
-            return me.e.Parse((() => new ee(Pe.name, Pe.fragmentUrl, Pe.parameters, Pe.samplers, Pe.options, Ne, Pe.renderTargetSamplingMode, Pe._engine, Pe.reusable, Pe.defines, Pe.textureType, Pe.vertexUrl, Pe.indexParameters, !1, Pe.textureFormat)), Pe, Me, qe)
+          static _Parse(Rk, jk, rk, Yk) {
+            return Gk.d.Parse((() => new kk(Rk.name, Rk.fragmentUrl, Rk.parameters, Rk.samplers, Rk.options, jk, Rk.renderTargetSamplingMode, Rk._engine, Rk.reusable, Rk.defines, Rk.textureType, Rk.vertexUrl, Rk.indexParameters, !1, Rk.textureFormat)), Rk, rk, Yk)
           }
         }, (() => {
-          const Ne = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-          Pe = [(0, Le.K)()], ye = [(0, Le.K)()], Ye = [(0, Le.K)()], te = [(0, Le.K)()], le = [(0, Le.K)()], Re = [(0, Le.m)()], ue = [(0, Le.K)()], Xe = [(0, Le.K)()], de = [(0, Le.K)()], Fe = [(0, Le.K)()], Se = [(0, Le.K)()], Ze = [(0, Le.K)()], je = [(0, Le.K)()], Ke = [(0, Le.K)()], ze = [(0, Le.K)("samples")], We = [(0, Le.K)()], (0, se.j)(ee, null, ye, {
+          const jk = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+          Rk = [(0, Ek.L)()], Qk = [(0, Ek.L)()], wk = [(0, Ek.L)()], Tk = [(0, Ek.L)()], ck = [(0, Ek.L)()], Ck = [(0, Ek.n)()], Dk = [(0, Ek.L)()], Bk = [(0, Ek.L)()], Ik = [(0, Ek.L)()], lk = [(0, Ek.L)()], Sk = [(0, Ek.L)()], qk = [(0, Ek.L)()], nk = [(0, Ek.L)()], Kk = [(0, Ek.L)()], ak = [(0, Ek.L)("samples")], pk = [(0, Ek.L)()], (0, yk.i)(kk, null, Qk, {
             kind: "getter",
             name: "name",
             static: !1,
             private: !1,
             access: {
-              has: ee => "name" in ee,
-              get: ee => ee.name
+              has: kk => "name" in kk,
+              get: kk => kk.name
             },
-            metadata: Ne
-          }, null, ke), (0, se.j)(ee, null, de, {
+            metadata: jk
+          }, null, zk), (0, yk.i)(kk, null, Ik, {
             kind: "getter",
             name: "alphaMode",
             static: !1,
             private: !1,
             access: {
-              has: ee => "alphaMode" in ee,
-              get: ee => ee.alphaMode
+              has: kk => "alphaMode" in kk,
+              get: kk => kk.alphaMode
             },
-            metadata: Ne
-          }, null, ke), (0, se.j)(null, null, Pe, {
+            metadata: jk
+          }, null, zk), (0, yk.i)(null, null, Rk, {
             kind: "field",
             name: "uniqueId",
             static: !1,
             private: !1,
             access: {
-              has: ee => "uniqueId" in ee,
-              get: ee => ee.uniqueId,
-              set: (ee, Pe) => {
-                ee.uniqueId = Pe
+              has: kk => "uniqueId" in kk,
+              get: kk => kk.uniqueId,
+              set: (kk, Rk) => {
+                kk.uniqueId = Rk
               }
             },
-            metadata: Ne
-          }, De, Je), (0, se.j)(null, null, Ye, {
+            metadata: jk
+          }, Fk, Hk), (0, yk.i)(null, null, wk, {
             kind: "field",
             name: "width",
             static: !1,
             private: !1,
             access: {
-              has: ee => "width" in ee,
-              get: ee => ee.width,
-              set: (ee, Pe) => {
-                ee.width = Pe
+              has: kk => "width" in kk,
+              get: kk => kk.width,
+              set: (kk, Rk) => {
+                kk.width = Rk
               }
             },
-            metadata: Ne
-          }, ve, pe), (0, se.j)(null, null, te, {
+            metadata: jk
+          }, Zk, tk), (0, yk.i)(null, null, Tk, {
             kind: "field",
             name: "height",
             static: !1,
             private: !1,
             access: {
-              has: ee => "height" in ee,
-              get: ee => ee.height,
-              set: (ee, Pe) => {
-                ee.height = Pe
+              has: kk => "height" in kk,
+              get: kk => kk.height,
+              set: (kk, Rk) => {
+                kk.height = Rk
               }
             },
-            metadata: Ne
-          }, Ae, ne), (0, se.j)(null, null, le, {
+            metadata: jk
+          }, Xk, xk), (0, yk.i)(null, null, ck, {
             kind: "field",
             name: "renderTargetSamplingMode",
             static: !1,
             private: !1,
             access: {
-              has: ee => "renderTargetSamplingMode" in ee,
-              get: ee => ee.renderTargetSamplingMode,
-              set: (ee, Pe) => {
-                ee.renderTargetSamplingMode = Pe
+              has: kk => "renderTargetSamplingMode" in kk,
+              get: kk => kk.renderTargetSamplingMode,
+              set: (kk, Rk) => {
+                kk.renderTargetSamplingMode = Rk
               }
             },
-            metadata: Ne
-          }, Ue, we), (0, se.j)(null, null, Re, {
+            metadata: jk
+          }, Jk, Nk), (0, yk.i)(null, null, Ck, {
             kind: "field",
             name: "clearColor",
             static: !1,
             private: !1,
             access: {
-              has: ee => "clearColor" in ee,
-              get: ee => ee.clearColor,
-              set: (ee, Pe) => {
-                ee.clearColor = Pe
+              has: kk => "clearColor" in kk,
+              get: kk => kk.clearColor,
+              set: (kk, Rk) => {
+                kk.clearColor = Rk
               }
             },
-            metadata: Ne
-          }, Ee, Te), (0, se.j)(null, null, ue, {
+            metadata: jk
+          }, vk, fk), (0, yk.i)(null, null, Dk, {
             kind: "field",
             name: "autoClear",
             static: !1,
             private: !1,
             access: {
-              has: ee => "autoClear" in ee,
-              get: ee => ee.autoClear,
-              set: (ee, Pe) => {
-                ee.autoClear = Pe
+              has: kk => "autoClear" in kk,
+              get: kk => kk.autoClear,
+              set: (kk, Rk) => {
+                kk.autoClear = Rk
               }
             },
-            metadata: Ne
-          }, oe, ge), (0, se.j)(null, null, Xe, {
+            metadata: jk
+          }, ik, Vk), (0, yk.i)(null, null, Bk, {
             kind: "field",
             name: "forceAutoClearInAlphaMode",
             static: !1,
             private: !1,
             access: {
-              has: ee => "forceAutoClearInAlphaMode" in ee,
-              get: ee => ee.forceAutoClearInAlphaMode,
-              set: (ee, Pe) => {
-                ee.forceAutoClearInAlphaMode = Pe
+              has: kk => "forceAutoClearInAlphaMode" in kk,
+              get: kk => kk.forceAutoClearInAlphaMode,
+              set: (kk, Rk) => {
+                kk.forceAutoClearInAlphaMode = Rk
               }
             },
-            metadata: Ne
-          }, Ge, re), (0, se.j)(null, null, Fe, {
+            metadata: jk
+          }, sk, uk), (0, yk.i)(null, null, lk, {
             kind: "field",
             name: "alphaConstants",
             static: !1,
             private: !1,
             access: {
-              has: ee => "alphaConstants" in ee,
-              get: ee => ee.alphaConstants,
-              set: (ee, Pe) => {
-                ee.alphaConstants = Pe
+              has: kk => "alphaConstants" in kk,
+              get: kk => kk.alphaConstants,
+              set: (kk, Rk) => {
+                kk.alphaConstants = Rk
               }
             },
-            metadata: Ne
-          }, Be, Ce), (0, se.j)(null, null, Se, {
+            metadata: jk
+          }, Pk, mk), (0, yk.i)(null, null, Sk, {
             kind: "field",
             name: "enablePixelPerfectMode",
             static: !1,
             private: !1,
             access: {
-              has: ee => "enablePixelPerfectMode" in ee,
-              get: ee => ee.enablePixelPerfectMode,
-              set: (ee, Pe) => {
-                ee.enablePixelPerfectMode = Pe
+              has: kk => "enablePixelPerfectMode" in kk,
+              get: kk => kk.enablePixelPerfectMode,
+              set: (kk, Rk) => {
+                kk.enablePixelPerfectMode = Rk
               }
             },
-            metadata: Ne
-          }, fe, Ie), (0, se.j)(null, null, Ze, {
+            metadata: jk
+          }, hk, gk), (0, yk.i)(null, null, qk, {
             kind: "field",
             name: "forceFullscreenViewport",
             static: !1,
             private: !1,
             access: {
-              has: ee => "forceFullscreenViewport" in ee,
-              get: ee => ee.forceFullscreenViewport,
-              set: (ee, Pe) => {
-                ee.forceFullscreenViewport = Pe
+              has: kk => "forceFullscreenViewport" in kk,
+              get: kk => kk.forceFullscreenViewport,
+              set: (kk, Rk) => {
+                kk.forceFullscreenViewport = Rk
               }
             },
-            metadata: Ne
-          }, ie, Oe), (0, se.j)(null, null, je, {
+            metadata: jk
+          }, ek, Wk), (0, yk.i)(null, null, nk, {
             kind: "field",
             name: "scaleMode",
             static: !1,
             private: !1,
             access: {
-              has: ee => "scaleMode" in ee,
-              get: ee => ee.scaleMode,
-              set: (ee, Pe) => {
-                ee.scaleMode = Pe
+              has: kk => "scaleMode" in kk,
+              get: kk => kk.scaleMode,
+              set: (kk, Rk) => {
+                kk.scaleMode = Rk
               }
             },
-            metadata: Ne
-          }, ce, ae), (0, se.j)(null, null, Ke, {
+            metadata: jk
+          }, Ok, Mk), (0, yk.i)(null, null, Kk, {
             kind: "field",
             name: "alwaysForcePOT",
             static: !1,
             private: !1,
             access: {
-              has: ee => "alwaysForcePOT" in ee,
-              get: ee => ee.alwaysForcePOT,
-              set: (ee, Pe) => {
-                ee.alwaysForcePOT = Pe
+              has: kk => "alwaysForcePOT" in kk,
+              get: kk => kk.alwaysForcePOT,
+              set: (kk, Rk) => {
+                kk.alwaysForcePOT = Rk
               }
             },
-            metadata: Ne
-          }, be, eP), (0, se.j)(null, null, ze, {
+            metadata: jk
+          }, kR, RR), (0, yk.i)(null, null, ak, {
             kind: "field",
             name: "_samples",
             static: !1,
             private: !1,
             access: {
-              has: ee => "_samples" in ee,
-              get: ee => ee._samples,
-              set: (ee, Pe) => {
-                ee._samples = Pe
+              has: kk => "_samples" in kk,
+              get: kk => kk._samples,
+              set: (kk, Rk) => {
+                kk._samples = Rk
               }
             },
-            metadata: Ne
-          }, PP, NP), (0, se.j)(null, null, We, {
+            metadata: jk
+          }, jR, rR), (0, yk.i)(null, null, pk, {
             kind: "field",
             name: "adaptScaleToCurrentViewport",
             static: !1,
             private: !1,
             access: {
-              has: ee => "adaptScaleToCurrentViewport" in ee,
-              get: ee => ee.adaptScaleToCurrentViewport,
-              set: (ee, Pe) => {
-                ee.adaptScaleToCurrentViewport = Pe
+              has: kk => "adaptScaleToCurrentViewport" in kk,
+              get: kk => kk.adaptScaleToCurrentViewport,
+              set: (kk, Rk) => {
+                kk.adaptScaleToCurrentViewport = Rk
               }
             },
-            metadata: Ne
-          }, MP, qP), Ne && Object.defineProperty(ee, Symbol.metadata, {
+            metadata: jk
+          }, YR, QR), jk && Object.defineProperty(kk, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: Ne
+            value: jk
           })
-        })(), ee
+        })(), kk
       })(),
-      de = !1;
+      Ik = !1;
 
-    function Ve() {
-      de || (de = !0, ue.d.prototype.setTextureFromPostProcess = function(ee, Pe, Ne) {
-        let Me = null;
-        Pe && (Pe._forcedOutputTexture ? Me = Pe._forcedOutputTexture : Pe._textures.data[Pe._currentRenderTextureInd] && (Me = Pe._textures.data[Pe._currentRenderTextureInd])), this._bindTexture(ee, Me?.texture ?? null, Ne)
-      }, ue.d.prototype.setTextureFromPostProcessOutput = function(ee, Pe, Ne) {
-        this._bindTexture(ee, Pe?._outputTexture?.texture ?? null, Ne)
-      }, Re.d.prototype.setTextureFromPostProcess = function(ee, Pe) {
-        this._engine.setTextureFromPostProcess(this._samplers[ee], Pe, ee)
-      }, Re.d.prototype.setTextureFromPostProcessOutput = function(ee, Pe) {
-        this._engine.setTextureFromPostProcessOutput(this._samplers[ee], Pe, ee)
-      }, (0, he.g)("BABYLON.PostProcess", Xe))
+    function dk() {
+      Ik || (Ik = !0, Dk.e.prototype.setTextureFromPostProcess = function(kk, Rk, jk) {
+        let rk = null;
+        Rk && (Rk._forcedOutputTexture ? rk = Rk._forcedOutputTexture : Rk._textures.data[Rk._currentRenderTextureInd] && (rk = Rk._textures.data[Rk._currentRenderTextureInd])), this._bindTexture(kk, rk?.texture ?? null, jk)
+      }, Dk.e.prototype.setTextureFromPostProcessOutput = function(kk, Rk, jk) {
+        this._bindTexture(kk, Rk?._outputTexture?.texture ?? null, jk)
+      }, Ck.e.prototype.setTextureFromPostProcess = function(kk, Rk) {
+        this._engine.setTextureFromPostProcess(this._samplers[kk], Rk, kk)
+      }, Ck.e.prototype.setTextureFromPostProcessOutput = function(kk, Rk) {
+        this._engine.setTextureFromPostProcessOutput(this._samplers[kk], Rk, kk)
+      }, (0, Lk.d)("BABYLON.PostProcess", Bk))
     }
-    var Fe = Ne(42956),
-      Se = Ne(45456),
-      Ze = Ne(43293),
-      je = Ne(43277),
-      Ke = Ne(43304),
-      ze = Ne(43119),
-      We = Ne(43007),
-      ke = Ne(43349);
-    class De {
+    var lk = jk(43185),
+      Sk = jk(45615),
+      qk = jk(43473),
+      nk = jk(43456),
+      Kk = jk(43490),
+      ak = jk(43323),
+      pk = jk(43221),
+      zk = jk(43543);
+    class Fk {
       get renderList() {
         return this._renderList
       }
-      set renderList(ee) {
-        this._renderList !== ee && (this._unObserveRenderList && (this._unObserveRenderList(), this._unObserveRenderList = null), ee && (this._unObserveRenderList = (0, ze.g)(ee, this._renderListHasChanged)), this._renderList = ee)
+      set renderList(kk) {
+        this._renderList !== kk && (this._unObserveRenderList && (this._unObserveRenderList(), this._unObserveRenderList = null), kk && (this._unObserveRenderList = (0, ak.j)(kk, this._renderListHasChanged)), this._renderList = kk)
       }
       get disableImageProcessing() {
         return this._disableImageProcessing
       }
-      set disableImageProcessing(ee) {
-        ee !== this._disableImageProcessing && (this._disableImageProcessing = ee, this._scene.markAllMaterialsAsDirty(64))
+      set disableImageProcessing(kk) {
+        kk !== this._disableImageProcessing && (this._disableImageProcessing = kk, this._scene.markAllMaterialsAsDirty(64))
       }
       get disableDepthPrePass() {
         return this._disableDepthPrePass
       }
-      set disableDepthPrePass(ee) {
-        this._disableDepthPrePass = ee, this._renderingManager.disableDepthPrePass = ee
+      set disableDepthPrePass(kk) {
+        this._disableDepthPrePass = kk, this._renderingManager.disableDepthPrePass = kk
       }
       get name() {
         return this._name
       }
-      set name(ee) {
-        if (this._name !== ee) {
-          if (this._name = ee, this._sceneUBOs)
-            for (let ee = 0; ee < this._sceneUBOs.length; ++ee) this._sceneUBOs[ee].name = `Scene ubo #${ee} for ${this.name}`;
+      set name(kk) {
+        if (this._name !== kk) {
+          if (this._name = kk, this._sceneUBOs)
+            for (let kk = 0; kk < this._sceneUBOs.length; ++kk) this._sceneUBOs[kk].name = `Scene ubo #${kk} for ${this.name}`;
           if (this._scene)
-            for (let ee = 0; ee < this._renderPassIds.length; ++ee) {
-              const Pe = this._renderPassIds[ee];
-              this._engine._renderPassNames[Pe] = `${this._name}#${ee}`
+            for (let kk = 0; kk < this._renderPassIds.length; ++kk) {
+              const Rk = this._renderPassIds[kk];
+              this._engine._renderPassNames[Rk] = `${this._name}#${kk}`
             }
         }
       }
@@ -614,66 +614,66 @@ export const modules = {
       getActiveMeshes() {
         return this._activeMeshes
       }
-      setMaterialForRendering(ee, Pe) {
-        let Ne;
-        Ne = Array.isArray(ee) ? ee : [ee];
-        for (let Me = 0; Me < Ne.length; ++Me)
-          for (let ee = 0; ee < this.options.numPasses; ++ee) {
-            let qe = Ne[Me];
-            Ne[Me].rNe && (qe = Ne[Me].BNe), qe.setMaterialForRenderPass(this._renderPassIds[ee], void 0 !== Pe ? Array.isArray(Pe) ? Pe[ee] : Pe : void 0)
+      setMaterialForRendering(kk, Rk) {
+        let jk;
+        jk = Array.isArray(kk) ? kk : [kk];
+        for (let rk = 0; rk < jk.length; ++rk)
+          for (let kk = 0; kk < this.options.numPasses; ++kk) {
+            let Yk = jk[rk];
+            jk[rk].Yrk && (Yk = jk[rk].Qrk), Yk.setMaterialForRenderPass(this._renderPassIds[kk], void 0 !== Rk ? Array.isArray(Rk) ? Rk[kk] : Rk : void 0)
           }
       }
-      _freezeActiveMeshes(ee) {
-        this._freezeActiveMeshesCancel = (0, We.g)((() => this._checkReadiness()), (() => {
-          if (this._freezeActiveMeshesCancel = null, ee)
-            for (let ee = 0; ee < this._activeMeshes.length; ee++) this._activeMeshes.data[ee]._freeze();
+      _freezeActiveMeshes(kk) {
+        this._freezeActiveMeshesCancel = (0, pk.c)((() => this._checkReadiness()), (() => {
+          if (this._freezeActiveMeshesCancel = null, kk)
+            for (let kk = 0; kk < this._activeMeshes.length; kk++) this._activeMeshes.data[kk]._freeze();
           this._prepareRenderingManager(0, !0), this._isFrozen = !0
-        }), ((ee, Pe) => {
-          this._freezeActiveMeshesCancel = null, Pe ? (Fe.c.Error("ObjectRenderer: Timeout while waiting for the renderer to be ready."), ee && Fe.c.Error(ee)) : (Fe.c.Error("ObjectRenderer: An unexpected error occurred while waiting for the renderer to be ready."), ee && (Fe.c.Error(ee), ee.stack && Fe.c.Error(ee.stack)))
+        }), ((kk, Rk) => {
+          this._freezeActiveMeshesCancel = null, Rk ? (lk.b.Error("ObjectRenderer: Timeout while waiting for the renderer to be ready."), kk && lk.b.Error(kk)) : (lk.b.Error("ObjectRenderer: An unexpected error occurred while waiting for the renderer to be ready."), kk && (lk.b.Error(kk), kk.stack && lk.b.Error(kk.stack)))
         }))
       }
       _unfreezeActiveMeshes() {
         this._freezeActiveMeshesCancel?.(), this._freezeActiveMeshesCancel = null;
-        for (let ee = 0; ee < this._activeMeshes.length; ee++) this._activeMeshes.data[ee]._unFreeze();
+        for (let kk = 0; kk < this._activeMeshes.length; kk++) this._activeMeshes.data[kk]._unFreeze();
         this._isFrozen = !1
       }
-      constructor(ee, Pe, Ne) {
-        this._unObserveRenderList = null, this._renderListHasChanged = (ee, Pe) => {
-          const Ne = this._renderList ? this._renderList.length : 0;
-          if (0 === Pe && Ne > 0 || 0 === Ne)
-            for (const Me of this._scene.meshes) Me._markSubMeshesAsLightDirty()
-        }, this.particleSystemList = null, this.spriteManagerList = null, this.getCustomRenderList = null, this.renderMeshes = !0, this.renderDepthOnlyMeshes = !0, this.renderOpaqueMeshes = !0, this.renderAlphaTestMeshes = !0, this.renderTransparentMeshes = !0, this.renderParticles = !0, this.renderSprites = !1, this.forceLayerMaskCheck = !1, this.enableBoundingBoxRendering = !1, this.enableOutlineRendering = !0, this._disableImageProcessing = !1, this.dontSetTransformationMatrix = !1, this._disableDepthPrePass = !1, this.onBeforeRenderObservable = new xe.b, this.onAfterRenderObservable = new xe.b, this.onBeforeRenderingManagerRenderObservable = new xe.b, this.onAfterRenderingManagerRenderObservable = new xe.b, this.onInitRenderingObservable = new xe.b, this.onFinishRenderingObservable = new xe.b, this.onFastPathRenderObservable = new xe.b, this._currentRefreshId = -1, this._refreshRate = 1, this._currentApplyByPostProcessSetting = !1, this._activeMeshes = new Qe.d(256), this._activeBoundingBoxes = new Qe.d(32), this._currentFrameId = -1, this._currentSceneUBOIndex = 0, this._isFrozen = !1, this._freezeActiveMeshesCancel = null, this._currentSceneCamera = null, this.name = ee, this._scene = Pe, this._engine = this._scene.IH(), this._useUBO = this._engine.supportsUniformBuffers, this.renderList = [], this._renderPassIds = [], this.options = {
+      constructor(kk, Rk, jk) {
+        this._unObserveRenderList = null, this._renderListHasChanged = (kk, Rk) => {
+          const jk = this._renderList ? this._renderList.length : 0;
+          if (0 === Rk && jk > 0 || 0 === jk)
+            for (const rk of this._scene.meshes) rk._markSubMeshesAsLightDirty()
+        }, this.particleSystemList = null, this.spriteManagerList = null, this.getCustomRenderList = null, this.renderMeshes = !0, this.renderDepthOnlyMeshes = !0, this.renderOpaqueMeshes = !0, this.renderAlphaTestMeshes = !0, this.renderTransparentMeshes = !0, this.renderParticles = !0, this.renderSprites = !1, this.forceLayerMaskCheck = !1, this.enableBoundingBoxRendering = !1, this.enableOutlineRendering = !0, this._disableImageProcessing = !1, this.dontSetTransformationMatrix = !1, this._disableDepthPrePass = !1, this.onBeforeRenderObservable = new Ak.e, this.onAfterRenderObservable = new Ak.e, this.onBeforeRenderingManagerRenderObservable = new Ak.e, this.onAfterRenderingManagerRenderObservable = new Ak.e, this.onInitRenderingObservable = new Ak.e, this.onFinishRenderingObservable = new Ak.e, this.onFastPathRenderObservable = new Ak.e, this._currentRefreshId = -1, this._refreshRate = 1, this._currentApplyByPostProcessSetting = !1, this._activeMeshes = new Uk.i(256), this._activeBoundingBoxes = new Uk.i(32), this._currentFrameId = -1, this._currentSceneUBOIndex = 0, this._isFrozen = !1, this._freezeActiveMeshesCancel = null, this._currentSceneCamera = null, this.name = kk, this._scene = Rk, this._engine = this._scene.YB(), this._useUBO = this._engine.supportsUniformBuffers, this.renderList = [], this._renderPassIds = [], this.options = {
           numPasses: 1,
           doNotChangeAspectRatio: !0,
           enableClusteredLights: !1,
-          ...Ne
-        }, this._createRenderPassId(), this.renderPassId = this._renderPassIds[0], this._renderingManager = new Ke.b(Pe), this._renderingManager._useSceneAutoClearSetup = !0, this.options.enableClusteredLights && this.onInitRenderingObservable.add((() => {
-          for (const ee of this._scene.lights) ee.getTypeID() === ke.b.LIGHTTYPEID_CLUSTERED_CONTAINER && ee.isSupported && ee._updateBatches(this.activeCamera).render()
+          ...jk
+        }, this._createRenderPassId(), this.renderPassId = this._renderPassIds[0], this._renderingManager = new Kk.d(Rk), this._renderingManager._useSceneAutoClearSetup = !0, this.options.enableClusteredLights && this.onInitRenderingObservable.add((() => {
+          for (const kk of this._scene.lights) kk.getTypeID() === zk.d.LIGHTTYPEID_CLUSTERED_CONTAINER && kk.isSupported && kk._updateBatches(this.activeCamera).render()
         })), this._scene.addObjectRenderer(this)
       }
       _releaseRenderPassId() {
-        for (let ee = 0; ee < this.options.numPasses; ++ee) this._engine.releaseRenderPassId(this._renderPassIds[ee]);
+        for (let kk = 0; kk < this.options.numPasses; ++kk) this._engine.releaseRenderPassId(this._renderPassIds[kk]);
         this._renderPassIds.length = 0
       }
       _createRenderPassId() {
         this._releaseRenderPassId();
-        for (let ee = 0; ee < this.options.numPasses; ++ee) this._renderPassIds[ee] = this._engine.createRenderPassId(`${this.name}#${ee}`)
+        for (let kk = 0; kk < this.options.numPasses; ++kk) this._renderPassIds[kk] = this._engine.createRenderPassId(`${this.name}#${kk}`)
       }
-      _createSceneUBO(ee, Pe) {
-        const Ne = this._scene.IH(),
-          Me = new je.e(Ne, void 0, Pe, ee, void 0, !1);
-        return Me.addUniform("viewProjection", 16), Pe && Me.addUniform("viewProjectionR", 16), Me.addUniform("view", 16), Me.addUniform("projection", 16), Me.addUniform("vEyePosition", 4), Me.addUniform("inverseProjection", 16), Me
+      _createSceneUBO(kk, Rk) {
+        const jk = this._scene.YB(),
+          rk = new nk.e(jk, void 0, Rk, kk, void 0, !1);
+        return rk.addUniform("viewProjection", 16), Rk && rk.addUniform("viewProjectionR", 16), rk.addUniform("view", 16), rk.addUniform("projection", 16), rk.addUniform("vEyePosition", 4), rk.addUniform("inverseProjection", 16), rk
       }
       _getSceneUBO() {
         this._currentFrameId !== this._engine.frameId && (this._currentSceneUBOIndex = 0, this._currentFrameId = this._engine.frameId), this._sceneUBOs || (this._sceneUBOs = [], this._sceneUBOIsMultiview = []);
-        const ee = this._engine._currentRenderTarget,
-          Pe = !(!ee || !ee.texture?.isMultiview) || !!this._scene._multiviewSceneUboIsActive;
+        const kk = this._engine._currentRenderTarget,
+          Rk = !(!kk || !kk.texture?.isMultiview) || !!this._scene._multiviewSceneUboIsActive;
         if (this._currentSceneUBOIndex >= this._sceneUBOs.length) {
-          const ee = this._sceneUBOs.length;
-          this._sceneUBOs.push(this._createSceneUBO(`Scene ubo #${ee} for ${this.name}`, Pe)), this._sceneUBOIsMultiview.push(Pe)
-        } else this._sceneUBOIsMultiview[this._currentSceneUBOIndex] !== Pe && (this._sceneUBOs[this._currentSceneUBOIndex].dispose(), this._sceneUBOs[this._currentSceneUBOIndex] = this._createSceneUBO(`Scene ubo #${this._currentSceneUBOIndex} for ${this.name}`, Pe), this._sceneUBOIsMultiview[this._currentSceneUBOIndex] = Pe);
-        const Ne = this._sceneUBOs[this._currentSceneUBOIndex++];
-        return Ne.unbindEffect(), Ne
+          const kk = this._sceneUBOs.length;
+          this._sceneUBOs.push(this._createSceneUBO(`Scene ubo #${kk} for ${this.name}`, Rk)), this._sceneUBOIsMultiview.push(Rk)
+        } else this._sceneUBOIsMultiview[this._currentSceneUBOIndex] !== Rk && (this._sceneUBOs[this._currentSceneUBOIndex].dispose(), this._sceneUBOs[this._currentSceneUBOIndex] = this._createSceneUBO(`Scene ubo #${this._currentSceneUBOIndex} for ${this.name}`, Rk), this._sceneUBOIsMultiview[this._currentSceneUBOIndex] = Rk);
+        const jk = this._sceneUBOs[this._currentSceneUBOIndex++];
+        return jk.unbindEffect(), jk
       }
       resetRefreshCounter() {
         this._currentRefreshId = -1
@@ -681,306 +681,306 @@ export const modules = {
       get refreshRate() {
         return this._refreshRate
       }
-      set refreshRate(ee) {
-        this._refreshRate = ee, this.resetRefreshCounter()
+      set refreshRate(kk) {
+        this._refreshRate = kk, this.resetRefreshCounter()
       }
       shouldRender() {
         return !!this._engine.snapshotRendering || (-1 === this._currentRefreshId || this.refreshRate === this._currentRefreshId ? (this._currentRefreshId = 1, !0) : (this._currentRefreshId++, !1))
       }
-      isReadyForRendering(ee, Pe) {
-        this.prepareRenderList(), this.initRender(ee, Pe);
-        const Ne = this._checkReadiness();
-        return this.finishRender(), Ne
+      isReadyForRendering(kk, Rk) {
+        this.prepareRenderList(), this.initRender(kk, Rk);
+        const jk = this._checkReadiness();
+        return this.finishRender(), jk
       }
       prepareRenderList() {
-        const ee = this._scene;
+        const kk = this._scene;
         if (this._waitingRenderList) {
           if (!this.renderListPredicate) {
             this.renderList = [];
-            for (let Pe = 0; Pe < this._waitingRenderList.length; Pe++) {
-              const Ne = this._waitingRenderList[Pe],
-                Me = ee.getMeshById(Ne);
-              Me && this.renderList.push(Me)
+            for (let Rk = 0; Rk < this._waitingRenderList.length; Rk++) {
+              const jk = this._waitingRenderList[Rk],
+                rk = kk.getMeshById(jk);
+              rk && this.renderList.push(rk)
             }
           }
           this._waitingRenderList = void 0
         }
         if (this.renderListPredicate) {
           this.renderList ? this.renderList.length = 0 : this.renderList = [];
-          const ee = this._scene.meshes;
-          for (let Pe = 0; Pe < ee.length; Pe++) {
-            const Ne = ee[Pe];
-            this.renderListPredicate(Ne) && this.renderList.push(Ne)
+          const kk = this._scene.meshes;
+          for (let Rk = 0; Rk < kk.length; Rk++) {
+            const jk = kk[Rk];
+            this.renderListPredicate(jk) && this.renderList.push(jk)
           }
         }
         this._currentApplyByPostProcessSetting = this._scene.imageProcessingConfiguration.applyByPostProcess, this._disableImageProcessing && (this._scene.imageProcessingConfiguration._applyByPostProcess = this._disableImageProcessing)
       }
-      initRender(ee, Pe) {
-        const Ne = this.activeCamera ?? this._scene.activeCamera;
-        this._currentSceneCamera = this._scene.activeCamera, this._useUBO && (this._currentSceneUBO = this._scene.getSceneUniformBuffer(), this._currentSceneUBO.unbindEffect(), this._scene.setSceneUniformBuffer(this._getSceneUBO())), this.onInitRenderingObservable.notifyObservers(this), Ne && (this.dontSetTransformationMatrix || this._scene.setTransformMatrix(Ne.getViewMatrix(), Ne.getProjectionMatrix(!0)), this._scene._activeCamera = Ne, this._engine.setViewport(Ne.rigParent ? Ne.rigParent.viewport : Ne.viewport, ee, Pe)), this._useUBO && this._scene.finalizeSceneUbo(), this._defaultRenderListPrepared = !1
+      initRender(kk, Rk) {
+        const jk = this.activeCamera ?? this._scene.activeCamera;
+        this._currentSceneCamera = this._scene.activeCamera, this._useUBO && (this._currentSceneUBO = this._scene.getSceneUniformBuffer(), this._currentSceneUBO.unbindEffect(), this._scene.setSceneUniformBuffer(this._getSceneUBO())), this.onInitRenderingObservable.notifyObservers(this), jk && (this.dontSetTransformationMatrix || this._scene.setTransformMatrix(jk.getViewMatrix(), jk.getProjectionMatrix(!0)), this._scene._activeCamera = jk, this._engine.setViewport(jk.rigParent ? jk.rigParent.viewport : jk.viewport, kk, Rk)), this._useUBO && this._scene.finalizeSceneUbo(), this._defaultRenderListPrepared = !1
       }
       finishRender() {
-        const ee = this._scene;
-        this._useUBO && this._scene.setSceneUniformBuffer(this._currentSceneUBO), this._disableImageProcessing && (ee.imageProcessingConfiguration._applyByPostProcess = this._currentApplyByPostProcessSetting), ee._activeCamera = this._currentSceneCamera, this._currentSceneCamera && (this.activeCamera && this.activeCamera !== ee.activeCamera && ee.setTransformMatrix(this._currentSceneCamera.getViewMatrix(), this._currentSceneCamera.getProjectionMatrix(!0)), this._engine.setViewport(this._currentSceneCamera.viewport)), ee.resetCachedMaterial(), this.onFinishRenderingObservable.notifyObservers(this)
+        const kk = this._scene;
+        this._useUBO && this._scene.setSceneUniformBuffer(this._currentSceneUBO), this._disableImageProcessing && (kk.imageProcessingConfiguration._applyByPostProcess = this._currentApplyByPostProcessSetting), kk._activeCamera = this._currentSceneCamera, this._currentSceneCamera && (this.activeCamera && this.activeCamera !== kk.activeCamera && kk.setTransformMatrix(this._currentSceneCamera.getViewMatrix(), this._currentSceneCamera.getProjectionMatrix(!0)), this._engine.setViewport(this._currentSceneCamera.viewport)), kk.resetCachedMaterial(), this.onFinishRenderingObservable.notifyObservers(this)
       }
       render() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const Ne = this._engine.currentRenderPassId;
-        this._engine.currentRenderPassId = this._renderPassIds[ee], this.onBeforeRenderObservable.notifyObservers(ee);
-        if (this._engine.snapshotRendering && 1 === this._engine.snapshotRenderingMode) this.onFastPathRenderObservable.notifyObservers(ee);
+        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Rk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const jk = this._engine.currentRenderPassId;
+        this._engine.currentRenderPassId = this._renderPassIds[kk], this.onBeforeRenderObservable.notifyObservers(kk);
+        if (this._engine.snapshotRendering && 1 === this._engine.snapshotRenderingMode) this.onFastPathRenderObservable.notifyObservers(kk);
         else {
-          const Pe = this._prepareRenderingManager(ee),
-            Ne = this._scene.getOutlineRenderer?.(),
-            Me = Ne?.enabled;
-          Ne && (Ne.enabled = this.enableOutlineRendering), this.onBeforeRenderingManagerRenderObservable.notifyObservers(ee), this._renderingManager.render(this.customRenderFunction, Pe, this.renderParticles, this.renderSprites, this.renderDepthOnlyMeshes, this.renderOpaqueMeshes, this.renderAlphaTestMeshes, this.renderTransparentMeshes, this.customRenderTransparentSubMeshes, this.spriteManagerList), this.onAfterRenderingManagerRenderObservable.notifyObservers(ee), Ne && (Ne.enabled = Me)
+          const Rk = this._prepareRenderingManager(kk),
+            jk = this._scene.getOutlineRenderer?.(),
+            rk = jk?.enabled;
+          jk && (jk.enabled = this.enableOutlineRendering), this.onBeforeRenderingManagerRenderObservable.notifyObservers(kk), this._renderingManager.render(this.customRenderFunction, Rk, this.renderParticles, this.renderSprites, this.renderDepthOnlyMeshes, this.renderOpaqueMeshes, this.renderAlphaTestMeshes, this.renderTransparentMeshes, this.customRenderTransparentSubMeshes, this.spriteManagerList), this.onAfterRenderingManagerRenderObservable.notifyObservers(kk), jk && (jk.enabled = rk)
         }
-        Pe || this.onAfterRenderObservable.notifyObservers(ee), this._engine.currentRenderPassId = Ne
+        Rk || this.onAfterRenderObservable.notifyObservers(kk), this._engine.currentRenderPassId = jk
       }
       _checkReadiness() {
-        const ee = this._scene,
-          Pe = this._engine.currentRenderPassId;
-        let Ne = !0;
-        ee.getViewMatrix() || ee.updateTransformMatrix();
-        const Me = this.options.numPasses;
-        for (let qe = 0; qe < Me && Ne; qe++) {
-          const Pe = this.renderList ? this.renderList : ee.frameGraph ? ee.meshes : ee.getActiveMeshes().data,
-            ye = this.renderList || ee.frameGraph ? Pe.length : ee.getActiveMeshes().length;
-          this._engine.currentRenderPassId = this._renderPassIds[qe], this.onBeforeRenderObservable.notifyObservers(qe);
-          let Ye = null,
-            te = ye;
-          this.getCustomRenderList && (Ye = this.getCustomRenderList(qe, Pe, ye), Ye && (te = Ye.length)), Ye || (Ye = Pe), this.options.doNotChangeAspectRatio || ee.updateTransformMatrix(!0);
-          for (let ee = 0; ee < te && Ne; ++ee) {
-            const Pe = Ye[ee];
-            if (!Pe.isEnabled() || Pe.isBlocked || !Pe.isVisible || !Pe.FW) continue;
+        const kk = this._scene,
+          Rk = this._engine.currentRenderPassId;
+        let jk = !0;
+        kk.getViewMatrix() || kk.updateTransformMatrix();
+        const rk = this.options.numPasses;
+        for (let Yk = 0; Yk < rk && jk; Yk++) {
+          const Rk = this.renderList ? this.renderList : kk.frameGraph ? kk.meshes : kk.getActiveMeshes().data,
+            Qk = this.renderList || kk.frameGraph ? Rk.length : kk.getActiveMeshes().length;
+          this._engine.currentRenderPassId = this._renderPassIds[Yk], this.onBeforeRenderObservable.notifyObservers(Yk);
+          let wk = null,
+            Tk = Qk;
+          this.getCustomRenderList && (wk = this.getCustomRenderList(Yk, Rk, Qk), wk && (Tk = wk.length)), wk || (wk = Rk), this.options.doNotChangeAspectRatio || kk.updateTransformMatrix(!0);
+          for (let kk = 0; kk < Tk && jk; ++kk) {
+            const Rk = wk[kk];
+            if (!Rk.isEnabled() || Rk.isBlocked || !Rk.isVisible || !Rk.JF) continue;
             if (this.customIsReadyFunction) {
-              if (!this.customIsReadyFunction(Pe, this.refreshRate, !0)) {
-                Ne = !1;
+              if (!this.customIsReadyFunction(Rk, this.refreshRate, !0)) {
+                jk = !1;
                 continue
               }
-            } else if (!Pe.isReady(!0)) {
-              Ne = !1;
+            } else if (!Rk.isReady(!0)) {
+              jk = !1;
               continue
             }
-            let Me = Pe._edgesRenderer,
-              qe = Pe.hasThinInstances;
-            if (Pe.rNe) {
-              const ee = Pe.BNe;
-              ee.edgesShareWithInstances && ee._edgesRenderer?.isEnabled && (Me = ee._edgesRenderer, qe = !0)
-            } else Pe.CNe && Pe.edgesShareWithInstances && (qe = !0);
-            !this.customRenderFunction && this.renderOpaqueMeshes && Me?.isEnabled && (Me.isReady(qe) || (Ne = !1))
+            let rk = Rk._edgesRenderer,
+              Yk = Rk.hasThinInstances;
+            if (Rk.Yrk) {
+              const kk = Rk.Qrk;
+              kk.edgesShareWithInstances && kk._edgesRenderer?.isEnabled && (rk = kk._edgesRenderer, Yk = !0)
+            } else Rk.wrk && Rk.edgesShareWithInstances && (Yk = !0);
+            !this.customRenderFunction && this.renderOpaqueMeshes && rk?.isEnabled && (rk.isReady(Yk) || (jk = !1))
           }
-          if (this.renderParticles && ee.particlesEnabled) {
-            const Pe = this.particleSystemList || ee.jW;
-            for (const ee of Pe) ee.isReady() || (Ne = !1)
+          if (this.renderParticles && kk.particlesEnabled) {
+            const Rk = this.particleSystemList || kk.vF;
+            for (const kk of Rk) kk.isReady() || (jk = !1)
           }
-          if (this.renderSprites && ee.spritesEnabled) {
-            const Pe = this.spriteManagerList || ee.spriteManagers;
-            if (Pe)
-              for (const Me of Pe) ee.activeCamera && 0 === (Me.layerMask & ee.activeCamera.layerMask) || Me.isReady && !Me.isReady() && (Ne = !1)
+          if (this.renderSprites && kk.spritesEnabled) {
+            const Rk = this.spriteManagerList || kk.spriteManagers;
+            if (Rk)
+              for (const rk of Rk) kk.activeCamera && 0 === (rk.layerMask & kk.activeCamera.layerMask) || rk.isReady && !rk.isReady() && (jk = !1)
           }
-          this.onAfterRenderObservable.notifyObservers(qe), Me > 1 && (ee.incrementRenderId(), ee.resetCachedMaterial())
+          this.onAfterRenderObservable.notifyObservers(Yk), rk > 1 && (kk.incrementRenderId(), kk.resetCachedMaterial())
         }
-        return this._engine.currentRenderPassId = Pe, Ne
+        return this._engine.currentRenderPassId = Rk, jk
       }
       _prepareRenderingManager() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const Ne = this._scene;
-        let Me, qe, ye = null;
-        const Ye = this.renderList ? this.renderList : Ne.frameGraph ? Ne.meshes : Ne.getActiveMeshes().data,
-          te = this.renderList || Ne.frameGraph ? Ye.length : Ne.getActiveMeshes().length;
-        if (this.getCustomRenderList && (ye = this.getCustomRenderList(ee, Ye, te)), ye) Me = ye.length, qe = this.forceLayerMaskCheck;
+        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Rk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const jk = this._scene;
+        let rk, Yk, Qk = null;
+        const wk = this.renderList ? this.renderList : jk.frameGraph ? jk.meshes : jk.getActiveMeshes().data,
+          Tk = this.renderList || jk.frameGraph ? wk.length : jk.getActiveMeshes().length;
+        if (this.getCustomRenderList && (Qk = this.getCustomRenderList(kk, wk, Tk)), Qk) rk = Qk.length, Yk = this.forceLayerMaskCheck;
         else {
-          if (this._defaultRenderListPrepared && !Pe && !this._engine.isWebGPU) return Ye;
-          this._defaultRenderListPrepared = !0, ye = Ye, Me = te, qe = !this.renderList || this.forceLayerMaskCheck
+          if (this._defaultRenderListPrepared && !Rk && !this._engine.isWebGPU) return wk;
+          this._defaultRenderListPrepared = !0, Qk = wk, rk = Tk, Yk = !this.renderList || this.forceLayerMaskCheck
         }
-        const le = Ne.activeCamera,
-          se = this.cameraForLOD ?? le,
-          Qe = Ne.getBoundingBoxRenderer?.();
-        if (Ne._activeMeshesFrozen && this._isFrozen) {
-          if (this._renderingManager.resetSprites(), this.enableBoundingBoxRendering && Qe) {
-            Qe.reset();
-            for (let ee = 0; ee < this._activeBoundingBoxes.length; ee++) {
-              const Pe = this._activeBoundingBoxes.data[ee];
-              Qe.renderList.push(Pe)
+        const ck = jk.activeCamera,
+          yk = this.cameraForLOD ?? ck,
+          Uk = jk.getBoundingBoxRenderer?.();
+        if (jk._activeMeshesFrozen && this._isFrozen) {
+          if (this._renderingManager.resetSprites(), this.enableBoundingBoxRendering && Uk) {
+            Uk.reset();
+            for (let kk = 0; kk < this._activeBoundingBoxes.length; kk++) {
+              const Rk = this._activeBoundingBoxes.data[kk];
+              Uk.renderList.push(Rk)
             }
           }
-          return ye
+          return Qk
         }
-        if (this._renderingManager.reset(), this._activeMeshes.reset(), this._activeBoundingBoxes.reset(), Qe && Qe.reset(), this.renderMeshes) {
-          const ee = Ne.getRenderId(),
-            Pe = Ne.getFrameId();
-          for (let Ye = 0; Ye < Me; Ye++) {
-            const Me = ye[Ye];
-            if (Me && !Me.isBlocked) {
+        if (this._renderingManager.reset(), this._activeMeshes.reset(), this._activeBoundingBoxes.reset(), Uk && Uk.reset(), this.renderMeshes) {
+          const kk = jk.getRenderId(),
+            Rk = jk.getFrameId();
+          for (let wk = 0; wk < rk; wk++) {
+            const rk = Qk[wk];
+            if (rk && !rk.isBlocked) {
               if (this.customIsReadyFunction) {
-                if (!this.customIsReadyFunction(Me, this.refreshRate, !1)) {
+                if (!this.customIsReadyFunction(rk, this.refreshRate, !1)) {
                   this.resetRefreshCounter();
                   continue
                 }
-              } else if (!Me.isReady(0 === this.refreshRate)) {
+              } else if (!rk.isReady(0 === this.refreshRate)) {
                 this.resetRefreshCounter();
                 continue
               }
-              let ye, Ye;
-              if (se) {
-                const ee = Me._internalAbstractMeshDataInfo._currentLOD.get(se);
-                ee && ee[1] === Pe ? ye = ee[0] : (ye = Ne.customLODSelector ? Ne.customLODSelector(Me, se) : Me.getLOD(se), ee ? (ee[0] = ye, ee[1] = Pe) : Me._internalAbstractMeshDataInfo._currentLOD.set(se, [ye, Pe]))
-              } else ye = Me;
-              if (!ye) continue;
-              if (ye !== Me && 0 !== ye.billboardMode && ye.computeWorldMatrix(), ye._preActivateForIntermediateRendering(ee), Ye = !(!qe || !le) && 0 === (Me.layerMask & le.layerMask), Me.isEnabled() && Me.isVisible && Me.FW && !Ye) {
-                if (this._activeMeshes.push(Me), ye._internalAbstractMeshDataInfo._wasActiveLastFrame = !0, ye !== Me && ye._activate(ee, !0), this.enableBoundingBoxRendering && Qe && Qe._preActiveMesh(Me), Me._activate(ee, !0) && Me.FW.length) {
-                  Me.rNe ? Me._internalAbstractMeshDataInfo._actAsRegularMesh && (ye = Me) : ye._internalAbstractMeshDataInfo._onlyForInstancesIntermediate = !1, ye._internalAbstractMeshDataInfo._isActiveIntermediate = !0, Ne._prepareSkeleton(ye);
-                  for (let ee = 0; ee < ye.FW.length; ee++) {
-                    const Pe = ye.FW[ee];
-                    this.enableBoundingBoxRendering && Qe && Qe._evaluateSubMesh(Me, Pe), this._renderingManager.dispatch(Pe, ye)
+              let Qk, wk;
+              if (yk) {
+                const kk = rk._internalAbstractMeshDataInfo._currentLOD.get(yk);
+                kk && kk[1] === Rk ? Qk = kk[0] : (Qk = jk.customLODSelector ? jk.customLODSelector(rk, yk) : rk.getLOD(yk), kk ? (kk[0] = Qk, kk[1] = Rk) : rk._internalAbstractMeshDataInfo._currentLOD.set(yk, [Qk, Rk]))
+              } else Qk = rk;
+              if (!Qk) continue;
+              if (Qk !== rk && 0 !== Qk.billboardMode && Qk.computeWorldMatrix(), Qk._preActivateForIntermediateRendering(kk), wk = !(!Yk || !ck) && 0 === (rk.layerMask & ck.layerMask), rk.isEnabled() && rk.isVisible && rk.JF && !wk) {
+                if (this._activeMeshes.push(rk), Qk._internalAbstractMeshDataInfo._wasActiveLastFrame = !0, Qk !== rk && Qk._activate(kk, !0), this.enableBoundingBoxRendering && Uk && Uk._preActiveMesh(rk), rk._activate(kk, !0) && rk.JF.length) {
+                  rk.Yrk ? rk._internalAbstractMeshDataInfo._actAsRegularMesh && (Qk = rk) : Qk._internalAbstractMeshDataInfo._onlyForInstancesIntermediate = !1, Qk._internalAbstractMeshDataInfo._isActiveIntermediate = !0, jk._prepareSkeleton(Qk);
+                  for (let kk = 0; kk < Qk.JF.length; kk++) {
+                    const Rk = Qk.JF[kk];
+                    this.enableBoundingBoxRendering && Uk && Uk._evaluateSubMesh(rk, Rk), this._renderingManager.dispatch(Rk, Qk)
                   }
                 }
-                Me._postActivate()
+                rk._postActivate()
               }
             }
           }
         }
-        if (this.enableBoundingBoxRendering && Qe && Pe)
-          for (let xe = 0; xe < Qe.renderList.length; xe++) {
-            const ee = Qe.renderList.data[xe];
-            this._activeBoundingBoxes.push(ee)
+        if (this.enableBoundingBoxRendering && Uk && Rk)
+          for (let Ak = 0; Ak < Uk.renderList.length; Ak++) {
+            const kk = Uk.renderList.data[Ak];
+            this._activeBoundingBoxes.push(kk)
           }
         if (this._scene.particlesEnabled && this.renderParticles) {
           this._scene.onBeforeParticlesRenderingObservable.notifyObservers(this._scene);
-          const ee = this.particleSystemList || Ne.jW;
-          for (let Pe = 0; Pe < ee.length; Pe++) {
-            const Ne = ee[Pe],
-              Me = Ne.emitter;
-            Ne.isStarted() && Me && (!Me.position || Me.isEnabled()) && this._renderingManager.dispatchParticles(Ne)
+          const kk = this.particleSystemList || jk.vF;
+          for (let Rk = 0; Rk < kk.length; Rk++) {
+            const jk = kk[Rk],
+              rk = jk.emitter;
+            jk.isStarted() && rk && (!rk.position || rk.isEnabled()) && this._renderingManager.dispatchParticles(jk)
           }
           this._scene.onAfterParticlesRenderingObservable.notifyObservers(this._scene)
         }
-        return ye
+        return Qk
       }
       get renderingManager() {
         return this._renderingManager
       }
-      setRenderingOrder(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        this._renderingManager.setRenderingOrder(ee, Pe, Ne, Me)
+      setRenderingOrder(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          rk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+        this._renderingManager.setRenderingOrder(kk, Rk, jk, rk)
       }
-      setRenderingAutoClearDepthStencil(ee, Pe) {
-        let Ne = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
-          Me = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        this._renderingManager.setRenderingAutoClearDepthStencil(ee, Pe, Ne, Me), this._renderingManager._useSceneAutoClearSetup = !1
+      setRenderingAutoClearDepthStencil(kk, Rk) {
+        let jk = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
+          rk = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        this._renderingManager.setRenderingAutoClearDepthStencil(kk, Rk, jk, rk), this._renderingManager._useSceneAutoClearSetup = !1
       }
       clone() {
-        const ee = new De(this.name, this._scene, this.options);
-        return this.renderList && (ee.renderList = this.renderList.slice(0)), ee
+        const kk = new Fk(this.name, this._scene, this.options);
+        return this.renderList && (kk.renderList = this.renderList.slice(0)), kk
       }
       dispose() {
-        const ee = this.renderList ? this.renderList : this._scene.getActiveMeshes().data,
-          Pe = this.renderList ? this.renderList.length : this._scene.getActiveMeshes().length;
-        for (let Ne = 0; Ne < Pe; Ne++) {
-          const Pe = ee[Ne];
-          Pe && void 0 !== Pe.getMaterialForRenderPass(this.renderPassId) && Pe.setMaterialForRenderPass(this.renderPassId, void 0)
+        const kk = this.renderList ? this.renderList : this._scene.getActiveMeshes().data,
+          Rk = this.renderList ? this.renderList.length : this._scene.getActiveMeshes().length;
+        for (let jk = 0; jk < Rk; jk++) {
+          const Rk = kk[jk];
+          Rk && void 0 !== Rk.getMaterialForRenderPass(this.renderPassId) && Rk.setMaterialForRenderPass(this.renderPassId, void 0)
         }
         if (this.onInitRenderingObservable.clear(), this.onFinishRenderingObservable.clear(), this.onBeforeRenderObservable.clear(), this.onAfterRenderObservable.clear(), this.onBeforeRenderingManagerRenderObservable.clear(), this.onAfterRenderingManagerRenderObservable.clear(), this.onFastPathRenderObservable.clear(), this._releaseRenderPassId(), this.renderList = null, this._sceneUBOs)
-          for (const Ne of this._sceneUBOs) Ne.dispose();
+          for (const jk of this._sceneUBOs) jk.dispose();
         this._sceneUBOs = void 0, this._scene.removeObjectRenderer(this)
       }
       _rebuild() {
-        this.refreshRate === De.REFRESHRATE_RENDER_ONCE && (this.refreshRate = De.REFRESHRATE_RENDER_ONCE)
+        this.refreshRate === Fk.REFRESHRATE_RENDER_ONCE && (this.refreshRate = Fk.REFRESHRATE_RENDER_ONCE)
       }
       freeRenderingGroups() {
         this._renderingManager && this._renderingManager.freeRenderingGroups()
       }
     }
-    De.REFRESHRATE_RENDER_ONCE = 0, De.REFRESHRATE_RENDER_ONEVERYFRAME = 1, De.REFRESHRATE_RENDER_ONEVERYTWOFRAMES = 2;
-    var Je = Ne(43e3);
-    class ve extends Se.g {
+    Fk.REFRESHRATE_RENDER_ONCE = 0, Fk.REFRESHRATE_RENDER_ONEVERYFRAME = 1, Fk.REFRESHRATE_RENDER_ONEVERYTWOFRAMES = 2;
+    var Hk = jk(43216);
+    class Zk extends Sk.g {
       get renderListPredicate() {
         return this._objectRenderer.renderListPredicate
       }
-      set renderListPredicate(ee) {
-        this._objectRenderer.renderListPredicate = ee
+      set renderListPredicate(kk) {
+        this._objectRenderer.renderListPredicate = kk
       }
       get renderList() {
         return this._objectRenderer.renderList
       }
-      set renderList(ee) {
-        this._objectRenderer.renderList = ee
+      set renderList(kk) {
+        this._objectRenderer.renderList = kk
       }
       get particleSystemList() {
         return this._objectRenderer.particleSystemList
       }
-      set particleSystemList(ee) {
-        this._objectRenderer.particleSystemList = ee
+      set particleSystemList(kk) {
+        this._objectRenderer.particleSystemList = kk
       }
       get getCustomRenderList() {
         return this._objectRenderer.getCustomRenderList
       }
-      set getCustomRenderList(ee) {
-        this._objectRenderer.getCustomRenderList = ee
+      set getCustomRenderList(kk) {
+        this._objectRenderer.getCustomRenderList = kk
       }
       get renderParticles() {
         return this._objectRenderer.renderParticles
       }
-      set renderParticles(ee) {
-        this._objectRenderer.renderParticles = ee
+      set renderParticles(kk) {
+        this._objectRenderer.renderParticles = kk
       }
       get renderSprites() {
         return this._objectRenderer.renderSprites
       }
-      set renderSprites(ee) {
-        this._objectRenderer.renderSprites = ee
+      set renderSprites(kk) {
+        this._objectRenderer.renderSprites = kk
       }
       get enableBoundingBoxRendering() {
         return this._objectRenderer.enableBoundingBoxRendering
       }
-      set enableBoundingBoxRendering(ee) {
-        this._objectRenderer.enableBoundingBoxRendering = ee
+      set enableBoundingBoxRendering(kk) {
+        this._objectRenderer.enableBoundingBoxRendering = kk
       }
       get enableOutlineRendering() {
         return this._objectRenderer.enableOutlineRendering
       }
-      set enableOutlineRendering(ee) {
-        this._objectRenderer.enableOutlineRendering = ee
+      set enableOutlineRendering(kk) {
+        this._objectRenderer.enableOutlineRendering = kk
       }
       get forceLayerMaskCheck() {
         return this._objectRenderer.forceLayerMaskCheck
       }
-      set forceLayerMaskCheck(ee) {
-        this._objectRenderer.forceLayerMaskCheck = ee
+      set forceLayerMaskCheck(kk) {
+        this._objectRenderer.forceLayerMaskCheck = kk
       }
       get activeCamera() {
         return this._objectRenderer.activeCamera
       }
-      set activeCamera(ee) {
-        this._objectRenderer.activeCamera = ee
+      set activeCamera(kk) {
+        this._objectRenderer.activeCamera = kk
       }
       get cameraForLOD() {
         return this._objectRenderer.cameraForLOD
       }
-      set cameraForLOD(ee) {
-        this._objectRenderer.cameraForLOD = ee
+      set cameraForLOD(kk) {
+        this._objectRenderer.cameraForLOD = kk
       }
       get disableImageProcessing() {
         return this._objectRenderer.disableImageProcessing
       }
-      set disableImageProcessing(ee) {
-        this._objectRenderer.disableImageProcessing = ee
+      set disableImageProcessing(kk) {
+        this._objectRenderer.disableImageProcessing = kk
       }
       get customIsReadyFunction() {
         return this._objectRenderer.customIsReadyFunction
       }
-      set customIsReadyFunction(ee) {
-        this._objectRenderer.customIsReadyFunction = ee
+      set customIsReadyFunction(kk) {
+        this._objectRenderer.customIsReadyFunction = kk
       }
       get customRenderFunction() {
         return this._objectRenderer.customRenderFunction
       }
-      set customRenderFunction(ee) {
-        this._objectRenderer.customRenderFunction = ee
+      set customRenderFunction(kk) {
+        this._objectRenderer.customRenderFunction = kk
       }
       get postProcesses() {
         return this._postProcesses
@@ -988,29 +988,29 @@ export const modules = {
       get _prePassEnabled() {
         return !!this._prePassRenderTarget && this._prePassRenderTarget.enabled
       }
-      set onAfterUnbind(ee) {
-        this._onAfterUnbindObserver && this.onAfterUnbindObservable.remove(this._onAfterUnbindObserver), this._onAfterUnbindObserver = this.onAfterUnbindObservable.add(ee)
+      set onAfterUnbind(kk) {
+        this._onAfterUnbindObserver && this.onAfterUnbindObservable.remove(this._onAfterUnbindObserver), this._onAfterUnbindObserver = this.onAfterUnbindObservable.add(kk)
       }
       get onBeforeRenderObservable() {
         return this._objectRenderer.onBeforeRenderObservable
       }
-      set onBeforeRender(ee) {
-        this._onBeforeRenderObserver && this.onBeforeRenderObservable.remove(this._onBeforeRenderObserver), this._onBeforeRenderObserver = this.onBeforeRenderObservable.add(ee)
+      set onBeforeRender(kk) {
+        this._onBeforeRenderObserver && this.onBeforeRenderObservable.remove(this._onBeforeRenderObserver), this._onBeforeRenderObserver = this.onBeforeRenderObservable.add(kk)
       }
       get onAfterRenderObservable() {
         return this._objectRenderer.onAfterRenderObservable
       }
-      set onAfterRender(ee) {
-        this._onAfterRenderObserver && this.onAfterRenderObservable.remove(this._onAfterRenderObserver), this._onAfterRenderObserver = this.onAfterRenderObservable.add(ee)
+      set onAfterRender(kk) {
+        this._onAfterRenderObserver && this.onAfterRenderObservable.remove(this._onAfterRenderObserver), this._onAfterRenderObserver = this.onAfterRenderObservable.add(kk)
       }
-      set onClear(ee) {
-        this._onClearObserver && this.onClearObservable.remove(this._onClearObserver), this._onClearObserver = this.onClearObservable.add(ee)
+      set onClear(kk) {
+        this._onClearObserver && this.onClearObservable.remove(this._onClearObserver), this._onClearObserver = this.onClearObservable.add(kk)
       }
       get _waitingRenderList() {
         return this._objectRenderer._waitingRenderList
       }
-      set _waitingRenderList(ee) {
-        this._objectRenderer._waitingRenderList = ee
+      set _waitingRenderList(kk) {
+        this._objectRenderer._waitingRenderList = kk
       }
       get renderPassId() {
         return this._objectRenderer.renderPassId
@@ -1021,8 +1021,8 @@ export const modules = {
       get currentRefreshId() {
         return this._objectRenderer.currentRefreshId
       }
-      setMaterialForRendering(ee, Pe) {
-        this._objectRenderer.setMaterialForRendering(ee, Pe)
+      setMaterialForRendering(kk, Rk) {
+        this._objectRenderer.setMaterialForRendering(kk, Rk)
       }
       get isMulti() {
         return this._renderTarget?.isMulti ?? !1
@@ -1036,11 +1036,11 @@ export const modules = {
       _onRatioRescale() {
         this._sizeRatio && this.resize(this._initialSizeParameter)
       }
-      set boundingBoxSize(ee) {
-        if (this._boundingBoxSize && this._boundingBoxSize.equals(ee)) return;
-        this._boundingBoxSize = ee;
-        const Pe = this.W4();
-        Pe && Pe.markAllMaterialsAsDirty(1)
+      set boundingBoxSize(kk) {
+        if (this._boundingBoxSize && this._boundingBoxSize.equals(kk)) return;
+        this._boundingBoxSize = kk;
+        const Rk = this.e_();
+        Rk && Rk.markAllMaterialsAsDirty(1)
       }
       get boundingBoxSize() {
         return this._boundingBoxSize
@@ -1048,108 +1048,108 @@ export const modules = {
       get depthStencilTexture() {
         return this._renderTarget?._depthStencilTexture ?? null
       }
-      constructor(ee, Pe, Ne) {
-        let Me, ye, Ye = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          te = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          le = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
-          se = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-          Qe = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : Se.g.TRILINEAR_SAMPLINGMODE,
-          Re = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
-          Le = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
-          me = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
-          he = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : 5,
-          ue = arguments.length > 12 && void 0 !== arguments[12] && arguments[12],
-          He = arguments.length > 13 ? arguments[13] : void 0,
-          Xe = arguments.length > 14 ? arguments[14] : void 0,
-          de = arguments.length > 15 && void 0 !== arguments[15] && arguments[15],
-          Ve = arguments.length > 16 && void 0 !== arguments[16] && arguments[16],
-          Ze = !0,
-          je = !1;
-        if ("object" === typeof Ye) {
-          const ee = Ye;
-          Ye = !!ee.generateMipMaps, te = ee.doNotChangeAspectRatio ?? !0, le = ee.type ?? 0, se = !!ee.isCube, Qe = ee.samplingMode ?? Se.g.TRILINEAR_SAMPLINGMODE, Re = ee.generateDepthBuffer ?? !0, Le = !!ee.generateStencilBuffer, me = !!ee.isMulti, he = ee.format ?? 5, ue = !!ee.delayAllocation, He = ee.samples, Xe = ee.creationFlags, de = !!ee.noColorAttachment, Ve = !!ee.useSRGBBuffer, Me = ee.colorAttachment, Ze = ee.gammaSpace ?? Ze, ye = ee.existingObjectRenderer, je = !!ee.enableClusteredLights
+      constructor(kk, Rk, jk) {
+        let rk, Qk, wk = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          Tk = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          ck = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+          yk = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+          Uk = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : Sk.g.TRILINEAR_SAMPLINGMODE,
+          Ck = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
+          Ek = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
+          Gk = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
+          Lk = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : 5,
+          Dk = arguments.length > 12 && void 0 !== arguments[12] && arguments[12],
+          bk = arguments.length > 13 ? arguments[13] : void 0,
+          Bk = arguments.length > 14 ? arguments[14] : void 0,
+          Ik = arguments.length > 15 && void 0 !== arguments[15] && arguments[15],
+          dk = arguments.length > 16 && void 0 !== arguments[16] && arguments[16],
+          qk = !0,
+          nk = !1;
+        if ("object" === typeof wk) {
+          const kk = wk;
+          wk = !!kk.generateMipMaps, Tk = kk.doNotChangeAspectRatio ?? !0, ck = kk.type ?? 0, yk = !!kk.isCube, Uk = kk.samplingMode ?? Sk.g.TRILINEAR_SAMPLINGMODE, Ck = kk.generateDepthBuffer ?? !0, Ek = !!kk.generateStencilBuffer, Gk = !!kk.isMulti, Lk = kk.format ?? 5, Dk = !!kk.delayAllocation, bk = kk.samples, Bk = kk.creationFlags, Ik = !!kk.noColorAttachment, dk = !!kk.useSRGBBuffer, rk = kk.colorAttachment, qk = kk.gammaSpace ?? qk, Qk = kk.existingObjectRenderer, nk = !!kk.enableClusteredLights
         }
-        if (super(null, Ne, !Ye, void 0, Qe, void 0, void 0, void 0, void 0, he), this.ignoreCameraViewport = !1, this.onBeforeBindObservable = new xe.b, this.onAfterUnbindObservable = new xe.b, this.onClearObservable = new xe.b, this.onResizeObservable = new xe.b, this._cleared = !1, this.skipInitialClear = !1, this._samples = 1, this._canRescale = !0, this._renderTarget = null, this._dontDisposeObjectRenderer = !1, this.boundingBoxPosition = qe.q.Zero(), this._disableEngineStages = !1, this._dumpToolsLoading = !1, !(Ne = this.W4())) return;
-        const Ke = this.W4().IH();
-        this._gammaSpace = Ze, this._coordinatesMode = Se.g.PROJECTION_MODE, this.name = ee, this.isRenderTarget = !0, this._initialSizeParameter = Pe, this._dontDisposeObjectRenderer = !!ye, this._processSizeParameter(Pe), this._objectRenderer = ye ?? new De(ee, Ne, {
-          numPasses: se ? 6 : this.getRenderLayers() || 1,
-          doNotChangeAspectRatio: te,
-          enableClusteredLights: je
+        if (super(null, jk, !wk, void 0, Uk, void 0, void 0, void 0, void 0, Lk), this.ignoreCameraViewport = !1, this.onBeforeBindObservable = new Ak.e, this.onAfterUnbindObservable = new Ak.e, this.onClearObservable = new Ak.e, this.onResizeObservable = new Ak.e, this._cleared = !1, this.skipInitialClear = !1, this._samples = 1, this._canRescale = !0, this._renderTarget = null, this._dontDisposeObjectRenderer = !1, this.boundingBoxPosition = Yk.q.Zero(), this._disableEngineStages = !1, this._dumpToolsLoading = !1, !(jk = this.e_())) return;
+        const Kk = this.e_().YB();
+        this._gammaSpace = qk, this._coordinatesMode = Sk.g.PROJECTION_MODE, this.name = kk, this.isRenderTarget = !0, this._initialSizeParameter = Rk, this._dontDisposeObjectRenderer = !!Qk, this._processSizeParameter(Rk), this._objectRenderer = Qk ?? new Fk(kk, jk, {
+          numPasses: yk ? 6 : this.getRenderLayers() || 1,
+          doNotChangeAspectRatio: Tk,
+          enableClusteredLights: nk
         }), this._onBeforeRenderingManagerRenderObserver = this._objectRenderer.onBeforeRenderingManagerRenderObservable.add((() => {
-          const ee = this._scene;
+          const kk = this._scene;
           if (!this._disableEngineStages)
-            for (const Pe of ee._beforeRenderTargetClearStage) Pe.action(this, this._currentFaceIndex, this._currentLayer);
-          if (this.onClearObservable.hasObservers() ? this.onClearObservable.notifyObservers(Ke) : this.skipInitialClear || Ke.clear(this.clearColor ?? ee.clearColor, !0, !0, !0), this._doNotChangeAspectRatio || ee.updateTransformMatrix(!0), !this._disableEngineStages)
-            for (const Pe of ee._beforeRenderTargetDrawStage) Pe.action(this, this._currentFaceIndex, this._currentLayer);
-          Ke._debugPushGroup && Ke._debugPushGroup(`Render to ${this.name} (face #${this._currentFaceIndex} layer #${this._currentLayer})`)
+            for (const Rk of kk._beforeRenderTargetClearStage) Rk.action(this, this._currentFaceIndex, this._currentLayer);
+          if (this.onClearObservable.hasObservers() ? this.onClearObservable.notifyObservers(Kk) : this.skipInitialClear || Kk.clear(this.clearColor ?? kk.clearColor, !0, !0, !0), this._doNotChangeAspectRatio || kk.updateTransformMatrix(!0), !this._disableEngineStages)
+            for (const Rk of kk._beforeRenderTargetDrawStage) Rk.action(this, this._currentFaceIndex, this._currentLayer);
+          Kk._debugPushGroup && Kk._debugPushGroup(`Render to ${this.name} (face #${this._currentFaceIndex} layer #${this._currentLayer})`)
         })), this._onAfterRenderingManagerRenderObserver = this._objectRenderer.onAfterRenderingManagerRenderObservable.add((() => {
-          if (Ke._debugPopGroup && Ke._debugPopGroup(), !this._disableEngineStages)
-            for (const Pe of this._scene._afterRenderTargetDrawStage) Pe.action(this, this._currentFaceIndex, this._currentLayer);
-          const ee = this._texture?.generateMipMaps ?? !1;
+          if (Kk._debugPopGroup && Kk._debugPopGroup(), !this._disableEngineStages)
+            for (const Rk of this._scene._afterRenderTargetDrawStage) Rk.action(this, this._currentFaceIndex, this._currentLayer);
+          const kk = this._texture?.generateMipMaps ?? !1;
           if (this._texture && (this._texture.generateMipMaps = !1), this._postProcessManager ? this._postProcessManager._finalizeFrame(!1, this._renderTarget ?? void 0, this._currentFaceIndex, this._postProcesses, this.ignoreCameraViewport) : this._currentUseCameraPostProcess && this._scene.postProcessManager._finalizeFrame(!1, this._renderTarget ?? void 0, this._currentFaceIndex), !this._disableEngineStages)
-            for (const Pe of this._scene._afterRenderTargetPostProcessStage) Pe.action(this, this._currentFaceIndex, this._currentLayer);
-          this._texture && (this._texture.generateMipMaps = ee), this._doNotChangeAspectRatio || this._scene.updateTransformMatrix(!0), this._currentDumpForDebug && (this._dumpTools ? this._dumpTools.DumpFramebuffer(this.getRenderWidth(), this.getRenderHeight(), Ke) : Fe.c.Error("dumpTools module is still being loaded. To speed up the process import dump tools directly in your project"))
+            for (const Rk of this._scene._afterRenderTargetPostProcessStage) Rk.action(this, this._currentFaceIndex, this._currentLayer);
+          this._texture && (this._texture.generateMipMaps = kk), this._doNotChangeAspectRatio || this._scene.updateTransformMatrix(!0), this._currentDumpForDebug && (this._dumpTools ? this._dumpTools.DumpFramebuffer(this.getRenderWidth(), this.getRenderHeight(), Kk) : lk.b.Error("dumpTools module is still being loaded. To speed up the process import dump tools directly in your project"))
         })), this._onFastPathRenderObserver = this._objectRenderer.onFastPathRenderObservable.add((() => {
-          this.onClearObservable.hasObservers() ? this.onClearObservable.notifyObservers(Ke) : this.skipInitialClear || Ke.clear(this.clearColor || this._scene.clearColor, !0, !0, !0)
-        })), this._resizeObserver = Ke.onResizeObservable.add((() => {})), this._generateMipMaps = !!Ye, this._doNotChangeAspectRatio = te, me || (this._renderTargetOptions = {
-          generateMipMaps: Ye,
-          type: le,
+          this.onClearObservable.hasObservers() ? this.onClearObservable.notifyObservers(Kk) : this.skipInitialClear || Kk.clear(this.clearColor || this._scene.clearColor, !0, !0, !0)
+        })), this._resizeObserver = Kk.onResizeObservable.add((() => {})), this._generateMipMaps = !!wk, this._doNotChangeAspectRatio = Tk, Gk || (this._renderTargetOptions = {
+          generateMipMaps: wk,
+          type: ck,
           format: this._format ?? void 0,
           samplingMode: this.samplingMode,
-          generateDepthBuffer: Re,
-          generateStencilBuffer: Le,
-          samples: He,
-          creationFlags: Xe,
-          noColorAttachment: de,
-          useSRGBBuffer: Ve,
-          colorAttachment: Me,
+          generateDepthBuffer: Ck,
+          generateStencilBuffer: Ek,
+          samples: bk,
+          creationFlags: Bk,
+          noColorAttachment: Ik,
+          useSRGBBuffer: dk,
+          colorAttachment: rk,
           label: this.name
-        }, this.samplingMode === Se.g.NEAREST_SAMPLINGMODE && (this.wrapU = Se.g.CLAMP_ADDRESSMODE, this.wrapV = Se.g.CLAMP_ADDRESSMODE), ue || (se ? (this._renderTarget = Ne.IH().createRenderTargetCubeTexture(this.getRenderSize(), this._renderTargetOptions), this.coordinatesMode = Se.g.INVCUBIC_MODE, this._textureMatrix = qe.c.Identity()) : this._renderTarget = Ne.IH().createRenderTargetTexture(this._size, this._renderTargetOptions), this._texture = this._renderTarget.texture, void 0 !== He && (this.samples = He)))
+        }, this.samplingMode === Sk.g.NEAREST_SAMPLINGMODE && (this.wrapU = Sk.g.CLAMP_ADDRESSMODE, this.wrapV = Sk.g.CLAMP_ADDRESSMODE), Dk || (yk ? (this._renderTarget = jk.YB().createRenderTargetCubeTexture(this.getRenderSize(), this._renderTargetOptions), this.coordinatesMode = Sk.g.INVCUBIC_MODE, this._textureMatrix = Yk.e.Identity()) : this._renderTarget = jk.YB().createRenderTargetTexture(this._size, this._renderTargetOptions), this._texture = this._renderTarget.texture, void 0 !== bk && (this.samples = bk)))
       }
       createDepthStencilTexture() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          Pe = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          Ne = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
-          qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 14,
-          ye = arguments.length > 5 ? arguments[5] : void 0;
-        this._renderTarget?.createDepthStencilTexture(ee, Pe, Ne, Me, qe, ye)
+        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Rk = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          jk = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          rk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
+          Yk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 14,
+          Qk = arguments.length > 5 ? arguments[5] : void 0;
+        this._renderTarget?.createDepthStencilTexture(kk, Rk, jk, rk, Yk, Qk)
       }
-      _processSizeParameter(ee) {
-        if (ee.ratio) {
-          this._sizeRatio = ee.ratio;
-          const Pe = this._getEngine();
+      _processSizeParameter(kk) {
+        if (kk.ratio) {
+          this._sizeRatio = kk.ratio;
+          const Rk = this._getEngine();
           this._size = {
-            width: this._bestReflectionRenderTargetDimension(Pe.getRenderWidth(), this._sizeRatio),
-            height: this._bestReflectionRenderTargetDimension(Pe.getRenderHeight(), this._sizeRatio)
+            width: this._bestReflectionRenderTargetDimension(Rk.getRenderWidth(), this._sizeRatio),
+            height: this._bestReflectionRenderTargetDimension(Rk.getRenderHeight(), this._sizeRatio)
           }
-        } else this._size = ee
+        } else this._size = kk
       }
       get samples() {
         return this._renderTarget?.samples ?? this._samples
       }
-      set samples(ee) {
-        this._renderTarget && (this._samples = this._renderTarget.setSamples(ee))
+      set samples(kk) {
+        this._renderTarget && (this._samples = this._renderTarget.setSamples(kk))
       }
-      addPostProcess(ee) {
+      addPostProcess(kk) {
         if (!this._postProcessManager) {
-          const ee = this.W4();
-          if (!ee) return;
-          this._postProcessManager = new Ze.b(ee), this._postProcesses = new Array
+          const kk = this.e_();
+          if (!kk) return;
+          this._postProcessManager = new qk.d(kk), this._postProcesses = new Array
         }
-        this._postProcesses.push(ee), this._postProcesses[0].autoClear = !1
+        this._postProcesses.push(kk), this._postProcesses[0].autoClear = !1
       }
       clearPostProcesses() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        let kk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
         if (this._postProcesses) {
-          if (ee)
-            for (const ee of this._postProcesses) ee.dispose();
+          if (kk)
+            for (const kk of this._postProcesses) kk.dispose();
           this._postProcesses = []
         }
       }
-      removePostProcess(ee) {
+      removePostProcess(kk) {
         if (!this._postProcesses) return;
-        const Pe = this._postProcesses.indexOf(ee); - 1 !== Pe && (this._postProcesses.splice(Pe, 1), this._postProcesses.length > 0 && (this._postProcesses[0].autoClear = !1))
+        const Rk = this._postProcesses.indexOf(kk); - 1 !== Rk && (this._postProcesses.splice(Rk, 1), this._postProcesses.length > 0 && (this._postProcesses[0].autoClear = !1))
       }
       resetRefreshCounter() {
         this._objectRenderer.resetRefreshCounter()
@@ -1157,8 +1157,8 @@ export const modules = {
       get refreshRate() {
         return this._objectRenderer.refreshRate
       }
-      set refreshRate(ee) {
-        this._objectRenderer.refreshRate = ee
+      set refreshRate(kk) {
+        this._objectRenderer.refreshRate = kk
       }
       _shouldRender() {
         return this._objectRenderer.shouldRender()
@@ -1173,10 +1173,10 @@ export const modules = {
         return this._size.width ? this._size.height : this._size
       }
       getRenderLayers() {
-        const ee = this._size.layers;
-        if (ee) return ee;
-        const Pe = this._size.depth;
-        return Pe || 0
+        const kk = this._size.layers;
+        if (kk) return kk;
+        const Rk = this._size.depth;
+        return Rk || 0
       }
       disableRescaling() {
         this._canRescale = !1
@@ -1184,92 +1184,92 @@ export const modules = {
       get canRescale() {
         return this._canRescale
       }
-      scale(ee) {
-        const Pe = Math.max(1, this.getRenderSize() * ee);
-        this.resize(Pe)
+      scale(kk) {
+        const Rk = Math.max(1, this.getRenderSize() * kk);
+        this.resize(Rk)
       }
       getReflectionTextureMatrix() {
         return this.isCube ? this._textureMatrix : super.getReflectionTextureMatrix()
       }
-      resize(ee) {
-        const Pe = this.isCube;
+      resize(kk) {
+        const Rk = this.isCube;
         this._renderTarget?.dispose(), this._renderTarget = null;
-        const Ne = this.W4();
-        Ne && (this._processSizeParameter(ee), this._renderTarget = Pe ? Ne.IH().createRenderTargetCubeTexture(this.getRenderSize(), this._renderTargetOptions) : Ne.IH().createRenderTargetTexture(this._size, this._renderTargetOptions), this._texture = this._renderTarget.texture, void 0 !== this._renderTargetOptions.samples && (this.samples = this._renderTargetOptions.samples), this.onResizeObservable.hasObservers() && this.onResizeObservable.notifyObservers(this))
+        const jk = this.e_();
+        jk && (this._processSizeParameter(kk), this._renderTarget = Rk ? jk.YB().createRenderTargetCubeTexture(this.getRenderSize(), this._renderTargetOptions) : jk.YB().createRenderTargetTexture(this._size, this._renderTargetOptions), this._texture = this._renderTarget.texture, void 0 !== this._renderTargetOptions.samples && (this.samples = this._renderTargetOptions.samples), this.onResizeObservable.hasObservers() && this.onResizeObservable.notifyObservers(this))
       }
       render() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this._render(ee, Pe)
+        let kk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          Rk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this._render(kk, Rk)
       }
       isReadyForRendering() {
-        this._dumpToolsLoading || (this._dumpToolsLoading = !0, Promise.resolve().then((() => Ne(55632))).then((ee => this._dumpTools = ee))), this._objectRenderer.prepareRenderList(), this.onBeforeBindObservable.notifyObservers(this), this._objectRenderer.initRender(this.getRenderWidth(), this.getRenderHeight());
-        const ee = this._objectRenderer._checkReadiness();
-        return this.onAfterUnbindObservable.notifyObservers(this), this._objectRenderer.finishRender(), ee
+        this._dumpToolsLoading || (this._dumpToolsLoading = !0, Promise.resolve().then((() => jk(55900))).then((kk => this._dumpTools = kk))), this._objectRenderer.prepareRenderList(), this.onBeforeBindObservable.notifyObservers(this), this._objectRenderer.initRender(this.getRenderWidth(), this.getRenderHeight());
+        const kk = this._objectRenderer._checkReadiness();
+        return this.onAfterUnbindObservable.notifyObservers(this), this._objectRenderer.finishRender(), kk
       }
       _render() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const Ne = this.W4();
-        if (!Ne) return;
-        void 0 !== this.useCameraPostProcesses && (ee = this.useCameraPostProcesses);
-        const Me = Ne.IH();
-        if (Me._debugPushGroup && Me._debugPushGroup(`Render to ${this.name}`), this._objectRenderer.prepareRenderList(), this.onBeforeBindObservable.notifyObservers(this), this._objectRenderer.initRender(this.getRenderWidth(), this.getRenderHeight()), !this.is2DArray && !this.is3D || this.isMulti)
+        let kk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          Rk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const jk = this.e_();
+        if (!jk) return;
+        void 0 !== this.useCameraPostProcesses && (kk = this.useCameraPostProcesses);
+        const rk = jk.YB();
+        if (rk._debugPushGroup && rk._debugPushGroup(`Render to ${this.name}`), this._objectRenderer.prepareRenderList(), this.onBeforeBindObservable.notifyObservers(this), this._objectRenderer.initRender(this.getRenderWidth(), this.getRenderHeight()), !this.is2DArray && !this.is3D || this.isMulti)
           if (this.isCube && !this.isMulti)
-            for (let qe = 0; qe < 6; qe++) this._renderToTarget(qe, ee, Pe), Ne.incrementRenderId(), Ne.resetCachedMaterial();
-          else this._renderToTarget(0, ee, Pe);
+            for (let Yk = 0; Yk < 6; Yk++) this._renderToTarget(Yk, kk, Rk), jk.incrementRenderId(), jk.resetCachedMaterial();
+          else this._renderToTarget(0, kk, Rk);
         else
-          for (let qe = 0; qe < this.getRenderLayers(); qe++) this._renderToTarget(0, ee, Pe, qe), Ne.incrementRenderId(), Ne.resetCachedMaterial();
-        this.onAfterUnbindObservable.notifyObservers(this), this._objectRenderer.finishRender(), Me._debugPopGroup && Me._debugPopGroup()
+          for (let Yk = 0; Yk < this.getRenderLayers(); Yk++) this._renderToTarget(0, kk, Rk, Yk), jk.incrementRenderId(), jk.resetCachedMaterial();
+        this.onAfterUnbindObservable.notifyObservers(this), this._objectRenderer.finishRender(), rk._debugPopGroup && rk._debugPopGroup()
       }
-      _bestReflectionRenderTargetDimension(ee, Pe) {
-        const Ne = ee * Pe,
-          qe = (0, Me.o)(Ne + 16384 / (128 + Ne));
-        return Math.min((0, Me.c)(ee), qe)
+      _bestReflectionRenderTargetDimension(kk, Rk) {
+        const jk = kk * Rk,
+          Yk = (0, rk.o)(jk + 16384 / (128 + jk));
+        return Math.min((0, rk.d)(kk), Yk)
       }
       _bindFrameBuffer() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const Ne = this.W4();
-        if (!Ne) return;
-        const Me = Ne.IH();
-        this._renderTarget && Me.bindFramebuffer(this._renderTarget, this.isCube ? ee : void 0, void 0, void 0, this.ignoreCameraViewport, 0, Pe)
+        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const jk = this.e_();
+        if (!jk) return;
+        const rk = jk.YB();
+        this._renderTarget && rk.bindFramebuffer(this._renderTarget, this.isCube ? kk : void 0, void 0, void 0, this.ignoreCameraViewport, 0, Rk)
       }
-      _unbindFrameBuffer(ee, Pe) {
-        this._renderTarget && ee.unBindFramebuffer(this._renderTarget, this.isCube, (() => {
-          this.onAfterRenderObservable.notifyObservers(Pe)
+      _unbindFrameBuffer(kk, Rk) {
+        this._renderTarget && kk.unBindFramebuffer(this._renderTarget, this.isCube, (() => {
+          this.onAfterRenderObservable.notifyObservers(Rk)
         }))
       }
-      _prepareFrame(ee, Pe, Ne, Me) {
-        this._postProcessManager ? this._prePassEnabled || this._postProcessManager._prepareFrame(this._texture, this._postProcesses) || this._bindFrameBuffer(Pe, Ne) : Me && ee.postProcessManager._prepareFrame(this._texture) || this._bindFrameBuffer(Pe, Ne)
+      _prepareFrame(kk, Rk, jk, rk) {
+        this._postProcessManager ? this._prePassEnabled || this._postProcessManager._prepareFrame(this._texture, this._postProcesses) || this._bindFrameBuffer(Rk, jk) : rk && kk.postProcessManager._prepareFrame(this._texture) || this._bindFrameBuffer(Rk, jk)
       }
-      _renderToTarget(ee, Pe, Ne) {
-        let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        const qe = this.W4();
-        if (!qe) return;
-        const ye = qe.IH();
-        this._currentFaceIndex = ee, this._currentLayer = Me, this._currentUseCameraPostProcess = Pe, this._currentDumpForDebug = Ne, this._prepareFrame(qe, ee, Me, Pe), this._objectRenderer.render(ee + Me, !0), this._unbindFrameBuffer(ye, ee), this._texture && this.isCube && 5 === ee && ye.generateMipMapsForCubemap(this._texture, !0)
+      _renderToTarget(kk, Rk, jk) {
+        let rk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        const Yk = this.e_();
+        if (!Yk) return;
+        const Qk = Yk.YB();
+        this._currentFaceIndex = kk, this._currentLayer = rk, this._currentUseCameraPostProcess = Rk, this._currentDumpForDebug = jk, this._prepareFrame(Yk, kk, rk, Rk), this._objectRenderer.render(kk + rk, !0), this._unbindFrameBuffer(Qk, kk), this._texture && this.isCube && 5 === kk && Qk.generateMipMapsForCubemap(this._texture, !0)
       }
-      setRenderingOrder(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        this._objectRenderer.setRenderingOrder(ee, Pe, Ne, Me)
+      setRenderingOrder(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          rk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+        this._objectRenderer.setRenderingOrder(kk, Rk, jk, rk)
       }
-      setRenderingAutoClearDepthStencil(ee, Pe) {
-        this._objectRenderer.setRenderingAutoClearDepthStencil(ee, Pe)
+      setRenderingAutoClearDepthStencil(kk, Rk) {
+        this._objectRenderer.setRenderingAutoClearDepthStencil(kk, Rk)
       }
       clone() {
-        const ee = this.getSize(),
-          Pe = new ve(this.name, ee, this.W4(), this._renderTargetOptions.generateMipMaps, this._doNotChangeAspectRatio, this._renderTargetOptions.type, this.isCube, this._renderTargetOptions.samplingMode, this._renderTargetOptions.generateDepthBuffer, this._renderTargetOptions.generateStencilBuffer, void 0, this._renderTargetOptions.format, void 0, this._renderTargetOptions.samples);
-        return Pe.hasAlpha = this.hasAlpha, Pe.level = this.level, Pe.coordinatesMode = this.coordinatesMode, this.renderList && (Pe.renderList = this.renderList.slice(0)), Pe
+        const kk = this.getSize(),
+          Rk = new Zk(this.name, kk, this.e_(), this._renderTargetOptions.generateMipMaps, this._doNotChangeAspectRatio, this._renderTargetOptions.type, this.isCube, this._renderTargetOptions.samplingMode, this._renderTargetOptions.generateDepthBuffer, this._renderTargetOptions.generateStencilBuffer, void 0, this._renderTargetOptions.format, void 0, this._renderTargetOptions.samples);
+        return Rk.hasAlpha = this.hasAlpha, Rk.level = this.level, Rk.coordinatesMode = this.coordinatesMode, this.renderList && (Rk.renderList = this.renderList.slice(0)), Rk
       }
       serialize() {
         if (!this.name) return null;
-        const ee = super.serialize();
-        if (ee.renderTargetSize = this.getRenderSize(), ee.renderList = [], this.renderList)
-          for (let Pe = 0; Pe < this.renderList.length; Pe++) ee.renderList.push(this.renderList[Pe].id);
-        return ee
+        const kk = super.serialize();
+        if (kk.renderTargetSize = this.getRenderSize(), kk.renderList = [], this.renderList)
+          for (let Rk = 0; Rk < this.renderList.length; Rk++) kk.renderList.push(this.renderList[Rk].id);
+        return kk
       }
       disposeFramebufferObjects() {
         this._renderTarget?.dispose(!0)
@@ -1278,12 +1278,12 @@ export const modules = {
         this._renderTarget?.releaseTextures(), this._texture = null
       }
       dispose() {
-        this.onResizeObservable.clear(), this.onClearObservable.clear(), this.onAfterUnbindObservable.clear(), this.onBeforeBindObservable.clear(), this._postProcessManager && (this._postProcessManager.dispose(), this._postProcessManager = null), this._prePassRenderTarget && this._prePassRenderTarget.dispose(), this._objectRenderer.onBeforeRenderingManagerRenderObservable.remove(this._onBeforeRenderingManagerRenderObserver), this._objectRenderer.onAfterRenderingManagerRenderObservable.remove(this._onAfterRenderingManagerRenderObserver), this._objectRenderer.onFastPathRenderObservable.remove(this._onFastPathRenderObserver), this._dontDisposeObjectRenderer || this._objectRenderer.dispose(), this.clearPostProcesses(!0), this._resizeObserver && (this.W4().IH().onResizeObservable.remove(this._resizeObserver), this._resizeObserver = null);
-        const ee = this.W4();
-        if (!ee) return;
-        let Pe = ee.customRenderTargets.indexOf(this);
-        Pe >= 0 && ee.customRenderTargets.splice(Pe, 1);
-        for (const Ne of ee.cameras) Pe = Ne.customRenderTargets.indexOf(this), Pe >= 0 && Ne.customRenderTargets.splice(Pe, 1);
+        this.onResizeObservable.clear(), this.onClearObservable.clear(), this.onAfterUnbindObservable.clear(), this.onBeforeBindObservable.clear(), this._postProcessManager && (this._postProcessManager.dispose(), this._postProcessManager = null), this._prePassRenderTarget && this._prePassRenderTarget.dispose(), this._objectRenderer.onBeforeRenderingManagerRenderObservable.remove(this._onBeforeRenderingManagerRenderObserver), this._objectRenderer.onAfterRenderingManagerRenderObservable.remove(this._onAfterRenderingManagerRenderObserver), this._objectRenderer.onFastPathRenderObservable.remove(this._onFastPathRenderObserver), this._dontDisposeObjectRenderer || this._objectRenderer.dispose(), this.clearPostProcesses(!0), this._resizeObserver && (this.e_().YB().onResizeObservable.remove(this._resizeObserver), this._resizeObserver = null);
+        const kk = this.e_();
+        if (!kk) return;
+        let Rk = kk.customRenderTargets.indexOf(this);
+        Rk >= 0 && kk.customRenderTargets.splice(Rk, 1);
+        for (const jk of kk.cameras) Rk = jk.customRenderTargets.indexOf(this), Rk >= 0 && jk.customRenderTargets.splice(Rk, 1);
         this._renderTarget?.dispose(), this._renderTarget = null, this._texture = null, super.dispose()
       }
       _rebuild() {
@@ -1296,47 +1296,47 @@ export const modules = {
         return 1
       }
     }
-    ve.REFRESHRATE_RENDER_ONCE = De.REFRESHRATE_RENDER_ONCE, ve.REFRESHRATE_RENDER_ONEVERYFRAME = De.REFRESHRATE_RENDER_ONEVERYFRAME, ve.REFRESHRATE_RENDER_ONEVERYTWOFRAMES = De.REFRESHRATE_RENDER_ONEVERYTWOFRAMES;
-    Object.getOwnPropertyDescriptor(ve.prototype, "noPrePassRenderer") || Object.defineProperty(ve.prototype, "noPrePassRenderer", (0, Je.h)("RenderTargetTexture", "noPrePassRenderer"));
-    var pe = Ne(42943);
-    class Ae extends He.d {
-      _gatherImports(ee, Pe) {
-        ee ? (this._webGPUReady = !0, Pe.push(Promise.all([Ne.e(421).then((() => Ne(66712)))]))) : Pe.push(Promise.all([Ne.e(422).then((() => Ne(66714)))])), super._gatherImports(ee, Pe)
+    Zk.REFRESHRATE_RENDER_ONCE = Fk.REFRESHRATE_RENDER_ONCE, Zk.REFRESHRATE_RENDER_ONEVERYFRAME = Fk.REFRESHRATE_RENDER_ONEVERYFRAME, Zk.REFRESHRATE_RENDER_ONEVERYTWOFRAMES = Fk.REFRESHRATE_RENDER_ONEVERYTWOFRAMES;
+    Object.getOwnPropertyDescriptor(Zk.prototype, "noPrePassRenderer") || Object.defineProperty(Zk.prototype, "noPrePassRenderer", (0, Hk.i)("RenderTargetTexture", "noPrePassRenderer"));
+    var tk = jk(43174);
+    class Xk extends bk.e {
+      _gatherImports(kk, Rk) {
+        kk ? (this._webGPUReady = !0, Rk.push(Promise.all([jk.e(421).then((() => jk(66993)))]))) : Rk.push(Promise.all([jk.e(422).then((() => jk(66999)))])), super._gatherImports(kk, Rk)
       }
-      constructor(ee) {
-        let Pe = arguments.length > 2 ? arguments[2] : void 0;
-        const Ne = {
-          name: ee,
-          engine: (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null) || pe.d.LastCreatedEngine,
+      constructor(kk) {
+        let Rk = arguments.length > 2 ? arguments[2] : void 0;
+        const jk = {
+          name: kk,
+          engine: (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null) || tk.d.LastCreatedEngine,
           useShaderStore: !0,
           useAsPostProcess: !0,
-          fragmentShader: Ae.FragmentUrl,
-          ...Pe
+          fragmentShader: Xk.FragmentUrl,
+          ...Rk
         };
-        Ne.engine || (Ne.engine = pe.d.LastCreatedEngine), super(Ne)
+        jk.engine || (jk.engine = tk.d.LastCreatedEngine), super(jk)
       }
     }
-    Ae.FragmentUrl = "pass";
-    class ne extends He.d {
-      _gatherImports(ee, Pe) {
-        ee ? (this._webGPUReady = !0, Pe.push(Promise.all([Ne.e(423).then((() => Ne(66721)))]))) : Pe.push(Promise.all([Ne.e(424).then((() => Ne(66728)))])), super._gatherImports(ee, Pe)
+    Xk.FragmentUrl = "pass";
+    class xk extends bk.e {
+      _gatherImports(kk, Rk) {
+        kk ? (this._webGPUReady = !0, Rk.push(Promise.all([jk.e(423).then((() => jk(67001)))]))) : Rk.push(Promise.all([jk.e(424).then((() => jk(67010)))])), super._gatherImports(kk, Rk)
       }
-      constructor(ee) {
+      constructor(kk) {
         super({
           ...arguments.length > 2 ? arguments[2] : void 0,
-          name: ee,
-          engine: (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null) || pe.d.LastCreatedEngine,
+          name: kk,
+          engine: (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null) || tk.d.LastCreatedEngine,
           useShaderStore: !0,
           useAsPostProcess: !0,
-          fragmentShader: ne.FragmentUrl,
+          fragmentShader: xk.FragmentUrl,
           defines: "#define POSITIVEX"
         }), this._face = 0
       }
       get face() {
         return this._face
       }
-      set face(ee) {
-        if (!(ee < 0 || ee > 5)) switch (this._face = ee, this._face) {
+      set face(kk) {
+        if (!(kk < 0 || kk > 5)) switch (this._face = kk, this._face) {
           case 0:
             this.updateEffect("#define POSITIVEX");
             break;
@@ -1357,354 +1357,354 @@ export const modules = {
         }
       }
     }
-    ne.FragmentUrl = "passCube";
+    xk.FragmentUrl = "passCube";
     (() => {
-      var ee;
-      let Pe, Ne = Xe,
-        Me = [];
-      ee = class extends Ne {
+      var kk;
+      let Rk, jk = Bk,
+        rk = [];
+      kk = class extends jk {
         get face() {
           return this._effectWrapper.face
         }
-        set face(ee) {
-          this._effectWrapper.face = ee
+        set face(kk) {
+          this._effectWrapper.face = kk
         }
         getClassName() {
           return "PassCubePostProcess"
         }
-        constructor(ee, Pe) {
-          let Ne = arguments.length > 4 ? arguments[4] : void 0;
-          const qe = {
-            size: "number" === typeof Pe ? Pe : void 0,
+        constructor(kk, Rk) {
+          let jk = arguments.length > 4 ? arguments[4] : void 0;
+          const Yk = {
+            size: "number" === typeof Rk ? Rk : void 0,
             camera: arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
             samplingMode: arguments.length > 3 ? arguments[3] : void 0,
-            engine: Ne,
+            engine: jk,
             reusable: arguments.length > 5 ? arguments[5] : void 0,
             textureType: arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0,
             blockCompilation: arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
-            ...Pe
+            ...Rk
           };
-          super(ee, Ae.FragmentUrl, {
-            effectWrapper: "number" !== typeof Pe && Pe.effectWrapper ? void 0 : new ne(ee, Ne, qe),
-            ...qe
-          }), (0, se.l)(this, Me)
+          super(kk, Xk.FragmentUrl, {
+            effectWrapper: "number" !== typeof Rk && Rk.effectWrapper ? void 0 : new xk(kk, jk, Yk),
+            ...Yk
+          }), (0, yk.j)(this, rk)
         }
-        static _Parse(Pe, Ne, Me, qe) {
-          return me.e.Parse((() => new ee(Pe.name, Pe.options, Ne, Pe.renderTargetSamplingMode, Pe._engine, Pe.reusable)), Pe, Me, qe)
+        static _Parse(Rk, jk, rk, Yk) {
+          return Gk.d.Parse((() => new kk(Rk.name, Rk.options, jk, Rk.renderTargetSamplingMode, Rk._engine, Rk.reusable)), Rk, rk, Yk)
         }
       }, (() => {
-        const qe = "function" === typeof Symbol && Symbol.metadata ? Object.create(Ne[Symbol.metadata] ?? null) : void 0;
-        Pe = [(0, Le.K)()], (0, se.j)(ee, null, Pe, {
+        const Yk = "function" === typeof Symbol && Symbol.metadata ? Object.create(jk[Symbol.metadata] ?? null) : void 0;
+        Rk = [(0, Ek.L)()], (0, yk.i)(kk, null, Rk, {
           kind: "getter",
           name: "face",
           static: !1,
           private: !1,
           access: {
-            has: ee => "face" in ee,
-            get: ee => ee.face
+            has: kk => "face" in kk,
+            get: kk => kk.face
           },
-          metadata: qe
-        }, null, Me), qe && Object.defineProperty(ee, Symbol.metadata, {
+          metadata: Yk
+        }, null, rk), Yk && Object.defineProperty(kk, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: qe
+          value: Yk
         })
       })()
     })();
-    var Ue = Ne(43220);
-    Ue.j, Ue.d;
-    Ne(55632);
-    var we = Ne(43218);
-    const Ee = "image/png",
-      Te = [134, 22, 135, 150, 246, 214, 150, 54];
+    var Jk = jk(43400);
+    Jk.k, Jk.e;
+    jk(55900);
+    var Nk = jk(43395);
+    const vk = "image/png",
+      fk = [134, 22, 135, 150, 246, 214, 150, 54];
 
-    function oe(ee) {
-      const Pe = new DataView(ee.buffer, ee.byteOffset, ee.byteLength);
-      let Ne = 0;
-      for (let Ye = 0; Ye < Te.length; Ye++)
-        if (Pe.getUint8(Ne++) !== Te[Ye]) return Fe.c.Error("Not a babylon environment map"), null;
-      let Me, qe = "";
-      for (; Me = Pe.getUint8(Ne++);) qe += String.fromCharCode(Me);
-      let ye = JSON.parse(qe);
-      return ye = ge(ye), ye.binaryDataPosition = Ne, ye.specular && (ye.specular.lodGenerationScale = ye.specular.lodGenerationScale || .8), ye
+    function ik(kk) {
+      const Rk = new DataView(kk.buffer, kk.byteOffset, kk.byteLength);
+      let jk = 0;
+      for (let wk = 0; wk < fk.length; wk++)
+        if (Rk.getUint8(jk++) !== fk[wk]) return lk.b.Error("Not a babylon environment map"), null;
+      let rk, Yk = "";
+      for (; rk = Rk.getUint8(jk++);) Yk += String.fromCharCode(rk);
+      let Qk = JSON.parse(Yk);
+      return Qk = Vk(Qk), Qk.binaryDataPosition = jk, Qk.specular && (Qk.specular.lodGenerationScale = Qk.specular.lodGenerationScale || .8), Qk
     }
 
-    function ge(ee) {
-      if (ee.version > 2) throw new Error(`Unsupported babylon environment map version "${ee.version}". Latest supported version is "2".`);
-      return 2 === ee.version ? ee : ee = {
-        ...ee,
+    function Vk(kk) {
+      if (kk.version > 2) throw new Error(`Unsupported babylon environment map version "${kk.version}". Latest supported version is "2".`);
+      return 2 === kk.version ? kk : kk = {
+        ...kk,
         version: 2,
-        imageType: Ee
+        imageType: vk
       }
     }
 
-    function Ge(ee, Pe) {
-      const Ne = (Pe = ge(Pe)).specular;
-      let Me = Math.log2(Pe.width);
-      if (Me = Math.round(Me) + 1, Ne.mipmaps.length !== 6 * Me) throw new Error(`Unsupported specular mipmaps number "${Ne.mipmaps.length}"`);
-      const qe = new Array(Me);
-      for (let ye = 0; ye < Me; ye++) {
-        qe[ye] = new Array(6);
-        for (let Me = 0; Me < 6; Me++) {
-          const Ye = Ne.mipmaps[6 * ye + Me];
-          qe[ye][Me] = new Uint8Array(ee.buffer, ee.byteOffset + Pe.binaryDataPosition + Ye.position, Ye.length)
+    function sk(kk, Rk) {
+      const jk = (Rk = Vk(Rk)).specular;
+      let rk = Math.log2(Rk.width);
+      if (rk = Math.round(rk) + 1, jk.mipmaps.length !== 6 * rk) throw new Error(`Unsupported specular mipmaps number "${jk.mipmaps.length}"`);
+      const Yk = new Array(rk);
+      for (let Qk = 0; Qk < rk; Qk++) {
+        Yk[Qk] = new Array(6);
+        for (let rk = 0; rk < 6; rk++) {
+          const wk = jk.mipmaps[6 * Qk + rk];
+          Yk[Qk][rk] = new Uint8Array(kk.buffer, kk.byteOffset + Rk.binaryDataPosition + wk.position, wk.length)
         }
       }
-      return qe
+      return Yk
     }
 
-    function re(ee, Pe) {
-      Pe = ge(Pe);
-      const Ne = new Array(6),
-        Me = Pe.irradiance?.irradianceTexture;
-      if (Me) {
-        if (6 !== Me.faces.length) throw new Error(`Incorrect irradiance texture faces number "${Me.faces.length}"`);
-        for (let qe = 0; qe < 6; qe++) {
-          const ye = Me.faces[qe];
-          Ne[qe] = new Uint8Array(ee.buffer, ee.byteOffset + Pe.binaryDataPosition + ye.position, ye.length)
+    function uk(kk, Rk) {
+      Rk = Vk(Rk);
+      const jk = new Array(6),
+        rk = Rk.irradiance?.irradianceTexture;
+      if (rk) {
+        if (6 !== rk.faces.length) throw new Error(`Incorrect irradiance texture faces number "${rk.faces.length}"`);
+        for (let Yk = 0; Yk < 6; Yk++) {
+          const Qk = rk.faces[Yk];
+          jk[Yk] = new Uint8Array(kk.buffer, kk.byteOffset + Rk.binaryDataPosition + Qk.position, Qk.length)
         }
       }
-      return Ne
+      return jk
     }
 
-    function Be(ee, Pe, Ne) {
-      const Me = (Ne = ge(Ne)).specular;
-      if (!Me) return Promise.resolve([]);
-      ee._lodGenerationScale = Me.lodGenerationScale;
-      const ye = [],
-        Ye = Ge(Pe, Ne);
-      ye.push(fe(ee, Ye, Ne.imageType));
-      const te = Ne.irradiance?.irradianceTexture;
-      if (te) {
-        const Me = re(Pe, Ne);
-        let Ye = null;
-        Ne.irradiance?.irradianceTexture?.dominantDirection && (Ye = qe.q.FromArray(Ne.irradiance.irradianceTexture.dominantDirection)), ye.push(Ie(ee, Me, te.size, Ne.imageType, Ye))
+    function Pk(kk, Rk, jk) {
+      const rk = (jk = Vk(jk)).specular;
+      if (!rk) return Promise.resolve([]);
+      kk._lodGenerationScale = rk.lodGenerationScale;
+      const Qk = [],
+        wk = sk(Rk, jk);
+      Qk.push(hk(kk, wk, jk.imageType));
+      const Tk = jk.irradiance?.irradianceTexture;
+      if (Tk) {
+        const rk = uk(Rk, jk);
+        let wk = null;
+        jk.irradiance?.irradianceTexture?.dominantDirection && (wk = Yk.q.FromArray(jk.irradiance.irradianceTexture.dominantDirection)), Qk.push(gk(kk, rk, Tk.size, jk.imageType, wk))
       }
-      return Promise.all(ye)
+      return Promise.all(Qk)
     }
-    async function Ce(ee, Pe, Ne, Me, qe, ye, Ye, te, le, se, Qe) {
-      return await new Promise(((xe, Re) => {
-        if (Ne) {
-          const Ne = Pe.createTexture(null, !0, !0, null, 1, null, (ee => {
-            Re(ee)
-          }), ee);
-          Me?.onEffectCreatedObservable.addOnce((te => {
-            te.executeWhenCompiled((() => {
-              Me.externalTextureSamplerBinding = !0, Me.onApply = Me => {
-                Me._bindTexture("textureSampler", Ne), Me.setFloat2("scale", 1, Pe._features.needsInvertingBitmap && ee instanceof ImageBitmap ? -1 : 1)
-              }, Pe.scenes.length && (Pe.scenes[0].postProcessManager.directRender([Me], se, !0, ye, Ye), Pe.restoreDefaultFramebuffer(), Ne.dispose(), URL.revokeObjectURL(qe), xe())
+    async function mk(kk, Rk, jk, rk, Yk, Qk, wk, Tk, ck, yk, Uk) {
+      return await new Promise(((Ak, Ck) => {
+        if (jk) {
+          const jk = Rk.createTexture(null, !0, !0, null, 1, null, (kk => {
+            Ck(kk)
+          }), kk);
+          rk?.onEffectCreatedObservable.addOnce((Tk => {
+            Tk.executeWhenCompiled((() => {
+              rk.externalTextureSamplerBinding = !0, rk.onApply = rk => {
+                rk._bindTexture("textureSampler", jk), rk.setFloat2("scale", 1, Rk._features.needsInvertingBitmap && kk instanceof ImageBitmap ? -1 : 1)
+              }, Rk.scenes.length && (Rk.scenes[0].postProcessManager.directRender([rk], yk, !0, Qk, wk), Rk.restoreDefaultFramebuffer(), jk.dispose(), URL.revokeObjectURL(Yk), Ak())
             }))
           }))
         } else {
-          if (Pe._uploadImageToTexture(Qe, ee, ye, Ye), te) {
-            const Ne = le[Ye];
-            Ne && Pe._uploadImageToTexture(Ne._texture, ee, ye, 0)
+          if (Rk._uploadImageToTexture(Uk, kk, Qk, wk), Tk) {
+            const jk = ck[wk];
+            jk && Rk._uploadImageToTexture(jk._texture, kk, Qk, 0)
           }
-          xe()
+          Ak()
         }
       }))
     }
-    async function fe(ee, Pe) {
-      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Ee;
-      const Me = ee.IH();
-      ee.format = 5, ee.type = 0, ee.generateMipMaps = !0, ee._cachedAnisotropicFilteringLevel = null, Me.updateTextureSamplingMode(3, ee), await ie(ee, Pe, !0, Ne), ee.isReady = !0
+    async function hk(kk, Rk) {
+      let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : vk;
+      const rk = kk.YB();
+      kk.format = 5, kk.type = 0, kk.generateMipMaps = !0, kk._cachedAnisotropicFilteringLevel = null, rk.updateTextureSamplingMode(3, kk), await ek(kk, Rk, !0, jk), kk.isReady = !0
     }
-    async function Ie(ee, Pe, Ne) {
-      let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Ee,
-        qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-      const ye = ee.IH(),
-        Ye = new te.e(ye, 5),
-        se = new le.d(ye, Ye);
-      ee._irradianceTexture = se, se._dominantDirection = qe, Ye.isCube = !0, Ye.format = 5, Ye.type = 0, Ye.generateMipMaps = !0, Ye._cachedAnisotropicFilteringLevel = null, Ye.generateMipMaps = !0, Ye.width = Ne, Ye.height = Ne, ye.updateTextureSamplingMode(3, Ye), await ie(Ye, [Pe], !1, Me), ye.generateMipMapsForCubemap(Ye), Ye.isReady = !0
+    async function gk(kk, Rk, jk) {
+      let rk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : vk,
+        Yk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+      const Qk = kk.YB(),
+        wk = new Tk.e(Qk, 5),
+        yk = new ck.b(Qk, wk);
+      kk._irradianceTexture = yk, yk._dominantDirection = Yk, wk.isCube = !0, wk.format = 5, wk.type = 0, wk.generateMipMaps = !0, wk._cachedAnisotropicFilteringLevel = null, wk.generateMipMaps = !0, wk.width = jk, wk.height = jk, Qk.updateTextureSamplingMode(3, wk), await ek(wk, [Rk], !1, rk), Qk.generateMipMapsForCubemap(wk), wk.isReady = !0
     }
-    async function ie(ee, Pe, qe) {
-      let Ye = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Ee;
-      if (!(0, Me.k)(ee.width)) throw new Error("Texture size must be a power of two");
-      const se = (0, ye.g)(ee.width) + 1,
-        Qe = ee.IH();
-      let xe = !1,
-        Re = !1,
-        Le = null,
-        me = null,
-        he = null;
-      const ue = Qe.getCaps();
-      ue.textureLOD ? Qe._features.supportRenderAndCopyToLodForFloatTextures ? ue.textureHalfFloatRender && ue.textureHalfFloatLinearFiltering ? (xe = !0, ee.type = 2) : ue.textureFloatRender && ue.textureFloatLinearFiltering && (xe = !0, ee.type = 1) : xe = !1 : (xe = !1, Re = qe);
-      let He = 0;
-      if (xe) Qe.isWebGPU ? (He = 1, await Ne.e(402).then((() => Ne(66621)))) : await Ne.e(392).then((() => Ne(66627))), Le = new Xe("rgbdDecode", "rgbdDecode", null, null, 1, null, 3, Qe, !1, void 0, ee.type, void 0, null, !1, void 0, He), ee._isRGBD = !1, ee.invertY = !1, me = Qe.createRenderTargetCubeTexture(ee.width, {
+    async function ek(kk, Rk, Yk) {
+      let wk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : vk;
+      if (!(0, rk.i)(kk.width)) throw new Error("Texture size must be a power of two");
+      const yk = (0, Qk.j)(kk.width) + 1,
+        Uk = kk.YB();
+      let Ak = !1,
+        Ck = !1,
+        Ek = null,
+        Gk = null,
+        Lk = null;
+      const Dk = Uk.getCaps();
+      Dk.textureLOD ? Uk._features.supportRenderAndCopyToLodForFloatTextures ? Dk.textureHalfFloatRender && Dk.textureHalfFloatLinearFiltering ? (Ak = !0, kk.type = 2) : Dk.textureFloatRender && Dk.textureFloatLinearFiltering && (Ak = !0, kk.type = 1) : Ak = !1 : (Ak = !1, Ck = Yk);
+      let bk = 0;
+      if (Ak) Uk.isWebGPU ? (bk = 1, await jk.e(402).then((() => jk(66927)))) : await jk.e(392).then((() => jk(66931))), Ek = new Bk("rgbdDecode", "rgbdDecode", null, null, 1, null, 3, Uk, !1, void 0, kk.type, void 0, null, !1, void 0, bk), kk._isRGBD = !1, kk.invertY = !1, Gk = Uk.createRenderTargetCubeTexture(kk.width, {
         generateDepthBuffer: !1,
         generateMipMaps: !0,
         generateStencilBuffer: !1,
         samplingMode: 3,
-        type: ee.type,
+        type: kk.type,
         format: 5
       });
-      else if (ee._isRGBD = !0, ee.invertY = !0, Re) {
-        const Pe = 3;
-        he = {};
-        const Ne = ee._lodGenerationScale,
-          Me = ee._lodGenerationOffset;
-        for (let qe = 0; qe < Pe; qe++) {
-          const ye = (se - 1) * Ne + Me,
-            Ye = Me + (ye - Me) * (1 - qe / (Pe - 1)),
-            xe = Math.round(Math.min(Math.max(Ye, 0), ye)),
-            Re = new te.e(Qe, 2);
-          Re.isCube = !0, Re.invertY = !0, Re.generateMipMaps = !1, Qe.updateTextureSamplingMode(2, Re);
-          const Le = new le.d(null);
-          switch (Le._isCube = !0, Le._texture = Re, he[xe] = Le, qe) {
+      else if (kk._isRGBD = !0, kk.invertY = !0, Ck) {
+        const Rk = 3;
+        Lk = {};
+        const jk = kk._lodGenerationScale,
+          rk = kk._lodGenerationOffset;
+        for (let Yk = 0; Yk < Rk; Yk++) {
+          const Qk = (yk - 1) * jk + rk,
+            wk = rk + (Qk - rk) * (1 - Yk / (Rk - 1)),
+            Ak = Math.round(Math.min(Math.max(wk, 0), Qk)),
+            Ck = new Tk.e(Uk, 2);
+          Ck.isCube = !0, Ck.invertY = !0, Ck.generateMipMaps = !1, Uk.updateTextureSamplingMode(2, Ck);
+          const Ek = new ck.b(null);
+          switch (Ek._isCube = !0, Ek._texture = Ck, Lk[Ak] = Ek, Yk) {
             case 0:
-              ee._lodTextureLow = Le;
+              kk._lodTextureLow = Ek;
               break;
             case 1:
-              ee._lodTextureMid = Le;
+              kk._lodTextureMid = Ek;
               break;
             case 2:
-              ee._lodTextureHigh = Le
+              kk._lodTextureHigh = Ek
           }
         }
       }
-      const de = [];
-      for (let Ne = 0; Ne < Pe.length; Ne++)
-        for (let Me = 0; Me < 6; Me++) {
-          const qe = Pe[Ne][Me],
-            ye = (0, we.j)(qe),
-            te = new Blob([ye], {
-              type: Ye
+      const Ik = [];
+      for (let jk = 0; jk < Rk.length; jk++)
+        for (let rk = 0; rk < 6; rk++) {
+          const Yk = Rk[jk][rk],
+            Qk = (0, Nk.e)(Yk),
+            Tk = new Blob([Qk], {
+              type: wk
             }),
-            le = URL.createObjectURL(te);
-          let se;
-          if (Qe._features.forceBitmapOverHTMLImageElement) se = Qe.createImageBitmap(te, {
+            ck = URL.createObjectURL(Tk);
+          let yk;
+          if (Uk._features.forceBitmapOverHTMLImageElement) yk = Uk.createImageBitmap(Tk, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none"
-          }).then((async Pe => await Ce(Pe, Qe, xe, Le, le, Me, Ne, Re, he, me, ee)));
+          }).then((async Rk => await mk(Rk, Uk, Ak, Ek, ck, rk, jk, Ck, Lk, Gk, kk)));
           else {
-            const Pe = new Image;
-            Pe.src = le, se = new Promise(((qe, ye) => {
-              Pe.onload = () => {
-                Ce(Pe, Qe, xe, Le, le, Me, Ne, Re, he, me, ee).then((() => qe())).catch((ee => {
-                  ye(ee)
+            const Rk = new Image;
+            Rk.src = ck, yk = new Promise(((Yk, Qk) => {
+              Rk.onload = () => {
+                mk(Rk, Uk, Ak, Ek, ck, rk, jk, Ck, Lk, Gk, kk).then((() => Yk())).catch((kk => {
+                  Qk(kk)
                 }))
-              }, Pe.onerror = ee => {
-                ye(ee)
+              }, Rk.onerror = kk => {
+                Qk(kk)
               }
             }))
           }
-          de.push(se)
+          Ik.push(yk)
         }
-      if (await Promise.all(de), Pe.length < se) {
-        let Ne;
-        const Me = Math.pow(2, se - 1 - Pe.length),
-          qe = Me * Me * 4;
-        switch (ee.type) {
+      if (await Promise.all(Ik), Rk.length < yk) {
+        let jk;
+        const rk = Math.pow(2, yk - 1 - Rk.length),
+          Yk = rk * rk * 4;
+        switch (kk.type) {
           case 0:
-            Ne = new Uint8Array(qe);
+            jk = new Uint8Array(Yk);
             break;
           case 2:
-            Ne = new Uint16Array(qe);
+            jk = new Uint16Array(Yk);
             break;
           case 1:
-            Ne = new Float32Array(qe)
+            jk = new Float32Array(Yk)
         }
-        for (let ye = Pe.length; ye < se; ye++)
-          for (let Pe = 0; Pe < 6; Pe++) Qe._uploadArrayBufferViewToTexture(me?.texture || ee, Ne, Pe, ye)
+        for (let Qk = Rk.length; Qk < yk; Qk++)
+          for (let Rk = 0; Rk < 6; Rk++) Uk._uploadArrayBufferViewToTexture(Gk?.texture || kk, jk, Rk, Qk)
       }
-      if (me) {
-        const Pe = ee._irradianceTexture;
-        ee._irradianceTexture = null, Qe._releaseTexture(ee), me._swapAndDie(ee), ee._irradianceTexture = Pe
+      if (Gk) {
+        const Rk = kk._irradianceTexture;
+        kk._irradianceTexture = null, Uk._releaseTexture(kk), Gk._swapAndDie(kk), kk._irradianceTexture = Rk
       }
-      Le && Le.dispose(), Re && (ee._lodTextureHigh && ee._lodTextureHigh._texture && (ee._lodTextureHigh._texture.isReady = !0), ee._lodTextureMid && ee._lodTextureMid._texture && (ee._lodTextureMid._texture.isReady = !0), ee._lodTextureLow && ee._lodTextureLow._texture && (ee._lodTextureLow._texture.isReady = !0))
+      Ek && Ek.dispose(), Ck && (kk._lodTextureHigh && kk._lodTextureHigh._texture && (kk._lodTextureHigh._texture.isReady = !0), kk._lodTextureMid && kk._lodTextureMid._texture && (kk._lodTextureMid._texture.isReady = !0), kk._lodTextureLow && kk._lodTextureLow._texture && (kk._lodTextureLow._texture.isReady = !0))
     }
 
-    function Oe(ee, Pe) {
-      const Ne = (Pe = ge(Pe)).irradiance;
-      if (!Ne) return;
-      const Me = new Ye.e;
-      qe.q.FromArrayToRef(Ne.x, 0, Me.x), qe.q.FromArrayToRef(Ne.y, 0, Me.y), qe.q.FromArrayToRef(Ne.z, 0, Me.z), qe.q.FromArrayToRef(Ne.xx, 0, Me.xx), qe.q.FromArrayToRef(Ne.yy, 0, Me.yy), qe.q.FromArrayToRef(Ne.zz, 0, Me.zz), qe.q.FromArrayToRef(Ne.yz, 0, Me.yz), qe.q.FromArrayToRef(Ne.zx, 0, Me.zx), qe.q.FromArrayToRef(Ne.xy, 0, Me.xy), ee._sphericalPolynomial = Me
+    function Wk(kk, Rk) {
+      const jk = (Rk = Vk(Rk)).irradiance;
+      if (!jk) return;
+      const rk = new wk.h;
+      Yk.q.FromArrayToRef(jk.x, 0, rk.x), Yk.q.FromArrayToRef(jk.y, 0, rk.y), Yk.q.FromArrayToRef(jk.z, 0, rk.z), Yk.q.FromArrayToRef(jk.xx, 0, rk.xx), Yk.q.FromArrayToRef(jk.yy, 0, rk.yy), Yk.q.FromArrayToRef(jk.zz, 0, rk.zz), Yk.q.FromArrayToRef(jk.yz, 0, rk.yz), Yk.q.FromArrayToRef(jk.zx, 0, rk.zx), Yk.q.FromArrayToRef(jk.xy, 0, rk.xy), kk._sphericalPolynomial = rk
     }
-    var ce = Ne(55599);
-    let ae = !1;
-    class be {
+    var Ok = jk(55860);
+    let Mk = !1;
+    class kR {
       constructor() {
         this.supportCascades = !1
       }
-      loadCubeData(ee, Pe, Ne, Me, qe) {
-        if (Array.isArray(ee)) return;
-        const ye = oe(ee);
-        if (ye) {
-          Pe.width = ye.width, Pe.height = ye.width;
+      loadCubeData(kk, Rk, jk, rk, Yk) {
+        if (Array.isArray(kk)) return;
+        const Qk = ik(kk);
+        if (Qk) {
+          Rk.width = Qk.width, Rk.height = Qk.width;
           try {
-            ae || (ae = !0, le.d.prototype._sphericalPolynomialTargetSize = 0, le.d.prototype.forceSphericalPolynomialsRecompute = function() {
+            Mk || (Mk = !0, ck.b.prototype._sphericalPolynomialTargetSize = 0, ck.b.prototype.forceSphericalPolynomialsRecompute = function() {
               this._texture && (this._texture._sphericalPolynomial = null, this._texture._sphericalPolynomialPromise = null, this._texture._sphericalPolynomialComputed = !1)
-            }, Object.defineProperty(le.d.prototype, "sphericalPolynomial", {
+            }, Object.defineProperty(ck.b.prototype, "sphericalPolynomial", {
               get: function() {
                 if (this._texture) {
                   if (this._texture._sphericalPolynomial || this._texture._sphericalPolynomialComputed) return this._texture._sphericalPolynomial;
-                  if (this._texture.isReady) return this._texture._sphericalPolynomialPromise || (this._texture._sphericalPolynomialPromise = ce.b.ConvertCubeMapTextureToSphericalPolynomial(this), null === this._texture._sphericalPolynomialPromise ? this._texture._sphericalPolynomialComputed = !0 : this._texture._sphericalPolynomialPromise.then((ee => {
-                    this._texture._sphericalPolynomial = ee, this._texture._sphericalPolynomialComputed = !0
+                  if (this._texture.isReady) return this._texture._sphericalPolynomialPromise || (this._texture._sphericalPolynomialPromise = Ok.c.ConvertCubeMapTextureToSphericalPolynomial(this), null === this._texture._sphericalPolynomialPromise ? this._texture._sphericalPolynomialComputed = !0 : this._texture._sphericalPolynomialPromise.then((kk => {
+                    this._texture._sphericalPolynomial = kk, this._texture._sphericalPolynomialComputed = !0
                   }))), null
                 }
                 return null
               },
-              set: function(ee) {
-                this._texture && (this._texture._sphericalPolynomial = ee)
+              set: function(kk) {
+                this._texture && (this._texture._sphericalPolynomial = kk)
               },
               enumerable: !0,
               configurable: !0
-            })), Oe(Pe, ye), Be(Pe, ee, ye).then((() => {
-              Pe.isReady = !0, Pe.onLoadedObservable.notifyObservers(Pe), Pe.onLoadedObservable.clear(), Me && Me()
-            }), (ee => {
-              qe?.("Can not upload environment levels", ee)
+            })), Wk(Rk, Qk), Pk(Rk, kk, Qk).then((() => {
+              Rk.isReady = !0, Rk.onLoadedObservable.notifyObservers(Rk), Rk.onLoadedObservable.clear(), rk && rk()
+            }), (kk => {
+              Yk?.("Can not upload environment levels", kk)
             }))
-          } catch (Ye) {
-            qe?.("Can not upload environment file", Ye)
+          } catch (wk) {
+            Yk?.("Can not upload environment file", wk)
           }
-        } else qe && qe("Can not parse the environment file", null)
+        } else Yk && Yk("Can not parse the environment file", null)
       }
       loadData() {
         throw ".env not supported in 2d."
       }
     }
   },
-  55630: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => se,
-      d: () => Qe
+  55893: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => yk,
+      e: () => Uk
     });
-    var Me = Ne(43286),
-      qe = Ne(43378),
-      ye = Ne(42938),
-      Ye = Ne(42948),
-      te = Ne(43461);
-    const le = {
+    var rk = jk(43466),
+      Yk = jk(43556),
+      Qk = jk(43169),
+      wk = jk(43181),
+      Tk = jk(43631);
+    const ck = {
       positions: [1, 1, -1, 1, -1, -1, 1, -1],
       indices: [0, 1, 2, 0, 2, 3]
     };
-    class se {
-      constructor(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : le;
-        this._fullscreenViewport = new qe.c(0, 0, 1, 1);
-        const Ne = Pe.positions ?? le.positions,
-          ye = Pe.indices ?? le.indices;
-        this.engine = ee, this._vertexBuffers = {
-          [Me.o.PositionKind]: new Me.o(ee, Ne, Me.o.PositionKind, !1, !1, 2)
-        }, this._indexBuffer = ee.createIndexBuffer(ye), this._indexBufferLength = ye.length, this._onContextRestoredObserver = ee.fNe.add((() => {
-          this._indexBuffer = ee.createIndexBuffer(ye);
-          for (const ee in this._vertexBuffers) {
-            this._vertexBuffers[ee]._rebuild()
+    class yk {
+      constructor(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ck;
+        this._fullscreenViewport = new Yk.d(0, 0, 1, 1);
+        const jk = Rk.positions ?? ck.positions,
+          Qk = Rk.indices ?? ck.indices;
+        this.engine = kk, this._vertexBuffers = {
+          [rk.i.PositionKind]: new rk.i(kk, jk, rk.i.PositionKind, !1, !1, 2)
+        }, this._indexBuffer = kk.createIndexBuffer(Qk), this._indexBufferLength = Qk.length, this._onContextRestoredObserver = kk.Trk.add((() => {
+          this._indexBuffer = kk.createIndexBuffer(Qk);
+          for (const kk in this._vertexBuffers) {
+            this._vertexBuffers[kk]._rebuild()
           }
         }))
       }
       setViewport() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this._fullscreenViewport;
-        this.engine.setViewport(ee)
+        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this._fullscreenViewport;
+        this.engine.setViewport(kk)
       }
-      bindBuffers(ee) {
-        this.engine.bindBuffers(this._vertexBuffers, this._indexBuffer, ee)
+      bindBuffers(kk) {
+        this.engine.bindBuffers(this._vertexBuffers, this._indexBuffer, kk)
       }
-      applyEffectWrapper(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Ne = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        this.engine.setState(!0), this.engine.depthCullingState.depthTest = Pe, this.engine.stencilState.stencilTest = Ne, this.engine.enableEffect(ee.drawWrapper), this.bindBuffers(ee.effect), ee.onApplyObservable.notifyObservers({})
+      applyEffectWrapper(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          jk = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        this.engine.setState(!0), this.engine.depthCullingState.depthTest = Rk, this.engine.stencilState.stencilTest = jk, this.engine.enableEffect(kk.drawWrapper), this.bindBuffers(kk.effect), kk.onApplyObservable.notifyObservers({})
       }
       saveStates() {
         this._savedStateDepthTest = this.engine.depthCullingState.depthTest, this._savedStateStencilTest = this.engine.stencilState.stencilTest
@@ -1715,33 +1715,33 @@ export const modules = {
       draw() {
         this.engine.drawElementsType(0, 0, this._indexBufferLength)
       }
-      _isRenderTargetTexture(ee) {
-        return void 0 !== ee.renderTarget
+      _isRenderTargetTexture(kk) {
+        return void 0 !== kk.renderTarget
       }
-      render(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        if (!ee.effect.isReady()) return;
+      render(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        if (!kk.effect.isReady()) return;
         this.saveStates(), this.setViewport();
-        const Ne = null === Pe ? null : this._isRenderTargetTexture(Pe) ? Pe.renderTarget : Pe;
-        Ne && this.engine.bindFramebuffer(Ne), this.applyEffectWrapper(ee), this.draw(), Ne && this.engine.unBindFramebuffer(Ne), this.restoreStates()
+        const jk = null === Rk ? null : this._isRenderTargetTexture(Rk) ? Rk.renderTarget : Rk;
+        jk && this.engine.bindFramebuffer(jk), this.applyEffectWrapper(kk), this.draw(), jk && this.engine.unBindFramebuffer(jk), this.restoreStates()
       }
       dispose() {
-        const ee = this._vertexBuffers[Me.o.PositionKind];
-        ee && (ee.dispose(), delete this._vertexBuffers[Me.o.PositionKind]), this._indexBuffer && this.engine._releaseBuffer(this._indexBuffer), this._onContextRestoredObserver && (this.engine.fNe.remove(this._onContextRestoredObserver), this._onContextRestoredObserver = null)
+        const kk = this._vertexBuffers[rk.i.PositionKind];
+        kk && (kk.dispose(), delete this._vertexBuffers[rk.i.PositionKind]), this._indexBuffer && this.engine._releaseBuffer(this._indexBuffer), this._onContextRestoredObserver && (this.engine.Trk.remove(this._onContextRestoredObserver), this._onContextRestoredObserver = null)
       }
     }
-    class Qe {
-      static RegisterShaderCodeProcessing(ee, Pe) {
-        Pe ? Qe._CustomShaderCodeProcessing[ee ?? ""] = Pe : delete Qe._CustomShaderCodeProcessing[ee ?? ""]
+    class Uk {
+      static RegisterShaderCodeProcessing(kk, Rk) {
+        Rk ? Uk._CustomShaderCodeProcessing[kk ?? ""] = Rk : delete Uk._CustomShaderCodeProcessing[kk ?? ""]
       }
-      static _GetShaderCodeProcessing(ee) {
-        return Qe._CustomShaderCodeProcessing[ee] ?? Qe._CustomShaderCodeProcessing[""]
+      static _GetShaderCodeProcessing(kk) {
+        return Uk._CustomShaderCodeProcessing[kk] ?? Uk._CustomShaderCodeProcessing[""]
       }
       get name() {
         return this.options.name
       }
-      set name(ee) {
-        this.options.name = ee
+      set name(kk) {
+        this.options.name = kk
       }
       isReady() {
         return this._drawWrapper.effect?.isReady() ?? !1
@@ -1752,34 +1752,34 @@ export const modules = {
       get effect() {
         return this._drawWrapper.effect
       }
-      set effect(ee) {
-        this._drawWrapper.effect = ee
+      set effect(kk) {
+        this._drawWrapper.effect = kk
       }
-      constructor(ee) {
-        this.alphaMode = 0, this.onEffectCreatedObservable = new ye.b(void 0, !0), this.onApplyObservable = new ye.b, this._shadersLoaded = !1, this._webGPUReady = !1, this._importPromises = [], this.options = {
-          ...ee,
-          name: ee.name || "effectWrapper",
-          engine: ee.engine,
-          uniforms: ee.uniforms || ee.uniformNames || [],
+      constructor(kk) {
+        this.alphaMode = 0, this.onEffectCreatedObservable = new Qk.e(void 0, !0), this.onApplyObservable = new Qk.e, this._shadersLoaded = !1, this._webGPUReady = !1, this._importPromises = [], this.options = {
+          ...kk,
+          name: kk.name || "effectWrapper",
+          engine: kk.engine,
+          uniforms: kk.uniforms || kk.uniformNames || [],
           uniformNames: void 0,
-          samplers: ee.samplers || ee.samplerNames || [],
+          samplers: kk.samplers || kk.samplerNames || [],
           samplerNames: void 0,
-          attributeNames: ee.attributeNames || ["position"],
-          uniformBuffers: ee.uniformBuffers || [],
-          defines: ee.defines || "",
-          useShaderStore: ee.useShaderStore || !1,
-          vertexUrl: ee.vertexUrl || ee.vertexShader || "postprocess",
+          attributeNames: kk.attributeNames || ["position"],
+          uniformBuffers: kk.uniformBuffers || [],
+          defines: kk.defines || "",
+          useShaderStore: kk.useShaderStore || !1,
+          vertexUrl: kk.vertexUrl || kk.vertexShader || "postprocess",
           vertexShader: void 0,
-          fragmentShader: ee.fragmentShader || "pass",
-          indexParameters: ee.indexParameters,
-          blockCompilation: ee.blockCompilation || !1,
-          shaderLanguage: ee.shaderLanguage || 0,
-          onCompiled: ee.onCompiled || void 0,
-          extraInitializations: ee.extraInitializations || void 0,
-          extraInitializationsAsync: ee.extraInitializationsAsync || void 0,
-          useAsPostProcess: ee.useAsPostProcess ?? !1,
-          allowEmptySourceTexture: ee.allowEmptySourceTexture ?? !1
-        }, this.options.uniformNames = this.options.uniforms, this.options.samplerNames = this.options.samplers, this.options.vertexShader = this.options.vertexUrl, this.options.useAsPostProcess && (this.options.allowEmptySourceTexture || -1 !== this.options.samplers.indexOf("textureSampler") || this.options.samplers.push("textureSampler"), -1 === this.options.uniforms.indexOf("scale") && this.options.uniforms.push("scale")), ee.vertexUrl || ee.vertexShader ? this._shaderPath = {
+          fragmentShader: kk.fragmentShader || "pass",
+          indexParameters: kk.indexParameters,
+          blockCompilation: kk.blockCompilation || !1,
+          shaderLanguage: kk.shaderLanguage || 0,
+          onCompiled: kk.onCompiled || void 0,
+          extraInitializations: kk.extraInitializations || void 0,
+          extraInitializationsAsync: kk.extraInitializationsAsync || void 0,
+          useAsPostProcess: kk.useAsPostProcess ?? !1,
+          allowEmptySourceTexture: kk.allowEmptySourceTexture ?? !1
+        }, this.options.uniformNames = this.options.uniforms, this.options.samplerNames = this.options.samplers, this.options.vertexShader = this.options.vertexUrl, this.options.useAsPostProcess && (this.options.allowEmptySourceTexture || -1 !== this.options.samplers.indexOf("textureSampler") || this.options.samplers.push("textureSampler"), -1 === this.options.uniforms.indexOf("scale") && this.options.uniforms.push("scale")), kk.vertexUrl || kk.vertexShader ? this._shaderPath = {
           vertexSource: this.options.vertexShader
         } : (this.options.useAsPostProcess || (this.options.uniforms.push("scale"), this.onApplyObservable.add((() => {
           this.effect.setFloat2("scale", 1, 1)
@@ -1787,244 +1787,244 @@ export const modules = {
           vertex: this.options.vertexShader
         }), this._shaderPath.fragmentSource = this.options.fragmentShader, this._shaderPath.spectorName = this.options.name, this.options.useShaderStore && (this._shaderPath.fragment = this._shaderPath.fragmentSource, this._shaderPath.vertex || (this._shaderPath.vertex = this._shaderPath.vertexSource), delete this._shaderPath.fragmentSource, delete this._shaderPath.vertexSource), this.onApplyObservable.add((() => {
           this.bind()
-        })), this.options.useShaderStore || (this._onContextRestoredObserver = this.options.engine.fNe.add((() => {
+        })), this.options.useShaderStore || (this._onContextRestoredObserver = this.options.engine.Trk.add((() => {
           this.effect._pipelineContext = null, this.effect._prepareEffect()
-        }))), this._drawWrapper = new te.b(this.options.engine), this._webGPUReady = 1 === this.options.shaderLanguage;
-        const Pe = Array.isArray(this.options.defines) ? this.options.defines.join("\n") : this.options.defines;
-        this._postConstructor(this.options.blockCompilation, Pe, this.options.extraInitializations)
+        }))), this._drawWrapper = new Tk.b(this.options.engine), this._webGPUReady = 1 === this.options.shaderLanguage;
+        const Rk = Array.isArray(this.options.defines) ? this.options.defines.join("\n") : this.options.defines;
+        this._postConstructor(this.options.blockCompilation, Rk, this.options.extraInitializations)
       }
       _gatherImports() {}
-      _postConstructor(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          Me = arguments.length > 2 ? arguments[2] : void 0,
-          qe = arguments.length > 3 ? arguments[3] : void 0;
-        this._importPromises.length = 0, qe && this._importPromises.push(...qe);
-        const ye = this.options.engine.isWebGPU && !Qe.ForceGLSL;
-        this._gatherImports(ye, this._importPromises), this.options.useShaderStore && "postprocess" === this._shaderPath.vertex && this._importPromises.push(ye && this._webGPUReady ? Ne.e(413).then((() => Ne(66636))) : Ne.e(414).then((() => Ne(66644)))), void 0 !== Me && Me(ye, this._importPromises), ye && this._webGPUReady && (this.options.shaderLanguage = 1), ee || this.updateEffect(Pe)
+      _postConstructor(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          rk = arguments.length > 2 ? arguments[2] : void 0,
+          Yk = arguments.length > 3 ? arguments[3] : void 0;
+        this._importPromises.length = 0, Yk && this._importPromises.push(...Yk);
+        const Qk = this.options.engine.isWebGPU && !Uk.ForceGLSL;
+        this._gatherImports(Qk, this._importPromises), this.options.useShaderStore && "postprocess" === this._shaderPath.vertex && this._importPromises.push(Qk && this._webGPUReady ? jk.e(413).then((() => jk(66940))) : jk.e(414).then((() => jk(66944)))), void 0 !== rk && rk(Qk, this._importPromises), Qk && this._webGPUReady && (this.options.shaderLanguage = 1), kk || this.updateEffect(Rk)
       }
       updateEffect() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-          Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          Me = arguments.length > 3 ? arguments[3] : void 0,
-          qe = arguments.length > 4 ? arguments[4] : void 0,
-          ye = arguments.length > 5 ? arguments[5] : void 0,
-          te = arguments.length > 6 ? arguments[6] : void 0,
-          le = arguments.length > 7 ? arguments[7] : void 0;
-        const se = Qe._GetShaderCodeProcessing(this.name);
-        if (se?.defineCustomBindings) {
-          const Me = Pe?.slice() ?? [];
-          Me.push(...this.options.uniforms);
-          const qe = Ne?.slice() ?? [];
-          qe.push(...this.options.samplers), ee = se.defineCustomBindings(this.name, ee, Me, qe), Pe = Me, Ne = qe
+        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+          Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          rk = arguments.length > 3 ? arguments[3] : void 0,
+          Yk = arguments.length > 4 ? arguments[4] : void 0,
+          Qk = arguments.length > 5 ? arguments[5] : void 0,
+          Tk = arguments.length > 6 ? arguments[6] : void 0,
+          ck = arguments.length > 7 ? arguments[7] : void 0;
+        const yk = Uk._GetShaderCodeProcessing(this.name);
+        if (yk?.defineCustomBindings) {
+          const rk = Rk?.slice() ?? [];
+          rk.push(...this.options.uniforms);
+          const Yk = jk?.slice() ?? [];
+          Yk.push(...this.options.samplers), kk = yk.defineCustomBindings(this.name, kk, rk, Yk), Rk = rk, jk = Yk
         }
-        this.options.defines = ee || "";
-        const xe = this._shadersLoaded || 0 === this._importPromises.length ? void 0 : async () => {
+        this.options.defines = kk || "";
+        const Ak = this._shadersLoaded || 0 === this._importPromises.length ? void 0 : async () => {
           await Promise.all(this._importPromises), this._shadersLoaded = !0
         };
-        let Re;
-        Re = this.options.extraInitializationsAsync ? async () => {
-          await (xe?.()), await this.options.extraInitializationsAsync()
-        }: xe, this.options.useShaderStore ? this._drawWrapper.effect = this.options.engine.createEffect({
-          vertex: te ?? this._shaderPath.vertex,
-          fragment: le ?? this._shaderPath.fragment
+        let Ck;
+        Ck = this.options.extraInitializationsAsync ? async () => {
+          await (Ak?.()), await this.options.extraInitializationsAsync()
+        }: Ak, this.options.useShaderStore ? this._drawWrapper.effect = this.options.engine.createEffect({
+          vertex: Tk ?? this._shaderPath.vertex,
+          fragment: ck ?? this._shaderPath.fragment
         }, {
           attributes: this.options.attributeNames,
-          uniformsNames: Pe || this.options.uniforms,
+          uniformsNames: Rk || this.options.uniforms,
           uniformBuffersNames: this.options.uniformBuffers,
-          samplers: Ne || this.options.samplers,
-          defines: null !== ee ? ee : "",
+          samplers: jk || this.options.samplers,
+          defines: null !== kk ? kk : "",
           fallbacks: null,
-          onCompiled: qe ?? this.options.onCompiled,
-          onError: ye ?? null,
-          indexParameters: Me || this.options.indexParameters,
-          processCodeAfterIncludes: se?.processCodeAfterIncludes ? (ee, Pe) => se.processCodeAfterIncludes(this.name, ee, Pe) : null,
-          processFinalCode: se?.processFinalCode ? (ee, Pe) => se.processFinalCode(this.name, ee, Pe) : null,
+          onCompiled: Yk ?? this.options.onCompiled,
+          onError: Qk ?? null,
+          indexParameters: rk || this.options.indexParameters,
+          processCodeAfterIncludes: yk?.processCodeAfterIncludes ? (kk, Rk) => yk.processCodeAfterIncludes(this.name, kk, Rk) : null,
+          processFinalCode: yk?.processFinalCode ? (kk, Rk) => yk.processFinalCode(this.name, kk, Rk) : null,
           shaderLanguage: this.options.shaderLanguage,
-          extraInitializationsAsync: Re
-        }, this.options.engine) : this._drawWrapper.effect = new Ye.d(this._shaderPath, this.options.attributeNames, Pe || this.options.uniforms, Ne || this.options.samplerNames, this.options.engine, ee, void 0, qe || this.options.onCompiled, void 0, void 0, void 0, this.options.shaderLanguage, Re), this.onEffectCreatedObservable.notifyObservers(this._drawWrapper.effect)
+          extraInitializationsAsync: Ck
+        }, this.options.engine) : this._drawWrapper.effect = new wk.e(this._shaderPath, this.options.attributeNames, Rk || this.options.uniforms, jk || this.options.samplerNames, this.options.engine, kk, void 0, Yk || this.options.onCompiled, void 0, void 0, void 0, this.options.shaderLanguage, Ck), this.onEffectCreatedObservable.notifyObservers(this._drawWrapper.effect)
       }
       bind() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this.options.useAsPostProcess && !ee && (this.options.engine.setAlphaMode(this.alphaMode), this.drawWrapper.effect.setFloat2("scale", 1, 1)), Qe._GetShaderCodeProcessing(this.name)?.bindCustomBindings?.(this.name, this._drawWrapper.effect)
+        let kk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this.options.useAsPostProcess && !kk && (this.options.engine.setAlphaMode(this.alphaMode), this.drawWrapper.effect.setFloat2("scale", 1, 1)), Uk._GetShaderCodeProcessing(this.name)?.bindCustomBindings?.(this.name, this._drawWrapper.effect)
       }
       dispose() {
-        this._onContextRestoredObserver && (this.effect.IH().fNe.remove(this._onContextRestoredObserver), this._onContextRestoredObserver = null), this.onEffectCreatedObservable.clear(), this._drawWrapper.dispose(!0)
+        this._onContextRestoredObserver && (this.effect.YB().Trk.remove(this._onContextRestoredObserver), this._onContextRestoredObserver = null), this.onEffectCreatedObservable.clear(), this._drawWrapper.dispose(!0)
       }
     }
-    Qe.ForceGLSL = !1, Qe._CustomShaderCodeProcessing = {}
+    Uk.ForceGLSL = !1, Uk._CustomShaderCodeProcessing = {}
   },
-  55599: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => se
+  55860: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => yk
     });
-    var Me = Ne(43110),
-      qe = Ne(43127),
-      ye = Ne(43107),
-      Ye = Ne(43117),
-      te = Ne(43184);
-    class le {
-      constructor(ee, Pe, Ne, Me) {
-        this.name = ee, this.worldAxisForNormal = Pe, this.worldAxisForFileX = Ne, this.worldAxisForFileY = Me
+    var rk = jk(43312),
+      Yk = jk(43326),
+      Qk = jk(43307),
+      wk = jk(43317),
+      Tk = jk(43378);
+    class ck {
+      constructor(kk, Rk, jk, rk) {
+        this.name = kk, this.worldAxisForNormal = Rk, this.worldAxisForFileX = jk, this.worldAxisForFileY = rk
       }
     }
-    class se {
-      static _NearestPow2Floor(ee) {
-        return ee <= 1 ? 1 : 1 << Math.floor(Math.log2(ee))
+    class yk {
+      static _NearestPow2Floor(kk) {
+        return kk <= 1 ? 1 : 1 << Math.floor(Math.log2(kk))
       }
-      static ConvertCubeMapTextureToSphericalPolynomial(ee) {
-        if (!ee.isCube) return null;
-        ee.W4()?.IH().flushFramebuffer();
-        const Pe = ee.getSize().width,
-          Ne = ee._sphericalPolynomialTargetSize,
-          Me = Ne > 0 ? this._NearestPow2Floor(Ne) : 0,
-          qe = !ee.noMipmap && !0 === ee._texture?.generateMipMaps,
-          ye = Me > 0 && Me < Pe && qe,
-          Ye = ye ? Math.max(0, Math.round(Math.log2(Pe / Me))) : 0,
-          te = ye ? Math.max(1, Math.floor(Pe / Math.pow(2, Ye))) : Pe,
-          le = ee.readPixels(0, Ye, void 0, !1),
-          se = ee.readPixels(1, Ye, void 0, !1);
-        let Qe, xe;
-        ee.isRenderTarget ? (Qe = ee.readPixels(3, Ye, void 0, !1), xe = ee.readPixels(2, Ye, void 0, !1)) : (Qe = ee.readPixels(2, Ye, void 0, !1), xe = ee.readPixels(3, Ye, void 0, !1));
-        const Re = ee.readPixels(4, Ye, void 0, !1),
-          Le = ee.readPixels(5, Ye, void 0, !1),
-          me = ee.gammaSpace,
-          he = Me > 0 && Me < Pe && !ye;
-        return new Promise((ee => {
-          Promise.all([se, le, Qe, xe, Re, Le]).then((Ne => {
-            let [qe, ye, Ye, le, se, Qe] = Ne, xe = te;
-            if (he) {
-              const ee = 4;
-              qe = this._DownsampleFace(qe, Pe, Me, ee), ye = this._DownsampleFace(ye, Pe, Me, ee), Ye = this._DownsampleFace(Ye, Pe, Me, ee), le = this._DownsampleFace(le, Pe, Me, ee), se = this._DownsampleFace(se, Pe, Me, ee), Qe = this._DownsampleFace(Qe, Pe, Me, ee), xe = Me
+      static ConvertCubeMapTextureToSphericalPolynomial(kk) {
+        if (!kk.isCube) return null;
+        kk.e_()?.YB().flushFramebuffer();
+        const Rk = kk.getSize().width,
+          jk = kk._sphericalPolynomialTargetSize,
+          rk = jk > 0 ? this._NearestPow2Floor(jk) : 0,
+          Yk = !kk.noMipmap && !0 === kk._texture?.generateMipMaps,
+          Qk = rk > 0 && rk < Rk && Yk,
+          wk = Qk ? Math.max(0, Math.round(Math.log2(Rk / rk))) : 0,
+          Tk = Qk ? Math.max(1, Math.floor(Rk / Math.pow(2, wk))) : Rk,
+          ck = kk.readPixels(0, wk, void 0, !1),
+          yk = kk.readPixels(1, wk, void 0, !1);
+        let Uk, Ak;
+        kk.isRenderTarget ? (Uk = kk.readPixels(3, wk, void 0, !1), Ak = kk.readPixels(2, wk, void 0, !1)) : (Uk = kk.readPixels(2, wk, void 0, !1), Ak = kk.readPixels(3, wk, void 0, !1));
+        const Ck = kk.readPixels(4, wk, void 0, !1),
+          Ek = kk.readPixels(5, wk, void 0, !1),
+          Gk = kk.gammaSpace,
+          Lk = rk > 0 && rk < Rk && !Qk;
+        return new Promise((kk => {
+          Promise.all([yk, ck, Uk, Ak, Ck, Ek]).then((jk => {
+            let [Yk, Qk, wk, ck, yk, Uk] = jk, Ak = Tk;
+            if (Lk) {
+              const kk = 4;
+              Yk = this._DownsampleFace(Yk, Rk, rk, kk), Qk = this._DownsampleFace(Qk, Rk, rk, kk), wk = this._DownsampleFace(wk, Rk, rk, kk), ck = this._DownsampleFace(ck, Rk, rk, kk), yk = this._DownsampleFace(yk, Rk, rk, kk), Uk = this._DownsampleFace(Uk, Rk, rk, kk), Ak = rk
             }
-            const Re = {
-              size: xe,
-              right: ye,
-              left: qe,
-              up: Ye,
-              down: le,
-              front: se,
-              back: Qe,
+            const Ck = {
+              size: Ak,
+              right: Qk,
+              left: Yk,
+              up: wk,
+              down: ck,
+              front: yk,
+              back: Uk,
               format: 5,
-              type: qe instanceof Float32Array ? 1 : 0,
-              gammaSpace: me
+              type: Yk instanceof Float32Array ? 1 : 0,
+              gammaSpace: Gk
             };
-            ee(this.ConvertCubeMapToSphericalPolynomial(Re))
+            kk(this.ConvertCubeMapToSphericalPolynomial(Ck))
           }))
         }))
       }
-      static _AreaElement(ee, Pe) {
-        return Math.atan2(ee * Pe, Math.sqrt(ee * ee + Pe * Pe + 1))
+      static _AreaElement(kk, Rk) {
+        return Math.atan2(kk * Rk, Math.sqrt(kk * kk + Rk * Rk + 1))
       }
-      static _DownsampleFace(ee, Pe, Ne, Me) {
-        const qe = ee instanceof Float32Array ? ee : Float32Array.from(ee),
-          ye = Ne * Ne * Me,
-          Ye = new Float32Array(ye),
-          te = Pe / Ne,
-          le = 1 / (te * te);
-        for (let Qe = 0; Qe < Ne; Qe++) {
-          const ee = Math.floor(Qe * te),
-            ye = Math.floor((Qe + 1) * te);
-          for (let se = 0; se < Ne; se++) {
-            const xe = Math.floor(se * te),
-              Re = Math.floor((se + 1) * te),
-              Le = (Qe * Ne + se) * Me;
-            for (let Ne = 0; Ne < Me; Ne++) {
-              let te = 0;
-              for (let Ye = ee; Ye < ye; Ye++)
-                for (let ee = xe; ee < Re; ee++) te += qe[(Ye * Pe + ee) * Me + Ne];
-              Ye[Le + Ne] = te * le
+      static _DownsampleFace(kk, Rk, jk, rk) {
+        const Yk = kk instanceof Float32Array ? kk : Float32Array.from(kk),
+          Qk = jk * jk * rk,
+          wk = new Float32Array(Qk),
+          Tk = Rk / jk,
+          ck = 1 / (Tk * Tk);
+        for (let Uk = 0; Uk < jk; Uk++) {
+          const kk = Math.floor(Uk * Tk),
+            Qk = Math.floor((Uk + 1) * Tk);
+          for (let yk = 0; yk < jk; yk++) {
+            const Ak = Math.floor(yk * Tk),
+              Ck = Math.floor((yk + 1) * Tk),
+              Ek = (Uk * jk + yk) * rk;
+            for (let jk = 0; jk < rk; jk++) {
+              let Tk = 0;
+              for (let wk = kk; wk < Qk; wk++)
+                for (let kk = Ak; kk < Ck; kk++) Tk += Yk[(wk * Rk + kk) * rk + jk];
+              wk[Ek + jk] = Tk * ck
             }
           }
         }
-        if (ee instanceof Float32Array) return Ye;
-        const se = new(0, ee.constructor)(ye);
-        for (let Qe = 0; Qe < ye; Qe++) se[Qe] = Ye[Qe] + .5 | 0;
-        return se
+        if (kk instanceof Float32Array) return wk;
+        const yk = new(0, kk.constructor)(Qk);
+        for (let Uk = 0; Uk < Qk; Uk++) yk[Uk] = wk[Uk] + .5 | 0;
+        return yk
       }
-      static ConvertCubeMapToSphericalPolynomial(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const Ne = Pe > 0 ? this._NearestPow2Floor(Pe) : 0;
-        if (Ne > 0 && ee.size > Ne) {
-          const Pe = 5 === ee.format ? 4 : 3,
-            Me = ["right", "left", "up", "down", "front", "back"],
-            qe = {};
-          for (const ye of Me) qe[ye] = this._DownsampleFace(ee[ye], ee.size, Ne, Pe);
-          ee = {
-            ...ee,
-            ...qe,
-            size: Ne
+      static ConvertCubeMapToSphericalPolynomial(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const jk = Rk > 0 ? this._NearestPow2Floor(Rk) : 0;
+        if (jk > 0 && kk.size > jk) {
+          const Rk = 5 === kk.format ? 4 : 3,
+            rk = ["right", "left", "up", "down", "front", "back"],
+            Yk = {};
+          for (const Qk of rk) Yk[Qk] = this._DownsampleFace(kk[Qk], kk.size, jk, Rk);
+          kk = {
+            ...kk,
+            ...Yk,
+            size: jk
           }
         }
-        const Me = new ye.c;
-        let le = 0;
-        const se = 2 / ee.size,
-          Qe = se,
-          xe = .5 * se,
-          Re = xe - 1;
-        for (let ye = 0; ye < 6; ye++) {
-          const Pe = this._FileFaces[ye],
-            Ne = ee[Pe.name];
-          let Le = Re;
-          const me = 5 === ee.format ? 4 : 3;
-          for (let ye = 0; ye < ee.size; ye++) {
-            let he = Re;
-            for (let Qe = 0; Qe < ee.size; Qe++) {
-              const Re = Pe.worldAxisForFileX.scale(he).add(Pe.worldAxisForFileY.scale(Le)).add(Pe.worldAxisForNormal);
-              Re.normalize();
-              const ue = this._AreaElement(he - xe, Le - xe) - this._AreaElement(he - xe, Le + xe) - this._AreaElement(he + xe, Le - xe) + this._AreaElement(he + xe, Le + xe);
-              let He = Ne[ye * ee.size * me + Qe * me + 0],
-                Xe = Ne[ye * ee.size * me + Qe * me + 1],
-                de = Ne[ye * ee.size * me + Qe * me + 2];
-              isNaN(He) && (He = 0), isNaN(Xe) && (Xe = 0), isNaN(de) && (de = 0), 0 === ee.type && (He /= 255, Xe /= 255, de /= 255), ee.gammaSpace && (He = Math.pow((0, qe.d)(He), Ye.i), Xe = Math.pow((0, qe.d)(Xe), Ye.i), de = Math.pow((0, qe.d)(de), Ye.i));
-              const Ve = this.MAX_HDRI_VALUE;
+        const rk = new Qk.d;
+        let ck = 0;
+        const yk = 2 / kk.size,
+          Uk = yk,
+          Ak = .5 * yk,
+          Ck = Ak - 1;
+        for (let Qk = 0; Qk < 6; Qk++) {
+          const Rk = this._FileFaces[Qk],
+            jk = kk[Rk.name];
+          let Ek = Ck;
+          const Gk = 5 === kk.format ? 4 : 3;
+          for (let Qk = 0; Qk < kk.size; Qk++) {
+            let Lk = Ck;
+            for (let Uk = 0; Uk < kk.size; Uk++) {
+              const Ck = Rk.worldAxisForFileX.scale(Lk).add(Rk.worldAxisForFileY.scale(Ek)).add(Rk.worldAxisForNormal);
+              Ck.normalize();
+              const Dk = this._AreaElement(Lk - Ak, Ek - Ak) - this._AreaElement(Lk - Ak, Ek + Ak) - this._AreaElement(Lk + Ak, Ek - Ak) + this._AreaElement(Lk + Ak, Ek + Ak);
+              let bk = jk[Qk * kk.size * Gk + Uk * Gk + 0],
+                Bk = jk[Qk * kk.size * Gk + Uk * Gk + 1],
+                Ik = jk[Qk * kk.size * Gk + Uk * Gk + 2];
+              isNaN(bk) && (bk = 0), isNaN(Bk) && (Bk = 0), isNaN(Ik) && (Ik = 0), 0 === kk.type && (bk /= 255, Bk /= 255, Ik /= 255), kk.gammaSpace && (bk = Math.pow((0, Yk.d)(bk), wk.k), Bk = Math.pow((0, Yk.d)(Bk), wk.k), Ik = Math.pow((0, Yk.d)(Ik), wk.k));
+              const dk = this.MAX_HDRI_VALUE;
               if (this.PRESERVE_CLAMPED_COLORS) {
-                const ee = Math.max(He, Xe, de);
-                if (ee > Ve) {
-                  const Pe = Ve / ee;
-                  He *= Pe, Xe *= Pe, de *= Pe
+                const kk = Math.max(bk, Bk, Ik);
+                if (kk > dk) {
+                  const Rk = dk / kk;
+                  bk *= Rk, Bk *= Rk, Ik *= Rk
                 }
-              } else He = (0, qe.d)(He, 0, Ve), Xe = (0, qe.d)(Xe, 0, Ve), de = (0, qe.d)(de, 0, Ve);
-              const Fe = new te.d(He, Xe, de);
-              Me.addLight(Re, Fe, ue), le += ue, he += se
+              } else bk = (0, Yk.d)(bk, 0, dk), Bk = (0, Yk.d)(Bk, 0, dk), Ik = (0, Yk.d)(Ik, 0, dk);
+              const lk = new Tk.d(bk, Bk, Ik);
+              rk.addLight(Ck, lk, Dk), ck += Dk, Lk += yk
             }
-            Le += Qe
+            Ek += Uk
           }
         }
-        const Le = 6 * (4 * Math.PI) / 6 / le;
-        return Me.scaleInPlace(Le), Me.convertIncidentRadianceToIrradiance(), Me.convertIrradianceToLambertianRadiance(), ye.e.FromHarmonics(Me)
+        const Ek = 6 * (4 * Math.PI) / 6 / ck;
+        return rk.scaleInPlace(Ek), rk.convertIncidentRadianceToIrradiance(), rk.convertIrradianceToLambertianRadiance(), Qk.h.FromHarmonics(rk)
       }
     }
-    se._FileFaces = [new le("right", new Me.q(1, 0, 0), new Me.q(0, 0, -1), new Me.q(0, -1, 0)), new le("left", new Me.q(-1, 0, 0), new Me.q(0, 0, 1), new Me.q(0, -1, 0)), new le("up", new Me.q(0, 1, 0), new Me.q(1, 0, 0), new Me.q(0, 0, 1)), new le("down", new Me.q(0, -1, 0), new Me.q(1, 0, 0), new Me.q(0, 0, -1)), new le("front", new Me.q(0, 0, 1), new Me.q(1, 0, 0), new Me.q(0, -1, 0)), new le("back", new Me.q(0, 0, -1), new Me.q(-1, 0, 0), new Me.q(0, -1, 0))], se.MAX_HDRI_VALUE = 4096, se.PRESERVE_CLAMPED_COLORS = !1
+    yk._FileFaces = [new ck("right", new rk.q(1, 0, 0), new rk.q(0, 0, -1), new rk.q(0, -1, 0)), new ck("left", new rk.q(-1, 0, 0), new rk.q(0, 0, 1), new rk.q(0, -1, 0)), new ck("up", new rk.q(0, 1, 0), new rk.q(1, 0, 0), new rk.q(0, 0, 1)), new ck("down", new rk.q(0, -1, 0), new rk.q(1, 0, 0), new rk.q(0, 0, -1)), new ck("front", new rk.q(0, 0, 1), new rk.q(1, 0, 0), new rk.q(0, -1, 0)), new ck("back", new rk.q(0, 0, -1), new rk.q(-1, 0, 0), new rk.q(0, -1, 0))], yk.MAX_HDRI_VALUE = 4096, yk.PRESERVE_CLAMPED_COLORS = !1
   },
-  55632: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      Dispose: () => Xe,
-      DumpData: () => He,
-      DumpDataAsync: () => ue,
-      DumpFramebuffer: () => he,
-      DumpTools: () => de,
-      EncodeImageAsync: () => me,
-      RegisterDumpTools: () => Fe
+  55900: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      Dispose: () => Bk,
+      DumpData: () => bk,
+      DumpDataAsync: () => Dk,
+      DumpFramebuffer: () => Lk,
+      DumpTools: () => Ik,
+      EncodeImageAsync: () => Gk,
+      RegisterDumpTools: () => lk
     });
-    var Me = Ne(43148),
-      qe = Ne(55630),
-      ye = Ne(43243),
-      Ye = Ne(43127),
-      te = Ne(42943),
-      le = Ne(42956),
-      se = Ne(43214),
-      Qe = Ne(43155);
-    let xe = null;
-    async function Re() {
-      return xe || (xe = async function() {
-        const ee = te.d.LastCreatedEngine?.createCanvas(100, 100) ?? new OffscreenCanvas(100, 100);
-        ee instanceof OffscreenCanvas && le.c.Warn("DumpData: OffscreenCanvas will be used for dumping data. This may result in lossy alpha values.");
+    var rk = jk(43345),
+      Yk = jk(55893),
+      Qk = jk(43420),
+      wk = jk(43326),
+      Tk = jk(43174),
+      ck = jk(43185),
+      yk = jk(43392),
+      Uk = jk(43352);
+    let Ak = null;
+    async function Ck() {
+      return Ak || (Ak = async function() {
+        const kk = Tk.d.LastCreatedEngine?.createCanvas(100, 100) ?? new OffscreenCanvas(100, 100);
+        kk instanceof OffscreenCanvas && ck.b.Warn("DumpData: OffscreenCanvas will be used for dumping data. This may result in lossy alpha values.");
         const {
-          ThinEngine: Pe
-        } = await Promise.resolve().then((() => Ne(42946)));
-        if (!Pe.IsSupported) throw new Error("DumpData: No WebGL context available. Cannot dump data.");
-        const Me = new Pe(ee, !1, {
+          ThinEngine: Rk
+        } = await Promise.resolve().then((() => jk(43176)));
+        if (!Rk.IsSupported) throw new Error("DumpData: No WebGL context available. Cannot dump data.");
+        const rk = new Rk(kk, !1, {
           preserveDrawingBuffer: !0,
           depth: !1,
           stencil: !1,
@@ -2033,119 +2033,119 @@ export const modules = {
           antialias: !1,
           failIfMajorPerformanceCaveat: !1
         });
-        te.d.Instances.pop(), te.d.OnEnginesDisposedObservable.add((ee => {
-          Me && ee !== Me && !Me.zC && 0 === te.d.Instances.length && Xe()
-        })), Me.getCaps().parallelShaderCompile = void 0;
-        const ye = new qe.c(Me),
+        Tk.d.Instances.pop(), Tk.d.OnEnginesDisposedObservable.add((kk => {
+          rk && kk !== rk && !rk.L_ && 0 === Tk.d.Instances.length && Bk()
+        })), rk.getCaps().parallelShaderCompile = void 0;
+        const Qk = new Yk.d(rk),
           {
-            passPixelShader: Ye
-          } = await Ne.e(422).then((() => Ne(66714))),
-          se = new qe.d({
-            engine: Me,
-            name: Ye.name,
-            fragmentShader: Ye.shader,
+            passPixelShader: wk
+          } = await jk.e(422).then((() => jk(66999))),
+          yk = new Yk.e({
+            engine: rk,
+            name: wk.name,
+            fragmentShader: wk.shader,
             samplerNames: ["textureSampler"]
           });
         return {
-          canvas: ee,
+          canvas: kk,
           dumpEngine: {
-            engine: Me,
-            renderer: ye,
-            wrapper: se
+            engine: rk,
+            renderer: Qk,
+            wrapper: yk
           }
         }
-      }()), await xe
+      }()), await Ak
     }
-    let Le = (() => {
-      var ee;
-      let Pe, Ne = [];
-      return ee = class {
-        static async EncodeImageAsync(ee, Pe, Ne, Me, qe, Ye) {
-          const te = await Re(),
-            le = te.dumpEngine;
-          le.engine.setSize(Pe, Ne, !0);
-          const se = le.engine.createRawTexture(ee, Pe, Ne, 5, !1, !qe, 1);
-          return le.renderer.setViewport(), le.renderer.applyEffectWrapper(le.wrapper), le.wrapper.effect._bindTexture("textureSampler", se), le.renderer.draw(), se.dispose(), await new Promise(((ee, Pe) => {
-            ye.f.ToBlob(te.canvas, (Ne => {
-              Ne ? ee(Ne) : Pe(new Error("EncodeImageAsync: Failed to convert canvas to blob."))
-            }), Me, Ye)
+    let Ek = (() => {
+      var kk;
+      let Rk, jk = [];
+      return kk = class {
+        static async EncodeImageAsync(kk, Rk, jk, rk, Yk, wk) {
+          const Tk = await Ck(),
+            ck = Tk.dumpEngine;
+          ck.engine.setSize(Rk, jk, !0);
+          const yk = ck.engine.createRawTexture(kk, Rk, jk, 5, !1, !Yk, 1);
+          return ck.renderer.setViewport(), ck.renderer.applyEffectWrapper(ck.wrapper), ck.wrapper.effect._bindTexture("textureSampler", yk), ck.renderer.draw(), yk.dispose(), await new Promise(((kk, Rk) => {
+            Qk.f.ToBlob(Tk.canvas, (jk => {
+              jk ? kk(jk) : Rk(new Error("EncodeImageAsync: Failed to convert canvas to blob."))
+            }), rk, wk)
           }))
         }
       }, (() => {
-        const qe = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        Pe = [Qe.d], (0, Me.j)(ee, null, Pe, {
+        const Yk = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        Rk = [Uk.e], (0, rk.i)(kk, null, Rk, {
           kind: "method",
           name: "EncodeImageAsync",
           static: !0,
           private: !1,
           access: {
-            has: ee => "EncodeImageAsync" in ee,
-            get: ee => ee.EncodeImageAsync
+            has: kk => "EncodeImageAsync" in kk,
+            get: kk => kk.EncodeImageAsync
           },
-          metadata: qe
-        }, null, Ne), qe && Object.defineProperty(ee, Symbol.metadata, {
+          metadata: Yk
+        }, null, jk), Yk && Object.defineProperty(kk, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: qe
-        }), (0, Me.l)(ee, Ne)
-      })(), ee
+          value: Yk
+        }), (0, rk.j)(kk, jk)
+      })(), kk
     })();
-    const me = Le.EncodeImageAsync;
-    async function he(ee, Pe, Ne, Me) {
-      let qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png",
-        ye = arguments.length > 5 ? arguments[5] : void 0,
-        Ye = arguments.length > 6 ? arguments[6] : void 0;
-      const te = await Ne.readPixels(0, 0, ee, Pe);
-      He(ee, Pe, new Uint8Array(te.buffer), Me, qe, ye, !0, void 0, Ye)
+    const Gk = Ek.EncodeImageAsync;
+    async function Lk(kk, Rk, jk, rk) {
+      let Yk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png",
+        Qk = arguments.length > 5 ? arguments[5] : void 0,
+        wk = arguments.length > 6 ? arguments[6] : void 0;
+      const Tk = await jk.readPixels(0, 0, kk, Rk);
+      bk(kk, Rk, new Uint8Array(Tk.buffer), rk, Yk, Qk, !0, void 0, wk)
     }
-    async function ue(ee, Pe, Ne) {
-      let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "image/png",
-        qe = arguments.length > 4 ? arguments[4] : void 0,
-        te = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        Qe = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-        xe = arguments.length > 7 ? arguments[7] : void 0;
-      if (Ne instanceof Float32Array) {
-        const ee = new Uint8Array(Ne.length);
-        let Pe = Ne.length;
-        for (; Pe--;) {
-          const Me = Ne[Pe];
-          ee[Pe] = Math.round(255 * (0, Ye.d)(Me))
+    async function Dk(kk, Rk, jk) {
+      let rk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "image/png",
+        Yk = arguments.length > 4 ? arguments[4] : void 0,
+        Tk = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        Uk = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+        Ak = arguments.length > 7 ? arguments[7] : void 0;
+      if (jk instanceof Float32Array) {
+        const kk = new Uint8Array(jk.length);
+        let Rk = jk.length;
+        for (; Rk--;) {
+          const rk = jk[Rk];
+          kk[Rk] = Math.round(255 * (0, wk.d)(rk))
         }
-        Ne = ee
+        jk = kk
       }
-      const Re = await Le.EncodeImageAsync(Ne, ee, Pe, Me, te, xe);
-      void 0 !== qe && ye.f.DownloadBlob(Re, qe), Re.type !== Me && le.c.Warn(`DumpData: The requested mimeType '${Me}' is not supported. The result has mimeType '${Re.type}' instead.`);
-      const me = await Re.arrayBuffer();
-      return Qe ? me : `data:${Me};base64,${(0,se.g)(me)}`
+      const Ck = await Ek.EncodeImageAsync(jk, kk, Rk, rk, Tk, Ak);
+      void 0 !== Yk && Qk.f.DownloadBlob(Ck, Yk), Ck.type !== rk && ck.b.Warn(`DumpData: The requested mimeType '${rk}' is not supported. The result has mimeType '${Ck.type}' instead.`);
+      const Gk = await Ck.arrayBuffer();
+      return Uk ? Gk : `data:${rk};base64,${(0,yk.i)(Gk)}`
     }
 
-    function He(ee, Pe, Ne, Me) {
-      let qe = arguments.length > 5 ? arguments[5] : void 0;
-      void 0 !== qe || Me || (qe = ""), ue(ee, Pe, Ne, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png", qe, arguments.length > 6 && void 0 !== arguments[6] && arguments[6], arguments.length > 7 && void 0 !== arguments[7] && arguments[7], arguments.length > 8 ? arguments[8] : void 0).then((ee => {
-        Me && Me(ee)
+    function bk(kk, Rk, jk, rk) {
+      let Yk = arguments.length > 5 ? arguments[5] : void 0;
+      void 0 !== Yk || rk || (Yk = ""), Dk(kk, Rk, jk, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png", Yk, arguments.length > 6 && void 0 !== arguments[6] && arguments[6], arguments.length > 7 && void 0 !== arguments[7] && arguments[7], arguments.length > 8 ? arguments[8] : void 0).then((kk => {
+        rk && rk(kk)
       }))
     }
 
-    function Xe() {
-      xe && (xe?.then((ee => {
-        ee.canvas instanceof HTMLCanvasElement && ee.canvas.remove(), ee.dumpEngine && (ee.dumpEngine.engine.dispose(), ee.dumpEngine.renderer.dispose(), ee.dumpEngine.wrapper.dispose())
-      })), xe = null)
+    function Bk() {
+      Ak && (Ak?.then((kk => {
+        kk.canvas instanceof HTMLCanvasElement && kk.canvas.remove(), kk.dumpEngine && (kk.dumpEngine.engine.dispose(), kk.dumpEngine.renderer.dispose(), kk.dumpEngine.wrapper.dispose())
+      })), Ak = null)
     }
-    const de = {
-      DumpData: He,
-      DumpDataAsync: ue,
-      DumpFramebuffer: he,
-      Dispose: Xe
+    const Ik = {
+      DumpData: bk,
+      DumpDataAsync: Dk,
+      DumpFramebuffer: Lk,
+      Dispose: Bk
     };
-    let Ve = !1;
+    let dk = !1;
 
-    function Fe() {
-      if (Ve) return;
-      Ve = !0;
-      ye.f.DumpData = He, ye.f.DumpDataAsync = ue, ye.f.DumpFramebuffer = he
+    function lk() {
+      if (dk) return;
+      dk = !0;
+      Qk.f.DumpData = bk, Qk.f.DumpDataAsync = Dk, Qk.f.DumpFramebuffer = Lk
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

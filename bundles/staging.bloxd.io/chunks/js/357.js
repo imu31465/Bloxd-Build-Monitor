@@ -1,72 +1,72 @@
 export const id = 357;
 export const ids = [357];
 export const modules = {
-  44098: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      iconPackKib: () => Re,
-      loadIconPack: () => le,
-      packedBlockTexture: () => Qe,
-      packedItemSprite: () => xe
+  44292: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      iconPackKib: () => Ck,
+      loadIconPack: () => ck,
+      packedBlockTexture: () => Uk,
+      packedItemSprite: () => Ak
     });
-    let Me = null,
-      qe = null,
-      ye = null;
-    const Ye = new Map,
-      te = new Set;
+    let rk = null,
+      Yk = null,
+      Qk = null;
+    const wk = new Map,
+      Tk = new Set;
 
-    function le() {
-      const ee = "static/media/iconpack.d2e34e1b24e7103e.bin";
-      return ye ??= (async () => {
-        const Pe = await fetch(`${Ne.p}${ee}`, {
+    function ck() {
+      const kk = "static/media/iconpack.d2e34e1b24e7103e.bin";
+      return Qk ??= (async () => {
+        const Rk = await fetch(`${jk.p}${kk}`, {
           priority: "low"
         });
-        if (!Pe.ok) throw new Error(`HTTP ${Pe.status}`);
-        const ye = await Pe.blob(),
-          Ye = new DataView(await ye.slice(0, 4).arrayBuffer()).getUint32(0, !0),
-          te = JSON.parse(await ye.slice(4, 4 + Ye).text());
-        let le = 4 + Ye;
-        const se = ee => {
-            const Pe = new Map;
-            for (const [Ne, Me] of ee) Pe.set(Ne, {
-              start: le,
-              end: le + Me
-            }), le += Me;
-            return Pe
+        if (!Rk.ok) throw new Error(`HTTP ${Rk.status}`);
+        const Qk = await Rk.blob(),
+          wk = new DataView(await Qk.slice(0, 4).arrayBuffer()).getUint32(0, !0),
+          Tk = JSON.parse(await Qk.slice(4, 4 + wk).text());
+        let ck = 4 + wk;
+        const yk = kk => {
+            const Rk = new Map;
+            for (const [jk, rk] of kk) Rk.set(jk, {
+              start: ck,
+              end: ck + rk
+            }), ck += rk;
+            return Rk
           },
-          Qe = se(te.blocks),
-          xe = se(te.items);
-        if (le !== ye.size) throw new Error(`its header lists ${le} bytes of its ${ye.size}`);
-        return Me = ye, qe = {
-          blocks: Qe,
-          items: xe
+          Uk = yk(Tk.blocks),
+          Ak = yk(Tk.items);
+        if (ck !== Qk.size) throw new Error(`its header lists ${ck} bytes of its ${Qk.size}`);
+        return rk = Qk, Yk = {
+          blocks: Uk,
+          items: Ak
         }, !0
-      })().catch((ee => (ye = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", ee), !1))), ye
+      })().catch((kk => (Qk = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", kk), !1))), Qk
     }
 
-    function se(ee, Pe, Ne) {
-      if (null === Ne) return null;
-      const ye = `${ee}/${Pe}`;
-      if (null === Me || null === qe) return te.add(ye), Ne;
-      const le = Ye.get(ye);
-      if (void 0 !== le) return le;
-      const se = qe[ee].get(Pe);
-      if (void 0 === se || te.has(ye)) return Ne;
-      const Qe = URL.createObjectURL(Me.slice(se.start, se.end, "image/png"));
-      return Ye.set(ye, Qe), Qe
+    function yk(kk, Rk, jk) {
+      if (null === jk) return null;
+      const Qk = `${kk}/${Rk}`;
+      if (null === rk || null === Yk) return Tk.add(Qk), jk;
+      const ck = wk.get(Qk);
+      if (void 0 !== ck) return ck;
+      const yk = Yk[kk].get(Rk);
+      if (void 0 === yk || Tk.has(Qk)) return jk;
+      const Uk = URL.createObjectURL(rk.slice(yk.start, yk.end, "image/png"));
+      return wk.set(Qk, Uk), Uk
     }
 
-    function Qe(ee, Pe) {
-      return se("blocks", ee, Pe)
+    function Uk(kk, Rk) {
+      return yk("blocks", kk, Rk)
     }
 
-    function xe(ee, Pe) {
-      return se("items", ee, Pe)
+    function Ak(kk, Rk) {
+      return yk("items", kk, Rk)
     }
 
-    function Re() {
-      return null === Me ? 0 : Math.round(Me.size / 1024)
+    function Ck() {
+      return null === rk ? 0 : Math.round(rk.size / 1024)
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

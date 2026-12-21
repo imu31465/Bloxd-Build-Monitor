@@ -1,418 +1,418 @@
 export const id = 304;
 export const ids = [303, 304];
 export const modules = {
-  41610: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => ue,
-      g: () => Le,
-      i: () => he
+  41822: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => Dk,
+      d: () => Ek,
+      f: () => Lk
     });
-    var Me = Ne(1373),
-      qe = Ne.n(Me),
-      ye = Ne(4450),
-      Ye = Ne(38434),
-      te = Ne(41616),
-      le = Ne(1535),
-      se = Ne(38421),
-      Qe = Ne(41614),
-      xe = Ne(1411);
+    var rk = jk(1383),
+      Yk = jk.n(rk),
+      Qk = jk(4484),
+      wk = jk(38636),
+      Tk = jk(41835),
+      ck = jk(1528),
+      yk = jk(38625),
+      Uk = jk(41826),
+      Ak = jk(1413);
 
-    function Re(ee) {
+    function Ck(kk) {
       let {
-        achievementKey: Pe,
-        unlockedAt: Ne
-      } = ee;
+        achievementKey: Rk,
+        unlockedAt: jk
+      } = kk;
       const {
-        t: Me,
-        selectedLanguage: qe
-      } = (0, le.D)(), te = (0, ye.j)(Pe), Re = Ye.c.getDefinition(Pe);
-      if (!te || !Re) return null;
-      const Le = null === Ne ? Re.title : `${Re.title}\n${Me("achievements:unlockedOn",{date:(0,Qe.d)(qe.code,Ne)})}`;
-      return (0, xe.jsx)("span", {
+        t: rk,
+        selectedLanguage: Yk
+      } = (0, ck.D)(), Tk = (0, Qk.i)(Rk), Ck = wk.f.getDefinition(Rk);
+      if (!Tk || !Ck) return null;
+      const Ek = null === jk ? Ck.title : `${Ck.title}\n${rk("achievements:unlockedOn",{date:(0,Uk.e)(Yk.code,jk)})}`;
+      return (0, Ak.jsx)("span", {
         className: "UnlockedAchievementIcon",
-        title: Le,
-        children: (0, xe.jsx)(se.e, {
-          scope: te.scope,
-          id: te.name,
+        title: Ek,
+        children: (0, Ak.jsx)(yk.c, {
+          scope: Tk.scope,
+          id: Tk.name,
           locked: !1
         })
       })
     }
 
-    function Le(ee) {
-      var Pe;
+    function Ek(kk) {
+      var Rk;
       let {
-        unlock: Ne,
-        onPick: Me
-      } = ee;
+        unlock: jk,
+        onPick: rk
+      } = kk;
       const {
-        t: qe
-      } = (0, le.D)(), ye = null === Ne.achKey ? null : Ye.c.getDefinition(Ne.achKey);
-      if (null !== Ne.achKey && !ye) return null;
-      const te = null !== Ne.achKey ? (0, xe.jsx)(Re, {
-        achievementKey: Ne.achKey,
-        unlockedAt: Ne.achUnlockedAt
-      }) : (0, xe.jsx)("span", {
+        t: Yk
+      } = (0, ck.D)(), Qk = null === jk.achKey ? null : wk.f.getDefinition(jk.achKey);
+      if (null !== jk.achKey && !Qk) return null;
+      const Tk = null !== jk.achKey ? (0, Ak.jsx)(Ck, {
+        achievementKey: jk.achKey,
+        unlockedAt: jk.achUnlockedAt
+      }) : (0, Ak.jsx)("span", {
         className: "UnlockedAchievementIcon",
-        title: qe("achievements:secretTitle"),
-        children: (0, xe.jsx)(me, {
-          scope: Ne.achScope
+        title: Yk("achievements:secretTitle"),
+        children: (0, Ak.jsx)(Gk, {
+          scope: jk.achScope
         })
       });
-      return Me ? (0, xe.jsx)("button", {
+      return rk ? (0, Ak.jsx)("button", {
         type: "button",
         className: "RecentAchievementButton",
-        "aria-label": null !== (Pe = null === ye || void 0 === ye ? void 0 : ye.title) && void 0 !== Pe ? Pe : qe("achievements:secretTitle"),
-        onClick: Me,
-        children: te
-      }) : te
+        "aria-label": null !== (Rk = null === Qk || void 0 === Qk ? void 0 : Qk.title) && void 0 !== Rk ? Rk : Yk("achievements:secretTitle"),
+        onClick: rk,
+        children: Tk
+      }) : Tk
     }
 
-    function me(ee) {
+    function Gk(kk) {
       let {
-        scope: Pe
-      } = ee;
-      return (0, xe.jsx)(se.e, {
-        scope: Pe,
+        scope: Rk
+      } = kk;
+      return (0, Ak.jsx)(yk.c, {
+        scope: Rk,
         id: "",
         locked: !1,
         hidden: !0
       })
     }
 
-    function he(ee) {
-      return Ye.c.getKnownKeys(ee)
+    function Lk(kk) {
+      return wk.f.getKnownKeys(kk)
     }
 
-    function ue(ee) {
+    function Dk(kk) {
       let {
-        showcase: Pe,
-        compact: Ne = !1,
-        showsEmptySlots: Me = !1,
-        onPick: ye
-      } = ee;
-      const le = he(Pe);
-      return (0, xe.jsx)("div", {
-        className: qe()("AchievementShowcaseBanner", {
-          Compact: Ne
+        showcase: Rk,
+        compact: jk = !1,
+        showsEmptySlots: rk = !1,
+        onPick: Qk
+      } = kk;
+      const ck = Lk(Rk);
+      return (0, Ak.jsx)("div", {
+        className: Yk()("AchievementShowcaseBanner", {
+          Compact: jk
         }),
         children: Array.from({
-          length: Me ? te.d : le.length
-        }, ((ee, Pe) => {
-          const Me = Pe < le.length ? le[Pe] : null,
-            te = null === Me ? null : Ye.c.getDefinition(Me),
-            se = (0, xe.jsxs)(xe.Fragment, {
-              children: [null !== Me && (0, xe.jsx)(Re, {
-                achievementKey: Me,
+          length: rk ? Tk.h : ck.length
+        }, ((kk, Rk) => {
+          const rk = Rk < ck.length ? ck[Rk] : null,
+            Tk = null === rk ? null : wk.f.getDefinition(rk),
+            yk = (0, Ak.jsxs)(Ak.Fragment, {
+              children: [null !== rk && (0, Ak.jsx)(Ck, {
+                achievementKey: rk,
                 unlockedAt: null
-              }), !Ne && te && (0, xe.jsx)("span", {
+              }), !jk && Tk && (0, Ak.jsx)("span", {
                 className: "AchievementShowcaseSlotTitle",
-                children: te.title
+                children: Tk.title
               })]
             });
-          return ye && null !== Me && te ? (0, xe.jsx)("button", {
+          return Qk && null !== rk && Tk ? (0, Ak.jsx)("button", {
             type: "button",
             className: "AchievementShowcaseSlot Pickable",
-            "aria-label": te.title,
+            "aria-label": Tk.title,
             onClick: () => {
-              ye(Me)
+              Qk(rk)
             },
-            children: se
-          }, Me) : (0, xe.jsx)("div", {
-            className: qe()("AchievementShowcaseSlot", {
-              Empty: null === te
+            children: yk
+          }, rk) : (0, Ak.jsx)("div", {
+            className: Yk()("AchievementShowcaseSlot", {
+              Empty: null === Tk
             }),
-            children: se
-          }, null !== Me && void 0 !== Me ? Me : `empty${Pe}`)
+            children: yk
+          }, null !== rk && void 0 !== rk ? rk : `empty${Rk}`)
         }))
       })
     }
   },
-  41594: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      ProfileCardAchievements: () => Re,
-      default: () => xe
+  41810: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      ProfileCardAchievements: () => Ck,
+      default: () => Ak
     });
-    Ne(41603);
-    var Me = Ne(41202),
-      qe = Ne(1535),
-      ye = Ne(1874),
-      Ye = Ne(41610),
-      te = Ne(41614),
-      le = Ne(41622),
-      se = Ne(41629),
-      Qe = Ne(1411);
+    jk(41814);
+    var rk = jk(41436),
+      Yk = jk(1528),
+      Qk = jk(1867),
+      wk = jk(41822),
+      Tk = jk(41826),
+      ck = jk(41837),
+      yk = jk(41845),
+      Uk = jk(1413);
 
-    function xe(ee) {
+    function Ak(kk) {
       let {
-        player: Pe
-      } = ee;
-      const Ne = (0, le.h)((0, le.c)(Pe));
-      return "loaded" === Ne.status && null !== Ne.response.achView && (0, se.q)(Ne.response.achView, !1) ? (0, Qe.jsx)(Re, {
-        view: Ne.response.achView
+        player: Rk
+      } = kk;
+      const jk = (0, ck.e)((0, ck.b)(Rk));
+      return "loaded" === jk.status && null !== jk.response.achView && (0, yk.p)(jk.response.achView, !1) ? (0, Uk.jsx)(Ck, {
+        view: jk.response.achView
       }) : null
     }
 
-    function Re(ee) {
-      var Pe;
+    function Ck(kk) {
+      var Rk;
       let {
-        view: Ne
-      } = ee;
+        view: jk
+      } = kk;
       const {
-        t: le,
-        selectedLanguage: se
-      } = (0, qe.D)();
-      if (!Me.d && 0 === Ne.achShowcase.length) return null;
-      const xe = (0, Me.n)(null !== (Pe = Ne.achXp) && void 0 !== Pe ? Pe : 0);
-      return (0, Qe.jsxs)("div", {
+        t: ck,
+        selectedLanguage: yk
+      } = (0, Yk.D)();
+      if (!rk.e && 0 === jk.achShowcase.length) return null;
+      const Ak = (0, rk.k)(null !== (Rk = jk.achXp) && void 0 !== Rk ? Rk : 0);
+      return (0, Uk.jsxs)("div", {
         className: "ProfileCardAchievements",
-        children: [Me.d && (0, Qe.jsxs)("span", {
+        children: [rk.e && (0, Uk.jsxs)("span", {
           className: "ProfileCardAchievementsLevel SmallTextBold",
-          title: (0, te.Q)(le, se.code, xe),
+          title: (0, Tk.R)(ck, yk.code, Ak),
           style: {
-            color: (0, Me.k)(xe.level)
+            color: (0, rk.j)(Ak.level)
           },
-          children: [(0, Qe.jsx)(ye.b, {
+          children: [(0, Uk.jsx)(Qk.e, {
             name: "trophy"
-          }), le("achievements:accountLevel", {
-            level: xe.level.toLocaleString(se.code)
+          }), ck("achievements:accountLevel", {
+            level: Ak.level.toLocaleString(yk.code)
           })]
-        }), (0, Qe.jsx)(Ye.d, {
-          showcase: Ne.achShowcase,
+        }), (0, Uk.jsx)(wk.c, {
+          showcase: jk.achShowcase,
           compact: !0
         })]
       })
     }
   },
-  41622: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => Fe,
-      g: () => he,
-      h: () => Se
+  41837: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => lk,
+      c: () => Lk,
+      e: () => Sk
     });
-    var Me = Ne(64),
-      qe = Ne(2261),
-      ye = Ne.n(qe),
-      Ye = Ne(742),
-      te = Ne(755),
-      le = Ne(2429),
-      se = Ne(2006),
-      Qe = Ne(2281),
-      xe = Ne(2275),
-      Re = Ne(1458);
-    const Le = new(ye())({
+    var rk = jk(76),
+      Yk = jk(2241),
+      Qk = jk.n(Yk),
+      wk = jk(761),
+      Tk = jk(776),
+      ck = jk(2421),
+      yk = jk(2015),
+      Uk = jk(2260),
+      Ak = jk(2253),
+      Ck = jk(1454);
+    const Ek = new(Qk())({
         ttl: 6e4,
         max: 100
       }),
-      me = new Set;
+      Gk = new Set;
 
-    function he() {
-      Le.clear();
-      for (const ee of me) ee()
+    function Lk() {
+      Ek.clear();
+      for (const kk of Gk) kk()
     }
 
-    function ue(ee) {
-      var Pe, Ne, Me;
-      return `${null!==(Pe=ee.playerUrlId)&&void 0!==Pe?Pe:""}|${null!==(Ne=ee.playerLowerCaseName)&&void 0!==Ne?Ne:""}|${null!==(Me=ee.achScope)&&void 0!==Me?Me:""}|${!0===ee.achAll}`
+    function Dk(kk) {
+      var Rk, jk, rk;
+      return `${null!==(Rk=kk.playerUrlId)&&void 0!==Rk?Rk:""}|${null!==(jk=kk.playerLowerCaseName)&&void 0!==jk?jk:""}|${null!==(rk=kk.achScope)&&void 0!==rk?rk:""}|${!0===kk.achAll}`
     }
-    const He = new Set([420, 435]),
-      Xe = new WeakSet;
-    const de = 1500;
+    const bk = new Set([420, 435]),
+      Bk = new WeakSet;
+    const Ik = 1500;
 
-    function Ve(ee, Pe) {
-      const Ne = ue(Pe),
-        Me = Le.get(Ne);
-      if ((null === Me || void 0 === Me ? void 0 : Me.userContext) === ee) return Me.response;
-      const qe = async function(ee, Pe) {
+    function dk(kk, Rk) {
+      const jk = Dk(Rk),
+        rk = Ek.get(jk);
+      if ((null === rk || void 0 === rk ? void 0 : rk.userContext) === kk) return rk.response;
+      const Yk = async function(kk, Rk) {
         try {
-          return await ee()
-        } catch (Me) {
-          var Ne;
-          if (!(Me instanceof Ye.b) || 429 !== Me.httpCode) throw Me;
-          if (await (0, te.E)((0, Qe.k)(Math.max(de, null !== (Ne = Me.retryAfterMs) && void 0 !== Ne ? Ne : 0))), !Pe()) throw Xe.add(Me), Me;
-          return ee()
+          return await kk()
+        } catch (rk) {
+          var jk;
+          if (!(rk instanceof wk.d) || 429 !== rk.httpCode) throw rk;
+          if (await (0, Tk.F)((0, Uk.j)(Math.max(Ik, null !== (jk = rk.retryAfterMs) && void 0 !== jk ? jk : 0))), !Rk()) throw Bk.add(rk), rk;
+          return kk()
         }
-      }((() => se.c.makeSocialApiRequest("/social/get-player-achievements", ee, Pe)), (() => {
-        var ee;
-        return (null === (ee = Le.get(Ne)) || void 0 === ee ? void 0 : ee.response) === qe
-      })).then((ee => function(ee) {
-        var Pe, Ne;
-        return null === ee.achView ? ee : {
-          ...ee,
-          achReleasedScopes: null !== (Pe = ee.achReleasedScopes) && void 0 !== Pe ? Pe : [],
-          achOwnAll: null !== (Ne = ee.achOwnAll) && void 0 !== Ne ? Ne : null
+      }((() => yk.d.makeSocialApiRequest("/social/get-player-achievements", kk, Rk)), (() => {
+        var kk;
+        return (null === (kk = Ek.get(jk)) || void 0 === kk ? void 0 : kk.response) === Yk
+      })).then((kk => function(kk) {
+        var Rk, jk;
+        return null === kk.achView ? kk : {
+          ...kk,
+          achReleasedScopes: null !== (Rk = kk.achReleasedScopes) && void 0 !== Rk ? Rk : [],
+          achOwnAll: null !== (jk = kk.achOwnAll) && void 0 !== jk ? jk : null
         }
-      }(ee)));
-      return Le.set(Ne, {
-        userContext: ee,
-        response: qe
-      }), qe.catch((ee => {
-        var Pe;
-        ! function(ee) {
-          ee instanceof Ye.b && He.has(ee.httpCode) || ee instanceof Error && Xe.has(ee) || (0, le.reportClientError)("uncaught", ee, `achievements_${(0,xe.h)(ee)}`)
-        }(ee), (null === (Pe = Le.get(Ne)) || void 0 === Pe ? void 0 : Pe.response) === qe && Le.delete(Ne)
-      })), qe
+      }(kk)));
+      return Ek.set(jk, {
+        userContext: kk,
+        response: Yk
+      }), Yk.catch((kk => {
+        var Rk;
+        ! function(kk) {
+          kk instanceof wk.d && bk.has(kk.httpCode) || kk instanceof Error && Bk.has(kk) || (0, ck.reportClientError)("uncaught", kk, `achievements_${(0,Ak.l)(kk)}`)
+        }(kk), (null === (Rk = Ek.get(jk)) || void 0 === Rk ? void 0 : Rk.response) === Yk && Ek.delete(jk)
+      })), Yk
     }
 
-    function Fe(ee) {
-      return ee.urlId ? {
-        playerUrlId: ee.urlId
+    function lk(kk) {
+      return kk.urlId ? {
+        playerUrlId: kk.urlId
       } : {
-        playerLowerCaseName: ee.name.toLowerCase()
+        playerLowerCaseName: kk.name.toLowerCase()
       }
     }
 
-    function Se(ee) {
+    function Sk(kk) {
       const {
-        userContext: Pe,
-        isUserContextUpdating: Ne
-      } = (0, Re.d)(), qe = null === ee || void 0 === ee ? void 0 : ee.playerUrlId, ye = null === ee || void 0 === ee ? void 0 : ee.playerLowerCaseName, Ye = null === ee || void 0 === ee ? void 0 : ee.achScope, te = null === ee || void 0 === ee ? void 0 : ee.achAll, le = ee && ue(ee), [se, Qe] = (0, Me.useState)({
+        userContext: Rk,
+        isUserContextUpdating: jk
+      } = (0, Ck.d)(), Yk = null === kk || void 0 === kk ? void 0 : kk.playerUrlId, Qk = null === kk || void 0 === kk ? void 0 : kk.playerLowerCaseName, wk = null === kk || void 0 === kk ? void 0 : kk.achScope, Tk = null === kk || void 0 === kk ? void 0 : kk.achAll, ck = kk && Dk(kk), [yk, Uk] = (0, rk.useState)({
         key: null,
         userContext: null,
         state: {
           status: "loading"
         }
-      }), [xe, Le] = (0, Me.useState)(0);
-      return (0, Me.useEffect)((() => {
-        const ee = () => {
-          Le((ee => ee + 1))
+      }), [Ak, Ek] = (0, rk.useState)(0);
+      return (0, rk.useEffect)((() => {
+        const kk = () => {
+          Ek((kk => kk + 1))
         };
-        return me.add(ee), () => {
-          me.delete(ee)
+        return Gk.add(kk), () => {
+          Gk.delete(kk)
         }
-      }), []), (0, Me.useEffect)((() => {
-        if (null === le || Ne) return;
-        let ee = !0;
-        return Qe((ee => ee.key === le && ee.userContext === Pe && "loaded" === ee.state.status ? ee : {
-          key: le,
-          userContext: Pe,
+      }), []), (0, rk.useEffect)((() => {
+        if (null === ck || jk) return;
+        let kk = !0;
+        return Uk((kk => kk.key === ck && kk.userContext === Rk && "loaded" === kk.state.status ? kk : {
+          key: ck,
+          userContext: Rk,
           state: {
             status: "loading"
           }
-        })), Ve(Pe, {
-          playerUrlId: qe,
-          playerLowerCaseName: ye,
-          achScope: Ye,
-          achAll: te
-        }).then((Ne => {
-          ee && Qe({
-            key: le,
-            userContext: Pe,
+        })), dk(Rk, {
+          playerUrlId: Yk,
+          playerLowerCaseName: Qk,
+          achScope: wk,
+          achAll: Tk
+        }).then((jk => {
+          kk && Uk({
+            key: ck,
+            userContext: Rk,
             state: {
               status: "loaded",
-              response: Ne
+              response: jk
             }
           })
-        })).catch((Ne => {
-          console.error("Failed to load player achievements", Ne), ee && Qe({
-            key: le,
-            userContext: Pe,
+        })).catch((jk => {
+          console.error("Failed to load player achievements", jk), kk && Uk({
+            key: ck,
+            userContext: Rk,
             state: {
               status: "failed"
             }
           })
         })), () => {
-          ee = !1
+          kk = !1
         }
-      }), [le, Ne, Pe, xe]), se.key === le ? se.state : {
+      }), [ck, jk, Rk, Ak]), yk.key === ck ? yk.state : {
         status: "loading"
       }
     }
   },
-  41629: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => Re,
-      d: () => le,
-      h: () => xe,
-      l: () => se,
-      o: () => Ye,
-      q: () => te
+  41845: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => Ck,
+      d: () => ck,
+      e: () => Ak,
+      h: () => yk,
+      l: () => wk,
+      p: () => Tk
     });
-    var Me = Ne(38434),
-      qe = Ne(4456),
-      ye = Ne(4450);
+    var rk = jk(38636),
+      Yk = jk(4490),
+      Qk = jk(4484);
 
-    function Ye(ee) {
-      return ee.achRecent.length > 0 || ee.achSets.some((ee => ee.achUnlocked > 0))
+    function wk(kk) {
+      return kk.achRecent.length > 0 || kk.achSets.some((kk => kk.achUnlocked > 0))
     }
 
-    function te(ee, Pe) {
-      var Ne;
-      return Pe || (null !== (Ne = ee.achXp) && void 0 !== Ne ? Ne : 0) > 0 || Ye(ee)
+    function Tk(kk, Rk) {
+      var jk;
+      return Rk || (null !== (jk = kk.achXp) && void 0 !== jk ? jk : 0) > 0 || wk(kk)
     }
 
-    function le(ee, Pe) {
-      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Me.c;
-      const Ye = [],
-        te = [];
-      let le = 0;
-      for (const Me of ee) {
-        const ee = Ne.getDefinition(Me);
-        ee && Ne.givesClaimAt(Me, Pe) && (Ne.isClaimableIn(Me, []) ? (Ye.push(Me), le += (0, qe.jb)(ee)) : te.push((0, ye.j)(Me).scope))
+    function ck(kk, Rk) {
+      let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : rk.f;
+      const wk = [],
+        Tk = [];
+      let ck = 0;
+      for (const rk of kk) {
+        const kk = jk.getDefinition(rk);
+        kk && jk.givesClaimAt(rk, Rk) && (jk.isClaimableIn(rk, []) ? (wk.push(rk), ck += (0, Yk.S)(kk)) : Tk.push((0, Qk.i)(rk).scope))
       }
-      if (0 === Ye.length && 0 === te.length) return null;
-      const se = new Set(te);
+      if (0 === wk.length && 0 === Tk.length) return null;
+      const yk = new Set(Tk);
       return {
-        keys: Ye,
-        xp: le,
-        inGames: te.length,
-        inGameScope: 1 === se.size ? [...se][0] : null
+        keys: wk,
+        xp: ck,
+        inGames: Tk.length,
+        inGameScope: 1 === yk.size ? [...yk][0] : null
       }
     }
 
-    function se(ee) {
-      return ee.achSets.filter((ee => ee.achScope !== qe.ob && ee.achUnlocked > 0)).sort(((ee, Pe) => Pe.achUnlocked - ee.achUnlocked || Pe.achUnlocked / Pe.achTotal - ee.achUnlocked / ee.achTotal))
+    function yk(kk) {
+      return kk.achSets.filter((kk => kk.achScope !== Yk.V && kk.achUnlocked > 0)).sort(((kk, Rk) => Rk.achUnlocked - kk.achUnlocked || Rk.achUnlocked / Rk.achTotal - kk.achUnlocked / kk.achTotal))
     }
-    const Qe = 4;
+    const Uk = 4;
 
-    function xe(ee) {
-      return ee > Qe + 1 ? Qe : ee
+    function Ak(kk) {
+      return kk > Uk + 1 ? Uk : kk
     }
 
-    function Re(ee) {
-      return ee.achRecent.filter((Pe => null === Pe.achKey || !ee.achShowcase.includes(Pe.achKey)))
+    function Ck(kk) {
+      return kk.achRecent.filter((Rk => null === Rk.achKey || !kk.achShowcase.includes(Rk.achKey)))
     }
   },
-  41202: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => qe,
-      g: () => he,
-      k: () => me,
-      n: () => xe
+  41436: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Yk,
+      f: () => Lk,
+      j: () => Gk,
+      k: () => Ak
     });
-    var Me = Ne(39051);
-    const qe = !1,
-      ye = 12e3,
-      Ye = 101,
-      te = Me.c,
-      le = (() => {
-        const ee = (ye / 1e3) ** (1 / (Ye - 2)),
-          Pe = 1e3 / te,
-          Ne = [0, 0];
-        for (let Me = 2; Me <= Ye; Me++) Ne.push(Ne[Me - 1] + Math.round(Pe * ee ** (Me - 2)) * te);
-        return Ne
+    var rk = jk(39237);
+    const Yk = !1,
+      Qk = 12e3,
+      wk = 101,
+      Tk = rk.e,
+      ck = (() => {
+        const kk = (Qk / 1e3) ** (1 / (wk - 2)),
+          Rk = 1e3 / Tk,
+          jk = [0, 0];
+        for (let rk = 2; rk <= wk; rk++) jk.push(jk[rk - 1] + Math.round(Rk * kk ** (rk - 2)) * Tk);
+        return jk
       })();
 
-    function se(ee) {
-      return ee < Ye ? le[ee + 1] - le[ee] : ye
+    function yk(kk) {
+      return kk < wk ? ck[kk + 1] - ck[kk] : Qk
     }
 
-    function Qe(ee) {
-      return ee <= Ye ? le[Math.max(ee, 1)] : le[Ye] + (ee - Ye) * ye
+    function Uk(kk) {
+      return kk <= wk ? ck[Math.max(kk, 1)] : ck[wk] + (kk - wk) * Qk
     }
 
-    function xe(ee) {
-      let Pe;
-      if (ee >= le[Ye]) Pe = Ye + Math.floor((ee - le[Ye]) / ye);
+    function Ak(kk) {
+      let Rk;
+      if (kk >= ck[wk]) Rk = wk + Math.floor((kk - ck[wk]) / Qk);
       else
-        for (Pe = 1; le[Pe + 1] <= ee;) Pe++;
+        for (Rk = 1; ck[Rk + 1] <= kk;) Rk++;
       return {
-        level: Pe,
-        xpIntoLevel: ee - Qe(Pe),
-        xpForNextLevel: se(Pe)
+        level: Rk,
+        xpIntoLevel: kk - Uk(Rk),
+        xpForNextLevel: yk(Rk)
       }
     }
-    const Re = [
+    const Ck = [
         ["plain", 1],
         ["bronze", 10],
         ["silver", 20],
@@ -422,7 +422,7 @@ export const modules = {
         ["amethyst", 80],
         ["ruby", 100]
       ],
-      Le = {
+      Ek = {
         plain: "#959eab",
         bronze: "#e3965a",
         silver: "#aac6ea",
@@ -433,68 +433,68 @@ export const modules = {
         ruby: "#ff6b81"
       };
 
-    function me(ee) {
-      return Le[function(ee) {
-        var Pe;
-        return (null !== (Pe = Re.findLast((Pe => {
-          let [, Ne] = Pe;
-          return ee >= Ne
-        }))) && void 0 !== Pe ? Pe : Re[0])[0]
-      }(ee)]
+    function Gk(kk) {
+      return Ek[function(kk) {
+        var Rk;
+        return (null !== (Rk = Ck.findLast((Rk => {
+          let [, jk] = Rk;
+          return kk >= jk
+        }))) && void 0 !== Rk ? Rk : Ck[0])[0]
+      }(kk)]
     }
-    const he = "trophy"
+    const Lk = "trophy"
   },
-  41616: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => le,
-      d: () => te,
-      f: () => Re,
-      i: () => se,
-      m: () => Le
+  41835: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => ck,
+      h: () => Tk,
+      l: () => Ck,
+      n: () => yk,
+      q: () => Ek
     });
-    var Me = Ne(141),
-      qe = Ne(4450),
-      ye = Ne(4456),
-      Ye = Ne(4442);
-    const te = 3,
-      le = 64,
-      se = 20,
-      Qe = 64,
-      xe = 1;
+    var rk = jk(163),
+      Yk = jk(4484),
+      Qk = jk(4490),
+      wk = jk(4476);
+    const Tk = 3,
+      ck = 64,
+      yk = 20,
+      Uk = 64,
+      Ak = 1;
     new Set(["unlocks", "claims", "counters", "modesPlayed", "showcase", "showcaseChosenAt", "creatorGames", "seeds", "companions", "announcedOutOfGame", "schema"]), new Set(["equippedTitle", "levelRewardsClaimed", "playXpRate", "pinned"]);
 
-    function Re() {
+    function Ck() {
       return {
-        unlocks: (0, Me.k)(),
-        claims: (0, Me.k)(),
-        counters: (0, Me.k)(),
+        unlocks: (0, rk.h)(),
+        claims: (0, rk.h)(),
+        counters: (0, rk.h)(),
         modesPlayed: [],
         showcase: [],
         showcaseChosenAt: 0,
         creatorGames: [],
-        seeds: (0, Me.k)(),
-        companions: (0, Me.k)(),
+        seeds: (0, rk.h)(),
+        companions: (0, rk.h)(),
         announcedOutOfGame: [],
-        schema: xe,
-        unknownFields: (0, Me.k)()
+        schema: Ak,
+        unknownFields: (0, rk.h)()
       }
     }
 
-    function Le(ee) {
-      const Pe = new Set(ee.filter((ee => {
-          var Pe;
-          return "string" === typeof ee && (null === (Pe = (0, qe.j)(ee)) || void 0 === Pe ? void 0 : Pe.scope) === ye.ob
+    function Ek(kk) {
+      const Rk = new Set(kk.filter((kk => {
+          var Rk;
+          return "string" === typeof kk && (null === (Rk = (0, Yk.i)(kk)) || void 0 === Rk ? void 0 : Rk.scope) === Qk.V
         }))),
-        Ne = Ye.g.filter((ee => Pe.has(ee)));
-      return [...new Set([...Ne, ...Pe])].slice(0, Qe)
+        jk = wk.c.filter((kk => Rk.has(kk)));
+      return [...new Set([...jk, ...Rk])].slice(0, Uk)
     }
   },
-  39051: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => Me
+  39237: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => rk
     });
-    const Me = 10
+    const rk = 10
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

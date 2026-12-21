@@ -1,402 +1,402 @@
 export const id = 270;
 export const ids = [269, 270];
 export const modules = {
-  55012: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      CharacterPreview: () => Se
+  55243: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      CharacterPreview: () => Sk
     });
-    var Me = Ne(1373),
-      qe = Ne.n(Me),
-      ye = Ne(64),
-      Ye = Ne(5714),
-      te = Ne(792),
-      le = Ne(4578),
-      se = Ne(4885),
-      Qe = Ne(38992),
-      xe = Ne(5673),
-      Re = Ne(4803),
-      Le = Ne(1670),
-      me = Ne(4883),
-      he = Ne(4887),
-      ue = Ne(38380),
-      He = Ne(1411);
+    var rk = jk(1383),
+      Yk = jk.n(rk),
+      Qk = jk(76),
+      wk = jk(5675),
+      Tk = jk(791),
+      ck = jk(4602),
+      yk = jk(4904),
+      Uk = jk(39173),
+      Ak = jk(5620),
+      Ck = jk(4824),
+      Ek = jk(1671),
+      Gk = jk(4899),
+      Lk = jk(4908),
+      Dk = jk(38587),
+      bk = jk(1413);
 
-    function Xe(ee, Pe, Ne, Me) {
+    function Bk(kk, Rk, jk, rk) {
       let {
-        framing: qe,
-        owner: ye
-      } = Ne;
+        framing: Yk,
+        owner: Qk
+      } = jk;
       try {
-        (0, Le.logClientErrorFromEveryPage)(Pe, {
+        (0, Ek.logClientErrorFromEveryPage)(Rk, {
           site: "characterPreview",
-          step: ee,
-          framing: qe,
-          owner: ye,
-          client: Qe.f.client(),
-          ...null === Me || void 0 === Me ? void 0 : Me()
+          step: kk,
+          framing: Yk,
+          owner: Qk,
+          client: Uk.f.client(),
+          ...null === rk || void 0 === rk ? void 0 : rk()
         })
-      } catch (Ye) {
-        console.warn("Failed to log the character preview's failure", Ye)
+      } catch (wk) {
+        console.warn("Failed to log the character preview's failure", wk)
       }
     }
-    const de = new Set;
-    let Ve = null;
-    const Fe = [],
-      Se = (0, ye.memo)((0, ye.forwardRef)((function(ee, Pe) {
+    const Ik = new Set;
+    let dk = null;
+    const lk = [],
+      Sk = (0, Qk.memo)((0, Qk.forwardRef)((function(kk, Rk) {
         let {
-          onReady: Ne,
-          onDrawn: Me,
-          onLateDrawn: Le,
-          onSetupFailed: Se,
-          owner: Ze = "other",
-          framing: je = "player",
-          forcedCosmetics: Ke,
-          zx: ze,
-          emotePlaySeq: We,
-          turntableFromYaw: ke = null,
-          nametag: De,
-          loadingCover: Je = !0,
-          loadingOutfit: ve,
-          zoom: pe,
-          still: Ae = !1,
-          AN: ne = !1
-        } = ee;
-        const Ue = (0, ye.useRef)(null),
+          onReady: jk,
+          onDrawn: rk,
+          onLateDrawn: Ek,
+          onSetupFailed: Sk,
+          owner: qk = "other",
+          framing: nk = "player",
+          forcedCosmetics: Kk,
+          UA: ak,
+          emotePlaySeq: pk,
+          turntableFromYaw: zk = null,
+          nametag: Fk,
+          loadingCover: Hk = !0,
+          loadingOutfit: Zk,
+          zoom: tk,
+          still: Xk = !1,
+          OR: xk = !1
+        } = kk;
+        const Jk = (0, Qk.useRef)(null),
           {
-            width: we,
-            height: Ee
-          } = (0, Ye.b)(Ue),
-          Te = (0, ye.useRef)({
-            width: we,
-            height: Ee
+            width: Nk,
+            height: vk
+          } = (0, wk.e)(Jk),
+          fk = (0, Qk.useRef)({
+            width: Nk,
+            height: vk
           });
-        Te.current = {
-          width: we,
-          height: Ee
+        fk.current = {
+          width: Nk,
+          height: vk
         };
-        const oe = (0, ye.useRef)(null),
-          ge = (0, ye.useRef)({}),
-          Ge = (0, ye.useRef)({}),
-          [re, Be] = (0, ye.useState)(0),
-          Ce = (0, ye.useRef)(0),
-          fe = re > 0,
-          Ie = (0, ye.useRef)(Ne);
-        Ie.current = Ne;
-        const ie = (0, ye.useRef)(Me);
-        ie.current = Me;
-        const Oe = (0, ye.useRef)(Le);
-        Oe.current = Le;
-        const ce = (0, ye.useRef)(Se);
-        ce.current = Se;
-        const ae = (0, ye.useRef)(null),
-          be = (0, ye.useRef)(!1),
-          eP = (0, ye.useRef)(De);
-        eP.current = De;
-        const PP = (0, ye.useRef)(pe);
-        PP.current = pe;
-        const NP = (0, ye.useRef)(pe),
-          MP = (0, ye.useRef)(0),
-          qP = (0, ye.useRef)(!1),
-          [yP, YP] = (0, ye.useState)(!0),
-          tP = (0, ye.useRef)(!0),
-          lP = (0, ye.useCallback)((ee => {
-            tP.current = ee, YP(ee)
+        const ik = (0, Qk.useRef)(null),
+          Vk = (0, Qk.useRef)({}),
+          sk = (0, Qk.useRef)({}),
+          [uk, Pk] = (0, Qk.useState)(0),
+          mk = (0, Qk.useRef)(0),
+          hk = uk > 0,
+          gk = (0, Qk.useRef)(jk);
+        gk.current = jk;
+        const ek = (0, Qk.useRef)(rk);
+        ek.current = rk;
+        const Wk = (0, Qk.useRef)(Ek);
+        Wk.current = Ek;
+        const Ok = (0, Qk.useRef)(Sk);
+        Ok.current = Sk;
+        const Mk = (0, Qk.useRef)(null),
+          kR = (0, Qk.useRef)(!1),
+          RR = (0, Qk.useRef)(Fk);
+        RR.current = Fk;
+        const jR = (0, Qk.useRef)(tk);
+        jR.current = tk;
+        const rR = (0, Qk.useRef)(tk),
+          YR = (0, Qk.useRef)(0),
+          QR = (0, Qk.useRef)(!1),
+          [wR, TR] = (0, Qk.useState)(!0),
+          cR = (0, Qk.useRef)(!0),
+          yR = (0, Qk.useCallback)((kk => {
+            cR.current = kk, TR(kk)
           }), []),
-          sP = Je && yP,
-          [QP, xP] = (0, ye.useState)(sP),
-          [RP, LP] = (0, ye.useState)(!1);
-        QP !== sP && (xP(sP), LP(!sP && Je));
-        const mP = (0, ye.useCallback)((() => {
-            LP(!1)
+          UR = Hk && wR,
+          [AR, CR] = (0, Qk.useState)(UR),
+          [ER, GR] = (0, Qk.useState)(!1);
+        AR !== UR && (CR(UR), GR(!UR && Hk));
+        const LR = (0, Qk.useCallback)((() => {
+            GR(!1)
           }), []),
-          [hP, uP] = (0, ye.useState)(),
-          HP = Object.keys(ge.current).length > 0 ? ge.current : null !== ve && void 0 !== ve ? ve : {},
-          XP = null !== hP && void 0 !== hP ? hP : (0, he.q)(HP, Ke),
-          [dP] = (0, ye.useState)((() => (0, me.f)(Qe.f))),
-          VP = (0, ye.useRef)({
-            framing: je,
-            owner: Ze
+          [DR, bR] = (0, Qk.useState)(),
+          BR = Object.keys(Vk.current).length > 0 ? Vk.current : null !== Zk && void 0 !== Zk ? Zk : {},
+          IR = null !== DR && void 0 !== DR ? DR : (0, Lk.r)(BR, Kk),
+          [dR] = (0, Qk.useState)((() => (0, Gk.k)(Uk.f))),
+          lR = (0, Qk.useRef)({
+            framing: nk,
+            owner: qk
           }),
-          FP = (0, ye.useCallback)((() => {
-            const ee = oe.current,
-              Pe = Boolean(ie.current) && !be.current,
-              Ne = tP.current;
-            if (!ee || !Pe && !Ne || !qP.current) return;
-            const Me = {};
-            ae.current = Me, queueMicrotask((() => {
-              if (ae.current !== Me) return;
-              Ne && oe.current === ee && uP((0, he.q)(ge.current, Ge.current));
-              const qe = Promise.all(te.p.map((Pe => ee.untilDrawn(Pe)))).then((() => {
-                  var Pe;
-                  return !(null !== (Pe = ee.cantDraw) && void 0 !== Pe && Pe.call(ee))
-                }), (Pe => (console.error("Failed to draw the character preview", Pe), oe.current === ee && ae.current === Me && ee.isReady() && Xe("draw", Pe, VP.current), !1))),
-                ye = new Promise((ee => {
+          SR = (0, Qk.useCallback)((() => {
+            const kk = ik.current,
+              Rk = Boolean(ek.current) && !kR.current,
+              jk = cR.current;
+            if (!kk || !Rk && !jk || !QR.current) return;
+            const rk = {};
+            Mk.current = rk, queueMicrotask((() => {
+              if (Mk.current !== rk) return;
+              jk && ik.current === kk && bR((0, Lk.r)(Vk.current, sk.current));
+              const Yk = Promise.all(Tk.u.map((Rk => kk.untilDrawn(Rk)))).then((() => {
+                  var Rk;
+                  return !(null !== (Rk = kk.cantDraw) && void 0 !== Rk && Rk.call(kk))
+                }), (Rk => (console.error("Failed to draw the character preview", Rk), ik.current === kk && Mk.current === rk && kk.isReady() && Bk("draw", Rk, lR.current), !1))),
+                Qk = new Promise((kk => {
                   setTimeout((() => {
-                    ee("capped")
+                    kk("capped")
                   }), 1e4)
                 }));
-              Promise.race([qe, ye]).then((ye => {
-                if (oe.current !== ee || ae.current !== Me) return;
-                Ne && tP.current && lP(!1);
-                const Ye = ie.current;
-                Pe && !be.current && Ye && (be.current = !0, "capped" === ye ? function(ee, Pe, Ne, Me, qe) {
-                  de.has(Ne.owner) || (de.add(Ne.owner), Xe("unfinished", new Error("the character preview hadn't drawn after 10000 ms"), Ne, (() => {
-                    var Pe;
+              Promise.race([Yk, Qk]).then((Qk => {
+                if (ik.current !== kk || Mk.current !== rk) return;
+                jk && cR.current && yR(!1);
+                const wk = ek.current;
+                Rk && !kR.current && wk && (kR.current = !0, "capped" === Qk ? function(kk, Rk, jk, rk, Yk) {
+                  Ik.has(jk.owner) || (Ik.add(jk.owner), Bk("unfinished", new Error("the character preview hadn't drawn after 10000 ms"), jk, (() => {
+                    var Rk;
                     return {
-                      ...null === (Pe = ee.drawWaitState) || void 0 === Pe ? void 0 : Pe.call(ee),
-                      ...(0, ue.deviceLogFields)()
+                      ...null === (Rk = kk.drawWaitState) || void 0 === Rk ? void 0 : Rk.call(kk),
+                      ...(0, Dk.deviceLogFields)()
                     }
-                  }))), Me(!1), Pe.then((ee => {
-                    ee && qe()
+                  }))), rk(!1), Rk.then((kk => {
+                    kk && Yk()
                   }))
-                }(ee, qe, VP.current, Ye, (() => {
-                  var Pe;
-                  oe.current === ee && ae.current === Me && ee.isReady() && (null === (Pe = Oe.current) || void 0 === Pe || Pe.call(Oe))
-                })) : Ye(ye))
+                }(kk, Yk, lR.current, wk, (() => {
+                  var Rk;
+                  ik.current === kk && Mk.current === rk && kk.isReady() && (null === (Rk = Wk.current) || void 0 === Rk || Rk.call(Wk))
+                })) : wk(Qk))
               }))
             }))
-          }), [lP]);
-        return (0, ye.useImperativeHandle)(Pe, (() => {
-          const ee = (ee, Pe) => {
-            var Ne;
-            (ge.current[ee] = Pe, null !== Ke && void 0 !== Ke && Ke[ee]) || (null === (Ne = oe.current) || void 0 === Ne || Ne.setCosmetic(ee, Pe), FP())
+          }), [yR]);
+        return (0, Qk.useImperativeHandle)(Rk, (() => {
+          const kk = (kk, Rk) => {
+            var jk;
+            (Vk.current[kk] = Rk, null !== Kk && void 0 !== Kk && Kk[kk]) || (null === (jk = ik.current) || void 0 === jk || jk.setCosmetic(kk, Rk), SR())
           };
           return {
-            updateCosmetic: ee,
-            setAllCosmetics(Pe) {
-              for (const Me of te.p) {
-                var Ne;
-                ee(Me, null !== (Ne = Pe[Me]) && void 0 !== Ne ? Ne : (0, le.b)(Me))
+            updateCosmetic: kk,
+            setAllCosmetics(Rk) {
+              for (const rk of Tk.u) {
+                var jk;
+                kk(rk, null !== (jk = Rk[rk]) && void 0 !== jk ? jk : (0, ck.c)(rk))
               }
             },
             isReady() {
-              var ee, Pe;
-              return null !== (ee = null === (Pe = oe.current) || void 0 === Pe ? void 0 : Pe.isReady()) && void 0 !== ee && ee
+              var kk, Rk;
+              return null !== (kk = null === (Rk = ik.current) || void 0 === Rk ? void 0 : Rk.isReady()) && void 0 !== kk && kk
             },
             resetCamera() {
-              var ee;
-              null === (ee = oe.current) || void 0 === ee || ee.resetCamera()
+              var kk;
+              null === (kk = ik.current) || void 0 === kk || kk.resetCamera()
             },
-            setOrbit(ee) {
-              var Pe;
-              null === (Pe = oe.current) || void 0 === Pe || Pe.setOrbit(ee)
+            setOrbit(kk) {
+              var Rk;
+              null === (Rk = ik.current) || void 0 === Rk || Rk.setOrbit(kk)
             },
-            turnCamera(ee) {
-              var Pe;
-              const Ne = se.d[je];
-              null === (Pe = oe.current) || void 0 === Pe || Pe.setOrbit({
-                ...Ne,
-                yaw: Ne.yaw + ee
+            turnCamera(kk) {
+              var Rk;
+              const jk = yk.e[nk];
+              null === (Rk = ik.current) || void 0 === Rk || Rk.setOrbit({
+                ...jk,
+                yaw: jk.yaw + kk
               })
             },
-            async ensureReadyForCapture(ee) {
-              var Pe;
-              await (null === (Pe = oe.current) || void 0 === Pe ? void 0 : Pe.untilDrawn(ee))
+            async ensureReadyForCapture(kk) {
+              var Rk;
+              await (null === (Rk = ik.current) || void 0 === Rk ? void 0 : Rk.untilDrawn(kk))
             },
             getDevTools() {
-              var ee;
-              return null !== (ee = oe.current) && void 0 !== ee && ee.isReady() ? oe.current.dev : null
+              var kk;
+              return null !== (kk = ik.current) && void 0 !== kk && kk.isReady() ? ik.current.dev : null
             },
             hideNametag() {
-              var ee;
-              return MP.current++, null === (ee = oe.current) || void 0 === ee || ee.setNametag(null), () => {
-                var ee, Pe;
-                (MP.current--, 0 === MP.current) && (null === (ee = oe.current) || void 0 === ee || ee.setNametag(null !== (Pe = eP.current) && void 0 !== Pe ? Pe : null))
+              var kk;
+              return YR.current++, null === (kk = ik.current) || void 0 === kk || kk.setNametag(null), () => {
+                var kk, Rk;
+                (YR.current--, 0 === YR.current) && (null === (kk = ik.current) || void 0 === kk || kk.setNametag(null !== (Rk = RR.current) && void 0 !== Rk ? Rk : null))
               }
             }
           }
-        }), [Ke, je, FP]), (0, ye.useEffect)((() => {
-          const ee = xe.c.register(Ze);
-          let Pe = !0;
-          const Ne = ee => {
-            const Ne = oe.current,
-              Me = Qe.f.openCharacter(Ue.current, je);
-            if (oe.current = Me, Ve = Me, Ne) {
-              Ne.close();
+        }), [Kk, nk, SR]), (0, Qk.useEffect)((() => {
+          const kk = Ak.b.register(qk);
+          let Rk = !0;
+          const jk = kk => {
+            const jk = ik.current,
+              rk = Uk.f.openCharacter(Jk.current, nk);
+            if (ik.current = rk, dk = rk, jk) {
+              jk.close();
               const {
-                width: ee,
-                height: Pe
-              } = Te.current;
-              ee > 0 && Pe > 0 && Me.resize(ee, Pe)
+                width: kk,
+                height: Rk
+              } = fk.current;
+              kk > 0 && Rk > 0 && rk.resize(kk, Rk)
             }
-            Ge.current = {}, Be(0), ee && lP(!0), Me.ready.then((() => {
-              if (Pe && oe.current === Me)
-                if (Ce.current++, Be(Ce.current), NP.current = PP.current, ee && Me.resetCamera(), void 0 !== PP.current && Me.setZoom(PP.current), ee)
-                  for (const ee of te.p) {
-                    var Ne;
-                    Me.setCosmetic(ee, null !== (Ne = ge.current[ee]) && void 0 !== Ne ? Ne : (0, le.b)(ee))
-                  } else Ie.current()
-            })).catch((ee => {
-              var Ne;
-              (console.error("Failed to set up the character preview", ee), Pe && oe.current === Me) && (lP(!1), Xe("setup", ee, VP.current), null === (Ne = ce.current) || void 0 === Ne || Ne.call(ce))
+            sk.current = {}, Pk(0), kk && yR(!0), rk.ready.then((() => {
+              if (Rk && ik.current === rk)
+                if (mk.current++, Pk(mk.current), rR.current = jR.current, kk && rk.resetCamera(), void 0 !== jR.current && rk.setZoom(jR.current), kk)
+                  for (const kk of Tk.u) {
+                    var jk;
+                    rk.setCosmetic(kk, null !== (jk = Vk.current[kk]) && void 0 !== jk ? jk : (0, ck.c)(kk))
+                  } else gk.current()
+            })).catch((kk => {
+              var jk;
+              (console.error("Failed to set up the character preview", kk), Rk && ik.current === rk) && (yR(!1), Bk("setup", kk, lR.current), null === (jk = Ok.current) || void 0 === jk || jk.call(Ok))
             }))
           };
-          Ne(!1);
-          const Me = {
+          jk(!1);
+          const rk = {
             reopen: () => {
-              Ne(!0)
+              jk(!0)
             }
           };
-          return Fe.push(Me), () => {
-            Pe = !1, ee();
-            const Ne = oe.current;
-            Ve === Ne && (Ne.resetCamera(), Ve = null), Ne.close(), oe.current = null;
-            const qe = Fe.indexOf(Me);
-            if (Fe.splice(qe, 1), qe === Fe.length && qe > 0) {
-              const ee = Fe[qe - 1];
+          return lk.push(rk), () => {
+            Rk = !1, kk();
+            const jk = ik.current;
+            dk === jk && (jk.resetCamera(), dk = null), jk.close(), ik.current = null;
+            const Yk = lk.indexOf(rk);
+            if (lk.splice(Yk, 1), Yk === lk.length && Yk > 0) {
+              const kk = lk[Yk - 1];
               queueMicrotask((() => {
-                Fe.at(-1) === ee && null === Ve && Qe.f.sharesCharacter() && ee.reopen()
+                lk.at(-1) === kk && null === dk && Uk.f.sharesCharacter() && kk.reopen()
               }))
             }
           }
-        }), []), (0, ye.useEffect)((() => {
-          oe.current.setStill(Ae)
-        }), [Ae]), (0, ye.useEffect)((() => {
-          we <= 0 || Ee <= 0 || oe.current.resize(we, Ee)
-        }), [we, Ee]), (0, ye.useEffect)((() => {
-          const ee = Qe.f.sharesCharacter() && Ve !== oe.current;
-          if (!fe || NP.current === pe || ee) return;
-          NP.current = pe;
-          const Pe = oe.current;
-          void 0 === pe ? (Pe.resetCamera(), Pe.setOrbit(se.d[je])) : Pe.setZoom(pe)
-        }), [pe, fe, je]), (0, ye.useEffect)((() => {
-          if (0 === re) return;
-          const ee = Ge.current;
-          for (const Pe of te.p) {
-            const Ne = null === Ke || void 0 === Ke ? void 0 : Ke[Pe],
-              Me = ee[Pe];
-            Ne && Ne !== Me ? oe.current.setCosmetic(Pe, Ne) : !Ne && Me && ge.current[Pe] && oe.current.setCosmetic(Pe, ge.current[Pe])
+        }), []), (0, Qk.useEffect)((() => {
+          ik.current.setStill(Xk)
+        }), [Xk]), (0, Qk.useEffect)((() => {
+          Nk <= 0 || vk <= 0 || ik.current.resize(Nk, vk)
+        }), [Nk, vk]), (0, Qk.useEffect)((() => {
+          const kk = Uk.f.sharesCharacter() && dk !== ik.current;
+          if (!hk || rR.current === tk || kk) return;
+          rR.current = tk;
+          const Rk = ik.current;
+          void 0 === tk ? (Rk.resetCamera(), Rk.setOrbit(yk.e[nk])) : Rk.setZoom(tk)
+        }), [tk, hk, nk]), (0, Qk.useEffect)((() => {
+          if (0 === uk) return;
+          const kk = sk.current;
+          for (const Rk of Tk.u) {
+            const jk = null === Kk || void 0 === Kk ? void 0 : Kk[Rk],
+              rk = kk[Rk];
+            jk && jk !== rk ? ik.current.setCosmetic(Rk, jk) : !jk && rk && Vk.current[Rk] && ik.current.setCosmetic(Rk, Vk.current[Rk])
           }
-          Ge.current = {
-            ...Ke
-          }, qP.current = !0, FP()
-        }), [Ke, re, FP]), (0, ye.useEffect)((() => {
-          fe && oe.current.playEmote(null !== ze && void 0 !== ze ? ze : null)
-        }), [ze, We, fe]), (0, ye.useEffect)((() => {
-          fe && oe.current.showScene(ne)
-        }), [ne, fe]), (0, ye.useEffect)((() => {
-          fe && 0 === MP.current && oe.current.setNametag(null !== De && void 0 !== De ? De : null)
-        }), [De, fe]), (0, ye.useEffect)((() => {
-          if (!RP) return;
-          const ee = window.setTimeout(mP, 500);
+          sk.current = {
+            ...Kk
+          }, QR.current = !0, SR()
+        }), [Kk, uk, SR]), (0, Qk.useEffect)((() => {
+          hk && ik.current.playEmote(null !== ak && void 0 !== ak ? ak : null)
+        }), [ak, pk, hk]), (0, Qk.useEffect)((() => {
+          hk && ik.current.showScene(xk)
+        }), [xk, hk]), (0, Qk.useEffect)((() => {
+          hk && 0 === YR.current && ik.current.setNametag(null !== Fk && void 0 !== Fk ? Fk : null)
+        }), [Fk, hk]), (0, Qk.useEffect)((() => {
+          if (!ER) return;
+          const kk = window.setTimeout(LR, 500);
           return () => {
-            window.clearTimeout(ee)
+            window.clearTimeout(kk)
           }
-        }), [RP, mP]), (0, ye.useEffect)((() => {
-          if (!fe || null === ke || sP) return;
-          const ee = oe.current,
+        }), [ER, LR]), (0, Qk.useEffect)((() => {
+          if (!hk || null === zk || UR) return;
+          const kk = ik.current,
             {
-              pitch: Pe,
-              radius: Ne
-            } = se.d[je];
-          if (ee.setOrbit({
-              yaw: (0, he.p)(ke),
-              pitch: Pe,
-              radius: Ne
-            }), (0, Re.b)()) return () => {
-            Ve === ee && ee.resetCamera()
+              pitch: Rk,
+              radius: jk
+            } = yk.e[nk];
+          if (kk.setOrbit({
+              yaw: (0, Lk.q)(zk),
+              pitch: Rk,
+              radius: jk
+            }), (0, Ck.b)()) return () => {
+            dk === kk && kk.resetCamera()
           };
-          const Me = performance.now();
-          let qe = 0;
-          const ye = Ye => {
-            oe.current === ee && (ee.setOrbit({
-              yaw: ke + (Ye - Me) / 6e3 * 2 * Math.PI,
-              pitch: Pe,
-              radius: Ne
-            }), qe = requestAnimationFrame(ye))
+          const rk = performance.now();
+          let Yk = 0;
+          const Qk = wk => {
+            ik.current === kk && (kk.setOrbit({
+              yaw: zk + (wk - rk) / 6e3 * 2 * Math.PI,
+              pitch: Rk,
+              radius: jk
+            }), Yk = requestAnimationFrame(Qk))
           };
-          return qe = requestAnimationFrame(ye), () => {
-            cancelAnimationFrame(qe), Ve === ee && ee.resetCamera()
+          return Yk = requestAnimationFrame(Qk), () => {
+            cancelAnimationFrame(Yk), dk === kk && kk.resetCamera()
           }
-        }), [fe, ke, sP]), (0, He.jsx)("div", {
-          className: qe()("CharCustomisationPreview", {
-            CharCustomisationPreviewLoading: sP,
-            CharCustomisationPreviewJsCanvas: dP
+        }), [hk, zk, UR]), (0, bk.jsx)("div", {
+          className: Yk()("CharCustomisationPreview", {
+            CharCustomisationPreviewLoading: UR,
+            CharCustomisationPreviewJsCanvas: dR
           }),
-          ref: Ue,
-          children: (sP || RP) && (0, He.jsx)(me.c, {
-            framing: je,
-            turntableFromYaw: ke,
-            zoom: pe,
-            outfit: XP,
-            leaving: !sP,
-            onGone: mP
+          ref: Jk,
+          children: (UR || ER) && (0, bk.jsx)(Gk.g, {
+            framing: nk,
+            turntableFromYaw: zk,
+            zoom: tk,
+            outfit: IR,
+            leaving: !UR,
+            onGone: LR
           })
         })
       })))
   },
-  38380: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      deviceLogFields: () => Ye
+  38587: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      deviceLogFields: () => wk
     });
-    var Me = Ne(3149),
-      qe = Ne(961);
+    var rk = jk(3125),
+      Yk = jk(975);
 
-    function ye(ee) {
-      return "number" === typeof ee && Number.isFinite(ee) && ee > 0 ? String(ee) : "unknown"
+    function Qk(kk) {
+      return "number" === typeof kk && Number.isFinite(kk) && kk > 0 ? String(kk) : "unknown"
     }
 
-    function Ye() {
-      var ee;
+    function wk() {
+      var kk;
       return {
-        gpu: null !== (ee = (0, qe.A)()) && void 0 !== ee ? ee : "unknown",
-        deviceMemory: ye((0, Me.u)()),
-        cores: ye(navigator.hardwareConcurrency)
+        gpu: null !== (kk = (0, Yk.w)()) && void 0 !== kk ? kk : "unknown",
+        deviceMemory: Qk((0, rk.q)()),
+        cores: Qk(navigator.hardwareConcurrency)
       }
     }
   },
-  39e3: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Ye,
-      f: () => Qe
+  39181: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => wk,
+      g: () => Uk
     });
-    var Me = Ne(2080),
-      qe = Ne(4885),
-      ye = Ne(4900);
+    var rk = jk(2082),
+      Yk = jk(4904),
+      Qk = jk(4921);
 
-    function Ye(ee) {
-      var Pe;
+    function wk(kk) {
+      var Rk;
       return {
-        ...qe.d.store,
-        yaw: qe.d.store.yaw + (null !== (Pe = Me.e[ee].previewYaw) && void 0 !== Pe ? Pe : 0)
+        ...Yk.e.store,
+        yaw: Yk.e.store.yaw + (null !== (Rk = rk.d[kk].previewYaw) && void 0 !== Rk ? Rk : 0)
       }
     }
 
-    function te(ee, Pe) {
-      ee instanceof Promise ? ee.then(Pe).catch((ee => {
-        console.error("Couldn't open the preview", ee)
-      })) : Pe(ee)
+    function Tk(kk, Rk) {
+      kk instanceof Promise ? kk.then(Rk).catch((kk => {
+        console.error("Couldn't open the preview", kk)
+      })) : Rk(kk)
     }
-    class le {
-      constructor(ee) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, te(ee, (ee => {
-          this.closed ? ee.close() : (this.opened = ee, null !== this.size && ee.resize(this.size.width, this.size.height), null !== this.view && ee.show(this.view))
+    class ck {
+      constructor(kk) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, Tk(kk, (kk => {
+          this.closed ? kk.close() : (this.opened = kk, null !== this.size && kk.resize(this.size.width, this.size.height), null !== this.view && kk.show(this.view))
         }))
       }
-      show(ee) {
-        var Pe;
-        this.view = ee, null === (Pe = this.opened) || void 0 === Pe || Pe.show(ee)
+      show(kk) {
+        var Rk;
+        this.view = kk, null === (Rk = this.opened) || void 0 === Rk || Rk.show(kk)
       }
-      resize(ee, Pe) {
-        var Ne;
+      resize(kk, Rk) {
+        var jk;
         this.size = {
-          width: ee,
-          height: Pe
-        }, null === (Ne = this.opened) || void 0 === Ne || Ne.resize(ee, Pe)
+          width: kk,
+          height: Rk
+        }, null === (jk = this.opened) || void 0 === jk || jk.resize(kk, Rk)
       }
       close() {
-        var ee;
-        this.closed = !0, null === (ee = this.opened) || void 0 === ee || ee.close(), this.opened = null
+        var kk;
+        this.closed = !0, null === (kk = this.opened) || void 0 === kk || kk.close(), this.opened = null
       }
     }
-    class se {
-      constructor(ee) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(ee).then((ee => ee.ready)), te(ee, (ee => {
-          if (this.closed) ee.close();
+    class yk {
+      constructor(kk) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(kk).then((kk => kk.ready)), Tk(kk, (kk => {
+          if (this.closed) kk.close();
           else {
-            this.opened = ee, null !== this.size && ee.resize(...this.size);
-            for (const [Pe, Ne] of this.cosmetics) ee.setCosmetic(Pe, Ne);
-            null !== this.armour && ee.setArmour(this.armour), this.still && ee.setStill(!0), this.sceneShown && ee.showScene(!0), this.parked && ee.setParked(!0)
+            this.opened = kk, null !== this.size && kk.resize(...this.size);
+            for (const [Rk, jk] of this.cosmetics) kk.setCosmetic(Rk, jk);
+            null !== this.armour && kk.setArmour(this.armour), this.still && kk.setStill(!0), this.sceneShown && kk.showScene(!0), this.parked && kk.setParked(!0)
           }
         }))
       }
@@ -404,81 +404,81 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var ee, Pe;
-        return null !== (ee = null === (Pe = this.opened) || void 0 === Pe ? void 0 : Pe.isReady()) && void 0 !== ee && ee
+        var kk, Rk;
+        return null !== (kk = null === (Rk = this.opened) || void 0 === Rk ? void 0 : Rk.isReady()) && void 0 !== kk && kk
       }
-      setCosmetic(ee, Pe) {
-        var Ne;
-        this.cosmetics.set(ee, Pe), null === (Ne = this.opened) || void 0 === Ne || Ne.setCosmetic(ee, Pe)
+      setCosmetic(kk, Rk) {
+        var jk;
+        this.cosmetics.set(kk, Rk), null === (jk = this.opened) || void 0 === jk || jk.setCosmetic(kk, Rk)
       }
-      setNametag(ee) {
-        var Pe;
-        null === (Pe = this.opened) || void 0 === Pe || Pe.setNametag(ee)
+      setNametag(kk) {
+        var Rk;
+        null === (Rk = this.opened) || void 0 === Rk || Rk.setNametag(kk)
       }
-      playEmote(ee) {
-        var Pe;
-        null === (Pe = this.opened) || void 0 === Pe || Pe.playEmote(ee)
+      playEmote(kk) {
+        var Rk;
+        null === (Rk = this.opened) || void 0 === Rk || Rk.playEmote(kk)
       }
-      setArmour(ee) {
-        var Pe;
-        this.armour = ee, null === (Pe = this.opened) || void 0 === Pe || Pe.setArmour(ee)
+      setArmour(kk) {
+        var Rk;
+        this.armour = kk, null === (Rk = this.opened) || void 0 === Rk || Rk.setArmour(kk)
       }
-      showScene(ee) {
-        var Pe;
-        this.sceneShown = ee, null === (Pe = this.opened) || void 0 === Pe || Pe.showScene(ee)
+      showScene(kk) {
+        var Rk;
+        this.sceneShown = kk, null === (Rk = this.opened) || void 0 === Rk || Rk.showScene(kk)
       }
-      setParked(ee) {
-        var Pe;
-        this.parked = ee, null === (Pe = this.opened) || void 0 === Pe || Pe.setParked(ee)
+      setParked(kk) {
+        var Rk;
+        this.parked = kk, null === (Rk = this.opened) || void 0 === Rk || Rk.setParked(kk)
       }
-      setStill(ee) {
-        var Pe;
-        this.still = ee, null === (Pe = this.opened) || void 0 === Pe || Pe.setStill(ee)
+      setStill(kk) {
+        var Rk;
+        this.still = kk, null === (Rk = this.opened) || void 0 === Rk || Rk.setStill(kk)
       }
-      setOrbit(ee) {
-        var Pe;
-        null === (Pe = this.opened) || void 0 === Pe || Pe.setOrbit(ee)
+      setOrbit(kk) {
+        var Rk;
+        null === (Rk = this.opened) || void 0 === Rk || Rk.setOrbit(kk)
       }
       resetCamera() {
-        var ee;
-        null === (ee = this.opened) || void 0 === ee || ee.resetCamera()
+        var kk;
+        null === (kk = this.opened) || void 0 === kk || kk.resetCamera()
       }
-      setZoom(ee) {
-        var Pe;
-        null === (Pe = this.opened) || void 0 === Pe || Pe.setZoom(ee)
+      setZoom(kk) {
+        var Rk;
+        null === (Rk = this.opened) || void 0 === Rk || Rk.setZoom(kk)
       }
-      async untilDrawn(ee) {
-        var Pe;
-        await this.ready, await (null === (Pe = this.opened) || void 0 === Pe ? void 0 : Pe.untilDrawn(ee))
+      async untilDrawn(kk) {
+        var Rk;
+        await this.ready, await (null === (Rk = this.opened) || void 0 === Rk ? void 0 : Rk.untilDrawn(kk))
       }
       drawWaitState() {
-        var ee, Pe, Ne;
+        var kk, Rk, jk;
         return null === this.opened ? {
           opened: "false"
-        } : null !== (ee = null === (Pe = (Ne = this.opened).drawWaitState) || void 0 === Pe ? void 0 : Pe.call(Ne)) && void 0 !== ee ? ee : {}
+        } : null !== (kk = null === (Rk = (jk = this.opened).drawWaitState) || void 0 === Rk ? void 0 : Rk.call(jk)) && void 0 !== kk ? kk : {}
       }
       cantDraw() {
-        var ee, Pe, Ne;
-        return null !== (ee = null === (Pe = this.opened) || void 0 === Pe || null === (Ne = Pe.cantDraw) || void 0 === Ne ? void 0 : Ne.call(Pe)) && void 0 !== ee && ee
+        var kk, Rk, jk;
+        return null !== (kk = null === (Rk = this.opened) || void 0 === Rk || null === (jk = Rk.cantDraw) || void 0 === jk ? void 0 : jk.call(Rk)) && void 0 !== kk && kk
       }
       resize() {
-        for (var ee, Pe = arguments.length, Ne = new Array(Pe), Me = 0; Me < Pe; Me++) Ne[Me] = arguments[Me];
-        this.size = Ne, null === (ee = this.opened) || void 0 === ee || ee.resize(...Ne)
+        for (var kk, Rk = arguments.length, jk = new Array(Rk), rk = 0; rk < Rk; rk++) jk[rk] = arguments[rk];
+        this.size = jk, null === (kk = this.opened) || void 0 === kk || kk.resize(...jk)
       }
       close() {
-        var ee;
-        this.closed = !0, null === (ee = this.opened) || void 0 === ee || ee.close(), this.opened = null
+        var kk;
+        this.closed = !0, null === (kk = this.opened) || void 0 === kk || kk.close(), this.opened = null
       }
     }
-    const Qe = new class {
+    const Uk = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(ee) {
-        this.host = ee
+      setHost(kk) {
+        this.host = kk
       }
-      setDefaultHost(ee) {
-        this.makeDefault = ee
+      setDefaultHost(kk) {
+        this.makeDefault = kk
       }
       current() {
         if (null === this.host) {
@@ -487,14 +487,14 @@ export const modules = {
         }
         return this.host
       }
-      openMob(ee) {
-        return new le(this.current().openMob(ee))
+      openMob(kk) {
+        return new ck(this.current().openMob(kk))
       }
-      openPet(ee) {
-        return new le(this.current().openPet(ee))
+      openPet(kk) {
+        return new ck(this.current().openPet(kk))
       }
-      openMobLineup(ee) {
-        return new le(this.current().openMobLineup(ee))
+      openMobLineup(kk) {
+        return new ck(this.current().openMobLineup(kk))
       }
       client() {
         return this.current().client
@@ -502,52 +502,52 @@ export const modules = {
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(ee, Pe) {
-        return new se(this.current().openCharacter(ee, Pe))
+      openCharacter(kk, Rk) {
+        return new yk(this.current().openCharacter(kk, Rk))
       }
     };
-    (0, ye.f)((() => Qe.client()))
+    (0, Qk.e)((() => Uk.client()))
   },
-  38992: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Me.d,
-      e: () => Ye,
-      f: () => Me.f
+  39173: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => rk.e,
+      e: () => wk,
+      f: () => rk.g
     });
-    var Me = Ne(39e3);
-    class qe {
-      constructor(ee) {
-        this.load = ee, this.loaded = null, this.loading = null
+    var rk = jk(39181);
+    class Yk {
+      constructor(kk) {
+        this.load = kk, this.loaded = null, this.loading = null
       }
-      run(ee) {
-        return null !== this.loaded ? ee(this.loaded) : (this.loading ??= this.load().then((ee => (this.loaded = ee, ee)), (ee => {
-          throw this.loading = null, ee
-        })), this.loading.then(ee))
+      run(kk) {
+        return null !== this.loaded ? kk(this.loaded) : (this.loading ??= this.load().then((kk => (this.loaded = kk, kk)), (kk => {
+          throw this.loading = null, kk
+        })), this.loading.then(kk))
       }
     }
-    class ye {
+    class Qk {
       constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new qe((() => Promise.all([Ne.e(104), Ne.e(139), Ne.e(105), Ne.e(107), Ne.e(106), Ne.e(108), Ne.e(103), Ne.e(366), Ne.e(341), Ne.e(340), Ne.e(110), Ne.e(260), Ne.e(137), Ne.e(227), Ne.e(328), Ne.e(178), Ne.e(169), Ne.e(365), Ne.e(363), Ne.e(109), Ne.e(364), Ne.e(127), Ne.e(177)]).then((() => Ne(44603))))), this.characterScene = new qe((() => Promise.all([Ne.e(104), Ne.e(139), Ne.e(105), Ne.e(107), Ne.e(106), Ne.e(108), Ne.e(103), Ne.e(219), Ne.e(366), Ne.e(341), Ne.e(340), Ne.e(110), Ne.e(260), Ne.e(296), Ne.e(137), Ne.e(227), Ne.e(328), Ne.e(132), Ne.e(178), Ne.e(169), Ne.e(365), Ne.e(363), Ne.e(109), Ne.e(364), Ne.e(127), Ne.e(226)]).then((() => Ne(45513)))))
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new Yk((() => Promise.all([jk.e(104), jk.e(139), jk.e(105), jk.e(107), jk.e(106), jk.e(108), jk.e(103), jk.e(366), jk.e(341), jk.e(340), jk.e(110), jk.e(260), jk.e(137), jk.e(227), jk.e(328), jk.e(178), jk.e(169), jk.e(365), jk.e(363), jk.e(109), jk.e(364), jk.e(127), jk.e(177)]).then((() => jk(44757))))), this.characterScene = new Yk((() => Promise.all([jk.e(104), jk.e(139), jk.e(105), jk.e(107), jk.e(106), jk.e(108), jk.e(103), jk.e(219), jk.e(366), jk.e(341), jk.e(340), jk.e(110), jk.e(260), jk.e(296), jk.e(137), jk.e(227), jk.e(328), jk.e(132), jk.e(178), jk.e(169), jk.e(365), jk.e(363), jk.e(109), jk.e(364), jk.e(127), jk.e(226)]).then((() => jk(45660)))))
       }
-      openMob(ee) {
-        return this.mobScene.run((Pe => Pe.openMobPreview(ee)))
+      openMob(kk) {
+        return this.mobScene.run((Rk => Rk.openMobPreview(kk)))
       }
-      openPet(ee) {
-        return this.mobScene.run((Pe => Pe.openPetPreview(ee)))
+      openPet(kk) {
+        return this.mobScene.run((Rk => Rk.openPetPreview(kk)))
       }
-      openMobLineup(ee) {
-        return this.mobScene.run((Pe => Pe.openMobLineupPreview(ee)))
+      openMobLineup(kk) {
+        return this.mobScene.run((Rk => Rk.openMobLineupPreview(kk)))
       }
-      openCharacter(ee, Pe) {
-        return this.characterScene.run((Ne => Ne.openCharacterPreview(ee, Pe)))
+      openCharacter(kk, Rk) {
+        return this.characterScene.run((jk => jk.openCharacterPreview(kk, Rk)))
       }
     }
 
-    function Ye(ee) {
-      return Me.f.openMobLineup(ee)
+    function wk(kk) {
+      return rk.g.openMobLineup(kk)
     }
-    Me.f.setDefaultHost((() => new ye))
+    rk.g.setDefaultHost((() => new Qk))
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

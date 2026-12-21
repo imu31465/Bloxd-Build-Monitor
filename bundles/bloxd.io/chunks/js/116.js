@@ -1,25 +1,25 @@
 export const id = 116;
 export const ids = [116];
 export const modules = {
-  7726: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => te,
-      c: () => le,
-      e: () => Re,
-      i: () => Ye,
-      k: () => Le,
-      m: () => me
+  7692: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => Tk,
+      f: () => ck,
+      g: () => Ck,
+      h: () => wk,
+      k: () => Ek,
+      l: () => Gk
     });
-    var Me = Ne(1818),
-      qe = Ne(7734);
-    const ye = "skyblock_hub";
+    var rk = jk(1802),
+      Yk = jk(7695);
+    const Qk = "skyblock_hub";
 
-    function Ye() {
-      var ee;
-      const Pe = (0, Me.e)();
-      return Pe.gameNameWithVariation !== ye || null === Pe.websocketUrl ? null : `${Pe.websocketUrl} ${null!==(ee=Pe.lobbyName)&&void 0!==ee?ee:""}`
+    function wk() {
+      var kk;
+      const Rk = (0, rk.e)();
+      return Rk.gameNameWithVariation !== Qk || null === Rk.websocketUrl ? null : `${Rk.websocketUrl} ${null!==(kk=Rk.lobbyName)&&void 0!==kk?kk:""}`
     }
-    const te = new Map([
+    const Tk = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      le = "other",
-      se = new Map;
-    let Qe = null,
-      xe = new Map;
+      ck = "other",
+      yk = new Map;
+    let Uk = null,
+      Ak = new Map;
 
-    function Re() {
-      se.clear(), Qe = null
+    function Ck() {
+      yk.clear(), Uk = null
     }
 
-    function Le(ee, Pe, Ne, Me) {
-      var ye, Re;
-      const Le = Ye();
-      if (null === Le) return;
-      Le !== Qe && (se.clear(), Qe = Le);
-      const me = (0, qe.i)(ee, {}),
-        he = "string" === typeof me.opts ? me.opts : null,
-        ue = "string" === typeof me.top ? me.top : null,
-        He = JSON.stringify(null !== (ye = me.around) && void 0 !== ye ? ye : null),
-        Xe = function(ee) {
-          var Pe;
-          const Ne = null === (Pe = (0, qe.i)(ee, null)) || void 0 === Pe ? void 0 : Pe.leaderboard;
-          return "string" === typeof Ne ? Ne : ""
-        }(he),
-        de = null !== (Re = te.get(Xe)) && void 0 !== Re ? Re : le;
-      let Ve = xe.get(de);
-      void 0 === Ve && (Ve = {
+    function Ek(kk, Rk, jk, rk) {
+      var Qk, Ck;
+      const Ek = wk();
+      if (null === Ek) return;
+      Ek !== Uk && (yk.clear(), Uk = Ek);
+      const Gk = (0, Yk.n)(kk, {}),
+        Lk = "string" === typeof Gk.opts ? Gk.opts : null,
+        Dk = "string" === typeof Gk.top ? Gk.top : null,
+        bk = JSON.stringify(null !== (Qk = Gk.around) && void 0 !== Qk ? Qk : null),
+        Bk = function(kk) {
+          var Rk;
+          const jk = null === (Rk = (0, Yk.n)(kk, null)) || void 0 === Rk ? void 0 : Rk.leaderboard;
+          return "string" === typeof jk ? jk : ""
+        }(Lk),
+        Ik = null !== (Ck = Tk.get(Bk)) && void 0 !== Ck ? Ck : ck;
+      let dk = Ak.get(Ik);
+      void 0 === dk && (dk = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,253 +61,253 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, xe.set(de, Ve)), Ve.rasters++, Ve.pixels += Pe * Ne, Ve.ms += Me;
-      const Fe = se.get(Xe);
-      void 0 === Fe ? Ve.first++ : Fe.text === ee ? Ve.same++ : Fe.top !== ue ? Ve.top++ : Fe.around !== He ? Ve.around++ : Ve.opts++, se.set(Xe, {
-        text: ee,
-        top: ue,
-        around: He
+      }, Ak.set(Ik, dk)), dk.rasters++, dk.pixels += Rk * jk, dk.ms += rk;
+      const lk = yk.get(Bk);
+      void 0 === lk ? dk.first++ : lk.text === kk ? dk.same++ : lk.top !== Dk ? dk.top++ : lk.around !== bk ? dk.around++ : dk.opts++, yk.set(Bk, {
+        text: kk,
+        top: Dk,
+        around: bk
       })
     }
 
-    function me() {
-      const ee = xe;
-      return xe = new Map, ee
+    function Gk() {
+      const kk = Ak;
+      return Ak = new Map, kk
     }
   },
-  7734: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => he,
-      e: () => me,
-      f: () => Re,
-      i: () => Qe,
-      m: () => xe
+  7695: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Lk,
+      f: () => Gk,
+      j: () => Ck,
+      n: () => Uk,
+      q: () => Ak
     });
-    var Me = Ne(3955),
-      qe = Ne(459);
-    const ye = 1024,
-      Ye = 1536,
-      te = 2 * Me.n + 1,
-      le = new Intl.NumberFormat("en", {
+    var rk = jk(3992),
+      Yk = jk(472);
+    const Qk = 1024,
+      wk = 1536,
+      Tk = 2 * rk.j + 1,
+      ck = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      se = 1.5;
+      yk = 1.5;
 
-    function Qe(ee, Pe, Ne) {
-      if ("string" !== typeof ee) return Pe;
+    function Uk(kk, Rk, jk) {
+      if ("string" !== typeof kk) return Rk;
       try {
-        const Ne = JSON.parse(ee);
-        return Ne && "object" === typeof Ne ? Ne : Pe
-      } catch (Me) {
-        return void 0 !== Ne && console.error(`Couldn't parse ${Ne}`, Me), Pe
+        const jk = JSON.parse(kk);
+        return jk && "object" === typeof jk ? jk : Rk
+      } catch (rk) {
+        return void 0 !== jk && console.error(`Couldn't parse ${jk}`, rk), Rk
       }
     }
 
-    function xe(ee) {
-      return Qe(ee, null, "a leaderboard's rows")
+    function Ak(kk) {
+      return Uk(kk, null, "a leaderboard's rows")
     }
 
-    function Re(ee, Pe) {
-      var Ne, Me;
-      return null !== Pe && void 0 !== Pe ? Pe : {
-        status: null !== (Ne = ee.status) && void 0 !== Ne ? Ne : "loading",
-        entries: null !== (Me = ee.entries) && void 0 !== Me ? Me : []
+    function Ck(kk, Rk) {
+      var jk, rk;
+      return null !== Rk && void 0 !== Rk ? Rk : {
+        status: null !== (jk = kk.status) && void 0 !== jk ? jk : "loading",
+        entries: null !== (rk = kk.entries) && void 0 !== rk ? rk : []
       }
     }
 
-    function Le(ee, Pe) {
-      return "number" === typeof ee && Number.isFinite(ee) && ee > 0 ? ee : Pe
+    function Ek(kk, Rk) {
+      return "number" === typeof kk && Number.isFinite(kk) && kk > 0 ? kk : Rk
     }
 
-    function me(ee, Pe) {
-      const Ne = Le(ee.size, 1);
-      let Me = Le(ee.width, Le(2.5 * Ne, 2.5)),
-        qe = Le(ee.height, Le(3.75 * Ne, 3.75));
-      Number.isFinite(ye * qe / Me) && Number.isFinite(Ye * Me / qe) || (Me = 2.5, qe = 3.75);
-      const te = qe / Me,
-        le = Math.max(1, Math.min(ye, Pe / te));
+    function Gk(kk, Rk) {
+      const jk = Ek(kk.size, 1);
+      let rk = Ek(kk.width, Ek(2.5 * jk, 2.5)),
+        Yk = Ek(kk.height, Ek(3.75 * jk, 3.75));
+      Number.isFinite(Qk * Yk / rk) && Number.isFinite(wk * rk / Yk) || (rk = 2.5, Yk = 3.75);
+      const Tk = Yk / rk,
+        ck = Math.max(1, Math.min(Qk, Rk / Tk));
       return {
-        width: Me,
-        height: qe,
-        layoutWidth: Math.max(ye, Ye / te),
-        layoutHeight: Math.max(Ye, ye * te),
-        pixelWidth: Math.round(le),
-        pixelHeight: Math.round(Math.max(1, Math.min(Pe, le * te)))
+        width: rk,
+        height: Yk,
+        layoutWidth: Math.max(Qk, wk / Tk),
+        layoutHeight: Math.max(wk, Qk * Tk),
+        pixelWidth: Math.round(ck),
+        pixelHeight: Math.round(Math.max(1, Math.min(Rk, ck * Tk)))
       }
     }
 
-    function he(ee, Pe, Ne, Ye, Qe, xe) {
-      ee.setTransform(1, 0, 0, 1, 0, 0), ee.fillStyle = qe.x.defaultNameTagBackground, ee.fillRect(0, 0, Pe, Ne), ee.scale(Pe / Ye.layoutWidth, Ne / Ye.layoutHeight), ee.translate((Ye.layoutWidth - ye) / 2, 0),
-        function(ee, Pe, Ne, ye) {
-          var Ye, Qe, xe, Re;
+    function Lk(kk, Rk, jk, wk, Uk, Ak) {
+      kk.setTransform(1, 0, 0, 1, 0, 0), kk.fillStyle = Yk.B.defaultNameTagBackground, kk.fillRect(0, 0, Rk, jk), kk.scale(Rk / wk.layoutWidth, jk / wk.layoutHeight), kk.translate((wk.layoutWidth - Qk) / 2, 0),
+        function(kk, Rk, jk, Qk) {
+          var wk, Uk, Ak, Ck;
           const {
-            top: Le,
-            around: me,
-            showPlayerText: he,
-            localPlayerDbId: Xe
-          } = Ne, {
-            whiteUiText: de,
-            grayUiText: Ve,
-            yellowUiText: Fe
-          } = qe.x;
-          ee.textBaseline = "middle";
-          const Se = function(Pe, Ne, Me, qe, ye, Ye) {
-              let te = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              ee.font = `bold ${qe}px 'Jetbrains Mono', monospace`, ee.fillStyle = ye, ee.textAlign = te;
-              let le = Pe.replace(/[\r\n\t]/g, " ");
-              if (ee.measureText(le).width > Ye) {
-                for (; le.length > 0 && ee.measureText(`${le}\u2026`).width > Ye;) le = le.slice(0, -1);
-                le += "\u2026"
+            top: Ek,
+            around: Gk,
+            showPlayerText: Lk,
+            localPlayerDbId: Bk
+          } = jk, {
+            whiteUiText: Ik,
+            grayUiText: dk,
+            yellowUiText: lk
+          } = Yk.B;
+          kk.textBaseline = "middle";
+          const Sk = function(Rk, jk, rk, Yk, Qk, wk) {
+              let Tk = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              kk.font = `bold ${Yk}px 'Jetbrains Mono', monospace`, kk.fillStyle = Qk, kk.textAlign = Tk;
+              let ck = Rk.replace(/[\r\n\t]/g, " ");
+              if (kk.measureText(ck).width > wk) {
+                for (; ck.length > 0 && kk.measureText(`${ck}\u2026`).width > wk;) ck = ck.slice(0, -1);
+                ck += "\u2026"
               }
-              ee.fillText(le, Ne, Me)
+              kk.fillText(ck, jk, rk)
             },
-            Ze = Pe => {
-              ee.fillStyle = de, ee.globalAlpha = .15, ee.fillRect(24, Pe, 976, 2), ee.globalAlpha = 1
+            qk = Rk => {
+              kk.fillStyle = Ik, kk.globalAlpha = .15, kk.fillRect(24, Rk, 976, 2), kk.globalAlpha = 1
             },
-            je = null === Xe ? null : (0, qe.gc)(Xe),
-            Ke = ee => null !== je && ee.playerHash === je,
-            ze = ue(Le.entries, Me.p),
-            We = "ready" === Le.status && ze.length > 0,
-            ke = null === me ? [] : ue(me.entries, te),
-            De = ze.some(Ke),
-            Je = null === me ? null : function(ee) {
-              const Pe = ee;
-              if (!Pe || !Number.isFinite(Pe.rank) || !Number.isFinite(Pe.tied) || !Number.isFinite(Pe.total)) return null;
-              return Pe
-            }(me.standing),
-            ve = ke.find(Ke),
-            pe = ze.find(Ke),
-            Ae = null === Je || void 0 === ve ? null : {
-              value: ve.value,
-              rank: Je.rank
+            nk = null === Bk ? null : (0, Yk.wc)(Bk),
+            Kk = kk => null !== nk && kk.playerHash === nk,
+            ak = Dk(Ek.entries, rk.l),
+            pk = "ready" === Ek.status && ak.length > 0,
+            zk = null === Gk ? [] : Dk(Gk.entries, Tk),
+            Fk = ak.some(Kk),
+            Hk = null === Gk ? null : function(kk) {
+              const Rk = kk;
+              if (!Rk || !Number.isFinite(Rk.rank) || !Number.isFinite(Rk.tied) || !Number.isFinite(Rk.total)) return null;
+              return Rk
+            }(Gk.standing),
+            Zk = zk.find(Kk),
+            tk = ak.find(Kk),
+            Xk = null === Hk || void 0 === Zk ? null : {
+              value: Zk.value,
+              rank: Hk.rank
             },
-            ne = He(ze, void 0 === pe || pe.value === (null === Ae || void 0 === Ae ? void 0 : Ae.value) ? Ae : null),
-            Ue = He(ke, Ae),
-            we = (ee, Pe) => {
-              const Ne = ee.findIndex(Ke);
-              return Ne >= 0 ? Pe[Ne] : null
+            xk = bk(ak, void 0 === tk || tk.value === (null === Xk || void 0 === Xk ? void 0 : Xk.value) ? Xk : null),
+            Jk = bk(zk, Xk),
+            Nk = (kk, Rk) => {
+              const jk = kk.findIndex(Kk);
+              return jk >= 0 ? Rk[jk] : null
             },
-            Ee = null !== (Ye = null !== (Qe = null === Je || void 0 === Je ? void 0 : Je.rank) && void 0 !== Qe ? Qe : we(ke, Ue)) && void 0 !== Ye ? Ye : we(ze, ne);
-          ee.font = "bold 34px 'Jetbrains Mono', monospace";
-          const Te = [...We ? ne : [], ...De ? [] : Ue],
-            oe = Math.min(280, Math.max(0, ...Te.map((Pe => ee.measureText(le.format(Pe)).width)))),
-            ge = oe <= 80,
-            Ge = ge ? 80 : 32 + oe,
-            re = ge ? 148 : Ge + 28,
-            Be = 660 - re;
-          Se(`TOP ${Me.p}  /  ALL TIME`, 24, 52, 28, Ve, 976), Se(he ? String(null !== (xe = Pe.title) && void 0 !== xe ? xe : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, de, 976), Se("RANK", 32, 174, 28, Ve, re - 40), Se("PLAYER", re, 174, 28, Ve, Be), Se(he ? String(null !== (Re = Pe.scoreLabel) && void 0 !== Re ? Re : "Score").slice(0, 24) : "Score", 992, 174, 28, Ve, 304, "right"), Ze(202);
-          const Ce = (ye - 232) / (Me.p + se + te),
-            fe = 208 + Me.p * Ce,
-            Ie = fe + se * Ce,
-            ie = (Pe, Ne, Me, qe) => {
-              const ye = Ke(Pe);
-              ee.fillStyle = ye ? Fe : de, ee.globalAlpha = ye ? .15 : qe ? .035 : 0, ee.fillRect(24, Me - Ce / 2 + 1, 976, Ce - 2), ee.globalAlpha = 1;
-              const Ye = ye ? Fe : de;
-              Se(le.format(Ne), Ge, Me, 34, Ye, ge ? 80 : oe, ge ? "center" : "right"), Se(he ? String(Pe.name).slice(0, 64) : "Player", re, Me, 34, Ye, Be);
-              const te = le.format(Pe.value);
-              Se(ee.measureText(te).width > 304 ? Pe.value.toExponential(6) : te, 992, Me, 34, Ye, 304, "right")
+            vk = null !== (wk = null !== (Uk = null === Hk || void 0 === Hk ? void 0 : Hk.rank) && void 0 !== Uk ? Uk : Nk(zk, Jk)) && void 0 !== wk ? wk : Nk(ak, xk);
+          kk.font = "bold 34px 'Jetbrains Mono', monospace";
+          const fk = [...pk ? xk : [], ...Fk ? [] : Jk],
+            ik = Math.min(280, Math.max(0, ...fk.map((Rk => kk.measureText(ck.format(Rk)).width)))),
+            Vk = ik <= 80,
+            sk = Vk ? 80 : 32 + ik,
+            uk = Vk ? 148 : sk + 28,
+            Pk = 660 - uk;
+          Sk(`TOP ${rk.l}  /  ALL TIME`, 24, 52, 28, dk, 976), Sk(Lk ? String(null !== (Ak = Rk.title) && void 0 !== Ak ? Ak : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, Ik, 976), Sk("RANK", 32, 174, 28, dk, uk - 40), Sk("PLAYER", uk, 174, 28, dk, Pk), Sk(Lk ? String(null !== (Ck = Rk.scoreLabel) && void 0 !== Ck ? Ck : "Score").slice(0, 24) : "Score", 992, 174, 28, dk, 304, "right"), qk(202);
+          const mk = (Qk - 232) / (rk.l + yk + Tk),
+            hk = 208 + rk.l * mk,
+            gk = hk + yk * mk,
+            ek = (Rk, jk, rk, Yk) => {
+              const Qk = Kk(Rk);
+              kk.fillStyle = Qk ? lk : Ik, kk.globalAlpha = Qk ? .15 : Yk ? .035 : 0, kk.fillRect(24, rk - mk / 2 + 1, 976, mk - 2), kk.globalAlpha = 1;
+              const wk = Qk ? lk : Ik;
+              Sk(ck.format(jk), sk, rk, 34, wk, Vk ? 80 : ik, Vk ? "center" : "right"), Sk(Lk ? String(Rk.name).slice(0, 64) : "Player", uk, rk, 34, wk, Pk);
+              const Tk = ck.format(Rk.value);
+              Sk(kk.measureText(Tk).width > 304 ? Rk.value.toExponential(6) : Tk, 992, rk, 34, wk, 304, "right")
             };
-          if (We)
-            for (const [Me, qe] of ze.entries()) ie(qe, ne[Me], 208 + (Me + .5) * Ce, Me % 2 === 0);
+          if (pk)
+            for (const [rk, Yk] of ak.entries()) ek(Yk, xk[rk], 208 + (rk + .5) * mk, rk % 2 === 0);
           else {
-            const ee = "error" === Le.status,
-              Pe = ee ? "Couldn't load leaderboard" : "ready" === Le.status ? "No scores yet" : "Loading leaderboard\u2026",
-              Ne = ee ? "Trying again shortly" : "ready" === Le.status ? "Be the first on the board!" : "Fetching the top players",
-              Me = (208 + fe) / 2;
-            Se(Pe, 512, Me - 28, 40, ee ? qe.x.redUiText : de, 960, "center"), Se(Ne, 512, Me + 27, 30, Ve, 960, "center")
+            const kk = "error" === Ek.status,
+              Rk = kk ? "Couldn't load leaderboard" : "ready" === Ek.status ? "No scores yet" : "Loading leaderboard\u2026",
+              jk = kk ? "Trying again shortly" : "ready" === Ek.status ? "Be the first on the board!" : "Fetching the top players",
+              rk = (208 + hk) / 2;
+            Sk(Rk, 512, rk - 28, 40, kk ? Yk.B.redUiText : Ik, 960, "center"), Sk(jk, 512, rk + 27, 30, dk, 960, "center")
           }
-          const Oe = fe + se * Ce / 2;
-          if (null === Ee) Ze(Oe);
+          const Wk = hk + yk * mk / 2;
+          if (null === vk) qk(Wk);
           else {
-            const Pe = null === Je ? 0 : Je.tied - 1,
-              Ne = `YOUR RANK #${le.format(Ee)}${null===Je?"":` of ${le.format(Je.total)}`}`;
-            ee.font = "bold 36px 'Jetbrains Mono', monospace";
-            const Me = Math.max(20, Math.min(36, Math.floor(34560 / ee.measureText(Ne).width)));
-            Se(Ne, 512, Oe - (Pe > 0 ? 15 : 0), Me, Fe, 960, "center"), Pe > 0 && Se(`Tied with ${le.format(Pe)} other${1===Pe?"":"s"}`, 512, Oe + 24, 24, Ve, 960, "center")
+            const Rk = null === Hk ? 0 : Hk.tied - 1,
+              jk = `YOUR RANK #${ck.format(vk)}${null===Hk?"":` of ${ck.format(Hk.total)}`}`;
+            kk.font = "bold 36px 'Jetbrains Mono', monospace";
+            const rk = Math.max(20, Math.min(36, Math.floor(34560 / kk.measureText(jk).width)));
+            Sk(jk, 512, Wk - (Rk > 0 ? 15 : 0), rk, lk, 960, "center"), Rk > 0 && Sk(`Tied with ${ck.format(Rk)} other${1===Rk?"":"s"}`, 512, Wk + 24, 24, dk, 960, "center")
           }
-          if (null === me) return;
-          const ce = Ie + te * Ce / 2;
-          if (De) Se(`You're in the top ${Me.p}!`, 512, ce, 40, Fe, 960, "center");
-          else if (0 === ke.length) Se("You're not on this board yet", 512, ce, 34, Ve, 960, "center");
+          if (null === Gk) return;
+          const Ok = gk + Tk * mk / 2;
+          if (Fk) Sk(`You're in the top ${rk.l}!`, 512, Ok, 40, lk, 960, "center");
+          else if (0 === zk.length) Sk("You're not on this board yet", 512, Ok, 34, dk, 960, "center");
           else
-            for (const [Me, qe] of ke.entries()) ie(qe, Ue[Me], Ie + (Me + .5) * Ce, Me % 2 === 0)
-        }(ee, Qe, xe, Ye.layoutHeight)
+            for (const [rk, Yk] of zk.entries()) ek(Yk, Jk[rk], gk + (rk + .5) * mk, rk % 2 === 0)
+        }(kk, Uk, Ak, wk.layoutHeight)
     }
 
-    function ue(ee, Pe) {
-      return Array.isArray(ee) ? ee.slice(0, Pe).filter((ee => ee && Number.isFinite(ee.rank) && Number.isFinite(ee.value))) : []
+    function Dk(kk, Rk) {
+      return Array.isArray(kk) ? kk.slice(0, Rk).filter((kk => kk && Number.isFinite(kk.rank) && Number.isFinite(kk.value))) : []
     }
 
-    function He(ee, Pe) {
-      const Ne = [];
-      let Me = !1;
-      return ee.forEach(((qe, ye) => {
-        if (null !== Pe && qe.value === Pe.value) return void Ne.push(Pe.rank);
-        const Ye = ye > 0 && qe.value === ee[ye - 1].value;
-        Ye || (Me = 0 === ye && 1 !== qe.rank), Ne.push(Ye && !Me ? Ne[ye - 1] : qe.rank)
-      })), Ne
+    function bk(kk, Rk) {
+      const jk = [];
+      let rk = !1;
+      return kk.forEach(((Yk, Qk) => {
+        if (null !== Rk && Yk.value === Rk.value) return void jk.push(Rk.rank);
+        const wk = Qk > 0 && Yk.value === kk[Qk - 1].value;
+        wk || (rk = 0 === Qk && 1 !== Yk.rank), jk.push(wk && !rk ? jk[Qk - 1] : Yk.rank)
+      })), jk
     }
   },
-  41166: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => Me
+  41415: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => rk
     });
-    const Me = {
+    const rk = {
       Nametag: 1,
       MultilineText: 2,
       Board: 3,
       Leaderboard: 4
     }
   },
-  41175: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => Oe,
-      f: () => Ee,
-      i: () => ge
+  41420: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Wk,
+      f: () => vk,
+      h: () => Vk
     });
-    var Me = Ne(41276),
-      qe = Ne(7726),
-      ye = Ne(1723),
-      Ye = Ne(41183);
-    const te = 32;
+    var rk = jk(41517),
+      Yk = jk(7692),
+      Qk = jk(1720),
+      wk = jk(41422);
+    const Tk = 32;
 
-    function le(ee) {
-      return Array.from(ee).length
+    function ck(kk) {
+      return Array.from(kk).length
     }
 
-    function se(ee) {
-      const Pe = [""];
-      let Ne = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        Me = "";
-      const qe = () => {
-        Pe.push(""), Ne = 0, Me = ""
+    function yk(kk) {
+      const Rk = [""];
+      let jk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        rk = "";
+      const Yk = () => {
+        Rk.push(""), jk = 0, rk = ""
       };
-      for (const ye of ee.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
-        if (/^\r?\n$/.test(ye)) qe();
-        else if (/^\s+$/.test(ye)) Me += ye;
-      else if (ye.length > 0) {
-        const ee = Array.from(ye);
-        Ne > 0 && Ne + Me.length + ee.length > te && qe(), Pe[Pe.length - 1] += Me, Ne += Me.length, Me = "";
-        for (const Me of ee) Ne >= te && qe(), Pe[Pe.length - 1] += Me, Ne++
+      for (const Qk of kk.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
+        if (/^\r?\n$/.test(Qk)) Yk();
+        else if (/^\s+$/.test(Qk)) rk += Qk;
+      else if (Qk.length > 0) {
+        const kk = Array.from(Qk);
+        jk > 0 && jk + rk.length + kk.length > Tk && Yk(), Rk[Rk.length - 1] += rk, jk += rk.length, rk = "";
+        for (const rk of kk) jk >= Tk && Yk(), Rk[Rk.length - 1] += rk, jk++
       }
-      return Pe[Pe.length - 1] += Me, Pe
+      return Rk[Rk.length - 1] += rk, Rk
     }
-    var Qe = Ne(41192);
+    var Uk = jk(41429);
 
-    function xe(ee, Pe, Ne) {
-      const Me = "object" === typeof ee && null !== ee ? ee : {},
-        qe = function(ee, Pe, Ne) {
-          if (!Array.isArray(ee) || 0 === ee.length) return [];
-          const Me = [{
+    function Ak(kk, Rk, jk) {
+      const rk = "object" === typeof kk && null !== kk ? kk : {},
+        Yk = function(kk, Rk, jk) {
+          if (!Array.isArray(kk) || 0 === kk.length) return [];
+          const rk = [{
             width: 0,
             height: 0,
             y: 0,
             items: []
           }];
-          for (const ye of (0, Qe.h)(ee, Qe.d.DEFAULT_FONT_SIZE, Ne)) {
-            if ("text" !== ye.kind) {
-              Me[Me.length - 1].items.push({
-                content: ye,
+          for (const Qk of (0, Uk.j)(kk, Uk.d.DEFAULT_FONT_SIZE, jk)) {
+            if ("text" !== Qk.kind) {
+              rk[rk.length - 1].items.push({
+                content: Qk,
                 chars: 1,
                 size: {
                   x: 0,
@@ -316,20 +316,20 @@ export const modules = {
               });
               continue
             }
-            if (0 === ye.text.length) continue;
-            const ee = Me[Me.length - 1].items.reduce(((ee, Pe) => ee + ("text" === Pe.content.kind ? le(Pe.content.text) : Pe.chars)), 0);
-            se(ye.text, ee).forEach(((ee, Pe) => {
-              Pe > 0 && Me.push({
+            if (0 === Qk.text.length) continue;
+            const kk = rk[rk.length - 1].items.reduce(((kk, Rk) => kk + ("text" === Rk.content.kind ? ck(Rk.content.text) : Rk.chars)), 0);
+            yk(Qk.text, kk).forEach(((kk, Rk) => {
+              Rk > 0 && rk.push({
                 width: 0,
                 height: 0,
                 y: 0,
                 items: []
-              }), ee.length > 0 && Me[Me.length - 1].items.push({
+              }), kk.length > 0 && rk[rk.length - 1].items.push({
                 content: {
-                  ...ye,
-                  text: ee
+                  ...Qk,
+                  text: kk
                 },
-                chars: ee.length,
+                chars: kk.length,
                 size: {
                   x: 0,
                   width: 0
@@ -337,64 +337,64 @@ export const modules = {
               })
             }))
           }
-          let qe = Qe.d.VERTICAL_PADDING / 2;
-          for (const ye of Me) {
-            if (0 === ye.items.length) continue;
+          let Yk = Uk.d.VERTICAL_PADDING / 2;
+          for (const Qk of rk) {
+            if (0 === Qk.items.length) continue;
             const {
-              width: ee,
-              height: Me,
-              sizes: Ye
-            } = (0, Qe.f)(ye.items.map((ee => ee.content)), Pe, Ne);
-            ye.items.forEach(((ee, Pe) => {
-              ee.size = Ye[Pe]
-            })), ye.width = ee, ye.height = Me, ye.y = qe, qe += Me + Qe.d.LINE_SPACING
+              width: kk,
+              height: rk,
+              sizes: wk
+            } = (0, Uk.h)(Qk.items.map((kk => kk.content)), Rk, jk);
+            Qk.items.forEach(((kk, Rk) => {
+              kk.size = wk[Rk]
+            })), Qk.width = kk, Qk.height = rk, Qk.y = Yk, Yk += rk + Uk.d.LINE_SPACING
           }
-          return Me
-        }(Me.content, Pe, Ne);
-      let ye = 0,
-        Ye = Qe.d.VERTICAL_PADDING,
-        te = 0;
-      for (const le of qe) {
-        ye = Math.max(ye, le.width + 2 * Qe.d.HORIZONTAL_PADDING), Ye += le.height + Qe.d.LINE_SPACING;
-        for (const ee of le.items) te += ee.chars
+          return rk
+        }(rk.content, Rk, jk);
+      let Qk = 0,
+        wk = Uk.d.VERTICAL_PADDING,
+        Tk = 0;
+      for (const ck of Yk) {
+        Qk = Math.max(Qk, ck.width + 2 * Uk.d.HORIZONTAL_PADDING), wk += ck.height + Uk.d.LINE_SPACING;
+        for (const kk of ck.items) Tk += kk.chars
       }
-      const xe = "string" === typeof Me.backgroundColor ? Me.backgroundColor : "#22283b";
+      const Ak = "string" === typeof rk.backgroundColor ? rk.backgroundColor : "#22283b";
       return {
-        width: ye,
-        height: Ye,
-        chars: te,
-        draw: (ee, Pe) => {
-          const Me = [];
-          if (ee.fillStyle = xe, ee.fillRect(0, 0, ye, Ye), null === Pe)
-            for (const ye of qe) ye.items.length > 0 && (0, Qe.n)(ye.items.map((ee => ee.content)), 0, ye.y, ye.height, ee, Ne, Me);
+        width: Qk,
+        height: wk,
+        chars: Tk,
+        draw: (kk, Rk) => {
+          const rk = [];
+          if (kk.fillStyle = Ak, kk.fillRect(0, 0, Qk, wk), null === Rk)
+            for (const Qk of Yk) Qk.items.length > 0 && (0, Uk.r)(Qk.items.map((kk => kk.content)), 0, Qk.y, Qk.height, kk, jk, rk);
           else {
-            let ye = 0;
-            for (const Ye of qe)
-              for (const qe of Ye.items) {
-                if (ye >= Pe) break;
-                const te = "text" === qe.content.kind ? {
-                  ...qe.content,
-                  text: qe.content.text.substring(0, Pe - ye)
-                } : qe.content;
-                (0, Qe.m)(te, qe.size.x, Ye.y, Ye.height, ee, Ne, Me, qe.size.width), ye += qe.chars
+            let Qk = 0;
+            for (const wk of Yk)
+              for (const Yk of wk.items) {
+                if (Qk >= Rk) break;
+                const Tk = "text" === Yk.content.kind ? {
+                  ...Yk.content,
+                  text: Yk.content.text.substring(0, Rk - Qk)
+                } : Yk.content;
+                (0, Uk.n)(Tk, Yk.size.x, wk.y, wk.height, kk, jk, rk, Yk.size.width), Qk += Yk.chars
               }
-          }(0, Qe.j)(Me, ee)
+          }(0, Uk.k)(rk, kk)
         }
       }
     }
-    var Re = Ne(41211),
-      Le = Ne(437);
+    var Ck = jk(41444),
+      Ek = jk(446);
 
-    function me(ee) {
-      const Pe = /(\d*\.?\d+)px/.exec(ee);
-      return Pe ? Number(Pe[1]) : null
+    function Gk(kk) {
+      const Rk = /(\d*\.?\d+)px/.exec(kk);
+      return Rk ? Number(Rk[1]) : null
     }
 
-    function he(ee) {
-      return ee.split(/[\s,]+/).pop()
+    function Lk(kk) {
+      return kk.split(/[\s,]+/).pop()
     }
-    let ue = !1;
-    const He = {
+    let Dk = !1;
+    const bk = {
         debug: !1,
         align: "center",
         vAlign: "middle",
@@ -405,369 +405,369 @@ export const modules = {
         font: "Arial",
         lineHeight: null,
         justify: !1,
-        drawText: function(ee, Pe, Me, qe, ye, Ye) {
-          if (ye <= 0 || Ye <= 0 || this.fontSize <= 0) return {
+        drawText: function(kk, Rk, rk, Yk, Qk, wk) {
+          if (Qk <= 0 || wk <= 0 || this.fontSize <= 0) return {
             height: 0
           };
           const {
-            fontStyle: te,
-            fontVariant: le,
-            fontWeight: se,
-            fontSize: Qe,
-            font: xe
-          } = this, Re = [te, le, se, `${Qe}px`, xe].filter(Boolean).join(" "), Le = [
-            [se, `${Qe}px`, he(xe)].filter(Boolean).join(" "), `${Qe}px sans-serif`
-          ], He = ee.font, Xe = function(ee, Pe, Ne) {
-            for (const Me of Pe) {
-              ee.font = Me;
-              const Pe = me(ee.font),
-                qe = he(Me);
-              if (null !== Pe && Math.abs(Pe - Ne) <= .5 && ee.font.toLowerCase().includes(qe.toLowerCase())) return Me
+            fontStyle: Tk,
+            fontVariant: ck,
+            fontWeight: yk,
+            fontSize: Uk,
+            font: Ak
+          } = this, Ck = [Tk, ck, yk, `${Uk}px`, Ak].filter(Boolean).join(" "), Ek = [
+            [yk, `${Uk}px`, Lk(Ak)].filter(Boolean).join(" "), `${Uk}px sans-serif`
+          ], bk = kk.font, Bk = function(kk, Rk, jk) {
+            for (const rk of Rk) {
+              kk.font = rk;
+              const Rk = Gk(kk.font),
+                Yk = Lk(rk);
+              if (null !== Rk && Math.abs(Rk - jk) <= .5 && kk.font.toLowerCase().includes(Yk.toLowerCase())) return rk
             }
             return null
-          }(ee, [Re, ...Le], Qe);
-          Xe !== Re && function(ee, Pe, Me) {
-            ue || (ue = !0, Promise.resolve().then((() => Ne(1670))).then((Ne => {
+          }(kk, [Ck, ...Ek], Uk);
+          Bk !== Ck && function(kk, Rk, rk) {
+            Dk || (Dk = !0, Promise.resolve().then((() => jk(1671))).then((jk => {
               let {
-                tV: qe
-              } = Ne;
-              qe(new Error("A canvas didn't take canvasTxt's font"), {
-                font: ee,
-                Ax: Pe,
-                drawnWith: null !== Me && void 0 !== Me ? Me : "the kept font, scaled"
+                yI: Yk
+              } = jk;
+              Yk(new Error("A canvas didn't take canvasTxt's font"), {
+                font: kk,
+                DA: Rk,
+                drawnWith: null !== rk && void 0 !== rk ? rk : "the kept font, scaled"
               })
             })).catch((() => {})))
-          }(Re, He, Xe);
-          const de = me(ee.font);
-          if (null === Xe && null !== de && de > 0) {
-            const Ne = Qe / de;
-            ee.save();
+          }(Ck, bk, Bk);
+          const Ik = Gk(kk.font);
+          if (null === Bk && null !== Ik && Ik > 0) {
+            const jk = Uk / Ik;
+            kk.save();
             try {
-              return ee.scale(Ne, Ne), {
-                height: this.drawLines(ee, Pe, Me / Ne, qe / Ne, ye / Ne, Ye / Ne, de).height * Ne
+              return kk.scale(jk, jk), {
+                height: this.drawLines(kk, Rk, rk / jk, Yk / jk, Qk / jk, wk / jk, Ik).height * jk
               }
             } finally {
-              ee.restore()
+              kk.restore()
             }
           }
-          return this.drawLines(ee, Pe, Me, qe, ye, Ye, Qe)
+          return this.drawLines(kk, Rk, rk, Yk, Qk, wk, Uk)
         },
-        drawLines: function(ee, Pe, Ne, Me, qe, ye, Ye) {
-          const te = Ne + qe,
-            le = Me + ye;
-          let se, Qe = Me + ye / 2 + Ye / 2;
-          "right" === this.align ? (se = te, ee.textAlign = "right") : "left" === this.align ? (se = Ne, ee.textAlign = "left") : (se = Ne + qe / 2, ee.textAlign = "center");
-          for (const Le of Pe) {
-            ee.measureText(Le).width >= qe && (Pe = Pe.replace(Le, ""))
+        drawLines: function(kk, Rk, jk, rk, Yk, Qk, wk) {
+          const Tk = jk + Yk,
+            ck = rk + Qk;
+          let yk, Uk = rk + Qk / 2 + wk / 2;
+          "right" === this.align ? (yk = Tk, kk.textAlign = "right") : "left" === this.align ? (yk = jk, kk.textAlign = "left") : (yk = jk + Yk / 2, kk.textAlign = "center");
+          for (const Ek of Rk) {
+            kk.measureText(Ek).width >= Yk && (Rk = Rk.replace(Ek, ""))
           }
-          Pe = (0, Le.M)(Pe);
-          const xe = [],
-            Re = Pe.split("\n"),
-            me = this.justify ? ee.measureText("\u200a").width : 0;
-          Re.forEach((Pe => {
-            let Ne = ee.measureText(Pe).width;
-            if (Ne <= qe) xe.push(Pe);
+          Rk = (0, Ek.O)(Rk);
+          const Ak = [],
+            Ck = Rk.split("\n"),
+            Gk = this.justify ? kk.measureText("\u200a").width : 0;
+          Ck.forEach((Rk => {
+            let jk = kk.measureText(Rk).width;
+            if (jk <= Yk) Ak.push(Rk);
             else {
-              let Me = Pe;
-              const ye = qe;
-              let Ye, te, le;
-              for (Ne = ee.measureText(Me).width; Ne > ye;) {
-                for (Ye = 0, te = 0, le = ""; te < ye;) Ye++, le = Me.substr(0, Ye), te = ee.measureText(le).width;
-                Ye--, le = le.substr(0, Ye);
-                const Pe = Ye;
-                if (" " !== Me.substr(Ye, 1)) {
+              let rk = Rk;
+              const Qk = Yk;
+              let wk, Tk, ck;
+              for (jk = kk.measureText(rk).width; jk > Qk;) {
+                for (wk = 0, Tk = 0, ck = ""; Tk < Qk;) wk++, ck = rk.substr(0, wk), Tk = kk.measureText(ck).width;
+                wk--, ck = ck.substr(0, wk);
+                const Rk = wk;
+                if (" " !== rk.substr(wk, 1)) {
                   for (;
-                    " " !== Me.substr(Ye, 1) && 0 !== Ye;) Ye--;
-                  0 === Ye && (Ye = Pe), le = Me.substr(0, Ye)
+                    " " !== rk.substr(wk, 1) && 0 !== wk;) wk--;
+                  0 === wk && (wk = Rk), ck = rk.substr(0, wk)
                 }
-                le = this.justify ? this.justifyLine(ee, le, me, "\u200a", qe) : le, Me = Me.substr(Ye), Ne = ee.measureText(Me).width, xe.push(le)
+                ck = this.justify ? this.justifyLine(kk, ck, Gk, "\u200a", Yk) : ck, rk = rk.substr(wk), jk = kk.measureText(rk).width, Ak.push(ck)
               }
-              Ne > 0 && xe.push(Me)
+              jk > 0 && Ak.push(rk)
             }
           }));
-          const he = this.lineHeight ? this.lineHeight : this.getTextHeight(ee, Pe),
-            ue = he * (xe.length - 1),
-            He = ue / 2;
-          let Xe = Me;
-          "top" === this.vAlign ? Qe = Me + Ye : "bottom" === this.vAlign ? (Qe = le - ue, Xe = le) : (Xe = Me + ye / 2, Qe -= He), xe.forEach((Pe => {
-            Pe = Pe.trim(), ee.fillText(Pe, se, Qe), Qe += he
-          })), this.debug && (ee.lineWidth = 3, ee.strokeStyle = "#00909e", ee.strokeRect(Ne, Me, qe, ye), ee.lineWidth = 2, ee.strokeStyle = "#f6d743", ee.beginPath(), ee.moveTo(se, Me), ee.lineTo(se, le), ee.stroke(), ee.strokeStyle = "#ff6363", ee.beginPath(), ee.moveTo(Ne, Xe), ee.lineTo(te, Xe), ee.stroke());
+          const Lk = this.lineHeight ? this.lineHeight : this.getTextHeight(kk, Rk),
+            Dk = Lk * (Ak.length - 1),
+            bk = Dk / 2;
+          let Bk = rk;
+          "top" === this.vAlign ? Uk = rk + wk : "bottom" === this.vAlign ? (Uk = ck - Dk, Bk = ck) : (Bk = rk + Qk / 2, Uk -= bk), Ak.forEach((Rk => {
+            Rk = Rk.trim(), kk.fillText(Rk, yk, Uk), Uk += Lk
+          })), this.debug && (kk.lineWidth = 3, kk.strokeStyle = "#00909e", kk.strokeRect(jk, rk, Yk, Qk), kk.lineWidth = 2, kk.strokeStyle = "#f6d743", kk.beginPath(), kk.moveTo(yk, rk), kk.lineTo(yk, ck), kk.stroke(), kk.strokeStyle = "#ff6363", kk.beginPath(), kk.moveTo(jk, Bk), kk.lineTo(Tk, Bk), kk.stroke());
           return {
-            height: ue + he
+            height: Dk + Lk
           }
         },
-        getTextHeight: function(ee, Pe) {
-          const Ne = ee.textBaseline;
-          ee.textBaseline = "bottom";
+        getTextHeight: function(kk, Rk) {
+          const jk = kk.textBaseline;
+          kk.textBaseline = "bottom";
           const {
-            actualBoundingBoxAscent: Me
-          } = ee.measureText(Pe);
-          return ee.textBaseline = Ne, Me
+            actualBoundingBoxAscent: rk
+          } = kk.measureText(Rk);
+          return kk.textBaseline = jk, rk
         },
-        justifyLine: function(ee, Pe, Ne, Me, qe) {
-          const ye = Pe.trim(),
-            Ye = ee.measureText(ye).width,
-            te = ye.split(/\s+/).length - 1,
-            le = Math.floor((qe - Ye) / Ne);
-          if (te <= 0 || le <= 0) return ye;
-          const se = Math.floor(le / te);
-          let Qe = le - te * se,
-            xe = [];
-          for (let Re = 0; Re < se; Re++) xe.push(Me);
-          xe = xe.join("");
-          return ye.replace(/\s+/g, (ee => {
-            const Pe = Qe > 0 ? xe + Me : xe;
-            return Qe--, ee + Pe
+        justifyLine: function(kk, Rk, jk, rk, Yk) {
+          const Qk = Rk.trim(),
+            wk = kk.measureText(Qk).width,
+            Tk = Qk.split(/\s+/).length - 1,
+            ck = Math.floor((Yk - wk) / jk);
+          if (Tk <= 0 || ck <= 0) return Qk;
+          const yk = Math.floor(ck / Tk);
+          let Uk = ck - Tk * yk,
+            Ak = [];
+          for (let Ck = 0; Ck < yk; Ck++) Ak.push(rk);
+          Ak = Ak.join("");
+          return Qk.replace(/\s+/g, (kk => {
+            const Rk = Uk > 0 ? Ak + rk : Ak;
+            return Uk--, kk + Rk
           }))
         }
       },
-      Xe = 256,
-      de = 1024,
-      Ve = {
+      Bk = 256,
+      Ik = 1024,
+      dk = {
         width: 1,
         height: 7 / 8
       };
-    var Fe = Ne(7734);
-    const Se = {
+    var lk = jk(7695);
+    const Sk = {
       leaderboard: ""
     };
-    var Ze = Ne(41278),
-      je = Ne(41166);
-    const Ke = 2048,
-      ze = 256,
-      We = 10,
-      ke = 4,
-      De = 65536,
-      Je = new TextDecoder;
-    let ve = Ze.p,
-      pe = -1;
-    const Ae = new Map,
-      ne = new Map;
-    let Ue = 0;
-    const we = new TextEncoder;
+    var qk = jk(41522),
+      nk = jk(41415);
+    const Kk = 2048,
+      ak = 256,
+      pk = 10,
+      zk = 4,
+      Fk = 65536,
+      Hk = new TextDecoder;
+    let Zk = qk.t,
+      tk = -1;
+    const Xk = new Map,
+      xk = new Map;
+    let Jk = 0;
+    const Nk = new TextEncoder;
 
-    function Ee(ee, Pe) {
-      const Ne = we.encode(JSON.stringify(Pe)),
-        Me = new Uint8Array(Ne.length + 1);
-      return Me[0] = ee, Me.set(Ne, 1), Me
+    function vk(kk, Rk) {
+      const jk = Nk.encode(JSON.stringify(Rk)),
+        rk = new Uint8Array(jk.length + 1);
+      return rk[0] = kk, rk.set(jk, 1), rk
     }
-    const Te = {
+    const fk = {
         name: "Ag",
         info: null,
         colour: "default",
         ranks: [],
         effects: [],
         health: .5,
-        sl: null,
+        MT: null,
         hideNameSeed: null
       },
-      oe = [Ee(je.b.Nametag, Te), Ee(je.b.Nametag, {
-        ...Te,
+      ik = [vk(nk.d.Nametag, fk), vk(nk.d.Nametag, {
+        ...fk,
         info: {
           content: [{
             str: "Ag"
           }],
           subtitle: ["Ag"]
         }
-      }), Ee(je.b.MultilineText, {
+      }), vk(nk.d.MultilineText, {
         box: {
           content: ["Ag"]
         },
         shown: null
-      }), ...Me.c.map(((ee, Pe) => Ee(je.b.Board, {
+      }), ...rk.c.map(((kk, Rk) => vk(nk.d.Board, {
         shared: {
           text: "Ag",
-          textSize: Pe
+          textSize: Rk
         },
         w: 0,
         h: 0
       })))];
 
-    function ge(ee) {
-      Ze.k.load().then((() => {
-        if (ee()) return;
-        const Pe = "undefined" === typeof document ? (0, Ye.h)(1, 1, {
+    function Vk(kk) {
+      qk.k.load().then((() => {
+        if (kk()) return;
+        const Rk = "undefined" === typeof document ? (0, wk.e)(1, 1, {
           willReadFrequently: !0
         }) : document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
         });
-        var Ne;
-        Pe && (Ne = Pe.canvas, oe.map((ee => Oe(ee, Ne))))
+        var jk;
+        Rk && (jk = Rk.canvas, ik.map((kk => Wk(kk, jk))))
       }))
     }
-    let Ge = Ze.r;
+    let sk = qk.z;
 
-    function re() {
-      Ae.clear(), ne.clear()
+    function uk() {
+      Xk.clear(), xk.clear()
     }
 
-    function Be(ee, Pe) {
-      const Ne = ee.get(Pe);
-      return void 0 !== Ne && (ee.delete(Pe), ee.set(Pe, Ne)), Ne
+    function Pk(kk, Rk) {
+      const jk = kk.get(Rk);
+      return void 0 !== jk && (kk.delete(Rk), kk.set(Rk, jk)), jk
     }
 
-    function Ce(ee, Pe, Ne) {
-      ee.set(Pe, Ne), ee.size > ze && ee.delete(ee.keys().next().value)
+    function mk(kk, Rk, jk) {
+      kk.set(Rk, jk), kk.size > ak && kk.delete(kk.keys().next().value)
     }
 
-    function fe(ee, Pe, Ne) {
-      if (ee === je.b.Nametag) {
-        let ee = Be(Ae, Pe);
-        return void 0 === ee && (ee = (0, Re.d)(JSON.parse(Pe), Ne, ve), Ce(Ae, Pe, ee)), ee
+    function hk(kk, Rk, jk) {
+      if (kk === nk.d.Nametag) {
+        let kk = Pk(Xk, Rk);
+        return void 0 === kk && (kk = (0, Ck.d)(JSON.parse(Rk), jk, Zk), mk(Xk, Rk, kk)), kk
       }
-      if (ee === je.b.MultilineText) {
-        var qe;
-        const ee = JSON.parse(Pe),
-          Me = JSON.stringify(null !== (qe = ee.box) && void 0 !== qe ? qe : null),
-          ye = "number" === typeof ee.shown ? ee.shown : null;
-        let Ye = Be(ne, Me);
-        void 0 === Ye && (Ye = xe(ee.box, Ne, ve), Ce(ne, Me, Ye));
-        const te = null === ye ? null : Math.min(Math.max(0, Math.floor(ye)), Ye.chars),
-          le = Ye;
+      if (kk === nk.d.MultilineText) {
+        var Yk;
+        const kk = JSON.parse(Rk),
+          rk = JSON.stringify(null !== (Yk = kk.box) && void 0 !== Yk ? Yk : null),
+          Qk = "number" === typeof kk.shown ? kk.shown : null;
+        let wk = Pk(xk, rk);
+        void 0 === wk && (wk = Ak(kk.box, jk, Zk), mk(xk, rk, wk));
+        const Tk = null === Qk ? null : Math.min(Math.max(0, Math.floor(Qk)), wk.chars),
+          ck = wk;
         return {
-          width: le.width,
-          height: le.height,
-          draw: ee => {
-            le.draw(ee, te)
+          width: ck.width,
+          height: ck.height,
+          draw: kk => {
+            ck.draw(kk, Tk)
           }
         }
       }
-      if (ee === je.b.Board) return function(ee, Pe) {
-        var Ne;
-        if (!Pe.canSeePlayerWrittenText) return null;
+      if (kk === nk.d.Board) return function(kk, Rk) {
+        var jk;
+        if (!Rk.canSeePlayerWrittenText) return null;
         const {
-          shared: qe,
-          w: ye = 0,
-          h: Ye = 0
-        } = ee, te = !ye;
-        let le;
-        if (te) {
-          var se, Qe;
-          le = null !== (se = null === qe || void 0 === qe || null === (Qe = qe.text) || void 0 === Qe ? void 0 : Qe.toString()) && void 0 !== se ? se : ""
+          shared: Yk,
+          w: Qk = 0,
+          h: wk = 0
+        } = kk, Tk = !Qk;
+        let ck;
+        if (Tk) {
+          var yk, Uk;
+          ck = null !== (yk = null === Yk || void 0 === Yk || null === (Uk = Yk.text) || void 0 === Uk ? void 0 : Uk.toString()) && void 0 !== yk ? yk : ""
         } else {
-          if ("string" !== typeof(null === qe || void 0 === qe ? void 0 : qe.text)) return null;
-          le = qe.text
+          if ("string" !== typeof(null === Yk || void 0 === Yk ? void 0 : Yk.text)) return null;
+          ck = Yk.text
         }
-        if ("" === le.trim()) return null;
-        const xe = null !== (Ne = null === qe || void 0 === qe ? void 0 : qe.textSize) && void 0 !== Ne ? Ne : 0,
-          Re = Me.c[xe].ingameFontSize;
-        let Le = Ve,
-          me = Xe;
-        te || (le = (0, Me.p)(le, xe, ye, Ye), Le = (0, Me.z)(ye, Ye), me = Math.min(Xe, de / Math.max(Le.width, Le.height)));
-        const he = Math.round(me * Le.width),
-          ue = Math.round(me * Le.height),
-          Fe = me / Xe;
+        if ("" === ck.trim()) return null;
+        const Ak = null !== (jk = null === Yk || void 0 === Yk ? void 0 : Yk.textSize) && void 0 !== jk ? jk : 0,
+          Ck = rk.c[Ak].ingameFontSize;
+        let Ek = dk,
+          Gk = Bk;
+        Tk || (ck = (0, rk.s)(ck, Ak, Qk, wk), Ek = (0, rk.B)(Qk, wk), Gk = Math.min(Bk, Ik / Math.max(Ek.width, Ek.height)));
+        const Lk = Math.round(Gk * Ek.width),
+          Dk = Math.round(Gk * Ek.height),
+          lk = Gk / Bk;
         return {
-          width: he,
-          height: ue,
-          draw: ee => {
-            He.fontSize = Re * Fe, He.fontWeight = "bold", He.font = "'Jetbrains Mono', monospace", He.drawText(ee, le, 0, (-10 - 7 * xe) * Fe, he, ue)
+          width: Lk,
+          height: Dk,
+          draw: kk => {
+            bk.fontSize = Ck * lk, bk.fontWeight = "bold", bk.font = "'Jetbrains Mono', monospace", bk.drawText(kk, ck, 0, (-10 - 7 * Ak) * lk, Lk, Dk)
           }
         }
-      }(JSON.parse(Pe), ve);
-      if (ee === je.b.Leaderboard) return function(ee, Pe, Ne) {
-        var Me;
-        const qe = (0, Fe.i)(ee.opts, Se),
-          ye = (0, Fe.e)(qe, Ne),
-          Ye = {
-            top: (0, Fe.f)(qe, (0, Fe.m)(ee.top)),
-            around: null !== (Me = ee.around) && void 0 !== Me ? Me : null,
-            showPlayerText: Pe.canSeePlayerWrittenText,
-            localPlayerDbId: Pe.localPlayerDbId
+      }(JSON.parse(Rk), Zk);
+      if (kk === nk.d.Leaderboard) return function(kk, Rk, jk) {
+        var rk;
+        const Yk = (0, lk.n)(kk.opts, Sk),
+          Qk = (0, lk.f)(Yk, jk),
+          wk = {
+            top: (0, lk.j)(Yk, (0, lk.q)(kk.top)),
+            around: null !== (rk = kk.around) && void 0 !== rk ? rk : null,
+            showPlayerText: Rk.canSeePlayerWrittenText,
+            localPlayerDbId: Rk.localPlayerDbId
           };
         return {
-          width: ye.pixelWidth,
-          height: ye.pixelHeight,
-          draw: ee => {
+          width: Qk.pixelWidth,
+          height: Qk.pixelHeight,
+          draw: kk => {
             const {
-              a: Pe,
-              d: Ne
-            } = ee.getTransform();
-            (0, Fe.b)(ee, Math.round(ye.pixelWidth * Pe), Math.round(ye.pixelHeight * Ne), ye, qe, Ye)
+              a: Rk,
+              d: jk
+            } = kk.getTransform();
+            (0, lk.d)(kk, Math.round(Qk.pixelWidth * Rk), Math.round(Qk.pixelHeight * jk), Qk, Yk, wk)
           }
         }
-      }(JSON.parse(Pe), ve, Ke);
-      throw new Error(`unknown text plane kind ${ee}`)
+      }(JSON.parse(Rk), Zk, Kk);
+      throw new Error(`unknown text plane kind ${kk}`)
     }
 
-    function Ie(ee, Pe) {
-      Ue < We && (Ue++, console.warn(`[bloxd-wasm-client] ${ee}`, Pe))
+    function gk(kk, Rk) {
+      Jk < pk && (Jk++, console.warn(`[bloxd-wasm-client] ${kk}`, Rk))
     }
-    const ie = 2 ** Math.floor(Math.log2(Ke));
+    const ek = 2 ** Math.floor(Math.log2(Kk));
 
-    function Oe(ee, Pe) {
-      let Ne = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        Me = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+    function Wk(kk, Rk) {
+      let jk = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        rk = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
       try {
-        if (ee.length < 2) return [0, 0];
-        const le = (0, Ye.e)(Pe);
-        if (!le) return [0, 0];
-        const se = Ge();
-        se !== pe && (pe = se, re());
-        const [Qe] = ee, xe = Je.decode(ee.subarray(1));
-        Qe !== je.b.Board && Qe !== je.b.Leaderboard || (ve.boardDrawn(xe, Qe === je.b.Leaderboard), ve.canSeePlayerWrittenText && ve.glyphsShown(xe));
-        const Re = Qe === je.b.Leaderboard && (0, ye.p)("boards") ? performance.now() : null;
-        let Le;
-        le.save();
+        if (kk.length < 2) return [0, 0];
+        const ck = (0, wk.c)(Rk);
+        if (!ck) return [0, 0];
+        const yk = sk();
+        yk !== tk && (tk = yk, uk());
+        const [Uk] = kk, Ak = Hk.decode(kk.subarray(1));
+        Uk !== nk.d.Board && Uk !== nk.d.Leaderboard || (Zk.boardDrawn(Ak, Uk === nk.d.Leaderboard), Zk.canSeePlayerWrittenText && Zk.glyphsShown(Ak));
+        const Ck = Uk === nk.d.Leaderboard && (0, Qk.s)("boards") ? performance.now() : null;
+        let Ek;
+        ck.save();
         try {
-          Le = fe(Qe, xe, le)
+          Ek = hk(Uk, Ak, ck)
         } finally {
-          le.restore()
+          ck.restore()
         }
-        if (null === Le || !(Le.width > 0 && Le.height > 0)) return [0, 0];
-        const me = Math.min(1, Ke / Le.width, Ke / Le.height),
-          he = ee => Me ? function(ee) {
-            const Pe = 2 ** Math.ceil(Math.log2(ee));
-            return Math.min(ie, Pe - ee > ee - Pe / 2 ? Pe / 2 : Pe)
-          }(ee) : Math.min(Ke, Math.ceil(ee * me)),
-          [ue, He] = [he(Le.width), he(Le.height)];
-        ! function(ee, Pe, Ne, Me, qe) {
-          const ye = Math.max(ee.width, Ne),
-            Ye = Math.max(ee.height, Me),
-            te = qe || ye * Ye > Math.max(ke * Ne * Me, De),
-            [le, se] = te ? [Ne, Me] : [ye, Ye];
-          le === ee.width && se === ee.height ? Pe.clearRect(0, 0, le, se) : (ee.width = le, ee.height = se)
-        }(Pe, le, ue, He, Ne), le.save();
+        if (null === Ek || !(Ek.width > 0 && Ek.height > 0)) return [0, 0];
+        const Gk = Math.min(1, Kk / Ek.width, Kk / Ek.height),
+          Lk = kk => rk ? function(kk) {
+            const Rk = 2 ** Math.ceil(Math.log2(kk));
+            return Math.min(ek, Rk - kk > kk - Rk / 2 ? Rk / 2 : Rk)
+          }(kk) : Math.min(Kk, Math.ceil(kk * Gk)),
+          [Dk, bk] = [Lk(Ek.width), Lk(Ek.height)];
+        ! function(kk, Rk, jk, rk, Yk) {
+          const Qk = Math.max(kk.width, jk),
+            wk = Math.max(kk.height, rk),
+            Tk = Yk || Qk * wk > Math.max(zk * jk * rk, Fk),
+            [ck, yk] = Tk ? [jk, rk] : [Qk, wk];
+          ck === kk.width && yk === kk.height ? Rk.clearRect(0, 0, ck, yk) : (kk.width = ck, kk.height = yk)
+        }(Rk, ck, Dk, bk, jk), ck.save();
         try {
-          const [ee, Pe] = Me ? [ue / Le.width, He / Le.height] : [me, me];
-          1 === ee && 1 === Pe || le.scale(ee, Pe), Le.draw(le)
+          const [kk, Rk] = rk ? [Dk / Ek.width, bk / Ek.height] : [Gk, Gk];
+          1 === kk && 1 === Rk || ck.scale(kk, Rk), Ek.draw(ck)
         } finally {
-          le.restore()
+          ck.restore()
         }
-        if (null !== Re) try {
-          (0, qe.k)(xe, ue, He, performance.now() - Re)
-        } catch (te) {
-          Ie("could not count a leaderboard raster", te)
+        if (null !== Ck) try {
+          (0, Yk.k)(Ak, Dk, bk, performance.now() - Ck)
+        } catch (Tk) {
+          gk("could not count a leaderboard raster", Tk)
         }
-        return [ue, He]
-      } catch (te) {
-        Ie("could not raster a text plane", te);
+        return [Dk, bk]
+      } catch (Tk) {
+        gk("could not raster a text plane", Tk);
         try {
-          Pe.width = 1
+          Rk.width = 1
         } catch {}
         return [0, 0]
       }
     }
   },
-  41276: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      A: () => xe,
-      D: () => de,
-      E: () => He,
-      G: () => Xe,
-      H: () => Fe,
-      c: () => qe,
-      g: () => me,
-      i: () => Ye,
-      l: () => he,
-      m: () => Ve,
-      p: () => Re,
-      s: () => Se,
-      w: () => ye,
-      z: () => Qe
+  41517: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      B: () => Uk,
+      D: () => Ak,
+      G: () => Ik,
+      I: () => bk,
+      J: () => Bk,
+      K: () => lk,
+      c: () => Yk,
+      f: () => Gk,
+      j: () => wk,
+      m: () => Lk,
+      p: () => dk,
+      s: () => Ck,
+      w: () => Sk,
+      z: () => Qk
     });
-    var Me = Ne(2608);
-    const qe = [{
+    var rk = jk(2567);
+    const Yk = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -784,78 +784,78 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function ye(ee) {
-      return (0, Me.t)(ee.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function Qk(kk) {
+      return (0, rk.m)(kk.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function Ye(ee, Pe) {
+    function wk(kk, Rk) {
       const {
-        numLines: Ne,
-        charsPerLine: Me
-      } = qe[Pe];
-      return Ze(ee, Ne, Me, !1)
+        numLines: jk,
+        charsPerLine: rk
+      } = Yk[Rk];
+      return qk(kk, jk, rk, !1)
     }
-    const te = 7 / 8,
-      le = .25,
-      se = 8;
+    const Tk = 7 / 8,
+      ck = .25,
+      yk = 8;
 
-    function Qe(ee, Pe) {
+    function Uk(kk, Rk) {
       return {
-        width: Math.min(ee, se) - 2 * le,
-        height: Math.min(Pe, se) - 2 * le
+        width: Math.min(kk, yk) - 2 * ck,
+        height: Math.min(Rk, yk) - 2 * ck
       }
     }
 
-    function xe(ee, Pe, Ne) {
-      const Me = Qe(ee, Pe),
+    function Ak(kk, Rk, jk) {
+      const rk = Uk(kk, Rk),
         {
-          numLines: ye,
-          charsPerLine: Ye
-        } = qe[Ne];
+          numLines: Qk,
+          charsPerLine: wk
+        } = Yk[jk];
       return {
-        numLines: Math.max(1, Math.floor(ye / te * Me.height)),
-        charsPerLine: Math.max(1, Math.floor(Ye * Me.width))
+        numLines: Math.max(1, Math.floor(Qk / Tk * rk.height)),
+        charsPerLine: Math.max(1, Math.floor(wk * rk.width))
       }
     }
 
-    function Re(ee, Pe, Ne, Me) {
+    function Ck(kk, Rk, jk, rk) {
       const {
-        numLines: qe,
-        charsPerLine: ye
-      } = xe(Ne, Me, Pe);
-      return Ze(ee, qe, ye, !1)
+        numLines: Yk,
+        charsPerLine: Qk
+      } = Ak(jk, rk, Rk);
+      return qk(kk, Yk, Qk, !1)
     }
-    const Le = Math.max(...qe.map(((ee, Pe) => {
+    const Ek = Math.max(...Yk.map(((kk, Rk) => {
         const {
-          numLines: Ne,
-          charsPerLine: Me
-        } = xe(se, se, Pe);
-        return Ne * (3 * Me + 1)
+          numLines: jk,
+          charsPerLine: rk
+        } = Ak(yk, yk, Rk);
+        return jk * (3 * rk + 1)
       }))),
-      me = (Math.max(17e3, Le + 1e3), 32e3);
+      Gk = (Math.max(17e3, Ek + 1e3), 32e3);
 
-    function he(ee) {
-      return ee.slice(0, me)
+    function Lk(kk) {
+      return kk.slice(0, Gk)
     }
-    const ue = 512e3,
-      He = 64,
-      Xe = ue;
+    const Dk = 512e3,
+      bk = 64,
+      Bk = Dk;
 
-    function de(ee) {
-      const Pe = Math.max(0, Xe - ee);
-      return Math.min(ue, Pe)
+    function Ik(kk) {
+      const Rk = Math.max(0, Bk - kk);
+      return Math.min(Dk, Rk)
     }
 
-    function Ve(ee, Pe) {
-      return ee.slice(0, de(Pe))
+    function dk(kk, Rk) {
+      return kk.slice(0, Ik(Rk))
     }
-    const Fe = {
+    const lk = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      Vx: {
+      YA: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -867,25 +867,25 @@ export const modules = {
       }
     };
 
-    function Se(ee, Pe) {
+    function Sk(kk, Rk) {
       const {
-        numLines: Ne,
-        charsPerLine: Me
-      } = Fe[Pe];
-      return Ze(ee, Ne, Me, !1)
+        numLines: jk,
+        charsPerLine: rk
+      } = lk[Rk];
+      return qk(kk, jk, rk, !1)
     }
 
-    function Ze(ee, Pe, Ne, Me, qe) {
-      (qe || Me) && (ee = ee.slice(0, null !== qe && void 0 !== qe ? qe : Pe * Ne));
-      const ye = ee.split("\n");
-      if (ye.length > Pe && ye.splice(Pe, ye.length - Pe), !Me)
-        for (let Ye = 0; Ye < ye.length; Ye++) {
-          const ee = ye[Ye];
-          ee.length > Ne && (ye[Ye] = ee.substring(0, Ne), ye.length < Pe && ye.splice(Ye + 1, 0, ee.substring(Ne)))
+    function qk(kk, Rk, jk, rk, Yk) {
+      (Yk || rk) && (kk = kk.slice(0, null !== Yk && void 0 !== Yk ? Yk : Rk * jk));
+      const Qk = kk.split("\n");
+      if (Qk.length > Rk && Qk.splice(Rk, Qk.length - Rk), !rk)
+        for (let wk = 0; wk < Qk.length; wk++) {
+          const kk = Qk[wk];
+          kk.length > jk && (Qk[wk] = kk.substring(0, jk), Qk.length < Rk && Qk.splice(wk + 1, 0, kk.substring(jk)))
         }
-      return ye.join("\n")
+      return Qk.join("\n")
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

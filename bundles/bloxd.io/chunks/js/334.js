@@ -1,259 +1,259 @@
 export const id = 334;
 export const ids = [334];
 export const modules = {
-  42919: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      default: () => sP
+  43157: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      default: () => UR
     });
-    Ne(9551);
-    var Me = Ne(64),
-      qe = Ne(42924),
-      ye = Ne(43232),
-      Ye = Ne(43358),
-      te = Ne(43409),
-      le = Ne(43418),
-      se = Ne(43520),
-      Qe = Ne(43529),
-      xe = Ne(43110),
-      Re = Ne(43184),
-      Le = Ne(43531),
-      me = Ne(43539),
-      he = Ne(43561);
+    jk(9481);
+    var rk = jk(76),
+      Yk = jk(43159),
+      Qk = jk(43413),
+      wk = jk(43547),
+      Tk = jk(43583),
+      ck = jk(43588),
+      yk = jk(43684),
+      Uk = jk(43688),
+      Ak = jk(43312),
+      Ck = jk(43378),
+      Ek = jk(43696),
+      Gk = jk(43711),
+      Lk = jk(43729);
 
-    function ue(ee) {
-      let Pe = [0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7, 8, 9, 10, 8, 10, 11, 12, 13, 14, 12, 14, 15, 16, 17, 18, 16, 18, 19, 20, 21, 22, 20, 22, 23];
-      const Ne = [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0],
-        Me = [],
-        qe = ee.width || ee.size || 1,
-        ye = ee.height || ee.size || 1,
-        Ye = ee.depth || ee.size || 1,
-        te = ee.wrap || !1;
-      let le = void 0 === ee.topBaseAt ? 1 : ee.topBaseAt,
-        se = void 0 === ee.bottomBaseAt ? 0 : ee.bottomBaseAt;
-      le = (le + 4) % 4, se = (se + 4) % 4;
-      let Qe = [2, 0, 3, 1][le],
-        Le = [2, 0, 1, 3][se],
-        ue = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1];
-      if (te) {
-        Pe = [2, 3, 0, 2, 0, 1, 4, 5, 6, 4, 6, 7, 9, 10, 11, 9, 11, 8, 12, 14, 15, 12, 13, 14], ue = [-1, 1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1];
-        let ee = [
+    function Dk(kk) {
+      let Rk = [0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7, 8, 9, 10, 8, 10, 11, 12, 13, 14, 12, 14, 15, 16, 17, 18, 16, 18, 19, 20, 21, 22, 20, 22, 23];
+      const jk = [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0],
+        rk = [],
+        Yk = kk.width || kk.size || 1,
+        Qk = kk.height || kk.size || 1,
+        wk = kk.depth || kk.size || 1,
+        Tk = kk.wrap || !1;
+      let ck = void 0 === kk.topBaseAt ? 1 : kk.topBaseAt,
+        yk = void 0 === kk.bottomBaseAt ? 0 : kk.bottomBaseAt;
+      ck = (ck + 4) % 4, yk = (yk + 4) % 4;
+      let Uk = [2, 0, 3, 1][ck],
+        Ek = [2, 0, 1, 3][yk],
+        Dk = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1];
+      if (Tk) {
+        Rk = [2, 3, 0, 2, 0, 1, 4, 5, 6, 4, 6, 7, 9, 10, 11, 9, 11, 8, 12, 14, 15, 12, 13, 14], Dk = [-1, 1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1];
+        let kk = [
             [1, 1, 1],
             [-1, 1, 1],
             [-1, 1, -1],
             [1, 1, -1]
           ],
-          Ne = [
+          jk = [
             [-1, -1, 1],
             [1, -1, 1],
             [1, -1, -1],
             [-1, -1, -1]
           ];
-        const Me = [17, 18, 19, 16],
-          qe = [22, 23, 20, 21];
-        for (; Qe > 0;) ee.unshift(ee.pop()), Me.unshift(Me.pop()), Qe--;
-        for (; Le > 0;) Ne.unshift(Ne.pop()), qe.unshift(qe.pop()), Le--;
-        ee = ee.flat(), Ne = Ne.flat(), ue = ue.concat(ee).concat(Ne), Pe.push(Me[0], Me[2], Me[3], Me[0], Me[1], Me[2]), Pe.push(qe[0], qe[2], qe[3], qe[0], qe[1], qe[2])
+        const rk = [17, 18, 19, 16],
+          Yk = [22, 23, 20, 21];
+        for (; Uk > 0;) kk.unshift(kk.pop()), rk.unshift(rk.pop()), Uk--;
+        for (; Ek > 0;) jk.unshift(jk.pop()), Yk.unshift(Yk.pop()), Ek--;
+        kk = kk.flat(), jk = jk.flat(), Dk = Dk.concat(kk).concat(jk), Rk.push(rk[0], rk[2], rk[3], rk[0], rk[1], rk[2]), Rk.push(Yk[0], Yk[2], Yk[3], Yk[0], Yk[1], Yk[2])
       }
-      const He = [qe / 2, ye / 2, Ye / 2],
-        Xe = ue.reduce(((ee, Pe, Ne) => ee.concat(Pe * He[Ne % 3])), []),
-        de = 0 === ee.sideOrientation ? 0 : ee.sideOrientation || me.d.DEFAULTSIDE,
-        Ve = ee.faceUV || new Array(6),
-        Fe = ee.faceColors,
-        Se = [];
-      for (let me = 0; me < 6; me++) void 0 === Ve[me] && (Ve[me] = new xe.r(0, 0, 1, 1)), Fe && void 0 === Fe[me] && (Fe[me] = new Re.f(1, 1, 1, 1));
-      for (let xe = 0; xe < 6; xe++)
-        if (Me.push(Ve[xe].z, he.d ? 1 - Ve[xe].w : Ve[xe].w), Me.push(Ve[xe].x, he.d ? 1 - Ve[xe].w : Ve[xe].w), Me.push(Ve[xe].x, he.d ? 1 - Ve[xe].y : Ve[xe].y), Me.push(Ve[xe].z, he.d ? 1 - Ve[xe].y : Ve[xe].y), Fe)
-          for (let ee = 0; ee < 4; ee++) Se.push(Fe[xe].r, Fe[xe].g, Fe[xe].b, Fe[xe].a);
-      me.d._ComputeSides(de, Xe, Pe, Ne, Me, ee.frontUVs, ee.backUVs);
-      const Ze = new me.d;
-      if (Ze.indices = Pe, Ze.positions = Xe, Ze.normals = Ne, Ze.uvs = Me, Fe) {
-        const ee = de === me.d.DOUBLESIDE ? Se.concat(Se) : Se;
-        Ze.colors = ee
+      const bk = [Yk / 2, Qk / 2, wk / 2],
+        Bk = Dk.reduce(((kk, Rk, jk) => kk.concat(Rk * bk[jk % 3])), []),
+        Ik = 0 === kk.sideOrientation ? 0 : kk.sideOrientation || Gk.c.DEFAULTSIDE,
+        dk = kk.faceUV || new Array(6),
+        lk = kk.faceColors,
+        Sk = [];
+      for (let Gk = 0; Gk < 6; Gk++) void 0 === dk[Gk] && (dk[Gk] = new Ak.t(0, 0, 1, 1)), lk && void 0 === lk[Gk] && (lk[Gk] = new Ck.e(1, 1, 1, 1));
+      for (let Ak = 0; Ak < 6; Ak++)
+        if (rk.push(dk[Ak].z, Lk.d ? 1 - dk[Ak].w : dk[Ak].w), rk.push(dk[Ak].x, Lk.d ? 1 - dk[Ak].w : dk[Ak].w), rk.push(dk[Ak].x, Lk.d ? 1 - dk[Ak].y : dk[Ak].y), rk.push(dk[Ak].z, Lk.d ? 1 - dk[Ak].y : dk[Ak].y), lk)
+          for (let kk = 0; kk < 4; kk++) Sk.push(lk[Ak].r, lk[Ak].g, lk[Ak].b, lk[Ak].a);
+      Gk.c._ComputeSides(Ik, Bk, Rk, jk, rk, kk.frontUVs, kk.backUVs);
+      const qk = new Gk.c;
+      if (qk.indices = Rk, qk.positions = Bk, qk.normals = jk, qk.uvs = rk, lk) {
+        const kk = Ik === Gk.c.DOUBLESIDE ? Sk.concat(Sk) : Sk;
+        qk.colors = kk
       }
-      return Ze
+      return qk
     }
 
-    function He(ee) {
-      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const Me = new Le.d(ee, Ne);
-      Pe.sideOrientation = Le.d._GetDefaultSideOrientation(Pe.sideOrientation), Me._originalBuilderSideOrientation = Pe.sideOrientation;
-      return ue(Pe).applyToMesh(Me, Pe.updatable), Me
+    function bk(kk) {
+      let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const rk = new Ek.b(kk, jk);
+      Rk.sideOrientation = Ek.b._GetDefaultSideOrientation(Rk.sideOrientation), rk._originalBuilderSideOrientation = Rk.sideOrientation;
+      return Dk(Rk).applyToMesh(rk, Rk.updatable), rk
     }
-    let Xe = !1;
-    Xe || (Xe = !0, me.d.CreateBox = ue, Le.d.CreateBox = function(ee, Pe) {
-      return He(ee, {
-        size: Pe,
+    let Bk = !1;
+    Bk || (Bk = !0, Gk.c.CreateBox = Dk, Ek.b.CreateBox = function(kk, Rk) {
+      return bk(kk, {
+        size: Rk,
         sideOrientation: arguments.length > 4 ? arguments[4] : void 0,
         updatable: arguments.length > 3 ? arguments[3] : void 0
       }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
     });
-    var de = Ne(43570),
-      Ve = Ne(43286),
-      Fe = Ne(42956);
+    var Ik = jk(43750),
+      dk = jk(43466),
+      lk = jk(43185);
 
-    function Se(ee) {
-      const Pe = [],
-        Ne = [],
-        Me = ee.lines,
-        qe = ee.colors,
-        ye = [];
-      let Ye = 0;
-      for (let le = 0; le < Me.length; le++) {
-        const ee = Me[le];
-        for (let Me = 0; Me < ee.length; Me++) {
+    function Sk(kk) {
+      const Rk = [],
+        jk = [],
+        rk = kk.lines,
+        Yk = kk.colors,
+        Qk = [];
+      let wk = 0;
+      for (let ck = 0; ck < rk.length; ck++) {
+        const kk = rk[ck];
+        for (let rk = 0; rk < kk.length; rk++) {
           const {
-            x: te,
-            y: se,
-            z: Qe
-          } = ee[Me];
-          if (Ne.push(te, se, Qe), qe) {
-            const ee = qe[le],
+            x: Tk,
+            y: yk,
+            z: Uk
+          } = kk[rk];
+          if (jk.push(Tk, yk, Uk), Yk) {
+            const kk = Yk[ck],
               {
-                r: Pe,
-                g: Ne,
-                b: Ye,
-                a: te
-              } = ee[Me];
-            ye.push(Pe, Ne, Ye, te)
+                r: Rk,
+                g: jk,
+                b: wk,
+                a: Tk
+              } = kk[rk];
+            Qk.push(Rk, jk, wk, Tk)
           }
-          Me > 0 && (Pe.push(Ye - 1), Pe.push(Ye)), Ye++
+          rk > 0 && (Rk.push(wk - 1), Rk.push(wk)), wk++
         }
       }
-      const te = new me.d;
-      return te.indices = Pe, te.positions = Ne, qe && (te.colors = ye), te
+      const Tk = new Gk.c;
+      return Tk.indices = Rk, Tk.positions = jk, Yk && (Tk.colors = Qk), Tk
     }
 
-    function Ze(ee) {
-      const Pe = ee.dashSize || 3,
-        Ne = ee.gapSize || 1,
-        Me = ee.dashNb || 200,
-        qe = ee.points,
-        ye = [],
-        Ye = [],
-        te = xe.q.Zero();
-      let le, se, Qe, Re = 0,
-        Le = 0;
-      for (Qe = 0; Qe < qe.length - 1; Qe++) qe[Qe + 1].subtractToRef(qe[Qe], te), Re += te.length();
-      const he = Re / Me,
-        ue = Pe * he / (Pe + Ne);
-      for (Qe = 0; Qe < qe.length - 1; Qe++) {
-        qe[Qe + 1].subtractToRef(qe[Qe], te), le = Math.floor(te.length() / he), te.normalize();
-        for (let ee = 0; ee < le; ee++) se = he * ee, ye.push(qe[Qe].x + se * te.x, qe[Qe].y + se * te.y, qe[Qe].z + se * te.z), ye.push(qe[Qe].x + (se + ue) * te.x, qe[Qe].y + (se + ue) * te.y, qe[Qe].z + (se + ue) * te.z), Ye.push(Le, Le + 1), Le += 2
+    function qk(kk) {
+      const Rk = kk.dashSize || 3,
+        jk = kk.gapSize || 1,
+        rk = kk.dashNb || 200,
+        Yk = kk.points,
+        Qk = [],
+        wk = [],
+        Tk = Ak.q.Zero();
+      let ck, yk, Uk, Ck = 0,
+        Ek = 0;
+      for (Uk = 0; Uk < Yk.length - 1; Uk++) Yk[Uk + 1].subtractToRef(Yk[Uk], Tk), Ck += Tk.length();
+      const Lk = Ck / rk,
+        Dk = Rk * Lk / (Rk + jk);
+      for (Uk = 0; Uk < Yk.length - 1; Uk++) {
+        Yk[Uk + 1].subtractToRef(Yk[Uk], Tk), ck = Math.floor(Tk.length() / Lk), Tk.normalize();
+        for (let kk = 0; kk < ck; kk++) yk = Lk * kk, Qk.push(Yk[Uk].x + yk * Tk.x, Yk[Uk].y + yk * Tk.y, Yk[Uk].z + yk * Tk.z), Qk.push(Yk[Uk].x + (yk + Dk) * Tk.x, Yk[Uk].y + (yk + Dk) * Tk.y, Yk[Uk].z + (yk + Dk) * Tk.z), wk.push(Ek, Ek + 1), Ek += 2
       }
-      const He = new me.d;
-      return He.positions = ye, He.indices = Ye, He
+      const bk = new Gk.c;
+      return bk.positions = Qk, bk.indices = wk, bk
     }
 
-    function je(ee, Pe) {
-      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const Me = Pe.instance,
-        qe = Pe.lines,
-        ye = Pe.colors;
-      if (Me) {
-        const ee = Me.getVerticesData(Ve.o.PositionKind);
-        let Pe, Ne;
-        ye && (Pe = Me.getVerticesData(Ve.o.ColorKind));
-        let Ye = 0,
-          te = 0;
-        for (let Me = 0; Me < qe.length; Me++) {
-          const le = qe[Me];
-          for (let qe = 0; qe < le.length; qe++) ee[Ye] = le[qe].x, ee[Ye + 1] = le[qe].y, ee[Ye + 2] = le[qe].z, ye && Pe && (Ne = ye[Me], Pe[te] = Ne[qe].r, Pe[te + 1] = Ne[qe].g, Pe[te + 2] = Ne[qe].b, Pe[te + 3] = Ne[qe].a, te += 4), Ye += 3
+    function nk(kk, Rk) {
+      let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const rk = Rk.instance,
+        Yk = Rk.lines,
+        Qk = Rk.colors;
+      if (rk) {
+        const kk = rk.getVerticesData(dk.i.PositionKind);
+        let Rk, jk;
+        Qk && (Rk = rk.getVerticesData(dk.i.ColorKind));
+        let wk = 0,
+          Tk = 0;
+        for (let rk = 0; rk < Yk.length; rk++) {
+          const ck = Yk[rk];
+          for (let Yk = 0; Yk < ck.length; Yk++) kk[wk] = ck[Yk].x, kk[wk + 1] = ck[Yk].y, kk[wk + 2] = ck[Yk].z, Qk && Rk && (jk = Qk[rk], Rk[Tk] = jk[Yk].r, Rk[Tk + 1] = jk[Yk].g, Rk[Tk + 2] = jk[Yk].b, Rk[Tk + 3] = jk[Yk].a, Tk += 4), wk += 3
         }
-        return Me.updateVerticesData(Ve.o.PositionKind, ee, !1, !1), ye && Pe && Me.updateVerticesData(Ve.o.ColorKind, Pe, !1, !1), Me.refreshBoundingInfo(), Me
+        return rk.updateVerticesData(dk.i.PositionKind, kk, !1, !1), Qk && Rk && rk.updateVerticesData(dk.i.ColorKind, Rk, !1, !1), rk.refreshBoundingInfo(), rk
       }
-      const Ye = !!ye,
-        te = new de.e(ee, Ne, null, void 0, void 0, Ye, Pe.useVertexAlpha, Pe.material);
-      return Se(Pe).applyToMesh(te, Pe.updatable), te
+      const wk = !!Qk,
+        Tk = new Ik.b(kk, jk, null, void 0, void 0, wk, Rk.useVertexAlpha, Rk.material);
+      return Sk(Rk).applyToMesh(Tk, Rk.updatable), Tk
     }
 
-    function Ke(ee, Pe) {
-      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const Me = Pe.colors ? [Pe.colors] : null;
-      return je(ee, {
-        lines: [Pe.points],
-        updatable: Pe.updatable,
-        instance: Pe.instance,
-        colors: Me,
-        useVertexAlpha: Pe.useVertexAlpha,
-        material: Pe.material
-      }, Ne)
+    function Kk(kk, Rk) {
+      let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const rk = Rk.colors ? [Rk.colors] : null;
+      return nk(kk, {
+        lines: [Rk.points],
+        updatable: Rk.updatable,
+        instance: Rk.instance,
+        colors: rk,
+        useVertexAlpha: Rk.useVertexAlpha,
+        material: Rk.material
+      }, jk)
     }
 
-    function ze(ee, Pe) {
-      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const Me = Pe.points,
-        qe = Pe.instance,
-        ye = Pe.gapSize || 1,
-        Ye = Pe.dashSize || 3;
-      if (qe) {
-        const ee = ee => {
-          const Pe = xe.q.Zero(),
-            Ne = ee.length / 6;
-          let ye, Ye, te, le, se = 0,
-            Qe = 0;
-          for (te = 0; te < Me.length - 1; te++) Me[te + 1].subtractToRef(Me[te], Pe), se += Pe.length();
-          const Re = se / Ne,
-            Le = qe._creationDataStorage.dashSize,
-            me = Le * Re / (Le + qe._creationDataStorage.gapSize);
-          for (te = 0; te < Me.length - 1; te++)
-            for (Me[te + 1].subtractToRef(Me[te], Pe), ye = Math.floor(Pe.length() / Re), Pe.normalize(), le = 0; le < ye && Qe < ee.length;) Ye = Re * le, ee[Qe] = Me[te].x + Ye * Pe.x, ee[Qe + 1] = Me[te].y + Ye * Pe.y, ee[Qe + 2] = Me[te].z + Ye * Pe.z, ee[Qe + 3] = Me[te].x + (Ye + me) * Pe.x, ee[Qe + 4] = Me[te].y + (Ye + me) * Pe.y, ee[Qe + 5] = Me[te].z + (Ye + me) * Pe.z, Qe += 6, le++;
-          for (; Qe < ee.length;) ee[Qe] = Me[te].x, ee[Qe + 1] = Me[te].y, ee[Qe + 2] = Me[te].z, Qe += 3
+    function ak(kk, Rk) {
+      let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const rk = Rk.points,
+        Yk = Rk.instance,
+        Qk = Rk.gapSize || 1,
+        wk = Rk.dashSize || 3;
+      if (Yk) {
+        const kk = kk => {
+          const Rk = Ak.q.Zero(),
+            jk = kk.length / 6;
+          let Qk, wk, Tk, ck, yk = 0,
+            Uk = 0;
+          for (Tk = 0; Tk < rk.length - 1; Tk++) rk[Tk + 1].subtractToRef(rk[Tk], Rk), yk += Rk.length();
+          const Ck = yk / jk,
+            Ek = Yk._creationDataStorage.dashSize,
+            Gk = Ek * Ck / (Ek + Yk._creationDataStorage.gapSize);
+          for (Tk = 0; Tk < rk.length - 1; Tk++)
+            for (rk[Tk + 1].subtractToRef(rk[Tk], Rk), Qk = Math.floor(Rk.length() / Ck), Rk.normalize(), ck = 0; ck < Qk && Uk < kk.length;) wk = Ck * ck, kk[Uk] = rk[Tk].x + wk * Rk.x, kk[Uk + 1] = rk[Tk].y + wk * Rk.y, kk[Uk + 2] = rk[Tk].z + wk * Rk.z, kk[Uk + 3] = rk[Tk].x + (wk + Gk) * Rk.x, kk[Uk + 4] = rk[Tk].y + (wk + Gk) * Rk.y, kk[Uk + 5] = rk[Tk].z + (wk + Gk) * Rk.z, Uk += 6, ck++;
+          for (; Uk < kk.length;) kk[Uk] = rk[Tk].x, kk[Uk + 1] = rk[Tk].y, kk[Uk + 2] = rk[Tk].z, Uk += 3
         };
-        return (Pe.dashNb || Pe.dashSize || Pe.gapSize || Pe.useVertexAlpha || Pe.material) && Fe.c.Warn("You have used an option other than points with the instance option. Please be aware that these other options will be ignored."), qe.updateMeshPositions(ee, !1), qe
+        return (Rk.dashNb || Rk.dashSize || Rk.gapSize || Rk.useVertexAlpha || Rk.material) && lk.b.Warn("You have used an option other than points with the instance option. Please be aware that these other options will be ignored."), Yk.updateMeshPositions(kk, !1), Yk
       }
-      const te = new de.e(ee, Ne, null, void 0, void 0, void 0, Pe.useVertexAlpha, Pe.material);
-      return Ze(Pe).applyToMesh(te, Pe.updatable), te._creationDataStorage = new Le.h, te._creationDataStorage.dashSize = Ye, te._creationDataStorage.gapSize = ye, te
+      const Tk = new Ik.b(kk, jk, null, void 0, void 0, void 0, Rk.useVertexAlpha, Rk.material);
+      return qk(Rk).applyToMesh(Tk, Rk.updatable), Tk._creationDataStorage = new Ek.g, Tk._creationDataStorage.dashSize = wk, Tk._creationDataStorage.gapSize = Qk, Tk
     }
-    let We = !1;
-    We || (We = !0, me.d.CreateLineSystem = Se, me.d.CreateDashedLines = Ze, Le.d.CreateLines = function(ee, Pe) {
-      return Ke(ee, {
-        points: Pe,
+    let pk = !1;
+    pk || (pk = !0, Gk.c.CreateLineSystem = Sk, Gk.c.CreateDashedLines = qk, Ek.b.CreateLines = function(kk, Rk) {
+      return Kk(kk, {
+        points: Rk,
         updatable: arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
         instance: arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null
       }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
-    }, Le.d.CreateDashedLines = function(ee, Pe, Ne, Me, qe) {
-      return ze(ee, {
-        points: Pe,
-        dashSize: Ne,
-        gapSize: Me,
-        dashNb: qe,
+    }, Ek.b.CreateDashedLines = function(kk, Rk, jk, rk, Yk) {
+      return ak(kk, {
+        points: Rk,
+        dashSize: jk,
+        gapSize: rk,
+        dashNb: Yk,
         updatable: arguments.length > 6 ? arguments[6] : void 0,
         instance: arguments.length > 7 ? arguments[7] : void 0
       }, arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null)
     });
-    Ne(43577);
-    var ke = Ne(437),
-      De = Ne(923),
-      Je = Ne(1535),
-      ve = Ne(23),
-      pe = Ne(5714),
-      Ae = Ne(1974),
-      ne = Ne(1874),
-      Ue = Ne(9542),
-      we = Ne(9555),
-      Ee = Ne(43584),
-      Te = Ne(42040),
-      oe = Ne(1411);
-    const ge = 1.2,
-      Ge = .2,
-      re = new Set(["Escape", "KeyG"]),
-      Be = {
+    jk(43765);
+    var zk = jk(446),
+      Fk = jk(933),
+      Hk = jk(1528),
+      Zk = jk(21),
+      tk = jk(5675),
+      Xk = jk(1970),
+      xk = jk(1867),
+      Jk = jk(9478),
+      Nk = jk(9487),
+      vk = jk(43772),
+      fk = jk(42283),
+      ik = jk(1413);
+    const Vk = 1.2,
+      sk = .2,
+      uk = new Set(["Escape", "KeyG"]),
+      Pk = {
         ArrowLeft: -1,
         ArrowRight: 1
       },
-      Ce = "ArrowUp",
-      fe = new Set([...Object.keys(Be), Ce, "ArrowDown"]),
-      Ie = 32,
-      ie = 1,
-      Oe = 10,
-      ce = "F4",
-      ae = "Period",
-      be = Math.PI / 2 - .001,
-      eP = Math.PI / 6,
-      PP = Math.PI / 6,
-      NP = 1.08,
-      MP = [{
+      mk = "ArrowUp",
+      hk = new Set([...Object.keys(Pk), mk, "ArrowDown"]),
+      gk = 32,
+      ek = 1,
+      Wk = 10,
+      Ok = "F4",
+      Mk = "Period",
+      kR = Math.PI / 2 - .001,
+      RR = Math.PI / 6,
+      jR = Math.PI / 6,
+      rR = 1.08,
+      YR = [{
         name: "X",
         direction: [1, 0, 0],
         colour: "#e5534b"
@@ -266,387 +266,387 @@ export const modules = {
         direction: [0, 0, 1],
         colour: "#539bf5"
       }],
-      qP = 24,
-      yP = 7,
-      YP = 4,
-      tP = .01,
-      lP = 4;
+      QR = 24,
+      wR = 7,
+      TR = 4,
+      cR = .01,
+      yR = 4;
 
-    function sP(ee) {
+    function UR(kk) {
       let {
-        heatmap: Pe,
-        scale: Ne,
-        fullyOpaqueFrom: xe,
-        bounds: Re,
-        fitBounds: Le,
-        schematic: me,
-        controls: he,
-        onStepTime: ue,
-        onShowAllTime: Xe,
-        onTogglePlaying: de,
-        getReadout: Ve = null
-      } = ee;
+        heatmap: Rk,
+        scale: jk,
+        fullyOpaqueFrom: Ak,
+        bounds: Ck,
+        fitBounds: Ek,
+        schematic: Gk,
+        controls: Lk,
+        onStepTime: Dk,
+        onShowAllTime: Bk,
+        onTogglePlaying: Ik,
+        getReadout: dk = null
+      } = kk;
       const {
-        t: Fe
-      } = (0, Je.D)(), {
-        clientEscMenuOptions: Se
-      } = (0, ve.m)(["clientEscMenuOptions"]), Ze = (0, Me.useRef)(null), Ke = (0, Me.useRef)(null), ze = (0, Me.useRef)(null), We = (0, pe.b)(Ze), [ie, eP] = (0, Me.useState)(!1), [PP, NP] = (0, Me.useState)(!1), [MP, qP] = (0, Me.useState)(!0), yP = (0, Me.useRef)(!1), [YP, lP] = (0, Me.useState)(!1), sP = PP || !MP && YP, [VP, ZP] = (0, Me.useState)(!1), [jP, KP] = (0, Me.useState)(!0), [zP, WP] = (0, Me.useState)(null), kP = Re.min, [DP, JP] = (0, Me.useState)(kP);
-      DP[0] === kP[0] && DP[1] === kP[1] && DP[2] === kP[2] || (JP(kP), null !== zP && WP({
-        ...zP,
-        position: FP(zP.position, FP(DP, SP(kP, -1)))
+        t: lk
+      } = (0, Hk.D)(), {
+        clientEscMenuOptions: Sk
+      } = (0, Zk.p)(["clientEscMenuOptions"]), qk = (0, rk.useRef)(null), Kk = (0, rk.useRef)(null), ak = (0, rk.useRef)(null), pk = (0, tk.e)(qk), [ek, RR] = (0, rk.useState)(!1), [jR, rR] = (0, rk.useState)(!1), [YR, QR] = (0, rk.useState)(!0), wR = (0, rk.useRef)(!1), [TR, yR] = (0, rk.useState)(!1), UR = jR || !YR && TR, [lR, nR] = (0, rk.useState)(!1), [KR, aR] = (0, rk.useState)(!0), [pR, zR] = (0, rk.useState)(null), FR = Ck.min, [HR, ZR] = (0, rk.useState)(FR);
+      HR[0] === FR[0] && HR[1] === FR[1] && HR[2] === FR[2] || (ZR(FR), null !== pR && zR({
+        ...pR,
+        position: SR(pR.position, SR(HR, qR(FR, -1)))
       }));
-      const vP = (0, Me.useMemo)((() => function(ee) {
-          return [ee.max[0] - ee.min[0] + 1, ee.max[1] - ee.min[1] + 1, ee.max[2] - ee.min[2] + 1]
-        }(Re)), [Re]),
-        pP = (0, Me.useMemo)((() => function(ee, Pe) {
-          const Ne = [],
-            Me = [];
-          for (const [qe, ye] of Object.entries(ee.frequencies)) {
-            const ee = Number(qe);
-            for (const [qe, Ye] of Object.entries(ye)) {
-              const ye = Number(qe);
-              for (const [qe, te] of Object.entries(Ye)) te <= 0 || (Ne.push(ee - Pe[0], ye - Pe[1], Number(qe) - Pe[2]), Me.push(te))
+      const oR = (0, rk.useMemo)((() => function(kk) {
+          return [kk.max[0] - kk.min[0] + 1, kk.max[1] - kk.min[1] + 1, kk.max[2] - kk.min[2] + 1]
+        }(Ck)), [Ck]),
+        tR = (0, rk.useMemo)((() => function(kk, Rk) {
+          const jk = [],
+            rk = [];
+          for (const [Yk, Qk] of Object.entries(kk.frequencies)) {
+            const kk = Number(Yk);
+            for (const [Yk, wk] of Object.entries(Qk)) {
+              const Qk = Number(Yk);
+              for (const [Yk, Tk] of Object.entries(wk)) Tk <= 0 || (jk.push(kk - Rk[0], Qk - Rk[1], Number(Yk) - Rk[2]), rk.push(Tk))
             }
           }
           return {
-            positions: Int32Array.from(Ne),
-            values: Float64Array.from(Me),
-            count: Me.length
+            positions: Int32Array.from(jk),
+            values: Float64Array.from(rk),
+            count: rk.length
           }
-        }(Pe, kP)), [Pe, kP]),
-        AP = ge * Se.cameraFOV / 100,
-        nP = We.height > 0 ? We.width / We.height : 1,
-        UP = (0, Me.useMemo)((() => function(ee, Pe) {
+        }(Rk, FR)), [Rk, FR]),
+        XR = Vk * Sk.cameraFOV / 100,
+        xR = pk.height > 0 ? pk.width / pk.height : 1,
+        JR = (0, rk.useMemo)((() => function(kk, Rk) {
           return {
-            min: [ee.min[0] - Pe[0], ee.min[1] - Pe[1], ee.min[2] - Pe[2]],
-            max: [ee.max[0] - Pe[0] + 1, ee.max[1] - Pe[1] + 1, ee.max[2] - Pe[2] + 1]
+            min: [kk.min[0] - Rk[0], kk.min[1] - Rk[1], kk.min[2] - Rk[2]],
+            max: [kk.max[0] - Rk[0] + 1, kk.max[1] - Rk[1] + 1, kk.max[2] - Rk[2] + 1]
           }
-        }(Le, kP)), [Le, kP]),
-        wP = HP(UP, nP, AP),
-        EP = null !== zP && void 0 !== zP ? zP : wP,
-        TP = (0, Me.useRef)({
-          fittedView: wP,
-          fieldOfView: AP,
-          mouseSensitivity: Se.mouseSensitivity,
-          canLock: MP
+        }(Ek, FR)), [Ek, FR]),
+        NR = BR(JR, xR, XR),
+        vR = null !== pR && void 0 !== pR ? pR : NR,
+        fR = (0, rk.useRef)({
+          fittedView: NR,
+          fieldOfView: XR,
+          mouseSensitivity: Sk.mouseSensitivity,
+          canLock: YR
         });
-      TP.current = {
-        fittedView: wP,
-        fieldOfView: AP,
-        mouseSensitivity: Se.mouseSensitivity,
-        canLock: MP
+      fR.current = {
+        fittedView: NR,
+        fieldOfView: XR,
+        mouseSensitivity: Sk.mouseSensitivity,
+        canLock: YR
       };
-      const oP = (0, Me.useMemo)((() => {
-          if (!sP) return null;
-          const ee = (ee, Ne, Me) => {
-              var qe, ye, Ye;
-              return null !== (qe = null === (ye = Pe.frequencies[ee + kP[0]]) || void 0 === ye || null === (Ye = ye[Ne + kP[1]]) || void 0 === Ye ? void 0 : Ye[Me + kP[2]]) && void 0 !== qe ? qe : 0
+      const iR = (0, rk.useMemo)((() => {
+          if (!UR) return null;
+          const kk = (kk, jk, rk) => {
+              var Yk, Qk, wk;
+              return null !== (Yk = null === (Qk = Rk.frequencies[kk + FR[0]]) || void 0 === Qk || null === (wk = Qk[jk + FR[1]]) || void 0 === wk ? void 0 : wk[rk + FR[2]]) && void 0 !== Yk ? Yk : 0
             },
-            Me = function(ee, Pe, Ne, Me) {
-              let qe = 0,
-                ye = 1 / 0;
-              for (const xe of [0, 1, 2]) {
-                if (0 === Pe[xe]) {
-                  if (ee[xe] < 0 || ee[xe] > Ne[xe]) return null;
+            rk = function(kk, Rk, jk, rk) {
+              let Yk = 0,
+                Qk = 1 / 0;
+              for (const Ak of [0, 1, 2]) {
+                if (0 === Rk[Ak]) {
+                  if (kk[Ak] < 0 || kk[Ak] > jk[Ak]) return null;
                   continue
                 }
-                const Me = (0 - ee[xe]) / Pe[xe],
-                  Ye = (Ne[xe] - ee[xe]) / Pe[xe];
-                qe = Math.max(qe, Math.min(Me, Ye)), ye = Math.min(ye, Math.max(Me, Ye))
+                const rk = (0 - kk[Ak]) / Rk[Ak],
+                  wk = (jk[Ak] - kk[Ak]) / Rk[Ak];
+                Yk = Math.max(Yk, Math.min(rk, wk)), Qk = Math.min(Qk, Math.max(rk, wk))
               }
-              if (qe > ye) return null;
-              const Ye = [0, 1, 2].map((Me => Math.min(Ne[Me] - 1, Math.max(0, Math.floor(ee[Me] + Pe[Me] * qe))))),
-                te = [0, 1, 2].map((ee => Math.sign(Pe[ee]))),
-                le = [0, 1, 2].map((Ne => {
-                  if (0 === te[Ne]) return 1 / 0;
-                  return ((te[Ne] > 0 ? Ye[Ne] + 1 : Ye[Ne]) - ee[Ne]) / Pe[Ne]
+              if (Yk > Qk) return null;
+              const wk = [0, 1, 2].map((rk => Math.min(jk[rk] - 1, Math.max(0, Math.floor(kk[rk] + Rk[rk] * Yk))))),
+                Tk = [0, 1, 2].map((kk => Math.sign(Rk[kk]))),
+                ck = [0, 1, 2].map((jk => {
+                  if (0 === Tk[jk]) return 1 / 0;
+                  return ((Tk[jk] > 0 ? wk[jk] + 1 : wk[jk]) - kk[jk]) / Rk[jk]
                 })),
-                se = [0, 1, 2].map((ee => 0 === te[ee] ? 1 / 0 : Math.abs(1 / Pe[ee])));
-              let Qe = null;
+                yk = [0, 1, 2].map((kk => 0 === Tk[kk] ? 1 / 0 : Math.abs(1 / Rk[kk])));
+              let Uk = null;
               for (;;) {
-                const ee = Me(Ye[0], Ye[1], Ye[2]);
-                if (ee >= 1) return Ye;
-                ee > 0 && (Qe = [Ye[0], Ye[1], Ye[2]]);
-                const Pe = le[0] < le[1] ? le[0] < le[2] ? 0 : 2 : le[1] < le[2] ? 1 : 2;
-                if (le[Pe] > ye) return Qe;
-                if (Ye[Pe] += te[Pe], le[Pe] += se[Pe], Ye[Pe] < 0 || Ye[Pe] >= Ne[Pe]) return Qe
+                const kk = rk(wk[0], wk[1], wk[2]);
+                if (kk >= 1) return wk;
+                kk > 0 && (Uk = [wk[0], wk[1], wk[2]]);
+                const Rk = ck[0] < ck[1] ? ck[0] < ck[2] ? 0 : 2 : ck[1] < ck[2] ? 1 : 2;
+                if (ck[Rk] > Qk) return Uk;
+                if (wk[Rk] += Tk[Rk], ck[Rk] += yk[Rk], wk[Rk] < 0 || wk[Rk] >= jk[Rk]) return Uk
               }
-            }(EP.position, hP(EP), vP, ((Pe, Me, qe) => (0, Ue.C)(ee(Pe, Me, qe), Ne, xe)));
-          return null === Me ? null : {
-            x: Me[0] + kP[0],
-            y: Me[1] + kP[1],
-            z: Me[2] + kP[2],
-            value: ee(Me[0], Me[1], Me[2])
+            }(vR.position, DR(vR), oR, ((Rk, rk, Yk) => (0, Jk.t)(kk(Rk, rk, Yk), jk, Ak)));
+          return null === rk ? null : {
+            x: rk[0] + FR[0],
+            y: rk[1] + FR[1],
+            z: rk[2] + FR[2],
+            value: kk(rk[0], rk[1], rk[2])
           }
-        }), [sP, Pe, kP, EP, vP, Ne, xe]),
+        }), [UR, Rk, FR, vR, oR, jk, Ak]),
         {
-          keyHandlers: gP
-        } = (0, we.f)({
-          isEnabled: sP,
-          claimedKeyCodes: fe,
-          pm: ee => {
-            WP((Pe => function(ee, Pe) {
-              const Ne = [Math.sin(ee.heading), 0, Math.cos(ee.heading)],
-                Me = FP(FP(SP(Ne, Pe.forward), SP(uP(ee.heading), Pe.right)), [0, Pe.up, 0]);
+          keyHandlers: VR
+        } = (0, Nk.f)({
+          isEnabled: UR,
+          claimedKeyCodes: hk,
+          nG: kk => {
+            zR((Rk => function(kk, Rk) {
+              const jk = [Math.sin(kk.heading), 0, Math.cos(kk.heading)],
+                rk = SR(SR(qR(jk, Rk.forward), qR(bR(kk.heading), Rk.right)), [0, Rk.up, 0]);
               return {
-                ...ee,
-                position: FP(ee.position, Me)
+                ...kk,
+                position: SR(kk.position, rk)
               }
-            }(null !== Pe && void 0 !== Pe ? Pe : TP.current.fittedView, ee)))
+            }(null !== Rk && void 0 !== Rk ? Rk : fR.current.fittedView, kk)))
           },
-          onZoomChange: ZP
+          onZoomChange: nR
         });
-      (0, Me.useEffect)((() => {
-        const ee = Ke.current;
-        if (!ee) return;
-        let Pe;
+      (0, rk.useEffect)((() => {
+        const kk = Kk.current;
+        if (!kk) return;
+        let Rk;
         try {
-          Pe = function(ee, Pe) {
-            const Ne = new qe.c(ee, !0, {
+          Rk = function(kk, Rk) {
+            const jk = new Yk.b(kk, !0, {
                 stencil: !1
               }, !0),
-              Me = new ye.c(Ne),
-              [xe, Re, Le] = Ue.W;
-            Me.clearColor = new se.g(xe / 255, Re / 255, Le / 255, 1);
-            const me = new Ye.e("Heatmap3DCamera", Qe.k.Zero(), Me);
-            me.fov = Pe, me.minZ = .05;
-            const he = new te.c("Heatmap3DLight", new Qe.k(.4, 1, -.6), Me);
-            he.diffuse = se.d.White(), he.groundColor = se.d.Black(), he.specular = se.d.Black();
-            const ue = new le.c("Heatmap3DCellMaterial", Me);
-            ue.diffuseColor = new se.d(.4, .4, .4), ue.emissiveColor = new se.d(.62, .62, .62), ue.specularColor = se.d.Black();
-            const Xe = He("Heatmap3DCells", {
+              rk = new Qk.c(jk),
+              [Ak, Ck, Ek] = Jk.I;
+            rk.clearColor = new yk.h(Ak / 255, Ck / 255, Ek / 255, 1);
+            const Gk = new wk.b("Heatmap3DCamera", Uk.j.Zero(), rk);
+            Gk.fov = Rk, Gk.minZ = .05;
+            const Lk = new Tk.e("Heatmap3DLight", new Uk.j(.4, 1, -.6), rk);
+            Lk.diffuse = yk.d.White(), Lk.groundColor = yk.d.Black(), Lk.specular = yk.d.Black();
+            const Dk = new ck.e("Heatmap3DCellMaterial", rk);
+            Dk.diffuseColor = new yk.d(.4, .4, .4), Dk.emissiveColor = new yk.d(.62, .62, .62), Dk.specularColor = yk.d.Black();
+            const Bk = bk("Heatmap3DCells", {
               size: 1
-            }, Me);
-            Xe.material = ue, Xe.pU = !1, Xe.rU = !0, Xe.isVisible = !1;
-            const de = He("Heatmap3DTranslucentCells", {
+            }, rk);
+            Bk.material = Dk, Bk.fN = !1, Bk.iN = !0, Bk.isVisible = !1;
+            const Ik = bk("Heatmap3DTranslucentCells", {
               size: 1
-            }, Me);
-            de.material = ue, de.hasVertexAlpha = !0, de.pU = !1, de.rU = !0, de.isVisible = !1;
-            const Ve = new le.c("Heatmap3DSchematicMaterial", Me);
-            Ve.diffuseColor = new se.d(.6, .6, .6), Ve.emissiveColor = new se.d(.4, .4, .4), Ve.specularColor = se.d.Black();
-            const Fe = He("Heatmap3DSchematicBlocks", {
+            }, rk);
+            Ik.material = Dk, Ik.hasVertexAlpha = !0, Ik.fN = !1, Ik.iN = !0, Ik.isVisible = !1;
+            const dk = new ck.e("Heatmap3DSchematicMaterial", rk);
+            dk.diffuseColor = new yk.d(.6, .6, .6), dk.emissiveColor = new yk.d(.4, .4, .4), dk.specularColor = yk.d.Black();
+            const lk = bk("Heatmap3DSchematicBlocks", {
               size: 1
-            }, Me);
-            Fe.material = Ve, Fe.pU = !1, Fe.rU = !0, Fe.isVisible = !1;
-            const Se = je("Heatmap3DTarget", {
-              lines: mP([-.52, -.52, -.52], [.52, .52, .52])
-            }, Me);
-            return Se.color = new se.d(.06, .14, .23), Se.renderingGroupId = 1, Se.pU = !1, Se.isVisible = !1, {
-              engine: Ne,
-              AN: Me,
-              camera: me,
-              cells: Xe,
-              translucentCells: de,
+            }, rk);
+            lk.material = dk, lk.fN = !1, lk.iN = !0, lk.isVisible = !1;
+            const Sk = nk("Heatmap3DTarget", {
+              lines: LR([-.52, -.52, -.52], [.52, .52, .52])
+            }, rk);
+            return Sk.color = new yk.d(.06, .14, .23), Sk.renderingGroupId = 1, Sk.fN = !1, Sk.isVisible = !1, {
+              engine: jk,
+              OR: rk,
+              camera: Gk,
+              cells: Bk,
+              translucentCells: Ik,
               translucent: {
-                PL: new Float32Array(0),
+                EE: new Float32Array(0),
                 colours: new Float32Array(0),
                 count: 0
               },
               translucentSortedFrom: null,
-              schematicBlocks: Fe,
-              targetOutline: Se,
+              schematicBlocks: lk,
+              targetOutline: Sk,
               chunkGrid: null,
               chunkGridCentre: null,
               chunkGridOrigin: null,
-              targetFieldOfView: Pe,
+              targetFieldOfView: Rk,
               needsRender: !0
             }
-          }(ee, TP.current.fieldOfView)
-        } catch (Ne) {
-          return console.error("Failed to start the 3D heatmap", Ne), void eP(!0)
+          }(kk, fR.current.fieldOfView)
+        } catch (jk) {
+          return console.error("Failed to start the 3D heatmap", jk), void RR(!0)
         }
-        return ze.current = Pe, Pe.engine.runRenderLoop((() => {
-          const ee = Pe.camera;
-          ee.fov !== Pe.targetFieldOfView && (ee.fov += (Pe.targetFieldOfView - ee.fov) * (ee.fov > Pe.targetFieldOfView ? .3 : .2), Math.abs(Pe.targetFieldOfView - ee.fov) < 5e-4 && (ee.fov = Pe.targetFieldOfView), Pe.needsRender = !0), Pe.needsRender && (Pe.AN.render(), Pe.needsRender = !Pe.AN.isReady() || !Pe.engine.areAllEffectsReady())
+        return ak.current = Rk, Rk.engine.runRenderLoop((() => {
+          const kk = Rk.camera;
+          kk.fov !== Rk.targetFieldOfView && (kk.fov += (Rk.targetFieldOfView - kk.fov) * (kk.fov > Rk.targetFieldOfView ? .3 : .2), Math.abs(Rk.targetFieldOfView - kk.fov) < 5e-4 && (kk.fov = Rk.targetFieldOfView), Rk.needsRender = !0), Rk.needsRender && (Rk.OR.render(), Rk.needsRender = !Rk.OR.isReady() || !Rk.engine.areAllEffectsReady())
         })), () => {
-          ze.current = null, Pe.engine.dispose()
+          ak.current = null, Rk.engine.dispose()
         }
-      }), []), (0, Me.useEffect)((() => {
-        const ee = Ke.current;
-        if (!ee) return;
-        const Pe = () => {
-            yP.current = !1, NP(document.pointerLockElement === ee)
+      }), []), (0, rk.useEffect)((() => {
+        const kk = Kk.current;
+        if (!kk) return;
+        const Rk = () => {
+            wR.current = !1, rR(document.pointerLockElement === kk)
           },
-          Ne = () => {
-            yP.current && (yP.current = !1, qP(!1))
+          jk = () => {
+            wR.current && (wR.current = !1, QR(!1))
           },
-          Me = Pe => {
-            const Ne = !TP.current.canLock && document.activeElement === ee && 0 !== (1 & Pe.buttons);
-            if (document.pointerLockElement !== ee && !Ne) return;
-            const Me = TP.current.mouseSensitivity * Te.d;
-            WP((ee => function(ee, Pe, Ne) {
-              const Me = 2 * Math.PI;
+          rk = Rk => {
+            const jk = !fR.current.canLock && document.activeElement === kk && 0 !== (1 & Rk.buttons);
+            if (document.pointerLockElement !== kk && !jk) return;
+            const rk = fR.current.mouseSensitivity * fk.g;
+            zR((kk => function(kk, Rk, jk) {
+              const rk = 2 * Math.PI;
               return {
-                ...ee,
-                heading: ((ee.heading + Pe) % Me + Me) % Me,
-                pitch: Math.max(-be, Math.min(be, ee.pitch + Ne))
+                ...kk,
+                heading: ((kk.heading + Rk) % rk + rk) % rk,
+                pitch: Math.max(-kR, Math.min(kR, kk.pitch + jk))
               }
-            }(null !== ee && void 0 !== ee ? ee : TP.current.fittedView, Pe.movementX * Me, Pe.movementY * Me)))
+            }(null !== kk && void 0 !== kk ? kk : fR.current.fittedView, Rk.movementX * rk, Rk.movementY * rk)))
           };
-        return document.addEventListener("pointerlockchange", Pe), document.addEventListener("pointerlockerror", Ne), document.addEventListener("pointermove", Me), () => {
-          document.removeEventListener("pointerlockchange", Pe), document.removeEventListener("pointerlockerror", Ne), document.removeEventListener("pointermove", Me), document.pointerLockElement === ee && (0, Ee.e)()
+        return document.addEventListener("pointerlockchange", Rk), document.addEventListener("pointerlockerror", jk), document.addEventListener("pointermove", rk), () => {
+          document.removeEventListener("pointerlockchange", Rk), document.removeEventListener("pointerlockerror", jk), document.removeEventListener("pointermove", rk), document.pointerLockElement === kk && (0, vk.d)()
         }
-      }), []), (0, Me.useEffect)((() => {
-        const ee = ze.current;
-        null !== ee && 0 !== We.width && 0 !== We.height && (ee.engine.resize(), ee.needsRender = !0)
-      }), [We.width, We.height]), (0, Me.useEffect)((() => {
-        const ee = ze.current;
-        null !== ee && (ee.targetFieldOfView = AP * (VP ? Ge : 1))
-      }), [AP, VP]), (0, Me.useEffect)((() => {
-        const ee = ze.current;
-        null !== ee && function(ee, Pe, Ne, Me) {
-          const qe = [],
-            ye = [],
-            Ye = [],
-            te = [];
-          for (let le = 0; le < Pe.count; le++) {
-            const ee = Pe.values[le],
-              se = (0, Ue.C)(ee, Ne, Me);
-            if (se <= 0) continue;
-            const [Qe, xe, Re] = (0, Ue.v)((0, Ue.M)(ee, Ne)), Le = se >= 1;
-            (Le ? qe : Ye).push(Pe.positions[3 * le] + .5, Pe.positions[3 * le + 1] + .5, Pe.positions[3 * le + 2] + .5), (Le ? ye : te).push(Qe / 255, xe / 255, Re / 255, se)
+      }), []), (0, rk.useEffect)((() => {
+        const kk = ak.current;
+        null !== kk && 0 !== pk.width && 0 !== pk.height && (kk.engine.resize(), kk.needsRender = !0)
+      }), [pk.width, pk.height]), (0, rk.useEffect)((() => {
+        const kk = ak.current;
+        null !== kk && (kk.targetFieldOfView = XR * (lR ? sk : 1))
+      }), [XR, lR]), (0, rk.useEffect)((() => {
+        const kk = ak.current;
+        null !== kk && function(kk, Rk, jk, rk) {
+          const Yk = [],
+            Qk = [],
+            wk = [],
+            Tk = [];
+          for (let ck = 0; ck < Rk.count; ck++) {
+            const kk = Rk.values[ck],
+              yk = (0, Jk.t)(kk, jk, rk);
+            if (yk <= 0) continue;
+            const [Uk, Ak, Ck] = (0, Jk.o)((0, Jk.F)(kk, jk)), Ek = yk >= 1;
+            (Ek ? Yk : wk).push(Rk.positions[3 * ck] + .5, Rk.positions[3 * ck + 1] + .5, Rk.positions[3 * ck + 2] + .5), (Ek ? Qk : Tk).push(Uk / 255, Ak / 255, Ck / 255, yk)
           }
-          RP(ee.cells, Float32Array.from(qe), Float32Array.from(ye), ye.length / 4), ee.translucent = {
-            PL: Float32Array.from(Ye),
-            colours: Float32Array.from(te),
-            count: te.length / 4
-          }, ee.translucentSortedFrom = null, LP(ee), ee.needsRender = !0
-        }(ee, pP, Ne, xe)
-      }), [pP, Ne, xe]), (0, Me.useEffect)((() => {
-        const ee = ze.current;
-        null !== ee && function(ee, Pe) {
-          ee.chunkGridOrigin = Pe, ee.chunkGridCentre = null, xP(ee)
-        }(ee, Re.min)
-      }), [Re]), (0, Me.useEffect)((() => {
-        const ee = ze.current;
-        null !== ee && function(ee, Pe, Ne) {
-          const Me = [],
-            qe = [];
-          if (null !== Pe) {
+          ER(kk.cells, Float32Array.from(Yk), Float32Array.from(Qk), Qk.length / 4), kk.translucent = {
+            EE: Float32Array.from(wk),
+            colours: Float32Array.from(Tk),
+            count: Tk.length / 4
+          }, kk.translucentSortedFrom = null, GR(kk), kk.needsRender = !0
+        }(kk, tR, jk, Ak)
+      }), [tR, jk, Ak]), (0, rk.useEffect)((() => {
+        const kk = ak.current;
+        null !== kk && function(kk, Rk) {
+          kk.chunkGridOrigin = Rk, kk.chunkGridCentre = null, CR(kk)
+        }(kk, Ck.min)
+      }), [Ck]), (0, rk.useEffect)((() => {
+        const kk = ak.current;
+        null !== kk && function(kk, Rk, jk) {
+          const rk = [],
+            Yk = [];
+          if (null !== Rk) {
             const {
-              positions: ee,
-              colours: ye,
-              count: Ye
-            } = Pe.surface;
-            for (let Pe = 0; Pe < Ye; Pe++) {
-              const Ye = [ee[3 * Pe], ee[3 * Pe + 1], ee[3 * Pe + 2]];
-              [0, 1, 2].every((ee => Ye[ee] >= Ne.min[ee] - Ie && Ye[ee] <= Ne.max[ee] + Ie)) && (Me.push(Ye[0] - Ne.min[0] + .5, Ye[1] - Ne.min[1] + .5, Ye[2] - Ne.min[2] + .5), qe.push(ye[3 * Pe] / 255, ye[3 * Pe + 1] / 255, ye[3 * Pe + 2] / 255, 1))
+              positions: kk,
+              colours: Qk,
+              count: wk
+            } = Rk.surface;
+            for (let Rk = 0; Rk < wk; Rk++) {
+              const wk = [kk[3 * Rk], kk[3 * Rk + 1], kk[3 * Rk + 2]];
+              [0, 1, 2].every((kk => wk[kk] >= jk.min[kk] - gk && wk[kk] <= jk.max[kk] + gk)) && (rk.push(wk[0] - jk.min[0] + .5, wk[1] - jk.min[1] + .5, wk[2] - jk.min[2] + .5), Yk.push(Qk[3 * Rk] / 255, Qk[3 * Rk + 1] / 255, Qk[3 * Rk + 2] / 255, 1))
             }
           }
-          RP(ee.schematicBlocks, Float32Array.from(Me), Float32Array.from(qe), qe.length / 4), ee.needsRender = !0
-        }(ee, me, Re)
-      }), [me, Re]), (0, Me.useEffect)((() => {
-        const ee = ze.current;
-        null !== ee && null !== ee.chunkGrid && (ee.chunkGrid.isVisible = jP, ee.needsRender = !0)
-      }), [jP, Re]), (0, Me.useEffect)((() => {
-        const ee = ze.current;
-        null !== ee && function(ee, Pe, Ne) {
+          ER(kk.schematicBlocks, Float32Array.from(rk), Float32Array.from(Yk), Yk.length / 4), kk.needsRender = !0
+        }(kk, Gk, Ck)
+      }), [Gk, Ck]), (0, rk.useEffect)((() => {
+        const kk = ak.current;
+        null !== kk && null !== kk.chunkGrid && (kk.chunkGrid.isVisible = KR, kk.needsRender = !0)
+      }), [KR, Ck]), (0, rk.useEffect)((() => {
+        const kk = ak.current;
+        null !== kk && function(kk, Rk, jk) {
           const {
-            camera: Me
-          } = ee;
-          Me.position.set(Pe.position[0], Pe.position[1], Pe.position[2]), Me.rotation.set(Pe.pitch, Pe.heading, 0);
-          const qe = (Oe + 1) * De.d.ix * Math.sqrt(3);
-          Me.maxZ = Math.max(qe, Math.hypot(...FP(Pe.position, SP(dP({
+            camera: rk
+          } = kk;
+          rk.position.set(Rk.position[0], Rk.position[1], Rk.position[2]), rk.rotation.set(Rk.pitch, Rk.heading, 0);
+          const Yk = (Wk + 1) * Fk.e.zA * Math.sqrt(3);
+          rk.maxZ = Math.max(Yk, Math.hypot(...SR(Rk.position, qR(dR({
             min: [0, 0, 0],
-            max: Ne
-          }), -1))) + 2 * Math.hypot(...Ne)), xP(ee), LP(ee), ee.needsRender = !0
-        }(ee, EP, vP)
-      }), [EP, vP]), (0, Me.useEffect)((() => {
-        const ee = ze.current;
-        null !== ee && (ee.targetOutline.isVisible = null !== oP, null !== oP && ee.targetOutline.position.set(oP.x - kP[0] + .5, oP.y - kP[1] + .5, oP.z - kP[2] + .5), ee.needsRender = !0)
-      }), [oP, kP]);
-      return (0, oe.jsxs)("div", {
+            max: jk
+          }), -1))) + 2 * Math.hypot(...jk)), CR(kk), GR(kk), kk.needsRender = !0
+        }(kk, vR, oR)
+      }), [vR, oR]), (0, rk.useEffect)((() => {
+        const kk = ak.current;
+        null !== kk && (kk.targetOutline.isVisible = null !== iR, null !== iR && kk.targetOutline.position.set(iR.x - FR[0] + .5, iR.y - FR[1] + .5, iR.z - FR[2] + .5), kk.needsRender = !0)
+      }), [iR, FR]);
+      return (0, ik.jsxs)("div", {
         className: "StudioHeatmapMap StudioHeatmap3D",
-        ref: Ze,
-        children: [(0, oe.jsx)("canvas", {
+        ref: qk,
+        children: [(0, ik.jsx)("canvas", {
           className: "StudioHeatmapMapCanvas",
-          ref: Ke,
+          ref: Kk,
           style: {
-            width: `${We.width}px`,
-            height: `${We.height}px`
+            width: `${pk.width}px`,
+            height: `${pk.height}px`
           },
           tabIndex: 0,
-          "aria-label": Fe("3D heatmap"),
+          "aria-label": lk("3D heatmap"),
           onClick: () => {
-            const ee = Ke.current;
-            if (null === ee) return;
-            if (ee.focus({
+            const kk = Kk.current;
+            if (null === kk) return;
+            if (kk.focus({
                 preventScroll: !0
-              }), PP || !MP) return;
-            const Pe = ee.requestPointerLock();
-            Pe instanceof Promise ? Pe.catch((ee => {
-              ee instanceof DOMException && ("WrongDocumentError" === ee.name || "NotSupportedError" === ee.name) && qP(!1)
-            })) : yP.current = !0
+              }), jR || !YR) return;
+            const Rk = kk.requestPointerLock();
+            Rk instanceof Promise ? Rk.catch((kk => {
+              kk instanceof DOMException && ("WrongDocumentError" === kk.name || "NotSupportedError" === kk.name) && QR(!1)
+            })) : wR.current = !0
           },
-          ...gP,
-          onKeyDown: ee => {
-            if (sP && re.has(ee.code)) return ee.preventDefault(), void(() => {
-              const ee = Ke.current;
-              null !== ee && document.pointerLockElement === ee ? (0, Ee.e)() : null === ee || void 0 === ee || ee.blur()
+          ...VR,
+          onKeyDown: kk => {
+            if (UR && uk.has(kk.code)) return kk.preventDefault(), void(() => {
+              const kk = Kk.current;
+              null !== kk && document.pointerLockElement === kk ? (0, vk.d)() : null === kk || void 0 === kk || kk.blur()
             })();
-            const Pe = Be[ee.code];
-            return sP && void 0 !== Pe ? (ee.preventDefault(), void ue(Pe)) : sP && (0, we.c)("replayPlayPause", ee.code) && !(0, we.c)("Zoom", ee.code) ? (ee.preventDefault(), void(ee.repeat || de())) : sP && ee.code === Ce ? (ee.preventDefault(), void Xe()) : sP && ee.code === ae ? (ee.preventDefault(), void WP(null)) : sP && ee.code === ce ? (ee.preventDefault(), void KP((ee => !ee))) : void gP.onKeyDown(ee)
+            const Rk = Pk[kk.code];
+            return UR && void 0 !== Rk ? (kk.preventDefault(), void Dk(Rk)) : UR && (0, Nk.d)("replayPlayPause", kk.code) && !(0, Nk.d)("Zoom", kk.code) ? (kk.preventDefault(), void(kk.repeat || Ik())) : UR && kk.code === mk ? (kk.preventDefault(), void Bk()) : UR && kk.code === Mk ? (kk.preventDefault(), void zR(null)) : UR && kk.code === Ok ? (kk.preventDefault(), void aR((kk => !kk))) : void VR.onKeyDown(kk)
           },
           onFocus: () => {
-            lP(!0)
+            yR(!0)
           },
           onBlur: () => {
-            lP(!1), gP.onBlur()
+            yR(!1), VR.onBlur()
           }
-        }), ie && (0, oe.jsx)("div", {
+        }), ek && (0, ik.jsx)("div", {
           className: "StudioHeatmap3DUnavailable SmallTextLight",
-          children: Fe("3D view isn't available in this browser.")
-        }), sP && (0, oe.jsx)("div", {
+          children: lk("3D view isn't available in this browser.")
+        }), UR && (0, ik.jsx)("div", {
           className: "StudioHeatmap3DCrosshair"
-        }), (0, oe.jsx)("div", {
+        }), (0, ik.jsx)("div", {
           className: "StudioHeatmap3DCoordinates SmallTextLight",
-          children: EP.position.map(((ee, Pe) => (ee + kP[Pe]).toFixed(2))).join(" ")
-        }), jP && (0, oe.jsx)(QP, {
-          heading: EP.heading,
-          pitch: EP.pitch,
-          onViewFrom: ee => {
-            const Pe = SP(ee, -1),
-              Ne = 0 === Pe[1] ? {
-                heading: Math.atan2(Pe[0], Pe[2]),
+          children: vR.position.map(((kk, Rk) => (kk + FR[Rk]).toFixed(2))).join(" ")
+        }), KR && (0, ik.jsx)(AR, {
+          heading: vR.heading,
+          pitch: vR.pitch,
+          onViewFrom: kk => {
+            const Rk = qR(kk, -1),
+              jk = 0 === Rk[1] ? {
+                heading: Math.atan2(Rk[0], Rk[2]),
                 pitch: 0
               } : {
-                heading: EP.heading,
-                pitch: Pe[1] < 0 ? be : -be
+                heading: vR.heading,
+                pitch: Rk[1] < 0 ? kR : -kR
               };
-            WP(HP(UP, nP, AP, Ne))
+            zR(BR(JR, xR, XR, jk))
           },
-          onTurn: (ee, Pe) => {
-            WP((Ne => function(ee, Pe, Ne, Me) {
-              return XP(ee, Pe, {
-                heading: ee.heading + Ne * tP,
-                pitch: Math.max(-be, Math.min(be, ee.pitch + Me * tP))
+          onTurn: (kk, Rk) => {
+            zR((jk => function(kk, Rk, jk, rk) {
+              return IR(kk, Rk, {
+                heading: kk.heading + jk * cR,
+                pitch: Math.max(-kR, Math.min(kR, kk.pitch + rk * cR))
               })
-            }(null !== Ne && void 0 !== Ne ? Ne : TP.current.fittedView, dP(UP), ee, Pe)))
+            }(null !== jk && void 0 !== jk ? jk : fR.current.fittedView, dR(JR), kk, Rk)))
           },
           onFlip: () => {
-            WP((ee => function(ee, Pe) {
-              return XP(ee, Pe, {
-                heading: ee.heading + Math.PI,
-                pitch: -ee.pitch
+            zR((kk => function(kk, Rk) {
+              return IR(kk, Rk, {
+                heading: kk.heading + Math.PI,
+                pitch: -kk.pitch
               })
-            }(null !== ee && void 0 !== ee ? ee : TP.current.fittedView, dP(UP))))
+            }(null !== kk && void 0 !== kk ? kk : fR.current.fittedView, dR(JR))))
           }
-        }), null !== oP && (0, oe.jsx)("div", {
+        }), null !== iR && (0, ik.jsx)("div", {
           className: "StudioHeatmapMapReadout SmallTextLight",
-          children: null === Ve ? Fe("studio:heatmapBlockReadout", {
-            x: oP.x,
-            y: oP.y,
-            z: oP.z,
-            count: (0, ke.I)(oP.value)
-          }) : Ve(oP.x, oP.y, oP.z, oP.value)
-        }), (0, oe.jsxs)("div", {
+          children: null === dk ? lk("studio:heatmapBlockReadout", {
+            x: iR.x,
+            y: iR.y,
+            z: iR.z,
+            count: (0, zk.N)(iR.value)
+          }) : dk(iR.x, iR.y, iR.z, iR.value)
+        }), (0, ik.jsxs)("div", {
           className: "StudioHeatmapMapControls",
-          children: [he, (0, oe.jsx)(Ae.Z, {
-            active: null === zP,
+          children: [Lk, (0, ik.jsx)(Xk._, {
+            active: null === pR,
             onClick: () => {
-              WP(null)
+              zR(null)
             },
-            children: (0, oe.jsx)(ne.b, {
+            children: (0, ik.jsx)(xk.e, {
               name: "eye"
             })
           })]
@@ -654,330 +654,330 @@ export const modules = {
       })
     }
 
-    function QP(ee) {
+    function AR(kk) {
       let {
-        heading: Pe,
-        pitch: Ne,
-        onViewFrom: qe,
-        onTurn: ye,
-        onFlip: Ye
-      } = ee;
+        heading: Rk,
+        pitch: jk,
+        onViewFrom: Yk,
+        onTurn: Qk,
+        onFlip: wk
+      } = kk;
       const {
-        t: te
-      } = (0, Je.D)(), le = (0, Me.useRef)(null), se = hP({
-        heading: Pe,
-        pitch: Ne
-      }), Qe = uP(Pe), xe = jP(se, Qe), Re = qP + yP + 2, Le = MP.flatMap((ee => [1, -1].map((Pe => {
-        const Ne = SP(ee.direction, Pe);
+        t: Tk
+      } = (0, Hk.D)(), ck = (0, rk.useRef)(null), yk = DR({
+        heading: Rk,
+        pitch: jk
+      }), Uk = bR(Rk), Ak = KR(yk, Uk), Ck = QR + wR + 2, Ek = YR.flatMap((kk => [1, -1].map((Rk => {
+        const jk = qR(kk.direction, Rk);
         return {
-          ...ee,
-          sign: Pe,
-          direction: Ne,
-          endX: Re + ZP(Ne, Qe) * qP,
-          endY: Re - ZP(Ne, xe) * qP,
-          depth: ZP(Ne, se)
+          ...kk,
+          sign: Rk,
+          direction: jk,
+          endX: Ck + nR(jk, Uk) * QR,
+          endY: Ck - nR(jk, Ak) * QR,
+          depth: nR(jk, yk)
         }
-      })))).sort(((ee, Pe) => Pe.depth - ee.depth));
-      return (0, oe.jsxs)("svg", {
+      })))).sort(((kk, Rk) => Rk.depth - kk.depth));
+      return (0, ik.jsxs)("svg", {
         className: "StudioHeatmap3DGizmo",
-        width: 2 * Re,
-        height: 2 * Re,
+        width: 2 * Ck,
+        height: 2 * Ck,
         "aria-hidden": !0,
-        onPointerDown: ee => {
-          var Pe, Ne;
-          ee.currentTarget.setPointerCapture(ee.pointerId);
-          const Me = ee.target,
-            qe = Me.getAttribute("data-end");
-          le.current = {
-            pointerId: ee.pointerId,
-            x: ee.clientX,
-            y: ee.clientY,
+        onPointerDown: kk => {
+          var Rk, jk;
+          kk.currentTarget.setPointerCapture(kk.pointerId);
+          const rk = kk.target,
+            Yk = rk.getAttribute("data-end");
+          ck.current = {
+            pointerId: kk.pointerId,
+            x: kk.clientX,
+            y: kk.clientY,
             travel: 0,
-            side: null === qe ? null : null !== (Pe = null === (Ne = Le[Number(qe)]) || void 0 === Ne ? void 0 : Ne.direction) && void 0 !== Pe ? Pe : null,
-            isOnMiddle: Me.hasAttribute("data-middle")
+            side: null === Yk ? null : null !== (Rk = null === (jk = Ek[Number(Yk)]) || void 0 === jk ? void 0 : jk.direction) && void 0 !== Rk ? Rk : null,
+            isOnMiddle: rk.hasAttribute("data-middle")
           }
         },
-        onPointerMove: ee => {
-          const Pe = le.current;
-          if (null === Pe || Pe.pointerId !== ee.pointerId) return;
-          const Ne = ee.clientX - Pe.x,
-            Me = ee.clientY - Pe.y;
-          Pe.x = ee.clientX, Pe.y = ee.clientY, Pe.travel += Math.abs(Ne) + Math.abs(Me), Pe.travel >= lP && ye(Ne, Me)
+        onPointerMove: kk => {
+          const Rk = ck.current;
+          if (null === Rk || Rk.pointerId !== kk.pointerId) return;
+          const jk = kk.clientX - Rk.x,
+            rk = kk.clientY - Rk.y;
+          Rk.x = kk.clientX, Rk.y = kk.clientY, Rk.travel += Math.abs(jk) + Math.abs(rk), Rk.travel >= yR && Qk(jk, rk)
         },
-        onPointerUp: ee => {
-          const Pe = le.current;
-          le.current = null, null === Pe || Pe.pointerId !== ee.pointerId || Pe.travel >= lP || (null !== Pe.side ? qe(Pe.side) : Pe.isOnMiddle && Ye())
+        onPointerUp: kk => {
+          const Rk = ck.current;
+          ck.current = null, null === Rk || Rk.pointerId !== kk.pointerId || Rk.travel >= yR || (null !== Rk.side ? Yk(Rk.side) : Rk.isOnMiddle && wk())
         },
         onPointerCancel: () => {
-          le.current = null
+          ck.current = null
         },
-        children: [Le.map(((ee, Pe) => {
-          const Ne = ee.sign > 0;
-          return (0, oe.jsxs)("g", {
-            children: [(0, oe.jsx)("line", {
-              x1: Re,
-              y1: Re,
-              x2: ee.endX,
-              y2: ee.endY,
-              stroke: ee.colour,
-              strokeOpacity: Ne ? 1 : .5,
+        children: [Ek.map(((kk, Rk) => {
+          const jk = kk.sign > 0;
+          return (0, ik.jsxs)("g", {
+            children: [(0, ik.jsx)("line", {
+              x1: Ck,
+              y1: Ck,
+              x2: kk.endX,
+              y2: kk.endY,
+              stroke: kk.colour,
+              strokeOpacity: jk ? 1 : .5,
               strokeWidth: 2,
               strokeLinecap: "round"
-            }), (0, oe.jsx)("circle", {
+            }), (0, ik.jsx)("circle", {
               className: "StudioHeatmap3DGizmoEnd",
-              "data-end": Pe,
-              cx: ee.endX,
-              cy: ee.endY,
-              r: Ne ? yP : yP - 1,
-              fill: ee.colour,
-              fillOpacity: Ne ? 1 : .3,
-              stroke: ee.colour,
-              strokeWidth: Ne ? 0 : 1.5,
-              children: (0, oe.jsx)("title", {
-                children: `${te("View from")} ${Ne?"+":"\u2212"}${ee.name}`
+              "data-end": Rk,
+              cx: kk.endX,
+              cy: kk.endY,
+              r: jk ? wR : wR - 1,
+              fill: kk.colour,
+              fillOpacity: jk ? 1 : .3,
+              stroke: kk.colour,
+              strokeWidth: jk ? 0 : 1.5,
+              children: (0, ik.jsx)("title", {
+                children: `${Tk("View from")} ${jk?"+":"\u2212"}${kk.name}`
               })
-            }), Ne && (0, oe.jsx)("text", {
+            }), jk && (0, ik.jsx)("text", {
               pointerEvents: "none",
-              x: ee.endX,
-              y: ee.endY,
+              x: kk.endX,
+              y: kk.endY,
               fill: "#151515",
               fontSize: 9,
               fontWeight: "bold",
               textAnchor: "middle",
               dominantBaseline: "central",
-              children: ee.name
+              children: kk.name
             })]
-          }, `${Ne?"+":"-"}${ee.name}`)
-        })), (0, oe.jsx)("circle", {
+          }, `${jk?"+":"-"}${kk.name}`)
+        })), (0, ik.jsx)("circle", {
           className: "StudioHeatmap3DGizmoEnd",
           "data-middle": !0,
-          cx: Re,
-          cy: Re,
-          r: YP,
+          cx: Ck,
+          cy: Ck,
+          r: TR,
           fill: "#d0d0d0",
           fillOpacity: .85,
-          children: (0, oe.jsx)("title", {
-            children: te("View from the opposite side")
+          children: (0, ik.jsx)("title", {
+            children: Tk("View from the opposite side")
           })
         })]
       })
     }
 
-    function xP(ee) {
-      var Pe, Ne, Me;
+    function CR(kk) {
+      var Rk, jk, rk;
       const {
-        chunkGridOrigin: qe,
-        camera: ye
-      } = ee;
-      if (null === qe) return;
-      const Ye = [ye.position.x, ye.position.y, ye.position.z],
-        te = [0, 2].map((ee => Math.floor((Ye[ee] + qe[ee]) / De.d.ix))),
-        le = ee.chunkGridCentre;
-      if (null !== le && le.every(((ee, Pe) => ee === te[Pe]))) return;
-      const xe = null === (Pe = null === (Ne = ee.chunkGrid) || void 0 === Ne ? void 0 : Ne.isVisible) || void 0 === Pe || Pe;
-      null === (Me = ee.chunkGrid) || void 0 === Me || Me.dispose();
-      const [Re, Le] = [0, 2].map(((ee, Pe) => {
-        const Ne = [];
-        for (let Me = te[Pe] - Oe; Me <= te[Pe] + Oe + 1; Me++) Ne.push(Me * De.d.ix - qe[ee]);
-        return Ne
-      })), me = -qe[1], he = [];
-      for (const se of Le) he.push([new Qe.k(Re[0], me, se), new Qe.k(Re[Re.length - 1], me, se)]);
-      for (const se of Re) he.push([new Qe.k(se, me, Le[0]), new Qe.k(se, me, Le[Le.length - 1])]);
-      const ue = je("Heatmap3DChunkGrid", {
-        lines: he
-      }, ee.AN);
-      ue.color = new se.d(.45, .6, .78), ue.pU = !1, ue.isVisible = xe, ee.chunkGrid = ue, ee.chunkGridCentre = te, ee.needsRender = !0
+        chunkGridOrigin: Yk,
+        camera: Qk
+      } = kk;
+      if (null === Yk) return;
+      const wk = [Qk.position.x, Qk.position.y, Qk.position.z],
+        Tk = [0, 2].map((kk => Math.floor((wk[kk] + Yk[kk]) / Fk.e.zA))),
+        ck = kk.chunkGridCentre;
+      if (null !== ck && ck.every(((kk, Rk) => kk === Tk[Rk]))) return;
+      const Ak = null === (Rk = null === (jk = kk.chunkGrid) || void 0 === jk ? void 0 : jk.isVisible) || void 0 === Rk || Rk;
+      null === (rk = kk.chunkGrid) || void 0 === rk || rk.dispose();
+      const [Ck, Ek] = [0, 2].map(((kk, Rk) => {
+        const jk = [];
+        for (let rk = Tk[Rk] - Wk; rk <= Tk[Rk] + Wk + 1; rk++) jk.push(rk * Fk.e.zA - Yk[kk]);
+        return jk
+      })), Gk = -Yk[1], Lk = [];
+      for (const yk of Ek) Lk.push([new Uk.j(Ck[0], Gk, yk), new Uk.j(Ck[Ck.length - 1], Gk, yk)]);
+      for (const yk of Ck) Lk.push([new Uk.j(yk, Gk, Ek[0]), new Uk.j(yk, Gk, Ek[Ek.length - 1])]);
+      const Dk = nk("Heatmap3DChunkGrid", {
+        lines: Lk
+      }, kk.OR);
+      Dk.color = new yk.d(.45, .6, .78), Dk.fN = !1, Dk.isVisible = Ak, kk.chunkGrid = Dk, kk.chunkGridCentre = Tk, kk.needsRender = !0
     }
 
-    function RP(ee, Pe, Ne, Me) {
-      ee.IU("matrix", function(ee, Pe) {
-        const Ne = new Float32Array(16 * Pe);
-        for (let Me = 0; Me < Pe; Me++) {
-          const Pe = 16 * Me;
-          Ne[Pe] = 1, Ne[Pe + 5] = 1, Ne[Pe + 10] = 1, Ne[Pe + 12] = ee[3 * Me], Ne[Pe + 13] = ee[3 * Me + 1], Ne[Pe + 14] = ee[3 * Me + 2], Ne[Pe + 15] = 1
+    function ER(kk, Rk, jk, rk) {
+      kk.mN("matrix", function(kk, Rk) {
+        const jk = new Float32Array(16 * Rk);
+        for (let rk = 0; rk < Rk; rk++) {
+          const Rk = 16 * rk;
+          jk[Rk] = 1, jk[Rk + 5] = 1, jk[Rk + 10] = 1, jk[Rk + 12] = kk[3 * rk], jk[Rk + 13] = kk[3 * rk + 1], jk[Rk + 14] = kk[3 * rk + 2], jk[Rk + 15] = 1
         }
-        return Ne
-      }(Pe, Me), 16, !0), ee.IU("color", Ne, 4, !0), ee.isVisible = Me > 0
+        return jk
+      }(Rk, rk), 16, !0), kk.mN("color", jk, 4, !0), kk.isVisible = rk > 0
     }
 
-    function LP(ee) {
+    function GR(kk) {
       const {
-        camera: Pe,
-        translucent: Ne
-      } = ee, Me = [Pe.position.x, Pe.position.y, Pe.position.z], qe = ee.translucentSortedFrom;
-      if (null !== qe && Math.hypot(Me[0] - qe[0], Me[1] - qe[1], Me[2] - qe[2]) < ie) return;
-      ee.translucentSortedFrom = Me;
-      const ye = new Float64Array(Ne.count),
-        Ye = new Uint32Array(Ne.count);
-      for (let se = 0; se < Ne.count; se++) {
-        const ee = Ne.PL[3 * se] - Me[0],
-          Pe = Ne.PL[3 * se + 1] - Me[1],
-          qe = Ne.PL[3 * se + 2] - Me[2];
-        ye[se] = ee * ee + Pe * Pe + qe * qe, Ye[se] = se
+        camera: Rk,
+        translucent: jk
+      } = kk, rk = [Rk.position.x, Rk.position.y, Rk.position.z], Yk = kk.translucentSortedFrom;
+      if (null !== Yk && Math.hypot(rk[0] - Yk[0], rk[1] - Yk[1], rk[2] - Yk[2]) < ek) return;
+      kk.translucentSortedFrom = rk;
+      const Qk = new Float64Array(jk.count),
+        wk = new Uint32Array(jk.count);
+      for (let yk = 0; yk < jk.count; yk++) {
+        const kk = jk.EE[3 * yk] - rk[0],
+          Rk = jk.EE[3 * yk + 1] - rk[1],
+          Yk = jk.EE[3 * yk + 2] - rk[2];
+        Qk[yk] = kk * kk + Rk * Rk + Yk * Yk, wk[yk] = yk
       }
-      Ye.sort(((ee, Pe) => ye[Pe] - ye[ee]));
-      const te = new Float32Array(3 * Ne.count),
-        le = new Float32Array(4 * Ne.count);
-      Ye.forEach(((ee, Pe) => {
-        te.set(Ne.PL.subarray(3 * ee, 3 * ee + 3), 3 * Pe), le.set(Ne.colours.subarray(4 * ee, 4 * ee + 4), 4 * Pe)
-      })), RP(ee.translucentCells, te, le, Ne.count), ee.needsRender = !0
+      wk.sort(((kk, Rk) => Qk[Rk] - Qk[kk]));
+      const Tk = new Float32Array(3 * jk.count),
+        ck = new Float32Array(4 * jk.count);
+      wk.forEach(((kk, Rk) => {
+        Tk.set(jk.EE.subarray(3 * kk, 3 * kk + 3), 3 * Rk), ck.set(jk.colours.subarray(4 * kk, 4 * kk + 4), 4 * Rk)
+      })), ER(kk.translucentCells, Tk, ck, jk.count), kk.needsRender = !0
     }
 
-    function mP(ee, Pe) {
-      const Ne = (Ne, Me, qe) => new Qe.k(0 === Ne ? ee[0] : Pe[0], 0 === Me ? ee[1] : Pe[1], 0 === qe ? ee[2] : Pe[2]),
-        Me = [];
-      for (const qe of [0, 1])
-        for (const ee of [0, 1]) Me.push([Ne(0, qe, ee), Ne(1, qe, ee)], [Ne(qe, 0, ee), Ne(qe, 1, ee)], [Ne(qe, ee, 0), Ne(qe, ee, 1)]);
-      return Me
+    function LR(kk, Rk) {
+      const jk = (jk, rk, Yk) => new Uk.j(0 === jk ? kk[0] : Rk[0], 0 === rk ? kk[1] : Rk[1], 0 === Yk ? kk[2] : Rk[2]),
+        rk = [];
+      for (const Yk of [0, 1])
+        for (const kk of [0, 1]) rk.push([jk(0, Yk, kk), jk(1, Yk, kk)], [jk(Yk, 0, kk), jk(Yk, 1, kk)], [jk(Yk, kk, 0), jk(Yk, kk, 1)]);
+      return rk
     }
 
-    function hP(ee) {
-      return [Math.sin(ee.heading) * Math.cos(ee.pitch), -Math.sin(ee.pitch), Math.cos(ee.heading) * Math.cos(ee.pitch)]
+    function DR(kk) {
+      return [Math.sin(kk.heading) * Math.cos(kk.pitch), -Math.sin(kk.pitch), Math.cos(kk.heading) * Math.cos(kk.pitch)]
     }
 
-    function uP(ee) {
-      return [Math.cos(ee), 0, -Math.sin(ee)]
+    function bR(kk) {
+      return [Math.cos(kk), 0, -Math.sin(kk)]
     }
 
-    function HP(ee, Pe, Ne) {
-      let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
-        heading: eP,
-        pitch: PP
+    function BR(kk, Rk, jk) {
+      let rk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
+        heading: RR,
+        pitch: jR
       };
-      const qe = [ee.max[0] - ee.min[0], ee.max[1] - ee.min[1], ee.max[2] - ee.min[2]],
-        ye = hP(Me),
-        Ye = uP(Me.heading),
-        te = jP(ye, Ye),
-        le = Math.tan(Ne / 2),
-        se = le * Pe;
-      let Qe = 1;
-      for (const xe of [-qe[0] / 2, qe[0] / 2])
-        for (const ee of [-qe[1] / 2, qe[1] / 2])
-          for (const Pe of [-qe[2] / 2, qe[2] / 2]) {
-            const Ne = [xe, ee, Pe],
-              Me = ZP(Ne, ye);
-            Qe = Math.max(Qe, Math.abs(ZP(Ne, Ye)) / se - Me, Math.abs(ZP(Ne, te)) / le - Me)
+      const Yk = [kk.max[0] - kk.min[0], kk.max[1] - kk.min[1], kk.max[2] - kk.min[2]],
+        Qk = DR(rk),
+        wk = bR(rk.heading),
+        Tk = KR(Qk, wk),
+        ck = Math.tan(jk / 2),
+        yk = ck * Rk;
+      let Uk = 1;
+      for (const Ak of [-Yk[0] / 2, Yk[0] / 2])
+        for (const kk of [-Yk[1] / 2, Yk[1] / 2])
+          for (const Rk of [-Yk[2] / 2, Yk[2] / 2]) {
+            const jk = [Ak, kk, Rk],
+              rk = nR(jk, Qk);
+            Uk = Math.max(Uk, Math.abs(nR(jk, wk)) / yk - rk, Math.abs(nR(jk, Tk)) / ck - rk)
           }
       return {
-        position: FP([ee.min[0] + qe[0] / 2, ee.min[1] + qe[1] / 2, ee.min[2] + qe[2] / 2], SP(ye, -Qe * NP)),
-        heading: Me.heading,
-        pitch: Me.pitch
+        position: SR([kk.min[0] + Yk[0] / 2, kk.min[1] + Yk[1] / 2, kk.min[2] + Yk[2] / 2], qR(Qk, -Uk * rR)),
+        heading: rk.heading,
+        pitch: rk.pitch
       }
     }
 
-    function XP(ee, Pe, Ne) {
-      const Me = VP(ee),
-        qe = VP(Ne),
-        ye = FP(ee.position, SP(Pe, -1)),
-        Ye = [0, 1, 2].reduce(((ee, Pe) => FP(ee, SP(qe[Pe], ZP(ye, Me[Pe])))), [0, 0, 0]);
+    function IR(kk, Rk, jk) {
+      const rk = lR(kk),
+        Yk = lR(jk),
+        Qk = SR(kk.position, qR(Rk, -1)),
+        wk = [0, 1, 2].reduce(((kk, Rk) => SR(kk, qR(Yk[Rk], nR(Qk, rk[Rk])))), [0, 0, 0]);
       return {
-        position: FP(Pe, Ye),
-        heading: Ne.heading,
-        pitch: Ne.pitch
+        position: SR(Rk, wk),
+        heading: jk.heading,
+        pitch: jk.pitch
       }
     }
 
-    function dP(ee) {
-      return SP(FP(ee.min, ee.max), .5)
+    function dR(kk) {
+      return qR(SR(kk.min, kk.max), .5)
     }
 
-    function VP(ee) {
-      const Pe = hP(ee),
-        Ne = uP(ee.heading);
-      return [Pe, Ne, jP(Pe, Ne)]
+    function lR(kk) {
+      const Rk = DR(kk),
+        jk = bR(kk.heading);
+      return [Rk, jk, KR(Rk, jk)]
     }
 
-    function FP(ee, Pe) {
-      return [ee[0] + Pe[0], ee[1] + Pe[1], ee[2] + Pe[2]]
+    function SR(kk, Rk) {
+      return [kk[0] + Rk[0], kk[1] + Rk[1], kk[2] + Rk[2]]
     }
 
-    function SP(ee, Pe) {
-      return [ee[0] * Pe, ee[1] * Pe, ee[2] * Pe]
+    function qR(kk, Rk) {
+      return [kk[0] * Rk, kk[1] * Rk, kk[2] * Rk]
     }
 
-    function ZP(ee, Pe) {
-      return ee[0] * Pe[0] + ee[1] * Pe[1] + ee[2] * Pe[2]
+    function nR(kk, Rk) {
+      return kk[0] * Rk[0] + kk[1] * Rk[1] + kk[2] * Rk[2]
     }
 
-    function jP(ee, Pe) {
-      return [ee[1] * Pe[2] - ee[2] * Pe[1], ee[2] * Pe[0] - ee[0] * Pe[2], ee[0] * Pe[1] - ee[1] * Pe[0]]
-    }
-  },
-  42040: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      A: () => le,
-      D: () => Qe,
-      c: () => Me,
-      d: () => qe,
-      h: () => Re,
-      j: () => xe,
-      n: () => te,
-      r: () => me,
-      u: () => he,
-      x: () => se
-    });
-    const Me = Math.PI / 2 - .001,
-      qe = .0066 * Math.PI / 180,
-      ye = 2 * Math.PI,
-      Ye = 1e-9;
-
-    function te(ee, Pe) {
-      Pe.heading = ee.heading, Pe.pitch = ee.pitch
-    }
-
-    function le(ee, Pe) {
-      const Ne = Pe - ee;
-      return Ne - ye * Math.floor((Ne + Math.PI) / ye)
-    }
-
-    function se(ee) {
-      if (!Number.isFinite(ee)) return ee;
-      const Pe = ee - ye * Math.floor(ee / ye);
-      return Pe < ye ? Pe : 0
-    }
-
-    function Qe(ee, Pe) {
-      return ee + le(ee, Pe)
-    }
-
-    function xe(ee) {
-      return Math.max(-Me, Math.min(Me, ee))
-    }
-
-    function Re(ee, Pe, Ne) {
-      const Me = Math.cos(Pe);
-      return Ne[0] = Me * Math.sin(ee), Ne[1] = -Math.sin(Pe), Ne[2] = Me * Math.cos(ee), Ne
-    }
-
-    function Le(ee, Pe, Ne, Me) {
-      const qe = Math.sqrt(ee * ee + Ne * Ne);
-      return qe < Ye && Math.abs(Pe) < Ye || (qe >= Ye && (Me.heading = Math.atan2(ee, Ne)), Me.pitch = xe(Math.atan2(-Pe, qe) + 0)), Me
-    }
-
-    function me(ee, Pe) {
-      return Le(ee[0], ee[1], ee[2], Pe)
-    }
-
-    function he(ee, Pe, Ne) {
-      return Le(Pe[0] - ee[0], Pe[1] - ee[1], Pe[2] - ee[2], Ne)
+    function KR(kk, Rk) {
+      return [kk[1] * Rk[2] - kk[2] * Rk[1], kk[2] * Rk[0] - kk[0] * Rk[2], kk[0] * Rk[1] - kk[1] * Rk[0]]
     }
   },
-  43584: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Ye
+  42283: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      D: () => ck,
+      F: () => Uk,
+      e: () => rk,
+      g: () => Yk,
+      j: () => Ck,
+      l: () => Ak,
+      o: () => Tk,
+      s: () => Gk,
+      v: () => Lk,
+      z: () => yk
     });
-    var Me = Ne(4223),
-      qe = Ne(4231);
+    const rk = Math.PI / 2 - .001,
+      Yk = .0066 * Math.PI / 180,
+      Qk = 2 * Math.PI,
+      wk = 1e-9;
 
-    function ye() {
+    function Tk(kk, Rk) {
+      Rk.heading = kk.heading, Rk.pitch = kk.pitch
+    }
+
+    function ck(kk, Rk) {
+      const jk = Rk - kk;
+      return jk - Qk * Math.floor((jk + Math.PI) / Qk)
+    }
+
+    function yk(kk) {
+      if (!Number.isFinite(kk)) return kk;
+      const Rk = kk - Qk * Math.floor(kk / Qk);
+      return Rk < Qk ? Rk : 0
+    }
+
+    function Uk(kk, Rk) {
+      return kk + ck(kk, Rk)
+    }
+
+    function Ak(kk) {
+      return Math.max(-rk, Math.min(rk, kk))
+    }
+
+    function Ck(kk, Rk, jk) {
+      const rk = Math.cos(Rk);
+      return jk[0] = rk * Math.sin(kk), jk[1] = -Math.sin(Rk), jk[2] = rk * Math.cos(kk), jk
+    }
+
+    function Ek(kk, Rk, jk, rk) {
+      const Yk = Math.sqrt(kk * kk + jk * jk);
+      return Yk < wk && Math.abs(Rk) < wk || (Yk >= wk && (rk.heading = Math.atan2(kk, jk)), rk.pitch = Ak(Math.atan2(-Rk, Yk) + 0)), rk
+    }
+
+    function Gk(kk, Rk) {
+      return Ek(kk[0], kk[1], kk[2], Rk)
+    }
+
+    function Lk(kk, Rk, jk) {
+      return Ek(Rk[0] - kk[0], Rk[1] - kk[1], Rk[2] - kk[2], jk)
+    }
+  },
+  43772: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => wk
+    });
+    var rk = jk(4281),
+      Yk = jk(4290);
+
+    function Qk() {
       document.pointerLockElement && document.exitPointerLock()
     }
 
-    function Ye() {
-      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ye;
-      (0, qe.t)(Me.g.PointerLock, Me.i.Releasing, 0, 0, 0), ee()
+    function wk() {
+      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Qk;
+      (0, Yk.t)(rk.j.PointerLock, rk.m.Releasing, 0, 0, 0), kk()
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

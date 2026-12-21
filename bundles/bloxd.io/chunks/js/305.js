@@ -1,116 +1,116 @@
 export const id = 305;
 export const ids = [303, 305];
 export const modules = {
-  44112: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      GameAchievementsPanel: () => Je,
-      default: () => De
+  44310: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      GameAchievementsPanel: () => Hk,
+      default: () => Fk
     });
-    Ne(41603);
-    var Me = Ne(64),
-      qe = Ne(1373),
-      ye = Ne.n(qe),
-      Ye = Ne(1341),
-      te = Ne(38434),
-      le = Ne(44120),
-      se = Ne(1535),
-      Qe = Ne(44114),
-      xe = Ne(1623),
-      Re = Ne(1974),
-      Le = Ne(1874),
-      me = Ne(44133),
-      he = Ne(44157),
-      ue = (Ne(44164), Ne(4456)),
-      He = Ne(38421),
-      Xe = Ne(44173),
-      de = Ne(44180),
-      Ve = Ne(44197),
-      Fe = Ne(41614),
-      Se = Ne(1411);
+    jk(41814);
+    var rk = jk(76),
+      Yk = jk(1383),
+      Qk = jk.n(Yk),
+      wk = jk(1356),
+      Tk = jk(38636),
+      ck = jk(44335),
+      yk = jk(1528),
+      Uk = jk(44318),
+      Ak = jk(1606),
+      Ck = jk(1970),
+      Ek = jk(1867),
+      Gk = jk(44342),
+      Lk = jk(44364),
+      Dk = (jk(44370), jk(4490)),
+      bk = jk(38625),
+      Bk = jk(44372),
+      Ik = jk(44375),
+      dk = jk(44392),
+      lk = jk(41826),
+      Sk = jk(1413);
 
-    function Ze(ee) {
+    function qk(kk) {
       let {
-        view: Pe,
-        className: Ne
-      } = ee;
+        view: Rk,
+        className: jk
+      } = kk;
       const {
-        t: Me
-      } = (0, se.D)(), qe = (0, Fe.r)(Me, Pe);
-      return null !== qe && (0, Se.jsx)("span", {
-        className: ye()("AchievementProgressNote", Ne),
-        title: Me("achievements:progressLimitDetail"),
-        children: qe
+        t: rk
+      } = (0, yk.D)(), Yk = (0, lk.s)(rk, Rk);
+      return null !== Yk && (0, Sk.jsx)("span", {
+        className: Qk()("AchievementProgressNote", jk),
+        title: rk("achievements:progressLimitDetail"),
+        children: Yk
       })
     }
-    var je = Ne(44193);
+    var nk = jk(44390);
 
-    function Ke(ee) {
+    function Kk(kk) {
       let {
-        view: Pe,
-        context: Ne
-      } = ee;
+        view: Rk,
+        context: jk
+      } = kk;
       const {
-        t: Me,
-        selectedLanguage: qe
-      } = (0, se.D)(), Ye = null === Pe.unlockedAt, te = (0, Fe.i)(Me, Pe), le = Ye || Pe.toClaim ? (0, Fe.O)(Me, qe.code, Pe.xp) : null, Qe = Ne.rarities.get(Pe.key), Re = (0, de.m)(Me, qe.code, Pe, Date.now()), me = null === Ne.claims && Pe.scope !== ue.ob ? Me("achievements:claimIn", {
-        game: (0, Fe.w)(Me, Pe.scope)
-      }) : Me("achievements:toClaimTag");
-      return (0, Se.jsxs)(xe.e, {
+        t: rk,
+        selectedLanguage: Yk
+      } = (0, yk.D)(), wk = null === Rk.unlockedAt, Tk = (0, lk.n)(rk, Rk), ck = wk || Rk.toClaim ? (0, lk.N)(rk, Yk.code, Rk.xp) : null, Uk = jk.rarities.get(Rk.key), Ck = (0, Ik.l)(rk, Yk.code, Rk, Date.now()), Gk = null === jk.claims && Rk.scope !== Dk.V ? rk("achievements:claimIn", {
+        game: (0, lk.v)(rk, Rk.scope)
+      }) : rk("achievements:toClaimTag");
+      return (0, Sk.jsxs)(Ak.b, {
         level: 2,
-        surface: Ye ? "panel" : "card",
-        className: ye()("AchievementRow", (0, Xe.d)(Pe.difficulty), {
-          Locked: Ye
+        surface: wk ? "panel" : "card",
+        className: Qk()("AchievementRow", (0, Bk.g)(Rk.difficulty), {
+          Locked: wk
         }),
-        children: [(0, Se.jsx)(He.e, {
+        children: [(0, Sk.jsx)(bk.c, {
           className: "AchievementRowIcon",
-          scope: Pe.scope,
-          id: Pe.id,
-          locked: Ye,
-          hidden: Pe.hidden
-        }), (0, Se.jsxs)("div", {
+          scope: Rk.scope,
+          id: Rk.id,
+          locked: wk,
+          hidden: Rk.hidden
+        }), (0, Sk.jsxs)("div", {
           className: "AchievementRowBody",
-          children: [(0, Se.jsxs)("div", {
+          children: [(0, Sk.jsxs)("div", {
             className: "AchievementRowHeading",
-            children: [(0, Se.jsxs)("span", {
+            children: [(0, Sk.jsxs)("span", {
               className: "AchievementRowTitle",
-              children: [(0, Fe.H)(Me, Pe), Pe.tier && (0, Se.jsx)("span", {
+              children: [(0, lk.C)(rk, Rk), Rk.tier && (0, Sk.jsx)("span", {
                 className: "AchievementRowTier",
-                title: (0, Fe.A)(Me, Pe.tier),
-                children: `${(0,je.D)(Pe.tier.index)}/${(0,je.D)(Pe.tier.count)}`
+                title: (0, lk.x)(rk, Rk.tier),
+                children: `${(0,nk.w)(Rk.tier.index)}/${(0,nk.w)(Rk.tier.count)}`
               })]
-            }), null !== le && (0, Se.jsx)("span", {
+            }), null !== ck && (0, Sk.jsx)("span", {
               className: "AchievementRowXp",
-              children: le
-            }), (0, Se.jsx)(Xe.b, {
-              difficulty: Pe.difficulty
+              children: ck
+            }), (0, Sk.jsx)(Bk.c, {
+              difficulty: Rk.difficulty
             })]
-          }), te && (0, Se.jsx)("span", {
+          }), Tk && (0, Sk.jsx)("span", {
             className: "AchievementRowDescription",
-            children: te
-          }), (0, Se.jsx)(Ze, {
-            view: Pe
-          }), (0, Se.jsxs)("div", {
+            children: Tk
+          }), (0, Sk.jsx)(qk, {
+            view: Rk
+          }), (0, Sk.jsxs)("div", {
             className: "AchievementRowMeta",
-            children: [Pe.progress && (0, Se.jsx)(he.b, {
-              value: Pe.progress.value,
-              target: Pe.progress.target
-            }), !Ye && (0, Se.jsx)("span", {
-              children: Me("achievements:unlockedOn", {
-                date: (0, Fe.d)(qe.code, Pe.unlockedAt)
+            children: [Rk.progress && (0, Sk.jsx)(Lk.c, {
+              value: Rk.progress.value,
+              target: Rk.progress.target
+            }), !wk && (0, Sk.jsx)("span", {
+              children: rk("achievements:unlockedOn", {
+                date: (0, lk.e)(Yk.code, Rk.unlockedAt)
               })
-            }), Pe.toClaim && (0, Se.jsx)("span", {
+            }), Rk.toClaim && (0, Sk.jsx)("span", {
               className: "AchievementRowToClaim",
-              children: me
-            }), null !== Re && (0, Se.jsx)("span", {
-              children: Re
-            }), Qe && (0, Se.jsx)(Ve.c, {
-              rarity: Qe
-            }), null !== Pe.companion && (0, Se.jsxs)("span", {
+              children: Gk
+            }), null !== Ck && (0, Sk.jsx)("span", {
+              children: Ck
+            }), Uk && (0, Sk.jsx)(dk.e, {
+              rarity: Uk
+            }), null !== Rk.companion && (0, Sk.jsxs)("span", {
               className: "AchievementRowCompanion",
-              children: [(0, Se.jsx)(Le.b, {
+              children: [(0, Sk.jsx)(Ek.e, {
                 name: "user-group"
-              }), Me("achievements:earnedWith", {
-                name: Pe.companion
+              }), rk("achievements:earnedWith", {
+                name: Rk.companion
               })]
             })]
           })]
@@ -118,153 +118,153 @@ export const modules = {
       })
     }
 
-    function ze(ee) {
+    function ak(kk) {
       let {
-        secrets: Pe
-      } = ee;
+        secrets: Rk
+      } = kk;
       const {
-        t: Ne,
-        selectedLanguage: Me
-      } = (0, se.D)();
-      return (0, Se.jsxs)(xe.e, {
+        t: jk,
+        selectedLanguage: rk
+      } = (0, yk.D)();
+      return (0, Sk.jsxs)(Ak.b, {
         level: 2,
         surface: "panel",
         className: "AchievementRow Locked AchievementSecretsRow",
-        children: [(0, Se.jsx)(He.e, {
+        children: [(0, Sk.jsx)(bk.c, {
           className: "AchievementRowIcon",
-          scope: Pe[0].scope,
-          id: Pe[0].id,
+          scope: Rk[0].scope,
+          id: Rk[0].id,
           locked: !0,
           hidden: !0
-        }), (0, Se.jsxs)("div", {
+        }), (0, Sk.jsxs)("div", {
           className: "AchievementRowBody",
-          children: [(0, Se.jsx)("span", {
+          children: [(0, Sk.jsx)("span", {
             className: "AchievementRowTitle",
-            children: 1 === Pe.length ? Ne("achievements:secretCountOne") : Ne("achievements:secretCountMany", {
-              count: Pe.length.toLocaleString(Me.code)
+            children: 1 === Rk.length ? jk("achievements:secretCountOne") : jk("achievements:secretCountMany", {
+              count: Rk.length.toLocaleString(rk.code)
             })
-          }), (0, je.l)(Pe).map((ee => {
-            let [Pe, qe] = ee;
-            return (0, Se.jsx)("span", {
+          }), (0, nk.l)(Rk).map((kk => {
+            let [Rk, Yk] = kk;
+            return (0, Sk.jsx)("span", {
               className: "AchievementRowDescription",
-              children: 1 === qe ? Ne("achievements:secretHint", {
-                hint: Pe
-              }) : Ne("achievements:secretHintShared", {
-                hint: Pe,
-                count: qe.toLocaleString(Me.code)
+              children: 1 === Yk ? jk("achievements:secretHint", {
+                hint: Rk
+              }) : jk("achievements:secretHintShared", {
+                hint: Rk,
+                count: Yk.toLocaleString(rk.code)
               })
-            }, Pe)
+            }, Rk)
           }))]
         })]
       })
     }
-    var We = Ne(41622);
-    const ke = 6;
+    var pk = jk(41837);
+    const zk = 6;
 
-    function De(ee) {
-      var Pe;
+    function Fk(kk) {
+      var Rk;
       let {
-        gameNameWithVariation: Ne,
-        inEventPanel: Me
-      } = ee;
-      const qe = function(ee) {
-          var Pe;
-          return null !== (Pe = te.c.getAchievementSetsForGame((0, Ye.e)(ee, !0))[0]) && void 0 !== Pe ? Pe : null
-        }(Ne),
-        ye = (0, We.h)(qe && {
-          achScope: qe.scope
+        gameNameWithVariation: jk,
+        inEventPanel: rk
+      } = kk;
+      const Yk = function(kk) {
+          var Rk;
+          return null !== (Rk = Tk.f.getAchievementSetsForGame((0, wk.g)(kk, !0))[0]) && void 0 !== Rk ? Rk : null
+        }(jk),
+        Qk = (0, pk.e)(Yk && {
+          achScope: Yk.scope
         }),
-        se = "loaded" === ye.status ? ye.response : null;
-      return qe && null !== (null === se || void 0 === se ? void 0 : se.achView) && (0, le.k)(null !== (Pe = null === se || void 0 === se ? void 0 : se.achReleasedScopes) && void 0 !== Pe ? Pe : le.e.releasedSets, qe.scope) ? (0, Se.jsx)(Je, {
-        set: qe,
-        response: se,
-        inEventPanel: Me
+        yk = "loaded" === Qk.status ? Qk.response : null;
+      return Yk && null !== (null === yk || void 0 === yk ? void 0 : yk.achView) && (0, ck.g)(null !== (Rk = null === yk || void 0 === yk ? void 0 : yk.achReleasedScopes) && void 0 !== Rk ? Rk : ck.e.releasedSets, Yk.scope) ? (0, Sk.jsx)(Hk, {
+        set: Yk,
+        response: yk,
+        inEventPanel: rk
       }) : null
     }
 
-    function Je(ee) {
+    function Hk(kk) {
       let {
-        set: Pe,
-        response: Ne,
-        inEventPanel: qe
-      } = ee;
+        set: Rk,
+        response: jk,
+        inEventPanel: Yk
+      } = kk;
       const {
-        t: Ye,
-        selectedLanguage: te
-      } = (0, se.D)(), [ue, He] = (0, Me.useState)(!1), Xe = (0, Me.useMemo)((() => function(ee) {
-        var Pe, Ne, Me, qe, ye, Ye, te, se;
-        return (0, Qe.c)({
-          hasRecord: null !== ee,
-          releasedScopes: null !== (Pe = null === ee || void 0 === ee ? void 0 : ee.achReleasedScopes) && void 0 !== Pe ? Pe : le.e.releasedSets,
+        t: wk,
+        selectedLanguage: Tk
+      } = (0, yk.D)(), [Dk, bk] = (0, rk.useState)(!1), Bk = (0, rk.useMemo)((() => function(kk) {
+        var Rk, jk, rk, Yk, Qk, wk, Tk, yk;
+        return (0, Uk.d)({
+          hasRecord: null !== kk,
+          releasedScopes: null !== (Rk = null === kk || void 0 === kk ? void 0 : kk.achReleasedScopes) && void 0 !== Rk ? Rk : ck.e.releasedSets,
           scopes: [],
           rewardScopes: [],
-          unlocks: null !== (Ne = null === ee || void 0 === ee || null === (Me = ee.achOwnSet) || void 0 === Me ? void 0 : Me.achUnlocks) && void 0 !== Ne ? Ne : {},
-          claims: null !== (qe = null === ee || void 0 === ee || null === (ye = ee.achOwnSet) || void 0 === ye ? void 0 : ye.achClaims) && void 0 !== qe ? qe : {},
-          counters: null !== (Ye = null === ee || void 0 === ee || null === (te = ee.achOwnSet) || void 0 === te ? void 0 : te.achCounters) && void 0 !== Ye ? Ye : {},
-          showcase: null !== (se = null === ee || void 0 === ee ? void 0 : ee.achView.achShowcase) && void 0 !== se ? se : [],
+          unlocks: null !== (jk = null === kk || void 0 === kk || null === (rk = kk.achOwnSet) || void 0 === rk ? void 0 : rk.achUnlocks) && void 0 !== jk ? jk : {},
+          claims: null !== (Yk = null === kk || void 0 === kk || null === (Qk = kk.achOwnSet) || void 0 === Qk ? void 0 : Qk.achClaims) && void 0 !== Yk ? Yk : {},
+          counters: null !== (wk = null === kk || void 0 === kk || null === (Tk = kk.achOwnSet) || void 0 === Tk ? void 0 : Tk.achCounters) && void 0 !== wk ? wk : {},
+          showcase: null !== (yk = null === kk || void 0 === kk ? void 0 : kk.achView.achShowcase) && void 0 !== yk ? yk : [],
           creatorGames: [],
           creatorSet: null,
           companions: {}
         })
-      }(Ne)), [Ne]), de = (0, je.p)(Xe, Pe), Ve = de.filter((ee => !ee.hidden)), Fe = de.filter((ee => ee.hidden)), Ze = (0, je.z)(Xe, Pe), We = {
+      }(jk)), [jk]), Ik = (0, nk.o)(Bk, Rk), dk = Ik.filter((kk => !kk.hidden)), lk = Ik.filter((kk => kk.hidden)), qk = (0, nk.u)(Bk, Rk), pk = {
         claims: null,
         saveShowcase: null,
-        rarities: (0, me.b)(),
+        rarities: (0, Gk.d)(),
         friends: null
-      }, De = Ve.length > ke || Fe.length > 0;
-      return 0 === de.length ? null : (0, Se.jsx)("section", {
-        className: ye()("GameAchievementsPanel", {
-          InEventPanel: qe
+      }, Fk = dk.length > zk || lk.length > 0;
+      return 0 === Ik.length ? null : (0, Sk.jsx)("section", {
+        className: Qk()("GameAchievementsPanel", {
+          InEventPanel: Yk
         }),
-        children: (0, Se.jsxs)(xe.e, {
+        children: (0, Sk.jsxs)(Ak.b, {
           level: 3,
           size: "medium",
           surface: "panel",
           className: "GameAchievementsPanelCard",
-          children: [(0, Se.jsxs)("div", {
+          children: [(0, Sk.jsxs)("div", {
             className: "GameAchievementsPanelHeader",
-            children: [(0, Se.jsxs)("h2", {
+            children: [(0, Sk.jsxs)("h2", {
               className: "GameAchievementsPanelTitle",
-              children: [(0, Se.jsx)(Le.b, {
+              children: [(0, Sk.jsx)(Ek.e, {
                 name: "trophy"
-              }), Ye("achievements:tab")]
-            }), null !== Ne && Ze.total > 0 && (0, Se.jsx)(he.b, {
-              value: Ze.unlocked,
-              target: Ze.total,
+              }), wk("achievements:tab")]
+            }), null !== jk && qk.total > 0 && (0, Sk.jsx)(Lk.c, {
+              value: qk.unlocked,
+              target: qk.total,
               compact: !0
-            }), null === Ne && Ze.total > 0 && (0, Se.jsx)("span", {
+            }), null === jk && qk.total > 0 && (0, Sk.jsx)("span", {
               className: "GameAchievementsPanelCount",
-              children: Ye("achievements:gameToEarn", {
-                count: Ze.total.toLocaleString(te.code)
+              children: wk("achievements:gameToEarn", {
+                count: qk.total.toLocaleString(Tk.code)
               })
             })]
-          }), (0, Se.jsxs)("div", {
+          }), (0, Sk.jsxs)("div", {
             className: "GameAchievementsPanelList",
-            children: [(ue ? Ve : Ve.slice(0, ke)).map((ee => (0, Se.jsx)(Ke, {
-              view: ee,
-              context: We
-            }, ee.key))), ue && Fe.length > 0 && (0, Se.jsx)(ze, {
-              secrets: Fe
+            children: [(Dk ? dk : dk.slice(0, zk)).map((kk => (0, Sk.jsx)(Kk, {
+              view: kk,
+              context: pk
+            }, kk.key))), Dk && lk.length > 0 && (0, Sk.jsx)(ak, {
+              secrets: lk
             })]
-          }), De && (0, Se.jsx)(Re.Z, {
+          }), Fk && (0, Sk.jsx)(Ck._, {
             className: "GameAchievementsPanelMore SmallTextLight",
             onClick: () => {
-              He(!ue)
+              bk(!Dk)
             },
-            children: ue ? Ye("achievements:showLess") : Ye("achievements:showAll", {
-              count: de.length.toLocaleString(te.code)
+            children: Dk ? wk("achievements:showLess") : wk("achievements:showAll", {
+              count: Ik.length.toLocaleString(Tk.code)
             })
           })]
         })
       })
     }
   },
-  39051: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => Me
+  39237: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => rk
     });
-    const Me = 10
+    const rk = 10
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

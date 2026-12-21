@@ -1,31 +1,31 @@
 export const id = 85;
 export const ids = [85];
 export const modules = {
-  43702: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => qe,
-      e: () => Qe
+  43901: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Yk,
+      f: () => Uk
     });
-    const Me = new TextDecoder;
+    const rk = new TextDecoder;
 
-    function qe(ee) {
-      const Pe = new ye(ee),
-        Ne = Pe.value();
-      if (Pe.at !== ee.length) throw new Error(`msgpack: ${ee.length-Pe.at} bytes after the value`);
-      return Ne
+    function Yk(kk) {
+      const Rk = new Qk(kk),
+        jk = Rk.value();
+      if (Rk.at !== kk.length) throw new Error(`msgpack: ${kk.length-Rk.at} bytes after the value`);
+      return jk
     }
-    class ye {
-      constructor(ee) {
-        this.bytes = ee, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(ee.buffer, ee.byteOffset, ee.byteLength)
+    class Qk {
+      constructor(kk) {
+        this.bytes = kk, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(kk.buffer, kk.byteOffset, kk.byteLength)
       }
       value() {
-        const ee = this.u8();
-        if (ee <= 127) return ee;
-        if (ee >= 224) return ee - 256;
-        if (ee >= 128 && ee <= 143) return this.map(15 & ee);
-        if (ee >= 144 && ee <= 159) return this.array(15 & ee);
-        if (ee >= 160 && ee <= 191) return this.str(31 & ee);
-        switch (ee) {
+        const kk = this.u8();
+        if (kk <= 127) return kk;
+        if (kk >= 224) return kk - 256;
+        if (kk >= 128 && kk <= 143) return this.map(15 & kk);
+        if (kk >= 144 && kk <= 159) return this.array(15 & kk);
+        if (kk >= 160 && kk <= 191) return this.str(31 & kk);
+        switch (kk) {
           case 192:
             return null;
           case 194:
@@ -89,13 +89,13 @@ export const modules = {
           case 223:
             return this.map(this.u32());
           default:
-            throw new Error(`msgpack: unknown byte 0x${ee.toString(16)} at ${this.at-1}`)
+            throw new Error(`msgpack: unknown byte 0x${kk.toString(16)} at ${this.at-1}`)
         }
       }
-      take(ee) {
-        const Pe = this.at;
-        if (Pe + ee > this.bytes.length) throw new Error(`msgpack: ${ee} bytes past the end at ${Pe}`);
-        return this.at = Pe + ee, Pe
+      take(kk) {
+        const Rk = this.at;
+        if (Rk + kk > this.bytes.length) throw new Error(`msgpack: ${kk} bytes past the end at ${Rk}`);
+        return this.at = Rk + kk, Rk
       }
       u8() {
         return this.view.getUint8(this.take(1))
@@ -106,323 +106,323 @@ export const modules = {
       u32() {
         return this.view.getUint32(this.take(4), !1)
       }
-      int64(ee) {
-        const Pe = this.take(8);
-        return ee ? this.view.getBigInt64(Pe, !1) : this.view.getBigUint64(Pe, !1)
+      int64(kk) {
+        const Rk = this.take(8);
+        return kk ? this.view.getBigInt64(Rk, !1) : this.view.getBigUint64(Rk, !1)
       }
-      str(ee) {
-        const Pe = this.take(ee),
-          Ne = this.bytes;
-        if (ee < 16) {
-          let qe = "";
-          for (let ye = Pe; ye < Pe + ee; ye++) {
-            const Ye = Ne[ye];
-            if (Ye >= 128) return Me.decode(Ne.subarray(Pe, Pe + ee));
-            qe += String.fromCharCode(Ye)
+      str(kk) {
+        const Rk = this.take(kk),
+          jk = this.bytes;
+        if (kk < 16) {
+          let Yk = "";
+          for (let Qk = Rk; Qk < Rk + kk; Qk++) {
+            const wk = jk[Qk];
+            if (wk >= 128) return rk.decode(jk.subarray(Rk, Rk + kk));
+            Yk += String.fromCharCode(wk)
           }
-          return qe
+          return Yk
         }
-        return Me.decode(Ne.subarray(Pe, Pe + ee))
+        return rk.decode(jk.subarray(Rk, Rk + kk))
       }
-      bin(ee) {
-        const Pe = this.take(ee);
-        return this.bytes.subarray(Pe, Pe + ee)
+      bin(kk) {
+        const Rk = this.take(kk);
+        return this.bytes.subarray(Rk, Rk + kk)
       }
       enter() {
         if (++this.depth > 512) throw new Error("msgpack: nested too deep")
       }
-      array(ee) {
+      array(kk) {
         this.enter();
-        const Pe = [];
-        for (let Ne = 0; Ne < ee; Ne++) Pe.push(this.value());
-        return this.depth--, Pe
+        const Rk = [];
+        for (let jk = 0; jk < kk; jk++) Rk.push(this.value());
+        return this.depth--, Rk
       }
-      map(ee) {
+      map(kk) {
         this.enter();
-        const Pe = {};
-        for (let Ne = 0; Ne < ee; Ne++) {
-          const ee = this.value(),
-            Ne = this.value();
-          Pe["__proto__" === ee ? "__proto_" : String(ee)] = Ne
+        const Rk = {};
+        for (let jk = 0; jk < kk; jk++) {
+          const kk = this.value(),
+            jk = this.value();
+          Rk["__proto__" === kk ? "__proto_" : String(kk)] = jk
         }
-        return this.depth--, Pe
+        return this.depth--, Rk
       }
-      ext(ee) {
-        const Pe = this.view.getInt8(this.take(1)),
-          Ne = this.take(ee);
-        if (0 !== Pe) {
-          if (-1 === Pe) {
-            if (1 === ee) return new Date(NaN);
-            if (4 === ee) return new Date(1e3 * this.view.getUint32(Ne, !1));
-            if (8 === ee) {
-              const ee = this.view.getUint32(Ne, !1),
-                Pe = ee >>> 2,
-                Me = 4294967296 * (3 & ee) + this.view.getUint32(Ne + 4, !1);
-              return new Date(1e3 * Me + Pe / 1e6)
+      ext(kk) {
+        const Rk = this.view.getInt8(this.take(1)),
+          jk = this.take(kk);
+        if (0 !== Rk) {
+          if (-1 === Rk) {
+            if (1 === kk) return new Date(NaN);
+            if (4 === kk) return new Date(1e3 * this.view.getUint32(jk, !1));
+            if (8 === kk) {
+              const kk = this.view.getUint32(jk, !1),
+                Rk = kk >>> 2,
+                rk = 4294967296 * (3 & kk) + this.view.getUint32(jk + 4, !1);
+              return new Date(1e3 * rk + Rk / 1e6)
             }
-            if (12 === ee) {
-              const ee = this.view.getUint32(Ne, !1),
-                Pe = 4294967296 * this.view.getInt32(Ne + 4, !1) + this.view.getUint32(Ne + 8, !1);
-              return new Date(1e3 * Pe + ee / 1e6)
+            if (12 === kk) {
+              const kk = this.view.getUint32(jk, !1),
+                Rk = 4294967296 * this.view.getInt32(jk + 4, !1) + this.view.getUint32(jk + 8, !1);
+              return new Date(1e3 * Rk + kk / 1e6)
             }
           }
-          throw new Error(`msgpack: ext type ${Pe} of ${ee} bytes`)
+          throw new Error(`msgpack: ext type ${Rk} of ${kk} bytes`)
         }
       }
     }
-    const Ye = new TextEncoder,
-      te = -(2n ** 63n),
-      le = 2n ** 63n - 1n,
-      se = 2n ** 64n - 1n;
+    const wk = new TextEncoder,
+      Tk = -(2n ** 63n),
+      ck = 2n ** 63n - 1n,
+      yk = 2n ** 64n - 1n;
 
-    function Qe(ee) {
-      const Pe = new xe;
-      return Pe.value(ee, 0), Pe.bytes()
+    function Uk(kk) {
+      const Rk = new Ak;
+      return Rk.value(kk, 0), Rk.bytes()
     }
-    class xe {
+    class Ak {
       constructor() {
         this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
       }
       bytes() {
         return this.buf.subarray(0, this.at)
       }
-      value(ee, Pe) {
-        if (Pe > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof ee) {
+      value(kk, Rk) {
+        if (Rk > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof kk) {
           case "undefined":
             return this.u8(212), this.u8(0), void this.u8(0);
           case "boolean":
-            return void this.u8(ee ? 195 : 194);
+            return void this.u8(kk ? 195 : 194);
           case "number":
-            return void this.number(ee);
+            return void this.number(kk);
           case "bigint":
-            return void this.bigint(ee);
+            return void this.bigint(kk);
           case "string":
-            return void this.string(ee);
+            return void this.string(kk);
           case "object":
-            if (null === ee) this.u8(192);
-            else if (ee instanceof Uint8Array) this.head(ee.length, 196, -1, 197, 198), this.room(ee.length), this.buf.set(ee, this.at), this.at += ee.length;
-            else if (Array.isArray(ee)) {
-              this.head(ee.length, 220, 144, 220, 221);
-              for (const Ne of ee) this.value(Ne, Pe + 1)
+            if (null === kk) this.u8(192);
+            else if (kk instanceof Uint8Array) this.head(kk.length, 196, -1, 197, 198), this.room(kk.length), this.buf.set(kk, this.at), this.at += kk.length;
+            else if (Array.isArray(kk)) {
+              this.head(kk.length, 220, 144, 220, 221);
+              for (const jk of kk) this.value(jk, Rk + 1)
             } else {
-              var Ne, Me;
-              if (Object.getPrototypeOf(ee) !== Object.prototype && null !== Object.getPrototypeOf(ee)) throw new Error(`msgpack: can't encode a ${null!==(Ne=null===(Me=ee.constructor)||void 0===Me?void 0:Me.name)&&void 0!==Ne?Ne:"object"}`);
+              var jk, rk;
+              if (Object.getPrototypeOf(kk) !== Object.prototype && null !== Object.getPrototypeOf(kk)) throw new Error(`msgpack: can't encode a ${null!==(jk=null===(rk=kk.constructor)||void 0===rk?void 0:rk.name)&&void 0!==jk?jk:"object"}`);
               {
-                const Ne = Object.keys(ee);
-                this.head(Ne.length, 222, 128, 222, 223);
-                for (const Me of Ne) this.string(Me), this.value(ee[Me], Pe + 1)
+                const jk = Object.keys(kk);
+                this.head(jk.length, 222, 128, 222, 223);
+                for (const rk of jk) this.string(rk), this.value(kk[rk], Rk + 1)
               }
             }
             return;
           default:
-            throw new Error("msgpack: can't encode a " + typeof ee)
+            throw new Error("msgpack: can't encode a " + typeof kk)
         }
       }
-      number(ee) {
-        Number.isInteger(ee) && ee >= -2147483648 && ee <= 4294967295 ? ee >= 0 ? ee < 128 ? this.u8(ee) : ee < 256 ? (this.u8(204), this.u8(ee)) : ee < 65536 ? (this.u8(205), this.u16(ee)) : (this.u8(206), this.u32(ee)) : ee >= -32 ? this.u8(ee + 256) : ee >= -128 ? (this.u8(208), this.u8(ee + 256)) : ee >= -32768 ? (this.u8(209), this.u16(ee + 65536)) : (this.u8(210), this.u32(ee >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, ee, !1), this.at += 8)
+      number(kk) {
+        Number.isInteger(kk) && kk >= -2147483648 && kk <= 4294967295 ? kk >= 0 ? kk < 128 ? this.u8(kk) : kk < 256 ? (this.u8(204), this.u8(kk)) : kk < 65536 ? (this.u8(205), this.u16(kk)) : (this.u8(206), this.u32(kk)) : kk >= -32 ? this.u8(kk + 256) : kk >= -128 ? (this.u8(208), this.u8(kk + 256)) : kk >= -32768 ? (this.u8(209), this.u16(kk + 65536)) : (this.u8(210), this.u32(kk >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, kk, !1), this.at += 8)
       }
-      bigint(ee) {
-        const Pe = ee >= te && ee <= le;
-        if (!Pe && (ee < 0n || ee > se)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(Pe ? 211 : 207), this.room(8), Pe ? this.view.setBigInt64(this.at, ee, !1) : this.view.setBigUint64(this.at, ee, !1), this.at += 8
+      bigint(kk) {
+        const Rk = kk >= Tk && kk <= ck;
+        if (!Rk && (kk < 0n || kk > yk)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(Rk ? 211 : 207), this.room(8), Rk ? this.view.setBigInt64(this.at, kk, !1) : this.view.setBigUint64(this.at, kk, !1), this.at += 8
       }
-      string(ee) {
-        const Pe = Ye.encode(ee);
-        this.head(Pe.length, 217, 160, 218, 219), this.room(Pe.length), this.buf.set(Pe, this.at), this.at += Pe.length
+      string(kk) {
+        const Rk = wk.encode(kk);
+        this.head(Rk.length, 217, 160, 218, 219), this.room(Rk.length), this.buf.set(Rk, this.at), this.at += Rk.length
       }
-      head(ee, Pe, Ne, Me, qe) {
-        Ne >= 0 && ee < (160 === Ne ? 32 : 16) ? this.u8(Ne | ee) : Pe !== Me && ee < 256 ? (this.u8(Pe), this.u8(ee)) : ee < 65536 ? (this.u8(Me), this.u16(ee)) : (this.u8(qe), this.u32(ee))
+      head(kk, Rk, jk, rk, Yk) {
+        jk >= 0 && kk < (160 === jk ? 32 : 16) ? this.u8(jk | kk) : Rk !== rk && kk < 256 ? (this.u8(Rk), this.u8(kk)) : kk < 65536 ? (this.u8(rk), this.u16(kk)) : (this.u8(Yk), this.u32(kk))
       }
-      room(ee) {
-        if (this.at + ee <= this.buf.length) return;
-        let Pe = 2 * this.buf.length;
-        for (; Pe < this.at + ee;) Pe *= 2;
-        const Ne = new Uint8Array(Pe);
-        Ne.set(this.buf.subarray(0, this.at)), this.buf = Ne, this.view = new DataView(Ne.buffer)
+      room(kk) {
+        if (this.at + kk <= this.buf.length) return;
+        let Rk = 2 * this.buf.length;
+        for (; Rk < this.at + kk;) Rk *= 2;
+        const jk = new Uint8Array(Rk);
+        jk.set(this.buf.subarray(0, this.at)), this.buf = jk, this.view = new DataView(jk.buffer)
       }
-      u8(ee) {
-        this.room(1), this.buf[this.at++] = ee
+      u8(kk) {
+        this.room(1), this.buf[this.at++] = kk
       }
-      u16(ee) {
-        this.room(2), this.view.setUint16(this.at, ee, !1), this.at += 2
+      u16(kk) {
+        this.room(2), this.view.setUint16(this.at, kk, !1), this.at += 2
       }
-      u32(ee) {
-        this.room(4), this.view.setUint32(this.at, ee, !1), this.at += 4
+      u32(kk) {
+        this.room(4), this.view.setUint32(this.at, kk, !1), this.at += 4
       }
     }
   },
-  56009: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      joinRoom: () => xe,
-      leaveHeldSeat: () => He,
-      resumeRoom: () => Le
+  56288: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      joinRoom: () => Ak,
+      leaveHeldSeat: () => bk,
+      resumeRoom: () => Ek
     });
-    var Me = Ne(742),
-      qe = Ne(1565),
-      ye = Ne(9605),
-      Ye = Ne(43702),
-      te = Ne(7847),
-      le = Ne(41503),
-      se = Ne(43917);
-    const Qe = Uint8Array.of(13, ...(0, Ye.e)(Me.f));
-    async function xe(ee, Pe) {
-      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+    var rk = jk(761),
+      Yk = jk(1556),
+      Qk = jk(9562),
+      wk = jk(43901),
+      Tk = jk(7800),
+      ck = jk(41720),
+      yk = jk(44085);
+    const Uk = Uint8Array.of(13, ...(0, wk.f)(rk.f));
+    async function Ak(kk, Rk) {
+      let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
       try {
-        return await Re(ee, Pe, Ne)
-      } catch (qe) {
-        var Me;
-        const ye = await (null === (Me = Pe.optionsAfterRefusal) || void 0 === Me ? void 0 : Me.call(Pe, qe));
-        if (!ye) throw qe;
-        return Re(ee, {
-          ...Pe,
-          joinOptions: ye
+        return await Ck(kk, Rk, jk)
+      } catch (Yk) {
+        var rk;
+        const Qk = await (null === (rk = Rk.optionsAfterRefusal) || void 0 === rk ? void 0 : rk.call(Rk, Yk));
+        if (!Qk) throw Yk;
+        return Ck(kk, {
+          ...Rk,
+          joinOptions: Qk
         }, {
-          ...Ne,
+          ...jk,
           early: void 0
         })
       }
     }
-    async function Re(ee, Pe, Ne) {
-      var Me;
+    async function Ck(kk, Rk, jk) {
+      var rk;
       const {
-        signal: ye
-      } = Ne, Ye = () => (0, se.k)(Pe.endpoint, Pe.roomName, Pe.joinOptions, Ne), {
-        early: te
-      } = Ne, le = te ? null !== (Me = await te.take(ye)) && void 0 !== Me ? Me : await te.reserveInstead(Ye, ye) : await Ye();
-      return (0, qe.u)(ye), ue(ee, Pe.endpoint, le, Ne, !1)
+        signal: Qk
+      } = jk, wk = () => (0, yk.k)(Rk.endpoint, Rk.roomName, Rk.joinOptions, jk), {
+        early: Tk
+      } = jk, ck = Tk ? null !== (rk = await Tk.take(Qk)) && void 0 !== rk ? rk : await Tk.reserveInstead(wk, Qk) : await wk();
+      return (0, Yk.t)(Qk), Dk(kk, Rk.endpoint, ck, jk, !1)
     }
-    async function Le(ee, Pe, Ne, Me) {
-      let ye = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-      const Ye = await (0, se.h)(Pe, Ne, Me, ye);
-      return (0, qe.u)(ye.signal), ue(ee, Pe, Ye, ye, !0)
-    }
-
-    function me(ee, Pe, Ne) {
-      const Me = (0, se.m)(ee, Pe);
-      return Ne.createSocket ? Ne.createSocket(Me) : new WebSocket(Me)
+    async function Ek(kk, Rk, jk, rk) {
+      let Qk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      const wk = await (0, yk.h)(Rk, jk, rk, Qk);
+      return (0, Yk.t)(Qk.signal), Dk(kk, Rk, wk, Qk, !0)
     }
 
-    function he(ee, Pe, Ne) {
-      var Me;
-      let qe = !1;
-      return (null !== (Me = ee.setTimer) && void 0 !== Me ? Me : (ee, Pe) => {
-        setTimeout(ee, Pe)
+    function Gk(kk, Rk, jk) {
+      const rk = (0, yk.o)(kk, Rk);
+      return jk.createSocket ? jk.createSocket(rk) : new WebSocket(rk)
+    }
+
+    function Lk(kk, Rk, jk) {
+      var rk;
+      let Yk = !1;
+      return (null !== (rk = kk.setTimer) && void 0 !== rk ? rk : (kk, Rk) => {
+        setTimeout(kk, Rk)
       })((() => {
-        qe || Pe()
-      }), Ne), () => {
-        qe = !0
+        Yk || Rk()
+      }), jk), () => {
+        Yk = !0
       }
     }
-    async function ue(ee, Pe, Ne, Me, Ye) {
+    async function Dk(kk, Rk, jk, rk, wk) {
       const {
-        signal: se
-      } = Me, xe = me(Pe, Ne, Me);
-      let Re = !1,
-        Le = null,
-        ue = null;
-      const He = [];
-      let Xe = !1,
-        de = !1;
-      const Ve = ee => {
-        var Pe;
-        de = !0, null === (Pe = ue) || void 0 === Pe || Pe.reject(new le.d("the room socket closed before the resume", "closed", ee.code))
+        signal: yk
+      } = rk, Ak = Gk(Rk, jk, rk);
+      let Ck = !1,
+        Ek = null,
+        Dk = null;
+      const bk = [];
+      let Bk = !1,
+        Ik = !1;
+      const dk = kk => {
+        var Rk;
+        Ik = !0, null === (Rk = Dk) || void 0 === Rk || Rk.reject(new ck.c("the room socket closed before the resume", "closed", kk.code))
       };
-      Ye && xe.addEventListener("close", Ve);
-      const Fe = (ee, Pe) => {
-          var Ne;
-          if (ee === (Ye ? te.F.Resumed : te.F.Activated)) Xe = !0, null === (Ne = ue) || void 0 === Ne || Ne.resolve();
-          else if (!Ye || ee !== te.F.ResumeRefused && ee !== te.F.Activated)
-            if (ee === te.F.Error) {
-              var Me;
-              null === (Me = ue) || void 0 === Me || Me.reject(new le.d(`the room refused the join (code ${Pe})`, "roomError", Pe))
+      wk && Ak.addEventListener("close", dk);
+      const lk = (kk, Rk) => {
+          var jk;
+          if (kk === (wk ? Tk.w.Resumed : Tk.w.Activated)) Bk = !0, null === (jk = Dk) || void 0 === jk || jk.resolve();
+          else if (!wk || kk !== Tk.w.ResumeRefused && kk !== Tk.w.Activated)
+            if (kk === Tk.w.Error) {
+              var rk;
+              null === (rk = Dk) || void 0 === rk || rk.reject(new ck.c(`the room refused the join (code ${Rk})`, "roomError", Rk))
             } else {
-              var qe;
-              null === (qe = ue) || void 0 === qe || qe.reject(new le.d("the room socket closed before the join", "closed", Pe, null, Re))
+              var Yk;
+              null === (Yk = Dk) || void 0 === Yk || Yk.reject(new ck.c("the room socket closed before the join", "closed", Rk, null, Ck))
             }
           else {
-            var ye;
-            null === (ye = ue) || void 0 === ye || ye.reject(new le.r("the core refused the resume: it held no game"))
+            var Qk;
+            null === (Qk = Dk) || void 0 === Qk || Qk.reject(new ck.o("the core refused the resume: it held no game"))
           }
         },
-        Se = ee.onConnection(((ee, Pe, Ne) => {
-          null === Le ? He.push([ee, Pe, Ne]) : ee === Le && Fe(Pe, Ne)
+        Sk = kk.onConnection(((kk, Rk, jk) => {
+          null === Ek ? bk.push([kk, Rk, jk]) : kk === Ek && lk(Rk, jk)
         })),
-        Ze = ee.attachSocket(xe);
-      if (null === Ze) throw Se(), new le.d("the core could not take the room socket", "attach");
-      var je;
-      (Le = Ze, Ye) && (null === (je = Me.onAttached) || void 0 === je || je.call(Me));
-      const Ke = Ye ? null : new ye.b((() => {
-        var Pe, Ne;
-        null === (Pe = ee.flushNet) || void 0 === Pe || Pe.call(ee), null === (Ne = ue) || void 0 === Ne || Ne.reject(new ye.d(Re ? "socket" : "socket_unopened"))
+        qk = kk.attachSocket(Ak);
+      if (null === qk) throw Sk(), new ck.c("the core could not take the room socket", "attach");
+      var nk;
+      (Ek = qk, wk) && (null === (nk = rk.onAttached) || void 0 === nk || nk.call(rk));
+      const Kk = wk ? null : new Qk.c((() => {
+        var Rk, jk;
+        null === (Rk = kk.flushNet) || void 0 === Rk || Rk.call(kk), null === (jk = Dk) || void 0 === jk || jk.reject(new Qk.e(Ck ? "socket" : "socket_unopened"))
       }));
-      xe.addEventListener("open", (() => {
-        Re = !0, null === Ke || void 0 === Ke || Ke.socketOpened()
+      Ak.addEventListener("open", (() => {
+        Ck = !0, null === Kk || void 0 === Kk || Kk.socketOpened()
       }), {
         once: !0
       });
-      let ze = !1;
-      const We = () => {
-        if (ze) return;
-        if (ze = !0, Se(), Ye && (xe.removeEventListener("close", Ve), !Xe && !(null !== se && void 0 !== se && se.aborted && (0, qe.f)(se) instanceof le.s))) return void(de || ee.closeSocket(Ze));
-        Xe && ee.leaveRoom(Ze) || ee.sendRaw(Ze, le.k) ? he(Me, (() => {
-          ee.closeSocket(Ze)
-        }), le.f) : ee.closeSocket(Ze)
+      let ak = !1;
+      const pk = () => {
+        if (ak) return;
+        if (ak = !0, Sk(), wk && (Ak.removeEventListener("close", dk), !Bk && !(null !== yk && void 0 !== yk && yk.aborted && (0, Yk.f)(yk) instanceof ck.s))) return void(Ik || kk.closeSocket(qk));
+        Bk && kk.leaveRoom(qk) || kk.sendRaw(qk, ck.i) ? Lk(rk, (() => {
+          kk.closeSocket(qk)
+        }), ck.d) : kk.closeSocket(qk)
       };
       try {
-        await new Promise(((Pe, Ne) => {
-          const Me = () => {
-            var Pe;
-            Ye && (null === (Pe = ee.flushNet) || void 0 === Pe || Pe.call(ee));
-            Ne((0, qe.f)(se))
+        await new Promise(((Rk, jk) => {
+          const rk = () => {
+            var Rk;
+            wk && (null === (Rk = kk.flushNet) || void 0 === Rk || Rk.call(kk));
+            jk((0, Yk.f)(yk))
           };
-          null === se || void 0 === se || se.addEventListener("abort", Me, {
+          null === yk || void 0 === yk || yk.addEventListener("abort", rk, {
             once: !0
-          }), ue = {
+          }), Dk = {
             resolve: () => {
-              null === se || void 0 === se || se.removeEventListener("abort", Me), Pe()
+              null === yk || void 0 === yk || yk.removeEventListener("abort", rk), Rk()
             },
-            reject: ee => {
-              null === se || void 0 === se || se.removeEventListener("abort", Me), Ne(ee)
+            reject: kk => {
+              null === yk || void 0 === yk || yk.removeEventListener("abort", rk), jk(kk)
             }
           };
-          for (const [ee, qe, ye] of He.splice(0)) ee === Le && Fe(qe, ye)
-        })), null === Ke || void 0 === Ke || Ke.answered()
-      } catch (ke) {
-        throw We(), ke
+          for (const [kk, Yk, Qk] of bk.splice(0)) kk === Ek && lk(Yk, Qk)
+        })), null === Kk || void 0 === Kk || Kk.answered()
+      } catch (zk) {
+        throw pk(), zk
       } finally {
-        null === Ke || void 0 === Ke || Ke.stop()
+        null === Kk || void 0 === Kk || Kk.stop()
       }
-      Ye && xe.removeEventListener("close", Ve);
+      wk && Ak.removeEventListener("close", dk);
       return {
-        conn: Ze,
-        seat: Ne,
-        leave: We,
+        conn: qk,
+        seat: jk,
+        leave: pk,
         detach: () => {
-          ze = !0, Se()
+          ak = !0, Sk()
         },
-        endJoinAd: () => !ze && ee.sendRaw(Ze, Qe)
+        endJoinAd: () => !ak && kk.sendRaw(qk, Uk)
       }
     }
-    async function He(ee, Pe, Ne) {
-      let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+    async function bk(kk, Rk, jk) {
+      let rk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
       try {
-        const qe = me(ee, await (0, se.h)(ee, Pe, Ne, Me), Me);
-        qe.binaryType = "arraybuffer", await new Promise((ee => {
-          const Pe = he(Me, (() => {
-            qe.close(), ee()
-          }), le.f);
-          qe.addEventListener("open", (() => {
-            qe.send(le.k)
-          })), qe.addEventListener("close", (() => {
-            Pe(), ee()
+        const Yk = Gk(kk, await (0, yk.h)(kk, Rk, jk, rk), rk);
+        Yk.binaryType = "arraybuffer", await new Promise((kk => {
+          const Rk = Lk(rk, (() => {
+            Yk.close(), kk()
+          }), ck.d);
+          Yk.addEventListener("open", (() => {
+            Yk.send(ck.i)
+          })), Yk.addEventListener("close", (() => {
+            Rk(), kk()
           }))
         }))
-      } catch (qe) {
-        console.warn("[bloxd-wasm-client] the held seat of a game left while it reconnected couldn't be released", qe)
+      } catch (Yk) {
+        console.warn("[bloxd-wasm-client] the held seat of a game left while it reconnected couldn't be released", Yk)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

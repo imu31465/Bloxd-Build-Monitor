@@ -1,103 +1,103 @@
 export const id = 149;
 export const ids = [149];
 export const modules = {
-  8075: (ee, Pe, Ne) => {
-    var Me = Ne(8081);
+  8001: (kk, Rk, jk) => {
+    var rk = jk(8010);
 
-    function qe() {}
+    function Yk() {}
 
-    function ye() {}
-    ye.resetWarningCache = qe, ee.exports = function() {
-      function ee(ee, Pe, Ne, qe, ye, Ye) {
-        if (Ye !== Me) {
-          var te = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw te.name = "Invariant Violation", te
+    function Qk() {}
+    Qk.resetWarningCache = Yk, kk.exports = function() {
+      function kk(kk, Rk, jk, Yk, Qk, wk) {
+        if (wk !== rk) {
+          var Tk = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw Tk.name = "Invariant Violation", Tk
         }
       }
 
-      function Pe() {
-        return ee
+      function Rk() {
+        return kk
       }
-      ee.isRequired = ee;
-      var Ne = {
-        array: ee,
-        bigint: ee,
-        bool: ee,
-        func: ee,
-        number: ee,
-        object: ee,
-        string: ee,
-        symbol: ee,
-        any: ee,
-        arrayOf: Pe,
-        element: ee,
-        elementType: ee,
-        instanceOf: Pe,
-        node: ee,
-        objectOf: Pe,
-        oneOf: Pe,
-        oneOfType: Pe,
-        shape: Pe,
-        exact: Pe,
-        checkPropTypes: ye,
-        resetWarningCache: qe
+      kk.isRequired = kk;
+      var jk = {
+        array: kk,
+        bigint: kk,
+        bool: kk,
+        func: kk,
+        number: kk,
+        object: kk,
+        string: kk,
+        symbol: kk,
+        any: kk,
+        arrayOf: Rk,
+        element: kk,
+        elementType: kk,
+        instanceOf: Rk,
+        node: kk,
+        objectOf: Rk,
+        oneOf: Rk,
+        oneOfType: Rk,
+        shape: Rk,
+        exact: Rk,
+        checkPropTypes: Qk,
+        resetWarningCache: Yk
       };
-      return Ne.PropTypes = Ne, Ne
+      return jk.PropTypes = jk, jk
     }
   },
-  8068: (ee, Pe, Ne) => {
-    ee.exports = Ne(8075)()
+  7994: (kk, Rk, jk) => {
+    kk.exports = jk(8001)()
   },
-  8081: ee => {
-    ee.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  8010: kk => {
+    kk.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  38344: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      CreateCustomLobby: () => ve
+  38539: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      CreateCustomLobby: () => Zk
     });
-    var Me = Ne(1623),
-      qe = (Ne(38350), Ne(7145)),
-      ye = Ne(64),
-      Ye = Ne(2327),
-      te = Ne(1373),
-      le = Ne.n(te),
-      se = Ne(5255),
-      Qe = Ne(1464),
-      xe = Ne(1541),
-      Re = Ne(3112),
-      Le = Ne(1974),
-      me = Ne(38352),
-      he = Ne(1535),
-      ue = Ne(120),
-      He = Ne(2028),
-      Xe = Ne(23),
-      de = Ne(1979),
-      Ve = Ne(755),
-      Fe = Ne(8013),
-      Se = Ne(124),
-      Ze = Ne(792),
-      je = Ne(437),
-      Ke = Ne(8028),
-      ze = Ne(1874),
-      We = Ne(38359),
-      ke = Ne(38364),
-      De = Ne(1658),
-      Je = Ne(1411);
+    var rk = jk(1606),
+      Yk = (jk(38547), jk(7094)),
+      Qk = jk(76),
+      wk = jk(2307),
+      Tk = jk(1383),
+      ck = jk.n(Tk),
+      yk = jk(5237),
+      Uk = jk(1463),
+      Ak = jk(1543),
+      Ck = jk(3089),
+      Ek = jk(1970),
+      Gk = jk(38551),
+      Lk = jk(1528),
+      Dk = jk(138),
+      bk = jk(2034),
+      Bk = jk(21),
+      Ik = jk(1973),
+      dk = jk(776),
+      lk = jk(7953),
+      Sk = jk(147),
+      qk = jk(791),
+      nk = jk(446),
+      Kk = jk(7960),
+      ak = jk(1867),
+      pk = jk(38556),
+      zk = jk(38565),
+      Fk = jk(1642),
+      Hk = jk(1413);
 
-    function ve(ee) {
-      var Pe, Ne, te, ve;
+    function Zk(kk) {
+      var Rk, jk, Tk, Zk;
       let {
-        gameNameWithVariation: pe,
-        close: Ae,
-        initialDefaultGamemode: ne
-      } = ee;
+        gameNameWithVariation: tk,
+        close: Xk,
+        initialDefaultGamemode: xk
+      } = kk;
       const {
-        t: Ue
-      } = (0, he.D)(), we = (0, He.useNavigatePreserveSearch)(), [Ee, Te] = (0, ye.useState)("Enter"), [oe, ge] = (0, ye.useState)(""), Ge = ye.useRef(null), re = null === (Pe = Se.d[pe]) || void 0 === Pe ? void 0 : Pe.showWorldsInsteadOfCustomLobbies, Be = re ? 1 : null === (Ne = Se.d[pe]) || void 0 === Ne ? void 0 : Ne.customLobbyCustomSchematicLimit, [Ce, fe] = (0, ye.useState)(!re);
-      ne || (ne = "classic_creative" === pe || "classic_creativeFlat" === pe ? "creative" : "classic" === pe ? "peaceful" : "survival");
-      const Ie = {
+        t: Jk
+      } = (0, Lk.D)(), Nk = (0, bk.useNavigatePreserveSearch)(), [vk, fk] = (0, Qk.useState)("Enter"), [ik, Vk] = (0, Qk.useState)(""), sk = Qk.useRef(null), uk = null === (Rk = Sk.c[tk]) || void 0 === Rk ? void 0 : Rk.showWorldsInsteadOfCustomLobbies, Pk = uk ? 1 : null === (jk = Sk.c[tk]) || void 0 === jk ? void 0 : jk.customLobbyCustomSchematicLimit, [mk, hk] = (0, Qk.useState)(!uk);
+      xk || (xk = "classic_creative" === tk || "classic_creativeFlat" === tk ? "creative" : "classic" === tk ? "peaceful" : "survival");
+      const gk = {
         baseOptions: {
-          gameNameWithVariation: re ? "classic" : pe,
+          gameNameWithVariation: uk ? "classic" : tk,
           name: "",
           visibility: "unlisted"
         },
@@ -107,13 +107,13 @@ export const modules = {
           emojis: ""
         },
         mapOptions: {
-          mapType: "classic_creativeFlat" === pe ? "flat" : "default",
+          mapType: "classic_creativeFlat" === tk ? "flat" : "default",
           schematicIdList: []
         },
         worldOptions: null
       };
-      re && (Ie.worldOptions = {
-        defaultGamemode: ne,
+      uk && (gk.worldOptions = {
+        defaultGamemode: xk,
         disableProtectors: !1,
         spawnProtection: !0,
         disableTpRequests: !1,
@@ -130,827 +130,827 @@ export const modules = {
         enableSpawnReset: !1,
         enableDayNight: !0
       });
-      const [ie, Oe] = (0, ye.useState)(Ie), [ce, ae] = (0, ye.useState)(null);
+      const [ek, Wk] = (0, Qk.useState)(gk), [Ok, Mk] = (0, Qk.useState)(null);
 
-      function be(ee, Pe) {
-        Oe({
-          ...ie,
+      function kR(kk, Rk) {
+        Wk({
+          ...ek,
           baseOptions: {
-            ...ie.baseOptions,
-            [ee]: Pe
+            ...ek.baseOptions,
+            [kk]: Rk
           }
         })
       }
 
-      function eP(ee, Pe) {
-        Oe({
-          ...ie,
+      function RR(kk, Rk) {
+        Wk({
+          ...ek,
           listedOptions: {
-            ...ie.listedOptions,
-            [ee]: Pe
+            ...ek.listedOptions,
+            [kk]: Rk
           }
         })
       }
 
-      function PP(ee, Pe) {
-        Oe({
-          ...ie,
+      function jR(kk, Rk) {
+        Wk({
+          ...ek,
           worldOptions: {
-            ...ie.worldOptions,
-            [ee]: Pe
+            ...ek.worldOptions,
+            [kk]: Rk
           }
         })
       }
 
-      function NP(ee) {
-        Oe({
-          ...ie,
+      function rR(kk) {
+        Wk({
+          ...ek,
           mapOptions: {
-            ...ie.mapOptions,
-            ...ee
+            ...ek.mapOptions,
+            ...kk
           }
         })
-      }(0, ye.useEffect)((() => {
-        Re.c.getNewStarterName().then((ee => {
-          Oe((Pe => "" !== Pe.baseOptions.name ? Pe : {
-            ...Pe,
+      }(0, Qk.useEffect)((() => {
+        Ck.c.getNewStarterName().then((kk => {
+          Wk((Rk => "" !== Rk.baseOptions.name ? Rk : {
+            ...Rk,
             baseOptions: {
-              ...Pe.baseOptions,
-              name: ee
+              ...Rk.baseOptions,
+              name: kk
             }
           }))
-        })).catch((ee => {
-          console.error("Error getting new starter name:", ee)
+        })).catch((kk => {
+          console.error("Error getting new starter name:", kk)
         }))
-      }), []), (0, ye.useEffect)((() => {
-        "customSchematic" === ie.mapOptions.mapType && null === ce && (0, Qe.postJsonWithMetricsCookiesAndJsonResponse)(`${xe.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
+      }), []), (0, Qk.useEffect)((() => {
+        "customSchematic" === ek.mapOptions.mapType && null === Ok && (0, Uk.postJsonWithMetricsCookiesAndJsonResponse)(`${Ak.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
           retries: 0,
           minTimeout: 3e3
-        }).then((ee => {
-          ae(ee)
+        }).then((kk => {
+          Mk(kk)
         }))
-      }), [ie.mapOptions.mapType, ce]);
-      const MP = {
+      }), [ek.mapOptions.mapType, Ok]);
+      const YR = {
           tpRequests: {
-            isEnabled: () => !ie.worldOptions.disableTpRequests,
-            bZ: ee => {
-              PP("disableTpRequests", !ee)
+            isEnabled: () => !ek.worldOptions.disableTpRequests,
+            zK: kk => {
+              jR("disableTpRequests", !kk)
             }
           },
           spawnProtection: {
-            isEnabled: () => ie.worldOptions.spawnProtection,
-            bZ: ee => {
-              PP("spawnProtection", ee)
+            isEnabled: () => ek.worldOptions.spawnProtection,
+            zK: kk => {
+              jR("spawnProtection", kk)
             }
           },
           spawnReset: {
-            isEnabled: () => ie.worldOptions.enableSpawnReset,
-            bZ: ee => {
-              PP("enableSpawnReset", ee)
+            isEnabled: () => ek.worldOptions.enableSpawnReset,
+            zK: kk => {
+              jR("enableSpawnReset", kk)
             }
           },
           smpMarketplace: {
-            isEnabled: () => ie.worldOptions.enableSmpMarketplace,
-            bZ: ee => {
-              PP("enableSmpMarketplace", ee)
+            isEnabled: () => ek.worldOptions.enableSmpMarketplace,
+            zK: kk => {
+              jR("enableSmpMarketplace", kk)
             }
           },
           survivalGuns: {
-            isEnabled: () => ie.worldOptions.enableSurvivalGuns,
-            bZ: ee => {
-              PP("enableSurvivalGuns", ee)
+            isEnabled: () => ek.worldOptions.enableSurvivalGuns,
+            zK: kk => {
+              jR("enableSurvivalGuns", kk)
             }
           },
           fallDamage: {
-            isEnabled: () => !ie.worldOptions.disableFallDamage,
-            bZ: ee => {
-              PP("disableFallDamage", !ee)
+            isEnabled: () => !ek.worldOptions.disableFallDamage,
+            zK: kk => {
+              jR("disableFallDamage", !kk)
             }
           },
           dayNight: {
-            isEnabled: () => ie.worldOptions.enableDayNight,
-            bZ: ee => {
-              PP("enableDayNight", ee)
+            isEnabled: () => ek.worldOptions.enableDayNight,
+            zK: kk => {
+              jR("enableDayNight", kk)
             }
           }
         },
-        qP = "Enter" !== Ee,
-        yP = (0, Je.jsx)(Fe.e, {
+        QR = "Enter" !== vk,
+        wR = (0, Hk.jsx)(lk.h, {
           className: "NameInput",
           label: "general:name",
-          disabled: "Enter" !== Ee,
-          children: (0, Je.jsx)(Ye.b, {
-            domRef: Ge,
-            onValueChange: (ee, Pe) => {
-              const Ne = (0, je.fb)(ee);
-              be("name", Ne), Ge.current.value = Ne
+          disabled: "Enter" !== vk,
+          children: (0, Hk.jsx)(wk.d, {
+            domRef: sk,
+            onValueChange: (kk, Rk) => {
+              const jk = (0, nk.tb)(kk);
+              kR("name", jk), sk.current.value = jk
             },
-            maxLength: je.G,
-            defaultValue: ie.baseOptions.name
+            maxLength: nk.K,
+            defaultValue: ek.baseOptions.name
           })
         });
-      return (0, Je.jsxs)("div", {
-        className: le()("CreateCustomLobby", {
-          CreateCustomLobbySuccess: "Success" === Ee,
-          AdvancedMode: Ce
+      return (0, Hk.jsxs)("div", {
+        className: ck()("CreateCustomLobby", {
+          CreateCustomLobbySuccess: "Success" === vk,
+          AdvancedMode: mk
         }),
-        children: [(0, Je.jsx)(De.b, {
-          children: Ue(re ? "homePage:createWorld" : "homePage:createCustomLobby")
-        }), "Success" === Ee && (0, Je.jsxs)("div", {
+        children: [(0, Hk.jsx)(Fk.c, {
+          children: Jk(uk ? "homePage:createWorld" : "homePage:createCustomLobby")
+        }), "Success" === vk && (0, Hk.jsxs)("div", {
           className: "CreateCustomLobbySuccessOverlay",
-          children: [(0, Je.jsxs)("div", {
+          children: [(0, Hk.jsxs)("div", {
             className: "CreateCustomLobbySuccessTitle FullyFancyText AnimFadeInScaleUp",
-            children: [(0, Je.jsx)(ze.b, {
+            children: [(0, Hk.jsx)(ak.e, {
               name: "check"
-            }), (0, Je.jsx)(de.c, {})]
-          }), (0, Je.jsx)("div", {
+            }), (0, Hk.jsx)(Ik.b, {})]
+          }), (0, Hk.jsx)("div", {
             className: "CreateCustomLobbySuccessButtons AnimFadeInScaleUp",
-            children: (0, Je.jsx)(Le.m, {
+            children: (0, Hk.jsx)(Ek.j, {
               padDefaultFocus: !0,
               onClick: () => {
-                (0, Xe.l)("worldCreation"), we((0, ue.c)(pe, ie.baseOptions.name))
+                (0, Bk.m)("worldCreation"), Nk((0, Dk.e)(tk, ek.baseOptions.name))
               },
-              children: Ue("homePage:joinLobbyName", {
-                lobbyName: ie.baseOptions.name
+              children: Jk("homePage:joinLobbyName", {
+                lobbyName: ek.baseOptions.name
               })
             })
           })]
-        }), (0, Je.jsx)(ke.b, {
-          locked: qP,
-          children: (0, Je.jsxs)("div", {
+        }), (0, Hk.jsx)(zk.d, {
+          locked: QR,
+          children: (0, Hk.jsxs)("div", {
             className: "CreateCustomLobbyFields",
-            children: [!Ce && yP, Ce && (0, Je.jsxs)("div", {
+            children: [!mk && wR, mk && (0, Hk.jsxs)("div", {
               className: "BloxdForm",
-              children: [(0, Je.jsx)("div", {
+              children: [(0, Hk.jsx)("div", {
                 className: "SectionTitle",
-                children: Ue("customLobby:generalOptions")
-              }), (0, Je.jsxs)(Me.e, {
+                children: Jk("customLobby:generalOptions")
+              }), (0, Hk.jsxs)(rk.b, {
                 level: 2,
                 className: "SectionBody",
-                children: [yP, (0, Je.jsx)(Fe.e, {
+                children: [wR, (0, Hk.jsx)(lk.h, {
                   label: "customLobby:visibility",
-                  circleInfoText: Ue("customLobby:visibilityDescription"),
-                  disabled: "Enter" !== Ee,
-                  children: (0, Je.jsx)(se.d, {
-                    options: qe.r.map((ee => ({
-                      value: ee,
-                      label: qe.f[ee]
+                  circleInfoText: Jk("customLobby:visibilityDescription"),
+                  disabled: "Enter" !== vk,
+                  children: (0, Hk.jsx)(yk.c, {
+                    options: Yk.t.map((kk => ({
+                      value: kk,
+                      label: Yk.f[kk]
                     }))),
-                    value: ie.baseOptions.visibility,
-                    onChange: ee => {
-                      be("visibility", ee.value)
+                    value: ek.baseOptions.visibility,
+                    onChange: kk => {
+                      kR("visibility", kk.value)
                     }
                   })
                 })]
               })]
-            }), re && (0, Je.jsx)(We.b, {
-              value: ie.worldOptions.defaultGamemode,
-              onChange: ee => {
-                PP("defaultGamemode", ee)
+            }), uk && (0, Hk.jsx)(pk.c, {
+              value: ek.worldOptions.defaultGamemode,
+              onChange: kk => {
+                jR("defaultGamemode", kk)
               },
-              showAll: Ce,
-              disabled: qP
-            }), (re || !(0, Ve.B)(Be) && Be > 0) && (0, Je.jsx)(We.f, {
-              mapTypes: re ? qe.C : qe.o,
-              value: ie.mapOptions.mapType,
-              onChange: ee => {
-                const Pe = {
-                  mapType: ee
+              showAll: mk,
+              disabled: QR
+            }), (uk || !(0, dk.B)(Pk) && Pk > 0) && (0, Hk.jsx)(pk.f, {
+              mapTypes: uk ? Yk.L : Yk.p,
+              value: ek.mapOptions.mapType,
+              onChange: kk => {
+                const Rk = {
+                  mapType: kk
                 };
-                "customSchematic" !== ee && (Pe.schematicIdList = []), NP(Pe)
+                "customSchematic" !== kk && (Rk.schematicIdList = []), rR(Rk)
               },
-              showAll: Ce,
-              disabled: qP,
-              children: "customSchematic" === ie.mapOptions.mapType && (0, Je.jsxs)(Je.Fragment, {
-                children: [(0, Je.jsxs)("div", {
+              showAll: mk,
+              disabled: QR,
+              children: "customSchematic" === ek.mapOptions.mapType && (0, Hk.jsxs)(Hk.Fragment, {
+                children: [(0, Hk.jsxs)("div", {
                   className: "SchematicListTitle AnimFadeIn",
-                  children: [re && Ue("customLobby:selectWorldSchematic"), !re && Ue("customLobby:selectCustomLobbySchematics", {
-                    schematicLimit: Be
+                  children: [uk && Jk("customLobby:selectWorldSchematic"), !uk && Jk("customLobby:selectCustomLobbySchematics", {
+                    schematicLimit: Pk
                   })]
-                }), (0, Je.jsx)("div", {
-                  className: le()("SchematicListContainer AnimFadeIn", {
-                    SchematicListContainerDisabled: "Enter" !== Ee
+                }), (0, Hk.jsx)("div", {
+                  className: ck()("SchematicListContainer AnimFadeIn", {
+                    SchematicListContainerDisabled: "Enter" !== vk
                   }),
-                  children: (0, Je.jsx)(me.c, {
-                    loading: null === ce,
-                    schematics: null !== ce && void 0 !== ce ? ce : [],
-                    onSchematicPicked: function(ee) {
-                      const Pe = ie.mapOptions.schematicIdList;
-                      if (Pe.includes(ee.schematicId)) NP({
-                        schematicIdList: Pe.filter((Pe => Pe !== ee.schematicId))
+                  children: (0, Hk.jsx)(Gk.d, {
+                    loading: null === Ok,
+                    schematics: null !== Ok && void 0 !== Ok ? Ok : [],
+                    onSchematicPicked: function(kk) {
+                      const Rk = ek.mapOptions.schematicIdList;
+                      if (Rk.includes(kk.schematicId)) rR({
+                        schematicIdList: Rk.filter((Rk => Rk !== kk.schematicId))
                       });
                       else {
-                        if (Be && ie.mapOptions.schematicIdList.length >= Be) return;
-                        NP({
-                          schematicIdList: [...ie.mapOptions.schematicIdList, ee.schematicId]
+                        if (Pk && ek.mapOptions.schematicIdList.length >= Pk) return;
+                        rR({
+                          schematicIdList: [...ek.mapOptions.schematicIdList, kk.schematicId]
                         })
                       }
                     },
-                    selectedSchematicIdList: ie.mapOptions.schematicIdList,
+                    selectedSchematicIdList: ek.mapOptions.schematicIdList,
                     disableAutoExport: !0
                   })
                 })]
               })
-            }), Ce && (0, Je.jsxs)("div", {
+            }), mk && (0, Hk.jsxs)("div", {
               className: "BloxdForm",
-              children: [(0, Je.jsx)("div", {
+              children: [(0, Hk.jsx)("div", {
                 className: "SectionTitle",
-                children: Ue("customLobby:listedOptions")
-              }), (0, Je.jsxs)(Me.e, {
+                children: Jk("customLobby:listedOptions")
+              }), (0, Hk.jsxs)(rk.b, {
                 level: 2,
                 className: "SectionBody",
-                children: [(0, Je.jsx)(Fe.e, {
+                children: [(0, Hk.jsx)(lk.h, {
                   label: "general:description",
                   className: "CustomLobbyDescription",
-                  disabled: "Enter" !== Ee,
-                  children: (0, Je.jsx)(Ye.b, {
-                    onValueChange: (ee, Pe) => {
-                      eP("description", ee)
+                  disabled: "Enter" !== vk,
+                  children: (0, Hk.jsx)(wk.d, {
+                    onValueChange: (kk, Rk) => {
+                      RR("description", kk)
                     },
                     maxLength: 100,
-                    defaultValue: ie.listedOptions.description
+                    defaultValue: ek.listedOptions.description
                   })
-                }), (0, Je.jsx)(Fe.e, {
+                }), (0, Hk.jsx)(lk.h, {
                   label: "general:color",
                   circleInfoText: "customLobby:lobbyColorDescription",
-                  disabled: "Enter" !== Ee,
-                  children: (0, Je.jsx)(Me.e, {
+                  disabled: "Enter" !== vk,
+                  children: (0, Hk.jsx)(rk.b, {
                     level: 2,
                     surface: "panel",
                     className: "OtherInput",
-                    children: (0, Je.jsx)("input", {
+                    children: (0, Hk.jsx)("input", {
                       type: "color",
-                      value: ie.listedOptions.color,
-                      onChange: ee => {
-                        eP("color", ee.target.value)
+                      value: ek.listedOptions.color,
+                      onChange: kk => {
+                        RR("color", kk.target.value)
                       }
                     })
                   })
-                }), (0, Je.jsx)(Fe.e, {
+                }), (0, Hk.jsx)(lk.h, {
                   label: "general:emojis",
                   circleInfoText: "customLobby:lobbyEmojisDescription",
-                  disabled: "Enter" !== Ee,
-                  children: (0, Je.jsx)(Ye.b, {
-                    onValueChange: (ee, Pe) => {
-                      eP("emojis", ee)
+                  disabled: "Enter" !== vk,
+                  children: (0, Hk.jsx)(wk.d, {
+                    onValueChange: (kk, Rk) => {
+                      RR("emojis", kk)
                     },
                     maxLength: 6,
-                    defaultValue: ie.listedOptions.emojis
+                    defaultValue: ek.listedOptions.emojis
                   })
                 })]
               })]
-            }), Ce && re && (0, Je.jsxs)("div", {
+            }), mk && uk && (0, Hk.jsxs)("div", {
               className: "BloxdForm",
-              children: [(0, Je.jsx)("div", {
+              children: [(0, Hk.jsx)("div", {
                 className: "SectionTitle",
-                children: Ue("customLobby:advancedOptions")
-              }), (0, Je.jsxs)(Me.e, {
+                children: Jk("customLobby:advancedOptions")
+              }), (0, Hk.jsxs)(rk.b, {
                 level: 2,
                 className: "SectionBody",
-                children: [(0, Je.jsx)(Fe.e, {
+                children: [(0, Hk.jsx)(lk.h, {
                   label: "classic:worldGenSeed",
-                  disabled: "Enter" !== Ee,
-                  children: (0, Je.jsx)(Ye.b, {
-                    onValueChange: (ee, Pe) => {
-                      PP("worldGenSeed", ee)
+                  disabled: "Enter" !== vk,
+                  children: (0, Hk.jsx)(wk.d, {
+                    onValueChange: (kk, Rk) => {
+                      jR("worldGenSeed", kk)
                     },
-                    maxLength: je.G
+                    maxLength: nk.K
                   })
-                }), (0, Je.jsx)(Fe.e, {
+                }), (0, Hk.jsx)(lk.h, {
                   label: "classic:disableProtectors",
-                  disabled: "Enter" !== Ee,
-                  children: (0, Je.jsx)(Fe.c, {
-                    checked: ie.worldOptions.disableProtectors,
-                    setChecked: ee => {
-                      PP("disableProtectors", ee)
+                  disabled: "Enter" !== vk,
+                  children: (0, Hk.jsx)(lk.e, {
+                    checked: ek.worldOptions.disableProtectors,
+                    setChecked: kk => {
+                      jR("disableProtectors", kk)
                     }
                   })
-                }), (0, Je.jsx)(Fe.e, {
+                }), (0, Hk.jsx)(lk.h, {
                   label: "classic:disableTribeCreation",
-                  disabled: "Enter" !== Ee,
-                  children: (0, Je.jsx)(Fe.c, {
-                    checked: ie.worldOptions.disableTribeCreation,
-                    setChecked: ee => {
-                      PP("disableTribeCreation", ee)
+                  disabled: "Enter" !== vk,
+                  children: (0, Hk.jsx)(lk.e, {
+                    checked: ek.worldOptions.disableTribeCreation,
+                    setChecked: kk => {
+                      jR("disableTribeCreation", kk)
                     }
                   })
-                }), (0, Je.jsx)(Fe.e, {
+                }), (0, Hk.jsx)(lk.h, {
                   label: "classic:voidDeathHeight",
                   circleInfoText: "classic:voidDeathHeightDescription",
-                  disabled: "Enter" !== Ee,
-                  children: (0, Je.jsx)("input", {
+                  disabled: "Enter" !== vk,
+                  children: (0, Hk.jsx)("input", {
                     type: "number",
-                    max: Ze.A,
-                    value: null !== (te = ie.worldOptions.voidDeathHeight) && void 0 !== te ? te : "",
-                    onChange: ee => {
-                      const Pe = parseInt(ee.target.value);
-                      PP("voidDeathHeight", isNaN(Pe) ? null : Pe)
+                    max: qk.G,
+                    value: null !== (Tk = ek.worldOptions.voidDeathHeight) && void 0 !== Tk ? Tk : "",
+                    onChange: kk => {
+                      const Rk = parseInt(kk.target.value);
+                      jR("voidDeathHeight", isNaN(Rk) ? null : Rk)
                     }
                   })
-                }), (0, Je.jsx)(Fe.e, {
+                }), (0, Hk.jsx)(lk.h, {
                   label: "classic:disableLobbySpawn",
-                  disabled: "Enter" !== Ee,
-                  children: (0, Je.jsx)(Fe.c, {
-                    checked: ie.worldOptions.disableLobbySpawn,
-                    setChecked: ee => {
-                      PP("disableLobbySpawn", ee)
+                  disabled: "Enter" !== vk,
+                  children: (0, Hk.jsx)(lk.e, {
+                    checked: ek.worldOptions.disableLobbySpawn,
+                    setChecked: kk => {
+                      jR("disableLobbySpawn", kk)
                     }
                   })
-                }), (0, Je.jsx)(Fe.e, {
+                }), (0, Hk.jsx)(lk.h, {
                   label: "classic:worldBorder",
                   circleInfoText: "classic:worldBorderDescription",
-                  disabled: "Enter" !== Ee,
-                  children: (0, Je.jsx)("input", {
+                  disabled: "Enter" !== vk,
+                  children: (0, Hk.jsx)("input", {
                     type: "number",
-                    min: Ze.H,
-                    max: Ze.D,
-                    value: null !== (ve = ie.worldOptions.worldBorder) && void 0 !== ve ? ve : "",
-                    onChange: ee => {
-                      const Pe = parseInt(ee.target.value);
-                      PP("worldBorder", isNaN(Pe) ? null : Pe)
+                    min: qk.P,
+                    max: qk.J,
+                    value: null !== (Zk = ek.worldOptions.worldBorder) && void 0 !== Zk ? Zk : "",
+                    onChange: kk => {
+                      const Rk = parseInt(kk.target.value);
+                      jR("worldBorder", isNaN(Rk) ? null : Rk)
                     }
                   })
-                }), (0, Je.jsx)(Fe.e, {
+                }), (0, Hk.jsx)(lk.h, {
                   label: "classic:disableMobs",
-                  disabled: "Enter" !== Ee,
-                  children: (0, Je.jsx)(Fe.c, {
-                    checked: ie.worldOptions.disableMobs,
-                    setChecked: ee => {
-                      PP("disableMobs", ee)
+                  disabled: "Enter" !== vk,
+                  children: (0, Hk.jsx)(lk.e, {
+                    checked: ek.worldOptions.disableMobs,
+                    setChecked: kk => {
+                      jR("disableMobs", kk)
                     }
                   })
-                }), (0, Je.jsx)(Fe.e, {
+                }), (0, Hk.jsx)(lk.h, {
                   label: "classic:disableReplays",
                   circleInfoText: "classic:disableReplaysDescription",
-                  disabled: "Enter" !== Ee,
-                  children: (0, Je.jsx)(Fe.c, {
-                    checked: !0 === ie.worldOptions.disableReplays,
-                    setChecked: ee => {
-                      PP("disableReplays", ee)
+                  disabled: "Enter" !== vk,
+                  children: (0, Hk.jsx)(lk.e, {
+                    checked: !0 === ek.worldOptions.disableReplays,
+                    setChecked: kk => {
+                      jR("disableReplays", kk)
                     }
                   })
                 })]
               })]
-            }), re && (0, Je.jsx)(Ke.c, {
-              callbacks: MP,
-              disabled: "Enter" !== Ee,
-              advancedMode: Ce
+            }), uk && (0, Hk.jsx)(Kk.c, {
+              callbacks: YR,
+              disabled: "Enter" !== vk,
+              advancedMode: mk
             })]
           })
-        }), (0, Je.jsxs)("div", {
+        }), (0, Hk.jsxs)("div", {
           className: "CreateCustomLobbyFooter",
-          children: [(0, Je.jsx)(Le.m, {
+          children: [(0, Hk.jsx)(Ek.j, {
             className: "CreateCustomLobbyButton",
             padDefaultFocus: !0,
-            loading: "Enter" !== Ee,
+            loading: "Enter" !== vk,
             onClick: () => {
               !async function() {
-                if ("Enter" === Ee) {
-                  Te("Loading"), ge("");
+                if ("Enter" === vk) {
+                  fk("Loading"), Vk("");
                   try {
-                    await Re.c.createCustomLobby(ie), Te("Success")
-                  } catch (ee) {
-                    ge(ee.message), console.error(ee.message), Te("Enter")
+                    await Ck.c.createCustomLobby(ek), fk("Success")
+                  } catch (kk) {
+                    Vk(kk.message), console.error(kk.message), fk("Enter")
                   }
                 }
               }()
             },
-            children: Ue("general:create")
-          }), re && (0, Je.jsx)("div", {
+            children: Jk("general:create")
+          }), uk && (0, Hk.jsx)("div", {
             className: "CreateCustomLobbyAdvancedToggle",
-            "data-pad-ignore": qP || void 0,
-            children: (0, Je.jsx)(Fe.e, {
+            "data-pad-ignore": QR || void 0,
+            children: (0, Hk.jsx)(lk.h, {
               label: "customLobby:showAdvancedOptions",
-              disabled: qP,
+              disabled: QR,
               onLabelClick: () => {
-                fe(!Ce)
+                hk(!mk)
               },
-              children: (0, Je.jsx)(Fe.c, {
-                checked: Ce,
-                setChecked: fe
+              children: (0, Hk.jsx)(lk.e, {
+                checked: mk,
+                setChecked: hk
               })
             })
-          }), oe && (0, Je.jsx)("div", {
+          }), ik && (0, Hk.jsx)("div", {
             className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: oe
+            children: ik
           })]
         })]
       })
     }
   },
-  38364: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => le
+  38565: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => ck
     });
-    var Me = Ne(1373),
-      qe = Ne.n(Me),
-      ye = Ne(64),
-      Ye = Ne(7086),
-      te = Ne(1411);
+    var rk = jk(1383),
+      Yk = jk.n(rk),
+      Qk = jk(76),
+      wk = jk(7047),
+      Tk = jk(1413);
 
-    function le(ee) {
+    function ck(kk) {
       let {
-        locked: Pe,
-        children: Ne
-      } = ee;
-      const Me = (0, ye.useRef)(null),
-        le = (0, Ye.e)(Me, "y");
-      return (0, te.jsx)("div", {
-        ref: Me,
-        className: qe()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: le.before,
-          CreateCustomLobbyBodyMoreBelow: le.after
+        locked: Rk,
+        children: jk
+      } = kk;
+      const rk = (0, Qk.useRef)(null),
+        ck = (0, wk.g)(rk, "y");
+      return (0, Tk.jsx)("div", {
+        ref: rk,
+        className: Yk()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: ck.before,
+          CreateCustomLobbyBodyMoreBelow: ck.after
         }),
-        "data-pad-ignore": Pe || void 0,
-        children: Ne
+        "data-pad-ignore": Rk || void 0,
+        children: jk
       })
     }
   },
-  38352: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => Re,
-      d: () => me
+  38551: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Ck,
+      e: () => Gk
     });
-    var Me = Ne(64),
-      qe = Ne(1834),
-      ye = Ne(1535),
-      Ye = Ne(1982),
-      te = Ne(6541),
-      le = Ne(8002),
-      se = Ne(1623),
-      Qe = Ne(1658),
-      xe = Ne(1411);
+    var rk = jk(76),
+      Yk = jk(1828),
+      Qk = jk(1528),
+      wk = jk(1982),
+      Tk = jk(6534),
+      ck = jk(7947),
+      yk = jk(1606),
+      Uk = jk(1642),
+      Ak = jk(1413);
 
-    function Re(ee) {
+    function Ck(kk) {
       let {
-        loading: Pe,
-        schematics: Ne,
-        onSchematicPicked: Me,
-        selectedSchematicIdList: qe = [],
-        disableAutoExport: le
-      } = ee;
+        loading: Rk,
+        schematics: jk,
+        onSchematicPicked: rk,
+        selectedSchematicIdList: Yk = [],
+        disableAutoExport: ck
+      } = kk;
       const {
-        t: se
-      } = (0, ye.D)();
-      return (0, xe.jsxs)("div", {
+        t: yk
+      } = (0, Qk.D)();
+      return (0, Ak.jsxs)("div", {
         className: "SchematicList",
-        children: [Pe && (0, xe.jsx)(Ye.b, {}), !Pe && 0 === Ne.length && (0, xe.jsx)("div", {
+        children: [Rk && (0, Ak.jsx)(wk.c, {}), !Rk && 0 === jk.length && (0, Ak.jsx)("div", {
           className: "NoSchematicsText",
-          children: se("worldBuilder:noSavedSchematic")
-        }), !Pe && Ne.map((ee => (0, xe.jsx)(te.h, {
+          children: yk("worldBuilder:noSavedSchematic")
+        }), !Rk && jk.map((kk => (0, Ak.jsx)(Tk.e, {
           source: {
             type: "schematic",
-            schematic: ee
+            schematic: kk
           },
           gameWidth: "25%",
           useLongRatio: !0,
           onClick: () => {
-            Me(ee)
+            rk(kk)
           },
-          isSelected: qe.includes(ee.schematicId),
+          isSelected: Yk.includes(kk.schematicId),
           hideCcu: !0,
           hideFavourites: !0,
           showPublishedChip: !0,
           hideUnpublishedChip: !0,
-          disabled: ee.isAutoExported && le,
+          disabled: kk.isAutoExported && ck,
           disabledReason: "worldBuilder:autoExportDisabled"
-        }, ee.schematicId)))]
+        }, kk.schematicId)))]
       })
     }
 
-    function Le(ee) {
+    function Ek(kk) {
       let {
-        ownedSchematics: Pe,
-        currentWorldSchematicId: Ne,
-        onClose: qe
-      } = ee;
+        ownedSchematics: Rk,
+        currentWorldSchematicId: jk,
+        onClose: Yk
+      } = kk;
       const {
-        t: Ye
-      } = (0, ye.D)(), [te, Le] = (0, Me.useState)(null);
-      return (0, xe.jsxs)("div", {
+        t: wk
+      } = (0, Qk.D)(), [Tk, Ek] = (0, rk.useState)(null);
+      return (0, Ak.jsxs)("div", {
         className: "SchematicListWindow",
-        children: [null === te && (0, xe.jsxs)(xe.Fragment, {
-          children: [(0, xe.jsx)(Qe.b, {
+        children: [null === Tk && (0, Ak.jsxs)(Ak.Fragment, {
+          children: [(0, Ak.jsx)(Uk.c, {
             role: "heading",
             "aria-level": 1,
-            children: Ye("worldBuilder:schematicList")
-          }), (0, xe.jsxs)("div", {
+            children: wk("worldBuilder:schematicList")
+          }), (0, Ak.jsxs)("div", {
             className: "SchematicPopupBody",
-            children: [(0, xe.jsx)("h2", {
+            children: [(0, Ak.jsx)("h2", {
               className: "SchematicPopupSubtitle",
-              children: Ye("worldBuilder:clickSchematicForOptions")
-            }), (0, xe.jsx)(se.e, {
+              children: wk("worldBuilder:clickSchematicForOptions")
+            }), (0, Ak.jsx)(yk.b, {
               level: 2,
               className: "SchematicPopupSchematicListContainer",
-              children: (0, xe.jsx)(Re, {
+              children: (0, Ak.jsx)(Ck, {
                 loading: !1,
-                schematics: Pe,
-                onSchematicPicked: ee => {
-                  Le(ee)
+                schematics: Rk,
+                onSchematicPicked: kk => {
+                  Ek(kk)
                 },
                 disableAutoExport: !1
               })
             })]
           })]
-        }), null !== te && (0, xe.jsx)(le.j, {
-          schematic: te,
-          inSourceWorld: te.schematicId === Ne,
-          onSchematicUpdate: ee => {
-            Le(ee)
+        }), null !== Tk && (0, Ak.jsx)(ck.i, {
+          schematic: Tk,
+          inSourceWorld: Tk.schematicId === jk,
+          onSchematicUpdate: kk => {
+            Ek(kk)
           },
           onClose: () => {
-            Le(null), qe()
+            Ek(null), Yk()
           }
         })]
       })
     }
 
-    function me(ee) {
+    function Gk(kk) {
       let {
-        ownedSchematics: Pe,
-        currentWorldSchematicId: Ne,
-        onClose: Me
-      } = ee;
-      qe.NotificationProvider.showCustomPopup({
-        body: ee => (0, xe.jsx)(Le, {
-          ownedSchematics: Pe,
-          currentWorldSchematicId: Ne,
-          onClose: ee
+        ownedSchematics: Rk,
+        currentWorldSchematicId: jk,
+        onClose: rk
+      } = kk;
+      Yk.NotificationProvider.showCustomPopup({
+        body: kk => (0, Ak.jsx)(Ek, {
+          ownedSchematics: Rk,
+          currentWorldSchematicId: jk,
+          onClose: kk
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: Me,
+        onClose: rk,
         unlockPointerKey: "schematicListPopup"
       })
     }
   },
-  7976: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Re
+  7920: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => Ck
     });
-    var Me = Ne(1373),
-      qe = Ne.n(Me),
-      ye = Ne(1874),
-      Ye = Ne(1982),
-      te = Ne(5186),
-      le = Ne(846),
-      se = Ne(5119),
-      Qe = Ne(6578),
-      xe = Ne(1411);
+    var rk = jk(1383),
+      Yk = jk.n(rk),
+      Qk = jk(1867),
+      wk = jk(1982),
+      Tk = jk(5161),
+      ck = jk(835),
+      yk = jk(5114),
+      Uk = jk(6556),
+      Ak = jk(1413);
 
-    function Re(ee) {
+    function Ck(kk) {
       let {
-        game: Pe
-      } = ee;
-      const Ne = (0, le.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        Me = (0, se.g)(Pe, Ne),
-        Re = (0, te.f)(Me),
-        Le = void 0 !== Re.blurhash;
-      return (0, xe.jsxs)("div", {
+        game: Rk
+      } = kk;
+      const jk = (0, ck.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        rk = (0, yk.g)(Rk, jk),
+        Ck = (0, Tk.f)(rk),
+        Ek = void 0 !== Ck.blurhash;
+      return (0, Ak.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Re.isLoading && !Le && (0, xe.jsx)(Ye.b, {
+        children: [Ck.isLoading && !Ek && (0, Ak.jsx)(wk.c, {
           loaderType: "Secondary"
-        }), !Re.failed && (null !== Re.src || Le) && (0, xe.jsx)("div", {
-          className: qe()("SchematicImage", Qe.e, {
-            SchematicImageFadeIn: Re.fadeIn && !Le
+        }), !Ck.failed && (null !== Ck.src || Ek) && (0, Ak.jsx)("div", {
+          className: Yk()("SchematicImage", Uk.g, {
+            SchematicImageFadeIn: Ck.fadeIn && !Ek
           }),
-          style: (0, Qe.c)(Re),
-          children: (0, xe.jsx)(Qe.b, {
-            image: Re
+          style: (0, Uk.f)(Ck),
+          children: (0, Ak.jsx)(Uk.b, {
+            image: Ck
           })
-        }), Re.failed && (0, xe.jsx)("div", {
+        }), Ck.failed && (0, Ak.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, xe.jsx)(ye.b, {
+          children: (0, Ak.jsx)(Qk.e, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  8110: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => ue
+  8035: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Dk
     });
-    var Me = Ne(64),
-      qe = Ne(1373),
-      ye = Ne.n(qe),
-      Ye = Ne(8062),
-      te = Ne(1982),
-      le = Ne(1535),
-      se = Ne(6199),
-      Qe = Ne(6324),
-      xe = Ne(1874),
-      Re = Ne(6202),
-      Le = Ne(8114),
-      me = Ne(8117),
-      he = Ne(1411);
+    var rk = jk(76),
+      Yk = jk(1383),
+      Qk = jk.n(Yk),
+      wk = jk(7986),
+      Tk = jk(1982),
+      ck = jk(1528),
+      yk = jk(6173),
+      Uk = jk(6316),
+      Ak = jk(1867),
+      Ck = jk(6178),
+      Ek = jk(8041),
+      Gk = jk(8048),
+      Lk = jk(1413);
 
-    function ue(ee) {
+    function Dk(kk) {
       let {
-        folderName: Pe,
-        onTexturePackUpdated: qe,
-        disabled: ue = !1,
-        maxFileSizeMb: He,
-        packOwner: Xe
-      } = ee;
+        folderName: Rk,
+        onTexturePackUpdated: Yk,
+        disabled: Dk = !1,
+        maxFileSizeMb: bk,
+        packOwner: Bk
+      } = kk;
       const {
-        t: de
-      } = (0, le.D)(), [Ve, Fe] = (0, Me.useState)(!1), [Se, Ze] = (0, Me.useState)(null), [je, Ke] = (0, Me.useState)(null), ze = (0, Me.useRef)(null);
-      async function We(ee) {
-        Fe(!0);
+        t: Ik
+      } = (0, ck.D)(), [dk, lk] = (0, rk.useState)(!1), [Sk, qk] = (0, rk.useState)(null), [nk, Kk] = (0, rk.useState)(null), ak = (0, rk.useRef)(null);
+      async function pk(kk) {
+        lk(!0);
         try {
-          const Pe = await (0, se.l)(ee);
-          if ("customGame" === Xe && (0, Qe.j)(Pe)) return void Ze(de(Qe.d));
-          if (void 0 !== He) {
-            const ee = JSON.stringify(Pe).length / 1048576;
-            if (ee > He) return void Ze(de("customTexturePack:packTooBig", {
-              size: ee.toFixed(1),
-              max: He
+          const Rk = await (0, yk.q)(kk);
+          if ("customGame" === Bk && (0, Uk.i)(Rk)) return void qk(Ik(Uk.d));
+          if (void 0 !== bk) {
+            const kk = JSON.stringify(Rk).length / 1048576;
+            if (kk > bk) return void qk(Ik("customTexturePack:packTooBig", {
+              size: kk.toFixed(1),
+              max: bk
             }))
           }
-          Ze(null), Ke(null), qe(Pe), ze.current = Pe,
-            function(ee, Pe) {
-              const Me = ee.modelOverrides;
-              Me && Ne.e(309).then((() => Ne(39166))).then((Ne => {
+          qk(null), Kk(null), Yk(Rk), ak.current = Rk,
+            function(kk, Rk) {
+              const rk = kk.modelOverrides;
+              rk && jk.e(309).then((() => jk(39368))).then((jk => {
                 let {
-                  packDisplayName: qe,
-                  refusedPackModels: ye,
-                  packModelSummary: Ye
-                } = Ne;
-                const te = qe(ee.metaData);
-                Pe(Ye(te, ye(te, Me, !1)))
-              })).catch((ee => {
-                console.error("Checking the texture pack's models failed:", ee)
+                  packDisplayName: Yk,
+                  refusedPackModels: Qk,
+                  packModelSummary: wk
+                } = jk;
+                const Tk = Yk(kk.metaData);
+                Rk(wk(Tk, Qk(Tk, rk, !1)))
+              })).catch((kk => {
+                console.error("Checking the texture pack's models failed:", kk)
               }))
-            }(Pe, (ee => {
-              ze.current === Pe && Ke(ee)
+            }(Rk, (kk => {
+              ak.current === Rk && Kk(kk)
             }))
-        } catch (Pe) {
-          if (Pe instanceof Re.d) {
-            const ee = "customTexturePack:invalidPack" !== Pe.translationKey || (0, me.e)() ? Pe.translationKey : "customTexturePack:invalidPackZip";
-            Ze((0, Le.i)(de, ee, Pe.params))
-          } else console.error("Couldn't read the texture pack", Pe), Ze(de("customTexturePack:errorTitle"))
+        } catch (Rk) {
+          if (Rk instanceof Ck.b) {
+            const kk = "customTexturePack:invalidPack" !== Rk.translationKey || (0, Gk.e)() ? Rk.translationKey : "customTexturePack:invalidPackZip";
+            qk((0, Ek.k)(Ik, kk, Rk.params))
+          } else console.error("Couldn't read the texture pack", Rk), qk(Ik("customTexturePack:errorTitle"))
         } finally {
-          Fe(!1)
+          lk(!1)
         }
       }
       const {
-        getRootProps: ke,
-        getInputProps: De,
-        isDragActive: Je,
-        open: ve
-      } = (0, Ye.e)({
-        onDrop: We,
+        getRootProps: zk,
+        getInputProps: Fk,
+        isDragActive: Hk,
+        open: Zk
+      } = (0, wk.e)({
+        onDrop: pk,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: ue
+        disabled: Dk
       });
-      return (0, he.jsxs)("div", {
+      return (0, Lk.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, he.jsxs)("div", {
+        children: [(0, Lk.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [de("settingsMenu:customTextureWarning"), ".", (0, he.jsx)("br", {}), de("settingsMenu:viewDocumentation"), ":", " ", (0, he.jsx)("a", {
+          children: [Ik("settingsMenu:customTextureWarning"), ".", (0, Lk.jsx)("br", {}), Ik("settingsMenu:viewDocumentation"), ":", " ", (0, Lk.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), Se && (0, he.jsxs)("div", {
+        }), Sk && (0, Lk.jsxs)("div", {
           className: "CustomTextureError",
-          children: [de("general:error"), ": ", Se]
-        }), je && (0, he.jsx)("div", {
+          children: [Ik("general:error"), ": ", Sk]
+        }), nk && (0, Lk.jsx)("div", {
           className: "CustomTextureError",
-          children: je
-        }), (0, he.jsxs)("div", {
-          ...ke({
-            className: ye()("CustomTextureFolderUpload", {
-              ActiveDrag: Je,
-              Disabled: ue
+          children: nk
+        }), (0, Lk.jsxs)("div", {
+          ...zk({
+            className: Qk()("CustomTextureFolderUpload", {
+              ActiveDrag: Hk,
+              Disabled: Dk
             })
           }),
-          children: [(0, he.jsx)("input", {
-            ...De({
+          children: [(0, Lk.jsx)("input", {
+            ...Fk({
               webkitdirectory: "true"
             })
-          }), Ve && (0, he.jsx)("div", {
+          }), dk && (0, Lk.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, he.jsx)(te.b, {})
-          }), !Ve && !Je && Pe && (0, he.jsxs)(he.Fragment, {
-            children: [(0, he.jsx)("div", {
+            children: (0, Lk.jsx)(Tk.c, {})
+          }), !dk && !Hk && Rk && (0, Lk.jsxs)(Lk.Fragment, {
+            children: [(0, Lk.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, he.jsx)(xe.b, {
+              children: (0, Lk.jsx)(Ak.e, {
                 name: "folder-image"
               })
-            }), (0, he.jsx)("div", {
+            }), (0, Lk.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: Pe
+              children: Rk
             })]
-          }), !Ve && (Je || !Pe) && (0, he.jsxs)(he.Fragment, {
-            children: [(0, he.jsx)("div", {
+          }), !dk && (Hk || !Rk) && (0, Lk.jsxs)(Lk.Fragment, {
+            children: [(0, Lk.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, he.jsx)(xe.b, {
+              children: (0, Lk.jsx)(Ak.e, {
                 name: "up-from-bracket"
               })
-            }), (0, he.jsx)("div", {
+            }), (0, Lk.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: de((0, me.e)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: Ik((0, Gk.e)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !Ve && (0, he.jsx)(me.c, {
-            disabled: ue,
-            openFolderPicker: ve,
-            onFiles: ee => {
-              We(ee)
+          }), !dk && (0, Lk.jsx)(Gk.c, {
+            disabled: Dk,
+            openFolderPicker: Zk,
+            onFiles: kk => {
+              pk(kk)
             }
           })]
         })]
       })
     }
   },
-  8117: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => Qe,
-      e: () => se
+  8048: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => Uk,
+      e: () => yk
     });
-    var Me = Ne(64),
-      qe = Ne(1974),
-      ye = Ne(1535),
-      Ye = Ne(99),
-      te = Ne(6143),
-      le = Ne(1411);
+    var rk = jk(76),
+      Yk = jk(1970),
+      Qk = jk(1528),
+      wk = jk(117),
+      Tk = jk(6111),
+      ck = jk(1413);
 
-    function se() {
-      return !(0, Ye.isMobile)()
+    function yk() {
+      return !(0, wk.isMobile)()
     }
 
-    function Qe(ee) {
+    function Uk(kk) {
       let {
-        disabled: Pe,
-        openFolderPicker: Ne,
-        onFiles: Ye
-      } = ee;
+        disabled: Rk,
+        openFolderPicker: jk,
+        onFiles: wk
+      } = kk;
       const {
-        t: Qe
-      } = (0, ye.D)(), xe = (0, Me.useRef)(null);
-      return (0, le.jsxs)("div", {
+        t: Uk
+      } = (0, Qk.D)(), Ak = (0, rk.useRef)(null);
+      return (0, ck.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, le.jsx)("input", {
-          ref: xe,
+        children: [(0, ck.jsx)("input", {
+          ref: Ak,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(ee) {
-            const Pe = Array.from(ee.target.files);
-            ee.target.value = "", Ye(Pe)
+          onChange: function(kk) {
+            const Rk = Array.from(kk.target.files);
+            kk.target.value = "", wk(Rk)
           }
-        }), se() && (0, le.jsx)(qe.e, {
-          disabled: Pe,
-          onClick: Ne,
-          children: Qe("general:chooseFolder")
-        }), (0, le.jsx)(qe.e, {
-          disabled: Pe,
+        }), yk() && (0, ck.jsx)(Yk.d, {
+          disabled: Rk,
+          onClick: jk,
+          children: Uk("general:chooseFolder")
+        }), (0, ck.jsx)(Yk.d, {
+          disabled: Rk,
           onClick: () => {
-            (0, te.g)(xe.current)
+            (0, Tk.e)(Ak.current)
           },
-          children: Qe("general:chooseZip")
+          children: Uk("general:chooseZip")
         })]
       })
     }
   },
-  8105: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => he,
-      f: () => ue
+  8030: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Lk,
+      i: () => Dk
     });
-    var Me = Ne(6199),
-      qe = Ne(3070),
-      ye = Ne(64),
-      Ye = Ne(1373),
-      te = Ne.n(Ye),
-      le = Ne(1623),
-      se = Ne(1982),
-      Qe = Ne(6197),
-      xe = Ne(1834),
-      Re = Ne(8110),
-      Le = Ne(8119),
-      me = Ne(1411);
+    var rk = jk(6173),
+      Yk = jk(3046),
+      Qk = jk(76),
+      wk = jk(1383),
+      Tk = jk.n(wk),
+      ck = jk(1606),
+      yk = jk(1982),
+      Uk = jk(6164),
+      Ak = jk(1828),
+      Ck = jk(8035),
+      Ek = jk(8056),
+      Gk = jk(1413);
 
-    function he() {
-      var ee;
-      const [, Pe] = (0, ye.useReducer)((ee => ee + 1), 0);
+    function Lk() {
+      var kk;
+      const [, Rk] = (0, Qk.useReducer)((kk => kk + 1), 0);
 
-      function Ne(ee) {
-        Qe.d.setFromJson(ee, "player");
-        const Ne = Qe.d.saveTexturePack(),
-          Me = Qe.d.toJson();
-        Ne.then((ee => {
-          ee && (0, Le.e)(Me)
-        })), Pe()
+      function jk(kk) {
+        Uk.c.setFromJson(kk, "player");
+        const jk = Uk.c.saveTexturePack(),
+          rk = Uk.c.toJson();
+        jk.then((kk => {
+          kk && (0, Ek.d)(rk)
+        })), Rk()
       }
-      async function Ye(ee) {
-        if (Qe.d.getId() !== ee.metaData.id) {
-          if (Qe.d.getId() === qe.p.CUSTOM && Qe.d.getFromFolderName()) {
-            const ee = xe.NotificationProvider.showPromptPopup({
+      async function wk(kk) {
+        if (Uk.c.getId() !== kk.metaData.id) {
+          if (Uk.c.getId() === Yk.r.CUSTOM && Uk.c.getFromFolderName()) {
+            const kk = Ak.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -959,27 +959,27 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await ee.getResult()) return
+            if (!0 !== await kk.getResult()) return
           }
-          Ne(ee)
+          jk(kk)
         }
       }
-      const te = Me.c,
-        le = [te, ...Object.values(qe.p).filter((ee => ee !== te))];
-      return (0, me.jsx)(me.Fragment, {
-        children: (0, me.jsxs)("div", {
+      const Tk = rk.e,
+        ck = [Tk, ...Object.values(Yk.r).filter((kk => kk !== Tk))];
+      return (0, Gk.jsx)(Gk.Fragment, {
+        children: (0, Gk.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, me.jsx)("div", {
+          children: [(0, Gk.jsx)("div", {
             className: "TexturePackList",
-            children: le.map((ee => (0, me.jsx)(ue, {
-              id: ee,
-              isSelected: ee === Qe.d.getId(),
-              setSelected: Ye
-            }, ee)))
-          }), Qe.d.getId() === qe.p.CUSTOM && (0, me.jsx)(Re.d, {
-            folderName: null !== (ee = Qe.d.getFromFolderName()) && void 0 !== ee ? ee : null,
-            onTexturePackUpdated: function(ee) {
-              Ne(ee)
+            children: ck.map((kk => (0, Gk.jsx)(Dk, {
+              id: kk,
+              isSelected: kk === Uk.c.getId(),
+              setSelected: wk
+            }, kk)))
+          }), Uk.c.getId() === Yk.r.CUSTOM && (0, Gk.jsx)(Ck.d, {
+            folderName: null !== (kk = Uk.c.getFromFolderName()) && void 0 !== kk ? kk : null,
+            onTexturePackUpdated: function(kk) {
+              jk(kk)
             },
             packOwner: "player"
           })]
@@ -987,254 +987,254 @@ export const modules = {
       })
     }
 
-    function ue(ee) {
+    function Dk(kk) {
       let {
-        id: Pe,
-        isSelected: Ne,
-        setSelected: Ye,
-        disabled: Qe = !1
-      } = ee;
-      const [xe, Re] = (0, ye.useState)(!0), [Le, he] = (0, ye.useState)(""), [ue, He] = (0, ye.useState)(""), [Xe, de] = (0, ye.useState)(""), Ve = (0, ye.useRef)({});
-      return (0, ye.useEffect)((() => {
-        (0, Me.k)(Pe).then((ee => {
-          var Pe;
-          ee && (Ve.current = ee, Re(!1), he(Ve.current.metaData.name), He(Ve.current.metaData.author), de(null !== (Pe = Ve.current.metaData.previewImage) && void 0 !== Pe ? Pe : ""))
-        })).catch((ee => {
-          console.warn(`Failed to fetch texture pack ${Pe}`, ee)
+        id: Rk,
+        isSelected: jk,
+        setSelected: wk,
+        disabled: Uk = !1
+      } = kk;
+      const [Ak, Ck] = (0, Qk.useState)(!0), [Ek, Lk] = (0, Qk.useState)(""), [Dk, bk] = (0, Qk.useState)(""), [Bk, Ik] = (0, Qk.useState)(""), dk = (0, Qk.useRef)({});
+      return (0, Qk.useEffect)((() => {
+        (0, rk.n)(Rk).then((kk => {
+          var Rk;
+          kk && (dk.current = kk, Ck(!1), Lk(dk.current.metaData.name), bk(dk.current.metaData.author), Ik(null !== (Rk = dk.current.metaData.previewImage) && void 0 !== Rk ? Rk : ""))
+        })).catch((kk => {
+          console.warn(`Failed to fetch texture pack ${Rk}`, kk)
         }))
-      }), [Pe]), (0, me.jsxs)(le.e, {
+      }), [Rk]), (0, Gk.jsxs)(ck.b, {
         level: 3,
         "data-pad-focusable": !0,
-        "aria-disabled": Qe || void 0,
-        className: te()("TexturePack", {
-          Selected: Ne,
-          Custom: Pe === qe.p.CUSTOM,
-          Disabled: Qe
+        "aria-disabled": Uk || void 0,
+        className: Tk()("TexturePack", {
+          Selected: jk,
+          Custom: Rk === Yk.r.CUSTOM,
+          Disabled: Uk
         }),
         onClick: () => {
-          xe || Qe || Ye(Ve.current)
+          Ak || Uk || wk(dk.current)
         },
-        children: [(0, me.jsx)("div", {
+        children: [(0, Gk.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: Xe ? `url(${Xe})` : void 0
+            backgroundImage: Bk ? `url(${Bk})` : void 0
           }
-        }), xe && (0, me.jsx)("div", {
+        }), Ak && (0, Gk.jsx)("div", {
           className: "TexturePackName",
-          children: (0, me.jsx)(se.b, {})
-        }), !xe && Le && (0, me.jsx)("div", {
+          children: (0, Gk.jsx)(yk.c, {})
+        }), !Ak && Ek && (0, Gk.jsx)("div", {
           className: "TexturePackName",
-          children: Le
-        }), !xe && ue && (0, me.jsx)("div", {
+          children: Ek
+        }), !Ak && Dk && (0, Gk.jsx)("div", {
           className: "TexturePackAuthor",
-          children: ue
+          children: Dk
         })]
       })
     }
   },
-  8114: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => te,
-      f: () => Ye,
-      i: () => ye
+  8041: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Tk,
+      h: () => wk,
+      k: () => Qk
     });
-    var Me = Ne(5808);
-    const qe = [ee => ee.strict ? "strict" : "nonStrict", ee => ee.program];
+    var rk = jk(5754);
+    const Yk = [kk => kk.strict ? "strict" : "nonStrict", kk => kk.program];
 
-    function ye(ee, Pe) {
-      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Me = {};
-      for (const qe in Ne) Me[qe] = `\0${qe}\0`;
-      return ee(Pe, Me).replace(/\0(\w+)\0/g, ((ee, Pe) => Ne[Pe]))
+    function Qk(kk, Rk) {
+      let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const rk = {};
+      for (const Yk in jk) rk[Yk] = `\0${Yk}\0`;
+      return kk(Rk, rk).replace(/\0(\w+)\0/g, ((kk, Rk) => jk[Rk]))
     }
 
-    function Ye(ee) {
-      return null === ee.file ? null : ee.line > 0 ? `${ee.file}:${ee.line}` : ee.file
+    function wk(kk) {
+      return null === kk.file ? null : kk.line > 0 ? `${kk.file}:${kk.line}` : kk.file
     }
 
-    function te(ee) {
-      const Pe = new Map(ee.map((ee => [le(ee).join("."), ee])));
-      if (0 === Pe.size) return [];
-      const Ne = Qe([...Pe.values()]);
-      return 0 === Ne[0].length ? [] : Ne
+    function Tk(kk) {
+      const Rk = new Map(kk.map((kk => [ck(kk).join("."), kk])));
+      if (0 === Rk.size) return [];
+      const jk = Uk([...Rk.values()]);
+      return 0 === jk[0].length ? [] : jk
     }
 
-    function le(ee) {
-      return qe.map((Pe => Pe(ee)))
+    function ck(kk) {
+      return Yk.map((Rk => Rk(kk)))
     }
-    const se = qe.map((ee => new Set(Me.g.map(ee)).size));
+    const yk = Yk.map((kk => new Set(rk.i.map(kk)).size));
 
-    function Qe(ee) {
-      const Pe = qe.map((Pe => new Set(ee.map(Pe)))),
-        Ne = Pe.reduce(((ee, Pe) => ee * Pe.size), 1),
-        Me = Pe.every(((ee, Pe) => 1 === ee.size || ee.size === se[Pe]));
-      if (Ne === ee.length && Me) return [qe.filter(((ee, Ne) => 1 === Pe[Ne].size)).map((Pe => Pe(ee[0])))];
-      let ye = null;
-      for (let Ye = 0; Ye < qe.length; Ye++) {
-        if (1 === Pe[Ye].size) continue;
-        const Ne = xe(ee, qe[Ye]).flatMap(Qe);
-        (null === ye || Ne.length < ye.length) && (ye = Ne)
+    function Uk(kk) {
+      const Rk = Yk.map((Rk => new Set(kk.map(Rk)))),
+        jk = Rk.reduce(((kk, Rk) => kk * Rk.size), 1),
+        rk = Rk.every(((kk, Rk) => 1 === kk.size || kk.size === yk[Rk]));
+      if (jk === kk.length && rk) return [Yk.filter(((kk, jk) => 1 === Rk[jk].size)).map((Rk => Rk(kk[0])))];
+      let Qk = null;
+      for (let wk = 0; wk < Yk.length; wk++) {
+        if (1 === Rk[wk].size) continue;
+        const jk = Ak(kk, Yk[wk]).flatMap(Uk);
+        (null === Qk || jk.length < Qk.length) && (Qk = jk)
       }
-      return ye
+      return Qk
     }
 
-    function xe(ee, Pe) {
-      const Ne = new Map;
-      for (const qe of ee) {
-        var Me;
-        const ee = Pe(qe);
-        Ne.set(ee, [...null !== (Me = Ne.get(ee)) && void 0 !== Me ? Me : [], qe])
+    function Ak(kk, Rk) {
+      const jk = new Map;
+      for (const Yk of kk) {
+        var rk;
+        const kk = Rk(Yk);
+        jk.set(kk, [...null !== (rk = jk.get(kk)) && void 0 !== rk ? rk : [], Yk])
       }
-      return [...Ne.values()]
+      return [...jk.values()]
     }
   },
-  38359: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => Qe,
-      f: () => xe
+  38556: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => Uk,
+      f: () => Ak
     });
-    var Me = Ne(1623),
-      qe = (Ne(64), Ne(1373)),
-      ye = Ne.n(qe),
-      Ye = Ne(7145),
-      te = Ne(449),
-      le = Ne(1535),
-      se = Ne(1411);
+    var rk = jk(1606),
+      Yk = (jk(76), jk(1383)),
+      Qk = jk.n(Yk),
+      wk = jk(7094),
+      Tk = jk(460),
+      ck = jk(1528),
+      yk = jk(1413);
 
-    function Qe(ee) {
+    function Uk(kk) {
       let {
-        value: Pe,
-        onChange: Ne,
-        showAll: qe,
-        disabled: Qe = !1
-      } = ee;
+        value: Rk,
+        onChange: jk,
+        showAll: Yk,
+        disabled: Uk = !1
+      } = kk;
       const {
-        t: xe
-      } = (0, le.D)();
-      return (0, se.jsxs)("div", {
-        className: ye()("BloxdForm GamemodeForm", {
-          BasicOptions: !qe
+        t: Ak
+      } = (0, ck.D)();
+      return (0, yk.jsxs)("div", {
+        className: Qk()("BloxdForm GamemodeForm", {
+          BasicOptions: !Yk
         }),
-        children: [(0, se.jsx)("div", {
+        children: [(0, yk.jsx)("div", {
           className: "SectionTitle",
-          children: xe("classic:defaultGamemode")
-        }), (0, se.jsx)(Me.e, {
+          children: Ak("classic:defaultGamemode")
+        }), (0, yk.jsx)(rk.b, {
           level: 2,
           className: "SectionBody",
-          children: Ye.z.map((ee => qe || (0, Ye.t)(ee) ? (0, se.jsx)("button", {
+          children: wk.K.map((kk => Yk || (0, wk.B)(kk) ? (0, yk.jsx)("button", {
             type: "button",
-            className: ye()("WorldGamemode", {
-              Selected: Pe === ee
+            className: Qk()("WorldGamemode", {
+              Selected: Rk === kk
             }),
-            disabled: Qe,
+            disabled: Uk,
             onClick: () => {
-              Ne(ee)
+              jk(kk)
             },
             style: {
-              "--background-image": `url(${te.v[ee]})`
+              "--background-image": `url(${Tk.A[kk]})`
             },
-            children: te.s[ee]
-          }, ee) : null))
+            children: Tk.x[kk]
+          }, kk) : null))
         })]
       })
     }
 
-    function xe(ee) {
+    function Ak(kk) {
       let {
-        mapTypes: Pe,
-        value: Ne,
-        onChange: qe,
-        showAll: Qe,
-        disabled: xe = !1,
-        children: Re
-      } = ee;
+        mapTypes: Rk,
+        value: jk,
+        onChange: Yk,
+        showAll: Uk,
+        disabled: Ak = !1,
+        children: Ck
+      } = kk;
       const {
-        t: Le
-      } = (0, le.D)();
-      return (0, se.jsxs)("div", {
-        className: ye()("BloxdForm MapTypeForm", {
-          BasicOptions: !Qe
+        t: Ek
+      } = (0, ck.D)();
+      return (0, yk.jsxs)("div", {
+        className: Qk()("BloxdForm MapTypeForm", {
+          BasicOptions: !Uk
         }),
-        children: [(0, se.jsx)("div", {
+        children: [(0, yk.jsx)("div", {
           className: "SectionTitle",
-          children: Le("customLobby:mapType")
-        }), (0, se.jsx)(Me.e, {
+          children: Ek("customLobby:mapType")
+        }), (0, yk.jsx)(rk.b, {
           level: 2,
           className: "SectionBody",
-          children: Pe.map((ee => Qe || (0, Ye.u)(ee) ? (0, se.jsx)("button", {
+          children: Rk.map((kk => Uk || (0, wk.C)(kk) ? (0, yk.jsx)("button", {
             type: "button",
-            className: ye()("MapType", {
-              Selected: Ne === ee
+            className: Qk()("MapType", {
+              Selected: jk === kk
             }),
-            disabled: xe,
+            disabled: Ak,
             onClick: () => {
-              qe(ee)
+              Yk(kk)
             },
             style: {
-              "--background-image": `url(${te.j[ee]})`
+              "--background-image": `url(${Tk.p[kk]})`
             },
-            children: te.h[ee]
-          }, ee) : null))
-        }), Re]
+            children: Tk.m[kk]
+          }, kk) : null))
+        }), Ck]
       })
     }
   },
-  8125: (ee, Pe, Ne) => {
-    function Me(ee, Pe) {
-      return Ye(ee, Pe)
+  8059: (kk, Rk, jk) => {
+    function rk(kk, Rk) {
+      return wk(kk, Rk)
     }
 
-    function qe(ee, Pe) {
-      return Ye(ye(ee), ye(Pe))
+    function Yk(kk, Rk) {
+      return wk(Qk(kk), Qk(Rk))
     }
 
-    function ye(ee) {
-      var Pe, Ne, Me, qe, ye;
+    function Qk(kk) {
+      var Rk, jk, rk, Yk, Qk;
       return {
-        textureOverrides: null !== (Pe = ee.textureOverrides) && void 0 !== Pe ? Pe : {},
-        modelOverrides: null !== (Ne = ee.modelOverrides) && void 0 !== Ne ? Ne : {},
-        skyBoxes: null !== (Me = ee.skyBoxes) && void 0 !== Me ? Me : {},
-        customCss: null !== (qe = ee.customCss) && void 0 !== qe ? qe : {
+        textureOverrides: null !== (Rk = kk.textureOverrides) && void 0 !== Rk ? Rk : {},
+        modelOverrides: null !== (jk = kk.modelOverrides) && void 0 !== jk ? jk : {},
+        skyBoxes: null !== (rk = kk.skyBoxes) && void 0 !== rk ? rk : {},
+        customCss: null !== (Yk = kk.customCss) && void 0 !== Yk ? Yk : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (ye = ee.animations) && void 0 !== ye ? ye : {}
+        animations: null !== (Qk = kk.animations) && void 0 !== Qk ? Qk : {}
       }
     }
 
-    function Ye(ee, Pe) {
-      if (ee === Pe) return !0;
-      if ("object" !== typeof ee || "object" !== typeof Pe || null === ee || null === Pe || Array.isArray(ee) !== Array.isArray(Pe)) return !1;
-      const Ne = ee,
-        Me = Pe,
-        qe = Object.keys(Ne);
-      return qe.length === Object.keys(Me).length && qe.every((ee => Object.prototype.hasOwnProperty.call(Me, ee) && Ye(Ne[ee], Me[ee])))
+    function wk(kk, Rk) {
+      if (kk === Rk) return !0;
+      if ("object" !== typeof kk || "object" !== typeof Rk || null === kk || null === Rk || Array.isArray(kk) !== Array.isArray(Rk)) return !1;
+      const jk = kk,
+        rk = Rk,
+        Yk = Object.keys(jk);
+      return Yk.length === Object.keys(rk).length && Yk.every((kk => Object.prototype.hasOwnProperty.call(rk, kk) && wk(jk[kk], rk[kk])))
     }
-    Ne.d(Pe, {
-      e: () => qe,
-      h: () => Me
+    jk.d(Rk, {
+      b: () => Yk,
+      c: () => rk
     })
   },
-  8119: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Ye,
-      h: () => te
+  8056: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => wk,
+      f: () => Tk
     });
-    var Me = Ne(3070),
-      qe = Ne(8125);
-    let ye = null;
+    var rk = jk(3046),
+      Yk = jk(8059);
+    let Qk = null;
 
-    function Ye(ee) {
-      ye = {
-        pack: ee.metaData.id === Me.e ? null : ee
+    function wk(kk) {
+      Qk = {
+        pack: kk.metaData.id === rk.e ? null : kk
       }
     }
 
-    function te(ee) {
-      return !(null === ye || !(0, qe.h)(ye.pack, ee)) && (ye = null, !0)
+    function Tk(kk) {
+      return !(null === Qk || !(0, Yk.c)(Qk.pack, kk)) && (Qk = null, !0)
     }
   },
-  38350: () => {}
+  38547: () => {}
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

@@ -1,106 +1,106 @@
 export const id = 96;
 export const ids = [88, 96, 134];
 export const modules = {
-  38880: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => ye,
-      f: () => Ye,
-      g: () => le,
-      i: () => se,
-      j: () => te
+  39074: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Qk,
+      h: () => wk,
+      l: () => ck,
+      n: () => yk,
+      r: () => Tk
     });
-    var Me = Ne(99),
-      qe = Ne(2408);
-    const ye = ".bloxdreplay",
-      Ye = "application/octet-stream";
+    var rk = jk(117),
+      Yk = jk(2385);
+    const Qk = ".bloxdreplay",
+      wk = "application/octet-stream";
 
-    function te() {
-      return `game-recording-${(arguments.length>0&&void 0!==arguments[0]?arguments[0]:new Date).toISOString()}${ye}`
+    function Tk() {
+      return `game-recording-${(arguments.length>0&&void 0!==arguments[0]?arguments[0]:new Date).toISOString()}${Qk}`
     }
 
-    function le() {
-      return !(0, Me.isMobileApp)()
+    function ck() {
+      return !(0, rk.isMobileApp)()
     }
 
-    function se(ee) {
-      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : te();
-      return (0, qe.b)(new Blob([ee], {
-        type: Ye
-      }), Pe), Pe
+    function yk(kk) {
+      let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Tk();
+      return (0, Yk.c)(new Blob([kk], {
+        type: wk
+      }), Rk), Rk
     }
   },
-  42333: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => xe,
-      e: () => Re
+  42567: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => Ak,
+      e: () => Ck
     });
-    var Me = Ne(755),
-      qe = Ne(37),
-      ye = Ne(12995);
-    const Ye = "replayFileKeptForReload",
-      te = "replayFileKeptForReloadAt",
-      le = "replayFileKeptForReloadTab",
-      se = 3e5,
-      Qe = 5e3;
-    async function xe(ee, Pe) {
-      const Ne = Date.now(),
-        ye = {
-          at: Ne,
-          bytes: ee,
-          source: Pe
+    var rk = jk(776),
+      Yk = jk(39),
+      Qk = jk(12916);
+    const wk = "replayFileKeptForReload",
+      Tk = "replayFileKeptForReloadAt",
+      ck = "replayFileKeptForReloadTab",
+      yk = 3e5,
+      Uk = 5e3;
+    async function Ak(kk, Rk) {
+      const jk = Date.now(),
+        Qk = {
+          at: jk,
+          bytes: kk,
+          source: Rk
         },
-        se = await Promise.race([(async () => await qe.i.setItem(te, Ne) && qe.i.setItem(Ye, ye))(), (0, Me.E)(Qe).then((() => !1))]);
-      se || console.warn("The replay file couldn't be kept across the reload into a newer build: the reloaded page asks for it again");
-      const xe = {
-        at: Ne,
-        Ax: se
+        yk = await Promise.race([(async () => await Yk.g.setItem(Tk, jk) && Yk.g.setItem(wk, Qk))(), (0, rk.F)(Uk).then((() => !1))]);
+      yk || console.warn("The replay file couldn't be kept across the reload into a newer build: the reloaded page asks for it again");
+      const Ak = {
+        at: jk,
+        DA: yk
       };
-      qe.n.setItem(le, xe)
+      Yk.m.setItem(ck, Ak)
     }
-    async function Re() {
-      var ee;
-      const Pe = qe.n.getItem(le);
-      null !== Pe && qe.n.removeItem(le);
-      const Ne = Date.now(),
-        Me = await qe.i.getItem(te),
-        Qe = null !== Pe && Ne - Pe.at <= se,
-        xe = null !== Pe && Me === Pe.at;
-      let Re = null;
-      if (null !== Me && (xe || ("number" !== typeof Me || Ne - Me > se)) && (Re = Qe && xe && Pe.Ax ? await qe.i.getItem(Ye) : null, await Promise.all([qe.i.removeItem(te), qe.i.removeItem(Ye)])), !Qe) return null;
-      if ((null === (ee = Re) || void 0 === ee ? void 0 : ee.at) !== Pe.at) throw new Error(ye.e.replayNotKept.text);
+    async function Ck() {
+      var kk;
+      const Rk = Yk.m.getItem(ck);
+      null !== Rk && Yk.m.removeItem(ck);
+      const jk = Date.now(),
+        rk = await Yk.g.getItem(Tk),
+        Uk = null !== Rk && jk - Rk.at <= yk,
+        Ak = null !== Rk && rk === Rk.at;
+      let Ck = null;
+      if (null !== rk && (Ak || ("number" !== typeof rk || jk - rk > yk)) && (Ck = Uk && Ak && Rk.DA ? await Yk.g.getItem(wk) : null, await Promise.all([Yk.g.removeItem(Tk), Yk.g.removeItem(wk)])), !Uk) return null;
+      if ((null === (kk = Ck) || void 0 === kk ? void 0 : kk.at) !== Rk.at) throw new Error(Qk.b.replayNotKept.text);
       return {
-        bytes: Re.bytes,
-        source: Re.source
+        bytes: Ck.bytes,
+        source: Ck.source
       }
     }
   },
-  42326: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Me,
-      h: () => ye,
-      k: () => qe
+  42563: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => rk,
+      e: () => Qk,
+      i: () => Yk
     });
-    const Me = [9];
+    const rk = [9];
 
-    function qe(ee) {
-      return Me.includes(ee)
+    function Yk(kk) {
+      return rk.includes(kk)
     }
 
-    function ye(ee) {
-      return null !== ee && ee >= 3 && ee < Me[0]
+    function Qk(kk) {
+      return null !== kk && kk >= 3 && kk < rk[0]
     }
   },
-  12995: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Ye,
-      g: () => se,
-      k: () => Qe,
-      m: () => le
+  12916: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => wk,
+      c: () => yk,
+      f: () => Uk,
+      i: () => ck
     });
-    var Me = Ne(29);
-    const qe = 1500,
-      ye = 1e3,
-      Ye = {
+    var rk = jk(29);
+    const Yk = 1500,
+      Qk = 1e3,
+      wk = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -209,232 +209,232 @@ export const modules = {
           type: "Error"
         }
       },
-      te = new Set(Object.values(Ye).filter((ee => "Error" === ee.type)).map((ee => ee.text)));
+      Tk = new Set(Object.values(wk).filter((kk => "Error" === kk.type)).map((kk => kk.text)));
 
-    function le(ee) {
-      return ee instanceof Error && te.has(ee.message) ? ee.message : void 0
+    function ck(kk) {
+      return kk instanceof Error && Tk.has(kk.message) ? kk.message : void 0
     }
 
-    function se(ee) {
-      Me.l.Dx("hideBottomMessage", ee.text)
+    function yk(kk) {
+      rk.l.EA("hideBottomMessage", kk.text)
     }
 
-    function Qe(ee) {
-      var Pe;
-      const Ne = null !== (Pe = ee.timeoutMs) && void 0 !== Pe ? Pe : "Error" === ee.type ? qe : ye;
-      Me.l.Dx("showBottomMessage", {
-        message: ee.text,
-        timeoutLength: Ne,
-        type: ee.type
+    function Uk(kk) {
+      var Rk;
+      const jk = null !== (Rk = kk.timeoutMs) && void 0 !== Rk ? Rk : "Error" === kk.type ? Yk : Qk;
+      rk.l.EA("showBottomMessage", {
+        message: kk.text,
+        timeoutLength: jk,
+        type: kk.type
       })
     }
   },
-  7918: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      Howl: () => qe.Howl,
-      Howler: () => qe.Howler,
-      howlerOutput: () => le,
-      howlerResumed: () => Ze,
-      musicOutput: () => Ve,
-      readyAudioContext: () => Ke,
-      resumeHowler: () => Se,
-      whenAudioOutput: () => ue
+  7872: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      Howl: () => Yk.Howl,
+      Howler: () => Yk.Howler,
+      howlerOutput: () => ck,
+      howlerResumed: () => qk,
+      musicOutput: () => dk,
+      readyAudioContext: () => Kk,
+      resumeHowler: () => Sk,
+      whenAudioOutput: () => Dk
     });
-    var Me, qe = Ne(7924),
-      ye = Ne(2187),
-      Ye = Ne(7276);
-    const te = qe.Howler,
-      le = te;
+    var rk, Yk = jk(7877),
+      Qk = jk(2177),
+      wk = jk(7252);
+    const Tk = Yk.Howler,
+      ck = Tk;
 
-    function se() {
-      var ee, Pe;
-      if (te.ctx || !te.usingWebAudio || "undefined" === typeof AudioContext || !(0, Ye.k)()) return;
-      const Ne = navigator.audioSession;
-      let Me;
-      "auto" === (null === Ne || void 0 === Ne ? void 0 : Ne.type) && (Ne.type = "ambient");
+    function yk() {
+      var kk, Rk;
+      if (Tk.ctx || !Tk.usingWebAudio || "undefined" === typeof AudioContext || !(0, wk.m)()) return;
+      const jk = navigator.audioSession;
+      let rk;
+      "auto" === (null === jk || void 0 === jk ? void 0 : jk.type) && (jk.type = "ambient");
       try {
-        Me = new AudioContext({
+        rk = new AudioContext({
           sampleRate: 44100
         })
       } catch {
         return
       }
-      const qe = Me.createGain();
-      qe.gain.setValueAtTime(te._muted ? 0 : null !== (ee = te._volume) && void 0 !== ee ? ee : 1, Me.currentTime), qe.connect(Me.destination), te.ctx = Me, te.masterGain = qe, null === (Pe = te._setup) || void 0 === Pe || Pe.call(te)
+      const Yk = rk.createGain();
+      Yk.gain.setValueAtTime(Tk._muted ? 0 : null !== (kk = Tk._volume) && void 0 !== kk ? kk : 1, rk.currentTime), Yk.connect(rk.destination), Tk.ctx = rk, Tk.masterGain = Yk, null === (Rk = Tk._setup) || void 0 === Rk || Rk.call(Tk)
     }
-    te._mobileUnloaded = !0;
-    const Qe = te.volume.bind(qe.Howler);
-    te.volume = function() {
-      return se(), Qe(...arguments)
+    Tk._mobileUnloaded = !0;
+    const Uk = Tk.volume.bind(Yk.Howler);
+    Tk.volume = function() {
+      return yk(), Uk(...arguments)
     };
-    const xe = te.mute.bind(qe.Howler);
-    te.mute = ee => (se(), xe(ee));
-    const Re = qe.Howl.prototype,
-      Le = Re.init;
-    Re.init = function(ee) {
-      return se(), Le.call(this, ee)
+    const Ak = Tk.mute.bind(Yk.Howler);
+    Tk.mute = kk => (yk(), Ak(kk));
+    const Ck = Yk.Howl.prototype,
+      Ek = Ck.init;
+    Ck.init = function(kk) {
+      return yk(), Ek.call(this, kk)
     };
-    let me = [];
-    const he = te._setup;
+    let Gk = [];
+    const Lk = Tk._setup;
 
-    function ue(ee) {
-      te.ctx && te.masterGain ? ee() : me.push(ee)
+    function Dk(kk) {
+      Tk.ctx && Tk.masterGain ? kk() : Gk.push(kk)
     }
 
-    function He() {
-      for (; te._html5AudioPool.length < te.html5PoolSize;) {
-        const ee = new Audio;
-        ee._unlocked = !0, te._releaseHtml5Audio(ee)
+    function bk() {
+      for (; Tk._html5AudioPool.length < Tk.html5PoolSize;) {
+        const kk = new Audio;
+        kk._unlocked = !0, Tk._releaseHtml5Audio(kk)
       }
-      for (const Pe of te._howls)
-        if (!Pe._webAudio)
-          for (const Ne of Pe._getSoundIds()) {
-            var ee;
-            const Me = null === (ee = Pe._soundById(Ne)) || void 0 === ee ? void 0 : ee._node;
-            Me && !Me._unlocked && (Me._unlocked = !0, Me.load())
+      for (const Rk of Tk._howls)
+        if (!Rk._webAudio)
+          for (const jk of Rk._getSoundIds()) {
+            var kk;
+            const rk = null === (kk = Rk._soundById(jk)) || void 0 === kk ? void 0 : kk._node;
+            rk && !rk._unlocked && (rk._unlocked = !0, rk.load())
           }
     }
-    te._setup = function() {
-      if (null === he || void 0 === he || he.call(this), te.ctx && te.masterGain && me.length > 0) {
-        const Pe = me;
-        me = [];
-        for (const Ne of Pe) try {
-          Ne()
-        } catch (ee) {
-          console.error("Audio output waiter failed", ee)
+    Tk._setup = function() {
+      if (null === Lk || void 0 === Lk || Lk.call(this), Tk.ctx && Tk.masterGain && Gk.length > 0) {
+        const Rk = Gk;
+        Gk = [];
+        for (const jk of Rk) try {
+          jk()
+        } catch (kk) {
+          console.error("Audio output waiter failed", kk)
         }
       }
-    }, (0, Ye.k)() && (te._unlockAudio = () => {
-      const ee = te.ctx;
-      if (te._audioUnlocked || !ee) return;
-      te.autoUnlock = !1;
-      const Pe = ee.createBuffer(1, 1, 22050);
-      te._scratchBuffer = Pe;
-      const Ne = new AbortController;
-      let Me = "afterPaint";
-      const qe = () => {
-          var Me;
-          if (te._audioUnlocked) return;
-          null === (Me = te._autoResume) || void 0 === Me || Me.call(te);
-          const qe = ee.createBufferSource();
-          qe.buffer = Pe, qe.connect(ee.destination), qe.start(0), ee.resume().catch((() => {})), qe.onended = () => {
-            qe.disconnect(0), te._audioUnlocked = !0, Ne.abort();
-            for (const ee of te._howls) ee._emit("unlock")
+    }, (0, wk.m)() && (Tk._unlockAudio = () => {
+      const kk = Tk.ctx;
+      if (Tk._audioUnlocked || !kk) return;
+      Tk.autoUnlock = !1;
+      const Rk = kk.createBuffer(1, 1, 22050);
+      Tk._scratchBuffer = Rk;
+      const jk = new AbortController;
+      let rk = "afterPaint";
+      const Yk = () => {
+          var rk;
+          if (Tk._audioUnlocked) return;
+          null === (rk = Tk._autoResume) || void 0 === rk || rk.call(Tk);
+          const Yk = kk.createBufferSource();
+          Yk.buffer = Rk, Yk.connect(kk.destination), Yk.start(0), kk.resume().catch((() => {})), Yk.onended = () => {
+            Yk.disconnect(0), Tk._audioUnlocked = !0, jk.abort();
+            for (const kk of Tk._howls) kk._emit("unlock")
           }
         },
-        le = () => {
-          He(), qe()
+        ck = () => {
+          bk(), Yk()
         },
-        se = Pe => {
-          if (He(), "inTap" === Me) {
-            if ("running" === ee.state) return;
-            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), qe()
-          } else "afterPaint" === Me && (Me = "queued", (0, ye.d)(Pe.timeStamp, (() => {
-            Me = "inTap", qe()
+        yk = Rk => {
+          if (bk(), "inTap" === rk) {
+            if ("running" === kk.state) return;
+            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), Yk()
+          } else "afterPaint" === rk && (rk = "queued", (0, Qk.e)(Rk.timeStamp, (() => {
+            rk = "inTap", Yk()
           })))
         };
-      for (const ye of ["touchstart", "touchend"]) document.addEventListener(ye, le, {
+      for (const Qk of ["touchstart", "touchend"]) document.addEventListener(Qk, ck, {
         capture: !0,
-        signal: Ne.signal
+        signal: jk.signal
       });
-      for (const ye of Ye.e) document.addEventListener(ye, se, {
+      for (const Qk of wk.c) document.addEventListener(Qk, yk, {
         capture: !0,
-        signal: Ne.signal
+        signal: jk.signal
       })
     });
-    let Xe = 0;
-    const de = null === (Me = te._autoSuspend) || void 0 === Me ? void 0 : Me.bind(qe.Howler);
+    let Bk = 0;
+    const Ik = null === (rk = Tk._autoSuspend) || void 0 === rk ? void 0 : rk.bind(Yk.Howler);
 
-    function Ve() {
-      Ke();
+    function dk() {
+      Kk();
       const {
-        ctx: ee,
-        masterGain: Pe
-      } = te;
-      return ee && Pe ? {
-        ctx: ee,
-        destination: Pe,
-        holdAwake: ee => {
-          var Pe, Ne;
-          (Xe += ee ? 1 : -1, ee) ? null === (Pe = te._autoResume) || void 0 === Pe || Pe.call(te): null === (Ne = te._autoSuspend) || void 0 === Ne || Ne.call(te)
+        ctx: kk,
+        masterGain: Rk
+      } = Tk;
+      return kk && Rk ? {
+        ctx: kk,
+        destination: Rk,
+        holdAwake: kk => {
+          var Rk, jk;
+          (Bk += kk ? 1 : -1, kk) ? null === (Rk = Tk._autoResume) || void 0 === Rk || Rk.call(Tk): null === (jk = Tk._autoSuspend) || void 0 === jk || jk.call(Tk)
         },
         sleep: () => {
-          var Pe;
-          if (Xe > 0 || "suspending" === te.state || "running" !== ee.state) return;
-          Fe(), null === (Pe = te._autoSuspend) || void 0 === Pe || Pe.call(te);
-          const Ne = te._suspendTimer;
-          if (null === Ne || void 0 === Ne) return;
-          clearTimeout(Ne), te._suspendTimer = null, te.state = "suspending";
-          const Me = () => {
-            var ee, Pe;
-            (te.state = "suspended", te._resumeAfterSuspend) && (delete te._resumeAfterSuspend, null === (ee = te._autoResume) || void 0 === ee || ee.call(te), null === (Pe = te._autoSuspend) || void 0 === Pe || Pe.call(te))
+          var Rk;
+          if (Bk > 0 || "suspending" === Tk.state || "running" !== kk.state) return;
+          lk(), null === (Rk = Tk._autoSuspend) || void 0 === Rk || Rk.call(Tk);
+          const jk = Tk._suspendTimer;
+          if (null === jk || void 0 === jk) return;
+          clearTimeout(jk), Tk._suspendTimer = null, Tk.state = "suspending";
+          const rk = () => {
+            var kk, Rk;
+            (Tk.state = "suspended", Tk._resumeAfterSuspend) && (delete Tk._resumeAfterSuspend, null === (kk = Tk._autoResume) || void 0 === kk || kk.call(Tk), null === (Rk = Tk._autoSuspend) || void 0 === Rk || Rk.call(Tk))
           };
-          ee.suspend().then(Me, Me)
+          kk.suspend().then(rk, rk)
         },
-        wake: Se
+        wake: Sk
       } : null
     }
 
-    function Fe() {
-      te._suspendTimer && (clearTimeout(te._suspendTimer), te._suspendTimer = null)
+    function lk() {
+      Tk._suspendTimer && (clearTimeout(Tk._suspendTimer), Tk._suspendTimer = null)
     }
 
-    function Se() {
-      const ee = te.ctx;
-      if (ee && "running" !== ee.state) {
-        if ("suspending" === te.state) return te._resumeAfterSuspend = !0, void ee.resume().catch((() => {}));
-        Fe(), ee.resume().then(je, (() => {}))
+    function Sk() {
+      const kk = Tk.ctx;
+      if (kk && "running" !== kk.state) {
+        if ("suspending" === Tk.state) return Tk._resumeAfterSuspend = !0, void kk.resume().catch((() => {}));
+        lk(), kk.resume().then(nk, (() => {}))
       }
     }
 
-    function Ze() {
-      "suspending" !== te.state ? je() : te._resumeAfterSuspend = !0
+    function qk() {
+      "suspending" !== Tk.state ? nk() : Tk._resumeAfterSuspend = !0
     }
 
-    function je() {
-      var ee;
-      te.state = "running";
-      for (const Pe of te._howls) Pe._emit("resume");
-      null === (ee = te._autoSuspend) || void 0 === ee || ee.call(te)
+    function nk() {
+      var kk;
+      Tk.state = "running";
+      for (const Rk of Tk._howls) Rk._emit("resume");
+      null === (kk = Tk._autoSuspend) || void 0 === kk || kk.call(Tk)
     }
 
-    function Ke() {
-      var ee;
-      (te.volume(), te.ctx && te.autoUnlock) && (null === (ee = te._unlockAudio) || void 0 === ee || ee.call(te))
+    function Kk() {
+      var kk;
+      (Tk.volume(), Tk.ctx && Tk.autoUnlock) && (null === (kk = Tk._unlockAudio) || void 0 === kk || kk.call(Tk))
     }
-    de && (te._autoSuspend = () => Xe > 0 ? qe.Howler : de()), Promise.all([Ne.e(260), Ne.e(259)]).then((() => Ne(13342))).catch((ee => {
-      console.error("Button click sound failed to load", ee)
+    Ik && (Tk._autoSuspend = () => Bk > 0 ? Yk.Howler : Ik()), Promise.all([jk.e(260), jk.e(259)]).then((() => jk(13230))).catch((kk => {
+      console.error("Button click sound failed to load", kk)
     }))
   },
-  54975: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Me,
-      h: () => qe
+  55194: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => rk,
+      g: () => Yk
     });
-    const Me = ["recording", "freecam", "keyframe"];
+    const rk = ["recording", "freecam", "keyframe"];
 
-    function qe() {
-      const ee = crypto.getRandomValues(new Uint32Array(2));
-      return BigInt(ee[1]) << 32n | BigInt(ee[0])
+    function Yk() {
+      const kk = crypto.getRandomValues(new Uint32Array(2));
+      return BigInt(kk[1]) << 32n | BigInt(kk[0])
     }
   },
-  65722: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      HOLD_TIMEOUT_MS: () => se,
-      ReplayViewer: () => xe
+  66011: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      HOLD_TIMEOUT_MS: () => yk,
+      ReplayViewer: () => Ak
     });
-    var Me = Ne(12995),
-      qe = Ne(42333),
-      ye = Ne(42326),
-      Ye = Ne(7286),
-      te = Ne(7847),
-      le = Ne(54975);
-    const se = 1e4,
-      Qe = new Set(["fR"]);
-    class xe {
-      constructor(ee) {
-        var Pe;
-        this.deps = ee, this.id = 0, this.fileName = null, this.fileHandle = null, this.unsavedChanges = !1, this.suggestSaveAs = !1, this.playback = !1, this.opening = !1, this.loadingOpens = 0, this.epoch = 0, this.holds = new Map, this.seekAsked = !1, this.cropAsked = !1, this.cropRunning = !1, this.settleFrames = 0, this.pendingSave = null, this.pendingOpen = null, this.saveRefused = !1, this.edits = 0, this.editsAtSave = null, this.lastView = null, this.now = void 0, this.now = null !== (Pe = ee.now) && void 0 !== Pe ? Pe : () => performance.now()
+    var rk = jk(12916),
+      Yk = jk(42567),
+      Qk = jk(42563),
+      wk = jk(7264),
+      Tk = jk(7800),
+      ck = jk(55194);
+    const yk = 1e4,
+      Uk = new Set(["ZC"]);
+    class Ak {
+      constructor(kk) {
+        var Rk;
+        this.deps = kk, this.id = 0, this.fileName = null, this.fileHandle = null, this.unsavedChanges = !1, this.suggestSaveAs = !1, this.playback = !1, this.opening = !1, this.loadingOpens = 0, this.epoch = 0, this.holds = new Map, this.seekAsked = !1, this.cropAsked = !1, this.cropRunning = !1, this.settleFrames = 0, this.pendingSave = null, this.pendingOpen = null, this.saveRefused = !1, this.edits = 0, this.editsAtSave = null, this.lastView = null, this.now = void 0, this.now = null !== (Rk = kk.now) && void 0 !== Rk ? Rk : () => performance.now()
       }
       get inPlayback() {
         return this.playback
@@ -443,7 +443,7 @@ export const modules = {
         return this.lastView
       }
       get isOpen() {
-        return null !== this.lastView && this.lastView.state !== te.qd.None
+        return null !== this.lastView && this.lastView.state !== Tk.kd.None
       }
       get keyframes() {
         return this.deps.client.keyframes()
@@ -455,112 +455,112 @@ export const modules = {
         return null !== this.pendingSave
       }
       get saveRefusal() {
-        return this.cropping ? Me.e.cropBusy.text : null
+        return this.cropping ? rk.b.cropBusy.text : null
       }
       get cropping() {
         return this.cropAsked || this.cropRunning
       }
-      async open(ee, Pe) {
-        var Ne, ye, Ye, le;
+      async open(kk, Rk) {
+        var jk, Qk, wk, ck;
         const {
-          client: se
+          client: yk
         } = this.deps;
         if (!this.playback) {
-          if (!se.setPlayback(!0)) throw new Error(Me.e.cantOpen.text);
+          if (!yk.setPlayback(!0)) throw new Error(rk.b.cantOpen.text);
           this.playback = !0, this.deps.onChange()
         }
         this.hold("opening"), this.loadingOpens++;
-        const Qe = this.epoch;
-        let xe;
+        const Uk = this.epoch;
+        let Ak;
         try {
-          var Re;
-          xe = await se.open(ee, (() => (0, qe.b)(ee, Pe)), null !== (Re = Pe.followEntityId) && void 0 !== Re ? Re : null)
+          var Ck;
+          Ak = await yk.open(kk, (() => (0, Yk.c)(kk, Rk)), null !== (Ck = Rk.followEntityId) && void 0 !== Ck ? Ck : null)
         } finally {
           this.loadingOpens--
         }
-        if (Qe !== this.epoch && "reloading" !== xe) throw new Error(Me.e.coreStopped.text);
-        if ("opening" !== xe) {
+        if (Uk !== this.epoch && "reloading" !== Ak) throw new Error(rk.b.coreStopped.text);
+        if ("opening" !== Ak) {
           this.opening || 0 !== this.loadingOpens || this.release("opening");
-          const ee = function(ee) {
-            switch (ee) {
+          const kk = function(kk) {
+            switch (kk) {
               case "reloading":
                 return null;
               case "stopped":
-              case te.id.ModuleTrap:
-                return Me.e.coreStopped;
-              case te.id.ModuleLoad:
-                return Me.e.viewerLoadFailed;
-              case te.id.TooLarge:
-                return Me.e.cantOpen
+              case Tk.ad.ModuleTrap:
+                return rk.b.coreStopped;
+              case Tk.ad.ModuleLoad:
+                return rk.b.viewerLoadFailed;
+              case Tk.ad.TooLarge:
+                return rk.b.cantOpen
             }
-          }(xe);
-          if (null === ee) return;
-          throw new Error(ee.text)
+          }(Ak);
+          if (null === kk) return;
+          throw new Error(kk.text)
         }
-        return this.rejectSave(new Error(Me.e.saveClosed.text)), this.fileName = null !== (Ne = null !== (ye = Pe.fileName) && void 0 !== ye ? ye : null === (Ye = Pe.fileHandle) || void 0 === Ye ? void 0 : Ye.name) && void 0 !== Ne ? Ne : null, this.fileHandle = null !== (le = Pe.fileHandle) && void 0 !== le ? le : null, this.unsavedChanges = !1, this.suggestSaveAs = !1, this.opening = !0, this.cropAsked = !1, this.cropRunning = !1, this.seekAsked = !1, this.hold("opening"), this.id++, this.deps.onChange(), this.settleOpen(null), new Promise(((ee, Pe) => {
+        return this.rejectSave(new Error(rk.b.saveClosed.text)), this.fileName = null !== (jk = null !== (Qk = Rk.fileName) && void 0 !== Qk ? Qk : null === (wk = Rk.fileHandle) || void 0 === wk ? void 0 : wk.name) && void 0 !== jk ? jk : null, this.fileHandle = null !== (ck = Rk.fileHandle) && void 0 !== ck ? ck : null, this.unsavedChanges = !1, this.suggestSaveAs = !1, this.opening = !0, this.cropAsked = !1, this.cropRunning = !1, this.seekAsked = !1, this.hold("opening"), this.id++, this.deps.onChange(), this.settleOpen(null), new Promise(((kk, Rk) => {
           this.pendingOpen = {
-            resolve: ee,
-            reject: Pe
+            resolve: kk,
+            reject: Rk
           }
         }))
       }
       play() {
-        this.holds.has("fR") || this.deps.client.play()
+        this.holds.has("ZC") || this.deps.client.play()
       }
       pause() {
         this.deps.client.pause()
       }
       holdForShaderPackFailure() {
-        this.isOpen && this.pause(), this.hold("fR")
+        this.isOpen && this.pause(), this.hold("ZC")
       }
-      seek(ee) {
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const Ne = this.lastView;
-        null !== Ne && (Pe || ee < Ne.tR) && (this.seekAsked = !0, this.hold("seek")), this.deps.client.seek(ee, Pe)
+      seek(kk) {
+        let Rk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const jk = this.lastView;
+        null !== jk && (Rk || kk < jk.vA) && (this.seekAsked = !0, this.hold("seek")), this.deps.client.seek(kk, Rk)
       }
-      setSpeed(ee) {
-        this.deps.client.setSpeed(ee)
+      setSpeed(kk) {
+        this.deps.client.setSpeed(kk)
       }
-      setCameraMode(ee) {
-        this.deps.client.setCameraMode(ee)
+      setCameraMode(kk) {
+        this.deps.client.setCameraMode(kk)
       }
       cycleCameraMode() {
-        const ee = this.lastView;
-        null !== ee && ee.state !== te.qd.None && this.setCameraMode(le.e[(le.e.indexOf(ee.cameraMode) + 1) % le.e.length])
+        const kk = this.lastView;
+        null !== kk && kk.state !== Tk.kd.None && this.setCameraMode(ck.e[(ck.e.indexOf(kk.cameraMode) + 1) % ck.e.length])
       }
       addKeyframe() {
         this.edited(this.deps.client.addKeyframe())
       }
-      setKeyframe(ee) {
-        this.edited(this.deps.client.setKeyframe(ee))
+      setKeyframe(kk) {
+        this.edited(this.deps.client.setKeyframe(kk))
       }
-      moveKeyframe(ee, Pe) {
-        this.edited(this.deps.client.moveKeyframe(ee, Pe))
+      moveKeyframe(kk, Rk) {
+        this.edited(this.deps.client.moveKeyframe(kk, Rk))
       }
-      deleteKeyframes(ee, Pe) {
-        this.edited(this.deps.client.deleteKeyframes(ee, Pe))
+      deleteKeyframes(kk, Rk) {
+        this.edited(this.deps.client.deleteKeyframes(kk, Rk))
       }
-      setMark(ee) {
-        this.edited(this.deps.client.setMark(ee))
+      setMark(kk) {
+        this.edited(this.deps.client.setMark(kk))
       }
-      crop(ee, Pe) {
-        return !(Pe <= ee) && (null !== this.pendingSave ? (this.deps.notify(Me.e.saveBusy), !1) : !!this.deps.client.crop(ee, Pe) && (this.cropAsked = !0, this.hold("crop"), !0))
+      crop(kk, Rk) {
+        return !(Rk <= kk) && (null !== this.pendingSave ? (this.deps.notify(rk.b.saveBusy), !1) : !!this.deps.client.crop(kk, Rk) && (this.cropAsked = !0, this.hold("crop"), !0))
       }
       save() {
-        return null !== this.pendingSave ? Promise.reject(new Error(Me.e.saveBusy.text)) : new Promise(((ee, Pe) => {
-          const Ne = {
-            resolve: ee,
-            reject: Pe
+        return null !== this.pendingSave ? Promise.reject(new Error(rk.b.saveBusy.text)) : new Promise(((kk, Rk) => {
+          const jk = {
+            resolve: kk,
+            reject: Rk
           };
-          this.pendingSave = Ne, this.editsAtSave = this.edits, this.deps.client.save((0, le.h)()).then((ee => {
-            this.pendingSave === Ne && this.saveStarted(ee)
-          }), (ee => {
-            this.pendingSave === Ne && this.rejectSave(ee instanceof Error ? ee : new Error(String(ee)))
+          this.pendingSave = jk, this.editsAtSave = this.edits, this.deps.client.save((0, ck.g)()).then((kk => {
+            this.pendingSave === jk && this.saveStarted(kk)
+          }), (kk => {
+            this.pendingSave === jk && this.rejectSave(kk instanceof Error ? kk : new Error(String(kk)))
           }))
         }))
       }
-      saveStarted(ee) {
-        switch (ee) {
+      saveStarted(kk) {
+        switch (kk) {
           case "sealing":
             return;
           case "busy":
@@ -571,40 +571,40 @@ export const modules = {
             return void this.saveFailed(!1)
         }
       }
-      markSaved(ee, Pe) {
-        var Ne, Me;
-        this.fileHandle = ee, this.fileName = null !== (Ne = null !== (Me = null === ee || void 0 === ee ? void 0 : ee.name) && void 0 !== Me ? Me : Pe) && void 0 !== Ne ? Ne : this.fileName, this.unsavedChanges = null !== this.editsAtSave && this.edits !== this.editsAtSave, this.editsAtSave = null, this.suggestSaveAs = !1, this.deps.onChange()
+      markSaved(kk, Rk) {
+        var jk, rk;
+        this.fileHandle = kk, this.fileName = null !== (jk = null !== (rk = null === kk || void 0 === kk ? void 0 : kk.name) && void 0 !== rk ? rk : Rk) && void 0 !== jk ? jk : this.fileName, this.unsavedChanges = null !== this.editsAtSave && this.edits !== this.editsAtSave, this.editsAtSave = null, this.suggestSaveAs = !1, this.deps.onChange()
       }
       end() {
-        this.epoch++, this.resetInFlight(), this.releaseAll(), this.settleOpen(new Error(Me.e.coreStopped.text)), this.rejectSave(new Error(Me.e.saveClosed.text)), this.lastView = null, this.deps.onChange()
+        this.epoch++, this.resetInFlight(), this.releaseAll(), this.settleOpen(new Error(rk.b.coreStopped.text)), this.rejectSave(new Error(rk.b.saveClosed.text)), this.lastView = null, this.deps.onChange()
       }
       afterFrame() {
-        var ee, Pe, Ne;
-        const Me = this.deps.client.view(),
-          qe = Me !== this.lastView;
-        this.lastView = Me, this.opening && null !== Me && Me.state !== te.qd.None && Me.totalTicks > 0 && (this.opening = !1, this.settleFrames = 2, this.settleOpen(null), (0, Ye.e)()), this.cropAsked ? (this.cropAsked = !1, null !== Me && Me.state === te.qd.Cropping ? this.cropRunning = !0 : this.cropped()) : this.cropRunning && null !== Me && Me.state !== te.qd.Cropping && (this.cropRunning = !1, this.cropped()), this.seekAsked && (this.seekAsked = !1, this.settleFrames = 2), this.settleFrames > 0 && this.settleFrames--;
-        const ye = 0 === this.settleFrames && 0 === (null !== (ee = null === (Pe = (Ne = this.deps).meshPending) || void 0 === Pe ? void 0 : Pe.call(Ne)) && void 0 !== ee ? ee : 0);
-        this.holds.has("opening") && !this.opening && 0 === this.loadingOpens && ye && this.release("opening"), this.holds.has("seek") && ye && this.release("seek"), this.holds.has("crop") && !this.cropRunning && ye && this.release("crop");
-        const le = this.now();
-        for (const [Ye, te] of this.holds) !Qe.has(Ye) && le - te >= se && this.release(Ye);
-        this.saveRefused && !this.cropping && this.saveFailed(!1), qe && this.deps.onChange()
+        var kk, Rk, jk;
+        const rk = this.deps.client.view(),
+          Yk = rk !== this.lastView;
+        this.lastView = rk, this.opening && null !== rk && rk.state !== Tk.kd.None && rk.totalTicks > 0 && (this.opening = !1, this.settleFrames = 2, this.settleOpen(null), (0, wk.d)()), this.cropAsked ? (this.cropAsked = !1, null !== rk && rk.state === Tk.kd.Cropping ? this.cropRunning = !0 : this.cropped()) : this.cropRunning && null !== rk && rk.state !== Tk.kd.Cropping && (this.cropRunning = !1, this.cropped()), this.seekAsked && (this.seekAsked = !1, this.settleFrames = 2), this.settleFrames > 0 && this.settleFrames--;
+        const Qk = 0 === this.settleFrames && 0 === (null !== (kk = null === (Rk = (jk = this.deps).meshPending) || void 0 === Rk ? void 0 : Rk.call(jk)) && void 0 !== kk ? kk : 0);
+        this.holds.has("opening") && !this.opening && 0 === this.loadingOpens && Qk && this.release("opening"), this.holds.has("seek") && Qk && this.release("seek"), this.holds.has("crop") && !this.cropRunning && Qk && this.release("crop");
+        const ck = this.now();
+        for (const [wk, Tk] of this.holds) !Uk.has(wk) && ck - Tk >= yk && this.release(wk);
+        this.saveRefused && !this.cropping && this.saveFailed(!1), Yk && this.deps.onChange()
       }
       cropped() {
-        (0, Ye.e)(), this.id++, this.unsavedChanges = !0, this.suggestSaveAs = null !== this.fileHandle || null !== this.fileName, this.settleFrames = 2
+        (0, wk.d)(), this.id++, this.unsavedChanges = !0, this.suggestSaveAs = null !== this.fileHandle || null !== this.fileName, this.settleFrames = 2
       }
-      onFailed(ee) {
-        switch (ee.reason) {
-          case te.id.TooLarge:
+      onFailed(kk) {
+        switch (kk.reason) {
+          case Tk.ad.TooLarge:
             break;
-          case te.id.Open:
-          case te.id.NothingStaged: {
+          case Tk.ad.Open:
+          case Tk.ad.NothingStaged: {
             this.opening = !1, this.release("opening");
-            const Pe = (0, ye.h)(ee.version) ? Me.e.replayTooOld : Me.e.cantOpen;
-            null === this.pendingOpen && this.deps.notify(Pe), this.settleOpen(new Error(Pe.text));
+            const Rk = (0, Qk.e)(kk.version) ? rk.b.replayTooOld : rk.b.cantOpen;
+            null === this.pendingOpen && this.deps.notify(Rk), this.settleOpen(new Error(Rk.text));
             break
           }
-          case te.id.Crop:
-            if (ee.code === te.fd.Busy) {
+          case Tk.ad.Crop:
+            if (kk.code === Tk.$c.Busy) {
               this.cropBusy();
               break
             }
@@ -612,93 +612,93 @@ export const modules = {
               this.saveFailed(!1);
               break
             }
-            this.cropAsked = !1, this.cropRunning = !1, this.release("crop"), this.deps.notify(Me.e.cropFailed);
+            this.cropAsked = !1, this.cropRunning = !1, this.release("crop"), this.deps.notify(rk.b.cropFailed);
             break;
-          case te.id.ModuleTrap:
-          case te.id.ModuleLoad:
-          case te.id.Port:
-            this.moduleEnded(ee.reason === te.id.ModuleTrap ? Me.e.coreStopped : Me.e.cantOpen);
+          case Tk.ad.ModuleTrap:
+          case Tk.ad.ModuleLoad:
+          case Tk.ad.Port:
+            this.moduleEnded(kk.reason === Tk.ad.ModuleTrap ? rk.b.coreStopped : rk.b.cantOpen);
             break;
-          case te.id.NotLive:
+          case Tk.ad.NotLive:
             console.warn("[bloxd-wasm-client] the core refused a recorder command in playback");
             break;
           default:
-            console.warn(`[bloxd-wasm-client] the replay module refused a command (ReplayFailed ${ee.reason})`), this.seekAsked = !1, this.release("seek")
+            console.warn(`[bloxd-wasm-client] the replay module refused a command (ReplayFailed ${kk.reason})`), this.seekAsked = !1, this.release("seek")
         }
         this.deps.onChange()
       }
-      moduleEnded(ee) {
-        this.resetInFlight(), this.release("opening"), this.release("seek"), this.release("crop"), null === this.pendingOpen && this.deps.notify(ee), this.settleOpen(new Error(ee.text))
+      moduleEnded(kk) {
+        this.resetInFlight(), this.release("opening"), this.release("seek"), this.release("crop"), null === this.pendingOpen && this.deps.notify(kk), this.settleOpen(new Error(kk.text))
       }
-      saveDone(ee) {
-        const Pe = this.pendingSave;
-        this.pendingSave = null, this.saveRefused = !1, null === Pe || void 0 === Pe || Pe.resolve(ee)
+      saveDone(kk) {
+        const Rk = this.pendingSave;
+        this.pendingSave = null, this.saveRefused = !1, null === Rk || void 0 === Rk || Rk.resolve(kk)
       }
-      saveFailed(ee) {
-        this.rejectSave(new Error(ee ? Me.e.saveBusy.text : "The replay couldn't be saved"))
+      saveFailed(kk) {
+        this.rejectSave(new Error(kk ? rk.b.saveBusy.text : "The replay couldn't be saved"))
       }
-      edited(ee) {
-        ee && !this.cropping && (this.edits++, this.unsavedChanges = !0, this.deps.onChange())
+      edited(kk) {
+        kk && !this.cropping && (this.edits++, this.unsavedChanges = !0, this.deps.onChange())
       }
       cropBusy() {
-        null !== this.pendingSave && this.saveRefused ? this.rejectSave(new Error(Me.e.cropBusy.text)) : this.deps.notify(Me.e.cropBusy)
+        null !== this.pendingSave && this.saveRefused ? this.rejectSave(new Error(rk.b.cropBusy.text)) : this.deps.notify(rk.b.cropBusy)
       }
       resetInFlight() {
         this.opening = !1, this.seekAsked = !1, this.cropAsked = !1, this.cropRunning = !1, this.settleFrames = 0
       }
-      settleOpen(ee) {
-        const Pe = this.pendingOpen;
-        this.pendingOpen = null, null === ee ? null === Pe || void 0 === Pe || Pe.resolve() : null === Pe || void 0 === Pe || Pe.reject(ee)
+      settleOpen(kk) {
+        const Rk = this.pendingOpen;
+        this.pendingOpen = null, null === kk ? null === Rk || void 0 === Rk || Rk.resolve() : null === Rk || void 0 === Rk || Rk.reject(kk)
       }
-      rejectSave(ee) {
-        const Pe = this.pendingSave;
-        this.pendingSave = null, this.saveRefused = !1, null === Pe || void 0 === Pe || Pe.reject(ee)
+      rejectSave(kk) {
+        const Rk = this.pendingSave;
+        this.pendingSave = null, this.saveRefused = !1, null === Rk || void 0 === Rk || Rk.reject(kk)
       }
-      hold(ee) {
-        const Pe = 0 === this.holds.size;
-        this.holds.set(ee, this.now()), Pe && this.deps.setHoldDraws(!0)
+      hold(kk) {
+        const Rk = 0 === this.holds.size;
+        this.holds.set(kk, this.now()), Rk && this.deps.setHoldDraws(!0)
       }
-      release(ee) {
-        this.holds.delete(ee) && 0 === this.holds.size && this.deps.setHoldDraws(!1)
+      release(kk) {
+        this.holds.delete(kk) && 0 === this.holds.size && this.deps.setHoldDraws(!1)
       }
       releaseAll() {
         this.holds.size > 0 && (this.holds.clear(), this.deps.setHoldDraws(!1))
       }
     }
   },
-  65714: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      MESH_TAIL_MS: () => oe,
-      PLAY_START_TIMEOUT_MS: () => Ee,
-      startWasmReplayVideoExport: () => Ge
+  66005: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      MESH_TAIL_MS: () => ik,
+      PLAY_START_TIMEOUT_MS: () => vk,
+      startWasmReplayVideoExport: () => sk
     });
-    var Me = Ne(2408),
-      qe = Ne(1834),
-      ye = Ne(64),
-      Ye = Ne(1373),
-      te = Ne.n(Ye),
-      le = Ne(1974),
-      se = Ne(1658),
-      Qe = Ne(99);
-    const xe = ["video/webm;codecs=vp9,opus", "video/webm;codecs=vp8,opus", "video/webm;codecs=vp9", "video/webm;codecs=vp8", "video/webm"],
-      Re = ["video/mp4;codecs=avc1,mp4a.40.2", "video/mp4;codecs=avc1.42E01E,mp4a.40.2", "video/mp4;codecs=avc1", "video/mp4"];
+    var rk = jk(2385),
+      Yk = jk(1828),
+      Qk = jk(76),
+      wk = jk(1383),
+      Tk = jk.n(wk),
+      ck = jk(1970),
+      yk = jk(1642),
+      Uk = jk(117);
+    const Ak = ["video/webm;codecs=vp9,opus", "video/webm;codecs=vp8,opus", "video/webm;codecs=vp9", "video/webm;codecs=vp8", "video/webm"],
+      Ck = ["video/mp4;codecs=avc1,mp4a.40.2", "video/mp4;codecs=avc1.42E01E,mp4a.40.2", "video/mp4;codecs=avc1", "video/mp4"];
 
-    function Le(ee) {
-      return "webm" === ee ? xe : Re
+    function Ek(kk) {
+      return "webm" === kk ? Ak : Ck
     }
 
-    function me(ee) {
-      for (const Pe of ee)
-        if ("undefined" !== typeof MediaRecorder && MediaRecorder.isTypeSupported(Pe)) return Pe;
+    function Gk(kk) {
+      for (const Rk of kk)
+        if ("undefined" !== typeof MediaRecorder && MediaRecorder.isTypeSupported(Rk)) return Rk;
       return null
     }
 
-    function he(ee) {
-      return null !== me(Le(ee))
+    function Lk(kk) {
+      return null !== Gk(Ek(kk))
     }
-    var ue = Ne(1623),
-      He = Ne(1411);
-    const Xe = [{
+    var Dk = jk(1606),
+      bk = jk(1413);
+    const Bk = [{
       id: "webm",
       label: "WebM",
       description: "Usually less screen tearing, but may not play in all media players."
@@ -708,179 +708,179 @@ export const modules = {
       description: "Works in more players, but may show graphical glitches on some devices."
     }];
 
-    function de() {
-      return he("webm") ? "webm" : he("mp4") ? "mp4" : "webm"
+    function Ik() {
+      return Lk("webm") ? "webm" : Lk("mp4") ? "mp4" : "webm"
     }
 
-    function Ve(ee) {
+    function dk(kk) {
       let {
-        cards: Pe
-      } = ee;
-      return (0, He.jsx)("div", {
+        cards: Rk
+      } = kk;
+      return (0, bk.jsx)("div", {
         className: "ReplayVideoExportOptionCards",
-        children: Pe.map((ee => (0, He.jsxs)("div", {
+        children: Rk.map((kk => (0, bk.jsxs)("div", {
           className: "ReplayVideoExportOptionColumn",
-          children: [(0, He.jsx)(ue.e, {
+          children: [(0, bk.jsx)(Dk.b, {
             level: 2,
-            className: te()("ReplayVideoExportOptionCard", {
-              Selected: ee.selected,
-              Disabled: ee.disabled
+            className: Tk()("ReplayVideoExportOptionCard", {
+              Selected: kk.selected,
+              Disabled: kk.disabled
             }),
             onClick: () => {
-              ee.disabled || ee.onSelect()
+              kk.disabled || kk.onSelect()
             },
-            children: (0, He.jsxs)("div", {
+            children: (0, bk.jsxs)("div", {
               className: "ReplayVideoExportOptionCardBody",
-              children: [(0, He.jsx)("div", {
+              children: [(0, bk.jsx)("div", {
                 className: "ReplayVideoExportOptionCardLabel",
-                children: ee.label
-              }), (0, He.jsx)("div", {
+                children: kk.label
+              }), (0, bk.jsx)("div", {
                 className: "ReplayVideoExportOptionCardDescription",
-                children: ee.description
+                children: kk.description
               })]
             })
-          }), ee.disabled && ee.disabledReason && (0, He.jsx)(ue.e, {
+          }), kk.disabled && kk.disabledReason && (0, bk.jsx)(Dk.b, {
             level: 2,
             className: "ReplayVideoExportOptionError SmallTextLight",
-            children: ee.disabledReason
+            children: kk.disabledReason
           })]
-        }, ee.id)))
+        }, kk.id)))
       })
     }
-    const Fe = (0, ye.memo)((function(ee) {
+    const lk = (0, Qk.memo)((function(kk) {
       let {
-        hasPlaybackMark: Pe,
-        canIncludeUi: Ne,
-        includeUiDisabledReason: Me,
-        selectionRef: qe,
-        closePopup: Ye
-      } = ee;
-      const te = he("webm") || he("mp4"),
-        [xe, Re] = (0, ye.useState)(de),
-        [Le, me] = (0, ye.useState)(Ne),
-        ue = te && he(xe);
-      if (!te) {
-        const ee = (0, Qe.isMobile)() ? "screen recording" : "OBS";
-        return (0, He.jsxs)("div", {
+        hasPlaybackMark: Rk,
+        canIncludeUi: jk,
+        includeUiDisabledReason: rk,
+        selectionRef: Yk,
+        closePopup: wk
+      } = kk;
+      const Tk = Lk("webm") || Lk("mp4"),
+        [Ak, Ck] = (0, Qk.useState)(Ik),
+        [Ek, Gk] = (0, Qk.useState)(jk),
+        Dk = Tk && Lk(Ak);
+      if (!Tk) {
+        const kk = (0, Uk.isMobile)() ? "screen recording" : "OBS";
+        return (0, bk.jsxs)("div", {
           className: "PromptGenericPopup ReplayVideoExportOptionsPopup",
-          children: [(0, He.jsx)(se.b, {
+          children: [(0, bk.jsx)(yk.c, {
             children: "Can't export video"
-          }), (0, He.jsx)("div", {
+          }), (0, bk.jsx)("div", {
             className: "PromptGenericPopupSubtitle SmallTextLight",
-            children: `Your device does not support exporting. Try recording with an external software like ${ee}.`
-          }), (0, He.jsx)("div", {
+            children: `Your device does not support exporting. Try recording with an external software like ${kk}.`
+          }), (0, bk.jsx)("div", {
             className: "PromptGenericPopupBody",
-            children: (0, He.jsx)(le.R, {
+            children: (0, bk.jsx)(ck.T, {
               className: "PromptGenericPopupBodyButton",
               onClick: () => {
-                qe.options = null, Ye()
+                Yk.options = null, wk()
               },
               children: "Close"
             })
           })]
         })
       }
-      const Fe = Pe ? "This will only play the range you've set.\nYou won't be able to cancel once it begins.\n\nDon't touch the mouse or keyboard until it finishes." : "This will play the whole recording from the start.\nYou won't be able to cancel once it begins.\n\nDon't touch the mouse or keyboard until it finishes.",
-        Se = [{
+      const lk = Rk ? "This will only play the range you've set.\nYou won't be able to cancel once it begins.\n\nDon't touch the mouse or keyboard until it finishes." : "This will play the whole recording from the start.\nYou won't be able to cancel once it begins.\n\nDon't touch the mouse or keyboard until it finishes.",
+        Sk = [{
           id: "withoutUi",
           label: "Without UI",
           description: "Usually cleaner and sharper.",
-          selected: !Le,
+          selected: !Ek,
           disabled: !1,
           disabledReason: null,
           onSelect: () => {
-            me(!1)
+            Gk(!1)
           }
         }, {
           id: "withUi",
           label: "With UI",
           description: "Includes HUD elements. May look worse on some devices.",
-          selected: Le,
-          disabled: !Ne,
-          disabledReason: Me,
+          selected: Ek,
+          disabled: !jk,
+          disabledReason: rk,
           onSelect: () => {
-            me(!0)
+            Gk(!0)
           }
         }],
-        Ze = Xe.map((ee => {
-          const Pe = he(ee.id);
+        qk = Bk.map((kk => {
+          const Rk = Lk(kk.id);
           return {
-            id: ee.id,
-            label: ee.label,
-            description: ee.description,
-            selected: xe === ee.id,
-            disabled: !Pe,
+            id: kk.id,
+            label: kk.label,
+            description: kk.description,
+            selected: Ak === kk.id,
+            disabled: !Rk,
             disabledReason: "Your device doesn't support this format",
             onSelect: () => {
-              Re(ee.id)
+              Ck(kk.id)
             }
           }
         }));
-      return (0, He.jsxs)("div", {
+      return (0, bk.jsxs)("div", {
         className: "PromptGenericPopup ReplayVideoExportOptionsPopup",
-        children: [(0, He.jsx)(se.b, {
+        children: [(0, bk.jsx)(yk.c, {
           children: "Export video?"
-        }), (0, He.jsx)("div", {
+        }), (0, bk.jsx)("div", {
           className: "PromptGenericPopupSubtitle SmallTextLight",
-          children: Fe
-        }), (0, He.jsxs)("div", {
+          children: lk
+        }), (0, bk.jsxs)("div", {
           className: "ReplayVideoExportOptionsSection",
-          children: [(0, He.jsx)("div", {
+          children: [(0, bk.jsx)("div", {
             className: "ReplayVideoExportOptionsSectionLabel SmallTextBold",
             children: "UI"
-          }), (0, He.jsx)(Ve, {
-            cards: Se
+          }), (0, bk.jsx)(dk, {
+            cards: Sk
           })]
-        }), (0, He.jsxs)("div", {
+        }), (0, bk.jsxs)("div", {
           className: "ReplayVideoExportOptionsSection",
-          children: [(0, He.jsx)("div", {
+          children: [(0, bk.jsx)("div", {
             className: "ReplayVideoExportOptionsSectionLabel SmallTextBold",
             children: "Format"
-          }), (0, He.jsx)(Ve, {
-            cards: Ze
+          }), (0, bk.jsx)(dk, {
+            cards: qk
           })]
-        }), (0, He.jsxs)("div", {
+        }), (0, bk.jsxs)("div", {
           className: "PromptGenericPopupBody",
-          children: [(0, He.jsx)(le.m, {
+          children: [(0, bk.jsx)(ck.j, {
             className: "PromptGenericPopupBodyButton PromptGenericPopupBodyPrimaryButton",
-            disabled: !ue,
+            disabled: !Dk,
             onClick: () => {
-              qe.options = {
-                format: xe,
-                includeUi: Ne && Le
-              }, Ye()
+              Yk.options = {
+                format: Ak,
+                includeUi: jk && Ek
+              }, wk()
             },
             children: "Export"
-          }), (0, He.jsx)(le.R, {
+          }), (0, bk.jsx)(ck.T, {
             className: "PromptGenericPopupBodyButton",
             onClick: () => {
-              qe.options = null, Ye()
+              Yk.options = null, wk()
             },
             children: "Cancel"
           })]
         })]
       })
     }));
-    var Se = Ne(38880),
-      Ze = Ne(12995),
-      je = Ne(7918),
-      Ke = Ne(7295),
-      ze = Ne(7286);
-    let We = null;
+    var Sk = jk(39074),
+      qk = jk(12916),
+      nk = jk(7872),
+      Kk = jk(7270),
+      ak = jk(7264);
+    let pk = null;
 
-    function ke() {
+    function zk() {
       return function() {
-        const ee = (0, ze.c)();
+        const kk = (0, ak.b)();
         for (const {
-            group: Pe,
-            dataAttr: Ne
+            group: Rk,
+            dataAttr: jk
           }
-          of Ke.h)
-          if (Ne && ee[Pe]) return !0;
+          of Kk.e)
+          if (jk && kk[Rk]) return !0;
         return !1
       }() ? function() {
-        var ee;
-        return "function" === typeof(null === (ee = navigator.mediaDevices) || void 0 === ee ? void 0 : ee.getDisplayMedia)
+        var kk;
+        return "function" === typeof(null === (kk = navigator.mediaDevices) || void 0 === kk ? void 0 : kk.getDisplayMedia)
       }() ? {
         canIncludeUi: !0,
         includeUiDisabledReason: null
@@ -892,298 +892,298 @@ export const modules = {
         includeUiDisabledReason: "No UI to include"
       }
     }
-    async function De(ee, Pe, Ne) {
-      return ee ? async function() {
-        const ee = await navigator.mediaDevices.getDisplayMedia({
+    async function Fk(kk, Rk, jk) {
+      return kk ? async function() {
+        const kk = await navigator.mediaDevices.getDisplayMedia({
           video: !0,
           audio: !1,
           preferCurrentTab: !0,
           selfBrowserSurface: "include"
         });
-        for (const Pe of ee.getAudioTracks()) Pe.stop(), ee.removeTrack(Pe);
-        return ee
-      }(): Pe().captureStream(Math.max(1, Math.round(Ne)))
+        for (const Rk of kk.getAudioTracks()) Rk.stop(), kk.removeTrack(Rk);
+        return kk
+      }(): Rk().captureStream(Math.max(1, Math.round(jk)))
     }
-    var Je = Ne(43830);
-    let ve = !1;
+    var Hk = jk(44017);
+    let Zk = !1;
 
-    function pe(ee) {
-      ee.holdInput(!1), (0, Je.h)(!1)
+    function tk(kk) {
+      kk.holdInput(!1), (0, Hk.e)(!1)
     }
-    async function Ae(ee) {
-      var Pe, Ne;
-      if ((0, Je.e)() || ve) return;
-      const ye = ee();
-      if (!ye) return;
-      if (!(0, Se.g)()) return void qe.NotificationProvider.showAlertPopup({
+    async function Xk(kk) {
+      var Rk, jk;
+      if ((0, Hk.c)() || Zk) return;
+      const Qk = kk();
+      if (!Qk) return;
+      if (!(0, Sk.l)()) return void Yk.NotificationProvider.showAlertPopup({
         title: "Video export failed",
-        subtitle: Ze.e.appCantSave.text,
+        subtitle: qk.b.appCantSave.text,
         confirmText: "OK"
       });
-      ve = !0;
-      let Ye = null;
-      const te = ye.playbackMarkInTick,
+      Zk = !0;
+      let wk = null;
+      const Tk = Qk.playbackMarkInTick,
         {
-          canIncludeUi: le,
-          includeUiDisabledReason: se
-        } = ke();
+          canIncludeUi: ck,
+          includeUiDisabledReason: yk
+        } = zk();
       try {
-        Ye = await async function(ee) {
+        wk = await async function(kk) {
           let {
-            hasPlaybackMark: Pe,
-            canIncludeUi: Ne,
-            includeUiDisabledReason: Me
-          } = ee;
-          const ye = {
+            hasPlaybackMark: Rk,
+            canIncludeUi: jk,
+            includeUiDisabledReason: rk
+          } = kk;
+          const Qk = {
               options: null
             },
-            Ye = qe.NotificationProvider.showCustomPopup({
-              body: ee => (0, He.jsx)(Fe, {
-                hasPlaybackMark: Pe,
-                canIncludeUi: Ne,
-                includeUiDisabledReason: Me,
-                selectionRef: ye,
-                closePopup: ee
+            wk = Yk.NotificationProvider.showCustomPopup({
+              body: kk => (0, bk.jsx)(lk, {
+                hasPlaybackMark: Rk,
+                canIncludeUi: jk,
+                includeUiDisabledReason: rk,
+                selectionRef: Qk,
+                closePopup: kk
               }),
               disableExitButton: !0,
               disablePressBackgroundToClose: !0,
               unlockPointerKey: "replayVideoExportOptions"
             });
-          return "notificationTornDown" === await Ye.getResult() ? null : ye.options
+          return "notificationTornDown" === await wk.getResult() ? null : Qk.options
         }({
-          hasPlaybackMark: null !== te,
-          canIncludeUi: le,
-          includeUiDisabledReason: se
+          hasPlaybackMark: null !== Tk,
+          canIncludeUi: ck,
+          includeUiDisabledReason: yk
         })
       } finally {
-        ve = !1
+        Zk = !1
       }
-      if (!Ye) return;
-      const Qe = null !== (Pe = null === (Ne = ye.startFailure) || void 0 === Ne ? void 0 : Ne.call(ye)) && void 0 !== Pe ? Pe : null;
-      if (null !== Qe) return void qe.NotificationProvider.showAlertPopup({
+      if (!wk) return;
+      const Uk = null !== (Rk = null === (jk = Qk.startFailure) || void 0 === jk ? void 0 : jk.call(Qk)) && void 0 !== Rk ? Rk : null;
+      if (null !== Uk) return void Yk.NotificationProvider.showAlertPopup({
         title: "Video export failed",
-        subtitle: Qe
+        subtitle: Uk
       });
-      if (! function(ee) {
-          return !(0, Je.e)() && ((0, Je.h)(!0), ee.holdInput(!0), !0)
-        }(ye)) return;
-      let xe = null;
+      if (! function(kk) {
+          return !(0, Hk.c)() && ((0, Hk.e)(!0), kk.holdInput(!0), !0)
+        }(Qk)) return;
+      let Ak = null;
       try {
-        xe = await De(Ye.includeUi, (() => ye.canvas()), ye.zR)
-      } catch (ze) {
-        return console.error("Failed to create video stream for export", ze), pe(ye), void qe.NotificationProvider.showAlertPopup({
+        Ak = await Fk(wk.includeUi, (() => Qk.canvas()), Qk.bC)
+      } catch (ak) {
+        return console.error("Failed to create video stream for export", ak), tk(Qk), void Yk.NotificationProvider.showAlertPopup({
           title: "Video export failed",
-          subtitle: ze instanceof Error ? ze.message : "Could not start capture."
+          subtitle: ak instanceof Error ? ak.message : "Could not start capture."
         })
       }
-      let Re = null;
-      const he = [];
-      let ue = null,
-        Xe = null;
+      let Ck = null;
+      const Lk = [];
+      let Dk = null,
+        Bk = null;
       try {
-        var de, Ve, Ke;
-        Re = ye.playbackSpeed(), ye.closeViewer(), ye.setPlaybackSpeed(1), ye.pause(), ye.seekToTick(null !== te && void 0 !== te ? te : 0);
-        const ee = await async function() {
-          const ee = je.Howler.masterGain;
-          if (!je.Howler.ctx || !ee) return null;
-          await je.Howler.ctx.resume();
-          const Pe = je.Howler.ctx.createMediaStreamDestination();
-          ee.connect(Pe), We = Pe;
-          const [Ne] = Pe.stream.getAudioTracks();
-          return null !== Ne && void 0 !== Ne ? Ne : null
+        var Ik, dk, Kk;
+        Ck = Qk.playbackSpeed(), Qk.closeViewer(), Qk.setPlaybackSpeed(1), Qk.pause(), Qk.seekToTick(null !== Tk && void 0 !== Tk ? Tk : 0);
+        const kk = await async function() {
+          const kk = nk.Howler.masterGain;
+          if (!nk.Howler.ctx || !kk) return null;
+          await nk.Howler.ctx.resume();
+          const Rk = nk.Howler.ctx.createMediaStreamDestination();
+          kk.connect(Rk), pk = Rk;
+          const [jk] = Rk.stream.getAudioTracks();
+          return null !== jk && void 0 !== jk ? jk : null
         }();
-        Xe = new MediaStream;
-        for (const Me of xe.getVideoTracks()) Xe.addTrack(Me);
-        ee && Xe.addTrack(ee);
-        const Pe = function(ee) {
-          const Pe = me(Le(ee));
-          if (!Pe) throw new Error(`No MediaRecorder mime type available for ${ee}`);
-          return Pe
-        }(Ye.format);
-        ue = new MediaRecorder(Xe, {
-          mimeType: Pe,
+        Bk = new MediaStream;
+        for (const rk of Ak.getVideoTracks()) Bk.addTrack(rk);
+        kk && Bk.addTrack(kk);
+        const Rk = function(kk) {
+          const Rk = Gk(Ek(kk));
+          if (!Rk) throw new Error(`No MediaRecorder mime type available for ${kk}`);
+          return Rk
+        }(wk.format);
+        Dk = new MediaRecorder(Bk, {
+          mimeType: Rk,
           videoBitsPerSecond: 8e6
-        }), ue.ondataavailable = ee => {
-          ee.data.size > 0 && he.push(ee.data)
+        }), Dk.ondataavailable = kk => {
+          kk.data.size > 0 && Lk.push(kk.data)
         };
-        const Ne = new Promise((ee => {
-          ue.onstop = () => {
-            ee()
+        const jk = new Promise((kk => {
+          Dk.onstop = () => {
+            kk()
           }
         }));
-        await (null === (de = ye.seekSettled) || void 0 === de ? void 0 : de.call(ye));
-        const [le] = xe.getVideoTracks();
-        ue.start(250), ye.play();
-        const se = await
-        function(ee, Pe, Ne) {
-          return new Promise((Me => {
-            let qe = !1;
-            const ye = ee => {
-                qe || (qe = !0, te(), Pe.removeEventListener("ended", Ye), Me(ee))
+        await (null === (Ik = Qk.seekSettled) || void 0 === Ik ? void 0 : Ik.call(Qk));
+        const [ck] = Ak.getVideoTracks();
+        Dk.start(250), Qk.play();
+        const yk = await
+        function(kk, Rk, jk) {
+          return new Promise((rk => {
+            let Yk = !1;
+            const Qk = kk => {
+                Yk || (Yk = !0, Tk(), Rk.removeEventListener("ended", wk), rk(kk))
               },
-              Ye = () => {
-                ye("captureLost")
+              wk = () => {
+                Qk("captureLost")
               },
-              te = ee.watchPlayback((() => {
-                ee.isPlaying() || ye("completed")
+              Tk = kk.watchPlayback((() => {
+                kk.isPlaying() || Qk("completed")
               }));
-            Pe.addEventListener("ended", Ye), Ne.onerror = () => {
-              ye("recorderError")
-            }, "ended" !== Pe.readyState ? ee.isPlaying() || ye("completed") : ye("captureLost")
+            Rk.addEventListener("ended", wk), jk.onerror = () => {
+              Qk("recorderError")
+            }, "ended" !== Rk.readyState ? kk.isPlaying() || Qk("completed") : Qk("captureLost")
           }))
-        }(ye, le, ue);
-        if (ye.pause(), "inactive" !== ue.state && ue.stop(), await Ne, "captureLost" === se) return void qe.NotificationProvider.showAlertPopup({
+        }(Qk, ck, Dk);
+        if (Qk.pause(), "inactive" !== Dk.state && Dk.stop(), await jk, "captureLost" === yk) return void Yk.NotificationProvider.showAlertPopup({
           title: "Video export stopped",
           subtitle: "Screen sharing ended before the replay finished. Nothing was saved."
         });
-        if ("recorderError" === se) return void qe.NotificationProvider.showAlertPopup({
+        if ("recorderError" === yk) return void Yk.NotificationProvider.showAlertPopup({
           title: "Video export failed",
           subtitle: "The recorder encountered an error. Nothing was saved."
         });
-        const Qe = null !== (Ve = null === (Ke = ye.playbackFailure) || void 0 === Ke ? void 0 : Ke.call(ye)) && void 0 !== Ve ? Ve : null;
-        if (null !== Qe) return void qe.NotificationProvider.showAlertPopup({
+        const Uk = null !== (dk = null === (Kk = Qk.playbackFailure) || void 0 === Kk ? void 0 : Kk.call(Qk)) && void 0 !== dk ? dk : null;
+        if (null !== Uk) return void Yk.NotificationProvider.showAlertPopup({
           title: "Video export failed",
-          subtitle: `${Qe} Nothing was saved.`
+          subtitle: `${Uk} Nothing was saved.`
         });
-        const He = new Blob(he, {
-          type: Pe
+        const bk = new Blob(Lk, {
+          type: Rk
         });
-        He.size > 0 ? (0, Me.b)(He, function(ee, Pe) {
-          const Ne = function(ee) {
-            return "mp4" === ee ? "mp4" : "webm"
-          }(Pe);
-          if (ee) return `${ee.replace(/\.bloxdreplay$/i,"")}.${Ne}`;
-          return `bloxd-replay-${Date.now()}.${Ne}`
-        }(ye.fileName(), Ye.format)) : qe.NotificationProvider.showAlertPopup({
+        bk.size > 0 ? (0, rk.c)(bk, function(kk, Rk) {
+          const jk = function(kk) {
+            return "mp4" === kk ? "mp4" : "webm"
+          }(Rk);
+          if (kk) return `${kk.replace(/\.bloxdreplay$/i,"")}.${jk}`;
+          return `bloxd-replay-${Date.now()}.${jk}`
+        }(Qk.fileName(), wk.format)) : Yk.NotificationProvider.showAlertPopup({
           title: "Video export failed",
           subtitle: "No video data was captured. Try again."
         })
-      } catch (ze) {
-        console.error("Replay video export failed", ze), qe.NotificationProvider.showAlertPopup({
+      } catch (ak) {
+        console.error("Replay video export failed", ak), Yk.NotificationProvider.showAlertPopup({
           title: "Video export failed",
-          subtitle: ze instanceof Error ? ze.message : "Something went wrong while exporting."
+          subtitle: ak instanceof Error ? ak.message : "Something went wrong while exporting."
         })
       } finally {
-        if (ue && "inactive" !== ue.state) try {
-          ue.stop()
-        } catch (ze) {
-          console.error("Failed to stop MediaRecorder", ze)
+        if (Dk && "inactive" !== Dk.state) try {
+          Dk.stop()
+        } catch (ak) {
+          console.error("Failed to stop MediaRecorder", ak)
         }! function() {
-          const ee = je.Howler.masterGain;
-          if (We && ee) {
+          const kk = nk.Howler.masterGain;
+          if (pk && kk) {
             try {
-              ee.disconnect(We)
-            } catch (ze) {
-              console.error("Failed to disconnect Howler export tee", ze)
+              kk.disconnect(pk)
+            } catch (ak) {
+              console.error("Failed to disconnect Howler export tee", ak)
             }
-            We = null
-          } else We = null
+            pk = null
+          } else pk = null
         }();
-        for (const ee of xe.getTracks()) ee.stop();
-        if (Xe)
-          for (const ee of Xe.getTracks()) ee.stop();
-        null !== Re && ye.setPlaybackSpeed(Re), ye.pause(), pe(ye), ye.reopenViewer()
+        for (const kk of Ak.getTracks()) kk.stop();
+        if (Bk)
+          for (const kk of Bk.getTracks()) kk.stop();
+        null !== Ck && Qk.setPlaybackSpeed(Ck), Qk.pause(), tk(Qk), Qk.reopenViewer()
       }
     }
-    var ne = Ne(65722),
-      Ue = Ne(7847),
-      we = Ne(4238);
-    const Ee = ne.HOLD_TIMEOUT_MS + 5e3,
-      Te = 50,
-      oe = 200;
+    var xk = jk(66011),
+      Jk = jk(7800),
+      Nk = jk(4292);
+    const vk = xk.HOLD_TIMEOUT_MS + 5e3,
+      fk = 50,
+      ik = 200;
 
-    function ge(ee) {
-      var Pe;
-      return (null === (Pe = ee.view) || void 0 === Pe ? void 0 : Pe.state) === Ue.qd.Cropping || ee.held.includes("crop")
+    function Vk(kk) {
+      var Rk;
+      return (null === (Rk = kk.view) || void 0 === Rk ? void 0 : Rk.state) === Jk.kd.Cropping || kk.held.includes("crop")
     }
 
-    function Ge(ee) {
-      return Ae((() => function(ee) {
-        var Pe, Ne, Me, qe, ye, Ye;
-        const te = ee.viewer(),
-          le = null !== (Pe = null === te || void 0 === te ? void 0 : te.view) && void 0 !== Pe ? Pe : null,
-          se = ee.canvas();
-        if (!te || !le || le.state === Ue.qd.None || 0 === le.totalTicks || !se || ge(te)) return null;
-        const Qe = null !== (Ne = ee.now) && void 0 !== Ne ? Ne : () => performance.now(),
-          xe = te.id,
-          Re = () => {
-            const Pe = ee.viewer();
-            return Pe === te && Pe.id === xe && Pe.isOpen ? Pe : null
+    function sk(kk) {
+      return Xk((() => function(kk) {
+        var Rk, jk, rk, Yk, Qk, wk;
+        const Tk = kk.viewer(),
+          ck = null !== (Rk = null === Tk || void 0 === Tk ? void 0 : Tk.view) && void 0 !== Rk ? Rk : null,
+          yk = kk.canvas();
+        if (!Tk || !ck || ck.state === Jk.kd.None || 0 === ck.totalTicks || !yk || Vk(Tk)) return null;
+        const Uk = null !== (jk = kk.now) && void 0 !== jk ? jk : () => performance.now(),
+          Ak = Tk.id,
+          Ck = () => {
+            const Rk = kk.viewer();
+            return Rk === Tk && Rk.id === Ak && Rk.isOpen ? Rk : null
           },
-          Le = Math.min(null !== (Me = null === (qe = le.mark) || void 0 === qe ? void 0 : qe.outTick) && void 0 !== Me ? Me : 1 / 0, le.totalTicks - 1);
-        let me = null,
-          he = !1;
-        const ue = () => {
-          var ee, Pe;
-          return (null === (ee = Re()) || void 0 === ee || null === (Pe = ee.view) || void 0 === Pe ? void 0 : Pe.state) === Ue.qd.Playing
+          Ek = Math.min(null !== (rk = null === (Yk = ck.mark) || void 0 === Yk ? void 0 : Yk.outTick) && void 0 !== rk ? rk : 1 / 0, ck.totalTicks - 1);
+        let Gk = null,
+          Lk = !1;
+        const Dk = () => {
+          var kk, Rk;
+          return (null === (kk = Ck()) || void 0 === kk || null === (Rk = kk.view) || void 0 === Rk ? void 0 : Rk.state) === Jk.kd.Playing
         };
         return {
-          zR: Ue.Dd,
-          playbackMarkInTick: null !== (ye = null === (Ye = le.mark) || void 0 === Ye ? void 0 : Ye.inTick) && void 0 !== ye ? ye : null,
+          bC: Jk.yd,
+          playbackMarkInTick: null !== (Qk = null === (wk = ck.mark) || void 0 === wk ? void 0 : wk.inTick) && void 0 !== Qk ? Qk : null,
           startFailure: () => {
-            const ee = Re();
-            return null === ee ? "Another replay opened. Export it again from there." : ge(ee) ? "Wait for the crop to finish, then export again." : null
+            const kk = Ck();
+            return null === kk ? "Another replay opened. Export it again from there." : Vk(kk) ? "Wait for the crop to finish, then export again." : null
           },
           fileName: () => {
-            var ee, Pe;
-            return null !== (ee = null === (Pe = Re()) || void 0 === Pe ? void 0 : Pe.fileName) && void 0 !== ee ? ee : null
+            var kk, Rk;
+            return null !== (kk = null === (Rk = Ck()) || void 0 === Rk ? void 0 : Rk.fileName) && void 0 !== kk ? kk : null
           },
           playbackSpeed: () => {
-            var ee, Pe, Ne;
-            return null !== (ee = null === (Pe = Re()) || void 0 === Pe || null === (Ne = Pe.view) || void 0 === Ne ? void 0 : Ne.speed) && void 0 !== ee ? ee : 1
+            var kk, Rk, jk;
+            return null !== (kk = null === (Rk = Ck()) || void 0 === Rk || null === (jk = Rk.view) || void 0 === jk ? void 0 : jk.speed) && void 0 !== kk ? kk : 1
           },
-          setPlaybackSpeed: ee => {
-            var Pe;
-            null === (Pe = Re()) || void 0 === Pe || Pe.setSpeed(ee)
+          setPlaybackSpeed: kk => {
+            var Rk;
+            null === (Rk = Ck()) || void 0 === Rk || Rk.setSpeed(kk)
           },
           play: () => {
-            var ee;
-            he = !1, me = Qe(), null === (ee = Re()) || void 0 === ee || ee.play()
+            var kk;
+            Lk = !1, Gk = Uk(), null === (kk = Ck()) || void 0 === kk || kk.play()
           },
           pause: () => {
-            var ee;
-            null === (ee = Re()) || void 0 === ee || ee.pause()
+            var kk;
+            null === (kk = Ck()) || void 0 === kk || kk.pause()
           },
-          seekToTick: ee => {
-            var Pe;
-            null === (Pe = Re()) || void 0 === Pe || Pe.seek(ee, !0)
+          seekToTick: kk => {
+            var Rk;
+            null === (Rk = Ck()) || void 0 === Rk || Rk.seek(kk, !0)
           },
-          seekSettled: () => new Promise((ee => {
-            const Pe = setInterval((() => {
-              const Ne = Re();
-              null === Ne ? (clearInterval(Pe), ee()) : Ne.held.includes("seek") || (clearInterval(Pe), setTimeout(ee, oe))
-            }), Te)
+          seekSettled: () => new Promise((kk => {
+            const Rk = setInterval((() => {
+              const jk = Ck();
+              null === jk ? (clearInterval(Rk), kk()) : jk.held.includes("seek") || (clearInterval(Rk), setTimeout(kk, ik))
+            }), fk)
           })),
           isPlaying: () => {
-            var ee, Pe, Ne;
-            return null !== me && null !== Re() && (!!ue() || !he && (null !== (ee = null === (Pe = Re()) || void 0 === Pe || null === (Ne = Pe.view) || void 0 === Ne ? void 0 : Ne.tR) && void 0 !== ee ? ee : 0) < Le && Qe() - me < Ee)
+            var kk, Rk, jk;
+            return null !== Gk && null !== Ck() && (!!Dk() || !Lk && (null !== (kk = null === (Rk = Ck()) || void 0 === Rk || null === (jk = Rk.view) || void 0 === jk ? void 0 : jk.vA) && void 0 !== kk ? kk : 0) < Ek && Uk() - Gk < vk)
           },
-          watchPlayback: Pe => {
-            const Ne = ee.watchViewer((() => {
-                he ||= null !== me && ue(), Pe()
+          watchPlayback: Rk => {
+            const jk = kk.watchViewer((() => {
+                Lk ||= null !== Gk && Dk(), Rk()
               })),
-              Me = setTimeout(Pe, Ee + 1);
+              rk = setTimeout(Rk, vk + 1);
             return () => {
-              clearTimeout(Me), Ne()
+              clearTimeout(rk), jk()
             }
           },
           playbackFailure: () => {
-            var ee, Pe;
-            const Ne = Re();
-            return null === Ne ? "The replay closed before the video finished." : (null !== (ee = null === (Pe = Ne.view) || void 0 === Pe ? void 0 : Pe.tR) && void 0 !== ee ? ee : 0) >= Le ? null : he ? "The replay stopped before the video finished." : "The replay didn't start playing."
+            var kk, Rk;
+            const jk = Ck();
+            return null === jk ? "The replay closed before the video finished." : (null !== (kk = null === (Rk = jk.view) || void 0 === Rk ? void 0 : Rk.vA) && void 0 !== kk ? kk : 0) >= Ek ? null : Lk ? "The replay stopped before the video finished." : "The replay didn't start playing."
           },
-          canvas: () => se,
+          canvas: () => yk,
           closeViewer: () => {
-            ee.requestViewer("close")
+            kk.requestViewer("close")
           },
           reopenViewer: () => {
-            ee.requestViewer("open")
+            kk.requestViewer("open")
           },
-          holdInput: we.d
+          holdInput: Nk.e
         }
-      }(ee)))
+      }(kk)))
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

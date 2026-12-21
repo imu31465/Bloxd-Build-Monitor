@@ -1,254 +1,254 @@
 export const id = 264;
 export const ids = [264];
 export const modules = {
-  42160: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => de,
-      e: () => Xe,
-      g: () => ue,
-      h: () => He
+  42379: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Ik,
+      f: () => Bk,
+      i: () => Dk,
+      k: () => bk
     });
-    var Me = Ne(42166),
-      qe = Ne(42172);
-    const ye = "Plugin|SeasonPass|RewardsCredited",
-      Ye = 40;
-    const te = "Plugin|CreatorPurchases";
-    var le = Ne(13368),
-      se = Ne(42179),
-      Qe = Ne(4464),
-      xe = Ne(2640),
-      Re = Ne(1818),
-      Le = Ne(3437),
-      me = Ne(29);
-    let he = null;
+    var rk = jk(42387),
+      Yk = jk(42392);
+    const Qk = "Plugin|SeasonPass|RewardsCredited",
+      wk = 40;
+    const Tk = "Plugin|CreatorPurchases";
+    var ck = jk(13260),
+      yk = jk(42400),
+      Uk = jk(4494),
+      Ak = jk(2604),
+      Ck = jk(1802),
+      Ek = jk(3414),
+      Gk = jk(29);
+    let Lk = null;
 
-    function ue(ee) {
-      he = ee
+    function Dk(kk) {
+      Lk = kk
     }
 
-    function He() {
-      const ee = he;
-      return he = null, ee
+    function bk() {
+      const kk = Lk;
+      return Lk = null, kk
     }
 
-    function Xe(ee) {
-      return "refetchCode" === ee || ee === Me.e || ee === Me.c || "devDownloadJson" === ee || ee.startsWith("Plugin")
+    function Bk(kk) {
+      return "refetchCode" === kk || kk === rk.e || kk === rk.b || "devDownloadJson" === kk || kk.startsWith("Plugin")
     }
 
-    function de(ee, Pe) {
-      if ("refetchCode" !== ee)
-        if (ee !== Me.e)
-          if (ee !== Me.c)
-            if ("Plugin|WorldBuilder|WorldLinked" !== ee)
-              if ("Plugin|MobAiPlugin|ShowPetUi" !== ee)
-                if (ee !== qe.g && ee !== qe.j && ee !== qe.e)
-                  if (ee !== se.f)
-                    if (ee !== ye) {
-                      if (ee === te) {
-                        if (null === (0, Re.e)().websocketUrl) return;
-                        let Me = !1;
-                        return (0, Le.e)((() => {
-                          Me = !0
-                        })), void Promise.all([Ne.e(104), Ne.e(105), Ne.e(107), Ne.e(106), Ne.e(108), Ne.e(103), Ne.e(176)]).then((() => Ne(55419))).then((ee => {
+    function Ik(kk, Rk) {
+      if ("refetchCode" !== kk)
+        if (kk !== rk.e)
+          if (kk !== rk.b)
+            if ("Plugin|WorldBuilder|WorldLinked" !== kk)
+              if ("Plugin|MobAiPlugin|ShowPetUi" !== kk)
+                if (kk !== Yk.f && kk !== Yk.g && kk !== Yk.c)
+                  if (kk !== yk.g)
+                    if (kk !== Qk) {
+                      if (kk === Tk) {
+                        if (null === (0, Ck.e)().websocketUrl) return;
+                        let rk = !1;
+                        return (0, Ek.b)((() => {
+                          rk = !0
+                        })), void Promise.all([jk.e(104), jk.e(105), jk.e(107), jk.e(106), jk.e(108), jk.e(103), jk.e(176)]).then((() => jk(55676))).then((kk => {
                           let {
-                            onCreatorPurchaseGameMessage: Ne
-                          } = ee;
-                          Me || Ne(Pe)
-                        })).catch((Ne => {
-                          console.error(`Game message ${ee} failed`, Ne);
-                          const qe = Pe;
-                          Me || "prompt" !== qe.cpMsg || xe.gameBridge.send("answerCreatorPurchase", {
-                            pQ: qe.cpPromptId,
+                            onCreatorPurchaseGameMessage: jk
+                          } = kk;
+                          rk || jk(Rk)
+                        })).catch((jk => {
+                          console.error(`Game message ${kk} failed`, jk);
+                          const Yk = Rk;
+                          rk || "prompt" !== Yk.cpMsg || Ak.gameBridge.send("answerCreatorPurchase", {
+                            lU: Yk.cpPromptId,
                             accepted: !1,
-                            AQ: 0
+                            SU: 0
                           })
                         }))
                       }
-                      if (ee !== le.h) Promise.all([Ne.e(158), Ne.e(155), Ne.e(150)]).then((() => Ne(55427))).then((Ne => {
+                      if (kk !== ck.j) Promise.all([jk.e(158), jk.e(155), jk.e(150)]).then((() => jk(55683))).then((jk => {
                         let {
-                          runClientGameMessage: Me
-                        } = Ne;
-                        Me(ee, Pe)
-                      })).catch((Pe => {
-                        console.error(`Game message ${ee} failed`, Pe)
+                          runClientGameMessage: rk
+                        } = jk;
+                        rk(kk, Rk)
+                      })).catch((Rk => {
+                        console.error(`Game message ${kk} failed`, Rk)
                       }));
                       else {
-                        const Me = (0, le.e)(Pe);
-                        if (null === Me) return;
-                        Ne.e(262).then((() => Ne(13354))).then((ee => {
+                        const rk = (0, ck.e)(Rk);
+                        if (null === rk) return;
+                        jk.e(262).then((() => jk(13252))).then((kk => {
                           let {
-                            openRankBenefitPopup: Pe
-                          } = ee;
-                          Pe(Me)
-                        })).catch((Pe => {
-                          console.error(`Game message ${ee} failed`, Pe)
+                            openRankBenefitPopup: Rk
+                          } = kk;
+                          Rk(rk)
+                        })).catch((Rk => {
+                          console.error(`Game message ${kk} failed`, Rk)
                         }))
                       }
                     } else {
-                      const Me = function(ee) {
-                        if (!Array.isArray(ee)) return null;
-                        const Pe = ee.filter((ee => "string" === typeof(null === ee || void 0 === ee ? void 0 : ee.name) && "number" === typeof(null === ee || void 0 === ee ? void 0 : ee.amount))).slice(0, Ye).map((ee => {
+                      const rk = function(kk) {
+                        if (!Array.isArray(kk)) return null;
+                        const Rk = kk.filter((kk => "string" === typeof(null === kk || void 0 === kk ? void 0 : kk.name) && "number" === typeof(null === kk || void 0 === kk ? void 0 : kk.amount))).slice(0, wk).map((kk => {
                           let {
-                            name: Pe,
-                            amount: Ne
-                          } = ee;
+                            name: Rk,
+                            amount: jk
+                          } = kk;
                           return {
-                            name: Pe,
-                            amount: Ne
+                            name: Rk,
+                            amount: jk
                           }
                         }));
-                        return Pe.length > 0 ? Pe : null
-                      }(Pe);
-                      if (null === Me) return;
-                      Ne.e(377).then((() => Ne(55412))).then((ee => {
+                        return Rk.length > 0 ? Rk : null
+                      }(Rk);
+                      if (null === rk) return;
+                      jk.e(377).then((() => jk(55672))).then((kk => {
                         let {
-                          openSeasonPassRewardsCreditedPopup: Pe
-                        } = ee;
-                        Pe(Me)
-                      })).catch((Pe => {
-                        console.error(`Game message ${ee} failed`, Pe)
+                          openSeasonPassRewardsCreditedPopup: Rk
+                        } = kk;
+                        Rk(rk)
+                      })).catch((Rk => {
+                        console.error(`Game message ${kk} failed`, Rk)
                       }))
                     }
-      else(0, Qe.c)() && Promise.all([Ne.e(275), Ne.e(320), Ne.e(303)]).then((() => Ne(44136))).then((ee => {
+      else(0, Uk.b)() && Promise.all([jk.e(275), jk.e(320), jk.e(303)]).then((() => jk(44349))).then((kk => {
         let {
-          achievementClientState: Ne
-        } = ee;
-        Ne.applyServerMessage(Pe)
-      })).catch((ee => {
-        console.error("Achievements message failed", ee)
+          achievementClientState: jk
+        } = kk;
+        jk.applyServerMessage(Rk)
+      })).catch((kk => {
+        console.error("Achievements message failed", kk)
       }));
-      else Ne.e(376).then((() => Ne(55405))).then((Ne => {
+      else jk.e(376).then((() => jk(55665))).then((jk => {
         let {
-          handleLobbyPromoMessage: Me
-        } = Ne;
-        Me(ee, Pe)
-      })).catch((Pe => {
-        console.error(`Game message ${ee} failed`, Pe)
+          handleLobbyPromoMessage: rk
+        } = jk;
+        rk(kk, Rk)
+      })).catch((Rk => {
+        console.error(`Game message ${kk} failed`, Rk)
       }));
-      else me.l.Dx("showPetUi", Pe);
-      else me.l.Dx("WorldLinkedSchematic", Pe);
-      else me.l.Dx("codeBlockRun", Pe);
-      else me.l.Dx("worldCodeCallbackActivity", Pe);
-      else me.l.Dx("refetchCode")
+      else Gk.l.EA("showPetUi", Rk);
+      else Gk.l.EA("WorldLinkedSchematic", Rk);
+      else Gk.l.EA("codeBlockRun", Rk);
+      else Gk.l.EA("worldCodeCallbackActivity", Rk);
+      else Gk.l.EA("refetchCode")
     }
   },
-  42172: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Ye,
-      g: () => qe,
-      j: () => ye,
-      m: () => te,
-      q: () => le
+  42392: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => wk,
+      f: () => Yk,
+      g: () => Qk,
+      k: () => Tk,
+      n: () => ck
     });
-    var Me = Ne(792);
-    const qe = "Plugin|LobbyPromo|Offer",
-      ye = "Plugin|LobbyPromo|Open",
-      Ye = "Plugin|LobbyPromo|Close",
-      te = "lobbyPromoShown";
+    var rk = jk(791);
+    const Yk = "Plugin|LobbyPromo|Offer",
+      Qk = "Plugin|LobbyPromo|Open",
+      wk = "Plugin|LobbyPromo|Close",
+      Tk = "lobbyPromoShown";
 
-    function le(ee) {
-      if (null === ee || "object" !== typeof ee) return null;
-      const Pe = ee.pack;
-      return (0, Me.x)(Pe) ? {
-        pack: Pe
+    function ck(kk) {
+      if (null === kk || "object" !== typeof kk) return null;
+      const Rk = kk.pack;
+      return (0, rk.E)(Rk) ? {
+        pack: Rk
       } : null
     }
   },
-  42179: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => qe,
-      f: () => Me,
-      j: () => te
+  42400: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Yk,
+      g: () => rk,
+      k: () => Tk
     });
-    const Me = "Plugin|Achievements",
-      qe = 8,
-      ye = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+    const rk = "Plugin|Achievements",
+      Yk = 8,
+      Qk = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
 
-    function Ye(ee) {
-      return "object" === typeof ee && null !== ee && !Array.isArray(ee)
+    function wk(kk) {
+      return "object" === typeof kk && null !== kk && !Array.isArray(kk)
     }
 
-    function te(ee) {
-      return Ye(ee) && ye.includes(ee.achKind) ? ee : (console.warn("Ignored a malformed achievements message"), null)
+    function Tk(kk) {
+      return wk(kk) && Qk.includes(kk.achKind) ? kk : (console.warn("Ignored a malformed achievements message"), null)
     }
   },
-  13368: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => le,
-      f: () => Ye,
-      h: () => Me
+  13260: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => ck,
+      g: () => wk,
+      j: () => rk
     });
-    const Me = "Plugin|RankBenefits|Popup",
-      qe = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
-      ye = 32,
-      Ye = 4e3,
-      te = 200;
+    const rk = "Plugin|RankBenefits|Popup",
+      Yk = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
+      Qk = 32,
+      wk = 4e3,
+      Tk = 200;
 
-    function le(ee) {
-      if ("object" !== typeof ee || null === ee) return null;
+    function ck(kk) {
+      if ("object" !== typeof kk || null === kk) return null;
       const {
-        benefit: Pe,
-        titleKey: Ne,
-        textKey: Me,
-        params: Ye,
-        lapsed: le,
-        textKeyNoPurchase: se,
-        details: Qe,
-        noteKey: xe,
-        onlyWhereSold: Re,
-        limitLine: Le
-      } = ee;
-      if (me = Pe, !qe.includes(me) || "string" !== typeof Ne || "string" !== typeof Me || "boolean" !== typeof le) return null;
-      var me;
-      const he = {};
-      if ("object" === typeof Ye && null !== Ye)
-        for (const [qe, ye] of Object.entries(Ye)) "string" !== typeof ye && "number" !== typeof ye || (he[qe] = ye);
-      const ue = Array.isArray(Qe) ? Qe.filter((ee => "string" === typeof ee)).slice(0, ye) : [];
+        benefit: Rk,
+        titleKey: jk,
+        textKey: rk,
+        params: wk,
+        lapsed: ck,
+        textKeyNoPurchase: yk,
+        details: Uk,
+        noteKey: Ak,
+        onlyWhereSold: Ck,
+        limitLine: Ek
+      } = kk;
+      if (Gk = Rk, !Yk.includes(Gk) || "string" !== typeof jk || "string" !== typeof rk || "boolean" !== typeof ck) return null;
+      var Gk;
+      const Lk = {};
+      if ("object" === typeof wk && null !== wk)
+        for (const [Yk, Qk] of Object.entries(wk)) "string" !== typeof Qk && "number" !== typeof Qk || (Lk[Yk] = Qk);
+      const Dk = Array.isArray(Uk) ? Uk.filter((kk => "string" === typeof kk)).slice(0, Qk) : [];
       return {
-        benefit: Pe,
-        titleKey: Ne,
-        textKey: Me,
-        params: he,
-        lapsed: le,
-        ..."string" === typeof se ? {
-          textKeyNoPurchase: se
+        benefit: Rk,
+        titleKey: jk,
+        textKey: rk,
+        params: Lk,
+        lapsed: ck,
+        ..."string" === typeof yk ? {
+          textKeyNoPurchase: yk
         } : {},
-        ...ue.length > 0 ? {
-          details: ue
+        ...Dk.length > 0 ? {
+          details: Dk
         } : {},
-        ..."string" === typeof xe ? {
-          noteKey: xe
+        ..."string" === typeof Ak ? {
+          noteKey: Ak
         } : {},
-        ...!0 === Re ? {
-          onlyWhereSold: Re
+        ...!0 === Ck ? {
+          onlyWhereSold: Ck
         } : {},
-        ..."string" === typeof Le && "" !== Le ? {
-          limitLine: Le.slice(0, te)
+        ..."string" === typeof Ek && "" !== Ek ? {
+          limitLine: Ek.slice(0, Tk)
         } : {}
       }
     }
   },
-  42166: (ee, Pe, Ne) => {
-    function Me(ee) {
-      return "error" === ee || "notStarted" === ee
+  42387: (kk, Rk, jk) => {
+    function rk(kk) {
+      return "error" === kk || "notStarted" === kk
     }
-    Ne.d(Pe, {
-      c: () => le,
-      e: () => te,
-      f: () => ye,
-      i: () => Ye,
-      m: () => Me,
-      p: () => qe
+    jk.d(Rk, {
+      b: () => ck,
+      e: () => Tk,
+      i: () => Qk,
+      l: () => wk,
+      m: () => rk,
+      o: () => Yk
     });
-    const qe = {
+    const Yk = {
         logs: "worldCodeLogsInChat",
         errors: "worldCodeErrorsInChat"
       },
-      ye = "init";
-    const Ye = /^(?:Logging too many errors\n)?(?:First|Last) error of \d+ errors:\n/,
-      te = "worldCodeCallbackActivity",
-      le = "codeBlockRun"
+      Qk = "init";
+    const wk = /^(?:Logging too many errors\n)?(?:First|Last) error of \d+ errors:\n/,
+      Tk = "worldCodeCallbackActivity",
+      ck = "codeBlockRun"
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

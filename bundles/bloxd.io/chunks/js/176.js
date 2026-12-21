@@ -1,27 +1,27 @@
 export const id = 176;
 export const ids = [176];
 export const modules = {
-  55419: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      onCreatorPurchaseGameMessage: () => pP
+  55676: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      onCreatorPurchaseGameMessage: () => tR
     });
-    var Me = Ne(2640),
-      qe = Ne(3437),
-      ye = Ne(1834),
-      Ye = Ne(1993),
-      te = Ne(4866),
-      le = Ne(3235),
-      se = Ne(5648),
-      Qe = (Ne(4672), Ne(1535)),
-      xe = Ne(4620),
-      Re = Ne(4217),
-      Le = Ne(64),
-      me = Ne(1373),
-      he = Ne.n(me),
-      ue = Ne(1974);
-    class He {
-      constructor(ee, Pe) {
-        this.delayMs = ee, this.now = Pe, this.readyAt = null, this.pressStartedAt = null
+    var rk = jk(2604),
+      Yk = jk(3414),
+      Qk = jk(1828),
+      wk = jk(1995),
+      Tk = jk(4886),
+      ck = jk(3224),
+      yk = jk(5582),
+      Uk = (jk(4699), jk(1528)),
+      Ak = jk(4655),
+      Ck = jk(4277),
+      Ek = jk(76),
+      Gk = jk(1383),
+      Lk = jk.n(Gk),
+      Dk = jk(1970);
+    class bk {
+      constructor(kk, Rk) {
+        this.delayMs = kk, this.now = Rk, this.readyAt = null, this.pressStartedAt = null
       }
       open() {
         this.readyAt = this.now() + this.delayMs
@@ -33,177 +33,177 @@ export const modules = {
         this.pressStartedAt = this.now()
       }
       takeClick() {
-        const ee = this.pressStartedAt;
-        return this.pressStartedAt = null, !(null === this.readyAt || !this.isReady()) && (null === ee || ee >= this.readyAt)
+        const kk = this.pressStartedAt;
+        return this.pressStartedAt = null, !(null === this.readyAt || !this.isReady()) && (null === kk || kk >= this.readyAt)
       }
     }
 
-    function Xe(ee) {
-      const [Pe, Ne] = (0, Le.useState)(!1);
-      return (0, Le.useEffect)((() => {
-        ee.open();
-        const Pe = setTimeout((() => {
-          Ne(!0)
-        }), ee.delayMs);
+    function Bk(kk) {
+      const [Rk, jk] = (0, Ek.useState)(!1);
+      return (0, Ek.useEffect)((() => {
+        kk.open();
+        const Rk = setTimeout((() => {
+          jk(!0)
+        }), kk.delayMs);
         return () => {
-          clearTimeout(Pe)
+          clearTimeout(Rk)
         }
-      }), [ee]), {
-        ready: Pe,
+      }), [kk]), {
+        ready: Rk,
         wrapperProps: {
-          "data-pad-arming": Pe ? void 0 : "",
+          "data-pad-arming": Rk ? void 0 : "",
           onPointerDownCapture: () => {
-            ee.pressStarted()
+            kk.pressStarted()
           },
-          onKeyDownCapture: Pe => {
-            if ("Enter" === Pe.key || " " === Pe.key) return Pe.repeat || !ee.isReady() ? (Pe.preventDefault(), void Pe.stopPropagation()) : void ee.pressStarted()
+          onKeyDownCapture: Rk => {
+            if ("Enter" === Rk.key || " " === Rk.key) return Rk.repeat || !kk.isReady() ? (Rk.preventDefault(), void Rk.stopPropagation()) : void kk.pressStarted()
           }
         }
       }
     }
-    var de = Ne(1411);
-    const Ve = 3e3;
+    var Ik = jk(1413);
+    const dk = 3e3;
 
-    function Fe(ee) {
+    function lk(kk) {
       let {
-        disabled: Pe = !1,
-        loading: Ne = !1,
-        onBuy: Me,
-        analyticsClick: qe,
-        children: ye
-      } = ee;
-      const [te] = (0, Le.useState)((() => new He(Ve, (() => performance.now())))), {
-        ready: le,
-        wrapperProps: se
-      } = Xe(te);
-      return (0, de.jsxs)("div", {
-        className: he()("CreatorPurchaseBuy", {
-          CreatorPurchaseBuyFilling: !le
+        disabled: Rk = !1,
+        loading: jk = !1,
+        onBuy: rk,
+        analyticsClick: Yk,
+        children: Qk
+      } = kk;
+      const [Tk] = (0, Ek.useState)((() => new bk(dk, (() => performance.now())))), {
+        ready: ck,
+        wrapperProps: yk
+      } = Bk(Tk);
+      return (0, Ik.jsxs)("div", {
+        className: Lk()("CreatorPurchaseBuy", {
+          CreatorPurchaseBuyFilling: !ck
         }),
-        ...se,
-        children: [(0, de.jsx)(ue.m, {
-          disabled: Pe,
-          loading: Ne,
+        ...yk,
+        children: [(0, Ik.jsx)(Dk.j, {
+          disabled: Rk,
+          loading: jk,
           padDefaultFocus: !0,
           onClick: () => {
-            te.takeClick() && null === document.pointerLockElement && (qe && (0, Ye.reportAnalyticsClick)(qe), Me())
+            Tk.takeClick() && null === document.pointerLockElement && (Yk && (0, wk.reportAnalyticsClick)(Yk), rk())
           },
-          children: ye
-        }), (0, de.jsx)("div", {
+          children: Qk
+        }), (0, Ik.jsx)("div", {
           className: "CreatorPurchaseBuyBar",
           style: {
-            animationDuration: `${Ve}ms`
+            animationDuration: `${dk}ms`
           }
         })]
       })
     }
-    var Se = Ne(4712),
-      Ze = Ne(4837),
-      je = Ne(5013),
-      Ke = Ne(5044),
-      ze = Ne(3005),
-      We = Ne(9709),
-      ke = Ne(1658),
-      De = Ne(1874),
-      Je = Ne(2814),
-      ve = Ne(1982);
+    var Sk = jk(4725),
+      qk = jk(4856),
+      nk = jk(5021),
+      Kk = jk(5043),
+      ak = jk(2978),
+      pk = jk(9657),
+      zk = jk(1642),
+      Fk = jk(1867),
+      Hk = jk(2757),
+      Zk = jk(1982);
 
-    function pe(ee) {
+    function tk(kk) {
       let {
-        title: Pe,
-        aside: Ne
-      } = ee;
-      return (0, de.jsxs)(ke.b, {
+        title: Rk,
+        aside: jk
+      } = kk;
+      return (0, Ik.jsxs)(zk.c, {
         className: "CreatorPurchaseHeader",
-        children: [(0, de.jsx)("span", {
+        children: [(0, Ik.jsx)("span", {
           className: "CreatorPurchaseTitle",
-          children: Pe
-        }), Ne]
+          children: Rk
+        }), jk]
       })
     }
 
-    function Ae(ee) {
+    function Xk(kk) {
       let {
-        kind: Pe
-      } = ee;
+        kind: Rk
+      } = kk;
       const {
-        t: Ne
-      } = (0, Qe.D)();
-      return (0, de.jsxs)("div", {
+        t: jk
+      } = (0, Uk.D)();
+      return (0, Ik.jsxs)("div", {
         className: "CreatorPurchaseTestNotice",
-        children: [(0, de.jsx)("div", {
-          children: Ne("creatorPurchase:testFree")
-        }), "membership" === Pe && (0, de.jsx)("div", {
-          children: Ne("creatorPurchase:testMembershipEnds")
+        children: [(0, Ik.jsx)("div", {
+          children: jk("creatorPurchase:testFree")
+        }), "membership" === Rk && (0, Ik.jsx)("div", {
+          children: jk("creatorPurchase:testMembershipEnds")
         })]
       })
     }
 
-    function ne(ee) {
+    function xk(kk) {
       let {
-        icon: Pe,
-        className: Ne
-      } = ee;
-      return (0, de.jsxs)("div", {
-        className: Ne,
-        children: [(0, We.m)(Pe) && (0, de.jsx)(De.b, {
-          name: Pe
-        }), !(0, We.m)(Pe) && (0, de.jsx)(Je.c, {
-          itemName: Pe,
+        icon: Rk,
+        className: jk
+      } = kk;
+      return (0, Ik.jsxs)("div", {
+        className: jk,
+        children: [(0, pk.h)(Rk) && (0, Ik.jsx)(Fk.e, {
+          name: Rk
+        }), !(0, pk.h)(Rk) && (0, Ik.jsx)(Hk.c, {
+          itemName: Rk,
           amount: 0
         })]
       })
     }
 
-    function Ue(ee) {
+    function Jk(kk) {
       let {
-        prompt: Pe,
-        price: Ne
-      } = ee;
-      return (0, de.jsxs)("div", {
-        className: he()("PremiumCurrencyPurchaseCard", {
-          CreatorPurchaseCardPriced: Boolean(Ne)
+        prompt: Rk,
+        price: jk
+      } = kk;
+      return (0, Ik.jsxs)("div", {
+        className: Lk()("PremiumCurrencyPurchaseCard", {
+          CreatorPurchaseCardPriced: Boolean(jk)
         }),
-        children: [(0, de.jsx)(ne, {
-          icon: Pe.icon,
+        children: [(0, Ik.jsx)(xk, {
+          icon: Rk.icon,
           className: "PremiumCurrencyPurchaseIcon CreatorPurchaseIcon"
-        }), (0, de.jsxs)("div", {
+        }), (0, Ik.jsxs)("div", {
           className: "PremiumCurrencyPurchaseCardText",
-          children: [(0, de.jsx)("b", {
-            children: Pe.name
-          }), "" !== Pe.description && (0, de.jsx)("span", {
+          children: [(0, Ik.jsx)("b", {
+            children: Rk.name
+          }), "" !== Rk.description && (0, Ik.jsx)("span", {
             className: "CreatorPurchaseDescription",
-            children: Pe.description
+            children: Rk.description
           })]
-        }), Ne]
+        }), jk]
       })
     }
 
-    function we(ee) {
+    function Nk(kk) {
       let {
-        hint: Pe,
-        label: Ne
-      } = ee;
-      return (0, de.jsxs)(de.Fragment, {
-        children: [(0, de.jsx)("div", {
+        hint: Rk,
+        label: jk
+      } = kk;
+      return (0, Ik.jsxs)(Ik.Fragment, {
+        children: [(0, Ik.jsx)("div", {
           className: "CreatorPurchaseHint",
-          children: Pe
-        }), (0, de.jsx)(ue.m, {
+          children: Rk
+        }), (0, Ik.jsx)(Dk.j, {
           loading: !0,
           className: "CreatorPurchaseWait",
-          children: Ne
+          children: jk
         })]
       })
     }
 
-    function Ee(ee) {
+    function vk(kk) {
       let {
-        messageKey: Pe,
-        onRetry: Ne
-      } = ee;
-      return (0, de.jsx)(Ke.f, {
-        messageKey: Pe,
-        retry: Ne,
+        messageKey: Rk,
+        onRetry: jk
+      } = kk;
+      return (0, Ik.jsx)(Kk.i, {
+        messageKey: Rk,
+        retry: jk,
         unwrapped: !0,
         noticeClassName: "CreatorPurchaseNotice",
         buttonClassName: "CreatorPurchaseRetry",
@@ -211,249 +211,249 @@ export const modules = {
       })
     }
 
-    function Te() {
-      return (0, de.jsx)("div", {
+    function fk() {
+      return (0, Ik.jsx)("div", {
         className: "CreatorPurchaseBundlesLoading",
-        children: (0, de.jsx)(ve.b, {})
+        children: (0, Ik.jsx)(Zk.c, {})
       })
     }
 
-    function oe(ee) {
+    function ik(kk) {
       let {
         ending: {
-          messageKey: Pe,
-          tone: Ne
+          messageKey: Rk,
+          tone: jk
         },
-        item: Me
-      } = ee;
+        item: rk
+      } = kk;
       const {
-        t: qe
-      } = (0, Qe.D)();
-      return (0, de.jsx)("div", {
-        className: he()("CreatorPurchaseNotice", {
-          CreatorPurchaseFailed: "failed" === Ne
+        t: Yk
+      } = (0, Uk.D)();
+      return (0, Ik.jsx)("div", {
+        className: Lk()("CreatorPurchaseNotice", {
+          CreatorPurchaseFailed: "failed" === jk
         }),
-        children: qe(Pe, {
-          item: Me
+        children: Yk(Rk, {
+          item: rk
         })
       })
     }
 
-    function ge(ee) {
-      var Pe;
+    function Vk(kk) {
+      var Rk;
       let {
-        shortBy: Ne,
-        source: Me,
-        onPaid: qe,
-        onLogIn: ye,
-        onOpenStore: Ye
-      } = ee;
+        shortBy: jk,
+        source: rk,
+        onPaid: Yk,
+        onLogIn: Qk,
+        onOpenStore: wk
+      } = kk;
       const {
-        t: te
-      } = (0, Qe.D)(), {
-        bundles: le,
-        loadFailed: se,
-        retry: xe,
-        purchaseUnderWay: me,
-        notice: ue,
-        buyBundle: He
-      } = (0, Se.c)(ye), [Xe, Ve] = (0, Le.useState)(null), We = (0, de.jsx)("div", {
+        t: Tk
+      } = (0, Uk.D)(), {
+        bundles: ck,
+        loadFailed: yk,
+        retry: Ak,
+        purchaseUnderWay: Gk,
+        notice: Dk,
+        buyBundle: bk
+      } = (0, Sk.d)(Qk), [Bk, dk] = (0, Ek.useState)(null), pk = (0, Ik.jsx)("div", {
         className: "CreatorPurchaseShort SmallTextBold",
-        children: te("creatorPurchase:shortBy", {
-          amount: Ne.toLocaleString()
+        children: Tk("creatorPurchase:shortBy", {
+          amount: jk.toLocaleString()
         })
       });
-      if (se) return (0, de.jsxs)(de.Fragment, {
-        children: [We, (0, de.jsx)(Ee, {
+      if (yk) return (0, Ik.jsxs)(Ik.Fragment, {
+        children: [pk, (0, Ik.jsx)(vk, {
           messageKey: "homePage:premiumCurrencyBundlesUnavailable",
-          onRetry: xe
+          onRetry: Ak
         })]
       });
-      if (!le) return (0, de.jsxs)(de.Fragment, {
-        children: [We, (0, de.jsx)(Te, {})]
+      if (!ck) return (0, Ik.jsxs)(Ik.Fragment, {
+        children: [pk, (0, Ik.jsx)(fk, {})]
       });
       const {
-        suggested: ke,
-        covers: De
-      } = (0, Ze.b)(le, Ne), Je = null !== (Pe = ke.find((ee => ee.sku === Xe))) && void 0 !== Pe ? Pe : ke[0], ve = Je.amount - Ne, pe = De ? Je === ke[0] ? "covers" : "upsell" : "short";
-      return (0, de.jsxs)(de.Fragment, {
-        children: [We, (0, de.jsx)("div", {
+        suggested: zk,
+        covers: Fk
+      } = (0, qk.b)(ck, jk), Hk = null !== (Rk = zk.find((kk => kk.sku === Bk))) && void 0 !== Rk ? Rk : zk[0], Zk = Hk.amount - jk, tk = Fk ? Hk === zk[0] ? "covers" : "upsell" : "short";
+      return (0, Ik.jsxs)(Ik.Fragment, {
+        children: [pk, (0, Ik.jsx)("div", {
           className: "CreatorPurchaseBundles",
-          children: ke.map((ee => {
-            const Pe = ee === Je;
-            return (0, de.jsxs)("button", {
+          children: zk.map((kk => {
+            const Rk = kk === Hk;
+            return (0, Ik.jsxs)("button", {
               type: "button",
-              className: he()("CreatorPurchaseBundle", {
-                Selected: Pe
+              className: Lk()("CreatorPurchaseBundle", {
+                Selected: Rk
               }),
-              "aria-pressed": Pe,
-              disabled: me,
+              "aria-pressed": Rk,
+              disabled: Gk,
               onClick: () => {
-                Ve(ee.sku)
+                dk(kk.sku)
               },
-              children: [(0, de.jsxs)("span", {
+              children: [(0, Ik.jsxs)("span", {
                 className: "CreatorPurchaseBundleGems",
-                children: [(0, de.jsx)(Re.d, {
-                  amount: ee.amount,
+                children: [(0, Ik.jsx)(Ck.g, {
+                  amount: kk.amount,
                   className: "CreatorPurchaseBundleAmount"
-                }), De && ee !== ke[0] && (0, de.jsx)("span", {
+                }), Fk && kk !== zk[0] && (0, Ik.jsx)("span", {
                   className: "CreatorPurchaseBundleRecommended",
-                  children: te("creatorPurchase:recommended")
+                  children: Tk("creatorPurchase:recommended")
                 })]
-              }), (0, de.jsx)("span", {
+              }), (0, Ik.jsx)("span", {
                 className: "CreatorPurchaseBundlePrice",
-                children: (0, je.g)(ee.package)
+                children: (0, nk.f)(kk.package)
               })]
-            }, ee.sku)
+            }, kk.sku)
           }))
-        }), De && ve > 0 && (0, de.jsx)("div", {
+        }), Fk && Zk > 0 && (0, Ik.jsx)("div", {
           className: "CreatorPurchaseHint",
-          children: te("creatorPurchase:leftOver", {
-            amount: ve.toLocaleString()
+          children: Tk("creatorPurchase:leftOver", {
+            amount: Zk.toLocaleString()
           })
-        }), !De && (0, de.jsx)(ze.d, {
+        }), !Fk && (0, Ik.jsx)(ak.e, {
           className: "CreatorPurchaseMoreGems",
-          onClick: Ye,
-          children: te("creatorPurchase:getMoreGems")
-        }), (0, de.jsx)(Ke.c, {
-          notice: ue,
+          onClick: wk,
+          children: Tk("creatorPurchase:getMoreGems")
+        }), (0, Ik.jsx)(Kk.e, {
+          notice: Dk,
           className: "CreatorPurchaseNotice"
-        }), (0, de.jsx)(Fe, {
-          loading: me,
+        }), (0, Ik.jsx)(lk, {
+          loading: Gk,
           analyticsClick: {
             id: "creator_purchase.bundle_suggestion",
-            value: `${Je.sku}:${pe}`
+            value: `${Hk.sku}:${tk}`
           },
           onBuy: () => {
-            !async function(ee) {
-              const Pe = await He(ee, Me);
-              De && "completed" === Pe.kind && qe()
-            }(Je)
+            !async function(kk) {
+              const Rk = await bk(kk, rk);
+              Fk && "completed" === Rk.kind && Yk()
+            }(Hk)
           },
-          children: te("general:buy")
+          children: Tk("general:buy")
         })]
       })
     }
-    var Ge = Ne(3036);
-    const re = 2e3,
-      Be = 10;
+    var sk = jk(3014);
+    const uk = 2e3,
+      Pk = 10;
 
-    function Ce(ee) {
+    function mk(kk) {
       let {
-        prompt: Pe,
-        buy: Ne,
-        store: Me,
-        data: qe,
-        spendable: ye,
-        shortOutcome: Ye,
-        endings: te,
-        gaveUp: le,
-        onShort: se
-      } = ee;
-      const Qe = (0, Ge.d)(),
-        [xe, Re] = (0, Le.useState)({
+        prompt: Rk,
+        buy: jk,
+        store: rk,
+        data: Yk,
+        spendable: Qk,
+        shortOutcome: wk,
+        endings: Tk,
+        gaveUp: ck,
+        onShort: yk
+      } = kk;
+      const Uk = (0, sk.e)(),
+        [Ak, Ck] = (0, Ek.useState)({
           kind: "choose"
         }),
-        me = (0, Le.useCallback)((() => {
+        Gk = (0, Ek.useCallback)((() => {
           (async () => {
-            let ee;
-            Re({
+            let kk;
+            Ck({
               kind: "buying"
             });
             try {
-              ee = await Ne(Pe.price)
-            } catch (qe) {
-              console.error("Creator purchase: sending failed", Pe.sku, qe), ee = "failed"
+              kk = await jk(Rk.price)
+            } catch (Yk) {
+              console.error("Creator purchase: sending failed", Rk.sku, Yk), kk = "failed"
             }
-            if ("purchased" !== ee) {
-              if (Qe.current) ee === Ye ? (await se(), Qe.current && Re({
+            if ("purchased" !== kk) {
+              if (Uk.current) kk === wk ? (await yk(), Uk.current && Ck({
                 kind: "choose"
-              })) : Re({
+              })) : Ck({
                 kind: "ended",
-                ending: te[ee]
+                ending: Tk[kk]
               })
-            } else Pe.isTest || Me.refresh()
+            } else Rk.isTest || rk.refresh()
           })()
-        }), [Ne, te, Qe, se, Pe.isTest, Pe.price, Pe.sku, Ye, Me]);
-      ! function(ee) {
+        }), [jk, Tk, Uk, yk, Rk.isTest, Rk.price, Rk.sku, wk, rk]);
+      ! function(kk) {
         let {
-          waiting: Pe,
-          store: Ne,
-          data: Me,
-          arrived: qe,
-          onArrived: ye,
-          onGaveUp: Ye
-        } = ee;
-        const te = (0, Le.useRef)({
-          arrived: qe,
-          onArrived: ye,
-          onGaveUp: Ye
+          waiting: Rk,
+          store: jk,
+          data: rk,
+          arrived: Yk,
+          onArrived: Qk,
+          onGaveUp: wk
+        } = kk;
+        const Tk = (0, Ek.useRef)({
+          arrived: Yk,
+          onArrived: Qk,
+          onGaveUp: wk
         });
-        te.current = {
-          arrived: qe,
-          onArrived: ye,
-          onGaveUp: Ye
-        }, (0, Le.useEffect)((() => {
-          Pe && te.current.arrived(Me) && te.current.onArrived()
-        }), [Pe, Me]), (0, Le.useEffect)((() => {
-          if (!Pe) return;
-          let ee, Me = !1,
-            qe = 0;
-          const ye = () => {
-              ee = setTimeout((() => {
-                Ye()
-              }), re)
+        Tk.current = {
+          arrived: Yk,
+          onArrived: Qk,
+          onGaveUp: wk
+        }, (0, Ek.useEffect)((() => {
+          Rk && Tk.current.arrived(rk) && Tk.current.onArrived()
+        }), [Rk, rk]), (0, Ek.useEffect)((() => {
+          if (!Rk) return;
+          let kk, rk = !1,
+            Yk = 0;
+          const Qk = () => {
+              kk = setTimeout((() => {
+                wk()
+              }), uk)
             },
-            Ye = async () => {
-              qe++, await Ne.refresh(), Me || te.current.arrived(Ne.getState().data) || (qe >= Be ? te.current.onGaveUp() : ye())
+            wk = async () => {
+              Yk++, await jk.refresh(), rk || Tk.current.arrived(jk.getState().data) || (Yk >= Pk ? Tk.current.onGaveUp() : Qk())
             };
-          return ye(), () => {
-            Me = !0, clearTimeout(ee)
+          return Qk(), () => {
+            rk = !0, clearTimeout(kk)
           }
-        }), [Pe, Ne])
+        }), [Rk, jk])
       }({
-        waiting: "awaiting" === xe.kind,
-        store: Me,
-        data: qe,
-        arrived: ee => null !== ee && ye(ee) >= Pe.price,
-        onArrived: me,
+        waiting: "awaiting" === Ak.kind,
+        store: rk,
+        data: Yk,
+        arrived: kk => null !== kk && Qk(kk) >= Rk.price,
+        onArrived: Gk,
         onGaveUp: () => {
-          Re({
+          Ck({
             kind: "ended",
-            ending: le
+            ending: ck
           })
         }
       });
-      const he = (0, Le.useCallback)((() => {
-        Re((ee => "choose" === ee.kind ? {
+      const Lk = (0, Ek.useCallback)((() => {
+        Ck((kk => "choose" === kk.kind ? {
           kind: "awaiting"
-        } : ee))
+        } : kk))
       }), []);
       return {
-        step: xe,
-        purchase: me,
-        onPaid: he
+        step: Ak,
+        purchase: Gk,
+        onPaid: Lk
       }
     }
 
-    function fe(ee) {
+    function hk(kk) {
       let {
-        skip: Pe = !1,
-        watch: Ne
+        skip: Rk = !1,
+        watch: jk
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const Me = (0, Ge.d)(),
-        [qe, ye] = (0, Le.useState)(!Pe),
-        Ye = (0, Le.useCallback)((async () => {
-          ye(!0), await ee.refresh(), Me.current && ye(!1)
-        }), [Me, ee]);
-      return (0, Le.useEffect)((() => {
-        Pe || Ye()
-      }), [Ye, Pe]), (0, Le.useEffect)((() => Pe || null === Ne || void 0 === Ne ? void 0 : Ne()), [Pe, Ne]), {
-        reading: qe,
-        read: Ye
+      const rk = (0, sk.e)(),
+        [Yk, Qk] = (0, Ek.useState)(!Rk),
+        wk = (0, Ek.useCallback)((async () => {
+          Qk(!0), await kk.refresh(), rk.current && Qk(!1)
+        }), [rk, kk]);
+      return (0, Ek.useEffect)((() => {
+        Rk || wk()
+      }), [wk, Rk]), (0, Ek.useEffect)((() => Rk || null === jk || void 0 === jk ? void 0 : jk()), [Rk, jk]), {
+        reading: Yk,
+        read: wk
       }
     }
-    const Ie = {
+    const gk = {
         priceChanged: {
           messageKey: "creatorPurchase:priceChanged",
           tone: "failed"
@@ -467,206 +467,206 @@ export const modules = {
           tone: "failed"
         }
       },
-      ie = {
+      ek = {
         messageKey: "creatorPurchase:gemsOnTheWay",
         tone: "info"
       };
 
-    function Oe() {
-      return xe.premiumCurrencyWalletStore.refresh()
+    function Wk() {
+      return Ak.premiumCurrencyWalletStore.refresh()
     }
 
-    function ce(ee) {
-      var Pe, Ne;
+    function Ok(kk) {
+      var Rk, jk;
       let {
-        prompt: Me,
-        buy: qe,
-        onLogIn: ye,
-        onOpenStore: Ye
-      } = ee;
+        prompt: rk,
+        buy: Yk,
+        onLogIn: Qk,
+        onOpenStore: wk
+      } = kk;
       const {
-        t: te
-      } = (0, Qe.D)(), le = (0, xe.usePremiumCurrencyWalletState)(), se = null !== (Pe = null === (Ne = le.data) || void 0 === Ne ? void 0 : Ne.balance) && void 0 !== Pe ? Pe : null, Le = fe(xe.premiumCurrencyWalletStore, {
-        skip: Me.isTest
+        t: Tk
+      } = (0, Uk.D)(), ck = (0, Ak.usePremiumCurrencyWalletState)(), yk = null !== (Rk = null === (jk = ck.data) || void 0 === jk ? void 0 : jk.balance) && void 0 !== Rk ? Rk : null, Ek = hk(Ak.premiumCurrencyWalletStore, {
+        skip: rk.isTest
       }), {
-        step: me,
-        purchase: he,
-        onPaid: ue
-      } = Ce({
-        prompt: Me,
-        buy: qe,
-        store: xe.premiumCurrencyWalletStore,
-        data: le.data,
-        spendable: ee => ee.balance,
+        step: Gk,
+        purchase: Lk,
+        onPaid: Dk
+      } = mk({
+        prompt: rk,
+        buy: Yk,
+        store: Ak.premiumCurrencyWalletStore,
+        data: ck.data,
+        spendable: kk => kk.balance,
         shortOutcome: "notEnough",
-        endings: Ie,
-        gaveUp: ie,
-        onShort: Oe
-      }), He = Me.isTest || null === se ? 0 : Me.price - se, Xe = null === se && !Me.isTest, Ve = "choose" === me.kind && Xe && le.failed && !Le.reading, Se = Me.name, Ze = "choose" === me.kind && He <= 0 && !Ve, je = ("choose" === me.kind || "awaiting" === me.kind) && !Ze;
-      return (0, de.jsxs)("div", {
+        endings: gk,
+        gaveUp: ek,
+        onShort: Wk
+      }), bk = rk.isTest || null === yk ? 0 : rk.price - yk, Bk = null === yk && !rk.isTest, dk = "choose" === Gk.kind && Bk && ck.failed && !Ek.reading, Sk = rk.name, qk = "choose" === Gk.kind && bk <= 0 && !dk, nk = ("choose" === Gk.kind || "awaiting" === Gk.kind) && !qk;
+      return (0, Ik.jsxs)("div", {
         className: "PremiumCurrencyPurchase CreatorPurchase",
-        children: [(0, de.jsx)(pe, {
-          title: te("creatorPurchase:title", {
-            item: Se
+        children: [(0, Ik.jsx)(tk, {
+          title: Tk("creatorPurchase:title", {
+            item: Sk
           }),
-          aside: !Me.isTest && (0, de.jsx)(Re.d, {
-            amount: se,
+          aside: !rk.isTest && (0, Ik.jsx)(Ck.g, {
+            amount: yk,
             className: "CreatorPurchaseBalance"
           })
-        }), (0, de.jsx)(Ue, {
-          prompt: Me,
-          price: je && (0, de.jsx)(Re.d, {
-            amount: Me.price,
+        }), (0, Ik.jsx)(Jk, {
+          prompt: rk,
+          price: nk && (0, Ik.jsx)(Ck.g, {
+            amount: rk.price,
             className: "CreatorPurchasePrice"
           })
-        }), Me.isTest && (0, de.jsx)(Ae, {
+        }), rk.isTest && (0, Ik.jsx)(Xk, {
           kind: "product"
-        }), Ve && (0, de.jsx)(Ee, {
+        }), dk && (0, Ik.jsx)(vk, {
           messageKey: "creatorPurchase:balanceFailed",
           onRetry: () => {
-            Le.read()
+            Ek.read()
           }
-        }), "choose" === me.kind && He > 0 && (0, de.jsx)(ge, {
-          shortBy: He,
-          source: `creatorProduct:${Me.sku}`,
-          onPaid: ue,
-          onLogIn: ye,
-          onOpenStore: Ye
-        }), Ze && (0, de.jsx)(Fe, {
-          disabled: Xe,
-          loading: Xe,
+        }), "choose" === Gk.kind && bk > 0 && (0, Ik.jsx)(Vk, {
+          shortBy: bk,
+          source: `creatorProduct:${rk.sku}`,
+          onPaid: Dk,
+          onLogIn: Qk,
+          onOpenStore: wk
+        }), qk && (0, Ik.jsx)(lk, {
+          disabled: Bk,
+          loading: Bk,
           analyticsClick: {
             id: "creator_purchase.confirm",
-            value: Me.sku
+            value: rk.sku
           },
-          onBuy: he,
-          children: (0, de.jsxs)("span", {
+          onBuy: Lk,
+          children: (0, Ik.jsxs)("span", {
             className: "PremiumCurrencyPurchaseBuy",
-            children: [te("general:buy"), (0, de.jsx)("span", {
+            children: [Tk("general:buy"), (0, Ik.jsx)("span", {
               children: "\xb7"
-            }), (0, de.jsx)(Re.d, {
-              amount: Me.price
+            }), (0, Ik.jsx)(Ck.g, {
+              amount: rk.price
             })]
           })
-        }, Xe ? "awaitingBalance" : "ready"), ("awaiting" === me.kind || "buying" === me.kind) && (0, de.jsx)(we, {
-          hint: "awaiting" === me.kind ? te("creatorPurchase:awaitingGems") : te("creatorPurchase:buying", {
-            item: Se
+        }, Bk ? "awaitingBalance" : "ready"), ("awaiting" === Gk.kind || "buying" === Gk.kind) && (0, Ik.jsx)(Nk, {
+          hint: "awaiting" === Gk.kind ? Tk("creatorPurchase:awaitingGems") : Tk("creatorPurchase:buying", {
+            item: Sk
           }),
-          label: te("general:buy")
-        }), "ended" === me.kind && (0, de.jsx)(oe, {
-          ending: me.ending,
-          item: Se
+          label: Tk("general:buy")
+        }), "ended" === Gk.kind && (0, Ik.jsx)(ik, {
+          ending: Gk.ending,
+          item: Sk
         })]
       })
     }
-    var ae = Ne(2770),
-      be = Ne(10040),
-      eP = Ne(4628),
-      PP = Ne(5704),
-      NP = Ne(10104),
-      MP = Ne(3193),
-      qP = Ne(10047),
-      yP = Ne(10053),
-      YP = Ne(10058),
-      tP = Ne(5298);
+    var Mk = jk(2720),
+      kR = jk(9938),
+      RR = jk(4660),
+      jR = jk(5660),
+      rR = jk(9992),
+      YR = jk(3178),
+      QR = jk(9945),
+      wR = jk(9952),
+      TR = jk(9954),
+      cR = jk(5293);
 
-    function lP(ee) {
+    function yR(kk) {
       let {
-        item: Pe,
-        coresNeeded: Ne,
-        sku: Me,
-        upgrading: qe,
-        onPaid: ye,
-        onLogIn: Ye
-      } = ee;
+        item: Rk,
+        coresNeeded: jk,
+        sku: rk,
+        upgrading: Yk,
+        onPaid: Qk,
+        onLogIn: wk
+      } = kk;
       const {
-        t: te
-      } = (0, Qe.D)(), {
-        plans: le,
-        loadFailed: se,
-        retry: xe,
-        purchaseUnderWay: Re,
-        notice: Le,
-        subscribePlan: me,
-        changePlan: he
-      } = (0, yP.d)(Ye);
-      if (se) return (0, de.jsx)(Ee, {
+        t: Tk
+      } = (0, Uk.D)(), {
+        plans: ck,
+        loadFailed: yk,
+        retry: Ak,
+        purchaseUnderWay: Ck,
+        notice: Ek,
+        subscribePlan: Gk,
+        changePlan: Lk
+      } = (0, wR.e)(wk);
+      if (yk) return (0, Ik.jsx)(vk, {
         messageKey: "memberCores:plansLoadFailed",
-        onRetry: xe
+        onRetry: Ak
       });
-      if (null === le) return (0, de.jsx)(Te, {});
-      const ue = null === qe ? (0, qP.i)(le, Ne) : (0, qP.i)((0, qP.d)(le, qe.from.levels), qe.cores);
-      if (null === ue) return null;
-      const He = (0, je.g)(ue.pkg),
-        Xe = 1 === Ne ? "creatorPurchase:planNeeds_one" : "creatorPurchase:planNeeds_other";
-      return (0, de.jsxs)(de.Fragment, {
-        children: [null === qe && (0, de.jsx)("div", {
+      if (null === ck) return (0, Ik.jsx)(fk, {});
+      const Dk = null === Yk ? (0, QR.m)(ck, jk) : (0, QR.m)((0, QR.e)(ck, Yk.from.levels), Yk.cores);
+      if (null === Dk) return null;
+      const bk = (0, nk.f)(Dk.pkg),
+        Bk = 1 === jk ? "creatorPurchase:planNeeds_one" : "creatorPurchase:planNeeds_other";
+      return (0, Ik.jsxs)(Ik.Fragment, {
+        children: [null === Yk && (0, Ik.jsx)("div", {
           className: "CreatorPurchaseHint",
-          children: te(ue.cores === Ne ? Xe : "creatorPurchase:planNeedsBigger", {
-            item: Pe,
-            count: Ne,
-            cores: ue.cores,
-            price: He
+          children: Tk(Dk.cores === jk ? Bk : "creatorPurchase:planNeedsBigger", {
+            item: Rk,
+            count: jk,
+            cores: Dk.cores,
+            price: bk
           })
-        }), null !== qe && (0, de.jsx)("div", {
+        }), null !== Yk && (0, Ik.jsx)("div", {
           className: "CreatorPurchaseHint",
-          children: te("creatorPurchase:planUpgrade", {
-            cores: ue.cores,
-            price: He
+          children: Tk("creatorPurchase:planUpgrade", {
+            cores: Dk.cores,
+            price: bk
           })
-        }), (0, de.jsx)("div", {
+        }), (0, Ik.jsx)("div", {
           className: "CreatorPurchaseHint",
-          children: te(1 === Ne ? "creatorPurchase:planCoresStay_one" : "creatorPurchase:planCoresStay_other", {
-            item: Pe
+          children: Tk(1 === jk ? "creatorPurchase:planCoresStay_one" : "creatorPurchase:planCoresStay_other", {
+            item: Rk
           })
-        }), (0, de.jsx)(Ke.c, {
-          notice: Le,
+        }), (0, Ik.jsx)(Kk.e, {
+          notice: Ek,
           className: "CreatorPurchaseNotice"
-        }), (0, de.jsx)(Fe, {
-          loading: Re,
+        }), (0, Ik.jsx)(lk, {
+          loading: Ck,
           analyticsClick: {
             id: "creator_purchase.upgrade_cores",
-            value: `${Me}:${ue.cores}`
+            value: `${rk}:${Dk.cores}`
           },
           onBuy: () => {
             !async function() {
-              const ee = `creatorMembership:${Me}`,
-                Pe = await (null === qe ? me(ue, ee) : he(qe.from, ue, ee));
-              "completed" === (null === Pe || void 0 === Pe ? void 0 : Pe.kind) && ye()
+              const kk = `creatorMembership:${rk}`,
+                Rk = await (null === Yk ? Gk(Dk, kk) : Lk(Yk.from, Dk, kk));
+              "completed" === (null === Rk || void 0 === Rk ? void 0 : Rk.kind) && Qk()
             }()
           },
-          children: (0, de.jsx)("span", {
+          children: (0, Ik.jsx)("span", {
             className: "CreatorPurchaseSubscribe",
-            children: (0, de.jsx)(tP.b, {
-              label: te(null === qe ? "payments:subscribe" : "payments:upgrade", {
-                price: He
+            children: (0, Ik.jsx)(cR.c, {
+              label: Tk(null === Yk ? "payments:subscribe" : "payments:upgrade", {
+                price: bk
               }),
-              price: He
+              price: bk
             })
           })
         })]
       })
     }
 
-    function sP(ee) {
+    function UR(kk) {
       let {
-        cores: Pe,
-        ...Ne
-      } = ee;
-      const Me = (0, YP.e)(qP.h, !0),
-        qe = (0, yP.j)(Me);
-      return Me.loading ? (0, de.jsx)(Te, {}) : Me.loadFailed && !Me.loaded ? (0, de.jsx)(Ee, {
+        cores: Rk,
+        ...jk
+      } = kk;
+      const rk = (0, TR.b)(QR.i, !0),
+        Yk = (0, wR.j)(rk);
+      return rk.loading ? (0, Ik.jsx)(fk, {}) : rk.loadFailed && !rk.loaded ? (0, Ik.jsx)(vk, {
         messageKey: "creatorPurchase:planLoadFailed",
-        onRetry: Me.reload
-      }) : null === qe ? null : (0, de.jsx)(lP, {
-        ...Ne,
+        onRetry: rk.reload
+      }) : null === Yk ? null : (0, Ik.jsx)(yR, {
+        ...jk,
         upgrading: {
-          from: qe,
-          cores: Pe
+          from: Yk,
+          cores: Rk
         }
       })
     }
-    const QP = {
+    const AR = {
       more: {
         one: "creatorPurchase:shortByCores_one",
         other: "creatorPurchase:shortByCores_other"
@@ -681,69 +681,69 @@ export const modules = {
       }
     };
 
-    function xP(ee) {
+    function CR(kk) {
       let {
-        shortfall: Pe,
-        price: Ne,
-        item: Me,
-        sku: qe,
-        onOpenMemberCores: ye,
-        onPaid: Ye,
-        onLogIn: te
-      } = ee;
+        shortfall: Rk,
+        price: jk,
+        item: rk,
+        sku: Yk,
+        onOpenMemberCores: Qk,
+        onPaid: wk,
+        onLogIn: Tk
+      } = kk;
       const {
-        t: le,
-        selectedLanguage: se
-      } = (0, Qe.D)();
-      if (function(ee) {
-          return "ownTooFew" === (null === ee || void 0 === ee ? void 0 : ee.kind) && 0 === ee.owned && 0 === ee.delegated
-        }(Pe)) return (0, de.jsx)(lP, {
-        item: Me,
-        coresNeeded: Ne,
-        sku: qe,
+        t: ck,
+        selectedLanguage: yk
+      } = (0, Uk.D)();
+      if (function(kk) {
+          return "ownTooFew" === (null === kk || void 0 === kk ? void 0 : kk.kind) && 0 === kk.owned && 0 === kk.delegated
+        }(Rk)) return (0, Ik.jsx)(yR, {
+        item: rk,
+        coresNeeded: jk,
+        sku: Yk,
         upgrading: null,
-        onPaid: Ye,
-        onLogIn: te
+        onPaid: wk,
+        onLogIn: Tk
       });
-      const xe = 1 === Pe.shortBy ? "one" : "other",
-        Re = QP["ownTooFew" === Pe.kind ? "more" : "free"][xe];
-      return (0, de.jsxs)(de.Fragment, {
-        children: [(0, de.jsx)("div", {
+      const Ak = 1 === Rk.shortBy ? "one" : "other",
+        Ck = AR["ownTooFew" === Rk.kind ? "more" : "free"][Ak];
+      return (0, Ik.jsxs)(Ik.Fragment, {
+        children: [(0, Ik.jsx)("div", {
           className: "CreatorPurchaseShort SmallTextBold",
-          children: le(Re, {
-            count: Pe.shortBy
+          children: ck(Ck, {
+            count: Rk.shortBy
           })
-        }), "ownTooFew" === Pe.kind && (0, de.jsx)(sP, {
-          cores: Pe.upgradeTo,
-          item: Me,
-          coresNeeded: Ne,
-          sku: qe,
-          onPaid: Ye,
-          onLogIn: te
-        }), "locked" === Pe.kind && (0, de.jsx)("div", {
+        }), "ownTooFew" === Rk.kind && (0, Ik.jsx)(UR, {
+          cores: Rk.upgradeTo,
+          item: rk,
+          coresNeeded: jk,
+          sku: Yk,
+          onPaid: wk,
+          onLogIn: Tk
+        }), "locked" === Rk.kind && (0, Ik.jsx)("div", {
           className: "CreatorPurchaseHint",
-          children: le("creatorPurchase:coresLockedUntil", {
-            date: (0, NP.c)(se.code, "creatorPurchase:coresLockedUntil", Pe.until)
+          children: ck("creatorPurchase:coresLockedUntil", {
+            date: (0, rR.e)(yk.code, "creatorPurchase:coresLockedUntil", Rk.until)
           })
-        }), "freeable" === Pe.kind && (0, de.jsxs)(de.Fragment, {
-          children: [(0, de.jsx)("div", {
+        }), "freeable" === Rk.kind && (0, Ik.jsxs)(Ik.Fragment, {
+          children: [(0, Ik.jsx)("div", {
             className: "CreatorPurchaseHint",
-            children: le(QP.freeHint[xe])
-          }), (0, de.jsx)(ue.Z, {
+            children: ck(AR.freeHint[Ak])
+          }), (0, Ik.jsx)(Dk._, {
             className: "CreatorPurchaseMemberCores",
-            href: MP.f,
+            href: YR.f,
             showPress: !0,
             analyticsClick: {
               id: "creator_purchase.open_membercores",
-              value: qe
+              value: Yk
             },
-            onClick: ye,
-            children: le("memberCores:title")
+            onClick: Qk,
+            children: ck("memberCores:title")
           })]
         })]
       })
     }
-    const RP = {
+    const ER = {
         alreadyMember: {
           messageKey: "creatorPurchase:alreadyMember",
           tone: "info"
@@ -761,201 +761,201 @@ export const modules = {
           tone: "failed"
         }
       },
-      LP = {
+      GR = {
         messageKey: "creatorPurchase:coresOnTheWay",
         tone: "info"
       },
-      mP = {
+      LR = {
         messageKey: "creatorPurchase:membershipNotLaunched",
         tone: "info"
       };
 
-    function hP() {
-      return be.e.refetchWhileShown()
+    function DR() {
+      return kR.e.refetchWhileShown()
     }
 
-    function uP(ee) {
+    function bR(kk) {
       let {
-        price: Pe,
-        item: Ne
-      } = ee;
+        price: Rk,
+        item: jk
+      } = kk;
       const {
-        t: Me,
-        selectedLanguage: qe
-      } = (0, Qe.D)(), ye = (0, PP.d)(6e4), Ye = 1 === Pe ? "creatorPurchase:coresStay_one" : "creatorPurchase:coresStay_other";
-      return (0, de.jsx)("div", {
+        t: rk,
+        selectedLanguage: Yk
+      } = (0, Uk.D)(), Qk = (0, jR.c)(6e4), wk = 1 === Rk ? "creatorPurchase:coresStay_one" : "creatorPurchase:coresStay_other";
+      return (0, Ik.jsx)("div", {
         className: "CreatorPurchaseHint",
-        children: Me(Ye, {
-          count: Pe,
-          item: Ne,
-          date: (0, NP.c)(qe.code, Ye, ye + ae.g)
+        children: rk(wk, {
+          count: Rk,
+          item: jk,
+          date: (0, rR.e)(Yk.code, wk, Qk + Mk.d)
         })
       })
     }
 
-    function HP(ee) {
-      return ee.prompt.isTest || ae.h ? (0, de.jsx)(dP, {
-        ...ee
-      }) : (0, de.jsx)(XP, {
-        prompt: ee.prompt
+    function BR(kk) {
+      return kk.prompt.isTest || Mk.e ? (0, Ik.jsx)(dR, {
+        ...kk
+      }) : (0, Ik.jsx)(IR, {
+        prompt: kk.prompt
       })
     }
 
-    function XP(ee) {
+    function IR(kk) {
       let {
-        prompt: Pe
-      } = ee;
+        prompt: Rk
+      } = kk;
       const {
-        t: Ne
-      } = (0, Qe.D)();
-      return (0, de.jsxs)("div", {
+        t: jk
+      } = (0, Uk.D)();
+      return (0, Ik.jsxs)("div", {
         className: "PremiumCurrencyPurchase CreatorPurchase",
-        children: [(0, de.jsx)(pe, {
-          title: Ne("creatorPurchase:titleJoin", {
-            item: Pe.name
+        children: [(0, Ik.jsx)(tk, {
+          title: jk("creatorPurchase:titleJoin", {
+            item: Rk.name
           }),
           aside: null
-        }), (0, de.jsx)(Ue, {
-          prompt: Pe,
+        }), (0, Ik.jsx)(Jk, {
+          prompt: Rk,
           price: !1
-        }), (0, de.jsx)(oe, {
-          ending: mP,
-          item: Pe.name
+        }), (0, Ik.jsx)(ik, {
+          ending: LR,
+          item: Rk.name
         })]
       })
     }
 
-    function dP(ee) {
-      var Pe;
+    function dR(kk) {
+      var Rk;
       let {
-        prompt: Ne,
-        buy: Me,
-        onOpenMemberCores: qe,
-        onLogIn: ye
-      } = ee;
+        prompt: jk,
+        buy: rk,
+        onOpenMemberCores: Yk,
+        onLogIn: Qk
+      } = kk;
       const {
-        t: Ye
-      } = (0, Qe.D)(), te = (0, eP.i)(be.e, !1), {
-        reading: le,
-        read: se
-      } = fe(be.e, {
-        skip: Ne.isTest,
-        watch: hP
-      }), xe = (0, Le.useCallback)((() => {
-        se()
-      }), [se]), {
-        step: me,
-        purchase: he,
-        onPaid: ue
-      } = Ce({
-        prompt: Ne,
-        buy: Me,
-        store: be.e,
-        data: te.data,
-        spendable: ee => ee.freeCores,
+        t: wk
+      } = (0, Uk.D)(), Tk = (0, RR.m)(kR.e, !1), {
+        reading: ck,
+        read: yk
+      } = hk(kR.e, {
+        skip: jk.isTest,
+        watch: DR
+      }), Ak = (0, Ek.useCallback)((() => {
+        yk()
+      }), [yk]), {
+        step: Gk,
+        purchase: Lk,
+        onPaid: Dk
+      } = mk({
+        prompt: jk,
+        buy: rk,
+        store: kR.e,
+        data: Tk.data,
+        spendable: kk => kk.freeCores,
         shortOutcome: "notEnoughCores",
-        endings: RP,
-        gaveUp: LP,
-        onShort: xe
-      }), He = le || te.failed ? null : te.data, Xe = null === He && !Ne.isTest, Ve = Ne.isTest || null === He ? null : function(ee, Pe, Ne) {
-        const Me = Pe - ee.freeCores;
-        if (Me <= 0) return null;
-        if (ee.ownedCores < Pe) {
-          const Ne = ee.active.reduce(((ee, Pe) => ee + Pe.cores), 0);
+        endings: ER,
+        gaveUp: GR,
+        onShort: Ak
+      }), bk = ck || Tk.failed ? null : Tk.data, Bk = null === bk && !jk.isTest, dk = jk.isTest || null === bk ? null : function(kk, Rk, jk) {
+        const rk = Rk - kk.freeCores;
+        if (rk <= 0) return null;
+        if (kk.ownedCores < Rk) {
+          const jk = kk.active.reduce(((kk, Rk) => kk + Rk.cores), 0);
           return {
-            shortBy: Me,
+            shortBy: rk,
             kind: "ownTooFew",
-            owned: ee.ownedCores,
-            delegated: Ne,
-            upgradeTo: Pe + Ne
+            owned: kk.ownedCores,
+            delegated: jk,
+            upgradeTo: Rk + jk
           }
         }
-        let qe = Pe - ee.ownedCores,
-          ye = 0;
-        const Ye = [];
-        for (const le of ee.active) qe += le.cores, le.unlocked || le.lockedUntil <= Ne ? ye += le.cores : Ye.push(le);
-        if (ye >= qe) return {
-          shortBy: Me,
+        let Yk = Rk - kk.ownedCores,
+          Qk = 0;
+        const wk = [];
+        for (const ck of kk.active) Yk += ck.cores, ck.unlocked || ck.lockedUntil <= jk ? Qk += ck.cores : wk.push(ck);
+        if (Qk >= Yk) return {
+          shortBy: rk,
           kind: "freeable"
         };
-        Ye.sort(((ee, Pe) => ee.lockedUntil - Pe.lockedUntil));
-        let te = Ne;
-        for (const le of Ye)
-          if (te = le.lockedUntil, ye += le.cores, ye >= qe) break;
+        wk.sort(((kk, Rk) => kk.lockedUntil - Rk.lockedUntil));
+        let Tk = jk;
+        for (const ck of wk)
+          if (Tk = ck.lockedUntil, Qk += ck.cores, Qk >= Yk) break;
         return {
-          shortBy: Me,
+          shortBy: rk,
           kind: "locked",
-          until: te
+          until: Tk
         }
-      }(He, Ne.price, Date.now()), Se = "choose" === me.kind && Xe && te.failed && !le, Ze = Ne.name, je = !Ne.isTest && (le || !te.failed) && "ended" !== me.kind, Ke = "choose" === me.kind && null === Ve && !Se, ze = ("choose" === me.kind || "awaiting" === me.kind) && !Ke;
-      return (0, de.jsxs)("div", {
+      }(bk, jk.price, Date.now()), Sk = "choose" === Gk.kind && Bk && Tk.failed && !ck, qk = jk.name, nk = !jk.isTest && (ck || !Tk.failed) && "ended" !== Gk.kind, Kk = "choose" === Gk.kind && null === dk && !Sk, ak = ("choose" === Gk.kind || "awaiting" === Gk.kind) && !Kk;
+      return (0, Ik.jsxs)("div", {
         className: "PremiumCurrencyPurchase CreatorPurchase",
-        children: [(0, de.jsx)(pe, {
-          title: Ye("creatorPurchase:titleJoin", {
-            item: Ze
+        children: [(0, Ik.jsx)(tk, {
+          title: wk("creatorPurchase:titleJoin", {
+            item: qk
           }),
-          aside: je && (0, de.jsx)(Re.b, {
-            amount: null !== (Pe = null === He || void 0 === He ? void 0 : He.freeCores) && void 0 !== Pe ? Pe : null,
+          aside: nk && (0, Ik.jsx)(Ck.b, {
+            amount: null !== (Rk = null === bk || void 0 === bk ? void 0 : bk.freeCores) && void 0 !== Rk ? Rk : null,
             className: "CreatorPurchaseBalance CreatorPurchaseCores",
-            children: (0, de.jsx)("span", {
-              children: Ye("creatorPurchase:free")
+            children: (0, Ik.jsx)("span", {
+              children: wk("creatorPurchase:free")
             })
           })
-        }), (0, de.jsx)(Ue, {
-          prompt: Ne,
-          price: ze && (0, de.jsx)(Re.b, {
-            amount: Ne.price,
+        }), (0, Ik.jsx)(Jk, {
+          prompt: jk,
+          price: ak && (0, Ik.jsx)(Ck.b, {
+            amount: jk.price,
             className: "CreatorPurchasePrice"
           })
-        }), Ne.isTest && (0, de.jsx)(Ae, {
+        }), jk.isTest && (0, Ik.jsx)(Xk, {
           kind: "membership"
-        }), Se && (0, de.jsx)(Ee, {
+        }), Sk && (0, Ik.jsx)(vk, {
           messageKey: "creatorPurchase:coresFailed",
           onRetry: () => {
-            se()
+            yk()
           }
-        }), "choose" === me.kind && null !== Ve && (0, de.jsx)(xP, {
-          shortfall: Ve,
-          price: Ne.price,
-          item: Ze,
-          sku: Ne.sku,
-          onOpenMemberCores: qe,
-          onPaid: ue,
-          onLogIn: ye
-        }), Ke && (0, de.jsxs)(de.Fragment, {
-          children: [!Ne.isTest && (0, de.jsx)(uP, {
-            price: Ne.price,
-            item: Ze
-          }), (0, de.jsx)(Fe, {
-            disabled: Xe,
-            loading: Xe,
+        }), "choose" === Gk.kind && null !== dk && (0, Ik.jsx)(CR, {
+          shortfall: dk,
+          price: jk.price,
+          item: qk,
+          sku: jk.sku,
+          onOpenMemberCores: Yk,
+          onPaid: Dk,
+          onLogIn: Qk
+        }), Kk && (0, Ik.jsxs)(Ik.Fragment, {
+          children: [!jk.isTest && (0, Ik.jsx)(bR, {
+            price: jk.price,
+            item: qk
+          }), (0, Ik.jsx)(lk, {
+            disabled: Bk,
+            loading: Bk,
             analyticsClick: {
               id: "creator_purchase.confirm",
-              value: Ne.sku
+              value: jk.sku
             },
-            onBuy: he,
-            children: (0, de.jsxs)("span", {
+            onBuy: Lk,
+            children: (0, Ik.jsxs)("span", {
               className: "PremiumCurrencyPurchaseBuy",
-              children: [Ye("creatorPurchase:join"), (0, de.jsx)("span", {
+              children: [wk("creatorPurchase:join"), (0, Ik.jsx)("span", {
                 children: "\xb7"
-              }), (0, de.jsx)(Re.b, {
-                amount: Ne.price
+              }), (0, Ik.jsx)(Ck.b, {
+                amount: jk.price
               })]
             })
-          }, Xe ? "awaitingCores" : "ready")]
-        }), ("awaiting" === me.kind || "buying" === me.kind) && (0, de.jsx)(we, {
-          hint: "awaiting" === me.kind ? Ye("creatorPurchase:awaitingCores") : Ye("creatorPurchase:joining", {
-            item: Ze
+          }, Bk ? "awaitingCores" : "ready")]
+        }), ("awaiting" === Gk.kind || "buying" === Gk.kind) && (0, Ik.jsx)(Nk, {
+          hint: "awaiting" === Gk.kind ? wk("creatorPurchase:awaitingCores") : wk("creatorPurchase:joining", {
+            item: qk
           }),
-          label: Ye("creatorPurchase:join")
-        }), "ended" === me.kind && (0, de.jsx)(oe, {
-          ending: me.ending,
-          item: Ze
+          label: wk("creatorPurchase:join")
+        }), "ended" === Gk.kind && (0, Ik.jsx)(ik, {
+          ending: Gk.ending,
+          item: qk
         })]
       })
     }
-    const VP = 600,
-      FP = [{
+    const lR = 600,
+      SR = [{
         angle: 0,
         reach: 1.1,
         delayMs: 0,
@@ -1069,79 +1069,79 @@ export const modules = {
         spin: -600
       }];
 
-    function SP(ee) {
+    function qR(kk) {
       let {
-        prompt: Pe,
-        gate: Ne,
-        close: Me
-      } = ee;
+        prompt: Rk,
+        gate: jk,
+        close: rk
+      } = kk;
       const {
-        t: qe
-      } = (0, Qe.D)(), {
-        wrapperProps: ye
-      } = Xe(Ne);
-      return (0, de.jsxs)("div", {
+        t: Yk
+      } = (0, Uk.D)(), {
+        wrapperProps: Qk
+      } = Bk(jk);
+      return (0, Ik.jsxs)("div", {
         className: "CreatorPurchaseSuccess",
         style: {
-          "--okDelay": `${VP}ms`
+          "--okDelay": `${lR}ms`
         },
-        children: [(0, de.jsx)(pe, {
-          title: qe("creatorPurchase:got", {
-            item: Pe.name
+        children: [(0, Ik.jsx)(tk, {
+          title: Yk("creatorPurchase:got", {
+            item: Rk.name
           }),
-          aside: Pe.isTest && (0, de.jsx)("span", {
+          aside: Rk.isTest && (0, Ik.jsx)("span", {
             className: "CreatorPurchaseTestBadge",
-            children: qe("creatorPurchase:testBadge")
+            children: Yk("creatorPurchase:testBadge")
           })
-        }), (0, de.jsxs)("div", {
+        }), (0, Ik.jsxs)("div", {
           className: "CreatorPurchaseSuccessBody",
-          children: [(0, de.jsxs)("div", {
+          children: [(0, Ik.jsxs)("div", {
             className: "CreatorPurchaseSuccessStage",
-            children: [(0, de.jsx)("div", {
+            children: [(0, Ik.jsx)("div", {
               className: "CreatorPurchaseSuccessRays"
-            }), (0, de.jsx)("div", {
+            }), (0, Ik.jsx)("div", {
               className: "CreatorPurchaseSuccessConfetti",
               "aria-hidden": !0,
-              children: FP.map(((ee, Pe) => {
+              children: SR.map(((kk, Rk) => {
                 let {
-                  angle: Ne,
-                  reach: Me,
-                  delayMs: qe,
-                  colour: ye,
-                  size: Ye,
-                  spin: te
-                } = ee;
-                const le = Ne * Math.PI / 180;
-                return (0, de.jsx)("i", {
-                  className: `CreatorPurchaseSuccessPiece Colour${ye}`,
+                  angle: jk,
+                  reach: rk,
+                  delayMs: Yk,
+                  colour: Qk,
+                  size: wk,
+                  spin: Tk
+                } = kk;
+                const ck = jk * Math.PI / 180;
+                return (0, Ik.jsx)("i", {
+                  className: `CreatorPurchaseSuccessPiece Colour${Qk}`,
                   style: {
-                    "--x": Math.cos(le) * Me,
-                    "--y": Math.sin(le) * Me,
-                    "--angle": `${Ne}deg`,
-                    "--delay": `${qe}ms`,
-                    "--size": Ye,
-                    "--spin": `${te}deg`
+                    "--x": Math.cos(ck) * rk,
+                    "--y": Math.sin(ck) * rk,
+                    "--angle": `${jk}deg`,
+                    "--delay": `${Yk}ms`,
+                    "--size": wk,
+                    "--spin": `${Tk}deg`
                   }
-                }, Pe)
+                }, Rk)
               }))
-            }), (0, de.jsx)(ne, {
-              icon: Pe.icon,
+            }), (0, Ik.jsx)(xk, {
+              icon: Rk.icon,
               className: "CreatorPurchaseSuccessIcon"
             })]
-          }), (0, de.jsxs)("div", {
+          }), (0, Ik.jsxs)("div", {
             className: "CreatorPurchaseSuccessText",
-            children: ["" !== Pe.description && (0, de.jsx)("div", {
+            children: ["" !== Rk.description && (0, Ik.jsx)("div", {
               className: "CreatorPurchaseSuccessDescription",
-              children: Pe.description
-            }), (0, de.jsx)("div", {
+              children: Rk.description
+            }), (0, Ik.jsx)("div", {
               className: "CreatorPurchaseSuccessOk",
-              ...ye,
-              children: (0, de.jsx)(ue.m, {
+              ...Qk,
+              children: (0, Ik.jsx)(Dk.j, {
                 padDefaultFocus: !0,
                 onClick: () => {
-                  Ne.takeClick() && Me()
+                  jk.takeClick() && rk()
                 },
-                children: qe("creatorPurchase:ok")
+                children: Yk("creatorPurchase:ok")
               })
             })]
           })]
@@ -1149,68 +1149,68 @@ export const modules = {
       })
     }
 
-    function ZP(ee) {
+    function nR(kk) {
       const {
-        prompt: Pe
-      } = ee;
-      let Ne = !1,
-        Me = !1,
-        qe = () => {},
-        Qe = null;
-      const xe = () => {
-          Qe ??= function(ee) {
-            const Pe = new He(VP, (() => performance.now())),
-              Ne = ye.NotificationProvider.showCustomPopup({
-                body: Ne => (0, de.jsx)(SP, {
-                  prompt: ee,
-                  gate: Pe,
-                  close: Ne
+        prompt: Rk
+      } = kk;
+      let jk = !1,
+        rk = !1,
+        Yk = () => {},
+        Uk = null;
+      const Ak = () => {
+          Uk ??= function(kk) {
+            const Rk = new bk(lR, (() => performance.now())),
+              jk = Qk.NotificationProvider.showCustomPopup({
+                body: jk => (0, Ik.jsx)(qR, {
+                  prompt: kk,
+                  gate: Rk,
+                  close: jk
                 }),
                 middleScreenPopupContainerClassName: "CreatorPurchaseSuccessScreen",
                 middleScreenPopupClassName: "CreatorPurchaseSuccessPopup",
                 disableExitButton: !0,
                 dismiss: () => {
-                  Pe.isReady() && Ne.tearDownNotification()
+                  Rk.isReady() && jk.tearDownNotification()
                 },
                 unlockPointerKey: "CreatorPurchaseSuccess"
               });
-            return Ne.tearDownNotification
-          }(Pe)
+            return jk.tearDownNotification
+          }(Rk)
         },
-        Re = () => {
-          Me || qe()
+        Ck = () => {
+          rk || Yk()
         };
 
-      function Le(ee) {
-        return async Pe => {
-          Me = !0;
+      function Ek(kk) {
+        return async Rk => {
+          rk = !0;
           try {
-            const Me = await ee(Pe);
-            return "purchased" === Me && (Ne = !0, xe(), qe()), Me
+            const rk = await kk(Rk);
+            return "purchased" === rk && (jk = !0, Ak(), Yk()), rk
           } finally {
-            Me = !1
+            rk = !1
           }
         }
       }
-      const me = ye.NotificationProvider.showCustomPopup({
-        body: Pe => {
-          qe = Pe;
-          const Ne = () => {
-            Pe(), (0, te.c)()
+      const Gk = Qk.NotificationProvider.showCustomPopup({
+        body: Rk => {
+          Yk = Rk;
+          const jk = () => {
+            Rk(), (0, Tk.b)()
           };
-          return "membership" === ee.kind ? (0, de.jsx)(HP, {
-            prompt: ee.prompt,
-            buy: Le(ee.buy),
+          return "membership" === kk.kind ? (0, Ik.jsx)(BR, {
+            prompt: kk.prompt,
+            buy: Ek(kk.buy),
             onOpenMemberCores: () => {
-              Pe(), (0, se.d)(ee.prompt)
+              Rk(), (0, yk.b)(kk.prompt)
             },
-            onLogIn: Ne
-          }) : (0, de.jsx)(ce, {
-            prompt: ee.prompt,
-            buy: Le(ee.buy),
-            onLogIn: Ne,
+            onLogIn: jk
+          }) : (0, Ik.jsx)(Ok, {
+            prompt: kk.prompt,
+            buy: Ek(kk.buy),
+            onLogIn: jk,
             onOpenStore: () => {
-              Pe(), (0, le.o)({
+              Rk(), (0, ck.u)({
                 mode: "self",
                 source: "creatorPurchase"
               })
@@ -1218,416 +1218,416 @@ export const modules = {
           })
         },
         middleScreenPopupClassName: "PremiumCurrencyPurchasePopup",
-        dismiss: Re,
-        onExitButton: Re,
+        dismiss: Ck,
+        onExitButton: Ck,
         unlockPointerKey: "CreatorPurchase"
       });
       return {
-        result: me.getResult().then((() => (Ne || (0, Ye.reportAnalyticsClick)({
+        result: Gk.getResult().then((() => (jk || (0, wk.reportAnalyticsClick)({
           id: "creator_purchase.decline",
-          value: Pe.sku
-        }), Ne ? "purchased" : "declined"))),
-        showSuccess: xe,
+          value: Rk.sku
+        }), jk ? "purchased" : "declined"))),
+        showSuccess: Ak,
         close: () => {
-          var ee;
-          me.tearDownNotification(), null === (ee = Qe) || void 0 === ee || ee()
+          var kk;
+          Gk.tearDownNotification(), null === (kk = Uk) || void 0 === kk || kk()
         }
       }
     }
-    const jP = 24e4;
-    let KP = null;
+    const KR = 24e4;
+    let aR = null;
 
-    function zP(ee, Pe) {
-      const Ne = ee.waitingBuy;
-      ee.waitingBuy = null, null === Ne || void 0 === Ne || Ne.settle(Pe)
+    function pR(kk, Rk) {
+      const jk = kk.waitingBuy;
+      kk.waitingBuy = null, null === jk || void 0 === jk || jk.settle(Rk)
     }
 
-    function WP(ee, Pe) {
-      Me.gameBridge.send("answerCreatorPurchase", {
-        pQ: ee,
+    function zR(kk, Rk) {
+      rk.gameBridge.send("answerCreatorPurchase", {
+        lU: kk,
         accepted: !0,
-        AQ: Pe
+        SU: Rk
       })
     }
 
-    function kP(ee) {
-      Me.gameBridge.send("answerCreatorPurchase", {
-        pQ: ee,
+    function FR(kk) {
+      rk.gameBridge.send("answerCreatorPurchase", {
+        lU: kk,
         accepted: !1,
-        AQ: 0
+        SU: 0
       })
     }
 
-    function DP(ee) {
-      return "notEnoughCores" === ee || "alreadyMember" === ee ? (console.warn(`Creator purchase: a product prompt got the membership state ${ee}`), "failed") : ee
+    function HR(kk) {
+      return "notEnoughCores" === kk || "alreadyMember" === kk ? (console.warn(`Creator purchase: a product prompt got the membership state ${kk}`), "failed") : kk
     }
 
-    function JP(ee) {
-      return "notEnough" === ee ? (console.warn("Creator purchase: a membership prompt got the product state notEnough"), "failed") : ee
+    function ZR(kk) {
+      return "notEnough" === kk ? (console.warn("Creator purchase: a membership prompt got the product state notEnough"), "failed") : kk
     }
 
-    function vP(ee, Pe) {
-      const Ne = {
-          sku: ee.cpSku,
-          name: ee.cpName,
-          description: ee.cpDescription,
-          icon: ee.cpIcon,
-          price: ee.cpPrice,
-          gameName: ee.cpGameName,
-          isTest: ee.cpIsTest
+    function oR(kk, Rk) {
+      const jk = {
+          sku: kk.cpSku,
+          name: kk.cpName,
+          description: kk.cpDescription,
+          icon: kk.cpIcon,
+          price: kk.cpPrice,
+          gameName: kk.cpGameName,
+          isTest: kk.cpIsTest
         },
-        Me = ee => Ne => function(ee, Pe, Ne) {
-          return new Promise((Me => {
-            const qe = setTimeout((() => {
-              console.warn(`Creator purchase: no answer to Buy on prompt ${ee.pQ}`), zP(ee, "failed")
-            }), jP);
-            ee.waitingBuy = {
-              AQ: Pe,
-              settle: ee => {
-                clearTimeout(qe), Me(Ne(ee))
+        rk = kk => jk => function(kk, Rk, jk) {
+          return new Promise((rk => {
+            const Yk = setTimeout((() => {
+              console.warn(`Creator purchase: no answer to Buy on prompt ${kk.lU}`), pR(kk, "failed")
+            }), KR);
+            kk.waitingBuy = {
+              SU: Rk,
+              settle: kk => {
+                clearTimeout(Yk), rk(jk(kk))
               }
-            }, WP(ee.pQ, Pe)
+            }, zR(kk.lU, Rk)
           }))
-        }(Pe, Ne, ee);
-      return "product" === ee.cpProductKind ? {
+        }(Rk, jk, kk);
+      return "product" === kk.cpProductKind ? {
         kind: "product",
-        prompt: Ne,
-        buy: Me(DP)
+        prompt: jk,
+        buy: rk(HR)
       } : {
         kind: "membership",
-        prompt: Ne,
-        buy: Me(JP)
+        prompt: jk,
+        buy: rk(ZR)
       }
     }
 
-    function pP(ee) {
-      const Pe = ee;
-      "prompt" === Pe.cpMsg ? function(ee) {
-        var Pe;
-        if ((null === (Pe = KP) || void 0 === Pe ? void 0 : Pe.pQ) === ee.cpPromptId) return void(KP.declined ? kP(KP.pQ) : null !== KP.waitingBuy && WP(KP.pQ, KP.waitingBuy.AQ));
-        const Ne = {
-            pQ: ee.cpPromptId,
+    function tR(kk) {
+      const Rk = kk;
+      "prompt" === Rk.cpMsg ? function(kk) {
+        var Rk;
+        if ((null === (Rk = aR) || void 0 === Rk ? void 0 : Rk.lU) === kk.cpPromptId) return void(aR.declined ? FR(aR.lU) : null !== aR.waitingBuy && zR(aR.lU, aR.waitingBuy.SU));
+        const jk = {
+            lU: kk.cpPromptId,
             close: () => {},
             showSuccess: () => {},
             ended: !1,
             declined: !1,
             waitingBuy: null
           },
-          Me = ZP(vP(ee, Ne));
-        Ne.close = Me.close, Ne.showSuccess = Me.showSuccess, KP = Ne, (0, qe.e)((() => {
-          Ne.ended = !0, Me.close(), zP(Ne, "failed"), KP === Ne && (KP = null)
-        })), Me.result.then((ee => {
-          "declined" !== ee || Ne.ended || (Ne.declined = !0, kP(Ne.pQ))
+          rk = nR(oR(kk, jk));
+        jk.close = rk.close, jk.showSuccess = rk.showSuccess, aR = jk, (0, Yk.b)((() => {
+          jk.ended = !0, rk.close(), pR(jk, "failed"), aR === jk && (aR = null)
+        })), rk.result.then((kk => {
+          "declined" !== kk || jk.ended || (jk.declined = !0, FR(jk.lU))
         }))
-      }(Pe) : "state" === Pe.cpMsg ? function(ee) {
+      }(Rk) : "state" === Rk.cpMsg ? function(kk) {
         const {
-          cpPromptId: Pe,
-          cpState: Ne
-        } = ee, Me = KP, qe = "notEnough" === Ne || "notEnoughCores" === Ne;
-        (null === Me || void 0 === Me ? void 0 : Me.pQ) !== Pe || Me.ended || qe && null === Me.waitingBuy || (qe || (Me.ended = !0), "closed" === Ne || null === Me.waitingBuy ? Me.close() : "purchased" === Ne && Me.showSuccess(), zP(Me, "closed" === Ne ? "failed" : Ne))
-      }(Pe) : console.warn("Creator purchase: unknown game message", ee)
+          cpPromptId: Rk,
+          cpState: jk
+        } = kk, rk = aR, Yk = "notEnough" === jk || "notEnoughCores" === jk;
+        (null === rk || void 0 === rk ? void 0 : rk.lU) !== Rk || rk.ended || Yk && null === rk.waitingBuy || (Yk || (rk.ended = !0), "closed" === jk || null === rk.waitingBuy ? rk.close() : "purchased" === jk && rk.showSuccess(), pR(rk, "closed" === jk ? "failed" : jk))
+      }(Rk) : console.warn("Creator purchase: unknown game message", kk)
     }
   },
-  10104: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => qe
+  9992: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Yk
     });
-    var Me = Ne(1535);
+    var rk = jk(1528);
 
-    function qe(ee, Pe, Ne) {
-      return (0, Me.g)(ee, Pe, function(ee) {
-        return 6e4 * Math.ceil(ee / 6e4)
-      }(Ne), {
+    function Yk(kk, Rk, jk) {
+      return (0, rk.e)(kk, Rk, function(kk) {
+        return 6e4 * Math.ceil(kk / 6e4)
+      }(jk), {
         month: "short",
         day: "numeric"
       })
     }
   },
-  10040: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Qe,
-      f: () => Re,
-      h: () => xe
+  9938: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Uk,
+      h: () => Ck,
+      i: () => Ak
     });
-    var Me = Ne(64),
-      qe = Ne(4628),
-      ye = Ne(2006),
-      Ye = Ne(2212),
-      te = Ne(1458),
-      le = Ne(1464);
-    class se extends qe.c {
+    var rk = jk(76),
+      Yk = jk(4660),
+      Qk = jk(2015),
+      wk = jk(2205),
+      Tk = jk(1454),
+      ck = jk(1463);
+    class yk extends Yk.e {
       constructor() {
-        super("MemberCore delegations", ((ee, Pe) => ye.c.makeSocialApiRequest("/social/membercores/mine", ee, {}, {
-          retries: Pe ? 0 : 1,
+        super("MemberCore delegations", ((kk, Rk) => Qk.d.makeSocialApiRequest("/social/membercores/mine", kk, {}, {
+          retries: Rk ? 0 : 1,
           minTimeout: 3e3
         })))
       }
       refetchWhileShown() {
-        return this.watchAccount(), this.refreshOnPush(Ye.d, "memberships")
+        return this.watchAccount(), this.refreshOnPush(wk.d, "memberships")
       }
-      async end(ee) {
-        const Pe = {
-            delegationId: ee
+      async end(kk) {
+        const Rk = {
+            delegationId: kk
           },
-          Ne = await this.send("/social/membercores/end", Pe);
-        return "ended" === Ne.outcome && this.refresh(), Ne
+          jk = await this.send("/social/membercores/end", Rk);
+        return "ended" === jk.outcome && this.refresh(), jk
       }
-      async endLockNow(ee) {
-        const Pe = {
-          delegationId: ee
+      async endLockNow(kk) {
+        const Rk = {
+          delegationId: kk
         };
-        await this.send("/social/membercores/end-lock-now", Pe), this.refresh()
+        await this.send("/social/membercores/end-lock-now", Rk), this.refresh()
       }
-      async send(ee, Pe) {
-        return await ye.c.makeSocialApiRequest(ee, await le.userContextManager.getCurrentUserContext(), Pe, {
+      async send(kk, Rk) {
+        return await Qk.d.makeSocialApiRequest(kk, await ck.userContextManager.getCurrentUserContext(), Rk, {
           retries: 0,
           minTimeout: 3e3
         })
       }
     }
-    const Qe = new se;
+    const Uk = new yk;
 
-    function xe() {
+    function Ak() {
       const {
-        userContext: ee
-      } = (0, te.d)();
-      (0, Me.useEffect)((() => Qe.refetchWhileShown()), []);
-      const Pe = (0, qe.i)(Qe, !0);
-      return Pe.accountId === ee.whamm ? Pe : {
-        ...Pe,
+        userContext: kk
+      } = (0, Tk.d)();
+      (0, rk.useEffect)((() => Uk.refetchWhileShown()), []);
+      const Rk = (0, Yk.m)(Uk, !0);
+      return Rk.accountId === kk.whamm ? Rk : {
+        ...Rk,
         data: null
       }
     }
 
-    function Re(ee, Pe) {
-      return null !== ee && 0 === ee.ownedCores && Pe.loaded && null === Pe.subscription
+    function Ck(kk, Rk) {
+      return null !== kk && 0 === kk.ownedCores && Rk.loaded && null === Rk.subscription
     }
   },
-  10047: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => te,
-      d: () => le,
-      g: () => ye,
-      h: () => Ye,
-      i: () => qe
+  9945: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => Tk,
+      e: () => ck,
+      f: () => Qk,
+      i: () => wk,
+      m: () => Yk
     });
-    var Me = Ne(2775);
+    var rk = jk(2725);
 
-    function qe(ee, Pe) {
-      var Ne;
-      return null !== (Ne = ee.find((ee => ee.cores >= Pe))) && void 0 !== Ne ? Ne : null
+    function Yk(kk, Rk) {
+      var jk;
+      return null !== (jk = kk.find((kk => kk.cores >= Rk))) && void 0 !== jk ? jk : null
     }
 
-    function ye(ee) {
-      return ee.flatMap((ee => {
-        const Pe = (0, Me.t)(ee.productId);
-        return null === Pe ? (console.warn(`Billing: the MemberCores placement sells ${ee.productId}, which is no MemberCore plan`), []) : [{
-          cores: Pe,
-          pkg: ee
+    function Qk(kk) {
+      return kk.flatMap((kk => {
+        const Rk = (0, rk.n)(kk.productId);
+        return null === Rk ? (console.warn(`Billing: the MemberCores placement sells ${kk.productId}, which is no MemberCore plan`), []) : [{
+          cores: Rk,
+          pkg: kk
         }]
-      })).sort(((ee, Pe) => ee.cores - Pe.cores))
+      })).sort(((kk, Rk) => kk.cores - Rk.cores))
     }
-    const Ye = {
-      entitlementId: Me.p,
-      placementId: Me.x
+    const wk = {
+      entitlementId: rk.l,
+      placementId: rk.r
     };
 
-    function te(ee) {
-      return ee.flatMap((ee => {
-        const Pe = (0, Me.t)(ee);
-        return null === Pe ? (console.warn(`Billing: a MemberCore subscription can change to ${ee}, which is no MemberCore plan`), []) : [Pe]
+    function Tk(kk) {
+      return kk.flatMap((kk => {
+        const Rk = (0, rk.n)(kk);
+        return null === Rk ? (console.warn(`Billing: a MemberCore subscription can change to ${kk}, which is no MemberCore plan`), []) : [Rk]
       }))
     }
 
-    function le(ee, Pe) {
-      return ee.filter((ee => Pe.includes(ee.cores)))
+    function ck(kk, Rk) {
+      return kk.filter((kk => Rk.includes(kk.cores)))
     }
   },
-  10064: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => xe,
-      f: () => Qe,
-      h: () => se,
-      k: () => te
+  9961: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => Ak,
+      d: () => Uk,
+      f: () => yk,
+      j: () => Tk
     });
-    var Me = Ne(4728),
-      qe = Ne(2763),
-      ye = Ne(1136),
-      Ye = Ne(4724);
-    const te = {
+    var rk = jk(4756),
+      Yk = jk(2708),
+      Qk = jk(1163),
+      wk = jk(4742);
+    const Tk = {
       appStore: "App Store",
       googlePlay: "Google Play",
       discord: "Discord"
     };
 
-    function le(ee, Pe) {
-      return null !== Pe && void 0 !== Pe ? Pe : Me.i[ee]
+    function ck(kk, Rk) {
+      return null !== Rk && void 0 !== Rk ? Rk : rk.l[kk]
     }
 
-    function se(ee, Pe) {
-      const Ne = Object.values(ee.subscriptions).find((ee => ee.store === Pe && !(0, Me.h)(ee.status)));
-      return void 0 === Ne ? null : le(Pe, Ne.managementUrl)
+    function yk(kk, Rk) {
+      const jk = Object.values(kk.subscriptions).find((kk => kk.store === Rk && !(0, rk.i)(kk.status)));
+      return void 0 === jk ? null : ck(Rk, jk.managementUrl)
     }
 
-    function Qe(ee, Pe) {
+    function Uk(kk, Rk) {
       let {
-        store: Ne,
-        managementUrl: ye
-      } = ee;
-      if (!(0, Me.g)(Ne)) return null;
+        store: jk,
+        managementUrl: Qk
+      } = kk;
+      if (!(0, rk.h)(jk)) return null;
       return {
-        store: Ne,
-        url: Ne === Pe || !(0, qe.e)(Pe) ? le(Ne, ye) : null
+        store: jk,
+        url: jk === Rk || !(0, Yk.b)(Rk) ? ck(jk, Qk) : null
       }
     }
-    async function xe() {
+    async function Ak() {
       try {
-        return function(ee) {
-          const Pe = new Map;
+        return function(kk) {
+          const Rk = new Map;
           for (const {
-              store: Ne,
-              status: qe,
-              autoRenewStatus: ye,
-              managementUrl: Ye
+              store: jk,
+              status: Yk,
+              autoRenewStatus: Qk,
+              managementUrl: wk
             }
-            of Object.values(ee.subscriptions)) !(0, Me.g)(Ne) || (0, Me.h)(qe) || "willNotRenew" === ye || Pe.has(Ne) || Pe.set(Ne, le(Ne, Ye));
-          return Array.from(Pe, (ee => {
-            let [Pe, Ne] = ee;
+            of Object.values(kk.subscriptions)) !(0, rk.h)(jk) || (0, rk.i)(Yk) || "willNotRenew" === Qk || Rk.has(jk) || Rk.set(jk, ck(jk, wk));
+          return Array.from(Rk, (kk => {
+            let [Rk, jk] = kk;
             return {
-              store: Pe,
-              managementUrl: Ne
+              store: Rk,
+              managementUrl: jk
             }
           }))
-        }(await (0, ye.m)((0, Ye.getBillingClient)().getCustomerInfo(), 5e3, "CustomerInfo got no answer in 5 s"))
-      } catch (ee) {
-        return console.error("Billing: loading CustomerInfo for the player's store subscriptions failed:", ee), null
+        }(await (0, Qk.g)((0, wk.getBillingClient)().getCustomerInfo(), 5e3, "CustomerInfo got no answer in 5 s"))
+      } catch (kk) {
+        return console.error("Billing: loading CustomerInfo for the player's store subscriptions failed:", kk), null
       }
     }
   },
-  10070: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => ye
+  9967: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Qk
     });
-    var Me = Ne(4728),
-      qe = Ne(141);
+    var rk = jk(4756),
+      Yk = jk(163);
 
-    function ye(ee, Pe, Ne) {
-      const ye = (0, qe.e)(ee.entitlements, Pe);
-      return void 0 === ye || null === ye.expiresAt || (0, Me.f)(ye) <= Ne ? null : ye.willRenew && null === ye.billingIssueDetectedAt ? {
+    function Qk(kk, Rk, jk) {
+      const Qk = (0, Yk.b)(kk.entitlements, Rk);
+      return void 0 === Qk || null === Qk.expiresAt || (0, rk.g)(Qk) <= jk ? null : Qk.willRenew && null === Qk.billingIssueDetectedAt ? {
         renews: !0,
-        at: Math.max(ye.expiresAt, Ne)
+        at: Math.max(Qk.expiresAt, jk)
       } : {
         renews: !1,
-        at: (0, Me.f)(ye)
+        at: (0, rk.g)(Qk)
       }
     }
   },
-  10053: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Le,
-      h: () => xe,
-      j: () => Qe
+  9952: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Ek,
+      g: () => Ak,
+      j: () => Uk
     });
-    var Me = Ne(64),
-      qe = Ne(2775),
-      ye = Ne(2742),
-      Ye = Ne(10047),
-      te = Ne(5281);
+    var rk = jk(76),
+      Yk = jk(2725),
+      Qk = jk(2691),
+      wk = jk(9945),
+      Tk = jk(5277);
 
-    function le(ee) {
-      return null !== ee && ee.info.store === (0, ye.getBillingStore)()
+    function ck(kk) {
+      return null !== kk && kk.info.store === (0, Qk.getBillingStore)()
     }
 
-    function se(ee) {
-      return (0, Me.useMemo)((() => null === ee ? [] : (0, Ye.c)(ee)), [ee])
+    function yk(kk) {
+      return (0, rk.useMemo)((() => null === kk ? [] : (0, wk.b)(kk)), [kk])
     }
 
-    function Qe(ee) {
+    function Uk(kk) {
       let {
-        subscription: Pe,
-        reload: Ne
-      } = ee;
-      const Me = se(le(Pe) ? Pe.actions.changeTo : null);
-      return null === Pe || 0 === Me.length ? null : {
-        subscription: Pe,
-        levels: Me,
-        reload: Ne
+        subscription: Rk,
+        reload: jk
+      } = kk;
+      const rk = yk(ck(Rk) ? Rk.actions.changeTo : null);
+      return null === Rk || 0 === rk.length ? null : {
+        subscription: Rk,
+        levels: rk,
+        reload: jk
       }
     }
 
-    function xe(ee) {
-      var Pe;
+    function Ak(kk) {
+      var Rk;
       let {
-        subscription: Ne
-      } = ee;
-      const Me = le(Ne),
-        ye = se(Me ? Ne.actions.changeAtRenewalTo : null),
-        Ye = Me ? Ne.info.pendingProductId : null,
-        te = null === Ye ? null : null !== (Pe = (0, qe.t)(Ye)) && void 0 !== Pe ? Pe : null;
-      return null === Ne || 0 === ye.length && null === te ? null : {
-        subscription: Ne,
-        levels: ye,
-        movingTo: te
+        subscription: jk
+      } = kk;
+      const rk = ck(jk),
+        Qk = yk(rk ? jk.actions.changeAtRenewalTo : null),
+        wk = rk ? jk.info.pendingProductId : null,
+        Tk = null === wk ? null : null !== (Rk = (0, Yk.n)(wk)) && void 0 !== Rk ? Rk : null;
+      return null === jk || 0 === Qk.length && null === Tk ? null : {
+        subscription: jk,
+        levels: Qk,
+        movingTo: Tk
       }
     }
-    const Re = {
-      placementId: qe.x,
+    const Ck = {
+      placementId: Yk.r,
       plan: {
-        item: qe.x
+        item: Yk.r
       },
       loadPreview: null
     };
 
-    function Le(ee) {
-      const Pe = (0, ye.useMemberCorePlansSold)(),
+    function Ek(kk) {
+      const Rk = (0, Qk.useMemberCorePlansSold)(),
         {
-          offer: Ne,
-          purchaseUnderWay: Me,
-          notice: qe,
-          subscribeHeld: le,
-          mountedRef: se,
-          checkOut: Qe,
-          retry: xe
-        } = (0, te.j)(Re, ee);
-      let Le = null;
-      return Pe && "unavailable" !== (null === Ne || void 0 === Ne ? void 0 : Ne.kind) ? "loaded" === (null === Ne || void 0 === Ne ? void 0 : Ne.kind) && (Le = (0, Ye.g)(Ne.packages)) : Le = [], {
-        plans: Le,
-        loadFailed: Pe && "loadFailed" === (null === Ne || void 0 === Ne ? void 0 : Ne.kind),
-        retry: xe,
-        purchaseUnderWay: Me || le,
-        notice: qe,
-        subscribePlan: function(ee, Pe) {
-          return Qe(ee.pkg, Pe)
+          offer: jk,
+          purchaseUnderWay: rk,
+          notice: Yk,
+          subscribeHeld: ck,
+          mountedRef: yk,
+          checkOut: Uk,
+          retry: Ak
+        } = (0, Tk.g)(Ck, kk);
+      let Ek = null;
+      return Rk && "unavailable" !== (null === jk || void 0 === jk ? void 0 : jk.kind) ? "loaded" === (null === jk || void 0 === jk ? void 0 : jk.kind) && (Ek = (0, wk.f)(jk.packages)) : Ek = [], {
+        plans: Ek,
+        loadFailed: Rk && "loadFailed" === (null === jk || void 0 === jk ? void 0 : jk.kind),
+        retry: Ak,
+        purchaseUnderWay: rk || ck,
+        notice: Yk,
+        subscribePlan: function(kk, Rk) {
+          return Uk(kk.pkg, Rk)
         },
-        changePlan: async function(ee, Pe, Ne) {
-          const Me = await Qe(Pe.pkg, Ne, ee.subscription.key);
-          return se.current && "completed" === (null === Me || void 0 === Me ? void 0 : Me.kind) && ee.reload(), Me
+        changePlan: async function(kk, Rk, jk) {
+          const rk = await Uk(Rk.pkg, jk, kk.subscription.key);
+          return yk.current && "completed" === (null === rk || void 0 === rk ? void 0 : rk.kind) && kk.reload(), rk
         }
       }
     }
   },
-  10058: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Se
+  9954: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => Sk
     });
-    var Me = Ne(64),
-      qe = Ne(4736),
-      ye = Ne(4728),
-      Ye = Ne(141),
-      te = Ne(2991),
-      le = Ne(1458),
-      se = Ne(2212),
-      Qe = Ne(846),
-      xe = Ne(1590),
-      Re = Ne(4169),
-      Le = Ne(2742),
-      me = Ne(4765),
-      he = Ne(4772),
-      ue = Ne(10064),
-      He = Ne(10070),
-      Xe = Ne(4720),
-      de = Ne(4724);
-    const Ve = {
+    var rk = jk(76),
+      Yk = jk(4759),
+      Qk = jk(4756),
+      wk = jk(163),
+      Tk = jk(2956),
+      ck = jk(1454),
+      yk = jk(2205),
+      Uk = jk(835),
+      Ak = jk(1583),
+      Ck = jk(4230),
+      Ek = jk(2691),
+      Gk = jk(4783),
+      Lk = jk(4795),
+      Dk = jk(9961),
+      bk = jk(9967),
+      Bk = jk(4738),
+      Ik = jk(4742);
+    const dk = {
       cancel: !1,
       resume: !1,
       manage: !1,
@@ -1636,152 +1636,152 @@ export const modules = {
       cancelChangeAtRenewal: !1
     };
 
-    function Fe() {
-      (0, te.h)({
+    function lk() {
+      (0, Tk.e)({
         titleKey: "payments:logInToManageSubscription"
       })
     }
 
-    function Se(ee, Pe) {
-      var Ne;
+    function Sk(kk, Rk) {
+      var jk;
       const {
-        userContext: te
-      } = (0, le.d)(), Se = (0, Le.usePurchasesAllowed)(), Ze = Pe && Se, je = null !== (Ne = null === ee || void 0 === ee ? void 0 : ee.placementId) && void 0 !== Ne ? Ne : null, [Ke, ze] = (0, Me.useState)(null), [We, ke] = (0, Me.useState)(!1), [De, Je] = (0, Me.useState)(!1), [ve, pe] = (0, Me.useState)(null), [Ae, ne] = (0, Me.useState)(0);
-      (0, Me.useEffect)((() => {
-        if (!Ze) return;
-        let ee = !1;
-        const Pe = () => {
-          Promise.all([(0, de.getBillingClient)().getSubscriptions(), null === je ? [] : (0, Xe.k)(je)]).then((Pe => {
-            let [Ne, Me] = Pe;
-            ee || (ze({
-              for: te,
-              answer: Ne,
-              packages: Me
-            }), ke(!1))
-          }), (Pe => {
-            console.error("Billing: loading the player's subscriptions failed:", Pe), ee || ke(!0)
+        userContext: Tk
+      } = (0, ck.d)(), Sk = (0, Ek.usePurchasesAllowed)(), qk = Rk && Sk, nk = null !== (jk = null === kk || void 0 === kk ? void 0 : kk.placementId) && void 0 !== jk ? jk : null, [Kk, ak] = (0, rk.useState)(null), [pk, zk] = (0, rk.useState)(!1), [Fk, Hk] = (0, rk.useState)(!1), [Zk, tk] = (0, rk.useState)(null), [Xk, xk] = (0, rk.useState)(0);
+      (0, rk.useEffect)((() => {
+        if (!qk) return;
+        let kk = !1;
+        const Rk = () => {
+          Promise.all([(0, Ik.getBillingClient)().getSubscriptions(), null === nk ? [] : (0, Bk.g)(nk)]).then((Rk => {
+            let [jk, rk] = Rk;
+            kk || (ak({
+              for: Tk,
+              answer: jk,
+              packages: rk
+            }), zk(!1))
+          }), (Rk => {
+            console.error("Billing: loading the player's subscriptions failed:", Rk), kk || zk(!0)
           }))
         };
-        Pe();
-        const Ne = se.d.addRefetchListener("billing", Pe);
+        Rk();
+        const jk = yk.d.addRefetchListener("billing", Rk);
         return () => {
-          ee = !0, Ne()
+          kk = !0, jk()
         }
-      }), [Ze, te, je, Ae]);
-      const Ue = Ze && null !== ee && null !== Ke && Ke.for === te,
-        we = Ue ? function(ee, Pe, Ne, Me) {
-          var qe, te, le;
+      }), [qk, Tk, nk, Xk]);
+      const Jk = qk && null !== kk && null !== Kk && Kk.for === Tk,
+        Nk = Jk ? function(kk, Rk, jk, rk) {
+          var Yk, Tk, ck;
           const {
-            customerInfo: se,
-            actions: Qe
-          } = ee, xe = (0, Ye.e)(se.entitlements, Pe), Re = (0, He.b)(se, Pe, Me);
-          if (void 0 === xe || null === Re) return null;
-          const me = Object.entries(se.subscriptions).find((ee => {
-            let [, Pe] = ee;
-            return Pe.productId === xe.productId && Pe.store === xe.store && !(0, ye.h)(Pe.status)
+            customerInfo: yk,
+            actions: Uk
+          } = kk, Ak = (0, wk.b)(yk.entitlements, Rk), Ck = (0, bk.e)(yk, Rk, rk);
+          if (void 0 === Ak || null === Ck) return null;
+          const Gk = Object.entries(yk.subscriptions).find((kk => {
+            let [, Rk] = kk;
+            return Rk.productId === Ak.productId && Rk.store === Ak.store && !(0, Qk.i)(Rk.status)
           }));
-          if (void 0 === me) return null;
-          const [he, Xe] = me, de = (0, Le.getBillingStore)(), Fe = null !== (qe = Xe.pendingProductId) && void 0 !== qe ? qe : Xe.productId, Se = Xe.store === de && null !== (te = Ne.find((ee => ee.productId === Fe))) && void 0 !== te ? te : null;
+          if (void 0 === Gk) return null;
+          const [Lk, Bk] = Gk, Ik = (0, Ek.getBillingStore)(), lk = null !== (Yk = Bk.pendingProductId) && void 0 !== Yk ? Yk : Bk.productId, Sk = Bk.store === Ik && null !== (Tk = jk.find((kk => kk.productId === lk))) && void 0 !== Tk ? Tk : null;
           return {
-            key: he,
-            info: Xe,
-            actions: null !== (le = (0, Ye.e)(Qe, he)) && void 0 !== le ? le : Ve,
-            date: Re,
-            pkg: Se,
-            storePage: (0, ue.f)(Xe, de)
+            key: Lk,
+            info: Bk,
+            actions: null !== (ck = (0, wk.b)(Uk, Lk)) && void 0 !== ck ? ck : dk,
+            date: Ck,
+            pkg: Sk,
+            storePage: (0, Dk.d)(Bk, Ik)
           }
-        }(Ke.answer, ee.entitlementId, Ke.packages, Date.now()) : null;
+        }(Kk.answer, kk.entitlementId, Kk.packages, Date.now()) : null;
 
-      function Ee() {
-        return !(0, Le.sessionActsForAccount)(te) && (Fe(), !0)
+      function vk() {
+        return !(0, Ek.sessionActsForAccount)(Tk) && (lk(), !0)
       }
 
-      function Te(ee) {
-        ee instanceof qe.b && "loginRequired" === ee.code ? Fe() : pe(function(ee) {
-          if (!(ee instanceof qe.b)) return console.error("Billing: changing a subscription failed:", ee), "store:subscriptionChangeFailed";
-          switch (ee.code) {
+      function fk(kk) {
+        kk instanceof Yk.c && "loginRequired" === kk.code ? lk() : tk(function(kk) {
+          if (!(kk instanceof Yk.c)) return console.error("Billing: changing a subscription failed:", kk), "store:subscriptionChangeFailed";
+          switch (kk.code) {
             case "storeUnavailable":
-              return console.warn("Billing: the store didn't take a subscription change:", ee), "store:subscriptionStoreUnavailable";
+              return console.warn("Billing: the store didn't take a subscription change:", kk), "store:subscriptionStoreUnavailable";
             case "subscriptionActionUnavailable":
-              return console.warn("Billing: a subscription action billing no longer offers:", ee), "store:subscriptionActionUnavailable";
+              return console.warn("Billing: a subscription action billing no longer offers:", kk), "store:subscriptionActionUnavailable";
             default: {
-              const Pe = (0, me.q)(ee);
-              return null === Pe && console.error("Billing: changing a subscription failed:", ee), null !== Pe && void 0 !== Pe ? Pe : "store:subscriptionChangeFailed"
+              const Rk = (0, Gk.n)(kk);
+              return null === Rk && console.error("Billing: changing a subscription failed:", kk), null !== Rk && void 0 !== Rk ? Rk : "store:subscriptionChangeFailed"
             }
           }
-        }(ee))
+        }(kk))
       }
-      const oe = Ze && null !== ee && We;
+      const ik = qk && null !== kk && pk;
       return {
-        subscription: we,
-        loaded: Ue,
-        loading: Ze && null !== ee && !Ue && !oe,
-        loadFailed: oe,
-        busy: De,
-        errorKey: ve,
-        change: async function(ee, Pe) {
-          if (null === we || De || Ee()) return !1;
-          if (void 0 !== Pe && !await Pe()) return !1;
-          Je(!0), pe(null);
+        subscription: Nk,
+        loaded: Jk,
+        loading: qk && null !== kk && !Jk && !ik,
+        loadFailed: ik,
+        busy: Fk,
+        errorKey: Zk,
+        change: async function(kk, Rk) {
+          if (null === Nk || Fk || vk()) return !1;
+          if (void 0 !== Rk && !await Rk()) return !1;
+          Hk(!0), tk(null);
           try {
-            const Pe = await
-            function(ee, Pe) {
-              const Ne = (0, de.getBillingClient)();
-              switch (Pe) {
+            const Rk = await
+            function(kk, Rk) {
+              const jk = (0, Ik.getBillingClient)();
+              switch (Rk) {
                 case "cancel":
-                  return Ne.cancelSubscription(ee);
+                  return jk.cancelSubscription(kk);
                 case "resume":
-                  return Ne.resumeSubscription(ee);
+                  return jk.resumeSubscription(kk);
                 default:
-                  return Ne.changeSubscriptionAtRenewal(ee, Pe.changeAtRenewalTo)
+                  return jk.changeSubscriptionAtRenewal(kk, Rk.changeAtRenewalTo)
               }
-            }(we.key, ee);
-            return ze((ee => null === ee ? null : {
-              ...ee,
-              for: te,
-              answer: Pe
-            })), (0, he.h)(), !1
-          } catch (Ne) {
-            return Te(Ne), !0
+            }(Nk.key, kk);
+            return ak((kk => null === kk ? null : {
+              ...kk,
+              for: Tk,
+              answer: Rk
+            })), (0, Lk.g)(), !1
+          } catch (jk) {
+            return fk(jk), !0
           } finally {
-            Je(!1)
+            Hk(!1)
           }
         },
         openManagePage: async function() {
-          if (null === we || De || Ee()) return;
-          const ee = (0, Qe.isDiscordClient)() ? null : window.open("", "_blank");
-          Je(!0), pe(null);
+          if (null === Nk || Fk || vk()) return;
+          const kk = (0, Uk.isDiscordClient)() ? null : window.open("", "_blank");
+          Hk(!0), tk(null);
           try {
-            const Pe = await (0, de.getBillingClient)().subscriptionManagementUrl(we.key, xe.h.get().getCurrentLanguageCode());
-            null === ee ? await (0, Re.e)(Pe) : (ee.opener = null, ee.location.href = Pe)
-          } catch (Pe) {
-            null === ee || void 0 === ee || ee.close(), Te(Pe)
+            const Rk = await (0, Ik.getBillingClient)().subscriptionManagementUrl(Nk.key, Ak.i.get().getCurrentLanguageCode());
+            null === kk ? await (0, Ck.g)(Rk) : (kk.opener = null, kk.location.href = Rk)
+          } catch (Rk) {
+            null === kk || void 0 === kk || kk.close(), fk(Rk)
           } finally {
-            Je(!1)
+            Hk(!1)
           }
         },
         reload: function() {
-          ke(!1), ne((ee => ee + 1))
+          zk(!1), xk((kk => kk + 1))
         }
       }
     }
   },
-  9722: (ee, Pe, Ne) => {
-    function Me(ee) {
-      let Pe = ye[ee];
-      const Ne = ee.split(" ");
-      if (Ne.splice(Ne.length - 2, 2), Ne.length > 0) {
-        const ee = Ne.join(" "),
-          Me = qe[ee];
-        Me && (Pe = Me)
+  9668: (kk, Rk, jk) => {
+    function rk(kk) {
+      let Rk = Qk[kk];
+      const jk = kk.split(" ");
+      if (jk.splice(jk.length - 2, 2), jk.length > 0) {
+        const kk = jk.join(" "),
+          rk = Yk[kk];
+        rk && (Rk = rk)
       }
-      return Pe
+      return Rk
     }
-    Ne.d(Pe, {
-      c: () => ye,
-      g: () => Me
+    jk.d(Rk, {
+      c: () => Qk,
+      f: () => rk
     });
-    const qe = {
+    const Yk = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -1799,7 +1799,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      ye = {
+      Qk = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -1807,11 +1807,11 @@ export const modules = {
         "Wood Gauntlets": [163, 120, 69]
       }
   },
-  9924: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Me
+  9832: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => rk
     });
-    const Me = {
+    const rk = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -1971,61 +1971,61 @@ export const modules = {
       }
     }
   },
-  9709: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => me,
-      i: () => he,
-      m: () => xe,
-      o: () => Re
+  9657: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => Gk,
+      g: () => Lk,
+      h: () => Ak,
+      k: () => Ck
     });
-    var Me = Ne(9714),
-      qe = Ne(9731),
-      ye = Ne(9722),
-      Ye = Ne(141);
-    const te = new Set(["Air", "Unloaded", "temp"]),
-      le = /[|_]|^Caught Mob |^Reserved|^UNUSED |Projectile$|placeholder/i,
-      se = new Set(Me.h);
+    var rk = jk(9663),
+      Yk = jk(9670),
+      Qk = jk(9668),
+      wk = jk(163);
+    const Tk = new Set(["Air", "Unloaded", "temp"]),
+      ck = /[|_]|^Caught Mob |^Reserved|^UNUSED |Projectile$|placeholder/i,
+      yk = new Set(rk.f);
 
-    function Qe(ee) {
-      var Pe;
-      return !te.has(ee) && !le.test(ee) && (null === (Pe = (0, Ye.e)(qe.t, ee)) || void 0 === Pe ? void 0 : Pe.name) === ee
+    function Uk(kk) {
+      var Rk;
+      return !Tk.has(kk) && !ck.test(kk) && (null === (Rk = (0, wk.b)(Yk.l, kk)) || void 0 === Rk ? void 0 : Rk.name) === kk
     }
 
-    function xe(ee) {
-      return se.has(ee)
+    function Ak(kk) {
+      return yk.has(kk)
     }
 
-    function Re(ee) {
-      return Qe(ee) || xe(ee)
+    function Ck(kk) {
+      return Uk(kk) || Ak(kk)
     }
-    let Le = null;
+    let Ek = null;
 
-    function me() {
-      return Le ??= Object.keys(qe.t).filter(Qe).sort(((ee, Pe) => Number(void 0 === qe.t[ee].type) - Number(void 0 === qe.t[Pe].type))), Le
+    function Gk() {
+      return Ek ??= Object.keys(Yk.l).filter(Uk).sort(((kk, Rk) => Number(void 0 === Yk.l[kk].type) - Number(void 0 === Yk.l[Rk].type))), Ek
     }
 
-    function he(ee) {
-      var Pe, Ne;
-      return ("GrayscaleArmour" === (null === (Pe = (0, Ye.e)(qe.t, ee)) || void 0 === Pe ? void 0 : Pe.type) || Object.hasOwn(ye.c, ee)) && null !== (Ne = (0, ye.g)(ee)) && void 0 !== Ne ? Ne : null
+    function Lk(kk) {
+      var Rk, jk;
+      return ("GrayscaleArmour" === (null === (Rk = (0, wk.b)(Yk.l, kk)) || void 0 === Rk ? void 0 : Rk.type) || Object.hasOwn(Qk.c, kk)) && null !== (jk = (0, Qk.f)(kk)) && void 0 !== jk ? jk : null
     }
   },
-  9714: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Me,
-      h: () => qe
+  9663: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => rk,
+      f: () => Yk
     });
-    const Me = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "minus", "minus-square", "mitten", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
-      qe = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "minus", "mitten", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wifi", "wrench", "x", "xmark"]
+    const rk = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "minus", "minus-square", "mitten", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
+      Yk = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "minus", "mitten", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wifi", "wrench", "x", "xmark"]
   },
-  9878: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => qe,
-      g: () => ye
+  9791: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => Yk,
+      d: () => Qk
     });
-    var Me = Ne(9787);
-    const qe = "Air",
-      ye = Object.freeze(new Me.g(qe, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var rk = jk(9713);
+    const Yk = "Air",
+      Qk = Object.freeze(new rk.e(Yk, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

@@ -1,358 +1,358 @@
 export const id = 56;
 export const ids = [56];
 export const modules = {
-  7677: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      HOTBAR_SELECTOR: () => je,
-      POINTER_MARGIN_PX: () => Se,
-      RECHECK_MS: () => Fe,
-      iframeHost: () => ze,
-      isNear: () => pe,
-      leaveCoverLine: () => De,
-      overlaps: () => ve,
-      resetLeaveCoverDebugForTest: () => Ue,
-      startLeaveCoverDebug: () => Ee,
-      startLeaveCoverProbe: () => we,
-      whereIs: () => ke
+  7637: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      HOTBAR_SELECTOR: () => nk,
+      POINTER_MARGIN_PX: () => Sk,
+      RECHECK_MS: () => lk,
+      iframeHost: () => ak,
+      isNear: () => tk,
+      leaveCoverLine: () => Fk,
+      overlaps: () => Zk,
+      resetLeaveCoverDebugForTest: () => Jk,
+      startLeaveCoverDebug: () => vk,
+      startLeaveCoverProbe: () => Nk,
+      whereIs: () => zk
     });
-    var Me = Ne(7682),
-      qe = Ne(1723),
-      ye = Ne(7684),
-      Ye = Ne(2380);
-    const te = 80;
+    var rk = jk(7646),
+      Yk = jk(1720),
+      Qk = jk(7650),
+      wk = jk(2357);
+    const Tk = 80;
 
-    function le(ee) {
-      const Pe = ee.trim().replace(/[\s=]+/g, ".").slice(0, te);
-      return "" === Pe ? "-" : Pe
+    function ck(kk) {
+      const Rk = kk.trim().replace(/[\s=]+/g, ".").slice(0, Tk);
+      return "" === Rk ? "-" : Rk
     }
 
-    function se(ee) {
-      const Pe = Number.parseFloat(ee.opacity);
-      return Number.isNaN(Pe) ? 1 : Pe
+    function yk(kk) {
+      const Rk = Number.parseFloat(kk.opacity);
+      return Number.isNaN(Rk) ? 1 : Rk
     }
 
-    function Qe(ee, Pe) {
-      return String(Number(ee.toFixed(Pe)))
+    function Uk(kk, Rk) {
+      return String(Number(kk.toFixed(Rk)))
     }
-    const xe = {
+    const Ak = {
       opacity: "-",
       visibility: "-",
       display: "-"
     };
 
-    function Re(ee, Pe) {
-      const Ne = Pe.getComputedStyle(ee);
-      let Me = se(Ne);
-      for (let qe = ee.parentElement; null !== qe; qe = qe.parentElement) Me *= se(Pe.getComputedStyle(qe));
+    function Ck(kk, Rk) {
+      const jk = Rk.getComputedStyle(kk);
+      let rk = yk(jk);
+      for (let Yk = kk.parentElement; null !== Yk; Yk = Yk.parentElement) rk *= yk(Rk.getComputedStyle(Yk));
       return {
-        opacity: `${le(Ne.opacity)}/${Qe(Me,2)}`,
-        visibility: le(Ne.visibility),
-        display: le(Ne.display)
+        opacity: `${ck(jk.opacity)}/${Uk(rk,2)}`,
+        visibility: ck(jk.visibility),
+        display: ck(jk.display)
       }
     }
 
-    function Le(ee) {
-      const Pe = ee.getBoundingClientRect();
-      return `${Math.round(Pe.width)}x${Math.round(Pe.height)}`
+    function Ek(kk) {
+      const Rk = kk.getBoundingClientRect();
+      return `${Math.round(Rk.width)}x${Math.round(Rk.height)}`
     }
 
-    function me() {
-      if ((0, Ye.h)()) return "showing";
-      const ee = (0, Ye.d)();
-      return null === ee ? "-" : ue(ee.endedAt)
+    function Gk() {
+      if ((0, wk.i)()) return "showing";
+      const kk = (0, wk.e)();
+      return null === kk ? "-" : Dk(kk.endedAt)
     }
 
-    function he() {
-      const ee = (0, Ye.w)();
-      return null === ee ? "-" : Qe(ee / 1e3, 1)
+    function Lk() {
+      const kk = (0, wk.w)();
+      return null === kk ? "-" : Uk(kk / 1e3, 1)
     }
 
-    function ue(ee) {
-      return Qe(Math.max(0, performance.now() - ee) / 1e3, 1)
+    function Dk(kk) {
+      return Uk(Math.max(0, performance.now() - kk) / 1e3, 1)
     }
 
-    function He() {
+    function bk() {
       const {
-        waiting: ee,
-        newest: Pe
-      } = (0, ye.e)();
-      if (ee) return "waiting";
-      if (null === Pe || null === Pe.opened) return "-";
-      const Ne = `${Pe.opened.why}.${ue(Pe.opened.at)}`;
-      return null === Pe.shown ? Ne : `${Ne}>${Pe.shown.why}.${ue(Pe.shown.at)}`
+        waiting: kk,
+        newest: Rk
+      } = (0, Qk.h)();
+      if (kk) return "waiting";
+      if (null === Rk || null === Rk.opened) return "-";
+      const jk = `${Rk.opened.why}.${Dk(Rk.opened.at)}`;
+      return null === Rk.shown ? jk : `${jk}>${Rk.shown.why}.${Dk(Rk.shown.at)}`
     }
-    const Xe = 3;
+    const Bk = 3;
 
-    function de() {
-      const ee = (0, ye.h)();
-      if (null === ee) return "-";
-      if (0 === ee.length) return "none";
-      const Pe = ee.slice(0, Xe).map((ee => `${ee.width}x${ee.height}.${ee.state}.${Qe(ee.playedS,1)}`)),
-        Ne = ee.length - Pe.length;
-      return Pe.join("+") + (Ne > 0 ? `+${Ne}more` : "")
+    function Ik() {
+      const kk = (0, Qk.p)();
+      if (null === kk) return "-";
+      if (0 === kk.length) return "none";
+      const Rk = kk.slice(0, Bk).map((kk => `${kk.width}x${kk.height}.${kk.state}.${Uk(kk.playedS,1)}`)),
+        jk = kk.length - Rk.length;
+      return Rk.join("+") + (jk > 0 ? `+${jk}more` : "")
     }
 
-    function Ve(ee) {
-      const Pe = ee.getElementById(ye.g),
-        Ne = ee.defaultView;
-      if (null === Pe || null === Ne) return "-";
-      const Me = Re(Pe, Ne),
-        qe = le(Ne.getComputedStyle(Pe).pointerEvents || "auto"),
-        Ye = Pe.hasAttribute(ye.l) ? ".waiting" : "";
-      return `${Le(Pe)}.${Me.display}.${Me.visibility}.${Me.opacity}.${qe}${Ye}`
+    function dk(kk) {
+      const Rk = kk.getElementById(Qk.l),
+        jk = kk.defaultView;
+      if (null === Rk || null === jk) return "-";
+      const rk = Ck(Rk, jk),
+        Yk = ck(jk.getComputedStyle(Rk).pointerEvents || "auto"),
+        wk = Rk.hasAttribute(Qk.s) ? ".waiting" : "";
+      return `${Ek(Rk)}.${rk.display}.${rk.visibility}.${rk.opacity}.${Yk}${wk}`
     }
-    const Fe = 2e3,
-      Se = 32,
-      Ze = ".EverythingMenuBannerDiv, .InventoryAdOuter",
-      je = ".HotBarContainer",
-      Ke = ".DraggedInvenItem, .InvenHoveredItemInfo, .InventoryWrapper";
+    const lk = 2e3,
+      Sk = 32,
+      qk = ".EverythingMenuBannerDiv, .InventoryAdOuter",
+      nk = ".HotBarContainer",
+      Kk = ".DraggedInvenItem, .InvenHoveredItemInfo, .InventoryWrapper";
 
-    function ze(ee, Pe) {
-      const Ne = ee.getAttribute("src");
-      if (null === Ne || "" === Ne.trim()) return "none";
+    function ak(kk, Rk) {
+      const jk = kk.getAttribute("src");
+      if (null === jk || "" === jk.trim()) return "none";
       try {
-        const ee = new URL(Ne, Pe);
-        return "http:" === ee.protocol || "https:" === ee.protocol ? ee.hostname : ee.protocol.replace(":", "")
+        const kk = new URL(jk, Rk);
+        return "http:" === kk.protocol || "https:" === kk.protocol ? kk.hostname : kk.protocol.replace(":", "")
       } catch {
         return "invalid"
       }
     }
 
-    function We(ee) {
-      const Pe = ee.closest(`#${ye.g}`);
-      return null === Pe ? "no" : Pe === ee ? "self" : "inside"
+    function pk(kk) {
+      const Rk = kk.closest(`#${Qk.l}`);
+      return null === Rk ? "no" : Rk === kk ? "self" : "inside"
     }
 
-    function ke(ee, Pe) {
-      return null !== ee.closest(Ze) ? "banner" : null !== Pe && Pe.contains(ee) ? "app" : "body"
+    function zk(kk, Rk) {
+      return null !== kk.closest(qk) ? "banner" : null !== Rk && Rk.contains(kk) ? "app" : "body"
     }
 
-    function De(ee, Pe, Ne, Me, qe) {
-      var ye, Ye, te;
-      if (null === ee || function(ee, Pe, Ne) {
-          return ee === Pe || Pe.contains(ee) || "hotbar" === Ne && null !== ee.closest(Ke)
-        }(ee, Pe, qe)) return null;
-      const se = ee.ownerDocument.defaultView,
-        Qe = null === se || void 0 === se ? void 0 : se.getComputedStyle(ee),
-        ue = null === se ? xe : Re(ee, se),
-        Xe = "IFRAME" === ee.tagName ? ee : ee.contains(Pe) ? null : ee.querySelector("iframe"),
-        Fe = null === Xe || null === se ? xe : Re(Xe, se);
-      var Se;
-      return `${qe} covered ${[["trigger",Me],["where",ke(ee,Ne)],["tag",ee.tagName.toLowerCase()],["id",le(ee.id)],["class",le(null!==(ye=ee.getAttribute("class"))&&void 0!==ye?ye:"")],["z",le(null!==(Ye=null===Qe||void 0===Qe?void 0:Qe.zIndex)&&void 0!==Ye?Ye:"")],["position",le(null!==(te=null===Qe||void 0===Qe?void 0:Qe.position)&&void 0!==te?te:"")],["size",Le(ee)],["iframe",null===Xe?"-":le(ze(Xe,ee.ownerDocument.baseURI))],["preroll",We(ee)],["opacity",ue.opacity],["visibility",ue.visibility],["display",ue.display],["frameSize",null===Xe?"-":Le(Xe)],["frameOpacity",Fe.opacity],["frameVisibility",Fe.visibility],["frameDisplay",Fe.display],...(Se=ee.ownerDocument,[["adEndedAgo",me()],["adRequestedAgo",he()],["gate",He()],["adVideo",de()],["prerollLayer",Ve(Se)]])].map((ee=>{let[Pe,Ne]=ee;return`${Pe}=${Ne}`})).join(" ")}`
+    function Fk(kk, Rk, jk, rk, Yk) {
+      var Qk, wk, Tk;
+      if (null === kk || function(kk, Rk, jk) {
+          return kk === Rk || Rk.contains(kk) || "hotbar" === jk && null !== kk.closest(Kk)
+        }(kk, Rk, Yk)) return null;
+      const yk = kk.ownerDocument.defaultView,
+        Uk = null === yk || void 0 === yk ? void 0 : yk.getComputedStyle(kk),
+        Dk = null === yk ? Ak : Ck(kk, yk),
+        Bk = "IFRAME" === kk.tagName ? kk : kk.contains(Rk) ? null : kk.querySelector("iframe"),
+        lk = null === Bk || null === yk ? Ak : Ck(Bk, yk);
+      var Sk;
+      return `${Yk} covered ${[["trigger",rk],["where",zk(kk,jk)],["tag",kk.tagName.toLowerCase()],["id",ck(kk.id)],["class",ck(null!==(Qk=kk.getAttribute("class"))&&void 0!==Qk?Qk:"")],["z",ck(null!==(wk=null===Uk||void 0===Uk?void 0:Uk.zIndex)&&void 0!==wk?wk:"")],["position",ck(null!==(Tk=null===Uk||void 0===Uk?void 0:Uk.position)&&void 0!==Tk?Tk:"")],["size",Ek(kk)],["iframe",null===Bk?"-":ck(ak(Bk,kk.ownerDocument.baseURI))],["preroll",pk(kk)],["opacity",Dk.opacity],["visibility",Dk.visibility],["display",Dk.display],["frameSize",null===Bk?"-":Ek(Bk)],["frameOpacity",lk.opacity],["frameVisibility",lk.visibility],["frameDisplay",lk.display],...(Sk=kk.ownerDocument,[["adEndedAgo",Gk()],["adRequestedAgo",Lk()],["gate",bk()],["adVideo",Ik()],["prerollLayer",dk(Sk)]])].map((kk=>{let[Rk,jk]=kk;return`${Rk}=${jk}`})).join(" ")}`
     }
 
-    function Je(ee) {
-      const Pe = ee.getBoundingClientRect();
-      return 0 === Pe.width || 0 === Pe.height ? null : {
-        x: Pe.left + Pe.width / 2,
-        y: Pe.top + Pe.height / 2
+    function Hk(kk) {
+      const Rk = kk.getBoundingClientRect();
+      return 0 === Rk.width || 0 === Rk.height ? null : {
+        x: Rk.left + Rk.width / 2,
+        y: Rk.top + Rk.height / 2
       }
     }
 
-    function ve(ee, Pe) {
-      const Ne = ee.getBoundingClientRect(),
-        Me = Pe.getBoundingClientRect();
-      return Math.max(Ne.left, Me.left) < Math.min(Ne.right, Me.right) && Math.max(Ne.top, Me.top) < Math.min(Ne.bottom, Me.bottom)
+    function Zk(kk, Rk) {
+      const jk = kk.getBoundingClientRect(),
+        rk = Rk.getBoundingClientRect();
+      return Math.max(jk.left, rk.left) < Math.min(jk.right, rk.right) && Math.max(jk.top, rk.top) < Math.min(jk.bottom, rk.bottom)
     }
 
-    function pe(ee, Pe, Ne, Me) {
-      const qe = ee.getBoundingClientRect();
-      return Pe >= qe.left - Me && Pe <= qe.right + Me && Ne >= qe.top - Me && Ne <= qe.bottom + Me
+    function tk(kk, Rk, jk, rk) {
+      const Yk = kk.getBoundingClientRect();
+      return Rk >= Yk.left - rk && Rk <= Yk.right + rk && jk >= Yk.top - rk && jk <= Yk.bottom + rk
     }
 
-    function Ae(ee) {
-      (0, qe.l)("leavecover", ee)
+    function Xk(kk) {
+      (0, Yk.k)("leavecover", kk)
     }
-    const ne = new Set;
+    const xk = new Set;
 
-    function Ue() {
-      ne.clear()
+    function Jk() {
+      xk.clear()
     }
 
-    function we(ee, Pe) {
-      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Ae;
-      const Me = ee.ownerDocument,
-        qe = Me.defaultView;
-      if (null === qe) return () => {};
-      const ye = (ee, Pe, qe, ye) => {
-          if (null === ee) return;
-          const Ye = Me.getElementById("root"),
-            te = `${ye}.${ke(ee,Ye)}`,
-            le = De(ee, Pe, Ye, qe, ye);
-          null === le || ne.has(te) || (ne.add(te), Ne(le))
+    function Nk(kk, Rk) {
+      let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Xk;
+      const rk = kk.ownerDocument,
+        Yk = rk.defaultView;
+      if (null === Yk) return () => {};
+      const Qk = (kk, Rk, Yk, Qk) => {
+          if (null === kk) return;
+          const wk = rk.getElementById("root"),
+            Tk = `${Qk}.${zk(kk,wk)}`,
+            ck = Fk(kk, Rk, wk, Yk, Qk);
+          null === ck || xk.has(Tk) || (xk.add(Tk), jk(ck))
         },
-        Ye = Ne => {
-          const qe = ee.isConnected ? Je(ee) : null;
-          null !== qe && ye(Me.elementFromPoint(qe.x, qe.y), ee, Ne, Pe)
+        wk = jk => {
+          const Yk = kk.isConnected ? Hk(kk) : null;
+          null !== Yk && Qk(rk.elementFromPoint(Yk.x, Yk.y), kk, jk, Rk)
         };
-      let te = null;
-      const le = ee => {
-          te = {
-            x: ee.clientX,
-            y: ee.clientY
+      let Tk = null;
+      const ck = kk => {
+          Tk = {
+            x: kk.clientX,
+            y: kk.clientY
           }
         },
-        se = "inventory" === Pe || "chest" === Pe,
-        Qe = (ee, Pe, Ne) => {
-          const Me = Je(Pe),
-            qe = null !== Me && pe(ee, Me.x, Me.y, 0),
-            Ye = te,
-            le = null !== Ye && pe(Pe, Ye.x, Ye.y, Se);
-          ve(ee, Pe) && (qe || le) && ye(ee, Pe, "blurIframe", Ne)
+        yk = "inventory" === Rk || "chest" === Rk,
+        Uk = (kk, Rk, jk) => {
+          const rk = Hk(Rk),
+            Yk = null !== rk && tk(kk, rk.x, rk.y, 0),
+            wk = Tk,
+            ck = null !== wk && tk(Rk, wk.x, wk.y, Sk);
+          Zk(kk, Rk) && (Yk || ck) && Qk(kk, Rk, "blurIframe", jk)
         };
-      let xe = null;
-      const Re = () => {
-          xe = setTimeout((() => {
-            xe = null;
-            const Ne = Me.activeElement;
-            if ("IFRAME" !== (null === Ne || void 0 === Ne ? void 0 : Ne.tagName) || !ee.isConnected) return;
-            Qe(Ne, ee, Pe);
-            const qe = se ? Me.querySelector(je) : null;
-            null !== qe && Qe(Ne, qe, "hotbar")
+      let Ak = null;
+      const Ck = () => {
+          Ak = setTimeout((() => {
+            Ak = null;
+            const jk = rk.activeElement;
+            if ("IFRAME" !== (null === jk || void 0 === jk ? void 0 : jk.tagName) || !kk.isConnected) return;
+            Uk(jk, kk, Rk);
+            const Yk = yk ? rk.querySelector(nk) : null;
+            null !== Yk && Uk(jk, Yk, "hotbar")
           }), 0)
         },
-        Le = qe.requestAnimationFrame((() => {
-          Ye("open")
+        Ek = Yk.requestAnimationFrame((() => {
+          wk("open")
         })),
-        me = setTimeout((() => {
-          Ye("recheck")
-        }), Fe),
-        he = se ? ee => {
-          le(ee);
-          const Pe = Me.querySelector(je);
-          null !== Pe && pe(Pe, ee.clientX, ee.clientY, 0) && ye(Me.elementFromPoint(ee.clientX, ee.clientY), Pe, "pointerup" === ee.type ? "pointerup" : "pointerdown", "hotbar")
-        } : le;
-      return qe.addEventListener("pointermove", le, {
+        Gk = setTimeout((() => {
+          wk("recheck")
+        }), lk),
+        Lk = yk ? kk => {
+          ck(kk);
+          const Rk = rk.querySelector(nk);
+          null !== Rk && tk(Rk, kk.clientX, kk.clientY, 0) && Qk(rk.elementFromPoint(kk.clientX, kk.clientY), Rk, "pointerup" === kk.type ? "pointerup" : "pointerdown", "hotbar")
+        } : ck;
+      return Yk.addEventListener("pointermove", ck, {
         capture: !0,
         passive: !0
-      }), qe.addEventListener("pointerdown", he, {
+      }), Yk.addEventListener("pointerdown", Lk, {
         capture: !0,
         passive: !0
-      }), qe.addEventListener("pointerup", he, {
+      }), Yk.addEventListener("pointerup", Lk, {
         capture: !0,
         passive: !0
-      }), qe.addEventListener("blur", Re), () => {
-        qe.cancelAnimationFrame(Le), clearTimeout(me), null !== xe && clearTimeout(xe), qe.removeEventListener("pointermove", le, {
+      }), Yk.addEventListener("blur", Ck), () => {
+        Yk.cancelAnimationFrame(Ek), clearTimeout(Gk), null !== Ak && clearTimeout(Ak), Yk.removeEventListener("pointermove", ck, {
           capture: !0
-        }), qe.removeEventListener("pointerdown", he, {
+        }), Yk.removeEventListener("pointerdown", Lk, {
           capture: !0
-        }), qe.removeEventListener("pointerup", he, {
+        }), Yk.removeEventListener("pointerup", Lk, {
           capture: !0
-        }), qe.removeEventListener("blur", Re)
+        }), Yk.removeEventListener("blur", Ck)
       }
     }
 
-    function Ee() {
-      (0, Me.f)(((ee, Pe) => we(ee, Pe)))
+    function vk() {
+      (0, rk.f)(((kk, Rk) => Nk(kk, Rk)))
     }
   },
-  7682: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => ye,
-      f: () => qe
+  7646: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Qk,
+      f: () => Yk
     });
-    let Me = null;
+    let rk = null;
 
-    function qe(ee) {
-      Me = ee
+    function Yk(kk) {
+      rk = kk
     }
 
-    function ye() {
-      return Me
+    function Qk() {
+      return rk
     }
   },
-  7684: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => de,
-      e: () => xe,
-      g: () => qe,
-      h: () => Re,
-      l: () => ye,
-      o: () => ue
+  7650: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Ik,
+      h: () => Ak,
+      l: () => Yk,
+      p: () => Ck,
+      s: () => Qk,
+      u: () => Dk
     });
-    var Me = Ne(7688);
-    const qe = "preroll",
-      ye = "data-preroll-waiting",
-      Ye = 1e4,
-      te = /click the play icon/i,
-      le = 200;
-    let se = 0,
-      Qe = null;
+    var rk = jk(7652);
+    const Yk = "preroll",
+      Qk = "data-preroll-waiting",
+      wk = 1e4,
+      Tk = /click the play icon/i,
+      ck = 200;
+    let yk = 0,
+      Uk = null;
 
-    function xe() {
+    function Ak() {
       return {
-        waiting: se > 0,
-        newest: Qe
+        waiting: yk > 0,
+        newest: Uk
       }
     }
 
-    function Re() {
-      const ee = document.getElementById(qe);
-      return null === ee ? null : Le(ee).filter(me).map((ee => ({
-        width: ee.clientWidth,
-        height: ee.clientHeight,
-        state: ee.ended ? "ended" : he(ee) ? "playing" : "paused",
-        playedS: ee.currentTime
+    function Ck() {
+      const kk = document.getElementById(Yk);
+      return null === kk ? null : Ek(kk).filter(Gk).map((kk => ({
+        width: kk.clientWidth,
+        height: kk.clientHeight,
+        state: kk.ended ? "ended" : Lk(kk) ? "playing" : "paused",
+        playedS: kk.currentTime
       })))
     }
 
-    function Le(ee) {
-      const Pe = [...ee.querySelectorAll("video")];
-      for (const Ne of ee.querySelectorAll("iframe")) {
-        let ee = null;
+    function Ek(kk) {
+      const Rk = [...kk.querySelectorAll("video")];
+      for (const jk of kk.querySelectorAll("iframe")) {
+        let kk = null;
         try {
-          ee = Ne.contentDocument
+          kk = jk.contentDocument
         } catch {}
-        null !== ee && Pe.push(...Le(ee))
+        null !== kk && Rk.push(...Ek(kk))
       }
-      return Pe
+      return Rk
     }
 
-    function me(ee) {
-      return ee.clientWidth > 1 && ee.clientHeight > 1
+    function Gk(kk) {
+      return kk.clientWidth > 1 && kk.clientHeight > 1
     }
 
-    function he(ee) {
-      return !ee.paused && ee.currentTime > 0
+    function Lk(kk) {
+      return !kk.paused && kk.currentTime > 0
     }
-    const ue = 6e4,
-      He = 1e3,
-      Xe = 5e3;
+    const Dk = 6e4,
+      bk = 1e3,
+      Bk = 5e3;
 
-    function de(ee) {
-      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ye,
-        Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ue;
-      const xe = document.getElementById(qe);
-      if (null === xe) return ee(!0), () => {};
-      const Re = {
+    function Ik(kk) {
+      let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wk,
+        jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Dk;
+      const Ak = document.getElementById(Yk);
+      if (null === Ak) return kk(!0), () => {};
+      const Ck = {
         opened: null,
         shown: null
       };
-      Qe = Re;
-      let de = !1;
-      const Ve = ee => {
-        de || (de = !0, Re.opened = {
-          why: ee,
+      Uk = Ck;
+      let Ik = !1;
+      const dk = kk => {
+        Ik || (Ik = !0, Ck.opened = {
+          why: kk,
           at: performance.now()
-        }, clearTimeout(oe), se--, 0 === se && xe.removeAttribute(ye))
+        }, clearTimeout(ik), yk--, 0 === yk && Ak.removeAttribute(Qk))
       };
-      let Fe = !1;
-      const Se = Pe => {
-          if (Fe) return;
-          Fe = !0, clearInterval(pe), clearTimeout(ge), ve.disconnect(), Ke.clear();
-          for (const ee of Ue) ee.removeEventListener("resize", ne);
-          window.removeEventListener("orientationchange", ne), ke.abort();
-          const Ne = de;
-          Ve(Pe), "ended" !== Pe && (Ne && (Re.shown = {
-            why: Pe,
+      let lk = !1;
+      const Sk = Rk => {
+          if (lk) return;
+          lk = !0, clearInterval(tk), clearTimeout(Vk), Zk.disconnect(), Kk.clear();
+          for (const kk of Jk) kk.removeEventListener("resize", xk);
+          window.removeEventListener("orientationchange", xk), zk.abort();
+          const jk = Ik;
+          dk(Rk), "ended" !== Rk && (jk && (Ck.shown = {
+            why: Rk,
             at: performance.now()
-          }), ee(!0))
+          }), kk(!0))
         },
-        Ze = new WeakSet,
-        je = new WeakSet,
-        Ke = new Set,
-        ze = ee => {
-          ve.observe(ee, {
+        qk = new WeakSet,
+        nk = new WeakSet,
+        Kk = new Set,
+        ak = kk => {
+          Zk.observe(kk, {
             subtree: !0,
             childList: !0,
             characterData: !0,
@@ -360,107 +360,107 @@ export const modules = {
             attributeOldValue: !0
           })
         },
-        We = new WeakSet,
-        ke = new AbortController,
-        De = ee => {
-          if (Fe) return;
-          We.has(ee) || (We.add(ee), ee.addEventListener("load", (() => {
-            De(ee)
+        pk = new WeakSet,
+        zk = new AbortController,
+        Fk = kk => {
+          if (lk) return;
+          pk.has(kk) || (pk.add(kk), kk.addEventListener("load", (() => {
+            Fk(kk)
           }), {
-            signal: ke.signal
+            signal: zk.signal
           }));
-          let Pe = null;
+          let Rk = null;
           try {
-            Pe = ee.contentDocument
+            Rk = kk.contentDocument
           } catch {}
-          if (null !== Pe && !Ke.has(Pe)) {
-            Ke.add(Pe), ze(Pe);
-            for (const ee of Pe.querySelectorAll("iframe")) De(ee)
+          if (null !== Rk && !Kk.has(Rk)) {
+            Kk.add(Rk), ak(Rk);
+            for (const kk of Rk.querySelectorAll("iframe")) Fk(kk)
           }
         },
-        Je = ee => {
-          let Pe = !1;
-          for (const qe of ee) {
-            var Ne;
-            "characterData" === qe.type && te.test(null !== (Ne = qe.target.textContent) && void 0 !== Ne ? Ne : "") && (Pe = !0), "attributes" === qe.type && (null === qe.oldValue || qe.target.hasAttribute("autoplay") || Ze.add(qe.target));
-            for (const ee of qe.addedNodes) {
-              var Me;
-              if (te.test(null !== (Me = ee.textContent) && void 0 !== Me ? Me : "") && (Pe = !0), "IFRAME" === ee.nodeName) De(ee);
-              else if (ee.nodeType === Node.ELEMENT_NODE)
-                for (const Pe of ee.querySelectorAll("iframe")) De(Pe)
+        Hk = kk => {
+          let Rk = !1;
+          for (const Yk of kk) {
+            var jk;
+            "characterData" === Yk.type && Tk.test(null !== (jk = Yk.target.textContent) && void 0 !== jk ? jk : "") && (Rk = !0), "attributes" === Yk.type && (null === Yk.oldValue || Yk.target.hasAttribute("autoplay") || qk.add(Yk.target));
+            for (const kk of Yk.addedNodes) {
+              var rk;
+              if (Tk.test(null !== (rk = kk.textContent) && void 0 !== rk ? rk : "") && (Rk = !0), "IFRAME" === kk.nodeName) Fk(kk);
+              else if (kk.nodeType === Node.ELEMENT_NODE)
+                for (const Rk of kk.querySelectorAll("iframe")) Fk(Rk)
             }
           }
-          Pe && Se("clickToPlay")
+          Rk && Sk("clickToPlay")
         },
-        ve = new MutationObserver(Je);
-      ze(xe);
-      for (const Me of xe.querySelectorAll("iframe")) De(Me);
-      se++, xe.setAttribute(ye, "");
-      const pe = setInterval((() => {
-        if (Je(ve.takeRecords()), !Fe) {
-          for (const ee of xe.querySelectorAll("iframe")) De(ee);
-          if ((0, Me.e)(xe)) Se("frame");
+        Zk = new MutationObserver(Hk);
+      ak(Ak);
+      for (const rk of Ak.querySelectorAll("iframe")) Fk(rk);
+      yk++, Ak.setAttribute(Qk, "");
+      const tk = setInterval((() => {
+        if (Hk(Zk.takeRecords()), !lk) {
+          for (const kk of Ak.querySelectorAll("iframe")) Fk(kk);
+          if ((0, rk.d)(Ak)) Sk("frame");
           else
-            for (const ee of Le(xe))
-              if (ee.autoplay ? je.add(ee) : je.has(ee) && Ze.add(ee), me(ee) && (he(ee) || Ze.has(ee) && !ee.autoplay)) return void Se("video")
+            for (const kk of Ek(Ak))
+              if (kk.autoplay ? nk.add(kk) : nk.has(kk) && qk.add(kk), Gk(kk) && (Lk(kk) || qk.has(kk) && !kk.autoplay)) return void Sk("video")
         }
-      }), le);
-      let Ae = -1 / 0;
-      const ne = () => {
-          Ae = Date.now()
+      }), ck);
+      let Xk = -1 / 0;
+      const xk = () => {
+          Xk = Date.now()
         },
-        Ue = [window, ...window.visualViewport ? [window.visualViewport] : []];
-      for (const Me of Ue) Me.addEventListener("resize", ne);
-      window.addEventListener("orientationchange", ne);
-      const we = Date.now(),
-        Ee = we + Pe + Xe,
-        Te = () => {
-          const Pe = Ae + He - Date.now();
-          Pe > 0 && Date.now() < Ee ? oe = setTimeout(Te, Math.min(Pe, Ee - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-we)/1e3}s, letting it take clicks`), Ve("bound"), ee(!1))
+        Jk = [window, ...window.visualViewport ? [window.visualViewport] : []];
+      for (const rk of Jk) rk.addEventListener("resize", xk);
+      window.addEventListener("orientationchange", xk);
+      const Nk = Date.now(),
+        vk = Nk + Rk + Bk,
+        fk = () => {
+          const Rk = Xk + bk - Date.now();
+          Rk > 0 && Date.now() < vk ? ik = setTimeout(fk, Math.min(Rk, vk - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-Nk)/1e3}s, letting it take clicks`), dk("bound"), kk(!1))
         };
-      let oe = setTimeout(Te, Pe);
-      const ge = setTimeout((() => {
-        Se("ended")
-      }), Math.max(Pe, Ne));
+      let ik = setTimeout(fk, Rk);
+      const Vk = setTimeout((() => {
+        Sk("ended")
+      }), Math.max(Rk, jk));
       return () => {
-        Se("ended")
+        Sk("ended")
       }
     }
   },
-  7688: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => te,
-      i: () => ye,
-      l: () => Me
+  7652: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Tk,
+      h: () => Qk,
+      j: () => rk
     });
-    const Me = .05,
-      qe = .25;
+    const rk = .05,
+      Yk = .25;
 
-    function ye(ee, Pe) {
-      const Ne = Number.parseFloat(Pe.getComputedStyle(ee).opacity);
-      return Number.isNaN(Ne) ? 1 : Ne
+    function Qk(kk, Rk) {
+      const jk = Number.parseFloat(Rk.getComputedStyle(kk).opacity);
+      return Number.isNaN(jk) ? 1 : jk
     }
 
-    function Ye(ee, Pe, Ne) {
-      let Me = 1,
-        qe = ee;
-      for (; null !== qe;) Me *= ye(qe, Ne), qe = qe === Pe ? null : qe.parentElement;
-      return Me
+    function wk(kk, Rk, jk) {
+      let rk = 1,
+        Yk = kk;
+      for (; null !== Yk;) rk *= Qk(Yk, jk), Yk = Yk === Rk ? null : Yk.parentElement;
+      return rk
     }
 
-    function te(ee) {
-      const Pe = ee.ownerDocument.defaultView;
-      if (null === Pe) return !1;
-      const Ne = Pe.innerWidth * Pe.innerHeight * qe;
-      for (const qe of ee.querySelectorAll("iframe")) {
-        var ye;
-        if (!(qe.clientWidth * qe.clientHeight < Ne || !1 === (null === (ye = qe.checkVisibility) || void 0 === ye ? void 0 : ye.call(qe, {
+    function Tk(kk) {
+      const Rk = kk.ownerDocument.defaultView;
+      if (null === Rk) return !1;
+      const jk = Rk.innerWidth * Rk.innerHeight * Yk;
+      for (const Yk of kk.querySelectorAll("iframe")) {
+        var Qk;
+        if (!(Yk.clientWidth * Yk.clientHeight < jk || !1 === (null === (Qk = Yk.checkVisibility) || void 0 === Qk ? void 0 : Qk.call(Yk, {
             visibilityProperty: !0
-          }))) && Ye(qe, ee, Pe) >= Me) return !0
+          }))) && wk(Yk, kk, Rk) >= rk) return !0
       }
       return !1
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

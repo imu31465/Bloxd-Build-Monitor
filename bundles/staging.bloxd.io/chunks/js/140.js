@@ -1,29 +1,29 @@
 export const id = 140;
 export const ids = [140];
 export const modules = {
-  55146: ee => {
-    function Pe(ee) {
-      var Pe = new Error("Cannot find module '" + ee + "'");
-      throw Pe.code = "MODULE_NOT_FOUND", Pe
+  55394: kk => {
+    function Rk(kk) {
+      var Rk = new Error("Cannot find module '" + kk + "'");
+      throw Rk.code = "MODULE_NOT_FOUND", Rk
     }
-    Pe.keys = () => [], Pe.resolve = Pe, Pe.id = 55146, ee.exports = Pe
+    Rk.keys = () => [], Rk.resolve = Rk, Rk.id = 55394, kk.exports = Rk
   },
-  55221: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Me,
-      g: () => qe
+  55460: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => rk,
+      d: () => Yk
     });
-    const Me = "Sends one question to the AI",
-      qe = {
-        title: Me,
+    const rk = "Sends one question to the AI",
+      Yk = {
+        title: rk,
         "data-asks-ai": !0
       }
   },
-  55123: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Me
+  55367: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => rk
     });
-    const Me = String.raw`
+    const rk = String.raw`
 	/** The ID of the player running the code.
 	 *
 	 * Lobby code usually has nobody running it, so this is null.
@@ -4433,106 +4433,106 @@ type OtherEntitySettings = {
 		nameColour: "default" | "yellow" | "lime" | "green" | "aqua" | "cyan" | "blue" | "purple" | "pink" | "red" | "orange"
 	}`
   },
-  7932: (ee, Pe, Ne) => {
-    function Me(ee) {
+  7881: (kk, Rk, jk) => {
+    function rk(kk) {
       return {
-        notAfter: ee
+        notAfter: kk
       }
     }
-    Ne.d(Pe, {
-      d: () => le,
-      h: () => se,
-      l: () => te,
-      m: () => Me,
-      n: () => qe,
-      o: () => ye,
-      p: () => Ye,
-      r: () => Qe,
-      u: () => xe
+    jk.d(Rk, {
+      d: () => ck,
+      e: () => yk,
+      g: () => Tk,
+      i: () => rk,
+      k: () => Yk,
+      n: () => Qk,
+      q: () => wk,
+      s: () => Uk,
+      v: () => Ak
     });
-    const qe = Me("\\w$."),
-      ye = Me("\\w.,");
+    const Yk = rk("\\w$."),
+      Qk = rk("\\w.,");
 
-    function Ye(ee) {
-      return Pe => le(Pe, ee)
+    function wk(kk) {
+      return Rk => ck(Rk, kk)
     }
 
-    function te(ee) {
-      return Pe => !ee.test(Pe.input.slice(0, Pe.index))
+    function Tk(kk) {
+      return Rk => !kk.test(Rk.input.slice(0, Rk.index))
     }
 
-    function le(ee, Pe) {
-      return ee.index > 0 && new RegExp(`[${Pe}]`).test(ee.input[ee.index - 1])
+    function ck(kk, Rk) {
+      return kk.index > 0 && new RegExp(`[${Rk}]`).test(kk.input[kk.index - 1])
     }
 
-    function se(ee, Pe, Ne) {
-      return function(ee) {
-        return void 0 !== ee && "function" !== typeof ee
-      }(Ne) ? function(ee, Pe, Ne) {
-        const Me = Pe.flags.replace(/[gy]/g, ""),
-          qe = new RegExp(`[^${Ne}](?:${Pe.source})`, `${Me}g`),
-          ye = [],
-          Ye = Ne => {
-            const Me = Ne.index + Ne[0].length;
-            return ("" === Ne[0] ? Re(ee, Pe, Me) : Me) - 1
+    function yk(kk, Rk, jk) {
+      return function(kk) {
+        return void 0 !== kk && "function" !== typeof kk
+      }(jk) ? function(kk, Rk, jk) {
+        const rk = Rk.flags.replace(/[gy]/g, ""),
+          Yk = new RegExp(`[^${jk}](?:${Rk.source})`, `${rk}g`),
+          Qk = [],
+          wk = jk => {
+            const rk = jk.index + jk[0].length;
+            return ("" === jk[0] ? Ck(kk, Rk, rk) : rk) - 1
           },
-          te = new RegExp(`(?:${Pe.source})`, `${Me}y`).exec(ee);
-        if (te) {
-          if (ye.push(te), !Pe.global) return ye;
-          qe.lastIndex = Ye(te)
+          Tk = new RegExp(`(?:${Rk.source})`, `${rk}y`).exec(kk);
+        if (Tk) {
+          if (Qk.push(Tk), !Rk.global) return Qk;
+          Yk.lastIndex = wk(Tk)
         }
-        for (let le = qe.exec(ee); le; le = qe.exec(ee)) {
-          const Ne = Re(ee, Pe, le.index) - le.index;
-          if (le[0] = le[0].slice(Ne), le.index += Ne, ye.push(le), !Pe.global) break;
-          qe.lastIndex = Ye(le)
+        for (let ck = Yk.exec(kk); ck; ck = Yk.exec(kk)) {
+          const jk = Ck(kk, Rk, ck.index) - ck.index;
+          if (ck[0] = ck[0].slice(jk), ck.index += jk, Qk.push(ck), !Rk.global) break;
+          Yk.lastIndex = wk(ck)
         }
-        return ye
-      }(ee, Pe, Ne.notAfter) : function(ee, Pe, Ne) {
-        const Me = new RegExp(Pe.source, `${Pe.flags.replace(/[gy]/g,"")}g`),
-          qe = [];
-        for (let ye = Me.exec(ee); ye; ye = Me.exec(ee))
-          if (!Ne || Ne(ye)) {
-            if (qe.push(ye), !Pe.global) break;
-            "" === ye[0] && (Me.lastIndex = Re(ee, Pe, Me.lastIndex))
-          } else Me.lastIndex = Re(ee, Pe, ye.index);
-        return qe
-      }(ee, Pe, Ne)
+        return Qk
+      }(kk, Rk, jk.notAfter) : function(kk, Rk, jk) {
+        const rk = new RegExp(Rk.source, `${Rk.flags.replace(/[gy]/g,"")}g`),
+          Yk = [];
+        for (let Qk = rk.exec(kk); Qk; Qk = rk.exec(kk))
+          if (!jk || jk(Qk)) {
+            if (Yk.push(Qk), !Rk.global) break;
+            "" === Qk[0] && (rk.lastIndex = Ck(kk, Rk, rk.lastIndex))
+          } else rk.lastIndex = Ck(kk, Rk, Qk.index);
+        return Yk
+      }(kk, Rk, jk)
     }
 
-    function Qe(ee, Pe, Ne, Me) {
-      let qe = "",
-        ye = 0;
-      for (const Ye of se(ee, Pe, Ne)) qe += ee.slice(ye, Ye.index) + Me(Ye), ye = Ye.index + Ye[0].length;
-      return qe + ee.slice(ye)
+    function Uk(kk, Rk, jk, rk) {
+      let Yk = "",
+        Qk = 0;
+      for (const wk of yk(kk, Rk, jk)) Yk += kk.slice(Qk, wk.index) + rk(wk), Qk = wk.index + wk[0].length;
+      return Yk + kk.slice(Qk)
     }
 
-    function xe(ee, Pe, Ne) {
-      const Me = [];
-      let qe = 0;
-      for (const ye of se(ee, Pe, Ne)) Me.push(ee.slice(qe, ye.index)), qe = ye.index + ye[0].length;
-      return [...Me, ee.slice(qe)]
+    function Ak(kk, Rk, jk) {
+      const rk = [];
+      let Yk = 0;
+      for (const Qk of yk(kk, Rk, jk)) rk.push(kk.slice(Yk, Qk.index)), Yk = Qk.index + Qk[0].length;
+      return [...rk, kk.slice(Yk)]
     }
 
-    function Re(ee, Pe, Ne) {
-      var Me;
-      return Ne + (Pe.unicode && (null !== (Me = ee.codePointAt(Ne)) && void 0 !== Me ? Me : 0) > 65535 ? 2 : 1)
+    function Ck(kk, Rk, jk) {
+      var rk;
+      return jk + (Rk.unicode && (null !== (rk = kk.codePointAt(jk)) && void 0 !== rk ? rk : 0) > 65535 ? 2 : 1)
     }
   },
-  55200: ee => {
-    function Pe(ee) {
-      var Pe = new Error("Cannot find module '" + ee + "'");
-      throw Pe.code = "MODULE_NOT_FOUND", Pe
+  55439: kk => {
+    function Rk(kk) {
+      var Rk = new Error("Cannot find module '" + kk + "'");
+      throw Rk.code = "MODULE_NOT_FOUND", Rk
     }
-    Pe.keys = () => [], Pe.resolve = Pe, Pe.id = 55200, ee.exports = Pe
+    Rk.keys = () => [], Rk.resolve = Rk, Rk.id = 55439, kk.exports = Rk
   },
-  55144: () => {},
-  55189: () => {},
-  55169: () => {},
-  55207: () => {},
-  55180: () => {},
-  55177: () => {},
-  55160: () => {},
-  55192: () => {}
+  55390: () => {},
+  55429: () => {},
+  55413: () => {},
+  55446: () => {},
+  55421: () => {},
+  55417: () => {},
+  55406: () => {},
+  55437: () => {}
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

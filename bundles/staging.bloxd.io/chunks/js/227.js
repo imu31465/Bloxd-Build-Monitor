@@ -1,260 +1,260 @@
 export const id = 227;
 export const ids = [227];
 export const modules = {
-  38853: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => He
+  39044: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => bk
     });
-    Ne(38858);
-    var Me = Ne(1373),
-      qe = Ne.n(Me),
-      ye = Ne(64),
-      Ye = Ne(38851);
+    jk(39053);
+    var rk = jk(1383),
+      Yk = jk.n(rk),
+      Qk = jk(76),
+      wk = jk(39040);
 
-    function te(ee, Pe) {
-      return Math.max(1, Math.round(ee * Pe))
+    function Tk(kk, Rk) {
+      return Math.max(1, Math.round(kk * Rk))
     }
 
-    function le(ee, Pe) {
-      const Ne = Pe * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        Me = function(ee, Pe) {
-          if (ee.lines) return te(ee.lineThickness, Pe) % 2;
-          if (ee.dot) return te(ee.dotSize, Pe) % 2;
-          return se(ee, Pe) % 2
-        }(ee, Pe),
-        qe = Qe(ee.lineThickness * Ne, Me),
-        ye = te(ee.lineLength, Ne),
-        Ye = Math.round(ee.gap * Ne),
-        le = ee.outline > 0 ? te(ee.outline, Ne) : 0,
-        Re = [];
-      if (ee.lines && (Re.push({
-          x: qe + Ye,
+    function ck(kk, Rk) {
+      const jk = Rk * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        rk = function(kk, Rk) {
+          if (kk.lines) return Tk(kk.lineThickness, Rk) % 2;
+          if (kk.dot) return Tk(kk.dotSize, Rk) % 2;
+          return yk(kk, Rk) % 2
+        }(kk, Rk),
+        Yk = Uk(kk.lineThickness * jk, rk),
+        Qk = Tk(kk.lineLength, jk),
+        wk = Math.round(kk.gap * jk),
+        ck = kk.outline > 0 ? Tk(kk.outline, jk) : 0,
+        Ck = [];
+      if (kk.lines && (Ck.push({
+          x: Yk + wk,
           y: 0,
-          w: ye,
-          h: qe,
+          w: Qk,
+          h: Yk,
           arm: "right"
-        }), Re.push({
-          x: -Ye - ye,
+        }), Ck.push({
+          x: -wk - Qk,
           y: 0,
-          w: ye,
-          h: qe,
+          w: Qk,
+          h: Yk,
           arm: "left"
-        }), Re.push({
+        }), Ck.push({
           x: 0,
-          y: qe + Ye,
-          w: qe,
-          h: ye,
+          y: Yk + wk,
+          w: Yk,
+          h: Qk,
           arm: "down"
-        }), ee.tStyle || Re.push({
+        }), kk.tStyle || Ck.push({
           x: 0,
-          y: -Ye - ye,
-          w: qe,
-          h: ye,
+          y: -wk - Qk,
+          w: Yk,
+          h: Qk,
           arm: "up"
-        }), 0 === Ye && Re.push({
+        }), 0 === wk && Ck.push({
           x: 0,
           y: 0,
-          w: qe,
-          h: qe
-        })), ee.dot) {
-        const Pe = Qe(ee.dotSize * Ne, Me),
-          ye = ee.lines && 0 === Ye && ee.dotSize > ee.lineThickness ? Math.max(Pe, qe + 2) : Pe,
-          te = (qe - ye) / 2;
-        Re.push({
-          x: te,
-          y: te,
-          w: ye,
-          h: ye
+          w: Yk,
+          h: Yk
+        })), kk.dot) {
+        const Rk = Uk(kk.dotSize * jk, rk),
+          Qk = kk.lines && 0 === wk && kk.dotSize > kk.lineThickness ? Math.max(Rk, Yk + 2) : Rk,
+          Tk = (Yk - Qk) / 2;
+        Ck.push({
+          x: Tk,
+          y: Tk,
+          w: Qk,
+          h: Qk
         })
       }
-      const Le = Re.map((ee => ({
-        ...ee,
-        x: ee.x - le,
-        y: ee.y - le,
-        w: ee.w + 2 * le,
-        h: ee.h + 2 * le
+      const Ek = Ck.map((kk => ({
+        ...kk,
+        x: kk.x - ck,
+        y: kk.y - ck,
+        w: kk.w + 2 * ck,
+        h: kk.h + 2 * ck
       })));
-      let me = null,
-        he = null;
-      if (ee.circle) {
-        const Pe = te(ee.circleThickness, Ne),
-          ye = function(ee, Pe) {
-            return ee + (ee % 2 === Pe ? 0 : 1)
-          }(se(ee, Ne), Me),
-          Ye = (qe - ye) / 2;
-        me = xe(Ye, ye, Pe), le > 0 && (he = xe(Ye - le, ye + 2 * le, Pe + 2 * le))
+      let Gk = null,
+        Lk = null;
+      if (kk.circle) {
+        const Rk = Tk(kk.circleThickness, jk),
+          Qk = function(kk, Rk) {
+            return kk + (kk % 2 === Rk ? 0 : 1)
+          }(yk(kk, jk), rk),
+          wk = (Yk - Qk) / 2;
+        Gk = Ak(wk, Qk, Rk), ck > 0 && (Lk = Ak(wk - ck, Qk + 2 * ck, Rk + 2 * ck))
       }
       return {
-        cell: qe,
-        fills: Re,
-        outlines: le > 0 ? Le : [],
-        ring: me,
-        ringOutline: he
+        cell: Yk,
+        fills: Ck,
+        outlines: ck > 0 ? Ek : [],
+        ring: Gk,
+        ringOutline: Lk
       }
     }
 
-    function se(ee, Pe) {
-      return Math.round(ee.circleRadius * Pe * 2 + te(ee.circleThickness, Pe))
+    function yk(kk, Rk) {
+      return Math.round(kk.circleRadius * Rk * 2 + Tk(kk.circleThickness, Rk))
     }
 
-    function Qe(ee, Pe) {
-      return Math.max(2 - Pe, 2 * Math.round((ee - Pe) / 2) + Pe)
+    function Uk(kk, Rk) {
+      return Math.max(2 - Rk, 2 * Math.round((kk - Rk) / 2) + Rk)
     }
 
-    function xe(ee, Pe, Ne) {
-      const Me = 2 * Ne >= Pe - 1;
+    function Ak(kk, Rk, jk) {
+      const rk = 2 * jk >= Rk - 1;
       return {
-        x: ee,
-        y: ee,
-        size: Pe,
-        border: Math.min(Ne, Math.floor(Pe / 2)),
-        filled: Me
+        x: kk,
+        y: kk,
+        size: Rk,
+        border: Math.min(jk, Math.floor(Rk / 2)),
+        filled: rk
       }
     }
-    var Re = Ne(1411);
-    const Le = 1.4,
-      me = .999,
-      he = .001;
+    var Ck = jk(1413);
+    const Ek = 1.4,
+      Gk = .999,
+      Lk = .001;
 
-    function ue(ee) {
-      return String(ee ? me : he)
+    function Dk(kk) {
+      return String(kk ? Gk : Lk)
     }
 
-    function He(ee) {
-      return "classic" === ee.settings.style ? (0, Re.jsx)(Ve, {
-        ...ee
-      }) : (0, Re.jsx)(We, {
-        ...ee
+    function bk(kk) {
+      return "classic" === kk.settings.style ? (0, Ck.jsx)(dk, {
+        ...kk
+      }) : (0, Ck.jsx)(pk, {
+        ...kk
       })
     }
-    const Xe = .125;
+    const Bk = .125;
 
-    function de(ee, Pe) {
-      const Ne = {};
-      if (ee.color !== Ye.f.color && (Ne.color = (0, Ye.m)(ee.color)), ee.opacity !== Ye.f.opacity && (Ne.opacity = ee.opacity / 100), ee.outline !== Ye.f.outline || ee.outlineColor !== Ye.f.outlineColor) {
-        const Pe = ee.outline,
-          Me = (0, Ye.m)(ee.outlineColor);
-        Ne.textShadow = Pe > 0 ? `-${Pe}px 0 ${Me}, 0 ${Pe}px ${Me}, ${Pe}px 0 ${Me}, 0 -${Pe}px ${Me}` : "none"
+    function Ik(kk, Rk) {
+      const jk = {};
+      if (kk.color !== wk.f.color && (jk.color = (0, wk.k)(kk.color)), kk.opacity !== wk.f.opacity && (jk.opacity = kk.opacity / 100), kk.outline !== wk.f.outline || kk.outlineColor !== wk.f.outlineColor) {
+        const Rk = kk.outline,
+          rk = (0, wk.k)(kk.outlineColor);
+        jk.textShadow = Rk > 0 ? `-${Rk}px 0 ${rk}, 0 ${Rk}px ${rk}, ${Rk}px 0 ${rk}, 0 -${Rk}px ${rk}` : "none"
       }
-      if (ee.size !== Ye.f.size) {
-        const Me = ee.size / 100;
-        Ne.fontSize = Pe ? `calc(max(1.3rem, 18px) * ${Me})` : `calc(1.3rem * ${Me})`, Ne.marginTop = `-${Xe}em`, Ne.transformOrigin = `50% calc(50% + ${Xe}em)`
+      if (kk.size !== wk.f.size) {
+        const rk = kk.size / 100;
+        jk.fontSize = Rk ? `calc(max(1.3rem, 18px) * ${rk})` : `calc(1.3rem * ${rk})`, jk.marginTop = `-${Bk}em`, jk.transformOrigin = `50% calc(50% + ${Bk}em)`
       }
-      return Ne
+      return jk
     }
 
-    function Ve(ee) {
+    function dk(kk) {
       let {
-        settings: Pe,
-        touch: Ne,
-        inPreview: Me,
-        inEditor: Ye,
-        pressed: te = !1,
-        pressRef: le
-      } = ee;
-      const se = (0, ye.useRef)(null),
-        Qe = (0, ye.useRef)(null),
-        xe = void 0 !== le && Pe.growOnClick;
-      (0, ye.useLayoutEffect)((() => {
-        if (le && xe) return le.current = ee => {
-          se.current && Qe.current && (se.current.style.opacity = ue(!ee), Qe.current.style.opacity = ue(ee))
+        settings: Rk,
+        touch: jk,
+        inPreview: rk,
+        inEditor: wk,
+        pressed: Tk = !1,
+        pressRef: ck
+      } = kk;
+      const yk = (0, Qk.useRef)(null),
+        Uk = (0, Qk.useRef)(null),
+        Ak = void 0 !== ck && Rk.growOnClick;
+      (0, Qk.useLayoutEffect)((() => {
+        if (ck && Ak) return ck.current = kk => {
+          yk.current && Uk.current && (yk.current.style.opacity = Dk(!kk), Uk.current.style.opacity = Dk(kk))
         }, () => {
-          le.current = null
+          ck.current = null
         }
-      }), [le, xe]);
-      const me = ee => (0, Re.jsx)("div", {
-        className: qe()("Crosshair", {
-          Touch: Ne,
-          CrosshairInPreview: Me,
-          CrosshairInEditor: Ye || Me
+      }), [ck, Ak]);
+      const Gk = kk => (0, Ck.jsx)("div", {
+        className: Yk()("Crosshair", {
+          Touch: jk,
+          CrosshairInPreview: rk,
+          CrosshairInEditor: wk || rk
         }),
         style: {
-          transform: ee ? `scale(${Le})` : "scale(1)",
-          ...de(Pe, Ne)
+          transform: kk ? `scale(${Ek})` : "scale(1)",
+          ...Ik(Rk, jk)
         },
         children: "+"
       });
-      return xe ? (0, Re.jsxs)(Re.Fragment, {
-        children: [(0, Re.jsx)("div", {
+      return Ak ? (0, Ck.jsxs)(Ck.Fragment, {
+        children: [(0, Ck.jsx)("div", {
           className: "CrosshairPressSwap",
-          ref: se,
+          ref: yk,
           style: {
-            opacity: ue(!te)
+            opacity: Dk(!Tk)
           },
-          children: me(!1)
-        }), (0, Re.jsx)("div", {
+          children: Gk(!1)
+        }), (0, Ck.jsx)("div", {
           className: "CrosshairPressSwap",
-          ref: Qe,
+          ref: Uk,
           style: {
-            opacity: ue(te)
+            opacity: Dk(Tk)
           },
-          children: me(!0)
+          children: Gk(!0)
         })]
-      }) : me(te && Pe.growOnClick)
+      }) : Gk(Tk && Rk.growOnClick)
     }
 
-    function Fe(ee, Pe) {
-      return ee / Pe + "px"
+    function lk(kk, Rk) {
+      return kk / Rk + "px"
     }
 
-    function Se(ee, Pe, Ne, Me) {
+    function Sk(kk, Rk, jk, rk) {
       return {
-        ...Ke(ee, Pe, Ne),
-        width: Fe(ee.w, Ne),
-        height: Fe(ee.h, Ne),
-        background: Me
+        ...Kk(kk, Rk, jk),
+        width: lk(kk.w, jk),
+        height: lk(kk.h, jk),
+        background: rk
       }
     }
 
-    function Ze(ee, Pe, Ne) {
+    function qk(kk, Rk, jk) {
       return {
-        left: Fe(ee.x, Pe),
-        top: Fe(ee.y, Pe),
-        width: Fe(ee.size, Pe),
-        height: Fe(ee.size, Pe),
-        borderWidth: Fe(ee.border, Pe),
-        borderColor: Ne,
-        background: ee.filled ? Ne : void 0
+        left: lk(kk.x, Rk),
+        top: lk(kk.y, Rk),
+        width: lk(kk.size, Rk),
+        height: lk(kk.size, Rk),
+        borderWidth: lk(kk.border, Rk),
+        borderColor: jk,
+        background: kk.filled ? jk : void 0
       }
     }
-    const je = {
+    const nk = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function Ke(ee, Pe, Ne) {
-      const [Me, qe] = ee.arm ? je[ee.arm] : [0, 0], ye = Math.round(Pe * Ne);
+    function Kk(kk, Rk, jk) {
+      const [rk, Yk] = kk.arm ? nk[kk.arm] : [0, 0], Qk = Math.round(Rk * jk);
       return {
-        left: Fe(ee.x + Me * ye, Ne),
-        top: Fe(ee.y + qe * ye, Ne)
+        left: lk(kk.x + rk * Qk, jk),
+        top: lk(kk.y + Yk * Qk, jk)
       }
     }
 
-    function ze(ee) {
-      return ee.arm ? {
-        "data-arm": ee.arm,
-        "data-x": ee.x,
-        "data-y": ee.y
+    function ak(kk) {
+      return kk.arm ? {
+        "data-arm": kk.arm,
+        "data-x": kk.x,
+        "data-y": kk.y
       } : {}
     }
 
-    function We(ee) {
+    function pk(kk) {
       let {
-        settings: Pe,
-        inPreview: Ne,
-        inEditor: Me,
-        pressed: te = !1,
-        spread: se,
-        spreadRef: Qe
-      } = ee;
-      const xe = (0, ye.useRef)(null),
+        settings: Rk,
+        inPreview: jk,
+        inEditor: rk,
+        pressed: Tk = !1,
+        spread: yk,
+        spreadRef: Uk
+      } = kk;
+      const Ak = (0, Qk.useRef)(null),
         {
-          box: me,
-          dpr: he
-        } = function(ee) {
-          const [Pe, Ne] = (0, ye.useState)({
+          box: Gk,
+          dpr: Lk
+        } = function(kk) {
+          const [Rk, jk] = (0, Qk.useState)({
             box: {
               left: 0,
               top: 0,
@@ -263,200 +263,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, ye.useLayoutEffect)((() => {
-            const Pe = ee.current;
-            if (!Pe) return;
-            const Me = () => {
-              const ee = Pe.getBoundingClientRect(),
-                Me = window.devicePixelRatio || 1;
-              Ne((Pe => Pe.dpr === Me && Pe.box.left === ee.left && Pe.box.top === ee.top && Pe.box.width === ee.width && Pe.box.height === ee.height ? Pe : {
+          return (0, Qk.useLayoutEffect)((() => {
+            const Rk = kk.current;
+            if (!Rk) return;
+            const rk = () => {
+              const kk = Rk.getBoundingClientRect(),
+                rk = window.devicePixelRatio || 1;
+              jk((Rk => Rk.dpr === rk && Rk.box.left === kk.left && Rk.box.top === kk.top && Rk.box.width === kk.width && Rk.box.height === kk.height ? Rk : {
                 box: {
-                  left: ee.left,
-                  top: ee.top,
-                  width: ee.width,
-                  height: ee.height
+                  left: kk.left,
+                  top: kk.top,
+                  width: kk.width,
+                  height: kk.height
                 },
-                dpr: Me
+                dpr: rk
               }))
             };
-            Me();
-            const qe = new ResizeObserver(Me);
-            return qe.observe(Pe), window.addEventListener("resize", Me), window.addEventListener("scroll", Me, !0), () => {
-              qe.disconnect(), window.removeEventListener("resize", Me), window.removeEventListener("scroll", Me, !0)
+            rk();
+            const Yk = new ResizeObserver(rk);
+            return Yk.observe(Rk), window.addEventListener("resize", rk), window.addEventListener("scroll", rk, !0), () => {
+              Yk.disconnect(), window.removeEventListener("resize", rk), window.removeEventListener("scroll", rk, !0)
             }
-          }), [ee]), Pe
-        }(xe),
-        ue = (0, ye.useRef)(he);
-      ue.current = he;
-      const He = le(Pe, he, te && Pe.growOnClick ? Le : 1),
-        Xe = function(ee, Pe, Ne) {
-          const Me = Math.round((ee.left + ee.width / 2) * Ne - Pe / 2),
-            qe = Math.round((ee.top + ee.height / 2) * Ne - Pe / 2);
+          }), [kk]), Rk
+        }(Ak),
+        Dk = (0, Qk.useRef)(Lk);
+      Dk.current = Lk;
+      const bk = ck(Rk, Lk, Tk && Rk.growOnClick ? Ek : 1),
+        Bk = function(kk, Rk, jk) {
+          const rk = Math.round((kk.left + kk.width / 2) * jk - Rk / 2),
+            Yk = Math.round((kk.top + kk.height / 2) * jk - Rk / 2);
           return {
-            x: Me / Ne - ee.left,
-            y: qe / Ne - ee.top
+            x: rk / jk - kk.left,
+            y: Yk / jk - kk.top
           }
-        }(me, He.cell, he),
-        de = (0, Ye.m)(Pe.color),
-        Ve = (0, Ye.m)(Pe.outlineColor),
-        Fe = (0, ye.useRef)(0);
-      (0, ye.useLayoutEffect)((() => {
-        if (Qe) return Qe.current = ee => {
-          var Pe;
-          Fe.current = ee, null === (Pe = xe.current) || void 0 === Pe || Pe.querySelectorAll("[data-arm]").forEach((Pe => {
-            Object.assign(Pe.style, Ke(function(ee) {
+        }(Gk, bk.cell, Lk),
+        Ik = (0, wk.k)(Rk.color),
+        dk = (0, wk.k)(Rk.outlineColor),
+        lk = (0, Qk.useRef)(0);
+      (0, Qk.useLayoutEffect)((() => {
+        if (Uk) return Uk.current = kk => {
+          var Rk;
+          lk.current = kk, null === (Rk = Ak.current) || void 0 === Rk || Rk.querySelectorAll("[data-arm]").forEach((Rk => {
+            Object.assign(Rk.style, Kk(function(kk) {
               return {
-                x: Number(ee.dataset.x),
-                y: Number(ee.dataset.y),
-                arm: ee.dataset.arm
+                x: Number(kk.dataset.x),
+                y: Number(kk.dataset.y),
+                arm: kk.dataset.arm
               }
-            }(Pe), ee, ue.current))
+            }(Rk), kk, Dk.current))
           }))
         }, () => {
-          Qe.current = null
+          Uk.current = null
         }
-      }), [Qe]);
-      const je = null !== se && void 0 !== se ? se : Fe.current;
-      return (0, Re.jsx)("div", {
-        ref: xe,
-        className: qe()("CrosshairShapes", {
-          CrosshairInPreview: Ne,
-          CrosshairInEditor: Me || Ne,
-          CrosshairSpreads: void 0 !== Qe
+      }), [Uk]);
+      const nk = null !== yk && void 0 !== yk ? yk : lk.current;
+      return (0, Ck.jsx)("div", {
+        ref: Ak,
+        className: Yk()("CrosshairShapes", {
+          CrosshairInPreview: jk,
+          CrosshairInEditor: rk || jk,
+          CrosshairSpreads: void 0 !== Uk
         }),
-        children: (0, Re.jsx)("div", {
+        children: (0, Ck.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: Xe.x,
-            top: Xe.y,
-            opacity: Pe.opacity / 100
+            left: Bk.x,
+            top: Bk.y,
+            opacity: Rk.opacity / 100
           },
-          children: (0, Re.jsxs)("div", {
+          children: (0, Ck.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [He.ringOutline && (0, Re.jsx)("div", {
+            children: [bk.ringOutline && (0, Ck.jsx)("div", {
               className: "CrosshairRing",
-              style: Ze(He.ringOutline, he, Ve)
-            }), He.outlines.map(((ee, Pe) => (0, Re.jsx)("div", {
+              style: qk(bk.ringOutline, Lk, dk)
+            }), bk.outlines.map(((kk, Rk) => (0, Ck.jsx)("div", {
               className: "CrosshairPart",
-              ...ze(ee),
-              style: Se(ee, je, he, Ve)
-            }, `o${Pe}`))), He.ring && (0, Re.jsx)("div", {
+              ...ak(kk),
+              style: Sk(kk, nk, Lk, dk)
+            }, `o${Rk}`))), bk.ring && (0, Ck.jsx)("div", {
               className: "CrosshairRing",
-              style: Ze(He.ring, he, de)
-            }), He.fills.map(((ee, Pe) => (0, Re.jsx)("div", {
+              style: qk(bk.ring, Lk, Ik)
+            }), bk.fills.map(((kk, Rk) => (0, Ck.jsx)("div", {
               className: "CrosshairPart",
-              ...ze(ee),
-              style: Se(ee, je, he, de)
-            }, `f${Pe}`)))]
+              ...ak(kk),
+              style: Sk(kk, nk, Lk, Ik)
+            }, `f${Rk}`)))]
           })
         })
       })
     }
   },
-  38867: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Qe,
-      e: () => ue,
-      f: () => he
+  39059: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => Uk,
+      f: () => Dk,
+      i: () => Lk
     });
-    var Me = Ne(38851);
-    const qe = "XH1-",
-      ye = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      Ye = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      te = ["color", "outlineColor"],
-      le = 1 + 3 * te.length + Ye.length + 1,
-      se = Math.ceil(8 * le / Math.log2(62)),
-      Qe = qe.length + se;
+    var rk = jk(39040);
+    const Yk = "XH1-",
+      Qk = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      wk = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      Tk = ["color", "outlineColor"],
+      ck = 1 + 3 * Tk.length + wk.length + 1,
+      yk = Math.ceil(8 * ck / Math.log2(62)),
+      Uk = Yk.length + yk;
 
-    function xe(ee) {
-      let Pe = 90;
-      for (const Ne of ee) Pe = 31 * Pe + Ne & 255;
-      return Pe
+    function Ak(kk) {
+      let Rk = 90;
+      for (const jk of kk) Rk = 31 * Rk + jk & 255;
+      return Rk
     }
-    const Re = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      Le = BigInt(Re.length);
+    const Ck = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      Ek = BigInt(Ck.length);
 
-    function me(ee, Pe) {
-      let Ne = 0n;
-      for (const qe of ee) {
-        const ee = Re.indexOf(qe);
-        if (ee < 0) return null;
-        Ne = Ne * Le + BigInt(ee)
+    function Gk(kk, Rk) {
+      let jk = 0n;
+      for (const Yk of kk) {
+        const kk = Ck.indexOf(Yk);
+        if (kk < 0) return null;
+        jk = jk * Ek + BigInt(kk)
       }
-      if (Ne >> BigInt(8 * Pe) !== 0n) return null;
-      const Me = [];
-      for (let qe = 0; qe < Pe; qe++) Me.unshift(Number(0xffn & Ne)), Ne >>= 8n;
-      return Me
+      if (jk >> BigInt(8 * Rk) !== 0n) return null;
+      const rk = [];
+      for (let Yk = 0; Yk < Rk; Yk++) rk.unshift(Number(0xffn & jk)), jk >>= 8n;
+      return rk
     }
 
-    function he(ee) {
-      let Pe = "shapes" === ee.style ? 1 : 0;
-      ye.forEach(((Ne, Me) => {
-        ee[Ne] && (Pe |= 1 << Me + 1)
+    function Lk(kk) {
+      let Rk = "shapes" === kk.style ? 1 : 0;
+      Qk.forEach(((jk, rk) => {
+        kk[jk] && (Rk |= 1 << rk + 1)
       }));
-      const Ne = [Pe];
-      for (const qe of te) {
-        const Pe = (0, Me.j)(qe, ee[qe]);
-        Ne.push(Pe >> 16 & 255, Pe >> 8 & 255, 255 & Pe)
+      const jk = [Rk];
+      for (const Yk of Tk) {
+        const Rk = (0, rk.h)(Yk, kk[Yk]);
+        jk.push(Rk >> 16 & 255, Rk >> 8 & 255, 255 & Rk)
       }
-      for (const qe of Ye) {
+      for (const Yk of wk) {
         const {
-          min: Pe,
-          step: ye
-        } = Me.c[qe];
-        Ne.push(Math.round(((0, Me.j)(qe, ee[qe]) - Pe) / ye))
+          min: Rk,
+          step: Qk
+        } = rk.b[Yk];
+        jk.push(Math.round(((0, rk.h)(Yk, kk[Yk]) - Rk) / Qk))
       }
-      return Ne.push(xe(Ne)), qe + function(ee, Pe) {
-        let Ne = 0n;
-        for (const qe of ee) Ne = Ne << 8n | BigInt(qe);
-        let Me = "";
-        for (let qe = 0; qe < Pe; qe++) Me = Re[Number(Ne % Le)] + Me, Ne /= Le;
-        return Me
-      }(Ne, se)
+      return jk.push(Ak(jk)), Yk + function(kk, Rk) {
+        let jk = 0n;
+        for (const Yk of kk) jk = jk << 8n | BigInt(Yk);
+        let rk = "";
+        for (let Yk = 0; Yk < Rk; Yk++) rk = Ck[Number(jk % Ek)] + rk, jk /= Ek;
+        return rk
+      }(jk, yk)
     }
 
-    function ue(ee) {
-      for (const Pe of ee.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${se}})`, "gi"))) {
-        const ee = He(me(Pe[1], le));
-        if (ee) return ee
+    function Dk(kk) {
+      for (const Rk of kk.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${yk}})`, "gi"))) {
+        const kk = bk(Gk(Rk[1], ck));
+        if (kk) return kk
       }
       return null
     }
 
-    function He(ee) {
-      if (!ee || ee.length !== le || xe(ee.slice(0, -1)) !== ee[ee.length - 1]) return null;
-      const Pe = ee[0],
-        Ne = {
-          ...Me.f,
-          style: 1 & Pe ? "shapes" : "classic"
+    function bk(kk) {
+      if (!kk || kk.length !== ck || Ak(kk.slice(0, -1)) !== kk[kk.length - 1]) return null;
+      const Rk = kk[0],
+        jk = {
+          ...rk.f,
+          style: 1 & Rk ? "shapes" : "classic"
         };
-      ye.forEach(((ee, Me) => {
-        Ne[ee] = 0 !== (Pe & 1 << Me + 1)
+      Qk.forEach(((kk, rk) => {
+        jk[kk] = 0 !== (Rk & 1 << rk + 1)
       }));
-      let qe = 1;
-      for (const Me of te) Ne[Me] = ee[qe] << 16 | ee[qe + 1] << 8 | ee[qe + 2], qe += 3;
-      for (const ye of Ye) {
+      let Yk = 1;
+      for (const rk of Tk) jk[rk] = kk[Yk] << 16 | kk[Yk + 1] << 8 | kk[Yk + 2], Yk += 3;
+      for (const Qk of wk) {
         const {
-          min: Pe,
-          step: Ye
-        } = Me.c[ye];
-        Ne[ye] = (0, Me.j)(ye, Pe + ee[qe] * Ye), qe++
+          min: Rk,
+          step: wk
+        } = rk.b[Qk];
+        jk[Qk] = (0, rk.h)(Qk, Rk + kk[Yk] * wk), Yk++
       }
-      return Ne
+      return jk
     }
   },
-  38851: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => Me,
-      f: () => qe,
-      j: () => ye,
-      m: () => se,
-      q: () => le,
-      r: () => Qe,
-      v: () => te,
-      z: () => Ye
+  39040: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => rk,
+      f: () => Yk,
+      h: () => Qk,
+      k: () => yk,
+      m: () => ck,
+      o: () => Uk,
+      s: () => Tk,
+      v: () => wk
     });
-    const Me = {
+    const rk = {
         opacity: {
           min: 5,
           max: 100,
@@ -513,7 +513,7 @@ export const modules = {
           step: 1
         }
       },
-      qe = Object.freeze({
+      Yk = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -534,167 +534,167 @@ export const modules = {
         forGuns: !1
       });
 
-    function ye(ee, Pe) {
-      var Ne;
+    function Qk(kk, Rk) {
+      var jk;
       const {
-        min: ye,
-        max: Ye,
-        step: te
-      } = Me[ee];
-      if (!Number.isFinite(Pe)) return qe[ee];
-      const le = (null !== (Ne = String(te).split(".")[1]) && void 0 !== Ne ? Ne : "").length,
-        se = Number((Math.round(Pe / te) * te).toFixed(le));
-      return Math.min(Ye, Math.max(ye, se))
+        min: Qk,
+        max: wk,
+        step: Tk
+      } = rk[kk];
+      if (!Number.isFinite(Rk)) return Yk[kk];
+      const ck = (null !== (jk = String(Tk).split(".")[1]) && void 0 !== jk ? jk : "").length,
+        yk = Number((Math.round(Rk / Tk) * Tk).toFixed(ck));
+      return Math.min(wk, Math.max(Qk, yk))
     }
 
-    function Ye(ee, Pe, Ne) {
-      const Me = "number" === typeof Ne ? ye(Pe, Ne) : Ne;
+    function wk(kk, Rk, jk) {
+      const rk = "number" === typeof jk ? Qk(Rk, jk) : jk;
       return {
-        ...ee,
-        [Pe]: Me
+        ...kk,
+        [Rk]: rk
       }
     }
 
-    function te(ee, Pe) {
-      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(qe).every((Me => Ne.includes(Me) || ee[Me] === Pe[Me]))
+    function Tk(kk, Rk) {
+      let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(Yk).every((rk => jk.includes(rk) || kk[rk] === Rk[rk]))
     }
 
-    function le(ee) {
-      return te(ee, qe)
+    function ck(kk) {
+      return Tk(kk, Yk)
     }
 
-    function se(ee) {
-      return `#${ee.toString(16).padStart(6,"0")}`
+    function yk(kk) {
+      return `#${kk.toString(16).padStart(6,"0")}`
     }
 
-    function Qe(ee) {
-      const Pe = /^#?([0-9a-f]{6})$/i.exec(ee.trim());
-      return Pe ? parseInt(Pe[1], 16) : null
+    function Uk(kk) {
+      const Rk = /^#?([0-9a-f]{6})$/i.exec(kk.trim());
+      return Rk ? parseInt(Rk[1], 16) : null
     }
   },
-  38871: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Qe,
-      g: () => xe,
-      i: () => Re,
-      l: () => Le
+  39064: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => Uk,
+      d: () => Ak,
+      h: () => Ck,
+      k: () => Ek
     });
-    var Me = Ne(64),
-      qe = Ne(37),
-      ye = Ne(38867),
-      Ye = Ne(38851);
-    const te = "crosshairCode";
-    let le = null;
-    const se = new Set;
+    var rk = jk(76),
+      Yk = jk(39),
+      Qk = jk(39059),
+      wk = jk(39040);
+    const Tk = "crosshairCode";
+    let ck = null;
+    const yk = new Set;
 
-    function Qe() {
-      if (null === le) {
-        var ee;
-        const Pe = qe.k.getItem(te);
-        le = null !== (ee = "string" === typeof Pe ? (0, ye.e)(Pe) : null) && void 0 !== ee ? ee : Ye.f
+    function Uk() {
+      if (null === ck) {
+        var kk;
+        const Rk = Yk.k.getItem(Tk);
+        ck = null !== (kk = "string" === typeof Rk ? (0, Qk.f)(Rk) : null) && void 0 !== kk ? kk : wk.f
       }
-      return le
+      return ck
     }
 
-    function xe(ee) {
-      le = ee, (0, Ye.q)(ee) ? qe.k.removeItem(te) : qe.k.setItem(te, (0, ye.f)(ee));
-      for (const Pe of se) Pe()
+    function Ak(kk) {
+      ck = kk, (0, wk.m)(kk) ? Yk.k.removeItem(Tk) : Yk.k.setItem(Tk, (0, Qk.i)(kk));
+      for (const Rk of yk) Rk()
     }
 
-    function Re(ee) {
-      return se.add(ee), () => {
-        se.delete(ee)
+    function Ck(kk) {
+      return yk.add(kk), () => {
+        yk.delete(kk)
       }
     }
 
-    function Le() {
-      const [ee, Pe] = (0, Me.useState)(Qe);
-      return (0, Me.useEffect)((() => {
-        const ee = () => {
-          Pe(Qe())
+    function Ek() {
+      const [kk, Rk] = (0, rk.useState)(Uk);
+      return (0, rk.useEffect)((() => {
+        const kk = () => {
+          Rk(Uk())
         };
-        return ee(), Re(ee)
-      }), []), ee
+        return kk(), Ck(kk)
+      }), []), kk
     }
   },
-  38968: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => se,
-      d: () => le,
-      g: () => te
+  39153: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => yk,
+      e: () => ck,
+      i: () => Tk
     });
-    var Me = Ne(141);
-    const qe = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}');
-    let ye = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
-      Ye = qe;
+    var rk = jk(163);
+    const Yk = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}');
+    let Qk = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
+      wk = Yk;
     new Map, new Map, new Map;
 
-    function te(ee) {
-      var Pe;
-      return null !== (Pe = (0, Me.e)(ye, ee)) && void 0 !== Pe ? Pe : null
+    function Tk(kk) {
+      var Rk;
+      return null !== (Rk = (0, rk.b)(Qk, kk)) && void 0 !== Rk ? Rk : null
     }
 
-    function le(ee) {
-      var Pe;
-      return null !== (Pe = (0, Me.e)(Ye, ee)) && void 0 !== Pe ? Pe : null
+    function ck(kk) {
+      var Rk;
+      return null !== (Rk = (0, rk.b)(wk, kk)) && void 0 !== Rk ? Rk : null
     }
 
-    function se(ee, Pe) {
-      const Ne = ee[Pe];
-      return void 0 === Ne || null === ("pet" === Pe ? te(Ne) : le(Ne)) ? null : Ne
+    function yk(kk, Rk) {
+      const jk = kk[Rk];
+      return void 0 === jk || null === ("pet" === Rk ? Tk(jk) : ck(jk)) ? null : jk
     }
   },
-  38843: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => ye,
-      g: () => qe
+  39035: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Qk,
+      g: () => Yk
     });
-    var Me = Ne(23);
+    var rk = jk(21);
 
-    function qe(ee, Pe) {
-      return ee && !Pe
+    function Yk(kk, Rk) {
+      return kk && !Rk
     }
 
-    function ye() {
-      return qe(Me.d.get("isTouchScreen"), Me.d.get("clientEscMenuOptions").touchActionButtons)
+    function Qk() {
+      return Yk(rk.c.get("isTouchScreen"), rk.c.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  12884: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => qe,
-      d: () => Ye,
-      e: () => te,
-      h: () => le
+  12784: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Yk,
+      e: () => wk,
+      g: () => Tk,
+      h: () => ck
     });
-    var Me = Ne(29);
-    const qe = "touchSprintChanged";
-    let ye = !0;
+    var rk = jk(29);
+    const Yk = "touchSprintChanged";
+    let Qk = !0;
 
-    function Ye() {
-      return ye
+    function wk() {
+      return Qk
     }
 
-    function te(ee) {
-      ee !== ye && (ye = ee, Me.l.Dx(qe, ee))
+    function Tk(kk) {
+      kk !== Qk && (Qk = kk, rk.l.EA(Yk, kk))
     }
 
-    function le(ee, Pe) {
-      return null !== ee && null !== Pe && ee > Pe
+    function ck(kk, Rk) {
+      return null !== kk && null !== Rk && kk > Rk
     }
   },
-  38976: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => ye
+  39156: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Qk
     });
-    var Me = Ne(141);
-    const qe = JSON.parse('{"cherry_ponytail":{"frameMs":142.85714285714286,"frames":11,"glow":false,"rows":16},"infernal_attachables":{"frameMs":50,"frames":12,"glow":true,"rows":16},"infernal_wings":{"frameMs":50,"frames":12,"glow":true,"rows":16},"rin_attachables":{"frameMs":50,"frames":16,"glow":true,"rows":16}}');
+    var rk = jk(163);
+    const Yk = JSON.parse('{"cherry_ponytail":{"frameMs":142.85714285714286,"frames":11,"glow":false,"rows":16},"infernal_attachables":{"frameMs":50,"frames":12,"glow":true,"rows":16},"infernal_wings":{"frameMs":50,"frames":12,"glow":true,"rows":16},"rin_attachables":{"frameMs":50,"frames":16,"glow":true,"rows":16}}');
 
-    function ye(ee) {
-      return (0, Me.e)(qe, ee)
+    function Qk(kk) {
+      return (0, rk.b)(Yk, kk)
     }
   },
-  38858: () => {}
+  39053: () => {}
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

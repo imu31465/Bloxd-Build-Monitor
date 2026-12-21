@@ -1,92 +1,92 @@
 export const id = 275;
 export const ids = [275];
 export const modules = {
-  38443: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => Qe,
-      i: () => Re,
-      k: () => xe
+  38645: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      d: () => Uk,
+      e: () => Ck,
+      g: () => Ak
     });
-    var Me = Ne(4456);
+    var rk = jk(4490);
 
-    function qe(ee) {
-      return Number.isInteger(ee) && ee > 0 && ee <= Me.v
+    function Yk(kk) {
+      return Number.isInteger(kk) && kk > 0 && kk <= rk.n
     }
 
-    function ye(ee, Pe, Ne, ye) {
-      const le = (0, Me.zb)(Pe);
-      return void 0 === Pe.reward || ye && qe(Pe.reward) || le.push(`reward must be an integer 1-${Me.v}, in a set with a reward`), (0, Me.ub)(ee) || le.push(`id must match ${Me.k} and not be a prototype key`), Pe.progress && (Object.hasOwn(Ne, Pe.progress.counter) || le.push(`progress counter "${Pe.progress.counter}" is not declared`), (0, Me.wb)(Pe.progress.target, Me.H) || le.push(`progress target must be an integer ${Me.H}-${Me.r}`)), void 0 === Pe.xp || Number.isInteger(Pe.xp) && Pe.xp > 0 && Pe.xp <= Me.y || le.push(`xp must be an integer 1-${Me.y}`), void 0 === Pe.category || Me.c.includes(Pe.category) || le.push(`category must be one of ${Me.c.join(", ")}`), void 0 !== Pe.addedAt && Number.isNaN(Date.parse(Pe.addedAt)) && le.push("addedAt must be an ISO date"), te(Pe.retiresAt) || le.push(Ye), le.map((Pe => `${ee}: ${Pe}`))
+    function Qk(kk, Rk, jk, Qk) {
+      const ck = (0, rk.cb)(Rk);
+      return void 0 === Rk.reward || Qk && Yk(Rk.reward) || ck.push(`reward must be an integer 1-${rk.n}, in a set with a reward`), (0, rk.Z)(kk) || ck.push(`id must match ${rk.i} and not be a prototype key`), Rk.progress && (Object.hasOwn(jk, Rk.progress.counter) || ck.push(`progress counter "${Rk.progress.counter}" is not declared`), (0, rk.$)(Rk.progress.target, rk.v) || ck.push(`progress target must be an integer ${rk.v}-${rk.m}`)), void 0 === Rk.xp || Number.isInteger(Rk.xp) && Rk.xp > 0 && Rk.xp <= rk.p || ck.push(`xp must be an integer 1-${rk.p}`), void 0 === Rk.category || rk.e.includes(Rk.category) || ck.push(`category must be one of ${rk.e.join(", ")}`), void 0 !== Rk.addedAt && Number.isNaN(Date.parse(Rk.addedAt)) && ck.push("addedAt must be an ISO date"), Tk(Rk.retiresAt) || ck.push(wk), ck.map((Rk => `${kk}: ${Rk}`))
     }
-    const Ye = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
+    const wk = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
 
-    function te(ee) {
-      return void 0 === ee || /(Z|[+-]\d\d:\d\d)$/.test(ee) && !Number.isNaN(Date.parse(ee))
+    function Tk(kk) {
+      return void 0 === kk || /(Z|[+-]\d\d:\d\d)$/.test(kk) && !Number.isNaN(Date.parse(kk))
     }
 
-    function le(ee, Pe) {
-      return void 0 === Pe || void 0 !== ee.retiresAt && Date.parse(ee.retiresAt) <= Date.parse(Pe) ? ee : {
-        ...ee,
-        retiresAt: Pe
+    function ck(kk, Rk) {
+      return void 0 === Rk || void 0 !== kk.retiresAt && Date.parse(kk.retiresAt) <= Date.parse(Rk) ? kk : {
+        ...kk,
+        retiresAt: Rk
       }
     }
-    const se = function(ee) {
-        var Pe, Ne, se, Qe, xe;
-        const Re = null !== (Pe = ee.counters) && void 0 !== Pe ? Pe : {},
-          Le = function(ee) {
-            const Pe = [],
-              Ne = ee.scope === Me.ob;
-            (0, Me.ub)(ee.scope) || Pe.push(`scope must match ${Me.k} and not be a prototype key`), Ne !== (ee.games === Me.B) ? Pe.push(`games is "${Me.B}" exactly for the ${Me.ob} set`) : 0 === ee.games.length && Pe.push("games must list at least one analytics id"), Number.isNaN(Date.parse(ee.launchedAt)) && Pe.push("launchedAt must be an ISO date"), te(ee.retiresAt) || Pe.push(Ye), void 0 === ee.killsPerVictim || Number.isInteger(ee.killsPerVictim) && ee.killsPerVictim > 0 || Pe.push("killsPerVictim must be a positive integer");
+    const yk = function(kk) {
+        var Rk, jk, yk, Uk, Ak;
+        const Ck = null !== (Rk = kk.counters) && void 0 !== Rk ? Rk : {},
+          Ek = function(kk) {
+            const Rk = [],
+              jk = kk.scope === rk.V;
+            (0, rk.Z)(kk.scope) || Rk.push(`scope must match ${rk.i} and not be a prototype key`), jk !== (kk.games === rk.r) ? Rk.push(`games is "${rk.r}" exactly for the ${rk.V} set`) : 0 === kk.games.length && Rk.push("games must list at least one analytics id"), Number.isNaN(Date.parse(kk.launchedAt)) && Rk.push("launchedAt must be an ISO date"), Tk(kk.retiresAt) || Rk.push(wk), void 0 === kk.killsPerVictim || Number.isInteger(kk.killsPerVictim) && kk.killsPerVictim > 0 || Rk.push("killsPerVictim must be a positive integer");
             const {
-              seedVersion: qe = null
-            } = ee;
-            null === qe || Number.isInteger(qe) && qe > 0 || Pe.push("seedVersion must be a positive integer");
-            for (const ye in ee.counters) {
-              (0, Me.ub)(ye) || Pe.push(`counter ${ye} must match ${Me.k} and not be a prototype key`);
+              seedVersion: Yk = null
+            } = kk;
+            null === Yk || Number.isInteger(Yk) && Yk > 0 || Rk.push("seedVersion must be a positive integer");
+            for (const Qk in kk.counters) {
+              (0, rk.Z)(Qk) || Rk.push(`counter ${Qk} must match ${rk.i} and not be a prototype key`);
               const {
-                kind: qe = "sum",
-                mirrorsStat: Ye,
-                mirrorsMatch: te,
-                maxPerMinute: le,
-                counts: se,
-                skipsCreative: Qe,
-                showsMaxPerMinute: xe
-              } = ee.counters[ye];
-              Qe && !Ne && Pe.push(`counter ${ye}: only the ${Me.ob} set's counters skip creative (achievementsPlugin)`), "derived" !== qe || Ne && Me.E.includes(ye) || Pe.push(`counter ${ye}: only the ${Me.ob} set has derived counters, named ${Me.E.join(", ")}`), void 0 === Ye || !Ne && "derived" !== qe && 0 !== Ye.length || Pe.push(`counter ${ye}: only a game set's stored counters mirror a stat`), void 0 === te || !Ne && "sum" === qe && "won" === te === ("matchResults" === se) || Pe.push(`counter ${ye}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === le ? Ne && "sum" === qe : "sum" !== qe || !(Number.isInteger(le) && le > 0)) && Pe.push(`counter ${ye}: the ${Me.ob} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), xe && void 0 === le && Pe.push(`counter ${ye}: only a counter with a maxPerMinute shows it`), void 0 !== se && "sum" !== qe && Pe.push(`counter ${ye}: only a "sum" counter counts events`)
+                kind: Yk = "sum",
+                mirrorsStat: wk,
+                mirrorsMatch: Tk,
+                maxPerMinute: ck,
+                counts: yk,
+                skipsCreative: Uk,
+                showsMaxPerMinute: Ak
+              } = kk.counters[Qk];
+              Uk && !jk && Rk.push(`counter ${Qk}: only the ${rk.V} set's counters skip creative (achievementsPlugin)`), "derived" !== Yk || jk && rk.s.includes(Qk) || Rk.push(`counter ${Qk}: only the ${rk.V} set has derived counters, named ${rk.s.join(", ")}`), void 0 === wk || !jk && "derived" !== Yk && 0 !== wk.length || Rk.push(`counter ${Qk}: only a game set's stored counters mirror a stat`), void 0 === Tk || !jk && "sum" === Yk && "won" === Tk === ("matchResults" === yk) || Rk.push(`counter ${Qk}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === ck ? jk && "sum" === Yk : "sum" !== Yk || !(Number.isInteger(ck) && ck > 0)) && Rk.push(`counter ${Qk}: the ${rk.V} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), Ak && void 0 === ck && Rk.push(`counter ${Qk}: only a counter with a maxPerMinute shows it`), void 0 !== yk && "sum" !== Yk && Rk.push(`counter ${Qk}: only a "sum" counter counts events`)
             }
-            return Pe
-          }(ee),
-          me = null !== (Ne = ee.reward) && void 0 !== Ne ? Ne : null,
-          he = me && function(ee, Pe) {
-            return !Pe && Me.x.includes(ee.currency) && Me.g.every((Pe => {
-              var Ne;
-              return qe(null === (Ne = ee.byDifficulty) || void 0 === Ne ? void 0 : Ne[Pe])
+            return Rk
+          }(kk),
+          Gk = null !== (jk = kk.reward) && void 0 !== jk ? jk : null,
+          Lk = Gk && function(kk, Rk) {
+            return !Rk && rk.o.includes(kk.currency) && rk.f.every((Rk => {
+              var jk;
+              return Yk(null === (jk = kk.byDifficulty) || void 0 === jk ? void 0 : jk[Rk])
             }))
-          }(me, ee.scope === Me.ob) ? me : null;
-        null !== me && null === he && Le.push(`reward: only a game set pays one, in a known currency, an integer 1-${Me.v} for each difficulty`);
-        const ue = te(ee.retiresAt) ? ee.retiresAt : void 0,
-          He = {};
-        for (const Me in ee.achievements) {
-          const Pe = ye(Me, ee.achievements[Me], Re, null !== me);
-          0 === Pe.length && (He[Me] = le(ee.achievements[Me], ue)), Le.push(...Pe)
+          }(Gk, kk.scope === rk.V) ? Gk : null;
+        null !== Gk && null === Lk && Ek.push(`reward: only a game set pays one, in a known currency, an integer 1-${rk.n} for each difficulty`);
+        const Dk = Tk(kk.retiresAt) ? kk.retiresAt : void 0,
+          bk = {};
+        for (const rk in kk.achievements) {
+          const Rk = Qk(rk, kk.achievements[rk], Ck, null !== Gk);
+          0 === Rk.length && (bk[rk] = ck(kk.achievements[rk], Dk)), Ek.push(...Rk)
         }
-        if (Le.length > 0) {
-          const Pe = `Invalid achievement set "${ee.scope}":\n${Le.join("\n")}`;
-          0, console.error(Pe)
+        if (Ek.length > 0) {
+          const Rk = `Invalid achievement set "${kk.scope}":\n${Ek.join("\n")}`;
+          0, console.error(Rk)
         }
         return {
-          scope: ee.scope,
-          games: ee.games,
-          earnIn: null !== (se = ee.earnIn) && void 0 !== se ? se : "publicLobbies",
-          seedVersion: null !== (Qe = ee.seedVersion) && void 0 !== Qe ? Qe : null,
-          killsPerVictim: null !== (xe = ee.killsPerVictim) && void 0 !== xe ? xe : 3,
-          reward: he,
-          launchedAt: ee.launchedAt,
-          counters: Re,
-          achievements: He
+          scope: kk.scope,
+          games: kk.games,
+          earnIn: null !== (yk = kk.earnIn) && void 0 !== yk ? yk : "publicLobbies",
+          seedVersion: null !== (Uk = kk.seedVersion) && void 0 !== Uk ? Uk : null,
+          killsPerVictim: null !== (Ak = kk.killsPerVictim) && void 0 !== Ak ? Ak : 3,
+          reward: Lk,
+          launchedAt: kk.launchedAt,
+          counters: Ck,
+          achievements: bk
         }
       }({
-        scope: Me.ob,
-        games: Me.B,
+        scope: rk.V,
+        games: rk.r,
         launchedAt: "2026-11-12",
         seedVersion: 3,
         counters: {
@@ -683,128 +683,128 @@ export const modules = {
           }
         }
       }),
-      Qe = [{
-        set: se
+      Uk = [{
+        set: yk
       }],
-      xe = Qe.map((ee => {
+      Ak = Uk.map((kk => {
         let {
-          set: Pe
-        } = ee;
-        return Pe.scope
+          set: Rk
+        } = kk;
+        return Rk.scope
       }));
 
-    function Re(ee, Pe) {
-      var Ne;
-      let Me = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      const qe = null === (Ne = Qe.find((Pe => Pe.set.scope === ee))) || void 0 === Ne ? void 0 : Ne.set;
-      return void 0 !== qe && Object.hasOwn("achievement" === Me ? qe.achievements : qe.counters, Pe)
+    function Ck(kk, Rk) {
+      var jk;
+      let rk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      const Yk = null === (jk = Uk.find((Rk => Rk.set.scope === kk))) || void 0 === jk ? void 0 : jk.set;
+      return void 0 !== Yk && Object.hasOwn("achievement" === rk ? Yk.achievements : Yk.counters, Rk)
     }
   },
-  38452: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => te,
-      h: () => Ye,
-      l: () => le,
-      p: () => ye
+  38647: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Tk,
+      f: () => wk,
+      j: () => ck,
+      n: () => Qk
     });
-    var Me = Ne(2091),
-      qe = Ne(4456);
+    var rk = jk(2097),
+      Yk = jk(4490);
 
-    function ye(ee) {
-      return null !== function(ee) {
-        return (0, Me.e)(ee)
-      }(ee)
+    function Qk(kk) {
+      return null !== function(kk) {
+        return (0, rk.e)(kk)
+      }(kk)
     }
 
-    function Ye(ee, Pe) {
-      return ye(Pe) ? (0, qe.jb)(ee) : 0
+    function wk(kk, Rk) {
+      return Qk(Rk) ? (0, Yk.S)(kk) : 0
     }
 
-    function te(ee, Pe, Ne) {
-      return null !== Pe || Ye(ee, Ne) > 0
+    function Tk(kk, Rk, jk) {
+      return null !== Rk || wk(kk, jk) > 0
     }
 
-    function le(ee) {
-      let Pe = null;
+    function ck(kk) {
+      let Rk = null;
       for (const {
-          startsAtMs: Ne,
-          endsAtMs: qe
+          startsAtMs: jk,
+          endsAtMs: Yk
         }
-        of Me.m)
-        for (const Me of [Ne, qe]) Me > ee && (null === Pe || Me < Pe) && (Pe = Me);
-      return Pe
+        of rk.m)
+        for (const rk of [jk, Yk]) rk > kk && (null === Rk || rk < Rk) && (Rk = rk);
+      return Rk
     }
   },
-  38434: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => te,
-      c: () => le
+  38636: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Tk,
+      f: () => ck
     });
-    var Me = Ne(4450),
-      qe = Ne(4456),
-      ye = Ne(38443),
-      Ye = Ne(38452);
-    class te {
-      constructor(ee) {
-        this.sets = ee, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
-        const Pe = ee.filter((ee => ee.games === qe.B));
-        if (1 !== Pe.length) throw new Error(`Expected one global achievement set, got ${Pe.length}`);
-        this.globalSet = Pe[0];
-        for (const Ne of ee) this.add(Ne);
-        for (const Ne of this.setsByGame.values()) Ne.sort(((ee, Pe) => ee.games.length - Pe.games.length))
+    var rk = jk(4484),
+      Yk = jk(4490),
+      Qk = jk(38645),
+      wk = jk(38647);
+    class Tk {
+      constructor(kk) {
+        this.sets = kk, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
+        const Rk = kk.filter((kk => kk.games === Yk.r));
+        if (1 !== Rk.length) throw new Error(`Expected one global achievement set, got ${Rk.length}`);
+        this.globalSet = Rk[0];
+        for (const jk of kk) this.add(jk);
+        for (const jk of this.setsByGame.values()) jk.sort(((kk, Rk) => kk.games.length - Rk.games.length))
       }
-      add(ee) {
-        if (this.setByScope.has(ee.scope) || (0, Me.i)(ee.scope)) throw new Error(`Achievement set scope ${ee.scope} is taken by another set or reads as a custom game's`);
-        if (this.setByScope.set(ee.scope, ee), ee.games !== qe.B)
-          for (const Ne of ee.games) {
-            var Pe;
-            const Me = null !== (Pe = this.setsByGame.get(Ne)) && void 0 !== Pe ? Pe : [];
-            Me.push(ee), this.setsByGame.set(Ne, Me)
+      add(kk) {
+        if (this.setByScope.has(kk.scope) || (0, rk.h)(kk.scope)) throw new Error(`Achievement set scope ${kk.scope} is taken by another set or reads as a custom game's`);
+        if (this.setByScope.set(kk.scope, kk), kk.games !== Yk.r)
+          for (const jk of kk.games) {
+            var Rk;
+            const rk = null !== (Rk = this.setsByGame.get(jk)) && void 0 !== Rk ? Rk : [];
+            rk.push(kk), this.setsByGame.set(jk, rk)
           }
       }
-      getAchievementSet(ee) {
-        var Pe;
-        return null !== (Pe = this.setByScope.get(ee)) && void 0 !== Pe ? Pe : null
+      getAchievementSet(kk) {
+        var Rk;
+        return null !== (Rk = this.setByScope.get(kk)) && void 0 !== Rk ? Rk : null
       }
-      getAchievementSetsForGame(ee) {
-        var Pe;
-        return null !== (Pe = this.setsByGame.get(ee)) && void 0 !== Pe ? Pe : []
+      getAchievementSetsForGame(kk) {
+        var Rk;
+        return null !== (Rk = this.setsByGame.get(kk)) && void 0 !== Rk ? Rk : []
       }
-      getModeKey(ee) {
-        var Pe, Ne;
-        return null !== (Pe = null === (Ne = this.getAchievementSetsForGame(ee)[0]) || void 0 === Ne ? void 0 : Ne.scope) && void 0 !== Pe ? Pe : ee
+      getModeKey(kk) {
+        var Rk, jk;
+        return null !== (Rk = null === (jk = this.getAchievementSetsForGame(kk)[0]) || void 0 === jk ? void 0 : jk.scope) && void 0 !== Rk ? Rk : kk
       }
-      getDefinition(ee) {
-        const Pe = (0, Me.j)(ee),
-          Ne = Pe && this.getAchievementSet(Pe.scope);
-        return Ne && Object.hasOwn(Ne.achievements, Pe.name) ? Ne.achievements[Pe.name] : null
+      getDefinition(kk) {
+        const Rk = (0, rk.i)(kk),
+          jk = Rk && this.getAchievementSet(Rk.scope);
+        return jk && Object.hasOwn(jk.achievements, Rk.name) ? jk.achievements[Rk.name] : null
       }
-      getReward(ee) {
-        const Pe = (0, Me.j)(ee),
-          Ne = Pe && this.getAchievementSet(Pe.scope);
-        return Ne ? (0, qe.bb)(Ne, Pe.name) : null
+      getReward(kk) {
+        const Rk = (0, rk.i)(kk),
+          jk = Rk && this.getAchievementSet(Rk.scope);
+        return jk ? (0, Yk.K)(jk, Rk.name) : null
       }
-      givesClaimAt(ee, Pe) {
-        const Ne = this.getDefinition(ee);
-        return null !== Ne && (0, Ye.e)(Ne, this.getReward(ee), Pe)
+      givesClaimAt(kk, Rk) {
+        const jk = this.getDefinition(kk);
+        return null !== jk && (0, wk.e)(jk, this.getReward(kk), Rk)
       }
-      isClaimableIn(ee, Pe) {
-        var Ne;
-        if (null === this.getReward(ee)) return !0;
-        const qe = null === (Ne = (0, Me.j)(ee)) || void 0 === Ne ? void 0 : Ne.scope;
-        return void 0 !== qe && Pe.includes(qe)
+      isClaimableIn(kk, Rk) {
+        var jk;
+        if (null === this.getReward(kk)) return !0;
+        const Yk = null === (jk = (0, rk.i)(kk)) || void 0 === jk ? void 0 : jk.scope;
+        return void 0 !== Yk && Rk.includes(Yk)
       }
-      getKnownKeys(ee) {
-        return ee.filter((ee => null !== this.getDefinition(ee)))
+      getKnownKeys(kk) {
+        return kk.filter((kk => null !== this.getDefinition(kk)))
       }
     }
-    const le = new te(ye.e.map((ee => {
+    const ck = new Tk(Qk.d.map((kk => {
       let {
-        set: Pe
-      } = ee;
-      return Pe
-    })).sort(((ee, Pe) => Number(Pe.games === qe.B) - Number(ee.games === qe.B) || (ee.scope < Pe.scope ? -1 : ee.scope > Pe.scope ? 1 : 0))))
+        set: Rk
+      } = kk;
+      return Rk
+    })).sort(((kk, Rk) => Number(Rk.games === Yk.r) - Number(kk.games === Yk.r) || (kk.scope < Rk.scope ? -1 : kk.scope > Rk.scope ? 1 : 0))))
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

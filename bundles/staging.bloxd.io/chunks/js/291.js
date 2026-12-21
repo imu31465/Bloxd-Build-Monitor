@@ -1,270 +1,270 @@
 export const id = 291;
 export const ids = [291];
 export const modules = {
-  41654: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      isMoreOptionsInFooter: () => Ce,
-      isOnboardingShort: () => fe,
-      showOnboardingPopup: () => Ie
+  41865: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      isMoreOptionsInFooter: () => mk,
+      isOnboardingShort: () => hk,
+      showOnboardingPopup: () => gk
     });
-    var Me = Ne(64),
-      qe = Ne(1373),
-      ye = Ne.n(qe),
-      Ye = Ne(1535),
-      te = Ne(1642),
-      le = Ne(1834),
-      se = Ne(2991),
-      Qe = Ne(1974),
-      xe = Ne(1658),
-      Re = Ne(1159),
-      Le = Ne(6771),
-      me = Ne(2080),
-      he = Ne(459),
-      ue = Ne(2077),
-      He = Ne(3302),
-      Xe = Ne(1464),
-      de = Ne(39067),
-      Ve = Ne(4205),
-      Fe = Ne(3036),
-      Se = Ne(1458),
-      Ze = Ne(1874),
-      je = Ne(1411);
-    const Ke = "OnboardingMorePanel";
+    var rk = jk(76),
+      Yk = jk(1383),
+      Qk = jk.n(Yk),
+      wk = jk(1528),
+      Tk = jk(1627),
+      ck = jk(1828),
+      yk = jk(2956),
+      Uk = jk(1970),
+      Ak = jk(1642),
+      Ck = jk(1178),
+      Ek = jk(6726),
+      Gk = jk(2082),
+      Lk = jk(472),
+      Dk = jk(2080),
+      bk = jk(3284),
+      Bk = jk(1463),
+      Ik = jk(39248),
+      dk = jk(4260),
+      lk = jk(3014),
+      Sk = jk(1454),
+      qk = jk(1867),
+      nk = jk(1413);
+    const Kk = "OnboardingMorePanel";
 
-    function ze(ee) {
+    function ak(kk) {
       let {
-        open: Pe,
-        onToggle: Ne
-      } = ee;
+        open: Rk,
+        onToggle: jk
+      } = kk;
       const {
-        t: Me
-      } = (0, Ye.D)();
-      return (0, je.jsxs)("button", {
+        t: rk
+      } = (0, wk.D)();
+      return (0, nk.jsxs)("button", {
         type: "button",
         className: "OnboardingMoreOptions",
-        "aria-expanded": Pe,
-        "aria-controls": Pe ? Ke : void 0,
+        "aria-expanded": Rk,
+        "aria-controls": Rk ? Kk : void 0,
         onClick: () => {
-          Pe || (0, Le.m)("more"), Ne()
+          Rk || (0, Ek.j)("more"), jk()
         },
-        children: [Me("homePage:onboardingMoreOptions"), (0, je.jsx)(Ze.b, {
-          name: Pe ? "caret-up" : "caret-down"
+        children: [rk("homePage:onboardingMoreOptions"), (0, nk.jsx)(qk.e, {
+          name: Rk ? "caret-up" : "caret-down"
         })]
       })
     }
-    const We = Object.entries(me.e).filter((ee => {
-      let [, Pe] = ee;
-      return "default" === Pe.cosmeticPack
+    const pk = Object.entries(Gk.d).filter((kk => {
+      let [, Rk] = kk;
+      return "default" === Rk.cosmeticPack
     }));
 
-    function ke(ee) {
-      return ue.d.default.colourGroups[ee].colours.map(((ee, Pe) => {
+    function zk(kk) {
+      return Dk.c.default.colourGroups[kk].colours.map(((kk, Rk) => {
         let {
-          rbg: Ne,
-          order: Me
-        } = ee;
+          rbg: jk,
+          order: rk
+        } = kk;
         return {
-          rbg: Ne,
-          order: Me,
-          index: Pe
+          rbg: jk,
+          order: rk,
+          index: Rk
         }
-      })).sort(((ee, Pe) => ee.order - Pe.order))
+      })).sort(((kk, Rk) => kk.order - Rk.order))
     }
-    const De = ke("eyes"),
-      Je = ke("skin");
+    const Fk = zk("eyes"),
+      Hk = zk("skin");
 
-    function ve(ee, Pe) {
-      var Ne;
-      if (void 0 === Pe || "default" !== (null === (Ne = (0, He.j)(ee, Pe)) || void 0 === Ne ? void 0 : Ne.cosmeticPack)) return null;
-      const Me = (0, He.h)(Pe);
-      return Me && [Me[0], Number(Me[1])]
-    }
-
-    function pe(ee, Pe, Ne) {
-      return `${ee}_${Pe}_${Ne}`
+    function Zk(kk, Rk) {
+      var jk;
+      if (void 0 === Rk || "default" !== (null === (jk = (0, bk.l)(kk, Rk)) || void 0 === jk ? void 0 : jk.cosmeticPack)) return null;
+      const rk = (0, bk.j)(Rk);
+      return rk && [rk[0], Number(rk[1])]
     }
 
-    function Ae(ee) {
+    function tk(kk, Rk, jk) {
+      return `${kk}_${Rk}_${jk}`
+    }
+
+    function Xk(kk) {
       let {
-        label: Pe,
-        colours: Ne,
-        picked: Me,
-        onPick: qe
-      } = ee;
+        label: Rk,
+        colours: jk,
+        picked: rk,
+        onPick: Yk
+      } = kk;
       const {
-        t: te
-      } = (0, Ye.D)();
-      return (0, je.jsxs)("div", {
+        t: Tk
+      } = (0, wk.D)();
+      return (0, nk.jsxs)("div", {
         className: "OnboardingColours",
-        children: [(0, je.jsx)("div", {
+        children: [(0, nk.jsx)("div", {
           className: "OnboardingColoursLabel",
-          children: Pe
-        }), (0, je.jsx)("div", {
+          children: Rk
+        }), (0, nk.jsx)("div", {
           className: "OnboardingSwatches",
           role: "radiogroup",
-          "aria-label": Pe,
-          children: Ne.map(((ee, Pe) => {
+          "aria-label": Rk,
+          children: jk.map(((kk, Rk) => {
             let {
-              rbg: Ne,
-              index: Ye
-            } = ee;
-            return (0, je.jsx)("button", {
+              rbg: jk,
+              index: wk
+            } = kk;
+            return (0, nk.jsx)("button", {
               type: "button",
-              className: ye()("OnboardingSwatch", {
-                OnboardingSwatchSelected: Ye === Me
+              className: Qk()("OnboardingSwatch", {
+                OnboardingSwatchSelected: wk === rk
               }),
               style: {
-                backgroundColor: `rgb(${Ne.join(",")})`
+                backgroundColor: `rgb(${jk.join(",")})`
               },
               role: "radio",
-              "aria-checked": Ye === Me,
-              "aria-label": te("homePage:onboardingColour", {
-                number: Pe + 1
+              "aria-checked": wk === rk,
+              "aria-label": Tk("homePage:onboardingColour", {
+                number: Rk + 1
               }),
               onClick: () => {
-                qe(Ye)
+                Yk(wk)
               }
-            }, Ye)
+            }, wk)
           }))
         })]
       })
     }
 
-    function ne(ee) {
+    function xk(kk) {
       let {
-        moreOptions: Pe,
-        onToggleMoreOptions: Ne,
-        moreOptionsBelowPresets: qe
-      } = ee;
+        moreOptions: Rk,
+        onToggleMoreOptions: jk,
+        moreOptionsBelowPresets: Yk
+      } = kk;
       const {
-        t: te
-      } = (0, Ye.D)(), {
-        userContext: le,
-        isUserContextUpdating: se
-      } = (0, Se.d)(), [, Qe] = (0, Me.useReducer)((ee => ee + 1), 0), xe = (0, Me.useRef)({}), Re = (0, Me.useRef)(null), me = (0, Me.useRef)({}), ue = (0, Fe.d)(), He = {
-        ...le.getPlayerCosmetics(),
-        ...Re.current
-      }, Ze = (0, Me.useRef)(null);
-      (0, Me.useEffect)((() => {
-        var ee;
-        Pe && (null === (ee = Ze.current) || void 0 === ee || ee.scrollIntoView({
+        t: Tk
+      } = (0, wk.D)(), {
+        userContext: ck,
+        isUserContextUpdating: yk
+      } = (0, Sk.d)(), [, Uk] = (0, rk.useReducer)((kk => kk + 1), 0), Ak = (0, rk.useRef)({}), Ck = (0, rk.useRef)(null), Gk = (0, rk.useRef)({}), Dk = (0, lk.e)(), bk = {
+        ...ck.getPlayerCosmetics(),
+        ...Ck.current
+      }, qk = (0, rk.useRef)(null);
+      (0, rk.useEffect)((() => {
+        var kk;
+        Rk && (null === (kk = qk.current) || void 0 === kk || kk.scrollIntoView({
           block: "nearest"
         }))
-      }), [Pe]);
-      const ke = (ee, Pe) => {
-          (0, de.c)(ee, Object.entries(Pe)), ue.current ? Qe() : ee.publishUpdateIfCurrent()
+      }), [Rk]);
+      const zk = (kk, Rk) => {
+          (0, Ik.c)(kk, Object.entries(Rk)), Dk.current ? Uk() : kk.publishUpdateIfCurrent()
         },
-        ne = function(ee) {
+        xk = function(kk) {
           let {
-            isDefault: Pe = !1
+            isDefault: Rk = !1
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          const Ne = {
-            ...!se && le.isLoggedIn() ? me.current : Re.current,
-            ...ee
+          const jk = {
+            ...!yk && ck.isLoggedIn() ? Gk.current : Ck.current,
+            ...kk
           };
-          if (!se) return Re.current = null, me.current = {}, void ke(le, Ne);
-          Re.current = Ne, Pe || (me.current = {
-            ...me.current,
-            ...ee
-          }), Qe(), Xe.userContextManager.getCurrentUserContext().then((ee => {
-            if (Re.current !== Ne) return;
-            Re.current = null;
-            const Pe = me.current;
-            me.current = {};
-            const Me = ee.isLoggedIn() ? Pe : Ne;
-            0 !== Object.keys(Me).length ? ke(ee, Me) : ue.current && Qe()
-          })).catch((ee => {
-            console.warn("Couldn't put on the onboarding look held for the account", ee), Re.current === Ne && (Re.current = null, me.current = {}, ue.current && Qe())
+          if (!yk) return Ck.current = null, Gk.current = {}, void zk(ck, jk);
+          Ck.current = jk, Rk || (Gk.current = {
+            ...Gk.current,
+            ...kk
+          }), Uk(), Bk.userContextManager.getCurrentUserContext().then((kk => {
+            if (Ck.current !== jk) return;
+            Ck.current = null;
+            const Rk = Gk.current;
+            Gk.current = {};
+            const rk = kk.isLoggedIn() ? Rk : jk;
+            0 !== Object.keys(rk).length ? zk(kk, rk) : Dk.current && Uk()
+          })).catch((kk => {
+            console.warn("Couldn't put on the onboarding look held for the account", kk), Ck.current === jk && (Ck.current = null, Gk.current = {}, Dk.current && Uk())
           }))
         },
-        Ue = (0, Me.useRef)(!1);
-      (0, Me.useEffect)((() => {
-        Ue.current || (Ue.current = !0, !se && le.isLoggedIn() || ne((0, he.ac)(We)[1].cosmetics, {
+        Jk = (0, rk.useRef)(!1);
+      (0, rk.useEffect)((() => {
+        Jk.current || (Jk.current = !0, !yk && ck.isLoggedIn() || xk((0, Lk.kc)(pk)[1].cosmetics, {
           isDefault: !0
         }))
-      }), []), (0, Me.useEffect)((() => () => {
-        le.publishUpdateIfCurrent()
-      }), [le]);
-      const we = ve("eyes", He.eyes),
-        Ee = ve("skin", He.skin);
-      return (0, je.jsxs)(je.Fragment, {
-        children: [(0, je.jsx)("div", {
+      }), []), (0, rk.useEffect)((() => () => {
+        ck.publishUpdateIfCurrent()
+      }), [ck]);
+      const Nk = Zk("eyes", bk.eyes),
+        vk = Zk("skin", bk.skin);
+      return (0, nk.jsxs)(nk.Fragment, {
+        children: [(0, nk.jsx)("div", {
           className: "OnboardingPresets",
-          children: We.map(((ee, Pe) => {
-            let [Ne, {
-              cosmetics: Me
-            }] = ee;
-            const qe = function(ee, Pe) {
-              return Object.entries(Pe).every((Pe => {
-                let [Ne, Me] = Pe;
-                return "skin" === Ne || ("eyes" === Ne ? (null === (qe = ve("eyes", ee.eyes)) || void 0 === qe ? void 0 : qe[0]) === (null === (ye = ve("eyes", Me)) || void 0 === ye ? void 0 : ye[0]) : ee[Ne] === Me);
-                var qe, ye
+          children: pk.map(((kk, Rk) => {
+            let [jk, {
+              cosmetics: rk
+            }] = kk;
+            const Yk = function(kk, Rk) {
+              return Object.entries(Rk).every((Rk => {
+                let [jk, rk] = Rk;
+                return "skin" === jk || ("eyes" === jk ? (null === (Yk = Zk("eyes", kk.eyes)) || void 0 === Yk ? void 0 : Yk[0]) === (null === (Qk = Zk("eyes", rk)) || void 0 === Qk ? void 0 : Qk[0]) : kk[jk] === rk);
+                var Yk, Qk
               }))
-            }(He, Me);
-            return (0, je.jsx)("button", {
+            }(bk, rk);
+            return (0, nk.jsx)("button", {
               type: "button",
-              className: ye()("OnboardingPreset", {
-                OnboardingPresetSelected: qe
+              className: Qk()("OnboardingPreset", {
+                OnboardingPresetSelected: Yk
               }),
-              "aria-label": te("homePage:onboardingPreset", {
-                number: Pe + 1
+              "aria-label": Tk("homePage:onboardingPreset", {
+                number: Rk + 1
               }),
-              "aria-pressed": qe,
+              "aria-pressed": Yk,
               onClick: () => {
-                (0, Le.m)(`preset.${Ne}`);
+                (0, Ek.j)(`preset.${jk}`);
                 const {
-                  eyes: ee,
-                  skin: Pe
-                } = xe.current;
-                ne({
-                  ...Me,
-                  ...void 0 !== ee && {
-                    eyes: pe("eyes", ve("eyes", Me.eyes)[0], ee)
+                  eyes: kk,
+                  skin: Rk
+                } = Ak.current;
+                xk({
+                  ...rk,
+                  ...void 0 !== kk && {
+                    eyes: tk("eyes", Zk("eyes", rk.eyes)[0], kk)
                   },
-                  ...void 0 !== Pe && {
-                    skin: pe("skin", "0", Pe)
+                  ...void 0 !== Rk && {
+                    skin: tk("skin", "0", Rk)
                   }
                 })
               },
-              children: (0, je.jsx)("div", {
+              children: (0, nk.jsx)("div", {
                 className: "OnboardingPresetImage",
                 style: {
-                  backgroundImage: `url(/textures/charSkins/previews/character_${Ne}_preview.png)`
+                  backgroundImage: `url(/textures/charSkins/previews/character_${jk}_preview.png)`
                 }
               })
-            }, Ne)
+            }, jk)
           }))
-        }), qe && (0, je.jsx)(ze, {
-          open: Pe,
-          onToggle: Ne
-        }), Pe && (0, je.jsxs)("div", {
-          ref: Ze,
-          id: Ke,
+        }), Yk && (0, nk.jsx)(ak, {
+          open: Rk,
+          onToggle: jk
+        }), Rk && (0, nk.jsxs)("div", {
+          ref: qk,
+          id: Kk,
           className: "OnboardingMore",
-          children: [(0, je.jsx)("div", {
+          children: [(0, nk.jsx)("div", {
             className: "OnboardingMorePreview",
-            children: (0, je.jsx)(Ve.e, {
-              cosmetics: He
+            children: (0, nk.jsx)(dk.d, {
+              cosmetics: bk
             })
-          }), (0, je.jsxs)("div", {
+          }), (0, nk.jsxs)("div", {
             className: "OnboardingMoreColours",
-            children: [(0, je.jsx)(Ae, {
-              label: te("homePage:onboardingEyeColour"),
-              colours: De,
-              picked: null === we || void 0 === we ? void 0 : we[1],
-              onPick: ee => {
-                var Pe;
-                (0, Le.m)("eyes"), xe.current.eyes = ee, ne({
-                  eyes: pe("eyes", null !== (Pe = null === we || void 0 === we ? void 0 : we[0]) && void 0 !== Pe ? Pe : "0", ee)
+            children: [(0, nk.jsx)(Xk, {
+              label: Tk("homePage:onboardingEyeColour"),
+              colours: Fk,
+              picked: null === Nk || void 0 === Nk ? void 0 : Nk[1],
+              onPick: kk => {
+                var Rk;
+                (0, Ek.j)("eyes"), Ak.current.eyes = kk, xk({
+                  eyes: tk("eyes", null !== (Rk = null === Nk || void 0 === Nk ? void 0 : Nk[0]) && void 0 !== Rk ? Rk : "0", kk)
                 })
               }
-            }), (0, je.jsx)(Ae, {
-              label: te("homePage:onboardingSkinColour"),
-              colours: Je,
-              picked: null === Ee || void 0 === Ee ? void 0 : Ee[1],
-              onPick: ee => {
-                (0, Le.m)("skin"), xe.current.skin = ee, ne({
-                  skin: pe("skin", "0", ee)
+            }), (0, nk.jsx)(Xk, {
+              label: Tk("homePage:onboardingSkinColour"),
+              colours: Hk,
+              picked: null === vk || void 0 === vk ? void 0 : vk[1],
+              onPick: kk => {
+                (0, Ek.j)("skin"), Ak.current.skin = kk, xk({
+                  skin: tk("skin", "0", kk)
                 })
               }
             })]
@@ -272,495 +272,495 @@ export const modules = {
         })]
       })
     }
-    var Ue = Ne(827),
-      we = Ne(2973);
+    var Jk = jk(817),
+      Nk = jk(2926);
 
-    function Ee(ee) {
+    function vk(kk) {
       let {
-        disabled: Pe,
-        loading: Ne,
-        onPress: Me,
-        held: qe
-      } = ee;
+        disabled: Rk,
+        loading: jk,
+        onPress: rk,
+        held: Yk
+      } = kk;
       const {
-        t: te
-      } = (0, Ye.D)();
-      return (0, je.jsxs)("div", {
-        className: ye()("OnboardingSignIn", {
-          OnboardingSignInHeld: qe
+        t: Tk
+      } = (0, wk.D)();
+      return (0, nk.jsxs)("div", {
+        className: Qk()("OnboardingSignIn", {
+          OnboardingSignInHeld: Yk
         }),
-        "aria-hidden": qe || void 0,
-        children: [(0, je.jsx)(Ze.b, {
+        "aria-hidden": Yk || void 0,
+        children: [(0, nk.jsx)(qk.e, {
           className: "OnboardingSignInIcon",
           name: "user"
-        }), (0, je.jsx)("div", {
+        }), (0, nk.jsx)("div", {
           className: "OnboardingSignInText",
-          children: te("appPrompts:signInTitleOptional")
-        }), (0, je.jsx)(Qe.e, {
+          children: Tk("appPrompts:signInTitleOptional")
+        }), (0, nk.jsx)(Uk.d, {
           className: "OnboardingSignInButton",
-          disabled: Pe || qe,
-          loading: Ne,
-          onClick: Me,
-          children: te("appPrompts:signInAction")
+          disabled: Rk || Yk,
+          loading: jk,
+          onClick: rk,
+          children: Tk("appPrompts:signInAction")
         })]
       })
     }
-    var Te = Ne(1609),
-      oe = Ne(23),
-      ge = Ne(38740),
-      Ge = Ne(1982),
-      re = Ne(2327);
+    var fk = jk(1593),
+      ik = jk(21),
+      Vk = jk(38943),
+      sk = jk(1982),
+      uk = jk(2307);
 
-    function Be(ee) {
+    function Pk(kk) {
       const {
-        t: Pe
-      } = (0, Ye.D)(), {
-        userContext: Ne,
-        isUserContextUpdating: qe
-      } = (0, Se.d)(), ye = qe ? null : Ne.getPlayerName(), te = (0, Me.useRef)(null), [le, se] = (0, Me.useState)((() => null === ye ? (0, Te.e)() : null)), [xe, Re] = (0, Me.useState)(null), [me, he] = (0, Me.useState)(!1), [ue, He] = (0, Me.useState)(!1), Xe = (0, Me.useRef)("Ax"), de = (0, Fe.d)(), Ve = (0, Me.useRef)(null !== le), Ke = (0, Me.useRef)(!1), ze = (0, Me.useRef)(null), We = null !== le && void 0 !== le ? le : ye, ke = (0, Me.useRef)(null), De = ee => {
-        te.current && (te.current.value = ee), se(ee)
-      }, Je = (0, Me.useRef)(!1);
-      (0, Me.useEffect)((() => {
-        var ee, Pe;
-        !ue && Je.current && (Je.current = !1, null === (ee = te.current) || void 0 === ee || ee.focus(), null === (Pe = te.current) || void 0 === Pe || Pe.select())
-      }), [ue]);
-      const ve = (0, Me.useRef)(null);
-      (0, Me.useEffect)((() => {
-        var ee;
-        null !== xe && (null === (ee = ve.current) || void 0 === ee || ee.scrollIntoView({
+        t: Rk
+      } = (0, wk.D)(), {
+        userContext: jk,
+        isUserContextUpdating: Yk
+      } = (0, Sk.d)(), Qk = Yk ? null : jk.getPlayerName(), Tk = (0, rk.useRef)(null), [ck, yk] = (0, rk.useState)((() => null === Qk ? (0, fk.g)() : null)), [Ak, Ck] = (0, rk.useState)(null), [Gk, Lk] = (0, rk.useState)(!1), [Dk, bk] = (0, rk.useState)(!1), Bk = (0, rk.useRef)("DA"), Ik = (0, lk.e)(), dk = (0, rk.useRef)(null !== ck), Kk = (0, rk.useRef)(!1), ak = (0, rk.useRef)(null), pk = null !== ck && void 0 !== ck ? ck : Qk, zk = (0, rk.useRef)(null), Fk = kk => {
+        Tk.current && (Tk.current.value = kk), yk(kk)
+      }, Hk = (0, rk.useRef)(!1);
+      (0, rk.useEffect)((() => {
+        var kk, Rk;
+        !Dk && Hk.current && (Hk.current = !1, null === (kk = Tk.current) || void 0 === kk || kk.focus(), null === (Rk = Tk.current) || void 0 === Rk || Rk.select())
+      }), [Dk]);
+      const Zk = (0, rk.useRef)(null);
+      (0, rk.useEffect)((() => {
+        var kk;
+        null !== Ak && (null === (kk = Zk.current) || void 0 === kk || kk.scrollIntoView({
           block: "nearest"
         }))
-      }), [xe]);
-      const pe = (ee, Pe) => {
-        const Ne = document.activeElement === te.current || Je.current;
-        He(!0), Re(null), ee.then((ee => {
-          de.current && (He(!1), Je.current = Ne, Pe(ee))
+      }), [Ak]);
+      const tk = (kk, Rk) => {
+        const jk = document.activeElement === Tk.current || Hk.current;
+        bk(!0), Ck(null), kk.then((kk => {
+          Ik.current && (bk(!1), Hk.current = jk, Rk(kk))
         }))
       };
-      (0, Me.useEffect)((() => {
-        var ee, Pe;
-        oe.d.get("isTouchScreen") || (null === (ee = te.current) || void 0 === ee || ee.focus(), null === (Pe = te.current) || void 0 === Pe || Pe.select())
+      (0, rk.useEffect)((() => {
+        var kk, Rk;
+        ik.c.get("isTouchScreen") || (null === (kk = Tk.current) || void 0 === kk || kk.focus(), null === (Rk = Tk.current) || void 0 === Rk || Rk.select())
       }), []);
-      const Ae = () => {
-          (0, Le.q)(Xe.current), ee()
+      const Xk = () => {
+          (0, Ek.n)(Bk.current), kk()
         },
-        ne = (ee, Pe) => {
-          var Ne, Me;
-          if (ze.current === ee) return Xe.current = null !== (Ne = null === (Me = ke.current) || void 0 === Me ? void 0 : Me.outcome) && void 0 !== Ne ? Ne : "Ax", void Ae();
-          ze.current = ee, Re(Pe)
+        xk = (kk, Rk) => {
+          var jk, rk;
+          if (ak.current === kk) return Bk.current = null !== (jk = null === (rk = zk.current) || void 0 === rk ? void 0 : rk.outcome) && void 0 !== jk ? jk : "DA", void Xk();
+          ak.current = kk, Ck(Rk)
         },
-        Ue = ee => "refused" === ee.outcome ? ee.message : Pe((0, ge.g)(ee.failure)),
-        we = ee => !(ee.length >= Te.j) && (Re({
+        Jk = kk => "refused" === kk.outcome ? kk.message : Rk((0, Vk.i)(kk.failure)),
+        Nk = kk => !(kk.length >= fk.j) && (Ck({
           kind: "error",
-          message: Pe("homePage:changeNameMinLengthError", {
-            length: Te.j
+          message: Rk("homePage:changeNameMinLengthError", {
+            length: fk.j
           })
         }), !0),
-        Ee = ee => {
-          var Me, qe, Ye;
-          ee.toLowerCase() !== (null === (Me = null !== (qe = null === (Ye = ke.current) || void 0 === Ye ? void 0 : Ye.name) && void 0 !== qe ? qe : ye) || void 0 === Me ? void 0 : Me.toLowerCase()) ? we(ee) || pe((0, ge.d)(Ne, ee), (Ne => {
-            "taken" !== Ne.outcome ? "refused" !== Ne.outcome && "failed" !== Ne.outcome ? Ne.name !== ee ? (Xe.current = "suffixed", ke.current = {
-              name: Ne.name,
-              outcome: Xe.current
-            }, De(Ne.name), Re({
+        vk = kk => {
+          var rk, Yk, wk;
+          kk.toLowerCase() !== (null === (rk = null !== (Yk = null === (wk = zk.current) || void 0 === wk ? void 0 : wk.name) && void 0 !== Yk ? Yk : Qk) || void 0 === rk ? void 0 : rk.toLowerCase()) ? Nk(kk) || tk((0, Vk.e)(jk, kk), (jk => {
+            "taken" !== jk.outcome ? "refused" !== jk.outcome && "failed" !== jk.outcome ? jk.name !== kk ? (Bk.current = "suffixed", zk.current = {
+              name: jk.name,
+              outcome: Bk.current
+            }, Fk(jk.name), Ck({
               kind: "suffixed",
-              taken: ee,
-              name: Ne.name
-            })) : Ae() : ne(ee, {
+              taken: kk,
+              name: jk.name
+            })) : Xk() : xk(kk, {
               kind: "error",
-              message: Ue(Ne)
-            }) : ne(ee, {
+              message: Jk(jk)
+            }) : xk(kk, {
               kind: "error",
-              message: Pe("homePage:onboardingNameAllTaken")
+              message: Rk("homePage:onboardingNameAllTaken")
             })
-          })) : Ae()
+          })) : Xk()
         };
-      (0, Me.useEffect)((() => {
-        if (!ue || null !== ye || !Ke.current) return;
-        const ee = setTimeout((() => {
-          Ke.current = !1, He(!1), ne(We, {
+      (0, rk.useEffect)((() => {
+        if (!Dk || null !== Qk || !Kk.current) return;
+        const kk = setTimeout((() => {
+          Kk.current = !1, bk(!1), xk(pk, {
             kind: "noAccount"
           })
         }), 2e4);
         return () => {
-          clearTimeout(ee)
+          clearTimeout(kk)
         }
-      }), [ue, ye]), (0, Me.useEffect)((() => {
-        if (null === ye) return;
-        const ee = Ve.current && "Ax" === Xe.current && Ne.isLoggedIn();
-        Ve.current = !1, ze.current = null, "noAccount" === (null === xe || void 0 === xe ? void 0 : xe.kind) && Re(null), ee && De(ye), Ke.current && (Ke.current = !1, He(!1), Ee(ee ? ye : We))
-      }), [ye]);
-      const Be = "error" === (null === xe || void 0 === xe ? void 0 : xe.kind) ? xe.message : "noAccount" === (null === xe || void 0 === xe ? void 0 : xe.kind) ? Pe("homePage:onboardingNameNoAccount") : null;
+      }), [Dk, Qk]), (0, rk.useEffect)((() => {
+        if (null === Qk) return;
+        const kk = dk.current && "DA" === Bk.current && jk.isLoggedIn();
+        dk.current = !1, ak.current = null, "noAccount" === (null === Ak || void 0 === Ak ? void 0 : Ak.kind) && Ck(null), kk && Fk(Qk), Kk.current && (Kk.current = !1, bk(!1), vk(kk ? Qk : pk))
+      }), [Qk]);
+      const Pk = "error" === (null === Ak || void 0 === Ak ? void 0 : Ak.kind) ? Ak.message : "noAccount" === (null === Ak || void 0 === Ak ? void 0 : Ak.kind) ? Rk("homePage:onboardingNameNoAccount") : null;
       return {
-        field: (0, je.jsxs)("div", {
+        field: (0, nk.jsxs)("div", {
           className: "OnboardingNameField",
-          ref: ve,
-          onFocus: ee => {
-            ee.target === te.current && he(!0)
+          ref: Zk,
+          onFocus: kk => {
+            kk.target === Tk.current && Lk(!0)
           },
-          children: [(0, je.jsx)("div", {
+          children: [(0, nk.jsx)("div", {
             className: "OnboardingSubtitle",
-            children: Pe("general:name")
-          }), null === We && (0, je.jsx)(Ge.b, {}), null !== We && (0, je.jsxs)("div", {
+            children: Rk("general:name")
+          }), null === pk && (0, nk.jsx)(sk.c, {}), null !== pk && (0, nk.jsxs)("div", {
             className: "OnboardingNameRow",
-            children: [(0, je.jsx)(re.b, {
+            children: [(0, nk.jsx)(uk.d, {
               className: "OnboardingNameInput",
-              ariaLabel: Pe("general:name"),
-              maxLength: Te.h,
-              defaultValue: We,
-              domRef: te,
-              forcedText: ue ? We : null,
+              ariaLabel: Rk("general:name"),
+              maxLength: fk.i,
+              defaultValue: pk,
+              domRef: Tk,
+              forcedText: Dk ? pk : null,
               onEnter: () => {
-                var ee;
-                null === (ee = te.current) || void 0 === ee || ee.blur()
+                var kk;
+                null === (kk = Tk.current) || void 0 === kk || kk.blur()
               },
-              onValueChange: ee => {
-                const Ne = (0, Te.o)(ee);
-                Ne !== ee && te.current && (te.current.value = Ne), Re(Ne !== ee ? {
+              onValueChange: kk => {
+                const jk = (0, fk.o)(kk);
+                jk !== kk && Tk.current && (Tk.current.value = jk), Ck(jk !== kk ? {
                   kind: "error",
-                  message: Pe("homePage:nameCharacters")
-                } : null), Ne !== We && (Xe.current = "changed"), se(Ne)
+                  message: Rk("homePage:nameCharacters")
+                } : null), jk !== pk && (Bk.current = "changed"), yk(jk)
               }
-            }), (0, je.jsx)(Qe.e, {
+            }), (0, nk.jsx)(Uk.d, {
               className: "OnboardingRandomName",
-              ariaLabel: Pe("homePage:onboardingRandomName"),
-              disabled: ue,
+              ariaLabel: Rk("homePage:onboardingRandomName"),
+              disabled: Dk,
               onClick: () => {
                 (() => {
-                  if (Re(null), null === ye || Ne.isLoggedIn()) return De((0, Te.e)()), void(Xe.current = "rolled");
-                  pe((0, ge.m)(Ne), (ee => {
-                    var Pe, Me;
-                    if ("refused" === ee.outcome || "failed" === ee.outcome) return De(Ne.getPlayerName()), Xe.current = null !== (Pe = null === (Me = ke.current) || void 0 === Me ? void 0 : Me.outcome) && void 0 !== Pe ? Pe : "Ax", void Re({
+                  if (Ck(null), null === Qk || jk.isLoggedIn()) return Fk((0, fk.g)()), void(Bk.current = "rolled");
+                  tk((0, Vk.m)(jk), (kk => {
+                    var Rk, rk;
+                    if ("refused" === kk.outcome || "failed" === kk.outcome) return Fk(jk.getPlayerName()), Bk.current = null !== (Rk = null === (rk = zk.current) || void 0 === rk ? void 0 : rk.outcome) && void 0 !== Rk ? Rk : "DA", void Ck({
                       kind: "error",
-                      message: Ue(ee)
+                      message: Jk(kk)
                     });
-                    Xe.current = "rolled", ke.current = {
-                      name: ee.name,
+                    Bk.current = "rolled", zk.current = {
+                      name: kk.name,
                       outcome: "rolled"
-                    }, De(ee.name)
+                    }, Fk(kk.name)
                   }))
                 })()
               },
-              children: (0, je.jsx)(Ze.b, {
+              children: (0, nk.jsx)(qk.e, {
                 name: "dice"
               })
             })]
-          }), "suffixed" === (null === xe || void 0 === xe ? void 0 : xe.kind) && (0, je.jsx)("div", {
+          }), "suffixed" === (null === Ak || void 0 === Ak ? void 0 : Ak.kind) && (0, nk.jsx)("div", {
             className: "OnboardingNameNote",
-            children: Pe("homePage:onboardingNameSuffixed", {
-              taken: xe.taken,
-              name: xe.name
+            children: Rk("homePage:onboardingNameSuffixed", {
+              taken: Ak.taken,
+              name: Ak.name
             })
-          }), null !== Be && (0, je.jsx)("div", {
+          }), null !== Pk && (0, nk.jsx)("div", {
             className: "OnboardingNameNote OnboardingNameError",
-            children: Be
+            children: Pk
           })]
         }),
         submit: () => {
-          if (!ue && null !== We) {
-            if (null === ye) {
-              if (we(We)) return;
-              return Je.current = document.activeElement === te.current, Ke.current = !0, He(!0), void Re(null)
+          if (!Dk && null !== pk) {
+            if (null === Qk) {
+              if (Nk(pk)) return;
+              return Hk.current = document.activeElement === Tk.current, Kk.current = !0, bk(!0), void Ck(null)
             }
-            Ee(We)
+            vk(pk)
           }
         },
-        busy: ue,
-        ready: null !== We,
-        hadFocus: me
+        busy: Dk,
+        ready: null !== pk,
+        hadFocus: Gk
       }
     }
 
-    function Ce(ee) {
-      return ee < 500
+    function mk(kk) {
+      return kk < 500
     }
 
-    function fe(ee) {
-      return ee < 320
+    function hk(kk) {
+      return kk < 320
     }
 
-    function Ie() {
-      const ee = {
+    function gk() {
+      const kk = {
           finished: !1,
           signIn: !1
         },
-        Pe = {
+        Rk = {
           press: null
         };
-      return le.NotificationProvider.showCustomPopup({
-        body: Ne => (0, je.jsx)(ie, {
-          onFinish: Pe => {
-            ee.finished || ((0, Le.k)(), Pe && (0, Le.z)(), ee.finished = !0, ee.signIn = Pe, Ne())
+      return ck.NotificationProvider.showCustomPopup({
+        body: jk => (0, nk.jsx)(ek, {
+          onFinish: Rk => {
+            kk.finished || ((0, Ek.h)(), Rk && (0, Ek.w)(), kk.finished = !0, kk.signIn = Rk, jk())
           },
-          doneRef: Pe
+          doneRef: Rk
         }),
         middleScreenPopupClassName: "OnboardingPopup",
         disableExitButton: !0,
         ignoreBackgroundPress: !0,
         aboveTouchKeyboard: !0,
         dismiss: () => {
-          var ee;
-          null === (ee = Pe.press) || void 0 === ee || ee.call(Pe)
+          var kk;
+          null === (kk = Rk.press) || void 0 === kk || kk.call(Rk)
         },
         onClose: () => {
-          ee.finished || (0, Le.g)(), ee.signIn && (0, se.h)()
+          kk.finished || (0, Ek.d)(), kk.signIn && (0, yk.e)()
         }
       })
     }
 
-    function ie(ee) {
+    function ek(kk) {
       let {
-        onFinish: Pe,
-        doneRef: Ne
-      } = ee;
+        onFinish: Rk,
+        doneRef: jk
+      } = kk;
       const {
-        t: qe
-      } = (0, Ye.D)(), [le, se] = (0, Me.useState)(!1), me = (0, Me.useRef)(!1), he = Be((() => {
-        Pe(me.current)
-      })), ue = ee => {
-        me.current = ee, se(ee), he.submit()
+        t: Yk
+      } = (0, wk.D)(), [ck, yk] = (0, rk.useState)(!1), Gk = (0, rk.useRef)(!1), Lk = Pk((() => {
+        Rk(Gk.current)
+      })), Dk = kk => {
+        Gk.current = kk, yk(kk), Lk.submit()
       };
-      (0, Me.useEffect)((() => {
-        !he.busy && le && se(!1)
-      }), [he.busy, le]);
-      const He = he.busy ? le ? "signIn" : "done" : null,
-        Xe = ee => ({
-          loading: He === ee,
-          disabled: !he.ready || null !== He && He !== ee
+      (0, rk.useEffect)((() => {
+        !Lk.busy && ck && yk(!1)
+      }), [Lk.busy, ck]);
+      const bk = Lk.busy ? ck ? "signIn" : "done" : null,
+        Bk = kk => ({
+          loading: bk === kk,
+          disabled: !Lk.ready || null !== bk && bk !== kk
         }),
-        de = he.ready && !he.busy ? () => {
-          ue(!1)
+        Ik = Lk.ready && !Lk.busy ? () => {
+          Dk(!1)
         } : null,
-        Ve = function() {
-          const ee = "one_screen_signin" === Ue.e.onboarding_popup_v1,
-            [Pe, Ne] = (0, Me.useState)(null),
-            qe = (0, Fe.d)();
-          (0, Me.useEffect)((() => {
-            ee && (0, we.i)().then((ee => {
-              qe.current && Ne(ee)
+        dk = function() {
+          const kk = "one_screen_signin" === Jk.c.onboarding_popup_v1,
+            [Rk, jk] = (0, rk.useState)(null),
+            Yk = (0, lk.e)();
+          (0, rk.useEffect)((() => {
+            kk && (0, Nk.h)().then((kk => {
+              Yk.current && jk(kk)
             }))
-          }), [ee, qe]);
+          }), [kk, Yk]);
           const {
-            userContext: ye,
-            isUserContextUpdating: Ye
-          } = (0, Se.d)(), [te, le] = (0, Me.useState)(!Ye);
-          (0, Me.useEffect)((() => {
-            Ye || le(!0)
-          }), [Ye]);
-          const se = te && ye.isLoggedIn(),
-            Qe = ee && !0 === Pe && te && !se,
-            xe = ee && !1 !== Pe && !se && (null === Pe || !te),
-            Re = (0, Me.useRef)(!1);
-          return (0, Me.useEffect)((() => {
-            Qe && !Re.current && (Re.current = !0, (0, Le.v)())
-          }), [Qe]), Qe ? "shown" : xe ? "held" : null
+            userContext: Qk,
+            isUserContextUpdating: wk
+          } = (0, Sk.d)(), [Tk, ck] = (0, rk.useState)(!wk);
+          (0, rk.useEffect)((() => {
+            wk || ck(!0)
+          }), [wk]);
+          const yk = Tk && Qk.isLoggedIn(),
+            Uk = kk && !0 === Rk && Tk && !yk,
+            Ak = kk && !1 !== Rk && !yk && (null === Rk || !Tk),
+            Ck = (0, rk.useRef)(!1);
+          return (0, rk.useEffect)((() => {
+            Uk && !Ck.current && (Ck.current = !0, (0, Ek.t)())
+          }), [Uk]), Uk ? "shown" : Ak ? "held" : null
         }();
-      (0, Me.useEffect)((() => (Ne.press = de, () => {
-        Ne.press = null
+      (0, rk.useEffect)((() => (jk.press = Ik, () => {
+        jk.press = null
       })));
-      const [Ze, Ke] = (0, Me.useState)(!1), We = function(ee) {
-        const [Pe, Ne] = (0, Me.useState)(!1);
-        return (0, Me.useLayoutEffect)((() => {
-          if (ee) return (0, te.e)((ee => {
+      const [qk, Kk] = (0, rk.useState)(!1), pk = function(kk) {
+        const [Rk, jk] = (0, rk.useState)(!1);
+        return (0, rk.useLayoutEffect)((() => {
+          if (kk) return (0, Tk.c)((kk => {
             let {
-              height: Pe
-            } = ee;
-            Ne(fe(Pe))
+              height: Rk
+            } = kk;
+            jk(hk(Rk))
           }))
-        }), [ee]), ee && Pe
-      }(he.hadFocus), ke = (0, Me.useRef)(null);
-      (0, Me.useLayoutEffect)((() => {
-        We && ke.current && (ke.current.scrollTop = 0)
-      }), [We]);
-      const De = (0, Re.l)(((ee, Pe) => Ce(Pe))) || We,
-        Je = () => {
-          Ke(!Ze)
+        }), [kk]), kk && Rk
+      }(Lk.hadFocus), zk = (0, rk.useRef)(null);
+      (0, rk.useLayoutEffect)((() => {
+        pk && zk.current && (zk.current.scrollTop = 0)
+      }), [pk]);
+      const Fk = (0, Ck.o)(((kk, Rk) => mk(Rk))) || pk,
+        Hk = () => {
+          Kk(!qk)
         };
-      return (0, Me.useEffect)((() => {
-        (0, Le.t)()
-      }), []), (0, je.jsxs)("div", {
-        className: ye()("Onboarding", {
-          OnboardingShort: We
+      return (0, rk.useEffect)((() => {
+        (0, Ek.p)()
+      }), []), (0, nk.jsxs)("div", {
+        className: Qk()("Onboarding", {
+          OnboardingShort: pk
         }),
-        children: [(0, je.jsx)(xe.b, {
-          children: qe("homePage:onboardingTitle")
-        }), (0, je.jsxs)("div", {
+        children: [(0, nk.jsx)(Ak.c, {
+          children: Yk("homePage:onboardingTitle")
+        }), (0, nk.jsxs)("div", {
           className: "OnboardingBody",
-          ref: ke,
-          children: [he.field, null !== Ve && (0, je.jsx)(Ee, {
-            ...Xe("signIn"),
+          ref: zk,
+          children: [Lk.field, null !== dk && (0, nk.jsx)(vk, {
+            ...Bk("signIn"),
             onPress: () => {
-              ue(!0)
+              Dk(!0)
             },
-            held: "held" === Ve
-          }), (0, je.jsx)(ne, {
-            moreOptions: Ze,
-            onToggleMoreOptions: Je,
-            moreOptionsBelowPresets: !De
+            held: "held" === dk
+          }), (0, nk.jsx)(xk, {
+            moreOptions: qk,
+            onToggleMoreOptions: Hk,
+            moreOptionsBelowPresets: !Fk
           })]
-        }), (0, je.jsxs)("div", {
+        }), (0, nk.jsxs)("div", {
           className: "OnboardingFooter",
-          children: [De && (0, je.jsx)(ze, {
-            open: Ze,
-            onToggle: Je
-          }), (0, je.jsx)(Qe.m, {
+          children: [Fk && (0, nk.jsx)(ak, {
+            open: qk,
+            onToggle: Hk
+          }), (0, nk.jsx)(Uk.j, {
             className: "OnboardingPrimaryButton",
             padDefaultFocus: !0,
-            ...Xe("done"),
+            ...Bk("done"),
             onClick: () => {
-              ue(!1)
+              Dk(!1)
             },
-            children: qe("homePage:onboardingDone")
+            children: Yk("homePage:onboardingDone")
           })]
         })]
       })
     }
   },
-  39067: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => te,
-      f: () => Ye
+  39248: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      c: () => Tk,
+      f: () => wk
     });
-    var Me = Ne(2640),
-      qe = Ne(2006);
-    const ye = new class {
+    var rk = jk(2604),
+      Yk = jk(2015);
+    const Qk = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1, this.inFlight = Promise.resolve(!0), this.sendsInFlight = 0, this.heldWaiters = []
       }
-      save(ee, Pe) {
-        ee !== this.userContext && this.sendHeld(), this.userContext = ee;
-        for (const [Me, qe] of Pe) this.pending.set(Me, qe);
+      save(kk, Rk) {
+        kk !== this.userContext && this.sendHeld(), this.userContext = kk;
+        for (const [rk, Yk] of Rk) this.pending.set(rk, Yk);
         if (null !== this.timer) return;
-        const Ne = this.lastSentAt + 1100 - Date.now();
-        Ne <= 0 ? this.send(ee) : (this.timer = setTimeout((() => {
+        const jk = this.lastSentAt + 1100 - Date.now();
+        jk <= 0 ? this.send(kk) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), Ne), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), jk), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(ee) {
-        const Pe = Array.from(this.pending, (ee => {
-          let [Pe, Ne] = ee;
+      send(kk) {
+        const Rk = Array.from(this.pending, (kk => {
+          let [Rk, jk] = kk;
           return {
-            KN: Pe,
-            zN: Ne
+            lj: Rk,
+            Sj: jk
           }
         }));
         this.pending.clear(), this.lastSentAt = Date.now();
-        const Ne = this.heldWaiters;
+        const jk = this.heldWaiters;
         this.heldWaiters = [];
-        const Me = qe.c.updateCosmetics(ee, Pe).then((() => !0), (ee => (console.error("Failed to update cosmetics", ee), !1))),
-          ye = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
-        this.sendsInFlight++, this.inFlight = Promise.all([ye, Me]).then((ee => {
-          let [Pe, Ne] = ee;
-          return this.sendsInFlight--, Pe && Ne
-        })), this.inFlight.then((ee => {
-          for (const Pe of Ne) Pe(ee)
+        const rk = Yk.d.updateCosmetics(kk, Rk).then((() => !0), (kk => (console.error("Failed to update cosmetics", kk), !1))),
+          Qk = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
+        this.sendsInFlight++, this.inFlight = Promise.all([Qk, rk]).then((kk => {
+          let [Rk, jk] = kk;
+          return this.sendsInFlight--, Rk && jk
+        })), this.inFlight.then((kk => {
+          for (const Rk of jk) Rk(kk)
         }))
       }
       whenSaved() {
-        return null === this.timer ? this.inFlight : new Promise((ee => {
-          this.heldWaiters.push(ee)
+        return null === this.timer ? this.inFlight : new Promise((kk => {
+          this.heldWaiters.push(kk)
         }))
       }
     };
 
-    function Ye() {
-      return ye.whenSaved()
+    function wk() {
+      return Qk.whenSaved()
     }
 
-    function te(ee, Pe) {
-      for (const [Ne, Me] of Pe) ee.setPlayerCosmetics(Ne, Me);
-      if (null === Me.gameBridge.latest("connectedGame").websocketUrl) ye.save(ee, Pe);
+    function Tk(kk, Rk) {
+      for (const [jk, rk] of Rk) kk.setPlayerCosmetics(jk, rk);
+      if (null === rk.gameBridge.latest("connectedGame").websocketUrl) Qk.save(kk, Rk);
       else
-        for (const [Ne, qe] of Pe) Me.gameBridge.send("updateMyCosmetic", {
-          KN: Ne,
-          zN: qe
+        for (const [jk, Yk] of Rk) rk.gameBridge.send("updateMyCosmetic", {
+          lj: jk,
+          Sj: Yk
         })
     }
   },
-  38740: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Xe,
-      g: () => se,
-      j: () => he,
-      m: () => me
+  38943: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Bk,
+      i: () => yk,
+      l: () => Lk,
+      m: () => Gk
     });
-    var Me = Ne(742),
-      qe = Ne(1609),
-      ye = Ne(1541),
-      Ye = Ne(1464),
-      te = Ne(2393);
-    const le = {
+    var rk = jk(761),
+      Yk = jk(1593),
+      Qk = jk(1543),
+      wk = jk(1463),
+      Tk = jk(2368);
+    const ck = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function se(ee) {
-      return le[ee]
+    function yk(kk) {
+      return ck[kk]
     }
 
-    function Qe(ee) {
-      return (0, te.d)(ee) ? "outdated" : ee instanceof Me.b ? 429 === ee.httpCode ? "busy" : "server" : "offline"
+    function Uk(kk) {
+      return (0, Tk.d)(kk) ? "outdated" : kk instanceof rk.d ? 429 === kk.httpCode ? "busy" : "server" : "offline"
     }
 
-    function xe(ee, Pe, Ne) {
-      return (0, Ye.postJsonWithMetricsCookiesAndJsonResponse)(`${ye.clientSideServerUrls.indexUrl}${Pe}`, Ne, {
+    function Ak(kk, Rk, jk) {
+      return (0, wk.postJsonWithMetricsCookiesAndJsonResponse)(`${Qk.clientSideServerUrls.indexUrl}${Rk}`, jk, {
         retries: 3
-      }, ee.getMetricsCookies()).catch((ee => (console.error("Bad response from the server when trying to change name:", Pe, ee), {
+      }, kk.getMetricsCookies()).catch((kk => (console.error("Bad response from the server when trying to change name:", Rk, kk), {
         outcome: "failed",
-        failure: Qe(ee)
+        failure: Uk(kk)
       })))
     }
 
-    function Re(ee) {
-      return "outcome" in ee && "failed" === ee.outcome
+    function Ck(kk) {
+      return "outcome" in kk && "failed" === kk.outcome
     }
 
-    function Le(ee) {
-      return console.error("Error when trying to get with new name from DB", ee), {
+    function Ek(kk) {
+      return console.error("Error when trying to get with new name from DB", kk), {
         outcome: "refused",
-        message: ee
+        message: kk
       }
     }
-    async function me(ee) {
-      const Pe = await xe(ee, "/index/name/random", {});
-      return Re(Pe) ? Pe : "err" in Pe ? Le(Pe.err) : (ee.setPlayerName(Pe.name), {
+    async function Gk(kk) {
+      const Rk = await Ak(kk, "/index/name/random", {});
+      return Ck(Rk) ? Rk : "err" in Rk ? Ek(Rk.err) : (kk.setPlayerName(Rk.name), {
         outcome: "changed",
-        name: Pe.name
+        name: Rk.name
       })
     }
-    async function he(ee, Pe) {
-      const Ne = await xe(ee, "/index/name/update", {
-        name: Pe
+    async function Lk(kk, Rk) {
+      const jk = await Ak(kk, "/index/name/update", {
+        name: Rk
       });
-      return Re(Ne) ? Ne : "err" in Ne ? Le(Ne.err) : Ne.nameExists ? {
+      return Ck(jk) ? jk : "err" in jk ? Ek(jk.err) : jk.nameExists ? {
         outcome: "taken"
-      } : (ee.setPlayerName(Pe), {
+      } : (kk.setPlayerName(Rk), {
         outcome: "changed",
-        name: Pe
+        name: Rk
       })
     }
 
-    function ue(ee, Pe) {
-      let Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const Me = 1 === Pe ? 1 : 10 ** (Pe - 1),
-        ye = String(Me + Math.floor(Ne() * (10 ** Pe - Me)));
-      return `${ee.slice(0,qe.h-Pe)}${ye}`
+    function Dk(kk, Rk) {
+      let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const rk = 1 === Rk ? 1 : 10 ** (Rk - 1),
+        Qk = String(rk + Math.floor(jk() * (10 ** Rk - rk)));
+      return `${kk.slice(0,Yk.i-Rk)}${Qk}`
     }
-    const He = [1, 2, 3, 4];
-    async function Xe(ee, Pe) {
-      const Ne = await he(ee, Pe);
-      if ("taken" !== Ne.outcome) return Ne;
-      for (const Me of He) {
-        const Ne = ue(Pe, Me),
-          qe = await he(ee, Ne);
-        if ("taken" !== qe.outcome) return qe
+    const bk = [1, 2, 3, 4];
+    async function Bk(kk, Rk) {
+      const jk = await Lk(kk, Rk);
+      if ("taken" !== jk.outcome) return jk;
+      for (const rk of bk) {
+        const jk = Dk(Rk, rk),
+          Yk = await Lk(kk, jk);
+        if ("taken" !== Yk.outcome) return Yk
       }
       return {
         outcome: "taken"
@@ -769,4 +769,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

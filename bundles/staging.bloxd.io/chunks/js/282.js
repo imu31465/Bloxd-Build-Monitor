@@ -1,587 +1,587 @@
 export const id = 282;
 export const ids = [281, 282];
 export const modules = {
-  38783: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      b: () => le
+  38983: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => ck
     });
-    var Me = Ne(5398),
-      qe = Ne(1535),
-      ye = Ne(5437),
-      Ye = Ne(1974),
-      te = Ne(1411);
+    var rk = jk(5378),
+      Yk = jk(1528),
+      Qk = jk(5415),
+      wk = jk(1970),
+      Tk = jk(1413);
 
-    function le(ee) {
+    function ck(kk) {
       let {
-        text: Pe,
-        shareLabel: Ne
-      } = ee;
+        text: Rk,
+        shareLabel: jk
+      } = kk;
       const {
-        t: le
-      } = (0, qe.D)(), [se, Qe] = (0, ye.k)(), xe = void 0 !== Ne && (0, ye.f)();
-      return (0, te.jsxs)("div", {
+        t: ck
+      } = (0, Yk.D)(), [yk, Uk] = (0, Qk.j)(), Ak = void 0 !== jk && (0, Qk.e)();
+      return (0, Tk.jsxs)("div", {
         className: "CopyTextRow",
-        children: [(0, te.jsx)("div", {
+        children: [(0, Tk.jsx)("div", {
           className: "CopyTextRowText",
-          children: Pe
-        }), (0, te.jsx)(Ye.e, {
+          children: Rk
+        }), (0, Tk.jsx)(wk.d, {
           className: "CopyTextRowButton",
           onClick: () => {
-            xe ? (0, ye.h)(Pe, {
+            Ak ? (0, Qk.g)(Rk, {
               useShareSheet: !0,
-              onOutcome: ee => {
-                "copied" === ee && Qe()
+              onOutcome: kk => {
+                "copied" === kk && Uk()
               }
-            }) : ((0, Me.h)(Pe).catch((ee => {
-              console.error("Failed to copy text:", ee)
-            })), Qe())
+            }) : ((0, rk.j)(Rk).catch((kk => {
+              console.error("Failed to copy text:", kk)
+            })), Uk())
           },
-          disabled: se,
-          children: se ? le("general:copied") : xe ? Ne : le("general:copy")
+          disabled: yk,
+          children: yk ? ck("general:copied") : Ak ? jk : ck("general:copy")
         })]
       })
     }
   },
-  39150: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      DevPhoneTestOverlay: () => ue
+  39339: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      DevPhoneTestOverlay: () => Dk
     });
-    var Me = Ne(64),
-      qe = Ne(38545),
-      ye = Ne(884),
-      Ye = Ne(420),
-      te = Ne(38783),
-      le = Ne(6147),
-      se = Ne(1663),
-      Qe = Ne(6180),
-      xe = Ne(6184),
-      Re = Ne(1411);
-    const Le = "DevPhoneTest";
+    var rk = jk(76),
+      Yk = jk(38764),
+      Qk = jk(878),
+      wk = jk(429),
+      Tk = jk(38983),
+      ck = jk(6115),
+      yk = jk(1650),
+      Uk = jk(6145),
+      Ak = jk(6149),
+      Ck = jk(1413);
+    const Ek = "DevPhoneTest";
 
-    function me() {
-      const [ee, Pe] = (0, Me.useState)((() => {
-        if ((0, xe.j)(window.location.hostname, (0, Qe.l)())) return window.location.href;
-        const ee = (0, Qe.p)();
-        return null !== ee ? (0, xe.v)(window.location.href, ee) : void 0
+    function Gk() {
+      const [kk, Rk] = (0, rk.useState)((() => {
+        if ((0, Ak.k)(window.location.hostname, (0, Uk.q)())) return window.location.href;
+        const kk = (0, Uk.w)();
+        return null !== kk ? (0, Ak.t)(window.location.href, kk) : void 0
       }));
-      return (0, Me.useEffect)((() => {
-        if (void 0 !== ee) return;
-        let Ne = !0;
+      return (0, rk.useEffect)((() => {
+        if (void 0 !== kk) return;
+        let jk = !0;
         return async function() {
-          if ((0, ye.m)(Ye.c.localDomain)) return Ye.c.localDomain;
+          if ((0, Qk.o)(wk.b.localDomain)) return wk.b.localDomain;
           try {
-            const ee = await fetch(ye.c, {
+            const kk = await fetch(Qk.b, {
                 cache: "no-store"
               }),
               {
-                addresses: Pe
-              } = await ee.json();
-            return Array.isArray(Pe) && "string" === typeof Pe[0] ? Pe[0] : null
-          } catch (ee) {
-            return console.warn("The dev server gave no LAN address for the phone link", ee), null
+                addresses: Rk
+              } = await kk.json();
+            return Array.isArray(Rk) && "string" === typeof Rk[0] ? Rk[0] : null
+          } catch (kk) {
+            return console.warn("The dev server gave no LAN address for the phone link", kk), null
           }
-        }().then((ee => {
-          Ne && Pe((0, xe.n)(window.location.href, ee, (0, Qe.l)()))
+        }().then((kk => {
+          jk && Rk((0, Ak.o)(window.location.href, kk, (0, Uk.q)()))
         })), () => {
-          Ne = !1
+          jk = !1
         }
-      }), [ee]), ee
+      }), [kk]), kk
     }
 
-    function he(ee) {
+    function Lk(kk) {
       let {
-        text: Pe
-      } = ee;
+        text: Rk
+      } = kk;
       const {
-        data: Ne,
-        size: ye
-      } = (0, Me.useMemo)((() => (0, qe.encode)(Pe, {
+        data: jk,
+        size: Qk
+      } = (0, rk.useMemo)((() => (0, Yk.encode)(Rk, {
         ecc: "M",
         border: 4
-      })), [Pe]), Ye = Ne.flatMap(((ee, Pe) => ee.map(((ee, Ne) => ee ? `M${Ne} ${Pe}h1v1h-1z` : "")))).join("");
-      return (0, Re.jsxs)("svg", {
+      })), [Rk]), wk = jk.flatMap(((kk, Rk) => kk.map(((kk, jk) => kk ? `M${jk} ${Rk}h1v1h-1z` : "")))).join("");
+      return (0, Ck.jsxs)("svg", {
         className: "DevPhoneTestQr",
-        viewBox: `0 0 ${ye} ${ye}`,
+        viewBox: `0 0 ${Qk} ${Qk}`,
         shapeRendering: "crispEdges",
         role: "img",
-        "aria-label": Pe,
-        children: [(0, Re.jsx)("rect", {
-          width: ye,
-          height: ye,
+        "aria-label": Rk,
+        children: [(0, Ck.jsx)("rect", {
+          width: Qk,
+          height: Qk,
           fill: "white"
-        }), (0, Re.jsx)("path", {
-          d: Ye,
+        }), (0, Ck.jsx)("path", {
+          d: wk,
           fill: "black"
         })]
       })
     }
 
-    function ue(ee) {
+    function Dk(kk) {
       let {
-        onDismiss: Pe
-      } = ee;
-      const Ne = me(),
-        qe = (0, Me.useRef)({
+        onDismiss: Rk
+      } = kk;
+      const jk = Gk(),
+        Yk = (0, rk.useRef)({
           run: 0,
           at: -1 / 0
         });
-      (0, le.h)("skipped"), (0, Me.useEffect)((() => ((0, se.A)(Le, {
+      (0, ck.g)("skipped"), (0, rk.useEffect)((() => ((0, yk.w)(Ek, {
         overridesPause: !0
       }), () => {
-        (0, se.w)(Le)
+        (0, yk.t)(Ek)
       })), []);
-      return (0, Re.jsxs)("div", {
+      return (0, Ck.jsxs)("div", {
         className: "DevPhoneTestOverlay",
-        children: [(0, Re.jsxs)("h1", {
+        children: [(0, Ck.jsxs)("h1", {
           className: "DevPhoneTestTitle",
-          children: ["Test on your ", (0, Re.jsx)("span", {
+          children: ["Test on your ", (0, Ck.jsx)("span", {
             onClick: () => {
-              const ee = performance.now();
-              qe.current = {
-                run: (0, xe.i)(qe.current.run, qe.current.at, ee),
-                at: ee
-              }, qe.current.run >= xe.b && ((0, Qe.c)(), Pe())
+              const kk = performance.now();
+              Yk.current = {
+                run: (0, Ak.j)(Yk.current.run, Yk.current.at, kk),
+                at: kk
+              }, Yk.current.run >= Ak.e && ((0, Uk.e)(), Rk())
             },
             children: "p"
           }), "hone"]
-        }), null === Ne && (0, Re.jsx)("p", {
+        }), null === jk && (0, Ck.jsx)("p", {
           className: "DevPhoneTestBody",
           children: "Set localDomain in packages/shared/src/localConfigValues.ts to this computer's network address (e.g. 192.168.1.100), or for a build reached through a tunnel, open the link npm run dev:phone-forward prints."
-        }), null !== Ne && void 0 !== Ne && (0, Re.jsxs)(Re.Fragment, {
-          children: [(0, Re.jsx)("p", {
+        }), null !== jk && void 0 !== jk && (0, Ck.jsxs)(Ck.Fragment, {
+          children: [(0, Ck.jsx)("p", {
             className: "DevPhoneTestBody",
             children: "Scan to open this page."
-          }), (0, Re.jsx)(he, {
-            text: Ne
-          }), (0, Re.jsx)(te.b, {
-            text: Ne,
+          }), (0, Ck.jsx)(Lk, {
+            text: jk
+          }), (0, Ck.jsx)(Tk.e, {
+            text: jk,
             shareLabel: "Send to phone"
           })]
         })]
       })
     }
   },
-  38545: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      encode: () => ne
+  38764: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      encode: () => xk
     });
-    var Me = (ee => (ee[ee.Border = -1] = "Border", ee[ee.Data = 0] = "Data", ee[ee.Function = 1] = "Function", ee[ee.Position = 2] = "Position", ee[ee.Timing = 3] = "Timing", ee[ee.Alignment = 4] = "Alignment", ee))(Me || {});
-    const qe = [1, 0],
-      ye = [2, 3],
-      Ye = [3, 2],
-      te = {
+    var rk = (kk => (kk[kk.Border = -1] = "Border", kk[kk.Data = 0] = "Data", kk[kk.Function = 1] = "Function", kk[kk.Position = 2] = "Position", kk[kk.Timing = 3] = "Timing", kk[kk.Alignment = 4] = "Alignment", kk))(rk || {});
+    const Yk = [1, 0],
+      Qk = [2, 3],
+      wk = [3, 2],
+      Tk = {
         L: [0, 1],
-        M: qe,
-        Q: ye,
-        H: Ye
+        M: Yk,
+        Q: Qk,
+        H: wk
       },
-      le = /^\d*$/,
-      se = /^[A-Z0-9 $%*+./:-]*$/,
-      Qe = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
-      xe = 1,
-      Re = 40,
-      Le = [
+      ck = /^\d*$/,
+      yk = /^[A-Z0-9 $%*+./:-]*$/,
+      Uk = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
+      Ak = 1,
+      Ck = 40,
+      Ek = [
         [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
         [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24, 24, 28, 28, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28],
         [-1, 13, 22, 18, 26, 18, 24, 18, 22, 20, 24, 28, 26, 24, 20, 30, 24, 28, 28, 26, 30, 28, 30, 30, 30, 30, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
         [-1, 17, 28, 22, 16, 22, 28, 26, 26, 24, 28, 24, 28, 22, 24, 24, 30, 28, 28, 26, 28, 30, 24, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
       ],
-      me = [
+      Gk = [
         [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12, 12, 12, 13, 14, 15, 16, 17, 18, 19, 19, 20, 21, 22, 24, 25],
         [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5, 5, 8, 9, 9, 10, 10, 11, 13, 14, 16, 17, 17, 18, 20, 21, 23, 25, 26, 28, 29, 31, 33, 35, 37, 38, 40, 43, 45, 47, 49],
         [-1, 1, 1, 2, 2, 4, 4, 6, 6, 8, 8, 8, 10, 12, 16, 12, 17, 16, 18, 21, 20, 23, 23, 25, 27, 29, 34, 34, 35, 38, 40, 43, 45, 48, 51, 53, 56, 59, 62, 65, 68],
         [-1, 1, 1, 2, 4, 4, 4, 5, 6, 8, 8, 11, 11, 16, 16, 18, 16, 19, 21, 25, 25, 25, 34, 30, 32, 35, 37, 40, 42, 45, 48, 51, 54, 57, 60, 63, 66, 70, 74, 77, 81]
       ];
-    class he {
-      constructor(ee, Pe, Ne, Me) {
-        if (this.version = ee, this.ecc = Pe, ee < xe || ee > Re) throw new RangeError("Version value out of range");
-        if (Me < -1 || Me > 7) throw new RangeError("Mask value out of range");
-        this.size = 4 * ee + 17;
-        const qe = Array.from({
+    class Lk {
+      constructor(kk, Rk, jk, rk) {
+        if (this.version = kk, this.ecc = Rk, kk < Ak || kk > Ck) throw new RangeError("Version value out of range");
+        if (rk < -1 || rk > 7) throw new RangeError("Mask value out of range");
+        this.size = 4 * kk + 17;
+        const Yk = Array.from({
           length: this.size
         }).fill(!1);
-        for (let Ye = 0; Ye < this.size; Ye++) this.modules.push(qe.slice()), this.types.push(qe.map((() => 0)));
+        for (let wk = 0; wk < this.size; wk++) this.modules.push(Yk.slice()), this.types.push(Yk.map((() => 0)));
         this.drawFunctionPatterns();
-        const ye = this.addEccAndInterleave(Ne);
-        if (this.drawCodewords(ye), -1 === Me) {
-          let ee = 1e9;
-          for (let Pe = 0; Pe < 8; Pe++) {
-            this.applyMask(Pe), this.drawFormatBits(Pe);
-            const Ne = this.getPenaltyScore();
-            Ne < ee && (Me = Pe, ee = Ne), this.applyMask(Pe)
+        const Qk = this.addEccAndInterleave(jk);
+        if (this.drawCodewords(Qk), -1 === rk) {
+          let kk = 1e9;
+          for (let Rk = 0; Rk < 8; Rk++) {
+            this.applyMask(Rk), this.drawFormatBits(Rk);
+            const jk = this.getPenaltyScore();
+            jk < kk && (rk = Rk, kk = jk), this.applyMask(Rk)
           }
         }
-        this.mask = Me, this.applyMask(Me), this.drawFormatBits(Me)
+        this.mask = rk, this.applyMask(rk), this.drawFormatBits(rk)
       }
       size;
       mask;
       modules = [];
       types = [];
-      getModule(ee, Pe) {
-        return ee >= 0 && ee < this.size && Pe >= 0 && Pe < this.size && this.modules[Pe][ee]
+      getModule(kk, Rk) {
+        return kk >= 0 && kk < this.size && Rk >= 0 && Rk < this.size && this.modules[Rk][kk]
       }
       drawFunctionPatterns() {
-        for (let Ne = 0; Ne < this.size; Ne++) this.setFunctionModule(6, Ne, Ne % 2 === 0, Me.Timing), this.setFunctionModule(Ne, 6, Ne % 2 === 0, Me.Timing);
+        for (let jk = 0; jk < this.size; jk++) this.setFunctionModule(6, jk, jk % 2 === 0, rk.Timing), this.setFunctionModule(jk, 6, jk % 2 === 0, rk.Timing);
         this.drawFinderPattern(3, 3), this.drawFinderPattern(this.size - 4, 3), this.drawFinderPattern(3, this.size - 4);
-        const ee = this.getAlignmentPatternPositions(),
-          Pe = ee.length;
-        for (let Ne = 0; Ne < Pe; Ne++)
-          for (let Me = 0; Me < Pe; Me++) 0 === Ne && 0 === Me || 0 === Ne && Me === Pe - 1 || Ne === Pe - 1 && 0 === Me || this.drawAlignmentPattern(ee[Ne], ee[Me]);
+        const kk = this.getAlignmentPatternPositions(),
+          Rk = kk.length;
+        for (let jk = 0; jk < Rk; jk++)
+          for (let rk = 0; rk < Rk; rk++) 0 === jk && 0 === rk || 0 === jk && rk === Rk - 1 || jk === Rk - 1 && 0 === rk || this.drawAlignmentPattern(kk[jk], kk[rk]);
         this.drawFormatBits(0), this.drawVersion()
       }
-      drawFormatBits(ee) {
-        const Pe = this.ecc[1] << 3 | ee;
-        let Ne = Pe;
-        for (let qe = 0; qe < 10; qe++) Ne = Ne << 1 ^ 1335 * (Ne >>> 9);
-        const Me = 21522 ^ (Pe << 10 | Ne);
-        for (let qe = 0; qe <= 5; qe++) this.setFunctionModule(8, qe, He(Me, qe));
-        this.setFunctionModule(8, 7, He(Me, 6)), this.setFunctionModule(8, 8, He(Me, 7)), this.setFunctionModule(7, 8, He(Me, 8));
-        for (let qe = 9; qe < 15; qe++) this.setFunctionModule(14 - qe, 8, He(Me, qe));
-        for (let qe = 0; qe < 8; qe++) this.setFunctionModule(this.size - 1 - qe, 8, He(Me, qe));
-        for (let qe = 8; qe < 15; qe++) this.setFunctionModule(8, this.size - 15 + qe, He(Me, qe));
+      drawFormatBits(kk) {
+        const Rk = this.ecc[1] << 3 | kk;
+        let jk = Rk;
+        for (let Yk = 0; Yk < 10; Yk++) jk = jk << 1 ^ 1335 * (jk >>> 9);
+        const rk = 21522 ^ (Rk << 10 | jk);
+        for (let Yk = 0; Yk <= 5; Yk++) this.setFunctionModule(8, Yk, bk(rk, Yk));
+        this.setFunctionModule(8, 7, bk(rk, 6)), this.setFunctionModule(8, 8, bk(rk, 7)), this.setFunctionModule(7, 8, bk(rk, 8));
+        for (let Yk = 9; Yk < 15; Yk++) this.setFunctionModule(14 - Yk, 8, bk(rk, Yk));
+        for (let Yk = 0; Yk < 8; Yk++) this.setFunctionModule(this.size - 1 - Yk, 8, bk(rk, Yk));
+        for (let Yk = 8; Yk < 15; Yk++) this.setFunctionModule(8, this.size - 15 + Yk, bk(rk, Yk));
         this.setFunctionModule(8, this.size - 8, !0)
       }
       drawVersion() {
         if (this.version < 7) return;
-        let ee = this.version;
-        for (let Ne = 0; Ne < 12; Ne++) ee = ee << 1 ^ 7973 * (ee >>> 11);
-        const Pe = this.version << 12 | ee;
-        for (let Ne = 0; Ne < 18; Ne++) {
-          const ee = He(Pe, Ne),
-            Me = this.size - 11 + Ne % 3,
-            qe = Math.floor(Ne / 3);
-          this.setFunctionModule(Me, qe, ee), this.setFunctionModule(qe, Me, ee)
+        let kk = this.version;
+        for (let jk = 0; jk < 12; jk++) kk = kk << 1 ^ 7973 * (kk >>> 11);
+        const Rk = this.version << 12 | kk;
+        for (let jk = 0; jk < 18; jk++) {
+          const kk = bk(Rk, jk),
+            rk = this.size - 11 + jk % 3,
+            Yk = Math.floor(jk / 3);
+          this.setFunctionModule(rk, Yk, kk), this.setFunctionModule(Yk, rk, kk)
         }
       }
-      drawFinderPattern(ee, Pe) {
-        for (let Ne = -4; Ne <= 4; Ne++)
-          for (let qe = -4; qe <= 4; qe++) {
-            const ye = Math.max(Math.abs(qe), Math.abs(Ne)),
-              Ye = ee + qe,
-              te = Pe + Ne;
-            Ye >= 0 && Ye < this.size && te >= 0 && te < this.size && this.setFunctionModule(Ye, te, 2 !== ye && 4 !== ye, Me.Position)
+      drawFinderPattern(kk, Rk) {
+        for (let jk = -4; jk <= 4; jk++)
+          for (let Yk = -4; Yk <= 4; Yk++) {
+            const Qk = Math.max(Math.abs(Yk), Math.abs(jk)),
+              wk = kk + Yk,
+              Tk = Rk + jk;
+            wk >= 0 && wk < this.size && Tk >= 0 && Tk < this.size && this.setFunctionModule(wk, Tk, 2 !== Qk && 4 !== Qk, rk.Position)
           }
       }
-      drawAlignmentPattern(ee, Pe) {
-        for (let Ne = -2; Ne <= 2; Ne++)
-          for (let qe = -2; qe <= 2; qe++) this.setFunctionModule(ee + qe, Pe + Ne, 1 !== Math.max(Math.abs(qe), Math.abs(Ne)), Me.Alignment)
+      drawAlignmentPattern(kk, Rk) {
+        for (let jk = -2; jk <= 2; jk++)
+          for (let Yk = -2; Yk <= 2; Yk++) this.setFunctionModule(kk + Yk, Rk + jk, 1 !== Math.max(Math.abs(Yk), Math.abs(jk)), rk.Alignment)
       }
-      setFunctionModule(ee, Pe, Ne) {
-        let qe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Me.Function;
-        this.modules[Pe][ee] = Ne, this.types[Pe][ee] = qe
+      setFunctionModule(kk, Rk, jk) {
+        let Yk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : rk.Function;
+        this.modules[Rk][kk] = jk, this.types[Rk][kk] = Yk
       }
-      addEccAndInterleave(ee) {
-        const Pe = this.version,
-          Ne = this.ecc;
-        if (ee.length !== ve(Pe, Ne)) throw new RangeError("Invalid argument");
-        const Me = me[Ne[0]][Pe],
-          qe = Le[Ne[0]][Pe],
-          ye = Math.floor(Je(Pe) / 8),
-          Ye = Me - ye % Me,
-          te = Math.floor(ye / Me),
-          le = [],
-          se = function(ee) {
-            if (ee < 1 || ee > 255) throw new RangeError("Degree out of range");
-            const Pe = [];
-            for (let Me = 0; Me < ee - 1; Me++) Pe.push(0);
-            Pe.push(1);
-            let Ne = 1;
-            for (let Me = 0; Me < ee; Me++) {
-              for (let ee = 0; ee < Pe.length; ee++) Pe[ee] = Ae(Pe[ee], Ne), ee + 1 < Pe.length && (Pe[ee] ^= Pe[ee + 1]);
-              Ne = Ae(Ne, 2)
+      addEccAndInterleave(kk) {
+        const Rk = this.version,
+          jk = this.ecc;
+        if (kk.length !== Zk(Rk, jk)) throw new RangeError("Invalid argument");
+        const rk = Gk[jk[0]][Rk],
+          Yk = Ek[jk[0]][Rk],
+          Qk = Math.floor(Hk(Rk) / 8),
+          wk = rk - Qk % rk,
+          Tk = Math.floor(Qk / rk),
+          ck = [],
+          yk = function(kk) {
+            if (kk < 1 || kk > 255) throw new RangeError("Degree out of range");
+            const Rk = [];
+            for (let rk = 0; rk < kk - 1; rk++) Rk.push(0);
+            Rk.push(1);
+            let jk = 1;
+            for (let rk = 0; rk < kk; rk++) {
+              for (let kk = 0; kk < Rk.length; kk++) Rk[kk] = Xk(Rk[kk], jk), kk + 1 < Rk.length && (Rk[kk] ^= Rk[kk + 1]);
+              jk = Xk(jk, 2)
             }
-            return Pe
-          }(qe);
-        for (let xe = 0, Re = 0; xe < Me; xe++) {
-          const Pe = ee.slice(Re, Re + te - qe + (xe < Ye ? 0 : 1));
-          Re += Pe.length;
-          const Ne = pe(Pe, se);
-          xe < Ye && Pe.push(0), le.push(Pe.concat(Ne))
+            return Rk
+          }(Yk);
+        for (let Ak = 0, Ck = 0; Ak < rk; Ak++) {
+          const Rk = kk.slice(Ck, Ck + Tk - Yk + (Ak < wk ? 0 : 1));
+          Ck += Rk.length;
+          const jk = tk(Rk, yk);
+          Ak < wk && Rk.push(0), ck.push(Rk.concat(jk))
         }
-        const Qe = [];
-        for (let xe = 0; xe < le[0].length; xe++) le.forEach(((ee, Pe) => {
-          (xe !== te - qe || Pe >= Ye) && Qe.push(ee[xe])
+        const Uk = [];
+        for (let Ak = 0; Ak < ck[0].length; Ak++) ck.forEach(((kk, Rk) => {
+          (Ak !== Tk - Yk || Rk >= wk) && Uk.push(kk[Ak])
         }));
-        return Qe
+        return Uk
       }
-      drawCodewords(ee) {
-        if (ee.length !== Math.floor(Je(this.version) / 8)) throw new RangeError("Invalid argument");
-        let Pe = 0;
-        for (let Ne = this.size - 1; Ne >= 1; Ne -= 2) {
-          6 === Ne && (Ne = 5);
-          for (let Me = 0; Me < this.size; Me++)
-            for (let qe = 0; qe < 2; qe++) {
-              const ye = Ne - qe,
-                Ye = 0 === (Ne + 1 & 2) ? this.size - 1 - Me : Me;
-              !this.types[Ye][ye] && Pe < 8 * ee.length && (this.modules[Ye][ye] = He(ee[Pe >>> 3], 7 - (7 & Pe)), Pe++)
+      drawCodewords(kk) {
+        if (kk.length !== Math.floor(Hk(this.version) / 8)) throw new RangeError("Invalid argument");
+        let Rk = 0;
+        for (let jk = this.size - 1; jk >= 1; jk -= 2) {
+          6 === jk && (jk = 5);
+          for (let rk = 0; rk < this.size; rk++)
+            for (let Yk = 0; Yk < 2; Yk++) {
+              const Qk = jk - Yk,
+                wk = 0 === (jk + 1 & 2) ? this.size - 1 - rk : rk;
+              !this.types[wk][Qk] && Rk < 8 * kk.length && (this.modules[wk][Qk] = bk(kk[Rk >>> 3], 7 - (7 & Rk)), Rk++)
             }
         }
       }
-      applyMask(ee) {
-        if (ee < 0 || ee > 7) throw new RangeError("Mask value out of range");
-        for (let Pe = 0; Pe < this.size; Pe++)
-          for (let Ne = 0; Ne < this.size; Ne++) {
-            let Me;
-            switch (ee) {
+      applyMask(kk) {
+        if (kk < 0 || kk > 7) throw new RangeError("Mask value out of range");
+        for (let Rk = 0; Rk < this.size; Rk++)
+          for (let jk = 0; jk < this.size; jk++) {
+            let rk;
+            switch (kk) {
               case 0:
-                Me = (Ne + Pe) % 2 === 0;
+                rk = (jk + Rk) % 2 === 0;
                 break;
               case 1:
-                Me = Pe % 2 === 0;
+                rk = Rk % 2 === 0;
                 break;
               case 2:
-                Me = Ne % 3 === 0;
+                rk = jk % 3 === 0;
                 break;
               case 3:
-                Me = (Ne + Pe) % 3 === 0;
+                rk = (jk + Rk) % 3 === 0;
                 break;
               case 4:
-                Me = (Math.floor(Ne / 3) + Math.floor(Pe / 2)) % 2 === 0;
+                rk = (Math.floor(jk / 3) + Math.floor(Rk / 2)) % 2 === 0;
                 break;
               case 5:
-                Me = Ne * Pe % 2 + Ne * Pe % 3 === 0;
+                rk = jk * Rk % 2 + jk * Rk % 3 === 0;
                 break;
               case 6:
-                Me = (Ne * Pe % 2 + Ne * Pe % 3) % 2 === 0;
+                rk = (jk * Rk % 2 + jk * Rk % 3) % 2 === 0;
                 break;
               case 7:
-                Me = ((Ne + Pe) % 2 + Ne * Pe % 3) % 2 === 0;
+                rk = ((jk + Rk) % 2 + jk * Rk % 3) % 2 === 0;
                 break;
               default:
                 throw new Error("Unreachable")
-            }!this.types[Pe][Ne] && Me && (this.modules[Pe][Ne] = !this.modules[Pe][Ne])
+            }!this.types[Rk][jk] && rk && (this.modules[Rk][jk] = !this.modules[Rk][jk])
           }
       }
       getPenaltyScore() {
-        let ee = 0;
-        for (let Me = 0; Me < this.size; Me++) {
-          let Pe = !1,
-            Ne = 0;
-          const qe = [0, 0, 0, 0, 0, 0, 0];
-          for (let ye = 0; ye < this.size; ye++) this.modules[Me][ye] === Pe ? (Ne++, 5 === Ne ? ee += 3 : Ne > 5 && ee++) : (this.finderPenaltyAddHistory(Ne, qe), Pe || (ee += 40 * this.finderPenaltyCountPatterns(qe)), Pe = this.modules[Me][ye], Ne = 1);
-          ee += 40 * this.finderPenaltyTerminateAndCount(Pe, Ne, qe)
+        let kk = 0;
+        for (let rk = 0; rk < this.size; rk++) {
+          let Rk = !1,
+            jk = 0;
+          const Yk = [0, 0, 0, 0, 0, 0, 0];
+          for (let Qk = 0; Qk < this.size; Qk++) this.modules[rk][Qk] === Rk ? (jk++, 5 === jk ? kk += 3 : jk > 5 && kk++) : (this.finderPenaltyAddHistory(jk, Yk), Rk || (kk += 40 * this.finderPenaltyCountPatterns(Yk)), Rk = this.modules[rk][Qk], jk = 1);
+          kk += 40 * this.finderPenaltyTerminateAndCount(Rk, jk, Yk)
         }
-        for (let Me = 0; Me < this.size; Me++) {
-          let Pe = !1,
-            Ne = 0;
-          const qe = [0, 0, 0, 0, 0, 0, 0];
-          for (let ye = 0; ye < this.size; ye++) this.modules[ye][Me] === Pe ? (Ne++, 5 === Ne ? ee += 3 : Ne > 5 && ee++) : (this.finderPenaltyAddHistory(Ne, qe), Pe || (ee += 40 * this.finderPenaltyCountPatterns(qe)), Pe = this.modules[ye][Me], Ne = 1);
-          ee += 40 * this.finderPenaltyTerminateAndCount(Pe, Ne, qe)
+        for (let rk = 0; rk < this.size; rk++) {
+          let Rk = !1,
+            jk = 0;
+          const Yk = [0, 0, 0, 0, 0, 0, 0];
+          for (let Qk = 0; Qk < this.size; Qk++) this.modules[Qk][rk] === Rk ? (jk++, 5 === jk ? kk += 3 : jk > 5 && kk++) : (this.finderPenaltyAddHistory(jk, Yk), Rk || (kk += 40 * this.finderPenaltyCountPatterns(Yk)), Rk = this.modules[Qk][rk], jk = 1);
+          kk += 40 * this.finderPenaltyTerminateAndCount(Rk, jk, Yk)
         }
-        for (let Me = 0; Me < this.size - 1; Me++)
-          for (let Pe = 0; Pe < this.size - 1; Pe++) {
-            const Ne = this.modules[Me][Pe];
-            Ne === this.modules[Me][Pe + 1] && Ne === this.modules[Me + 1][Pe] && Ne === this.modules[Me + 1][Pe + 1] && (ee += 3)
+        for (let rk = 0; rk < this.size - 1; rk++)
+          for (let Rk = 0; Rk < this.size - 1; Rk++) {
+            const jk = this.modules[rk][Rk];
+            jk === this.modules[rk][Rk + 1] && jk === this.modules[rk + 1][Rk] && jk === this.modules[rk + 1][Rk + 1] && (kk += 3)
           }
-        let Pe = 0;
-        for (const Me of this.modules) Pe = Me.reduce(((ee, Pe) => ee + (Pe ? 1 : 0)), Pe);
-        const Ne = this.size * this.size;
-        return ee += 10 * (Math.ceil(Math.abs(20 * Pe - 10 * Ne) / Ne) - 1), ee
+        let Rk = 0;
+        for (const rk of this.modules) Rk = rk.reduce(((kk, Rk) => kk + (Rk ? 1 : 0)), Rk);
+        const jk = this.size * this.size;
+        return kk += 10 * (Math.ceil(Math.abs(20 * Rk - 10 * jk) / jk) - 1), kk
       }
       getAlignmentPatternPositions() {
         if (1 === this.version) return [];
         {
-          const ee = Math.floor(this.version / 7) + 2,
-            Pe = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * ee - 2)),
-            Ne = [6];
-          for (let Me = this.size - 7; Ne.length < ee; Me -= Pe) Ne.splice(1, 0, Me);
-          return Ne
+          const kk = Math.floor(this.version / 7) + 2,
+            Rk = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * kk - 2)),
+            jk = [6];
+          for (let rk = this.size - 7; jk.length < kk; rk -= Rk) jk.splice(1, 0, rk);
+          return jk
         }
       }
-      finderPenaltyCountPatterns(ee) {
-        const Pe = ee[1],
-          Ne = Pe > 0 && ee[2] === Pe && ee[3] === 3 * Pe && ee[4] === Pe && ee[5] === Pe;
-        return (Ne && ee[0] >= 4 * Pe && ee[6] >= Pe ? 1 : 0) + (Ne && ee[6] >= 4 * Pe && ee[0] >= Pe ? 1 : 0)
+      finderPenaltyCountPatterns(kk) {
+        const Rk = kk[1],
+          jk = Rk > 0 && kk[2] === Rk && kk[3] === 3 * Rk && kk[4] === Rk && kk[5] === Rk;
+        return (jk && kk[0] >= 4 * Rk && kk[6] >= Rk ? 1 : 0) + (jk && kk[6] >= 4 * Rk && kk[0] >= Rk ? 1 : 0)
       }
-      finderPenaltyTerminateAndCount(ee, Pe, Ne) {
-        return ee && (this.finderPenaltyAddHistory(Pe, Ne), Pe = 0), Pe += this.size, this.finderPenaltyAddHistory(Pe, Ne), this.finderPenaltyCountPatterns(Ne)
+      finderPenaltyTerminateAndCount(kk, Rk, jk) {
+        return kk && (this.finderPenaltyAddHistory(Rk, jk), Rk = 0), Rk += this.size, this.finderPenaltyAddHistory(Rk, jk), this.finderPenaltyCountPatterns(jk)
       }
-      finderPenaltyAddHistory(ee, Pe) {
-        0 === Pe[0] && (ee += this.size), Pe.pop(), Pe.unshift(ee)
+      finderPenaltyAddHistory(kk, Rk) {
+        0 === Rk[0] && (kk += this.size), Rk.pop(), Rk.unshift(kk)
       }
     }
 
-    function ue(ee, Pe, Ne) {
-      if (Pe < 0 || Pe > 31 || ee >>> Pe !== 0) throw new RangeError("Value out of range");
-      for (let Me = Pe - 1; Me >= 0; Me--) Ne.push(ee >>> Me & 1)
+    function Dk(kk, Rk, jk) {
+      if (Rk < 0 || Rk > 31 || kk >>> Rk !== 0) throw new RangeError("Value out of range");
+      for (let rk = Rk - 1; rk >= 0; rk--) jk.push(kk >>> rk & 1)
     }
 
-    function He(ee, Pe) {
-      return 0 !== (ee >>> Pe & 1)
+    function bk(kk, Rk) {
+      return 0 !== (kk >>> Rk & 1)
     }
-    class Xe {
-      constructor(ee, Pe, Ne) {
-        if (this.mode = ee, this.numChars = Pe, this.bitData = Ne, Pe < 0) throw new RangeError("Invalid argument");
-        this.bitData = Ne.slice()
+    class Bk {
+      constructor(kk, Rk, jk) {
+        if (this.mode = kk, this.numChars = Rk, this.bitData = jk, Rk < 0) throw new RangeError("Invalid argument");
+        this.bitData = jk.slice()
       }
       getData() {
         return this.bitData.slice()
       }
     }
-    const de = [1, 10, 12, 14],
-      Ve = [2, 9, 11, 13],
-      Fe = [4, 8, 16, 16];
+    const Ik = [1, 10, 12, 14],
+      dk = [2, 9, 11, 13],
+      lk = [4, 8, 16, 16];
 
-    function Se(ee, Pe) {
-      return ee[Math.floor((Pe + 7) / 17) + 1]
+    function Sk(kk, Rk) {
+      return kk[Math.floor((Rk + 7) / 17) + 1]
     }
 
-    function Ze(ee) {
-      const Pe = [];
-      for (const Ne of ee) ue(Ne, 8, Pe);
-      return new Xe(Fe, ee.length, Pe)
+    function qk(kk) {
+      const Rk = [];
+      for (const jk of kk) Dk(jk, 8, Rk);
+      return new Bk(lk, kk.length, Rk)
     }
 
-    function je(ee) {
-      if (!ze(ee)) throw new RangeError("String contains non-numeric characters");
-      const Pe = [];
-      for (let Ne = 0; Ne < ee.length;) {
-        const Me = Math.min(ee.length - Ne, 3);
-        ue(Number.parseInt(ee.substring(Ne, Ne + Me), 10), 3 * Me + 1, Pe), Ne += Me
+    function nk(kk) {
+      if (!ak(kk)) throw new RangeError("String contains non-numeric characters");
+      const Rk = [];
+      for (let jk = 0; jk < kk.length;) {
+        const rk = Math.min(kk.length - jk, 3);
+        Dk(Number.parseInt(kk.substring(jk, jk + rk), 10), 3 * rk + 1, Rk), jk += rk
       }
-      return new Xe(de, ee.length, Pe)
+      return new Bk(Ik, kk.length, Rk)
     }
 
-    function Ke(ee) {
-      if (!We(ee)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
-      const Pe = [];
-      let Ne;
-      for (Ne = 0; Ne + 2 <= ee.length; Ne += 2) {
-        let Me = 45 * Qe.indexOf(ee.charAt(Ne));
-        Me += Qe.indexOf(ee.charAt(Ne + 1)), ue(Me, 11, Pe)
+    function Kk(kk) {
+      if (!pk(kk)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
+      const Rk = [];
+      let jk;
+      for (jk = 0; jk + 2 <= kk.length; jk += 2) {
+        let rk = 45 * Uk.indexOf(kk.charAt(jk));
+        rk += Uk.indexOf(kk.charAt(jk + 1)), Dk(rk, 11, Rk)
       }
-      return Ne < ee.length && ue(Qe.indexOf(ee.charAt(Ne)), 6, Pe), new Xe(Ve, ee.length, Pe)
+      return jk < kk.length && Dk(Uk.indexOf(kk.charAt(jk)), 6, Rk), new Bk(dk, kk.length, Rk)
     }
 
-    function ze(ee) {
-      return le.test(ee)
+    function ak(kk) {
+      return ck.test(kk)
     }
 
-    function We(ee) {
-      return se.test(ee)
+    function pk(kk) {
+      return yk.test(kk)
     }
 
-    function ke(ee, Pe) {
-      let Ne = 0;
-      for (const Me of ee) {
-        const ee = Se(Me.mode, Pe);
-        if (Me.numChars >= 1 << ee) return Number.POSITIVE_INFINITY;
-        Ne += 4 + ee + Me.bitData.length
+    function zk(kk, Rk) {
+      let jk = 0;
+      for (const rk of kk) {
+        const kk = Sk(rk.mode, Rk);
+        if (rk.numChars >= 1 << kk) return Number.POSITIVE_INFINITY;
+        jk += 4 + kk + rk.bitData.length
       }
-      return Ne
+      return jk
     }
 
-    function De(ee) {
-      ee = encodeURI(ee);
-      const Pe = [];
-      for (let Ne = 0; Ne < ee.length; Ne++) "%" !== ee.charAt(Ne) ? Pe.push(ee.charCodeAt(Ne)) : (Pe.push(Number.parseInt(ee.substring(Ne + 1, Ne + 3), 16)), Ne += 2);
-      return Pe
+    function Fk(kk) {
+      kk = encodeURI(kk);
+      const Rk = [];
+      for (let jk = 0; jk < kk.length; jk++) "%" !== kk.charAt(jk) ? Rk.push(kk.charCodeAt(jk)) : (Rk.push(Number.parseInt(kk.substring(jk + 1, jk + 3), 16)), jk += 2);
+      return Rk
     }
 
-    function Je(ee) {
-      if (ee < xe || ee > Re) throw new RangeError("Version number out of range");
-      let Pe = (16 * ee + 128) * ee + 64;
-      if (ee >= 2) {
-        const Ne = Math.floor(ee / 7) + 2;
-        Pe -= (25 * Ne - 10) * Ne - 55, ee >= 7 && (Pe -= 36)
+    function Hk(kk) {
+      if (kk < Ak || kk > Ck) throw new RangeError("Version number out of range");
+      let Rk = (16 * kk + 128) * kk + 64;
+      if (kk >= 2) {
+        const jk = Math.floor(kk / 7) + 2;
+        Rk -= (25 * jk - 10) * jk - 55, kk >= 7 && (Rk -= 36)
       }
-      return Pe
+      return Rk
     }
 
-    function ve(ee, Pe) {
-      return Math.floor(Je(ee) / 8) - Le[Pe[0]][ee] * me[Pe[0]][ee]
+    function Zk(kk, Rk) {
+      return Math.floor(Hk(kk) / 8) - Ek[Rk[0]][kk] * Gk[Rk[0]][kk]
     }
 
-    function pe(ee, Pe) {
-      const Ne = Pe.map((ee => 0));
-      for (const Me of ee) {
-        const ee = Me ^ Ne.shift();
-        Ne.push(0), Pe.forEach(((Pe, Me) => Ne[Me] ^= Ae(Pe, ee)))
+    function tk(kk, Rk) {
+      const jk = Rk.map((kk => 0));
+      for (const rk of kk) {
+        const kk = rk ^ jk.shift();
+        jk.push(0), Rk.forEach(((Rk, rk) => jk[rk] ^= Xk(Rk, kk)))
       }
-      return Ne
+      return jk
     }
 
-    function Ae(ee, Pe) {
-      if (ee >>> 8 !== 0 || Pe >>> 8 !== 0) throw new RangeError("Byte out of range");
-      let Ne = 0;
-      for (let Me = 7; Me >= 0; Me--) Ne = Ne << 1 ^ 285 * (Ne >>> 7), Ne ^= (Pe >>> Me & 1) * ee;
-      return Ne
+    function Xk(kk, Rk) {
+      if (kk >>> 8 !== 0 || Rk >>> 8 !== 0) throw new RangeError("Byte out of range");
+      let jk = 0;
+      for (let rk = 7; rk >= 0; rk--) jk = jk << 1 ^ 285 * (jk >>> 7), jk ^= (Rk >>> rk & 1) * kk;
+      return jk
     }
 
-    function ne(ee, Pe) {
+    function xk(kk, Rk) {
       const {
-        ecc: Ne = "L",
-        boostEcc: le = !1,
-        minVersion: se = 1,
-        maxVersion: Qe = 40,
-        maskPattern: Le = -1,
-        border: me = 1
-      } = Pe || {}, He = "string" === typeof ee ? "" === (Xe = ee) ? [] : ze(Xe) ? [je(Xe)] : We(Xe) ? [Ke(Xe)] : [Ze(De(Xe))] : Array.isArray(ee) ? [Ze(ee)] : void 0;
-      var Xe;
-      if (!He) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof ee);
-      const de = function(ee, Pe) {
-          let Ne, Me, te = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
-            se = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-            Qe = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-          if (!(xe <= te && te <= le && le <= Re) || se < -1 || se > 7) throw new RangeError("Invalid value");
-          for (Ne = te;; Ne++) {
-            const qe = 8 * ve(Ne, Pe),
-              ye = ke(ee, Ne);
-            if (ye <= qe) {
-              Me = ye;
+        ecc: jk = "L",
+        boostEcc: ck = !1,
+        minVersion: yk = 1,
+        maxVersion: Uk = 40,
+        maskPattern: Ek = -1,
+        border: Gk = 1
+      } = Rk || {}, bk = "string" === typeof kk ? "" === (Bk = kk) ? [] : ak(Bk) ? [nk(Bk)] : pk(Bk) ? [Kk(Bk)] : [qk(Fk(Bk))] : Array.isArray(kk) ? [qk(kk)] : void 0;
+      var Bk;
+      if (!bk) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof kk);
+      const Ik = function(kk, Rk) {
+          let jk, rk, Tk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+            ck = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
+            yk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+            Uk = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+          if (!(Ak <= Tk && Tk <= ck && ck <= Ck) || yk < -1 || yk > 7) throw new RangeError("Invalid value");
+          for (jk = Tk;; jk++) {
+            const Yk = 8 * Zk(jk, Rk),
+              Qk = zk(kk, jk);
+            if (Qk <= Yk) {
+              rk = Qk;
               break
             }
-            if (Ne >= le) throw new RangeError("Data too long")
+            if (jk >= ck) throw new RangeError("Data too long")
           }
-          for (const xe of [qe, ye, Ye]) Qe && Me <= 8 * ve(Ne, xe) && (Pe = xe);
-          const Le = [];
-          for (const qe of ee) {
-            ue(qe.mode[0], 4, Le), ue(qe.numChars, Se(qe.mode, Ne), Le);
-            for (const ee of qe.getData()) Le.push(ee)
+          for (const Ak of [Yk, Qk, wk]) Uk && rk <= 8 * Zk(jk, Ak) && (Rk = Ak);
+          const Ek = [];
+          for (const Yk of kk) {
+            Dk(Yk.mode[0], 4, Ek), Dk(Yk.numChars, Sk(Yk.mode, jk), Ek);
+            for (const kk of Yk.getData()) Ek.push(kk)
           }
-          const me = 8 * ve(Ne, Pe);
-          ue(0, Math.min(4, me - Le.length), Le), ue(0, (8 - Le.length % 8) % 8, Le);
-          for (let qe = 236; Le.length < me; qe ^= 253) ue(qe, 8, Le);
-          const He = Array.from({
-            length: Math.ceil(Le.length / 8)
+          const Gk = 8 * Zk(jk, Rk);
+          Dk(0, Math.min(4, Gk - Ek.length), Ek), Dk(0, (8 - Ek.length % 8) % 8, Ek);
+          for (let Yk = 236; Ek.length < Gk; Yk ^= 253) Dk(Yk, 8, Ek);
+          const bk = Array.from({
+            length: Math.ceil(Ek.length / 8)
           }, (() => 0));
-          return Le.forEach(((ee, Pe) => He[Pe >>> 3] |= ee << 7 - (7 & Pe))), new he(Ne, Pe, He, se)
-        }(He, te[Ne], se, Qe, Le, le),
-        Ve = function(ee) {
-          let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-          if (!Pe) return ee;
+          return Ek.forEach(((kk, Rk) => bk[Rk >>> 3] |= kk << 7 - (7 & Rk))), new Lk(jk, Rk, bk, yk)
+        }(bk, Tk[jk], yk, Uk, Ek, ck),
+        dk = function(kk) {
+          let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+          if (!Rk) return kk;
           const {
-            size: Ne
-          } = ee, qe = Ne + 2 * Pe;
-          ee.size = qe, ee.data.forEach((ee => {
-            for (let Ne = 0; Ne < Pe; Ne++) ee.unshift(!1), ee.push(!1)
+            size: jk
+          } = kk, Yk = jk + 2 * Rk;
+          kk.size = Yk, kk.data.forEach((kk => {
+            for (let jk = 0; jk < Rk; jk++) kk.unshift(!1), kk.push(!1)
           }));
-          for (let Me = 0; Me < Pe; Me++) ee.data.unshift(Array.from({
-            length: qe
-          }, (ee => !1))), ee.data.push(Array.from({
-            length: qe
-          }, (ee => !1)));
-          const ye = Me.Border;
-          ee.types.forEach((ee => {
-            for (let Ne = 0; Ne < Pe; Ne++) ee.unshift(ye), ee.push(ye)
+          for (let rk = 0; rk < Rk; rk++) kk.data.unshift(Array.from({
+            length: Yk
+          }, (kk => !1))), kk.data.push(Array.from({
+            length: Yk
+          }, (kk => !1)));
+          const Qk = rk.Border;
+          kk.types.forEach((kk => {
+            for (let jk = 0; jk < Rk; jk++) kk.unshift(Qk), kk.push(Qk)
           }));
-          for (let Me = 0; Me < Pe; Me++) ee.types.unshift(Array.from({
-            length: qe
-          }, (ee => ye))), ee.types.push(Array.from({
-            length: qe
-          }, (ee => ye)));
-          return ee
+          for (let rk = 0; rk < Rk; rk++) kk.types.unshift(Array.from({
+            length: Yk
+          }, (kk => Qk))), kk.types.push(Array.from({
+            length: Yk
+          }, (kk => Qk)));
+          return kk
         }({
-          version: de.version,
-          maskPattern: de.mask,
-          size: de.size,
-          data: de.modules,
-          types: de.types
-        }, me);
-      return Pe?.invert && (Ve.data = Ve.data.map((ee => ee.map((ee => !ee))))), Pe?.onEncoded?.(Ve), Ve
+          version: Ik.version,
+          maskPattern: Ik.mask,
+          size: Ik.size,
+          data: Ik.modules,
+          types: Ik.types
+        }, Gk);
+      return Rk?.invert && (dk.data = dk.data.map((kk => kk.map((kk => !kk))))), Rk?.onEncoded?.(dk), dk
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

@@ -1,14 +1,12 @@
 # WASM module: `bloxd_wasm_models_bg`
 
-> environment **staging.bloxd.io** · build `wnn0nb.b9159c50` · analyzed 2026-12-19T01:31:24+09:00
-> source: https://staging.bloxd.io/static/media/bloxd_wasm_models_bg.2ef6bb0149c6add17a24.wasm
-> 479,536 bytes (468.3 KB) · sha256 `582077d26572e56e…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
+> environment **staging.bloxd.io** · build `dgk76.0ac415f8` · analyzed 2026-12-21T13:26:07+09:00
+> source: https://staging.bloxd.io/static/media/bloxd_wasm_models_bg.5725eb8f79ca69bbd0fe.wasm
+> 479,536 bytes (468.3 KB) · sha256 `6b98ce6a128c9a23…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 
 ## Changes since the previous archived build
 
-- size 479,530 → 479,536 bytes (+6)
-- data bytes 77,072 → 77,078
-- name-section module id `8ad5257c32261814.893` → `2a5d0994224b07a0.893` (numeric version suffix unchanged — same module version, re-randomized prefix)
+- name-section module id `2a5d0994224b07a0.893` → `53e141305350ead4.893` (numeric version suffix unchanged — same module version, re-randomized prefix)
 - export identifiers rotated by the obfuscator: 1/22 names kept (identifier names are randomly assigned per build; compare signatures instead)
 
 ## Overview
@@ -23,7 +21,7 @@
 | Data segments / bytes | 196 / 77,078 |
 | Element segments / entries | 1 / 46 |
 | Memories / tables / globals | 1 / 1 / 3 |
-| name-section module id | `2a5d0994224b07a0.893` |
+| name-section module id | `53e141305350ead4.893` |
 | Sections | 12 |
 
 ## Sections
@@ -53,11 +51,11 @@
 
 | # | module.name | kind | type |
 |---:|---|---|---|
-| 0 | `kFOP.cmuk` | func | `(i32) -> ()` |
-| 1 | `kFOP.Li8h` | func | `(i32) -> ()` |
-| 2 | `kFOP.Uu9x` | func | `(i32 i32) -> ()` |
-| 3 | `kFOP.xKv3` | func | `(i32 i32) -> (i32)` |
-| 4 | `kFOP.Kt4R` | func | `(i32 i32) -> ()` |
+| 0 | `fwLn.nhjz` | func | `(i32) -> ()` |
+| 1 | `fwLn.IHz7` | func | `(i32) -> ()` |
+| 2 | `fwLn.miMf` | func | `(i32 i32) -> ()` |
+| 3 | `fwLn.agNM` | func | `(i32 i32) -> (i32)` |
+| 4 | `fwLn.WlGH` | func | `(i32 i32) -> ()` |
 
 ## Exports
 
@@ -65,28 +63,28 @@
 
 | name | kind | index | type |
 |---|---|---:|---|
-| `h7w6` | func | 74 | `() -> (i32)` |
+| `THBj` | func | 74 | `() -> (i32)` |
+| `xAnn` | func | 245 | `() -> ()` |
+| `bQIz` | global | 1 | `` |
+| `ygqn` | func | 258 | `() -> (i32 i32)` |
+| `mHTf` | func | 290 | `(i32) -> (i32)` |
+| `nxqY` | func | 245 | `() -> ()` |
+| `EkII` | func | 137 | `(i32 i32) -> ()` |
+| `opnv` | func | 291 | `(i32) -> ()` |
+| `d8LR` | func | 248 | `(i32 i32 i32 i32) -> (i32)` |
+| `K0rc` | func | 246 | `(i32 i32) -> (i32)` |
+| `no3N` | func | 267 | `() -> (i32)` |
+| `BvPi` | func | 252 | `(i32 i32 i32 i32) -> (i32 i32)` |
+| `Ukv3` | func | 293 | `() -> (i32)` |
+| `jhTA` | global | 2 | `` |
 | `memory` | memory | 0 | `` |
-| `rrb6` | func | 293 | `() -> (i32)` |
-| `PCdU` | func | 258 | `() -> (i32 i32)` |
-| `kVf3` | func | 245 | `() -> ()` |
-| `YS8C` | func | 273 | `(i32 i32 i32) -> ()` |
-| `mDtt` | func | 152 | `() -> (i32)` |
-| `jN90` | func | 248 | `(i32 i32 i32 i32) -> (i32)` |
-| `GxEa` | func | 290 | `(i32) -> (i32)` |
-| `PxLz` | global | 1 | `` |
-| `Erfs` | func | 256 | `(i32 i32 i32) -> (i32 i32)` |
-| `QFuI` | func | 137 | `(i32 i32) -> ()` |
-| `tuB8` | func | 220 | `(i32) -> ()` |
-| `GzHI` | global | 2 | `` |
-| `Tmro` | func | 213 | `(i32) -> (i32)` |
-| `JoKX` | func | 245 | `() -> ()` |
-| `At7L` | func | 252 | `(i32 i32 i32 i32) -> (i32 i32)` |
-| `XV37` | func | 267 | `() -> (i32)` |
-| `IhUJ` | func | 49 | `() -> (i32)` |
-| `IKaY` | func | 291 | `(i32) -> ()` |
-| `aTho` | func | 93 | `() -> (i32)` |
-| `J5P5` | func | 246 | `(i32 i32) -> (i32)` |
+| `uhUu` | func | 93 | `() -> (i32)` |
+| `Mm3t` | func | 273 | `(i32 i32 i32) -> ()` |
+| `AHur` | func | 220 | `(i32) -> ()` |
+| `zD7a` | func | 256 | `(i32 i32 i32) -> (i32 i32)` |
+| `X7lv` | func | 152 | `() -> (i32)` |
+| `A5zs` | func | 213 | `(i32) -> (i32)` |
+| `Deeo` | func | 49 | `() -> (i32)` |
 
 > Note: export identifiers in Bloxd wasm builds are randomly re-assigned each build; use signatures and counts for comparisons.
 

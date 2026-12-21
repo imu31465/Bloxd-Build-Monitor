@@ -1,255 +1,255 @@
 export const id = 146;
 export const ids = [146];
 export const modules = {
-  9667: (ee, Pe, Ne) => {
-    Ne.r(Pe), Ne.d(Pe, {
-      default: () => ie
+  9625: (kk, Rk, jk) => {
+    jk.r(Rk), jk.d(Rk, {
+      default: () => ek
     });
-    Ne(7968);
-    var Me = Ne(64),
-      qe = Ne(2034),
-      ye = Ne(1535),
-      Ye = Ne(1982),
-      te = Ne(1458),
-      le = Ne(9672),
-      se = Ne(7958),
-      Qe = Ne(9679),
-      xe = (Ne(9676), Ne(9692)),
-      Re = Ne(1874),
-      Le = Ne(2028),
-      me = Ne(1623),
-      he = Ne(2058),
-      ue = Ne(9700),
-      He = Ne(9687),
-      Xe = Ne(9945),
-      de = Ne(1411);
-    const Ve = xe.g - 5;
+    jk(7911);
+    var rk = jk(76),
+      Yk = jk(2044),
+      Qk = jk(1528),
+      wk = jk(1982),
+      Tk = jk(1454),
+      ck = jk(9630),
+      yk = jk(7901),
+      Uk = jk(9635),
+      Ak = (jk(9633), jk(9643)),
+      Ck = jk(1867),
+      Ek = jk(2034),
+      Gk = jk(1606),
+      Lk = jk(2061),
+      Dk = jk(9648),
+      bk = jk(9641),
+      Bk = jk(9847),
+      Ik = jk(1413);
+    const dk = Ak.h - 5;
 
-    function Fe(ee) {
+    function lk(kk) {
       let {
-        canEdit: Pe
-      } = ee;
+        canEdit: Rk
+      } = kk;
       const {
-        t: Ne
-      } = (0, ye.D)();
-      return (0, de.jsxs)(me.e, {
+        t: jk
+      } = (0, Qk.D)();
+      return (0, Ik.jsxs)(Gk.b, {
         level: 2,
         surface: "panel",
         className: "StudioMonetiseSection StudioMonetiseNoGames",
-        children: [(0, de.jsx)(Re.b, {
+        children: [(0, Ik.jsx)(Ck.e, {
           name: "gamepad"
-        }), (0, de.jsx)("p", {
-          children: Ne(Pe ? "creatorMonetise:noGames" : "creatorMonetise:noGamesDev")
-        }), Pe && (0, de.jsxs)(Le.LinkPreserveSearch, {
+        }), (0, Ik.jsx)("p", {
+          children: jk(Rk ? "creatorMonetise:noGames" : "creatorMonetise:noGamesDev")
+        }), Rk && (0, Ik.jsxs)(Ek.LinkPreserveSearch, {
           className: "StudioMonetiseLink StudioMonetiseNoGamesLink",
-          to: he.w.myGames,
-          children: [Ne("creatorMonetise:noGamesLink"), (0, de.jsx)(Re.b, {
+          to: Lk.q.myGames,
+          children: [jk("creatorMonetise:noGamesLink"), (0, Ik.jsx)(Ck.e, {
             name: "arrow-right"
           })]
         })]
       })
     }
 
-    function Se(ee) {
+    function Sk(kk) {
       let {
-        game: Pe
-      } = ee;
+        game: Rk
+      } = kk;
       const {
-        t: Ne
-      } = (0, ye.D)(), Me = Pe.products.filter((ee => "membership" === ee.kind)).length, qe = Pe.products.filter(xe.d).length;
-      return (0, de.jsx)("li", {
-        children: (0, de.jsxs)(Le.LinkPreserveSearch, {
+        t: jk
+      } = (0, Qk.D)(), rk = Rk.products.filter((kk => "membership" === kk.kind)).length, Yk = Rk.products.filter(Ak.e).length;
+      return (0, Ik.jsx)("li", {
+        children: (0, Ik.jsxs)(Ek.LinkPreserveSearch, {
           className: "StudioMonetiseGame",
-          to: (0, Xe.f)(Pe.schematicId),
-          children: [(0, de.jsxs)("span", {
+          to: (0, Bk.f)(Rk.schematicId),
+          children: [(0, Ik.jsxs)("span", {
             className: "StudioMonetiseGameText",
-            children: [(0, de.jsx)("span", {
+            children: [(0, Ik.jsx)("span", {
               className: "StudioMonetiseGameTitle",
-              children: Pe.published ? Pe.name : Ne("creatorMonetise:gameDraft", {
-                name: Pe.name
+              children: Rk.published ? Rk.name : jk("creatorMonetise:gameDraft", {
+                name: Rk.name
               })
-            }), (0, de.jsxs)("span", {
+            }), (0, Ik.jsxs)("span", {
               className: "StudioMonetiseGameCounts",
-              children: [Ne("creatorMonetise:gameCounts", {
-                products: Pe.products.length - Me,
-                memberships: Me
-              }), qe > 0 && (0, de.jsx)("span", {
+              children: [jk("creatorMonetise:gameCounts", {
+                products: Rk.products.length - rk,
+                memberships: rk
+              }), Yk > 0 && (0, Ik.jsx)("span", {
                 className: "StudioMonetiseGameInReview",
-                children: Ne("creatorMonetise:gameInReview", {
-                  count: qe
+                children: jk("creatorMonetise:gameInReview", {
+                  count: Yk
                 })
               })]
             })]
-          }), (0, de.jsx)(Re.b, {
+          }), (0, Ik.jsx)(Ck.e, {
             name: "arrow-right"
           })]
         })
       })
     }
 
-    function Ze(ee) {
+    function qk(kk) {
       let {
-        owner: Pe,
-        justAccepted: Ne,
-        state: Me
-      } = ee;
+        owner: Rk,
+        justAccepted: jk,
+        state: rk
+      } = kk;
       const {
-        t: qe
-      } = (0, ye.D)(), te = null === Pe, le = "loaded" === Me.status ? Me.data : null, Qe = null === le ? 0 : (0, He.c)(le);
-      return (0, de.jsxs)(de.Fragment, {
-        children: [(0, de.jsx)("div", {
+        t: Yk
+      } = (0, Qk.D)(), Tk = null === Rk, ck = "loaded" === rk.status ? rk.data : null, Uk = null === ck ? 0 : (0, bk.c)(ck);
+      return (0, Ik.jsxs)(Ik.Fragment, {
+        children: [(0, Ik.jsx)("div", {
           className: "StudioPageHeader",
-          children: (0, de.jsx)("h1", {
+          children: (0, Ik.jsx)("h1", {
             className: "StudioPageTitle",
-            children: null === Pe ? qe("creatorMonetise:tab") : (0, se.m)(qe, Pe)
+            children: null === Rk ? Yk("creatorMonetise:tab") : (0, yk.g)(Yk, Rk)
           })
-        }), Ne && (0, de.jsxs)("div", {
+        }), jk && (0, Ik.jsxs)("div", {
           className: "StudioMonetiseNotice StudioMonetiseNoticeSuccess",
-          children: [(0, de.jsx)(Re.b, {
+          children: [(0, Ik.jsx)(Ck.e, {
             name: "circle-check"
-          }), qe("creatorMonetise:accepted")]
-        }), "monetiseRevoked" === (null === Pe || void 0 === Pe ? void 0 : Pe.tab) && (0, de.jsxs)("div", {
+          }), Yk("creatorMonetise:accepted")]
+        }), "monetiseRevoked" === (null === Rk || void 0 === Rk ? void 0 : Rk.tab) && (0, Ik.jsxs)("div", {
           className: "StudioMonetiseNotice",
-          children: [(0, de.jsx)(Re.b, {
+          children: [(0, Ik.jsx)(Ck.e, {
             name: "ban"
-          }), qe("creatorMonetise:offForCreator")]
-        }), "loading" === Me.status && (0, de.jsx)("div", {
+          }), Yk("creatorMonetise:offForCreator")]
+        }), "loading" === rk.status && (0, Ik.jsx)("div", {
           className: "StudioPageLoader",
-          children: (0, de.jsx)(Ye.b, {})
-        }), "error" === Me.status && (0, de.jsx)("div", {
+          children: (0, Ik.jsx)(wk.c, {})
+        }), "error" === rk.status && (0, Ik.jsx)("div", {
           className: "StudioPageMessage",
-          children: qe("creatorMonetise:productsFailed")
-        }), null !== le && 0 === le.length && (0, de.jsx)(Fe, {
-          canEdit: te
-        }), null !== le && le.length > 0 && (0, de.jsxs)(me.e, {
+          children: Yk("creatorMonetise:productsFailed")
+        }), null !== ck && 0 === ck.length && (0, Ik.jsx)(lk, {
+          canEdit: Tk
+        }), null !== ck && ck.length > 0 && (0, Ik.jsxs)(Gk.b, {
           level: 2,
           surface: "panel",
           as: "section",
           className: "StudioMonetiseSection",
-          children: [(0, de.jsxs)("h2", {
+          children: [(0, Ik.jsxs)("h2", {
             className: "StudioMonetiseSectionTitle",
-            children: [(0, de.jsx)(Re.b, {
+            children: [(0, Ik.jsx)(Ck.e, {
               name: "gamepad"
-            }), qe(te ? "creatorMonetise:gamesTitle" : "creatorMonetise:gamesTitleDev")]
-          }), te && Qe >= Ve && (0, de.jsxs)("div", {
+            }), Yk(Tk ? "creatorMonetise:gamesTitle" : "creatorMonetise:gamesTitleDev")]
+          }), Tk && Uk >= dk && (0, Ik.jsxs)("div", {
             className: "StudioMonetiseNotice",
-            children: [(0, de.jsx)(Re.b, {
+            children: [(0, Ik.jsx)(Ck.e, {
               name: "hourglass"
-            }), qe("creatorMonetise:reviewCap", {
-              ...ue.f,
-              count: Qe
+            }), Yk("creatorMonetise:reviewCap", {
+              ...Dk.h,
+              count: Uk
             })]
-          }), (0, de.jsx)("ul", {
+          }), (0, Ik.jsx)("ul", {
             className: "StudioMonetiseGames",
-            children: le.map((ee => (0, de.jsx)(Se, {
-              game: ee
-            }, ee.schematicId)))
+            children: ck.map((kk => (0, Ik.jsx)(Sk, {
+              game: kk
+            }, kk.schematicId)))
           })]
         })]
       })
     }
-    var je = Ne(1373),
-      Ke = Ne.n(je);
-    const ze = !1;
-    var We = Ne(1381),
-      ke = Ne(2991),
-      De = Ne(4217),
-      Je = Ne(3237),
-      ve = Ne(1974),
-      pe = Ne(1838),
-      Ae = Ne(8050);
+    var nk = jk(1383),
+      Kk = jk.n(nk);
+    const ak = !1;
+    var pk = jk(1386),
+      zk = jk(2956),
+      Fk = jk(4277),
+      Hk = jk(3228),
+      Zk = jk(1970),
+      tk = jk(1833),
+      Xk = jk(7975);
 
-    function ne(ee) {
+    function xk(kk) {
       let {
-        close: Pe,
-        onAccepted: Ne
-      } = ee;
+        close: Rk,
+        onAccepted: jk
+      } = kk;
       const {
-        t: qe
-      } = (0, ye.D)(), {
-        userContext: le
-      } = (0, te.d)(), [Qe, xe] = (0, Me.useState)(null), [Re, Le] = (0, Me.useState)(0), [me, he] = (0, Me.useState)(null), [ue, He] = (0, Me.useState)(!1), [Xe, Ve] = (0, Me.useState)(null), Fe = "ok" === (null === Qe || void 0 === Qe ? void 0 : Qe.outcome) ? Qe.agreement.version : null, Se = null !== Fe && Fe === me, Ze = (0, Me.useCallback)((() => {
-        he(Fe)
-      }), [Fe]), je = () => {
-        Le((ee => ee + 1))
-      }, Ke = "refused" === (null === Xe || void 0 === Xe ? void 0 : Xe.kind) ? "ok" === (null === Qe || void 0 === Qe ? void 0 : Qe.outcome) && (Qe.agreement.version === Xe.version ? "creatorMonetise:acceptFailed" : "creatorMonetise:agreementReplaced") : Xe && "creatorMonetise:acceptFailed";
-      (0, Me.useEffect)((() => {
-        let ee = !0;
-        return xe(null), se.h.load(le).then((Pe => {
-          ee && xe(Pe)
+        t: Yk
+      } = (0, Qk.D)(), {
+        userContext: ck
+      } = (0, Tk.d)(), [Uk, Ak] = (0, rk.useState)(null), [Ck, Ek] = (0, rk.useState)(0), [Gk, Lk] = (0, rk.useState)(null), [Dk, bk] = (0, rk.useState)(!1), [Bk, dk] = (0, rk.useState)(null), lk = "ok" === (null === Uk || void 0 === Uk ? void 0 : Uk.outcome) ? Uk.agreement.version : null, Sk = null !== lk && lk === Gk, qk = (0, rk.useCallback)((() => {
+        Lk(lk)
+      }), [lk]), nk = () => {
+        Ek((kk => kk + 1))
+      }, Kk = "refused" === (null === Bk || void 0 === Bk ? void 0 : Bk.kind) ? "ok" === (null === Uk || void 0 === Uk ? void 0 : Uk.outcome) && (Uk.agreement.version === Bk.version ? "creatorMonetise:acceptFailed" : "creatorMonetise:agreementReplaced") : Bk && "creatorMonetise:acceptFailed";
+      (0, rk.useEffect)((() => {
+        let kk = !0;
+        return Ak(null), yk.e.load(ck).then((Rk => {
+          kk && Ak(Rk)
         })).catch((() => {
-          ee && xe({
+          kk && Ak({
             outcome: "failed"
           })
         })), () => {
-          ee = !1
+          kk = !1
         }
-      }), [le, Re]);
-      return (0, de.jsxs)(pe.j, {
-        close: Pe,
+      }), [ck, Ck]);
+      return (0, Ik.jsxs)(tk.h, {
+        close: Rk,
         className: "CreatorAgreementPopup",
         title: "creatorMonetise:agreementTitle",
         padStartsOn: "content",
         confirm: {
-          text: Se ? "creatorMonetise:agreementAccept" : "creatorMonetise:agreementScrollToAccept",
-          disabled: !Se || ue,
-          loading: ue,
+          text: Sk ? "creatorMonetise:agreementAccept" : "creatorMonetise:agreementScrollToAccept",
+          disabled: !Sk || Dk,
+          loading: Dk,
           onClick: () => {
-            "ok" === (null === Qe || void 0 === Qe ? void 0 : Qe.outcome) && (He(!0), Ve(null), (0, se.e)(le, Qe.agreement.version).then((ee => {
-              "accepted" === ee.outcome ? (Ne(), Pe()) : "refused" === ee.outcome ? (Ve({
+            "ok" === (null === Uk || void 0 === Uk ? void 0 : Uk.outcome) && (bk(!0), dk(null), (0, yk.b)(ck, Uk.agreement.version).then((kk => {
+              "accepted" === kk.outcome ? (jk(), Rk()) : "refused" === kk.outcome ? (dk({
                 kind: "refused",
-                version: Qe.agreement.version
-              }), He(!1), je()) : (Ve({
+                version: Uk.agreement.version
+              }), bk(!1), nk()) : (dk({
                 kind: "failed"
-              }), He(!1)), "failed" !== ee.outcome && se.l.answered(le, ee.status)
-            })).catch((ee => {
-              console.error("Failed to accept the creator agreement", ee), Ve({
+              }), bk(!1)), "failed" !== kk.outcome && yk.f.answered(ck, kk.status)
+            })).catch((kk => {
+              console.error("Failed to accept the creator agreement", kk), dk({
                 kind: "failed"
-              }), He(!1)
+              }), bk(!1)
             })))
           }
         },
         cancel: {
           text: "general:cancel",
-          onClick: Pe
+          onClick: Rk
         },
-        footer: Ke && (0, de.jsx)("div", {
+        footer: Kk && (0, Ik.jsx)("div", {
           className: "CreatorAgreementError",
-          children: qe(Ke)
+          children: Yk(Kk)
         }),
-        children: ["ok" === (null === Qe || void 0 === Qe ? void 0 : Qe.outcome) && (0, de.jsx)(Ae.d, {
+        children: ["ok" === (null === Uk || void 0 === Uk ? void 0 : Uk.outcome) && (0, Ik.jsx)(Xk.e, {
           className: "CreatorAgreementText",
           padDefaultFocus: !0,
-          onScrolledToEnd: Ze,
-          children: Qe.agreement.sections.map((ee => {
+          onScrolledToEnd: qk,
+          children: Uk.agreement.sections.map((kk => {
             let {
-              title: Pe,
-              paragraphs: Ne
-            } = ee;
-            return (0, de.jsxs)("section", {
-              children: [(0, de.jsx)("h3", {
-                children: Pe
-              }), Ne.map(((ee, Pe) => (0, de.jsx)("p", {
-                children: ee
-              }, Pe)))]
-            }, Pe)
+              title: Rk,
+              paragraphs: jk
+            } = kk;
+            return (0, Ik.jsxs)("section", {
+              children: [(0, Ik.jsx)("h3", {
+                children: Rk
+              }), jk.map(((kk, Rk) => (0, Ik.jsx)("p", {
+                children: kk
+              }, Rk)))]
+            }, Rk)
           }))
-        }), "ok" !== (null === Qe || void 0 === Qe ? void 0 : Qe.outcome) && (0, de.jsxs)("div", {
+        }), "ok" !== (null === Uk || void 0 === Uk ? void 0 : Uk.outcome) && (0, Ik.jsxs)("div", {
           className: "CreatorAgreementText CreatorAgreementTextPending",
-          children: [null === Qe && (0, de.jsx)(Ye.b, {}), "refused" === (null === Qe || void 0 === Qe ? void 0 : Qe.outcome) && qe("creatorMonetise:acceptRefused"), "failed" === (null === Qe || void 0 === Qe ? void 0 : Qe.outcome) && (0, de.jsxs)(de.Fragment, {
-            children: [qe("creatorMonetise:agreementFailed"), (0, de.jsx)(ve.e, {
+          children: [null === Uk && (0, Ik.jsx)(wk.c, {}), "refused" === (null === Uk || void 0 === Uk ? void 0 : Uk.outcome) && Yk("creatorMonetise:acceptRefused"), "failed" === (null === Uk || void 0 === Uk ? void 0 : Uk.outcome) && (0, Ik.jsxs)(Ik.Fragment, {
+            children: [Yk("creatorMonetise:agreementFailed"), (0, Ik.jsx)(Zk.d, {
               padDefaultFocus: !0,
-              onClick: je,
-              children: qe("general:tryAgain")
+              onClick: nk,
+              children: Yk("general:tryAgain")
             })]
           })]
         })]
       })
     }
-    const Ue = [{
+    const Jk = [{
         id: "Products",
-        icon: (0, de.jsx)("img", {
-          src: Je.b[0],
+        icon: (0, Ik.jsx)("img", {
+          src: Hk.b[0],
           alt: "",
           draggable: !1
         }),
@@ -257,589 +257,589 @@ export const modules = {
         bodyKey: "creatorMonetise:productsBody"
       }, {
         id: "Memberships",
-        icon: (0, de.jsx)(De.c, {}),
+        icon: (0, Ik.jsx)(Fk.f, {}),
         titleKey: "creatorMonetise:membershipsTitle",
         bodyKey: "creatorMonetise:membershipsBody"
       }],
-      we = ["accountLogin", "creatorRank"];
+      Nk = ["accountLogin", "creatorRank"];
 
-    function Ee() {
+    function vk() {
       const {
-        t: ee
-      } = (0, ye.D)(), {
-        userContext: Pe
-      } = (0, te.d)(), Ne = Pe.isLoggedIn();
-      return (0, de.jsx)(ve.Z, {
+        t: kk
+      } = (0, Qk.D)(), {
+        userContext: Rk
+      } = (0, Tk.d)(), jk = Rk.isLoggedIn();
+      return (0, Ik.jsx)(Zk._, {
         className: "StudioMonetiseFix",
         onClick: () => {
-          Ne ? We.h.openAccountSettings() : (0, ke.h)({
+          jk ? pk.g.openAccountSettings() : (0, zk.e)({
             titleKey: "creatorMonetise:logInTitle"
           })
         },
-        children: ee(Ne ? "creatorMonetise:accountLoginLink" : "creatorMonetise:accountLoginLogIn")
+        children: kk(jk ? "creatorMonetise:accountLoginLink" : "creatorMonetise:accountLoginLogIn")
       })
     }
 
-    function Te(ee) {
+    function fk(kk) {
       let {
-        status: Pe,
-        isOwn: Ne
-      } = ee;
+        status: Rk,
+        isOwn: jk
+      } = kk;
       const {
-        t: Me
-      } = (0, ye.D)();
-      return (0, de.jsx)("ul", {
+        t: rk
+      } = (0, Qk.D)();
+      return (0, Ik.jsx)("ul", {
         className: "StudioMonetiseRequirementList",
-        children: we.map((ee => {
-          const qe = Pe.requirements[ee];
-          return (0, de.jsxs)(me.e, {
+        children: Nk.map((kk => {
+          const Yk = Rk.requirements[kk];
+          return (0, Ik.jsxs)(Gk.b, {
             level: 2,
             surface: "card",
             as: "li",
-            className: Ke()("StudioMonetiseRequirement", {
-              StudioMonetiseRequirementMet: qe
+            className: Kk()("StudioMonetiseRequirement", {
+              StudioMonetiseRequirementMet: Yk
             }),
-            children: [(0, de.jsx)("span", {
+            children: [(0, Ik.jsx)("span", {
               className: "StudioMonetiseRequirementIcon",
-              children: (0, de.jsx)(Re.b, {
-                name: qe ? "check" : "xmark"
+              children: (0, Ik.jsx)(Ck.e, {
+                name: Yk ? "check" : "xmark"
               })
-            }), (0, de.jsxs)("div", {
+            }), (0, Ik.jsxs)("div", {
               className: "StudioMonetiseRequirementText",
-              children: [(0, de.jsx)("div", {
+              children: [(0, Ik.jsx)("div", {
                 className: "StudioMonetiseRequirementTitle",
-                children: Me(`creatorMonetise:${ee}`)
-              }), !qe && (0, de.jsx)("div", {
+                children: rk(`creatorMonetise:${kk}`)
+              }), !Yk && (0, Ik.jsx)("div", {
                 className: "StudioMonetiseRequirementHow",
-                children: Me(`creatorMonetise:${ee}How`)
+                children: rk(`creatorMonetise:${kk}How`)
               })]
-            }), !qe && Ne && "accountLogin" === ee && (0, de.jsx)(Ee, {})]
-          }, ee)
+            }), !Yk && jk && "accountLogin" === kk && (0, Ik.jsx)(vk, {})]
+          }, kk)
         }))
       })
     }
 
-    function oe(ee) {
+    function ik(kk) {
       let {
-        status: Pe,
-        isOwn: Ne,
-        onAccepted: qe
-      } = ee;
+        status: Rk,
+        isOwn: jk,
+        onAccepted: Yk
+      } = kk;
       const {
-        t: Ye
-      } = (0, ye.D)(), [le, Qe] = (0, Me.useState)(!1), [xe, Le] = (0, Me.useState)(!1), [he, ue] = (0, Me.useState)(!1), He = null !== Pe.agreement, Xe = function(ee) {
-        return 0 === ee ? null : 1 === ee ? "creatorMonetise:acceptNeedsOne" : "creatorMonetise:acceptNeedsBoth"
-      }(He ? 0 : we.filter((ee => !Pe.requirements[ee])).length), {
-        userContext: Ve
-      } = (0, te.d)(), Fe = Ne && null === Xe;
-      (0, Me.useEffect)((() => {
-        if (Fe && ze) return se.h.prefetch(Ve)
-      }), [Fe, Ve]);
-      return (0, de.jsxs)(de.Fragment, {
-        children: [(0, de.jsxs)(me.e, {
+        t: wk
+      } = (0, Qk.D)(), [ck, Uk] = (0, rk.useState)(!1), [Ak, Ek] = (0, rk.useState)(!1), [Lk, Dk] = (0, rk.useState)(!1), bk = null !== Rk.agreement, Bk = function(kk) {
+        return 0 === kk ? null : 1 === kk ? "creatorMonetise:acceptNeedsOne" : "creatorMonetise:acceptNeedsBoth"
+      }(bk ? 0 : Nk.filter((kk => !Rk.requirements[kk])).length), {
+        userContext: dk
+      } = (0, Tk.d)(), lk = jk && null === Bk;
+      (0, rk.useEffect)((() => {
+        if (lk && ak) return yk.e.prefetch(dk)
+      }), [lk, dk]);
+      return (0, Ik.jsxs)(Ik.Fragment, {
+        children: [(0, Ik.jsxs)(Gk.b, {
           level: 2,
           surface: "panel",
           as: "section",
           className: "StudioMonetiseOnboarding",
-          children: [(0, de.jsx)(ve.M, {}), (0, de.jsxs)("header", {
+          children: [(0, Ik.jsx)(Zk.M, {}), (0, Ik.jsxs)("header", {
             className: "StudioMonetiseHero",
-            children: [(0, de.jsx)("span", {
+            children: [(0, Ik.jsx)("span", {
               className: "StudioMonetiseHeroIcon",
-              children: (0, de.jsx)(Re.b, {
+              children: (0, Ik.jsx)(Ck.e, {
                 name: "sparkle"
               })
-            }), (0, de.jsx)("h1", {
+            }), (0, Ik.jsx)("h1", {
               className: "StudioMonetiseHeroTitle",
-              children: Ne ? Ye("creatorMonetise:onboardingTitle") : (0, se.m)(Ye, Pe)
+              children: jk ? wk("creatorMonetise:onboardingTitle") : (0, yk.g)(wk, Rk)
             })]
-          }), (0, de.jsx)("ul", {
+          }), (0, Ik.jsx)("ul", {
             className: "StudioMonetisePerks",
-            children: Ue.map((ee => {
+            children: Jk.map((kk => {
               let {
-                id: Pe,
-                icon: Ne,
-                titleKey: Me,
-                bodyKey: qe
-              } = ee;
-              return (0, de.jsxs)(me.e, {
+                id: Rk,
+                icon: jk,
+                titleKey: rk,
+                bodyKey: Yk
+              } = kk;
+              return (0, Ik.jsxs)(Gk.b, {
                 level: 2,
                 surface: "card",
                 as: "li",
                 className: "StudioMonetisePerk",
-                children: [(0, de.jsx)("span", {
+                children: [(0, Ik.jsx)("span", {
                   className: "StudioMonetisePerkIcon",
-                  children: Ne
-                }), (0, de.jsx)("h2", {
+                  children: jk
+                }), (0, Ik.jsx)("h2", {
                   className: "StudioMonetisePerkTitle",
-                  children: Ye(Me)
-                }), (0, de.jsx)("p", {
+                  children: wk(rk)
+                }), (0, Ik.jsx)("p", {
                   className: "StudioMonetisePerkBody",
-                  children: Ye(qe)
+                  children: wk(Yk)
                 })]
-              }, Pe)
+              }, Rk)
             }))
-          }), !He && (0, de.jsx)(Te, {
-            status: Pe,
-            isOwn: Ne
-          }), Ne && (0, de.jsxs)("div", {
+          }), !bk && (0, Ik.jsx)(fk, {
+            status: Rk,
+            isOwn: jk
+          }), jk && (0, Ik.jsxs)("div", {
             className: "StudioMonetiseAcceptRow",
-            children: [(0, de.jsxs)(ve.m, {
+            children: [(0, Ik.jsxs)(Zk.j, {
               className: "StudioMonetiseAccept",
-              disabled: !Fe,
-              loading: xe,
+              disabled: !lk,
+              loading: Ak,
               onClick: () => {
-                ze ? Qe(!0) : (Le(!0), ue(!1), (0, se.e)(Ve, void 0).then((ee => {
-                  "accepted" === ee.outcome && qe(), ue("accepted" !== ee.outcome), Le(!1), "failed" !== ee.outcome && se.l.answered(Ve, ee.status)
-                })).catch((ee => {
-                  console.error("Failed to enable creator monetisation", ee), ue(!0), Le(!1)
+                ak ? Uk(!0) : (Ek(!0), Dk(!1), (0, yk.b)(dk, void 0).then((kk => {
+                  "accepted" === kk.outcome && Yk(), Dk("accepted" !== kk.outcome), Ek(!1), "failed" !== kk.outcome && yk.f.answered(dk, kk.status)
+                })).catch((kk => {
+                  console.error("Failed to enable creator monetisation", kk), Dk(!0), Ek(!1)
                 })))
               },
-              children: [(0, de.jsx)(Re.b, {
-                name: Fe ? ze ? "file-lines" : "sparkle" : "lock"
-              }), Ye(null !== Xe && void 0 !== Xe ? Xe : ze ? "creatorMonetise:accept" : "creatorMonetise:enableButton")]
-            }), he && (0, de.jsx)("div", {
+              children: [(0, Ik.jsx)(Ck.e, {
+                name: lk ? ak ? "file-lines" : "sparkle" : "lock"
+              }), wk(null !== Bk && void 0 !== Bk ? Bk : ak ? "creatorMonetise:accept" : "creatorMonetise:enableButton")]
+            }), Lk && (0, Ik.jsx)("div", {
               className: "StudioMonetiseAcceptError",
-              children: Ye("creatorMonetise:enableFailed")
+              children: wk("creatorMonetise:enableFailed")
             })]
           })]
-        }), le && (0, de.jsx)(ne, {
+        }), ck && (0, Ik.jsx)(xk, {
           close: () => {
-            Qe(!1)
+            Uk(!1)
           },
-          onAccepted: qe
+          onAccepted: Yk
         })]
       })
     }
-    var ge = Ne(1834),
-      Ge = Ne(7868),
-      re = Ne(9524),
-      Be = Ne(9953);
+    var Vk = jk(1828),
+      sk = jk(7819),
+      uk = jk(9451),
+      Pk = jk(9855);
 
-    function Ce(ee, Pe) {
-      const Ne = new Set(ee);
-      for (const Me of Pe) Ne.add(Me.product.schematicId);
-      return [...Ne]
+    function mk(kk, Rk) {
+      const jk = new Set(kk);
+      for (const rk of Rk) jk.add(rk.product.schematicId);
+      return [...jk]
     }
 
-    function fe(ee) {
+    function hk(kk) {
       let {
         game: {
-          schematicId: Pe,
-          items: Ne
+          schematicId: Rk,
+          items: jk
         },
-        assets: Me,
-        onProduct: qe
-      } = ee;
+        assets: rk,
+        onProduct: Yk
+      } = kk;
       const {
-        t: Ye
-      } = (0, ye.D)(), [{
-        product: te,
-        gameName: le,
-        ownerName: se
-      }] = Ne;
-      return (0, de.jsxs)("li", {
+        t: wk
+      } = (0, Qk.D)(), [{
+        product: Tk,
+        gameName: ck,
+        ownerName: yk
+      }] = jk;
+      return (0, Ik.jsxs)("li", {
         className: "StudioMonetiseQueueGame",
-        children: [(0, de.jsxs)(Le.LinkPreserveSearch, {
+        children: [(0, Ik.jsxs)(Ek.LinkPreserveSearch, {
           className: "StudioMonetiseLink StudioMonetiseArrowLink",
-          to: (0, Xe.f)(Pe),
-          children: [Ye("creatorMonetise:queueOpen", {
-            game: null !== le && void 0 !== le ? le : Pe,
-            creator: null !== se && void 0 !== se ? se : te.ownerDbId
-          }), (0, de.jsx)(Re.b, {
+          to: (0, Bk.f)(Rk),
+          children: [wk("creatorMonetise:queueOpen", {
+            game: null !== ck && void 0 !== ck ? ck : Rk,
+            creator: null !== yk && void 0 !== yk ? yk : Tk.ownerDbId
+          }), (0, Ik.jsx)(Ck.e, {
             name: "arrow-right"
           })]
-        }), (0, de.jsx)("ul", {
+        }), (0, Ik.jsx)("ul", {
           className: "CreatorProductRows",
-          children: Ne.map((ee => (0, de.jsx)(Be.e, {
-            product: ee.product,
-            assets: Me,
+          children: jk.map((kk => (0, Ik.jsx)(Pk.d, {
+            product: kk.product,
+            assets: rk,
             isDeveloper: !0,
-            onProduct: qe,
+            onProduct: Yk,
             inReviewQueue: !0
-          }, ee.product.sku)))
+          }, kk.product.sku)))
         })]
       })
     }
 
-    function Ie(ee) {
+    function gk(kk) {
       let {
         load: {
-          state: Pe,
-          loadingMore: Ne,
-          loadMore: qe,
-          onProduct: te
+          state: Rk,
+          loadingMore: jk,
+          loadMore: Yk,
+          onProduct: Tk
         }
-      } = ee;
+      } = kk;
       const {
-        t: le
-      } = (0, ye.D)(), se = (0, Ge.d)(), Qe = "loaded" === Pe.status ? Pe.data : null, xe = (0, Me.useMemo)((() => null === Qe ? [] : function(ee) {
+        t: ck
+      } = (0, Qk.D)(), yk = (0, sk.d)(), Uk = "loaded" === Rk.status ? Rk.data : null, Ak = (0, rk.useMemo)((() => null === Uk ? [] : function(kk) {
         let {
-          items: Pe,
-          games: Ne
-        } = ee;
-        return Ne.flatMap((ee => {
-          const Ne = Pe.filter((Pe => Pe.product.schematicId === ee));
-          return 0 === Ne.length ? [] : [{
-            schematicId: ee,
-            items: Ne
+          items: Rk,
+          games: jk
+        } = kk;
+        return jk.flatMap((kk => {
+          const jk = Rk.filter((Rk => Rk.product.schematicId === kk));
+          return 0 === jk.length ? [] : [{
+            schematicId: kk,
+            items: jk
           }]
         }))
-      }(Qe)), [Qe]);
-      return (0, de.jsxs)(me.e, {
+      }(Uk)), [Uk]);
+      return (0, Ik.jsxs)(Gk.b, {
         level: 2,
         surface: "panel",
         as: "section",
         className: "StudioMonetiseSection StudioMonetiseReviewQueue",
-        children: [(0, de.jsxs)("h2", {
+        children: [(0, Ik.jsxs)("h2", {
           className: "StudioMonetiseSectionTitle",
-          children: [(0, de.jsx)(Re.b, {
+          children: [(0, Ik.jsx)(Ck.e, {
             name: "shield-halved"
-          }), le("creatorMonetise:queueTitle")]
-        }), (0, de.jsx)("div", {
+          }), ck("creatorMonetise:queueTitle")]
+        }), (0, Ik.jsx)("div", {
           className: "StudioMonetiseDevNote SmallTextLight",
-          children: le("creatorMonetise:devOnly")
-        }), "loading" === Pe.status && (0, de.jsx)("div", {
+          children: ck("creatorMonetise:devOnly")
+        }), "loading" === Rk.status && (0, Ik.jsx)("div", {
           className: "StudioPageLoader",
-          children: (0, de.jsx)(Ye.b, {})
-        }), "error" === Pe.status && (0, de.jsx)("div", {
+          children: (0, Ik.jsx)(wk.c, {})
+        }), "error" === Rk.status && (0, Ik.jsx)("div", {
           className: "StudioMonetiseSectionNone",
-          children: le("creatorMonetise:queueFailed")
-        }), null !== Qe && 0 === xe.length && (0, de.jsx)("div", {
+          children: ck("creatorMonetise:queueFailed")
+        }), null !== Uk && 0 === Ak.length && (0, Ik.jsx)("div", {
           className: "StudioMonetiseSectionNone",
-          children: le("creatorMonetise:queueEmpty")
-        }), xe.length > 0 && (0, de.jsx)("ul", {
+          children: ck("creatorMonetise:queueEmpty")
+        }), Ak.length > 0 && (0, Ik.jsx)("ul", {
           className: "StudioMonetiseQueueGames",
-          children: xe.map((ee => (0, de.jsx)(fe, {
-            game: ee,
-            assets: se,
-            onProduct: te
-          }, ee.schematicId)))
-        }), null !== Qe && null !== Qe.cursor && (0, de.jsx)(ve.e, {
-          loading: Ne,
+          children: Ak.map((kk => (0, Ik.jsx)(hk, {
+            game: kk,
+            assets: yk,
+            onProduct: Tk
+          }, kk.schematicId)))
+        }), null !== Uk && null !== Uk.cursor && (0, Ik.jsx)(Zk.d, {
+          loading: jk,
           onClick: () => {
-            null !== Qe.cursor && qe(Qe.cursor)
+            null !== Uk.cursor && Yk(Uk.cursor)
           },
-          children: le("creatorMonetise:queueMore")
+          children: ck("creatorMonetise:queueMore")
         })]
       })
     }
 
-    function ie() {
+    function ek() {
       const {
-        t: ee
-      } = (0, ye.D)(), {
-        dbId: Pe
-      } = (0, qe.C)(), {
-        userContext: Ne
-      } = (0, te.d)(), Re = (0, se.p)(Pe, {
+        t: kk
+      } = (0, Qk.D)(), {
+        dbId: Rk
+      } = (0, Yk.E)(), {
+        userContext: jk
+      } = (0, Tk.d)(), Ck = (0, yk.h)(Rk, {
         refresh: !0
-      }), [Le, me] = (0, Me.useState)(!1), he = void 0 === Pe, ue = "loaded" === Re.kind && ("monetiseManage" === Re.status.tab || "monetiseRevoked" === Re.status.tab && !he), He = (0, Qe.r)(Pe, ue), Xe = he && Ne.playerHasRank("developer"), Ve = function(ee, Pe) {
+      }), [Ek, Gk] = (0, rk.useState)(!1), Lk = void 0 === Rk, Dk = "loaded" === Ck.kind && ("monetiseManage" === Ck.status.tab || "monetiseRevoked" === Ck.status.tab && !Lk), bk = (0, Uk.v)(Rk, Dk), Bk = Lk && jk.playerHasRank("developer"), dk = function(kk, Rk) {
         const {
-          userContext: Ne,
-          isUserContextUpdating: qe
-        } = (0, te.d)(), [ye, Ye] = (0, re.i)((async () => {
-          const ee = await (0, Qe.d)(Ne, null);
+          userContext: jk,
+          isUserContextUpdating: Yk
+        } = (0, Tk.d)(), [Qk, wk] = (0, uk.g)((async () => {
+          const kk = await (0, Uk.e)(jk, null);
           return {
-            ...ee,
-            games: Ce([], ee.items)
+            ...kk,
+            games: mk([], kk.items)
           }
-        }), [Ne], ee && !qe, "Failed to load the creator product review queue", {
+        }), [jk], kk && !Yk, "Failed to load the creator product review queue", {
           keepOnReload: () => !0
-        }), [le, se] = (0, Me.useState)(!1);
+        }), [ck, yk] = (0, rk.useState)(!1);
         return {
-          state: ye,
-          loadingMore: le,
-          loadMore: ee => {
-            se(!0), (0, Qe.d)(Ne, ee).then((ee => {
-              Ye((Pe => ({
-                items: [...Pe.items, ...ee.items],
-                cursor: ee.cursor,
-                games: Ce(Pe.games, ee.items)
+          state: Qk,
+          loadingMore: ck,
+          loadMore: kk => {
+            yk(!0), (0, Uk.e)(jk, kk).then((kk => {
+              wk((Rk => ({
+                items: [...Rk.items, ...kk.items],
+                cursor: kk.cursor,
+                games: mk(Rk.games, kk.items)
               })))
-            })).catch((ee => {
-              console.error("Failed to load more of the creator product review queue", ee), ge.NotificationProvider.showAlertPopup({
+            })).catch((kk => {
+              console.error("Failed to load more of the creator product review queue", kk), Vk.NotificationProvider.showAlertPopup({
                 title: "creatorMonetise:queueFailed"
               })
             })).finally((() => {
-              se(!1)
+              yk(!1)
             }))
           },
-          onProduct: (0, Me.useCallback)((ee => {
-            Ye((Pe => {
-              const Ne = Pe.items.flatMap((Pe => Pe.product.schematicId !== ee.schematicId || Pe.product.sku !== ee.sku ? [Pe] : (0, xe.d)(ee) ? [{
-                ...Pe,
-                product: ee
+          onProduct: (0, rk.useCallback)((kk => {
+            wk((Rk => {
+              const jk = Rk.items.flatMap((Rk => Rk.product.schematicId !== kk.schematicId || Rk.product.sku !== kk.sku ? [Rk] : (0, Ak.e)(kk) ? [{
+                ...Rk,
+                product: kk
               }] : []));
               return {
-                ...Pe,
-                items: Ne
+                ...Rk,
+                items: jk
               }
-            })), Pe(ee)
-          }), [Ye, Pe])
+            })), Rk(kk)
+          }), [wk, Rk])
         }
-      }(Xe, He.onProduct), [Fe, Se] = (0, Me.useState)(!1);
-      if (!Fe && "loaded" === Ve.state.status && Ve.state.data.games.length > 0 && Se(!0), "loading" === Re.kind || Xe && "loading" === Ve.state.status) return (0, de.jsx)("div", {
+      }(Bk, bk.onProduct), [lk, Sk] = (0, rk.useState)(!1);
+      if (!lk && "loaded" === dk.state.status && dk.state.data.games.length > 0 && Sk(!0), "loading" === Ck.kind || Bk && "loading" === dk.state.status) return (0, Ik.jsx)("div", {
         className: "StudioPage",
-        children: (0, de.jsx)("div", {
+        children: (0, Ik.jsx)("div", {
           className: "StudioPageLoader AnimFadeIn",
-          children: (0, de.jsx)(Ye.b, {})
+          children: (0, Ik.jsx)(wk.c, {})
         })
       });
-      if ("error" === Re.kind) return (0, de.jsx)("div", {
+      if ("error" === Ck.kind) return (0, Ik.jsx)("div", {
         className: "StudioPage",
-        children: (0, de.jsx)("div", {
+        children: (0, Ik.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: ee("creatorMonetise:failedToLoad")
+          children: kk("creatorMonetise:failedToLoad")
         })
       });
       const {
-        status: je
-      } = Re, Ke = (0, de.jsx)(Ie, {
-        load: Ve
+        status: nk
+      } = Ck, Kk = (0, Ik.jsx)(gk, {
+        load: dk
       });
-      return (0, de.jsxs)("div", {
+      return (0, Ik.jsxs)("div", {
         className: "StudioPage StudioMonetise AnimFadeIn",
-        children: [Xe && Fe && Ke, "monetiseOnboarding" === je.tab && (0, de.jsx)(oe, {
-          status: je,
-          isOwn: he,
+        children: [Bk && lk && Kk, "monetiseOnboarding" === nk.tab && (0, Ik.jsx)(ik, {
+          status: nk,
+          isOwn: Lk,
           onAccepted: () => {
-            me(!0)
+            Gk(!0)
           }
-        }), "monetiseRevoked" === je.tab && he && (0, de.jsx)(le.d, {
-          status: je
-        }), ue && (0, de.jsx)(Ze, {
-          owner: he ? null : je,
-          justAccepted: he && Le,
-          state: He.state
-        }), null === je.tab && !Xe && (0, de.jsx)("div", {
+        }), "monetiseRevoked" === nk.tab && Lk && (0, Ik.jsx)(ck.c, {
+          status: nk
+        }), Dk && (0, Ik.jsx)(qk, {
+          owner: Lk ? null : nk,
+          justAccepted: Lk && Ek,
+          state: bk.state
+        }), null === nk.tab && !Bk && (0, Ik.jsx)("div", {
           className: "StudioPageMessage",
-          children: ee("creatorMonetise:notOpenYet")
-        }), Xe && !Fe && Ke]
+          children: kk("creatorMonetise:notOpenYet")
+        }), Bk && !lk && Kk]
       })
     }
   },
-  7958: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      e: () => me,
-      h: () => Re,
-      l: () => se,
-      m: () => Le,
-      p: () => Qe,
-      t: () => xe
+  7901: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      b: () => Gk,
+      e: () => Ck,
+      f: () => yk,
+      g: () => Ek,
+      h: () => Uk,
+      i: () => Ak
     });
-    var Me = Ne(64),
-      qe = Ne(2006),
-      ye = Ne(4825),
-      Ye = Ne(1458);
-    const te = {
+    var rk = jk(76),
+      Yk = jk(2015),
+      Qk = jk(4844),
+      wk = jk(1454);
+    const Tk = {
         kind: "loading"
       },
-      le = "own";
-    const se = new class {
+      ck = "own";
+    const yk = new class {
       constructor() {
         this.states = new Map, this.listeners = new Set, this.fetching = new Set, this.generations = new Map, this.userContext = null
       }
       getState() {
         return this.states
       }
-      subscribe(ee) {
-        return this.listeners.add(ee), () => {
-          this.listeners.delete(ee)
+      subscribe(kk) {
+        return this.listeners.add(kk), () => {
+          this.listeners.delete(kk)
         }
       }
-      load(ee, Pe, Ne) {
-        ee !== this.userContext && (this.userContext = ee, this.states = new Map, this.fetching.clear(), this.generations.clear());
-        const Me = this.states.get(Pe);
-        if (this.fetching.has(Pe) || "loaded" === (null === Me || void 0 === Me ? void 0 : Me.kind) && !Ne) return;
-        this.fetching.add(Pe), "loaded" !== (null === Me || void 0 === Me ? void 0 : Me.kind) && this.set(Pe, te);
-        const ye = Pe === le ? {} : {
-            dbId: Pe
+      load(kk, Rk, jk) {
+        kk !== this.userContext && (this.userContext = kk, this.states = new Map, this.fetching.clear(), this.generations.clear());
+        const rk = this.states.get(Rk);
+        if (this.fetching.has(Rk) || "loaded" === (null === rk || void 0 === rk ? void 0 : rk.kind) && !jk) return;
+        this.fetching.add(Rk), "loaded" !== (null === rk || void 0 === rk ? void 0 : rk.kind) && this.set(Rk, Tk);
+        const Qk = Rk === ck ? {} : {
+            dbId: Rk
           },
-          Ye = this.generations.get(Pe),
-          se = Ne => {
-            var Me;
-            ee === this.userContext && (this.fetching.delete(Pe), Ye === this.generations.get(Pe) && ("loaded" !== Ne.kind && "loaded" === (null === (Me = this.states.get(Pe)) || void 0 === Me ? void 0 : Me.kind) || this.set(Pe, Ne)))
+          wk = this.generations.get(Rk),
+          yk = jk => {
+            var rk;
+            kk === this.userContext && (this.fetching.delete(Rk), wk === this.generations.get(Rk) && ("loaded" !== jk.kind && "loaded" === (null === (rk = this.states.get(Rk)) || void 0 === rk ? void 0 : rk.kind) || this.set(Rk, jk)))
           };
-        qe.c.makeSocialApiRequest("/social/creator-monetisation/status", ee, ye, {
+        Yk.d.makeSocialApiRequest("/social/creator-monetisation/status", kk, Qk, {
           retries: 2
-        }).then((ee => {
-          se("ok" === ee.outcome ? {
+        }).then((kk => {
+          yk("ok" === kk.outcome ? {
             kind: "loaded",
-            status: ee.status
+            status: kk.status
           } : {
             kind: "error"
           })
-        })).catch((ee => {
-          console.error("Failed to load creator monetisation status", ee), se({
+        })).catch((kk => {
+          console.error("Failed to load creator monetisation status", kk), yk({
             kind: "error"
           })
         }))
       }
-      answered(ee, Pe) {
-        ee === this.userContext && (this.setAnswer(Pe.dbId, Pe), this.setAnswer(le, Pe))
+      answered(kk, Rk) {
+        kk === this.userContext && (this.setAnswer(Rk.dbId, Rk), this.setAnswer(ck, Rk))
       }
-      setAnswer(ee, Pe) {
-        var Ne;
-        this.generations.set(ee, (null !== (Ne = this.generations.get(ee)) && void 0 !== Ne ? Ne : 0) + 1), this.set(ee, {
+      setAnswer(kk, Rk) {
+        var jk;
+        this.generations.set(kk, (null !== (jk = this.generations.get(kk)) && void 0 !== jk ? jk : 0) + 1), this.set(kk, {
           kind: "loaded",
-          status: Pe
+          status: Rk
         })
       }
-      set(ee, Pe) {
-        this.states = new Map(this.states).set(ee, Pe);
-        for (const Ne of this.listeners) Ne()
+      set(kk, Rk) {
+        this.states = new Map(this.states).set(kk, Rk);
+        for (const jk of this.listeners) jk()
       }
     };
 
-    function Qe(ee) {
-      var Pe;
+    function Uk(kk) {
+      var Rk;
       let {
-        refresh: Ne = !1
+        refresh: jk = !1
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
       const {
-        userContext: qe,
-        isUserContextUpdating: Qe
-      } = (0, Ye.d)(), xe = null !== ee && void 0 !== ee ? ee : le, Re = (0, ye.e)(se);
-      return (0, Me.useEffect)((() => {
-        Qe || se.load(qe, xe, Ne)
-      }), [qe, Qe, xe, Ne]), null !== (Pe = Re.get(xe)) && void 0 !== Pe ? Pe : te
+        userContext: Yk,
+        isUserContextUpdating: Uk
+      } = (0, wk.d)(), Ak = null !== kk && void 0 !== kk ? kk : ck, Ck = (0, Qk.b)(yk);
+      return (0, rk.useEffect)((() => {
+        Uk || yk.load(Yk, Ak, jk)
+      }), [Yk, Uk, Ak, jk]), null !== (Rk = Ck.get(Ak)) && void 0 !== Rk ? Rk : Tk
     }
 
-    function xe(ee, Pe) {
-      const Ne = Qe();
-      return Pe || !ee ? Pe : "loaded" === Ne.kind ? null !== Ne.status.tab : null
+    function Ak(kk, Rk) {
+      const jk = Uk();
+      return Rk || !kk ? Rk : "loaded" === jk.kind ? null !== jk.status.tab : null
     }
-    const Re = new class {
+    const Ck = new class {
       constructor() {
         this.prefetched = null
       }
-      prefetch(ee) {
-        const Pe = {
-          userContext: ee,
-          response: this.fetch(ee)
+      prefetch(kk) {
+        const Rk = {
+          userContext: kk,
+          response: this.fetch(kk)
         };
-        this.prefetched = Pe;
-        const Ne = () => {
-          this.prefetched === Pe && (this.prefetched = null)
+        this.prefetched = Rk;
+        const jk = () => {
+          this.prefetched === Rk && (this.prefetched = null)
         };
-        return Pe.response.then((ee => {
-          "ok" !== ee.outcome && Ne()
-        }), Ne), Ne
+        return Rk.response.then((kk => {
+          "ok" !== kk.outcome && jk()
+        }), jk), jk
       }
-      load(ee) {
-        const Pe = this.prefetched;
-        return this.prefetched = null, (null === Pe || void 0 === Pe ? void 0 : Pe.userContext) === ee ? Pe.response : this.fetch(ee)
+      load(kk) {
+        const Rk = this.prefetched;
+        return this.prefetched = null, (null === Rk || void 0 === Rk ? void 0 : Rk.userContext) === kk ? Rk.response : this.fetch(kk)
       }
-      fetch(ee) {
-        const Pe = qe.c.makeSocialApiRequest("/social/creator-monetisation/agreement", ee, {}, {
+      fetch(kk) {
+        const Rk = Yk.d.makeSocialApiRequest("/social/creator-monetisation/agreement", kk, {}, {
           retries: 2
         });
-        return Pe.catch((ee => {
-          console.error("Failed to load the creator agreement", ee)
-        })), Pe
+        return Rk.catch((kk => {
+          console.error("Failed to load the creator agreement", kk)
+        })), Rk
       }
     };
 
-    function Le(ee, Pe) {
-      var Ne;
-      return ee("creatorMonetise:creatorTitle", {
-        name: null !== (Ne = Pe.name) && void 0 !== Ne ? Ne : Pe.dbId
+    function Ek(kk, Rk) {
+      var jk;
+      return kk("creatorMonetise:creatorTitle", {
+        name: null !== (jk = Rk.name) && void 0 !== jk ? jk : Rk.dbId
       })
     }
-    async function me(ee, Pe) {
-      return await qe.c.makeSocialApiRequest("/social/creator-monetisation/accept", ee, {
-        agreementVersion: Pe
+    async function Gk(kk, Rk) {
+      return await Yk.d.makeSocialApiRequest("/social/creator-monetisation/accept", kk, {
+        agreementVersion: Rk
       }, {
         retries: 1
       })
     }
   },
-  9524: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => Ye,
-      f: () => ye,
-      i: () => qe
+  9451: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => wk,
+      f: () => Qk,
+      g: () => Yk
     });
-    var Me = Ne(64);
+    var rk = jk(76);
 
-    function qe(ee, Pe, Ne, qe) {
+    function Yk(kk, Rk, jk, Yk) {
       let {
-        keepOnReload: ye
+        keepOnReload: Qk
       } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-      const [Ye, te] = (0, Me.useState)({
+      const [wk, Tk] = (0, rk.useState)({
         status: "loading"
       });
-      (0, Me.useEffect)((() => {
-        if (!Ne) return;
-        let Pe = !1;
-        return te((ee => "loaded" === ee.status && !0 === (null === ye || void 0 === ye ? void 0 : ye(ee.data)) ? ee : {
+      (0, rk.useEffect)((() => {
+        if (!jk) return;
+        let Rk = !1;
+        return Tk((kk => "loaded" === kk.status && !0 === (null === Qk || void 0 === Qk ? void 0 : Qk(kk.data)) ? kk : {
           status: "loading"
-        })), ee().then((ee => {
-          Pe || te({
+        })), kk().then((kk => {
+          Rk || Tk({
             status: "loaded",
-            data: ee
+            data: kk
           })
-        })).catch((ee => {
-          console.error(qe, ee), Pe || te({
+        })).catch((kk => {
+          console.error(Yk, kk), Rk || Tk({
             status: "error"
           })
         })), () => {
-          Pe = !0
+          Rk = !0
         }
-      }), [Ne, ...Pe]);
-      return [Ye, (0, Me.useCallback)((ee => {
-        te((Pe => "loaded" === Pe.status ? {
+      }), [jk, ...Rk]);
+      return [wk, (0, rk.useCallback)((kk => {
+        Tk((Rk => "loaded" === Rk.status ? {
           status: "loaded",
-          data: ee(Pe.data)
-        } : Pe))
+          data: kk(Rk.data)
+        } : Rk))
       }), [])]
     }
 
-    function ye(ee, Pe, Ne, Me) {
-      return qe(ee, Pe, Ne, Me)[0]
+    function Qk(kk, Rk, jk, rk) {
+      return Yk(kk, Rk, jk, rk)[0]
     }
 
-    function Ye() {
-      for (var ee = arguments.length, Pe = new Array(ee), Ne = 0; Ne < ee; Ne++) Pe[Ne] = arguments[Ne];
-      return Pe.some((ee => "error" === ee.status)) ? "error" : Pe.some((ee => "loading" === ee.status)) ? "loading" : "ready"
+    function wk() {
+      for (var kk = arguments.length, Rk = new Array(kk), jk = 0; jk < kk; jk++) Rk[jk] = arguments[jk];
+      return Rk.some((kk => "error" === kk.status)) ? "error" : Rk.some((kk => "loading" === kk.status)) ? "loading" : "ready"
     }
   },
-  8050: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      d: () => le
+  7975: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => ck
     });
-    var Me = Ne(64),
-      qe = Ne(1373),
-      ye = Ne.n(qe),
-      Ye = Ne(7086),
-      te = Ne(1411);
+    var rk = jk(76),
+      Yk = jk(1383),
+      Qk = jk.n(Yk),
+      wk = jk(7047),
+      Tk = jk(1413);
 
-    function le(ee) {
+    function ck(kk) {
       let {
-        children: Pe,
-        className: Ne,
-        padDefaultFocus: qe = !1,
-        onScrolledToEnd: le
-      } = ee;
-      const se = (0, Me.useRef)(null),
+        children: Rk,
+        className: jk,
+        padDefaultFocus: Yk = !1,
+        onScrolledToEnd: ck
+      } = kk;
+      const yk = (0, rk.useRef)(null),
         {
-          after: Qe
-        } = (0, Ye.e)(se, "y");
-      return (0, Me.useEffect)((() => {
-        Qe || null === le || void 0 === le || le()
-      }), [Qe, le]), (0, te.jsx)("div", {
-        ref: se,
-        className: ye()("ScrollToEndText", Ne, {
-          ScrollToEndTextMoreBelow: Qe
+          after: Uk
+        } = (0, wk.g)(yk, "y");
+      return (0, rk.useEffect)((() => {
+        Uk || null === ck || void 0 === ck || ck()
+      }), [Uk, ck]), (0, Tk.jsx)("div", {
+        ref: yk,
+        className: Qk()("ScrollToEndText", jk, {
+          ScrollToEndTextMoreBelow: Uk
         }),
         tabIndex: 0,
         "data-pad-focusable": !0,
-        "data-pad-default-focus": qe || void 0,
-        children: Pe
+        "data-pad-default-focus": Yk || void 0,
+        children: Rk
       })
     }
   },
-  7968: () => {}
+  7911: () => {}
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);

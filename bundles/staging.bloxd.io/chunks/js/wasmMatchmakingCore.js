@@ -1,46 +1,46 @@
 export const id = 92;
 export const ids = [92];
 export const modules = {
-  41770: (ee, Pe, Ne) => {
-    Ne.d(Pe, {
-      c: () => te,
-      f: () => Ye,
-      g: () => le,
-      i: () => se
+  41987: (kk, Rk, jk) => {
+    jk.d(Rk, {
+      e: () => Tk,
+      f: () => wk,
+      g: () => ck,
+      h: () => yk
     });
-    let Me = 0;
-    const qe = new Set;
+    let rk = 0;
+    const Yk = new Set;
 
-    function ye() {
-      for (const ee of [...qe]) ee()
+    function Qk() {
+      for (const kk of [...Yk]) kk()
     }
 
-    function Ye(ee) {
-      let Pe = !0;
-      Me++, 1 === Me && ye();
-      const Ne = () => {
-        Pe && (Pe = !1, null === ee || void 0 === ee || ee.removeEventListener("abort", Ne), Me--, 0 === Me && ye())
+    function wk(kk) {
+      let Rk = !0;
+      rk++, 1 === rk && Qk();
+      const jk = () => {
+        Rk && (Rk = !1, null === kk || void 0 === kk || kk.removeEventListener("abort", jk), rk--, 0 === rk && Qk())
       };
-      return null !== ee && void 0 !== ee && ee.aborted ? Ne() : null === ee || void 0 === ee || ee.addEventListener("abort", Ne, {
+      return null !== kk && void 0 !== kk && kk.aborted ? jk() : null === kk || void 0 === kk || kk.addEventListener("abort", jk, {
         once: !0
-      }), Ne
+      }), jk
     }
 
-    function te(ee, Pe) {
-      const Ne = Ye(Pe);
-      return ee.then(Ne, Ne), ee
+    function Tk(kk, Rk) {
+      const jk = wk(Rk);
+      return kk.then(jk, jk), kk
     }
 
-    function le() {
-      return Me > 0
+    function ck() {
+      return rk > 0
     }
 
-    function se(ee) {
-      return qe.add(ee), () => {
-        qe.delete(ee)
+    function yk(kk) {
+      return Yk.add(kk), () => {
+        Yk.delete(kk)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const kk in modules) Object.freeze(modules[kk]);
