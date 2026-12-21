@@ -17,8 +17,6 @@
 | [`bloxd_wasm_webgpu_bg`](bloxd_wasm_webgpu_bg.md) | 5.92 MB | `c401bbddc6…` | 3,404 | 185 | 398 | `b89fc02aca9185e5.13269` | `6mv4m.1f885a5a` |
 | [`bloxd_wasm_workers_bg`](bloxd_wasm_workers_bg.md) | 337.90 KB | `ceb9bf0469…` | 257 | 54 | 6 | `55a23dbde447b769.1310` | `6mv4m.1f885a5a` |
 
-Removed since the previous build: `bloxd_wasm_bg`, `draco_decoder_gltf_v2_1`
-
 <details><summary>How this is produced</summary>
 
 `scripts/monitor.py` scans the archived bundle JS for `static/media/*.wasm` references, downloads each module, and parses it with `scripts/wasm_inspect.py`, a from-scratch implementation of the public W3C WebAssembly Core Specification binary format. Export/import identifiers are randomly re-assigned by Bloxd's build obfuscator on every build, so reports compare signatures, counts and sizes; the numeric suffix of the name-section module id stays stable across builds and marks the module version (the hex prefix is re-randomized). Raw binaries are cached under `wasm-cache/` (not committed).
