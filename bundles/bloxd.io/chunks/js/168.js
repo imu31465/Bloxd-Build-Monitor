@@ -1,217 +1,24 @@
 export const id = 168;
 export const ids = [168];
 export const modules = {
-  9502: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      e: () => rk
+  38503: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      FORMER_BLOCK_IMAGE_NAMES: () => uE,
+      textureAnimationData: () => OE.p,
+      textureNameToIndex: () => OE.t
     });
-    const rk = {
-      canChange: !0,
-      blockReach: 6,
-      ezBridging: !0,
-      ezBridgingGrowMs: null,
-      ezTowering: !0,
-      ezToweringGrowMs: null,
-      speedMultiplier: 1,
-      crouchingSpeed: 2,
-      walkingSpeed: 4,
-      runningSpeed: 7,
-      jumpAmount: 8,
-      airJumpCount: 0,
-      jumpHoldThrust: null,
-      bunnyhopMaxMultiplier: 1.3,
-      music: null,
-      musicVolumeLevel: .6,
-      skyBox: "default",
-      minChunkAddDist: [2, 2],
-      showPlayersInUnloadedChunks: !1,
-      useInventory: !0,
-      useFullInventory: !0,
-      inventoryColourOverride: null,
-      highlightedHotbarSlots: [],
-      canCraft: !0,
-      canFish: !0,
-      canPickUpItems: !0,
-      predictDroppedItems: !1,
-      playerZoom: 0,
-      zoomOutDistance: 3,
-      maxPlayerZoom: 15,
-      holdThirdPerson: !1,
-      currencyAmounts: null,
-      shopInfo: null,
-      seasonPassLiveXp: null,
-      lobbyManage: null,
-      lobbyLeaderboardInfo: {
-        name: {
-          displayName: "Name",
-          sortPriority: 0
-        }
-      },
-      canCustomiseChar: !0,
-      defaultBlock: "Block of Gold",
-      cantChangeError: "You cannot modify this block",
-      cantBreakError: null,
-      cantBuildError: null,
-      touchscreenActionButton: null,
-      strictFluidBuckets: !0,
-      strictLavaBuckets: !1,
-      preserveProtectedFluidSources: !1,
-      fillBrokenBlocksWithWater: !1,
-      fluidFlow: !1,
-      canUseZoomKey: !0,
-      canAltAction: !0,
-      canSeeNametagsThroughWalls: !0,
-      showBasicMovementControls: !0,
-      survivalOnboarding: null,
-      middleTextTop: "",
-      middleTextUpper: "",
-      middleTextLower: "",
-      headerChips: [],
-      customVariationTitle: "",
-      RightInfoText: "",
-      crosshairText: "",
-      numClosestPlayersVisible: null,
-      showProgressBar: !1,
-      showKillfeed: !0,
-      showChatBubbles: !1,
-      dialogue: null,
-      chatChannels: null,
-      creative: !1,
-      flySpeedMultiplier: 1.5,
-      canPickBlocks: !0,
-      compassTarget: [0, 0, 0],
-      ttbMultiplier: 1,
-      inventoryItemsMoveable: !0,
-      invincible: !1,
-      maxShield: 100,
-      initialShield: 0,
-      maxHealth: 100,
-      initialHealth: 100,
-      healthRegenAmount: .05,
-      healthRegenInterval: 4e3,
-      healthRegenStartAfter: 5e3,
-      effectDamageDuration: 8e3,
-      effectSpeedDuration: 8e3,
-      effectDamageReductionDuration: 13e3,
-      effectHealthRegenDuration: 5e3,
-      potionEffectDuration: 12e3,
-      splashPotionEffectDuration: 8e3,
-      arrowPotionEffectDuration: 6e3,
-      cameraTint: null,
-      fogChunkDistanceOverride: null,
-      fogBlockDistanceOverride: null,
-      fogColourOverride: null,
-      fogOnSkybox: !1,
-      secsToRespawn: 5,
-      usePlayAgainButton: !1,
-      postMatchReport: null,
-      postMatchLobby: null,
-      matchReplay: null,
-      autoRespawn: !1,
-      respawnButtonText: "general:respawn",
-      useRespawnButton: !0,
-      killstreakDuration: 2e8,
-      dealingDamageMultiplier: 1,
-      dealingDamageHeadMultiplier: 1.75,
-      dealingDamageLegMultiplier: 1,
-      dealingDamageDefaultMultiplier: 1,
-      gunshotOrigin: "default",
-      receivingDamageMultiplier: 1,
-      isReceivingDamageCooldownGlobal: !0,
-      horizontalKnockbackMultiplier: 1,
-      verticalKnockbackMultiplier: 1,
-      stompDamageMultiplier: 0,
-      stompDamageRadius: 0,
-      crouchMobDetectionRadiusMultiplier: 2,
-      droppedItemScale: 1,
-      movementBasedFovScale: 1,
-      airFrictionScale: 1,
-      groundFrictionScale: 1,
-      airAccScale: 1,
-      airMomentumConservation: !1,
-      airKeepsSurfaceVelocity: !1,
-      gravityMultiplier: 1,
-      bounciness: 0,
-      canClimbWalls: !1,
-      canCrouch: !0,
-      fallDamage: !1,
-      canEditCode: !1,
-      canUseDevCreativeItems: !1,
-      auraPerLevel: 100,
-      maxAuraLevel: 0,
-      proximityFadeDistance: .625,
-      proximityFadeMinOpacity: .5,
-      forcedCameraDirection: null,
-      forcedCameraDirectionTransitionMs: 0,
-      cameraRoll: 0,
-      cameraRollTransitionMs: 0,
-      cameraRotationOffset: [0, 0, 0],
-      cameraPositionOffset: [0, 0, 0],
-      gameCamera: {
-        mode: "default"
-      },
-      spectatingPlayer: null,
-      lightingOverride: null,
-      skyLightColourOverride: null,
-      ambientLightColourOverride: null,
-      visionMinLightColour: null,
-      heldLightColourOverride: null,
-      heldLightRangeOverride: null,
-      heldLightConeAngleOverride: null,
-      dayNightSunOpacity: null,
-      dayNightMoonOpacity: null,
-      dayNightStarOpacity: null,
-      hideCoordinates: !1,
-      canRecordReplays: !0,
-      groundArrowPath: null,
-      _aura: 0,
-      _shield: 0,
-      _health: null,
-      _tasks: null,
-      _availableLeaderboards: null,
-      _shopVersion: jk(2640).d,
-      _canSeeWorldCode: !1,
-      _pendingSpawn: null,
-      _totalMaxHealth: null,
-      _ignoreBasicBoards: !0,
-      _spectatorHud: null,
-      _spectatorItems: null,
-      customButtons: null
-    }
+    const uE = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((EE => [EE, `${EE}_block`])));
+    var OE = XE(9704)
   },
-  9500: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      b: () => wk,
-      d: () => Yk,
-      f: () => ck,
-      j: () => Qk,
-      m: () => yk,
-      p: () => rk,
-      s: () => Tk
+  9813: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => OE,
+      g: () => pE
     });
-    let rk = function(kk) {
-        return kk[kk.DEFAULT = 0] = "DEFAULT", kk[kk.BOAT = 1] = "BOAT", kk[kk.GLIDER = 2] = "GLIDER", kk[kk.BALLOON = 3] = "BALLOON", kk[kk.SLEEPING = 4] = "SLEEPING", kk[kk.RIDING_MOB = 5] = "RIDING_MOB", kk[kk.CAR = 6] = "CAR", kk[kk.HOVERCRAFT = 7] = "HOVERCRAFT", kk
-      }({}),
-      Yk = function(kk) {
-        return kk[kk.WOOD = 0] = "WOOD", kk[kk.OBSIDIAN = 1] = "OBSIDIAN", kk[kk.SPEED = 2] = "SPEED", kk
-      }({}),
-      Qk = function(kk) {
-        return kk[kk.WOOD = 0] = "WOOD", kk[kk.IRON = 1] = "IRON", kk[kk.GOLD = 2] = "GOLD", kk[kk.DIAMOND = 3] = "DIAMOND", kk
-      }({}),
-      wk = function(kk) {
-        return kk[kk.YELLOW = 0] = "YELLOW", kk[kk.WHITE = 1] = "WHITE", kk[kk.RED = 2] = "RED", kk[kk.PURPLE = 3] = "PURPLE", kk[kk.PINK = 4] = "PINK", kk[kk.ORANGE = 5] = "ORANGE", kk[kk.MAGENTA = 6] = "MAGENTA", kk[kk.LIME = 7] = "LIME", kk[kk.LIGHT_GRAY = 8] = "LIGHT_GRAY", kk[kk.LIGHT_BLUE = 9] = "LIGHT_BLUE", kk[kk.GREEN = 10] = "GREEN", kk[kk.GRAY = 11] = "GRAY", kk[kk.CYAN = 12] = "CYAN", kk[kk.BROWN = 13] = "BROWN", kk[kk.BLUE = 14] = "BLUE", kk[kk.BLACK = 15] = "BLACK", kk
-      }({}),
-      Tk = function(kk) {
-        return kk[kk.ROTATION_1 = 0] = "ROTATION_1", kk[kk.ROTATION_2 = 1] = "ROTATION_2", kk[kk.ROTATION_3 = 2] = "ROTATION_3", kk[kk.ROTATION_4 = 3] = "ROTATION_4", kk
-      }({}),
-      ck = function(kk) {
-        return kk[kk.KART = 0] = "KART", kk[kk.OFF_ROADER = 1] = "OFF_ROADER", kk[kk.CAR = 2] = "CAR", kk[kk.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", kk[kk.ARMORED_CAR = 4] = "ARMORED_CAR", kk[kk.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", kk[kk.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", kk[kk.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", kk
-      }({});
-    rk.DEFAULT, rk.BOAT, Yk.SPEED, rk.GLIDER, Qk.DIAMOND, rk.BALLOON, wk.BLACK, rk.SLEEPING, Tk.ROTATION_4, rk.RIDING_MOB, rk.CAR, ck.MOONSTONE_MINING_DRILL, rk.HOVERCRAFT;
-    let yk = function(kk) {
-      return kk[kk.NORMAL = 0] = "NORMAL", kk[kk.GLIDING = 1] = "GLIDING", kk[kk.FLOATING = 2] = "FLOATING", kk
-    }({})
+    var uE = XE(9741);
+    const OE = "Air",
+      pE = Object.freeze(new uE.i(OE, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

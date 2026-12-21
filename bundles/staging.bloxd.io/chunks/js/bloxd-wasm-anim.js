@@ -1,306 +1,306 @@
-export const id = 5;
-export const ids = [5];
+export const id = 4;
+export const ids = [4];
 export const modules = {
-  46375: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/bloxd_wasm_anim_bg.d21524d75a394de03647.wasm"
+  44812: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/bloxd_wasm_anim_bg.a51e6708d0d04e38229c.wasm"
   },
-  46367: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      BloxdAnimWasmError: () => xk,
-      compileAnimationPackInWasm: () => fk
+  44809: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      BloxdAnimWasmError: () => KE,
+      compileAnimationPackInWasm: () => NE
     });
-    var rk = {};
+    var uE = {};
 
-    function Yk(kk, Rk, jk, rk, Yk, Qk) {
-      const wk = Bk(kk, pk.gK5E),
-        Tk = zk,
-        ck = Bk(Rk, pk.gK5E),
-        yk = zk,
-        Uk = Bk(jk, pk.gK5E),
-        Ak = zk,
-        Ck = Bk(rk, pk.gK5E),
-        Gk = zk,
-        Lk = Bk(Yk, pk.gK5E),
-        Dk = zk;
-      var Ik = bk(Qk) ? 0 : function(kk, Rk) {
-          const jk = Rk(1 * kk.length, 1) >>> 0;
-          return Ek().set(kk, jk / 1), zk = kk.length, jk
-        }(Qk, pk.gK5E),
-        lk = zk;
-      const Sk = pk.BBjN(wk, Tk, ck, yk, Uk, Ak, Ck, Gk, Lk, Dk, Ik, lk);
-      if (Sk[3]) throw dk(Sk[2]);
-      var qk, nk, Kk = (qk = Sk[0], nk = Sk[1], qk >>>= 0, Ek().subarray(qk / 1, qk / 1 + nk)).slice();
-      return pk.Ae4T(Sk[0], 1 * Sk[1], 1), Kk
+    function OE(EE, mE, XE, uE, OE, pE) {
+      const lE = oE(EE, QE.z8IY),
+        UE = SE,
+        DE = oE(mE, QE.z8IY),
+        qE = SE,
+        CE = oE(XE, QE.z8IY),
+        IE = SE,
+        cE = oE(uE, QE.z8IY),
+        ME = SE,
+        eE = oE(OE, QE.z8IY),
+        AE = SE;
+      var JE = PE(pE) ? 0 : function(EE, mE) {
+          const XE = mE(1 * EE.length, 1) >>> 0;
+          return LE().set(EE, XE / 1), SE = EE.length, XE
+        }(pE, QE.z8IY),
+        yE = SE;
+      const bE = QE.kdXB(lE, UE, DE, qE, CE, IE, cE, ME, eE, AE, JE, yE);
+      if (bE[3]) throw TE(bE[2]);
+      var HE, hE, jE = (HE = bE[0], hE = bE[1], HE >>>= 0, LE().subarray(HE / 1, HE / 1 + hE)).slice();
+      return QE.r7Pu(bE[0], 1 * bE[1], 1), jE
     }
 
-    function Qk(kk, Rk) {
-      const jk = Ik(kk, pk.gK5E, pk.PzqY),
-        rk = zk,
-        Yk = pk.SlAp(jk, rk, Rk);
-      if (Yk[1]) throw dk(Yk[0])
+    function pE(EE, mE) {
+      const XE = JE(EE, QE.z8IY, QE.ey7p),
+        uE = SE,
+        OE = QE.QEdp(XE, uE, mE);
+      if (OE[1]) throw TE(OE[0])
     }
 
-    function wk() {
-      pk.RO2k()
+    function lE() {
+      QE.ovCk()
     }
 
-    function Tk() {
+    function UE() {
       return {
         __proto__: null,
-        hz8o: {
+        LcT5: {
           __proto__: null,
-          kcR0: function(kk, Rk) {
-            return ck(Error(Ak(kk, Rk)))
+          oqhA: function(EE, mE) {
+            return DE(Error(IE(EE, mE)))
           },
-          AZ1E: function(kk, Rk) {
-            const jk = Gk(Rk),
-              rk = "string" === typeof jk ? jk : void 0;
-            var Yk = bk(rk) ? 0 : Ik(rk, pk.gK5E, pk.PzqY),
-              Qk = zk;
-            Uk().setInt32(kk + 4, Qk, !0), Uk().setInt32(kk + 0, Yk, !0)
+          KnbD: function(EE, mE) {
+            const XE = ME(mE),
+              uE = "string" === typeof XE ? XE : void 0;
+            var OE = PE(uE) ? 0 : JE(uE, QE.z8IY, QE.ey7p),
+              pE = SE;
+            CE().setInt32(EE + 4, pE, !0), CE().setInt32(EE + 0, OE, !0)
           },
-          wPMh: function(kk, Rk) {
-            throw new Error(Ak(kk, Rk))
+          BDHy: function(EE, mE) {
+            throw new Error(IE(EE, mE))
           },
-          WmLG: function(kk, Rk) {
-            console.error(Ak(kk, Rk))
+          ko1W: function(EE, mE) {
+            console.error(IE(EE, mE))
           },
-          kc8L: function(kk) {
-            dk(kk)
+          vGIl: function(EE) {
+            TE(EE)
           }
         }
       }
     }
 
-    function ck(kk) {
-      Dk === Lk.length && Lk.push(Lk.length + 1);
-      const Rk = Dk;
-      return Dk = Lk[Rk], Lk[Rk] = kk, Rk
+    function DE(EE) {
+      AE === eE.length && eE.push(eE.length + 1);
+      const mE = AE;
+      return AE = eE[mE], eE[mE] = EE, mE
     }
-    jk.r(rk), jk.d(rk, {
-      cjk: () => Yk,
-      SR: () => Qk,
-      default: () => Zk,
-      initSync: () => Hk,
-      Or: () => wk
+    XE.r(uE), XE.d(uE, {
+      imE: () => OE,
+      BE: () => pE,
+      default: () => RE,
+      initSync: () => sE,
+      Nu: () => lE
     });
-    let yk = null;
+    let qE = null;
 
-    function Uk() {
-      return null !== yk && yk.buffer === pk.memory.buffer || (yk = new DataView(pk.memory.buffer)), yk
+    function CE() {
+      return null !== qE && qE.buffer === QE.memory.buffer || (qE = new DataView(QE.memory.buffer)), qE
     }
 
-    function Ak(kk, Rk) {
-      return function(kk, Rk) {
-        qk += Rk, qk >= Sk && (lk = new TextDecoder("utf-8", {
+    function IE(EE, mE) {
+      return function(EE, mE) {
+        HE += mE, HE >= bE && (yE = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), lk.decode(), qk = Rk);
-        return lk.decode(Ek().subarray(kk, kk + Rk))
-      }(kk >>> 0, Rk)
+        }), yE.decode(), HE = mE);
+        return yE.decode(LE().subarray(EE, EE + mE))
+      }(EE >>> 0, mE)
     }
-    let Ck = null;
+    let cE = null;
 
-    function Ek() {
-      return null !== Ck && 0 !== Ck.byteLength || (Ck = new Uint8Array(pk.memory.buffer)), Ck
-    }
-
-    function Gk(kk) {
-      return Lk[kk]
-    }
-    let Lk = new Array(1024).fill(void 0);
-    Lk.push(void 0, null, !0, !1);
-    let Dk = Lk.length;
-
-    function bk(kk) {
-      return void 0 === kk || null === kk
+    function LE() {
+      return null !== cE && 0 !== cE.byteLength || (cE = new Uint8Array(QE.memory.buffer)), cE
     }
 
-    function Bk(kk, Rk) {
-      const jk = Rk(4 * kk.length, 4) >>> 0,
-        rk = Uk();
-      for (let Yk = 0; Yk < kk.length; Yk++) rk.setUint32(jk + 4 * Yk, ck(kk[Yk]), !0);
-      return zk = kk.length, jk
+    function ME(EE) {
+      return eE[EE]
+    }
+    let eE = new Array(1024).fill(void 0);
+    eE.push(void 0, null, !0, !1);
+    let AE = eE.length;
+
+    function PE(EE) {
+      return void 0 === EE || null === EE
     }
 
-    function Ik(kk, Rk, jk) {
-      if (void 0 === jk) {
-        const jk = nk.encode(kk),
-          rk = Rk(jk.length, 1) >>> 0;
-        return Ek().subarray(rk, rk + jk.length).set(jk), zk = jk.length, rk
+    function oE(EE, mE) {
+      const XE = mE(4 * EE.length, 4) >>> 0,
+        uE = CE();
+      for (let OE = 0; OE < EE.length; OE++) uE.setUint32(XE + 4 * OE, DE(EE[OE]), !0);
+      return SE = EE.length, XE
+    }
+
+    function JE(EE, mE, XE) {
+      if (void 0 === XE) {
+        const XE = hE.encode(EE),
+          uE = mE(XE.length, 1) >>> 0;
+        return LE().subarray(uE, uE + XE.length).set(XE), SE = XE.length, uE
       }
-      let rk = kk.length,
-        Yk = Rk(rk, 1) >>> 0;
-      const Qk = Ek();
-      let wk = 0;
-      for (; wk < rk; wk++) {
-        const Rk = kk.charCodeAt(wk);
-        if (Rk > 127) break;
-        Qk[Yk + wk] = Rk
+      let uE = EE.length,
+        OE = mE(uE, 1) >>> 0;
+      const pE = LE();
+      let lE = 0;
+      for (; lE < uE; lE++) {
+        const mE = EE.charCodeAt(lE);
+        if (mE > 127) break;
+        pE[OE + lE] = mE
       }
-      if (wk !== rk) {
-        0 !== wk && (kk = kk.slice(wk)), Yk = jk(Yk, rk, rk = wk + 3 * kk.length, 1) >>> 0;
-        const Rk = Ek().subarray(Yk + wk, Yk + rk);
-        wk += nk.encodeInto(kk, Rk).written, Yk = jk(Yk, rk, wk, 1) >>> 0
+      if (lE !== uE) {
+        0 !== lE && (EE = EE.slice(lE)), OE = XE(OE, uE, uE = lE + 3 * EE.length, 1) >>> 0;
+        const mE = LE().subarray(OE + lE, OE + uE);
+        lE += hE.encodeInto(EE, mE).written, OE = XE(OE, uE, lE, 1) >>> 0
       }
-      return zk = wk, Yk
+      return SE = lE, OE
     }
 
-    function dk(kk) {
-      const Rk = Gk(kk);
-      return function(kk) {
-        kk < 1028 || (Lk[kk] = Dk, Dk = kk)
-      }(kk), Rk
+    function TE(EE) {
+      const mE = ME(EE);
+      return function(EE) {
+        EE < 1028 || (eE[EE] = AE, AE = EE)
+      }(EE), mE
     }
-    let lk = new TextDecoder("utf-8", {
+    let yE = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    lk.decode();
-    const Sk = 2146435072;
-    let qk = 0;
-    const nk = new TextEncoder;
-    "encodeInto" in nk || (nk.encodeInto = function(kk, Rk) {
-      const jk = nk.encode(kk);
-      return Rk.set(jk), {
-        read: kk.length,
-        written: jk.length
+    yE.decode();
+    const bE = 2146435072;
+    let HE = 0;
+    const hE = new TextEncoder;
+    "encodeInto" in hE || (hE.encodeInto = function(EE, mE) {
+      const XE = hE.encode(EE);
+      return mE.set(XE), {
+        read: EE.length,
+        written: XE.length
       }
     });
-    let Kk, ak, pk, zk = 0;
+    let jE, zE, QE, SE = 0;
 
-    function Fk(kk, Rk) {
-      return ak = kk, pk = kk.exports, Kk = Rk, yk = null, Ck = null, pk.IWOt(), pk
+    function iE(EE, mE) {
+      return zE = EE, QE = EE.exports, jE = mE, qE = null, cE = null, QE.k8Ve(), QE
     }
 
-    function Hk(kk) {
-      if (void 0 !== pk) return pk;
-      void 0 !== kk && (Object.getPrototypeOf(kk) === Object.prototype ? ({
-        module: kk
-      } = kk) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const Rk = Tk();
-      kk instanceof WebAssembly.Module || (kk = new WebAssembly.Module(kk));
-      return Fk(new WebAssembly.Instance(kk, Rk), kk)
+    function sE(EE) {
+      if (void 0 !== QE) return QE;
+      void 0 !== EE && (Object.getPrototypeOf(EE) === Object.prototype ? ({
+        module: EE
+      } = EE) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const mE = UE();
+      EE instanceof WebAssembly.Module || (EE = new WebAssembly.Module(EE));
+      return iE(new WebAssembly.Instance(EE, mE), EE)
     }
-    async function Zk(kk) {
-      if (void 0 !== pk) return pk;
-      void 0 !== kk && (Object.getPrototypeOf(kk) === Object.prototype ? ({
-        module_or_path: kk
-      } = kk) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const Rk = Tk();
-      ("string" === typeof kk || "function" === typeof Request && kk instanceof Request || "function" === typeof URL && kk instanceof URL) && (kk = fetch(kk));
+    async function RE(EE) {
+      if (void 0 !== QE) return QE;
+      void 0 !== EE && (Object.getPrototypeOf(EE) === Object.prototype ? ({
+        module_or_path: EE
+      } = EE) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const mE = UE();
+      ("string" === typeof EE || "function" === typeof Request && EE instanceof Request || "function" === typeof URL && EE instanceof URL) && (EE = fetch(EE));
       const {
-        instance: jk,
-        module: rk
-      } = await async function(kk, Rk) {
-        if ("function" === typeof Response && kk instanceof Response) {
-          if (!kk.ok) throw new Error(`failed to fetch Wasm: ${kk.status} ${kk.statusText} fetching '${kk.url}'`);
+        instance: XE,
+        module: uE
+      } = await async function(EE, mE) {
+        if ("function" === typeof Response && EE instanceof Response) {
+          if (!EE.ok) throw new Error(`failed to fetch Wasm: ${EE.status} ${EE.statusText} fetching '${EE.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(kk, Rk)
-          } catch (jk) {
-            if (! function(kk) {
-                switch (kk) {
+            return await WebAssembly.instantiateStreaming(EE, mE)
+          } catch (XE) {
+            if (! function(EE) {
+                switch (EE) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(kk.type) || "application/wasm" === kk.headers.get("Content-Type")) throw jk;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", jk)
+              }(EE.type) || "application/wasm" === EE.headers.get("Content-Type")) throw XE;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", XE)
           }
-          const rk = await kk.arrayBuffer();
-          return await WebAssembly.instantiate(rk, Rk)
+          const uE = await EE.arrayBuffer();
+          return await WebAssembly.instantiate(uE, mE)
         } {
-          const jk = await WebAssembly.instantiate(kk, Rk);
-          return jk instanceof WebAssembly.Instance ? {
-            instance: jk,
-            module: kk
-          } : jk
+          const XE = await WebAssembly.instantiate(EE, mE);
+          return XE instanceof WebAssembly.Instance ? {
+            instance: XE,
+            module: EE
+          } : XE
         }
-      }(await kk, Rk);
-      return Fk(jk, rk)
+      }(await EE, mE);
+      return iE(XE, uE)
     }
-    var tk = jk(3373),
-      Xk = jk(10114);
-    class xk extends Error {
+    var BE = XE(3375),
+      fE = XE(10102);
+    class KE extends Error {
       stage;
-      constructor(kk, Rk) {
-        super((0, tk.B)(kk, Rk), {
-          cause: Rk
-        }), this.name = "BloxdAnimWasmError", this.stage = kk
+      constructor(EE, mE) {
+        super((0, BE.z)(EE, mE), {
+          cause: mE
+        }), this.name = "BloxdAnimWasmError", this.stage = EE
       }
     }
-    let Jk = null,
-      Nk = null;
+    let gE = null,
+      WE = null;
 
-    function vk() {
-      if (Nk) throw Nk
+    function xE() {
+      if (WE) throw WE
     }
-    async function fk(kk, Rk, Yk) {
-      vk();
-      const Qk = await (Jk ??= (async () => {
-        let kk;
+    async function NE(EE, mE, OE) {
+      xE();
+      const pE = await (gE ??= (async () => {
+        let EE;
         try {
-          kk = await (0, tk.D)(new jk.U(jk(46375)), (0, Xk.d)("bloxd_wasm_anim", "optional"))
-        } catch (Rk) {
-          throw new xk((0, tk.F)(Rk), Rk)
+          EE = await (0, BE.B)(new XE.U(XE(44812)), (0, fE.d)("bloxd_wasm_anim", "optional"))
+        } catch (mE) {
+          throw new KE((0, BE.J)(mE), mE)
         }
         try {
-          await Zk({
-            module_or_path: kk
+          await RE({
+            module_or_path: EE
           })
-        } catch (Rk) {
-          throw new xk("instantiate", Rk)
+        } catch (mE) {
+          throw new KE("instantiate", mE)
         }
-        return rk
-      })(), Jk.catch((() => {
-        Jk = null
-      })), Jk);
-      vk();
+        return uE
+      })(), gE.catch((() => {
+        gE = null
+      })), gE);
+      xE();
       try {
-        return Qk.cjk(Object.entries(kk).flat(), [...Rk.mobTypes], [...Rk.vehicleTypes], [...Rk.mobAiStates], [...Rk.playerPoses], "builtIns" in Yk ? Yk.builtIns : void 0)
-      } catch (wk) {
-        const kk = new xk("call", wk);
-        throw wk instanceof WebAssembly.RuntimeError && (Nk = kk), kk
+        return pE.imE(Object.entries(EE).flat(), [...mE.mobTypes], [...mE.vehicleTypes], [...mE.mobAiStates], [...mE.playerPoses], "builtIns" in OE ? OE.builtIns : void 0)
+      } catch (lE) {
+        const EE = new KE("call", lE);
+        throw lE instanceof WebAssembly.RuntimeError && (WE = EE), EE
       }
     }
   },
-  10114: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      d: () => wk
+  10102: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => lE
     });
-    var rk = jk(3373);
-    const Yk = {
-      bloxd_wasm: () => "98d28265b77a5057e373a661f7a2caa0678147d4d47e3da4620a942b4ed0429d",
-      bloxd_wasm_client: () => "cc40583641b5bee0d03c64c3d1a0ef81fd378238a797cf5d20d5ad6349b535f5",
-      bloxd_wasm_workers: () => "14ff90a2cf0672bb8906091e2285e1c13241fb57ce88eb51e2b3d8a1fd3a9272",
-      bloxd_wasm_models: () => "6b98ce6a128c9a234fc14273598ec118b7ffbe4a697bd5eb6e4c9825a9af51e1",
-      bloxd_wasm_webgpu: () => "da83e0b83a9ca19a4500cdd444647d6bed25eacd5af9927dd35f47e3022aa7af",
-      bloxd_wasm_webgl: () => "5cfe6f748879e889d8af50f31ee0da7ac8af4bea5e23baa841718d049a3daad8",
-      bloxd_wasm_webgl1: () => "57c35e645e7655ace7a199497f3ec667b9519c2f8e40b437d5f5b147ef39391e",
-      bloxd_wasm_replay: () => "3ed44889e63edad7fd7cc3effc96a628c53304f539792417fd701bd63b9b2662",
-      bloxd_wasm_recorder: () => "8ba45dde72694ba340c2709962dfb03b33930b0677f76dfa4605ba8466e11f60",
-      bloxd_wasm_anim: () => "4c020fadd517db97192de43dc408576a662cd60620f91da78aed06591106e044",
-      bloxd_wasm_textures: () => "cb0d618701161dd5ebf7e60d031094649b287fc3147a75f27b6993cdf2df5627",
-      bloxd_wasm_shader_pack: () => "afa960d6520746def8bc5c13c32ce0538aed015788e3831f5235bf0fbe83d084"
+    var uE = XE(3375);
+    const OE = {
+      bloxd_wasm: () => "8ab64c79998e3c98525adb952881b85b2701bfc7f5c347deadb1582a50be12e6",
+      bloxd_wasm_client: () => "d0e1a3f2deeb3e3a92ac65d732d60a44357b361b54f97432c34aebbb13d1e54d",
+      bloxd_wasm_workers: () => "ceb9bf04698174a2db7197ca1e70e01cc1a68e9102e02c9f0cb4182520883e5d",
+      bloxd_wasm_models: () => "aa8ab38b7c41ed6278286976c851973bc1dad638d226ce0974319dc3c300b7a8",
+      bloxd_wasm_webgpu: () => "c401bbddc6d462cc7836c0b54266651d5459a8040bfe3b375302019fd3e05464",
+      bloxd_wasm_webgl: () => "8c7563d3717fa670490405d516eb56be4598f88dfdbb5010e2e76fd7d64148c7",
+      bloxd_wasm_webgl1: () => "fdac81676394e1b2fbda5194c6ad97794481ea284e9aff2b7b923ca2e0376109",
+      bloxd_wasm_replay: () => "a4b908ffd7f1b175046743967b33057d83fc068f2c4a7ad69349ddb7ef11e98f",
+      bloxd_wasm_recorder: () => "ef589f967cfe224f0543b8baf22105b794c9e0c9010606369dc45268639e75bb",
+      bloxd_wasm_anim: () => "eff941fa1e173d5055e6175b186cbac286759246731d719628e38f7503a2439e",
+      bloxd_wasm_textures: () => "220e7859d45dad1ee377644a1525b9aad22de7d4e670d08194b2a9943ddefdfb",
+      bloxd_wasm_shader_pack: () => "1747e0f7ea1510751652815afa1f59d663b9db6d7fa521d1b0e14c9097b8dfee"
     };
-    var Qk = jk(7623);
+    var pE = XE(7630);
 
-    function wk(kk, Rk) {
-      const jk = Object.prototype.hasOwnProperty.call(Yk, kk) ? Yk[kk]() : void 0;
-      if (void 0 !== jk) return {
-        sha256: jk,
+    function lE(EE, mE) {
+      const XE = Object.prototype.hasOwnProperty.call(OE, EE) ? OE[EE]() : void 0;
+      if (void 0 !== XE) return {
+        sha256: XE,
         onMismatch: () => {
-          (0, Qk.o)(kk, Rk)
+          (0, pE.m)(EE, mE)
         },
         onReloaded: () => {
-          (0, Qk.o)(kk, "reload")
+          (0, pE.m)(EE, "reload")
         }
       };
-      throw new rk.j(`${kk} has no release digest, so this build refuses it`)
+      throw new uE.i(`${EE} has no release digest, so this build refuses it`)
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

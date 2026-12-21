@@ -1,232 +1,232 @@
-export const id = 55;
-export const ids = [55, 357];
+export const id = 52;
+export const ids = [52, 343];
 export const modules = {
-  44298: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      JS_HEAP_CUT_REPORT_AFTER_MS: () => Lk,
-      defaultPackChunkKib: () => lk,
-      sendJsHeapCutReport: () => Sk,
-      startJsHeapCutReport: () => Ik
+  43927: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      JS_HEAP_CUT_REPORT_AFTER_MS: () => eE,
+      defaultPackChunkKib: () => yE,
+      sendJsHeapCutReport: () => bE,
+      startJsHeapCutReport: () => JE
     });
-    var rk = jk(920),
-      Yk = jk(1998),
-      Qk = jk(2009),
-      wk = jk(2005),
-      Tk = jk(1739),
-      ck = jk(1802),
-      yk = jk(3031),
-      Uk = jk(5975),
-      Ak = jk(29),
-      Ck = jk(41349),
-      Ek = jk(44177),
-      Gk = jk(44292);
-    const Lk = 9e4;
-    let Dk, bk = !1;
-    const Bk = new Map;
+    var uE = XE(937),
+      OE = XE(2021),
+      pE = XE(2030),
+      lE = XE(2027),
+      UE = XE(1747),
+      DE = XE(1817),
+      qE = XE(2996),
+      CE = XE(5976),
+      IE = XE(33),
+      cE = XE(41090),
+      LE = XE(43851),
+      ME = XE(43925);
+    const eE = 9e4;
+    let AE, PE = !1;
+    const oE = new Map;
 
-    function Ik() {
-      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-      bk || (bk = !0, (0, Uk.g)() && ((0, Tk.d)("resource", (kk => {
-        dk(kk.name, kk.decodedBodySize)
-      })), Ak.l.subscribe("gameJoined", (() => {
-        clearTimeout(Dk)
-      })), Ak.l.subscribe("gamePlayable", (() => {
-        clearTimeout(Dk), Dk = setTimeout(Sk, Lk)
-      })), null !== kk && (Dk = setTimeout(Sk, Math.max(0, Lk - (performance.now() - kk))))))
+    function JE() {
+      let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+      PE || (PE = !0, (0, CE.h)() && ((0, UE.e)("resource", (EE => {
+        TE(EE.name, EE.decodedBodySize)
+      })), IE.n.subscribe("gameJoined", (() => {
+        clearTimeout(AE)
+      })), IE.n.subscribe("gamePlayable", (() => {
+        clearTimeout(AE), AE = setTimeout(bE, eE)
+      })), null !== EE && (AE = setTimeout(bE, Math.max(0, eE - (performance.now() - EE))))))
     }
 
-    function dk(kk, Rk) {
-      const jk = kk.split("?")[0];
-      var rk;
-      jk.endsWith(".js") && void 0 !== Rk && Number.isFinite(Rk) && Bk.set(jk, Math.max(null !== (rk = Bk.get(jk)) && void 0 !== rk ? rk : 0, Rk))
+    function TE(EE, mE) {
+      const XE = EE.split("?")[0];
+      var uE;
+      XE.endsWith(".js") && void 0 !== mE && Number.isFinite(mE) && oE.set(XE, Math.max(null !== (uE = oE.get(XE)) && void 0 !== uE ? uE : 0, mE))
     }
 
-    function lk() {
-      var kk;
-      if (null === (0, yk.p)()) return 0;
-      for (const rk of performance.getEntriesByType("resource")) dk(rk.name, rk.decodedBodySize);
-      const Rk = (null !== (kk = (0, yk.c)()) && void 0 !== kk ? kk : []).filter((kk => kk.endsWith(".js")));
-      let jk = 0;
-      for (const [rk, Yk] of Bk) {
-        (Rk.length > 0 ? Rk.some((kk => rk.endsWith(kk))) : rk.includes("defaultTexturePack")) && (jk += Yk)
+    function yE() {
+      var EE;
+      if (null === (0, qE.j)()) return 0;
+      for (const uE of performance.getEntriesByType("resource")) TE(uE.name, uE.decodedBodySize);
+      const mE = (null !== (EE = (0, qE.c)()) && void 0 !== EE ? EE : []).filter((EE => EE.endsWith(".js")));
+      let XE = 0;
+      for (const [uE, OE] of oE) {
+        (mE.length > 0 ? mE.some((EE => uE.endsWith(EE))) : uE.includes("defaultTexturePack")) && (XE += OE)
       }
-      return 0 === jk ? null : Math.round(jk / 1024)
+      return 0 === XE ? null : Math.round(XE / 1024)
     }
 
-    function Sk() {
-      const kk = (0, Ek.h)();
-      if (null === kk || null === (0, ck.e)().websocketUrl) return;
-      const Rk = (0, Yk.b)(),
-        jk = (kk, jk) => {
-          (0, Qk.reportClientAnalyticsEvent)({
+    function bE() {
+      const EE = (0, LE.f)();
+      if (null === EE || null === (0, DE.d)().websocketUrl) return;
+      const mE = (0, OE.b)(),
+        XE = (EE, XE) => {
+          (0, pE.reportClientAnalyticsEvent)({
             type: "milestone",
-            milestone: kk,
-            durationMs: (0, wk.d)(jk, rk.hb),
-            ...Rk
+            milestone: EE,
+            durationMs: (0, lE.d)(XE, uE.kb),
+            ...mE
           })
         },
-        Tk = lk();
-      null !== Tk && jk("default_pack_chunk_kib", Tk), jk("icon_pack_kib", (0, Gk.iconPackKib)()), jk("footprint_estimate_mib", Math.round(kk / Ck.d))
+        UE = yE();
+      null !== UE && XE("default_pack_chunk_kib", UE), XE("icon_pack_kib", (0, ME.iconPackKib)()), XE("footprint_estimate_mib", Math.round(EE / cE.f))
     }
   },
-  39026: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      c: () => Tk,
-      f: () => Qk,
-      g: () => wk
+  38752: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => UE,
+      f: () => pE,
+      j: () => lE
     });
-    var rk = jk(38874);
-    let Yk = null;
+    var uE = XE(38573);
+    let OE = null;
 
-    function Qk(kk) {
-      Yk = null === kk ? null : {
-        ...kk
+    function pE(EE) {
+      OE = null === EE ? null : {
+        ...EE
       }
     }
 
-    function wk(kk) {
-      return null === Yk ? kk : {
-        horizontal: Math.min(kk.horizontal, Yk.horizontal),
-        vertical: Math.min(kk.vertical, Yk.vertical)
+    function lE(EE) {
+      return null === OE ? EE : {
+        horizontal: Math.min(EE.horizontal, OE.horizontal),
+        vertical: Math.min(EE.vertical, OE.vertical)
       }
     }
 
-    function Tk(kk) {
-      const [Rk, jk] = (0, rk.d)(kk);
-      return null === Yk ? [Rk, jk] : [Math.max(kk[0], Math.min(Rk, Yk.horizontal)), Math.max(kk[1], Math.min(jk, Yk.vertical))]
+    function UE(EE) {
+      const [mE, XE] = (0, uE.d)(EE);
+      return null === OE ? [mE, XE] : [Math.max(EE[0], Math.min(mE, OE.horizontal)), Math.max(EE[1], Math.min(XE, OE.vertical))]
     }
   },
-  41349: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      b: () => rk,
-      d: () => Yk,
-      f: () => Qk
+  41090: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => uE,
+      f: () => OE,
+      h: () => pE
     });
-    const rk = 1024,
-      Yk = 1024 * rk;
+    const uE = 1024,
+      OE = 1024 * uE;
 
-    function Qk(kk) {
-      return (kk / Yk).toFixed(1)
+    function pE(EE) {
+      return (EE / OE).toFixed(1)
     }
   },
-  44088: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      c: () => Ck,
-      g: () => Tk,
-      h: () => Uk,
-      k: () => wk,
-      o: () => ck,
-      q: () => Ak
+  43741: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => cE,
+      e: () => UE,
+      g: () => CE,
+      h: () => lE,
+      l: () => DE,
+      p: () => IE
     });
-    var rk = jk(5832);
-    let Yk = null,
-      Qk = null;
+    var uE = XE(5828);
+    let OE = null,
+      pE = null;
 
-    function wk(kk, Rk) {
-      return Yk = kk, Qk = null, ck(Rk), () => {
-        Yk === kk && (Yk = null, Qk = null)
+    function lE(EE, mE) {
+      return OE = EE, pE = null, DE(mE), () => {
+        OE === EE && (OE = null, pE = null)
       }
     }
 
-    function Tk() {
-      return null === Qk ? null : {
-        ...Qk
+    function UE() {
+      return null === pE ? null : {
+        ...pE
       }
     }
 
-    function ck(kk) {
-      var Rk;
-      null !== (Rk = Yk) && void 0 !== Rk && Rk(kk) && (Qk = {
-        ...kk
+    function DE(EE) {
+      var mE;
+      null !== (mE = OE) && void 0 !== mE && mE(EE) && (pE = {
+        ...EE
       })
     }
-    const yk = 1;
+    const qE = 1;
 
-    function Uk() {
-      return function(kk, Rk) {
-        return null === kk ? Rk : null === Rk ? kk : Math.min(kk, Rk)
-      }("undefined" === typeof location ? null : function(kk) {
-        const Rk = new URLSearchParams(kk).get("renderDistanceMax");
-        if (null === Rk || !/^\d{1,2}$/.test(Rk)) return null;
-        const jk = Number(Rk);
-        return jk >= 1 && jk <= 64 ? jk : null
-      }(location.search), (0, rk.n)() ? yk : null)
+    function CE() {
+      return function(EE, mE) {
+        return null === EE ? mE : null === mE ? EE : Math.min(EE, mE)
+      }("undefined" === typeof location ? null : function(EE) {
+        const mE = new URLSearchParams(EE).get("renderDistanceMax");
+        if (null === mE || !/^\d{1,2}$/.test(mE)) return null;
+        const XE = Number(mE);
+        return XE >= 1 && XE <= 64 ? XE : null
+      }(location.search), (0, uE.j)() ? qE : null)
     }
 
-    function Ak(kk, Rk) {
-      return null === Rk ? kk : {
-        horizontal: Math.min(kk.horizontal, Rk),
-        vertical: kk.vertical
+    function IE(EE, mE) {
+      return null === mE ? EE : {
+        horizontal: Math.min(EE.horizontal, mE),
+        vertical: EE.vertical
       }
     }
 
-    function Ck(kk, Rk) {
-      return null === Rk ? kk : Ak(null !== kk && void 0 !== kk ? kk : {
+    function cE(EE, mE) {
+      return null === mE ? EE : IE(null !== EE && void 0 !== EE ? EE : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, Rk)
+      }, mE)
     }
   },
-  41768: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      e: () => Tk,
-      i: () => Qk,
-      j: () => wk
+  41467: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => UE,
+      c: () => pE,
+      e: () => lE
     });
-    var rk = jk(41349);
-    const Yk = {
+    var uE = XE(41090);
+    const OE = {
       horizontal: 2,
       vertical: 2
     };
 
-    function Qk(kk) {
-      return kk()
+    function pE(EE) {
+      return EE()
     }
 
-    function wk(kk, Rk) {
-      return null === Rk ? kk : {
-        horizontal: Math.min(kk.horizontal, Rk.horizontal),
-        vertical: Math.min(kk.vertical, Rk.vertical)
+    function lE(EE, mE) {
+      return null === mE ? EE : {
+        horizontal: Math.min(EE.horizontal, mE.horizontal),
+        vertical: Math.min(EE.vertical, mE.vertical)
       }
     }
-    class Tk {
-      constructor(kk, Rk, jk, rk) {
-        let Qk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
-        this.on = kk, this.signals = Rk, this.clock = jk, this.onCeiling = rk, this.log = Qk, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = kk => this.pacing() || this.held ? new Promise(((Rk, jk) => {
+    class UE {
+      constructor(EE, mE, XE, uE) {
+        let pE = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
+        this.on = EE, this.signals = mE, this.clock = XE, this.onCeiling = uE, this.log = pE, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = EE => this.pacing() || this.held ? new Promise(((mE, XE) => {
           this.queue.push((() => {
-            let rk;
+            let uE;
             try {
-              rk = kk()
-            } catch (Yk) {
-              rk = Promise.reject(Yk)
+              uE = EE()
+            } catch (OE) {
+              uE = Promise.reject(OE)
             }
-            return rk.then(Rk, jk)
+            return uE.then(mE, XE)
           })), this.pump()
-        })) : kk(), this.ceiling = kk ? {
-          ...Yk
+        })) : EE(), this.ceiling = EE ? {
+          ...OE
         } : null
       }
       join() {
         if (!this.on) return;
         this.end(), this.joinedAt = this.clock.now(), this.viewed = !1, this.loadsReleased = !1, this.lastStepAt = this.joinedAt, this.rings = 0, this.lastLogAt = this.joinedAt, this.shedsAtJoin = this.signals.sheds(), this.shedLogged = !1, this.signals.resetBaseline();
-        const kk = this.reachableTarget();
-        this.setCeiling(null !== kk && ck(Yk, kk) ? null : {
-          ...Yk
+        const EE = this.reachableTarget();
+        this.setCeiling(null !== EE && DE(OE, EE) ? null : {
+          ...OE
         }), this.scheduleCheck(), this.log("holding the render distance and pacing loads")
       }
       view() {
         null !== this.joinedAt && (this.viewed = !0)
       }
       leave() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        null !== this.joinedAt && (kk ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
+        let EE = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        null !== this.joinedAt && (EE ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
       }
       releaseHeld() {
         this.held && this.drainBacklog()
       }
-      setTarget(kk) {
+      setTarget(EE) {
         this.target = {
-          ...kk
+          ...EE
         }
       }
       distanceCeiling() {
@@ -245,78 +245,78 @@ export const modules = {
       }
       sessionPace() {
         const {
-          generation: kk
+          generation: EE
         } = this;
-        return Rk => kk !== this.generation ? new Promise((() => {})) : this.pace(Rk)
+        return mE => EE !== this.generation ? new Promise((() => {})) : this.pace(mE)
       }
       check() {
         if (null === this.joinedAt) return;
-        const kk = this.clock.now(),
-          Rk = kk - this.joinedAt,
-          jk = Rk >= 36e4,
-          rk = jk ? !this.gcHigh() : this.calm();
-        Rk >= 3e4 && this.signals.markBaseline(), kk - this.lastLogAt >= 3e4 && (this.lastLogAt = kk, this.logState(Rk)), !this.loadsReleased && Rk >= 18e4 && rk && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(Rk/1e3)} s after the join`), this.drainBacklog());
+        const EE = this.clock.now(),
+          mE = EE - this.joinedAt,
+          XE = mE >= 36e4,
+          uE = XE ? !this.gcHigh() : this.calm();
+        mE >= 3e4 && this.signals.markBaseline(), EE - this.lastLogAt >= 3e4 && (this.lastLogAt = EE, this.logState(mE)), !this.loadsReleased && mE >= 18e4 && uE && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(mE/1e3)} s after the join`), this.drainBacklog());
         const {
-          ceiling: Yk
-        } = this, Qk = this.reachableTarget(), wk = this.signals.sheds() > this.shedsAtJoin;
-        if (wk && null !== Yk && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(Rk/1e3)} s after the join`)), null !== Yk && null !== Qk && !wk && rk && Rk >= 9e4 && kk - this.lastStepAt >= 3e4) {
-          var Tk;
-          const rk = function(kk, Rk) {
-            return kk.horizontal < Rk.horizontal ? {
-              horizontal: kk.horizontal + 1,
-              vertical: kk.vertical
-            } : kk.vertical < Rk.vertical ? {
-              horizontal: kk.horizontal,
-              vertical: kk.vertical + 1
+          ceiling: OE
+        } = this, pE = this.reachableTarget(), lE = this.signals.sheds() > this.shedsAtJoin;
+        if (lE && null !== OE && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(mE/1e3)} s after the join`)), null !== OE && null !== pE && !lE && uE && mE >= 9e4 && EE - this.lastStepAt >= 3e4) {
+          var UE;
+          const uE = function(EE, mE) {
+            return EE.horizontal < mE.horizontal ? {
+              horizontal: EE.horizontal + 1,
+              vertical: EE.vertical
+            } : EE.vertical < mE.vertical ? {
+              horizontal: EE.horizontal,
+              vertical: EE.vertical + 1
             } : null
-          }(Yk, Qk);
-          null === rk ? (this.lastStepAt = kk, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(Rk/1e3)} s after the join`)) : (jk || (null !== (Tk = this.signals.headroomBytes()) && void 0 !== Tk ? Tk : 1) > 0) && (this.lastStepAt = kk, this.rings++, this.setCeiling(ck(rk, Qk) ? null : rk), this.log(`ring ${this.rings} up: render distance [${rk.horizontal}, ${rk.vertical}] of [${Qk.horizontal}, ${Qk.vertical}], ${Math.round(Rk/1e3)} s after the join${jk?" (backstop)":""}`))
+          }(OE, pE);
+          null === uE ? (this.lastStepAt = EE, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(mE/1e3)} s after the join`)) : (XE || (null !== (UE = this.signals.headroomBytes()) && void 0 !== UE ? UE : 1) > 0) && (this.lastStepAt = EE, this.rings++, this.setCeiling(DE(uE, pE) ? null : uE), this.log(`ring ${this.rings} up: render distance [${uE.horizontal}, ${uE.vertical}] of [${pE.horizontal}, ${pE.vertical}], ${Math.round(mE/1e3)} s after the join${XE?" (backstop)":""}`))
         }
-        var yk;
-        if (this.loadsReleased && (null === this.ceiling || wk)) return this.log(`done ${Math.round(Rk/1e3)} s after the join: rings ${this.rings}`), null === (yk = this.stopCheck) || void 0 === yk || yk.call(this), void(this.stopCheck = null);
+        var qE;
+        if (this.loadsReleased && (null === this.ceiling || lE)) return this.log(`done ${Math.round(mE/1e3)} s after the join: rings ${this.rings}`), null === (qE = this.stopCheck) || void 0 === qE || qE.call(this), void(this.stopCheck = null);
         this.scheduleCheck()
       }
       scheduleCheck() {
-        var kk;
-        null === (kk = this.stopCheck) || void 0 === kk || kk.call(this), this.stopCheck = this.clock.after(1e3, (() => {
+        var EE;
+        null === (EE = this.stopCheck) || void 0 === EE || EE.call(this), this.stopCheck = this.clock.after(1e3, (() => {
           this.stopCheck = null, this.check()
         }))
       }
-      logState(kk) {
-        const Rk = this.signals.gc(),
-          jk = this.signals.headroomBytes(),
-          Yk = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
-        this.log(`${Math.round(kk/1e3)} s: rings ${this.rings}, ceiling ${Yk}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===Rk?"-":Rk.full30s}${!0===(null===Rk||void 0===Rk?void 0:Rk.high)?" high":""}, headroom ` + (null === jk ? "-" : `${Math.round(jk/rk.d)} MiB`))
+      logState(EE) {
+        const mE = this.signals.gc(),
+          XE = this.signals.headroomBytes(),
+          OE = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
+        this.log(`${Math.round(EE/1e3)} s: rings ${this.rings}, ceiling ${OE}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===mE?"-":mE.full30s}${!0===(null===mE||void 0===mE?void 0:mE.high)?" high":""}, headroom ` + (null === XE ? "-" : `${Math.round(XE/uE.f)} MiB`))
       }
       snapshot() {
-        var kk, Rk;
+        var EE, mE;
         return null === this.joinedAt ? {} : {
           rampS: Math.round((this.clock.now() - this.joinedAt) / 1e3),
           rampRings: this.rings,
-          rampCeiling: null !== (kk = null === (Rk = this.ceiling) || void 0 === Rk ? void 0 : Rk.horizontal) && void 0 !== kk ? kk : -1,
+          rampCeiling: null !== (EE = null === (mE = this.ceiling) || void 0 === mE ? void 0 : mE.horizontal) && void 0 !== EE ? EE : -1,
           rampPaced: this.pacing()
         }
       }
       calm() {
-        const kk = this.signals.gc();
-        return null === kk || kk.full30s <= 1 && !kk.high
+        const EE = this.signals.gc();
+        return null === EE || EE.full30s <= 1 && !EE.high
       }
       gcHigh() {
-        var kk;
-        return !0 === (null === (kk = this.signals.gc()) || void 0 === kk ? void 0 : kk.high)
+        var EE;
+        return !0 === (null === (EE = this.signals.gc()) || void 0 === EE ? void 0 : EE.high)
       }
-      setCeiling(kk) {
-        this.ceiling = kk, this.onCeiling(null === kk ? null : {
-          ...kk
+      setCeiling(EE) {
+        this.ceiling = EE, this.onCeiling(null === EE ? null : {
+          ...EE
         })
       }
       end() {
         this.endPacing(), this.drainBacklog()
       }
       endPacing() {
-        var kk, Rk, jk;
-        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (kk = this.stopCheck) || void 0 === kk || kk.call(this), this.stopCheck = null, null !== this.ceiling && (Rk = this.ceiling, jk = Yk, Rk.horizontal === jk.horizontal && Rk.vertical === jk.vertical) || this.setCeiling({
-          ...Yk
+        var EE, mE, XE;
+        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (EE = this.stopCheck) || void 0 === EE || EE.call(this), this.stopCheck = null, null !== this.ceiling && (mE = this.ceiling, XE = OE, mE.horizontal === XE.horizontal && mE.vertical === XE.vertical) || this.setCeiling({
+          ...OE
         })
       }
       drainBacklog() {
@@ -327,190 +327,190 @@ export const modules = {
       }
       pump() {
         if (this.cancelPump(), this.held) return;
-        const kk = this.pacing() || this.draining;
-        for (; this.queue.length > 0 && (!kk || 0 === this.running);) {
+        const EE = this.pacing() || this.draining;
+        for (; this.queue.length > 0 && (!EE || 0 === this.running);) {
           if (this.pacing() && !this.calm()) {
-            const kk = this.clock.now();
-            if (this.pressureSince ??= kk, kk - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
+            const EE = this.clock.now();
+            if (this.pressureSince ??= EE, EE - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
               this.stopPump = null, this.pump()
             })))
           }
           this.pressureSince = null;
-          const kk = this.queue.shift();
-          if (void 0 === kk) return;
-          this.start(kk)
+          const EE = this.queue.shift();
+          if (void 0 === EE) return;
+          this.start(EE)
         }
         0 === this.queue.length && (this.draining = !1)
       }
       cancelPump() {
-        var kk;
-        null === (kk = this.stopPump) || void 0 === kk || kk.call(this), this.stopPump = null
+        var EE;
+        null === (EE = this.stopPump) || void 0 === EE || EE.call(this), this.stopPump = null
       }
-      start(kk) {
+      start(EE) {
         this.running++;
         const {
-          generation: Rk
+          generation: mE
         } = this;
-        let jk = !1,
-          rk = null;
-        const Yk = () => {
-          var kk;
-          jk || (jk = !0, null === (kk = rk) || void 0 === kk || kk(), Rk === this.generation && (this.running--, this.pump()))
+        let XE = !1,
+          uE = null;
+        const OE = () => {
+          var EE;
+          XE || (XE = !0, null === (EE = uE) || void 0 === EE || EE(), mE === this.generation && (this.running--, this.pump()))
         };
-        rk = this.clock.after(1e4, Yk), kk().finally(Yk)
+        uE = this.clock.after(1e4, OE), EE().finally(OE)
       }
     }
 
-    function ck(kk, Rk) {
-      return Rk.horizontal <= kk.horizontal && Rk.vertical <= kk.vertical
+    function DE(EE, mE) {
+      return mE.horizontal <= EE.horizontal && mE.vertical <= EE.vertical
     }
   },
-  44177: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      e: () => Gk,
-      h: () => Ck,
-      k: () => Ak,
-      l: () => Ek
+  43851: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => ME,
+      f: () => cE,
+      h: () => IE,
+      k: () => LE
     });
-    var rk = jk(6014),
-      Yk = jk(39026),
-      Qk = jk(5991),
-      wk = jk(44088),
-      Tk = jk(41768);
-    let ck = null,
-      yk = null,
-      Uk = null;
+    var uE = XE(6030),
+      OE = XE(38752),
+      pE = XE(6005),
+      lE = XE(43741),
+      UE = XE(41467);
+    let DE = null,
+      qE = null,
+      CE = null;
 
-    function Ak(kk) {
-      ck = kk, yk = null
+    function IE(EE) {
+      DE = EE, qE = null
     }
 
-    function Ck() {
-      var kk, Rk;
-      return null !== (kk = null === (Rk = ck) || void 0 === Rk ? void 0 : Rk.footprint()) && void 0 !== kk ? kk : null
+    function cE() {
+      var EE, mE;
+      return null !== (EE = null === (mE = DE) || void 0 === mE ? void 0 : mE.footprint()) && void 0 !== EE ? EE : null
     }
 
-    function Ek() {
-      var kk;
-      ck = null, yk = null, null === (kk = Uk) || void 0 === kk || kk.sessionStopped()
+    function LE() {
+      var EE;
+      DE = null, qE = null, null === (EE = CE) || void 0 === EE || EE.sessionStopped()
     }
 
-    function Gk() {
-      return Uk ??= new Tk.e((0, Qk.k)(), {
+    function ME() {
+      return CE ??= new UE.b((0, pE.k)(), {
         gc: () => {
-          const kk = (0, rk.b)();
-          return null === kk ? null : {
-            full30s: kk.fullGcs30s(),
-            high: null !== kk.highEpisode()
+          const EE = (0, uE.d)();
+          return null === EE ? null : {
+            full30s: EE.fullGcs30s(),
+            high: null !== EE.highEpisode()
           }
         },
         resetBaseline: () => {
-          yk = null
+          qE = null
         },
         markBaseline: () => {
-          yk ??= Ck()
+          qE ??= cE()
         },
         headroomBytes: () => {
-          const kk = Ck();
-          return null === kk || null === yk ? null : yk + (0, Qk.i)() - kk
+          const EE = cE();
+          return null === EE || null === qE ? null : qE + (0, pE.h)() - EE
         },
         sheds: () => {
-          var kk, Rk;
-          return null !== (kk = null === (Rk = ck) || void 0 === Rk ? void 0 : Rk.sheds()) && void 0 !== kk ? kk : 0
+          var EE, mE;
+          return null !== (EE = null === (mE = DE) || void 0 === mE ? void 0 : mE.sheds()) && void 0 !== EE ? EE : 0
         },
-        reachable: Yk.g
+        reachable: OE.j
       }, {
         now: () => performance.now(),
-        after: (kk, Rk) => {
-          const jk = setTimeout(Rk, kk);
+        after: (EE, mE) => {
+          const XE = setTimeout(mE, EE);
           return () => {
-            clearTimeout(jk)
+            clearTimeout(XE)
           }
         }
       }, (() => {
-        const kk = (0, wk.g)();
-        null !== kk && (0, wk.o)(kk)
-      }), (kk => {
-        console.info(`[bloxd-wasm-client] first-play ramp: ${kk}`)
-      })), Uk
+        const EE = (0, lE.e)();
+        null !== EE && (0, lE.l)(EE)
+      }), (EE => {
+        console.info(`[bloxd-wasm-client] first-play ramp: ${EE}`)
+      })), CE
     }
   },
-  44292: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      iconPackKib: () => Ck,
-      loadIconPack: () => ck,
-      packedBlockTexture: () => Uk,
-      packedItemSprite: () => Ak
+  43925: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      iconPackKib: () => cE,
+      loadIconPack: () => DE,
+      packedBlockTexture: () => CE,
+      packedItemSprite: () => IE
     });
-    let rk = null,
-      Yk = null,
-      Qk = null;
-    const wk = new Map,
-      Tk = new Set;
+    let uE = null,
+      OE = null,
+      pE = null;
+    const lE = new Map,
+      UE = new Set;
 
-    function ck() {
-      const kk = "static/media/iconpack.d2e34e1b24e7103e.bin";
-      return Qk ??= (async () => {
-        const Rk = await fetch(`${jk.p}${kk}`, {
+    function DE() {
+      const EE = "static/media/iconpack.d2e34e1b24e7103e.bin";
+      return pE ??= (async () => {
+        const mE = await fetch(`${XE.p}${EE}`, {
           priority: "low"
         });
-        if (!Rk.ok) throw new Error(`HTTP ${Rk.status}`);
-        const Qk = await Rk.blob(),
-          wk = new DataView(await Qk.slice(0, 4).arrayBuffer()).getUint32(0, !0),
-          Tk = JSON.parse(await Qk.slice(4, 4 + wk).text());
-        let ck = 4 + wk;
-        const yk = kk => {
-            const Rk = new Map;
-            for (const [jk, rk] of kk) Rk.set(jk, {
-              start: ck,
-              end: ck + rk
-            }), ck += rk;
-            return Rk
+        if (!mE.ok) throw new Error(`HTTP ${mE.status}`);
+        const pE = await mE.blob(),
+          lE = new DataView(await pE.slice(0, 4).arrayBuffer()).getUint32(0, !0),
+          UE = JSON.parse(await pE.slice(4, 4 + lE).text());
+        let DE = 4 + lE;
+        const qE = EE => {
+            const mE = new Map;
+            for (const [XE, uE] of EE) mE.set(XE, {
+              start: DE,
+              end: DE + uE
+            }), DE += uE;
+            return mE
           },
-          Uk = yk(Tk.blocks),
-          Ak = yk(Tk.items);
-        if (ck !== Qk.size) throw new Error(`its header lists ${ck} bytes of its ${Qk.size}`);
-        return rk = Qk, Yk = {
-          blocks: Uk,
-          items: Ak
+          CE = qE(UE.blocks),
+          IE = qE(UE.items);
+        if (DE !== pE.size) throw new Error(`its header lists ${DE} bytes of its ${pE.size}`);
+        return uE = pE, OE = {
+          blocks: CE,
+          items: IE
         }, !0
-      })().catch((kk => (Qk = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", kk), !1))), Qk
+      })().catch((EE => (pE = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", EE), !1))), pE
     }
 
-    function yk(kk, Rk, jk) {
-      if (null === jk) return null;
-      const Qk = `${kk}/${Rk}`;
-      if (null === rk || null === Yk) return Tk.add(Qk), jk;
-      const ck = wk.get(Qk);
-      if (void 0 !== ck) return ck;
-      const yk = Yk[kk].get(Rk);
-      if (void 0 === yk || Tk.has(Qk)) return jk;
-      const Uk = URL.createObjectURL(rk.slice(yk.start, yk.end, "image/png"));
-      return wk.set(Qk, Uk), Uk
+    function qE(EE, mE, XE) {
+      if (null === XE) return null;
+      const pE = `${EE}/${mE}`;
+      if (null === uE || null === OE) return UE.add(pE), XE;
+      const DE = lE.get(pE);
+      if (void 0 !== DE) return DE;
+      const qE = OE[EE].get(mE);
+      if (void 0 === qE || UE.has(pE)) return XE;
+      const CE = URL.createObjectURL(uE.slice(qE.start, qE.end, "image/png"));
+      return lE.set(pE, CE), CE
     }
 
-    function Uk(kk, Rk) {
-      return yk("blocks", kk, Rk)
+    function CE(EE, mE) {
+      return qE("blocks", EE, mE)
     }
 
-    function Ak(kk, Rk) {
-      return yk("items", kk, Rk)
+    function IE(EE, mE) {
+      return qE("items", EE, mE)
     }
 
-    function Ck() {
-      return null === rk ? 0 : Math.round(rk.size / 1024)
+    function cE() {
+      return null === uE ? 0 : Math.round(uE.size / 1024)
     }
   },
-  38874: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      d: () => Yk
+  38573: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => OE
     });
-    var rk = jk(933);
+    var uE = XE(939);
 
-    function Yk(kk) {
-      return [Math.max(rk.e.maxChunkHorizAddDistance, kk[0]), Math.max(rk.e.maxChunkVertAddDistance, kk[1])]
+    function OE(EE) {
+      return [Math.max(uE.f.maxChunkHorizAddDistance, EE[0]), Math.max(uE.f.maxChunkVertAddDistance, EE[1])]
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

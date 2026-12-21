@@ -1,427 +1,257 @@
 export const id = 281;
 export const ids = [281];
 export const modules = {
-  38764: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      encode: () => xk
+  38848: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      MAX_BLOCK_ID: () => uE,
+      armourReductionOf: () => vE,
+      clipSizeOf: () => GE,
+      creativeAltNames: () => Im,
+      creativeCategoryOf: () => um,
+      creativeItemCategories: () => DE,
+      creativeItemCategoryIcons: () => qE,
+      creativeItemIds: () => Em,
+      dashImpulseOf: () => nE,
+      descriptionOf: () => NE,
+      displayNameOf: () => xE,
+      dropsNothing: () => kE,
+      enchantmentPerksOf: () => aE,
+      gunTypeOf: () => YE,
+      harvestsNullLevelOf: () => rE,
+      isDevOnlyItem: () => Um,
+      itemIsDisabled: () => qm,
+      itemTypeNameOf: () => wE,
+      itemTypeOf: () => FE,
+      orderCreativeTabIdxs: () => Xm,
+      rootMetaDescOf: () => dE,
+      scopeTypeOf: () => VE,
+      showInCreativeInvenOf: () => Dm,
+      showOnlyInCreativeCategory: () => lm,
+      showOnlyInCreativeSearch: () => pm,
+      showsAimingUi: () => ZE
     });
-    var rk = (kk => (kk[kk.Border = -1] = "Border", kk[kk.Data = 0] = "Data", kk[kk.Function = 1] = "Function", kk[kk.Position = 2] = "Position", kk[kk.Timing = 3] = "Timing", kk[kk.Alignment = 4] = "Alignment", kk))(rk || {});
-    const Yk = [1, 0],
-      Qk = [2, 3],
-      wk = [3, 2],
-      Tk = {
-        L: [0, 1],
-        M: Yk,
-        Q: Qk,
-        H: wk
-      },
-      ck = /^\d*$/,
-      yk = /^[A-Z0-9 $%*+./:-]*$/,
-      Uk = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
-      Ak = 1,
-      Ck = 40,
-      Ek = [
-        [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
-        [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24, 24, 28, 28, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28],
-        [-1, 13, 22, 18, 26, 18, 24, 18, 22, 20, 24, 28, 26, 24, 20, 30, 24, 28, 28, 26, 30, 28, 30, 30, 30, 30, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
-        [-1, 17, 28, 22, 16, 22, 28, 26, 26, 24, 28, 24, 28, 22, 24, 24, 30, 28, 28, 26, 28, 30, 24, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
-      ],
-      Gk = [
-        [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12, 12, 12, 13, 14, 15, 16, 17, 18, 19, 19, 20, 21, 22, 24, 25],
-        [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5, 5, 8, 9, 9, 10, 10, 11, 13, 14, 16, 17, 17, 18, 20, 21, 23, 25, 26, 28, 29, 31, 33, 35, 37, 38, 40, 43, 45, 47, 49],
-        [-1, 1, 1, 2, 2, 4, 4, 6, 6, 8, 8, 8, 10, 12, 16, 12, 17, 16, 18, 21, 20, 23, 23, 25, 27, 29, 34, 34, 35, 38, 40, 43, 45, 48, 51, 53, 56, 59, 62, 65, 68],
-        [-1, 1, 1, 2, 4, 4, 4, 5, 6, 8, 8, 11, 11, 16, 16, 18, 16, 19, 21, 25, 25, 25, 34, 30, 32, 35, 37, 40, 42, 45, 48, 51, 54, 57, 60, 63, 66, 70, 74, 77, 81]
-      ];
-    class Lk {
-      constructor(kk, Rk, jk, rk) {
-        if (this.version = kk, this.ecc = Rk, kk < Ak || kk > Ck) throw new RangeError("Version value out of range");
-        if (rk < -1 || rk > 7) throw new RangeError("Mask value out of range");
-        this.size = 4 * kk + 17;
-        const Yk = Array.from({
-          length: this.size
-        }).fill(!1);
-        for (let wk = 0; wk < this.size; wk++) this.modules.push(Yk.slice()), this.types.push(Yk.map((() => 0)));
-        this.drawFunctionPatterns();
-        const Qk = this.addEccAndInterleave(jk);
-        if (this.drawCodewords(Qk), -1 === rk) {
-          let kk = 1e9;
-          for (let Rk = 0; Rk < 8; Rk++) {
-            this.applyMask(Rk), this.drawFormatBits(Rk);
-            const jk = this.getPenaltyScore();
-            jk < kk && (rk = Rk, kk = jk), this.applyMask(Rk)
+    const uE = 8836,
+      OE = "''WL&M3GT%cM)MK$YE1aM2'I+F+O_*c^*=%'%%%%%%%K>F>%%)K=H=%%[*W5_5['[R$ZW$S%[X&NH&L5C$W$5,KS&%]]&I%^Z&NM&b7TK$Y6G,Y>%M%M7P6$WD%Vc$LZ$OY$%+Q[&;S$/G$N&W%F$W%F$S$N&G'.F$c%`'1+%)41(1(+49$(2=b$/`N,RN,K/CO-%%%HK1Q0EC$O(''P`&O$%-%%^R2-*)&%;NV/ZT%IT%3XM$%%%%%_U$%b73.%%`-T-%%%%%%L9$M8X7/$KQ4/RQ4T+%%%%SAQ<U6W<^7V]&&)*'OAO<Y6W<^7X]&+&)*'CG%%`)W<^7VW&C[&Tc%Wc%Tc%P;'O;Uc%PH%SH%]T$`T$J;^7S&ZX%S]%VX$ZF$U5W^/TF$aU/C$C$C$C$C$O7E7K<^7RX%33333`4E7K<^7_`$++++++O1K<^7_B$aR%%D'%b_$CH$%%%G3'Y*R?SH&]I&I>RO&KM&DC%L$/Q+C.Q0QH$''_b$TS$J-%%%%%%%%%)I%)$','G6b=E7K<^7NQ&%%%%%%%%%%%%%%%CW&S$S$S$S$S$S$S$S$S$S$S$S$S$S$S$G:+++++++++++++++S+%%%%Va$*$(50)2+,7:%)5>Q?^1S$]T$XG&333333333333333U[$333333333333333CN%)@G$))))X$`$))))P%W%]H(<3$3('<)%+.3$2+YJ2HH2*$&52)6%+/2%7&6MD%S$/G$N&W%F$W%F$S$N&G'.F$c%`'O['C%3S$R'S&R$S&R$C%R'S(2R$c&S)Xc&'+%)41(1(+49$(2=Q$S$/G$N&W%F$W%F$S$N&G'.F$c%`'C]&C%3S$R'S&R$S&R$C%R'S(2R$c&S)TI'+%)41(1(+49$(2=Q)S$/G$N&W%F$W%F$S$N&G'.F$c%`'C_&C%3S$R'S&R$S&R$C%R'S(2R$c&S)JW*34$*'9(-0,+.9('CZ$34$*'9(-0,+.9('[K2PI2%%%%%%%%%%%%%%%MM'cJ)%%%%%%%%%%%%%%%G-+++++++++++++++UZ(X-%%M.DE(//////G2E7K<^7_S%/Wa$M3MT%_b'//////QY$DY$///////////////////////`Y'3333333333MD*C&C&C&C&C&C&C&C&C&C&M.C$C$C$C$C$C$C$C$C$C$FW+333333333333333333333333333333YP-'NX2%OX2%%%%%%%%%'E8N7%IC%Y8]X%IC%FC%''''''-+%)41(1(+49$(2=E$)$'%%/_%bX%'''''''ZQ%'%)%%)&)&)%'%%%%%%N[2)%SP22^,T,%%%[-%%%%%%%%%%%cU1+CV1(%%)$b<T%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%LV2%%E>WO%b`+%%%ab.EC&HC&U6UA%%%%LU$'5[5H<%%'%%3`;%QH$M&%UD$W$/%%%^L*cR-[]1%_`2+S$I_2%M$@%.%5%+%O$)%H$%5%.%M$%+%+%+%+)))%+N%L$%5%.%3+%)%T%%.%5%-$S%%.%5%+%)))+%)c&D$-7S%,R%Q$,=F$O$4F$W%-)))-)]0'%'%+['$W.+%)41(1(+49$(2=M<%'+%)41(1(+49$(2=%%'+%)41(1(+49$(2=V_$%%%%%%%%%%%%'%%%%%%%%%%%%%%%T^1%%%%%GK2+++++++++5UU$%%%%'%%%%3%%%%'%%%%'%%%%N$%%%%RV$EY$3JJ%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%Y6)&[$&3Z$&[$>.'/'>3?.Z1'%*W2%'F3%%M0W%_[/--L+W+-D,%K*^3-VT(C[$G<G'+J'%%%%%%%%%%%%%%%U&%%%%%%%5%%6+1%%%%%%E'++++YZ2%%%%%%LY2IU$C$C$C$SO$RN$C$C$WK1%%%H$'-.c)55&Y$*V%%%'%%%%%%%'%%%%%''%%%%%%%%%%%%%%%%%%%'%%'%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%M$%%%%%%%%%%%%%Y(Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$a'Y$Y$Y$F(Y$Y$Y$V'Y$Y$Y$]'Y$Y$Y$Z'Y$Y$Y$c'Y$Y$Y$a'Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$J(Y$Y$Y$D)Y$Y$Y$c'Y$Y$Y$_'Y$Y$Y$H(Y$Y$Y$c'Y$Y$Y$E$%%%%%%%%%%%%%%%%%+-%%%%%%%%%%%%%+-%%%%%%%%%%%%%+-%%%%%%%%%%%%%+-%%%%%%%%%%%%%%%P[6QX(%%%%%%%%%%%%%%%%",
+      pE = "SL4%%%%%UF%%%%%'%%%%3%%%%'%%%%'%%%%HH%+-+-D$+-+-D$+-+-D$+-+-%%'%&T$55W/+++++++++5MV$%%%%ZL$)&[$&3Z$&[$>.'/'>3?.Z1'%4'$cP4Eb4]2:9/@%'%+OX$VH$%IO$1+-%'%%(B%%%%M$1+-%'%%(B%%%%M$1+-%'%%(B%%%%M$1+-%'%%(B%%%%C$%'%&)%'%&)%'%&+%+-%%%%%%%'%&+%+-%%%%%%%'%&+%+-%%%%%%%'%&+%+-%%%%%%%'%&Xc$6,7I%7,D$,M%V%G$Y$2R$I%)-]&KD$J@[K$P.%E$%B+%)41(1(+49$(2=++%)41(1(+49$(2=aZ$%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%",
+      lE = "S-$SW$$R&$bN2$[-$MU$$aT0$+$Ub.$)$'$)$4$)$X*$I6$-$%$%$NU1$CV1$%%%$]5$b7$_Y4$%$%$%$%$%$%$%$%$%$)$N+$EG&$ZT%$IT%$3$XM$$%$%$%$%$%$Z1$Y[$$[P1$'$'$'$-&+&%&)&4&1&(&1*(*+&4&9&$&(&2&=&E$&'&%&%&%&1%_%$IY%$'%'$/%Z_6$%$D.$$$Uc&$S$$S$$S$$S$$S$$S$$S$&S$&S$$S$$S$$S$$S$$S$$S$$S$$^1$S$$]I($%$M/$+$N-$%$Z$$%$I6$3$Uc$$3$WR%$X$$T`%$F$$CC($R$$P_&$($I$$($W'$F$$WC'$R$$cZ&$F$$WE'$R$$OS-$($[<$%$'$+$%$)$4$1$($1&(&+$4$9$$$($2$=$%$%$'$+$%$)$4$1$($1&(&+$4$9$$$($2$=$ZX$$%$%$%$%$%$%$%$%$%$NS1$W'$%$%$%$%$%$%$%$5$%$%$bV2'T%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$LV2$%$%$E>$WO%$b`+$%$%$%$ab.$EC&$HC&$U6$UA$%$%$%$%$LU$$'$5$[5$H<$%$%$'$%$%$3$`;$%$QH$$M&$%$UD$$W$$/$%$%$%$^L*$FP0$QX($%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$L]%$[b1%%%S@&%'%'%'%'%%FG1$C$$C$$C$$SO$$RN$$C$$C$$[K1%/%",
+      UE = "Crafting Table|Cauldron|Sign|One-Way Glass|Bowl Of Cranberries|Root Flounder Fish|Gray Directional Arrow|Light Gray Directional Arrow|Iron Nugget|Gold Nugget|Diamond Nugget|Moonstone Nugget|Iron Ingot|Gold Ingot|Draugr Knight Sword|Cooked Potato|Cooked Beef|Raw Lamb|Cooked Lamb|Gold Watermelon Stag Antlers|Bear Fur|Cave Golem Eye|Frost Golem Eye|Draugr Knight Heart|Fur Boots|Milk Bottle|Yellow Flower|Red Flower|Red Flower|Pink Flower|White Flower|Orange Flower|White Yellow Flower|Blue Flower|Blue Flower|Purple Flower|Black Flower|Cobblestone|Carved Cobblestone|Mossy Cobblestone|Snowy Cobblestone|Compressed Snow|Compressed Cobblestone|Extra Compressed Cobblestone|Super Compressed Cobblestone|Hyper Compressed Cobblestone|Ultra Compressed Cobblestone|Mega Compressed Cobblestone|Cobblestone Slab|Snowy Cobblestone Slab|Wood Hand Glider|Iron Hand Glider|Gold Hand Glider|Diamond Hand Glider|White Go Kart|White Cart|White Go Cart|Orange Go Kart|Orange Cart|Orange Go Cart|Magenta Go Kart|Magenta Cart|Magenta Go Cart|Light Blue Go Kart|Light Blue Cart|Light Blue Go Cart|Yellow Go Kart|Yellow Cart|Yellow Go Cart|Lime Go Kart|Lime Cart|Lime Go Cart|Pink Go Kart|Pink Cart|Pink Go Cart|Gray Go Kart|Gray Cart|Gray Go Cart|Grey Kart|Grey Go Kart|Grey Cart|Grey Go Cart|Light Gray Go Kart|Light Gray Cart|Light Gray Go Cart|Light Grey Kart|Light Grey Go Kart|Light Grey Cart|Light Grey Go Cart|Cyan Go Kart|Cyan Cart|Cyan Go Cart|Purple Go Kart|Purple Cart|Purple Go Cart|Blue Go Kart|Blue Cart|Blue Go Cart|Brown Go Kart|Brown Cart|Brown Go Cart|Green Go Kart|Green Cart|Green Go Cart|Red Go Kart|Red Cart|Red Go Cart|Black Go Kart|Black Cart|Black Go Cart|Off Road Jeep|Off Road Truck|Off Road Car|Drill|Mining Drill|Digger|Drill|Mining Drill|Digger|Drill|Mining Drill|Digger|Drill|Mining Drill|Digger|Light Blue Car|Light Blue Sedan|Hoverboat|Cop Car|Race Car|Formula 1 Car|Pickup Truck|Motorbike|Bike|Grey Planks|Light Grey Planks|Light Grey Wool|Grey Wool|White Flag|Orange Flag|Magenta Flag|Light Blue Flag|Yellow Flag|Lime Flag|Pink Flag|Gray Flag|Grey Banner|Grey Flag|Light Gray Flag|Light Grey Banner|Light Grey Flag|Cyan Flag|Purple Flag|Blue Flag|Brown Flag|Green Flag|Red Flag|Black Flag|Draugr Flag|Skull Flag|Rainbow Flag|Grey Baked Clay|Light Grey Baked Clay|Grey Ceramic|Light Grey Ceramic|Grey Glass|Light Grey Glass|Grey Concrete|Light Grey Concrete|Grey Bed|Light Grey Bed|Grey Strongbed|Light Grey Strongbed|Small Grey Pod|Small Light Grey Pod|Grey Concrete Slab|Light Grey Concrete Slab|Grey Concrete Stairs|Light Grey Concrete Stairs|Grey Chalk|Light Grey Chalk|Grey Chalk Bricks|Light Grey Chalk Bricks|Grey Chalk Slab|Light Grey Chalk Slab|Grey Chalk Stairs|Light Grey Chalk Stairs|Grey Chalk Bricks Slab|Light Grey Chalk Bricks Slab|Grey Chalk Bricks Stairs|Light Grey Chalk Bricks Stairs|Grey Balloon|Light Grey Balloon|Firework|Rainbow Firework|White Firework|Orange Firework|Magenta Firework|Light Blue Firework|Yellow Firework|Lime Firework|Pink Firework|Gray Firework|Grey Firework|Grey Firecracker|Light Gray Firework|Light Grey Firework|Light Grey Firecracker|Cyan Firework|Purple Firework|Blue Firework|Brown Firework|Green Firework|Red Firework|Black Firework|Firework Pebble|Rainbow Firework Pebble|White Firework Pebble|Orange Firework Pebble|Magenta Firework Pebble|Light Blue Firework Pebble|Yellow Firework Pebble|Lime Firework Pebble|Pink Firework Pebble|Gray Firework Pebble|Grey Firework Pebble|Grey Firecracker Pebble|Light Gray Firework Pebble|Light Grey Firework Pebble|Light Grey Firecracker Pebble|Cyan Firework Pebble|Purple Firework Pebble|Blue Firework Pebble|Brown Firework Pebble|Green Firework Pebble|Red Firework Pebble|Black Firework Pebble|Grey Wood Helmet|Grey Wood Chestplate|Grey Wood Leggings|Grey Wood Boots|Grey Wood Gauntlets|Light Grey Wood Helmet|Light Grey Wood Chestplate|Light Grey Wood Leggings|Light Grey Wood Boots|Light Grey Wood Gauntlets|Command Block|Red Generator Spawn Block|Blue Generator Spawn Block|Lime Generator Spawn Block|Yellow Generator Spawn Block|Cyan Generator Spawn Block|White Generator Spawn Block|Pink Generator Spawn Block|Gray Generator Spawn Block|Diamond Generator Spawn Block|Moonstone Generator Spawn Block|Ore Generator Spawn Block|Mob Net|Catcher Net|Pet Net|Pet Catcher|Mob Pig Spawn Egg|Mob Cow Spawn Egg|Mob Sheep Spawn Egg|Mob Horse Spawn Egg|Mob Camel Spawn Egg|Mob Iron Goofy Golem Spawn Egg|Mob Gold Goofy Golem Spawn Egg|Mob Diamond Goofy Golem Spawn Egg|Mob Moonstone Goofy Golem Spawn Egg|Mob Deer Spawn Egg|Mob Slime Spawn Egg|Mob Wolf Spawn Egg|Mob Wildcat Spawn Egg|Mob Spirit Golem Spawn Egg|Mob Spirit Wolf Spawn Egg|Mob Spirit Bear Spawn Egg|Mob Spirit Stag Spawn Egg|Mob Spirit Gorilla Spawn Egg|Mob Bear Spawn Egg|Mob Stag Spawn Egg|Mob Gold Watermelon Stag Spawn Egg|Mob Gorilla Spawn Egg|Mob Cave Golem Spawn Egg|Mob Draugr Zombie Spawn Egg|Mob Draugr Skeleton Spawn Egg|Mob Frost Golem Spawn Egg|Mob Frost Zombie Spawn Egg|Mob Frost Skeleton Spawn Egg|Mob Draugr Knight Spawn Egg|Mob Draugr Huntress Spawn Egg|Mob Magma Golem Spawn Egg|Mob Draugr Warper Spawn Egg|Mob Frost Wraith Spawn Egg|Mob Draugr Reaver Spawn Egg|Mob Stalker Spawn Egg|Mob Crone Spawn Egg|Mob Iron Guardian Spawn Egg|Mob Gold Guardian Spawn Egg|Mob Diamond Guardian Spawn Egg|Mob Moonstone Guardian Spawn Egg|Mob Tiki Terror Spawn Egg|Pig Mob Spawner Block|Cow Mob Spawner Block|Sheep Mob Spawner Block|Horse Mob Spawner Block|Camel Mob Spawner Block|Iron Goofy Golem Mob Spawner Block|Gold Goofy Golem Mob Spawner Block|Diamond Goofy Golem Mob Spawner Block|Moonstone Goofy Golem Mob Spawner Block|Deer Mob Spawner Block|Slime Mob Spawner Block|Wolf Mob Spawner Block|Wildcat Mob Spawner Block|Spirit Golem Mob Spawner Block|Spirit Wolf Mob Spawner Block|Spirit Bear Mob Spawner Block|Spirit Stag Mob Spawner Block|Spirit Gorilla Mob Spawner Block|Bear Mob Spawner Block|Stag Mob Spawner Block|Gold Watermelon Stag Mob Spawner Block|Gorilla Mob Spawner Block|Cave Golem Mob Spawner Block|Draugr Zombie Mob Spawner Block|Draugr Skeleton Mob Spawner Block|Frost Golem Mob Spawner Block|Frost Zombie Mob Spawner Block|Frost Skeleton Mob Spawner Block|Draugr Knight Mob Spawner Block|Draugr Huntress Mob Spawner Block|Magma Golem Mob Spawner Block|Draugr Warper Mob Spawner Block|Frost Wraith Mob Spawner Block|Draugr Reaver Mob Spawner Block|Stalker Mob Spawner Block|Crone Mob Spawner Block|Iron Guardian Mob Spawner Block|Gold Guardian Mob Spawner Block|Diamond Guardian Mob Spawner Block|Moonstone Guardian Mob Spawner Block|Tiki Terror Mob Spawner Block|Barrier|Yellow Light Block|White Light Block|Red Light Block|Purple Light Block|Pink Light Block|Orange Light Block|Magenta Light Block|Lime Light Block|Light Gray Light Block|Light Blue Light Block|Green Light Block|Gray Light Block|Cyan Light Block|Brown Light Block|Blue Light Block|Black Light Block|Sky Light Block|Empty Mob Spawner Block|XRay Vision Potion|X Ray Vision Potion|Splash XRay Vision Potion|Splash X Ray Vision Potion|Experience Orb|EXP Orb|Enchanting Orb|Experience Potion|Enchanting Potion|Bottle of Enchanting|EXP Potion|Experience Potion II|Enchanting Potion II|Bottle of Enchanting II|EXP Potion II|Splash Experience Potion|Splash Enchanting Potion|Splash Bottle of Enchanting|Splash EXP Potion|Splash Experience Potion II|Splash Enchanting Potion II|Splash Bottle of Enchanting II|Splash EXP Potion II|Enchanting Arrow|EXP Arrow|Sheep Painting|Cow Painting|Pig Painting|Horse Painting|Camel Painting|Wolf Painting|Deer Painting|Wildcat Painting|Cow Milk|Cows Milk|Sheep Milk|Sheeps Milk",
+      DE = ["building", "colours", "nature", "decoration", "utility", "tools", "combat", "food", "mobs", "materials", "worldTools"],
+      qE = {
+        building: "Stone Bricks",
+        colours: "Magenta Wool",
+        nature: "Grass Block",
+        decoration: "Lantern",
+        utility: "Workbench",
+        tools: "Iron Pickaxe",
+        combat: "Iron Sword",
+        food: "Apple",
+        mobs: "Pig Spawn Orb",
+        materials: "Iron Bar",
+        worldTools: "Code Block"
+      };
+    var CE = XE(6334),
+      IE = XE(6343);
+    const cE = Object.freeze([]);
+
+    function LE(EE) {
+      let mE = null;
+      return XE => {
+        var uE;
+        return mE ??= (0, IE.r)(EE, 10409), null !== (uE = mE[XE]) && void 0 !== uE ? uE : 0
+      }
+    }
+
+    function ME(EE, mE, XE) {
+      const uE = LE(EE);
+      let OE = null,
+        pE = [];
+      return EE => {
+        const lE = uE(EE);
+        if (0 !== lE) return null === OE && (OE = mE.split(IE.m), pE = new Array(OE.length)), pE[lE - 1] ??= XE(OE[lE - 1])
+      }
+    }
+
+    function eE(EE) {
+      return EE
+    }
+
+    function AE(EE) {
+      return EE === IE.c ? null : (0, IE.s)(EE)
+    }
+    const PE = ME("T$$#&#$T'#$F$#$$%$B#$>#$##=$$1$.)$*#$(&$)#)$N$#$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$+##$&#$$%$*/$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$T$&$($$$*$(#$$1$$1$$1$$1$$1$$1$$)$$)$$)$$)$$)$*)$N2#$.($$1$$)$T$$$,#$4#$)##$V'#$)#[$$+#$#$($$'#%$&$$N)*$4#$$1$$)$:$$##1$##.$#*####*C%$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$,($$($&)$################################2R$$################1$##########-$####################/$##+$(#$$1$$)$T%$$########1$##+$################################################################-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#)$2&$(#$(#$$1$$)$<$$.#$####/$####/$####3$##)#'#'#'#)#'#'#'#'#'#'#'##$B#$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#1$###########$$R&$##)$**$**$0*$%##$%##$%#$#####$%##$%##$%##$%##$%##$%##$%##$%##$%##$%##$%##$%##$%#)$9#9$9#1$$.$*)$*#$*#$*#$*#$*3#)#)#)#)#)#)#)#)#)#)#)#)#)#)#)#,F'$$5$$&$(2$##U$$&2$*5$X$#$H%.$##-$(2$####$&#######'$@#$##$2#######################################b?$1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#IW&$b$I*b$J*b$K*b$L*b$M*b$N*b$O*b$P*b$Q*b$R*b$S*b$T*b$U*b$V*b$W*b$X*b$Y*b$Z*b$[*b$]*b$^*b$_*b$`*b$a*b$b*b$c*b$C+b$D+b$E+b$F+b$G+b$H+Z'&$##b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b&$b&#;$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#########)$J&6$)#;$%#b$$)E,U&$##U&$$#$c&($I$#Y$$1#O%$####-$)I,Q'$b&#)$b&#G($&,$*0$#####N,#O,#N,#O,#N,#O,#N,#O,#N,#O,#N,#O,#N,#O,#N,#O,#N,#O,5##N,#O,#P,#N,#O,#P,#N,#O,#P,#N,#O,#P,#N,#O,#P,#N,#O,#P,#N,#O,#P,C$$,R($D$'$##[+$'#5$$#$$#$$#$$#$$#$$#$$#$B#$$2$,#$$'$$#$##%$##3$##'$########`%$7###S%$##################+$###$##%$###$##%$###$##%$###$##+$###$##%$###$##%$###$##+$###$##'$##%$###$##%$###$##%$###$##%$###$##/$#######$###$##/$$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##S$$c&2$################################################################################################################################U)$2P'$###$##K%$##5$##O&$##C'$##+$##^&$##########A$############################%$########################)#)#######################################)#)#######################################)#)#######################################)#)###############Y)$##G$$############W'$##Y$$$2$$#$$#$$#$$#$$#$$#$$#$", '*|forget-Me-Not|ladder|wheat|jackO\'Lantern|bookshelf|rice|cotton|rocket|cornSeeds|corn|chest|ice|yellowSpawnBlock|whiteSpawnBlock|redSpawnBlock|purpleSpawnBlock|pinkSpawnBlock|orangeSpawnBlock|magentaSpawnBlock|limeSpawnBlock|lightGraySpawnBlock|lightBlueSpawnBlock|greenSpawnBlock|graySpawnBlock|cyanSpawnBlock|brownSpawnBlock|blueSpawnBlock|blackSpawnBlock|redGeneratorSpawnBlock|blueGeneratorSpawnBlock|limeGeneratorSpawnBlock|yellowGeneratorSpawnBlock|cyanGeneratorSpawnBlock|whiteGeneratorSpawnBlock|pinkGeneratorSpawnBlock|grayGeneratorSpawnBlock|diamondGeneratorSpawnBlock|moonstoneGeneratorSpawnBlock|oreGeneratorSpawnBlock|redGoalBlock|blueGoalBlock|pigMobSpawnerBlock|cowMobSpawnerBlock|sheepMobSpawnerBlock|caveGolemMobSpawnerBlock|draugrZombieMobSpawnerBlock|draugrSkeletonMobSpawnerBlock|emptyMobSpawnerBlock|frostGolemMobSpawnerBlock|frostZombieMobSpawnerBlock|frostSkeletonMobSpawnerBlock|draugrKnightMobSpawnerBlock|wolfMobSpawnerBlock|bearMobSpawnerBlock|deerMobSpawnerBlock|stagMobSpawnerBlock|goldWatermelonStagMobSpawnerBlock|colouredChalk^colour=$t(colour:yellow)|colouredChalk^colour=$t(colour:white)|colouredChalk^colour=$t(colour:red)|colouredChalk^colour=$t(colour:purple)|colouredChalk^colour=$t(colour:pink)|colouredChalk^colour=$t(colour:orange)|colouredChalk^colour=$t(colour:magenta)|colouredChalk^colour=$t(colour:lime)|colouredChalk^colour=$t(colour:light_gray)|colouredChalk^colour=$t(colour:light_blue)|colouredChalk^colour=$t(colour:green)|colouredChalk^colour=$t(colour:gray)|colouredChalk^colour=$t(colour:cyan)|colouredChalk^colour=$t(colour:brown)|colouredChalk^colour=$t(colour:blue)|colouredChalk^colour=$t(colour:black)|colouredChalkBricks^colour=$t(colour:yellow)|colouredChalkBricks^colour=$t(colour:white)|colouredChalkBricks^colour=$t(colour:red)|colouredChalkBricks^colour=$t(colour:purple)|colouredChalkBricks^colour=$t(colour:pink)|colouredChalkBricks^colour=$t(colour:orange)|colouredChalkBricks^colour=$t(colour:magenta)|colouredChalkBricks^colour=$t(colour:lime)|colouredChalkBricks^colour=$t(colour:light_gray)|colouredChalkBricks^colour=$t(colour:light_blue)|colouredChalkBricks^colour=$t(colour:green)|colouredChalkBricks^colour=$t(colour:gray)|colouredChalkBricks^colour=$t(colour:cyan)|colouredChalkBricks^colour=$t(colour:brown)|colouredChalkBricks^colour=$t(colour:blue)|colouredChalkBricks^colour=$t(colour:black)|colouredChalkSlab^colour=$t(colour:yellow)|colouredChalkSlab^colour=$t(colour:white)|colouredChalkSlab^colour=$t(colour:red)|colouredChalkSlab^colour=$t(colour:purple)|colouredChalkSlab^colour=$t(colour:pink)|colouredChalkSlab^colour=$t(colour:orange)|colouredChalkSlab^colour=$t(colour:magenta)|colouredChalkSlab^colour=$t(colour:lime)|colouredChalkSlab^colour=$t(colour:light_gray)|colouredChalkSlab^colour=$t(colour:light_blue)|colouredChalkSlab^colour=$t(colour:green)|colouredChalkSlab^colour=$t(colour:gray)|colouredChalkSlab^colour=$t(colour:cyan)|colouredChalkSlab^colour=$t(colour:brown)|colouredChalkSlab^colour=$t(colour:blue)|colouredChalkSlab^colour=$t(colour:black)|colouredChalkBricksSlab^colour=$t(colour:yellow)|colouredChalkBricksSlab^colour=$t(colour:white)|colouredChalkBricksSlab^colour=$t(colour:red)|colouredChalkBricksSlab^colour=$t(colour:purple)|colouredChalkBricksSlab^colour=$t(colour:pink)|colouredChalkBricksSlab^colour=$t(colour:orange)|colouredChalkBricksSlab^colour=$t(colour:magenta)|colouredChalkBricksSlab^colour=$t(colour:lime)|colouredChalkBricksSlab^colour=$t(colour:light_gray)|colouredChalkBricksSlab^colour=$t(colour:light_blue)|colouredChalkBricksSlab^colour=$t(colour:green)|colouredChalkBricksSlab^colour=$t(colour:gray)|colouredChalkBricksSlab^colour=$t(colour:cyan)|colouredChalkBricksSlab^colour=$t(colour:brown)|colouredChalkBricksSlab^colour=$t(colour:blue)|colouredChalkBricksSlab^colour=$t(colour:black)|gorillaMobSpawnerBlock|wildcatMobSpawnerBlock|draugrHuntressMobSpawnerBlock|magmaGolemMobSpawnerBlock|lightbluePortal|lightgrayPortal|horseMobSpawnerBlock|tomato|carrotSeeds|potatoSeeds|strawberries|sugarCane|lettuce|coffeeBean|cauliflower|parsnip|blueberries|redCabbage|beetrootSeeds|whiteBanner|orangeBanner|magentaBanner|lightBlueBanner|yellowBanner|limeBanner|pinkBanner|grayBanner|lightGrayBanner|cyanBanner|purpleBanner|blueBanner|brownBanner|greenBanner|redBanner|blackBanner|draugrBanner|spiritGolemMobSpawnerBlock|spiritWolfMobSpawnerBlock|spiritBearMobSpawnerBlock|spiritStagMobSpawnerBlock|spiritGorillaMobSpawnerBlock|draugrWarperMobSpawnerBlock|smallMagentaPod|smallLightGrayPod|smallRedPod|frostWraithMobSpawnerBlock|draugrReaverMobSpawnerBlock|smallWhitePod|smallOrangePod|smallLightBluePod|smallYellowPod|smallLimePod|smallPinkPod|smallGrayPod|smallCyanPod|smallPurplePod|smallBluePod|smallBrownPod|smallGreenPod|smallBlackPod|skullBanner|rainbowBanner|directionalArrow^colour=$t(colour:white)|directionalArrow^colour=$t(colour:orange)|directionalArrow^colour=$t(colour:magenta)|directionalArrow^colour=$t(colour:light_blue)|directionalArrow^colour=$t(colour:yellow)|directionalArrow^colour=$t(colour:lime)|directionalArrow^colour=$t(colour:pink)|directionalArrow^colour=$t(colour:gray)|directionalArrow^colour=$t(colour:light_gray)|directionalArrow^colour=$t(colour:cyan)|directionalArrow^colour=$t(colour:purple)|directionalArrow^colour=$t(colour:blue)|directionalArrow^colour=$t(colour:brown)|directionalArrow^colour=$t(colour:green)|directionalArrow^colour=$t(colour:red)|directionalArrow^colour=$t(colour:black)|=Smoke Block|stalkerMobSpawnerBlock|croneMobSpawnerBlock|slimeMobSpawnerBlock|ironGuardianMobSpawnerBlock|goldGuardianMobSpawnerBlock|diamondGuardianMobSpawnerBlock|moonstoneGuardianMobSpawnerBlock|camelMobSpawnerBlock|=Rare Lucky Block|=Super Lucky Block|=Rare Weapon Lucky Block|=Super Weapon Lucky Block|=Building Lucky Block|=Rare Building Lucky Block|=Super Building Lucky Block|=Armour Lucky Block|=Rare Armour Lucky Block|=Super Armour Lucky Block|=Tools Lucky Block|=Rare Tools Lucky Block|=Super Tools Lucky Block|=Food Lucky Block|=Rare Food Lucky Block|=Super Food Lucky Block|=Potion Lucky Block|=Rare Potion Lucky Block|=Super Potion Lucky Block|=Block Destroyer TNT|colouredChalkStairs^colour=$t(colour:yellow)|colouredChalkStairs^colour=$t(colour:white)|colouredChalkStairs^colour=$t(colour:red)|colouredChalkStairs^colour=$t(colour:purple)|colouredChalkStairs^colour=$t(colour:pink)|colouredChalkStairs^colour=$t(colour:orange)|colouredChalkStairs^colour=$t(colour:magenta)|colouredChalkStairs^colour=$t(colour:lime)|colouredChalkStairs^colour=$t(colour:light_gray)|colouredChalkStairs^colour=$t(colour:light_blue)|colouredChalkStairs^colour=$t(colour:green)|colouredChalkStairs^colour=$t(colour:gray)|colouredChalkStairs^colour=$t(colour:cyan)|colouredChalkStairs^colour=$t(colour:brown)|colouredChalkStairs^colour=$t(colour:blue)|colouredChalkStairs^colour=$t(colour:black)|colouredChalkBricksStairs^colour=$t(colour:yellow)|colouredChalkBricksStairs^colour=$t(colour:white)|colouredChalkBricksStairs^colour=$t(colour:red)|colouredChalkBricksStairs^colour=$t(colour:purple)|colouredChalkBricksStairs^colour=$t(colour:pink)|colouredChalkBricksStairs^colour=$t(colour:orange)|colouredChalkBricksStairs^colour=$t(colour:magenta)|colouredChalkBricksStairs^colour=$t(colour:lime)|colouredChalkBricksStairs^colour=$t(colour:light_gray)|colouredChalkBricksStairs^colour=$t(colour:light_blue)|colouredChalkBricksStairs^colour=$t(colour:green)|colouredChalkBricksStairs^colour=$t(colour:gray)|colouredChalkBricksStairs^colour=$t(colour:cyan)|colouredChalkBricksStairs^colour=$t(colour:brown)|colouredChalkBricksStairs^colour=$t(colour:blue)|colouredChalkBricksStairs^colour=$t(colour:black)|tikiTerrorMobSpawnerBlock|mapleFence|pineFence|plumFence|cedarFence|aspenFence|jungleFence|palmFence|pearFence|cherryFence|spectralFence|mangoFence|noticeboard|mapleFenceGate|pineFenceGate|plumFenceGate|cedarFenceGate|aspenFenceGate|jungleFenceGate|palmFenceGate|pearFenceGate|cherryFenceGate|spectralFenceGate|mangoFenceGate|ironGoofyGolemMobSpawnerBlock|goldGoofyGolemMobSpawnerBlock|diamondGoofyGolemMobSpawnerBlock|moonstoneGoofyGolemMobSpawnerBlock|autoBench|homesteadCore|starframe|reactorFrame|collider|jetChestplate|atomicSpire|fluidPipe|waterPipe|=Dash Road|=Dash Lane Line|=Dash Centre Line|=Artisan Axe|bowlOfCranberries|=Snowball Launcher|=Bullet|rpg|=67 Base Projectile|=67 Boosted Projectile|=Capitano Grenade|=Scatter Pellet|=Compass|=Chunk Map|=Teleport Heart|=Frost Shard|=Molten Cog|=Choir Bell|=Siege Core|=Flywheel|=Radiant Spark|=Brood Sac|=Bandolier|slownessPotionII|splashSlownessPotionII|poisonPotionII|splashPoisonPotionII|weaknessPotionII|splashWeaknessPotionII|instantDamagePotionII|splashInstantDamagePotionII|speedPotionII|splashSpeedPotionII|defensePotionII|splashDefensePotionII|strengthPotionII|splashStrengthPotionII|jumpPotionII|splashJumpPotionII|splashKnockbackPotionII|regenerationPotionII|splashRegenerationPotionII|instantHealingPotionII|splashInstantHealingPotionII|hastePotionII|splashHastePotionII|shieldPotionII|splashShieldPotionII|xRayVisionPotion|splashXRayVisionPotion|arrowOfXRayVision|miningYieldPotionII|splashMiningYieldPotionII|=AK-47|=M16|=MP40|=TAR-21|=M1911|=One Shot Pistol|=Double Barrel|=AWP|=Deagle|=Striker-12|=VSR|=DMR|=Minigun|=FMR|=SKAR|=Block-19|=Mini Izu|=GPMG|yellowPaintballExplosive|whitePaintballExplosive|redPaintballExplosive|purplePaintballExplosive|pinkPaintballExplosive|orangePaintballExplosive|magentaPaintballExplosive|limePaintballExplosive|lightGrayPaintballExplosive|lightBluePaintballExplosive|greenPaintballExplosive|grayPaintballExplosive|cyanPaintballExplosive|brownPaintballExplosive|bluePaintballExplosive|blackPaintballExplosive|yellowStickyPaintballExplosive|whiteStickyPaintballExplosive|redStickyPaintballExplosive|purpleStickyPaintballExplosive|pinkStickyPaintballExplosive|orangeStickyPaintballExplosive|magentaStickyPaintballExplosive|limeStickyPaintballExplosive|lightGrayStickyPaintballExplosive|lightBlueStickyPaintballExplosive|greenStickyPaintballExplosive|grayStickyPaintballExplosive|cyanStickyPaintballExplosive|brownStickyPaintballExplosive|blueStickyPaintballExplosive|blackStickyPaintballExplosive|yellowSeekingPaintballExplosive|whiteSeekingPaintballExplosive|redSeekingPaintballExplosive|purpleSeekingPaintballExplosive|pinkSeekingPaintballExplosive|orangeSeekingPaintballExplosive|magentaSeekingPaintballExplosive|limeSeekingPaintballExplosive|lightGraySeekingPaintballExplosive|lightBlueSeekingPaintballExplosive|greenSeekingPaintballExplosive|graySeekingPaintballExplosive|cyanSeekingPaintballExplosive|brownSeekingPaintballExplosive|blueSeekingPaintballExplosive|blackSeekingPaintballExplosive|yellowQuickPaintballExplosive|whiteQuickPaintballExplosive|redQuickPaintballExplosive|purpleQuickPaintballExplosive|pinkQuickPaintballExplosive|orangeQuickPaintballExplosive|magentaQuickPaintballExplosive|limeQuickPaintballExplosive|lightGrayQuickPaintballExplosive|lightBlueQuickPaintballExplosive|greenQuickPaintballExplosive|grayQuickPaintballExplosive|cyanQuickPaintballExplosive|brownQuickPaintballExplosive|blueQuickPaintballExplosive|blackQuickPaintballExplosive|auraXpPotionII|splashAuraXpPotionII|worldBuilderWand|barnacleJaw|triPointedNeedlefish|cowsMilk|sheepsMilk|[{"str":"Common Lottery Ticket","style":{"color":"#4d4d4d"}}]|[{"str":"Uncommon Lottery Ticket","style":{"color":"#A9FF21"}}]|[{"str":"Rare Lottery Ticket","style":{"color":"#84E0FF"}}]|[{"str":"Epic Lottery Ticket","style":{"color":"#800080"}}]|[{"str":"Legendary Lottery Ticket","style":{"color":"#ffa500"}}]|=Sword Upgrade|=Armour Upgrade|=Tools Upgrade|=Clovers|=Void Wings|=Lucky Bomb|=Unlucky Bomb|=Swap Orb|=Golden Clover|=Sticky Bomb Launcher|=Impact Grenade Launcher|=Sticky Charge Launcher|=Cluster Bomb Launcher|=Rocket Launcher|=Amethite|=Amethite Fragment|=Amethite Pickaxe|=Amethite Axe|=Amethite Spade|=Amethite Sword|=Amethite Hoe|=Amethite Helmet|=Amethite Chestplate|=Amethite Leggings|=Amethite Boots|=Amethite Gauntlets|=Amethite Bow|=Amethite Crossbow|=Amethite Crossbow Charged|=Amethite Spear|=Amethite Dagger|=Amethite Boomerang|=Amethite Club|=Amethite Mace|=Amethite Whip|=Magmasteel|=Magmasteel Fragment|=Magmasteel Pickaxe|=Magmasteel Axe|=Magmasteel Spade|=Magmasteel Sword|=Magmasteel Hoe|=Magmasteel Helmet|=Magmasteel Chestplate|=Magmasteel Leggings|=Magmasteel Boots|=Magmasteel Gauntlets|=Magmasteel Bow|=Magmasteel Crossbow|=Magmasteel Crossbow Charged|=Magmasteel Spear|=Magmasteel Dagger|=Magmasteel Boomerang|=Magmasteel Club|=Magmasteel Mace|=Magmasteel Whip|=Rubellite|=Rubellite Fragment|=Rubellite Pickaxe|=Rubellite Axe|=Rubellite Spade|=Rubellite Sword|=Rubellite Hoe|=Rubellite Helmet|=Rubellite Chestplate|=Rubellite Leggings|=Rubellite Boots|=Rubellite Gauntlets|=Rubellite Bow|=Rubellite Crossbow|=Rubellite Crossbow Charged|=Rubellite Spear|=Rubellite Dagger|=Rubellite Boomerang|=Rubellite Club|=Rubellite Mace|=Rubellite Whip|=Serpentite|=Serpentite Fragment|=Serpentite Pickaxe|=Serpentite Axe|=Serpentite Spade|=Serpentite Sword|=Serpentite Hoe|=Serpentite Helmet|=Serpentite Chestplate|=Serpentite Leggings|=Serpentite Boots|=Serpentite Gauntlets|=Serpentite Bow|=Serpentite Crossbow|=Serpentite Crossbow Charged|=Serpentite Spear|=Serpentite Dagger|=Serpentite Boomerang|=Serpentite Club|=Serpentite Mace|=Serpentite Whip|=Cracked Rubellite Pickaxe|depositSeedCopper|depositSeedGold|depositSeedVoltite|depositSeedCoal|depositSeedIron|depositSeedStone|depositSeedUranium', AE),
+      oE = ME("$J$#$&$$F&$23$$J$$$A$$c$$,^'$&H2$$'$$'$$0$*9$$R$#49$$($$&$$%$$$#,C(##$$#$&U)#$#$$($B+#2R$$1#7$%#+$6#$$)$J$O$#*-$1#M1$$a$$&'#%$&)$$4$.&$(;$*%$$$$$#$$#$,Z/$$T&$&V$$$Z-$###$%/V$O$$&2$*5#X$#$V%.$&2$&#$*&$$5$$E$#c2R1$&$$cc$c]$$$R%$*G=$]/=$2:$J5-$b*#G$$*T+$*($+#%$+##$#4+#+##$+#%$$*$$*$$^%$$#$&#$$#$$#$&#$*#$&#$$#$$'$$^$###%8<#$########[%#$#$7###'#/$###$##/$##%$#D$#A#D$#A#D$#A#D$#A%$$#$*$$##################+$###$##$#$###$##$#$###$##$#$###$##$#$##$#$###$##$#$###$##$#$###$##&#$$#$###$##&#$##$#$###$##$#$###$##$#$###$##$#$###$##&#$&#$&#$$#$###$##&#$&#$2H$$A#B2#A#A#AL%A#A#A#A#b&####################################################################################$2P'$###$##$#$C$##$C$##$$%$$*$$($$#$$6$$%$(E%$$&$F$*$.##-#-#-#-#-#A$+#A#############################%$$###3#4#5#6#74'>#a&#b&#c&#C'#D'#E'$###3#4#5#6#74'>#a&#b&#c&#C'#D'#E'$#V'#3#4#5#6#74'>#a&#b&#c&#C'#D'#E'$#V'#3#4#5#6#74'>#a&#b&#c&#C'#D'#E'$1W'#63>#a&#b&#C'#D'#E'#C'$'V'#63>#a&#b&#C'#D'#E'#C'$'V'#63>#a&#b&#C'#D'#E'#C'$'W'#63>#a&#b&#C'#D'#E'#C'$,#W&$#######Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#6b$$+#+$", "*|emptyBookshelfDescription|=Prevents other factions from changing blocks and\nopening chests in the placed chunk|spikesDescription|fatMushroomDescription|spawnBlockDescription|teamGeneratorSpawnBlockDescription|goalBlockDescription|enchantingTableDescription|antlersDescription|ceilingClimbableDescription|jumpPadDescription|rocketShipDescription|=Place it to start a 30 second fuse. When it goes off, every placed block on the map is removed. Lucky blocks survive.|fluidPipeDescription|pickaxeDescription|axeDescription|spadeDescription|swordDescription|hoeDescription|throwableItemDescription|=Rapidly fires snowballs!|=The base projectile for the 67 character in Heroes v Brainrots|=The boosted projectile for the 67 character in Heroes v Brainrots|=A small explosive grenade thrown by Capitano Explovissimo in Heroes v Brainrots|=Primary spread shot from Scatter in Heroes v Brainrots|bowDescription|compassDescription|=Drop into any locked chunk to instantly unlock it.|foodDescription|watermelonSliceDescription|melonSliceDescription|rawFoodDescription|=The still-beating core of a Blink. Salvaged from a Warp Stalker.|=A splinter of cryogenic shell that never melts. Salvaged from a Frost Revenant.|=A gear from an overload mechanism, seized mid-cycle. Salvaged from a Magma Warden.|=The toll that calls the dead. Salvaged from a Hollow Choir.|=The firing heart of a barrage. Salvaged from a Siege Engine.|=The wheel a room-mill spins around. Salvaged from a Carousel.|=A mote of the failure state itself. Salvaged from Breach Zero.|=A sac filled with an acidic bile. Still full. Salvaged from a Broodfather.|=Her charge belt. Three still on it, and nobody has volunteered to count again. Salvaged from a Deadlock.|slownessPotionDescription|splashSlownessPotionDescription|poisonPotionDescription|splashPoisonPotionDescription|weaknessPotionDescription|splashWeaknessPotionDescription|instantDamagePotionDescription|splashInstantDamagePotionDescription|milkPotionDescription|speedPotionDescription|splashSpeedPotionDescription|defensePotionDescription|splashDefensePotionDescription|strengthPotionDescription|splashStrengthPotionDescription|jumpPotionDescription|splashJumpPotionDescription|splashKnockbackPotionDescription|regenerationPotionDescription|splashRegenerationPotionDescription|instantHealingPotionDescription|splashInstantHealingPotionDescription|hastePotionDescription|splashHastePotionDescription|shieldPotionDescription|splashShieldPotionDescription|miningYieldPotionDescription|splashMiningYieldPotionDescription|balloonDescription|popupTowerDescription|paintballGunDescription|paintballDescription|paintballExplosiveDescription|stickyPaintballExplosiveDescription|seekingPaintballExplosiveDescription|quickPaintballExplosiveDescription|paintBowDescription|pigSpawnOrbDescription^mob=Pig|cowSpawnOrbDescription^mob=Cow|sheepSpawnOrbDescription^mob=Sheep|horseSpawnOrbDescription^mob=Horse|camelSpawnOrbDescription^mob=Camel|ironGoofyGolemSpawnOrbDescription^mob=Iron Goofy Golem|goldGoofyGolemSpawnOrbDescription^mob=Gold Goofy Golem|diamondGoofyGolemSpawnOrbDescription^mob=Diamond Goofy Golem|moonstoneGoofyGolemSpawnOrbDescription^mob=Moonstone Goofy Golem|deerSpawnOrbDescription^mob=Deer|slimeSpawnOrbDescription^mob=Slime|wolfSpawnOrbDescription^mob=Wolf|wildcatSpawnOrbDescription^mob=Wildcat|spiritGolemSpawnOrbDescription^mob=Spirit Golem|spiritWolfSpawnOrbDescription^mob=Spirit Wolf|spiritBearSpawnOrbDescription^mob=Spirit Bear|spiritStagSpawnOrbDescription^mob=Spirit Stag|spiritGorillaSpawnOrbDescription^mob=Spirit Gorilla|bearSpawnOrbDescription^mob=Bear|stagSpawnOrbDescription^mob=Stag|goldWatermelonStagSpawnOrbDescription^mob=Gold Watermelon Stag|gorillaSpawnOrbDescription^mob=Gorilla|caveGolemSpawnOrbDescription^mob=Cave Golem|draugrZombieSpawnOrbDescription^mob=Draugr Zombie|draugrSkeletonSpawnOrbDescription^mob=Draugr Skeleton|frostGolemSpawnOrbDescription^mob=Frost Golem|frostZombieSpawnOrbDescription^mob=Frost Zombie|frostSkeletonSpawnOrbDescription^mob=Frost Skeleton|draugrKnightSpawnOrbDescription^mob=Draugr Knight|draugrHuntressSpawnOrbDescription^mob=Draugr Huntress|magmaGolemSpawnOrbDescription^mob=Magma Golem|draugrWarperSpawnOrbDescription^mob=Draugr Warper|frostWraithSpawnOrbDescription^mob=Frost Wraith|draugrReaverSpawnOrbDescription^mob=Draugr Reaver|stalkerSpawnOrbDescription^mob=Stalker|croneSpawnOrbDescription^mob=Crone|ironGuardianSpawnOrbDescription^mob=Iron Guardian|goldGuardianSpawnOrbDescription^mob=Gold Guardian|diamondGuardianSpawnOrbDescription^mob=Diamond Guardian|moonstoneGuardianSpawnOrbDescription^mob=Moonstone Guardian|tikiTerrorSpawnOrbDescription^mob=Tiki Terror|auraXpPotionDescription|splashAuraXpPotionDescription|firecrackerDescription|firecrackerPebbleDescription|spearDescription|daggerDescription|boomerangDescription|clubDescription|maceDescription|whipDescription|=Take it to the Lottery stall in the spawn hub to redeem it for a reward.|clockDescription|=Use to permanently advance your Sword tier for this match. Share spare upgrades with your team.|=Use to permanently advance your Armour tier for this match. Share spare upgrades with your team.|=Use to permanently advance your Pickaxe and Axe tier for this match. Share spare upgrades with your team.|=Earned from lucky blocks, kills and beds. Spend them at your base's Lucky Trader and Lucky Upgrades.|=Keep one in your inventory. Falling into the void uses it up and puts you back on solid ground.|=A random lucky effect for everyone it splashes, you included. Usually good!|=A random unlucky effect for everyone it splashes, you included. Usually bad!|=Throw near an enemy or mob to swap places with them.|=A shiny golden four-leaf clover.|=Sticks where it lands and goes off by itself.|=Bursts on the first thing it hits.|=Sticks where it lands. Set them all off with Attack.|=Splits into five bomblets.|=Flies straight and bursts on impact.|elementalShardDescription|forgeFragmentDescription|=Ruby calls it cracked, not beaten. A sturdy pickaxe ready for the stubborn stone in her mine.|swordBladeDescription|swordGuardDescription|swordHandleDescription|cagedMobDescription", AE),
+      JE = new Map,
+      TE = new Map;
+    let yE = -1;
+
+    function bE(EE, mE, XE) {
+      yE !== (0, CE.g)() && (yE = (0, CE.g)(), JE.clear(), TE.clear());
+      let uE = EE.get(mE);
+      return void 0 === uE && (uE = XE(), void 0 !== uE && EE.set(mE, uE)), uE
+    }
+    const HE = ME("_$GW+###Y$#b'#%$=%/#I'%##7%))+%[%(#%9##%)(#%9(#%?(I$%'('%%('%%('%%('%#(%%%('%%('%%('%#(%%%('%#('%%('%%('%%('%%('%#(%%#(%%#(%%%('%#(%%%(#%I%##%%)M&%A)A%A)b&%b&(Q.%)(#%)(W%%#(1%#(-%#(#%#(Q$%#(G(%/(#%1('%I%$O&%+$+&3(-$%%+$+&3(-$%%+$+&3(-$%%+$+&3(-$?&#%#$3(-$+&#%#$3(-$+&#%#$3(-$+&#%#$3(-$+&+%#$;%#$I$%#$1%#$5%+&W$%#$O$%/&#$-%#$I%%", "Tool|Item|Armour|GrayscaleArmour|Chargeable|FullAuto|Directional|Gun", eE),
+      hE = ME("J,##O$##$#%/$#%/$#%/$-%9$1%#$)%A$#%b&$1%-$[+%S%$%%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%9$M2#+%-$#%/$#%/$#%/$#%%$-&/$-%+$9%3$-%E$$b%%I%$A%#$%%=$b(&-$-&#%/$#%/$#%/$#%%$-&)%'$-%#$7%M'$E+%#$%%#$?%K)$5%#$-&#%%$#%+$#%/$#%/$#%/$#%%$-&Q$%#$-&'%#$C$%C%$b.&1%#$-&'%+$#%/$#%/$#%/$#%%$-&)%%$5%/$%%E$$O%%%$#%-$#%#$#%#$^<%#$b)%#$+%)$1%)$1%)$)%%$G*%#$I1%A$+%O$$#%#$A%)$U%%#$b%%A$E%%#$#%%$I$%'$5%%$#%#$-&U$%I$$bO$#)$bV('CQ$%+$Y/%G%$1&;$1&I($)&=$A&U%$#%#$-%1$7%^)$Y$&=$b&%1$b&%)$b*%5$)%+$5%A$)%I'$b-%5$)%^$###Y$#b'#%(=)/#I')##7))-+)[%,#)9##)),#)9,#)?,I$)',')%,')%,')%,')#,%)%,')%,')%,')#,%)%,')#,')%,')%,')%,')%,')#,%)#,%)#,%)%,')#,%)%,#)I%##)%-M&)A-A)A-b&)b&,Q.)),#)),W%)#,1)#,-)#,#)#,Q$)#,G()/,#)1,')I%(O&)+(+*3,-(%)+(+*3,-(%)+(+*3,-(%)+(+*3,-(?*#)#(3,-(+*#)#(3,-(+*#)#(3,-(+*#)#(3,-(+*+)#(;)#(I$)#(1)#(5)+*W$)#(O$)/*#(-)#(I%)", "CubeBlock|TwoDBlock|SlabBlock|StairsBlock|TwoDTool|TwoDItem|TwoDArmour|GrayscaleTwoDArmour|Chargeable|FullAuto|Directional|Gun", eE),
+      jE = ME(".ME,#%#%#%#%#%#%#%#%%%#%#%#%%%#%#%#", "30|20|16|1|2|5|7|12|8|100|21|24|22|75", Number),
+      zE = ME("&FX+#####%####################$#%#,#%#####,%&#)#,#.#%#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1$HD$'#*#/#,#&$8'#*#/#,#&$8'#*#/#,#&$8'#*#/#,#&$1'#*#&#/#,#'#*#&#/#,#'#*#&#/#,$3'#*#&#/#,$3'#*#&#/#,$3'#*#&#/#,$3'#*#&#/#,$_$-#######&$U$######7#'#)#4", "0.07|0.09|0.11|0.13|0.18|0.21|0.24|0.22|0.1|0.14|0.16|0.19|0.05|0.06|0.08|0.25|0.12|0.2|0|0.27|0.15", Number),
+      QE = ME("$XY,#######%#$J&($<($<($<($A($7($7($7(", "18|20|22|25|28", Number),
+      SE = ME(">ME,#%#)$)%9$", "none|sniper", eE),
+      iE = ME("*ME,#%#%#%#%$%#)&%(%%%$%%)$)'%&", "semi_automatic|submachine|rifle|pistol|shotgun", eE),
+      sE = LE("]%c_+#c&M.$4E2$44$44$44$49$4/$4/$4/$"),
+      RE = LE("$a&#$9$Z$K?$&;$$[($(c($6Y&$$)$$$$&G%$*$$$*$(V*$Z$V$$$#$$#$&+$$#$$%$$$$$$$$$$&$$$#$$($,E0$$T&$&V$$D$`-$(%$6*$$%$T$M$$$L%$6;$$$$$2$$W:$*D^%$$N%$BB$BB$BB$BB$BB$BB$BB$BB$BB$BB$BB$2O'$2*$2*$2*$2*$2*$2*$2*$2*$2*$:*$0=$&^$$$N$$(Q$$$]$$.#$&6$$K%$:.$*I$$*&$*S+$V$,$H&&$.G)$"),
+      BE = ME("$ZW+#######%#$ZD$$#%#&#'%(#$#%#&#'%(#$#%#&#'%(#$#%#&#'%(#$#%#&#'%(#$#%#&#'%($]$(.1($'(.1($'(.1($'(.1($2(.+($((.+($((.+($((.+($C&($@$", "1|2|3|4|5", (EE => "" === EE ? null : Number(EE))),
+      fE = ME("$F(#$%$$&#$)%$)%$0$$,$$%$$&$$6$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$@$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$'$$I$%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$.#$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$2%$)%$)%$,&$.$$.$$'$$&$$%$$'$$7$$%$$%$$%$$%$$%$$%$$%$$5#$%#$9#$J$&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$-&$'%$)%$)%$,&$'$$:$$G%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$B<$$R$$$%$$-$$%$$;&$0%$)%$)%$,&$'$$%$$%$$%$$%$$%$$&&$/$$%$$&$$F$&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'$$%$$&&$/%$)%$)%$,&$'$$)$$N%$$,&$%#$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$;$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$'$$%$$%$$%$$%$$%$$%$$%$$%$$'$$X$&$%*$5&$%*$I$$$&$$&$$&$$&$$6$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$&$$%$$*&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$U$&$'&$'$$)#$7$$%$$%$$%$$%$$?+$8$$%$$%$$%$$%+$7#$'#$+$$%$$%$$%$$%$$6&$'&$&$$&$$%$$%$$%$$9&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$Q^%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$V3$$b$$$F%%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$-$$%$$%$$%$$%$$%$$0$$%$$%$$%$$%$$%$$%$$%$$&$$%$$%$$%$$%$$P$$$*$$)$$)$$)$$)$$&$$>$$+$$)$$A$$8$$)$$)$$)$$)$$*$$B$$,$$%$$%$$%$$%$$&$$-$$?+$b$$$)+$O)$$]+$0J(#$[%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$+#*..:#.@#.,6.*#.&#.&%.$%.($.&$.&%.$%.&$.$%.&%.&%.&%.&%.$%.$$.$$.&$.$%.&$.$P).$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$^(.*&.$M$.$*.$(.$#.$:.0U%.2#.$J&.$%.$8.$%.$8.$%.$8.$%.$=.$%.$3.$%.$3.$%.$3.$%.", "meta,rot1|meta,rot1,closed|meta,rot1,bot|meta,rot1,books6|meta,rot1,books0|meta,rot1,empty|meta,rot1,top|meta,conn,none|meta,input,none|meta,output,none|meta,charging1|meta,dir1", (EE => EE.split(IE.i).join(IE.m))),
+      KE = ME(",GW+####$/#+#+###+#4####1+##S(+$$#2A#$H%#$%0$%0$%0$%0$%0$%0$%0$%0$%0$U.0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0:C/(:.($Y$$#&#'#(#*++#0$%0&&(&$($$$#&#'#(#*++#0$%0&&(&$($$$#&#'#(#*++#0$%0&&(&$($$$#&#'#(#*++#0$%0&&(&$(?+$#(#0$%0&&(&#(,#+$#(#0$%0&&(&#(,#+$#(#0$%0&&(&#(,#+$#(#0$%0&&(&#(,#+$'$,X$+$=(09+", "Break Speed,Momentum,Mining Yield,Mining Aura|Break Speed,Momentum|Break Speed,Momentum,Lumber Aura|Break Speed,Momentum,Digging Aura|Damage,Attack Speed,Critical Damage|Damage,Attack Speed,Critical Damage,Horizontal Knockback|Break Speed,Momentum,Farming Yield,Farming Aura|Protection,Health,Health Regen|Protection,Health,Health Regen,Knockback Resist|Protection,Health,Health Regen,Stomp Damage|Horizontal Knockback,Vertical Knockback,Damage|Firecracker Cooldown,Firecracker Boost,Gliding Speed|Arrow Speed,Arrow Damage,Quick Charge", (EE => Object.freeze(EE.split(",")))),
+      gE = ME(",$#0#$-#-$&#%2#%(#$$$$'%B$##%b$&)$$#$#%A&$&#)%,$%#$#%$&%###%:#$$$$##$%)$%%#)$1).)$$#)$))%$#)$%$$&)B%&#)#&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%$$'$&#$$%%$/)$))$))$))$))$))$))$))$))$))$))$))$))$))$))$))&)$#)$%%#$,#%2%%($$$*$$#%#$#)$1)$1)$1)$1)$1)$1)$))$))$))$))$))$)$#%%$$#$$'%$'%$'%$'%$'%$'%$'%$'$$'$$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%(-$#%#$#)$1)$)$$$%$'$-%##*%$$%$$'$$'$#%$%%$%$$'$B#&#)$%)$%)$%)$%)$%)$%)$%)B%*#)$%)$9)$)$$($($$$%)#$&$$$-&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&&($$#%%$$')$1)$)$$$%$')$%$.$)%$$R%)$))$))$))$))$))$))$))$))$))$))$))$))$))$))$))*,$$0'B#'$R$)$%'4%'$%'6%'#%5#%%$'+#$#%'$$#%#$#)$1)$)$$$%$')$%)$%)$%)$%)$%)&%$*'$)+#*$%*$%+#)$%%C%&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$')&)$$'$(#$$#%#$#)$1)$)$$$%$')(%$$'*#$%+/$%+-)6#)#%#+$H$$$#$#).&$#*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*,9+$+*$1*$1*$1*$1*$1*$1*$*+&F$)#*$%*$$*$$*&%+#*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$9*$E$)$)*$&*$&*$&*$&*$6*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$3*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*B'&+)C$'$$)$&)#$$'$$'*(%$$Q'+$:%%+*&+'$$#$$'*$&$$%+$**$=%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$+$$K_%*$I$+#*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$F'*$1*$1*$1*$1*$1*$1*$1*$1*$1*$1**1+&:%#$.Q)%$+%*L2*$V*%</#,#,-(-,Y)(#,8##&#-*%##-*#,$#,$#,$#,$#,$#,$#,$#,B#,$2,,#,$',$#(&#(4#((#($&($%($%($%($%($%($%($%($%($%($*(#,@..D$#.'-%+'-$++%-+.#().#().#().#(%.#().#().#().#(%.#().#('.#().#().#().#().#(%.#(%.#(%.#().#(%.#(#.&#($#($#($#($#($%($#($#($#($#($#($#($#($#($#($#($#($#-%(#,#(B&,V%R)+.U'.K%((#-#.1-#.--#.#-#.Q$-#.G'-',$&,0*.#(1.#(#-,#(,#(,#(,#(,#(,#($8,$),&7,%-',#(#,-($%(.&(%-',#(#,-($%(.&(%-',#(#,-($%(.&(%-',#(#,-($%(L$&(#-%($%(8&(#-%($%(8&(#-%($%(8&(#-%($%(8&(+-$C',$2,$#,$#,$#,$#,$#,$#,$#,", "nature|building|colours|worldTools|combat|utility|decoration|mobs|tools|materials|food", eE),
+      WE = ME("$b&#$R)#$)%$)%$)%$)%$1%$)%$)%$)%$)%$)%$)%$)%$)%$)%$_7%$'%$'%$'%$'%$'%$'%$-%$'%$'%$'%$'%$'%$'%$'%$a$#$T%%$)%$)%$)%$)%$1%$)%$)%$)%$)%$)%$)%$)%$)%$)%$>#B#'$V$&4%'$%'6%'$)#$b%#$%)$G$%$'%$'%$'%$'%$'%$'%$-%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$-%$'%$'%$'%$'%$'%$'%$'%$`'%$9%$9%$9%$9%$Q$%$9%$9%$9%$9%$9%$9%$9%$9%$9%$9%&U(&$&%$$%$$%$'%$$%$$%$$%$'%$$%$$%$$%$$%$$%$$%$$%$$%$9%$E$&D$[*$$$&$&&$P5%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%*CZ&)c'GD$%&N$%<#%(G$&$%&&#&&Q)&$#&$#&$#&$#&$%&$#&$#&$#&$#&$#&$#&$#&$#&$#&$#&$#&&,%<#%*W))$-)BS(%B$%&O*#$[-*", "6|2|8|10|17|9|32", Number);
+
+    function xE(EE) {
+      const mE = PE(EE);
+      return null !== mE ? mE : bE(JE, EE, (() => {
+        const mE = (0, CE.d)(EE);
+        return void 0 === mE ? void 0 : (0, IE.x)(mE)
+      }))
+    }
+
+    function NE(EE) {
+      const mE = oE(EE);
+      return null !== mE ? mE : bE(TE, EE, (() => {
+        var mE;
+        return null !== (mE = (0, IE.v)(xE(EE))) && void 0 !== mE ? mE : void 0
+      }))
+    }
+
+    function FE(EE) {
+      return HE(EE)
+    }
+
+    function wE(EE) {
+      return hE(EE)
+    }
+
+    function GE(EE) {
+      return jE(EE)
+    }
+
+    function vE(EE) {
+      return zE(EE)
+    }
+
+    function nE(EE) {
+      return QE(EE)
+    }
+
+    function VE(EE) {
+      return SE(EE)
+    }
+
+    function YE(EE) {
+      return iE(EE)
+    }
+
+    function kE(EE) {
+      return 0 !== RE(EE)
+    }
+
+    function rE(EE) {
+      return BE(EE)
+    }
+
+    function ZE(EE) {
+      return 0 !== sE(EE)
+    }
+
+    function dE(EE) {
+      const mE = fE(EE);
+      if (void 0 === mE || mE.startsWith(IE.k)) return null === mE || void 0 === mE ? void 0 : mE.slice(IE.k.length);
+      const XE = (0, CE.d)(EE);
+      return void 0 === XE ? void 0 : `${XE}${IE.m}${mE}`
+    }
+
+    function aE(EE) {
+      var mE;
+      return null !== (mE = KE(EE)) && void 0 !== mE ? mE : cE
+    }
+    let tE = null;
+
+    function Em() {
+      if (null === tE) {
+        const EE = [],
+          mE = new IE.n(OE);
+        let XE = 0;
+        for (; !mE.done;) XE += (0, IE.z)(mE.next()), EE.push(XE);
+        tE = Object.freeze(EE)
+      }
+      return tE
+    }
+    let mm = null;
+
+    function Xm(EE) {
+      const mE = Em(),
+        XE = function() {
+          if (null === mm) {
+            const EE = new Map,
+              mE = new IE.n(pE);
+            let XE = 0;
+            for (; !mE.done;) XE += (0, IE.z)(mE.next()), EE.set(XE, EE.size);
+            mm = EE
           }
+          return mm
+        }();
+      return EE.some((EE => XE.has(mE[EE]))) ? EE.sort(((EE, uE) => {
+        var OE, pE;
+        return (null !== (OE = XE.get(mE[EE])) && void 0 !== OE ? OE : 0) - (null !== (pE = XE.get(mE[uE])) && void 0 !== pE ? pE : 0)
+      })) : EE
+    }
+
+    function um(EE) {
+      return gE(EE)
+    }
+
+    function Om(EE, mE) {
+      var XE;
+      return 0 !== ((null !== (XE = WE(EE)) && void 0 !== XE ? XE : 0) & mE)
+    }
+
+    function pm(EE) {
+      return Om(EE, IE.b.OnlyInSearch)
+    }
+
+    function lm(EE) {
+      return Om(EE, IE.b.OnlyInCategory)
+    }
+
+    function Um(EE) {
+      return Om(EE, IE.b.DevOnly)
+    }
+
+    function Dm(EE) {
+      return !Om(EE, IE.b.HiddenByDefault) && void 0
+    }
+
+    function qm(EE, mE, XE, uE) {
+      var OE;
+      const pE = null !== (OE = WE(EE)) && void 0 !== OE ? OE : 0;
+      return 0 !== (pE & IE.b.DisabledInPublicLobbies) && mE || 0 !== (pE & IE.b.DisabledInProduction) && !0 || !XE || !uE && 0 !== (pE & IE.b.DevOnly)
+    }
+    let Cm = null;
+
+    function Im() {
+      if (null === Cm) {
+        const EE = UE.split(IE.m),
+          mE = new Map,
+          XE = new IE.n(lE);
+        let uE = 0,
+          OE = 0;
+        for (; !XE.done;) {
+          uE += (0, IE.z)(XE.next());
+          const pE = XE.next();
+          mE.set(uE, Object.freeze(EE.slice(OE, OE + pE))), OE += pE
         }
-        this.mask = rk, this.applyMask(rk), this.drawFormatBits(rk)
+        Cm = mE
       }
-      size;
-      mask;
-      modules = [];
-      types = [];
-      getModule(kk, Rk) {
-        return kk >= 0 && kk < this.size && Rk >= 0 && Rk < this.size && this.modules[Rk][kk]
-      }
-      drawFunctionPatterns() {
-        for (let jk = 0; jk < this.size; jk++) this.setFunctionModule(6, jk, jk % 2 === 0, rk.Timing), this.setFunctionModule(jk, 6, jk % 2 === 0, rk.Timing);
-        this.drawFinderPattern(3, 3), this.drawFinderPattern(this.size - 4, 3), this.drawFinderPattern(3, this.size - 4);
-        const kk = this.getAlignmentPatternPositions(),
-          Rk = kk.length;
-        for (let jk = 0; jk < Rk; jk++)
-          for (let rk = 0; rk < Rk; rk++) 0 === jk && 0 === rk || 0 === jk && rk === Rk - 1 || jk === Rk - 1 && 0 === rk || this.drawAlignmentPattern(kk[jk], kk[rk]);
-        this.drawFormatBits(0), this.drawVersion()
-      }
-      drawFormatBits(kk) {
-        const Rk = this.ecc[1] << 3 | kk;
-        let jk = Rk;
-        for (let Yk = 0; Yk < 10; Yk++) jk = jk << 1 ^ 1335 * (jk >>> 9);
-        const rk = 21522 ^ (Rk << 10 | jk);
-        for (let Yk = 0; Yk <= 5; Yk++) this.setFunctionModule(8, Yk, bk(rk, Yk));
-        this.setFunctionModule(8, 7, bk(rk, 6)), this.setFunctionModule(8, 8, bk(rk, 7)), this.setFunctionModule(7, 8, bk(rk, 8));
-        for (let Yk = 9; Yk < 15; Yk++) this.setFunctionModule(14 - Yk, 8, bk(rk, Yk));
-        for (let Yk = 0; Yk < 8; Yk++) this.setFunctionModule(this.size - 1 - Yk, 8, bk(rk, Yk));
-        for (let Yk = 8; Yk < 15; Yk++) this.setFunctionModule(8, this.size - 15 + Yk, bk(rk, Yk));
-        this.setFunctionModule(8, this.size - 8, !0)
-      }
-      drawVersion() {
-        if (this.version < 7) return;
-        let kk = this.version;
-        for (let jk = 0; jk < 12; jk++) kk = kk << 1 ^ 7973 * (kk >>> 11);
-        const Rk = this.version << 12 | kk;
-        for (let jk = 0; jk < 18; jk++) {
-          const kk = bk(Rk, jk),
-            rk = this.size - 11 + jk % 3,
-            Yk = Math.floor(jk / 3);
-          this.setFunctionModule(rk, Yk, kk), this.setFunctionModule(Yk, rk, kk)
-        }
-      }
-      drawFinderPattern(kk, Rk) {
-        for (let jk = -4; jk <= 4; jk++)
-          for (let Yk = -4; Yk <= 4; Yk++) {
-            const Qk = Math.max(Math.abs(Yk), Math.abs(jk)),
-              wk = kk + Yk,
-              Tk = Rk + jk;
-            wk >= 0 && wk < this.size && Tk >= 0 && Tk < this.size && this.setFunctionModule(wk, Tk, 2 !== Qk && 4 !== Qk, rk.Position)
-          }
-      }
-      drawAlignmentPattern(kk, Rk) {
-        for (let jk = -2; jk <= 2; jk++)
-          for (let Yk = -2; Yk <= 2; Yk++) this.setFunctionModule(kk + Yk, Rk + jk, 1 !== Math.max(Math.abs(Yk), Math.abs(jk)), rk.Alignment)
-      }
-      setFunctionModule(kk, Rk, jk) {
-        let Yk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : rk.Function;
-        this.modules[Rk][kk] = jk, this.types[Rk][kk] = Yk
-      }
-      addEccAndInterleave(kk) {
-        const Rk = this.version,
-          jk = this.ecc;
-        if (kk.length !== Zk(Rk, jk)) throw new RangeError("Invalid argument");
-        const rk = Gk[jk[0]][Rk],
-          Yk = Ek[jk[0]][Rk],
-          Qk = Math.floor(Hk(Rk) / 8),
-          wk = rk - Qk % rk,
-          Tk = Math.floor(Qk / rk),
-          ck = [],
-          yk = function(kk) {
-            if (kk < 1 || kk > 255) throw new RangeError("Degree out of range");
-            const Rk = [];
-            for (let rk = 0; rk < kk - 1; rk++) Rk.push(0);
-            Rk.push(1);
-            let jk = 1;
-            for (let rk = 0; rk < kk; rk++) {
-              for (let kk = 0; kk < Rk.length; kk++) Rk[kk] = Xk(Rk[kk], jk), kk + 1 < Rk.length && (Rk[kk] ^= Rk[kk + 1]);
-              jk = Xk(jk, 2)
-            }
-            return Rk
-          }(Yk);
-        for (let Ak = 0, Ck = 0; Ak < rk; Ak++) {
-          const Rk = kk.slice(Ck, Ck + Tk - Yk + (Ak < wk ? 0 : 1));
-          Ck += Rk.length;
-          const jk = tk(Rk, yk);
-          Ak < wk && Rk.push(0), ck.push(Rk.concat(jk))
-        }
-        const Uk = [];
-        for (let Ak = 0; Ak < ck[0].length; Ak++) ck.forEach(((kk, Rk) => {
-          (Ak !== Tk - Yk || Rk >= wk) && Uk.push(kk[Ak])
-        }));
-        return Uk
-      }
-      drawCodewords(kk) {
-        if (kk.length !== Math.floor(Hk(this.version) / 8)) throw new RangeError("Invalid argument");
-        let Rk = 0;
-        for (let jk = this.size - 1; jk >= 1; jk -= 2) {
-          6 === jk && (jk = 5);
-          for (let rk = 0; rk < this.size; rk++)
-            for (let Yk = 0; Yk < 2; Yk++) {
-              const Qk = jk - Yk,
-                wk = 0 === (jk + 1 & 2) ? this.size - 1 - rk : rk;
-              !this.types[wk][Qk] && Rk < 8 * kk.length && (this.modules[wk][Qk] = bk(kk[Rk >>> 3], 7 - (7 & Rk)), Rk++)
-            }
-        }
-      }
-      applyMask(kk) {
-        if (kk < 0 || kk > 7) throw new RangeError("Mask value out of range");
-        for (let Rk = 0; Rk < this.size; Rk++)
-          for (let jk = 0; jk < this.size; jk++) {
-            let rk;
-            switch (kk) {
-              case 0:
-                rk = (jk + Rk) % 2 === 0;
-                break;
-              case 1:
-                rk = Rk % 2 === 0;
-                break;
-              case 2:
-                rk = jk % 3 === 0;
-                break;
-              case 3:
-                rk = (jk + Rk) % 3 === 0;
-                break;
-              case 4:
-                rk = (Math.floor(jk / 3) + Math.floor(Rk / 2)) % 2 === 0;
-                break;
-              case 5:
-                rk = jk * Rk % 2 + jk * Rk % 3 === 0;
-                break;
-              case 6:
-                rk = (jk * Rk % 2 + jk * Rk % 3) % 2 === 0;
-                break;
-              case 7:
-                rk = ((jk + Rk) % 2 + jk * Rk % 3) % 2 === 0;
-                break;
-              default:
-                throw new Error("Unreachable")
-            }!this.types[Rk][jk] && rk && (this.modules[Rk][jk] = !this.modules[Rk][jk])
-          }
-      }
-      getPenaltyScore() {
-        let kk = 0;
-        for (let rk = 0; rk < this.size; rk++) {
-          let Rk = !1,
-            jk = 0;
-          const Yk = [0, 0, 0, 0, 0, 0, 0];
-          for (let Qk = 0; Qk < this.size; Qk++) this.modules[rk][Qk] === Rk ? (jk++, 5 === jk ? kk += 3 : jk > 5 && kk++) : (this.finderPenaltyAddHistory(jk, Yk), Rk || (kk += 40 * this.finderPenaltyCountPatterns(Yk)), Rk = this.modules[rk][Qk], jk = 1);
-          kk += 40 * this.finderPenaltyTerminateAndCount(Rk, jk, Yk)
-        }
-        for (let rk = 0; rk < this.size; rk++) {
-          let Rk = !1,
-            jk = 0;
-          const Yk = [0, 0, 0, 0, 0, 0, 0];
-          for (let Qk = 0; Qk < this.size; Qk++) this.modules[Qk][rk] === Rk ? (jk++, 5 === jk ? kk += 3 : jk > 5 && kk++) : (this.finderPenaltyAddHistory(jk, Yk), Rk || (kk += 40 * this.finderPenaltyCountPatterns(Yk)), Rk = this.modules[Qk][rk], jk = 1);
-          kk += 40 * this.finderPenaltyTerminateAndCount(Rk, jk, Yk)
-        }
-        for (let rk = 0; rk < this.size - 1; rk++)
-          for (let Rk = 0; Rk < this.size - 1; Rk++) {
-            const jk = this.modules[rk][Rk];
-            jk === this.modules[rk][Rk + 1] && jk === this.modules[rk + 1][Rk] && jk === this.modules[rk + 1][Rk + 1] && (kk += 3)
-          }
-        let Rk = 0;
-        for (const rk of this.modules) Rk = rk.reduce(((kk, Rk) => kk + (Rk ? 1 : 0)), Rk);
-        const jk = this.size * this.size;
-        return kk += 10 * (Math.ceil(Math.abs(20 * Rk - 10 * jk) / jk) - 1), kk
-      }
-      getAlignmentPatternPositions() {
-        if (1 === this.version) return [];
-        {
-          const kk = Math.floor(this.version / 7) + 2,
-            Rk = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * kk - 2)),
-            jk = [6];
-          for (let rk = this.size - 7; jk.length < kk; rk -= Rk) jk.splice(1, 0, rk);
-          return jk
-        }
-      }
-      finderPenaltyCountPatterns(kk) {
-        const Rk = kk[1],
-          jk = Rk > 0 && kk[2] === Rk && kk[3] === 3 * Rk && kk[4] === Rk && kk[5] === Rk;
-        return (jk && kk[0] >= 4 * Rk && kk[6] >= Rk ? 1 : 0) + (jk && kk[6] >= 4 * Rk && kk[0] >= Rk ? 1 : 0)
-      }
-      finderPenaltyTerminateAndCount(kk, Rk, jk) {
-        return kk && (this.finderPenaltyAddHistory(Rk, jk), Rk = 0), Rk += this.size, this.finderPenaltyAddHistory(Rk, jk), this.finderPenaltyCountPatterns(jk)
-      }
-      finderPenaltyAddHistory(kk, Rk) {
-        0 === Rk[0] && (kk += this.size), Rk.pop(), Rk.unshift(kk)
-      }
-    }
-
-    function Dk(kk, Rk, jk) {
-      if (Rk < 0 || Rk > 31 || kk >>> Rk !== 0) throw new RangeError("Value out of range");
-      for (let rk = Rk - 1; rk >= 0; rk--) jk.push(kk >>> rk & 1)
-    }
-
-    function bk(kk, Rk) {
-      return 0 !== (kk >>> Rk & 1)
-    }
-    class Bk {
-      constructor(kk, Rk, jk) {
-        if (this.mode = kk, this.numChars = Rk, this.bitData = jk, Rk < 0) throw new RangeError("Invalid argument");
-        this.bitData = jk.slice()
-      }
-      getData() {
-        return this.bitData.slice()
-      }
-    }
-    const Ik = [1, 10, 12, 14],
-      dk = [2, 9, 11, 13],
-      lk = [4, 8, 16, 16];
-
-    function Sk(kk, Rk) {
-      return kk[Math.floor((Rk + 7) / 17) + 1]
-    }
-
-    function qk(kk) {
-      const Rk = [];
-      for (const jk of kk) Dk(jk, 8, Rk);
-      return new Bk(lk, kk.length, Rk)
-    }
-
-    function nk(kk) {
-      if (!ak(kk)) throw new RangeError("String contains non-numeric characters");
-      const Rk = [];
-      for (let jk = 0; jk < kk.length;) {
-        const rk = Math.min(kk.length - jk, 3);
-        Dk(Number.parseInt(kk.substring(jk, jk + rk), 10), 3 * rk + 1, Rk), jk += rk
-      }
-      return new Bk(Ik, kk.length, Rk)
-    }
-
-    function Kk(kk) {
-      if (!pk(kk)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
-      const Rk = [];
-      let jk;
-      for (jk = 0; jk + 2 <= kk.length; jk += 2) {
-        let rk = 45 * Uk.indexOf(kk.charAt(jk));
-        rk += Uk.indexOf(kk.charAt(jk + 1)), Dk(rk, 11, Rk)
-      }
-      return jk < kk.length && Dk(Uk.indexOf(kk.charAt(jk)), 6, Rk), new Bk(dk, kk.length, Rk)
-    }
-
-    function ak(kk) {
-      return ck.test(kk)
-    }
-
-    function pk(kk) {
-      return yk.test(kk)
-    }
-
-    function zk(kk, Rk) {
-      let jk = 0;
-      for (const rk of kk) {
-        const kk = Sk(rk.mode, Rk);
-        if (rk.numChars >= 1 << kk) return Number.POSITIVE_INFINITY;
-        jk += 4 + kk + rk.bitData.length
-      }
-      return jk
-    }
-
-    function Fk(kk) {
-      kk = encodeURI(kk);
-      const Rk = [];
-      for (let jk = 0; jk < kk.length; jk++) "%" !== kk.charAt(jk) ? Rk.push(kk.charCodeAt(jk)) : (Rk.push(Number.parseInt(kk.substring(jk + 1, jk + 3), 16)), jk += 2);
-      return Rk
-    }
-
-    function Hk(kk) {
-      if (kk < Ak || kk > Ck) throw new RangeError("Version number out of range");
-      let Rk = (16 * kk + 128) * kk + 64;
-      if (kk >= 2) {
-        const jk = Math.floor(kk / 7) + 2;
-        Rk -= (25 * jk - 10) * jk - 55, kk >= 7 && (Rk -= 36)
-      }
-      return Rk
-    }
-
-    function Zk(kk, Rk) {
-      return Math.floor(Hk(kk) / 8) - Ek[Rk[0]][kk] * Gk[Rk[0]][kk]
-    }
-
-    function tk(kk, Rk) {
-      const jk = Rk.map((kk => 0));
-      for (const rk of kk) {
-        const kk = rk ^ jk.shift();
-        jk.push(0), Rk.forEach(((Rk, rk) => jk[rk] ^= Xk(Rk, kk)))
-      }
-      return jk
-    }
-
-    function Xk(kk, Rk) {
-      if (kk >>> 8 !== 0 || Rk >>> 8 !== 0) throw new RangeError("Byte out of range");
-      let jk = 0;
-      for (let rk = 7; rk >= 0; rk--) jk = jk << 1 ^ 285 * (jk >>> 7), jk ^= (Rk >>> rk & 1) * kk;
-      return jk
-    }
-
-    function xk(kk, Rk) {
-      const {
-        ecc: jk = "L",
-        boostEcc: ck = !1,
-        minVersion: yk = 1,
-        maxVersion: Uk = 40,
-        maskPattern: Ek = -1,
-        border: Gk = 1
-      } = Rk || {}, bk = "string" === typeof kk ? "" === (Bk = kk) ? [] : ak(Bk) ? [nk(Bk)] : pk(Bk) ? [Kk(Bk)] : [qk(Fk(Bk))] : Array.isArray(kk) ? [qk(kk)] : void 0;
-      var Bk;
-      if (!bk) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof kk);
-      const Ik = function(kk, Rk) {
-          let jk, rk, Tk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            ck = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
-            yk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-            Uk = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-          if (!(Ak <= Tk && Tk <= ck && ck <= Ck) || yk < -1 || yk > 7) throw new RangeError("Invalid value");
-          for (jk = Tk;; jk++) {
-            const Yk = 8 * Zk(jk, Rk),
-              Qk = zk(kk, jk);
-            if (Qk <= Yk) {
-              rk = Qk;
-              break
-            }
-            if (jk >= ck) throw new RangeError("Data too long")
-          }
-          for (const Ak of [Yk, Qk, wk]) Uk && rk <= 8 * Zk(jk, Ak) && (Rk = Ak);
-          const Ek = [];
-          for (const Yk of kk) {
-            Dk(Yk.mode[0], 4, Ek), Dk(Yk.numChars, Sk(Yk.mode, jk), Ek);
-            for (const kk of Yk.getData()) Ek.push(kk)
-          }
-          const Gk = 8 * Zk(jk, Rk);
-          Dk(0, Math.min(4, Gk - Ek.length), Ek), Dk(0, (8 - Ek.length % 8) % 8, Ek);
-          for (let Yk = 236; Ek.length < Gk; Yk ^= 253) Dk(Yk, 8, Ek);
-          const bk = Array.from({
-            length: Math.ceil(Ek.length / 8)
-          }, (() => 0));
-          return Ek.forEach(((kk, Rk) => bk[Rk >>> 3] |= kk << 7 - (7 & Rk))), new Lk(jk, Rk, bk, yk)
-        }(bk, Tk[jk], yk, Uk, Ek, ck),
-        dk = function(kk) {
-          let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-          if (!Rk) return kk;
-          const {
-            size: jk
-          } = kk, Yk = jk + 2 * Rk;
-          kk.size = Yk, kk.data.forEach((kk => {
-            for (let jk = 0; jk < Rk; jk++) kk.unshift(!1), kk.push(!1)
-          }));
-          for (let rk = 0; rk < Rk; rk++) kk.data.unshift(Array.from({
-            length: Yk
-          }, (kk => !1))), kk.data.push(Array.from({
-            length: Yk
-          }, (kk => !1)));
-          const Qk = rk.Border;
-          kk.types.forEach((kk => {
-            for (let jk = 0; jk < Rk; jk++) kk.unshift(Qk), kk.push(Qk)
-          }));
-          for (let rk = 0; rk < Rk; rk++) kk.types.unshift(Array.from({
-            length: Yk
-          }, (kk => Qk))), kk.types.push(Array.from({
-            length: Yk
-          }, (kk => Qk)));
-          return kk
-        }({
-          version: Ik.version,
-          maskPattern: Ik.mask,
-          size: Ik.size,
-          data: Ik.modules,
-          types: Ik.types
-        }, Gk);
-      return Rk?.invert && (dk.data = dk.data.map((kk => kk.map((kk => !kk))))), Rk?.onEncoded?.(dk), dk
+      return Cm
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

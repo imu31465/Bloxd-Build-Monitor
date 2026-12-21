@@ -1,96 +1,185 @@
 export const id = 160;
-export const ids = [160, 730];
+export const ids = [160];
 export const modules = {
-  8001: (kk, Rk, jk) => {
-    var rk = jk(8010);
-
-    function Yk() {}
-
-    function Qk() {}
-    Qk.resetWarningCache = Yk, kk.exports = function() {
-      function kk(kk, Rk, jk, Yk, Qk, wk) {
-        if (wk !== rk) {
-          var Tk = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw Tk.name = "Invariant Violation", Tk
-        }
-      }
-
-      function Rk() {
-        return kk
-      }
-      kk.isRequired = kk;
-      var jk = {
-        array: kk,
-        bigint: kk,
-        bool: kk,
-        func: kk,
-        number: kk,
-        object: kk,
-        string: kk,
-        symbol: kk,
-        any: kk,
-        arrayOf: Rk,
-        element: kk,
-        elementType: kk,
-        instanceOf: Rk,
-        node: kk,
-        objectOf: Rk,
-        oneOf: Rk,
-        oneOfType: Rk,
-        shape: Rk,
-        exact: Rk,
-        checkPropTypes: Qk,
-        resetWarningCache: Yk
-      };
-      return jk.PropTypes = jk, jk
-    }
-  },
-  7994: (kk, Rk, jk) => {
-    kk.exports = jk(8001)()
-  },
-  8010: kk => {
-    kk.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
-  },
-  10086: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      default: () => Uk
+  9548: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => uE
     });
-    var rk = jk(2034),
-      Yk = jk(6591),
-      Qk = jk(1528),
-      wk = jk(10088),
-      Tk = jk(10068),
-      ck = jk(7887),
-      yk = jk(1413);
-
-    function Uk() {
-      const {
-        t: kk
-      } = (0, Qk.D)(), Rk = (0, rk.useNavigatePreserveSearch)();
-      return (0, Tk.e)(), (0, yk.jsxs)("div", {
-        className: "ShaderPackPublishPage AnimFadeIn",
-        children: [(0, yk.jsx)("div", {
-          className: "ShaderPackPublishBack",
-          children: (0, yk.jsx)(Yk.b, {
-            onClick: () => {
-              Rk(ck.X)
-            },
-            children: kk("shaderPackListing:backToPacks")
-          })
-        }), (0, yk.jsx)("h1", {
-          className: "ShaderPackPublishTitle",
-          children: kk("shaderPackListing:publishTitle")
-        }), (0, yk.jsx)(wk.ShaderPackPublishForm, {
-          existing: null,
-          onPublished: kk => {
-            Rk((0, ck.$)(kk.packId), {
-              replace: !0
-            })
-          }
-        })]
-      })
+    const uE = {
+      canChange: !0,
+      blockReach: 6,
+      ezBridging: !0,
+      ezBridgingGrowMs: null,
+      ezTowering: !0,
+      ezToweringGrowMs: null,
+      speedMultiplier: 1,
+      crouchingSpeed: 2,
+      walkingSpeed: 4,
+      runningSpeed: 7,
+      jumpAmount: 8,
+      airJumpCount: 0,
+      jumpHoldThrust: null,
+      bunnyhopMaxMultiplier: 1.3,
+      music: null,
+      musicVolumeLevel: .6,
+      skyBox: "default",
+      minChunkAddDist: [2, 2],
+      showPlayersInUnloadedChunks: !1,
+      useInventory: !0,
+      useFullInventory: !0,
+      inventoryColourOverride: null,
+      highlightedHotbarSlots: [],
+      canCraft: !0,
+      canFish: !0,
+      canPickUpItems: !0,
+      predictDroppedItems: !1,
+      playerZoom: 0,
+      zoomOutDistance: 3,
+      maxPlayerZoom: 15,
+      holdThirdPerson: !1,
+      currencyAmounts: null,
+      shopInfo: null,
+      seasonPassLiveXp: null,
+      lobbyManage: null,
+      lobbyLeaderboardInfo: {
+        name: {
+          displayName: "Name",
+          sortPriority: 0
+        }
+      },
+      canCustomiseChar: !0,
+      defaultBlock: "Block of Gold",
+      cantChangeError: "You cannot modify this block",
+      cantBreakError: null,
+      cantBuildError: null,
+      touchscreenActionButton: null,
+      strictFluidBuckets: !0,
+      strictLavaBuckets: !1,
+      preserveProtectedFluidSources: !1,
+      fillBrokenBlocksWithWater: !1,
+      fluidFlow: !1,
+      canUseZoomKey: !0,
+      canAltAction: !0,
+      canSeeNametagsThroughWalls: !0,
+      showBasicMovementControls: !0,
+      survivalOnboarding: null,
+      middleTextTop: "",
+      middleTextUpper: "",
+      middleTextLower: "",
+      headerChips: [],
+      customVariationTitle: "",
+      RightInfoText: "",
+      crosshairText: "",
+      numClosestPlayersVisible: null,
+      showProgressBar: !1,
+      showKillfeed: !0,
+      showChatBubbles: !1,
+      dialogue: null,
+      chatChannels: null,
+      creative: !1,
+      flySpeedMultiplier: 1.5,
+      canPickBlocks: !0,
+      compassTarget: [0, 0, 0],
+      ttbMultiplier: 1,
+      inventoryItemsMoveable: !0,
+      invincible: !1,
+      maxShield: 100,
+      initialShield: 0,
+      maxHealth: 100,
+      initialHealth: 100,
+      healthRegenAmount: .05,
+      healthRegenInterval: 4e3,
+      healthRegenStartAfter: 5e3,
+      effectDamageDuration: 8e3,
+      effectSpeedDuration: 8e3,
+      effectDamageReductionDuration: 13e3,
+      effectHealthRegenDuration: 5e3,
+      potionEffectDuration: 12e3,
+      splashPotionEffectDuration: 8e3,
+      arrowPotionEffectDuration: 6e3,
+      cameraTint: null,
+      fogChunkDistanceOverride: null,
+      fogBlockDistanceOverride: null,
+      fogColourOverride: null,
+      fogOnSkybox: !1,
+      secsToRespawn: 5,
+      usePlayAgainButton: !1,
+      postMatchReport: null,
+      postMatchLobby: null,
+      matchReplay: null,
+      autoRespawn: !1,
+      respawnButtonText: "general:respawn",
+      useRespawnButton: !0,
+      killstreakDuration: 2e8,
+      dealingDamageMultiplier: 1,
+      dealingDamageHeadMultiplier: 1.75,
+      dealingDamageLegMultiplier: 1,
+      dealingDamageDefaultMultiplier: 1,
+      gunshotOrigin: "default",
+      receivingDamageMultiplier: 1,
+      isReceivingDamageCooldownGlobal: !0,
+      horizontalKnockbackMultiplier: 1,
+      verticalKnockbackMultiplier: 1,
+      stompDamageMultiplier: 0,
+      stompDamageRadius: 0,
+      crouchMobDetectionRadiusMultiplier: 2,
+      droppedItemScale: 1,
+      movementBasedFovScale: 1,
+      airFrictionScale: 1,
+      groundFrictionScale: 1,
+      airAccScale: 1,
+      airMomentumConservation: !1,
+      airKeepsSurfaceVelocity: !1,
+      gravityMultiplier: 1,
+      bounciness: 0,
+      canClimbWalls: !1,
+      canCrouch: !0,
+      fallDamage: !1,
+      canEditCode: !1,
+      canUseDevCreativeItems: !1,
+      auraPerLevel: 100,
+      maxAuraLevel: 0,
+      proximityFadeDistance: .625,
+      proximityFadeMinOpacity: .5,
+      forcedCameraDirection: null,
+      forcedCameraDirectionTransitionMs: 0,
+      cameraRoll: 0,
+      cameraRollTransitionMs: 0,
+      cameraRotationOffset: [0, 0, 0],
+      cameraPositionOffset: [0, 0, 0],
+      gameCamera: {
+        mode: "default"
+      },
+      spectatingPlayer: null,
+      lightingOverride: null,
+      skyLightColourOverride: null,
+      ambientLightColourOverride: null,
+      visionMinLightColour: null,
+      heldLightColourOverride: null,
+      heldLightRangeOverride: null,
+      heldLightConeAngleOverride: null,
+      dayNightSunOpacity: null,
+      dayNightMoonOpacity: null,
+      dayNightStarOpacity: null,
+      hideCoordinates: !1,
+      canRecordReplays: !0,
+      groundArrowPath: null,
+      _aura: 0,
+      _shield: 0,
+      _health: null,
+      _tasks: null,
+      _availableLeaderboards: null,
+      _shopVersion: XE(2663).c,
+      _canSeeWorldCode: !1,
+      _pendingSpawn: null,
+      _totalMaxHealth: null,
+      _ignoreBasicBoards: !0,
+      _spectatorHud: null,
+      _spectatorItems: null,
+      _spectatorSwitch: null,
+      customButtons: null
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

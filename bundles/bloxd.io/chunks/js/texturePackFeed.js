@@ -1,30 +1,30 @@
-export const id = 81;
-export const ids = [81];
+export const id = 77;
+export const ids = [77];
 export const modules = {
-  56348: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      startPageTexturePackFeed: () => wk
+  54835: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      startPageTexturePackFeed: () => lE
     });
-    var rk = jk(1543),
-      Yk = jk(39),
-      Qk = jk(56343);
+    var uE = XE(1547),
+      OE = XE(51),
+      pE = XE(54824);
 
-    function wk(kk, Rk) {
-      const jk = new Qk.d({
-        store: Yk.g,
-        warn: kk,
-        oneShot: Rk,
-        fetchLatest: async kk => {
-          const Rk = await fetch(`${rk.clientSideServerUrls.texturePackUrl}/${kk}.json`, {
+    function lE(EE, mE) {
+      const XE = new pE.e({
+        store: OE.e,
+        warn: EE,
+        oneShot: mE,
+        fetchLatest: async EE => {
+          const mE = await fetch(`${uE.clientSideServerUrls.texturePackUrl}/${EE}.json`, {
             cache: "reload"
           });
-          if (!Rk.ok) throw new Error(`fetching texture pack ${kk} answered HTTP ${Rk.status}`);
-          return await Rk.json()
+          if (!mE.ok) throw new Error(`fetching texture pack ${EE} answered HTTP ${mE.status}`);
+          return await mE.json()
         }
       });
-      return (0, Qk.e)(jk), jk
+      return (0, pE.g)(XE), XE
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

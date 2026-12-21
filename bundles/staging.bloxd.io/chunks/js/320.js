@@ -1,950 +1,776 @@
 export const id = 320;
 export const ids = [320];
 export const modules = {
-  44357: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      c: () => Tk
+  42859: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      default: () => kE
     });
-    var rk = jk(38647),
-      Yk = jk(2627),
-      Qk = jk(5119);
-    const wk = 1e3;
+    XE(9537);
+    var uE = XE(86),
+      OE = XE(42865),
+      pE = XE(43151),
+      lE = XE(43273),
+      UE = XE(43296),
+      DE = XE(43302),
+      qE = XE(43391),
+      CE = XE(43396),
+      IE = XE(43404),
+      cE = XE(43438),
+      LE = (XE(43445), XE(441)),
+      ME = XE(939),
+      eE = XE(1530),
+      AE = XE(25),
+      PE = XE(5680),
+      oE = XE(1991),
+      JE = XE(1897),
+      TE = XE(9533),
+      yE = XE(9541),
+      bE = XE(43452),
+      HE = XE(41986),
+      hE = XE(1412);
+    const jE = 1.2,
+      zE = .2,
+      QE = new Set(["Escape", "KeyG"]),
+      SE = {
+        ArrowLeft: -1,
+        ArrowRight: 1
+      },
+      iE = "ArrowUp",
+      sE = new Set([...Object.keys(SE), iE, "ArrowDown"]),
+      RE = 32,
+      BE = 1,
+      fE = 10,
+      KE = "F4",
+      gE = "Period",
+      WE = Math.PI / 2 - .001,
+      xE = Math.PI / 6,
+      NE = Math.PI / 6,
+      FE = 1.08,
+      wE = [{
+        name: "X",
+        direction: [1, 0, 0],
+        colour: "#e5534b"
+      }, {
+        name: "Y",
+        direction: [0, 1, 0],
+        colour: "#57ab5a"
+      }, {
+        name: "Z",
+        direction: [0, 0, 1],
+        colour: "#539bf5"
+      }],
+      GE = 24,
+      vE = 7,
+      nE = 4,
+      VE = .01,
+      YE = 4;
 
-    function Tk(kk) {
-      let Rk;
-      const jk = () => {
-          clearTimeout(Rk);
-          const kk = (0, Qk.s)(),
-            jk = (0, rk.j)(kk);
-          null !== jk && (Rk = setTimeout(Tk, Math.min(jk - kk + wk, Yk.b)))
-        },
-        Tk = () => {
-          kk(), jk()
-        },
-        ck = (0, Qk.o)(Tk);
-      return jk(), () => {
-        clearTimeout(Rk), ck()
-      }
-    }
-  },
-  44351: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      d: () => Qk,
-      f: () => wk,
-      i: () => Yk
-    });
-    var rk = jk(41436);
-
-    function Yk(kk) {
-      const Rk = new Map;
-      for (const rk of kk) {
-        var jk;
-        if (rk) Rk.set(rk.currency, (null !== (jk = Rk.get(rk.currency)) && void 0 !== jk ? jk : 0) + rk.amount)
-      }
-      return [...Rk].map((kk => {
-        let [Rk, jk] = kk;
-        return {
-          currency: Rk,
-          amount: jk
-        }
-      }))
-    }
-
-    function Qk(kk) {
-      let Rk = 0;
-      for (const jk of kk.achClaims) Rk += jk.achXp;
-      return {
-        keys: kk.achClaims.map((kk => {
-          let {
-            achKey: Rk
-          } = kk;
-          return Rk
-        })),
-        xp: Rk,
-        rewards: Yk(kk.achClaims.map((kk => {
-          let {
-            achReward: Rk
-          } = kk;
-          return Rk && {
-            currency: Rk.achCurrency,
-            amount: Rk.achAmount
+    function kE(EE) {
+      let {
+        heatmap: mE,
+        scale: XE,
+        fullyOpaqueFrom: BE,
+        bounds: xE,
+        fitBounds: NE,
+        schematic: FE,
+        controls: wE,
+        onStepTime: GE,
+        onShowAllTime: vE,
+        onTogglePlaying: nE,
+        getReadout: YE = null
+      } = EE;
+      const {
+        t: kE
+      } = (0, eE.F)(), {
+        clientEscMenuOptions: pm
+      } = (0, AE.m)(["clientEscMenuOptions"]), Dm = (0, uE.useRef)(null), qm = (0, uE.useRef)(null), Cm = (0, uE.useRef)(null), Im = (0, PE.d)(Dm), [cm, Lm] = (0, uE.useState)(!1), [Mm, em] = (0, uE.useState)(!1), [Am, Pm] = (0, uE.useState)(!0), om = (0, uE.useRef)(!1), [Jm, Tm] = (0, uE.useState)(!1), ym = Mm || !Am && Jm, [bm, Hm] = (0, uE.useState)(!1), [hm, jm] = (0, uE.useState)(!0), [zm, Qm] = (0, uE.useState)(null), Sm = xE.min, [im, sm] = (0, uE.useState)(Sm);
+      im[0] === Sm[0] && im[1] === Sm[1] && im[2] === Sm[2] || (sm(Sm), null !== zm && Qm({
+        ...zm,
+        position: lm(zm.position, lm(im, Um(Sm, -1)))
+      }));
+      const Rm = (0, uE.useMemo)((() => function(EE) {
+          return [EE.max[0] - EE.min[0] + 1, EE.max[1] - EE.min[1] + 1, EE.max[2] - EE.min[2] + 1]
+        }(xE)), [xE]),
+        Bm = (0, uE.useMemo)((() => function(EE, mE) {
+          const XE = [],
+            uE = [];
+          for (const [OE, pE] of Object.entries(EE.frequencies)) {
+            const EE = Number(OE);
+            for (const [OE, lE] of Object.entries(pE)) {
+              const pE = Number(OE);
+              for (const [OE, UE] of Object.entries(lE)) UE <= 0 || (XE.push(EE - mE[0], pE - mE[1], Number(OE) - mE[2]), uE.push(UE))
+            }
           }
-        }))),
-        newLevel: rk.e ? kk.achNewLevel : null
-      }
-    }
-
-    function wk(kk, Rk) {
-      const jk = [kk.newLevel, Rk.newLevel].filter((kk => null !== kk));
-      return {
-        keys: [...kk.keys, ...Rk.keys],
-        xp: kk.xp + Rk.xp,
-        rewards: Yk([...kk.rewards, ...Rk.rewards]),
-        newLevel: 0 === jk.length ? null : Math.max(...jk)
-      }
-    }
-  },
-  44318: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      d: () => Dk
-    });
-    var rk = jk(4484),
-      Yk = jk(4490),
-      Qk = jk(38636),
-      wk = jk(41835),
-      Tk = jk(44326),
-      ck = jk(39237),
-      yk = jk(38647),
-      Uk = jk(41436),
-      Ak = jk(44340),
-      Ck = jk(4476);
-    class Ek {
-      constructor(kk, Rk) {
-        let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0,
-          rk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Tk.b)(Rk, "all");
-        this.record = kk, this.qA = Rk, this.isScopeUnlockable = jk, this.releaseNow = rk
-      }
-      get release() {
-        return "function" === typeof this.releaseNow ? this.releaseNow() : this.releaseNow
-      }
-      isUnlocked(kk) {
-        return Object.hasOwn(this.record.unlocks, kk)
-      }
-      isClaimed(kk) {
-        return Object.hasOwn(this.record.claims, kk)
-      }
-      isUnclaimed(kk) {
-        return this.isUnlocked(kk) && !this.isClaimed(kk) && null !== this.qA.getDefinition(kk) && this.release.isKeyShown(kk)
-      }
-      isClaimable(kk, Rk) {
-        return this.isUnclaimed(kk) && this.qA.givesClaimAt(kk, Rk)
-      }
-      getUnclaimedKeys() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        return Object.keys(this.record.unlocks).filter((Rk => {
-          var jk;
-          return this.isUnclaimed(Rk) && (null === kk || (null === (jk = (0, rk.i)(Rk)) || void 0 === jk ? void 0 : jk.scope) === kk)
-        })).sort(((kk, Rk) => this.record.unlocks[kk] - this.record.unlocks[Rk]))
-      }
-      getClaimableKeys(kk) {
-        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        return this.getUnclaimedKeys(Rk).filter((Rk => this.qA.givesClaimAt(Rk, kk)))
-      }
-      getCounter(kk, Rk) {
-        var jk;
-        return kk === Yk.V && Yk.s.includes(Rk) ? this.getDerivedCounters()[Rk] : null !== (jk = this.record.counters[(0, rk.g)(kk, Rk)]) && void 0 !== jk ? jk : 0
-      }
-      getDerivedCounters() {
-        const {
-          shown: kk
-        } = this.release;
-        let Rk = 0;
-        for (const rk in this.record.unlocks) !rk.startsWith(`${Yk.V}/`) && kk.getDefinition(rk) && Rk++;
-        const jk = kk.sets.filter((Rk => Rk !== kk.globalSet && this.isSetMastered(Rk))).length;
-        return {
-          modes_played: this.record.modesPlayed.length,
-          achievements_unlocked: Rk,
-          achievement_xp: this.getAchievementXp(),
-          games_mastered: jk
-        }
-      }
-      getShownDerivedCounters() {
-        const kk = this.getDerivedCounters(),
-          Rk = {};
-        for (const jk of Yk.s) {
-          const Qk = (0, rk.g)(Yk.V, jk);
-          this.release.isCounterShown(Qk) && (Rk[Qk] = kk[jk])
-        }
-        return Rk
-      }
-      getAchievementXp() {
-        let kk = 0;
-        for (const Rk in this.record.claims) {
-          const jk = this.qA.getDefinition(Rk);
-          jk && this.isUnlocked(Rk) && (kk += (0, Yk.S)(jk))
-        }
-        return kk
-      }
-      getPlayXp() {
-        var kk;
-        return Math.floor(null !== (kk = this.record.counters[rk.d]) && void 0 !== kk ? kk : 0) * ck.e
-      }
-      getXp() {
-        return this.getPlayXp() + this.getAchievementXp()
-      }
-      getLevel() {
-        return (0, Uk.k)(this.getXp())
-      }
-      isSetMastered(kk) {
-        const Rk = (0, Yk.T)(kk);
-        return (0, Yk.T)(kk, Number.POSITIVE_INFINITY).length > 0 && Rk.length > 0 && Rk.every((Rk => this.isUnlocked((0, rk.g)(kk.scope, Rk))))
-      }
-      applyIncrement(kk, Rk, jk, rk) {
-        const Yk = this.addToSum(kk, Rk, jk);
-        return Yk ? this.unlockReachedTargets(Yk, Rk, rk) : []
-      }
-      unlockCounterTargets(kk, Rk, jk) {
-        const rk = this.getStoredCounterSet(kk, Rk, "sum");
-        return rk ? this.unlockReachedTargets(rk, Rk, jk) : []
-      }
-      applyMax(kk, Rk, jk, rk) {
-        return this.raiseCounter(this.getStoredCounterSet(kk, Rk, "max"), kk, Rk, jk, rk)
-      }
-      seedCounter(kk, Rk, jk, rk) {
-        var Yk;
-        return this.raiseCounter(null !== (Yk = this.getStoredCounterSet(kk, Rk, "sum")) && void 0 !== Yk ? Yk : this.getStoredCounterSet(kk, Rk, "max"), kk, Rk, jk, rk)
-      }
-      raiseCounter(kk, Rk, jk, Yk, Qk) {
-        var wk;
-        if (!kk || !(Number.isSafeInteger(Yk) && Yk >= 0)) return console.warn(`Ignored achievement counter ${Rk}/${jk} raised to ${Yk}`), [];
-        const Tk = (0, rk.g)(Rk, jk);
-        return Yk <= (null !== (wk = this.record.counters[Tk]) && void 0 !== wk ? wk : 0) ? [] : (this.record.counters[Tk] = Yk, this.unlockReachedTargets(kk, jk, Qk))
-      }
-      unlock(kk, Rk, jk) {
-        return this.unlockWithoutMeta(kk, Rk, jk) ? [(0, rk.g)(kk, Rk), ...this.evaluateDerivedUnlocks(jk)] : []
-      }
-      unlockWithoutMeta(kk, Rk, jk) {
-        const Qk = (0, rk.g)(kk, Rk),
-          wk = this.qA.getDefinition(Qk);
-        return !wk || wk.progress || (0, Yk.X)(wk, 1e3 * jk) ? (console.warn(`Ignored direct unlock of achievement ${Qk}`), !1) : !(this.isUnlocked(Qk) || !this.isScopeUnlockable(kk)) && (this.record.unlocks[Qk] = jk, !0)
-      }
-      takeUnannouncedOutOfGame() {
-        const {
-          announcedOutOfGame: kk
-        } = this.record, Rk = Ck.c.filter((Rk => this.isUnlocked(Rk) && !kk.includes(Rk)));
-        return this.record.announcedOutOfGame = (0, wk.q)([...kk, ...Rk]), Rk
-      }
-      markModePlayed(kk, Rk) {
-        const jk = this.qA.getModeKey(kk);
-        return !this.record.modesPlayed.includes(jk) && this.record.modesPlayed.length < wk.e && this.record.modesPlayed.push(jk), this.evaluateDerivedUnlocks(Rk)
-      }
-      evaluateDerivedUnlocks(kk) {
-        const Rk = this.release.shown.globalSet,
-          jk = [];
-        let rk;
-        do {
-          rk = jk.length;
-          const Qk = this.getDerivedCounters();
-          for (const rk of Yk.s) Object.hasOwn(Rk.counters, rk) && jk.push(...this.unlockTargetsAt(Rk, rk, Qk[rk], kk))
-        } while (jk.length > rk);
-        return jk
-      }
-      getUnlockSteps(kk) {
-        return kk.map((kk => {
-          const Rk = this.qA.getDefinition(kk);
           return {
-            key: kk,
-            unlockedAt: this.record.unlocks[kk],
-            xp: Rk ? (0, Yk.S)(Rk) : 0
+            positions: Int32Array.from(XE),
+            values: Float64Array.from(uE),
+            count: uE.length
           }
-        }))
-      }
-      claimWithoutMeta(kk, Rk) {
-        const jk = (0, rk.i)(kk);
-        return !!(jk && this.isClaimable(kk, 1e3 * Rk) && this.isScopeUnlockable(jk.scope)) && (this.record.claims[kk] = Rk, !0)
-      }
-      getClaimSteps(kk) {
-        const Rk = kk.map((kk => this.qA.getDefinition(kk))),
-          jk = Rk.map((kk => kk ? (0, Yk.S)(kk) : 0));
-        let rk = this.getXp();
-        for (const Yk of jk) rk -= Yk;
-        let Qk = (0, Uk.k)(rk).level;
-        return kk.map(((kk, Yk) => {
-          var wk;
-          rk += jk[Yk];
-          const Tk = (0, Uk.k)(rk).level,
-            ck = Rk[Yk],
-            Ak = {
-              key: kk,
-              xp: ck ? (0, yk.f)(ck, 1e3 * (null !== (wk = this.record.claims[kk]) && void 0 !== wk ? wk : 0)) : 0,
-              newLevel: Tk > Qk ? Tk : null
-            };
-          return Qk = Tk, Ak
-        }))
-      }
-      setShowcase(kk) {
-        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-        const jk = kk.length <= wk.h && new Set(kk).size === kk.length && kk.every((kk => this.isUnlocked(kk) && null !== this.qA.getDefinition(kk) && this.release.isKeyShown(kk)));
-        return jk && (this.record.showcase = [...kk], this.record.showcaseChosenAt = Math.max(Rk, this.record.showcaseChosenAt + 1)), jk
-      }
-      unlockStoredTargets(kk, Rk) {
-        const jk = this.qA.getAchievementSet(kk);
-        return jk ? Object.keys(jk.counters).flatMap((kk => "derived" === (0, Yk.y)(jk, kk) ? [] : this.unlockReachedTargets(jk, kk, Rk))) : []
-      }
-      getStoredCounterSet(kk, Rk, jk) {
-        const rk = this.qA.getAchievementSet(kk);
-        return rk && Object.hasOwn(rk.counters, Rk) && (0, Yk.y)(rk, Rk) === jk ? rk : null
-      }
-      addToSum(kk, Rk, jk) {
-        var Yk;
-        const Qk = this.getStoredCounterSet(kk, Rk, "sum");
-        if (!Qk || !(Number.isSafeInteger(jk) && jk > 0)) return console.warn(`Ignored achievement increment of ${kk}/${Rk} by ${jk}`), null;
-        const wk = (0, rk.g)(kk, Rk);
-        return this.record.counters[wk] = (null !== (Yk = this.record.counters[wk]) && void 0 !== Yk ? Yk : 0) + jk, Qk
-      }
-      unlockReachedTargets(kk, Rk, jk) {
-        const Yk = this.unlockTargetsAt(kk, Rk, this.record.counters[(0, rk.g)(kk.scope, Rk)], jk);
-        return Yk.length > 0 ? [...Yk, ...this.evaluateDerivedUnlocks(jk)] : []
-      }
-      unlockTargetsAt(kk, Rk, jk, Qk) {
-        const wk = [];
-        if (!this.isScopeUnlockable(kk.scope)) return wk;
-        for (const Tk of (0, Yk.D)(kk, Rk)) {
-          const Rk = (0, rk.g)(kk.scope, Tk),
-            ck = kk.achievements[Tk];
-          !(0, Yk.X)(ck, 1e3 * Qk) && !this.isUnlocked(Rk) && jk >= ck.progress.target && (this.record.unlocks[Rk] = Qk, this.record.showcase = (0, Ak.d)(this.qA, Rk, this.record.showcase), wk.push(Rk))
+        }(mE, Sm)), [mE, Sm]),
+        fm = jE * pm.cameraFOV / 100,
+        Km = Im.height > 0 ? Im.width / Im.height : 1,
+        gm = (0, uE.useMemo)((() => function(EE, mE) {
+          return {
+            min: [EE.min[0] - mE[0], EE.min[1] - mE[1], EE.min[2] - mE[2]],
+            max: [EE.max[0] - mE[0] + 1, EE.max[1] - mE[1] + 1, EE.max[2] - mE[2] + 1]
+          }
+        }(NE, Sm)), [NE, Sm]),
+        Wm = Xm(gm, Km, fm),
+        xm = null !== zm && void 0 !== zm ? zm : Wm,
+        Nm = (0, uE.useRef)({
+          fittedView: Wm,
+          fieldOfView: fm,
+          mouseSensitivity: pm.mouseSensitivity,
+          canLock: Am
+        });
+      Nm.current = {
+        fittedView: Wm,
+        fieldOfView: fm,
+        mouseSensitivity: pm.mouseSensitivity,
+        canLock: Am
+      };
+      const Fm = (0, uE.useMemo)((() => {
+          if (!ym) return null;
+          const EE = (EE, XE, uE) => {
+              var OE, pE, lE;
+              return null !== (OE = null === (pE = mE.frequencies[EE + Sm[0]]) || void 0 === pE || null === (lE = pE[XE + Sm[1]]) || void 0 === lE ? void 0 : lE[uE + Sm[2]]) && void 0 !== OE ? OE : 0
+            },
+            uE = function(EE, mE, XE, uE) {
+              let OE = 0,
+                pE = 1 / 0;
+              for (const IE of [0, 1, 2]) {
+                if (0 === mE[IE]) {
+                  if (EE[IE] < 0 || EE[IE] > XE[IE]) return null;
+                  continue
+                }
+                const uE = (0 - EE[IE]) / mE[IE],
+                  lE = (XE[IE] - EE[IE]) / mE[IE];
+                OE = Math.max(OE, Math.min(uE, lE)), pE = Math.min(pE, Math.max(uE, lE))
+              }
+              if (OE > pE) return null;
+              const lE = [0, 1, 2].map((uE => Math.min(XE[uE] - 1, Math.max(0, Math.floor(EE[uE] + mE[uE] * OE))))),
+                UE = [0, 1, 2].map((EE => Math.sign(mE[EE]))),
+                DE = [0, 1, 2].map((XE => {
+                  if (0 === UE[XE]) return 1 / 0;
+                  return ((UE[XE] > 0 ? lE[XE] + 1 : lE[XE]) - EE[XE]) / mE[XE]
+                })),
+                qE = [0, 1, 2].map((EE => 0 === UE[EE] ? 1 / 0 : Math.abs(1 / mE[EE])));
+              let CE = null;
+              for (;;) {
+                const EE = uE(lE[0], lE[1], lE[2]);
+                if (EE >= 1) return lE;
+                EE > 0 && (CE = [lE[0], lE[1], lE[2]]);
+                const mE = DE[0] < DE[1] ? DE[0] < DE[2] ? 0 : 2 : DE[1] < DE[2] ? 1 : 2;
+                if (DE[mE] > pE) return CE;
+                if (lE[mE] += UE[mE], DE[mE] += qE[mE], lE[mE] < 0 || lE[mE] >= XE[mE]) return CE
+              }
+            }(xm.position, Em(xm), Rm, ((mE, uE, OE) => (0, TE.u)(EE(mE, uE, OE), XE, BE)));
+          return null === uE ? null : {
+            x: uE[0] + Sm[0],
+            y: uE[1] + Sm[1],
+            z: uE[2] + Sm[2],
+            value: EE(uE[0], uE[1], uE[2])
+          }
+        }), [ym, mE, Sm, xm, Rm, XE, BE]),
+        {
+          keyHandlers: wm
+        } = (0, yE.d)({
+          isEnabled: ym,
+          claimedKeyCodes: sE,
+          Mw: EE => {
+            Qm((mE => function(EE, mE) {
+              const XE = [Math.sin(EE.heading), 0, Math.cos(EE.heading)],
+                uE = lm(lm(Um(XE, mE.forward), Um(mm(EE.heading), mE.right)), [0, mE.up, 0]);
+              return {
+                ...EE,
+                position: lm(EE.position, uE)
+              }
+            }(null !== mE && void 0 !== mE ? mE : Nm.current.fittedView, EE)))
+          },
+          onZoomChange: Hm
+        });
+      (0, uE.useEffect)((() => {
+        const EE = qm.current;
+        if (!EE) return;
+        let mE;
+        try {
+          mE = function(EE, mE) {
+            const XE = new OE.c(EE, !0, {
+                stencil: !1
+              }, !0),
+              uE = new pE.e(XE),
+              [LE, ME, eE] = TE.T;
+            uE.clearColor = new qE.f(LE / 255, ME / 255, eE / 255, 1);
+            const AE = new lE.c("Heatmap3DCamera", CE.d.Zero(), uE);
+            AE.fov = mE, AE.minZ = .05;
+            const PE = new UE.b("Heatmap3DLight", new CE.d(.4, 1, -.6), uE);
+            PE.diffuse = qE.e.White(), PE.groundColor = qE.e.Black(), PE.specular = qE.e.Black();
+            const oE = new DE.d("Heatmap3DCellMaterial", uE);
+            oE.diffuseColor = new qE.e(.4, .4, .4), oE.emissiveColor = new qE.e(.62, .62, .62), oE.specularColor = qE.e.Black();
+            const JE = (0, IE.c)("Heatmap3DCells", {
+              size: 1
+            }, uE);
+            JE.material = oE, JE.fn = !1, JE.mV = !0, JE.isVisible = !1;
+            const yE = (0, IE.c)("Heatmap3DTranslucentCells", {
+              size: 1
+            }, uE);
+            yE.material = oE, yE.hasVertexAlpha = !0, yE.fn = !1, yE.mV = !0, yE.isVisible = !1;
+            const bE = new DE.d("Heatmap3DSchematicMaterial", uE);
+            bE.diffuseColor = new qE.e(.6, .6, .6), bE.emissiveColor = new qE.e(.4, .4, .4), bE.specularColor = qE.e.Black();
+            const HE = (0, IE.c)("Heatmap3DSchematicBlocks", {
+              size: 1
+            }, uE);
+            HE.material = bE, HE.fn = !1, HE.mV = !0, HE.isVisible = !1;
+            const hE = (0, cE.b)("Heatmap3DTarget", {
+              lines: tE([-.52, -.52, -.52], [.52, .52, .52])
+            }, uE);
+            return hE.color = new qE.e(.06, .14, .23), hE.renderingGroupId = 1, hE.fn = !1, hE.isVisible = !1, {
+              engine: XE,
+              TO: uE,
+              camera: AE,
+              cells: JE,
+              translucentCells: yE,
+              translucent: {
+                UW: new Float32Array(0),
+                colours: new Float32Array(0),
+                count: 0
+              },
+              translucentSortedFrom: null,
+              schematicBlocks: HE,
+              targetOutline: hE,
+              chunkGrid: null,
+              chunkGridCentre: null,
+              chunkGridOrigin: null,
+              targetFieldOfView: mE,
+              needsRender: !0
+            }
+          }(EE, Nm.current.fieldOfView)
+        } catch (XE) {
+          return console.error("Failed to start the 3D heatmap", XE), void Lm(!0)
         }
-        return wk
-      }
+        return Cm.current = mE, mE.engine.runRenderLoop((() => {
+          const EE = mE.camera;
+          EE.fov !== mE.targetFieldOfView && (EE.fov += (mE.targetFieldOfView - EE.fov) * (EE.fov > mE.targetFieldOfView ? .3 : .2), Math.abs(mE.targetFieldOfView - EE.fov) < 5e-4 && (EE.fov = mE.targetFieldOfView), mE.needsRender = !0), mE.needsRender && (mE.TO.render(), mE.needsRender = !mE.TO.isReady() || !mE.engine.areAllEffectsReady())
+        })), () => {
+          Cm.current = null, mE.engine.dispose()
+        }
+      }), []), (0, uE.useEffect)((() => {
+        const EE = qm.current;
+        if (!EE) return;
+        const mE = () => {
+            om.current = !1, em(document.pointerLockElement === EE)
+          },
+          XE = () => {
+            om.current && (om.current = !1, Pm(!1))
+          },
+          uE = mE => {
+            const XE = !Nm.current.canLock && document.activeElement === EE && 0 !== (1 & mE.buttons);
+            if (document.pointerLockElement !== EE && !XE) return;
+            const uE = Nm.current.mouseSensitivity * HE.e;
+            Qm((EE => function(EE, mE, XE) {
+              const uE = 2 * Math.PI;
+              return {
+                ...EE,
+                heading: ((EE.heading + mE) % uE + uE) % uE,
+                pitch: Math.max(-WE, Math.min(WE, EE.pitch + XE))
+              }
+            }(null !== EE && void 0 !== EE ? EE : Nm.current.fittedView, mE.movementX * uE, mE.movementY * uE)))
+          };
+        return document.addEventListener("pointerlockchange", mE), document.addEventListener("pointerlockerror", XE), document.addEventListener("pointermove", uE), () => {
+          document.removeEventListener("pointerlockchange", mE), document.removeEventListener("pointerlockerror", XE), document.removeEventListener("pointermove", uE), document.pointerLockElement === EE && (0, bE.d)()
+        }
+      }), []), (0, uE.useEffect)((() => {
+        const EE = Cm.current;
+        null !== EE && 0 !== Im.width && 0 !== Im.height && (EE.engine.resize(), EE.needsRender = !0)
+      }), [Im.width, Im.height]), (0, uE.useEffect)((() => {
+        const EE = Cm.current;
+        null !== EE && (EE.targetFieldOfView = fm * (bm ? zE : 1))
+      }), [fm, bm]), (0, uE.useEffect)((() => {
+        const EE = Cm.current;
+        null !== EE && function(EE, mE, XE, uE) {
+          const OE = [],
+            pE = [],
+            lE = [],
+            UE = [];
+          for (let DE = 0; DE < mE.count; DE++) {
+            const EE = mE.values[DE],
+              qE = (0, TE.u)(EE, XE, uE);
+            if (qE <= 0) continue;
+            const [CE, IE, cE] = (0, TE.o)((0, TE.I)(EE, XE)), LE = qE >= 1;
+            (LE ? OE : lE).push(mE.positions[3 * DE] + .5, mE.positions[3 * DE + 1] + .5, mE.positions[3 * DE + 2] + .5), (LE ? pE : UE).push(CE / 255, IE / 255, cE / 255, qE)
+          }
+          dE(EE.cells, Float32Array.from(OE), Float32Array.from(pE), pE.length / 4), EE.translucent = {
+            UW: Float32Array.from(lE),
+            colours: Float32Array.from(UE),
+            count: UE.length / 4
+          }, EE.translucentSortedFrom = null, aE(EE), EE.needsRender = !0
+        }(EE, Bm, XE, BE)
+      }), [Bm, XE, BE]), (0, uE.useEffect)((() => {
+        const EE = Cm.current;
+        null !== EE && function(EE, mE) {
+          EE.chunkGridOrigin = mE, EE.chunkGridCentre = null, ZE(EE)
+        }(EE, xE.min)
+      }), [xE]), (0, uE.useEffect)((() => {
+        const EE = Cm.current;
+        null !== EE && function(EE, mE, XE) {
+          const uE = [],
+            OE = [];
+          if (null !== mE) {
+            const {
+              positions: EE,
+              colours: pE,
+              count: lE
+            } = mE.surface;
+            for (let mE = 0; mE < lE; mE++) {
+              const lE = [EE[3 * mE], EE[3 * mE + 1], EE[3 * mE + 2]];
+              [0, 1, 2].every((EE => lE[EE] >= XE.min[EE] - RE && lE[EE] <= XE.max[EE] + RE)) && (uE.push(lE[0] - XE.min[0] + .5, lE[1] - XE.min[1] + .5, lE[2] - XE.min[2] + .5), OE.push(pE[3 * mE] / 255, pE[3 * mE + 1] / 255, pE[3 * mE + 2] / 255, 1))
+            }
+          }
+          dE(EE.schematicBlocks, Float32Array.from(uE), Float32Array.from(OE), OE.length / 4), EE.needsRender = !0
+        }(EE, FE, xE)
+      }), [FE, xE]), (0, uE.useEffect)((() => {
+        const EE = Cm.current;
+        null !== EE && null !== EE.chunkGrid && (EE.chunkGrid.isVisible = hm, EE.needsRender = !0)
+      }), [hm, xE]), (0, uE.useEffect)((() => {
+        const EE = Cm.current;
+        null !== EE && function(EE, mE, XE) {
+          const {
+            camera: uE
+          } = EE;
+          uE.position.set(mE.position[0], mE.position[1], mE.position[2]), uE.rotation.set(mE.pitch, mE.heading, 0);
+          const OE = (fE + 1) * ME.f.hI * Math.sqrt(3);
+          uE.maxZ = Math.max(OE, Math.hypot(...lm(mE.position, Um(Om({
+            min: [0, 0, 0],
+            max: XE
+          }), -1))) + 2 * Math.hypot(...XE)), ZE(EE), aE(EE), EE.needsRender = !0
+        }(EE, xm, Rm)
+      }), [xm, Rm]), (0, uE.useEffect)((() => {
+        const EE = Cm.current;
+        null !== EE && (EE.targetOutline.isVisible = null !== Fm, null !== Fm && EE.targetOutline.position.set(Fm.x - Sm[0] + .5, Fm.y - Sm[1] + .5, Fm.z - Sm[2] + .5), EE.needsRender = !0)
+      }), [Fm, Sm]);
+      return (0, hE.jsxs)("div", {
+        className: "StudioHeatmapMap StudioHeatmap3D",
+        ref: Dm,
+        children: [(0, hE.jsx)("canvas", {
+          className: "StudioHeatmapMapCanvas",
+          ref: qm,
+          style: {
+            width: `${Im.width}px`,
+            height: `${Im.height}px`
+          },
+          tabIndex: 0,
+          "aria-label": kE("3D heatmap"),
+          onClick: () => {
+            const EE = qm.current;
+            if (null === EE) return;
+            if (EE.focus({
+                preventScroll: !0
+              }), Mm || !Am) return;
+            const mE = EE.requestPointerLock();
+            mE instanceof Promise ? mE.catch((EE => {
+              EE instanceof DOMException && ("WrongDocumentError" === EE.name || "NotSupportedError" === EE.name) && Pm(!1)
+            })) : om.current = !0
+          },
+          ...wm,
+          onKeyDown: EE => {
+            if (ym && QE.has(EE.code)) return EE.preventDefault(), void(() => {
+              const EE = qm.current;
+              null !== EE && document.pointerLockElement === EE ? (0, bE.d)() : null === EE || void 0 === EE || EE.blur()
+            })();
+            const mE = SE[EE.code];
+            return ym && void 0 !== mE ? (EE.preventDefault(), void GE(mE)) : ym && (0, yE.b)("replayPlayPause", EE.code) && !(0, yE.b)("Zoom", EE.code) ? (EE.preventDefault(), void(EE.repeat || nE())) : ym && EE.code === iE ? (EE.preventDefault(), void vE()) : ym && EE.code === gE ? (EE.preventDefault(), void Qm(null)) : ym && EE.code === KE ? (EE.preventDefault(), void jm((EE => !EE))) : void wm.onKeyDown(EE)
+          },
+          onFocus: () => {
+            Tm(!0)
+          },
+          onBlur: () => {
+            Tm(!1), wm.onBlur()
+          }
+        }), cm && (0, hE.jsx)("div", {
+          className: "StudioHeatmap3DUnavailable SmallTextLight",
+          children: kE("3D view isn't available in this browser.")
+        }), ym && (0, hE.jsx)("div", {
+          className: "StudioHeatmap3DCrosshair"
+        }), (0, hE.jsx)("div", {
+          className: "StudioHeatmap3DCoordinates SmallTextLight",
+          children: xm.position.map(((EE, mE) => (EE + Sm[mE]).toFixed(2))).join(" ")
+        }), hm && (0, hE.jsx)(rE, {
+          heading: xm.heading,
+          pitch: xm.pitch,
+          onViewFrom: EE => {
+            const mE = Um(EE, -1),
+              XE = 0 === mE[1] ? {
+                heading: Math.atan2(mE[0], mE[2]),
+                pitch: 0
+              } : {
+                heading: xm.heading,
+                pitch: mE[1] < 0 ? WE : -WE
+              };
+            Qm(Xm(gm, Km, fm, XE))
+          },
+          onTurn: (EE, mE) => {
+            Qm((XE => function(EE, mE, XE, uE) {
+              return um(EE, mE, {
+                heading: EE.heading + XE * VE,
+                pitch: Math.max(-WE, Math.min(WE, EE.pitch + uE * VE))
+              })
+            }(null !== XE && void 0 !== XE ? XE : Nm.current.fittedView, Om(gm), EE, mE)))
+          },
+          onFlip: () => {
+            Qm((EE => function(EE, mE) {
+              return um(EE, mE, {
+                heading: EE.heading + Math.PI,
+                pitch: -EE.pitch
+              })
+            }(null !== EE && void 0 !== EE ? EE : Nm.current.fittedView, Om(gm))))
+          }
+        }), null !== Fm && (0, hE.jsx)("div", {
+          className: "StudioHeatmapMapReadout SmallTextLight",
+          children: null === YE ? kE("studio:heatmapBlockReadout", {
+            x: Fm.x,
+            y: Fm.y,
+            z: Fm.z,
+            count: (0, LE.F)(Fm.value)
+          }) : YE(Fm.x, Fm.y, Fm.z, Fm.value)
+        }), (0, hE.jsxs)("div", {
+          className: "StudioHeatmapMapControls",
+          children: [wE, (0, hE.jsx)(oE.V, {
+            active: null === zm,
+            onClick: () => {
+              Qm(null)
+            },
+            children: (0, hE.jsx)(JE.d, {
+              name: "eye"
+            })
+          })]
+        })]
+      })
     }
-    var Gk = jk(5119);
-    const Lk = (0, rk.g)(Yk.V, "modes_played");
 
-    function Dk(kk) {
-      let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Qk.f,
-        jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, Gk.s)();
-      const rk = {
-          ...(0, wk.l)(),
-          unlocks: {
-            ...kk.unlocks
-          },
-          claims: {
-            ...kk.claims
-          },
-          counters: {
-            ...kk.counters
+    function rE(EE) {
+      let {
+        heading: mE,
+        pitch: XE,
+        onViewFrom: OE,
+        onTurn: pE,
+        onFlip: lE
+      } = EE;
+      const {
+        t: UE
+      } = (0, eE.F)(), DE = (0, uE.useRef)(null), qE = Em({
+        heading: mE,
+        pitch: XE
+      }), CE = mm(mE), IE = qm(qE, CE), cE = GE + vE + 2, LE = wE.flatMap((EE => [1, -1].map((mE => {
+        const XE = Um(EE.direction, mE);
+        return {
+          ...EE,
+          sign: mE,
+          direction: XE,
+          endX: cE + Dm(XE, CE) * GE,
+          endY: cE - Dm(XE, IE) * GE,
+          depth: Dm(XE, qE)
+        }
+      })))).sort(((EE, mE) => mE.depth - EE.depth));
+      return (0, hE.jsxs)("svg", {
+        className: "StudioHeatmap3DGizmo",
+        width: 2 * cE,
+        height: 2 * cE,
+        "aria-hidden": !0,
+        onPointerDown: EE => {
+          var mE, XE;
+          EE.currentTarget.setPointerCapture(EE.pointerId);
+          const uE = EE.target,
+            OE = uE.getAttribute("data-end");
+          DE.current = {
+            pointerId: EE.pointerId,
+            x: EE.clientX,
+            y: EE.clientY,
+            travel: 0,
+            side: null === OE ? null : null !== (mE = null === (XE = LE[Number(OE)]) || void 0 === XE ? void 0 : XE.direction) && void 0 !== mE ? mE : null,
+            isOnMiddle: uE.hasAttribute("data-middle")
           }
         },
-        Yk = (0, Tk.b)(Rk, kk.releasedScopes),
-        ck = new Ek(rk, Rk, void 0, Yk),
-        yk = {
-          ...kk.counters
-        };
-      for (const [Qk, wk] of Object.entries(ck.getShownDerivedCounters())) Qk !== Lk && (yk[Qk] = wk);
-      const Uk = ck.getClaimableKeys(jk);
-      return {
-        hasRecord: kk.hasRecord,
-        releasedScopes: kk.releasedScopes,
-        shown: Yk.shown,
-        scopes: [...kk.scopes],
-        rewardScopes: [...kk.rewardScopes],
-        unlocks: kk.unlocks,
-        claims: kk.claims,
-        counters: yk,
-        xp: ck.getXp(),
-        level: ck.getLevel(),
-        unclaimed: Uk,
-        claimable: Uk.filter((jk => Rk.isClaimableIn(jk, kk.rewardScopes))),
-        showcase: Yk.shown.getKnownKeys(kk.showcase),
-        creatorGames: kk.creatorGames,
-        creatorSet: kk.creatorSet,
-        companions: kk.companions,
-        ...!0 === kk.hidden && {
-          hidden: !0
-        }
-      }
-    }
-  },
-  44349: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      AchievementClientState: () => Bk,
-      achievementClientState: () => lk
-    });
-    var rk = jk(163),
-      Yk = jk(29),
-      Qk = jk(38636),
-      wk = jk(42400),
-      Tk = jk(41835),
-      ck = jk(4484),
-      yk = jk(44340),
-      Uk = jk(44335),
-      Ak = jk(44351),
-      Ck = jk(44357),
-      Ek = jk(44318),
-      Gk = jk(2604),
-      Lk = jk(1802),
-      Dk = jk(1811);
-    class bk {
-      constructor() {
-        this.listeners = new Set, this.held = []
-      }
-      subscribe(kk) {
-        return this.listeners.add(kk), this.held.length > 0 && queueMicrotask((() => {
-          const kk = this.held;
-          this.held = [];
-          for (const Rk of kk) this.tell(Rk)
-        })), () => {
-          this.listeners.delete(kk)
-        }
-      }
-      emit(kk) {
-        0 === this.listeners.size ? this.held.push(kk) : this.tell(kk)
-      }
-      dropHeld() {
-        this.held = []
-      }
-      tell(kk) {
-        for (const Rk of this.listeners) Rk(kk)
-      }
-    }
-    class Bk {
-      constructor(kk) {
-        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Qk.f;
-        this.sender = kk, this.qA = Rk, this.snapshot = void 0, this.listeners = new Set, this.unlocks = new bk, this.backfills = new bk, this.claimed = new bk, this.announced = new Set, this.stopWatchingClaimXp = null, this.snapshot = this.buildSnapshot(Ik())
-      }
-      getSnapshot() {
-        return this.snapshot
-      }
-      subscribe(kk) {
-        return this.listeners.add(kk), this.stopWatchingClaimXp ??= (0, Ck.c)((() => {
-          this.snapshot = this.buildSnapshot(this.snapshot), this.notify()
-        })), () => {
-          var Rk;
-          (this.listeners.delete(kk), 0 === this.listeners.size) && (null === (Rk = this.stopWatchingClaimXp) || void 0 === Rk || Rk.call(this), this.stopWatchingClaimXp = null)
-        }
-      }
-      onUnlock(kk) {
-        return this.unlocks.subscribe(kk)
-      }
-      onBackfill(kk) {
-        return this.backfills.subscribe(kk)
-      }
-      onClaimed(kk) {
-        return this.claimed.subscribe(kk)
-      }
-      setRequestSender(kk) {
-        const Rk = this.sender;
-        return this.sender = kk, Rk
-      }
-      applyServerMessage(kk) {
-        const Rk = (0, wk.k)(kk);
-        Rk && this.apply(Rk)
-      }
-      setShowcase(kk) {
-        return kk.length <= Tk.h && new Set(kk).size === kk.length && kk.every((kk => Object.hasOwn(this.snapshot.unlocks, kk) && null !== this.snapshot.shown.getDefinition(kk))) && this.sendShown({
-          achKind: "setShowcase",
-          achKeys: [...kk]
-        }, {
-          ...this.snapshot,
-          showcase: [...kk]
-        })
-      }
-      claim(kk) {
-        const Rk = [...new Set(kk)].filter((kk => this.snapshot.claimable.includes(kk)));
-        let jk = !1;
-        for (let rk = 0; rk < Rk.length; rk += wk.e) {
-          const kk = Rk.slice(rk, rk + wk.e);
-          if (!this.sendShown({
-              achKind: "claim",
-              achKeys: kk
-            }, this.withClaimed(kk))) break;
-          jk = !0
-        }
-        return jk
-      }
-      claimAll(kk) {
-        const Rk = this.snapshot.claimable.filter((Rk => {
-          var jk;
-          return null === kk || (null === (jk = (0, ck.i)(Rk)) || void 0 === jk ? void 0 : jk.scope) === kk
-        }));
-        return Rk.length > 0 && this.sendShown({
-          achKind: "claimAll",
-          achScope: kk
-        }, this.withClaimed(Rk))
-      }
-      sendShown(kk, Rk) {
-        const jk = this.snapshot;
-        return this.snapshot = Rk, this.notify(), !!this.sender.send(kk) || (this.snapshot === Rk && (this.snapshot = jk, this.notify()), !1)
-      }
-      apply(kk) {
-        switch (kk.achKind) {
-          case "snapshot":
-            return void this.applySnapshot(kk);
-          case "unlock":
-            return void this.applyUnlock(kk);
-          case "claimed": {
-            const Rk = (0, Ak.d)(kk);
-            return this.markClaimed(Rk.keys), this.claimed.emit(Rk), void Yk.l.EA("achievementsClaimed")
-          }
-          case "progress":
-            return this.snapshot = this.buildSnapshot({
-              ...this.snapshot,
-              hasRecord: !0,
-              counters: {
-                ...this.snapshot.counters,
-                ...kk.achCounters
-              }
-            }), void this.notify();
-          case "seeded":
-            for (const Rk of kk.achKeys) this.announced.add(Rk);
-            return void this.backfills.emit({
-              scope: kk.achScope,
-              keys: kk.achKeys
-            });
-          case "levelUp":
-            return;
-          case "ui":
-            return void this.applyShown(kk.achShown)
-        }
-      }
-      applyShown(kk) {
-        const Rk = !kk;
-        if (Rk !== (!0 === this.snapshot.hidden) || this.snapshot.hasRecord) {
-          if (this.announced.clear(), Rk)
-            for (const kk of [this.unlocks, this.backfills, this.claimed]) kk.dropHeld();
-          this.snapshot = this.buildSnapshot({
-            ...Ik(),
-            ...Rk ? {
-              hidden: !0
-            } : {}
-          }), this.notify()
-        }
-      }
-      applySnapshot(kk) {
-        var Rk;
-        const jk = kk.achCreatorSet;
-        for (const rk of this.announced) Object.hasOwn(kk.achUnlocks, rk) || this.announced.delete(rk);
-        this.snapshot = this.buildSnapshot({
-          hasRecord: !0,
-          releasedScopes: null !== (Rk = kk.achReleasedScopes) && void 0 !== Rk ? Rk : [],
-          scopes: kk.achScopes,
-          rewardScopes: kk.achRewardScopes,
-          unlocks: dk(kk.achUnlocks),
-          claims: dk(kk.achClaims),
-          counters: dk(kk.achCounters),
-          companions: dk(kk.achCompanions),
-          showcase: kk.achShowcase,
-          creatorGames: kk.achCreatorGames.map((kk => {
-            let {
-              achScope: Rk,
-              achGameName: jk,
-              achPlayedAt: rk
-            } = kk;
-            return {
-              scope: Rk,
-              name: jk,
-              playedAt: rk
-            }
-          })),
-          creatorSet: jk && {
-            game: {
-              scope: jk.achScope,
-              name: jk.achGameName
-            },
-            achievements: jk.achAchievements.map((kk => {
-              let {
-                achId: Rk,
-                achTitle: jk,
-                achDescription: rk,
-                achTarget: Yk
-              } = kk;
-              return {
-                id: Rk,
-                title: jk,
-                description: rk,
-                ...null === Yk ? {} : {
-                  target: Yk
-                }
-              }
-            }))
-          }
-        }), this.notify()
-      }
-      applyUnlock(kk) {
-        const {
-          achKey: Rk
-        } = kk;
-        if (this.announced.has(Rk)) return;
-        this.announced.add(Rk);
-        const jk = {
-            ...this.snapshot.unlocks,
-            [Rk]: kk.achUnlockedAt
-          },
-          rk = (0, yk.d)(this.qA, Rk, this.snapshot.showcase),
-          Yk = this.withCreatorGameFirst(Rk, kk.achUnlockedAt),
-          Qk = kk.achWith,
-          wk = null === Qk ? this.snapshot.companions : {
-            ...this.snapshot.companions,
-            [Rk]: Qk
-          };
-        this.snapshot = this.buildSnapshot({
-          ...this.snapshot,
-          hasRecord: !0,
-          unlocks: jk,
-          showcase: rk,
-          creatorGames: Yk,
-          companions: wk
-        }), this.notify(), this.unlocks.emit({
-          key: Rk,
-          unlockedAt: kk.achUnlockedAt,
-          companion: Qk
-        })
-      }
-      markClaimed(kk) {
-        const Rk = this.withClaimed(kk);
-        Rk !== this.snapshot && (this.snapshot = Rk, this.notify())
-      }
-      withClaimed(kk) {
-        const Rk = kk.filter((kk => !Object.hasOwn(this.snapshot.claims, kk)));
-        if (0 === Rk.length) return this.snapshot;
-        const jk = Math.floor(Date.now() / 1e3),
-          rk = dk(this.snapshot.claims);
-        for (const Yk of Rk) rk[Yk] = jk;
-        return this.buildSnapshot({
-          ...this.snapshot,
-          claims: rk
-        })
-      }
-      withCreatorGameFirst(kk, Rk) {
-        var jk;
-        const {
-          creatorGames: rk,
-          creatorSet: Yk
-        } = this.snapshot, Qk = null === (jk = (0, ck.i)(kk)) || void 0 === jk ? void 0 : jk.scope;
-        if (!Yk || Qk !== Yk.game.scope) return rk;
-        const wk = rk.filter((kk => kk.scope !== Qk));
-        return [{
-          scope: Qk,
-          name: Yk.game.name,
-          playedAt: Rk
-        }, ...wk].slice(0, Tk.n)
-      }
-      buildSnapshot(kk) {
-        return (0, Ek.d)(kk, this.qA)
-      }
-      notify() {
-        for (const kk of this.listeners) kk()
-      }
+        onPointerMove: EE => {
+          const mE = DE.current;
+          if (null === mE || mE.pointerId !== EE.pointerId) return;
+          const XE = EE.clientX - mE.x,
+            uE = EE.clientY - mE.y;
+          mE.x = EE.clientX, mE.y = EE.clientY, mE.travel += Math.abs(XE) + Math.abs(uE), mE.travel >= YE && pE(XE, uE)
+        },
+        onPointerUp: EE => {
+          const mE = DE.current;
+          DE.current = null, null === mE || mE.pointerId !== EE.pointerId || mE.travel >= YE || (null !== mE.side ? OE(mE.side) : mE.isOnMiddle && lE())
+        },
+        onPointerCancel: () => {
+          DE.current = null
+        },
+        children: [LE.map(((EE, mE) => {
+          const XE = EE.sign > 0;
+          return (0, hE.jsxs)("g", {
+            children: [(0, hE.jsx)("line", {
+              x1: cE,
+              y1: cE,
+              x2: EE.endX,
+              y2: EE.endY,
+              stroke: EE.colour,
+              strokeOpacity: XE ? 1 : .5,
+              strokeWidth: 2,
+              strokeLinecap: "round"
+            }), (0, hE.jsx)("circle", {
+              className: "StudioHeatmap3DGizmoEnd",
+              "data-end": mE,
+              cx: EE.endX,
+              cy: EE.endY,
+              r: XE ? vE : vE - 1,
+              fill: EE.colour,
+              fillOpacity: XE ? 1 : .3,
+              stroke: EE.colour,
+              strokeWidth: XE ? 0 : 1.5,
+              children: (0, hE.jsx)("title", {
+                children: `${UE("View from")} ${XE?"+":"\u2212"}${EE.name}`
+              })
+            }), XE && (0, hE.jsx)("text", {
+              pointerEvents: "none",
+              x: EE.endX,
+              y: EE.endY,
+              fill: "#151515",
+              fontSize: 9,
+              fontWeight: "bold",
+              textAnchor: "middle",
+              dominantBaseline: "central",
+              children: EE.name
+            })]
+          }, `${XE?"+":"-"}${EE.name}`)
+        })), (0, hE.jsx)("circle", {
+          className: "StudioHeatmap3DGizmoEnd",
+          "data-middle": !0,
+          cx: cE,
+          cy: cE,
+          r: nE,
+          fill: "#d0d0d0",
+          fillOpacity: .85,
+          children: (0, hE.jsx)("title", {
+            children: UE("View from the opposite side")
+          })
+        })]
+      })
     }
 
-    function Ik() {
-      return {
-        hasRecord: !1,
-        releasedScopes: Uk.e.releasedSets,
-        scopes: [],
-        rewardScopes: [],
-        unlocks: (0, rk.h)(),
-        claims: (0, rk.h)(),
-        counters: (0, rk.h)(),
-        showcase: [],
-        creatorGames: [],
-        creatorSet: null,
-        companions: (0, rk.h)()
-      }
+    function ZE(EE) {
+      var mE, XE, uE;
+      const {
+        chunkGridOrigin: OE,
+        camera: pE
+      } = EE;
+      if (null === OE) return;
+      const lE = [pE.position.x, pE.position.y, pE.position.z],
+        UE = [0, 2].map((EE => Math.floor((lE[EE] + OE[EE]) / ME.f.hI))),
+        DE = EE.chunkGridCentre;
+      if (null !== DE && DE.every(((EE, mE) => EE === UE[mE]))) return;
+      const IE = null === (mE = null === (XE = EE.chunkGrid) || void 0 === XE ? void 0 : XE.isVisible) || void 0 === mE || mE;
+      null === (uE = EE.chunkGrid) || void 0 === uE || uE.dispose();
+      const [LE, eE] = [0, 2].map(((EE, mE) => {
+        const XE = [];
+        for (let uE = UE[mE] - fE; uE <= UE[mE] + fE + 1; uE++) XE.push(uE * ME.f.hI - OE[EE]);
+        return XE
+      })), AE = -OE[1], PE = [];
+      for (const qE of eE) PE.push([new CE.d(LE[0], AE, qE), new CE.d(LE[LE.length - 1], AE, qE)]);
+      for (const qE of LE) PE.push([new CE.d(qE, AE, eE[0]), new CE.d(qE, AE, eE[eE.length - 1])]);
+      const oE = (0, cE.b)("Heatmap3DChunkGrid", {
+        lines: PE
+      }, EE.TO);
+      oE.color = new qE.e(.45, .6, .78), oE.fn = !1, oE.isVisible = IE, EE.chunkGrid = oE, EE.chunkGridCentre = UE, EE.needsRender = !0
     }
 
-    function dk(kk) {
-      const Rk = (0, rk.h)();
-      for (const jk in kk) Rk[jk] = kk[jk];
-      return Rk
-    }
-    const lk = new Bk(new class {
-      constructor() {
-        this.sentAtMs = [], this.queued = [], this.queuedFor = null, this.timer = null, Dk.e.subscribe("connectedGameChanged", (() => {
-          (0, Lk.e)().websocketUrl !== this.queuedFor && this.dropQueued()
-        }))
-      }
-      send(kk) {
-        if (null === (0, Lk.e)().websocketUrl) return !1;
-        0 === this.queued.length && (this.queuedFor = (0, Lk.e)().websocketUrl), this.queued.push(kk);
-        try {
-          this.flush()
-        } catch (Rk) {
-          return this.dropQueued(), console.warn("Dropped achievement requests made outside a game", Rk), !1
+    function dE(EE, mE, XE, uE) {
+      EE.cV("matrix", function(EE, mE) {
+        const XE = new Float32Array(16 * mE);
+        for (let uE = 0; uE < mE; uE++) {
+          const mE = 16 * uE;
+          XE[mE] = 1, XE[mE + 5] = 1, XE[mE + 10] = 1, XE[mE + 12] = EE[3 * uE], XE[mE + 13] = EE[3 * uE + 1], XE[mE + 14] = EE[3 * uE + 2], XE[mE + 15] = 1
         }
-        return !0
+        return XE
+      }(mE, uE), 16, !0), EE.cV("color", XE, 4, !0), EE.isVisible = uE > 0
+    }
+
+    function aE(EE) {
+      const {
+        camera: mE,
+        translucent: XE
+      } = EE, uE = [mE.position.x, mE.position.y, mE.position.z], OE = EE.translucentSortedFrom;
+      if (null !== OE && Math.hypot(uE[0] - OE[0], uE[1] - OE[1], uE[2] - OE[2]) < BE) return;
+      EE.translucentSortedFrom = uE;
+      const pE = new Float64Array(XE.count),
+        lE = new Uint32Array(XE.count);
+      for (let qE = 0; qE < XE.count; qE++) {
+        const EE = XE.UW[3 * qE] - uE[0],
+          mE = XE.UW[3 * qE + 1] - uE[1],
+          OE = XE.UW[3 * qE + 2] - uE[2];
+        pE[qE] = EE * EE + mE * mE + OE * OE, lE[qE] = qE
       }
-      dropQueued() {
-        this.queued.length = 0, null !== this.timer && (clearTimeout(this.timer), this.timer = null)
-      }
-      flush() {
-        const kk = Date.now();
-        for (; this.sentAtMs.length > 0 && kk - this.sentAtMs[0] >= 1e4;) this.sentAtMs.shift();
-        for (; this.queued.length > 0 && this.sentAtMs.length < 9;) {
-          const Rk = this.queued.shift();
-          Gk.gameBridge.send("achievementRequest", Rk), this.sentAtMs.push(kk)
-        }
-        this.queued.length > 0 && null === this.timer && (this.timer = setTimeout((() => {
-          this.timer = null;
-          try {
-            this.flush()
-          } catch (kk) {
-            this.dropQueued(), console.warn("Dropped achievement requests", kk)
-          }
-        }), this.sentAtMs[0] + 1e4 - kk))
-      }
-    })
-  },
-  44335: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      e: () => Uk,
-      f: () => ck,
-      g: () => yk
-    });
-    var rk = jk(38645),
-      Yk = jk(4494),
-      Qk = jk(4484),
-      wk = jk(4490);
-
-    function Tk(kk) {
-      return (0, Yk.d)() || rk.g.includes(kk)
+      lE.sort(((EE, mE) => pE[mE] - pE[EE]));
+      const UE = new Float32Array(3 * XE.count),
+        DE = new Float32Array(4 * XE.count);
+      lE.forEach(((EE, mE) => {
+        UE.set(XE.UW.subarray(3 * EE, 3 * EE + 3), 3 * mE), DE.set(XE.colours.subarray(4 * EE, 4 * EE + 4), 4 * mE)
+      })), dE(EE.translucentCells, UE, DE, XE.count), EE.needsRender = !0
     }
 
-    function ck(kk, Rk) {
-      let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      return (0, Yk.d)() || (0, rk.e)(kk, Rk, jk)
+    function tE(EE, mE) {
+      const XE = (XE, uE, OE) => new CE.d(0 === XE ? EE[0] : mE[0], 0 === uE ? EE[1] : mE[1], 0 === OE ? EE[2] : mE[2]),
+        uE = [];
+      for (const OE of [0, 1])
+        for (const EE of [0, 1]) uE.push([XE(0, OE, EE), XE(1, OE, EE)], [XE(OE, 0, EE), XE(OE, 1, EE)], [XE(OE, EE, 0), XE(OE, EE, 1)]);
+      return uE
     }
 
-    function yk(kk, Rk) {
-      return Rk === wk.V || (0, Qk.h)(Rk) || ("all" === kk || kk.includes(Rk)) && Tk(Rk)
-    }
-    const Uk = {
-      writes: !0,
-      ui: !0,
-      disabledScopes: [],
-      releasedSets: (0, Yk.d)() ? "all" : [],
-      reason: "",
-      by: "",
-      changedAtMs: 0
-    };
-    new Set(Object.keys(Uk)), new Set(["rewards", "unreleasedSets", "playXpRates"])
-  },
-  41436: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      e: () => Yk,
-      f: () => Lk,
-      j: () => Gk,
-      k: () => Ak
-    });
-    var rk = jk(39237);
-    const Yk = !1,
-      Qk = 12e3,
-      wk = 101,
-      Tk = rk.e,
-      ck = (() => {
-        const kk = (Qk / 1e3) ** (1 / (wk - 2)),
-          Rk = 1e3 / Tk,
-          jk = [0, 0];
-        for (let rk = 2; rk <= wk; rk++) jk.push(jk[rk - 1] + Math.round(Rk * kk ** (rk - 2)) * Tk);
-        return jk
-      })();
-
-    function yk(kk) {
-      return kk < wk ? ck[kk + 1] - ck[kk] : Qk
+    function Em(EE) {
+      return [Math.sin(EE.heading) * Math.cos(EE.pitch), -Math.sin(EE.pitch), Math.cos(EE.heading) * Math.cos(EE.pitch)]
     }
 
-    function Uk(kk) {
-      return kk <= wk ? ck[Math.max(kk, 1)] : ck[wk] + (kk - wk) * Qk
+    function mm(EE) {
+      return [Math.cos(EE), 0, -Math.sin(EE)]
     }
 
-    function Ak(kk) {
-      let Rk;
-      if (kk >= ck[wk]) Rk = wk + Math.floor((kk - ck[wk]) / Qk);
-      else
-        for (Rk = 1; ck[Rk + 1] <= kk;) Rk++;
-      return {
-        level: Rk,
-        xpIntoLevel: kk - Uk(Rk),
-        xpForNextLevel: yk(Rk)
-      }
-    }
-    const Ck = [
-        ["plain", 1],
-        ["bronze", 10],
-        ["silver", 20],
-        ["gold", 30],
-        ["diamond", 40],
-        ["emerald", 60],
-        ["amethyst", 80],
-        ["ruby", 100]
-      ],
-      Ek = {
-        plain: "#959eab",
-        bronze: "#e3965a",
-        silver: "#aac6ea",
-        gold: "#f5d142",
-        diamond: "#66e6f5",
-        emerald: "#5fe08a",
-        amethyst: "#c79bff",
-        ruby: "#ff6b81"
+    function Xm(EE, mE, XE) {
+      let uE = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
+        heading: xE,
+        pitch: NE
       };
-
-    function Gk(kk) {
-      return Ek[function(kk) {
-        var Rk;
-        return (null !== (Rk = Ck.findLast((Rk => {
-          let [, jk] = Rk;
-          return kk >= jk
-        }))) && void 0 !== Rk ? Rk : Ck[0])[0]
-      }(kk)]
-    }
-    const Lk = "trophy"
-  },
-  41835: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      e: () => ck,
-      h: () => Tk,
-      l: () => Ck,
-      n: () => yk,
-      q: () => Ek
-    });
-    var rk = jk(163),
-      Yk = jk(4484),
-      Qk = jk(4490),
-      wk = jk(4476);
-    const Tk = 3,
-      ck = 64,
-      yk = 20,
-      Uk = 64,
-      Ak = 1;
-    new Set(["unlocks", "claims", "counters", "modesPlayed", "showcase", "showcaseChosenAt", "creatorGames", "seeds", "companions", "announcedOutOfGame", "schema"]), new Set(["equippedTitle", "levelRewardsClaimed", "playXpRate", "pinned"]);
-
-    function Ck() {
+      const OE = [EE.max[0] - EE.min[0], EE.max[1] - EE.min[1], EE.max[2] - EE.min[2]],
+        pE = Em(uE),
+        lE = mm(uE.heading),
+        UE = qm(pE, lE),
+        DE = Math.tan(XE / 2),
+        qE = DE * mE;
+      let CE = 1;
+      for (const IE of [-OE[0] / 2, OE[0] / 2])
+        for (const EE of [-OE[1] / 2, OE[1] / 2])
+          for (const mE of [-OE[2] / 2, OE[2] / 2]) {
+            const XE = [IE, EE, mE],
+              uE = Dm(XE, pE);
+            CE = Math.max(CE, Math.abs(Dm(XE, lE)) / qE - uE, Math.abs(Dm(XE, UE)) / DE - uE)
+          }
       return {
-        unlocks: (0, rk.h)(),
-        claims: (0, rk.h)(),
-        counters: (0, rk.h)(),
-        modesPlayed: [],
-        showcase: [],
-        showcaseChosenAt: 0,
-        creatorGames: [],
-        seeds: (0, rk.h)(),
-        companions: (0, rk.h)(),
-        announcedOutOfGame: [],
-        schema: Ak,
-        unknownFields: (0, rk.h)()
+        position: lm([EE.min[0] + OE[0] / 2, EE.min[1] + OE[1] / 2, EE.min[2] + OE[2] / 2], Um(pE, -CE * FE)),
+        heading: uE.heading,
+        pitch: uE.pitch
       }
     }
 
-    function Ek(kk) {
-      const Rk = new Set(kk.filter((kk => {
-          var Rk;
-          return "string" === typeof kk && (null === (Rk = (0, Yk.i)(kk)) || void 0 === Rk ? void 0 : Rk.scope) === Qk.V
-        }))),
-        jk = wk.c.filter((kk => Rk.has(kk)));
-      return [...new Set([...jk, ...Rk])].slice(0, Uk)
+    function um(EE, mE, XE) {
+      const uE = pm(EE),
+        OE = pm(XE),
+        pE = lm(EE.position, Um(mE, -1)),
+        lE = [0, 1, 2].reduce(((EE, mE) => lm(EE, Um(OE[mE], Dm(pE, uE[mE])))), [0, 0, 0]);
+      return {
+        position: lm(mE, lE),
+        heading: XE.heading,
+        pitch: XE.pitch
+      }
+    }
+
+    function Om(EE) {
+      return Um(lm(EE.min, EE.max), .5)
+    }
+
+    function pm(EE) {
+      const mE = Em(EE),
+        XE = mm(EE.heading);
+      return [mE, XE, qm(mE, XE)]
+    }
+
+    function lm(EE, mE) {
+      return [EE[0] + mE[0], EE[1] + mE[1], EE[2] + mE[2]]
+    }
+
+    function Um(EE, mE) {
+      return [EE[0] * mE, EE[1] * mE, EE[2] * mE]
+    }
+
+    function Dm(EE, mE) {
+      return EE[0] * mE[0] + EE[1] * mE[1] + EE[2] * mE[2]
+    }
+
+    function qm(EE, mE) {
+      return [EE[1] * mE[2] - EE[2] * mE[1], EE[2] * mE[0] - EE[0] * mE[2], EE[0] * mE[1] - EE[1] * mE[0]]
     }
   },
-  44326: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      b: () => Lk
+  41986: (EE, mE, XE) => {
+    XE.d(mE, {
+      B: () => CE,
+      b: () => uE,
+      e: () => OE,
+      h: () => cE,
+      k: () => IE,
+      n: () => UE,
+      p: () => ME,
+      s: () => eE,
+      u: () => qE,
+      y: () => DE
     });
-    var rk = jk(163),
-      Yk = jk(44335),
-      Qk = jk(4484),
-      wk = jk(38636),
-      Tk = jk(4490);
+    const uE = Math.PI / 2 - .001,
+      OE = .0066 * Math.PI / 180,
+      pE = 2 * Math.PI,
+      lE = 1e-9;
 
-    function ck(kk) {
-      return (0, Tk.T)(kk, Number.POSITIVE_INFINITY)
+    function UE(EE, mE) {
+      mE.heading = EE.heading, mE.pitch = EE.pitch
     }
 
-    function yk(kk) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ck(kk)).reduce(((Rk, jk) => Rk + (0, Tk.S)(kk.achievements[jk])), 0)
+    function DE(EE, mE) {
+      const XE = mE - EE;
+      return XE - pE * Math.floor((XE + Math.PI) / pE)
     }
 
-    function Uk(kk, Rk, jk) {
-      return ck(kk).filter((rk => {
-        const Yk = kk.achievements[rk].progress;
-        return (null === Yk || void 0 === Yk ? void 0 : Yk.counter) === Rk && Yk.target > jk
-      }))
+    function qE(EE) {
+      if (!Number.isFinite(EE)) return EE;
+      const mE = EE - pE * Math.floor(EE / pE);
+      return mE < pE ? mE : 0
     }
 
-    function Ak(kk) {
-      const Rk = Rk => (0, Yk.f)(kk.scope, Rk),
-        jk = Rk => (0, Yk.f)(kk.scope, Rk, "counter");
-      return Object.keys(kk.achievements).every(Rk) && Object.keys(kk.counters).every(jk) ? kk : {
-        ...kk,
-        achievements: (0, rk.j)(kk.achievements, Rk),
-        counters: (0, rk.j)(kk.counters, jk)
-      }
+    function CE(EE, mE) {
+      return EE + DE(EE, mE)
     }
-    class Ck {
-      constructor(kk, Rk) {
-        this.shown = void 0, this.scopes = void 0, this.isScopeShown = kk => (0, Qk.h)(kk) || null !== this.shown.getAchievementSet(kk), this.isKeyShown = kk => {
-          var Rk;
-          const jk = null === (Rk = (0, Qk.i)(kk)) || void 0 === Rk ? void 0 : Rk.scope;
-          return void 0 !== jk && ((0, Qk.h)(jk) || null !== this.shown.getDefinition(kk))
-        }, this.isCounterShown = kk => {
-          const Rk = (0, Qk.i)(kk);
-          if (!Rk) return !1;
-          if ((0, Qk.h)(Rk.scope)) return !0;
-          const jk = this.shown.getAchievementSet(Rk.scope);
-          return null !== jk && Object.hasOwn(jk.counters, Rk.name)
-        };
-        const jk = kk.sets.filter((jk => jk !== kk.globalSet && (0, Yk.g)(Rk, jk.scope))).map(Ak),
-          rk = function(kk, Rk) {
-            const jk = Rk.reduce(((kk, Rk) => kk + ck(Rk).length), 0),
-              rk = Rk.filter((kk => ck(kk).length > 0)).length,
-              Yk = [...Uk(kk, "achievements_unlocked", jk), ...Uk(kk, "games_mastered", rk)],
-              Qk = ck(kk).flatMap((Rk => {
-                const jk = kk.achievements[Rk].progress;
-                return "achievement_xp" === (null === jk || void 0 === jk ? void 0 : jk.counter) ? [{
-                  id: Rk,
-                  target: jk.target
-                }] : []
-              })).sort(((kk, Rk) => kk.target - Rk.target)),
-              wk = ck(kk).filter((kk => !Yk.includes(kk) && !Qk.some((Rk => Rk.id === kk))));
-            let Ak = yk(kk, wk) + Rk.reduce(((kk, Rk) => kk + yk(Rk)), 0),
-              Ck = 0;
-            for (; Ck < Qk.length && Qk[Ck].target <= Ak;) Ak += (0, Tk.S)(kk.achievements[Qk[Ck].id]), Ck++;
-            if (Yk.push(...Qk.slice(Ck).map((kk => kk.id))), 0 === Yk.length) return kk;
-            const Ek = {
-              ...kk.achievements
-            };
-            for (const Tk of Yk) delete Ek[Tk];
-            return {
-              ...kk,
-              achievements: Ek
-            }
-          }(Ak(kk.globalSet), jk),
-          Ck = [rk, ...jk],
-          Ek = Ck.length === kk.sets.length && Ck.every((Rk => kk.sets.includes(Rk)));
-        this.shown = Ek ? kk : new wk.e(Ck), this.scopes = Ck.map((kk => {
-          let {
-            scope: Rk
-          } = kk;
-          return Rk
-        }))
-      }
-    }
-    const Ek = new WeakMap,
-      Gk = 16;
 
-    function Lk(kk, Rk) {
-      const jk = "all" === Rk ? "*" : [...Rk].sort().join(",");
-      let rk = Ek.get(kk);
-      rk || (rk = new Map, Ek.set(kk, rk));
-      let Yk = rk.get(jk);
-      return Yk || (rk.size >= Gk && rk.clear(), Yk = new Ck(kk, Rk), rk.set(jk, Yk)), Yk
+    function IE(EE) {
+      return Math.max(-uE, Math.min(uE, EE))
+    }
+
+    function cE(EE, mE, XE) {
+      const uE = Math.cos(mE);
+      return XE[0] = uE * Math.sin(EE), XE[1] = -Math.sin(mE), XE[2] = uE * Math.cos(EE), XE
+    }
+
+    function LE(EE, mE, XE, uE) {
+      const OE = Math.sqrt(EE * EE + XE * XE);
+      return OE < lE && Math.abs(mE) < lE || (OE >= lE && (uE.heading = Math.atan2(EE, XE)), uE.pitch = IE(Math.atan2(-mE, OE) + 0)), uE
+    }
+
+    function ME(EE, mE) {
+      return LE(EE[0], EE[1], EE[2], mE)
+    }
+
+    function eE(EE, mE, XE) {
+      return LE(mE[0] - EE[0], mE[1] - EE[1], mE[2] - EE[2], XE)
     }
   },
-  44340: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      d: () => Tk
+  43452: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => lE
     });
-    var rk = jk(4484),
-      Yk = jk(4490);
+    var uE = XE(4218),
+      OE = XE(4221);
 
-    function Qk(kk, Rk) {
-      var jk, Qk;
-      const wk = (0, rk.i)(Rk),
-        Tk = wk && kk.getAchievementSet(wk.scope),
-        ck = null === (jk = kk.getDefinition(Rk)) || void 0 === jk || null === (Qk = jk.progress) || void 0 === Qk ? void 0 : Qk.counter;
-      return Tk && void 0 !== ck ? (0, Yk.L)(Tk, ck).map((kk => (0, rk.g)(Tk.scope, kk))) : []
+    function pE() {
+      document.pointerLockElement && document.exitPointerLock()
     }
 
-    function wk(kk, Rk, jk) {
-      const rk = kk.indexOf(Rk);
-      return rk >= 0 && rk < kk.indexOf(jk) ? jk : Rk
-    }
-
-    function Tk(kk, Rk, jk) {
-      const rk = Qk(kk, Rk),
-        Yk = jk.map((kk => wk(rk, kk, Rk)));
-      return [...new Set(Yk)]
+    function lE() {
+      let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pE;
+      (0, OE.n)(uE.i.PointerLock, uE.l.Releasing, 0, 0, 0), EE()
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

@@ -1,508 +1,1478 @@
-.StudioPage {
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
-  margin: 0 auto;
-  max-width: 100rem;
-  padding-bottom: 4rem
-}
-
-.StudioPage .StudioPageHeader {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  justify-content: space-between
-}
-
-.StudioPage .StudioPageHeader .StudioPageTitle {
-  font-size: 2rem;
-  margin: 0
-}
-
-.StudioPageLoader {
-  display: flex;
-  justify-content: center;
-  padding: 4rem 0
-}
-
-.StudioPageMessage {
-  color: #d2d2d2;
-  font-size: max(1.2rem, 13px);
-  padding: 4rem 0;
-  text-align: center
-}
-
-.StudioPage.StudioMonetise {
-  max-width: 62rem
-}
-
-.StudioMonetise .StudioMonetiseOnboarding {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  padding: 1.8rem 1.6rem 1.6rem;
-  position: relative
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .StudioMonetiseOnboarding {
-    gap: .8rem;
-    padding: 1.4rem .8rem .8rem
-  }
-}
-
-.StudioMonetise .StudioMonetiseOnboarding:before {
-  background: linear-gradient(90deg, #ff6b9d, #ffa64d, gold, #7dd87d, #6bb5ff, #c084fc, #ff6b9d);
-  content: "";
-  height: .35rem;
-  left: 0;
-  position: absolute;
-  right: 0;
-  top: 0
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseHero {
-  align-items: center;
-  display: flex;
-  gap: .6rem;
-  justify-content: center
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseHero .StudioMonetiseHeroIcon {
-  display: flex;
-  font-size: max(2.4rem, 24px)
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseHero .StudioMonetiseHeroIcon .svg-inline--fa path {
-  fill: url(#RainbowGradient)
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseHero .StudioMonetiseHeroTitle {
-  font-size: max(2.6rem, 22px);
-  line-height: 1.15;
-  margin: 0
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseHero .StudioMonetiseHeroIcon,
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseHero .StudioMonetiseHeroTitle {
-    font-size: 22px
-  }
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks {
-  grid-gap: .8rem;
-  display: grid;
-  gap: .8rem;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
-  list-style: none;
-  margin: 0;
-  padding: 0
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks .StudioMonetisePerk {
-  grid-gap: .3rem 1rem;
-  align-items: center;
-  display: grid;
-  gap: .3rem 1rem;
-  grid-template-areas: "icon title" "icon body";
-  grid-template-columns: auto 1fr;
-  padding: .9rem 1rem
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks .StudioMonetisePerk .StudioMonetisePerkIcon {
-  align-items: center;
-  display: flex;
-  grid-area: icon;
-  height: max(3.2rem, 34px);
-  justify-content: center;
-  width: max(3.2rem, 34px)
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks .StudioMonetisePerk .StudioMonetisePerkIcon img {
-  height: 100%;
-  object-fit: contain;
+.Table {
+  border-collapse: collapse;
   width: 100%
 }
 
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks .StudioMonetisePerk .StudioMonetisePerkTitle {
-  align-self: end;
-  font-size: max(1.3rem, 14px);
-  grid-area: title;
-  margin: 0;
-  min-width: 0;
-  overflow-wrap: break-word
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks .StudioMonetisePerk .StudioMonetisePerkBody {
-  align-self: start;
-  color: #d2d2d2;
-  font-size: max(1.05rem, 12px);
-  grid-area: body;
-  line-height: 1.35;
-  margin: 0
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks .StudioMonetisePerk {
-    gap: .3rem .7rem;
-    padding: .7rem
-  }
-
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks .StudioMonetisePerk .StudioMonetisePerkIcon {
-    height: 30px;
-    width: 30px
-  }
-
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetisePerks {
-    grid-template-columns: 1fr
-  }
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList {
-  display: flex;
+.MatchStat {
   flex-direction: column;
-  gap: .6rem;
-  list-style: none;
-  margin: 0;
-  padding: 0
+  padding: .35rem .5rem
 }
 
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement {
-  grid-gap: .6rem 1rem;
+.MatchStat,
+.MatchStat b {
   align-items: center;
-  display: grid;
-  gap: .6rem 1rem;
-  grid-template-columns: auto 1fr auto;
-  padding: .7rem .9rem
+  display: flex
 }
 
-@media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement {
-    gap: .6rem .7rem;
-    grid-template-columns: auto 1fr;
-    padding: .7rem
-  }
-
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement .StudioMonetiseFix {
-    grid-column: 2
-  }
+.MatchStat b {
+  gap: .3rem
 }
 
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement .StudioMonetiseRequirementIcon {
-  align-items: center;
-  background-color: #5c1414;
-  color: #f39898;
-  display: flex;
-  font-size: max(1.25rem, 14px);
-  height: max(2.4rem, 26px);
-  justify-content: center;
-  width: max(2.4rem, 26px)
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement .StudioMonetiseRequirementText {
-  min-width: 0
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement .StudioMonetiseRequirementText .StudioMonetiseRequirementTitle {
-  font-size: max(1.2rem, 13px);
-  font-weight: 800
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement .StudioMonetiseRequirementText .StudioMonetiseRequirementHow {
-  color: #d2d2d2;
-  font-size: max(1.05rem, 12px);
-  line-height: 1.35;
-  margin-top: .25rem
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement .StudioMonetiseFix {
-  font-size: max(1.1rem, 13px);
-  justify-self: start
-}
-
-@media(pointer:coarse) {
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement .StudioMonetiseFix {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseRequirementList .StudioMonetiseRequirement.StudioMonetiseRequirementMet .StudioMonetiseRequirementIcon {
-  background-color: #0c532c;
-  color: #1dd06d
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseAcceptRow {
-  align-items: center;
-  display: flex;
-  flex-direction: column;
-  margin-top: .4rem
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseAcceptRow .StudioMonetiseAcceptError {
-  color: #f39898;
-  margin-top: .75rem
-}
-
-.StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseAcceptRow .StudioMonetiseAccept {
-  font-size: max(1.5rem, 15px);
-  max-width: 100%
-}
-
-@media(pointer:coarse) {
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseAcceptRow .StudioMonetiseAccept {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .StudioMonetise .StudioMonetiseOnboarding .StudioMonetiseAcceptRow .StudioMonetiseAccept {
-    font-size: 15px;
-    width: 100%
-  }
-}
-
-.StudioMonetise .StudioMonetiseSectionTitle {
-  align-items: center;
-  display: flex;
-  font-size: max(1.5rem, 16px);
-  gap: .5em;
-  margin: 0
-}
-
-.StudioMonetise .StudioMonetiseSectionTitle .svg-inline--fa {
+.MatchStat b.Gold {
   color: #ffb914
 }
 
-.StudioMonetise .StudioMonetiseSection {
+.MatchStat span {
+  color: #d2d2d2;
+  font-size: .75rem;
+  text-transform: uppercase
+}
+
+.MatchResultsTitle {
+  animation: MatchResultsTitlePop .5s cubic-bezier(.2, .8, .2, 1.2) both;
+  color: var(--result);
+  font-size: min(5.5rem, 12vw, 14vh);
+  letter-spacing: .06em;
+  line-height: 1;
+  text-transform: uppercase
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .MatchResultsTitle {
+    font-size: min(3.6rem, 16vh)
+  }
+}
+
+@keyframes MatchResultsTitlePop {
+  0% {
+    opacity: 0;
+    transform: scale(1.4)
+  }
+}
+
+.GameBackgroundScreen.MatchBoardOverlay {
+  z-index: 9
+}
+
+.MatchBoardOverlay {
+  background: rgba(23, 29, 51, .6);
+  box-sizing: border-box;
+  padding: max(var(--notchTop), .75rem) max(var(--notchRight), .75rem) max(var(--notchBottom), .75rem) max(var(--notchLeft), .75rem)
+}
+
+.MatchBoardOverlay .MatchBoard {
+  color: #fff;
   display: flex;
   flex-direction: column;
-  gap: .8rem;
-  padding: 1.4rem
+  font-size: 1.1rem;
+  max-height: 100%;
+  text-align: left;
+  width: min(58rem, 100%)
 }
 
-.StudioMonetise .StudioMonetiseSection .StudioMonetiseSectionIntro,
-.StudioMonetise .StudioMonetiseSection .StudioMonetiseSectionNone {
-  color: #d2d2d2;
-  font-size: max(1.05rem, 12px)
-}
-
-.StudioMonetise .StudioMonetiseSection .StudioMonetiseSectionIntro {
-  margin: 0
-}
-
-.StudioMonetise .StudioMonetiseDevNote {
-  color: #adadad
-}
-
-.StudioMonetise .StudioMonetiseNotice {
+.MatchBoardOverlay .MatchBoard .MatchBoardHeader {
   align-items: center;
-  color: #ffd572;
+  background: #2e3a66;
   display: flex;
-  font-size: max(1.05rem, 12px);
-  gap: .6rem
+  gap: 1rem;
+  padding: .4rem .4rem .4rem .9rem
 }
 
-.StudioMonetise .StudioMonetiseNotice.StudioMonetiseNoticeSuccess {
+.MatchBoardOverlay .MatchBoard .MatchBoardHeader h2 {
+  align-items: center;
+  display: flex;
+  font-size: 1.3rem;
+  gap: .5em;
+  margin: 0;
+  white-space: nowrap
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardHeader .MatchBoardMeta {
+  color: #d2d2d2;
+  display: flex;
+  font-size: 1rem;
+  gap: 1rem;
+  margin-left: auto;
+  white-space: nowrap
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardHeader .MatchBoardClose {
+  flex: none
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardColumns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-color: #3c4b68 #1d2540;
+  scrollbar-width: thin
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardColumns::-webkit-scrollbar {
+  height: 6px;
+  width: 6px
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardColumns::-webkit-scrollbar-track {
+  background-color: #1d2540
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardColumns::-webkit-scrollbar-thumb {
+  background-color: #3c4b68;
+  border-radius: 0
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardColumn+.MatchBoardColumn {
+  border-left: 1px solid #101010
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable {
+  border-collapse: collapse;
+  table-layout: fixed;
+  width: 100%
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable td,
+.MatchBoardOverlay .MatchBoard .MatchBoardTable th {
+  padding: .3em .6em;
+  text-align: right;
+  white-space: nowrap
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable td:first-child,
+.MatchBoardOverlay .MatchBoard .MatchBoardTable th:first-child {
+  text-align: left;
+  width: auto
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable td:not(:first-child),
+.MatchBoardOverlay .MatchBoard .MatchBoardTable th:not(:first-child) {
+  width: 2.6em
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable td:last-child,
+.MatchBoardOverlay .MatchBoard .MatchBoardTable th:last-child {
+  width: 3.6em
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable thead th {
+  background: #222c4d;
+  color: #d2d2d2;
+  font-size: .8em
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable thead th abbr {
+  text-decoration: none
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable thead th .MatchBoardTeam {
+  align-items: center;
+  color: #fff;
+  display: flex;
+  font-size: 1.25em;
+  gap: .5em;
+  justify-content: space-between
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable thead th .MatchBoardTeam b {
+  font-size: 1.3em
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable thead th .MatchBoardTeam .MatchBoardYou {
+  color: #d2d2d2
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable.Team thead th {
+  background: color-mix(in srgb, var(--team) 55%, #171d33)
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable tbody tr:nth-of-type(2n) {
+  background: rgba(57, 73, 128, .4)
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable tbody tr.Dead .MatchBoardName {
+  color: #949494
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable tbody tr.Dead .MatchBoardName .ProfilePicture {
+  filter: grayscale(1) brightness(.6)
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable tbody tr.Mine {
+  background: rgba(255, 185, 20, .15);
+  box-shadow: inset .3rem 0 0 #ffb914
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable tbody tr.Mine .MatchBoardNameText {
+  color: #ffce5b
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable td {
+  font-weight: 700
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable .MatchBoardName {
+  align-items: center;
+  display: flex;
+  gap: .5em;
+  min-width: 0
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable .MatchBoardName .ProfilePicture {
+  flex: none
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable .MatchBoardName .MatchBoardNameText {
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable .MatchBoardName .MatchBoardNote {
+  color: #d2d2d2;
+  flex: none;
+  font-size: .75em
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardFooter {
+  border-top: 1px solid #101010;
+  color: #adadad;
+  display: flex;
+  font-size: .85rem;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .4rem .9rem
+}
+
+.LobbyStatusContainer {
+  display: flex;
+  justify-content: center;
+  left: 0;
+  pointer-events: none;
+  position: absolute;
+  right: 0;
+  top: .6rem;
+  z-index: 6
+}
+
+.LobbyStatusContainer .LobbyStatus {
+  align-items: center;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  font-weight: 800;
+  gap: .35rem;
+  max-width: 60vw
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown,
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow {
+  align-items: center;
+  display: flex
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown {
+  gap: .6rem;
+  padding: .2rem 1rem
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownLead {
+  align-items: center;
+  display: flex;
+  font-size: max(1.1rem, 12px);
+  gap: .4rem;
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownLead .svg-inline--fa,
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownLead.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownLead .svg-inline--fa path:only-of-type,
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownLead.svg-inline--fa path:only-of-type {
+  stroke: #171d33;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownLead:after {
+  color: #d2d2d2;
+  content: "·"
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownLabel {
+  color: #d2d2d2;
+  font-size: max(.85rem, 10px);
+  letter-spacing: .08em;
+  text-transform: uppercase
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownTime {
+  font-feature-settings: "tnum";
+  font-size: max(1.8rem, 18px);
+  font-variant-numeric: tabular-nums;
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownTime .svg-inline--fa,
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownTime.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownTime .svg-inline--fa path:only-of-type,
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownTime.svg-inline--fa path:only-of-type {
+  stroke: #171d33;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownTime.Soon {
   color: #1dd06d
 }
 
-.StudioMonetiseLink {
-  color: #82b3f5;
-  position: relative
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow {
+  font-size: max(1rem, 11px);
+  gap: .8rem;
+  padding: .3rem .5rem
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyTeamHint {
+  color: #d2d2d2;
+  font-weight: 700;
+  min-width: 0;
+  text-align: center
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad {
+  align-items: center;
+  border: 2px solid transparent;
+  color: var(--team);
+  display: flex;
+  flex-shrink: 0;
+  gap: .4rem;
+  padding: .15rem .5rem;
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad .svg-inline--fa,
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad .svg-inline--fa path:only-of-type,
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad.svg-inline--fa path:only-of-type {
+  stroke: #171d33;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad.Mine {
+  background: #394980;
+  border-color: var(--team)
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad .LobbyPadCount {
+  font-feature-settings: "tnum";
+  color: #fff;
+  font-variant-numeric: tabular-nums
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad.Full .LobbyPadCount {
+  color: #f39898
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPlayers {
+  font-feature-settings: "tnum";
+  align-items: center;
+  display: flex;
+  font-variant-numeric: tabular-nums;
+  gap: .5rem;
+  padding: 0 .4rem
+}
+
+.ShopHyperOffer {
+  align-items: center;
+  background-image: linear-gradient(100deg, #312998, #463bd9 45%, #2e80ee);
+  border-width: 2px;
+  box-sizing: border-box;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  font-size: 1rem;
+  gap: 1em;
+  grid-column: 1/-1;
+  min-height: 44px;
+  padding: .9em 1em;
+  transition: transform .1s
+}
+
+@media(hover:hover) {
+  .ShopHyperOffer:hover {
+    transform: scale(1.01)
+  }
+}
+
+.ShopHyperOffer.pad-focused {
+  transform: scale(1.01)
+}
+
+@media(hover:none) {
+  .ShopHyperOffer:active {
+    transform: scale(1.01)
+  }
+}
+
+.ShopHyperOffer .ShopHyperOfferLogo {
+  filter: brightness(0) invert(1);
+  flex-shrink: 0;
+  height: 2.6em;
+  width: 2.6em
+}
+
+.ShopHyperOffer .ShopHyperOfferTitle {
+  flex-grow: 1;
+  font-size: 1.4em;
+  font-weight: 800;
+  min-width: 0;
+  text-align: start
+}
+
+.ShopHyperOffer .ShopHyperOfferButton {
+  background-color: #f6f6f6;
+  color: #312998;
+  flex-shrink: 0;
+  font-size: 1.1em;
+  font-weight: 800;
+  padding: .5em 1em;
+  white-space: nowrap
+}
+
+.ShopHyperOffer.Compact {
+  border-width: 1px;
+  font-size: .85em;
+  gap: .4em;
+  min-height: 0;
+  padding: .2em .6em .2em .4em
+}
+
+.ShopHyperOffer.Compact .ShopHyperOfferLogo {
+  height: 1.3em;
+  width: 1.3em
+}
+
+.ShopHyperOffer.Compact .ShopHyperOfferTitle {
+  font-size: 1em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup {
+  display: flex;
+  gap: .5rem;
+  max-height: 75vh;
+  max-width: 55rem;
+  min-width: 40rem;
+  text-align: left
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicPopupBody {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  overflow-y: auto
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicPopupSubtitle {
+  color: #d2d2d2;
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 1rem 0 0
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicPopupSubtitle.Hidden {
+  display: none
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicPopupSchematicListContainer {
+  --boxEdgeColour: #2e3a66;
+  border-width: 2px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  padding: .5rem;
+  width: 100%
+}
+
+.SchematicImageContainer {
+  align-items: center;
+  display: flex;
+  font-size: 2rem;
+  height: 100%;
+  justify-content: center;
+  left: 0;
+  top: 0;
+  width: 100%;
+  z-index: 1
+}
+
+.SchematicImageContainer .LogoLoaderOuter {
+  border-color: #a4a4a4 #f6f6f6 #f6f6f6
+}
+
+.SchematicImageContainer .SchematicImage {
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%
+}
+
+.SchematicImageContainer .SchematicImage.SchematicImageFadeIn {
+  animation-duration: .3s;
+  animation-fill-mode: backwards;
+  animation-iteration-count: 1;
+  animation-name: fadeIn;
+  isolation: isolate
+}
+
+.SchematicImageContainer .SchematicImageError {
+  color: #d2d2d2;
+  opacity: .4
+}
+
+.MapVoteStrip .MapVoteCards[hidden] {
+  display: none
+}
+
+.MapVoteStrip .MapAddPrice {
+  font-feature-settings: "tnum";
+  align-items: center;
+  display: inline-flex;
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  gap: .25em
+}
+
+.MapVoteStrip .MapAddPrice .PremiumCurrencyIcon {
+  height: 1.1em;
+  width: 1.1em
+}
+
+.MapVoteStrip .MapVoteHeader .MapAddHeaderButton {
+  align-items: center;
+  background: none;
+  background: rgba(57, 73, 128, .4);
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  flex-shrink: 0;
+  font: inherit;
+  font-size: .9em;
+  font-weight: 700;
+  gap: .35em;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: .2em .55em;
+  position: relative;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit;
+  white-space: nowrap
 }
 
 @media(pointer:coarse) {
-  .StudioMonetiseLink:before {
+  .MapVoteStrip .MapVoteHeader .MapAddHeaderButton:before {
     content: "";
     inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
 
-.StudioMonetiseLink.StudioMonetiseArrowLink {
-  align-items: center;
-  align-self: flex-start;
-  display: inline-flex;
-  font-size: max(1.05rem, 12px);
-  gap: .4rem
-}
-
-.StudioMonetise .StudioMonetiseGames {
-  display: flex;
-  flex-direction: column;
-  gap: .6rem;
-  list-style: none;
-  margin: 0;
-  padding: 0
-}
-
-.StudioMonetise .StudioMonetiseGames .StudioMonetiseGame {
-  align-items: center;
-  background-color: #3c4b68;
-  border: 1px solid #101010;
-  color: #fff;
-  display: flex;
-  gap: 1rem;
-  justify-content: space-between;
-  padding: .9rem 1.1rem
+.MapVoteStrip .MapVoteHeader .MapAddHeaderButton:disabled {
+  cursor: default;
+  opacity: .7
 }
 
 @media(hover:hover) {
-  .StudioMonetise .StudioMonetiseGames .StudioMonetiseGame:hover {
-    background-color: #394980
+  .MapVoteStrip .MapVoteHeader .MapAddHeaderButton:hover {
+    background: #171d33
   }
 }
 
-.StudioMonetise .StudioMonetiseGames .StudioMonetiseGame.pad-focused {
-  background-color: #394980
+.MapVoteStrip .MapVoteHeader .MapAddHeaderButton.pad-focused {
+  background: #171d33
 }
 
 @media(hover:none) {
-  .StudioMonetise .StudioMonetiseGames .StudioMonetiseGame:active {
-    background-color: #394980
+  .MapVoteStrip .MapVoteHeader .MapAddHeaderButton:active {
+    background: #171d33
   }
 }
 
-.StudioMonetise .StudioMonetiseGames .StudioMonetiseGame .StudioMonetiseGameText {
-  display: flex;
-  flex-direction: column;
-  gap: .3rem;
-  min-width: 0
+@container mapVoteStrip (max-width: 33em) {
+  .MapVoteStrip .MapVoteHeader:has(.ShopHyperOffer):has(.MapAddHeaderButton) .ShopHyperOffer {
+    grid-area: 2/1
+  }
+
+  .MapVoteStrip .MapVoteHeader:has(.ShopHyperOffer):has(.MapAddHeaderButton) .MapVoteHide {
+    justify-self: end
+  }
+
+  .MapVoteStrip .MapVoteHeader:has(.ShopHyperOffer):has(.MapAddHeaderButton) .MapVoteHide:before {
+    bottom: 0
+  }
+
+  .MapVoteStrip .MapVoteHeader:has(.ShopHyperOffer):has(.MapAddHeaderButton) .MapAddHeaderButton {
+    grid-area: 2/2;
+    justify-self: end;
+    margin: 0 0 .4em .4em
+  }
 }
 
-.StudioMonetise .StudioMonetiseGames .StudioMonetiseGame .StudioMonetiseGameTitle {
-  font-size: max(1.25rem, 14px);
-  font-weight: 800;
-  overflow-wrap: anywhere
-}
-
-.StudioMonetise .StudioMonetiseGames .StudioMonetiseGame .StudioMonetiseGameCounts {
-  color: #d2d2d2;
-  display: flex;
-  flex-wrap: wrap;
-  font-size: max(1.05rem, 12px);
-  gap: .3rem .8rem
-}
-
-.StudioMonetise .StudioMonetiseGames .StudioMonetiseGame .StudioMonetiseGameCounts .StudioMonetiseGameInReview {
-  color: #ffd572
-}
-
-.StudioMonetise .StudioMonetiseGames .StudioMonetiseGame>.svg-inline--fa {
-  color: #82b3f5;
-  flex-shrink: 0
-}
-
-.StudioMonetise .StudioMonetiseNoGames {
+.MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardAdded {
   align-items: center;
-  font-size: max(1.15rem, 13px);
-  text-align: center
+  background: #3fd2f2;
+  bottom: .4em;
+  color: #171d33;
+  display: flex;
+  font-size: .75em;
+  font-weight: 900;
+  gap: .25em;
+  max-width: calc(100% - .8em);
+  overflow: hidden;
+  padding: .05em .4em;
+  position: absolute;
+  right: .4em;
+  text-overflow: ellipsis;
+  white-space: nowrap
 }
 
-.StudioMonetise .StudioMonetiseNoGames>.svg-inline--fa {
-  color: #ffb914;
-  font-size: max(2.4rem, 26px)
+.MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardAdded .MapVoteCardAddedText {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis
 }
 
-.StudioMonetise .StudioMonetiseNoGames p {
-  color: #d2d2d2;
-  margin: 0
+.MapVoteStrip .MapAddPicker .MapAddPickerHeader {
+  background: transparent
 }
 
-.StudioMonetise .StudioMonetiseNoGames .StudioMonetiseNoGamesLink {
-  align-items: center;
-  display: inline-flex;
-  gap: .4rem
+.MapVoteStrip .MapAddPicker .MapAddPickerMaps {
+  grid-gap: .4em;
+  display: grid;
+  gap: .4em;
+  grid-template-columns: repeat(auto-fill, minmax(8.5em, 1fr));
+  max-height: min(18em, 60cqh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 .5em .5em
 }
 
-.PromptGenericPopup.CreatorAgreementPopup {
+.MapVoteStrip .MapAddPicker .MapAddPickerMap {
+  box-sizing: content-box;
+  cursor: pointer;
   display: flex;
   flex-direction: column;
-  height: min(100vh - 5rem, 48rem);
-  height: min(100dvh - 5rem, 48rem);
-  width: min(40rem, 80vw)
-}
-
-.PromptGenericPopup.CreatorAgreementPopup>* {
-  flex-shrink: 0
-}
-
-.PromptGenericPopup.CreatorAgreementPopup .CreatorAgreementText {
-  background-color: #3c4b68;
-  display: flex;
-  flex: 1 1;
-  flex-direction: column;
-  font-size: max(1.15rem, 13px);
-  gap: 1.2rem;
-  margin-bottom: 1rem;
-  min-height: 0;
-  padding: 1.2rem 1.4rem;
+  min-width: 0;
+  overflow: hidden;
   text-align: left
 }
 
-.PromptGenericPopup.CreatorAgreementPopup .CreatorAgreementText h3 {
-  color: #fff;
-  font-size: max(1.35rem, 15px);
-  line-height: 1.25;
-  margin: 0 0 .4rem
+.MapVoteStrip .MapAddPicker .MapAddPickerMap .MapAddPickerMapImage {
+  aspect-ratio: 2/1;
+  background: #171d33;
+  display: block;
+  overflow: hidden
 }
 
-.PromptGenericPopup.CreatorAgreementPopup .CreatorAgreementText.CreatorAgreementTextPending {
+.MapVoteStrip .MapAddPicker .MapAddPickerMap .MapAddPickerMapImage img {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  width: 100%
+}
+
+.MapVoteStrip .MapAddPicker .MapAddPickerMap .MapAddPickerMapName {
+  font-size: .9em;
+  font-weight: 800;
+  overflow: hidden;
+  padding: .25em .45em;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+@media(hover:hover) {
+  .MapVoteStrip .MapAddPicker .MapAddPickerMap:hover {
+    --boxBackground: #394980;
+    --boxEdgeColour: #d2d2d2
+  }
+}
+
+.MapVoteStrip .MapAddPicker .MapAddPickerMap.pad-focused {
+  --boxBackground: #394980;
+  --boxEdgeColour: #d2d2d2
+}
+
+@media(hover:none) {
+  .MapVoteStrip .MapAddPicker .MapAddPickerMap:active {
+    --boxBackground: #394980;
+    --boxEdgeColour: #d2d2d2
+  }
+}
+
+.MapVoteStrip.Touch .MapVoteHeader .MapAddHeaderButton {
+  align-self: stretch;
+  min-height: 32px
+}
+
+.MapVoteStrip.Touch .MapVoteHeader:has(.MapAddHeaderButton) .ShopHyperOffer {
+  align-self: stretch
+}
+
+.MapVoteStrip.Touch .MapAddPicker .MapAddPickerMaps {
+  grid-template-columns: repeat(auto-fill, minmax(7em, 1fr))
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .MapVoteStrip.Touch .MapAddPicker {
+    display: flex;
+    flex: 1 1;
+    flex-direction: column;
+    min-height: min-content
+  }
+
+  .MapVoteStrip.Touch .MapAddPicker .MapAddPickerMaps {
+    align-items: start;
+    flex: 1 1;
+    grid-auto-columns: 7em;
+    grid-auto-flow: column;
+    grid-template-columns: none;
+    max-height: none;
+    min-height: min-content;
+    overflow-x: auto;
+    overflow-y: hidden
+  }
+}
+
+.MapAddConfirmCard {
   align-items: center;
-  color: #f6f6f6;
-  justify-content: center;
-  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
   text-align: center
 }
 
-.PromptGenericPopup.CreatorAgreementPopup .CreatorAgreementText p {
-  color: #f6f6f6;
-  line-height: 1.45;
-  margin: 0
+.MapAddConfirmCard img {
+  aspect-ratio: 2/1;
+  object-fit: cover;
+  width: min(16rem, 70vw)
 }
 
-.PromptGenericPopup.CreatorAgreementPopup .CreatorAgreementText p+p {
-  margin-top: .6rem
+.MapAddConfirmCard .MapAddConfirmName {
+  font-weight: 800
 }
 
-.PromptGenericPopup.CreatorAgreementPopup .PromptGenericPopupBodyPrimaryButton {
-  min-width: 12.5em
+.MapAddConfirmCard .MapAddConfirmText {
+  color: #d2d2d2;
+  font-size: .9em
 }
 
-.PromptGenericPopup.CreatorAgreementPopup .CreatorAgreementError {
-  color: #f39898;
-  margin-top: .75rem
-}
-
-.ScrollToEndText {
-  overflow-y: auto
-}
-
-.ScrollToEndText.ScrollToEndTextMoreBelow {
-  mask-image: linear-gradient(180deg, transparent 0, #000 0, #000 calc(100% - 3rem), transparent);
-  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 0, #000 calc(100% - 3rem), transparent)
-}
-
-.StudioMonetise .StudioMonetiseReviewQueue .StudioMonetiseQueueGames {
+.MapVoteOverlay {
+  container-type: size;
+  align-items: center;
+  align-items: safe center;
   display: flex;
-  flex-direction: column;
-  gap: 1.2rem;
-  list-style: none;
+  height: 100%;
+  justify-content: center;
+  left: 0;
+  pointer-events: none;
+  position: fixed;
+  right: 0;
+  top: 0;
+  z-index: 3
+}
+
+.MapVoteOverlay.Touch {
+  z-index: 6
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .MapVoteOverlay.Touch {
+    align-items: flex-start;
+    padding-inline: 4px;
+    z-index: 7
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .MapVoteOverlay.Touch {
+    padding-inline: max(4px, var(--hud-inset-left)) max(4px, var(--hud-inset-right));
+    z-index: 7
+  }
+}
+
+.MapVoteStrip {
+  --vote-width: min(72vw, max(280cqh, 40rem));
+  container: mapVoteStrip/inline-size;
+  box-sizing: border-box;
+  color: #fff;
+  font-size: max(1rem, 10px, var(--vote-width)/70);
+  pointer-events: auto;
+  width: var(--vote-width)
+}
+
+.MapVoteStrip .MapVoteHeader {
+  align-items: center;
+  background: #394980;
+  display: flex;
+  gap: .7em;
+  padding: .3em .4em .3em .7em
+}
+
+.MapVoteStrip .MapVoteHeader .MapVoteTitle {
+  font-weight: 800;
+  margin-right: auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.MapVoteStrip .MapVoteHeader .MapVoteHint {
+  color: #d2d2d2;
+  flex: 1 1;
+  font-size: .85em;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.MapVoteStrip .MapVoteHeader .MapVoteHide {
+  align-items: center;
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  color: #d2d2d2;
+  cursor: pointer;
+  display: flex;
+  flex-shrink: 0;
+  font: inherit;
+  font-weight: 700;
+  gap: .4em;
+  letter-spacing: inherit;
+  line-height: inherit;
   margin: 0;
-  padding: 0
+  padding: .2em .5em;
+  position: relative;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
 }
 
-.StudioMonetise .StudioMonetiseReviewQueue .StudioMonetiseQueueGames .StudioMonetiseQueueGame {
+@media(pointer:coarse) {
+  .MapVoteStrip .MapVoteHeader .MapVoteHide:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+@media(hover:hover) {
+  .MapVoteStrip .MapVoteHeader .MapVoteHide:hover {
+    color: #fff
+  }
+}
+
+.MapVoteStrip .MapVoteHeader .MapVoteHide.pad-focused {
+  color: #fff
+}
+
+@media(hover:none) {
+  .MapVoteStrip .MapVoteHeader .MapVoteHide:active {
+    color: #fff
+  }
+}
+
+.MapVoteStrip .MapVoteHeader .ShopHyperOffer {
+  flex: 0 1 auto;
+  min-width: 0;
+  position: relative
+}
+
+@media(pointer:coarse) {
+  .MapVoteStrip .MapVoteHeader .ShopHyperOffer:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) max(.7em/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+@container mapVoteStrip (max-width: 33em) {
+  .MapVoteStrip .MapVoteHeader:has(.ShopHyperOffer) {
+    grid-row-gap: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    row-gap: 0
+  }
+
+  .MapVoteStrip .MapVoteHeader:has(.ShopHyperOffer) .MapVoteHint {
+    display: none
+  }
+
+  .MapVoteStrip .MapVoteHeader:has(.ShopHyperOffer) .MapVoteTitle {
+    grid-area: 1/1;
+    margin-right: 0
+  }
+
+  .MapVoteStrip .MapVoteHeader:has(.ShopHyperOffer) .MapVoteHide {
+    grid-area: 1/2
+  }
+
+  .MapVoteStrip .MapVoteHeader:has(.ShopHyperOffer) .ShopHyperOffer {
+    grid-area: 2/1/3/3;
+    justify-self: start;
+    margin: 0 0 .4em;
+    max-width: 100%
+  }
+}
+
+.MapVoteStrip .MapVoteHyperLine {
+  color: #3fd2f2;
+  font-weight: 800;
+  overflow: hidden;
+  padding: .4em .7em 0;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.MapVoteStrip .MapVoteCards {
+  grid-gap: .5em;
+  display: grid;
+  gap: .5em;
+  grid-template-columns: repeat(var(--map-cards), minmax(0, 1fr));
+  padding: .5em
+}
+
+.MapVoteStrip.Touch {
+  --vote-width: min(48rem, 46vw);
+  font-size: max(1rem, 11px)
+}
+
+@media(orientation:portrait) {
+  .MapVoteStrip.Touch {
+    --vote-width: 94vw
+  }
+}
+
+.MapVoteStrip.Touch .MapVoteHeader .MapVoteHint {
+  display: none
+}
+
+.MapVoteStrip.Touch .MapVoteHeader {
+  padding-block: 0
+}
+
+.MapVoteStrip.Touch .MapVoteHeader .MapVoteHide {
+  align-self: stretch;
+  min-height: 32px
+}
+
+.MapVoteStrip.Touch .MapVoteCards {
+  gap: .4em;
+  padding: .4em
+}
+
+.MapVoteStrip.Touch .MapVoteCard .MapVoteCardImage .MapVoteCardVoteLabel {
+  display: none
+}
+
+.MapVoteStrip.Touch .MapVoteCard .MapVoteCardInfo {
+  padding: .2em .4em
+}
+
+.MapVoteStrip.Touch .MapVoteCard .MapVoteCardBar {
+  margin: 0 .4em
+}
+
+.MapVoteStrip.Touch .MapVoteCard .MapVoteCardFooter {
+  min-height: 0;
+  padding: .15em .4em .25em
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .MapVoteStrip.Touch {
+    --vote-width: 100cqw;
+    font-size: clamp(12px, var(--vote-width)/26, 16px)
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: minmax(0, 1fr) auto auto
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardImage {
+    align-self: stretch;
+    grid-column: 1/-1
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardInfo {
+    display: contents
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardInfo .MapVoteCardName {
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    display: -webkit-box;
+    grid-column: 1/-1;
+    line-height: 1.2;
+    padding: .2em .4em 0;
+    white-space: normal
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardInfo .MapVoteCardVotes {
+    grid-area: 3/2;
+    padding: 0 .4em .2em
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardBar {
+    align-self: center;
+    grid-area: 3/1;
+    margin: 0 0 .2em .4em
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardFooter {
+    display: none
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardImage {
+    aspect-ratio: 1
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .MapVoteStrip.Touch {
+    --vote-width: 100cqw;
+    display: flex;
+    flex-direction: column;
+    font-size: clamp(11px, var(--vote-width)/40, 16px);
+    height: 100cqh;
+    min-height: min-content
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: minmax(0, 1fr) auto auto
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardImage {
+    align-self: stretch;
+    grid-column: 1/-1
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardInfo {
+    display: contents
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardInfo .MapVoteCardName {
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    display: -webkit-box;
+    grid-column: 1/-1;
+    line-height: 1.2;
+    padding: .2em .4em 0;
+    white-space: normal
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardInfo .MapVoteCardVotes {
+    grid-area: 3/2;
+    padding: 0 .4em .2em
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardBar {
+    align-self: center;
+    grid-area: 3/1;
+    margin: 0 0 .2em .4em
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardFooter {
+    display: none
+  }
+
+  .MapVoteStrip.Touch .MapVoteCards {
+    flex: 1 1;
+    grid-template-rows: minmax(min-content, 1fr)
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardImage {
+    aspect-ratio: auto;
+    contain: size
+  }
+}
+
+.MapVoteStrip .MapVoteCard {
+  cursor: pointer;
   display: flex;
   flex-direction: column;
-  gap: .5rem
+  min-width: 0;
+  overflow: hidden;
+  position: relative;
+  text-align: left;
+  transition: background-color .12s, border-color .12s
+}
+
+@media(hover:hover) {
+  .MapVoteStrip .MapVoteCard:not(.Mine):hover {
+    --boxBackground: #394980;
+    --boxEdgeColour: #d2d2d2
+  }
+
+  .MapVoteStrip .MapVoteCard:not(.Mine):hover .MapVoteCardImage .SchematicImageContainer,
+  .MapVoteStrip .MapVoteCard:not(.Mine):hover .MapVoteCardImage img {
+    filter: brightness(1.12);
+    transform: scale(1.06)
+  }
+
+  .MapVoteStrip .MapVoteCard:not(.Mine):hover .MapVoteCardImage .MapVoteCardVoteLabel {
+    opacity: 1
+  }
+}
+
+.MapVoteStrip .MapVoteCard:not(.Mine).pad-focused {
+  --boxBackground: #394980;
+  --boxEdgeColour: #d2d2d2
+}
+
+.MapVoteStrip .MapVoteCard:not(.Mine).pad-focused .MapVoteCardImage .SchematicImageContainer,
+.MapVoteStrip .MapVoteCard:not(.Mine).pad-focused .MapVoteCardImage img {
+  filter: brightness(1.12);
+  transform: scale(1.06)
+}
+
+.MapVoteStrip .MapVoteCard:not(.Mine).pad-focused .MapVoteCardImage .MapVoteCardVoteLabel {
+  opacity: 1
+}
+
+@media(hover:none) {
+  .MapVoteStrip .MapVoteCard:not(.Mine):active {
+    --boxBackground: #394980;
+    --boxEdgeColour: #d2d2d2
+  }
+
+  .MapVoteStrip .MapVoteCard:not(.Mine):active .MapVoteCardImage .SchematicImageContainer,
+  .MapVoteStrip .MapVoteCard:not(.Mine):active .MapVoteCardImage img {
+    filter: brightness(1.12);
+    transform: scale(1.06)
+  }
+
+  .MapVoteStrip .MapVoteCard:not(.Mine):active .MapVoteCardImage .MapVoteCardVoteLabel {
+    opacity: 1
+  }
+}
+
+.MapVoteStrip .MapVoteCard.Mine {
+  --boxEdgeColour: #ffb914;
+  cursor: default
+}
+
+.MapVoteStrip .MapVoteCard.Mine .MapVoteCardBar i {
+  background: #ffb914
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardImage {
+  aspect-ratio: 2/1;
+  background: #171d33;
+  overflow: hidden;
+  position: relative
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardImage .SchematicImageContainer {
+  inset: 0;
+  position: absolute;
+  z-index: auto
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardImage img {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  width: 100%
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardImage .SchematicImageContainer,
+.MapVoteStrip .MapVoteCard .MapVoteCardImage img {
+  transition: transform .2s, filter .2s
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardVoteLabel {
+  background: #ffb914;
+  color: #171d33;
+  font-weight: 900;
+  left: 50%;
+  letter-spacing: .05em;
+  max-width: calc(100% - .8em);
+  opacity: 0;
+  overflow: hidden;
+  padding: .2em .8em;
+  pointer-events: none;
+  position: absolute;
+  text-overflow: ellipsis;
+  text-transform: uppercase;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  transition: opacity .12s;
+  white-space: nowrap
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardMutation,
+.MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardNew {
+  font-size: .75em;
+  font-weight: 900;
+  left: .4em;
+  padding: .05em .4em;
+  position: absolute
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardNew {
+  background: linear-gradient(125deg, #14924c, #1dd06d);
+  top: .4em
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardMutation {
+  background: #ffb914;
+  bottom: .4em;
+  color: #171d33;
+  letter-spacing: .05em;
+  text-transform: uppercase
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardCheck {
+  background: #ffb914;
+  color: #171d33;
+  display: grid;
+  height: 1.6em;
+  place-items: center;
+  position: absolute;
+  right: .4em;
+  top: .4em;
+  width: 1.6em
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardInfo {
+  align-items: center;
+  display: flex;
+  gap: .4em;
+  padding: .35em .5em .25em
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardInfo .MapVoteCardName {
+  font-weight: 800;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardInfo .MapVoteCardVotes {
+  font-feature-settings: "tnum";
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  gap: .3em;
+  margin-left: auto
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardBar {
+  background: #171d33;
+  height: .3em;
+  margin: 0 .5em;
+  position: relative
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardBar i {
+  background: #5899f1;
+  bottom: 0;
+  left: 0;
+  position: absolute;
+  top: 0;
+  transition: width .3s
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardFooter {
+  align-items: center;
+  display: flex;
+  gap: .4em;
+  min-height: 1.6em;
+  padding: .25em .5em .35em
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardFooter .MapVoteCardHeads {
+  display: flex;
+  font-size: .9em;
+  gap: .15em;
+  min-width: 0
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardFooter .MapVoteCardHeads .ProfilePicture {
+  transform: translateY(-.25em)
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardFooter .MapVoteCardChance {
+  font-feature-settings: "tnum";
+  color: #d2d2d2;
+  flex-shrink: 0;
+  font-size: .8em;
+  font-variant-numeric: tabular-nums;
+  margin-left: auto
+}
+
+.MapVoteChip {
+  align-items: center;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  font-size: max(1rem, 10px);
+  gap: .6rem;
+  margin: 0 0 var(--over-keys-lift, 0);
+  padding: .35rem .8rem;
+  pointer-events: auto;
+  position: relative
+}
+
+@media(pointer:coarse) {
+  .MapVoteChip:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+.MapVoteChip .MapVoteChipLabel {
+  color: #d2d2d2;
+  font-weight: 700
+}
+
+.MapVoteChip .MapVoteChipVote {
+  font-weight: 800
+}
+
+.MapVoteChip .MapVoteChipShop {
+  align-items: center;
+  border-left: 1px solid hsla(0, 0%, 96%, .1);
+  color: #d2d2d2;
+  display: flex;
+  font-size: .85em;
+  gap: .4rem;
+  padding-left: .6rem
+}
+
+@media(hover:hover) {
+  .MapVoteChip:hover {
+    --boxBackground: #394980
+  }
+}
+
+.MapVoteChip.pad-focused {
+  --boxBackground: #394980
+}
+
+@media(hover:none) {
+  .MapVoteChip:active {
+    --boxBackground: #394980
+  }
+}
+
+.ClientGameOverHotbar {
+  height: 0;
+  pointer-events: none;
+  position: relative;
+  width: 0
+}
+
+.ClientGameCentreSlot {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  pointer-events: none;
+  transform: translateX(-50%)
+}
+
+.ClientGameCentreSlot.OverHotbar {
+  bottom: 1rem;
+  left: 0;
+  position: absolute
+}
+
+.ClientGameCentreSlot.AboveCrosshair,
+.ClientGameCentreSlot.BelowCrosshair {
+  left: 50%;
+  position: fixed;
+  z-index: 2
+}
+
+.ClientGameCentreSlot.Hidden {
+  visibility: hidden
+}
+
+.ClientGameCentreSlot.AboveCrosshair {
+  bottom: calc(50% + max(1.5rem, 28px))
+}
+
+.ClientGameCentreSlot.BelowCrosshair {
+  top: calc(50% + max(2rem, 28px))
+}
+
+.MatchCountdownRing {
+  display: grid;
+  height: 4.4rem;
+  place-items: center;
+  position: relative;
+  width: 4.4rem
+}
+
+.MatchCountdownRing>svg {
+  inset: 0;
+  position: absolute;
+  transform: rotate(-90deg)
+}
+
+.MatchCountdownRing circle {
+  fill: none;
+  stroke-width: 4
+}
+
+.MatchCountdownRing .MatchCountdownRingTrack {
+  fill: #171d33;
+  stroke: hsla(0, 0%, 96%, .1)
+}
+
+.MatchCountdownRing .MatchCountdownRingFill {
+  stroke: #fff;
+  transition: stroke-dashoffset 1s linear
+}
+
+.MatchCountdownRing b {
+  font-size: 1.8rem;
+  position: relative
 }
 
 @keyframes rainbowShimmer {
@@ -604,290 +1574,83 @@
   }
 }
 
-.StudioMonetise .StudioMonetiseSection .CreatorProductRows {
+.MatchDeathCard {
+  --team: #f39898;
+  --cardWidth: 36rem;
   display: flex;
   flex-direction: column;
+  font-size: 1rem;
   gap: .6rem;
-  list-style: none;
-  margin: 0;
-  padding: 0
+  text-align: left;
+  width: min(var(--cardWidth), 90vw)
 }
 
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow {
-  container-type: inline-size;
+@media(min-width:926px) {
+  .MatchDeathCard {
+    width: clamp(22rem, 100vw - 2*(300px + 2rem) - 2rem - 8px, var(--cardWidth))
+  }
+}
+
+.MatchDeathCard .MatchDeathKiller {
+  grid-gap: .9em;
+  align-items: center;
+  display: grid;
+  gap: .9em;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  padding: .7em .9em
+}
+
+.MatchDeathCard .MatchDeathKiller .MatchCountdownRing {
+  height: 4.4em;
+  width: 4.4em
+}
+
+.MatchDeathCard .MatchDeathKiller .MatchCountdownRing b {
+  font-size: 1.8em
+}
+
+.MatchDeathCard .MatchDeathHead {
+  display: grid;
+  font-size: 2.4em;
+  height: 1.5em;
+  place-items: center;
+  width: 1.5em
+}
+
+.MatchDeathCard .MatchDeathHead.MatchDeathSkull {
+  background: #171d33;
+  color: #f39898;
+  font-size: 1.8em;
+  height: 2em;
+  width: 2em
+}
+
+.MatchDeathCard .MatchDeathWho {
   display: flex;
   flex-direction: column;
-  gap: .6rem;
-  padding: .8rem 1rem
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges {
-  display: inline-flex;
-  flex-wrap: wrap;
-  gap: .35rem
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge {
-  background-color: #394980;
-  color: #d2d2d2;
-  font-size: max(.95rem, 11px);
-  font-weight: 800;
-  padding: .15rem .6rem;
-  white-space: nowrap
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_editPending,
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_pendingReview {
-  background-color: #4c3706;
-  color: #ffd572
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_disabledByDeveloper,
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_rejected {
-  background-color: #5c1414;
-  color: #f39898
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon {
-  align-items: center;
-  background-color: #171d33;
-  display: flex;
-  flex-shrink: 0;
-  height: max(3.6rem, 40px);
-  image-rendering: pixelated;
-  justify-content: center;
-  width: max(3.6rem, 40px)
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>.TintedImage,
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>img {
-  height: 80%;
-  width: 80%
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>img {
-  object-fit: contain
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>.TintedImage {
-  transform: translateZ(0)
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>.svg-inline--fa {
-  color: #f6f6f6;
-  height: 55%;
-  width: 55%
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: .6rem 1rem
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowText {
-  flex: 1 1 14rem;
+  gap: .15em;
   min-width: 0
 }
 
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowText .CreatorProductRowName {
-  font-size: max(1.25rem, 14px);
-  font-weight: 800;
-  overflow-x: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowText .CreatorProductRowDescription {
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  color: #d2d2d2;
-  display: -webkit-box;
-  font-size: max(1.05rem, 12px);
-  margin-top: .2rem;
-  overflow-wrap: anywhere;
-  overflow-x: hidden;
-  overflow-y: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  white-space: normal
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowText .CreatorProductRowSku {
-  color: #adadad;
-  font-family: monospace;
-  font-size: max(1rem, 11px);
-  margin-top: .2rem;
-  overflow-x: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow.CreatorProductRowReviewing .CreatorProductRowText .CreatorProductRowName {
-  overflow-wrap: anywhere;
-  white-space: normal
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow.CreatorProductRowReviewing .CreatorProductRowText .CreatorProductRowDescription {
-  -webkit-line-clamp: unset
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowSide {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: .6rem .8rem;
-  justify-content: flex-end;
-  margin-left: auto
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowEdit {
-  font-size: max(1.05rem, 12px)
-}
-
-@media(pointer:coarse) {
-  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowEdit {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-@container (max-width: 480px) or (max-width: 46rem) {
-  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain {
-    display: grid;
-    grid-template: "icon text text" auto "side side edit" auto/auto minmax(0, 1fr) auto
-  }
-
-  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain>.CreatorProductIcon {
-    grid-area: icon
-  }
-
-  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain .CreatorProductRowText {
-    grid-area: text
-  }
-
-  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain .CreatorProductRowEdit {
-    align-self: center;
-    grid-area: edit
-  }
-
-  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain .CreatorProductRowSide {
-    grid-area: side;
-    justify-content: flex-start;
-    margin-left: 0
-  }
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductPrice {
-  align-items: center;
-  display: inline-flex;
-  font-size: max(1.2rem, 13px);
-  font-weight: 800;
-  gap: .35rem;
-  white-space: nowrap
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRejection {
+.MatchDeathCard .MatchDeathWho .MatchDeathEyebrow {
   color: #f39898;
-  font-size: max(1.05rem, 12px)
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev {
-  border-top: 1px solid hsla(0, 0%, 96%, .1);
-  display: flex;
-  flex-direction: column;
-  gap: .5rem;
-  padding-top: .6rem
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: .5rem .8rem
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon {
-  align-items: center;
-  background-color: #171d33;
-  display: flex;
-  flex-shrink: 0;
-  height: max(2.8rem, 32px);
-  image-rendering: pixelated;
-  justify-content: center;
-  width: max(2.8rem, 32px)
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>.TintedImage,
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>img {
-  height: 80%;
-  width: 80%
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>img {
-  object-fit: contain
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>.TintedImage {
-  transform: translateZ(0)
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>.svg-inline--fa {
-  color: #f6f6f6;
-  height: 55%;
-  width: 55%
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductDevChangeLabel {
-  color: #ffd572;
-  font-size: max(1rem, 11px);
-  font-weight: 800;
+  font-size: .8em;
+  letter-spacing: .1em;
   text-transform: uppercase
 }
 
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevButtons {
+.MatchDeathCard .MatchDeathWho .MatchDeathName {
+  color: var(--teamText, var(--team));
+  font-size: 1.7em;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.MatchDeathCard .MatchDeathWho .MatchDeathDetail {
   align-items: center;
+  color: #d2d2d2;
   display: flex;
-  flex-wrap: wrap;
-  font-size: max(1.05rem, 12px);
-  gap: .6rem .8rem
-}
-
-@media(pointer:coarse) {
-
-  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevButtons>.GoldButton,
-  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevButtons>.RedButton {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductSaleActions {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: .6rem .8rem;
-  justify-content: center
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductSaleActions .NewButton,
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductSaleActions .SecondaryButton {
-  font-size: max(1.05rem, 12px)
-}
-
-@media(pointer:coarse) {
-
-  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductSaleActions .NewButton,
-  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductSaleActions .SecondaryButton {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductSaleActions {
-  justify-content: flex-start
+  font-size: .95em;
+  gap: .4em
 }

@@ -1,590 +1,810 @@
 export const id = 307;
 export const ids = [307];
 export const modules = {
-  39255: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      d: () => dk,
-      h: () => lk,
-      j: () => Ik
+  41549: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => CE,
+      d: () => cE,
+      f: () => IE
     });
-    var rk = jk(1383),
-      Yk = jk.n(rk),
-      Qk = jk(2089),
-      wk = jk(745),
-      Tk = jk(4211),
-      ck = jk(1528),
-      yk = jk(2691),
-      Uk = jk(1970),
-      Ak = jk(2782),
-      Ck = jk(3224),
-      Ek = jk(3303),
-      Gk = jk(4688),
-      Lk = jk(4018),
-      Dk = jk(4871),
-      bk = jk(5299),
-      Bk = jk(1413);
+    var uE = XE(4444);
 
-    function Ik(kk, Rk) {
-      (0, yk.usePurchasesAllowed)(), (0, Dk.i)();
-      const jk = Rk && (0, Qk.d)(wk.g.id, Date.now());
-      return (0, Lk.i)() && (!kk || jk)
+    function OE(EE) {
+      return Number.isInteger(EE) && EE > 0 && EE <= uE.p
     }
 
-    function dk(kk) {
-      let {
-        waitingCount: Rk,
-        hasHyperRank: jk,
-        accruing: rk
-      } = kk;
-      const {
-        t: yk
-      } = (0, ck.D)(), Ck = Ik(jk, rk), Lk = rk && (0, Qk.d)(wk.g.id, Date.now()), Dk = (0, bk.e)(Ck && Lk);
-      if (!Ck) return null;
-      const dk = () => {
-          (0, Gk.b)({
-            productId: Tk.q.id,
-            start: "ask",
-            source: "seasonPassGift"
-          })
-        },
-        Sk = Yk()("SeasonPassHyperUpsell", {
-          SeasonPassHyperUpsellWithTierGift: Dk
-        });
-      return jk ? (0, Bk.jsxs)("div", {
-        className: Sk,
-        children: [(0, Bk.jsxs)(Uk.t, {
-          className: "SeasonPassHyperUpsellButton",
-          onClick: dk,
-          children: [Ek.e, " ", yk("homePage:giftHyperRank")]
-        }), Dk && (0, Bk.jsx)(bk.b, {
-          className: "SeasonPassHyperUpsellButtonTierGift",
-          source: "seasonPassTierGift"
-        })]
-      }) : (0, Bk.jsxs)("div", {
-        className: Sk,
-        children: [Rk > 0 && (0, Bk.jsx)("span", {
-          className: "SeasonPassHyperUpsellText",
-          children: 1 === Rk ? yk("seasonPass:hyperRewardWaiting") : yk("seasonPass:hyperRewardsWaiting", {
-            count: Rk
-          })
-        }), (0, Bk.jsxs)("span", {
-          className: "SeasonPassHyperUpsellButtonWrapper",
-          children: [(0, Bk.jsxs)(Uk.t, {
-            className: "SeasonPassHyperUpsellButton",
-            onClick: () => {
-              lk("seasonPass")
-            },
-            children: [(0, Bk.jsx)(Ak.e, {}), " ", yk("homePage:getHyperRank")]
-          }), Rk > 0 && (0, Bk.jsx)("span", {
-            className: "SeasonPassHyperUpsellCount",
-            children: Rk
-          })]
-        }), Lk && (0, Bk.jsxs)("span", {
-          className: "SeasonPassHyperUpsellGifts",
-          children: [(0, Bk.jsxs)(Uk._, {
-            className: "SeasonPassHyperUpsellGift",
-            ariaLabel: yk("homePage:giftHyperRank"),
-            onClick: dk,
-            children: [Ek.e, Dk ? (0, Bk.jsxs)(Bk.Fragment, {
-              children: [(0, Bk.jsxs)("span", {
-                className: "SeasonPassHyperUpsellGiftText SeasonPassHyperUpsellGiftTextFull",
-                children: [" ", yk("homePage:giftHyperRank")]
-              }), (0, Bk.jsxs)("span", {
-                className: "SeasonPassHyperUpsellGiftText SeasonPassHyperUpsellGiftTextShort",
-                children: [" ", yk("general:gift")]
-              })]
-            }) : (0, Bk.jsxs)("span", {
-              className: "SeasonPassHyperUpsellGiftText",
-              children: [" ", yk("general:gift")]
-            })]
-          }), Dk && (0, Bk.jsx)(bk.b, {
-            className: "SeasonPassHyperUpsellTierGift",
-            source: "seasonPassTierGift"
-          })]
-        })]
-      })
+    function pE(EE, mE, XE, pE) {
+      const DE = (0, uE.mb)(mE);
+      return void 0 === mE.reward || pE && OE(mE.reward) || DE.push(`reward must be an integer 1-${uE.p}, in a set with a reward`), (0, uE.hb)(EE) || DE.push(`id must match ${uE.e} and not be a prototype key`), mE.progress && (Object.hasOwn(XE, mE.progress.counter) || DE.push(`progress counter "${mE.progress.counter}" is not declared`), (0, uE.kb)(mE.progress.target, uE.D) || DE.push(`progress target must be an integer ${uE.D}-${uE.n}`)), void 0 === mE.xp || Number.isInteger(mE.xp) && mE.xp > 0 && mE.xp <= uE.w || DE.push(`xp must be an integer 1-${uE.w}`), void 0 === mE.category || uE.c.includes(mE.category) || DE.push(`category must be one of ${uE.c.join(", ")}`), void 0 !== mE.addedAt && Number.isNaN(Date.parse(mE.addedAt)) && DE.push("addedAt must be an ISO date"), UE(mE.retiresAt) || DE.push(lE), DE.map((mE => `${EE}: ${mE}`))
+    }
+    const lE = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
+
+    function UE(EE) {
+      return void 0 === EE || /(Z|[+-]\d\d:\d\d)$/.test(EE) && !Number.isNaN(Date.parse(EE))
     }
 
-    function lk(kk) {
-      (0, Qk.d)(wk.g.id, Date.now()) ? (0, Gk.b)({
-        productId: Tk.q.id,
-        start: "me",
-        source: kk
-      }) : (0, Ck.u)({
-        mode: "self",
-        source: kk,
-        openItem: "superRank"
-      })
+    function DE(EE, mE) {
+      return void 0 === mE || void 0 !== EE.retiresAt && Date.parse(EE.retiresAt) <= Date.parse(mE) ? EE : {
+        ...EE,
+        retiresAt: mE
+      }
     }
-  },
-  39244: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      d: () => Ok,
-      g: () => mk,
-      i: () => Pk,
-      l: () => uk
-    });
-    var rk = jk(76),
-      Yk = jk(1383),
-      Qk = jk.n(Yk),
-      wk = jk(5128),
-      Tk = jk(4904),
-      ck = jk(757);
-    var yk = jk(1528),
-      Uk = jk(1828),
-      Ak = jk(5105),
-      Ck = jk(5307),
-      Ek = jk(5323),
-      Gk = jk(5161),
-      Lk = jk(1867),
-      Dk = jk(1642),
-      bk = jk(4895),
-      Bk = jk(4937),
-      Ik = jk(1454),
-      dk = jk(4977),
-      lk = jk(2782),
-      Sk = jk(5147),
-      qk = jk(2691),
-      nk = jk(2220),
-      Kk = jk(4277),
-      ak = jk(1970),
-      pk = jk(2978),
-      zk = jk(6674),
-      Fk = jk(39248),
-      Hk = jk(4580),
-      Zk = jk(4587),
-      tk = jk(4009),
-      Xk = jk(1413);
-
-    function xk(kk) {
-      let {
-        reward: Rk
-      } = kk;
-      const {
-        t: jk
-      } = (0, yk.D)(), {
-        userContext: rk
-      } = (0, Ik.d)(), Yk = (0, tk.b)(), Qk = rk.getOwnedCosmeticPacks(), wk = (0, Ak.y)(Rk);
-      if ("cosmetic" !== Rk.kind || null === Rk.pack || !Qk.includes(Rk.pack) || null === wk) return null;
-      const Tk = function(kk, Rk, jk) {
-        if (0 === Object.keys(jk.cosmetics).length) return null === jk.emote ? null : (0, Hk.q)(kk).includes(jk.emote) ? [] : [
-          ["emote", (0, Hk.i)(kk, jk.emote)]
-        ];
-        const rk = (0, Zk.d)(kk.dailyDrop, Rk);
-        return (0, Hk.j)(jk.cosmetics, kk.getPlayerCosmetics(), Rk, ((kk, Rk) => (0, Zk.g)(rk, kk, Rk)))
-      }(rk, Qk, wk);
-      if (null === Tk) return null;
-      const ck = 0 === Tk.length;
-      return (0, Xk.jsxs)(ak.d, {
-        className: "SeasonPassRewardPreviewEquip",
-        disabled: ck,
-        onClick: () => {
-          (0, Fk.c)(rk, Tk), Yk()
-        },
-        children: [ck && (0, Xk.jsx)(Lk.e, {
-          name: "check"
-        }), jk(ck ? "seasonPass:equipped" : "seasonPass:equip")]
-      })
-    }
-    var Jk = jk(39253),
-      Nk = jk(39255),
-      vk = jk(5154);
-
-    function fk(kk) {
-      let {
-        reward: Rk,
-        rewardKey: jk,
-        tileState: Yk,
-        claiming: Qk,
-        hasHyperRank: wk,
-        skipPrice: Tk,
-        confirmedSkipPrice: ck,
-        boostChoice: Uk,
-        onClaim: Ak,
-        closePreview: Ck,
-        reopenPreview: Ek
-      } = kk;
-      const {
-        t: Gk,
-        selectedLanguage: Dk
-      } = (0, yk.D)(), bk = (0, qk.usePurchasesAllowed)(), [Bk, Ik] = (0, rk.useState)(!1), [dk, Sk] = (0, rk.useState)(null), Fk = (0, rk.useRef)(!1), Hk = (0, rk.useRef)(!0), Zk = (0, rk.useRef)(jk);
-      Zk.current = jk;
-      const {
-        tier: tk
-      } = jk, fk = (0, vk.c)(Rk);
-      (0, rk.useEffect)((() => (Hk.current = !0, () => {
-        Hk.current = !1
-      })), []), (0, rk.useEffect)((() => {
-        null === ck || Fk.current || (Fk.current = !0, Ik(!0), (0, Jk.f)(tk, ck).then((kk => {
-          Hk.current ? (Ik(!1), Sk(kk)) : null !== kk && nk.e.showMessage({
-            translationKey: kk
-          })
-        })))
-      }), [ck, tk]);
-      return (0, Xk.jsxs)(Xk.Fragment, {
-        children: [(0, Xk.jsxs)("div", {
-          className: "SeasonPassRewardPreviewActions",
-          children: ["claimed" === Yk && (0, Xk.jsx)(xk, {
-            reward: Rk
-          }), "claimable" === Yk && (0, Xk.jsx)(ak.j, {
-            loading: Qk,
-            padDefaultFocus: !0,
-            onClick: () => {
-              Ak(Uk ? "use" : void 0)
-            },
-            children: Gk(Uk ? "seasonPass:useNow" : "seasonPass:claimShort")
-          }), (null !== Tk || Bk) && (0, Xk.jsx)(ak.j, {
-            className: "SeasonPassRewardPreviewSkip",
-            loading: Bk,
-            padDefaultFocus: !0,
-            onClick: () => {
-              null !== Tk && (async kk => {
-                Ck();
-                const jk = await (0, Jk.c)(Gk, Dk.code, Rk, tk, kk);
-                Ek(jk ? kk : null)
-              })(Tk)
-            },
-            analyticsClick: {
-              id: "season_pass.skip",
-              value: `${tk}:${Tk}`
-            },
-            children: (0, Xk.jsxs)("span", {
-              className: "SeasonPassRewardPreviewSkipLabel",
-              children: [Gk("seasonPass:skipToTier", {
-                tier: tk
-              }), (0, Xk.jsx)("span", {
-                children: "\xb7"
-              }), (0, Xk.jsx)(Kk.g, {
-                amount: null !== Tk && void 0 !== Tk ? Tk : ck
-              })]
-            })
-          }), !wk && bk && (0, Xk.jsxs)(ak.t, {
-            className: "SeasonPassRewardPreviewHyper",
-            onClick: () => {
-              Ck(), (0, Nk.h)(`seasonPassLocked:${fk}`)
-            },
-            analyticsClick: {
-              id: "season_pass.get_hyper",
-              value: fk
-            },
-            children: [(0, Xk.jsx)(lk.e, {}), " ", Gk("homePage:getHyperRank")]
-          })]
-        }), "claimable" === Yk && Uk && (0, Xk.jsxs)(pk.e, {
-          className: "SeasonPassRewardPreviewSaveForLater",
-          disabled: Qk,
-          onClick: () => {
-            const kk = jk;
-            Ak("save").then((Rk => {
-              const jk = Zk.current;
-              Rk && Hk.current && jk.tier === kk.tier && jk.track === kk.track && Ck()
-            }))
-          },
-          children: [(0, Xk.jsx)(zk.c, {}), Gk("seasonPass:saveForLater")]
-        }), null !== dk && (0, Xk.jsxs)("div", {
-          className: "SeasonPassRewardPreviewError SmallTextBold",
-          children: [(0, Xk.jsx)(Lk.e, {
-            name: "triangle-exclamation"
-          }), " ", Gk(dk)]
-        })]
-      })
-    }
-    var ik = jk(5320),
-      Vk = jk(4854);
-    let sk = null;
-
-    function uk(kk, Rk) {
-      let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      Pk((0, Xk.jsx)(gk, {
-        reward: kk,
-        rewardKey: Rk,
-        confirmedSkipPrice: jk
-      }))
-    }
-
-    function Pk(kk) {
-      const Rk = Uk.NotificationProvider.showCustomPopup({
-        body: kk
-      });
-      sk = Rk, Rk.getResult().finally((() => {
-        sk === Rk && (sk = null)
-      }))
-    }
-
-    function mk() {
-      var kk;
-      null === (kk = sk) || void 0 === kk || kk.tearDownNotification()
-    }
-    const hk = {
-      held: "gift",
-      claimed: "check",
-      claimable: "gift",
-      needsHyper: "lock",
-      locked: "lock"
-    };
-
-    function gk(kk) {
-      var Rk;
-      let {
-        reward: jk,
-        rewardKey: Yk,
-        confirmedSkipPrice: Tk
-      } = kk;
-      const {
-        t: ck,
-        selectedLanguage: Uk
-      } = (0, yk.D)(), {
-        userContext: bk
-      } = (0, Ik.d)(), dk = (0, Ek.i)("listen"), qk = "loaded" === dk.status ? dk.view : null, nk = (0, Ak.B)(jk), Kk = (0, rk.useMemo)((() => null === nk ? (0, Ak.y)(jk) : null), [jk, nk]), {
-        tier: ak,
-        track: pk
-      } = Yk, zk = null !== qk && ak === qk.config.tierCount, Fk = null !== (Rk = null === qk || void 0 === qk ? void 0 : qk.tileState(Yk)) && void 0 !== Rk ? Rk : null, Hk = (0, Gk.f)((0, Ak.q)(jk)), Zk = (0, ik.y)(), tk = "superGemBonus" === jk.kind && "claimed" === Fk ? jk.bundleSku : null, {
-        bonuses: xk,
-        loading: Jk
-      } = (0, Vk.d)(null !== tk), Nk = null === tk ? void 0 : xk.get(tk), vk = (null === Nk || void 0 === Nk ? void 0 : Nk.track) === pk ? "held" : Fk;
-      return (0, Xk.jsxs)("div", {
-        className: Qk()("PromptGenericPopup SeasonPassRewardPreview", `SeasonPassRewardPreview-${pk}`, {
-          SeasonPassRewardPreviewFinal: zk
-        }),
-        children: [(0, Xk.jsx)(Dk.c, {
-          children: (0, Ak.p)(jk, ck, Uk.code)
-        }), (0, Xk.jsxs)("div", {
-          className: "SeasonPassRewardPreviewHeader",
-          children: [(0, Xk.jsx)("span", {
-            className: "SeasonPassRewardPreviewTier SmallTextBold",
-            children: ck("seasonPass:previewTier", {
-              tier: ak
-            })
-          }), (0, Xk.jsxs)("span", {
-            className: "SeasonPassRewardPreviewTrack SmallTextBold",
-            children: ["hyper" === pk ? (0, Xk.jsx)(lk.e, {}) : (0, Xk.jsx)(Lk.e, {
-              name: "star"
-            }), ck("hyper" === pk ? "seasonPass:hyperTrack" : "seasonPass:freeTrack")]
-          }), zk && (0, Xk.jsx)("span", {
-            className: "SeasonPassRewardPreviewFinalTag SmallTextBold",
-            children: ck("seasonPass:finalReward")
-          })]
-        }), (0, Xk.jsxs)("div", {
-          className: Qk()("SeasonPassRewardPreviewStage", {
-            SeasonPassRewardPreviewStageGameArt: null !== Hk.src
-          }),
-          style: null !== Hk.src ? {
-            "--previewGameArt": `url("${Hk.src}")`
-          } : void 0,
-          children: [null !== nk && (0, Xk.jsx)("div", {
-            className: "SeasonPassRewardPreviewProfileEffect",
-            children: (0, Xk.jsx)(Bk.b, {
-              profileEffect: nk,
-              name: bk.getPlayerName(),
-              cosmetics: bk.getPlayerCosmetics()
-            })
-          }), null !== Kk && (0, Xk.jsx)(Ok, {
-            outfit: Kk
-          }), null === nk && null === Kk && (0, Xk.jsx)("div", {
-            className: "SeasonPassRewardPreviewIcon",
-            children: (0, Xk.jsx)(Sk.b, {
-              reward: jk
-            })
-          })]
-        }), null !== qk && null !== Fk && "empty" !== Fk && (0, Xk.jsxs)(Xk.Fragment, {
-          children: [!Jk && null !== vk && "empty" !== vk && (0, Xk.jsxs)("div", {
-            className: Qk()("SeasonPassRewardPreviewState SmallTextBold", `SeasonPassRewardPreviewState-${vk}`),
-            children: [(0, Xk.jsx)(Lk.e, {
-              name: hk[vk]
-            }), ek(ck, qk, Yk, vk, jk)]
-          }), (0, Xk.jsx)(fk, {
-            reward: jk,
-            rewardKey: Yk,
-            tileState: Fk,
-            claiming: "loaded" === dk.status && dk.claimingKeys.has((0, Ck.r)(Yk)),
-            hasHyperRank: qk.state.hasHyperRank,
-            skipPrice: (0, Ck.n)(qk) && ("free" === pk || qk.state.hasHyperRank) ? (0, wk.g)(qk.config, qk.state.xp, ak) : null,
-            confirmedSkipPrice: Tk,
-            boostChoice: (0, Ck.o)(jk, qk, Zk),
-            onClaim: kk => Ek.e.claim(Yk, kk),
-            closePreview: mk,
-            reopenPreview: kk => {
-              uk(jk, Yk, kk)
+    const qE = function(EE) {
+        var mE, XE, qE, CE, IE;
+        const cE = null !== (mE = EE.counters) && void 0 !== mE ? mE : {},
+          LE = function(EE) {
+            const mE = [],
+              XE = EE.scope === uE.bb;
+            (0, uE.hb)(EE.scope) || mE.push(`scope must match ${uE.e} and not be a prototype key`), XE !== (EE.games === uE.A) ? mE.push(`games is "${uE.A}" exactly for the ${uE.bb} set`) : 0 === EE.games.length && mE.push("games must list at least one analytics id"), Number.isNaN(Date.parse(EE.launchedAt)) && mE.push("launchedAt must be an ISO date"), UE(EE.retiresAt) || mE.push(lE), void 0 === EE.killsPerVictim || Number.isInteger(EE.killsPerVictim) && EE.killsPerVictim > 0 || mE.push("killsPerVictim must be a positive integer");
+            const {
+              seedVersion: OE = null
+            } = EE;
+            null === OE || Number.isInteger(OE) && OE > 0 || mE.push("seedVersion must be a positive integer");
+            for (const pE in EE.counters) {
+              (0, uE.hb)(pE) || mE.push(`counter ${pE} must match ${uE.e} and not be a prototype key`);
+              const {
+                kind: OE = "sum",
+                mirrorsStat: lE,
+                mirrorsMatch: UE,
+                maxPerMinute: DE,
+                counts: qE,
+                skipsCreative: CE,
+                showsMaxPerMinute: IE
+              } = EE.counters[pE];
+              CE && !XE && mE.push(`counter ${pE}: only the ${uE.bb} set's counters skip creative (achievementsPlugin)`), "derived" !== OE || XE && uE.B.includes(pE) || mE.push(`counter ${pE}: only the ${uE.bb} set has derived counters, named ${uE.B.join(", ")}`), void 0 === lE || !XE && "derived" !== OE && 0 !== lE.length || mE.push(`counter ${pE}: only a game set's stored counters mirror a stat`), void 0 === UE || !XE && "sum" === OE && "won" === UE === ("matchResults" === qE) || mE.push(`counter ${pE}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === DE ? XE && "sum" === OE : "sum" !== OE || !(Number.isInteger(DE) && DE > 0)) && mE.push(`counter ${pE}: the ${uE.bb} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), IE && void 0 === DE && mE.push(`counter ${pE}: only a counter with a maxPerMinute shows it`), void 0 !== qE && "sum" !== OE && mE.push(`counter ${pE}: only a "sum" counter counts events`)
             }
-          })]
-        })]
-      })
-    }
-
-    function ek(kk, Rk, jk, rk, Yk) {
-      let {
-        tier: Qk,
-        track: wk
-      } = jk;
-      const Tk = "hyper" === wk && !Rk.state.hasHyperRank;
-      switch (rk) {
-        case "held":
-          return "superGemBonus" === Yk.kind ? kk("superGemBonuses:previewHeld", {
-            bonus: Yk.bonusGems.toLocaleString()
-          }) : kk("seasonPass:claimed");
-        case "claimed":
-          return kk("seasonPass:claimed");
-        case "claimable":
-          return "superGemBonus" === Yk.kind ? kk("superGemBonuses:previewClaimable") : kk("seasonPass:previewClaimable");
-        case "needsHyper":
-          return kk("seasonPass:previewNeedsHyper");
-        default:
-          return (0, Ck.n)(Rk) ? kk(Tk ? "seasonPass:previewLockedHyper" : "seasonPass:previewLocked", {
-            tier: Qk
-          }) : kk("seasonPass:seasonOver")
-      }
-    }
-
-    function Wk(kk) {
-      return void 0 !== kk && !((Rk = kk).endsWith("_none") || Rk === ck.i);
-      var Rk
-    }
-
-    function Ok(kk) {
-      let {
-        outfit: Rk,
-        fallback: jk
-      } = kk;
-      const {
-        userContext: Yk
-      } = (0, Ik.d)(), Qk = (0, rk.useRef)(null), {
-        previewEmote: wk,
-        playEmote: ck
-      } = (0, dk.g)(), [yk, Uk] = (0, rk.useState)(!1), Ak = Rk.emote, Ck = Wk(Rk.cosmetics.cape) || Wk(Rk.cosmetics.back) ? Tk.e.showcase.yaw : null;
-      return yk && void 0 !== jk ? jk : (0, Xk.jsx)("div", {
-        className: "SeasonPassRewardPreviewCharacter",
-        children: (0, Xk.jsx)(bk.d, {
-          ref: Qk,
-          framing: "showcase",
-          forcedCosmetics: Rk.cosmetics,
-          turntableFromYaw: Ck,
-          UA: wk.id,
-          emotePlaySeq: wk.seq,
-          onReady: () => {
-            var kk, Rk;
-            null === (kk = Qk.current) || void 0 === kk || kk.resetCamera(), null === (Rk = Qk.current) || void 0 === Rk || Rk.setAllCosmetics(Yk.getPlayerCosmetics())
+            return mE
+          }(EE),
+          ME = null !== (XE = EE.reward) && void 0 !== XE ? XE : null,
+          eE = ME && function(EE, mE) {
+            return !mE && uE.s.includes(EE.currency) && uE.d.every((mE => {
+              var XE;
+              return OE(null === (XE = EE.byDifficulty) || void 0 === XE ? void 0 : XE[mE])
+            }))
+          }(ME, EE.scope === uE.bb) ? ME : null;
+        null !== ME && null === eE && LE.push(`reward: only a game set pays one, in a known currency, an integer 1-${uE.p} for each difficulty`);
+        const AE = UE(EE.retiresAt) ? EE.retiresAt : void 0,
+          PE = {};
+        for (const uE in EE.achievements) {
+          const mE = pE(uE, EE.achievements[uE], cE, null !== ME);
+          0 === mE.length && (PE[uE] = DE(EE.achievements[uE], AE)), LE.push(...mE)
+        }
+        if (LE.length > 0) {
+          const mE = `Invalid achievement set "${EE.scope}":\n${LE.join("\n")}`;
+          0, console.error(mE)
+        }
+        return {
+          scope: EE.scope,
+          games: EE.games,
+          earnIn: null !== (qE = EE.earnIn) && void 0 !== qE ? qE : "publicLobbies",
+          seedVersion: null !== (CE = EE.seedVersion) && void 0 !== CE ? CE : null,
+          killsPerVictim: null !== (IE = EE.killsPerVictim) && void 0 !== IE ? IE : 3,
+          reward: eE,
+          launchedAt: EE.launchedAt,
+          counters: cE,
+          achievements: PE
+        }
+      }({
+        scope: uE.bb,
+        games: uE.A,
+        launchedAt: "2026-11-12",
+        seedVersion: 3,
+        counters: {
+          games_played: {
+            maxPerMinute: 5,
+            publicOnly: !0
           },
-          onDrawn: () => {
-            null !== Ak && ck(Ak)
+          wins: {
+            maxPerMinute: 5,
+            counts: "matchResults"
           },
-          onSetupFailed: () => {
-            Uk(!0)
+          losses: {
+            maxPerMinute: 5,
+            counts: "matchResults"
+          },
+          play_minutes: {
+            maxPerMinute: 5
+          },
+          blocks_placed: {
+            maxPerMinute: 600,
+            publicOnly: !0,
+            skipsCreative: !0
+          },
+          blocks_broken: {
+            maxPerMinute: 600,
+            publicOnly: !0,
+            skipsCreative: !0
+          },
+          player_kills: {
+            maxPerMinute: 30,
+            counts: "playerKills",
+            publicOnly: !0
+          },
+          mob_kills: {
+            maxPerMinute: 120,
+            publicOnly: !0
+          },
+          items_crafted: {
+            maxPerMinute: 100,
+            publicOnly: !0,
+            showsMaxPerMinute: !0
+          },
+          fish_caught: {
+            maxPerMinute: 20,
+            publicOnly: !0
+          },
+          chests_opened: {
+            maxPerMinute: 20,
+            publicOnly: !0
+          },
+          emotes_played: {
+            maxPerMinute: 6,
+            publicOnly: !0
+          },
+          jumps: {
+            maxPerMinute: 400,
+            publicOnly: !0
+          },
+          modes_played: {
+            kind: "derived",
+            publicOnly: !0
           }
-        })
-      })
-    }
-  },
-  39253: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      c: () => Uk,
-      f: () => Ak
-    });
-    jk(5301);
-    var rk = jk(1995),
-      Yk = jk(4655),
-      Qk = jk(5105),
-      wk = jk(5323),
-      Tk = jk(4721),
-      ck = jk(5147),
-      yk = jk(1413);
-
-    function Uk(kk, Rk, jk, rk, Yk) {
-      const wk = (0, yk.jsxs)(yk.Fragment, {
-        children: [(0, yk.jsx)("div", {
-          className: "PremiumCurrencyPurchaseIcon SeasonPassSkipCardIcon",
-          children: (0, yk.jsx)(ck.b, {
-            reward: jk
-          })
-        }), (0, yk.jsxs)("div", {
-          className: "PremiumCurrencyPurchaseCardText",
-          children: [(0, yk.jsx)("b", {
-            children: kk("seasonPass:skipCardTitle", {
-              tier: rk
-            })
-          }), (0, yk.jsx)("span", {
-            children: kk("seasonPass:skipCardDetail", {
-              reward: (0, Qk.p)(jk, kk, Rk)
-            })
-          })]
-        })]
-      });
-      return (0, Tk.m)(kk("seasonPass:skipTitle"), wk, Yk, "seasonPassSkip")
-    }
-    async function Ak(kk, Rk) {
-      const jk = await wk.e.skipToTier(kk, Rk);
-      return Yk.premiumCurrencyWalletStore.refresh(), null === jk && (0, rk.reportAnalyticsClick)({
-        id: "season_pass.skip_done",
-        value: `${kk}:${Rk}`
-      }), jk
-    }
-  },
-  39248: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      c: () => Tk,
-      f: () => wk
-    });
-    var rk = jk(2604),
-      Yk = jk(2015);
-    const Qk = new class {
-      constructor() {
-        this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1, this.inFlight = Promise.resolve(!0), this.sendsInFlight = 0, this.heldWaiters = []
-      }
-      save(kk, Rk) {
-        kk !== this.userContext && this.sendHeld(), this.userContext = kk;
-        for (const [rk, Yk] of Rk) this.pending.set(rk, Yk);
-        if (null !== this.timer) return;
-        const jk = this.lastSentAt + 1100 - Date.now();
-        jk <= 0 ? this.send(kk) : (this.timer = setTimeout((() => {
-          this.sendHeld()
-        }), jk), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
-          "hidden" === document.visibilityState && this.sendHeld()
-        }))))
-      }
-      sendHeld() {
-        null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
-      }
-      send(kk) {
-        const Rk = Array.from(this.pending, (kk => {
-          let [Rk, jk] = kk;
-          return {
-            lj: Rk,
-            Sj: jk
+        },
+        achievements: {
+          welcome: {
+            title: "Welcome to Bloxd",
+            description: "Join your first game",
+            category: "general"
+          },
+          games_10: {
+            title: "Regular",
+            description: "Play 10 games",
+            category: "general",
+            progress: {
+              counter: "games_played",
+              target: 10
+            }
+          },
+          games_25: {
+            title: "Back for More",
+            description: "Play 25 games",
+            category: "general",
+            progress: {
+              counter: "games_played",
+              target: 25
+            },
+            addedAt: "2026-12-04"
+          },
+          games_100: {
+            title: "Seasoned Player",
+            description: "Play 100 games",
+            category: "general",
+            progress: {
+              counter: "games_played",
+              target: 100
+            },
+            difficulty: "medium"
+          },
+          games_1000: {
+            title: "Bloxd Veteran",
+            description: "Play 1,000 games",
+            category: "general",
+            progress: {
+              counter: "games_played",
+              target: 1e3
+            },
+            difficulty: "hard"
+          },
+          play_hour: {
+            title: "Settling In",
+            description: "Play for an hour in total",
+            category: "general",
+            progress: {
+              counter: "play_minutes",
+              target: 60
+            }
+          },
+          play_3_hours: {
+            title: "Getting Comfy",
+            description: "Play for 3 hours in total",
+            category: "general",
+            progress: {
+              counter: "play_minutes",
+              target: 180
+            },
+            addedAt: "2026-12-04"
+          },
+          play_10_hours: {
+            title: "Time Flies",
+            description: "Play for 10 hours in total",
+            category: "general",
+            progress: {
+              counter: "play_minutes",
+              target: 600
+            },
+            difficulty: "hard"
+          },
+          first_win: {
+            title: "Winner Winner",
+            description: "Win a game",
+            category: "mastery",
+            progress: {
+              counter: "wins",
+              target: 1
+            }
+          },
+          wins_25: {
+            title: "On a Roll",
+            description: "Win 25 games",
+            category: "mastery",
+            progress: {
+              counter: "wins",
+              target: 25
+            },
+            difficulty: "medium"
+          },
+          wins_250: {
+            title: "Champion",
+            description: "Win 250 games",
+            category: "mastery",
+            progress: {
+              counter: "wins",
+              target: 250
+            },
+            difficulty: "hard"
+          },
+          try_again: {
+            title: "Try, Try Again",
+            description: "Play on through 10 lost matches. Every loss is practice!",
+            category: "general",
+            progress: {
+              counter: "losses",
+              target: 10
+            },
+            secret: !0,
+            hint: "Keep going, even when it doesn't go your way",
+            addedAt: "2026-11-12"
+          },
+          losses_100: {
+            title: "Never Give Up",
+            description: "Play on through 100 lost matches",
+            category: "general",
+            progress: {
+              counter: "losses",
+              target: 100
+            },
+            difficulty: "medium",
+            secret: !0,
+            hint: "Get back up, again and again",
+            addedAt: "2026-12-04"
+          },
+          losses_1000: {
+            title: "Unbreakable",
+            description: "Play on through 1,000 lost matches",
+            category: "general",
+            progress: {
+              counter: "losses",
+              target: 1e3
+            },
+            difficulty: "hard",
+            secret: !0,
+            hint: "Nothing keeps you down for long",
+            addedAt: "2026-12-04"
+          },
+          blocks_placed_100: {
+            title: "Builder",
+            description: "Place 100 blocks",
+            category: "building",
+            progress: {
+              counter: "blocks_placed",
+              target: 100
+            }
+          },
+          blocks_placed_10000: {
+            title: "Master Builder",
+            description: "Place 10,000 blocks",
+            category: "building",
+            progress: {
+              counter: "blocks_placed",
+              target: 1e4
+            },
+            difficulty: "medium"
+          },
+          blocks_placed_100000: {
+            title: "Grand Architect",
+            description: "Place 100,000 blocks",
+            category: "building",
+            progress: {
+              counter: "blocks_placed",
+              target: 1e5
+            },
+            difficulty: "hard",
+            addedAt: "2026-12-04"
+          },
+          blocks_broken_100: {
+            title: "Breaking Ground",
+            description: "Break 100 blocks",
+            category: "building",
+            progress: {
+              counter: "blocks_broken",
+              target: 100
+            }
+          },
+          blocks_broken_10000: {
+            title: "Demolition Expert",
+            description: "Break 10,000 blocks",
+            category: "building",
+            progress: {
+              counter: "blocks_broken",
+              target: 1e4
+            },
+            difficulty: "medium"
+          },
+          blocks_broken_100000: {
+            title: "Wrecking Ball",
+            description: "Break 100,000 blocks",
+            category: "building",
+            progress: {
+              counter: "blocks_broken",
+              target: 1e5
+            },
+            difficulty: "hard",
+            addedAt: "2026-12-04"
+          },
+          items_crafted_50: {
+            title: "Crafty",
+            description: "Craft 50 times",
+            category: "building",
+            progress: {
+              counter: "items_crafted",
+              target: 50
+            }
+          },
+          items_crafted_1000: {
+            title: "Artisan",
+            description: "Craft 1,000 times",
+            category: "building",
+            progress: {
+              counter: "items_crafted",
+              target: 1e3
+            },
+            difficulty: "medium",
+            addedAt: "2026-12-04"
+          },
+          items_crafted_10000: {
+            title: "Crafting Legend",
+            description: "Craft 10,000 times",
+            category: "building",
+            progress: {
+              counter: "items_crafted",
+              target: 1e4
+            },
+            difficulty: "hard",
+            addedAt: "2026-12-04"
+          },
+          first_player_kill: {
+            title: "Worthy Opponent",
+            description: "Defeat another player",
+            category: "combat",
+            progress: {
+              counter: "player_kills",
+              target: 1
+            }
+          },
+          player_kills_50: {
+            title: "Contender",
+            description: "Defeat 50 players",
+            category: "combat",
+            progress: {
+              counter: "player_kills",
+              target: 50
+            },
+            difficulty: "medium",
+            addedAt: "2026-12-04"
+          },
+          player_kills_500: {
+            title: "Battle Hardened",
+            description: "Defeat 500 players",
+            category: "combat",
+            progress: {
+              counter: "player_kills",
+              target: 500
+            },
+            difficulty: "hard"
+          },
+          mob_kills_10: {
+            title: "Mob Swatter",
+            description: "Defeat 10 mobs",
+            category: "combat",
+            progress: {
+              counter: "mob_kills",
+              target: 10
+            },
+            addedAt: "2026-12-04"
+          },
+          mob_kills_100: {
+            title: "Monster Hunter",
+            description: "Defeat 100 mobs",
+            category: "combat",
+            progress: {
+              counter: "mob_kills",
+              target: 100
+            },
+            difficulty: "medium"
+          },
+          mob_kills_1000: {
+            title: "Monster Slayer",
+            description: "Defeat 1,000 mobs",
+            category: "combat",
+            progress: {
+              counter: "mob_kills",
+              target: 1e3
+            },
+            difficulty: "hard",
+            addedAt: "2026-12-04"
+          },
+          fish_10: {
+            title: "Gone Fishing",
+            description: "Catch 10 fish",
+            category: "exploration",
+            progress: {
+              counter: "fish_caught",
+              target: 10
+            }
+          },
+          fish_100: {
+            title: "Catch of the Day",
+            description: "Catch 100 fish",
+            category: "exploration",
+            progress: {
+              counter: "fish_caught",
+              target: 100
+            },
+            difficulty: "medium",
+            addedAt: "2026-12-04"
+          },
+          fish_1000: {
+            title: "Master Angler",
+            description: "Catch 1,000 fish",
+            category: "exploration",
+            progress: {
+              counter: "fish_caught",
+              target: 1e3
+            },
+            difficulty: "hard",
+            addedAt: "2026-12-04"
+          },
+          chests_10: {
+            title: "Sneak Peek",
+            description: "Open 10 chests",
+            category: "exploration",
+            progress: {
+              counter: "chests_opened",
+              target: 10
+            },
+            secret: !0,
+            hint: "Some boxes are worth a look",
+            addedAt: "2026-12-04"
+          },
+          chests_100: {
+            title: "Treasure Seeker",
+            description: "Open 100 chests",
+            category: "exploration",
+            progress: {
+              counter: "chests_opened",
+              target: 100
+            },
+            difficulty: "medium",
+            secret: !0,
+            hint: "What could be inside all those boxes?"
+          },
+          chests_1000: {
+            title: "Treasure Hoarder",
+            description: "Open 1,000 chests",
+            category: "exploration",
+            progress: {
+              counter: "chests_opened",
+              target: 1e3
+            },
+            difficulty: "hard",
+            secret: !0,
+            hint: "Leave no lid unlifted",
+            addedAt: "2026-12-04"
+          },
+          jumps_1000: {
+            title: "Bouncy",
+            description: "Jump 1,000 times",
+            category: "exploration",
+            progress: {
+              counter: "jumps",
+              target: 1e3
+            }
+          },
+          jumps_25000: {
+            title: "Spring Loaded",
+            description: "Jump 25,000 times",
+            category: "exploration",
+            progress: {
+              counter: "jumps",
+              target: 25e3
+            },
+            difficulty: "medium",
+            addedAt: "2026-12-04"
+          },
+          jumps_250000: {
+            title: "Defying Gravity",
+            description: "Jump 250,000 times",
+            category: "exploration",
+            progress: {
+              counter: "jumps",
+              target: 25e4
+            },
+            difficulty: "hard",
+            addedAt: "2026-12-04"
+          },
+          first_emote: {
+            title: "Express Yourself",
+            description: "Play an emote",
+            category: "social",
+            progress: {
+              counter: "emotes_played",
+              target: 1
+            },
+            secret: !0,
+            hint: "Show everyone how you feel"
+          },
+          emotes_100: {
+            title: "Showstopper",
+            description: "Play 100 emotes",
+            category: "social",
+            progress: {
+              counter: "emotes_played",
+              target: 100
+            },
+            difficulty: "medium",
+            secret: !0,
+            hint: "Keep the show going",
+            addedAt: "2026-12-04"
+          },
+          modes_2: {
+            title: "Day Tripper",
+            description: "Play 2 different games",
+            category: "exploration",
+            progress: {
+              counter: "modes_played",
+              target: 2
+            },
+            addedAt: "2026-12-04"
+          },
+          explorer: {
+            title: "Explorer",
+            description: "Play 5 different games",
+            category: "exploration",
+            progress: {
+              counter: "modes_played",
+              target: 5
+            },
+            difficulty: "medium"
+          },
+          globetrotter: {
+            title: "Globetrotter",
+            description: "Play 15 different games",
+            category: "exploration",
+            progress: {
+              counter: "modes_played",
+              target: 15
+            },
+            difficulty: "hard"
+          },
+          logged_in: {
+            title: "Making It Official",
+            description: "Log in to your Bloxd account",
+            category: "general",
+            addedAt: "2026-11-17"
+          },
+          mobile_app: {
+            title: "On the Go",
+            description: "Play on the Bloxd mobile app",
+            category: "general",
+            addedAt: "2026-11-17"
+          },
+          own_world: {
+            title: "Worldbuilder",
+            description: "Create a world of your own",
+            category: "building",
+            addedAt: "2026-11-17"
+          },
+          create_party: {
+            title: "Party Starter",
+            description: "Create a party",
+            category: "social",
+            addedAt: "2026-11-17"
+          },
+          party_game: {
+            title: "Better Together",
+            description: "Join a game with a member of your party",
+            category: "social",
+            addedAt: "2026-11-17"
+          },
+          met_developer: {
+            title: "Meet the Makers",
+            description: "Play in the same game as a Bloxd developer",
+            category: "social",
+            secret: !0,
+            hint: "Keep an eye out for someone with a wrench",
+            addedAt: "2026-11-17"
+          },
+          defeat_founder: {
+            title: "Kingslayer",
+            description: "Defeat Arthur, the founder of Bloxd",
+            category: "combat",
+            difficulty: "medium",
+            secret: !0,
+            hint: "Even the one who built Bloxd can be beaten",
+            addedAt: "2026-11-17",
+            retired: !0,
+            retiresAt: "2026-12-04T12:00:00Z"
+          },
+          defeat_slushie: {
+            title: "Brain Freeze",
+            description: "Defeat slushiegoose, a Bloxd developer",
+            category: "combat",
+            difficulty: "medium",
+            addedAt: "2026-12-04",
+            retiresAt: "2026-12-11T17:00:00Z",
+            hidesCountdown: !0
+          },
+          add_friend: {
+            title: "Friendly Face",
+            description: "Become friends with another player",
+            category: "social",
+            addedAt: "2026-11-17"
+          },
+          publish_game: {
+            title: "Game Maker",
+            description: "Publish a custom game",
+            category: "building",
+            difficulty: "medium",
+            addedAt: "2026-11-17"
+          },
+          youtube_visit: {
+            title: "Tuned In",
+            description: "Open our YouTube link from the Bloxd home page",
+            category: "social",
+            xp: 50,
+            addedAt: "2026-11-17"
+          },
+          discord_visit: {
+            title: "Come Say Hi",
+            description: "Open our Discord link from the Bloxd home page",
+            category: "social",
+            xp: 50,
+            addedAt: "2026-11-17"
           }
-        }));
-        this.pending.clear(), this.lastSentAt = Date.now();
-        const jk = this.heldWaiters;
-        this.heldWaiters = [];
-        const rk = Yk.d.updateCosmetics(kk, Rk).then((() => !0), (kk => (console.error("Failed to update cosmetics", kk), !1))),
-          Qk = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
-        this.sendsInFlight++, this.inFlight = Promise.all([Qk, rk]).then((kk => {
-          let [Rk, jk] = kk;
-          return this.sendsInFlight--, Rk && jk
-        })), this.inFlight.then((kk => {
-          for (const Rk of jk) Rk(kk)
-        }))
-      }
-      whenSaved() {
-        return null === this.timer ? this.inFlight : new Promise((kk => {
-          this.heldWaiters.push(kk)
-        }))
-      }
-    };
+        }
+      }),
+      CE = [{
+        set: qE
+      }],
+      IE = CE.map((EE => {
+        let {
+          set: mE
+        } = EE;
+        return mE.scope
+      }));
 
-    function wk() {
-      return Qk.whenSaved()
-    }
-
-    function Tk(kk, Rk) {
-      for (const [jk, rk] of Rk) kk.setPlayerCosmetics(jk, rk);
-      if (null === rk.gameBridge.latest("connectedGame").websocketUrl) Qk.save(kk, Rk);
-      else
-        for (const [jk, Yk] of Rk) rk.gameBridge.send("updateMyCosmetic", {
-          lj: jk,
-          Sj: Yk
-        })
+    function cE(EE, mE) {
+      var XE;
+      let uE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      const OE = null === (XE = CE.find((mE => mE.set.scope === EE))) || void 0 === XE ? void 0 : XE.set;
+      return void 0 !== OE && Object.hasOwn("achievement" === uE ? OE.achievements : OE.counters, mE)
     }
   },
-  39262: () => {},
-  39268: () => {}
+  41556: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => UE,
+      f: () => lE,
+      j: () => DE,
+      m: () => pE
+    });
+    var uE = XE(2108),
+      OE = XE(4444);
+
+    function pE(EE) {
+      return null !== function(EE) {
+        return (0, uE.d)(EE)
+      }(EE)
+    }
+
+    function lE(EE, mE) {
+      return pE(mE) ? (0, OE.$)(EE) : 0
+    }
+
+    function UE(EE, mE, XE) {
+      return null !== mE || lE(EE, XE) > 0
+    }
+
+    function DE(EE) {
+      let mE = null;
+      for (const {
+          startsAtMs: XE,
+          endsAtMs: OE
+        }
+        of uE.m)
+        for (const uE of [XE, OE]) uE > EE && (null === mE || uE < mE) && (mE = uE);
+      return mE
+    }
+  },
+  41542: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => UE,
+      h: () => DE
+    });
+    var uE = XE(4435),
+      OE = XE(4444),
+      pE = XE(41549),
+      lE = XE(41556);
+    class UE {
+      constructor(EE) {
+        this.sets = EE, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
+        const mE = EE.filter((EE => EE.games === OE.A));
+        if (1 !== mE.length) throw new Error(`Expected one global achievement set, got ${mE.length}`);
+        this.globalSet = mE[0];
+        for (const XE of EE) this.add(XE);
+        for (const XE of this.setsByGame.values()) XE.sort(((EE, mE) => EE.games.length - mE.games.length))
+      }
+      add(EE) {
+        if (this.setByScope.has(EE.scope) || (0, uE.e)(EE.scope)) throw new Error(`Achievement set scope ${EE.scope} is taken by another set or reads as a custom game's`);
+        if (this.setByScope.set(EE.scope, EE), EE.games !== OE.A)
+          for (const XE of EE.games) {
+            var mE;
+            const uE = null !== (mE = this.setsByGame.get(XE)) && void 0 !== mE ? mE : [];
+            uE.push(EE), this.setsByGame.set(XE, uE)
+          }
+      }
+      getAchievementSet(EE) {
+        var mE;
+        return null !== (mE = this.setByScope.get(EE)) && void 0 !== mE ? mE : null
+      }
+      getAchievementSetsForGame(EE) {
+        var mE;
+        return null !== (mE = this.setsByGame.get(EE)) && void 0 !== mE ? mE : []
+      }
+      getModeKey(EE) {
+        var mE, XE;
+        return null !== (mE = null === (XE = this.getAchievementSetsForGame(EE)[0]) || void 0 === XE ? void 0 : XE.scope) && void 0 !== mE ? mE : EE
+      }
+      getDefinition(EE) {
+        const mE = (0, uE.f)(EE),
+          XE = mE && this.getAchievementSet(mE.scope);
+        return XE && Object.hasOwn(XE.achievements, mE.name) ? XE.achievements[mE.name] : null
+      }
+      getReward(EE) {
+        const mE = (0, uE.f)(EE),
+          XE = mE && this.getAchievementSet(mE.scope);
+        return XE ? (0, OE.V)(XE, mE.name) : null
+      }
+      givesClaimAt(EE, mE) {
+        const XE = this.getDefinition(EE);
+        return null !== XE && (0, lE.e)(XE, this.getReward(EE), mE)
+      }
+      isClaimableIn(EE, mE) {
+        var XE;
+        if (null === this.getReward(EE)) return !0;
+        const OE = null === (XE = (0, uE.f)(EE)) || void 0 === XE ? void 0 : XE.scope;
+        return void 0 !== OE && mE.includes(OE)
+      }
+      getKnownKeys(EE) {
+        return EE.filter((EE => null !== this.getDefinition(EE)))
+      }
+    }
+    const DE = new UE(pE.b.map((EE => {
+      let {
+        set: mE
+      } = EE;
+      return mE
+    })).sort(((EE, mE) => Number(mE.games === OE.A) - Number(EE.games === OE.A) || (EE.scope < mE.scope ? -1 : EE.scope > mE.scope ? 1 : 0))))
+  }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

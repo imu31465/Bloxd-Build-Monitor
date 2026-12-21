@@ -1,256 +1,385 @@
 export const id = 136;
-export const ids = [134, 136];
+export const ids = [136, 192];
 export const modules = {
-  38692: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      countDecodesAs: () => Ak,
-      decodedAudio: () => Ck
+  43482: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => LE,
+      installListedShaderPack: () => cE
     });
-    var rk = jk(6012),
-      Yk = jk(7872);
-    const Qk = Yk.Howler,
-      wk = new Map;
-    let Tk = 0;
-    const ck = {
-        song: 0,
-        sound: 0
-      },
-      yk = new WeakMap,
-      Uk = new WeakSet;
-
-    function Ak(kk, Rk) {
-      return yk.set(kk, Rk), kk
+    var uE = XE(7934),
+      OE = XE(5769),
+      pE = XE(1547),
+      lE = XE(10098),
+      UE = XE(5766),
+      DE = XE(5758),
+      qE = XE(5801),
+      CE = XE(10127),
+      IE = XE(10115);
+    async function cE(EE) {
+      const mE = await (0, lE.loadPageShaderPackCompiler)();
+      if (null === mE) return {
+        kind: "failed",
+        reason: "compiler"
+      };
+      const XE = await LE(EE, mE);
+      return "failed" === XE.kind ? XE : await (0, CE.saveShaderPack)(XE.stored, mE) ? ((0, DE.i)(), (0, qE.noteShaderPackPresetV2Changed)(), XE) : {
+        kind: "failed",
+        reason: "save"
+      }
     }
-
-    function Ck() {
+    async function LE(EE, mE) {
+      const XE = await async function(EE) {
+        let {
+          packId: mE,
+          sourceHash: XE
+        } = EE;
+        try {
+          const EE = await fetch(`${pE.clientSideServerUrls.s3Url}/${(0,uE.N)(mE,XE)}`, {
+            headers: {
+              Accept: "application/json"
+            }
+          });
+          if (!EE.ok) return console.error(`Failed to download shader pack ${mE} (${EE.status})`), null;
+          const OE = await EE.json();
+          return "object" !== typeof OE || null === OE ? (console.error(`Shader pack ${mE}'s source isn't an object`), null) : OE
+        } catch (OE) {
+          return console.error(`Failed to download shader pack ${mE}`, OE), null
+        }
+      }(EE);
+      if (null === XE) return {
+        kind: "failed",
+        reason: "download"
+      };
+      const {
+        apiVersion: lE,
+        keepCircleShadows: DE
+      } = XE;
+      if (!(0, UE.f)(lE)) return {
+        kind: "failed",
+        reason: "apiVersion"
+      };
+      const qE = (0, OE.t)(XE.files);
+      if ("string" === typeof qE) return console.error(`A listed shader pack breaks the pack rules: ${qE}`), {
+        kind: "failed",
+        reason: "invalid"
+      };
+      const cE = await (0, IE.m)(mE, qE);
+      if (!1 === (null === cE || void 0 === cE ? void 0 : cE.ok)) return {
+        kind: "failed",
+        reason: "errors"
+      };
+      const LE = {
+        manifest: (0, uE.j)(EE, {
+          apiVersion: lE,
+          keepCircleShadows: DE
+        }),
+        files: qE
+      };
       return {
-        bytes: Tk,
-        songsDecoded: ck.song,
-        soundsDecoded: ck.sound
+        kind: "loaded",
+        stored: (0, CE.toStoredShaderPack)(LE, cE, {
+          packId: EE.packId,
+          sourceHash: EE.sourceHash
+        })
       }
-    }
-
-    function Ek(kk) {
-      if (Uk.has(kk)) return;
-      Uk.add(kk);
-      const Rk = 1 === kk.decodeAudioData.length,
-        jk = kk.decodeAudioData.bind(kk);
-      kk.decodeAudioData = (kk, rk, Yk) => {
-        const Uk = kk => {
-          const Rk = Qk._howls.filter((kk => "loaded" !== kk._state));
-          try {
-            null === rk || void 0 === rk || rk(kk)
-          } finally {
-            const jk = Rk.find((kk => "loaded" === kk._state));
-            void 0 !== jk && "string" === typeof jk._src && function(kk, Rk, jk) {
-              var rk;
-              Tk += jk - (null !== (rk = wk.get(Rk)) && void 0 !== rk ? rk : 0), wk.set(Rk, jk);
-              const Yk = yk.get(kk);
-              void 0 !== Yk && ck[Yk]++
-            }(jk, jk._src, kk.length * kk.numberOfChannels * Float32Array.BYTES_PER_ELEMENT)
-          }
-          return kk
-        };
-        if (!Rk) return jk(kk, Uk, Yk);
-        const Ak = jk(kk).then(Uk);
-        return Ak.catch((kk => {
-          null === Yk || void 0 === Yk || Yk(kk)
-        })), Ak
-      }
-    }(0, rk.d)(Ck);
-    const Gk = Yk.Howl.prototype,
-      Lk = Gk.init;
-    Gk.init = function(kk) {
-      return Yk.Howler.volume(), Qk.ctx && Ek(Qk.ctx), Lk.call(this, kk)
-    };
-    const Dk = Gk.unload;
-    Gk.unload = function() {
-      const kk = this._src,
-        Rk = Dk.call(this);
-      if ("string" !== typeof kk) return Rk;
-      const jk = wk.get(kk);
-      return void 0 !== jk && function(kk) {
-        return !Qk._howls.some((Rk => Rk._src === kk || "string" === typeof Rk._src && kk.indexOf(Rk._src) >= 0))
-      }(kk) && (wk.delete(kk), Tk -= jk), Rk
     }
   },
-  7872: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      Howl: () => Yk.Howl,
-      Howler: () => Yk.Howler,
-      howlerOutput: () => ck,
-      howlerResumed: () => qk,
-      musicOutput: () => dk,
-      readyAudioContext: () => Kk,
-      resumeHowler: () => Sk,
-      whenAudioOutput: () => Dk
+  53946: (EE, mE, XE) => {
+    XE.d(mE, {
+      followListingUpdates: () => ME
     });
-    var rk, Yk = jk(7877),
-      Qk = jk(2177),
-      wk = jk(7252);
-    const Tk = Yk.Howler,
-      ck = Tk;
-
-    function yk() {
-      var kk, Rk;
-      if (Tk.ctx || !Tk.usingWebAudio || "undefined" === typeof AudioContext || !(0, wk.m)()) return;
-      const jk = navigator.audioSession;
-      let rk;
-      "auto" === (null === jk || void 0 === jk ? void 0 : jk.type) && (jk.type = "ambient");
-      try {
-        rk = new AudioContext({
-          sampleRate: 44100
-        })
-      } catch {
-        return
-      }
-      const Yk = rk.createGain();
-      Yk.gain.setValueAtTime(Tk._muted ? 0 : null !== (kk = Tk._volume) && void 0 !== kk ? kk : 1, rk.currentTime), Yk.connect(rk.destination), Tk.ctx = rk, Tk.masterGain = Yk, null === (Rk = Tk._setup) || void 0 === Rk || Rk.call(Tk)
-    }
-    Tk._mobileUnloaded = !0;
-    const Uk = Tk.volume.bind(Yk.Howler);
-    Tk.volume = function() {
-      return yk(), Uk(...arguments)
-    };
-    const Ak = Tk.mute.bind(Yk.Howler);
-    Tk.mute = kk => (yk(), Ak(kk));
-    const Ck = Yk.Howl.prototype,
-      Ek = Ck.init;
-    Ck.init = function(kk) {
-      return yk(), Ek.call(this, kk)
-    };
-    let Gk = [];
-    const Lk = Tk._setup;
-
-    function Dk(kk) {
-      Tk.ctx && Tk.masterGain ? kk() : Gk.push(kk)
-    }
-
-    function bk() {
-      for (; Tk._html5AudioPool.length < Tk.html5PoolSize;) {
-        const kk = new Audio;
-        kk._unlocked = !0, Tk._releaseHtml5Audio(kk)
-      }
-      for (const Rk of Tk._howls)
-        if (!Rk._webAudio)
-          for (const jk of Rk._getSoundIds()) {
-            var kk;
-            const rk = null === (kk = Rk._soundById(jk)) || void 0 === kk ? void 0 : kk._node;
-            rk && !rk._unlocked && (rk._unlocked = !0, rk.load())
-          }
-    }
-    Tk._setup = function() {
-      if (null === Lk || void 0 === Lk || Lk.call(this), Tk.ctx && Tk.masterGain && Gk.length > 0) {
-        const Rk = Gk;
-        Gk = [];
-        for (const jk of Rk) try {
-          jk()
-        } catch (kk) {
-          console.error("Audio output waiter failed", kk)
-        }
-      }
-    }, (0, wk.m)() && (Tk._unlockAudio = () => {
-      const kk = Tk.ctx;
-      if (Tk._audioUnlocked || !kk) return;
-      Tk.autoUnlock = !1;
-      const Rk = kk.createBuffer(1, 1, 22050);
-      Tk._scratchBuffer = Rk;
-      const jk = new AbortController;
-      let rk = "afterPaint";
-      const Yk = () => {
-          var rk;
-          if (Tk._audioUnlocked) return;
-          null === (rk = Tk._autoResume) || void 0 === rk || rk.call(Tk);
-          const Yk = kk.createBufferSource();
-          Yk.buffer = Rk, Yk.connect(kk.destination), Yk.start(0), kk.resume().catch((() => {})), Yk.onended = () => {
-            Yk.disconnect(0), Tk._audioUnlocked = !0, jk.abort();
-            for (const kk of Tk._howls) kk._emit("unlock")
-          }
-        },
-        ck = () => {
-          bk(), Yk()
-        },
-        yk = Rk => {
-          if (bk(), "inTap" === rk) {
-            if ("running" === kk.state) return;
-            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), Yk()
-          } else "afterPaint" === rk && (rk = "queued", (0, Qk.e)(Rk.timeStamp, (() => {
-            rk = "inTap", Yk()
-          })))
-        };
-      for (const Qk of ["touchstart", "touchend"]) document.addEventListener(Qk, ck, {
-        capture: !0,
-        signal: jk.signal
-      });
-      for (const Qk of wk.c) document.addEventListener(Qk, yk, {
-        capture: !0,
-        signal: jk.signal
-      })
-    });
-    let Bk = 0;
-    const Ik = null === (rk = Tk._autoSuspend) || void 0 === rk ? void 0 : rk.bind(Yk.Howler);
-
-    function dk() {
-      Kk();
-      const {
-        ctx: kk,
-        masterGain: Rk
-      } = Tk;
-      return kk && Rk ? {
-        ctx: kk,
-        destination: Rk,
-        holdAwake: kk => {
-          var Rk, jk;
-          (Bk += kk ? 1 : -1, kk) ? null === (Rk = Tk._autoResume) || void 0 === Rk || Rk.call(Tk): null === (jk = Tk._autoSuspend) || void 0 === jk || jk.call(Tk)
-        },
-        sleep: () => {
-          var Rk;
-          if (Bk > 0 || "suspending" === Tk.state || "running" !== kk.state) return;
-          lk(), null === (Rk = Tk._autoSuspend) || void 0 === Rk || Rk.call(Tk);
-          const jk = Tk._suspendTimer;
-          if (null === jk || void 0 === jk) return;
-          clearTimeout(jk), Tk._suspendTimer = null, Tk.state = "suspending";
-          const rk = () => {
-            var kk, Rk;
-            (Tk.state = "suspended", Tk._resumeAfterSuspend) && (delete Tk._resumeAfterSuspend, null === (kk = Tk._autoResume) || void 0 === kk || kk.call(Tk), null === (Rk = Tk._autoSuspend) || void 0 === Rk || Rk.call(Tk))
+    var uE = XE(170),
+      OE = XE(25),
+      pE = XE(2032),
+      lE = XE(1448),
+      UE = XE(10098),
+      DE = XE(5766),
+      qE = XE(5758),
+      CE = XE(43482),
+      IE = XE(10127),
+      cE = XE(5777);
+    const LE = ["apiVersion", "invalid", "errors"];
+    async function ME(EE, mE) {
+      const XE = await lE.userContextManager.getCurrentUserContext(),
+        ME = await pE.b.getShaderPackVersions(XE, [mE.packId]),
+        eE = function(EE, mE, XE) {
+          var uE;
+          if (void 0 === XE || "unlisted" === XE.status) return {
+            kind: "none"
           };
-          kk.suspend().then(rk, rk)
-        },
-        wake: Sk
-      } : null
+          if ("banned" === XE.status) return {
+            kind: "remove"
+          };
+          if (!(0, DE.f)(XE.apiVersion)) return {
+            kind: "none"
+          };
+          const {
+            sourceHash: OE,
+            name: pE,
+            ownerName: lE,
+            description: UE
+          } = XE;
+          return OE !== mE.sourceHash && OE !== mE.rejectedSourceHash ? {
+            kind: "update",
+            sourceHash: OE,
+            name: pE,
+            ownerName: lE,
+            description: UE
+          } : pE !== EE.manifest.name || lE !== EE.manifest.author || (UE || null) !== (null !== (uE = EE.manifest.description) && void 0 !== uE ? uE : null) ? {
+            kind: "rename",
+            name: pE,
+            ownerName: lE,
+            description: UE
+          } : {
+            kind: "none"
+          }
+        }(EE, mE, (0, uE.e)(ME, mE.packId));
+      if ("update" === eE.kind && "landingPage" !== OE.e.get("gameState")) return !1;
+      const AE = "update" === eE.kind || "rename" === eE.kind,
+        PE = AE ? await (0, UE.loadPageShaderPackCompiler)() : null;
+      if (AE && null === PE) return console.warn(`Didn't follow shader pack ${mE.packId}'s listing: the shader pack compiler couldn't load`), !0;
+      const oE = await async function(EE, mE, XE, uE) {
+        switch (XE.kind) {
+          case "none":
+            return;
+          case "remove":
+            return null;
+          case "rename":
+            return {
+              ...EE, manifest: {
+                ...EE.manifest,
+                name: XE.name,
+                author: XE.ownerName,
+                description: XE.description || null
+              }
+            };
+          case "update": {
+            if (null === uE) return;
+            const {
+              sourceHash: OE,
+              name: pE,
+              ownerName: lE,
+              description: UE
+            } = XE, DE = await (0, CE.b)({
+              packId: mE.packId,
+              sourceHash: OE,
+              name: pE,
+              ownerName: lE,
+              description: UE
+            }, uE);
+            if ("loaded" === DE.kind && null !== DE.stored.validation) return DE.stored;
+            const qE = "failed" === DE.kind ? DE.reason : "no WebGPU device could check it";
+            return console.warn(`Didn't update shader pack ${mE.packId}: ${qE}`), "failed" === DE.kind && LE.includes(DE.reason) ? {
+              ...EE,
+              listing: {
+                ...mE,
+                rejectedSourceHash: OE
+              }
+            } : void 0
+          }
+        }
+      }(EE, mE, eE, PE);
+      return void 0 === oE || (await (0, IE.replaceShaderPack)(EE, oE, PE) ? (null !== oE && oE.files === EE.files || (0, qE.i)(), !0) : (console.warn("Didn't apply the shader pack listing's update: the stored pack changed or couldn't be written"), JSON.stringify(await (0, cE.e)()) === JSON.stringify(EE)))
     }
+  },
+  10115: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => CE,
+      i: () => LE,
+      m: () => IE
+    });
+    var uE = XE(5741),
+      OE = XE(10120),
+      pE = XE(10127),
+      lE = XE(5810),
+      UE = XE(803);
+    const DE = 100,
+      qE = ["Not implemented as constant expression", "invalid `switch` case selector value"];
 
-    function lk() {
-      Tk._suspendTimer && (clearTimeout(Tk._suspendTimer), Tk._suspendTimer = null)
-    }
-
-    function Sk() {
-      const kk = Tk.ctx;
-      if (kk && "running" !== kk.state) {
-        if ("suspending" === Tk.state) return Tk._resumeAfterSuspend = !0, void kk.resume().catch((() => {}));
-        lk(), kk.resume().then(nk, (() => {}))
+    function CE(EE) {
+      var mE;
+      const XE = null !== (mE = EE.warnings) && void 0 !== mE ? mE : [],
+        uE = EE.errors.length > 0 && 0 === EE.moreErrors && EE.errors.every((EE => null !== EE.file && qE.some((mE => EE.message.includes(mE))) && XE.some((mE => mE.file === EE.file && mE.line === EE.line))));
+      return uE ? {
+        forWarnings: uE,
+        errors: XE,
+        warnings: []
+      } : {
+        forWarnings: uE,
+        errors: EE.errors,
+        warnings: XE
       }
     }
 
-    function qk() {
-      "suspending" !== Tk.state ? nk() : Tk._resumeAfterSuspend = !0
+    function IE(EE, mE, XE) {
+      let uE = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, UE.w)();
+      return cE(EE, EE.WG(mE, (0, lE.shaderPackTextures)()), XE, uE)
+    }
+    async function cE(EE, mE, XE, OE) {
+      if (mE.errors.length > 0) return ME(EE, mE.errors, mE);
+      const pE = await
+      function(EE) {
+        return (0, UE.e)(EE, "validate the shader pack")
+      }(OE);
+      if (!pE) return null;
+      if (void 0 !== XE && (0, uE.t)(XE)) return ME(EE, [], mE);
+      const lE = await async function(EE) {
+        try {
+          return await EE.requestDevice()
+        } catch (mE) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", mE), null
+        }
+      }(pE);
+      if (!lE) return null;
+      let DE = !1;
+      lE.lost.then((() => {
+        DE = !0
+      }));
+      try {
+        const XE = await Promise.all(mE.validationModules.map((mE => async function(EE, mE, XE) {
+          mE.pushErrorScope("validation");
+          const uE = mE.createShaderModule({
+              code: XE.code
+            }),
+            OE = mE.popErrorScope(),
+            {
+              messages: pE
+            } = await uE.getCompilationInfo(),
+            lE = pE.filter((EE => "error" === EE.type)).map((mE => EE.mapValidationMessage(XE, mE))),
+            UE = await OE;
+          UE && 0 === lE.length && lE.push({
+            file: null,
+            line: 0,
+            message: UE.message,
+            variants: [XE.key]
+          });
+          return lE
+        }(EE, lE, mE))));
+        return DE ? null : ME(EE, EE.xG(XE.flat()), mE)
+      } catch (qE) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", qE), null
+      } finally {
+        lE.destroy()
+      }
+    }
+    async function LE(EE, mE) {
+      var XE, uE;
+      let DE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => mE.WG((0, pE.storedShaderPackFiles)(EE), (0, lE.shaderPackTextures)());
+      if (!(0, pE.shaderPackNeedsCheck)(EE, mE) || (0, pE.isOtherApiVersion)(EE) || null !== (XE = EE.validation) && void 0 !== XE && XE.failedInGame) return EE;
+      const qE = await cE(mE, DE(), (0, OE.shippedPresetOf)(EE), (0, UE.w)());
+      if (!qE) return EE;
+      const CE = !1 === (null === (uE = EE.validation) || void 0 === uE ? void 0 : uE.ok) && !EE.validation.fromRecheck,
+        IE = {
+          ...EE,
+          validation: CE ? qE : {
+            ...qE,
+            fromRecheck: !0
+          }
+        };
+      return await (0, pE.replaceShaderPack)(EE, IE, mE) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), IE
     }
 
-    function nk() {
-      var kk;
-      Tk.state = "running";
-      for (const Rk of Tk._howls) Rk._emit("resume");
-      null === (kk = Tk._autoSuspend) || void 0 === kk || kk.call(Tk)
+    function ME(EE, mE, XE) {
+      return {
+        headerVersion: (0, pE.pageShaderPackValidationVersion)(EE),
+        ok: 0 === mE.length,
+        errors: mE.slice(0, DE),
+        moreErrors: Math.max(0, mE.length - DE),
+        offInStrict: XE.offInStrict,
+        warnings: XE.warnings
+      }
+    }
+  },
+  7934: (EE, mE, XE) => {
+    XE.d(mE, {
+      B: () => lE,
+      E: () => uE,
+      H: () => cE,
+      J: () => CE,
+      N: () => yE,
+      Q: () => IE,
+      R: () => qE,
+      c: () => eE,
+      e: () => PE,
+      f: () => AE,
+      h: () => LE,
+      i: () => TE,
+      j: () => ME,
+      l: () => HE,
+      n: () => DE,
+      r: () => OE,
+      u: () => bE,
+      w: () => pE,
+      z: () => UE
+    });
+    const uE = ["forest", "desert", "water", "night", "cave"];
+    const OE = {
+        full: {
+          width: 3840,
+          height: 2160
+        },
+        large: {
+          width: 1920,
+          height: 1080
+        },
+        thumb: {
+          width: 640,
+          height: 360
+        }
+      },
+      pE = ["popular", "updated", "newest"],
+      lE = 3,
+      UE = 32,
+      DE = 300;
+
+    function qE(EE, mE) {
+      return EE.slice(0, mE).replace(/[\uD800-\uDBFF]$/, "")
+    }
+    const CE = 64,
+      IE = 512,
+      cE = 18e5;
+
+    function LE(EE) {
+      const mE = EE,
+        XE = null === mE || void 0 === mE ? void 0 : mE.files;
+      return "number" === typeof(null === mE || void 0 === mE ? void 0 : mE.apiVersion) && "string" === typeof mE.name && (null === mE.author || "string" === typeof mE.author) && (void 0 === mE.keepCircleShadows || "boolean" === typeof mE.keepCircleShadows) && "object" === typeof XE && null !== XE && Object.values(XE).every((EE => "string" === typeof EE))
     }
 
-    function Kk() {
-      var kk;
-      (Tk.volume(), Tk.ctx && Tk.autoUnlock) && (null === (kk = Tk._unlockAudio) || void 0 === kk || kk.call(Tk))
+    function ME(EE, mE) {
+      return {
+        apiVersion: mE.apiVersion,
+        name: EE.name,
+        author: EE.ownerName,
+        description: EE.description || null,
+        keepCircleShadows: !0 === mE.keepCircleShadows
+      }
     }
-    Ik && (Tk._autoSuspend = () => Bk > 0 ? Yk.Howler : Ik()), Promise.all([jk.e(260), jk.e(259)]).then((() => jk(13230))).catch((kk => {
-      console.error("Button click sound failed to load", kk)
-    }))
+    const eE = "Bloxdhub",
+      AE = "https://bloxdhub.com/shaders";
+
+    function PE(EE) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(EE)}`
+    }
+    const oE = "Screenshot generation failed.",
+      JE = "Its screenshots couldn't be generated:";
+
+    function TE(EE) {
+      var mE;
+      return EE === oE || null !== (mE = null === EE || void 0 === EE ? void 0 : EE.startsWith(JE)) && void 0 !== mE && mE
+    }
+
+    function yE(EE, mE) {
+      return `shaderPacks/${EE}/${mE}.json`
+    }
+
+    function bE(EE, mE, XE, uE) {
+      return null === mE.renderId ? HE(EE, mE.baselineVersion, XE, uE) : `${EE}/${function(EE,mE,XE,uE){return`shaderPacks/${EE}/${mE}/${XE}-${uE}.webp`}(mE.packId,mE.renderId,XE,uE)}`
+    }
+
+    function HE(EE, mE, XE, uE) {
+      return `${EE}/${function(EE,mE,XE){return`shaderPacks/baseline/${EE}/${mE}-${XE}.webp`}(mE,XE,uE)}`
+    }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

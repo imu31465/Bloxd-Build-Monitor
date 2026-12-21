@@ -1,130 +1,40 @@
 export const id = 229;
 export const ids = [229];
 export const modules = {
-  12928: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      b: () => Qk,
-      c: () => Tk
+  12990: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      pageBody: () => uE
     });
-    var rk = jk(920),
-      Yk = jk(2271);
-    class Qk {
-      constructor() {
-        this.marks = new Map, this.asks = new Map, this.fromTap = !1
-      }
-      mark(kk) {
-        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        this.marks.has(kk) || this.marks.set(kk, Rk)
-      }
-      markAnswer(kk, Rk) {
-        this.mark("ahead" === kk ? "phase_ahead_answered" : "phase_own_answered", Rk.at);
-        const jk = "ahead" === kk ? "phase_ahead_arrived" : "phase_own_arrived";
-        void 0 === Rk.askedAt || this.asks.has(jk) || this.asks.set(jk, {
-          sentAtMs: Rk.askedAt,
-          readAtMs: Rk.at
-        })
-      }
-      arrivals() {
-        return rk.U.flatMap((kk => {
-          const Rk = this.asks.get(kk),
-            jk = void 0 === Rk ? void 0 : (0, Yk.c)(Rk.sentAtMs, Rk.readAtMs);
-          return void 0 === jk ? [] : [
-            [kk, jk]
-          ]
-        }))
-      }
-      marked() {
-        return rk.U.flatMap((kk => {
-          var Rk;
-          const jk = null !== (Rk = this.marks.get(kk)) && void 0 !== Rk ? Rk : wk.marks.get(kk);
-          return void 0 === jk ? [] : [
-            [kk, jk]
-          ]
-        }))
-      }
-    }
-    const wk = new Qk;
-
-    function Tk(kk) {
-      wk.mark(kk)
-    }
-  },
-  12925: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      importClientLoad: () => Ek,
-      loadWasmPlay: () => Ik,
-      loadWasmPlayAhead: () => dk,
-      loadWasmPreviews: () => lk
-    });
-    var rk = jk(6164),
-      Yk = jk(3242),
-      Qk = jk(3031),
-      wk = jk(7244),
-      Tk = jk(5161),
-      ck = jk(7286),
-      yk = jk(12928),
-      Uk = jk(5975),
-      Ak = jk(29);
-    let Ck = null;
-
-    function Ek() {
-      return Promise.all([jk.e(110), jk.e(125), jk.e(315), jk.e(200), jk.e(172), jk.e(295), jk.e(322), jk.e(199), jk.e(321), jk.e(86)]).then((() => jk(43947)))
-    }
-
-    function Gk() {
-      return Promise.all([jk.e(106), jk.e(110), jk.e(125), jk.e(315), jk.e(200), jk.e(172), jk.e(295), jk.e(322), jk.e(294), jk.e(199), jk.e(109), jk.e(337), jk.e(318), jk.e(354), jk.e(353), jk.e(325), jk.e(321), jk.e(129), jk.e(355), jk.e(93)]).then((() => jk(44012)))
-    }
-
-    function Lk() {
-      Promise.all([jk.e(104), jk.e(105), jk.e(107), jk.e(106), jk.e(108), jk.e(103), jk.e(125), jk.e(351), jk.e(352), jk.e(115), jk.e(337), jk.e(323), jk.e(314), jk.e(129), jk.e(66)]).then((() => jk(44226))).catch((() => {}))
-    }
-    let Dk = null,
-      bk = !1;
-
-    function Bk() {
-      jk.e(357).then((() => jk(44292))).then((kk => {
-        kk.loadIconPack()
-      }), (kk => {
-        console.warn("[bloxd-wasm-client] the packed icon files did not load", kk)
-      }))
-    }
-
-    function Ik() {
-      return wk.b.cancelDownloadForJoin(), (0, Tk.e)(), (0, Yk.f)(), (0, ck.e)(), (0, Qk.j)(), Dk = null, (0, Uk.k)() && (0, Qk.w)(Bk), (0, Uk.g)() && (bk || (bk = !0, Ak.l.subscribe("gameJoined", (() => {
-        Dk = null
-      })), Ak.l.subscribe("gamePlayable", (() => {
-        Dk = performance.now()
-      }))), jk.e(55).then((() => jk(44298))).then((kk => {
-        let {
-          startJsHeapCutReport: Rk
-        } = kk;
-        Rk(Dk)
-      })).catch((kk => {
-        console.warn("[bloxd-wasm-client] ios_jsheap_cut_v1's MiB did not start", kk)
-      }))), Lk(), Ek().then((kk => {
-        let {
-          startJoinLoad: Rk
-        } = kk;
-        Rk()
-      }), (() => {})), Ck ??= Gk().then((kk => ((0, yk.c)("phase_chunk"), kk.startWasmPlay(), (0, yk.c)("phase_start"), kk.followPageUiPack((kk => {
-        rk.c.showGamePack(kk)
-      })), kk)), (kk => {
-        throw Ck = null, kk
-      })), Ck
-    }
-
-    function dk() {
-      return Lk(), jk.e(164).then((() => jk(44307))).catch((() => {})), Gk().then((() => {
-        (0, yk.c)("phase_chunk")
-      }))
-    }
-
-    function lk() {
-      return Gk().then((kk => {
-        kk.startWasmPreviews(), kk.prefetchWasmPreviews()
-      }))
+    const uE = {
+      whatIs: ["Infinite blocks, custom tools and no limits on what you build. Bloxd Creative is the free building mode where you can get creating straight away. Build in a shared world with players from all over, or set up your own free build server and create with your friends online. There's no health bar and nobody can attack you, so all you have to think about is your build."],
+      howToPlay: ["Open the creative menu and grab any block or item you want. It's all sorted into categories like Building Blocks, Coloured Blocks, Nature, Decoration, Utility, Tools and Vehicles, and World Tools. Place as many as you like, fly around your build and make anything from a tiny cottage to an entire city.", "Want a completely blank canvas? Try Superflat, a world of endless flat grass that's great for big projects. In the normal Creative world, use Teleport To Fresh Land to jump to a random empty spot so nobody gets in your way. Place a Protector and other players can't change blocks or open chests in that area. If you'd like a plot of your own that's saved for good, Plots is the one to try."],
+      features: ["Infinite Blocks and Items from the Creative Menu", "Fly Freely Around Your Builds", "Superflat Worlds for Big Builds", "Teleport To Fresh Land for Uninterrupted Building", "Free Private Build Servers to Create with Friends", "Extra Tools for Server Owners, Including WorldBuilder and Code Editing", "Protectors to Keep Your Builds Safe", "No Health Bar and No Attacks from Other Players"],
+      tips: ["Teleport To Fresh Land is the quickest way to find some empty space", "In public lobbies, build away from spawn, because blocks near spawn reset every few hours", "Put down a Protector so other players can't change your build or open your chests", "Use /tp to get around fast, and type /help to see all the commands", "Saplings are limited in Creative, so plan your trees carefully", "Free cam lets you check your build from every angle", "If you want your build to stay exactly as you left it, start a private build server"],
+      similarGames: ["classic", "classic_survival", "plots", "skyblock", "oneBlock"],
+      faq: [{
+        question: "What is Bloxd Creative?",
+        answer: "Bloxd Creative is the creative building mode in Bloxd.io. You get infinite blocks and custom tools to build whatever you like, on your own or with friends."
+      }, {
+        question: "Can you fly in Bloxd Creative?",
+        answer: "Yes, you can fly in Creative, so you can reach every bit of your build."
+      }, {
+        question: "What is Superflat in Bloxd?",
+        answer: "A Creative world made of endless flat grass. It gives you a clean canvas for your biggest projects."
+      }, {
+        question: "How do I make a free build server in Bloxd?",
+        answer: "Start your own private lobby for free and invite your friends. As the owner you also get extra tools like WorldBuilder."
+      }, {
+        question: "Can you use TNT in Bloxd Creative?",
+        answer: "Not in public Creative worlds. You can't take explosives from the menu or craft them, so nobody can blow up other people's builds."
+      }, {
+        question: "Why did my build disappear in Bloxd Creative?",
+        answer: "In public lobbies, blocks near spawn reset every few hours; a message shows when you cross the edge of that area. Build further away, use Teleport To Fresh Land, or start a private build server, where nothing resets unless its owner turns on Enable Spawn Reset."
+      }, {
+        question: "What's the difference between Creative and Plots?",
+        answer: "Creative is an open shared world. You build wherever you want and guard areas with Protectors. In Plots you claim your own 91\xd791 plot that only you and the players you add can change, and it's saved for good once you've changed 500 blocks."
+      }]
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

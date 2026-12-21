@@ -1,1193 +1,1926 @@
 export const id = 167;
 export const ids = [167];
 export const modules = {
-    9522: (kk, Rk, jk) => {
-      jk.d(Rk, {
-        c: () => xk,
-        e: () => yk,
-        i: () => Ck,
-        m: () => ak,
-        n: () => ik,
-        o: () => bk,
-        q: () => Ak,
-        r: () => ck,
-        s: () => Lk,
-        v: () => Hk
+  54377: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      onCreatorPurchaseGameMessage: () => Bm
+    });
+    var uE = XE(2630),
+      OE = XE(3406),
+      pE = XE(1850),
+      lE = XE(2018),
+      UE = XE(4904),
+      DE = XE(3223),
+      qE = XE(5605),
+      CE = (XE(4690), XE(1530)),
+      IE = XE(4636),
+      cE = XE(4216),
+      LE = XE(86),
+      ME = XE(1392),
+      eE = XE.n(ME),
+      AE = XE(1991);
+    class PE {
+      constructor(EE, mE) {
+        this.delayMs = EE, this.now = mE, this.readyAt = null, this.pressStartedAt = null
+      }
+      open() {
+        this.readyAt = this.now() + this.delayMs
+      }
+      isReady() {
+        return null !== this.readyAt && this.now() >= this.readyAt
+      }
+      pressStarted() {
+        this.pressStartedAt = this.now()
+      }
+      takeClick() {
+        const EE = this.pressStartedAt;
+        return this.pressStartedAt = null, !(null === this.readyAt || !this.isReady()) && (null === EE || EE >= this.readyAt)
+      }
+    }
+
+    function oE(EE) {
+      const [mE, XE] = (0, LE.useState)(!1);
+      return (0, LE.useEffect)((() => {
+        EE.open();
+        const mE = setTimeout((() => {
+          XE(!0)
+        }), EE.delayMs);
+        return () => {
+          clearTimeout(mE)
+        }
+      }), [EE]), {
+        ready: mE,
+        wrapperProps: {
+          "data-pad-arming": mE ? void 0 : "",
+          onPointerDownCapture: () => {
+            EE.pressStarted()
+          },
+          onKeyDownCapture: mE => {
+            if ("Enter" === mE.key || " " === mE.key) return mE.repeat || !EE.isReady() ? (mE.preventDefault(), void mE.stopPropagation()) : void EE.pressStarted()
+          }
+        }
+      }
+    }
+    var JE = XE(1412);
+    const TE = 3e3;
+
+    function yE(EE) {
+      let {
+        disabled: mE = !1,
+        loading: XE = !1,
+        onBuy: uE,
+        analyticsClick: OE,
+        children: pE
+      } = EE;
+      const [UE] = (0, LE.useState)((() => new PE(TE, (() => performance.now())))), {
+        ready: DE,
+        wrapperProps: qE
+      } = oE(UE);
+      return (0, JE.jsxs)("div", {
+        className: eE()("CreatorPurchaseBuy", {
+          CreatorPurchaseBuyFilling: !DE
+        }),
+        ...qE,
+        children: [(0, JE.jsx)(AE.o, {
+          disabled: mE,
+          loading: XE,
+          padDefaultFocus: !0,
+          onClick: () => {
+            UE.takeClick() && null === document.pointerLockElement && (OE && (0, lE.reportAnalyticsClick)(OE), uE())
+          },
+          children: pE
+        }), (0, JE.jsx)("div", {
+          className: "CreatorPurchaseBuyBar",
+          style: {
+            animationDuration: `${TE}ms`
+          }
+        })]
+      })
+    }
+    var bE = XE(4721),
+      HE = XE(4866),
+      hE = XE(4998),
+      jE = XE(5026),
+      zE = XE(2936),
+      QE = XE(9682),
+      SE = XE(1640),
+      iE = XE(1897),
+      sE = XE(2778),
+      RE = XE(2001);
+
+    function BE(EE) {
+      let {
+        title: mE,
+        aside: XE
+      } = EE;
+      return (0, JE.jsxs)(SE.b, {
+        className: "CreatorPurchaseHeader",
+        children: [(0, JE.jsx)("span", {
+          className: "CreatorPurchaseTitle",
+          children: mE
+        }), XE]
+      })
+    }
+
+    function fE(EE) {
+      let {
+        kind: mE
+      } = EE;
+      const {
+        t: XE
+      } = (0, CE.F)();
+      return (0, JE.jsxs)("div", {
+        className: "CreatorPurchaseTestNotice",
+        children: [(0, JE.jsx)("div", {
+          children: XE("creatorPurchase:testFree")
+        }), "membership" === mE && (0, JE.jsx)("div", {
+          children: XE("creatorPurchase:testMembershipEnds")
+        })]
+      })
+    }
+
+    function KE(EE) {
+      let {
+        icon: mE,
+        className: XE
+      } = EE;
+      return (0, JE.jsxs)("div", {
+        className: XE,
+        children: [(0, QE.k)(mE) && (0, JE.jsx)(iE.d, {
+          name: mE
+        }), !(0, QE.k)(mE) && (0, JE.jsx)(sE.e, {
+          itemName: mE,
+          amount: 0
+        })]
+      })
+    }
+
+    function gE(EE) {
+      let {
+        prompt: mE,
+        price: XE
+      } = EE;
+      return (0, JE.jsxs)("div", {
+        className: eE()("PremiumCurrencyPurchaseCard", {
+          CreatorPurchaseCardPriced: Boolean(XE)
+        }),
+        children: [(0, JE.jsx)(KE, {
+          icon: mE.icon,
+          className: "PremiumCurrencyPurchaseIcon CreatorPurchaseIcon"
+        }), (0, JE.jsxs)("div", {
+          className: "PremiumCurrencyPurchaseCardText",
+          children: [(0, JE.jsx)("b", {
+            children: mE.name
+          }), "" !== mE.description && (0, JE.jsx)("span", {
+            className: "CreatorPurchaseDescription",
+            children: mE.description
+          })]
+        }), XE]
+      })
+    }
+
+    function WE(EE) {
+      let {
+        hint: mE,
+        label: XE
+      } = EE;
+      return (0, JE.jsxs)(JE.Fragment, {
+        children: [(0, JE.jsx)("div", {
+          className: "CreatorPurchaseHint",
+          children: mE
+        }), (0, JE.jsx)(AE.o, {
+          loading: !0,
+          className: "CreatorPurchaseWait",
+          children: XE
+        })]
+      })
+    }
+
+    function xE(EE) {
+      let {
+        messageKey: mE,
+        onRetry: XE
+      } = EE;
+      return (0, JE.jsx)(jE.i, {
+        messageKey: mE,
+        retry: XE,
+        unwrapped: !0,
+        noticeClassName: "CreatorPurchaseNotice",
+        buttonClassName: "CreatorPurchaseRetry",
+        padDefaultFocus: !0
+      })
+    }
+
+    function NE() {
+      return (0, JE.jsx)("div", {
+        className: "CreatorPurchaseBundlesLoading",
+        children: (0, JE.jsx)(RE.b, {})
+      })
+    }
+
+    function FE(EE) {
+      let {
+        ending: {
+          messageKey: mE,
+          tone: XE
+        },
+        item: uE
+      } = EE;
+      const {
+        t: OE
+      } = (0, CE.F)();
+      return (0, JE.jsx)("div", {
+        className: eE()("CreatorPurchaseNotice", {
+          CreatorPurchaseFailed: "failed" === XE
+        }),
+        children: OE(mE, {
+          item: uE
+        })
+      })
+    }
+
+    function wE(EE) {
+      var mE;
+      let {
+        shortBy: XE,
+        source: uE,
+        onPaid: OE,
+        onLogIn: pE,
+        onOpenStore: lE
+      } = EE;
+      const {
+        t: UE
+      } = (0, CE.F)(), {
+        bundles: DE,
+        loadFailed: qE,
+        retry: IE,
+        purchaseUnderWay: ME,
+        notice: AE,
+        buyBundle: PE
+      } = (0, bE.c)(pE), [oE, TE] = (0, LE.useState)(null), QE = (0, JE.jsx)("div", {
+        className: "CreatorPurchaseShort SmallTextBold",
+        children: UE("creatorPurchase:shortBy", {
+          amount: XE.toLocaleString()
+        })
       });
-      var rk = jk(9469),
-        Yk = jk(9527);
-      const Qk = {
-          sendMessage: 1,
-          broadcastMessage: 0,
-          sendFlyingMiddleMessage: 1,
-          sendTopRightHelper: 2
-        },
-        wk = new Set(["giveItem", "applyEffect"]);
+      if (qE) return (0, JE.jsxs)(JE.Fragment, {
+        children: [QE, (0, JE.jsx)(xE, {
+          messageKey: "homePage:premiumCurrencyBundlesUnavailable",
+          onRetry: IE
+        })]
+      });
+      if (!DE) return (0, JE.jsxs)(JE.Fragment, {
+        children: [QE, (0, JE.jsx)(NE, {})]
+      });
+      const {
+        suggested: SE,
+        covers: iE
+      } = (0, HE.d)(DE, XE), sE = null !== (mE = SE.find((EE => EE.sku === oE))) && void 0 !== mE ? mE : SE[0], RE = sE.amount - XE, BE = iE ? sE === SE[0] ? "covers" : "upsell" : "short";
+      return (0, JE.jsxs)(JE.Fragment, {
+        children: [QE, (0, JE.jsx)("div", {
+          className: "CreatorPurchaseBundles",
+          children: SE.map((EE => {
+            const mE = EE === sE;
+            return (0, JE.jsxs)("button", {
+              type: "button",
+              className: eE()("CreatorPurchaseBundle", {
+                Selected: mE
+              }),
+              "aria-pressed": mE,
+              disabled: ME,
+              onClick: () => {
+                TE(EE.sku)
+              },
+              children: [(0, JE.jsxs)("span", {
+                className: "CreatorPurchaseBundleGems",
+                children: [(0, JE.jsx)(cE.f, {
+                  amount: EE.amount,
+                  className: "CreatorPurchaseBundleAmount"
+                }), iE && EE !== SE[0] && (0, JE.jsx)("span", {
+                  className: "CreatorPurchaseBundleRecommended",
+                  children: UE("creatorPurchase:recommended")
+                })]
+              }), (0, JE.jsx)("span", {
+                className: "CreatorPurchaseBundlePrice",
+                children: (0, hE.g)(EE.package)
+              })]
+            }, EE.sku)
+          }))
+        }), iE && RE > 0 && (0, JE.jsx)("div", {
+          className: "CreatorPurchaseHint",
+          children: UE("creatorPurchase:leftOver", {
+            amount: RE.toLocaleString()
+          })
+        }), !iE && (0, JE.jsx)(zE.e, {
+          className: "CreatorPurchaseMoreGems",
+          onClick: lE,
+          children: UE("creatorPurchase:getMoreGems")
+        }), (0, JE.jsx)(jE.e, {
+          notice: AE,
+          className: "CreatorPurchaseNotice"
+        }), (0, JE.jsx)(yE, {
+          loading: ME,
+          analyticsClick: {
+            id: "creator_purchase.bundle_suggestion",
+            value: `${sE.sku}:${BE}`
+          },
+          onBuy: () => {
+            !async function(EE) {
+              const mE = await PE(EE, uE);
+              iE && "completed" === mE.kind && OE()
+            }(sE)
+          },
+          children: UE("general:buy")
+        })]
+      })
+    }
+    var GE = XE(2978);
+    const vE = 2e3,
+      nE = 10;
 
-      function Tk(kk) {
-        return kk.toLowerCase().replace(/\s+/g, " ").replace(/[\s.!]+$/, "").trim()
-      }
-
-      function ck(kk, Rk) {
-        const jk = [];
-        let rk = 0,
-          Yk = null,
-          Qk = Rk;
-        for (let wk = Rk; wk < kk.length; wk++) {
-          const Rk = kk[wk];
-          if (null !== Yk) "\\" === Rk ? wk++ : Rk === Yk && (Yk = null);
-          else if ('"' === Rk || "'" === Rk || "`" === Rk) Yk = Rk;
-          else if ("([{".includes(Rk)) rk++;
-          else if (")]}".includes(Rk)) {
-            if (0 === rk) return jk.push(kk.slice(Qk, wk).trim()), jk;
-            rk--
-          } else "," === Rk && 0 === rk && (jk.push(kk.slice(Qk, wk).trim()), Qk = wk + 1)
-        }
-        return null
-      }
-
-      function yk(kk, Rk) {
-        var jk, rk, Yk, Qk;
-        const wk = null !== (jk = null !== (rk = null === (Yk = /^\[\s*(.*?)\s*\]$/.exec(null !== kk && void 0 !== kk ? kk : "")) || void 0 === Yk ? void 0 : Yk[1]) && void 0 !== rk ? rk : kk) && void 0 !== jk ? jk : "",
-          Tk = /^(["'`])((?:(?!\1)[^\\$]|\\.)*)\1$/.exec(wk);
-        return null !== Tk ? Tk[2] : null !== (Qk = Rk.get(wk)) && void 0 !== Qk ? Qk : null
-      }
-
-      function Uk(kk) {
-        const Rk = /\bapi\.\w+\s*\(/.exec(kk);
-        return null === Rk ? null : ck(kk, Rk.index + Rk[0].length)
-      }
-
-      function Ak(kk, Rk, jk, rk) {
-        var Yk, Qk;
-        const wk = null === (Yk = Uk(Rk)) || void 0 === Yk ? void 0 : Yk[0];
-        if (void 0 === kk || void 0 === wk) return !1;
-        if (kk.replace(/\s+/g, "") === wk.replace(/\s+/g, "")) return !0;
-        const Tk = null === (Qk = rk.callbacks.find((kk => {
-            let {
-              name: Rk
-            } = kk;
-            return Rk === jk
-          }))) || void 0 === Qk ? void 0 : Qk.params,
-          ck = (null !== Tk && void 0 !== Tk ? Tk : []).filter((kk => null !== kk && /player|id$|^p$/i.test(kk)));
-        return void 0 !== Tk && 1 === ck.length
-      }
-
-      function Ck(kk, Rk, jk) {
-        let Uk = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        if (null === kk || null === Rk || null === jk || void 0 === jk || kk.length > rk.s || /\breplace\b/i.test(Rk)) return null;
-        const Ck = new Set(jk.callbacks.map((kk => {
-            let {
-              name: Rk
-            } = kk;
-            return Rk
-          }))),
-          Ek = [...Rk.matchAll(Yk.c)].map((kk => {
-            let [Rk] = kk;
-            return Rk
-          })).filter((kk => Ck.has(kk)));
-        if (1 !== new Set(Ek).size) return null;
-        const Gk = Ek[0],
-          Lk = Vk(jk.constants);
-        for (const rk of kk.matchAll(/\bapi\.(\w+)\s*\(/g)) {
-          var Dk;
-          const Rk = rk[1],
-            Ck = ck(kk, rk.index + rk[0].length);
-          if (null === Ck) continue;
-          const Ek = Object.hasOwn(Qk, Rk) ? Qk[Rk] : void 0;
-          if (void 0 !== Ek) {
-            var bk;
-            const kk = yk(Ck[Ek], Lk),
-              rk = null === kk ? void 0 : (null !== (bk = jk.messages) && void 0 !== bk ? bk : []).find((jk => {
-                var rk;
-                const Qk = void 0 === jk.line || null === (rk = /\bapi\.(\w+)/.exec(jk.line)) || void 0 === rk ? void 0 : rk[1];
-                return (0, Yk.e)(jk.where) === Gk && !jk.text.includes("\u2026") && Tk(jk.text) === Tk(kk) && (void 0 === Qk || Qk === Rk)
-              }));
-            var Bk;
-            if (void 0 !== rk) return {
-              where: rk.where,
-              line: null !== (Bk = rk.line) && void 0 !== Bk ? Bk : null,
-              text: rk.text
-            };
-            continue
-          }
-          if (!wk.has(Rk)) continue;
-          const lk = Ck.flatMap((kk => {
-              const Rk = yk(kk, Lk);
-              return null === Rk ? [] : [Rk]
-            })),
-            Sk = 0 === lk.length ? void 0 : (null !== (Dk = jk.calls) && void 0 !== Dk ? Dk : []).find((kk => kk.name === Rk && (0, Yk.e)(kk.where) === Gk && kk.strings.join("\n") === lk.join("\n") && (void 0 === kk.line || Ak(Ck[0], kk.line, Gk, jk)) && (Uk || void 0 === kk.line || dk(Ck, kk.line, Lk, !0))));
-          var Ik;
-          if (void 0 !== Sk) return {
-            where: Sk.where,
-            line: null !== (Ik = Sk.line) && void 0 !== Ik ? Ik : null,
-            text: Sk.strings.join(", ")
-          }
-        }
-        return null
-      }
-      const Ek = /^\s*api\.\w+\s*\(/,
-        Gk = /^(?:\}\s*)?(?:if|else|for|while|do)\b/;
-
-      function Lk(kk, Rk, jk) {
-        if (null === kk || kk.length > rk.s) return null;
-        const Yk = kk.split("\n"),
-          Qk = [],
-          wk = [];
-        let Tk = "";
-        for (const rk of Yk) {
-          const kk = Dk(rk) && !Bk(Tk) ? Ck(rk, Rk, jk) : null;
-          null !== kk && Ik(rk, kk, jk) ? Qk.push({
-            line: rk.trim(),
-            done: kk
-          }) : wk.push(rk), "" === rk.trim() || /^\s*\/\//.test(rk) || (Tk = rk)
-        }
-        const ck = wk.join("\n").trim(),
-          yk = ck.replace(/\/\/.*$/gm, "").replace(/(^|[\n;{}])\s*(?:(?:async\s+)?function\s*[\w$]*\s*\([^()]*\)|[\w$.]+\s*=\s*(?:async\s+)?(?:function\s*[\w$]*\s*\([^()]*\)|\([^()]*\)\s*=>|[\w$]+\s*=>))/g, "$1").replace(/\b(?:if|while|for)\s*\((?:[^()]|\([^()]*\))*\)/g, "").replace(/\belse\b/g, ""),
-          Uk = /[\w$\]]\s*\(|[^=!<>]=(?!=)|\+\+|--/.test(yk);
-        return 0 !== Qk.length && Uk ? {
-          code: ck,
-          leftOut: Qk
-        } : null
-      }
-
-      function Dk(kk) {
-        const Rk = Ek.exec(kk);
-        if (null === Rk) return !1;
-        const jk = bk(kk, Rk[0].length);
-        return null !== jk && /^\s*;?\s*(?:\/\/.*)?$/.test(kk.slice(jk + 1))
-      }
-
-      function bk(kk, Rk) {
-        let jk = 0,
-          rk = null;
-        for (let Yk = Rk; Yk < kk.length; Yk++) {
-          const Rk = kk[Yk];
-          if (null !== rk) "\\" === Rk ? Yk++ : Rk === rk && (rk = null);
-          else if ('"' === Rk || "'" === Rk || "`" === Rk) rk = Rk;
-          else if ("([{".includes(Rk)) jk++;
-          else if (")]}".includes(Rk)) {
-            if (0 === jk) return Yk;
-            jk--
-          }
-        }
-        return null
-      }
-
-      function Bk(kk) {
-        const Rk = kk.replace(/\/\/.*$/, "").trim();
-        return Gk.test(Rk) && !/[{;]$/.test(Rk)
-      }
-
-      function Ik(kk, Rk, jk) {
-        var rk, Yk;
-        if (!wk.has(null !== (rk = Jk(kk)) && void 0 !== rk ? rk : "") || null === Rk.line) return !0;
-        const Qk = Uk(kk),
-          Tk = Vk(null !== (Yk = null === jk || void 0 === jk ? void 0 : jk.constants) && void 0 !== Yk ? Yk : []);
-        return null !== Qk && dk(Qk, Rk.line, Tk)
-      }
-
-      function dk(kk, Rk, jk) {
-        var rk, Yk;
-        let Qk = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const wk = Uk(Rk);
-        if (null === wk) return !1;
-        const Tk = null !== (rk = lk[null !== (Yk = Jk(Rk)) && void 0 !== Yk ? Yk : ""]) && void 0 !== rk ? rk : [],
-          ck = kk => {
-            var Rk;
-            return null !== (Rk = yk(kk, jk)) && void 0 !== Rk ? Rk : kk.replace(/\s+/g, "").replace(/'/g, '"')
-          };
-        for (let Uk = 1; Uk < Math.max(kk.length, wk.length); Uk++) {
-          var Ak, Ck;
-          const Rk = null !== (Ak = kk[Uk]) && void 0 !== Ak ? Ak : Tk[Uk],
-            rk = null !== (Ck = wk[Uk]) && void 0 !== Ck ? Ck : Tk[Uk];
-          if (void 0 === Rk || void 0 === rk) return !1;
-          if ((!Qk || null === yk(Rk, jk)) && ck(Rk) !== ck(rk)) return !1
-        }
-        return !0
-      }
-      const lk = {
-          giveItem: [void 0, void 0, "1"]
-        },
-        Sk = {
-          giveItem: 1,
-          applyEffect: 1
-        },
-        qk = /\bjoin|\bnew players?\b|\bstarter\b|\bspawn|\bstart with\b|\bat the start\b(?!\s+of\b)/i,
-        nk = /`([^`\n]+)`/g,
-        Kk = 1e3;
-
-      function ak(kk, Rk) {
-        if (null === Rk || void 0 === Rk || kk.length > Kk || !kk.includes("api.")) return null;
-        const jk = new Set([...kk.matchAll(Yk.c)].map((kk => {
-          let [Rk] = kk;
-          return Rk
-        })));
-        if (jk.size > 1 || 0 === jk.size && !qk.test(kk)) return null;
-        const rk = 1 === jk.size ? [...jk][0] : "onPlayerJoin",
-          Qk = Vk(Rk.constants);
-        for (const [, Uk] of kk.matchAll(nk))
-          for (const kk of Uk.matchAll(/\bapi\.(\w+)\s*\(/g)) {
-            var wk;
-            const jk = kk[1],
-              Ak = Object.hasOwn(Sk, jk) ? Sk[jk] : void 0,
-              Ck = void 0 === Ak ? null : ck(Uk, kk.index + kk[0].length),
-              Ek = null === Ck || void 0 === Ak ? null : yk(Ck[Ak], Qk);
-            if (null === Ek) continue;
-            const Gk = (null !== (wk = Rk.calls) && void 0 !== wk ? wk : []).find((kk => {
-              var Rk;
-              return kk.name === jk && (0, Yk.e)(kk.where) === rk && (null === (Rk = kk.strings[0]) || void 0 === Rk ? void 0 : Rk.trim().toLowerCase()) === Ek.trim().toLowerCase()
-            }));
-            var Tk;
-            if (void 0 !== Gk) return {
-              where: Gk.where,
-              line: null !== (Tk = Gk.line) && void 0 !== Tk ? Tk : null,
-              text: Gk.strings[0]
+    function VE(EE) {
+      let {
+        prompt: mE,
+        buy: XE,
+        store: uE,
+        data: OE,
+        spendable: pE,
+        shortOutcome: lE,
+        endings: UE,
+        gaveUp: DE,
+        onShort: qE
+      } = EE;
+      const CE = (0, GE.c)(),
+        [IE, cE] = (0, LE.useState)({
+          kind: "choose"
+        }),
+        ME = (0, LE.useCallback)((() => {
+          (async () => {
+            let EE;
+            cE({
+              kind: "buying"
+            });
+            try {
+              EE = await XE(mE.price)
+            } catch (OE) {
+              console.error("Creator purchase: sending failed", mE.sku, OE), EE = "failed"
             }
+            if ("purchased" !== EE) {
+              if (CE.current) EE === lE ? (await qE(), CE.current && cE({
+                kind: "choose"
+              })) : cE({
+                kind: "ended",
+                ending: UE[EE]
+              })
+            } else mE.isTest || uE.refresh()
+          })()
+        }), [XE, UE, CE, qE, mE.isTest, mE.price, mE.sku, lE, uE]);
+      ! function(EE) {
+        let {
+          waiting: mE,
+          store: XE,
+          data: uE,
+          arrived: OE,
+          onArrived: pE,
+          onGaveUp: lE
+        } = EE;
+        const UE = (0, LE.useRef)({
+          arrived: OE,
+          onArrived: pE,
+          onGaveUp: lE
+        });
+        UE.current = {
+          arrived: OE,
+          onArrived: pE,
+          onGaveUp: lE
+        }, (0, LE.useEffect)((() => {
+          mE && UE.current.arrived(uE) && UE.current.onArrived()
+        }), [mE, uE]), (0, LE.useEffect)((() => {
+          if (!mE) return;
+          let EE, uE = !1,
+            OE = 0;
+          const pE = () => {
+              EE = setTimeout((() => {
+                lE()
+              }), vE)
+            },
+            lE = async () => {
+              OE++, await XE.refresh(), uE || UE.current.arrived(XE.getState().data) || (OE >= nE ? UE.current.onGaveUp() : pE())
+            };
+          return pE(), () => {
+            uE = !0, clearTimeout(EE)
           }
-        return null
-      }
-      const pk = 4,
-        zk = 2,
-        Fk = 50;
-
-      function Hk(kk) {
-        var Rk, jk;
-        if (null === kk || void 0 === kk) return null;
-        const rk = (null !== (Rk = kk.calls) && void 0 !== Rk ? Rk : []).flatMap((kk => {
-            let {
-              name: Rk,
-              strings: jk,
-              where: rk
-            } = kk;
-            return "onPlayerJoin" !== (0, Yk.e)(rk) || void 0 === jk[0] ? [] : "giveItem" === Rk ? [jk[0]] : "applyEffect" === Rk ? [`the ${jk[0]} effect`] : []
-          })),
-          Qk = (null !== (jk = kk.messages) && void 0 !== jk ? jk : []).filter((kk => {
-            let {
-              where: Rk
-            } = kk;
-            return "onPlayerJoin" === (0, Yk.e)(Rk)
-          })).slice(0, zk).map((kk => {
-            let {
-              text: Rk
-            } = kk;
-            return JSON.stringify(Rk.length > Fk ? `${Rk.slice(0,Fk-1).trimEnd()}\u2026` : Rk)
-          })),
-          wk = [...new Set(rk)].slice(0, pk),
-          Tk = [...0 === wk.length ? [] : [`gives ${Zk(wk)}`], ...0 === Qk.length ? [] : [`says ${Zk(Qk)}`]];
-        return 0 === Tk.length ? null : Tk.join(", and ")
-      }
-
-      function Zk(kk) {
-        var Rk;
-        return kk.length <= 1 ? null !== (Rk = kk[0]) && void 0 !== Rk ? Rk : "" : `${kk.slice(0,-1).join(", ")} and ${kk[kk.length-1]}`
-      }
-      const tk = new Set("a an the to and or of in on at for is are be been you your youre u ur it its this that these with now just get gets got all so do does if then here there will can from by as i we our my me lol now let lets go up out into more very really".split(" "));
-
-      function Xk(kk) {
-        return new Set(kk.toLowerCase().replace(/'/g, "").replace(/([+-])(\d)/g, " $1$2").split(/(?:[^a-z\d+-]|[+-](?!\d))+/).flatMap((kk => "" === kk || tk.has(kk) ? [] : /^(?:minutes?|mins?)$/.test(kk) ? ["min"] : /^(?:seconds?|secs?)$/.test(kk) ? ["sec"] : [kk.length > 3 && kk.endsWith("s") && !kk.endsWith("ss") ? kk.slice(0, -1) : kk])))
-      }
-
-      function xk(kk, Rk) {
-        let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        const rk = Xk(kk),
-          Yk = Xk(Rk);
-        return rk.size >= 2 && rk.size >= jk * Yk.size && [...rk].every((kk => Yk.has(kk)))
-      }
-
-      function Jk(kk) {
-        var Rk, jk;
-        return void 0 === kk ? null : null !== (Rk = null === (jk = /\bapi\.(\w+)/.exec(kk)) || void 0 === jk ? void 0 : jk[1]) && void 0 !== Rk ? Rk : null
-      }
-      const Nk = .7,
-        vk = /\b(?:change|changes|changing|replace|update|rewrite|edit|reword)\b[^.\n]{0,40}\b(?:message|text|welcome)\b/i,
-        fk = /\b(?:starter|starting|items?|kits?|loot|gear)\b/i;
-
-      function ik(kk, Rk, jk, wk, Uk) {
-        var Ak, Ek;
-        if (null === kk || null === Rk || null === Uk || void 0 === Uk || kk.length > rk.s) return null;
-        const Gk = (null !== (Ak = Uk.messages) && void 0 !== Ak ? Ak : []).filter((kk => !kk.text.includes("\u2026"))),
-          Lk = Vk(Uk.constants),
-          Dk = [];
-        for (const rk of kk.matchAll(/\bapi\.(\w+)\s*\(/g)) {
-          const Rk = rk[1],
-            jk = Object.hasOwn(Qk, Rk) ? Qk[Rk] : void 0,
-            Yk = void 0 === jk ? null : ck(kk, rk.index + rk[0].length),
-            wk = null === Yk || void 0 === jk ? null : yk(Yk[jk], Lk);
-          null !== wk && Dk.push({
-            name: Rk,
-            text: wk
+        }), [mE, XE])
+      }({
+        waiting: "awaiting" === IE.kind,
+        store: uE,
+        data: OE,
+        arrived: EE => null !== EE && pE(EE) >= mE.price,
+        onArrived: ME,
+        onGaveUp: () => {
+          cE({
+            kind: "ended",
+            ending: DE
           })
         }
-        if (/\breplace\b/i.test(Rk)) {
-          var bk, Bk, Ik;
-          const kk = null === (bk = /`([^`\n]+)`/.exec(Rk)) || void 0 === bk || null === (Bk = bk[1]) || void 0 === Bk ? void 0 : Bk.replace(/\s+/g, " ").trim(),
-            jk = void 0 === kk ? void 0 : Gk.find((Rk => void 0 !== Rk.line && Rk.line.replace(/\s+/g, " ").trim() === kk));
-          return void 0 !== jk && 1 === Dk.length && Jk(jk.line) === Dk[0].name && xk(Dk[0].text, jk.text, Nk) && Tk(Dk[0].text) !== Tk(jk.text) ? {
-            kind: "sameWords",
-            where: jk.where,
-            line: null !== (Ik = jk.line) && void 0 !== Ik ? Ik : null,
-            text: jk.text
-          } : null
-        }
-        const dk = new Set(Uk.callbacks.map((kk => {
-            let {
-              name: Rk
-            } = kk;
-            return Rk
-          }))),
-          lk = new Set([...Rk.matchAll(Yk.c)].map((kk => {
-            let [Rk] = kk;
-            return Rk
-          })).filter((kk => dk.has(kk))));
-        if (1 !== lk.size) return null;
-        const Sk = [...lk][0],
-          qk = Gk.filter((kk => (0, Yk.e)(kk.where) === Sk));
-        for (const {
-            name: rk,
-            text: Yk
-          }
-          of Dk) {
-          const kk = qk.find((kk => Jk(kk.line) === rk && xk(Yk, kk.text) && Tk(Yk) !== Tk(kk.text)));
-          var nk;
-          if (void 0 !== kk) return {
-            kind: "sameWords",
-            where: kk.where,
-            line: null !== (nk = kk.line) && void 0 !== nk ? nk : null,
-            text: kk.text
-          }
-        }
-        const Kk = qk.find((kk => void 0 !== kk.line && /\bapi\.sendMessage\b/.test(kk.line))),
-          ak = vk.test(`${null!==jk&&void 0!==jk?jk:""}\n${wk}`);
-        var pk;
-        if ("onPlayerJoin" === Sk && void 0 !== Kk && ak && Dk.some((kk => {
-            let {
-              name: Rk
-            } = kk;
-            return "sendMessage" === Rk
-          }))) return {
-          kind: "secondMessage",
-          where: Kk.where,
-          line: null !== (pk = Kk.line) && void 0 !== pk ? pk : null,
-          text: Kk.text
-        };
-        const zk = (null !== (Ek = Uk.calls) && void 0 !== Ek ? Ek : []).filter((kk => "giveItem" === kk.name && (0, Yk.e)(kk.where) === Sk && void 0 !== kk.strings[0]));
-        return fk.test(null !== jk && void 0 !== jk ? jk : "") && kk.split("\n").some((kk => /\bapi\.giveItem\s*\(/.test(kk) && null !== Ck(kk, Rk, Uk, !0))) && zk.length > 0 ? {
-          kind: "gives",
-          where: Sk,
-          items: [...new Set(zk.map((kk => kk.strings[0])))]
-        } : null
+      });
+      const eE = (0, LE.useCallback)((() => {
+        cE((EE => "choose" === EE.kind ? {
+          kind: "awaiting"
+        } : EE))
+      }), []);
+      return {
+        step: IE,
+        purchase: ME,
+        onPaid: eE
       }
+    }
 
-      function Vk(kk) {
-        return new Map(kk.flatMap((kk => {
-          var Rk;
-          let {
-            name: jk,
-            value: rk
-          } = kk;
-          const Yk = null === (Rk = /^(["'`])(.*)\1$/.exec(rk)) || void 0 === Rk ? void 0 : Rk[2];
-          return void 0 === Yk ? [] : [
-            [jk, Yk]
-          ]
+    function YE(EE) {
+      let {
+        skip: mE = !1,
+        watch: XE
+      } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      const uE = (0, GE.c)(),
+        [OE, pE] = (0, LE.useState)(!mE),
+        lE = (0, LE.useCallback)((async () => {
+          pE(!0), await EE.refresh(), uE.current && pE(!1)
+        }), [uE, EE]);
+      return (0, LE.useEffect)((() => {
+        mE || lE()
+      }), [lE, mE]), (0, LE.useEffect)((() => mE || null === XE || void 0 === XE ? void 0 : XE()), [mE, XE]), {
+        reading: OE,
+        read: lE
+      }
+    }
+    const kE = {
+        priceChanged: {
+          messageKey: "creatorPurchase:priceChanged",
+          tone: "failed"
+        },
+        unavailable: {
+          messageKey: "creatorPurchase:notForSale",
+          tone: "failed"
+        },
+        failed: {
+          messageKey: "creatorPurchase:failed",
+          tone: "failed"
+        }
+      },
+      rE = {
+        messageKey: "creatorPurchase:gemsOnTheWay",
+        tone: "info"
+      };
+
+    function ZE() {
+      return IE.premiumCurrencyWalletStore.refresh()
+    }
+
+    function dE(EE) {
+      var mE, XE;
+      let {
+        prompt: uE,
+        buy: OE,
+        onLogIn: pE,
+        onOpenStore: lE
+      } = EE;
+      const {
+        t: UE
+      } = (0, CE.F)(), DE = (0, IE.usePremiumCurrencyWalletState)(), qE = null !== (mE = null === (XE = DE.data) || void 0 === XE ? void 0 : XE.balance) && void 0 !== mE ? mE : null, LE = YE(IE.premiumCurrencyWalletStore, {
+        skip: uE.isTest
+      }), {
+        step: ME,
+        purchase: eE,
+        onPaid: AE
+      } = VE({
+        prompt: uE,
+        buy: OE,
+        store: IE.premiumCurrencyWalletStore,
+        data: DE.data,
+        spendable: EE => EE.balance,
+        shortOutcome: "notEnough",
+        endings: kE,
+        gaveUp: rE,
+        onShort: ZE
+      }), PE = uE.isTest || null === qE ? 0 : uE.price - qE, oE = null === qE && !uE.isTest, TE = "choose" === ME.kind && oE && DE.failed && !LE.reading, bE = uE.name, HE = "choose" === ME.kind && PE <= 0 && !TE, hE = ("choose" === ME.kind || "awaiting" === ME.kind) && !HE;
+      return (0, JE.jsxs)("div", {
+        className: "PremiumCurrencyPurchase CreatorPurchase",
+        children: [(0, JE.jsx)(BE, {
+          title: UE("creatorPurchase:title", {
+            item: bE
+          }),
+          aside: !uE.isTest && (0, JE.jsx)(cE.f, {
+            amount: qE,
+            className: "CreatorPurchaseBalance"
+          })
+        }), (0, JE.jsx)(gE, {
+          prompt: uE,
+          price: hE && (0, JE.jsx)(cE.f, {
+            amount: uE.price,
+            className: "CreatorPurchasePrice"
+          })
+        }), uE.isTest && (0, JE.jsx)(fE, {
+          kind: "product"
+        }), TE && (0, JE.jsx)(xE, {
+          messageKey: "creatorPurchase:balanceFailed",
+          onRetry: () => {
+            LE.read()
+          }
+        }), "choose" === ME.kind && PE > 0 && (0, JE.jsx)(wE, {
+          shortBy: PE,
+          source: `creatorProduct:${uE.sku}`,
+          onPaid: AE,
+          onLogIn: pE,
+          onOpenStore: lE
+        }), HE && (0, JE.jsx)(yE, {
+          disabled: oE,
+          loading: oE,
+          analyticsClick: {
+            id: "creator_purchase.confirm",
+            value: uE.sku
+          },
+          onBuy: eE,
+          children: (0, JE.jsxs)("span", {
+            className: "PremiumCurrencyPurchaseBuy",
+            children: [UE("general:buy"), (0, JE.jsx)("span", {
+              children: "\xb7"
+            }), (0, JE.jsx)(cE.f, {
+              amount: uE.price
+            })]
+          })
+        }, oE ? "awaitingBalance" : "ready"), ("awaiting" === ME.kind || "buying" === ME.kind) && (0, JE.jsx)(WE, {
+          hint: "awaiting" === ME.kind ? UE("creatorPurchase:awaitingGems") : UE("creatorPurchase:buying", {
+            item: bE
+          }),
+          label: UE("general:buy")
+        }), "ended" === ME.kind && (0, JE.jsx)(FE, {
+          ending: ME.ending,
+          item: bE
+        })]
+      })
+    }
+    var aE = XE(2739),
+      tE = XE(9945),
+      Em = XE(4642),
+      mm = XE(5663),
+      Xm = XE(9980),
+      um = XE(3162),
+      Om = XE(9950),
+      pm = XE(9956),
+      lm = XE(9958),
+      Um = XE(5295);
+
+    function Dm(EE) {
+      let {
+        item: mE,
+        coresNeeded: XE,
+        sku: uE,
+        upgrading: OE,
+        onPaid: pE,
+        onLogIn: lE
+      } = EE;
+      const {
+        t: UE
+      } = (0, CE.F)(), {
+        plans: DE,
+        loadFailed: qE,
+        retry: IE,
+        purchaseUnderWay: cE,
+        notice: LE,
+        subscribePlan: ME,
+        changePlan: eE
+      } = (0, pm.e)(lE);
+      if (qE) return (0, JE.jsx)(xE, {
+        messageKey: "memberCores:plansLoadFailed",
+        onRetry: IE
+      });
+      if (null === DE) return (0, JE.jsx)(NE, {});
+      const AE = null === OE ? (0, Om.p)(DE, XE) : (0, Om.p)((0, Om.h)(DE, OE.from.levels), OE.cores);
+      if (null === AE) return null;
+      const PE = (0, hE.g)(AE.pkg),
+        oE = 1 === XE ? "creatorPurchase:planNeeds_one" : "creatorPurchase:planNeeds_other";
+      return (0, JE.jsxs)(JE.Fragment, {
+        children: [null === OE && (0, JE.jsx)("div", {
+          className: "CreatorPurchaseHint",
+          children: UE(AE.cores === XE ? oE : "creatorPurchase:planNeedsBigger", {
+            item: mE,
+            count: XE,
+            cores: AE.cores,
+            price: PE
+          })
+        }), null !== OE && (0, JE.jsx)("div", {
+          className: "CreatorPurchaseHint",
+          children: UE("creatorPurchase:planUpgrade", {
+            cores: AE.cores,
+            price: PE
+          })
+        }), (0, JE.jsx)("div", {
+          className: "CreatorPurchaseHint",
+          children: UE(1 === XE ? "creatorPurchase:planCoresStay_one" : "creatorPurchase:planCoresStay_other", {
+            item: mE
+          })
+        }), (0, JE.jsx)(jE.e, {
+          notice: LE,
+          className: "CreatorPurchaseNotice"
+        }), (0, JE.jsx)(yE, {
+          loading: cE,
+          analyticsClick: {
+            id: "creator_purchase.upgrade_cores",
+            value: `${uE}:${AE.cores}`
+          },
+          onBuy: () => {
+            !async function() {
+              const EE = `creatorMembership:${uE}`,
+                mE = await (null === OE ? ME(AE, EE) : eE(OE.from, AE, EE));
+              "completed" === (null === mE || void 0 === mE ? void 0 : mE.kind) && pE()
+            }()
+          },
+          children: (0, JE.jsx)("span", {
+            className: "CreatorPurchaseSubscribe",
+            children: (0, JE.jsx)(Um.b, {
+              label: UE(null === OE ? "payments:subscribe" : "payments:upgrade", {
+                price: PE
+              }),
+              price: PE
+            })
+          })
+        })]
+      })
+    }
+
+    function qm(EE) {
+      let {
+        cores: mE,
+        ...XE
+      } = EE;
+      const uE = (0, lm.f)(Om.m, !0),
+        OE = (0, pm.m)(uE);
+      return uE.loading ? (0, JE.jsx)(NE, {}) : uE.loadFailed && !uE.loaded ? (0, JE.jsx)(xE, {
+        messageKey: "creatorPurchase:planLoadFailed",
+        onRetry: uE.reload
+      }) : null === OE ? null : (0, JE.jsx)(Dm, {
+        ...XE,
+        upgrading: {
+          from: OE,
+          cores: mE
+        }
+      })
+    }
+    const Cm = {
+      more: {
+        one: "creatorPurchase:shortByCores_one",
+        other: "creatorPurchase:shortByCores_other"
+      },
+      free: {
+        one: "creatorPurchase:shortByFreeCores_one",
+        other: "creatorPurchase:shortByFreeCores_other"
+      },
+      freeHint: {
+        one: "creatorPurchase:freeCoresHint_one",
+        other: "creatorPurchase:freeCoresHint_other"
+      }
+    };
+
+    function Im(EE) {
+      let {
+        shortfall: mE,
+        price: XE,
+        item: uE,
+        sku: OE,
+        onOpenMemberCores: pE,
+        onPaid: lE,
+        onLogIn: UE
+      } = EE;
+      const {
+        t: DE,
+        selectedLanguage: qE
+      } = (0, CE.F)();
+      if (function(EE) {
+          return "ownTooFew" === (null === EE || void 0 === EE ? void 0 : EE.kind) && 0 === EE.owned && 0 === EE.delegated
+        }(mE)) return (0, JE.jsx)(Dm, {
+        item: uE,
+        coresNeeded: XE,
+        sku: OE,
+        upgrading: null,
+        onPaid: lE,
+        onLogIn: UE
+      });
+      const IE = 1 === mE.shortBy ? "one" : "other",
+        cE = Cm["ownTooFew" === mE.kind ? "more" : "free"][IE];
+      return (0, JE.jsxs)(JE.Fragment, {
+        children: [(0, JE.jsx)("div", {
+          className: "CreatorPurchaseShort SmallTextBold",
+          children: DE(cE, {
+            count: mE.shortBy
+          })
+        }), "ownTooFew" === mE.kind && (0, JE.jsx)(qm, {
+          cores: mE.upgradeTo,
+          item: uE,
+          coresNeeded: XE,
+          sku: OE,
+          onPaid: lE,
+          onLogIn: UE
+        }), "locked" === mE.kind && (0, JE.jsx)("div", {
+          className: "CreatorPurchaseHint",
+          children: DE("creatorPurchase:coresLockedUntil", {
+            date: (0, Xm.d)(qE.code, "creatorPurchase:coresLockedUntil", mE.until)
+          })
+        }), "freeable" === mE.kind && (0, JE.jsxs)(JE.Fragment, {
+          children: [(0, JE.jsx)("div", {
+            className: "CreatorPurchaseHint",
+            children: DE(Cm.freeHint[IE])
+          }), (0, JE.jsx)(AE.V, {
+            className: "CreatorPurchaseMemberCores",
+            href: um.f,
+            showPress: !0,
+            analyticsClick: {
+              id: "creator_purchase.open_membercores",
+              value: OE
+            },
+            onClick: pE,
+            children: DE("memberCores:title")
+          })]
+        })]
+      })
+    }
+    const cm = {
+        alreadyMember: {
+          messageKey: "creatorPurchase:alreadyMember",
+          tone: "info"
+        },
+        priceChanged: {
+          messageKey: "creatorPurchase:membershipPriceChanged",
+          tone: "failed"
+        },
+        unavailable: {
+          messageKey: "creatorPurchase:membershipUnavailable",
+          tone: "failed"
+        },
+        failed: {
+          messageKey: "creatorPurchase:joinFailed",
+          tone: "failed"
+        }
+      },
+      Lm = {
+        messageKey: "creatorPurchase:coresOnTheWay",
+        tone: "info"
+      },
+      Mm = {
+        messageKey: "creatorPurchase:membershipNotLaunched",
+        tone: "info"
+      };
+
+    function em() {
+      return tE.e.refetchWhileShown()
+    }
+
+    function Am(EE) {
+      let {
+        price: mE,
+        item: XE
+      } = EE;
+      const {
+        t: uE,
+        selectedLanguage: OE
+      } = (0, CE.F)(), pE = (0, mm.b)(6e4), lE = 1 === mE ? "creatorPurchase:coresStay_one" : "creatorPurchase:coresStay_other";
+      return (0, JE.jsx)("div", {
+        className: "CreatorPurchaseHint",
+        children: uE(lE, {
+          count: mE,
+          item: XE,
+          date: (0, Xm.d)(OE.code, lE, pE + aE.c)
+        })
+      })
+    }
+
+    function Pm(EE) {
+      return EE.prompt.isTest || aE.e ? (0, JE.jsx)(Jm, {
+        ...EE
+      }) : (0, JE.jsx)(om, {
+        prompt: EE.prompt
+      })
+    }
+
+    function om(EE) {
+      let {
+        prompt: mE
+      } = EE;
+      const {
+        t: XE
+      } = (0, CE.F)();
+      return (0, JE.jsxs)("div", {
+        className: "PremiumCurrencyPurchase CreatorPurchase",
+        children: [(0, JE.jsx)(BE, {
+          title: XE("creatorPurchase:titleJoin", {
+            item: mE.name
+          }),
+          aside: null
+        }), (0, JE.jsx)(gE, {
+          prompt: mE,
+          price: !1
+        }), (0, JE.jsx)(FE, {
+          ending: Mm,
+          item: mE.name
+        })]
+      })
+    }
+
+    function Jm(EE) {
+      var mE;
+      let {
+        prompt: XE,
+        buy: uE,
+        onOpenMemberCores: OE,
+        onLogIn: pE
+      } = EE;
+      const {
+        t: lE
+      } = (0, CE.F)(), UE = (0, Em.h)(tE.e, !1), {
+        reading: DE,
+        read: qE
+      } = YE(tE.e, {
+        skip: XE.isTest,
+        watch: em
+      }), IE = (0, LE.useCallback)((() => {
+        qE()
+      }), [qE]), {
+        step: ME,
+        purchase: eE,
+        onPaid: AE
+      } = VE({
+        prompt: XE,
+        buy: uE,
+        store: tE.e,
+        data: UE.data,
+        spendable: EE => EE.freeCores,
+        shortOutcome: "notEnoughCores",
+        endings: cm,
+        gaveUp: Lm,
+        onShort: IE
+      }), PE = DE || UE.failed ? null : UE.data, oE = null === PE && !XE.isTest, TE = XE.isTest || null === PE ? null : function(EE, mE, XE) {
+        const uE = mE - EE.freeCores;
+        if (uE <= 0) return null;
+        if (EE.ownedCores < mE) {
+          const XE = EE.active.reduce(((EE, mE) => EE + mE.cores), 0);
+          return {
+            shortBy: uE,
+            kind: "ownTooFew",
+            owned: EE.ownedCores,
+            delegated: XE,
+            upgradeTo: mE + XE
+          }
+        }
+        let OE = mE - EE.ownedCores,
+          pE = 0;
+        const lE = [];
+        for (const DE of EE.active) OE += DE.cores, DE.unlocked || DE.lockedUntil <= XE ? pE += DE.cores : lE.push(DE);
+        if (pE >= OE) return {
+          shortBy: uE,
+          kind: "freeable"
+        };
+        lE.sort(((EE, mE) => EE.lockedUntil - mE.lockedUntil));
+        let UE = XE;
+        for (const DE of lE)
+          if (UE = DE.lockedUntil, pE += DE.cores, pE >= OE) break;
+        return {
+          shortBy: uE,
+          kind: "locked",
+          until: UE
+        }
+      }(PE, XE.price, Date.now()), bE = "choose" === ME.kind && oE && UE.failed && !DE, HE = XE.name, hE = !XE.isTest && (DE || !UE.failed) && "ended" !== ME.kind, jE = "choose" === ME.kind && null === TE && !bE, zE = ("choose" === ME.kind || "awaiting" === ME.kind) && !jE;
+      return (0, JE.jsxs)("div", {
+        className: "PremiumCurrencyPurchase CreatorPurchase",
+        children: [(0, JE.jsx)(BE, {
+          title: lE("creatorPurchase:titleJoin", {
+            item: HE
+          }),
+          aside: hE && (0, JE.jsx)(cE.b, {
+            amount: null !== (mE = null === PE || void 0 === PE ? void 0 : PE.freeCores) && void 0 !== mE ? mE : null,
+            className: "CreatorPurchaseBalance CreatorPurchaseCores",
+            children: (0, JE.jsx)("span", {
+              children: lE("creatorPurchase:free")
+            })
+          })
+        }), (0, JE.jsx)(gE, {
+          prompt: XE,
+          price: zE && (0, JE.jsx)(cE.b, {
+            amount: XE.price,
+            className: "CreatorPurchasePrice"
+          })
+        }), XE.isTest && (0, JE.jsx)(fE, {
+          kind: "membership"
+        }), bE && (0, JE.jsx)(xE, {
+          messageKey: "creatorPurchase:coresFailed",
+          onRetry: () => {
+            qE()
+          }
+        }), "choose" === ME.kind && null !== TE && (0, JE.jsx)(Im, {
+          shortfall: TE,
+          price: XE.price,
+          item: HE,
+          sku: XE.sku,
+          onOpenMemberCores: OE,
+          onPaid: AE,
+          onLogIn: pE
+        }), jE && (0, JE.jsxs)(JE.Fragment, {
+          children: [!XE.isTest && (0, JE.jsx)(Am, {
+            price: XE.price,
+            item: HE
+          }), (0, JE.jsx)(yE, {
+            disabled: oE,
+            loading: oE,
+            analyticsClick: {
+              id: "creator_purchase.confirm",
+              value: XE.sku
+            },
+            onBuy: eE,
+            children: (0, JE.jsxs)("span", {
+              className: "PremiumCurrencyPurchaseBuy",
+              children: [lE("creatorPurchase:join"), (0, JE.jsx)("span", {
+                children: "\xb7"
+              }), (0, JE.jsx)(cE.b, {
+                amount: XE.price
+              })]
+            })
+          }, oE ? "awaitingCores" : "ready")]
+        }), ("awaiting" === ME.kind || "buying" === ME.kind) && (0, JE.jsx)(WE, {
+          hint: "awaiting" === ME.kind ? lE("creatorPurchase:awaitingCores") : lE("creatorPurchase:joining", {
+            item: HE
+          }),
+          label: lE("creatorPurchase:join")
+        }), "ended" === ME.kind && (0, JE.jsx)(FE, {
+          ending: ME.ending,
+          item: HE
+        })]
+      })
+    }
+    const Tm = 600,
+      ym = [{
+        angle: 0,
+        reach: 1.1,
+        delayMs: 0,
+        colour: 0,
+        size: 1.2,
+        spin: 540
+      }, {
+        angle: 180,
+        reach: 1.1,
+        delayMs: 0,
+        colour: 1,
+        size: 1.2,
+        spin: -540
+      }, {
+        angle: -15,
+        reach: .8,
+        delayMs: 30,
+        colour: 2,
+        size: .8,
+        spin: -360
+      }, {
+        angle: -165,
+        reach: .8,
+        delayMs: 30,
+        colour: 3,
+        size: .8,
+        spin: 360
+      }, {
+        angle: 15,
+        reach: .95,
+        delayMs: 60,
+        colour: 4,
+        size: 1,
+        spin: 450
+      }, {
+        angle: 165,
+        reach: .95,
+        delayMs: 60,
+        colour: 0,
+        size: 1,
+        spin: -450
+      }, {
+        angle: -30,
+        reach: 1,
+        delayMs: 20,
+        colour: 1,
+        size: 1.4,
+        spin: 300
+      }, {
+        angle: -150,
+        reach: 1,
+        delayMs: 20,
+        colour: 4,
+        size: 1.4,
+        spin: -300
+      }, {
+        angle: 30,
+        reach: .75,
+        delayMs: 100,
+        colour: 3,
+        size: .7,
+        spin: -540
+      }, {
+        angle: 150,
+        reach: .75,
+        delayMs: 100,
+        colour: 2,
+        size: .7,
+        spin: 540
+      }, {
+        angle: -60,
+        reach: .6,
+        delayMs: 50,
+        colour: 0,
+        size: .9,
+        spin: 420
+      }, {
+        angle: -120,
+        reach: .6,
+        delayMs: 50,
+        colour: 1,
+        size: .9,
+        spin: -420
+      }, {
+        angle: 55,
+        reach: .6,
+        delayMs: 40,
+        colour: 2,
+        size: 1.1,
+        spin: 360
+      }, {
+        angle: 125,
+        reach: .6,
+        delayMs: 40,
+        colour: 4,
+        size: 1.1,
+        spin: -360
+      }, {
+        angle: -90,
+        reach: .5,
+        delayMs: 120,
+        colour: 3,
+        size: 1,
+        spin: 600
+      }, {
+        angle: 90,
+        reach: .5,
+        delayMs: 120,
+        colour: 0,
+        size: .8,
+        spin: -600
+      }];
+
+    function bm(EE) {
+      let {
+        prompt: mE,
+        gate: XE,
+        close: uE
+      } = EE;
+      const {
+        t: OE
+      } = (0, CE.F)(), {
+        wrapperProps: pE
+      } = oE(XE);
+      return (0, JE.jsxs)("div", {
+        className: "CreatorPurchaseSuccess",
+        style: {
+          "--okDelay": `${Tm}ms`
+        },
+        children: [(0, JE.jsx)(BE, {
+          title: OE("creatorPurchase:got", {
+            item: mE.name
+          }),
+          aside: mE.isTest && (0, JE.jsx)("span", {
+            className: "CreatorPurchaseTestBadge",
+            children: OE("creatorPurchase:testBadge")
+          })
+        }), (0, JE.jsxs)("div", {
+          className: "CreatorPurchaseSuccessBody",
+          children: [(0, JE.jsxs)("div", {
+            className: "CreatorPurchaseSuccessStage",
+            children: [(0, JE.jsx)("div", {
+              className: "CreatorPurchaseSuccessRays"
+            }), (0, JE.jsx)("div", {
+              className: "CreatorPurchaseSuccessConfetti",
+              "aria-hidden": !0,
+              children: ym.map(((EE, mE) => {
+                let {
+                  angle: XE,
+                  reach: uE,
+                  delayMs: OE,
+                  colour: pE,
+                  size: lE,
+                  spin: UE
+                } = EE;
+                const DE = XE * Math.PI / 180;
+                return (0, JE.jsx)("i", {
+                  className: `CreatorPurchaseSuccessPiece Colour${pE}`,
+                  style: {
+                    "--x": Math.cos(DE) * uE,
+                    "--y": Math.sin(DE) * uE,
+                    "--angle": `${XE}deg`,
+                    "--delay": `${OE}ms`,
+                    "--size": lE,
+                    "--spin": `${UE}deg`
+                  }
+                }, mE)
+              }))
+            }), (0, JE.jsx)(KE, {
+              icon: mE.icon,
+              className: "CreatorPurchaseSuccessIcon"
+            })]
+          }), (0, JE.jsxs)("div", {
+            className: "CreatorPurchaseSuccessText",
+            children: ["" !== mE.description && (0, JE.jsx)("div", {
+              className: "CreatorPurchaseSuccessDescription",
+              children: mE.description
+            }), (0, JE.jsx)("div", {
+              className: "CreatorPurchaseSuccessOk",
+              ...pE,
+              children: (0, JE.jsx)(AE.o, {
+                padDefaultFocus: !0,
+                onClick: () => {
+                  XE.takeClick() && uE()
+                },
+                children: OE("creatorPurchase:ok")
+              })
+            })]
+          })]
+        })]
+      })
+    }
+
+    function Hm(EE) {
+      const {
+        prompt: mE
+      } = EE;
+      let XE = !1,
+        uE = !1,
+        OE = () => {},
+        CE = null;
+      const IE = () => {
+          CE ??= function(EE) {
+            const mE = new PE(Tm, (() => performance.now())),
+              XE = pE.NotificationProvider.showCustomPopup({
+                body: XE => (0, JE.jsx)(bm, {
+                  prompt: EE,
+                  gate: mE,
+                  close: XE
+                }),
+                middleScreenPopupContainerClassName: "CreatorPurchaseSuccessScreen",
+                middleScreenPopupClassName: "CreatorPurchaseSuccessPopup",
+                disableExitButton: !0,
+                dismiss: () => {
+                  mE.isReady() && XE.tearDownNotification()
+                },
+                unlockPointerKey: "CreatorPurchaseSuccess"
+              });
+            return XE.tearDownNotification
+          }(mE)
+        },
+        cE = () => {
+          uE || OE()
+        };
+
+      function LE(EE) {
+        return async mE => {
+          uE = !0;
+          try {
+            const uE = await EE(mE);
+            return "purchased" === uE && (XE = !0, IE(), OE()), uE
+          } finally {
+            uE = !1
+          }
+        }
+      }
+      const ME = pE.NotificationProvider.showCustomPopup({
+        body: mE => {
+          OE = mE;
+          const XE = () => {
+            mE(), (0, UE.b)()
+          };
+          return "membership" === EE.kind ? (0, JE.jsx)(Pm, {
+            prompt: EE.prompt,
+            buy: LE(EE.buy),
+            onOpenMemberCores: () => {
+              mE(), (0, qE.b)(EE.prompt)
+            },
+            onLogIn: XE
+          }) : (0, JE.jsx)(dE, {
+            prompt: EE.prompt,
+            buy: LE(EE.buy),
+            onLogIn: XE,
+            onOpenStore: () => {
+              mE(), (0, DE.i)({
+                mode: "self",
+                source: "creatorPurchase"
+              })
+            }
+          })
+        },
+        middleScreenPopupClassName: "PremiumCurrencyPurchasePopup",
+        dismiss: cE,
+        onExitButton: cE,
+        unlockPointerKey: "CreatorPurchase"
+      });
+      return {
+        result: ME.getResult().then((() => (XE || (0, lE.reportAnalyticsClick)({
+          id: "creator_purchase.decline",
+          value: mE.sku
+        }), XE ? "purchased" : "declined"))),
+        showSuccess: IE,
+        close: () => {
+          var EE;
+          ME.tearDownNotification(), null === (EE = CE) || void 0 === EE || EE()
+        }
+      }
+    }
+    const hm = 24e4;
+    let jm = null;
+
+    function zm(EE, mE) {
+      const XE = EE.waitingBuy;
+      EE.waitingBuy = null, null === XE || void 0 === XE || XE.settle(mE)
+    }
+
+    function Qm(EE, mE) {
+      uE.gameBridge.send("answerCreatorPurchase", {
+        mC: EE,
+        accepted: !0,
+        XC: mE
+      })
+    }
+
+    function Sm(EE) {
+      uE.gameBridge.send("answerCreatorPurchase", {
+        mC: EE,
+        accepted: !1,
+        XC: 0
+      })
+    }
+
+    function im(EE) {
+      return "notEnoughCores" === EE || "alreadyMember" === EE ? (console.warn(`Creator purchase: a product prompt got the membership state ${EE}`), "failed") : EE
+    }
+
+    function sm(EE) {
+      return "notEnough" === EE ? (console.warn("Creator purchase: a membership prompt got the product state notEnough"), "failed") : EE
+    }
+
+    function Rm(EE, mE) {
+      const XE = {
+          sku: EE.cpSku,
+          name: EE.cpName,
+          description: EE.cpDescription,
+          icon: EE.cpIcon,
+          price: EE.cpPrice,
+          gameName: EE.cpGameName,
+          isTest: EE.cpIsTest
+        },
+        uE = EE => XE => function(EE, mE, XE) {
+          return new Promise((uE => {
+            const OE = setTimeout((() => {
+              console.warn(`Creator purchase: no answer to Buy on prompt ${EE.mC}`), zm(EE, "failed")
+            }), hm);
+            EE.waitingBuy = {
+              XC: mE,
+              settle: EE => {
+                clearTimeout(OE), uE(XE(EE))
+              }
+            }, Qm(EE.mC, mE)
+          }))
+        }(mE, XE, EE);
+      return "product" === EE.cpProductKind ? {
+        kind: "product",
+        prompt: XE,
+        buy: uE(im)
+      } : {
+        kind: "membership",
+        prompt: XE,
+        buy: uE(sm)
+      }
+    }
+
+    function Bm(EE) {
+      const mE = EE;
+      "prompt" === mE.cpMsg ? function(EE) {
+        var mE;
+        if ((null === (mE = jm) || void 0 === mE ? void 0 : mE.mC) === EE.cpPromptId) return void(jm.declined ? Sm(jm.mC) : null !== jm.waitingBuy && Qm(jm.mC, jm.waitingBuy.XC));
+        const XE = {
+            mC: EE.cpPromptId,
+            close: () => {},
+            showSuccess: () => {},
+            ended: !1,
+            declined: !1,
+            waitingBuy: null
+          },
+          uE = Hm(Rm(EE, XE));
+        XE.close = uE.close, XE.showSuccess = uE.showSuccess, jm = XE, (0, OE.e)((() => {
+          XE.ended = !0, uE.close(), zm(XE, "failed"), jm === XE && (jm = null)
+        })), uE.result.then((EE => {
+          "declined" !== EE || XE.ended || (XE.declined = !0, Sm(XE.mC))
+        }))
+      }(mE) : "state" === mE.cpMsg ? function(EE) {
+        const {
+          cpPromptId: mE,
+          cpState: XE
+        } = EE, uE = jm, OE = "notEnough" === XE || "notEnoughCores" === XE;
+        (null === uE || void 0 === uE ? void 0 : uE.mC) !== mE || uE.ended || OE && null === uE.waitingBuy || (OE || (uE.ended = !0), "closed" === XE || null === uE.waitingBuy ? uE.close() : "purchased" === XE && uE.showSuccess(), zm(uE, "closed" === XE ? "failed" : XE))
+      }(mE) : console.warn("Creator purchase: unknown game message", EE)
+    }
+  },
+  9980: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => OE
+    });
+    var uE = XE(1530);
+
+    function OE(EE, mE, XE) {
+      return (0, uE.e)(EE, mE, function(EE) {
+        return 6e4 * Math.ceil(EE / 6e4)
+      }(XE), {
+        month: "short",
+        day: "numeric"
+      })
+    }
+  },
+  9945: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => CE,
+      i: () => cE,
+      j: () => IE
+    });
+    var uE = XE(86),
+      OE = XE(4642),
+      pE = XE(2032),
+      lE = XE(2210),
+      UE = XE(1441),
+      DE = XE(1448);
+    class qE extends OE.e {
+      constructor() {
+        super("MemberCore delegations", ((EE, mE) => pE.b.makeSocialApiRequest("/social/membercores/mine", EE, {}, {
+          retries: mE ? 0 : 1,
+          minTimeout: 3e3
         })))
       }
-    },
-    9527: (kk, Rk, jk) => {
-      jk.d(Rk, {
-        b: () => Yk,
-        c: () => rk,
-        e: () => Qk,
-        f: () => wk,
-        h: () => Tk
-      });
-      const rk = /\b(?:on[A-Z]\w*|tick)\b/g,
-        Yk = /tick|loop|update/i;
-
-      function Qk(kk) {
-        return kk.split(" > ")[0].trim()
+      refetchWhileShown() {
+        return this.watchAccount(), this.refreshOnPush(lE.e, "memberships")
       }
-
-      function wk(kk) {
-        return kk.replace(/\s*\(\+\d+ more\)\s*$/, "").split(";").map((kk => kk.split(">").map((kk => kk.trim()))))
-      }
-
-      function Tk(kk) {
-        var Rk;
-        const jk = kk.trim(),
-          rk = null === (Rk = /^\((.*)\)$/.exec(jk)) || void 0 === Rk ? void 0 : Rk[1];
-        if (void 0 === rk) return jk;
-        let Yk = 0;
-        for (const Qk of rk)
-          if (Yk += "(" === Qk ? 1 : ")" === Qk ? -1 : 0, Yk < 0) return jk;
-        return rk.trim()
-      }
-    },
-    9513: (kk, Rk, jk) => {
-      jk.d(Rk, {
-        c: () => Kk,
-        e: () => ak
-      });
-      var rk = jk(9469),
-        Yk = jk(7881);
-      const Qk = /(?:_MS|_MILLIS|_SECS?|_SECONDS|_TIME|_DURATION|_TICKS|[a-z](?:Ms|Millis|Secs?|Seconds|Time|Duration|Ticks))$/,
-        wk = /(<=|>=|<|>)\s*$/,
-        Tk = /^\s*(<=|>=|<|>)(?![<>=])/,
-        ck = /^\s*(?:$|[)\]};,?:]|&&|\|\||[=!]==?)/,
-        yk = /(?:^|[([{};,?:]|&&|\|\||(?:^|[^<>=!])=|[=!]==?|\breturn)\s*$/,
-        Uk = 50,
-        Ak = /^(?:now|Date\.now\(\)|\w*(?:[Tt]ime|[Tt]ick)\w*)\s*-\s*[\w$.[\]]+$/;
-
-      function Ck(kk) {
-        return Qk.test(kk.split(".").pop())
-      }
-
-      function Ek(kk, Rk, jk) {
-        let rk = 0,
-          Yk = Rk;
-        for (; Yk >= 0 && Yk < kk.length; Yk += jk) {
-          const Rk = kk[Yk],
-            Qk = 1 === jk ? ")]}" : "([{";
-          if ((1 === jk ? "([{" : ")]}").includes(Rk)) rk++;
-          else if (Qk.includes(Rk)) {
-            if (0 === rk) break;
-            rk--
-          } else if (0 === rk) {
-            const rk = 1 === jk ? kk.slice(Yk, Yk + 2) : kk.slice(Yk - 1, Yk + 1),
-              Qk = ">" === Rk && "=" === kk[Yk - 1];
-            if ("&&" === rk || "||" === rk || "?:,;".includes(Rk) || "=" === Rk && "<=" !== rk && ">=" !== rk || Qk) break;
-            if ("!" === Rk && -1 === jk && "=" !== kk[Yk + 1]) return null
-          }
-        }
-        const Qk = (1 === jk ? kk.slice(Rk, Yk) : kk.slice(Yk + 1, Rk + 1)).trim();
-        return "" === Qk || Qk.includes("\u2026") || 0 !== rk ? null : Qk
-      }
-      const Gk = {
-          bigger: "bigger = lasts longer",
-          smaller: "smaller = ends sooner"
-        },
-        Lk = {
-          bigger: "bigger = waits longer",
-          smaller: "smaller = waits less"
-        },
-        Dk = {
-          bigger: "bigger = happens more often",
-          smaller: "smaller = happens less often"
-        },
-        bk = /^Math\.random\(\)(?:\s*\*\s*[\w$.]+)?$/;
-
-      function Bk(kk) {
-        return kk.split(".").pop().replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/)
-      }
-
-      function Ik(kk) {
-        const Rk = Bk(kk);
-        return /^(?:cost|price)$/.test(Rk.at(-1)) ? {
-          bigger: "bigger = costs more",
-          smaller: "smaller = costs less"
-        } : /^(?:need|needed|required)$/.test(Rk[0]) || /^(?:needed|required)$/.test(Rk.at(-1)) ? {
-          bigger: "bigger = players need more",
-          smaller: "smaller = players need less"
-        } : null
-      }
-      const dk = /^[^;{}()]*\)\s*\{?\s*(?:continue\b|return(?=[ \t]*(?:[;}\n]|$)))/;
-      const lk = /^(?:[\w$.]*\[1\]|(?:[\w$]+\.)*y)$/,
-        Sk = /^(void|height|kill|death|dead|fall|floor|min|max|limit|lava|reset|respawn)$/;
-
-      function qk(kk, Rk, jk) {
-        let rk = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          Yk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-          Qk = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-          wk = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        if (Rk.length > Uk) return null;
-        if (rk) return {
-          hint: `a bigger ${kk} makes \`${Rk}\` true later, so it lasts longer`,
-          ...Gk
-        };
-        const Tk = `a bigger ${kk} makes \`${Rk}\` true ${jk?"more":"less"} often`,
-          ck = function(kk, Rk, jk, rk) {
-            var Yk, Qk;
-            if (null === Rk || ! function(kk) {
-                const Rk = Bk(kk);
-                return Rk.includes("void") || Rk.includes("height") || "y" === Rk.at(-1) && Rk.some((kk => Sk.test(kk)))
-              }(kk) || !lk.test(Rk)) return null;
-            const [wk, Tk] = rk ? ["sooner", "later"] : ["later", "sooner"], ck = null !== jk && /^-?\d+(?:\.\d+)?$/.test(jk.trim()) ? Number(jk) : null, yk = null !== (Yk = null === jk || void 0 === jk || null === (Qk = jk.trim().split(".")[1]) || void 0 === Qk ? void 0 : Qk.length) && void 0 !== Yk ? Yk : 0, Uk = kk => Number(((null !== ck && void 0 !== ck ? ck : 0) + kk).toFixed(yk)), Ak = null === ck ? "" : ` (${Uk(3)} ${wk} than ${ck}, ${Uk(-3)} ${Tk})`;
-            return {
-              bigger: `higher = players are caught ${wk}`,
-              smaller: `lower = players are caught ${Tk}`,
-              example: Ak
-            }
-          }(kk, Yk, Qk, jk !== wk);
-        var yk;
-        return null === ck ? jk && null !== Yk && bk.test(Yk) ? {
-          hint: Tk,
-          ...Dk
-        } : {
-          hint: Tk,
-          ...null !== (yk = Ik(kk)) && void 0 !== yk ? yk : {
-            bigger: null,
-            smaller: null
-          }
-        } : {
-          hint: `${Tk}: ${ck.bigger}${ck.example}`,
-          bigger: ck.bigger,
-          smaller: ck.smaller
-        }
-      }
-
-      function nk(kk, Rk) {
-        const jk = (0, rk.e)(kk);
-        if (function(kk, Rk) {
-            const jk = new RegExp(`^\\s*${(0,rk.e)(kk)}\\s*(?:\\*\\s*\\d+\\s*)?$`);
-            return [...Rk.matchAll(/\bsetTimeout\s*\(/g)].some((kk => {
-              const rk = function(kk, Rk) {
-                let jk = 0,
-                  rk = null,
-                  Yk = -1;
-                for (let Qk = Rk; Qk < kk.length; Qk++) {
-                  const Rk = kk[Qk];
-                  if (null !== rk) "\\" === Rk ? Qk++ : Rk === rk && (rk = null);
-                  else if ('"' === Rk || "'" === Rk || "`" === Rk) rk = Rk;
-                  else if ("([{".includes(Rk)) jk++;
-                  else if (")]}".includes(Rk)) {
-                    if (0 === jk) return -1 === Yk ? null : kk.slice(Yk + 1, Qk);
-                    jk--
-                  } else "," === Rk && 0 === jk && (Yk = Qk)
-                }
-                return null
-              }(Rk, kk.index + kk[0].length);
-              return null !== rk && jk.test(rk)
-            }))
-          }(kk, Rk)) return {
-          hint: `a bigger ${kk} makes the wait before it runs longer`,
-          ...Lk
-        };
-        const Yk = new RegExp(`\\b(?:now|Date\\.now\\(\\)|\\w*(?:[Tt]ime|[Tt]ick)\\w*)\\s*\\+\\s*\\(?(?:[^+-]*[^+\\-\\w$.])?${jk}(?![\\w$])(?!\\s*[/-])`);
-        return Ck(kk) && Yk.test(Rk) ? {
-          hint: `a bigger ${kk} makes it last longer`,
-          ...Gk
-        } : null
-      }
-
-      function Kk(kk, Rk) {
-        var jk;
-        return null !== (jk = function(kk, Rk, jk) {
-          const Qk = `${(0,rk.e)(kk)}(?![\\w$])`,
-            Uk = kk => (0, Yk.e)(kk, new RegExp(Qk), Yk.k).length > 0;
-          for (const rk of (0, Yk.e)(Rk, new RegExp(Qk, "g"), Yk.k)) {
-            const Qk = Rk.slice(0, rk.index),
-              Gk = Rk.slice(rk.index + kk.length),
-              Lk = (0, Yk.e)(Qk, wk, (0, Yk.i)("<>=!"))[0];
-            if (void 0 !== Lk && ck.test(Gk)) {
-              const rk = Lk[1],
-                Yk = Ek(Rk, Qk.length - Lk[0].length - 1, -1);
-              if (null !== Yk && !Uk(Yk)) {
-                const Rk = rk.startsWith(">") && Ck(kk) && Ak.test(Yk);
-                return qk(kk, `${Yk} ${rk} ${kk}`, rk.startsWith("<"), Rk, Yk, jk, dk.test(Gk))
-              }
-            }
-            const Dk = Tk.exec(Gk);
-            if (null !== Dk && yk.test(Qk)) {
-              const Yk = Dk[1],
-                Qk = Ek(Rk, rk.index + kk.length + Dk[0].length, 1);
-              if (null !== Qk && !Uk(Qk)) return qk(kk, `${kk} ${Yk} ${Qk}`, Yk.startsWith(">"), !1, Qk, jk, dk.test(Gk))
-            }
-          }
-          return null
-        }(kk, Rk, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) && void 0 !== jk ? jk : nk(kk, Rk)
-      }
-
-      function ak(kk, Rk) {
-        var jk, rk;
-        return null !== (jk = null === (rk = Kk(kk, Rk, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) || void 0 === rk ? void 0 : rk.hint) && void 0 !== jk ? jk : null
-      }
-    },
-    9508: (kk, Rk, jk) => {
-        jk.d(Rk, {
-          C: () => xk,
-          D: () => Lk,
-          E: () => Dk,
-          H: () => uk,
-          L: () => Bk,
-          e: () => Gk,
-          i: () => Uk,
-          l: () => Vk,
-          m: () => Nk,
-          o: () => ck,
-          r: () => Fk,
-          t: () => Zk,
-          x: () => Sk,
-          z: () => Ok
-        });
-        var rk = jk(9513),
-          Yk = jk(9522),
-          Qk = jk(9529);
-        const wk = /[\u00ad\u061c\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]/g,
-          Tk = /[\u0000-\u001f\u007f-\u009f]/g;
-
-        function ck(kk, Rk) {
-          const jk = kk.replace(wk, "").replace(Tk, " ").replace(/\s+/g, " ").trim();
-          return jk.length > Rk ? `${yk(jk,Rk-1).trimEnd()}\u2026` : jk
-        }
-
-        function yk(kk, Rk) {
-          const jk = kk.charCodeAt(Rk - 1);
-          return kk.slice(0, jk >= 55296 && jk <= 56319 ? Rk - 1 : Rk)
-        }
-
-        function Uk(kk, Rk) {
-          return kk.length <= Rk ? kk : `${yk(kk,Math.max(0,Rk-1))}\u2026`
-        }
-        const Ak = /\b(updated?s?|upd|patch(es|ed)?|changelog|changes?|version|v\d+(\.\d+)*|\d+\.\d+(\.\d+)?|added|adds|new:|fixed|fix(es)?|bug ?fix(es)?|nerf(ed)?|buff(ed)?|removed|reworked|hotfix)\b/gi,
-          Ck = /^\W*(new )?(update|upd|patch|changelog|v\d|\d+\.\d+|added|fixed|removed|hotfix)/i,
-          Ek = /\b(play(ers?|ing)?|collect|survive|build|fight|win|escape|explore|parkour|obby|levels?|race|shoot|kill|teams?|rounds?|maps?|quests?|find|reach|beat|jump|defend|craft|mine|farm|trade|battle|pvp|tycoon|simulator|story|adventure|puzzle|horror|friends)\b/gi;
-
-        function Gk(kk) {
-          var Rk, jk, rk, Yk;
-          const Qk = ck(kk, 1 / 0);
-          if ("" === Qk) return "empty";
-          const wk = null !== (Rk = null === (jk = Qk.match(Ak)) || void 0 === jk ? void 0 : jk.length) && void 0 !== Rk ? Rk : 0,
-            Tk = null !== (rk = null === (Yk = Qk.match(Ek)) || void 0 === Yk ? void 0 : Yk.length) && void 0 !== rk ? rk : 0;
-          return wk > 0 && (Ck.test(Qk) ? wk >= Tk : wk >= 2 && wk > Tk) ? "updateNotes" : "description"
-        }
-
-        function Lk(kk) {
-          return `game-text-${kk}`
-        }
-
-        function Dk() {
-          return Array.from({
-            length: 6
-          }, (() => String.fromCharCode(97 + Math.floor(26 * Math.random())))).join("")
-        }
-        const bk = /<\s*\/?\s*game-text[^>]*>|game-text-[a-z0-9]*/gi;
-
-        function Bk(kk, Rk) {
-          let jk = Rk;
-          for (let rk = ""; jk !== rk;) rk = jk, jk = jk.replace(bk, "");
-          return `<${kk}>\n${jk}\n</${kk}>`
-        }
-        const Ik = {
-            sources: .08,
-            events: .38,
-            codeOnlyEvents: .08,
-            callbacks: .15,
-            playerText: .17,
-            constants: .1,
-            notes: .04
+      async end(EE) {
+        const mE = {
+            delegationId: EE
           },
-          dk = .15,
-          lk = 100,
-          Sk = "Messages my game sends";
+          XE = await this.send("/social/membercores/end", mE);
+        return "ended" === XE.outcome && this.refresh(), XE
+      }
+      async endLockNow(EE) {
+        const mE = {
+          delegationId: EE
+        };
+        await this.send("/social/membercores/end-lock-now", mE), this.refresh()
+      }
+      async send(EE, mE) {
+        return await pE.b.makeSocialApiRequest(EE, await DE.userContextManager.getCurrentUserContext(), mE, {
+          retries: 0,
+          minTimeout: 3e3
+        })
+      }
+    }
+    const CE = new qE;
 
-        function qk(kk) {
-          return kk.map((kk => {
-                let {
-                  text: Rk,
-                  where: jk,
-                  line: rk
-                } = kk;
-                return void 0 === rk ? `- ${jk}: ${JSON.stringify(Uk(Rk,lk))}` : `- ${jk}, current line ${Yk=rk,Yk.includes("`")?`\`\` ${Yk} \`\``: `\`${Yk}\``
-              }
-              `;var Yk}))}const nk=/[<>*/%+]|-\s*[\w(]|[!=]==?/,Kk=.2;function ak(kk){return kk>=1e3?Math.round(kk/100)/10+"k":String(kk)}function pk(kk,Rk){return kk.length>Rk?`
-              $ {
-                yk(kk, Rk - 2)
-              }
-              \u2026.
-              `:kk}function zk(kk,Rk,jk){const rk=[];let Yk=0;for(const[Qk,wk]of kk.entries()){const Tk=kk.length-Qk-1,ck=Tk>0?jk(Tk).length+1:0;if(Yk+wk.length+1+ck>Rk){const Yk=kk.length-Qk;return 0===rk.length&&jk(Yk).length>Rk?[]:[...rk,jk(Yk)]}rk.push(wk),Yk+=wk.length+1}return rk}const Fk=new Map([["tick","every game tick, many times a second"],["onPlayerJoin","when a player joins"],["onPlayerLeave","when a player leaves"],["onPlayerJump","when a player jumps"],["onRespawnRequest","when a player respawns"],["playerCommand","when a player types a /command"],["onPlayerChat","when a player chats"],["onPlayerAttemptChangeBlock","when a player tries to place or break a block"],["onPlayerChangeBlock","when a player places or breaks a block"],["onPlayerDropItem","when a player drops an item"],["onPlayerPickedUpItem","when a player picks up an item"],["onPlayerSelectInventorySlot","when a player picks a hotbar slot"],["onBlockStand","when a player stands on a block"],["onBlockStandStart","when a player steps onto a block"],["onBlockStandStop","when a player steps off a block"],["onPlayerCraft","when a player crafts"],["onPlayerOpenedChest","when a player opens a chest"],["onPlayerAttemptAltAction","when a player tries to right-click"],["onPlayerAltAction","when a player right-clicks"],["onPlayerClick","when a player clicks"],["onWorldChangeBlock","when a block changes"],["onPlayerAttack","when a player attacks"],["onPlayerDamagingOtherPlayer","when a player hits another player"],["onPlayerDamagingMob","when a player hits a mob"],["onMobDamagingPlayer","when a mob hits a player"],["onAttemptKillPlayer","when a player is about to die"],["onPlayerKilledOtherPlayer","when a player kills another player"],["onMobKilledPlayer","when a mob kills a player"],["onPlayerKilledMob","when a player kills a mob"],["onPlayerUsedThrowable","when a player throws something"],["onPlayerFinishChargingItem","when a player finishes eating or charging an item"],["onPlayerFinishQTE","when a player finishes a quick-time event"],["onPlayerToggledShopMenu","when a player opens or closes the shop"],["onPlayerBoughtShopItem","when a player buys from the shop"],["onPlayerPressedButton","when a player presses a custom button"],["onPlayerPlayedEmote","when a player emotes"],["onPlayerEnteredVehicle","when a player gets in a vehicle"],["onTouchscreenActionButton","when a player taps the touchscreen action button"],["onTaskClaimed","when a player claims a task"]]),Hk=[{callback:"onPlayerJoin",action:"joining",params:["playerId"]},{callback:"tick",action:"timers",params:[]},{callback:"onRespawnRequest",action:"respawning",params:["playerId"],pattern:/death|die|dead|respawn|void|lava|fall/i},{callback:"onPlayerKilledMob",action:"mob kills",params:["attackingPlayer","killedMob"],pattern:/mob|zombie|monster|boss/i},{callback:"onPlayerKilledOtherPlayer",action:"player kills",params:["attackingPlayer","killedPlayer"],pattern:/pvp|duel|player_?kill|elimination/i},{callback:"onPlayerChat",action:"only chat",params:["playerId","chatMessage"],isOnlyDefined:!0},{callback:"playerCommand",action:"only /commands",params:["playerId","command"],isOnlyDefined:!0}],Zk=Object.fromEntries(Hk.map((kk=>{let{callback:Rk,params:jk}=kk;return[Rk,jk]}))),tk=2;function Xk(kk,Rk){const jk=[];for(const rk of(null!==Rk&&void 0!==Rk?Rk:[]).slice(0,tk)){if(null===rk)break;jk.push(rk)}return 0===jk.length?kk:`
-              $ {
-                kk
-              }($ {
-                jk.join(", ")
-              })`}function xk(kk,Rk){let jk=arguments.length>2&&void 0!==arguments[2]&&arguments[2];const rk=new Map(kk.callbacks.map((kk=>{let{name:Rk,params:jk}=kk;return[Rk,jk]}))),Yk=[...Rk,...rk.keys()].join(" "),Qk=Hk.filter((kk=>{let{callback:Rk,pattern:Qk,isOnlyDefined:wk}=kk;return(!jk||"tick"!==Rk)&&(rk.has(Rk)||!0!==wk&&(void 0===Qk||Qk.test(Yk)))})),wk=Nk(kk),Tk=Qk.map((kk=>{let{callback:Rk,action:jk,params:Yk}=kk;const Qk=rk.has(Rk),Tk=rk.get(Rk),ck=Xk(Rk,Qk?Tk:Yk),yk=Qk&&0===(null===Tk||void 0===Tk?void 0:Tk.length)&&Yk.length>0?`, add its parameter$ {
-                1 === Yk.length ? "" : "s"
-              }
-              $ {
-                Yk.join(", ")
-              }
-              `:"";return`
-              $ {
-                ck
-              }($ {
-                  jk
-                }
-                $ {
-                  Qk || wk ? "" : ", not in my code yet"
-                }
-                $ {
-                  yk
-                })`})),ck=jk?"Never put code in tick: it runs many times a second.":"Code in tick runs many times a second, with no player: prefer an event's callback, or loop over api.getPlayerIds() with a check.";return`
-              Code goes in the callback
-              for what it does, naming its parameters as here: $ {
-                Tk.join(", ")
-              }.$ {
-                ck
-              }
-              Prefer changing what my game already has: a callback, a message, a constant.World Code has no setTimeout: for an idea after some minutes, write no timer code; use a sign, a message on an event my game has, or a constant.Keep each player 's state keyed by player id, never one flag.`}const Jk=/past \d+k characters|don'
-              t parse / ;
+    function IE() {
+      const {
+        userContext: EE
+      } = (0, UE.d)();
+      (0, uE.useEffect)((() => CE.refetchWhileShown()), []);
+      const mE = (0, OE.h)(CE, !0);
+      return mE.accountId === EE.whamm ? mE : {
+        ...mE,
+        data: null
+      }
+    }
 
-              function Nk(kk) {
-                return kk.omitted.some((kk => Jk.test(kk)))
-              }
-              const vk = new Set(["onPlayerJoin", "onPlayerLeave", "doPeriodicSave", "onClose"]), fk = /%|interval|Date\.now|elapsed|timer|every|lastLog|lastSave/i, ik = /snapshot|balance|heartbeat|periodic|autosave/i;
+    function cE(EE, mE) {
+      return null !== EE && 0 === EE.ownedCores && mE.loaded && null === mE.subscription
+    }
+  },
+  9950: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => UE,
+      h: () => DE,
+      j: () => pE,
+      m: () => lE,
+      p: () => OE
+    });
+    var uE = XE(2742);
 
-              function Vk(kk, Rk, jk) {
-                var rk;
-                const Yk = (null !== (rk = null === jk || void 0 === jk ? void 0 : jk.events) && void 0 !== rk ? rk : []).filter((Rk => Rk.isLiteralType && Rk.eventType.toLowerCase() === kk.toLowerCase()));
-                return Yk.length > 0 && Yk.every((kk => {
-                  let {
-                    where: Rk,
-                    guard: jk
-                  } = kk;
-                  const rk = Rk.split(" > ")[0];
-                  return vk.has(rk) || "tick" === Rk && (null === jk || fk.test(jk))
-                })) ? "timed" : ik.test(kk) || ik.test(Rk) ? "named" : null
-              }
+    function OE(EE, mE) {
+      var XE;
+      return null !== (XE = EE.find((EE => EE.cores >= mE))) && void 0 !== XE ? XE : null
+    }
 
-              function sk(kk) {
-                return `fires when: ${kk.where}${null===kk.guard?"":` if ${kk.guard}`}`
-              }
+    function pE(EE) {
+      return EE.flatMap((EE => {
+        const mE = (0, uE.K)(EE.productId);
+        return null === mE ? (console.warn(`Billing: the MemberCores placement sells ${EE.productId}, which is no MemberCore plan`), []) : [{
+          cores: mE,
+          pkg: EE
+        }]
+      })).sort(((EE, mE) => EE.cores - mE.cores))
+    }
+    const lE = {
+      entitlementId: uE.F,
+      placementId: uE.N
+    };
 
-              function uk(kk, Rk, jk) {
-                var Yk;
-                let wk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Rk.length;
-                const Tk = kk => Math.floor(jk * Ik[kk]),
-                  ck = [],
-                  yk = kk.sources.map((kk => `${kk.name} (${ak(kk.chars)} characters)`)),
-                  Ak = `Code: ${ak(kk.totalChars)} characters, ${kk.codeBlockCount} code block${1===kk.codeBlockCount?"":"s"}, ${kk.style}. Largest: ${yk.join(", ")}.`;
-                ck.push(pk(Ak, Tk("sources")));
-                const Ck = new Map;
-                for (const rk of kk.events) {
-                  var Ek;
-                  const kk = rk.isLiteralType ? rk.eventType : `(${rk.eventType})`;
-                  Ck.set(kk, [...null !== (Ek = Ck.get(kk)) && void 0 !== Ek ? Ek : [], rk])
-                }
-                const Gk = new Map([...Ck].map((kk => {
-                    let [Rk, jk] = kk;
-                    return [Rk.toLowerCase(), {
-                      eventType: Rk,
-                      events: jk
-                    }]
-                  }))),
-                  Lk = new Set;
-                let Dk = !1;
-                const bk = kk => {
-                    const Rk = Ck.has(kk) ? {
-                      eventType: kk,
-                      events: Ck.get(kk)
-                    } : Gk.get(kk.toLowerCase());
-                    return void 0 === Rk ? Dk = !0 : Lk.add(Rk.eventType), Rk
-                  },
-                  Bk = Rk.slice(0, wk).map((kk => {
-                    let {
-                      eventType: Rk
-                    } = kk;
-                    const jk = bk(Rk);
-                    return void 0 === jk ? `- ${Rk}: not in the current code` : `- ${Rk}: ${function(kk){const Rk=kk.map(sk),jk=[...new Set(kk.flatMap((kk=>null===kk.numberExpression?[]:[kk.numberExpression])))],rk=[...new Set(kk.flatMap((kk=>null===kk.valueExpression?[]:[kk.valueExpression])))];return[...Rk,...rk.length>0?[`value = ${rk.join(" or ")}`]:[],...jk.length>0?[`number = ${jk.join(" or ")}`]:[],...kk.some((kk=>!kk.hasPosition))?[]:["with a position"]].join("; ")}(jk.events)}`
-                  }));
-                for (const {
-                    eventType: rk
-                  }
-                  of Rk.slice(wk)) bk(rk);
-                Bk.length > 0 && ck.push("Events in my data, and where my code sends them:", ...zk(Bk, Tk("events"), (kk => `- and ${kk} more`)));
-                const Hk = [...Ck.keys()].filter((kk => !Lk.has(kk) && (!Dk || Ck.get(kk).some((kk => kk.isLiteralType)))));
-                if (Hk.length > 0) {
-                  const kk = `Events my code already sends that my data doesn't show yet, so they are built already: ${Hk.join(", ")}.`;
-                  ck.push(pk(kk, Tk("codeOnlyEvents")))
-                }
-                if (kk.analyticsHelpers.length > 0 && ck.push(`My code sends events through its own function${1===kk.analyticsHelpers.length?"":"s"} ${kk.analyticsHelpers.join(", ")}.`), ck.push(kk.tracksPlayerPositions ? "My code records where players are, for the heatmaps." : "My code doesn't record where players are."), kk.callbacks.length > 0) {
-                  const Rk = `Game callbacks my code defines, with their parameters and what runs them, the largest first: ${kk.callbacks.map((kk=>{const Rk=[Fk.get(kk.name),kk.chars>0?`${ak(kk.chars)} characters`:void 0].filter((kk=>void 0!==kk)),jk=Xk(kk.name,kk.params);return Rk.length>0?`${jk} (${Rk.join(", ")})`:jk})).join(", ")}.`;
-                  ck.push(pk(Rk, Tk("callbacks")))
-                } else ck.push("My code defines no game callbacks.");
-                const Zk = null !== (Yk = kk.messages) && void 0 !== Yk ? Yk : [];
-                let tk = Tk("playerText");
-                if (Zk.length > 0) {
-                  const kk = [`${Sk} players, with where and its current line if known:`, ...zk(qk(Zk), Math.floor(jk * dk), (kk => `- and ${kk} more`))];
-                  ck.push(...kk), tk -= kk.join("\n").length + 1
-                }
-                const xk = Zk.map((kk => {
-                    let {
-                      text: Rk
-                    } = kk;
-                    return Rk.toLowerCase()
-                  })),
-                  Jk = kk.playerText.filter((kk => {
-                    const Rk = kk.toLowerCase().trim();
-                    return !xk.some((kk => kk.includes(Rk)))
-                  })).map((kk => `- ${JSON.stringify(Uk(kk,lk))}`)),
-                  Nk = Zk.length > 0 ? "Other text my game shows players:" : "Text my game shows players, the most useful first:";
-                Jk.length > 0 && tk > Nk.length && ck.push(Nk, ...zk(Jk, tk, (kk => `- and ${kk} more`)));
-                const vk = 0 === kk.omitted.length ? null : pk(`Left out of this summary of my code: ${kk.omitted.join("; ")}.`, Tk("notes")),
-                  fk = jk - ck.join("\n").length - 1 - (null === vk ? 0 : vk.length + 1);
-                return ck.push(... function(kk, Rk) {
-                  let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Rk;
-                  const Yk = kk.map((kk => {
-                      let {
-                        name: Rk,
-                        value: jk,
-                        declaredWith: rk
-                      } = kk;
-                      const Yk = (0, Qk.j)(Rk);
-                      return null !== Yk ? `${Yk.object} { ${Yk.key}: ${jk} }` : `${void 0===rk?"":`${rk} `}${Rk} = ${jk}`
-                    })),
-                    wk = kk.map((kk => void 0 === kk.usedIn ? null : (0, rk.e)(kk.name, kk.usedIn, kk.value))),
-                    Tk = Rk => null !== wk[Rk] ? 2 : Number(nk.test(kk[Rk].usedIn)),
-                    ck = kk.map(((kk, Rk) => ({
-                      index: Rk,
-                      usedIn: kk.usedIn
-                    }))).filter((kk => {
-                      let {
-                        usedIn: Rk
-                      } = kk;
-                      return void 0 !== Rk
-                    })).sort(((kk, Rk) => Tk(kk.index) - Tk(Rk.index) || Rk.index - kk.index)),
-                    yk = "Constants my code is tuned by, each with the first code that reads it, which shows what a bigger or smaller number does:";
-                  for (let rk = 0; rk < ck.length; rk++) {
-                    const jk = new Set(ck.slice(0, rk).map((kk => {
-                        let {
-                          index: Rk
-                        } = kk;
-                        return Rk
-                      }))),
-                      Qk = kk.map(((kk, Rk) => {
-                        if (void 0 === kk.usedIn || jk.has(Rk)) return `- ${Yk[Rk]}`;
-                        const rk = wk[Rk];
-                        return null === rk ? `- ${Yk[Rk]}, used in: ${kk.usedIn}` : `- ${Yk[Rk]}, used in: ${kk.usedIn.replace(/;$/,"")}. So ${rk}`
-                      }));
-                    if ([yk, ...Qk].join("\n").length <= Rk) return [yk, ...Qk]
-                  }
-                  const Uk = zk(Yk, Math.min(Rk, jk) - 40, (kk => `and ${kk} more`));
-                  return 0 === Uk.length ? [] : [`Constants my code is tuned by: ${mk(Uk).join("; ")}.`]
-                }(kk.constants, Math.max(Tk("constants"), Math.min(fk, Math.floor(jk * Kk))), Tk("constants"))), null !== vk && ck.push(vk), ck
-              }
-              const Pk = /^(.+?) \{ (.*) \}$/;
+    function UE(EE) {
+      return EE.flatMap((EE => {
+        const mE = (0, uE.K)(EE);
+        return null === mE ? (console.warn(`Billing: a MemberCore subscription can change to ${EE}, which is no MemberCore plan`), []) : [mE]
+      }))
+    }
 
-              function mk(kk) {
-                const Rk = [];
-                let jk = null;
-                for (const Yk of kk) {
-                  var rk;
-                  const kk = Pk.exec(Yk);
-                  null === kk || (null === (rk = jk) || void 0 === rk ? void 0 : rk.object) !== kk[1] ? (jk = null === kk ? null : {
-                    object: kk[1],
-                    properties: [kk[2]]
-                  }, Rk.push(Yk)) : (jk.properties.push(kk[2]), Rk[Rk.length - 1] = `${jk.object} { ${jk.properties.join(", ")} }`)
-                }
-                return Rk
-              }
-              const hk = 8, gk = 4, ek = 4, Wk = 60;
+    function DE(EE, mE) {
+      return EE.filter((EE => mE.includes(EE.cores)))
+    }
+  },
+  9956: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => LE,
+      i: () => IE,
+      m: () => CE
+    });
+    var uE = XE(86),
+      OE = XE(2742),
+      pE = XE(2714),
+      lE = XE(9950),
+      UE = XE(5285);
 
-              function Ok(kk, Rk) {
-                var jk, rk, Qk;
-                const wk = [],
-                  Tk = Rk.slice(0, hk).map((kk => {
-                    let {
-                      eventType: Rk,
-                      values: jk
-                    } = kk;
-                    const rk = (null !== jk && void 0 !== jk ? jk : []).filter((kk => "" !== kk)),
-                      Yk = rk.slice(0, gk).join(", ");
-                    return 0 === rk.length ? Rk : `${Rk} (${Yk}${rk.length>gk?", \u2026":""})`
-                  })),
-                  ck = new Set(Rk.map((kk => {
-                    let {
-                      eventType: Rk
-                    } = kk;
-                    return Rk.toLowerCase()
-                  }))),
-                  yk = (null !== (jk = null === kk || void 0 === kk ? void 0 : kk.events) && void 0 !== jk ? jk : []).filter((kk => kk.isLiteralType && !ck.has(kk.eventType.toLowerCase()))).map((kk => kk.eventType)),
-                  Ak = [...Tk, ...new Set(yk)].slice(0, hk + 2);
-                Ak.length > 0 && wk.push(`- Logs these custom events: ${Ak.join(", ")}.`);
-                const Ck = (0, Yk.v)(kk);
-                if (null !== Ck && wk.push(`- When a player joins (onPlayerJoin), my code already ${Ck}.`), null !== kk && 0 === (null !== (rk = null === (Qk = kk.messages) || void 0 === Qk ? void 0 : Qk.length) && void 0 !== rk ? rk : 0)) {
-                  const Rk = kk.playerText.slice(0, ek).map((kk => JSON.stringify(Uk(kk, Wk))));
-                  Rk.length > 0 && wk.push(`- Already shows players messages like ${Rk.join(", ")}: an idea can change one, rather than add it again.`)
-                }
-                return wk
-              }
-            }, 9529: (kk, Rk, jk) => {
-              jk.d(Rk, {
-                c: () => ck,
-                g: () => Sk,
-                i: () => Dk,
-                j: () => Tk,
-                m: () => Yk,
-                o: () => wk,
-                r: () => Ek,
-                s: () => Uk,
-                v: () => Ck,
-                z: () => yk
-              });
-              const rk = [{
-                  call: 'api.sendMessage(playerId, "Text", { color: "gold" })',
-                  does: "chat to one player"
-                }, {
-                  call: 'api.broadcastMessage("Text", { color: "gold" })',
-                  does: "chat to all"
-                }, {
-                  call: 'api.sendFlyingMiddleMessage(playerId, ["Text"], 100)',
-                  does: "big text on screen"
-                }, {
-                  call: 'api.giveItem(playerId, "Item Name", 1)',
-                  does: "an item my code or data names, by its Bloxd name"
-                }, {
-                  call: "api.setPosition(playerId, x, y, z)",
-                  does: "teleport"
-                }, {
-                  call: 'api.applyEffect(playerId, "Speed", 10000, { inbuiltLevel: 1 })',
-                  does: '10 s of "Speed", "Jump Boost" or "Health Regen"'
-                }, {
-                  call: "api.setHealth(playerId, 100)",
-                  does: "health"
-                }, {
-                  call: 'api.setClientOption(playerId, "speedMultiplier", 1.5)',
-                  does: "walk speed"
-                }, {
-                  call: "api.getPlayerIds()",
-                  does: "all players, for tick"
-                }],
-                Yk = new Set(rk.map((kk => {
-                  let {
-                    call: Rk
-                  } = kk;
-                  return /^api\.(\w+)/.exec(Rk)[1]
-                }))),
-                Qk = "Game API calls";
+    function DE(EE) {
+      return null !== EE && EE.info.store === (0, pE.getBillingStore)()
+    }
 
-              function wk() {
-                return [`${Qk}, the only ones your code may use (playerId: the player, as my callback names it):`, ...rk.map((kk => {
-                  let {
-                    call: Rk,
-                    does: jk
-                  } = kk;
-                  return `- \`${Rk}\`: ${jk}`
-                }))]
-              }
+    function qE(EE) {
+      return (0, uE.useMemo)((() => null === EE ? [] : (0, lE.d)(EE)), [EE])
+    }
 
-              function Tk(kk) {
-                const Rk = kk.lastIndexOf(".");
-                return -1 === Rk ? null : {
-                  object: kk.slice(0, Rk),
-                  key: kk.slice(Rk + 1)
-                }
-              }
+    function CE(EE) {
+      let {
+        subscription: mE,
+        reload: XE
+      } = EE;
+      const uE = qE(DE(mE) ? mE.actions.changeTo : null);
+      return null === mE || 0 === uE.length ? null : {
+        subscription: mE,
+        levels: uE,
+        reload: XE
+      }
+    }
 
-              function ck(kk) {
-                const Rk = new Map;
-                for (const {
-                    name: Qk
-                  }
-                  of kk) {
-                  var jk, rk, Yk;
-                  const kk = null !== (jk = null === (rk = Tk(Qk)) || void 0 === rk ? void 0 : rk.key) && void 0 !== jk ? jk : Qk;
-                  Rk.set(kk, (null !== (Yk = Rk.get(kk)) && void 0 !== Yk ? Yk : 0) + 1)
-                }
-                return Rk
-              }
+    function IE(EE) {
+      var mE;
+      let {
+        subscription: XE
+      } = EE;
+      const uE = DE(XE),
+        pE = qE(uE ? XE.actions.changeAtRenewalTo : null),
+        lE = uE ? XE.info.pendingProductId : null,
+        UE = null === lE ? null : null !== (mE = (0, OE.K)(lE)) && void 0 !== mE ? mE : null;
+      return null === XE || 0 === pE.length && null === UE ? null : {
+        subscription: XE,
+        levels: pE,
+        movingTo: UE
+      }
+    }
+    const cE = {
+      placementId: OE.N,
+      plan: {
+        item: OE.N
+      },
+      loadPreview: null
+    };
 
-              function yk(kk, Rk) {
-                var jk;
-                const rk = null === (jk = Tk(kk)) || void 0 === jk ? void 0 : jk.key;
-                return void 0 !== rk && 1 === Rk.get(rk) ? rk : null
-              }
+    function LE(EE) {
+      const mE = (0, pE.useMemberCorePlansSold)(),
+        {
+          offer: XE,
+          purchaseUnderWay: uE,
+          notice: OE,
+          subscribeHeld: DE,
+          mountedRef: qE,
+          checkOut: CE,
+          retry: IE
+        } = (0, UE.h)(cE, EE);
+      let LE = null;
+      return mE && "unavailable" !== (null === XE || void 0 === XE ? void 0 : XE.kind) ? "loaded" === (null === XE || void 0 === XE ? void 0 : XE.kind) && (LE = (0, lE.j)(XE.packages)) : LE = [], {
+        plans: LE,
+        loadFailed: mE && "loadFailed" === (null === XE || void 0 === XE ? void 0 : XE.kind),
+        retry: IE,
+        purchaseUnderWay: uE || DE,
+        notice: OE,
+        subscribePlan: function(EE, mE) {
+          return CE(EE.pkg, mE)
+        },
+        changePlan: async function(EE, mE, XE) {
+          const uE = await CE(mE.pkg, XE, EE.subscription.key);
+          return qE.current && "completed" === (null === uE || void 0 === uE ? void 0 : uE.kind) && EE.reload(), uE
+        }
+      }
+    }
+  },
+  9958: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => PE,
+      f: () => oE
+    });
+    var uE = XE(86),
+      OE = XE(4753),
+      pE = XE(4745),
+      lE = XE(170),
+      UE = XE(1441),
+      DE = XE(2210),
+      qE = XE(2714),
+      CE = XE(4803),
+      IE = XE(5088),
+      cE = XE(5096),
+      LE = XE(5080),
+      ME = XE(4731),
+      eE = XE(4735);
 
-              function Uk(kk) {
-                const Rk = kk.trim();
-                return /^[-+]?\d[\d_]*(?:\.\d+)?$/.test(Rk) ? Number(Rk.replace(/_/g, "")) : null
-              }
+    function AE(EE, mE) {
+      let {
+        customerInfo: XE
+      } = EE;
+      const uE = (0, lE.e)(XE.entitlements, mE);
+      if (void 0 !== uE) return Object.entries(XE.subscriptions).find((EE => {
+        let [, mE] = EE;
+        return mE.productId === uE.productId && mE.store === uE.store && !(0, OE.p)(mE.status)
+      }))
+    }
 
-              function Ak(kk) {
-                const {
-                  name: Rk,
-                  value: jk,
-                  declaredWith: rk,
-                  isOwnLine: Yk
-                } = kk;
-                if (void 0 === rk || !0 !== Yk || jk.includes("\u2026") || /^["'`]/.test(jk)) return null;
-                const Qk = Tk(Rk);
-                return null === Qk ? `${rk} ${Rk} = ${jk}` : `${Qk.key}: ${jk},`
-              }
+    function PE(EE) {
+      var mE;
+      return null !== (mE = EE.pendingProductId) && void 0 !== mE ? mE : EE.productId
+    }
 
-              function Ck(kk) {
-                return null === kk || void 0 === kk ? null : new Map(kk.constants.flatMap((kk => {
-                  const Rk = Ak(kk);
-                  return null === Rk ? [] : [
-                    [kk.name, Rk]
-                  ]
-                })))
+    function oE(EE, mE) {
+      var XE;
+      const {
+        userContext: OE
+      } = (0, UE.d)(), oE = (0, qE.usePurchasesAllowed)(), JE = mE && oE, TE = null !== (XE = null === EE || void 0 === EE ? void 0 : EE.placementId) && void 0 !== XE ? XE : null, yE = (0, uE.useRef)(EE);
+      yE.current = EE;
+      const [bE, HE] = (0, uE.useState)(null), [hE, jE] = (0, uE.useState)(!1), [zE, QE] = (0, uE.useState)(!1), [SE, iE] = (0, uE.useState)(null), [sE, RE] = (0, uE.useState)(0);
+      (0, uE.useEffect)((() => {
+        if (!JE) return;
+        let EE = !1;
+        const mE = () => {
+          (async function(EE) {
+            var mE, XE;
+            const [uE, OE] = await Promise.all([(0, eE.getBillingClient)().getSubscriptions(), null === EE ? [] : (0, ME.h)(EE.placementId)]), pE = void 0 === (null === EE || void 0 === EE ? void 0 : EE.renewalPlacementIdOf) ? void 0 : AE(uE, EE.entitlementId), lE = void 0 === pE ? null : null !== (mE = null === EE || void 0 === EE || null === (XE = EE.renewalPlacementIdOf) || void 0 === XE ? void 0 : XE.call(EE, PE(pE[1]))) && void 0 !== mE ? mE : null;
+            return [uE, null === lE ? OE : await (0, ME.h)(lE)]
+          })(yE.current).then((mE => {
+            let [XE, uE] = mE;
+            EE || (HE({
+              for: OE,
+              answer: XE,
+              packages: uE
+            }), jE(!1))
+          }), (mE => {
+            console.error("Billing: loading the player's subscriptions failed:", mE), EE || jE(!0)
+          }))
+        };
+        mE();
+        const XE = DE.e.addRefetchListener("billing", mE);
+        return () => {
+          EE = !0, XE()
+        }
+      }), [JE, OE, TE, sE]);
+      const BE = JE && null !== EE && null !== bE && bE.for === OE,
+        fE = BE ? function(EE, mE, XE, uE) {
+          var OE, UE;
+          const DE = (0, LE.e)(EE.customerInfo, mE, uE),
+            CE = null === DE ? void 0 : AE(EE, mE);
+          if (null === DE || void 0 === CE) return null;
+          const [cE, ME] = CE, eE = (0, qE.getBillingStore)(), oE = PE(ME), JE = ME.store === eE && null !== (OE = XE.find((EE => EE.productId === oE))) && void 0 !== OE ? OE : null;
+          return {
+            key: cE,
+            info: ME,
+            actions: null !== (UE = (0, lE.e)(EE.actions, cE)) && void 0 !== UE ? UE : pE.q,
+            date: DE,
+            pkg: JE,
+            storePage: (0, IE.d)(ME, eE)
+          }
+        }(bE.answer, EE.entitlementId, bE.packages, Date.now()) : null;
+      const KE = JE && null !== EE && hE;
+      return {
+        subscription: fE,
+        loaded: BE,
+        loading: JE && null !== EE && !BE && !KE,
+        loadFailed: KE,
+        busy: zE,
+        errorKey: SE,
+        change: async function(EE, mE) {
+          if (null === fE || zE || (0, cE.e)(OE)) return !1;
+          if (void 0 !== mE && !await mE()) return !1;
+          QE(!0), iE(null);
+          try {
+            const mE = await
+            function(EE, mE) {
+              const XE = (0, eE.getBillingClient)();
+              switch (mE) {
+                case "cancel":
+                  return XE.cancelSubscription(EE);
+                case "resume":
+                  return XE.resumeSubscription(EE);
+                default:
+                  return XE.changeSubscriptionAtRenewal(EE, mE.changeAtRenewalTo)
               }
-
-              function Ek(kk) {
-                const Rk = Ak(kk);
-                if (null === Rk) return null;
-                const jk = Tk(kk.name);
-                return `current line \`${Rk}\`${null===jk?"":` inside \`${jk.object}\``}`
-              }
-              const Gk = /^(?:(const|let|var)\s+)?([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)\s*[:=]\s*([-+\d.\s*/()_]*\d[-+\d.\s*/()_]*?)\s*[;,]?\s*(?:\/\/.*)?$/,
-                Lk = 200;
-
-              function Dk(kk) {
-                const Rk = kk.length > Lk ? null : Gk.exec(kk.trim());
-                return null === Rk ? null : {
-                  path: Rk[2],
-                  value: Rk[3].trim()
-                }
-              }
-              const bk = /replace the line `([A-Za-z_$][\w$]*)\s*:[^`]*`/i,
-                Bk = /replace the line `(const|let|var)\s+([A-Za-z_$][\w$]*)\s*=[^`]*`/i,
-                Ik = /\binside `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)`/i,
-                dk = /replace the line `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)+)\s*=\s*([^`;]+?)\s*;?\s*`/i,
-                lk = /[A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*/g;
-
-              function Sk(kk, Rk, jk, rk) {
-                var Yk, Qk, wk;
-                let ck = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-                const yk = kk.split("\n").filter((kk => "" !== kk.trim())),
-                  Uk = 1 === yk.length ? yk[0].trim() : "",
-                  Ak = Uk.length > Lk ? null : Gk.exec(Uk);
-                if (null === Ak) return {
-                  code: kk,
-                  where: Rk
-                };
-                const [, Ck, Ek, Dk] = Ak, Sk = Tk(Ek), nk = null !== (Yk = null === Sk || void 0 === Sk ? void 0 : Sk.key) && void 0 !== Yk ? Yk : Ek, Kk = `${nk}: ${Dk.trim()},`, ak = null === Rk || null === (Qk = Ik.exec(Rk)) || void 0 === Qk ? void 0 : Qk[1];
-                if (null !== Sk && void 0 !== ak && !qk(ak, Sk.object)) return {
-                  code: kk,
-                  where: Rk
-                };
-                if (null !== Rk && (null === (wk = bk.exec(Rk)) || void 0 === wk ? void 0 : wk[1]) === nk) return {
-                  code: Kk,
-                  where: Rk
-                };
-                const pk = null === Rk ? null : Bk.exec(Rk);
-                if (null === Sk && void 0 === Ck && (null === pk || void 0 === pk ? void 0 : pk[2]) === Ek) return {
-                  code: `${pk[1]} ${Ek} = ${Dk.trim()}`,
-                  where: Rk
-                };
-                if (null === Sk || !0 !== (null === jk || void 0 === jk ? void 0 : jk.has(Ek))) return {
-                  code: kk,
-                  where: Rk
-                };
-                if (!(null === Rk || /\breplace the line\b/i.test(Rk) || [...Rk.matchAll(lk)].some((kk => {
-                    let [Rk] = kk;
-                    return qk(Rk, Sk.object)
-                  })))) return {
-                  code: kk,
-                  where: Rk
-                };
-                const zk = null === ck || void 0 === ck ? void 0 : ck.get(Ek),
-                  Fk = null === Rk ? null : dk.exec(Rk),
-                  Hk = void 0 !== zk && zk.startsWith(`${nk}:`) ? zk : null !== Fk && Fk[1] === Ek ? `${nk}: ${Fk[2].trim()},` : null;
-                return null !== Hk ? {
-                  code: Kk,
-                  where: `${rk("Replace the line")} \`${Hk}\` ${rk("inside")} \`${Sk.object}\``
-                } : {
-                  code: Kk,
-                  where: void 0 === ak ? `${rk("Replace the line starting")} \`${nk}:\` ${rk("inside")} \`${Sk.object}\`` : Rk
-                }
-              }
-
-              function qk(kk, Rk) {
-                return kk === Rk || Rk.startsWith(`${kk}.`)
-              }
-            }, 9469: (kk, Rk, jk) => {
-              jk.d(Rk, {
-                B: () => Ik,
-                F: () => lk,
-                G: () => Bk,
-                K: () => Ak,
-                N: () => yk,
-                R: () => Ek,
-                c: () => Gk,
-                d: () => Tk,
-                e: () => wk,
-                h: () => Lk,
-                l: () => Ck,
-                o: () => Uk,
-                p: () => Qk,
-                s: () => Yk,
-                t: () => dk,
-                v: () => Sk,
-                x: () => Dk
-              });
-              var rk = jk(7881);
-              const Yk = 2e3,
-                Qk = 2e4;
-
-              function wk(kk) {
-                return kk.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
-              }
-
-              function Tk(kk) {
-                return kk.replace(/\$/g, "\\$")
-              }
-              const ck = /[.!?](?=\s|\*|_|$)|\n|$/g;
-
-              function yk(kk, Rk) {
-                ck.lastIndex = Rk;
-                const jk = ck.exec(kk);
-                return jk.index + jk[0].length
-              }
-
-              function Uk(kk) {
-                return (0, rk.v)(kk, /\s+/g, (0, rk.q)(".!?")).flatMap((kk => kk.split("\n")))
-              }
-
-              function Ak(kk, Rk) {
-                let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Rk;
-                const rk = [...kk.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((kk => kk.index)),
-                  Yk = rk.filter((kk => kk < Rk)),
-                  Qk = rk.find((kk => kk >= jk));
-                return [0 === Yk.length ? 0 : Yk.at(-1) + 1, void 0 === Qk ? kk.length : Qk + 1]
-              }
-
-              function Ck(kk, Rk) {
-                const jk = kk.charCodeAt(Rk - 1);
-                return kk.slice(0, Rk > 0 && Rk < kk.length && jk >= 55296 && jk <= 56319 ? Rk - 1 : Rk)
-              }
-
-              function Ek(kk, Rk) {
-                return `${Rk}${kk.replace(/\\/g,"\\\\").split(Rk).join(`\\${Rk}`)}${Rk}`
-              }
-
-              function Gk(kk) {
-                return kk.charAt(0).toUpperCase() + kk.slice(1)
-              }
-
-              function Lk(kk) {
-                return Math.round(kk).toLocaleString("en-US")
-              }
-
-              function Dk(kk) {
-                return kk.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((kk => "" !== kk))
-              }
-              const bk = 3;
-
-              function Bk(kk, Rk) {
-                return Dk(kk).filter((kk => kk.length >= bk && !/\d/.test(kk))).map((kk => `${kk} ${Rk}`))
-              }
-
-              function Ik(kk) {
-                return kk.split(/[\s:_]+/).filter((kk => "" !== kk)).map(wk).join("[`:_\\s]+")
-              }
-
-              function dk(kk) {
-                return Dk(kk.split(".").pop())
-              }
-
-              function lk(kk) {
-                return kk.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
-              }
-
-              function Sk(kk) {
-                let Rk = null;
-                return () => {
-                  const jk = Rk ??= kk();
-                  return jk.catch((() => {
-                    Rk === jk && (Rk = null)
-                  })), jk
-                }
-              }
+            }(fE.key, EE);
+            return HE((EE => null === EE ? null : {
+              ...EE,
+              for: OE,
+              answer: mE
+            })), (0, CE.h)(), !1
+          } catch (XE) {
+            return (0, cE.j)(XE, iE), !0
+          } finally {
+            QE(!1)
+          }
+        },
+        openManagePage: async function() {
+          if (null !== fE && !zE && !(0, cE.e)(OE)) {
+            QE(!0), iE(null);
+            try {
+              await (0, cE.i)(fE.key)
+            } catch (EE) {
+              (0, cE.j)(EE, iE)
+            } finally {
+              QE(!1)
             }
-          };
-          Object.freeze(modules);
-          for (const kk in modules) Object.freeze(modules[kk]);
+          }
+        },
+        reload: function() {
+          jE(!1), RE((EE => EE + 1))
+        }
+      }
+    }
+  },
+  9696: (EE, mE, XE) => {
+    function uE(EE) {
+      let mE = pE[EE];
+      const XE = EE.split(" ");
+      if (XE.splice(XE.length - 2, 2), XE.length > 0) {
+        const EE = XE.join(" "),
+          uE = OE[EE];
+        uE && (mE = uE)
+      }
+      return mE
+    }
+    XE.d(mE, {
+      d: () => pE,
+      f: () => uE
+    });
+    const OE = {
+        Black: [29, 29, 33],
+        Red: [176, 46, 38],
+        Green: [94, 124, 22],
+        Brown: [131, 84, 50],
+        Blue: [60, 68, 170],
+        Purple: [137, 50, 184],
+        Cyan: [22, 156, 156],
+        "Light Gray": [157, 157, 151],
+        Gray: [71, 79, 82],
+        Pink: [243, 139, 170],
+        Lime: [128, 199, 31],
+        Yellow: [254, 216, 61],
+        "Light Blue": [58, 179, 218],
+        Magenta: [199, 78, 189],
+        Orange: [249, 128, 29],
+        White: [249, 255, 254]
+      },
+      pE = {
+        "Wood Helmet": [163, 120, 69],
+        "Wood Chestplate": [163, 120, 69],
+        "Wood Leggings": [163, 120, 69],
+        "Wood Boots": [163, 120, 69],
+        "Wood Gauntlets": [163, 120, 69]
+      }
+  },
+  9835: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => uE
+    });
+    const uE = {
+      "skyblock:forged:astral-astral-astral": {
+        name: "Heart of the Cosmos",
+        lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
+        damageMultiplier: 1.8,
+        cooldownMultiplier: .8,
+        ability: "starfall"
+      },
+      "skyblock:forged:astral-moonstone-sanguine": {
+        name: "Eclipse Edge",
+        lore: "Moonlight over starlight over blood: the sky goes dark wherever it is drawn.",
+        damageMultiplier: 1.7,
+        cooldownMultiplier: .81,
+        ability: "eclipseField"
+      },
+      "skyblock:forged:astral-diamond-moonstone": {
+        name: "Starcutter",
+        lore: "A blade so sharp the Forge Mother swears it once cut a falling star in two.",
+        damageMultiplier: 1.65,
+        cooldownMultiplier: .83,
+        ability: "starfall"
+      },
+      "skyblock:forged:astral-sanguine-magmasteel": {
+        name: "Triune Flame",
+        lore: "Each of Lord Vulcan's three faces, bound into one burning edge.",
+        damageMultiplier: 1.65,
+        cooldownMultiplier: .83,
+        ability: "magmaWave"
+      },
+      "skyblock:forged:magmasteel-magmasteel-magmasteel": {
+        name: "Vulcan's Bane",
+        lore: "Forged in the heat of his own rift. It remembers the way down.",
+        damageMultiplier: 1.56,
+        cooldownMultiplier: .83,
+        ability: "magmaWave"
+      },
+      "skyblock:forged:magmasteel-astral-sanguine": {
+        name: "Comet's Wake",
+        lore: "It leaves a trail of fire through the air, like something falling from very far up.",
+        damageMultiplier: 1.56,
+        cooldownMultiplier: .83,
+        ability: "starfall"
+      },
+      "skyblock:forged:magmasteel-sanguine-astral": {
+        name: "Vulcan's Ruin",
+        lore: "The Forge Mother made only one, then sat down for a long while.",
+        damageMultiplier: 1.6,
+        cooldownMultiplier: .83,
+        ability: "warcry"
+      },
+      "skyblock:forged:magmasteel-iron-stone": {
+        name: "Forgehand",
+        lore: "A smith's sword: plain to look at, and it hits like a hammer.",
+        damageMultiplier: 1.4,
+        cooldownMultiplier: .9,
+        ability: "quake"
+      },
+      "skyblock:forged:sanguine-sanguine-sanguine": {
+        name: "Crimson Covenant",
+        lore: "It drinks, and so do you.",
+        damageMultiplier: 1.53,
+        cooldownMultiplier: .83,
+        ability: "bloodPact"
+      },
+      "skyblock:forged:sanguine-astral-moonstone": {
+        name: "Nightbloom",
+        lore: "A red flower that only opens after dark.",
+        damageMultiplier: 1.56,
+        cooldownMultiplier: .83,
+        ability: "eclipseField"
+      },
+      "skyblock:forged:sanguine-iron-wood": {
+        name: "Butcher's Oath",
+        lore: "Heavy, honest and always hungry.",
+        damageMultiplier: 1.35,
+        cooldownMultiplier: .95,
+        ability: "bloodPact"
+      },
+      "skyblock:forged:moonstone-moonstone-moonstone": {
+        name: "Lunar Requiem",
+        lore: "Swung, it leaves a pale arc that lingers like a second moon.",
+        damageMultiplier: 1.35,
+        cooldownMultiplier: .85,
+        ability: "moonDash"
+      },
+      "skyblock:forged:moonstone-astral-moonstone": {
+        name: "Silver Tide",
+        lore: "Pulled by the same moon that pulls the sea.",
+        damageMultiplier: 1.4,
+        cooldownMultiplier: .84,
+        ability: "moonDash"
+      },
+      "skyblock:forged:diamond-diamond-diamond": {
+        name: "Prism Fang",
+        lore: "Every facet catches a different light, and every strike finds a different weakness.",
+        damageMultiplier: 1.29,
+        cooldownMultiplier: .88,
+        ability: "gildedEdge",
+        traits: {
+          crit: 1.8
+        }
+      },
+      "skyblock:forged:diamond-moonstone-gold": {
+        name: "Jeweller's Pride",
+        lore: "Too pretty to fight with. Fight with it anyway.",
+        damageMultiplier: 1.24,
+        cooldownMultiplier: .91,
+        ability: "gildedEdge"
+      },
+      "skyblock:forged:gold-gold-gold": {
+        name: "King's Ransom",
+        lore: "Worth more than the treasure it guards.",
+        damageMultiplier: 1.18,
+        cooldownMultiplier: .91,
+        ability: "gildedEdge",
+        traits: {
+          coins: 2.5
+        }
+      },
+      "skyblock:forged:gold-moonstone-gold": {
+        name: "Midas Moon",
+        lore: "Mobs it fells seem to rattle with coins.",
+        damageMultiplier: 1.18,
+        cooldownMultiplier: .92,
+        ability: "gildedEdge",
+        traits: {
+          coins: 2,
+          bossBane: .6
+        }
+      },
+      "skyblock:forged:iron-iron-iron": {
+        name: "Old Faithful",
+        lore: "It has never let anyone down. It never will.",
+        damageMultiplier: 1.15,
+        cooldownMultiplier: .94,
+        ability: "warcry"
+      },
+      "skyblock:forged:iron-wood-wood": {
+        name: "Militia Blade",
+        lore: "Handed out at the outpost gate when the rift first opened.",
+        damageMultiplier: 1.09,
+        cooldownMultiplier: .97,
+        ability: "warcry"
+      },
+      "skyblock:forged:stone-stone-stone": {
+        name: "Quarryman's Cleaver",
+        lore: "Chipped from one block of stone, handle and all.",
+        damageMultiplier: 1.09,
+        cooldownMultiplier: .97,
+        ability: "quake"
+      },
+      "skyblock:forged:wood-wood-wood": {
+        name: "Lorenzo's Lesson",
+        lore: "Courage matters more than the blade. This one is mostly courage.",
+        damageMultiplier: 1.06,
+        cooldownMultiplier: .97,
+        ability: "warcry"
+      }
+    }
+  },
+  9682: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => AE,
+      f: () => PE,
+      h: () => ME,
+      k: () => IE,
+      l: () => cE
+    });
+    var uE = XE(9691),
+      OE = XE(9701),
+      pE = XE(9696),
+      lE = XE(170);
+    const UE = new Set(["Air", "Unloaded", "temp"]),
+      DE = /[|_]|^Caught Mob |^Reserved|^UNUSED |Projectile$|placeholder/i,
+      qE = new Set(uE.f);
+
+    function CE(EE) {
+      var mE;
+      return !UE.has(EE) && !DE.test(EE) && (null === (mE = (0, lE.e)(OE.f, EE)) || void 0 === mE ? void 0 : mE.name) === EE
+    }
+
+    function IE(EE) {
+      return qE.has(EE)
+    }
+
+    function cE(EE) {
+      return CE(EE) || IE(EE)
+    }
+    const LE = ["SuperGem", "MemberCore"];
+
+    function ME(EE) {
+      return LE.includes(EE)
+    }
+    let eE = null;
+
+    function AE() {
+      return eE ??= Object.keys(OE.f).filter(CE).sort(((EE, mE) => Number(void 0 === OE.f[EE].type) - Number(void 0 === OE.f[mE].type))), eE
+    }
+
+    function PE(EE) {
+      var mE, XE;
+      return ("GrayscaleArmour" === (null === (mE = (0, lE.e)(OE.f, EE)) || void 0 === mE ? void 0 : mE.type) || Object.hasOwn(pE.d, EE)) && null !== (XE = (0, pE.f)(EE)) && void 0 !== XE ? XE : null
+    }
+  },
+  9691: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => uE,
+      f: () => OE
+    });
+    const uE = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "message-lines", "minus", "minus-square", "mitten", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
+      OE = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "message-lines", "minus", "mitten", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wifi", "wrench", "x", "xmark"]
+  }
+};
+Object.freeze(modules);
+for (const EE in modules) Object.freeze(modules[EE]);

@@ -1,270 +1,349 @@
 export const id = 305;
-export const ids = [303, 305];
+export const ids = [305];
 export const modules = {
-  44310: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      GameAchievementsPanel: () => Hk,
-      default: () => Fk
+  41536: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => eE
     });
-    jk(41814);
-    var rk = jk(76),
-      Yk = jk(1383),
-      Qk = jk.n(Yk),
-      wk = jk(1356),
-      Tk = jk(38636),
-      ck = jk(44335),
-      yk = jk(1528),
-      Uk = jk(44318),
-      Ak = jk(1606),
-      Ck = jk(1970),
-      Ek = jk(1867),
-      Gk = jk(44342),
-      Lk = jk(44364),
-      Dk = (jk(44370), jk(4490)),
-      bk = jk(38625),
-      Bk = jk(44372),
-      Ik = jk(44375),
-      dk = jk(44392),
-      lk = jk(41826),
-      Sk = jk(1413);
+    var uE = XE(86),
+      OE = XE(1392),
+      pE = XE.n(OE),
+      lE = XE(41542),
+      UE = XE(4435),
+      DE = XE(41540),
+      qE = XE(1897),
+      CE = XE(1412);
+    const IE = new Map;
+    const cE = 128;
+    let LE = 0;
 
-    function qk(kk) {
+    function ME(EE) {
       let {
-        view: Rk,
-        className: jk
-      } = kk;
-      const {
-        t: rk
-      } = (0, yk.D)(), Yk = (0, lk.s)(rk, Rk);
-      return null !== Yk && (0, Sk.jsx)("span", {
-        className: Qk()("AchievementProgressNote", jk),
-        title: rk("achievements:progressLimitDetail"),
-        children: Yk
-      })
-    }
-    var nk = jk(44390);
-
-    function Kk(kk) {
-      let {
-        view: Rk,
-        context: jk
-      } = kk;
-      const {
-        t: rk,
-        selectedLanguage: Yk
-      } = (0, yk.D)(), wk = null === Rk.unlockedAt, Tk = (0, lk.n)(rk, Rk), ck = wk || Rk.toClaim ? (0, lk.N)(rk, Yk.code, Rk.xp) : null, Uk = jk.rarities.get(Rk.key), Ck = (0, Ik.l)(rk, Yk.code, Rk, Date.now()), Gk = null === jk.claims && Rk.scope !== Dk.V ? rk("achievements:claimIn", {
-        game: (0, lk.v)(rk, Rk.scope)
-      }) : rk("achievements:toClaimTag");
-      return (0, Sk.jsxs)(Ak.b, {
-        level: 2,
-        surface: wk ? "panel" : "card",
-        className: Qk()("AchievementRow", (0, Bk.g)(Rk.difficulty), {
-          Locked: wk
-        }),
-        children: [(0, Sk.jsx)(bk.c, {
-          className: "AchievementRowIcon",
-          scope: Rk.scope,
-          id: Rk.id,
-          locked: wk,
-          hidden: Rk.hidden
-        }), (0, Sk.jsxs)("div", {
-          className: "AchievementRowBody",
-          children: [(0, Sk.jsxs)("div", {
-            className: "AchievementRowHeading",
-            children: [(0, Sk.jsxs)("span", {
-              className: "AchievementRowTitle",
-              children: [(0, lk.C)(rk, Rk), Rk.tier && (0, Sk.jsx)("span", {
-                className: "AchievementRowTier",
-                title: (0, lk.x)(rk, Rk.tier),
-                children: `${(0,nk.w)(Rk.tier.index)}/${(0,nk.w)(Rk.tier.count)}`
-              })]
-            }), null !== ck && (0, Sk.jsx)("span", {
-              className: "AchievementRowXp",
-              children: ck
-            }), (0, Sk.jsx)(Bk.c, {
-              difficulty: Rk.difficulty
-            })]
-          }), Tk && (0, Sk.jsx)("span", {
-            className: "AchievementRowDescription",
-            children: Tk
-          }), (0, Sk.jsx)(qk, {
-            view: Rk
-          }), (0, Sk.jsxs)("div", {
-            className: "AchievementRowMeta",
-            children: [Rk.progress && (0, Sk.jsx)(Lk.c, {
-              value: Rk.progress.value,
-              target: Rk.progress.target
-            }), !wk && (0, Sk.jsx)("span", {
-              children: rk("achievements:unlockedOn", {
-                date: (0, lk.e)(Yk.code, Rk.unlockedAt)
-              })
-            }), Rk.toClaim && (0, Sk.jsx)("span", {
-              className: "AchievementRowToClaim",
-              children: Gk
-            }), null !== Ck && (0, Sk.jsx)("span", {
-              children: Ck
-            }), Uk && (0, Sk.jsx)(dk.e, {
-              rarity: Uk
-            }), null !== Rk.companion && (0, Sk.jsxs)("span", {
-              className: "AchievementRowCompanion",
-              children: [(0, Sk.jsx)(Ek.e, {
-                name: "user-group"
-              }), rk("achievements:earnedWith", {
-                name: Rk.companion
-              })]
-            })]
-          })]
-        })]
-      })
-    }
-
-    function ak(kk) {
-      let {
-        secrets: Rk
-      } = kk;
-      const {
-        t: jk,
-        selectedLanguage: rk
-      } = (0, yk.D)();
-      return (0, Sk.jsxs)(Ak.b, {
-        level: 2,
-        surface: "panel",
-        className: "AchievementRow Locked AchievementSecretsRow",
-        children: [(0, Sk.jsx)(bk.c, {
-          className: "AchievementRowIcon",
-          scope: Rk[0].scope,
-          id: Rk[0].id,
-          locked: !0,
-          hidden: !0
-        }), (0, Sk.jsxs)("div", {
-          className: "AchievementRowBody",
-          children: [(0, Sk.jsx)("span", {
-            className: "AchievementRowTitle",
-            children: 1 === Rk.length ? jk("achievements:secretCountOne") : jk("achievements:secretCountMany", {
-              count: Rk.length.toLocaleString(rk.code)
+        src: mE,
+        silhouette: XE
+      } = EE;
+      const [OE] = (0, uE.useState)((() => LE++)), [pE, lE] = (0, uE.useState)(!1);
+      if (pE) return null;
+      const UE = `AchievementArtOutline${OE}${XE?"Silhouette":""}`;
+      return (0, CE.jsxs)("svg", {
+        className: "AchievementIconArt",
+        viewBox: "-8 -8 144 144",
+        children: [(0, CE.jsxs)("filter", {
+          id: UE,
+          colorInterpolationFilters: "sRGB",
+          children: [(0, CE.jsx)("feComponentTransfer", {
+            in: XE ? "SourceAlpha" : "SourceGraphic",
+            result: "art",
+            children: (0, CE.jsx)("feFuncA", {
+              type: "table",
+              tableValues: "0 1 1 1"
             })
-          }), (0, nk.l)(Rk).map((kk => {
-            let [Rk, Yk] = kk;
-            return (0, Sk.jsx)("span", {
-              className: "AchievementRowDescription",
-              children: 1 === Yk ? jk("achievements:secretHint", {
-                hint: Rk
-              }) : jk("achievements:secretHintShared", {
-                hint: Rk,
-                count: Yk.toLocaleString(rk.code)
+          }), (0, CE.jsx)("feMorphology", {
+            in: "SourceAlpha",
+            operator: "dilate",
+            radius: 8,
+            result: "outline"
+          }), XE ? (0, CE.jsxs)(CE.Fragment, {
+            children: [(0, CE.jsx)("feComposite", {
+              in: "outline",
+              in2: "art",
+              operator: "out",
+              result: "ring"
+            }), (0, CE.jsx)("feComponentTransfer", {
+              in: "art",
+              children: (0, CE.jsx)("feFuncA", {
+                type: "linear",
+                slope: .55
               })
-            }, Rk)
-          }))]
+            }), (0, CE.jsx)("feComposite", {
+              in2: "ring",
+              operator: "over"
+            })]
+          }) : (0, CE.jsx)("feComposite", {
+            in: "art",
+            in2: "outline",
+            operator: "over"
+          })]
+        }, UE), (0, CE.jsx)("image", {
+          href: mE,
+          width: cE,
+          height: cE,
+          filter: `url(#${UE})`,
+          onError: () => {
+            lE(!0)
+          }
         })]
       })
     }
-    var pk = jk(41837);
-    const zk = 6;
-
-    function Fk(kk) {
-      var Rk;
+    const eE = (0, uE.memo)((function(EE) {
       let {
-        gameNameWithVariation: jk,
-        inEventPanel: rk
-      } = kk;
-      const Yk = function(kk) {
-          var Rk;
-          return null !== (Rk = Tk.f.getAchievementSetsForGame((0, wk.g)(kk, !0))[0]) && void 0 !== Rk ? Rk : null
-        }(jk),
-        Qk = (0, pk.e)(Yk && {
-          achScope: Yk.scope
+        scope: mE,
+        id: XE,
+        locked: OE,
+        hidden: cE = !1,
+        lockBadge: LE = !0,
+        className: eE
+      } = EE;
+      const AE = function(EE) {
+          var mE;
+          const [XE, OE] = (0, uE.useState)(null);
+          return (0, uE.useEffect)((() => {
+            if (null === EE || IE.has(EE) || !(0, DE.c)(EE)) return;
+            let mE = !0;
+            return (0, DE.g)(EE).then((XE => {
+              null !== XE && (IE.set(EE, XE), mE && OE({
+                scope: EE,
+                art: XE
+              }))
+            })), () => {
+              mE = !1
+            }
+          }), [EE]), null === EE ? null : (null === XE || void 0 === XE ? void 0 : XE.scope) === EE ? XE.art : null !== (mE = IE.get(EE)) && void 0 !== mE ? mE : null
+        }(cE ? null : mE),
+        PE = AE && Object.hasOwn(AE, XE) ? AE[XE] : null,
+        oE = cE ? null : function(EE, mE) {
+          var XE, uE;
+          return null !== (XE = null === (uE = lE.h.getDefinition((0, UE.c)(EE, mE))) || void 0 === uE ? void 0 : uE.category) && void 0 !== XE ? XE : null
+        }(mE, XE);
+      return (0, CE.jsxs)("span", {
+        className: pE()("AchievementIcon", oE && `AchievementTile-${oE}`, eE, {
+          AchievementIconLocked: OE
         }),
-        yk = "loaded" === Qk.status ? Qk.response : null;
-      return Yk && null !== (null === yk || void 0 === yk ? void 0 : yk.achView) && (0, ck.g)(null !== (Rk = null === yk || void 0 === yk ? void 0 : yk.achReleasedScopes) && void 0 !== Rk ? Rk : ck.e.releasedSets, Yk.scope) ? (0, Sk.jsx)(Hk, {
-        set: Yk,
-        response: yk,
-        inEventPanel: rk
+        "aria-hidden": "true",
+        children: [(0, CE.jsxs)("span", {
+          className: "AchievementIconFace",
+          children: [cE && (0, CE.jsx)("span", {
+            className: "AchievementIconSecretMark",
+            children: "?"
+          }), null !== PE && (0, CE.jsx)(ME, {
+            src: PE,
+            silhouette: OE
+          }, PE)]
+        }), OE && LE && (0, CE.jsx)("span", {
+          className: "AchievementIconLockBadge",
+          children: (0, CE.jsx)(qE.d, {
+            name: "lock"
+          })
+        })]
+      })
+    }))
+  },
+  41540: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => pE,
+      g: () => lE
+    });
+    var uE = XE(4444);
+    const OE = new Map([
+      [uE.bb, () => XE.e(349).then((() => XE(53621))).then((EE => EE.default))]
+    ]);
+
+    function pE(EE) {
+      return OE.has(EE)
+    }
+    async function lE(EE) {
+      const mE = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : OE).get(EE);
+      return mE ? mE().catch((mE => (console.error(`Failed to load achievement art for ${EE}`, mE), null))) : null
+    }
+  },
+  41565: (EE, mE, XE) => {
+    XE.d(mE, {
+      A: () => yE,
+      D: () => QE,
+      G: () => TE,
+      K: () => CE,
+      N: () => AE,
+      Q: () => oE,
+      S: () => LE,
+      U: () => PE,
+      V: () => iE,
+      X: () => cE,
+      c: () => jE,
+      d: () => zE,
+      g: () => qE,
+      k: () => bE,
+      o: () => JE,
+      p: () => SE,
+      r: () => HE,
+      s: () => hE,
+      w: () => UE
+    });
+    var uE = XE(4444),
+      OE = XE(4435),
+      pE = XE(41556),
+      lE = XE(5164);
+
+    function UE(EE, mE) {
+      return EE(`achievements:set_${mE}`)
+    }
+    const DE = {
+      anyLobby: "achievements:countsInAnyLobby",
+      publicLobbies: "achievements:countsInPublicLobbies",
+      publicGames: "achievements:countsInPublicGames",
+      publicNonCreativeGames: "achievements:countsInPublicNonCreativeGames",
+      publicGameVisits: "achievements:countsInPublicGameVisits",
+      publicGamesPlayed: "achievements:countsInPublicGamesPlayed",
+      everywhere: "achievements:countsEverywhere"
+    };
+
+    function qE(EE, mE, XE) {
+      let OE = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      const pE = EE(DE[mE], {
+        game: UE(EE, XE),
+        minutes: uE.l
+      });
+      return null === OE ? pE : EE("achievements:countsInWithMaxPerMinute", {
+        where: pE,
+        max: OE
+      })
+    }
+
+    function CE(EE, mE, XE, pE) {
+      const lE = pE.filter((EE => {
+        var mE;
+        return (null === (mE = (0, OE.f)(EE)) || void 0 === mE ? void 0 : mE.scope) === XE
+      })).length;
+      if (XE === uE.bb) return 1 === lE ? EE("achievements:toastBackfillAccountOne") : EE("achievements:toastBackfillAccountMany", {
+        count: lE.toLocaleString(mE)
+      });
+      const DE = UE(EE, XE);
+      return 1 === lE ? EE("achievements:toastBackfillOne", {
+        game: DE
+      }) : EE("achievements:toastBackfillMany", {
+        count: lE.toLocaleString(mE),
+        game: DE
+      })
+    }
+
+    function IE(EE, mE, XE) {
+      const uE = XE.amount.toLocaleString(mE);
+      return 1 === XE.amount ? EE(`achievements:reward_${XE.currency}_one`, {
+        count: uE
+      }) : EE(`achievements:reward_${XE.currency}_many`, {
+        count: uE
+      })
+    }
+
+    function cE() {
+      let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now();
+      return (0, pE.m)((0, lE.C)(EE))
+    }
+
+    function LE(EE, mE, XE) {
+      return cE(arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Date.now()) ? ME(EE, mE, XE) : null
+    }
+
+    function ME(EE, mE, XE) {
+      return XE > 0 ? EE("achievements:seasonPassXp", {
+        xp: XE.toLocaleString(mE)
       }) : null
     }
 
-    function Hk(kk) {
-      let {
-        set: Rk,
-        response: jk,
-        inEventPanel: Yk
-      } = kk;
-      const {
-        t: wk,
-        selectedLanguage: Tk
-      } = (0, yk.D)(), [Dk, bk] = (0, rk.useState)(!1), Bk = (0, rk.useMemo)((() => function(kk) {
-        var Rk, jk, rk, Yk, Qk, wk, Tk, yk;
-        return (0, Uk.d)({
-          hasRecord: null !== kk,
-          releasedScopes: null !== (Rk = null === kk || void 0 === kk ? void 0 : kk.achReleasedScopes) && void 0 !== Rk ? Rk : ck.e.releasedSets,
-          scopes: [],
-          rewardScopes: [],
-          unlocks: null !== (jk = null === kk || void 0 === kk || null === (rk = kk.achOwnSet) || void 0 === rk ? void 0 : rk.achUnlocks) && void 0 !== jk ? jk : {},
-          claims: null !== (Yk = null === kk || void 0 === kk || null === (Qk = kk.achOwnSet) || void 0 === Qk ? void 0 : Qk.achClaims) && void 0 !== Yk ? Yk : {},
-          counters: null !== (wk = null === kk || void 0 === kk || null === (Tk = kk.achOwnSet) || void 0 === Tk ? void 0 : Tk.achCounters) && void 0 !== wk ? wk : {},
-          showcase: null !== (yk = null === kk || void 0 === kk ? void 0 : kk.achView.achShowcase) && void 0 !== yk ? yk : [],
-          creatorGames: [],
-          creatorSet: null,
-          companions: {}
-        })
-      }(jk)), [jk]), Ik = (0, nk.o)(Bk, Rk), dk = Ik.filter((kk => !kk.hidden)), lk = Ik.filter((kk => kk.hidden)), qk = (0, nk.u)(Bk, Rk), pk = {
-        claims: null,
-        saveShowcase: null,
-        rarities: (0, Gk.d)(),
-        friends: null
-      }, Fk = dk.length > zk || lk.length > 0;
-      return 0 === Ik.length ? null : (0, Sk.jsx)("section", {
-        className: Qk()("GameAchievementsPanel", {
-          InEventPanel: Yk
-        }),
-        children: (0, Sk.jsxs)(Ak.b, {
-          level: 3,
-          size: "medium",
-          surface: "panel",
-          className: "GameAchievementsPanelCard",
-          children: [(0, Sk.jsxs)("div", {
-            className: "GameAchievementsPanelHeader",
-            children: [(0, Sk.jsxs)("h2", {
-              className: "GameAchievementsPanelTitle",
-              children: [(0, Sk.jsx)(Ek.e, {
-                name: "trophy"
-              }), wk("achievements:tab")]
-            }), null !== jk && qk.total > 0 && (0, Sk.jsx)(Lk.c, {
-              value: qk.unlocked,
-              target: qk.total,
-              compact: !0
-            }), null === jk && qk.total > 0 && (0, Sk.jsx)("span", {
-              className: "GameAchievementsPanelCount",
-              children: wk("achievements:gameToEarn", {
-                count: qk.total.toLocaleString(Tk.code)
-              })
-            })]
-          }), (0, Sk.jsxs)("div", {
-            className: "GameAchievementsPanelList",
-            children: [(Dk ? dk : dk.slice(0, zk)).map((kk => (0, Sk.jsx)(Kk, {
-              view: kk,
-              context: pk
-            }, kk.key))), Dk && lk.length > 0 && (0, Sk.jsx)(ak, {
-              secrets: lk
-            })]
-          }), Fk && (0, Sk.jsx)(Ck._, {
-            className: "GameAchievementsPanelMore SmallTextLight",
-            onClick: () => {
-              bk(!Dk)
-            },
-            children: Dk ? wk("achievements:showLess") : wk("achievements:showAll", {
-              count: Ik.length.toLocaleString(Tk.code)
-            })
-          })]
+    function eE(EE, mE, XE, uE) {
+      const OE = null === XE ? [] : [XE];
+      for (const pE of uE) OE.push(IE(EE, mE, pE));
+      return OE
+    }
+
+    function AE(EE, mE, XE, uE) {
+      return eE(EE, mE, LE(EE, mE, XE), uE)
+    }
+
+    function PE(EE, mE, XE, uE) {
+      return eE(EE, mE, ME(EE, mE, XE), uE)
+    }
+
+    function oE(EE, mE, XE, uE, OE) {
+      const pE = AE(EE, mE, XE, uE);
+      if (0 === pE.length) return null;
+      const lE = 1 === pE.length ? pE[0] : EE("achievements:claimAnd", {
+        first: pE.slice(0, -1).join(", "),
+        last: pE.at(-1)
+      });
+      return null === OE ? lE : EE("achievements:toastClaimIn", {
+        what: lE,
+        game: UE(EE, OE)
+      })
+    }
+
+    function JE(EE, mE) {
+      return EE(`achievements:difficulty_${mE}`)
+    }
+
+    function TE(EE, mE) {
+      return mE.hidden ? EE("achievements:secretTitle") : mE.definition.title
+    }
+
+    function yE(EE, mE) {
+      return EE("achievements:tier", {
+        tier: `${mE.index}/${mE.count}`
+      })
+    }
+
+    function bE(EE, mE) {
+      return mE.hidden ? mE.definition.hint ? EE("achievements:secretHint", {
+        hint: mE.definition.hint
+      }) : "" : mE.definition.description
+    }
+
+    function HE(EE, mE) {
+      return null !== mE.unlockedAt || mE.hidden || null === mE.progressLimit ? null : EE(`achievements:progressLimit_${mE.progressLimit}`)
+    }
+
+    function hE(EE, mE, XE) {
+      const uE = EE(`achievements:rarity_${XE.tier}`);
+      if (XE.percent > 0 && XE.percent < .1) return EE("achievements:rarityUnderTenth", {
+        tier: uE
+      });
+      const OE = XE.percent < 1 ? 1 : 0;
+      return EE("achievements:rarityLine", {
+        tier: uE,
+        percent: (Math.floor(XE.percent * 10 ** OE) / 10 ** OE).toLocaleString(mE, {
+          maximumFractionDigits: OE
         })
       })
     }
+
+    function jE(EE, mE) {
+      return new Date(1e3 * mE).toLocaleDateString(EE, {
+        day: "numeric",
+        month: "short",
+        year: "numeric"
+      })
+    }
+
+    function zE(EE, mE) {
+      return new Date(mE).toLocaleDateString(EE, {
+        month: "short",
+        year: "numeric",
+        timeZone: "UTC"
+      })
+    }
+
+    function QE(EE, mE, XE) {
+      return EE(`achievements:timeLeft_${XE.unit}`, {
+        count: XE.count.toLocaleString(mE)
+      })
+    }
+
+    function SE(EE, mE, XE) {
+      return EE("achievements:endsIn", {
+        time: QE(EE, mE, XE)
+      })
+    }
+
+    function iE(EE, mE, XE) {
+      return EE("achievements:levelProgress", {
+        value: XE.xpIntoLevel.toLocaleString(mE),
+        target: XE.xpForNextLevel.toLocaleString(mE),
+        next: (XE.level + 1).toLocaleString(mE)
+      })
+    }
   },
-  39237: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      e: () => rk
-    });
-    const rk = 10
+  41524: (EE, mE, XE) => {
+    const uE = JSON.parse('{"achievements":{"tab":"Achievements","tabShort":"Awards","accountLevel":"Account Level {{level}}","levelProgress":"{{value}}/{{target}} XP to Account Level {{next}}","xp":"{{xp}} XP","seasonPassXp":"+{{xp}} Block Pass XP","reward_coins_one":"{{count}} coin","reward_coins_many":"{{count}} coins","reward_diamonds_one":"{{count}} diamond","reward_diamonds_many":"{{count}} diamonds","claim":"Claim","claimIn":"Claim in {{game}}","claimAll":"Claim all ({{count}})","claimAnd":"{{first}} and {{last}}","claimFailed":"Couldn\'t claim. Try again.","toClaim":"{{count}} to claim","toClaimTag":"To claim","profileClaimOne":"Claim 1 achievement","profileClaimMany":"Claim {{count}} achievements","profileClaimInGame":"Claim {{count}} in {{game}}.","profileClaimMoreInGame":"Claim {{count}} more in {{game}}.","profileClaimInGames":"Claim {{count}} in their games.","profileClaimMoreInGames":"Claim {{count}} more in their games.","progress":"{{value}}/{{target}}","unlockedCount":"{{unlocked}}/{{total}}","difficulty_easy":"Easy","difficulty_medium":"Medium","difficulty_hard":"Hard","tier":"Tier {{tier}}","rarity_common":"Common","rarity_uncommon":"Uncommon","rarity_rare":"Rare","rarity_epic":"Epic","rarity_legendary":"Legendary","rarityLine":"{{tier}}: {{percent}}% of players","rarityUnderTenth":"{{tier}}: under 0.1% of players","secretTitle":"Secret achievement","secretCountOne":"1 secret achievement","secretCountMany":"{{count}} secret achievements","secretHint":"Hint: {{hint}}","secretHintShared":"Hint: {{hint}} (\xd7{{count}})","secretProgress":"Progress: ???","progressLimit_publicGames":"Public lobbies only","progressLimit_publicGamesNotCreative":"Public lobbies only, not creative","progressLimitDetail":"Counts in public lobbies of Bloxd\'s own games, not in private lobbies, your own worlds or custom games","countsInAnyLobby":"Any {{game}} lobby","countsInPublicLobbies":"Public {{game}} lobbies only","countsInPublicGames":"Public lobbies only, no custom games","countsInPublicNonCreativeGames":"Public lobbies only, no Creative, Plots, Doodle or custom games","countsInPublicGameVisits":"Public lobbies only, no custom games. A game counts after a match or {{minutes}} active minutes","countsInPublicGamesPlayed":"Public lobbies only, no custom games. Each match, or {{minutes}} active minutes in games without matches","countsEverywhere":"Everywhere","countsInWithMaxPerMinute":"{{where}}, up to {{max}} a minute","unlockedOn":"Unlocked {{date}}","showcaseLabel":"Your profile showcase","showcaseAdd":"Show on profile","showcaseRemove":"Remove from profile","showcaseFull":"Remove one from your profile to show this","showcaseFailed":"Couldn\'t save your profile. Try again.","readOnly":"Join a game to claim achievements.","noRecordYet":"Play a game to start earning achievements.","showcaseHint":"Pick badges to show here from See all achievements.","loadFailed":"Couldn\'t load achievements.","latest":"Latest","moreGames":"+{{count}} more","gameToEarn":"{{count}} to earn","showAll":"Show all {{count}}","showLess":"Show less","toastUnlocked":"Achievement unlocked","toastUnlockedWith":"Achievement unlocked with {{name}}","toastMoreUnlocked":"{{count}} more achievements unlocked","toastCreator":"Creator achievement","toastBackfillOne":"You already earned 1 achievement in {{game}}","toastBackfillMany":"You already earned {{count}} achievements in {{game}}","toastBackfillAccountOne":"You already earned 1 account achievement","toastBackfillAccountMany":"You already earned {{count}} account achievements","toastClaimIn":"Claim {{what}} in {{game}}","toastToClaim":"{{what}} to claim","toastShow":"Show","toastClaimedOne":"Achievement claimed","toastClaimedMany":"{{count}} achievements claimed","earnedWith":"with {{name}}","earned":"Earned","secretsEarnedOne":"+1 secret earned","secretsEarnedMany":"+{{count}} secrets earned","endsIn":"Ends in {{time}}","timeLeft_days":"{{count}}d","timeLeft_hours":"{{count}}h","timeLeft_minutes":"{{count}}m","limitedTime":"Limited time","limitedTimeOn":"Limited time, {{date}}","friendsHaveOne":"1 friend has this","friendsHaveMany":"{{count}} friends have this","otherFriendsHaveOne":"1 other friend has this","otherFriendsHaveMany":"{{count}} other friends have this","friendsMore":"+{{count}} more","friendsMoreFailed":"Couldn\'t load the rest of your friends. Try again in a moment.","seeAll":"See all achievements","playerAchievements":"{{name}}\'s achievements","creatorGames":"Creator games","setsBack":"Earlier games","setsMore":"More games","creatorGamesNotice":"Made by each game\'s creator. They aren\'t reviewed yet and give no XP.","creatorGamesNoticeNoXp":"Made by each game\'s creator. They aren\'t reviewed yet.","creatorGamesEmpty":"Play custom games to earn achievements their creators made.","creatorUnlockedCount":"{{count}} unlocked","unverified":"Unverified","unverifiedHint":"Made by the game\'s creator and not reviewed yet","set_account":"Account"}}');
+    (0, XE(1530).c)(uE)
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

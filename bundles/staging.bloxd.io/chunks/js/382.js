@@ -1,105 +1,77 @@
 export const id = 382;
 export const ids = [382];
 export const modules = {
-  55863: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      _IESTextureLoader: () => Tk
+  54724: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => lE
     });
-    var rk = jk(43326);
-
-    function Yk(kk) {
-      return kk.split(" ").filter((kk => "" !== kk)).map((kk => parseFloat(kk)))
+    var uE = XE(42905);
+    const OE = "clipPlaneFragment",
+      pE = "#if defined(CLIPPLANE) || defined(CLIPPLANE2) || defined(CLIPPLANE3) || defined(CLIPPLANE4) || defined(CLIPPLANE5) || defined(CLIPPLANE6)\nif (false) {}\n#endif\n#ifdef CLIPPLANE\nelse if (fragmentInputs.fClipDistance>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE2\nelse if (fragmentInputs.fClipDistance2>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE3\nelse if (fragmentInputs.fClipDistance3>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE4\nelse if (fragmentInputs.fClipDistance4>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE5\nelse if (fragmentInputs.fClipDistance5>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE6\nelse if (fragmentInputs.fClipDistance6>0.0)\n{discard;}\n#endif\n";
+    uE.d.IncludesShadersStoreWGSL[OE] || (uE.d.IncludesShadersStoreWGSL[OE] = pE);
+    const lE = {
+      name: OE,
+      shader: pE
     }
-
-    function Qk(kk, Rk, jk) {
-      for (; jk.length !== Rk;) {
-        const Rk = Yk(kk.lines[kk.index++]);
-        jk.push(...Rk)
-      }
+  },
+  54714: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => lE
+    });
+    var uE = XE(42905);
+    const OE = "clipPlaneFragmentDeclaration",
+      pE = "#ifdef CLIPPLANE\nvarying fClipDistance: f32;\n#endif\n#ifdef CLIPPLANE2\nvarying fClipDistance2: f32;\n#endif\n#ifdef CLIPPLANE3\nvarying fClipDistance3: f32;\n#endif\n#ifdef CLIPPLANE4\nvarying fClipDistance4: f32;\n#endif\n#ifdef CLIPPLANE5\nvarying fClipDistance5: f32;\n#endif\n#ifdef CLIPPLANE6\nvarying fClipDistance6: f32;\n#endif\n";
+    uE.d.IncludesShadersStoreWGSL[OE] || (uE.d.IncludesShadersStoreWGSL[OE] = pE);
+    const lE = {
+      name: OE,
+      shader: pE
     }
-
-    function wk(kk, Rk, jk) {
-      let Yk = 0,
-        Qk = 0,
-        wk = 0,
-        Tk = 0,
-        ck = 0,
-        yk = 0;
-      for (let rk = 0; rk < kk.numberOfHorizontalAngles - 1; rk++)
-        if (jk < kk.horizontalAngles[rk + 1] || rk === kk.numberOfHorizontalAngles - 2) {
-          Qk = rk, wk = kk.horizontalAngles[rk], Tk = kk.horizontalAngles[rk + 1];
-          break
-        } for (let rk = 0; rk < kk.numberOfVerticalAngles - 1; rk++)
-        if (Rk < kk.verticalAngles[rk + 1] || rk === kk.numberOfVerticalAngles - 2) {
-          Yk = rk, ck = kk.verticalAngles[rk], yk = kk.verticalAngles[rk + 1];
-          break
-        } const Uk = Tk - wk,
-        Ak = yk - ck;
-      if (0 === Ak) return 0;
-      const Ck = 0 === Uk ? 0 : (jk - wk) / Uk,
-        Ek = (Rk - ck) / Ak,
-        Gk = 0 === Uk ? Qk : Qk + 1,
-        Lk = (0, rk.l)(kk.candelaValues[Qk][Yk], kk.candelaValues[Gk][Yk], Ck),
-        Dk = (0, rk.l)(kk.candelaValues[Qk][Yk + 1], kk.candelaValues[Gk][Yk + 1], Ck);
-      return (0, rk.l)(Lk, Dk, Ek)
+  },
+  54727: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => lE
+    });
+    var uE = XE(42905);
+    const OE = "fogFragment",
+      pE = "#ifdef FOG\nvar fog: f32=CalcFogFactor();\n#ifdef PBR\nfog=toLinearSpace(fog);\n#endif\ncolor= vec4f(mix(uniforms.vFogColor,color.rgb,fog),color.a);\n#endif\n";
+    uE.d.IncludesShadersStoreWGSL[OE] || (uE.d.IncludesShadersStoreWGSL[OE] = pE);
+    const lE = {
+      name: OE,
+      shader: pE
     }
-    class Tk {
-      constructor() {
-        this.supportCascades = !1
-      }
-      loadCubeData() {
-        throw ".ies not supported in Cube."
-      }
-      loadData(kk, Rk, jk) {
-        const rk = function(kk) {
-          const Rk = {
-              lines: new TextDecoder("utf-8").decode(kk).split("\n"),
-              index: 0
-            },
-            jk = {
-              version: Rk.lines[0],
-              candelaValues: [],
-              horizontalAngles: [],
-              verticalAngles: [],
-              numberOfHorizontalAngles: 0,
-              numberOfVerticalAngles: 0
-            };
-          for (Rk.index = 1; Rk.lines.length > 0 && !Rk.lines[Rk.index].includes("TILT=");) Rk.index++;
-          Rk.lines[Rk.index].includes("INCLUDE"), Rk.index++;
-          const rk = Yk(Rk.lines[Rk.index++]);
-          jk.numberOfLights = rk[0], jk.lumensPerLamp = rk[1], jk.numberOfVerticalAngles = rk[3], jk.numberOfHorizontalAngles = rk[4], jk.photometricType = rk[5], jk.unitsType = rk[6], jk.width = rk[7], jk.length = rk[8], jk.height = rk[9], Rk.index++;
-          for (let Yk = 0; Yk < jk.numberOfHorizontalAngles; Yk++) jk.candelaValues[Yk] = [];
-          Qk(Rk, jk.numberOfVerticalAngles, jk.verticalAngles), Qk(Rk, jk.numberOfHorizontalAngles, jk.horizontalAngles);
-          for (let Yk = 0; Yk < jk.numberOfHorizontalAngles; Yk++) Qk(Rk, jk.numberOfVerticalAngles, jk.candelaValues[Yk]);
-          let Tk = -1;
-          for (let Yk = 0; Yk < jk.numberOfHorizontalAngles; Yk++)
-            for (let kk = 0; kk < jk.numberOfVerticalAngles; kk++) Tk = Math.max(Tk, jk.candelaValues[Yk][kk]);
-          if (Tk > 0)
-            for (let Yk = 0; Yk < jk.numberOfHorizontalAngles; Yk++)
-              for (let kk = 0; kk < jk.numberOfVerticalAngles; kk++) jk.candelaValues[Yk][kk] /= Tk;
-          const ck = 180,
-            yk = 360,
-            Uk = new Float32Array(64800),
-            Ak = jk.horizontalAngles[0],
-            Ck = jk.horizontalAngles[jk.numberOfHorizontalAngles - 1];
-          for (let Yk = 0; Yk < 64800; Yk++) {
-            let kk = Yk % yk;
-            const Rk = Math.floor(Yk / yk);
-            Ck - Ak !== 0 && (kk < Ak || kk >= Ck) && (kk %= 2 * Ck, kk > Ck && (kk = 2 * Ck - kk)), Uk[Rk + kk * ck] = wk(jk, Rk, kk)
-          }
-          return {
-            width: 180,
-            height: 1,
-            data: Uk
-          }
-        }(new Uint8Array(kk.buffer, kk.byteOffset, kk.byteLength));
-        jk(rk.width, rk.height, !!Rk.useMipMaps, !1, (() => {
-          const kk = Rk.YB();
-          Rk.type = 1, Rk.format = 6, Rk._gammaSpace = !1, kk._uploadDataToTextureDirectly(Rk, rk.data)
-        }))
-      }
+  },
+  54722: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => lE
+    });
+    var uE = XE(42905);
+    const OE = "fogFragmentDeclaration",
+      pE = "#ifdef FOG\n#define FOGMODE_NONE 0.\n#define FOGMODE_EXP 1.\n#define FOGMODE_EXP2 2.\n#define FOGMODE_LINEAR 3.\nconst E=2.71828;uniform vFogInfos: vec4f;uniform vFogColor: vec3f;varying vFogDistance: vec3f;fn CalcFogFactor()->f32\n{var fogCoeff: f32=1.0;var fogStart: f32=uniforms.vFogInfos.y;var fogEnd: f32=uniforms.vFogInfos.z;var fogDensity: f32=uniforms.vFogInfos.w;var fogDistance: f32=length(fragmentInputs.vFogDistance);if (FOGMODE_LINEAR==uniforms.vFogInfos.x)\n{fogCoeff=(fogEnd-fogDistance)/(fogEnd-fogStart);}\nelse if (FOGMODE_EXP==uniforms.vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDensity);}\nelse if (FOGMODE_EXP2==uniforms.vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDistance*fogDensity*fogDensity);}\nreturn clamp(fogCoeff,0.0,1.0);}\n#endif\n";
+    uE.d.IncludesShadersStoreWGSL[OE] || (uE.d.IncludesShadersStoreWGSL[OE] = pE);
+    const lE = {
+      name: OE,
+      shader: pE
+    }
+  },
+  54746: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      colorPixelShaderWGSL: () => IE
+    });
+    var uE = XE(42905),
+      OE = XE(54714),
+      pE = XE(54722),
+      lE = XE(54724),
+      UE = XE(54727);
+    const DE = "colorPixelShader",
+      qE = "#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\n#define VERTEXCOLOR\nvarying vColor: vec4f;\n#else\nuniform color: vec4f;\n#endif\n#include<clipPlaneFragmentDeclaration>\n#include<fogFragmentDeclaration>\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {\n#define CUSTOM_FRAGMENT_MAIN_BEGIN\n#include<clipPlaneFragment>\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nfragmentOutputs.color=input.vColor;\n#else\nfragmentOutputs.color=uniforms.color;\n#endif\n#include<fogFragment>(color,fragmentOutputs.color)\n#define CUSTOM_FRAGMENT_MAIN_END\n}";
+    uE.d.ShadersStoreWGSL[DE] || (uE.d.ShadersStoreWGSL[DE] = qE);
+    const CE = [OE.b, pE.c, lE.c, UE.e];
+    for (const cE of CE) uE.d.IncludesShadersStoreWGSL[cE.name] || (uE.d.IncludesShadersStoreWGSL[cE.name] = cE.shader);
+    const IE = {
+      name: DE,
+      shader: qE
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

@@ -1,174 +1,70 @@
 export const id = 202;
 export const ids = [202];
 export const modules = {
-  38775: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      compilePagePack: () => Uk,
-      prefetchCompiler: () => ck,
-      reconcileHint: () => yk
+  10266: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      GameDistributionSdkAdaptor: () => pE
     });
-    var rk = jk(10111),
-      Yk = jk(10144),
-      Qk = jk(5810),
-      wk = jk(10133),
-      Tk = jk(10138);
-
-    function ck() {
-      (0, rk.loadPageShaderPackCompiler)()
-    }
-    async function yk() {
-      const kk = await (0, rk.loadPageShaderPackCompiler)();
-      await (kk ? (0, Yk.reconcileStoredShaderPackHint)(kk) : (0, Yk.forgetShaderPackActiveHint)())
-    }
-    async function Uk(kk) {
-      var Rk;
-      const jk = await (0, rk.loadPageShaderPackCompiler)();
-      if (!jk) return {
-        status: "none"
-      };
-      const ck = await (0, Tk.withCurrentPreset)(kk, jk);
-      let yk = null;
-      const Uk = () => yk ??= jk.lN((0, Yk.storedShaderPackFiles)(ck), (0, Qk.shaderPackTextures)()),
-        Ak = await (0, wk.f)(ck, jk, Uk),
-        Ck = (0, Yk.storedPackOutcome)(Ak, jk);
-      if ("none" === Ck.kind || void 0 !== (null === (Rk = kk.validation) || void 0 === Rk ? void 0 : Rk.failedInGame)) return {
-        status: "none"
-      };
-      const Ek = Uk();
-      if ("blocked" === Ck.kind) return {
-        status: "blocked",
-        messageKey: Ck.messageKey,
-        variants: 0 === Ek.errors.length ? Ek.variants : null
-      };
-      if (Ek.errors.length > 0) return console.error("Shader pack failed to compile after passing validation", Ek.errors), {
-        status: "none"
-      };
-      const {
-        name: Gk,
-        keepCircleShadows: Lk
-      } = Ak.manifest, Dk = (0, Tk.shippedPresetOf)(Ak);
-      return {
-        status: "active",
-        pack: {
-          name: Gk,
-          variants: Ek.variants,
-          keepCircleShadows: !0 === Lk,
-          ...Dk && {
-            preset: Dk,
-            presetCopy: Ak
+    var uE = XE(1810),
+      OE = XE(1502);
+    class pE extends uE.b {
+      constructor(EE) {
+        super(), this.setOnEndCb = EE, this.name = "gamedistribution"
+      }
+      static async setup() {
+        let EE;
+        let mE;
+        return window.GD_OPTIONS = {
+          gameId: "b35b336d21654aa5a378480d13ed7225",
+          onEvent: XE => {
+            const uE = () => {
+              mE && (window.adCompleteSoResume(), mE = !1), EE && (EE(), EE = null)
+            };
+            switch (XE.name) {
+              case "SDK_GAME_START":
+                console.log("Gamedis SDK_GAME_START"), mE = !1, EE ? (EE(), EE = null, window.adCompleteSoResume()) : console.error("onEndCb is not defined during SDK_GAME_START for gamedis sdk. Probably means error happened before.");
+                break;
+              case "SDK_GAME_PAUSE":
+                console.log("Gamedis SDK_GAME_PAUSE"), window.adStartSoPause(null, {
+                  preventMovement: !0
+                }), mE = !0;
+                break;
+              case "SDK_ERROR":
+                console.error("Gamedis SDK_ERROR fired"), uE();
+                break;
+              case "SDK_GDPR_TRACKING":
+              case "SDK_GDPR_TARGETING":
+              default:
+                break;
+              case "AD_ERROR":
+                console.error("Gamedis AD_ERROR fired"), uE();
+                break;
+              case "AD_IS_ALREADY_RUNNING":
+                console.error("Gamedis AD_IS_ALREADY_RUNNING fired"), uE();
+                break;
+              case "DISPLAYAD_ERROR":
+                console.error("Gamedis DISPLAYAD_ERROR fired"), console.error(XE)
+            }
           }
-        }
+        }, await (0, OE.e)("https://html5.api.gamedistribution.com/main.min.js", {
+          id: "gamedistribution-jssdk"
+        }), new pE((mE => {
+          EE = mE
+        }))
       }
-    }
-  },
-  10133: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      b: () => Uk,
-      f: () => Ek,
-      j: () => Ak
-    });
-    var rk = jk(5727),
-      Yk = jk(10138),
-      Qk = jk(10144),
-      wk = jk(5810),
-      Tk = jk(798);
-    const ck = 100,
-      yk = ["Not implemented as constant expression", "invalid `switch` case selector value"];
-
-    function Uk(kk) {
-      var Rk;
-      const jk = null !== (Rk = kk.warnings) && void 0 !== Rk ? Rk : [],
-        rk = kk.errors.length > 0 && 0 === kk.moreErrors && kk.errors.every((kk => null !== kk.file && yk.some((Rk => kk.message.includes(Rk))) && jk.some((Rk => Rk.file === kk.file && Rk.line === kk.line))));
-      return rk ? {
-        forWarnings: rk,
-        errors: jk,
-        warnings: []
-      } : {
-        forWarnings: rk,
-        errors: kk.errors,
-        warnings: jk
+      playVideoAd(EE, mE) {
+        this.setOnEndCb(EE), console.log("Requesting gamedis preroll"), window.gdsdk.showAd()
       }
-    }
-
-    function Ak(kk, Rk, jk) {
-      let rk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Tk.F)();
-      return Ck(kk, kk.lN(Rk, (0, wk.shaderPackTextures)()), jk, rk)
-    }
-    async function Ck(kk, Rk, jk, Yk) {
-      if (Rk.errors.length > 0) return Gk(kk, Rk.errors, Rk);
-      const Qk = await
-      function(kk) {
-        return (0, Tk.d)(kk, "validate the shader pack")
-      }(Yk);
-      if (!Qk) return null;
-      if (void 0 !== jk && (0, rk.r)(jk)) return Gk(kk, [], Rk);
-      const wk = await async function(kk) {
-        try {
-          return await kk.requestDevice()
-        } catch (Rk) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", Rk), null
-        }
-      }(Qk);
-      if (!wk) return null;
-      let ck = !1;
-      wk.lost.then((() => {
-        ck = !0
-      }));
-      try {
-        const jk = await Promise.all(Rk.validationModules.map((Rk => async function(kk, Rk, jk) {
-          Rk.pushErrorScope("validation");
-          const rk = Rk.createShaderModule({
-              code: jk.code
-            }),
-            Yk = Rk.popErrorScope(),
-            {
-              messages: Qk
-            } = await rk.getCompilationInfo(),
-            wk = Qk.filter((kk => "error" === kk.type)).map((Rk => kk.mapValidationMessage(jk, Rk))),
-            Tk = await Yk;
-          Tk && 0 === wk.length && wk.push({
-            file: null,
-            line: 0,
-            message: Tk.message,
-            variants: [jk.key]
-          });
-          return wk
-        }(kk, wk, Rk))));
-        return ck ? null : Gk(kk, kk.qN(jk.flat()), Rk)
-      } catch (yk) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", yk), null
-      } finally {
-        wk.destroy()
+      willRequestBanner() {
+        return void 0 !== window.gdsdk.AdType.Display
       }
-    }
-    async function Ek(kk, Rk) {
-      var jk, rk;
-      let ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => Rk.lN((0, Qk.storedShaderPackFiles)(kk), (0, wk.shaderPackTextures)());
-      if (!(0, Qk.shaderPackNeedsCheck)(kk, Rk) || (0, Qk.isOtherApiVersion)(kk) || null !== (jk = kk.validation) && void 0 !== jk && jk.failedInGame) return kk;
-      const yk = await Ck(Rk, ck(), (0, Yk.shippedPresetOf)(kk), (0, Tk.F)());
-      if (!yk) return kk;
-      const Uk = !1 === (null === (rk = kk.validation) || void 0 === rk ? void 0 : rk.ok) && !kk.validation.fromRecheck,
-        Ak = {
-          ...kk,
-          validation: Uk ? yk : {
-            ...yk,
-            fromRecheck: !0
-          }
-        };
-      return await (0, Qk.replaceShaderPack)(kk, Ak, Rk) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), Ak
-    }
-
-    function Gk(kk, Rk, jk) {
-      return {
-        headerVersion: (0, Qk.pageShaderPackValidationVersion)(kk),
-        ok: 0 === Rk.length,
-        errors: Rk.slice(0, ck),
-        moreErrors: Math.max(0, Rk.length - ck),
-        offInStrict: jk.offInStrict,
-        warnings: jk.warnings
+      renderBanner(EE) {
+        console.log("Getting new gamedis banners"), this.willRequestBanner() ? (console.log("requesting gamedis banner into", document.getElementById(EE.divId)), console.log("Params to window.gdsdk.showAd", window.gdsdk.AdType.Display, EE.divId), window.gdsdk.showAd(window.gdsdk.AdType.Display, {
+          containerId: EE.divId
+        }).then((() => console.info("showAd(window.gdsdk.AdType.Display) resolved."))).catch((EE => console.info(EE)))) : console.error("window.gdsdk.AdType.Display is undefined")
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

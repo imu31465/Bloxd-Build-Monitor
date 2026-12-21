@@ -1,630 +1,630 @@
-export const id = 89;
-export const ids = [89, 357];
+export const id = 85;
+export const ids = [85, 343];
 export const modules = {
-  44292: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      iconPackKib: () => Ck,
-      loadIconPack: () => ck,
-      packedBlockTexture: () => Uk,
-      packedItemSprite: () => Ak
-    });
-    let rk = null,
-      Yk = null,
-      Qk = null;
-    const wk = new Map,
-      Tk = new Set;
+  44136: (EE, mE, XE) => {
+    var uE = {
+      "./Air Walk.png": 44144,
+      "./Antlers Bonus.png": 44151,
+      "./Arrow Damage Enchantment.png": 44155,
+      "./Arrow Speed Enchantment.png": 44159,
+      "./Attack Speed Enchantment.png": 44162,
+      "./Blindness.png": 44169,
+      "./Boating.png": 44178,
+      "./Bounciness.png": 44187,
+      "./Brain Rot.png": 44189,
+      "./Break Speed Enchantment.png": 44192,
+      "./Bunny Hop.png": 44194,
+      "./Critical Damage Enchantment.png": 44203,
+      "./Cross.png": 44205,
+      "./Damage Enchantment.png": 44207,
+      "./Damage Reduction.png": 44210,
+      "./Damage.png": 44213,
+      "./Digging Aura Enchantment.png": 44218,
+      "./Dotted Friendship.png": 44224,
+      "./Double Jump.png": 44228,
+      "./Double Poop.png": 44232,
+      "./Draugr Knight Head.png": 44237,
+      "./Draugr Warper Head.png": 44243,
+      "./Empty Hunger.png": 44251,
+      "./FallDamage.png": 44257,
+      "./Farming Aura Enchantment.png": 44261,
+      "./Farming Yield Enchantment.png": 44266,
+      "./Feather Falling.png": 44268,
+      "./Feed Aura.png": 44277,
+      "./Firecracker Boost Enchantment.png": 44281,
+      "./Firecracker Cooldown Enchantment.png": 44283,
+      "./Fist.png": 44289,
+      "./Friends.png": 44298,
+      "./Friendship.png": 44304,
+      "./Frozen.png": 44306,
+      "./Gliding Speed Enchantment.png": 44315,
+      "./Gliding.png": 44319,
+      "./Glowing.png": 44322,
+      "./Haste.png": 44325,
+      "./Healing Pulse.png": 44328,
+      "./Health Enchantment.png": 44333,
+      "./Health Regen Enchantment.png": 44341,
+      "./Health Regen.png": 44347,
+      "./Health.png": 44354,
+      "./HealthShield.png": 44359,
+      "./Heat Resistance.png": 44366,
+      "./Horizontal Knockback Enchantment.png": 44369,
+      "./Hunger.png": 44375,
+      "./Hydrated.png": 44381,
+      "./Invisible.png": 44385,
+      "./Irradiated.png": 44391,
+      "./Jump Boost.png": 44400,
+      "./Knockback Resist Enchantment.png": 44407,
+      "./Lifesteal.png": 44411,
+      "./Lumber Aura Enchantment.png": 44418,
+      "./Magma Golem Head.png": 44422,
+      "./Max Health.png": 44425,
+      "./Mining Aura Enchantment.png": 44430,
+      "./Mining Yield Enchantment.png": 44434,
+      "./Mining Yield.png": 44440,
+      "./Mob Slayer.png": 44449,
+      "./Mob Yield.png": 44456,
+      "./Momentum Enchantment.png": 44462,
+      "./Mystery Fish.png": 44465,
+      "./Night Vision.png": 44474,
+      "./Obsidian Boating.png": 44482,
+      "./Pack Leader.png": 44491,
+      "./Pickpocketer.png": 44498,
+      "./Pixelated Heart.png": 44507,
+      "./Poison Claws.png": 44515,
+      "./Poisoned.png": 44517,
+      "./Poopy.png": 44525,
+      "./Protection Enchantment.png": 44527,
+      "./Question Mark.png": 44534,
+      "./Quick Charge Enchantment.png": 44540,
+      "./Rainbow Wool.png": 44542,
+      "./Rested Aura.png": 44551,
+      "./Rested Damage.png": 44557,
+      "./Rested Farming Yield.png": 44564,
+      "./Rested Haste.png": 44568,
+      "./Rested Speed.png": 44574,
+      "./Riding Speed.png": 44576,
+      "./Riding.png": 44579,
+      "./Self Yield.png": 44585,
+      "./Slowness.png": 44587,
+      "./Speed.png": 44590,
+      "./Stomp Damage Enchantment.png": 44594,
+      "./Thief.png": 44602,
+      "./Thorns.png": 44608,
+      "./Trader Black.png": 44611,
+      "./Trader Blue.png": 44614,
+      "./Trader Piggy.png": 44622,
+      "./Vertical Knockback Enchantment.png": 44625,
+      "./VoidJump.png": 44631,
+      "./Wall Climbing.png": 44634,
+      "./Weakness.png": 44642,
+      "./X-Ray Vision.png": 44646
+    };
 
-    function ck() {
-      const kk = "static/media/iconpack.d2e34e1b24e7103e.bin";
-      return Qk ??= (async () => {
-        const Rk = await fetch(`${jk.p}${kk}`, {
+    function OE(EE) {
+      var mE = pE(EE);
+      return XE(mE)
+    }
+
+    function pE(EE) {
+      if (!XE.o(uE, EE)) {
+        var mE = new Error("Cannot find module '" + EE + "'");
+        throw mE.code = "MODULE_NOT_FOUND", mE
+      }
+      return uE[EE]
+    }
+    OE.keys = function() {
+      return Object.keys(uE)
+    }, OE.resolve = pE, EE.exports = OE, OE.id = 44136
+  },
+  44659: (EE, mE, XE) => {
+    var uE = {
+      "./arrow.png": 44667,
+      "./bubble.png": 44670,
+      "./critical_hit.png": 44673,
+      "./drift.png": 44676,
+      "./effect_5.png": 44679,
+      "./fishingFishSilhouette.png": 44686,
+      "./generic_2.png": 44691,
+      "./glint.png": 44698,
+      "./heart.png": 44707,
+      "./pixel_puff_6.png": 44712,
+      "./scary_face.png": 44716,
+      "./snowflake.png": 44721,
+      "./soul_0.png": 44728,
+      "./square_particle.png": 44737,
+      "./z-particle.png": 44742
+    };
+
+    function OE(EE) {
+      var mE = pE(EE);
+      return XE(mE)
+    }
+
+    function pE(EE) {
+      if (!XE.o(uE, EE)) {
+        var mE = new Error("Cannot find module '" + EE + "'");
+        throw mE.code = "MODULE_NOT_FOUND", mE
+      }
+      return uE[EE]
+    }
+    OE.keys = function() {
+      return Object.keys(uE)
+    }, OE.resolve = pE, EE.exports = OE, OE.id = 44659
+  },
+  43925: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      iconPackKib: () => cE,
+      loadIconPack: () => DE,
+      packedBlockTexture: () => CE,
+      packedItemSprite: () => IE
+    });
+    let uE = null,
+      OE = null,
+      pE = null;
+    const lE = new Map,
+      UE = new Set;
+
+    function DE() {
+      const EE = "static/media/iconpack.d2e34e1b24e7103e.bin";
+      return pE ??= (async () => {
+        const mE = await fetch(`${XE.p}${EE}`, {
           priority: "low"
         });
-        if (!Rk.ok) throw new Error(`HTTP ${Rk.status}`);
-        const Qk = await Rk.blob(),
-          wk = new DataView(await Qk.slice(0, 4).arrayBuffer()).getUint32(0, !0),
-          Tk = JSON.parse(await Qk.slice(4, 4 + wk).text());
-        let ck = 4 + wk;
-        const yk = kk => {
-            const Rk = new Map;
-            for (const [jk, rk] of kk) Rk.set(jk, {
-              start: ck,
-              end: ck + rk
-            }), ck += rk;
-            return Rk
+        if (!mE.ok) throw new Error(`HTTP ${mE.status}`);
+        const pE = await mE.blob(),
+          lE = new DataView(await pE.slice(0, 4).arrayBuffer()).getUint32(0, !0),
+          UE = JSON.parse(await pE.slice(4, 4 + lE).text());
+        let DE = 4 + lE;
+        const qE = EE => {
+            const mE = new Map;
+            for (const [XE, uE] of EE) mE.set(XE, {
+              start: DE,
+              end: DE + uE
+            }), DE += uE;
+            return mE
           },
-          Uk = yk(Tk.blocks),
-          Ak = yk(Tk.items);
-        if (ck !== Qk.size) throw new Error(`its header lists ${ck} bytes of its ${Qk.size}`);
-        return rk = Qk, Yk = {
-          blocks: Uk,
-          items: Ak
+          CE = qE(UE.blocks),
+          IE = qE(UE.items);
+        if (DE !== pE.size) throw new Error(`its header lists ${DE} bytes of its ${pE.size}`);
+        return uE = pE, OE = {
+          blocks: CE,
+          items: IE
         }, !0
-      })().catch((kk => (Qk = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", kk), !1))), Qk
+      })().catch((EE => (pE = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", EE), !1))), pE
     }
 
-    function yk(kk, Rk, jk) {
-      if (null === jk) return null;
-      const Qk = `${kk}/${Rk}`;
-      if (null === rk || null === Yk) return Tk.add(Qk), jk;
-      const ck = wk.get(Qk);
-      if (void 0 !== ck) return ck;
-      const yk = Yk[kk].get(Rk);
-      if (void 0 === yk || Tk.has(Qk)) return jk;
-      const Uk = URL.createObjectURL(rk.slice(yk.start, yk.end, "image/png"));
-      return wk.set(Qk, Uk), Uk
+    function qE(EE, mE, XE) {
+      if (null === XE) return null;
+      const pE = `${EE}/${mE}`;
+      if (null === uE || null === OE) return UE.add(pE), XE;
+      const DE = lE.get(pE);
+      if (void 0 !== DE) return DE;
+      const qE = OE[EE].get(mE);
+      if (void 0 === qE || UE.has(pE)) return XE;
+      const CE = URL.createObjectURL(uE.slice(qE.start, qE.end, "image/png"));
+      return lE.set(pE, CE), CE
     }
 
-    function Uk(kk, Rk) {
-      return yk("blocks", kk, Rk)
+    function CE(EE, mE) {
+      return qE("blocks", EE, mE)
     }
 
-    function Ak(kk, Rk) {
-      return yk("items", kk, Rk)
+    function IE(EE, mE) {
+      return qE("items", EE, mE)
     }
 
-    function Ck() {
-      return null === rk ? 0 : Math.round(rk.size / 1024)
+    function cE() {
+      return null === uE ? 0 : Math.round(uE.size / 1024)
     }
   },
-  45700: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      blockTextureUrl: () => Gk,
-      followBundledTextures: () => Tk,
-      ingameIconUrl: () => Ck,
-      itemSpriteUrl: () => Ak,
-      notFoundUrl: () => Ek,
-      particleUrl: () => Lk
+  44127: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      blockTextureUrl: () => ME,
+      followBundledTextures: () => UE,
+      ingameIconUrl: () => cE,
+      itemSpriteUrl: () => IE,
+      notFoundUrl: () => LE,
+      particleUrl: () => eE
     });
-    var rk = jk(41544),
-      Yk = jk(2617),
-      Qk = jk(3031),
-      wk = jk(6184);
+    var uE = XE(41255),
+      OE = XE(2642),
+      pE = XE(2996),
+      lE = XE(6202);
 
-    function Tk() {
-      (0, Qk.t)((() => {
-        (0, Yk.d)()
+    function UE() {
+      (0, pE.k)((() => {
+        (0, OE.d)()
       }))
     }
 
-    function ck(kk, Rk) {
-      const jk = (0, Qk.p)();
-      if (null === jk) return null;
+    function DE(EE, mE) {
+      const XE = (0, pE.j)();
+      if (null === XE) return null;
       try {
-        return jk.getDefaultTexture(kk, Rk).url
+        return XE.getDefaultTexture(EE, mE).url
       } catch {
         return null
       }
     }
-    var yk = jk(44292);
+    var qE = XE(43925);
 
-    function Uk(kk, Rk) {
-      return `${jk.p}${kk}${encodeURIComponent(Rk)}.png`
+    function CE(EE, mE) {
+      return `${XE.p}${EE}${encodeURIComponent(mE)}.png`
     }
 
-    function Ak(kk) {
-      var Rk;
-      const jk = "static/items/3087cc57f016910f/";
-      return (0, rk.d)(kk) ? null !== (Rk = function(kk) {
-        return ck(kk, wk.d.ITEM)
-      }(kk)) && void 0 !== Rk ? Rk : (0, yk.packedItemSprite)(kk, Uk(jk, kk)) : null
+    function IE(EE) {
+      var mE;
+      const XE = "static/items/3087cc57f016910f/";
+      return (0, uE.e)(EE) ? null !== (mE = function(EE) {
+        return DE(EE, lE.g.ITEM)
+      }(EE)) && void 0 !== mE ? mE : (0, qE.packedItemSprite)(EE, CE(XE, EE)) : null
     }
 
-    function Ck(kk) {
+    function cE(EE) {
       try {
-        return jk(45706)(`./${kk}.png`)
+        return XE(44136)(`./${EE}.png`)
       } catch {
         return null
       }
     }
 
-    function Ek() {
-      return jk(46240)
+    function LE() {
+      return XE(44654)
     }
 
-    function Gk(kk) {
-      var Rk;
-      const jk = "static/blocks/ebe42cb89e3e31a2/";
-      return kk.includes("[") ? null : null !== (Rk = function(kk) {
-        return ck(kk, wk.d.BLOCK)
-      }(kk)) && void 0 !== Rk ? Rk : (0, yk.packedBlockTexture)(kk, Uk(jk, kk))
+    function ME(EE) {
+      var mE;
+      const XE = "static/blocks/ebe42cb89e3e31a2/";
+      return EE.includes("[") ? null : null !== (mE = function(EE) {
+        return DE(EE, lE.g.BLOCK)
+      }(EE)) && void 0 !== mE ? mE : (0, qE.packedBlockTexture)(EE, CE(XE, EE))
     }
 
-    function Lk(kk) {
+    function eE(EE) {
       try {
-        return jk(46246)(`./${kk}.png`)
+        return XE(44659)(`./${EE}.png`)
       } catch {
         return null
       }
     }
   },
-  45706: (kk, Rk, jk) => {
-    var rk = {
-      "./Air Walk.png": 45714,
-      "./Antlers Bonus.png": 45723,
-      "./Arrow Damage Enchantment.png": 45727,
-      "./Arrow Speed Enchantment.png": 45729,
-      "./Attack Speed Enchantment.png": 45735,
-      "./Blindness.png": 45743,
-      "./Boating.png": 45748,
-      "./Bounciness.png": 45756,
-      "./Brain Rot.png": 45758,
-      "./Break Speed Enchantment.png": 45763,
-      "./Bunny Hop.png": 45772,
-      "./Critical Damage Enchantment.png": 45775,
-      "./Cross.png": 45782,
-      "./Damage Enchantment.png": 45791,
-      "./Damage Reduction.png": 45793,
-      "./Damage.png": 45801,
-      "./Digging Aura Enchantment.png": 45804,
-      "./Dotted Friendship.png": 45810,
-      "./Double Jump.png": 45817,
-      "./Double Poop.png": 45825,
-      "./Draugr Knight Head.png": 45830,
-      "./Draugr Warper Head.png": 45838,
-      "./Empty Hunger.png": 45845,
-      "./FallDamage.png": 45850,
-      "./Farming Aura Enchantment.png": 45855,
-      "./Farming Yield Enchantment.png": 45857,
-      "./Feather Falling.png": 45861,
-      "./Feed Aura.png": 45863,
-      "./Firecracker Boost Enchantment.png": 45870,
-      "./Firecracker Cooldown Enchantment.png": 45873,
-      "./Fist.png": 45881,
-      "./Friends.png": 45883,
-      "./Friendship.png": 45890,
-      "./Frozen.png": 45894,
-      "./Gliding Speed Enchantment.png": 45897,
-      "./Gliding.png": 45902,
-      "./Glowing.png": 45910,
-      "./Haste.png": 45917,
-      "./Healing Pulse.png": 45921,
-      "./Health Enchantment.png": 45927,
-      "./Health Regen Enchantment.png": 45935,
-      "./Health Regen.png": 45939,
-      "./Health.png": 45942,
-      "./HealthShield.png": 45948,
-      "./Heat Resistance.png": 45952,
-      "./Horizontal Knockback Enchantment.png": 45959,
-      "./Hunger.png": 45962,
-      "./Hydrated.png": 45970,
-      "./Invisible.png": 45975,
-      "./Irradiated.png": 45977,
-      "./Jump Boost.png": 45985,
-      "./Knockback Resist Enchantment.png": 45988,
-      "./Lifesteal.png": 45991,
-      "./Lumber Aura Enchantment.png": 45996,
-      "./Magma Golem Head.png": 46004,
-      "./Max Health.png": 46006,
-      "./Mining Aura Enchantment.png": 46013,
-      "./Mining Yield Enchantment.png": 46018,
-      "./Mining Yield.png": 46025,
-      "./Mob Slayer.png": 46027,
-      "./Mob Yield.png": 46034,
-      "./Momentum Enchantment.png": 46037,
-      "./Mystery Fish.png": 46045,
-      "./Night Vision.png": 46047,
-      "./Obsidian Boating.png": 46051,
-      "./Pack Leader.png": 46058,
-      "./Pickpocketer.png": 46066,
-      "./Pixelated Heart.png": 46074,
-      "./Poison Claws.png": 46083,
-      "./Poisoned.png": 46092,
-      "./Poopy.png": 46095,
-      "./Protection Enchantment.png": 46098,
-      "./Question Mark.png": 46105,
-      "./Quick Charge Enchantment.png": 46109,
-      "./Rainbow Wool.png": 46112,
-      "./Rested Aura.png": 46121,
-      "./Rested Damage.png": 46126,
-      "./Rested Farming Yield.png": 46131,
-      "./Rested Haste.png": 46139,
-      "./Rested Speed.png": 46148,
-      "./Riding Speed.png": 46150,
-      "./Riding.png": 46152,
-      "./Self Yield.png": 46158,
-      "./Slowness.png": 46161,
-      "./Speed.png": 46164,
-      "./Stomp Damage Enchantment.png": 46172,
-      "./Thief.png": 46179,
-      "./Thorns.png": 46187,
-      "./Trader Black.png": 46196,
-      "./Trader Blue.png": 46202,
-      "./Trader Piggy.png": 46204,
-      "./Vertical Knockback Enchantment.png": 46212,
-      "./VoidJump.png": 46221,
-      "./Wall Climbing.png": 46226,
-      "./Weakness.png": 46232,
-      "./X-Ray Vision.png": 46235
-    };
-
-    function Yk(kk) {
-      var Rk = Qk(kk);
-      return jk(Rk)
-    }
-
-    function Qk(kk) {
-      if (!jk.o(rk, kk)) {
-        var Rk = new Error("Cannot find module '" + kk + "'");
-        throw Rk.code = "MODULE_NOT_FOUND", Rk
-      }
-      return rk[kk]
-    }
-    Yk.keys = function() {
-      return Object.keys(rk)
-    }, Yk.resolve = Qk, kk.exports = Yk, Yk.id = 45706
-  },
-  46246: (kk, Rk, jk) => {
-    var rk = {
-      "./arrow.png": 46250,
-      "./bubble.png": 46254,
-      "./critical_hit.png": 46256,
-      "./drift.png": 46261,
-      "./effect_5.png": 46265,
-      "./fishingFishSilhouette.png": 46267,
-      "./generic_2.png": 46275,
-      "./glint.png": 46281,
-      "./heart.png": 46290,
-      "./pixel_puff_6.png": 46292,
-      "./scary_face.png": 46298,
-      "./snowflake.png": 46300,
-      "./soul_0.png": 46302,
-      "./square_particle.png": 46307,
-      "./z-particle.png": 46314
-    };
-
-    function Yk(kk) {
-      var Rk = Qk(kk);
-      return jk(Rk)
-    }
-
-    function Qk(kk) {
-      if (!jk.o(rk, kk)) {
-        var Rk = new Error("Cannot find module '" + kk + "'");
-        throw Rk.code = "MODULE_NOT_FOUND", Rk
-      }
-      return rk[kk]
-    }
-    Yk.keys = function() {
-      return Object.keys(rk)
-    }, Yk.resolve = Qk, kk.exports = Yk, Yk.id = 46246
-  },
-  45714: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Air Walk.550feb574b0c57b1066d.png"
-  },
-  45723: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Antlers Bonus.d20354fe227ace54a650.png"
-  },
-  45727: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Arrow Damage Enchantment.60d80fa6d2105c83ecf9.png"
-  },
-  45729: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Arrow Speed Enchantment.92f45068bd17d5c115fa.png"
-  },
-  45735: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Attack Speed Enchantment.4516cbbd641b12538dd6.png"
-  },
-  45743: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Blindness.edd267f2a314651c7a3a.png"
-  },
-  45748: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Boating.239280fa7d4f9d416cc1.png"
-  },
-  45756: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Bounciness.5ed861e592682c9790c3.png"
-  },
-  45758: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Brain Rot.e808bf985c93f347827b.png"
-  },
-  45763: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Break Speed Enchantment.0be5f4506d0e55985ff7.png"
+  44144: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Air Walk.550feb574b0c57b1066d.png"
   },
-  45772: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Bunny Hop.53fd14a37006962c7a02.png"
+  44151: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Antlers Bonus.d20354fe227ace54a650.png"
   },
-  45775: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Critical Damage Enchantment.f4959f22b41d48786b52.png"
+  44155: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Arrow Damage Enchantment.60d80fa6d2105c83ecf9.png"
   },
-  45782: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Cross.895f1f5171aa98ed7656.png"
+  44159: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Arrow Speed Enchantment.92f45068bd17d5c115fa.png"
   },
-  45791: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Damage Enchantment.a997683423a180ae8dc5.png"
+  44162: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Attack Speed Enchantment.4516cbbd641b12538dd6.png"
   },
-  45793: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Damage Reduction.fdbbf84ca4b04f307011.png"
+  44169: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Blindness.edd267f2a314651c7a3a.png"
   },
-  45801: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Damage.5edf768f57c9823c01b7.png"
+  44178: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Boating.239280fa7d4f9d416cc1.png"
   },
-  45804: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Digging Aura Enchantment.f2c32b1eea67ca29484a.png"
+  44187: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Bounciness.5ed861e592682c9790c3.png"
   },
-  45810: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Dotted Friendship.70a85d66cd72a860aa11.png"
+  44189: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Brain Rot.e808bf985c93f347827b.png"
   },
-  45817: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Double Jump.76e9fdd557728ed63fd9.png"
+  44192: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Break Speed Enchantment.0be5f4506d0e55985ff7.png"
   },
-  45825: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Double Poop.258b70e2a2b25de790aa.png"
+  44194: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Bunny Hop.53fd14a37006962c7a02.png"
   },
-  45830: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Draugr Knight Head.2641191943e1366ee4e5.png"
+  44203: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Critical Damage Enchantment.f4959f22b41d48786b52.png"
   },
-  45838: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Draugr Warper Head.1752981f98e52c3d6575.png"
+  44205: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Cross.895f1f5171aa98ed7656.png"
   },
-  45845: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Empty Hunger.6214e340b2dcc2477290.png"
+  44207: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Damage Enchantment.a997683423a180ae8dc5.png"
   },
-  45850: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/FallDamage.955f91b22d5d0bb98f74.png"
+  44210: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Damage Reduction.fdbbf84ca4b04f307011.png"
   },
-  45855: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Farming Aura Enchantment.ff9393e619e7aff7be5d.png"
+  44213: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Damage.5edf768f57c9823c01b7.png"
   },
-  45857: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Farming Yield Enchantment.6e5498b2f625c337751a.png"
+  44218: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Digging Aura Enchantment.f2c32b1eea67ca29484a.png"
   },
-  45861: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Feather Falling.f111d0dd95648157d19c.png"
+  44224: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Dotted Friendship.70a85d66cd72a860aa11.png"
   },
-  45863: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Feed Aura.b1729965a912206f1c9c.png"
+  44228: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Double Jump.76e9fdd557728ed63fd9.png"
   },
-  45870: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Firecracker Boost Enchantment.1b191a71953b48f5278c.png"
+  44232: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Double Poop.258b70e2a2b25de790aa.png"
   },
-  45873: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Firecracker Cooldown Enchantment.d6783c7e4b6d6e854ae9.png"
+  44237: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Draugr Knight Head.2641191943e1366ee4e5.png"
   },
-  45881: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Fist.3f0a4cf0dd50a037aa44.png"
+  44243: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Draugr Warper Head.1752981f98e52c3d6575.png"
   },
-  45883: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Friends.200ac187e210aa5b0bd1.png"
+  44251: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Empty Hunger.6214e340b2dcc2477290.png"
   },
-  45890: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Friendship.52c43bf51d729a07c65a.png"
+  44257: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/FallDamage.955f91b22d5d0bb98f74.png"
   },
-  45894: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Frozen.83e94281a770969902d6.png"
+  44261: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Farming Aura Enchantment.ff9393e619e7aff7be5d.png"
   },
-  45897: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Gliding Speed Enchantment.1e0eb8fe31980d26b33a.png"
+  44266: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Farming Yield Enchantment.6e5498b2f625c337751a.png"
   },
-  45902: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Gliding.4fd01858ea61b5229451.png"
+  44268: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Feather Falling.f111d0dd95648157d19c.png"
   },
-  45910: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Glowing.b7249a4b1bbc31a99a8c.png"
+  44277: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Feed Aura.b1729965a912206f1c9c.png"
   },
-  45917: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Haste.205c848b0798acf1b67b.png"
+  44281: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Firecracker Boost Enchantment.1b191a71953b48f5278c.png"
   },
-  45921: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Healing Pulse.04c584a6ec7fd91c9bb1.png"
+  44283: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Firecracker Cooldown Enchantment.d6783c7e4b6d6e854ae9.png"
   },
-  45927: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Health Enchantment.ae4eebca87d7ad0d6dfa.png"
+  44289: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Fist.3f0a4cf0dd50a037aa44.png"
   },
-  45935: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Health Regen Enchantment.74f637edccd03a30df6a.png"
+  44298: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Friends.200ac187e210aa5b0bd1.png"
   },
-  45939: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Health Regen.04c584a6ec7fd91c9bb1.png"
+  44304: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Friendship.52c43bf51d729a07c65a.png"
   },
-  45942: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Health.cfa3a685af898f2c717f.png"
+  44306: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Frozen.83e94281a770969902d6.png"
   },
-  45948: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/HealthShield.c30608f8335b027ed219.png"
+  44315: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Gliding Speed Enchantment.1e0eb8fe31980d26b33a.png"
   },
-  45952: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Heat Resistance.cb2e5a2b1509726c6a39.png"
+  44319: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Gliding.4fd01858ea61b5229451.png"
   },
-  45959: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Horizontal Knockback Enchantment.cc7b6bf291e3785cd1ed.png"
+  44322: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Glowing.b7249a4b1bbc31a99a8c.png"
   },
-  45962: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Hunger.4cafabb66831618423a1.png"
+  44325: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Haste.205c848b0798acf1b67b.png"
   },
-  45970: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Hydrated.3d7c4351a4ce829a6a4f.png"
+  44328: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Healing Pulse.04c584a6ec7fd91c9bb1.png"
   },
-  45975: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Invisible.5ac436c34320f5cdf3c9.png"
+  44333: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Health Enchantment.ae4eebca87d7ad0d6dfa.png"
   },
-  45977: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Irradiated.730dcc3697877f63d0a3.png"
+  44341: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Health Regen Enchantment.74f637edccd03a30df6a.png"
   },
-  45985: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Jump Boost.cf4fa5b773fadddbd26f.png"
+  44347: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Health Regen.04c584a6ec7fd91c9bb1.png"
   },
-  45988: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Knockback Resist Enchantment.ccb0ea3ed38c02c191f3.png"
+  44354: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Health.cfa3a685af898f2c717f.png"
   },
-  45991: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Lifesteal.f4fd17f147ddc53867c1.png"
+  44359: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/HealthShield.c30608f8335b027ed219.png"
   },
-  45996: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Lumber Aura Enchantment.6f7a9a2c2777625f6928.png"
+  44366: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Heat Resistance.cb2e5a2b1509726c6a39.png"
   },
-  46004: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Magma Golem Head.1734c2842e8cd4c6ee67.png"
+  44369: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Horizontal Knockback Enchantment.cc7b6bf291e3785cd1ed.png"
   },
-  46006: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Max Health.ea03a9596b884a00e4bd.png"
+  44375: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Hunger.4cafabb66831618423a1.png"
   },
-  46013: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Mining Aura Enchantment.bedc28cf636e6a310953.png"
+  44381: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Hydrated.3d7c4351a4ce829a6a4f.png"
   },
-  46018: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Mining Yield Enchantment.bb1a5afdce1ff7e6651a.png"
+  44385: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Invisible.5ac436c34320f5cdf3c9.png"
   },
-  46025: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Mining Yield.bb1a5afdce1ff7e6651a.png"
+  44391: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Irradiated.730dcc3697877f63d0a3.png"
   },
-  46027: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Mob Slayer.18771a2f81150e240788.png"
+  44400: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Jump Boost.cf4fa5b773fadddbd26f.png"
   },
-  46034: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Mob Yield.09a9dd5f676e7da4dc89.png"
+  44407: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Knockback Resist Enchantment.ccb0ea3ed38c02c191f3.png"
   },
-  46037: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Momentum Enchantment.31e6209b4886925f5037.png"
+  44411: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Lifesteal.f4fd17f147ddc53867c1.png"
   },
-  46045: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Mystery Fish.94e499ddfeed1d82b470.png"
+  44418: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Lumber Aura Enchantment.6f7a9a2c2777625f6928.png"
   },
-  46047: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Night Vision.87d04612426328963c01.png"
+  44422: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Magma Golem Head.1734c2842e8cd4c6ee67.png"
   },
-  46051: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Obsidian Boating.1eaf502e4a8bd95edb7c.png"
+  44425: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Max Health.ea03a9596b884a00e4bd.png"
   },
-  46058: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Pack Leader.cf0973d1d9a032cafca3.png"
+  44430: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Mining Aura Enchantment.bedc28cf636e6a310953.png"
   },
-  46066: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Pickpocketer.33ad49b78ba0f52e6863.png"
+  44434: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Mining Yield Enchantment.bb1a5afdce1ff7e6651a.png"
   },
-  46074: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Pixelated Heart.f8050bc55b1a60ff519e.png"
+  44440: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Mining Yield.bb1a5afdce1ff7e6651a.png"
   },
-  46083: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Poison Claws.5bcab630c82c57276c74.png"
+  44449: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Mob Slayer.18771a2f81150e240788.png"
   },
-  46092: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Poisoned.99dd6b76273278f4f61e.png"
+  44456: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Mob Yield.09a9dd5f676e7da4dc89.png"
   },
-  46095: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Poopy.4110620c7b5fcbeb321c.png"
+  44462: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Momentum Enchantment.31e6209b4886925f5037.png"
   },
-  46098: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Protection Enchantment.8fe12f5d7c6926a6a2df.png"
+  44465: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Mystery Fish.94e499ddfeed1d82b470.png"
   },
-  46105: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Question Mark.029fa6a29c3200287f61.png"
+  44474: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Night Vision.87d04612426328963c01.png"
   },
-  46109: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Quick Charge Enchantment.95a9a0260b2c8e5817df.png"
+  44482: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Obsidian Boating.1eaf502e4a8bd95edb7c.png"
   },
-  46112: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Rainbow Wool.d428fbfaaa4e4bc5270a.png"
+  44491: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Pack Leader.cf0973d1d9a032cafca3.png"
   },
-  46121: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Rested Aura.be920aee50ba66b6f61b.png"
+  44498: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Pickpocketer.33ad49b78ba0f52e6863.png"
   },
-  46126: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Rested Damage.44a0d79b8f277cd5be20.png"
+  44507: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Pixelated Heart.f8050bc55b1a60ff519e.png"
   },
-  46131: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Rested Farming Yield.2d375b3c962829564e88.png"
+  44515: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Poison Claws.5bcab630c82c57276c74.png"
   },
-  46139: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Rested Haste.3e768908f57bbf567993.png"
+  44517: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Poisoned.99dd6b76273278f4f61e.png"
   },
-  46148: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Rested Speed.98ae08f7e365812506b0.png"
+  44525: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Poopy.4110620c7b5fcbeb321c.png"
   },
-  46150: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Riding Speed.00fca2421d140ff4146e.png"
+  44527: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Protection Enchantment.8fe12f5d7c6926a6a2df.png"
   },
-  46152: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Riding.4e1c3c296ffec6cda94f.png"
+  44534: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Question Mark.029fa6a29c3200287f61.png"
   },
-  46158: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Self Yield.edb63094d10ccfd450a2.png"
+  44540: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Quick Charge Enchantment.95a9a0260b2c8e5817df.png"
   },
-  46161: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Slowness.0d456812d4290180d6d3.png"
+  44542: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Rainbow Wool.d428fbfaaa4e4bc5270a.png"
   },
-  46164: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Speed.a6a755966a05dfbdd49b.png"
+  44551: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Rested Aura.be920aee50ba66b6f61b.png"
   },
-  46172: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Stomp Damage Enchantment.a902b51f29b3383b6a3b.png"
+  44557: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Rested Damage.44a0d79b8f277cd5be20.png"
   },
-  46179: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Thief.c608f1b1a94e2bfe6026.png"
+  44564: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Rested Farming Yield.2d375b3c962829564e88.png"
   },
-  46187: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Thorns.95905a8c472f77dad6c9.png"
+  44568: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Rested Haste.3e768908f57bbf567993.png"
   },
-  46196: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Trader Black.05eae9921339e319fe8c.png"
+  44574: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Rested Speed.98ae08f7e365812506b0.png"
   },
-  46202: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Trader Blue.fad0d45789e0f36926af.png"
+  44576: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Riding Speed.00fca2421d140ff4146e.png"
   },
-  46204: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Trader Piggy.d2b90ae063e91d2f7649.png"
+  44579: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Riding.4e1c3c296ffec6cda94f.png"
   },
-  46212: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Vertical Knockback Enchantment.a2c31475d0871a616460.png"
+  44585: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Self Yield.edb63094d10ccfd450a2.png"
   },
-  46221: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/VoidJump.f8c253294acf34dd1a82.png"
+  44587: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Slowness.0d456812d4290180d6d3.png"
   },
-  46226: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Wall Climbing.6729badd0cee7f131293.png"
+  44590: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Speed.a6a755966a05dfbdd49b.png"
   },
-  46232: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Weakness.234bdb740d34da3f932f.png"
+  44594: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Stomp Damage Enchantment.a902b51f29b3383b6a3b.png"
   },
-  46235: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/X-Ray Vision.4b90a144f53e8d21c74a.png"
+  44602: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Thief.c608f1b1a94e2bfe6026.png"
   },
-  46250: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/arrow.ffce0168131507e37783.png"
+  44608: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Thorns.95905a8c472f77dad6c9.png"
   },
-  46254: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/bubble.a0edea14e8be26e3947a.png"
+  44611: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Trader Black.05eae9921339e319fe8c.png"
   },
-  46256: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/critical_hit.f394a2f1eaca8443c07b.png"
+  44614: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Trader Blue.fad0d45789e0f36926af.png"
   },
-  46261: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/drift.400e35d1039dd77946d5.png"
+  44622: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Trader Piggy.d2b90ae063e91d2f7649.png"
   },
-  46265: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/effect_5.6b1b1cd3befeee44b56b.png"
+  44625: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Vertical Knockback Enchantment.a2c31475d0871a616460.png"
   },
-  46267: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/fishingFishSilhouette.3664653c612c6ec59331.png"
+  44631: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/VoidJump.f8c253294acf34dd1a82.png"
   },
-  46275: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/generic_2.af3899f6d4599c1123b1.png"
+  44634: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Wall Climbing.6729badd0cee7f131293.png"
   },
-  46281: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/glint.2bf5fd952ada4f09d258.png"
+  44642: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Weakness.234bdb740d34da3f932f.png"
   },
-  46290: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/heart.8bcd1acb52c8b040b6d7.png"
+  44646: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/X-Ray Vision.4b90a144f53e8d21c74a.png"
   },
-  46292: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/pixel_puff_6.d3896722908e12e7b962.png"
+  44667: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/arrow.ffce0168131507e37783.png"
   },
-  46298: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/scary_face.da8edc3f0050e2ac9f24.png"
+  44670: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/bubble.a0edea14e8be26e3947a.png"
   },
-  46300: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/snowflake.6d4bc536d69f3cda392a.png"
+  44673: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/critical_hit.f394a2f1eaca8443c07b.png"
   },
-  46302: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/soul_0.e9e43a364bd6cafde7a8.png"
+  44676: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/drift.400e35d1039dd77946d5.png"
   },
-  46307: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/square_particle.a87e53ddb61836a91c95.png"
+  44679: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/effect_5.6b1b1cd3befeee44b56b.png"
   },
-  46314: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/z-particle.97556df0d813e0f3b5de.png"
+  44686: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/fishingFishSilhouette.3664653c612c6ec59331.png"
   },
-  46240: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/textureNotFound.029fa6a29c3200287f61.png"
+  44691: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/generic_2.af3899f6d4599c1123b1.png"
+  },
+  44698: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/glint.2bf5fd952ada4f09d258.png"
+  },
+  44707: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/heart.8bcd1acb52c8b040b6d7.png"
+  },
+  44712: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/pixel_puff_6.d3896722908e12e7b962.png"
+  },
+  44716: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/scary_face.da8edc3f0050e2ac9f24.png"
+  },
+  44721: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/snowflake.6d4bc536d69f3cda392a.png"
+  },
+  44728: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/soul_0.e9e43a364bd6cafde7a8.png"
+  },
+  44737: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/square_particle.a87e53ddb61836a91c95.png"
+  },
+  44742: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/z-particle.97556df0d813e0f3b5de.png"
+  },
+  44654: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/textureNotFound.029fa6a29c3200287f61.png"
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

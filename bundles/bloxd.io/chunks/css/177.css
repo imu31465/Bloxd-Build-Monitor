@@ -97,143 +97,367 @@
   }
 }
 
-.Crosshair {
-  align-items: center;
-  color: #fff;
+.PlayerProfileFriendsFeed {
   display: flex;
-  font-size: 1.3rem;
-  font-weight: 900;
+  flex-direction: column;
+  gap: .75rem;
+  max-width: 50rem
+}
+
+.PlayerProfileFriendsFeed .PlayerProfileFriendsFeedMore {
+  align-self: flex-start
+}
+
+.PlayerProfileFriendsFeed .PlayerProfileFriendsFeedSeeAll {
+  align-self: flex-start;
+  color: #82b3f5;
+  font-size: .9rem;
+  margin-top: -.35rem;
+  position: relative;
+  text-decoration: none
+}
+
+@media(pointer:coarse) {
+  .PlayerProfileFriendsFeed .PlayerProfileFriendsFeedSeeAll {
+    box-sizing: border-box;
+    line-height: 1.25;
+    margin-top: -.75rem;
+    min-height: 44px;
+    min-width: 44px;
+    padding-bottom: max(0px, 44px - .75rem - 1.25em);
+    padding-top: .75rem
+  }
+}
+
+@media(hover:hover) {
+  .PlayerProfileFriendsFeed .PlayerProfileFriendsFeedSeeAll:hover {
+    color: #fff;
+    text-decoration: underline
+  }
+}
+
+.PlayerProfileFriendsFeed .PlayerProfileFriendsFeedSeeAll.pad-focused {
+  color: #fff;
+  text-decoration: underline
+}
+
+@media(hover:none) {
+  .PlayerProfileFriendsFeed .PlayerProfileFriendsFeedSeeAll:active {
+    color: #fff;
+    text-decoration: underline
+  }
+}
+
+.PlayerProfileFriendsFeed .PlayerProfileFriendsFeedSeeAll:focus-visible {
+  color: #fff;
+  text-decoration: underline
+}
+
+.PlayerProfileFriendsFeedList {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  padding: .75rem 1rem
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay {
+  display: flex;
+  flex-direction: column;
+  gap: .25rem
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedDayLabel {
+  color: #d2d2d2;
+  font-size: .85rem
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  margin: 0;
+  padding: 0
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow {
+  align-items: center;
+  border-top: 1px solid hsla(0, 0%, 96%, .1);
+  column-gap: .6rem;
+  display: flex;
+  flex-wrap: wrap;
+  min-height: 2.5rem
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow:first-child {
+  border-top: none
+}
+
+@media(pointer:coarse) {
+  .PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow {
+    box-sizing: border-box;
+    min-height: 44px;
+    padding: .35rem 0
+  }
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowHead {
+  flex-shrink: 0;
+  font-size: 1.35rem;
+  line-height: 0
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowHead[href] {
+  position: relative
+}
+
+@media(pointer:coarse) {
+  .PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowHead[href]:before {
+    content: "";
+    inset: max(-1*0.75rem, min(0px, (100% - 44px)/2)) max(.6rem/-2, min(0px, (100% - 44px)/2)) max(-1*0.75rem, min(min(0px, (100% - 44px)/2), 100% - 44px - max(-1 * .75rem, min(0px, (100% - 44px)/2))));
+    position: absolute
+  }
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowKind {
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  font-size: 1.1rem;
   justify-content: center;
-  left: 50%;
-  line-height: 1;
-  margin-top: -2px;
-  pointer-events: none;
-  position: fixed;
-  text-shadow: -1.2px 0 #000, 0 1.2px #000, 1.2px 0 #000, 0 -1.2px #000;
-  top: 50%;
-  translate: -50% -50%;
-  z-index: 1
+  width: 1.5rem
 }
 
-.Crosshair.Touch {
-  font-size: max(1.3rem, 18px)
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowKind.PlayerProfileFriendsFeedRowKind-played {
+  color: #65dbf5
 }
 
-.CrosshairPressSwap {
-  left: 0;
-  pointer-events: none;
-  position: fixed;
-  top: 0;
-  will-change: opacity;
-  z-index: 1
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowKind.PlayerProfileFriendsFeedRowKind-achievements {
+  color: #ffb914
 }
 
-.GunCrosshairWrapper {
-  transition: opacity .2s
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowKind.PlayerProfileFriendsFeedRowKind-published {
+  color: #b974e2
 }
 
-.GunCrosshair {
-  background-color: #fff;
-  border: 1px solid #000;
-  position: fixed;
-  transition: transform .2s ease-out;
-  z-index: 1
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowKind.PlayerProfileFriendsFeedRowKind-streakMilestone {
+  color: #ff922b
 }
 
-.GunCrosshairOverlayWrapper {
-  height: 104vh;
-  height: 104dvh;
-  left: 50%;
-  pointer-events: none;
-  position: fixed;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  transition: filter .3s;
-  width: 104vw;
-  width: 104dvw;
-  z-index: 2
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowKind.PlayerProfileFriendsFeedRowKind-streakLost {
+  color: #f39898
 }
 
-.GunCrosshairOverlayWrapper .GunCrosshairOverlay {
-  background-color: #000;
-  height: 100%;
-  left: 0;
-  -webkit-mask-image: radial-gradient(circle, transparent 40%, #000 41%);
-  mask-image: radial-gradient(circle, transparent 40%, #000 41%);
-  position: absolute;
-  top: 0;
-  width: 100%
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowKind.PlayerProfileFriendsFeedRowAchievement {
+  font-size: .6rem
 }
 
-.GunCrosshairOverlayWrapper .GunCrosshairOverlayLine1,
-.GunCrosshairOverlayWrapper .GunCrosshairOverlayLine2 {
-  position: absolute
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText {
+  flex: 1 1;
+  min-width: 0;
+  overflow-wrap: anywhere
 }
 
-.GunCrosshairOverlayWrapper .GunCrosshairOverlayLine1 {
-  border-top: 1px dashed #000;
-  height: 1px;
-  left: 0;
-  top: 50%;
-  translate: 0 -25%;
-  width: 100%
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedGame,
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedName {
+  font-weight: 800
 }
 
-.GunCrosshairOverlayWrapper .GunCrosshairOverlayLine2 {
-  border-left: 1px dashed #000;
-  height: 100%;
-  left: 50%;
-  top: 0;
-  translate: -25% 0;
-  width: 1px
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedLink {
+  color: inherit;
+  position: relative;
+  text-decoration: none
 }
 
-.GunCrosshairOverlayWrapper .GunCrosshairOverlayDot {
-  border: 1px solid rgba(208, 44, 44, .5);
-  border-radius: 50%;
-  box-sizing: border-box;
-  height: 5px;
-  left: 50%;
-  position: absolute;
-  top: 50%;
-  translate: -50% -50%;
-  width: 5px
+@media(pointer:coarse) {
+  .PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedLink:before {
+    content: "";
+    inset: max(-1*0.75rem, min(0px, (100% - 44px)/2)) max(.5em/-2, min(0px, (100% - 44px)/2)) max(-1*0.75rem, min(min(0px, (100% - 44px)/2), 100% - 44px - max(-1 * .75rem, min(0px, (100% - 44px)/2))));
+    position: absolute
+  }
 }
 
-.Crosshair.CrosshairInPreview {
-  position: absolute
+@media(hover:hover) {
+  .PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedLink:hover {
+    text-decoration: underline
+  }
 }
 
-.CrosshairShapes {
-  inset: 0;
-  pointer-events: none;
-  position: fixed;
-  z-index: 1
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedLink.pad-focused {
+  text-decoration: underline
 }
 
-.CrosshairShapes.CrosshairInPreview {
-  position: absolute;
-  z-index: auto
+@media(hover:none) {
+  .PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedLink:active {
+    text-decoration: underline
+  }
 }
 
-.CrosshairShapes .CrosshairPart,
-.CrosshairShapes .CrosshairRing,
-.CrosshairShapes .CrosshairShapesOrigin,
-.CrosshairShapes .CrosshairShapesPress {
-  position: absolute
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedLink:focus-visible {
+  outline: 2px solid #ffb914
 }
 
-.CrosshairShapes .CrosshairShapesPress {
-  left: 0;
-  top: 0
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedAchievementMore {
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  color: #82b3f5;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 800;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  text-align: inherit;
+  text-decoration: underline;
+  text-shadow: inherit;
+  text-transform: inherit
 }
 
-.CrosshairShapes.CrosshairSpreads [data-arm] {
-  transition: left .2s ease-out, top .2s ease-out
+@media(pointer:coarse) {
+  .PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedAchievementMore:before {
+    content: "";
+    inset: max(-1*0.75rem, min(0px, (100% - 44px)/2)) max(.5em/-2, min(0px, (100% - 44px)/2)) max(-1*0.75rem, min(min(0px, (100% - 44px)/2), 100% - 44px - max(-1 * .75rem, min(0px, (100% - 44px)/2))));
+    position: absolute
+  }
 }
 
-.CrosshairShapes .CrosshairRing {
-  border-radius: 50%;
-  border-style: solid;
-  box-sizing: border-box
+@media(hover:hover) {
+  .PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedAchievementMore:hover {
+    color: #fff
+  }
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedAchievementMore.pad-focused {
+  color: #fff
+}
+
+@media(hover:none) {
+  .PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedAchievementMore:active {
+    color: #fff
+  }
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedAchievementMore:focus-visible {
+  outline: 2px solid #ffb914
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowTime {
+  color: #d2d2d2;
+  flex-shrink: 0;
+  font-size: .85rem;
+  white-space: nowrap
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievementSingle {
+  color: #d2d2d2;
+  flex-basis: 100%;
+  font-size: .85rem;
+  padding: 0 0 .5rem 4.725rem
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements {
+  display: flex;
+  flex-basis: 100%;
+  flex-direction: column;
+  gap: .5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0 0 .6rem 4.725rem
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementItem {
+  align-items: center;
+  display: flex;
+  gap: .6rem
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementItem .AchievementIcon {
+  flex-shrink: 0;
+  font-size: .8rem
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementItem .PlayerProfileFriendsFeedRowKind {
+  font-size: 1.3rem;
+  width: 2rem
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementItem .PlayerProfileFriendsFeedRowAchievementText {
+  display: flex;
+  flex-direction: column;
+  min-width: 0
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementItem .PlayerProfileFriendsFeedRowAchievementText .PlayerProfileFriendsFeedRowAchievementTitle {
+  font-weight: 800
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementItem .PlayerProfileFriendsFeedRowAchievementText .PlayerProfileFriendsFeedRowAchievementDescription,
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementMore {
+  color: #d2d2d2;
+  font-size: .85rem
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementMore .PlayerProfileFriendsFeedRowAchievementMoreButton {
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  color: #82b3f5;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 800;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  text-align: inherit;
+  text-decoration: underline;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+@media(pointer:coarse) {
+  .PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementMore .PlayerProfileFriendsFeedRowAchievementMoreButton:before {
+    content: "";
+    inset: max(-1*1rem, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2) max(-1*0.75rem, min(min(0px, (100% - 44px)/2), 100% - 44px - max(-1 * 1rem, min(0px, (100% - 44px)/2))));
+    position: absolute
+  }
+}
+
+@media(hover:hover) {
+  .PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementMore .PlayerProfileFriendsFeedRowAchievementMoreButton:hover {
+    color: #fff
+  }
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementMore .PlayerProfileFriendsFeedRowAchievementMoreButton.pad-focused {
+  color: #fff
+}
+
+@media(hover:none) {
+  .PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementMore .PlayerProfileFriendsFeedRowAchievementMoreButton:active {
+    color: #fff
+  }
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementMore .PlayerProfileFriendsFeedRowAchievementMoreButton:focus-visible {
+  outline: 2px solid #ffb914
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementItem:focus:not(:focus-visible) {
+  outline: none
+}
+
+.PlayerProfileFriendsFeedList.PlayerProfileFriendsFeedListPortrait .PlayerProfileFriendsFeedRow {
+  row-gap: 0
+}
+
+.PlayerProfileFriendsFeedList.PlayerProfileFriendsFeedListPortrait .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowTime {
+  flex-basis: 100%;
+  padding-bottom: .35rem;
+  padding-left: 4.725rem
 }

@@ -1,682 +1,382 @@
 export const id = 169;
-export const ids = [169, 278];
+export const ids = [169];
 export const modules = {
-  42264: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      e: () => Dk,
-      f: () => nk
-    });
-    jk(39053);
-    var rk = jk(76),
-      Yk = jk(1963),
-      Qk = jk(2604),
-      wk = jk(2663),
-      Tk = jk(21),
-      ck = jk(4311),
-      yk = jk(42267),
-      Uk = jk(42272),
-      Ak = jk(39035),
-      Ck = jk(39044),
-      Ek = jk(39064),
-      Gk = jk(39059);
-    var Lk = jk(1413);
-    const Dk = (0, rk.memo)((function() {
-      var kk;
-      const {
-        isTouchScreen: Rk,
-        clientEscMenuOptions: jk,
-        scriptedCameraFacing: Qk,
-        crosshairShownOverride: Dk,
-        crosshairGameView: Bk
-      } = (0, Tk.p)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), Ik = (0, ck.i)("gunshotOrigin"), dk = (0, rk.useRef)(null), lk = (0, rk.useRef)(!1), [Sk, qk] = (0, rk.useState)(bk);
-      (0, Yk.e)("cameraZoomSet", qk), (0, rk.useEffect)((() => {
-        qk(bk())
-      }), []);
-      const Kk = (0, wk.i)("heldItemAim"),
-        ak = (0, Ek.k)(),
-        pk = (0, ck.i)("_spectatorHud"),
-        Fk = null !== (kk = null === pk || void 0 === pk ? void 0 : pk.watchingId) && void 0 !== kk ? kk : null,
-        Hk = !0 === (null === pk || void 0 === pk ? void 0 : pk.close),
-        Zk = null === pk || void 0 === pk ? void 0 : pk.viewedCrosshair,
-        tk = null === pk || void 0 === pk ? void 0 : pk.holdsGun,
-        Xk = (0, rk.useMemo)((() => function(kk, Rk) {
-          if (null === kk || void 0 === kk || null === kk.watchingId || !kk.close) return null;
-          const jk = void 0 === kk.viewedCrosshair ? null : (0, Gk.f)(kk.viewedCrosshair);
-          return {
-            settings: null !== jk && void 0 !== jk ? jk : Rk,
-            gun: !0 === kk.holdsGun
-          }
-        }({
-          watchingId: Fk,
-          close: Hk,
-          viewedCrosshair: Zk,
-          holdsGun: tk
-        }, ak)), [Fk, Hk, Zk, tk, ak]),
-        xk = null === Xk ? Kk.gun : Xk.gun,
-        Jk = null === Xk ? ak : Xk.settings,
-        Nk = (0, rk.useRef)(Jk);
-      Nk.current = Jk;
-      const vk = (0, rk.useRef)(!0);
-      vk.current = null === Xk;
-      const [fk, ik] = (0, rk.useState)(!1);
-      (0, rk.useEffect)((() => (0, Uk.d)("crosshairAccuracy", nk)), []), (0, Yk.e)("mouseState", (kk => {
-        var Rk;
-        let {
-          isDown: jk
-        } = kk;
-        const rk = jk && vk.current;
-        lk.current = rk, null === (Rk = dk.current) || void 0 === Rk || Rk.call(dk, rk), "shapes" === Nk.current.style && ik(rk)
-      }));
-      const Vk = (0, Ak.g)(Rk, jk.touchActionButtons),
-        sk = (0, yk.d)(Bk, Dk);
-      if (null !== Xk) {
-        if (!1 === sk) return null
-      } else {
-        if (!(null !== sk && void 0 !== sk ? sk : (0, yk.j)(Kk, Sk > 1, Vk, Ik))) return null;
-        if ("movement" === Qk || "cursor" === Qk) return null
+  42844: (EE, mE, XE) => {
+    var uE = XE(42849);
+
+    function OE(EE) {
+      for (var mE, XE, OE = 0, pE = EE.length, lE = 0; lE < EE.length;) {
+        for (mE = EE[lE], XE = 0; lE < pE && EE[lE] === mE;) ++lE, ++XE;
+        OE += uE.log2(XE) / 7 | 0, OE += uE.log2(mE >>> 0) / 7 | 0, OE += 2
       }
-      return (0, Lk.jsxs)(Lk.Fragment, {
-        children: [xk && (0, Lk.jsx)(zk, {
-          custom: Jk.forGuns && "shapes" === Jk.style ? Jk : null,
-          touch: Rk,
-          watched: null !== Xk
-        }), !xk && (0, Lk.jsx)(Ck.c, {
-          settings: Jk,
-          touch: Rk,
-          pressRef: dk,
-          pressed: "shapes" === Jk.style ? fk : lk.current
-        })]
-      })
-    }));
-
-    function bk() {
-      return Qk.gameBridge.lookup("cameraZoom", null)
+      return OE
     }
-    const Bk = [{
-        current: null
-      }, {
-        current: null
-      }, {
-        current: null
-      }, {
-        current: null
-      }],
-      Ik = {
-        current: null
-      },
-      dk = {
-        current: null
-      };
-    let lk = 0,
-      Sk = 0,
-      qk = !1;
-
-    function nk(kk) {
-      Sk = kk, Bk[0].current || Ik.current || dk.current ? pk(Kk()) : lk = kk
-    }
-
-    function Kk() {
-      return qk ? 0 : Sk
-    }
-
-    function ak(kk) {
-      return ((0, yk.g)(kk) - (0, yk.g)(0)) * window.innerHeight / 100
-    }
-
-    function pk(kk) {
-      var Rk;
-      if (null === (Rk = dk.current) || void 0 === Rk || Rk.call(dk, ak(kk)), Bk[0].current) {
-        const Rk = `${(0,yk.g)(kk)}vh`;
-        Bk[0].current.style.transform = `translateX(calc(0px - ${Rk}))`, Bk[1].current.style.transform = `translateX(calc(0px + ${Rk}))`, Bk[2].current.style.transform = `translateY(calc(0px - ${Rk}))`, Bk[3].current.style.transform = `translateY(calc(0px + ${Rk}))`
+    mE.size = OE, mE.encode = function(EE, mE) {
+      mE || (mE = new Uint8Array(OE(EE)));
+      for (var XE, uE, pE = 0, lE = mE.length, UE = 0; UE < EE.length;) {
+        for (XE = EE[UE], uE = 0; UE < EE.length && EE[UE] === XE;) ++UE, ++uE;
+        for (; pE < lE && uE >= 128;) mE[pE++] = 128 + (127 & uE), uE >>>= 7;
+        if (pE >= lE) throw new Error("RLE buffer overflow");
+        for (mE[pE++] = uE, XE >>>= 0; pE < lE && XE >= 128;) mE[pE++] = 128 + (127 & XE), XE >>>= 7;
+        if (pE >= lE) throw new Error("RLE buffer overflow");
+        mE[pE++] = XE
       }
-      Ik.current && (Ik.current.style.filter = `blur(${Math.round(kk/10)}px)`)
-    }
-
-    function zk(kk) {
-      let {
-        custom: Rk,
-        touch: jk,
-        watched: Qk
-      } = kk;
-      const wk = (0, Yk.h)("aimingOverlay", "none"),
-        Tk = "1.2vh",
-        ck = "0.3vh";
-      (0, rk.useEffect)((() => {
-        lk && !qk && pk(lk)
-      }), []);
-      const yk = (0, rk.useRef)(null !== Rk),
-        Uk = (0, rk.useRef)(!1);
-      return (0, rk.useLayoutEffect)((() => {
-        var kk;
-        (qk = Qk, Rk) ? null === (kk = dk.current) || void 0 === kk || kk.call(dk, ak(Kk())): (yk.current || Qk || Uk.current) && pk(Kk());
-        yk.current = null !== Rk, Uk.current = Qk
-      }), [Rk, Qk]), (0, rk.useLayoutEffect)((() => () => {
-        qk = !1
-      }), []), (0, Lk.jsxs)(Lk.Fragment, {
-        children: ["sniper" === wk && (0, Lk.jsxs)("div", {
-          ref: Ik,
-          className: "GunCrosshairOverlayWrapper",
-          children: [(0, Lk.jsx)("div", {
-            className: "GunCrosshairOverlay"
-          }), (0, Lk.jsx)("div", {
-            className: "GunCrosshairOverlayLine1"
-          }), (0, Lk.jsx)("div", {
-            className: "GunCrosshairOverlayLine2"
-          }), (0, Lk.jsx)("div", {
-            className: "GunCrosshairOverlayDot"
-          })]
-        }), (0, Lk.jsxs)("div", {
-          className: "GunCrosshairWrapper",
-          style: {
-            opacity: "sniper" === wk ? 0 : 1
-          },
-          children: [Rk && (0, Lk.jsx)(Ck.c, {
-            settings: Rk,
-            touch: jk,
-            spreadRef: dk
-          }), !Rk && (0, Lk.jsxs)(Lk.Fragment, {
-            children: [(0, Lk.jsx)("div", {
-              className: "GunCrosshair",
-              style: {
-                width: Tk,
-                height: ck,
-                top: "49.85vh",
-                left: "calc(50vw - 0.6vh)"
-              },
-              ref: Bk[0]
-            }), (0, Lk.jsx)("div", {
-              className: "GunCrosshair",
-              style: {
-                width: Tk,
-                height: ck,
-                top: "49.85vh",
-                left: "calc(50vw - 0.6vh)"
-              },
-              ref: Bk[1]
-            }), (0, Lk.jsx)("div", {
-              className: "GunCrosshair",
-              style: {
-                width: ck,
-                height: Tk,
-                top: "49.4vh",
-                left: "calc(50vw - 0.15vh)"
-              },
-              ref: Bk[2]
-            }), (0, Lk.jsx)("div", {
-              className: "GunCrosshair",
-              style: {
-                width: ck,
-                height: Tk,
-                top: "49.4vh",
-                left: "calc(50vw - 0.15vh)"
-              },
-              ref: Bk[3]
-            })]
-          })]
-        })]
-      })
-    }
-  },
-  42267: (kk, Rk, jk) => {
-    function rk(kk, Rk, jk, rk) {
-      return !(jk && !kk.aimable) && (!Rk || kk.gun && "head" !== rk)
-    }
-
-    function Yk(kk) {
-      return Math.max(.1 * kk, 1)
-    }
-
-    function Qk(kk, Rk) {
-      return !kk && Rk
-    }
-    jk.d(Rk, {
-      d: () => Qk,
-      g: () => Yk,
-      j: () => rk
-    })
-  },
-  42272: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      b: () => Tk,
-      d: () => wk
-    });
-    let rk = null;
-    const Yk = {
-        crosshairAccuracy: [],
-        turnDamageIndicators: [],
-        turnSoundCues: []
-      },
-      Qk = {
-        crosshairAccuracy: kk => {
-          const Rk = Yk.crosshairAccuracy.at(-1);
-          Rk ? Rk.hook(kk) : rk = kk
-        },
-        turnDamageIndicators: kk => {
-          var Rk;
-          null === (Rk = Yk.turnDamageIndicators.at(-1)) || void 0 === Rk || Rk.hook(kk)
-        },
-        turnSoundCues: kk => {
-          var Rk;
-          null === (Rk = Yk.turnSoundCues.at(-1)) || void 0 === Rk || Rk.hook(kk)
-        }
-      };
-
-    function wk(kk, Rk) {
-      const jk = {
-          hook: Rk
-        },
-        wk = Yk[kk];
-      if (wk.push(jk), "crosshairAccuracy" === kk && null !== rk) {
-        const kk = rk;
-        rk = null, Qk.crosshairAccuracy(kk)
+      return mE
+    }, mE.decode = function(EE, mE) {
+      for (var XE, uE, OE, pE, lE = mE.length, UE = EE.length, DE = 0, qE = 0; qE < UE;) {
+        for (XE = 0, uE = 0; qE < UE && EE[qE] >= 128;) XE += (127 & EE[qE++]) << uE, uE += 7;
+        if (XE += EE[qE++] << uE, qE >= UE) throw new Error("RLE buffer underrun");
+        if (DE + XE > lE) throw new Error("Chunk buffer overflow");
+        for (OE = 0, uE = 0; qE < UE && EE[qE] >= 128;) OE += (127 & EE[qE++]) << uE, uE += 7;
+        if (qE >= UE) throw new Error("RLE buffer underrun");
+        for (OE += EE[qE++] << uE, pE = 0; pE < XE; ++pE) mE[DE++] = OE
       }
-      return () => {
-        const kk = wk.indexOf(jk); - 1 !== kk && wk.splice(kk, 1)
-      }
-    }
-
-    function Tk() {
-      return Qk
+      return mE
     }
   },
-  12726: (kk, Rk, jk) => {
-    function rk(kk, Rk) {
-      return 0 === kk.length ? 0 : kk[Math.min(kk.length - 1, Math.floor(Rk * kk.length))]
+  42849: (EE, mE) => {
+    function XE(EE) {
+      var mE = 32;
+      return (EE &= -EE) && mE--, 65535 & EE && (mE -= 16), 16711935 & EE && (mE -= 8), 252645135 & EE && (mE -= 4), 858993459 & EE && (mE -= 2), 1431655765 & EE && (mE -= 1), mE
     }
-
-    function Yk(kk) {
-      return kk.toFixed(1)
-    }
-    jk.d(Rk, {
-      c: () => Yk,
-      d: () => rk
-    })
-  },
-  38696: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      e: () => Yk
-    });
-    var rk = jk(3354);
-
-    function Yk(kk) {
-      return kk === (0, rk.g)().kN ? (0, rk.g)().yN : kk
-    }
-  },
-  38685: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      soundManager: () => zk,
-      soundVolumes: () => Kk
-    });
-    var rk = jk(13244),
-      Yk = jk(933),
-      Qk = jk(7872),
-      wk = jk(13239),
-      Tk = jk(38692),
-      ck = jk(38761),
-      yk = jk(38696),
-      Uk = jk(484),
-      Ak = jk.n(Uk),
-      Ck = jk(3354),
-      Ek = jk(38757),
-      Gk = jk(29),
-      Lk = jk(21),
-      Dk = jk(38705),
-      bk = jk(38711),
-      Bk = jk(38715),
-      Ik = jk(38724),
-      dk = jk(38730),
-      lk = jk(38736),
-      Sk = jk(38745),
-      qk = jk(38751);
-    const nk = new Set(["note"]),
-      Kk = {
-        gunHeadshot: .96,
-        bulletShellBounce: .18,
-        firstPersonReload: .24,
-        thirdPersonReload: .08,
-        gunShot: .4
-      };
-    const ak = {
-      stop: () => ak,
-      fade: () => ak,
-      rate: () => ak,
-      stopsAtOnce: () => !1,
-      isAlive: () => !1,
-      getDurationMs: () => 0,
-      getVolume: () => 0,
-      getRelativeVolume: () => 0,
-      setRelativeVolume: () => ak,
-      setPannerAttr: () => ak,
-      setPosition: () => ak,
-      setMuffle: () => ak
+    mE.INT_BITS = 32, mE.INT_MAX = 2147483647, mE.INT_MIN = -1 << 31, mE.sign = function(EE) {
+      return (EE > 0) - (EE < 0)
+    }, mE.abs = function(EE) {
+      var mE = EE >> 31;
+      return (EE ^ mE) - mE
+    }, mE.min = function(EE, mE) {
+      return mE ^ (EE ^ mE) & -(EE < mE)
+    }, mE.max = function(EE, mE) {
+      return EE ^ (EE ^ mE) & -(EE < mE)
+    }, mE.isPow2 = function(EE) {
+      return !(EE & EE - 1) && !!EE
+    }, mE.log2 = function(EE) {
+      var mE, XE;
+      return mE = (EE > 65535) << 4, mE |= XE = ((EE >>>= mE) > 255) << 3, mE |= XE = ((EE >>>= XE) > 15) << 2, (mE |= XE = ((EE >>>= XE) > 3) << 1) | (EE >>>= XE) >> 1
+    }, mE.log10 = function(EE) {
+      return EE >= 1e9 ? 9 : EE >= 1e8 ? 8 : EE >= 1e7 ? 7 : EE >= 1e6 ? 6 : EE >= 1e5 ? 5 : EE >= 1e4 ? 4 : EE >= 1e3 ? 3 : EE >= 100 ? 2 : EE >= 10 ? 1 : 0
+    }, mE.popCount = function(EE) {
+      return 16843009 * ((EE = (858993459 & (EE -= EE >>> 1 & 1431655765)) + (EE >>> 2 & 858993459)) + (EE >>> 4) & 252645135) >>> 24
+    }, mE.countTrailingZeros = XE, mE.nextPow2 = function(EE) {
+      return EE += 0 === EE, --EE, EE |= EE >>> 1, EE |= EE >>> 2, EE |= EE >>> 4, EE |= EE >>> 8, (EE |= EE >>> 16) + 1
+    }, mE.prevPow2 = function(EE) {
+      return EE |= EE >>> 1, EE |= EE >>> 2, EE |= EE >>> 4, EE |= EE >>> 8, (EE |= EE >>> 16) - (EE >>> 1)
+    }, mE.parity = function(EE) {
+      return EE ^= EE >>> 16, EE ^= EE >>> 8, EE ^= EE >>> 4, 27030 >>> (EE &= 15) & 1
     };
-    class pk {
-      constructor(kk, Rk) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new ck.g, this._volumeMultiplier.setMultiplierType("globalVolume", Rk), this._howl = (0, Tk.countDecodesAs)(new Qk.Howl({
-          src: [...(0, rk.u)(kk).src],
-          pool: 15
-        }), "sound"), this._howl.once("loaderror", (() => {
-          this._loadFailed = !0
-        }))
+    var uE = new Array(256);
+    ! function(EE) {
+      for (var mE = 0; mE < 256; ++mE) {
+        var XE = mE,
+          uE = mE,
+          OE = 7;
+        for (XE >>>= 1; XE; XE >>>= 1) uE <<= 1, uE |= 1 & XE, --OE;
+        EE[mE] = uE << OE & 255
       }
-      play() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const Rk = this._howl.play(wk.d);
-        kk && this._howl.loop(!0, Rk);
-        let jk = 1;
-        (0, wk.f)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), Rk);
-        const rk = {
-          stop: () => {
-            var kk;
-            return null === (kk = this.liveHowl()) || void 0 === kk || kk.stop(Rk), rk
-          },
-          fade: (kk, jk, Yk) => {
-            var Qk;
-            return null === (Qk = this.liveHowl()) || void 0 === Qk || Qk.fade(kk, jk, Yk, Rk), rk
-          },
-          rate: kk => {
-            var jk;
-            return null === (jk = this.liveHowl()) || void 0 === jk || jk.rate(kk, Rk), rk
-          },
-          stopsAtOnce: () => this._howl.playing(Rk) && !this._howl._playLock,
-          isAlive: () => {
-            const kk = this._howl._soundById(Rk);
-            return !this._loadFailed && !!kk && !kk._ended
-          },
-          getDurationMs: () => this._howl._soundById(Rk) ? 1e3 * this._howl.duration(Rk) / this._howl.rate(Rk) : 0,
-          getVolume: () => jk * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => jk,
-          setRelativeVolume: kk => {
-            if (kk > 1) throw new Error("Volume should be <= 1");
-            jk = Lk.c.get("soundOnFromAd") ? kk : 0;
-            const Yk = this.liveHowl();
-            return Yk && (0, wk.f)(Yk, Math.min(1, jk * this._volumeMultiplier.getTotalMultipliedVal()), Rk), rk
-          },
-          setPannerAttr: kk => {
-            let {
-              coneInnerAngle: jk,
-              coneOuterAngle: Yk = 360,
-              coneOuterGain: Qk,
-              distanceModel: wk,
-              maxDistance: Tk,
-              panningModel: ck,
-              refDistance: yk,
-              rolloffFactor: Uk
-            } = kk;
-            return this._setPannerAttr({
-              id: Rk,
-              coneInnerAngle: jk,
-              coneOuterAngle: Yk,
-              coneOuterGain: Qk,
-              distanceModel: wk,
-              maxDistance: Tk,
-              panningModel: ck,
-              refDistance: yk,
-              rolloffFactor: Uk
-            }), rk
-          },
-          setPosition: kk => {
-            var jk;
-            return null === (jk = this.liveHowl()) || void 0 === jk || jk.pos(kk[2], kk[1], kk[0], Rk), rk
-          },
-          setMuffle: kk => {
-            const jk = this.liveHowl();
-            return jk && (0, qk.d)(jk, Rk, kk), rk
-          }
-        };
-        return rk
-      }
-      liveHowl() {
-        return this._unloaded ? null : this._howl
-      }
-      loaded() {
-        return "loaded" === this._howl.state()
-      }
-      unloadOnceIdle() {
-        (0, wk.i)(this._howl, (() => {
-          this._unloaded = !0
-        }))
-      }
-      setGlobalVolume(kk) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", kk), this._howl.volume(kk)
-      }
-      _setPannerAttr(kk) {
-        let {
-          id: Rk,
-          coneInnerAngle: jk = 360,
-          coneOuterAngle: rk = 360,
-          coneOuterGain: Yk = 0,
-          distanceModel: Qk = "inverse",
-          maxDistance: wk = 1e3,
-          panningModel: Tk = "HRTF",
-          refDistance: ck = Ek.g,
-          rolloffFactor: yk = 1
-        } = kk;
-        const Uk = this.liveHowl();
-        if (null === Uk) return;
-        Uk.pannerAttr({
-          coneOuterAngle: rk
-        }, Rk);
-        const Ak = {
-          coneInnerAngle: jk,
-          coneOuterAngle: rk,
-          coneOuterGain: Yk,
-          distanceModel: Qk,
-          maxDistance: wk,
-          panningModel: Tk,
-          refDistance: ck,
-          rolloffFactor: yk
-        };
-        Uk.pannerAttr(Ak, Rk)
-      }
+    }(uE), mE.reverse = function(EE) {
+      return uE[255 & EE] << 24 | uE[EE >>> 8 & 255] << 16 | uE[EE >>> 16 & 255] << 8 | uE[EE >>> 24 & 255]
+    }, mE.interleave2 = function(EE, mE) {
+      return (EE = 1431655765 & ((EE = 858993459 & ((EE = 252645135 & ((EE = 16711935 & ((EE &= 65535) | EE << 8)) | EE << 4)) | EE << 2)) | EE << 1)) | (mE = 1431655765 & ((mE = 858993459 & ((mE = 252645135 & ((mE = 16711935 & ((mE &= 65535) | mE << 8)) | mE << 4)) | mE << 2)) | mE << 1)) << 1
+    }, mE.deinterleave2 = function(EE, mE) {
+      return (EE = 65535 & ((EE = 16711935 & ((EE = 252645135 & ((EE = 858993459 & ((EE = EE >>> mE & 1431655765) | EE >>> 1)) | EE >>> 2)) | EE >>> 4)) | EE >>> 16)) << 16 >> 16
+    }, mE.interleave3 = function(EE, mE, XE) {
+      return EE = 1227133513 & ((EE = 3272356035 & ((EE = 251719695 & ((EE = 4278190335 & ((EE &= 1023) | EE << 16)) | EE << 8)) | EE << 4)) | EE << 2), (EE |= (mE = 1227133513 & ((mE = 3272356035 & ((mE = 251719695 & ((mE = 4278190335 & ((mE &= 1023) | mE << 16)) | mE << 8)) | mE << 4)) | mE << 2)) << 1) | (XE = 1227133513 & ((XE = 3272356035 & ((XE = 251719695 & ((XE = 4278190335 & ((XE &= 1023) | XE << 16)) | XE << 8)) | XE << 4)) | XE << 2)) << 2
+    }, mE.deinterleave3 = function(EE, mE) {
+      return (EE = 1023 & ((EE = 4278190335 & ((EE = 251719695 & ((EE = 3272356035 & ((EE = EE >>> mE & 1227133513) | EE >>> 2)) | EE >>> 4)) | EE >>> 8)) | EE >>> 16)) << 22 >> 22
+    }, mE.nextCombination = function(EE) {
+      var mE = EE | EE - 1;
+      return mE + 1 | (~mE & -~mE) - 1 >>> XE(EE) + 1
     }
-    const zk = new class {
-      constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new Dk.b, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, Gk.l.subscribe("appManagerUpdated|soundVolume", (kk => {
-          const Rk = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const jk of Rk) jk.setGlobalVolume(kk)
-        }))
-      }
-      play(kk, Rk) {
-        var jk;
-        let Qk, wk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (jk = (0, Ck.g)()) || void 0 === jk ? void 0 : jk.yN,
-          Tk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Ek.d,
-          ck = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Ek.g,
-          Uk = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var Gk;
-        (0, Ck.g)() ? Qk = !!Array.isArray(wk) || (0, yk.e)(wk) !== (null === (Gk = (0, Ck.g)()) || void 0 === Gk ? void 0 : Gk.yN): Qk = !1;
-        const Lk = (0, rk.l)(kk),
-          bk = this.loadSound(Qk ? this.spatialSounds : this.stereoSounds, kk);
-        if (!Qk) {
-          const kk = bk.play(Uk);
-          return kk.setRelativeVolume(Rk), kk
+  },
+  42839: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      emptyColumnHeight: () => JE,
+      loadHeatmapSchematic: () => TE,
+      readSchematicBlocks: () => yE
+    });
+    var uE = XE(3453),
+      OE = XE.n(uE),
+      pE = XE(3414),
+      lE = XE(42844),
+      UE = XE(939),
+      DE = XE(9704),
+      qE = XE(42851);
+    const CE = [{
+        name: "x",
+        type: "int"
+      }, {
+        name: "y",
+        type: "int"
+      }, {
+        name: "z",
+        type: "int"
+      }],
+      IE = [{
+        name: "name",
+        type: "string"
+      }, {
+        name: "startOffset",
+        type: {
+          type: "record",
+          fields: CE
         }
-        const Bk = (0, Ck.g)(),
-          Ik = Array.isArray(wk) ? wk : Bk.jH.kS(wk),
-          dk = Bk.jH.kS(Bk.yN);
-        if (!Ik || Ak().sqrDist(Ik, dk) > Tk * Tk) return ak;
-        let lk;
-        if (!Uk) {
-          if (!this.spatialVoices.admit({
-              group: nk.has(Lk) ? null : (0, Dk.d)(kk),
-              loudness: (0, Dk.c)(Rk, Ak().MT(Ik, dk), ck),
-              startMs: performance.now(),
-              getDurationMs: () => {
-                var kk, Rk;
-                return null !== (kk = null === (Rk = lk) || void 0 === Rk ? void 0 : Rk.getDurationMs()) && void 0 !== kk ? kk : 0
-              },
-              isAlive: () => {
-                var kk, Rk;
-                return null !== (kk = null === (Rk = lk) || void 0 === Rk ? void 0 : Rk.isAlive()) && void 0 !== kk && kk
-              },
-              canStop: () => {
-                var kk, Rk;
-                return null !== (kk = null === (Rk = lk) || void 0 === Rk ? void 0 : Rk.stopsAtOnce()) && void 0 !== kk && kk
-              },
-              stop: () => {
-                var kk;
-                null === (kk = lk) || void 0 === kk || kk.stop()
-              }
-            })) return ak
+      }, {
+        name: "dimensions",
+        type: {
+          type: "record",
+          fields: CE
         }
-        return lk = bk.play(Uk), lk.setRelativeVolume(Rk), lk.setPannerAttr({
-          refDistance: ck
-        }), lk.setPosition([Ik[0], Ik[1] + Yk.e.yE * Yk.e.playerEyeToHeightRatio, Ik[2]]), !Uk && (0, Sk.h)() && (0, Sk.d)(Lk, kk, Ik[0] - dk[0], Ik[2] - dk[2]), lk
-      }
-      preload(kk) {
-        const Rk = (0, rk.p)(kk) ? [kk] : (0, rk.x)(kk);
-        if (0 === Rk.length) throw new Error(`Invalid sound name ${kk} (no sound has it or starts with it)`);
-        for (const jk of Rk) this.loadSound(this.stereoSounds, jk)
-      }
-      preloadAtIdle(kk) {
-        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ik.f;
-        const jk = kk.filter((kk => !this.idlePreloads.has(kk)));
-        for (const Yk of jk) this.idlePreloads.add(Yk);
-        const rk = this.idlePreloadGeneration;
-        (0, Bk.e)(jk, {
-          ...Rk,
-          ij: () => rk !== this.idlePreloadGeneration,
-          fetchFile: kk => {
-            this.idlePreloads.delete(kk);
-            try {
-              return this.preload(kk), Promise.resolve()
-            } catch (Rk) {
-              return Promise.reject(Rk)
+      }, {
+        name: "chunkData",
+        type: {
+          type: "array",
+          items: {
+            type: "record",
+            fields: [...CE, {
+              name: "rle",
+              type: "bytes"
+            }]
+          }
+        }
+      }],
+      cE = OE().Type.forSchema({
+        type: "record",
+        fields: IE
+      }),
+      LE = OE().Type.forSchema({
+        type: "record",
+        fields: [...IE, {
+          name: "blockData",
+          type: {
+            type: "array",
+            items: {
+              type: "record",
+              fields: [...CE, {
+                name: "data",
+                type: "bytes"
+              }]
             }
           }
-        })
+        }, {
+          name: "pasteOffset",
+          type: {
+            type: "record",
+            fields: CE
+          }
+        }]
+      }),
+      ME = 2,
+      eE = 6,
+      AE = 16,
+      PE = 4096,
+      oE = UE.f.hI,
+      JE = -2147483648;
+    async function TE(EE) {
+      const mE = await (0, qE.d)(),
+        XE = await yE(new Uint8Array(await EE.arrayBuffer()), (EE => mE.get(EE)));
+      return {
+        surface: XE.surface,
+        topDown: HE(XE.columnTops)
       }
-      loadSound(kk, Rk) {
-        const jk = kk[Rk];
-        if (jk) return jk;
-        const Yk = this.makeSound(kk, Rk);
-        for (const wk of null !== (Qk = (0, rk.r)(Rk)) && void 0 !== Qk ? Qk : []) {
-          var Qk;
-          kk[wk] || this.makeSound(kk, wk)
+    }
+    async function yE(EE, mE) {
+      var XE;
+      if (EE.byteLength < 4) throw new Error("The file is too short to be a schematic.");
+      const uE = new DataView(EE.buffer, EE.byteOffset, EE.byteLength).getUint32(0, !0);
+      if (uE > eE) throw new Error("The file isn't a schematic this version of Bloxd can read.");
+      const OE = (uE >= ME ? LE : cE).decode(pE.qI.from(EE.subarray(4)), 0).value;
+      if (!OE) throw new Error("The file isn't a schematic.");
+      if (0 === OE.chunkData.length) throw new Error("The schematic has no blocks in it.");
+      const UE = null !== (XE = OE.pasteOffset) && void 0 !== XE ? XE : {
+          x: 0,
+          y: 0,
+          z: 0
+        },
+        DE = [UE.x, UE.y, UE.z].map((EE => Math.floor(EE / oE))),
+        qE = OE.chunkData.map((EE => ({
+          x: EE.x + DE[0],
+          y: EE.y + DE[1],
+          z: EE.z + DE[2],
+          rle: EE.rle
+        }))),
+        CE = new Map;
+      for (const [pE, cE] of qE.entries()) {
+        const EE = new Uint16Array(oE ** 3);
+        lE.decode(cE.rle, EE), CE.set(`${cE.x},${cE.y},${cE.z}`, EE), pE % AE === AE - 1 && await hE()
+      }
+      const IE = (EE, mE, XE) => EE * oE * oE + mE * oE + XE,
+        PE = (EE, mE, XE) => {
+          var uE, OE;
+          const pE = Math.floor(EE / oE),
+            lE = Math.floor(mE / oE),
+            UE = Math.floor(XE / oE);
+          return null !== (uE = null === (OE = CE.get(`${pE},${lE},${UE}`)) || void 0 === OE ? void 0 : OE[IE(EE - pE * oE, mE - lE * oE, XE - UE * oE)]) && void 0 !== uE ? uE : 0
+        },
+        TE = new Map,
+        yE = [],
+        HE = [];
+      for (const [pE, lE] of qE.entries()) {
+        const EE = CE.get(`${lE.x},${lE.y},${lE.z}`),
+          XE = [lE.x * oE, lE.y * oE, lE.z * oE],
+          uE = (mE, uE, OE) => mE < 0 || uE < 0 || OE < 0 || mE >= oE || uE >= oE || OE >= oE ? PE(XE[0] + mE, XE[1] + uE, XE[2] + OE) : EE[IE(mE, uE, OE)],
+          OE = `${lE.x},${lE.z}`;
+        let UE = TE.get(OE);
+        void 0 === UE && (UE = {
+          chunkX: lE.x,
+          chunkZ: lE.z,
+          heights: new Int32Array(oE * oE).fill(JE),
+          colours: new Uint8Array(oE * oE * 3)
+        }, TE.set(OE, UE));
+        for (let pE = 0; pE < oE; pE++)
+          for (let OE = 0; OE < oE; OE++)
+            for (let lE = 0; lE < oE; lE++) {
+              const DE = EE[IE(pE, OE, lE)];
+              if (0 === DE) continue;
+              const qE = XE[0] + pE,
+                CE = XE[1] + OE,
+                cE = XE[2] + lE,
+                LE = mE(DE);
+              if (null === LE) continue;
+              const ME = lE * oE + pE;
+              CE > UE.heights[ME] && (UE.heights[ME] = CE, UE.colours.set(LE, 3 * ME));
+              !bE(DE) && (bE(uE(pE + 1, OE, lE)) || bE(uE(pE - 1, OE, lE)) || bE(uE(pE, OE + 1, lE)) || bE(uE(pE, OE - 1, lE)) || bE(uE(pE, OE, lE + 1)) || bE(uE(pE, OE, lE - 1))) && (yE.push(qE, CE, cE), HE.push(LE[0], LE[1], LE[2]))
+            }
+        pE % AE === AE - 1 && await hE()
+      }
+      if (0 === yE.length) throw new Error("The schematic has no blocks in it.");
+      return {
+        name: OE.name,
+        surface: {
+          positions: Int32Array.from(yE),
+          colours: Uint8Array.from(HE),
+          count: yE.length / 3
+        },
+        columnTops: [...TE.values()]
+      }
+    }
+
+    function bE(EE) {
+      if (0 === EE) return !0;
+      const mE = DE.f[EE];
+      return void 0 === mE || mE.Oc || mE.transTex || !1 === mE.solid
+    }
+
+    function HE(EE) {
+      let mE = 1 / 0,
+        XE = -1 / 0,
+        uE = 1 / 0,
+        OE = -1 / 0;
+      for (const {
+          chunkX: ME,
+          chunkZ: eE,
+          heights: AE
         }
-        return Yk
+        of EE) AE.forEach(((EE, pE) => {
+        if (EE === JE) return;
+        const lE = ME * oE + pE % oE,
+          UE = eE * oE + Math.floor(pE / oE);
+        mE = Math.min(mE, lE), XE = Math.max(XE, lE), uE = Math.min(uE, UE), OE = Math.max(OE, UE)
+      }));
+      const pE = XE - mE + 1,
+        lE = OE - uE + 1,
+        UE = Math.max(1, Math.ceil(pE / PE), Math.ceil(lE / PE)),
+        DE = Math.ceil(pE / UE),
+        qE = Math.ceil(lE / UE),
+        CE = document.createElement("canvas");
+      CE.width = DE, CE.height = qE;
+      const IE = CE.getContext("2d");
+      if (!IE) throw new Error("Couldn't draw the schematic from above.");
+      const cE = IE.createImageData(DE, qE),
+        LE = new Int32Array(DE * qE).fill(JE);
+      for (const {
+          chunkX: ME,
+          chunkZ: eE,
+          heights: AE,
+          colours: PE
+        }
+        of EE) AE.forEach(((EE, mE) => {
+        const OE = ME * oE + mE % oE,
+          pE = eE * oE + Math.floor(mE / oE),
+          lE = Math.floor((pE - uE) / UE) * DE + Math.floor((XE - OE) / UE);
+        EE === JE || EE <= LE[lE] || (LE[lE] = EE, cE.data.set(PE.subarray(3 * mE, 3 * mE + 3), 4 * lE), cE.data[4 * lE + 3] = 255)
+      }));
+      return IE.putImageData(cE, 0, 0), {
+        maxX: XE,
+        minZ: uE,
+        width: DE * UE,
+        depth: qE * UE,
+        canvas: CE
       }
-      makeSound(kk, Rk) {
-        (0, dk.b)(Rk);
-        const jk = new pk(Rk, Lk.c.get("soundVolume"));
-        return kk[Rk] = jk, jk
-      }
-      freeSoundsAfterGame() {
-        (0, lk.e)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
-      }
-      freeSounds() {
-        for (const kk of [this.stereoSounds, this.spatialSounds])
-          for (const [Rk, jk] of Object.entries(kk)) !bk.e.has((0, rk.l)(Rk)) && jk.loaded() && (jk.unloadOnceIdle(), delete kk[Rk])
-      }
-    }
-  },
-  42365: (kk, Rk, jk) => {
-    function rk(kk, Rk) {
-      var jk, rk, Yk, Qk, wk, Tk, ck, yk;
-      return kk.name === Rk.name && ((null === (jk = kk.attributes) || void 0 === jk || null === (rk = jk.customAttributes) || void 0 === rk ? void 0 : rk.stackKey) === (null === (Yk = Rk.attributes) || void 0 === Yk || null === (Qk = Yk.customAttributes) || void 0 === Qk ? void 0 : Qk.stackKey) && (!0 !== (null === (wk = kk.attributes) || void 0 === wk || null === (Tk = wk.customAttributes) || void 0 === Tk ? void 0 : Tk.unstackable) && !0 !== (null === (ck = Rk.attributes) || void 0 === ck || null === (yk = ck.customAttributes) || void 0 === yk ? void 0 : yk.unstackable)))
-    }
-    jk.d(Rk, {
-      c: () => rk
-    })
-  },
-  42545: (kk, Rk, jk) => {
-    function rk(kk) {
-      return kk.includes("Leaf Bed")
     }
 
-    function Yk(kk) {
-      return / Bed(?: Head)?(?:\||$)/.test(kk) && !rk(kk)
+    function hE() {
+      return new Promise((EE => {
+        setTimeout(EE, 0)
+      }))
     }
-
-    function Qk(kk) {
-      return kk.includes(" Strongbed")
-    }
-
-    function wk(kk) {
-      return rk(kk) || Yk(kk) || Qk(kk)
-    }
-    jk.d(Rk, {
-      e: () => wk,
-      i: () => rk,
-      k: () => Qk,
-      n: () => Yk
-    })
   },
-  42539: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      b: () => Tk
+  42851: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => OE
     });
-    var rk = jk(42545),
-      Yk = jk(9674);
-    let Qk = null;
-
-    function wk() {
-      if (null !== Qk) return Qk;
-      const kk = [],
-        Rk = [],
-        jk = [],
-        wk = [];
-      for (const Qk of Object.keys(Yk.l))(0, rk.i)(Qk) ? kk.push(Qk) : (0, rk.n)(Qk) && Rk.push(Qk), (0, rk.k)(Qk) && jk.push(Qk), (Qk.includes(" Bed Head") || Qk.includes(" Strongbed Head")) && wk.push(Qk);
-      return Qk = {
-        leafBeds: kk,
-        woolBeds: Rk,
-        strongBeds: jk,
-        beds: [...kk, ...Rk, ...jk],
-        bedHeads: wk
-      }, Qk
-    }
-    const Tk = {
-      get leafBeds() {
-        return wk().leafBeds
-      },
-      get woolBeds() {
-        return wk().woolBeds
-      },
-      get strongBeds() {
-        return wk().strongBeds
-      },
-      get beds() {
-        return wk().beds
-      },
-      get bedHeads() {
-        return wk().bedHeads
-      },
-      blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
+    var uE = XE(42857);
+    async function OE() {
+      const {
+        averageColors: EE
+      } = await XE.e(9).then((() => XE(39106)));
+      return new uE.b(EE)
     }
   },
-  9500: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      b: () => wk,
-      d: () => Yk,
-      f: () => ck,
-      j: () => Qk,
-      m: () => yk,
-      p: () => rk,
-      s: () => Tk
+  42857: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => UE,
+      f: () => lE
     });
-    let rk = function(kk) {
-        return kk[kk.DEFAULT = 0] = "DEFAULT", kk[kk.BOAT = 1] = "BOAT", kk[kk.GLIDER = 2] = "GLIDER", kk[kk.BALLOON = 3] = "BALLOON", kk[kk.SLEEPING = 4] = "SLEEPING", kk[kk.RIDING_MOB = 5] = "RIDING_MOB", kk[kk.CAR = 6] = "CAR", kk[kk.HOVERCRAFT = 7] = "HOVERCRAFT", kk
-      }({}),
-      Yk = function(kk) {
-        return kk[kk.WOOD = 0] = "WOOD", kk[kk.OBSIDIAN = 1] = "OBSIDIAN", kk[kk.SPEED = 2] = "SPEED", kk
-      }({}),
-      Qk = function(kk) {
-        return kk[kk.WOOD = 0] = "WOOD", kk[kk.IRON = 1] = "IRON", kk[kk.GOLD = 2] = "GOLD", kk[kk.DIAMOND = 3] = "DIAMOND", kk
-      }({}),
-      wk = function(kk) {
-        return kk[kk.YELLOW = 0] = "YELLOW", kk[kk.WHITE = 1] = "WHITE", kk[kk.RED = 2] = "RED", kk[kk.PURPLE = 3] = "PURPLE", kk[kk.PINK = 4] = "PINK", kk[kk.ORANGE = 5] = "ORANGE", kk[kk.MAGENTA = 6] = "MAGENTA", kk[kk.LIME = 7] = "LIME", kk[kk.LIGHT_GRAY = 8] = "LIGHT_GRAY", kk[kk.LIGHT_BLUE = 9] = "LIGHT_BLUE", kk[kk.GREEN = 10] = "GREEN", kk[kk.GRAY = 11] = "GRAY", kk[kk.CYAN = 12] = "CYAN", kk[kk.BROWN = 13] = "BROWN", kk[kk.BLUE = 14] = "BLUE", kk[kk.BLACK = 15] = "BLACK", kk
-      }({}),
-      Tk = function(kk) {
-        return kk[kk.ROTATION_1 = 0] = "ROTATION_1", kk[kk.ROTATION_2 = 1] = "ROTATION_2", kk[kk.ROTATION_3 = 2] = "ROTATION_3", kk[kk.ROTATION_4 = 3] = "ROTATION_4", kk
-      }({}),
-      ck = function(kk) {
-        return kk[kk.KART = 0] = "KART", kk[kk.OFF_ROADER = 1] = "OFF_ROADER", kk[kk.CAR = 2] = "CAR", kk[kk.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", kk[kk.ARMORED_CAR = 4] = "ARMORED_CAR", kk[kk.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", kk[kk.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", kk[kk.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", kk
-      }({});
-    rk.DEFAULT, rk.BOAT, Yk.SPEED, rk.GLIDER, Qk.DIAMOND, rk.BALLOON, wk.BLACK, rk.SLEEPING, Tk.ROTATION_4, rk.RIDING_MOB, rk.CAR, ck.MOONSTONE_MINING_DRILL, rk.HOVERCRAFT;
-    let yk = function(kk) {
-      return kk[kk.NORMAL = 0] = "NORMAL", kk[kk.GLIDING = 1] = "GLIDING", kk[kk.FLOATING = 2] = "FLOATING", kk
-    }({})
+    var uE = XE(9704);
+    const OE = {
+        Water: [63, 118, 228],
+        Lava: [232, 110, 30]
+      },
+      pE = [150, 150, 150],
+      lE = -2147483648;
+    class UE {
+      constructor(EE) {
+        this.averages = EE, this.byId = new Map
+      }
+      get(EE) {
+        var mE, XE, lE, UE, DE;
+        const qE = this.byId.get(EE);
+        if (void 0 !== qE) return qE;
+        const CE = null !== (mE = null === (XE = uE.f[EE]) || void 0 === XE ? void 0 : XE.name) && void 0 !== mE ? mE : "",
+          IE = CE.split("|")[0],
+          cE = null !== (lE = this.averages[CE]) && void 0 !== lE ? lE : this.averages[IE],
+          LE = null !== (UE = null !== (DE = null === cE || void 0 === cE ? void 0 : cE[0]) && void 0 !== DE ? DE : OE[IE]) && void 0 !== UE ? UE : 0 === (null === cE || void 0 === cE ? void 0 : cE.length) ? null : pE;
+        return this.byId.set(EE, LE), LE
+      }
+      getDrawnIds() {
+        const EE = new Uint8Array(65536);
+        for (let mE = 1; mE < 65536; mE++) void 0 !== uE.f[mE] && null !== this.get(mE) && (EE[mE] = 1);
+        return EE
+      }
+      drawPixel(EE, mE, XE, uE, OE, pE) {
+        const UE = function(EE, mE, XE) {
+            const uE = EE - mE + (EE - XE);
+            return Math.max(.65, Math.min(1.2, .97 + .055 * uE))
+          }(uE, OE === lE ? uE : OE, pE === lE ? uE : pE),
+          DE = this.get(XE);
+        EE[mE] = DE[0] * UE, EE[mE + 1] = DE[1] * UE, EE[mE + 2] = DE[2] * UE, EE[mE + 3] = 255
+      }
+    }
+  },
+  9813: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => OE,
+      g: () => pE
+    });
+    var uE = XE(9741);
+    const OE = "Air",
+      pE = Object.freeze(new uE.i(OE, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

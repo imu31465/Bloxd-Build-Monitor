@@ -1,360 +1,590 @@
 export const id = 177;
 export const ids = [177];
 export const modules = {
-  44757: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      openMobLineupPreview: () => Pk,
-      openMobPreview: () => uk,
-      openPetPreview: () => mk
+  43475: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      FeedRowAchievements: () => QE,
+      FriendsFeedList: () => KE,
+      default: () => BE
     });
-    var rk = jk(43159),
-      Yk = jk(43413),
-      Qk = jk(44765),
-      wk = jk(43684),
-      Tk = jk(43688),
-      ck = jk(43583),
-      yk = jk(44775),
-      Uk = jk(45576),
-      Ak = jk(45584),
-      Ck = jk(41938),
-      Ek = jk(44779),
-      Gk = jk(44794),
-      Lk = jk(44809),
-      Dk = jk(44814),
-      bk = jk(44947),
-      Bk = jk(44820),
-      Ik = jk(3354),
-      dk = jk(45587),
-      lk = jk(3284);
-    const Sk = new Map;
+    var uE = XE(86),
+      OE = XE(1392),
+      pE = XE.n(OE),
+      lE = XE(460),
+      UE = XE(780),
+      DE = XE(4449),
+      qE = XE(2078),
+      CE = XE(1530),
+      IE = XE(5145),
+      cE = XE(1607),
+      LE = XE(4206),
+      ME = XE(2936),
+      eE = XE(2050),
+      AE = XE(1897),
+      PE = XE(1433),
+      oE = XE(9992),
+      JE = XE(3089);
+    var TE = XE(7604),
+      yE = XE(1412);
+    const bE = 5,
+      HE = 10,
+      hE = (0, DE.b)() ? () => Promise.all([XE.e(307), XE.e(306)]).then((() => XE(54761))) : null;
 
-    function qk(kk, Rk) {
-      const jk = function(kk) {
-        return kk.flatMap((kk => {
-          var Rk;
-          let [jk, rk] = kk;
-          const Yk = void 0 === rk || null === (Rk = (0, lk.l)(jk, rk)) || void 0 === Rk ? void 0 : Rk.attachments;
-          return null !== Yk && void 0 !== Yk ? Yk : []
-        }))
-      }(Rk).map((Rk => function(kk, Rk) {
-        const {
-          modelGlb: jk,
-          texture: rk
-        } = Rk, Yk = (0, bk.g)(Rk), Qk = `${(0,Bk.h)(jk,rk)}|${Yk.keepTransforms}`;
-        let wk = Sk.get(Qk);
-        return wk || (wk = (0, dk.g)(kk, jk, rk, Yk).then(dk.h, (kk => {
-          throw Sk.delete(Qk), kk
-        })), Sk.set(Qk, wk)), wk
-      }(kk, Rk).then((kk => ({
-        attachment: Rk,
-        nodes: kk
-      })), (kk => (console.error(`Mob preview: could not load ${Rk.modelGlb}`, kk), null)))));
-      return Promise.all(jk).then((kk => kk.filter((kk => null !== kk))))
+    function jE(EE, mE) {
+      return "achievements" === EE.ffKind && mE ? EE.ffKeys.filter((EE => null !== mE.getFriendsFeedAchievementTitle(EE))) : []
     }
-    var nk = jk(7217),
-      Kk = jk(45252),
-      ak = jk(45211),
-      pk = jk(45258),
-      zk = jk(45197);
-    jk(45589), jk(43765), jk(45596);
-    const Fk = Math.PI - Math.PI / 16,
-      Hk = 6,
-      Zk = Math.PI / 4;
-    let tk = null;
-    const Xk = {},
-      xk = new Map;
 
-    function Jk() {
-      if (null !== tk) return tk;
-      const kk = document.createElement("canvas");
-      kk.classList.add("MobPreviewCanvas");
-      const Rk = new rk.b(kk, !0, {
-        preserveDrawingBuffer: !0
+    function zE(EE) {
+      let {
+        entry: mE,
+        achievements: XE,
+        listed: uE
+      } = EE;
+      const OE = uE ? void 0 : jE(mE, XE)[0],
+        pE = void 0 !== OE && !0 === (null === XE || void 0 === XE ? void 0 : XE.hasFriendsFeedAchievementIcon(OE)) ? OE : void 0;
+      if (void 0 !== pE && XE) return (0, yE.jsx)("span", {
+        className: "PlayerProfileFriendsFeedRowKind PlayerProfileFriendsFeedRowAchievement",
+        children: (0, yE.jsx)(XE.FriendsFeedAchievementIcon, {
+          achievementKey: pE
+        })
       });
-      Rk.y_ = (0, Ik.g)().JA.engine.y_;
-      const jk = new Yk.c(Rk);
-      jk.clearColor = new wk.h(0, 0, 0, 0), jk.ambientColor = new wk.d(1, 1, 1);
-      const yk = new Qk.b("kE", Math.PI / 2, Math.PI / 2, 1, Tk.j.Zero(), jk),
-        Uk = new ck.e("light", new Tk.j(-.1, 1, -.3), jk);
-      return Uk.diffuse = new wk.d(1, 1, 1), Uk.specular = new wk.d(1, 1, 1), Uk.groundColor = new wk.d(.5, .5, .5), jk.onBeforeCameraRenderObservable.add((() => {
-        const kk = (0, Ik.g)();
-        kk.NA && kk.JA.T_.flushWithoutCulling()
-      })), tk = {
-        engine: Rk,
-        OR: jk,
-        canvas: kk,
-        camera: yk
-      }, tk
+      const lE = "played" === mE.ffKind && null !== mE.ffMinutes ? "stopwatch" : oE.d[mE.ffKind];
+      return (0, yE.jsx)("span", {
+        className: `PlayerProfileFriendsFeedRowKind PlayerProfileFriendsFeedRowKind-${mE.ffKind}`,
+        children: (0, yE.jsx)(AE.d, {
+          name: lE
+        })
+      })
     }
 
-    function Nk(kk) {
-      return Xk[kk] ??= (0, Dk.o)(kk, Jk().OR, !0).catch((Rk => {
-        throw delete Xk[kk], Rk
-      })), Xk[kk]
-    }
-
-    function vk(kk) {
-      let Rk = xk.get(kk);
-      return Rk || (Rk = pk.q[kk].loadModel(Jk().OR, !1).then((kk => (kk.zK(!1), kk)), (Rk => {
-        throw xk.delete(kk), Rk
-      })), xk.set(kk, Rk)), Rk
-    }
-
-    function fk(kk) {
-      var Rk, jk, rk;
+    function QE(EE) {
       let {
-        mobType: Yk,
-        variation: Qk,
-        animation: wk
-      } = kk, ck = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, bk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, lk = arguments.length > 3 ? arguments[3] : void 0;
-      const Sk = null !== (Rk = null === ck || void 0 === ck ? void 0 : ck.size) && void 0 !== Rk ? Rk : 1,
-        Hk = null !== (jk = null === ck || void 0 === ck ? void 0 : ck.cosmetics) && void 0 !== jk ? jk : [],
-        Zk = null !== (rk = null === ck || void 0 === ck ? void 0 : ck.Cz) && void 0 !== rk ? rk : null;
-      let tk = !1,
-        Xk = null,
-        xk = null;
+        entry: mE,
+        achievements: XE,
+        beyondNamed: OE
+      } = EE;
       const {
-        engine: fk,
-        OR: ik
-      } = Jk(), Vk = ik.onBeforeRenderObservable.add((() => {
-        var kk;
-        null === (kk = xk) || void 0 === kk || kk.render(fk.getDeltaTime())
-      })), sk = null === Zk ? null : vk(Zk).catch((kk => (console.error(`Mob preview: could not load ${Zk}`, kk), null)));
-      return Promise.all([Nk(Yk), sk, qk(Jk().OR, Hk)]).then((kk => {
-        var Rk, jk, rk, qk;
-        let [Nk, vk, fk] = kk;
-        if (tk) return;
-        const ik = (0, Ik.g)().JA.T_,
-          {
-            hitBoxDimensions: Vk
-          } = (0, Uk.d)(Yk),
-          sk = nk.c / Math.max(Vk.height, Vk.width);
-        if (Xk = (0, Dk.f)(Yk, sk * Sk, !0, !0), ik.setPosition(Xk, bk, -Vk.height * sk / 2 + (null !== (Rk = null === ck || void 0 === ck ? void 0 : ck.lift) && void 0 !== Rk ? Rk : 0) * nk.d, 0), ik.setRotationEulerY(Xk, Fk), Nk.meshApi instanceof ak.d && Hk.length > 0) {
-          for (const [kk, Rk] of Hk) Nk.meshApi.updatePlayerCosmetic(null, Xk, kk, Rk, !0);
-          ! function(kk, Rk) {
-            const jk = (0, Ik.g)().JA.T_;
-            for (const {
-                attachment: Qk,
-                nodes: wk
-              }
-              of kk) {
-              const kk = wk.get(Qk.modelNode);
-              if (!kk) {
-                console.error(`Mob preview: attachment node ${Qk.modelNode} not found in ${Qk.modelGlb}`);
-                continue
-              }
-              let Tk = null;
-              try {
-                Tk = (0, Bk.c)(kk, `${kk.name}Worn`), (0, dk.k)(Tk, Qk, jk, Rk)
-              } catch (Yk) {
-                var rk;
-                console.error(`Mob preview: could not wear ${Qk.modelNode} of ${Qk.modelGlb}`, Yk), null === (rk = Tk) || void 0 === rk || rk.dispose()
-              }
-            }
-          }(fk, Xk)
-        } else Nk.meshApi.updateVariation(Xk, Yk, null !== Qk && void 0 !== Qk ? Qk : "default");
-        null !== Zk && null !== vk && function(kk, Rk, jk, rk) {
-          var Yk;
-          const Qk = pk.q[kk],
-            wk = (0, Gk.n)();
-          (0, Gk.h)(Qk, null === (Yk = (0, Kk.e)(jk).meshMetadata.heldItemPositionParams) || void 0 === Yk ? void 0 : Yk.itemOffset, wk);
-          const ck = zk.d * wk.XA.y,
-            Uk = wk.usesQuaternion ? wk.quaternion : Tk.e.FromEulerVector(wk.rotation),
-            Ak = new yk.e(`${Rk.name}Hand`, Jk().OR);
-          Ak.position.U_((0, Lk.b)(wk.position, Uk, ck, Qk.heldModelOffsetY())), Ak.rotationQuaternion = Uk, Ak.XA.set(wk.XA.x, ck, wk.XA.z), Rk.clone(`${Rk.name}Held`, Ak).zK(!0);
-          const Ck = (0, Ik.g)().JA.T_;
-          Ck.attachTransformNode(Ak, rk, Ck.getNamedNode(rk, "ArmRightMesh"))
-        }(Zk, vk, Yk, Xk), ik.set(Xk, "aOpacity", 1);
-        const uk = null !== (jk = (0, Kk.e)(Yk).meshMetadata.lifeformTypeForModelOverride) && void 0 !== jk ? jk : Yk;
-        xk = new Ek.b, xk.thinInstMgr = ik, xk.Q_ = Xk, xk.A_ = ik.JN(Xk, 0), xk.modelLifeformType = uk, xk.nodeNameAliases = null !== (rk = null === (qk = (0, Ak.e)(uk)) || void 0 === qk ? void 0 : qk.nodeNameAliases) && void 0 !== rk ? rk : null, xk.startAnimation(wk, Ck.e.Movement), null === lk || void 0 === lk || lk()
-      })).catch((kk => {
-        console.error(`Mob preview: could not load ${Yk}`, kk)
-      })), () => {
-        tk = !0, ik.onBeforeRenderObservable.remove(Vk), null !== Xk && (0, Ik.g)().JA.T_.delete(Xk)
-      }
+        t: pE
+      } = (0, CE.F)(), [lE, UE] = (0, uE.useState)(!1), DE = (0, uE.useRef)(null), qE = jE(mE, XE);
+      if ((0, uE.useEffect)((() => {
+          var EE;
+          lE && (null === (EE = DE.current) || void 0 === EE || EE.focus())
+        }), [lE]), "achievements" !== mE.ffKind || !XE || 0 === qE.length) return null;
+      if (1 === qE.length) return (0, yE.jsx)("div", {
+        className: "PlayerProfileFriendsFeedRowAchievementSingle",
+        children: XE.getFriendsFeedAchievementDescription(qE[0])
+      });
+      const IE = OE ? qE.slice(1) : qE,
+        cE = qE.length - IE.length,
+        LE = OE ? 1 / 0 : oE.b,
+        {
+          listed: ME,
+          more: eE,
+          canOpen: PE
+        } = (0, oE.h)(IE, mE.ffCount - cE, lE, LE);
+      return (0, yE.jsxs)("ul", {
+        className: "PlayerProfileFriendsFeedRowAchievements",
+        children: [ME.map(((EE, mE) => {
+          const uE = lE && mE === LE;
+          return (0, yE.jsxs)("li", {
+            ref: uE ? DE : void 0,
+            tabIndex: uE ? -1 : void 0,
+            className: "PlayerProfileFriendsFeedRowAchievementItem",
+            children: [XE.hasFriendsFeedAchievementIcon(EE) ? (0, yE.jsx)(XE.FriendsFeedAchievementIcon, {
+              achievementKey: EE
+            }) : (0, yE.jsx)("span", {
+              className: "PlayerProfileFriendsFeedRowKind PlayerProfileFriendsFeedRowKind-achievements",
+              children: (0, yE.jsx)(AE.d, {
+                name: oE.d.achievements
+              })
+            }), (0, yE.jsxs)("span", {
+              className: "PlayerProfileFriendsFeedRowAchievementText",
+              children: [(0, yE.jsx)("span", {
+                className: "PlayerProfileFriendsFeedRowAchievementTitle",
+                children: XE.getFriendsFeedAchievementTitle(EE)
+              }), (0, yE.jsx)("span", {
+                className: "PlayerProfileFriendsFeedRowAchievementDescription",
+                children: XE.getFriendsFeedAchievementDescription(EE)
+              })]
+            })]
+          }, EE)
+        })), eE > 0 && (0, yE.jsx)("li", {
+          className: "PlayerProfileFriendsFeedRowAchievementMore",
+          children: PE ? (0, yE.jsx)("button", {
+            type: "button",
+            className: "PlayerProfileFriendsFeedRowAchievementMoreButton",
+            onClick: () => {
+              UE(!0)
+            },
+            children: pE("friendsFeed:andMore", {
+              count: eE
+            })
+          }) : pE("friendsFeed:andMore", {
+            count: eE
+          })
+        })]
+      })
     }
-
-    function ik(kk) {
+    const SE = (0, uE.memo)((function(EE) {
       let {
-        mobType: Rk,
-        variation: jk,
-        metaInfo: rk,
-        tamed: Yk
-      } = kk, Qk = !1, wk = null, Tk = 0;
-      const ck = (0, Ik.g)(),
-        yk = ck.JA.T_,
-        Uk = kk => {
-          Tk += Zk * (kk / 1e3) % (2 * Math.PI), yk.setRotationEulerY(wk, Tk)
-        };
-      return Nk(Rk).then((kk => {
-        if (Qk) return;
-        wk = (0, Dk.f)(Rk, Hk, !0, !0), yk.setPosition(wk, 0, -Hk, 0), kk.meshApi.updateVariation(wk, Rk, jk);
-        const Tk = {
-          wool: "Sheared" !== rk,
-          saddle: "Saddled" === rk,
-          antlers: "Antlers" === rk,
-          collar: Yk
-        };
-        for (const [Rk, jk] of Object.entries(Tk)) yk.hasGroup(wk, Rk) && kk.meshApi.setMeshGroupVisibility(wk, Rk, jk);
-        yk.set(wk, "aOpacity", 1), ck.on("renderTickBegin", Uk)
-      })).catch((kk => {
-        console.error(`Pet preview: could not load ${Rk}`, kk)
-      })), () => {
-        Qk = !0, ck.off("renderTickBegin", Uk), null !== wk && yk.delete(wk)
-      }
+        entry: mE,
+        player: XE,
+        isYou: OE,
+        names: pE,
+        nowMs: UE,
+        achievements: DE,
+        expanded: qE
+      } = EE;
+      const {
+        t: IE,
+        selectedLanguage: cE
+      } = (0, CE.F)(), LE = jE(mE, DE).length, ME = qE && LE >= 2, [eE, AE] = (0, uE.useState)(!1), PE = !ME && LE >= 2, JE = (0, oE.f)(IE, mE, OE, ME ? function(EE) {
+        return {
+          ...EE,
+          achievementTitle: () => null
+        }
+      }(pE) : pE), TE = "homePage:profileTimeAgo", bE = "streakMilestone" === mE.ffKind || "streakLost" === mE.ffKind ? null : IE(TE, {
+        time: (0, lE.O)((0, CE.q)(cE.code, TE), mE.ffAt, UE)
+      });
+      return (0, yE.jsxs)("li", {
+        className: "PlayerProfileFriendsFeedRow",
+        children: [(0, yE.jsx)(iE, {
+          player: XE,
+          isYou: OE
+        }), (0, yE.jsx)(zE, {
+          entry: mE,
+          achievements: DE,
+          listed: ME
+        }), (0, yE.jsx)("span", {
+          className: "PlayerProfileFriendsFeedRowText",
+          children: (0, oE.r)(IE, JE).map(((EE, mE) => {
+            if ("ffText" in EE) return (0, yE.jsx)("span", {
+              children: EE.ffText
+            }, mE);
+            if ("more" === EE.ffSlot) {
+              const EE = IE("friendsFeed:achievementMore", {
+                count: JE.values.count
+              });
+              return PE ? (0, yE.jsx)("button", {
+                type: "button",
+                className: "PlayerProfileFriendsFeedAchievementMore",
+                "aria-expanded": eE,
+                onClick: () => {
+                  AE((EE => !EE))
+                },
+                children: EE
+              }, mE) : (0, yE.jsx)("span", {
+                children: EE
+              }, mE)
+            }
+            return "player" === EE.ffSlot ? (0, yE.jsx)(sE, {
+              player: XE,
+              isYou: OE
+            }, mE) : (0, yE.jsx)(RE, {
+              game: JE.game
+            }, mE)
+          }))
+        }), null !== bE && (0, yE.jsx)("span", {
+          className: "PlayerProfileFriendsFeedRowTime",
+          children: bE
+        }), (qE || PE && eE) && (0, yE.jsx)(QE, {
+          entry: mE,
+          achievements: DE,
+          beyondNamed: !qE
+        })]
+      })
+    }));
+
+    function iE(EE) {
+      var mE;
+      let {
+        player: XE,
+        isYou: uE
+      } = EE;
+      const OE = (0, yE.jsx)(LE.e, {
+        cosmetics: null !== (mE = null === XE || void 0 === XE ? void 0 : XE.ffCosmetics) && void 0 !== mE ? mE : {}
+      });
+      return uE || !XE ? (0, yE.jsx)("span", {
+        className: "PlayerProfileFriendsFeedRowHead",
+        children: OE
+      }) : (0, yE.jsx)(eE.LinkPreserveSearch, {
+        className: "PlayerProfileFriendsFeedRowHead",
+        to: (0, UE.i)({
+          urlId: XE.ffUrlId,
+          name: XE.ffName
+        }),
+        tabIndex: -1,
+        "aria-hidden": !0,
+        children: OE
+      })
     }
-    class Vk {
-      constructor(kk, Rk) {
-        let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .8;
-        this.place = Rk, this.remove = null;
-        const {
-          engine: rk,
-          OR: Yk,
-          canvas: Qk,
-          camera: wk
-        } = Jk();
-        kk.appendChild(Qk), wk.fov = jk, wk.radius = nk.d / (2 * Math.tan(jk / 2)), rk.resize(), rk.runRenderLoop((() => {
-          Yk.render()
-        }))
-      }
-      show(kk) {
-        var Rk;
-        null === (Rk = this.remove) || void 0 === Rk || Rk.call(this), this.remove = this.place(kk)
-      }
-      resize(kk, Rk) {
-        const {
-          engine: jk,
-          canvas: rk
-        } = Jk();
-        rk.width = kk, rk.height = Rk, jk.resize()
-      }
-      close() {
-        var kk;
-        Jk().engine.stopRenderLoop(), null === (kk = this.remove) || void 0 === kk || kk.call(this), this.remove = null
-      }
+
+    function sE(EE) {
+      let {
+        player: mE,
+        isYou: XE
+      } = EE;
+      const {
+        t: uE
+      } = (0, CE.F)();
+      return XE || !mE ? (0, yE.jsx)("span", {
+        className: "PlayerProfileFriendsFeedName",
+        children: XE ? uE("friendsFeed:you") : "?"
+      }) : (0, yE.jsx)(eE.LinkPreserveSearch, {
+        className: "PlayerProfileFriendsFeedName PlayerProfileFriendsFeedLink",
+        to: (0, UE.i)({
+          urlId: mE.ffUrlId,
+          name: mE.ffName
+        }),
+        children: mE.ffName
+      })
     }
-    class sk {
-      constructor(kk) {
-        this.preview = void 0, this.view = {
-          figures: [],
-          shown: []
-        }, this.aspect = 1, this.placed = [], this.drawnView = null, this.preview = new Vk(kk, (() => () => {}), .3)
-      }
-      show(kk) {
-        kk.figures !== this.view.figures && this.preload(kk.figures), this.view = kk, this.place()
-      }
-      resize(kk, Rk) {
-        this.preview.resize(kk, Rk), this.aspect = kk / Rk, this.place()
-      }
-      close() {
-        this.preview.close();
-        for (const kk of this.placed) null === kk || void 0 === kk || kk.remove();
-        this.placed = [], this.drawnView = null
-      }
-      preload(kk) {
-        const Rk = () => {};
-        Nk("NPC").catch(Rk);
-        for (const {
-            Cz: jk,
-            cosmetics: rk
+
+    function RE(EE) {
+      let {
+        game: mE
+      } = EE;
+      return mE ? null === mE.path ? (0, yE.jsx)("span", {
+        className: "PlayerProfileFriendsFeedGame",
+        children: mE.name
+      }) : (0, yE.jsx)(eE.LinkPreserveSearch, {
+        className: "PlayerProfileFriendsFeedGame PlayerProfileFriendsFeedLink",
+        to: mE.path,
+        children: mE.name
+      }) : null
+    }
+
+    function BE(EE) {
+      let {
+        feed: mE
+      } = EE;
+      return 0 === mE.entries.length ? null : (0, yE.jsx)(fE, {
+        feed: mE
+      })
+    }
+
+    function fE(EE) {
+      let {
+        feed: mE
+      } = EE;
+      const {
+        t: XE
+      } = (0, CE.F)(), [OE, pE] = (0, uE.useState)(bE), lE = (0, uE.useMemo)((() => (0, oE.o)(mE.entries)), [mE]), UE = OE >= lE.length;
+      return (0, yE.jsxs)("section", {
+        className: "PlayerProfileFriendsFeed",
+        children: [(0, yE.jsx)("h2", {
+          className: "PlayerProfileSectionTitle SmallTextBold",
+          children: XE(mE.isOwn ? "friendsFeed:title" : "friendsFeed:friendTitle")
+        }), (0, yE.jsx)(KE, {
+          feed: mE,
+          entries: lE.slice(0, mE.isOwn ? bE : OE),
+          expanded: !1
+        }), lE.length > bE && (mE.isOwn ? (0, yE.jsx)(eE.LinkPreserveSearch, {
+          className: "PlayerProfileFriendsFeedSeeAll",
+          to: TE.d,
+          children: XE("friendsFeed:seeAll")
+        }) : (0, yE.jsx)(ME.e, {
+          className: "PlayerProfileFriendsFeedMore",
+          onClick: () => {
+            pE((EE => UE ? bE : EE + HE))
+          },
+          children: XE(UE ? "homePage:seeLess" : "homePage:seeMore")
+        }))]
+      })
+    }
+
+    function KE(EE) {
+      let {
+        feed: mE,
+        entries: XE,
+        expanded: OE
+      } = EE;
+      const {
+        t: lE,
+        selectedLanguage: UE
+      } = (0, CE.F)(), DE = function() {
+        const [EE, mE] = (0, uE.useState)(null);
+        return (0, uE.useEffect)((() => {
+          let EE = !1;
+          return null === hE || void 0 === hE || hE().then((XE => {
+            EE || mE(XE)
+          })).catch((EE => {
+            console.error("Failed to load achievement titles", EE)
+          })), () => {
+            EE = !0
           }
-          of kk) null !== jk && vk(jk).catch(Rk), qk(Jk().OR, rk).catch(Rk)
-      }
-      place() {
-        const {
-          figures: kk,
-          shown: Rk
-        } = this.view, jk = kk.map(((jk, rk) => {
-          var Yk;
-          const Qk = null !== (Yk = this.placed[rk]) && void 0 !== Yk ? Yk : null;
-          if (!Rk[rk]) return null === Qk || void 0 === Qk || Qk.remove(), null;
-          const wk = (Tk = (rk + .5) / kk.length, ck = this.aspect, (.5 - Tk) * nk.d * ck);
-          var Tk, ck;
-          if (null !== Qk && Qk.figure === jk && Qk.x === wk) return Qk;
-          null === Qk || void 0 === Qk || Qk.remove();
-          const yk = {
-            figure: jk,
-            x: wk,
-            placed: !1,
-            remove: () => {}
-          };
-          return yk.remove = function(kk, Rk, jk) {
-            return fk({
-              mobType: "NPC",
-              variation: null,
-              animation: kk.animation
-            }, kk, Rk, jk)
-          }(jk, wk, (() => {
-            yk.placed = !0, this.checkDrawn()
-          })), yk
-        }));
-        for (const rk of this.placed.slice(kk.length)) null === rk || void 0 === rk || rk.remove();
-        this.placed = jk, this.checkDrawn()
-      }
-      checkDrawn() {
-        const {
-          view: kk
-        } = this;
-        this.placed.every(((Rk, jk) => !kk.shown[jk] || !0 === (null === Rk || void 0 === Rk ? void 0 : Rk.placed))) && this.drawnView !== kk && (this.drawnView = kk, Jk().OR.onAfterRenderObservable.addOnce((() => {
-          var Rk;
-          this.view === kk && this.drawnView === kk && (null === (Rk = kk.onDrawn) || void 0 === Rk || Rk.call(kk))
-        })))
-      }
-    }
-
-    function uk(kk) {
-      return new Vk(kk, fk)
-    }
-
-    function Pk(kk) {
-      return new sk(kk)
-    }
-
-    function mk(kk) {
-      return new Vk(kk, ik)
+        }), []), EE
+      }(), LE = mE.fetchedAt, ME = (0, uE.useMemo)((() => ({
+        bloxdGame: EE => function(EE, mE) {
+          const XE = (0, JE.r)(mE),
+            uE = (0, JE.e)(EE, XE);
+          return null === uE ? null : {
+            name: uE,
+            path: "classic_worlds" === XE ? null : (0, qE.A)(XE)
+          }
+        }(lE, EE),
+        customGamePath: qE.l,
+        achievementTitle: EE => {
+          var mE;
+          return null !== (mE = null === DE || void 0 === DE ? void 0 : DE.getFriendsFeedAchievementTitle(EE)) && void 0 !== mE ? mE : null
+        },
+        formatMinutes: IE.e
+      })), [UE.code, DE]), eE = mE.viewerName.toLowerCase(), AE = (0, oE.k)(XE), TE = (0, CE.q)(UE.code, "friendsFeed:today"), bE = (0, PE.s)();
+      return (0, yE.jsx)(cE.e, {
+        level: 2,
+        surface: "panel",
+        className: pE()("PlayerProfileFriendsFeedList", {
+          PlayerProfileFriendsFeedListPortrait: bE
+        }),
+        children: AE.map((EE => (0, yE.jsxs)("div", {
+          className: "PlayerProfileFriendsFeedDay",
+          children: [(0, yE.jsx)("div", {
+            className: "PlayerProfileFriendsFeedDayLabel SmallTextLight",
+            children: (0, oE.e)(lE, TE, EE.dayStart, LE)
+          }), (0, yE.jsx)("ul", {
+            className: "PlayerProfileFriendsFeedRows",
+            children: EE.entries.map(((EE, XE) => {
+              const uE = mE.players[EE.ffPlayer];
+              return (0, yE.jsx)(SE, {
+                entry: EE,
+                player: uE,
+                isYou: (null === uE || void 0 === uE ? void 0 : uE.ffName.toLowerCase()) === eE,
+                names: ME,
+                nowMs: LE,
+                achievements: DE,
+                expanded: OE
+              }, `${EE.ffKind}|${EE.ffPlayer}|${EE.ffAt}|${XE}`)
+            }))
+          })]
+        }, EE.dayStart)))
+      })
     }
   },
-  9668: (kk, Rk, jk) => {
-    function rk(kk) {
-      let Rk = Qk[kk];
-      const jk = kk.split(" ");
-      if (jk.splice(jk.length - 2, 2), jk.length > 0) {
-        const kk = jk.join(" "),
-          rk = Yk[kk];
-        rk && (Rk = rk)
-      }
-      return Rk
-    }
-    jk.d(Rk, {
-      c: () => Qk,
-      f: () => rk
+  9992: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => lE,
+      d: () => pE,
+      e: () => AE,
+      f: () => DE,
+      h: () => UE,
+      k: () => eE,
+      o: () => ME,
+      r: () => CE
     });
-    const Yk = {
-        Black: [29, 29, 33],
-        Red: [176, 46, 38],
-        Green: [94, 124, 22],
-        Brown: [131, 84, 50],
-        Blue: [60, 68, 170],
-        Purple: [137, 50, 184],
-        Cyan: [22, 156, 156],
-        "Light Gray": [157, 157, 151],
-        Gray: [71, 79, 82],
-        Pink: [243, 139, 170],
-        Lime: [128, 199, 31],
-        Yellow: [254, 216, 61],
-        "Light Blue": [58, 179, 218],
-        Magenta: [199, 78, 189],
-        Orange: [249, 128, 29],
-        White: [249, 255, 254]
+    var uE = XE(9999),
+      OE = XE(460);
+    const pE = {
+        published: "hammer",
+        achievements: "trophy",
+        played: "gamepad",
+        streakMilestone: "fire",
+        streakLost: "heart-crack"
       },
-      Qk = {
-        "Wood Helmet": [163, 120, 69],
-        "Wood Chestplate": [163, 120, 69],
-        "Wood Leggings": [163, 120, 69],
-        "Wood Boots": [163, 120, 69],
-        "Wood Gauntlets": [163, 120, 69]
+      lE = 3;
+
+    function UE(EE, mE, XE, uE) {
+      const OE = XE ? EE : EE.slice(0, uE);
+      return {
+        listed: OE,
+        more: Math.max(0, mE - OE.length),
+        canOpen: OE.length < EE.length
       }
+    }
+
+    function DE(EE, mE, XE, uE) {
+      switch (mE.ffKind) {
+        case "published": {
+          const EE = uE.customGamePath({
+            schematicId: mE.ffSchematicId,
+            urlId: mE.ffGameUrlId,
+            name: mE.ffGameName
+          });
+          return {
+            key: "friendsFeed:published",
+            values: {},
+            game: {
+              name: mE.ffGameName,
+              path: EE
+            }
+          }
+        }
+        case "achievements": {
+          const EE = mE.ffKeys.map(uE.achievementTitle).find((EE => null !== EE));
+          if (EE) {
+            const XE = mE.ffCount - 1;
+            return XE > 0 ? {
+              key: "friendsFeed:achievementAndMore",
+              values: {
+                achievement: EE,
+                count: XE
+              },
+              game: null
+            } : {
+              key: "friendsFeed:achievement",
+              values: {
+                achievement: EE
+              },
+              game: null
+            }
+          }
+          return 1 === mE.ffCount ? {
+            key: "friendsFeed:achievementsOne",
+            values: {},
+            game: null
+          } : {
+            key: "friendsFeed:achievementsMany",
+            values: {
+              count: mE.ffCount
+            },
+            game: null
+          }
+        }
+        case "played": {
+          const XE = mE.ffPlayed;
+          let pE;
+          var OE;
+          if ("ffGame" in XE) pE = null !== (OE = uE.bloxdGame(XE.ffGame)) && void 0 !== OE ? OE : {
+            name: EE("friendsFeed:aGame"),
+            path: null
+          };
+          else pE = null === XE.ffGameName || null === XE.ffSchematicId ? {
+            name: EE("friendsFeed:aWorld"),
+            path: null
+          } : {
+            name: XE.ffGameName,
+            path: uE.customGamePath({
+              schematicId: XE.ffSchematicId,
+              urlId: XE.ffGameUrlId,
+              name: XE.ffGameName
+            })
+          };
+          return null === mE.ffMinutes ? {
+            key: "friendsFeed:played",
+            values: {},
+            game: pE
+          } : {
+            key: "friendsFeed:playedFor",
+            values: {
+              time: uE.formatMinutes(mE.ffMinutes)
+            },
+            game: pE
+          }
+        }
+        case "streakMilestone":
+          return {
+            key: "friendsFeed:streakMilestone", values: {
+              count: mE.ffDays
+            }, game: null
+          };
+        case "streakLost":
+          return {
+            key: XE ? "friendsFeed:streakLostYou" : "friendsFeed:streakLost", values: {
+              count: mE.ffDays
+            }, game: null
+          }
+      }
+    }
+    const qE = "\0";
+
+    function CE(EE, mE) {
+      return EE(mE.key, {
+        ...mE.values,
+        player: `${qE}player${qE}`,
+        game: `${qE}game${qE}`,
+        more: `${qE}more${qE}`
+      }).split(qE).map(((EE, mE) => mE % 2 === 1 ? {
+        ffSlot: EE
+      } : {
+        ffText: EE
+      })).filter((EE => !("ffText" in EE) || "" !== EE.ffText))
+    }
+
+    function IE(EE) {
+      const mE = new Date(EE);
+      return mE.setHours(0, 0, 0, 0), mE.getTime()
+    }
+
+    function cE(EE) {
+      switch (EE.ffKind) {
+        case "played": {
+          const mE = EE.ffPlayed;
+          if (!("ffGame" in mE) && null === mE.ffSchematicId) return null;
+          const XE = "ffGame" in mE ? `g${mE.ffGame}` : `c${mE.ffSchematicId}`;
+          return `${EE.ffPlayer}|played|${XE}|${IE(EE.ffAt)}`
+        }
+        case "achievements":
+          return `${EE.ffPlayer}|achievements|${IE(EE.ffAt)}`;
+        default:
+          return null
+      }
+    }
+
+    function LE(EE, mE) {
+      if ("played" === EE.ffKind && "played" === mE.ffKind) {
+        const XE = null === EE.ffMinutes || null === mE.ffMinutes ? null : EE.ffMinutes + mE.ffMinutes;
+        return {
+          ...EE,
+          ffAt: Math.max(EE.ffAt, mE.ffAt),
+          ffMinutes: XE
+        }
+      }
+      if ("achievements" === EE.ffKind && "achievements" === mE.ffKind) {
+        const XE = Array.from(new Set([...EE.ffKeys, ...mE.ffKeys])).slice(0, uE.b);
+        return {
+          ...EE,
+          ffAt: Math.max(EE.ffAt, mE.ffAt),
+          ffKeys: XE,
+          ffCount: EE.ffCount + mE.ffCount
+        }
+      }
+      return EE
+    }
+
+    function ME(EE) {
+      const mE = [],
+        XE = new Map;
+      for (const uE of function(EE) {
+          return EE.map((EE => {
+            if ("streakMilestone" !== EE.ffKind && "streakLost" !== EE.ffKind || EE.ffAt % OE.f !== OE.f - 1) return EE;
+            const mE = new Date(EE.ffAt),
+              XE = new Date(mE.getUTCFullYear(), mE.getUTCMonth(), mE.getUTCDate(), 12).getTime();
+            return {
+              ...EE,
+              ffAt: Math.min(EE.ffAt, XE)
+            }
+          })).sort(((EE, mE) => mE.ffAt - EE.ffAt))
+        }(EE)) {
+        const EE = cE(uE),
+          OE = null === EE ? void 0 : XE.get(EE);
+        void 0 === OE ? (null !== EE && XE.set(EE, mE.length), mE.push(uE)) : mE[OE] = LE(mE[OE], uE)
+      }
+      return mE
+    }
+
+    function eE(EE) {
+      const mE = [];
+      for (const XE of EE) {
+        const EE = IE(XE.ffAt),
+          uE = mE[mE.length - 1];
+        (null === uE || void 0 === uE ? void 0 : uE.dayStart) === EE ? uE.entries.push(XE) : mE.push({
+          dayStart: EE,
+          entries: [XE]
+        })
+      }
+      return mE
+    }
+
+    function AE(EE, mE, XE, uE) {
+      const OE = IE(uE);
+      if (XE >= OE) return EE("friendsFeed:today");
+      const pE = new Date(OE);
+      return pE.setDate(pE.getDate() - 1), XE >= pE.getTime() ? EE("friendsFeed:yesterday") : new Date(XE).toLocaleDateString(mE, {
+        weekday: "short",
+        month: "short",
+        day: "numeric"
+      })
+    }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

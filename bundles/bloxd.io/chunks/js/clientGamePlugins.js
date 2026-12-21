@@ -1,111 +1,577 @@
-export const id = 37;
-export const ids = [37];
+export const id = 36;
+export const ids = [36];
 export const modules = {
-  45514: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      d: () => Ak,
-      h: () => rk,
-      k: () => yk,
-      m: () => Yk,
-      n: () => wk,
-      p: () => Tk,
-      s: () => ck
+  41928: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => UE,
+      d: () => DE
     });
-    const rk = 1.001,
-      Yk = .501,
-      Qk = .025,
-      wk = .75,
-      Tk = .375,
-      ck = 1 - (1 - wk) / (1 - Tk);
-    const yk = .08,
-      Uk = 4;
+    var uE = XE(86),
+      OE = XE(33),
+      pE = XE(1979);
+    const lE = "crouchKeyHint";
 
-    function Ak() {
-      const kk = Yk,
-        Rk = Qk,
-        jk = kk - Rk / 2,
-        rk = (2 * kk - 2 * Rk) / (2 * Uk - 1),
-        wk = [];
-      for (const Yk of [-jk, jk])
-        for (const Qk of [-jk, jk])
-          for (let jk = 0; jk < Uk; jk++) {
-            const Tk = -kk + Rk + rk * (2 * jk + .5);
-            wk.push([rk, Rk, Rk, Tk, Yk, Qk]), wk.push([Rk, rk, Rk, Yk, Tk, Qk]), wk.push([Rk, Rk, rk, Yk, Qk, Tk])
-          }
-      for (const Yk of [-jk, jk])
-        for (const kk of [-jk, jk])
-          for (const rk of [-jk, jk]) wk.push([Rk, Rk, Rk, Yk, kk, rk]);
-      return wk
+    function UE(EE) {
+      OE.n.DI(lE, EE)
+    }
+
+    function DE() {
+      const [EE, mE] = (0, uE.useState)(!1), XE = (0, uE.useRef)(null);
+      return (0, pE.c)("crouchKeyHint", (EE => {
+        null !== XE.current && clearTimeout(XE.current), mE(EE > 0), XE.current = EE > 0 ? setTimeout((() => {
+          mE(!1)
+        }), EE) : null
+      })), (0, uE.useEffect)((() => () => {
+        null !== XE.current && clearTimeout(XE.current)
+      }), []), EE
     }
   },
-  45675: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      d: () => Qk,
-      g: () => wk
+  64415: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => qE,
+      f: () => uE,
+      g: () => UE,
+      i: () => OE,
+      k: () => lE
     });
-    var rk = jk(3992);
+    const uE = 1.001,
+      OE = .501,
+      pE = .025,
+      lE = .75;
+    const UE = .08,
+      DE = 4;
 
-    function Yk(kk) {
-      return void 0 === kk ? void 0 : [kk[0], kk[1], kk[2]]
+    function qE() {
+      const EE = OE,
+        mE = pE,
+        XE = EE - mE / 2,
+        uE = (2 * EE - 2 * mE) / (2 * DE - 1),
+        lE = [];
+      for (const OE of [-XE, XE])
+        for (const pE of [-XE, XE])
+          for (let XE = 0; XE < DE; XE++) {
+            const UE = -EE + mE + uE * (2 * XE + .5);
+            lE.push([uE, mE, mE, UE, OE, pE]), lE.push([mE, uE, mE, OE, UE, pE]), lE.push([mE, mE, uE, OE, pE, UE])
+          }
+      for (const OE of [-XE, XE])
+        for (const EE of [-XE, XE])
+          for (const uE of [-XE, XE]) lE.push([mE, mE, mE, OE, EE, uE]);
+      return lE
+    }
+  },
+  53964: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => pE,
+      d: () => lE
+    });
+    var uE = XE(3930);
+
+    function OE(EE) {
+      return void 0 === EE ? void 0 : [EE[0], EE[1], EE[2]]
     }
 
-    function Qk(kk) {
-      const Rk = kk.particles;
+    function pE(EE) {
+      const mE = EE.particles;
       return {
         opts: {
-          texture: Rk.texture,
-          capacity: Rk.capacity,
-          minLifeTime: Rk.minLifeTime,
-          maxLifeTime: Rk.maxLifeTime,
-          minSize: Rk.minSize,
-          maxSize: Rk.maxSize,
-          minEmitPower: Rk.minEmitPower,
-          maxEmitPower: Rk.maxEmitPower,
-          emitRate: Rk.emitRate,
-          gravity: Yk(Rk.gravity),
-          dir1: Yk(Rk.dir1),
-          dir2: Yk(Rk.dir2),
-          colorGradients: Rk.colorGradients,
-          blendMode: Rk.blendMode
+          texture: mE.texture,
+          capacity: mE.capacity,
+          minLifeTime: mE.minLifeTime,
+          maxLifeTime: mE.maxLifeTime,
+          minSize: mE.minSize,
+          maxSize: mE.maxSize,
+          minEmitPower: mE.minEmitPower,
+          maxEmitPower: mE.maxEmitPower,
+          emitRate: mE.emitRate,
+          gravity: OE(mE.gravity),
+          dir1: OE(mE.dir1),
+          dir2: OE(mE.dir2),
+          colorGradients: mE.colorGradients,
+          blendMode: mE.blendMode
         },
-        half: [Rk.width / 2, Rk.height / 2, Rk.depth / 2]
+        half: [mE.width / 2, mE.height / 2, mE.depth / 2]
       }
     }
 
-    function wk(kk, Rk) {
-      const jk = jk => {
-        switch (kk.blendMode) {
-          case rk.g.OneOne:
-            return [jk[0] * Rk, jk[1] * Rk, jk[2] * Rk, jk[3]];
-          case rk.g.Multiply:
-            return [255 - (255 - jk[0]) * Rk, 255 - (255 - jk[1]) * Rk, 255 - (255 - jk[2]) * Rk, jk[3]];
+    function lE(EE, mE) {
+      const XE = XE => {
+        switch (EE.blendMode) {
+          case uE.c.OneOne:
+            return [XE[0] * mE, XE[1] * mE, XE[2] * mE, XE[3]];
+          case uE.c.Multiply:
+            return [255 - (255 - XE[0]) * mE, 255 - (255 - XE[1]) * mE, 255 - (255 - XE[2]) * mE, XE[3]];
           default:
-            return [jk[0], jk[1], jk[2], jk[3] * Rk]
+            return [XE[0], XE[1], XE[2], XE[3] * mE]
         }
       };
       return {
-        ...kk,
-        colorGradients: kk.colorGradients.map((kk => ({
-          ...kk,
-          minColor: jk(kk.minColor),
-          ...kk.maxColor && {
-            maxColor: jk(kk.maxColor)
+        ...EE,
+        colorGradients: EE.colorGradients.map((EE => ({
+          ...EE,
+          minColor: XE(EE.minColor),
+          ...EE.maxColor && {
+            maxColor: XE(EE.maxColor)
           }
         })))
       }
     }
   },
-  45668: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      e: () => ck,
-      i: () => Uk,
-      k: () => yk,
-      n: () => Ck
+  7915: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => CE,
+      i: () => IE
     });
-    var rk = jk(163),
-      Yk = jk(3284),
-      Qk = jk(4917);
-    const wk = {
+    var uE = XE(7917),
+      OE = XE(25);
+    const pE = .25,
+      lE = .85,
+      UE = .02,
+      DE = .01;
+
+    function qE(EE, mE, XE, uE, OE, pE, UE) {
+      const {
+        waveform: DE,
+        pitchHz: qE,
+        attackMs: CE,
+        releaseMs: IE,
+        lowpassHz: cE
+      } = XE, LE = OE + uE.durationMs / 1e3, ME = qE * 2 ** (uE.semitones / 12), eE = EE.createOscillator();
+      eE.type = DE, eE.frequency.setValueAtTime(ME, OE), eE.frequency.exponentialRampToValueAtTime(ME * 2 ** (uE.glideSemitones / 12), LE);
+      const AE = OE + Math.min(CE, uE.durationMs) / 1e3,
+        PE = EE.createGain();
+      PE.gain.setValueAtTime(0, OE), PE.gain.linearRampToValueAtTime(pE, AE), PE.gain.linearRampToValueAtTime(pE * lE, Math.max(AE, LE - IE / 1e3)), PE.gain.linearRampToValueAtTime(0, LE);
+      const oE = [eE];
+      if (null !== cE) {
+        const mE = EE.createBiquadFilter();
+        mE.type = "lowpass", mE.frequency.value = cE, oE.push(mE)
+      }
+      oE.push(PE, mE);
+      for (let lE = 1; lE < oE.length; lE++) oE[lE - 1].connect(oE[lE]);
+      return eE.onended = () => {
+        for (const EE of oE.slice(0, -1)) EE.disconnect();
+        UE()
+      }, eE.start(OE), eE.stop(LE), eE
+    }
+
+    function CE(EE, mE, XE, uE, OE, lE) {
+      if (0 === uE.length) return lE(), () => {};
+      const CE = pE * XE.volume * OE,
+        IE = EE.createGain();
+      IE.connect(mE);
+      const cE = EE.currentTime + UE,
+        LE = new Set;
+      for (const pE of uE) {
+        const mE = qE(EE, IE, XE, pE, cE + pE.atMs / 1e3, CE * pE.level, (() => {
+          LE.delete(mE), 0 === LE.size && (IE.disconnect(), lE())
+        }));
+        LE.add(mE)
+      }
+      return () => {
+        const mE = EE.currentTime;
+        IE.gain.setTargetAtTime(0, mE, DE);
+        for (const EE of LE) try {
+          EE.stop(mE + 5 * DE)
+        } catch {}
+      }
+    }
+
+    function IE(EE, mE) {
+      var XE;
+      const pE = uE.Howler.ctx,
+        lE = uE.Howler.masterGain;
+      if (!pE || !lE || !OE.e.get("soundOnFromAd")) return () => {};
+      const UE = uE.Howler;
+      return null === (XE = UE._autoResume) || void 0 === XE || XE.call(UE), CE(pE, lE, EE, mE, OE.e.get("soundVolume"), (() => {
+        var EE;
+        null === (EE = UE._autoSuspend) || void 0 === EE || EE.call(UE)
+      }))
+    }
+  },
+  64386: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      closeClientGame: () => oX,
+      createDefaultClientPlugins: () => PX
+    });
+    var uE = XE(460);
+
+    function OE() {
+      let EE;
+      return {
+        onCreate(mE) {
+          EE = mE
+        },
+        altVetoBlocks: ["Iron Chest"],
+        onPlayerAttemptAltAction(mE, XE, OE, pE, lE, UE) {
+          var DE, qE;
+          if ("Iron Chest" !== EE.getMetaInfo(lE).rootName) return;
+          if (!EE.hasEffect(mE, "Thief")) return;
+          const CE = EE.getBlockData(XE, OE, pE);
+          return EE.getPlayerDbId(mE) !== (null === CE || void 0 === CE || null === (DE = CE.persisted) || void 0 === DE || null === (qE = DE.shared) || void 0 === qE ? void 0 : qE.ownerDbId) ? (EE.sendMessage(mE, [{
+            str: {
+              translationKey: "ironChest:thievesCannotOpen"
+            },
+            style: {
+              color: uE.r.redUiText
+            }
+          }]), "preventAction") : void 0
+        }
+      }
+    }
+    var pE = XE(3930),
+      lE = XE(787);
+    const UE = 8.4,
+      DE = 1e-4,
+      qE = .15,
+      CE = .04,
+      IE = [.12, .04, .12],
+      cE = 26,
+      LE = {
+        texture: "fishingFishSilhouette",
+        mipmaps: !1,
+        capacity: 1,
+        minLifeTime: DE,
+        maxLifeTime: DE,
+        minSize: .55,
+        maxSize: .55,
+        minEmitPower: 0,
+        maxEmitPower: 0,
+        emitRate: 0,
+        colorGradients: [{
+          timeFraction: 0,
+          minColor: [255, 255, 255, 1]
+        }, {
+          timeFraction: 1,
+          minColor: [0, 0, 0, 1]
+        }],
+        blendMode: pE.c.Standard
+      },
+      ME = {
+        texture: "bubble",
+        mipmaps: !1,
+        capacity: 96,
+        minLifeTime: .3,
+        maxLifeTime: .65,
+        minSize: .08,
+        maxSize: .19,
+        minEmitPower: .2,
+        maxEmitPower: .55,
+        emitRate: cE,
+        gravity: [0, .3, 0],
+        dir1: [-.3, .3, -.3],
+        dir2: [.3, .7, .3],
+        colorGradients: [{
+          timeFraction: 0,
+          minColor: [216.75, 242.25, 255, 1]
+        }, {
+          timeFraction: .4,
+          minColor: [216.75, 242.25, 255, .9]
+        }, {
+          timeFraction: 1,
+          minColor: [178.5, 229.5, 255, 0]
+        }],
+        blendMode: pE.c.Standard
+      },
+      eE = [0, 0, 0],
+      AE = [0, 0, 0];
+
+    function PE(EE) {
+      const mE = new Map;
+      let XE = null;
+
+      function uE(EE) {
+        var mE, XE;
+        null === (mE = EE.bubbles) || void 0 === mE || mE.stop(), null === (XE = EE.fish) || void 0 === XE || XE.stop()
+      }
+
+      function OE(XE) {
+        if (!XE.readDrawnPosition(EE, AE)) {
+          for (const EE of mE.values()) {
+            var uE;
+            null === (uE = EE.bubbles) || void 0 === uE || uE.setEmitRate(0)
+          }
+          return
+        }
+        const OE = performance.now();
+        for (const [EE, lE] of mE) {
+          var pE;
+          if (null === (pE = lE.bubbles) || void 0 === pE || pE.setEmitRate(0), !XE.readDrawnPosition(EE, eE)) continue;
+          if (!((eE[0] - AE[0]) ** 2 + (eE[1] - AE[1]) ** 2 + (eE[2] - AE[2]) ** 2 < 900)) continue;
+          const mE = Math.max(0, lE.biteAt - OE),
+            uE = lE.approachDurationMs > 0 ? Math.min(1, 1 - mE / lE.approachDurationMs) : 1,
+            DE = (lE.approachDurationMs - mE) / 1e3,
+            PE = lE.phase + .25 * Math.sin(1.7 * DE + lE.phase),
+            oE = Math.min(lE.approachDurationMs / 3e3 * 2.8, UE) * (1 - uE) * (1 + .15 * Math.sin(2.1 * DE + lE.phase)),
+            JE = Math.min(1, 4 * (1 - uE)),
+            TE = (.45 * Math.sin(4.1 * DE + lE.phase) + .18 * Math.sin(9.7 * DE + 2 * lE.phase)) * JE,
+            yE = eE[0] + Math.cos(PE) * oE - Math.sin(PE) * TE,
+            bE = Math.ceil(lE.surfaceY),
+            HE = eE[2] + Math.sin(PE) * oE + Math.cos(PE) * TE,
+            {
+              fishAt: hE,
+              bubblesAt: jE
+            } = lE;
+          hE[0] = jE[0] = yE, hE[1] = bE + qE, jE[1] = bE + CE, hE[2] = jE[2] = HE, lE.fish ??= XE.createParticles(LE, {
+            pos: hE
+          }), lE.fish.moveTo(hE), lE.fish.emit(1), lE.bubbles ??= XE.createParticles(ME, {
+            pos: jE,
+            half: IE
+          }), lE.bubbles.moveTo(jE), lE.bubbles.setEmitRate(cE + 32 * (.5 + .5 * Math.sin(9 * DE + lE.phase)) ** 4 + 13 * uE)
+        }
+      }
+      return {
+        onCreate(EE) {
+          XE = EE
+        },
+        onAfterRender() {
+          XE && OE(XE)
+        },
+        onClose() {
+          for (const EE of mE.values()) uE(EE);
+          mE.clear(), XE = null
+        },
+        onReceivedMessageFromServer(EE, XE) {
+          if (EE !== lE.A) return;
+          const {
+            hookId: OE,
+            waiting: pE
+          } = XE;
+          if (pE) mE.has(OE) || mE.set(OE, {
+            bubbles: null,
+            fish: null,
+            fishAt: [0, 0, 0],
+            bubblesAt: [0, 0, 0],
+            biteAt: performance.now() + pE.remainingMs,
+            approachDurationMs: pE.durationMs,
+            surfaceY: pE.surfaceY,
+            phase: Math.random() * Math.PI * 2
+          });
+          else {
+            const EE = mE.get(OE);
+            EE && uE(EE), mE.delete(OE)
+          }
+        }
+      }
+    }
+    var oE = XE(7915),
+      JE = XE(7904);
+
+    function TE(EE) {
+      let mE, XE = null,
+        uE = null;
+      const OE = () => {
+        var EE;
+        null === (EE = uE) || void 0 === EE || EE(), uE = null
+      };
+      return {
+        onCreate(uE) {
+          mE = uE, XE = mE.getClientOption(EE, "dialogue")
+        },
+        onAfterRender() {
+          if (!mE) return;
+          const pE = mE.getClientOption(EE, "dialogue");
+          if (pE === XE) return;
+          if (XE = pE, OE(), !pE || !1 === pE.animateIn) return;
+          const {
+            plan: lE,
+            synth: UE
+          } = (0, JE.f)(pE);
+          UE && (uE = (0, oE.i)(UE, lE.blips))
+        },
+        onClose: OE
+      }
+    }
+    var yE = XE(9806),
+      bE = XE(64394);
+    const HE = [
+        [-.3125, -.25],
+        [.3125, -.25],
+        [.3125, .25],
+        [-.3125, .25]
+      ],
+      hE = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
+      jE = [0, 1, 2, 0, 2, 3];
+
+    function zE(EE, mE, XE) {
+      var uE;
+      let [OE, pE, lE] = mE;
+      if (EE.hasPackModel("Furnace")) return null;
+      const UE = ((null !== (uE = EE.getMetaInfo(XE).rot) && void 0 !== uE ? uE : 1) - 1) * Math.PI / 2,
+        DE = Math.PI + UE,
+        qE = Math.cos(DE),
+        CE = Math.sin(DE),
+        IE = [];
+      for (const [ME, eE] of HE) IE.push(ME * qE, eE, -ME * CE);
+      const cE = {
+          positions: IE,
+          indices: jE,
+          uvs: hE
+        },
+        LE = [OE + .5 + .51 * Math.sin(UE), pE + .375, lE + .5 + .51 * Math.cos(UE)];
+      return EE.createGameMesh(cE, {
+        kind: "furnaceFire"
+      }, LE)
+    }
+
+    function QE(EE) {
+      return Math.floor(EE / 200) % 3
+    }
+
+    function SE(EE, mE, XE) {
+      EE.setGameMesh(mE, {
+        uvOffset: [0, XE / 3]
+      })
+    }
+    const iE = [.12, .025, .12],
+      sE = yE.b,
+      RE = [{
+        style: {
+          colours: [
+            [176, 176, 182],
+            [128, 128, 134]
+          ],
+          alpha: .6,
+          size: [.18, .32],
+          life: [1.6, 2.6],
+          power: [.5, .8],
+          lift: .12,
+          spread: .12,
+          count: 6,
+          blendMode: pE.c.Standard,
+          soft: !0
+        },
+        perSecond: 7
+      }, {
+        style: {
+          colours: [
+            [255, 190, 80],
+            [255, 110, 35]
+          ],
+          alpha: 1,
+          size: [.04, .07],
+          life: [.6, 1.1],
+          power: [1, 1.8],
+          lift: -.6,
+          spread: .35,
+          count: 10,
+          blendMode: pE.c.Add,
+          soft: !1
+        },
+        perSecond: 6
+      }];
+
+    function BE(EE, mE) {
+      var XE;
+      const uE = EE.getMetaInfo(mE);
+      return "Furnace" === uE.rootName ? null !== (XE = uE.rot) && void 0 !== XE ? XE : 1 : null
+    }
+    class fE {
+      constructor() {
+        this.puffers = null, this.smokes = [], this.renderFrame = 0, this.shownFireFrame = -1, this.centre = [0, 0, 0]
+      }
+      start(EE, mE) {
+        const XE = EE.getBlockId(mE[0], mE[1], mE[2]),
+          uE = BE(EE, XE);
+        if (null === uE) return;
+        const OE = performance.now();
+        let pE = this.smokes.find((EE => EE.pos[0] === mE[0] && EE.pos[1] === mE[1] && EE.pos[2] === mE[2] && EE.rot === uE));
+        if (pE || (pE = {
+            pos: [mE[0], mE[1], mE[2]],
+            rot: uE,
+            endMs: OE,
+            lastBurstMs: -1 / 0,
+            pending: new Array(RE.length).fill(0),
+            fire: zE(EE, mE, XE)
+          }, this.smokes.push(pE), null !== pE.fire && (SE(EE, pE.fire, QE(OE)), this.shownFireFrame = -1)), pE.endMs = OE + sE, this.smokes.length > 4) {
+          const mE = this.smokes.reduce(((EE, mE) => mE.endMs < EE.endMs ? mE : EE));
+          KE(EE, mE), this.smokes.splice(this.smokes.indexOf(mE), 1)
+        }
+        OE - pE.lastBurstMs >= 300 && (pE.lastBurstMs = OE, RE.forEach(((EE, mE) => {
+          pE.pending[mE] += EE.style.count
+        })))
+      }
+      onAfterRender(EE, mE) {
+        if (0 === this.smokes.length) return;
+        this.renderFrame++;
+        const XE = performance.now();
+        this.smokes = this.smokes.filter((mE => {
+          const [uE, OE, pE] = mE.pos, lE = XE < mE.endMs && BE(EE, EE.getBlockId(uE, OE, pE)) === mE.rot;
+          return lE || KE(EE, mE), lE
+        }));
+        const uE = QE(XE);
+        if (uE !== this.shownFireFrame) {
+          this.shownFireFrame = uE;
+          for (const mE of this.smokes) null !== mE.fire && SE(EE, mE.fire, uE)
+        }
+        if (!EE.particlesEnabled()) {
+          for (const EE of this.smokes) EE.pending.fill(0);
+          return
+        }
+        const OE = Math.min(mE, 250) / 1e3;
+        for (const pE of this.smokes) {
+          const [mE, uE, lE] = pE.pos;
+          if (0 !== EE.getBlockId(mE, uE + 1, lE)) {
+            pE.pending.fill(0);
+            continue
+          }
+          const UE = (pE.endMs - XE) / sE,
+            DE = this.centre;
+          DE[0] = mE + .5, DE[1] = uE + 1.275, DE[2] = lE + .5, RE.forEach(((mE, XE) => {
+            pE.pending[XE] += mE.perSecond * UE * OE;
+            const uE = Math.floor(pE.pending[XE]);
+            uE > 0 && this.emit(EE, XE, DE, uE) && (pE.pending[XE] -= uE)
+          }))
+        }
+      }
+      dispose(EE) {
+        for (const XE of this.smokes) KE(EE, XE);
+        this.smokes = [];
+        for (const XE of null !== (mE = this.puffers) && void 0 !== mE ? mE : []) {
+          var mE;
+          XE.dispose()
+        }
+        this.puffers = null
+      }
+      emit(EE, mE, XE, uE) {
+        return this.puffers ??= RE.map((EE => {
+          let {
+            style: mE,
+            perSecond: XE
+          } = EE;
+          const uE = (mE.count / .3 + XE) * mE.life[1];
+          return new bE.e(mE, Math.ceil(4 * uE), iE)
+        })), this.puffers[mE].emit(EE, XE, this.renderFrame, uE)
+      }
+    }
+
+    function KE(EE, mE) {
+      null !== mE.fire && (EE.disposeGameMesh(mE.fire), mE.fire = null)
+    }
+
+    function gE() {
+      let EE;
+      const mE = new fE;
+      return {
+        onCreate(mE) {
+          EE = mE
+        },
+        onReceivedMessageFromServer(XE, uE) {
+          XE === lE.E && mE.start(EE, uE)
+        },
+        onAfterRender(XE) {
+          mE.onAfterRender(EE, XE)
+        },
+        onClose() {
+          mE.dispose(EE)
+        }
+      }
+    }
+    var WE = XE(939),
+      xE = XE(5815),
+      NE = XE(38891),
+      FE = XE(170),
+      wE = XE(3285),
+      GE = XE(4500);
+    const vE = {
         hat: {
           hat_0_0: 132,
           hat_0_1: 132,
@@ -229,583 +695,136 @@ export const modules = {
           head_21_4: 131
         }
       },
-      Tk = ["hat", "head"];
-    class ck {
+      nE = ["hat", "head"];
+    class VE {
       constructor() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = kk, this.pose = {
+        let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = EE, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
           moving: !1,
           clip: void 0
-        }, this.RD = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        }, this.sK = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(kk) {
-        var Rk;
+      step(EE) {
+        var mE;
         const {
-          feet: jk,
-          heading: rk,
-          tuning: Yk
-        } = kk, Qk = Math.min(Math.max(kk.dt, 0), .1), {
-          pose: wk,
-          RD: Tk,
-          target: ck
+          feet: XE,
+          heading: uE,
+          tuning: OE
+        } = EE, pE = Math.min(Math.max(EE.dt, 0), .1), {
+          pose: lE,
+          sK: UE,
+          target: DE
         } = this;
-        if (this.started && Qk > 0) {
-          const kk = Math.hypot(jk[0] - this.lastFeet[0], jk[1] - this.lastFeet[1], jk[2] - this.lastFeet[2]);
-          this.speed += (kk / Qk - this.speed) * Math.min(Qk / .15, 1)
+        if (this.started && pE > 0) {
+          const EE = Math.hypot(XE[0] - this.lastFeet[0], XE[1] - this.lastFeet[1], XE[2] - this.lastFeet[2]);
+          this.speed += (EE / pE - this.speed) * Math.min(pE / .15, 1)
         }
-        this.lastFeet[0] = jk[0], this.lastFeet[1] = jk[1], this.lastFeet[2] = jk[2];
-        const Uk = this.speed > .3;
-        this.stillS = Uk ? 0 : this.stillS + Qk;
-        const Ak = this.stillS >= .6 && !this.tricking(Yk) ? "perched" : "flying";
-        "flying" === Ak && "perched" === wk.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += Qk, this.stepTrick(Yk, "flying" === Ak && Uk && this.sinceTakeOffS >= .4, Qk), wk.mode = Ak, wk.moving = Uk;
-        const Ek = Math.sin(rk),
-          Gk = Math.cos(rk);
-        "perched" === Ak ? (Ck(ck, jk, Yk.perchOffset, Ek, Gk), ck[1] += kk.headTopY - jk[1]) : (Ck(ck, jk, Yk.followOffset, Ek, Gk), ck[1] += yk(Yk, kk.timeS));
+        this.lastFeet[0] = XE[0], this.lastFeet[1] = XE[1], this.lastFeet[2] = XE[2];
+        const qE = this.speed > .3;
+        this.stillS = qE ? 0 : this.stillS + pE;
+        const CE = this.stillS >= .6 && !this.tricking(OE) ? "perched" : "flying";
+        "flying" === CE && "perched" === lE.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += pE, this.stepTrick(OE, "flying" === CE && qE && this.sinceTakeOffS >= .4, pE), lE.mode = CE, lE.moving = qE;
+        const IE = Math.sin(uE),
+          cE = Math.cos(uE);
+        "perched" === CE ? (rE(DE, XE, OE.perchOffset, IE, cE), DE[1] += EE.headTopY - XE[1]) : (rE(DE, XE, OE.followOffset, IE, cE), DE[1] += function(EE, mE) {
+          return EE.bobAmplitude * Math.sin(2 * Math.PI * EE.bobHz * mE)
+        }(OE, EE.timeS));
         const {
-          pos: Lk
-        } = wk, Dk = Math.hypot(ck[0] - Lk[0], ck[1] - Lk[1], ck[2] - Lk[2]);
-        if (!this.started || Dk > 8 || "perched" === Ak && (this.perchLocked || Dk < .05)) this.perchLocked = this.started && "perched" === Ak, Lk[0] = ck[0], Lk[1] = ck[1], Lk[2] = ck[2], Tk[0] = Tk[1] = Tk[2] = 0;
+          pos: LE
+        } = lE, ME = Math.hypot(DE[0] - LE[0], DE[1] - LE[1], DE[2] - LE[2]);
+        if (!this.started || ME > 8 || "perched" === CE && (this.perchLocked || ME < .05)) this.perchLocked = this.started && "perched" === CE, LE[0] = DE[0], LE[1] = DE[1], LE[2] = DE[2], UE[0] = UE[1] = UE[2] = 0;
         else {
-          const kk = Yk.followStiffness;
-          for (let Rk = 0; Rk < 3; Rk++) Tk[Rk] += (kk * kk * (ck[Rk] - Lk[Rk]) - 2 * kk * Tk[Rk]) * Qk, Lk[Rk] += Tk[Rk] * Qk
+          const EE = OE.followStiffness;
+          for (let mE = 0; mE < 3; mE++) UE[mE] += (EE * EE * (DE[mE] - LE[mE]) - 2 * EE * UE[mE]) * pE, LE[mE] += UE[mE] * pE
         }
-        const bk = rk + Yk.yawOffset;
-        var Bk;
-        return this.started ? wk.yaw += ((Bk = bk - wk.yaw) - 2 * Math.PI * Math.round(Bk / (2 * Math.PI))) * Math.min(8 * Qk, 1) : wk.yaw = bk, this.started = !0, wk.seated = "perched" === Ak && this.perchLocked, wk.clip = null === (Rk = Yk.clips) || void 0 === Rk ? void 0 : Rk[this.tQ(Ak, Yk)], wk
+        const eE = uE + OE.yawOffset;
+        var AE;
+        return this.started ? lE.yaw += ((AE = eE - lE.yaw) - 2 * Math.PI * Math.round(AE / (2 * Math.PI))) * Math.min(8 * pE, 1) : lE.yaw = eE, this.started = !0, lE.seated = "perched" === CE && this.perchLocked, lE.clip = null === (mE = OE.clips) || void 0 === mE ? void 0 : mE[this.VO(CE, OE)], lE
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      tricking(kk) {
-        return void 0 !== kk.trick && this.trickS < kk.trick.lengthS
+      tricking(EE) {
+        return void 0 !== EE.trick && this.trickS < EE.trick.lengthS
       }
-      stepTrick(kk, Rk, jk) {
-        var rk;
-        this.trickS += jk;
+      stepTrick(EE, mE, XE) {
+        var uE;
+        this.trickS += XE;
         const {
-          trick: Yk
-        } = kk;
-        Yk && void 0 !== (null === (rk = kk.clips) || void 0 === rk ? void 0 : rk.trick) && Rk && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(Yk)), this.untilTrickS -= jk, this.untilTrickS <= 0 && !this.tricking(kk) && (this.trickS = 0, this.untilTrickS = this.trickGap(Yk)))
+          trick: OE
+        } = EE;
+        OE && void 0 !== (null === (uE = EE.clips) || void 0 === uE ? void 0 : uE.trick) && mE && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(OE)), this.untilTrickS -= XE, this.untilTrickS <= 0 && !this.tricking(EE) && (this.trickS = 0, this.untilTrickS = this.trickGap(OE)))
       }
-      trickGap(kk) {
+      trickGap(EE) {
         let {
-          minGapS: Rk,
-          maxGapS: jk
-        } = kk;
-        return Rk + (jk - Rk) * this.random()
+          minGapS: mE,
+          maxGapS: XE
+        } = EE;
+        return mE + (XE - mE) * this.random()
       }
-      tQ(kk, Rk) {
-        return "perched" === kk ? this.perchLocked ? "perch" : "land" : this.tricking(Rk) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      VO(EE, mE) {
+        return "perched" === EE ? this.perchLocked ? "perch" : "land" : this.tricking(mE) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function yk(kk, Rk) {
-      return kk.bobAmplitude * Math.sin(2 * Math.PI * kk.bobHz * Rk)
-    }
-
-    function Uk(kk, Rk) {
-      let jk = Qk.f;
-      for (const Qk of Tk) {
-        const Tk = kk[Qk];
-        if (void 0 === Tk) continue;
-        const ck = (0, rk.b)(wk[Qk], Tk);
-        void 0 !== ck && ck > jk && !Ak((0, rk.b)(Yk.i[Qk], Tk), Rk) && (jk = ck)
+    function YE(EE, mE) {
+      let XE = GE.g;
+      for (const uE of nE) {
+        const OE = EE[uE];
+        if (void 0 === OE) continue;
+        const pE = (0, FE.e)(vE[uE], OE);
+        void 0 !== pE && pE > XE && !kE((0, FE.e)(wE.e[uE], OE), mE) && (XE = pE)
       }
-      return (jk - Qk.f) / 64
+      return (XE - GE.g) / 64
     }
 
-    function Ak(kk, Rk) {
-      var jk;
-      const rk = null !== (jk = null === kk || void 0 === kk ? void 0 : kk.attachments) && void 0 !== jk ? jk : [];
-      return rk.length > 0 && rk.every((kk => {
-        var jk, rk;
-        return null !== (jk = null === (rk = kk.hideOnArmourPartsEquip) || void 0 === rk ? void 0 : rk.some(Rk)) && void 0 !== jk && jk
+    function kE(EE, mE) {
+      var XE;
+      const uE = null !== (XE = null === EE || void 0 === EE ? void 0 : EE.attachments) && void 0 !== XE ? XE : [];
+      return uE.length > 0 && uE.every((EE => {
+        var XE, uE;
+        return null !== (XE = null === (uE = EE.hideOnArmourPartsEquip) || void 0 === uE ? void 0 : uE.some(mE)) && void 0 !== XE && XE
       }))
     }
 
-    function Ck(kk, Rk, jk, rk, Yk) {
-      const [Qk, wk, Tk] = jk;
-      kk[0] = Rk[0] + Qk * Yk + Tk * rk, kk[1] = Rk[1] + wk, kk[2] = Rk[2] - Qk * rk + Tk * Yk
+    function rE(EE, mE, XE, uE, OE) {
+      const [pE, lE, UE] = XE;
+      EE[0] = mE[0] + pE * OE + UE * uE, EE[1] = mE[1] + lE, EE[2] = mE[2] - pE * uE + UE * OE
     }
-  },
-  7864: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      e: () => Uk,
-      i: () => Ak
-    });
-    var rk = jk(7872),
-      Yk = jk(21);
-    const Qk = .25,
-      wk = .85,
-      Tk = .02,
-      ck = .01;
-
-    function yk(kk, Rk, jk, rk, Yk, Qk, Tk) {
-      const {
-        waveform: ck,
-        pitchHz: yk,
-        attackMs: Uk,
-        releaseMs: Ak,
-        lowpassHz: Ck
-      } = jk, Ek = Yk + rk.durationMs / 1e3, Gk = yk * 2 ** (rk.semitones / 12), Lk = kk.createOscillator();
-      Lk.type = ck, Lk.frequency.setValueAtTime(Gk, Yk), Lk.frequency.exponentialRampToValueAtTime(Gk * 2 ** (rk.glideSemitones / 12), Ek);
-      const Dk = Yk + Math.min(Uk, rk.durationMs) / 1e3,
-        bk = kk.createGain();
-      bk.gain.setValueAtTime(0, Yk), bk.gain.linearRampToValueAtTime(Qk, Dk), bk.gain.linearRampToValueAtTime(Qk * wk, Math.max(Dk, Ek - Ak / 1e3)), bk.gain.linearRampToValueAtTime(0, Ek);
-      const Bk = [Lk];
-      if (null !== Ck) {
-        const Rk = kk.createBiquadFilter();
-        Rk.type = "lowpass", Rk.frequency.value = Ck, Bk.push(Rk)
-      }
-      Bk.push(bk, Rk);
-      for (let wk = 1; wk < Bk.length; wk++) Bk[wk - 1].connect(Bk[wk]);
-      return Lk.onended = () => {
-        for (const kk of Bk.slice(0, -1)) kk.disconnect();
-        Tk()
-      }, Lk.start(Yk), Lk.stop(Ek), Lk
-    }
-
-    function Uk(kk, Rk, jk, rk, Yk, wk) {
-      if (0 === rk.length) return wk(), () => {};
-      const Uk = Qk * jk.volume * Yk,
-        Ak = kk.createGain();
-      Ak.connect(Rk);
-      const Ck = kk.currentTime + Tk,
-        Ek = new Set;
-      for (const Qk of rk) {
-        const Rk = yk(kk, Ak, jk, Qk, Ck + Qk.atMs / 1e3, Uk * Qk.level, (() => {
-          Ek.delete(Rk), 0 === Ek.size && (Ak.disconnect(), wk())
-        }));
-        Ek.add(Rk)
-      }
-      return () => {
-        const Rk = kk.currentTime;
-        Ak.gain.setTargetAtTime(0, Rk, ck);
-        for (const kk of Ek) try {
-          kk.stop(Rk + 5 * ck)
-        } catch {}
-      }
-    }
-
-    function Ak(kk, Rk) {
-      var jk;
-      const Qk = rk.Howler.ctx,
-        wk = rk.Howler.masterGain;
-      if (!Qk || !wk || !Yk.c.get("soundOnFromAd")) return () => {};
-      const Tk = rk.Howler;
-      return null === (jk = Tk._autoResume) || void 0 === jk || jk.call(Tk), Uk(Qk, wk, kk, Rk, Yk.c.get("soundVolume"), (() => {
-        var kk;
-        null === (kk = Tk._autoSuspend) || void 0 === kk || kk.call(Tk)
-      }))
-    }
-  },
-  66152: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      closeClientGame: () => HR,
-      createDefaultClientPlugins: () => FR
-    });
-    var rk = jk(472);
-
-    function Yk() {
-      let kk;
-      return {
-        onCreate(Rk) {
-          kk = Rk
-        },
-        altVetoBlocks: ["Iron Chest"],
-        onPlayerAttemptAltAction(Rk, jk, Yk, Qk, wk, Tk) {
-          var ck, yk;
-          if ("Iron Chest" !== kk.getMetaInfo(wk).rootName) return;
-          if (!kk.hasEffect(Rk, "Thief")) return;
-          const Uk = kk.getBlockData(jk, Yk, Qk);
-          return kk.getPlayerDbId(Rk) !== (null === Uk || void 0 === Uk || null === (ck = Uk.persisted) || void 0 === ck || null === (yk = ck.shared) || void 0 === yk ? void 0 : yk.ownerDbId) ? (kk.sendMessage(Rk, [{
-            str: {
-              translationKey: "ironChest:thievesCannotOpen"
-            },
-            style: {
-              color: rk.B.redUiText
-            }
-          }]), "preventAction") : void 0
-        }
-      }
-    }
-    var Qk = jk(3992),
-      wk = jk(791);
-    const Tk = 8.4,
-      ck = 1e-4,
-      yk = .15,
-      Uk = .04,
-      Ak = [.12, .04, .12],
-      Ck = 26,
-      Ek = {
-        texture: "fishingFishSilhouette",
-        mipmaps: !1,
-        capacity: 1,
-        minLifeTime: ck,
-        maxLifeTime: ck,
-        minSize: .55,
-        maxSize: .55,
-        minEmitPower: 0,
-        maxEmitPower: 0,
-        emitRate: 0,
-        colorGradients: [{
-          timeFraction: 0,
-          minColor: [255, 255, 255, 1]
-        }, {
-          timeFraction: 1,
-          minColor: [0, 0, 0, 1]
-        }],
-        blendMode: Qk.g.Standard
-      },
-      Gk = {
-        texture: "bubble",
-        mipmaps: !1,
-        capacity: 96,
-        minLifeTime: .3,
-        maxLifeTime: .65,
-        minSize: .08,
-        maxSize: .19,
-        minEmitPower: .2,
-        maxEmitPower: .55,
-        emitRate: Ck,
-        gravity: [0, .3, 0],
-        dir1: [-.3, .3, -.3],
-        dir2: [.3, .7, .3],
-        colorGradients: [{
-          timeFraction: 0,
-          minColor: [216.75, 242.25, 255, 1]
-        }, {
-          timeFraction: .4,
-          minColor: [216.75, 242.25, 255, .9]
-        }, {
-          timeFraction: 1,
-          minColor: [178.5, 229.5, 255, 0]
-        }],
-        blendMode: Qk.g.Standard
-      },
-      Lk = [0, 0, 0],
-      Dk = [0, 0, 0];
-
-    function bk(kk) {
-      const Rk = new Map;
-      let jk = null;
-
-      function rk(kk) {
-        var Rk, jk;
-        null === (Rk = kk.bubbles) || void 0 === Rk || Rk.stop(), null === (jk = kk.fish) || void 0 === jk || jk.stop()
-      }
-
-      function Yk(jk) {
-        if (!jk.readDrawnPosition(kk, Dk)) {
-          for (const kk of Rk.values()) {
-            var rk;
-            null === (rk = kk.bubbles) || void 0 === rk || rk.setEmitRate(0)
-          }
-          return
-        }
-        const Yk = performance.now();
-        for (const [kk, wk] of Rk) {
-          var Qk;
-          if (null === (Qk = wk.bubbles) || void 0 === Qk || Qk.setEmitRate(0), !jk.readDrawnPosition(kk, Lk)) continue;
-          if (!((Lk[0] - Dk[0]) ** 2 + (Lk[1] - Dk[1]) ** 2 + (Lk[2] - Dk[2]) ** 2 < 900)) continue;
-          const Rk = Math.max(0, wk.biteAt - Yk),
-            rk = wk.approachDurationMs > 0 ? Math.min(1, 1 - Rk / wk.approachDurationMs) : 1,
-            ck = (wk.approachDurationMs - Rk) / 1e3,
-            bk = wk.phase + .25 * Math.sin(1.7 * ck + wk.phase),
-            Bk = Math.min(wk.approachDurationMs / 3e3 * 2.8, Tk) * (1 - rk) * (1 + .15 * Math.sin(2.1 * ck + wk.phase)),
-            Ik = Math.min(1, 4 * (1 - rk)),
-            dk = (.45 * Math.sin(4.1 * ck + wk.phase) + .18 * Math.sin(9.7 * ck + 2 * wk.phase)) * Ik,
-            lk = Lk[0] + Math.cos(bk) * Bk - Math.sin(bk) * dk,
-            Sk = Math.ceil(wk.surfaceY),
-            qk = Lk[2] + Math.sin(bk) * Bk + Math.cos(bk) * dk,
-            {
-              fishAt: nk,
-              bubblesAt: Kk
-            } = wk;
-          nk[0] = Kk[0] = lk, nk[1] = Sk + yk, Kk[1] = Sk + Uk, nk[2] = Kk[2] = qk, wk.fish ??= jk.createParticles(Ek, {
-            pos: nk
-          }), wk.fish.moveTo(nk), wk.fish.emit(1), wk.bubbles ??= jk.createParticles(Gk, {
-            pos: Kk,
-            half: Ak
-          }), wk.bubbles.moveTo(Kk), wk.bubbles.setEmitRate(Ck + 32 * (.5 + .5 * Math.sin(9 * ck + wk.phase)) ** 4 + 13 * rk)
-        }
-      }
-      return {
-        onCreate(kk) {
-          jk = kk
-        },
-        onAfterRender() {
-          jk && Yk(jk)
-        },
-        onClose() {
-          for (const kk of Rk.values()) rk(kk);
-          Rk.clear(), jk = null
-        },
-        onReceivedMessageFromServer(kk, jk) {
-          if (kk !== wk.B) return;
-          const {
-            hookId: Yk,
-            waiting: Qk
-          } = jk;
-          if (Qk) Rk.has(Yk) || Rk.set(Yk, {
-            bubbles: null,
-            fish: null,
-            fishAt: [0, 0, 0],
-            bubblesAt: [0, 0, 0],
-            biteAt: performance.now() + Qk.remainingMs,
-            approachDurationMs: Qk.durationMs,
-            surfaceY: Qk.surfaceY,
-            phase: Math.random() * Math.PI * 2
-          });
-          else {
-            const kk = Rk.get(Yk);
-            kk && rk(kk), Rk.delete(Yk)
-          }
-        }
-      }
-    }
-    var Bk = jk(7864),
-      Ik = jk(7853);
-
-    function dk(kk) {
-      let Rk, jk = null,
-        rk = null;
-      const Yk = () => {
-        var kk;
-        null === (kk = rk) || void 0 === kk || kk(), rk = null
-      };
-      return {
-        onCreate(rk) {
-          Rk = rk, jk = Rk.getClientOption(kk, "dialogue")
-        },
-        onAfterRender() {
-          if (!Rk) return;
-          const Qk = Rk.getClientOption(kk, "dialogue");
-          if (Qk === jk) return;
-          if (jk = Qk, Yk(), !Qk || !1 === Qk.animateIn) return;
-          const {
-            plan: wk,
-            synth: Tk
-          } = (0, Ik.e)(Qk);
-          Tk && (rk = (0, Bk.i)(Tk, wk.blips))
-        },
-        onClose: Yk
-      }
-    }
-    var lk = jk(66154);
-    const Sk = [
-        [-.3125, -.25],
-        [.3125, -.25],
-        [.3125, .25],
-        [-.3125, .25]
-      ],
-      qk = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
-      nk = [0, 1, 2, 0, 2, 3];
-
-    function Kk(kk, Rk, jk) {
-      var rk;
-      let [Yk, Qk, wk] = Rk;
-      if (kk.hasPackModel("Furnace")) return null;
-      const Tk = ((null !== (rk = kk.getMetaInfo(jk).rot) && void 0 !== rk ? rk : 1) - 1) * Math.PI / 2,
-        ck = Math.PI + Tk,
-        yk = Math.cos(ck),
-        Uk = Math.sin(ck),
-        Ak = [];
-      for (const [Gk, Lk] of Sk) Ak.push(Gk * yk, Lk, -Gk * Uk);
-      const Ck = {
-          positions: Ak,
-          indices: nk,
-          uvs: qk
-        },
-        Ek = [Yk + .5 + .51 * Math.sin(Tk), Qk + .375, wk + .5 + .51 * Math.cos(Tk)];
-      return kk.createGameMesh(Ck, {
-        kind: "furnaceFire"
-      }, Ek)
-    }
-
-    function ak(kk) {
-      return Math.floor(kk / 200) % 3
-    }
-
-    function pk(kk, Rk, jk) {
-      kk.setGameMesh(Rk, {
-        uvOffset: [0, jk / 3]
-      })
-    }
-    const zk = [.12, .025, .12],
-      Fk = [{
-        style: {
-          colours: [
-            [176, 176, 182],
-            [128, 128, 134]
-          ],
-          alpha: .6,
-          size: [.18, .32],
-          life: [1.6, 2.6],
-          power: [.5, .8],
-          lift: .12,
-          spread: .12,
-          count: 6,
-          blendMode: Qk.g.Standard,
-          soft: !0
-        },
-        perSecond: 7
-      }, {
-        style: {
-          colours: [
-            [255, 190, 80],
-            [255, 110, 35]
-          ],
-          alpha: 1,
-          size: [.04, .07],
-          life: [.6, 1.1],
-          power: [1, 1.8],
-          lift: -.6,
-          spread: .35,
-          count: 10,
-          blendMode: Qk.g.Add,
-          soft: !1
-        },
-        perSecond: 6
-      }];
-    class Hk {
-      constructor() {
-        this.puffers = null, this.smokes = [], this.renderFrame = 0, this.shownFireFrame = -1, this.centre = [0, 0, 0]
-      }
-      start(kk, Rk) {
-        const jk = kk.getBlockId(Rk[0], Rk[1], Rk[2]);
-        if ("Furnace" !== kk.getMetaInfo(jk).rootName) return;
-        const rk = performance.now();
-        let Yk = this.smokes.find((kk => kk.pos[0] === Rk[0] && kk.pos[1] === Rk[1] && kk.pos[2] === Rk[2] && kk.wT === jk));
-        if (Yk || (Yk = {
-            pos: [Rk[0], Rk[1], Rk[2]],
-            wT: jk,
-            endMs: rk,
-            lastBurstMs: -1 / 0,
-            pending: new Array(Fk.length).fill(0),
-            fire: Kk(kk, Rk, jk)
-          }, this.smokes.push(Yk), null !== Yk.fire && (pk(kk, Yk.fire, ak(rk)), this.shownFireFrame = -1)), Yk.endMs = rk + 6e3, this.smokes.length > 4) {
-          const Rk = this.smokes.reduce(((kk, Rk) => Rk.endMs < kk.endMs ? Rk : kk));
-          Zk(kk, Rk), this.smokes.splice(this.smokes.indexOf(Rk), 1)
-        }
-        rk - Yk.lastBurstMs >= 300 && (Yk.lastBurstMs = rk, Fk.forEach(((kk, Rk) => {
-          Yk.pending[Rk] += kk.style.count
-        })))
-      }
-      onAfterRender(kk, Rk) {
-        if (0 === this.smokes.length) return;
-        this.renderFrame++;
-        const jk = performance.now();
-        this.smokes = this.smokes.filter((Rk => {
-          const [rk, Yk, Qk] = Rk.pos, wk = jk < Rk.endMs && kk.getBlockId(rk, Yk, Qk) === Rk.wT;
-          return wk || Zk(kk, Rk), wk
-        }));
-        const rk = ak(jk);
-        if (rk !== this.shownFireFrame) {
-          this.shownFireFrame = rk;
-          for (const Rk of this.smokes) null !== Rk.fire && pk(kk, Rk.fire, rk)
-        }
-        if (!kk.particlesEnabled()) {
-          for (const kk of this.smokes) kk.pending.fill(0);
-          return
-        }
-        const Yk = Math.min(Rk, 250) / 1e3;
-        for (const Qk of this.smokes) {
-          const [Rk, rk, wk] = Qk.pos;
-          if (0 !== kk.getBlockId(Rk, rk + 1, wk)) {
-            Qk.pending.fill(0);
-            continue
-          }
-          const Tk = (Qk.endMs - jk) / 6e3,
-            ck = this.centre;
-          ck[0] = Rk + .5, ck[1] = rk + 1.275, ck[2] = wk + .5, Fk.forEach(((Rk, jk) => {
-            Qk.pending[jk] += Rk.perSecond * Tk * Yk;
-            const rk = Math.floor(Qk.pending[jk]);
-            rk > 0 && this.emit(kk, jk, ck, rk) && (Qk.pending[jk] -= rk)
-          }))
-        }
-      }
-      dispose(kk) {
-        for (const jk of this.smokes) Zk(kk, jk);
-        this.smokes = [];
-        for (const jk of null !== (Rk = this.puffers) && void 0 !== Rk ? Rk : []) {
-          var Rk;
-          jk.dispose()
-        }
-        this.puffers = null
-      }
-      emit(kk, Rk, jk, rk) {
-        return this.puffers ??= Fk.map((kk => {
-          let {
-            style: Rk,
-            perSecond: jk
-          } = kk;
-          const rk = (Rk.count / .3 + jk) * Rk.life[1];
-          return new lk.h(Rk, Math.ceil(4 * rk), zk)
-        })), this.puffers[Rk].emit(kk, jk, this.renderFrame, rk)
-      }
-    }
-
-    function Zk(kk, Rk) {
-      null !== Rk.fire && (kk.disposeGameMesh(Rk.fire), Rk.fire = null)
-    }
-
-    function tk() {
-      let kk;
-      const Rk = new Hk;
-      return {
-        onCreate(Rk) {
-          kk = Rk
-        },
-        onReceivedMessageFromServer(jk, rk) {
-          jk === wk.C && Rk.start(kk, rk)
-        },
-        onAfterRender(jk) {
-          Rk.onAfterRender(kk, jk)
-        },
-        onClose() {
-          Rk.dispose(kk)
-        }
-      }
-    }
-    var Xk = jk(933),
-      xk = jk(5819),
-      Jk = jk(39153),
-      Nk = jk(45668),
-      vk = jk(45675);
-    class fk {
-      constructor(kk, Rk, jk) {
-        this.api = kk, this.wearer = Rk, this.name = jk, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new Nk.e, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new sk(kk, {
+    var ZE = XE(53964);
+    class dE {
+      constructor(EE, mE, XE) {
+        this.api = EE, this.wearer = mE, this.name = XE, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new VE, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new Em(EE, {
           local: !1
         })
       }
-      update(kk) {
-        var Rk;
-        const jk = (0, Jk.i)(this.name);
-        if (!jk) return void this.dispose();
-        if (!this.madeFrom || this.madeFrom.model === jk.model && this.madeFrom.scale === jk.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(jk.model, jk.scale), this.madeFrom = jk, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
-        if (this.model.setOpacity(kk.opacity), !kk.petShown) return this.trail.update(this.trailOf(jk, kk.opacity), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
-        const rk = this.motion.step({
-          dt: kk.dt,
-          feet: kk.feet,
-          heading: kk.heading,
-          headTopY: kk.headTopY + this.rise,
-          tuning: jk,
-          timeS: kk.timeS
+      update(EE) {
+        var mE;
+        const XE = (0, NE.k)(this.name);
+        if (!XE) return void this.dispose();
+        if (!this.madeFrom || this.madeFrom.model === XE.model && this.madeFrom.scale === XE.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(XE.model, XE.scale), this.madeFrom = XE, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
+        if (this.model.setOpacity(EE.opacity), !EE.petShown) return this.trail.update(this.trailOf(XE, EE.opacity), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
+        const uE = this.motion.step({
+          dt: EE.dt,
+          feet: EE.feet,
+          heading: EE.heading,
+          headTopY: EE.headTopY + this.rise,
+          tuning: XE,
+          timeS: EE.timeS
         });
-        this.model.setPose(rk.pos, rk.yaw + Math.PI), this.model.setClip(null !== (Rk = rk.clip) && void 0 !== Rk ? Rk : null);
-        const Yk = rk.seated && kk.onDrawnHead ? jk : null;
-        Yk !== this.perchedWith && (this.perchedWith = Yk, this.setPerch()), this.setShown(!0), this.raiseNametag(jk.nametagRaise + this.rise), this.trail.update(this.trailOf(jk, kk.opacity), "flying" === rk.mode && rk.moving ? rk.pos : null, rk.yaw)
+        this.model.setPose(uE.pos, uE.yaw + Math.PI), this.model.setClip(null !== (mE = uE.clip) && void 0 !== mE ? mE : null);
+        const OE = uE.seated && EE.onDrawnHead ? XE : null;
+        OE !== this.perchedWith && (this.perchedWith = OE, this.setPerch()), this.setShown(!0), this.raiseNametag(XE.nametagRaise + this.rise), this.trail.update(this.trailOf(XE, EE.opacity), "flying" === uE.mode && uE.moving ? uE.pos : null, uE.yaw)
       }
-      allowTrail(kk) {
-        this.trailAllowed = kk
+      allowTrail(EE) {
+        this.trailAllowed = EE
       }
-      wearOver(kk) {
-        kk !== this.rise && (this.rise = kk, this.setPerch())
+      wearOver(EE) {
+        EE !== this.rise && (this.rise = EE, this.setPerch())
       }
       refreshNametag() {
         0 !== this.raised && this.api.setNametagOffset(this.wearer, this.raised)
@@ -813,115 +832,115 @@ export const modules = {
       dispose() {
         this.freeModel(), this.trail.stop(), this.raiseNametag(0)
       }
-      trailOf(kk, Rk) {
-        return this.trailAllowed && kk.trail ? Vk(kk.trail, Rk) : null
+      trailOf(EE, mE) {
+        return this.trailAllowed && EE.trail ? tE(EE.trail, mE) : null
       }
-      raiseNametag(kk) {
-        kk !== this.raised && (this.raised = kk, this.api.setNametagOffset(this.wearer, kk))
+      raiseNametag(EE) {
+        EE !== this.raised && (this.raised = EE, this.api.setNametagOffset(this.wearer, EE))
       }
       freeModel() {
-        var kk;
-        null === (kk = this.model) || void 0 === kk || kk.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
+        var EE;
+        null === (EE = this.model) || void 0 === EE || EE.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
       }
       setPerch() {
-        var kk;
-        const Rk = this.perchedWith;
-        var jk;
-        if (!Rk) return void(null === (jk = this.model) || void 0 === jk || jk.setPerch(null));
-        const [rk, Yk, Qk] = Rk.perchOffset;
-        null === (kk = this.model) || void 0 === kk || kk.setPerch({
-          zQ: this.wearer,
-          offset: [rk, Yk + this.rise, Qk],
-          yaw: Rk.yawOffset
+        var EE;
+        const mE = this.perchedWith;
+        var XE;
+        if (!mE) return void(null === (XE = this.model) || void 0 === XE || XE.setPerch(null));
+        const [uE, OE, pE] = mE.perchOffset;
+        null === (EE = this.model) || void 0 === EE || EE.setPerch({
+          wO: this.wearer,
+          offset: [uE, OE + this.rise, pE],
+          yaw: mE.yawOffset
         })
       }
-      setShown(kk) {
-        this.model && kk !== this.shown && (this.shown = kk, this.model.setVisible(kk))
+      setShown(EE) {
+        this.model && EE !== this.shown && (this.shown = EE, this.model.setVisible(EE))
       }
     }
-    const ik = new WeakMap;
+    const aE = new WeakMap;
 
-    function Vk(kk, Rk) {
-      if (Rk >= 1) return kk;
-      let jk = ik.get(kk);
-      jk || (jk = new Map, ik.set(kk, jk));
-      let rk = jk.get(Rk);
-      return rk || (rk = {
-        particles: (0, vk.g)(kk.particles, Rk),
-        offset: kk.offset
-      }, jk.set(Rk, rk)), rk
+    function tE(EE, mE) {
+      if (mE >= 1) return EE;
+      let XE = aE.get(EE);
+      XE || (XE = new Map, aE.set(EE, XE));
+      let uE = XE.get(mE);
+      return uE || (uE = {
+        particles: (0, ZE.d)(EE.particles, mE),
+        offset: EE.offset
+      }, XE.set(mE, uE)), uE
     }
-    class sk {
-      constructor(kk, Rk) {
-        this.api = kk, this.opts = Rk, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
+    class Em {
+      constructor(EE, mE) {
+        this.api = EE, this.opts = mE, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
       }
-      update(kk, Rk, jk) {
-        let rk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== Rk;
-        if (kk !== this.madeFrom && this.stop(), !kk) return;
-        const Yk = rk && null !== Rk;
-        if (Rk) {
+      update(EE, mE, XE) {
+        let uE = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== mE;
+        if (EE !== this.madeFrom && this.stop(), !EE) return;
+        const OE = uE && null !== mE;
+        if (mE) {
           const {
-            centre: rk
+            centre: uE
           } = this;
-          if ((0, Nk.n)(rk, Rk, kk.offset, Math.sin(jk), Math.cos(jk)), this.particles) this.particles.moveTo(rk, this.half);
-          else if (Yk) {
-            const Rk = (0, vk.d)(kk);
-            this.half = Rk.half, this.particles = this.api.createParticles({
-              ...Rk.opts,
+          if (rE(uE, mE, EE.offset, Math.sin(XE), Math.cos(XE)), this.particles) this.particles.moveTo(uE, this.half);
+          else if (OE) {
+            const mE = (0, ZE.c)(EE);
+            this.half = mE.half, this.particles = this.api.createParticles({
+              ...mE.opts,
               isLocal: this.opts.local
             }, {
-              pos: rk,
-              half: Rk.half
-            }), this.madeFrom = kk, this.emitting = !0
+              pos: uE,
+              half: mE.half
+            }), this.madeFrom = EE, this.emitting = !0
           }
         }
-        this.particles && Yk !== this.emitting && (this.emitting = Yk, this.particles.setEmitRate(Yk ? kk.particles.emitRate : 0))
+        this.particles && OE !== this.emitting && (this.emitting = OE, this.particles.setEmitRate(OE ? EE.particles.emitRate : 0))
       }
       stop() {
-        var kk;
-        null === (kk = this.particles) || void 0 === kk || kk.stop(), this.particles = null, this.madeFrom = null
+        var EE;
+        null === (EE = this.particles) || void 0 === EE || EE.stop(), this.particles = null, this.madeFrom = null
       }
     }
-    class uk {
-      constructor(kk, Rk) {
-        this.name = Rk, this.particles = void 0, this.particles = new sk(kk, {
+    class mm {
+      constructor(EE, mE) {
+        this.name = mE, this.particles = void 0, this.particles = new Em(EE, {
           local: !0
         })
       }
-      update(kk) {
-        const Rk = (0, Jk.e)(this.name),
-          jk = null !== Rk && kk.auraShown;
-        this.particles.update(Rk && Vk(Rk, kk.opacity), kk.placed ? kk.feet : null, kk.heading, jk)
+      update(EE) {
+        const mE = (0, NE.g)(this.name),
+          XE = null !== mE && EE.auraShown;
+        this.particles.update(mE && tE(mE, EE.opacity), EE.placed ? EE.feet : null, EE.heading, XE)
       }
       stop() {
         this.particles.stop()
       }
     }
-    const Pk = .25,
-      mk = 48,
-      hk = 4,
-      gk = 24,
-      ek = 12,
-      Wk = 12,
-      Ok = .6,
-      Mk = 1 / Xk.e.playerEyeToHeightRatio;
+    const Xm = .25,
+      um = 48,
+      Om = 4,
+      pm = 24,
+      lm = 12,
+      Um = 12,
+      Dm = .6,
+      qm = 1 / WE.f.playerEyeToHeightRatio;
 
-    function kR(kk, Rk, jk) {
-      const rk = kk.filter((kk => kk[Rk] <= mk));
-      return rk.sort(((kk, jk) => kk[Rk] - jk[Rk])), new Set(rk.slice(0, jk).map((kk => kk.id)))
+    function Cm(EE, mE, XE) {
+      const uE = EE.filter((EE => EE[mE] <= um));
+      return uE.sort(((EE, XE) => EE[mE] - XE[mE])), new Set(uE.slice(0, XE).map((EE => EE.id)))
     }
 
-    function RR() {
-      let kk;
-      const Rk = new Map;
-      let jk = 0,
-        rk = 0;
-      const Yk = [0, 0, 0],
-        Qk = (0, xk.e)();
-      let wk = !1,
-        Tk = 0;
-      const ck = {
-        feet: Yk,
+    function Im() {
+      let EE;
+      const mE = new Map;
+      let XE = 0,
+        uE = 0;
+      const OE = [0, 0, 0],
+        pE = (0, xE.c)();
+      let lE = !1,
+        UE = 0;
+      const DE = {
+        feet: OE,
         placed: !1,
         heading: 0,
         headTopY: 0,
@@ -933,112 +952,224 @@ export const modules = {
         timeS: 0
       };
 
-      function yk(kk) {
-        var Rk, jk;
-        null === (Rk = kk.pet) || void 0 === Rk || Rk.dispose(), null === (jk = kk.aura) || void 0 === jk || jk.stop()
+      function qE(EE) {
+        var mE, XE;
+        null === (mE = EE.pet) || void 0 === mE || mE.dispose(), null === (XE = EE.aura) || void 0 === XE || XE.stop()
       }
 
-      function Uk(Rk, jk) {
-        var rk, Qk;
+      function CE(mE, XE) {
+        var uE, pE;
         const {
-          id: wk
-        } = Rk, yk = kk.readDrawnPosition(wk, Yk) ? kk.getDrawnHeading(wk) : null, Uk = null === yk ? null : kk.getDrawnEyeHeight(wk);
-        ck.placed = null !== yk && null !== Uk, ck.petShown = !1, ck.auraShown = !1;
-        let Ak = !1;
-        if (null !== yk && null !== Uk) {
-          const rk = jk.cameraPosition;
-          ck.heading = yk, ck.headTopY = Yk[1] + Uk * Mk;
-          const Qk = kk.isAlive(wk);
-          if (Ak = Qk && kk.isLocalPlayer(wk) && Math.hypot(rk[0] - Yk[0], rk[1] - Yk[1] - Uk, rk[2] - Yk[2]) < Ok, ck.onDrawnHead = !Ak, Ak) ck.heading = jk.cameraHeading, ck.petShown = null !== Rk.pet && kk.showOwnInFirstPerson(Rk.pet.name), ck.auraShown = null !== Rk.aura && kk.showOwnInFirstPerson(Rk.aura.name);
+          id: lE
+        } = mE, qE = EE.readDrawnPosition(lE, OE) ? EE.getDrawnHeading(lE) : null, CE = null === qE ? null : EE.getDrawnEyeHeight(lE);
+        DE.placed = null !== qE && null !== CE, DE.petShown = !1, DE.auraShown = !1;
+        let IE = !1;
+        if (null !== qE && null !== CE) {
+          const uE = XE.cameraPosition;
+          DE.heading = qE, DE.headTopY = OE[1] + CE * qm;
+          const pE = EE.isAlive(lE);
+          if (IE = pE && EE.isLocalPlayer(lE) && Math.hypot(uE[0] - OE[0], uE[1] - OE[1] - CE, uE[2] - OE[2]) < Dm, DE.onDrawnHead = !IE, IE) DE.heading = XE.cameraHeading, DE.petShown = null !== mE.pet && EE.showOwnInFirstPerson(mE.pet.name), DE.auraShown = null !== mE.aura && EE.showOwnInFirstPerson(mE.aura.name);
           else {
-            const jk = Qk && kk.isEntityDrawn(wk);
-            ck.petShown = jk, ck.auraShown = jk, jk && (Rk.opacity = kk.getServerOpacity(wk))
+            const XE = pE && EE.isEntityDrawn(lE);
+            DE.petShown = XE, DE.auraShown = XE, XE && (mE.opacity = EE.getServerOpacity(lE))
           }
         }
-        ck.opacity = Ak ? 1 : Rk.opacity, null === (rk = Rk.pet) || void 0 === rk || rk.update(ck), null === (Qk = Rk.aura) || void 0 === Qk || Qk.update(ck), Tk += (Rk.pet && ck.petShown ? 1 : 0) + (Rk.aura && ck.auraShown ? 1 : 0)
+        DE.opacity = IE ? 1 : mE.opacity, null === (uE = mE.pet) || void 0 === uE || uE.update(DE), null === (pE = mE.aura) || void 0 === pE || pE.update(DE), UE += (mE.pet && DE.petShown ? 1 : 0) + (mE.aura && DE.auraShown ? 1 : 0)
       }
       return {
-        onCreate(Rk) {
-          kk = Rk
+        onCreate(mE) {
+          EE = mE
         },
-        onAfterRender(Ak, Ck) {
-          const Ek = Ak / 1e3;
-          rk += Ek, jk -= Ek, jk <= 0 && (jk = Pk, function(jk) {
-            const rk = [];
-            (0, xk.b)(Qk);
-            for (const wk of kk.getPlayerIds()) {
-              const Tk = kk.getPlayerCosmetics(wk);
-              if (!Tk || !kk.readDrawnPosition(wk, Yk)) continue;
-              const ck = (0, Jk.c)(Tk, "pet"),
-                yk = (0, Jk.c)(Tk, "aura"),
-                Uk = Math.hypot(Yk[0] - jk[0], Yk[1] - jk[1], Yk[2] - jk[2]);
-              if (Uk <= mk && kk.isAlive(wk) && (kk.isLocalPlayer(wk) || kk.isEntityDrawn(wk)) && (0, xk.o)(Qk, Tk, null !== yk, null !== ck), null === ck && null === yk) continue;
-              const Ak = Rk.get(wk);
-              rk.push({
-                id: wk,
-                pet: ck,
-                aura: yk,
-                rise: null === ck ? 0 : (0, Nk.i)(Tk, (Rk => kk.isArmourPartWorn(wk, Rk))),
-                petDist: null === ck ? 1 / 0 : Uk - (null !== Ak && void 0 !== Ak && Ak.pet ? hk : 0),
-                auraDist: null === yk ? 1 / 0 : Uk - (null !== Ak && void 0 !== Ak && Ak.aura ? hk : 0)
+        onAfterRender(IE, cE) {
+          const LE = IE / 1e3;
+          uE += LE, XE -= LE, XE <= 0 && (XE = Xm, function(XE) {
+            const uE = [];
+            (0, xE.b)(pE);
+            for (const lE of EE.getPlayerIds()) {
+              const UE = EE.getPlayerCosmetics(lE);
+              if (!UE || !EE.readDrawnPosition(lE, OE)) continue;
+              const DE = (0, NE.d)(UE, "pet"),
+                qE = (0, NE.d)(UE, "aura"),
+                CE = Math.hypot(OE[0] - XE[0], OE[1] - XE[1], OE[2] - XE[2]);
+              if (CE <= um && EE.isAlive(lE) && (EE.isLocalPlayer(lE) || EE.isEntityDrawn(lE)) && (0, xE.k)(pE, UE, null !== qE, null !== DE), null === DE && null === qE) continue;
+              const IE = mE.get(lE);
+              uE.push({
+                id: lE,
+                pet: DE,
+                aura: qE,
+                rise: null === DE ? 0 : YE(UE, (mE => EE.isArmourPartWorn(lE, mE))),
+                petDist: null === DE ? 1 / 0 : CE - (null !== IE && void 0 !== IE && IE.pet ? Om : 0),
+                auraDist: null === qE ? 1 / 0 : CE - (null !== IE && void 0 !== IE && IE.aura ? Om : 0)
               })
             }
-            const Tk = kR(rk, "petDist", gk),
-              ck = kk.particlesEnabled(),
-              Uk = ck ? kR(rk, "auraDist", ek) : new Set,
-              Ak = ck ? kR(rk.filter((kk => {
-                var Rk;
-                return null !== kk.pet && Tk.has(kk.id) && void 0 !== (null === (Rk = (0, Jk.i)(kk.pet)) || void 0 === Rk ? void 0 : Rk.trail)
-              })), "petDist", Wk) : new Set,
-              Ck = new Set;
+            const UE = Cm(uE, "petDist", pm),
+              DE = EE.particlesEnabled(),
+              CE = DE ? Cm(uE, "auraDist", lm) : new Set,
+              IE = DE ? Cm(uE.filter((EE => {
+                var mE;
+                return null !== EE.pet && UE.has(EE.id) && void 0 !== (null === (mE = (0, NE.k)(EE.pet)) || void 0 === mE ? void 0 : mE.trail)
+              })), "petDist", Um) : new Set,
+              cE = new Set;
             for (const {
-                id: Yk,
-                pet: Qk,
-                aura: wk,
-                rise: yk
+                id: OE,
+                pet: pE,
+                aura: lE,
+                rise: qE
               }
-              of rk) {
-              var Ek, Gk, Lk, Dk, bk;
-              const jk = null !== (Ek = Rk.get(Yk)) && void 0 !== Ek ? Ek : {
-                  id: Yk,
+              of uE) {
+              var LE, ME, eE, AE, PE;
+              const XE = null !== (LE = mE.get(OE)) && void 0 !== LE ? LE : {
+                  id: OE,
                   pet: null,
                   aura: null,
                   opacity: 1
                 },
-                rk = Tk.has(Yk) ? Qk : null,
-                ck = Uk.has(Yk) ? wk : null;
-              var Bk, Ik, dk;
-              (null === (Gk = jk.pet) || void 0 === Gk ? void 0 : Gk.name) !== rk ? (null === (Bk = jk.pet) || void 0 === Bk || Bk.dispose(), jk.pet = null === rk ? null : new fk(kk, Yk, rk)) : null === (Ik = jk.pet) || void 0 === Ik || Ik.refreshNametag(), null === (Lk = jk.pet) || void 0 === Lk || Lk.wearOver(yk), null === (Dk = jk.pet) || void 0 === Dk || Dk.allowTrail(Ak.has(Yk)), (null === (bk = jk.aura) || void 0 === bk ? void 0 : bk.name) !== ck && (null === (dk = jk.aura) || void 0 === dk || dk.stop(), jk.aura = null === ck ? null : new uk(kk, ck)), (jk.pet || jk.aura) && (Rk.set(Yk, jk), Ck.add(Yk))
+                uE = UE.has(OE) ? pE : null,
+                DE = CE.has(OE) ? lE : null;
+              var oE, JE, TE;
+              (null === (ME = XE.pet) || void 0 === ME ? void 0 : ME.name) !== uE ? (null === (oE = XE.pet) || void 0 === oE || oE.dispose(), XE.pet = null === uE ? null : new dE(EE, OE, uE)) : null === (JE = XE.pet) || void 0 === JE || JE.refreshNametag(), null === (eE = XE.pet) || void 0 === eE || eE.wearOver(qE), null === (AE = XE.pet) || void 0 === AE || AE.allowTrail(IE.has(OE)), (null === (PE = XE.aura) || void 0 === PE ? void 0 : PE.name) !== DE && (null === (TE = XE.aura) || void 0 === TE || TE.stop(), XE.aura = null === DE ? null : new mm(EE, DE)), (XE.pet || XE.aura) && (mE.set(OE, XE), cE.add(OE))
             }
-            for (const [kk, Yk] of Rk) Ck.has(kk) || (yk(Yk), Rk.delete(kk));
-            wk = !0
-          }(Ck.cameraPosition)), ck.dt = Ek, ck.timeS = rk, Tk = 0;
-          for (const kk of Rk.values()) Uk(kk, Ck);
-          wk && (wk = !1, (0, xk.j)(Qk, Tk))
+            for (const [EE, OE] of mE) cE.has(EE) || (qE(OE), mE.delete(EE));
+            lE = !0
+          }(cE.cameraPosition)), DE.dt = LE, DE.timeS = uE, UE = 0;
+          for (const EE of mE.values()) CE(EE, cE);
+          lE && (lE = !1, (0, xE.f)(pE, UE))
         },
         onClose() {
-          for (const kk of Rk.values()) yk(kk);
-          Rk.clear()
+          for (const EE of mE.values()) qE(EE);
+          mE.clear()
         }
       }
     }
-    var jR = jk(12598);
-    const rR = "skyblockLoot",
-      YR = "autoPickupClick";
-    var QR = jk(2287);
+    var cm = XE(12558),
+      Lm = XE(9704),
+      Mm = XE(9797),
+      em = XE(1021),
+      Am = XE(2614),
+      Pm = XE(25),
+      om = XE(2656),
+      Jm = XE(1912),
+      Tm = XE(41928),
+      ym = XE(2605),
+      bm = XE(1778),
+      Hm = XE(33),
+      hm = XE(51);
+    const jm = 10,
+      zm = "glassJoinCount",
+      Qm = "glassCrouchTipSeen",
+      Sm = 5e3,
+      im = 2e3,
+      sm = 3,
+      Rm = 3e5;
+    let Bm = !1,
+      fm = null,
+      Km = !1,
+      gm = 0;
 
-    function wR(kk, Rk) {
+    function Wm() {
+      return Bm || !0 !== hm.f.getItem(Qm) || (Bm = !0), Bm
+    }
+
+    function xm() {
+      Bm = !0, hm.f.setItem(Qm, !0)
+    }
+
+    function Nm(EE) {
+      Wm() || ("separate" !== EE ? (fm ??= Number(hm.f.getItem(zm)) || 0, fm < jm && (fm++, hm.f.setItem(zm, fm)), fm < jm || Km || !1 === om.d.values.canCrouch || Fm() || (Km = !0, (0, bm.m)(em.n, {
+        maxAgeMs: Rm
+      }).then((EE => {
+        !0 !== EE || Wm() || Fm() ? Km = !1 : function() {
+          if (function() {
+              if (Pm.e.get("isTouchScreen")) return Hm.n.DI("showBottomMessage", {
+                message: [{
+                  translationKey: "glassTip:crouchTouch"
+                }],
+                timeoutLength: Sm,
+                type: "Warning",
+                raised: !0
+              }), (0, Tm.c)(Sm), !0;
+              const EE = function() {
+                var EE;
+                if ((0, Jm.k)()) return "";
+                const mE = null === (EE = ym.v.crouch) || void 0 === EE ? void 0 : EE.find((EE => !(0, Am.d)(EE) && "ControlLeft" !== EE && "ControlRight" !== EE));
+                return (0, ym.l)(null !== mE && void 0 !== mE ? mE : (0, ym.n)("crouch"))
+              }();
+              return Hm.n.DI("showBottomMessage", {
+                message: [EE ? {
+                  translationKey: "glassTip:crouchKey",
+                  params: {
+                    key: EE
+                  }
+                } : {
+                  translationKey: "glassTip:crouch"
+                }],
+                timeoutLength: Sm,
+                type: "Warning"
+              }), !1
+            }()) {
+            const EE = (0, Hm.q)("showBottomMessage", (() => {
+                clearTimeout(mE), EE(), (0, Tm.c)(0)
+              })),
+              mE = setTimeout(EE, Sm)
+          }
+          const EE = (0, Hm.q)("showBottomMessage", (() => {
+              clearTimeout(mE), EE(), gm++, gm >= sm && xm(), Km = !1
+            })),
+            mE = setTimeout((() => {
+              EE(), Fm() || xm(), Km = !1
+            }), im)
+        }()
+      })))) : xm())
+    }
+
+    function Fm() {
+      return Pm.e.get("isUiHiddenByCamera") || Pm.e.get("isUiHiddenByPostMatch")
+    }
+    const wm = [
+      [1, 0, 0],
+      [-1, 0, 0],
+      [0, 1, 0],
+      [0, -1, 0],
+      [0, 0, 1],
+      [0, 0, -1]
+    ];
+
+    function Gm(EE) {
+      let mE;
+      return {
+        onCreate(EE) {
+          mE = EE
+        },
+        onPlayerChangeBlock(XE, uE, OE, pE, lE, UE) {
+          var DE, qE;
+          if (XE !== EE) return;
+          const CE = null === (DE = Lm.f[UE]) || void 0 === DE || null === (qE = DE.meta) || void 0 === qE ? void 0 : qE.rootName;
+          if (void 0 === CE || !(0, Mm.i)(CE, Lm.f)) return;
+          if (UE === (0, Mm.m)(CE)) return void Nm("separate");
+          const IE = (0, Lm.j)(UE);
+          wm.some((EE => {
+            let [XE, lE, UE] = EE;
+            return mE.getBlockId(uE + XE, OE + lE, pE + UE) === IE
+          })) && Nm("joined")
+        }
+      }
+    }
+    const nm = "skyblockLoot",
+      Vm = "autoPickupClick";
+    var Ym = XE(2280);
+
+    function km(EE, mE) {
       return [{
         timeFraction: 0,
-        minColor: [255 * kk[0], 255 * kk[1], 255 * kk[2], 1],
-        maxColor: [255 * Rk[0], 255 * Rk[1], 255 * Rk[2], 1]
+        minColor: [255 * EE[0], 255 * EE[1], 255 * EE[2], 1],
+        maxColor: [255 * mE[0], 255 * mE[1], 255 * mE[2], 1]
       }, {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }]
     }
-    const TR = [0, 0, 0],
-      cR = {
+    const rm = [0, 0, 0],
+      Zm = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1049,20 +1180,20 @@ export const modules = {
         minEmitPower: 0,
         maxEmitPower: 0,
         emitRate: 12,
-        dir1: TR,
-        dir2: TR,
-        blendMode: Qk.g.OneOne
+        dir1: rm,
+        dir2: rm,
+        blendMode: pE.c.OneOne
       },
-      yR = {
-        ...cR,
-        colorGradients: wR([1, .88, .38], [1, .65, .15])
+      dm = {
+        ...Zm,
+        colorGradients: km([1, .88, .38], [1, .65, .15])
       },
-      UR = {
-        ...cR,
-        colorGradients: wR([.55, .95, 1], [.9, 1, 1])
+      am = {
+        ...Zm,
+        colorGradients: km([.55, .95, 1], [.9, 1, 1])
       },
-      AR = [.5, .5, .5],
-      CR = {
+      tm = [.5, .5, .5],
+      EX = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1073,24 +1204,24 @@ export const modules = {
         minEmitPower: .5,
         maxEmitPower: 1.5,
         emitRate: 0,
-        colorGradients: wR([1, .12, .12], [1, .35, .2]),
-        blendMode: Qk.g.OneOne
+        colorGradients: km([1, .12, .12], [1, .35, .2]),
+        blendMode: pE.c.OneOne
       };
-    class ER {
+    class mX {
       constructor() {
         this.drops = new Map
       }
-      xA(kk, Rk) {
-        if ("overflowFlash" === Rk.kind) {
-          const [jk, rk, Yk] = Rk.position, Qk = kk.createParticles(CR, {
-            pos: [jk, rk, Yk],
-            half: AR
+      RI(EE, mE) {
+        if ("overflowFlash" === mE.kind) {
+          const [XE, uE, OE] = mE.position, pE = EE.createParticles(EX, {
+            pos: [XE, uE, OE],
+            half: tm
           });
-          return Qk.emit(18), void Qk.stop()
+          return pE.emit(18), void pE.stop()
         }
-        this.drops.has(Rk.itemId) || this.drops.set(Rk.itemId, {
-          owner: Rk.owner,
-          cosmetic: Rk.cosmetic,
+        this.drops.has(mE.itemId) || this.drops.set(mE.itemId, {
+          owner: mE.owner,
+          cosmetic: mE.cosmetic,
           pickupDelayCleared: !1,
           seen: !1,
           markedAt: performance.now(),
@@ -1099,280 +1230,281 @@ export const modules = {
           particles: null
         })
       }
-      vA(kk) {
+      KI(EE) {
         if (0 === this.drops.size) return;
-        const Rk = performance.now(),
-          jk = kk.getCameraPosition();
-        let rk = 0;
-        for (const Qk of this.drops.values()) null !== Qk.particles && rk++;
-        for (const [Qk, wk] of this.drops) {
-          const Tk = kk.getPositionView(Qk);
-          if (null === Tk) {
-            var Yk;
-            if (wk.seen || Rk - wk.markedAt > 5e3) null !== wk.particles && rk--, null === (Yk = wk.particles) || void 0 === Yk || Yk.stop(), this.drops.delete(Qk);
+        const mE = performance.now(),
+          XE = EE.getCameraPosition();
+        let uE = 0;
+        for (const pE of this.drops.values()) null !== pE.particles && uE++;
+        for (const [pE, lE] of this.drops) {
+          const UE = EE.getPositionView(pE);
+          if (null === UE) {
+            var OE;
+            if (lE.seen || mE - lE.markedAt > 5e3) null !== lE.particles && uE--, null === (OE = lE.particles) || void 0 === OE || OE.stop(), this.drops.delete(pE);
             continue
           }
-          wk.cosmetic || !kk.isLocalPlayer(wk.owner) || wk.pickupDelayCleared || (kk.clearPickupDelay(Qk), wk.pickupDelayCleared = !0);
-          const ck = wk.lastPosition,
-            yk = wk.seen && (Tk[0] - ck[0]) ** 2 + (Tk[1] - ck[1]) ** 2 + (Tk[2] - ck[2]) ** 2 > 4e-4,
-            Uk = (Tk[0] - jk[0]) ** 2 + (Tk[1] - jk[1]) ** 2 + (Tk[2] - jk[2]) ** 2 < 2025;
-          wk.seen = !0, ck[0] = Tk[0], ck[1] = Tk[1], ck[2] = Tk[2], yk && (wk.lastMovingAt = Rk), null !== wk.particles && (!Uk || Rk - wk.lastMovingAt > 500) && (wk.particles.stop(), wk.particles = null, rk--), yk && Uk && null === wk.particles && rk < 32 && (wk.particles = kk.createParticles(wk.cosmetic ? UR : yR, {
-            pos: Tk
-          }), rk++), null !== wk.particles && (wk.particles.moveTo(Tk), wk.particles.setEmitRate(yk ? 12 : 0)), !yk && null === wk.particles && Rk - Math.max(wk.lastMovingAt, wk.markedAt) > 2e3 && this.drops.delete(Qk)
+          lE.cosmetic || !EE.isLocalPlayer(lE.owner) || lE.pickupDelayCleared || (EE.clearPickupDelay(pE), lE.pickupDelayCleared = !0);
+          const DE = lE.lastPosition,
+            qE = lE.seen && (UE[0] - DE[0]) ** 2 + (UE[1] - DE[1]) ** 2 + (UE[2] - DE[2]) ** 2 > 4e-4,
+            CE = (UE[0] - XE[0]) ** 2 + (UE[1] - XE[1]) ** 2 + (UE[2] - XE[2]) ** 2 < 2025;
+          lE.seen = !0, DE[0] = UE[0], DE[1] = UE[1], DE[2] = UE[2], qE && (lE.lastMovingAt = mE), null !== lE.particles && (!CE || mE - lE.lastMovingAt > 500) && (lE.particles.stop(), lE.particles = null, uE--), qE && CE && null === lE.particles && uE < 32 && (lE.particles = EE.createParticles(lE.cosmetic ? am : dm, {
+            pos: UE
+          }), uE++), null !== lE.particles && (lE.particles.moveTo(UE), lE.particles.setEmitRate(qE ? 12 : 0)), !qE && null === lE.particles && mE - Math.max(lE.lastMovingAt, lE.markedAt) > 2e3 && this.drops.delete(pE)
         }
       }
       dispose() {
-        for (const Rk of this.drops.values()) {
-          var kk;
-          null === (kk = Rk.particles) || void 0 === kk || kk.stop()
+        for (const mE of this.drops.values()) {
+          var EE;
+          null === (EE = mE.particles) || void 0 === EE || EE.stop()
         }
         this.drops.clear()
       }
     }
-    const GR = new Set;
+    const XX = new Set;
 
-    function LR() {
-      let kk;
-      const Rk = new ER;
+    function uX() {
+      let EE;
+      const mE = new mX;
       return {
-        onCreate(Rk) {
-          kk = Rk
+        onCreate(mE) {
+          EE = mE
         },
-        onReceivedMessageFromServer(jk, rk) {
-          if (jk === rR) Rk.xA(kk, rk);
-          else if (jk === YR) {
-            const kk = rk,
-              Rk = `${kk.id}|${kk.value}`;
-            GR.has(Rk) || (GR.add(Rk), (0, QR.c)({
-              id: kk.id,
-              value: kk.value
+        onReceivedMessageFromServer(XE, uE) {
+          if (XE === nm) mE.RI(EE, uE);
+          else if (XE === Vm) {
+            const EE = uE,
+              mE = `${EE.id}|${EE.value}`;
+            XX.has(mE) || (XX.add(mE), (0, Ym.g)({
+              id: EE.id,
+              value: EE.value
             }))
           }
         },
-        vA() {
-          Rk.vA(kk)
+        KI() {
+          mE.KI(EE)
         },
         onClose() {
-          Rk.dispose()
+          mE.dispose()
         }
       }
     }
-    var DR = jk(66156),
-      bR = jk(42490);
-    const BR = "worldBuilderSelection";
-    var IR = jk(45514),
-      dR = jk(66161);
-    const lR = .06,
-      SR = .02,
-      qR = {
+    var OX = XE(64401),
+      pX = XE(42179);
+    const lX = "worldBuilderSelection";
+    var UX = XE(64415),
+      DX = XE(64422);
+    const qX = .06,
+      CX = .02,
+      IX = {
         rgb: [1, 1, 1],
         alpha: .8,
         onTop: !0
       },
-      nR = {
+      cX = {
         rgb: [1, 1, 1],
         alpha: .06
       },
-      KR = (IR.m + SR) / IR.m,
-      aR = (0, IR.d)().map((kk => {
-        let [Rk, jk, rk, Yk, Qk, wk] = kk;
-        return [Rk * KR, jk * KR, rk * KR, Yk * KR, Qk * KR, wk * KR]
+      LX = (UX.i + CX) / UX.i,
+      MX = (0, UX.b)().map((EE => {
+        let [mE, XE, uE, OE, pE, lE] = EE;
+        return [mE * LX, XE * LX, uE * LX, OE * LX, pE * LX, lE * LX]
       })),
-      pR = [{
+      eX = [{
         rgb: [1, .45, .35],
-        alpha: IR.n
+        alpha: UX.k
       }, {
         rgb: [.35, .65, 1],
-        alpha: IR.n
+        alpha: UX.k
       }];
 
-    function zR() {
-      let kk, Rk = [];
-      const jk = [null, null];
+    function AX() {
+      let EE, mE = [];
+      const XE = [null, null];
 
-      function Yk(Rk, rk) {
-        const Yk = jk[Rk];
-        null !== Yk ? kk.setGameMesh(Yk, rk ? {
-          anchor: rk,
+      function OE(mE, uE) {
+        const OE = XE[mE];
+        null !== OE ? EE.setGameMesh(OE, uE ? {
+          anchor: uE,
           visible: !0
         } : {
           visible: !1
-        }) : rk && (jk[Rk] = (0, dR.r)(kk, aR, pR[Rk], rk))
+        }) : uE && (XE[mE] = (0, DX.p)(EE, MX, eX[mE], uE))
       }
       return {
-        onCreate(Rk) {
-          kk = Rk
+        onCreate(mE) {
+          EE = mE
         },
-        onReceivedMessageFromServer(jk, Qk) {
-          jk === BR && function(jk) {
-            let [Qk, wk] = jk;
-            for (const rk of Rk) kk.disposeGameMesh(rk);
-            if (Rk = [], Qk && wk) {
+        onReceivedMessageFromServer(XE, pE) {
+          XE === lX && function(XE) {
+            let [pE, lE] = XE;
+            for (const uE of mE) EE.disposeGameMesh(uE);
+            if (mE = [], pE && lE) {
               const {
-                low: jk,
-                high: Yk
-              } = (0, rk._b)(Qk, wk), Tk = [Yk[0] + 1, Yk[1] + 1, Yk[2] + 1], ck = [(jk[0] + Tk[0]) / 2, (jk[1] + Tk[1]) / 2, (jk[2] + Tk[2]) / 2], yk = [Tk[0] - jk[0] + 2 * SR, Tk[1] - jk[1] + 2 * SR, Tk[2] - jk[2] + 2 * SR];
-              Rk = [(0, dR.p)(kk, [
-                [ck, yk]
-              ], nR), (0, dR.p)(kk, (0, dR.v)(jk, Tk, lR), qR)]
+                low: XE,
+                high: OE
+              } = (0, uE.Eb)(pE, lE), UE = [OE[0] + 1, OE[1] + 1, OE[2] + 1], DE = [(XE[0] + UE[0]) / 2, (XE[1] + UE[1]) / 2, (XE[2] + UE[2]) / 2], qE = [UE[0] - XE[0] + 2 * CX, UE[1] - XE[1] + 2 * CX, UE[2] - XE[2] + 2 * CX];
+              mE = [(0, DX.l)(EE, [
+                [DE, qE]
+              ], cX), (0, DX.l)(EE, (0, DX.s)(XE, UE, qX), IX)]
             }
-            Yk(0, Qk), Yk(1, (0, bR.h)(Qk, wk) ? null : wk)
-          }(Qk)
+            OE(0, pE), OE(1, (0, pX.f)(pE, lE) ? null : lE)
+          }(pE)
         }
       }
     }
 
-    function FR(kk, Rk, jk, rk) {
+    function PX(EE, mE, XE, uE) {
       return {
-        cosmeticCompanions: RR(),
-        dialogue: dk(rk.localPlayerId),
-        fishing: bk(rk.localPlayerId),
-        furnaceSmoke: tk(),
-        ironChest: Yk(),
-        lavaParticles: (0, DR.b)(rk.localPlayerId),
-        localBlockBroken: (0, jR.b)(),
-        magnetLoot: LR(),
-        worldBuilderSelection: zR()
+        cosmeticCompanions: Im(),
+        dialogue: TE(uE.localPlayerId),
+        fishing: PE(uE.localPlayerId),
+        furnaceSmoke: gE(),
+        glassCrouchTip: Gm(uE.localPlayerId),
+        ironChest: OE(),
+        lavaParticles: (0, OX.e)(uE.localPlayerId),
+        localBlockBroken: (0, cm.b)(),
+        magnetLoot: uX(),
+        worldBuilderSelection: AX()
       }
     }
 
-    function HR(kk, Rk) {
-      for (const Yk of [kk, ...null !== Rk && void 0 !== Rk ? Rk : []]) try {
-        var jk;
-        null === Yk || void 0 === Yk || null === (jk = Yk.onClose) || void 0 === jk || jk.call(Yk)
-      } catch (rk) {
-        console.error("Error in client onClose callback", rk)
+    function oX(EE, mE) {
+      for (const OE of [EE, ...null !== mE && void 0 !== mE ? mE : []]) try {
+        var XE;
+        null === OE || void 0 === OE || null === (XE = OE.onClose) || void 0 === XE || XE.call(OE)
+      } catch (uE) {
+        console.error("Error in client onClose callback", uE)
       }
     }
   },
-  66161: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      b: () => ck,
-      f: () => wk,
-      j: () => Tk,
-      n: () => yk,
-      p: () => Ak,
-      r: () => Ck,
-      v: () => Uk
+  64422: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => DE,
+      d: () => lE,
+      h: () => UE,
+      i: () => qE,
+      l: () => IE,
+      p: () => cE,
+      s: () => CE
     });
-    const rk = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      Yk = [0, 1, 2, 0, 2, 3],
-      Qk = [4, 5];
+    const uE = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      OE = [0, 1, 2, 0, 2, 3],
+      pE = [4, 5];
 
-    function wk(kk, Rk, jk, rk, Yk) {
-      for (let wk = 0; wk < 6; wk++) Qk.includes(wk) === Yk && Ek(kk, Rk, jk, rk, wk)
+    function lE(EE, mE, XE, uE, OE) {
+      for (let lE = 0; lE < 6; lE++) pE.includes(lE) === OE && LE(EE, mE, XE, uE, lE)
     }
 
-    function Tk(kk, Rk, jk, rk) {
-      for (let Yk = 0; Yk < 6; Yk++) Ek(kk, Rk, jk, rk, Yk)
+    function UE(EE, mE, XE, uE) {
+      for (let OE = 0; OE < 6; OE++) LE(EE, mE, XE, uE, OE)
     }
 
-    function ck(kk, Rk, jk, rk, Yk) {
-      for (let Qk = 0; Qk < 3; Qk++) {
-        const [wk, ck] = [(Qk + 1) % 3, (Qk + 2) % 3];
-        for (const yk of [-1, 1])
-          for (const Uk of [-1, 1]) {
-            const Ak = [jk[0], jk[1], jk[2]];
-            Ak[wk] += yk * rk[wk] / 2, Ak[ck] += Uk * rk[ck] / 2;
-            const Ck = [Yk, Yk, Yk];
-            Ck[Qk] = rk[Qk] + Yk, Tk(kk, Rk, Ak, Ck)
+    function DE(EE, mE, XE, uE, OE) {
+      for (let pE = 0; pE < 3; pE++) {
+        const [lE, DE] = [(pE + 1) % 3, (pE + 2) % 3];
+        for (const qE of [-1, 1])
+          for (const CE of [-1, 1]) {
+            const IE = [XE[0], XE[1], XE[2]];
+            IE[lE] += qE * uE[lE] / 2, IE[DE] += CE * uE[DE] / 2;
+            const cE = [OE, OE, OE];
+            cE[pE] = uE[pE] + OE, UE(EE, mE, IE, cE)
           }
       }
     }
 
-    function yk(kk, Rk, jk, Qk, wk) {
-      for (let Tk = 0; Tk < 6; Tk++)
-        for (const ck of [0, 1]) {
-          const [yk, Uk, Ak] = [ck + 2, ck + 1, (ck + 3) % 4], Ck = kk.length / 3;
-          for (const [Rk, Yk] of [
-              [ck, Uk],
-              [yk, Uk],
-              [yk, Ak],
-              [ck, Ak]
+    function qE(EE, mE, XE, pE, lE) {
+      for (let UE = 0; UE < 6; UE++)
+        for (const DE of [0, 1]) {
+          const [qE, CE, IE] = [DE + 2, DE + 1, (DE + 3) % 4], cE = EE.length / 3;
+          for (const [mE, OE] of [
+              [DE, CE],
+              [qE, CE],
+              [qE, IE],
+              [DE, IE]
             ])
-            for (let ck = 0; ck < 3; ck++) {
-              const yk = rk[3 * (4 * Tk + Rk) + ck],
-                Uk = rk[3 * (4 * Tk + Yk) + ck];
-              kk.push((yk + (Uk - yk) * wk) * Qk / 2 + jk[ck])
+            for (let DE = 0; DE < 3; DE++) {
+              const qE = uE[3 * (4 * UE + mE) + DE],
+                CE = uE[3 * (4 * UE + OE) + DE];
+              EE.push((qE + (CE - qE) * lE) * pE / 2 + XE[DE])
             }
-          for (const kk of Yk) Rk.push(Ck + kk)
+          for (const EE of OE) mE.push(cE + EE)
         }
     }
 
-    function Uk(kk, Rk, jk) {
-      const rk = [Rk[0] - kk[0], Rk[1] - kk[1], Rk[2] - kk[2]],
-        Yk = [(kk[0] + Rk[0]) / 2, (kk[1] + Rk[1]) / 2, (kk[2] + Rk[2]) / 2],
-        Qk = [];
-      for (let wk = 0; wk < 3; wk++) {
-        const Tk = (wk + 1) % 3,
-          ck = (wk + 2) % 3;
-        for (const yk of [kk[Tk], Rk[Tk]])
-          for (const Uk of [kk[ck], Rk[ck]]) {
-            const kk = [0, 0, 0],
-              Rk = [jk, jk, jk];
-            kk[wk] = Yk[wk], Rk[wk] = rk[wk] + jk, kk[Tk] = yk, kk[ck] = Uk, Qk.push([kk, Rk])
+    function CE(EE, mE, XE) {
+      const uE = [mE[0] - EE[0], mE[1] - EE[1], mE[2] - EE[2]],
+        OE = [(EE[0] + mE[0]) / 2, (EE[1] + mE[1]) / 2, (EE[2] + mE[2]) / 2],
+        pE = [];
+      for (let lE = 0; lE < 3; lE++) {
+        const UE = (lE + 1) % 3,
+          DE = (lE + 2) % 3;
+        for (const qE of [EE[UE], mE[UE]])
+          for (const CE of [EE[DE], mE[DE]]) {
+            const EE = [0, 0, 0],
+              mE = [XE, XE, XE];
+            EE[lE] = OE[lE], mE[lE] = uE[lE] + XE, EE[UE] = qE, EE[DE] = CE, pE.push([EE, mE])
           }
       }
-      return Qk
+      return pE
     }
 
-    function Ak(kk, Rk, jk) {
-      const rk = Rk[0][0],
-        Yk = [],
-        Qk = [];
-      for (const [wk, ck] of Rk) Tk(Yk, Qk, [wk[0] - rk[0], wk[1] - rk[1], wk[2] - rk[2]], ck);
-      return kk.createGameMesh({
-        positions: Yk,
-        indices: Qk
-      }, jk, rk)
+    function IE(EE, mE, XE) {
+      const uE = mE[0][0],
+        OE = [],
+        pE = [];
+      for (const [lE, DE] of mE) UE(OE, pE, [lE[0] - uE[0], lE[1] - uE[1], lE[2] - uE[2]], DE);
+      return EE.createGameMesh({
+        positions: OE,
+        indices: pE
+      }, XE, uE)
     }
 
-    function Ck(kk, Rk, jk, rk) {
-      const Yk = [],
-        Qk = [];
-      for (const [wk, ck, yk, Uk, Ak, Ck] of Rk) Tk(Yk, Qk, [Uk + .5, Ak + .5, Ck + .5], [wk, ck, yk]);
-      return kk.createGameMesh({
-        positions: Yk,
-        indices: Qk
-      }, jk, rk)
+    function cE(EE, mE, XE, uE) {
+      const OE = [],
+        pE = [];
+      for (const [lE, DE, qE, CE, IE, cE] of mE) UE(OE, pE, [CE + .5, IE + .5, cE + .5], [lE, DE, qE]);
+      return EE.createGameMesh({
+        positions: OE,
+        indices: pE
+      }, XE, uE)
     }
 
-    function Ek(kk, Rk, jk, Qk, wk) {
-      let [Tk, ck, yk] = jk, [Uk, Ak, Ck] = Qk;
-      const Ek = kk.length / 3;
-      for (let Yk = 4 * wk; Yk < 4 * wk + 4; Yk++) kk.push(rk[3 * Yk] * Uk / 2 + Tk, rk[3 * Yk + 1] * Ak / 2 + ck, rk[3 * Yk + 2] * Ck / 2 + yk);
-      for (const rk of Yk) Rk.push(Ek + rk)
+    function LE(EE, mE, XE, pE, lE) {
+      let [UE, DE, qE] = XE, [CE, IE, cE] = pE;
+      const LE = EE.length / 3;
+      for (let OE = 4 * lE; OE < 4 * lE + 4; OE++) EE.push(uE[3 * OE] * CE / 2 + UE, uE[3 * OE + 1] * IE / 2 + DE, uE[3 * OE + 2] * cE / 2 + qE);
+      for (const uE of OE) mE.push(LE + uE)
     }
   },
-  12598: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      b: () => Qk,
-      e: () => Yk
+  12558: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => pE,
+      d: () => OE
     });
-    var rk = jk(29);
-    const Yk = "localBlockBroken";
+    var uE = XE(33);
+    const OE = "localBlockBroken";
 
-    function Qk() {
+    function pE() {
       return {
-        onPlayerChangeBlock(kk, Rk, jk, Qk, wk, Tk) {
-          "Air" === Tk && rk.l.EA(Yk)
+        onPlayerChangeBlock(EE, mE, XE, pE, lE, UE) {
+          "Air" === UE && uE.n.DI(OE)
         }
       }
     }
   },
-  42490: (kk, Rk, jk) => {
-    function rk(kk, Rk) {
-      return null === kk || null === Rk ? kk === Rk : kk[0] === Rk[0] && kk[1] === Rk[1] && kk[2] === Rk[2]
+  42179: (EE, mE, XE) => {
+    function uE(EE, mE) {
+      return null === EE || null === mE ? EE === mE : EE[0] === mE[0] && EE[1] === mE[1] && EE[2] === mE[2]
     }
 
-    function Yk(kk) {
-      return [kk[0] + .5, kk[1] + .5, kk[2] + .5]
+    function OE(EE) {
+      return [EE[0] + .5, EE[1] + .5, EE[2] + .5]
     }
-    jk.d(Rk, {
-      e: () => Yk,
-      h: () => rk
+    XE.d(mE, {
+      d: () => OE,
+      f: () => uE
     })
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

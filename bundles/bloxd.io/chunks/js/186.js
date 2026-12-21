@@ -1,816 +1,771 @@
 export const id = 186;
 export const ids = [186];
 export const modules = {
-  9989: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      b: () => bk
+  10098: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      loadPageShaderPackCompiler: () => Mm
     });
-    var rk = jk(1383),
-      Yk = jk.n(rk),
-      Qk = jk(76),
-      wk = jk(2725),
-      Tk = jk(782),
-      ck = jk(2069),
-      yk = jk(9938),
-      Uk = jk(1528),
-      Ak = jk(1828),
-      Ck = jk(2034),
-      Ek = jk(7920),
-      Gk = jk(1970),
-      Lk = jk(9992),
-      Dk = jk(1413);
-    const bk = (0, Qk.memo)((function(kk) {
-      var Rk;
-      let {
-        delegation: jk,
-        compact: rk = !1
-      } = kk;
-      const {
-        t: bk,
-        selectedLanguage: Bk
-      } = (0, Uk.D)(), [Ik, dk] = (0, Qk.useState)(!1), [lk, Sk] = (0, Qk.useState)(null), {
-        delegationId: qk,
-        game: nk,
-        membershipName: Kk,
-        cores: ak,
-        lockedUntil: pk,
-        unlocked: zk
-      } = jk, Fk = null !== (Rk = null === nk || void 0 === nk ? void 0 : nk.name) && void 0 !== Rk ? Rk : bk("memberCores:unavailableGame"), Hk = (0, wk.m)(ak), Zk = zk || Date.now() >= pk, tk = kk => bk("memberCores:lockedUntil", {
-        date: (0, Lk.e)(Bk.code, "memberCores:lockedUntil", kk)
-      }), Xk = async () => {
-        var kk;
-        if (await async function(kk, Rk, jk) {
-            return !0 === await Ak.NotificationProvider.showPromptPopup({
-              title: null === Rk ? "memberCores:endTitle" : "memberCores:endTitleInGame",
-              subtitle: "memberCores:endSubtitle",
-              textOpts: {
-                title: {
-                  membership: kk,
-                  game: Rk
-                },
-                subtitle: {
-                  cores: jk
-                },
-                cancelText: {
-                  membership: kk
-                }
-              },
-              confirmText: "memberCores:end",
-              confirmTooltip: "",
-              cancelText: "memberCores:keep",
-              cancelTooltip: "",
-              tone: "destructive",
-              unlockPointerKey: "memberCoreEnd"
-            }).getResult()
-          }(Kk, null !== (kk = null === nk || void 0 === nk ? void 0 : nk.name) && void 0 !== kk ? kk : null, Hk)) {
-          dk(!0), Sk(null);
-          try {
-            const kk = await yk.e.end(qk);
-            "locked" === kk.outcome && Sk(tk(kk.lockedUntil))
-          } catch (Rk) {
-            console.error("MemberCores: ending a delegation failed:", Rk), Sk(bk("memberCores:endFailed"))
-          } finally {
-            dk(!1)
-          }
+    var uE = {};
+    XE.r(uE), XE.d(uE, {
+      VZ: () => OE,
+      WG: () => pE,
+      default: () => VE,
+      K8: () => lE,
+      W8: () => UE,
+      initSync: () => nE,
+      Nu: () => DE,
+      xG: () => qE,
+      Z2: () => CE,
+      J9: () => IE,
+      iN: () => cE,
+      i9: () => LE,
+      wG: () => ME,
+      G9: () => eE
+    });
+    class OE {
+      static __wrap(EE) {
+        const mE = Object.create(OE.prototype);
+        return mE.__wbg_ptr = EE, PE.register(mE, mE.__wbg_ptr, mE), mE
+      }
+      __destroy_into_raw() {
+        const EE = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, PE.unregister(this), EE
+      }
+      free() {
+        const EE = this.__destroy_into_raw();
+        wE.EsV9(EE, 0)
+      }
+      get E_() {
+        let EE, mE;
+        try {
+          const XE = wE.b0Rs(this.__wbg_ptr);
+          return EE = XE[0], mE = XE[1], HE(XE[0], XE[1])
+        } finally {
+          wE.wuAF(EE, mE, 1)
         }
-      };
-      return (0, Dk.jsxs)("div", {
-        className: Yk()("MemberCoreDelegation", {
-          MemberCoreDelegationCompact: rk
-        }),
-        children: [!rk && null !== nk && (0, Dk.jsx)(Ck.LinkPreserveSearch, {
-          "aria-label": nk.name,
-          to: (0, ck.z)((0, Tk.B)(nk.schematicId), null === nk.urlId ? null : {
-            urlId: nk.urlId,
-            name: nk.name
-          }),
-          children: (0, Dk.jsx)("div", {
-            className: "MemberCoreDelegationImage",
-            children: (0, Dk.jsx)(Ek.b, {
-              game: nk
-            })
-          })
-        }), !rk && null === nk && (0, Dk.jsx)("div", {
-          className: "MemberCoreDelegationImage"
-        }), (0, Dk.jsxs)("div", {
-          className: "MemberCoreDelegationText",
-          children: [(0, Dk.jsx)("div", {
-            className: "MemberCoreDelegationName",
-            children: Kk
-          }), (0, Dk.jsx)("div", {
-            className: "MemberCoreDelegationGameName",
-            children: Fk
-          }), (0, Dk.jsx)("div", {
-            className: "MemberCoreDelegationStatus",
-            children: Zk ? Hk : `${Hk} \xb7 ${tk(pk)}`
-          }), null !== lk && (0, Dk.jsx)("div", {
-            className: "MemberCoreDelegationError",
-            children: lk
-          })]
-        }), (0, Dk.jsxs)("div", {
-          className: "MemberCoreDelegationActions",
-          children: [Zk && (0, Dk.jsx)(Gk.T, {
-            className: "MemberCoreDelegationButton",
-            loading: Ik,
-            padDestructive: !0,
-            onClick: () => {
-              Xk()
-            },
-            children: bk("memberCores:end")
-          }), !1]
-        })]
-      })
-    }))
-  },
-  9969: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      d: () => Tk
-    });
-    var rk = jk(1528),
-      Yk = jk(9977),
-      Qk = jk(1413);
-    const wk = {
-      keepsUntil: "memberCores:cancelKeepsUntil",
-      endsNow: "memberCores:cancelEndsNow"
-    };
-
-    function Tk(kk) {
-      let {
-        management: Rk,
-        backsMemberships: jk
-      } = kk;
-      const {
-        t: Tk
-      } = (0, rk.D)();
-      return (0, Qk.jsx)(Yk.c, {
-        management: Rk,
-        name: Tk("memberCores:planName"),
-        cancelSubtitleKeys: jk ? wk : void 0
-      })
-    }
-  },
-  9992: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      e: () => Yk
-    });
-    var rk = jk(1528);
-
-    function Yk(kk, Rk, jk) {
-      return (0, rk.e)(kk, Rk, function(kk) {
-        return 6e4 * Math.ceil(kk / 6e4)
-      }(jk), {
-        month: "short",
-        day: "numeric"
-      })
-    }
-  },
-  9980: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      e: () => Ek
-    });
-    var rk = jk(1383),
-      Yk = jk.n(rk),
-      Qk = jk(76),
-      wk = jk(782),
-      Tk = jk(2069),
-      ck = jk(1995),
-      yk = jk(2034),
-      Uk = jk(7920),
-      Ak = jk(1413);
-    const Ck = (0, Qk.memo)((function(kk) {
-      let {
-        game: Rk,
-        analyticsValue: jk,
-        onClick: rk
-      } = kk;
-      const {
-        schematicId: Yk,
-        name: Qk
-      } = Rk;
-      return (0, Ak.jsx)("li", {
-        className: "MemberCoresGameTile",
-        children: (0, Ak.jsxs)(yk.LinkPreserveSearch, {
-          className: "MemberCoresGameTileLink",
-          to: (0, Tk.z)((0, wk.B)(Yk), Rk),
-          showPress: !0,
-          title: Qk,
-          ...(0, ck.getAnalyticsClickAttributes)({
-            id: "store.member_cores",
-            value: jk
-          }),
-          onClick: rk,
-          children: [(0, Ak.jsx)("span", {
-            className: "MemberCoresGameTileImage",
-            children: (0, Ak.jsx)(Uk.b, {
-              game: Rk
-            })
-          }), (0, Ak.jsx)("span", {
-            className: "MemberCoresGameTileName",
-            children: Qk
-          })]
-        })
-      })
-    }));
-
-    function Ek(kk) {
-      let {
-        games: Rk,
-        layout: jk,
-        analyticsValue: rk,
-        onClick: Qk
-      } = kk;
-      return (0, Ak.jsx)("ul", {
-        className: Yk()("MemberCoresGameTiles", {
-          MemberCoresGameTilesPage: "page" === jk
-        }),
-        children: Rk.map((kk => (0, Ak.jsx)(Ck, {
-          game: kk,
-          analyticsValue: rk,
-          onClick: Qk
-        }, kk.schematicId)))
-      })
-    }
-  },
-  9977: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      c: () => bk
-    });
-    var rk = jk(1383),
-      Yk = jk.n(rk),
-      Qk = jk(2691),
-      wk = jk(9961),
-      Tk = jk(1528),
-      ck = jk(1828),
-      yk = jk(4230),
-      Uk = jk(5021),
-      Ak = jk(1867),
-      Ck = jk(1970),
-      Ek = jk(2978),
-      Gk = jk(1413);
-    const Lk = {
-        year: "numeric",
-        month: "short",
-        day: "numeric"
-      },
-      Dk = {
-        keepsUntil: "store:cancelKeepsUntil",
-        endsNow: "store:cancelEndsNow"
-      };
-
-    function bk(kk) {
-      var Rk;
-      let {
-        management: jk,
-        name: rk,
-        cancelSubtitleKeys: bk = Dk,
-        className: Bk
-      } = kk;
-      const {
-        t: Ik,
-        selectedLanguage: dk
-      } = (0, Tk.D)(), {
-        subscription: lk,
-        loadFailed: Sk,
-        busy: qk,
-        errorKey: nk,
-        change: Kk,
-        openManagePage: ak
-      } = jk;
-      if (Sk) return (0, Gk.jsx)("div", {
-        className: Yk()("SubscriptionManage SmallTextBold SubscriptionManageError", Bk),
-        children: Ik("store:subscriptionLoadFailed")
-      });
-      if (null === lk) return null;
-      const {
-        date: pk,
-        info: zk,
-        actions: Fk,
-        pkg: Hk,
-        storePage: Zk
-      } = lk, tk = pk.renews ? "store:renewsOn" : "store:endsOn", Xk = (0, Tk.e)(dk.code, tk, pk.at, Lk), xk = null !== zk.billingIssueDetectedAt, Jk = null === Zk ? null : Ik("store:manageInStore", {
-        store: wk.j[Zk.store]
-      }), Nk = null !== (Rk = null === Zk || void 0 === Zk ? void 0 : Zk.url) && void 0 !== Rk ? Rk : null;
-      return (0, Gk.jsxs)("div", {
-        className: Yk()("SubscriptionManage", Bk),
-        children: [(0, Gk.jsxs)("div", {
-          className: "SubscriptionManageStatus SmallTextBold",
-          children: [Ik(tk, {
-            date: Xk
-          }), pk.renews && null !== Hk && (0, Qk.subscriptionsSold)() && (0, Gk.jsxs)(Gk.Fragment, {
-            children: [" \xb7 ", Ik("store:pricePerMonth", {
-              price: (0, Uk.f)(Hk)
-            })]
-          })]
-        }), xk && (0, Gk.jsxs)("div", {
-          className: "SubscriptionManageWarning SmallTextBold",
-          children: [(0, Gk.jsx)(Ak.e, {
-            name: "triangle-exclamation"
-          }), " ", Ik("store:paymentFailing", {
-            name: rk
-          })]
-        }), null !== Jk && null === Nk && (0, Gk.jsx)("div", {
-          className: "SubscriptionManageStatus SmallTextBold",
-          children: Jk
-        }), (0, Gk.jsxs)("div", {
-          className: "SubscriptionManageActions",
-          children: [null !== Nk && (0, Gk.jsx)(Ck.e, {
-            onClick: () => {
-              (0, yk.g)(Nk).catch((() => {}))
-            },
-            children: Jk
-          }), Fk.manage && (0, Gk.jsx)(Ck.e, {
-            disabled: qk,
-            onClick: () => {
-              ak()
-            },
-            children: Ik(xk ? "store:updatePayment" : "payments:manageSubscription")
-          }), Fk.resume && (0, Gk.jsx)(Ck.d, {
-            loading: qk,
-            onClick: () => {
-              Kk("resume")
-            },
-            children: Ik("store:resumeSubscription")
-          }), Fk.cancel && (0, Gk.jsx)(Ek.e, {
-            className: "SubscriptionManageCancel",
-            disabled: qk,
-            padDestructive: !0,
-            onClick: () => {
-              Kk("cancel", (() => async function(kk, Rk, jk, rk) {
-                const Yk = Date.now() >= kk.info.currentPeriodEnd;
-                return !0 === await ck.NotificationProvider.showPromptPopup({
-                  title: "store:cancelSubscriptionTitle",
-                  subtitle: Yk ? rk.endsNow : rk.keepsUntil,
-                  textOpts: {
-                    title: {
-                      name: Rk
-                    },
-                    subtitle: {
-                      name: Rk,
-                      date: jk
-                    }
-                  },
-                  confirmText: "store:cancelSubscription",
-                  confirmTooltip: "",
-                  cancelText: "store:keepSubscription",
-                  cancelTooltip: "",
-                  tone: "destructive",
-                  unlockPointerKey: "subscriptionCancel"
-                }).getResult()
-              }(lk, rk, (0, Tk.e)(dk.code, bk.keepsUntil, zk.currentPeriodEnd, Lk), bk)))
-            },
-            children: Ik("store:cancelSubscription")
-          })]
-        }), null !== nk && (0, Gk.jsx)("div", {
-          className: "SubscriptionManageError SmallTextBold",
-          children: Ik(nk)
-        })]
-      })
-    }
-  },
-  9987: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      d: () => Gk,
-      h: () => bk,
-      i: () => Dk
-    });
-    var rk = jk(76),
-      Yk = jk(2725),
-      Qk = jk(2691),
-      wk = jk(9938),
-      Tk = jk(9945),
-      ck = jk(4738),
-      yk = jk(2015),
-      Uk = jk(1463),
-      Ak = jk(2720);
-
-    function Ck(kk, Rk) {
-      var jk;
-      const rk = null !== (jk = kk.settledGames) && void 0 !== jk ? jk : null;
-      if (null === rk) return null;
-      if (!Rk) return kk.gamesOnly ??= {
-        games: rk,
-        plans: []
-      }, kk.gamesOnly;
-      const Yk = kk.settledPlans;
-      return void 0 === Yk ? null : (kk.withPlans ??= {
-        games: rk,
-        plans: Yk
-      }, kk.withPlans)
-    }
-    const Ek = new class {
-      constructor(kk, Rk) {
-        let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
-        this.fetchGames = kk, this.fetchPlans = Rk, this.now = jk, this.current = null
       }
-      peek(kk) {
-        const Rk = this.fresh();
-        return null === Rk ? null : Ck(Rk, kk)
+      get features() {
+        const EE = wE.hg9E(this.__wbg_ptr);
+        var mE = JE(EE[0], EE[1]);
+        return wE.wuAF(EE[0], 4 * EE[1], 4), mE
       }
-      async load(kk) {
-        var Rk;
-        const jk = null !== (Rk = this.fresh()) && void 0 !== Rk ? Rk : this.start();
-        return kk && (jk.plans ??= this.fetchPlans().then((kk => (jk.settledPlans = kk, kk)))), await Promise.all([jk.games, kk ? jk.plans : null]), Ck(jk, kk)
+      get hooks() {
+        const EE = wE.n6y9(this.__wbg_ptr);
+        var mE = TE(EE[0], EE[1]).slice();
+        return wE.wuAF(EE[0], 1 * EE[1], 1), mE
       }
-      fresh() {
-        return null !== this.current && this.now() < this.current.staleAt ? this.current : null
-      }
-      start() {
-        const kk = {
-          staleAt: this.now() + Ak.c,
-          games: this.fetchGames().then((Rk => {
-            let {
-              games: jk
-            } = Rk;
-            return kk.settledGames = jk, jk
-          }), (Rk => (console.error("MemberCores: loading the games to spend MemberCores in failed:", Rk), kk.settledGames = null, kk.staleAt = this.now() + 6e4, null)))
-        };
-        return this.current = kk, kk
-      }
-    }((async () => await yk.d.makeSocialApiRequest("/social/membercore-games", await Uk.userContextManager.getCurrentUserContext(), {}, {
-      retries: 1,
-      minTimeout: 3e3
-    })), (async () => (0, Tk.f)(await (0, ck.g)(Yk.r))));
-
-    function Gk() {
-      if (!(0, Qk.memberCorePlansSold)()) return;
-      Ek.load(!0);
-      const {
-        data: kk,
-        failed: Rk
-      } = wk.e.getState();
-      null !== kk || Rk || wk.e.refreshUnlessFetching()
-    }
-
-    function Lk(kk, Rk) {
-      const [jk, Yk] = (0, rk.useState)((() => kk ? Ek.peek(Rk) : null));
-      return (0, rk.useEffect)((() => {
-        if (!kk) return;
-        let jk = !1;
-        return Ek.load(Rk).then((kk => {
-          jk || Yk(kk)
-        })), () => {
-          jk = !0
+      mapValidationMessage(EE, mE, XE, uE, OE) {
+        let pE, lE;
+        try {
+          const qE = wE.sq4n(this.__wbg_ptr, EE, mE, XE, oE(uE), oE(OE));
+          var UE = qE[0],
+            DE = qE[1];
+          if (qE[3]) throw UE = 0, DE = 0, fE(qE[2]);
+          return pE = UE, lE = DE, HE(UE, DE)
+        } finally {
+          wE.wuAF(pE, lE, 1)
         }
-      }), [kk, Rk]), kk ? jk : null
-    }
-
-    function Dk() {
-      let kk = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      const Rk = (0, Qk.useMemberCorePlansSold)(),
-        jk = Lk(kk && Rk, !0);
-      return (0, rk.useMemo)((() => null === jk ? null : function(kk, Rk) {
-        const [jk] = Rk;
-        return 0 === kk.length || void 0 === jk ? null : {
-          games: kk,
-          smallestPlan: jk.pkg
+      }
+      get moduleCodes() {
+        const EE = wE.afbg(this.__wbg_ptr);
+        var mE = JE(EE[0], EE[1]);
+        return wE.wuAF(EE[0], 4 * EE[1], 4), mE
+      }
+      get m_() {
+        let EE, mE;
+        try {
+          const XE = wE.vWiy(this.__wbg_ptr);
+          return EE = XE[0], mE = XE[1], HE(XE[0], XE[1])
+        } finally {
+          wE.wuAF(EE, mE, 1)
         }
-      }(jk.games, jk.plans)), [jk])
-    }
-
-    function bk() {
-      var kk, Rk;
-      return null !== (kk = null === (Rk = Lk(!0, !1)) || void 0 === Rk ? void 0 : Rk.games) && void 0 !== kk ? kk : null
-    }
-  },
-  9938: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      e: () => Uk,
-      h: () => Ck,
-      i: () => Ak
-    });
-    var rk = jk(76),
-      Yk = jk(4660),
-      Qk = jk(2015),
-      wk = jk(2205),
-      Tk = jk(1454),
-      ck = jk(1463);
-    class yk extends Yk.e {
-      constructor() {
-        super("MemberCore delegations", ((kk, Rk) => Qk.d.makeSocialApiRequest("/social/membercores/mine", kk, {}, {
-          retries: Rk ? 0 : 1,
-          minTimeout: 3e3
-        })))
       }
-      refetchWhileShown() {
-        return this.watchAccount(), this.refreshOnPush(wk.d, "memberships")
+      get reads() {
+        const EE = wE.FGfb(this.__wbg_ptr);
+        var mE = JE(EE[0], EE[1]);
+        return wE.wuAF(EE[0], 4 * EE[1], 4), mE
       }
-      async end(kk) {
-        const Rk = {
-            delegationId: kk
-          },
-          jk = await this.send("/social/membercores/end", Rk);
-        return "ended" === jk.outcome && this.refresh(), jk
+      get validationModuleCodes() {
+        const EE = wE.L3Vu(this.__wbg_ptr);
+        var mE = JE(EE[0], EE[1]);
+        return wE.wuAF(EE[0], 4 * EE[1], 4), mE
       }
-      async endLockNow(kk) {
-        const Rk = {
-          delegationId: kk
-        };
-        await this.send("/social/membercores/end-lock-now", Rk), this.refresh()
+      get validationModuleKeys() {
+        const EE = wE.owGM(this.__wbg_ptr);
+        var mE = TE(EE[0], EE[1]).slice();
+        return wE.wuAF(EE[0], 1 * EE[1], 1), mE
       }
-      async send(kk, Rk) {
-        return await Qk.d.makeSocialApiRequest(kk, await ck.userContextManager.getCurrentUserContext(), Rk, {
-          retries: 0,
-          minTimeout: 3e3
-        })
+      get variantFlags() {
+        const EE = wE.QR4M(this.__wbg_ptr);
+        var mE, XE, uE = (mE = EE[0], XE = EE[1], mE >>>= 0, (null !== hE && 0 !== hE.byteLength || (hE = new Uint16Array(wE.memory.buffer)), hE).subarray(mE / 2, mE / 2 + XE)).slice();
+        return wE.wuAF(EE[0], 2 * EE[1], 2), uE
       }
-    }
-    const Uk = new yk;
-
-    function Ak() {
-      const {
-        userContext: kk
-      } = (0, Tk.d)();
-      (0, rk.useEffect)((() => Uk.refetchWhileShown()), []);
-      const Rk = (0, Yk.m)(Uk, !0);
-      return Rk.accountId === kk.whamm ? Rk : {
-        ...Rk,
-        data: null
+      get p_() {
+        let EE, mE;
+        try {
+          const XE = wE.kWGs(this.__wbg_ptr);
+          return EE = XE[0], mE = XE[1], HE(XE[0], XE[1])
+        } finally {
+          wE.wuAF(EE, mE, 1)
+        }
       }
     }
 
-    function Ck(kk, Rk) {
-      return null !== kk && 0 === kk.ownedCores && Rk.loaded && null === Rk.subscription
-    }
-  },
-  9945: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      b: () => Tk,
-      e: () => ck,
-      f: () => Qk,
-      i: () => wk,
-      m: () => Yk
-    });
-    var rk = jk(2725);
-
-    function Yk(kk, Rk) {
-      var jk;
-      return null !== (jk = kk.find((kk => kk.cores >= Rk))) && void 0 !== jk ? jk : null
-    }
-
-    function Qk(kk) {
-      return kk.flatMap((kk => {
-        const Rk = (0, rk.n)(kk.productId);
-        return null === Rk ? (console.warn(`Billing: the MemberCores placement sells ${kk.productId}, which is no MemberCore plan`), []) : [{
-          cores: Rk,
-          pkg: kk
-        }]
-      })).sort(((kk, Rk) => kk.cores - Rk.cores))
-    }
-    const wk = {
-      entitlementId: rk.l,
-      placementId: rk.r
-    };
-
-    function Tk(kk) {
-      return kk.flatMap((kk => {
-        const Rk = (0, rk.n)(kk);
-        return null === Rk ? (console.warn(`Billing: a MemberCore subscription can change to ${kk}, which is no MemberCore plan`), []) : [Rk]
-      }))
+    function pE(EE, mE, XE, uE, pE, lE, UE) {
+      const DE = BE(EE, wE.Q1JQ),
+        qE = GE,
+        CE = BE(mE, wE.Q1JQ),
+        IE = GE,
+        cE = BE(XE, wE.Q1JQ),
+        LE = GE,
+        ME = RE(uE, wE.Q1JQ),
+        eE = GE,
+        AE = BE(pE, wE.Q1JQ),
+        PE = GE,
+        oE = BE(lE, wE.Q1JQ),
+        JE = GE,
+        TE = BE(UE, wE.Q1JQ),
+        yE = GE,
+        bE = wE.sFxp(DE, qE, CE, IE, cE, LE, ME, eE, AE, PE, oE, JE, TE, yE);
+      if (bE[2]) throw fE(bE[1]);
+      return OE.__wrap(bE[0])
     }
 
-    function ck(kk, Rk) {
-      return kk.filter((kk => Rk.includes(kk.cores)))
-    }
-  },
-  9961: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      b: () => Ak,
-      d: () => Uk,
-      f: () => yk,
-      j: () => Tk
-    });
-    var rk = jk(4756),
-      Yk = jk(2708),
-      Qk = jk(1163),
-      wk = jk(4742);
-    const Tk = {
-      appStore: "App Store",
-      googlePlay: "Google Play",
-      discord: "Discord"
-    };
-
-    function ck(kk, Rk) {
-      return null !== Rk && void 0 !== Rk ? Rk : rk.l[kk]
+    function lE() {
+      const EE = wE.PQWD();
+      var mE = JE(EE[0], EE[1]);
+      return wE.wuAF(EE[0], 4 * EE[1], 4), mE
     }
 
-    function yk(kk, Rk) {
-      const jk = Object.values(kk.subscriptions).find((kk => kk.store === Rk && !(0, rk.i)(kk.status)));
-      return void 0 === jk ? null : ck(Rk, jk.managementUrl)
+    function UE() {
+      const EE = wE.Zxbn();
+      var mE = JE(EE[0], EE[1]);
+      return wE.wuAF(EE[0], 4 * EE[1], 4), mE
     }
 
-    function Uk(kk, Rk) {
-      let {
-        store: jk,
-        managementUrl: Qk
-      } = kk;
-      if (!(0, rk.h)(jk)) return null;
-      return {
-        store: jk,
-        url: jk === Rk || !(0, Yk.b)(Rk) ? ck(jk, Qk) : null
-      }
+    function DE() {
+      wE.r1b7()
     }
-    async function Ak() {
+
+    function qE(EE, mE, XE, uE, OE) {
+      let pE, lE;
       try {
-        return function(kk) {
-          const Rk = new Map;
-          for (const {
-              store: jk,
-              status: Yk,
-              autoRenewStatus: Qk,
-              managementUrl: wk
-            }
-            of Object.values(kk.subscriptions)) !(0, rk.h)(jk) || (0, rk.i)(Yk) || "willNotRenew" === Qk || Rk.has(jk) || Rk.set(jk, ck(jk, wk));
-          return Array.from(Rk, (kk => {
-            let [Rk, jk] = kk;
-            return {
-              store: Rk,
-              managementUrl: jk
-            }
-          }))
-        }(await (0, Qk.g)((0, wk.getBillingClient)().getCustomerInfo(), 5e3, "CustomerInfo got no answer in 5 s"))
-      } catch (kk) {
-        return console.error("Billing: loading CustomerInfo for the player's store subscriptions failed:", kk), null
+        const qE = BE(EE, wE.Q1JQ),
+          CE = GE,
+          IE = RE(mE, wE.Q1JQ),
+          cE = GE,
+          LE = BE(XE, wE.Q1JQ),
+          ME = GE,
+          eE = RE(uE, wE.Q1JQ),
+          AE = GE,
+          PE = function(EE, mE) {
+            const XE = mE(1 * EE.length, 1) >>> 0;
+            return QE().set(EE, XE / 1), GE = EE.length, XE
+          }(OE, wE.Q1JQ),
+          oE = GE,
+          JE = wE.HFH5(qE, CE, IE, cE, LE, ME, eE, AE, PE, oE);
+        var UE = JE[0],
+          DE = JE[1];
+        if (JE[3]) throw UE = 0, DE = 0, fE(JE[2]);
+        return pE = UE, lE = DE, HE(UE, DE)
+      } finally {
+        wE.wuAF(pE, lE, 1)
       }
     }
-  },
-  9967: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      e: () => Qk
-    });
-    var rk = jk(4756),
-      Yk = jk(163);
 
-    function Qk(kk, Rk, jk) {
-      const Qk = (0, Yk.b)(kk.entitlements, Rk);
-      return void 0 === Qk || null === Qk.expiresAt || (0, rk.g)(Qk) <= jk ? null : Qk.willRenew && null === Qk.billingIssueDetectedAt ? {
-        renews: !0,
-        at: Math.max(Qk.expiresAt, jk)
-      } : {
-        renews: !1,
-        at: (0, rk.g)(Qk)
+    function CE() {
+      let EE, mE;
+      try {
+        const XE = wE.GK7v();
+        return EE = XE[0], mE = XE[1], HE(XE[0], XE[1])
+      } finally {
+        wE.wuAF(EE, mE, 1)
       }
     }
-  },
-  9954: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      b: () => Sk
-    });
-    var rk = jk(76),
-      Yk = jk(4759),
-      Qk = jk(4756),
-      wk = jk(163),
-      Tk = jk(2956),
-      ck = jk(1454),
-      yk = jk(2205),
-      Uk = jk(835),
-      Ak = jk(1583),
-      Ck = jk(4230),
-      Ek = jk(2691),
-      Gk = jk(4783),
-      Lk = jk(4795),
-      Dk = jk(9961),
-      bk = jk(9967),
-      Bk = jk(4738),
-      Ik = jk(4742);
-    const dk = {
-      cancel: !1,
-      resume: !1,
-      manage: !1,
-      changeTo: [],
-      changeAtRenewalTo: [],
-      cancelChangeAtRenewal: !1
-    };
 
-    function lk() {
-      (0, Tk.e)({
-        titleKey: "payments:logInToManageSubscription"
-      })
+    function IE(EE) {
+      let mE, XE;
+      try {
+        const pE = wE.t8pp(EE);
+        var uE = pE[0],
+          OE = pE[1];
+        if (pE[3]) throw uE = 0, OE = 0, fE(pE[2]);
+        return mE = uE, XE = OE, HE(uE, OE)
+      } finally {
+        wE.wuAF(mE, XE, 1)
+      }
     }
 
-    function Sk(kk, Rk) {
-      var jk;
-      const {
-        userContext: Tk
-      } = (0, ck.d)(), Sk = (0, Ek.usePurchasesAllowed)(), qk = Rk && Sk, nk = null !== (jk = null === kk || void 0 === kk ? void 0 : kk.placementId) && void 0 !== jk ? jk : null, [Kk, ak] = (0, rk.useState)(null), [pk, zk] = (0, rk.useState)(!1), [Fk, Hk] = (0, rk.useState)(!1), [Zk, tk] = (0, rk.useState)(null), [Xk, xk] = (0, rk.useState)(0);
-      (0, rk.useEffect)((() => {
-        if (!qk) return;
-        let kk = !1;
-        const Rk = () => {
-          Promise.all([(0, Ik.getBillingClient)().getSubscriptions(), null === nk ? [] : (0, Bk.g)(nk)]).then((Rk => {
-            let [jk, rk] = Rk;
-            kk || (ak({
-              for: Tk,
-              answer: jk,
-              packages: rk
-            }), zk(!1))
-          }), (Rk => {
-            console.error("Billing: loading the player's subscriptions failed:", Rk), kk || zk(!0)
-          }))
-        };
-        Rk();
-        const jk = yk.d.addRefetchListener("billing", Rk);
-        return () => {
-          kk = !0, jk()
-        }
-      }), [qk, Tk, nk, Xk]);
-      const Jk = qk && null !== kk && null !== Kk && Kk.for === Tk,
-        Nk = Jk ? function(kk, Rk, jk, rk) {
-          var Yk, Tk, ck;
-          const {
-            customerInfo: yk,
-            actions: Uk
-          } = kk, Ak = (0, wk.b)(yk.entitlements, Rk), Ck = (0, bk.e)(yk, Rk, rk);
-          if (void 0 === Ak || null === Ck) return null;
-          const Gk = Object.entries(yk.subscriptions).find((kk => {
-            let [, Rk] = kk;
-            return Rk.productId === Ak.productId && Rk.store === Ak.store && !(0, Qk.i)(Rk.status)
-          }));
-          if (void 0 === Gk) return null;
-          const [Lk, Bk] = Gk, Ik = (0, Ek.getBillingStore)(), lk = null !== (Yk = Bk.pendingProductId) && void 0 !== Yk ? Yk : Bk.productId, Sk = Bk.store === Ik && null !== (Tk = jk.find((kk => kk.productId === lk))) && void 0 !== Tk ? Tk : null;
-          return {
-            key: Lk,
-            info: Bk,
-            actions: null !== (ck = (0, wk.b)(Uk, Lk)) && void 0 !== ck ? ck : dk,
-            date: Ck,
-            pkg: Sk,
-            storePage: (0, Dk.d)(Bk, Ik)
-          }
-        }(Kk.answer, kk.entitlementId, Kk.packages, Date.now()) : null;
+    function cE() {
+      return wE.Yfbg() >>> 0
+    }
 
-      function vk() {
-        return !(0, Ek.sessionActsForAccount)(Tk) && (lk(), !0)
+    function LE() {
+      let EE, mE;
+      try {
+        const XE = wE.GXTY();
+        return EE = XE[0], mE = XE[1], HE(XE[0], XE[1])
+      } finally {
+        wE.wuAF(EE, mE, 1)
       }
+    }
 
-      function fk(kk) {
-        kk instanceof Yk.c && "loginRequired" === kk.code ? lk() : tk(function(kk) {
-          if (!(kk instanceof Yk.c)) return console.error("Billing: changing a subscription failed:", kk), "store:subscriptionChangeFailed";
-          switch (kk.code) {
-            case "storeUnavailable":
-              return console.warn("Billing: the store didn't take a subscription change:", kk), "store:subscriptionStoreUnavailable";
-            case "subscriptionActionUnavailable":
-              return console.warn("Billing: a subscription action billing no longer offers:", kk), "store:subscriptionActionUnavailable";
-            default: {
-              const Rk = (0, Gk.n)(kk);
-              return null === Rk && console.error("Billing: changing a subscription failed:", kk), null !== Rk && void 0 !== Rk ? Rk : "store:subscriptionChangeFailed"
-            }
-          }
-        }(kk))
+    function ME(EE, mE) {
+      let XE, uE;
+      try {
+        const lE = BE(EE, wE.Q1JQ),
+          UE = GE,
+          DE = RE(mE, wE.Q1JQ),
+          qE = GE,
+          CE = wE.FGAR(lE, UE, DE, qE);
+        var OE = CE[0],
+          pE = CE[1];
+        if (CE[3]) throw OE = 0, pE = 0, fE(CE[2]);
+        return XE = OE, uE = pE, HE(OE, pE)
+      } finally {
+        wE.wuAF(XE, uE, 1)
       }
-      const ik = qk && null !== kk && pk;
+    }
+
+    function eE(EE) {
+      let mE, XE;
+      try {
+        const pE = wE.gu86(oE(EE));
+        var uE = pE[0],
+          OE = pE[1];
+        if (pE[3]) throw uE = 0, OE = 0, fE(pE[2]);
+        return mE = uE, XE = OE, HE(uE, OE)
+      } finally {
+        wE.wuAF(mE, XE, 1)
+      }
+    }
+
+    function AE() {
       return {
-        subscription: Nk,
-        loaded: Jk,
-        loading: qk && null !== kk && !Jk && !ik,
-        loadFailed: ik,
-        busy: Fk,
-        errorKey: Zk,
-        change: async function(kk, Rk) {
-          if (null === Nk || Fk || vk()) return !1;
-          if (void 0 !== Rk && !await Rk()) return !1;
-          Hk(!0), tk(null);
-          try {
-            const Rk = await
-            function(kk, Rk) {
-              const jk = (0, Ik.getBillingClient)();
-              switch (Rk) {
-                case "cancel":
-                  return jk.cancelSubscription(kk);
-                case "resume":
-                  return jk.resumeSubscription(kk);
-                default:
-                  return jk.changeSubscriptionAtRenewal(kk, Rk.changeAtRenewalTo)
-              }
-            }(Nk.key, kk);
-            return ak((kk => null === kk ? null : {
-              ...kk,
-              for: Tk,
-              answer: Rk
-            })), (0, Lk.g)(), !1
-          } catch (jk) {
-            return fk(jk), !0
-          } finally {
-            Hk(!1)
+        __proto__: null,
+        rI4u: {
+          __proto__: null,
+          BOOQ: function(EE, mE) {
+            return oE(Error(HE(EE, mE)))
+          },
+          jOrv: function(EE) {
+            return null === SE(EE)
+          },
+          UofN: function(EE) {
+            return "string" === typeof SE(EE)
+          },
+          DvhI: function(EE, mE) {
+            const XE = SE(mE),
+              uE = "string" === typeof XE ? XE : void 0;
+            var OE, pE = void 0 === (OE = uE) || null === OE ? 0 : function(EE, mE, XE) {
+                if (void 0 === XE) {
+                  const XE = xE.encode(EE),
+                    uE = mE(XE.length, 1) >>> 0;
+                  return QE().subarray(uE, uE + XE.length).set(XE), GE = XE.length, uE
+                }
+                let uE = EE.length,
+                  OE = mE(uE, 1) >>> 0;
+                const pE = QE();
+                let lE = 0;
+                for (; lE < uE; lE++) {
+                  const mE = EE.charCodeAt(lE);
+                  if (mE > 127) break;
+                  pE[OE + lE] = mE
+                }
+                if (lE !== uE) {
+                  0 !== lE && (EE = EE.slice(lE)), OE = XE(OE, uE, uE = lE + 3 * EE.length, 1) >>> 0;
+                  const mE = QE().subarray(OE + lE, OE + uE);
+                  lE += xE.encodeInto(EE, mE).written, OE = XE(OE, uE, lE, 1) >>> 0
+                }
+                return GE = lE, OE
+              }(uE, wE.Q1JQ, wE.UqP7),
+              lE = GE;
+            bE().setInt32(EE + 4, lE, !0), bE().setInt32(EE + 0, pE, !0)
+          },
+          Qsrg: function(EE, mE) {
+            throw new Error(HE(EE, mE))
+          },
+          HDCt: function(EE, mE) {
+            return SE(EE).charCodeAt(mE >>> 0)
+          },
+          RuQD: function(EE, mE) {
+            console.error(HE(EE, mE))
+          },
+          qOUW: function(EE) {
+            return SE(EE).length
+          },
+          PFtn: function(EE, mE) {
+            return oE(HE(EE, mE))
+          },
+          XxCy: function(EE) {
+            fE(EE)
           }
-        },
-        openManagePage: async function() {
-          if (null === Nk || Fk || vk()) return;
-          const kk = (0, Uk.isDiscordClient)() ? null : window.open("", "_blank");
-          Hk(!0), tk(null);
-          try {
-            const Rk = await (0, Ik.getBillingClient)().subscriptionManagementUrl(Nk.key, Ak.i.get().getCurrentLanguageCode());
-            null === kk ? await (0, Ck.g)(Rk) : (kk.opener = null, kk.location.href = Rk)
-          } catch (Rk) {
-            null === kk || void 0 === kk || kk.close(), fk(Rk)
-          } finally {
-            Hk(!1)
-          }
-        },
-        reload: function() {
-          zk(!1), xk((kk => kk + 1))
         }
       }
+    }
+    Symbol.dispose && (OE.prototype[Symbol.dispose] = OE.prototype.free);
+    const PE = "undefined" === typeof FinalizationRegistry ? {
+      register: () => {},
+      unregister: () => {}
+    } : new FinalizationRegistry((EE => wE.EsV9(EE, 1)));
+
+    function oE(EE) {
+      sE === iE.length && iE.push(iE.length + 1);
+      const mE = sE;
+      return sE = iE[mE], iE[mE] = EE, mE
+    }
+
+    function JE(EE, mE) {
+      EE >>>= 0;
+      const XE = bE(),
+        uE = [];
+      for (let OE = EE; OE < EE + 4 * mE; OE += 4) uE.push(fE(XE.getUint32(OE, !0)));
+      return uE
+    }
+
+    function TE(EE, mE) {
+      return EE >>>= 0, QE().subarray(EE / 1, EE / 1 + mE)
+    }
+    let yE = null;
+
+    function bE() {
+      return null !== yE && yE.buffer === wE.memory.buffer || (yE = new DataView(wE.memory.buffer)), yE
+    }
+
+    function HE(EE, mE) {
+      return function(EE, mE) {
+        WE += mE, WE >= gE && (KE = new TextDecoder("utf-8", {
+          ignoreBOM: !0,
+          fatal: !0
+        }), KE.decode(), WE = mE);
+        return KE.decode(QE().subarray(EE, EE + mE))
+      }(EE >>> 0, mE)
+    }
+    let hE = null;
+    let jE = null;
+    let zE = null;
+
+    function QE() {
+      return null !== zE && 0 !== zE.byteLength || (zE = new Uint8Array(wE.memory.buffer)), zE
+    }
+
+    function SE(EE) {
+      return iE[EE]
+    }
+    let iE = new Array(1024).fill(void 0);
+    iE.push(void 0, null, !0, !1);
+    let sE = iE.length;
+
+    function RE(EE, mE) {
+      const XE = mE(4 * EE.length, 4) >>> 0;
+      return (null !== jE && 0 !== jE.byteLength || (jE = new Uint32Array(wE.memory.buffer)), jE).set(EE, XE / 4), GE = EE.length, XE
+    }
+
+    function BE(EE, mE) {
+      const XE = mE(4 * EE.length, 4) >>> 0,
+        uE = bE();
+      for (let OE = 0; OE < EE.length; OE++) uE.setUint32(XE + 4 * OE, oE(EE[OE]), !0);
+      return GE = EE.length, XE
+    }
+
+    function fE(EE) {
+      const mE = SE(EE);
+      return function(EE) {
+        EE < 1028 || (iE[EE] = sE, sE = EE)
+      }(EE), mE
+    }
+    let KE = new TextDecoder("utf-8", {
+      ignoreBOM: !0,
+      fatal: !0
+    });
+    KE.decode();
+    const gE = 2146435072;
+    let WE = 0;
+    const xE = new TextEncoder;
+    "encodeInto" in xE || (xE.encodeInto = function(EE, mE) {
+      const XE = xE.encode(EE);
+      return mE.set(XE), {
+        read: EE.length,
+        written: XE.length
+      }
+    });
+    let NE, FE, wE, GE = 0;
+
+    function vE(EE, mE) {
+      return FE = EE, wE = EE.exports, NE = mE, yE = null, hE = null, jE = null, zE = null, wE.Z2xe(), wE
+    }
+
+    function nE(EE) {
+      if (void 0 !== wE) return wE;
+      void 0 !== EE && (Object.getPrototypeOf(EE) === Object.prototype ? ({
+        module: EE
+      } = EE) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const mE = AE();
+      EE instanceof WebAssembly.Module || (EE = new WebAssembly.Module(EE));
+      return vE(new WebAssembly.Instance(EE, mE), EE)
+    }
+    async function VE(EE) {
+      if (void 0 !== wE) return wE;
+      void 0 !== EE && (Object.getPrototypeOf(EE) === Object.prototype ? ({
+        module_or_path: EE
+      } = EE) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const mE = AE();
+      ("string" === typeof EE || "function" === typeof Request && EE instanceof Request || "function" === typeof URL && EE instanceof URL) && (EE = fetch(EE));
+      const {
+        instance: XE,
+        module: uE
+      } = await async function(EE, mE) {
+        if ("function" === typeof Response && EE instanceof Response) {
+          if (!EE.ok) throw new Error(`failed to fetch Wasm: ${EE.status} ${EE.statusText} fetching '${EE.url}'`);
+          if ("function" === typeof WebAssembly.instantiateStreaming) try {
+            return await WebAssembly.instantiateStreaming(EE, mE)
+          } catch (XE) {
+            if (! function(EE) {
+                switch (EE) {
+                  case "basic":
+                  case "cors":
+                  case "default":
+                    return !0
+                }
+                return !1
+              }(EE.type) || "application/wasm" === EE.headers.get("Content-Type")) throw XE;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", XE)
+          }
+          const uE = await EE.arrayBuffer();
+          return await WebAssembly.instantiate(uE, mE)
+        } {
+          const XE = await WebAssembly.instantiate(EE, mE);
+          return XE instanceof WebAssembly.Instance ? {
+            instance: XE,
+            module: EE
+          } : XE
+        }
+      }(await EE, mE);
+      return vE(XE, uE)
+    }
+    var YE = XE(3375),
+      kE = XE(10102);
+    class rE extends Error {
+      stage;
+      constructor(EE, mE) {
+        super((0, YE.z)(EE, mE), {
+          cause: mE
+        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = EE
+      }
+    }
+    let ZE = null,
+      dE = null;
+
+    function aE() {
+      return ZE ? Promise.resolve(ZE) : (dE || (dE = async function() {
+        let EE;
+        try {
+          EE = await (0, YE.B)(new XE.U(XE(10107)), (0, kE.d)("bloxd_wasm_shader_pack", "optional"))
+        } catch (mE) {
+          throw new rE((0, YE.J)(mE), mE)
+        }
+        try {
+          await VE({
+            module_or_path: EE
+          })
+        } catch (mE) {
+          throw new rE("instantiate", mE)
+        }
+        return ZE = uE, ZE
+      }(), dE.then(void 0, (() => {
+        dE = null
+      }))), dE)
+    }
+    var tE = XE(10112);
+
+    function Em(EE) {
+      let [mE, XE, uE, OE] = EE;
+      const pE = {
+        file: mE,
+        line: XE,
+        message: uE
+      };
+      return OE && (pE.variants = OE.map(tE.i)), pE
+    }
+
+    function mm(EE) {
+      return JSON.parse(EE).map(Em)
+    }
+
+    function Xm(EE, mE) {
+      if (!Number.isInteger(EE) || EE < 0 || EE > 4294967295) throw new Error(`${mE} ${EE} is not a whole number from 0 to 4294967295`);
+      return EE
+    }
+
+    function um(EE) {
+      return [EE.named.map((EE => EE.name)), Uint32Array.from(EE.named, (EE => Xm(EE.id, "Texture ID")))]
+    }
+    const Om = new WeakMap;
+    const pm = new WeakMap,
+      lm = new WeakSet;
+
+    function Um(EE, mE) {
+      if (lm.has(EE)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
+      try {
+        return mE()
+      } catch (XE) {
+        throw XE instanceof WebAssembly.RuntimeError && lm.add(EE), XE
+      }
+    }
+
+    function Dm(EE) {
+      let mE = pm.get(EE);
+      if (!mE) {
+        let XE, uE;
+        mE = {
+          WG: (mE, XE) => Um(EE, (() => function(EE, mE, XE) {
+            const uE = EE.WG(mE.map((EE => EE.path)), mE.map((EE => EE.source)), ...um(XE), XE.aliases.map((EE => EE.name)), XE.aliases.map((EE => EE.texture)), XE.aliases.map((EE => EE.kind)));
+            let OE = !1;
+            try {
+              const EE = uE.validationModuleCodes,
+                mE = Array.from(uE.validationModuleKeys, ((mE, XE) => ({
+                  key: (0, tE.i)(mE),
+                  code: EE[XE]
+                }))),
+                XE = {
+                  errors: mm(uE.E_),
+                  offInStrict: mm(uE.m_),
+                  warnings: mm(uE.p_),
+                  variants: (0, tE.d)(uE),
+                  validationModules: mE,
+                  features: uE.features
+                };
+              return mE.forEach(((EE, mE) => {
+                Om.set(EE, {
+                  pack: uE,
+                  index: mE
+                })
+              })), OE = mE.length > 0, XE
+            } finally {
+              OE || uE.free()
+            }
+          }(EE, mE, XE))),
+          mapValidationMessage: (mE, XE) => {
+            const uE = Om.get(mE);
+            if (!uE) throw new Error("mapValidationMessage takes a validation module this compiler made");
+            return Em(JSON.parse(Um(EE, (() => uE.pack.mapValidationMessage(uE.index, XE.lineNum, XE.linePos, XE.message, XE.type)))))
+          },
+          xG: mE => Um(EE, (() => function(EE, mE) {
+            const XE = new Int32Array(mE.length),
+              uE = [];
+            return mE.forEach(((EE, mE) => {
+              XE[mE] = EE.variants ? EE.variants.length : -1;
+              for (const XE of EE.variants ?? []) uE.push((0, tE.h)(XE))
+            })), mm(EE.xG(mE.map((EE => EE.file)), Uint32Array.from(mE, (EE => Xm(EE.line, "Diagnostic line"))), mE.map((EE => EE.message)), XE, Uint8Array.from(uE)))
+          }(EE, mE))),
+          wG: mE => Um(EE, (() => EE.wG(...um(mE)))),
+          get SHADER_PACK_HEADER_VERSION() {
+            return XE ??= Um(EE, (() => EE.i9())), XE
+          },
+          get DEFAULT_SHADER_PACK_FILES() {
+            return uE ??= Um(EE, (() => {
+              const mE = EE.W8();
+              return EE.K8().map(((EE, XE) => ({
+                path: EE,
+                source: mE[XE]
+              })))
+            })), uE
+          },
+          G9: mE => Um(EE, (() => EE.G9(mE))),
+          resolveHeader: mE => Um(EE, (() => EE.J9((0, tE.h)(mE)))),
+          Z2: () => Um(EE, (() => EE.Z2()))
+        }, pm.set(EE, mE)
+      }
+      return mE
+    }
+    var qm = XE(6288),
+      Cm = XE(1040),
+      Im = XE(5810);
+    const cm = "bloxdShaderPackWasmFailureReported";
+    let Lm = null;
+
+    function Mm() {
+      return Lm ??= async function() {
+        if ("undefined" === typeof WebAssembly) return em("unsupported", "This browser has no WebAssembly"), null;
+        const EE = (0, Im.b)().then((() => !0), (EE => (console.error("Could not load the shader pack textures, so shader packs can't run", EE), !1)));
+        try {
+          await (0, Cm.j)();
+          const mE = await async function() {
+            let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : aE;
+            return Dm(await EE())
+          }();
+          return await EE ? mE : null
+        } catch (mE) {
+          const EE = mE instanceof Error ? mE.message : String(mE);
+          return em(qm.e[mE instanceof rE ? mE.stage : "instantiate"], EE), null
+        }
+      }(), Lm
+    }
+
+    function em(EE, mE) {
+      (0, qm.i)(cm, `Shader pack wasm ${EE}, so shader packs can't run: ${mE}`, mE, `shader_pack_${EE}`)
+    }
+  },
+  10107: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/bloxd_wasm_shader_pack_bg.a55c90baf4ee547ae254.wasm"
+  },
+  10102: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => lE
+    });
+    var uE = XE(3375);
+    const OE = {
+      bloxd_wasm: () => "8ab64c79998e3c98525adb952881b85b2701bfc7f5c347deadb1582a50be12e6",
+      bloxd_wasm_client: () => "d0e1a3f2deeb3e3a92ac65d732d60a44357b361b54f97432c34aebbb13d1e54d",
+      bloxd_wasm_workers: () => "ceb9bf04698174a2db7197ca1e70e01cc1a68e9102e02c9f0cb4182520883e5d",
+      bloxd_wasm_models: () => "aa8ab38b7c41ed6278286976c851973bc1dad638d226ce0974319dc3c300b7a8",
+      bloxd_wasm_webgpu: () => "c401bbddc6d462cc7836c0b54266651d5459a8040bfe3b375302019fd3e05464",
+      bloxd_wasm_webgl: () => "8c7563d3717fa670490405d516eb56be4598f88dfdbb5010e2e76fd7d64148c7",
+      bloxd_wasm_webgl1: () => "fdac81676394e1b2fbda5194c6ad97794481ea284e9aff2b7b923ca2e0376109",
+      bloxd_wasm_replay: () => "a4b908ffd7f1b175046743967b33057d83fc068f2c4a7ad69349ddb7ef11e98f",
+      bloxd_wasm_recorder: () => "ef589f967cfe224f0543b8baf22105b794c9e0c9010606369dc45268639e75bb",
+      bloxd_wasm_anim: () => "eff941fa1e173d5055e6175b186cbac286759246731d719628e38f7503a2439e",
+      bloxd_wasm_textures: () => "220e7859d45dad1ee377644a1525b9aad22de7d4e670d08194b2a9943ddefdfb",
+      bloxd_wasm_shader_pack: () => "1747e0f7ea1510751652815afa1f59d663b9db6d7fa521d1b0e14c9097b8dfee"
+    };
+    var pE = XE(7630);
+
+    function lE(EE, mE) {
+      const XE = Object.prototype.hasOwnProperty.call(OE, EE) ? OE[EE]() : void 0;
+      if (void 0 !== XE) return {
+        sha256: XE,
+        onMismatch: () => {
+          (0, pE.m)(EE, mE)
+        },
+        onReloaded: () => {
+          (0, pE.m)(EE, "reload")
+        }
+      };
+      throw new uE.i(`${EE} has no release digest, so this build refuses it`)
+    }
+  },
+  10112: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => QE,
+      d: () => SE,
+      h: () => hE,
+      i: () => HE
+    });
+    var uE = XE(5755);
+    const OE = 8,
+      pE = 3,
+      lE = 1,
+      UE = 2,
+      DE = 4,
+      qE = 8,
+      CE = 16,
+      IE = 32,
+      cE = 64,
+      LE = 128,
+      ME = 256,
+      eE = 512,
+      AE = 1024,
+      PE = 2048,
+      oE = 16384,
+      JE = 32768,
+      TE = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", uE.e, uE.d];
+
+    function yE(EE) {
+      if (!EE) return 0;
+      const mE = TE.indexOf(EE);
+      if (mE <= 0) throw new Error(`"${EE}" is not a shader pack hook function`);
+      return mE
+    }
+
+    function bE(EE) {
+      if (0 === EE) return null;
+      const mE = TE[EE];
+      if (void 0 === mE) throw new Error(`${EE} is not a shader pack hook function id`);
+      return mE
+    }
+
+    function HE(EE) {
+      const mE = uE.b.length;
+      return {
+        strict: EE >= mE,
+        program: uE.b[EE % mE]
+      }
+    }
+
+    function hE(EE) {
+      return Number(EE.strict) * uE.b.length + uE.b.indexOf(EE.program)
+    }
+
+    function jE(EE) {
+      return "" === EE ? [] : EE.split(" ")
+    }
+
+    function zE(EE) {
+      if (null === EE) return 0;
+      if (EE === uE.e) return ME;
+      if (EE === uE.d) return eE;
+      throw new Error(`"${EE}" is not what bloxdSky calls`)
+    }
+
+    function QE(EE) {
+      const mE = {
+        variantFlags: new Uint16Array(OE),
+        hooks: new Uint8Array(OE * pE),
+        moduleCodes: Array(OE).fill(""),
+        reads: Array(2 * OE).fill("")
+      };
+      for (const XE of EE) {
+        const EE = hE(XE.key),
+          uE = (EE, mE) => null === XE.hooks.surface || XE.reads.fragment.includes(EE) ? 0 : mE;
+        mE.variantFlags[EE] = (XE.sceneDepth ? lE : 0) | (XE.movesVertices ? UE : 0) | (XE.sunShadow ? DE : 0) | (XE.airShadow ? qE : 0) | (XE.discards ? CE : 0) | uE("localPosition", IE) | uE("enchantSpeed", cE) | uE("enchantTier", LE) | zE(XE.sky) | (XE.noise ? AE : 0) | (XE.stars ? PE : 0) | (XE.texel ? oE : 0) | (XE.skyCells ? JE : 0), mE.hooks[EE * pE] = yE(XE.hooks.vertex), mE.hooks[EE * pE + 1] = yE(XE.hooks.surface), mE.hooks[EE * pE + 2] = yE(XE.hooks.light), mE.moduleCodes[EE] = XE.moduleCode, mE.reads[2 * EE] = XE.reads.vertex.join(" "), mE.reads[2 * EE + 1] = XE.reads.fragment.join(" ")
+      }
+      if (EE.some((EE => void 0 !== EE.retryModuleCode))) {
+        const XE = Array(OE).fill("");
+        for (const mE of EE) XE[hE(mE.key)] = mE.retryModuleCode ?? "";
+        mE.moduleCodes.push(...XE)
+      }
+      return mE
+    }
+
+    function SE(EE) {
+      const {
+        hooks: mE,
+        moduleCodes: XE,
+        reads: IE
+      } = EE;
+      return Array.from(EE.variantFlags, ((EE, cE) => {
+        const LE = cE * pE,
+          TE = XE[OE + cE];
+        return {
+          key: HE(cE),
+          hooks: {
+            vertex: bE(mE[LE]),
+            surface: bE(mE[LE + 1]),
+            light: bE(mE[LE + 2])
+          },
+          moduleCode: XE[cE],
+          sceneDepth: 0 !== (EE & lE),
+          sunShadow: 0 !== (EE & DE),
+          airShadow: 0 !== (EE & qE),
+          movesVertices: 0 !== (EE & UE),
+          discards: 0 !== (EE & CE),
+          sky: 0 !== (EE & ME) ? uE.e : 0 !== (EE & eE) ? uE.d : null,
+          noise: 0 !== (EE & AE),
+          stars: 0 !== (EE & PE),
+          texel: 0 !== (EE & oE),
+          skyCells: 0 !== (EE & JE),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(XE[cE]),
+          reads: {
+            vertex: jE(IE[2 * cE]),
+            fragment: jE(IE[2 * cE + 1])
+          },
+          ...TE ? {
+            retryModuleCode: TE
+          } : {}
+        }
+      }))
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

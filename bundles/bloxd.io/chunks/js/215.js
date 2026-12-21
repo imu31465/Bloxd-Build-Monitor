@@ -1,371 +1,446 @@
 export const id = 215;
 export const ids = [215];
 export const modules = {
-  10283: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      AdMobSdkAdaptor: () => Xk
+  38813: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => pE
     });
-    var rk = jk(1796),
-      Yk = jk(21),
-      Qk = jk(7244),
-      wk = jk(2324),
-      Tk = jk(2352),
-      ck = jk(920),
-      yk = jk(10286),
-      Uk = jk(1998),
-      Ak = jk(2009),
-      Ck = jk(2005);
+    var uE = XE(7013),
+      OE = XE(7001);
 
-    function Ek(kk, Rk, jk) {
-      try {
-        (0, Ak.reportClientAnalyticsEvent)({
-          type: "milestone",
-          milestone: kk,
-          durationMs: (0, Ck.d)(Rk, ck.hb),
-          ...void 0 !== jk && {
-            elementValue: jk
-          },
-          ...(0, Uk.b)()
-        })
-      } catch (rk) {
-        console.error("App ad milestones failed:", rk)
+    function pE(EE) {
+      let {
+        children: mE,
+        showing: XE,
+        globallyUniqueKey: pE,
+        alwaysMountChildren: lE = !1,
+        doGameplayStartStopOnShow: UE = !0,
+        keepsMovement: DE = !1
+      } = EE;
+      return (0, OE.c)(!0, XE, pE, DE), (0, uE.e)(UE, XE), XE || lE ? mE : null
+    }
+  },
+  12805: (EE, mE, XE) => {
+    XE.d(mE, {
+      C: () => HE,
+      E: () => hE,
+      F: () => jE,
+      I: () => AE,
+      M: () => iE,
+      P: () => ME,
+      c: () => bE,
+      g: () => yE,
+      j: () => LE,
+      m: () => JE,
+      o: () => TE,
+      p: () => CE,
+      r: () => DE,
+      s: () => qE,
+      v: () => IE,
+      x: () => cE,
+      z: () => eE
+    });
+    var uE = XE(86),
+      OE = XE(4989),
+      pE = XE(4396),
+      lE = XE(33),
+      UE = XE(6663);
+    const DE = 8,
+      qE = "InGameHeaderContainer",
+      CE = "TopLeftStack",
+      IE = `.${qE}, .${CE}`,
+      cE = "TopRightElements",
+      LE = "--InGameHeaderRowsHeight";
+
+    function ME(EE, mE, XE) {
+      const uE = new ResizeObserver((() => {
+        const uE = `${EE.offsetHeight}px`;
+        mE.style.getPropertyValue(XE) !== uE && mE.style.setProperty(XE, uE)
+      }));
+      return uE.observe(EE), () => {
+        uE.disconnect(), mE.style.removeProperty(XE)
       }
     }
-    const Gk = new Set(["busy", "unsupported", "notInApp"]);
-    const Lk = [];
-    let Dk = !1;
+    const eE = "TopRightAlerts";
 
-    function bk(kk) {
-      const Rk = Lk.find((Rk => Rk.requestName === kk));
-      void 0 === Rk || Rk.opened || (Rk.opened = !0, Ek("app_ad_opened", performance.now() - Rk.requestedAtMs))
+    function AE(EE) {
+      const [mE] = (0, OE.b)(), [XE, pE] = (0, uE.useState)(!1);
+      return (0, uE.useLayoutEffect)((() => {
+        if (!EE) return;
+        const mE = document.querySelector(IE),
+          XE = document.querySelector(`.${cE}`),
+          uE = () => {
+            const uE = EE.getBoundingClientRect(),
+              OE = mE ? mE.getBoundingClientRect().right : 0,
+              lE = XE ? XE.getBoundingClientRect().left : window.innerWidth,
+              UE = uE.left < OE + DE,
+              qE = uE.right > lE - DE;
+            pE(UE || qE)
+          };
+        uE();
+        const OE = new ResizeObserver(uE);
+        return OE.observe(EE), mE && OE.observe(mE), XE && OE.observe(XE), () => {
+          OE.disconnect()
+        }
+      }), [EE, mE]), XE
+    }
+    const PE = `.InGameUi .${qE}, .InGameUi .${CE}`,
+      oE = [PE, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      JE = `.InGameUi .${cE}`,
+      TE = `${JE} .${UE.b}`,
+      yE = "cornerPushed",
+      bE = 1e3;
+
+    function HE(EE, mE, XE) {
+      for (const uE of XE) mE.includes(uE) || EE.observe(uE);
+      for (const uE of mE) XE.includes(uE) || EE.unobserve(uE);
+      return XE
     }
 
-    function Bk(kk, Rk, jk, rk, Yk) {
-      const Qk = performance.now();
-      queueMicrotask((() => {
-        ! function(kk, Rk, jk, rk, Yk, Qk) {
-          Ek("app_ad_requested", jk, kk), Dk || (Dk = !0, (0, wk.observeAppRequestProgress)(bk));
-          const ck = {
-            requestName: Rk,
-            requestedAtMs: jk,
-            opened: !1
-          };
-          Lk.push(ck);
-          let yk = !1;
-          const Uk = () => {
-            !yk && document.hidden && (yk = !0, Ek("app_ad_hidden_proxy", performance.now() - jk))
-          };
-          document.addEventListener("visibilitychange", Uk);
-          let Ak = "error";
-          rk.then((kk => {
-            Ak = Qk(kk), Ik(ck, Uk)
-          }), (kk => {
-            Ak = function(kk) {
-              return kk instanceof Tk.e ? "timeout" === kk.code ? "timeout" : Gk.has(kk.code) ? "refused" : "error" : "error"
-            }(kk), Ik(ck, Uk)
-          })), Yk.finally((() => {
-            Ek("app_ad_closed", performance.now() - jk, Ak)
-          }))
-        }(kk, Rk, Qk, jk, rk, Yk)
+    function hE(EE, mE) {
+      return zE(EE).some((EE => QE(EE, mE)))
+    }
+
+    function jE(EE, mE) {
+      return zE(EE).some((EE => {
+        var XE;
+        return EE.getBoundingClientRect().bottom > mE.top && 0 !== (null === (XE = EE.closest(`.${UE.i}-exit`)) || void 0 === XE ? void 0 : XE.getBoundingClientRect().height) && QE(EE, mE)
       }))
     }
 
-    function Ik(kk, Rk) {
-      document.removeEventListener("visibilitychange", Rk), Lk.splice(Lk.indexOf(kk), 1)
-    }(0, yk.d)((function(kk) {
-      return Lk.some((Rk => Rk.opened || kk - Rk.requestedAtMs < 15e3))
-    }));
-    var dk = jk(835),
-      lk = jk(6523),
-      Sk = jk(2364);
-    const qk = Math.random() < .25,
-      nk = new Set(["banner not loaded when kept", "kept banner expired", "kept banner reloaded"]),
-      Kk = /^\[googleMobileAds\/(?:error-code-)?([a-z-]+)\]/,
-      ak = new Set(ck.d);
-    class pk {
-      constructor(kk) {
-        this.slotByPlacement = new Map, this.lastEventAtMs = new Map;
-        for (const [Rk, jk] of Object.entries(kk)) void 0 !== jk && this.slotByPlacement.set(jk, Rk)
-      }
-      requested(kk, Rk) {
-        Rk ? this.lA(kk, "load", "superseded", null) : this.lastEventAtMs.set(kk, performance.now())
-      }
-      closed(kk, Rk) {
-        Rk && this.lA(kk, "load", "closed", null)
-      }
-      answered(kk, Rk, jk, rk) {
-        let {
-          answersLoad: Yk,
-          up: Qk,
-          DA: wk
-        } = Rk;
-        if (!Qk && !Yk) return;
-        let Tk = "refresh";
-        Qk ? Yk ? Tk = "load" : wk && (Tk = "hidden") : Tk = "late";
-        const ck = function(kk, Rk) {
-          var jk, rk;
-          if (kk) return "filled";
-          if (null === Rk) return "other";
-          if (nk.has(Rk)) return "kept_dropped";
-          const Yk = null === (jk = Kk.exec(Rk)) || void 0 === jk || null === (rk = jk[1]) || void 0 === rk ? void 0 : rk.replaceAll("-", "_");
-          return void 0 !== Yk && ak.has(Yk) ? Yk : "other"
-        }(jk, rk);
-        this.lA(kk, Tk, ck, rk), this.lastEventAtMs.set(kk, performance.now())
-      }
-      lA(kk, Rk, rk, Yk) {
-        const Qk = this.slotByPlacement.get(kk);
-        var wk, Tk;
-        if (qk && void 0 !== Qk) try {
-          var yk;
-          const Ek = performance.now();
-          (0, Ak.reportClientAnalyticsEvent)({
-            type: "milestone",
-            milestone: "app_banner_answer",
-            durationMs: (0, Ck.d)(Ek - (null !== (yk = this.lastEventAtMs.get(kk)) && void 0 !== yk ? yk : Ek), ck.hb),
-            elementValue: `${Qk}:${Rk}:${rk}`,
-            ...(0, Uk.b)()
-          }), null !== Yk && "kept_dropped" !== rk && (wk = `${Qk}_${rk}`, Tk = Yk, Promise.resolve().then((() => jk(2421))).then((kk => {
-            let {
-              reportClientError: Rk
-            } = kk;
-            Rk("app_banner", Tk, wk, !1, 3)
-          }), (kk => {
-            console.warn("App banner answers: couldn't load the error reporter", kk)
-          })))
-        } catch (Ek) {
-          console.warn("App banner answers failed:", Ek)
-        }
-      }
+    function zE(EE) {
+      return Array.from(EE.querySelectorAll(`:scope > .${UE.i} .NotificationToast`))
     }
-    var zk = jk(5691),
-      Fk = jk(472),
-      Hk = jk(6095);
 
-    function Zk(kk, Rk, jk, rk) {
-      const Yk = (kk + Rk - jk) / 2,
-        Qk = jk >= rk ? (rk - jk) / 2 : Fk.e.clamp(Yk, 0, rk - jk);
-      return Fk.e.clamp(Qk, Math.min(kk, Rk - jk), Math.max(kk, Rk - jk))
+    function QE(EE, mE) {
+      const XE = EE.getBoundingClientRect(),
+        uE = new DOMMatrixReadOnly(getComputedStyle(EE).transform).m41;
+      return XE.width > 0 && mE.left < XE.right - uE + DE && mE.right > XE.left - uE - DE
     }
-    const tk = {
-      mobileAndroid: {
-        banners: {
-          leaderboard_1: "ca-app-pub-5991928098122027/7081016880",
-          leaderboard_4: "ca-app-pub-5991928098122027/6301601920",
-          leaderboard_5: "ca-app-pub-5991928098122027/7592152779",
-          skyscraper_1: "ca-app-pub-5991928098122027/1026744422",
-          skyscraper_2: "ca-app-pub-5991928098122027/3483866894",
-          square_1: "ca-app-pub-5991928098122027/6381115670"
-        },
-        rewarded: "ca-app-pub-5991928098122027/5726886857",
-        interstitial: "ca-app-pub-5991928098122027/1979213537"
-      },
-      mobileIos: {
-        banners: {
-          leaderboard_1: "ca-app-pub-5991928098122027/4652945503",
-          leaderboard_4: "ca-app-pub-5991928098122027/2921518285",
-          leaderboard_5: "ca-app-pub-5991928098122027/7518781992",
-          skyscraper_1: "ca-app-pub-5991928098122027/8344778507",
-          skyscraper_2: "ca-app-pub-5991928098122027/3781201590",
-          square_1: "ca-app-pub-5991928098122027/2468119924"
-        },
-        rewarded: "ca-app-pub-5991928098122027/5014392212",
-        interstitial: "ca-app-pub-5991928098122027/4405533493"
-      }
+    const SE = {
+      top: null,
+      bottom: null,
+      belowToasts: null
     };
-    class Xk extends rk.c {
-      constructor(kk) {
-        super(), this.name = "admob", this.bannerAutoRefresh = "alwaysOn", this.adUnitIds = void 0, this.bannerPlacementByBloxdId = new Map, this.renderedDivByBloxdId = new Map, this.loadedUnitByBloxdId = new Map, this.filledPlacements = new Set, this.keptBloxdIds = new Set, this.bannerFirstResponseSeen = new Set, this.loadsAwaitingAnswer = new Set, this.answers = void 0, this.fullScreenAdsInFlight = 0, this.skipAdPopupDelayMs = 1e4, this.unsettledInterstitials = [], this.adUnitIds = tk[kk], this.answers = new pk(this.adUnitIds.banners), (0, wk.observeAppRequestProgress)((kk => {
-          const Rk = this.unsettledInterstitials[0];
-          var jk;
-          "ads.showInterstitial" !== kk || void 0 === Rk || Rk.opened || (Rk.opened = !0, null === (jk = Rk.onCovers) || void 0 === jk || jk.call(Rk))
-        })), wk.appBridge.on("ads.bannerStatus", (kk => {
-          let {
-            placementId: Rk,
-            shown: jk,
-            error: rk
-          } = kk;
-          const Yk = this.loadsAwaitingAnswer.delete(Rk),
-            Qk = this.isPlacementUp(Rk);
-          if (this.answers.answered(Rk, {
-              answersLoad: Yk,
-              up: Qk,
-              DA: this.isPlacementKept(Rk)
-            }, jk, rk), !this.isPlacementUp(Rk)) return Yk && (0, Sk.m)(jk), void console.debug(`AD ${Rk}: AdMob banner report for a banner no longer up, ignored: shown=${jk} ${rk}`);
-          const wk = !this.bannerFirstResponseSeen.has(Rk);
-          this.bannerFirstResponseSeen.add(Rk), jk ? this.filledPlacements.add(Rk) : (this.filledPlacements.delete(Rk), this.dropKeptAdsOf(Rk, rk)), wk ? ((0, Sk.m)(jk), jk ? console.log(`AD ${Rk}: AdMob banner loaded`) : console.warn(`AD ${Rk}: AdMob banner failed to load: ${rk}`)) : jk || console.warn(`AD ${Rk}: AdMob banner not shown after its first load: ${rk}`)
-        }))
-      }
-      static async setup() {
-        const kk = "mobileIos" === dk.siteUsed ? "mobileIos" : "mobileAndroid";
-        return console.log(`AD: AdMobSDK initialised for ${kk}`), new Xk(kk)
-      }
-      muteGameDuring(kk) {
-        return this.fullScreenAdsInFlight++, Yk.c.set({
-          soundOnFromAd: !1
-        }), kk.finally((() => {
-          this.fullScreenAdsInFlight--, 0 === this.fullScreenAdsInFlight && (Yk.c.set({
-            soundOnFromAd: !0
-          }), Qk.b.recoverAudio())
-        }))
-      }
-      playRewarded(kk, Rk) {
-        const jk = this.adUnitIds.rewarded,
-          rk = wk.appBridge.request("ads.showRewarded", {
-            placementId: jk
-          });
-        Bk("rewarded", "ads.showRewarded", rk, this.muteGameDuring(rk).then((jk => {
-          let {
-            rewarded: rk
-          } = jk;
-          rk ? kk() : Rk()
-        }), (kk => {
-          console.warn(`AD ${jk}: AdMob rewarded failed:`, kk), Rk()
-        })), (kk => {
-          let {
-            rewarded: Rk
-          } = kk;
-          return Rk ? "rewarded" : "not_rewarded"
-        }))
-      }
-      playVideoAd(kk, Rk, jk) {
-        const rk = this.adUnitIds.interstitial,
-          Yk = {
-            onCovers: jk,
-            opened: !1
-          };
-        this.unsettledInterstitials.push(Yk);
-        const Qk = wk.appBridge.request("ads.showInterstitial", {
-            placementId: rk
-          }),
-          Tk = () => {
-            this.unsettledInterstitials.splice(this.unsettledInterstitials.indexOf(Yk), 1)
-          };
-        Qk.then(Tk, Tk);
-        Bk(Rk, "ads.showInterstitial", Qk, this.muteGameDuring(Qk).then((() => {
-          kk()
-        }), (Rk => {
-          console.warn(`AD ${rk}: AdMob interstitial failed:`, Rk), kk()
-        })), (kk => {
-          let {
-            shown: Rk
-          } = kk;
-          return Rk ? "shown" : "not_shown"
-        }))
-      }
-      renderBanner(kk) {
-        var Rk;
-        const jk = (0, lk.b)(kk),
-          rk = this.adUnitIds.banners[jk];
-        if (void 0 === rk) return;
-        const Yk = document.getElementById(kk.divId);
-        if (!Yk) return console.warn(`AD ${jk}: AdMob renderBanner called but div ${kk.divId} is not in DOM`), void this.clearKeptBanner(kk);
-        const Qk = Yk.getBoundingClientRect(),
-          Tk = window.innerWidth,
-          ck = window.innerHeight;
-        if (0 === Tk || 0 === ck) return console.warn(`AD ${jk}: AdMob renderBanner skipped \u2014 viewport has zero dimension`), void this.clearKeptBanner(kk);
-        const yk = (0, zk.i)(kk.alias, Qk.width, Qk.height);
-        if (0 === yk.length) {
-          console.log(`AD ${jk}: AdMob renderBanner skipped \u2014 no AdMob size fits its ${Qk.width}x${Qk.height} slot`);
-          const kk = this.bannerPlacementByBloxdId.get(jk);
-          return void(void 0 !== kk && this.dropBanner(jk, kk))
+
+    function iE(EE) {
+      let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : EE,
+        XE = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        OE = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [UE, qE] = (0, uE.useState)(SE), CE = (0, uE.useRef)(null);
+      return (0, uE.useLayoutEffect)((() => {
+        if (!EE) return;
+        const uE = new ResizeObserver((() => {
+          ME()
+        }));
+        uE.observe(EE), mE && mE !== EE && uE.observe(mE);
+        let UE = [],
+          IE = null;
+
+        function cE(EE, mE, XE) {
+          qE((uE => uE.top === EE && uE.bottom === mE && uE.belowToasts === XE ? uE : {
+            top: EE,
+            bottom: mE,
+            belowToasts: XE
+          }))
         }
-        const Uk = this.bannerPlacementByBloxdId.get(jk) === rk,
-          Ak = this.keptBloxdIds.has(jk) && Uk,
-          Ck = Ak ? this.loadedUnitByBloxdId.get(jk) : void 0,
-          Ek = null !== (Rk = yk.find((kk => kk.width === (null === Ck || void 0 === Ck ? void 0 : Ck.width) && kk.height === Ck.height))) && void 0 !== Rk ? Rk : yk[0],
-          Gk = function(kk, Rk, jk) {
-            let rk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-            const Yk = Zk(kk.left, kk.right, Rk.width, jk.width),
-              Qk = Zk(kk.top, kk.bottom, Rk.height, jk.height),
-              wk = {
-                left: Yk,
-                top: Qk,
-                right: Yk + Rk.width,
-                bottom: Qk + Rk.height
-              };
-            return wk.left >= -1 && wk.top >= -1 && wk.right <= jk.width + 1 && wk.bottom <= jk.height + 1 ? (0, Hk.i)(wk, Rk.width * rk / 2, Rk.height * rk / 2) : {
-              left: Fk.e.clamp(kk.left, 0, jk.width),
-              top: Fk.e.clamp(kk.top, 0, jk.height),
-              right: Fk.e.clamp(kk.right, 0, jk.width),
-              bottom: Fk.e.clamp(kk.bottom, 0, jk.height)
-            }
-          }(Qk, Ek, {
-            width: Tk,
-            height: ck
-          }, zk.e),
-          Lk = {
-            x1: Gk.left / Tk * 100,
-            y1: Gk.top / ck * 100,
-            x2: Gk.right / Tk * 100,
-            y2: Gk.bottom / ck * 100
-          };
-        this.keptBloxdIds.delete(jk), this.bannerPlacementByBloxdId.set(jk, rk), this.renderedDivByBloxdId.set(jk, kk.divId), this.loadedUnitByBloxdId.set(jk, Ek), console.log(`AD ${jk}: AdMob renderBanner placementId=${rk}${Ak?" (kept ad)":""} unit=${Ek.width}x${Ek.height} box=`, Lk, "sizes=", yk), Ak || (this.filledPlacements.delete(rk), this.answers.requested(rk, Uk && this.loadsAwaitingAnswer.has(rk)), this.loadsAwaitingAnswer.add(rk), (0, Sk.i)("site_sdk")), wk.appBridge.emit("ads.showBanner", {
-          placementId: rk,
-          ...Lk,
-          sizes: yk
-        })
+
+        function LE(EE) {
+          var XE, uE;
+          const OE = null !== (XE = null === mE || void 0 === mE || null === (uE = mE.offsetParent) || void 0 === uE ? void 0 : uE.getBoundingClientRect().top) && void 0 !== XE ? XE : 0;
+          return Math.ceil(EE + DE / 2) - Math.round(OE)
+        }
+
+        function ME() {
+          var mE;
+          const pE = EE.getBoundingClientRect(),
+            lE = Math.ceil(pE.bottom),
+            qE = function() {
+              var EE, mE;
+              const XE = oE.map((EE => document.querySelector(EE))).filter((EE => null !== EE));
+              IE = OE ? document.querySelector(TE) : null;
+              const pE = null === (EE = IE) || void 0 === EE ? void 0 : EE.closest(JE),
+                lE = null === (mE = IE) || void 0 === mE ? void 0 : mE.closest(`.${eE}`);
+              return UE = HE(uE, UE, IE && pE && lE ? [...XE, IE, pE, lE] : XE), XE
+            }(),
+            CE = function(EE) {
+              if (!IE) return null;
+              const mE = IE.getBoundingClientRect();
+              return mE.height <= 0 ? null : hE(IE, EE) ? LE(mE.bottom) : null
+            }(pE),
+            ME = qE.filter((EE => {
+              const mE = EE.getBoundingClientRect();
+              return mE.width > 0 && mE.height > 0 && pE.left < mE.right + DE && pE.right > mE.left - DE
+            }));
+          if (0 === ME.length && !XE) return void cE(null, lE, CE);
+          const AE = qE.find((EE => EE.matches(PE)));
+          cE(LE(Math.max(null !== (mE = null === AE || void 0 === AE ? void 0 : AE.getBoundingClientRect().bottom) && void 0 !== mE ? mE : 0, ...ME.map((EE => EE.getBoundingClientRect().bottom)))), lE, CE)
+        }
+        CE.current = ME;
+        const AE = setInterval(ME, bE);
+        ME(), window.addEventListener("resize", ME);
+        const yE = (0, lE.q)(pE.d, ME);
+        return () => {
+          CE.current = null, uE.disconnect(), clearInterval(AE), window.removeEventListener("resize", ME), yE()
+        }
+      }), [EE, mE, XE, OE]), (0, uE.useLayoutEffect)((() => {
+        var EE;
+        null === (EE = CE.current) || void 0 === EE || EE.call(CE)
+      }), [UE.top, UE.belowToasts]), UE
+    }
+  },
+  64394: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => uE,
+      e: () => UE,
+      f: () => OE
+    });
+    const uE = 1 / .6;
+
+    function OE(EE, mE, XE) {
+      return {
+        at: EE,
+        colours: [mE, XE],
+        alpha: arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1
       }
-      clearBanner(kk) {
-        const Rk = (0, lk.b)(kk),
-          jk = this.bannerPlacementByBloxdId.get(Rk);
-        if (void 0 === jk) return;
-        const rk = this.renderedDivByBloxdId.get(Rk);
-        rk === kk.divId ? (console.log(`AD ${Rk}: AdMob clearBanner placementId=${jk}`), this.dropBanner(Rk, jk)) : console.log(`AD ${Rk}: AdMob clearBanner for ${kk.divId} ignored: the slot's banner is ${rk}'s`)
+    }
+    const pE = {
+      kind: "smokePuff"
+    };
+
+    function lE(EE) {
+      const [
+        [mE, XE, uE],
+        [OE, pE, lE]
+      ] = EE.colours, [UE, DE] = "number" === typeof EE.alpha ? [EE.alpha, EE.alpha] : EE.alpha, qE = {
+        minColor: [mE, XE, uE, UE],
+        maxColor: [OE, pE, lE, DE]
+      }, CE = [{
+        timeFraction: 0,
+        ...qE
+      }];
+      return EE.hold && CE.push({
+        timeFraction: EE.hold,
+        ...qE
+      }), CE.push({
+        timeFraction: 1,
+        minColor: [mE, XE, uE, 0],
+        maxColor: [OE, pE, lE, 0]
+      }), CE
+    }
+    class UE {
+      constructor(EE, mE, XE) {
+        this.style = EE, this.capacity = mE, this.half = XE, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
       }
-      dropBanner(kk, Rk) {
-        this.answers.closed(Rk, this.loadsAwaitingAnswer.has(Rk)), this.bannerPlacementByBloxdId.delete(kk), this.renderedDivByBloxdId.delete(kk), this.loadedUnitByBloxdId.delete(kk), this.keptBloxdIds.delete(kk), this.bannerFirstResponseSeen.delete(Rk), this.filledPlacements.delete(Rk), wk.appBridge.emit("ads.hideBanner", {
-          placementId: Rk
-        })
+      emit(EE, mE, XE) {
+        var uE;
+        let OE = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (XE === this.lastFrame) return !1;
+        if (this.lastFrame = XE, this.hidden) return !0;
+        this.particles && !this.particles.isLive() && this.dispose();
+        const pE = null !== (uE = this.particles) && void 0 !== uE ? uE : this.make(EE, mE, XE);
+        return pE && (pE.moveTo(mE, this.half), pE.emit(OE)), !0
       }
-      isBannerKept(kk) {
-        return this.keptBloxdIds.has((0, lk.b)(kk))
+      make(EE, mE, XE) {
+        if (XE - this.failedFrame < this.retryFrames && XE >= this.failedFrame) return null;
+        const OE = EE.createParticles(function(EE, mE) {
+          var XE, OE;
+          return {
+            texture: null !== (XE = EE.texture) && void 0 !== XE ? XE : EE.soft ? pE : "square_particle",
+            capacity: mE,
+            minLifeTime: EE.life[0] / uE,
+            maxLifeTime: EE.life[1] / uE,
+            minEmitPower: EE.power[0] * uE,
+            maxEmitPower: EE.power[1] * uE,
+            minSize: EE.size[0],
+            maxSize: EE.size[1],
+            emitRate: 0,
+            gravity: [0, EE.lift * uE * uE, 0],
+            dir1: [-EE.spread, 1, -EE.spread],
+            dir2: [EE.spread, 1, EE.spread],
+            colorGradients: EE.ramp ? (OE = EE.ramp, OE.map((EE => {
+              let {
+                at: mE,
+                colours: [
+                  [XE, uE, OE],
+                  [pE, lE, UE]
+                ],
+                alpha: DE
+              } = EE;
+              return {
+                timeFraction: mE,
+                minColor: [XE, uE, OE, DE],
+                maxColor: [pE, lE, UE, DE]
+              }
+            }))) : lE(EE),
+            blendMode: EE.blendMode,
+            shrinkFrom: EE.shrinkFrom
+          }
+        }(this.style, this.capacity), {
+          pos: mE,
+          half: this.half
+        });
+        return OE.isLive() ? (this.retryFrames = 0, this.particles = OE, OE) : (OE.dispose(), this.failedFrame = XE, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
-      hideKeepingBanner(kk) {
-        const Rk = (0, lk.b)(kk),
-          jk = this.bannerPlacementByBloxdId.get(Rk);
-        return !(void 0 === jk || !this.filledPlacements.has(jk) || !wk.appBridge.supports("ads", 2)) && (this.keptBloxdIds.add(Rk), console.log(`AD ${Rk}: AdMob hides its banner, keeping the ad, placementId=${jk}`), wk.appBridge.emit("ads.hideBanner", {
-          placementId: jk,
-          keep: !0
-        }), !0)
+      hide() {
+        this.hidden = !0, this.dispose()
       }
-      clearKeptBanner(kk) {
-        const Rk = (0, lk.b)(kk),
-          jk = this.bannerPlacementByBloxdId.get(Rk);
-        this.keptBloxdIds.has(Rk) && void 0 !== jk && (console.log(`AD ${Rk}: AdMob drops its kept ad, placementId=${jk}`), this.dropBanner(Rk, jk))
+      dispose() {
+        var EE;
+        null === (EE = this.particles) || void 0 === EE || EE.stop(), this.particles = null, this.retryFrames = 0
       }
-      isPlacementKept(kk) {
-        for (const Rk of this.keptBloxdIds)
-          if (this.bannerPlacementByBloxdId.get(Rk) === kk) return !0;
-        return !1
+    }
+  },
+  64945: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => OE
+    });
+    var uE = XE(129);
+    class OE {
+      constructor(EE, mE) {
+        this.api = EE, this.style = mE, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, uE.isMobile)() ? mE.touch : mE.desktop;
+        const {
+          half: XE,
+          low: OE,
+          high: pE
+        } = mE.box;
+        this.boxHalfExtents = [XE, (pE - OE) / 2, XE]
       }
-      isPlacementUp(kk) {
-        for (const Rk of this.bannerPlacementByBloxdId.values())
-          if (Rk === kk) return !0;
-        return !1
+      onAfterRender(EE) {
+        let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const XE = performance.now(),
+          uE = 0 === this.lastMs ? 0 : Math.min(XE - this.lastMs, 250) / 1e3;
+        this.lastMs = XE;
+        const {
+          half: OE,
+          low: pE,
+          high: lE
+        } = this.style.box, UE = Math.hypot(EE[0] - this.last[0], EE[1] - this.last[1], EE[2] - this.last[2]) > OE;
+        if (this.last[0] = EE[0], this.last[1] = EE[1], this.last[2] = EE[2], UE && this.dispose(), (UE || XE >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = XE + 250, this.roofed = this.hasRoof(EE)), !this.api.particlesEnabled()) return void this.dispose();
+        const DE = this.tier.perS * mE;
+        if (this.roofed || DE <= 0) return void(this.budget = 0);
+        const qE = this.at;
+        let CE;
+        qE[0] = EE[0], qE[1] = EE[1] + (pE + lE) / 2, qE[2] = EE[2], this.system ? (this.budget = Math.min(this.budget + DE * uE, DE / 4), CE = Math.floor(this.budget), this.budget -= CE) : (this.system = this.api.createParticles({
+          ...this.style.particles,
+          capacity: this.tier.capacity,
+          emitRate: 0
+        }, {
+          pos: qE,
+          half: this.boxHalfExtents
+        }), CE = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), CE > 0 && (this.system.moveTo(qE, this.boxHalfExtents), this.system.emit(CE))
       }
-      dropKeptAdsOf(kk, Rk) {
-        for (const jk of this.keptBloxdIds) this.bannerPlacementByBloxdId.get(jk) === kk && (console.log(`AD ${jk}: AdMob drops its kept ad (${Rk}), placementId=${kk}`), this.dropBanner(jk, kk))
+      isRoofed() {
+        return this.roofed
       }
-      canShowBloxdAd(kk) {
+      dispose() {
+        var EE;
+        null === (EE = this.system) || void 0 === EE || EE.dispose(), this.system = null
+      }
+      hasRoof(EE) {
+        let [mE, XE, uE] = EE;
+        const OE = Math.floor(mE),
+          pE = Math.floor(uE);
+        let lE = 0;
+        for (let UE = Math.floor(XE) + 1; UE <= Math.floor(XE) + this.style.box.high; UE++)
+          if (lE = this.api.isSolidToPlayerBlockId(this.api.getBlockId(OE, UE, pE)) ? lE + 1 : 0, lE >= this.style.roofThickness) return !0;
         return !1
       }
     }
   },
-  10286: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      c: () => Qk,
-      d: () => Yk
+  64951: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => IE,
+      h: () => DE
     });
-    let rk = null;
+    var uE = XE(3930),
+      OE = XE(64394);
 
-    function Yk(kk) {
-      rk = kk
+    function pE(EE, mE, XE, uE) {
+      let [OE, pE, lE] = EE;
+      return [{
+        timeFraction: 0,
+        minColor: [OE, pE, lE, 0]
+      }, {
+        timeFraction: XE,
+        minColor: [OE, pE, lE, mE]
+      }, {
+        timeFraction: uE,
+        minColor: [OE, pE, lE, mE]
+      }, {
+        timeFraction: 1,
+        minColor: [OE, pE, lE, 0]
+      }]
     }
-
-    function Qk(kk) {
-      return null !== rk && rk(kk)
-    }
+    const lE = [8, 12],
+      UE = .3,
+      DE = {
+        box: {
+          half: 20,
+          low: -2,
+          high: 16
+        },
+        desktop: {
+          capacity: 900,
+          perS: 80
+        },
+        touch: {
+          capacity: 360,
+          perS: 34
+        },
+        particles: {
+          texture: {
+            kind: "smokePuff"
+          },
+          minLifeTime: lE[0] / OE.d,
+          maxLifeTime: lE[1] / OE.d,
+          minEmitPower: 1.1 * OE.d * .8,
+          maxEmitPower: 1.1 * OE.d * 1.2,
+          minSize: .05,
+          maxSize: .13,
+          gravity: [0, 0, 0],
+          dir1: [-.3, -1, -.3],
+          dir2: [UE, -1, UE],
+          colorGradients: pE([245, 250, 255], .9, .12, .85),
+          blendMode: uE.c.Standard
+        },
+        prefill: !0,
+        roofThickness: 4
+      },
+      qE = [.9, 1.2],
+      CE = [.04, .1],
+      IE = {
+        box: {
+          half: 16,
+          low: -2,
+          high: 14
+        },
+        desktop: {
+          capacity: 1200,
+          perS: 900
+        },
+        touch: {
+          capacity: 480,
+          perS: 360
+        },
+        particles: {
+          texture: "square_particle",
+          minLifeTime: qE[0] / OE.d,
+          maxLifeTime: qE[1] / OE.d,
+          minEmitPower: 14 * OE.d * .9,
+          maxEmitPower: 14 * OE.d * 1.1,
+          minSize: .04,
+          maxSize: .07,
+          gravity: [0, 0, 0],
+          dir1: [CE[0], -1, CE[0]],
+          dir2: [CE[1], -1, CE[1]],
+          colorGradients: pE([190, 210, 235], .6, .08, .9),
+          blendMode: uE.c.Standard
+        },
+        prefill: !1,
+        roofThickness: 1
+      }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

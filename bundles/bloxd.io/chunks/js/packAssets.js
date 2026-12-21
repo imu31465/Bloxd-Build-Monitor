@@ -1,293 +1,293 @@
-export const id = 64;
-export const ids = [64, 309];
+export const id = 61;
+export const ids = [61, 292];
 export const modules = {
-  39368: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      packDisplayName: () => Lk,
-      packModelMessage: () => Dk,
-      packModelSummary: () => Bk,
-      refusedPackModels: () => bk
+  39104: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      packDisplayName: () => eE,
+      packModelMessage: () => AE,
+      packModelSummary: () => oE,
+      refusedPackModels: () => PE
     });
-    var rk = jk(6221),
-      Yk = jk(6226);
-    const Qk = "DRACO",
-      wk = 0,
-      Tk = 1,
-      ck = 0,
-      yk = 1,
-      Uk = 32768;
+    var uE = XE(6243),
+      OE = XE(6247);
+    const pE = "DRACO",
+      lE = 0,
+      UE = 1,
+      DE = 0,
+      qE = 1,
+      CE = 32768;
 
-    function Ak(kk) {
-      const Rk = new DataView(kk.buffer, kk.byteOffset, kk.byteLength);
-      let jk = 0;
-      const rk = () => {
-          if (jk >= kk.byteLength) throw new RangeError("past the stream");
-          return kk[jk++]
+    function IE(EE) {
+      const mE = new DataView(EE.buffer, EE.byteOffset, EE.byteLength);
+      let XE = 0;
+      const uE = () => {
+          if (XE >= EE.byteLength) throw new RangeError("past the stream");
+          return EE[XE++]
         },
-        Yk = () => {
-          if (jk + 4 > kk.byteLength) throw new RangeError("past the stream");
-          const rk = Rk.getUint32(jk, !0);
-          return jk += 4, rk
+        OE = () => {
+          if (XE + 4 > EE.byteLength) throw new RangeError("past the stream");
+          const uE = mE.getUint32(XE, !0);
+          return XE += 4, uE
         },
-        Ak = () => {
-          let kk = 0;
-          for (let Rk = 0; Rk < 35; Rk += 7) {
-            const jk = rk();
-            if (kk += (127 & jk) * 2 ** Rk, 0 === (128 & jk)) return kk
+        IE = () => {
+          let EE = 0;
+          for (let mE = 0; mE < 35; mE += 7) {
+            const XE = uE();
+            if (EE += (127 & XE) * 2 ** mE, 0 === (128 & XE)) return EE
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let kk = 0; kk < Qk.length; kk++)
-          if (rk() !== Qk.charCodeAt(kk)) return null;
-        const Rk = rk(),
-          Ck = rk(),
-          Ek = rk(),
-          Gk = rk(),
-          Lk = rk() | rk() << 8;
-        if (2 !== Rk) return null;
-        0 !== (Lk & Uk) && function(kk, Rk, jk) {
-          const rk = () => {
-              Rk(jk())
+        for (let EE = 0; EE < pE.length; EE++)
+          if (uE() !== pE.charCodeAt(EE)) return null;
+        const mE = uE(),
+          cE = uE(),
+          LE = uE(),
+          ME = uE(),
+          eE = uE() | uE() << 8;
+        if (2 !== mE) return null;
+        0 !== (eE & CE) && function(EE, mE, XE) {
+          const uE = () => {
+              mE(XE())
             },
-            Yk = () => {
-              let jk = 1,
-                Yk = !0;
-              for (; jk > 0;) {
-                jk--, Yk || rk(), Yk = !1;
-                const Qk = kk();
-                for (let jk = 0; jk < Qk; jk++) rk(), Rk(kk());
-                jk += kk()
+            OE = () => {
+              let XE = 1,
+                OE = !0;
+              for (; XE > 0;) {
+                XE--, OE || uE(), OE = !1;
+                const pE = EE();
+                for (let XE = 0; XE < pE; XE++) uE(), mE(EE());
+                XE += EE()
               }
             },
-            Qk = kk();
-          for (let wk = 0; wk < Qk; wk++) kk(), Yk();
-          Yk()
-        }(Ak, (Rk => {
-          if (jk + Rk > kk.byteLength) throw new RangeError("past the stream");
-          jk += Rk
-        }), rk);
-        const Dk = Ck < 2 ? Yk : Ak;
-        if (Ek === wk) return {
+            pE = EE();
+          for (let lE = 0; lE < pE; lE++) EE(), OE();
+          OE()
+        }(IE, (mE => {
+          if (XE + mE > EE.byteLength) throw new RangeError("past the stream");
+          XE += mE
+        }), uE);
+        const AE = cE < 2 ? OE : IE;
+        if (LE === lE) return {
           faces: 0,
-          vertices: Yk(),
-          minor: Ck
+          vertices: OE(),
+          minor: cE
         };
-        if (Ek !== Tk) return null;
-        if (Gk === ck) {
+        if (LE !== UE) return null;
+        if (ME === DE) {
           return {
-            faces: Dk(),
-            vertices: Dk(),
-            minor: Ck
+            faces: AE(),
+            vertices: AE(),
+            minor: cE
           }
         }
-        if (Gk !== yk) return null;
-        rk(), Ck < 2 && Ak();
-        const bk = Ak();
+        if (ME !== qE) return null;
+        uE(), cE < 2 && IE();
+        const PE = IE();
         return {
-          faces: Ak(),
-          vertices: bk,
-          minor: Ck
+          faces: IE(),
+          vertices: PE,
+          minor: cE
         }
       } catch {
         return null
       }
     }
 
-    function Ck(kk, Rk, jk) {
-      var rk, Yk;
-      if (null === (rk = null === (Yk = kk.extensionsUsed) || void 0 === Yk ? void 0 : Yk.includes("KHR_draco_mesh_compression")) || void 0 === rk || !rk) return null;
-      for (const Lk of null !== (Qk = kk.meshes) && void 0 !== Qk ? Qk : []) {
-        var Qk;
-        for (const rk of Lk.primitives) {
-          var wk, Tk, ck, yk, Uk, Ck;
-          const Yk = null === (wk = rk.extensions) || void 0 === wk ? void 0 : wk.KHR_draco_mesh_compression;
-          if ("object" !== typeof Yk || null === Yk) continue;
-          const Qk = null === (Tk = kk.bufferViews) || void 0 === Tk ? void 0 : Tk[Yk.bufferView];
-          if (null === Rk || void 0 === Qk) return Ek;
-          const Lk = null !== (ck = Qk.byteOffset) && void 0 !== ck ? ck : 0,
-            Dk = Ak(Rk.subarray(Lk, Lk + Qk.byteLength));
-          if (null === Dk && !jk) continue;
-          const bk = null !== (yk = kk.accessors) && void 0 !== yk ? yk : [],
-            Bk = null === (Uk = bk[rk.attributes.POSITION]) || void 0 === Uk ? void 0 : Uk.count,
-            Ik = void 0 === rk.indices ? 0 : null === (Ck = bk[rk.indices]) || void 0 === Ck ? void 0 : Ck.count;
-          if (null === Dk || void 0 === Bk || void 0 === Ik || 3 * Dk.faces !== Ik || Dk.vertices > Bk) return Ek;
-          if (jk && Dk.minor < 2) return Gk
+    function cE(EE, mE, XE) {
+      var uE, OE;
+      if (null === (uE = null === (OE = EE.extensionsUsed) || void 0 === OE ? void 0 : OE.includes("KHR_draco_mesh_compression")) || void 0 === uE || !uE) return null;
+      for (const eE of null !== (pE = EE.meshes) && void 0 !== pE ? pE : []) {
+        var pE;
+        for (const uE of eE.primitives) {
+          var lE, UE, DE, qE, CE, cE;
+          const OE = null === (lE = uE.extensions) || void 0 === lE ? void 0 : lE.KHR_draco_mesh_compression;
+          if ("object" !== typeof OE || null === OE) continue;
+          const pE = null === (UE = EE.bufferViews) || void 0 === UE ? void 0 : UE[OE.bufferView];
+          if (null === mE || void 0 === pE) return LE;
+          const eE = null !== (DE = pE.byteOffset) && void 0 !== DE ? DE : 0,
+            AE = IE(mE.subarray(eE, eE + pE.byteLength));
+          if (null === AE && !XE) continue;
+          const PE = null !== (qE = EE.accessors) && void 0 !== qE ? qE : [],
+            oE = null === (CE = PE[uE.attributes.POSITION]) || void 0 === CE ? void 0 : CE.count,
+            JE = void 0 === uE.indices ? 0 : null === (cE = PE[uE.indices]) || void 0 === cE ? void 0 : cE.count;
+          if (null === AE || void 0 === oE || void 0 === JE || 3 * AE.faces !== JE || AE.vertices > oE) return LE;
+          if (XE && AE.minor < 2) return ME
         }
       }
       return null
     }
-    const Ek = "has a Draco stream whose counts don't match its accessors",
-      Gk = "has a Draco stream too old to decode: export it again";
+    const LE = "has a Draco stream whose counts don't match its accessors",
+      ME = "has a Draco stream too old to decode: export it again";
 
-    function Lk(kk) {
-      var Rk;
-      return null !== (Rk = kk.name) && void 0 !== Rk ? Rk : kk.fromFolderName || kk.id
+    function eE(EE) {
+      var mE;
+      return null !== (mE = EE.name) && void 0 !== mE ? mE : EE.fromFolderName || EE.id
     }
 
-    function Dk(kk, Rk, jk) {
-      return `Texture pack "${kk}": model "${Rk}" was not loaded because it ${jk}. The default model is used instead.`
+    function AE(EE, mE, XE) {
+      return `Texture pack "${EE}": model "${mE}" was not loaded because it ${XE}. The default model is used instead.`
     }
 
-    function bk(kk, Rk, jk) {
+    function PE(EE, mE, XE) {
       let {
-        strictDraco: Qk = !1
+        strictDraco: pE = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const wk = {};
-      for (const [Tk, ck] of Object.entries(Rk)) {
-        let Rk;
-        if (ck.startsWith("data:")) try {
-          const kk = new Uint8Array((0, Yk.v)(ck));
-          if (Rk = (0, rk.c)(kk), null === Rk) {
+      const lE = {};
+      for (const [UE, DE] of Object.entries(mE)) {
+        let mE;
+        if (DE.startsWith("data:")) try {
+          const EE = new Uint8Array((0, OE.q)(DE));
+          if (mE = (0, uE.c)(EE), null === mE) {
             const {
-              json: jk,
-              bin: rk
-            } = (0, Yk.D)(kk);
-            Rk = Ck(jk, rk, Qk)
+              json: XE,
+              bin: uE
+            } = (0, OE.s)(EE);
+            mE = cE(XE, uE, pE)
           }
         } catch {
-          Rk = "is not a binary glTF 2.0 file"
-        } else Rk = "loads data from outside the file";
-        Rk && (wk[Tk] = Rk, jk && console.warn(Dk(kk, Tk, Rk)))
+          mE = "is not a binary glTF 2.0 file"
+        } else mE = "loads data from outside the file";
+        mE && (lE[UE] = mE, XE && console.warn(AE(EE, UE, mE)))
       }
-      return wk
+      return lE
     }
 
-    function Bk(kk, Rk) {
-      const jk = Object.keys(Rk);
-      if (0 === jk.length) return null;
-      if (1 === jk.length) return Dk(kk, jk[0], Rk[jk[0]]);
-      const rk = jk.map((kk => `"${kk}" ${Rk[kk]}`)).join("; ");
-      return `Texture pack "${kk}": ${jk.length} models were not loaded (${rk}). The default models are used instead.`
+    function oE(EE, mE) {
+      const XE = Object.keys(mE);
+      if (0 === XE.length) return null;
+      if (1 === XE.length) return AE(EE, XE[0], mE[XE[0]]);
+      const uE = XE.map((EE => `"${EE}" ${mE[EE]}`)).join("; ");
+      return `Texture pack "${EE}": ${XE.length} models were not loaded (${uE}). The default models are used instead.`
     }
   },
-  67019: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      packAssets: () => Bk
+  65451: (EE, mE, XE) => {
+    XE.d(mE, {
+      packAssets: () => oE
     });
-    var rk = jk(3046),
-      Yk = jk(3031),
-      Qk = jk(6215),
-      wk = jk(39368),
-      Tk = jk(6248),
-      ck = jk(6277);
+    var uE = XE(3007),
+      OE = XE(2996),
+      pE = XE(6236),
+      lE = XE(39104),
+      UE = XE(6276),
+      DE = XE(6308);
 
-    function yk(kk, Rk, jk, rk) {
-      const Yk = `${(0,Tk.c)(kk,Rk)}|sheets${jk}`;
-      return rk === ck.e ? Yk : `${Yk}|layers${rk}`
+    function qE(EE, mE, XE, uE) {
+      const OE = `${(0,UE.d)(EE,mE)}|sheets${XE}`;
+      return uE === DE.b ? OE : `${OE}|layers${uE}`
     }
-    var Uk = jk(6279),
-      Ak = jk(6192),
-      Ck = jk(6184),
-      Ek = jk(6255);
-    var Gk = jk(56339);
-    const Lk = 256;
-    let Dk = null,
-      bk = null;
+    var CE = XE(6310),
+      IE = XE(6214),
+      cE = XE(6202),
+      LE = XE(6279);
+    var ME = XE(54818);
+    const eE = 256;
+    let AE = null,
+      PE = null;
 
-    function Bk(kk) {
-      var Rk;
-      let jk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ck.e;
-      if ((null === (Rk = Dk) || void 0 === Rk ? void 0 : Rk.pack) === kk.pack && Dk.maxLayerWidth === jk) return Dk.assets;
-      const Bk = (0, Gk.g)(kk.pack, (0, Gk.n)(kk));
-      if (null === Bk || !(0, Yk.h)(Bk)) return Promise.resolve(null);
-      const dk = async function(kk, Rk, jk) {
-        var Gk;
-        const Dk = null !== (Gk = kk.textureOverrides) && void 0 !== Gk ? Gk : {},
+    function oE(EE) {
+      var mE;
+      let XE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DE.b;
+      if ((null === (mE = AE) || void 0 === mE ? void 0 : mE.pack) === EE.pack && AE.maxLayerWidth === XE) return AE.assets;
+      const oE = (0, ME.e)(EE.pack, (0, ME.k)(EE));
+      if (null === oE || !(0, OE.g)(oE)) return Promise.resolve(null);
+      const TE = async function(EE, mE, XE) {
+        var ME;
+        const AE = null !== (ME = EE.textureOverrides) && void 0 !== ME ? ME : {},
           {
-            id: Bk,
-            version: dk
-          } = kk.metaData,
-          lk = Rk && Bk !== rk.r.CUSTOM,
-          Sk = {};
-        lk && (bk = Sk);
-        let qk, nk, Kk = lk ? await async function(kk, Rk, jk, rk) {
-          const Yk = yk(kk, Rk, jk, ck.e),
-            Qk = yk(kk, Rk, jk, rk),
-            wk = await (0, Tk.g)((kk => kk === Yk || kk === Qk));
-          return null !== wk && (rk === ck.e || wk.blockAtlasWidth <= rk) ? wk : null
-        }(Bk, dk, Lk, jk): null;
-        if (null === Kk) {
+            id: oE,
+            version: TE
+          } = EE.metaData,
+          yE = mE && oE !== uE.q.CUSTOM,
+          bE = {};
+        yE && (PE = bE);
+        let HE, hE, jE = yE ? await async function(EE, mE, XE, uE) {
+          const OE = qE(EE, mE, XE, DE.b),
+            pE = qE(EE, mE, XE, uE),
+            lE = await (0, UE.i)((EE => EE === OE || EE === pE));
+          return null !== lE && (uE === DE.b || lE.blockAtlasWidth <= uE) ? lE : null
+        }(oE, TE, eE, XE): null;
+        if (null === jE) {
           const {
-            blockMetadata: kk,
-            getDefaultTexture: Rk,
-            textureNameToIndex: Qk
-          } = await (0, Yk.l)(), wk = (0, Ak.e)(kk, ((kk, jk) => ({
-            url: Ik(Dk, Rk, kk, "block" === jk ? Ck.d.BLOCK : Ck.d.ITEM)
-          }))), ck = await
-          function(kk, Rk, jk, rk, Yk, Qk) {
-            return (0, Ek.b)((wk => wk.WasmTextureWorker.generateRequired(kk, Rk, jk, rk, Yk, Qk)))
-          }(kk, Qk, wk, Bk === rk.e, jk, Lk), Uk = ck.assets;
-          Kk = {
-            ...Uk,
+            blockMetadata: EE,
+            getDefaultTexture: mE,
+            textureNameToIndex: pE
+          } = await (0, OE.i)(), lE = (0, IE.b)(EE, ((EE, XE) => ({
+            url: JE(AE, mE, EE, "block" === XE ? cE.g.BLOCK : cE.g.ITEM)
+          }))), DE = await
+          function(EE, mE, XE, uE, OE, pE) {
+            return (0, LE.e)((lE => lE.WasmTextureWorker.generateRequired(EE, mE, XE, uE, OE, pE)))
+          }(EE, pE, lE, oE === uE.e, XE, eE), CE = DE.assets;
+          jE = {
+            ...CE,
             averageColors: {}
-          }, qk = ck.averageColors(), lk && (nk = qk.then((async kk => {
-            null !== kk && bk === Sk && await
-            function(kk, Rk, jk, rk, Yk) {
-              return (0, Tk.o)(yk(kk, Rk, rk, Yk), jk)
-            }(Bk, dk, {
-              ...Uk,
-              averageColors: kk
-            }, Lk, ck.layerCap)
+          }, HE = DE.averageColors(), yE && (hE = HE.then((async EE => {
+            null !== EE && PE === bE && await
+            function(EE, mE, XE, uE, OE) {
+              return (0, UE.n)(qE(EE, mE, uE, OE), XE)
+            }(oE, TE, {
+              ...CE,
+              averageColors: EE
+            }, eE, DE.layerCap)
           })))
         }
-        return function(kk, Rk) {
-          var jk, rk;
-          let Yk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((ck = kk.averageColors, 0 === Object.keys(null !== ck && void 0 !== ck ? ck : {}).length ? null : kk.averageColors)),
-            Tk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
-          var ck;
-          const yk = null !== (jk = Rk.textureOverrides) && void 0 !== jk ? jk : {},
-            Ak = null !== (rk = Rk.modelOverrides) && void 0 !== rk ? rk : {},
-            Ck = 0 === Object.keys(Ak).length ? {} : (0, wk.refusedPackModels)((0, wk.packDisplayName)(Rk.metaData), Ak, !0, {
+        return function(EE, mE) {
+          var XE, uE;
+          let OE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((DE = EE.averageColors, 0 === Object.keys(null !== DE && void 0 !== DE ? DE : {}).length ? null : EE.averageColors)),
+            UE = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
+          var DE;
+          const qE = null !== (XE = mE.textureOverrides) && void 0 !== XE ? XE : {},
+            IE = null !== (uE = mE.modelOverrides) && void 0 !== uE ? uE : {},
+            cE = 0 === Object.keys(IE).length ? {} : (0, lE.refusedPackModels)((0, lE.packDisplayName)(mE.metaData), IE, !0, {
               strictDraco: !0
             }),
             {
-              animatedBlockTextures: Ek,
-              rotatedBlockTextures: Gk
-            } = kk,
-            Lk = (0, Qk.c)((kk => void 0 === Ck[kk] && Ak[kk] || null)),
-            Dk = kk => {
-              var Rk, jk;
-              return null !== (Rk = null !== (jk = Ek[kk]) && void 0 !== jk ? jk : Gk[kk]) && void 0 !== Rk ? Rk : null
+              animatedBlockTextures: LE,
+              rotatedBlockTextures: ME
+            } = EE,
+            eE = (0, pE.d)((EE => void 0 === cE[EE] && IE[EE] || null)),
+            AE = EE => {
+              var mE, XE;
+              return null !== (mE = null !== (XE = LE[EE]) && void 0 !== XE ? XE : ME[EE]) && void 0 !== mE ? mE : null
             };
           return {
             terrain: {
-              atlasSheets: kk.blockAtlasArr,
-              texture: Dk
+              atlasSheets: EE.blockAtlasArr,
+              texture: AE
             },
-            sheetPixels: [...kk.blockAtlasPixels],
-            heldUntil: Tk,
-            sheetLayout: kk.imagesPerAtlas,
-            sheetWidth: kk.blockAtlasWidth,
-            armourAtlasUrl: kk.armourAtlas,
-            texture: kk => {
-              var Rk, jk;
-              return null !== (Rk = null !== (jk = Dk(kk)) && void 0 !== jk ? jk : (0, Uk.c)(yk, kk)) && void 0 !== Rk ? Rk : null
+            sheetPixels: [...EE.blockAtlasPixels],
+            heldUntil: UE,
+            sheetLayout: EE.imagesPerAtlas,
+            sheetWidth: EE.blockAtlasWidth,
+            armourAtlasUrl: EE.armourAtlas,
+            texture: EE => {
+              var mE, XE;
+              return null !== (mE = null !== (XE = AE(EE)) && void 0 !== XE ? XE : (0, CE.f)(qE, EE)) && void 0 !== mE ? mE : null
             },
-            model: Lk,
-            averageColours: Yk
+            model: eE,
+            averageColours: OE
           }
-        }(Kk, kk, qk, nk)
-      }(Bk, null === kk.gameSource, jk), lk = {
-        pack: kk.pack,
-        maxLayerWidth: jk,
-        assets: dk
+        }(jE, EE, HE, hE)
+      }(oE, null === EE.gameSource, XE), yE = {
+        pack: EE.pack,
+        maxLayerWidth: XE,
+        assets: TE
       };
-      return Dk = lk, dk.catch((() => {
-        Dk === lk && (Dk = null)
-      })), dk
+      return AE = yE, TE.catch((() => {
+        AE === yE && (AE = null)
+      })), TE
     }
 
-    function Ik(kk, Rk, rk, Yk) {
-      const Qk = (0, Uk.b)(kk, rk);
-      if (Qk) return Qk;
+    function JE(EE, mE, uE, OE) {
+      const pE = (0, CE.d)(EE, uE);
+      if (pE) return pE;
       try {
-        return Rk(rk, Yk).url
+        return mE(uE, OE).url
       } catch {
-        return jk(6328)
+        return XE(6357)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

@@ -1,472 +1,893 @@
 export const id = 331;
 export const ids = [331];
 export const modules = {
-  55211: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      CLASSIC_MAX_PLAYERS: () => Xk.d,
-      DOCS_AGENT_PART_CHARS: () => fR.d,
-      DOCS_LLMS_FULL_TXT_PATH: () => fR.g,
-      DOCS_LLMS_TXT_PATH: () => fR.i,
-      DOCS_LLMS_TXT_URL: () => fR.m,
-      DOCS_SLUG_PATTERN: () => fR.q,
-      ROOT_LLMS_TXT_PATH: () => fR.r,
-      allGamemodeSettings: () => rk.c,
-      arcadeModeStaticConfig: () => Dk.e,
-      arenaStaticConfig: () => cR,
-      backroomsStaticConfig: () => TR.b,
-      battleBoxStaticConfig: () => CR,
-      bedwarsStaticConfig: () => Hk.b,
-      bloxdAggregatorConfig: () => ck.c,
-      bloxdPreprodAggregatorConfig: () => yk.e,
-      bloxdStagingAggregatorConfig: () => Uk.b,
-      bridgeBattleStaticConfig: () => Vk.c,
-      canCreateCustomLobbies: () => rk.e,
-      captureTheFlagStaticConfig: () => bR,
-      carDashStaticConfig: () => gk.c,
-      classicStaticConfig: () => Xk.f,
-      clutchStaticConfig: () => Ok.b,
-      conquerorStaticConfig: () => DR,
-      containmentBreachStaticConfig: () => YR.b,
-      cookingStaticConfig: () => Pk.e,
-      coolMathGamesAggregatorConfig: () => Ak.e,
-      coreDefendersStaticConfig: () => rR.d,
-      crazyGamesNinetyNineNightsBundle: () => Ck.c,
-      ctfStaticConfig: () => LR,
-      customGameSettings: () => rk.f,
-      customGamesListingHeading: () => NR.b,
-      customGamesListingPath: () => NR.c,
-      defusalStaticConfig: () => GR,
-      docsPageHtmlPath: () => fR.t,
-      docsPageMarkdownPath: () => fR.w,
-      docsPagePartPath: () => fR.y,
-      docsPageTitles: () => FR.b,
-      docsSitePageMarkdownPath: () => fR.A,
-      dodgeBowStaticConfig: () => AR,
-      doodleStaticConfig: () => zk.c,
-      dressUpStaticConfig: () => Mk.b,
-      eatToGrowStaticConfig: () => wR.d,
-      escapeHtml: () => FR.f,
-      eviltowerStaticConfig: () => Ik.d,
-      exampleStaticConfig: () => bk.d,
-      extractionStaticConfig: () => mk.e,
-      firstPartyStudioGames: () => wk.e,
-      fishingStaticConfig: () => Lk.d,
-      gameImageVariantHeights: () => pR.b,
-      gameImageVariantsEncoding: () => aR.c,
-      getAllAggregatorGameNames: () => Tk.c,
-      getConfiguredGameImagePaths: () => zR.c,
-      getCustomGameFromPath: () => FR.g,
-      getCustomGameListingPage: () => NR.d,
-      getCustomGamePagePath: () => FR.h,
-      getCustomGamePageRedirectPath: () => FR.l,
-      getCustomGameSchematicIdFromPath: () => FR.p,
-      getCustomGameThumbnailCandidates: () => qR.c,
-      getCustomGameThumbnailUrls: () => qR.d,
-      getCustomGameUrlIdFromPath: () => FR.r,
-      getFirstPartyStudioGameName: () => wk.i,
-      getGameCanonicalUrl: () => FR.v,
-      getGameImageBlurhash: () => nR.e,
-      getGameImagePath: () => zR.d,
-      getGameImageVariantPath: () => pR.l,
-      getGameImageVariantSource: () => KR.b,
-      getGameImageVariants: () => KR.e,
-      getGamePage: () => FR.E,
-      getGamePageContentHeadings: () => HR.d,
-      getGamePagePath: () => FR.z,
-      getGamePageRedirectPath: () => FR.B,
-      getGameSeoMetadata: () => FR.G,
-      getGameTileImagePaths: () => KR.f,
-      getIndexedCustomGameListingPaths: () => NR.g,
-      getIndexedGamePages: () => FR.H,
-      getJsonLdScriptText: () => FR.K,
-      getPathGamePageContentGame: () => FR.M,
-      getPathSeoMetadata: () => FR.P,
-      getPlayableGame: () => Qk.c,
-      getPlayerSeoMetadata: () => FR.S,
-      getSeoMetaTagAttributes: () => FR.V,
-      getShaderPackPolicy: () => rk.j,
-      getShaderPackSeoMetadata: () => FR.Z,
-      getStaticGameConfig: () => rk.m,
-      getStaticPageSeoMetadata: () => FR.ab,
-      getUndescribedPageSeoMetadata: () => FR.db,
-      goalRushStaticConfig: () => RR.b,
-      goldrushStaticConfig: () => yR,
-      greenvilleStaticConfig: () => Fk.d,
-      heroesvbrainrotsStaticConfig: () => jR.e,
-      hideseekStaticConfig: () => tk.c,
-      infectionStaticConfig: () => xk.e,
-      isGameIndexed: () => FR.eb,
-      knockoutStaticConfig: () => Wk.d,
-      lastStandStaticConfig: () => fk.e,
-      loadGamePageContent: () => HR.f,
-      luckyBattlegroundsStaticConfig: () => pk.e,
-      luckyTowersStaticConfig: () => ak.b,
-      murderMysteryStaticConfig: () => Zk.d,
-      naturalDisasterStaticConfig: () => Nk.e,
-      ninetyNineNightsStaticConfig: () => vk.d,
-      normaliseFirstPartyGameNames: () => wk.j,
-      oneBlockStaticConfig: () => dk.e,
-      paintballStaticConfig: () => Jk.e,
-      parkourStaticConfig: () => Ek.c,
-      petSimulatorStaticConfig: () => ER,
-      piratesStaticConfig: () => nk.e,
-      plotsStaticConfig: () => qk.d,
-      prisonStaticConfig: () => SR,
-      pvpCivStaticConfig: () => QR.e,
-      racingStaticConfig: () => lR,
-      rankedStaticConfig: () => sk.b,
-      readDocsPageMarkdownPath: () => fR.B,
-      renderGamePageContentHtml: () => JR,
-      renderSeoMetaTags: () => FR.hb,
-      rocketParkourStaticConfig: () => ik.d,
-      rocketSpleefStaticConfig: () => Kk.b,
-      seoSiteOrigin: () => vR.e,
-      shootingStaticConfig: () => Gk.e,
-      simonSaysStaticConfig: () => ek.e,
-      skyIslandsStaticConfig: () => kR.e,
-      skyblockStaticConfig: () => lk.e,
-      skywarsStaticConfig: () => Sk.d,
-      snowballFortsStaticConfig: () => hk.d,
-      survivalRoyaleStaticConfig: () => BR,
-      testGymStaticConfig: () => Bk.c,
-      thePitStaticConfig: () => dR,
-      tsunamiStaticConfig: () => uk.b,
-      uchStaticConfig: () => IR,
-      unlistedPreprodGames: () => Yk.f,
-      wallsStaticConfig: () => UR
+  43471: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      default: () => Lm
     });
-    var rk = jk(147),
-      Yk = jk(1331),
-      Qk = jk(41995),
-      wk = jk(1348),
-      Tk = jk(1363),
-      ck = jk(1344),
-      yk = jk(1326),
-      Uk = jk(1339),
-      Ak = jk(1322),
-      Ck = jk(1315),
-      Ek = jk(166),
-      Gk = jk(184),
-      Lk = jk(172),
-      Dk = jk(175),
-      bk = jk(177),
-      Bk = jk(182),
-      Ik = jk(192),
-      dk = jk(201),
-      lk = jk(208),
-      Sk = jk(225),
-      qk = jk(233),
-      nk = jk(242),
-      Kk = jk(246),
-      ak = jk(250),
-      pk = jk(257),
-      zk = jk(262),
-      Fk = jk(268),
-      Hk = jk(270),
-      Zk = jk(279),
-      tk = jk(284),
-      Xk = jk(287),
-      xk = jk(291),
-      Jk = jk(299),
-      Nk = jk(306),
-      vk = jk(312),
-      fk = jk(316),
-      ik = jk(318),
-      Vk = jk(327),
-      sk = jk(336),
-      uk = jk(339),
-      Pk = jk(341),
-      mk = jk(345),
-      hk = jk(347),
-      gk = jk(353),
-      ek = jk(357),
-      Wk = jk(363),
-      Ok = jk(367),
-      Mk = jk(375),
-      kR = jk(382),
-      RR = jk(385),
-      jR = jk(388),
-      rR = jk(395),
-      YR = jk(399),
-      QR = jk(407),
-      wR = jk(416),
-      TR = jk(421);
-    const cR = {
-        type: "Arena",
-        title: "Battle Arena",
-        description: "Fight for glory in a 2v2v2v2v2v2v2v2 arena!",
-        smallPicture: "battle_arena",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      yR = {
-        type: "Arena",
-        title: "Goldrush",
-        description: "Who is the best miner?\nMine gold and deposit it at your spawn, but beware of others killing you",
-        smallPicture: "goldrushThumbnail",
-        largePicture: "goldrushThumbnailLarge",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      UR = {
-        type: "Arena",
-        title: "Walls",
-        description: "Prepare with your team before the walls comes down and you need to fight to the death!",
-        smallPicture: "wallsThumbnail2",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      AR = {
-        type: "Arena",
-        title: "Dodge Bow",
-        description: "Runners use speed and cover to survive until the timer ends. Hunters use bows, trying to eliminate all runners before time runs out.",
-        smallPicture: "image-c",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        firebaseConfig: {
-          apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
-          projectId: "bloxd-ee1aa",
-          storageBucket: "bloxd-ee1aa.appspot.com",
-          messagingSenderId: "758847442742",
-          appId: "1:758847442742:web:65e726de81c0cd0bf02d97",
-          measurementId: "G-KYV287K7XD"
-        },
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      CR = {
-        type: "Arena",
-        title: "BattleBox",
-        description: "Battle other teams in rounds!",
-        largePicture: "bloxd_battlebox_thumbnail_large",
-        smallPicture: "bloxd_battlebox_thumbnail_small",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        countdownInformation: {
-          type: "releaseCountdown",
-          previewText: "general:comingSoon",
-          countdownStartTime: new Date("2025-08-13T12:00:00Z"),
-          countdownToTime: new Date("2025-08-18T13:30:00Z")
-        },
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: ""
-      },
-      ER = {
-        type: "Simulator",
-        title: "game:petSim",
-        description: "game:petSimDescription",
-        smallPicture: "bloxd_pet_sim_thumbnail_small_1",
-        largePicture: "bloxd_pet_sim_thumbnail_large_1",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      GR = {
-        type: "Shooting",
-        title: "Defusal",
-        description: "Defuse or detonate the spike!",
-        smallPicture: "thumbnail",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      LR = {
-        type: "Arena",
-        title: "Capture the Flag",
-        description: "Classic 'Capture the Flag' with kits.",
-        smallPicture: "ctf",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: []
-      },
-      DR = {
-        type: "Arena",
-        title: "Conqueror",
-        description: "Make tactical choices to conquer your enemies!",
-        smallPicture: "duos_combined_pic",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        firebaseConfig: {
-          apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
-          projectId: "bloxd-ee1aa",
-          storageBucket: "bloxd-ee1aa.appspot.com",
-          messagingSenderId: "758847442742",
-          appId: "1:758847442742:web:c3d095738f8bde05f02d97",
-          measurementId: "G-SCYFMGGGEW"
-        },
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      bR = {
-        type: "Arena",
-        title: "Capture the Flag",
-        description: "Capture the flag to win! It's that simple!",
-        smallPicture: "bloxd_capture_the_flag_thumbnail_small",
-        largePicture: "bloxd_capture_the_flag_thumbnail_large",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: []
-      },
-      BR = {
-        type: "Survival",
-        title: "Survival Royale",
-        description: "Fortnite but way better ofc ;)",
-        smallPicture: "survivalRoyale",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      IR = {
-        type: "Parkour",
-        title: "Parkour Builder",
-        description: "Race through a parkour map with a twist - each round, you get to add a new block to the course!",
-        smallPicture: "uchThumbnail",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        visibleBetweenDates: {
-          startDate: new Date("2025-10-24T14:00:00Z"),
-          endDate: new Date("2025-10-25T14:00:00Z")
-        },
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      dR = {
-        type: "Arena",
-        title: "The Pit",
-        description: "Jump in the pit, beat everyone else!",
-        smallPicture: "thePitThumbnail",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      lR = {
-        type: "Racing",
-        title: "Rush Racing",
-        description: "Compete against other players in a fast-paced racing game!",
-        smallPicture: "racing_thumbnail_compressed",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      SR = {
-        title: "Prison",
-        type: "Roleplay",
-        description: "Survive in maximum security prison!",
-        smallPicture: "prison_thumbnail",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        firebaseConfig: {
-          apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
-          projectId: "bloxd-ee1aa",
-          storageBucket: "bloxd-ee1aa.appspot.com",
-          messagingSenderId: "758847442742",
-          appId: "1:758847442742:web:bd6d1461bd147389f02d97",
-          measurementId: "G-3NHZG8TJSS"
-        },
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      };
-    var qR = jk(2104),
-      nR = jk(2111),
-      KR = jk(6548),
-      aR = jk(6554),
-      pR = jk(2107),
-      zR = jk(5117),
-      FR = jk(2069),
-      HR = jk(2131);
+    XE(7955), XE(9659), XE(9642);
+    var uE = XE(86),
+      OE = XE(1530),
+      pE = XE(7869),
+      lE = XE(1897),
+      UE = XE(2001),
+      DE = XE(2050),
+      qE = XE(1991),
+      CE = XE(2071),
+      IE = XE(9657),
+      cE = XE(7944),
+      LE = XE(9674),
+      ME = XE(1607),
+      eE = XE(1859),
+      AE = XE(1441),
+      PE = XE(1392),
+      oE = XE.n(PE),
+      JE = XE(9682),
+      TE = XE(5044),
+      yE = XE(2306),
+      bE = XE(7216),
+      HE = XE(9868),
+      hE = XE(9691);
+    const jE = 120;
 
-    function ZR(kk, Rk, jk) {
-      return `<${kk}><h2>${(0,FR.f)(Rk)}</h2>${jk}</${kk}>`
+    function zE(EE) {
+      return EE.replace(/-/g, " ")
     }
 
-    function oR(kk) {
-      return kk.map((kk => `<p>${(0,FR.f)(kk)}</p>`)).join("")
+    function QE(EE, mE) {
+      const XE = [
+        [],
+        [],
+        []
+      ];
+      for (const uE of EE) {
+        const EE = zE(uE.toLowerCase()),
+          OE = EE.indexOf(mE); - 1 !== OE && XE[EE === mE ? 0 : 0 === OE || " " === EE[OE - 1] ? 1 : 2].push(uE)
+      }
+      return XE
+    }
+    var SE = XE(1412);
+    const iE = 40,
+      sE = (0, uE.memo)((function(EE) {
+        let {
+          name: mE,
+          assets: XE,
+          picked: uE,
+          onPick: OE
+        } = EE;
+        const pE = (0, JE.k)(mE) ? zE(mE) : mE;
+        return (0, SE.jsx)("button", {
+          type: "button",
+          className: oE()("CreatorProductIconTile", {
+            CreatorProductIconTilePicked: uE
+          }),
+          title: pE,
+          "aria-label": pE,
+          "aria-pressed": uE,
+          onClick: () => {
+            OE(mE)
+          },
+          children: (0, SE.jsx)(HE.c, {
+            name: mE,
+            assets: XE
+          })
+        })
+      }));
+
+    function RE(EE) {
+      let {
+        names: mE,
+        assets: XE,
+        picked: uE,
+        onPick: OE
+      } = EE;
+      const pE = (0, bE.c)();
+      return (0, SE.jsx)("div", {
+        className: "CreatorProductIconGrid",
+        children: (pE ? mE : mE.slice(0, iE)).map((EE => (0, SE.jsx)(sE, {
+          name: EE,
+          assets: XE,
+          picked: EE === uE,
+          onPick: OE
+        }, EE)))
+      })
     }
 
-    function tR(kk) {
-      return `<ul>${kk.map((kk=>`<li>${kk}</li>`)).join("")}</ul>`
+    function BE(EE) {
+      let {
+        picked: mE,
+        assets: XE,
+        onPick: pE
+      } = EE;
+      const {
+        t: lE
+      } = (0, OE.F)(), [UE, DE] = (0, uE.useState)((() => (0, JE.k)(mE) ? "symbols" : "items")), [qE, CE] = (0, uE.useState)(""), IE = function(EE) {
+        return zE(EE.toLowerCase()).replace(/\s+/g, " ").trim()
+      }(qE), cE = "" !== IE, {
+        shown: LE,
+        total: ME
+      } = (0, uE.useMemo)((() => function(EE, mE) {
+        if ("" === mE) {
+          const mE = "items" === EE ? (0, JE.b)() : hE.f;
+          return {
+            shown: "items" === EE ? mE.slice(0, jE) : mE,
+            total: mE.length
+          }
+        }
+        const XE = QE((0, JE.b)(), mE),
+          uE = QE(hE.f, mE),
+          OE = [];
+        let pE = jE;
+        for (let lE = 0; lE < XE.length; lE++) {
+          const EE = XE[lE].slice(0, pE);
+          pE -= EE.length, OE.push(...uE[lE], ...EE)
+        }
+        return {
+          shown: OE,
+          total: XE.flat().length + uE.flat().length
+        }
+      }(UE, IE)), [UE, IE]), eE = (0, uE.useMemo)((() => [{
+        value: "items",
+        label: lE("creatorMonetise:iconKind_items")
+      }, {
+        value: "symbols",
+        label: lE("creatorMonetise:iconKind_symbols")
+      }]), [lE]);
+      return (0, SE.jsxs)("div", {
+        className: "CreatorProductIconPicker",
+        children: [(0, SE.jsx)(yE.e, {
+          className: "CreatorProductIconSearch",
+          placeholderText: lE("creatorMonetise:iconSearch"),
+          ariaLabel: lE("creatorMonetise:iconSearch"),
+          onValueChange: CE,
+          enterKeyHint: "search",
+          passEscape: !0
+        }), !cE && (0, SE.jsx)(TE.c, {
+          className: "CreatorProductIconKind",
+          options: eE,
+          value: UE,
+          onChange: DE,
+          ariaLabel: lE("creatorMonetise:iconKindLabel")
+        }), 0 === ME && (0, SE.jsx)("div", {
+          className: "CreatorProductIconNote",
+          children: lE("creatorMonetise:iconNone")
+        }), (0, SE.jsx)(RE, {
+          names: LE,
+          assets: XE,
+          picked: mE,
+          onPick: pE
+        }, cE ? `search:${IE}` : UE), LE.length < ME && (0, SE.jsx)("div", {
+          className: "CreatorProductIconNote",
+          children: lE(cE ? "creatorMonetise:iconMoreSearching" : "creatorMonetise:iconMore", {
+            shown: LE.length,
+            total: ME.toLocaleString()
+          })
+        })]
+      })
+    }
+    var fE = XE(9678),
+      KE = XE(7996),
+      gE = XE(791),
+      WE = XE(4171),
+      xE = XE(5388),
+      NE = XE(5421);
+
+    function FE(EE) {
+      let {
+        code: mE
+      } = EE;
+      const {
+        t: XE
+      } = (0, OE.F)(), [pE, UE] = (0, NE.k)(), DE = (0, uE.useRef)(null), qE = XE(pE ? "general:copied" : "general:copy");
+      return (0, SE.jsxs)("div", {
+        className: "CodeSnippet",
+        children: [(0, SE.jsx)("pre", {
+          ref: DE,
+          className: "CodeSnippetText",
+          children: mE
+        }), (0, SE.jsx)("button", {
+          type: "button",
+          className: oE()("CodeSnippetCopy", {
+            CodeSnippetCopied: pE
+          }),
+          title: qE,
+          "aria-label": qE,
+          onClick: () => {
+            (0, xE.e)(mE).then(UE, (EE => {
+              console.error("Failed to copy a code snippet", EE), document.getSelection().selectAllChildren(DE.current)
+            }))
+          },
+          children: (0, SE.jsx)(lE.d, {
+            name: pE ? "check" : "file-clipboard"
+          })
+        })]
+      })
+    }
+    var wE = XE(9847);
+    const GE = {
+      product: {
+        promptMethod: "api.promptProductPurchase",
+        callback: "onPlayerProductPurchased = (playerId, productId, promptId, isTest) => {",
+        idParam: "productId"
+      },
+      membership: {
+        promptMethod: "api.promptMembershipPurchase",
+        callback: "onPlayerMembershipChanged = (playerId, membershipId, isActive, isTest) => {",
+        idParam: "membershipId"
+      }
+    };
+
+    function vE(EE, mE, XE) {
+      const uE = JSON.stringify(mE),
+        {
+          promptMethod: OE,
+          callback: pE,
+          idParam: lE
+        } = GE[EE];
+      return [`// ${XE.prompt}`, `// ${OE}(playerId, ${uE})`, "", pE, `\tif (${lE} === ${uE}) {`, `\t\t// ${XE.grant}`, "\t}", "}"].join("\n")
     }
 
-    function XR(kk) {
-      return tR(kk.map(FR.f))
+    function nE(EE) {
+      let {
+        kind: mE,
+        sku: XE
+      } = EE;
+      const {
+        t: uE
+      } = (0, OE.F)();
+      return (0, SE.jsxs)(SE.Fragment, {
+        children: [(0, SE.jsx)(FE, {
+          code: vE(mE, XE, {
+            prompt: uE(`creatorMonetise:codePrompt_${mE}`),
+            grant: uE(`creatorMonetise:codeGrant_${mE}`)
+          })
+        }), (0, SE.jsxs)("a", {
+          className: "StudioMonetiseLink StudioMonetiseArrowLink",
+          href: wE.e,
+          target: "_blank",
+          rel: "noopener noreferrer",
+          onClick: EE => {
+            (0, WE.f)(EE, `${gE.c}${wE.e}`)
+          },
+          children: [uE("creatorMonetise:codeExample"), (0, SE.jsx)(lE.d, {
+            name: "arrow-up-right-from-square"
+          })]
+        })]
+      })
+    }
+    var VE = XE(9884),
+      YE = XE(9876);
+
+    function kE(EE) {
+      let {
+        kind: mE,
+        product: XE,
+        form: pE,
+        assets: UE,
+        skuFollowsName: DE,
+        showCode: CE,
+        problemOf: IE,
+        update: cE,
+        showProblem: ME,
+        onSkuTyped: eE,
+        onPickIcon: AE
+      } = EE;
+      const {
+        t: PE
+      } = (0, OE.F)(), oE = (0, uE.useRef)(null), JE = null === XE, TE = "membership" === mE && null != (null === XE || void 0 === XE ? void 0 : XE.live), bE = IE("icon");
+      return (0, SE.jsxs)("div", {
+        className: "CreatorProductEditorForm",
+        children: [null !== XE && (0, SE.jsx)(VE.i, {
+          product: XE
+        }), (0, SE.jsxs)("div", {
+          className: "CreatorProductEditorTop",
+          children: [(0, SE.jsxs)(qE.V, {
+            className: "CreatorProductEditorIcon",
+            ariaLabel: PE("creatorMonetise:iconChange"),
+            onClick: AE,
+            children: [(0, SE.jsx)(HE.c, {
+              name: pE.icon,
+              assets: UE
+            }), (0, SE.jsx)("span", {
+              className: "CreatorProductEditorIconLabel",
+              children: (0, SE.jsx)(lE.d, {
+                name: "pen"
+              })
+            })]
+          }), (0, SE.jsx)(KE.d, {
+            label: PE("creatorMonetise:nameLabel"),
+            problem: IE("name"),
+            children: (0, SE.jsx)(yE.e, {
+              className: "CreatorProductEditorInput",
+              defaultValue: pE.name,
+              maxLength: LE.n,
+              placeholderText: PE(`creatorMonetise:namePlaceholder_${mE}`),
+              onValueChange: EE => {
+                if (!DE) return void cE({
+                  name: EE
+                });
+                const mE = (0, fE.o)(EE);
+                oE.current && (oE.current.value = mE), cE({
+                  name: EE,
+                  sku: mE
+                })
+              },
+              onBlur: () => {
+                ME("name")
+              }
+            })
+          })]
+        }), null !== bE && (0, SE.jsx)(KE.d, {
+          problem: bE
+        }), (0, SE.jsx)(KE.d, {
+          label: PE(`creatorMonetise:descriptionLabel_${mE}`),
+          caption: pE.description.length >= .75 * LE.e ? `${pE.description.length} / ${LE.e}` : void 0,
+          problem: IE("description"),
+          children: (0, SE.jsx)(yE.e, {
+            className: "CreatorProductEditorInput CreatorProductEditorDescription",
+            useTextarea: !0,
+            defaultValue: pE.description,
+            maxLength: LE.e,
+            placeholderText: PE(`creatorMonetise:descriptionPlaceholder_${mE}`),
+            onValueChange: EE => {
+              cE({
+                description: EE
+              })
+            },
+            onBlur: () => {
+              ME("description")
+            }
+          })
+        }), (0, SE.jsx)(rE, {
+          kind: mE,
+          price: pE.price,
+          locked: TE,
+          problem: IE("price"),
+          onChange: EE => {
+            cE({
+              price: EE
+            })
+          },
+          onBlur: () => {
+            ME("price")
+          }
+        }), (0, SE.jsxs)(KE.d, {
+          label: PE("creatorMonetise:skuLabel"),
+          caption: JE ? PE("creatorMonetise:skuHint") : void 0,
+          problem: IE("sku"),
+          children: [JE && (0, SE.jsx)(yE.e, {
+            className: "CreatorProductEditorInput CreatorProductEditorSku",
+            domRef: oE,
+            defaultValue: pE.sku,
+            maxLength: LE.s,
+            placeholderText: "membership" === mE ? "vip" : "speed_boost",
+            autoCapitalize: "none",
+            autoCorrect: "off",
+            onValueChange: EE => {
+              eE(), cE({
+                sku: EE
+              })
+            },
+            onBlur: () => {
+              ME("sku")
+            }
+          }), !JE && (0, SE.jsx)("div", {
+            className: "CreatorProductEditorSkuText",
+            children: pE.sku
+          })]
+        }), CE && (0, SE.jsx)(KE.d, {
+          label: PE("creatorMonetise:codeLabel"),
+          children: (0, SE.jsx)(nE, {
+            kind: mE,
+            sku: pE.sku
+          })
+        })]
+      })
     }
 
-    function xR(kk, Rk) {
-      return tR(kk.similarGames.map((kk => {
-        var jk, Yk;
-        const Qk = null !== (jk = null === (Yk = HR.c[kk]) || void 0 === Yk ? void 0 : Yk.name) && void 0 !== jk ? jk : Rk(rk.c[kk].title);
-        return `<a href="${(0,FR.f)((0,FR.z)(kk))}">${(0,FR.f)(Qk)}</a>`
-      })))
+    function rE(EE) {
+      let {
+        kind: mE,
+        price: XE,
+        locked: uE,
+        problem: pE,
+        onChange: lE,
+        onBlur: UE
+      } = EE;
+      const {
+        t: DE
+      } = (0, OE.F)();
+      return (0, SE.jsx)(KE.d, {
+        label: DE(`creatorMonetise:priceLabel_${mE}`),
+        caption: DE(uE ? "creatorMonetise:membershipPriceLocked" : `creatorMonetise:priceHint_${mE}`, fE.h),
+        problem: pE,
+        children: (0, SE.jsxs)("div", {
+          className: "CreatorProductEditorPrice",
+          children: [(0, SE.jsx)(YE.b, {
+            kind: mE
+          }), uE && (0, SE.jsx)("div", {
+            className: "CreatorProductEditorPriceLocked",
+            children: XE
+          }), !uE && (0, SE.jsx)(yE.e, {
+            className: "CreatorProductEditorInput",
+            defaultValue: XE,
+            inputMode: "numeric",
+            maxLength: LE.p[mE].max.toLocaleString("en").length + 1,
+            ariaLabel: DE(`creatorMonetise:priceLabel_${mE}`),
+            onValueChange: lE,
+            onBlur: UE
+          })]
+        })
+      })
     }
-    async function JR(kk, Rk) {
-      const jk = (0, FR.E)(kk);
-      if (!jk) return null;
-      const rk = await (0, HR.f)(jk),
-        Yk = (0, HR.d)(rk),
-        Qk = rk.faq.map((kk => {
+    var ZE = XE(9858),
+      dE = XE(9664);
+
+    function aE(EE) {
+      let {
+        kind: mE,
+        game: XE,
+        product: pE,
+        assets: lE,
+        onSaved: UE,
+        close: DE
+      } = EE;
+      const {
+        t: qE
+      } = (0, OE.F)(), {
+        userContext: CE
+      } = (0, AE.d)(), IE = null === pE, [cE, LE] = (0, uE.useState)((() => null === pE ? (0, fE.v)(mE) : (0, fE.d)(pE))), [ME, PE] = (0, uE.useState)(new Set), [oE, JE] = (0, uE.useState)(!1), [TE, yE] = (0, uE.useState)(!1), [bE, HE] = (0, uE.useState)(!1), [hE, jE] = (0, uE.useState)(!1), [zE, QE] = (0, uE.useState)(null), iE = (0, fE.j)(mE, cE, IE ? XE.products : null), sE = Object.keys(iE).length > 0, RE = (0, fE.t)(pE, cE), KE = EE => {
+        QE(null), LE((mE => ({
+          ...mE,
+          ...EE
+        })))
+      }, gE = EE => {
+        UE(EE), DE()
+      }, WE = EE => {
+        jE(!0), QE(null), EE.then((EE => {
           let {
-            question: Rk,
-            answer: jk
-          } = kk;
-          return `<h3>${(0,FR.f)(Rk)}</h3><p>${(0,FR.f)(jk)}</p>`
-        })).join("");
-      return `<main style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"><article>${[`<header><h1>${(0,FR.f)(rk.name)}</h1><p>${(0,FR.f)(rk.description)}</p></header>`,ZR("section",Yk.whatIs,oR(rk.whatIs)),ZR("section",Yk.howToPlay,oR(rk.howToPlay)),ZR("section",Yk.features,XR(rk.features)),ZR("aside",Yk.tips,XR(rk.tips)),ZR("section",Yk.faq,Qk),ZR("nav",Yk.similarGames,xR(rk,Rk))].join("")}</article></main>`
+            product: mE,
+            problemKey: XE
+          } = EE;
+          null !== XE || null === mE ? (null !== mE && UE(mE), HE(!1), QE({
+            field: null,
+            key: null !== XE && void 0 !== XE ? XE : "creatorMonetise:saveFailed"
+          }), jE(!1)) : gE(mE)
+        }))
+      }, xE = null !== zE && null === zE.field && (0, SE.jsx)("div", {
+        className: "CreatorProductEditorAnswer",
+        children: qE(zE.key, fE.h)
+      }), NE = (0, SE.jsxs)(SE.Fragment, {
+        children: [xE, null !== pE && !TE && (0, SE.jsx)(ZE.e, {
+          product: pE,
+          disabled: hE,
+          asDeveloper: !1,
+          askStop: () => {
+            QE(null), HE(!0)
+          },
+          act: WE
+        })]
+      }), FE = `creatorMonetise:${IE?"add":"edit"}Title_${mE}`;
+      return bE && null !== pE ? (0, SE.jsx)(ZE.h, {
+        product: pE,
+        saving: hE,
+        answer: xE,
+        act: WE,
+        onKeep: () => {
+          HE(!1)
+        }
+      }) : (0, SE.jsxs)(eE.i, {
+        close: DE,
+        className: "CreatorProductEditor",
+        title: TE ? "creatorMonetise:iconTitle" : FE,
+        padStartsOn: "content",
+        confirm: TE ? void 0 : {
+          text: "creatorMonetise:sendForReview",
+          disabled: RE || hE,
+          loading: hE,
+          onClick: () => {
+            sE ? PE(new Set(Object.keys(iE))) : (jE(!0), QE(null), (0, dE.k)(CE, {
+              schematicId: XE.schematicId,
+              sku: cE.sku,
+              kind: mE,
+              listing: (0, fE.k)(cE),
+              ...null === pE ? {} : {
+                expectedVersion: pE.version
+              }
+            }).then((EE => {
+              if ("saved" !== EE.outcome) {
+                if ("conflict" === EE.outcome && null !== EE.product) {
+                  if (EE.product.kind === mE && (0, fE.t)(EE.product, cE)) return void gE(EE.product);
+                  UE(EE.product)
+                }
+                QE((0, fE.s)(EE, IE)), jE(!1)
+              } else gE(EE.product)
+            })).catch((EE => {
+              console.error("Failed to save a creator product", EE), QE({
+                field: null,
+                key: "creatorMonetise:saveFailed"
+              }), jE(!1)
+            })))
+          }
+        },
+        cancel: TE ? {
+          text: "general:back",
+          onClick: () => {
+            yE(!1)
+          }
+        } : {
+          text: "general:cancel",
+          onClick: DE
+        },
+        footer: NE,
+        children: [TE && (0, SE.jsx)(BE, {
+          picked: cE.icon,
+          assets: lE,
+          onPick: EE => {
+            KE({
+              icon: EE
+            }), yE(!1)
+          }
+        }), !TE && (0, SE.jsx)(kE, {
+          kind: mE,
+          product: pE,
+          form: cE,
+          assets: lE,
+          skuFollowsName: IE && !oE,
+          showCode: void 0 === iE.sku,
+          problemOf: EE => {
+            if ((null === zE || void 0 === zE ? void 0 : zE.field) === EE) return qE(zE.key, fE.h);
+            const mE = ME.has(EE) ? iE[EE] : void 0;
+            return void 0 === mE ? null : qE(mE, fE.h)
+          },
+          update: KE,
+          showProblem: EE => {
+            PE((mE => new Set([...mE, EE])))
+          },
+          onSkuTyped: () => {
+            JE(!0)
+          },
+          onPickIcon: () => {
+            yE(!0)
+          }
+        })]
+      })
     }
-    var NR = jk(2122),
-      vR = jk(794),
-      fR = jk(2113)
-  },
-  41995: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      c: () => Yk
-    });
-    var rk = jk(147);
+    var tE = XE(9888),
+      Em = XE(9855);
+    const mm = ["emptyStepAdd", "emptyStepReview", "emptyStepSell"];
 
-    function Yk(kk) {
-      var Rk, jk;
-      return null !== (Rk = null === (jk = (0, rk.m)(kk)) || void 0 === jk ? void 0 : jk.defaultListedVariation) && void 0 !== Rk ? Rk : kk
+    function Xm(EE) {
+      let {
+        kind: mE,
+        canEdit: XE,
+        pW: uE
+      } = EE;
+      const {
+        t: pE
+      } = (0, OE.F)();
+      return XE ? (0, SE.jsxs)(ME.e, {
+        level: 2,
+        surface: "card",
+        className: "CreatorProductEmpty",
+        children: [(0, SE.jsx)("ol", {
+          className: "CreatorProductEmptySteps",
+          children: mm.map(((EE, XE) => (0, SE.jsxs)("li", {
+            children: [(0, SE.jsx)("span", {
+              className: "CreatorProductEmptyStepNumber",
+              children: XE + 1
+            }), pE(`creatorMonetise:${EE}_${mE}`)]
+          }, EE)))
+        }), (0, SE.jsxs)(qE.o, {
+          className: "CreatorProductEmptyAdd",
+          onClick: uE,
+          children: [(0, SE.jsx)(lE.d, {
+            name: "plus"
+          }), pE(`creatorMonetise:addFirst_${mE}`)]
+        })]
+      }) : (0, SE.jsx)("div", {
+        className: "StudioMonetiseSectionNone",
+        children: pE(`creatorMonetise:none_${mE}`)
+      })
+    }
+
+    function um(EE) {
+      var mE;
+      let {
+        kind: XE,
+        game: pE,
+        assets: UE,
+        canEdit: DE,
+        isDeveloper: CE,
+        onProduct: IE
+      } = EE;
+      const {
+        t: cE
+      } = (0, OE.F)(), [eE, AE] = (0, uE.useState)(void 0), PE = (0, uE.useMemo)((() => (0, tE.g)(pE.products.filter((EE => EE.kind === XE)))), [pE.products, XE]), oE = PE.filter((EE => "approved" === EE.status || "pendingReview" === EE.status)).length >= LE.j[XE], JE = (0, uE.useCallback)((EE => {
+        AE(EE)
+      }), []), TE = (0, uE.useCallback)((() => {
+        AE(null)
+      }), []), yE = (0, uE.useCallback)((() => {
+        AE(void 0)
+      }), []), bE = void 0 === eE || null === eE ? null : null !== (mE = PE.find((EE => EE.sku === eE))) && void 0 !== mE ? mE : null;
+      return (0, SE.jsxs)(ME.e, {
+        level: 2,
+        surface: "panel",
+        as: "section",
+        className: "StudioMonetiseSection",
+        children: [(0, SE.jsxs)("div", {
+          className: "CreatorProductListHead",
+          children: [(0, SE.jsxs)("div", {
+            className: "CreatorProductListTitle",
+            children: [(0, SE.jsxs)("h2", {
+              className: "StudioMonetiseSectionTitle",
+              children: [(0, SE.jsx)(YE.b, {
+                kind: XE
+              }), cE(`creatorMonetise:${XE}sTitle`)]
+            }), 0 === PE.length && (0, SE.jsx)("p", {
+              className: "StudioMonetiseSectionIntro",
+              children: cE(`creatorMonetise:${XE}sBody`)
+            })]
+          }), DE && PE.length > 0 && (0, SE.jsxs)(qE.f, {
+            className: "CreatorProductListAdd",
+            disabled: oE,
+            onClick: TE,
+            children: [(0, SE.jsx)(lE.d, {
+              name: "plus"
+            }), cE(`creatorMonetise:add_${XE}`)]
+          })]
+        }), DE && oE && (0, SE.jsx)("div", {
+          className: "StudioMonetiseSectionNone",
+          children: cE(`creatorMonetise:full_${XE}`, {
+            count: LE.j[XE]
+          })
+        }), 0 === PE.length && (0, SE.jsx)(Xm, {
+          kind: XE,
+          canEdit: DE,
+          pW: TE
+        }), PE.length > 0 && (0, SE.jsx)("ul", {
+          className: "CreatorProductRows",
+          children: PE.map((EE => (0, SE.jsx)(Em.d, {
+            product: EE,
+            assets: UE,
+            isDeveloper: CE,
+            onEdit: DE ? JE : void 0,
+            onProduct: IE
+          }, EE.sku)))
+        }), void 0 !== eE && (null === eE || null !== bE) && (0, SE.jsx)(aE, {
+          kind: XE,
+          game: pE,
+          product: bE,
+          assets: UE,
+          onSaved: IE,
+          close: yE
+        })]
+      })
+    }
+    var Om = XE(4216),
+      pm = XE(9510);
+    const lm = [{
+      id: "gemsAvailable",
+      icon: (0, SE.jsx)(Om.g, {}),
+      lead: !0
+    }, {
+      id: "members",
+      icon: (0, SE.jsx)(lE.d, {
+        name: "user-group"
+      })
+    }, {
+      id: "coresDelegated",
+      icon: (0, SE.jsx)(Om.d, {})
+    }];
+
+    function Um(EE) {
+      let {
+        schematicId: mE,
+        hasApproved: XE
+      } = EE;
+      const {
+        t: uE
+      } = (0, OE.F)(), {
+        userContext: pE,
+        isUserContextUpdating: UE
+      } = (0, AE.d)(), DE = (0, pm.d)((async () => {
+        const EE = await (0, dE.e)(pE, mE);
+        if ("ok" !== EE.outcome) throw new Error(`Creator sales summary answered ${EE.outcome}`);
+        return EE.summary
+      }), [pE, mE], !UE, "Failed to load creator sales"), qE = "loaded" === DE.status && Object.values(DE.data).some((EE => EE > 0));
+      return XE || qE || "error" === DE.status ? (0, SE.jsxs)(ME.e, {
+        level: 2,
+        surface: "panel",
+        as: "section",
+        className: "StudioMonetiseSection StudioMonetiseSales",
+        children: [(0, SE.jsxs)("h2", {
+          className: "StudioMonetiseSectionTitle",
+          children: [(0, SE.jsx)(lE.d, {
+            name: "coins"
+          }), uE("creatorMonetise:salesTitle")]
+        }), (0, SE.jsx)("ul", {
+          className: "StudioMonetiseSalesStats",
+          children: lm.map((EE => {
+            let {
+              id: mE,
+              icon: XE,
+              lead: OE
+            } = EE;
+            return (0, SE.jsxs)(ME.e, {
+              level: 2,
+              surface: "card",
+              as: "li",
+              className: oE()("StudioMonetiseSalesStat", {
+                StudioMonetiseSalesStatLead: OE
+              }),
+              children: [(0, SE.jsxs)("span", {
+                className: "StudioMonetiseSalesStatLabel",
+                children: [XE, uE(`creatorMonetise:sales_${mE}`)]
+              }), (0, SE.jsx)("span", {
+                className: "StudioMonetiseSalesStatValue",
+                children: "loaded" === DE.status ? DE.data[mE].toLocaleString() : "\u2026"
+              }), OE && "loaded" === DE.status && DE.data.gemsPending > 0 && (0, SE.jsx)("span", {
+                className: "StudioMonetiseSalesStatMore",
+                children: uE("creatorMonetise:salesPending", {
+                  amount: DE.data.gemsPending.toLocaleString()
+                })
+              })]
+            }, mE)
+          }))
+        }), "error" === DE.status && (0, SE.jsx)("p", {
+          className: "StudioMonetiseSalesNote",
+          children: uE("creatorMonetise:salesFailed")
+        })]
+      }) : null
+    }
+    const Dm = [];
+
+    function qm() {
+      const {
+        t: EE
+      } = (0, OE.F)();
+      return (0, SE.jsxs)("div", {
+        className: "StudioGameMonetiseEnable",
+        children: [(0, SE.jsx)("p", {
+          children: EE("creatorMonetise:enableLine")
+        }), (0, SE.jsxs)(qE.o, {
+          to: CE.y.monetise,
+          children: [(0, SE.jsx)(lE.d, {
+            name: "sparkle"
+          }), EE("creatorMonetise:enableButton")]
+        })]
+      })
+    }
+
+    function Cm(EE) {
+      let {
+        schematicId: mE,
+        gameName: XE,
+        published: DE,
+        isOwner: qE,
+        isDeveloper: CE
+      } = EE;
+      const {
+        t: IE
+      } = (0, OE.F)(), {
+        state: cE,
+        onProduct: LE
+      } = (0, dE.n)(mE), ME = (0, pE.d)(), eE = "loaded" === cE.status ? cE.data.products : Dm, AE = (0, uE.useMemo)((() => ({
+        schematicId: mE,
+        name: XE,
+        published: DE,
+        products: eE
+      })), [mE, XE, DE, eE]);
+      if ("loading" === cE.status) return (0, SE.jsx)("div", {
+        className: "StudioPageLoader",
+        children: (0, SE.jsx)(UE.b, {})
+      });
+      if ("error" === cE.status) return (0, SE.jsx)("div", {
+        className: "StudioPageMessage",
+        children: IE("creatorMonetise:productsFailed")
+      });
+      const PE = eE.some((EE => "approved" === EE.status)),
+        oE = CE && !qE && eE.some((EE => (0, tE.f)(EE, !0)));
+      return (0, SE.jsxs)(SE.Fragment, {
+        children: [oE && (0, SE.jsx)("div", {
+          className: "StudioMonetiseDevNote SmallTextLight",
+          children: IE("creatorMonetise:devOnly")
+        }), PE && !DE && (0, SE.jsxs)("div", {
+          className: "StudioMonetiseNotice",
+          children: [(0, SE.jsx)(lE.d, {
+            name: "lock"
+          }), IE("creatorMonetise:gameUnpublished")]
+        }), (0, SE.jsx)(Um, {
+          schematicId: mE,
+          hasApproved: PE
+        }), (0, SE.jsx)(um, {
+          kind: "product",
+          game: AE,
+          assets: ME,
+          canEdit: qE,
+          isDeveloper: CE,
+          onProduct: LE
+        }), (0, SE.jsx)(um, {
+          kind: "membership",
+          game: AE,
+          assets: ME,
+          canEdit: qE,
+          isDeveloper: CE,
+          onProduct: LE
+        }), CE && !qE && (0, SE.jsx)(Im, {
+          ownerDbId: cE.data.ownerDbId
+        })]
+      })
+    }
+
+    function Im(EE) {
+      let {
+        ownerDbId: mE
+      } = EE;
+      const {
+        t: XE
+      } = (0, OE.F)();
+      return (0, SE.jsxs)(DE.LinkPreserveSearch, {
+        className: "StudioMonetiseLink StudioMonetiseArrowLink",
+        to: (0, wE.b)(mE),
+        children: [XE("creatorMonetise:creatorDashboard"), (0, SE.jsx)(lE.d, {
+          name: "arrow-right"
+        })]
+      })
+    }
+
+    function cm(EE) {
+      let {
+        isDeveloper: mE,
+        ...XE
+      } = EE;
+      const {
+        t: uE
+      } = (0, OE.F)(), pE = (0, cE.o)();
+      if ("loading" === pE.kind) return (0, SE.jsx)("div", {
+        className: "StudioPageLoader",
+        children: (0, SE.jsx)(UE.b, {})
+      });
+      if ("error" === pE.kind) return (0, SE.jsx)("div", {
+        className: "StudioPageMessage",
+        children: uE("creatorMonetise:failedToLoad")
+      });
+      const {
+        tab: lE
+      } = pE.status;
+      return (0, SE.jsxs)(SE.Fragment, {
+        children: ["monetiseManage" === lE && (0, SE.jsx)(Cm, {
+          ...XE,
+          isOwner: !0,
+          isDeveloper: mE
+        }), "monetiseRevoked" === lE && (0, SE.jsx)(IE.b, {
+          status: pE.status
+        }), "monetiseOnboarding" === lE && (0, SE.jsx)(qm, {}), null === lE && (0, SE.jsx)("div", {
+          className: "StudioPageMessage",
+          children: uE("creatorMonetise:notOpenYet")
+        })]
+      })
+    }
+
+    function Lm(EE) {
+      let {
+        isOwner: mE,
+        isDeveloper: XE,
+        ...uE
+      } = EE;
+      return (0, SE.jsxs)("div", {
+        className: "StudioMonetise StudioGameMonetise",
+        children: [mE && (0, SE.jsx)(cm, {
+          ...uE,
+          isDeveloper: XE
+        }), !mE && (0, SE.jsx)(Cm, {
+          ...uE,
+          isOwner: !1,
+          isDeveloper: XE
+        })]
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

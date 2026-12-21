@@ -1,58 +1,67 @@
 export const id = 214;
 export const ids = [214];
 export const modules = {
-  10274: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      CoolMathGamesSdkAdaptor: () => Qk
+  12604: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => lE
     });
-    var rk = jk(1796),
-      Yk = jk(1516);
-    class Qk extends rk.c {
-      constructor() {
-        super(), this.name = "coolmathgames", this.adBreakStartCallback = () => {
-          console.error("adBreakStartCallback not set")
-        }, this.adBreakCompleteCallback = () => {
-          console.error("adBreakCompleteCallback not set")
-        }, document.addEventListener("adBreakStart", this.doAdBreakStart.bind(this)), document.addEventListener("adBreakComplete", this.doAdBreakComplete.bind(this))
+    var uE = XE(12613),
+      OE = XE(756),
+      pE = XE(848);
+
+    function lE(EE) {
+      var mE, XE;
+      if ((0, OE.H)(EE)) return !0;
+      const lE = null !== (mE = null === (XE = pE.siteUsedData[pE.siteUsed]) || void 0 === XE ? void 0 : XE.adConfig.showRewardedAds) && void 0 !== mE && mE;
+      for (const OE in EE) {
+        const mE = EE[OE];
+        if (null !== mE && void 0 !== mE && mE.items)
+          for (const EE in mE.items)
+            if ((0, uE.m)(mE.items[EE], lE)) return !1
       }
-      doAdBreakStart() {
-        this.adBreakStartCallback();
-        const kk = document.getElementsByClassName("ads-popup");
-        for (const Rk of kk) Rk instanceof HTMLElement && (Rk.style.position = "fixed")
-      }
-      doAdBreakComplete() {
-        this.adBreakCompleteCallback()
-      }
-      static async setup() {
-        return await (0, Yk.b)("https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"), await (0, Yk.b)("https://www.coolmathgames.com/sites/default/files/cmg-ads.js"), new Qk
-      }
-      playVideoAd(kk, Rk) {
-        this.adBreakStartCallback = () => {
-          console.log("CoolMathGames adBreak Started"), window.adStartSoPause(null, {
-            preventMovement: !0
-          })
-        }, this.adBreakCompleteCallback = () => {
-          console.log("CoolMathGames adBreak Complete"), window.adCompleteSoResume(), kk()
-        }, window.hasOwnProperty("cmgAdBreak") && window.cmgAdBreak()
-      }
-      onGameplayStart() {
-        try {
-          window.parent.cmgGameEvent("start")
-        } catch {
-          console.log("Couldn't access cmgGameEvent on parent")
-        }
-      }
-      onGameplayStop() {}
-      onGameEntered() {
-        try {
-          window.parent.cmgGameEvent("start")
-        } catch {
-          console.log("Couldn't access cmgGameEvent on parent")
-        }
-      }
-      onGameExited() {}
+      return !0
     }
+  },
+  64337: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      getClientGameLeaderboardKey: () => uE.w,
+      getClientGameMapKey: () => uE.z,
+      shopIsEmpty: () => OE.e
+    });
+    var uE = XE(4274),
+      OE = XE(12604)
+  },
+  12613: (EE, mE, XE) => {
+    function uE(EE, mE) {
+      return !EE.hidden && (mE || !EE.isRewardedAd)
+    }
+
+    function OE(EE) {
+      return "object" === typeof EE ? EE.option : EE
+    }
+
+    function pE(EE, mE) {
+      var XE;
+      if ("dropdown" === (null === (XE = EE.userInput) || void 0 === XE ? void 0 : XE.type) && "object" === typeof EE.userInput.dropdownOptions[0]) {
+        for (const XE of EE.userInput.dropdownOptions)
+          if (OE(XE) === mE) return "object" === typeof XE ? XE.cost : EE.cost;
+        console.error("Didn't find matching option for dropdown item. Item:", EE, "input:", mE)
+      }
+      return EE.cost
+    }
+
+    function lE(EE, mE, XE) {
+      var uE;
+      const OE = null !== (uE = XE.excludedPlayers) && void 0 !== uE ? uE : [mE];
+      return EE.filter((EE => !OE.includes(EE)))
+    }
+    XE.d(mE, {
+      d: () => pE,
+      g: () => OE,
+      j: () => lE,
+      m: () => uE
+    })
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

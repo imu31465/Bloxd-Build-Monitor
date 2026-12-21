@@ -1,194 +1,703 @@
 export const id = 286;
 export const ids = [286];
 export const modules = {
-  38791: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      RENDERER_STORAGE_KEY: () => ck,
-      checkShaderPackPreset: () => Gk,
-      parseHarnessParams: () => Uk,
-      parseShaderPack: () => Lk,
-      sceneWithWorldParams: () => Bk
+  41607: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      default: () => lm
     });
-    const rk = 72e4,
-      Yk = {
-        dawn: 675,
-        sunrise: 697.5,
-        day: 0,
-        midday: 195,
-        afternoon: 195,
-        evening: 390,
-        sunset: 412.5,
-        dusk: 390,
-        night: 435,
-        midnight: 555
+    var uE = XE(86),
+      OE = XE(2059);
+    const pE = "newPlayerDeal",
+      lE = 36e5,
+      UE = [4, 12, 20, 20, 30];
+    const DE = 12 * lE;
+
+    function qE(EE) {
+      return EE - DE
+    }
+
+    function CE(EE, mE, XE) {
+      const uE = qE(XE);
+      return mE >= uE && mE < XE && (null === EE.lastShownAt || EE.lastShownAt < uE)
+    }
+
+    function IE(EE, mE) {
+      const {
+        arrival: XE,
+        now: uE,
+        endsAt: OE,
+        playedOnDevice: pE
+      } = mE;
+      return !(uE >= OE || !pE) && (!(!CE(EE, uE, OE) && 0 !== EE.shownCount && null !== EE.lastShownAt) || "open" === XE && uE - EE.lastShownAt >= (DE = EE.shownCount, UE[Math.min(Math.max(DE, 1), UE.length) - 1] * lE));
+      var DE
+    }
+    var cE = XE(452),
+      LE = XE(2018),
+      ME = XE(25),
+      eE = XE(2200),
+      AE = XE(2714),
+      PE = XE(4731),
+      oE = XE(4735),
+      JE = XE(2649),
+      TE = XE(1547),
+      yE = XE(1448);
+    var bE = XE(1850),
+      HE = XE(51),
+      hE = XE(1246),
+      jE = XE(3157),
+      zE = XE(4541),
+      QE = XE(1859),
+      SE = XE(4546),
+      iE = XE(3223),
+      sE = XE(1441),
+      RE = XE(6782),
+      BE = XE(4604),
+      fE = XE(4609),
+      KE = XE(1530),
+      gE = XE(1991),
+      WE = XE(1640),
+      xE = XE(5026),
+      NE = XE(38952),
+      FE = XE(4612),
+      wE = XE(38964),
+      GE = XE(1412);
+
+    function vE(EE) {
+      let {
+        shownView: mE,
+        close: XE,
+        shownAt: OE
+      } = EE;
+      const {
+        t: pE
+      } = (0, KE.F)(), lE = (0, BE.K)(), {
+        purchaseUnderWay: UE,
+        notice: DE,
+        needsLogin: qE,
+        buyPack: CE
+      } = (0, wE.c)("popup", (() => {
+        XE(!1)
+      })), IE = null === lE;
+      (0, uE.useEffect)((() => {
+        IE && XE(!1)
+      }), [IE, XE]);
+      const cE = null !== lE && void 0 !== lE ? lE : mE;
+      (0, wE.f)(cE, qE), (0, uE.useLayoutEffect)((() => {
+        OE.current = performance.now()
+      }), [OE]);
+      const LE = EE => {
+        (0, FE.j)(OE.current, performance.now()) || EE()
       };
-
-    function Qk(kk) {
-      if (null === kk) return null;
-      const Rk = kk.trim().toLowerCase();
-      if (Object.hasOwn(Yk, Rk)) return Yk[Rk];
-      const jk = Number(Rk);
-      if ("" === Rk || !Number.isFinite(jk)) throw new Error(`Expected skyTime= as seconds from the start of day or one of ${Object.keys(Yk).join(", ")}, got "${kk}"`);
-      const Qk = rk / 1e3;
-      return (jk % Qk + Qk) % Qk
-    }
-
-    function wk(kk) {
-      const Rk = kk.get("skyTimePerFrame");
-      if (null === Rk) return null;
-      const jk = Number(Rk);
-      if ("" === Rk || !Number.isFinite(jk) || jk <= 0) throw new Error(`Expected skyTimePerFrame= in seconds, above 0, got "${Rk}"`);
-      if (!kk.has("skyTime")) throw new Error("skyTimePerFrame= needs skyTime=, the time it starts from");
-      if (kk.has("sunDegreesPerFrame")) throw new Error("skyTimePerFrame= and sunDegreesPerFrame= both move the sky: use one");
-      return jk
-    }
-    var Tk = jk(5722);
-    const ck = "bloxdRenderer";
-
-    function yk(kk) {
-      return "babylon" !== kk
-    }
-
-    function Uk(kk) {
-      var Rk, jk, rk, Yk, Tk, Uk;
-      const Gk = new URLSearchParams(kk);
-      if (Gk.has("layers")) throw new Error("layers= is not supported: this build has no render-layer mask");
-      const Dk = Gk.get("renderer"),
-        bk = null !== Dk && void 0 !== Dk ? Dk : "babylon";
-      if ("babylon" !== bk && "lite" !== bk) throw new Error(`Unknown renderer "${bk}" - use babylon or lite`);
-      const Bk = null !== (Rk = Gk.get("backend")) && void 0 !== Rk ? Rk : yk(bk) ? "webgpu" : "webgl";
-      if ("webgl" !== Bk && "webgpu" !== Bk) throw new Error(`Unknown backend "${Bk}" - use webgl or webgpu`);
-      if (yk(bk) && "webgpu" !== Bk) throw new Error(`renderer=${bk} is WebGPU only: drop backend=${Bk} or use backend=webgpu`);
-      if ("babylon" === bk && "webgl" !== Bk) throw new Error(`Babylon draws only on WebGL: drop backend=${Bk}, or use renderer=lite for WebGPU`);
-      const qk = {};
-      for (const [Qk, wk] of Gk)
-        if (Qk.startsWith("ls.")) {
-          if (Qk.slice(3) === ck) throw new Error(`ls.${ck} is not allowed: use renderer=babylon|lite`);
-          try {
-            qk[Qk.slice(3)] = JSON.parse(wk)
-          } catch {
-            qk[Qk.slice(3)] = wk
+      return (0, GE.jsxs)("div", {
+        className: "NewPlayerDealPopup",
+        children: [(0, GE.jsx)(WE.b, {
+          children: pE("newPlayerDeal:title")
+        }), (0, GE.jsx)("div", {
+          className: "NewPlayerDealPopupSub",
+          children: pE("newPlayerDeal:samePrice")
+        }), (0, GE.jsx)(NE.b, {
+          className: "NewPlayerDealClockBig",
+          endsAt: cE.endsAt,
+          children: (0, GE.jsx)("span", {
+            className: "NewPlayerDealClockLimit",
+            children: pE("newPlayerDeal:limit")
+          })
+        }), (0, GE.jsx)(NE.f, {
+          view: cE,
+          needsLogin: qE,
+          busy: UE,
+          highlight: null,
+          lit: !0,
+          limitBelow: !1,
+          onBuy: EE => {
+            LE((() => {
+              CE(cE, EE)
+            }))
           }
-        } return {
-        OR: null !== (jk = Gk.get("OR")) && void 0 !== jk ? jk : "smoke",
-        backend: Bk,
-        renderer: bk,
-        width: Ik(Gk.get("w")),
-        height: Ik(Gk.get("h")),
-        oN: Sk(Gk.get("aa")),
-        freeRun: null !== (rk = Sk(Gk.get("freeRun"))) && void 0 !== rk && rk,
-        rigOverlay: null !== (Yk = Sk(Gk.get("rigOverlay"))) && void 0 !== Yk && Yk,
-        meshWorkers: null !== (Tk = Ik(Gk.get("meshWorkers"))) && void 0 !== Tk ? Tk : 1,
-        worldSeed: Gk.get("worldSeed"),
-        worldCenter: dk(Gk.get("worldCenter")),
-        worldDistance: lk(Gk.get("worldDistance")),
-        storageOverrides: qk,
-        ZC: Lk(Gk),
-        packSeconds: Ck(Gk, "packSeconds", bk),
-        packSecondsPerFrame: Ek(Gk, bk),
-        sunDegreesPerFrame: Ak(Gk.get("sunDegreesPerFrame")),
-        skyTime: Qk(Gk.get("skyTime")),
-        skyTimePerFrame: wk(Gk),
-        skyCellsBench: null !== (Uk = Sk(Gk.get("skyCellsBench"))) && void 0 !== Uk && Uk
+        }), (0, GE.jsx)(xE.e, {
+          notice: DE,
+          className: "SmallTextBold NewPlayerDealNotice",
+          boxed: !0
+        }), (0, GE.jsx)(gE.j, {
+          className: "NewPlayerDealNoThanks",
+          padDestructive: !0,
+          onClick: () => {
+            LE((() => {
+              XE(!0)
+            }))
+          },
+          children: pE("newPlayerDeal:noThanks")
+        })]
+      })
+    }
+
+    function nE(EE) {
+      let {
+        arm: mE,
+        children: XE
+      } = EE;
+      return (0, uE.useEffect)((() => {
+        (0, BE.D)(!0)
+      }), []), (0, BE.O)(mE, "popup"), XE
+    }
+
+    function VE(EE) {
+      let mE = null;
+      const XE = {
+        current: 1 / 0
+      };
+      let uE = () => {};
+      bE.NotificationProvider.showCustomPopup({
+        body: OE => (uE = OE, (0, GE.jsx)(nE, {
+          arm: EE.arm,
+          children: (0, GE.jsx)(vE, {
+            shownView: EE,
+            close: EE => {
+              mE ??= EE, OE()
+            },
+            shownAt: XE
+          })
+        })),
+        middleScreenPopupContainerClassName: "NewPlayerDealPopupContainer",
+        middleScreenPopupClassName: "NewPlayerDealPopupPanel",
+        dismiss: () => {
+          (0, FE.j)(XE.current, performance.now()) || uE()
+        },
+        unlockPointerKey: "NewPlayerDealPopup"
+      }).getResult().then((XE => {
+        (0, BE.D)(!1), !1 !== mE && "notificationTornDown" !== XE && (0, BE.y)("new_player_deal.close", (0, FE.e)(EE.arm, "popup"))
+      }))
+    }
+    const YE = 2500,
+      kE = 6e4;
+    const rE = 500,
+      ZE = 6e4;
+
+    function dE(EE) {
+      const mE = Date.now() + ZE;
+      return new Promise((XE => {
+        const uE = () => {
+          EE() ? (0, SE.h)() || bE.NotificationProvider.hasPopup() || (0, QE.l)() || (0, BE.q)() || (0, eE.y)() ? Date.now() > mE ? XE(!1) : setTimeout(uE, rE) : XE(!0) : XE(!1)
+        };
+        uE()
+      }))
+    }
+    const aE = "newPlayerDealPointerDeferred_";
+    let tE = !1,
+      Em = null;
+
+    function mm(EE, mE) {
+      var XE;
+      return (null === (XE = Em) || void 0 === XE ? void 0 : XE.accountId) === mE && Em.shownCount === EE.shownCount
+    }
+
+    function Xm(EE, mE, XE) {
+      return !!mm(mE, XE) && (Em = null, (0, BE.w)(XE), VE(EE), !0)
+    }
+    async function um(EE, mE, XE, uE) {
+      if (tE) return !1;
+      let OE;
+      tE = !0;
+      try {
+        OE = await async function(EE) {
+          const {
+            newPlayerDeal: mE,
+            counted: XE
+          } = await (0, yE.postJsonWithMetricsCookiesAndJsonResponse)(`${TE.clientSideServerUrls.indexUrl}/index/new-player-deal/shown`, {
+            shownCount: EE
+          }, {
+            retries: 1
+          });
+          return {
+            newPlayerDeal: mE,
+            counted: !0 === XE
+          }
+        }(mE.shownCount)
+      } catch (pE) {
+        return console.error("New player deal: counting a showing of its popup failed", pE), !1
+      } finally {
+        tE = !1
+      }
+      return (0, BE.E)(XE, OE.newPlayerDeal), OE.counted && null !== OE.newPlayerDeal && (Em = {
+        accountId: uE,
+        shownCount: OE.newPlayerDeal.shownCount
+      }, (0, jE.j)() && Xm(EE, OE.newPlayerDeal, uE)), !0
+    }
+    let Om = null;
+
+    function pm(EE, mE, XE, pE, lE) {
+      var UE;
+      const {
+        gameState: DE
+      } = (0, ME.m)(["gameState"]), LE = (0, jE.b)(DE, (0, OE.w)().pathname), {
+        pointing: eE
+      } = (0, zE.h)(), AE = (0, uE.useRef)(eE);
+      AE.current = eE;
+      const PE = (0, uE.useRef)(EE);
+      PE.current = EE;
+      const oE = (0, uE.useRef)(mE);
+      oE.current = mE;
+      const TE = (0, uE.useRef)(XE);
+      TE.current = XE;
+      const [yE, bE] = (0, uE.useState)(null), QE = (0, uE.useRef)(0), SE = (0, uE.useRef)(0), iE = (0, uE.useRef)(!1), sE = (0, uE.useCallback)((EE => {
+        "open" === function(EE) {
+          const mE = EE ? (0, hE.getVisitSessionId)() : (0, hE.peekVisitSessionId)(),
+            XE = null !== mE && mE === Om ? "return" : "open";
+          return Om = mE, XE
+        }(EE) && (iE.current = !0), QE.current++, bE({
+          seq: QE.current,
+          kind: iE.current ? "open" : "return"
+        })
+      }), []);
+      (0, uE.useEffect)((() => {
+        if (!LE) return void bE(null);
+        sE(!0);
+        const EE = () => {
+          "visible" === document.visibilityState && sE(!0)
+        };
+        return document.addEventListener("visibilitychange", EE), () => {
+          document.removeEventListener("visibilitychange", EE)
+        }
+      }), [LE, sE]);
+      const RE = null !== (UE = null === EE || void 0 === EE ? void 0 : EE.endsAt) && void 0 !== UE ? UE : null;
+      (0, uE.useEffect)((() => {
+        if (!LE || null === RE) return;
+        const EE = qE(RE) - Date.now();
+        if (EE <= 0 || EE > JE.b) return;
+        const mE = setTimeout((() => {
+          sE(!1)
+        }), EE);
+        return () => {
+          clearTimeout(mE)
+        }
+      }), [LE, RE, sE]);
+      const BE = null !== EE && null !== pE && null === lE;
+      (0, uE.useEffect)((() => {
+        if (null === yE || !BE || SE.current >= yE.seq) return;
+        const EE = () => QE.current === yE.seq && (0, jE.j)(),
+          mE = setTimeout((() => {
+            const mE = PE.current,
+              XE = oE.current;
+            if (null === mE || null === XE || !EE()) return;
+            SE.current = yE.seq;
+            const uE = Date.now(),
+              OE = mm(XE, pE);
+            if (!(OE || IE(XE, {
+                arrival: yE.kind,
+                now: uE,
+                endsAt: mE.endsAt,
+                playedOnDevice: HE.f.getItem(cE.mc) > 0
+              }))) return void(iE.current = !1);
+            const lE = CE(XE, uE, mE.endsAt);
+            dE(EE).then((async EE => {
+              const mE = PE.current;
+              EE && null !== mE && oE.current === XE && (!AE.current || lE || function(EE, mE) {
+                return HE.f.getItem(aE + EE) === mE
+              }(pE, XE.shownCount) ? OE ? Xm(mE, XE, pE) && (iE.current = !1) : await um(mE, XE, TE.current, pE) && (iE.current = !1) : function(EE, mE) {
+                HE.f.setItem(aE + EE, mE)
+              }(pE, XE.shownCount))
+            }))
+          }), YE);
+        return () => {
+          clearTimeout(mE)
+        }
+      }), [yE, BE, pE])
+    }
+
+    function lm() {
+      const {
+        userContext: EE
+      } = (0, sE.d)(), mE = (0, AE.usePurchasesAllowed)(), [XE, OE] = (0, uE.useState)(fE.k);
+      (0, uE.useEffect)((() => (OE((0, fE.k)()), (0, fE.n)(OE))), []);
+      const lE = (0, BE.e)(EE);
+      ! function(EE, mE, XE) {
+        const [OE, lE] = (0, uE.useState)(0);
+        (0, uE.useEffect)((() => {
+          if (!mE || null === EE) return;
+          if (null !== XE) return void(0, BE.z)(EE, (0, fE.f)());
+          if (null !== (0, BE.i)(EE)) return;
+          let uE, OE = !1;
+          return (0, oE.getBillingClient)().getOfferings(pE).then((mE => {
+            let {
+              offering: XE
+            } = mE;
+            (0, BE.z)(EE, null === XE ? [] : XE.packages.filter(PE.g))
+          }), (EE => {
+            console.error("New player deal: loading its prices failed", EE), OE || (uE = setTimeout((() => {
+              lE((EE => EE + 1))
+            }), kE))
+          })), () => {
+            OE = !0, clearTimeout(uE)
+          }
+        }), [EE, mE, XE, OE])
+      }(lE, null !== (0, BE.j)(EE) && (mE || null !== XE), XE);
+      const UE = (0, BE.K)();
+      return pm(UE, (0, BE.j)(EE), EE, lE, XE),
+        function() {
+          const {
+            userContext: EE
+          } = (0, sE.d)(), {
+            gameState: mE
+          } = (0, ME.m)(["gameState"]);
+          (0, uE.useEffect)((() => {
+            if ("landingPage" !== mE || !EE.isLoggedIn()) return;
+            const XE = (0, BE.g)(EE),
+              uE = (0, iE.x)((EE => XE.includes(EE.item)));
+            null !== uE && ((0, LE.reportAnalyticsClick)({
+              id: "store.login_resume",
+              value: uE.item
+            }), (0, iE.i)({
+              mode: "self",
+              source: "loginResume",
+              highlight: uE.item
+            }))
+          }), [EE, mE])
+        }(),
+        function(EE, mE, XE) {
+          const OE = (0, uE.useRef)(null);
+          (0, uE.useEffect)((() => {
+            if (null === XE || null === EE || null === mE || OE.current === XE) return;
+            OE.current = XE;
+            const uE = EE.packs[0].pack;
+            switch (XE.show) {
+              case "popup":
+                (0, BE.w)(mE), VE(EE);
+                break;
+              case "store":
+                (0, iE.i)({
+                  mode: "self",
+                  source: "newPlayerDeal"
+                });
+                break;
+              case "resume":
+                (0, iE.i)({
+                  mode: "self",
+                  source: "loginResume",
+                  highlight: uE.packageId
+                });
+                break;
+              case "bought":
+                (0, iE.i)({
+                  mode: "self",
+                  source: "newPlayerDeal"
+                }), (0, BE.u)(mE), (0, wE.b)(uE.gems);
+                break;
+              case "gift":
+                (0, iE.i)({
+                  mode: "gift",
+                  source: "newPlayerDeal",
+                  giftRecipientName: "Friend"
+                });
+                break;
+              case "notNew":
+                (0, RE.e)()
+            }
+          }), [XE, EE, mE])
+        }(UE, lE, XE), null
+    }
+  },
+  38952: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => eE,
+      f: () => PE
+    });
+    XE(38957);
+    var uE = XE(86),
+      OE = XE(1392),
+      pE = XE.n(OE),
+      lE = XE(1530),
+      UE = XE(1607),
+      DE = XE(1991),
+      qE = XE(4623),
+      CE = XE(1897),
+      IE = XE(4216),
+      cE = XE(4998),
+      LE = XE(3229),
+      ME = XE(1412);
+
+    function eE(EE) {
+      let {
+        endsAt: mE,
+        className: XE,
+        children: uE
+      } = EE;
+      return (0, ME.jsxs)(UE.e, {
+        level: 2,
+        as: "span",
+        className: pE()("NewPlayerDealClock", XE),
+        children: [(0, ME.jsx)(CE.d, {
+          name: "hourglass"
+        }), (0, ME.jsx)(qE.g, {
+          toTime: mE
+        }), uE]
+      })
+    }
+
+    function AE(EE) {
+      let {
+        offered: mE,
+        needsLogin: XE,
+        busy: uE,
+        highlight: OE,
+        lit: qE,
+        onBuy: CE
+      } = EE;
+      const {
+        t: eE
+      } = (0, lE.F)(), {
+        pack: AE
+      } = mE, PE = (0, cE.g)(mE.package), oE = eE("newPlayerDeal:split", {
+        usual: AE.usualGems.toLocaleString(),
+        bonus: (AE.gems - AE.usualGems).toLocaleString()
+      });
+      return (0, ME.jsxs)(UE.e, {
+        level: 2,
+        className: pE()("NewPlayerDealPack", {
+          NewPlayerDealPackHighlight: OE
+        }),
+        children: [(0, ME.jsxs)("div", {
+          className: "NewPlayerDealPackArt",
+          children: [qE && (0, ME.jsxs)("span", {
+            className: "NewPlayerDealPackLight",
+            "aria-hidden": !0,
+            children: [(0, ME.jsx)("span", {
+              className: "NewPlayerDealPackRays"
+            }), (0, ME.jsx)("i", {
+              className: "NewPlayerDealPackSparkle"
+            }), (0, ME.jsx)("i", {
+              className: "NewPlayerDealPackSparkle"
+            }), (0, ME.jsx)("i", {
+              className: "NewPlayerDealPackSparkle"
+            })]
+          }), (0, ME.jsx)("img", {
+            src: LE.b[mE.tier],
+            alt: "",
+            draggable: !1
+          }), (0, ME.jsx)(UE.e, {
+            level: 3,
+            as: "span",
+            className: "NewPlayerDealTag",
+            children: eE("newPlayerDeal:tag")
+          })]
+        }), (0, ME.jsxs)("div", {
+          className: "NewPlayerDealPackText",
+          children: [(0, ME.jsx)(IE.f, {
+            className: "NewPlayerDealPackAmount",
+            amount: AE.gems
+          }), qE && (0, ME.jsx)(UE.e, {
+            level: 2,
+            as: "span",
+            className: "NewPlayerDealSplit",
+            children: oE
+          }), !qE && (0, ME.jsx)("span", {
+            className: "NewPlayerDealSplit",
+            children: oE
+          })]
+        }), (0, ME.jsx)(DE.o, {
+          className: "NewPlayerDealBuy",
+          loading: uE,
+          onClick: CE,
+          ariaLabel: eE("newPlayerDeal:buyLabel", {
+            amount: AE.gems.toLocaleString(),
+            price: PE
+          }),
+          children: eE(XE ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
+            price: PE
+          })
+        })]
+      })
+    }
+
+    function PE(EE) {
+      let {
+        view: mE,
+        needsLogin: XE,
+        busy: OE,
+        highlight: DE,
+        lit: qE = !1,
+        limitBelow: CE = !0,
+        onBuy: IE
+      } = EE;
+      const {
+        t: cE
+      } = (0, lE.F)();
+      return (0, ME.jsxs)("div", {
+        className: pE()("NewPlayerDealPacks", mE.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
+        children: [mE.packs.map(((EE, mE) => (0, ME.jsxs)(uE.Fragment, {
+          children: [mE > 0 && (0, ME.jsx)("div", {
+            className: "NewPlayerDealDivider",
+            "aria-hidden": !0,
+            children: (0, ME.jsx)("i", {})
+          }), (0, ME.jsx)(AE, {
+            offered: EE,
+            needsLogin: XE,
+            busy: OE,
+            highlight: DE === EE.pack.packageId,
+            lit: qE,
+            onBuy: () => {
+              IE(EE)
+            }
+          })]
+        }, EE.pack.packageId))), CE && (0, ME.jsx)("div", {
+          className: "NewPlayerDealUnder",
+          children: (0, ME.jsx)(UE.e, {
+            level: 2,
+            as: "span",
+            className: "NewPlayerDealLimit",
+            children: cE("newPlayerDeal:limit")
+          })
+        })]
+      })
+    }
+  },
+  38964: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => QE,
+      c: () => iE,
+      f: () => zE
+    });
+    XE(38957);
+    var uE = XE(4711),
+      OE = XE(2018),
+      pE = XE(4699),
+      lE = XE(4763),
+      UE = XE(4838),
+      DE = XE(4820),
+      qE = XE(4735),
+      CE = XE(1530),
+      IE = XE(1850),
+      cE = XE(1441),
+      LE = XE(1991),
+      ME = XE(1897),
+      eE = XE(4216),
+      AE = XE(4636),
+      PE = XE(4772),
+      oE = XE(4604),
+      JE = XE(4609),
+      TE = XE(4612),
+      yE = XE(1412);
+    const bE = new UE.b(qE.getBillingClient, qE.addPurchaseRecordListener);
+
+    function HE(EE, mE) {
+      return (null === EE || !(0, oE.p)(EE)) && ((0, OE.reportAnalyticsClick)({
+        id: "store.purchase_done",
+        value: `self:${mE.pack.packageId}`
+      }), null !== EE && (0, oE.u)(EE), (0, PE.y)() || QE(mE.pack.gems), !0)
+    }
+    const hE = "newPlayerDeal";
+
+    function jE(EE, mE) {
+      const XE = EE.packs[mE];
+      return void 0 === XE ? null : {
+        pkg: XE.package,
+        hostInput: (0, DE.e)(hE, null)
       }
     }
 
-    function Ak(kk) {
-      if (null === kk) return null;
-      const Rk = Number(kk);
-      if ("" === kk || !Number.isFinite(Rk) || Rk <= 0 || Rk > 90) throw new Error(`Expected sunDegreesPerFrame= in degrees, above 0 and at most 90, got "${kk}"`);
-      return Rk
+    function zE(EE, mE) {
+      const XE = null === (0, JE.k)() && !mE;
+      (0, DE.h)(XE ? jE(EE, 0) : null), (0, DE.h)(XE ? jE(EE, 1) : null)
     }
 
-    function Ck(kk, Rk, jk) {
-      const rk = kk.get(Rk);
-      if (null === rk) return null;
-      if ("lite" !== jk) throw new Error(`${Rk}= needs renderer=lite: shader packs run on Lite only`);
-      const Yk = Number(rk);
-      if ("" === rk || !Number.isFinite(Yk) || Yk < 0) throw new Error(`Expected ${Rk}= in seconds, 0 or more, got "${rk}"`);
-      return Yk
+    function QE(EE) {
+      IE.NotificationProvider.showCustomPopup({
+        body: mE => (0, yE.jsx)(SE, {
+          gems: EE,
+          close: mE
+        }),
+        middleScreenPopupClassName: "NewPlayerDealAddedPopup",
+        disableExitButton: !0
+      })
     }
 
-    function Ek(kk, Rk) {
-      const jk = Ck(kk, "packSecondsPerFrame", Rk);
-      if (null !== jk && !kk.has("packSeconds")) throw new Error("packSecondsPerFrame= needs packSeconds=, the time it starts from");
-      return jk
+    function SE(EE) {
+      let {
+        gems: mE,
+        close: XE
+      } = EE;
+      const {
+        t: uE
+      } = (0, CE.F)();
+      return (0, yE.jsxs)("div", {
+        className: "NewPlayerDealAdded",
+        children: [(0, yE.jsxs)("div", {
+          className: "NewPlayerDealAddedHead",
+          children: [(0, yE.jsx)(ME.d, {
+            name: "circle-check"
+          }), (0, yE.jsx)(eE.f, {
+            amount: mE
+          }), (0, yE.jsx)("span", {
+            children: uE("newPlayerDeal:added")
+          })]
+        }), (0, yE.jsx)(LE.o, {
+          className: "NewPlayerDealAddedOk",
+          onClick: XE,
+          children: uE("general:ok")
+        })]
+      })
     }
 
-    function Gk(kk) {
-      if (!kk.has("shaderPackPreset")) return;
-      if (null === (0, Tk.x)(kk)) throw new Error(`Unknown shaderPackPreset "${kk.get("shaderPackPreset")}" - use ${Tk.b.join(", ")}`);
-      const Rk = (0, Tk.m)(kk);
-      if (void 0 !== Rk) throw new Error(`shaderPackPreset= runs its own pack: drop ${Rk}`)
-    }
-
-    function Lk(kk) {
-      var Rk;
-      const jk = kk.get("shaderPackUrl"),
-        rk = null !== (Rk = kk.get("shaderPackMode")) && void 0 !== Rk ? Rk : "strict";
-      if (null === jk) {
-        if (kk.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
-        return null
-      }
-      if ("lite" !== kk.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on Lite only");
-      if (! function(kk) {
-          return "strict" === kk || "allow" === kk
-        }(rk)) throw new Error(`Unknown shaderPackMode "${rk}" - use strict or allow`);
-      const Yk = (0, Tk.q)(kk);
-      if (void 0 !== Yk) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${Yk.trim()}`);
+    function iE(EE) {
+      let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
+      const {
+        userContext: XE
+      } = (0, cE.d)(), OE = (EE, XE) => {
+        mE(), (0, pE.e)(EE, XE, {
+          newPlayerDeal: !0
+        })
+      }, {
+        purchaseUnderWay: UE,
+        notice: DE,
+        buy: CE
+      } = (0, lE.d)(OE), IE = (0, qE.usePageBillingEligible)(XE), LE = (0, JE.k)(), ME = null === LE ? !IE : LE.guest && !XE.isLoggedIn();
       return {
-        url: jk,
-        mode: rk
-      }
-    }
-    const Dk = [2, 10],
-      bk = [2, 3];
-
-    function Bk(kk, Rk) {
-      var jk, rk, Yk, Qk;
-      const wk = Rk.worldDistance;
-      if (null !== wk) {
-        if ("worldgen" !== kk.uA.type) throw new Error(`worldDistance= needs a worldgen scene (groundTruth): ${kk.name}'s world is ${kk.uA.type}`);
-        const [Rk, jk] = wk, [rk, Yk] = Dk, [Qk, Tk] = bk;
-        if (Rk < rk || Rk > Yk || jk < Qk || jk > Tk) throw new Error(`worldDistance=${Rk},${jk} is outside the client's clamp (horizontal ${rk}-${Yk}, vertical ${Qk}-${Tk})`)
-      }
-      return "worldgen" !== kk.uA.type || null === Rk.worldSeed && null === Rk.worldCenter && null === wk ? kk : {
-        ...kk,
-        uA: {
-          ...kk.uA,
-          seed: null !== (jk = Rk.worldSeed) && void 0 !== jk ? jk : kk.uA.seed,
-          center: null !== (rk = Rk.worldCenter) && void 0 !== rk ? rk : kk.uA.center,
-          horizontalDistance: null !== (Yk = null === wk || void 0 === wk ? void 0 : wk[0]) && void 0 !== Yk ? Yk : kk.uA.horizontalDistance,
-          verticalDistance: null !== (Qk = null === wk || void 0 === wk ? void 0 : wk[1]) && void 0 !== Qk ? Qk : kk.uA.verticalDistance
+        purchaseUnderWay: UE,
+        notice: DE,
+        needsLogin: ME,
+        buyPack: function(mE, pE) {
+          (0, oE.y)("new_player_deal.buy", (0, TE.e)(mE.arm, EE, pE.pack.packageId)), null === LE ? CE(function(EE) {
+            return {
+              sku: EE.pack.packageId,
+              tier: EE.tier,
+              amount: EE.pack.gems,
+              bonusPercent: 0,
+              package: EE.package
+            }
+          }(pE), null, hE, {
+            followPending: !1
+          }).then((EE => {
+            ! function(EE, mE, XE) {
+              const OE = (0, oE.e)(mE);
+              switch (EE.kind) {
+                case "completed":
+                  HE(OE, XE);
+                  break;
+                case "pending":
+                case "blocked":
+                  bE.followForPage(EE.intentId, (() => {
+                    AE.premiumCurrencyWalletStore.refresh(), HE(OE, XE)
+                  }));
+                  break;
+                case "unknownPackage":
+                  (0, oE.E)(mE, null);
+                  break;
+                case "failed":
+                  EE.errorKey === uE.f.newPlayerDealUnavailable && (0, oE.E)(mE, null)
+              }
+            }(EE, XE, pE)
+          })) : ME ? OE(pE.pack.packageId, null) : HE((0, oE.e)(XE), pE) && (0, PE.y)() && (0, PE.E)({
+            amount: pE.pack.gems,
+            bonus: 0,
+            bonusTrack: null,
+            tier: pE.tier,
+            key: null,
+            heldInWallet: 0
+          })
         }
       }
     }
-
-    function Ik(kk) {
-      if (null === kk) return null;
-      const Rk = Number(kk);
-      if (!Number.isInteger(Rk) || Rk <= 0) throw new Error(`Expected a positive integer, got "${kk}"`);
-      return Rk
-    }
-
-    function dk(kk) {
-      if (null === kk) return null;
-      const Rk = kk.split(",").map(Number);
-      if (3 !== Rk.length || Rk.some((kk => !Number.isFinite(kk)))) throw new Error(`Expected x,y,z, got "${kk}"`);
-      return [Rk[0], Rk[1], Rk[2]]
-    }
-
-    function lk(kk) {
-      if (null === kk) return null;
-      const Rk = kk.split(",").map(Number);
-      if (2 !== Rk.length || Rk.some((kk => !Number.isInteger(kk) || kk <= 0))) throw new Error(`Expected worldDistance=horizontal,vertical in whole chunks, got "${kk}"`);
-      return [Rk[0], Rk[1]]
-    }
-
-    function Sk(kk) {
-      return null === kk || "" === kk ? null : "0" !== kk && "false" !== kk
-    }
-  }
+  },
+  38957: () => {}
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

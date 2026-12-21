@@ -4386,7 +4386,7 @@ html[data-app-covered] .WholeAppWrapper .GreenvilleNavMap .GreenvilleNavMapPlan 
     top: max(var(--hud-safe-top, var(--notchTop)) + calc(var(--InGameHeaderRowsHeight, 2.5rem) + .25rem) + 14rem + 44px + 1rem, var(--greenville-toasts-clearance, 0px))
   }
 
-  :where(.InGameUi:not(:has(.Chat.Chatting, .GreenvilleBackpackSpotlight)):has(.NotificationToasts-inGame>.NotificationToastContainer, .NotificationToasts-inGame>.PlayRequestTopBar, .UiRequests>.UiRequestContainer)) .GreenvilleTopBar {
+  :where(html:not(.ChatOpen) .InGameUi:not(:has(.GreenvilleBackpackSpotlight)):has(.NotificationToasts-inGame>.NotificationToastContainer, .NotificationToasts-inGame>.PlayRequestTopBar, .UiRequests>.UiRequestContainer)) .GreenvilleTopBar {
     z-index: 5
   }
 

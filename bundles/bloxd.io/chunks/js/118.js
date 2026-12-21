@@ -1,1728 +1,1301 @@
 export const id = 118;
 export const ids = [118];
 export const modules = {
-  7722: kk => {
-    function Rk(kk) {
-      return kk instanceof Map ? kk.clear = kk.delete = kk.set = function() {
-        throw new Error("map is read-only")
-      } : kk instanceof Set && (kk.add = kk.clear = kk.delete = function() {
-        throw new Error("set is read-only")
-      }), Object.freeze(kk), Object.getOwnPropertyNames(kk).forEach((jk => {
-        const rk = kk[jk],
-          Yk = typeof rk;
-        "object" !== Yk && "function" !== Yk || Object.isFrozen(rk) || Rk(rk)
-      })), kk
-    }
-    class jk {
-      constructor(kk) {
-        void 0 === kk.data && (kk.data = {}), this.data = kk.data, this.isMatchIgnored = !1
-      }
-      ignoreMatch() {
-        this.isMatchIgnored = !0
-      }
-    }
-
-    function rk(kk) {
-      return kk.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;")
-    }
-
-    function Yk(kk) {
-      const Rk = Object.create(null);
-      for (const Qk in kk) Rk[Qk] = kk[Qk];
-      for (var jk = arguments.length, rk = new Array(jk > 1 ? jk - 1 : 0), Yk = 1; Yk < jk; Yk++) rk[Yk - 1] = arguments[Yk];
-      return rk.forEach((function(kk) {
-        for (const jk in kk) Rk[jk] = kk[jk]
-      })), Rk
-    }
-    const Qk = kk => !!kk.scope;
-    class wk {
-      constructor(kk, Rk) {
-        this.buffer = "", this.classPrefix = Rk.classPrefix, kk.walk(this)
-      }
-      addText(kk) {
-        this.buffer += rk(kk)
-      }
-      openNode(kk) {
-        if (!Qk(kk)) return;
-        const Rk = ((kk, Rk) => {
-          let {
-            prefix: jk
-          } = Rk;
-          if (kk.startsWith("language:")) return kk.replace("language:", "language-");
-          if (kk.includes(".")) {
-            const Rk = kk.split(".");
-            return [`${jk}${Rk.shift()}`, ...Rk.map(((kk, Rk) => `${kk}${"_".repeat(Rk+1)}`))].join(" ")
-          }
-          return `${jk}${kk}`
-        })(kk.scope, {
-          prefix: this.classPrefix
-        });
-        this.span(Rk)
-      }
-      closeNode(kk) {
-        Qk(kk) && (this.buffer += "</span>")
-      }
-      value() {
-        return this.buffer
-      }
-      span(kk) {
-        this.buffer += `<span class="${kk}">`
-      }
-    }
-    const Tk = function() {
-      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      const Rk = {
-        children: []
-      };
-      return Object.assign(Rk, kk), Rk
-    };
-    class ck {
-      constructor() {
-        this.mI = Tk(), this.stack = [this.mI]
-      }
-      get top() {
-        return this.stack[this.stack.length - 1]
-      }
-      get root() {
-        return this.mI
-      }
-      add(kk) {
-        this.top.children.push(kk)
-      }
-      openNode(kk) {
-        const Rk = Tk({
-          scope: kk
-        });
-        this.add(Rk), this.stack.push(Rk)
-      }
-      closeNode() {
-        if (this.stack.length > 1) return this.stack.pop()
-      }
-      closeAllNodes() {
-        for (; this.closeNode(););
-      }
-      toJSON() {
-        return JSON.stringify(this.mI, null, 4)
-      }
-      walk(kk) {
-        return this.constructor._walk(kk, this.mI)
-      }
-      static _walk(kk, Rk) {
-        return "string" === typeof Rk ? kk.addText(Rk) : Rk.children && (kk.openNode(Rk), Rk.children.forEach((Rk => this._walk(kk, Rk))), kk.closeNode(Rk)), kk
-      }
-      static _collapse(kk) {
-        "string" !== typeof kk && kk.children && (kk.children.every((kk => "string" === typeof kk)) ? kk.children = [kk.children.join("")] : kk.children.forEach((kk => {
-          ck._collapse(kk)
-        })))
-      }
-    }
-    class yk extends ck {
-      constructor(kk) {
-        super(), this.options = kk
-      }
-      addText(kk) {
-        "" !== kk && this.add(kk)
-      }
-      startScope(kk) {
-        this.openNode(kk)
-      }
-      endScope() {
-        this.closeNode()
-      }
-      __addSublanguage(kk, Rk) {
-        const jk = kk.root;
-        Rk && (jk.scope = `language:${Rk}`), this.add(jk)
-      }
-      toHTML() {
-        return new wk(this, this.options).value()
-      }
-      finalize() {
-        return this.closeAllNodes(), !0
-      }
-    }
-
-    function Uk(kk) {
-      return kk ? "string" === typeof kk ? kk : kk.source : null
-    }
-
-    function Ak(kk) {
-      return Gk("(?=", kk, ")")
-    }
-
-    function Ck(kk) {
-      return Gk("(?:", kk, ")*")
-    }
-
-    function Ek(kk) {
-      return Gk("(?:", kk, ")?")
-    }
-
-    function Gk() {
-      for (var kk = arguments.length, Rk = new Array(kk), jk = 0; jk < kk; jk++) Rk[jk] = arguments[jk];
-      return Rk.map((kk => Uk(kk))).join("")
-    }
-
-    function Lk() {
-      for (var kk = arguments.length, Rk = new Array(kk), jk = 0; jk < kk; jk++) Rk[jk] = arguments[jk];
-      const rk = function(kk) {
-        const Rk = kk[kk.length - 1];
-        return "object" === typeof Rk && Rk.constructor === Object ? (kk.splice(kk.length - 1, 1), Rk) : {}
-      }(Rk);
-      return "(" + (rk.capture ? "" : "?:") + Rk.map((kk => Uk(kk))).join("|") + ")"
-    }
-
-    function Dk(kk) {
-      return new RegExp(kk.toString() + "|").exec("").length - 1
-    }
-    const bk = /\[(?:[^\\\]]|\\.)*\]|\(\??|\\([1-9][0-9]*)|\\./;
-
-    function Bk(kk, Rk) {
-      let {
-        joinWith: jk
-      } = Rk, rk = 0;
-      return kk.map((kk => {
-        rk += 1;
-        const Rk = rk;
-        let jk = Uk(kk),
-          Yk = "";
-        for (; jk.length > 0;) {
-          const kk = bk.exec(jk);
-          if (!kk) {
-            Yk += jk;
-            break
-          }
-          Yk += jk.substring(0, kk.index), jk = jk.substring(kk.index + kk[0].length), "\\" === kk[0][0] && kk[1] ? Yk += "\\" + String(Number(kk[1]) + Rk) : (Yk += kk[0], "(" === kk[0] && rk++)
-        }
-        return Yk
-      })).map((kk => `(${kk})`)).join(jk)
-    }
-    const Ik = "[a-zA-Z]\\w*",
-      dk = "[a-zA-Z_]\\w*",
-      lk = "\\b\\d+(\\.\\d+)?",
-      Sk = "(-?)(\\b0[xX][a-fA-F0-9]+|(\\b\\d+(\\.\\d*)?|\\.\\d+)([eE][-+]?\\d+)?)",
-      qk = "\\b(0b[01]+)",
-      nk = {
-        HA: "\\\\[\\s\\S]",
-        relevance: 0
-      },
-      Kk = {
-        scope: "string",
-        HA: "'",
-        end: "'",
-        illegal: "\\n",
-        contains: [nk]
-      },
-      ak = {
-        scope: "string",
-        HA: '"',
-        end: '"',
-        illegal: "\\n",
-        contains: [nk]
-      },
-      pk = function(kk, Rk) {
-        const jk = Yk({
-          scope: "comment",
-          HA: kk,
-          end: Rk,
-          contains: []
-        }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {});
-        jk.contains.push({
-          scope: "doctag",
-          HA: "[ ]*(?=(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):)",
-          end: /(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):/,
-          excludeBegin: !0,
-          relevance: 0
-        });
-        const rk = Lk("I", "a", "is", "so", "us", "to", "at", "if", "in", "it", "on", /[A-Za-z]+['](d|ve|re|ll|t|s|n)/, /[A-Za-z]+[-][a-z]+/, /[A-Za-z][a-z]{2,}/);
-        return jk.contains.push({
-          HA: Gk(/[ ]+/, "(", rk, /[.]?[:]?([.][ ]|[ ])/, "){3}")
-        }), jk
-      },
-      zk = pk("//", "$"),
-      Fk = pk("/\\*", "\\*/"),
-      Hk = pk("#", "$"),
-      Zk = {
-        scope: "number",
-        HA: lk,
-        relevance: 0
-      },
-      tk = {
-        scope: "number",
-        HA: Sk,
-        relevance: 0
-      },
-      Xk = {
-        scope: "number",
-        HA: qk,
-        relevance: 0
-      },
-      xk = {
-        scope: "regexp",
-        HA: /\/(?=[^/\n]*\/)/,
-        end: /\/[gimuy]*/,
-        contains: [nk, {
-          HA: /\[/,
-          end: /\]/,
-          relevance: 0,
-          contains: [nk]
-        }]
-      },
-      Jk = {
-        scope: "title",
-        HA: Ik,
-        relevance: 0
-      },
-      Nk = {
-        scope: "title",
-        HA: dk,
-        relevance: 0
-      },
-      vk = {
-        HA: "\\.\\s*" + dk,
-        relevance: 0
-      };
-    var fk = Object.freeze({
-      __proto__: null,
-      APOS_STRING_MODE: Kk,
-      BACKSLASH_ESCAPE: nk,
-      BINARY_NUMBER_MODE: Xk,
-      BINARY_NUMBER_RE: qk,
-      COMMENT: pk,
-      C_BLOCK_COMMENT_MODE: Fk,
-      C_LINE_COMMENT_MODE: zk,
-      C_NUMBER_MODE: tk,
-      C_NUMBER_RE: Sk,
-      END_SAME_AS_BEGIN: function(kk) {
-        return Object.assign(kk, {
-          "on:begin": (kk, Rk) => {
-            Rk.data._beginMatch = kk[1]
-          },
-          "on:end": (kk, Rk) => {
-            Rk.data._beginMatch !== kk[1] && Rk.ignoreMatch()
-          }
-        })
-      },
-      HASH_COMMENT_MODE: Hk,
-      IDENT_RE: Ik,
-      MATCH_NOTHING_RE: /\b\B/,
-      METHOD_GUARD: vk,
-      NUMBER_MODE: Zk,
-      NUMBER_RE: lk,
-      PHRASAL_WORDS_MODE: {
-        HA: /\b(a|an|the|are|I'm|isn't|don't|doesn't|won't|but|just|should|pretty|simply|enough|gonna|going|wtf|so|such|will|you|your|they|like|more)\b/
-      },
-      QUOTE_STRING_MODE: ak,
-      REGEXP_MODE: xk,
-      RE_STARTERS_RE: "!|!=|!==|%|%=|&|&&|&=|\\*|\\*=|\\+|\\+=|,|-|-=|/=|/|:|;|<<|<<=|<=|<|===|==|=|>>>=|>>=|>=|>>>|>>|>|\\?|\\[|\\{|\\(|\\^|\\^=|\\||\\|=|\\|\\||~",
-      SHEBANG: function() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        const Rk = /^#![ ]*\//;
-        return kk.binary && (kk.HA = Gk(Rk, /.*\b/, kk.binary, /\b.*/)), Yk({
-          scope: "meta",
-          HA: Rk,
-          end: /$/,
-          relevance: 0,
-          "on:begin": (kk, Rk) => {
-            0 !== kk.index && Rk.ignoreMatch()
-          }
-        }, kk)
-      },
-      TITLE_MODE: Jk,
-      UNDERSCORE_IDENT_RE: dk,
-      UNDERSCORE_TITLE_MODE: Nk
+  7895: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => AE,
+      g: () => PE
     });
+    var uE = XE(1392),
+      OE = XE.n(uE),
+      pE = XE(86),
+      lE = XE(1530),
+      UE = XE(7900),
+      DE = XE(2599),
+      qE = XE(4247),
+      CE = XE(7904),
+      IE = XE(1412);
+    const cE = new WeakMap;
+    let LE = 0;
 
-    function ik(kk, Rk) {
-      "." === kk.input[kk.index - 1] && Rk.ignoreMatch()
+    function ME(EE) {
+      let mE = cE.get(EE);
+      return void 0 === mE && (mE = LE++, cE.set(EE, mE)), mE
     }
 
-    function Vk(kk, Rk) {
-      void 0 !== kk.className && (kk.scope = kk.className, delete kk.className)
+    function eE(EE) {
+      let {
+        piece: mE
+      } = EE;
+      return "space" === mE.kind ? (0, IE.jsx)(IE.Fragment, {
+        children: mE.text
+      }) : (0, IE.jsx)("span", {
+        className: "DialogueWord",
+        style: {
+          "--word-delay": `${mE.delayMs}ms`
+        },
+        children: (0, IE.jsx)(UE.c, {
+          text: "icon" === mE.kind ? `[[${mE.icon}]]` : mE.text
+        })
+      })
     }
 
-    function sk(kk, Rk) {
-      Rk && kk.beginKeywords && (kk.HA = "\\b(" + kk.beginKeywords.split(" ").join("|") + ")(?!\\.)(?=\\b|\\s)", kk.__beforeBegin = ik, kk.keywords = kk.keywords || kk.beginKeywords, delete kk.beginKeywords, void 0 === kk.relevance && (kk.relevance = 0))
+    function AE(EE) {
+      let {
+        display: mE
+      } = EE;
+      const {
+        selectedLanguage: XE
+      } = (0, lE.F)(), uE = (0, pE.useMemo)((() => (0, CE.d)((0, CE.f)(mE).plan.pieces)), [mE, XE.code]);
+      return (0, IE.jsxs)("div", {
+        className: OE()("Dialogue", {
+          DialogueAnimateIn: !1 !== mE.animateIn
+        }),
+        children: [mE.speakerName && (0, IE.jsx)(DE.c, {
+          text: mE.speakerName,
+          className: "DialogueSpeaker"
+        }), (0, IE.jsx)("p", {
+          className: "DialogueLine",
+          children: uE.map(((EE, mE) => 1 === EE.length && "space" === EE[0].kind ? EE[0].text : (0, IE.jsx)("span", {
+            className: "DialogueGlue",
+            children: EE.map(((EE, mE) => (0, IE.jsx)(eE, {
+              piece: EE
+            }, mE)))
+          }, mE)))
+        })]
+      })
+    }
+    const PE = (0, pE.memo)((function() {
+      const EE = (0, qE.l)("dialogue");
+      return (0, IE.jsx)("div", {
+        className: "DialogueAnchor",
+        "data-camera-keeper": "",
+        role: "status",
+        "aria-live": "polite",
+        "aria-atomic": "true",
+        children: EE && (0, IE.jsx)(AE, {
+          display: EE
+        }, ME(EE))
+      })
+    }))
+  },
+  7900: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => UE
+    });
+    var uE = XE(86),
+      OE = XE(452),
+      pE = XE(2778),
+      lE = XE(1412);
+
+    function UE(EE) {
+      let {
+        text: mE
+      } = EE;
+      const XE = [];
+      let UE = "";
+      return (0, OE.Jc)(mE).forEach(((EE, mE) => {
+        if ("string" === typeof EE || !(0, pE.f)(EE.icon)) return void(UE += "string" === typeof EE ? EE : EE.icon);
+        const OE = Math.max(0, UE.trimEnd().search(/\S{1,12}$/));
+        XE.push((0, lE.jsxs)(uE.Fragment, {
+          children: [UE.slice(0, OE), (0, lE.jsxs)("span", {
+            className: "InlineIconTextGlue",
+            children: [UE.slice(OE), (0, lE.jsx)("span", {
+              className: "InlineIconTextIcon",
+              role: "img",
+              "aria-label": EE.icon,
+              children: (0, lE.jsx)(pE.e, {
+                itemName: EE.icon,
+                amount: 0
+              })
+            })]
+          })]
+        }, mE)), UE = ""
+      })), XE.push(UE), (0, lE.jsx)(lE.Fragment, {
+        children: XE
+      })
+    }
+  },
+  7816: (EE, mE, XE) => {
+    XE.d(mE, {
+      h: () => oE,
+      e: () => PE
+    });
+    var uE = XE(86),
+      OE = XE(1979),
+      pE = XE(2599),
+      lE = XE(7819),
+      UE = XE(1412);
+    const DE = (0, uE.memo)((function(EE) {
+      let {
+        initialParameters: mE
+      } = EE;
+      const XE = (0, uE.useRef)(null),
+        OE = (0, uE.useRef)(null),
+        DE = (0, uE.useRef)(0),
+        qE = (0, uE.useRef)(null),
+        CE = mE.description,
+        IE = mE.ku,
+        {
+          scale: cE,
+          rotation: LE
+        } = null !== mE && void 0 !== mE ? mE : {},
+        ME = (0, lE.h)();
+      return (0, uE.useEffect)((() => {
+        const EE = ME.onFrame((() => {
+          const EE = ME.getState();
+          if (!EE.isActive || !XE.current || !OE.current) return;
+          const mE = EE.state;
+          if (XE.current.value = mE.progress, mE.clickCount > DE.current) {
+            DE.current = mE.clickCount;
+            const EE = OE.current;
+            EE.classList.add("pulse"), qE.current = setTimeout((() => {
+              EE.classList.remove("pulse")
+            }), 100)
+          }
+        }));
+        return () => {
+          clearTimeout(qE.current), EE()
+        }
+      }), [ME]), (0, UE.jsx)(UE.Fragment, {
+        children: (0, UE.jsxs)("div", {
+          className: "QTEProgressBarWrapper",
+          style: {
+            ...null !== cE && {
+              "--scale": cE
+            },
+            ...null !== LE && {
+              "--rotation": `${LE}deg`
+            }
+          },
+          children: [(0, UE.jsx)("progress", {
+            id: "catch",
+            max: 100,
+            className: "QTEProgressBar",
+            ref: XE
+          }), (0, UE.jsx)("span", {
+            className: "QTEProgressBarInteractionIndicator",
+            ref: OE,
+            children: (0, UE.jsx)(pE.c, {
+              text: [{
+                icon: IE
+              }]
+            })
+          }), (0, UE.jsx)("div", {
+            className: "QTEProgressBarDescription",
+            children: (0, UE.jsx)(pE.c, {
+              text: CE
+            })
+          })]
+        })
+      })
+    }));
+    var qE = XE(1392),
+      CE = XE.n(qE);
+    const IE = 2 * Math.PI * 90,
+      cE = (0, uE.memo)((function(EE) {
+        let {
+          initialParameters: mE
+        } = EE;
+        const XE = (0, uE.useRef)(null),
+          OE = (0, uE.useRef)(null),
+          DE = (0, uE.useRef)(null),
+          qE = mE.label,
+          cE = mE.icon,
+          LE = mE.du,
+          {
+            scale: ME,
+            rotation: eE,
+            au: AE
+          } = null !== mE && void 0 !== mE ? mE : {},
+          PE = (0, lE.h)();
+        return (0, uE.useEffect)((() => {
+          const EE = PE.onFrame((() => {
+            var EE, mE;
+            const uE = PE.getState();
+            if (!uE.isActive || !OE.current) return;
+            const pE = uE.state,
+              lE = null !== (EE = pE.timeRemaining) && void 0 !== EE ? EE : 0,
+              UE = null !== (mE = pE.Zu) && void 0 !== mE ? mE : 1,
+              qE = IE * (1 - lE / UE);
+            OE.current.style.strokeDashoffset = `${qE}`, XE.current && (XE.current.style.opacity = lE > 0 ? "1" : "0"), DE.current && LE && (DE.current.textContent = `${(lE/1e3).toFixed(1)}s`)
+          }));
+          return () => {
+            EE()
+          }
+        }), [PE, LE]), (0, UE.jsxs)("div", {
+          className: "QTETimedClick",
+          ref: XE,
+          style: {
+            ...null !== ME && {
+              "--scale": ME
+            },
+            ...null !== eE && {
+              "--rotation": `${eE}deg`
+            }
+          },
+          children: [(0, UE.jsxs)("div", {
+            className: "QTETimedClickCircleContainer",
+            children: [(0, UE.jsxs)("svg", {
+              className: "QTETimedClickCircularProgress",
+              viewBox: "0 0 200 200",
+              children: [(0, UE.jsx)("circle", {
+                className: "QTETimedClickProgressTrack",
+                cx: "100",
+                cy: "100",
+                r: 90,
+                fill: "none",
+                strokeWidth: "12"
+              }), (0, UE.jsx)("circle", {
+                className: "QTETimedClickProgressArc",
+                cx: "100",
+                cy: "100",
+                r: 90,
+                fill: "none",
+                strokeWidth: "12",
+                strokeLinecap: "square",
+                strokeDasharray: IE,
+                ref: OE
+              })]
+            }), (0, UE.jsx)("div", {
+              className: "QTETimedClickCenterContent",
+              children: (0, UE.jsx)(pE.c, {
+                text: [{
+                  icon: cE
+                }],
+                className: CE()("QTETimedClickInnerText", {
+                  QTETimedClickBreathe: AE
+                })
+              })
+            })]
+          }), (0, UE.jsxs)("div", {
+            className: "QTETimedClickRightTextContainer",
+            children: [(0, UE.jsx)(pE.c, {
+              text: qE,
+              className: "QTETimedClickLabelText"
+            }), LE && (0, UE.jsx)("span", {
+              className: "QTETimedClickTimeText",
+              ref: DE
+            })]
+          })]
+        })
+      })),
+      LE = (0, uE.memo)((function(EE) {
+        let {
+          initialParameters: mE
+        } = EE;
+        const XE = (0, uE.useRef)(null),
+          OE = (0, uE.useRef)(null),
+          DE = (0, uE.useRef)(null),
+          qE = (0, uE.useRef)(!1),
+          CE = mE.description,
+          IE = null === mE || void 0 === mE ? void 0 : mE.icon,
+          cE = (0, lE.h)();
+        return (0, uE.useEffect)((() => {
+          const EE = cE.onFrame((() => {
+            const EE = cE.getState();
+            if (!EE.isActive) return;
+            const mE = EE.state;
+            if (XE.current) {
+              const EE = 100 * (mE.catchZonePosition - mE.EO / 2);
+              XE.current.style.left = `${EE}%`, XE.current.style.width = 100 * mE.EO + "%", mE.isCatching !== qE.current && (qE.current = mE.isCatching, mE.isCatching ? XE.current.classList.add("catching") : XE.current.classList.remove("catching"))
+            }
+            OE.current && (OE.current.style.left = 100 * mE.moverPosition + "%"), DE.current && (DE.current.value = mE.progress)
+          }));
+          return () => {
+            EE()
+          }
+        }), [cE]), (0, UE.jsxs)("div", {
+          className: "QTEGravityBar",
+          children: [(0, UE.jsx)("div", {
+            className: "QTEGravityBarDescription",
+            children: (0, UE.jsx)(pE.c, {
+              text: CE
+            })
+          }), (0, UE.jsx)("progress", {
+            max: 100,
+            className: "QTEGravityBarProgress",
+            ref: DE
+          }), (0, UE.jsxs)("div", {
+            className: "QTEGravityBarTrack",
+            children: [(0, UE.jsx)("div", {
+              className: "QTEGravityBarCatchZone",
+              ref: XE
+            }), (0, UE.jsx)("div", {
+              className: "QTEGravityBarMover",
+              ref: OE,
+              children: (0, UE.jsx)("span", {
+                children: IE && (0, UE.jsx)(pE.c, {
+                  text: [{
+                    icon: IE,
+                    style: {
+                      fontSize: "4rem"
+                    }
+                  }]
+                })
+              })
+            })]
+          })]
+        })
+      }));
+    var ME = XE(756);
+    const eE = (0, uE.memo)((function(EE) {
+        let {
+          initialParameters: mE
+        } = EE;
+        const XE = (0, uE.useRef)(null),
+          OE = mE.label,
+          DE = mE.UO,
+          {
+            icon: qE,
+            scale: CE,
+            rotation: IE
+          } = null !== mE && void 0 !== mE ? mE : {},
+          cE = 100 * (.5 - DE / 2),
+          LE = 100 * DE,
+          eE = (0, lE.h)();
+        return (0, uE.useEffect)((() => {
+          const EE = eE.onFrame((() => {
+            const EE = eE.getState();
+            if (!EE.isActive || !XE.current) return;
+            const mE = EE.state;
+            XE.current.style.left = 100 * mE.markerPosition + "%"
+          }));
+          return () => {
+            EE()
+          }
+        }), [eE]), (0, UE.jsxs)("div", {
+          className: "QTEPrecisionBarWrapper",
+          style: {
+            ...!(0, ME.H)(CE) && {
+              "--scale": CE
+            },
+            ...!(0, ME.H)(IE) && {
+              "--rotation": `${IE}deg`
+            }
+          },
+          children: [qE && (0, UE.jsx)(pE.c, {
+            text: [{
+              icon: qE
+            }],
+            className: "QTEPrecisionBarIcon"
+          }), (0, UE.jsxs)("div", {
+            className: "QTEPrecisionBarTrack",
+            children: [(0, UE.jsx)("div", {
+              className: "QTEPrecisionBarSuccessZone",
+              style: {
+                left: `${cE}%`,
+                width: `${LE}%`
+              }
+            }), (0, UE.jsx)("div", {
+              className: "QTEPrecisionBarMarker",
+              ref: XE
+            })]
+          }), (0, UE.jsx)("div", {
+            className: "QTEPrecisionBarLabel",
+            children: (0, UE.jsx)(pE.c, {
+              text: OE
+            })
+          })]
+        })
+      })),
+      AE = (0, uE.memo)((function(EE) {
+        let {
+          initialParameters: mE
+        } = EE;
+        const XE = (0, uE.useRef)(null),
+          [OE, DE] = (0, uE.useState)((() => new Array(mE.qO).fill("pending"))),
+          [qE, CE] = (0, uE.useState)((() => {
+            const EE = mE.cO;
+            return (0, ME.H)(EE) || EE <= 0 ? [] : new Array(EE).fill("pending")
+          })),
+          IE = mE.label,
+          {
+            icon: cE
+          } = mE,
+          LE = (0, uE.useRef)(0),
+          eE = (0, uE.useRef)(0),
+          AE = (0, uE.useRef)([]),
+          PE = (0, lE.h)();
+        return (0, uE.useEffect)((() => {
+          const EE = PE.onFrame((() => {
+            const EE = PE.getState();
+            if (!EE.isActive || !XE.current) return;
+            const mE = EE.state,
+              uE = 30 + 60 * mE.outerCircleProgress;
+            if (XE.current.setAttribute("r", String(uE)), !0 === mE.lastClickResult && mE.successes > LE.current) {
+              XE.current.classList.remove("QTERhythmClickOuterCircle--miss"), XE.current.classList.add("QTERhythmClickOuterCircle--hit");
+              const EE = setTimeout((() => {
+                var EE;
+                null === (EE = XE.current) || void 0 === EE || EE.classList.remove("QTERhythmClickOuterCircle--hit")
+              }), 200);
+              AE.current.push(EE)
+            } else if (!1 === mE.lastClickResult && mE.misses > eE.current) {
+              XE.current.classList.remove("QTERhythmClickOuterCircle--hit"), XE.current.classList.add("QTERhythmClickOuterCircle--miss");
+              const EE = setTimeout((() => {
+                var EE;
+                null === (EE = XE.current) || void 0 === EE || EE.classList.remove("QTERhythmClickOuterCircle--miss")
+              }), 200);
+              AE.current.push(EE)
+            }
+            mE.successes === LE.current && mE.misses === eE.current || (LE.current = mE.successes, eE.current = mE.misses, DE((EE => {
+              const XE = [...EE];
+              for (let uE = 0; uE < mE.qO; uE++) XE[uE] = uE < mE.successes ? "success" : "pending";
+              return XE
+            })), CE((EE => {
+              if (0 === EE.length) return EE;
+              const XE = [...EE];
+              for (let uE = 0; uE < XE.length; uE++) XE[uE] = uE < mE.misses ? "miss" : "pending";
+              return XE
+            })))
+          }));
+          return () => {
+            EE();
+            for (const EE of AE.current) clearTimeout(EE);
+            AE.current = []
+          }
+        }), [PE]), (0, UE.jsxs)("div", {
+          className: "QTERhythmClickWrapper",
+          children: [(0, UE.jsx)("div", {
+            className: "QTERhythmClickProgress",
+            children: OE.map(((EE, mE) => (0, UE.jsx)("div", {
+              className: "QTERhythmClickDot" + ("success" === EE ? " QTERhythmClickDot--success" : " QTERhythmClickDot--pendingSuccess")
+            }, mE)))
+          }), (0, UE.jsxs)("div", {
+            className: "QTERhythmClickCircleContainer",
+            children: [(0, UE.jsxs)("svg", {
+              className: "QTERhythmClickSvg",
+              viewBox: "0 0 200 200",
+              children: [(0, UE.jsx)("circle", {
+                className: "QTERhythmClickInnerCircle",
+                cx: "100",
+                cy: "100",
+                r: 30
+              }), (0, UE.jsx)("circle", {
+                className: "QTERhythmClickOuterCircle",
+                cx: "100",
+                cy: "100",
+                r: 90,
+                ref: XE
+              })]
+            }), cE && (0, UE.jsx)("div", {
+              className: "QTERhythmClickCenterContent",
+              children: (0, UE.jsx)(pE.c, {
+                text: [{
+                  icon: cE
+                }],
+                className: "QTERhythmClickIcon"
+              })
+            })]
+          }), qE.length > 0 && (0, UE.jsx)("div", {
+            className: "QTERhythmClickProgress",
+            children: qE.map(((EE, mE) => (0, UE.jsx)("div", {
+              className: "QTERhythmClickDot" + ("miss" === EE ? " QTERhythmClickDot--miss" : " QTERhythmClickDot--pendingMiss")
+            }, mE)))
+          }), (0, UE.jsx)("div", {
+            className: "QTERhythmClickLabel",
+            children: (0, UE.jsx)(pE.c, {
+              text: IE
+            })
+          })]
+        })
+      }));
+
+    function PE(EE) {
+      let {
+        qte: mE
+      } = EE;
+      switch (mE.type) {
+        case "progressBar":
+          return (0, UE.jsx)(DE, {
+            initialParameters: mE.parameters
+          });
+        case "timedClick":
+          return (0, UE.jsx)(cE, {
+            initialParameters: mE.parameters
+          });
+        case "gravityBar":
+          return (0, UE.jsx)(LE, {
+            initialParameters: mE.parameters
+          });
+        case "precisionBar":
+          return (0, UE.jsx)(eE, {
+            initialParameters: mE.parameters
+          });
+        case "rhythmClick":
+          return (0, UE.jsx)(AE, {
+            initialParameters: mE.parameters
+          });
+        default:
+          return console.warn("Unknown QTE type"), null
+      }
+    }
+    const oE = (0, uE.memo)((function() {
+      const [EE, mE] = (0, uE.useState)({
+        type: null,
+        parameters: null,
+        state: null,
+        isActive: !1
+      });
+      return (0, OE.c)("qteStateUpdated", (EE => {
+        mE(EE)
+      })), EE.isActive && EE.type ? (0, UE.jsx)("div", {
+        className: "QTE",
+        "data-camera-keeper": "",
+        children: (0, UE.jsx)(PE, {
+          qte: EE
+        })
+      }) : null
+    }))
+  },
+  7819: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => UE,
+      h: () => DE
+    });
+    var uE = XE(86),
+      OE = XE(1661),
+      pE = XE(7828);
+    const lE = {
+        getState: () => pE.b.getCurrentState(),
+        onFrame: OE.V
+      },
+      UE = (0, uE.createContext)(lE);
+
+    function DE() {
+      return (0, uE.useContext)(UE)
+    }
+  },
+  7904: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => fE,
+      f: () => BE
+    });
+    var uE = XE(7912),
+      OE = XE(452);
+    const pE = 120,
+      lE = 260,
+      UE = 1.15,
+      DE = 1.2,
+      qE = 2,
+      CE = 1.08,
+      IE = .8,
+      cE = .95,
+      LE = 8,
+      ME = "[\"')\\]\u300d\u300f\uff09]*",
+      eE = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${ME}$`),
+      AE = new RegExp(`[?\uff1f]${ME}$`),
+      PE = new RegExp(`[!\uff01]${ME}$`),
+      oE = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+      JE = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+      TE = new RegExp(`[${JE}]`),
+      yE = new RegExp(`[${JE}]|[^${JE}]+`, "g"),
+      bE = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+
+    function HE(EE) {
+      let mE = 2166136261;
+      for (let XE = 0; XE < EE.length; XE++) mE ^= EE.charCodeAt(XE), mE = Math.imul(mE, 16777619);
+      return (mE >>> 0) / 4294967295 * 2 - 1
     }
 
-    function uk(kk, Rk) {
-      Array.isArray(kk.illegal) && (kk.illegal = Lk(...kk.illegal))
+    function hE(EE) {
+      var mE;
+      if (TE.test(EE)) return 1;
+      const XE = EE.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+        uE = XE.replace(/[^0-9]/g, "");
+      if (uE.length > 0 && !/\p{L}/u.test(XE)) return Math.min(uE.length, 4);
+      const OE = null !== (mE = XE.match(bE)) && void 0 !== mE ? mE : [];
+      if (0 === OE.length) {
+        var pE, lE;
+        const EE = null !== (pE = null === (lE = XE.match(/\p{L}/gu)) || void 0 === lE ? void 0 : lE.length) && void 0 !== pE ? pE : 0;
+        return 0 === EE ? 0 : Math.min(Math.max(1, Math.round(EE / 2.5)), LE)
+      }
+      const UE = XE.replace(/[^\p{L}]/gu, ""),
+        DE = OE.length > 1 && "e" === OE.at(-1) && UE.endsWith("e") && !UE.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(EE.replace(/[^\p{L}]/gu, ""));
+      return Math.min(OE.length - (DE ? 1 : 0), LE)
     }
 
-    function Pk(kk, Rk) {
-      if (kk.match) {
-        if (kk.HA || kk.end) throw new Error("begin & end are not supported with match");
-        kk.HA = kk.match, delete kk.match
+    function jE(EE) {
+      return EE.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+    }
+
+    function zE(EE) {
+      const mE = EE.replace(/[^\p{L}]/gu, "");
+      return mE.length >= 2 && mE === mE.toUpperCase() && mE !== mE.toLowerCase()
+    }
+
+    function QE(EE, mE) {
+      var XE;
+      const LE = mE && (0, uE.k)(mE),
+        ME = null !== (XE = null === LE || void 0 === LE ? void 0 : LE.syllableMs) && void 0 !== XE ? XE : uE.c,
+        JE = function(EE) {
+          const mE = [];
+          for (const uE of (0, OE.Jc)(EE))
+            if ("string" === typeof uE)
+              for (const EE of uE.split(/(\s+)/)) {
+                if ("" === EE) continue;
+                if (/^\s+$/.test(EE)) {
+                  mE.push({
+                    kind: "space",
+                    text: EE
+                  });
+                  continue
+                }
+                if (!TE.test(EE)) {
+                  mE.push({
+                    kind: "word",
+                    text: EE,
+                    delayMs: 0
+                  });
+                  continue
+                }
+                let uE = !0;
+                for (const OE of null !== (XE = EE.match(yE)) && void 0 !== XE ? XE : []) {
+                  var XE;
+                  const EE = mE.at(-1);
+                  uE || "word" !== (null === EE || void 0 === EE ? void 0 : EE.kind) || TE.test(OE) || /[\p{L}\p{N}]/u.test(OE) ? (uE || mE.push({
+                    kind: "space",
+                    text: "\u200b"
+                  }), mE.push({
+                    kind: "word",
+                    text: OE,
+                    delayMs: 0
+                  }), uE = !1) : EE.text += OE
+                }
+              } else mE.push({
+                kind: "icon",
+                text: uE.icon,
+                delayMs: 0
+              });
+          return mE
+        }(EE),
+        bE = [];
+      let QE = [];
+      for (const uE of JE) "space" !== uE.kind && (QE.push(uE), eE.test(uE.text) && (bE.push(QE), QE = []));
+      bE.push(QE);
+      const SE = [];
+      let iE = 0;
+      for (const uE of bE) {
+        var sE, RE;
+        const EE = null !== (sE = null === (RE = uE.at(-1)) || void 0 === RE ? void 0 : RE.text) && void 0 !== sE ? sE : "",
+          mE = AE.test(EE),
+          XE = PE.test(EE),
+          OE = uE.map((EE => "word" === EE.kind ? hE(EE.text) : 1)),
+          JE = OE.findLastIndex((EE => EE > 0));
+        for (const [AE, PE] of uE.entries()) {
+          const EE = "word" === PE.kind,
+            uE = OE[AE];
+          PE.delayMs = iE;
+          for (let OE = 0; LE && OE < uE; OE++) {
+            const {
+              intonation: pE
+            } = LE;
+            let lE = JE > 0 ? -pE.declineSemitones * (AE / JE) : 0;
+            lE += HE(`${jE(PE.text)}|${OE}`) * pE.variationSemitones;
+            const eE = Math.min(1, pE.variationSemitones);
+            let oE = LE.glideSemitones,
+              TE = 1;
+            XE && (lE += pE.exclaimLiftSemitones, TE *= UE), mE && AE === JE && (lE += pE.questionRiseSemitones * (uE > 1 ? .5 + .5 * OE / (uE - 1) : 1), OE === uE - 1 && (oE = Math.abs(oE) + pE.questionRiseSemitones / 2)), EE && zE(PE.text) && (lE += qE * eE, TE *= DE), uE > 1 && 0 === OE && (lE += IE * eE, TE *= CE), SE.push({
+              atMs: iE + OE * ME,
+              semitones: lE,
+              glideSemitones: oE,
+              durationMs: OE < uE - 1 ? Math.min(LE.durationMs, ME * cE) : LE.durationMs,
+              level: TE
+            })
+          }
+          iE += uE * ME + (eE.test(PE.text) ? lE : oE.test(PE.text) ? pE : 0)
+        }
+      }
+      return {
+        pieces: JE.map((EE => "space" === EE.kind ? EE : "icon" === EE.kind ? {
+          kind: "icon",
+          icon: EE.text,
+          delayMs: EE.delayMs
+        } : {
+          kind: "word",
+          text: EE.text,
+          delayMs: EE.delayMs
+        })),
+        blips: SE
+      }
+    }
+    var SE = XE(1530),
+      iE = XE(1580),
+      sE = XE(2633);
+
+    function RE(EE) {
+      if ("string" === typeof EE) return EE;
+      const mE = iE.c.get().getCurrentLanguageCode();
+      return (0, SE.s)(mE, EE.translationKey, (0, SE.r)(EE.params, sE.b.shown))
+    }
+
+    function BE(EE) {
+      const mE = void 0 === EE.voice ? null : (0, uE.o)(EE.voice),
+        XE = mE && (0, uE.k)(mE);
+      return {
+        plan: QE(RE(EE.line), XE),
+        synth: XE
       }
     }
 
-    function mk(kk, Rk) {
-      void 0 === kk.relevance && (kk.relevance = 1)
+    function fE(EE) {
+      const mE = [];
+      let XE = [];
+      for (const [OE, pE] of EE.entries()) {
+        var uE;
+        "space" === pE.kind && (" " !== pE.text || "icon" !== (null === (uE = EE[OE + 1]) || void 0 === uE ? void 0 : uE.kind)) ? (XE.length > 0 && mE.push(XE), mE.push([pE]), XE = []) : XE.push(pE)
+      }
+      return XE.length > 0 && mE.push(XE), mE
     }
-    const hk = (kk, Rk) => {
-        if (!kk.beforeMatch) return;
-        if (kk.starts) throw new Error("beforeMatch cannot be used with starts");
-        const jk = Object.assign({}, kk);
-        Object.keys(kk).forEach((Rk => {
-          delete kk[Rk]
-        })), kk.keywords = jk.keywords, kk.HA = Gk(jk.beforeMatch, Ak(jk.HA)), kk.starts = {
-          relevance: 0,
-          contains: [Object.assign(jk, {
-            endsParent: !0
-          })]
-        }, kk.relevance = 0, delete jk.beforeMatch
-      },
-      gk = ["of", "and", "for", "in", "not", "or", "if", "then", "parent", "list", "value"];
-
-    function ek(kk, Rk) {
-      let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "keyword";
-      const rk = Object.create(null);
-      return "string" === typeof kk ? Yk(jk, kk.split(" ")) : Array.isArray(kk) ? Yk(jk, kk) : Object.keys(kk).forEach((function(jk) {
-        Object.assign(rk, ek(kk[jk], Rk, jk))
-      })), rk;
-
-      function Yk(kk, jk) {
-        Rk && (jk = jk.map((kk => kk.toLowerCase()))), jk.forEach((function(Rk) {
-          const jk = Rk.split("|");
-          rk[jk[0]] = [kk, Wk(jk[0], jk[1])]
+  },
+  7828: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => TE,
+      f: () => PE
+    });
+    var uE = XE(1801),
+      OE = XE(33);
+    var pE = XE(460);
+    var lE = XE(756);
+    var UE = XE(4218),
+      DE = XE(7832),
+      qE = XE(7858),
+      CE = XE(7710);
+    class IE {
+      constructor(EE, mE, XE, uE, OE, pE) {
+        this.id = EE, this.type = mE, this.parameters = XE, this.tearDownNotification = uE, this.onDonePromise = OE, this.resolveRequest = pE
+      }
+    }
+    const cE = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
+    class LE {
+      constructor(EE, mE, XE, uE, OE, pE) {
+        this.id = EE, this.type = mE, this.parameters = XE, this.resolveRequest = uE, this.onDonePromise = OE, this.tearDownNotification = pE, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
+        const lE = PE[mE];
+        if (!lE) throw console.error(`No QTE implementation registered for type: ${mE}`), new Error(`No QTE implementation registered for type: ${mE}`);
+        this.implementation = new lE(XE, (EE => {
+          this.isCompleted = !0, this.resolveRequest(EE)
+        }), this.tearDownNotification), this.setupInputHandlers()
+      }
+      setupInputHandlers() {
+        this.mouseSub = OE.n.subscribe("QTEMouseState", (EE => {
+          let {
+            isDown: mE
+          } = EE;
+          this.isCompleted || this.implementation.handleMouseInput(mE)
+        })), this.stopInputActions = (0, qE.i)((EE => {
+          this.isCompleted || !cE.has(EE.action) && !(0, qE.f)(EE) || this.implementation.handleMouseInput(EE.down)
+        })), this.tickSub = OE.n.subscribe("noaTick", (EE => {
+          if (this.isCompleted) return;
+          const mE = EE / 1e3;
+          this.implementation.handleTick(mE)
+        })), this.stopShellTicks = (0, DE.x)((() => {
+          this.isCompleted || this.implementation.handleTick(UE.u / 1e3)
         }))
       }
-    }
-
-    function Wk(kk, Rk) {
-      return Rk ? Number(Rk) : function(kk) {
-        return gk.includes(kk.toLowerCase())
-      }(kk) ? 0 : 1
-    }
-    const Ok = {},
-      Mk = kk => {
-        console.error(kk)
-      },
-      kR = function(kk) {
-        for (var Rk = arguments.length, jk = new Array(Rk > 1 ? Rk - 1 : 0), rk = 1; rk < Rk; rk++) jk[rk - 1] = arguments[rk];
-        console.log(`WARN: ${kk}`, ...jk)
-      },
-      RR = (kk, Rk) => {
-        Ok[`${kk}/${Rk}`] || (console.log(`Deprecated as of ${kk}. ${Rk}`), Ok[`${kk}/${Rk}`] = !0)
-      },
-      jR = new Error;
-
-    function rR(kk, Rk, jk) {
-      let {
-        key: rk
-      } = jk, Yk = 0;
-      const Qk = kk[rk],
-        wk = {},
-        Tk = {};
-      for (let ck = 1; ck <= Rk.length; ck++) Tk[ck + Yk] = Qk[ck], wk[ck + Yk] = !0, Yk += Dk(Rk[ck - 1]);
-      kk[rk] = Tk, kk[rk]._emit = wk, kk[rk]._multi = !0
-    }
-
-    function YR(kk) {
-      ! function(kk) {
-        kk.scope && "object" === typeof kk.scope && null !== kk.scope && (kk.beginScope = kk.scope, delete kk.scope)
-      }(kk), "string" === typeof kk.beginScope && (kk.beginScope = {
-          _wrap: kk.beginScope
-        }), "string" === typeof kk.endScope && (kk.endScope = {
-          _wrap: kk.endScope
-        }),
-        function(kk) {
-          if (Array.isArray(kk.HA)) {
-            if (kk.skip || kk.excludeBegin || kk.returnBegin) throw Mk("skip, excludeBegin, returnBegin not compatible with beginScope: {}"), jR;
-            if ("object" !== typeof kk.beginScope || null === kk.beginScope) throw Mk("beginScope must be object"), jR;
-            rR(kk, kk.HA, {
-              key: "beginScope"
-            }), kk.HA = Bk(kk.HA, {
-              joinWith: ""
-            })
-          }
-        }(kk),
-        function(kk) {
-          if (Array.isArray(kk.end)) {
-            if (kk.skip || kk.excludeEnd || kk.returnEnd) throw Mk("skip, excludeEnd, returnEnd not compatible with endScope: {}"), jR;
-            if ("object" !== typeof kk.endScope || null === kk.endScope) throw Mk("endScope must be object"), jR;
-            rR(kk, kk.end, {
-              key: "endScope"
-            }), kk.end = Bk(kk.end, {
-              joinWith: ""
-            })
-          }
-        }(kk)
-    }
-
-    function QR(kk) {
-      function Rk(Rk, jk) {
-        return new RegExp(Uk(Rk), "m" + (kk.case_insensitive ? "i" : "") + (kk.unicodeRegex ? "u" : "") + (jk ? "g" : ""))
+      cleanup() {
+        var EE, mE;
+        this.mouseSub && (OE.n.unsubscribe(this.mouseSub), this.mouseSub = null), null === (EE = this.stopInputActions) || void 0 === EE || EE.call(this), this.stopInputActions = null, null === (mE = this.stopShellTicks) || void 0 === mE || mE.call(this), this.stopShellTicks = null, this.tickSub && (OE.n.unsubscribe(this.tickSub), this.tickSub = null)
       }
-      class jk {
-        constructor() {
-          this.matchIndexes = {}, this.regexes = [], this.matchAt = 1, this.position = 0
-        }
-        addRule(kk, Rk) {
-          Rk.position = this.position++, this.matchIndexes[this.matchAt] = Rk, this.regexes.push([Rk, kk]), this.matchAt += Dk(kk) + 1
-        }
-        compile() {
-          0 === this.regexes.length && (this.exec = () => null);
-          const kk = this.regexes.map((kk => kk[1]));
-          this.matcherRe = Rk(Bk(kk, {
-            joinWith: "|"
-          }), !0), this.lastIndex = 0
-        }
-        exec(kk) {
-          this.matcherRe.lastIndex = this.lastIndex;
-          const Rk = this.matcherRe.exec(kk);
-          if (!Rk) return null;
-          const jk = Rk.findIndex(((kk, Rk) => Rk > 0 && void 0 !== kk)),
-            rk = this.matchIndexes[jk];
-          return Rk.splice(0, jk), Object.assign(Rk, rk)
-        }
+      async waitUntilDone() {
+        await this.onDonePromise
       }
-      class rk {
-        constructor() {
-          this.rules = [], this.multiRegexes = [], this.count = 0, this.lastIndex = 0, this.regexIndex = 0
-        }
-        getMatcher(kk) {
-          if (this.multiRegexes[kk]) return this.multiRegexes[kk];
-          const Rk = new jk;
-          return this.rules.slice(kk).forEach((kk => {
-            let [jk, rk] = kk;
-            return Rk.addRule(jk, rk)
-          })), Rk.compile(), this.multiRegexes[kk] = Rk, Rk
-        }
-        resumingScanAtSamePosition() {
-          return 0 !== this.regexIndex
-        }
-        considerAll() {
-          this.regexIndex = 0
-        }
-        addRule(kk, Rk) {
-          this.rules.push([kk, Rk]), "HA" === Rk.type && this.count++
-        }
-        exec(kk) {
-          const Rk = this.getMatcher(this.regexIndex);
-          Rk.lastIndex = this.lastIndex;
-          let jk = Rk.exec(kk);
-          if (this.resumingScanAtSamePosition())
-            if (jk && jk.index === this.lastIndex);
-            else {
-              const Rk = this.getMatcher(0);
-              Rk.lastIndex = this.lastIndex + 1, jk = Rk.exec(kk)
-            } return jk && (this.regexIndex += jk.position + 1, this.regexIndex === this.count && this.considerAll()), jk
-        }
+      getState() {
+        return this.implementation.getState()
       }
-      if (kk.compilerExtensions || (kk.compilerExtensions = []), kk.contains && kk.contains.includes("self")) throw new Error("ERR: contains `self` is not supported at the top-level of a language.  See documentation.");
-      return kk.classNameAliases = Yk(kk.classNameAliases || {}),
-        function jk(Qk, wk) {
-          const Tk = Qk;
-          if (Qk.isCompiled) return Tk;
-          [Vk, Pk, YR, hk].forEach((kk => kk(Qk, wk))), kk.compilerExtensions.forEach((kk => kk(Qk, wk))), Qk.__beforeBegin = null, [sk, uk, mk].forEach((kk => kk(Qk, wk))), Qk.isCompiled = !0;
-          let ck = null;
-          return "object" === typeof Qk.keywords && Qk.keywords.$pattern && (Qk.keywords = Object.assign({}, Qk.keywords), ck = Qk.keywords.$pattern, delete Qk.keywords.$pattern), ck = ck || /\w+/, Qk.keywords && (Qk.keywords = ek(Qk.keywords, kk.case_insensitive)), Tk.keywordPatternRe = Rk(ck, !0), wk && (Qk.HA || (Qk.HA = /\B|\b/), Tk.beginRe = Rk(Tk.HA), Qk.end || Qk.endsWithParent || (Qk.end = /\B|\b/), Qk.end && (Tk.endRe = Rk(Tk.end)), Tk.terminatorEnd = Uk(Tk.end) || "", Qk.endsWithParent && wk.terminatorEnd && (Tk.terminatorEnd += (Qk.end ? "|" : "") + wk.terminatorEnd)), Qk.illegal && (Tk.illegalRe = Rk(Qk.illegal)), Qk.contains || (Qk.contains = []), Qk.contains = [].concat(...Qk.contains.map((function(kk) {
-            return function(kk) {
-              kk.variants && !kk.cachedVariants && (kk.cachedVariants = kk.variants.map((function(Rk) {
-                return Yk(kk, {
-                  variants: null
-                }, Rk)
-              })));
-              if (kk.cachedVariants) return kk.cachedVariants;
-              if (wR(kk)) return Yk(kk, {
-                starts: kk.starts ? Yk(kk.starts) : null
-              });
-              if (Object.isFrozen(kk)) return Yk(kk);
-              return kk
-            }("self" === kk ? Qk : kk)
-          }))), Qk.contains.forEach((function(kk) {
-            jk(kk, Tk)
-          })), Qk.starts && jk(Qk.starts, wk), Tk.matcher = function(kk) {
-            const Rk = new rk;
-            return kk.contains.forEach((kk => Rk.addRule(kk.HA, {
-              rule: kk,
-              type: "HA"
-            }))), kk.terminatorEnd && Rk.addRule(kk.terminatorEnd, {
-              type: "end"
-            }), kk.illegal && Rk.addRule(kk.illegal, {
-              type: "illegal"
-            }), Rk
-          }(Tk), Tk
-        }(kk)
-    }
-
-    function wR(kk) {
-      return !!kk && (kk.endsWithParent || wR(kk.starts))
-    }
-    class TR extends Error {
-      constructor(kk, Rk) {
-        super(kk), this.name = "HTMLInjectionError", this.html = Rk
+      tearDown() {
+        this.isCompleted = !0, this.cleanup(), this.implementation.tearDown()
       }
     }
-    const cR = rk,
-      yR = Yk,
-      UR = Symbol("nomatch"),
-      AR = function(kk) {
-        const rk = Object.create(null),
-          Yk = Object.create(null),
-          Qk = [];
-        let wk = !0;
-        const Tk = "Could not find the language '{}', did you forget to load/include a language module?",
-          ck = {
-            disableAutodetect: !0,
-            name: "Plain text",
-            contains: []
-          };
-        let Uk = {
-          ignoreUnescapedHTML: !1,
-          throwUnescapedHTML: !1,
-          noHighlightRe: /^(no-?highlight)$/i,
-          languageDetectRe: /\blang(?:uage)?-([\w-]+)\b/i,
-          classPrefix: "hljs-",
-          cssSelector: "pre code",
-          languages: null,
-          __emitter: yk
-        };
-
-        function Dk(kk) {
-          return Uk.noHighlightRe.test(kk)
+    const ME = new uE.c,
+      eE = new Map;
+    let AE = null;
+    const PE = {
+      progressBar: class {
+        constructor(EE, mE, XE) {
+          var uE, OE, pE, lE;
+          this.resolveRequest = mE, this.tearDownNotification = XE, this.progress = 0, this.nu = void 0, this.Vu = void 0, this.Yu = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
+          const UE = EE;
+          this.nu = null !== (uE = UE.nu) && void 0 !== uE ? uE : .075, this.Vu = null !== (OE = UE.Vu) && void 0 !== OE ? OE : 1, this.progress = null !== (pE = UE.vu) && void 0 !== pE ? pE : 30, this.Yu = null !== (lE = UE.Yu) && void 0 !== lE && lE, this.parameters = UE
         }
-
-        function bk(kk, Rk, jk) {
-          let rk = "",
-            Yk = "";
-          "object" === typeof Rk ? (rk = kk, jk = Rk.ignoreIllegals, Yk = Rk.language) : (RR("10.7.0", "highlight(lang, code, ...args) has been deprecated."), RR("10.7.0", "Please use highlight(code, options) instead.\nhttps://github.com/highlightjs/highlight.js/issues/2277"), Yk = kk, rk = Rk), void 0 === jk && (jk = !0);
-          const Qk = {
-            code: rk,
-            language: Yk
-          };
-          ak("before:highlight", Qk);
-          const wk = Qk.result ? Qk.result : Bk(Qk.language, Qk.code, jk);
-          return wk.code = Qk.code, ak("after:highlight", wk), wk
+        handleMouseInput(EE) {
+          EE && !this.isCompleted && (this.clickCount++, this.progress += this.Vu, this.progress >= 100 && this.complete(!0))
         }
-
-        function Bk(kk, Rk, Yk, Qk) {
-          const ck = Object.create(null);
-
-          function yk() {
-            if (!ak.keywords) return void zk.addText(Fk);
-            let kk = 0;
-            ak.keywordPatternRe.lastIndex = 0;
-            let Rk = ak.keywordPatternRe.exec(Fk),
-              jk = "";
-            for (; Rk;) {
-              jk += Fk.substring(kk, Rk.index);
-              const Yk = Sk.case_insensitive ? Rk[0].toLowerCase() : Rk[0],
-                Qk = (rk = Yk, ak.keywords[rk]);
-              if (Qk) {
-                const [kk, rk] = Qk;
-                if (zk.addText(jk), jk = "", ck[Yk] = (ck[Yk] || 0) + 1, ck[Yk] <= 7 && (Hk += rk), kk.startsWith("_")) jk += Rk[0];
-                else {
-                  const jk = Sk.classNameAliases[kk] || kk;
-                  Ck(Rk[0], jk)
-                }
-              } else jk += Rk[0];
-              kk = ak.keywordPatternRe.lastIndex, Rk = ak.keywordPatternRe.exec(Fk)
-            }
-            var rk;
-            jk += Fk.substring(kk), zk.addText(jk)
-          }
-
-          function Ak() {
-            null != ak.subLanguage ? function() {
-              if ("" === Fk) return;
-              let kk = null;
-              if ("string" === typeof ak.subLanguage) {
-                if (!rk[ak.subLanguage]) return void zk.addText(Fk);
-                kk = Bk(ak.subLanguage, Fk, !0, pk[ak.subLanguage]), pk[ak.subLanguage] = kk._top
-              } else kk = Ik(Fk, ak.subLanguage.length ? ak.subLanguage : null);
-              ak.relevance > 0 && (Hk += kk.relevance), zk.__addSublanguage(kk._emitter, kk.language)
-            }() : yk(), Fk = ""
-          }
-
-          function Ck(kk, Rk) {
-            "" !== kk && (zk.startScope(Rk), zk.addText(kk), zk.endScope())
-          }
-
-          function Ek(kk, Rk) {
-            let jk = 1;
-            const rk = Rk.length - 1;
-            for (; jk <= rk;) {
-              if (!kk._emit[jk]) {
-                jk++;
-                continue
-              }
-              const rk = Sk.classNameAliases[kk[jk]] || kk[jk],
-                Yk = Rk[jk];
-              rk ? Ck(Yk, rk) : (Fk = Yk, yk(), Fk = ""), jk++
-            }
-          }
-
-          function Gk(kk, Rk) {
-            return kk.scope && "string" === typeof kk.scope && zk.openNode(Sk.classNameAliases[kk.scope] || kk.scope), kk.beginScope && (kk.beginScope._wrap ? (Ck(Fk, Sk.classNameAliases[kk.beginScope._wrap] || kk.beginScope._wrap), Fk = "") : kk.beginScope._multi && (Ek(kk.beginScope, Rk), Fk = "")), ak = Object.create(kk, {
-              parent: {
-                value: ak
-              }
-            }), ak
-          }
-
-          function Lk(kk, Rk, rk) {
-            let Yk = function(kk, Rk) {
-              const jk = kk && kk.exec(Rk);
-              return jk && 0 === jk.index
-            }(kk.endRe, rk);
-            if (Yk) {
-              if (kk["on:end"]) {
-                const rk = new jk(kk);
-                kk["on:end"](Rk, rk), rk.isMatchIgnored && (Yk = !1)
-              }
-              if (Yk) {
-                for (; kk.endsParent && kk.parent;) kk = kk.parent;
-                return kk
-              }
-            }
-            if (kk.endsWithParent) return Lk(kk.parent, Rk, rk)
-          }
-
-          function Dk(kk) {
-            return 0 === ak.matcher.regexIndex ? (Fk += kk[0], 1) : (Xk = !0, 0)
-          }
-
-          function bk(kk) {
-            const jk = kk[0],
-              rk = Rk.substring(kk.index),
-              Yk = Lk(ak, kk, rk);
-            if (!Yk) return UR;
-            const Qk = ak;
-            ak.endScope && ak.endScope._wrap ? (Ak(), Ck(jk, ak.endScope._wrap)) : ak.endScope && ak.endScope._multi ? (Ak(), Ek(ak.endScope, kk)) : Qk.skip ? Fk += jk : (Qk.returnEnd || Qk.excludeEnd || (Fk += jk), Ak(), Qk.excludeEnd && (Fk = jk));
-            do {
-              ak.scope && zk.closeNode(), ak.skip || ak.subLanguage || (Hk += ak.relevance), ak = ak.parent
-            } while (ak !== Yk.parent);
-            return Yk.starts && Gk(Yk.starts, kk), Qk.returnEnd ? 0 : jk.length
-          }
-          let dk = {};
-
-          function lk(rk, Qk) {
-            const Tk = Qk && Qk[0];
-            if (Fk += rk, null == Tk) return Ak(), 0;
-            if ("HA" === dk.type && "end" === Qk.type && dk.index === Qk.index && "" === Tk) {
-              if (Fk += Rk.slice(Qk.index, Qk.index + 1), !wk) {
-                const Rk = new Error(`0 width match regex (${kk})`);
-                throw Rk.languageName = kk, Rk.badRule = dk.rule, Rk
-              }
-              return 1
-            }
-            if (dk = Qk, "HA" === Qk.type) return function(kk) {
-              const Rk = kk[0],
-                rk = kk.rule,
-                Yk = new jk(rk),
-                Qk = [rk.__beforeBegin, rk["on:begin"]];
-              for (const jk of Qk)
-                if (jk && (jk(kk, Yk), Yk.isMatchIgnored)) return Dk(Rk);
-              return rk.skip ? Fk += Rk : (rk.excludeBegin && (Fk += Rk), Ak(), rk.returnBegin || rk.excludeBegin || (Fk = Rk)), Gk(rk, kk), rk.returnBegin ? 0 : Rk.length
-            }(Qk);
-            if ("illegal" === Qk.type && !Yk) {
-              const kk = new Error('Illegal lexeme "' + Tk + '" for mode "' + (ak.scope || "<unnamed>") + '"');
-              throw kk.mode = ak, kk
-            }
-            if ("end" === Qk.type) {
-              const kk = bk(Qk);
-              if (kk !== UR) return kk
-            }
-            if ("illegal" === Qk.type && "" === Tk) return Fk += "\n", 1;
-            if (tk > 1e5 && tk > 3 * Qk.index) {
-              throw new Error("potential infinite loop, way more iterations than matches")
-            }
-            return Fk += Tk, Tk.length
-          }
-          const Sk = qk(kk);
-          if (!Sk) throw Mk(Tk.replace("{}", kk)), new Error('Unknown language: "' + kk + '"');
-          const nk = QR(Sk);
-          let Kk = "",
-            ak = Qk || nk;
-          const pk = {},
-            zk = new Uk.__emitter(Uk);
-          ! function() {
-            const kk = [];
-            for (let Rk = ak; Rk !== Sk; Rk = Rk.parent) Rk.scope && kk.unshift(Rk.scope);
-            kk.forEach((kk => zk.openNode(kk)))
-          }();
-          let Fk = "",
-            Hk = 0,
-            Zk = 0,
-            tk = 0,
-            Xk = !1;
-          try {
-            if (Sk.__emitTokens) Sk.__emitTokens(Rk, zk);
-            else {
-              for (ak.matcher.considerAll();;) {
-                tk++, Xk ? Xk = !1 : ak.matcher.considerAll(), ak.matcher.lastIndex = Zk;
-                const kk = ak.matcher.exec(Rk);
-                if (!kk) break;
-                const jk = lk(Rk.substring(Zk, kk.index), kk);
-                Zk = kk.index + jk
-              }
-              lk(Rk.substring(Zk))
-            }
-            return zk.finalize(), Kk = zk.toHTML(), {
-              language: kk,
-              value: Kk,
-              relevance: Hk,
-              illegal: !1,
-              _emitter: zk,
-              _top: ak
-            }
-          } catch (xk) {
-            if (xk.message && xk.message.includes("Illegal")) return {
-              language: kk,
-              value: cR(Rk),
-              illegal: !0,
-              relevance: 0,
-              _illegalBy: {
-                message: xk.message,
-                index: Zk,
-                context: Rk.slice(Zk - 100, Zk + 100),
-                mode: xk.mode,
-                resultSoFar: Kk
-              },
-              _emitter: zk
-            };
-            if (wk) return {
-              language: kk,
-              value: cR(Rk),
-              illegal: !1,
-              relevance: 0,
-              errorRaised: xk,
-              _emitter: zk,
-              _top: ak
-            };
-            throw xk
+        handleTick() {
+          if (!this.isCompleted)
+            if (this.progress -= this.nu, this.Yu && this.progress <= 0) this.complete(!1);
+            else if (this.progress <= 0) this.progress = 0;
+          else if (this.progress >= 100) return void this.complete(!0)
+        }
+        complete(EE) {
+          this.isCompleted = !0, this.resolveRequest(EE)
+        }
+        getState() {
+          return {
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              progress: this.progress,
+              clickCount: this.clickCount
+            },
+            isActive: !0
           }
         }
-
-        function Ik(kk, Rk) {
-          Rk = Rk || Uk.languages || Object.keys(rk);
-          const jk = function(kk) {
-              const Rk = {
-                value: cR(kk),
-                illegal: !1,
-                relevance: 0,
-                _top: ck,
-                _emitter: new Uk.__emitter(Uk)
-              };
-              return Rk._emitter.addText(kk), Rk
-            }(kk),
-            Yk = Rk.filter(qk).filter(Kk).map((Rk => Bk(Rk, kk, !1)));
-          Yk.unshift(jk);
-          const Qk = Yk.sort(((kk, Rk) => {
-              if (kk.relevance !== Rk.relevance) return Rk.relevance - kk.relevance;
-              if (kk.language && Rk.language) {
-                if (qk(kk.language).supersetOf === Rk.language) return 1;
-                if (qk(Rk.language).supersetOf === kk.language) return -1
-              }
-              return 0
-            })),
-            [wk, Tk] = Qk,
-            yk = wk;
-          return yk.secondBest = Tk, yk
+        tearDown() {
+          this.tearDownNotification()
         }
-
-        function dk(kk) {
-          let Rk = null;
-          const jk = function(kk) {
-            let Rk = kk.className + " ";
-            Rk += kk.parentNode ? kk.parentNode.className : "";
-            const jk = Uk.languageDetectRe.exec(Rk);
-            if (jk) {
-              const Rk = qk(jk[1]);
-              return Rk || (kR(Tk.replace("{}", jk[1])), kR("Falling back to no-highlight mode for this block.", kk)), Rk ? jk[1] : "no-highlight"
-            }
-            return Rk.split(/\s+/).find((kk => Dk(kk) || qk(kk)))
-          }(kk);
-          if (Dk(jk)) return;
-          if (ak("before:highlightElement", {
-              el: kk,
-              language: jk
-            }), kk.dataset.highlighted) return void console.log("Element previously highlighted. To highlight again, first unset `dataset.highlighted`.", kk);
-          if (kk.children.length > 0 && (Uk.ignoreUnescapedHTML || (console.warn("One of your code blocks includes unescaped HTML. This is a potentially serious security risk."), console.warn("https://github.com/highlightjs/highlight.js/wiki/security"), console.warn("The element with unescaped HTML:"), console.warn(kk)), Uk.throwUnescapedHTML)) {
-            throw new TR("One of your code blocks includes unescaped HTML.", kk.innerHTML)
-          }
-          Rk = kk;
-          const rk = Rk.textContent,
-            Qk = jk ? bk(rk, {
-              language: jk,
-              ignoreIllegals: !0
-            }) : Ik(rk);
-          kk.innerHTML = Qk.value, kk.dataset.highlighted = "yes",
-            function(kk, Rk, jk) {
-              const rk = Rk && Yk[Rk] || jk;
-              kk.classList.add("hljs"), kk.classList.add(`language-${rk}`)
-            }(kk, jk, Qk.language), kk.result = {
-              language: Qk.language,
-              re: Qk.relevance,
-              relevance: Qk.relevance
-            }, Qk.secondBest && (kk.secondBest = {
-              language: Qk.secondBest.language,
-              relevance: Qk.secondBest.relevance
-            }), ak("after:highlightElement", {
-              el: kk,
-              result: Qk,
-              text: rk
-            })
-        }
-        let lk = !1;
-
-        function Sk() {
-          if ("loading" === document.readyState) return lk || window.addEventListener("DOMContentLoaded", (function() {
-            Sk()
-          }), !1), void(lk = !0);
-          document.querySelectorAll(Uk.cssSelector).forEach(dk)
-        }
-
-        function qk(kk) {
-          return kk = (kk || "").toLowerCase(), rk[kk] || rk[Yk[kk]]
-        }
-
-        function nk(kk, Rk) {
-          let {
-            languageName: jk
-          } = Rk;
-          "string" === typeof kk && (kk = [kk]), kk.forEach((kk => {
-            Yk[kk.toLowerCase()] = jk
-          }))
-        }
-
-        function Kk(kk) {
-          const Rk = qk(kk);
-          return Rk && !Rk.disableAutodetect
-        }
-
-        function ak(kk, Rk) {
-          const jk = kk;
-          Qk.forEach((function(kk) {
-            kk[jk] && kk[jk](Rk)
-          }))
-        }
-        Object.assign(kk, {
-          highlight: bk,
-          highlightAuto: Ik,
-          highlightAll: Sk,
-          highlightElement: dk,
-          highlightBlock: function(kk) {
-            return RR("10.7.0", "highlightBlock will be removed entirely in v12.0"), RR("10.7.0", "Please use highlightElement now."), dk(kk)
-          },
-          configure: function(kk) {
-            Uk = yR(Uk, kk)
-          },
-          initHighlighting: () => {
-            Sk(), RR("10.6.0", "initHighlighting() deprecated.  Use highlightAll() now.")
-          },
-          initHighlightingOnLoad: function() {
-            Sk(), RR("10.6.0", "initHighlightingOnLoad() deprecated.  Use highlightAll() now.")
-          },
-          registerLanguage: function(Rk, jk) {
-            let Yk = null;
-            try {
-              Yk = jk(kk)
-            } catch (Qk) {
-              if (Mk("Language definition for '{}' could not be registered.".replace("{}", Rk)), !wk) throw Qk;
-              Mk(Qk), Yk = ck
-            }
-            Yk.name || (Yk.name = Rk), rk[Rk] = Yk, Yk.rawDefinition = jk.bind(null, kk), Yk.aliases && nk(Yk.aliases, {
-              languageName: Rk
-            })
-          },
-          unregisterLanguage: function(kk) {
-            delete rk[kk];
-            for (const Rk of Object.keys(Yk)) Yk[Rk] === kk && delete Yk[Rk]
-          },
-          listLanguages: function() {
-            return Object.keys(rk)
-          },
-          getLanguage: qk,
-          registerAliases: nk,
-          autoDetection: Kk,
-          inherit: yR,
-          addPlugin: function(kk) {
-            ! function(kk) {
-              kk["before:highlightBlock"] && !kk["before:highlightElement"] && (kk["before:highlightElement"] = Rk => {
-                kk["before:highlightBlock"](Object.assign({
-                  block: Rk.el
-                }, Rk))
-              }), kk["after:highlightBlock"] && !kk["after:highlightElement"] && (kk["after:highlightElement"] = Rk => {
-                kk["after:highlightBlock"](Object.assign({
-                  block: Rk.el
-                }, Rk))
-              })
-            }(kk), Qk.push(kk)
-          },
-          removePlugin: function(kk) {
-            const Rk = Qk.indexOf(kk); - 1 !== Rk && Qk.splice(Rk, 1)
-          }
-        }), kk.debugMode = function() {
-          wk = !1
-        }, kk.safeMode = function() {
-          wk = !0
-        }, kk.versionString = "11.11.1", kk.regex = {
-          concat: Gk,
-          lookahead: Ak,
-          either: Lk,
-          optional: Ek,
-          anyNumberOfTimes: Ck
-        };
-        for (const jk in fk) "object" === typeof fk[jk] && Rk(fk[jk]);
-        return Object.assign(kk, fk), kk
       },
-      CR = AR({});
-    CR.newInstance = () => AR({}), kk.exports = CR, CR.HighlightJS = CR, CR.default = CR
-  },
-  7720: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      c: () => rk
-    });
-    const rk = jk(7722)
-  },
-  7725: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      c: () => Ak
-    });
-    const rk = "[A-Za-z$_][0-9A-Za-z$_]*",
-      Yk = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
-      Qk = ["true", "false", "null", "undefined", "NaN", "Infinity"],
-      wk = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
-      Tk = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
-      ck = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
-      yk = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
-      Uk = [].concat(ck, wk, Tk);
-
-    function Ak(kk) {
-      const Rk = kk.regex,
-        jk = rk,
-        Ak = "<>",
-        Ck = "</>",
-        Ek = {
-          HA: /<[A-Za-z0-9\\._:-]+/,
-          end: /\/[A-Za-z0-9\\._:-]+>|\/>/,
-          isTrulyOpeningTag: (kk, Rk) => {
-            const jk = kk[0].length + kk.index,
-              rk = kk.input[jk];
-            if ("<" === rk || "," === rk) return void Rk.ignoreMatch();
-            let Yk;
-            ">" === rk && (((kk, Rk) => {
-              let {
-                after: jk
-              } = Rk;
-              const rk = "</" + kk[0].slice(1);
-              return -1 !== kk.input.indexOf(rk, jk)
-            })(kk, {
-              after: jk
-            }) || Rk.ignoreMatch());
-            const Qk = kk.input.substring(jk);
-            ((Yk = Qk.match(/^\s*=/)) || (Yk = Qk.match(/^\s+extends\s+/)) && 0 === Yk.index) && Rk.ignoreMatch()
+      timedClick: class {
+        constructor(EE, mE, XE) {
+          var uE;
+          this.resolveRequest = mE, this.tearDownNotification = XE, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = EE, this.timeWindowMs = null !== (uE = this.parameters.Zu) && void 0 !== uE ? uE : 3e3, this.startTime = Date.now()
+        }
+        handleMouseInput(EE) {
+          if (!EE || this.isCompleted) return;
+          Date.now() - this.startTime <= this.timeWindowMs && this.complete(!0)
+        }
+        handleTick() {
+          if (this.isCompleted) return;
+          Date.now() - this.startTime > this.timeWindowMs && this.complete(!1)
+        }
+        complete(EE) {
+          this.isCompleted = !0, this.resolveRequest(EE)
+        }
+        getState() {
+          const EE = Date.now() - this.startTime,
+            mE = Math.max(0, this.timeWindowMs - EE);
+          return {
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              timeRemaining: mE,
+              Zu: this.timeWindowMs
+            },
+            isActive: !0
           }
-        },
-        Gk = {
-          $pattern: rk,
-          keyword: Yk,
-          literal: Qk,
-          built_in: Uk,
-          "variable.language": yk
-        },
-        Lk = "[0-9](_?[0-9])*",
-        Dk = `\\.(${Lk})`,
-        bk = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
-        Bk = {
-          className: "number",
-          variants: [{
-            HA: `(\\b(${bk})((${Dk})|\\.)?|(${Dk}))[eE][+-]?(${Lk})\\b`
-          }, {
-            HA: `\\b(${bk})\\b((${Dk})\\b|\\.)?|(${Dk})\\b`
-          }, {
-            HA: "\\b(0|[1-9](_?[0-9])*)n\\b"
-          }, {
-            HA: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
-          }, {
-            HA: "\\b0[bB][0-1](_?[0-1])*n?\\b"
-          }, {
-            HA: "\\b0[oO][0-7](_?[0-7])*n?\\b"
-          }, {
-            HA: "\\b0[0-7]+n?\\b"
-          }],
-          relevance: 0
-        },
-        Ik = {
-          className: "subst",
-          HA: "\\$\\{",
-          end: "\\}",
-          keywords: Gk,
-          contains: []
-        },
-        dk = {
-          HA: ".?html`",
-          end: "",
-          starts: {
-            end: "`",
-            returnEnd: !1,
-            contains: [kk.BACKSLASH_ESCAPE, Ik],
-            subLanguage: "xml"
+        }
+        tearDown() {
+          this.tearDownNotification()
+        }
+      },
+      gravityBar: class {
+        constructor(EE, mE, XE) {
+          var uE;
+          this.resolveRequest = mE, this.tearDownNotification = XE, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
+          const OE = EE;
+          this.parameters = {
+            ...OE,
+            EO: pE.c.clamp(OE.EO, .05, 1)
+          }, this.progress = null !== (uE = OE.vu) && void 0 !== uE ? uE : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
+        }
+        handleMouseInput(EE) {
+          this.isMouseDown = EE
+        }
+        handleTick(EE) {
+          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(EE))
+        }
+        updateMover() {
+          this.ticksUntilDirectionChange--, (this.ticksUntilDirectionChange <= 0 || Math.abs(this.moverPosition - this.moverTarget) < .02) && this.pickNewMoverTarget();
+          const EE = Math.sign(this.moverTarget - this.moverPosition);
+          this.moverPosition += EE * this.parameters.mO * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
+        }
+        pickNewMoverTarget() {
+          this.moverTarget = Math.random(), this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
+        }
+        randomNumTicksUntilDirectionChange() {
+          const EE = pE.c.clamp(1 - .7 * this.parameters.XO, 0, 1.4);
+          return Math.floor(60 * EE + 40 * Math.random())
+        }
+        updateCatchZone() {
+          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.uO : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = pE.c.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
+          const EE = this.parameters.EO / 2,
+            mE = EE,
+            XE = 1 - EE;
+          this.catchZonePosition <= mE ? (this.catchZonePosition = mE, this.catchZoneVelocity = 0) : this.catchZonePosition >= XE && (this.catchZonePosition = XE, this.catchZoneVelocity = 0)
+        }
+        isMoverInCatchZone() {
+          const EE = this.parameters.EO / 2;
+          return this.moverPosition >= this.catchZonePosition - EE && this.moverPosition <= this.catchZonePosition + EE
+        }
+        updateProgress(EE) {
+          this.isMoverInCatchZone() ? this.progress += this.parameters.OO * EE : this.progress -= this.parameters.pO * EE, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.Yu && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
+        }
+        complete(EE) {
+          this.isCompleted = !0, this.resolveRequest(EE)
+        }
+        getState() {
+          return {
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              catchZonePosition: this.catchZonePosition,
+              EO: this.parameters.EO,
+              moverPosition: this.moverPosition,
+              progress: this.progress,
+              isCatching: this.isMoverInCatchZone()
+            },
+            isActive: !0
           }
-        },
-        lk = {
-          HA: ".?css`",
-          end: "",
-          starts: {
-            end: "`",
-            returnEnd: !1,
-            contains: [kk.BACKSLASH_ESCAPE, Ik],
-            subLanguage: "css"
-          }
-        },
-        Sk = {
-          HA: ".?gql`",
-          end: "",
-          starts: {
-            end: "`",
-            returnEnd: !1,
-            contains: [kk.BACKSLASH_ESCAPE, Ik],
-            subLanguage: "graphql"
-          }
-        },
-        qk = {
-          className: "string",
-          HA: "`",
-          end: "`",
-          contains: [kk.BACKSLASH_ESCAPE, Ik]
-        },
-        nk = {
-          className: "comment",
-          variants: [kk.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
-            relevance: 0,
-            contains: [{
-              HA: "(?=@[A-Za-z]+)",
-              relevance: 0,
-              contains: [{
-                className: "doctag",
-                HA: "@[A-Za-z]+"
-              }, {
-                className: "type",
-                HA: "\\{",
-                end: "\\}",
-                excludeEnd: !0,
-                excludeBegin: !0,
-                relevance: 0
-              }, {
-                className: "variable",
-                HA: jk + "(?=\\s*(-)|$)",
-                endsParent: !0,
-                relevance: 0
-              }, {
-                HA: /(?=[^\n])\s/,
-                relevance: 0
-              }]
-            }]
-          }), kk.C_BLOCK_COMMENT_MODE, kk.C_LINE_COMMENT_MODE]
-        },
-        Kk = [kk.APOS_STRING_MODE, kk.QUOTE_STRING_MODE, dk, lk, Sk, qk, {
-          match: /\$\d+/
-        }, Bk];
-      Ik.contains = Kk.concat({
-        HA: /\{/,
-        end: /\}/,
-        keywords: Gk,
-        contains: ["self"].concat(Kk)
-      });
-      const ak = [].concat(nk, Ik.contains),
-        pk = ak.concat([{
-          HA: /(\s*)\(/,
-          end: /\)/,
-          keywords: Gk,
-          contains: ["self"].concat(ak)
-        }]),
-        zk = {
-          className: "params",
-          HA: /(\s*)\(/,
-          end: /\)/,
-          excludeBegin: !0,
-          excludeEnd: !0,
-          keywords: Gk,
-          contains: pk
-        },
-        Fk = {
-          variants: [{
-            match: [/class/, /\s+/, jk, /\s+/, /extends/, /\s+/, Rk.concat(jk, "(", Rk.concat(/\./, jk), ")*")],
-            scope: {
-              1: "keyword",
-              3: "title.class",
-              5: "keyword",
-              7: "title.class.inherited"
-            }
-          }, {
-            match: [/class/, /\s+/, jk],
-            scope: {
-              1: "keyword",
-              3: "title.class"
-            }
-          }]
-        },
-        Hk = {
-          relevance: 0,
-          match: Rk.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
-          className: "title.class",
-          keywords: {
-            _: [...wk, ...Tk]
-          }
-        },
-        Zk = {
-          variants: [{
-            match: [/function/, /\s+/, jk, /(?=\s*\()/]
-          }, {
-            match: [/function/, /\s*(?=\()/]
-          }],
-          className: {
-            1: "keyword",
-            3: "title.function"
-          },
-          label: "func.def",
-          contains: [zk],
-          illegal: /%/
-        };
-      const tk = {
-        match: Rk.concat(/\b/, (Xk = [...ck, "super", "import"].map((kk => `${kk}\\s*\\(`)), Rk.concat("(?!", Xk.join("|"), ")")), jk, Rk.lookahead(/\s*\(/)),
-        className: "title.function",
-        relevance: 0
-      };
-      var Xk;
-      const xk = {
-          HA: Rk.concat(/\./, Rk.lookahead(Rk.concat(jk, /(?![0-9A-Za-z$_(])/))),
-          end: jk,
-          excludeBegin: !0,
-          keywords: "prototype",
-          className: "property",
-          relevance: 0
-        },
-        Jk = {
-          match: [/get|set/, /\s+/, jk, /(?=\()/],
-          className: {
-            1: "keyword",
-            3: "title.function"
-          },
-          contains: [{
-            HA: /\(\)/
-          }, zk]
-        },
-        Nk = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + kk.UNDERSCORE_IDENT_RE + ")\\s*=>",
-        vk = {
-          match: [/const|var|let/, /\s+/, jk, /\s*/, /=\s*/, /(async\s*)?/, Rk.lookahead(Nk)],
-          keywords: "async",
-          className: {
-            1: "keyword",
-            3: "title.function"
-          },
-          contains: [zk]
-        };
-      return {
-        name: "JavaScript",
-        aliases: ["js", "jsx", "mjs", "cjs"],
-        keywords: Gk,
-        exports: {
-          PARAMS_CONTAINS: pk,
-          CLASS_REFERENCE: Hk
-        },
-        illegal: /#(?![$_A-z])/,
-        contains: [kk.SHEBANG({
-          label: "shebang",
-          binary: "node",
-          relevance: 5
-        }), {
-          label: "use_strict",
-          className: "meta",
-          relevance: 10,
-          HA: /^\s*['"]use (strict|asm)['"]/
-        }, kk.APOS_STRING_MODE, kk.QUOTE_STRING_MODE, dk, lk, Sk, qk, nk, {
-          match: /\$\d+/
-        }, Bk, Hk, {
-          scope: "attr",
-          match: jk + Rk.lookahead(":"),
-          relevance: 0
-        }, vk, {
-          HA: "(" + kk.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
-          keywords: "return throw case",
-          relevance: 0,
-          contains: [nk, kk.REGEXP_MODE, {
-            className: "function",
-            HA: Nk,
-            returnBegin: !0,
-            end: "\\s*=>",
-            contains: [{
-              className: "params",
-              variants: [{
-                HA: kk.UNDERSCORE_IDENT_RE,
-                relevance: 0
-              }, {
-                className: null,
-                HA: /\(\s*\)/,
-                skip: !0
-              }, {
-                HA: /(\s*)\(/,
-                end: /\)/,
-                excludeBegin: !0,
-                excludeEnd: !0,
-                keywords: Gk,
-                contains: pk
-              }]
-            }]
-          }, {
-            HA: /,/,
-            relevance: 0
-          }, {
-            match: /\s+/,
-            relevance: 0
-          }, {
-            variants: [{
-              HA: Ak,
-              end: Ck
-            }, {
-              match: /<[A-Za-z0-9\\._:-]+\s*\/>/
-            }, {
-              HA: Ek.HA,
-              "on:begin": Ek.isTrulyOpeningTag,
-              end: Ek.end
+        }
+        tearDown() {
+          this.tearDownNotification()
+        }
+      },
+      precisionBar: class {
+        constructor(EE, mE, XE) {
+          var uE, OE, lE, UE, DE;
+          this.resolveRequest = mE, this.tearDownNotification = XE, this.startTime = void 0, this.speed = void 0, this.UO = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
+          const qE = EE;
+          this.parameters = {
+            ...qE,
+            speed: null !== (uE = qE.speed) && void 0 !== uE ? uE : .5,
+            UO: pE.c.clamp(qE.UO, .05, 1),
+            label: null !== (OE = qE.label) && void 0 !== OE ? OE : [{
+              str: "Click when the marker is within the green zone."
             }],
-            subLanguage: "xml",
-            contains: [{
-              HA: Ek.HA,
-              end: Ek.end,
-              skip: !0,
-              contains: ["self"]
-            }]
-          }]
-        }, Zk, {
-          beginKeywords: "while if switch catch for"
-        }, {
-          HA: "\\b(?!function)" + kk.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
-          returnBegin: !0,
-          label: "func.def",
-          contains: [zk, kk.inherit(kk.TITLE_MODE, {
-            HA: jk,
-            className: "title.function"
-          })]
-        }, {
-          match: /\.\.\./,
-          relevance: 0
-        }, xk, {
-          match: "\\$" + jk,
-          relevance: 0
-        }, {
-          match: [/\bconstructor(?=\s*\()/],
-          className: {
-            1: "title.function"
-          },
-          contains: [zk]
-        }, tk, {
-          relevance: 0,
-          match: /\b[A-Z][A-Z_0-9]+\b/,
-          className: "variable.constant"
-        }, Fk, Jk, {
-          match: /\$[(.]/
-        }]
+            icon: null !== (lE = qE.icon) && void 0 !== lE ? lE : null,
+            scale: null !== (UE = qE.scale) && void 0 !== UE ? UE : 1,
+            rotation: null !== (DE = qE.rotation) && void 0 !== DE ? DE : 0
+          }, this.speed = this.parameters.speed, this.UO = this.parameters.UO, this.startTime = Date.now()
+        }
+        handleMouseInput(EE) {
+          if (EE) {
+            this.updateMarkerPosition();
+            const EE = Math.abs(this.markerPosition - .5) <= this.UO / 2;
+            this.complete(EE)
+          }
+        }
+        handleTick() {
+          this.isCompleted || this.updateMarkerPosition()
+        }
+        updateMarkerPosition() {
+          const EE = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
+          this.markerPosition = EE <= .5 ? 2 * EE : 2 - 2 * EE
+        }
+        complete(EE) {
+          this.isCompleted = !0, this.resolveRequest(EE)
+        }
+        getState() {
+          return this.updateMarkerPosition(), {
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              markerPosition: this.markerPosition
+            },
+            isActive: !0
+          }
+        }
+        tearDown() {
+          this.tearDownNotification()
+        }
+      },
+      rhythmClick: class {
+        constructor(EE, mE, XE) {
+          this.resolveRequest = mE, this.tearDownNotification = XE, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = EE, this.shrinkStartTime = Date.now()
+        }
+        handleMouseInput(EE) {
+          if (!EE || this.isCompleted) return;
+          const mE = this.getOuterCircleProgress();
+          if (mE <= this.parameters.IO && mE >= -this.parameters.IO) {
+            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.qO) return void this.complete(!0)
+          } else this.handleMiss();
+          this.shrinkStartTime = Date.now()
+        }
+        handleMiss() {
+          this.misses++, this.lastClickResult = !1, !(0, lE.H)(this.parameters.cO) && this.misses > this.parameters.cO ? this.complete(!1) : this.shrinkStartTime = Date.now()
+        }
+        handleTick() {
+          if (this.isCompleted) return;
+          this.getOuterCircleProgress() < -this.parameters.IO && this.handleMiss()
+        }
+        getOuterCircleProgress() {
+          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.CO
+        }
+        complete(EE) {
+          this.isCompleted = !0, this.resolveRequest(EE)
+        }
+        getState() {
+          return {
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              outerCircleProgress: this.getOuterCircleProgress(),
+              successes: this.successes,
+              qO: this.parameters.qO,
+              misses: this.misses,
+              lastClickResult: this.lastClickResult
+            },
+            isActive: !0
+          }
+        }
+        tearDown() {
+          this.tearDownNotification()
+        }
+      }
+    };
+
+    function oE() {
+      (0, CE.j)(UE.A.Qte, AE ? UE.A.Qte : 0), AE ? OE.n.DI("qteStateUpdated", AE.getState()) : OE.n.DI("qteStateUpdated", {
+        type: null,
+        typeSpecificParameters: null,
+        isActive: !1
+      })
+    }
+    class JE {
+      constructor(EE, mE) {
+        this.resultPromise = EE, this.tearDownQTE = mE
+      }
+      static create(EE, mE, XE) {
+        const uE = Promise.race([EE, mE]);
+        return new JE(uE, XE)
+      }
+      async getResult() {
+        return await this.resultPromise
+      }
+    }
+    class TE {
+      static queueQTE(EE, mE, XE) {
+        let uE, OE;
+        const pE = new Promise((EE => {
+            uE = EE
+          })),
+          lE = new Promise((EE => {
+            OE = () => {
+              EE("qteTornDown")
+            }
+          })),
+          UE = Promise.race([pE, lE]).then((() => {})),
+          DE = new IE(EE, mE, XE, OE, UE, uE);
+        return eE.set(EE, DE), ME.enqueue(DE), AE || this.processNextQTE(), JE.create(pE, lE, OE)
+      }
+      static async processNextQTE() {
+        if (AE || ME.isEmpty()) return void(ME.isEmpty() && AE && (AE = null, oE()));
+        const EE = await ME.dequeue();
+        if (!eE.has(EE.id)) return void await this.processNextQTE();
+        eE.delete(EE.id);
+        const mE = new LE(EE.id, EE.type, EE.parameters, EE.resolveRequest, EE.onDonePromise, EE.tearDownNotification);
+        AE = mE, oE();
+        try {
+          await mE.waitUntilDone()
+        } catch (XE) {
+          console.error("Error while waiting for QTE to resolve:", XE.stack)
+        }
+        AE === mE && (AE.cleanup(), AE = null, oE()), await this.processNextQTE()
+      }
+      static cancelQTE(EE) {
+        if (AE && AE.id === EE) return AE.tearDown(), AE = null, oE(), void this.processNextQTE();
+        const mE = eE.get(EE);
+        mE && (eE.delete(EE), mE.tearDownNotification())
+      }
+      static getCurrentState() {
+        return AE ? AE.getState() : {
+          type: null,
+          parameters: null,
+          state: null,
+          isActive: !1
+        }
+      }
+      static reset() {
+        AE && (AE.tearDown(), AE = null), eE.forEach(((EE, mE) => {
+          this.cancelQTE(mE)
+        })), ME.emptyQueue(), eE.clear(), oE()
       }
     }
   },
-  7727: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      b: () => Ck
-    });
-    const rk = "[A-Za-z$_][0-9A-Za-z$_]*",
-      Yk = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
-      Qk = ["true", "false", "null", "undefined", "NaN", "Infinity"],
-      wk = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
-      Tk = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
-      ck = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
-      yk = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
-      Uk = [].concat(ck, wk, Tk);
-
-    function Ak(kk) {
-      const Rk = kk.regex,
-        jk = rk,
-        Ak = "<>",
-        Ck = "</>",
-        Ek = {
-          HA: /<[A-Za-z0-9\\._:-]+/,
-          end: /\/[A-Za-z0-9\\._:-]+>|\/>/,
-          isTrulyOpeningTag: (kk, Rk) => {
-            const jk = kk[0].length + kk.index,
-              rk = kk.input[jk];
-            if ("<" === rk || "," === rk) return void Rk.ignoreMatch();
-            let Yk;
-            ">" === rk && (((kk, Rk) => {
-              let {
-                after: jk
-              } = Rk;
-              const rk = "</" + kk[0].slice(1);
-              return -1 !== kk.input.indexOf(rk, jk)
-            })(kk, {
-              after: jk
-            }) || Rk.ignoreMatch());
-            const Qk = kk.input.substring(jk);
-            ((Yk = Qk.match(/^\s*=/)) || (Yk = Qk.match(/^\s+extends\s+/)) && 0 === Yk.index) && Rk.ignoreMatch()
-          }
-        },
-        Gk = {
-          $pattern: rk,
-          keyword: Yk,
-          literal: Qk,
-          built_in: Uk,
-          "variable.language": yk
-        },
-        Lk = "[0-9](_?[0-9])*",
-        Dk = `\\.(${Lk})`,
-        bk = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
-        Bk = {
-          className: "number",
-          variants: [{
-            HA: `(\\b(${bk})((${Dk})|\\.)?|(${Dk}))[eE][+-]?(${Lk})\\b`
-          }, {
-            HA: `\\b(${bk})\\b((${Dk})\\b|\\.)?|(${Dk})\\b`
-          }, {
-            HA: "\\b(0|[1-9](_?[0-9])*)n\\b"
-          }, {
-            HA: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
-          }, {
-            HA: "\\b0[bB][0-1](_?[0-1])*n?\\b"
-          }, {
-            HA: "\\b0[oO][0-7](_?[0-7])*n?\\b"
-          }, {
-            HA: "\\b0[0-7]+n?\\b"
-          }],
-          relevance: 0
-        },
-        Ik = {
-          className: "subst",
-          HA: "\\$\\{",
-          end: "\\}",
-          keywords: Gk,
-          contains: []
-        },
-        dk = {
-          HA: ".?html`",
-          end: "",
-          starts: {
-            end: "`",
-            returnEnd: !1,
-            contains: [kk.BACKSLASH_ESCAPE, Ik],
-            subLanguage: "xml"
-          }
-        },
-        lk = {
-          HA: ".?css`",
-          end: "",
-          starts: {
-            end: "`",
-            returnEnd: !1,
-            contains: [kk.BACKSLASH_ESCAPE, Ik],
-            subLanguage: "css"
-          }
-        },
-        Sk = {
-          HA: ".?gql`",
-          end: "",
-          starts: {
-            end: "`",
-            returnEnd: !1,
-            contains: [kk.BACKSLASH_ESCAPE, Ik],
-            subLanguage: "graphql"
-          }
-        },
-        qk = {
-          className: "string",
-          HA: "`",
-          end: "`",
-          contains: [kk.BACKSLASH_ESCAPE, Ik]
-        },
-        nk = {
-          className: "comment",
-          variants: [kk.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
-            relevance: 0,
-            contains: [{
-              HA: "(?=@[A-Za-z]+)",
-              relevance: 0,
-              contains: [{
-                className: "doctag",
-                HA: "@[A-Za-z]+"
-              }, {
-                className: "type",
-                HA: "\\{",
-                end: "\\}",
-                excludeEnd: !0,
-                excludeBegin: !0,
-                relevance: 0
-              }, {
-                className: "variable",
-                HA: jk + "(?=\\s*(-)|$)",
-                endsParent: !0,
-                relevance: 0
-              }, {
-                HA: /(?=[^\n])\s/,
-                relevance: 0
-              }]
-            }]
-          }), kk.C_BLOCK_COMMENT_MODE, kk.C_LINE_COMMENT_MODE]
-        },
-        Kk = [kk.APOS_STRING_MODE, kk.QUOTE_STRING_MODE, dk, lk, Sk, qk, {
-          match: /\$\d+/
-        }, Bk];
-      Ik.contains = Kk.concat({
-        HA: /\{/,
-        end: /\}/,
-        keywords: Gk,
-        contains: ["self"].concat(Kk)
-      });
-      const ak = [].concat(nk, Ik.contains),
-        pk = ak.concat([{
-          HA: /(\s*)\(/,
-          end: /\)/,
-          keywords: Gk,
-          contains: ["self"].concat(ak)
-        }]),
-        zk = {
-          className: "params",
-          HA: /(\s*)\(/,
-          end: /\)/,
-          excludeBegin: !0,
-          excludeEnd: !0,
-          keywords: Gk,
-          contains: pk
-        },
-        Fk = {
-          variants: [{
-            match: [/class/, /\s+/, jk, /\s+/, /extends/, /\s+/, Rk.concat(jk, "(", Rk.concat(/\./, jk), ")*")],
-            scope: {
-              1: "keyword",
-              3: "title.class",
-              5: "keyword",
-              7: "title.class.inherited"
-            }
-          }, {
-            match: [/class/, /\s+/, jk],
-            scope: {
-              1: "keyword",
-              3: "title.class"
-            }
-          }]
-        },
-        Hk = {
-          relevance: 0,
-          match: Rk.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
-          className: "title.class",
-          keywords: {
-            _: [...wk, ...Tk]
-          }
-        },
-        Zk = {
-          variants: [{
-            match: [/function/, /\s+/, jk, /(?=\s*\()/]
-          }, {
-            match: [/function/, /\s*(?=\()/]
-          }],
-          className: {
-            1: "keyword",
-            3: "title.function"
-          },
-          label: "func.def",
-          contains: [zk],
-          illegal: /%/
-        };
-      const tk = {
-        match: Rk.concat(/\b/, (Xk = [...ck, "super", "import"].map((kk => `${kk}\\s*\\(`)), Rk.concat("(?!", Xk.join("|"), ")")), jk, Rk.lookahead(/\s*\(/)),
-        className: "title.function",
-        relevance: 0
-      };
-      var Xk;
-      const xk = {
-          HA: Rk.concat(/\./, Rk.lookahead(Rk.concat(jk, /(?![0-9A-Za-z$_(])/))),
-          end: jk,
-          excludeBegin: !0,
-          keywords: "prototype",
-          className: "property",
-          relevance: 0
-        },
-        Jk = {
-          match: [/get|set/, /\s+/, jk, /(?=\()/],
-          className: {
-            1: "keyword",
-            3: "title.function"
-          },
-          contains: [{
-            HA: /\(\)/
-          }, zk]
-        },
-        Nk = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + kk.UNDERSCORE_IDENT_RE + ")\\s*=>",
-        vk = {
-          match: [/const|var|let/, /\s+/, jk, /\s*/, /=\s*/, /(async\s*)?/, Rk.lookahead(Nk)],
-          keywords: "async",
-          className: {
-            1: "keyword",
-            3: "title.function"
-          },
-          contains: [zk]
-        };
-      return {
-        name: "JavaScript",
-        aliases: ["js", "jsx", "mjs", "cjs"],
-        keywords: Gk,
-        exports: {
-          PARAMS_CONTAINS: pk,
-          CLASS_REFERENCE: Hk
-        },
-        illegal: /#(?![$_A-z])/,
-        contains: [kk.SHEBANG({
-          label: "shebang",
-          binary: "node",
-          relevance: 5
-        }), {
-          label: "use_strict",
-          className: "meta",
-          relevance: 10,
-          HA: /^\s*['"]use (strict|asm)['"]/
-        }, kk.APOS_STRING_MODE, kk.QUOTE_STRING_MODE, dk, lk, Sk, qk, nk, {
-          match: /\$\d+/
-        }, Bk, Hk, {
-          scope: "attr",
-          match: jk + Rk.lookahead(":"),
-          relevance: 0
-        }, vk, {
-          HA: "(" + kk.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
-          keywords: "return throw case",
-          relevance: 0,
-          contains: [nk, kk.REGEXP_MODE, {
-            className: "function",
-            HA: Nk,
-            returnBegin: !0,
-            end: "\\s*=>",
-            contains: [{
-              className: "params",
-              variants: [{
-                HA: kk.UNDERSCORE_IDENT_RE,
-                relevance: 0
-              }, {
-                className: null,
-                HA: /\(\s*\)/,
-                skip: !0
-              }, {
-                HA: /(\s*)\(/,
-                end: /\)/,
-                excludeBegin: !0,
-                excludeEnd: !0,
-                keywords: Gk,
-                contains: pk
-              }]
-            }]
-          }, {
-            HA: /,/,
-            relevance: 0
-          }, {
-            match: /\s+/,
-            relevance: 0
-          }, {
-            variants: [{
-              HA: Ak,
-              end: Ck
-            }, {
-              match: /<[A-Za-z0-9\\._:-]+\s*\/>/
-            }, {
-              HA: Ek.HA,
-              "on:begin": Ek.isTrulyOpeningTag,
-              end: Ek.end
-            }],
-            subLanguage: "xml",
-            contains: [{
-              HA: Ek.HA,
-              end: Ek.end,
-              skip: !0,
-              contains: ["self"]
-            }]
-          }]
-        }, Zk, {
-          beginKeywords: "while if switch catch for"
-        }, {
-          HA: "\\b(?!function)" + kk.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
-          returnBegin: !0,
-          label: "func.def",
-          contains: [zk, kk.inherit(kk.TITLE_MODE, {
-            HA: jk,
-            className: "title.function"
-          })]
-        }, {
-          match: /\.\.\./,
-          relevance: 0
-        }, xk, {
-          match: "\\$" + jk,
-          relevance: 0
-        }, {
-          match: [/\bconstructor(?=\s*\()/],
-          className: {
-            1: "title.function"
-          },
-          contains: [zk]
-        }, tk, {
-          relevance: 0,
-          match: /\b[A-Z][A-Z_0-9]+\b/,
-          className: "variable.constant"
-        }, Fk, Jk, {
-          match: /\$[(.]/
-        }]
-      }
+  7880: (EE, mE, XE) => {
+    function uE(EE) {
+      return `#${[0,1,2].map((mE=>Math.round(Math.min(255,Math.max(0,EE[mE]))).toString(16).padStart(2,"0"))).join("")}`
     }
 
-    function Ck(kk) {
-      const Rk = kk.regex,
-        jk = Ak(kk),
-        wk = rk,
-        Tk = ["any", "void", "number", "boolean", "string", "object", "never", "symbol", "bigint", "unknown"],
-        ck = {
-          HA: [/namespace/, /\s+/, kk.IDENT_RE],
-          beginScope: {
-            1: "keyword",
-            3: "title.class"
-          }
-        },
-        Ck = {
-          beginKeywords: "interface",
-          end: /\{/,
-          excludeEnd: !0,
-          keywords: {
-            keyword: "interface extends",
-            built_in: Tk
+    function OE(EE) {
+      return [parseInt(EE.slice(1, 3), 16), parseInt(EE.slice(3, 5), 16), parseInt(EE.slice(5, 7), 16)]
+    }
+    XE.d(mE, {
+      d: () => OE,
+      g: () => uE
+    })
+  },
+  7912: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => OE,
+      d: () => uE,
+      g: () => pE,
+      k: () => DE,
+      o: () => lE
+    });
+    const uE = ["sine", "triangle", "square", "sawtooth"],
+      OE = 55,
+      pE = {
+        soft: {
+          waveform: "sine",
+          pitchHz: 300,
+          glideSemitones: -.5,
+          durationMs: 80,
+          attackMs: 6,
+          releaseMs: 18,
+          lowpassHz: null,
+          volume: .6,
+          intonation: {
+            variationSemitones: 1.2,
+            declineSemitones: 1.5,
+            questionRiseSemitones: 3.5,
+            exclaimLiftSemitones: 1.5
           },
-          contains: [jk.exports.CLASS_REFERENCE]
+          syllableMs: 60
         },
-        Ek = {
-          $pattern: rk,
-          keyword: Yk.concat(["type", "interface", "public", "private", "protected", "implements", "declare", "abstract", "readonly", "enum", "override", "satisfies"]),
-          literal: Qk,
-          built_in: Uk.concat(Tk),
-          "variable.language": yk
+        regular: {
+          waveform: "triangle",
+          pitchHz: 195,
+          glideSemitones: -.6,
+          durationMs: 70,
+          attackMs: 2,
+          releaseMs: 12,
+          lowpassHz: null,
+          volume: 1,
+          intonation: {
+            variationSemitones: 1.5,
+            declineSemitones: 2,
+            questionRiseSemitones: 4,
+            exclaimLiftSemitones: 2
+          },
+          syllableMs: 52
         },
-        Gk = {
-          className: "meta",
-          HA: "@" + wk
+        dark: {
+          waveform: "sawtooth",
+          pitchHz: 80,
+          glideSemitones: -.6,
+          durationMs: 85,
+          attackMs: 6,
+          releaseMs: 16,
+          lowpassHz: 420,
+          volume: 1.05,
+          intonation: {
+            variationSemitones: 1,
+            declineSemitones: 3.5,
+            questionRiseSemitones: 2.5,
+            exclaimLiftSemitones: 1
+          },
+          syllableMs: 64
         },
-        Lk = (kk, Rk, jk) => {
-          const rk = kk.contains.findIndex((kk => kk.label === Rk));
-          if (-1 === rk) throw new Error("can not find mode to replace");
-          kk.contains.splice(rk, 1, jk)
-        };
-      Object.assign(jk.keywords, Ek), jk.exports.PARAMS_CONTAINS.push(Gk);
-      const Dk = jk.contains.find((kk => "attr" === kk.scope)),
-        bk = Object.assign({}, Dk, {
-          match: Rk.concat(wk, Rk.lookahead(/\s*\?:/))
-        });
-      jk.exports.PARAMS_CONTAINS.push([jk.exports.CLASS_REFERENCE, Dk, bk]), jk.contains = jk.contains.concat([Gk, ck, Ck, bk]), Lk(jk, "shebang", kk.SHEBANG()), Lk(jk, "use_strict", {
-        className: "meta",
-        relevance: 10,
-        HA: /^\s*['"]use strict['"]/
-      });
-      return jk.contains.find((kk => "func.def" === kk.label)).relevance = 0, Object.assign(jk, {
-        name: "TypeScript",
-        aliases: ["ts", "tsx", "mts", "cts"]
-      }), jk
+        "high-pitched": {
+          waveform: "triangle",
+          pitchHz: 300,
+          glideSemitones: -.8,
+          durationMs: 55,
+          attackMs: 2,
+          releaseMs: 10,
+          lowpassHz: null,
+          volume: .8,
+          intonation: {
+            variationSemitones: 2.2,
+            declineSemitones: 2,
+            questionRiseSemitones: 5,
+            exclaimLiftSemitones: 3
+          },
+          syllableMs: 44
+        },
+        gruff: {
+          waveform: "sawtooth",
+          pitchHz: 105,
+          glideSemitones: -.8,
+          durationMs: 75,
+          attackMs: 4,
+          releaseMs: 14,
+          lowpassHz: 900,
+          volume: .85,
+          intonation: {
+            variationSemitones: 1.2,
+            declineSemitones: 3,
+            questionRiseSemitones: 3,
+            exclaimLiftSemitones: 2
+          },
+          syllableMs: 58
+        },
+        lively: {
+          waveform: "square",
+          pitchHz: 230,
+          glideSemitones: .6,
+          durationMs: 55,
+          attackMs: 2,
+          releaseMs: 10,
+          lowpassHz: 2400,
+          volume: .5,
+          intonation: {
+            variationSemitones: 2.6,
+            declineSemitones: 1.5,
+            questionRiseSemitones: 5,
+            exclaimLiftSemitones: 3.5
+          },
+          syllableMs: 44
+        },
+        posh: {
+          waveform: "triangle",
+          pitchHz: 175,
+          glideSemitones: 1.2,
+          durationMs: 90,
+          attackMs: 6,
+          releaseMs: 20,
+          lowpassHz: 2e3,
+          volume: 1,
+          intonation: {
+            variationSemitones: 2,
+            declineSemitones: 4,
+            questionRiseSemitones: 5,
+            exclaimLiftSemitones: 2.5
+          },
+          syllableMs: 60
+        },
+        mechanical: {
+          waveform: "square",
+          pitchHz: 140,
+          glideSemitones: 0,
+          durationMs: 60,
+          attackMs: 0,
+          releaseMs: 4,
+          lowpassHz: 1400,
+          volume: .55,
+          intonation: {
+            variationSemitones: 0,
+            declineSemitones: 0,
+            questionRiseSemitones: 0,
+            exclaimLiftSemitones: 0
+          },
+          syllableMs: 62
+        }
+      };
+
+    function lE(EE) {
+      return "string" !== typeof EE ? EE : Object.hasOwn(pE, EE) ? pE[EE] : null
+    }
+
+    function UE(EE, mE, XE) {
+      return Math.min(XE, Math.max(mE, EE))
+    }
+
+    function DE(EE) {
+      const mE = UE(EE.durationMs, 10, 500),
+        XE = UE(EE.attackMs, 0, mE),
+        {
+          intonation: OE
+        } = EE;
+      return {
+        waveform: uE.includes(EE.waveform) ? EE.waveform : "sine",
+        pitchHz: UE(EE.pitchHz, 20, 4e3),
+        glideSemitones: UE(EE.glideSemitones, -24, 24),
+        durationMs: mE,
+        attackMs: XE,
+        releaseMs: UE(EE.releaseMs, 0, mE - XE),
+        lowpassHz: null === EE.lowpassHz ? null : UE(EE.lowpassHz, 20, 2e4),
+        volume: UE(EE.volume, 0, 2),
+        intonation: {
+          variationSemitones: UE(OE.variationSemitones, 0, 6),
+          declineSemitones: UE(OE.declineSemitones, 0, 12),
+          questionRiseSemitones: UE(OE.questionRiseSemitones, 0, 12),
+          exclaimLiftSemitones: UE(OE.exclaimLiftSemitones, 0, 12)
+        },
+        syllableMs: UE(EE.syllableMs, 25, 200)
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

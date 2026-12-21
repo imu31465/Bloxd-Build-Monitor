@@ -1,236 +1,992 @@
 export const id = 296;
 export const ids = [296];
 export const modules = {
-  39112: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      MAX_BLOCK_ID: () => rk,
-      armourReductionOf: () => sk,
-      clipSizeOf: () => Vk,
-      creativeAltNames: () => yR,
-      creativeCategoryOf: () => RR,
-      creativeItemCategories: () => Tk,
-      creativeItemCategoryIcons: () => ck,
-      creativeItemIds: () => kR,
-      dashImpulseOf: () => uk,
-      descriptionOf: () => vk,
-      displayNameOf: () => Nk,
-      dropsNothing: () => hk,
-      enchantmentPerksOf: () => Ok,
-      gunTypeOf: () => mk,
-      harvestsNullLevelOf: () => gk,
-      isDevOnlyItem: () => QR,
-      itemIsDisabled: () => TR,
-      itemTypeNameOf: () => ik,
-      itemTypeOf: () => fk,
-      rootMetaDescOf: () => Wk,
-      scopeTypeOf: () => Pk,
-      showInCreativeInvenOf: () => wR,
-      showOnlyInCreativeCategory: () => YR,
-      showOnlyInCreativeSearch: () => rR,
-      showsAimingUi: () => ek
+  41155: (EE, mE, XE) => {
+    function uE(EE, mE, XE) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(EE, mE).getContext("2d", XE);
+      const uE = document.createElement("canvas");
+      return uE.width = EE, uE.height = mE, uE.getContext("2d", XE)
+    }
+
+    function OE(EE, mE) {
+      return EE.getContext("2d", mE)
+    }
+    XE.d(mE, {
+      d: () => OE,
+      h: () => uE
+    })
+  },
+  41400: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => UE
     });
-    const rk = 8832,
-      Yk = "''WL&M3GT%cM)MK$YE1aM2'I+F+O_*c^*=%'%%%%%%%K>F>%%)K=H=%%[*W5_5['[R$ZW$S%[X&NH&L5C$W$5,KS&%]]&I%^Z&NM&b7TK$Y6G,Y>%M%M7P6$WD%Vc$LZ$OY$%+Q[&;S$/G$N&W%F$W%F$S$N&G'.F$c%`'1+%)41(1(+49$(2=b$/`N,RN,K/CO-%%%HK1Q0EC$O(''P`&O$%-%%^R2-*)&%;NV/ZT%IT%3XM$%%%%%_U$%b73.%%`-T-%%%%%%L9$M8X7/$CQ4/JQ4T+%%%%SAQ<U6W<^7V]&&)*'OAO<Y6W<^7X]&+&)*'CG%%`)W<^7VW&C[&Tc%Wc%Tc%P;'O;Uc%PH%SH%]T$`T$J;^7S&ZX%S]%VX$ZF$U5W^/TF$aU/C$C$C$C$C$O7E7K<^7RX%33333`4E7K<^7_`$++++++O1K<^7_B$aR%%D'%b_$CH$%%%G3'Y*R?SH&]I&I>RO&KM&DC%L$/Q+C.Q0QH$''_b$TS$J-%%%%%%%%%)I%)$','G6b=E7K<^7NQ&%%%%%%%%%%%%%%%CW&S$S$S$S$S$S$S$S$S$S$S$S$S$S$S$G:+++++++++++++++S+%%%%Va$*$(50)2+,7:%)5>Q?^1S$]T$XG&333333333333333U[$333333333333333CN%)@G$))))X$`$))))P%W%]H(<3$3('<)%+.3$2+YJ2HH2*$&52)6%+/2%7&6MD%S$/G$N&W%F$W%F$S$N&G'.F$c%`'O['C%3S$R'S&R$S&R$C%R'S(2R$c&S)Xc&'+%)41(1(+49$(2=Q$S$/G$N&W%F$W%F$S$N&G'.F$c%`'C]&C%3S$R'S&R$S&R$C%R'S(2R$c&S)TI'+%)41(1(+49$(2=Q)S$/G$N&W%F$W%F$S$N&G'.F$c%`'C_&C%3S$R'S&R$S&R$C%R'S(2R$c&S)JW*34$*'9(-0,+.9('CZ$34$*'9(-0,+.9('[K2PI2%%%%%%%%%%%%%%%MM'cJ)%%%%%%%%%%%%%%%G-+++++++++++++++UZ(X-%%M.DE(//////G2E7K<^7_S%/Wa$M3MT%_b'//////QY$DY$///////////////////////`Y'3333333333MD*C&C&C&C&C&C&C&C&C&C&M.C$C$C$C$C$C$C$C$C$C$FW+333333333333333333333333333333QP-'FX2%GX2%%%%%%%%%'E8N7%IC%Y8]X%IC%FC%''''''-+%)41(1(+49$(2=E$)$'%%/_%bX%'''''''ZQ%'%)%%)&)&)%'%%%%%%F[2)%KP22^,T,%%%[-%%%%%%%%%%%ZU1+[U1(%%)$b<T%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%DV2%%E>WO%b`+%%%ab.EC&HC&U6UA%%%%LU$'5[5H<%%'%%3`;%QH$M&%UD$W$/%%%^L*cR-S]1%V`2+S$b^2%M$@%.%5%+%O$)%H$%5%.%M$%+%+%+%+)))%+N%L$%5%.%3+%)%T%%.%5%-$S%%.%5%+%)))+%)c&D$-7S%,R%Q$,=F$O$4F$W%-)))-)]0'%'%+['$W.+%)41(1(+49$(2=M<%'+%)41(1(+49$(2=%%'+%)41(1(+49$(2=V_$%%%%%%%%%%%%'%%%%%%%%%%%%%%%L^1%%%%%`J2+++++++++5UU$%%%%'%%%%3%%%%'%%%%'%%%%N$%%%%RV$EY$3JJ%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%Y6)&[$&3Z$&[$>.'/'>3?.Z1'%*W2%'F3%%M0W%V[/--L+W+-D,%K*^3-VT(C[$G<G'+J'%%%%%%%%%%%%%%%U&%%%%%%%5%%6+1%%%%%%E'++++QZ2%%%%%%DY2IU$C$C$C$SO$RN$C$C$OK1%%%H$'-.c)55&Y$*V%%%'%%%%%%%'%%%%%''%%%%%%%%%%%%%%%%%%%'%%'%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%M$%%%%%%%%%%%%%Y(Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$a'Y$Y$Y$F(Y$Y$Y$V'Y$Y$Y$]'Y$Y$Y$Z'Y$Y$Y$c'Y$Y$Y$a'Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$J(Y$Y$Y$D)Y$Y$Y$c'Y$Y$Y$_'Y$Y$Y$H(Y$Y$Y$c'Y$Y$Y$E$%%%%%%%%%%%%%%%%%+-%%%%%%%%%%%%%+-%%%%%%%%%%%%%+-%%%%%%%%%%%%%+-%%%%%%%%%%%%%%%H[6QX(%%%%%%%%%%%%%%%%",
-      Qk = "S-$SW$$R&$WX2$)$'$)$4$)$X*$I6$-$%$%$FU1$[U1$%%%$]5$b7$VY4$%$%$%$%$%$%$%$%$%$)$N+$EG&$ZT%$IT%$3$XM$$%$%$%$%$%$Z1$Y[$$SP1$'$'$'$-&+&%&)&4&1&(&1*(*+&4&9&$&(&2&=&E$&'&%&%&%&1%_%$IY%$'%'$/%R_6$%$D.$$$Uc&$S$$S$$S$$S$$S$$S$$S$&S$&S$$S$$S$$S$$S$$S$$S$$S$$^1$S$$]I($%$M/$+$N-$%$Z$$%$I6$3$Uc$$3$WR%$X$$T`%$F$$CC($R$$P_&$($I$$($W'$F$$WC'$R$$cZ&$F$$WE'$R$$GS-$($[<$%$'$+$%$)$4$1$($1&(&+$4$9$$$($2$=$%$%$'$+$%$)$4$1$($1&(&+$4$9$$$($2$=$ZX$$%$%$%$%$%$%$%$%$%$FS1$Q]2'T%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$DV2$%$%$E>$WO%$b`+$%$%$%$ab.$EC&$HC&$U6$UA$%$%$%$%$LU$$'$5$[5$H<$%$%$'$%$%$3$`;$%$QH$$M&$%$UD$$W$$/$%$%$%$^L*$FP0$QX($%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$L]%$Sb1%%%S@&%'%'%'%'%%_F1$C$$C$$C$$SO$$RN$$C$$C$$SK1%/%",
-      wk = "Crafting Table|Cauldron|Sign|Iron Nugget|Gold Nugget|Diamond Nugget|Moonstone Nugget|Iron Ingot|Gold Ingot|Draugr Knight Sword|Cooked Potato|Cooked Beef|Raw Lamb|Cooked Lamb|Gold Watermelon Stag Antlers|Bear Fur|Cave Golem Eye|Frost Golem Eye|Draugr Knight Heart|Fur Boots|Milk Bottle|Yellow Flower|Red Flower|Red Flower|Pink Flower|White Flower|Orange Flower|White Yellow Flower|Blue Flower|Blue Flower|Purple Flower|Black Flower|Cobblestone|Carved Cobblestone|Mossy Cobblestone|Snowy Cobblestone|Compressed Snow|Compressed Cobblestone|Extra Compressed Cobblestone|Super Compressed Cobblestone|Hyper Compressed Cobblestone|Ultra Compressed Cobblestone|Mega Compressed Cobblestone|Cobblestone Slab|Snowy Cobblestone Slab|Wood Hand Glider|Iron Hand Glider|Gold Hand Glider|Diamond Hand Glider|White Go Kart|White Cart|White Go Cart|Orange Go Kart|Orange Cart|Orange Go Cart|Magenta Go Kart|Magenta Cart|Magenta Go Cart|Light Blue Go Kart|Light Blue Cart|Light Blue Go Cart|Yellow Go Kart|Yellow Cart|Yellow Go Cart|Lime Go Kart|Lime Cart|Lime Go Cart|Pink Go Kart|Pink Cart|Pink Go Cart|Gray Go Kart|Gray Cart|Gray Go Cart|Grey Kart|Grey Go Kart|Grey Cart|Grey Go Cart|Light Gray Go Kart|Light Gray Cart|Light Gray Go Cart|Light Grey Kart|Light Grey Go Kart|Light Grey Cart|Light Grey Go Cart|Cyan Go Kart|Cyan Cart|Cyan Go Cart|Purple Go Kart|Purple Cart|Purple Go Cart|Blue Go Kart|Blue Cart|Blue Go Cart|Brown Go Kart|Brown Cart|Brown Go Cart|Green Go Kart|Green Cart|Green Go Cart|Red Go Kart|Red Cart|Red Go Cart|Black Go Kart|Black Cart|Black Go Cart|Off Road Jeep|Off Road Truck|Off Road Car|Drill|Mining Drill|Digger|Drill|Mining Drill|Digger|Drill|Mining Drill|Digger|Drill|Mining Drill|Digger|Light Blue Car|Light Blue Sedan|Hoverboat|Cop Car|Race Car|Formula 1 Car|Pickup Truck|Motorbike|Bike|Grey Planks|Light Grey Planks|Light Grey Wool|Grey Wool|White Flag|Orange Flag|Magenta Flag|Light Blue Flag|Yellow Flag|Lime Flag|Pink Flag|Gray Flag|Grey Banner|Grey Flag|Light Gray Flag|Light Grey Banner|Light Grey Flag|Cyan Flag|Purple Flag|Blue Flag|Brown Flag|Green Flag|Red Flag|Black Flag|Draugr Flag|Skull Flag|Rainbow Flag|Grey Baked Clay|Light Grey Baked Clay|Grey Ceramic|Light Grey Ceramic|Grey Glass|Light Grey Glass|Grey Concrete|Light Grey Concrete|Grey Bed|Light Grey Bed|Grey Strongbed|Light Grey Strongbed|Small Grey Pod|Small Light Grey Pod|Grey Concrete Slab|Light Grey Concrete Slab|Grey Concrete Stairs|Light Grey Concrete Stairs|Grey Chalk|Light Grey Chalk|Grey Chalk Bricks|Light Grey Chalk Bricks|Grey Chalk Slab|Light Grey Chalk Slab|Grey Chalk Stairs|Light Grey Chalk Stairs|Grey Chalk Bricks Slab|Light Grey Chalk Bricks Slab|Grey Chalk Bricks Stairs|Light Grey Chalk Bricks Stairs|Grey Balloon|Light Grey Balloon|Firework|Rainbow Firework|White Firework|Orange Firework|Magenta Firework|Light Blue Firework|Yellow Firework|Lime Firework|Pink Firework|Gray Firework|Grey Firework|Grey Firecracker|Light Gray Firework|Light Grey Firework|Light Grey Firecracker|Cyan Firework|Purple Firework|Blue Firework|Brown Firework|Green Firework|Red Firework|Black Firework|Firework Pebble|Rainbow Firework Pebble|White Firework Pebble|Orange Firework Pebble|Magenta Firework Pebble|Light Blue Firework Pebble|Yellow Firework Pebble|Lime Firework Pebble|Pink Firework Pebble|Gray Firework Pebble|Grey Firework Pebble|Grey Firecracker Pebble|Light Gray Firework Pebble|Light Grey Firework Pebble|Light Grey Firecracker Pebble|Cyan Firework Pebble|Purple Firework Pebble|Blue Firework Pebble|Brown Firework Pebble|Green Firework Pebble|Red Firework Pebble|Black Firework Pebble|Grey Wood Helmet|Grey Wood Chestplate|Grey Wood Leggings|Grey Wood Boots|Grey Wood Gauntlets|Light Grey Wood Helmet|Light Grey Wood Chestplate|Light Grey Wood Leggings|Light Grey Wood Boots|Light Grey Wood Gauntlets|Command Block|Mob Net|Catcher Net|Pet Net|Pet Catcher|Mob Pig Spawn Egg|Mob Cow Spawn Egg|Mob Sheep Spawn Egg|Mob Horse Spawn Egg|Mob Camel Spawn Egg|Mob Iron Goofy Golem Spawn Egg|Mob Gold Goofy Golem Spawn Egg|Mob Diamond Goofy Golem Spawn Egg|Mob Moonstone Goofy Golem Spawn Egg|Mob Deer Spawn Egg|Mob Slime Spawn Egg|Mob Wolf Spawn Egg|Mob Wildcat Spawn Egg|Mob Spirit Golem Spawn Egg|Mob Spirit Wolf Spawn Egg|Mob Spirit Bear Spawn Egg|Mob Spirit Stag Spawn Egg|Mob Spirit Gorilla Spawn Egg|Mob Bear Spawn Egg|Mob Stag Spawn Egg|Mob Gold Watermelon Stag Spawn Egg|Mob Gorilla Spawn Egg|Mob Cave Golem Spawn Egg|Mob Draugr Zombie Spawn Egg|Mob Draugr Skeleton Spawn Egg|Mob Frost Golem Spawn Egg|Mob Frost Zombie Spawn Egg|Mob Frost Skeleton Spawn Egg|Mob Draugr Knight Spawn Egg|Mob Draugr Huntress Spawn Egg|Mob Magma Golem Spawn Egg|Mob Draugr Warper Spawn Egg|Mob Frost Wraith Spawn Egg|Mob Draugr Reaver Spawn Egg|Mob Stalker Spawn Egg|Mob Crone Spawn Egg|Mob Iron Guardian Spawn Egg|Mob Gold Guardian Spawn Egg|Mob Diamond Guardian Spawn Egg|Mob Moonstone Guardian Spawn Egg|Mob Tiki Terror Spawn Egg|Pig Mob Spawner Block|Cow Mob Spawner Block|Sheep Mob Spawner Block|Horse Mob Spawner Block|Camel Mob Spawner Block|Iron Goofy Golem Mob Spawner Block|Gold Goofy Golem Mob Spawner Block|Diamond Goofy Golem Mob Spawner Block|Moonstone Goofy Golem Mob Spawner Block|Deer Mob Spawner Block|Slime Mob Spawner Block|Wolf Mob Spawner Block|Wildcat Mob Spawner Block|Spirit Golem Mob Spawner Block|Spirit Wolf Mob Spawner Block|Spirit Bear Mob Spawner Block|Spirit Stag Mob Spawner Block|Spirit Gorilla Mob Spawner Block|Bear Mob Spawner Block|Stag Mob Spawner Block|Gold Watermelon Stag Mob Spawner Block|Gorilla Mob Spawner Block|Cave Golem Mob Spawner Block|Draugr Zombie Mob Spawner Block|Draugr Skeleton Mob Spawner Block|Frost Golem Mob Spawner Block|Frost Zombie Mob Spawner Block|Frost Skeleton Mob Spawner Block|Draugr Knight Mob Spawner Block|Draugr Huntress Mob Spawner Block|Magma Golem Mob Spawner Block|Draugr Warper Mob Spawner Block|Frost Wraith Mob Spawner Block|Draugr Reaver Mob Spawner Block|Stalker Mob Spawner Block|Crone Mob Spawner Block|Iron Guardian Mob Spawner Block|Gold Guardian Mob Spawner Block|Diamond Guardian Mob Spawner Block|Moonstone Guardian Mob Spawner Block|Tiki Terror Mob Spawner Block|Barrier|Yellow Light Block|White Light Block|Red Light Block|Purple Light Block|Pink Light Block|Orange Light Block|Magenta Light Block|Lime Light Block|Light Gray Light Block|Light Blue Light Block|Green Light Block|Gray Light Block|Cyan Light Block|Brown Light Block|Blue Light Block|Black Light Block|Sky Light Block|Empty Mob Spawner Block|XRay Vision Potion|X Ray Vision Potion|Splash XRay Vision Potion|Splash X Ray Vision Potion|Experience Orb|EXP Orb|Enchanting Orb|Experience Potion|Enchanting Potion|Bottle of Enchanting|EXP Potion|Experience Potion II|Enchanting Potion II|Bottle of Enchanting II|EXP Potion II|Splash Experience Potion|Splash Enchanting Potion|Splash Bottle of Enchanting|Splash EXP Potion|Splash Experience Potion II|Splash Enchanting Potion II|Splash Bottle of Enchanting II|Splash EXP Potion II|Enchanting Arrow|EXP Arrow|Sheep Painting|Cow Painting|Pig Painting|Horse Painting|Camel Painting|Wolf Painting|Deer Painting|Wildcat Painting|Cow Milk|Cows Milk|Sheep Milk|Sheeps Milk",
-      Tk = ["building", "colours", "nature", "decoration", "utility", "tools", "combat", "food", "mobs", "materials", "worldTools"],
-      ck = {
-        building: "Stone Bricks",
-        colours: "Magenta Wool",
-        nature: "Grass Block",
-        decoration: "Lantern",
-        utility: "Workbench",
-        tools: "Iron Pickaxe",
-        combat: "Iron Sword",
-        food: "Apple",
-        mobs: "Pig Spawn Orb",
-        materials: "Iron Bar",
-        worldTools: "Code Block"
-      };
-    var yk = jk(6308),
-      Uk = jk(6312);
-    const Ak = Object.freeze([]);
+    const uE = 1 << 20,
+      OE = 1 << 21,
+      pE = 1024,
+      lE = 2048;
 
-    function Ck(kk) {
-      let Rk = null;
-      return jk => {
-        var rk;
-        return Rk ??= (0, Uk.z)(kk, 10405), null !== (rk = Rk[jk]) && void 0 !== rk ? rk : 0
+    function UE(EE, mE, XE) {
+      const UE = EE + uE,
+        DE = mE + pE,
+        qE = XE + uE;
+      return UE < 0 || UE >= OE || qE < 0 || qE >= OE || DE < 0 || DE >= lE ? -1 : (UE * OE + qE) * lE + DE
+    }
+  },
+  41396: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => uE,
+      d: () => lE,
+      f: () => OE,
+      g: () => pE,
+      j: () => CE,
+      k: () => qE,
+      n: () => DE,
+      p: () => UE
+    });
+    XE(5735);
+    XE(41400);
+
+    function uE(EE) {}
+
+    function OE(EE) {}
+
+    function pE(EE) {}
+
+    function lE(EE) {}
+
+    function UE(EE) {}
+
+    function DE(EE, mE, XE) {}
+
+    function qE(EE) {}
+
+    function CE(EE) {}
+  },
+  41383: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => yE,
+      d: () => AE,
+      f: () => dE,
+      i: () => iE,
+      j: () => kE,
+      k: () => BE,
+      n: () => fE,
+      p: () => TE,
+      q: () => oE,
+      r: () => JE,
+      v: () => SE,
+      w: () => vE,
+      z: () => hE,
+      C: () => NE,
+      G: () => ZE,
+      J: () => KE,
+      N: () => WE
+    });
+    var uE = XE(7843),
+      OE = XE(41392),
+      pE = (XE(41396), XE(8));
+    class lE {
+      constructor(EE, mE) {
+        this.memory = EE, this.access = mE, this.cursor = 0, this.dropped = 0, this.buffer = null, this.ptr = 0, this.capacity = 0, this.u32 = new pE.l(0), this.f32 = new pE.g(0), this.u8 = new pE.c(0), this.dataView = new pE.i(new ArrayBuffer(0)), this.refresh()
+      }
+      refresh() {
+        this.ptr = this.access.ptr(), this.capacity = this.access.capacity(), this.buffer = (0, pE.J)(this.memory()), this.u32 = new pE.l(this.buffer, this.ptr, this.capacity >>> 2), this.f32 = new pE.g(this.buffer, this.ptr, this.capacity >>> 2), this.u8 = new pE.c(this.buffer, this.ptr, this.capacity), this.dataView = new pE.i(this.buffer, this.ptr, this.capacity)
+      }
+      ensureViews() {
+        (0, pE.J)(this.memory()) !== this.buffer && this.refresh()
+      }
+      get view() {
+        return this.ensureViews(), this.dataView
+      }
+      room(EE) {
+        return !!this.fits(EE) || (this.dropped++, !1)
+      }
+      fits(EE) {
+        let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.cursor;
+        this.ensureViews();
+        const XE = mE + EE;
+        return XE <= this.capacity || XE <= uE.Rc && 0 !== this.access.reserve(XE) && (this.refresh(), XE <= this.capacity)
+      }
+      consume(EE) {
+        const mE = this.cursor - EE;
+        mE > 0 && EE > 0 && (this.ensureViews(), this.u8.copyWithin(0, EE, this.cursor)), this.cursor = mE > 0 ? mE : 0
+      }
+      writeRecord(EE, mE, XE, OE, pE) {
+        if (!this.room(uE.zb)) return !1;
+        const lE = this.cursor >>> 2;
+        return this.u32[lE] = 65535 & EE | (65535 & mE) << 16, this.f32[lE + 1] = XE, this.f32[lE + 2] = OE, this.u32[lE + 3] = pE >>> 0, this.cursor += uE.zb, !0
+      }
+      writeOptions(EE, mE) {
+        const XE = mE.byteLength,
+          OE = uE.zb + (0, uE.Ce)(XE);
+        if (!this.fits(OE)) return !1;
+        const pE = this.cursor,
+          lE = pE >>> 2;
+        this.u32[lE] = uE.Cb.Options, this.u32[lE + 1] = XE, this.u32[lE + 2] = 0, this.u32[lE + 3] = EE >>> 0;
+        const UE = pE + uE.zb;
+        return this.u8.set(mE, UE), this.u8.fill(0, UE + XE, pE + OE), this.cursor += OE, !0
+      }
+      writeWorkerRecord(EE, mE, XE, OE, pE, lE) {
+        const UE = lE.byteLength,
+          DE = uE.Wd + (0, uE.Ce)(UE);
+        if (UE > uE.Ud) return this.dropped++, !1;
+        if (!this.room(DE)) return !1;
+        const qE = this.cursor,
+          CE = qE >>> 2;
+        this.u32[CE] = EE >>> 0, this.u32[CE + 1] = 65535 & mE | (65535 & XE) << 16, this.u32[CE + 2] = OE >>> 0, this.u32[CE + 3] = pE >>> 0, this.u32[CE + 4] = UE;
+        const IE = qE + uE.Wd;
+        return this.u8.set(lE, IE), this.u8.fill(0, IE + UE, qE + DE), this.cursor += DE, !0
+      }
+      written() {
+        return this.ensureViews(), this.u8.subarray(0, this.cursor)
+      }
+      writeFrame(EE, mE) {
+        return this.writeNet(uE.mc.Frame, EE, mE)
+      }
+      writeOpen(EE) {
+        let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.writeNet(uE.mc.Open, EE, DE(mE))
+      }
+      writeClose(EE) {
+        let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.writeNet(uE.mc.Close, EE, DE(mE))
+      }
+      writeNet(EE, mE, XE) {
+        const OE = XE.byteLength,
+          pE = uE.lc + (0, uE.Ce)(OE);
+        if (OE > uE.hc) return this.dropped++, !1;
+        if (!this.room(pE)) return !1;
+        const lE = this.cursor;
+        this.u32[lE >>> 2] = OE, this.u32[1 + (lE >>> 2)] = (0, uE.Ae)(EE, mE);
+        const UE = lE + uE.lc;
+        return this.u8.set(XE, UE), this.u8.fill(0, UE + OE, lE + pE), this.cursor += pE, !0
+      }
+      zI(EE, mE, XE) {
+        const OE = uE.D + (0, uE.Ce)(XE);
+        if (!this.room(OE)) return -1;
+        const pE = this.cursor;
+        this.u32[pE >>> 2] = 65535 & EE | (65535 & mE) << 16, this.u32[1 + (pE >>> 2)] = XE;
+        const lE = pE + uE.D;
+        return this.u8.fill(0, lE, pE + OE), this.cursor += OE, lE
+      }
+      growForCmd(EE) {
+        return this.fits(uE.D + (0, uE.Ce)(EE), 0)
+      }
+      writeCmd(EE, mE, XE) {
+        const uE = this.zI(EE, mE, XE.byteLength);
+        return !(uE < 0) && (this.u8.set(XE, uE), !0)
+      }
+      copyWritten(EE, mE) {
+        return this.ensureViews(), this.u8.slice(EE, EE + mE)
       }
     }
+    const UE = new pE.c(0);
 
-    function Ek(kk, Rk, jk) {
-      const rk = Ck(kk);
-      let Yk = null,
-        Qk = [];
-      return kk => {
-        const wk = rk(kk);
-        if (0 !== wk) return null === Yk && (Yk = Rk.split(Uk.r), Qk = new Array(Yk.length)), Qk[wk - 1] ??= jk(Yk[wk - 1])
+    function DE(EE) {
+      if (0 === EE) return UE;
+      const mE = new pE.c(uE.kc);
+      for (let XE = 0; XE < uE.kc; XE++) mE[XE] = EE >>> 8 * XE & 255;
+      return mE
+    }
+    class qE {
+      constructor(EE, mE) {
+        this.input = void 0, this.net = void 0, this.worker = void 0, this.cmd = void 0, this.input = new lE(mE, {
+          ptr: () => EE.uL(),
+          capacity: () => EE.XEE(),
+          reserve: mE => EE.jEE(mE)
+        }), this.net = new lE(mE, {
+          ptr: () => EE.cEE(),
+          capacity: () => EE.IEE(),
+          reserve: mE => EE.zEE(mE)
+        }), this.worker = new lE(mE, {
+          ptr: () => EE.OmE(),
+          capacity: () => EE.umE(),
+          reserve: mE => EE.QEE(mE)
+        }), this.cmd = new lE(mE, {
+          ptr: () => EE.J3(),
+          capacity: () => EE.Y_(),
+          reserve: mE => EE.r_(mE)
+        })
+      }
+      reset(EE, mE, XE) {
+        this.input.consume(EE), this.worker.consume(mE), this.cmd.consume(XE)
       }
     }
+    var CE = XE(5918),
+      IE = XE(41095),
+      cE = XE(4221),
+      LE = XE(7839),
+      ME = XE(41404);
+    const eE = 1 << 24,
+      AE = "coreFrame",
+      PE = "fatalStatus",
+      oE = "otherCall",
+      JE = "coreRings",
+      TE = "netIn",
+      yE = "abi",
+      bE = "netOut",
+      HE = "workerOut",
+      hE = "worldgenHost",
+      jE = "eventWalker",
+      zE = "netEvent",
+      QE = "envEvent",
+      SE = "sharedTables",
+      iE = "inputAction",
+      sE = "frameSends",
+      RE = new Set([jE, zE, QE, sE, iE, SE]),
+      BE = "wasmMemory",
+      fE = "meshHost";
 
-    function Gk(kk) {
-      return kk
-    }
-
-    function Lk(kk) {
-      return kk === Uk.e ? null : (0, Uk.A)(kk)
-    }
-    const Dk = Ek("T$$#&#$T'#$F$#$$%$B#$>#$##=$$1$.)$*#$(&$)#)$N$#$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$+##$&#$$%$*/$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$T$&$($$$*$(#$$1$$1$$1$$1$$1$$1$$)$$)$$)$$)$$)$*)$N2#$.($$1$$)$T$$$,#$4#$)##$V'#$)#[$$+#$#$($$'#%$&$$N)*$4#$$1$$)$:$$##1$##.$#*####*C%$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$,($$($&)$################################2R$$################1$##########-$####################/$##+$(#$$1$$)$T%$$########1$##+$################################################################-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#)$2&$(#$(#$$1$$)$<$$.#$####/$####/$####3$##)#'#'#'#)#'#'#'#'#'#'#'##$B#$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#1$###########$$R&$##)$**$**$0*$%##$%##$%#$#####$%##$%##$%##$%##$%##$%##$%##$%##$%##$%##$%##$%##$%#)$9#9$9#1$$.$*)$*#$*#$*#$*#$*3#)#)#)#)#)#)#)#)#)#)#)#)#)#)#)#,F'$$5$$&$(2$##U$$&2$*5$X$#$H%.$##-$(2$####$&#######'$@#$##$2#######################################b?$1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#IW&$b$I*b$J*b$K*b$L*b$M*b$N*b$O*b$P*b$Q*b$R*b$S*b$T*b$U*b$V*b$W*b$X*b$Y*b$Z*b$[*b$]*b$^*b$_*b$`*b$a*b$b*b$c*b$C+b$D+b$E+b$F+b$G+b$H+Z'&$##b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b&$b&#;$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#########)$J&6$)#;$%#b$$)E,U&$##U&$$#$c&($I$#Y$$1#O%$####-$)I,Q'$b&#)$b&#G($&,$*0$#####N,#O,#N,#O,#N,#O,#N,#O,#N,#O,#N,#O,#N,#O,#N,#O,#N,#O,5##N,#O,#P,#N,#O,#P,#N,#O,#P,#N,#O,#P,#N,#O,#P,#N,#O,#P,#N,#O,#P,C$$,R($<'$##[+$'#5$$#$$#$$#$$#$$#$$#$$#$B#$$2$,#$$'$$#$##%$##3$##'$########`%$7###S%$##################+$###$##%$###$##%$###$##%$###$##+$###$##%$###$##%$###$##+$###$##'$##%$###$##%$###$##%$###$##%$###$##/$#######$###$##/$$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##S$$c&2$################################################################################################################################U)$2P'$###$##K%$##5$##O&$##C'$##+$##^&$##########A$############################%$########################)#)#######################################)#)#######################################)#)#######################################)#)###############Y)$##G$$############W'$##Y$$$2$$#$$#$$#$$#$$#$$#$$#$", '*|forget-Me-Not|ladder|wheat|jackO\'Lantern|bookshelf|rice|cotton|rocket|cornSeeds|corn|chest|ice|yellowSpawnBlock|whiteSpawnBlock|redSpawnBlock|purpleSpawnBlock|pinkSpawnBlock|orangeSpawnBlock|magentaSpawnBlock|limeSpawnBlock|lightGraySpawnBlock|lightBlueSpawnBlock|greenSpawnBlock|graySpawnBlock|cyanSpawnBlock|brownSpawnBlock|blueSpawnBlock|blackSpawnBlock|redGeneratorSpawnBlock|blueGeneratorSpawnBlock|limeGeneratorSpawnBlock|yellowGeneratorSpawnBlock|cyanGeneratorSpawnBlock|whiteGeneratorSpawnBlock|pinkGeneratorSpawnBlock|grayGeneratorSpawnBlock|diamondGeneratorSpawnBlock|moonstoneGeneratorSpawnBlock|oreGeneratorSpawnBlock|redGoalBlock|blueGoalBlock|pigMobSpawnerBlock|cowMobSpawnerBlock|sheepMobSpawnerBlock|caveGolemMobSpawnerBlock|draugrZombieMobSpawnerBlock|draugrSkeletonMobSpawnerBlock|emptyMobSpawnerBlock|frostGolemMobSpawnerBlock|frostZombieMobSpawnerBlock|frostSkeletonMobSpawnerBlock|draugrKnightMobSpawnerBlock|wolfMobSpawnerBlock|bearMobSpawnerBlock|deerMobSpawnerBlock|stagMobSpawnerBlock|goldWatermelonStagMobSpawnerBlock|colouredChalk^colour=$t(colour:yellow)|colouredChalk^colour=$t(colour:white)|colouredChalk^colour=$t(colour:red)|colouredChalk^colour=$t(colour:purple)|colouredChalk^colour=$t(colour:pink)|colouredChalk^colour=$t(colour:orange)|colouredChalk^colour=$t(colour:magenta)|colouredChalk^colour=$t(colour:lime)|colouredChalk^colour=$t(colour:light_gray)|colouredChalk^colour=$t(colour:light_blue)|colouredChalk^colour=$t(colour:green)|colouredChalk^colour=$t(colour:gray)|colouredChalk^colour=$t(colour:cyan)|colouredChalk^colour=$t(colour:brown)|colouredChalk^colour=$t(colour:blue)|colouredChalk^colour=$t(colour:black)|colouredChalkBricks^colour=$t(colour:yellow)|colouredChalkBricks^colour=$t(colour:white)|colouredChalkBricks^colour=$t(colour:red)|colouredChalkBricks^colour=$t(colour:purple)|colouredChalkBricks^colour=$t(colour:pink)|colouredChalkBricks^colour=$t(colour:orange)|colouredChalkBricks^colour=$t(colour:magenta)|colouredChalkBricks^colour=$t(colour:lime)|colouredChalkBricks^colour=$t(colour:light_gray)|colouredChalkBricks^colour=$t(colour:light_blue)|colouredChalkBricks^colour=$t(colour:green)|colouredChalkBricks^colour=$t(colour:gray)|colouredChalkBricks^colour=$t(colour:cyan)|colouredChalkBricks^colour=$t(colour:brown)|colouredChalkBricks^colour=$t(colour:blue)|colouredChalkBricks^colour=$t(colour:black)|colouredChalkSlab^colour=$t(colour:yellow)|colouredChalkSlab^colour=$t(colour:white)|colouredChalkSlab^colour=$t(colour:red)|colouredChalkSlab^colour=$t(colour:purple)|colouredChalkSlab^colour=$t(colour:pink)|colouredChalkSlab^colour=$t(colour:orange)|colouredChalkSlab^colour=$t(colour:magenta)|colouredChalkSlab^colour=$t(colour:lime)|colouredChalkSlab^colour=$t(colour:light_gray)|colouredChalkSlab^colour=$t(colour:light_blue)|colouredChalkSlab^colour=$t(colour:green)|colouredChalkSlab^colour=$t(colour:gray)|colouredChalkSlab^colour=$t(colour:cyan)|colouredChalkSlab^colour=$t(colour:brown)|colouredChalkSlab^colour=$t(colour:blue)|colouredChalkSlab^colour=$t(colour:black)|colouredChalkBricksSlab^colour=$t(colour:yellow)|colouredChalkBricksSlab^colour=$t(colour:white)|colouredChalkBricksSlab^colour=$t(colour:red)|colouredChalkBricksSlab^colour=$t(colour:purple)|colouredChalkBricksSlab^colour=$t(colour:pink)|colouredChalkBricksSlab^colour=$t(colour:orange)|colouredChalkBricksSlab^colour=$t(colour:magenta)|colouredChalkBricksSlab^colour=$t(colour:lime)|colouredChalkBricksSlab^colour=$t(colour:light_gray)|colouredChalkBricksSlab^colour=$t(colour:light_blue)|colouredChalkBricksSlab^colour=$t(colour:green)|colouredChalkBricksSlab^colour=$t(colour:gray)|colouredChalkBricksSlab^colour=$t(colour:cyan)|colouredChalkBricksSlab^colour=$t(colour:brown)|colouredChalkBricksSlab^colour=$t(colour:blue)|colouredChalkBricksSlab^colour=$t(colour:black)|gorillaMobSpawnerBlock|wildcatMobSpawnerBlock|draugrHuntressMobSpawnerBlock|magmaGolemMobSpawnerBlock|lightbluePortal|lightgrayPortal|horseMobSpawnerBlock|tomato|carrotSeeds|potatoSeeds|strawberries|sugarCane|lettuce|coffeeBean|cauliflower|parsnip|blueberries|redCabbage|beetrootSeeds|whiteBanner|orangeBanner|magentaBanner|lightBlueBanner|yellowBanner|limeBanner|pinkBanner|grayBanner|lightGrayBanner|cyanBanner|purpleBanner|blueBanner|brownBanner|greenBanner|redBanner|blackBanner|draugrBanner|spiritGolemMobSpawnerBlock|spiritWolfMobSpawnerBlock|spiritBearMobSpawnerBlock|spiritStagMobSpawnerBlock|spiritGorillaMobSpawnerBlock|draugrWarperMobSpawnerBlock|smallMagentaPod|smallLightGrayPod|smallRedPod|frostWraithMobSpawnerBlock|draugrReaverMobSpawnerBlock|smallWhitePod|smallOrangePod|smallLightBluePod|smallYellowPod|smallLimePod|smallPinkPod|smallGrayPod|smallCyanPod|smallPurplePod|smallBluePod|smallBrownPod|smallGreenPod|smallBlackPod|skullBanner|rainbowBanner|directionalArrow^colour=$t(colour:white)|directionalArrow^colour=$t(colour:orange)|directionalArrow^colour=$t(colour:magenta)|directionalArrow^colour=$t(colour:light_blue)|directionalArrow^colour=$t(colour:yellow)|directionalArrow^colour=$t(colour:lime)|directionalArrow^colour=$t(colour:pink)|directionalArrow^colour=$t(colour:gray)|directionalArrow^colour=$t(colour:light_gray)|directionalArrow^colour=$t(colour:cyan)|directionalArrow^colour=$t(colour:purple)|directionalArrow^colour=$t(colour:blue)|directionalArrow^colour=$t(colour:brown)|directionalArrow^colour=$t(colour:green)|directionalArrow^colour=$t(colour:red)|directionalArrow^colour=$t(colour:black)|=Smoke Block|stalkerMobSpawnerBlock|croneMobSpawnerBlock|slimeMobSpawnerBlock|ironGuardianMobSpawnerBlock|goldGuardianMobSpawnerBlock|diamondGuardianMobSpawnerBlock|moonstoneGuardianMobSpawnerBlock|camelMobSpawnerBlock|=Rare Lucky Block|=Super Lucky Block|=Rare Weapon Lucky Block|=Super Weapon Lucky Block|=Building Lucky Block|=Rare Building Lucky Block|=Super Building Lucky Block|=Armour Lucky Block|=Rare Armour Lucky Block|=Super Armour Lucky Block|=Tools Lucky Block|=Rare Tools Lucky Block|=Super Tools Lucky Block|=Food Lucky Block|=Rare Food Lucky Block|=Super Food Lucky Block|=Potion Lucky Block|=Rare Potion Lucky Block|=Super Potion Lucky Block|=Block Destroyer TNT|colouredChalkStairs^colour=$t(colour:yellow)|colouredChalkStairs^colour=$t(colour:white)|colouredChalkStairs^colour=$t(colour:red)|colouredChalkStairs^colour=$t(colour:purple)|colouredChalkStairs^colour=$t(colour:pink)|colouredChalkStairs^colour=$t(colour:orange)|colouredChalkStairs^colour=$t(colour:magenta)|colouredChalkStairs^colour=$t(colour:lime)|colouredChalkStairs^colour=$t(colour:light_gray)|colouredChalkStairs^colour=$t(colour:light_blue)|colouredChalkStairs^colour=$t(colour:green)|colouredChalkStairs^colour=$t(colour:gray)|colouredChalkStairs^colour=$t(colour:cyan)|colouredChalkStairs^colour=$t(colour:brown)|colouredChalkStairs^colour=$t(colour:blue)|colouredChalkStairs^colour=$t(colour:black)|colouredChalkBricksStairs^colour=$t(colour:yellow)|colouredChalkBricksStairs^colour=$t(colour:white)|colouredChalkBricksStairs^colour=$t(colour:red)|colouredChalkBricksStairs^colour=$t(colour:purple)|colouredChalkBricksStairs^colour=$t(colour:pink)|colouredChalkBricksStairs^colour=$t(colour:orange)|colouredChalkBricksStairs^colour=$t(colour:magenta)|colouredChalkBricksStairs^colour=$t(colour:lime)|colouredChalkBricksStairs^colour=$t(colour:light_gray)|colouredChalkBricksStairs^colour=$t(colour:light_blue)|colouredChalkBricksStairs^colour=$t(colour:green)|colouredChalkBricksStairs^colour=$t(colour:gray)|colouredChalkBricksStairs^colour=$t(colour:cyan)|colouredChalkBricksStairs^colour=$t(colour:brown)|colouredChalkBricksStairs^colour=$t(colour:blue)|colouredChalkBricksStairs^colour=$t(colour:black)|tikiTerrorMobSpawnerBlock|mapleFence|pineFence|plumFence|cedarFence|aspenFence|jungleFence|palmFence|pearFence|cherryFence|spectralFence|mangoFence|noticeboard|mapleFenceGate|pineFenceGate|plumFenceGate|cedarFenceGate|aspenFenceGate|jungleFenceGate|palmFenceGate|pearFenceGate|cherryFenceGate|spectralFenceGate|mangoFenceGate|ironGoofyGolemMobSpawnerBlock|goldGoofyGolemMobSpawnerBlock|diamondGoofyGolemMobSpawnerBlock|moonstoneGoofyGolemMobSpawnerBlock|autoBench|homesteadCore|starframe|reactorFrame|collider|jetChestplate|atomicSpire|fluidPipe|waterPipe|=Dash Road|=Dash Lane Line|=Dash Centre Line|=Artisan Axe|bowlOfCranberries|=Snowball Launcher|=Bullet|rpg|=67 Base Projectile|=67 Boosted Projectile|=Capitano Grenade|=Scatter Pellet|=Compass|=Chunk Map|=Teleport Heart|=Frost Shard|=Molten Cog|=Choir Bell|=Siege Core|=Flywheel|=Radiant Spark|=Brood Sac|=Bandolier|slownessPotionII|splashSlownessPotionII|poisonPotionII|splashPoisonPotionII|weaknessPotionII|splashWeaknessPotionII|instantDamagePotionII|splashInstantDamagePotionII|speedPotionII|splashSpeedPotionII|defensePotionII|splashDefensePotionII|strengthPotionII|splashStrengthPotionII|jumpPotionII|splashJumpPotionII|splashKnockbackPotionII|regenerationPotionII|splashRegenerationPotionII|instantHealingPotionII|splashInstantHealingPotionII|hastePotionII|splashHastePotionII|shieldPotionII|splashShieldPotionII|xRayVisionPotion|splashXRayVisionPotion|arrowOfXRayVision|miningYieldPotionII|splashMiningYieldPotionII|=AK-47|=M16|=MP40|=TAR-21|=M1911|=One Shot Pistol|=Double Barrel|=AWP|=Deagle|=Striker-12|=VSR|=DMR|=Minigun|=FMR|=SKAR|=Block-19|=Mini Izu|=GPMG|yellowPaintballExplosive|whitePaintballExplosive|redPaintballExplosive|purplePaintballExplosive|pinkPaintballExplosive|orangePaintballExplosive|magentaPaintballExplosive|limePaintballExplosive|lightGrayPaintballExplosive|lightBluePaintballExplosive|greenPaintballExplosive|grayPaintballExplosive|cyanPaintballExplosive|brownPaintballExplosive|bluePaintballExplosive|blackPaintballExplosive|yellowStickyPaintballExplosive|whiteStickyPaintballExplosive|redStickyPaintballExplosive|purpleStickyPaintballExplosive|pinkStickyPaintballExplosive|orangeStickyPaintballExplosive|magentaStickyPaintballExplosive|limeStickyPaintballExplosive|lightGrayStickyPaintballExplosive|lightBlueStickyPaintballExplosive|greenStickyPaintballExplosive|grayStickyPaintballExplosive|cyanStickyPaintballExplosive|brownStickyPaintballExplosive|blueStickyPaintballExplosive|blackStickyPaintballExplosive|yellowSeekingPaintballExplosive|whiteSeekingPaintballExplosive|redSeekingPaintballExplosive|purpleSeekingPaintballExplosive|pinkSeekingPaintballExplosive|orangeSeekingPaintballExplosive|magentaSeekingPaintballExplosive|limeSeekingPaintballExplosive|lightGraySeekingPaintballExplosive|lightBlueSeekingPaintballExplosive|greenSeekingPaintballExplosive|graySeekingPaintballExplosive|cyanSeekingPaintballExplosive|brownSeekingPaintballExplosive|blueSeekingPaintballExplosive|blackSeekingPaintballExplosive|yellowQuickPaintballExplosive|whiteQuickPaintballExplosive|redQuickPaintballExplosive|purpleQuickPaintballExplosive|pinkQuickPaintballExplosive|orangeQuickPaintballExplosive|magentaQuickPaintballExplosive|limeQuickPaintballExplosive|lightGrayQuickPaintballExplosive|lightBlueQuickPaintballExplosive|greenQuickPaintballExplosive|grayQuickPaintballExplosive|cyanQuickPaintballExplosive|brownQuickPaintballExplosive|blueQuickPaintballExplosive|blackQuickPaintballExplosive|auraXpPotionII|splashAuraXpPotionII|worldBuilderWand|barnacleJaw|triPointedNeedlefish|cowsMilk|sheepsMilk|[{"str":"Common Lottery Ticket","style":{"color":"#4d4d4d"}}]|[{"str":"Uncommon Lottery Ticket","style":{"color":"#A9FF21"}}]|[{"str":"Rare Lottery Ticket","style":{"color":"#84E0FF"}}]|[{"str":"Epic Lottery Ticket","style":{"color":"#800080"}}]|[{"str":"Legendary Lottery Ticket","style":{"color":"#ffa500"}}]|=Sword Upgrade|=Armour Upgrade|=Tools Upgrade|=Clovers|=Void Wings|=Lucky Bomb|=Unlucky Bomb|=Swap Orb|=Golden Clover|=Sticky Bomb Launcher|=Impact Grenade Launcher|=Sticky Charge Launcher|=Cluster Bomb Launcher|=Rocket Launcher|=Amethite|=Amethite Fragment|=Amethite Pickaxe|=Amethite Axe|=Amethite Spade|=Amethite Sword|=Amethite Hoe|=Amethite Helmet|=Amethite Chestplate|=Amethite Leggings|=Amethite Boots|=Amethite Gauntlets|=Amethite Bow|=Amethite Crossbow|=Amethite Crossbow Charged|=Amethite Spear|=Amethite Dagger|=Amethite Boomerang|=Amethite Club|=Amethite Mace|=Amethite Whip|=Magmasteel|=Magmasteel Fragment|=Magmasteel Pickaxe|=Magmasteel Axe|=Magmasteel Spade|=Magmasteel Sword|=Magmasteel Hoe|=Magmasteel Helmet|=Magmasteel Chestplate|=Magmasteel Leggings|=Magmasteel Boots|=Magmasteel Gauntlets|=Magmasteel Bow|=Magmasteel Crossbow|=Magmasteel Crossbow Charged|=Magmasteel Spear|=Magmasteel Dagger|=Magmasteel Boomerang|=Magmasteel Club|=Magmasteel Mace|=Magmasteel Whip|=Rubellite|=Rubellite Fragment|=Rubellite Pickaxe|=Rubellite Axe|=Rubellite Spade|=Rubellite Sword|=Rubellite Hoe|=Rubellite Helmet|=Rubellite Chestplate|=Rubellite Leggings|=Rubellite Boots|=Rubellite Gauntlets|=Rubellite Bow|=Rubellite Crossbow|=Rubellite Crossbow Charged|=Rubellite Spear|=Rubellite Dagger|=Rubellite Boomerang|=Rubellite Club|=Rubellite Mace|=Rubellite Whip|=Serpentite|=Serpentite Fragment|=Serpentite Pickaxe|=Serpentite Axe|=Serpentite Spade|=Serpentite Sword|=Serpentite Hoe|=Serpentite Helmet|=Serpentite Chestplate|=Serpentite Leggings|=Serpentite Boots|=Serpentite Gauntlets|=Serpentite Bow|=Serpentite Crossbow|=Serpentite Crossbow Charged|=Serpentite Spear|=Serpentite Dagger|=Serpentite Boomerang|=Serpentite Club|=Serpentite Mace|=Serpentite Whip|=Cracked Rubellite Pickaxe|depositSeedCopper|depositSeedGold|depositSeedVoltite|depositSeedCoal|depositSeedIron|depositSeedStone|depositSeedUranium', Lk),
-      bk = Ek("$J$#$&$$F&$23$$J$$$A$$c$$,^'$&H2$$'$$'$$0$*9$$R$#49$$($$&$$%$$$#,C(##$$#$&U)#$#$$($B+#2R$$1#7$%#+$6#$$)$J$O$#*-$1#M1$$a$$&'#%$&)$$4$.&$(;$*%$$$$$#$$#$,Z/$$T&$&V$$$Z-$###$%/V$O$$&2$*5#X$#$V%.$&2$&#$*&$$5$$E$#c2R1$&$$cc$c]$$$R%$*G=$]/=$2:$J5-$b*#G$$*T+$,(#%$+##$#4+#+##$+#%$$*$$*$$^%$$#$&#$$#$$#$&#$*#$&#$$#$$'$$^$###%8<#$########[%#$#$7###'#/$###$##/$##%$#D$#A#D$#A#D$#A#D$#A%$$#$*$$##################+$###$##$#$###$##$#$###$##$#$###$##$#$##$#$###$##$#$###$##$#$###$##&#$$#$###$##&#$##$#$###$##$#$###$##$#$###$##$#$###$##&#$&#$&#$$#$###$##&#$&#$2H$$A#B2#A#A#AL%A#A#A#A#b&####################################################################################$2P'$###$##$#$C$##$C$##$$%$$*$$($$#$$6$$%$(E%$$&$F$*$.##-#-#-#-#-#A$+#A#############################%$$###3#4#5#6#74'>#a&#b&#c&#C'#D'#E'$###3#4#5#6#74'>#a&#b&#c&#C'#D'#E'$#V'#3#4#5#6#74'>#a&#b&#c&#C'#D'#E'$#V'#3#4#5#6#74'>#a&#b&#c&#C'#D'#E'$1W'#63>#a&#b&#C'#D'#E'#C'$'V'#63>#a&#b&#C'#D'#E'#C'$'V'#63>#a&#b&#C'#D'#E'#C'$'W'#63>#a&#b&#C'#D'#E'#C'$,#W&$#######Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#6b$$+#+$", "*|emptyBookshelfDescription|=Prevents other factions from changing blocks and\nopening chests in the placed chunk|spikesDescription|fatMushroomDescription|spawnBlockDescription|teamGeneratorSpawnBlockDescription|goalBlockDescription|enchantingTableDescription|antlersDescription|ceilingClimbableDescription|jumpPadDescription|rocketShipDescription|=Place it to start a 30 second fuse. When it goes off, every placed block on the map is removed. Lucky blocks survive.|fluidPipeDescription|pickaxeDescription|axeDescription|spadeDescription|swordDescription|hoeDescription|throwableItemDescription|=Rapidly fires snowballs!|=The base projectile for the 67 character in Heroes v Brainrots|=The boosted projectile for the 67 character in Heroes v Brainrots|=A small explosive grenade thrown by Capitano Explovissimo in Heroes v Brainrots|=Primary spread shot from Scatter in Heroes v Brainrots|bowDescription|compassDescription|=Drop into any locked chunk to instantly unlock it.|foodDescription|watermelonSliceDescription|melonSliceDescription|rawFoodDescription|=The still-beating core of a Blink. Salvaged from a Warp Stalker.|=A splinter of cryogenic shell that never melts. Salvaged from a Frost Revenant.|=A gear from an overload mechanism, seized mid-cycle. Salvaged from a Magma Warden.|=The toll that calls the dead. Salvaged from a Hollow Choir.|=The firing heart of a barrage. Salvaged from a Siege Engine.|=The wheel a room-mill spins around. Salvaged from a Carousel.|=A mote of the failure state itself. Salvaged from Breach Zero.|=A sac filled with an acidic bile. Still full. Salvaged from a Broodfather.|=Her charge belt. Three still on it, and nobody has volunteered to count again. Salvaged from a Deadlock.|slownessPotionDescription|splashSlownessPotionDescription|poisonPotionDescription|splashPoisonPotionDescription|weaknessPotionDescription|splashWeaknessPotionDescription|instantDamagePotionDescription|splashInstantDamagePotionDescription|milkPotionDescription|speedPotionDescription|splashSpeedPotionDescription|defensePotionDescription|splashDefensePotionDescription|strengthPotionDescription|splashStrengthPotionDescription|jumpPotionDescription|splashJumpPotionDescription|splashKnockbackPotionDescription|regenerationPotionDescription|splashRegenerationPotionDescription|instantHealingPotionDescription|splashInstantHealingPotionDescription|hastePotionDescription|splashHastePotionDescription|shieldPotionDescription|splashShieldPotionDescription|miningYieldPotionDescription|splashMiningYieldPotionDescription|balloonDescription|popupTowerDescription|paintballGunDescription|paintballDescription|paintballExplosiveDescription|stickyPaintballExplosiveDescription|seekingPaintballExplosiveDescription|quickPaintballExplosiveDescription|paintBowDescription|pigSpawnOrbDescription^mob=Pig|cowSpawnOrbDescription^mob=Cow|sheepSpawnOrbDescription^mob=Sheep|horseSpawnOrbDescription^mob=Horse|camelSpawnOrbDescription^mob=Camel|ironGoofyGolemSpawnOrbDescription^mob=Iron Goofy Golem|goldGoofyGolemSpawnOrbDescription^mob=Gold Goofy Golem|diamondGoofyGolemSpawnOrbDescription^mob=Diamond Goofy Golem|moonstoneGoofyGolemSpawnOrbDescription^mob=Moonstone Goofy Golem|deerSpawnOrbDescription^mob=Deer|slimeSpawnOrbDescription^mob=Slime|wolfSpawnOrbDescription^mob=Wolf|wildcatSpawnOrbDescription^mob=Wildcat|spiritGolemSpawnOrbDescription^mob=Spirit Golem|spiritWolfSpawnOrbDescription^mob=Spirit Wolf|spiritBearSpawnOrbDescription^mob=Spirit Bear|spiritStagSpawnOrbDescription^mob=Spirit Stag|spiritGorillaSpawnOrbDescription^mob=Spirit Gorilla|bearSpawnOrbDescription^mob=Bear|stagSpawnOrbDescription^mob=Stag|goldWatermelonStagSpawnOrbDescription^mob=Gold Watermelon Stag|gorillaSpawnOrbDescription^mob=Gorilla|caveGolemSpawnOrbDescription^mob=Cave Golem|draugrZombieSpawnOrbDescription^mob=Draugr Zombie|draugrSkeletonSpawnOrbDescription^mob=Draugr Skeleton|frostGolemSpawnOrbDescription^mob=Frost Golem|frostZombieSpawnOrbDescription^mob=Frost Zombie|frostSkeletonSpawnOrbDescription^mob=Frost Skeleton|draugrKnightSpawnOrbDescription^mob=Draugr Knight|draugrHuntressSpawnOrbDescription^mob=Draugr Huntress|magmaGolemSpawnOrbDescription^mob=Magma Golem|draugrWarperSpawnOrbDescription^mob=Draugr Warper|frostWraithSpawnOrbDescription^mob=Frost Wraith|draugrReaverSpawnOrbDescription^mob=Draugr Reaver|stalkerSpawnOrbDescription^mob=Stalker|croneSpawnOrbDescription^mob=Crone|ironGuardianSpawnOrbDescription^mob=Iron Guardian|goldGuardianSpawnOrbDescription^mob=Gold Guardian|diamondGuardianSpawnOrbDescription^mob=Diamond Guardian|moonstoneGuardianSpawnOrbDescription^mob=Moonstone Guardian|tikiTerrorSpawnOrbDescription^mob=Tiki Terror|auraXpPotionDescription|splashAuraXpPotionDescription|firecrackerDescription|firecrackerPebbleDescription|spearDescription|daggerDescription|boomerangDescription|clubDescription|maceDescription|whipDescription|=Take it to the Lottery stall in the spawn hub to redeem it for a reward.|clockDescription|=Use to permanently advance your Sword tier for this match. Share spare upgrades with your team.|=Use to permanently advance your Armour tier for this match. Share spare upgrades with your team.|=Use to permanently advance your Pickaxe and Axe tier for this match. Share spare upgrades with your team.|=Earned from lucky blocks, kills and beds. Spend them at your base's Lucky Trader and Lucky Upgrades.|=Keep one in your inventory. Falling into the void uses it up and puts you back on solid ground.|=A random lucky effect for everyone it splashes, you included. Usually good!|=A random unlucky effect for everyone it splashes, you included. Usually bad!|=Throw near an enemy or mob to swap places with them.|=A shiny golden four-leaf clover.|=Sticks where it lands and goes off by itself.|=Bursts on the first thing it hits.|=Sticks where it lands. Set them all off with Attack.|=Splits into five bomblets.|=Flies straight and bursts on impact.|elementalShardDescription|forgeFragmentDescription|=Ruby calls it cracked, not beaten. A sturdy pickaxe ready for the stubborn stone in her mine.|swordBladeDescription|swordGuardDescription|swordHandleDescription|cagedMobDescription", Lk),
-      Bk = new Map,
-      Ik = new Map;
-    let dk = -1;
-
-    function lk(kk, Rk, jk) {
-      dk !== (0, yk.j)() && (dk = (0, yk.j)(), Bk.clear(), Ik.clear());
-      let rk = kk.get(Rk);
-      return void 0 === rk && (rk = jk(), void 0 !== rk && kk.set(Rk, rk)), rk
-    }
-    const Sk = Ek("_$CW+###Y$#b'#%$=%/#I'%##7%))+%[%(#%9##%)(#%9(#%?(I$%'('%%('%%('%%('%#(%%%('%%('%%('%#(%%%('%#('%%('%%('%%('%%('%#(%%#(%%#(%%%('%#(%%%(#%I%##%%)M&%A)A%A)b&%b&(Q.%)(#%)(W%%#(1%#(-%#(#%#(Q$%#(G(%/(#%1('%I%$O&%+$+&3(-$%%+$+&3(-$%%+$+&3(-$%%+$+&3(-$?&#%#$3(-$+&#%#$3(-$+&#%#$3(-$+&#%#$3(-$+&+%#$;%#$I$%#$1%#$5%+&W$%#$O$%/&#$-%#$I%%", "Tool|Item|Armour|GrayscaleArmour|Chargeable|FullAuto|Directional|Gun", Gk),
-      qk = Ek("J,##O$##$#%/$#%/$#%/$-%9$1%#$)%A$#%b&$1%-$[+%S%$%%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%9$M2#+%-$#%/$#%/$#%/$#%%$-&/$-%+$9%3$-%E$$b%%I%$A%#$%%=$b(&-$-&#%/$#%/$#%/$#%%$-&)%'$-%#$7%M'$E+%#$%%#$?%K)$5%#$-&#%%$#%+$#%/$#%/$#%/$#%%$-&Q$%#$-&'%#$C$%C%$b.&1%#$-&'%+$#%/$#%/$#%/$#%%$-&)%%$5%/$%%E$$O%%%$#%-$#%#$#%#$^<%#$b)%#$+%)$1%)$1%)$)%%$G*%#$I1%A$+%O$$#%#$A%)$U%%#$b%%A$E%%#$#%%$I$%'$5%%$#%#$-&U$%I$$bO$#)$bV('CQ$%+$Y/%G%$1&;$1&I($)&=$A&U%$#%#$-%1$7%^)$Y$&=$b&%1$b&%)$b*%5$)%+$5%A$)%I'$b-%5$^$###Y$#b'#%(=)/#I')##7))-+)[%,#)9##)),#)9,#)?,I$)',')%,')%,')%,')#,%)%,')%,')%,')#,%)%,')#,')%,')%,')%,')%,')#,%)#,%)#,%)%,')#,%)%,#)I%##)%-M&)A-A)A-b&)b&,Q.)),#)),W%)#,1)#,-)#,#)#,Q$)#,G()/,#)1,')I%(O&)+(+*3,-(%)+(+*3,-(%)+(+*3,-(%)+(+*3,-(?*#)#(3,-(+*#)#(3,-(+*#)#(3,-(+*#)#(3,-(+*+)#(;)#(I$)#(1)#(5)+*W$)#(O$)/*#(-)#(I%)", "CubeBlock|TwoDBlock|SlabBlock|StairsBlock|TwoDTool|TwoDItem|TwoDArmour|GrayscaleTwoDArmour|Chargeable|FullAuto|Directional|Gun", Gk),
-      nk = Ek(".IE,#%#%#%#%#%#%#%#%%%#%#%#%%%#%#%#", "30|20|16|1|2|5|7|12|8|100|21|24|22|75", Number),
-      Kk = Ek("&cW+#####%####################$#%#,#%#####,%&#)#,#.#%#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1$HD$'#*#/#,#&$8'#*#/#,#&$8'#*#/#,#&$8'#*#/#,#&$1'#*#&#/#,#'#*#&#/#,#'#*#&#/#,$3'#*#&#/#,$3'#*#&#/#,$3'#*#&#/#,$3'#*#&#/#,$_$-#######&$U$######7#'#)#4", "0.07|0.09|0.11|0.13|0.18|0.21|0.24|0.22|0.1|0.14|0.16|0.19|0.05|0.06|0.08|0.25|0.12|0.2|0|0.27|0.15", Number),
-      ak = Ek("$TY,#######%#$J&($<($<($<($A($7($7($7(", "18|20|22|25|28", Number),
-      pk = Ek(">IE,#%#)$)%9$", "none|sniper", Gk),
-      zk = Ek("*IE,#%#%#%#%$%#)&%(%%%$%%)$)'%&", "semi_automatic|submachine|rifle|pistol|shotgun", Gk),
-      Fk = Ck("]%__+#c&M.$4E2$44$44$44$49$4/$4/$4/$"),
-      Hk = Ck("$a&#$9$Z$K?$&;$$[($(c($6Y&$$)$$$$&G%$*$$$*$(V*$Z$V$$$#$$#$&+$$#$$%$$$$$$$$$$&$$$#$$($,E0$$T&$&V$$D$`-$(%$6*$$%$T$M$$$L%$6;$$$$$2$$W:$*D^%$$N%$BB$BB$BB$BB$BB$BB$BB$BB$BB$BB$BB$2O'$2*$2*$2*$2*$2*$2*$2*$2*$2*$:*$0=$&^$$$N$$(Q$$$]$$.#$&6$$K%$:.$*I$$*&$*S+$V$,$H&&$.G)$"),
-      Zk = Ek("$VW+#######%#$ZD$$#%#&#'%(#$#%#&#'%(#$#%#&#'%(#$#%#&#'%(#$#%#&#'%(#$#%#&#'%($]$(.1($'(.1($'(.1($'(.1($2(.+($((.+($((.+($((.+($C&($@$", "1|2|3|4|5", (kk => "" === kk ? null : Number(kk))),
-      tk = Ek("$F(#$%$$&#$)%$)%$0$$,$$%$$&$$6$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$@$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$'$$I$%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$.#$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$2%$)%$)%$,&$.$$.$$'$$&$$%$$'$$7$$%$$%$$%$$%$$%$$%$$%$$5#$%#$9#$J$&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$-&$'%$)%$)%$,&$'$$:$$G%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$B<$$R$$$%$$-$$%$$;&$0%$)%$)%$,&$'$$%$$%$$%$$%$$%$$&&$/$$%$$&$$F$&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'$$%$$&&$/%$)%$)%$,&$'$$)$$N%$$,&$%#$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$;$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$'$$%$$%$$%$$%$$%$$%$$%$$%$$'$$X$&$%*$5&$%*$I$$$&$$&$$&$$&$$6$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$&$$%$$*&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$U$&$'&$'$$)#$7$$%$$%$$%$$%$$?+$8$$%$$%$$%$$%+$7#$'#$+$$%$$%$$%$$%$$6&$'&$&$$&$$%$$%$$%$$9&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$Q^%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$V3$$b$$$F%%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$-$$%$$%$$%$$%$$%$$0$$%$$%$$%$$%$$%$$%$$%$$&$$%$$%$$%$$%$$P$$$*$$)$$)$$)$$)$$&$$>$$+$$)$$A$$8$$)$$)$$)$$)$$*$$B$$,$$%$$%$$%$$%$$&$$-$$?+$b$$$)+$O)$$]+$0F(#$[%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$+#*..:#.@#.,6.*#.&#.&%.$%.($.&$.&%.$%.&$.$%.&%.&%.&%.&%.$%.$$.$$.&$.$%.&$.$P).$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$^(.*&.$M$.$*.$(.$#.$:.0U%.2#.$J&.$%.$8.$%.$8.$%.$8.$%.$=.$%.$3.$%.$3.$%.$3.$%.", "meta,rot1|meta,rot1,closed|meta,rot1,bot|meta,rot1,books6|meta,rot1,books0|meta,rot1,empty|meta,rot1,top|meta,conn,none|meta,input,none|meta,output,none|meta,charging1|meta,dir1", (kk => kk.split(Uk.k).join(Uk.r))),
-      Xk = Ek(",CW+####$/#+#+###+#4####1+##S(+$$#2A#$H%#$%0$%0$%0$%0$%0$%0$%0$%0$%0$U.0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0:C/(:.($Y$$#&#'#(#*++#0$%0&&(&$($$$#&#'#(#*++#0$%0&&(&$($$$#&#'#(#*++#0$%0&&(&$($$$#&#'#(#*++#0$%0&&(&$(?+$#(#0$%0&&(&#(,#+$#(#0$%0&&(&#(,#+$#(#0$%0&&(&#(,#+$#(#0$%0&&(&#(,#+$'$,X$+$=(09+", "Break Speed,Momentum,Mining Yield,Mining Aura|Break Speed,Momentum|Break Speed,Momentum,Lumber Aura|Break Speed,Momentum,Digging Aura|Damage,Attack Speed,Critical Damage|Damage,Attack Speed,Critical Damage,Horizontal Knockback|Break Speed,Momentum,Farming Yield,Farming Aura|Protection,Health,Health Regen|Protection,Health,Health Regen,Knockback Resist|Protection,Health,Health Regen,Stomp Damage|Horizontal Knockback,Vertical Knockback,Damage|Firecracker Cooldown,Firecracker Boost,Gliding Speed|Arrow Speed,Arrow Damage,Quick Charge", (kk => Object.freeze(kk.split(",")))),
-      xk = Ek(",$#0#$-#-$&#%2#%(#$$$$'%B$##%b$&)$$#$#%A&$&#)%,$%#$#%$&%###%:#$$$$##$%)$%%#)$1).)$$#)$))%$#)$%$$&)B%&#)#&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%$$'$&#$$%%$/)$))$))$))$))$))$))$))$))$))$))$))$))$))$))$))&)$#)$%%#$,#%2%%($$$*$$#%#$#)$1)$1)$1)$1)$1)$1)$))$))$))$))$))$)$#%%$$#$$'%$'%$'%$'%$'%$'%$'%$'$$'$$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%(-$#%#$#)$1)$)$$$%$'$-%##*%$$%$$'$$'$#%$%%$%$$'$B#&#)$%)$%)$%)$%)$%)$%)$%)B%*#)$%)$9)$)$$($($$$%)#$&$$$-&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&&($$#%%$$')$1)$)$$$%$')$%$.$)%$$R%)$))$))$))$))$))$))$))$))$))$))$))$))$))$))$))*,$$0'B#'$R$)$%'4%'$%'6%'#%5#%%$'+#$#%'$$#%#$#)$1)$)$$$%$')$%)$%)$%)$%)$%)&%$*'$)+#*$%*$%+#)$%%C%&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$')&)$$'$(#$$#%#$#)$1)$)$$$%$')(%$$'*#$%+/$%+-)6#)#%#+$H$$$#$#).&$#*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*,9+$+*$1*$1*$1*$1*$1*$1*$*+&F$)#*$%*$$*$$*&%+#*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$9*$E$)$)*$&*$&*$&*$&*$6*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$3*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*B'&+)C$'$$)$&)#$$'$$'*(%$$Q'+$:%%+*&+'$$#$$'*$&$$%+$**$=%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$+$$K_%*$I$+#*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$F'*$1*$1*$1*$1*$1*$1*$1*$1*$1*$1**1+&:%#$.Q)%$+%*L2*$V*%<+#,#,-(-,Y)(#,8##&#-*%##-*#,$#,$#,$#,$#,$#,$#,$#,B#,$2,,#,$',$#(&#(4#((#($&($%($%($%($%($%($%($%($%($%($*(#,@..D$#.'-%+'-$++%-+.#().#().#().#(%.#().#().#().#(%.#().#('.#().#().#().#().#(%.#(%.#(%.#().#(%.#(#.&#($#($#($#($#($%($#($#($#($#($#($#($#($#($#($#($#($#-%(#,#(B&,V%R)+.U'.K%((#-#.1-#.--#.#-#.Q$-#.G'-',$&,0*.#(1.#(#-,#(,#(,#(,#(,#(,#($8,$),&7,%-',#(#,-($%(.&(%-',#(#,-($%(.&(%-',#(#,-($%(.&(%-',#(#,-($%(L$&(#-%($%(8&(#-%($%(8&(#-%($%(8&(#-%($%(8&(+-$C',$2,$#,$#,$#,$#,$#,$#,$#,", "nature|building|colours|worldTools|combat|utility|decoration|mobs|tools|materials|food", Gk),
-      Jk = Ek("$b&#$R)#$)%$)%$)%$)%$1%$)%$)%$)%$)%$)%$)%$)%$)%$)%$_7%$'%$'%$'%$'%$'%$'%$-%$'%$'%$'%$'%$'%$'%$'%$a$#$T%%$)%$)%$)%$)%$1%$)%$)%$)%$)%$)%$)%$)%$)%$)%$>#B#'$V$&4%'$%'6%'$)#$b%#$%)$G$%$'%$'%$'%$'%$'%$'%$-%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$-%$'%$'%$'%$'%$'%$'%$'%$`'%$9%$9%$9%$9%$Q$%$9%$9%$9%$9%$9%$9%$9%$9%$9%$9%&U(&$&%$$%$$%$'%$$%$$%$$%$'%$$%$$%$$%$$%$$%$$%$$%$$%$9%$E$&D$[*$$$&$&&$P5%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%*CZ&)c'CD$%&N$%<#%(G$&$%&&#&&Q)&$#&$#&$#&$#&$%&$#&$#&$#&$#&$#&$#&$#&$#&$#&$#&$#&&,%<#%*W))$-)BS(%B$%&O*#$[-*", "6|2|8|10|17|9|32", Number);
-
-    function Nk(kk) {
-      const Rk = Dk(kk);
-      return null !== Rk ? Rk : lk(Bk, kk, (() => {
-        const Rk = (0, yk.f)(kk);
-        return void 0 === Rk ? void 0 : (0, Uk.G)(Rk)
-      }))
-    }
-
-    function vk(kk) {
-      const Rk = bk(kk);
-      return null !== Rk ? Rk : lk(Ik, kk, (() => {
-        var Rk;
-        return null !== (Rk = (0, Uk.C)(Nk(kk))) && void 0 !== Rk ? Rk : void 0
-      }))
-    }
-
-    function fk(kk) {
-      return Sk(kk)
-    }
-
-    function ik(kk) {
-      return qk(kk)
-    }
-
-    function Vk(kk) {
-      return nk(kk)
-    }
-
-    function sk(kk) {
-      return Kk(kk)
-    }
-
-    function uk(kk) {
-      return ak(kk)
-    }
-
-    function Pk(kk) {
-      return pk(kk)
-    }
-
-    function mk(kk) {
-      return zk(kk)
-    }
-
-    function hk(kk) {
-      return 0 !== Hk(kk)
-    }
-
-    function gk(kk) {
-      return Zk(kk)
-    }
-
-    function ek(kk) {
-      return 0 !== Fk(kk)
-    }
-
-    function Wk(kk) {
-      const Rk = tk(kk);
-      if (void 0 === Rk || Rk.startsWith(Uk.n)) return null === Rk || void 0 === Rk ? void 0 : Rk.slice(Uk.n.length);
-      const jk = (0, yk.f)(kk);
-      return void 0 === jk ? void 0 : `${jk}${Uk.r}${Rk}`
-    }
-
-    function Ok(kk) {
-      var Rk;
-      return null !== (Rk = Xk(kk)) && void 0 !== Rk ? Rk : Ak
-    }
-    let Mk = null;
-
-    function kR() {
-      if (null === Mk) {
-        const kk = [],
-          Rk = new Uk.s(Yk);
-        let jk = 0;
-        for (; !Rk.done;) jk += (0, Uk.I)(Rk.next()), kk.push(jk);
-        Mk = Object.freeze(kk)
-      }
-      return Mk
-    }
-
-    function RR(kk) {
-      return xk(kk)
-    }
-
-    function jR(kk, Rk) {
-      var jk;
-      return 0 !== ((null !== (jk = Jk(kk)) && void 0 !== jk ? jk : 0) & Rk)
-    }
-
-    function rR(kk) {
-      return jR(kk, Uk.b.OnlyInSearch)
-    }
-
-    function YR(kk) {
-      return jR(kk, Uk.b.OnlyInCategory)
-    }
-
-    function QR(kk) {
-      return jR(kk, Uk.b.DevOnly)
-    }
-
-    function wR(kk) {
-      return !jR(kk, Uk.b.HiddenByDefault) && void 0
-    }
-
-    function TR(kk, Rk, jk, rk) {
-      var Yk;
-      const Qk = null !== (Yk = Jk(kk)) && void 0 !== Yk ? Yk : 0;
-      return 0 !== (Qk & Uk.b.DisabledInPublicLobbies) && Rk || 0 !== (Qk & Uk.b.DisabledInProduction) && !0 || !jk || !rk && 0 !== (Qk & Uk.b.DevOnly)
-    }
-    let cR = null;
-
-    function yR() {
-      if (null === cR) {
-        const kk = wk.split(Uk.r),
-          Rk = new Map,
-          jk = new Uk.s(Qk);
-        let rk = 0,
-          Yk = 0;
-        for (; !jk.done;) {
-          rk += (0, Uk.I)(jk.next());
-          const Qk = jk.next();
-          Rk.set(rk, Object.freeze(kk.slice(Yk, Yk + Qk))), Yk += Qk
+    function KE(EE, mE) {
+      EE.forEachWorkerOut(((XE, OE, pE) => {
+        if ((0, uE.re)(XE)) try {
+          var lE;
+          null === (lE = mE.worldgen) || void 0 === lE || lE.take(XE, pE)
+        } catch (DE) {
+          EE.crash(hE, DE)
+        } else try {
+          var UE;
+          null === (UE = mE.mesh) || void 0 === UE || UE.take(XE, OE, pE)
+        } catch (DE) {
+          EE.crash(fE, DE)
         }
-        cR = Rk
+      }))
+    }
+    const gE = 1048576;
+
+    function WE(EE, mE) {
+      let XE = !1;
+      const uE = () => {
+        XE = !1, mE()
+      };
+      return () => {
+        !XE && EE.cursor >= gE && (XE = !0, queueMicrotask(uE))
       }
-      return cR
+    }
+    const xE = new Set([PE, oE, hE, fE]);
+
+    function NE(EE) {
+      return RE.has(EE.site) ? EE.error instanceof WebAssembly.RuntimeError || (0, OE.i)(EE.error) : !xE.has(EE.site) && EE.error instanceof Error
+    }
+    const FE = "events",
+      wE = [],
+      GE = "debugLog",
+      vE = "terrainTextures",
+      nE = "setShaderPack",
+      VE = "sunShadowTextures",
+      YE = "joinWarm",
+      kE = {
+        Home: 0,
+        Play: 1,
+        Joined: 2
+      },
+      rE = new TextDecoder;
+
+    function ZE(EE, mE) {
+      const {
+        site: XE,
+        error: OE,
+        header: pE
+      } = EE, lE = pE ? (0, uE.oe)(pE.lastError) : "noFrame", UE = `CORE-${XE===PE?lE:XE}`, DE = null === OE || void 0 === OE ? "" : ` ${(0,IE.k)(OE)}`, qE = {
+        site: XE,
+        wasmBuild: mE.wasm,
+        clientVersion: mE.client
+      };
+      return pE && (qE.status = String(pE.status), qE.lastError = lE, qE.lastErrorCode = String(pE.lastError), qE.lastErrorDetail = String(pE.lastErrorDetail), qE.errorCount = String(pE.errorCount), qE.frameIndex = String(pE.frameIndex), qE.tickIndex = String(pE.tickIndex)), {
+        code: UE,
+        message: `core ${XE}, last error ${lE};${DE}`,
+        details: qE
+      }
+    }
+    class dE {
+      constructor(EE, mE, XE) {
+        let uE = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        this.core = EE, this.memory = mE, this.handlers = XE, this.webGpu = uE, this.rings = void 0, this.lastHeader = null, this.lastFrameKind = "none", this.coreReturnedMs = 0, this.timesEvents = !1, this.eventsReadMs = 0, this.stopped = !1, this.netKept = 0, this.keptFrames = 0, this.headerBuffer = null, this.header = new Uint32Array(0), this.loadCountsBuffer = null, this.loadCounts = new Uint32Array(0), this.unsentUiPrefs = null, this.eventWalker = null, this.netOffsets = [], this.frameEvents = {
+          ptr: 0,
+          len: 0,
+          net: wE,
+          netOffsets: this.netOffsets,
+          kind: "none"
+        }, this.unsentEnvPrefs = null, this.unsentLookPrefs = null, this.envEvents = [], this.graceEvents = [], this.unsentOptions = [], this.optionsDropped = 0, this.drawsHeld = !1, this.gameHost = null, this.atSendsStop = !1, this.rings = new qE(EE, mE)
+      }
+      get netKeptFrames() {
+        return this.keptFrames
+      }
+      get netWrittenSinceFrame() {
+        return this.rings.net.cursor - this.netKept
+      }
+      hasPendingCommands() {
+        return this.rings.cmd.cursor > 0
+      }
+      framePaces(EE) {
+        if (this.stopped || this.drawsHeld) return !1;
+        try {
+          return this.core.R7(EE)
+        } catch (mE) {
+          return this.crash(AE, mE), !1
+        }
+      }
+      renderMid(EE) {
+        if (this.stopped || this.drawsHeld || !this.writePendingInput()) return uE.$b.Refused;
+        try {
+          return this.core.DL(EE, this.rings.input.cursor)
+        } catch (mE) {
+          return this.crash(AE, mE), uE.$b.Refused
+        }
+      }
+      midRefusal(EE) {
+        if (this.stopped || this.drawsHeld || void 0 === this.core.CEE) return eE;
+        try {
+          return this.core.CEE(EE)
+        } catch (mE) {
+          return this.crash(AE, mE), eE
+        }
+      }
+      get isStopped() {
+        return this.stopped
+      }
+      frame(EE, mE) {
+        var XE;
+        let pE = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        if (this.stopped) return !1;
+        if (!this.writePendingInput()) return !1;
+        const {
+          input: lE,
+          net: UE,
+          worker: DE,
+          cmd: qE
+        } = this.rings, CE = UE.cursor, IE = mE && !this.drawsHeld;
+        let cE = uE.Z.Fatal;
+        const eE = lE.cursor,
+          oE = DE.cursor,
+          JE = qE.cursor;
+        let yE, bE = null;
+        const HE = this.handlers.onSends;
+        try {
+          const mE = (IE ? uE.pb.Draws : 0) | (pE ? uE.pb.NetAll : 0) | (HE ? uE.pb.StopForSends : 0);
+          cE = (0, ME.g)((() => {
+            let XE = this.core.frame(EE, eE, UE.cursor, oE, mE, JE);
+            for (; XE === uE.Cd && HE;) {
+              var OE;
+              if (yE ??= null === (OE = this.gameHost) || void 0 === OE ? void 0 : OE.takeFault(), void 0 === yE && !this.takeSends(HE)) return uE.Z.Fatal;
+              XE = this.core.bL()
+            }
+            return XE
+          }))
+        } catch (vE) {
+          bE = {
+            error: vE
+          }
+        }
+        this.coreReturnedMs = performance.now(), this.eventsReadMs = 0, this.frameEvents.afterWalkMs = this.timesEvents ? 0 : void 0, yE ??= null === (XE = this.gameHost) || void 0 === XE ? void 0 : XE.takeFault();
+        const hE = this.stopped || null !== bE || void 0 !== yE;
+        this.rings.reset(hE ? lE.cursor : eE, hE ? DE.cursor : oE, hE ? qE.cursor : JE);
+        const QE = null === bE && void 0 === yE,
+          SE = QE && !this.stopped && cE === uE.Z.Fatal && 0 === this.core.mEE(),
+          iE = QE && !SE ? this.headerView() : null,
+          sE = SE ? {
+            ...null !== (RE = this.lastHeader) && void 0 !== RE ? RE : (0, uE.Ee)(new Uint32Array(uE.ub)),
+            status: uE.Z.Fatal,
+            lastError: uE.W.CoreBusy,
+            lastErrorDetail: 0
+          } : null === iE ? null : (0, uE.Ee)(iE);
+        var RE;
+        null !== sE && (this.lastHeader = sE);
+        const BE = null !== sE && cE !== uE.Z.Fatal,
+          fE = BE && null !== iE ? iE[uE.wb.NetInKept] : 0,
+          KE = BE && fE <= CE && fE % 4 === 0 ? fE : null;
+        var gE, WE;
+        null !== sE && null !== KE && cE === uE.Z.Errors && (null === (gE = (WE = this.handlers).onErrors) || void 0 === gE || gE.call(WE, sE));
+        const xE = null === KE ? wE : this.readEvents(CE);
+        if (UE.consume(CE - (null !== KE && void 0 !== KE ? KE : 0)), this.timesEvents && (this.eventsReadMs = performance.now()), this.netKept = null !== KE && void 0 !== KE ? KE : 0, this.keptFrames = this.netKept > 0 ? this.keptFrames + 1 : 0, null !== bE) return this.crash(AE, void 0 === yE || yE instanceof OE.c ? bE.error : yE), !1;
+        if (void 0 !== yE || null === sE) return this.crashOn(AE, yE), !1;
+        if (SE) return this.crash(PE, null), !1;
+        const NE = this.headerView()[uE.wb.FrameDraw];
+        if (this.lastFrameKind = (0, LE.f)(IE, NE), cE === uE.Z.Fatal) return this.crash(PE, null), !1;
+        if (null === KE) return this.crash(TE, `the core kept ${fE} of ${CE} net-in bytes`), !1;
+        if (this.eventWalker) {
+          if (this.stopped) return !1;
+          const EE = this.frameEvents,
+            mE = this.headerView();
+          EE.ptr = mE[uE.wb.EventsPtr], EE.len = mE[uE.wb.EventsLen], EE.net = xE, EE.kind = this.lastFrameKind;
+          try {
+            this.eventWalker(EE)
+          } catch (vE) {
+            return this.crashOn(jE, vE), !1
+          }
+          return this.handEnvEvents()
+        }
+        for (const uE of xE) {
+          if (this.stopped) return !1;
+          try {
+            var FE, GE;
+            null === (FE = (GE = this.handlers).onNetEvent) || void 0 === FE || FE.call(GE, uE)
+          } catch (vE) {
+            return this.crashOn(zE, vE), !1
+          }
+        }
+        return this.handEnvEvents()
+      }
+      handEnvEvents() {
+        for (const pE of this.graceEvents) {
+          if (this.stopped) return !1;
+          try {
+            var EE, mE;
+            null === (EE = (mE = this.handlers).onReconnectGrace) || void 0 === EE || EE.call(mE, pE)
+          } catch (OE) {
+            return this.crashOn(zE, OE), !1
+          }
+        }
+        for (const pE of this.envEvents) {
+          if (this.stopped) return !1;
+          try {
+            var XE, uE;
+            null === (XE = (uE = this.handlers).onEnvEvent) || void 0 === XE || XE.call(uE, pE)
+          } catch (OE) {
+            return this.crashOn(QE, OE), !1
+          }
+        }
+        return !this.stopped
+      }
+      setEventWalker(EE) {
+        this.eventWalker = EE
+      }
+      get afterWalkMs() {
+        var EE;
+        return null !== (EE = this.frameEvents.afterWalkMs) && void 0 !== EE ? EE : 0
+      }
+      writePendingInput() {
+        if (this.stopped) return !1;
+        const {
+          input: EE
+        } = this.rings;
+        try {
+          const mE = this.unsentUiPrefs;
+          mE && EE.writeRecord(uE.Cb.UiPrefs, 0, mE.nametagCutDistance, 0, (0, uE.Ie)(mE)) && (this.unsentUiPrefs = null);
+          const XE = this.unsentEnvPrefs;
+          XE && EE.writeRecord(uE.Cb.EnvPrefs, (0, uE.pe)(XE), XE.fogChunks, 0, 0) && (this.unsentEnvPrefs = null);
+          const OE = this.unsentLookPrefs;
+          OE && EE.writeRecord(uE.Cb.Sensitivity, 0, OE.mouse, OE.touch, (0, cE.g)(OE.fovPercent)) && (this.unsentLookPrefs = null);
+          let pE = 0;
+          for (const {
+              aux: uE,
+              payload: lE
+            }
+            of this.unsentOptions) {
+            if (!EE.writeOptions(uE, lE)) {
+              if (EE.cursor > 0) break;
+              this.optionsDropped++
+            }
+            pE++
+          }
+          pE > 0 && this.unsentOptions.splice(0, pE)
+        } catch (mE) {
+          return this.crash(JE, mE), !1
+        }
+        return !0
+      }
+      setHoldDraws(EE) {
+        this.drawsHeld = EE
+      }
+      setUiPrefs(EE) {
+        this.unsentUiPrefs = {
+          ...EE
+        }
+      }
+      setEnvPrefs(EE) {
+        this.unsentEnvPrefs = {
+          ...EE
+        }
+      }
+      setLookPrefs(EE) {
+        this.unsentLookPrefs = {
+          ...EE
+        }
+      }
+      queueOptions(EE, mE) {
+        return !this.isStopped && (mE.byteLength > uE.sc.PayloadMaxBytes ? (this.optionsDropped++, !1) : (this.unsentOptions.push({
+          aux: EE,
+          payload: mE
+        }), !0))
+      }
+      setChunkCap(EE) {
+        return this.callCore("setChunkCap", null, (mE => mE.xEE(EE)))
+      }
+      shedMemory(EE) {
+        const mE = this.callCore("shedMemory", null, (mE => mE.dEE(EE)));
+        return 0 === mE ? null : mE
+      }
+      releaseLeftGame() {
+        this.callCore("releaseLeftGame", void 0, (EE => {
+          EE.JEE()
+        }))
+      }
+      addDistanceInUse() {
+        const EE = this.callCore("addDistanceInUse", null, (EE => EE.R_()));
+        return 0 === EE ? null : EE
+      }
+      setChunkAddDistance(EE, mE) {
+        return this.callCore("setChunkAddDistance", !1, (XE => XE.WEE(EE, mE)))
+      }
+      setGameHost(EE) {
+        return this.callCore("setGameHost", !1, (mE => (mE.Y5(EE), this.gameHost = EE, !0)))
+      }
+      setAntiCheatProbes(EE) {
+        return this.callCore("setAntiCheatProbes", !1, (mE => mE.fEE(EE)))
+      }
+      setAmbientOcclusion(EE) {
+        this.callCore("setAmbientOcclusion", void 0, (mE => {
+          mE.BEE(EE)
+        }))
+      }
+      setPoseLod(EE) {
+        this.callCore("setPoseLod", void 0, (mE => {
+          mE.GEE(EE)
+        }))
+      }
+      setReleaseHiddenDayNight(EE) {
+        this.callCore("setReleaseHiddenDayNight", void 0, (mE => {
+          mE.uZ(EE)
+        }))
+      }
+      setAmbient(EE) {
+        this.callCore("setAmbient", void 0, (mE => {
+          mE.eL(EE)
+        }))
+      }
+      setDebugLog(EE, mE) {
+        this.callCore(GE, void 0, (XE => {
+          XE.cL(EE, mE)
+        }))
+      }
+      takeDebugLog(EE) {
+        return this.callCore(GE, [], (mE => mE.LL(EE)))
+      }
+      setTextureLayers(EE) {
+        return this.callCore("setTextureLayers", !1, (mE => mE.rEE(EE)))
+      }
+      setBlockColours(EE) {
+        let {
+          blocks: mE,
+          counts: XE,
+          values: uE
+        } = EE;
+        return this.callCore("setBlockColours", !1, (EE => EE.Xk(mE, XE, uE)))
+      }
+      terrainTextureNames() {
+        return this.callCore(vE, [], (EE => EE.XmE()))
+      }
+      setTerrainTextures(EE, mE, XE, uE) {
+        return this.callCore(vE, !1, (OE => OE.kEE(EE, XE, mE, uE)))
+      }
+      setShaderPack(EE, mE, XE, uE, OE, pE) {
+        return this.callCore(nE, !1, (lE => {
+          var UE, DE;
+          return null !== (UE = null === (DE = lE.nEE) || void 0 === DE ? void 0 : DE.call(lE, EE, mE, XE, uE, OE, pE)) && void 0 !== UE && UE
+        }))
+      }
+      setShaderPackPreset(EE, mE) {
+        return this.callCore(nE, !1, (XE => {
+          var uE, OE;
+          return null !== (uE = null === (OE = XE.zN) || void 0 === OE ? void 0 : OE.call(XE, EE, mE)) && void 0 !== uE && uE
+        }))
+      }
+      setShaderPackSeconds(EE) {
+        return this.callCore(nE, !1, (mE => !!mE.VEE && (mE.VEE(EE), !0)))
+      }
+      warmBeforeJoin(EE, mE, XE) {
+        mE !== kE.Joined && (0, CE.i)(this.webGpu) || this.callCore(YE, void 0, (uE => {
+          var OE;
+          null === (OE = uE.o5) || void 0 === OE || OE.call(uE, EE, mE, XE)
+        }))
+      }
+      firstViewTerrainCodes() {
+        return this.callCore(YE, null, (EE => {
+          var mE, XE;
+          return null !== (mE = null === (XE = EE.B5) || void 0 === XE ? void 0 : XE.call(EE)) && void 0 !== mE ? mE : null
+        }))
+      }
+      sunShadowWantedTextures() {
+        return this.callCore(VE, null, (EE => {
+          var mE, XE;
+          return null !== (mE = null === (XE = EE.aEE) || void 0 === XE ? void 0 : XE.call(EE)) && void 0 !== mE ? mE : null
+        }))
+      }
+      setSunShadowTexture(EE, mE, XE, uE, OE) {
+        this.callCore(VE, void 0, (pE => {
+          var lE;
+          null === (lE = pE.YEE) || void 0 === lE || lE.call(pE, EE, mE, XE, uE, OE)
+        }))
+      }
+      takeSunShadowWarnings() {
+        return this.callCore(VE, [], (EE => {
+          var mE, XE;
+          return null !== (mE = null === (XE = EE.EmE) || void 0 === XE ? void 0 : XE.call(EE)) && void 0 !== mE ? mE : []
+        }))
+      }
+      sunShadowsHeld() {
+        return this.callCore(VE, null, (EE => {
+          var mE, XE;
+          return null !== (mE = null === (XE = EE.tEE) || void 0 === XE ? void 0 : XE.call(EE)) && void 0 !== mE ? mE : null
+        }))
+      }
+      shaderPackSpotFrames() {
+        return this.callCore(oE, null, (EE => {
+          var mE, XE;
+          return null !== (mE = null === (XE = EE.ZEE) || void 0 === XE ? void 0 : XE.call(EE)) && void 0 !== mE ? mE : null
+        }))
+      }
+      callCore(EE, mE, XE) {
+        if (this.stopped) return mE;
+        try {
+          return XE(this.core)
+        } catch (uE) {
+          return this.crash(EE, uE), mE
+        }
+      }
+      readEvents(EE) {
+        this.netOffsets.length = 0;
+        const mE = this.headerView(),
+          XE = mE[uE.wb.EventsPtr],
+          OE = mE[uE.wb.EventsLen];
+        if (this.envEvents.length = 0, this.graceEvents.length = 0, 0 === OE) return wE;
+        const pE = [],
+          lE = this.memory().buffer;
+        if (XE % 4 !== 0 || XE + OE > lE.byteLength) return this.crash(FE, `events of ${OE} bytes at ${XE} outside ${lE.byteLength} bytes of memory`), wE;
+        const UE = new DataView(lE, XE, OE),
+          DE = this.rings.net,
+          qE = (mE, XE) => mE + XE <= EE ? DE.copyWritten(mE, XE) : null;
+        let CE = 0;
+        for (; CE < OE;) {
+          const EE = CE + uE.db,
+            mE = EE <= OE ? UE.getUint32(CE, !0) : -1,
+            DE = mE >>> 16;
+          if (mE < 0 || DE > OE - EE) return this.crash(FE, `event record at ${CE} overruns its ${OE} bytes`), wE;
+          const QE = 65535 & mE,
+            SE = mE => UE.getUint32(EE + 4 * mE, !0);
+          if (QE === uE.eb.RawMessage) {
+            const EE = DE >= uE.Vc.BYTES ? 65535 & SE(1) : -1,
+              mE = EE === uE.Vc.STRING_TYPE,
+              XE = DE === (mE ? uE.Vc.STRING_TYPE_BYTES : uE.Vc.BYTES) ? qE(SE(2), SE(3)) : null,
+              OE = mE && XE ? qE(SE(4), SE(5)) : null;
+            if (!XE || mE && !OE) return this.crash(FE, `RawMessage at ${CE} of ${DE} bytes names bytes outside net-in`), wE;
+            this.netOffsets.push(CE), pE.push({
+              type: "message",
+              conn: SE(0),
+              iD: EE,
+              payloadKind: SE(1) >>> 16,
+              payload: XE,
+              stringType: OE ? rE.decode(OE) : null
+            })
+          } else if (QE === uE.eb.CoreErrors) {
+            var IE, cE;
+            const EE = DE >= 4 ? SE(0) : -1;
+            if (EE < 0 || EE > uE.U.PAIRS_MAX || DE !== 4 * (uE.U.FIXED_WORDS + uE.U.PAIR_WORDS * EE)) return this.crash(FE, `CoreErrors at ${CE} of ${DE} bytes`), wE;
+            const mE = [];
+            for (let XE = 0; XE < EE; XE++) mE.push({
+              code: SE(1 + 2 * XE),
+              detail: SE(2 + 2 * XE)
+            });
+            null === (IE = (cE = this.handlers).onCoreErrors) || void 0 === IE || IE.call(cE, mE, SE(1 + 2 * EE))
+          } else if (QE === uE.eb.RenderReload) {
+            var LE, ME;
+            if (DE !== uE.kd.BYTES) return this.crash(FE, `RenderReload at ${CE} of ${DE} bytes`), wE;
+            null === (LE = (ME = this.handlers).onRenderReload) || void 0 === LE || LE.call(ME, SE(0), SE(1), SE(2))
+          } else if (QE === uE.eb.JoinPreloadEnded) {
+            var eE, AE;
+            if (DE !== uE.Jb.BYTES) return this.crash(FE, `JoinPreloadEnded at ${CE} of ${DE} bytes`), wE;
+            null === (eE = (AE = this.handlers).onJoinPreloadEnded) || void 0 === eE || eE.call(AE, {
+              chunks: SE(uE.Jb.CHUNKS),
+              bytes: SE(uE.Jb.BYTES_HELD),
+              asked: SE(uE.Jb.ASKED),
+              replaced: SE(uE.Jb.REPLACED),
+              dropped: SE(uE.Jb.DROPPED)
+            })
+          } else if (QE === uE.eb.Images) {
+            var PE, oE;
+            null === (PE = (oE = this.handlers).onImages) || void 0 === PE || PE.call(oE, new Uint8Array(lE.slice(XE + EE, XE + EE + DE)))
+          } else if (QE === uE.eb.ModelRequests)
+            for (let XE = 0; XE < DE >>> 2; XE++) {
+              var JE, TE;
+              null === (JE = (TE = this.handlers).onModelRequest) || void 0 === JE || JE.call(TE, SE(XE))
+            } else if (QE === uE.eb.ModelTaken) {
+              var yE, bE;
+              if (DE < 4) return this.crash(FE, `ModelTaken at ${CE} of ${DE} bytes`), wE;
+              const EE = new Uint32Array((DE >>> 2) - 1);
+              for (let mE = 0; mE < EE.length; mE++) EE[mE] = SE(1 + mE);
+              null === (yE = (bE = this.handlers).onModelTaken) || void 0 === yE || yE.call(bE, SE(0), EE)
+            } else if (QE === uE.eb.TerrainTexturesWanted) {
+            var HE, hE;
+            if (0 !== DE) return this.crash(FE, `TerrainTexturesWanted at ${CE} of ${DE} bytes`), wE;
+            null === (HE = (hE = this.handlers).onTerrainTexturesWanted) || void 0 === HE || HE.call(hE)
+          } else if (QE === uE.eb.KeepAliveDue) {
+            var jE, zE;
+            if (DE > uE.Nb) return this.crash(FE, `KeepAliveDue at ${CE} of ${DE} bytes`), wE;
+            null === (jE = (zE = this.handlers).onKeepAlive) || void 0 === jE || jE.call(zE, new Uint8Array(lE, XE + EE, DE).slice())
+          } else if (QE === uE.eb.ConnectionState) {
+            if (DE !== uE.G) return this.crash(FE, `ConnectionState at ${CE} of ${DE} bytes`), wE;
+            this.netOffsets.push(CE), pE.push({
+              type: "connection",
+              conn: SE(0),
+              phase: SE(1),
+              code: 0 | SE(2)
+            })
+          } else if (QE === uE.eb.EnvLighting || QE === uE.eb.SkyImages) {
+            if (DE !== (QE === uE.eb.EnvLighting ? uE.bb : uE.Gd)) return this.crash(FE, `event ${QE} at ${CE} of ${DE} bytes`), wE;
+            this.envEvents.push({
+              kind: QE,
+              payload: new Uint8Array(lE.slice(XE + EE, XE + EE + DE))
+            })
+          } else if (QE === uE.eb.ReconnectGrace) {
+            if (DE !== uE.Dc) return this.crash(FE, `ReconnectGrace at ${CE} of ${DE} bytes`), wE;
+            const EE = SE(2);
+            this.graceEvents.push({
+              conn: SE(0),
+              graceMs: SE(1),
+              sessionBased: 0 !== (EE & uE.Zc.SessionBased),
+              replayOffer: 0 !== (EE & uE.Zc.ReplayOffer)
+            })
+          }
+          CE = EE + (0, uE.Ce)(DE)
+        }
+        return pE
+      }
+      takeSends(EE) {
+        this.atSendsStop = !0;
+        try {
+          EE()
+        } catch (mE) {
+          this.crashOn(sE, mE)
+        } finally {
+          this.atSendsStop = !1
+        }
+        return !this.stopped
+      }
+      forEachNetOut(EE) {
+        this.forEachOut(bE, "net-out", uE.wb.NetOutPtr, uE.wb.NetOutLen, uE.lc, 0, ((mE, XE, OE, pE) => {
+          const lE = (0, uE.ye)(XE);
+          lE === uE.mc.Frame ? EE((0, uE.ve)(XE), OE) : this.crash(bE, `net-out record at ${pE} is kind ${lE}, not a frame`)
+        }))
+      }
+      forEachWorkerOut(EE) {
+        this.forEachOut(HE, "worker-out", uE.wb.WorkerOutPtr, uE.wb.WorkerOutLen, uE.Td, 4, ((mE, XE, OE, pE) => {
+          const lE = 255 & mE,
+            UE = lE === uE.fe.Init ? this.initOf(OE, pE) : OE;
+          null !== UE && EE(lE, mE >>> 8 & 16777215, UE)
+        }))
+      }
+      initOf(EE, mE) {
+        const XE = this.memory().buffer;
+        if (EE.byteLength !== uE.xb) return this.crash(HE, `worker-out Init record at ${mE} is ${EE.byteLength} bytes, not a view`), null;
+        const OE = new DataView(EE.buffer, EE.byteOffset, uE.xb),
+          pE = OE.getUint32(0, !0),
+          lE = OE.getUint32(4, !0);
+        return pE + lE > XE.byteLength ? (this.crash(HE, `worker-out Init record at ${mE} names ${lE} bytes at ${pE} outside ${XE.byteLength} bytes of memory`), null) : new Uint8Array(XE, pE, lE)
+      }
+      forEachOut(EE, mE, XE, OE, pE, lE, UE) {
+        if (!this.headerReadable()) return;
+        const DE = this.headerView(),
+          qE = DE[XE],
+          CE = DE[OE];
+        if (0 === CE) return;
+        const IE = this.memory().buffer;
+        if (qE % 4 !== 0 || qE + CE > IE.byteLength) return void this.crash(EE, `${mE} of ${CE} bytes at ${qE} outside ${IE.byteLength} bytes of memory`);
+        const cE = new DataView(IE, qE, CE);
+        let LE = 0;
+        for (; LE < CE;) {
+          const XE = LE + pE,
+            OE = XE <= CE ? cE.getUint32(LE + lE, !0) : -1;
+          if (OE < 0 || OE > CE - XE) return void this.crash(EE, `${mE} record at ${LE} overruns its ${CE} bytes`);
+          if (UE(cE.getUint32(LE, !0), cE.getUint32(LE + 4, !0), new Uint8Array(IE, qE + XE, OE), LE), this.stopped) return;
+          LE = XE + (0, uE.Ce)(OE)
+        }
+      }
+      forEachEvent(EE) {
+        if (this.stopped || null === this.lastHeader) return;
+        const mE = this.headerView(),
+          XE = mE[uE.wb.EventsPtr],
+          OE = mE[uE.wb.EventsLen];
+        if (0 === OE) return;
+        const pE = this.memory().buffer;
+        if (XE % 4 !== 0 || XE + OE > pE.byteLength) return void this.crash(FE, `events of ${OE} bytes at ${XE} outside ${pE.byteLength} bytes of memory`);
+        const lE = new DataView(pE, XE, OE);
+        let UE = 0;
+        for (; UE < OE;) {
+          const mE = UE + uE.db,
+            XE = mE <= OE ? lE.getUint32(UE, !0) : -1,
+            pE = XE >>> 16;
+          if (XE < 0 || pE > OE - mE) return void this.crash(FE, `event record at ${UE} overruns its ${OE} bytes`);
+          EE(65535 & XE, lE, mE, pE), UE = mE + (0, uE.Ce)(pE)
+        }
+      }
+      crashOn(EE, mE) {
+        mE instanceof OE.c ? this.crash(FE, mE.message) : this.crash(EE, mE)
+      }
+      retire() {
+        this.stopped = !0
+      }
+      crash(EE, mE) {
+        this.stopped || (this.stopped = !0, this.handlers.onCrash({
+          site: EE,
+          error: mE,
+          header: this.lastHeader
+        }))
+      }
+      headerWord(EE) {
+        return this.headerReadable() ? this.headerView()[EE] : 0
+      }
+      headerReadable() {
+        return !this.stopped && (null !== this.lastHeader || this.atSendsStop)
+      }
+      readLoadCounts(EE) {
+        const mE = this.loadCountWords();
+        return null !== mE && (EE.chunksReceived = mE[uE.Xb.ChunksReceived], EE.chunksCancelled = this.headerView()[uE.wb.ChunksCancelled], EE.chunksStored = mE[uE.Xb.ChunksStored], EE.jobsSent = mE[uE.Xb.JobsSent], EE.jobsDone = mE[uE.Xb.JobsDone], EE.jobsInFlight = mE[uE.Xb.JobsInFlight], EE.workersLive = mE[uE.Xb.WorkersLive], EE.workersRetired = mE[uE.Xb.WorkersRetired], !0)
+      }
+      readWorldgenCounts(EE) {
+        const mE = this.loadCountWords();
+        return null !== mE && (EE.results = mE[uE.Xb.WorldgenResults], EE.workerMs = mE[uE.Xb.WorldgenWorkerMs], EE.II = mE[uE.Xb.WorldgenKept], EE.replaced = mE[uE.Xb.WorldgenReplaced], !0)
+      }
+      readViewQueuedPrograms() {
+        var EE, mE;
+        const XE = null !== (EE = null === (mE = this.loadCountWords()) || void 0 === mE ? void 0 : mE[uE.Xb.ViewQueuedPrograms]) && void 0 !== EE ? EE : 0;
+        return 0 === XE ? null : XE - 1
+      }
+      readFirstViewWait(EE, mE) {
+        const XE = this.loadCountWords();
+        return null === XE ? null : [XE[uE.Xb.FirstViewLinkMs], XE[uE.Xb.FirstViewTerrainMs], XE[uE.Xb.FirstViewHeldMs], XE[uE.Xb.FirstViewOtherMs], XE[uE.Xb.FirstViewGaps], XE[uE.Xb.FirstViewGapMs], EE, mE]
+      }
+      loadCountWords() {
+        if (this.stopped || null === this.lastHeader) return null;
+        const EE = this.core.qL();
+        if (0 === EE) return null;
+        const mE = this.memory().buffer;
+        return mE !== this.loadCountsBuffer && (this.loadCountsBuffer = mE, this.loadCounts = new Uint32Array(mE, EE, uE.Qb)), this.loadCounts
+      }
+      headerView() {
+        const EE = this.memory().buffer;
+        return EE !== this.headerBuffer && (this.headerBuffer = EE, this.header = new Uint32Array(EE, this.core.mEE(), uE.ub)), this.header
+      }
+    }
+  },
+  41404: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => lE,
+      g: () => pE
+    });
+    var uE = XE(7630);
+    let OE = null;
+
+    function pE(EE) {
+      OE = {
+        scanned: !1
+      };
+      try {
+        return EE()
+      } finally {
+        OE = null
+      }
+    }
+
+    function lE() {
+      const EE = OE;
+      if (null === EE) return (0, uE.c)();
+      const mE = (0, uE.c)(!EE.scanned);
+      return EE.scanned = !0, mE
+    }
+  },
+  41515: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => uE
+    });
+    const uE = {
+      webgpu: "rust_webgpu",
+      webgl: "rust_webgl2",
+      webgl1: "rust_webgl1"
+    }
+  },
+  41450: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => DE,
+      f: () => pE,
+      j: () => lE
+    });
+    var uE = XE(5755),
+      OE = XE(5752);
+
+    function pE(EE, mE) {
+      if (void 0 === EE.builtIn) return function(EE, mE) {
+        const XE = EE.filter((EE => (0, uE.h)([EE], mE))),
+          OE = EE => XE.some((mE => mE[EE]));
+        return {
+          sceneDepth: OE("sceneDepth"),
+          sunShadow: OE("sunShadow"),
+          airShadow: OE("airShadow")
+        }
+      }(EE.variants, mE);
+      return {
+        sceneDepth: (0, OE.m)(mE) && OE.c[EE.builtIn].sceneDepth,
+        sunShadow: !1,
+        airShadow: !1
+      }
+    }
+
+    function lE(EE, mE) {
+      return mE && function(EE) {
+        return UE.test(EE)
+      }(EE) ? `${EE}_spot` : EE
+    }
+    const UE = new RegExp(`^(${["builtin","builtin_plantless"].join("|")})_levers\\d+$`);
+
+    function DE(EE) {
+      if (void 0 === EE.builtIn) return "compiled";
+      const mE = EE.plantless ? "builtin_plantless" : "builtin",
+        XE = (0, OE.i)(EE.builtIn);
+      return 0 === XE ? mE : `${mE}_levers${XE}`
+    }
+  },
+  41095: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => UE,
+      g: () => pE,
+      k: () => qE
+    });
+    var uE = XE(8);
+    const OE = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
+
+    function pE(EE) {
+      if (EE instanceof WebAssembly.RuntimeError) return !0;
+      const mE = EE instanceof Error ? EE.stack : void 0;
+      return "string" === typeof mE && OE.test(mE)
+    }
+    const lE = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
+
+    function UE(EE) {
+      var mE;
+      let XE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
+      if (!(EE instanceof Error) || !lE.test(EE.message)) return {};
+      if (!("detached" in XE)) return {
+        arrayBufferDetached: "absent"
+      };
+      return {
+        arrayBufferDetached: (0, uE.U)(null === (mE = (0, uE.P)(XE, "detached")) || void 0 === mE ? void 0 : mE.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
+      }
+    }
+    const DE = 500;
+
+    function qE(EE) {
+      let mE = "[object Object]";
+      try {
+        mE = String(EE)
+      } catch {}
+      if ("[object Object]" !== mE) return mE;
+      try {
+        var XE, uE;
+        return null !== (XE = null === (uE = JSON.stringify(EE)) || void 0 === uE ? void 0 : uE.slice(0, DE)) && void 0 !== XE ? XE : mE
+      } catch {
+        return mE
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

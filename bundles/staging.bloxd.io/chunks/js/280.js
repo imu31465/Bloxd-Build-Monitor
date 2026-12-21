@@ -1,1568 +1,1723 @@
 export const id = 280;
-export const ids = [278, 280];
+export const ids = [280];
 export const modules = {
-  41905: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      openTeamRace: () => dR,
-      showTeamRaceResult: () => lR
+  41273: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => uE,
+      f: () => OE
     });
-    jk(4699), jk(39262), jk(39268);
-    var rk = jk(1383),
-      Yk = jk.n(rk),
-      Qk = jk(76),
-      wk = jk(1528),
-      Tk = jk(1828),
-      ck = jk(38685),
-      yk = jk(4178),
-      Uk = jk(1867),
-      Ak = jk(3224),
-      Ck = jk(1970),
-      Ek = (jk(5193), jk(2691)),
-      Gk = jk(4018),
-      Lk = jk(4871),
-      Dk = jk(2978),
-      bk = jk(2082),
-      Bk = jk(5e3),
-      Ik = jk(5105),
-      dk = jk(4277),
-      lk = jk(4070),
-      Sk = jk(39244),
-      qk = jk(3228),
-      nk = jk(4641),
-      Kk = jk(1990),
-      ak = jk(7147),
-      pk = jk(1413);
-
-    function zk(kk, Rk) {
-      return kk(`teamRace:team_${Rk}`)
-    }
-
-    function Fk(kk) {
-      return `TeamRaceTeam-${kk}`
-    }
-
-    function Hk(kk) {
-      let {
-        team: Rk
-      } = kk;
-      const {
-        t: jk
-      } = (0, wk.D)();
-      return (0, pk.jsxs)("span", {
-        className: Yk()("TeamRaceTeamName", Fk(Rk)),
-        children: [(0, pk.jsx)(ak.d, {
-          team: Rk
-        }), " ", zk(jk, Rk)]
-      })
-    }
-
-    function Zk(kk) {
-      const [Rk, jk] = kk.teams, rk = Rk.superGems + jk.superGems;
-      if (rk <= 0 || Rk.superGems === jk.superGems) return [50, 50];
-      const Yk = Rk.superGems > jk.superGems,
-        [Qk, wk] = Yk ? [Rk.superGems, jk.superGems] : [jk.superGems, Rk.superGems],
-        Tk = wk > 0 ? Math.min(Math.ceil(100 * Qk / rk), 99) : 100;
-      return Yk ? [Tk, 100 - Tk] : [100 - Tk, Tk]
-    }
-
-    function tk(kk) {
-      let {
-        race: Rk
-      } = kk;
-      const {
-        t: jk
-      } = (0, wk.D)(), [rk, Tk] = Rk.teams, ck = Zk(Rk), yk = ck[0], [Uk, Ak] = (0, Qk.useState)(50);
-      return (0, Qk.useEffect)((() => {
-        const kk = requestAnimationFrame((() => {
-          Ak(yk)
-        }));
-        return () => {
-          cancelAnimationFrame(kk)
-        }
-      }), [yk]), (0, pk.jsxs)("div", {
-        className: "TeamRaceVersus",
-        children: [(0, pk.jsx)("div", {
-          className: "TeamRaceVersusTeams",
-          children: Rk.teams.map(((kk, rk) => {
-            let {
-              team: wk
-            } = kk;
-            return (0, pk.jsxs)(Qk.Fragment, {
-              children: [1 === rk && (0, pk.jsx)("div", {
-                className: "TeamRaceVs",
-                children: jk("teamRace:vs")
-              }), (0, pk.jsxs)("div", {
-                className: Yk()("TeamRaceCrest", Fk(wk), {
-                  TeamRaceCrestOwn: wk === Rk.own.team
-                }),
-                children: [(0, pk.jsx)("div", {
-                  className: "TeamRaceCrestEmblem",
-                  children: (0, pk.jsx)(ak.d, {
-                    team: wk,
-                    large: !0
-                  })
-                }), (0, pk.jsxs)("div", {
-                  className: "TeamRaceCrestText",
-                  children: [(0, pk.jsx)("span", {
-                    className: "TeamRaceTeamName",
-                    children: zk(jk, wk)
-                  }), (0, pk.jsx)("span", {
-                    className: "TeamRaceShare",
-                    children: jk("teamRace:share", {
-                      share: ck[rk]
-                    })
-                  })]
-                })]
-              })]
-            }, wk)
-          }))
-        }), (0, pk.jsxs)("div", {
-          className: Yk()("TeamRaceTugBar", Fk(Tk.team)),
-          role: "img",
-          "aria-label": jk("teamRace:sharesA11y", {
-            first: zk(jk, rk.team),
-            firstShare: ck[0],
-            second: zk(jk, Tk.team),
-            secondShare: ck[1]
-          }),
-          children: [(0, pk.jsx)("div", {
-            className: Yk()("TeamRaceTugFill", Fk(rk.team)),
-            style: {
-              transform: `scaleX(${Uk/100})`
-            }
-          }), (0, pk.jsx)("div", {
-            className: "TeamRaceTugEdge",
-            style: {
-              transform: `translateX(${Uk}%)`
-            }
-          })]
-        })]
-      })
-    }
-
-    function Xk(kk) {
-      let {
-        race: Rk
-      } = kk;
-      const {
-        t: jk,
-        selectedLanguage: rk
-      } = (0, wk.D)();
-      if (Date.now() >= Rk.endsAtMs) {
-        const kk = (0, wk.e)(rk.code, "teamRace:raceOver", Rk.fixAtMs, {
-          day: "numeric",
-          month: "short"
-        });
-        return (0, pk.jsx)("span", {
-          className: "TeamRaceOver SmallTextBold",
-          children: jk("teamRace:raceOver", {
-            date: kk
-          })
-        })
-      }
-      return (0, pk.jsxs)("span", {
-        className: "TeamRaceClock",
-        children: [(0, pk.jsx)(Uk.e, {
-          name: "hourglass"
-        }), (0, pk.jsx)(nk.e, {
-          toTime: Rk.endsAtMs,
-          short: !0
-        })]
-      })
-    }
-    const xk = "nova",
-      Jk = "hands_0";
-
-    function Nk(kk) {
-      var Rk;
-      return null !== (Rk = kk.hyperPack) && void 0 !== Rk ? Rk : null
-    }
-
-    function vk(kk, Rk) {
-      return "gloves" === Rk ? {
-        pack: Nk(kk),
-        cut: !1
-      } : "boots" === Rk && null !== kk.restPack ? {
-        pack: kk.restPack,
-        cut: !1
-      } : {
-        pack: kk.topPack,
-        cut: "boots" === Rk
-      }
-    }
-
-    function fk(kk, Rk) {
-      return null === vk(kk, Rk).pack
-    }
-
-    function ik(kk, Rk) {
-      var jk, rk;
-      if ("gloves" === Rk) {
-        var Yk, Qk;
-        const Rk = Nk(kk);
-        return null !== (Yk = null === Rk ? null : null === (Qk = (0, Ik.m)(Rk)) || void 0 === Qk ? void 0 : Qk.cosmetics) && void 0 !== Yk ? Yk : {
-          hands: Jk
-        }
-      }
-      const {
-        pack: wk,
-        cut: Tk
-      } = vk(kk, Rk), ck = null !== (jk = null === wk ? null : null === (rk = (0, Ik.m)(wk)) || void 0 === rk ? void 0 : rk.cosmetics) && void 0 !== jk ? jk : bk.d[xk].cosmetics;
-      return Tk ? {
-        shoes: ck.shoes
-      } : ck
-    }
-
-    function Vk(kk) {
-      var Rk;
-      let {
-        prizes: jk,
-        piece: rk,
-        className: Qk,
-        onOpen: Tk
-      } = kk;
-      const {
-        t: ck
-      } = (0, wk.D)(), {
-        pack: yk,
-        cut: Ak
-      } = vk(jk, rk), Ck = "gloves" === rk ? function(kk) {
-        var Rk, jk;
-        const rk = Nk(kk);
-        return null !== (Rk = null !== (jk = null === rk ? null : (0, Bk.c)(rk)) && void 0 !== jk ? jk : (0, Bk.f)("hands", Jk)) && void 0 !== Rk ? Rk : (0, qk.f)(xk)
-      }(jk) : null !== (Rk = null === yk ? null : (0, Bk.c)(yk)) && void 0 !== Rk ? Rk : (0, qk.f)(xk), Ek = Yk()("TeamRaceArt", Qk, {
-        TeamRaceArtFeet: Ak
-      }), Gk = (0, pk.jsx)("img", {
-        src: Ck,
-        alt: "",
-        draggable: !1
-      });
-      return void 0 === Tk ? (0, pk.jsx)("div", {
-        className: Ek,
-        children: Gk
-      }) : (0, pk.jsxs)("button", {
-        type: "button",
-        className: Yk()(Ek, "TeamRaceArtButton"),
-        "aria-label": ck("teamRace:seePrize"),
-        onClick: Tk,
-        children: [Gk, (0, pk.jsx)(Uk.e, {
-          className: "TeamRaceArtZoom",
-          name: "magnifying-glass-plus"
-        })]
-      })
-    }
-
-    function sk(kk, Rk) {
-      const {
-        topPack: jk,
-        restPack: rk
-      } = kk, Yk = Nk(kk);
-      return (0, Qk.useMemo)((() => ({
-        cosmetics: ik({
-          topPack: jk,
-          restPack: rk,
-          hyperPack: Yk
-        }, Rk),
-        emote: null
-      })), [jk, rk, Yk, Rk])
-    }
-
-    function uk(kk) {
-      let {
-        prizes: Rk,
-        piece: jk,
-        name: rk
-      } = kk;
-      const Yk = sk(Rk, jk);
-      return (0, pk.jsx)("div", {
-        className: "TeamRaceArt TeamRaceHeroArt TeamRaceHeroWorn",
-        role: "img",
-        "aria-label": rk,
-        children: (0, pk.jsx)(Sk.d, {
-          outfit: Yk,
-          fallback: (0, pk.jsx)(Vk, {
-            prizes: Rk,
-            piece: jk,
-            className: "TeamRaceHeroWornFallback"
-          })
-        })
-      })
-    }
-
-    function Pk(kk, Rk) {
-      return "gloves" === Rk || "boots" === Rk && (null !== kk.restPack || null === kk.topPack)
-    }
-
-    function mk(kk) {
-      let {
-        prizes: Rk,
-        piece: jk,
-        reveal: rk = !1,
-        onOpen: Tk,
-        name: ck = "",
-        children: yk
-      } = kk;
-      const {
-        t: Uk
-      } = (0, wk.D)(), Ak = (0, Qk.useRef)(null);
-      return (0, Kk.d)(Ak), (0, pk.jsxs)("div", {
-        className: Yk()("TeamRaceHero", {
-          TeamRaceHeroReveal: rk
-        }),
-        children: [(0, pk.jsx)("div", {
-          ref: Ak,
-          className: "TeamRaceRays",
-          "aria-hidden": !0
-        }), rk && (0, pk.jsx)(hk, {}), rk && Pk(Rk, jk) ? (0, pk.jsx)(uk, {
-          prizes: Rk,
-          piece: jk,
-          name: ck
-        }) : (0, pk.jsx)(Vk, {
-          prizes: Rk,
-          piece: jk,
-          className: "TeamRaceHeroArt",
-          onOpen: Tk
-        }), fk(Rk, jk) && (0, pk.jsx)("div", {
-          className: "TeamRaceArtComing SmallTextBold",
-          children: Uk("teamRace:artComingSoon")
-        }), yk]
-      })
-    }
-
-    function hk() {
-      return (0, pk.jsx)("div", {
-        className: "TeamRaceBurst",
-        "aria-hidden": !0,
-        children: Array.from({
-          length: 8
-        }, ((kk, Rk) => (0, pk.jsx)("span", {
-          style: {
-            transform: `rotate(${45*Rk}deg)`
-          }
-        }, Rk)))
-      })
-    }
-
-    function gk(kk) {
-      let {
-        team: Rk
-      } = kk;
-      const {
-        t: jk
-      } = (0, wk.D)();
-      return (0, pk.jsxs)("span", {
-        className: Yk()("TeamRaceBadge", Fk(Rk)),
-        children: [(0, pk.jsx)(Uk.e, {
-          name: "award"
-        }), jk("teamRace:profileBadge")]
-      })
-    }
-
-    function ek(kk) {
-      return "rest" === kk ? "boots" : "skin"
-    }
-
-    function Wk(kk, Rk, jk) {
-      return "gloves" === jk ? function(kk, Rk) {
-        return null === Rk ? kk("teamRace:skinGloves") : (0, lk.e)(Rk)
-      }(kk, Nk(Rk)) : "boots" === jk ? function(kk, Rk) {
-        return null === Rk ? kk("teamRace:skinBoots") : (0, lk.e)(Rk)
-      }(kk, Rk.restPack) : function(kk, Rk) {
-        return null === Rk ? kk("teamRace:fullSkin") : (0, lk.e)(Rk)
-      }(kk, Rk.topPack)
-    }
-    const Ok = "\0";
-
-    function Mk(kk) {
-      let {
-        labelKey: Rk,
-        gems: jk,
-        options: rk
-      } = kk;
-      const {
-        t: Yk
-      } = (0, wk.D)(), [Qk, Tk = ""] = Yk(Rk, {
-        ...rk,
-        gems: Ok
-      }).split(Ok).map((kk => kk.replace(/^ | $/g, "\xa0")));
-      return (0, pk.jsxs)(pk.Fragment, {
-        children: [Qk, void 0 === jk ? (0, pk.jsx)(dk.h, {}) : (0, pk.jsx)(dk.g, {
-          amount: jk
-        }), Tk]
-      })
-    }
-
-    function kR(kk, Rk) {
-      return null !== Rk && Rk <= kk.topPlaces ? "top" : null !== Rk && Rk <= kk.prizePlaces ? "skin" : "rest"
-    }
-
-    function RR(kk) {
-      let {
-        race: Rk,
-        team: jk,
-        openPrize: rk
-      } = kk;
-      const {
-        t: Yk
-      } = (0, wk.D)(), Qk = Rk.prizes[jk], Tk = zk(Yk, jk), ck = null === Rk.result && Rk.own.team === jk && Rk.own.superGems > 0 ? ek(kR(Rk, Rk.own.place)) : null, yk = [{
-        piece: "skin",
-        title: Yk("teamRace:topPlayers", {
-          places: Rk.prizePlaces,
-          team: Tk
-        })
+    const uE = "renderer",
+      OE = "bloxdRenderer"
+  },
+  41268: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => MX,
+      f: () => Am,
+      i: () => Um,
+      j: () => oX,
+      m: () => hm,
+      n: () => gm,
+      p: () => Km,
+      q: () => DX,
+      r: () => ym,
+      t: () => Tm,
+      v: () => cX,
+      x: () => OX,
+      z: () => pX,
+      D: () => IX,
+      E: () => CX,
+      H: () => PX,
+      K: () => Nm,
+      O: () => Bm,
+      Q: () => Qm,
+      T: () => jm,
+      X: () => rm,
+      _: () => Ym,
+      bb: () => Vm,
+      fb: () => Gm,
+      hb: () => dm,
+      kb: () => am,
+      lb: () => LX,
+      mb: () => tm,
+      qb: () => Zm,
+      rb: () => nm,
+      vb: () => EX,
+      yb: () => mX,
+      Cb: () => Om,
+      Fb: () => lX,
+      Ib: () => em,
+      Mb: () => Jm,
+      Pb: () => qX,
+      Rb: () => Wm,
+      Yb: () => lm,
+      Vb: () => pm
+    });
+    var uE = XE(835),
+      OE = XE(452),
+      pE = XE(974),
+      lE = XE(981),
+      UE = XE(25),
+      DE = XE(1726),
+      qE = XE(1669),
+      CE = XE(6980),
+      IE = XE(41273),
+      cE = XE(5774),
+      LE = XE(129),
+      ME = XE(831),
+      eE = XE(848),
+      AE = XE(1052),
+      PE = XE(51),
+      oE = XE(1048),
+      JE = XE(803),
+      TE = XE(5788),
+      yE = XE(1081),
+      bE = XE(1099),
+      HE = XE(1024),
+      hE = XE(1040),
+      jE = XE(826),
+      zE = XE(817),
+      QE = XE(812),
+      SE = XE(7849),
+      iE = XE(41275),
+      sE = XE(1168),
+      RE = XE(41281),
+      BE = XE(41288),
+      fE = XE(41290),
+      KE = XE(41296),
+      gE = XE(38755),
+      WE = XE(41301);
+    const xE = 64,
+      NE = 5e3,
+      FE = 8,
+      wE = 4,
+      GE = xE * wE,
+      vE = [0, 0, 0, 255],
+      nE = [{
+        rect: [-.9, .1, .8, .8],
+        color: [255, 0, 0, 255]
       }, {
-        piece: "boots",
-        title: Yk("teamRace:everyoneElse")
-      }];
-      return (0, pk.jsxs)("div", {
-        className: "TeamRacePrizeShow",
-        children: [(0, pk.jsx)(mk, {
-          prizes: Qk,
-          piece: "skin",
-          onOpen: () => {
-            rk("skin")
-          },
-          children: (0, pk.jsxs)("div", {
-            className: "TeamRaceHeroLabel SmallTextBold",
-            children: [(0, pk.jsx)(ak.d, {
-              team: jk
-            }), " ", Yk("teamRace:ifTeamWins", {
-              team: Tk
-            })]
-          })
-        }), (0, pk.jsx)("div", {
-          className: "TeamRaceTiers",
-          children: yk.map((kk => {
-            let {
-              piece: Rk,
-              title: jk
-            } = kk;
-            return (0, pk.jsx)(jR, {
-              prizes: Qk,
-              piece: Rk,
-              title: jk,
-              own: ck === Rk,
-              onOpen: rk
-            }, Rk)
-          }))
-        })]
-      })
-    }
-
-    function jR(kk) {
-      let {
-        prizes: Rk,
-        piece: jk,
-        title: rk,
-        own: Qk = !1,
-        className: Tk,
-        onOpen: ck
-      } = kk;
-      const {
-        t: yk
-      } = (0, wk.D)(), Ak = Wk(yk, Rk, jk);
-      return (0, pk.jsxs)("button", {
-        type: "button",
-        className: Yk()("TeamRaceTier", `TeamRaceTier-${jk}`, Tk, {
-          TeamRaceTierOwn: Qk
+        rect: [.1, .1, .8, .8],
+        color: [0, 255, 0, 255]
+      }, {
+        rect: [-.9, -.9, .8, .8],
+        color: [0, 0, 255, 255]
+      }, {
+        rect: [.1, -.9, .8, .8],
+        color: [255, 255, 0, 255]
+      }, {
+        rect: [-.25, -.25, .5, .5],
+        color: [255, 0, 255, 255]
+      }],
+      VE = 4,
+      YE = [{
+        x: 16,
+        y: 16,
+        color: nE[0].color
+      }, {
+        x: 48,
+        y: 16,
+        color: nE[1].color
+      }, {
+        x: 16,
+        y: 48,
+        color: nE[2].color
+      }, {
+        x: 48,
+        y: 48,
+        color: nE[3].color
+      }, {
+        x: 28,
+        y: 28,
+        color: nE[4].color
+      }, {
+        x: 35,
+        y: 35,
+        color: nE[4].color
+      }, {
+        x: 0,
+        y: 0,
+        color: vE
+      }, {
+        x: 63,
+        y: 63,
+        color: vE
+      }, {
+        x: 1,
+        y: 32,
+        color: vE
+      }, {
+        x: 32,
+        y: 1,
+        color: vE
+      }, {
+        x: 32,
+        y: 62,
+        color: vE
+      }, {
+        x: 62,
+        y: 32,
+        color: vE
+      }],
+      kE = "\n@group(0) @binding(0) var<storage, read> rects: array<vec4f>;\n\nstruct Out {\n\t@builtin(position) position: vec4f,\n\t@location(0) color: vec4f,\n}\n\n@vertex\nfn vs(@location(0) corner: vec2f, @location(1) color: vec4f, @builtin(instance_index) instance: u32) -> Out {\n\tlet rect = rects[instance];\n\tvar out: Out;\n\tout.position = vec4f(rect.xy + corner * rect.zw, 0.0, 1.0);\n\tout.color = color;\n\treturn out;\n}\n\n@fragment\nfn fs(@location(0) color: vec4f) -> @location(0) vec4f {\n\treturn color;\n}\n";
+    async function rE(EE, mE) {
+      const XE = "rgba8unorm";
+      EE.pushErrorScope("validation");
+      const uE = EE.createShaderModule({
+          code: kE
         }),
-        "aria-label": `${rk}: ${Ak}. ${yk("teamRace:seePrize")}`,
-        onClick: () => {
-          ck(jk)
-        },
-        children: [(0, pk.jsx)(Vk, {
-          prizes: Rk,
-          piece: jk
-        }), (0, pk.jsxs)("div", {
-          className: "TeamRaceTierText",
-          children: [(0, pk.jsx)("span", {
-            className: "TeamRaceTierRank SmallTextBold",
-            children: rk
-          }), (0, pk.jsx)("span", {
-            className: "TeamRaceTierPrize",
-            children: Ak
-          })]
-        }), (0, pk.jsx)(Uk.e, {
-          className: "TeamRaceTierZoom",
-          name: "magnifying-glass-plus"
-        }), Qk && (0, pk.jsx)("span", {
-          className: "TeamRaceTierYou SmallTextBold",
-          children: yk("teamRace:you")
-        })]
-      })
-    }
-
-    function rR(kk) {
-      var Rk;
-      let {
-        race: jk,
-        close: rk
-      } = kk;
-      (0, Ek.usePurchasesAllowed)(), (0, Lk.i)();
-      const Yk = null !== (Rk = jk.hyperBonus) && void 0 !== Rk ? Rk : null;
-      return null === Yk || Date.now() >= jk.endsAtMs ? null : Yk.subscribed ? (0, pk.jsx)("div", {
-        className: "TeamRaceHyperLine",
-        children: (0, pk.jsx)(Mk, {
-          labelKey: "teamRace:hyperYours",
-          gems: Yk.dailySuperGems
-        })
-      }) : (0, Gk.i)() && (0, Ek.subscriptionsSold)() ? (0, pk.jsx)(Dk.e, {
-        className: "HyperRankOneOff TeamRaceHyperLine",
-        analyticsClick: {
-          id: "team_race.hyper_rank_subscribe"
-        },
-        onClick: () => {
-          rk(), (0, Gk.s)(void 0, "teamRaceHyperRank")
-        },
-        children: (0, pk.jsx)(Mk, {
-          labelKey: "teamRace:hyperAdds",
-          gems: Yk.dailySuperGems
-        })
-      }) : null
-    }
-
-    function YR(kk) {
-      let {
-        prizes: Rk,
-        openPrize: jk
-      } = kk;
-      const {
-        t: rk
-      } = (0, wk.D)();
-      return (0, pk.jsx)(jR, {
-        prizes: Rk,
-        piece: "gloves",
-        title: rk("teamRace:hyperPiece"),
-        className: "TeamRaceHyperPiece",
-        onOpen: jk
-      })
-    }
-    var QR = jk(1982),
-      wR = jk(4940),
-      TR = jk(5055);
-
-    function cR(kk) {
-      let {
-        race: Rk,
-        team: jk,
-        piece: rk,
-        back: Qk
-      } = kk;
-      const {
-        t: Tk
-      } = (0, wk.D)(), ck = Rk.prizes[jk], yk = zk(Tk, jk), Ak = sk(ck, rk);
-      return (0, pk.jsxs)("div", {
-        className: "PremiumCurrencyPurchase TeamRace TeamRacePrizeDetail",
-        children: [(0, pk.jsx)("div", {
-          className: "PremiumCurrencyPurchaseTitle SmallTextBold",
-          children: Wk(Tk, ck, rk)
-        }), (0, pk.jsxs)("div", {
-          className: "TeamRacePrizeDetailStage",
-          children: [(0, pk.jsx)(Sk.d, {
-            outfit: Ak
-          }), fk(ck, rk) && (0, pk.jsx)("div", {
-            className: "TeamRaceArtComing SmallTextBold",
-            children: Tk("teamRace:artComingSoon")
-          })]
-        }), null === Rk.result && (0, pk.jsxs)("div", {
-          className: "TeamRacePrizeDetailWho SmallTextBold",
-          children: ["boots" === rk && Tk("teamRace:bootsGoTo", {
-            team: yk
-          }), "skin" === rk && Tk("teamRace:skinGoesTo", {
-            team: yk,
-            places: Rk.prizePlaces
-          }), "skin" === rk && (0, pk.jsxs)("span", {
-            className: Yk()("TeamRacePrizeDetailBadge", Fk(jk)),
-            children: [(0, pk.jsx)(Uk.e, {
-              className: "TeamRacePrizeDetailBadgeIcon",
-              name: "award"
-            }), (0, pk.jsxs)("span", {
-              className: "TeamRacePrizeDetailBadgeText",
-              children: [(0, pk.jsx)("span", {
-                className: "TeamRacePrizeDetailBadgeName",
-                children: Tk("teamRace:profileBadge")
-              }), Tk("teamRace:badgeGoesTo", {
-                team: yk,
-                places: Rk.topPlaces
-              })]
-            })]
-          })]
-        }), (0, pk.jsx)(Ck._, {
-          className: "TeamRaceAction",
-          onClick: Qk,
-          children: Tk("teamRace:back")
-        })]
-      })
-    }
-
-    function yR(kk, Rk) {
-      const [jk, rk] = (0, Qk.useState)(null);
-      return [null === jk ? null : (0, pk.jsx)(cR, {
-        race: kk,
-        team: jk.team,
-        piece: jk.piece,
-        back: () => {
-          rk(null)
-        }
-      }), function(kk) {
-        rk({
-          team: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Rk,
-          piece: kk
-        })
-      }]
-    }
-
-    function UR(kk) {
-      let {
-        race: Rk
-      } = kk;
-      const {
-        t: jk
-      } = (0, wk.D)(), {
-        team: rk,
-        place: Yk,
-        prizeCutoff: Qk,
-        superGems: Tk
-      } = Rk.own, ck = zk(jk, rk);
-      if (null !== Rk.result) return null;
-      if (Tk > 0 && "rest" !== kR(Rk, Yk) || null === Qk) return null;
-      const yk = Math.max(Qk - Tk + 1, 1);
-      return (0, pk.jsx)("span", {
-        className: "TeamRaceStanding",
-        children: (0, pk.jsx)(Mk, {
-          labelKey: "teamRace:gemsToTopPlayers",
-          gems: yk,
-          options: {
-            team: ck,
-            places: Rk.prizePlaces
+        OE = EE.createRenderPipeline({
+          layout: "auto",
+          vertex: {
+            module: uE,
+            entryPoint: "vs",
+            buffers: [{
+              arrayStride: 8,
+              stepMode: "vertex",
+              attributes: [{
+                shaderLocation: 0,
+                offset: 0,
+                format: "float32x2"
+              }]
+            }, {
+              arrayStride: 4,
+              stepMode: "instance",
+              attributes: [{
+                shaderLocation: 1,
+                offset: 0,
+                format: "unorm8x4"
+              }]
+            }]
+          },
+          fragment: {
+            module: uE,
+            entryPoint: "fs",
+            targets: [{
+              format: XE
+            }]
+          },
+          primitive: {
+            topology: "triangle-list"
+          },
+          multisample: {
+            count: 4
           }
-        })
-      })
-    }
-    const AR = -1,
-      CR = ["gold", "silver", "bronze"];
-
-    function ER(kk) {
-      let {
-        race: Rk,
-        team: jk,
-        row: rk,
-        rowKey: Qk,
-        open: Tk,
-        toggle: ck,
-        openPrize: yk,
-        rowRef: Ak
-      } = kk;
-      const {
-        t: Ck
-      } = (0, wk.D)(), {
-        place: Ek,
-        superGems: Gk,
-        isOwn: Lk,
-        player: Dk
-      } = rk, bk = kR(Rk, Ek), Bk = null !== Ek && Ek <= CR.length ? CR[Ek - 1] : null, Ik = null === Rk.result, lk = ek(bk), Sk = Rk.prizes[jk], qk = zk(Ck, jk), nk = Yk()("SeasonGiftingRow", {
-        SeasonGiftingRowOwn: Lk,
-        SeasonGiftingOwnRow: null === Dk
-      }), Kk = (0, pk.jsxs)(pk.Fragment, {
-        children: [(0, pk.jsx)("span", {
-          className: Yk()("SeasonGiftingRank", {
-            TeamRaceMedal: null !== Bk
-          }, null !== Bk && `TeamRaceMedal-${Bk}`),
-          children: null === Ek ? "-" : Ek.toLocaleString()
-        }), null === Dk ? (0, pk.jsx)("span", {
-          className: "SeasonGiftingPlayer",
-          children: Ck("teamRace:you")
-        }) : (0, pk.jsx)("div", {
-          className: "SeasonGiftingPlayer",
-          children: (0, pk.jsx)(wR.e, {
-            playerSocialPreview: {
-              ...Dk,
-              location: {
-                status: "offline"
-              }
-            },
-            showLocation: !1,
-            opensProfileCard: !Ik
-          })
-        }), (0, pk.jsx)(dk.g, {
-          className: "SeasonGiftingRowGems SmallTextBold",
-          amount: Gk
-        })]
-      });
-      return (0, pk.jsxs)("li", {
-        ref: Ak,
-        className: Yk()("TeamRaceRow", {
-          TeamRaceRowOpen: Tk,
-          TeamRaceRowBadgePlace: "top" === bk,
-          TeamRaceRowLastBadgePlace: Ek === Rk.topPlaces
         }),
-        children: [Ik ? (0, pk.jsx)("button", {
-          type: "button",
-          className: Yk()(nk, "TeamRaceRowButton"),
-          "aria-expanded": Tk,
-          onClick: () => {
-            ck(Qk)
-          },
-          children: Kk
-        }) : (0, pk.jsx)("div", {
-          className: nk,
-          children: Kk
-        }), Ik && Tk && (0, pk.jsxs)("div", {
-          className: "TeamRaceRowPrize",
-          children: [(0, pk.jsx)(Vk, {
-            prizes: Sk,
-            piece: lk,
-            onOpen: () => {
-              yk(lk, jk)
+        pE = (mE, XE) => {
+          const uE = EE.createBuffer({
+            size: XE.byteLength,
+            usage: mE | GPUBufferUsage.COPY_DST
+          });
+          return EE.queue.writeBuffer(uE, 0, XE), uE
+        },
+        lE = pE(GPUBufferUsage.VERTEX, new Float32Array([0, 0, 1, 0, 0, 1, 1, 1])),
+        UE = pE(GPUBufferUsage.INDEX, new Uint16Array([0, 1, 2, 2, 1, 3])),
+        DE = pE(GPUBufferUsage.VERTEX, new Uint8Array(nE.flatMap((EE => {
+          let {
+            color: mE
+          } = EE;
+          return [...mE]
+        })))),
+        qE = pE(GPUBufferUsage.STORAGE, new Float32Array(nE.flatMap((EE => {
+          let {
+            rect: mE
+          } = EE;
+          return [...mE]
+        })))),
+        CE = EE.createBindGroup({
+          layout: OE.getBindGroupLayout(0),
+          entries: [{
+            binding: 0,
+            resource: {
+              buffer: qE
             }
-          }), (0, pk.jsxs)("div", {
-            className: "TeamRaceRowPrizeText",
-            children: [(0, pk.jsx)("span", {
-              className: "TeamRaceRowPrizeName SmallTextBold",
-              children: Wk(Ck, Sk, lk)
-            }), "top" === bk && (0, pk.jsxs)("span", {
-              className: "TeamRaceRowPrizeBadge SmallTextBold",
-              children: [(0, pk.jsx)(Uk.e, {
-                name: "award"
-              }), " ", Ck("teamRace:profileBadge")]
-            }), (0, pk.jsx)("span", {
-              className: "TeamRaceRowPrizeWho",
-              children: "rest" === bk ? Ck("teamRace:bootsGoTo", {
-                team: qk
-              }) : Ck("teamRace:skinGoesTo", {
-                team: qk,
-                places: "top" === bk ? Rk.topPlaces : Rk.prizePlaces
-              })
-            }), "top" === bk && (0, pk.jsx)("span", {
-              className: "TeamRaceRowPrizeWho",
-              children: Ck("teamRace:badgeEitherWay", {
-                team: qk,
-                places: Rk.topPlaces
-              })
-            })]
-          })]
-        })]
-      })
-    }
-
-    function GR(kk) {
-      let {
-        race: Rk,
-        teamState: jk,
-        share: rk,
-        lists: Tk,
-        shown: ck,
-        openPrize: yk,
-        openKey: Uk,
-        setOpenKey: Ak,
-        scrollMemory: Ck
-      } = kk;
-      const {
-        t: Ek
-      } = (0, wk.D)(), {
-        team: Gk,
-        top: Lk
-      } = jk, Dk = kk => {
-        Ak(Gk, Uk === kk ? null : kk)
-      }, bk = "loaded" === Tk, Bk = bk && Lk.some((kk => kk.isOwn)), Ik = bk && Rk.own.team === Gk && !Bk && Rk.own.superGems > 0, dk = (0, Qk.useRef)(null), lk = (0, Qk.useRef)(null), Sk = (0, Qk.useRef)(!1);
-      return (0, Qk.useEffect)((() => {
-        const kk = dk.current,
-          Rk = lk.current;
-        if (Sk.current || null === kk || 0 === kk.clientHeight) return;
-        const jk = Ck[Gk];
-        null !== jk ? (kk.scrollTop = jk, Sk.current = !0) : null !== Rk && (kk.scrollTop = Rk.offsetTop - kk.offsetTop - kk.clientHeight / 2, Sk.current = !0)
-      }), [Bk, ck, bk, Ck, Gk]), (0, pk.jsxs)("section", {
-        className: Yk()("SeasonGiftingCard SeasonGiftingLeaderboard TeamRaceList", Fk(Gk)),
-        children: [(0, pk.jsxs)("h2", {
-          className: "SeasonGiftingCardTitle",
-          children: [(0, pk.jsx)(Hk, {
-            team: Gk
-          }), (0, pk.jsx)("span", {
-            className: "TeamRaceListShare",
-            children: Ek("teamRace:share", {
-              share: rk
-            })
-          })]
-        }), !bk && (0, pk.jsx)("div", {
-          className: "SeasonGiftingStatus",
-          children: "error" === Tk ? Ek("teamRace:leaderboardError") : (0, pk.jsx)(QR.c, {})
-        }), bk && 0 === Lk.length && !Ik && (0, pk.jsx)("p", {
-          className: "SeasonGiftingLeaderboardEmpty",
-          children: Ek("teamRace:noScoreYet")
-        }), bk && Lk.length > 0 && (0, pk.jsx)("ol", {
-          ref: dk,
-          className: "SeasonGiftingRows",
-          onScroll: kk => {
-            Ck[Gk] = kk.currentTarget.scrollTop
-          },
-          children: Lk.map((kk => (0, pk.jsx)(ER, {
-            race: Rk,
-            team: Gk,
-            row: {
-              place: kk.place,
-              superGems: kk.superGems,
-              isOwn: kk.isOwn,
-              player: kk.player
+          }]
+        }),
+        IE = EE => {
+          EE.setPipeline(OE), EE.setBindGroup(0, CE), EE.setVertexBuffer(0, lE), EE.setVertexBuffer(1, DE), EE.setIndexBuffer(UE, "uint16")
+        };
+      let cE = null;
+      if (mE) {
+        const mE = EE.createRenderBundleEncoder({
+          colorFormats: [XE],
+          sampleCount: 4
+        });
+        IE(mE), mE.drawIndexedIndirect(pE(GPUBufferUsage.INDIRECT, new Uint32Array([6, VE, 0, 0, 0])), 0), cE = mE.finish()
+      }
+      const LE = [xE, xE],
+        ME = EE.createTexture({
+          size: LE,
+          format: XE,
+          sampleCount: 4,
+          usage: GPUTextureUsage.RENDER_ATTACHMENT
+        }),
+        eE = EE.createTexture({
+          size: LE,
+          format: XE,
+          usage: GPUTextureUsage.RENDER_ATTACHMENT | GPUTextureUsage.COPY_SRC
+        }),
+        AE = EE.createBuffer({
+          size: GE * xE,
+          usage: GPUBufferUsage.COPY_DST | GPUBufferUsage.MAP_READ
+        }),
+        PE = EE.createCommandEncoder(),
+        oE = PE.beginRenderPass({
+          colorAttachments: [{
+            view: ME.createView(),
+            resolveTarget: eE.createView(),
+            clearValue: {
+              r: 0,
+              g: 0,
+              b: 0,
+              a: 1
             },
-            rowKey: kk.place,
-            open: Uk === kk.place,
-            toggle: Dk,
-            openPrize: yk,
-            rowRef: kk.isOwn ? lk : void 0
-          }, kk.place)))
-        }), Ik && (0, pk.jsxs)("div", {
-          className: "TeamRaceOwnStanding",
-          children: [(0, pk.jsx)("ol", {
-            className: "SeasonGiftingRows TeamRaceOwnRows",
-            children: (0, pk.jsx)(ER, {
-              race: Rk,
-              team: Gk,
-              row: {
-                place: Rk.own.place,
-                superGems: Rk.own.superGems,
-                isOwn: !0,
-                player: null
-              },
-              rowKey: AR,
-              open: Uk === AR,
-              toggle: Dk,
-              openPrize: yk
-            })
-          }), (0, pk.jsx)(UR, {
-            race: Rk
-          })]
-        })]
-      })
+            loadOp: "clear",
+            storeOp: "discard"
+          }]
+        });
+      return IE(oE), null === cE ? oE.drawIndexed(6, VE) : (oE.executeBundles([cE]), IE(oE)), oE.drawIndexed(6, 1, 0, 0, VE), oE.end(), PE.copyTextureToBuffer({
+        texture: eE
+      }, {
+        buffer: AE,
+        bytesPerRow: GE
+      }, LE), EE.queue.submit([PE.finish()]), null !== await EE.popErrorScope() ? "error" : (await AE.mapAsync(GPUMapMode.READ), new Uint8Array(AE.getMappedRange().slice(0)))
     }
-
-    function LR(kk) {
-      let {
-        race: Rk,
-        lists: jk
-      } = kk;
-      const {
-        t: rk
-      } = (0, wk.D)(), [Tk, ck] = (0, Qk.useState)(Rk.own.team), [yk, Uk] = yR(Rk, Rk.own.team), [Ak, Ck] = (0, Qk.useState)({
-        sun: null,
-        moon: null
-      }), Ek = (kk, Rk) => {
-        Ck((jk => ({
-          ...jk,
-          [kk]: Rk
-        })))
-      }, Gk = (0, Qk.useRef)({
-        sun: null,
-        moon: null
-      }), Lk = Zk(Rk);
-      return null !== yk ? yk : (0, pk.jsxs)("div", {
-        className: "PremiumCurrencyPurchase TeamRace TeamRaceLeaderboard",
-        children: [(0, pk.jsxs)("div", {
-          className: "TeamRaceHead",
-          children: [(0, pk.jsx)("div", {
-            className: "PremiumCurrencyPurchaseTitle SmallTextBold",
-            children: rk("teamRace:leaderboard")
-          }), null === Rk.result && (0, pk.jsx)(Xk, {
-            race: Rk
-          })]
-        }), (0, pk.jsx)(TR.c, {
-          className: "TeamRaceTabs",
-          ariaLabel: rk("teamRace:teamTabs"),
-          value: Tk,
-          onChange: ck,
-          options: Rk.teams.map(((kk, Rk) => {
+    async function ZE(EE, mE) {
+      let XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : NE,
+        uE = null,
+        OE = !1;
+      const pE = async () => {
+        const XE = await EE.requestAdapter({
+          powerPreference: zE.b
+        });
+        if (null === XE) return "error";
+        const pE = await XE.requestDevice();
+        if (OE) return pE.destroy(), "timeout";
+        uE = pE;
+        const lE = uE.lost.then((() => "error")),
+          UE = await Promise.race([rE(uE, mE), lE]);
+        return "error" === UE ? "error" : function(EE) {
+          return !(EE.length < GE * xE) && YE.every((mE => {
             let {
-              team: jk
-            } = kk;
-            return {
-              value: jk,
-              label: (0, pk.jsxs)(pk.Fragment, {
-                children: [(0, pk.jsx)(Hk, {
-                  team: jk
-                }), " ", rk("teamRace:share", {
-                  share: Lk[Rk]
-                })]
-              })
-            }
+              x: XE,
+              y: uE,
+              color: OE
+            } = mE;
+            const pE = uE * GE + XE * wE;
+            return OE.every(((mE, XE) => Math.abs(EE[pE + XE] - mE) <= FE))
           }))
-        }), (0, pk.jsx)("div", {
-          className: "SeasonGifting TeamRaceLists",
-          children: Rk.teams.map(((kk, rk) => (0, pk.jsx)("div", {
-            className: Yk()("TeamRaceListSlot", {
-              TeamRaceListShown: kk.team === Tk
-            }),
-            children: (0, pk.jsx)(GR, {
-              race: Rk,
-              teamState: kk,
-              share: Lk[rk],
-              lists: jk,
-              shown: kk.team === Tk,
-              openPrize: Uk,
-              openKey: Ak[kk.team],
-              setOpenKey: Ek,
-              scrollMemory: Gk.current
-            })
-          }, kk.team)))
-        })]
-      })
-    }
-    var DR = jk(7155),
-      bR = jk(7160);
-
-    function BR(kk) {
-      (0, Qk.useEffect)((() => {
-        kk && ck.soundManager.play("exp_levelup", .6)
-      }), [kk])
-    }
-
-    function IR(kk) {
-      let Rk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      Tk.NotificationProvider.showCustomPopup({
-        body: kk,
-        middleScreenPopupClassName: Yk()("PremiumCurrencyPurchasePopup TeamRacePopup", {
-          TeamRacePopupWide: Rk
-        }),
-        unlockPointerKey: "teamRace"
-      })
-    }
-
-    function dR(kk, Rk) {
-      null !== kk.result ? ((0, DR.e)("result", kk.raceId, Rk), lR(kk, kk.result, !0)) : (0, DR.c)("intro", kk.raceId, Rk) ? SR(kk) : ((0, DR.e)("intro", kk.raceId, Rk), IR((Rk => (0, pk.jsx)(nR, {
-        race: kk,
-        close: Rk
-      }))))
-    }
-
-    function lR(kk, Rk) {
-      let jk = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      IR((rk => (0, pk.jsx)(FR, {
-        race: kk,
-        result: Rk,
-        close: rk,
-        sting: jk
-      })))
-    }
-
-    function SR(kk) {
-      IR((Rk => (0, pk.jsx)(pR, {
-        opened: kk,
-        close: Rk
-      })))
-    }
-
-    function qR(kk) {
-      let {
-        opened: Rk
-      } = kk;
-      const jk = (0, bR.c)(!0, !0),
-        rk = "loaded" === jk.status && jk.race.raceId === Rk.raceId;
-      return (0, pk.jsx)(LR, {
-        race: rk ? jk.race : Rk,
-        lists: rk ? "loaded" : "loading" === jk.status ? "loading" : "error"
-      })
-    }
-
-    function nR(kk) {
-      let {
-        race: Rk,
-        close: jk
-      } = kk;
-      const {
-        t: rk,
-        selectedLanguage: Qk
-      } = (0, wk.D)(), Tk = Rk.own.team, ck = zk(rk, Tk), [yk, Uk] = yR(Rk, Tk);
-      if (BR(!0), null !== yk) return yk;
-      const Ak = kk => (0, wk.e)(Qk.code, "teamRace:dates", kk, {
-        day: "numeric",
-        month: "short"
-      });
-      return (0, pk.jsxs)("div", {
-        className: "PremiumCurrencyPurchase TeamRace",
-        children: [(0, pk.jsx)("div", {
-          className: "TeamRaceKicker SmallTextBold",
-          children: rk("teamRace:dates", {
-            from: Ak(Rk.startsAtMs),
-            to: Ak(Rk.endsAtMs)
-          })
-        }), (0, pk.jsxs)("div", {
-          className: Yk()("TeamRaceReveal", Fk(Tk)),
-          children: [(0, pk.jsxs)("div", {
-            className: "TeamRaceRevealEmblem",
-            children: [(0, pk.jsx)(hk, {}), (0, pk.jsx)(ak.d, {
-              team: Tk,
-              large: !0
-            })]
-          }), (0, pk.jsx)("div", {
-            className: "PremiumCurrencyPurchaseTitle SmallTextBold TeamRaceOwnTeam",
-            children: rk("teamRace:yourTeam", {
-              team: ck
-            })
-          })]
-        }), (0, pk.jsx)(tk, {
-          race: Rk
-        }), (0, pk.jsx)("div", {
-          className: "TeamRaceLine TeamRaceMostWins SmallTextBold",
-          children: (0, pk.jsx)(Mk, {
-            labelKey: "teamRace:mostWins"
-          })
-        }), (0, pk.jsx)("div", {
-          className: "TeamRaceLine",
-          children: rk("teamRace:howItScores", {
-            team: ck
-          })
-        }), (0, pk.jsx)(RR, {
-          race: Rk,
-          team: Tk,
-          openPrize: Uk
-        }), (0, pk.jsx)(Ck.j, {
-          className: "TeamRaceAction",
-          onClick: () => {
-            jk(), SR(Rk)
-          },
-          children: rk("teamRace:letsGo")
-        })]
-      })
-    }
-
-    function KR(kk) {
-      let {
-        race: Rk,
-        close: jk,
-        from: rk
-      } = kk;
-      const {
-        t: Yk
-      } = (0, wk.D)();
-      return (0, pk.jsxs)(Ck._, {
-        className: "TeamRaceLeaderboardLink",
-        analyticsClick: {
-          id: "team_race.leaderboard",
-          value: rk
-        },
-        onClick: () => {
-          jk(),
-            function(kk) {
-              IR((() => (0, pk.jsx)(qR, {
-                opened: kk
-              })), !0)
-            }(Rk)
-        },
-        children: [(0, pk.jsx)(Uk.e, {
-          name: "ranking-star"
-        }), " ", Yk("teamRace:leaderboard")]
-      })
-    }
-
-    function aR(kk) {
-      let {
-        race: Rk,
-        close: jk
-      } = kk;
-      const {
-        t: rk
-      } = (0, wk.D)(), {
-        team: Qk,
-        superGems: Tk,
-        place: ck
-      } = Rk.own, yk = zk(rk, Qk);
-      return (0, pk.jsxs)("div", {
-        className: Yk()("TeamRaceYou SmallTextBold", Fk(Qk)),
-        children: [(0, pk.jsxs)("span", {
-          className: "TeamRaceYouScore",
-          children: [(0, pk.jsx)(ak.d, {
-            team: Qk
-          }), 0 === Tk && rk("teamRace:yourTeam", {
-            team: yk
-          }), Tk > 0 && (0, pk.jsxs)(pk.Fragment, {
-            children: [(0, pk.jsx)(Mk, {
-              labelKey: "teamRace:yourScore",
-              gems: Tk
-            }), null !== ck && (0, pk.jsx)("span", {
-              className: "TeamRacePlace",
-              children: rk("teamRace:placeOnTeam", {
-                place: ck.toLocaleString(),
-                team: yk
-              })
-            })]
-          })]
-        }), (0, pk.jsx)(KR, {
-          race: Rk,
-          close: jk,
-          from: "panel"
-        }), (0, pk.jsx)(UR, {
-          race: Rk
-        })]
-      })
-    }
-
-    function pR(kk) {
-      let {
-        opened: Rk,
-        close: jk
-      } = kk;
-      const {
-        t: rk
-      } = (0, wk.D)(), Yk = function(kk) {
-        const Rk = (0, bR.c)(!0);
-        return "loaded" === Rk.status && Rk.race.raceId === kk.raceId ? Rk.race : kk
-      }(Rk), [Qk, Tk] = yR(Yk, Yk.own.team);
-      return null !== Qk ? Qk : (0, pk.jsxs)("div", {
-        className: "PremiumCurrencyPurchase TeamRace",
-        children: [(0, pk.jsxs)("div", {
-          className: "TeamRaceHead",
-          children: [(0, pk.jsx)("div", {
-            className: "PremiumCurrencyPurchaseTitle SmallTextBold",
-            children: rk("teamRace:title")
-          }), (0, pk.jsx)(Xk, {
-            race: Yk
-          })]
-        }), (0, pk.jsx)(tk, {
-          race: Yk
-        }), (0, pk.jsx)("div", {
-          className: "TeamRaceLine TeamRaceMostWins SmallTextBold",
-          children: (0, pk.jsx)(Mk, {
-            labelKey: "teamRace:mostWins"
-          })
-        }), (0, pk.jsx)(aR, {
-          race: Yk,
-          close: jk
-        }), (0, pk.jsx)(RR, {
-          race: Yk,
-          team: Yk.own.team,
-          openPrize: Tk
-        }), Date.now() < Yk.endsAtMs && (0, pk.jsx)(Ck.j, {
-          className: "TeamRaceAction",
-          analyticsClick: {
-            id: "team_race.open_store"
-          },
-          onClick: () => {
-            jk(), (0, Ak.u)({
-              mode: "self",
-              source: "teamRace"
-            })
-          },
-          children: rk("teamRace:openStore")
-        }), (0, pk.jsx)(rR, {
-          race: Yk,
-          close: jk
-        })]
-      })
-    }
-
-    function zR(kk) {
-      let {
-        race: Rk,
-        result: jk,
-        className: rk
-      } = kk;
-      const {
-        t: Qk
-      } = (0, wk.D)(), {
-        team: Tk,
-        superGems: ck,
-        place: yk
-      } = Rk.own, Uk = jk.winningTeam === Tk && "top" !== jk.ownPrize && "skin" !== jk.ownPrize && null !== yk && yk <= Rk.prizePlaces, Ak = null !== yk && !Uk;
-      return (0, pk.jsxs)("span", {
-        className: Yk()("TeamRaceFinalScore", rk, Fk(Tk)),
-        children: [(0, pk.jsx)(Mk, {
-          labelKey: "teamRace:yourScore",
-          gems: ck
-        }), Ak && (0, pk.jsx)("span", {
-          className: "TeamRacePlace",
-          children: Qk("teamRace:placeOnTeam", {
-            place: yk.toLocaleString(),
-            team: zk(Qk, Tk)
-          })
-        })]
-      })
-    }
-
-    function FR(kk) {
-      let {
-        race: Rk,
-        result: jk,
-        close: rk,
-        sting: Qk
-      } = kk;
-      const {
-        t: Tk
-      } = (0, wk.D)(), {
-        winningTeam: ck,
-        ownPrize: Ak,
-        restPrizeTo: Ek
-      } = jk, {
-        team: Gk,
-        superGems: Lk
-      } = Rk.own, Dk = ck === Gk, bk = Rk.prizes[Gk], Bk = zk(Tk, Gk), Ik = ek(null !== Ak && void 0 !== Ak ? Ak : "skin"), dk = Wk(Tk, bk, Ik), lk = null === Ak ? null : "rest" === Ak ? bk.restPack : bk.topPack, Sk = "rest" === Ak && !0 === jk.ownHyperPiece, [qk, nk] = yR(Rk, Gk);
-      return BR(Qk && null !== Ak), null !== qk ? qk : (0, pk.jsxs)("div", {
-        className: Yk()("PremiumCurrencyPurchase TeamRace", {
-          TeamRaceLost: !Dk,
-          TeamRaceWithHyperPiece: Sk
-        }),
-        children: [(0, pk.jsxs)("div", {
-          className: Yk()("PremiumCurrencyPurchaseTitle SmallTextBold TeamRaceOwnTeam TeamRaceResultTitle", Fk(ck)),
-          children: [Dk && (0, pk.jsxs)(pk.Fragment, {
-            children: [(0, pk.jsx)(Uk.e, {
-              name: "trophy"
-            }), " ", Tk("teamRace:won", {
-              team: Bk
-            })]
-          }), !Dk && (0, pk.jsxs)(pk.Fragment, {
-            children: [(0, pk.jsx)(ak.d, {
-              team: ck
-            }), " ", Tk("teamRace:otherTeamWon", {
-              team: zk(Tk, ck)
-            })]
-          })]
-        }), null !== Ak && (0, pk.jsxs)(mk, {
-          prizes: bk,
-          piece: Ik,
-          reveal: !0,
-          name: dk,
-          onOpen: () => {
-            nk(Ik)
-          },
-          children: [(0, pk.jsx)("div", {
-            className: "TeamRaceHeroLabel SmallTextBold",
-            children: Tk("teamRace:youGot")
-          }), (0, pk.jsx)("div", {
-            className: "TeamRaceHeroName",
-            children: dk
-          }), "top" === Ak && (0, pk.jsx)(gk, {
-            team: Gk
-          }), Lk > 0 && (0, pk.jsx)(zR, {
-            className: "TeamRaceHeroScore",
-            race: Rk,
-            result: jk
-          })]
-        }), Sk && (0, pk.jsx)(YR, {
-          prizes: bk,
-          openPrize: nk
-        }), (0, pk.jsx)(tk, {
-          race: Rk
-        }), Dk && null === Ak && (0, pk.jsx)("div", {
-          className: "TeamRaceLine",
-          children: Tk("spentDuringRace" === Ek ? "teamRace:notQualifiedScored" : "teamRace:notQualifiedOpened", {
-            team: Bk
-          })
-        }), !Dk && (0, pk.jsx)("div", {
-          className: "TeamRaceLine",
-          children: Tk("teamRace:lostThanks", {
-            team: Bk
-          })
-        }), !Dk && Lk > 0 && (0, pk.jsx)(zR, {
-          className: "TeamRaceLine",
-          race: Rk,
-          result: jk
-        }), !Dk && (0, pk.jsx)("div", {
-          className: "TeamRaceLine TeamRaceMuted",
-          children: Tk("teamRace:lostNoPrize")
-        }), !Dk && jk.ownBadge && (0, pk.jsxs)("div", {
-          className: "TeamRaceLine TeamRaceLostBadge",
-          children: [(0, pk.jsx)(gk, {
-            team: Gk
-          }), Tk("teamRace:lostBadge", {
-            team: Bk,
-            places: Rk.topPlaces
-          })]
-        }), (0, pk.jsxs)("div", {
-          className: "TeamRaceActions",
-          children: [(0, pk.jsx)(KR, {
-            race: Rk,
-            close: rk,
-            from: "result"
-          }), (0, pk.jsx)(Ck.j, {
-            className: "TeamRaceAction",
-            analyticsClick: null !== lk ? {
-              id: "team_race.wear_it",
-              value: null !== Ak && void 0 !== Ak ? Ak : void 0
-            } : void 0,
-            onClick: () => {
-              rk(), null !== lk && (0, yk.d)("packGranted")
-            },
-            children: Tk(null !== lk ? "teamRace:wearIt" : "general:ok")
-          })]
-        })]
-      })
-    }
-  },
-  38696: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      e: () => Yk
-    });
-    var rk = jk(3354);
-
-    function Yk(kk) {
-      return kk === (0, rk.g)().kN ? (0, rk.g)().yN : kk
-    }
-  },
-  38685: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      soundManager: () => zk,
-      soundVolumes: () => Kk
-    });
-    var rk = jk(13244),
-      Yk = jk(933),
-      Qk = jk(7872),
-      wk = jk(13239),
-      Tk = jk(38692),
-      ck = jk(38761),
-      yk = jk(38696),
-      Uk = jk(484),
-      Ak = jk.n(Uk),
-      Ck = jk(3354),
-      Ek = jk(38757),
-      Gk = jk(29),
-      Lk = jk(21),
-      Dk = jk(38705),
-      bk = jk(38711),
-      Bk = jk(38715),
-      Ik = jk(38724),
-      dk = jk(38730),
-      lk = jk(38736),
-      Sk = jk(38745),
-      qk = jk(38751);
-    const nk = new Set(["note"]),
-      Kk = {
-        gunHeadshot: .96,
-        bulletShellBounce: .18,
-        firstPersonReload: .24,
-        thirdPersonReload: .08,
-        gunShot: .4
+        }(UE) ? "pass" : "misdraw"
       };
-    const ak = {
-      stop: () => ak,
-      fade: () => ak,
-      rate: () => ak,
-      stopsAtOnce: () => !1,
-      isAlive: () => !1,
-      getDurationMs: () => 0,
-      getVolume: () => 0,
-      getRelativeVolume: () => 0,
-      setRelativeVolume: () => ak,
-      setPannerAttr: () => ak,
-      setPosition: () => ak,
-      setMuffle: () => ak
-    };
-    class pk {
-      constructor(kk, Rk) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new ck.g, this._volumeMultiplier.setMultiplierType("globalVolume", Rk), this._howl = (0, Tk.countDecodesAs)(new Qk.Howl({
-          src: [...(0, rk.u)(kk).src],
-          pool: 15
-        }), "sound"), this._howl.once("loaderror", (() => {
-          this._loadFailed = !0
-        }))
-      }
-      play() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const Rk = this._howl.play(wk.d);
-        kk && this._howl.loop(!0, Rk);
-        let jk = 1;
-        (0, wk.f)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), Rk);
-        const rk = {
-          stop: () => {
-            var kk;
-            return null === (kk = this.liveHowl()) || void 0 === kk || kk.stop(Rk), rk
-          },
-          fade: (kk, jk, Yk) => {
-            var Qk;
-            return null === (Qk = this.liveHowl()) || void 0 === Qk || Qk.fade(kk, jk, Yk, Rk), rk
-          },
-          rate: kk => {
-            var jk;
-            return null === (jk = this.liveHowl()) || void 0 === jk || jk.rate(kk, Rk), rk
-          },
-          stopsAtOnce: () => this._howl.playing(Rk) && !this._howl._playLock,
-          isAlive: () => {
-            const kk = this._howl._soundById(Rk);
-            return !this._loadFailed && !!kk && !kk._ended
-          },
-          getDurationMs: () => this._howl._soundById(Rk) ? 1e3 * this._howl.duration(Rk) / this._howl.rate(Rk) : 0,
-          getVolume: () => jk * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => jk,
-          setRelativeVolume: kk => {
-            if (kk > 1) throw new Error("Volume should be <= 1");
-            jk = Lk.c.get("soundOnFromAd") ? kk : 0;
-            const Yk = this.liveHowl();
-            return Yk && (0, wk.f)(Yk, Math.min(1, jk * this._volumeMultiplier.getTotalMultipliedVal()), Rk), rk
-          },
-          setPannerAttr: kk => {
-            let {
-              coneInnerAngle: jk,
-              coneOuterAngle: Yk = 360,
-              coneOuterGain: Qk,
-              distanceModel: wk,
-              maxDistance: Tk,
-              panningModel: ck,
-              refDistance: yk,
-              rolloffFactor: Uk
-            } = kk;
-            return this._setPannerAttr({
-              id: Rk,
-              coneInnerAngle: jk,
-              coneOuterAngle: Yk,
-              coneOuterGain: Qk,
-              distanceModel: wk,
-              maxDistance: Tk,
-              panningModel: ck,
-              refDistance: yk,
-              rolloffFactor: Uk
-            }), rk
-          },
-          setPosition: kk => {
-            var jk;
-            return null === (jk = this.liveHowl()) || void 0 === jk || jk.pos(kk[2], kk[1], kk[0], Rk), rk
-          },
-          setMuffle: kk => {
-            const jk = this.liveHowl();
-            return jk && (0, qk.d)(jk, Rk, kk), rk
-          }
-        };
-        return rk
-      }
-      liveHowl() {
-        return this._unloaded ? null : this._howl
-      }
-      loaded() {
-        return "loaded" === this._howl.state()
-      }
-      unloadOnceIdle() {
-        (0, wk.i)(this._howl, (() => {
-          this._unloaded = !0
-        }))
-      }
-      setGlobalVolume(kk) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", kk), this._howl.volume(kk)
-      }
-      _setPannerAttr(kk) {
-        let {
-          id: Rk,
-          coneInnerAngle: jk = 360,
-          coneOuterAngle: rk = 360,
-          coneOuterGain: Yk = 0,
-          distanceModel: Qk = "inverse",
-          maxDistance: wk = 1e3,
-          panningModel: Tk = "HRTF",
-          refDistance: ck = Ek.g,
-          rolloffFactor: yk = 1
-        } = kk;
-        const Uk = this.liveHowl();
-        if (null === Uk) return;
-        Uk.pannerAttr({
-          coneOuterAngle: rk
-        }, Rk);
-        const Ak = {
-          coneInnerAngle: jk,
-          coneOuterAngle: rk,
-          coneOuterGain: Yk,
-          distanceModel: Qk,
-          maxDistance: wk,
-          panningModel: Tk,
-          refDistance: ck,
-          rolloffFactor: yk
-        };
-        Uk.pannerAttr(Ak, Rk)
+      try {
+        return await (0, sE.j)(pE(), XE, `the old Intel draw check didn't settle in ${XE/1e3} s`)
+      } catch (UE) {
+        return UE instanceof sE.f ? (OE = !0, "timeout") : (console.warn("The old Intel draw check failed.", UE), "error")
+      } finally {
+        var lE;
+        null === (lE = uE) || void 0 === lE || lE.destroy()
       }
     }
-    const zk = new class {
-      constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new Dk.b, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, Gk.l.subscribe("appManagerUpdated|soundVolume", (kk => {
-          const Rk = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const jk of Rk) jk.setGlobalVolume(kk)
+    const dE = "oldIntelDrawCheck";
+
+    function aE() {
+      try {
+        return new URLSearchParams(window.location.search).has(dE)
+      } catch {
+        return !1
+      }
+    }
+    async function tE(EE, mE) {
+      const XE = navigator.gpu,
+        uE = void 0 === XE ? "error" : await ZE(XE, mE);
+      return EE && (0, jE.E)(uE, mE), (0, jE.g)(uE), console.info(`Old Intel draw check: ${uE}.`), uE
+    }
+    var Em = XE(41308);
+    const mm = "bloxd-webgpuOffAfterLoss",
+      Xm = "context:webgl",
+      um = "probe:threw";
+
+    function Om(EE) {
+      return EE.includes("Web page caused context loss and was blocked")
+    }
+
+    function pm() {
+      const EE = document.createElement("canvas");
+      let mE = "";
+      EE.addEventListener("webglcontextcreationerror", (EE => {
+        mE = EE.statusMessage
+      }));
+      try {
+        var XE, uE;
+        null === (XE = EE.getContext("webgl")) || void 0 === XE || null === (uE = XE.getExtension("WEBGL_lose_context")) || void 0 === uE || uE.loseContext()
+      } catch (OE) {
+        return String(OE)
+      }
+      return mE
+    }
+
+    function lm(EE) {
+      let mE;
+      try {
+        mE = EE.getContext("webgl", {
+          powerPreference: zE.b
+        })
+      } catch {
+        mE = null
+      }
+      if (null === mE) return null;
+      let XE = null;
+      try {
+        const EE = mE.getParameter(mE.MAX_TEXTURE_SIZE);
+        XE = "number" === typeof EE && EE > 0 ? EE : null
+      } catch {
+        XE = null
+      }
+      try {
+        var uE;
+        null === (uE = mE.getExtension("WEBGL_lose_context")) || void 0 === uE || uE.loseContext()
+      } catch {}
+      return XE
+    }
+    const Um = new Set(["android_arm", "chromeos_other", "chromeos_intel", "windows_intel_low", "ios"]),
+      Dm = "mali_valhall",
+      qm = "mali_bifrost",
+      Cm = "adreno_6",
+      Im = new Map([
+        ["intel_gen11", "gen11_low_webgl2"],
+        ["intel_xe_lp", "n100_webgl2"]
+      ]);
+    const cm = new Set(["nvidia_pre_turing"]),
+      Lm = new Set(["intel_gen7_8"]),
+      Mm = new Set(["intel_gen11"]);
+
+    function em(EE, mE) {
+      return Lm.has(mE) || "chrome_os" === EE && Mm.has(mE)
+    }
+    const Am = new Map([
+      ["1636", ["gcn-5"]],
+      ["1638", ["gcn-5"]],
+      ["164c", ["rdna-2", "gcn-5"]],
+      ["15e7", ["rdna-2", "gcn-5"]]
+    ]);
+    const Pm = 2,
+      om = new Set(["powervr_rogue"]);
+
+    function Jm(EE, mE) {
+      if ("chrome_os" !== EE) return !1;
+      const XE = mE();
+      return null !== XE && om.has((0, lE.l)(XE.vendor, XE.renderer))
+    }
+
+    function Tm(EE) {
+      return cm.has(EE)
+    }
+
+    function ym(EE, mE, XE) {
+      if ("android_qualcomm" === EE && mE === Cm && "mobileAndroid" === XE) return "adreno6_webgl2";
+      if (!Um.has(EE)) return null;
+      if ("android_arm" === EE && mE === qm) return "bifrost_webgl2";
+      if ("chromeos_intel" === EE) return "cros_intel_webgl2";
+      const uE = "windows_intel_low" === EE ? Im.get(mE) : void 0;
+      return void 0 !== uE ? uE : "android_arm" === EE && mE === Dm && "mobileAndroid" !== XE ? "webgpu_default" : "webgl_default"
+    }
+
+    function bm(EE) {
+      return im((() => {
+        var mE, XE, uE, OE;
+        const UE = null !== (mE = null === (XE = EE.info) || void 0 === XE ? void 0 : XE.vendor) && void 0 !== mE ? mE : "";
+        return "windows" === (0, LE.getOperatingSystem)() && "" !== UE && "intel" !== (0, LE.normaliseGpuVendor)(UE) ? null : ((0, LE.seedGpuVendor)(UE), (0, bE.k)() ? "webgl_default" : ym((0, pE.j)(), function(EE, mE, XE) {
+          return XE !== qm || "" !== EE && !(0, lE.s)(EE, qm) ? (0, lE.h)(EE, mE) : qm
+        }(UE, null !== (uE = null === (OE = EE.info) || void 0 === OE ? void 0 : OE.architecture) && void 0 !== uE ? uE : "", (0, lE.u)()), eE.siteUsed))
+      }))
+    }
+
+    function Hm(EE) {
+      return im((() => {
+        var mE;
+        const XE = function(EE, mE, XE) {
+          const uE = mE.architecture.toLowerCase(),
+            OE = EE => "" === uE || EE.includes(uE);
+          if ("windows" !== EE || "amd" !== (0, LE.normaliseGpuVendor)(mE.vendor) || ![...Am.values()].some(OE)) return !1;
+          const lE = XE(),
+            UE = null === lE ? void 0 : (0, pE.o)(lE.renderer),
+            DE = void 0 === UE ? void 0 : Am.get(UE);
+          return void 0 !== DE && OE(DE)
+        }(null !== (mE = (0, LE.pageOperatingSystem)()) && void 0 !== mE ? mE : "other", EE, (() => {
+          var EE;
+          return null !== (EE = (0, zE.j)()) && void 0 !== EE ? EE : (0, zE.t)()
+        }));
+        if (!XE) return null;
+        const OE = ME.b.vega_igpu_webgpu_v1;
+        return "vega_webgl2" !== OE && uE.Kb.has(OE) ? "vega_webgl2" : OE
+      }))
+    }
+
+    function hm() {
+      var EE;
+      return {
+        gpu: null !== (EE = navigator.gpu) && void 0 !== EE ? EE : null,
+        webgl2: WE.i,
+        webgl1: () => function(EE) {
+          let mE, XE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : iE.c;
+          try {
+            mE = EE.getContext("webgl")
+          } catch {
+            mE = null
+          }
+          if (null === mE) return [Xm];
+          const uE = [];
+          try {
+            for (const OE of XE.extensions) null === mE.getExtension(OE) && uE.push(OE);
+            for (const [OE, pE] of Object.entries(XE.limits)) {
+              const EE = mE[OE],
+                XE = "number" === typeof EE ? mE.getParameter(EE) : null;
+              ("number" !== typeof XE || XE < pE) && uE.push(`limit:${OE}`)
+            }
+            const EE = mE.getShaderPrecisionFormat(mE.VERTEX_SHADER, mE.HIGH_FLOAT);
+            (null === EE || EE.precision < XE.vertexHighFloatBits) && uE.push("precision:vertex_high_float")
+          } catch {
+            uE.push(um)
+          }
+          try {
+            var OE;
+            null === (OE = mE.getExtension("WEBGL_lose_context")) || void 0 === OE || OE.loseContext()
+          } catch {}
+          return uE
+        }(document.createElement("canvas")),
+        webgl1First: () => sm((() => Jm((0, LE.getOperatingSystem)(), zE.t))),
+        offAfterLoss: EE => sm((() => EE ? (0, oE.P)() : UE.e.isWebGpuOffAfterLoss())),
+        fewWasmMemories: hE.d,
+        firefox148: HE.d,
+        winOldChromium: () => yE.o,
+        oldIntelDriver: EE => sm((() => (0, JE.f)(EE))),
+        intelGen9: EE => sm((() => (0, JE.p)(EE))),
+        storeIntelGen9Verdict: EE => {
+          PE.f.setItem(JE.J, EE)
+        },
+        gpuClassWebGlArm: bm,
+        storeGpuClassVerdict: EE => {
+          PE.f.setItem(JE.F, EE)
+        },
+        gpuClassOnWebGl: EE => (0, yE.b)(EE),
+        webGlDefaultFamily: EE => {
+          var mE;
+          const XE = (0, lE.h)(EE.vendor, EE.architecture);
+          return em(null !== (mE = (0, LE.pageOperatingSystem)()) && void 0 !== mE ? mE : "other", XE) || "vega_webgl2" === Hm(EE)
+        },
+        storeWebGlDefaultFamilyVerdict: EE => {
+          PE.f.setItem(JE.Q, EE);
+          const mE = sm((() => {
+            const mE = (0, LE.pageOperatingSystem)();
+            if ("chrome_os" !== mE && "windows" !== mE) return !1;
+            const XE = PE.f.getItem(JE.F);
+            if ("windows" === mE && !TE.d.has(XE)) return !1;
+            const uE = (0, zE.g)();
+            return (0, TE.h)({
+              gpuClass: (0, pE.j)(),
+              webGpuSettingOn: !0 === PE.f.getItem(OE.Sc),
+              classVerdict: XE,
+              classVerdictOnWebGl: (0, yE.b)(XE),
+              familyVerdictOnWebGl: EE,
+              adapterFamily: null === uE ? null : (0, lE.h)(uE.vendor, uE.architecture)
+            })
+          }));
+          (0, TE.i)(mE)
+        },
+        vegaWebGpuArm: Hm,
+        storeOldIntelSeen: jE.e,
+        oldIntelDefault: jE.z,
+        oldIntelDrawCheck: tE,
+        drawsIndirect: (EE, mE) => !0 !== im((() => mE ? wm(EE) : Fm(EE, window.location.search))),
+        oldIntelPassDirect: jE.l,
+        drawCheckAsked: aE,
+        override: () => {
+          var EE, mE;
+          const XE = Sm();
+          return zm ??= null !== (EE = null === XE || void 0 === XE ? void 0 : XE.from) && void 0 !== EE ? EE : null, null !== (mE = null === XE || void 0 === XE ? void 0 : XE.asked) && void 0 !== mE ? mE : null
+        },
+        claimed: () => {
+          const EE = Rm((0, qE.j)());
+          return "webgpu" === EE && (0, bE.k)() ? null : EE
+        },
+        webGpuSetting: () => {
+          if ((0, bE.k)()) return null;
+          const EE = PE.f.getItem(OE.Sc);
+          return "boolean" === typeof EE ? EE : null
+        },
+        heldBack: () => yE.f,
+        storeHoldbackSpared: EE => {
+          PE.f.setItem(JE.z, EE)
+        },
+        intelGen9OnWebGl: () => yE.g,
+        rc: () => sm((() => (0, cE.f)(LE.featureFlags.settings.canUseShaderPacks))),
+        windows: () => sm((() => "windows" === (0, LE.getOperatingSystem)())),
+        defaultCompatibility: gE.e
+      }
+    }
+
+    function jm() {
+      var EE, mE;
+      return null !== (EE = null === (mE = Sm(!(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0])) || void 0 === mE ? void 0 : mE.asked) && void 0 !== EE ? EE : null
+    }
+    let zm = null;
+
+    function Qm() {
+      return zm
+    }
+
+    function Sm() {
+      let EE = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      if ((0, DE.k)("render") && "webgl1" === (0, DE.g)("renderer")) return {
+        asked: "webgl1",
+        from: "debug"
+      };
+      const mE = [
+        ["url", () => new URLSearchParams(window.location.search).get(IE.c)],
+        ["key", () => PE.f.getItem(IE.f)],
+        ["legacy", () => {
+          const mE = localStorage.getItem(mm);
+          return null !== mE && EE && localStorage.removeItem(mm), "1" === mE ? "webgl2" : null
+        }]
+      ];
+      for (const [XE, uE] of mE) {
+        let EE = null;
+        try {
+          EE = Rm(uE())
+        } catch {}
+        if (null !== EE) return {
+          asked: EE,
+          from: XE
+        }
+      }
+      return null
+    }
+
+    function im(EE) {
+      try {
+        return EE()
+      } catch {
+        return null
+      }
+    }
+
+    function sm(EE) {
+      try {
+        return EE()
+      } catch {
+        return !1
+      }
+    }
+
+    function Rm(EE) {
+      return "lite" === EE ? "webgpu" : "webgl2" === EE || "babylon" === EE ? "webgl" : null
+    }
+
+    function Bm(EE) {
+      return "none" === EE || "compatibility_mode" === EE
+    }
+    async function fm() {
+      let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : hm();
+      const mE = await async function(EE) {
+        var mE, XE, uE, OE, pE, UE, DE, qE, CE, IE;
+        const cE = Wm(EE),
+          {
+            source: LE
+          } = cE,
+          ME = !cE.asked,
+          eE = "gpu" in cE && cE.heldBack,
+          AE = function(EE) {
+            let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+            return eE && !Bm(EE) ? {
+              reason: "webgl_holdback",
+              adapter: null,
+              source: LE
+            } : {
+              reason: EE,
+              adapter: mE,
+              source: LE
+            }
+          };
+        if (!("gpu" in cE)) return AE(cE.refused);
+        let PE;
+        try {
+          PE = await (0, sE.j)((0, QE.p)(cE.gpu, {
+            compatibility: gm(EE, cE)
+          }), eX, `requestAdapter didn't settle in ${eX/1e3} s`)
+        } catch {
+          return AE("adapter_error")
+        }
+        if ("string" === typeof PE) return AE(PE);
+        const {
+          adapter: oE,
+          compatibility: JE
+        } = PE, TE = (0, QE.e)(oE);
+        if ((0, QE.k)(oE)) return AE("software_adapter", TE);
+        const yE = EE.windows() && Tm((0, lE.h)(TE.vendor, TE.architecture));
+        if (EE.storeHoldbackSpared(yE), eE && !yE) return AE("webgl_holdback");
+        const bE = EE.intelGen9(oE);
+        EE.storeIntelGen9Verdict(bE);
+        const HE = bE ? null : EE.gpuClassWebGlArm(oE);
+        EE.storeGpuClassVerdict(null !== HE && void 0 !== HE && HE);
+        const hE = EE.webGlDefaultFamily(TE);
+        EE.storeWebGlDefaultFamilyVerdict(hE);
+        const zE = EE.oldIntelDriver(oE);
+        null === (mE = EE.storeOldIntelSeen) || void 0 === mE || mE.call(EE, zE);
+        const SE = ME && zE ? null !== (XE = null === (uE = EE.oldIntelDefault) || void 0 === uE ? void 0 : uE.call(EE)) && void 0 !== XE ? XE : "webgl2" : null,
+          iE = null === SE ? null : (0, jE.p)(SE);
+        if (null !== iE) return AE(iE, TE);
+        const RE = AE(null !== (OE = Km(LE, {
+            intelGen9: bE,
+            webGlArm: HE,
+            webGlDefaultFamily: hE
+          }, EE)) && void 0 !== OE ? OE : JE ? "compatibility_mode" : "none", TE),
+          BE = Bm(RE.reason),
+          fE = BE && null !== (pE = null === (UE = EE.vegaWebGpuArm) || void 0 === UE ? void 0 : UE.call(EE, TE)) && void 0 !== pE ? pE : null,
+          KE = null === fE || "vega_webgl2" === fE ? RE : {
+            ...RE,
+            vegaArm: fE
+          },
+          gE = {
+            backend: "webgpu",
+            ...KE
+          },
+          WE = !BE || "check" !== SE && "passed" !== SE ? null : null === (DE = null === (qE = EE.drawsIndirect) || void 0 === qE ? void 0 : qE.call(EE, gE, !0)) || void 0 === DE || DE,
+          xE = "passed" === SE && !0 === WE && !0 === (null === (CE = EE.oldIntelPassDirect) || void 0 === CE ? void 0 : CE.call(EE)),
+          NE = BE && ("check" === SE || xE);
+        if (BE && (NE || !0 === (null === (IE = EE.drawCheckAsked) || void 0 === IE ? void 0 : IE.call(EE)))) {
+          var FE, wE, GE, vE;
+          const mE = null === (FE = NE ? WE : null === (wE = EE.drawsIndirect) || void 0 === wE ? void 0 : wE.call(EE, gE, !1)) || void 0 === FE || FE;
+          if ("pass" !== (null !== (GE = await (null === (vE = EE.oldIntelDrawCheck) || void 0 === vE ? void 0 : vE.call(EE, NE, mE))) && void 0 !== GE ? GE : "error")) return AE("old_intel_selftest", TE)
+        }
+        return KE
+      }(EE).finally(jE.B);
+      if (Bm(mE.reason)) return {
+        backend: "webgpu",
+        ...mE
+      };
+      const XE = "webgl1" === EE.override(),
+        uE = "not_requested" === mE.reason && ("override" === mE.source || "claim" === mE.source),
+        OE = !XE && !uE && EE.webgl1First();
+      if (!XE && !OE && EE.webgl2()) return {
+        backend: "webgl",
+        ...mE
+      };
+      const pE = EE.webgl1();
+      return 0 === pE.length ? {
+        backend: "webgl1",
+        ...mE
+      } : OE && EE.webgl2() ? {
+        backend: "webgl",
+        ...mE
+      } : {
+        missing: pE
+      }
+    }
+
+    function Km(EE, mE, XE) {
+      let {
+        intelGen9: uE,
+        webGlArm: OE,
+        webGlDefaultFamily: pE
+      } = mE;
+      return "default" !== EE ? null : uE && XE.intelGen9OnWebGl() ? "intel_gen9" : null !== OE && XE.gpuClassOnWebGl(OE) ? "gpu_class_webgl" : pE ? "gpu_wasm_arm" : null
+    }
+
+    function gm(EE, mE) {
+      let {
+        source: XE
+      } = mE;
+      return "pack" === XE || "claim" === XE ? void 0 : (0, gE.l)(XE, EE.defaultCompatibility)
+    }
+
+    function Wm(EE) {
+      const mE = EE.override(),
+        XE = EE.webGpuSetting(),
+        uE = null === mE && !0 !== XE && EE.rc(),
+        OE = null !== mE || null !== XE || uE ? null : EE.claimed(),
+        pE = null !== mE ? "override" : !0 === XE ? "setting" : uE ? "pack" : !1 === XE ? "setting" : null !== OE ? "claim" : "default",
+        lE = function(EE) {
+          return "override" === EE || "setting" === EE
+        }(pE);
+      if ("webgl" === mE || "webgl1" === mE || "webgl" === OE || "setting" === pE && !1 === XE) return {
+        source: pE,
+        asked: lE,
+        refused: "not_requested"
+      };
+      if (!EE.gpu) return {
+        source: pE,
+        asked: lE,
+        refused: "no_webgpu_api"
+      };
+      const UE = "default" === pE && EE.heldBack();
+      if (UE && !EE.windows()) return {
+        source: pE,
+        asked: lE,
+        refused: "webgl_holdback"
+      };
+      const DE = lE ? null : function(EE, mE) {
+        if (EE.offAfterLoss("pack" === mE)) return "off_after_loss";
+        if (EE.fewWasmMemories()) return "few_wasm_memories";
+        if (EE.firefox148()) return "firefox_148";
+        return "default" === mE && EE.winOldChromium() ? "win_old_chromium" : null
+      }(EE, pE);
+      return null !== DE ? {
+        source: pE,
+        asked: lE,
+        refused: UE ? "webgl_holdback" : DE
+      } : {
+        source: pE,
+        asked: lE,
+        heldBack: UE,
+        gpu: EE.gpu
+      }
+    }
+    let xm = !1;
+    async function Nm(EE) {
+      let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : hm();
+      if (null === EE) return null;
+      const XE = await fm(mE);
+      return xm = !("missing" in XE) && "webgpu" === XE.backend && "claim" === XE.source, "missing" in XE ? XE : {
+        ...XE,
+        load: EE[XE.backend]
+      }
+    }
+
+    function Fm(EE, mE, XE) {
+      var uE;
+      return "webgpu" === EE.backend && (null !== (uE = uX(EE, mE, "indirectDraws", "off", "on")) && void 0 !== uE ? uE : wm(EE, XE))
+    }
+
+    function wm(EE, mE) {
+      return "vega_webgpu_no_indirect" === EE.vegaArm || (!(null === EE.adapter || !(0, JE.u)(EE.adapter, mE) || "gen9_no_indirect" !== ME.b.intel_gen9_indirect_v1) || (!(null === EE.adapter || !(0, JE.s)(EE.adapter, mE)) || null))
+    }
+    async function Gm(EE, mE) {
+      let XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : hm().gpu,
+        uE = arguments.length > 3 ? arguments[3] : void 0;
+      const OE = Fm(EE, mE, uE);
+      if (null !== OE) return OE;
+      if (null === XE) return !1;
+      try {
+        var pE;
+        const EE = await (0, sE.j)(XE.requestAdapter({
+          powerPreference: "low-power"
+        }).then((async EE => (null !== EE && await (0, QE.g)(EE), EE))), eX, `the low-power requestAdapter didn't settle in ${eX/1e3} s`);
+        return (0, JE.s)(null !== (pE = null === EE || void 0 === EE ? void 0 : EE.info) && void 0 !== pE ? pE : {}, uE)
+      } catch (lE) {
+        return lE instanceof sE.f
+      }
+    }
+
+    function nm(EE, mE, XE) {
+      let uE = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, LE.pageOperatingSystem)();
+      if ("webgpu" !== EE.backend) return !1;
+      const OE = uX(EE, mE, "terrainFetch", "texture", "storage");
+      return null !== OE ? OE : null !== EE.adapter && ((0, JE.m)(EE.adapter, XE) || (0, JE.k)(EE.adapter, uE))
+    }
+
+    function Vm(EE, mE) {
+      let XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, LE.pageOperatingSystem)();
+      if ("webgpu" !== EE.backend) return !1;
+      const uE = uX(EE, mE, "terrainSlots", "offset", "instance");
+      return null !== uE ? uE : null !== EE.adapter && null !== XE && (0, JE.g)(EE.adapter, XE)
+    }
+
+    function Ym(EE, mE) {
+      if ("webgpu" !== EE.backend) return !1;
+      const XE = uX(EE, mE, "skyOrder", "early", "last");
+      return null !== XE ? XE : null !== EE.adapter && (0, lE.h)(EE.adapter.vendor, EE.adapter.architecture) === Dm
+    }
+    const km = new Set(["android", "chrome_os", "linux"]);
+
+    function rm(EE, mE) {
+      let XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, LE.pageOperatingSystem)();
+      if ("webgpu" !== EE.backend) return !1;
+      const uE = uX(EE, mE, "uploadCopies", "off", "on");
+      return null !== uE ? uE : !("compatibility_mode" !== EE.reason || null === XE || !km.has(XE)) || null !== EE.adapter && "powervr_rogue" === (0, lE.h)(EE.adapter.vendor, EE.adapter.architecture)
+    }
+
+    function Zm(EE, mE, XE) {
+      if ("webgpu" !== EE.backend) return !1;
+      const uE = uX(EE, mE, "sceneDepth", "off", "on");
+      return null !== uE ? uE : null !== EE.adapter && (0, JE.o)(EE.adapter, XE)
+    }
+
+    function dm(EE, mE) {
+      return "webgl" === EE.backend || "webgl1" === EE.backend ? uX(EE, mE, "instancedTerrain", "1", "0") : null
+    }
+
+    function am(EE, mE, XE) {
+      var uE;
+      return "webgl" !== EE.backend ? null : null !== (uE = uX(EE, mE, "lifeformFold", "1", "0")) && void 0 !== uE ? uE : !XE && null
+    }
+
+    function tm(EE, mE) {
+      if ("webgl" === EE.backend) {
+        var XE;
+        const uE = !0 === uX(EE, mE, "glFenceTrim", "on", "off"),
+          OE = !0 === uX(EE, mE, "constantArrays", "on", "off"),
+          pE = null !== (XE = uX(EE, mE, "particleRecords", "inst", "tex")) && void 0 !== XE ? XE : "inst" === ME.b.infernal_records_inst_v1;
+        return (uE ? KE.d : 0) | (OE ? KE.c : 0) | (pE ? KE.f : 0)
+      }
+      if ("webgpu" === EE.backend) {
+        return (!0 === uX(EE, mE, "gpuWorkDoneTrim", "on", "off") ? KE.e : 0) | ("vega_webgpu_pacing" === EE.vegaArm ? KE.h : 0)
+      }
+      return 0
+    }
+
+    function EX(EE, mE) {
+      let XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, LE.pageOperatingSystem)();
+      if ("webgl" !== EE.backend) return 0;
+      const uE = uX(EE, mE, "vaoPool", "1", "0");
+      if (!(null !== uE && void 0 !== uE ? uE : "ios" === XE)) return 0;
+      const OE = !0 === uX(EE, mE, "vaoPoolSize", "256", "64");
+      return KE.n | (OE ? KE.k : 0)
+    }
+
+    function mX(EE, mE) {
+      return "webgpu" !== EE.backend || mE && (null === EE.adapter || !(0, oE.R)(EE.adapter))
+    }
+
+    function XX(EE, mE, XE, uE) {
+      const OE = new URLSearchParams(mE).get(XE),
+        pE = null !== OE && void 0 !== OE ? OE : null === EE ? null : (0, qE.g)(XE);
+      return null !== pE && uE(pE) ? (xm ||= null === OE && "webgpu" === (null === EE || void 0 === EE ? void 0 : EE.backend), pE) : null
+    }
+
+    function uX(EE, mE, XE, uE, OE) {
+      const pE = XX(EE, mE, XE, (EE => EE === uE || EE === OE));
+      return null === pE ? null : pE === uE
+    }
+
+    function OX(EE) {
+      return null !== EE && "missing" in EE
+    }
+
+    function pX(EE) {
+      return 1 === EE.missing.length && EE.missing[0] === Xm
+    }
+
+    function lX(EE) {
+      let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : !qX(),
+        XE = arguments.length > 2 ? arguments[2] : void 0;
+      return mE ? function(EE) {
+        let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UE.e,
+          XE = arguments.length > 2 ? arguments[2] : void 0;
+        try {
+          const uE = "start_failed" === EE || "pipeline_failed" === EE,
+            OE = (0, Em.j)(EE, XE),
+            pE = mE.turnOffWebGpuAfterDeviceLoss(uE ? "visible" : (0, oE.k)((0, AE.j)()), uE, OE);
+          return xm && (0, qE.v)("webgpuLoss"), mE.isWebGpuOffAfterLoss() && "webgpu" === Rm(PE.f.getItem(IE.f)) && PE.f.removeItem(IE.f), (0, DE.k)("webgpuloss") && (0, CE.d)((mE => {
+            var XE;
+            mE.noteWebGpuLoss("wasm", pE ? EE : `${EE}, which storage didn't keep`, null !== (XE = OE.message) && void 0 !== XE ? XE : null)
+          })), pE
+        } catch {
+          return !1
+        }
+      }(EE, UE.e, XE) ? null : "storage won't keep WebGPU off" : "the URL asks for WebGPU"
+    }
+    const UX = "framePacing";
+
+    function DX(EE, mE) {
+      const XE = XX("webgpu" === (null === mE || void 0 === mE ? void 0 : mE.backend) ? mE : null, EE, UX, (EE => /^\d{1,9}$/.test(EE)));
+      return null !== XE ? Number(XE) : "webgpu" === (null === mE || void 0 === mE ? void 0 : mE.backend) && "vega_webgpu_pacing" === mE.vegaArm ? Pm : void 0
+    }
+
+    function qX() {
+      let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window.location.search;
+      try {
+        return "webgpu" === Rm(new URLSearchParams(EE).get(IE.c))
+      } catch {
+        return !1
+      }
+    }
+
+    function CX(EE) {
+      return !!IX(EE) || EE instanceof Error && !(EE instanceof WebAssembly.RuntimeError) && EE.message.startsWith(`${SE.E.RenderSurfaceUnusable}:`)
+    }
+
+    function IX(EE) {
+      const {
+        name: mE,
+        message: XE
+      } = null !== EE && void 0 !== EE ? EE : {};
+      return "InvalidStateError" === mE && "string" === typeof XE && XE.startsWith("GPUDevice.")
+    }
+
+    function cX(EE) {
+      const mE = EE;
+      return "function" === typeof mE.M_ && "function" === typeof mE.J_ ? mE : null
+    }
+
+    function LX(EE) {
+      return "function" === typeof EE.hL ? EE : null
+    }
+    const MX = "openRenderer";
+    const eX = 5e3,
+      AX = 15e3;
+    async function PX(EE, mE, XE, uE, OE, pE) {
+      const lE = () => (0, sE.j)(function(EE, mE, XE, uE, OE, pE) {
+          const lE = (0, RE.f)(EE, mE, (() => EE.hL(XE, uE, OE, pE.indirectHangs, pE.storagePullBreaks, pE.splitPassBreaks, pE.earlySky, pE.instancedTerrain, pE.cellLight, pE.framesAhead, pE.webGpuRestores, pE.bufferCopiesCrash, pE.khrWarmLinks, pE.heldFrames, pE.lifeformFold, pE.underwaterTwins, pE.khrWarmGate, pE.iosWebKit15, pE.firstInstanceBreaks, pE.ios15SerialLinks))),
+            {
+              firstVertex: UE
+            } = pE;
+          return void 0 === UE ? lE : lE.then((EE => ((0, fE.b)(XE, UE), EE)))
+        }(EE, mE, XE, uE, OE, pE), AX, `${SE.E.RenderSurfaceUnusable}: the renderer didn't open in ${AX/1e3} s`, JX),
+        UE = new BE.d(XE);
+      try {
+        return await lE()
+      } catch (DE) {
+        if (!(0, BE.g)(DE)) throw DE;
+        const EE = await UE.waitForRestore();
+        if ("restored" !== EE) throw DE.message += "not_restored" === EE ? `; not restored in ${BE.b/1e3} s` : "; no loss event", DE;
+        return console.info("[bloxd-wasm-client] the WebGL context was handed over lost and the browser restored it: opening again"), await lE()
+      } finally {
+        UE.stop()
+      }
+    }
+    async function oX(EE, mE, XE, uE, OE, pE) {
+      if ("function" !== typeof EE.vEE) throw new Error("this core has no set_renderer");
+      const lE = await PX(mE, MX, XE, OE, uE, pE);
+      try {
+        EE.vEE(lE)
+      } catch (UE) {
+        throw JX(lE), UE
+      }
+    }
+
+    function JX(EE) {
+      try {
+        EE.free()
+      } catch {}
+    }
+  },
+  41275: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => uE
+    });
+    const uE = {
+      extensions: ["ANGLE_instanced_arrays", "OES_vertex_array_object", "OES_element_index_uint", "OES_standard_derivatives"],
+      limits: {
+        MAX_VERTEX_ATTRIBS: 16,
+        MAX_TEXTURE_SIZE: 2048,
+        MAX_TEXTURE_IMAGE_UNITS: 8,
+        MAX_VARYING_VECTORS: 8,
+        MAX_VERTEX_UNIFORM_VECTORS: 128,
+        MAX_FRAGMENT_UNIFORM_VECTORS: 34
+      },
+      vertexHighFloatBits: 23
+    }
+  },
+  41317: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => eE,
+      c: () => PE,
+      d: () => UE
+    });
+    var uE = XE(7630),
+      OE = XE(5735),
+      pE = XE(1120),
+      lE = XE(5801);
+
+    function UE() {
+      return (0, OE.j)() || (0, lE.shaderPackPresetV2ArmLowAppliesOnGl)() || (0, pE.h)() ? "low" : "classic"
+    }
+    const DE = {
+        classic: 0,
+        low: 1
+      },
+      qE = 0,
+      CE = 1,
+      IE = 2,
+      cE = 3,
+      LE = {
+        [CE]: "another build's",
+        [IE]: "altered",
+        [cE]: "not a look's file"
+      },
+      ME = {};
+
+    function eE(EE) {
+      const mE = ME[EE] ??= ("low" === EE ? XE.e(46).then((() => XE.t(44757, 17))) : XE.e(45).then((() => XE.t(44766, 17)))).then((EE => {
+        let {
+          default: mE
+        } = EE;
+        return mE
+      }));
+      return mE.catch((() => {
+        ME[EE] === mE && delete ME[EE]
+      })), mE
+    }
+    class AE {
+      constructor(EE) {
+        this.module = EE, this.loading = {}
+      }
+      rT() {
+        return this.module.rT()
+      }
+      loaded(EE) {
+        return this.module.zmE(DE[EE])
+      }
+      ensure(EE) {
+        if (this.loaded(EE)) return Promise.resolve();
+        const mE = this.loading[EE] ??= eE(EE).then((mE => {
+          var XE;
+          const OE = this.module.QmE(DE[EE], mE);
+          if (OE !== qE) throw OE === IE && (0, uE.m)("bloxd_wasm_webgl", "optional"), new Error(`WebGL2's ${EE} look's file was refused (${null!==(XE=LE[OE])&&void 0!==XE?XE:OE})`)
+        }));
+        return mE.catch((() => {
+          this.loading[EE] === mE && delete this.loading[EE]
+        })), mE
+      }
+    }
+
+    function PE(EE) {
+      const mE = EE;
+      return "function" !== typeof mE.QmE || "function" !== typeof mE.zmE ? null : new AE(mE)
+    }
+  },
+  41288: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => uE,
+      d: () => lE,
+      g: () => OE,
+      k: () => pE
+    });
+    const uE = 1e4;
+
+    function OE(EE) {
+      return EE instanceof Error && /GPU device creation failed: the WebGL[12]? context is lost/.test(EE.message)
+    }
+
+    function pE(EE) {
+      return EE instanceof Error && /^\d+: (GPU device creation failed: the WebGL[12]? context is lost|no GPU adapter: the browser has no WebGL[12]? \(a new canvas has one\))/.test(EE.message)
+    }
+    class lE {
+      constructor(EE) {
+        var mE, XE;
+        this.lossSeen = !1, this.restoredSeen = !1, this.wake = null, this.target = void 0, this.onLost = EE => {
+          var mE;
+          EE.preventDefault(), this.lossSeen = !0, this.restoredSeen = !1, null === (mE = this.wake) || void 0 === mE || mE.call(this)
+        }, this.onRestored = () => {
+          var EE;
+          this.restoredSeen = !0, null === (EE = this.wake) || void 0 === EE || EE.call(this)
+        };
+        const uE = EE;
+        this.target = "function" === typeof(null === uE || void 0 === uE ? void 0 : uE.addEventListener) && "function" === typeof uE.removeEventListener ? uE : null, null === (mE = this.target) || void 0 === mE || mE.addEventListener("webglcontextlost", this.onLost), null === (XE = this.target) || void 0 === XE || XE.addEventListener("webglcontextrestored", this.onRestored)
+      }
+      waitForRestore() {
+        if (null === this.target) return Promise.resolve("no_loss_event");
+        const EE = Date.now();
+        return new Promise((mE => {
+          let XE = null;
+          const OE = EE => {
+              this.wake = null, null !== XE && clearTimeout(XE), mE(EE)
+            },
+            pE = () => {
+              if (this.restoredSeen) return void OE("restored");
+              null !== XE && clearTimeout(XE);
+              const mE = Date.now() - EE,
+                lE = this.lossSeen ? uE : 1e3;
+              mE >= lE ? OE(this.lossSeen ? "not_restored" : "no_loss_event") : XE = setTimeout(pE, lE - mE)
+            };
+          this.wake = pE, pE()
         }))
       }
-      play(kk, Rk) {
-        var jk;
-        let Qk, wk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (jk = (0, Ck.g)()) || void 0 === jk ? void 0 : jk.yN,
-          Tk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Ek.d,
-          ck = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Ek.g,
-          Uk = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var Gk;
-        (0, Ck.g)() ? Qk = !!Array.isArray(wk) || (0, yk.e)(wk) !== (null === (Gk = (0, Ck.g)()) || void 0 === Gk ? void 0 : Gk.yN): Qk = !1;
-        const Lk = (0, rk.l)(kk),
-          bk = this.loadSound(Qk ? this.spatialSounds : this.stereoSounds, kk);
-        if (!Qk) {
-          const kk = bk.play(Uk);
-          return kk.setRelativeVolume(Rk), kk
-        }
-        const Bk = (0, Ck.g)(),
-          Ik = Array.isArray(wk) ? wk : Bk.jH.kS(wk),
-          dk = Bk.jH.kS(Bk.yN);
-        if (!Ik || Ak().sqrDist(Ik, dk) > Tk * Tk) return ak;
-        let lk;
-        if (!Uk) {
-          if (!this.spatialVoices.admit({
-              group: nk.has(Lk) ? null : (0, Dk.d)(kk),
-              loudness: (0, Dk.c)(Rk, Ak().MT(Ik, dk), ck),
-              startMs: performance.now(),
-              getDurationMs: () => {
-                var kk, Rk;
-                return null !== (kk = null === (Rk = lk) || void 0 === Rk ? void 0 : Rk.getDurationMs()) && void 0 !== kk ? kk : 0
-              },
-              isAlive: () => {
-                var kk, Rk;
-                return null !== (kk = null === (Rk = lk) || void 0 === Rk ? void 0 : Rk.isAlive()) && void 0 !== kk && kk
-              },
-              canStop: () => {
-                var kk, Rk;
-                return null !== (kk = null === (Rk = lk) || void 0 === Rk ? void 0 : Rk.stopsAtOnce()) && void 0 !== kk && kk
-              },
-              stop: () => {
-                var kk;
-                null === (kk = lk) || void 0 === kk || kk.stop()
-              }
-            })) return ak
-        }
-        return lk = bk.play(Uk), lk.setRelativeVolume(Rk), lk.setPannerAttr({
-          refDistance: ck
-        }), lk.setPosition([Ik[0], Ik[1] + Yk.e.yE * Yk.e.playerEyeToHeightRatio, Ik[2]]), !Uk && (0, Sk.h)() && (0, Sk.d)(Lk, kk, Ik[0] - dk[0], Ik[2] - dk[2]), lk
+      stop() {
+        var EE, mE;
+        this.wake = null, null === (EE = this.target) || void 0 === EE || EE.removeEventListener("webglcontextlost", this.onLost), null === (mE = this.target) || void 0 === mE || mE.removeEventListener("webglcontextrestored", this.onRestored)
       }
-      preload(kk) {
-        const Rk = (0, rk.p)(kk) ? [kk] : (0, rk.x)(kk);
-        if (0 === Rk.length) throw new Error(`Invalid sound name ${kk} (no sound has it or starts with it)`);
-        for (const jk of Rk) this.loadSound(this.stereoSounds, jk)
+    }
+  },
+  41296: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => CE,
+      d: () => DE,
+      e: () => qE,
+      f: () => ME,
+      h: () => LE,
+      k: () => cE,
+      n: () => IE,
+      p: () => AE,
+      t: () => eE
+    });
+    var uE = XE(831),
+      OE = XE(129);
+    const pE = 1,
+      lE = 2,
+      UE = 3,
+      DE = 4,
+      qE = 8,
+      CE = 16,
+      IE = 32,
+      cE = 64,
+      LE = 128,
+      ME = 512;
+
+    function eE(EE, mE) {
+      return 0 === mE ? EE : (null !== EE && void 0 !== EE ? EE : 0) | mE
+    }
+
+    function AE(EE) {
+      var mE;
+      const XE = (0, OE.pageOperatingSystem)();
+      return null !== (mE = function(EE, mE, XE, uE) {
+        if ("android" === mE && !XE) return "flush" === uE ? "webgl" === EE ? pE : void 0 : "pause_compiles" !== uE || "webgl" !== EE && "webgpu" !== EE ? void 0 : lE
+      }(EE, XE, (0, OE.isMobileApp)(), uE.b.android_held_frames_v1)) && void 0 !== mE ? mE : function(EE, mE, XE) {
+        return "windows" !== mE || "webgl" !== EE && "webgpu" !== EE || "capped" !== XE ? void 0 : UE
+      }(EE, XE, uE.b.cpu_warm_links_v1)
+    }
+  },
+  41261: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => Um,
+      g: () => Em,
+      j: () => Lm,
+      k: () => dE,
+      o: () => em,
+      r: () => Im,
+      s: () => ZE,
+      w: () => tE,
+      A: () => kE,
+      C: () => um,
+      D: () => pm,
+      H: () => bm,
+      J: () => ym,
+      M: () => Cm,
+      N: () => mm,
+      Q: () => Dm,
+      U: () => hm,
+      X: () => Hm,
+      Z: () => qm,
+      $: () => Am,
+      bb: () => cm,
+      db: () => lm,
+      fb: () => jm
+    });
+    var uE = XE(170),
+      OE = XE(25),
+      pE = XE(6586),
+      lE = XE(129),
+      UE = XE(817),
+      DE = XE(5932),
+      qE = XE(2510),
+      CE = XE(1052),
+      IE = XE(1048),
+      cE = XE(51),
+      LE = XE(2503),
+      ME = XE(1040),
+      eE = XE(41268),
+      AE = XE(41317),
+      PE = XE(41290),
+      oE = XE(41325),
+      JE = XE(41296),
+      TE = XE(831),
+      yE = XE(41348);
+    const bE = 1,
+      HE = new Set(["intel_gen7_8", "intel_gen9"]),
+      hE = new Set(["intel_gen11", "intel_xe_lp", "other_intel"]),
+      jE = HE;
+
+    function zE(EE) {
+      return function(EE, mE, XE, uE) {
+        if ("webgl" !== EE || "windows" !== mE) return;
+        const OE = uE();
+        return null !== OE && (HE.has(OE) || hE.has(OE) && "capped" === XE) ? bE : void 0
+      }(EE.backend, (0, lE.pageOperatingSystem)(), TE.b.khr_warm_links_v1, (() => (0, yE.c)(EE)))
+    }
+
+    function QE(EE) {
+      return function(EE, mE, XE) {
+        if ("android" === mE) return !1;
+        if ("webgl" !== EE || "windows" !== mE) return;
+        const uE = XE();
+        return (null === uE || !jE.has(uE)) && void 0
+      }(EE.backend, (0, lE.pageOperatingSystem)(), (() => (0, yE.c)(EE)))
+    }
+    var SE = XE(41351),
+      iE = (XE(41396), XE(41515)),
+      sE = XE(974),
+      RE = XE(981),
+      BE = XE(848),
+      fE = XE(911);
+    const KE = new Set(["windows", "macos", "chrome_os"]);
+
+    function gE() {
+      const EE = (0, lE.getOperatingSystem)();
+      if ((0, lE.isWebKit)()) return {
+        vendor: "apple",
+        family: "apple",
+        gpuClass: "ios" === EE ? "ios" : "other",
+        os: EE
+      };
+      if (!(0, lE.isBlink)() || !KE.has(EE)) return null;
+      const mE = (0, UE.p)();
+      if (!mE || "none" !== (0, fE.b)(mE)) return null;
+      const XE = (0, RE.l)(mE.vendor, mE.renderer),
+        uE = (0, sE.p)("");
+      return "unknown" === XE || "other" === XE || null === uE ? null : {
+        vendor: (0, lE.normaliseGpuVendor)(mE.vendor),
+        family: XE,
+        gpuClass: uE,
+        os: EE
       }
-      preloadAtIdle(kk) {
-        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ik.f;
-        const jk = kk.filter((kk => !this.idlePreloads.has(kk)));
-        for (const Yk of jk) this.idlePreloads.add(Yk);
-        const rk = this.idlePreloadGeneration;
-        (0, Bk.e)(jk, {
-          ...Rk,
-          ij: () => rk !== this.idlePreloadGeneration,
-          fetchFile: kk => {
-            this.idlePreloads.delete(kk);
-            try {
-              return this.preload(kk), Promise.resolve()
-            } catch (Rk) {
-              return Promise.reject(Rk)
-            }
+    }
+
+    function WE() {
+      let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+          ...(0, eE.m)(),
+          override: () => (0, eE.T)(!1)
+        },
+        mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : gE;
+      try {
+        const XE = mE();
+        if (null === XE) return !1;
+        const uE = (0, eE.Rb)(EE);
+        if (!("gpu" in uE) || uE.heldBack && (!EE.windows() || !(0, eE.t)(XE.family))) return !1;
+        if ("windows" === XE.os && "qualcomm" === XE.vendor && void 0 === (0, eE.n)(EE, uE)) return !1;
+        const OE = "windows" === XE.os && "intel_gen9" === XE.family,
+          pE = {
+            intelGen9: OE,
+            webGlArm: OE ? null : (0, eE.r)(XE.gpuClass, XE.family, BE.siteUsed),
+            webGlDefaultFamily: (0, eE.Ib)(XE.os, XE.family)
+          };
+        return null === (0, eE.p)(uE.source, pE, EE)
+      } catch (XE) {
+        return console.warn("[bloxd-wasm-client] the WebGPU guess failed: guessing WebGL2", XE), !1
+      }
+    }
+    var xE = XE(41378),
+      NE = XE(2280),
+      FE = XE(1074);
+
+    function wE(EE, mE) {
+      let XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      switch (EE) {
+        case "override":
+          return `override:${null!==mE&&void 0!==mE?mE:"unknown"}`;
+        case "setting":
+          return `setting:${(0,FE.g)(!1,XE)}`;
+        case "claim":
+          return "claim:diag";
+        case "pack":
+        case "default":
+          return EE;
+        default:
+          return EE
+      }
+    }
+    var GE = XE(41301);
+    const vE = "wasmJoinBuild";
+    let nE = null,
+      VE = null,
+      YE = null;
+
+    function kE(EE) {
+      YE = EE
+    }
+    let rE = !1;
+
+    function ZE() {
+      rE = !0
+    }
+
+    function dE() {
+      return rE
+    }
+    let aE = !1;
+
+    function tE() {
+      aE = !0
+    }
+
+    function Em() {
+      return aE
+    }
+
+    function mm() {
+      return YE
+    }
+    let Xm = null;
+
+    function um(EE) {
+      Xm = EE, (0, CE.e)(EE), LE.d.noteOpened()
+    }
+    const Om = "wasmClientRenderLost";
+
+    function pm() {
+      cE.j.setItem(Om, !0)
+    }
+
+    function lm() {
+      return !0 === cE.j.getItem(Om)
+    }
+
+    function Um() {
+      Xm = null
+    }
+
+    function Dm() {
+      return Xm
+    }
+
+    function qm() {
+      if (null === nE) {
+        cE.f.removeItem("wasmLastPick"), cE.f.removeItem("wasmGuessVerdict");
+        try {
+          localStorage.removeItem("wasmClientMisdrawnGpu"), localStorage.removeItem("wasmClientGameGpu")
+        } catch {}(0, CE.n)(), nE = (0, ME.j)().then((() => (0, eE.K)(SE.f))).then((EE => (LE.d.notePick(EE, (0, lE.pageOperatingSystem)()), function(EE) {
+          if (null !== EE && !("missing" in EE) && "not_requested" === EE.reason) try {
+            (0, NE.g)({
+              id: "device.webgpu_not_requested",
+              value: wE(EE.source, (0, eE.Q)())
+            })
+          } catch (mE) {
+            console.error("Failed to report device.webgpu_not_requested", mE)
           }
-        })
+        }(EE), XE.e(348).then((() => XE(44749))).then((EE => {
+          let {
+            scheduleWebGpuOffReset: mE
+          } = EE;
+          mE()
+        }), (EE => {
+          console.warn("The WebGPU setting's off reset didn't load", EE)
+        })), null === EE || (0, eE.x)(EE) || (VE = iE.e[EE.backend], OE.e.followGameGpu("webgpu" === EE.backend ? EE.adapter : null), "webgpu" === EE.backend && (0, xE.e)()), EE)))
       }
-      loadSound(kk, Rk) {
-        const jk = kk[Rk];
-        if (jk) return jk;
-        const Yk = this.makeSound(kk, Rk);
-        for (const wk of null !== (Qk = (0, rk.r)(Rk)) && void 0 !== Qk ? Qk : []) {
-          var Qk;
-          kk[wk] || this.makeSound(kk, wk)
+      return nE
+    }
+
+    function Cm() {
+      return VE
+    }
+
+    function Im(EE) {
+      return EE ? EE.load() : Promise.resolve().then((function() {
+        var EE = new Error("Cannot find module '@bloxd/wasm/client'");
+        throw EE.code = "MODULE_NOT_FOUND", EE
+      })).then((EE => EE.bloxdWasmClient))
+    }
+
+    function cm(EE) {
+      cE.f.setItem(vE, EE)
+    }
+
+    function Lm() {
+      return null !== cE.f.getItem(vE)
+    }
+
+    function Mm(EE, mE) {
+      const XE = cE.f.getItem(vE);
+      return null === XE ? function(EE) {
+        if (!1 === (0, UE.n)()) return "webgl1";
+        if (void 0 !== (0, uE.e)(EE, "webgpu") && WE()) return "webgpu";
+        return function() {
+          try {
+            return (0, eE.Mb)((0, lE.getOperatingSystem)(), UE.j)
+          } catch (EE) {
+            return console.warn("[bloxd-wasm-client] the WebGL1 guess failed: guessing WebGL2", EE), !1
+          }
+        }() ? "webgl1" : "webgl"
+      }(EE) : "none" === XE ? null : "string" === typeof XE && void 0 !== (0, uE.e)(EE, XE) ? XE : (mE && console.warn(`[bloxd-wasm-client] the last join's build, ${JSON.stringify(XE)}, is none of this client's: guessing WebGL2's`), "webgl")
+    }
+    async function em() {
+      if (null === SE.f) return Im(null);
+      const EE = Mm(SE.f, !0);
+      return "webgl" === EE && (0, AE.b)((0, AE.d)()).catch((() => {})), null === EE ? null : SE.f[EE]()
+    }
+
+    function Am() {
+      if (null !== nE || null === SE.f) return;
+      const EE = Mm(SE.f, !1);
+      ("webgl" === EE || "webgpu" === EE && (0, UE.m)()) && (0, GE.e)()
+    }
+    let Pm = null,
+      om = null,
+      Jm = null,
+      Tm = null;
+
+    function ym() {
+      return Pm ??= qm().then((async EE => {
+        const mE = null !== EE && !(0, eE.x)(EE),
+          XE = mE ? zE(EE) : void 0,
+          uE = mE && (0, qE.e)(),
+          OE = {
+            indirectHangs: mE && await (0, eE.fb)(EE, window.location.search),
+            storagePullBreaks: mE && (0, eE.rb)(EE, window.location.search),
+            firstInstanceBreaks: mE && (0, eE.bb)(EE, window.location.search),
+            splitPassBreaks: mE && (0, eE.qb)(EE, window.location.search),
+            earlySky: mE && (0, eE._)(EE, window.location.search),
+            instancedTerrain: mE ? (0, eE.hb)(EE, window.location.search) : null,
+            cellLight: mE && await (0, pE.h)("cellLight"),
+            framesAhead: (0, eE.q)(window.location.search, mE ? EE : null),
+            webGpuRestores: !mE || (0, eE.yb)(EE, (0, oE.c)()),
+            bufferCopiesCrash: mE && (0, eE.X)(EE, window.location.search),
+            firstVertex: mE ? (0, PE.d)(EE.backend, window.location.search) : void 0,
+            khrWarmLinks: XE,
+            khrWarmGate: (lE = XE, function(EE, mE) {
+              return (void 0 === EE || "gate_off" !== mE) && void 0
+            }(lE, TE.b.khr_warm_gate_v1)),
+            underwaterTwins: mE ? QE(EE) : void 0,
+            heldFrames: mE ? (0, JE.t)((0, JE.p)(EE.backend), (0, eE.mb)(EE, window.location.search) | (0, eE.vb)(EE, window.location.search)) : void 0,
+            lifeformFold: mE ? (0, eE.kb)(EE, window.location.search, uE) : null,
+            iosWebKit15: mE ? uE : void 0,
+            ios15SerialLinks: uE ? (0, DE.j)() : void 0
+          };
+        var lE;
+        return om = OE.indirectHangs, Jm = !OE.webGpuRestores, Tm = mE && "webgpu" === EE.backend && null !== EE.adapter && (0, IE.R)(EE.adapter), OE
+      })), Pm
+    }
+
+    function bm() {
+      return om
+    }
+
+    function Hm() {
+      return Jm
+    }
+
+    function hm() {
+      return Tm
+    }
+    async function jm() {
+      const EE = null === nE ? null : await nE;
+      return null !== EE && (0, eE.x)(EE) && (nE = null, Pm = null, om = null, Jm = null), qm()
+    }
+  },
+  41290: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => UE,
+      d: () => pE
+    });
+    var uE = XE(981);
+    const OE = "provokingVertex";
+
+    function pE(EE, mE) {
+      if ("webgl" !== EE) return;
+      const XE = new URLSearchParams(mE).get(OE);
+      return "first" === XE || "last" !== XE && null
+    }
+    const lE = new WeakSet;
+
+    function UE(EE, mE) {
+      var XE, OE;
+      let pE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (XE = null === (OE = globalThis.navigator) || void 0 === OE ? void 0 : OE.userAgent) && void 0 !== XE ? XE : "";
+      try {
+        !1 === mE || lE.has(EE) || (lE.add(EE), EE.addEventListener("webglcontextrestored", (() => {
+          UE(EE, mE, pE)
+        })));
+        const XE = EE.getContext("webgl2");
+        if (null === XE || XE.isContextLost()) return !1;
+        if (!(null !== mE && void 0 !== mE ? mE : function(EE, mE) {
+            var XE, OE;
+            const pE = EE.getExtension("WEBGL_debug_renderer_info");
+            if (null === pE) return !1;
+            return function(EE, mE, XE) {
+              return XE.includes("Windows") && "adreno_6" === (0, uE.l)(EE, mE)
+            }(String(null !== (XE = EE.getParameter(pE.UNMASKED_VENDOR_WEBGL)) && void 0 !== XE ? XE : ""), String(null !== (OE = EE.getParameter(pE.UNMASKED_RENDERER_WEBGL)) && void 0 !== OE ? OE : ""), mE)
+          }(XE, pE))) return !1;
+        const OE = XE.getExtension("WEBGL_provoking_vertex");
+        return null !== OE && (OE.provokingVertexWEBGL(OE.FIRST_VERTEX_CONVENTION_WEBGL), console.info("WebGL2 draws flat varyings from the first vertex (WEBGL_provoking_vertex)"), !0)
+      } catch (DE) {
+        return console.warn("WebGL2's provoking vertex couldn't be set: flat varyings draw from the last vertex", DE), !1
+      }
+    }
+  },
+  41308: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => qE,
+      i: () => UE,
+      j: () => CE,
+      n: () => lE
+    });
+    var uE = XE(1056),
+      OE = XE(1065);
+    let pE;
+
+    function lE(EE) {
+      var mE;
+      const XE = pE;
+      return pE = void 0, null !== (mE = DE(EE)) && void 0 !== mE ? mE : XE
+    }
+
+    function UE(EE) {
+      let mE;
+      try {
+        mE = DE(EE), void 0 !== mE && (pE = mE, (0, OE.g)((0, uE.t)(mE.reason, mE.message)))
+      } catch (XE) {
+        console.warn("Couldn't keep the WebGPU loss's cause", XE)
+      }
+      return mE
+    }
+
+    function DE(EE) {
+      var mE;
+      const XE = null === EE || void 0 === EE || null === (mE = EE.Q_) || void 0 === mE ? void 0 : mE.call(EE),
+        uE = null === EE || void 0 === EE ? void 0 : EE.j_();
+      if (void 0 === uE) return;
+      const OE = new Error(uE);
+      return void 0 !== XE && (OE.reason = XE), OE
+    }
+
+    function qE(EE) {
+      return EE instanceof Error ? EE : void 0
+    }
+
+    function CE(EE, mE) {
+      return "lost" !== EE && "frames_refused" !== EE ? {} : (0, uE.t)("frames_refused" === EE ? EE : null === mE || void 0 === mE ? void 0 : mE.reason, null === mE || void 0 === mE ? void 0 : mE.message)
+    }
+  },
+  41351: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => lE,
+      f: () => pE
+    });
+    var uE = XE(41354);
+    const OE = new WeakSet;
+    const pE = {
+        webgpu: async () => (function() {
+          let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : globalThis.GPUAdapter;
+          if (void 0 === EE || OE.has(EE.prototype)) return;
+          OE.add(EE.prototype);
+          const mE = EE.prototype.requestDevice;
+          EE.prototype.requestDevice = function(EE) {
+            var XE;
+            const OE = null !== (XE = null === EE || void 0 === EE ? void 0 : EE.requiredLimits) && void 0 !== XE ? XE : {},
+              pE = Object.keys(OE).filter((EE => !(EE in this.limits)));
+            if (0 === pE.length) return mE.call(this, EE);
+            const lE = Object.fromEntries(Object.entries(OE).filter((EE => {
+              let [mE] = EE;
+              return mE in this.limits
+            })));
+            return console.warn(`WebGPU: dropped required limits this browser doesn't name: ${pE.join(", ")}`), (0, uE.reportDroppedRequiredLimits)(pE), mE.call(this, {
+              ...EE,
+              requiredLimits: lE
+            })
+          }
+        }(), (await XE.e(7).then((() => XE(44774)))).bloxdWasmWebgpu),
+        webgl: async () => (await XE.e(5).then((() => XE(44785)))).bloxdWasmWebgl,
+        webgl1: async () => (await XE.e(6).then((() => XE(44796)))).bloxdWasmWebgl1
+      },
+      lE = async () => (await XE.e(4).then((() => XE(44809)))).compileAnimationPackInWasm
+  },
+  41348: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => qE
+    });
+    var uE = XE(981),
+      OE = XE(129),
+      pE = XE(817);
+    const lE = new Set(["android", "ios"]);
+    let UE = null;
+
+    function DE() {
+      return UE ??= function() {
+        let EE = null;
+        try {
+          var mE, XE, OE;
+          const lE = document.createElement("canvas"),
+            UE = {
+              powerPreference: pE.b
+            };
+          if (EE = null !== (mE = lE.getContext("webgl2", UE)) && void 0 !== mE ? mE : lE.getContext("webgl", UE), !EE) return null;
+          const DE = EE.getExtension("WEBGL_debug_renderer_info");
+          if (!DE) return "unknown";
+          const qE = String(null !== (XE = EE.getParameter(DE.UNMASKED_RENDERER_WEBGL)) && void 0 !== XE ? XE : "");
+          return "" === qE ? "unknown" : (0, uE.l)(String(null !== (OE = EE.getParameter(DE.UNMASKED_VENDOR_WEBGL)) && void 0 !== OE ? OE : ""), qE)
+        } catch {
+          return null
+        } finally {
+          try {
+            var lE, UE;
+            null === (lE = EE) || void 0 === lE || null === (UE = lE.getExtension("WEBGL_lose_context")) || void 0 === UE || UE.loseContext()
+          } catch {}
         }
-        return Yk
+      }(), UE
+    }
+
+    function qE(EE) {
+      const mE = (0, OE.pageOperatingSystem)();
+      return null === mE ? null : function(EE, mE, XE) {
+        const OE = "software_adapter" === EE.reason ? null : EE.adapter,
+          pE = null === OE || "" === OE.vendor ? null : (0, uE.h)(OE.vendor, OE.architecture);
+        return null !== pE && "other_intel" !== pE ? pE : lE.has(mE) ? null : XE()
+      }(EE, mE, DE)
+    }
+  },
+  38755: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => DE,
+      i: () => CE,
+      l: () => qE
+    });
+    var uE = XE(981),
+      OE = XE(129),
+      pE = XE(812),
+      lE = XE(1081);
+    const UE = new Set;
+
+    function DE() {
+      let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : UE;
+      if (lE.f) return;
+      const mE = (0, OE.pageOperatingSystem)();
+      if ("android" !== mE && "windows" !== mE) return;
+      if ("windows" === mE) {
+        if ((0, lE.b)("webgl_default")) return;
+        return EE => "qualcomm" === (0, OE.normaliseGpuVendor)((0, pE.e)(EE).vendor)
       }
-      makeSound(kk, Rk) {
-        (0, dk.b)(Rk);
-        const jk = new pk(Rk, Lk.c.get("soundVolume"));
-        return kk[Rk] = jk, jk
+      const XE = (0, uE.u)();
+      return null !== XE && EE.has(XE) ? EE => (0, uE.s)((0, pE.e)(EE).vendor, XE) : void 0
+    }
+
+    function qE(EE, mE) {
+      return "override" === EE ? () => !0 : mE()
+    }
+    async function CE() {
+      try {
+        const EE = DE(),
+          mE = navigator.gpu;
+        if (void 0 === EE || void 0 === mE) return !1;
+        const XE = await (0, pE.p)(mE, {
+          seed: !1,
+          compatibility: EE
+        });
+        return "string" !== typeof XE && XE.compatibility && !(0, pE.k)(XE.adapter)
+      } catch (EE) {
+        return console.error("WebGPU compatibility-mode adapter request failed.", EE), !1
       }
-      freeSoundsAfterGame() {
-        (0, lk.e)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+    }
+  },
+  41301: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => UE,
+      i: () => DE
+    });
+    var uE = XE(817);
+    let OE = !1;
+
+    function pE() {
+      let EE = null;
+      try {
+        return EE = document.createElement("canvas").getContext("webgl2"), null !== EE
+      } catch {
+        return !1
+      } finally {
+        try {
+          var mE, XE;
+          null === (mE = EE) || void 0 === mE || null === (XE = mE.getExtension("WEBGL_lose_context")) || void 0 === XE || XE.loseContext()
+        } catch {}
       }
-      freeSounds() {
-        for (const kk of [this.stereoSounds, this.spatialSounds])
-          for (const [Rk, jk] of Object.entries(kk)) !bk.e.has((0, rk.l)(Rk)) && jk.loaded() && (jk.unloadOnceIdle(), delete kk[Rk])
-      }
+    }
+
+    function lE() {
+      "hidden" === document.visibilityState && (OE = !1, document.removeEventListener("visibilitychange", lE))
+    }
+
+    function UE() {
+      OE || "visible" !== document.visibilityState || !(0, uE.m)() && !pE() || (OE = !0, document.addEventListener("visibilitychange", lE))
+    }
+
+    function DE() {
+      return OE || pE()
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);

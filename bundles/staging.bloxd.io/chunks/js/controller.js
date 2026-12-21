@@ -1,64 +1,329 @@
-export const id = 38;
-export const ids = [38];
+export const id = 37;
+export const ids = [37];
 export const modules = {
-  12591: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      e: () => Tk,
-      i: () => Qk,
-      l: () => wk,
-      m: () => ck
+  12049: (EE, mE, XE) => {
+    var uE = {
+      "./nintendo/A.svg": 12058,
+      "./nintendo/B.svg": 12066,
+      "./nintendo/Down.svg": 12074,
+      "./nintendo/Home.svg": 12079,
+      "./nintendo/LB.svg": 12085,
+      "./nintendo/LS.svg": 12091,
+      "./nintendo/LT.svg": 12095,
+      "./nintendo/Left.svg": 12100,
+      "./nintendo/LeftStick.svg": 12103,
+      "./nintendo/Menu.svg": 12109,
+      "./nintendo/RB.svg": 12117,
+      "./nintendo/RS.svg": 12121,
+      "./nintendo/RT.svg": 12128,
+      "./nintendo/Right.svg": 12135,
+      "./nintendo/RightStick.svg": 12140,
+      "./nintendo/Up.svg": 12144,
+      "./nintendo/View.svg": 12147,
+      "./nintendo/X.svg": 12154,
+      "./nintendo/Y.svg": 12163,
+      "./playstation/A.svg": 12171,
+      "./playstation/B.svg": 12177,
+      "./playstation/Down.svg": 12179,
+      "./playstation/Home.svg": 12183,
+      "./playstation/LB.svg": 12192,
+      "./playstation/LS.svg": 12198,
+      "./playstation/LT.svg": 12207,
+      "./playstation/Left.svg": 12214,
+      "./playstation/LeftStick.svg": 12223,
+      "./playstation/Menu.svg": 12226,
+      "./playstation/RB.svg": 12231,
+      "./playstation/RS.svg": 12240,
+      "./playstation/RT.svg": 12242,
+      "./playstation/Right.svg": 12245,
+      "./playstation/RightStick.svg": 12252,
+      "./playstation/Up.svg": 12255,
+      "./playstation/View.svg": 12259,
+      "./playstation/X.svg": 12263,
+      "./playstation/Y.svg": 12266,
+      "./steamdeck/A.svg": 12269,
+      "./steamdeck/B.svg": 12276,
+      "./steamdeck/Down.svg": 12280,
+      "./steamdeck/Home.svg": 12286,
+      "./steamdeck/LB.svg": 12294,
+      "./steamdeck/LS.svg": 12296,
+      "./steamdeck/LT.svg": 12304,
+      "./steamdeck/Left.svg": 12307,
+      "./steamdeck/LeftStick.svg": 12310,
+      "./steamdeck/Menu.svg": 12316,
+      "./steamdeck/RB.svg": 12323,
+      "./steamdeck/RS.svg": 12327,
+      "./steamdeck/RT.svg": 12332,
+      "./steamdeck/Right.svg": 12337,
+      "./steamdeck/RightStick.svg": 12342,
+      "./steamdeck/Up.svg": 12350,
+      "./steamdeck/View.svg": 12352,
+      "./steamdeck/X.svg": 12359,
+      "./steamdeck/Y.svg": 12364,
+      "./xbox/A.svg": 12372,
+      "./xbox/B.svg": 12381,
+      "./xbox/Down.svg": 12385,
+      "./xbox/Home.svg": 12387,
+      "./xbox/LB.svg": 12389,
+      "./xbox/LS.svg": 12393,
+      "./xbox/LT.svg": 12400,
+      "./xbox/Left.svg": 12405,
+      "./xbox/LeftStick.svg": 12410,
+      "./xbox/Menu.svg": 12413,
+      "./xbox/RB.svg": 12416,
+      "./xbox/RS.svg": 12424,
+      "./xbox/RT.svg": 12427,
+      "./xbox/Right.svg": 12433,
+      "./xbox/RightStick.svg": 12436,
+      "./xbox/Up.svg": 12439,
+      "./xbox/View.svg": 12448,
+      "./xbox/X.svg": 12452,
+      "./xbox/Y.svg": 12457
+    };
+
+    function OE(EE) {
+      var mE = pE(EE);
+      return XE(mE)
+    }
+
+    function pE(EE) {
+      if (!XE.o(uE, EE)) {
+        var mE = new Error("Cannot find module '" + EE + "'");
+        throw mE.code = "MODULE_NOT_FOUND", mE
+      }
+      return uE[EE]
+    }
+    OE.keys = function() {
+      return Object.keys(uE)
+    }, OE.resolve = pE, EE.exports = OE, OE.id = 12049
+  },
+  12805: (EE, mE, XE) => {
+    XE.d(mE, {
+      C: () => HE,
+      E: () => hE,
+      F: () => jE,
+      I: () => AE,
+      M: () => iE,
+      P: () => ME,
+      c: () => bE,
+      g: () => yE,
+      j: () => LE,
+      m: () => JE,
+      o: () => TE,
+      p: () => CE,
+      r: () => DE,
+      s: () => qE,
+      v: () => IE,
+      x: () => cE,
+      z: () => eE
     });
-    var rk = jk(2633);
+    var uE = XE(86),
+      OE = XE(4989),
+      pE = XE(4396),
+      lE = XE(33),
+      UE = XE(6663);
+    const DE = 8,
+      qE = "InGameHeaderContainer",
+      CE = "TopLeftStack",
+      IE = `.${qE}, .${CE}`,
+      cE = "TopRightElements",
+      LE = "--InGameHeaderRowsHeight";
 
-    function Yk() {
-      var kk, Rk;
-      return null !== (kk = null === (Rk = rk.c.get("_spectatorHud")) || void 0 === Rk ? void 0 : Rk.watchingId) && void 0 !== kk ? kk : null
+    function ME(EE, mE, XE) {
+      const uE = new ResizeObserver((() => {
+        const uE = `${EE.offsetHeight}px`;
+        mE.style.getPropertyValue(XE) !== uE && mE.style.setProperty(XE, uE)
+      }));
+      return uE.observe(EE), () => {
+        uE.disconnect(), mE.style.removeProperty(XE)
+      }
+    }
+    const eE = "TopRightAlerts";
+
+    function AE(EE) {
+      const [mE] = (0, OE.b)(), [XE, pE] = (0, uE.useState)(!1);
+      return (0, uE.useLayoutEffect)((() => {
+        if (!EE) return;
+        const mE = document.querySelector(IE),
+          XE = document.querySelector(`.${cE}`),
+          uE = () => {
+            const uE = EE.getBoundingClientRect(),
+              OE = mE ? mE.getBoundingClientRect().right : 0,
+              lE = XE ? XE.getBoundingClientRect().left : window.innerWidth,
+              UE = uE.left < OE + DE,
+              qE = uE.right > lE - DE;
+            pE(UE || qE)
+          };
+        uE();
+        const OE = new ResizeObserver(uE);
+        return OE.observe(EE), mE && OE.observe(mE), XE && OE.observe(XE), () => {
+          OE.disconnect()
+        }
+      }), [EE, mE]), XE
+    }
+    const PE = `.InGameUi .${qE}, .InGameUi .${CE}`,
+      oE = [PE, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      JE = `.InGameUi .${cE}`,
+      TE = `${JE} .${UE.b}`,
+      yE = "cornerPushed",
+      bE = 1e3;
+
+    function HE(EE, mE, XE) {
+      for (const uE of XE) mE.includes(uE) || EE.observe(uE);
+      for (const uE of mE) XE.includes(uE) || EE.unobserve(uE);
+      return XE
     }
 
-    function Qk() {
-      return null !== Yk()
+    function hE(EE, mE) {
+      return zE(EE).some((EE => QE(EE, mE)))
     }
 
-    function wk(kk) {
+    function jE(EE, mE) {
+      return zE(EE).some((EE => {
+        var XE;
+        return EE.getBoundingClientRect().bottom > mE.top && 0 !== (null === (XE = EE.closest(`.${UE.i}-exit`)) || void 0 === XE ? void 0 : XE.getBoundingClientRect().height) && QE(EE, mE)
+      }))
+    }
+
+    function zE(EE) {
+      return Array.from(EE.querySelectorAll(`:scope > .${UE.i} .NotificationToast`))
+    }
+
+    function QE(EE, mE) {
+      const XE = EE.getBoundingClientRect(),
+        uE = new DOMMatrixReadOnly(getComputedStyle(EE).transform).m41;
+      return XE.width > 0 && mE.left < XE.right - uE + DE && mE.right > XE.left - uE - DE
+    }
+    const SE = {
+      top: null,
+      bottom: null,
+      belowToasts: null
+    };
+
+    function iE(EE) {
+      let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : EE,
+        XE = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        OE = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [UE, qE] = (0, uE.useState)(SE), CE = (0, uE.useRef)(null);
+      return (0, uE.useLayoutEffect)((() => {
+        if (!EE) return;
+        const uE = new ResizeObserver((() => {
+          ME()
+        }));
+        uE.observe(EE), mE && mE !== EE && uE.observe(mE);
+        let UE = [],
+          IE = null;
+
+        function cE(EE, mE, XE) {
+          qE((uE => uE.top === EE && uE.bottom === mE && uE.belowToasts === XE ? uE : {
+            top: EE,
+            bottom: mE,
+            belowToasts: XE
+          }))
+        }
+
+        function LE(EE) {
+          var XE, uE;
+          const OE = null !== (XE = null === mE || void 0 === mE || null === (uE = mE.offsetParent) || void 0 === uE ? void 0 : uE.getBoundingClientRect().top) && void 0 !== XE ? XE : 0;
+          return Math.ceil(EE + DE / 2) - Math.round(OE)
+        }
+
+        function ME() {
+          var mE;
+          const pE = EE.getBoundingClientRect(),
+            lE = Math.ceil(pE.bottom),
+            qE = function() {
+              var EE, mE;
+              const XE = oE.map((EE => document.querySelector(EE))).filter((EE => null !== EE));
+              IE = OE ? document.querySelector(TE) : null;
+              const pE = null === (EE = IE) || void 0 === EE ? void 0 : EE.closest(JE),
+                lE = null === (mE = IE) || void 0 === mE ? void 0 : mE.closest(`.${eE}`);
+              return UE = HE(uE, UE, IE && pE && lE ? [...XE, IE, pE, lE] : XE), XE
+            }(),
+            CE = function(EE) {
+              if (!IE) return null;
+              const mE = IE.getBoundingClientRect();
+              return mE.height <= 0 ? null : hE(IE, EE) ? LE(mE.bottom) : null
+            }(pE),
+            ME = qE.filter((EE => {
+              const mE = EE.getBoundingClientRect();
+              return mE.width > 0 && mE.height > 0 && pE.left < mE.right + DE && pE.right > mE.left - DE
+            }));
+          if (0 === ME.length && !XE) return void cE(null, lE, CE);
+          const AE = qE.find((EE => EE.matches(PE)));
+          cE(LE(Math.max(null !== (mE = null === AE || void 0 === AE ? void 0 : AE.getBoundingClientRect().bottom) && void 0 !== mE ? mE : 0, ...ME.map((EE => EE.getBoundingClientRect().bottom)))), lE, CE)
+        }
+        CE.current = ME;
+        const AE = setInterval(ME, bE);
+        ME(), window.addEventListener("resize", ME);
+        const yE = (0, lE.q)(pE.d, ME);
+        return () => {
+          CE.current = null, uE.disconnect(), clearInterval(AE), window.removeEventListener("resize", ME), yE()
+        }
+      }), [EE, mE, XE, OE]), (0, uE.useLayoutEffect)((() => {
+        var EE;
+        null === (EE = CE.current) || void 0 === EE || EE.call(CE)
+      }), [UE.top, UE.belowToasts]), UE
+    }
+  },
+  12553: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => UE,
+      d: () => pE,
+      f: () => lE,
+      i: () => DE
+    });
+    var uE = XE(2656);
+
+    function OE() {
+      var EE, mE;
+      return null !== (EE = null === (mE = uE.d.get("_spectatorHud")) || void 0 === mE ? void 0 : mE.watchingId) && void 0 !== EE ? EE : null
+    }
+
+    function pE() {
+      return null !== OE()
+    }
+
+    function lE(EE) {
       return function() {
-        Qk() || kk(...arguments)
+        pE() || EE(...arguments)
       }
     }
 
-    function Tk(kk, Rk) {
-      if (null === kk || void 0 === kk) return !1;
-      const jk = Yk();
-      return null === jk ? Rk(kk) : `${kk}` === `${jk}`
+    function UE(EE, mE) {
+      if (null === EE || void 0 === EE) return !1;
+      const XE = OE();
+      return null === XE ? mE(EE) : `${EE}` === `${XE}`
     }
 
-    function ck(kk) {
-      let Rk = Yk();
-      return rk.c.subscribe("_spectatorHud", (() => {
-        const jk = Yk();
-        jk !== Rk && (Rk = jk, kk(jk))
+    function DE(EE) {
+      let mE = OE();
+      return uE.d.subscribe("_spectatorHud", (() => {
+        const XE = OE();
+        XE !== mE && (mE = XE, EE(XE))
       }))
     }
   },
-  11985: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      b: () => wk,
-      c: () => Yk,
-      f: () => Qk,
-      g: () => Ck,
-      k: () => Ak,
-      o: () => yk,
-      s: () => Tk,
-      t: () => rk,
-      w: () => Ek,
-      y: () => Gk
+  12004: (EE, mE, XE) => {
+    XE.d(mE, {
+      D: () => LE,
+      G: () => ME,
+      c: () => lE,
+      d: () => OE,
+      g: () => pE,
+      k: () => cE,
+      o: () => IE,
+      r: () => qE,
+      v: () => UE,
+      z: () => uE
     });
-    const rk = ["menuConfirm", "menuBack", "menuTabPrevious", "menuTabNext", "menuPageUp", "menuPageDown", "menuSecondary", "menuToggleCursor"],
-      Yk = [{
+    const uE = ["menuConfirm", "menuBack", "menuTabPrevious", "menuTabNext", "menuPageUp", "menuPageDown", "menuSecondary", "menuToggleCursor"],
+      OE = [{
         group: "gameplay",
         actions: ["jump", "sneak", "sneakToggle", "zoom", "sprint", "attack", "use", "hotbarPrevious", "hotbarNext", "inventory", "actionButton", "perspective", "pickBlock", "drop", "emoteWheel", "chat", "pause", "leaderboard"]
       }, {
         group: "menu",
-        actions: rk
+        actions: uE
       }, {
         group: "inventory",
         actions: ["inventoryPrimary", "inventorySecondary", "inventoryQuickMove", "inventoryClose", "inventoryPanelPrevious", "inventoryPanelNext", "inventoryDrop", "inventoryHotbarSwap"]
@@ -66,7 +331,7 @@ export const modules = {
         group: "keyboard",
         actions: ["keyboardType", "keyboardBackspace", "keyboardSpace", "keyboardCaretLeft", "keyboardCaretRight", "keyboardShift", "keyboardSymbols", "keyboardSubmit", "keyboardClose", "keyboardChannel"]
       }],
-      Qk = {
+      pE = {
         jump: "A",
         sneak: "B",
         sneakToggle: "RS",
@@ -112,35 +377,35 @@ export const modules = {
         keyboardClose: "B",
         keyboardChannel: "View"
       },
-      wk = [
+      lE = [
         ["pickBlock", "perspective"],
         ["zoom", "sneakToggle"]
       ],
-      Tk = kk => {
-        var Rk;
-        return null !== (Rk = wk.find((Rk => Rk.includes(kk)))) && void 0 !== Rk ? Rk : [kk]
+      UE = EE => {
+        var mE;
+        return null !== (mE = lE.find((mE => mE.includes(EE)))) && void 0 !== mE ? mE : [EE]
       },
-      ck = Object.fromEntries(Yk.flatMap((kk => {
+      DE = Object.fromEntries(OE.flatMap((EE => {
         let {
-          group: Rk,
-          actions: jk
-        } = kk;
-        return jk.map((kk => [kk, Rk]))
+          group: mE,
+          actions: XE
+        } = EE;
+        return XE.map((EE => [EE, mE]))
       }))),
-      yk = kk => ck[kk],
-      Uk = {
+      qE = EE => DE[EE],
+      CE = {
         pause: ["menu"],
         leaderboard: ["menu"],
         inventory: ["menu"],
         menuPageUp: ["inventory"],
         menuPageDown: ["inventory"]
       },
-      Ak = kk => {
-        var Rk;
-        return [yk(kk), ...null !== (Rk = Uk[kk]) && void 0 !== Rk ? Rk : []]
+      IE = EE => {
+        var mE;
+        return [qE(EE), ...null !== (mE = CE[EE]) && void 0 !== mE ? mE : []]
       },
-      Ck = new Set(["menu", "inventory", "keyboard"]),
-      Ek = {
+      cE = new Set(["menu", "inventory", "keyboard"]),
+      LE = {
         jump: "jump",
         crouch: "sneak",
         sprint: "sprint",
@@ -159,98 +424,98 @@ export const modules = {
         OpenShop: "leaderboard",
         OpenEmoteWheel: "emoteWheel"
       },
-      Gk = new Set(["forward", "backward", "left", "right"])
+      ME = new Set(["forward", "backward", "left", "right"])
   },
-  11978: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      B: () => Hk,
-      D: () => nk,
-      H: () => Ik,
-      I: () => ak,
-      K: () => Uk,
-      M: () => Kk,
-      Q: () => Fk,
-      d: () => Bk,
-      h: () => lk,
-      k: () => Ck,
-      m: () => Ek,
-      q: () => Zk,
-      r: () => zk,
-      u: () => pk,
-      y: () => dk
+  11997: (EE, mE, XE) => {
+    XE.d(mE, {
+      B: () => jE,
+      E: () => iE,
+      d: () => oE,
+      f: () => yE,
+      g: () => cE,
+      h: () => LE,
+      i: () => RE,
+      m: () => SE,
+      o: () => QE,
+      p: () => TE,
+      t: () => sE,
+      u: () => hE,
+      w: () => JE,
+      y: () => zE,
+      z: () => CE
     });
-    var rk = jk(11985),
-      Yk = jk(11989),
-      Qk = jk(11950),
-      wk = jk(12001);
-    const Tk = kk => {
-        var Rk, jk;
-        return null !== (Rk = null === (jk = rk.b.find((Rk => {
-          let [jk] = Rk;
-          return jk === kk
-        }))) || void 0 === jk ? void 0 : jk[1]) && void 0 !== Rk ? Rk : kk
+    var uE = XE(12004),
+      OE = XE(12011),
+      pE = XE(11971),
+      lE = XE(12028);
+    const UE = EE => {
+        var mE, XE;
+        return null !== (mE = null === (XE = uE.c.find((mE => {
+          let [XE] = mE;
+          return XE === EE
+        }))) || void 0 === XE ? void 0 : XE[1]) && void 0 !== mE ? mE : EE
       },
-      ck = (kk, Rk) => {
-        var jk;
-        const Yk = Tk(Rk);
-        return null !== (jk = kk[Yk]) && void 0 !== jk ? jk : rk.f[Yk]
+      DE = (EE, mE) => {
+        var XE;
+        const OE = UE(mE);
+        return null !== (XE = EE[OE]) && void 0 !== XE ? XE : uE.g[OE]
       },
-      yk = new Map([
+      qE = new Map([
         ["menuConfirm", "menuBack"],
         ["inventoryPrimary", "inventoryClose"],
         ["keyboardType", "keyboardClose"]
-      ].flatMap((kk => {
-        let [Rk, jk] = kk;
+      ].flatMap((EE => {
+        let [mE, XE] = EE;
         return [
-          [Rk, jk],
-          [jk, Rk]
+          [mE, XE],
+          [XE, mE]
         ]
       }))),
-      Uk = (kk, Rk) => null !== kk && void 0 !== kk ? kk : "nintendo" === Rk,
-      Ak = kk => Uk((0, Yk.j)().swapConfirmBack, (0, Yk.l)()) && yk.get(kk) || kk,
-      Ck = kk => ck((0, Yk.j)().bindings, Ak(kk)),
-      Ek = kk => rk.f[Tk(Ak(kk))],
-      Gk = Object.keys(rk.f),
-      Lk = kk => "gameplay" === (0, rk.o)(kk) ? ["gameplay"] : (0, rk.k)(kk),
-      Dk = (kk, Rk) => {
-        const jk = Lk(Rk);
-        return Lk(kk).some((kk => jk.includes(kk)))
+      CE = (EE, mE) => null !== EE && void 0 !== EE ? EE : "nintendo" === mE,
+      IE = EE => CE((0, OE.i)().swapConfirmBack, (0, OE.k)()) && qE.get(EE) || EE,
+      cE = EE => DE((0, OE.i)().bindings, IE(EE)),
+      LE = EE => uE.g[UE(IE(EE))],
+      ME = Object.keys(uE.g),
+      eE = EE => "gameplay" === (0, uE.r)(EE) ? ["gameplay"] : (0, uE.o)(EE),
+      AE = (EE, mE) => {
+        const XE = eE(mE);
+        return eE(EE).some((EE => XE.includes(EE)))
       },
-      bk = (kk, Rk, jk) => {
-        const Yk = ck(kk, Rk),
-          wk = new Set((0, rk.s)(Rk)),
-          yk = [...wk];
-        for (let rk = yk.pop(); rk; rk = yk.pop())
-          for (const Rk of Gk) {
-            const Qk = ck(kk, Rk);
-            wk.has(Rk) || Qk !== jk && Qk !== Yk || !Dk(rk, Rk) || (wk.add(Rk), yk.push(Rk))
+      PE = (EE, mE, XE) => {
+        const OE = DE(EE, mE),
+          lE = new Set((0, uE.v)(mE)),
+          qE = [...lE];
+        for (let uE = qE.pop(); uE; uE = qE.pop())
+          for (const mE of ME) {
+            const pE = DE(EE, mE);
+            lE.has(mE) || pE !== XE && pE !== OE || !AE(uE, mE) || (lE.add(mE), qE.push(mE))
           }
-        const Uk = {
-          ...kk
+        const CE = {
+          ...EE
         };
-        for (const Ak of wk) {
-          const Rk = ck(kk, Ak) === Yk ? jk : Yk,
-            wk = (0, rk.k)(Ak).some((kk => rk.g.has(kk)));
-          if ((0, Qk.A)(Rk) && wk) return null;
-          Uk[Tk(Ak)] = Rk
+        for (const IE of lE) {
+          const mE = DE(EE, IE) === OE ? XE : OE,
+            lE = (0, uE.o)(IE).some((EE => uE.k.has(EE)));
+          if ((0, pE.B)(mE) && lE) return null;
+          CE[UE(IE)] = mE
         }
-        for (const Qk of Object.keys(Uk)) Uk[Qk] === rk.f[Qk] && delete Uk[Qk];
-        return Uk
+        for (const pE of Object.keys(CE)) CE[pE] === uE.g[pE] && delete CE[pE];
+        return CE
       },
-      Bk = (kk, Rk) => null !== bk((0, Yk.j)().bindings, Ak(kk), Rk),
-      Ik = (kk, Rk) => {
-        if (Ck(kk) === Rk) return !0;
-        const jk = bk((0, Yk.j)().bindings, Ak(kk), Rk);
-        return !!jk && ((0, Yk.m)({
-          bindings: jk
+      oE = (EE, mE) => null !== PE((0, OE.i)().bindings, IE(EE), mE),
+      JE = (EE, mE) => {
+        if (cE(EE) === mE) return !0;
+        const XE = PE((0, OE.i)().bindings, IE(EE), mE);
+        return !!XE && ((0, OE.m)({
+          bindings: XE
         }), !0)
       },
-      dk = (kk, Rk) => {
-        const jk = (0, rk.s)(Rk);
-        return Gk.filter((Rk => Tk(Rk) === Rk && !jk.includes(Rk) && ck(kk, Ak(Rk)) !== Ck(Rk)))
+      TE = (EE, mE) => {
+        const XE = (0, uE.v)(mE);
+        return ME.filter((mE => UE(mE) === mE && !XE.includes(mE) && DE(EE, IE(mE)) !== cE(mE)))
       },
-      lk = ["southpaw", "triggersSwapped"],
-      Sk = {
+      yE = ["southpaw", "triggersSwapped"],
+      bE = {
         southpaw: {
           sprint: "RS",
           sneakToggle: "LS"
@@ -260,580 +525,580 @@ export const modules = {
           use: "RT"
         }
       },
-      qk = kk => Object.keys(Sk[kk]),
-      nk = (kk, Rk) => "southpaw" === kk ? Rk.swapSticks : qk(kk).every((jk => ck(Rk.bindings, jk) === Sk[kk][jk])),
-      Kk = (kk, Rk) => {
-        const jk = (0, Yk.j)();
-        let Qk = jk.bindings;
-        for (const Yk of qk(kk)) {
-          const jk = Rk ? Sk[kk][Yk] : rk.f[Yk];
-          if (Qk = bk(Qk, Yk, jk), !Qk) return !1
+      HE = EE => Object.keys(bE[EE]),
+      hE = (EE, mE) => "southpaw" === EE ? mE.swapSticks : HE(EE).every((XE => DE(mE.bindings, XE) === bE[EE][XE])),
+      jE = (EE, mE) => {
+        const XE = (0, OE.i)();
+        let pE = XE.bindings;
+        for (const OE of HE(EE)) {
+          const XE = mE ? bE[EE][OE] : uE.g[OE];
+          if (pE = PE(pE, OE, XE), !pE) return !1
         }
-        return (0, Yk.m)({
-          swapSticks: "southpaw" === kk ? Rk : jk.swapSticks,
-          bindings: Qk
+        return (0, OE.m)({
+          swapSticks: "southpaw" === EE ? mE : XE.swapSticks,
+          bindings: pE
         }), !0
       },
-      ak = () => {
-        (0, Yk.m)({
+      zE = () => {
+        (0, OE.m)({
           swapSticks: !1,
           bindings: {}
         })
       },
-      pk = () => (0, Yk.j)().swapSticks ? "RightStick" : "LeftStick",
-      zk = () => (0, Yk.j)().swapSticks ? "LeftStick" : "RightStick",
-      Fk = kk => (0, Yk.j)().swapSticks && (0, Qk.A)(kk),
-      Hk = kk => Fk(kk) ? pk() : zk(),
-      Zk = kk => {
-        if (rk.y.has(kk)) return pk();
-        const Rk = rk.w[kk];
-        return Rk && ("leaderboard" !== Rk || (0, wk.g)(kk, (0, wk.e)())) ? Ck(Rk) : null
+      QE = () => (0, OE.i)().swapSticks ? "RightStick" : "LeftStick",
+      SE = () => (0, OE.i)().swapSticks ? "LeftStick" : "RightStick",
+      iE = EE => (0, OE.i)().swapSticks && (0, pE.B)(EE),
+      sE = EE => iE(EE) ? QE() : SE(),
+      RE = EE => {
+        if (uE.G.has(EE)) return QE();
+        const mE = uE.D[EE];
+        return mE && ("leaderboard" !== mE || (0, lE.g)(EE, (0, lE.d)())) ? cE(mE) : null
       }
   },
-  11943: (kk, Rk, jk) => {
-    jk.r(Rk), jk.d(Rk, {
-      ControllerCategory: () => BT,
-      ControllerGlyph: () => dY,
-      ControllerRoot: () => bw,
-      PadLobbyShortcuts: () => Xw,
-      PadSneakChip: () => nw,
-      PadTooltip: () => aw,
-      attachPressToContinue: () => sw,
-      getBoundButton: () => Uk.k,
-      getControllerSettings: () => Ck.j,
-      getGlyphForNoaAction: () => Uk.q,
-      getInventoryCursorState: () => dT,
-      getMenuShortcutButton: () => Wj,
-      getPadGlyphIconName: () => lw,
-      getPadGlyphIconUrl: () => Sw,
-      getPadRepeatTiming: () => Lk.f,
-      handOverPadFocus: () => ST,
-      hasActivePad: () => IT,
-      isPadSteppingSlots: () => lT
+  11960: (EE, mE, XE) => {
+    XE.r(mE), XE.d(mE, {
+      ControllerCategory: () => oU,
+      ControllerGlyph: () => TO,
+      ControllerRoot: () => Pl,
+      PadLobbyShortcuts: () => Kl,
+      PadSneakChip: () => hl,
+      PadTooltip: () => zl,
+      attachPressToContinue: () => vl,
+      getBoundButton: () => CE.g,
+      getControllerSettings: () => cE.i,
+      getGlyphForNoaAction: () => CE.i,
+      getInventoryCursorState: () => TU,
+      getMenuShortcutButton: () => dX,
+      getPadGlyphIconName: () => yl,
+      getPadGlyphIconUrl: () => bl,
+      getPadRepeatTiming: () => eE.e,
+      handOverPadFocus: () => bU,
+      hasActivePad: () => JU,
+      isPadSteppingSlots: () => yU
     });
-    const rk = JSON.parse('{"controller":{"inventoryTake":"Take","inventoryTakeHalf":"Take half","inventoryPlace":"Place","inventoryPlaceOne":"Place one","inventoryQuickMove":"Quick move","inventoryToHotbar":"To hotbar","inventoryPutBack":"Put back","inventoryHotbarSwap":"Swap with hotbar","inventorySwapHere":"Swap here","inventoryCancel":"Cancel","inventoryClose":"Close","inventoryDrop":"Drop (hold: stack)","inventorySelect":"Select","inventoryCraft":"Craft (hold to repeat)","inventoryCraftAll":"Craft all","inventoryChooseRecipe":"Choose","inventoryBackToRecipes":"Back to recipes","inventoryType":"Type","inventoryPanels":"Switch panel","inventoryCategory":"Category","inventoryPage":"Page","disconnected":"Controller disconnected","gameplayReload":"Reload","gameplayActionWheelHint":"(hold for more)","gameplaySneaking":"Sneaking","gameplayLoadFailedTitle":"Controller unavailable","gameplayLoadFailedSubtitle":"Reload the page to play with your controller.","gameplayDropStack":"Keep holding to drop the stack","gameplayAttackLatched":"Attacking","gameplayPickBlock":"Pick block","padButtonView":"View","padButtonMenu":"Menu","padButtonHome":"Home","padButtonCreate":"Create","padButtonOptions":"Options","padButtonDpadUp":"D-pad \u2191","padButtonDpadDown":"D-pad \u2193","padButtonDpadLeft":"D-pad \u2190","padButtonDpadRight":"D-pad \u2192","padButtonLeftStick":"L Stick","padButtonRightStick":"R Stick","settingsLook":"Look","settingsLookSensitivityX":"Look sensitivity (horizontal)","settingsLookSensitivityY":"Look sensitivity (vertical)","settingsAimLookSensitivity":"Look sensitivity while aiming (use held)","settingsInvertLookX":"Invert horizontal look","settingsInvertLookY":"Invert vertical look","settingsLookCurve":"Look curve","settingsLookCurveHint":"Steep gives finer aim near the centre, Linear turns at an even rate, and Boost turns faster when you hold the stick all the way.","settingsCurveExponential":"Steep","settingsCurveLinear":"Linear","settingsCurveBoost":"Boost","settingsLookDeadzone":"Look deadzone","settingsGyro":"Gyro aiming","settingsGyroToggle":"Aim by moving the controller","settingsGyroToggleInfo":"Turn and tilt the controller to aim, on top of the right stick.","settingsGyroTogglePhone":"Aim by moving your phone or tablet","settingsGyroToggleInfoPhone":"Turn and tilt your phone or tablet to aim, on top of the right stick.","settingsGyroUnsupported":"Gyro aiming needs Chrome or Edge.","settingsGyroBlocked":"Gyro aiming isn\'t available on this site.","settingsGyroPhoneNeedsController":"Connect a controller to aim by moving your phone or tablet.","settingsGyroSteamHint":"If Steam already turns your gyro into mouse movement, leave this off.","settingsGyroConnect":"Connect motion controller","settingsGyroConnectHint":"Works with DualSense, DualShock 4 and Switch controllers.","settingsGyroConnectNeedsClick":"Click Connect with your mouse: the browser asks before sharing a controller.","settingsGyroOpenFailed":"Another app is using the controller. Close apps such as Steam or DS4Windows, then try again.","settingsGyroConnected":"Aiming with {{name}}.","settingsGyroAllowMotion":"Allow motion sensor","settingsGyroAllowNeedsTap":"Tap Allow motion sensor on your screen to turn it on.","settingsGyroPhoneOn":"Aiming with this device\'s motion sensor.","settingsGyroPhoneWaiting":"Waiting for this device\'s motion sensor\u2026","settingsGyroPhoneNoSensor":"No motion sensor found on this device.","settingsGyroPhoneDenied":"Motion access is blocked. Allow it in your browser settings.","settingsGyroSensitivity":"Gyro sensitivity","settingsGyroActivation":"Gyro turns on","settingsGyroAlways":"Always","settingsGyroWhileAiming":"While aiming","settingsGyroWhileButton":"While holding a button","settingsGyroAimingHint":"Hold {{button}} to aim with motion.","settingsGyroButton":"Gyro button","settingsGyroButtonHint":"While gyro aiming is on, this button only turns the gyro on in game, so pick one you rarely use.","settingsMovement":"Movement","settingsMoveDeadzone":"Move deadzone","settingsAutoSprint":"Sprint at full tilt","settingsAutoSprintInfo":"Push the movement stick all the way to sprint.","settingsSneak":"Sneak","settingsSneakHold":"Hold","settingsSneakToggle":"Toggle","settingsButtons":"Buttons","settingsPromptFamily":"Button prompts","settingsPromptAuto":"Match my controller","settingsPromptXbox":"Xbox","settingsPromptPlayStation":"PlayStation","settingsPromptNintendo":"Nintendo","settingsPromptSteamDeck":"Steam Deck","settingsPromptGeneric":"Generic","settingsHideButtonHints":"Hide button hints","settingsVibration":"Vibration","settingsCursorSpeed":"Virtual cursor speed","settingsCursorMagnetism":"Cursor snaps onto buttons","settingsMenuBackToCategories":"Back returns to the category list first","settingsAccessibility":"Accessibility","settingsSwapConfirmBack":"Swap confirm and back","settingsSwapToast":"Select and Back have swapped buttons.","settingsLayoutRefusedToast":"This layout doesn\'t fit your current buttons. Reset them to use it.","settingsSwapConfirmBackInfo":"Select with the right face button and go back with the bottom one, in menus, the inventory and the on-screen keyboard. On by default for Nintendo controllers.","settingsButtonRepeat":"Button repeat","settingsButtonRepeatHint":"How a held button repeats in menus, sliders, the on-screen keyboard and crafting. Off acts once per press, and holding drop in game drops just one item.","settingsButtonRepeatDefault":"Default","settingsButtonRepeatSlow":"Slow (0.8 s, then 4 a second)","settingsButtonRepeatOff":"Off (once per press)","settingsTapHoldTime":"Tap/hold time","settingsTapHoldTimeHint":"How long to hold the chat, emote or action button to open its wheel, or the view button to change view where a tap picks a block. Dropping a whole stack takes 0.8, 1 or 1.3 s.","settingsTapHoldShort":"Short (0.25 s)","settingsTapHoldMedium":"Medium (0.5 s)","settingsTapHoldLong":"Long (0.8 s)","settingsEmoteButton":"Emote button","settingsEmoteButtonTapHoldHint":"Tap to repeat your last emote, or hold to open the emote wheel.","settingsEmoteButtonWheelHint":"Any press opens the emote wheel, with no hold to time. Pick with the stick, then select.","settingsEmoteButtonTapHold":"Tap repeats, hold opens wheel","settingsEmoteButtonWheel":"Opens the wheel","settingsAttackMode":"Attack / mine","settingsAttackHoldHint":"Hold attack to keep attacking or mining.","settingsAttackToggleHint":"Press attack once to keep attacking or mining, and again to stop.","settingsAttackHold":"Hold","settingsAttackToggle":"Toggle","settingsLargePointer":"Large pointer and focus","settingsLargePointerInfo":"A bigger menu cursor, thicker selection brackets and bigger button hints.","settingsRemap":"Remap buttons","settingsRemapHint":"Select an action, then press a button. If that button is taken, the two swap.","settingsLayoutSouthpaw":"Southpaw (move with the right stick)","settingsLayoutTriggersSwapped":"Triggers swapped (attack with the left trigger)","settingsCapturePrompt":"Press a button","settingsCaptureCancelHint":"Press {{button}} to cancel","settingsCaptureCancelOrBindHint":"Tap {{button}} to cancel, or hold it to choose it","settingsReset":"Reset","settingsSwapNotice":"{{action}} moved to {{button}}","settingsResetAll":"Reset all buttons and sticks","settingsGroupGameplay":"Movement & gameplay","settingsGroupMenus":"Menus","settingsGroupInventory":"Inventory","settingsGroupKeyboard":"On-screen keyboard","settingsActionMove":"Move","settingsActionLook":"Look around","settingsActionJump":"Jump","settingsActionSneak":"Sneak","settingsActionSneakToggle":"Toggle sneak","settingsActionZoom":"Zoom (hold)","settingsActionSprint":"Sprint","settingsActionAttack":"Attack / mine","settingsActionUse":"Use / place","settingsActionHotbarPrevious":"Previous hotbar slot","settingsActionHotbarNext":"Next hotbar slot","settingsActionInventory":"Inventory","settingsActionActionButton":"Game action","settingsActionPerspective":"Change view","settingsActionPickBlock":"Pick block (creative)","settingsActionDrop":"Drop item","settingsActionEmoteWheel":"Emotes","settingsActionChat":"Chat","settingsActionPause":"Pause menu","settingsActionLeaderboard":"Shop / leaderboard","settingsActionMenuConfirm":"Select","settingsActionMenuBack":"Back","settingsActionMenuTabPrevious":"Previous tab","settingsActionMenuTabNext":"Next tab","settingsActionMenuPageUp":"Page up","settingsActionMenuPageDown":"Page down","settingsActionMenuSecondary":"Secondary action","settingsActionMenuToggleCursor":"Switch to virtual cursor","settingsActionInventoryPrimary":"Pick up / place","settingsActionInventorySecondary":"Pick up half / place one","settingsActionInventoryQuickMove":"Quick move","settingsActionInventoryHotbarSwap":"Swap with hotbar slot","settingsActionInventoryClose":"Close","settingsActionInventoryPanelPrevious":"Previous panel","settingsActionInventoryPanelNext":"Next panel","settingsActionInventoryDrop":"Drop item","settingsActionKeyboardType":"Type key","settingsActionKeyboardBackspace":"Backspace","settingsActionKeyboardSpace":"Space","settingsActionKeyboardCaretLeft":"Move cursor left","settingsActionKeyboardCaretRight":"Move cursor right","settingsActionKeyboardShift":"Shift","settingsActionKeyboardSymbols":"Accents and symbols","settingsActionKeyboardSubmit":"Send","settingsActionKeyboardClose":"Close keyboard","settingsActionKeyboardChannel":"Chat channel","settingsAlternatives":"Try alternatives","settingsAlternativesHint":"Try each way of playing and keep the one that feels best.","settingsMenuNavigation":"Menu navigation","settingsMenuNavigationHint":"Steer a cursor with the stick and jump between buttons with the D-pad, or use just one.","settingsNavHybrid":"Cursor and D-pad","settingsMenuNavFocus":"Jump between buttons","settingsVirtualCursor":"Virtual cursor","settingsInventoryNavigation":"Inventory","settingsInventoryNavigationHint":"Steer a cursor with the stick and step slot by slot with the D-pad, or use just one.","settingsInventoryNavSlot":"Slot by slot","settingsQuickChat":"Hold chat button","settingsQuickChatHint":"Hold the chat button to pick a quick phrase. Tapping it still opens chat.","settingsQuickChatWheel":"Quick chat wheel","settingsQuickChatOff":"Off","settingsLeaderboardButton":"Shop / leaderboard button","settingsLeaderboardButtonHint":"Open the shop in one press in games that have one. The lobby leaderboard is still in the pause menu.","settingsLeaderboardButtonShop":"Shop, in games with one","settingsLeaderboardButtonLeaderboard":"Always the leaderboard","settingsTester":"Gamepad tester","settingsTesterNoPad":"Connect a gamepad and press any button to test it.","settingsTesterFamily":"Detected: {{family}}","settingsTesterHint":"Start a test to try every button and stick without moving through the menu.","settingsTesterStart":"Start test","settingsTesterStop":"Stop test","settingsTesterTesting":"Press anything to see it light up. To stop, hold {{button}} or press it three times.","settingsControlsNote":"Playing with a gamepad? Change its buttons and feel in Gamepad settings.","settingsOpenController":"Gamepad settings","keyboardSpace":"Space","keyboardSend":"Send","keyboardDone":"Done","keyboardTargetChat":"Chat","keyboardTargetSign":"Sign","keyboardTargetNameTag":"Name tag","keyboardTargetBook":"Book page","keyboardTargetBookTitle":"Book title","keyboardTargetText":"Text","quickChatPick":"Pick a phrase","actionWheelPick":"Pick an action","wheelReleaseToPick":"Release to pick","wheelClose":"Close","wheelChoose":"Choose","menusSelect":"Select","menusBack":"Back","menusClose":"Close","menusQuickChat":"Quick chat (hold)","menusSkipTutorial":"Skip tutorial","menusTabs":"Tabs","menusRows":"Rows","menusCursorMode":"Cursor","menusFocusMode":"Focus","menusClick":"Click","menusRightClick":"Right-click","menusScroll":"Scroll","menusFriends":"Friends","menusSearch":"Search","menusLeaveGameTitle":"Leave the game?","menusLeaveGameLeave":"Leave","menusLeaveGameStay":"Stay","menusNotifications":"Notifications","menusLobby":"Lobby","menusShop":"Shop","menusTasks":"Tasks & leaderboards","menusInvite":"Invite friends","menusAdjust":"Adjust","menusFavourite":"Favourite","screensPressToContinue":"Press {{button}} to continue","screensPressToEnterGame":"Press {{button}} to enter game","screensEnterGame":"Enter game","screensBackToGames":"Back to games","tutorialMine":"Mine","tutorialPlace":"Place / Use","tutorialInventory":"Inventory","tutorialPause":"Pause","menusUseMouse":"Use a mouse or touch here"}}');
-    var Yk = jk(1528),
-      Qk = jk(1907),
-      wk = jk(11946),
-      Tk = jk(94),
-      ck = jk(21),
-      yk = jk(29),
-      Uk = jk(11978),
-      Ak = jk(12008),
-      Ck = jk(11989),
-      Ek = jk(12016),
-      Gk = jk(11950),
-      Lk = jk(12502),
-      Dk = jk(12509),
-      bk = jk(2293);
-    const Bk = (kk, Rk, jk) => Math.max(Rk, Math.min(jk, kk)),
-      Ik = kk => Math.min(kk.width, kk.height) / 720,
-      dk = kk => Math.max(.15, kk);
-    class lk {
+    const uE = JSON.parse('{"controller":{"inventoryTake":"Take","inventoryTakeHalf":"Take half","inventoryPlace":"Place","inventoryPlaceOne":"Place one","inventoryQuickMove":"Quick move","inventoryToHotbar":"To hotbar","inventoryPutBack":"Put back","inventoryHotbarSwap":"Swap with hotbar","inventorySwapHere":"Swap here","inventoryCancel":"Cancel","inventoryClose":"Close","inventoryDrop":"Drop (hold: stack)","inventorySelect":"Select","inventoryCraft":"Craft (hold to repeat)","inventoryCraftAll":"Craft all","inventoryChooseRecipe":"Choose","inventoryBackToRecipes":"Back to recipes","inventoryType":"Type","inventoryPanels":"Switch panel","inventoryCategory":"Category","inventoryPage":"Page","disconnected":"Controller disconnected","gameplayReload":"Reload","gameplayActionWheelHint":"(hold for more)","gameplaySneaking":"Sneaking","gameplayLoadFailedTitle":"Controller unavailable","gameplayLoadFailedSubtitle":"Reload the page to play with your controller.","gameplayDropStack":"Keep holding to drop the stack","gameplayAttackLatched":"Attacking","gameplayPickBlock":"Pick block","padButtonView":"View","padButtonMenu":"Menu","padButtonHome":"Home","padButtonCreate":"Create","padButtonOptions":"Options","padButtonDpadUp":"D-pad \u2191","padButtonDpadDown":"D-pad \u2193","padButtonDpadLeft":"D-pad \u2190","padButtonDpadRight":"D-pad \u2192","padButtonLeftStick":"L Stick","padButtonRightStick":"R Stick","settingsLook":"Look","settingsLookSensitivityX":"Look sensitivity (horizontal)","settingsLookSensitivityY":"Look sensitivity (vertical)","settingsAimLookSensitivity":"Look sensitivity while aiming (use held)","settingsInvertLookX":"Invert horizontal look","settingsInvertLookY":"Invert vertical look","settingsLookCurve":"Look curve","settingsLookCurveHint":"Steep gives finer aim near the centre, Linear turns at an even rate, and Boost turns faster when you hold the stick all the way.","settingsCurveExponential":"Steep","settingsCurveLinear":"Linear","settingsCurveBoost":"Boost","settingsLookDeadzone":"Look deadzone","settingsGyro":"Gyro aiming","settingsGyroToggle":"Aim by moving the controller","settingsGyroToggleInfo":"Turn and tilt the controller to aim, on top of the right stick.","settingsGyroTogglePhone":"Aim by moving your phone or tablet","settingsGyroToggleInfoPhone":"Turn and tilt your phone or tablet to aim, on top of the right stick.","settingsGyroUnsupported":"Gyro aiming needs Chrome or Edge.","settingsGyroBlocked":"Gyro aiming isn\'t available on this site.","settingsGyroPhoneNeedsController":"Connect a controller to aim by moving your phone or tablet.","settingsGyroSteamHint":"If Steam already turns your gyro into mouse movement, leave this off.","settingsGyroConnect":"Connect motion controller","settingsGyroConnectHint":"Works with DualSense, DualShock 4 and Switch controllers.","settingsGyroConnectNeedsClick":"Click Connect with your mouse: the browser asks before sharing a controller.","settingsGyroOpenFailed":"Another app is using the controller. Close apps such as Steam or DS4Windows, then try again.","settingsGyroConnected":"Aiming with {{name}}.","settingsGyroAllowMotion":"Allow motion sensor","settingsGyroAllowNeedsTap":"Tap Allow motion sensor on your screen to turn it on.","settingsGyroPhoneOn":"Aiming with this device\'s motion sensor.","settingsGyroPhoneWaiting":"Waiting for this device\'s motion sensor\u2026","settingsGyroPhoneNoSensor":"No motion sensor found on this device.","settingsGyroPhoneDenied":"Motion access is blocked. Allow it in your browser settings.","settingsGyroSensitivity":"Gyro sensitivity","settingsGyroActivation":"Gyro turns on","settingsGyroAlways":"Always","settingsGyroWhileAiming":"While aiming","settingsGyroWhileButton":"While holding a button","settingsGyroAimingHint":"Hold {{button}} to aim with motion.","settingsGyroButton":"Gyro button","settingsGyroButtonHint":"While gyro aiming is on, this button only turns the gyro on in game, so pick one you rarely use.","settingsMovement":"Movement","settingsMoveDeadzone":"Move deadzone","settingsAutoSprint":"Sprint at full tilt","settingsAutoSprintInfo":"Push the movement stick all the way to sprint.","settingsSneak":"Sneak","settingsSneakHold":"Hold","settingsSneakToggle":"Toggle","settingsButtons":"Buttons","settingsPromptFamily":"Button prompts","settingsPromptAuto":"Match my controller","settingsPromptXbox":"Xbox","settingsPromptPlayStation":"PlayStation","settingsPromptNintendo":"Nintendo","settingsPromptSteamDeck":"Steam Deck","settingsPromptGeneric":"Generic","settingsHideButtonHints":"Hide button hints","settingsVibration":"Vibration","settingsCursorSpeed":"Virtual cursor speed","settingsCursorMagnetism":"Cursor snaps onto buttons","settingsMenuBackToCategories":"Back returns to the category list first","settingsAccessibility":"Accessibility","settingsSwapConfirmBack":"Swap confirm and back","settingsSwapToast":"Select and Back have swapped buttons.","settingsLayoutRefusedToast":"This layout doesn\'t fit your current buttons. Reset them to use it.","settingsSwapConfirmBackInfo":"Select with the right face button and go back with the bottom one, in menus, the inventory and the on-screen keyboard. On by default for Nintendo controllers.","settingsButtonRepeat":"Button repeat","settingsButtonRepeatHint":"How a held button repeats in menus, sliders, the on-screen keyboard and crafting. Off acts once per press, and holding drop in game drops just one item.","settingsButtonRepeatDefault":"Default","settingsButtonRepeatSlow":"Slow (0.8 s, then 4 a second)","settingsButtonRepeatOff":"Off (once per press)","settingsTapHoldTime":"Tap/hold time","settingsTapHoldTimeHint":"How long to hold the chat, emote or action button to open its wheel, or the view button to change view where a tap picks a block. Dropping a whole stack takes 0.8, 1 or 1.3 s.","settingsTapHoldShort":"Short (0.25 s)","settingsTapHoldMedium":"Medium (0.5 s)","settingsTapHoldLong":"Long (0.8 s)","settingsEmoteButton":"Emote button","settingsEmoteButtonTapHoldHint":"Tap to repeat your last emote, or hold to open the emote wheel.","settingsEmoteButtonWheelHint":"Any press opens the emote wheel, with no hold to time. Pick with the stick, then select.","settingsEmoteButtonTapHold":"Tap repeats, hold opens wheel","settingsEmoteButtonWheel":"Opens the wheel","settingsAttackMode":"Attack / mine","settingsAttackHoldHint":"Hold attack to keep attacking or mining.","settingsAttackToggleHint":"Press attack once to keep attacking or mining, and again to stop.","settingsAttackHold":"Hold","settingsAttackToggle":"Toggle","settingsLargePointer":"Large pointer and focus","settingsLargePointerInfo":"A bigger menu cursor, thicker selection brackets and bigger button hints.","settingsRemap":"Remap buttons","settingsRemapHint":"Select an action, then press a button. If that button is taken, the two swap.","settingsLayoutSouthpaw":"Southpaw (move with the right stick)","settingsLayoutTriggersSwapped":"Triggers swapped (attack with the left trigger)","settingsCapturePrompt":"Press a button","settingsCaptureCancelHint":"Press {{button}} to cancel","settingsCaptureCancelOrBindHint":"Tap {{button}} to cancel, or hold it to choose it","settingsReset":"Reset","settingsSwapNotice":"{{action}} moved to {{button}}","settingsResetAll":"Reset all buttons and sticks","settingsGroupGameplay":"Movement & gameplay","settingsGroupMenus":"Menus","settingsGroupInventory":"Inventory","settingsGroupKeyboard":"On-screen keyboard","settingsActionMove":"Move","settingsActionLook":"Look around","settingsActionJump":"Jump","settingsActionSneak":"Sneak","settingsActionSneakToggle":"Toggle sneak","settingsActionZoom":"Zoom (hold)","settingsActionSprint":"Sprint","settingsActionAttack":"Attack / mine","settingsActionUse":"Use / place","settingsActionHotbarPrevious":"Previous hotbar slot","settingsActionHotbarNext":"Next hotbar slot","settingsActionInventory":"Inventory","settingsActionActionButton":"Game action","settingsActionPerspective":"Change view","settingsActionPickBlock":"Pick block (creative)","settingsActionDrop":"Drop item","settingsActionEmoteWheel":"Emotes","settingsActionChat":"Chat","settingsActionPause":"Pause menu","settingsActionLeaderboard":"Shop / leaderboard","settingsActionMenuConfirm":"Select","settingsActionMenuBack":"Back","settingsActionMenuTabPrevious":"Previous tab","settingsActionMenuTabNext":"Next tab","settingsActionMenuPageUp":"Page up","settingsActionMenuPageDown":"Page down","settingsActionMenuSecondary":"Secondary action","settingsActionMenuToggleCursor":"Switch to virtual cursor","settingsActionInventoryPrimary":"Pick up / place","settingsActionInventorySecondary":"Pick up half / place one","settingsActionInventoryQuickMove":"Quick move","settingsActionInventoryHotbarSwap":"Swap with hotbar slot","settingsActionInventoryClose":"Close","settingsActionInventoryPanelPrevious":"Previous panel","settingsActionInventoryPanelNext":"Next panel","settingsActionInventoryDrop":"Drop item","settingsActionKeyboardType":"Type key","settingsActionKeyboardBackspace":"Backspace","settingsActionKeyboardSpace":"Space","settingsActionKeyboardCaretLeft":"Move cursor left","settingsActionKeyboardCaretRight":"Move cursor right","settingsActionKeyboardShift":"Shift","settingsActionKeyboardSymbols":"Accents and symbols","settingsActionKeyboardSubmit":"Send","settingsActionKeyboardClose":"Close keyboard","settingsActionKeyboardChannel":"Chat channel","settingsAlternatives":"Try alternatives","settingsAlternativesHint":"Try each way of playing and keep the one that feels best.","settingsMenuNavigation":"Menu navigation","settingsMenuNavigationHint":"Steer a cursor with the stick and jump between buttons with the D-pad, or use just one.","settingsNavHybrid":"Cursor and D-pad","settingsMenuNavFocus":"Jump between buttons","settingsVirtualCursor":"Virtual cursor","settingsInventoryNavigation":"Inventory","settingsInventoryNavigationHint":"Steer a cursor with the stick and step slot by slot with the D-pad, or use just one.","settingsInventoryNavSlot":"Slot by slot","settingsQuickChat":"Hold chat button","settingsQuickChatHint":"Hold the chat button to pick a quick phrase. Tapping it still opens chat.","settingsQuickChatWheel":"Quick chat wheel","settingsQuickChatOff":"Off","settingsLeaderboardButton":"Shop / leaderboard button","settingsLeaderboardButtonHint":"Open the shop in one press in games that have one. The lobby leaderboard is still in the pause menu.","settingsLeaderboardButtonShop":"Shop, in games with one","settingsLeaderboardButtonLeaderboard":"Always the leaderboard","settingsTester":"Gamepad tester","settingsTesterNoPad":"Connect a gamepad and press any button to test it.","settingsTesterFamily":"Detected: {{family}}","settingsTesterHint":"Start a test to try every button and stick without moving through the menu.","settingsTesterStart":"Start test","settingsTesterStop":"Stop test","settingsTesterTesting":"Press anything to see it light up. To stop, hold {{button}} or press it three times.","settingsControlsNote":"Playing with a gamepad? Change its buttons and feel in Gamepad settings.","settingsOpenController":"Gamepad settings","keyboardSpace":"Space","keyboardSend":"Send","keyboardDone":"Done","keyboardTargetChat":"Chat","keyboardTargetSign":"Sign","keyboardTargetNameTag":"Name tag","keyboardTargetBook":"Book page","keyboardTargetBookTitle":"Book title","keyboardTargetText":"Text","quickChatPick":"Pick a phrase","actionWheelPick":"Pick an action","wheelReleaseToPick":"Release to pick","wheelClose":"Close","wheelChoose":"Choose","menusSelect":"Select","menusBack":"Back","menusClose":"Close","menusQuickChat":"Quick chat (hold)","menusSkipTutorial":"Skip tutorial","menusTabs":"Tabs","menusRows":"Rows","menusCursorMode":"Cursor","menusFocusMode":"Focus","menusClick":"Click","menusRightClick":"Right-click","menusScroll":"Scroll","menusFriends":"Friends","menusSearch":"Search","menusLeaveGameTitle":"Leave the game?","menusLeaveGameLeave":"Leave","menusLeaveGameStay":"Stay","menusNotifications":"Notifications","menusLobby":"Lobby","menusShop":"Shop","menusTasks":"Tasks & leaderboards","menusInvite":"Invite friends","menusAdjust":"Adjust","menusFavourite":"Favourite","screensPressToContinue":"Press {{button}} to continue","screensPressToEnterGame":"Press {{button}} to enter game","screensEnterGame":"Enter game","screensBackToGames":"Back to games","tutorialMine":"Mine","tutorialPlace":"Place / Use","tutorialInventory":"Inventory","tutorialPause":"Pause","menusUseMouse":"Use a mouse or touch here"}}');
+    var OE = XE(1530),
+      pE = XE(1931),
+      lE = XE(11968),
+      UE = XE(105),
+      DE = XE(25),
+      qE = XE(33),
+      CE = XE(11997),
+      IE = XE(12033),
+      cE = XE(12011),
+      LE = XE(12041),
+      ME = XE(11971),
+      eE = XE(12468),
+      AE = XE(12477),
+      PE = XE(2288);
+    const oE = (EE, mE, XE) => Math.max(mE, Math.min(XE, EE)),
+      JE = EE => Math.min(EE.width, EE.height) / 720,
+      TE = EE => Math.max(.15, EE);
+    class yE {
       constructor() {
         this.locked = !1
       }
       lock() {
         this.locked = !0
       }
-      update(kk, Rk) {
-        const jk = Math.hypot(kk.x, kk.y) >= (kk => Math.max(.3, kk))(Rk);
-        return this.locked ? (this.locked = jk, !1) : jk
+      update(EE, mE) {
+        const XE = Math.hypot(EE.x, EE.y) >= (EE => Math.max(.3, EE))(mE);
+        return this.locked ? (this.locked = XE, !1) : XE
       }
     }
-    const Sk = (kk, Rk) => {
-        const jk = Bk(Rk.dtMs, 0, 100),
-          rk = jk / 1e3,
-          Yk = Ik(Rk.viewport) * (Rk.cursorSpeedPercent / 100),
-          Qk = (0, Gk.f)(Rk.stick, dk(Rk.moveDeadzone)),
-          wk = Math.hypot(Qk.x, Qk.y),
-          Tk = ((kk, Rk, jk) => {
-            if (Rk < .3) return 0;
-            const rk = jk / 350;
-            return Rk >= .85 ? Math.min(1, kk + rk) : Math.max(0, kk - rk)
-          })(kk.speedRamp, wk, jk);
-        let ck = kk.x,
-          yk = kk.y;
-        if (wk > 0) {
-          const kk = .45 + .55 * Tk,
-            jk = Rk.context.overInteractive ? .45 : 1,
-            Uk = 1400 * (kk => {
-              const Rk = Bk(kk, 0, 1);
-              return .3 * Rk + .7 * Rk * Rk
-            })(wk) * Yk * kk * jk;
-          ck += Qk.x / wk * Uk * rk, yk += Qk.y / wk * Uk * rk
+    const bE = (EE, mE) => {
+        const XE = oE(mE.dtMs, 0, 100),
+          uE = XE / 1e3,
+          OE = JE(mE.viewport) * (mE.cursorSpeedPercent / 100),
+          pE = (0, ME.g)(mE.stick, TE(mE.moveDeadzone)),
+          lE = Math.hypot(pE.x, pE.y),
+          UE = ((EE, mE, XE) => {
+            if (mE < .3) return 0;
+            const uE = XE / 350;
+            return mE >= .85 ? Math.min(1, EE + uE) : Math.max(0, EE - uE)
+          })(EE.speedRamp, lE, XE);
+        let DE = EE.x,
+          qE = EE.y;
+        if (lE > 0) {
+          const EE = .45 + .55 * UE,
+            XE = mE.context.overInteractive ? .45 : 1,
+            CE = 1400 * (EE => {
+              const mE = oE(EE, 0, 1);
+              return .3 * mE + .7 * mE * mE
+            })(lE) * OE * EE * XE;
+          DE += pE.x / lE * CE * uE, qE += pE.y / lE * CE * uE
         }
-        const Uk = Math.hypot(Rk.dpad.x, Rk.dpad.y);
-        if (Uk > 0) {
-          const kk = 500 * Yk;
-          ck += Rk.dpad.x / Uk * kk * rk, yk += Rk.dpad.y / Uk * kk * rk
+        const CE = Math.hypot(mE.dpad.x, mE.dpad.y);
+        if (CE > 0) {
+          const EE = 500 * OE;
+          DE += mE.dpad.x / CE * EE * uE, qE += mE.dpad.y / CE * EE * uE
         }
-        const Ak = Rk.context.magnetTarget;
-        if (Ak && wk < .3 && 0 === Uk) {
-          const kk = ((kk, Rk, jk, rk, Yk) => {
-            const Qk = Rk.x - kk.x,
-              wk = Rk.y - kk.y,
-              Tk = Math.hypot(Qk, wk);
-            if (0 === Tk) return {
+        const IE = mE.context.magnetTarget;
+        if (IE && lE < .3 && 0 === CE) {
+          const EE = ((EE, mE, XE, uE, OE) => {
+            const pE = mE.x - EE.x,
+              lE = mE.y - EE.y,
+              UE = Math.hypot(pE, lE);
+            if (0 === UE) return {
               x: 0,
               y: 0
             };
-            const ck = Math.min(Tk, Yk * (1 - rk / .3));
-            let yk = Qk / Tk * ck,
-              Uk = wk / Tk * ck;
-            if (rk > 0) {
-              const kk = jk.x / rk,
-                Rk = jk.y / rk,
-                Yk = yk * kk + Uk * Rk;
-              Yk < 0 && (yk -= Yk * kk, Uk -= Yk * Rk)
+            const DE = Math.min(UE, OE * (1 - uE / .3));
+            let qE = pE / UE * DE,
+              CE = lE / UE * DE;
+            if (uE > 0) {
+              const EE = XE.x / uE,
+                mE = XE.y / uE,
+                OE = qE * EE + CE * mE;
+              OE < 0 && (qE -= OE * EE, CE -= OE * mE)
             }
             return {
-              x: yk,
-              y: Uk
+              x: qE,
+              y: CE
             }
           })({
-            x: ck,
-            y: yk
-          }, Ak, Qk, wk, 120 * Ik(Rk.viewport) * rk);
-          ck += kk.x, yk += kk.y
+            x: DE,
+            y: qE
+          }, IE, pE, lE, 120 * JE(mE.viewport) * uE);
+          DE += EE.x, qE += EE.y
         }
         return {
-          x: Bk(ck, 0, Math.max(0, Rk.viewport.width - 1)),
-          y: Bk(yk, 0, Math.max(0, Rk.viewport.height - 1)),
-          speedRamp: Tk
+          x: oE(DE, 0, Math.max(0, mE.viewport.width - 1)),
+          y: oE(qE, 0, Math.max(0, mE.viewport.height - 1)),
+          speedRamp: UE
         }
       },
-      qk = kk => {
-        const Rk = (0, Gk.f)(kk, .2);
-        return 0 !== Rk.x || 0 !== Rk.y
+      HE = EE => {
+        const mE = (0, ME.g)(EE, .2);
+        return 0 !== mE.x || 0 !== mE.y
       },
-      nk = (kk, Rk) => {
-        const jk = (0, Gk.f)(kk, .2),
-          rk = Math.hypot(jk.x, jk.y);
-        if (0 === rk) return {
+      hE = (EE, mE) => {
+        const XE = (0, ME.g)(EE, .2),
+          uE = Math.hypot(XE.x, XE.y);
+        if (0 === uE) return {
           x: 0,
           y: 0
         };
-        const Yk = rk * rk * 1600,
-          Qk = Bk(Rk, 0, 100) / 1e3;
+        const OE = uE * uE * 1600,
+          pE = oE(mE, 0, 100) / 1e3;
         return {
-          x: jk.x / rk * Yk * Qk,
-          y: jk.y / rk * Yk * Qk
+          x: XE.x / uE * OE * pE,
+          y: XE.y / uE * OE * pE
         }
       },
-      Kk = (kk, Rk) => "y" === Rk ? kk.scrollHeight > kk.clientHeight + 1 : kk.scrollWidth > kk.clientWidth + 1,
-      ak = (kk, Rk) => {
-        if (!Kk(kk, Rk)) return !1;
-        const jk = getComputedStyle(kk),
-          rk = "y" === Rk ? jk.overflowY : jk.overflowX;
-        return "auto" === rk || "scroll" === rk
+      jE = (EE, mE) => "y" === mE ? EE.scrollHeight > EE.clientHeight + 1 : EE.scrollWidth > EE.clientWidth + 1,
+      zE = (EE, mE) => {
+        if (!jE(EE, mE)) return !1;
+        const XE = getComputedStyle(EE),
+          uE = "y" === mE ? XE.overflowY : XE.overflowX;
+        return "auto" === uE || "scroll" === uE
       },
-      pk = (kk, Rk, jk) => {
-        for (let Qk = kk instanceof HTMLElement ? kk : null !== (rk = null === kk || void 0 === kk ? void 0 : kk.parentElement) && void 0 !== rk ? rk : null; Qk; Qk = Qk.parentElement) {
-          var rk;
-          if (ak(Qk, Rk)) return Qk;
-          if (Qk === jk) return null
+      QE = (EE, mE, XE) => {
+        for (let pE = EE instanceof HTMLElement ? EE : null !== (uE = null === EE || void 0 === EE ? void 0 : EE.parentElement) && void 0 !== uE ? uE : null; pE; pE = pE.parentElement) {
+          var uE;
+          if (zE(pE, mE)) return pE;
+          if (pE === XE) return null
         }
-        if (jk) return null;
-        const Yk = document.scrollingElement;
-        return Yk instanceof HTMLElement && Kk(Yk, Rk) ? Yk : null
+        if (XE) return null;
+        const OE = document.scrollingElement;
+        return OE instanceof HTMLElement && jE(OE, mE) ? OE : null
       },
-      zk = new WeakMap,
-      Fk = (kk, Rk) => {
-        const jk = performance.now(),
-          rk = zk.get(kk);
-        if (rk && rk.axis === Rk && jk - rk.atMs < 500 && (!rk.container || rk.container.isConnected)) return rk.container;
-        const Yk = Hk(kk, Rk);
-        return zk.set(kk, {
-          axis: Rk,
-          atMs: jk,
-          container: Yk
-        }), Yk
+      SE = new WeakMap,
+      iE = (EE, mE) => {
+        const XE = performance.now(),
+          uE = SE.get(EE);
+        if (uE && uE.axis === mE && XE - uE.atMs < 500 && (!uE.container || uE.container.isConnected)) return uE.container;
+        const OE = sE(EE, mE);
+        return SE.set(EE, {
+          axis: mE,
+          atMs: XE,
+          container: OE
+        }), OE
       },
-      Hk = (kk, Rk) => {
-        let jk = ak(kk, Rk) ? kk : null,
-          rk = jk ? jk.clientWidth * jk.clientHeight : 0;
-        for (const Yk of kk.querySelectorAll("*")) {
-          const kk = Yk.clientWidth * Yk.clientHeight;
-          kk > rk && ak(Yk, Rk) && (jk = Yk, rk = kk)
+      sE = (EE, mE) => {
+        let XE = zE(EE, mE) ? EE : null,
+          uE = XE ? XE.clientWidth * XE.clientHeight : 0;
+        for (const OE of EE.querySelectorAll("*")) {
+          const EE = OE.clientWidth * OE.clientHeight;
+          EE > uE && zE(OE, mE) && (XE = OE, uE = EE)
         }
-        return jk
+        return XE
       },
-      Zk = (kk, Rk, jk) => "y" === Rk ? jk < 0 ? kk.scrollTop > 0 : kk.scrollTop + kk.clientHeight < kk.scrollHeight - 1 : jk < 0 ? kk.scrollLeft > 0 : kk.scrollLeft + kk.clientWidth < kk.scrollWidth - 1,
-      tk = (kk, Rk, jk) => {
-        "y" === Rk ? kk.scrollBy({
-          top: jk,
+      RE = (EE, mE, XE) => "y" === mE ? XE < 0 ? EE.scrollTop > 0 : EE.scrollTop + EE.clientHeight < EE.scrollHeight - 1 : XE < 0 ? EE.scrollLeft > 0 : EE.scrollLeft + EE.clientWidth < EE.scrollWidth - 1,
+      BE = (EE, mE, XE) => {
+        "y" === mE ? EE.scrollBy({
+          top: XE,
           behavior: "instant"
-        }) : kk.scrollBy({
-          left: jk,
+        }) : EE.scrollBy({
+          left: XE,
           behavior: "instant"
         })
       },
-      Xk = kk => {
-        if (!kk || kk === document.scrollingElement) return new DOMRect(0, 0, window.innerWidth, window.innerHeight);
-        const Rk = kk.getBoundingClientRect(),
-          jk = Math.max(0, Rk.left),
-          rk = Math.max(0, Rk.top);
-        return new DOMRect(jk, rk, Math.min(window.innerWidth, Rk.right) - jk, Math.min(window.innerHeight, Rk.bottom) - rk)
+      fE = EE => {
+        if (!EE || EE === document.scrollingElement) return new DOMRect(0, 0, window.innerWidth, window.innerHeight);
+        const mE = EE.getBoundingClientRect(),
+          XE = Math.max(0, mE.left),
+          uE = Math.max(0, mE.top);
+        return new DOMRect(XE, uE, Math.min(window.innerWidth, mE.right) - XE, Math.min(window.innerHeight, mE.bottom) - uE)
       },
-      xk = (kk, Rk) => kk.left < Rk.right && Rk.left < kk.right && kk.top < Rk.bottom && Rk.top < kk.bottom;
-    var Jk = jk(76),
-      Nk = jk(1383),
-      vk = jk.n(Nk),
-      fk = jk(1413);
-    let ik = 0,
-      Vk = !1;
-    class sk {
+      KE = (EE, mE) => EE.left < mE.right && mE.left < EE.right && EE.top < mE.bottom && mE.top < EE.bottom;
+    var gE = XE(86),
+      WE = XE(1392),
+      xE = XE.n(WE),
+      NE = XE(1412);
+    let FE = 0,
+      wE = !1;
+    class GE {
       constructor() {
         this.element = null, this.shownKey = "", this.gap = null
       }
-      setElement(kk) {
-        this.element = kk, this.shownKey = "", this.gap = null
+      setElement(EE) {
+        this.element = EE, this.shownKey = "", this.gap = null
       }
-      show(kk) {
-        const Rk = this.element;
-        if (!Rk) return;
-        const jk = kk ? this.keepOnScreen(Rk, kk) : null,
-          rk = jk ? `${jk.left},${jk.top},${jk.width},${jk.height}` : "";
-        if (rk === this.shownKey) return;
-        const Yk = "" === this.shownKey;
-        this.shownKey = rk, Rk.classList.toggle("Visible", null !== jk), jk && (Rk.classList.toggle("Snap", Yk), Rk.style.width = `${jk.width}px`, Rk.style.height = `${jk.height}px`, Rk.style.transform = `translate(${jk.left}px, ${jk.top}px)`, Yk && (Rk.offsetWidth, Rk.classList.remove("Snap")))
+      show(EE) {
+        const mE = this.element;
+        if (!mE) return;
+        const XE = EE ? this.keepOnScreen(mE, EE) : null,
+          uE = XE ? `${XE.left},${XE.top},${XE.width},${XE.height}` : "";
+        if (uE === this.shownKey) return;
+        const OE = "" === this.shownKey;
+        this.shownKey = uE, mE.classList.toggle("Visible", null !== XE), XE && (mE.classList.toggle("Snap", OE), mE.style.width = `${XE.width}px`, mE.style.height = `${XE.height}px`, mE.style.transform = `translate(${XE.left}px, ${XE.top}px)`, OE && (mE.offsetWidth, mE.classList.remove("Snap")))
       }
       hide() {
         this.show(null)
       }
-      keepOnScreen(kk, Rk) {
-        var jk;
-        const rk = `${window.innerWidth}x${window.innerHeight}@${(()=>{if("undefined"===typeof ResizeObserver)return getComputedStyle(document.documentElement).fontSize;if(!Vk){Vk=!0;const kk=document.createElement("div");kk.setAttribute("aria-hidden","true"),kk.style.cssText="position: fixed; top: 0; left: 0; width: 1rem; height: 0; visibility: hidden; pointer-events: none",document.body.appendChild(kk),new ResizeObserver((()=>{ik++})).observe(kk)}return String(ik)})()}`;
-        (null === (jk = this.gap) || void 0 === jk ? void 0 : jk.key) !== rk && (this.gap = {
-          px: parseFloat(getComputedStyle(kk).paddingLeft) || 0,
-          key: rk
+      keepOnScreen(EE, mE) {
+        var XE;
+        const uE = `${window.innerWidth}x${window.innerHeight}@${(()=>{if("undefined"===typeof ResizeObserver)return getComputedStyle(document.documentElement).fontSize;if(!wE){wE=!0;const EE=document.createElement("div");EE.setAttribute("aria-hidden","true"),EE.style.cssText="position: fixed; top: 0; left: 0; width: 1rem; height: 0; visibility: hidden; pointer-events: none",document.body.appendChild(EE),new ResizeObserver((()=>{FE++})).observe(EE)}return String(FE)})()}`;
+        (null === (XE = this.gap) || void 0 === XE ? void 0 : XE.key) !== uE && (this.gap = {
+          px: parseFloat(getComputedStyle(EE).paddingLeft) || 0,
+          key: uE
         });
-        const Yk = this.gap.px + 2,
-          Qk = Math.max(Rk.left, Yk),
-          wk = Math.max(Rk.top, Yk),
-          Tk = Math.min(Rk.left + Rk.width, window.innerWidth - Yk),
-          ck = Math.min(Rk.top + Rk.height, window.innerHeight - Yk);
-        return Tk <= Qk || ck <= wk ? Rk : {
-          left: Qk,
-          top: wk,
-          width: Tk - Qk,
-          height: ck - wk
+        const OE = this.gap.px + 2,
+          pE = Math.max(mE.left, OE),
+          lE = Math.max(mE.top, OE),
+          UE = Math.min(mE.left + mE.width, window.innerWidth - OE),
+          DE = Math.min(mE.top + mE.height, window.innerHeight - OE);
+        return UE <= pE || DE <= lE ? mE : {
+          left: pE,
+          top: lE,
+          width: UE - pE,
+          height: DE - lE
         }
       }
     }
-    const uk = kk => {
+    const vE = EE => {
       let {
-        placer: Rk,
-        className: jk
-      } = kk;
-      const rk = (0, Jk.useCallback)((kk => {
-        Rk.setElement(kk)
-      }), [Rk]);
-      return (0, fk.jsx)("div", {
-        ref: rk,
-        className: vk()("PadReticle", jk),
+        placer: mE,
+        className: XE
+      } = EE;
+      const uE = (0, gE.useCallback)((EE => {
+        mE.setElement(EE)
+      }), [mE]);
+      return (0, NE.jsx)("div", {
+        ref: uE,
+        className: xE()("PadReticle", XE),
         "aria-hidden": !0
       })
     };
-    var Pk = jk(12515);
-    const mk = {
+    var nE = XE(12485);
+    const VE = {
       x: 0,
       y: 0,
       visible: !1,
       pressed: !1
     };
-    const hk = new class {
+    const YE = new class {
       constructor() {
-        this.state = mk, this.listeners = new Set
+        this.state = VE, this.listeners = new Set
       }
       get() {
         return this.state
       }
-      set(kk) {
-        if (Rk = this.state, jk = kk, (Rk.visible || jk.visible) && (Rk.visible !== jk.visible || Rk.x !== jk.x || Rk.y !== jk.y || Rk.pressed !== jk.pressed)) {
-          var Rk, jk;
-          this.state = kk;
-          for (const Rk of this.listeners) Rk(kk)
+      set(EE) {
+        if (mE = this.state, XE = EE, (mE.visible || XE.visible) && (mE.visible !== XE.visible || mE.x !== XE.x || mE.y !== XE.y || mE.pressed !== XE.pressed)) {
+          var mE, XE;
+          this.state = EE;
+          for (const mE of this.listeners) mE(EE)
         }
       }
       hide() {
-        this.set(mk)
+        this.set(VE)
       }
-      subscribe(kk) {
-        return this.listeners.add(kk), () => {
-          this.listeners.delete(kk)
+      subscribe(EE) {
+        return this.listeners.add(EE), () => {
+          this.listeners.delete(EE)
         }
       }
     };
-    var gk = jk(12531);
-    const ek = (kk, Rk) => {
+    var kE = XE(12496);
+    const rE = (EE, mE) => {
         let {
-          kind: jk,
-          holding: rk,
-          hasPress: Yk,
-          hasBack: Qk,
-          slotHasItem: wk
-        } = Rk;
-        switch (kk) {
+          kind: XE,
+          holding: uE,
+          hasPress: OE,
+          hasBack: pE,
+          slotHasItem: lE
+        } = mE;
+        switch (EE) {
           case "primary":
-            return "slot" === jk ? "slotPrimary" : "recipe" === jk || "button" === jk ? Yk ? "pressPrimary" : "click" : "textField" === jk ? "openKeyboard" : null;
+            return "slot" === XE ? "slotPrimary" : "recipe" === XE || "button" === XE ? OE ? "pressPrimary" : "click" : "textField" === XE ? "openKeyboard" : null;
           case "secondary":
-            return "slot" === jk ? "slotSecondary" : "button" !== jk && "recipe" !== jk || !Yk ? null : "pressSecondary";
+            return "slot" === XE ? "slotSecondary" : "button" !== XE && "recipe" !== XE || !OE ? null : "pressSecondary";
           case "quickMove":
-            return "slot" === jk && wk ? "slotQuickMove" : null;
+            return "slot" === XE && lE ? "slotQuickMove" : null;
           case "hotbarSwap":
-            return "slot" === jk && wk && !rk ? "hotbarPick" : null;
+            return "slot" === XE && lE && !uE ? "hotbarPick" : null;
           case "openButton":
             return "close";
           case "back":
-            return rk ? "cancel" : Qk ? "pressBack" : "close"
+            return uE ? "cancel" : pE ? "pressBack" : "close"
         }
       },
-      Wk = kk => {
-        const Rk = [];
-        if (kk.hotbarPicking) return Rk.push({
+      ZE = EE => {
+        const mE = [];
+        if (EE.hotbarPicking) return mE.push({
           actions: ["inventoryPrimary", "inventoryHotbarSwap"],
           labelKey: "inventorySwapHere"
-        }), Rk.push({
+        }), mE.push({
           actions: ["inventoryClose"],
           labelKey: "inventoryCancel"
-        }), Rk;
-        if (kk.holding) "slot" === kk.kind ? (Rk.push({
+        }), mE;
+        if (EE.holding) "slot" === EE.kind ? (mE.push({
           actions: ["inventoryPrimary"],
           labelKey: "inventoryPlace"
-        }), Rk.push({
+        }), mE.push({
           actions: ["inventorySecondary"],
           labelKey: "inventoryPlaceOne"
-        })) : "textField" === kk.kind && Rk.push({
+        })) : "textField" === EE.kind && mE.push({
           actions: ["inventoryPrimary"],
           labelKey: "inventoryType"
-        }), Rk.push({
+        }), mE.push({
           actions: ["inventoryClose"],
           labelKey: "inventoryPutBack"
-        }), Rk.push({
+        }), mE.push({
           actions: ["inventoryDrop"],
           labelKey: "inventoryDrop"
-        }), kk.openButtonCloses && Rk.push({
+        }), EE.openButtonCloses && mE.push({
           actions: ["inventory"],
           labelKey: "inventoryClose"
         });
         else {
-          var jk;
-          "slot" === kk.kind && kk.slotHasItem ? (Rk.push({
+          var XE;
+          "slot" === EE.kind && EE.slotHasItem ? (mE.push({
             actions: ["inventoryPrimary"],
             labelKey: "inventoryTake"
-          }), Rk.push({
+          }), mE.push({
             actions: ["inventorySecondary"],
             labelKey: "inventoryTakeHalf"
-          }), Rk.push({
+          }), mE.push({
             actions: ["inventoryQuickMove"],
-            labelKey: kk.quickMoveToHotbar ? "inventoryToHotbar" : "inventoryQuickMove"
-          }), Rk.push({
+            labelKey: EE.quickMoveToHotbar ? "inventoryToHotbar" : "inventoryQuickMove"
+          }), mE.push({
             actions: ["inventoryHotbarSwap"],
             labelKey: "inventoryHotbarSwap"
-          }), Rk.push({
+          }), mE.push({
             actions: ["inventoryDrop"],
             labelKey: "inventoryDrop"
-          })) : "button" !== kk.kind && "recipe" !== kk.kind || !kk.pressHints ? "button" === kk.kind || "recipe" === kk.kind ? Rk.push({
+          })) : "button" !== EE.kind && "recipe" !== EE.kind || !EE.pressHints ? "button" === EE.kind || "recipe" === EE.kind ? mE.push({
             actions: ["inventoryPrimary"],
             labelKey: "inventorySelect"
-          }) : "textField" === kk.kind && Rk.push({
+          }) : "textField" === EE.kind && mE.push({
             actions: ["inventoryPrimary"],
             labelKey: "inventoryType"
-          }) : (kk.pressHints.primary && Rk.push({
+          }) : (EE.pressHints.primary && mE.push({
             actions: ["inventoryPrimary"],
-            labelKey: kk.pressHints.primary
-          }), kk.pressHints.secondary && Rk.push({
+            labelKey: EE.pressHints.primary
+          }), EE.pressHints.secondary && mE.push({
             actions: ["inventorySecondary"],
-            labelKey: kk.pressHints.secondary
+            labelKey: EE.pressHints.secondary
           }));
-          const rk = null === (jk = kk.pressHints) || void 0 === jk ? void 0 : jk.back;
-          rk && Rk.push({
+          const uE = null === (XE = EE.pressHints) || void 0 === XE ? void 0 : XE.back;
+          uE && mE.push({
             actions: ["inventoryClose"],
-            labelKey: rk
+            labelKey: uE
           });
-          const Yk = [];
-          kk.openButtonCloses && Yk.push("inventory"), rk || Yk.push("inventoryClose"), Yk.length > 0 && Rk.push({
-            actions: Yk,
+          const OE = [];
+          EE.openButtonCloses && OE.push("inventory"), uE || OE.push("inventoryClose"), OE.length > 0 && mE.push({
+            actions: OE,
             labelKey: "inventoryClose"
           })
         }
-        return Rk.push({
+        return mE.push({
           actions: ["inventoryPanelPrevious", "inventoryPanelNext"],
           labelKey: "inventoryPanels"
-        }), kk.hasCategories ? Rk.push({
+        }), EE.hasCategories ? mE.push({
           actions: ["menuPageUp", "menuPageDown"],
           labelKey: "inventoryCategory"
-        }) : kk.hasList && Rk.push({
+        }) : EE.hasList && mE.push({
           actions: ["menuPageUp", "menuPageDown"],
           labelKey: "inventoryPage"
-        }), Rk
+        }), mE
       };
-    var Ok = jk(12533),
-      Mk = jk(3168);
-    class kR {
-      constructor(kk) {
-        this.probes = kk, this.byContainer = new Map, this.byParent = new Map
+    var dE = XE(12502),
+      aE = XE(3152);
+    class tE {
+      constructor(EE) {
+        this.probes = EE, this.byContainer = new Map, this.byParent = new Map
       }
-      find(kk, Rk) {
-        const jk = pk(kk, "y", Rk);
-        if (!jk) return null;
-        let rk = this.byContainer.get(jk);
-        return rk || (this.probes.push({
-          element: jk,
-          rect: YR(jk.getBoundingClientRect())
-        }), rk = {
-          container: jk,
-          box: Xk(jk),
-          group: rR(jk)
-        }, this.byContainer.set(jk, rk)), rk
+      find(EE, mE) {
+        const XE = QE(EE, "y", mE);
+        if (!XE) return null;
+        let uE = this.byContainer.get(XE);
+        return uE || (this.probes.push({
+          element: XE,
+          rect: um(XE.getBoundingClientRect())
+        }), uE = {
+          container: XE,
+          box: fE(XE),
+          group: Xm(XE)
+        }, this.byContainer.set(XE, uE)), uE
       }
-      findForParent(kk, Rk) {
-        let jk = this.byParent.get(kk);
-        return void 0 === jk && (jk = this.find(kk, Rk), this.byParent.set(kk, jk)), jk
+      findForParent(EE, mE) {
+        let XE = this.byParent.get(EE);
+        return void 0 === XE && (XE = this.find(EE, mE), this.byParent.set(EE, XE)), XE
       }
     }
-    const RR = new WeakMap;
-    let jR = 0;
-    const rR = kk => {
-        let Rk = RR.get(kk);
-        return Rk || (Rk = "el:" + jR++, RR.set(kk, Rk)), Rk
+    const Em = new WeakMap;
+    let mm = 0;
+    const Xm = EE => {
+        let mE = Em.get(EE);
+        return mE || (mE = "el:" + mm++, Em.set(EE, mE)), mE
       },
-      YR = kk => ({
-        left: kk.left,
-        top: kk.top,
-        width: kk.width,
-        height: kk.height
+      um = EE => ({
+        left: EE.left,
+        top: EE.top,
+        width: EE.width,
+        height: EE.height
       }),
-      QR = kk => kk.width > 0 && kk.height > 0,
-      wR = (kk, Rk) => QR(kk) && kk.left + kk.width > 0 && kk.top + kk.height > 0 && kk.left < Rk.width && kk.top < Rk.height,
-      TR = (kk, Rk, jk) => {
-        const rk = kk.top + kk.height / 2;
-        return wR(kk, Rk) && (!jk || rk >= jk.top && rk <= jk.bottom)
+      Om = EE => EE.width > 0 && EE.height > 0,
+      pm = (EE, mE) => Om(EE) && EE.left + EE.width > 0 && EE.top + EE.height > 0 && EE.left < mE.width && EE.top < mE.height,
+      lm = (EE, mE, XE) => {
+        const uE = EE.top + EE.height / 2;
+        return pm(EE, mE) && (!XE || uE >= XE.top && uE <= XE.bottom)
       },
-      cR = kk => ({
-        x: kk.left + kk.width / 2,
-        y: kk.top + kk.height / 2
+      Um = EE => ({
+        x: EE.left + EE.width / 2,
+        y: EE.top + EE.height / 2
       }),
-      yR = (kk, Rk, jk) => kk < 0 ? jk >= 0 ? 0 : Rk - 1 : ((kk + jk) % Rk + Rk) % Rk,
-      UR = kk => "Left" === kk || "Right" === kk,
-      AR = (kk, Rk, jk) => {
-        const rk = UR(jk),
-          Yk = rk ? kk.top : kk.left,
-          Qk = rk ? kk.height : kk.width,
-          wk = rk ? Rk.top : Rk.left,
-          Tk = rk ? Rk.height : Rk.width,
-          ck = Math.max(0, Math.max(wk - (Yk + Qk), Yk - (wk + Tk)));
-        return Qk > 1.5 * Tk ? {
-          gap: ck,
-          offset: Math.max(0, wk - Yk) + .1 * Math.max(0, Yk - wk)
+      Dm = (EE, mE, XE) => EE < 0 ? XE >= 0 ? 0 : mE - 1 : ((EE + XE) % mE + mE) % mE,
+      qm = EE => "Left" === EE || "Right" === EE,
+      Cm = (EE, mE, XE) => {
+        const uE = qm(XE),
+          OE = uE ? EE.top : EE.left,
+          pE = uE ? EE.height : EE.width,
+          lE = uE ? mE.top : mE.left,
+          UE = uE ? mE.height : mE.width,
+          DE = Math.max(0, Math.max(lE - (OE + pE), OE - (lE + UE)));
+        return pE > 1.5 * UE ? {
+          gap: DE,
+          offset: Math.max(0, lE - OE) + .1 * Math.max(0, OE - lE)
         } : {
-          gap: ck,
-          offset: Math.abs(wk + Tk / 2 - (Yk + Qk / 2))
+          gap: DE,
+          offset: Math.abs(lE + UE / 2 - (OE + pE / 2))
         }
       },
-      CR = (kk, Rk, jk) => {
-        const rk = ((kk, Rk, jk) => {
-          const rk = cR(kk),
-            Yk = cR(Rk),
-            Qk = UR(jk) ? Math.min(kk.width, Rk.width) / 4 : Math.min(kk.height, Rk.height) / 4;
-          switch (jk) {
+      Im = (EE, mE, XE) => {
+        const uE = ((EE, mE, XE) => {
+          const uE = Um(EE),
+            OE = Um(mE),
+            pE = qm(XE) ? Math.min(EE.width, mE.width) / 4 : Math.min(EE.height, mE.height) / 4;
+          switch (XE) {
             case "Right":
-              return Yk.x - rk.x >= Qk ? Math.max(0, Rk.left - (kk.left + kk.width)) : null;
+              return OE.x - uE.x >= pE ? Math.max(0, mE.left - (EE.left + EE.width)) : null;
             case "Left":
-              return rk.x - Yk.x >= Qk ? Math.max(0, kk.left - (Rk.left + Rk.width)) : null;
+              return uE.x - OE.x >= pE ? Math.max(0, EE.left - (mE.left + mE.width)) : null;
             case "Down":
-              return Yk.y - rk.y >= Qk ? Math.max(0, Rk.top - (kk.top + kk.height)) : null;
+              return OE.y - uE.y >= pE ? Math.max(0, mE.top - (EE.top + EE.height)) : null;
             case "Up":
-              return rk.y - Yk.y >= Qk ? Math.max(0, kk.top - (Rk.top + Rk.height)) : null
+              return uE.y - OE.y >= pE ? Math.max(0, EE.top - (mE.top + mE.height)) : null
           }
-        })(kk, Rk, jk);
-        if (null === rk) return null;
-        const Yk = AR(kk, Rk, jk);
-        return rk + 3 * Yk.gap + .5 * Yk.offset
+        })(EE, mE, XE);
+        if (null === uE) return null;
+        const OE = Cm(EE, mE, XE);
+        return uE + 3 * OE.gap + .5 * OE.offset
       },
-      ER = (kk, Rk) => Rk.visible || null !== Rk.scrollGroup && Rk.scrollGroup === kk.scrollGroup,
-      GR = (kk, Rk, jk, rk) => {
-        let Yk = null,
-          Qk = 1 / 0;
-        for (const wk of Rk) {
-          if (wk.key === kk.key || !ER(kk, wk) || !rk(wk)) continue;
-          const Rk = CR(kk.rect, wk.rect, jk);
-          null !== Rk && Rk < Qk && (Yk = wk, Qk = Rk)
+      cm = (EE, mE) => mE.visible || null !== mE.scrollGroup && mE.scrollGroup === EE.scrollGroup,
+      Lm = (EE, mE, XE, uE) => {
+        let OE = null,
+          pE = 1 / 0;
+        for (const lE of mE) {
+          if (lE.key === EE.key || !cm(EE, lE) || !uE(lE)) continue;
+          const mE = Im(EE.rect, lE.rect, XE);
+          null !== mE && mE < pE && (OE = lE, pE = mE)
         }
-        return Yk
+        return OE
       },
-      LR = (kk, Rk, jk) => {
-        const rk = GR(kk, Rk, jk, (() => !0));
-        if (!rk || UR(jk) || null === kk.scrollGroup || rk.scrollGroup === kk.scrollGroup) return rk;
-        const Yk = GR(kk, Rk, jk, (Rk => 0 === AR(kk.rect, Rk.rect, jk).gap));
-        return null !== Yk && void 0 !== Yk ? Yk : rk
+      Mm = (EE, mE, XE) => {
+        const uE = Lm(EE, mE, XE, (() => !0));
+        if (!uE || qm(XE) || null === EE.scrollGroup || uE.scrollGroup === EE.scrollGroup) return uE;
+        const OE = Lm(EE, mE, XE, (mE => 0 === Cm(EE.rect, mE.rect, XE).gap));
+        return null !== OE && void 0 !== OE ? OE : uE
       },
-      DR = (kk, Rk, jk) => {
-        let rk = null,
-          Yk = 1 / 0;
-        for (const Qk of Rk) {
-          if (!Qk.visible || jk && !jk(Qk)) continue;
-          const Rk = cR(Qk.rect),
-            wk = Math.hypot(Rk.x - kk.x, Rk.y - kk.y);
-          wk < Yk && (rk = Qk, Yk = wk)
+      em = (EE, mE, XE) => {
+        let uE = null,
+          OE = 1 / 0;
+        for (const pE of mE) {
+          if (!pE.visible || XE && !XE(pE)) continue;
+          const mE = Um(pE.rect),
+            lE = Math.hypot(mE.x - EE.x, mE.y - EE.y);
+          lE < OE && (uE = pE, OE = lE)
         }
-        return rk
+        return uE
       },
-      bR = kk => {
+      Am = EE => {
         const {
-          rect: Rk,
-          clip: jk
-        } = kk;
-        if (!jk) return Rk;
-        const rk = Math.max(Rk.left, jk.left),
-          Yk = Math.max(Rk.top, jk.top);
+          rect: mE,
+          clip: XE
+        } = EE;
+        if (!XE) return mE;
+        const uE = Math.max(mE.left, XE.left),
+          OE = Math.max(mE.top, XE.top);
         return {
-          left: rk,
-          top: Yk,
-          width: Math.min(Rk.left + Rk.width, jk.left + jk.width) - rk,
-          height: Math.min(Rk.top + Rk.height, jk.top + jk.height) - Yk
+          left: uE,
+          top: OE,
+          width: Math.min(mE.left + mE.width, XE.left + XE.width) - uE,
+          height: Math.min(mE.top + mE.height, XE.top + XE.height) - OE
         }
       },
-      BR = (kk, Rk) => Rk.x >= kk.left && Rk.x < kk.left + kk.width && Rk.y >= kk.top && Rk.y < kk.top + kk.height,
-      IR = (kk, Rk) => {
-        let jk = null,
-          rk = 1 / 0;
-        for (const Yk of Rk) {
-          const Rk = bR(Yk);
-          (Yk.visible || Yk.clip) && BR(Rk, kk) && (Rk.width * Rk.height < rk && (jk = Yk, rk = Rk.width * Rk.height))
+      Pm = (EE, mE) => mE.x >= EE.left && mE.x < EE.left + EE.width && mE.y >= EE.top && mE.y < EE.top + EE.height,
+      om = (EE, mE) => {
+        let XE = null,
+          uE = 1 / 0;
+        for (const OE of mE) {
+          const mE = Am(OE);
+          (OE.visible || OE.clip) && Pm(mE, EE) && (mE.width * mE.height < uE && (XE = OE, uE = mE.width * mE.height))
         }
-        return jk
+        return XE
       },
-      dR = kk => {
-        let Rk = null;
-        for (const jk of kk) {
-          if (!jk.visible) continue;
-          if (!Rk) {
-            Rk = jk;
+      Jm = EE => {
+        let mE = null;
+        for (const XE of EE) {
+          if (!XE.visible) continue;
+          if (!mE) {
+            mE = XE;
             continue
           }
-          const kk = Math.min(Rk.rect.height, jk.rect.height) / 2,
-            rk = jk.rect.top - Rk.rect.top;
-          (rk < -kk || Math.abs(rk) <= kk && jk.rect.left < Rk.rect.left) && (Rk = jk)
+          const EE = Math.min(mE.rect.height, XE.rect.height) / 2,
+            uE = XE.rect.top - mE.rect.top;
+          (uE < -EE || Math.abs(uE) <= EE && XE.rect.left < mE.rect.left) && (mE = XE)
         }
-        return Rk
+        return mE
       },
-      lR = (kk, Rk, jk, rk, Yk) => {
-        const Qk = Yk % Rk,
-          wk = Math.floor(Yk / Rk);
+      Tm = (EE, mE, XE, uE, OE) => {
+        const pE = OE % mE,
+          lE = Math.floor(OE / mE);
         return {
-          left: kk.left + Qk * jk,
-          top: kk.top + wk * rk,
-          width: kk.width,
-          height: kk.height
+          left: EE.left + pE * XE,
+          top: EE.top + lE * uE,
+          width: EE.width,
+          height: EE.height
         }
       },
-      SR = ".EntireInventoryWrapper .Inventory, .HotBarGameItemsContainer",
-      qR = ".LazyLoadedItemWrapper",
-      nR = ["[data-inven-idx]", "[data-recipe-key]", "[role=button]", "button", "input:not([type=hidden])", "textarea", ".CreativeCategoryTab", ".CreativeCategoryDropdownButton", ".CreativeCategoryDropdownOption", "[data-craft-ingredient]"].join(","),
-      KR = [
+      ym = ".EntireInventoryWrapper .Inventory, .HotBarGameItemsContainer",
+      bm = ".LazyLoadedItemWrapper",
+      Hm = ["[data-inven-idx]", "[data-recipe-key]", "[role=button]", "button", "input:not([type=hidden])", "textarea", ".CreativeCategoryTab", ".CreativeCategoryDropdownButton", ".CreativeCategoryDropdownOption", "[data-craft-ingredient]"].join(","),
+      hm = [
         ["hotbar", ".HotBarGameItemsContainer"],
         ["gameButtons", ".ClientGameInventoryButtons"],
         ["categories", ".CreativeCategoryRail"],
@@ -842,219 +1107,219 @@ export const modules = {
         ["main", ".InvenBodyRight"],
         ["left", ".InvenLeftSide"]
       ],
-      aR = ["gameButtons", "categories", "left", "recipe", "armour", "main", "hotbar"],
-      pR = kk => kk.hasAttribute("data-inven-idx") ? "slot" : kk.hasAttribute("data-recipe-key") ? "recipe" : kk.hasAttribute("data-craft-ingredient") || (0, Mk.D)(kk) ? "info" : (0, Pk.Q)(kk) ? "textField" : "button",
-      zR = (kk, Rk) => "slot" === Rk ? Number(kk.getAttribute("data-inven-idx")) : null,
-      FR = kk => kk.matches(qR) ? kk.querySelector(nR) : kk,
-      HR = kk => {
-        var Rk, jk;
+      jm = ["gameButtons", "categories", "left", "recipe", "armour", "main", "hotbar"],
+      zm = EE => EE.hasAttribute("data-inven-idx") ? "slot" : EE.hasAttribute("data-recipe-key") ? "recipe" : EE.hasAttribute("data-craft-ingredient") || (0, aE.t)(EE) ? "info" : (0, nE.R)(EE) ? "textField" : "button",
+      Qm = (EE, mE) => "slot" === mE ? Number(EE.getAttribute("data-inven-idx")) : null,
+      Sm = EE => EE.matches(bm) ? EE.querySelector(Hm) : EE,
+      im = EE => {
+        var mE, XE;
         return {
-          element: kk,
-          recipe: null !== (Rk = kk && (null === (jk = FR(kk)) || void 0 === jk ? void 0 : jk.getAttribute("data-recipe-key"))) && void 0 !== Rk ? Rk : null
+          element: EE,
+          recipe: null !== (mE = EE && (null === (XE = Sm(EE)) || void 0 === XE ? void 0 : XE.getAttribute("data-recipe-key"))) && void 0 !== mE ? mE : null
         }
       },
-      ZR = kk => {
-        const Rk = FR(kk);
-        if (!Rk) return {
+      sm = EE => {
+        const mE = Sm(EE);
+        if (!mE) return {
           kind: "pending",
           idx: null
         };
-        const jk = pR(Rk);
+        const XE = zm(mE);
         return {
-          kind: jk,
-          idx: zR(Rk, jk)
+          kind: XE,
+          idx: Qm(mE, XE)
         }
       },
-      oR = kk => {
-        const Rk = [];
-        for (const [jk, rk] of KR) {
-          kk.matches(rk) && Rk.push([jk, kk]);
-          for (const Yk of kk.querySelectorAll(rk)) Rk.push([jk, Yk])
+      Rm = EE => {
+        const mE = [];
+        for (const [XE, uE] of hm) {
+          EE.matches(uE) && mE.push([XE, EE]);
+          for (const OE of EE.querySelectorAll(uE)) mE.push([XE, OE])
         }
-        return Rk
+        return mE
       },
-      tR = (kk, Rk) => {
-        for (const [jk, rk] of kk)
-          if (rk.contains(Rk)) return jk;
+      Bm = (EE, mE) => {
+        for (const [XE, uE] of EE)
+          if (uE.contains(mE)) return XE;
         return "other"
       },
-      XR = (kk, Rk, jk, rk, Yk, Qk, wk, Tk) => {
-        var ck;
-        const yk = kk.children,
-          Uk = YR(yk[0].getBoundingClientRect()),
-          Ak = [{
-            element: yk[0],
-            rect: Uk
+      fm = (EE, mE, XE, uE, OE, pE, lE, UE) => {
+        var DE;
+        const qE = EE.children,
+          CE = um(qE[0].getBoundingClientRect()),
+          IE = [{
+            element: qE[0],
+            rect: CE
           }];
-        if (Qk.push(Ak[0]), 0 === Uk.width || 0 === Uk.height) return;
-        let Ck = 1;
-        for (; Ck < yk.length && Math.abs(yk[Ck].getBoundingClientRect().top - Uk.top) < 1;) Ck++;
-        const Ek = kk => {
-            const Rk = {
-              element: yk[kk],
-              rect: YR(yk[kk].getBoundingClientRect())
+        if (pE.push(IE[0]), 0 === CE.width || 0 === CE.height) return;
+        let cE = 1;
+        for (; cE < qE.length && Math.abs(qE[cE].getBoundingClientRect().top - CE.top) < 1;) cE++;
+        const LE = EE => {
+            const mE = {
+              element: qE[EE],
+              rect: um(qE[EE].getBoundingClientRect())
             };
-            return Qk.push(Rk), Ak.push(Rk), Rk.rect
+            return pE.push(mE), IE.push(mE), mE.rect
           },
-          Gk = Ck > 1 ? Ek(1).left - Uk.left : Uk.width,
-          Lk = yk.length > Ck ? Ek(Ck).top - Uk.top : Uk.height,
-          Dk = wk.find(kk, Rk);
-        let bk = null;
-        if (Dk) {
-          var Bk;
+          ME = cE > 1 ? LE(1).left - CE.left : CE.width,
+          eE = qE.length > cE ? LE(cE).top - CE.top : CE.height,
+          AE = lE.find(EE, mE);
+        let PE = null;
+        if (AE) {
+          var oE;
           const {
-            container: kk,
-            box: Rk
-          } = Dk;
-          bk = null !== (Bk = Tk.get(kk)) && void 0 !== Bk ? Bk : null, bk || (bk = {
-            top: kk.scrollTop,
-            left: kk.scrollLeft,
-            box: Rk,
-            viewport: rk,
+            container: EE,
+            box: mE
+          } = AE;
+          PE = null !== (oE = UE.get(EE)) && void 0 !== oE ? oE : null, PE || (PE = {
+            top: EE.scrollTop,
+            left: EE.scrollLeft,
+            box: mE,
+            viewport: uE,
             targets: [],
             probes: [],
             holdsOthers: !1
-          }, Tk.set(kk, bk)), bk.probes.push(...Ak)
+          }, UE.set(EE, PE)), PE.probes.push(...IE)
         }
-        const Ik = Yk.length;
-        for (let qk = 0; qk < yk.length; qk++) {
-          var dk, lk, Sk;
-          const kk = yk[qk],
-            Rk = lR(Uk, Ck, Gk, Lk, qk),
-            Qk = kk.firstElementChild ? kk.querySelector(nR) : null,
-            wk = Qk ? pR(Qk) : "pending";
-          Yk.push({
-            key: rR(kk),
-            rect: Rk,
-            panel: jk,
-            scrollGroup: null !== (dk = null === Dk || void 0 === Dk ? void 0 : Dk.group) && void 0 !== dk ? dk : null,
-            visible: TR(Rk, rk, null === Dk || void 0 === Dk ? void 0 : Dk.box),
-            clip: null !== (lk = null === Dk || void 0 === Dk ? void 0 : Dk.box) && void 0 !== lk ? lk : null,
-            element: kk,
-            kind: wk,
-            idx: Qk ? zR(Qk, wk) : null,
-            scrollContainer: null !== (Sk = null === Dk || void 0 === Dk ? void 0 : Dk.container) && void 0 !== Sk ? Sk : null
+        const JE = OE.length;
+        for (let HE = 0; HE < qE.length; HE++) {
+          var TE, yE, bE;
+          const EE = qE[HE],
+            mE = Tm(CE, cE, ME, eE, HE),
+            pE = EE.firstElementChild ? EE.querySelector(Hm) : null,
+            lE = pE ? zm(pE) : "pending";
+          OE.push({
+            key: Xm(EE),
+            rect: mE,
+            panel: XE,
+            scrollGroup: null !== (TE = null === AE || void 0 === AE ? void 0 : AE.group) && void 0 !== TE ? TE : null,
+            visible: lm(mE, uE, null === AE || void 0 === AE ? void 0 : AE.box),
+            clip: null !== (yE = null === AE || void 0 === AE ? void 0 : AE.box) && void 0 !== yE ? yE : null,
+            element: EE,
+            kind: lE,
+            idx: pE ? Qm(pE, lE) : null,
+            scrollContainer: null !== (bE = null === AE || void 0 === AE ? void 0 : AE.container) && void 0 !== bE ? bE : null
           })
         }
-        null === (ck = bk) || void 0 === ck || ck.targets.push(...Yk.slice(Ik))
+        null === (DE = PE) || void 0 === DE || DE.targets.push(...OE.slice(JE))
       },
-      xR = kk => kk instanceof Element && null !== kk.closest(qR),
-      JR = kk => null !== kk.scrollContainer && xR(kk.element);
-    class NR {
+      Km = EE => EE instanceof Element && null !== EE.closest(bm),
+      gm = EE => null !== EE.scrollContainer && Km(EE.element);
+    class Wm {
       constructor() {
         this.latched = null, this.presses = 0
       }
-      press(kk, Rk, jk, rk) {
+      press(EE, mE, XE, uE) {
         this.latched = {
-          source: kk,
-          focusKey: Rk,
-          sinceMs: jk,
+          source: EE,
+          focusKey: mE,
+          sinceMs: XE,
           hold: {
             id: ++this.presses,
-            holdMs: rk
+            holdMs: uE
           }
         }
       }
-      update(kk, Rk, jk) {
-        const rk = this.latched;
-        return rk ? kk && Rk === rk.focusKey ? jk - rk.sinceMs < rk.hold.holdMs ? null : (this.latched = null, rk.source) : (this.latched = null, null) : null
+      update(EE, mE, XE) {
+        const uE = this.latched;
+        return uE ? EE && mE === uE.focusKey ? XE - uE.sinceMs < uE.hold.holdMs ? null : (this.latched = null, uE.source) : (this.latched = null, null) : null
       }
       getHold() {
-        var kk, Rk;
-        return null !== (kk = null === (Rk = this.latched) || void 0 === Rk ? void 0 : Rk.hold) && void 0 !== kk ? kk : null
+        var EE, mE;
+        return null !== (EE = null === (mE = this.latched) || void 0 === mE ? void 0 : mE.hold) && void 0 !== EE ? EE : null
       }
       reset() {
         this.latched = null
       }
     }
-    var vR = jk(12536);
-    const fR = {
+    var xm = XE(12504);
+    const Nm = {
         kind: "none"
       },
-      iR = kk => ({
-        x: kk.clientX,
-        y: kk.clientY
+      Fm = EE => ({
+        x: EE.clientX,
+        y: EE.clientY
       }),
-      VR = () => 2 * (parseFloat(getComputedStyle(document.documentElement).fontSize) || 16);
-    class sR {
+      wm = () => 2 * (parseFloat(getComputedStyle(document.documentElement).fontSize) || 16);
+    class Gm {
       constructor() {
-        this.hovered = fR, this.signature = "", this.holding = !1, this.lastPoint = {
+        this.hovered = Nm, this.signature = "", this.holding = !1, this.lastPoint = {
           clientX: 0,
           clientY: 0
         }
       }
-      sync(kk, Rk, jk, rk, Yk) {
-        const Qk = null !== Rk ? {
+      sync(EE, mE, XE, uE, OE) {
+        const pE = null !== mE ? {
             kind: "slot",
-            idx: Rk
-          } : jk ? {
+            idx: mE
+          } : XE ? {
             kind: "element",
-            element: jk
-          } : fR,
-          wk = `${Yk}|${Math.round(rk.clientX)},${Math.round(rk.clientY)}`,
-          Tk = (ck = this.hovered, yk = Qk, "slot" === ck.kind && "slot" === yk.kind ? ck.idx === yk.idx : "element" === ck.kind && "element" === yk.kind ? ck.element === yk.element : ck.kind === yk.kind);
-        var ck, yk;
-        if (Tk && wk === this.signature) return;
-        const Uk = !Tk || Yk !== this.holding || "" === this.signature;
-        this.signature = wk, this.holding = Yk, this.lastPoint = rk;
-        const Ak = this.hovered;
-        if (this.hovered = Qk, "slot" === Qk.kind) return this.leaveElement(Ak, null, rk), void(Uk ? kk.hover(Qk.idx, rk) : kk.moveTo(rk));
-        if (Tk) return void("element" === Qk.kind ? (0, Pk.n)(Qk.element, Qk.element, iR(rk)) : kk.hover(null, rk));
-        kk.hover(null, rk);
-        const Ck = "element" === Qk.kind ? Qk.element : null;
-        "element" === Ak.kind ? (0, Pk.n)(Ak.element, Ck, iR(rk)) : Ck && (0, Pk.n)(null, Ck, iR(rk))
+            element: XE
+          } : Nm,
+          lE = `${OE}|${Math.round(uE.clientX)},${Math.round(uE.clientY)}`,
+          UE = (DE = this.hovered, qE = pE, "slot" === DE.kind && "slot" === qE.kind ? DE.idx === qE.idx : "element" === DE.kind && "element" === qE.kind ? DE.element === qE.element : DE.kind === qE.kind);
+        var DE, qE;
+        if (UE && lE === this.signature) return;
+        const CE = !UE || OE !== this.holding || "" === this.signature;
+        this.signature = lE, this.holding = OE, this.lastPoint = uE;
+        const IE = this.hovered;
+        if (this.hovered = pE, "slot" === pE.kind) return this.leaveElement(IE, null, uE), void(CE ? EE.hover(pE.idx, uE) : EE.moveTo(uE));
+        if (UE) return void("element" === pE.kind ? (0, nE.t)(pE.element, pE.element, Fm(uE)) : EE.hover(null, uE));
+        EE.hover(null, uE);
+        const cE = "element" === pE.kind ? pE.element : null;
+        "element" === IE.kind ? (0, nE.t)(IE.element, cE, Fm(uE)) : cE && (0, nE.t)(null, cE, Fm(uE))
       }
       invalidate() {
         this.signature = ""
       }
-      clear(kk) {
-        const Rk = this.hovered;
-        this.hovered = fR, this.signature = "", "none" !== Rk.kind && (this.leaveElement(Rk, null, this.lastPoint), kk && "slot" === Rk.kind && kk.hover(null, this.lastPoint))
+      clear(EE) {
+        const mE = this.hovered;
+        this.hovered = Nm, this.signature = "", "none" !== mE.kind && (this.leaveElement(mE, null, this.lastPoint), EE && "slot" === mE.kind && EE.hover(null, this.lastPoint))
       }
-      leaveElement(kk, Rk, jk) {
-        "element" === kk.kind && (0, Pk.n)(kk.element, Rk, iR(jk))
+      leaveElement(EE, mE, XE) {
+        "element" === EE.kind && (0, nE.t)(EE.element, mE, Fm(XE))
       }
     }
-    class uR {
+    class nm {
       constructor() {
         this.lastTiltedMs = -1 / 0
       }
-      update(kk, Rk) {
-        qk(kk) && (this.lastTiltedMs = Rk)
+      update(EE, mE) {
+        HE(EE) && (this.lastTiltedMs = mE)
       }
-      allowsClick(kk) {
-        return kk - this.lastTiltedMs > 150
+      allowsClick(EE) {
+        return EE - this.lastTiltedMs > 150
       }
     }
-    class PR {
+    class Vm {
       constructor() {
         this.remainder = 0, this.container = null
       }
-      isScrolling(kk) {
-        return 0 !== (0, Gk.f)(kk, .2).y
+      isScrolling(EE) {
+        return 0 !== (0, ME.g)(EE, .2).y
       }
-      step(kk, Rk, jk) {
-        kk !== this.container && (this.container = kk, this.remainder = 0);
-        const rk = nk(Rk, jk).y;
-        if (0 === rk) return this.remainder = 0, !1;
-        const Yk = this.remainder + rk,
-          Qk = Math.trunc(Yk);
-        if (this.remainder = Yk - Qk, 0 === Qk) return !1;
-        const wk = kk.scrollTop;
-        return kk.scrollTop = wk + Qk, kk.scrollTop !== wk
+      step(EE, mE, XE) {
+        EE !== this.container && (this.container = EE, this.remainder = 0);
+        const uE = hE(mE, XE).y;
+        if (0 === uE) return this.remainder = 0, !1;
+        const OE = this.remainder + uE,
+          pE = Math.trunc(OE);
+        if (this.remainder = OE - pE, 0 === pE) return !1;
+        const lE = EE.scrollTop;
+        return EE.scrollTop = lE + pE, EE.scrollTop !== lE
       }
       current() {
-        var kk;
-        return null !== (kk = this.container) && void 0 !== kk && kk.isConnected ? this.container : null
+        var EE;
+        return null !== (EE = this.container) && void 0 !== EE && EE.isConnected ? this.container : null
       }
       reset() {
         this.remainder = 0, this.container = null
       }
     }
-    var mR = jk(12538);
-    const hR = "[data-pad-inventory-default]",
-      gR = ".HotBarGameItemsContainer .InvenItem.Selected",
-      eR = {
+    var Ym = XE(12508);
+    const km = "[data-pad-inventory-default]",
+      rm = ".HotBarGameItemsContainer .InvenItem.Selected",
+      Zm = {
         Up: {
           x: 0,
           y: -1
@@ -1072,7 +1337,7 @@ export const modules = {
           y: 0
         }
       },
-      WR = [
+      dm = [
         ["primary", "inventoryPrimary"],
         ["secondary", "inventorySecondary"],
         ["quickMove", "inventoryQuickMove"],
@@ -1080,102 +1345,102 @@ export const modules = {
         ["back", "inventoryClose"],
         ["openButton", "inventory"]
       ],
-      OR = ["inventoryPrimary", "inventorySecondary", "inventoryQuickMove", "inventoryHotbarSwap", "inventoryClose", "inventoryDrop"],
-      MR = ["inventoryPanelPrevious", "inventoryPanelNext", "menuPageUp", "menuPageDown"],
-      kj = [...OR, ...MR],
-      Rj = () => {
-        return kk = (0, Uk.k)("inventory"), !kj.map(Uk.k).includes(kk) && !(0, Gk.A)(kk);
-        var kk
+      am = ["inventoryPrimary", "inventorySecondary", "inventoryQuickMove", "inventoryHotbarSwap", "inventoryClose", "inventoryDrop"],
+      tm = ["inventoryPanelPrevious", "inventoryPanelNext", "menuPageUp", "menuPageDown"],
+      EX = [...am, ...tm],
+      mX = () => {
+        return EE = (0, CE.g)("inventory"), !EX.map(CE.g).includes(EE) && !(0, ME.B)(EE);
+        var EE
       },
-      jj = new Set(["slotPrimary", "slotSecondary", "slotQuickMove", "pressPrimary", "pressSecondary", "openKeyboard"]),
-      rj = (kk, Rk) => {
-        const jk = !(null === Rk || void 0 === Rk || !Rk.isHolding());
-        return function(kk, Rk) {
-          const jk = kk.find((kk => kk.visible && Rk(kk)));
-          if (jk) return jk;
-          for (var rk = arguments.length, Yk = new Array(rk > 2 ? rk - 2 : 0), Qk = 2; Qk < rk; Qk++) Yk[Qk - 2] = arguments[Qk];
-          for (const wk of Yk) {
-            const Rk = dR(kk.filter(wk));
-            if (Rk) return Rk
+      XX = new Set(["slotPrimary", "slotSecondary", "slotQuickMove", "pressPrimary", "pressSecondary", "openKeyboard"]),
+      uX = (EE, mE) => {
+        const XE = !(null === mE || void 0 === mE || !mE.isHolding());
+        return function(EE, mE) {
+          const XE = EE.find((EE => EE.visible && mE(EE)));
+          if (XE) return XE;
+          for (var uE = arguments.length, OE = new Array(uE > 2 ? uE - 2 : 0), pE = 2; pE < uE; pE++) OE[pE - 2] = arguments[pE];
+          for (const lE of OE) {
+            const mE = Jm(EE.filter(lE));
+            if (mE) return mE
           }
-          return dR(kk)
-        }(kk, (kk => {
+          return Jm(EE)
+        }(EE, (EE => {
           const {
-            element: Rk
-          } = kk;
-          return Rk.matches(hR) || null !== Rk.querySelector(hR) || Rk.matches(gR)
-        }), (kk => "slot" === kk.kind ? jk || null !== kk.idx && !(null === Rk || void 0 === Rk || !Rk.hasItemAt(kk.idx)) : "recipe" === kk.kind || "pending" === kk.kind), (kk => "slot" === kk.kind || "button" === kk.kind))
+            element: mE
+          } = EE;
+          return mE.matches(km) || null !== mE.querySelector(km) || mE.matches(rm)
+        }), (EE => "slot" === EE.kind ? XE || null !== EE.idx && !(null === mE || void 0 === mE || !mE.hasItemAt(EE.idx)) : "recipe" === EE.kind || "pending" === EE.kind), (EE => "slot" === EE.kind || "button" === EE.kind))
       };
-    class Yj {
+    class OX {
       constructor() {
-        this.set = null, this.observer = new MutationObserver((kk => {
-          kk.some((kk => !xR(kk.target))) && (this.set = null)
+        this.set = null, this.observer = new MutationObserver((EE => {
+          EE.some((EE => !Km(EE.target))) && (this.set = null)
         })), this.invalidate = () => {
           this.set = null
-        }, this.onScroll = kk => {
-          this.scrolled(kk.target)
+        }, this.onScroll = EE => {
+          this.scrolled(EE.target)
         }
       }
       get() {
         if (!this.set) {
           this.set = (() => {
-            const kk = [],
-              Rk = [];
-            let jk = !1;
-            const rk = {
+            const EE = [],
+              mE = [];
+            let XE = !1;
+            const uE = {
                 width: window.innerWidth,
                 height: window.innerHeight
               },
-              Yk = new Map,
-              Qk = new kR(Rk);
-            for (const Ak of document.querySelectorAll(SR)) {
-              const Uk = oR(Ak);
-              jk ||= null !== Ak.querySelector(".CreativeCategoryTab");
-              for (const jk of Ak.querySelectorAll(`${qR}:first-child`)) {
-                const wk = jk.parentElement;
-                XR(wk, Ak, tR(Uk, wk), rk, kk, Rk, Qk, Yk)
+              OE = new Map,
+              pE = new tE(mE);
+            for (const IE of document.querySelectorAll(ym)) {
+              const CE = Rm(IE);
+              XE ||= null !== IE.querySelector(".CreativeCategoryTab");
+              for (const XE of IE.querySelectorAll(`${bm}:first-child`)) {
+                const lE = XE.parentElement;
+                fm(lE, IE, Bm(CE, lE), uE, EE, mE, pE, OE)
               }
-              for (const jk of Ak.querySelectorAll(nR)) {
-                var wk, Tk, ck, yk;
-                if (jk.closest(qR) || jk.closest("[data-pad-ignore]")) continue;
-                const Ck = null === (wk = jk.parentElement) || void 0 === wk ? void 0 : wk.closest(nR);
-                if (Ck && Ak.contains(Ck)) continue;
-                const Ek = pR(jk),
-                  Gk = zR(jk, Ek);
-                if (-1 === Gk) continue;
-                const Lk = YR(jk.getBoundingClientRect());
-                Rk.push({
-                  element: jk,
-                  rect: Lk
+              for (const XE of IE.querySelectorAll(Hm)) {
+                var lE, UE, DE, qE;
+                if (XE.closest(bm) || XE.closest("[data-pad-ignore]")) continue;
+                const cE = null === (lE = XE.parentElement) || void 0 === lE ? void 0 : lE.closest(Hm);
+                if (cE && IE.contains(cE)) continue;
+                const LE = zm(XE),
+                  ME = Qm(XE, LE);
+                if (-1 === ME) continue;
+                const eE = um(XE.getBoundingClientRect());
+                mE.push({
+                  element: XE,
+                  rect: eE
                 });
-                const Dk = Qk.findForParent(jk.parentElement, Ak),
-                  bk = Dk && !Yk.has(Dk.container) ? Dk : null;
-                (bk ? QR(Lk) : wR(Lk, rk)) && kk.push({
-                  key: rR(jk),
-                  rect: Lk,
-                  panel: tR(Uk, jk),
-                  scrollGroup: null !== (Tk = null === bk || void 0 === bk ? void 0 : bk.group) && void 0 !== Tk ? Tk : null,
-                  visible: TR(Lk, rk, null === bk || void 0 === bk ? void 0 : bk.box),
-                  clip: null !== (ck = null === bk || void 0 === bk ? void 0 : bk.box) && void 0 !== ck ? ck : null,
-                  element: jk,
-                  kind: Ek,
-                  idx: Gk,
-                  scrollContainer: null !== (yk = null === bk || void 0 === bk ? void 0 : bk.container) && void 0 !== yk ? yk : null
+                const AE = pE.findForParent(XE.parentElement, IE),
+                  PE = AE && !OE.has(AE.container) ? AE : null;
+                (PE ? Om(eE) : pm(eE, uE)) && EE.push({
+                  key: Xm(XE),
+                  rect: eE,
+                  panel: Bm(CE, XE),
+                  scrollGroup: null !== (UE = null === PE || void 0 === PE ? void 0 : PE.group) && void 0 !== UE ? UE : null,
+                  visible: lm(eE, uE, null === PE || void 0 === PE ? void 0 : PE.box),
+                  clip: null !== (DE = null === PE || void 0 === PE ? void 0 : PE.box) && void 0 !== DE ? DE : null,
+                  element: XE,
+                  kind: LE,
+                  idx: ME,
+                  scrollContainer: null !== (qE = null === PE || void 0 === PE ? void 0 : PE.container) && void 0 !== qE ? qE : null
                 })
               }
             }
-            for (const [Ak, Ck] of Yk) Ck.holdsOthers = Rk.some((kk => kk.element !== Ak && Ak.contains(kk.element) && !kk.element.closest(qR)));
-            const Uk = new Map;
-            for (const Ak of kk) Uk.set(Ak.element, Ak);
+            for (const [IE, cE] of OE) cE.holdsOthers = mE.some((EE => EE.element !== IE && IE.contains(EE.element) && !EE.element.closest(bm)));
+            const CE = new Map;
+            for (const IE of EE) CE.set(IE.element, IE);
             return {
-              targets: kk,
-              byElement: Uk,
-              hasCategories: jk,
-              probes: Rk,
-              scrollers: Yk
+              targets: EE,
+              byElement: CE,
+              hasCategories: XE,
+              probes: mE,
+              scrollers: OE
             }
           })(), this.observer.disconnect();
-          for (const kk of document.querySelectorAll(SR)) this.observer.observe(kk, {
+          for (const EE of document.querySelectorAll(ym)) this.observer.observe(EE, {
             childList: !0,
             subtree: !0,
             attributes: !0,
@@ -1184,242 +1449,242 @@ export const modules = {
         }
         return this.set
       }
-      scrolled(kk) {
-        !this.set || kk instanceof Element && ((kk, Rk) => {
-          const jk = kk.scrollers.get(Rk);
-          if (!jk || jk.holdsOthers || Rk.scrollLeft !== jk.left) return !1;
-          const rk = Rk.scrollTop - jk.top;
-          if (0 === rk) return !0;
-          jk.top = Rk.scrollTop;
-          for (const Yk of jk.probes) Yk.rect.top -= rk;
-          for (const Yk of jk.targets) Yk.rect.top -= rk, Yk.visible = TR(Yk.rect, jk.viewport, jk.box);
+      scrolled(EE) {
+        !this.set || EE instanceof Element && ((EE, mE) => {
+          const XE = EE.scrollers.get(mE);
+          if (!XE || XE.holdsOthers || mE.scrollLeft !== XE.left) return !1;
+          const uE = mE.scrollTop - XE.top;
+          if (0 === uE) return !0;
+          XE.top = mE.scrollTop;
+          for (const OE of XE.probes) OE.rect.top -= uE;
+          for (const OE of XE.targets) OE.rect.top -= uE, OE.visible = lm(OE.rect, XE.viewport, XE.box);
           return !0
-        })(this.set, kk) || (this.set = null)
+        })(this.set, EE) || (this.set = null)
       }
       revalidate() {
-        this.set && this.set.probes.some((kk => {
-          return Rk = kk.rect, jk = kk.element.getBoundingClientRect(), !(Rk.left === jk.left && Rk.top === jk.top && Rk.width === jk.width && Rk.height === jk.height);
-          var Rk, jk
+        this.set && this.set.probes.some((EE => {
+          return mE = EE.rect, XE = EE.element.getBoundingClientRect(), !(mE.left === XE.left && mE.top === XE.top && mE.width === XE.width && mE.height === XE.height);
+          var mE, XE
         })) && (this.set = null)
       }
       disconnect() {
         this.observer.disconnect(), this.set = null
       }
     }
-    const Qj = new class {
+    const pX = new class {
         constructor() {
-          this.focused = null, this.focusTarget = null, this.lastRect = null, this.panelMemory = new Map, this.reopenSlotIdx = null, this.dpadTimers = new Map(Gk.v.map((kk => [kk, (0, Lk.b)(Gk.x)]))), this.stickRepeat = new Gk.b((0, Lk.b)(Gk.bb)), this.pageUpTimer = (0, Lk.b)(Gk.W), this.pageDownTimer = (0, Lk.b)(Gk.W), this.stickGate = new lk, this.pointer = null, this.activePress = null, this.dropLatch = new NR, this.scroller = new PR, this.scrollStickClick = new uR, this.hover = new sR, this.lastRealPointer = null, this.placeAfterCategory = null, this.hotbarPick = null, this.ring = new sk, this.targets = new Yj, this.hasCategories = !1, this.wasShowing = !1, this.state = vR.d, this.isActive = () => (0, Ok.h)(), this.isShowing = () => "inventory" === Ak.b.getActiveConsumerName() && (0, Ek.l)(), this.getState = () => this.state, this.isSteppingSlots = () => this.isShowing() && null === this.pointer, this.onDeactivate = () => {
-            this.endInteraction((0, Ok.g)()), (0, Ok.h)() || this.forgetSurface()
+          this.focused = null, this.focusTarget = null, this.lastRect = null, this.panelMemory = new Map, this.reopenSlotIdx = null, this.dpadTimers = new Map(ME.u.map((EE => [EE, (0, eE.d)(ME.x)]))), this.stickRepeat = new ME.d((0, eE.d)(ME.Z)), this.pageUpTimer = (0, eE.d)(ME.V), this.pageDownTimer = (0, eE.d)(ME.V), this.stickGate = new yE, this.pointer = null, this.activePress = null, this.dropLatch = new Wm, this.scroller = new Vm, this.scrollStickClick = new nm, this.hover = new Gm, this.lastRealPointer = null, this.placeAfterCategory = null, this.hotbarPick = null, this.ring = new GE, this.targets = new OX, this.hasCategories = !1, this.wasShowing = !1, this.state = xm.b, this.isActive = () => (0, dE.i)(), this.isShowing = () => "inventory" === IE.e.getActiveConsumerName() && (0, LE.m)(), this.getState = () => this.state, this.isSteppingSlots = () => this.isShowing() && null === this.pointer, this.onDeactivate = () => {
+            this.endInteraction((0, dE.e)()), (0, dE.i)() || this.forgetSurface()
           }, this.forgetSurface = () => {
-            var kk;
-            this.reopenSlotIdx = null !== (kk = this.focused ? ZR(this.focused).idx : null) && void 0 !== kk ? kk : this.reopenSlotIdx, this.focused = null, this.focusTarget = null, this.lastRect = null, this.placeAfterCategory = null, (0, Ok.r)(), this.panelMemory.clear(), this.targets.disconnect()
-          }, this.onFrame = kk => {
-            (0, Tk.unstable_batchedUpdates)((() => {
-              this.frame(kk)
+            var EE;
+            this.reopenSlotIdx = null !== (EE = this.focused ? sm(this.focused).idx : null) && void 0 !== EE ? EE : this.reopenSlotIdx, this.focused = null, this.focusTarget = null, this.lastRect = null, this.placeAfterCategory = null, (0, dE.s)(), this.panelMemory.clear(), this.targets.disconnect()
+          }, this.onFrame = EE => {
+            (0, UE.unstable_batchedUpdates)((() => {
+              this.frame(EE)
             }))
-          }, this.shouldBlockRealPointer = kk => kk.isTrusted && !(0, bk.n)(kk) && this.isShowing(), this.noteRealPointer = kk => {
-            kk instanceof MouseEvent && kk.isTrusted && !(0, bk.n)(kk) && (this.lastRealPointer ??= {
+          }, this.shouldBlockRealPointer = EE => EE.isTrusted && !(0, PE.p)(EE) && this.isShowing(), this.noteRealPointer = EE => {
+            EE instanceof MouseEvent && EE.isTrusted && !(0, PE.p)(EE) && (this.lastRealPointer ??= {
               x: 0,
               y: 0
-            }, this.lastRealPointer.x = kk.clientX, this.lastRealPointer.y = kk.clientY)
-          }, this.wakePressActs = kk => {
-            var Rk;
-            return kk === (0, Uk.k)("inventoryClose") ? !(null !== (Rk = (0, Ok.g)()) && void 0 !== Rk && Rk.isHolding()) : !(kk !== (0, Uk.k)("inventory") || !Rj()) || ((0, Gk.A)(kk) ? this.isNavButton(kk) : MR.some((Rk => (0, Uk.k)(Rk) === kk)))
+            }, this.lastRealPointer.x = EE.clientX, this.lastRealPointer.y = EE.clientY)
+          }, this.wakePressActs = EE => {
+            var mE;
+            return EE === (0, CE.g)("inventoryClose") ? !(null !== (mE = (0, dE.e)()) && void 0 !== mE && mE.isHolding()) : !(EE !== (0, CE.g)("inventory") || !mX()) || ((0, ME.B)(EE) ? this.isNavButton(EE) : tm.some((mE => (0, CE.g)(mE) === EE)))
           }
         }
-        frame(kk) {
-          var Rk, jk, rk, Yk, Qk;
-          const wk = (0, Ok.g)();
-          if (!(0, Ek.l)()) return void(this.wasShowing && (this.endInteraction(wk), this.rehoverRealPointer()));
-          this.wasShowing = !0, this.applyFocusRequest(), kk.wokeDevice && this.focusWakePointer(!(null === wk || void 0 === wk || !wk.isHolding())), this.applyCategoryPlace(), this.ensureFocus(), "cursor" !== (0, Ck.j)().inventoryNavigation || this.pointer || this.engagePointer();
-          const Tk = performance.now();
-          this.handleNavigation(kk, Tk), this.handlePanels(kk), this.handlePaging(kk, Tk), this.handleScroll(kk), this.handleButtons(kk, Tk, wk), this.applyFocusRequest(), this.pointer && this.hoverAtPointer();
-          const ck = this.ensureFocus(),
-            yk = this.focusContext(wk);
-          this.ring.show(ck);
-          const Ak = "slot" === yk.kind ? yk.idx : null,
-            Gk = null !== (Rk = null === (jk = yk.actionElement) || void 0 === jk ? void 0 : jk.querySelector(".DoCraftItem")) && void 0 !== Rk ? Rk : yk.actionElement;
-          this.pointer ? (this.hover.sync(wk, Ak, Gk, ((kk, Rk) => {
-            const jk = Rk ? VR() : 0;
+        frame(EE) {
+          var mE, XE, uE, OE, pE;
+          const lE = (0, dE.e)();
+          if (!(0, LE.m)()) return void(this.wasShowing && (this.endInteraction(lE), this.rehoverRealPointer()));
+          this.wasShowing = !0, this.applyFocusRequest(), EE.wokeDevice && this.focusWakePointer(!(null === lE || void 0 === lE || !lE.isHolding())), this.applyCategoryPlace(), this.ensureFocus(), "cursor" !== (0, cE.i)().inventoryNavigation || this.pointer || this.engagePointer();
+          const UE = performance.now();
+          this.handleNavigation(EE, UE), this.handlePanels(EE), this.handlePaging(EE, UE), this.handleScroll(EE), this.handleButtons(EE, UE, lE), this.applyFocusRequest(), this.pointer && this.hoverAtPointer();
+          const DE = this.ensureFocus(),
+            qE = this.focusContext(lE);
+          this.ring.show(DE);
+          const IE = "slot" === qE.kind ? qE.idx : null,
+            ME = null !== (mE = null === (XE = qE.actionElement) || void 0 === XE ? void 0 : XE.querySelector(".DoCraftItem")) && void 0 !== mE ? mE : qE.actionElement;
+          this.pointer ? (this.hover.sync(lE, IE, ME, ((EE, mE) => {
+            const XE = mE ? wm() : 0;
             return {
-              clientX: kk.x - jk,
-              clientY: kk.y - jk
+              clientX: EE.x - XE,
+              clientY: EE.y - XE
             }
-          })(this.pointer, yk.holding), yk.holding), hk.set({
+          })(this.pointer, qE.holding), qE.holding), YE.set({
             x: this.pointer.x,
             y: this.pointer.y,
             visible: !0,
-            pressed: kk.isHeld((0, Uk.k)("inventoryPrimary"))
-          })) : ck && this.focused && this.hover.sync(wk, Ak, Gk, ((kk, Rk) => {
-            if (!Rk) return {
-              clientX: kk.left + kk.width - 10,
-              clientY: kk.top + kk.height / 2 - 10
+            pressed: EE.isHeld((0, CE.g)("inventoryPrimary"))
+          })) : DE && this.focused && this.hover.sync(lE, IE, ME, ((EE, mE) => {
+            if (!mE) return {
+              clientX: EE.left + EE.width - 10,
+              clientY: EE.top + EE.height / 2 - 10
             };
-            const jk = VR();
+            const XE = wm();
             return {
-              clientX: kk.left + kk.width / 2 - jk,
-              clientY: kk.top + kk.height / 2 - jk
+              clientX: EE.left + EE.width / 2 - XE,
+              clientY: EE.top + EE.height / 2 - XE
             }
-          })(ck, yk.holding), yk.holding), this.publishState({
+          })(DE, qE.holding), qE.holding), this.publishState({
             showing: !0,
-            kind: yk.kind,
-            holding: yk.holding,
-            slotHasItem: yk.slotHasItem,
-            pressHints: null !== (rk = null === (Yk = yk.press) || void 0 === Yk ? void 0 : Yk.hints) && void 0 !== rk ? rk : null,
+            kind: qE.kind,
+            holding: qE.holding,
+            slotHasItem: qE.slotHasItem,
+            pressHints: null !== (uE = null === (OE = qE.press) || void 0 === OE ? void 0 : OE.hints) && void 0 !== uE ? uE : null,
             hasCategories: this.hasCategories,
-            hasList: !!this.focusTarget && JR(this.focusTarget),
-            openButtonCloses: Rj(),
+            hasList: !!this.focusTarget && gm(this.focusTarget),
+            openButtonCloses: mX(),
             steppingSlots: null === this.pointer,
-            quickMoveToHotbar: "slot" === yk.kind && !(null === (Qk = yk.actionElement) || void 0 === Qk || !Qk.closest(".CreativeItemSlots")),
+            quickMoveToHotbar: "slot" === qE.kind && !(null === (pE = qE.actionElement) || void 0 === pE || !pE.closest(".CreativeItemSlots")),
             dropStackHold: this.dropLatch.getHold(),
             hotbarPicking: null !== this.hotbarPick
           })
         }
-        focusWakePointer(kk) {
-          var Rk;
-          const jk = (0, Ek.c)();
-          if (!jk) return;
+        focusWakePointer(EE) {
+          var mE;
+          const XE = (0, LE.e)();
+          if (!XE) return;
           this.targets.revalidate();
-          const rk = this.getTargets().targets;
-          this.setFocus(null !== (Rk = IR(jk, rk)) && void 0 !== Rk ? Rk : kk ? DR(jk, rk, (kk => {
+          const uE = this.getTargets().targets;
+          this.setFocus(null !== (mE = om(XE, uE)) && void 0 !== mE ? mE : EE ? em(XE, uE, (EE => {
             let {
-              rect: Rk
-            } = kk;
-            const rk = Math.max(Rk.left - jk.x, 0, jk.x - (Rk.left + Rk.width)),
-              Yk = Math.max(Rk.top - jk.y, 0, jk.y - (Rk.top + Rk.height));
-            return Math.hypot(rk, Yk) <= Math.min(Rk.width, Rk.height) / 2
-          })) : null, !1), "cursor" === (0, Ck.j)().inventoryNavigation && (this.pointer = {
-            x: jk.x,
-            y: jk.y,
+              rect: mE
+            } = EE;
+            const uE = Math.max(mE.left - XE.x, 0, XE.x - (mE.left + mE.width)),
+              OE = Math.max(mE.top - XE.y, 0, XE.y - (mE.top + mE.height));
+            return Math.hypot(uE, OE) <= Math.min(mE.width, mE.height) / 2
+          })) : null, !1), "cursor" === (0, cE.i)().inventoryNavigation && (this.pointer = {
+            x: XE.x,
+            y: XE.y,
             speedRamp: 0
           })
         }
         rehoverRealPointer() {
-          const kk = this.lastRealPointer;
-          if (!kk || "keyboardMouse" !== ck.c.get("activeInputDevice")) return;
-          const Rk = document.elementFromPoint(kk.x, kk.y);
-          Rk && (0, Pk.n)(null, Rk, kk)
+          const EE = this.lastRealPointer;
+          if (!EE || "keyboardMouse" !== DE.e.get("activeInputDevice")) return;
+          const mE = document.elementFromPoint(EE.x, EE.y);
+          mE && (0, nE.t)(null, mE, EE)
         }
-        endInteraction(kk) {
+        endInteraction(EE) {
           this.wasShowing = !1, this.hotbarPick = null, this.releasePress(), this.dropLatch.reset(), this.scroller.reset();
-          for (const Rk of this.dpadTimers.values()) Rk.reset();
-          this.stickRepeat.reset(), this.pageUpTimer.reset(), this.pageDownTimer.reset(), this.hover.clear(kk), this.ring.hide(), this.releasePointer(), this.publishState(vR.d)
+          for (const mE of this.dpadTimers.values()) mE.reset();
+          this.stickRepeat.reset(), this.pageUpTimer.reset(), this.pageDownTimer.reset(), this.hover.clear(EE), this.ring.hide(), this.releasePointer(), this.publishState(xm.b)
         }
         getTargets() {
-          const kk = this.targets.get();
-          return this.hasCategories = kk.hasCategories, kk
+          const EE = this.targets.get();
+          return this.hasCategories = EE.hasCategories, EE
         }
         currentTarget() {
-          var kk;
-          return this.focused && null !== (kk = this.getTargets().byElement.get(this.focused)) && void 0 !== kk ? kk : null
+          var EE;
+          return this.focused && null !== (EE = this.getTargets().byElement.get(this.focused)) && void 0 !== EE ? EE : null
         }
         readFocusRect() {
-          const kk = this.focused;
-          if (null === kk || void 0 === kk || !kk.isConnected || !kk.closest(SR)) return null;
-          const Rk = kk.getBoundingClientRect();
-          return Rk.width > 0 && Rk.height > 0 ? {
-            left: Rk.left,
-            top: Rk.top,
-            width: Rk.width,
-            height: Rk.height
+          const EE = this.focused;
+          if (null === EE || void 0 === EE || !EE.isConnected || !EE.closest(ym)) return null;
+          const mE = EE.getBoundingClientRect();
+          return mE.width > 0 && mE.height > 0 ? {
+            left: mE.left,
+            top: mE.top,
+            width: mE.width,
+            height: mE.height
           } : null
         }
         ensureFocus() {
-          const kk = this.readFocusRect();
-          if (kk || this.pointer) return kk;
+          const EE = this.readFocusRect();
+          if (EE || this.pointer) return EE;
           const {
-            targets: Rk,
-            byElement: jk
+            targets: mE,
+            byElement: XE
           } = this.getTargets();
-          let rk = null,
-            Yk = !1;
-          if (this.lastRect) rk = DR(cR(this.lastRect), Rk);
+          let uE = null,
+            OE = !1;
+          if (this.lastRect) uE = em(Um(this.lastRect), mE);
           else {
-            var Qk, wk;
-            const kk = ((kk, Rk) => {
-                const jk = document.querySelector(".EntireInventoryWrapper [data-pad-inventory-start]");
-                return jk ? rj(kk.filter((kk => jk.contains(kk.element))), Rk) : null
-              })(Rk, (0, Ok.g)()),
-              Tk = Rk.find((kk => null !== kk.idx && kk.idx === this.reopenSlotIdx)),
-              ck = document.querySelector(gR);
-            Yk = null !== kk || void 0 !== Tk, rk = null !== (Qk = null !== (wk = null !== kk && void 0 !== kk ? kk : Tk) && void 0 !== wk ? wk : ck && jk.get(ck)) && void 0 !== Qk ? Qk : dR(Rk)
+            var pE, lE;
+            const EE = ((EE, mE) => {
+                const XE = document.querySelector(".EntireInventoryWrapper [data-pad-inventory-start]");
+                return XE ? uX(EE.filter((EE => XE.contains(EE.element))), mE) : null
+              })(mE, (0, dE.e)()),
+              UE = mE.find((EE => null !== EE.idx && EE.idx === this.reopenSlotIdx)),
+              DE = document.querySelector(rm);
+            OE = null !== EE || void 0 !== UE, uE = null !== (pE = null !== (lE = null !== EE && void 0 !== EE ? EE : UE) && void 0 !== lE ? lE : DE && XE.get(DE)) && void 0 !== pE ? pE : Jm(mE)
           }
-          return this.setFocus(rk, Yk), this.lastRect
+          return this.setFocus(uE, OE), this.lastRect
         }
-        setFocus(kk) {
-          let Rk = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-          kk && (this.focused = kk.element, this.focusTarget = kk, this.panelMemory.set(kk.panel, kk.element), Rk && kk.scrollContainer && ((kk, Rk) => {
-            const jk = kk.getBoundingClientRect(),
-              rk = Xk(Rk),
-              Yk = Rk.scrollTop;
-            return jk.top < rk.top ? Rk.scrollTop -= rk.top - jk.top : jk.bottom > rk.bottom && (Rk.scrollTop += jk.bottom - rk.bottom), Rk.scrollTop !== Yk
-          })(kk.element, kk.scrollContainer) && this.targets.invalidate(), this.lastRect = this.readFocusRect(), this.followFocusJump())
+        setFocus(EE) {
+          let mE = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+          EE && (this.focused = EE.element, this.focusTarget = EE, this.panelMemory.set(EE.panel, EE.element), mE && EE.scrollContainer && ((EE, mE) => {
+            const XE = EE.getBoundingClientRect(),
+              uE = fE(mE),
+              OE = mE.scrollTop;
+            return XE.top < uE.top ? mE.scrollTop -= uE.top - XE.top : XE.bottom > uE.bottom && (mE.scrollTop += XE.bottom - uE.bottom), mE.scrollTop !== OE
+          })(EE.element, EE.scrollContainer) && this.targets.invalidate(), this.lastRect = this.readFocusRect(), this.followFocusJump())
         }
         followFocusJump() {
           if (this.pointer)
-            if ("cursor" === (0, Ck.j)().inventoryNavigation) {
+            if ("cursor" === (0, cE.i)().inventoryNavigation) {
               if (this.lastRect) {
-                const kk = cR(this.lastRect);
+                const EE = Um(this.lastRect);
                 this.pointer = {
-                  x: kk.x,
-                  y: kk.y,
+                  x: EE.x,
+                  y: EE.y,
                   speedRamp: 0
                 }
               }
             } else this.releasePointer()
         }
         engagePointer() {
-          const kk = this.lastRect ? cR(this.lastRect) : {
+          const EE = this.lastRect ? Um(this.lastRect) : {
             x: window.innerWidth / 2,
             y: window.innerHeight / 2
           };
           this.pointer = {
-            x: kk.x,
-            y: kk.y,
+            x: EE.x,
+            y: EE.y,
             speedRamp: 0
           }
         }
         releasePointer() {
-          this.pointer = null, hk.hide()
+          this.pointer = null, YE.hide()
         }
         hoverAtPointer() {
-          var kk;
-          const Rk = IR(this.pointer, this.getTargets().targets);
-          this.focusTarget = Rk, (null === Rk || void 0 === Rk ? void 0 : Rk.element) !== this.focused && (this.focused = null !== (kk = null === Rk || void 0 === Rk ? void 0 : Rk.element) && void 0 !== kk ? kk : null, Rk && (this.panelMemory.set(Rk.panel, Rk.element), this.lastRect = this.readFocusRect()))
+          var EE;
+          const mE = om(this.pointer, this.getTargets().targets);
+          this.focusTarget = mE, (null === mE || void 0 === mE ? void 0 : mE.element) !== this.focused && (this.focused = null !== (EE = null === mE || void 0 === mE ? void 0 : mE.element) && void 0 !== EE ? EE : null, mE && (this.panelMemory.set(mE.panel, mE.element), this.lastRect = this.readFocusRect()))
         }
-        moveCursor(kk, Rk) {
-          const jk = this.focusTarget,
-            rk = jk && (0, Ck.j)().cursorMagnetism ? cR(bR(jk)) : null;
-          this.pointer = Sk(this.pointer, {
-            stick: kk.leftStick,
-            moveDeadzone: (0, Ck.j)().moveDeadzone,
-            dpad: Rk,
-            dtMs: kk.dtMs,
-            cursorSpeedPercent: (0, Ck.j)().cursorSpeed,
+        moveCursor(EE, mE) {
+          const XE = this.focusTarget,
+            uE = XE && (0, cE.i)().cursorMagnetism ? Um(Am(XE)) : null;
+          this.pointer = bE(this.pointer, {
+            stick: EE.leftStick,
+            moveDeadzone: (0, cE.i)().moveDeadzone,
+            dpad: mE,
+            dtMs: EE.dtMs,
+            cursorSpeedPercent: (0, cE.i)().cursorSpeed,
             viewport: {
               width: window.innerWidth,
               height: window.innerHeight
             },
             context: {
               overInteractive: !1,
-              magnetTarget: rk
+              magnetTarget: uE
             }
           })
         }
-        move(kk) {
+        move(EE) {
           this.targets.revalidate();
-          const Rk = this.currentTarget();
-          Rk && this.setFocus(LR(Rk, this.getTargets().targets, kk))
+          const mE = this.currentTarget();
+          mE && this.setFocus(Mm(mE, this.getTargets().targets, EE))
         }
-        step(kk) {
-          const Rk = this.pointer;
-          if (Rk && (this.releasePointer(), !this.focused)) return this.targets.revalidate(), void this.setFocus(((kk, Rk, jk) => {
-            var rk;
-            const Yk = {
+        step(EE) {
+          const mE = this.pointer;
+          if (mE && (this.releasePointer(), !this.focused)) return this.targets.revalidate(), void this.setFocus(((EE, mE, XE) => {
+            var uE;
+            const OE = {
               key: "",
               rect: {
-                left: kk.x,
-                top: kk.y,
+                left: EE.x,
+                top: EE.y,
                 width: 0,
                 height: 0
               },
@@ -1428,925 +1693,925 @@ export const modules = {
               visible: !0,
               clip: null
             };
-            return null !== (rk = LR(Yk, Rk, jk)) && void 0 !== rk ? rk : DR(kk, Rk)
-          })(Rk, this.getTargets().targets, kk));
-          this.move(kk)
+            return null !== (uE = Mm(OE, mE, XE)) && void 0 !== uE ? uE : em(EE, mE)
+          })(mE, this.getTargets().targets, EE));
+          this.move(EE)
         }
-        isNavButton(kk) {
-          return !OR.some((Rk => (0, Uk.k)(Rk) === kk)) && !(kk === (0, Uk.k)("inventory") && Rj())
+        isNavButton(EE) {
+          return !am.some((mE => (0, CE.g)(mE) === EE)) && !(EE === (0, CE.g)("inventory") && mX())
         }
-        handleNavigation(kk, Rk) {
-          const jk = (0, Ck.j)().inventoryNavigation,
-            rk = {
+        handleNavigation(EE, mE) {
+          const XE = (0, cE.i)().inventoryNavigation,
+            uE = {
               x: 0,
               y: 0
             };
-          let Yk = null;
-          for (const ck of Gk.v) {
-            const Qk = this.isNavButton(ck) && kk.isHeld(ck);
-            Qk && (rk.x += eR[ck].x, rk.y += eR[ck].y), this.dpadTimers.get(ck).update(Qk, Rk) && "cursor" !== jk && (Yk ??= ck)
+          let OE = null;
+          for (const DE of ME.u) {
+            const pE = this.isNavButton(DE) && EE.isHeld(DE);
+            pE && (uE.x += Zm[DE].x, uE.y += Zm[DE].y), this.dpadTimers.get(DE).update(pE, mE) && "cursor" !== XE && (OE ??= DE)
           }
-          const Qk = this.stickGate.update(kk.leftStick, (0, Ck.j)().moveDeadzone);
-          if (Yk && (this.step(Yk), this.stickGate.lock()), "slot" !== jk) {
-            const Rk = ((kk, Rk, jk, rk) => "hybrid" !== kk ? "cursor" === kk : !rk && (Rk || jk))(jk, null !== this.pointer, Qk, null !== Yk);
-            return Rk && !this.pointer && this.engagePointer(), void(this.pointer && this.moveCursor(kk, "cursor" === jk ? rk : {
+          const pE = this.stickGate.update(EE.leftStick, (0, cE.i)().moveDeadzone);
+          if (OE && (this.step(OE), this.stickGate.lock()), "slot" !== XE) {
+            const mE = ((EE, mE, XE, uE) => "hybrid" !== EE ? "cursor" === EE : !uE && (mE || XE))(XE, null !== this.pointer, pE, null !== OE);
+            return mE && !this.pointer && this.engagePointer(), void(this.pointer && this.moveCursor(EE, "cursor" === XE ? uE : {
               x: 0,
               y: 0
             }))
           }
-          const wk = (0, Gk.f)(kk.leftStick, (0, Ck.j)().moveDeadzone),
-            Tk = this.stickRepeat.update(Qk ? (0, Gk.cb)(wk) : null, Rk);
-          Tk && this.move(Tk)
+          const lE = (0, ME.g)(EE.leftStick, (0, cE.i)().moveDeadzone),
+            UE = this.stickRepeat.update(pE ? (0, ME._)(lE) : null, mE);
+          UE && this.move(UE)
         }
         applyCategoryPlace() {
-          const kk = this.placeAfterCategory;
-          if (!kk) return;
+          const EE = this.placeAfterCategory;
+          if (!EE) return;
           this.placeAfterCategory = null, this.targets.invalidate();
-          const Rk = DR(cR(kk.rect), this.getTargets().targets, (Rk => Rk.scrollGroup === kk.scrollGroup));
-          this.setFocus(Rk, !1)
+          const mE = em(Um(EE.rect), this.getTargets().targets, (mE => mE.scrollGroup === EE.scrollGroup));
+          this.setFocus(mE, !1)
         }
         applyFocusRequest() {
-          const kk = (0, Ok.r)();
-          kk && (this.targets.invalidate(), this.setFocus((0, Ok.d)(this.getTargets().targets, kk)))
+          const EE = (0, dE.s)();
+          EE && (this.targets.invalidate(), this.setFocus((0, dE.b)(this.getTargets().targets, EE)))
         }
-        handlePanels(kk) {
-          var Rk, jk, rk;
-          const Yk = kk.wasPressed((0, Uk.k)("inventoryPanelPrevious")),
-            Qk = kk.wasPressed((0, Uk.k)("inventoryPanelNext"));
-          if (!Yk && !Qk) return;
+        handlePanels(EE) {
+          var mE, XE, uE;
+          const OE = EE.wasPressed((0, CE.g)("inventoryPanelPrevious")),
+            pE = EE.wasPressed((0, CE.g)("inventoryPanelNext"));
+          if (!OE && !pE) return;
           const {
-            targets: wk
-          } = this.getTargets(), Tk = (ck = ((kk, Rk) => {
-            const jk = [];
-            for (const Yk of kk) Yk.visible && !jk.includes(Yk.panel) && jk.push(Yk.panel);
-            const rk = kk => {
-              const rk = Rk.indexOf(kk);
-              return -1 === rk ? Rk.length + jk.indexOf(kk) : rk
+            targets: lE
+          } = this.getTargets(), UE = (DE = ((EE, mE) => {
+            const XE = [];
+            for (const OE of EE) OE.visible && !XE.includes(OE.panel) && XE.push(OE.panel);
+            const uE = EE => {
+              const uE = mE.indexOf(EE);
+              return -1 === uE ? mE.length + XE.indexOf(EE) : uE
             };
-            return jk.sort(((kk, Rk) => rk(kk) - rk(Rk)))
-          })(wk, aR), yk = null !== (Rk = null === (jk = this.focusTarget) || void 0 === jk ? void 0 : jk.panel) && void 0 !== Rk ? Rk : null, Ak = Qk ? 1 : -1, 0 === ck.length ? null : ck[yR(null === yk ? -1 : ck.indexOf(yk), ck.length, Ak)]);
-          var ck, yk, Ak;
-          if (null === Tk) return;
-          const Ck = this.panelMemory.get(Tk),
-            Ek = wk.filter((kk => kk.panel === Tk)),
-            Gk = null !== (rk = Ek.find((kk => kk.element === Ck && kk.visible))) && void 0 !== rk ? rk : rj(Ek, (0, Ok.g)());
-          this.setFocus(Gk)
+            return XE.sort(((EE, mE) => uE(EE) - uE(mE)))
+          })(lE, jm), qE = null !== (mE = null === (XE = this.focusTarget) || void 0 === XE ? void 0 : XE.panel) && void 0 !== mE ? mE : null, IE = pE ? 1 : -1, 0 === DE.length ? null : DE[Dm(null === qE ? -1 : DE.indexOf(qE), DE.length, IE)]);
+          var DE, qE, IE;
+          if (null === UE) return;
+          const cE = this.panelMemory.get(UE),
+            LE = lE.filter((EE => EE.panel === UE)),
+            ME = null !== (uE = LE.find((EE => EE.element === cE && EE.visible))) && void 0 !== uE ? uE : uX(LE, (0, dE.e)());
+          this.setFocus(ME)
         }
-        handlePaging(kk, Rk) {
-          const jk = (0, Uk.k)("menuPageUp"),
-            rk = (0, Uk.k)("menuPageDown"),
-            Yk = this.pageUpTimer.update(kk.isHeld(jk), Rk),
-            Qk = this.pageDownTimer.update(kk.isHeld(rk), Rk);
-          if (!Yk && !Qk) return;
-          const wk = Qk ? 1 : -1;
-          if (!kk.wasPressed(Qk ? rk : jk) && this.hasCategories) return;
-          if ((kk => {
-              const Rk = Array.from(document.querySelectorAll(".EntireInventoryWrapper .CreativeCategoryTab"));
-              if (0 === Rk.length) return !1;
-              const jk = Rk.findIndex((kk => kk.classList.contains("Selected"))),
-                rk = Rk[yR(jk, Rk.length, kk)];
-              return (0, Pk.k)(rk, (0, Pk.A)(rk)), !0
-            })(wk)) {
-            var Tk, ck;
+        handlePaging(EE, mE) {
+          const XE = (0, CE.g)("menuPageUp"),
+            uE = (0, CE.g)("menuPageDown"),
+            OE = this.pageUpTimer.update(EE.isHeld(XE), mE),
+            pE = this.pageDownTimer.update(EE.isHeld(uE), mE);
+          if (!OE && !pE) return;
+          const lE = pE ? 1 : -1;
+          if (!EE.wasPressed(pE ? uE : XE) && this.hasCategories) return;
+          if ((EE => {
+              const mE = Array.from(document.querySelectorAll(".EntireInventoryWrapper .CreativeCategoryTab"));
+              if (0 === mE.length) return !1;
+              const XE = mE.findIndex((EE => EE.classList.contains("Selected"))),
+                uE = mE[Dm(XE, mE.length, EE)];
+              return (0, nE.p)(uE, (0, nE.D)(uE)), !0
+            })(lE)) {
+            var UE, DE;
             this.targets.invalidate();
-            const kk = null !== (Tk = null === (ck = this.focusTarget) || void 0 === ck ? void 0 : ck.scrollGroup) && void 0 !== Tk ? Tk : null,
-              Rk = this.readFocusRect();
-            return void(this.placeAfterCategory = null !== kk && Rk && !this.pointer ? {
-              rect: Rk,
-              scrollGroup: kk
+            const EE = null !== (UE = null === (DE = this.focusTarget) || void 0 === DE ? void 0 : DE.scrollGroup) && void 0 !== UE ? UE : null,
+              mE = this.readFocusRect();
+            return void(this.placeAfterCategory = null !== EE && mE && !this.pointer ? {
+              rect: mE,
+              scrollGroup: EE
             } : null)
           }
           const {
-            targets: yk
-          } = this.getTargets(), Ak = this.currentTarget(), Ck = Ak && JR(Ak) ? Ak : yk.find((kk => JR(kk) && kk.visible));
-          if (!Ck) return;
-          const Ek = ((kk, Rk, jk, rk) => {
-            if (null === kk.scrollGroup) return null;
-            const Yk = cR(kk.rect),
-              Qk = Yk.x,
-              wk = Yk.y + ("Down" === jk ? rk : -rk);
-            let Tk = null,
-              ck = 1 / 0;
-            for (const yk of Rk) {
-              if (yk.scrollGroup !== kk.scrollGroup || yk.key === kk.key) continue;
-              const Rk = cR(yk.rect);
-              if ("Down" === jk ? Rk.y <= Yk.y : Rk.y >= Yk.y) continue;
-              const rk = Math.hypot(Rk.x - Qk, Rk.y - wk);
-              rk < ck && (Tk = yk, ck = rk)
+            targets: qE
+          } = this.getTargets(), IE = this.currentTarget(), cE = IE && gm(IE) ? IE : qE.find((EE => gm(EE) && EE.visible));
+          if (!cE) return;
+          const LE = ((EE, mE, XE, uE) => {
+            if (null === EE.scrollGroup) return null;
+            const OE = Um(EE.rect),
+              pE = OE.x,
+              lE = OE.y + ("Down" === XE ? uE : -uE);
+            let UE = null,
+              DE = 1 / 0;
+            for (const qE of mE) {
+              if (qE.scrollGroup !== EE.scrollGroup || qE.key === EE.key) continue;
+              const mE = Um(qE.rect);
+              if ("Down" === XE ? mE.y <= OE.y : mE.y >= OE.y) continue;
+              const uE = Math.hypot(mE.x - pE, mE.y - lE);
+              uE < DE && (UE = qE, DE = uE)
             }
-            return Tk
-          })(Ck, yk, wk > 0 ? "Down" : "Up", Ck.scrollContainer.clientHeight);
-          this.setFocus(null !== Ek && void 0 !== Ek ? Ek : Ck)
+            return UE
+          })(cE, qE, lE > 0 ? "Down" : "Up", cE.scrollContainer.clientHeight);
+          this.setFocus(null !== LE && void 0 !== LE ? LE : cE)
         }
-        handleScroll(kk) {
-          var Rk, jk, rk, Yk, Qk, wk;
-          if (!this.scroller.isScrolling(kk.rightStick)) return void this.scroller.reset();
+        handleScroll(EE) {
+          var mE, XE, uE, OE, pE, lE;
+          if (!this.scroller.isScrolling(EE.rightStick)) return void this.scroller.reset();
           const {
-            targets: Tk
-          } = this.getTargets(), ck = this.pointer, yk = !ck && this.focusTarget && JR(this.focusTarget) ? this.focusTarget.scrollContainer : null, Uk = ck && (null === (Rk = Tk.find((kk => kk.clip && BR(kk.clip, ck)))) || void 0 === Rk ? void 0 : Rk.scrollContainer), Ak = null !== (jk = null !== (rk = null !== (Yk = this.scroller.current()) && void 0 !== Yk ? Yk : Uk) && void 0 !== rk ? rk : yk) && void 0 !== jk ? jk : null === (Qk = Tk.find(JR)) || void 0 === Qk ? void 0 : Qk.scrollContainer;
-          if (!Ak || !this.scroller.step(Ak, kk.rightStick, kk.dtMs)) return;
-          this.targets.scrolled(Ak);
-          const Ck = ck || (null === (wk = this.focusTarget) || void 0 === wk ? void 0 : wk.scrollContainer) !== Ak ? null : this.readFocusRect();
-          if (!Ck) return;
-          const Ek = Xk(Ak),
-            Gk = cR(Ck);
-          if (Gk.y < Ek.top || Gk.y > Ek.bottom) {
-            const kk = this.focusTarget.scrollGroup,
-              Rk = DR(Gk, this.getTargets().targets, (Rk => Rk.scrollGroup === kk));
-            this.setFocus(Rk, !1)
+            targets: UE
+          } = this.getTargets(), DE = this.pointer, qE = !DE && this.focusTarget && gm(this.focusTarget) ? this.focusTarget.scrollContainer : null, CE = DE && (null === (mE = UE.find((EE => EE.clip && Pm(EE.clip, DE)))) || void 0 === mE ? void 0 : mE.scrollContainer), IE = null !== (XE = null !== (uE = null !== (OE = this.scroller.current()) && void 0 !== OE ? OE : CE) && void 0 !== uE ? uE : qE) && void 0 !== XE ? XE : null === (pE = UE.find(gm)) || void 0 === pE ? void 0 : pE.scrollContainer;
+          if (!IE || !this.scroller.step(IE, EE.rightStick, EE.dtMs)) return;
+          this.targets.scrolled(IE);
+          const cE = DE || (null === (lE = this.focusTarget) || void 0 === lE ? void 0 : lE.scrollContainer) !== IE ? null : this.readFocusRect();
+          if (!cE) return;
+          const LE = fE(IE),
+            ME = Um(cE);
+          if (ME.y < LE.top || ME.y > LE.bottom) {
+            const EE = this.focusTarget.scrollGroup,
+              mE = em(ME, this.getTargets().targets, (mE => mE.scrollGroup === EE));
+            this.setFocus(mE, !1)
           }
         }
-        focusContext(kk) {
+        focusContext(EE) {
           const {
-            kind: Rk,
-            idx: jk
-          } = this.focused ? ZR(this.focused) : {
+            kind: mE,
+            idx: XE
+          } = this.focused ? sm(this.focused) : {
             kind: null,
             idx: null
-          }, rk = this.focused ? FR(this.focused) : null, Yk = rk ? (0, mR.e)(rk) : null;
+          }, uE = this.focused ? Sm(this.focused) : null, OE = uE ? (0, Ym.e)(uE) : null;
           return {
-            kind: Rk,
-            idx: jk,
-            actionElement: rk,
-            press: Yk,
-            hasPress: null !== Yk,
-            hasBack: !(null === Yk || void 0 === Yk || !Yk.back),
-            holding: kk.isHolding(),
-            slotHasItem: null !== jk && kk.hasItemAt(jk)
+            kind: mE,
+            idx: XE,
+            actionElement: uE,
+            press: OE,
+            hasPress: null !== OE,
+            hasBack: !(null === OE || void 0 === OE || !OE.back),
+            holding: EE.isHolding(),
+            slotHasItem: null !== XE && EE.hasItemAt(XE)
           }
         }
-        handleButtons(kk, Rk, jk) {
-          var rk, Yk;
-          if (!this.activePress || kk.isHeld(this.activePress.button) && (rk = this.activePress.target, Yk = this.focused, null !== rk.recipe ? HR(Yk).recipe === rk.recipe : Yk === rk.element) || this.releasePress(), this.scrollStickClick.update(kk.rightStick, Rk), !this.handleHotbarPick(kk, jk)) {
-            for (const [rk, Yk] of WR) {
-              const Qk = (0, Uk.k)(Yk);
-              if (!kk.wasPressed(Qk) || "openButton" === rk && !Rj()) continue;
-              if ("RS" === Qk && !this.scrollStickClick.allowsClick(Rk)) continue;
-              const wk = this.focusContext(jk),
-                Tk = ek(rk, wk);
-              Tk && this.runIntent(Tk, wk, Qk, jk)
+        handleButtons(EE, mE, XE) {
+          var uE, OE;
+          if (!this.activePress || EE.isHeld(this.activePress.button) && (uE = this.activePress.target, OE = this.focused, null !== uE.recipe ? im(OE).recipe === uE.recipe : OE === uE.element) || this.releasePress(), this.scrollStickClick.update(EE.rightStick, mE), !this.handleHotbarPick(EE, XE)) {
+            for (const [uE, OE] of dm) {
+              const pE = (0, CE.g)(OE);
+              if (!EE.wasPressed(pE) || "openButton" === uE && !mX()) continue;
+              if ("RS" === pE && !this.scrollStickClick.allowsClick(mE)) continue;
+              const lE = this.focusContext(XE),
+                UE = rE(uE, lE);
+              UE && this.runIntent(UE, lE, pE, XE)
             }
-            this.handleDrop(kk, Rk, jk)
+            this.handleDrop(EE, mE, XE)
           }
         }
-        handleHotbarPick(kk, Rk) {
-          const jk = this.hotbarPick;
-          if (!jk) return !1;
-          const rk = kk.wasPressed((0, Uk.k)("inventoryPrimary")) || kk.wasPressed((0, Uk.k)("inventoryHotbarSwap"));
-          if (!rk && !kk.wasPressed((0, Uk.k)("inventoryClose")) && !Rk.isHolding()) return !(kk.wasPressed((0, Uk.k)("inventory")) && Rj());
-          const Yk = this.focusTarget;
-          rk && "hotbar" === (null === Yk || void 0 === Yk ? void 0 : Yk.panel) && null !== Yk.idx && Yk.idx !== jk.idx && (Rk.swapWithHotbar(Yk.idx, jk.idx), this.afterAction()), this.hotbarPick = null;
-          const Qk = jk.element.isConnected ? this.getTargets().byElement.get(jk.element) : void 0;
-          return Qk && this.setFocus(Qk), !0
+        handleHotbarPick(EE, mE) {
+          const XE = this.hotbarPick;
+          if (!XE) return !1;
+          const uE = EE.wasPressed((0, CE.g)("inventoryPrimary")) || EE.wasPressed((0, CE.g)("inventoryHotbarSwap"));
+          if (!uE && !EE.wasPressed((0, CE.g)("inventoryClose")) && !mE.isHolding()) return !(EE.wasPressed((0, CE.g)("inventory")) && mX());
+          const OE = this.focusTarget;
+          uE && "hotbar" === (null === OE || void 0 === OE ? void 0 : OE.panel) && null !== OE.idx && OE.idx !== XE.idx && (mE.swapWithHotbar(OE.idx, XE.idx), this.afterAction()), this.hotbarPick = null;
+          const pE = XE.element.isConnected ? this.getTargets().byElement.get(XE.element) : void 0;
+          return pE && this.setFocus(pE), !0
         }
-        startHotbarPick(kk) {
-          var Rk;
+        startHotbarPick(EE) {
+          var mE;
           const {
-            targets: jk,
-            byElement: rk
-          } = this.getTargets(), Yk = document.querySelector(gR), Qk = null !== (Rk = Yk && rk.get(Yk)) && void 0 !== Rk ? Rk : jk.find((kk => "hotbar" === kk.panel));
-          Qk && this.focused && (this.hotbarPick = {
-            idx: kk,
+            targets: XE,
+            byElement: uE
+          } = this.getTargets(), OE = document.querySelector(rm), pE = null !== (mE = OE && uE.get(OE)) && void 0 !== mE ? mE : XE.find((EE => "hotbar" === EE.panel));
+          pE && this.focused && (this.hotbarPick = {
+            idx: EE,
             element: this.focused
-          }, this.setFocus(Qk))
+          }, this.setFocus(pE))
         }
         focusKey() {
-          return this.focused ? rR(this.focused) : null
+          return this.focused ? Xm(this.focused) : null
         }
-        handleDrop(kk, Rk, jk) {
-          const rk = (0, Uk.k)("inventoryDrop");
-          if (kk.wasPressed(rk)) {
-            const kk = (Yk = this.focusContext(jk)).holding ? {
+        handleDrop(EE, mE, XE) {
+          const uE = (0, CE.g)("inventoryDrop");
+          if (EE.wasPressed(uE)) {
+            const EE = (OE = this.focusContext(XE)).holding ? {
               kind: "held"
-            } : "slot" === Yk.kind && Yk.slotHasItem && null !== Yk.idx ? {
+            } : "slot" === OE.kind && OE.slotHasItem && null !== OE.idx ? {
               kind: "slot",
-              idx: Yk.idx
+              idx: OE.idx
             } : null;
-            return void(kk && (this.dropFrom(kk, !1, jk), this.dropLatch.press(kk, this.focusKey(), Rk, Dk.b[(0, Ck.j)().tapHoldTime].dropStackMs), this.afterAction()))
+            return void(EE && (this.dropFrom(EE, !1, XE), this.dropLatch.press(EE, this.focusKey(), mE, AE.b[(0, cE.i)().tapHoldTime].dropStackMs), this.afterAction()))
           }
-          var Yk;
-          const Qk = this.dropLatch.update(kk.isHeld(rk), this.focusKey(), Rk);
-          Qk && ((kk, Rk, jk) => "held" === kk.kind ? Rk : !Rk && jk(kk.idx))(Qk, jk.isHolding(), jk.hasItemAt) && (this.dropFrom(Qk, !0, jk), this.afterAction())
+          var OE;
+          const pE = this.dropLatch.update(EE.isHeld(uE), this.focusKey(), mE);
+          pE && ((EE, mE, XE) => "held" === EE.kind ? mE : !mE && XE(EE.idx))(pE, XE.isHolding(), XE.hasItemAt) && (this.dropFrom(pE, !0, XE), this.afterAction())
         }
-        dropFrom(kk, Rk, jk) {
-          "held" === kk.kind ? jk.dropHeld(Rk, this.slotPoint()) : jk.dropSlot(kk.idx, Rk)
+        dropFrom(EE, mE, XE) {
+          "held" === EE.kind ? XE.dropHeld(mE, this.slotPoint()) : XE.dropSlot(EE.idx, mE)
         }
         slotPoint() {
           return this.pointer ? {
             clientX: this.pointer.x,
             clientY: this.pointer.y
-          } : this.lastRect ? (kk => {
-            const Rk = cR(kk);
+          } : this.lastRect ? (EE => {
+            const mE = Um(EE);
             return {
-              clientX: Rk.x,
-              clientY: Rk.y
+              clientX: mE.x,
+              clientY: mE.y
             }
           })(this.lastRect) : {
             clientX: 0,
             clientY: 0
           }
         }
-        runIntent(kk, Rk, jk, rk) {
-          const Yk = Rk.idx,
-            Qk = Rk.actionElement;
-          switch (Qk && jj.has(kk) && (0, bk.s)(Qk), kk) {
+        runIntent(EE, mE, XE, uE) {
+          const OE = mE.idx,
+            pE = mE.actionElement;
+          switch (pE && XX.has(EE) && (0, PE.x)(pE), EE) {
             case "slotPrimary":
-              rk.primary(Yk, this.slotPoint());
+              uE.primary(OE, this.slotPoint());
               break;
             case "slotSecondary":
-              rk.secondary(Yk, this.slotPoint());
+              uE.secondary(OE, this.slotPoint());
               break;
             case "slotQuickMove":
-              rk.quickMove(Yk, this.slotPoint());
+              uE.quickMove(OE, this.slotPoint());
               break;
             case "hotbarPick":
-              this.startHotbarPick(Yk);
+              this.startHotbarPick(OE);
               break;
             case "pressPrimary":
             case "pressSecondary":
-              this.startPress(Rk.press, "pressPrimary" === kk ? "primary" : "secondary", jk);
+              this.startPress(mE.press, "pressPrimary" === EE ? "primary" : "secondary", XE);
               break;
             case "click":
-              (0, Pk.k)(Qk, (0, Pk.A)(Qk));
+              (0, nE.p)(pE, (0, nE.D)(pE));
               break;
             case "openKeyboard":
-              (0, Pk.Q)(Qk) && (0, Pk.M)(Qk);
+              (0, nE.R)(pE) && (0, nE.P)(pE);
               break;
             case "pressBack":
-              Rk.press.back();
+              mE.press.back();
               break;
             case "cancel":
-              rk.cancel();
+              uE.cancel();
               break;
             case "close":
-              return this.releasePress(), void rk.close()
+              return this.releasePress(), void uE.close()
           }
           this.afterAction()
         }
-        startPress(kk, Rk, jk) {
-          this.releasePress(), kk.press(Rk) && (this.activePress = {
-            handlers: kk,
-            button: jk,
-            target: HR(this.focused)
+        startPress(EE, mE, XE) {
+          this.releasePress(), EE.press(mE) && (this.activePress = {
+            handlers: EE,
+            button: XE,
+            target: im(this.focused)
           })
         }
         releasePress() {
-          var kk, Rk, jk;
-          null === (kk = this.activePress) || void 0 === kk || null === (Rk = (jk = kk.handlers).release) || void 0 === Rk || Rk.call(jk), this.activePress = null
+          var EE, mE, XE;
+          null === (EE = this.activePress) || void 0 === EE || null === (mE = (XE = EE.handlers).release) || void 0 === mE || mE.call(XE), this.activePress = null
         }
         afterAction() {
           this.targets.invalidate(), this.hover.invalidate()
         }
-        publishState(kk) {
-          ((kk, Rk) => {
-            var jk, rk, Yk, Qk, wk, Tk;
-            return kk.showing === Rk.showing && kk.kind === Rk.kind && kk.holding === Rk.holding && kk.slotHasItem === Rk.slotHasItem && (null === (jk = kk.pressHints) || void 0 === jk ? void 0 : jk.primary) === (null === (rk = Rk.pressHints) || void 0 === rk ? void 0 : rk.primary) && (null === (Yk = kk.pressHints) || void 0 === Yk ? void 0 : Yk.secondary) === (null === (Qk = Rk.pressHints) || void 0 === Qk ? void 0 : Qk.secondary) && (null === (wk = kk.pressHints) || void 0 === wk ? void 0 : wk.back) === (null === (Tk = Rk.pressHints) || void 0 === Tk ? void 0 : Tk.back) && kk.hasCategories === Rk.hasCategories && kk.hasList === Rk.hasList && kk.openButtonCloses === Rk.openButtonCloses && kk.steppingSlots === Rk.steppingSlots && kk.hotbarPicking === Rk.hotbarPicking && kk.quickMoveToHotbar === Rk.quickMoveToHotbar && kk.dropStackHold === Rk.dropStackHold
-          })(kk, this.state) || (this.state = kk, yk.l.EA(vR.g, kk))
+        publishState(EE) {
+          ((EE, mE) => {
+            var XE, uE, OE, pE, lE, UE;
+            return EE.showing === mE.showing && EE.kind === mE.kind && EE.holding === mE.holding && EE.slotHasItem === mE.slotHasItem && (null === (XE = EE.pressHints) || void 0 === XE ? void 0 : XE.primary) === (null === (uE = mE.pressHints) || void 0 === uE ? void 0 : uE.primary) && (null === (OE = EE.pressHints) || void 0 === OE ? void 0 : OE.secondary) === (null === (pE = mE.pressHints) || void 0 === pE ? void 0 : pE.secondary) && (null === (lE = EE.pressHints) || void 0 === lE ? void 0 : lE.back) === (null === (UE = mE.pressHints) || void 0 === UE ? void 0 : UE.back) && EE.hasCategories === mE.hasCategories && EE.hasList === mE.hasList && EE.openButtonCloses === mE.openButtonCloses && EE.steppingSlots === mE.steppingSlots && EE.hotbarPicking === mE.hotbarPicking && EE.quickMoveToHotbar === mE.quickMoveToHotbar && EE.dropStackHold === mE.dropStackHold
+          })(EE, this.state) || (this.state = EE, qE.n.DI(xm.c, EE))
         }
       },
-      wj = ["pointermove", "pointerover", "pointerout", "mouseover", "mouseout"];
-    var Tj = jk(12547),
-      cj = jk(460),
-      yj = jk(2194),
-      Uj = jk(1386),
-      Aj = jk(1397),
-      Cj = jk(2633),
-      Ej = jk(12554),
-      Gj = jk(4343),
-      Lj = jk(11985);
-    const Dj = "[data-pad-secondary]",
-      bj = kk => kk instanceof HTMLElement && (0, Mk.v)(kk) && !(0, Mk.D)(kk),
-      Bj = kk => {
-        const Rk = kk.querySelector(Dj);
-        if (Rk && bj(Rk)) return Rk;
-        for (const Yk of null !== (jk = null === (rk = kk.parentElement) || void 0 === rk ? void 0 : rk.children) && void 0 !== jk ? jk : []) {
-          var jk, rk;
-          if (Yk !== kk && Yk.matches(Dj) && bj(Yk)) return Yk
+      lX = ["pointermove", "pointerover", "pointerout", "mouseover", "mouseout"];
+    var UX = XE(12513),
+      DX = XE(452),
+      qX = XE(2200),
+      CX = XE(1394),
+      IX = XE(1401),
+      cX = XE(2656),
+      LX = XE(4300),
+      MX = XE(4274),
+      eX = XE(12004);
+    const AX = "[data-pad-secondary]",
+      PX = EE => EE instanceof HTMLElement && (0, aE.p)(EE) && !(0, aE.t)(EE),
+      oX = EE => {
+        const mE = EE.querySelector(AX);
+        if (mE && PX(mE)) return mE;
+        for (const OE of null !== (XE = null === (uE = EE.parentElement) || void 0 === uE ? void 0 : uE.children) && void 0 !== XE ? XE : []) {
+          var XE, uE;
+          if (OE !== EE && OE.matches(AX) && PX(OE)) return OE
         }
         return null
       },
-      Ij = (kk, Rk, jk, rk) => Math.max(0, Math.max(kk, jk) - Math.min(Rk, rk)),
-      dj = (kk, Rk, jk, rk) => Math.max(0, Math.min(Rk, rk) - Math.max(kk, jk)),
-      lj = (kk, Rk, jk) => {
-        const rk = (kk.left + kk.right) / 2,
-          Yk = (kk.top + kk.bottom) / 2,
-          Qk = (Rk.left + Rk.right) / 2,
-          wk = (Rk.top + Rk.bottom) / 2;
-        if ("Left" === jk || "Right" === jk) {
-          const Tk = "Right" === jk ? 1 : -1;
+      JX = (EE, mE, XE, uE) => Math.max(0, Math.max(EE, XE) - Math.min(mE, uE)),
+      TX = (EE, mE, XE, uE) => Math.max(0, Math.min(mE, uE) - Math.max(EE, XE)),
+      yX = (EE, mE, XE) => {
+        const uE = (EE.left + EE.right) / 2,
+          OE = (EE.top + EE.bottom) / 2,
+          pE = (mE.left + mE.right) / 2,
+          lE = (mE.top + mE.bottom) / 2;
+        if ("Left" === XE || "Right" === XE) {
+          const UE = "Right" === XE ? 1 : -1;
           return {
-            forwardGap: "Right" === jk ? Rk.left - kk.right : kk.left - Rk.right,
-            centreForward: (Qk - rk) * Tk,
-            sidewaysGap: Ij(kk.top, kk.bottom, Rk.top, Rk.bottom),
-            sidewaysOverlap: dj(kk.top, kk.bottom, Rk.top, Rk.bottom),
-            centreSideways: Math.abs(wk - Yk),
-            startSideways: Math.abs(Rk.top - kk.top),
-            fromSidewaysSize: kk.bottom - kk.top,
-            toSidewaysSize: Rk.bottom - Rk.top,
-            toLength: Rk.right - Rk.left
+            forwardGap: "Right" === XE ? mE.left - EE.right : EE.left - mE.right,
+            centreForward: (pE - uE) * UE,
+            sidewaysGap: JX(EE.top, EE.bottom, mE.top, mE.bottom),
+            sidewaysOverlap: TX(EE.top, EE.bottom, mE.top, mE.bottom),
+            centreSideways: Math.abs(lE - OE),
+            startSideways: Math.abs(mE.top - EE.top),
+            fromSidewaysSize: EE.bottom - EE.top,
+            toSidewaysSize: mE.bottom - mE.top,
+            toLength: mE.right - mE.left
           }
         }
-        const Tk = "Down" === jk ? 1 : -1;
+        const UE = "Down" === XE ? 1 : -1;
         return {
-          forwardGap: "Down" === jk ? Rk.top - kk.bottom : kk.top - Rk.bottom,
-          centreForward: (wk - Yk) * Tk,
-          sidewaysGap: Ij(kk.left, kk.right, Rk.left, Rk.right),
-          sidewaysOverlap: dj(kk.left, kk.right, Rk.left, Rk.right),
-          centreSideways: Math.abs(Qk - rk),
-          startSideways: Math.abs(Rk.left - kk.left),
-          fromSidewaysSize: kk.right - kk.left,
-          toSidewaysSize: Rk.right - Rk.left,
-          toLength: Rk.bottom - Rk.top
+          forwardGap: "Down" === XE ? mE.top - EE.bottom : EE.top - mE.bottom,
+          centreForward: (lE - OE) * UE,
+          sidewaysGap: JX(EE.left, EE.right, mE.left, mE.right),
+          sidewaysOverlap: TX(EE.left, EE.right, mE.left, mE.right),
+          centreSideways: Math.abs(pE - uE),
+          startSideways: Math.abs(mE.left - EE.left),
+          fromSidewaysSize: EE.right - EE.left,
+          toSidewaysSize: mE.right - mE.left,
+          toLength: mE.bottom - mE.top
         }
       },
-      Sj = kk => kk.centreForward > .5 && kk.forwardGap >= -kk.toLength / 2,
-      qj = kk => {
-        const Rk = kk.sidewaysOverlap > 0 ? 0 : 2 * kk.fromSidewaysSize,
-          jk = kk.fromSidewaysSize > 1.5 * kk.toSidewaysSize ? kk.startSideways : kk.centreSideways;
-        return Math.max(0, kk.forwardGap) + 3 * kk.sidewaysGap + Rk + .1 * jk
+      bX = EE => EE.centreForward > .5 && EE.forwardGap >= -EE.toLength / 2,
+      HX = EE => {
+        const mE = EE.sidewaysOverlap > 0 ? 0 : 2 * EE.fromSidewaysSize,
+          XE = EE.fromSidewaysSize > 1.5 * EE.toSidewaysSize ? EE.startSideways : EE.centreSideways;
+        return Math.max(0, EE.forwardGap) + 3 * EE.sidewaysGap + mE + .1 * XE
       },
-      nj = (kk, Rk) => dj(kk.top, kk.bottom, Rk.top, Rk.bottom) > 0 || Rk.bottom - Rk.top > Rk.right - Rk.left,
-      Kj = (kk, Rk, jk, rk, Yk, Qk) => {
-        const wk = Yk ? pj(kk, Rk, jk, Yk) : new Set,
-          Tk = Fj(kk, Rk, jk, wk);
-        return Tk < 0 && wk.size > 0 && Qk ? aj(kk, Rk, jk, Qk) : rk && Tk >= 0 ? zj(kk, Rk, jk, rk, Tk, wk) : Tk
+      hX = (EE, mE) => TX(EE.top, EE.bottom, mE.top, mE.bottom) > 0 || mE.bottom - mE.top > mE.right - mE.left,
+      jX = (EE, mE, XE, uE, OE, pE) => {
+        const lE = OE ? QX(EE, mE, XE, OE) : new Set,
+          UE = iX(EE, mE, XE, lE);
+        return UE < 0 && lE.size > 0 && pE ? zX(EE, mE, XE, pE) : uE && UE >= 0 ? SX(EE, mE, XE, uE, UE, lE) : UE
       },
-      aj = (kk, Rk, jk, rk) => {
-        const Yk = new Set,
-          Qk = Fj(kk, Rk, "Up", Yk) >= 0,
-          wk = Fj(kk, Rk, "Down", Yk) >= 0,
-          Tk = new Set;
-        return Rk.forEach(((Rk, jk) => {
-          const Yk = Rk.top + Rk.bottom < kk.top + kk.bottom;
-          rk[jk] && !(Yk ? Qk : wk) || Tk.add(jk)
-        })), Fj(kk, Rk, jk, Tk)
+      zX = (EE, mE, XE, uE) => {
+        const OE = new Set,
+          pE = iX(EE, mE, "Up", OE) >= 0,
+          lE = iX(EE, mE, "Down", OE) >= 0,
+          UE = new Set;
+        return mE.forEach(((mE, XE) => {
+          const OE = mE.top + mE.bottom < EE.top + EE.bottom;
+          uE[XE] && !(OE ? pE : lE) || UE.add(XE)
+        })), iX(EE, mE, XE, UE)
       },
-      pj = (kk, Rk, jk, rk) => {
-        const Yk = new Set;
-        return "Left" !== jk && "Right" !== jk || Rk.forEach(((Rk, jk) => {
-          rk[jk] && dj(kk.top, kk.bottom, Rk.top, Rk.bottom) <= 0 && Yk.add(jk)
-        })), Yk
+      QX = (EE, mE, XE, uE) => {
+        const OE = new Set;
+        return "Left" !== XE && "Right" !== XE || mE.forEach(((mE, XE) => {
+          uE[XE] && TX(EE.top, EE.bottom, mE.top, mE.bottom) <= 0 && OE.add(XE)
+        })), OE
       },
-      zj = (kk, Rk, jk, rk, Yk, Qk) => {
-        const wk = lj(kk, Rk[Yk], jk).forwardGap;
-        let Tk = Yk,
-          ck = rk[Yk],
-          yk = 1 / 0;
-        return Rk.forEach(((Rk, Uk) => {
-          const Ak = rk[Uk];
-          if (Qk.has(Uk) || Ak < ck || Ak === ck && Tk === Yk) return;
-          const Ck = lj(kk, Rk, jk);
-          if (!Sj(Ck) || Ck.forwardGap < 0 || Ck.forwardGap >= wk) return;
-          const Ek = qj(Ck);
-          (Ak > ck || Ek < yk) && (Tk = Uk, ck = Ak, yk = Ek)
-        })), Tk
+      SX = (EE, mE, XE, uE, OE, pE) => {
+        const lE = yX(EE, mE[OE], XE).forwardGap;
+        let UE = OE,
+          DE = uE[OE],
+          qE = 1 / 0;
+        return mE.forEach(((mE, CE) => {
+          const IE = uE[CE];
+          if (pE.has(CE) || IE < DE || IE === DE && UE === OE) return;
+          const cE = yX(EE, mE, XE);
+          if (!bX(cE) || cE.forwardGap < 0 || cE.forwardGap >= lE) return;
+          const LE = HX(cE);
+          (IE > DE || LE < qE) && (UE = CE, DE = IE, qE = LE)
+        })), UE
       },
-      Fj = (kk, Rk, jk, rk) => {
-        let Yk = -1,
-          Qk = 1 / 0;
-        if (Rk.forEach(((Rk, wk) => {
-            const Tk = ((kk, Rk, jk) => {
-              const rk = lj(kk, Rk, jk);
-              if (!Sj(rk)) return null;
-              const Yk = Math.max(0, rk.forwardGap);
-              return rk.sidewaysOverlap <= 0 && rk.sidewaysGap > 2 * (Yk + 1) ? null : qj(rk)
-            })(kk, Rk, jk);
-            null !== Tk && Tk < Qk && !rk.has(wk) && (Qk = Tk, Yk = wk)
-          })), Yk < 0) return -1;
-        const wk = Rk[Yk],
-          Tk = lj(kk, wk, jk).forwardGap;
-        let ck = Tk,
-          yk = Yk;
-        return Rk.forEach(((Rk, Qk) => {
-          if (Qk === Yk || rk.has(Qk) || !((kk, Rk, jk) => {
-              const rk = "Left" === jk || "Right" === jk,
-                Yk = rk ? dj(kk.top, kk.bottom, Rk.top, Rk.bottom) : dj(kk.left, kk.right, Rk.left, Rk.right),
-                Qk = rk ? Math.min(kk.bottom - kk.top, Rk.bottom - Rk.top) : Math.min(kk.right - kk.left, Rk.right - Rk.left);
-              return Yk > 0 && Yk >= Qk / 2
-            })(Rk, wk, jk)) return;
-          const Uk = lj(kk, Rk, jk);
-          Sj(Uk) && Uk.forwardGap + Uk.toLength <= Tk + 1 && Uk.forwardGap < ck && (ck = Uk.forwardGap, yk = Qk)
-        })), yk
+      iX = (EE, mE, XE, uE) => {
+        let OE = -1,
+          pE = 1 / 0;
+        if (mE.forEach(((mE, lE) => {
+            const UE = ((EE, mE, XE) => {
+              const uE = yX(EE, mE, XE);
+              if (!bX(uE)) return null;
+              const OE = Math.max(0, uE.forwardGap);
+              return uE.sidewaysOverlap <= 0 && uE.sidewaysGap > 2 * (OE + 1) ? null : HX(uE)
+            })(EE, mE, XE);
+            null !== UE && UE < pE && !uE.has(lE) && (pE = UE, OE = lE)
+          })), OE < 0) return -1;
+        const lE = mE[OE],
+          UE = yX(EE, lE, XE).forwardGap;
+        let DE = UE,
+          qE = OE;
+        return mE.forEach(((mE, pE) => {
+          if (pE === OE || uE.has(pE) || !((EE, mE, XE) => {
+              const uE = "Left" === XE || "Right" === XE,
+                OE = uE ? TX(EE.top, EE.bottom, mE.top, mE.bottom) : TX(EE.left, EE.right, mE.left, mE.right),
+                pE = uE ? Math.min(EE.bottom - EE.top, mE.bottom - mE.top) : Math.min(EE.right - EE.left, mE.right - mE.left);
+              return OE > 0 && OE >= pE / 2
+            })(mE, lE, XE)) return;
+          const CE = yX(EE, mE, XE);
+          bX(CE) && CE.forwardGap + CE.toLength <= UE + 1 && CE.forwardGap < DE && (DE = CE.forwardGap, qE = pE)
+        })), qE
       },
-      Hj = (kk, Rk) => {
-        let jk = -1,
-          rk = 1 / 0;
-        return Rk.forEach(((Rk, Yk) => {
-          const Qk = Math.max(Rk.left - kk.x, 0, kk.x - Rk.right),
-            wk = Math.max(Rk.top - kk.y, 0, kk.y - Rk.bottom),
-            Tk = Math.hypot(Qk, wk);
-          Tk < rk && (rk = Tk, jk = Yk)
-        })), jk
+      sX = (EE, mE) => {
+        let XE = -1,
+          uE = 1 / 0;
+        return mE.forEach(((mE, OE) => {
+          const pE = Math.max(mE.left - EE.x, 0, EE.x - mE.right),
+            lE = Math.max(mE.top - EE.y, 0, EE.y - mE.bottom),
+            UE = Math.hypot(pE, lE);
+          UE < uE && (uE = UE, XE = OE)
+        })), XE
       },
-      Zj = (kk, Rk) => {
-        const jk = Math.min(kk.bottom - kk.top, Rk.bottom - Rk.top) / 2;
-        return Math.abs(kk.top - Rk.top) > jk ? kk.top - Rk.top : kk.left - Rk.left
+      RX = (EE, mE) => {
+        const XE = Math.min(EE.bottom - EE.top, mE.bottom - mE.top) / 2;
+        return Math.abs(EE.top - mE.top) > XE ? EE.top - mE.top : EE.left - mE.left
       },
-      oj = kk => {
-        let Rk = -1;
-        for (let jk = 0; jk < kk.length; jk++)(Rk < 0 || Zj(kk[jk], kk[Rk]) < 0) && (Rk = jk);
-        return Rk
+      BX = EE => {
+        let mE = -1;
+        for (let XE = 0; XE < EE.length; XE++)(mE < 0 || RX(EE[XE], EE[mE]) < 0) && (mE = XE);
+        return mE
       };
-    var tj = jk(2310),
-      Xj = jk(12561),
-      xj = jk(12569);
-    const Jj = kk => {
-        if ("death" !== kk || "inGame" !== ck.c.get("gameState") || "off" === (0, Ck.j)().quickChat || null === (0, tj.d)()) return !1;
-        const Rk = (0, Uk.k)("chat");
-        return Rk !== (0, Uk.k)("menuConfirm") && Rk !== (0, Uk.k)("menuBack")
+    var fX = XE(2312),
+      KX = XE(12517),
+      gX = XE(12525);
+    const WX = EE => {
+        if ("death" !== EE || "inGame" !== DE.e.get("gameState") || "off" === (0, cE.i)().quickChat || null === (0, fX.c)()) return !1;
+        const mE = (0, CE.g)("chat");
+        return mE !== (0, CE.g)("menuConfirm") && mE !== (0, CE.g)("menuBack")
       },
-      Nj = new Xj.c;
-    var vj = jk(6651),
-      fj = jk(12575),
-      ij = jk(12577);
-    const Vj = kk => {
-        let Rk = null;
-        for (const jk of kk.querySelectorAll("[data-pad-tabs]"))(0, Mk.v)(jk) && (!Rk || Number(jk.dataset.padTabs) < Number(Rk.dataset.padTabs)) && (Rk = jk);
-        return Rk
+      xX = new KX.b;
+    var NX = XE(6655),
+      FX = XE(12529),
+      wX = XE(12535);
+    const GX = EE => {
+        let mE = null;
+        for (const XE of EE.querySelectorAll("[data-pad-tabs]"))(0, aE.p)(XE) && (!mE || Number(XE.dataset.padTabs) < Number(mE.dataset.padTabs)) && (mE = XE);
+        return mE
       },
-      sj = (kk, Rk, jk, rk) => {
-        kk.focusWhenFound((() => {
-          const Yk = kk.pickInitial(Rk);
-          if (Yk && !jk.has(Yk) && (null === rk || void 0 === rk || !rk.contains(Yk))) return Yk;
-          const Qk = ((kk, Rk) => {
-              const jk = Rk => kk.getEnabledCandidates(Rk).filter((kk => !kk.closest("[data-pad-tabs]")));
-              for (const rk of (0, Mk.j)(Rk)) {
-                const kk = jk(rk);
-                if (kk.length > 0) return kk
+      vX = (EE, mE, XE, uE) => {
+        EE.focusWhenFound((() => {
+          const OE = EE.pickInitial(mE);
+          if (OE && !XE.has(OE) && (null === uE || void 0 === uE || !uE.contains(OE))) return OE;
+          const pE = ((EE, mE) => {
+              const XE = mE => EE.getEnabledCandidates(mE).filter((EE => !EE.closest("[data-pad-tabs]")));
+              for (const uE of (0, aE.h)(mE)) {
+                const EE = XE(uE);
+                if (EE.length > 0) return EE
               }
-              return jk(Rk)
-            })(kk, Rk).filter((kk => !jk.has(kk))),
-            wk = oj(Qk.map((kk => kk.getBoundingClientRect())));
-          return wk >= 0 ? Qk[wk] : null
+              return XE(mE)
+            })(EE, mE).filter((EE => !XE.has(EE))),
+            lE = BX(pE.map((EE => EE.getBoundingClientRect())));
+          return lE >= 0 ? pE[lE] : null
         }), 3e3)
       },
-      uj = (kk, Rk, jk, rk) => {
-        var Yk;
-        const Qk = ((kk, Rk) => {
-          if (0 === kk.length) return null;
-          const jk = kk.findIndex((kk => "true" === kk.dataset.padSelected));
-          return jk < 0 ? Rk > 0 ? kk[0] : kk[kk.length - 1] : kk[(jk + Rk + kk.length) % kk.length]
-        })([...jk.querySelectorAll("[data-pad-tab]")].filter((kk => (0, Mk.v)(kk) && !(0, Mk.D)(kk))), rk);
-        if (!Qk) return;
-        const wk = null !== (Yk = null === kk || void 0 === kk ? void 0 : kk.getFocused()) && void 0 !== Yk ? Yk : null,
-          Tk = !(null === wk || void 0 === wk || !wk.isConnected) && jk.contains(wk),
-          ck = kk && !Tk ? new Set(kk.getEnabledCandidates(Rk)) : null;
-        (0, Pk.c)(Qk), kk && (ck ? sj(kk, Rk, ck, jk) : kk.setFocus(Qk, {
+      nX = (EE, mE, XE, uE) => {
+        var OE;
+        const pE = ((EE, mE) => {
+          if (0 === EE.length) return null;
+          const XE = EE.findIndex((EE => "true" === EE.dataset.padSelected));
+          return XE < 0 ? mE > 0 ? EE[0] : EE[EE.length - 1] : EE[(XE + mE + EE.length) % EE.length]
+        })([...XE.querySelectorAll("[data-pad-tab]")].filter((EE => (0, aE.p)(EE) && !(0, aE.t)(EE))), uE);
+        if (!pE) return;
+        const lE = null !== (OE = null === EE || void 0 === EE ? void 0 : EE.getFocused()) && void 0 !== OE ? OE : null,
+          UE = !(null === lE || void 0 === lE || !lE.isConnected) && XE.contains(lE),
+          DE = EE && !UE ? new Set(EE.getEnabledCandidates(mE)) : null;
+        (0, nE.d)(pE), EE && (DE ? vX(EE, mE, DE, XE) : EE.setFocus(pE, {
           byUser: !0
         }))
       },
-      Pj = kk => {
-        var Rk;
-        const jk = Xk(null !== (Rk = pk(kk, "x")) && void 0 !== Rk ? Rk : kk),
-          rk = (0, Mk.h)(kk).filter((kk => !(0, Mk.D)(kk))),
-          Yk = rk.filter((kk => xk(kk.getBoundingClientRect(), jk)));
-        return (Yk.length > 0 ? Yk : rk).sort(((kk, Rk) => Zj(kk.getBoundingClientRect(), Rk.getBoundingClientRect())))
+      VX = EE => {
+        var mE;
+        const XE = fE(null !== (mE = QE(EE, "x")) && void 0 !== mE ? mE : EE),
+          uE = (0, aE.d)(EE).filter((EE => !(0, aE.t)(EE))),
+          OE = uE.filter((EE => KE(EE.getBoundingClientRect(), XE)));
+        return (OE.length > 0 ? OE : uE).sort(((EE, mE) => RX(EE.getBoundingClientRect(), mE.getBoundingClientRect())))
       },
-      mj = (kk, Rk, jk) => {
-        const rk = [...Rk.querySelectorAll("[data-pad-row]")].filter(Mk.v),
-          Yk = kk.getFocused(),
-          Qk = Yk ? rk.findIndex((kk => kk.contains(Yk))) : -1;
-        let wk = 0,
-          Tk = jk > 0 ? 0 : rk.length - 1;
-        if (Qk >= 0 && Yk) wk = Math.max(0, Pj(rk[Qk]).indexOf(Yk)), Tk = Qk + jk;
-        else if (Yk) {
-          const kk = Yk.getBoundingClientRect(),
-            Rk = rk.map((Rk => {
-              const rk = Rk.getBoundingClientRect();
-              return jk > 0 ? rk.top >= kk.top : rk.bottom <= kk.bottom
+      YX = (EE, mE, XE) => {
+        const uE = [...mE.querySelectorAll("[data-pad-row]")].filter(aE.p),
+          OE = EE.getFocused(),
+          pE = OE ? uE.findIndex((EE => EE.contains(OE))) : -1;
+        let lE = 0,
+          UE = XE > 0 ? 0 : uE.length - 1;
+        if (pE >= 0 && OE) lE = Math.max(0, VX(uE[pE]).indexOf(OE)), UE = pE + XE;
+        else if (OE) {
+          const EE = OE.getBoundingClientRect(),
+            mE = uE.map((mE => {
+              const uE = mE.getBoundingClientRect();
+              return XE > 0 ? uE.top >= EE.top : uE.bottom <= EE.bottom
             }));
-          Tk = jk > 0 ? Rk.indexOf(!0) : Rk.lastIndexOf(!0)
+          UE = XE > 0 ? mE.indexOf(!0) : mE.lastIndexOf(!0)
         }
-        for (let ck = Tk; ck >= 0 && ck < rk.length; ck += jk) {
-          const Rk = Pj(rk[ck]);
-          if (Rk.length > 0) return void kk.setFocus(Rk[Math.min(wk, Rk.length - 1)], {
+        for (let DE = UE; DE >= 0 && DE < uE.length; DE += XE) {
+          const mE = VX(uE[DE]);
+          if (mE.length > 0) return void EE.setFocus(mE[Math.min(lE, mE.length - 1)], {
             byUser: !0
           })
         }
       },
-      hj = (kk, Rk, jk) => {
-        var rk, Yk;
-        const Qk = null !== (rk = null === kk || void 0 === kk ? void 0 : kk.getFocused()) && void 0 !== rk ? rk : null,
-          wk = null !== Qk && void 0 !== Qk && Qk.closest("[data-pad-row]") ? "x" : "y",
-          Tk = null !== (Yk = Qk ? pk(Qk, wk, Rk) : null) && void 0 !== Yk ? Yk : Fk(Rk, wk);
-        if (!Tk) return;
-        const ck = Qk ? (0, Pk.A)(Qk) : null;
-        if (tk(Tk, wk, jk * ("y" === wk ? Tk.clientHeight : Tk.clientWidth) * .85), !kk || !ck) return;
-        const yk = Xk(Tk),
-          Uk = kk.getEnabledCandidates(Rk).filter((kk => Tk.contains(kk) && xk(kk.getBoundingClientRect(), yk))),
-          Ak = Hj(ck, Uk.map((kk => kk.getBoundingClientRect())));
-        Ak >= 0 && kk.setFocus(Uk[Ak], {
+      kX = (EE, mE, XE) => {
+        var uE, OE;
+        const pE = null !== (uE = null === EE || void 0 === EE ? void 0 : EE.getFocused()) && void 0 !== uE ? uE : null,
+          lE = null !== pE && void 0 !== pE && pE.closest("[data-pad-row]") ? "x" : "y",
+          UE = null !== (OE = pE ? QE(pE, lE, mE) : null) && void 0 !== OE ? OE : iE(mE, lE);
+        if (!UE) return;
+        const DE = pE ? (0, nE.D)(pE) : null;
+        if (BE(UE, lE, XE * ("y" === lE ? UE.clientHeight : UE.clientWidth) * .85), !EE || !DE) return;
+        const qE = fE(UE),
+          CE = EE.getEnabledCandidates(mE).filter((EE => UE.contains(EE) && KE(EE.getBoundingClientRect(), qE))),
+          IE = sX(DE, CE.map((EE => EE.getBoundingClientRect())));
+        IE >= 0 && EE.setFocus(CE[IE], {
           scroll: !1,
           byUser: !0
         })
       };
-    let gj = null;
-    const ej = (kk, Rk) => {
-        var jk, rk;
-        const Yk = Rk.querySelector("[data-pad-friends-column]"),
-          Qk = kk.getFocused();
-        if (!Yk || !Qk || !Yk.contains(Qk)) return !1;
-        const wk = kk.getEnabledCandidates(Rk).filter((kk => !Yk.contains(kk))),
-          Tk = Hj((0, Pk.A)(Qk), wk.map((kk => kk.getBoundingClientRect()))),
-          ck = null === (jk = gj) || void 0 === jk ? void 0 : jk.deref();
-        return kk.setFocus(null !== ck && void 0 !== ck && ck.isConnected ? ck : null !== (rk = wk[Tk]) && void 0 !== rk ? rk : null, {
+    let rX = null;
+    const ZX = (EE, mE) => {
+        var XE, uE;
+        const OE = mE.querySelector("[data-pad-friends-column]"),
+          pE = EE.getFocused();
+        if (!OE || !pE || !OE.contains(pE)) return !1;
+        const lE = EE.getEnabledCandidates(mE).filter((EE => !OE.contains(EE))),
+          UE = sX((0, nE.D)(pE), lE.map((EE => EE.getBoundingClientRect()))),
+          DE = null === (XE = rX) || void 0 === XE ? void 0 : XE.deref();
+        return EE.setFocus(null !== DE && void 0 !== DE && DE.isConnected ? DE : null !== (uE = lE[UE]) && void 0 !== uE ? uE : null, {
           byUser: !0
         }), !0
       },
-      Wj = kk => {
-        const Rk = (0, Uk.k)(kk);
-        return (0, Gk.A)(Rk) || Lj.t.some((kk => (0, Uk.k)(kk) === Rk)) ? null : Rk
+      dX = EE => {
+        const mE = (0, CE.g)(EE);
+        return (0, ME.B)(mE) || eX.z.some((EE => (0, CE.g)(EE) === mE)) ? null : mE
       },
-      Oj = (kk, Rk) => {
-        const jk = Wj(Rk);
-        return null !== jk && kk.wasPressed(jk)
+      aX = (EE, mE) => {
+        const XE = dX(mE);
+        return null !== XE && EE.wasPressed(XE)
       },
-      Mj = () => ((0, Tj.e)(), (0, ij.e)("padMenuShortcut")),
-      kr = () => (0, Ej.f)(ck.c.get("gameState"), {
-        lobbyLeaderboardInfo: Cj.c.get("lobbyLeaderboardInfo"),
-        lobbyManage: Cj.c.get("lobbyManage")
+      tX = () => ((0, UX.c)(), (0, wX.c)("padMenuShortcut")),
+      Eu = () => (0, LX.e)(DE.e.get("gameState"), {
+        lobbyLeaderboardInfo: cX.d.get("lobbyLeaderboardInfo"),
+        lobbyManage: cX.d.get("lobbyManage")
       }),
-      Rr = kk => null !== kk.closest(".Dropdown-root") || null !== kk.querySelector(".Dropdown-root.is-open"),
-      jr = kk => null !== (0, fj.d)() && "popup" !== kk.layer.kind && !Vj(kk.root) && !Rr(kk.root),
-      rr = (0, Lk.b)(Gk.W),
-      Yr = (0, Lk.b)(Gk.W),
-      Qr = (kk, Rk, jk) => {
-        if (((kk, Rk) => {
-            const jk = (0, Uk.k)("chat");
-            return Jj(Rk) && kk.isHeld(jk) ? "hold" === Nj.update(kk.wasPressed(jk), kk.isHeld(jk), performance.now(), Dk.b[(0, Ck.j)().tapHoldTime].wheelMs) && (Ak.b.consumeButton(jk), yk.l.EA(xj.l), !0) : (Nj.release(), !1)
-          })(Rk, jk.layer.kind)) return !0;
-        const rk = jk.root;
-        for (const [wk, Tk] of [
+      mu = EE => null !== EE.closest(".Dropdown-root") || null !== EE.querySelector(".Dropdown-root.is-open"),
+      Xu = EE => null !== (0, FX.e)() && "popup" !== EE.layer.kind && !GX(EE.root) && !mu(EE.root),
+      uu = (0, eE.d)(ME.V),
+      Ou = (0, eE.d)(ME.V),
+      pu = (EE, mE, XE) => {
+        if (((EE, mE) => {
+            const XE = (0, CE.g)("chat");
+            return WX(mE) && EE.isHeld(XE) ? "hold" === xX.update(EE.wasPressed(XE), EE.isHeld(XE), performance.now(), AE.b[(0, cE.i)().tapHoldTime].wheelMs) && (IE.e.consumeButton(XE), qE.n.DI(gX.o), !0) : (xX.release(), !1)
+          })(mE, XE.layer.kind)) return !0;
+        const uE = XE.root;
+        for (const [lE, UE] of [
             ["menuTabPrevious", -1],
             ["menuTabNext", 1]
           ])
-          if (Rk.wasPressed((0, Uk.k)(wk))) {
-            const Rk = Rr(rk) ? null : Vj(rk);
-            if (Rk) uj(kk, rk, Rk, Tk);
-            else if (jr(jk)) {
-              var Yk;
-              const Rk = kk ? new Set(kk.getEnabledCandidates(rk)) : null;
-              null !== (Yk = (0, fj.d)()) && void 0 !== Yk && Yk(Tk) && kk && Rk && sj(kk, rk, Rk, null)
-            } else kk && mj(kk, rk, Tk);
+          if (mE.wasPressed((0, CE.g)(lE))) {
+            const mE = mu(uE) ? null : GX(uE);
+            if (mE) nX(EE, uE, mE, UE);
+            else if (Xu(XE)) {
+              var OE;
+              const mE = EE ? new Set(EE.getEnabledCandidates(uE)) : null;
+              null !== (OE = (0, FX.e)()) && void 0 !== OE && OE(UE) && EE && mE && vX(EE, uE, mE, null)
+            } else EE && YX(EE, uE, UE);
             return !0
-          } for (const [wk, Tk, ck] of [
-            ["menuPageUp", -1, rr],
-            ["menuPageDown", 1, Yr]
+          } for (const [lE, UE, DE] of [
+            ["menuPageUp", -1, uu],
+            ["menuPageDown", 1, Ou]
           ]) {
-          const jk = (0, Uk.k)(wk);
-          if (Rk.wasPressed(jk) && ck.reset(), ck.update(Rk.isHeld(jk), performance.now())) return hj(kk, rk, Tk), !0
+          const XE = (0, CE.g)(lE);
+          if (mE.wasPressed(XE) && DE.reset(), DE.update(mE.isHeld(XE), performance.now())) return kX(EE, uE, UE), !0
         }
-        const Qk = "popup" === jk.layer.kind;
-        if (Oj(Rk, "pause")) return Qk || (0, yj.z)() && "menu" !== jk.layer.kind || (0, vj.e)(Mj()), !0;
-        if (Oj(Rk, "leaderboard")) {
-          if ("home" === jk.layer.kind)(kk => {
-            const Rk = [...kk.querySelectorAll("[data-pad-notifications]")].find(Mk.v);
-            Rk && (0, Pk.c)(Rk)
-          })(rk);
-          else if (!Qk) {
-            const Rk = kr(),
-              jk = Rk ? (0, Gj.v)() : null,
-              Yk = kk && Rk && null === jk && (0, Aj.j)(Uj.g.stack()) ? new Set(kk.getEnabledCandidates(rk)) : null;
-            (0, yj.bb)(Mj(), Rk, jk), kk && Yk && sj(kk, rk, Yk, null)
+        const pE = "popup" === XE.layer.kind;
+        if (aX(mE, "pause")) return pE || (0, qX.y)() && "menu" !== XE.layer.kind || (0, NX.g)(tX()), !0;
+        if (aX(mE, "leaderboard")) {
+          if ("home" === XE.layer.kind)(EE => {
+            const mE = [...EE.querySelectorAll("[data-pad-notifications]")].find(aE.p);
+            mE && (0, nE.d)(mE)
+          })(uE);
+          else if (!pE) {
+            const mE = Eu(),
+              XE = mE ? (0, MX.w)() : null,
+              OE = EE && mE && null === XE && (0, IX.p)(CX.f.stack()) ? new Set(EE.getEnabledCandidates(uE)) : null;
+            (0, qX.W)(tX(), mE, XE), EE && OE && vX(EE, uE, OE, null)
           }
           return !0
         }
         return !1
       },
-      wr = (kk, Rk, jk) => {
-        if (Qr(kk, Rk, jk)) return !0;
-        const rk = "home" === jk.layer.kind;
-        if (Rk.wasPressed((0, Uk.k)("menuSecondary"))) {
-          const Rk = kk.getFocused(),
-            Yk = Rk ? Bj(Rk) : null;
-          if (Yk) return (0, Pk.c)(Yk), !0;
-          if (rk) {
-            const Rk = jk.root.querySelector("[data-pad-search] input");
-            return Rk && (0, Mk.z)(Rk, jk.root) ? (kk.setFocus(Rk, {
+      lu = (EE, mE, XE) => {
+        if (pu(EE, mE, XE)) return !0;
+        const uE = "home" === XE.layer.kind;
+        if (mE.wasPressed((0, CE.g)("menuSecondary"))) {
+          const mE = EE.getFocused(),
+            OE = mE ? oX(mE) : null;
+          if (OE) return (0, nE.d)(OE), !0;
+          if (uE) {
+            const mE = XE.root.querySelector("[data-pad-search] input");
+            return mE && (0, aE.r)(mE, XE.root) ? (EE.setFocus(mE, {
               byUser: !0
-            }), (0, Pk.c)(Rk)) : ck.c.set({
+            }), (0, nE.d)(mE)) : DE.e.set({
               searchOpen: !0
             }), !0
           }
         }
-        return !(!rk || !Oj(Rk, "inventory")) && (((kk, Rk) => {
-          var jk, rk;
-          const Yk = Rk.querySelector("[data-pad-friends-column]");
-          if (!Yk || !(0, Mk.v)(Yk)) return void(0, yj._)((0, ij.e)("padMenuShortcut"), cj.r.SOCIAL);
-          if (ej(kk, Rk)) return;
-          const Qk = null !== (jk = null === (rk = Yk.querySelector("[data-pad-friends-start]")) || void 0 === rk ? void 0 : rk.getBoundingClientRect().top) && void 0 !== jk ? jk : -1 / 0,
-            wk = kk.getEnabledCandidates(Yk),
-            Tk = wk.filter((kk => kk.getBoundingClientRect().top >= Qk)),
-            ck = Tk.length > 0 ? Tk : wk,
-            yk = oj(ck.map((kk => kk.getBoundingClientRect())));
-          kk.setFocus(yk >= 0 ? ck[yk] : null, {
+        return !(!uE || !aX(mE, "inventory")) && (((EE, mE) => {
+          var XE, uE;
+          const OE = mE.querySelector("[data-pad-friends-column]");
+          if (!OE || !(0, aE.p)(OE)) return void(0, qX.T)((0, wX.c)("padMenuShortcut"), DX.o.SOCIAL);
+          if (ZX(EE, mE)) return;
+          const pE = null !== (XE = null === (uE = OE.querySelector("[data-pad-friends-start]")) || void 0 === uE ? void 0 : uE.getBoundingClientRect().top) && void 0 !== XE ? XE : -1 / 0,
+            lE = EE.getEnabledCandidates(OE),
+            UE = lE.filter((EE => EE.getBoundingClientRect().top >= pE)),
+            DE = UE.length > 0 ? UE : lE,
+            qE = BX(DE.map((EE => EE.getBoundingClientRect())));
+          EE.setFocus(qE >= 0 ? DE[qE] : null, {
             byUser: !0
           })
-        })(kk, jk.root), !0)
+        })(EE, XE.root), !0)
       },
-      Tr = kk => {
-        var Rk, jk, rk;
-        const Yk = (0, Pk.D)(kk);
-        if (null !== Yk) return Yk;
-        const Qk = (null !== (Rk = null !== (jk = null !== (rk = kk.getAttribute("aria-label")) && void 0 !== rk ? rk : kk.getAttribute("title")) && void 0 !== jk ? jk : kk.textContent) && void 0 !== Rk ? Rk : "").replace(/\s+/g, " ").trim();
-        return Qk ? `${kk.tagName}:${Qk.slice(0,100)}` : null
+      Uu = EE => {
+        var mE, XE, uE;
+        const OE = (0, nE.F)(EE);
+        if (null !== OE) return OE;
+        const pE = (null !== (mE = null !== (XE = null !== (uE = EE.getAttribute("aria-label")) && void 0 !== uE ? uE : EE.getAttribute("title")) && void 0 !== XE ? XE : EE.textContent) && void 0 !== mE ? mE : "").replace(/\s+/g, " ").trim();
+        return pE ? `${EE.tagName}:${pE.slice(0,100)}` : null
       };
-    class cr {
+    class Du {
       constructor() {
         this.remembered = new Map, this.history = []
       }
-      enter(kk) {
-        const Rk = this.history.indexOf(kk);
-        if (Rk >= 0) {
-          for (const kk of this.history.splice(Rk + 1)) this.remembered.delete(kk);
+      enter(EE) {
+        const mE = this.history.indexOf(EE);
+        if (mE >= 0) {
+          for (const EE of this.history.splice(mE + 1)) this.remembered.delete(EE);
           return !0
         }
-        return this.remembered.delete(kk), this.history.push(kk), this.history.length > 32 && this.forget(this.history[0]), !1
+        return this.remembered.delete(EE), this.history.push(EE), this.history.length > 32 && this.forget(this.history[0]), !1
       }
-      forget(kk) {
-        this.remembered.delete(kk);
-        const Rk = this.history.indexOf(kk);
-        Rk >= 0 && this.history.splice(Rk, 1)
+      forget(EE) {
+        this.remembered.delete(EE);
+        const mE = this.history.indexOf(EE);
+        mE >= 0 && this.history.splice(mE, 1)
       }
-      remember(kk, Rk, jk, rk) {
-        const Yk = Tr(Rk),
-          Qk = (0, Pk.D)(Rk),
-          wk = null !== Qk && ((kk, Rk) => {
-            let jk = 0;
-            for (const rk of kk.querySelectorAll("[data-pad-key], [href]"))
-              if ((rk.getAttribute("data-pad-key") === Rk || rk.getAttribute("href") === Rk) && (jk++, jk > 1)) return !0;
+      remember(EE, mE, XE, uE) {
+        const OE = Uu(mE),
+          pE = (0, nE.F)(mE),
+          lE = null !== pE && ((EE, mE) => {
+            let XE = 0;
+            for (const uE of EE.querySelectorAll("[data-pad-key], [href]"))
+              if ((uE.getAttribute("data-pad-key") === mE || uE.getAttribute("href") === mE) && (XE++, XE > 1)) return !0;
             return !1
-          })(jk, Qk) ? Math.max(0, this.twins(rk(), Qk).indexOf(Rk)) : 0;
-        this.remembered.set(kk, {
-          element: new WeakRef(Rk),
-          identity: Yk,
-          ordinal: wk
+          })(XE, pE) ? Math.max(0, this.twins(uE(), pE).indexOf(mE)) : 0;
+        this.remembered.set(EE, {
+          element: new WeakRef(mE),
+          identity: OE,
+          ordinal: lE
         })
       }
-      has(kk) {
-        return this.remembered.has(kk)
+      has(EE) {
+        return this.remembered.has(EE)
       }
-      recall(kk, Rk) {
-        var jk, rk;
-        const Yk = this.remembered.get(kk);
-        if (!Yk) return null;
-        const Qk = Yk.element.deref();
-        if (Qk && Rk.includes(Qk)) return Qk;
-        if (null === Yk.identity) return null;
-        const wk = this.twins(Rk, Yk.identity);
-        return null !== (jk = null !== (rk = wk[Yk.ordinal]) && void 0 !== rk ? rk : wk[0]) && void 0 !== jk ? jk : null
+      recall(EE, mE) {
+        var XE, uE;
+        const OE = this.remembered.get(EE);
+        if (!OE) return null;
+        const pE = OE.element.deref();
+        if (pE && mE.includes(pE)) return pE;
+        if (null === OE.identity) return null;
+        const lE = this.twins(mE, OE.identity);
+        return null !== (XE = null !== (uE = lE[OE.ordinal]) && void 0 !== uE ? uE : lE[0]) && void 0 !== XE ? XE : null
       }
-      twins(kk, Rk) {
-        return kk.filter((kk => Tr(kk) === Rk))
+      twins(EE, mE) {
+        return EE.filter((EE => Uu(EE) === mE))
       }
     }
-    var yr = jk(12584);
-    const Ur = () => {
-        var kk, Rk;
-        return null !== (kk = null === (Rk = (0, yr.d)()) || void 0 === Rk ? void 0 : Rk.root) && void 0 !== kk ? kk : null
+    var qu = XE(12544);
+    const Cu = () => {
+        var EE, mE;
+        return null !== (EE = null === (mE = (0, qu.d)()) || void 0 === mE ? void 0 : mE.root) && void 0 !== EE ? EE : null
       },
-      Ar = kk => kk ? {
-        ...kk,
-        root: Ur()
+      Iu = EE => EE ? {
+        ...EE,
+        root: Cu()
       } : null;
-    let Cr = null,
-      Er = null,
-      Gr = (0, Ck.j)().menuNavigation,
-      Lr = null;
-    const Dr = new lk;
-    let br = null;
-    yk.l.subscribe(Ck.h, (() => {
-      const kk = (0, Ck.j)().menuNavigation;
-      kk !== Gr && (Gr = kk, Cr = null, Er = null)
+    let cu = null,
+      Lu = null,
+      Mu = (0, cE.i)().menuNavigation,
+      eu = null;
+    const Au = new yE;
+    let Pu = null;
+    qE.n.subscribe(cE.f, (() => {
+      const EE = (0, cE.i)().menuNavigation;
+      EE !== Mu && (Mu = EE, cu = null, Lu = null)
     }));
-    const Br = () => {
-        var kk;
-        return null !== (kk = Cr) && void 0 !== kk ? kk : (0, Ck.j)().menuNavigation
+    const ou = () => {
+        var EE;
+        return null !== (EE = cu) && void 0 !== EE ? EE : (0, cE.i)().menuNavigation
       },
-      Ir = kk => {
-        if (qr()) {
-          if (Lr = Ar(kk), "hybrid" === Br()) return Dr.lock(), void(Er = Er ? null : Ur());
-          Cr = "focus" === Br() ? "cursor" : "focus"
+      Ju = EE => {
+        if (Hu()) {
+          if (eu = Iu(EE), "hybrid" === ou()) return Au.lock(), void(Lu = Lu ? null : Cu());
+          cu = "focus" === ou() ? "cursor" : "focus"
         }
       },
-      dr = () => {
-        const kk = Lr;
-        return Lr = null, kk
+      Tu = () => {
+        const EE = eu;
+        return eu = null, EE
       };
-    let lr = {
+    let yu = {
       root: null,
       firstSeenMs: -1 / 0,
       atMs: -1 / 0,
       has: !1
     };
-    const Sr = function(kk) {
-        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        const jk = lr.root === kk,
-          rk = jk ? lr.firstSeenMs : Rk,
-          Yk = lr.has || Rk - rk > 1e3;
-        return (!jk || !Yk || Rk - lr.atMs > 250) && (lr = {
-          root: kk,
-          firstSeenMs: rk,
-          atMs: Rk,
-          has: (0, Mk.n)(kk)
-        }), lr.has
+    const bu = function(EE) {
+        let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        const XE = yu.root === EE,
+          uE = XE ? yu.firstSeenMs : mE,
+          OE = yu.has || mE - uE > 1e3;
+        return (!XE || !OE || mE - yu.atMs > 250) && (yu = {
+          root: EE,
+          firstSeenMs: uE,
+          atMs: mE,
+          has: (0, aE.j)(EE)
+        }), yu.has
       },
-      qr = () => {
-        const kk = Ur();
-        return null !== kk && Sr(kk)
+      Hu = () => {
+        const EE = Cu();
+        return null !== EE && bu(EE)
       },
-      nr = () => {
-        const kk = (0, yr.d)();
-        return Er && (null === kk || void 0 === kk ? void 0 : kk.root) !== Er && (Er = null), (kk => {
+      hu = () => {
+        const EE = (0, qu.d)();
+        return Lu && (null === EE || void 0 === EE ? void 0 : EE.root) !== Lu && (Lu = null), (EE => {
           let {
-            mode: Rk,
-            hasLayer: jk,
-            hasCandidates: rk,
-            hybridCursorEngaged: Yk
-          } = kk;
-          return jk ? "cursor" !== Rk && rk() ? "hybrid" === Rk && Yk ? "cursor" : "focus" : "cursor" : null
+            mode: mE,
+            hasLayer: XE,
+            hasCandidates: uE,
+            hybridCursorEngaged: OE
+          } = EE;
+          return XE ? "cursor" !== mE && uE() ? "hybrid" === mE && OE ? "cursor" : "focus" : "cursor" : null
         })({
-          mode: Br(),
-          hasLayer: null !== kk,
-          hasCandidates: () => null !== kk && Sr(kk.root),
-          hybridCursorEngaged: null !== Er
+          mode: ou(),
+          hasLayer: null !== EE,
+          hasCandidates: () => null !== EE && bu(EE.root),
+          hybridCursorEngaged: null !== Lu
         })
       },
-      Kr = () => "hybrid" === Br() && qr(),
-      ar = "pad-focused";
-    var pr = jk(6994),
-      zr = jk(10164);
-    const Fr = "[data-pad-destructive]",
-      Hr = `${Fr}, [data-pad-back]`,
-      Zr = kk => ({
-        rect: kk.getBoundingClientRect(),
-        destructive: kk.matches(Fr),
-        closes: null !== kk.closest("[data-pad-close-button]"),
-        unavailable: kk.matches("[data-pad-unavailable]")
+      ju = () => "hybrid" === ou() && Hu(),
+      zu = "pad-focused";
+    var Qu = XE(7022),
+      Su = XE(10151);
+    const iu = "[data-pad-destructive]",
+      su = `${iu}, [data-pad-back]`,
+      Ru = EE => ({
+        rect: EE.getBoundingClientRect(),
+        destructive: EE.matches(iu),
+        closes: null !== EE.closest("[data-pad-close-button]"),
+        unavailable: EE.matches("[data-pad-unavailable]")
       }),
-      or = kk => {
+      Bu = EE => {
         let {
-          destructive: Rk,
-          closes: jk,
-          unavailable: rk
-        } = kk;
-        return Rk ? jk ? 2 : 3 : rk ? 1 : 0
+          destructive: mE,
+          closes: XE,
+          unavailable: uE
+        } = EE;
+        return mE ? XE ? 2 : 3 : uE ? 1 : 0
       },
-      tr = kk => {
-        let Rk = -1;
-        for (let jk = 0; jk < kk.length; jk++) {
-          if (Rk < 0) {
-            Rk = jk;
+      fu = EE => {
+        let mE = -1;
+        for (let XE = 0; XE < EE.length; XE++) {
+          if (mE < 0) {
+            mE = XE;
             continue
           }
-          const rk = kk[jk],
-            Yk = kk[Rk];
-          or(rk) === or(Yk) ? Zj(rk.rect, Yk.rect) < 0 && (Rk = jk) : or(rk) < or(Yk) && (Rk = jk)
+          const uE = EE[XE],
+            OE = EE[mE];
+          Bu(uE) === Bu(OE) ? RX(uE.rect, OE.rect) < 0 && (mE = XE) : Bu(uE) < Bu(OE) && (mE = XE)
         }
-        return Rk
+        return mE
       },
-      Xr = "[data-pad-tabs]",
-      xr = "[data-pad-tab]",
-      Jr = (kk, Rk) => {
-        const jk = kk.querySelector(`${xr}[data-pad-selected='true']`);
-        return jk && Rk.includes(jk) ? jk : null
+      Ku = "[data-pad-tabs]",
+      gu = "[data-pad-tab]",
+      Wu = (EE, mE) => {
+        const XE = EE.querySelector(`${gu}[data-pad-selected='true']`);
+        return XE && mE.includes(XE) ? XE : null
       },
-      Nr = (kk, Rk) => {
-        for (let jk = kk.parentElement; jk && Rk.contains(jk); jk = jk.parentElement)
-          for (const Rk of jk.querySelectorAll("[data-pad-tab-panel]"))
-            if (!Rk.contains(kk)) return Rk;
+      xu = (EE, mE) => {
+        for (let XE = EE.parentElement; XE && mE.contains(XE); XE = XE.parentElement)
+          for (const mE of XE.querySelectorAll("[data-pad-tab-panel]"))
+            if (!mE.contains(EE)) return mE;
         return null
       };
-    class vr {
+    class Nu {
       constructor() {
         this.contentReturn = null
       }
-      redirect(kk, Rk, jk, rk) {
-        var Yk, Qk;
-        const wk = kk.closest(Xr),
-          Tk = Rk.closest(Xr);
-        var ck;
-        if (Tk && Tk !== wk) return wk || (this.contentReturn = new WeakRef(kk)), null !== (ck = Jr(Tk, jk)) && void 0 !== ck ? ck : Rk;
-        const yk = wk && !Tk ? Nr(wk, rk) : null;
-        if (null === yk || void 0 === yk || !yk.contains(Rk)) return Rk;
-        const Uk = null === (Yk = this.contentReturn) || void 0 === Yk ? void 0 : Yk.deref();
-        return Uk && yk.contains(Uk) && jk.includes(Uk) ? Uk : null !== (Qk = this.pickRegionStart(yk, pk(Rk, "y", rk), jk)) && void 0 !== Qk ? Qk : Rk
+      redirect(EE, mE, XE, uE) {
+        var OE, pE;
+        const lE = EE.closest(Ku),
+          UE = mE.closest(Ku);
+        var DE;
+        if (UE && UE !== lE) return lE || (this.contentReturn = new WeakRef(EE)), null !== (DE = Wu(UE, XE)) && void 0 !== DE ? DE : mE;
+        const qE = lE && !UE ? xu(lE, uE) : null;
+        if (null === qE || void 0 === qE || !qE.contains(mE)) return mE;
+        const CE = null === (OE = this.contentReturn) || void 0 === OE ? void 0 : OE.deref();
+        return CE && qE.contains(CE) && XE.includes(CE) ? CE : null !== (pE = this.pickRegionStart(qE, QE(mE, "y", uE), XE)) && void 0 !== pE ? pE : mE
       }
-      findTabContent(kk, Rk, jk) {
-        const rk = kk.closest(Xr);
-        if (!rk || !kk.matches(xr) || rk.contains(Rk)) return null;
-        const Yk = Nr(rk, jk);
-        return null !== Yk && void 0 !== Yk && Yk.contains(Rk) ? Yk : null
+      findTabContent(EE, mE, XE) {
+        const uE = EE.closest(Ku);
+        if (!uE || !EE.matches(gu) || uE.contains(mE)) return null;
+        const OE = xu(uE, XE);
+        return null !== OE && void 0 !== OE && OE.contains(mE) ? OE : null
       }
-      pickContentStart(kk, Rk, jk) {
-        return this.contentReturn = null, this.pickRegionStart(kk, pk(kk, "y", jk), Rk)
+      pickContentStart(EE, mE, XE) {
+        return this.contentReturn = null, this.pickRegionStart(EE, QE(EE, "y", XE), mE)
       }
-      backToStrip(kk, Rk, jk) {
-        if (kk.closest(Xr)) return null;
-        const rk = Vj(jk);
-        for (const Qk of jk.querySelectorAll(Xr)) {
-          var Yk;
-          if (Number(Qk.dataset.padTabs) <= 1 || Qk === rk) continue;
-          const wk = Jr(Qk, Rk);
-          if (wk && null !== (Yk = Nr(Qk, jk)) && void 0 !== Yk && Yk.contains(kk)) return this.contentReturn = new WeakRef(kk), wk
+      backToStrip(EE, mE, XE) {
+        if (EE.closest(Ku)) return null;
+        const uE = GX(XE);
+        for (const pE of XE.querySelectorAll(Ku)) {
+          var OE;
+          if (Number(pE.dataset.padTabs) <= 1 || pE === uE) continue;
+          const lE = Wu(pE, mE);
+          if (lE && null !== (OE = xu(pE, XE)) && void 0 !== OE && OE.contains(EE)) return this.contentReturn = new WeakRef(EE), lE
         }
         return null
       }
-      pickRegionStart(kk, Rk, jk) {
-        const rk = Xk(Rk),
-          Yk = kk => {
-            const Rk = jk.filter((Rk => kk.contains(Rk) && !Rk.closest(Xr) && xk(Rk.getBoundingClientRect(), rk))),
-              Yk = tr(Rk.map(Zr));
-            return Yk >= 0 ? Rk[Yk] : null
+      pickRegionStart(EE, mE, XE) {
+        const uE = fE(mE),
+          OE = EE => {
+            const mE = XE.filter((mE => EE.contains(mE) && !mE.closest(Ku) && KE(mE.getBoundingClientRect(), uE))),
+              OE = fu(mE.map(Ru));
+            return OE >= 0 ? mE[OE] : null
           };
-        for (const Qk of (0, Mk.j)(kk)) {
-          const kk = Yk(Qk);
-          if (kk) return kk
+        for (const pE of (0, aE.h)(EE)) {
+          const EE = OE(pE);
+          if (EE) return EE
         }
-        for (const Qk of kk.querySelectorAll(Xr)) {
-          const kk = Jr(Qk, jk);
-          if (kk) return kk
+        for (const pE of EE.querySelectorAll(Ku)) {
+          const EE = Wu(pE, XE);
+          if (EE) return EE
         }
-        return Yk(kk)
+        return OE(EE)
       }
     }
-    const fr = "[data-pad-default-focus], .Dropdown-option.is-selected",
-      ir = ".Dropdown-root.is-open > .Dropdown-menu",
-      Vr = "[data-pad-no-step-in]",
-      sr = "[data-pad-tabs]",
-      ur = "[data-pad-press-area]",
-      Pr = kk => {
-        let Rk = kk;
-        for (let jk = 0; Rk && jk <= 4; jk++, Rk = Rk.parentElement) {
-          const jk = Rk.querySelector(".CircleInfo");
-          if (jk) return Rk === kk || Rk.querySelectorAll(Mk.e).length <= 1 ? jk : null;
-          if (Rk !== kk && Rk.querySelectorAll(Mk.e).length > 1) return null
+    const Fu = "[data-pad-default-focus], .Dropdown-option.is-selected",
+      wu = ".Dropdown-root.is-open > .Dropdown-menu",
+      Gu = "[data-pad-no-step-in]",
+      vu = "[data-pad-tabs]",
+      nu = "[data-pad-press-area]",
+      Vu = EE => {
+        let mE = EE;
+        for (let XE = 0; mE && XE <= 4; XE++, mE = mE.parentElement) {
+          const XE = mE.querySelector(".CircleInfo");
+          if (XE) return mE === EE || mE.querySelectorAll(aE.b).length <= 1 ? XE : null;
+          if (mE !== EE && mE.querySelectorAll(aE.b).length > 1) return null
         }
         return null
       },
-      mr = (kk, Rk, jk) => {
-        (0, Pk.n)(kk, Rk, jk);
-        const rk = null !== kk && void 0 !== kk && kk.isConnected ? Pr(kk) : null,
-          Yk = Pr(Rk);
-        rk !== Yk && (0, Pk.n)(rk, Yk, Yk ? (0, Pk.A)(Yk) : jk, {
-          leaveBelow: kk,
-          enterBelow: Rk
+      Yu = (EE, mE, XE) => {
+        (0, nE.t)(EE, mE, XE);
+        const uE = null !== EE && void 0 !== EE && EE.isConnected ? Vu(EE) : null,
+          OE = Vu(mE);
+        uE !== OE && (0, nE.t)(uE, OE, OE ? (0, nE.D)(OE) : XE, {
+          leaveBelow: EE,
+          enterBelow: mE
         })
       },
-      hr = kk => kk.getBoundingClientRect(),
-      gr = (kk, Rk, jk) => {
-        const rk = new Set(jk);
-        for (let Yk = kk; Yk; Yk = Yk === Rk ? null : Yk.parentElement)
-          if (rk.has(Yk)) return Yk;
+      ku = EE => EE.getBoundingClientRect(),
+      ru = (EE, mE, XE) => {
+        const uE = new Set(XE);
+        for (let OE = EE; OE; OE = OE === mE ? null : OE.parentElement)
+          if (uE.has(OE)) return OE;
         return null
       },
-      er = (kk, Rk) => !kk.root || kk.root === Rk || Rk.matches(ir) && kk.root.contains(Rk);
-    const Wr = new class {
+      Zu = (EE, mE) => !EE.root || EE.root === mE || mE.matches(wu) && EE.root.contains(mE);
+    const du = new class {
       constructor() {
-        this.focused = null, this.layerKey = null, this.layerRoot = null, this.memory = new cr, this.tabStripNav = new vr, this.movedInLayer = !1, this.scrolledInLayer = !1, this.restoredFromMemory = !1, this.restoreOnFocusLoss = !1, this.confirmPressedOn = null, this.confirmRepeatKey = null, this.confirmRepeated = !1, this.confirmRepeat = (0, Lk.b)(Gk.p), this.dpadRepeats = new Map(Gk.v.map((kk => [kk, (0, Lk.b)(Gk.x)]))), this.stickRepeat = new Gk.b((0, Lk.b)(Gk.bb)), this.lastRefocusCheckMs = -1 / 0, this.enteredLayerAtMs = 0, this.lastFocusedCentre = null, this.lastActivatedKey = null, this.lastActivated = null, this.lastActivatedAtMs = -1 / 0, this.pendingFocus = null, this.tabOpenWait = null, this.retryMove = null, this.scrollRemainder = {
+        this.focused = null, this.layerKey = null, this.layerRoot = null, this.memory = new Du, this.tabStripNav = new Nu, this.movedInLayer = !1, this.scrolledInLayer = !1, this.restoredFromMemory = !1, this.restoreOnFocusLoss = !1, this.confirmPressedOn = null, this.confirmRepeatKey = null, this.confirmRepeated = !1, this.confirmRepeat = (0, eE.d)(ME.o), this.dpadRepeats = new Map(ME.u.map((EE => [EE, (0, eE.d)(ME.x)]))), this.stickRepeat = new ME.d((0, eE.d)(ME.Z)), this.lastRefocusCheckMs = -1 / 0, this.enteredLayerAtMs = 0, this.lastFocusedCentre = null, this.lastActivatedKey = null, this.lastActivated = null, this.lastActivatedAtMs = -1 / 0, this.pendingFocus = null, this.tabOpenWait = null, this.retryMove = null, this.scrollRemainder = {
           x: 0,
           y: 0
         }, this.wasActive = !1, this.layerKind = null, this.pressGuardUntilMs = -1 / 0, this.pressGuardExtends = !1, this.listeners = new Set, this.dropdownLayers = new WeakMap, this.dropdownLayerCounter = 0
       }
       install() {
-        const kk = Ak.b.register({
+        const EE = IE.e.register({
             name: "focus",
-            isActive: () => (0, Ek.l)() && "focus" === nr(),
-            onFrame: kk => {
-              this.onFrame(kk)
+            isActive: () => (0, LE.m)() && "focus" === hu(),
+            onFrame: EE => {
+              this.onFrame(EE)
             },
             onDeactivate: () => {
               this.deactivate()
             },
-            wakePressActs: kk => (0, Ak.e)(kk) || kk === (0, Uk.k)("menuConfirm") && (0, Pk.J)((0, Ek.c)())
+            wakePressActs: EE => (0, IE.h)(EE) || EE === (0, CE.g)("menuConfirm") && (0, nE.L)((0, LE.e)())
           }),
-          Rk = (0, yr.h)((kk => {
-            const Rk = (0, yr.n)(kk);
-            null === kk.memoryKey && this.memory.forget(Rk), Rk === this.layerKey && (this.layerKey = null)
+          mE = (0, qu.g)((EE => {
+            const mE = (0, qu.j)(EE);
+            null === EE.memoryKey && this.memory.forget(mE), mE === this.layerKey && (this.layerKey = null)
           }));
-        let jk = -1 / 0;
-        const rk = wk.f.onFrame((kk => {
-            (0, Ek.l)() || kk.timestampMs - jk < 100 || (jk = kk.timestampMs, (0, yr.d)())
+        let XE = -1 / 0;
+        const uE = lE.d.onFrame((EE => {
+            (0, LE.m)() || EE.timestampMs - XE < 100 || (XE = EE.timestampMs, (0, qu.d)())
           })),
-          Yk = kk => {
-            kk.isTrusted && kk.target instanceof Element && wk.f.getActivePad() && this.noteChosenStop(kk.target)
+          OE = EE => {
+            EE.isTrusted && EE.target instanceof Element && lE.d.getActivePad() && this.noteChosenStop(EE.target)
           };
-        return document.addEventListener("click", Yk, !0), () => {
-          kk(), Rk(), rk(), document.removeEventListener("click", Yk, !0), this.deactivate()
+        return document.addEventListener("click", OE, !0), () => {
+          EE(), mE(), uE(), document.removeEventListener("click", OE, !0), this.deactivate()
         }
       }
-      noteChosenStop(kk) {
-        var Rk, jk;
-        const rk = (0, yr.d)();
-        if (!rk || !rk.root.contains(kk)) return;
-        const Yk = null !== (Rk = null === (jk = kk.closest(".Dropdown-root")) || void 0 === jk ? void 0 : jk.querySelector(".Dropdown-control")) && void 0 !== Rk ? Rk : kk,
-          Qk = gr(Yk, rk.root, this.getEnabledCandidates(rk.root));
-        if (!Qk) return;
-        const wk = (0, yr.n)(rk.layer);
-        wk === this.layerKey && rk.root === this.layerRoot || this.beginLayer(rk, wk), this.wasActive ? this.setFocus(Qk, {
+      noteChosenStop(EE) {
+        var mE, XE;
+        const uE = (0, qu.d)();
+        if (!uE || !uE.root.contains(EE)) return;
+        const OE = null !== (mE = null === (XE = EE.closest(".Dropdown-root")) || void 0 === XE ? void 0 : XE.querySelector(".Dropdown-control")) && void 0 !== mE ? mE : EE,
+          pE = ru(OE, uE.root, this.getEnabledCandidates(uE.root));
+        if (!pE) return;
+        const lE = (0, qu.j)(uE.layer);
+        lE === this.layerKey && uE.root === this.layerRoot || this.beginLayer(uE, lE), this.wasActive ? this.setFocus(pE, {
           scroll: !1,
           byUser: !0
-        }) : (this.pendingFocus = null, this.movedInLayer = !0, this.restoredFromMemory = !1, this.restoreOnFocusLoss = !1, this.focused = Qk, this.lastFocusedCentre = (0, Pk.A)(Qk), this.rememberFocus(Qk), this.notify())
+        }) : (this.pendingFocus = null, this.movedInLayer = !0, this.restoredFromMemory = !1, this.restoreOnFocusLoss = !1, this.focused = pE, this.lastFocusedCentre = (0, nE.D)(pE), this.rememberFocus(pE), this.notify())
       }
       getFocused() {
         return this.focused
@@ -2354,513 +2619,513 @@ export const modules = {
       isActive() {
         return this.wasActive
       }
-      onChange(kk) {
-        return this.listeners.add(kk), () => {
-          this.listeners.delete(kk)
+      onChange(EE) {
+        return this.listeners.add(EE), () => {
+          this.listeners.delete(EE)
         }
       }
       notify() {
-        for (const kk of this.listeners) kk()
+        for (const EE of this.listeners) EE()
       }
       deactivate() {
-        var kk;
+        var EE;
         if (this.wasActive) {
           this.wasActive = !1, this.layerKind = null, this.confirmPressedOn = null, this.retryMove = null, this.pendingFocus = null;
-          for (const kk of this.dpadRepeats.values()) kk.reset();
-          this.stickRepeat.reset(), null !== (kk = this.focused) && void 0 !== kk && kk.isConnected && mr(this.focused, null, (0, Pk.A)(this.focused)), this.notify()
+          for (const EE of this.dpadRepeats.values()) EE.reset();
+          this.stickRepeat.reset(), null !== (EE = this.focused) && void 0 !== EE && EE.isConnected && Yu(this.focused, null, (0, nE.D)(this.focused)), this.notify()
         }
       }
-      setFocus(kk) {
-        var Rk;
+      setFocus(EE) {
+        var mE;
         let {
-          scroll: jk = !0,
-          byUser: rk = !1
+          scroll: XE = !0,
+          byUser: uE = !1
         } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (rk && (this.pendingFocus = null, this.movedInLayer = !0, this.restoredFromMemory = !1, this.restoreOnFocusLoss = !1), kk === this.focused) return;
-        const Yk = null !== (Rk = this.focused) && void 0 !== Rk && Rk.isConnected ? this.focused : null;
-        if (this.focused = kk, kk) {
-          jk && (kk.classList.add(ar), kk.scrollIntoView({
+        if (uE && (this.pendingFocus = null, this.movedInLayer = !0, this.restoredFromMemory = !1, this.restoreOnFocusLoss = !1), EE === this.focused) return;
+        const OE = null !== (mE = this.focused) && void 0 !== mE && mE.isConnected ? this.focused : null;
+        if (this.focused = EE, EE) {
+          XE && (EE.classList.add(zu), EE.scrollIntoView({
             block: "nearest",
             inline: "nearest",
             behavior: "instant"
-          })), rk && ((kk, Rk) => {
-            const jk = Rk.closest("[data-pad-friends-column]");
-            jk && kk && !jk.contains(kk) && (gj = new WeakRef(kk))
-          })(Yk, kk);
-          const Rk = (0, Pk.A)(kk);
-          this.lastFocusedCentre = Rk, this.movedInLayer && this.rememberFocus(kk), mr(Yk, kk, Rk), "false" === kk.getAttribute("aria-pressed") && kk.closest("[data-pad-select-on-focus]") && (0, Pk.c)(kk)
-        } else Yk && mr(Yk, null, (0, Pk.A)(Yk));
+          })), uE && ((EE, mE) => {
+            const XE = mE.closest("[data-pad-friends-column]");
+            XE && EE && !XE.contains(EE) && (rX = new WeakRef(EE))
+          })(OE, EE);
+          const mE = (0, nE.D)(EE);
+          this.lastFocusedCentre = mE, this.movedInLayer && this.rememberFocus(EE), Yu(OE, EE, mE), "false" === EE.getAttribute("aria-pressed") && EE.closest("[data-pad-select-on-focus]") && (0, nE.d)(EE)
+        } else OE && Yu(OE, null, (0, nE.D)(OE));
         this.notify()
       }
-      rememberFocus(kk) {
-        const Rk = this.layerRoot;
-        this.layerKey && Rk && this.memory.remember(this.layerKey, kk, Rk, (() => this.getEnabledCandidates(Rk)))
+      rememberFocus(EE) {
+        const mE = this.layerRoot;
+        this.layerKey && mE && this.memory.remember(this.layerKey, EE, mE, (() => this.getEnabledCandidates(mE)))
       }
-      noteCursorActivation(kk) {
-        const Rk = (0, yr.d)();
-        if (!Rk || !Rk.root.contains(kk)) return;
-        const jk = this.getEnabledCandidates(Rk.root),
-          rk = new Set(jk);
-        let Yk = kk;
-        for (; Yk && !rk.has(Yk);) Yk = Yk === Rk.root ? null : Yk.parentElement;
-        if (!(Yk instanceof HTMLElement)) return;
-        const Qk = (0, yr.n)(Rk.layer);
-        this.memory.enter(Qk), this.memory.remember(Qk, Yk, Rk.root, (() => jk))
+      noteCursorActivation(EE) {
+        const mE = (0, qu.d)();
+        if (!mE || !mE.root.contains(EE)) return;
+        const XE = this.getEnabledCandidates(mE.root),
+          uE = new Set(XE);
+        let OE = EE;
+        for (; OE && !uE.has(OE);) OE = OE === mE.root ? null : OE.parentElement;
+        if (!(OE instanceof HTMLElement)) return;
+        const pE = (0, qu.j)(mE.layer);
+        this.memory.enter(pE), this.memory.remember(pE, OE, mE.root, (() => XE))
       }
-      notePageEnteredByCursor(kk) {
-        return this.memory.enter(kk)
+      notePageEnteredByCursor(EE) {
+        return this.memory.enter(EE)
       }
-      recallStop(kk, Rk) {
-        return this.findRemembered(kk, Rk)
+      recallStop(EE, mE) {
+        return this.findRemembered(EE, mE)
       }
-      focusWhenFound(kk) {
-        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 500,
-          jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      focusWhenFound(EE) {
+        let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 500,
+          XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
         this.pendingFocus = {
-          find: kk,
-          untilMs: performance.now() + Rk,
-          holdWhile: jk
+          find: EE,
+          untilMs: performance.now() + mE,
+          holdWhile: XE
         }
       }
-      getEnabledCandidates(kk) {
-        return (0, Mk.h)(kk).filter((kk => !(0, Mk.D)(kk)))
+      getEnabledCandidates(EE) {
+        return (0, aE.d)(EE).filter((EE => !(0, aE.t)(EE)))
       }
-      onFrame(kk) {
-        var Rk;
-        const jk = (0, yr.d)();
-        if (!jk) return;
-        const rk = null !== (Rk = this.findOpenDropdown(jk)) && void 0 !== Rk ? Rk : jk,
-          Yk = performance.now(),
-          Qk = (0, yr.n)(rk.layer);
-        if (Qk !== this.layerKey || rk.root !== this.layerRoot) {
-          const Rk = this.focused;
-          if (null !== this.layerKey && rk.root === this.layerRoot && Rk && (0, Mk.z)(Rk, rk.root)) this.continueLayer(Qk, Rk), this.wasActive || this.resume(rk.root, Yk);
+      onFrame(EE) {
+        var mE;
+        const XE = (0, qu.d)();
+        if (!XE) return;
+        const uE = null !== (mE = this.findOpenDropdown(XE)) && void 0 !== mE ? mE : XE,
+          OE = performance.now(),
+          pE = (0, qu.j)(uE.layer);
+        if (pE !== this.layerKey || uE.root !== this.layerRoot) {
+          const mE = this.focused;
+          if (null !== this.layerKey && uE.root === this.layerRoot && mE && (0, aE.r)(mE, uE.root)) this.continueLayer(pE, mE), this.wasActive || this.resume(uE.root, OE);
           else {
-            const Rk = !this.wasActive && !kk.wokeDevice,
-              wk = "death" === this.layerKind || Rk,
-              Tk = this.enterLayer(rk, Qk);
-            "popup" !== rk.layer.kind || rk !== jk || Tk ? "menu" === rk.layer.kind && wk && "inGame" === ck.c.get("gameState") && !(0, Tj.h)(3e3) && (this.pressGuardExtends = !0, this.pressGuardUntilMs = Yk + pr.b) : (this.pressGuardExtends = Rk, this.pressGuardUntilMs = Yk + (Rk ? pr.b : wk ? 500 : 250))
+            const mE = !this.wasActive && !EE.wokeDevice,
+              lE = "death" === this.layerKind || mE,
+              UE = this.enterLayer(uE, pE);
+            "popup" !== uE.layer.kind || uE !== XE || UE ? "menu" === uE.layer.kind && lE && "inGame" === DE.e.get("gameState") && !(0, UX.d)(3e3) && (this.pressGuardExtends = !0, this.pressGuardUntilMs = OE + Qu.c) : (this.pressGuardExtends = mE, this.pressGuardUntilMs = OE + (mE ? Qu.c : lE ? 500 : 250))
           }
-        } else this.wasActive || this.resume(rk.root, Yk);
-        if (this.layerKind = rk.layer.kind, this.wasActive || (this.wasActive = !0, this.notify()), kk.wokeDevice && this.focusPointedStop(rk.root), this.validateFocus(rk, Yk), Yk < this.pressGuardUntilMs && this.pressGuardExtends && (kk.wasPressed((0, Uk.k)("menuConfirm")) || kk.wasPressed((0, Uk.k)("menuBack"))) && (this.pressGuardUntilMs = Yk + pr.b), Yk >= this.pressGuardUntilMs && this.handleButtons(kk, rk)) return;
-        const wk = "hybrid" === Br();
-        if (wk && (kk => {
-            const Rk = Ur();
-            return Rk !== br && (br = Rk, Dr.lock()), Dr.update(kk, (0, Ck.j)().moveDeadzone)
-          })(kk.leftStick)) return Tk = this.getHandoff(), Lr = Ar(Tk), Er = Ur(), void Ak.b.handOffHeldInput();
-        var Tk;
-        this.handleDirections(kk, rk, Yk, !wk), this.handleScroll(kk, rk)
+        } else this.wasActive || this.resume(uE.root, OE);
+        if (this.layerKind = uE.layer.kind, this.wasActive || (this.wasActive = !0, this.notify()), EE.wokeDevice && this.focusPointedStop(uE.root), this.validateFocus(uE, OE), OE < this.pressGuardUntilMs && this.pressGuardExtends && (EE.wasPressed((0, CE.g)("menuConfirm")) || EE.wasPressed((0, CE.g)("menuBack"))) && (this.pressGuardUntilMs = OE + Qu.c), OE >= this.pressGuardUntilMs && this.handleButtons(EE, uE)) return;
+        const lE = "hybrid" === ou();
+        if (lE && (EE => {
+            const mE = Cu();
+            return mE !== Pu && (Pu = mE, Au.lock()), Au.update(EE, (0, cE.i)().moveDeadzone)
+          })(EE.leftStick)) return UE = this.getHandoff(), eu = Iu(UE), Lu = Cu(), void IE.e.handOffHeldInput();
+        var UE;
+        this.handleDirections(EE, uE, OE, !lE), this.handleScroll(EE, uE)
       }
-      findOpenDropdown(kk) {
-        const Rk = kk.root.querySelector(ir);
-        if (!Rk || !(0, Mk.v)(Rk)) return null;
-        let jk = this.dropdownLayers.get(Rk);
-        return jk || (this.dropdownLayerCounter++, jk = {
+      findOpenDropdown(EE) {
+        const mE = EE.root.querySelector(wu);
+        if (!mE || !(0, aE.p)(mE)) return null;
+        let XE = this.dropdownLayers.get(mE);
+        return XE || (this.dropdownLayerCounter++, XE = {
           id: `dropdown-${this.dropdownLayerCounter}`,
-          kind: kk.layer.kind,
-          getRoot: () => Rk,
+          kind: EE.layer.kind,
+          getRoot: () => mE,
           close: () => {
-            (0, Pk.i)(Rk)
+            (0, nE.m)(mE)
           },
           memoryKey: null
-        }, this.dropdownLayers.set(Rk, jk)), {
-          layer: jk,
-          root: Rk,
-          order: kk.order
+        }, this.dropdownLayers.set(mE, XE)), {
+          layer: XE,
+          root: mE,
+          order: EE.order
         }
       }
-      focusPointedStop(kk) {
-        const Rk = (0, Ek.c)(),
-          jk = Rk ? document.elementFromPoint(Rk.x, Rk.y) : null;
-        if (!jk || !kk.contains(jk)) return;
-        const rk = gr(jk, kk, this.getEnabledCandidates(kk));
-        rk && this.setFocus(rk, {
+      focusPointedStop(EE) {
+        const mE = (0, LE.e)(),
+          XE = mE ? document.elementFromPoint(mE.x, mE.y) : null;
+        if (!XE || !EE.contains(XE)) return;
+        const uE = ru(XE, EE, this.getEnabledCandidates(EE));
+        uE && this.setFocus(uE, {
           scroll: !1,
           byUser: !0
         })
       }
-      enterLayer(kk, Rk) {
-        const jk = this.beginLayer(kk, Rk),
-          rk = dr();
-        return rk && er(rk, kk.root) ? (this.takeOver(kk.root, rk, this.enteredLayerAtMs), jk) : (this.restoreLayerFocus(kk.root, jk), jk)
+      enterLayer(EE, mE) {
+        const XE = this.beginLayer(EE, mE),
+          uE = Tu();
+        return uE && Zu(uE, EE.root) ? (this.takeOver(EE.root, uE, this.enteredLayerAtMs), XE) : (this.restoreLayerFocus(EE.root, XE), XE)
       }
-      beginLayer(kk, Rk) {
-        return this.layerKey = Rk, this.layerRoot = kk.root, this.lastActivatedKey = null, this.movedInLayer = !1, this.scrolledInLayer = !1, this.restoreOnFocusLoss = !1, this.retryMove = null, this.pendingFocus = null, this.confirmPressedOn = null, this.lastRefocusCheckMs = -1 / 0, this.pressGuardUntilMs = -1 / 0, this.pressGuardExtends = !1, this.enteredLayerAtMs = performance.now(), this.lastFocusedCentre = null, this.memory.enter(Rk)
+      beginLayer(EE, mE) {
+        return this.layerKey = mE, this.layerRoot = EE.root, this.lastActivatedKey = null, this.movedInLayer = !1, this.scrolledInLayer = !1, this.restoreOnFocusLoss = !1, this.retryMove = null, this.pendingFocus = null, this.confirmPressedOn = null, this.lastRefocusCheckMs = -1 / 0, this.pressGuardUntilMs = -1 / 0, this.pressGuardExtends = !1, this.enteredLayerAtMs = performance.now(), this.lastFocusedCentre = null, this.memory.enter(mE)
       }
-      restoreLayerFocus(kk, Rk) {
-        const jk = Rk && this.layerKey ? this.findRemembered(kk, this.layerKey) : null;
-        this.restoredFromMemory = null !== jk, this.setFocus(null !== jk && void 0 !== jk ? jk : this.pickInitial(kk, {
+      restoreLayerFocus(EE, mE) {
+        const XE = mE && this.layerKey ? this.findRemembered(EE, this.layerKey) : null;
+        this.restoredFromMemory = null !== XE, this.setFocus(null !== XE && void 0 !== XE ? XE : this.pickInitial(EE, {
           waitForContent: !0
         }))
       }
-      continueLayer(kk, Rk) {
-        this.layerKey = kk;
-        const jk = this.memory.enter(kk);
-        this.restoreOnFocusLoss = jk, this.movedInLayer && !jk && this.rememberFocus(Rk)
+      continueLayer(EE, mE) {
+        this.layerKey = EE;
+        const XE = this.memory.enter(EE);
+        this.restoreOnFocusLoss = XE, this.movedInLayer && !XE && this.rememberFocus(mE)
       }
-      resume(kk, Rk) {
-        var jk;
-        const rk = dr();
-        rk && er(rk, kk) ? this.takeOver(kk, rk, Rk) : null !== (jk = this.focused) && void 0 !== jk && jk.isConnected && mr(null, this.focused, (0, Pk.A)(this.focused))
+      resume(EE, mE) {
+        var XE;
+        const uE = Tu();
+        uE && Zu(uE, EE) ? this.takeOver(EE, uE, mE) : null !== (XE = this.focused) && void 0 !== XE && XE.isConnected && Yu(null, this.focused, (0, nE.D)(this.focused))
       }
-      pickPreferred(kk) {
-        var Rk;
-        return null !== (Rk = this.layerKey ? this.findRemembered(kk, this.layerKey) : null) && void 0 !== Rk ? Rk : this.pickInitial(kk, {
+      pickPreferred(EE) {
+        var mE;
+        return null !== (mE = this.layerKey ? this.findRemembered(EE, this.layerKey) : null) && void 0 !== mE ? mE : this.pickInitial(EE, {
           waitForContent: !0
         })
       }
-      findRemembered(kk, Rk) {
-        return this.memory.has(Rk) ? this.memory.recall(Rk, this.getEnabledCandidates(kk)) : null
+      findRemembered(EE, mE) {
+        return this.memory.has(mE) ? this.memory.recall(mE, this.getEnabledCandidates(EE)) : null
       }
       getHandoff() {
-        var kk, Rk, jk;
-        const rk = null !== (kk = this.focused) && void 0 !== kk && kk.isConnected ? this.focused : null,
-          Yk = null !== (Rk = this.layerRoot) && void 0 !== Rk && Rk.isConnected ? this.layerRoot : null;
+        var EE, mE, XE;
+        const uE = null !== (EE = this.focused) && void 0 !== EE && EE.isConnected ? this.focused : null,
+          OE = null !== (mE = this.layerRoot) && void 0 !== mE && mE.isConnected ? this.layerRoot : null;
         return {
-          point: rk ? (0, Pk.A)(rk) : null !== (jk = this.lastFocusedCentre) && void 0 !== jk ? jk : this.getLayerStartPoint(Yk),
-          element: rk,
+          point: uE ? (0, nE.D)(uE) : null !== (XE = this.lastFocusedCentre) && void 0 !== XE ? XE : this.getLayerStartPoint(OE),
+          element: uE,
           direction: null
         }
       }
-      getLayerStartPoint(kk) {
-        if (!kk) return {
+      getLayerStartPoint(EE) {
+        if (!EE) return {
           x: window.innerWidth / 2,
           y: window.innerHeight / 2
         };
-        const Rk = this.pickInitial(kk, {
+        const mE = this.pickInitial(EE, {
           includeDisabled: !0
         });
-        return (0, Pk.A)(null !== Rk && void 0 !== Rk ? Rk : kk)
+        return (0, nE.D)(null !== mE && void 0 !== mE ? mE : EE)
       }
-      takeOver(kk, Rk, jk) {
+      takeOver(EE, mE, XE) {
         const {
-          element: rk,
-          direction: Yk,
-          point: Qk
-        } = Rk, wk = rk instanceof HTMLElement && (0, Mk.z)(rk, kk) ? rk : null;
-        if (!Yk) {
-          const Rk = this.focused;
-          return wk ? this.setFocus(wk, {
+          element: uE,
+          direction: OE,
+          point: pE
+        } = mE, lE = uE instanceof HTMLElement && (0, aE.r)(uE, EE) ? uE : null;
+        if (!OE) {
+          const mE = this.focused;
+          return lE ? this.setFocus(lE, {
             scroll: !1,
             byUser: !0
-          }) : this.focusNearest(kk, Qk), void(this.focused && this.focused === Rk && this.focused.isConnected && mr(null, this.focused, (0, Pk.A)(this.focused)))
+          }) : this.focusNearest(EE, pE), void(this.focused && this.focused === mE && this.focused.isConnected && Yu(null, this.focused, (0, nE.D)(this.focused)))
         }
-        if (this.dpadRepeats.get(Yk).update(!0, jk), wk) return this.setFocus(wk, {
+        if (this.dpadRepeats.get(OE).update(!0, XE), lE) return this.setFocus(lE, {
           scroll: !1,
           byUser: !0
-        }), void this.move(kk, Yk, jk, !0);
-        const Tk = this.getEnabledCandidates(kk),
-          ck = Tk.map(hr),
-          yk = Kj(new DOMRect(Qk.x, Qk.y, 0, 0), ck, Yk),
-          Uk = yk >= 0 ? yk : Hj(Qk, ck);
-        this.setFocus(Uk >= 0 ? Tk[Uk] : this.pickInitial(kk), {
+        }), void this.move(EE, OE, XE, !0);
+        const UE = this.getEnabledCandidates(EE),
+          DE = UE.map(ku),
+          qE = jX(new DOMRect(pE.x, pE.y, 0, 0), DE, OE),
+          CE = qE >= 0 ? qE : sX(pE, DE);
+        this.setFocus(CE >= 0 ? UE[CE] : this.pickInitial(EE), {
           byUser: !0
         })
       }
-      focusNearest(kk, Rk) {
-        const jk = this.getEnabledCandidates(kk),
-          rk = Hj(Rk, jk.map(hr));
-        this.setFocus(rk >= 0 ? jk[rk] : this.pickInitial(kk), {
+      focusNearest(EE, mE) {
+        const XE = this.getEnabledCandidates(EE),
+          uE = sX(mE, XE.map(ku));
+        this.setFocus(uE >= 0 ? XE[uE] : this.pickInitial(EE), {
           byUser: !0
         })
       }
-      pickDefault(kk) {
+      pickDefault(EE) {
         let {
-          includeDisabled: Rk = !1,
-          exclude: jk = null
+          includeDisabled: mE = !1,
+          exclude: XE = null
         } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const rk = [...kk.querySelectorAll(fr)].filter((rk => (null === jk || void 0 === jk || !jk.has(rk)) && (Rk ? (0, Mk.F)(rk, kk) : (0, Mk.z)(rk, kk)))),
-          Yk = tr(rk.map(Zr));
-        return Yk >= 0 ? rk[Yk] : null
+        const uE = [...EE.querySelectorAll(Fu)].filter((uE => (null === XE || void 0 === XE || !XE.has(uE)) && (mE ? (0, aE.x)(uE, EE) : (0, aE.r)(uE, EE)))),
+          OE = fu(uE.map(Ru));
+        return OE >= 0 ? uE[OE] : null
       }
-      pickNewAreaStart(kk, Rk) {
-        const jk = [...kk.querySelectorAll(ur)].filter(Mk.v);
-        for (const rk of [...(0, Mk.j)(kk), ...jk]) {
-          if (Rk.has(rk)) continue;
-          const kk = this.getEnabledCandidates(rk),
-            jk = tr(kk.map(Zr));
-          if (jk >= 0) return kk[jk]
+      pickNewAreaStart(EE, mE) {
+        const XE = [...EE.querySelectorAll(nu)].filter(aE.p);
+        for (const uE of [...(0, aE.h)(EE), ...XE]) {
+          if (mE.has(uE)) continue;
+          const EE = this.getEnabledCandidates(uE),
+            XE = fu(EE.map(Ru));
+          if (XE >= 0) return EE[XE]
         }
         return null
       }
-      pickInitial(kk) {
+      pickInitial(EE) {
         let {
-          includeDisabled: Rk = !1,
-          waitForContent: jk = !1,
-          enteredAtMs: rk = this.enteredLayerAtMs
+          includeDisabled: mE = !1,
+          waitForContent: XE = !1,
+          enteredAtMs: uE = this.enteredLayerAtMs
         } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const Yk = this.pickDefault(kk, {
-          includeDisabled: Rk
+        const OE = this.pickDefault(EE, {
+          includeDisabled: mE
         });
-        if (Yk) return Yk;
-        const Qk = kk => Rk ? (0, Mk.h)(kk) : this.getEnabledCandidates(kk);
-        let wk = [];
-        for (const Ck of (0, Mk.j)(kk))
-          if (wk = Qk(Ck), wk.length > 0) break;
-        if (0 === wk.length) {
-          if (jk && performance.now() - rk < 1e4 && (0, Mk.r)(kk)) return null;
-          wk = Qk(kk)
+        if (OE) return OE;
+        const pE = EE => mE ? (0, aE.d)(EE) : this.getEnabledCandidates(EE);
+        let lE = [];
+        for (const cE of (0, aE.h)(EE))
+          if (lE = pE(cE), lE.length > 0) break;
+        if (0 === lE.length) {
+          if (XE && performance.now() - uE < 1e4 && (0, aE.m)(EE)) return null;
+          lE = pE(EE)
         }
-        const Tk = wk.map(hr),
-          ck = Xk(null),
-          yk = wk.filter(((kk, Rk) => xk(Tk[Rk], ck))),
-          Uk = yk.length > 0 ? yk : wk,
-          Ak = tr(Uk.map(Zr));
-        return Ak >= 0 ? Uk[Ak] : null
+        const UE = lE.map(ku),
+          DE = fE(null),
+          qE = lE.filter(((EE, mE) => KE(UE[mE], DE))),
+          CE = qE.length > 0 ? qE : lE,
+          IE = fu(CE.map(Ru));
+        return IE >= 0 ? CE[IE] : null
       }
-      validateFocus(kk, Rk) {
+      validateFocus(EE, mE) {
         if (this.pendingFocus) {
-          var jk, rk;
-          const Yk = this.pendingFocus.find();
-          if (Yk && (0, Mk.z)(Yk, kk.root)) return this.pendingFocus = null, void this.setFocus(Yk, {
+          var XE, uE;
+          const OE = this.pendingFocus.find();
+          if (OE && (0, aE.r)(OE, EE.root)) return this.pendingFocus = null, void this.setFocus(OE, {
             byUser: !0
           });
-          Rk > this.pendingFocus.untilMs && (null === (jk = (rk = this.pendingFocus).holdWhile) || void 0 === jk || !jk.call(rk)) && (this.pendingFocus = null)
+          mE > this.pendingFocus.untilMs && (null === (XE = (uE = this.pendingFocus).holdWhile) || void 0 === XE || !XE.call(uE)) && (this.pendingFocus = null)
         }
-        const Yk = this.focused,
-          Qk = !!Yk && (0, Mk.z)(Yk, kk.root);
-        if (!(!Qk && Yk && Yk === this.lastActivated && Rk - this.lastActivatedAtMs < 5e3 && kk.root.contains(Yk) && (0, Mk.v)(Yk) && (0, Mk.D)(Yk))) {
-          if (!Qk && this.restoreOnFocusLoss && this.layerKey) return this.restoreOnFocusLoss = !1, this.movedInLayer = !1, this.scrolledInLayer = !1, this.enteredLayerAtMs = Rk, void this.restoreLayerFocus(kk.root, !0);
-          if ((!Qk || !this.movedInLayer && !this.scrolledInLayer) && !(Rk - this.lastRefocusCheckMs < (Qk ? 200 : 50)))
-            if (this.lastRefocusCheckMs = Rk, Qk) {
-              const jk = Rk - this.enteredLayerAtMs < 15e3 ? this.pickPreferred(kk.root) : null,
-                rk = null !== jk && void 0 !== jk ? jk : this.restoredFromMemory ? null : this.pickDefault(kk.root);
-              rk && rk !== Yk && this.setFocus(rk)
+        const OE = this.focused,
+          pE = !!OE && (0, aE.r)(OE, EE.root);
+        if (!(!pE && OE && OE === this.lastActivated && mE - this.lastActivatedAtMs < 5e3 && EE.root.contains(OE) && (0, aE.p)(OE) && (0, aE.t)(OE))) {
+          if (!pE && this.restoreOnFocusLoss && this.layerKey) return this.restoreOnFocusLoss = !1, this.movedInLayer = !1, this.scrolledInLayer = !1, this.enteredLayerAtMs = mE, void this.restoreLayerFocus(EE.root, !0);
+          if ((!pE || !this.movedInLayer && !this.scrolledInLayer) && !(mE - this.lastRefocusCheckMs < (pE ? 200 : 50)))
+            if (this.lastRefocusCheckMs = mE, pE) {
+              const XE = mE - this.enteredLayerAtMs < 15e3 ? this.pickPreferred(EE.root) : null,
+                uE = null !== XE && void 0 !== XE ? XE : this.restoredFromMemory ? null : this.pickDefault(EE.root);
+              uE && uE !== OE && this.setFocus(uE)
             } else {
               if (this.lastFocusedCentre && this.movedInLayer) {
-                const Rk = this.pendingFocus;
-                return this.focusNearest(kk.root, this.lastFocusedCentre), void(this.pendingFocus = Rk)
+                const mE = this.pendingFocus;
+                return this.focusNearest(EE.root, this.lastFocusedCentre), void(this.pendingFocus = mE)
               }
-              this.setFocus(this.pickPreferred(kk.root))
+              this.setFocus(this.pickPreferred(EE.root))
             }
         }
       }
-      handleButtons(kk, Rk) {
-        if (kk.wasPressed((0, Uk.k)("menuToggleCursor"))) return Ir(this.getHandoff()), !0;
-        if (kk.wasPressed((0, Uk.k)("menuBack"))) {
-          const kk = (0, Pk.i)(Rk.root);
-          return kk ? this.setFocus(kk, {
+      handleButtons(EE, mE) {
+        if (EE.wasPressed((0, CE.g)("menuToggleCursor"))) return Ju(this.getHandoff()), !0;
+        if (EE.wasPressed((0, CE.g)("menuBack"))) {
+          const EE = (0, nE.m)(mE.root);
+          return EE ? this.setFocus(EE, {
             byUser: !0
-          }) : ej(this, Rk.root) || ((0, Pk.f)(Rk.root) ? this.returnToOpener(Rk.root) : this.backToStrip(Rk.root) || (0, yr.b)()), !0
+          }) : ZX(this, mE.root) || ((0, nE.h)(mE.root) ? this.returnToOpener(mE.root) : this.backToStrip(mE.root) || (0, qu.c)()), !0
         }
-        const jk = (0, Uk.k)("menuConfirm");
-        var rk, Yk, Qk;
-        kk.wasPressed(jk) && (this.confirmPressedOn = null !== (rk = this.focused) && void 0 !== rk && rk.closest("[data-pad-arming]") ? null : this.focused, this.confirmRepeatKey = null !== (Yk = null === (Qk = this.focused) || void 0 === Qk ? void 0 : Qk.getAttribute("data-pad-repeat")) && void 0 !== Yk ? Yk : null, this.confirmRepeated = kk.wokeDevice, this.confirmRepeat.reset(), this.confirmRepeat.update(!0, performance.now()));
-        if (kk.wasReleased(jk)) {
-          const kk = this.confirmPressedOn;
-          if (this.confirmPressedOn = null, kk && !this.confirmRepeated && kk === this.focused && kk.isConnected && !(0, Mk.D)(kk)) {
-            const jk = kk.matches("[data-pad-tab]") ? kk.closest(sr) : null;
-            jk ? this.enterTab(kk, jk, Rk.root, performance.now()) : this.activate(kk)
+        const XE = (0, CE.g)("menuConfirm");
+        var uE, OE, pE;
+        EE.wasPressed(XE) && (this.confirmPressedOn = null !== (uE = this.focused) && void 0 !== uE && uE.closest("[data-pad-arming]") ? null : this.focused, this.confirmRepeatKey = null !== (OE = null === (pE = this.focused) || void 0 === pE ? void 0 : pE.getAttribute("data-pad-repeat")) && void 0 !== OE ? OE : null, this.confirmRepeated = EE.wokeDevice, this.confirmRepeat.reset(), this.confirmRepeat.update(!0, performance.now()));
+        if (EE.wasReleased(XE)) {
+          const EE = this.confirmPressedOn;
+          if (this.confirmPressedOn = null, EE && !this.confirmRepeated && EE === this.focused && EE.isConnected && !(0, aE.t)(EE)) {
+            const XE = EE.matches("[data-pad-tab]") ? EE.closest(vu) : null;
+            XE ? this.enterTab(EE, XE, mE.root, performance.now()) : this.activate(EE)
           }
           return !0
         }
-        return this.repeatConfirm(kk, jk), wr(this, kk, Rk)
+        return this.repeatConfirm(EE, XE), lu(this, EE, mE)
       }
-      repeatConfirm(kk, Rk) {
-        const jk = this.confirmPressedOn;
-        jk && null !== this.confirmRepeatKey && kk.isHeld(Rk) && (jk === this.focused && jk.isConnected && !(0, Mk.D)(jk) && jk.getAttribute("data-pad-repeat") === this.confirmRepeatKey ? jk.hasAttribute("data-pad-repeat-wait") || this.confirmRepeat.update(!0, performance.now()) && (this.confirmRepeated = !0, this.activate(jk)) : this.confirmRepeatKey = null)
+      repeatConfirm(EE, mE) {
+        const XE = this.confirmPressedOn;
+        XE && null !== this.confirmRepeatKey && EE.isHeld(mE) && (XE === this.focused && XE.isConnected && !(0, aE.t)(XE) && XE.getAttribute("data-pad-repeat") === this.confirmRepeatKey ? XE.hasAttribute("data-pad-repeat-wait") || this.confirmRepeat.update(!0, performance.now()) && (this.confirmRepeated = !0, this.activate(XE)) : this.confirmRepeatKey = null)
       }
-      backToStrip(kk) {
-        const Rk = this.focused;
-        if (!(0, Ck.j)().menuBackToCategories) return !1;
-        const jk = null !== Rk && void 0 !== Rk && Rk.isConnected ? this.tabStripNav.backToStrip(Rk, this.getEnabledCandidates(kk), kk) : null;
-        return jk && this.setFocus(jk, {
+      backToStrip(EE) {
+        const mE = this.focused;
+        if (!(0, cE.i)().menuBackToCategories) return !1;
+        const XE = null !== mE && void 0 !== mE && mE.isConnected ? this.tabStripNav.backToStrip(mE, this.getEnabledCandidates(EE), EE) : null;
+        return XE && this.setFocus(XE, {
           byUser: !0
-        }), null !== jk
+        }), null !== XE
       }
-      returnToOpener(kk) {
-        const Rk = this.lastActivatedKey;
-        Rk && (this.lastActivatedKey = null, this.focusWhenFound((() => {
-          var jk;
-          return null !== (jk = this.getEnabledCandidates(kk).find((kk => (0, Pk.D)(kk) === Rk))) && void 0 !== jk ? jk : null
+      returnToOpener(EE) {
+        const mE = this.lastActivatedKey;
+        mE && (this.lastActivatedKey = null, this.focusWhenFound((() => {
+          var XE;
+          return null !== (XE = this.getEnabledCandidates(EE).find((EE => (0, nE.F)(EE) === mE))) && void 0 !== XE ? XE : null
         })))
       }
-      activate(kk) {
-        var Rk;
-        if ((0, zr.b)(kk) || (0, Pk.G)(kk)) return;
-        this.lastActivatedKey = null !== (Rk = (0, Pk.D)(kk)) && void 0 !== Rk ? Rk : this.lastActivatedKey, this.lastActivated = kk, this.lastActivatedAtMs = performance.now(), this.rememberFocus(kk);
-        const jk = this.layerRoot;
-        if (jk) {
-          const Rk = new Set(jk.querySelectorAll(fr)),
-            rk = new Set(jk.querySelectorAll(`[data-pad-initial-area], ${ur}`)),
-            Yk = this.lastActivatedAtMs;
+      activate(EE) {
+        var mE;
+        if ((0, Su.d)(EE) || (0, nE.J)(EE)) return;
+        this.lastActivatedKey = null !== (mE = (0, nE.F)(EE)) && void 0 !== mE ? mE : this.lastActivatedKey, this.lastActivated = EE, this.lastActivatedAtMs = performance.now(), this.rememberFocus(EE);
+        const XE = this.layerRoot;
+        if (XE) {
+          const mE = new Set(XE.querySelectorAll(Fu)),
+            uE = new Set(XE.querySelectorAll(`[data-pad-initial-area], ${nu}`)),
+            OE = this.lastActivatedAtMs;
           this.focusWhenFound((() => {
-            var Yk;
-            return (0, Mk.z)(kk, jk) ? null : null !== (Yk = this.pickDefault(jk, {
-              exclude: Rk
-            })) && void 0 !== Yk ? Yk : this.pickNewAreaStart(jk, rk)
-          }), 5e3, (() => kk.isConnected && (0, Mk.D)(kk) && performance.now() - Yk < 6e4))
-        }(0, Pk.c)(kk), (0, Pk.g)(kk)
+            var OE;
+            return (0, aE.r)(EE, XE) ? null : null !== (OE = this.pickDefault(XE, {
+              exclude: mE
+            })) && void 0 !== OE ? OE : this.pickNewAreaStart(XE, uE)
+          }), 5e3, (() => EE.isConnected && (0, aE.t)(EE) && performance.now() - OE < 6e4))
+        }(0, nE.d)(EE), (0, nE.i)(EE)
       }
-      handleDirections(kk, Rk, jk, rk) {
-        const Yk = Jj(Rk.layer.kind) ? (0, Uk.k)("chat") : null;
-        for (const Tk of Gk.v) {
-          this.dpadRepeats.get(Tk).update(kk.isHeld(Tk), jk) && (Tk !== Yk || kk.wasPressed(Tk)) && this.move(Rk.root, Tk, jk, !0)
+      handleDirections(EE, mE, XE, uE) {
+        const OE = WX(mE.layer.kind) ? (0, CE.g)("chat") : null;
+        for (const UE of ME.u) {
+          this.dpadRepeats.get(UE).update(EE.isHeld(UE), XE) && (UE !== OE || EE.wasPressed(UE)) && this.move(mE.root, UE, XE, !0)
         }
-        const Qk = rk ? (0, Gk.f)(kk.leftStick, (0, Ck.j)().moveDeadzone) : {
+        const pE = uE ? (0, ME.g)(EE.leftStick, (0, cE.i)().moveDeadzone) : {
             x: 0,
             y: 0
           },
-          wk = this.stickRepeat.update((0, Gk.cb)(Qk), jk);
-        if (wk && this.move(Rk.root, wk, jk, !0), this.retryMove && jk >= this.retryMove.atMs) {
+          lE = this.stickRepeat.update((0, ME._)(pE), XE);
+        if (lE && this.move(mE.root, lE, XE, !0), this.retryMove && XE >= this.retryMove.atMs) {
           const {
-            direction: kk
+            direction: EE
           } = this.retryMove;
-          this.retryMove = null, this.move(Rk.root, kk, jk, !1)
+          this.retryMove = null, this.move(mE.root, EE, XE, !1)
         }
       }
-      move(kk, Rk, jk, rk) {
-        var Yk;
-        let Qk = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        if (this.pendingFocus && this.pendingFocus === (null === (Yk = this.tabOpenWait) || void 0 === Yk ? void 0 : Yk.wait) && Rk === this.tabOpenWait.direction) return;
+      move(EE, mE, XE, uE) {
+        var OE;
+        let pE = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        if (this.pendingFocus && this.pendingFocus === (null === (OE = this.tabOpenWait) || void 0 === OE ? void 0 : OE.wait) && mE === this.tabOpenWait.direction) return;
         this.pendingFocus = null;
-        const wk = this.focused;
-        if (!wk || !wk.isConnected) {
-          const Rk = this.pickInitial(kk);
-          return void(Rk && this.setFocus(Rk, {
+        const lE = this.focused;
+        if (!lE || !lE.isConnected) {
+          const mE = this.pickInitial(EE);
+          return void(mE && this.setFocus(mE, {
             byUser: !0
           }))
         }
-        const Tk = "Left" === Rk || "Right" === Rk,
-          ck = Tk ? (0, zr.b)(wk) : null;
-        if (ck) return void ck.adjust("Left" === Rk ? -1 : 1);
-        const yk = kk => null !== kk.closest("[data-pad-friends-column]"),
-          Uk = yk(wk),
-          Ak = hr(wk),
-          Ck = Tk || wk.closest(sr) ? null : (kk => {
-            const Rk = new Map;
-            return jk => {
-              const rk = jk.closest(sr);
-              if (!rk) return !1;
-              let Yk = Rk.get(rk);
-              if (void 0 === Yk) {
-                const jk = hr(rk);
-                Yk = nj(kk, jk) && (jk.right <= kk.left || jk.left >= kk.right), Rk.set(rk, Yk)
+        const UE = "Left" === mE || "Right" === mE,
+          DE = UE ? (0, Su.d)(lE) : null;
+        if (DE) return void DE.adjust("Left" === mE ? -1 : 1);
+        const qE = EE => null !== EE.closest("[data-pad-friends-column]"),
+          CE = qE(lE),
+          IE = ku(lE),
+          cE = UE || lE.closest(vu) ? null : (EE => {
+            const mE = new Map;
+            return XE => {
+              const uE = XE.closest(vu);
+              if (!uE) return !1;
+              let OE = mE.get(uE);
+              if (void 0 === OE) {
+                const XE = ku(uE);
+                OE = hX(EE, XE) && (XE.right <= EE.left || XE.left >= EE.right), mE.set(uE, OE)
               }
-              return Yk
+              return OE
             }
-          })(Ak),
-          Ek = null !== wk.closest(Vr),
-          Gk = this.getEnabledCandidates(kk).filter((kk => kk !== wk && (Tk || yk(kk) === Uk) && !(null !== Ck && void 0 !== Ck && Ck(kk)) && (Ek || !kk.closest(Vr)))),
-          Lk = Gk.map(hr),
-          Dk = pk(wk, "y", kk),
-          bk = Xk(Dk);
-        if (!Qk && !xk(Ak, bk)) {
-          const kk = Gk.filter(((kk, Rk) => xk(Lk[Rk], bk)));
-          if (kk.length > 0) {
-            const Rk = {
-              x: bk.left + bk.width / 2,
-              y: bk.top + bk.height / 2
+          })(IE),
+          LE = null !== lE.closest(Gu),
+          ME = this.getEnabledCandidates(EE).filter((EE => EE !== lE && (UE || qE(EE) === CE) && !(null !== cE && void 0 !== cE && cE(EE)) && (LE || !EE.closest(Gu)))),
+          eE = ME.map(ku),
+          AE = QE(lE, "y", EE),
+          PE = fE(AE);
+        if (!pE && !KE(IE, PE)) {
+          const EE = ME.filter(((EE, mE) => KE(eE[mE], PE)));
+          if (EE.length > 0) {
+            const mE = {
+              x: PE.left + PE.width / 2,
+              y: PE.top + PE.height / 2
             };
-            return void this.setFocus(kk[Hj(Rk, kk.map(hr))], {
+            return void this.setFocus(EE[sX(mE, EE.map(ku))], {
               byUser: !0
             })
           }
         }
-        const Bk = Tk ? ((kk, Rk, jk) => {
-            const rk = hr(kk),
-              Yk = kk.closest(sr),
-              Qk = Yk ? hr(Yk) : null;
-            return Rk.map(((Rk, wk) => {
-              const Tk = jk[wk];
-              if (Tk.bottom > rk.top && Tk.top < rk.bottom) return !0;
-              const ck = Rk.closest(sr);
-              if (Yk && Qk) return ck !== Yk && (null !== ck || Tk.bottom <= Qk.top || Tk.top >= Qk.bottom);
-              if (ck) return !nj(rk, hr(ck));
-              let yk = kk;
-              for (let jk = kk.parentElement; jk && !jk.contains(Rk); jk = jk.parentElement) yk = jk;
-              const Uk = hr(yk);
-              return Tk.right > Uk.left && Tk.left < Uk.right
+        const oE = UE ? ((EE, mE, XE) => {
+            const uE = ku(EE),
+              OE = EE.closest(vu),
+              pE = OE ? ku(OE) : null;
+            return mE.map(((mE, lE) => {
+              const UE = XE[lE];
+              if (UE.bottom > uE.top && UE.top < uE.bottom) return !0;
+              const DE = mE.closest(vu);
+              if (OE && pE) return DE !== OE && (null !== DE || UE.bottom <= pE.top || UE.top >= pE.bottom);
+              if (DE) return !hX(uE, ku(DE));
+              let qE = EE;
+              for (let XE = EE.parentElement; XE && !XE.contains(mE); XE = XE.parentElement) qE = XE;
+              const CE = ku(qE);
+              return UE.right > CE.left && UE.left < CE.right
             }))
-          })(wk, Gk, Lk) : void 0,
-          Ik = Tk && !wk.closest(sr) ? (kk => kk.map((kk => !kk.closest(Hr))))(Gk) : void 0,
-          dk = ((kk, Rk) => {
-            const jk = [];
-            for (let Yk = kk; Yk; Yk = Yk.parentElement) jk.push(Yk);
-            const rk = new Map;
-            return jk.forEach(((kk, Rk) => {
-              rk.set(kk, jk.length - 1 - Rk)
-            })), Rk.map((kk => {
-              for (let Rk = kk; Rk; Rk = Rk.parentElement) {
-                const kk = rk.get(Rk);
-                if (void 0 !== kk) return kk
+          })(lE, ME, eE) : void 0,
+          JE = UE && !lE.closest(vu) ? (EE => EE.map((EE => !EE.closest(su))))(ME) : void 0,
+          TE = ((EE, mE) => {
+            const XE = [];
+            for (let OE = EE; OE; OE = OE.parentElement) XE.push(OE);
+            const uE = new Map;
+            return XE.forEach(((EE, mE) => {
+              uE.set(EE, XE.length - 1 - mE)
+            })), mE.map((EE => {
+              for (let mE = EE; mE; mE = mE.parentElement) {
+                const EE = uE.get(mE);
+                if (void 0 !== EE) return EE
               }
               return -1
             }))
-          })(wk, Gk),
-          lk = Tk ? "x" : "y",
-          Sk = pk(wk, lk, kk);
-        let qk = Kj(Ak, Lk, Rk, dk, Bk, Ik);
-        if (qk >= 0 && Sk && !Sk.contains(Gk[qk])) {
-          const kk = Gk.flatMap(((kk, Rk) => Sk.contains(kk) ? [Rk] : [])),
-            jk = Rk => Rk && kk.map((kk => Rk[kk])),
-            rk = Kj(Ak, kk.map((kk => Lk[kk])), Rk, kk.map((kk => dk[kk])), jk(Bk), jk(Ik));
-          qk = rk >= 0 ? kk[rk] : qk
+          })(lE, ME),
+          yE = UE ? "x" : "y",
+          bE = QE(lE, yE, EE);
+        let HE = jX(IE, eE, mE, TE, oE, JE);
+        if (HE >= 0 && bE && !bE.contains(ME[HE])) {
+          const EE = ME.flatMap(((EE, mE) => bE.contains(EE) ? [mE] : [])),
+            XE = mE => mE && EE.map((EE => mE[EE])),
+            uE = jX(IE, EE.map((EE => eE[EE])), mE, EE.map((EE => TE[EE])), XE(oE), XE(JE));
+          HE = uE >= 0 ? EE[uE] : HE
         }
-        if (qk >= 0) return void this.moveTo(wk, Gk[qk], Gk, kk, Rk, Qk);
-        if (!rk) return;
-        const nk = "Right" === Rk || "Down" === Rk ? 1 : -1;
-        if (Sk && Zk(Sk, lk, nk)) {
-          const kk = "y" === lk ? Sk.clientHeight : Sk.clientWidth;
-          tk(Sk, lk, nk * kk * .5), this.retryMove = {
-            direction: Rk,
-            atMs: jk + 80
+        if (HE >= 0) return void this.moveTo(lE, ME[HE], ME, EE, mE, pE);
+        if (!uE) return;
+        const hE = "Right" === mE || "Down" === mE ? 1 : -1;
+        if (bE && RE(bE, yE, hE)) {
+          const EE = "y" === yE ? bE.clientHeight : bE.clientWidth;
+          BE(bE, yE, hE * EE * .5), this.retryMove = {
+            direction: mE,
+            atMs: XE + 80
           }
         }
       }
-      moveTo(kk, Rk, jk, rk, Yk, Qk) {
-        const wk = this.tabStripNav.findTabContent(kk, Rk, rk);
-        wk && "true" !== kk.dataset.padSelected ? this.openTab(kk, wk, rk, Yk) : Qk && !wk || this.setFocus(this.tabStripNav.redirect(kk, Rk, jk, rk), {
+      moveTo(EE, mE, XE, uE, OE, pE) {
+        const lE = this.tabStripNav.findTabContent(EE, mE, uE);
+        lE && "true" !== EE.dataset.padSelected ? this.openTab(EE, lE, uE, OE) : pE && !lE || this.setFocus(this.tabStripNav.redirect(EE, mE, XE, uE), {
           byUser: !0
         })
       }
-      openTab(kk, Rk, jk, rk) {
-        (0, Pk.c)(kk), this.focusWhenFound((() => "true" !== kk.dataset.padSelected ? null : this.tabStripNav.pickContentStart(Rk, this.getEnabledCandidates(jk), jk)), 3e3), this.tabOpenWait = {
+      openTab(EE, mE, XE, uE) {
+        (0, nE.d)(EE), this.focusWhenFound((() => "true" !== EE.dataset.padSelected ? null : this.tabStripNav.pickContentStart(mE, this.getEnabledCandidates(XE), XE)), 3e3), this.tabOpenWait = {
           wait: this.pendingFocus,
-          direction: rk
+          direction: uE
         }
       }
-      enterTab(kk, Rk, jk, rk) {
-        this.move(jk, (kk => {
-          const Rk = [...kk.querySelectorAll(xr)].filter((Rk => Rk.closest(Xr) === kk));
-          if (Rk.length >= 2) {
-            const kk = Rk[0].getBoundingClientRect(),
-              jk = Rk[1].getBoundingClientRect();
-            return Math.abs(jk.top - kk.top) > Math.abs(jk.left - kk.left) ? "Right" : "Down"
+      enterTab(EE, mE, XE, uE) {
+        this.move(XE, (EE => {
+          const mE = [...EE.querySelectorAll(gu)].filter((mE => mE.closest(Ku) === EE));
+          if (mE.length >= 2) {
+            const EE = mE[0].getBoundingClientRect(),
+              XE = mE[1].getBoundingClientRect();
+            return Math.abs(XE.top - EE.top) > Math.abs(XE.left - EE.left) ? "Right" : "Down"
           }
-          const jk = kk.getBoundingClientRect();
-          return jk.height > jk.width ? "Right" : "Down"
-        })(Rk), rk, !1, !0), this.focused !== kk || this.pendingFocus || this.activate(kk)
+          const XE = EE.getBoundingClientRect();
+          return XE.height > XE.width ? "Right" : "Down"
+        })(mE), uE, !1, !0), this.focused !== EE || this.pendingFocus || this.activate(EE)
       }
-      handleScroll(kk, Rk) {
-        const jk = (0, Gk.f)(kk.rightStick, .2);
-        if (0 === jk.x && 0 === jk.y) return void(this.scrollRemainder = {
+      handleScroll(EE, mE) {
+        const XE = (0, ME.g)(EE.rightStick, .2);
+        if (0 === XE.x && 0 === XE.y) return void(this.scrollRemainder = {
           x: 0,
           y: 0
         });
-        const rk = kk.dtMs / 1e3;
-        for (const Qk of ["x", "y"]) {
-          var Yk;
-          const kk = jk[Qk];
-          if (0 === kk) continue;
-          const wk = null !== (Yk = pk(this.focused, Qk, Rk.root)) && void 0 !== Yk ? Yk : Fk(Rk.root, Qk);
-          if (!wk) continue;
-          const Tk = Math.sign(kk) * kk * kk * 1500 * rk + this.scrollRemainder[Qk],
-            ck = Math.trunc(Tk);
-          this.scrollRemainder[Qk] = Tk - ck, 0 !== ck && (tk(wk, Qk, ck), this.scrolledInLayer = !0)
+        const uE = EE.dtMs / 1e3;
+        for (const pE of ["x", "y"]) {
+          var OE;
+          const EE = XE[pE];
+          if (0 === EE) continue;
+          const lE = null !== (OE = QE(this.focused, pE, mE.root)) && void 0 !== OE ? OE : iE(mE.root, pE);
+          if (!lE) continue;
+          const UE = Math.sign(EE) * EE * EE * 1500 * uE + this.scrollRemainder[pE],
+            DE = Math.trunc(UE);
+          this.scrollRemainder[pE] = UE - DE, 0 !== DE && (BE(lE, pE, DE), this.scrolledInLayer = !0)
         }
       }
     };
-    var Or = jk(12019);
-    var Mr = jk(12591),
-      kY = jk(12598);
-    const RY = {
+    var au = XE(12044);
+    var tu = XE(12553),
+      EO = XE(12558);
+    const mO = {
         duration: 80,
         strongMagnitude: .2,
         weakMagnitude: .2,
         needsPadInUse: !1
       },
-      jY = {
+      XO = {
         damage: {
           duration: 120,
           strongMagnitude: .45,
@@ -2883,81 +3148,81 @@ export const modules = {
           needsPadInUse: !0
         },
         connect: {
-          ...RY,
+          ...mO,
           minIntervalMs: 1e3
         },
         preview: {
-          ...RY,
+          ...mO,
           minIntervalMs: 0
         }
       };
-    const rY = new class {
-        constructor(kk) {
-          this.deps = kk, this.lastPlayedMs = {}, this.loggedFailure = !1, this.logFailure = kk => {
-            this.loggedFailure || (this.loggedFailure = !0, console.warn("Controller vibration failed; further failures are not logged.", kk))
+    const uO = new class {
+        constructor(EE) {
+          this.deps = EE, this.lastPlayedMs = {}, this.loggedFailure = !1, this.logFailure = EE => {
+            this.loggedFailure || (this.loggedFailure = !0, console.warn("Controller vibration failed; further failures are not logged.", EE))
           }
         }
-        play(kk, Rk) {
-          const jk = jY[kk];
-          if (!this.deps.isVibrationOn() || jk.needsPadInUse && !this.deps.isPadInUse()) return !1;
-          const rk = this.lastPlayedMs[kk];
-          if (void 0 !== rk && Rk - rk < jk.minIntervalMs) return !1;
-          const Yk = this.deps.getActuator();
-          if (!Yk) return !1;
-          this.lastPlayedMs[kk] = Rk;
+        play(EE, mE) {
+          const XE = XO[EE];
+          if (!this.deps.isVibrationOn() || XE.needsPadInUse && !this.deps.isPadInUse()) return !1;
+          const uE = this.lastPlayedMs[EE];
+          if (void 0 !== uE && mE - uE < XE.minIntervalMs) return !1;
+          const OE = this.deps.getActuator();
+          if (!OE) return !1;
+          this.lastPlayedMs[EE] = mE;
           const {
-            duration: Qk,
-            strongMagnitude: wk,
-            weakMagnitude: Tk
-          } = jk;
+            duration: pE,
+            strongMagnitude: lE,
+            weakMagnitude: UE
+          } = XE;
           try {
-            Yk.playEffect("dual-rumble", {
-              duration: Qk,
-              strongMagnitude: wk,
-              weakMagnitude: Tk
+            OE.playEffect("dual-rumble", {
+              duration: pE,
+              strongMagnitude: lE,
+              weakMagnitude: UE
             }).catch(this.logFailure)
-          } catch (ck) {
-            this.logFailure(ck)
+          } catch (DE) {
+            this.logFailure(DE)
           }
           return !0
         }
       }({
-        getActuator: () => (kk => {
-          const Rk = null === kk || void 0 === kk ? void 0 : kk.vibrationActuator;
-          return "function" === typeof(null === Rk || void 0 === Rk ? void 0 : Rk.playEffect) ? Rk : null
-        })(wk.f.getActiveGamepad()),
-        isVibrationOn: () => (0, Ck.j)().vibration,
-        isPadInUse: Ek.l
+        getActuator: () => (EE => {
+          const mE = null === EE || void 0 === EE ? void 0 : EE.vibrationActuator;
+          return "function" === typeof(null === mE || void 0 === mE ? void 0 : mE.playEffect) ? mE : null
+        })(lE.d.getActiveGamepad()),
+        isVibrationOn: () => (0, cE.i)().vibration,
+        isPadInUse: LE.m
       }),
-      YY = kk => {
-        rY.play(kk, performance.now())
+      OO = EE => {
+        uO.play(EE, performance.now())
       };
-    var QY = jk(12028),
-      wY = jk(5890),
-      TY = jk(796),
-      cY = jk(39),
-      yY = jk(1245);
-    class UY {
-      constructor(kk) {
-        this.deps = kk
+    var pO = XE(12046),
+      lO = XE(5875),
+      UO = XE(799),
+      DO = XE(51),
+      qO = XE(1246);
+    class CO {
+      constructor(EE) {
+        this.deps = EE
       }
       check() {
-        let kk = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        const Rk = this.deps.isPadActive() ? this.deps.getPadFamily() : null;
-        if (!Rk) return "skipped";
-        const jk = kk ? this.deps.getVisitId() : this.deps.peekVisitId();
-        return null === jk || this.deps.readReportedVisitId() === jk ? "skipped" : this.deps.canReport() ? (this.deps.writeReportedVisitId(jk), this.deps.lA(Rk, this.deps.getInputType()), "reported") : "notReady"
+        let EE = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        const mE = this.deps.isPadActive() ? this.deps.getPadFamily() : null;
+        if (!mE) return "skipped";
+        const XE = EE ? this.deps.getVisitId() : this.deps.peekVisitId();
+        return null === XE || this.deps.readReportedVisitId() === XE ? "skipped" : this.deps.canReport() ? (this.deps.writeReportedVisitId(XE), this.deps.AI(mE, this.deps.getInputType()), "reported") : "notReady"
       }
     }
-    const AY = "controllerUsageReportedVisit";
-    var CY = jk(1828),
-      EY = jk(2375),
-      GY = jk(1963),
-      LY = jk(1583);
-    const DY = kk => ({
-        translationKey: `controller:${kk}`
+    const IO = "controllerUsageReportedVisit";
+    var cO = XE(1850),
+      LO = XE(2391),
+      MO = XE(1979),
+      eO = XE(1580);
+    const AO = EE => ({
+        translationKey: `controller:${EE}`
       }),
-      bY = {
+      PO = {
         A: "A",
         B: "B",
         X: "X",
@@ -2966,19 +3231,19 @@ export const modules = {
         RB: "RB",
         LT: "LT",
         RT: "RT",
-        View: DY("padButtonView"),
-        Menu: DY("padButtonMenu"),
+        View: AO("padButtonView"),
+        Menu: AO("padButtonMenu"),
         LS: "L3",
         RS: "R3",
-        Up: DY("padButtonDpadUp"),
-        Down: DY("padButtonDpadDown"),
-        Left: DY("padButtonDpadLeft"),
-        Right: DY("padButtonDpadRight"),
-        Home: DY("padButtonHome"),
-        LeftStick: DY("padButtonLeftStick"),
-        RightStick: DY("padButtonRightStick")
+        Up: AO("padButtonDpadUp"),
+        Down: AO("padButtonDpadDown"),
+        Left: AO("padButtonDpadLeft"),
+        Right: AO("padButtonDpadRight"),
+        Home: AO("padButtonHome"),
+        LeftStick: AO("padButtonLeftStick"),
+        RightStick: AO("padButtonRightStick")
       },
-      BY = {
+      oO = {
         xbox: {
           LS: "LS",
           RS: "RS"
@@ -2999,8 +3264,8 @@ export const modules = {
           RB: "R1",
           LT: "L2",
           RT: "R2",
-          View: DY("padButtonCreate"),
-          Menu: DY("padButtonOptions")
+          View: AO("padButtonCreate"),
+          Menu: AO("padButtonOptions")
         },
         nintendo: {
           A: "B",
@@ -3015,251 +3280,251 @@ export const modules = {
           Menu: "+"
         }
       },
-      IY = (kk, Rk) => {
-        var jk;
-        const rk = null !== (jk = BY[kk][Rk]) && void 0 !== jk ? jk : bY[Rk];
-        return "string" === typeof rk ? rk : (0, Yk.v)(LY.i.get().getCurrentLanguageCode(), rk.translationKey)
+      JO = (EE, mE) => {
+        var XE;
+        const uE = null !== (XE = oO[EE][mE]) && void 0 !== XE ? XE : PO[mE];
+        return "string" === typeof uE ? uE : (0, OE.A)(eO.c.get().getCurrentLanguageCode(), uE.translationKey)
       },
-      dY = kk => {
+      TO = EE => {
         let {
-          glyph: Rk,
-          family: jk,
-          className: rk
-        } = kk;
-        const Yk = (0, Ek.C)(),
-          Qk = null !== jk && void 0 !== jk ? jk : Yk,
-          wk = (0, QY.e)(Qk, Rk);
-        return (0, fk.jsx)("span", {
-          className: vk()("ControllerGlyph", rk),
+          glyph: mE,
+          family: XE,
+          className: uE
+        } = EE;
+        const OE = (0, LE.D)(),
+          pE = null !== XE && void 0 !== XE ? XE : OE,
+          lE = (0, pO.c)(pE, mE);
+        return (0, NE.jsx)("span", {
+          className: xE()("ControllerGlyph", uE),
           role: "img",
-          "aria-label": IY(Qk, Rk),
+          "aria-label": JO(pE, mE),
           style: {
-            "--pad-glyph-mask": `url(${wk})`,
-            "--pad-glyph-aspect": (0, QY.c)(Qk, Rk)
+            "--pad-glyph-mask": `url(${lE})`,
+            "--pad-glyph-aspect": (0, pO.b)(pE, mE)
           }
         })
       };
-    var lY = jk(2571);
-    const SY = kk => {
+    var yO = XE(2599);
+    const bO = EE => {
       let {
-        action: Rk
-      } = kk;
+        action: mE
+      } = EE;
       const {
-        t: jk
-      } = (0, Yk.D)();
-      switch (Rk.kind) {
+        t: XE
+      } = (0, OE.F)();
+      switch (mE.kind) {
         case "reload":
-          return (0, fk.jsx)("span", {
-            children: jk("controller:gameplayReload")
+          return (0, NE.jsx)("span", {
+            children: XE("controller:gameplayReload")
           });
         case "specialAction":
           return null;
         case "customButton":
-          return (0, fk.jsx)(lY.e, {
-            text: Rk.description ? [{
-              icon: Rk.icon
-            }, ` ${Rk.description}`] : [{
-              icon: Rk.icon
+          return (0, NE.jsx)(yO.c, {
+            text: mE.description ? [{
+              icon: mE.icon
+            }, ` ${mE.description}`] : [{
+              icon: mE.icon
             }]
           });
         case "touchButton":
-          return (0, fk.jsx)(lY.e, {
-            text: Rk.label
+          return (0, NE.jsx)(yO.c, {
+            text: mE.label
           })
       }
     };
-    var qY = jk(12604);
-    const nY = kk => {
+    var HO = XE(12562);
+    const hO = EE => {
       let {
-        hold: Rk
-      } = kk;
-      return (0, fk.jsx)("div", {
+        hold: mE
+      } = EE;
+      return (0, NE.jsx)("div", {
         className: "DropStackFillTrack",
         style: {
-          "--pad-drop-stack-hold": `${Rk.holdMs}ms`
+          "--pad-drop-stack-hold": `${mE.holdMs}ms`
         },
-        children: (0, fk.jsx)("div", {
+        children: (0, NE.jsx)("div", {
           className: "DropStackFillBar"
         })
-      }, Rk.id)
+      }, mE.id)
     };
-    var KY = jk(12627),
-      aY = jk(12632),
-      pY = jk(12635),
-      zY = jk(12621);
-    const FY = () => {
+    var jO = XE(12583),
+      zO = XE(12592),
+      QO = XE(12597),
+      SO = XE(12580);
+    const iO = () => {
         const {
-          gameState: kk
-        } = (0, ck.p)(["gameState"]), Rk = (0, Ek.z)(), [rk, Yk] = (0, Jk.useState)(!1), [Qk, wk] = (0, Jk.useState)(!1);
-        return (0, Jk.useEffect)((() => {
-          "inGame" === kk && Yk(!0)
-        }), [kk]), (0, Jk.useEffect)((() => {
-          if (!rk) return;
-          let kk = null,
-            Rk = !1;
-          return Promise.all([jk.e(104), jk.e(125), jk.e(351), jk.e(352), jk.e(115), jk.e(323), jk.e(170)]).then((() => jk(43850))).then((kk => kk.startWasmPadGameplay)).then((jk => {
-            Rk || (kk = jk())
-          })).catch((kk => {
-            console.error("Pad gameplay failed to load", kk), Rk || wk(!0)
+          gameState: EE
+        } = (0, DE.m)(["gameState"]), mE = (0, LE.A)(), [uE, OE] = (0, gE.useState)(!1), [pE, lE] = (0, gE.useState)(!1);
+        return (0, gE.useEffect)((() => {
+          "inGame" === EE && OE(!0)
+        }), [EE]), (0, gE.useEffect)((() => {
+          if (!uE) return;
+          let EE = null,
+            mE = !1;
+          return Promise.all([XE.e(100), XE.e(119), XE.e(337), XE.e(338), XE.e(109), XE.e(304), XE.e(322)]).then((() => XE(43520))).then((EE => EE.startWasmPadGameplay)).then((XE => {
+            mE || (EE = XE())
+          })).catch((EE => {
+            console.error("Pad gameplay failed to load", EE), mE || lE(!0)
           })), () => {
-            var jk;
-            Rk = !0, null === (jk = kk) || void 0 === jk || jk()
+            var XE;
+            mE = !0, null === (XE = EE) || void 0 === XE || XE()
           }
-        }), [rk]), (0, Jk.useEffect)((() => {
-          Qk && Rk && (wk(!1), CY.NotificationProvider.showPromptPopup({
+        }), [uE]), (0, gE.useEffect)((() => {
+          pE && mE && (lE(!1), cO.NotificationProvider.showPromptPopup({
             title: "controller:gameplayLoadFailedTitle",
             subtitle: "controller:gameplayLoadFailedSubtitle",
             confirmText: "settingsMenu:reloadPagePopupConfirm",
             confirmTooltip: "",
             cancelText: "general:cancel",
             cancelTooltip: ""
-          }).getResult().then((kk => {
-            !0 === kk && (0, EY.reloadBloxd)()
+          }).getResult().then((EE => {
+            !0 === EE && (0, LO.reloadBloxd)()
           })))
-        }), [Qk, Rk]), (0, fk.jsxs)(fk.Fragment, {
-          children: [(0, fk.jsx)(HY, {}), (0, fk.jsx)(ZY, {}), (0, fk.jsx)(oY, {})]
+        }), [pE, mE]), (0, NE.jsxs)(NE.Fragment, {
+          children: [(0, NE.jsx)(sO, {}), (0, NE.jsx)(RO, {}), (0, NE.jsx)(BO, {})]
         })
       },
-      HY = () => {
+      sO = () => {
         const {
-          t: kk
-        } = (0, Yk.D)(), Rk = (0, Ek.z)(), {
-          gameState: jk,
-          isUiHidden: rk
-        } = (0, ck.p)(["gameState", "isUiHidden"]), {
-          hideButtonHints: Qk
-        } = (0, Ck.p)(), wk = (0, qY.h)(), Tk = (0, qY.i)(), [yk, Ak] = (0, Jk.useState)(pY.d);
-        return (0, GY.e)(zY.x, Ak), !Rk || Qk || rk || "inGame" !== jk || !wk && !yk ? null : (0, fk.jsxs)("div", {
+          t: EE
+        } = (0, OE.F)(), mE = (0, LE.A)(), {
+          gameState: XE,
+          isUiHidden: uE
+        } = (0, DE.m)(["gameState", "isUiHidden"]), {
+          hideButtonHints: pE
+        } = (0, cE.p)(), lE = (0, HO.h)(), UE = (0, HO.j)(), [qE, IE] = (0, gE.useState)(QO.c);
+        return (0, MO.c)(SO.r, IE), !mE || pE || uE || "inGame" !== XE || !lE && !qE ? null : (0, NE.jsxs)("div", {
           className: "PadActionHint SmallTextBold",
-          children: [wk && (0, fk.jsxs)("span", {
+          children: [lE && (0, NE.jsxs)("span", {
             className: "PadActionHintEntry",
-            children: [(0, fk.jsx)(dY, {
-              glyph: (0, Uk.k)("actionButton")
-            }), (0, fk.jsx)(SY, {
-              action: wk
-            }), Tk && (0, fk.jsx)("span", {
+            children: [(0, NE.jsx)(TO, {
+              glyph: (0, CE.g)("actionButton")
+            }), (0, NE.jsx)(bO, {
+              action: lE
+            }), UE && (0, NE.jsx)("span", {
               className: "PadActionHintMore",
-              children: kk("controller:gameplayActionWheelHint")
+              children: EE("controller:gameplayActionWheelHint")
             })]
-          }), yk && (0, fk.jsxs)("span", {
+          }), qE && (0, NE.jsxs)("span", {
             className: "PadActionHintEntry",
-            children: [(0, fk.jsx)(dY, {
-              glyph: (0, Uk.k)("pickBlock")
-            }), (0, fk.jsx)("span", {
-              children: kk("controller:gameplayPickBlock")
+            children: [(0, NE.jsx)(TO, {
+              glyph: (0, CE.g)("pickBlock")
+            }), (0, NE.jsx)("span", {
+              children: EE("controller:gameplayPickBlock")
             })]
           })]
         })
       },
-      ZY = () => {
+      RO = () => {
         const {
-          t: kk
-        } = (0, Yk.D)(), Rk = (0, Ek.z)(), {
-          gameState: jk,
-          isUiHidden: rk
-        } = (0, ck.p)(["gameState", "isUiHidden"]), [Qk, wk] = (0, Jk.useState)(KY.d);
-        return (0, GY.e)(zY.t, wk), Rk && !rk && "inGame" === jk && Qk ? (0, fk.jsxs)("div", {
+          t: EE
+        } = (0, OE.F)(), mE = (0, LE.A)(), {
+          gameState: XE,
+          isUiHidden: uE
+        } = (0, DE.m)(["gameState", "isUiHidden"]), [pE, lE] = (0, gE.useState)(jO.b);
+        return (0, MO.c)(SO.n, lE), mE && !uE && "inGame" === XE && pE ? (0, NE.jsxs)("div", {
           className: "PadDropStackFill SmallTextBold",
-          children: [(0, fk.jsx)("span", {
-            children: kk("controller:gameplayDropStack")
-          }), (0, fk.jsx)(nY, {
-            hold: Qk
+          children: [(0, NE.jsx)("span", {
+            children: EE("controller:gameplayDropStack")
+          }), (0, NE.jsx)(hO, {
+            hold: pE
           })]
         }) : null
       },
-      oY = () => {
+      BO = () => {
         const {
-          t: kk
-        } = (0, Yk.D)(), Rk = (0, Ek.z)(), {
-          gameState: jk,
-          isUiHidden: rk
-        } = (0, ck.p)(["gameState", "isUiHidden"]), {
-          hideButtonHints: Qk
-        } = (0, Ck.p)(), [wk, Tk] = (0, Jk.useState)(aY.d);
-        return (0, GY.e)(zY.p, Tk), Rk && !rk && "inGame" === jk && wk ? (0, fk.jsxs)("div", {
+          t: EE
+        } = (0, OE.F)(), mE = (0, LE.A)(), {
+          gameState: XE,
+          isUiHidden: uE
+        } = (0, DE.m)(["gameState", "isUiHidden"]), {
+          hideButtonHints: pE
+        } = (0, cE.p)(), [lE, UE] = (0, gE.useState)(zO.e);
+        return (0, MO.c)(SO.j, UE), mE && !uE && "inGame" === XE && lE ? (0, NE.jsxs)("div", {
           className: "PadAttackLatchedHint SmallTextBold",
-          children: [!Qk && (0, fk.jsx)(dY, {
-            glyph: (0, Uk.k)("attack")
-          }), (0, fk.jsx)("span", {
-            children: kk("controller:gameplayAttackLatched")
+          children: [!pE && (0, NE.jsx)(TO, {
+            glyph: (0, CE.g)("attack")
+          }), (0, NE.jsx)("span", {
+            children: EE("controller:gameplayAttackLatched")
           })]
         }) : null
       };
-    var tY = jk(12639),
-      XY = jk(4311),
-      xY = jk(12001);
-    const JY = kk => kk && !(0, tY.b)(Cj.c.get("shopInfo")),
-      NY = () => {
-        const kk = "inGame" === (0, ck.p)(["gameState"]).gameState;
-        return (0, XY.h)("shopInfo", (() => {
-          (0, xY.j)(JY(kk))
-        })), (0, Jk.useEffect)((() => {
-          (0, xY.j)(JY(kk))
-        }), [kk]), null
+    var fO = XE(12604),
+      KO = XE(4247),
+      gO = XE(12028);
+    const WO = EE => EE && !(0, fO.e)(cX.d.get("shopInfo")),
+      xO = () => {
+        const EE = "inGame" === (0, DE.m)(["gameState"]).gameState;
+        return (0, KO.h)("shopInfo", (() => {
+          (0, gO.h)(WO(EE))
+        })), (0, gE.useEffect)((() => {
+          (0, gO.h)(WO(EE))
+        }), [EE]), null
       },
-      vY = () => {
+      NO = () => {
         const {
-          t: kk
-        } = (0, Yk.D)(), {
-          hideButtonHints: Rk
-        } = (0, Ck.p)();
-        (0, Ek.C)();
-        const jk = (0, vR.m)();
-        return (0, Jk.useEffect)((() => (() => {
-          const kk = Ak.b.register({
+          t: EE
+        } = (0, OE.F)(), {
+          hideButtonHints: mE
+        } = (0, cE.p)();
+        (0, LE.D)();
+        const XE = (0, xm.j)();
+        return (0, gE.useEffect)((() => (() => {
+          const EE = IE.e.register({
               name: "inventory",
-              isActive: Qj.isActive,
-              onFrame: Qj.onFrame,
-              onDeactivate: Qj.onDeactivate,
-              wakePressActs: Qj.wakePressActs
+              isActive: pX.isActive,
+              onFrame: pX.onFrame,
+              onDeactivate: pX.onDeactivate,
+              wakePressActs: pX.wakePressActs
             }),
-            Rk = kk => {
-              Qj.noteRealPointer(kk), Qj.shouldBlockRealPointer(kk) && kk.stopPropagation()
+            mE = EE => {
+              pX.noteRealPointer(EE), pX.shouldBlockRealPointer(EE) && EE.stopPropagation()
             };
-          for (const wk of wj) window.addEventListener(wk, Rk, !0);
-          const jk = (0, Ok.l)((() => {
-              "inventory" !== Ak.b.getActiveConsumerName() && Qj.forgetSurface()
+          for (const lE of lX) window.addEventListener(lE, mE, !0);
+          const XE = (0, dE.l)((() => {
+              "inventory" !== IE.e.getActiveConsumerName() && pX.forgetSurface()
             })),
-            rk = kk => {
-              const Rk = kk.target;
-              (0, Ek.l)() && (0, gk.d)(Rk) && Rk.closest(SR) && (0, Ok.h)() && (0, Ok.q)(Rk)
+            uE = EE => {
+              const mE = EE.target;
+              (0, LE.m)() && (0, kE.g)(mE) && mE.closest(ym) && (0, dE.i)() && (0, dE.q)(mE)
             };
-          document.addEventListener("focusout", rk, !0);
+          document.addEventListener("focusout", uE, !0);
           const {
-            invalidate: Yk,
-            onScroll: Qk
-          } = Qj.targets;
-          return document.addEventListener("scroll", Qk, !0), window.addEventListener("resize", Yk), () => {
-            kk(), jk();
-            for (const kk of wj) window.removeEventListener(kk, Rk, !0);
-            document.removeEventListener("scroll", Qk, !0), document.removeEventListener("focusout", rk, !0), window.removeEventListener("resize", Yk), Qj.targets.disconnect()
+            invalidate: OE,
+            onScroll: pE
+          } = pX.targets;
+          return document.addEventListener("scroll", pE, !0), window.addEventListener("resize", OE), () => {
+            EE(), XE();
+            for (const EE of lX) window.removeEventListener(EE, mE, !0);
+            document.removeEventListener("scroll", pE, !0), document.removeEventListener("focusout", uE, !0), window.removeEventListener("resize", OE), pX.targets.disconnect()
           }
-        })()), []), (0, fk.jsxs)(fk.Fragment, {
-          children: [(0, fk.jsx)(uk, {
-            placer: Qj.ring,
+        })()), []), (0, NE.jsxs)(NE.Fragment, {
+          children: [(0, NE.jsx)(vE, {
+            placer: pX.ring,
             className: "InventorySlotCursorRing"
-          }), jk.showing && !Rk && (0, fk.jsx)("div", {
+          }), XE.showing && !mE && (0, NE.jsx)("div", {
             className: "InventorySlotCursorHints SmallTextBold",
-            children: Wk(jk).map((Rk => {
+            children: ZE(XE).map((mE => {
               let {
-                actions: rk,
-                labelKey: Yk
-              } = Rk;
-              return (0, fk.jsxs)("div", {
+                actions: uE,
+                labelKey: OE
+              } = mE;
+              return (0, NE.jsxs)("div", {
                 className: "InventorySlotCursorHint",
-                children: [rk.map((kk => (0, fk.jsx)(dY, {
-                  glyph: (0, Uk.k)(kk)
-                }, kk))), (0, fk.jsx)("span", {
-                  children: kk(`controller:${Yk}`)
-                }), "inventoryDrop" === Yk && jk.dropStackHold && (0, fk.jsx)(nY, {
-                  hold: jk.dropStackHold
+                children: [uE.map((EE => (0, NE.jsx)(TO, {
+                  glyph: (0, CE.g)(EE)
+                }, EE))), (0, NE.jsx)("span", {
+                  children: EE(`controller:${OE}`)
+                }), "inventoryDrop" === OE && XE.dropStackHold && (0, NE.jsx)(hO, {
+                  hold: XE.dropStackHold
                 })]
-              }, Yk)
+              }, OE)
             }))
           })]
         })
       },
-      fY = [{
+      FO = [{
         command: "close",
         action: "keyboardClose",
         repeats: !1
@@ -3296,35 +3561,35 @@ export const modules = {
         action: "keyboardChannel",
         repeats: !1
       }],
-      iY = kk => Array.from(kk).map((kk => ({
+      wO = EE => Array.from(EE).map((EE => ({
         type: "char",
-        char: kk,
+        char: EE,
         width: 1
       }))),
-      VY = function(kk) {
+      GO = function(EE) {
         return {
           type: "command",
-          command: kk,
+          command: EE,
           width: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1
         }
       },
-      sY = [VY("page", 2), VY("otherPage"), VY("caretLeft"), VY("space", 3), VY("caretRight"), VY("close", 1.5), VY("submit", 1.5)],
-      uY = [VY("page", 2), VY("otherPage"), VY("caretLeft"), VY("space", 2), VY("caretRight"), VY("newline"), VY("close", 1.5), VY("submit", 1.5)],
-      PY = [
-        [...iY("1234567890"), VY("backspace")], iY("qwertyuiop/"), iY("asdfghjkl'?"), [VY("shift", 2), ...iY("zxcvbnm,.")]
+      vO = [GO("page", 2), GO("otherPage"), GO("caretLeft"), GO("space", 3), GO("caretRight"), GO("close", 1.5), GO("submit", 1.5)],
+      nO = [GO("page", 2), GO("otherPage"), GO("caretLeft"), GO("space", 2), GO("caretRight"), GO("newline"), GO("close", 1.5), GO("submit", 1.5)],
+      VO = [
+        [...wO("1234567890"), GO("backspace")], wO("qwertyuiop/"), wO("asdfghjkl'?"), [GO("shift", 2), ...wO("zxcvbnm,.")]
       ],
-      mY = [
-        [...iY("1234567890"), VY("backspace")], iY("!@#$%^&*()/"), iY('-_=+[]{};:"'), iY("~`|\\<>'\u20ac\xa3,.")
+      YO = [
+        [...wO("1234567890"), GO("backspace")], wO("!@#$%^&*()/"), wO('-_=+[]{};:"'), wO("~`|\\<>'\u20ac\xa3,.")
       ],
-      hY = {
-        letters: PY,
+      kO = {
+        letters: VO,
         accents: [
-          [...iY("1234567890"), VY("backspace")], iY("\xe1\xe9\xed\xf3\xfa\xe0\xe8\xec\xf2\xf9\xf1"), iY("\xe2\xea\xee\xf4\xfb\xe4\xeb\xef\xf6\xfc\xe7"), [VY("shift", 2), ...iY("\xe3\xf5\xdf\u0153\u011f\u015f\u0131\xbf\xa1")]
+          [...wO("1234567890"), GO("backspace")], wO("\xe1\xe9\xed\xf3\xfa\xe0\xe8\xec\xf2\xf9\xf1"), wO("\xe2\xea\xee\xf4\xfb\xe4\xeb\xef\xf6\xfc\xe7"), [GO("shift", 2), ...wO("\xe3\xf5\xdf\u0153\u011f\u015f\u0131\xbf\xa1")]
         ],
-        symbols: mY
+        symbols: YO
       },
-      gY = new Set(["de", "es", "fr", "it", "nl", "pt", "pt-BR", "tr", "vi"]),
-      eY = (kk, Rk) => "letters" === kk ? Rk ? {
+      rO = new Set(["de", "es", "fr", "it", "nl", "pt", "pt-BR", "tr", "vi"]),
+      ZO = (EE, mE) => "letters" === EE ? mE ? {
         page: "accents",
         otherPage: "symbols"
       } : {
@@ -3332,57 +3597,57 @@ export const modules = {
         otherPage: "accents"
       } : {
         page: "letters",
-        otherPage: "accents" === kk ? "symbols" : "accents"
+        otherPage: "accents" === EE ? "symbols" : "accents"
       },
-      WY = function(kk, Rk) {
-        const jk = ((kk, Rk) => [...hY[kk], Rk ? uY : sY])(kk, arguments.length > 2 && void 0 !== arguments[2] && arguments[2]);
-        if (0 === Rk) return jk;
-        const rk = Math.min(2, OY(jk[0]) / Rk);
+      dO = function(EE, mE) {
+        const XE = ((EE, mE) => [...kO[EE], mE ? nO : vO])(EE, arguments.length > 2 && void 0 !== arguments[2] && arguments[2]);
+        if (0 === mE) return XE;
+        const uE = Math.min(2, aO(XE[0]) / mE);
         return [Array.from({
-          length: Rk
-        }, ((kk, Rk) => ({
+          length: mE
+        }, ((EE, mE) => ({
           type: "phrase",
-          phraseIndex: Rk,
-          width: rk
-        }))), ...jk]
+          phraseIndex: mE,
+          width: uE
+        }))), ...XE]
       },
-      OY = kk => kk.reduce(((kk, Rk) => kk + Rk.width), 0),
-      MY = kk => Math.max(...kk.map(OY)),
-      kQ = (kk, Rk) => {
-        const jk = kk[Rk.row];
-        let rk = (MY(kk) - OY(jk)) / 2;
-        for (let Yk = 0; Yk < Rk.col; Yk++) rk += jk[Yk].width;
-        return rk + jk[Rk.col].width / 2
+      aO = EE => EE.reduce(((EE, mE) => EE + mE.width), 0),
+      tO = EE => Math.max(...EE.map(aO)),
+      Ep = (EE, mE) => {
+        const XE = EE[mE.row];
+        let uE = (tO(EE) - aO(XE)) / 2;
+        for (let OE = 0; OE < mE.col; OE++) uE += XE[OE].width;
+        return uE + XE[mE.col].width / 2
       },
-      RQ = (kk, Rk, jk) => {
-        let rk = 0,
-          Yk = 1 / 0;
-        for (let Qk = 0; Qk < kk[Rk].length; Qk++) {
-          const wk = Math.abs(kQ(kk, {
-            row: Rk,
-            col: Qk
-          }) - jk);
-          wk < Yk - 1e-9 && (rk = Qk, Yk = wk)
+      mp = (EE, mE, XE) => {
+        let uE = 0,
+          OE = 1 / 0;
+        for (let pE = 0; pE < EE[mE].length; pE++) {
+          const lE = Math.abs(Ep(EE, {
+            row: mE,
+            col: pE
+          }) - XE);
+          lE < OE - 1e-9 && (uE = pE, OE = lE)
         }
-        return rk
+        return uE
       },
-      jQ = (kk, Rk) => {
-        const jk = Math.max(0, Math.min(kk.length - 1, Rk.row));
+      Xp = (EE, mE) => {
+        const XE = Math.max(0, Math.min(EE.length - 1, mE.row));
         return {
-          row: jk,
-          col: Math.max(0, Math.min(kk[jk].length - 1, Rk.col))
+          row: XE,
+          col: Math.max(0, Math.min(EE[XE].length - 1, mE.col))
         }
       },
-      rQ = (kk, Rk, jk) => "once" === kk && Rk - jk <= 400 ? "caps" : "off" === kk ? "once" : "off",
-      YQ = (kk, Rk) => "once" === kk && (kk => kk.toLowerCase() !== kk.toUpperCase())(Rk) ? "off" : kk,
-      QQ = (kk, Rk, jk) => {
-        if ("symbols" === Rk || "off" === jk) return kk;
-        const rk = kk.toUpperCase();
-        return 1 === rk.length ? rk : kk
+      Op = (EE, mE, XE) => "once" === EE && mE - XE <= 400 ? "caps" : "off" === EE ? "once" : "off",
+      pp = (EE, mE) => "once" === EE && (EE => EE.toLowerCase() !== EE.toUpperCase())(mE) ? "off" : EE,
+      lp = (EE, mE, XE) => {
+        if ("symbols" === mE || "off" === XE) return EE;
+        const uE = EE.toUpperCase();
+        return 1 === uE.length ? uE : EE
       };
-    var wQ = jk(12496),
-      TQ = jk(12654);
-    const cQ = {
+    var Up = XE(12463),
+      Dp = XE(12621);
+    const qp = {
         visible: !1,
         target: null,
         kind: null,
@@ -3397,77 +3662,77 @@ export const modules = {
         placement: "bottom",
         maxHeightPx: 0
       },
-      yQ = ["YA", "nameTag"],
-      UQ = kk => {
-        const Rk = kk.target instanceof HTMLTextAreaElement && !yQ.includes(kk.kind);
-        return WY(kk.page, "chat" === kk.kind ? TQ.i.length : 0, Rk)
+      Cp = ["PD", "nameTag"],
+      Ip = EE => {
+        const mE = EE.target instanceof HTMLTextAreaElement && !Cp.includes(EE.kind);
+        return dO(EE.page, "chat" === EE.kind ? Dp.g.length : 0, mE)
       },
-      AQ = kk => {
-        const Rk = kk.getBoundingClientRect(),
-          jk = window.innerHeight,
-          rk = Rk.top + Rk.height / 2 < jk / 2 ? "bottom" : "top",
-          Yk = "bottom" === rk ? jk - Rk.bottom - 6 : Rk.top - 6;
+      cp = EE => {
+        const mE = EE.getBoundingClientRect(),
+          XE = window.innerHeight,
+          uE = mE.top + mE.height / 2 < XE / 2 ? "bottom" : "top",
+          OE = "bottom" === uE ? XE - mE.bottom - 6 : mE.top - 6;
         return {
-          placement: rk,
-          maxHeightPx: Math.min(.46 * jk, Math.max(.3 * jk, Yk))
+          placement: uE,
+          maxHeightPx: Math.min(.46 * XE, Math.max(.3 * XE, OE))
         }
       },
-      CQ = kk => {
-        (0, tj.j)(kk) ? (0, tj.d)().close(): (Wr.noteChosenStop(kk), kk.blur())
+      Lp = EE => {
+        (0, fX.i)(EE) ? (0, fX.c)().close(): (du.noteChosenStop(EE), EE.blur())
       };
-    class EQ {
-      constructor(kk) {
-        this.host = kk, this.lastShiftPressMs = -1 / 0, this.phraseTexts = [], this.phrasesFill = !1
+    class Mp {
+      constructor(EE) {
+        this.host = EE, this.lastShiftPressMs = -1 / 0, this.phraseTexts = [], this.phrasesFill = !1
       }
-      setPhraseRow(kk, Rk) {
-        this.phraseTexts = kk, this.phrasesFill = Rk
+      setPhraseRow(EE, mE) {
+        this.phraseTexts = EE, this.phrasesFill = mE
       }
-      pressKey(kk) {
-        const Rk = this.host.getState(),
-          jk = UQ(Rk),
-          rk = jk[kk.row][kk.col];
+      pressKey(EE) {
+        const mE = this.host.getState(),
+          XE = Ip(mE),
+          uE = XE[EE.row][EE.col];
         this.host.setState({
-          ...Rk,
-          focus: kk,
-          preferredX: kQ(jk, kk)
-        }), "char" === rk.type ? this.typeChar(rk.char) : "command" === rk.type ? this.runCommand(rk.command) : this.sendPhrase(rk.phraseIndex)
+          ...mE,
+          focus: EE,
+          preferredX: Ep(XE, EE)
+        }), "char" === uE.type ? this.typeChar(uE.char) : "command" === uE.type ? this.runCommand(uE.command) : this.sendPhrase(uE.phraseIndex)
       }
-      runCommand(kk) {
-        const Rk = this.host.getState();
-        switch (kk) {
+      runCommand(EE) {
+        const mE = this.host.getState();
+        switch (EE) {
           case "backspace":
-            (0, gk.b)(Rk.target);
+            (0, kE.c)(mE.target);
             break;
           case "space":
-            (0, gk.c)(Rk.target, " ");
+            (0, kE.f)(mE.target, " ");
             break;
           case "newline":
-            (0, gk.c)(Rk.target, "\n");
+            (0, kE.f)(mE.target, "\n");
             break;
           case "caretLeft":
-            (0, gk.g)(Rk.target, -1);
+            (0, kE.i)(mE.target, -1);
             break;
           case "caretRight":
-            (0, gk.g)(Rk.target, 1);
+            (0, kE.i)(mE.target, 1);
             break;
           case "shift": {
-            const kk = performance.now();
+            const EE = performance.now();
             this.host.setState({
-              ...Rk,
-              shift: rQ(Rk.shift, kk, this.lastShiftPressMs)
-            }), this.lastShiftPressMs = kk;
+              ...mE,
+              shift: Op(mE.shift, EE, this.lastShiftPressMs)
+            }), this.lastShiftPressMs = EE;
             break
           }
           case "page":
           case "otherPage": {
-            const jk = eY(Rk.page, Rk.accentsFirst)[kk];
+            const XE = ZO(mE.page, mE.accentsFirst)[EE];
             this.host.setState({
-              ...Rk,
-              page: jk,
-              focus: jQ(UQ({
-                ...Rk,
-                page: jk
-              }), Rk.focus)
+              ...mE,
+              page: XE,
+              focus: Xp(Ip({
+                ...mE,
+                page: XE
+              }), mE.focus)
             });
             break
           }
@@ -3478,356 +3743,356 @@ export const modules = {
             this.close();
             break;
           case "channel":
-            (0, tj.j)(Rk.target) && (0, tj.d)().selectNextChannel()
+            (0, fX.i)(mE.target) && (0, fX.c)().selectNextChannel()
         }
       }
       submit() {
-        var kk, Rk;
+        var EE, mE;
         const {
-          target: jk
+          target: XE
         } = this.host.getState();
-        this.host.hide(), (0, tj.j)(jk) ? (0, tj.d)().submit() : (Wr.noteChosenStop(jk), null === (kk = (Rk = (0, tj.f)(jk)).submit) || void 0 === kk || kk.call(Rk), document.activeElement === jk && jk.blur())
+        this.host.hide(), (0, fX.i)(XE) ? (0, fX.c)().submit() : (du.noteChosenStop(XE), null === (EE = (mE = (0, fX.e)(XE)).submit) || void 0 === EE || EE.call(mE), document.activeElement === XE && XE.blur())
       }
       close() {
         const {
-          target: kk
+          target: EE
         } = this.host.getState();
-        this.host.hide(), CQ(kk)
+        this.host.hide(), Lp(EE)
       }
-      typeChar(kk) {
+      typeChar(EE) {
         const {
-          target: Rk,
-          page: jk,
-          shift: rk
+          target: mE,
+          page: XE,
+          shift: uE
         } = this.host.getState();
-        (0, gk.c)(Rk, QQ(kk, jk, rk)), this.host.setState({
+        (0, kE.f)(mE, lp(EE, XE, uE)), this.host.setState({
           ...this.host.getState(),
-          shift: YQ(rk, kk)
+          shift: pp(uE, EE)
         })
       }
-      sendPhrase(kk) {
+      sendPhrase(EE) {
         if (this.phrasesFill) {
           const {
-            target: Rk
-          } = this.host.getState(), jk = this.phraseTexts[kk];
-          jk && (Rk.setSelectionRange(0, Rk.value.length), (0, gk.c)(Rk, jk))
-        } else TQ.l.claim(performance.now()) && (this.host.hide(), (0, tj.d)().sendLine(this.phraseTexts[kk]))
+            target: mE
+          } = this.host.getState(), XE = this.phraseTexts[EE];
+          XE && (mE.setSelectionRange(0, mE.value.length), (0, kE.f)(mE, XE))
+        } else Dp.j.claim(performance.now()) && (this.host.hide(), (0, fX.c)().sendLine(this.phraseTexts[EE]))
       }
     }
-    var GQ = jk(12524);
-    const LQ = {
+    var ep = XE(12491);
+    const Ap = {
         initialDelayMs: 380,
         intervalMs: 85
       },
-      DQ = {
+      Pp = {
         initialDelayMs: 400,
         intervalMs: 55
       };
-    class bQ {
-      constructor(kk, Rk) {
-        this.host = kk, this.editor = Rk, this.lastDirection = null, this.navRepeat = new Gk.b((0, Lk.b)(LQ)), this.commandRepeats = new Map(fY.filter((kk => {
+    class op {
+      constructor(EE, mE) {
+        this.host = EE, this.editor = mE, this.lastDirection = null, this.navRepeat = new ME.d((0, eE.d)(Ap)), this.commandRepeats = new Map(FO.filter((EE => {
           let {
-            repeats: Rk
-          } = kk;
-          return Rk
-        })).map((kk => {
+            repeats: mE
+          } = EE;
+          return mE
+        })).map((EE => {
           let {
-            command: Rk
-          } = kk;
-          return [Rk, (0, Lk.b)(DQ)]
+            command: mE
+          } = EE;
+          return [mE, (0, eE.d)(Pp)]
         })))
       }
       reset() {
         this.navRepeat.reset();
-        for (const kk of this.commandRepeats.values()) kk.reset()
+        for (const EE of this.commandRepeats.values()) EE.reset()
       }
-      onVisibleFrame(kk) {
-        const Rk = performance.now();
+      onVisibleFrame(EE) {
+        const mE = performance.now();
         for (const {
-            command: Yk,
-            action: Qk
+            command: OE,
+            action: pE
           }
-          of fY) {
-          const jk = (0, Uk.k)(Qk),
-            rk = this.commandRepeats.get(Yk);
-          if ((rk ? rk.update(kk.isHeld(jk), Rk) : kk.wasPressed(jk)) && (this.editor.runCommand(Yk), !this.host.getState().visible)) return
+          of FO) {
+          const XE = (0, CE.g)(pE),
+            uE = this.commandRepeats.get(OE);
+          if ((uE ? uE.update(EE.isHeld(XE), mE) : EE.wasPressed(XE)) && (this.editor.runCommand(OE), !this.host.getState().visible)) return
         }
-        if (kk.wasPressed((0, Uk.k)("keyboardType")) && (this.editor.pressKey(this.host.getState().focus), !this.host.getState().visible)) return;
-        const jk = this.readNavDirection(kk);
-        this.lastDirection = jk;
-        const rk = this.navRepeat.update(jk, Rk);
-        rk && this.navigate(rk)
+        if (EE.wasPressed((0, CE.g)("keyboardType")) && (this.editor.pressKey(this.host.getState().focus), !this.host.getState().visible)) return;
+        const XE = this.readNavDirection(EE);
+        this.lastDirection = XE;
+        const uE = this.navRepeat.update(XE, mE);
+        uE && this.navigate(uE)
       }
-      onHiddenFrame(kk, Rk) {
-        var jk;
-        if (kk.wasPressed((0, Uk.k)("keyboardClose"))) return void CQ(Rk);
-        const rk = (0, Uk.k)("keyboardType");
-        if (kk.wasPressed(rk)) return Ak.b.consumeButton(rk), void this.host.open(Rk);
-        const Yk = this.readNavDirection(kk),
-          Qk = null !== Yk && Yk !== this.lastDirection;
-        if (this.lastDirection = Yk, !Qk || (0, tj.j)(Rk)) return;
-        const wk = (null === (jk = (0, yr.d)()) || void 0 === jk ? void 0 : jk.root.contains(Rk)) || null !== Rk.closest(".EntireInventoryWrapper");
-        CQ(Rk), wk && Ak.b.handOffHeldInput()
+      onHiddenFrame(EE, mE) {
+        var XE;
+        if (EE.wasPressed((0, CE.g)("keyboardClose"))) return void Lp(mE);
+        const uE = (0, CE.g)("keyboardType");
+        if (EE.wasPressed(uE)) return IE.e.consumeButton(uE), void this.host.open(mE);
+        const OE = this.readNavDirection(EE),
+          pE = null !== OE && OE !== this.lastDirection;
+        if (this.lastDirection = OE, !pE || (0, fX.i)(mE)) return;
+        const lE = (null === (XE = (0, qu.d)()) || void 0 === XE ? void 0 : XE.root.contains(mE)) || null !== mE.closest(".EntireInventoryWrapper");
+        Lp(mE), lE && IE.e.handOffHeldInput()
       }
-      navigate(kk) {
-        const Rk = this.host.getState();
-        if ("Up" === kk && 0 === Rk.focus.row && "chat" === Rk.kind) return (0, tj.d)().stepHistory(), void this.host.setState({
-          ...Rk
+      navigate(EE) {
+        const mE = this.host.getState();
+        if ("Up" === EE && 0 === mE.focus.row && "chat" === mE.kind) return (0, fX.c)().stepHistory(), void this.host.setState({
+          ...mE
         });
-        const jk = ((kk, Rk, jk, rk) => {
-          if ("Left" === jk || "Right" === jk) {
-            const rk = kk[Rk.row].length,
-              Yk = (Rk.col + ("Right" === jk ? 1 : -1) + rk) % rk,
-              Qk = {
-                row: Rk.row,
-                col: Yk
+        const XE = ((EE, mE, XE, uE) => {
+          if ("Left" === XE || "Right" === XE) {
+            const uE = EE[mE.row].length,
+              OE = (mE.col + ("Right" === XE ? 1 : -1) + uE) % uE,
+              pE = {
+                row: mE.row,
+                col: OE
               };
             return {
-              pos: Qk,
-              preferredX: kQ(kk, Qk)
+              pos: pE,
+              preferredX: Ep(EE, pE)
             }
           }
-          const Yk = (Rk.row + ("Down" === jk ? 1 : -1) + kk.length) % kk.length;
+          const OE = (mE.row + ("Down" === XE ? 1 : -1) + EE.length) % EE.length;
           return {
             pos: {
-              row: Yk,
-              col: RQ(kk, Yk, rk)
+              row: OE,
+              col: mp(EE, OE, uE)
             },
-            preferredX: rk
+            preferredX: uE
           }
-        })(UQ(Rk), Rk.focus, kk, Rk.preferredX);
+        })(Ip(mE), mE.focus, EE, mE.preferredX);
         this.host.setState({
-          ...Rk,
-          focus: jk.pos,
-          preferredX: jk.preferredX
+          ...mE,
+          focus: XE.pos,
+          preferredX: XE.preferredX
         })
       }
-      readNavDirection(kk) {
-        for (const Rk of Gk.v)
-          if (kk.isHeld(Rk)) return Rk;
-        return (0, Gk.cb)((0, Gk.f)(kk.leftStick, (0, Ck.j)().moveDeadzone))
+      readNavDirection(EE) {
+        for (const mE of ME.u)
+          if (EE.isHeld(mE)) return mE;
+        return (0, ME._)((0, ME.g)(EE.leftStick, (0, cE.i)().moveDeadzone))
       }
     }
-    const BQ = ["Up", "Down", "Left", "Right"],
-      IQ = new Set(["CapsLock", "Control", "Fn", "FnLock", "Hyper", "NumLock", "ScrollLock", "Shift", "Super"]);
-    const dQ = new class {
+    const Jp = ["Up", "Down", "Left", "Right"],
+      Tp = new Set(["CapsLock", "Control", "Fn", "FnLock", "Hyper", "NumLock", "ScrollLock", "Shift", "Super"]);
+    const yp = new class {
       constructor() {
-        this.state = cQ, this.listeners = new Set, this.ownedField = null, this.pendingChatInput = null, this.pendingChatTimeout = 0, this.savedInputMode = null, this.editor = new EQ(this), this.padInput = new bQ(this, this.editor)
+        this.state = qp, this.listeners = new Set, this.ownedField = null, this.pendingChatInput = null, this.pendingChatTimeout = 0, this.savedInputMode = null, this.editor = new Mp(this), this.padInput = new op(this, this.editor)
       }
       getState() {
         return this.state
       }
-      setState(kk) {
-        const Rk = kk.visible !== this.state.visible;
-        this.state = kk;
-        for (const jk of this.listeners) jk();
-        Rk && yk.l.EA(GQ.e, kk.visible)
+      setState(EE) {
+        const mE = EE.visible !== this.state.visible;
+        this.state = EE;
+        for (const XE of this.listeners) XE();
+        mE && qE.n.DI(ep.e, EE.visible)
       }
-      subscribe(kk) {
-        return this.listeners.add(kk), () => {
-          this.listeners.delete(kk)
+      subscribe(EE) {
+        return this.listeners.add(EE), () => {
+          this.listeners.delete(EE)
         }
       }
       install() {
-        const kk = Ak.b.register({
+        const EE = IE.e.register({
             name: "keyboard",
-            isActive: () => this.state.visible || (0, gk.d)(document.activeElement),
-            onFrame: kk => {
-              this.onFrame(kk)
+            isActive: () => this.state.visible || (0, kE.g)(document.activeElement),
+            onFrame: EE => {
+              this.onFrame(EE)
             },
             onDeactivate: () => {
               this.padInput.reset()
             },
-            wakePressActs: kk => BQ.includes(kk) || !this.state.visible && kk === (0, Uk.k)("keyboardType")
+            wakePressActs: EE => Jp.includes(EE) || !this.state.visible && EE === (0, CE.g)("keyboardType")
           }),
-          Rk = kk => {
-            const Rk = kk.target;
-            (0, gk.d)(Rk) && (Rk === this.pendingChatInput || (0, Ek.l)() ? this.open(Rk) : this.state.visible && Rk !== this.state.target && (this.ownedField = null, this.hide()))
+          mE = EE => {
+            const mE = EE.target;
+            (0, kE.g)(mE) && (mE === this.pendingChatInput || (0, LE.m)() ? this.open(mE) : this.state.visible && mE !== this.state.target && (this.ownedField = null, this.hide()))
           },
-          jk = () => {
+          XE = () => {
             setTimeout((() => {
               this.releaseLostField()
             }), 0)
           },
-          rk = kk => {
-            kk.isTrusted && this.state.visible && (kk => !kk.repeat && !IQ.has(kk.key) && !(0, wQ.d)(kk.key) && !/^(Audio|Media|Browser|Launch|Gamepad)/.test(kk.key))(kk) && this.hide()
+          uE = EE => {
+            EE.isTrusted && this.state.visible && (EE => !EE.repeat && !Tp.has(EE.key) && !(0, Up.c)(EE.key) && !/^(Audio|Media|Browser|Launch|Gamepad)/.test(EE.key))(EE) && this.hide()
           },
-          Yk = () => {
+          OE = () => {
             this.state.visible && this.setState({
               ...this.state,
-              ...AQ(this.state.target)
+              ...cp(this.state.target)
             })
           };
-        document.addEventListener("focusin", Rk, !0), document.addEventListener("focusout", jk, !0), window.addEventListener("keydown", rk, !0), window.addEventListener("resize", Yk);
-        const Qk = yk.l.subscribe(zY.e, (() => {
+        document.addEventListener("focusin", mE, !0), document.addEventListener("focusout", XE, !0), window.addEventListener("keydown", uE, !0), window.addEventListener("resize", OE);
+        const pE = qE.n.subscribe(SO.b, (() => {
             this.openChat()
           })),
-          wk = yk.l.subscribe(GQ.i, (kk => {
-            this.openForField(kk)
+          lE = qE.n.subscribe(ep.h, (EE => {
+            this.openForField(EE)
           }));
         return () => {
-          kk(), document.removeEventListener("focusin", Rk, !0), document.removeEventListener("focusout", jk, !0), window.removeEventListener("keydown", rk, !0), window.removeEventListener("resize", Yk), yk.l.unsubscribe(Qk), yk.l.unsubscribe(wk), this.clearPendingChat(), this.hide(), this.ownedField = null
+          EE(), document.removeEventListener("focusin", mE, !0), document.removeEventListener("focusout", XE, !0), window.removeEventListener("keydown", uE, !0), window.removeEventListener("resize", OE), qE.n.unsubscribe(pE), qE.n.unsubscribe(lE), this.clearPendingChat(), this.hide(), this.ownedField = null
         }
       }
       openChat() {
-        const kk = (0, tj.d)();
-        kk ? document.activeElement !== kk.input ? (this.clearPendingChat(), this.pendingChatInput = kk.input, this.pendingChatTimeout = window.setTimeout((() => {
+        const EE = (0, fX.c)();
+        EE ? document.activeElement !== EE.input ? (this.clearPendingChat(), this.pendingChatInput = EE.input, this.pendingChatTimeout = window.setTimeout((() => {
           this.pendingChatInput = null
-        }), 250), kk.open()) : this.open(kk.input) : console.warn("controllerOpenChat with no chat mounted")
+        }), 250), EE.open()) : this.open(EE.input) : console.warn("controllerOpenChat with no chat mounted")
       }
-      openForField(kk) {
-        (0, gk.d)(kk) ? (document.activeElement !== kk && kk.focus(), document.activeElement === kk && this.open(kk)) : console.warn("controllerOpenKeyboard needs an editable input or textarea", kk)
+      openForField(EE) {
+        (0, kE.g)(EE) ? (document.activeElement !== EE && EE.focus(), document.activeElement === EE && this.open(EE)) : console.warn("controllerOpenKeyboard needs an editable input or textarea", EE)
       }
-      open(kk) {
-        var Rk;
-        if (this.clearPendingChat(), this.ownedField = kk, this.state.visible && this.state.target === kk) return;
-        this.restoreInputMode(), (0, gk.i)(kk), this.savedInputMode = kk.getAttribute("inputmode"), kk.setAttribute("inputmode", "none");
-        const jk = {
-          ...cQ,
+      open(EE) {
+        var mE;
+        if (this.clearPendingChat(), this.ownedField = EE, this.state.visible && this.state.target === EE) return;
+        this.restoreInputMode(), (0, kE.j)(EE), this.savedInputMode = EE.getAttribute("inputmode"), EE.setAttribute("inputmode", "none");
+        const XE = {
+          ...qp,
           visible: !0,
-          target: kk,
-          kind: (0, tj.j)(kk) ? "chat" : null !== (Rk = (0, tj.f)(kk).kind) && void 0 !== Rk ? Rk : null,
-          accentsFirst: (rk = LY.i.get().getCurrentLanguageCode(), gY.has(rk)),
-          ...AQ(kk)
+          target: EE,
+          kind: (0, fX.i)(EE) ? "chat" : null !== (mE = (0, fX.e)(EE).kind) && void 0 !== mE ? mE : null,
+          accentsFirst: (uE = eO.c.get().getCurrentLanguageCode(), rO.has(uE)),
+          ...cp(EE)
         };
-        var rk;
-        const Yk = UQ(jk),
-          Qk = ((kk, Rk) => {
-            for (let jk = 0; jk < kk.length; jk++) {
-              const rk = kk[jk].findIndex((kk => "char" === kk.type && kk.char === Rk));
-              if (-1 !== rk) return {
-                row: jk,
-                col: rk
+        var uE;
+        const OE = Ip(XE),
+          pE = ((EE, mE) => {
+            for (let XE = 0; XE < EE.length; XE++) {
+              const uE = EE[XE].findIndex((EE => "char" === EE.type && EE.char === mE));
+              if (-1 !== uE) return {
+                row: XE,
+                col: uE
               }
             }
             return null
-          })(Yk, "q");
+          })(OE, "q");
         this.padInput.reset(), this.setState({
-          ...jk,
-          focus: Qk,
-          preferredX: kQ(Yk, Qk)
+          ...XE,
+          focus: pE,
+          preferredX: Ep(OE, pE)
         })
       }
       hide() {
-        this.state.visible && (this.restoreInputMode(), this.padInput.reset(), this.setState(cQ))
+        this.state.visible && (this.restoreInputMode(), this.padInput.reset(), this.setState(qp))
       }
-      onFrame(kk) {
+      onFrame(EE) {
         if (this.releaseLostField()) return;
-        const Rk = document.activeElement;
-        this.state.visible ? this.padInput.onVisibleFrame(kk) : (0, gk.d)(Rk) && this.padInput.onHiddenFrame(kk, Rk)
+        const mE = document.activeElement;
+        this.state.visible ? this.padInput.onVisibleFrame(EE) : (0, kE.g)(mE) && this.padInput.onHiddenFrame(EE, mE)
       }
       releaseLostField() {
-        const kk = this.ownedField;
-        return !(null === kk || kk.isConnected && document.activeElement === kk) && (this.ownedField = null, this.hide(), !0)
+        const EE = this.ownedField;
+        return !(null === EE || EE.isConnected && document.activeElement === EE) && (this.ownedField = null, this.hide(), !0)
       }
       clearPendingChat() {
         window.clearTimeout(this.pendingChatTimeout), this.pendingChatInput = null
       }
       restoreInputMode() {
         const {
-          target: kk
+          target: EE
         } = this.state;
-        kk && (null === this.savedInputMode ? kk.removeAttribute("inputmode") : kk.setAttribute("inputmode", this.savedInputMode), this.savedInputMode = null)
+        EE && (null === this.savedInputMode ? EE.removeAttribute("inputmode") : EE.setAttribute("inputmode", this.savedInputMode), this.savedInputMode = null)
       }
     };
-    var lQ = jk(12663),
-      SQ = jk(5554),
-      qQ = jk(1606);
-    const nQ = new Map(fY.map((kk => {
+    var bp = XE(12630),
+      Hp = XE(5582),
+      hp = XE(1607);
+    const jp = new Map(FO.map((EE => {
         let {
-          command: Rk,
-          action: jk
-        } = kk;
-        return [Rk, jk]
+          command: mE,
+          action: XE
+        } = EE;
+        return [mE, XE]
       }))),
-      KQ = {
+      zp = {
         letters: "ABC",
         accents: "\xe0\xe9",
         symbols: "&123"
       },
-      aQ = {
+      Qp = {
         chat: "controller:keyboardTargetChat",
         sign: "controller:keyboardTargetSign",
         nameTag: "controller:keyboardTargetNameTag",
         book: "controller:keyboardTargetBook",
-        YA: "controller:keyboardTargetBookTitle"
+        PD: "controller:keyboardTargetBookTitle"
       },
-      pQ = kk => {
-        const Rk = (() => {
-          const [, kk] = (0, Jk.useReducer)((kk => kk + 1), 0);
-          return kk
+      Sp = EE => {
+        const mE = (() => {
+          const [, EE] = (0, gE.useReducer)((EE => EE + 1), 0);
+          return EE
         })();
-        (0, Jk.useEffect)((() => {
-          if (!kk) return;
-          const jk = ["input", "select", "selectionchange", "keyup", "pointerup"];
-          for (const Yk of jk) kk.addEventListener(Yk, Rk);
-          document.addEventListener("selectionchange", Rk);
-          const rk = new MutationObserver(Rk);
-          return rk.observe(kk, {
+        (0, gE.useEffect)((() => {
+          if (!EE) return;
+          const XE = ["input", "select", "selectionchange", "keyup", "pointerup"];
+          for (const OE of XE) EE.addEventListener(OE, mE);
+          document.addEventListener("selectionchange", mE);
+          const uE = new MutationObserver(mE);
+          return uE.observe(EE, {
             attributeFilter: ["placeholder"]
           }), () => {
-            rk.disconnect();
-            for (const rk of jk) kk.removeEventListener(rk, Rk);
-            document.removeEventListener("selectionchange", Rk)
+            uE.disconnect();
+            for (const uE of XE) EE.removeEventListener(uE, mE);
+            document.removeEventListener("selectionchange", mE)
           }
-        }), [kk, Rk])
+        }), [EE, mE])
       },
-      zQ = kk => {
-        kk.preventDefault()
+      ip = EE => {
+        EE.preventDefault()
       },
-      FQ = kk => {
-        "mouse" !== kk.pointerType && kk.preventDefault()
+      sp = EE => {
+        "mouse" !== EE.pointerType && EE.preventDefault()
       },
-      HQ = () => {
-        var kk;
+      Rp = () => {
+        var EE;
         const {
-          t: Rk
-        } = (0, Yk.D)(), jk = (() => {
-          const [kk, Rk] = (0, Jk.useState)(dQ.getState());
-          return (0, Jk.useEffect)((() => dQ.subscribe((() => {
-            Rk(dQ.getState())
-          }))), []), kk
-        })(), rk = (0, Ek.z)(), Qk = (0, Jk.useRef)(null);
-        (0, Ck.p)(), (0, Ek.C)(), (0, Jk.useEffect)((() => {
-          const kk = dQ.install(),
-            Rk = null;
+          t: mE
+        } = (0, OE.F)(), XE = (() => {
+          const [EE, mE] = (0, gE.useState)(yp.getState());
+          return (0, gE.useEffect)((() => yp.subscribe((() => {
+            mE(yp.getState())
+          }))), []), EE
+        })(), uE = (0, LE.A)(), pE = (0, gE.useRef)(null);
+        (0, cE.p)(), (0, LE.D)(), (0, gE.useEffect)((() => {
+          const EE = yp.install(),
+            mE = null;
           return () => {
-            kk(), null === Rk || void 0 === Rk || Rk()
+            EE(), null === mE || void 0 === mE || mE()
           }
         }), []);
-        const wk = (0, lQ.s)(),
-          Tk = jk.visible && "chat" === jk.kind ? jk.target : null;
-        pQ(Tk);
-        const ck = null !== (kk = null === Tk || void 0 === Tk ? void 0 : Tk.value) && void 0 !== kk ? kk : "",
-          yk = (0, TQ.e)(ck, ck.startsWith("/") ? (0, SQ.h)() : [], TQ.i.length),
-          Ak = ck.startsWith("/"),
-          Gk = Ak ? TQ.i.map(((kk, Rk) => {
-            var jk;
-            return null !== (jk = yk[Rk]) && void 0 !== jk ? jk : ""
-          })) : wk;
-        if ((0, Jk.useEffect)((() => {
-            dQ.editor.setPhraseRow(Gk, Ak)
-          })), (0, Jk.useEffect)((() => {
-            const kk = Qk.current;
-            if (kk) return kk.addEventListener("touchstart", zQ, {
+        const lE = (0, bp.q)(),
+          UE = XE.visible && "chat" === XE.kind ? XE.target : null;
+        Sp(UE);
+        const DE = null !== (EE = null === UE || void 0 === UE ? void 0 : UE.value) && void 0 !== EE ? EE : "",
+          qE = (0, Dp.c)(DE, DE.startsWith("/") ? (0, Hp.e)() : [], Dp.g.length),
+          IE = DE.startsWith("/"),
+          ME = IE ? Dp.g.map(((EE, mE) => {
+            var XE;
+            return null !== (XE = qE[mE]) && void 0 !== XE ? XE : ""
+          })) : lE;
+        if ((0, gE.useEffect)((() => {
+            yp.editor.setPhraseRow(ME, IE)
+          })), (0, gE.useEffect)((() => {
+            const EE = pE.current;
+            if (EE) return EE.addEventListener("touchstart", ip, {
               passive: !1
             }), () => {
-              kk.removeEventListener("touchstart", zQ)
+              EE.removeEventListener("touchstart", ip)
             }
-          }), [jk.visible]), !jk.visible) return null;
-        const Lk = UQ(jk),
-          Dk = MY(Lk),
-          bk = kk => "char" === kk.type ? QQ(kk.char, jk.page, jk.shift) : "phrase" === kk.type ? Gk[kk.phraseIndex] : (kk => {
-            switch (kk) {
+          }), [XE.visible]), !XE.visible) return null;
+        const eE = Ip(XE),
+          AE = tO(eE),
+          PE = EE => "char" === EE.type ? lp(EE.char, XE.page, XE.shift) : "phrase" === EE.type ? ME[EE.phraseIndex] : (EE => {
+            switch (EE) {
               case "backspace":
                 return "\u232b";
               case "shift":
-                return "caps" === jk.shift ? "\u21ea" : "\u21e7";
+                return "caps" === XE.shift ? "\u21ea" : "\u21e7";
               case "page":
               case "otherPage":
-                return KQ[eY(jk.page, jk.accentsFirst)[kk]];
+                return zp[ZO(XE.page, XE.accentsFirst)[EE]];
               case "space":
-                return Rk("controller:keyboardSpace");
+                return mE("controller:keyboardSpace");
               case "caretLeft":
                 return "\u2190";
               case "caretRight":
@@ -3835,390 +4100,390 @@ export const modules = {
               case "newline":
                 return "\u21b5";
               case "submit":
-                return Rk("chat" === jk.kind ? "controller:keyboardSend" : "controller:keyboardDone");
+                return mE("chat" === XE.kind ? "controller:keyboardSend" : "controller:keyboardDone");
               case "close":
                 return "\u2715";
               case "channel":
                 return "\u21c4"
             }
-          })(kk.command),
-          Bk = kk => {
-            dQ.editor.pressKey(kk)
+          })(EE.command),
+          oE = EE => {
+            yp.editor.pressKey(EE)
           };
-        return (0, fk.jsxs)(qQ.b, {
+        return (0, NE.jsxs)(hp.e, {
           level: 3,
-          ref: Qk,
-          className: vk()(tj.m, "top" === jk.placement ? "PadKeyboardTop" : "PadKeyboardBottom", {
-            PadKeyboardMultiline: jk.target instanceof HTMLTextAreaElement
+          ref: pE,
+          className: xE()(fX.p, "top" === XE.placement ? "PadKeyboardTop" : "PadKeyboardBottom", {
+            PadKeyboardMultiline: XE.target instanceof HTMLTextAreaElement
           }),
           style: {
-            "--pad-keyboard-rows": Lk.length,
-            "--pad-keyboard-height": `${jk.maxHeightPx}px`
+            "--pad-keyboard-rows": eE.length,
+            "--pad-keyboard-height": `${XE.maxHeightPx}px`
           },
-          onPointerDown: FQ,
-          onMouseDown: zQ,
-          children: [(0, fk.jsx)(ZQ, {
-            target: jk.target,
-            label: jk.kind ? Rk(aQ[jk.kind]) : jk.target.placeholder || Rk("controller:keyboardTargetText")
-          }), (0, fk.jsx)("div", {
+          onPointerDown: sp,
+          onMouseDown: ip,
+          children: [(0, NE.jsx)(Bp, {
+            target: XE.target,
+            label: XE.kind ? mE(Qp[XE.kind]) : XE.target.placeholder || mE("controller:keyboardTargetText")
+          }), (0, NE.jsx)("div", {
             className: "PadKeyboardRows",
-            children: Lk.map(((kk, Rk) => (0, fk.jsx)("div", {
-              className: vk()("PadKeyboardRow", {
-                PadKeyboardPhraseRow: "phrase" === kk[0].type
+            children: eE.map(((EE, mE) => (0, NE.jsx)("div", {
+              className: xE()("PadKeyboardRow", {
+                PadKeyboardPhraseRow: "phrase" === EE[0].type
               }),
-              children: kk.map(((kk, Yk) => {
-                const Qk = rk && jk.focus.row === Rk && jk.focus.col === Yk,
-                  wk = "command" === kk.type ? nQ.get(kk.command) : void 0;
-                return (0, fk.jsx)("div", {
+              children: EE.map(((EE, OE) => {
+                const pE = uE && XE.focus.row === mE && XE.focus.col === OE,
+                  lE = "command" === EE.type ? jp.get(EE.command) : void 0;
+                return (0, NE.jsx)("div", {
                   className: "PadKeyboardKeySlot",
                   style: {
-                    width: kk.width / Dk * 100 + "%"
+                    width: EE.width / AE * 100 + "%"
                   },
-                  children: (0, fk.jsxs)(qQ.b, {
+                  children: (0, NE.jsxs)(hp.e, {
                     level: 2,
-                    className: vk()("PadKeyboardKey", {
-                      PadKeyboardKeyFocused: Qk,
-                      PadKeyboardKeyCommand: "command" === kk.type,
-                      PadKeyboardKeyPhrase: "phrase" === kk.type,
-                      PadKeyboardKeyActive: "command" === kk.type && "shift" === kk.command && "off" !== jk.shift,
-                      PadKeyboardKeySubmit: "command" === kk.type && "submit" === kk.command
+                    className: xE()("PadKeyboardKey", {
+                      PadKeyboardKeyFocused: pE,
+                      PadKeyboardKeyCommand: "command" === EE.type,
+                      PadKeyboardKeyPhrase: "phrase" === EE.type,
+                      PadKeyboardKeyActive: "command" === EE.type && "shift" === EE.command && "off" !== XE.shift,
+                      PadKeyboardKeySubmit: "command" === EE.type && "submit" === EE.command
                     }),
                     role: "button",
                     onClick: () => {
-                      Bk({
-                        row: Rk,
-                        col: Yk
+                      oE({
+                        row: mE,
+                        col: OE
                       })
                     },
-                    onTouchEnd: kk => {
-                      var jk, rk;
-                      kk.preventDefault(), jk = kk.changedTouches[0], rk = kk.currentTarget.getBoundingClientRect(), jk && jk.clientX >= rk.left && jk.clientX <= rk.right && jk.clientY >= rk.top && jk.clientY <= rk.bottom && Bk({
-                        row: Rk,
-                        col: Yk
+                    onTouchEnd: EE => {
+                      var XE, uE;
+                      EE.preventDefault(), XE = EE.changedTouches[0], uE = EE.currentTarget.getBoundingClientRect(), XE && XE.clientX >= uE.left && XE.clientX <= uE.right && XE.clientY >= uE.top && XE.clientY <= uE.bottom && oE({
+                        row: mE,
+                        col: OE
                       })
                     },
-                    children: [(0, fk.jsx)("span", {
+                    children: [(0, NE.jsx)("span", {
                       className: "PadKeyboardKeyLabel",
-                      children: bk(kk)
-                    }), rk && wk && (0, fk.jsx)(dY, {
+                      children: PE(EE)
+                    }), uE && lE && (0, NE.jsx)(TO, {
                       className: "PadKeyboardKeyGlyph",
-                      glyph: (0, Uk.k)(wk)
+                      glyph: (0, CE.g)(lE)
                     })]
                   })
-                }, Yk)
+                }, OE)
               }))
-            }, Rk)))
+            }, mE)))
           })]
         })
       },
-      ZQ = kk => {
+      Bp = EE => {
         let {
-          target: Rk,
-          label: jk
-        } = kk;
-        pQ(Rk);
-        const rk = (0, Jk.useRef)(null),
-          Yk = (0, Jk.useRef)(null),
-          Qk = Rk instanceof HTMLTextAreaElement;
-        (0, Jk.useLayoutEffect)((() => {
-          const kk = rk.current,
-            Rk = Yk.current;
-          Qk ? kk.scrollTop = Rk.offsetTop - kk.clientHeight / 2 : kk.scrollLeft = Rk.offsetLeft - kk.clientWidth / 2
+          target: mE,
+          label: XE
+        } = EE;
+        Sp(mE);
+        const uE = (0, gE.useRef)(null),
+          OE = (0, gE.useRef)(null),
+          pE = mE instanceof HTMLTextAreaElement;
+        (0, gE.useLayoutEffect)((() => {
+          const EE = uE.current,
+            mE = OE.current;
+          pE ? EE.scrollTop = mE.offsetTop - EE.clientHeight / 2 : EE.scrollLeft = mE.offsetLeft - EE.clientWidth / 2
         }));
         const {
-          value: wk,
-          start: Tk,
-          end: ck
-        } = (0, gk.m)(Rk), yk = "password" === Rk.type ? "\u2022".repeat(wk.length) : wk;
-        return (0, fk.jsxs)(qQ.b, {
+          value: lE,
+          start: UE,
+          end: DE
+        } = (0, kE.k)(mE), qE = "password" === mE.type ? "\u2022".repeat(lE.length) : lE;
+        return (0, NE.jsxs)(hp.e, {
           level: 2,
           className: "PadKeyboardPreview",
-          children: [(0, fk.jsx)("div", {
+          children: [(0, NE.jsx)("div", {
             className: "PadKeyboardPreviewLabel SmallTextBold",
-            children: jk
-          }), (0, fk.jsxs)("div", {
-            ref: rk,
-            className: vk()("PadKeyboardPreviewText", {
-              PadKeyboardPreviewMultiline: Qk
+            children: XE
+          }), (0, NE.jsxs)("div", {
+            ref: uE,
+            className: xE()("PadKeyboardPreviewText", {
+              PadKeyboardPreviewMultiline: pE
             }),
-            children: [(0, fk.jsx)("span", {
-              children: yk.slice(0, Tk)
-            }), (0, fk.jsx)("span", {
-              ref: Yk,
+            children: [(0, NE.jsx)("span", {
+              children: qE.slice(0, UE)
+            }), (0, NE.jsx)("span", {
+              ref: OE,
               className: "PadKeyboardCaret"
-            }), Tk !== ck && (0, fk.jsx)("span", {
+            }), UE !== DE && (0, NE.jsx)("span", {
               className: "PadKeyboardPreviewSelection",
-              children: yk.slice(Tk, ck)
-            }), (0, fk.jsx)("span", {
-              children: yk.slice(ck)
-            }), 0 === yk.length && Rk.placeholder && Rk.placeholder !== jk && (0, fk.jsx)("span", {
+              children: qE.slice(UE, DE)
+            }), (0, NE.jsx)("span", {
+              children: qE.slice(DE)
+            }), 0 === qE.length && mE.placeholder && mE.placeholder !== XE && (0, NE.jsx)("span", {
               className: "PadKeyboardPreviewPlaceholder",
-              children: Rk.placeholder
+              children: mE.placeholder
             })]
           })]
         })
       };
-    var oQ = jk(1888),
-      tQ = jk(6433);
-    const XQ = function() {
-        for (var kk = arguments.length, Rk = new Array(kk), jk = 0; jk < kk; jk++) Rk[jk] = arguments[jk];
-        return Rk.map(Uk.k)
+    var fp = XE(1912),
+      Kp = XE(6464);
+    const gp = function() {
+        for (var EE = arguments.length, mE = new Array(EE), XE = 0; XE < EE; XE++) mE[XE] = arguments[XE];
+        return mE.map(CE.g)
       },
-      xQ = (kk, Rk) => {
-        const jk = Wj(kk);
-        return jk ? [{
-          glyphs: [jk],
-          labelKey: Rk
+      Wp = (EE, mE) => {
+        const XE = dX(EE);
+        return XE ? [{
+          glyphs: [XE],
+          labelKey: mE
         }] : []
       },
-      JQ = [".BottomMiddleElements", ".BottomLeftElements > *", ".BottomRightElements > *", ".MiddleTextBottom .MiddleText"],
-      NQ = "--pad-hint-bar-clearance",
-      vQ = "[data-pad-hint-bar-avoid]",
-      fQ = kk => {
-        const Rk = [];
-        for (const jk of kk)(0, Mk.v)(jk) && Rk.push(jk.getBoundingClientRect());
-        return Rk
+      xp = [".BottomMiddleElements", ".BottomLeftElements > *", ".BottomRightElements > *", ".MiddleTextBottom .MiddleText"],
+      Np = "--pad-hint-bar-clearance",
+      Fp = "[data-pad-hint-bar-avoid]",
+      wp = EE => {
+        const mE = [];
+        for (const XE of EE)(0, aE.p)(XE) && mE.push(XE.getBoundingClientRect());
+        return mE
       },
-      iQ = kk => {
-        if (!kk) return null;
-        const Rk = (0, yr.d)(),
-          jk = Rk ? fQ(((kk, Rk) => {
-            const jk = kk.closest(vQ);
-            return jk ? [jk] : ("popup" === Rk ? document : kk).querySelectorAll(vQ)
-          })(Rk.root, Rk.layer.kind)) : [],
-          rk = !Rk || Rk.root.hasAttribute("data-pad-shows-hud");
-        if (((0, tQ.h)(null === Rk || void 0 === Rk ? void 0 : Rk.layer.kind, (0, tQ.i)()) || rk) && jk.push(...fQ(document.querySelectorAll(JQ.join(",")))), 0 === jk.length) return null;
+      Gp = EE => {
+        if (!EE) return null;
+        const mE = (0, qu.d)(),
+          XE = mE ? wp(((EE, mE) => {
+            const XE = EE.closest(Fp);
+            return XE ? [XE] : ("popup" === mE ? document : EE).querySelectorAll(Fp)
+          })(mE.root, mE.layer.kind)) : [],
+          uE = !mE || mE.root.hasAttribute("data-pad-shows-hud");
+        if (((0, Kp.i)(null === mE || void 0 === mE ? void 0 : mE.layer.kind, (0, Kp.m)()) || uE) && XE.push(...wp(document.querySelectorAll(xp.join(",")))), 0 === XE.length) return null;
         const {
-          width: Yk,
-          height: Qk
-        } = kk.getBoundingClientRect(), wk = window.innerHeight - 8, Tk = (0, tQ.n)(wk, {
-          width: Yk,
-          height: Qk
-        }, window.innerWidth / 2, jk, 8);
-        return Tk === wk ? null : Math.round(window.innerHeight - Tk)
+          width: OE,
+          height: pE
+        } = EE.getBoundingClientRect(), lE = window.innerHeight - 8, UE = (0, Kp.p)(lE, {
+          width: OE,
+          height: pE
+        }, window.innerWidth / 2, XE, 8);
+        return UE === lE ? null : Math.round(window.innerHeight - UE)
       },
-      VQ = kk => {
-        const Rk = document.documentElement.style,
-          jk = kk ? `${Math.round(window.innerHeight-kk.getBoundingClientRect().top)}px` : "";
-        Rk.getPropertyValue(NQ) !== jk && (jk ? Rk.setProperty(NQ, jk) : Rk.removeProperty(NQ))
+      vp = EE => {
+        const mE = document.documentElement.style,
+          XE = EE ? `${Math.round(window.innerHeight-EE.getBoundingClientRect().top)}px` : "";
+        mE.getPropertyValue(Np) !== XE && (XE ? mE.setProperty(Np, XE) : mE.removeProperty(Np))
       },
-      sQ = () => {
+      np = () => {
         const {
-          t: kk
-        } = (0, Yk.D)(), {
-          hideButtonHints: Rk
-        } = (0, Ck.p)(), jk = (0, Ek.z)(), [rk, Qk] = (0, Jk.useState)(!1), [wk, yk] = (0, Jk.useState)([]), [Lk, Dk] = (0, Jk.useState)(null), bk = (0, Jk.useRef)(null), Bk = (0, Jk.useRef)(null);
-        (0, GY.e)(GQ.e, (kk => {
-          Qk(kk)
-        })), (0, GY.e)(tQ.j, (() => {
-          var kk;
-          null === (kk = Bk.current) || void 0 === kk || kk.call(Bk)
+          t: EE
+        } = (0, OE.F)(), {
+          hideButtonHints: mE
+        } = (0, cE.p)(), XE = (0, LE.A)(), [uE, pE] = (0, gE.useState)(!1), [lE, qE] = (0, gE.useState)([]), [eE, AE] = (0, gE.useState)(null), PE = (0, gE.useRef)(null), oE = (0, gE.useRef)(null);
+        (0, MO.c)(ep.e, (EE => {
+          pE(EE)
+        })), (0, MO.c)(Kp.n, (() => {
+          var EE;
+          null === (EE = oE.current) || void 0 === EE || EE.call(oE)
         }));
-        const Ik = jk && !Rk && !rk;
-        return (0, Jk.useEffect)((() => {
-          if (!Ik) return;
-          let kk = null;
-          const Rk = () => {
-            const Rk = (() => {
-                var kk;
-                const Rk = Ak.b.getActiveConsumerName(),
-                  jk = (0, tQ.g)();
-                if (jk) {
-                  const kk = (0, Uk.k)(jk),
-                    Rk = "emoteWheel" === jk && "wheel" === (0, Ck.j)().emoteButton || !(0, Gk.E)(Ak.b.getLastFrame().values, kk) ? {
-                      glyphs: XQ("menuConfirm"),
+        const JE = XE && !mE && !uE;
+        return (0, gE.useEffect)((() => {
+          if (!JE) return;
+          let EE = null;
+          const mE = () => {
+            const mE = (() => {
+                var EE;
+                const mE = IE.e.getActiveConsumerName(),
+                  XE = (0, Kp.h)();
+                if (XE) {
+                  const EE = (0, CE.g)(XE),
+                    mE = "emoteWheel" === XE && "wheel" === (0, cE.i)().emoteButton || !(0, ME.D)(IE.e.getLastFrame().values, EE) ? {
+                      glyphs: gp("menuConfirm"),
                       labelKey: "controller:menusSelect"
                     } : {
-                      glyphs: [kk],
+                      glyphs: [EE],
                       labelKey: "controller:wheelReleaseToPick"
                     };
                   return [{
-                    glyphs: [(0, Uk.B)(kk)],
+                    glyphs: [(0, CE.t)(EE)],
                     labelKey: "controller:wheelChoose"
-                  }, Rk, {
-                    glyphs: XQ("menuBack"),
+                  }, mE, {
+                    glyphs: gp("menuBack"),
                     labelKey: "controller:wheelClose"
                   }]
                 }
-                const rk = (0, yr.d)();
-                if (!rk || "focus" !== Rk && "cursor" !== Rk) return (0, tQ.d)(Uk.k);
-                const Yk = [],
-                  Qk = {
-                    glyphs: XQ("menuBack"),
+                const uE = (0, qu.d)();
+                if (!uE || "focus" !== mE && "cursor" !== mE) return (0, Kp.e)(CE.g);
+                const OE = [],
+                  pE = {
+                    glyphs: gp("menuBack"),
                     labelKey: "controller:menusBack"
                   },
-                  wk = (0, Pk.x)(rk.root),
-                  Tk = wk ? !(0, Mk.D)(wk) : Boolean(rk.layer.close),
-                  yk = !wk && rk.layer.closeLabelKey ? rk.layer.closeLabelKey : Qk.labelKey,
-                  Ek = Tk ? [{
-                    ...Qk,
-                    labelKey: yk
+                  lE = (0, nE.B)(uE.root),
+                  UE = lE ? !(0, aE.t)(lE) : Boolean(uE.layer.close),
+                  qE = !lE && uE.layer.closeLabelKey ? uE.layer.closeLabelKey : pE.labelKey,
+                  LE = UE ? [{
+                    ...pE,
+                    labelKey: qE
                   }] : [],
-                  Lk = Jj(rk.layer.kind) ? [{
-                    glyphs: XQ("chat"),
+                  eE = WX(uE.layer.kind) ? [{
+                    glyphs: gp("chat"),
                     labelKey: "controller:menusQuickChat"
                   }] : [];
-                if ("cursor" === Rk) return Yk.push({
-                  glyphs: XQ("menuConfirm"),
+                if ("cursor" === mE) return OE.push({
+                  glyphs: gp("menuConfirm"),
                   labelKey: "controller:menusClick"
-                }), Yk.push({
-                  glyphs: XQ("menuSecondary"),
+                }), OE.push({
+                  glyphs: gp("menuSecondary"),
                   labelKey: "controller:menusRightClick"
-                }), Yk.push(...Ek), Yk.push(...Lk), Yk.push({
+                }), OE.push(...LE), OE.push(...eE), OE.push({
                   glyphs: ["RightStick"],
                   labelKey: "controller:menusScroll"
-                }), qr() && Yk.push({
-                  glyphs: XQ("menuToggleCursor"),
+                }), Hu() && OE.push({
+                  glyphs: gp("menuToggleCursor"),
                   labelKey: "controller:menusFocusMode"
-                }), Yk;
-                const Dk = Wr.getFocused();
-                Dk && (0, zr.b)(Dk) ? Yk.push({
+                }), OE;
+                const AE = du.getFocused();
+                AE && (0, Su.d)(AE) ? OE.push({
                   glyphs: ["Left", "Right"],
                   labelKey: "controller:menusAdjust"
-                }) : Dk && (0, Pk.G)(Dk) ? Yk.push({
+                }) : AE && (0, nE.J)(AE) ? OE.push({
                   glyphs: [],
                   labelKey: "controller:menusUseMouse"
-                }) : Yk.push({
-                  glyphs: XQ("menuConfirm"),
+                }) : OE.push({
+                  glyphs: gp("menuConfirm"),
                   labelKey: "controller:menusSelect"
                 });
-                const bk = Dk ? null === (kk = Bj(Dk)) || void 0 === kk ? void 0 : kk.dataset.padSecondary : void 0;
-                bk && Yk.push({
-                  glyphs: XQ("menuSecondary"),
-                  labelKey: bk
-                }), Yk.push(...null !== Dk && void 0 !== Dk && Dk.closest("[data-pad-friends-column]") ? [Qk] : Ek), Yk.push(...Lk);
-                const Bk = "home" === rk.layer.kind;
-                if (Rr(rk.root) || !Vj(rk.root) && !jr(rk) ? Bk && Yk.push({
-                    glyphs: XQ("menuTabPrevious", "menuTabNext"),
+                const PE = AE ? null === (EE = oX(AE)) || void 0 === EE ? void 0 : EE.dataset.padSecondary : void 0;
+                PE && OE.push({
+                  glyphs: gp("menuSecondary"),
+                  labelKey: PE
+                }), OE.push(...null !== AE && void 0 !== AE && AE.closest("[data-pad-friends-column]") ? [pE] : LE), OE.push(...eE);
+                const oE = "home" === uE.layer.kind;
+                if (mu(uE.root) || !GX(uE.root) && !Xu(uE) ? oE && OE.push({
+                    glyphs: gp("menuTabPrevious", "menuTabNext"),
                     labelKey: "controller:menusRows"
-                  }) : Yk.push({
-                    glyphs: XQ("menuTabPrevious", "menuTabNext"),
+                  }) : OE.push({
+                    glyphs: gp("menuTabPrevious", "menuTabNext"),
                     labelKey: "controller:menusTabs"
-                  }), Bk && (Yk.push(...xQ("inventory", "controller:menusFriends")), bk || Yk.push({
-                    glyphs: XQ("menuSecondary"),
+                  }), oE && (OE.push(...Wp("inventory", "controller:menusFriends")), PE || OE.push({
+                    glyphs: gp("menuSecondary"),
                     labelKey: "controller:menusSearch"
-                  }), Yk.push(...xQ("pause", "general:menu")), Yk.push(...xQ("leaderboard", "controller:menusNotifications"))), "inGame" === ck.c.get("gameState") && "popup" !== rk.layer.kind && (0, yj.z)()) {
-                  const kk = (0, Aj.j)(Uj.g.stack()) && kr();
-                  Yk.push(...xQ("leaderboard", kk ? "controller:menusLobby" : "controller:menusClose"))
+                  }), OE.push(...Wp("pause", "general:menu")), OE.push(...Wp("leaderboard", "controller:menusNotifications"))), "inGame" === DE.e.get("gameState") && "popup" !== uE.layer.kind && (0, qX.y)()) {
+                  const EE = (0, IX.p)(CX.f.stack()) && Eu();
+                  OE.push(...Wp("leaderboard", EE ? "controller:menusLobby" : "controller:menusClose"))
                 }
-                return Yk.push({
-                  glyphs: XQ("menuToggleCursor"),
+                return OE.push({
+                  glyphs: gp("menuToggleCursor"),
                   labelKey: "controller:menusCursorMode"
-                }), Yk
+                }), OE
               })(),
-              jk = iQ(bk.current),
-              rk = ((kk, Rk) => `${kk.map((kk=>`${kk.glyphs.join("+")}:${kk.labelKey}`)).join("|")}@${Rk}`)(Rk, jk);
-            rk !== kk && (kk = rk, (0, Tk.unstable_batchedUpdates)((() => {
-              yk(Rk), Dk(jk)
-            }))), VQ(bk.current)
+              XE = Gp(PE.current),
+              uE = ((EE, mE) => `${EE.map((EE=>`${EE.glyphs.join("+")}:${EE.labelKey}`)).join("|")}@${mE}`)(mE, XE);
+            uE !== EE && (EE = uE, (0, UE.unstable_batchedUpdates)((() => {
+              qE(mE), AE(XE)
+            }))), vp(PE.current)
           };
-          Rk(), Bk.current = Rk;
-          const jk = requestAnimationFrame(Rk),
-            rk = setInterval(Rk, 150);
+          mE(), oE.current = mE;
+          const XE = requestAnimationFrame(mE),
+            uE = setInterval(mE, 150);
           return () => {
-            Bk.current = null, cancelAnimationFrame(jk), clearInterval(rk), VQ(null)
+            oE.current = null, cancelAnimationFrame(XE), clearInterval(uE), vp(null)
           }
-        }), [Ik]), (0, Jk.useLayoutEffect)((() => {
-          if (!Ik) return;
-          if (0 === wk.length) return void VQ(null);
-          const kk = iQ(bk.current);
-          kk === Lk ? VQ(bk.current) : Dk(kk)
-        }), [Ik, wk, Lk]), Ik && 0 !== wk.length ? (0, fk.jsx)("div", {
-          ref: bk,
+        }), [JE]), (0, gE.useLayoutEffect)((() => {
+          if (!JE) return;
+          if (0 === lE.length) return void vp(null);
+          const EE = Gp(PE.current);
+          EE === eE ? vp(PE.current) : AE(EE)
+        }), [JE, lE, eE]), JE && 0 !== lE.length ? (0, NE.jsx)("div", {
+          ref: PE,
           className: "PadButtonHintBar SmallTextBold",
-          style: null === Lk ? void 0 : {
-            bottom: Lk
+          style: null === eE ? void 0 : {
+            bottom: eE
           },
           "aria-hidden": !0,
-          children: wk.map((Rk => (0, fk.jsxs)("div", {
+          children: lE.map((mE => (0, NE.jsxs)("div", {
             className: "PadButtonHint",
-            children: [Rk.glyphs.map((kk => (0, fk.jsx)(dY, {
-              glyph: kk,
+            children: [mE.glyphs.map((EE => (0, NE.jsx)(TO, {
+              glyph: EE,
               className: "PadButtonHintGlyph"
-            }, kk))), (0, fk.jsx)("span", {
-              children: kk(Rk.labelKey)
+            }, EE))), (0, NE.jsx)("span", {
+              children: EE(mE.labelKey)
             })]
-          }, Rk.labelKey)))
+          }, mE.labelKey)))
         }) : null
       };
-    var uQ = jk(2378);
-    const PQ = [Mk.e, "label", "[data-pad-slider]"].join(","),
-      mQ = "data-pad-cursor-probe",
-      hQ = kk => {
-        var Rk;
-        const jk = (kk => {
-          const Rk = [];
-          for (let rk = kk; rk && rk !== document.body && rk !== document.documentElement && (Rk.push(rk), !(Rk.length > 8)); rk = rk.parentElement);
-          const jk = document.documentElement.classList.contains(Ek.u) ? Rk[Rk.length - 1] : void 0;
-          null === jk || void 0 === jk || jk.setAttribute(mQ, "");
+    var Vp = XE(2394);
+    const Yp = [aE.b, "label", "[data-pad-slider]"].join(","),
+      kp = "data-pad-cursor-probe",
+      rp = EE => {
+        var mE;
+        const XE = (EE => {
+          const mE = [];
+          for (let uE = EE; uE && uE !== document.body && uE !== document.documentElement && (mE.push(uE), !(mE.length > 8)); uE = uE.parentElement);
+          const XE = document.documentElement.classList.contains(LE.u) ? mE[mE.length - 1] : void 0;
+          null === XE || void 0 === XE || XE.setAttribute(kp, "");
           try {
-            return Rk.map((kk => ({
-              element: kk,
-              cursor: getComputedStyle(kk).cursor
+            return mE.map((EE => ({
+              element: EE,
+              cursor: getComputedStyle(EE).cursor
             })))
           } finally {
-            null === jk || void 0 === jk || jk.removeAttribute(mQ)
+            null === XE || void 0 === XE || XE.removeAttribute(kp)
           }
-        })(kk);
-        if ("pointer" !== (null === (Rk = jk[0]) || void 0 === Rk ? void 0 : Rk.cursor)) return null;
-        let rk = 0;
-        for (; rk + 1 < jk.length && "pointer" === jk[rk + 1].cursor;) rk++;
-        return jk[rk].element
+        })(EE);
+        if ("pointer" !== (null === (mE = XE[0]) || void 0 === mE ? void 0 : mE.cursor)) return null;
+        let uE = 0;
+        for (; uE + 1 < XE.length && "pointer" === XE[uE + 1].cursor;) uE++;
+        return XE[uE].element
       },
-      gQ = (kk, Rk, jk, rk) => {
-        const Yk = rk.root.contains(kk) ? rk.root : null;
-        for (let Qk = kk; Qk && Qk !== document.body && Qk !== document.documentElement; Qk = Qk.parentElement) {
-          if (Qk instanceof HTMLElement && ak(Qk, Rk) && Zk(Qk, Rk, jk)) return Qk;
-          if (Qk === Yk) break
+      Zp = (EE, mE, XE, uE) => {
+        const OE = uE.root.contains(EE) ? uE.root : null;
+        for (let pE = EE; pE && pE !== document.body && pE !== document.documentElement; pE = pE.parentElement) {
+          if (pE instanceof HTMLElement && zE(pE, mE) && RE(pE, mE, XE)) return pE;
+          if (pE === OE) break
         }
-        return "home" === rk.layer.kind || "gamePage" === rk.layer.kind ? ((kk, Rk) => {
-          const jk = document.scrollingElement;
-          return jk instanceof HTMLElement && ![document.documentElement, document.body].some((Rk => {
-            const jk = getComputedStyle(Rk),
-              rk = "y" === kk ? jk.overflowY : jk.overflowX;
-            return "hidden" === rk || "clip" === rk
-          })) && Zk(jk, kk, Rk) ? jk : null
-        })(Rk, jk) : null
+        return "home" === uE.layer.kind || "gamePage" === uE.layer.kind ? ((EE, mE) => {
+          const XE = document.scrollingElement;
+          return XE instanceof HTMLElement && ![document.documentElement, document.body].some((mE => {
+            const XE = getComputedStyle(mE),
+              uE = "y" === EE ? XE.overflowY : XE.overflowX;
+            return "hidden" === uE || "clip" === uE
+          })) && RE(XE, EE, mE) ? XE : null
+        })(mE, XE) : null
       };
-    const eQ = new class {
+    const dp = new class {
         constructor() {
           this.state = {
             x: 0,
             y: 0,
             speedRamp: 0
-          }, this.hasPosition = !1, this.active = !1, this.hidden = !1, this.hit = null, this.interactive = null, this.magnet = null, this.lastHitTestMs = -1 / 0, this.press = null, this.draggedSlider = null, this.repeatStop = null, this.repeatKey = null, this.repeated = !1, this.confirmRepeat = (0, Lk.b)(Gk.p), this.secondaryArmed = !1, this.scrollRemainder = {
+          }, this.hasPosition = !1, this.active = !1, this.hidden = !1, this.hit = null, this.interactive = null, this.magnet = null, this.lastHitTestMs = -1 / 0, this.press = null, this.draggedSlider = null, this.repeatStop = null, this.repeatKey = null, this.repeated = !1, this.confirmRepeat = (0, eE.d)(ME.o), this.secondaryArmed = !1, this.scrollRemainder = {
             x: 0,
             y: 0
           }, this.layerRoot = null, this.layerOrder = 0, this.layerPoints = new WeakMap, this.page = null, this.pendingPageStart = null
         }
         install() {
-          const kk = Ak.b.register({
+          const EE = IE.e.register({
               name: "cursor",
-              isActive: () => "cursor" === nr(),
-              onFrame: kk => {
-                this.onFrame(kk)
+              isActive: () => "cursor" === hu(),
+              onFrame: EE => {
+                this.onFrame(EE)
               },
               onDeactivate: () => {
                 this.deactivate()
               },
-              wakePressActs: kk => (0, Ak.e)(kk) || kk === (0, Uk.k)("menuConfirm") && (0, Pk.J)((0, Ek.c)())
+              wakePressActs: EE => (0, IE.h)(EE) || EE === (0, CE.g)("menuConfirm") && (0, nE.L)((0, LE.e)())
             }),
-            Rk = (0, yr.h)((kk => {
-              const Rk = kk.getRoot();
-              Rk && this.layerPoints.delete(Rk), Rk === this.layerRoot && (this.layerRoot = null)
+            mE = (0, qu.g)((EE => {
+              const mE = EE.getRoot();
+              mE && this.layerPoints.delete(mE), mE === this.layerRoot && (this.layerRoot = null)
             })),
-            jk = yk.l.subscribe("appManagerUpdated|activeInputDevice", (kk => {
-              "gamepad" !== kk && this.active && !this.hidden && this.hide()
+            XE = qE.n.subscribe("appManagerUpdated|activeInputDevice", (EE => {
+              "gamepad" !== EE && this.active && !this.hidden && this.hide()
             }));
           return () => {
-            kk(), Rk(), yk.l.unsubscribe(jk), this.deactivate()
+            EE(), mE(), qE.n.unsubscribe(XE), this.deactivate()
           }
         }
         getHighlighted() {
           return this.isVisible() ? this.interactive : null
         }
         isVisible() {
-          return this.active && !this.hidden && (0, Ek.l)()
+          return this.active && !this.hidden && (0, LE.m)()
         }
         getPoint() {
           return {
@@ -4227,20 +4492,20 @@ export const modules = {
           }
         }
         hide() {
-          this.hidden = !0, this.cancelPress(), this.secondaryArmed = !1, this.clearHover(), this.EA()
+          this.hidden = !0, this.cancelPress(), this.secondaryArmed = !1, this.clearHover(), this.DI()
         }
-        activate(kk) {
+        activate(EE) {
           this.active = !0, this.hidden = !1;
-          const Rk = dr();
-          !Rk || Rk.root && Rk.root !== kk.root ? this.jumpTo(this.hasPosition ? this.getPoint() : {
+          const mE = Tu();
+          !mE || mE.root && mE.root !== EE.root ? this.jumpTo(this.hasPosition ? this.getPoint() : {
             x: window.innerWidth / 2,
             y: window.innerHeight / 2
-          }) : (this.setLayer(kk), this.jumpTo(Rk.point))
+          }) : (this.setLayer(EE), this.jumpTo(mE.point))
         }
-        jumpTo(kk) {
+        jumpTo(EE) {
           this.state = {
-            x: kk.x,
-            y: kk.y,
+            x: EE.x,
+            y: EE.y,
             speedRamp: 0
           }, this.hasPosition = !0, this.lastHitTestMs = -1 / 0
         }
@@ -4248,306 +4513,306 @@ export const modules = {
           this.active && (this.active = !1, this.page = null, this.pendingPageStart = null, this.cancelPress(), this.clearHover(), this.draggedSlider = null, this.secondaryArmed = !1, this.scrollRemainder = {
             x: 0,
             y: 0
-          }, this.EA())
+          }, this.DI())
         }
-        onFrame(kk) {
-          const Rk = (0, yr.d)();
-          if (!Rk) return;
-          if (this.active || this.activate(Rk), this.followPage(Rk)) return;
-          this.followLayer(Rk);
-          const jk = kk.wokeDevice ? (0, Ek.c)() : null;
-          if (jk && this.jumpTo(jk), !(0, Ek.l)()) return void this.hide();
-          const rk = (0, Uk.k)("menuToggleCursor");
-          if (kk.wasPressed(rk)) return Ak.b.consumeButton(rk), void Ir(this.getHandoff(null));
-          if (this.handBackToFocus(kk)) return;
-          const Yk = (0, Uk.k)("menuConfirm"),
-            Qk = (0, Uk.k)("menuSecondary");
-          if (kk.wasPressed((0, Uk.k)("menuBack"))) return (0, Pk.i)(Rk.root) || (0, Pk.f)(Rk.root) || (0, yr.b)(), void this.EA();
-          if (Qr(null, kk, Rk)) return kk.wasReleased(Yk) && this.press && (this.updateHit(!1), this.updateConfirm(kk, Yk)), void this.EA();
+        onFrame(EE) {
+          const mE = (0, qu.d)();
+          if (!mE) return;
+          if (this.active || this.activate(mE), this.followPage(mE)) return;
+          this.followLayer(mE);
+          const XE = EE.wokeDevice ? (0, LE.e)() : null;
+          if (XE && this.jumpTo(XE), !(0, LE.m)()) return void this.hide();
+          const uE = (0, CE.g)("menuToggleCursor");
+          if (EE.wasPressed(uE)) return IE.e.consumeButton(uE), void Ju(this.getHandoff(null));
+          if (this.handBackToFocus(EE)) return;
+          const OE = (0, CE.g)("menuConfirm"),
+            pE = (0, CE.g)("menuSecondary");
+          if (EE.wasPressed((0, CE.g)("menuBack"))) return (0, nE.m)(mE.root) || (0, nE.h)(mE.root) || (0, qu.c)(), void this.DI();
+          if (pu(null, EE, mE)) return EE.wasReleased(OE) && this.press && (this.updateHit(!1), this.updateConfirm(EE, OE)), void this.DI();
           if (document.pointerLockElement) return void this.hide();
-          const wk = Kr() ? {
+          const lE = ju() ? {
               x: 0,
               y: 0
-            } : (kk => {
-              const Rk = (kk, Rk) => (kk ? 1 : 0) - (Rk ? 1 : 0);
+            } : (EE => {
+              const mE = (EE, mE) => (EE ? 1 : 0) - (mE ? 1 : 0);
               return {
-                x: Rk(kk.isHeld("Right"), kk.isHeld("Left")),
-                y: Rk(kk.isHeld("Down"), kk.isHeld("Up"))
+                x: mE(EE.isHeld("Right"), EE.isHeld("Left")),
+                y: mE(EE.isHeld("Down"), EE.isHeld("Up"))
               }
-            })(kk),
-            Tk = (0, Ck.j)().moveDeadzone,
-            ck = ((kk, Rk) => {
-              const jk = (0, Gk.f)(kk, dk(Rk));
-              return Math.hypot(jk.x, jk.y)
-            })(kk.leftStick, Tk) > 0 || 0 !== wk.x || 0 !== wk.y;
+            })(EE),
+            UE = (0, cE.i)().moveDeadzone,
+            DE = ((EE, mE) => {
+              const XE = (0, ME.g)(EE, TE(mE));
+              return Math.hypot(XE.x, XE.y)
+            })(EE.leftStick, UE) > 0 || 0 !== lE.x || 0 !== lE.y;
           if (this.hidden) {
-            const Rk = kk.wasPressed(Yk),
-              jk = kk.wasPressed(Qk);
-            if (!ck && !qk(kk.rightStick) && !Rk && !jk && !kk.wokeDevice) return void this.EA();
-            if (this.hidden = !1, this.updateHit(!1), Rk || jk) return Rk && (this.press = {
+            const mE = EE.wasPressed(OE),
+              XE = EE.wasPressed(pE);
+            if (!DE && !HE(EE.rightStick) && !mE && !XE && !EE.wokeDevice) return void this.DI();
+            if (this.hidden = !1, this.updateHit(!1), mE || XE) return mE && (this.press = {
               kind: "ignored"
-            }, kk.wokeDevice && this.beginRepeat()), this.secondaryArmed = !1, void this.EA()
+            }, EE.wokeDevice && this.beginRepeat()), this.secondaryArmed = !1, void this.DI()
           }
-          this.movePendingPageStart(ck);
-          const yk = this.getPoint();
-          this.state = Sk(this.state, {
-            stick: kk.leftStick,
-            moveDeadzone: Tk,
-            dpad: wk,
-            dtMs: kk.dtMs,
-            cursorSpeedPercent: (0, Ck.j)().cursorSpeed,
+          this.movePendingPageStart(DE);
+          const qE = this.getPoint();
+          this.state = bE(this.state, {
+            stick: EE.leftStick,
+            moveDeadzone: UE,
+            dpad: lE,
+            dtMs: EE.dtMs,
+            cursorSpeedPercent: (0, cE.i)().cursorSpeed,
             viewport: {
               width: window.innerWidth,
               height: window.innerHeight
             },
             context: this.getAssistContext()
           });
-          const Lk = this.state.x !== yk.x || this.state.y !== yk.y,
-            Dk = [Yk, Qk].some((Rk => kk.wasPressed(Rk) || kk.wasReleased(Rk)));
-          (Lk || Dk || performance.now() - this.lastHitTestMs >= 100) && this.updateHit(Lk), this.updateConfirm(kk, Yk), this.updateSecondary(kk, Qk), this.updateScroll(kk, Rk), this.EA()
+          const eE = this.state.x !== qE.x || this.state.y !== qE.y,
+            AE = [OE, pE].some((mE => EE.wasPressed(mE) || EE.wasReleased(mE)));
+          (eE || AE || performance.now() - this.lastHitTestMs >= 100) && this.updateHit(eE), this.updateConfirm(EE, OE), this.updateSecondary(EE, pE), this.updateScroll(EE, mE), this.DI()
         }
-        followPage(kk) {
-          const Rk = "home" === kk.layer.kind || "gamePage" === kk.layer.kind,
-            jk = this.page;
-          if (this.page = Rk ? {
-              key: (0, yr.n)(kk.layer),
-              root: kk.root
-            } : null, !this.page || !jk || jk.root !== kk.root || jk.key === this.page.key) return !1;
-          if (this.cancelPress(), this.secondaryArmed = !1, this.setLayer(kk), "hybrid" === Br()) return Lr = null, Er = null, Dr.lock(), !0;
+        followPage(EE) {
+          const mE = "home" === EE.layer.kind || "gamePage" === EE.layer.kind,
+            XE = this.page;
+          if (this.page = mE ? {
+              key: (0, qu.j)(EE.layer),
+              root: EE.root
+            } : null, !this.page || !XE || XE.root !== EE.root || XE.key === this.page.key) return !1;
+          if (this.cancelPress(), this.secondaryArmed = !1, this.setLayer(EE), "hybrid" === ou()) return eu = null, Lu = null, Au.lock(), !0;
           const {
-            key: rk
+            key: uE
           } = this.page;
           return this.pendingPageStart = {
-            root: kk.root,
-            key: rk,
-            returning: Wr.notePageEnteredByCursor(rk),
+            root: EE.root,
+            key: uE,
+            returning: du.notePageEnteredByCursor(uE),
             enteredAtMs: performance.now()
           }, !1
         }
-        movePendingPageStart(kk) {
-          const Rk = this.pendingPageStart;
-          if (!Rk) return;
-          if (kk || Rk.root !== this.layerRoot) return void(this.pendingPageStart = null);
-          const jk = Rk.returning ? Wr.recallStop(Rk.root, Rk.key) : null;
-          if (!jk && Rk.returning && performance.now() - Rk.enteredAtMs < 1e3) return;
-          const rk = null !== jk && void 0 !== jk ? jk : Wr.pickInitial(Rk.root, {
+        movePendingPageStart(EE) {
+          const mE = this.pendingPageStart;
+          if (!mE) return;
+          if (EE || mE.root !== this.layerRoot) return void(this.pendingPageStart = null);
+          const XE = mE.returning ? du.recallStop(mE.root, mE.key) : null;
+          if (!XE && mE.returning && performance.now() - mE.enteredAtMs < 1e3) return;
+          const uE = null !== XE && void 0 !== XE ? XE : du.pickInitial(mE.root, {
             includeDisabled: !0,
             waitForContent: !0,
-            enteredAtMs: Rk.enteredAtMs
+            enteredAtMs: mE.enteredAtMs
           });
-          rk && (this.pendingPageStart = null, this.jumpTo((0, Pk.A)(rk)))
+          uE && (this.pendingPageStart = null, this.jumpTo((0, nE.D)(uE)))
         }
-        setLayer(kk) {
-          this.layerRoot = kk.root, this.layerOrder = kk.order
+        setLayer(EE) {
+          this.layerRoot = EE.root, this.layerOrder = EE.order
         }
-        followLayer(kk) {
-          var Rk;
-          if (kk.root === this.layerRoot) return;
-          null !== (Rk = this.layerRoot) && void 0 !== Rk && Rk.isConnected && this.layerPoints.set(this.layerRoot, this.getPoint()), this.cancelPress(), this.draggedSlider = null, this.secondaryArmed = !1;
-          const jk = this.layerPoints.get(kk.root),
-            rk = jk && kk.order <= this.layerOrder ? jk : Wr.getLayerStartPoint(kk.root);
-          this.setLayer(kk), this.jumpTo(rk)
+        followLayer(EE) {
+          var mE;
+          if (EE.root === this.layerRoot) return;
+          null !== (mE = this.layerRoot) && void 0 !== mE && mE.isConnected && this.layerPoints.set(this.layerRoot, this.getPoint()), this.cancelPress(), this.draggedSlider = null, this.secondaryArmed = !1;
+          const XE = this.layerPoints.get(EE.root),
+            uE = XE && EE.order <= this.layerOrder ? XE : du.getLayerStartPoint(EE.root);
+          this.setLayer(EE), this.jumpTo(uE)
         }
-        getHandoff(kk) {
-          var Rk;
+        getHandoff(EE) {
+          var mE;
           return {
             point: this.getPoint(),
-            element: null !== (Rk = this.interactive) && void 0 !== Rk ? Rk : this.findDraggedSliderNearby(),
-            direction: kk
+            element: null !== (mE = this.interactive) && void 0 !== mE ? mE : this.findDraggedSliderNearby(),
+            direction: EE
           }
         }
         findDraggedSliderNearby() {
-          const kk = this.draggedSlider;
-          if (null === kk || void 0 === kk || !kk.isConnected) return null;
-          const Rk = kk.getBoundingClientRect(),
+          const EE = this.draggedSlider;
+          if (null === EE || void 0 === EE || !EE.isConnected) return null;
+          const mE = EE.getBoundingClientRect(),
             {
-              y: jk
+              y: XE
             } = this.getPoint();
-          return jk >= Rk.top - 40 && jk <= Rk.bottom + 40 ? kk : null
+          return XE >= mE.top - 40 && XE <= mE.bottom + 40 ? EE : null
         }
-        handBackToFocus(kk) {
-          if (!Kr()) return !1;
-          const Rk = Gk.v.find((Rk => kk.wasPressed(Rk)));
-          return !!Rk && (jk = this.getHandoff(Rk), Lr = Ar(jk), Er = null, Dr.lock(), Ak.b.handOffHeldInput(), !0);
-          var jk
+        handBackToFocus(EE) {
+          if (!ju()) return !1;
+          const mE = ME.u.find((mE => EE.wasPressed(mE)));
+          return !!mE && (XE = this.getHandoff(mE), eu = Iu(XE), Lu = null, Au.lock(), IE.e.handOffHeldInput(), !0);
+          var XE
         }
         getAssistContext() {
-          const kk = this.interactive;
-          if (null === kk || void 0 === kk || !kk.isConnected) return {
+          const EE = this.interactive;
+          if (null === EE || void 0 === EE || !EE.isConnected) return {
             overInteractive: !1,
             magnetTarget: null
           };
-          const Rk = kk.getBoundingClientRect();
-          if (Rk.width > .4 * window.innerWidth || Rk.height > .4 * window.innerHeight) return {
+          const mE = EE.getBoundingClientRect();
+          if (mE.width > .4 * window.innerWidth || mE.height > .4 * window.innerHeight) return {
             overInteractive: !1,
             magnetTarget: null
           };
-          const jk = (0, Ck.j)().cursorMagnetism && !(0, uQ.f)(kk) && !kk.closest("[data-pad-slider]"),
-            rk = this.magnet && this.magnet !== kk && this.magnet.isConnected ? this.magnet.getBoundingClientRect() : Rk;
+          const XE = (0, cE.i)().cursorMagnetism && !(0, Vp.f)(EE) && !EE.closest("[data-pad-slider]"),
+            uE = this.magnet && this.magnet !== EE && this.magnet.isConnected ? this.magnet.getBoundingClientRect() : mE;
           return {
             overInteractive: !0,
-            magnetTarget: jk ? {
-              x: rk.left + rk.width / 2,
-              y: rk.top + rk.height / 2
+            magnetTarget: XE ? {
+              x: uE.left + uE.width / 2,
+              y: uE.top + uE.height / 2
             } : null
           }
         }
-        updateHit(kk) {
+        updateHit(EE) {
           this.lastHitTestMs = performance.now();
-          const Rk = this.getPoint(),
-            jk = document.elementFromPoint(Rk.x, Rk.y),
-            rk = jk && !(0, bk.m)(jk) && (kk => {
-              var Rk;
-              const jk = (0, yr.d)();
-              return !(jk && !jk.root.contains(kk) && !kk.closest(".tooltip-container")) || !(null !== (Rk = document.getElementById("root")) && void 0 !== Rk && Rk.contains(kk))
-            })(jk) ? jk : null;
-          if (rk !== this.hit) return (0, Pk.n)(this.hit, rk, Rk), this.hit = rk, void this.setInteractive(rk ? (kk => {
-            const Rk = kk.closest(PQ);
-            if (Rk) {
-              var jk, rk;
-              const kk = null !== (jk = null === (rk = Rk.parentElement) || void 0 === rk ? void 0 : rk.closest("[data-pad-focusable]")) && void 0 !== jk ? jk : Rk;
-              return (0, Mk.D)(kk) ? {
+          const mE = this.getPoint(),
+            XE = document.elementFromPoint(mE.x, mE.y),
+            uE = XE && !(0, PE.n)(XE) && (EE => {
+              var mE;
+              const XE = (0, qu.d)();
+              return !(XE && !XE.root.contains(EE) && !EE.closest(".tooltip-container")) || !(null !== (mE = document.getElementById("root")) && void 0 !== mE && mE.contains(EE))
+            })(XE) ? XE : null;
+          if (uE !== this.hit) return (0, nE.t)(this.hit, uE, mE), this.hit = uE, void this.setInteractive(uE ? (EE => {
+            const mE = EE.closest(Yp);
+            if (mE) {
+              var XE, uE;
+              const EE = null !== (XE = null === (uE = mE.parentElement) || void 0 === uE ? void 0 : uE.closest("[data-pad-focusable]")) && void 0 !== XE ? XE : mE;
+              return (0, aE.t)(EE) ? {
                 element: null,
                 magnet: null
               } : {
-                element: kk,
-                magnet: Rk
+                element: EE,
+                magnet: mE
               }
             }
-            const Yk = hQ(kk);
+            const OE = rp(EE);
             return {
-              element: Yk,
-              magnet: Yk
+              element: OE,
+              magnet: OE
             }
-          })(rk) : {
+          })(uE) : {
             element: null,
             magnet: null
           });
-          kk && rk && (0, Pk.n)(rk, rk, Rk)
+          EE && uE && (0, nE.t)(uE, uE, mE)
         }
-        setInteractive(kk) {
+        setInteractive(EE) {
           let {
-            element: Rk,
-            magnet: jk
-          } = kk;
-          this.interactive = Rk, this.magnet = jk
+            element: mE,
+            magnet: XE
+          } = EE;
+          this.interactive = mE, this.magnet = XE
         }
         clearHover() {
-          this.hit && (0, Pk.n)(this.hit, null, this.getPoint()), this.hit = null, this.setInteractive({
+          this.hit && (0, nE.t)(this.hit, null, this.getPoint()), this.hit = null, this.setInteractive({
             element: null,
             magnet: null
           })
         }
         beginPress() {
-          const kk = this.hit;
-          if (!kk || (0, Pk.G)(kk)) return {
+          const EE = this.hit;
+          if (!EE || (0, nE.J)(EE)) return {
             kind: "ignored"
           };
-          const Rk = (0, zr.b)(kk),
-            jk = kk.closest("[data-pad-slider]");
-          return Rk && jk ? {
+          const mE = (0, Su.d)(EE),
+            XE = EE.closest("[data-pad-slider]");
+          return mE && XE ? {
             kind: "slider",
-            slider: jk,
-            adjuster: Rk
-          } : ((0, Pk.p)(kk, this.getPoint()), {
+            slider: XE,
+            adjuster: mE
+          } : ((0, nE.v)(EE, this.getPoint()), {
             kind: "pointer",
-            target: kk
+            target: EE
           })
         }
-        applySliderFraction(kk) {
-          var Rk;
-          const jk = kk.slider.getBoundingClientRect(),
-            rk = jk.height > jk.width,
-            Yk = null === (Rk = kk.slider.querySelector("[data-pad-slider-handle]")) || void 0 === Rk ? void 0 : Rk.getBoundingClientRect(),
-            Qk = Yk ? rk ? Yk.height : Yk.width : 0,
-            wk = (rk ? jk.height : jk.width) - Qk;
-          if (wk <= 0) return;
-          const Tk = rk ? jk.bottom - Qk / 2 - this.state.y : this.state.x - jk.left - Qk / 2;
-          kk.adjuster.setFraction(Math.max(0, Math.min(1, Tk / wk)))
+        applySliderFraction(EE) {
+          var mE;
+          const XE = EE.slider.getBoundingClientRect(),
+            uE = XE.height > XE.width,
+            OE = null === (mE = EE.slider.querySelector("[data-pad-slider-handle]")) || void 0 === mE ? void 0 : mE.getBoundingClientRect(),
+            pE = OE ? uE ? OE.height : OE.width : 0,
+            lE = (uE ? XE.height : XE.width) - pE;
+          if (lE <= 0) return;
+          const UE = uE ? XE.bottom - pE / 2 - this.state.y : this.state.x - XE.left - pE / 2;
+          EE.adjuster.setFraction(Math.max(0, Math.min(1, UE / lE)))
         }
-        updateConfirm(kk, Rk) {
-          kk.wasPressed(Rk) && (this.press = kk.wokeDevice ? {
+        updateConfirm(EE, mE) {
+          EE.wasPressed(mE) && (this.press = EE.wokeDevice ? {
             kind: "ignored"
           } : this.beginPress(), this.draggedSlider = "slider" === this.press.kind ? this.press.slider : null, this.beginRepeat());
-          const jk = this.press;
-          if (!jk) return;
-          if (kk.isHeld(Rk)) return "slider" === jk.kind && this.applySliderFraction(jk), void this.updateRepeat();
+          const XE = this.press;
+          if (!XE) return;
+          if (EE.isHeld(mE)) return "slider" === XE.kind && this.applySliderFraction(XE), void this.updateRepeat();
           this.press = null;
-          const rk = this.repeated;
-          if (this.endRepeat(), !kk.wasReleased(Rk)) return void this.endPressWithoutClick(jk);
-          const Yk = this.getPoint(),
-            Qk = this.hit;
-          if ("slider" === jk.kind && jk.adjuster.endDrag(), "pointer" === jk.kind) {
-            const kk = null !== Qk && void 0 !== Qk ? Qk : jk.target.isConnected ? jk.target : null;
-            kk && (0, Pk.t)(kk, Yk);
-            const Rk = Qk && jk.target.isConnected && !rk ? ((kk, Rk) => {
-              for (let jk = kk; jk; jk = jk.parentElement)
-                if (jk.contains(Rk)) return jk;
+          const uE = this.repeated;
+          if (this.endRepeat(), !EE.wasReleased(mE)) return void this.endPressWithoutClick(XE);
+          const OE = this.getPoint(),
+            pE = this.hit;
+          if ("slider" === XE.kind && XE.adjuster.endDrag(), "pointer" === XE.kind) {
+            const EE = null !== pE && void 0 !== pE ? pE : XE.target.isConnected ? XE.target : null;
+            EE && (0, nE.x)(EE, OE);
+            const mE = pE && XE.target.isConnected && !uE ? ((EE, mE) => {
+              for (let XE = EE; XE; XE = XE.parentElement)
+                if (XE.contains(mE)) return XE;
               return null
-            })(jk.target, Qk) : null;
-            Rk && (Wr.noteCursorActivation(Rk), (0, bk.f)(Rk, new MouseEvent("click", (0, Pk.S)(Yk, 0, 0))), (0, Pk.g)(Rk), (0, Pk.Q)(Rk) && (0, Pk.M)(Rk))
+            })(XE.target, pE) : null;
+            mE && (du.noteCursorActivation(mE), (0, PE.e)(mE, new MouseEvent("click", (0, nE.V)(OE, 0, 0))), (0, nE.i)(mE), (0, nE.R)(mE) && (0, nE.P)(mE))
           }
         }
         beginRepeat() {
-          var kk, Rk, jk;
-          const rk = null !== (kk = null === (Rk = this.hit) || void 0 === Rk ? void 0 : Rk.closest("[data-pad-repeat]")) && void 0 !== kk ? kk : null;
-          this.repeatStop = rk, this.repeatKey = null !== (jk = null === rk || void 0 === rk ? void 0 : rk.getAttribute("data-pad-repeat")) && void 0 !== jk ? jk : null, this.repeated = !1, this.confirmRepeat.reset(), this.confirmRepeat.update(!0, performance.now())
+          var EE, mE, XE;
+          const uE = null !== (EE = null === (mE = this.hit) || void 0 === mE ? void 0 : mE.closest("[data-pad-repeat]")) && void 0 !== EE ? EE : null;
+          this.repeatStop = uE, this.repeatKey = null !== (XE = null === uE || void 0 === uE ? void 0 : uE.getAttribute("data-pad-repeat")) && void 0 !== XE ? XE : null, this.repeated = !1, this.confirmRepeat.reset(), this.confirmRepeat.update(!0, performance.now())
         }
         updateRepeat() {
-          const kk = this.repeatStop;
-          if (!kk) return;
-          const Rk = this.hit;
-          kk.isConnected && !(0, Mk.D)(kk) && kk.getAttribute("data-pad-repeat") === this.repeatKey && Rk && kk.contains(Rk) ? kk.hasAttribute("data-pad-repeat-wait") || this.confirmRepeat.update(!0, performance.now()) && (this.repeated = !0, Wr.noteCursorActivation(kk), (0, bk.f)(kk, new MouseEvent("click", (0, Pk.S)(this.getPoint(), 0, 0)))) : this.repeatStop = null
+          const EE = this.repeatStop;
+          if (!EE) return;
+          const mE = this.hit;
+          EE.isConnected && !(0, aE.t)(EE) && EE.getAttribute("data-pad-repeat") === this.repeatKey && mE && EE.contains(mE) ? EE.hasAttribute("data-pad-repeat-wait") || this.confirmRepeat.update(!0, performance.now()) && (this.repeated = !0, du.noteCursorActivation(EE), (0, PE.e)(EE, new MouseEvent("click", (0, nE.V)(this.getPoint(), 0, 0)))) : this.repeatStop = null
         }
         endRepeat() {
           this.repeatStop = null, this.repeated = !1
         }
-        endPressWithoutClick(kk) {
-          "slider" === kk.kind && kk.adjuster.endDrag(), "pointer" === kk.kind && kk.target.isConnected && (0, Pk.t)(kk.target, this.getPoint())
+        endPressWithoutClick(EE) {
+          "slider" === EE.kind && EE.adjuster.endDrag(), "pointer" === EE.kind && EE.target.isConnected && (0, nE.x)(EE.target, this.getPoint())
         }
         cancelPress() {
           this.endRepeat(), this.press && (this.endPressWithoutClick(this.press), this.press = null)
         }
-        updateSecondary(kk, Rk) {
-          kk.wasPressed(Rk) && (this.secondaryArmed = null !== this.hit), this.secondaryArmed && !kk.isHeld(Rk) && (this.secondaryArmed = !1, kk.wasReleased(Rk) && this.hit && (0, Pk.k)(this.hit, this.getPoint(), 2))
+        updateSecondary(EE, mE) {
+          EE.wasPressed(mE) && (this.secondaryArmed = null !== this.hit), this.secondaryArmed && !EE.isHeld(mE) && (this.secondaryArmed = !1, EE.wasReleased(mE) && this.hit && (0, nE.p)(this.hit, this.getPoint(), 2))
         }
-        updateScroll(kk, Rk) {
-          const jk = nk(kk.rightStick, kk.dtMs);
-          if (0 === jk.x && 0 === jk.y) return void(this.scrollRemainder = {
+        updateScroll(EE, mE) {
+          const XE = hE(EE.rightStick, EE.dtMs);
+          if (0 === XE.x && 0 === XE.y) return void(this.scrollRemainder = {
             x: 0,
             y: 0
           });
           this.scrollRemainder = {
-            x: this.scrollRemainder.x + jk.x,
-            y: this.scrollRemainder.y + jk.y
+            x: this.scrollRemainder.x + XE.x,
+            y: this.scrollRemainder.y + XE.y
           };
-          const rk = Math.trunc(this.scrollRemainder.x),
-            Yk = Math.trunc(this.scrollRemainder.y);
+          const uE = Math.trunc(this.scrollRemainder.x),
+            OE = Math.trunc(this.scrollRemainder.y);
           this.scrollRemainder = {
-            x: this.scrollRemainder.x - rk,
-            y: this.scrollRemainder.y - Yk
+            x: this.scrollRemainder.x - uE,
+            y: this.scrollRemainder.y - OE
           };
-          const Qk = this.hit;
-          if (!Qk) return;
-          let wk = !1;
-          if (0 !== Yk) {
-            const kk = gQ(Qk, "y", Yk > 0 ? 1 : -1, Rk);
-            kk && (kk.scrollBy({
-              top: Yk,
+          const pE = this.hit;
+          if (!pE) return;
+          let lE = !1;
+          if (0 !== OE) {
+            const EE = Zp(pE, "y", OE > 0 ? 1 : -1, mE);
+            EE && (EE.scrollBy({
+              top: OE,
               behavior: "instant"
-            }), wk = !0)
+            }), lE = !0)
           }
-          if (0 !== rk) {
-            const kk = gQ(Qk, "x", rk > 0 ? 1 : -1, Rk);
-            kk && (kk.scrollBy({
-              left: rk,
+          if (0 !== uE) {
+            const EE = Zp(pE, "x", uE > 0 ? 1 : -1, mE);
+            EE && (EE.scrollBy({
+              left: uE,
               behavior: "instant"
-            }), wk = !0)
+            }), lE = !0)
           }
-          wk && (this.lastHitTestMs = -1 / 0)
+          lE && (this.lastHitTestMs = -1 / 0)
         }
-        EA() {
-          hk.set({
+        DI() {
+          YE.set({
             x: this.state.x,
             y: this.state.y,
             visible: this.isVisible(),
@@ -4555,499 +4820,499 @@ export const modules = {
           })
         }
       },
-      WQ = () => {
-        const kk = (0, Jk.useMemo)((() => new sk), []),
-          Rk = (0, Ek.z)();
-        return (0, Jk.useEffect)((() => {
-          if (!Rk) return;
-          let jk = 0,
-            rk = {
+      ap = () => {
+        const EE = (0, gE.useMemo)((() => new GE), []),
+          mE = (0, LE.A)();
+        return (0, gE.useEffect)((() => {
+          if (!mE) return;
+          let XE = 0,
+            uE = {
               of: null,
               atMs: 0,
               list: []
             };
-          const Yk = document.getElementsByClassName(ar),
-            Qk = kk => {
-              for (const Rk of [...Yk]) Rk !== kk && Rk.classList.remove(ar)
+          const OE = document.getElementsByClassName(zu),
+            pE = EE => {
+              for (const mE of [...OE]) mE !== EE && mE.classList.remove(zu)
             },
-            wk = () => {
-              var Rk;
-              jk = requestAnimationFrame(wk);
-              const Yk = (() => {
-                const kk = Wr.getFocused();
-                if (Wr.isActive() && null !== kk && void 0 !== kk && kk.isConnected) return kk;
-                const Rk = eQ.getHighlighted();
-                return null !== Rk && void 0 !== Rk && Rk.isConnected ? Rk : null
+            lE = () => {
+              var mE;
+              XE = requestAnimationFrame(lE);
+              const OE = (() => {
+                const EE = du.getFocused();
+                if (du.isActive() && null !== EE && void 0 !== EE && EE.isConnected) return EE;
+                const mE = dp.getHighlighted();
+                return null !== mE && void 0 !== mE && mE.isConnected ? mE : null
               })();
-              Qk(Yk), Yk && !Yk.classList.contains(ar) && Yk.classList.add(ar);
-              const Tk = null !== (Rk = null === Yk || void 0 === Yk ? void 0 : Yk.closest("[data-pad-reticle-box]")) && void 0 !== Rk ? Rk : Yk;
-              kk.show(Tk ? ((kk, Rk) => {
-                let jk = kk.left,
-                  rk = kk.top,
-                  Yk = kk.right,
-                  Qk = kk.bottom;
-                for (const wk of Rk) {
-                  if (!wk) continue;
-                  const kk = Xk(wk);
-                  jk = Math.max(jk, kk.left), rk = Math.max(rk, kk.top), Yk = Math.min(Yk, kk.right), Qk = Math.min(Qk, kk.bottom)
+              pE(OE), OE && !OE.classList.contains(zu) && OE.classList.add(zu);
+              const UE = null !== (mE = null === OE || void 0 === OE ? void 0 : OE.closest("[data-pad-reticle-box]")) && void 0 !== mE ? mE : OE;
+              EE.show(UE ? ((EE, mE) => {
+                let XE = EE.left,
+                  uE = EE.top,
+                  OE = EE.right,
+                  pE = EE.bottom;
+                for (const lE of mE) {
+                  if (!lE) continue;
+                  const EE = fE(lE);
+                  XE = Math.max(XE, EE.left), uE = Math.max(uE, EE.top), OE = Math.min(OE, EE.right), pE = Math.min(pE, EE.bottom)
                 }
-                return Yk <= jk || Qk <= rk ? null : {
-                  left: jk,
-                  top: rk,
-                  width: Yk - jk,
-                  height: Qk - rk
+                return OE <= XE || pE <= uE ? null : {
+                  left: XE,
+                  top: uE,
+                  width: OE - XE,
+                  height: pE - uE
                 }
-              })(Tk.getBoundingClientRect(), (kk => {
-                const Rk = performance.now();
-                return (rk.of !== kk || Rk - rk.atMs > 500) && (rk = {
-                  of: kk,
-                  atMs: Rk,
-                  list: [pk(kk, "y"), pk(kk, "x")]
-                }), rk.list
-              })(Tk)) : null)
+              })(UE.getBoundingClientRect(), (EE => {
+                const mE = performance.now();
+                return (uE.of !== EE || mE - uE.atMs > 500) && (uE = {
+                  of: EE,
+                  atMs: mE,
+                  list: [QE(EE, "y"), QE(EE, "x")]
+                }), uE.list
+              })(UE)) : null)
             };
-          return jk = requestAnimationFrame(wk), () => {
-            cancelAnimationFrame(jk), Qk(null), kk.hide()
+          return XE = requestAnimationFrame(lE), () => {
+            cancelAnimationFrame(XE), pE(null), EE.hide()
           }
-        }), [Rk, kk]), (0, fk.jsx)(uk, {
-          placer: kk,
+        }), [mE, EE]), (0, NE.jsx)(vE, {
+          placer: EE,
           className: "PadFocusRing"
         })
       },
-      OQ = (kk, Rk) => {
-        kk.style.transform = `translate3d(${Rk.x}px, ${Rk.y}px, 0)`, kk.classList.toggle("Visible", Rk.visible), kk.classList.toggle("Pressed", Rk.pressed)
+      tp = (EE, mE) => {
+        EE.style.transform = `translate3d(${mE.x}px, ${mE.y}px, 0)`, EE.classList.toggle("Visible", mE.visible), EE.classList.toggle("Pressed", mE.pressed)
       },
-      MQ = () => {
-        const kk = (0, Jk.useRef)(null);
-        return (0, Jk.useEffect)((() => {
-          const Rk = hk.subscribe((Rk => {
-            kk.current && OQ(kk.current, Rk)
+      El = () => {
+        const EE = (0, gE.useRef)(null);
+        return (0, gE.useEffect)((() => {
+          const mE = YE.subscribe((mE => {
+            EE.current && tp(EE.current, mE)
           }));
-          return kk.current && OQ(kk.current, hk.get()), Rk
-        }), []), (0, fk.jsx)("div", {
-          ref: kk,
+          return EE.current && tp(EE.current, YE.get()), mE
+        }), []), (0, NE.jsx)("div", {
+          ref: EE,
           className: "PadCursorView",
           "aria-hidden": "true",
-          children: (0, fk.jsx)("div", {
+          children: (0, NE.jsx)("div", {
             className: "PadCursorGlyph",
             children: "+"
           })
         })
       },
-      kw = [{
+      ml = [{
         id: "google-consent",
         find: () => document.querySelector(".fc-consent-root"),
         startSelectors: [".fc-cta-do-not-consent", ".fc-cta-manage-options"]
       }],
-      Rw = "PadOverThirdParty",
-      jw = new Set(kw.map((kk => kk.id))),
-      rw = () => {
-        const kk = kw.map((kk => {
+      Xl = "PadOverThirdParty",
+      ul = new Set(ml.map((EE => EE.id))),
+      Ol = () => {
+        const EE = ml.map((EE => {
             let {
-              id: Rk,
-              find: jk,
-              startSelectors: rk
-            } = kk;
-            return (0, yr.j)({
-              id: Rk,
+              id: mE,
+              find: XE,
+              startSelectors: uE
+            } = EE;
+            return (0, qu.i)({
+              id: mE,
               kind: "popup",
               getRoot: () => {
-                const kk = jk(),
-                  Rk = kk ? ((kk, Rk) => {
-                    var jk;
-                    for (const rk of Rk) {
-                      const Rk = kk.querySelector(rk);
-                      if (Rk) return Rk
+                const EE = XE(),
+                  mE = EE ? ((EE, mE) => {
+                    var XE;
+                    for (const uE of mE) {
+                      const mE = EE.querySelector(uE);
+                      if (mE) return mE
                     }
-                    return null !== (jk = [...kk.querySelectorAll("button")].find((kk => !kk.matches(".fc-cta-consent")))) && void 0 !== jk ? jk : null
-                  })(kk, rk) : null;
-                if (kk && Rk && !Rk.hasAttribute("data-pad-default-focus")) {
-                  for (const Rk of kk.querySelectorAll("[data-pad-default-focus]")) Rk.removeAttribute("data-pad-default-focus");
-                  for (const Rk of kk.querySelectorAll("[data-pad-hint-bar-avoid]")) Rk.removeAttribute("data-pad-hint-bar-avoid");
-                  Rk.setAttribute("data-pad-default-focus", ""), ((kk, Rk) => {
-                    let jk = kk;
-                    for (let rk = kk.parentElement; rk && Rk.contains(rk) && !(rk.getBoundingClientRect().height >= window.innerHeight / 2); rk = rk.parentElement) jk = rk;
-                    return jk
-                  })(Rk, kk).setAttribute("data-pad-hint-bar-avoid", "")
+                    return null !== (XE = [...EE.querySelectorAll("button")].find((EE => !EE.matches(".fc-cta-consent")))) && void 0 !== XE ? XE : null
+                  })(EE, uE) : null;
+                if (EE && mE && !mE.hasAttribute("data-pad-default-focus")) {
+                  for (const mE of EE.querySelectorAll("[data-pad-default-focus]")) mE.removeAttribute("data-pad-default-focus");
+                  for (const mE of EE.querySelectorAll("[data-pad-hint-bar-avoid]")) mE.removeAttribute("data-pad-hint-bar-avoid");
+                  mE.setAttribute("data-pad-default-focus", ""), ((EE, mE) => {
+                    let XE = EE;
+                    for (let uE = EE.parentElement; uE && mE.contains(uE) && !(uE.getBoundingClientRect().height >= window.innerHeight / 2); uE = uE.parentElement) XE = uE;
+                    return XE
+                  })(mE, EE).setAttribute("data-pad-hint-bar-avoid", "")
                 }
-                return kk
+                return EE
               },
               close: null,
               memoryKey: null
             })
           })),
-          Rk = document.documentElement,
-          jk = wk.f.onFrame((() => {
-            const kk = (0, Ek.l)() ? (0, yr.d)() : null,
-              jk = !!kk && (rk = kk.layer, jw.has(rk.id));
-            var rk;
-            Rk.classList.contains(Rw) !== jk && Rk.classList.toggle(Rw, jk)
+          mE = document.documentElement,
+          XE = lE.d.onFrame((() => {
+            const EE = (0, LE.m)() ? (0, qu.d)() : null,
+              XE = !!EE && (uE = EE.layer, ul.has(uE.id));
+            var uE;
+            mE.classList.contains(Xl) !== XE && mE.classList.toggle(Xl, XE)
           }));
         return () => {
-          for (const Rk of kk) Rk();
-          jk(), Rk.classList.remove(Rw)
+          for (const mE of EE) mE();
+          XE(), mE.classList.remove(Xl)
         }
       },
-      Yw = "PadLargePointer",
-      Qw = () => {
-        (0, Jk.useEffect)((() => {
-          const kk = (0, bk.i)(document.body),
-            Rk = Wr.install(),
-            jk = eQ.install(),
-            rk = rw();
+      pl = "PadLargePointer",
+      ll = () => {
+        (0, gE.useEffect)((() => {
+          const EE = (0, PE.l)(document.body),
+            mE = du.install(),
+            XE = dp.install(),
+            uE = Ol();
           return () => {
-            kk(), Rk(), jk(), rk()
+            EE(), mE(), XE(), uE()
           }
         }), []);
         const {
-          largePointer: kk
-        } = (0, Ck.p)(), Rk = (0, oQ.z)() && kk;
-        return (0, Jk.useEffect)((() => {
-          if (Rk) return document.documentElement.classList.add(Yw), () => {
-            document.documentElement.classList.remove(Yw)
+          largePointer: EE
+        } = (0, cE.p)(), mE = (0, fp.w)() && EE;
+        return (0, gE.useEffect)((() => {
+          if (mE) return document.documentElement.classList.add(pl), () => {
+            document.documentElement.classList.remove(pl)
           }
-        }), [Rk]), (0, Tk.createPortal)((0, fk.jsxs)(fk.Fragment, {
-          children: [(0, fk.jsx)(sQ, {}), (0, fk.jsx)(WQ, {}), (0, fk.jsx)(MQ, {})]
+        }), [mE]), (0, UE.createPortal)((0, NE.jsxs)(NE.Fragment, {
+          children: [(0, NE.jsx)(np, {}), (0, NE.jsx)(ap, {}), (0, NE.jsx)(El, {})]
         }), document.body)
       };
-    var ww = jk(12669),
-      Tw = jk(12697),
-      yw = jk(12678);
-    jk(12734);
-    const Uw = (kk, Rk) => {
-        const [jk, rk] = (0, Jk.useState)(!1), [Yk, Qk] = (0, Jk.useState)(null), wk = (0, Jk.useRef)(null), Tk = (0, Jk.useCallback)((kk => {
-          wk.current = kk, Qk(kk)
-        }), []), ck = (0, Jk.useCallback)((() => {
-          rk(!1), Tk(null)
-        }), [Tk]), Uk = (0, Jk.useCallback)((() => {
-          rk(!0)
-        }), []), Ak = (0, Jk.useCallback)(((kk, Rk) => {
-          Tk((0, yw.E)(kk, Rk, wk.current))
-        }), [Tk]);
-        return (0, Jk.useLayoutEffect)((() => (Rk(jk), (0, tQ.v)(kk, jk), yk.l.EA(tQ.j), () => {
-          Rk(!1), (0, tQ.v)(kk, !1), yk.l.EA(tQ.j)
-        })), [jk, kk, Rk]), (0, GY.e)("appManagerUpdated|activeInputDevice", (kk => {
-          "gamepad" !== kk && ck()
-        })), (0, GY.e)("appManagerUpdated|gameState", (kk => {
-          "inGame" !== kk && ck()
-        })), (0, GY.e)("appManagerUpdated|menuStack", (() => {
-          (0, yj.w)() && ck()
+    var Ul = XE(12636),
+      Dl = XE(12667),
+      ql = XE(12642);
+    XE(12706);
+    const Cl = (EE, mE) => {
+        const [XE, uE] = (0, gE.useState)(!1), [OE, pE] = (0, gE.useState)(null), lE = (0, gE.useRef)(null), UE = (0, gE.useCallback)((EE => {
+          lE.current = EE, pE(EE)
+        }), []), DE = (0, gE.useCallback)((() => {
+          uE(!1), UE(null)
+        }), [UE]), CE = (0, gE.useCallback)((() => {
+          uE(!0)
+        }), []), IE = (0, gE.useCallback)(((EE, mE) => {
+          UE((0, ql.F)(EE, mE, lE.current))
+        }), [UE]);
+        return (0, gE.useLayoutEffect)((() => (mE(XE), (0, Kp.u)(EE, XE), qE.n.DI(Kp.n), () => {
+          mE(!1), (0, Kp.u)(EE, !1), qE.n.DI(Kp.n)
+        })), [XE, EE, mE]), (0, MO.c)("appManagerUpdated|activeInputDevice", (EE => {
+          "gamepad" !== EE && DE()
+        })), (0, MO.c)("appManagerUpdated|gameState", (EE => {
+          "inGame" !== EE && DE()
+        })), (0, MO.c)("appManagerUpdated|menuStack", (() => {
+          (0, qX.v)() && DE()
         })), {
-          open: jk,
-          picked: Yk,
-          pickedRef: wk,
-          show: Uk,
-          aim: Ak,
-          close: ck
+          open: XE,
+          picked: OE,
+          pickedRef: lE,
+          show: CE,
+          aim: IE,
+          close: DE
         }
       },
-      Aw = kk => {
+      Il = EE => {
         let {
-          className: Rk,
-          slotCount: jk,
-          picked: rk,
-          slotLabel: Yk,
-          renderSlot: Qk,
-          centre: wk,
-          maskedSlot: Tk
-        } = kk;
-        const ck = Array.from({
-          length: jk
-        }, ((kk, Rk) => Rk));
-        return (0, fk.jsx)("div", {
-          className: vk()("EmoteWheelOverlay PadRadialWheel", Rk),
-          children: (0, fk.jsxs)("div", {
+          className: mE,
+          slotCount: XE,
+          picked: uE,
+          slotLabel: OE,
+          renderSlot: pE,
+          centre: lE,
+          maskedSlot: UE
+        } = EE;
+        const DE = Array.from({
+          length: XE
+        }, ((EE, mE) => mE));
+        return (0, NE.jsx)("div", {
+          className: xE()("EmoteWheelOverlay PadRadialWheel", mE),
+          children: (0, NE.jsxs)("div", {
             className: "EmoteWheel",
             style: {
-              width: 2 * yw.r + "rem",
-              height: 2 * yw.r + "rem"
+              width: 2 * ql.q + "rem",
+              height: 2 * ql.q + "rem"
             },
-            children: [(0, fk.jsxs)("svg", {
+            children: [(0, NE.jsxs)("svg", {
               className: "EmoteWheelSvg",
-              viewBox: `0 0 ${yw.p} ${yw.p}`,
-              children: [ck.map((kk => (0, fk.jsx)("path", {
-                d: (0, yw.u)(kk, jk, yw.f, yw.j, yw.l),
-                className: vk()("EmoteWheelWedge", {
-                  EmoteWheelWedgeHighlighted: kk === rk
+              viewBox: `0 0 ${ql.m} ${ql.m}`,
+              children: [DE.map((EE => (0, NE.jsx)("path", {
+                d: (0, ql.u)(EE, XE, ql.d, ql.g, ql.i),
+                className: xE()("EmoteWheelWedge", {
+                  EmoteWheelWedgeHighlighted: EE === uE
                 }),
-                "aria-label": Yk(kk),
-                "data-replay-mask-text": (null === Tk || void 0 === Tk ? void 0 : Tk(kk)) || void 0
-              }, kk))), (0, fk.jsx)("circle", {
+                "aria-label": OE(EE),
+                "data-replay-mask-text": (null === UE || void 0 === UE ? void 0 : UE(EE)) || void 0
+              }, EE))), (0, NE.jsx)("circle", {
                 className: "EmoteWheelOuterRing",
-                cx: yw.f,
-                cy: yw.f,
-                r: yw.l
-              }), (0, fk.jsx)("circle", {
+                cx: ql.d,
+                cy: ql.d,
+                r: ql.i
+              }), (0, NE.jsx)("circle", {
                 className: "EmoteWheelInnerRing",
-                cx: yw.f,
-                cy: yw.f,
-                r: yw.j
-              }), null !== rk && (0, fk.jsx)("path", {
+                cx: ql.d,
+                cy: ql.d,
+                r: ql.g
+              }), null !== uE && (0, NE.jsx)("path", {
                 className: "EmoteWheelWedgeOutline",
-                d: (0, yw.u)(rk, jk, yw.f, yw.j, yw.l)
+                d: (0, ql.u)(uE, XE, ql.d, ql.g, ql.i)
               })]
-            }), ck.map((kk => {
-              const Rk = (0, yw.B)(kk, jk);
-              return (0, fk.jsx)("div", {
-                className: vk()("PadRadialWheelSlot SmallTextBold", {
-                  PadRadialWheelSlotPicked: kk === rk
+            }), DE.map((EE => {
+              const mE = (0, ql.x)(EE, XE);
+              return (0, NE.jsx)("div", {
+                className: xE()("PadRadialWheelSlot SmallTextBold", {
+                  PadRadialWheelSlotPicked: EE === uE
                 }),
                 style: {
-                  left: `calc(50% + ${yw.e*Math.cos(Rk)}rem)`,
-                  top: `calc(50% + ${yw.e*Math.sin(Rk)}rem)`
+                  left: `calc(50% + ${ql.c*Math.cos(mE)}rem)`,
+                  top: `calc(50% + ${ql.c*Math.sin(mE)}rem)`
                 },
                 "aria-hidden": !0,
-                "data-replay-mask-text": (null === Tk || void 0 === Tk ? void 0 : Tk(kk)) || void 0,
-                children: Qk(kk)
-              }, kk)
-            })), (0, fk.jsx)("div", {
+                "data-replay-mask-text": (null === UE || void 0 === UE ? void 0 : UE(EE)) || void 0,
+                children: pE(EE)
+              }, EE)
+            })), (0, NE.jsx)("div", {
               className: "EmoteWheelHint SmallTextBold",
-              children: wk
+              children: lE
             })]
           })
         })
       },
-      Cw = TQ.i.length,
-      Ew = () => {
+      cl = Dp.g.length,
+      Ll = () => {
         const {
-          t: kk
-        } = (0, Yk.D)(), Rk = Uw("chat", xj.m), jk = (0, lQ.s)(), rk = (0, lQ.r)(), Qk = kk => void 0 !== rk[TQ.i[kk]];
-        return (0, GY.e)(xj.l, (() => {
-          Rk.open || (0, ww.f)() || (0, Tw.l)() || "inGame" !== ck.c.get("gameState") || (0, yj.w)() || !(0, tj.d)() || Rk.show()
-        })), (0, GY.e)(xj.f, (kk => {
-          Rk.open && Rk.aim(kk, Cw)
-        })), (0, GY.e)(xj.k, (() => {
-          var kk;
-          if (!Rk.open) return;
-          const rk = Rk.pickedRef.current;
-          null !== rk ? TQ.l.claim(performance.now()) && (Rk.close(), null === (kk = (0, tj.d)()) || void 0 === kk || kk.sendLine(jk[rk])) : Rk.close()
-        })), (0, GY.e)(xj.i, Rk.close), Rk.open ? (0, fk.jsx)(Aw, {
+          t: EE
+        } = (0, OE.F)(), mE = Cl("chat", gX.r), XE = (0, bp.q)(), uE = (0, bp.m)(), pE = EE => void 0 !== uE[Dp.g[EE]];
+        return (0, MO.c)(gX.o, (() => {
+          mE.open || (0, Ul.e)() || (0, Dl.s)() || "inGame" !== DE.e.get("gameState") || (0, qX.v)() || !(0, fX.c)() || mE.show()
+        })), (0, MO.c)(gX.f, (EE => {
+          mE.open && mE.aim(EE, cl)
+        })), (0, MO.c)(gX.l, (() => {
+          var EE;
+          if (!mE.open) return;
+          const uE = mE.pickedRef.current;
+          null !== uE ? Dp.j.claim(performance.now()) && (mE.close(), null === (EE = (0, fX.c)()) || void 0 === EE || EE.sendLine(XE[uE])) : mE.close()
+        })), (0, MO.c)(gX.i, mE.close), mE.open ? (0, NE.jsx)(Il, {
           className: "QuickChatWheel",
-          slotCount: Cw,
-          picked: Rk.picked,
-          slotLabel: kk => jk[kk],
-          renderSlot: kk => jk[kk],
-          maskedSlot: Qk,
-          centre: null === Rk.picked ? kk("controller:quickChatPick") : (0, fk.jsx)("span", {
-            "data-replay-mask-text": Qk(Rk.picked) || void 0,
-            children: jk[Rk.picked]
+          slotCount: cl,
+          picked: mE.picked,
+          slotLabel: EE => XE[EE],
+          renderSlot: EE => XE[EE],
+          maskedSlot: pE,
+          centre: null === mE.picked ? EE("controller:quickChatPick") : (0, NE.jsx)("span", {
+            "data-replay-mask-text": pE(mE.picked) || void 0,
+            children: XE[mE.picked]
           })
         }) : null
       },
-      Gw = () => {
+      Ml = () => {
         const {
-          t: kk
-        } = (0, Yk.D)(), Rk = Uw("actionButton", Tw.o), [jk, rk] = (0, Jk.useState)([]);
-        if ((0, GY.e)(Tw.g, (kk => {
-            Rk.open || (0, ww.f)() || (0, xj.c)() || "inGame" !== ck.c.get("gameState") || (0, yj.w)() || (rk(kk), Rk.show())
-          })), (0, GY.e)(Tw.c, (kk => {
-            Rk.open && Rk.aim(kk, jk.length)
-          })), (0, GY.e)(Tw.f, (() => {
-            if (!Rk.open) return;
-            const kk = Rk.pickedRef.current;
-            Rk.close(), null !== kk && yk.l.EA(Tw.k, jk[kk])
-          })), (0, GY.e)(Tw.e, Rk.close), !Rk.open) return null;
-        const Qk = null !== Rk.picked ? jk[Rk.picked] : null;
-        return (0, fk.jsx)(Aw, {
+          t: EE
+        } = (0, OE.F)(), mE = Cl("actionButton", Dl.u), [XE, uE] = (0, gE.useState)([]);
+        if ((0, MO.c)(Dl.m, (EE => {
+            mE.open || (0, Ul.e)() || (0, gX.d)() || "inGame" !== DE.e.get("gameState") || (0, qX.v)() || (uE(EE), mE.show())
+          })), (0, MO.c)(Dl.e, (EE => {
+            mE.open && mE.aim(EE, XE.length)
+          })), (0, MO.c)(Dl.i, (() => {
+            if (!mE.open) return;
+            const EE = mE.pickedRef.current;
+            mE.close(), null !== EE && qE.n.DI(Dl.p, XE[EE])
+          })), (0, MO.c)(Dl.g, mE.close), !mE.open) return null;
+        const pE = null !== mE.picked ? XE[mE.picked] : null;
+        return (0, NE.jsx)(Il, {
           className: "ActionWheel",
-          slotCount: jk.length,
-          picked: Rk.picked,
-          slotLabel: Rk => {
-            const rk = jk[Rk];
-            return "reload" === rk.kind ? kk("controller:gameplayReload") : "customButton" === rk.kind ? rk.description || rk.icon : "touchButton" === rk.kind && "string" === typeof rk.label ? rk.label : ""
+          slotCount: XE.length,
+          picked: mE.picked,
+          slotLabel: mE => {
+            const uE = XE[mE];
+            return "reload" === uE.kind ? EE("controller:gameplayReload") : "customButton" === uE.kind ? uE.description || uE.icon : "touchButton" === uE.kind && "string" === typeof uE.label ? uE.label : ""
           },
-          renderSlot: kk => (0, fk.jsx)(SY, {
-            action: jk[kk]
+          renderSlot: EE => (0, NE.jsx)(bO, {
+            action: XE[EE]
           }),
-          centre: Qk ? (0, fk.jsx)(SY, {
-            action: Qk
-          }) : kk("controller:actionWheelPick")
+          centre: pE ? (0, NE.jsx)(bO, {
+            action: pE
+          }) : EE("controller:actionWheelPick")
         })
       };
-    var Lw = jk(117);
-    const Dw = () => ((0, Jk.useEffect)((() => {
-        var kk, Rk;
-        const jk = (0, bk.i)(document.getElementById("root")),
-          rk = (0, Ek.e)(),
-          Yk = (() => {
-            const kk = [yk.l.subscribe(kY.e, (() => {
-                YY("blockBreak")
-              })), yk.l.subscribe("damagedByOtherPlayer", (0, Mr.l)((() => {
-                YY("damage")
-              }))), yk.l.subscribe("yourAttackHit", (0, Mr.l)((kk => {
+    var el = XE(129);
+    const Al = () => ((0, gE.useEffect)((() => {
+        var EE, mE;
+        const XE = (0, PE.l)(document.getElementById("root")),
+          uE = (0, LE.h)(),
+          OE = (() => {
+            const EE = [qE.n.subscribe(EO.d, (() => {
+                OO("blockBreak")
+              })), qE.n.subscribe("damagedByOtherPlayer", (0, tu.f)((() => {
+                OO("damage")
+              }))), qE.n.subscribe("yourAttackHit", (0, tu.f)((EE => {
                 let {
-                  hitSelf: Rk
-                } = kk;
-                Rk || YY("hit")
+                  hitSelf: mE
+                } = EE;
+                mE || OO("hit")
               })))],
-              Rk = wk.f.onActivePadChanged((kk => {
-                kk && YY("connect")
+              mE = lE.d.onActivePadChanged((EE => {
+                EE && OO("connect")
               }));
             return () => {
-              for (const Rk of kk) yk.l.unsubscribe(Rk);
-              Rk()
+              for (const mE of EE) qE.n.unsubscribe(mE);
+              mE()
             }
           })(),
-          Qk = (() => {
-            const kk = new UY({
-              getVisitId: yY.getVisitSessionId,
-              peekVisitId: yY.peekVisitSessionId,
+          pE = (() => {
+            const EE = new CO({
+              getVisitId: qO.getVisitSessionId,
+              peekVisitId: qO.peekVisitSessionId,
               readReportedVisitId: () => {
-                const kk = cY.m.getItem(AY);
-                return "string" === typeof kk ? kk : null
+                const EE = DO.j.getItem(IO);
+                return "string" === typeof EE ? EE : null
               },
-              writeReportedVisitId: kk => {
-                cY.m.setItem(AY, kk)
+              writeReportedVisitId: EE => {
+                DO.j.setItem(IO, EE)
               },
-              isPadActive: Ek.l,
+              isPadActive: LE.m,
               getPadFamily: () => {
-                var kk, Rk;
-                return null !== (kk = null === (Rk = wk.f.getActivePad()) || void 0 === Rk ? void 0 : Rk.family) && void 0 !== kk ? kk : null
+                var EE, mE;
+                return null !== (EE = null === (mE = lE.d.getActivePad()) || void 0 === mE ? void 0 : mE.family) && void 0 !== EE ? EE : null
               },
-              canReport: wY.isBloxdGa4Ready,
-              getInputType: TY.b,
-              lA: wY.logControllerUsedToGtag
+              canReport: lO.isBloxdGa4Ready,
+              getInputType: UO.d,
+              AI: lO.logControllerUsedToGtag
             });
-            let Rk = 0,
-              jk = null;
-            const rk = Yk => {
-                null === jk && ("notReady" !== kk.check(Yk) || null !== jk || Rk >= 20 || (Rk++, jk = setTimeout((() => {
-                  jk = null, rk(!1)
+            let mE = 0,
+              XE = null;
+            const uE = OE => {
+                null === XE && ("notReady" !== EE.check(OE) || null !== XE || mE >= 20 || (mE++, XE = setTimeout((() => {
+                  XE = null, uE(!1)
                 }), 3e3)))
               },
-              Yk = yk.l.subscribe("appManagerUpdated|activeInputDevice", (() => {
-                rk(!0)
+              OE = qE.n.subscribe("appManagerUpdated|activeInputDevice", (() => {
+                uE(!0)
               })),
-              Qk = (0, yY.onVisitStarted)((() => {
-                Rk = 0, rk(!0)
+              pE = (0, qO.onVisitStarted)((() => {
+                mE = 0, uE(!0)
               }));
             return () => {
-              yk.l.unsubscribe(Yk), Qk(), null !== jk && clearTimeout(jk)
+              qE.n.unsubscribe(OE), pE(), null !== XE && clearTimeout(XE)
             }
           })(),
-          Tk = wk.f.onFrame(((kk, Rk, jk) => {
-            const rk = (0, Ek.t)(kk, jk);
-            Ak.b.dispatch(kk, Rk, rk)
+          UE = lE.d.onFrame(((EE, mE, XE) => {
+            const uE = (0, LE.t)(EE, XE);
+            IE.e.dispatch(EE, mE, uE)
           }));
-        let Uk = null !== (kk = null === (Rk = wk.f.getActivePad()) || void 0 === Rk ? void 0 : Rk.family) && void 0 !== kk ? kk : null;
-        const Gk = wk.f.onActivePadChanged((kk => {
-            var Rk, jk;
-            (Ak.b.reset(), (0, Ek.v)(), yk.l.EA(wk.d, kk), (null !== (Rk = null === kk || void 0 === kk ? void 0 : kk.family) && void 0 !== Rk ? Rk : null) !== Uk) && (Uk = null !== (jk = null === kk || void 0 === kk ? void 0 : kk.family) && void 0 !== jk ? jk : null, yk.l.EA(Ck.e, (0, Ck.j)()));
-            !kk && (0, Ek.l)() && (0, Ek.y)(ck.c.get("isTouchScreen") ? "touch" : "keyboardMouse")
+        let CE = null !== (EE = null === (mE = lE.d.getActivePad()) || void 0 === mE ? void 0 : mE.family) && void 0 !== EE ? EE : null;
+        const ME = lE.d.onActivePadChanged((EE => {
+            var mE, XE;
+            (IE.e.reset(), (0, LE.x)(), qE.n.DI(lE.c, EE), (null !== (mE = null === EE || void 0 === EE ? void 0 : EE.family) && void 0 !== mE ? mE : null) !== CE) && (CE = null !== (XE = null === EE || void 0 === EE ? void 0 : EE.family) && void 0 !== XE ? XE : null, qE.n.DI(cE.e, (0, cE.i)()));
+            !EE && (0, LE.m)() && (0, LE.z)(DE.e.get("isTouchScreen") ? "touch" : "keyboardMouse")
           })),
-          Lk = () => {
-            "visible" !== document.visibilityState && Ak.b.clear()
+          eE = () => {
+            "visible" !== document.visibilityState && IE.e.clear()
           },
-          Dk = () => {
-            Ak.b.clear()
+          AE = () => {
+            IE.e.clear()
           };
-        document.addEventListener("visibilitychange", Lk), window.addEventListener("blur", Dk), wk.f.start(), (0, QY.h)();
-        const Bk = null;
+        document.addEventListener("visibilitychange", eE), window.addEventListener("blur", AE), lE.d.start(), (0, pO.e)();
+        const oE = null;
         return () => {
-          jk(), rk(), Yk(), Qk(), Tk(), Gk(), document.removeEventListener("visibilitychange", Lk), window.removeEventListener("blur", Dk), wk.f.stop(), null === Bk || void 0 === Bk || Bk()
+          XE(), uE(), OE(), pE(), UE(), ME(), document.removeEventListener("visibilitychange", eE), window.removeEventListener("blur", AE), lE.d.stop(), null === oE || void 0 === oE || oE()
         }
-      }), []), (0, fk.jsxs)("div", {
+      }), []), (0, NE.jsxs)("div", {
         className: "ControllerRoot",
-        children: [(0, fk.jsx)(FY, {}), (0, fk.jsx)(NY, {}), (0, fk.jsx)(vY, {}), (0, fk.jsx)(HQ, {}), (0, fk.jsx)(Qw, {}), (0, fk.jsx)(Ew, {}), (0, fk.jsx)(Gw, {})]
+        children: [(0, NE.jsx)(iO, {}), (0, NE.jsx)(xO, {}), (0, NE.jsx)(NO, {}), (0, NE.jsx)(Rp, {}), (0, NE.jsx)(ll, {}), (0, NE.jsx)(Ll, {}), (0, NE.jsx)(Ml, {})]
       })),
-      bw = () => Lw.featureFlags.useControllerSupport ? (0, fk.jsx)(Dw, {}) : null;
-    var Bw = jk(11991),
-      Iw = jk(12741);
-    const dw = new Set(QY.g),
-      lw = kk => `${Iw.h}${(0,Ck.l)()}/${kk}`,
-      Sw = kk => {
-        if (!(0, Iw.e)(kk)) return null;
-        const [Rk, jk] = kk.slice(Iw.h.length).split("/");
-        return (0, Bw.d)(Rk) && dw.has(jk) ? (0, QY.e)(Rk, jk) : null
+      Pl = () => el.featureFlags.useControllerSupport ? (0, NE.jsx)(Al, {}) : null;
+    var ol = XE(12013),
+      Jl = XE(12713);
+    const Tl = new Set(pO.d),
+      yl = EE => `${Jl.i}${(0,cE.k)()}/${EE}`,
+      bl = EE => {
+        if (!(0, Jl.g)(EE)) return null;
+        const [mE, XE] = EE.slice(Jl.i.length).split("/");
+        return (0, ol.e)(mE) && Tl.has(XE) ? (0, pO.c)(mE, XE) : null
       };
-    var qw = jk(12750);
-    const nw = () => {
+    var Hl = XE(12720);
+    const hl = () => {
         const {
-          t: kk
-        } = (0, Yk.D)(), Rk = (0, Ek.z)(), {
-          gameState: jk,
-          isUiHidden: rk
-        } = (0, ck.p)(["gameState", "isUiHidden"]), {
-          hideButtonHints: Qk,
-          sneakMode: wk
-        } = (0, Ck.p)(), [Tk, yk] = (0, Jk.useState)(qw.c);
-        return (0, GY.e)(zY.A, yk), Rk && !rk && "inGame" === jk && Tk ? (0, fk.jsxs)("div", {
+          t: EE
+        } = (0, OE.F)(), mE = (0, LE.A)(), {
+          gameState: XE,
+          isUiHidden: uE
+        } = (0, DE.m)(["gameState", "isUiHidden"]), {
+          hideButtonHints: pE,
+          sneakMode: lE
+        } = (0, cE.p)(), [UE, qE] = (0, gE.useState)(Hl.b);
+        return (0, MO.c)(SO.t, qE), mE && !uE && "inGame" === XE && UE ? (0, NE.jsxs)("div", {
           className: "PadSneakChip SmallTextBold",
-          children: [!Qk && (0, fk.jsx)(dY, {
-            glyph: (0, Uk.k)("toggle" === wk ? "sneak" : "sneakToggle")
-          }), (0, fk.jsx)("span", {
-            children: kk("controller:gameplaySneaking")
+          children: [!pE && (0, NE.jsx)(TO, {
+            glyph: (0, CE.g)("toggle" === lE ? "sneak" : "sneakToggle")
+          }), (0, NE.jsx)("span", {
+            children: EE("controller:gameplaySneaking")
           })]
         }) : null
       },
-      Kw = 12,
-      aw = kk => {
+      jl = 12,
+      zl = EE => {
         let {
-          trigger: Rk,
-          className: jk,
-          children: rk
-        } = kk;
-        const Yk = (0, Jk.useRef)(null);
-        return (0, Jk.useEffect)((() => {
-          let kk = 0;
-          const jk = pk(Rk, "y"),
-            rk = () => {
-              kk = requestAnimationFrame(rk);
-              const Qk = Yk.current;
-              if (!Qk || null === Rk || void 0 === Rk || !Rk.isConnected) return;
+          trigger: mE,
+          className: XE,
+          children: uE
+        } = EE;
+        const OE = (0, gE.useRef)(null);
+        return (0, gE.useEffect)((() => {
+          let EE = 0;
+          const XE = QE(mE, "y"),
+            uE = () => {
+              EE = requestAnimationFrame(uE);
+              const pE = OE.current;
+              if (!pE || null === mE || void 0 === mE || !mE.isConnected) return;
               const {
-                left: wk,
-                top: Tk
-              } = function(kk, Rk, jk) {
-                let rk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-                  Yk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-                const Qk = kk.left + kk.width / 2,
-                  wk = Math.max(Kw, jk.width - Kw - Rk.width),
-                  Tk = Math.min(Math.max(Qk - Rk.width / 2, Kw), wk),
-                  ck = jk.height - rk;
-                let yk = 0,
-                  Uk = ck;
-                if (Yk) {
-                  const kk = Math.max(0, Yk.top),
-                    rk = Math.min(ck, Yk.bottom);
-                  rk - kk >= Math.max(jk.height / 2, Rk.height + 24) && (yk = kk, Uk = rk)
+                left: lE,
+                top: UE
+              } = function(EE, mE, XE) {
+                let uE = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+                  OE = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+                const pE = EE.left + EE.width / 2,
+                  lE = Math.max(jl, XE.width - jl - mE.width),
+                  UE = Math.min(Math.max(pE - mE.width / 2, jl), lE),
+                  DE = XE.height - uE;
+                let qE = 0,
+                  CE = DE;
+                if (OE) {
+                  const EE = Math.max(0, OE.top),
+                    uE = Math.min(DE, OE.bottom);
+                  uE - EE >= Math.max(XE.height / 2, mE.height + 24) && (qE = EE, CE = uE)
                 }
-                const Ak = kk.top + kk.height / 2 < (yk + Uk) / 2 ? Uk - Kw - Rk.height : yk + Kw;
+                const IE = EE.top + EE.height / 2 < (qE + CE) / 2 ? CE - jl - mE.height : qE + jl;
                 return {
-                  left: Tk,
-                  top: Math.max(Kw, Ak)
+                  left: UE,
+                  top: Math.max(jl, IE)
                 }
-              }(Rk.getBoundingClientRect(), {
-                width: Qk.offsetWidth,
-                height: Qk.offsetHeight
+              }(mE.getBoundingClientRect(), {
+                width: pE.offsetWidth,
+                height: pE.offsetHeight
               }, {
                 width: window.innerWidth,
                 height: window.innerHeight
-              }, parseFloat(document.documentElement.style.getPropertyValue(NQ)) || 0, null !== jk && void 0 !== jk && jk.isConnected ? jk.getBoundingClientRect() : null);
-              Qk.style.transform = `translate3d(${Math.round(wk)}px, ${Math.round(Tk)}px, 0)`, Qk.style.visibility = "visible"
+              }, parseFloat(document.documentElement.style.getPropertyValue(Np)) || 0, null !== XE && void 0 !== XE && XE.isConnected ? XE.getBoundingClientRect() : null);
+              pE.style.transform = `translate3d(${Math.round(lE)}px, ${Math.round(UE)}px, 0)`, pE.style.visibility = "visible"
             };
-          return rk(), () => {
-            cancelAnimationFrame(kk)
+          return uE(), () => {
+            cancelAnimationFrame(EE)
           }
-        }), [Rk]), (0, fk.jsx)("div", {
-          ref: Yk,
-          className: jk,
+        }), [mE]), (0, NE.jsx)("div", {
+          ref: OE,
+          className: XE,
           style: {
             position: "fixed",
             left: 0,
             top: 0,
             visibility: "hidden"
           },
-          children: rk
+          children: uE
         })
       };
-    var pw = jk(1867),
-      zw = jk(12758),
-      Fw = jk(1970),
-      Hw = jk(4357),
-      Zw = jk(12762),
-      ow = jk(12764);
-    const tw = {
+    var Ql = XE(1897),
+      Sl = XE(12726),
+      il = XE(1991),
+      sl = XE(4282),
+      Rl = XE(12735),
+      Bl = XE(12742);
+    const fl = {
         shop: {
           icon: "cart-shopping",
           labelKey: "controller:menusShop"
@@ -5065,539 +5330,539 @@ export const modules = {
           labelKey: "settingsMenu:exitGame"
         }
       },
-      Xw = () => {
+      Kl = () => {
         const {
-          t: kk
-        } = (0, Yk.D)(), Rk = (0, Ek.z)(), jk = (0, zw.c)(), rk = (0, XY.i)("_tasks"), Qk = (0, XY.i)("_availableLeaderboards");
-        if (!Rk) return null;
-        const wk = (kk => {
+          t: EE
+        } = (0, OE.F)(), mE = (0, LE.A)(), XE = (0, Sl.b)(), uE = (0, KO.l)("_tasks"), pE = (0, KO.l)("_availableLeaderboards");
+        if (!mE) return null;
+        const lE = (EE => {
           let {
-            hasShop: Rk,
-            hasTasksOrLeaderboards: jk,
-            canInvite: rk
-          } = kk;
-          const Yk = [];
-          return Rk && Yk.push("shop"), jk && Yk.push("tasks"), rk && Yk.push("invite"), Yk.push("leave"), Yk
+            hasShop: mE,
+            hasTasksOrLeaderboards: XE,
+            canInvite: uE
+          } = EE;
+          const OE = [];
+          return mE && OE.push("shop"), XE && OE.push("tasks"), uE && OE.push("invite"), OE.push("leave"), OE
         })({
-          hasShop: jk,
-          hasTasksOrLeaderboards: !(!rk && !Qk),
-          canInvite: (0, Hw.c)()
+          hasShop: XE,
+          hasTasksOrLeaderboards: !(!uE && !pE),
+          canInvite: (0, sl.e)()
         });
-        return (0, fk.jsx)("div", {
+        return (0, NE.jsx)("div", {
           className: "PadLobbyShortcuts",
-          children: wk.map((Rk => {
+          children: lE.map((mE => {
             const {
-              icon: jk,
-              labelKey: rk
-            } = tw[Rk], Yk = "leave" === Rk ? Fw.T : Fw.d;
-            return (0, fk.jsx)(Yk, {
+              icon: XE,
+              labelKey: uE
+            } = fl[mE], OE = "leave" === mE ? il.P : il.f;
+            return (0, NE.jsx)(OE, {
               className: "PadLobbyShortcut",
               onClick: () => {
-                (kk => {
-                  switch (kk) {
+                (EE => {
+                  switch (EE) {
                     case "shop":
-                      return yk.l.EA(ow.i), void Uj.g.openPage(cj.r.SHOP);
+                      return qE.n.DI(Bl.p), void CX.f.openPage(DX.o.SHOP);
                     case "tasks":
-                      return void Uj.g.toggleDialog("retentionFeatures");
+                      return void CX.f.toggleDialog("retentionFeatures");
                     case "invite":
-                      return void(0, Hw.f)();
+                      return void(0, sl.i)();
                     case "leave":
-                      (0, Zw.c)()
+                      (0, Rl.d)()
                   }
-                })(Rk)
+                })(mE)
               },
-              children: (0, fk.jsxs)("div", {
+              children: (0, NE.jsxs)("div", {
                 className: "PadLobbyShortcutInner",
-                children: [(0, fk.jsx)(pw.e, {
-                  name: jk
-                }), (0, fk.jsx)("span", {
-                  children: kk(rk)
+                children: [(0, NE.jsx)(Ql.d, {
+                  name: XE
+                }), (0, NE.jsx)("span", {
+                  children: EE(uE)
                 })]
               })
-            }, Rk)
+            }, mE)
           }))
         })
       };
-    var xw = jk(2584);
-    const Jw = Gk.s,
-      Nw = ["forward", "backward", "left", "right", "sprint"],
-      vw = kk => kk.ctrlKey || kk.altKey || "Alt" === kk.key || "ArrowUp" === kk.key || "ArrowDown" === kk.key || "Tab" === kk.code || "/" === kk.key || "Slash" === kk.code;
-    class fw {
+    var gl = XE(2605);
+    const Wl = ME.r,
+      xl = ["forward", "backward", "left", "right", "sprint"],
+      Nl = EE => EE.ctrlKey || EE.altKey || "Alt" === EE.key || "ArrowUp" === EE.key || "ArrowDown" === EE.key || "Tab" === EE.code || "/" === EE.key || "Slash" === EE.code;
+    class Fl {
       constructor() {
-        this.armed = !1, this.swallowedKeys = new Set, this.previousHeld = new Array(Gk.Q).fill(!1), this.leftStickWasPressed = !1, this.rightStickWasPressed = !1, this.consumeNextFrame = !1, this.consumeAfterContinue = !1
+        this.armed = !1, this.swallowedKeys = new Set, this.previousHeld = new Array(ME.P).fill(!1), this.leftStickWasPressed = !1, this.rightStickWasPressed = !1, this.consumeNextFrame = !1, this.consumeAfterContinue = !1
       }
-      setArmed(kk) {
-        this.armed = kk
+      setArmed(EE) {
+        this.armed = EE
       }
       blocksGameplay() {
         return this.armed || this.consumeNextFrame
       }
-      onKeyDown(kk) {
-        let Rk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          jk = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        return !this.armed || Rk ? !kk.repeat && this.swallowedKeys.delete(kk.code) ? {
+      onKeyDown(EE) {
+        let mE = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          XE = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        return !this.armed || mE ? !EE.repeat && this.swallowedKeys.delete(EE.code) ? {
           swallow: !1,
           continues: !1
         } : {
-          swallow: this.swallowedKeys.has(kk.code),
+          swallow: this.swallowedKeys.has(EE.code),
           continues: !1
-        } : "Escape" === kk.key || kk.repeat && !this.swallowedKeys.has(kk.code) ? {
+        } : "Escape" === EE.key || EE.repeat && !this.swallowedKeys.has(EE.code) ? {
           swallow: !1,
           continues: !1
-        } : jk ? {
+        } : XE ? {
           swallow: !1,
           continues: !0
-        } : (this.swallowedKeys.add(kk.code), {
+        } : (this.swallowedKeys.add(EE.code), {
           swallow: !0,
-          continues: (0, Ek.i)(kk)
+          continues: (0, LE.i)(EE)
         })
       }
-      onKeyUp(kk) {
-        return this.swallowedKeys.delete(kk.code)
+      onKeyUp(EE) {
+        return this.swallowedKeys.delete(EE.code)
       }
       forgetKeys() {
         this.swallowedKeys.clear()
       }
-      onPadFrame(kk) {
-        let Rk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          rk = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const Yk = (0, Gk.l)(kk.values, this.previousHeld),
-          Qk = null === jk ? -1 : (0, Gk.g)(jk),
-          wk = Qk >= 0 && Yk[Qk] && !this.previousHeld[Qk],
-          Tk = Yk.some(((kk, Rk) => kk && !this.previousHeld[Rk] && Rk !== Qk)),
-          ck = Math.hypot(kk.leftStick.x, kk.leftStick.y) >= Jw,
-          yk = Math.hypot(kk.rightStick.x, kk.rightStick.y) >= Jw,
-          Uk = ck && !this.leftStickWasPressed || yk && !this.rightStickWasPressed;
-        this.previousHeld = Yk, this.leftStickWasPressed = ck, this.rightStickWasPressed = yk;
-        let Ak = !1;
-        this.consumeNextFrame && (this.consumeNextFrame = !1, Ak = !0);
-        const Ck = !Rk && wk && !rk,
-          Ek = !Ck && this.armed && !Rk && (Tk || Uk);
-        return (Ck || Ek) && (this.consumeNextFrame = !0, this.consumeAfterContinue = Ek, Ak = !0), {
-          continues: Ek,
-          back: Ck,
-          consumeHeld: Ak
+      onPadFrame(EE) {
+        let mE = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          uE = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const OE = (0, ME.n)(EE.values, this.previousHeld),
+          pE = null === XE ? -1 : (0, ME.k)(XE),
+          lE = pE >= 0 && OE[pE] && !this.previousHeld[pE],
+          UE = OE.some(((EE, mE) => EE && !this.previousHeld[mE] && mE !== pE)),
+          DE = Math.hypot(EE.leftStick.x, EE.leftStick.y) >= Wl,
+          qE = Math.hypot(EE.rightStick.x, EE.rightStick.y) >= Wl,
+          CE = DE && !this.leftStickWasPressed || qE && !this.rightStickWasPressed;
+        this.previousHeld = OE, this.leftStickWasPressed = DE, this.rightStickWasPressed = qE;
+        let IE = !1;
+        this.consumeNextFrame && (this.consumeNextFrame = !1, IE = !0);
+        const cE = !mE && lE && !uE,
+          LE = !cE && this.armed && !mE && (UE || CE);
+        return (cE || LE) && (this.consumeNextFrame = !0, this.consumeAfterContinue = LE, IE = !0), {
+          continues: LE,
+          back: cE,
+          consumeHeld: IE
         }
       }
       consumeLeavesMoveStick() {
         return this.consumeAfterContinue
       }
     }
-    const iw = new Set([...xw.m, ...xw.C]),
-      Vw = kk => ((kk, Rk, jk) => {
-        const rk = Object.keys(Rk).filter((rk => !jk.has(rk) && Rk[rk].includes(kk)));
-        return rk.length > 0 && rk.every((kk => Nw.includes(kk)))
-      })(kk, xw.x, iw),
-      sw = (kk, Rk, jk) => {
-        const rk = new fw,
-          Yk = kk => {
-            if (!kk.isTrusted) return;
+    const wl = new Set([...gl.k, ...gl.C]),
+      Gl = EE => ((EE, mE, XE) => {
+        const uE = Object.keys(mE).filter((uE => !XE.has(uE) && mE[uE].includes(EE)));
+        return uE.length > 0 && uE.every((EE => xl.includes(EE)))
+      })(EE, gl.v, wl),
+      vl = (EE, mE, XE) => {
+        const uE = new Fl,
+          OE = EE => {
+            if (!EE.isTrusted) return;
             const {
-              swallow: jk,
-              continues: Yk
-            } = rk.onKeyDown(kk, !(0, Ek.G)(kk) || (0, Or.j)() || (0, yj.w)(), Vw(kk.code));
-            jk && (kk.stopImmediatePropagation(), vw(kk) && kk.preventDefault()), Yk && ((0, Ek.y)("keyboardMouse"), Rk())
+              swallow: XE,
+              continues: OE
+            } = uE.onKeyDown(EE, !(0, LE.E)(EE) || (0, au.g)() || (0, qX.v)(), Gl(EE.code));
+            XE && (EE.stopImmediatePropagation(), Nl(EE) && EE.preventDefault()), OE && ((0, LE.z)("keyboardMouse"), mE())
           },
-          Qk = kk => {
-            kk.isTrusted && rk.onKeyUp(kk) && (kk.stopImmediatePropagation(), vw(kk) && kk.preventDefault())
+          pE = EE => {
+            EE.isTrusted && uE.onKeyUp(EE) && (EE.stopImmediatePropagation(), Nl(EE) && EE.preventDefault())
           },
-          Tk = () => {
-            rk.forgetKeys()
+          UE = () => {
+            uE.forgetKeys()
           };
-        window.addEventListener("keydown", Yk, !0), window.addEventListener("keyup", Qk, !0), window.addEventListener("blur", Tk);
-        const ck = wk.f.onFrame((kk => {
-            const Yk = Ak.b.getActiveConsumerName(),
-              Qk = jk(),
-              wk = Qk ? (0, Uk.k)("menuBack") : null,
-              Tk = null !== Yk && "gameplay" !== Yk,
+        window.addEventListener("keydown", OE, !0), window.addEventListener("keyup", pE, !0), window.addEventListener("blur", UE);
+        const DE = lE.d.onFrame((EE => {
+            const OE = IE.e.getActiveConsumerName(),
+              pE = XE(),
+              lE = pE ? (0, CE.g)("menuBack") : null,
+              UE = null !== OE && "gameplay" !== OE,
               {
-                continues: ck,
-                back: yk,
-                consumeHeld: Gk
-              } = rk.onPadFrame(kk, Tk, wk, (0, Ek.p)(kk));
-            if (Gk) {
-              const kk = (0, Ck.j)().swapSticks ? "right" : "left";
-              Ak.b.consumeAllHeld(rk.consumeLeavesMoveStick() ? kk : null)
+                continues: DE,
+                back: qE,
+                consumeHeld: ME
+              } = uE.onPadFrame(EE, UE, lE, (0, LE.p)(EE));
+            if (ME) {
+              const EE = (0, cE.i)().swapSticks ? "right" : "left";
+              IE.e.consumeAllHeld(uE.consumeLeavesMoveStick() ? EE : null)
             }
-            yk ? null === Qk || void 0 === Qk || Qk() : ck && Rk()
+            qE ? null === pE || void 0 === pE || pE() : DE && mE()
           })),
-          yk = (0, Or.n)(`pressToContinue:${kk}`, (() => rk.blocksGameplay()));
+          qE = (0, au.j)(`pressToContinue:${EE}`, (() => uE.blocksGameplay()));
         return {
-          setArmed: kk => {
-            rk.setArmed(kk)
+          setArmed: EE => {
+            uE.setArmed(EE)
           },
           dispose: () => {
-            window.removeEventListener("keydown", Yk, !0), window.removeEventListener("keyup", Qk, !0), window.removeEventListener("blur", Tk), ck(), yk()
+            window.removeEventListener("keydown", OE, !0), window.removeEventListener("keyup", pE, !0), window.removeEventListener("blur", UE), DE(), qE()
           }
         }
       };
-    var uw = jk(10170),
-      Pw = jk(6442),
-      mw = jk(5237),
-      hw = jk(11994);
-    const gw = kk => {
+    var nl = XE(10156),
+      Vl = XE(6466),
+      Yl = XE(5262),
+      kl = XE(12021);
+    const rl = EE => {
         let {
-          text: Rk
-        } = kk;
-        return (0, fk.jsx)("div", {
+          text: mE
+        } = EE;
+        return (0, NE.jsx)("div", {
           className: "ControllerSettingsHeading",
-          children: Rk
+          children: mE
         })
       },
-      ew = kk => {
+      Zl = EE => {
         let {
-          label: Rk,
-          hint: jk,
-          options: rk,
-          value: Qk,
-          onChange: wk
-        } = kk;
+          label: mE,
+          hint: XE,
+          options: uE,
+          value: pE,
+          onChange: lE
+        } = EE;
         const {
-          t: Tk
-        } = (0, Yk.D)();
-        return (0, fk.jsx)("div", {
+          t: UE
+        } = (0, OE.F)();
+        return (0, NE.jsx)("div", {
           className: "SettingBox ControllerChoiceSetting",
-          children: (0, fk.jsxs)("div", {
+          children: (0, NE.jsxs)("div", {
             className: "ControllerChoiceRow",
-            children: [(0, fk.jsxs)("div", {
+            children: [(0, NE.jsxs)("div", {
               className: "ControllerChoiceText",
-              children: [(0, fk.jsx)("div", {
+              children: [(0, NE.jsx)("div", {
                 className: "SliderText",
-                children: Rk
-              }), jk && (0, fk.jsx)("div", {
+                children: mE
+              }), XE && (0, NE.jsx)("div", {
                 className: "ControllerSettingsHint",
-                children: jk
+                children: XE
               })]
-            }), (0, fk.jsx)(mw.c, {
-              options: rk.map((kk => ({
-                label: "label" in kk ? kk.label : Tk(kk.labelKey),
-                value: kk.value
+            }), (0, NE.jsx)(Yl.e, {
+              options: uE.map((EE => ({
+                label: "label" in EE ? EE.label : UE(EE.labelKey),
+                value: EE.value
               }))),
-              value: Qk,
-              onChange: kk => {
-                wk(kk.value)
+              value: pE,
+              onChange: EE => {
+                lE(EE.value)
               }
             })]
           })
         })
       },
-      Ww = kk => {
+      dl = EE => {
         let {
-          settingKey: Rk,
-          label: jk,
-          range: rk,
-          format: Yk
-        } = kk;
-        const Qk = (0, Ck.p)();
-        return (0, fk.jsx)(uw.g, {
-          name: jk,
-          min: rk.min,
-          max: rk.max,
-          step: rk.step,
-          padStep: rk.step,
-          initValue: Qk[Rk],
-          format: Yk,
-          onChange: kk => {
-            (0, Ck.m)({
-              [Rk]: (0, hw.x)(kk, rk)
+          settingKey: mE,
+          label: XE,
+          range: uE,
+          format: OE
+        } = EE;
+        const pE = (0, cE.p)();
+        return (0, NE.jsx)(nl.j, {
+          name: XE,
+          min: uE.min,
+          max: uE.max,
+          step: uE.step,
+          padStep: uE.step,
+          initValue: pE[mE],
+          format: OE,
+          onChange: EE => {
+            (0, cE.m)({
+              [mE]: (0, kl.u)(EE, uE)
             })
           }
         })
       };
-    var Ow = jk(12767),
-      Mw = jk(12770);
-    const kT = kk => kk instanceof DOMException && ("SecurityError" === kk.name || "NotAllowedError" === kk.name),
-      RT = kk => {
-        const [Rk] = [...kk.controllers].sort(((kk, Rk) => Mw.q[kk] - Mw.q[Rk]));
-        return Mw.o[Rk]
+    var al = XE(12746),
+      tl = XE(12749);
+    const EU = EE => EE instanceof DOMException && ("SecurityError" === EE.name || "NotAllowedError" === EE.name),
+      mU = EE => {
+        const [mE] = [...EE.controllers].sort(((EE, mE) => tl.p[EE] - tl.p[mE]));
+        return tl.n[mE]
       },
-      jT = kk => {
-        (0, Ow.e)().allowPhoneMotion().catch((Rk => {
-          kk && kT(Rk) ? kk() : console.warn("Could not enable the motion sensor", Rk)
+      XU = EE => {
+        (0, al.e)().allowPhoneMotion().catch((mE => {
+          EE && EU(mE) ? EE() : console.warn("Could not enable the motion sensor", mE)
         }))
       },
-      rT = {
+      uU = {
         waiting: "controller:settingsGyroPhoneWaiting",
         noSensor: "controller:settingsGyroPhoneNoSensor",
         on: "controller:settingsGyroPhoneOn",
         denied: "controller:settingsGyroPhoneDenied"
       },
-      YT = kk => {
+      OU = EE => {
         let {
-          status: Rk
-        } = kk;
+          status: mE
+        } = EE;
         const {
-          t: jk
-        } = (0, Yk.D)(), [rk, Qk] = (0, Jk.useState)(null), wk = `${Rk.controllers.join(",")}|${Rk.phoneMotion}`;
-        (0, Jk.useEffect)((() => {
-          Qk(null)
-        }), [wk]);
-        const Tk = () => {
-          (0, Ow.e)().connectController().then((kk => {
-            Qk(kk > 0 ? "openFailed" : null)
-          })).catch((kk => {
-            kT(kk) ? Qk("needsClick") : console.warn("Could not connect motion controller", kk)
+          t: XE
+        } = (0, OE.F)(), [uE, pE] = (0, gE.useState)(null), lE = `${mE.controllers.join(",")}|${mE.phoneMotion}`;
+        (0, gE.useEffect)((() => {
+          pE(null)
+        }), [lE]);
+        const UE = () => {
+          (0, al.e)().connectController().then((EE => {
+            pE(EE > 0 ? "openFailed" : null)
+          })).catch((EE => {
+            EU(EE) ? pE("needsClick") : console.warn("Could not connect motion controller", EE)
           }))
         };
-        if (Rk.hidSupported) {
-          let kk = jk("controller:settingsGyroConnectHint");
-          return "needsClick" === rk ? kk = jk("controller:settingsGyroConnectNeedsClick") : "openFailed" === rk ? kk = jk("controller:settingsGyroOpenFailed") : Rk.controllers.length > 0 && (kk = jk("controller:settingsGyroConnected", {
-            name: RT(Rk)
-          })), (0, fk.jsx)("div", {
+        if (mE.hidSupported) {
+          let EE = XE("controller:settingsGyroConnectHint");
+          return "needsClick" === uE ? EE = XE("controller:settingsGyroConnectNeedsClick") : "openFailed" === uE ? EE = XE("controller:settingsGyroOpenFailed") : mE.controllers.length > 0 && (EE = XE("controller:settingsGyroConnected", {
+            name: mU(mE)
+          })), (0, NE.jsx)("div", {
             className: "SettingBox ControllerChoiceSetting",
-            children: (0, fk.jsxs)("div", {
+            children: (0, NE.jsxs)("div", {
               className: "ControllerChoiceRow",
-              children: [(0, fk.jsx)("div", {
+              children: [(0, NE.jsx)("div", {
                 className: "ControllerSettingsHint",
-                children: kk
-              }), (0, fk.jsx)(Fw.d, {
-                onClick: Tk,
-                children: jk("controller:settingsGyroConnect")
+                children: EE
+              }), (0, NE.jsx)(il.f, {
+                onClick: UE,
+                children: XE("controller:settingsGyroConnect")
               })]
             })
           })
         }
-        if ("needsPermission" === Rk.phoneMotion) return (0, fk.jsx)("div", {
+        if ("needsPermission" === mE.phoneMotion) return (0, NE.jsx)("div", {
           className: "SettingBox ControllerChoiceSetting",
-          children: (0, fk.jsxs)("div", {
+          children: (0, NE.jsxs)("div", {
             className: "ControllerChoiceRow",
-            children: ["needsTap" === rk && (0, fk.jsx)("div", {
+            children: ["needsTap" === uE && (0, NE.jsx)("div", {
               className: "ControllerSettingsHint",
-              children: jk("controller:settingsGyroAllowNeedsTap")
-            }), (0, fk.jsx)(Fw.d, {
+              children: XE("controller:settingsGyroAllowNeedsTap")
+            }), (0, NE.jsx)(il.f, {
               onClick: () => {
-                jT((() => {
-                  Qk("needsTap")
+                XU((() => {
+                  pE("needsTap")
                 }))
               },
-              children: jk("controller:settingsGyroAllowMotion")
+              children: XE("controller:settingsGyroAllowMotion")
             })]
           })
         });
-        const ck = rT[Rk.phoneMotion];
-        return ck ? (0, fk.jsx)("div", {
+        const DE = uU[mE.phoneMotion];
+        return DE ? (0, NE.jsx)("div", {
           className: "ControllerSettingsHint",
-          children: jk(ck)
+          children: XE(DE)
         }) : null
       },
-      QT = () => {
+      pU = () => {
         const {
-          t: kk
-        } = (0, Yk.D)(), Rk = (0, Ck.p)(), jk = (0, Ow.h)(), rk = (0, Ek.C)(), Qk = !jk.hidSupported && jk.phoneSupported && !jk.padConnected, wk = (jk.hidSupported || jk.phoneSupported) && !Qk, Tk = (0, Uk.k)("pause");
-        return (0, fk.jsxs)(fk.Fragment, {
-          children: [(0, fk.jsx)(gw, {
-            text: kk("controller:settingsGyro")
-          }), Qk && (0, fk.jsx)("div", {
+          t: EE
+        } = (0, OE.F)(), mE = (0, cE.p)(), XE = (0, al.f)(), uE = (0, LE.D)(), pE = !XE.hidSupported && XE.phoneSupported && !XE.padConnected, lE = (XE.hidSupported || XE.phoneSupported) && !pE, UE = (0, CE.g)("pause");
+        return (0, NE.jsxs)(NE.Fragment, {
+          children: [(0, NE.jsx)(rl, {
+            text: EE("controller:settingsGyro")
+          }), pE && (0, NE.jsx)("div", {
             className: "ControllerSettingsHint",
-            children: kk("controller:settingsGyroPhoneNeedsController")
-          }), !wk && !Qk && (0, fk.jsx)("div", {
+            children: EE("controller:settingsGyroPhoneNeedsController")
+          }), !lE && !pE && (0, NE.jsx)("div", {
             className: "ControllerSettingsHint",
-            children: kk(jk.hidBlocked || jk.phoneBlocked ? "controller:settingsGyroBlocked" : "controller:settingsGyroUnsupported")
-          }), wk && (0, fk.jsx)(uw.d, {
-            label: kk(jk.hidSupported ? "controller:settingsGyroToggle" : "controller:settingsGyroTogglePhone"),
-            checked: Rk.gyroAiming,
-            onClick: kk => {
-              var Rk, jk;
-              (0, Ck.m)({
-                gyroAiming: kk
+            children: EE(XE.hidBlocked || XE.phoneBlocked ? "controller:settingsGyroBlocked" : "controller:settingsGyroUnsupported")
+          }), lE && (0, NE.jsx)(nl.d, {
+            label: EE(XE.hidSupported ? "controller:settingsGyroToggle" : "controller:settingsGyroTogglePhone"),
+            checked: mE.gyroAiming,
+            onClick: EE => {
+              var mE, XE;
+              (0, cE.m)({
+                gyroAiming: EE
               });
-              const rk = null === (Rk = null === (jk = navigator.userActivation) || void 0 === jk ? void 0 : jk.isActive) || void 0 === Rk || Rk;
-              if (!kk || !rk) return;
-              const Yk = (0, Ow.e)(),
-                Qk = Yk.getStatus();
-              Qk.hidSupported ? Yk.connectControllerIfNoneGranted().catch((kk => {
-                console.warn("Motion controller picker unavailable", kk)
-              })) : "needsPermission" === Qk.phoneMotion && jT()
+              const uE = null === (mE = null === (XE = navigator.userActivation) || void 0 === XE ? void 0 : XE.isActive) || void 0 === mE || mE;
+              if (!EE || !uE) return;
+              const OE = (0, al.e)(),
+                pE = OE.getStatus();
+              pE.hidSupported ? OE.connectControllerIfNoneGranted().catch((EE => {
+                console.warn("Motion controller picker unavailable", EE)
+              })) : "needsPermission" === pE.phoneMotion && XU()
             },
-            circleInfoText: kk(jk.hidSupported ? "controller:settingsGyroToggleInfo" : "controller:settingsGyroToggleInfoPhone")
-          }), wk && jk.hidSupported && (0, fk.jsx)("div", {
+            circleInfoText: EE(XE.hidSupported ? "controller:settingsGyroToggleInfo" : "controller:settingsGyroToggleInfoPhone")
+          }), lE && XE.hidSupported && (0, NE.jsx)("div", {
             className: "ControllerSettingsHint",
-            children: kk("controller:settingsGyroSteamHint")
-          }), wk && Rk.gyroAiming && (0, fk.jsxs)(fk.Fragment, {
-            children: [(0, fk.jsx)(YT, {
-              status: jk
-            }), (0, fk.jsx)(Ww, {
+            children: EE("controller:settingsGyroSteamHint")
+          }), lE && mE.gyroAiming && (0, NE.jsxs)(NE.Fragment, {
+            children: [(0, NE.jsx)(OU, {
+              status: XE
+            }), (0, NE.jsx)(dl, {
               settingKey: "gyroSensitivity",
-              label: kk("controller:settingsGyroSensitivity"),
-              range: hw.J,
-              format: hw.F
-            }), (0, fk.jsx)(ew, {
-              label: kk("controller:settingsGyroActivation"),
-              hint: "aiming" === Rk.gyroActivation && (0, fk.jsx)(Pw.e, {
-                text: kk("controller:settingsGyroAimingHint", {
-                  button: Pw.f
+              label: EE("controller:settingsGyroSensitivity"),
+              range: kl.P,
+              format: kl.I
+            }), (0, NE.jsx)(Zl, {
+              label: EE("controller:settingsGyroActivation"),
+              hint: "aiming" === mE.gyroActivation && (0, NE.jsx)(Vl.b, {
+                text: EE("controller:settingsGyroAimingHint", {
+                  button: Vl.f
                 }),
-                glyph: (0, Uk.k)("use")
+                glyph: (0, CE.g)("use")
               }),
-              options: hw.I,
-              value: Rk.gyroActivation,
-              onChange: kk => {
-                (0, Ck.m)({
-                  gyroActivation: kk
+              options: kl.M,
+              value: mE.gyroActivation,
+              onChange: EE => {
+                (0, cE.m)({
+                  gyroActivation: EE
                 })
               }
-            }), "button" === Rk.gyroActivation && (0, fk.jsx)(ew, {
-              label: kk("controller:settingsGyroButton"),
-              hint: kk("controller:settingsGyroButtonHint"),
-              options: hw.p.filter((kk => kk !== Tk || kk === Rk.gyroButton)).map((kk => ({
-                label: IY(rk, kk),
-                value: kk
+            }), "button" === mE.gyroActivation && (0, NE.jsx)(Zl, {
+              label: EE("controller:settingsGyroButton"),
+              hint: EE("controller:settingsGyroButtonHint"),
+              options: kl.o.filter((EE => EE !== UE || EE === mE.gyroButton)).map((EE => ({
+                label: JO(uE, EE),
+                value: EE
               }))),
-              value: Rk.gyroButton,
-              onChange: kk => {
-                (0, Ck.m)({
-                  gyroButton: kk
+              value: mE.gyroButton,
+              onChange: EE => {
+                (0, cE.m)({
+                  gyroButton: EE
                 })
               }
             })]
           })]
         })
       };
-    var wT = jk(2220);
-    const TT = () => {
+    var lU = XE(2219);
+    const UU = () => {
       const {
-        t: kk
-      } = (0, Yk.D)(), Rk = (0, Ck.p)(), jk = (0, Ek.C)();
-      return (0, fk.jsxs)(fk.Fragment, {
-        children: [(0, fk.jsx)(gw, {
-          text: kk("controller:settingsAccessibility")
-        }), (0, fk.jsx)(uw.d, {
-          label: kk("controller:settingsSwapConfirmBack"),
-          checked: (0, Uk.K)(Rk.swapConfirmBack, jk),
-          onClick: kk => {
-            (0, Ck.m)({
-              swapConfirmBack: kk === (0, Uk.K)(null, jk) ? null : kk
-            }), wT.e.showMessage({
+        t: EE
+      } = (0, OE.F)(), mE = (0, cE.p)(), XE = (0, LE.D)();
+      return (0, NE.jsxs)(NE.Fragment, {
+        children: [(0, NE.jsx)(rl, {
+          text: EE("controller:settingsAccessibility")
+        }), (0, NE.jsx)(nl.d, {
+          label: EE("controller:settingsSwapConfirmBack"),
+          checked: (0, CE.z)(mE.swapConfirmBack, XE),
+          onClick: EE => {
+            (0, cE.m)({
+              swapConfirmBack: EE === (0, CE.z)(null, XE) ? null : EE
+            }), lU.g.showMessage({
               translationKey: "controller:settingsSwapToast"
             })
           },
-          circleInfoText: kk("controller:settingsSwapConfirmBackInfo")
-        }), (0, fk.jsx)(ew, {
-          label: kk("controller:settingsButtonRepeat"),
-          hint: kk("controller:settingsButtonRepeatHint"),
-          options: hw.n,
-          value: Rk.buttonRepeat,
-          onChange: kk => {
-            (0, Ck.m)({
-              buttonRepeat: kk
+          circleInfoText: EE("controller:settingsSwapConfirmBackInfo")
+        }), (0, NE.jsx)(Zl, {
+          label: EE("controller:settingsButtonRepeat"),
+          hint: EE("controller:settingsButtonRepeatHint"),
+          options: kl.n,
+          value: mE.buttonRepeat,
+          onChange: EE => {
+            (0, cE.m)({
+              buttonRepeat: EE
             })
           }
-        }), (0, fk.jsx)(ew, {
-          label: kk("controller:settingsTapHoldTime"),
-          hint: kk("controller:settingsTapHoldTimeHint"),
-          options: hw.mb,
-          value: Rk.tapHoldTime,
-          onChange: kk => {
-            (0, Ck.m)({
-              tapHoldTime: kk
+        }), (0, NE.jsx)(Zl, {
+          label: EE("controller:settingsTapHoldTime"),
+          hint: EE("controller:settingsTapHoldTimeHint"),
+          options: kl.nb,
+          value: mE.tapHoldTime,
+          onChange: EE => {
+            (0, cE.m)({
+              tapHoldTime: EE
             })
           }
-        }), (0, fk.jsx)(ew, {
-          label: kk("controller:settingsEmoteButton"),
-          hint: kk("wheel" === Rk.emoteButton ? "controller:settingsEmoteButtonWheelHint" : "controller:settingsEmoteButtonTapHoldHint"),
-          options: hw.A,
-          value: Rk.emoteButton,
-          onChange: kk => {
-            (0, Ck.m)({
-              emoteButton: kk
+        }), (0, NE.jsx)(Zl, {
+          label: EE("controller:settingsEmoteButton"),
+          hint: EE("wheel" === mE.emoteButton ? "controller:settingsEmoteButtonWheelHint" : "controller:settingsEmoteButtonTapHoldHint"),
+          options: kl.D,
+          value: mE.emoteButton,
+          onChange: EE => {
+            (0, cE.m)({
+              emoteButton: EE
             })
           }
-        }), (0, fk.jsx)(ew, {
-          label: kk("controller:settingsAttackMode"),
-          hint: kk("toggle" === Rk.attackMode ? "controller:settingsAttackToggleHint" : "controller:settingsAttackHoldHint"),
-          options: hw.l,
-          value: Rk.attackMode,
-          onChange: kk => {
-            (0, Ck.m)({
-              attackMode: kk
+        }), (0, NE.jsx)(Zl, {
+          label: EE("controller:settingsAttackMode"),
+          hint: EE("toggle" === mE.attackMode ? "controller:settingsAttackToggleHint" : "controller:settingsAttackHoldHint"),
+          options: kl.l,
+          value: mE.attackMode,
+          onChange: EE => {
+            (0, cE.m)({
+              attackMode: EE
             })
           }
-        }), (0, fk.jsx)(uw.d, {
-          label: kk("controller:settingsLargePointer"),
-          checked: Rk.largePointer,
-          onClick: kk => {
-            (0, Ck.m)({
-              largePointer: kk
+        }), (0, NE.jsx)(nl.d, {
+          label: EE("controller:settingsLargePointer"),
+          checked: mE.largePointer,
+          onClick: EE => {
+            (0, cE.m)({
+              largePointer: EE
             })
           },
-          circleInfoText: kk("controller:settingsLargePointerInfo")
+          circleInfoText: EE("controller:settingsLargePointerInfo")
         })]
       })
     };
-    var cT = jk(12772);
-    const yT = new class {
-        constructor(kk) {
-          this.router = kk, this.current = null
+    var DU = XE(12752);
+    const qU = new class {
+        constructor(EE) {
+          this.router = EE, this.current = null
         }
-        claim(kk, Rk) {
-          const jk = this.current;
-          jk && (this.current = null, jk.release(), jk.onTakenOver());
-          const rk = this.router.register({
-              ...kk,
+        claim(EE, mE) {
+          const XE = this.current;
+          XE && (this.current = null, XE.release(), XE.onTakenOver());
+          const uE = this.router.register({
+              ...EE,
               name: "capture"
             }),
-            Yk = {
-              release: rk,
-              onTakenOver: Rk
+            OE = {
+              release: uE,
+              onTakenOver: mE
             };
-          return this.current = Yk, () => {
-            this.current === Yk && (this.current = null), rk()
+          return this.current = OE, () => {
+            this.current === OE && (this.current = null), uE()
           }
         }
-      }(Ak.b),
-      UT = kk => {
-        (0, Jk.useEffect)((() => {
-          if (!kk) return;
-          const Rk = kk();
-          let jk = !1;
-          const rk = () => {
-              jk || (jk = !0, Rk.onEnd())
+      }(IE.e),
+      CU = EE => {
+        (0, gE.useEffect)((() => {
+          if (!EE) return;
+          const mE = EE();
+          let XE = !1;
+          const uE = () => {
+              XE || (XE = !0, mE.onEnd())
             },
-            Yk = yT.claim({
-              isActive: () => !jk,
-              onFrame: kk => {
-                Rk.onFrame(kk, rk)
+            OE = qU.claim({
+              isActive: () => !XE,
+              onFrame: EE => {
+                mE.onFrame(EE, uE)
               }
-            }, rk),
-            Qk = void 0 === Rk.timeoutMs ? void 0 : window.setTimeout(rk, Rk.timeoutMs),
-            wk = kk => {
-              "Escape" === kk.key && (kk.preventDefault(), kk.stopPropagation(), rk())
+            }, uE),
+            pE = void 0 === mE.timeoutMs ? void 0 : window.setTimeout(uE, mE.timeoutMs),
+            lE = EE => {
+              "Escape" === EE.key && (EE.preventDefault(), EE.stopPropagation(), uE())
             };
-          return window.addEventListener("keydown", wk, !0), () => {
-            jk = !0, Yk(), window.clearTimeout(Qk), window.removeEventListener("keydown", wk, !0)
+          return window.addEventListener("keydown", lE, !0), () => {
+            XE = !0, OE(), window.clearTimeout(pE), window.removeEventListener("keydown", lE, !0)
           }
-        }), [kk])
+        }), [EE])
       },
-      AT = kk => {
+      IU = EE => {
         let {
-          row: Rk,
-          capturing: jk,
-          onCapture: rk,
-          holdFillRef: Qk,
-          onRebind: wk,
-          swapped: Tk
-        } = kk;
+          row: mE,
+          capturing: XE,
+          onCapture: uE,
+          holdFillRef: pE,
+          onRebind: lE,
+          swapped: UE
+        } = EE;
         const {
-          t: ck
-        } = (0, Yk.D)();
-        if ("fixed" === Rk.kind) return (0, fk.jsx)(qQ.b, {
+          t: DE
+        } = (0, OE.F)();
+        if ("fixed" === mE.kind) return (0, NE.jsx)(hp.e, {
           level: 2,
           surface: "panel",
           className: "ControlRow PadControlRow PadControlRowFixed",
-          children: (0, fk.jsxs)("div", {
+          children: (0, NE.jsxs)("div", {
             className: "ControlRowInner",
-            children: [(0, fk.jsx)("div", {
+            children: [(0, NE.jsx)("div", {
               className: "ControlName",
-              children: ck(Rk.labelKey)
-            }), (0, fk.jsx)("div", {
+              children: DE(mE.labelKey)
+            }), (0, NE.jsx)("div", {
               className: "ControlBindingsContainer",
-              children: (0, fk.jsx)("div", {
+              children: (0, NE.jsx)("div", {
                 className: "ControlBindingsList",
-                children: (0, fk.jsx)("div", {
+                children: (0, NE.jsx)("div", {
                   className: "ControlBinding PadBinding",
-                  children: (0, fk.jsx)(dY, {
-                    glyph: "move" === Rk.stick ? (0, Uk.u)() : (0, Uk.r)()
+                  children: (0, NE.jsx)(TO, {
+                    glyph: "move" === mE.stick ? (0, CE.o)() : (0, CE.m)()
                   })
                 })
               })
@@ -5605,605 +5870,605 @@ export const modules = {
           })
         });
         const {
-          action: yk
-        } = Rk, Ak = (0, Uk.k)(yk), Ck = (0, Uk.m)(yk), Ek = Ak !== Ck && (0, Uk.d)(yk, Ck);
-        return (0, fk.jsxs)(qQ.b, {
+          action: qE
+        } = mE, IE = (0, CE.g)(qE), cE = (0, CE.h)(qE), LE = IE !== cE && (0, CE.d)(qE, cE);
+        return (0, NE.jsxs)(hp.e, {
           level: 2,
           surface: "panel",
-          className: vk()("ControlRow PadControlRow", {
-            Capturing: jk
+          className: xE()("ControlRow PadControlRow", {
+            Capturing: XE
           }),
-          children: [(0, fk.jsxs)("div", {
+          children: [(0, NE.jsxs)("div", {
             className: "ControlRowInner",
-            children: [(0, fk.jsx)("div", {
+            children: [(0, NE.jsx)("div", {
               className: "ControlName",
-              children: ck(hw.g[yk])
-            }), (0, fk.jsxs)("div", {
+              children: DE(kl.i[qE])
+            }), (0, NE.jsxs)("div", {
               className: "ControlBindingsContainer",
-              children: [!jk && (0, fk.jsxs)("div", {
+              children: [!XE && (0, NE.jsxs)("div", {
                 className: "ControlBindingsList",
-                children: [(0, fk.jsx)("div", {
+                children: [(0, NE.jsx)("div", {
                   className: "ControlBinding PadBinding",
                   "data-pad-focusable": !0,
                   onClick: () => {
-                    rk(yk)
+                    uE(qE)
                   },
-                  children: (0, fk.jsx)(dY, {
-                    glyph: Ak
+                  children: (0, NE.jsx)(TO, {
+                    glyph: IE
                   })
-                }), Ek && (0, fk.jsx)("div", {
+                }), LE && (0, NE.jsx)("div", {
                   className: "ControlBinding PadBindingReset",
-                  title: ck("controller:settingsReset"),
+                  title: DE("controller:settingsReset"),
                   "data-pad-focusable": !0,
                   onClick: () => {
-                    wk(yk, Ck)
+                    lE(qE, cE)
                   },
-                  children: (0, fk.jsx)(pw.e, {
+                  children: (0, NE.jsx)(Ql.d, {
                     name: "arrows-rotate"
                   })
                 })]
-              }), jk && (0, fk.jsxs)("div", {
+              }), XE && (0, NE.jsxs)("div", {
                 className: "ControlBindingAddInput",
-                children: [(0, fk.jsxs)("div", {
+                children: [(0, NE.jsxs)("div", {
                   className: "PadCaptureBox",
-                  children: [(0, fk.jsx)("span", {
-                    children: ck("controller:settingsCapturePrompt")
-                  }), (0, fk.jsx)("div", {
-                    ref: Qk,
+                  children: [(0, NE.jsx)("span", {
+                    children: DE("controller:settingsCapturePrompt")
+                  }), (0, NE.jsx)("div", {
+                    ref: pE,
                     className: "PadCaptureHoldFill"
                   })]
-                }), (0, fk.jsx)("div", {
+                }), (0, NE.jsx)("div", {
                   className: "ControlBindingAddCancel",
                   "data-pad-focusable": !0,
                   onClick: () => {
-                    rk(null)
+                    uE(null)
                   },
                   children: "\xd7"
                 })]
-              }), jk && (0, fk.jsx)("div", {
+              }), XE && (0, NE.jsx)("div", {
                 className: "PadCaptureHint",
-                children: (0, fk.jsx)(Pw.e, {
-                  text: ck((0, Uk.d)(yk, (0, Uk.k)("menuBack")) ? "controller:settingsCaptureCancelOrBindHint" : "controller:settingsCaptureCancelHint", {
-                    button: Pw.f
+                children: (0, NE.jsx)(Vl.b, {
+                  text: DE((0, CE.d)(qE, (0, CE.g)("menuBack")) ? "controller:settingsCaptureCancelOrBindHint" : "controller:settingsCaptureCancelHint", {
+                    button: Vl.f
                   }),
-                  glyph: (0, Uk.k)("menuBack")
+                  glyph: (0, CE.g)("menuBack")
                 })
               })]
             })]
-          }), Tk.map((kk => (0, fk.jsx)("div", {
+          }), UE.map((EE => (0, NE.jsx)("div", {
             className: "ControlRowWarning PadSwapNotice",
-            children: (0, fk.jsx)(Pw.e, {
-              text: ck("controller:settingsSwapNotice", {
-                action: ck(hw.g[kk]),
-                button: Pw.f
+            children: (0, NE.jsx)(Vl.b, {
+              text: DE("controller:settingsSwapNotice", {
+                action: DE(kl.i[EE]),
+                button: Vl.f
               }),
-              glyph: (0, Uk.k)(kk)
+              glyph: (0, CE.g)(EE)
             })
-          }, kk))), jk && (0, fk.jsx)("div", {
+          }, EE))), XE && (0, NE.jsx)("div", {
             className: "PadCaptureTimer",
             style: {
-              animationDuration: `${hw.t}ms`
+              animationDuration: `${kl.s}ms`
             }
           })]
         })
       },
-      CT = [],
-      ET = kk => {
+      cU = [],
+      LU = EE => {
         let {
-          layoutSetting: Rk
-        } = kk;
+          layoutSetting: mE
+        } = EE;
         const {
-          t: jk
-        } = (0, Yk.D)(), rk = (0, Ck.p)();
-        (0, Ek.C)();
-        const Qk = (0, Jk.useRef)(null),
-          [wk, Tk] = (0, Jk.useState)(null),
-          ck = (0, Jk.useCallback)(((kk, Rk) => {
-            const jk = (0, Ck.j)().bindings;
-            (0, Uk.H)(kk, Rk);
-            const rk = (0, Uk.y)(jk, kk);
-            Tk(rk.length > 0 ? {
-              action: kk,
-              swapped: rk
+          t: XE
+        } = (0, OE.F)(), uE = (0, cE.p)();
+        (0, LE.D)();
+        const pE = (0, gE.useRef)(null),
+          [lE, UE] = (0, gE.useState)(null),
+          DE = (0, gE.useCallback)(((EE, mE) => {
+            const XE = (0, cE.i)().bindings;
+            (0, CE.w)(EE, mE);
+            const uE = (0, CE.p)(XE, EE);
+            UE(uE.length > 0 ? {
+              action: EE,
+              swapped: uE
             } : null)
           }), []),
-          [yk, Lk] = ((kk, Rk) => {
-            const [jk, rk] = (0, Jk.useState)(null), Yk = (0, Jk.useMemo)((() => jk ? () => {
-              const Yk = (0, Uk.k)("menuBack"),
-                Qk = new hw.b(Yk, (0, Uk.k)("menuConfirm"), (kk => (0, Uk.d)(jk, kk)));
+          [qE, eE] = ((EE, mE) => {
+            const [XE, uE] = (0, gE.useState)(null), OE = (0, gE.useMemo)((() => XE ? () => {
+              const OE = (0, CE.g)("menuBack"),
+                pE = new kl.b(OE, (0, CE.g)("menuConfirm"), (EE => (0, CE.d)(XE, EE)));
               return {
-                onFrame: (rk, wk) => {
-                  var Tk;
-                  const ck = rk.frame.timestampMs,
-                    yk = Qk.update({
-                      ...rk,
-                      isDown: kk => (0, Gk.E)(rk.frame.values, kk)
-                    }, ck);
-                  null === (Tk = kk.current) || void 0 === Tk || Tk.style.setProperty("width", 100 * Qk.getBindHoldProgress(ck) + "%"), yk && ("bind" === yk.kind ? (Ak.b.consumeButton(yk.button), Rk(jk, yk.button)) : Ak.b.consumeButton(Yk), wk())
+                onFrame: (uE, lE) => {
+                  var UE;
+                  const DE = uE.frame.timestampMs,
+                    qE = pE.update({
+                      ...uE,
+                      isDown: EE => (0, ME.D)(uE.frame.values, EE)
+                    }, DE);
+                  null === (UE = EE.current) || void 0 === UE || UE.style.setProperty("width", 100 * pE.getBindHoldProgress(DE) + "%"), qE && ("bind" === qE.kind ? (IE.e.consumeButton(qE.button), mE(XE, qE.button)) : IE.e.consumeButton(OE), lE())
                 },
                 onEnd: () => {
-                  rk(null)
+                  uE(null)
                 },
-                timeoutMs: hw.t
+                timeoutMs: kl.s
               }
-            } : null), [jk, kk, Rk]);
-            return UT(Yk), [jk, rk]
-          })(Qk, ck),
-          Dk = kk => {
-            kk && Tk(null), Lk(kk)
+            } : null), [XE, EE, mE]);
+            return CU(OE), [XE, uE]
+          })(pE, DE),
+          AE = EE => {
+            EE && UE(null), eE(EE)
           };
-        (0, Jk.useEffect)((() => {
-          if (!wk) return;
-          const kk = window.setTimeout((() => {
-            Tk(null)
-          }), hw.lb);
+        (0, gE.useEffect)((() => {
+          if (!lE) return;
+          const EE = window.setTimeout((() => {
+            UE(null)
+          }), kl.mb);
           return () => {
-            window.clearTimeout(kk)
+            window.clearTimeout(EE)
           }
-        }), [wk]);
-        const bk = !rk.swapSticks && 0 === Object.keys(rk.bindings).length;
-        return (0, fk.jsxs)("div", {
+        }), [lE]);
+        const PE = !uE.swapSticks && 0 === Object.keys(uE.bindings).length;
+        return (0, NE.jsxs)("div", {
           className: "ControlsContainer PadControlsContainer",
-          children: [(0, fk.jsx)("div", {
+          children: [(0, NE.jsx)("div", {
             className: "SliderText",
-            children: jk("controller:settingsRemap")
-          }), (0, fk.jsx)("div", {
+            children: XE("controller:settingsRemap")
+          }), (0, NE.jsx)("div", {
             className: "ControllerSettingsHint",
-            children: jk("controller:settingsRemapHint")
-          }), (0, fk.jsx)(Fw.T, {
+            children: XE("controller:settingsRemapHint")
+          }), (0, NE.jsx)(il.P, {
             className: "ResetBindingsButton PadResetAllButton",
-            disabled: bk,
+            disabled: PE,
             onClick: () => {
-              Dk(null), Tk(null), (0, Uk.I)()
+              AE(null), UE(null), (0, CE.y)()
             },
-            children: jk("controller:settingsResetAll")
-          }), Rk, hw.db.map(((kk, Rk) => (0, fk.jsx)(cT.c, {
-            title: jk(kk.titleKey),
-            defaultOpen: 0 === Rk,
-            children: kk.rows.map((kk => (0, fk.jsx)(AT, {
-              row: kk,
-              capturing: "action" === kk.kind && kk.action === yk,
-              onCapture: Dk,
-              holdFillRef: Qk,
-              onRebind: ck,
-              swapped: "action" === kk.kind && (null === wk || void 0 === wk ? void 0 : wk.action) === kk.action ? wk.swapped : CT
-            }, "action" === kk.kind ? kk.action : kk.labelKey)))
-          }, kk.titleKey)))]
+            children: XE("controller:settingsResetAll")
+          }), mE, kl.fb.map(((EE, mE) => (0, NE.jsx)(DU.e, {
+            title: XE(EE.titleKey),
+            defaultOpen: 0 === mE,
+            children: EE.rows.map((EE => (0, NE.jsx)(IU, {
+              row: EE,
+              capturing: "action" === EE.kind && EE.action === qE,
+              onCapture: AE,
+              holdFillRef: pE,
+              onRebind: DE,
+              swapped: "action" === EE.kind && (null === lE || void 0 === lE ? void 0 : lE.action) === EE.action ? lE.swapped : cU
+            }, "action" === EE.kind ? EE.action : EE.labelKey)))
+          }, EE.titleKey)))]
         })
       },
-      GT = kk => {
+      MU = EE => {
         let {
-          deadzone: Rk,
-          dotRef: jk,
-          labelKey: rk
-        } = kk;
+          deadzone: mE,
+          dotRef: XE,
+          labelKey: uE
+        } = EE;
         const {
-          t: Qk
-        } = (0, Yk.D)();
-        return (0, fk.jsxs)("div", {
+          t: pE
+        } = (0, OE.F)();
+        return (0, NE.jsxs)("div", {
           className: "ControllerTesterStick",
-          children: [(0, fk.jsxs)("div", {
+          children: [(0, NE.jsxs)("div", {
             className: "ControllerTesterStickCircle",
-            children: [(0, fk.jsx)("div", {
+            children: [(0, NE.jsx)("div", {
               className: "ControllerTesterDeadzone",
               style: {
-                width: 100 * Rk + "%",
-                height: 100 * Rk + "%"
+                width: 100 * mE + "%",
+                height: 100 * mE + "%"
               }
-            }), (0, fk.jsx)("div", {
-              ref: jk,
+            }), (0, NE.jsx)("div", {
+              ref: XE,
               className: "ControllerTesterDot"
             })]
-          }), (0, fk.jsx)("div", {
+          }), (0, NE.jsx)("div", {
             className: "ControllerTesterStickLabel",
-            children: Qk(rk)
+            children: pE(uE)
           })]
         })
       },
-      LT = (kk, Rk, jk, rk) => {
-        var Yk;
-        kk && (kk.style.left = 50 + 50 * Math.max(-1, Math.min(1, Rk.x)) + "%", kk.style.top = 50 + 50 * Math.max(-1, Math.min(1, Rk.y)) + "%", null === (Yk = kk.parentElement) || void 0 === Yk || Yk.classList.toggle("Active", rk || Math.hypot(Rk.x, Rk.y) > jk))
+      eU = (EE, mE, XE, uE) => {
+        var OE;
+        EE && (EE.style.left = 50 + 50 * Math.max(-1, Math.min(1, mE.x)) + "%", EE.style.top = 50 + 50 * Math.max(-1, Math.min(1, mE.y)) + "%", null === (OE = EE.parentElement) || void 0 === OE || OE.classList.toggle("Active", uE || Math.hypot(mE.x, mE.y) > XE))
       },
-      DT = kk => {
-        const Rk = {
-            deadzone: kk.moveDeadzone,
+      AU = EE => {
+        const mE = {
+            deadzone: EE.moveDeadzone,
             labelKey: "controller:settingsActionMove"
           },
-          jk = {
-            deadzone: kk.lookDeadzone,
+          XE = {
+            deadzone: EE.lookDeadzone,
             labelKey: "controller:settingsActionLook"
           };
-        return kk.swapSticks ? {
-          left: jk,
-          right: Rk
+        return EE.swapSticks ? {
+          left: XE,
+          right: mE
         } : {
-          left: Rk,
-          right: jk
+          left: mE,
+          right: XE
         }
       },
-      bT = () => {
+      PU = () => {
         const {
-          t: kk
-        } = (0, Yk.D)(), Rk = (() => {
-          const [kk, Rk] = (0, Jk.useState)((() => wk.f.getActivePad()));
-          return (0, GY.e)(wk.d, (() => {
-            Rk(wk.f.getActivePad())
-          })), kk
-        })(), jk = DT((0, Ck.p)()), rk = (0, Jk.useRef)(null), Qk = (0, Jk.useRef)(null), Tk = (0, Jk.useRef)([]), ck = (0, Jk.useRef)(null), yk = (0, Jk.useRef)(null), [Ek, Lk] = (kk => {
-          const [Rk, jk] = (0, Jk.useState)(!1), rk = (0, Jk.useMemo)((() => Rk ? () => {
-            const Rk = (0, Uk.k)("menuBack"),
-              rk = new hw.f;
+          t: EE
+        } = (0, OE.F)(), mE = (() => {
+          const [EE, mE] = (0, gE.useState)((() => lE.d.getActivePad()));
+          return (0, MO.c)(lE.c, (() => {
+            mE(lE.d.getActivePad())
+          })), EE
+        })(), XE = AU((0, cE.p)()), uE = (0, gE.useRef)(null), pE = (0, gE.useRef)(null), UE = (0, gE.useRef)([]), DE = (0, gE.useRef)(null), qE = (0, gE.useRef)(null), [LE, eE] = (EE => {
+          const [mE, XE] = (0, gE.useState)(!1), uE = (0, gE.useMemo)((() => mE ? () => {
+            const mE = (0, CE.g)("menuBack"),
+              uE = new kl.f;
             return {
-              onFrame: (jk, Yk) => {
-                var Qk;
-                const wk = rk.update({
-                  pressed: jk.wasPressed(Rk),
-                  held: jk.isHeld(Rk)
-                }, jk.frame.timestampMs);
-                null === (Qk = kk.current) || void 0 === Qk || Qk.style.setProperty("width", 100 * wk + "%"), wk >= 1 && (Ak.b.consumeButton(Rk), Yk())
+              onFrame: (XE, OE) => {
+                var pE;
+                const lE = uE.update({
+                  pressed: XE.wasPressed(mE),
+                  held: XE.isHeld(mE)
+                }, XE.frame.timestampMs);
+                null === (pE = EE.current) || void 0 === pE || pE.style.setProperty("width", 100 * lE + "%"), lE >= 1 && (IE.e.consumeButton(mE), OE())
               },
               onEnd: () => {
-                jk(!1)
+                XE(!1)
               }
             }
-          } : null), [Rk, kk]);
-          return UT(rk), [Rk, jk]
-        })(Qk);
-        (0, Jk.useEffect)((() => {
-          const kk = kk => {
-            for (const jk of Gk.U) {
-              const Rk = (0, Gk.g)(jk),
-                rk = Tk.current[Rk];
-              if (!rk) continue;
-              const Yk = kk.values[Rk];
-              rk.classList.toggle("Pressed", Yk >= Gk.s), (0, Gk.F)(Rk) && rk.style.setProperty("--trigger-fill", `${Math.round(100*Yk)}%`)
+          } : null), [mE, EE]);
+          return CU(uE), [mE, XE]
+        })(pE);
+        (0, gE.useEffect)((() => {
+          const EE = EE => {
+            for (const XE of ME.T) {
+              const mE = (0, ME.k)(XE),
+                uE = UE.current[mE];
+              if (!uE) continue;
+              const OE = EE.values[mE];
+              uE.classList.toggle("Pressed", OE >= ME.r), (0, ME.F)(mE) && uE.style.setProperty("--trigger-fill", `${Math.round(100*OE)}%`)
             }
-            const Rk = DT((0, Ck.j)());
-            LT(ck.current, kk.leftStick, Rk.left.deadzone, kk.values[(0, Gk.g)("LS")] >= Gk.s), LT(yk.current, kk.rightStick, Rk.right.deadzone, kk.values[(0, Gk.g)("RS")] >= Gk.s)
+            const mE = AU((0, cE.i)());
+            eU(DE.current, EE.leftStick, mE.left.deadzone, EE.values[(0, ME.k)("LS")] >= ME.r), eU(qE.current, EE.rightStick, mE.right.deadzone, EE.values[(0, ME.k)("RS")] >= ME.r)
           };
-          return Rk || kk((0, Gk.q)()), wk.f.onFrame(kk)
-        }), [Rk]), (0, Jk.useEffect)((() => {
-          Rk || Lk(!1)
-        }), [Rk, Lk]), (0, Jk.useEffect)((() => {
-          var kk;
-          Ek && (null === (kk = rk.current) || void 0 === kk || kk.scrollIntoView({
+          return mE || EE((0, ME.p)()), lE.d.onFrame(EE)
+        }), [mE]), (0, gE.useEffect)((() => {
+          mE || eE(!1)
+        }), [mE, eE]), (0, gE.useEffect)((() => {
+          var EE;
+          LE && (null === (EE = uE.current) || void 0 === EE || EE.scrollIntoView({
             block: "nearest"
           }))
-        }), [Ek]);
-        const Dk = hw._.find((kk => kk.value === (null === Rk || void 0 === Rk ? void 0 : Rk.family)));
-        return (0, fk.jsxs)("div", {
-          ref: rk,
-          className: vk()("SettingBox ControllerTester", {
-            Testing: Ek
+        }), [LE]);
+        const AE = kl.cb.find((EE => EE.value === (null === mE || void 0 === mE ? void 0 : mE.family)));
+        return (0, NE.jsxs)("div", {
+          ref: uE,
+          className: xE()("SettingBox ControllerTester", {
+            Testing: LE
           }),
-          children: [(0, fk.jsxs)("div", {
+          children: [(0, NE.jsxs)("div", {
             className: "ControllerTesterHeader",
-            children: [(0, fk.jsxs)("div", {
+            children: [(0, NE.jsxs)("div", {
               className: "ControllerTesterInfo",
-              children: [Rk && (0, fk.jsx)("div", {
-                children: kk("controller:settingsTesterFamily", {
-                  family: Dk ? kk(Dk.labelKey) : Rk.family
+              children: [mE && (0, NE.jsx)("div", {
+                children: EE("controller:settingsTesterFamily", {
+                  family: AE ? EE(AE.labelKey) : mE.family
                 })
-              }), Rk && (0, fk.jsx)("div", {
+              }), mE && (0, NE.jsx)("div", {
                 className: "ControllerTesterPadId",
-                children: Rk.id
-              }), !Rk && (0, fk.jsx)("div", {
-                children: kk("controller:settingsTesterNoPad")
+                children: mE.id
+              }), !mE && (0, NE.jsx)("div", {
+                children: EE("controller:settingsTesterNoPad")
               })]
-            }), (Rk || Ek) && (0, fk.jsx)(Fw.d, {
+            }), (mE || LE) && (0, NE.jsx)(il.f, {
               className: "ControllerTesterToggle",
               onClick: () => {
-                Lk(!Ek)
+                eE(!LE)
               },
-              children: kk(Ek ? "controller:settingsTesterStop" : "controller:settingsTesterStart")
+              children: EE(LE ? "controller:settingsTesterStop" : "controller:settingsTesterStart")
             })]
-          }), Rk && !Ek && (0, fk.jsx)("div", {
+          }), mE && !LE && (0, NE.jsx)("div", {
             className: "ControllerSettingsHint",
-            children: kk("controller:settingsTesterHint")
-          }), Ek && (0, fk.jsxs)("div", {
+            children: EE("controller:settingsTesterHint")
+          }), LE && (0, NE.jsxs)("div", {
             className: "ControllerTesterBanner",
-            children: [(0, fk.jsx)(Pw.e, {
-              text: kk("controller:settingsTesterTesting", {
-                button: Pw.f
+            children: [(0, NE.jsx)(Vl.b, {
+              text: EE("controller:settingsTesterTesting", {
+                button: Vl.f
               }),
-              glyph: (0, Uk.k)("menuBack")
-            }), (0, fk.jsx)("div", {
-              ref: Qk,
+              glyph: (0, CE.g)("menuBack")
+            }), (0, NE.jsx)("div", {
+              ref: pE,
               className: "ControllerTesterExitFill"
             })]
-          }), (0, fk.jsxs)("div", {
+          }), (0, NE.jsxs)("div", {
             className: "ControllerTesterBody",
-            children: [(0, fk.jsx)(GT, {
-              deadzone: jk.left.deadzone,
-              dotRef: ck,
-              labelKey: jk.left.labelKey
-            }), (0, fk.jsx)("div", {
+            children: [(0, NE.jsx)(MU, {
+              deadzone: XE.left.deadzone,
+              dotRef: DE,
+              labelKey: XE.left.labelKey
+            }), (0, NE.jsx)("div", {
               className: "ControllerTesterButtons",
-              children: Gk.U.map((kk => {
-                const jk = (0, Gk.g)(kk);
-                return (0, fk.jsx)(qQ.b, {
+              children: ME.T.map((EE => {
+                const XE = (0, ME.k)(EE);
+                return (0, NE.jsx)(hp.e, {
                   level: 2,
-                  ref: kk => {
-                    Tk.current[jk] = kk
+                  ref: EE => {
+                    UE.current[XE] = EE
                   },
-                  className: (0, Gk.F)(jk) ? "ControllerTesterButton ControllerTesterTrigger" : "ControllerTesterButton",
-                  children: (0, fk.jsx)(dY, {
-                    glyph: kk,
-                    family: null === Rk || void 0 === Rk ? void 0 : Rk.family
+                  className: (0, ME.F)(XE) ? "ControllerTesterButton ControllerTesterTrigger" : "ControllerTesterButton",
+                  children: (0, NE.jsx)(TO, {
+                    glyph: EE,
+                    family: null === mE || void 0 === mE ? void 0 : mE.family
                   })
-                }, kk)
+                }, EE)
               }))
-            }), (0, fk.jsx)(GT, {
-              deadzone: jk.right.deadzone,
-              dotRef: yk,
-              labelKey: jk.right.labelKey
+            }), (0, NE.jsx)(MU, {
+              deadzone: XE.right.deadzone,
+              dotRef: qE,
+              labelKey: XE.right.labelKey
             })]
           })]
         })
       },
-      BT = (0, Jk.memo)((function() {
+      oU = (0, gE.memo)((function() {
         const {
-          t: kk
-        } = (0, Yk.D)(), Rk = (0, Ck.p)(), [jk, rk] = (0, Jk.useState)(!1);
-        return (0, Jk.useEffect)((() => {
-          if (!jk) return;
-          const kk = window.setTimeout((() => {
-            rk(!1)
-          }), hw.lb);
+          t: EE
+        } = (0, OE.F)(), mE = (0, cE.p)(), [XE, uE] = (0, gE.useState)(!1);
+        return (0, gE.useEffect)((() => {
+          if (!XE) return;
+          const EE = window.setTimeout((() => {
+            uE(!1)
+          }), kl.mb);
           return () => {
-            window.clearTimeout(kk)
+            window.clearTimeout(EE)
           }
-        }), [jk]), (0, fk.jsxs)("div", {
+        }), [XE]), (0, NE.jsxs)("div", {
           className: "SettingsMenuRightInner ControllerCategory",
-          children: [(0, fk.jsx)(gw, {
-            text: kk("controller:settingsLook")
-          }), (0, fk.jsx)(Ww, {
+          children: [(0, NE.jsx)(rl, {
+            text: EE("controller:settingsLook")
+          }), (0, NE.jsx)(dl, {
             settingKey: "lookSensitivityX",
-            label: kk("controller:settingsLookSensitivityX"),
-            range: hw.fb,
-            format: hw.H
-          }), (0, fk.jsx)(Ww, {
+            label: EE("controller:settingsLookSensitivityX"),
+            range: kl.gb,
+            format: kl.L
+          }), (0, NE.jsx)(dl, {
             settingKey: "lookSensitivityY",
-            label: kk("controller:settingsLookSensitivityY"),
-            range: hw.fb,
-            format: hw.H
-          }), (0, fk.jsx)(Ww, {
+            label: EE("controller:settingsLookSensitivityY"),
+            range: kl.gb,
+            format: kl.L
+          }), (0, NE.jsx)(dl, {
             settingKey: "aimLookSensitivity",
-            label: kk("controller:settingsAimLookSensitivity"),
-            range: hw.i,
-            format: hw.H
-          }), (0, fk.jsx)(ew, {
-            label: kk("controller:settingsLookCurve"),
-            hint: kk("controller:settingsLookCurveHint"),
-            options: hw.T,
-            value: Rk.lookCurve,
-            onChange: kk => {
-              (0, Ck.m)({
-                lookCurve: kk
+            label: EE("controller:settingsAimLookSensitivity"),
+            range: kl.k,
+            format: kl.L
+          }), (0, NE.jsx)(Zl, {
+            label: EE("controller:settingsLookCurve"),
+            hint: EE("controller:settingsLookCurveHint"),
+            options: kl.Z,
+            value: mE.lookCurve,
+            onChange: EE => {
+              (0, cE.m)({
+                lookCurve: EE
               })
             }
-          }), (0, fk.jsx)(uw.d, {
-            label: kk("controller:settingsInvertLookX"),
-            checked: Rk.invertLookX,
-            onClick: kk => {
-              (0, Ck.m)({
-                invertLookX: kk
+          }), (0, NE.jsx)(nl.d, {
+            label: EE("controller:settingsInvertLookX"),
+            checked: mE.invertLookX,
+            onClick: EE => {
+              (0, cE.m)({
+                invertLookX: EE
               })
             }
-          }), (0, fk.jsx)(uw.d, {
-            label: kk("controller:settingsInvertLookY"),
-            checked: Rk.invertLookY,
-            onClick: kk => {
-              (0, Ck.m)({
-                invertLookY: kk
+          }), (0, NE.jsx)(nl.d, {
+            label: EE("controller:settingsInvertLookY"),
+            checked: mE.invertLookY,
+            onClick: EE => {
+              (0, cE.m)({
+                invertLookY: EE
               })
             }
-          }), (0, fk.jsx)(Ww, {
+          }), (0, NE.jsx)(dl, {
             settingKey: "lookDeadzone",
-            label: kk("controller:settingsLookDeadzone"),
-            range: hw.z,
-            format: hw.E
-          }), (0, fk.jsx)(QT, {}), (0, fk.jsx)(gw, {
-            text: kk("controller:settingsMovement")
-          }), (0, fk.jsx)(Ww, {
+            label: EE("controller:settingsLookDeadzone"),
+            range: kl.B,
+            format: kl.G
+          }), (0, NE.jsx)(pU, {}), (0, NE.jsx)(rl, {
+            text: EE("controller:settingsMovement")
+          }), (0, NE.jsx)(dl, {
             settingKey: "moveDeadzone",
-            label: kk("controller:settingsMoveDeadzone"),
-            range: hw.z,
-            format: hw.E
-          }), (0, fk.jsx)(uw.d, {
-            label: kk("controller:settingsAutoSprint"),
-            checked: Rk.autoSprint,
-            onClick: kk => {
-              (0, Ck.m)({
-                autoSprint: kk
+            label: EE("controller:settingsMoveDeadzone"),
+            range: kl.B,
+            format: kl.G
+          }), (0, NE.jsx)(nl.d, {
+            label: EE("controller:settingsAutoSprint"),
+            checked: mE.autoSprint,
+            onClick: EE => {
+              (0, cE.m)({
+                autoSprint: EE
               })
             },
-            circleInfoText: kk("controller:settingsAutoSprintInfo")
-          }), (0, fk.jsx)(ew, {
-            label: kk("controller:settingsSneak"),
-            options: hw.jb,
-            value: Rk.sneakMode,
-            onChange: kk => {
-              (0, Ck.m)({
-                sneakMode: kk
+            circleInfoText: EE("controller:settingsAutoSprintInfo")
+          }), (0, NE.jsx)(Zl, {
+            label: EE("controller:settingsSneak"),
+            options: kl.jb,
+            value: mE.sneakMode,
+            onChange: EE => {
+              (0, cE.m)({
+                sneakMode: EE
               })
             }
-          }), (0, fk.jsx)(gw, {
-            text: kk("controller:settingsButtons")
-          }), (0, fk.jsx)(ew, {
-            label: kk("controller:settingsPromptFamily"),
-            options: hw._,
-            value: Rk.promptFamily,
-            onChange: kk => {
-              (0, Ck.m)({
-                promptFamily: kk
+          }), (0, NE.jsx)(rl, {
+            text: EE("controller:settingsButtons")
+          }), (0, NE.jsx)(Zl, {
+            label: EE("controller:settingsPromptFamily"),
+            options: kl.cb,
+            value: mE.promptFamily,
+            onChange: EE => {
+              (0, cE.m)({
+                promptFamily: EE
               })
             }
-          }), (0, fk.jsx)(uw.d, {
-            label: kk("controller:settingsHideButtonHints"),
-            checked: Rk.hideButtonHints,
-            onClick: kk => {
-              (0, Ck.m)({
-                hideButtonHints: kk
+          }), (0, NE.jsx)(nl.d, {
+            label: EE("controller:settingsHideButtonHints"),
+            checked: mE.hideButtonHints,
+            onClick: EE => {
+              (0, cE.m)({
+                hideButtonHints: EE
               })
             }
-          }), (0, fk.jsx)(uw.d, {
-            label: kk("controller:settingsVibration"),
-            checked: Rk.vibration,
-            onClick: kk => {
-              (0, Ck.m)({
-                vibration: kk
-              }), kk && YY("preview")
+          }), (0, NE.jsx)(nl.d, {
+            label: EE("controller:settingsVibration"),
+            checked: mE.vibration,
+            onClick: EE => {
+              (0, cE.m)({
+                vibration: EE
+              }), EE && OO("preview")
             }
-          }), (0, fk.jsx)(Ww, {
+          }), (0, NE.jsx)(dl, {
             settingKey: "cursorSpeed",
-            label: kk("controller:settingsCursorSpeed"),
-            range: hw.y,
-            format: hw.H
-          }), (0, fk.jsx)(uw.d, {
-            label: kk("controller:settingsCursorMagnetism"),
-            checked: Rk.cursorMagnetism,
-            onClick: kk => {
-              (0, Ck.m)({
-                cursorMagnetism: kk
+            label: EE("controller:settingsCursorSpeed"),
+            range: kl.y,
+            format: kl.L
+          }), (0, NE.jsx)(nl.d, {
+            label: EE("controller:settingsCursorMagnetism"),
+            checked: mE.cursorMagnetism,
+            onClick: EE => {
+              (0, cE.m)({
+                cursorMagnetism: EE
               })
             }
-          }), (0, fk.jsx)(uw.d, {
-            label: kk("controller:settingsMenuBackToCategories"),
-            checked: Rk.menuBackToCategories,
-            onClick: kk => {
-              (0, Ck.m)({
-                menuBackToCategories: kk
+          }), (0, NE.jsx)(nl.d, {
+            label: EE("controller:settingsMenuBackToCategories"),
+            checked: mE.menuBackToCategories,
+            onClick: EE => {
+              (0, cE.m)({
+                menuBackToCategories: EE
               })
             }
-          }), (0, fk.jsx)(ET, {
-            layoutSetting: (0, fk.jsxs)(fk.Fragment, {
-              children: [Uk.h.map((jk => (0, fk.jsx)(uw.d, {
-                label: kk(hw.R[jk]),
-                checked: (0, Uk.D)(jk, Rk),
-                onClick: kk => {
-                  rk(!(0, Uk.M)(jk, kk))
+          }), (0, NE.jsx)(LU, {
+            layoutSetting: (0, NE.jsxs)(NE.Fragment, {
+              children: [CE.f.map((XE => (0, NE.jsx)(nl.d, {
+                label: EE(kl.T[XE]),
+                checked: (0, CE.u)(XE, mE),
+                onClick: EE => {
+                  uE(!(0, CE.B)(XE, EE))
                 }
-              }, jk))), jk && (0, fk.jsx)("div", {
+              }, XE))), XE && (0, NE.jsx)("div", {
                 className: "PadLayoutRefusedNotice",
                 role: "status",
-                children: kk("controller:settingsLayoutRefusedToast")
+                children: EE("controller:settingsLayoutRefusedToast")
               })]
             })
-          }), (0, fk.jsx)(TT, {}), (0, fk.jsx)(gw, {
-            text: kk("controller:settingsAlternatives")
-          }), (0, fk.jsx)("div", {
+          }), (0, NE.jsx)(UU, {}), (0, NE.jsx)(rl, {
+            text: EE("controller:settingsAlternatives")
+          }), (0, NE.jsx)("div", {
             className: "ControllerSettingsHint",
-            children: kk("controller:settingsAlternativesHint")
-          }), (0, fk.jsx)(ew, {
-            label: kk("controller:settingsMenuNavigation"),
-            hint: kk("controller:settingsMenuNavigationHint"),
-            options: hw.X,
-            value: Rk.menuNavigation,
-            onChange: kk => {
-              (0, Ck.m)({
-                menuNavigation: kk
+            children: EE("controller:settingsAlternativesHint")
+          }), (0, NE.jsx)(Zl, {
+            label: EE("controller:settingsMenuNavigation"),
+            hint: EE("controller:settingsMenuNavigationHint"),
+            options: kl.$,
+            value: mE.menuNavigation,
+            onChange: EE => {
+              (0, cE.m)({
+                menuNavigation: EE
               })
             }
-          }), (0, fk.jsx)(ew, {
-            label: kk("controller:settingsInventoryNavigation"),
-            hint: kk("controller:settingsInventoryNavigationHint"),
-            options: hw.N,
-            value: Rk.inventoryNavigation,
-            onChange: kk => {
-              (0, Ck.m)({
-                inventoryNavigation: kk
+          }), (0, NE.jsx)(Zl, {
+            label: EE("controller:settingsInventoryNavigation"),
+            hint: EE("controller:settingsInventoryNavigationHint"),
+            options: kl.S,
+            value: mE.inventoryNavigation,
+            onChange: EE => {
+              (0, cE.m)({
+                inventoryNavigation: EE
               })
             }
-          }), (0, fk.jsx)(ew, {
-            label: kk("controller:settingsQuickChat"),
-            hint: kk("controller:settingsQuickChatHint"),
-            options: hw.ab,
-            value: Rk.quickChat,
-            onChange: kk => {
-              (0, Ck.m)({
-                quickChat: kk
+          }), (0, NE.jsx)(Zl, {
+            label: EE("controller:settingsQuickChat"),
+            hint: EE("controller:settingsQuickChatHint"),
+            options: kl.eb,
+            value: mE.quickChat,
+            onChange: EE => {
+              (0, cE.m)({
+                quickChat: EE
               })
             }
-          }), (0, fk.jsx)(ew, {
-            label: kk("controller:settingsLeaderboardButton"),
-            hint: kk("controller:settingsLeaderboardButtonHint"),
-            options: hw.S,
-            value: Rk.leaderboardButton,
-            onChange: kk => {
-              (0, Ck.m)({
-                leaderboardButton: kk
+          }), (0, NE.jsx)(Zl, {
+            label: EE("controller:settingsLeaderboardButton"),
+            hint: EE("controller:settingsLeaderboardButtonHint"),
+            options: kl.X,
+            value: mE.leaderboardButton,
+            onChange: EE => {
+              (0, cE.m)({
+                leaderboardButton: EE
               })
             }
-          }), (0, fk.jsx)(gw, {
-            text: kk("controller:settingsTester")
-          }), (0, fk.jsx)(bT, {})]
+          }), (0, NE.jsx)(rl, {
+            text: EE("controller:settingsTester")
+          }), (0, NE.jsx)(PU, {})]
         })
       }));
-    (0, Yk.b)(rk);
-    for (const qT of (0, Qk.m)()) qT.connected ? wk.f.handleConnectionEvent(qT) : wk.f.handleDisconnectionEvent(qT);
-    const IT = () => null !== wk.f.getActivePad(),
-      dT = () => Qj.getState(),
-      lT = () => Qj.isSteppingSlots(),
-      ST = (kk, Rk) => {
-        const jk = Wr.getFocused();
-        Wr.isActive() && jk && kk.contains(jk) && Wr.setFocus(Rk, {
+    (0, OE.c)(uE);
+    for (const HU of (0, pE.o)()) HU.connected ? lE.d.handleConnectionEvent(HU) : lE.d.handleDisconnectionEvent(HU);
+    const JU = () => null !== lE.d.getActivePad(),
+      TU = () => pX.getState(),
+      yU = () => pX.isSteppingSlots(),
+      bU = (EE, mE) => {
+        const XE = du.getFocused();
+        du.isActive() && XE && EE.contains(XE) && du.setFocus(mE, {
           scroll: !1
         })
       }
   },
-  11953: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      c: () => ck,
-      d: () => yk
+  11974: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => DE,
+      i: () => qE
     });
-    var rk = jk(1935),
-      Yk = jk(1929);
-    const Qk = {
+    var uE = XE(1955),
+      OE = XE(1947);
+    const pE = {
         "054c": "playstation",
         "057e": "nintendo"
       },
-      wk = "28de",
-      Tk = new Set(["1205"]),
-      ck = (kk, Rk) => {
-        const jk = (0, rk.d)(kk);
-        if ((null === jk || void 0 === jk ? void 0 : jk.vendor) === wk) return Tk.has(jk.product) ? "steamdeck" : "xbox";
-        if (jk && Qk[jk.vendor]) return Qk[jk.vendor];
-        if ((0, Yk.c)(kk)) return "nintendo";
-        const ck = `${kk} ${null!==Rk&&void 0!==Rk?Rk:""}`.toLowerCase();
-        return /dualsense|dualshock|playstation|sony/.test(ck) ? "playstation" : /nintendo|switch|joy-con|pro controller/.test(ck) ? "nintendo" : /steam deck/.test(ck) ? "steamdeck" : "xbox"
+      lE = "28de",
+      UE = new Set(["1205"]),
+      DE = (EE, mE) => {
+        const XE = (0, uE.b)(EE);
+        if ((null === XE || void 0 === XE ? void 0 : XE.vendor) === lE) return UE.has(XE.product) ? "steamdeck" : "xbox";
+        if (XE && pE[XE.vendor]) return pE[XE.vendor];
+        if ((0, OE.d)(EE)) return "nintendo";
+        const DE = `${EE} ${null!==mE&&void 0!==mE?mE:""}`.toLowerCase();
+        return /dualsense|dualshock|playstation|sony/.test(DE) ? "playstation" : /nintendo|switch|joy-con|pro controller/.test(DE) ? "nintendo" : /steam deck/.test(DE) ? "steamdeck" : "xbox"
       },
-      yk = kk => {
-        var Rk;
-        return (null === (Rk = (0, rk.d)(kk)) || void 0 === Rk ? void 0 : Rk.vendor) === wk
+      qE = EE => {
+        var mE;
+        return (null === (mE = (0, uE.b)(EE)) || void 0 === mE ? void 0 : mE.vendor) === lE
       }
   },
-  12008: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      b: () => yk,
-      e: () => Tk
+  12033: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => qE,
+      h: () => UE
     });
-    var rk = jk(11950);
-    const Yk = ["capture", "keyboard", "wheel", "inventory", "cursor", "focus", "gameplay"],
-      Qk = new Set(["capture", "gameplay"]),
-      wk = ["Up", "Down", "Left", "Right"],
-      Tk = kk => wk.includes(kk),
-      ck = .25;
-    const yk = new class {
+    var uE = XE(11971);
+    const OE = ["capture", "keyboard", "wheel", "inventory", "cursor", "focus", "gameplay"],
+      pE = new Set(["capture", "gameplay"]),
+      lE = ["Up", "Down", "Left", "Right"],
+      UE = EE => lE.includes(EE),
+      DE = .25;
+    const qE = new class {
       constructor() {
-        this.consumers = new Map, this.activeName = null, this.held = new Array(rk.Q).fill(!1), this.previousHeld = new Array(rk.Q).fill(!1), this.consumedButtons = new Array(rk.Q).fill(!1), this.suppressedReleases = new Array(rk.Q).fill(!1), this.wakeOwned = new Array(rk.Q).fill(!1), this.leftStickConsumed = !1, this.rightStickConsumed = !1, this.handOffPending = !1, this.idleResume = null, this.peek = null, this.lastFrame = (0, rk.q)()
+        this.consumers = new Map, this.activeName = null, this.held = new Array(uE.P).fill(!1), this.previousHeld = new Array(uE.P).fill(!1), this.consumedButtons = new Array(uE.P).fill(!1), this.suppressedReleases = new Array(uE.P).fill(!1), this.wakeOwned = new Array(uE.P).fill(!1), this.leftStickConsumed = !1, this.rightStickConsumed = !1, this.handOffPending = !1, this.idleResume = null, this.peek = null, this.lastFrame = (0, uE.p)()
       }
-      register(kk) {
-        return this.consumers.has(kk.name) && console.warn(`Controller consumer "${kk.name}" registered twice; the newer one replaces it.`), this.consumers.set(kk.name, kk), () => {
-          var Rk;
-          this.consumers.get(kk.name) === kk && (this.activeName === kk.name ? (this.deactivateCurrent(), this.activeName = null, this.consumeAllHeld()) : (null === (Rk = this.peek) || void 0 === Rk ? void 0 : Rk.over) === kk.name && (this.peek = null), this.consumers.delete(kk.name))
+      register(EE) {
+        return this.consumers.has(EE.name) && console.warn(`Controller consumer "${EE.name}" registered twice; the newer one replaces it.`), this.consumers.set(EE.name, EE), () => {
+          var mE;
+          this.consumers.get(EE.name) === EE && (this.activeName === EE.name ? (this.deactivateCurrent(), this.activeName = null, this.consumeAllHeld()) : (null === (mE = this.peek) || void 0 === mE ? void 0 : mE.over) === EE.name && (this.peek = null), this.consumers.delete(EE.name))
         }
       }
       getActiveConsumerName() {
         return this.activeName
       }
-      isButtonHeld(kk) {
-        return this.held[(0, rk.g)(kk)]
+      isButtonHeld(EE) {
+        return this.held[(0, uE.k)(EE)]
       }
       getLastFrame() {
         return this.lastFrame
@@ -6212,136 +6477,136 @@ export const modules = {
         this.deactivateCurrent(), this.activeName = null, this.consumeAllHeld()
       }
       reset() {
-        this.deactivateCurrent(), this.activeName = null, this.held = new Array(rk.Q).fill(!1), this.previousHeld = new Array(rk.Q).fill(!1), this.consumedButtons.fill(!1), this.suppressedReleases.fill(!1), this.wakeOwned.fill(!1), this.leftStickConsumed = !1, this.rightStickConsumed = !1, this.handOffPending = !1, this.idleResume = null, this.lastFrame = (0, rk.q)()
+        this.deactivateCurrent(), this.activeName = null, this.held = new Array(uE.P).fill(!1), this.previousHeld = new Array(uE.P).fill(!1), this.consumedButtons.fill(!1), this.suppressedReleases.fill(!1), this.wakeOwned.fill(!1), this.leftStickConsumed = !1, this.rightStickConsumed = !1, this.handOffPending = !1, this.idleResume = null, this.lastFrame = (0, uE.p)()
       }
-      dispatch(kk, Rk) {
-        let jk = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        this.lastFrame = kk, this.previousHeld = this.held, this.held = (0, rk.l)(kk.values, this.previousHeld);
-        for (let Qk = 0; Qk < rk.Q; Qk++) this.suppressedReleases[Qk] = !this.held[Qk] && this.consumedButtons[Qk], this.held[Qk] || (this.consumedButtons[Qk] = !1), this.wakeOwned[Qk] && (this.held[Qk] ? (this.consumedButtons[Qk] = !0, this.wakeOwned[Qk] = !1) : kk.values[Qk] < rk.M && (this.wakeOwned[Qk] = !1));
-        Math.hypot(kk.leftStick.x, kk.leftStick.y) < ck && (this.leftStickConsumed = !1), Math.hypot(kk.rightStick.x, kk.rightStick.y) < ck && (this.rightStickConsumed = !1);
-        const Yk = this.pickActive();
-        if ((null === Yk || void 0 === Yk ? void 0 : Yk.name) !== this.activeName) {
-          var wk, Tk, yk, Uk, Ak, Ck;
-          const kk = this.activeName,
-            Rk = {
+      dispatch(EE, mE) {
+        let XE = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        this.lastFrame = EE, this.previousHeld = this.held, this.held = (0, uE.n)(EE.values, this.previousHeld);
+        for (let pE = 0; pE < uE.P; pE++) this.suppressedReleases[pE] = !this.held[pE] && this.consumedButtons[pE], this.held[pE] || (this.consumedButtons[pE] = !1), this.wakeOwned[pE] && (this.held[pE] ? (this.consumedButtons[pE] = !0, this.wakeOwned[pE] = !1) : EE.values[pE] < uE.L && (this.wakeOwned[pE] = !1));
+        Math.hypot(EE.leftStick.x, EE.leftStick.y) < DE && (this.leftStickConsumed = !1), Math.hypot(EE.rightStick.x, EE.rightStick.y) < DE && (this.rightStickConsumed = !1);
+        const OE = this.pickActive();
+        if ((null === OE || void 0 === OE ? void 0 : OE.name) !== this.activeName) {
+          var lE, UE, qE, CE, IE, cE;
+          const EE = this.activeName,
+            mE = {
               left: !this.leftStickConsumed,
               right: !this.rightStickConsumed
             },
-            jk = null !== (wk = null === Yk || void 0 === Yk || null === (Tk = Yk.peek) || void 0 === Tk ? void 0 : Tk.call(Yk)) && void 0 !== wk ? wk : null,
-            Qk = null === kk && !!jk && !(null === (yk = this.consumers.get(jk.over)) || void 0 === yk || !yk.onPeekFrame),
-            ck = jk && (jk.over === kk || Qk) ? jk : null,
-            Ek = null !== this.peek && this.peek.over === (null === Yk || void 0 === Yk ? void 0 : Yk.name) ? this.peek : null;
-          this.deactivateCurrent(null !== ck, null !== Ek), this.activeName = null !== (Uk = null === Yk || void 0 === Yk ? void 0 : Yk.name) && void 0 !== Uk ? Uk : null, null === kk || this.handOffPending || this.consumeAllHeld();
-          const Gk = null === (Ak = null !== ck && void 0 !== ck ? ck : Ek) || void 0 === Ak ? void 0 : Ak.stick;
-          "left" === Gk && Rk.left ? this.leftStickConsumed = !1 : "right" === Gk && Rk.right && (this.rightStickConsumed = !1), this.peek = ck, Yk || null === kk ? Yk && (null === (Ck = this.idleResume) || void 0 === Ck ? void 0 : Ck.name) === Yk.name && (this.idleResume.left && (this.leftStickConsumed = !1), this.idleResume.right && (this.rightStickConsumed = !1)) : this.idleResume = {
-            name: kk,
-            left: Rk.left && this.leftStickConsumed,
-            right: Rk.right && this.rightStickConsumed
-          }, Yk && (this.idleResume = null);
-          for (let Yk = 0; Yk < rk.Q; Yk++) this.previousHeld[Yk] && !this.held[Yk] && (this.suppressedReleases[Yk] = !0)
+            XE = null !== (lE = null === OE || void 0 === OE || null === (UE = OE.peek) || void 0 === UE ? void 0 : UE.call(OE)) && void 0 !== lE ? lE : null,
+            pE = null === EE && !!XE && !(null === (qE = this.consumers.get(XE.over)) || void 0 === qE || !qE.onPeekFrame),
+            DE = XE && (XE.over === EE || pE) ? XE : null,
+            LE = null !== this.peek && this.peek.over === (null === OE || void 0 === OE ? void 0 : OE.name) ? this.peek : null;
+          this.deactivateCurrent(null !== DE, null !== LE), this.activeName = null !== (CE = null === OE || void 0 === OE ? void 0 : OE.name) && void 0 !== CE ? CE : null, null === EE || this.handOffPending || this.consumeAllHeld();
+          const ME = null === (IE = null !== DE && void 0 !== DE ? DE : LE) || void 0 === IE ? void 0 : IE.stick;
+          "left" === ME && mE.left ? this.leftStickConsumed = !1 : "right" === ME && mE.right && (this.rightStickConsumed = !1), this.peek = DE, OE || null === EE ? OE && (null === (cE = this.idleResume) || void 0 === cE ? void 0 : cE.name) === OE.name && (this.idleResume.left && (this.leftStickConsumed = !1), this.idleResume.right && (this.rightStickConsumed = !1)) : this.idleResume = {
+            name: EE,
+            left: mE.left && this.leftStickConsumed,
+            right: mE.right && this.rightStickConsumed
+          }, OE && (this.idleResume = null);
+          for (let OE = 0; OE < uE.P; OE++) this.previousHeld[OE] && !this.held[OE] && (this.suppressedReleases[OE] = !0)
         }
-        var Ek, Gk;
-        (this.handOffPending = !1, Yk) && (jk && !Qk.has(Yk.name) && this.consumeWakePress(Yk), Yk.onFrame(this.buildInput(kk, Rk, jk)), this.peek && (null === (Ek = this.consumers.get(this.peek.over)) || void 0 === Ek || null === (Gk = Ek.onPeekFrame) || void 0 === Gk || Gk.call(Ek, this.buildInput(kk, Rk, !1, this.peek.stick))))
+        var LE, ME;
+        (this.handOffPending = !1, OE) && (XE && !pE.has(OE.name) && this.consumeWakePress(OE), OE.onFrame(this.buildInput(EE, mE, XE)), this.peek && (null === (LE = this.consumers.get(this.peek.over)) || void 0 === LE || null === (ME = LE.onPeekFrame) || void 0 === ME || ME.call(LE, this.buildInput(EE, mE, !1, this.peek.stick))))
       }
-      consumeWakePress(kk) {
-        for (let Yk = 0; Yk < rk.Q; Yk++) {
-          var Rk, jk;
-          const Qk = rk.U[Yk];
-          (null !== (Rk = null === (jk = kk.wakePressActs) || void 0 === jk ? void 0 : jk.call(kk, Qk)) && void 0 !== Rk ? Rk : wk.includes(Qk)) || (this.held[Yk] ? this.consumedButtons[Yk] = !0 : this.lastFrame.values[Yk] >= rk.L && (this.wakeOwned[Yk] = !0))
+      consumeWakePress(EE) {
+        for (let OE = 0; OE < uE.P; OE++) {
+          var mE, XE;
+          const pE = uE.T[OE];
+          (null !== (mE = null === (XE = EE.wakePressActs) || void 0 === XE ? void 0 : XE.call(EE, pE)) && void 0 !== mE ? mE : lE.includes(pE)) || (this.held[OE] ? this.consumedButtons[OE] = !0 : this.lastFrame.values[OE] >= uE.K && (this.wakeOwned[OE] = !0))
         }
       }
       pickActive() {
-        for (const kk of Yk) {
-          const Rk = this.consumers.get(kk);
-          if (Rk && Rk.isActive()) return Rk
+        for (const EE of OE) {
+          const mE = this.consumers.get(EE);
+          if (mE && mE.isActive()) return mE
         }
         return null
       }
       deactivateCurrent() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          Rk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        var jk, rk, Yk, Qk;
-        this.activeName && (null === (jk = this.consumers.get(this.activeName)) || void 0 === jk || null === (rk = jk.onDeactivate) || void 0 === rk || rk.call(jk, kk));
-        this.peek && !Rk && (null === (Yk = this.consumers.get(this.peek.over)) || void 0 === Yk || null === (Qk = Yk.onDeactivate) || void 0 === Qk || Qk.call(Yk, !1));
+        let EE = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          mE = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        var XE, uE, OE, pE;
+        this.activeName && (null === (XE = this.consumers.get(this.activeName)) || void 0 === XE || null === (uE = XE.onDeactivate) || void 0 === uE || uE.call(XE, EE));
+        this.peek && !mE && (null === (OE = this.consumers.get(this.peek.over)) || void 0 === OE || null === (pE = OE.onDeactivate) || void 0 === pE || pE.call(OE, !1));
         this.peek = null
       }
       consumeAllHeld() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
         this.idleResume = null;
-        for (let Yk = 0; Yk < rk.Q; Yk++) this.held[Yk] && (this.consumedButtons[Yk] = !0);
+        for (let OE = 0; OE < uE.P; OE++) this.held[OE] && (this.consumedButtons[OE] = !0);
         const {
-          leftStick: Rk,
-          rightStick: jk
+          leftStick: mE,
+          rightStick: XE
         } = this.lastFrame;
-        this.leftStickConsumed = "left" !== kk && (this.leftStickConsumed || Math.hypot(Rk.x, Rk.y) >= ck), this.rightStickConsumed = "right" !== kk && (this.rightStickConsumed || Math.hypot(jk.x, jk.y) >= ck)
+        this.leftStickConsumed = "left" !== EE && (this.leftStickConsumed || Math.hypot(mE.x, mE.y) >= DE), this.rightStickConsumed = "right" !== EE && (this.rightStickConsumed || Math.hypot(XE.x, XE.y) >= DE)
       }
       handOffHeldInput() {
         this.handOffPending = !0
       }
-      consumeButton(kk) {
-        const Rk = (0, rk.g)(kk);
-        this.held[Rk] && (this.consumedButtons[Rk] = !0)
+      consumeButton(EE) {
+        const mE = (0, uE.k)(EE);
+        this.held[mE] && (this.consumedButtons[mE] = !0)
       }
-      buildInput(kk, Rk, jk, Yk) {
-        const Qk = this.held,
-          wk = this.previousHeld,
-          Tk = Yk ? new Array(rk.Q).fill(!0) : [...this.consumedButtons],
-          ck = Yk ? Tk : [...this.suppressedReleases],
-          yk = !this.leftStickConsumed && (!Yk || "left" === Yk),
-          Uk = !this.rightStickConsumed && (!Yk || "right" === Yk);
+      buildInput(EE, mE, XE, OE) {
+        const pE = this.held,
+          lE = this.previousHeld,
+          UE = OE ? new Array(uE.P).fill(!0) : [...this.consumedButtons],
+          DE = OE ? UE : [...this.suppressedReleases],
+          qE = !this.leftStickConsumed && (!OE || "left" === OE),
+          CE = !this.rightStickConsumed && (!OE || "right" === OE);
         return {
-          frame: kk,
-          dtMs: Rk,
-          isHeld: kk => {
-            const Rk = (0, rk.g)(kk);
-            return Qk[Rk] && !Tk[Rk]
+          frame: EE,
+          dtMs: mE,
+          isHeld: EE => {
+            const mE = (0, uE.k)(EE);
+            return pE[mE] && !UE[mE]
           },
-          wasPressed: kk => {
-            const Rk = (0, rk.g)(kk);
-            return Qk[Rk] && !wk[Rk] && !Tk[Rk]
+          wasPressed: EE => {
+            const mE = (0, uE.k)(EE);
+            return pE[mE] && !lE[mE] && !UE[mE]
           },
-          wasReleased: kk => {
-            const Rk = (0, rk.g)(kk);
-            return !Qk[Rk] && wk[Rk] && !ck[Rk]
+          wasReleased: EE => {
+            const mE = (0, uE.k)(EE);
+            return !pE[mE] && lE[mE] && !DE[mE]
           },
-          value: Rk => {
-            const jk = (0, rk.g)(Rk);
-            return Tk[jk] ? 0 : kk.values[jk]
+          value: mE => {
+            const XE = (0, uE.k)(mE);
+            return UE[XE] ? 0 : EE.values[XE]
           },
-          leftStick: yk ? kk.leftStick : {
+          leftStick: qE ? EE.leftStick : {
             x: 0,
             y: 0
           },
-          rightStick: Uk ? kk.rightStick : {
+          rightStick: CE ? EE.rightStick : {
             x: 0,
             y: 0
           },
-          wokeDevice: jk
+          wokeDevice: XE
         }
       }
     }
   },
-  11989: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      e: () => Ck.e,
-      h: () => Ck.h,
-      j: () => pk,
-      l: () => zk,
-      m: () => Fk,
-      p: () => Hk
+  12011: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => cE.d,
+      f: () => cE.e,
+      i: () => QE,
+      k: () => SE,
+      m: () => iE,
+      p: () => sE
     });
-    var rk = jk(76),
-      Yk = jk(1094),
-      Qk = jk(29),
-      wk = jk(1963),
-      Tk = jk(39),
-      ck = jk(11991),
-      yk = jk(11950),
-      Uk = jk(11985),
-      Ak = jk(11946),
-      Ck = jk(2602),
-      Ek = jk(11994);
-    const Gk = {
+    var uE = XE(86),
+      OE = XE(1109),
+      pE = XE(33),
+      lE = XE(1979),
+      UE = XE(51),
+      DE = XE(12013),
+      qE = XE(11971),
+      CE = XE(12004),
+      IE = XE(11968),
+      cE = XE(2628),
+      LE = XE(12021);
+    const ME = {
         lookSensitivityX: 100,
         lookSensitivityY: 100,
         aimLookSensitivity: 100,
@@ -6375,46 +6640,46 @@ export const modules = {
         emoteButton: "tapHold",
         bindings: {}
       },
-      Lk = "controllerSettings",
-      Dk = ["bindings", "promptFamily", "hideButtonHints", "swapSticks", "swapConfirmBack", "leaderboardButton"],
-      bk = ["auto", ...ck.b],
-      Bk = kk => Rk => "number" === typeof Rk && Number.isFinite(Rk) ? (0, Ek.x)(Rk, kk) : void 0,
-      Ik = kk => "boolean" === typeof kk ? kk : void 0,
-      dk = kk => Rk => (0, Yk.g)(kk, Rk) ? Rk : void 0,
-      lk = {
-        lookSensitivityX: Bk(Ek.fb),
-        lookSensitivityY: Bk(Ek.fb),
-        aimLookSensitivity: Bk(Ek.i),
-        invertLookX: Ik,
-        invertLookY: Ik,
-        lookCurve: dk(yk.J),
-        lookDeadzone: Bk(Ek.z),
-        moveDeadzone: Bk(Ek.z),
-        swapSticks: Ik,
-        autoSprint: Ik,
-        sneakMode: dk(["toggle", "hold"]),
-        tapHoldTime: dk(["short", "medium", "long"]),
-        attackMode: dk(["hold", "toggle"]),
-        promptFamily: dk(bk),
-        hideButtonHints: Ik,
-        vibration: Ik,
-        cursorSpeed: Bk(Ek.y),
-        cursorMagnetism: Ik,
-        buttonRepeat: dk(yk.j),
-        largePointer: Ik,
-        menuBackToCategories: Ik,
-        swapConfirmBack: Ik,
-        menuNavigation: dk(["hybrid", "focus", "cursor"]),
-        inventoryNavigation: dk(["hybrid", "slot", "cursor"]),
-        quickChat: dk(["wheel", "off"]),
-        leaderboardButton: dk(["shop", "leaderboard"]),
-        gyroAiming: Ik,
-        gyroSensitivity: Bk(Ek.J),
-        gyroActivation: dk(["always", "aiming", "button"]),
-        gyroButton: dk(yk.U),
-        emoteButton: dk(["tapHold", "wheel"])
+      eE = "controllerSettings",
+      AE = ["bindings", "promptFamily", "hideButtonHints", "swapSticks", "swapConfirmBack", "leaderboardButton"],
+      PE = ["auto", ...DE.d],
+      oE = EE => mE => "number" === typeof mE && Number.isFinite(mE) ? (0, LE.u)(mE, EE) : void 0,
+      JE = EE => "boolean" === typeof EE ? EE : void 0,
+      TE = EE => mE => (0, OE.i)(EE, mE) ? mE : void 0,
+      yE = {
+        lookSensitivityX: oE(LE.gb),
+        lookSensitivityY: oE(LE.gb),
+        aimLookSensitivity: oE(LE.k),
+        invertLookX: JE,
+        invertLookY: JE,
+        lookCurve: TE(qE.G),
+        lookDeadzone: oE(LE.B),
+        moveDeadzone: oE(LE.B),
+        swapSticks: JE,
+        autoSprint: JE,
+        sneakMode: TE(["toggle", "hold"]),
+        tapHoldTime: TE(["short", "medium", "long"]),
+        attackMode: TE(["hold", "toggle"]),
+        promptFamily: TE(PE),
+        hideButtonHints: JE,
+        vibration: JE,
+        cursorSpeed: oE(LE.y),
+        cursorMagnetism: JE,
+        buttonRepeat: TE(qE.l),
+        largePointer: JE,
+        menuBackToCategories: JE,
+        swapConfirmBack: JE,
+        menuNavigation: TE(["hybrid", "focus", "cursor"]),
+        inventoryNavigation: TE(["hybrid", "slot", "cursor"]),
+        quickChat: TE(["wheel", "off"]),
+        leaderboardButton: TE(["shop", "leaderboard"]),
+        gyroAiming: JE,
+        gyroSensitivity: oE(LE.P),
+        gyroActivation: TE(["always", "aiming", "button"]),
+        gyroButton: TE(qE.T),
+        emoteButton: TE(["tapHold", "wheel"])
       },
-      Sk = [{
+      bE = [{
         param: "padMenuNav",
         key: "menuNavigation"
       }, {
@@ -6433,126 +6698,126 @@ export const modules = {
         param: "padLeaderboardButton",
         key: "leaderboardButton"
       }],
-      qk = kk => {
-        const Rk = {};
-        if ("object" !== typeof kk || null === kk) return Rk;
-        for (const [jk, rk] of Object.entries(kk)) Object.prototype.hasOwnProperty.call(Uk.f, jk) && (0, Yk.g)(yk.U, rk) && (Rk[jk] = rk);
-        return Rk
+      HE = EE => {
+        const mE = {};
+        if ("object" !== typeof EE || null === EE) return mE;
+        for (const [XE, uE] of Object.entries(EE)) Object.prototype.hasOwnProperty.call(CE.g, XE) && (0, OE.i)(qE.T, uE) && (mE[XE] = uE);
+        return mE
       },
-      nk = kk => {
-        const Rk = {};
-        for (const jk of Object.keys(Gk))("bindings" === jk ? Object.keys(kk.bindings).length > 0 : kk[jk] !== Gk[jk]) && (Rk[jk] = kk[jk]);
-        0 !== Object.keys(Rk).length ? Tk.k.setItem(Lk, Rk) : Tk.k.removeItem(Lk)
+      hE = EE => {
+        const mE = {};
+        for (const XE of Object.keys(ME))("bindings" === XE ? Object.keys(EE.bindings).length > 0 : EE[XE] !== ME[XE]) && (mE[XE] = EE[XE]);
+        0 !== Object.keys(mE).length ? UE.f.setItem(eE, mE) : UE.f.removeItem(eE)
       };
-    let Kk = (() => {
-        const kk = Tk.k.getItem(Lk),
-          Rk = (kk => {
-            const Rk = "object" === typeof kk && null !== kk ? kk : {},
-              jk = {
-                ...Gk,
-                bindings: qk(Rk.bindings)
+    let jE = (() => {
+        const EE = UE.f.getItem(eE),
+          mE = (EE => {
+            const mE = "object" === typeof EE && null !== EE ? EE : {},
+              XE = {
+                ...ME,
+                bindings: HE(mE.bindings)
               };
-            for (const Yk of Object.keys(lk)) {
-              const kk = lk[Yk](Rk[Yk]);
-              void 0 !== kk && (jk[Yk] = kk)
+            for (const OE of Object.keys(yE)) {
+              const EE = yE[OE](mE[OE]);
+              void 0 !== EE && (XE[OE] = EE)
             }
-            const rk = Object.keys(Rk).filter((kk => !!Object.prototype.hasOwnProperty.call(Gk, kk) && ("bindings" === kk ? "object" !== typeof Rk.bindings || null === Rk.bindings || Object.keys(Rk.bindings).length !== Object.keys(jk.bindings).length : jk[kk] !== Rk[kk])));
-            return rk.length > 0 && console.warn(`Stored controller settings had invalid values, replaced with defaults: ${rk.join(", ")}`), jk
-          })(kk);
-        return null !== kk && void 0 !== kk && nk(Rk), Rk
+            const uE = Object.keys(mE).filter((EE => !!Object.prototype.hasOwnProperty.call(ME, EE) && ("bindings" === EE ? "object" !== typeof mE.bindings || null === mE.bindings || Object.keys(mE.bindings).length !== Object.keys(XE.bindings).length : XE[EE] !== mE[EE])));
+            return uE.length > 0 && console.warn(`Stored controller settings had invalid values, replaced with defaults: ${uE.join(", ")}`), XE
+          })(EE);
+        return null !== EE && void 0 !== EE && hE(mE), mE
       })(),
-      ak = {
-        ...Kk,
+      zE = {
+        ...jE,
         ...(() => {
           if ("undefined" === typeof window) return {};
-          const kk = {},
-            Rk = new URLSearchParams(window.location.search);
+          const EE = {},
+            mE = new URLSearchParams(window.location.search);
           for (const {
-              param: jk,
-              key: rk
+              param: XE,
+              key: uE
             }
-            of Sk) {
-            const Yk = lk[rk](Rk.get(jk));
-            void 0 !== Yk && (kk[rk] = Yk)
+            of bE) {
+            const OE = yE[uE](mE.get(XE));
+            void 0 !== OE && (EE[uE] = OE)
           }
-          return kk
+          return EE
         })()
       };
-    const pk = () => ak,
-      zk = () => {
-        var kk, Rk;
-        const jk = pk().promptFamily;
-        return "auto" !== jk ? jk : null !== (kk = null === (Rk = Ak.f.getActivePad()) || void 0 === Rk ? void 0 : Rk.family) && void 0 !== kk ? kk : "xbox"
+    const QE = () => zE,
+      SE = () => {
+        var EE, mE;
+        const XE = QE().promptFamily;
+        return "auto" !== XE ? XE : null !== (EE = null === (mE = IE.d.getActivePad()) || void 0 === mE ? void 0 : mE.family) && void 0 !== EE ? EE : "xbox"
       },
-      Fk = kk => {
-        const Rk = ak;
-        Kk = {
-          ...Kk,
-          ...kk
-        }, nk(Kk), ak = {
-          ...ak,
-          ...kk
-        }, (kk => {
-          Qk.l.EA(Ck.h, ak), Dk.some((Rk => kk[Rk] !== ak[Rk])) && Qk.l.EA(Ck.e, ak)
-        })(Rk)
+      iE = EE => {
+        const mE = zE;
+        jE = {
+          ...jE,
+          ...EE
+        }, hE(jE), zE = {
+          ...zE,
+          ...EE
+        }, (EE => {
+          pE.n.DI(cE.e, zE), AE.some((mE => EE[mE] !== zE[mE])) && pE.n.DI(cE.d, zE)
+        })(mE)
       },
-      Hk = () => {
-        const [kk, Rk] = (0, rk.useState)(ak);
-        return (0, wk.e)(Ck.h, Rk), kk
+      sE = () => {
+        const [EE, mE] = (0, uE.useState)(zE);
+        return (0, lE.c)(cE.e, mE), EE
       }
   },
-  12496: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      d: () => Yk
+  12463: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => OE
     });
-    const rk = new Set(["Alt", "AltGraph", "Meta", "OS", "AudioVolumeUp", "AudioVolumeDown", "AudioVolumeMute", "MediaPlayPause", "MediaPlay", "MediaPause", "MediaStop", "MediaTrackNext", "MediaTrackPrevious", "BrowserBack", "BrowserForward", "BrowserHome", "GoBack", "LaunchApplication1", "LaunchApplication2", "LaunchMail", "PrintScreen", "Unidentified"]),
-      Yk = kk => rk.has(kk)
+    const uE = new Set(["Alt", "AltGraph", "Meta", "OS", "AudioVolumeUp", "AudioVolumeDown", "AudioVolumeMute", "MediaPlayPause", "MediaPlay", "MediaPause", "MediaStop", "MediaTrackNext", "MediaTrackPrevious", "BrowserBack", "BrowserForward", "BrowserHome", "GoBack", "LaunchApplication1", "LaunchApplication2", "LaunchMail", "PrintScreen", "Unidentified"]),
+      OE = EE => uE.has(EE)
   },
-  11946: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      d: () => Ak.b,
-      f: () => Lk
+  11968: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => IE.b,
+      d: () => eE
     });
-    var rk = jk(11950),
-      Yk = jk(11953),
-      Qk = jk(11958),
-      wk = jk(11967),
-      Tk = jk(1916),
-      ck = jk(1943),
-      yk = jk(1929),
-      Uk = jk(11973),
-      Ak = jk(2602);
-    const Ck = Qk.i.max,
-      Ek = kk => {
-        const Rk = new Array(rk.Q).fill(0);
-        for (let jk = 0; jk < rk.Q && jk < kk.buttons.length; jk++) {
-          const Yk = kk.buttons[jk];
-          Rk[jk] = Yk.pressed && !(0, rk.F)(jk) ? Math.max(Yk.value, rk.s) : Yk.value
+    var uE = XE(11971),
+      OE = XE(11974),
+      pE = XE(11977),
+      lE = XE(11983),
+      UE = XE(1937),
+      DE = XE(1962),
+      qE = XE(1947),
+      CE = XE(11988),
+      IE = XE(2628);
+    const cE = pE.h.max,
+      LE = EE => {
+        const mE = new Array(uE.P).fill(0);
+        for (let XE = 0; XE < uE.P && XE < EE.buttons.length; XE++) {
+          const OE = EE.buttons[XE];
+          mE[XE] = OE.pressed && !(0, uE.F)(XE) ? Math.max(OE.value, uE.r) : OE.value
         }
-        return Rk
+        return mE
       },
-      Gk = (kk, Rk) => {
-        var jk, rk;
+      ME = (EE, mE) => {
+        var XE, uE;
         return {
-          x: null !== (jk = kk.axes[Rk]) && void 0 !== jk ? jk : 0,
-          y: null !== (rk = kk.axes[Rk + 1]) && void 0 !== rk ? rk : 0
+          x: null !== (XE = EE.axes[mE]) && void 0 !== XE ? XE : 0,
+          y: null !== (uE = EE.axes[mE + 1]) && void 0 !== uE ? uE : 0
         }
       };
-    const Lk = new class {
-      constructor(kk, Rk) {
-        let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : wk.d;
-        this.readGamepads = kk, this.requireTrustedPads = Rk, this.nativeReader = jk, this.running = !1, this.listening = !1, this.rafId = 0, this.lastTimestampMs = 0, this.activeInfo = null, this.slots = [], this.trustedIndices = new Set, this.warnedNonStandardIds = new Set, this.androidChromium = (0, Tk.e)(), this.loggedReadError = !1, this.frameListeners = new Set, this.connectionListeners = new Set, this.anyPadConnected = !1, this.connectedListeners = new Set, this.handleConnectionEvent = kk => {
-          kk.isTrusted && this.trustedIndices.add(kk.gamepad.index), this.wake()
-        }, this.handleDisconnectionEvent = kk => {
-          this.trustedIndices.delete(kk.gamepad.index)
-        }, this.vA = kk => {
+    const eE = new class {
+      constructor(EE, mE) {
+        let XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : lE.c;
+        this.readGamepads = EE, this.requireTrustedPads = mE, this.nativeReader = XE, this.running = !1, this.listening = !1, this.rafId = 0, this.lastTimestampMs = 0, this.activeInfo = null, this.slots = [], this.trustedIndices = new Set, this.warnedNonStandardIds = new Set, this.androidChromium = (0, UE.f)(), this.loggedReadError = !1, this.frameListeners = new Set, this.connectionListeners = new Set, this.anyPadConnected = !1, this.connectedListeners = new Set, this.handleConnectionEvent = EE => {
+          EE.isTrusted && this.trustedIndices.add(EE.gamepad.index), this.wake()
+        }, this.handleDisconnectionEvent = EE => {
+          this.trustedIndices.delete(EE.gamepad.index)
+        }, this.KI = EE => {
           if (this.rafId = 0, !this.running) return;
-          const Rk = 0 === this.lastTimestampMs ? 16 : Math.min(100, kk - this.lastTimestampMs);
-          this.lastTimestampMs = kk;
+          const mE = 0 === this.lastTimestampMs ? 16 : Math.min(100, EE - this.lastTimestampMs);
+          this.lastTimestampMs = EE;
           try {
-            this.poll(kk, Rk)
+            this.poll(EE, mE)
           } finally {
-            this.anyPadConnected && (this.rafId = requestAnimationFrame(this.vA))
+            this.anyPadConnected && (this.rafId = requestAnimationFrame(this.KI))
           }
         }
       }
@@ -6565,14 +6830,14 @@ export const modules = {
       listenForConnections() {
         this.listening || "undefined" === typeof window || (this.listening = !0, window.addEventListener("gamepadconnected", this.handleConnectionEvent), window.addEventListener("gamepaddisconnected", this.handleDisconnectionEvent))
       }
-      onFrame(kk) {
-        return this.frameListeners.add(kk), () => {
-          this.frameListeners.delete(kk)
+      onFrame(EE) {
+        return this.frameListeners.add(EE), () => {
+          this.frameListeners.delete(EE)
         }
       }
-      onActivePadChanged(kk) {
-        return this.connectionListeners.add(kk), () => {
-          this.connectionListeners.delete(kk)
+      onActivePadChanged(EE) {
+        return this.connectionListeners.add(EE), () => {
+          this.connectionListeners.delete(EE)
         }
       }
       getActivePad() {
@@ -6581,131 +6846,131 @@ export const modules = {
       hasConnectedPad() {
         return this.anyPadConnected
       }
-      onConnectedPadsChanged(kk) {
-        return this.connectedListeners.add(kk), () => {
-          this.connectedListeners.delete(kk)
+      onConnectedPadsChanged(EE) {
+        return this.connectedListeners.add(EE), () => {
+          this.connectedListeners.delete(EE)
         }
       }
       getActiveGamepad() {
         if (!this.activeInfo) return null;
-        const kk = this.readPads()[this.activeInfo.index],
-          Rk = kk ? this.readPad(kk) : null;
-        return Rk && Rk.id === this.activeInfo.id ? kk : null
+        const EE = this.readPads()[this.activeInfo.index],
+          mE = EE ? this.readPad(EE) : null;
+        return mE && mE.id === this.activeInfo.id ? EE : null
       }
-      poll(kk, Rk) {
-        var jk, Yk;
-        const wk = this.readPads();
-        let Tk = null,
-          ck = !1;
-        const yk = [],
-          Uk = Math.max(wk.length, this.slots.length);
-        for (let Ik = 0; Ik < Uk; Ik++) {
-          var Ak;
-          const Rk = Ik < wk.length ? wk[Ik] : null,
-            jk = Rk ? this.readPad(Rk) : null;
-          if (!jk || !jk.connected || !this.isUsable(jk)) {
-            this.slots[Ik] = null;
+      poll(EE, mE) {
+        var XE, OE;
+        const lE = this.readPads();
+        let UE = null,
+          DE = !1;
+        const qE = [],
+          CE = Math.max(lE.length, this.slots.length);
+        for (let JE = 0; JE < CE; JE++) {
+          var IE;
+          const mE = JE < lE.length ? lE[JE] : null,
+            XE = mE ? this.readPad(mE) : null;
+          if (!XE || !XE.connected || !this.isUsable(XE)) {
+            this.slots[JE] = null;
             continue
           }
-          let Yk = this.slots[Ik];
-          Yk && Yk.id === jk.id || (Yk = {
-            id: jk.id,
+          let OE = this.slots[JE];
+          OE && OE.id === XE.id || (OE = {
+            id: XE.id,
             held: [],
             leftSettled: !1,
             rightSettled: !1,
             leftInBandMs: null,
             rightInBandMs: null,
             lastPollMs: null,
-            leftRest: new Qk.e,
-            rightRest: new Qk.e
-          }, this.slots[Ik] = Yk);
-          const Uk = Gk(jk, 0),
-            Lk = Gk(jk, 2),
-            Dk = "standard" === jk.mapping ? 0 : Qk.l,
-            bk = null === Yk.lastPollMs ? 0 : Math.min(Math.max(0, kk - Yk.lastPollMs), Qk.j);
-          Yk.lastPollMs = kk, Yk.leftInBandMs = Math.hypot(Uk.x, Uk.y) < Ck ? null === Yk.leftInBandMs ? 0 : Yk.leftInBandMs + bk : null, Yk.rightInBandMs = Math.hypot(Lk.x, Lk.y) < Ck ? null === Yk.rightInBandMs ? 0 : Yk.rightInBandMs + bk : null, !Yk.leftSettled && null !== Yk.leftInBandMs && Yk.leftInBandMs >= Dk && (Yk.leftSettled = !0), !Yk.rightSettled && null !== Yk.rightInBandMs && Yk.rightInBandMs >= Dk && (Yk.rightSettled = !0), Yk.leftRest.observe(Uk, kk), Yk.rightRest.observe(Lk, kk);
-          const Bk = Ek(jk),
-            dk = (0, rk.l)(Bk, Yk.held),
-            lk = Yk.held,
-            Sk = dk.map(((kk, Rk) => kk && !lk[Rk]));
-          Yk.held = dk;
-          const qk = {
-            pad: jk,
-            slot: Yk,
-            values: Bk
+            leftRest: new pE.d,
+            rightRest: new pE.d
+          }, this.slots[JE] = OE);
+          const CE = ME(XE, 0),
+            eE = ME(XE, 2),
+            AE = "standard" === XE.mapping ? 0 : pE.n,
+            PE = null === OE.lastPollMs ? 0 : Math.min(Math.max(0, EE - OE.lastPollMs), pE.l);
+          OE.lastPollMs = EE, OE.leftInBandMs = Math.hypot(CE.x, CE.y) < cE ? null === OE.leftInBandMs ? 0 : OE.leftInBandMs + PE : null, OE.rightInBandMs = Math.hypot(eE.x, eE.y) < cE ? null === OE.rightInBandMs ? 0 : OE.rightInBandMs + PE : null, !OE.leftSettled && null !== OE.leftInBandMs && OE.leftInBandMs >= AE && (OE.leftSettled = !0), !OE.rightSettled && null !== OE.rightInBandMs && OE.rightInBandMs >= AE && (OE.rightSettled = !0), OE.leftRest.observe(CE, EE), OE.rightRest.observe(eE, EE);
+          const oE = LE(XE),
+            TE = (0, uE.n)(oE, OE.held),
+            yE = OE.held,
+            bE = TE.map(((EE, mE) => EE && !yE[mE]));
+          OE.held = TE;
+          const HE = {
+            pad: XE,
+            slot: OE,
+            values: oE
           };
-          Ik === (null === (Ak = this.activeInfo) || void 0 === Ak ? void 0 : Ak.index) && jk.id === this.activeInfo.id ? (Tk = qk, ck = Sk.includes(!0)) : Sk.includes(!0) && yk.push({
-            polled: qk,
-            rose: Sk
+          JE === (null === (IE = this.activeInfo) || void 0 === IE ? void 0 : IE.index) && XE.id === this.activeInfo.id ? (UE = HE, DE = bE.includes(!0)) : bE.includes(!0) && qE.push({
+            polled: HE,
+            rose: bE
           })
         }
-        const Lk = this.slots.some((kk => null !== kk));
-        if (Lk !== this.anyPadConnected) {
-          this.anyPadConnected = Lk;
-          for (const kk of this.connectedListeners) kk()
+        const eE = this.slots.some((EE => null !== EE));
+        if (eE !== this.anyPadConnected) {
+          this.anyPadConnected = eE;
+          for (const EE of this.connectedListeners) EE()
         }
-        const Dk = null !== (jk = null === (Yk = Tk) || void 0 === Yk ? void 0 : Yk.slot.held) && void 0 !== jk ? jk : [],
-          bk = ck ? void 0 : yk.find((kk => {
+        const AE = null !== (XE = null === (OE = UE) || void 0 === OE ? void 0 : OE.slot.held) && void 0 !== XE ? XE : [],
+          PE = DE ? void 0 : qE.find((EE => {
             let {
-              rose: Rk
-            } = kk;
-            return Rk.some(((kk, Rk) => kk && !Dk[Rk]))
+              rose: mE
+            } = EE;
+            return mE.some(((EE, mE) => EE && !AE[mE]))
           }));
-        if (bk ? (Tk = bk.polled, this.setActive(bk.polled.pad)) : this.activeInfo && !Tk && this.setActive(null), !Tk || !this.activeInfo) return;
-        const Bk = ((kk, Rk) => {
+        if (PE ? (UE = PE.polled, this.setActive(PE.polled.pad)) : this.activeInfo && !UE && this.setActive(null), !UE || !this.activeInfo) return;
+        const oE = ((EE, mE) => {
           let {
-            pad: jk,
-            slot: Yk,
-            values: Qk
-          } = kk;
-          const wk = (0, rk.q)(Rk);
-          return wk.values = Qk, Yk.leftSettled && (wk.leftStick = Yk.leftRest.apply(Gk(jk, 0))), Yk.rightSettled && (wk.rightStick = Yk.rightRest.apply(Gk(jk, 2))), wk
-        })(Tk, kk);
-        for (const rk of this.frameListeners) rk(Bk, Rk, this.activeInfo)
+            pad: XE,
+            slot: OE,
+            values: pE
+          } = EE;
+          const lE = (0, uE.p)(mE);
+          return lE.values = pE, OE.leftSettled && (lE.leftStick = OE.leftRest.apply(ME(XE, 0))), OE.rightSettled && (lE.rightStick = OE.rightRest.apply(ME(XE, 2))), lE
+        })(UE, EE);
+        for (const uE of this.frameListeners) uE(oE, mE, this.activeInfo)
       }
-      readPad(kk) {
-        const Rk = this.readSnapshot(kk);
-        return Rk && (0, yk.g)(Rk) ? (0, Uk.d)(Rk) : Rk
+      readPad(EE) {
+        const mE = this.readSnapshot(EE);
+        return mE && (0, qE.g)(mE) ? (0, CE.d)(mE) : mE
       }
-      readSnapshot(kk) {
+      readSnapshot(EE) {
         if (this.nativeReader) try {
-          return this.nativeReader(kk)
+          return this.nativeReader(EE)
         } catch {
           if (this.requireTrustedPads) return null
         }
-        return this.requireTrustedPads ? null : (0, wk.k)(kk)
+        return this.requireTrustedPads ? null : (0, lE.i)(EE)
       }
-      isUsable(kk) {
-        if ((0, Tk.g)(kk.id)) return !1;
-        const Rk = !this.requireTrustedPads || this.trustedIndices.has(kk.index);
-        return (0, Tk.d)(kk, this.androidChromium) ? Rk : (this.warnedNonStandardIds.has(kk.id) || (this.warnedNonStandardIds.add(kk.id), console.warn(`Controller "${kk.id}" has no standard button mapping, so it is ignored.`)), Rk && (0, ck.d)(kk), !1)
+      isUsable(EE) {
+        if ((0, UE.j)(EE.id)) return !1;
+        const mE = !this.requireTrustedPads || this.trustedIndices.has(EE.index);
+        return (0, UE.d)(EE, this.androidChromium) ? mE : (this.warnedNonStandardIds.has(EE.id) || (this.warnedNonStandardIds.add(EE.id), console.warn(`Controller "${EE.id}" has no standard button mapping, so it is ignored.`)), mE && (0, DE.d)(EE), !1)
       }
-      setActive(kk) {
-        this.activeInfo = kk ? {
-          index: kk.index,
-          id: kk.id,
-          family: (0, Yk.c)(kk.id, kk.vendorName)
+      setActive(EE) {
+        this.activeInfo = EE ? {
+          index: EE.index,
+          id: EE.id,
+          family: (0, OE.e)(EE.id, EE.vendorName)
         } : null;
-        for (const Rk of this.connectionListeners) Rk(this.activeInfo)
+        for (const mE of this.connectionListeners) mE(this.activeInfo)
       }
       readPads() {
         try {
           return this.readGamepads()
-        } catch (kk) {
-          return this.loggedReadError || (this.loggedReadError = !0, console.warn("Reading gamepads failed; controller input is unavailable.", kk)), []
+        } catch (EE) {
+          return this.loggedReadError || (this.loggedReadError = !0, console.warn("Reading gamepads failed; controller input is unavailable.", EE)), []
         }
       }
       wake() {
-        this.running && 0 === this.rafId && (this.lastTimestampMs = 0, this.rafId = requestAnimationFrame(this.vA))
+        this.running && 0 === this.rafId && (this.lastTimestampMs = 0, this.rafId = requestAnimationFrame(this.KI))
       }
-    }(wk.g, !0);
-    Lk.listenForConnections()
+    }(lE.g, !0);
+    eE.listenForConnections()
   },
-  12509: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      b: () => rk
+  12477: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => uE
     });
-    const rk = {
+    const uE = {
       short: {
         wheelMs: 250,
         dropStackMs: 800
@@ -6720,109 +6985,109 @@ export const modules = {
       }
     }
   },
-  12632: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      d: () => wk,
-      h: () => Tk
+  12592: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => lE,
+      h: () => UE
     });
-    var rk = jk(29),
-      Yk = jk(12621);
-    let Qk = !1;
-    const wk = () => Qk,
-      Tk = kk => {
-        kk !== Qk && (Qk = kk, rk.l.EA(Yk.p, Qk))
+    var uE = XE(33),
+      OE = XE(12580);
+    let pE = !1;
+    const lE = () => pE,
+      UE = EE => {
+        EE !== pE && (pE = EE, uE.n.DI(OE.j, pE))
       }
   },
-  12627: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      d: () => Tk,
-      f: () => ck
+  12583: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => UE,
+      c: () => DE
     });
-    var rk = jk(29),
-      Yk = jk(12621);
-    let Qk = null,
-      wk = 0;
-    const Tk = () => Qk,
-      ck = kk => {
-        null === kk && null === Qk || (Qk = null === kk ? null : {
-          id: ++wk,
-          holdMs: kk
-        }, rk.l.EA(Yk.t, Qk))
+    var uE = XE(33),
+      OE = XE(12580);
+    let pE = null,
+      lE = 0;
+    const UE = () => pE,
+      DE = EE => {
+        null === EE && null === pE || (pE = null === EE ? null : {
+          id: ++lE,
+          holdMs: EE
+        }, uE.n.DI(OE.n, pE))
       }
   },
-  12635: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      d: () => wk,
-      f: () => Tk
+  12597: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => lE,
+      e: () => UE
     });
-    var rk = jk(29),
-      Yk = jk(12621);
-    let Qk = !1;
-    const wk = () => Qk,
-      Tk = kk => {
-        kk !== Qk && (Qk = kk, rk.l.EA(Yk.x, Qk))
+    var uE = XE(33),
+      OE = XE(12580);
+    let pE = !1;
+    const lE = () => pE,
+      UE = EE => {
+        EE !== pE && (pE = EE, uE.n.DI(OE.r, pE))
       }
   },
-  12750: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      c: () => wk,
-      f: () => Tk
+  12720: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => lE,
+      c: () => UE
     });
-    var rk = jk(29),
-      Yk = jk(12621);
-    let Qk = !1;
-    const wk = () => Qk,
-      Tk = kk => {
-        kk !== Qk && (Qk = kk, rk.l.EA(Yk.A, Qk))
+    var uE = XE(33),
+      OE = XE(12580);
+    let pE = !1;
+    const lE = () => pE,
+      UE = EE => {
+        EE !== pE && (pE = EE, uE.n.DI(OE.t, pE))
       }
   },
-  12561: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      c: () => rk
+  12517: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => uE
     });
-    class rk {
+    class uE {
       constructor() {
         this.downAtMs = null
       }
-      update(kk, Rk, jk, rk) {
-        if (kk) return this.downAtMs = jk, null;
+      update(EE, mE, XE, uE) {
+        if (EE) return this.downAtMs = XE, null;
         if (null === this.downAtMs) return null;
-        const Yk = jk - this.downAtMs >= rk;
-        return Rk ? Yk ? (this.downAtMs = null, "hold") : null : (this.downAtMs = null, Yk ? "hold" : "tap")
+        const OE = XE - this.downAtMs >= uE;
+        return mE ? OE ? (this.downAtMs = null, "hold") : null : (this.downAtMs = null, OE ? "hold" : "tap")
       }
       release() {
         this.downAtMs = null
       }
     }
   },
-  12028: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      c: () => Ak,
-      e: () => Ck,
-      g: () => Tk,
-      h: () => Ik,
-      l: () => Bk
+  12046: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => IE,
+      c: () => cE,
+      d: () => UE,
+      e: () => JE,
+      g: () => oE
     });
-    var rk = jk(39),
-      Yk = jk(11991),
-      Qk = jk(11950);
-    const wk = (() => {
+    var uE = XE(51),
+      OE = XE(12013),
+      pE = XE(11971);
+    const lE = (() => {
         try {
-          return jk(12037)
+          return XE(12049)
         } catch {
           return null
         }
       })(),
-      Tk = [...Qk.U, "LeftStick", "RightStick"],
-      ck = new Map,
-      yk = {
+      UE = [...pE.T, "LeftStick", "RightStick"],
+      DE = new Map,
+      qE = {
         xbox: "xbox",
         playstation: "playstation",
         nintendo: "nintendo",
         steamdeck: "steamdeck",
         generic: "xbox"
       },
-      Uk = (new Set(Object.values(yk)), {
+      CE = (new Set(Object.values(qE)), {
         xbox: {
           LB: 1.5,
           RB: 1.5
@@ -6833,115 +7098,115 @@ export const modules = {
           View: 2
         }
       }),
-      Ak = (kk, Rk) => {
-        var jk, rk;
-        return null !== (jk = null === (rk = Uk[yk[kk]]) || void 0 === rk ? void 0 : rk[Rk]) && void 0 !== jk ? jk : 1
+      IE = (EE, mE) => {
+        var XE, uE;
+        return null !== (XE = null === (uE = CE[qE[EE]]) || void 0 === uE ? void 0 : uE[mE]) && void 0 !== XE ? XE : 1
       },
-      Ck = (kk, Rk) => {
-        const jk = `./${yk[kk]}/${Rk}.svg`;
-        let rk = ck.get(jk);
-        return void 0 === rk && (rk = wk ? wk(jk) : "", ck.set(jk, rk)), rk
+      cE = (EE, mE) => {
+        const XE = `./${qE[EE]}/${mE}.svg`;
+        let uE = DE.get(XE);
+        return void 0 === uE && (uE = lE ? lE(XE) : "", DE.set(XE, uE)), uE
       },
-      Ek = new Set,
-      Gk = [],
-      Lk = kk => {
-        if (!Ek.has(kk)) {
-          Ek.add(kk);
-          for (const Rk of Tk) {
-            const jk = Ck(kk, Rk);
-            if (jk) {
-              const kk = new Image;
-              kk.crossOrigin = "anonymous", kk.src = jk, Gk.push(kk)
+      LE = new Set,
+      ME = [],
+      eE = EE => {
+        if (!LE.has(EE)) {
+          LE.add(EE);
+          for (const mE of UE) {
+            const XE = cE(EE, mE);
+            if (XE) {
+              const EE = new Image;
+              EE.crossOrigin = "anonymous", EE.src = XE, ME.push(EE)
             }
           }
         }
       },
-      Dk = "controllerGlyphFamily";
-    let bk = null;
-    const Bk = kk => {
-        kk !== bk && (bk = kk, rk.k.setItem(Dk, kk), Lk(kk))
+      AE = "controllerGlyphFamily";
+    let PE = null;
+    const oE = EE => {
+        EE !== PE && (PE = EE, uE.f.setItem(AE, EE), eE(EE))
       },
-      Ik = () => {
-        const kk = rk.k.getItem(Dk);
-        (0, Yk.d)(kk) && kk !== bk && (bk = kk, Lk(kk))
+      JE = () => {
+        const EE = uE.f.getItem(AE);
+        (0, OE.e)(EE) && EE !== PE && (PE = EE, eE(EE))
       }
   },
-  12767: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      e: () => vk,
-      h: () => fk
+  12746: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => xE,
+      f: () => NE
     });
-    var rk = jk(76),
-      Yk = jk(29),
-      Qk = jk(1963),
-      wk = jk(11978),
-      Tk = jk(11946),
-      ck = jk(12008),
-      yk = jk(11989);
-    const Uk = {
+    var uE = XE(86),
+      OE = XE(33),
+      pE = XE(1979),
+      lE = XE(11997),
+      UE = XE(11968),
+      DE = XE(12033),
+      qE = XE(12011);
+    const CE = {
         x: 0,
         y: 0,
         z: 0
       },
-      Ak = Math.PI / 180,
-      Ck = kk => Math.hypot(kk.x, kk.y, kk.z),
-      Ek = (kk, Rk) => ({
-        x: kk.x * Rk,
-        y: kk.y * Rk,
-        z: kk.z * Rk
+      IE = Math.PI / 180,
+      cE = EE => Math.hypot(EE.x, EE.y, EE.z),
+      LE = (EE, mE) => ({
+        x: EE.x * mE,
+        y: EE.y * mE,
+        z: EE.z * mE
       }),
-      Gk = (kk, Rk) => ({
-        x: kk.x + Rk.x,
-        y: kk.y + Rk.y,
-        z: kk.z + Rk.z
+      ME = (EE, mE) => ({
+        x: EE.x + mE.x,
+        y: EE.y + mE.y,
+        z: EE.z + mE.z
       }),
-      Lk = (kk, Rk) => ({
-        x: kk.x - Rk.x,
-        y: kk.y - Rk.y,
-        z: kk.z - Rk.z
+      eE = (EE, mE) => ({
+        x: EE.x - mE.x,
+        y: EE.y - mE.y,
+        z: EE.z - mE.z
       }),
-      Dk = kk => {
-        const Rk = Ck(kk);
-        return 0 === Rk ? Uk : Ek(kk, 1 / Rk)
+      AE = EE => {
+        const mE = cE(EE);
+        return 0 === mE ? CE : LE(EE, 1 / mE)
       },
-      bk = kk => ({
+      PE = EE => ({
         min: {
-          ...kk
+          ...EE
         },
         max: {
-          ...kk
+          ...EE
         }
       }),
-      Bk = (kk, Rk) => ({
+      oE = (EE, mE) => ({
         min: {
-          x: Math.min(kk.min.x, Rk.x),
-          y: Math.min(kk.min.y, Rk.y),
-          z: Math.min(kk.min.z, Rk.z)
+          x: Math.min(EE.min.x, mE.x),
+          y: Math.min(EE.min.y, mE.y),
+          z: Math.min(EE.min.z, mE.z)
         },
         max: {
-          x: Math.max(kk.max.x, Rk.x),
-          y: Math.max(kk.max.y, Rk.y),
-          z: Math.max(kk.max.z, Rk.z)
+          x: Math.max(EE.max.x, mE.x),
+          y: Math.max(EE.max.y, mE.y),
+          z: Math.max(EE.max.z, mE.z)
         }
       }),
-      Ik = (kk, Rk) => kk.max.x - kk.min.x <= Rk && kk.max.y - kk.min.y <= Rk && kk.max.z - kk.min.z <= Rk;
-    class dk {
+      JE = (EE, mE) => EE.max.x - EE.min.x <= mE && EE.max.y - EE.min.y <= mE && EE.max.z - EE.min.z <= mE;
+    class TE {
       constructor() {
-        this.bias = Uk, this.calibrated = !1, this.gyroRange = null, this.accelRange = null, this.sum = Uk, this.windowSec = 0
+        this.bias = CE, this.calibrated = !1, this.gyroRange = null, this.accelRange = null, this.sum = CE, this.windowSec = 0
       }
-      update(kk) {
-        const Rk = this.gyroRange ? Bk(this.gyroRange, kk.gyro) : bk(kk.gyro),
-          jk = kk.accel ? this.accelRange ? Bk(this.accelRange, kk.accel) : bk(kk.accel) : null;
-        if (!Ik(Rk, 1) || jk && !Ik(jk, .01)) return void this.restartWindow(kk);
-        if (this.gyroRange = Rk, this.accelRange = jk, this.sum = Gk(this.sum, Ek(kk.gyro, kk.dtSec)), this.windowSec += kk.dtSec, this.windowSec < 1) return;
-        const rk = Ek(this.sum, 1 / this.windowSec);
-        if (Ck(rk) > 5) return;
-        const Yk = Lk(rk, this.bias);
-        let Qk = 0;
-        !this.calibrated || this.windowSec >= 3 ? Qk = 1 : Ck(Yk) <= 1 && (Qk = Math.min(1, kk.dtSec / 1)), this.bias = Gk(this.bias, Ek(Yk, Qk)), this.calibrated = this.calibrated || Qk > 0
+      update(EE) {
+        const mE = this.gyroRange ? oE(this.gyroRange, EE.gyro) : PE(EE.gyro),
+          XE = EE.accel ? this.accelRange ? oE(this.accelRange, EE.accel) : PE(EE.accel) : null;
+        if (!JE(mE, 1) || XE && !JE(XE, .01)) return void this.restartWindow(EE);
+        if (this.gyroRange = mE, this.accelRange = XE, this.sum = ME(this.sum, LE(EE.gyro, EE.dtSec)), this.windowSec += EE.dtSec, this.windowSec < 1) return;
+        const uE = LE(this.sum, 1 / this.windowSec);
+        if (cE(uE) > 5) return;
+        const OE = eE(uE, this.bias);
+        let pE = 0;
+        !this.calibrated || this.windowSec >= 3 ? pE = 1 : cE(OE) <= 1 && (pE = Math.min(1, EE.dtSec / 1)), this.bias = ME(this.bias, LE(OE, pE)), this.calibrated = this.calibrated || pE > 0
       }
-      correct(kk) {
-        return Lk(kk, this.bias)
+      correct(EE) {
+        return eE(EE, this.bias)
       }
       getBias() {
         return this.bias
@@ -6950,98 +7215,98 @@ export const modules = {
         return this.calibrated
       }
       reset() {
-        this.bias = Uk, this.calibrated = !1, this.gyroRange = null, this.accelRange = null, this.sum = Uk, this.windowSec = 0
+        this.bias = CE, this.calibrated = !1, this.gyroRange = null, this.accelRange = null, this.sum = CE, this.windowSec = 0
       }
-      restartWindow(kk) {
-        this.gyroRange = bk(kk.gyro), this.accelRange = kk.accel ? bk(kk.accel) : null, this.sum = Uk, this.windowSec = 0
+      restartWindow(EE) {
+        this.gyroRange = PE(EE.gyro), this.accelRange = EE.accel ? PE(EE.accel) : null, this.sum = CE, this.windowSec = 0
       }
     }
-    class lk {
+    class yE {
       constructor() {
         this.down = null
       }
-      update(kk, Rk, jk) {
-        const rk = Dk(Ek(Rk, -1));
-        if (!this.down) return this.down = rk, rk;
-        const Yk = Ek(kk, Ak * jk),
-          Qk = this.down,
-          wk = {
-            x: Qk.x - (Yk.y * Qk.z - Yk.z * Qk.y),
-            y: Qk.y - (Yk.z * Qk.x - Yk.x * Qk.z),
-            z: Qk.z - (Yk.x * Qk.y - Yk.y * Qk.x)
+      update(EE, mE, XE) {
+        const uE = AE(LE(mE, -1));
+        if (!this.down) return this.down = uE, uE;
+        const OE = LE(EE, IE * XE),
+          pE = this.down,
+          lE = {
+            x: pE.x - (OE.y * pE.z - OE.z * pE.y),
+            y: pE.y - (OE.z * pE.x - OE.x * pE.z),
+            z: pE.z - (OE.x * pE.y - OE.y * pE.x)
           },
-          Tk = 0 === Ck(rk) ? 0 : Math.min(1, jk / .25);
-        var ck, yk;
-        return this.down = Dk((yk = Tk, Gk(ck = wk, Ek(Lk(rk, ck), yk)))), this.down
+          UE = 0 === cE(uE) ? 0 : Math.min(1, XE / .25);
+        var DE, qE;
+        return this.down = AE((qE = UE, ME(DE = lE, LE(eE(uE, DE), qE)))), this.down
       }
       reset() {
         this.down = null
       }
     }
-    class Sk {
+    class bE {
       constructor() {
         this.entries = [], this.windowSec = 0
       }
-      apply(kk, Rk, jk) {
-        const rk = Math.hypot(kk, Rk),
-          Yk = Math.max(0, Math.min(1, (rk - 2) / 2)),
-          Qk = {
-            yaw: kk * (1 - Yk),
-            pitch: Rk * (1 - Yk),
-            dtSec: jk
+      apply(EE, mE, XE) {
+        const uE = Math.hypot(EE, mE),
+          OE = Math.max(0, Math.min(1, (uE - 2) / 2)),
+          pE = {
+            yaw: EE * (1 - OE),
+            pitch: mE * (1 - OE),
+            dtSec: XE
           };
-        for (this.entries.push(Qk), this.windowSec += jk; this.entries.length > 1 && this.windowSec - this.entries[0].dtSec >= .125;) this.windowSec -= this.entries[0].dtSec, this.entries.shift();
-        let wk = 0,
-          Tk = 0;
-        for (const yk of this.entries) wk += yk.yaw * yk.dtSec, Tk += yk.pitch * yk.dtSec;
-        const ck = this.windowSec > 0 ? {
-          yaw: wk / this.windowSec,
-          pitch: Tk / this.windowSec
+        for (this.entries.push(pE), this.windowSec += XE; this.entries.length > 1 && this.windowSec - this.entries[0].dtSec >= .125;) this.windowSec -= this.entries[0].dtSec, this.entries.shift();
+        let lE = 0,
+          UE = 0;
+        for (const qE of this.entries) lE += qE.yaw * qE.dtSec, UE += qE.pitch * qE.dtSec;
+        const DE = this.windowSec > 0 ? {
+          yaw: lE / this.windowSec,
+          pitch: UE / this.windowSec
         } : {
-          yaw: Qk.yaw,
-          pitch: Qk.pitch
+          yaw: pE.yaw,
+          pitch: pE.pitch
         };
         return {
-          yaw: kk * Yk + ck.yaw,
-          pitch: Rk * Yk + ck.pitch
+          yaw: EE * OE + DE.yaw,
+          pitch: mE * OE + DE.pitch
         }
       }
       reset() {
         this.entries = [], this.windowSec = 0
       }
     }
-    class qk {
+    class HE {
       constructor() {
-        this.calibrator = new dk, this.gravity = new lk, this.smoother = new Sk
+        this.calibrator = new TE, this.gravity = new yE, this.smoother = new bE
       }
-      process(kk, Rk, jk) {
-        const rk = Math.max(0, Math.min(.05, Rk));
+      process(EE, mE, XE) {
+        const uE = Math.max(0, Math.min(.05, mE));
         this.calibrator.update({
-          ...kk,
-          dtSec: rk
+          ...EE,
+          dtSec: uE
         });
-        const Yk = this.calibrator.correct(kk.gyro);
-        let Qk = Yk.y;
-        "player" === jk && kk.accel && (Qk = ((kk, Rk) => {
-          const jk = kk.y * Rk.y + kk.z * Rk.z;
-          return -Math.sign(jk) * Math.min(1.41 * Math.abs(jk), Math.hypot(kk.y, kk.z))
-        })(Yk, this.gravity.update(Yk, kk.accel, rk)));
-        const wk = this.smoother.apply(Qk, Yk.x, rk),
-          Tk = ((kk, Rk) => {
-            const jk = Math.hypot(kk, Rk);
-            if (jk >= 1) return {
-              yaw: kk,
-              pitch: Rk
+        const OE = this.calibrator.correct(EE.gyro);
+        let pE = OE.y;
+        "player" === XE && EE.accel && (pE = ((EE, mE) => {
+          const XE = EE.y * mE.y + EE.z * mE.z;
+          return -Math.sign(XE) * Math.min(1.41 * Math.abs(XE), Math.hypot(EE.y, EE.z))
+        })(OE, this.gravity.update(OE, EE.accel, uE)));
+        const lE = this.smoother.apply(pE, OE.x, uE),
+          UE = ((EE, mE) => {
+            const XE = Math.hypot(EE, mE);
+            if (XE >= 1) return {
+              yaw: EE,
+              pitch: mE
             };
-            const rk = jk / 1;
+            const uE = XE / 1;
             return {
-              yaw: kk * rk,
-              pitch: Rk * rk
+              yaw: EE * uE,
+              pitch: mE * uE
             }
-          })(wk.yaw, wk.pitch);
+          })(lE.yaw, lE.pitch);
         return {
-          yawDeg: Tk.yaw * rk,
-          pitchDeg: Tk.pitch * rk
+          yawDeg: UE.yaw * uE,
+          pitchDeg: UE.pitch * uE
         }
       }
       getCalibration() {
@@ -7054,165 +7319,165 @@ export const modules = {
         this.calibrator.reset(), this.gravity.reset(), this.smoother.reset()
       }
     }
-    const nk = (kk, Rk) => {
-      var jk, rk, Yk;
-      const Qk = Rk * Ak,
-        wk = null !== (jk = kk.beta) && void 0 !== jk ? jk : 0,
-        Tk = null !== (rk = kk.gamma) && void 0 !== rk ? rk : 0;
+    const hE = (EE, mE) => {
+      var XE, uE, OE;
+      const pE = mE * IE,
+        lE = null !== (XE = EE.beta) && void 0 !== XE ? XE : 0,
+        UE = null !== (uE = EE.gamma) && void 0 !== uE ? uE : 0;
       return {
-        x: wk * Math.cos(Qk) - Tk * Math.sin(Qk),
-        y: wk * Math.sin(Qk) + Tk * Math.cos(Qk),
-        z: null !== (Yk = kk.alpha) && void 0 !== Yk ? Yk : 0
+        x: lE * Math.cos(pE) - UE * Math.sin(pE),
+        y: lE * Math.sin(pE) + UE * Math.cos(pE),
+        z: null !== (OE = EE.alpha) && void 0 !== OE ? OE : 0
       }
     };
-    var Kk = jk(12770);
-    class ak {
-      constructor(kk, Rk, jk) {
-        this.hid = kk, this.sink = Rk, this.onControllersChanged = jk, this.controllers = new Map, this.running = !1, this.openedCount = 0, this.opening = new Set, this.disconnectedWhileOpening = new Set, this.switchPacketCounter = 0, this.onConnect = kk => {
-          this.openController(kk.device).catch((kk => {
-            console.warn("Could not open motion controller", kk)
+    var jE = XE(12749);
+    class zE {
+      constructor(EE, mE, XE) {
+        this.hid = EE, this.sink = mE, this.onControllersChanged = XE, this.controllers = new Map, this.running = !1, this.openedCount = 0, this.opening = new Set, this.disconnectedWhileOpening = new Set, this.switchPacketCounter = 0, this.onConnect = EE => {
+          this.openController(EE.device).catch((EE => {
+            console.warn("Could not open motion controller", EE)
           }))
-        }, this.onDisconnect = kk => {
-          this.opening.has(kk.device) && this.disconnectedWhileOpening.add(kk.device);
-          const Rk = this.controllers.get(kk.device);
-          Rk && (this.forget(Rk), this.onControllersChanged())
+        }, this.onDisconnect = EE => {
+          this.opening.has(EE.device) && this.disconnectedWhileOpening.add(EE.device);
+          const mE = this.controllers.get(EE.device);
+          mE && (this.forget(mE), this.onControllersChanged())
         }
       }
       async start() {
         if (this.running) return;
         this.running = !0, this.hid.addEventListener("connect", this.onConnect), this.hid.addEventListener("disconnect", this.onDisconnect);
-        const kk = await this.hid.getDevices();
-        for (const Rk of kk) await this.openController(Rk).catch((kk => {
-          console.warn("Could not open motion controller", kk)
+        const EE = await this.hid.getDevices();
+        for (const mE of EE) await this.openController(mE).catch((EE => {
+          console.warn("Could not open motion controller", EE)
         }))
       }
       stop() {
         this.running = !1, this.hid.removeEventListener("connect", this.onConnect), this.hid.removeEventListener("disconnect", this.onDisconnect);
-        for (const kk of [...this.controllers.values()]) this.forget(kk);
+        for (const EE of [...this.controllers.values()]) this.forget(EE);
         this.onControllersChanged()
       }
       async request() {
-        const kk = await this.hid.requestDevice({
-          filters: Kk.m
+        const EE = await this.hid.requestDevice({
+          filters: jE.m
         });
-        let Rk = 0;
-        for (const jk of kk) await this.openController(jk).catch((kk => {
-          console.warn("Could not open motion controller", kk), Rk++
+        let mE = 0;
+        for (const XE of EE) await this.openController(XE).catch((EE => {
+          console.warn("Could not open motion controller", EE), mE++
         }));
-        return Rk
+        return mE
       }
       async hasGrantedController() {
-        return (await this.hid.getDevices()).some((kk => null !== (0, Kk.f)(kk.vendorId, kk.productId)))
+        return (await this.hid.getDevices()).some((EE => null !== (0, jE.g)(EE.vendorId, EE.productId)))
       }
       getConnectedKinds() {
-        return [...this.controllers.values()].map((kk => kk.kind))
+        return [...this.controllers.values()].map((EE => EE.kind))
       }
-      forget(kk) {
-        kk.device.removeEventListener("inputreport", kk.onReport), this.controllers.get(kk.device) === kk && this.controllers.delete(kk.device)
+      forget(EE) {
+        EE.device.removeEventListener("inputreport", EE.onReport), this.controllers.get(EE.device) === EE && this.controllers.delete(EE.device)
       }
-      async openController(kk) {
-        const Rk = (0, Kk.f)(kk.vendorId, kk.productId);
-        if (!Rk || !this.running || this.controllers.has(kk) || this.opening.has(kk)) return;
-        this.opening.add(kk);
-        let jk = !1;
+      async openController(EE) {
+        const mE = (0, jE.g)(EE.vendorId, EE.productId);
+        if (!mE || !this.running || this.controllers.has(EE) || this.opening.has(EE)) return;
+        this.opening.add(EE);
+        let XE = !1;
         try {
-          kk.opened || await kk.open()
+          EE.opened || await EE.open()
         } finally {
-          this.opening.delete(kk), jk = this.disconnectedWhileOpening.delete(kk)
+          this.opening.delete(EE), XE = this.disconnectedWhileOpening.delete(EE)
         }
-        if (jk) return void kk.close().catch((kk => {
-          console.debug("Could not close an unplugged motion controller", kk)
+        if (XE) return void EE.close().catch((EE => {
+          console.debug("Could not close an unplugged motion controller", EE)
         }));
         if (!this.running) return;
-        const rk = {
-          device: kk,
-          kind: Rk,
+        const uE = {
+          device: EE,
+          kind: mE,
           lastClock: null,
           lastEventMs: null,
           lastReadingMs: -1 / 0,
           openedOrder: this.openedCount++,
-          onReport: kk => {
-            this.onReport(rk, kk)
+          onReport: EE => {
+            this.onReport(uE, EE)
           }
         };
-        this.controllers.set(kk, rk), kk.addEventListener("inputreport", rk.onReport), this.onControllersChanged();
+        this.controllers.set(EE, uE), EE.addEventListener("inputreport", uE.onReport), this.onControllersChanged();
         try {
-          await this.enableMotion(rk)
-        } catch (Yk) {
-          console.warn(`Could not turn on motion for ${Rk}`, Yk), this.controllers.get(kk) === rk && (this.forget(rk), this.onControllersChanged())
+          await this.enableMotion(uE)
+        } catch (OE) {
+          console.warn(`Could not turn on motion for ${mE}`, OE), this.controllers.get(EE) === uE && (this.forget(uE), this.onControllersChanged())
         }
       }
-      async enableMotion(kk) {
+      async enableMotion(EE) {
         let {
-          device: Rk,
-          kind: jk
-        } = kk;
-        if ((0, Kk.i)(jk))
-          for (const rk of Kk.x[jk]) await Rk.receiveFeatureReport(rk).catch((kk => {
-            console.debug(`Motion controller feature report ${rk} unavailable`, kk)
+          device: mE,
+          kind: XE
+        } = EE;
+        if ((0, jE.i)(XE))
+          for (const uE of jE.z[XE]) await mE.receiveFeatureReport(uE).catch((EE => {
+            console.debug(`Motion controller feature report ${uE} unavailable`, EE)
           }));
         else
-          for (let rk = 0; rk < 2; rk++)
+          for (let uE = 0; uE < 2; uE++)
             for (const {
-                subcommand: kk,
-                args: jk
+                subcommand: EE,
+                args: XE
               }
-              of Kk.B) await Rk.sendReport(Kk.D, (0, Kk.e)(this.switchPacketCounter++, kk, jk)), await new Promise((kk => {
-              setTimeout(kk, 60)
+              of jE.C) await mE.sendReport(jE.E, (0, jE.c)(this.switchPacketCounter++, EE, XE)), await new Promise((EE => {
+              setTimeout(EE, 60)
             }))
       }
-      onReport(kk, Rk) {
-        const jk = (0, Kk.u)(kk.kind, Rk.reportId, Rk.data, kk.device.productId);
-        if (!jk) return;
-        const rk = null === kk.lastEventMs ? 0 : (Rk.timeStamp - kk.lastEventMs) / 1e3;
-        kk.lastEventMs = Rk.timeStamp;
-        let Yk = jk.dtSec;
-        if (null !== Yk && rk > 0 && (Yk = Math.max(.001, Math.min(.017, rk / jk.readings.length))), null === Yk && null !== jk.sensorClock && (0, Kk.i)(kk.kind)) {
-          const Rk = (0, Kk.w)(kk.kind, kk.lastClock, jk.sensorClock);
-          kk.lastClock = jk.sensorClock, Yk = 0 === Rk ? null : Rk
+      onReport(EE, mE) {
+        const XE = (0, jE.t)(EE.kind, mE.reportId, mE.data, EE.device.productId);
+        if (!XE) return;
+        const uE = null === EE.lastEventMs ? 0 : (mE.timeStamp - EE.lastEventMs) / 1e3;
+        EE.lastEventMs = mE.timeStamp;
+        let OE = XE.dtSec;
+        if (null !== OE && uE > 0 && (OE = Math.max(.001, Math.min(.017, uE / XE.readings.length))), null === OE && null !== XE.sensorClock && (0, jE.i)(EE.kind)) {
+          const mE = (0, jE.v)(EE.kind, EE.lastClock, XE.sensorClock);
+          EE.lastClock = XE.sensorClock, OE = 0 === mE ? null : mE
         }
-        if (kk.lastReadingMs = Rk.timeStamp, this.isPreferred(kk, Rk.timeStamp))
-          for (const wk of jk.readings) {
-            var Qk;
-            this.sink(wk, null !== (Qk = Yk) && void 0 !== Qk ? Qk : rk, `hid${kk.openedOrder}`)
+        if (EE.lastReadingMs = mE.timeStamp, this.isPreferred(EE, mE.timeStamp))
+          for (const lE of XE.readings) {
+            var pE;
+            this.sink(lE, null !== (pE = OE) && void 0 !== pE ? pE : uE, `hid${EE.openedOrder}`)
           }
       }
-      isPreferred(kk, Rk) {
-        const jk = kk => 1e6 * Kk.q[kk.kind] + kk.openedOrder;
-        for (const rk of this.controllers.values())
-          if (rk !== kk && Rk - rk.lastReadingMs < 500 && jk(rk) < jk(kk)) return !1;
+      isPreferred(EE, mE) {
+        const XE = EE => 1e6 * jE.p[EE.kind] + EE.openedOrder;
+        for (const uE of this.controllers.values())
+          if (uE !== EE && mE - uE.lastReadingMs < 500 && XE(uE) < XE(EE)) return !1;
         return !0
       }
     }
-    var pk = jk(117);
-    const zk = () => DeviceMotionEvent,
-      Fk = () => "undefined" !== typeof window && "undefined" !== typeof DeviceMotionEvent && window.isSecureContext && (0, pk.isMobile)(),
-      Hk = () => {
-        var kk;
-        const Rk = null === (kk = window.screen.orientation) || void 0 === kk ? void 0 : kk.angle;
-        return "number" === typeof Rk ? Rk : "number" === typeof window.orientation ? window.orientation : 0
+    var QE = XE(129);
+    const SE = () => DeviceMotionEvent,
+      iE = () => "undefined" !== typeof window && "undefined" !== typeof DeviceMotionEvent && window.isSecureContext && (0, QE.isMobile)(),
+      sE = () => {
+        var EE;
+        const mE = null === (EE = window.screen.orientation) || void 0 === EE ? void 0 : EE.angle;
+        return "number" === typeof mE ? mE : "number" === typeof window.orientation ? window.orientation : 0
       };
-    class Zk {
-      constructor(kk, Rk) {
-        this.sink = kk, this.onStateChanged = Rk, this.state = "off", this.lastEventMs = null, this.noSensorTimer = null, this.wanted = !1, this.permissionRequest = null, this.granted = !1, this.onGesture = () => {
-          this.requestPermission().catch((kk => {
-            console.warn("Could not enable the motion sensor", kk)
+    class RE {
+      constructor(EE, mE) {
+        this.sink = EE, this.onStateChanged = mE, this.state = "off", this.lastEventMs = null, this.noSensorTimer = null, this.wanted = !1, this.permissionRequest = null, this.granted = !1, this.onGesture = () => {
+          this.requestPermission().catch((EE => {
+            console.warn("Could not enable the motion sensor", EE)
           }))
-        }, this.onMotion = kk => {
-          const Rk = kk.rotationRate;
-          if (!Rk || null === Rk.alpha && null === Rk.beta && null === Rk.gamma) return;
-          const jk = null === this.lastEventMs ? 0 : (kk.timeStamp - this.lastEventMs) / 1e3;
-          this.lastEventMs = kk.timeStamp, this.clearNoSensorTimer(), this.setState("on"), this.sink({
-            gyro: nk(Rk, Hk()),
+        }, this.onMotion = EE => {
+          const mE = EE.rotationRate;
+          if (!mE || null === mE.alpha && null === mE.beta && null === mE.gamma) return;
+          const XE = null === this.lastEventMs ? 0 : (EE.timeStamp - this.lastEventMs) / 1e3;
+          this.lastEventMs = EE.timeStamp, this.clearNoSensorTimer(), this.setState("on"), this.sink({
+            gyro: hE(mE, sE()),
             accel: null
-          }, jk, "phone")
+          }, XE, "phone")
         }
       }
       getState() {
         return this.state
       }
       start() {
-        if (this.wanted = !0, "off" === this.state) return "function" !== typeof zk().requestPermission || this.granted ? void this.listen() : (this.setState("needsPermission"), void this.armGestureRequest())
+        if (this.wanted = !0, "off" === this.state) return "function" !== typeof SE().requestPermission || this.granted ? void this.listen() : (this.setState("needsPermission"), void this.armGestureRequest())
       }
       requestPermission() {
         return this.permissionRequest || (this.permissionRequest = this.askPermission().finally((() => {
@@ -7220,17 +7485,17 @@ export const modules = {
         }))), this.permissionRequest
       }
       async askPermission() {
-        const kk = zk().requestPermission;
+        const EE = SE().requestPermission;
         if (!this.wanted) return;
-        if ("function" !== typeof kk) return void this.listen();
-        let Rk;
+        if ("function" !== typeof EE) return void this.listen();
+        let mE;
         this.disarmGestureRequest();
         try {
-          Rk = await kk.call(DeviceMotionEvent)
-        } catch (jk) {
-          throw this.wanted && "needsPermission" === this.state && this.armGestureRequest(), jk
+          mE = await EE.call(DeviceMotionEvent)
+        } catch (XE) {
+          throw this.wanted && "needsPermission" === this.state && this.armGestureRequest(), XE
         }
-        this.wanted && ("granted" === Rk ? (this.granted = !0, this.listen()) : this.setState("denied"))
+        this.wanted && ("granted" === mE ? (this.granted = !0, this.listen()) : this.setState("denied"))
       }
       stop() {
         this.wanted = !1, this.disarmGestureRequest(), window.removeEventListener("devicemotion", this.onMotion), this.clearNoSensorTimer(), this.lastEventMs = null, this.setState("off")
@@ -7249,64 +7514,64 @@ export const modules = {
       clearNoSensorTimer() {
         null !== this.noSensorTimer && (clearTimeout(this.noSensorTimer), this.noSensorTimer = null)
       }
-      setState(kk) {
-        this.state !== kk && (this.state = kk, this.onStateChanged())
+      setState(EE) {
+        this.state !== EE && (this.state = EE, this.onStateChanged())
       }
     }
-    const tk = "controllerGyroStatusChanged",
-      Xk = {
-        KJ: 0,
-        HJ: 0
+    const BE = "controllerGyroStatusChanged",
+      fE = {
+        Gw: 0,
+        mG: 0
       },
-      xk = kk => {
-        var Rk, jk;
-        return "undefined" === typeof document || (null === (Rk = null === (jk = document.featurePolicy) || void 0 === jk ? void 0 : jk.allowsFeature(kk)) || void 0 === Rk || Rk)
+      KE = EE => {
+        var mE, XE;
+        return "undefined" === typeof document || (null === (mE = null === (XE = document.featurePolicy) || void 0 === XE ? void 0 : XE.allowsFeature(EE)) || void 0 === mE || mE)
       };
-    class Jk {
+    class gE {
       constructor() {
-        this.processor = new qk, this.hid = void 0, this.hidBlocked = void 0, this.phone = void 0, this.phoneBlocked = void 0, this.source = null, this.pendingYawDeg = 0, this.pendingPitchDeg = 0, this.lastDrainMs = -1 / 0, this.lastHidReadingMs = -1 / 0, this.running = !1, this.phoneRunning = !1, this.syncWithSettings = kk => {
-          const Rk = kk.gyroAiming && Tk.f.hasConnectedPad();
-          var jk, rk;
-          Rk !== this.phoneRunning && (this.phoneRunning = Rk, Rk ? null === (jk = this.phone) || void 0 === jk || jk.start() : null === (rk = this.phone) || void 0 === rk || rk.stop());
-          if (kk.gyroAiming !== this.running) {
-            var Yk, Qk;
-            if (this.running = kk.gyroAiming, this.running) null === (Yk = this.hid) || void 0 === Yk || Yk.start().catch((kk => {
-              console.warn("Could not open motion controllers", kk)
+        this.processor = new HE, this.hid = void 0, this.hidBlocked = void 0, this.phone = void 0, this.phoneBlocked = void 0, this.source = null, this.pendingYawDeg = 0, this.pendingPitchDeg = 0, this.lastDrainMs = -1 / 0, this.lastHidReadingMs = -1 / 0, this.running = !1, this.phoneRunning = !1, this.syncWithSettings = EE => {
+          const mE = EE.gyroAiming && UE.d.hasConnectedPad();
+          var XE, uE;
+          mE !== this.phoneRunning && (this.phoneRunning = mE, mE ? null === (XE = this.phone) || void 0 === XE || XE.start() : null === (uE = this.phone) || void 0 === uE || uE.stop());
+          if (EE.gyroAiming !== this.running) {
+            var OE, pE;
+            if (this.running = EE.gyroAiming, this.running) null === (OE = this.hid) || void 0 === OE || OE.start().catch((EE => {
+              console.warn("Could not open motion controllers", EE)
             }));
-            else null === (Qk = this.hid) || void 0 === Qk || Qk.stop(), this.processor.reset(), this.source = null, this.discardPending();
+            else null === (pE = this.hid) || void 0 === pE || pE.stop(), this.processor.reset(), this.source = null, this.discardPending();
             this.publishStatus()
           }
         }, this.publishStatus = () => {
-          Yk.l.EA(tk, this.getStatus())
+          OE.n.DI(BE, this.getStatus())
         };
-        const kk = (() => {
-            var kk;
-            return "undefined" !== typeof navigator && window.isSecureContext && null !== (kk = navigator.hid) && void 0 !== kk ? kk : null
+        const EE = (() => {
+            var EE;
+            return "undefined" !== typeof navigator && window.isSecureContext && null !== (EE = navigator.hid) && void 0 !== EE ? EE : null
           })(),
-          Rk = xk("hid");
-        this.hidBlocked = null !== kk && !Rk, this.hid = kk && Rk ? new ak(kk, ((kk, Rk, jk) => {
-          this.lastHidReadingMs = performance.now(), this.feed(kk, Rk, "player", jk)
+          mE = KE("hid");
+        this.hidBlocked = null !== EE && !mE, this.hid = EE && mE ? new zE(EE, ((EE, mE, XE) => {
+          this.lastHidReadingMs = performance.now(), this.feed(EE, mE, "player", XE)
         }), this.publishStatus) : null;
-        const jk = xk("accelerometer") && xk("gyroscope");
-        this.phoneBlocked = Fk() && !jk, this.phone = Fk() && jk ? new Zk(((kk, Rk, jk) => {
-          performance.now() - this.lastHidReadingMs >= 500 && this.feed(kk, Rk, "local", jk)
-        }), this.publishStatus) : null, Yk.l.subscribe(yk.h, this.syncWithSettings), Tk.f.onConnectedPadsChanged((() => {
-          this.syncWithSettings((0, yk.j)()), this.publishStatus()
-        })), this.syncWithSettings((0, yk.j)())
+        const XE = KE("accelerometer") && KE("gyroscope");
+        this.phoneBlocked = iE() && !XE, this.phone = iE() && XE ? new RE(((EE, mE, XE) => {
+          performance.now() - this.lastHidReadingMs >= 500 && this.feed(EE, mE, "local", XE)
+        }), this.publishStatus) : null, OE.n.subscribe(qE.f, this.syncWithSettings), UE.d.onConnectedPadsChanged((() => {
+          this.syncWithSettings((0, qE.i)()), this.publishStatus()
+        })), this.syncWithSettings((0, qE.i)())
       }
       isSupported() {
         return null !== this.hid || null !== this.phone
       }
       getStatus() {
-        var kk, Rk, jk, rk;
+        var EE, mE, XE, uE;
         return {
           hidSupported: null !== this.hid,
           hidBlocked: this.hidBlocked,
           phoneSupported: null !== this.phone,
           phoneBlocked: this.phoneBlocked,
-          controllers: null !== (kk = null === (Rk = this.hid) || void 0 === Rk ? void 0 : Rk.getConnectedKinds()) && void 0 !== kk ? kk : [],
-          phoneMotion: null !== (jk = null === (rk = this.phone) || void 0 === rk ? void 0 : rk.getState()) && void 0 !== jk ? jk : "off",
-          padConnected: Tk.f.hasConnectedPad()
+          controllers: null !== (EE = null === (mE = this.hid) || void 0 === mE ? void 0 : mE.getConnectedKinds()) && void 0 !== EE ? EE : [],
+          phoneMotion: null !== (XE = null === (uE = this.phone) || void 0 === uE ? void 0 : uE.getState()) && void 0 !== XE ? XE : "off",
+          padConnected: UE.d.hasConnectedPad()
         }
       }
       async connectController() {
@@ -7316,527 +7581,527 @@ export const modules = {
         this.hid && !await this.hid.hasGrantedController() && await this.hid.request()
       }
       async allowPhoneMotion() {
-        var kk;
-        await (null === (kk = this.phone) || void 0 === kk ? void 0 : kk.requestPermission())
+        var EE;
+        await (null === (EE = this.phone) || void 0 === EE ? void 0 : EE.requestPermission())
       }
       drainLookDelta() {
-        const kk = performance.now();
-        kk - this.lastDrainMs > 500 && this.discardPending(), this.lastDrainMs = kk;
-        const Rk = {
+        const EE = performance.now();
+        EE - this.lastDrainMs > 500 && this.discardPending(), this.lastDrainMs = EE;
+        const mE = {
           yawDeg: this.pendingYawDeg,
           pitchDeg: this.pendingPitchDeg
         };
         this.pendingYawDeg = 0, this.pendingPitchDeg = 0;
-        const jk = (0, yk.j)();
-        return jk.gyroAiming && (kk => {
+        const XE = (0, qE.i)();
+        return XE.gyroAiming && (EE => {
           let {
-            activation: Rk,
-            isHeld: jk,
-            useButton: rk,
-            gyroButton: Yk
-          } = kk;
-          return "always" === Rk || jk("aiming" === Rk ? rk : Yk)
+            activation: mE,
+            isHeld: XE,
+            useButton: uE,
+            gyroButton: OE
+          } = EE;
+          return "always" === mE || XE("aiming" === mE ? uE : OE)
         })({
-          activation: jk.gyroActivation,
-          isHeld: kk => ck.b.isButtonHeld(kk),
-          useButton: (0, wk.k)("use"),
-          gyroButton: jk.gyroButton
-        }) ? ((kk, Rk) => ({
-          KJ: -kk.yawDeg * Rk * Ak,
-          HJ: -kk.pitchDeg * Rk * Ak
-        }))(Rk, jk.gyroSensitivity) : Xk
+          activation: XE.gyroActivation,
+          isHeld: EE => DE.e.isButtonHeld(EE),
+          useButton: (0, lE.g)("use"),
+          gyroButton: XE.gyroButton
+        }) ? ((EE, mE) => ({
+          Gw: -EE.yawDeg * mE * IE,
+          mG: -EE.pitchDeg * mE * IE
+        }))(mE, XE.gyroSensitivity) : fE
       }
       discardPending() {
         this.pendingYawDeg = 0, this.pendingPitchDeg = 0
       }
-      injectMotion(kk, Rk) {
-        this.feed(kk, Rk, "local", "injected")
+      injectMotion(EE, mE) {
+        this.feed(EE, mE, "local", "injected")
       }
       getCalibration() {
         return this.processor.getCalibration()
       }
-      feed(kk, Rk, jk, rk) {
-        this.source !== rk && (this.processor.reset(), this.source = rk);
-        const Yk = this.processor.process(kk, Rk, jk);
-        this.pendingYawDeg += Yk.yawDeg, this.pendingPitchDeg += Yk.pitchDeg
+      feed(EE, mE, XE, uE) {
+        this.source !== uE && (this.processor.reset(), this.source = uE);
+        const OE = this.processor.process(EE, mE, XE);
+        this.pendingYawDeg += OE.yawDeg, this.pendingPitchDeg += OE.pitchDeg
       }
     }
-    let Nk = null;
-    const vk = () => (Nk || (Nk = new Jk), Nk),
-      fk = () => {
-        const [kk, Rk] = (0, rk.useState)((() => vk().getStatus()));
-        return (0, Qk.e)(tk, Rk), (0, rk.useEffect)((() => {
-          Rk(vk().getStatus())
-        }), []), kk
+    let WE = null;
+    const xE = () => (WE || (WE = new gE), WE),
+      NE = () => {
+        const [EE, mE] = (0, uE.useState)((() => xE().getStatus()));
+        return (0, pE.c)(BE, mE), (0, uE.useEffect)((() => {
+          mE(xE().getStatus())
+        }), []), EE
       }
   },
-  12770: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      B: () => Sk,
-      D: () => Ik,
-      e: () => lk,
-      f: () => ck,
-      i: () => rk,
-      m: () => Tk,
-      o: () => yk,
-      q: () => Uk,
-      u: () => Bk,
-      w: () => Dk,
-      x: () => qk
+  12749: (EE, mE, XE) => {
+    XE.d(mE, {
+      C: () => bE,
+      E: () => JE,
+      c: () => yE,
+      g: () => DE,
+      i: () => uE,
+      m: () => UE,
+      n: () => qE,
+      p: () => CE,
+      t: () => oE,
+      v: () => AE,
+      z: () => HE
     });
-    const rk = kk => "dualShock4" === kk || "dualSense" === kk,
-      Yk = 1356,
-      Qk = 1406,
-      wk = [{
-        vendorId: Yk,
+    const uE = EE => "dualShock4" === EE || "dualSense" === EE,
+      OE = 1356,
+      pE = 1406,
+      lE = [{
+        vendorId: OE,
         productId: 1476,
         kind: "dualShock4"
       }, {
-        vendorId: Yk,
+        vendorId: OE,
         productId: 2508,
         kind: "dualShock4"
       }, {
-        vendorId: Yk,
+        vendorId: OE,
         productId: 2976,
         kind: "dualShock4"
       }, {
-        vendorId: Yk,
+        vendorId: OE,
         productId: 3302,
         kind: "dualSense"
       }, {
-        vendorId: Yk,
+        vendorId: OE,
         productId: 3570,
         kind: "dualSense"
       }, {
-        vendorId: Qk,
+        vendorId: pE,
         productId: 8201,
         kind: "switchPro"
       }, {
-        vendorId: Qk,
+        vendorId: pE,
         productId: 8198,
         kind: "joyConLeft"
       }, {
-        vendorId: Qk,
+        vendorId: pE,
         productId: 8199,
         kind: "joyConRight"
       }],
-      Tk = wk.map((kk => {
+      UE = lE.map((EE => {
         let {
-          vendorId: Rk,
-          productId: jk
-        } = kk;
+          vendorId: mE,
+          productId: XE
+        } = EE;
         return {
-          vendorId: Rk,
-          productId: jk
+          vendorId: mE,
+          productId: XE
         }
       })),
-      ck = (kk, Rk) => {
-        var jk, rk;
-        return null !== (jk = null === (rk = wk.find((jk => jk.vendorId === kk && jk.productId === Rk))) || void 0 === rk ? void 0 : rk.kind) && void 0 !== jk ? jk : null
+      DE = (EE, mE) => {
+        var XE, uE;
+        return null !== (XE = null === (uE = lE.find((XE => XE.vendorId === EE && XE.productId === mE))) || void 0 === uE ? void 0 : uE.kind) && void 0 !== XE ? XE : null
       },
-      yk = {
+      qE = {
         dualShock4: "DualShock 4",
         dualSense: "DualSense",
         switchPro: "Switch Pro Controller",
         joyConLeft: "Joy-Con (L)",
         joyConRight: "Joy-Con (R)"
       },
-      Uk = {
+      CE = {
         dualSense: 0,
         dualShock4: 0,
         switchPro: 0,
         joyConRight: 1,
         joyConLeft: 2
       },
-      Ak = 2e3 / 32767,
-      Ck = 1 / 8192,
-      Ek = 936 / 13371,
-      Gk = (kk, Rk, jk) => ({
-        x: kk.getInt16(Rk, !0) * jk,
-        y: kk.getInt16(Rk + 2, !0) * jk,
-        z: kk.getInt16(Rk + 4, !0) * jk
+      IE = 2e3 / 32767,
+      cE = 1 / 8192,
+      LE = 936 / 13371,
+      ME = (EE, mE, XE) => ({
+        x: EE.getInt16(mE, !0) * XE,
+        y: EE.getInt16(mE + 2, !0) * XE,
+        z: EE.getInt16(mE + 4, !0) * XE
       }),
-      Lk = kk => 0 === kk.x && 0 === kk.y && 0 === kk.z,
-      Dk = (kk, Rk, jk) => null === Rk ? null : "dualShock4" === kk ? 16 * (jk - Rk & 65535) / 3 / 1e6 : (jk - Rk >>> 0) / 3 / 1e6,
-      bk = (kk, Rk) => "joyConRight" === Rk ? {
-        x: kk.y,
-        y: -kk.z,
-        z: -kk.x
+      eE = EE => 0 === EE.x && 0 === EE.y && 0 === EE.z,
+      AE = (EE, mE, XE) => null === mE ? null : "dualShock4" === EE ? 16 * (XE - mE & 65535) / 3 / 1e6 : (XE - mE >>> 0) / 3 / 1e6,
+      PE = (EE, mE) => "joyConRight" === mE ? {
+        x: EE.y,
+        y: -EE.z,
+        z: -EE.x
       } : {
-        x: -kk.y,
-        y: kk.z,
-        z: -kk.x
+        x: -EE.y,
+        y: EE.z,
+        z: -EE.x
       },
-      Bk = (kk, Rk, jk, Yk) => rk(kk) ? ((kk, Rk, jk, rk) => {
-        const Yk = ((kk, Rk, jk) => "dualShock4" === kk ? 1 === Rk && jk >= 63 ? 0 : 17 === Rk && jk >= 65 ? 2 : null : 1 === Rk && jk >= 62 ? 0 : 49 === Rk && jk >= 63 ? 1 : null)(kk, Rk, jk.byteLength);
-        if (null === Yk) return null;
-        if (2976 === rk && 1 === Rk && 0 !== (4 & jk.getUint8(30))) return null;
-        const Qk = Yk + ("dualShock4" === kk ? 12 : 15),
-          wk = Gk(jk, Qk, Ak),
-          Tk = Gk(jk, Qk + 6, Ck);
-        return Lk(wk) && Lk(Tk) ? null : {
+      oE = (EE, mE, XE, OE) => uE(EE) ? ((EE, mE, XE, uE) => {
+        const OE = ((EE, mE, XE) => "dualShock4" === EE ? 1 === mE && XE >= 63 ? 0 : 17 === mE && XE >= 65 ? 2 : null : 1 === mE && XE >= 62 ? 0 : 49 === mE && XE >= 63 ? 1 : null)(EE, mE, XE.byteLength);
+        if (null === OE) return null;
+        if (2976 === uE && 1 === mE && 0 !== (4 & XE.getUint8(30))) return null;
+        const pE = OE + ("dualShock4" === EE ? 12 : 15),
+          lE = ME(XE, pE, IE),
+          UE = ME(XE, pE + 6, cE);
+        return eE(lE) && eE(UE) ? null : {
           readings: [{
-            gyro: wk,
-            accel: Tk
+            gyro: lE,
+            accel: UE
           }],
           dtSec: null,
-          sensorClock: "dualShock4" === kk ? jk.getUint16(Yk + 9, !0) : jk.getUint32(Yk + 27, !0)
+          sensorClock: "dualShock4" === EE ? XE.getUint16(OE + 9, !0) : XE.getUint32(OE + 27, !0)
         }
-      })(kk, Rk, jk, Yk) : ((kk, Rk, jk) => {
-        if (48 !== Rk && 49 !== Rk || jk.byteLength < 48) return null;
-        const rk = [];
-        for (let Yk = 0; Yk < 3; Yk++) {
-          const Rk = Gk(jk, 12 + 12 * Yk, 244e-6),
-            Qk = Gk(jk, 18 + 12 * Yk, Ek);
-          if (Lk(Qk) && Lk(Rk)) return null;
-          rk.push({
-            gyro: bk(Qk, kk),
-            accel: bk(Rk, kk)
+      })(EE, mE, XE, OE) : ((EE, mE, XE) => {
+        if (48 !== mE && 49 !== mE || XE.byteLength < 48) return null;
+        const uE = [];
+        for (let OE = 0; OE < 3; OE++) {
+          const mE = ME(XE, 12 + 12 * OE, 244e-6),
+            pE = ME(XE, 18 + 12 * OE, LE);
+          if (eE(pE) && eE(mE)) return null;
+          uE.push({
+            gyro: PE(pE, EE),
+            accel: PE(mE, EE)
           })
         }
         return {
-          readings: rk,
+          readings: uE,
           dtSec: .005,
           sensorClock: null
         }
-      })(kk, Rk, jk),
-      Ik = 1,
-      dk = [0, 1, 64, 64, 0, 1, 64, 64],
-      lk = (kk, Rk, jk) => new Uint8Array([15 & kk, ...dk, Rk, ...jk]),
-      Sk = [{
+      })(EE, mE, XE),
+      JE = 1,
+      TE = [0, 1, 64, 64, 0, 1, 64, 64],
+      yE = (EE, mE, XE) => new Uint8Array([15 & EE, ...TE, mE, ...XE]),
+      bE = [{
         subcommand: 64,
         args: [1]
       }, {
         subcommand: 3,
         args: [48]
       }],
-      qk = {
+      HE = {
         dualShock4: [2, 5],
         dualSense: [5]
       }
   },
-  12016: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      c: () => Jk,
-      e: () => uk,
-      i: () => Sk,
-      l: () => Ek.l,
-      p: () => fk,
-      t: () => vk,
-      u: () => qk,
-      v: () => ik,
-      y: () => Ek.t,
-      z: () => Ek.z,
-      C: () => Pk,
-      G: () => Ek.H,
-      K: () => Zk
+  12041: (EE, mE, XE) => {
+    XE.d(mE, {
+      e: () => gE,
+      h: () => vE,
+      i: () => bE,
+      m: () => LE.k,
+      p: () => NE,
+      t: () => xE,
+      u: () => HE,
+      x: () => FE,
+      z: () => LE.s,
+      A: () => LE.w,
+      D: () => nE,
+      E: () => LE.C,
+      H: () => RE
     });
-    var rk = jk(76),
-      Yk = jk(21),
-      Qk = jk(29),
-      wk = jk(1963),
-      Tk = jk(1650),
-      ck = jk(11989),
-      yk = jk(12019),
-      Uk = jk(11953),
-      Ak = jk(11946),
-      Ck = jk(12028),
-      Ek = jk(1888),
-      Gk = jk(11950),
-      Lk = jk(12496),
-      Dk = jk(6829),
-      bk = jk(796);
-    class Bk {
-      constructor(kk) {
-        this.deps = kk, this.pads = new Map
+    var uE = XE(86),
+      OE = XE(25),
+      pE = XE(33),
+      lE = XE(1979),
+      UE = XE(1649),
+      DE = XE(12011),
+      qE = XE(12044),
+      CE = XE(11974),
+      IE = XE(11968),
+      cE = XE(12046),
+      LE = XE(1912),
+      ME = XE(11971),
+      eE = XE(12463),
+      AE = XE(6841),
+      PE = XE(799);
+    class oE {
+      constructor(EE) {
+        this.deps = EE, this.pads = new Map
       }
-      observe(kk, Rk, jk) {
+      observe(EE, mE, XE) {
         if (!this.deps.touchOnly) return;
-        const rk = this.pads.get(Rk.id);
-        "proven" !== rk && jk ? (this.pads.set(Rk.id, "proven"), void 0 !== rk && this.deps.onReleased(Rk, kk, kk.timestampMs - rk)) : void 0 === rk && (this.pads.set(Rk.id, kk.timestampMs), this.deps.onHeld(Rk, kk)), this.deps.setMayHide("proven" === this.pads.get(Rk.id))
+        const uE = this.pads.get(mE.id);
+        "proven" !== uE && XE ? (this.pads.set(mE.id, "proven"), void 0 !== uE && this.deps.onReleased(mE, EE, EE.timestampMs - uE)) : void 0 === uE && (this.pads.set(mE.id, EE.timestampMs), this.deps.onHeld(mE, EE)), this.deps.setMayHide("proven" === this.pads.get(mE.id))
       }
     }
-    const Ik = kk => kk.values.flatMap(((kk, Rk) => kk >= Gk.L ? [String(Rk)] : [])).join(",") || "none",
-      dk = (kk, Rk, rk, Yk, Qk) => {
-        const wk = (0, Ek.f)(),
-          Tk = document.visibilityState,
-          ck = document.hasFocus(),
-          yk = "held" === kk ? "touch HUD pad held" : "touch HUD pad released";
-        Promise.all([Promise.resolve().then((() => jk(5890))), Promise.resolve().then((() => jk(1671))), Promise.resolve().then((() => jk(835)))]).then((jk => {
+    const JE = EE => EE.values.flatMap(((EE, mE) => EE >= ME.K ? [String(mE)] : [])).join(",") || "none",
+      TE = (EE, mE, uE, OE, pE) => {
+        const lE = (0, LE.e)(),
+          UE = document.visibilityState,
+          DE = document.hasFocus(),
+          qE = "held" === EE ? "touch HUD pad held" : "touch HUD pad released";
+        Promise.all([Promise.resolve().then((() => XE(5875))), Promise.resolve().then((() => XE(1663))), Promise.resolve().then((() => XE(848)))]).then((XE => {
           let [{
-            logControllerHudHoldToGtag: Uk
+            logControllerHudHoldToGtag: CE
           }, {
-            logClientLineFromEveryPage: Ak
+            logClientLineFromEveryPage: IE
           }, {
-            siteUsed: Ck
-          }] = jk;
-          Uk(kk, Rk.family, null === Qk ? void 0 : Math.round(Qk / 1e3)), Ak(yk, lk(Rk, rk, Yk, Qk, wk, Tk, ck, Ck))
+            siteUsed: cE
+          }] = XE;
+          CE(EE, mE.family, null === pE ? void 0 : Math.round(pE / 1e3)), IE(qE, yE(mE, uE, OE, pE, lE, UE, DE, cE))
         }), (() => {}))
       },
-      lk = (kk, Rk, jk, rk, Yk, Qk, wk, Tk) => {
-        var ck;
-        const yk = {
-          pad_id: kk.id.slice(0, 120),
-          pad_family: kk.family,
-          pad_mapping: null !== (ck = null === jk || void 0 === jk ? void 0 : jk.mapping) && void 0 !== ck ? ck : "unread",
-          pad_axes: jk ? String(jk.axes.length) : "unread",
-          pad_buttons: jk ? String(jk.buttons.length) : "unread",
-          pressed: Ik(Rk),
-          ms_since_touch: null === Yk ? "none" : String(Math.round(Rk.timestampMs - Yk)),
-          visibility: Qk,
-          focused: String(wk),
-          site: Tk
+      yE = (EE, mE, XE, uE, OE, pE, lE, UE) => {
+        var DE;
+        const qE = {
+          pad_id: EE.id.slice(0, 120),
+          pad_family: EE.family,
+          pad_mapping: null !== (DE = null === XE || void 0 === XE ? void 0 : XE.mapping) && void 0 !== DE ? DE : "unread",
+          pad_axes: XE ? String(XE.axes.length) : "unread",
+          pad_buttons: XE ? String(XE.buttons.length) : "unread",
+          pressed: JE(mE),
+          ms_since_touch: null === OE ? "none" : String(Math.round(mE.timestampMs - OE)),
+          visibility: pE,
+          focused: String(lE),
+          site: UE
         };
-        return null !== rk && (yk.held_ms = String(Math.round(rk))), yk
+        return null !== uE && (qE.held_ms = String(Math.round(uE))), qE
       };
-    const Sk = kk => !kk.repeat && !(0, Lk.d)(kk.key),
-      qk = "PadHidesCursor";
-    let nk = !1;
-    const Kk = kk => {
-        kk !== nk && (nk = kk, document.documentElement.classList.toggle(qk, kk))
+    const bE = EE => !EE.repeat && !(0, eE.c)(EE.key),
+      HE = "PadHidesCursor";
+    let hE = !1;
+    const jE = EE => {
+        EE !== hE && (hE = EE, document.documentElement.classList.toggle(HE, EE))
       },
-      ak = new class {
+      zE = new class {
         constructor() {
           this.buttonsDown = [], this.stickAnchors = [null, null], this.lastActivityMs = -1 / 0, this.onlyMovedOn = !1
         }
-        observe(kk) {
-          let Rk = !1,
-            jk = !1;
-          kk.values.forEach(((kk, rk) => {
-            const Yk = kk >= (this.buttonsDown[rk] ? Gk.M : Gk.L);
-            Yk && !this.buttonsDown[rk] && (Rk = !0, jk = !0), this.buttonsDown[rk] = Yk
+        observe(EE) {
+          let mE = !1,
+            XE = !1;
+          EE.values.forEach(((EE, uE) => {
+            const OE = EE >= (this.buttonsDown[uE] ? ME.L : ME.K);
+            OE && !this.buttonsDown[uE] && (mE = !0, XE = !0), this.buttonsDown[uE] = OE
           }));
-          return [kk.leftStick, kk.rightStick].forEach(((kk, rk) => {
-            const Yk = this.stickAnchors[rk];
-            Math.hypot(kk.x, kk.y) < (Yk ? Gk.M : .3) ? this.stickAnchors[rk] = null : (!Yk || Math.hypot(kk.x - Yk.x, kk.y - Yk.y) >= .3) && (this.stickAnchors[rk] = {
-              x: kk.x,
-              y: kk.y
-            }, Rk = !0, jk ||= !Yk)
-          })), Rk && (this.lastActivityMs = kk.timestampMs), this.onlyMovedOn = Rk && !jk, Rk
+          return [EE.leftStick, EE.rightStick].forEach(((EE, uE) => {
+            const OE = this.stickAnchors[uE];
+            Math.hypot(EE.x, EE.y) < (OE ? ME.L : .3) ? this.stickAnchors[uE] = null : (!OE || Math.hypot(EE.x - OE.x, EE.y - OE.y) >= .3) && (this.stickAnchors[uE] = {
+              x: EE.x,
+              y: EE.y
+            }, mE = !0, XE ||= !OE)
+          })), mE && (this.lastActivityMs = EE.timestampMs), this.onlyMovedOn = mE && !XE, mE
         }
         wasOnlyMoveOn() {
           return this.onlyMovedOn
         }
-        isHolding(kk) {
-          return !(kk - this.lastActivityMs >= 1e3) && (this.buttonsDown.some((kk => kk)) || this.stickAnchors.some((kk => null !== kk)))
+        isHolding(EE) {
+          return !(EE - this.lastActivityMs >= 1e3) && (this.buttonsDown.some((EE => EE)) || this.stickAnchors.some((EE => null !== EE)))
         }
         isStickOffRest() {
-          return this.stickAnchors.some((kk => null !== kk))
+          return this.stickAnchors.some((EE => null !== EE))
         }
         reset() {
           this.buttonsDown = [], this.stickAnchors = [null, null], this.lastActivityMs = -1 / 0, this.onlyMovedOn = !1
         }
       },
-      pk = (zk = () => Ak.f.getActiveGamepad(), new Bk({
-        touchOnly: "touchOnly" === (0, bk.b)(),
-        setMayHide: Ek.v,
-        onHeld: (kk, Rk) => {
-          dk("held", kk, Rk, zk(), null)
+      QE = (SE = () => IE.d.getActiveGamepad(), new oE({
+        touchOnly: "touchOnly" === (0, PE.d)(),
+        setMayHide: LE.v,
+        onHeld: (EE, mE) => {
+          TE("held", EE, mE, SE(), null)
         },
-        onReleased: (kk, Rk, jk) => {
-          dk("released", kk, Rk, zk(), jk)
+        onReleased: (EE, mE, XE) => {
+          TE("released", EE, mE, SE(), XE)
         }
       }));
-    var zk;
-    let Fk = null,
-      Hk = !1;
-    const Zk = () => Hk;
-    let tk = null,
-      Xk = !1,
-      xk = null;
-    const Jk = () => xk;
-    let Nk = !1;
-    const vk = (kk, Rk) => {
-        if (!ak.observe(kk)) return !1;
-        if (pk.observe(kk, Rk, ak.isStickOffRest()), Nk && ak.wasOnlyMoveOn() && !(0, Ek.l)()) return !1;
-        Nk = !1, Hk = !1;
-        const jk = !(0, Ek.l)();
-        return jk && (Fk = kk, xk = !nk && Xk && tk ? {
-          ...tk
-        } : null), Xk = !1, (0, Ek.t)("gamepad"), Kk(!0), (0, Ck.l)((0, ck.l)()), jk
+    var SE;
+    let iE = null,
+      sE = !1;
+    const RE = () => sE;
+    let BE = null,
+      fE = !1,
+      KE = null;
+    const gE = () => KE;
+    let WE = !1;
+    const xE = (EE, mE) => {
+        if (!zE.observe(EE)) return !1;
+        if (QE.observe(EE, mE, zE.isStickOffRest()), WE && zE.wasOnlyMoveOn() && !(0, LE.k)()) return !1;
+        WE = !1, sE = !1;
+        const XE = !(0, LE.k)();
+        return XE && (iE = EE, KE = !hE && fE && BE ? {
+          ...BE
+        } : null), fE = !1, (0, LE.s)("gamepad"), jE(!0), (0, cE.g)((0, DE.k)()), XE
       },
-      fk = kk => !(0, Ek.l)() || kk === Fk,
-      ik = () => {
-        ak.reset()
+      NE = EE => !(0, LE.k)() || EE === iE,
+      FE = () => {
+        zE.reset()
       },
-      Vk = () => {
-        const kk = Yk.c.get("activeInputDevice"),
-          Rk = "gamepad" === kk ? Ak.f.getActivePad() : null;
+      wE = () => {
+        const EE = OE.e.get("activeInputDevice"),
+          mE = "gamepad" === EE ? IE.d.getActivePad() : null;
         return {
-          device: kk,
-          inGame: (0, Tk.A)(),
-          padMovesMouse: null !== Rk && (0, Uk.d)(Rk.id)
+          device: EE,
+          inGame: (0, UE.u)(),
+          padMovesMouse: null !== mE && (0, CE.i)(mE.id)
         }
       },
-      sk = kk => {
-        document.pointerLockElement ? tk = null : (tk ??= {
+      GE = EE => {
+        document.pointerLockElement ? BE = null : (BE ??= {
           x: 0,
           y: 0
-        }, tk.x = kk.clientX, tk.y = kk.clientY)
+        }, BE.x = EE.clientX, BE.y = EE.clientY)
       },
-      uk = () => {
-        const kk = new Dk.e,
-          Rk = Rk => {
-            kk.reset(), Nk = !1, (0, Ek.t)(Rk)
+      vE = () => {
+        const EE = new AE.b,
+          mE = mE => {
+            EE.reset(), WE = !1, (0, LE.s)(mE)
           },
-          jk = kk => {
-            if (kk.isTrusted) {
-              if (kk instanceof KeyboardEvent) {
-                if ((0, Ek.p)(kk), !Sk(kk)) return;
-                Hk = !0
+          XE = EE => {
+            if (EE.isTrusted) {
+              if (EE instanceof KeyboardEvent) {
+                if ((0, LE.p)(EE), !bE(EE)) return;
+                sE = !0
               }
-              if (kk instanceof PointerEvent && "touch" === kk.pointerType) return tk = null, void Rk("touch");
-              kk instanceof PointerEvent && (sk(kk), Xk = !0), ("pointerdown" !== kk.type || (kk => {
+              if (EE instanceof PointerEvent && "touch" === EE.pointerType) return BE = null, void mE("touch");
+              EE instanceof PointerEvent && (GE(EE), fE = !0), ("pointerdown" !== EE.type || (EE => {
                 let {
-                  device: Rk,
-                  inGame: jk,
-                  padMovesMouse: rk
-                } = kk;
-                return !("gamepad" === Rk && rk && jk)
-              })(Vk())) && Rk("keyboardMouse")
+                  device: mE,
+                  inGame: XE,
+                  padMovesMouse: uE
+                } = EE;
+                return !("gamepad" === mE && uE && XE)
+              })(wE())) && mE("keyboardMouse")
             }
           },
-          rk = kk => {
-            kk.isTrusted && (tk = null, Rk("touch"))
+          uE = EE => {
+            EE.isTrusted && (BE = null, mE("touch"))
           },
-          wk = kk => {
-            kk.isTrusted && "touch" !== kk.pointerType && !kk.relatedTarget && (tk = null)
+          lE = EE => {
+            EE.isTrusted && "touch" !== EE.pointerType && !EE.relatedTarget && (BE = null)
           },
-          Tk = jk => {
-            if (!jk.isTrusted || "touch" === jk.pointerType) return;
-            sk(jk);
-            const rk = jk.movementX || 0,
-              Qk = jk.movementY || 0;
-            if (0 === rk && 0 === Qk) return;
-            if (Xk = !0, Kk(!1), "keyboardMouse" === Yk.c.get("activeInputDevice")) return;
-            const wk = ak.isHolding(jk.timeStamp),
-              Tk = Vk(),
-              ck = (kk => {
+          UE = XE => {
+            if (!XE.isTrusted || "touch" === XE.pointerType) return;
+            GE(XE);
+            const uE = XE.movementX || 0,
+              pE = XE.movementY || 0;
+            if (0 === uE && 0 === pE) return;
+            if (fE = !0, jE(!1), "keyboardMouse" === OE.e.get("activeInputDevice")) return;
+            const lE = zE.isHolding(XE.timeStamp),
+              UE = wE(),
+              DE = (EE => {
                 let {
-                  device: Rk,
-                  inGame: jk,
-                  padMovesMouse: rk,
-                  padHolding: Yk
-                } = kk;
-                return ("gamepad" !== Rk || !rk) && "keyboardMouse" !== Rk && (jk || !Yk)
+                  device: mE,
+                  inGame: XE,
+                  padMovesMouse: uE,
+                  padHolding: OE
+                } = EE;
+                return ("gamepad" !== mE || !uE) && "keyboardMouse" !== mE && (XE || !OE)
               })({
-                ...Tk,
-                inGame: Tk.inGame && (0, yk.f)(),
-                padHolding: wk
+                ...UE,
+                inGame: UE.inGame && (0, qE.d)(),
+                padHolding: lE
               });
-            ck && kk.add(rk, Qk, jk.timeStamp) && (Rk("keyboardMouse"), Nk = ak.isStickOffRest())
+            DE && EE.add(uE, pE, XE.timeStamp) && (mE("keyboardMouse"), WE = zE.isStickOffRest())
           },
-          ck = kk => {
-            Kk("gamepad" === kk)
+          DE = EE => {
+            jE("gamepad" === EE)
           },
-          Uk = {
+          CE = {
             capture: !0,
             passive: !0
           };
-        window.addEventListener("keydown", jk, Uk), window.addEventListener("pointerdown", jk, Uk), window.addEventListener("wheel", jk, Uk), window.addEventListener("touchstart", rk, Uk), window.addEventListener("pointermove", Tk, Uk), window.addEventListener("pointerout", wk, Uk);
-        const Ak = Qk.l.subscribe("appManagerUpdated|activeInputDevice", ck);
-        return ck(Yk.c.get("activeInputDevice")), () => {
-          window.removeEventListener("keydown", jk, Uk), window.removeEventListener("pointerdown", jk, Uk), window.removeEventListener("wheel", jk, Uk), window.removeEventListener("touchstart", rk, Uk), window.removeEventListener("pointermove", Tk, Uk), window.removeEventListener("pointerout", wk, Uk), tk = null, Qk.l.unsubscribe(Ak), Kk(!1)
+        window.addEventListener("keydown", XE, CE), window.addEventListener("pointerdown", XE, CE), window.addEventListener("wheel", XE, CE), window.addEventListener("touchstart", uE, CE), window.addEventListener("pointermove", UE, CE), window.addEventListener("pointerout", lE, CE);
+        const IE = pE.n.subscribe("appManagerUpdated|activeInputDevice", DE);
+        return DE(OE.e.get("activeInputDevice")), () => {
+          window.removeEventListener("keydown", XE, CE), window.removeEventListener("pointerdown", XE, CE), window.removeEventListener("wheel", XE, CE), window.removeEventListener("touchstart", uE, CE), window.removeEventListener("pointermove", UE, CE), window.removeEventListener("pointerout", lE, CE), BE = null, pE.n.unsubscribe(IE), jE(!1)
         }
       },
-      Pk = () => {
-        const [kk, Rk] = (0, rk.useState)(ck.l);
-        return (0, wk.e)(ck.e, (() => {
-          Rk((0, ck.l)())
-        })), (0, wk.e)(Ak.d, (() => {
-          Rk((0, ck.l)())
-        })), kk
+      nE = () => {
+        const [EE, mE] = (0, uE.useState)(DE.k);
+        return (0, lE.c)(DE.e, (() => {
+          mE((0, DE.k)())
+        })), (0, lE.c)(IE.c, (() => {
+          mE((0, DE.k)())
+        })), EE
       }
   },
-  11991: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      b: () => rk,
-      d: () => Yk
+  12013: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => uE,
+      e: () => OE
     });
-    const rk = ["xbox", "playstation", "nintendo", "steamdeck", "generic"],
-      Yk = kk => rk.includes(kk)
+    const uE = ["xbox", "playstation", "nintendo", "steamdeck", "generic"],
+      OE = EE => uE.includes(EE)
   },
-  12019: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      d: () => yk,
-      f: () => Uk,
-      j: () => ck,
-      n: () => Tk
+  12044: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => qE,
+      d: () => CE,
+      g: () => DE,
+      j: () => UE
     });
-    var rk = jk(21),
-      Yk = jk(2194),
-      Qk = jk(2378);
-    const wk = new Map,
-      Tk = (kk, Rk) => (wk.has(kk) && console.warn(`Gameplay blocker "${kk}" registered twice; the newer one replaces it.`), wk.set(kk, Rk), () => {
-        wk.get(kk) === Rk && wk.delete(kk)
+    var uE = XE(25),
+      OE = XE(2200),
+      pE = XE(2394);
+    const lE = new Map,
+      UE = (EE, mE) => (lE.has(EE) && console.warn(`Gameplay blocker "${EE}" registered twice; the newer one replaces it.`), lE.set(EE, mE), () => {
+        lE.get(EE) === mE && lE.delete(EE)
       }),
-      ck = () => (0, Qk.f)(document.activeElement),
-      yk = function() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-        for (const [Rk, jk] of wk)
-          if (!kk.includes(Rk) && jk()) return Rk;
+      DE = () => (0, pE.f)(document.activeElement),
+      qE = function() {
+        let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+        for (const [mE, XE] of lE)
+          if (!EE.includes(mE) && XE()) return mE;
         return null
       },
-      Uk = function() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-        return "inGame" === rk.c.get("gameState") && (!(0, Yk.w)() && (!ck() && null === yk(kk)))
+      CE = function() {
+        let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+        return "inGame" === uE.e.get("gameState") && (!(0, OE.v)() && (!DE() && null === qE(EE)))
       }
   },
-  12762: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      c: () => ck
+  12735: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => DE
     });
-    var rk = jk(21),
-      Yk = jk(3027),
-      Qk = jk(1828),
-      wk = jk(1888),
-      Tk = jk(6688);
-    const ck = async () => {
-      if ((0, wk.l)()) {
-        if (!0 !== await Qk.NotificationProvider.showPromptPopup({
+    var uE = XE(25),
+      OE = XE(2992),
+      pE = XE(1850),
+      lE = XE(1912),
+      UE = XE(6700);
+    const DE = async () => {
+      if ((0, lE.k)()) {
+        if (!0 !== await pE.NotificationProvider.showPromptPopup({
             title: "controller:menusLeaveGameTitle",
             confirmText: "controller:menusLeaveGameLeave",
             cancelText: "controller:menusLeaveGameStay",
             tone: "destructive"
-          }).getResult() || "inGame" !== rk.c.get("gameState")) return
+          }).getResult() || "inGame" !== uE.e.get("gameState")) return
       }
-      const kk = await (0, Tk.c)();
-      "stay" !== kk && "inGame" === rk.c.get("gameState") && ("save" === kk && (0, Tk.g)(), (0, Yk.f)())
+      const EE = await (0, UE.e)();
+      "stay" !== EE && "inGame" === uE.e.get("gameState") && ("save" === EE && (0, UE.j)(), (0, OE.d)())
     }
   },
-  11950: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      A: () => dk,
-      E: () => bk,
-      F: () => Dk,
-      J: () => yk,
-      L: () => Ck,
-      M: () => Ek,
-      Q: () => Yk,
-      U: () => rk,
-      W: () => Sk,
-      Z: () => pk,
-      b: () => Zk,
-      bb: () => Hk,
-      c: () => zk,
-      cb: () => lk,
-      e: () => Uk,
-      f: () => ck,
-      g: () => Tk,
-      j: () => nk,
-      l: () => Bk,
-      p: () => qk,
-      q: () => Qk,
-      s: () => Ak,
-      v: () => Ik,
-      x: () => Fk
+  11971: (EE, mE, XE) => {
+    XE.d(mE, {
+      B: () => TE,
+      D: () => PE,
+      F: () => AE,
+      G: () => qE,
+      K: () => cE,
+      L: () => LE,
+      P: () => OE,
+      T: () => uE,
+      V: () => bE,
+      Y: () => QE,
+      Z: () => sE,
+      _: () => yE,
+      d: () => RE,
+      e: () => SE,
+      f: () => CE,
+      g: () => DE,
+      k: () => UE,
+      l: () => hE,
+      n: () => oE,
+      o: () => HE,
+      p: () => pE,
+      r: () => IE,
+      u: () => JE,
+      x: () => iE
     });
-    const rk = ["A", "B", "X", "Y", "LB", "RB", "LT", "RT", "View", "Menu", "LS", "RS", "Up", "Down", "Left", "Right", "Home"],
-      Yk = rk.length,
-      Qk = function() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+    const uE = ["A", "B", "X", "Y", "LB", "RB", "LT", "RT", "View", "Menu", "LS", "RS", "Up", "Down", "Left", "Right", "Home"],
+      OE = uE.length,
+      pE = function() {
+        let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
         return {
-          values: new Array(Yk).fill(0),
+          values: new Array(OE).fill(0),
           leftStick: {
             x: 0,
             y: 0
@@ -7845,209 +8110,209 @@ export const modules = {
             x: 0,
             y: 0
           },
-          timestampMs: kk
+          timestampMs: EE
         }
       },
-      wk = Object.fromEntries(rk.map(((kk, Rk) => [kk, Rk]))),
-      Tk = kk => wk[kk],
-      ck = function(kk, Rk) {
-        let jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .95;
-        const rk = Math.hypot(kk.x, kk.y);
-        if (rk <= Rk) return {
+      lE = Object.fromEntries(uE.map(((EE, mE) => [EE, mE]))),
+      UE = EE => lE[EE],
+      DE = function(EE, mE) {
+        let XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .95;
+        const uE = Math.hypot(EE.x, EE.y);
+        if (uE <= mE) return {
           x: 0,
           y: 0
         };
-        const Yk = Math.min(1, (rk - Rk) / Math.max(1e-4, jk - Rk));
+        const OE = Math.min(1, (uE - mE) / Math.max(1e-4, XE - mE));
         return {
-          x: kk.x / rk * Yk,
-          y: kk.y / rk * Yk
+          x: EE.x / uE * OE,
+          y: EE.y / uE * OE
         }
       },
-      yk = ["exponential", "linear", "boost"],
-      Uk = (kk, Rk) => {
-        const jk = Math.hypot(kk.x, kk.y);
-        if (0 === jk) return {
+      qE = ["exponential", "linear", "boost"],
+      CE = (EE, mE) => {
+        const XE = Math.hypot(EE.x, EE.y);
+        if (0 === XE) return {
           x: 0,
           y: 0
         };
-        const rk = ((kk, Rk) => {
-          const jk = Math.max(0, Math.min(1, kk));
-          return "linear" === Rk ? jk : jk * jk
-        })(jk, Rk);
+        const uE = ((EE, mE) => {
+          const XE = Math.max(0, Math.min(1, EE));
+          return "linear" === mE ? XE : XE * XE
+        })(XE, mE);
         return {
-          x: kk.x / jk * rk,
-          y: kk.y / jk * rk
+          x: EE.x / XE * uE,
+          y: EE.y / XE * uE
         }
       },
-      Ak = .5,
-      Ck = .3,
-      Ek = .2,
-      Gk = Tk("LT"),
-      Lk = Tk("RT"),
-      Dk = kk => kk === Gk || kk === Lk,
-      bk = (kk, Rk) => {
-        const jk = Tk(Rk);
-        return Dk(jk) ? kk[jk] > .35 : kk[jk] >= Ak
+      IE = .5,
+      cE = .3,
+      LE = .2,
+      ME = UE("LT"),
+      eE = UE("RT"),
+      AE = EE => EE === ME || EE === eE,
+      PE = (EE, mE) => {
+        const XE = UE(mE);
+        return AE(XE) ? EE[XE] > .35 : EE[XE] >= IE
       },
-      Bk = (kk, Rk) => kk.map(((kk, jk) => Dk(jk) ? Rk[jk] ? kk > .35 : kk >= .55 : kk >= Ak)),
-      Ik = ["Up", "Down", "Left", "Right"],
-      dk = kk => Ik.includes(kk),
-      lk = function(kk) {
-        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : .5;
-        return Math.hypot(kk.x, kk.y) < Rk ? null : Math.abs(kk.x) > Math.abs(kk.y) ? kk.x > 0 ? "Right" : "Left" : kk.y > 0 ? "Down" : "Up"
+      oE = (EE, mE) => EE.map(((EE, XE) => AE(XE) ? mE[XE] ? EE > .35 : EE >= .55 : EE >= IE)),
+      JE = ["Up", "Down", "Left", "Right"],
+      TE = EE => JE.includes(EE),
+      yE = function(EE) {
+        let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : .5;
+        return Math.hypot(EE.x, EE.y) < mE ? null : Math.abs(EE.x) > Math.abs(EE.y) ? EE.x > 0 ? "Right" : "Left" : EE.y > 0 ? "Down" : "Up"
       },
-      Sk = {
+      bE = {
         initialDelayMs: 350,
         intervalMs: 120
       },
-      qk = {
+      HE = {
         initialDelayMs: 350,
         intervalMs: 150
       },
-      nk = ["default", "slow", "off"],
-      Kk = 800,
-      ak = 250,
-      pk = (kk, Rk) => "off" === Rk ? null : "slow" === Rk ? {
-        initialDelayMs: Math.max(kk.initialDelayMs, Kk),
-        intervalMs: Math.max(kk.intervalMs, ak)
-      } : kk;
-    class zk {
-      constructor(kk) {
-        this.readTiming = kk, this.held = !1, this.timing = null, this.nextFireMs = 0
+      hE = ["default", "slow", "off"],
+      jE = 800,
+      zE = 250,
+      QE = (EE, mE) => "off" === mE ? null : "slow" === mE ? {
+        initialDelayMs: Math.max(EE.initialDelayMs, jE),
+        intervalMs: Math.max(EE.intervalMs, zE)
+      } : EE;
+    class SE {
+      constructor(EE) {
+        this.readTiming = EE, this.held = !1, this.timing = null, this.nextFireMs = 0
       }
-      update(kk, Rk) {
-        return kk ? this.held ? !!(this.timing && Rk >= this.nextFireMs) && (this.nextFireMs = Rk + this.timing.intervalMs, !0) : (this.held = !0, this.timing = this.readTiming(), this.nextFireMs = Rk + (null !== (jk = null === (rk = this.timing) || void 0 === rk ? void 0 : rk.initialDelayMs) && void 0 !== jk ? jk : 0), !0) : (this.held = !1, !1);
-        var jk, rk
+      update(EE, mE) {
+        return EE ? this.held ? !!(this.timing && mE >= this.nextFireMs) && (this.nextFireMs = mE + this.timing.intervalMs, !0) : (this.held = !0, this.timing = this.readTiming(), this.nextFireMs = mE + (null !== (XE = null === (uE = this.timing) || void 0 === uE ? void 0 : uE.initialDelayMs) && void 0 !== XE ? XE : 0), !0) : (this.held = !1, !1);
+        var XE, uE
       }
       reset() {
         this.held = !1
       }
     }
-    const Fk = {
+    const iE = {
         initialDelayMs: 350,
         intervalMs: 80
       },
-      Hk = {
+      sE = {
         initialDelayMs: 400,
         intervalMs: 90
       };
-    class Zk {
-      constructor(kk) {
-        this.timer = kk, this.direction = null
+    class RE {
+      constructor(EE) {
+        this.timer = EE, this.direction = null
       }
-      update(kk, Rk) {
-        return kk !== this.direction && (this.timer.reset(), this.direction = kk), this.timer.update(null !== kk, Rk) ? kk : null
+      update(EE, mE) {
+        return EE !== this.direction && (this.timer.reset(), this.direction = EE), this.timer.update(null !== EE, mE) ? EE : null
       }
       reset() {
         this.timer.reset(), this.direction = null
       }
     }
   },
-  12547: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      e: () => Yk,
-      h: () => Qk
+  12513: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => OE,
+      d: () => pE
     });
-    let rk = -1 / 0;
-    const Yk = () => {
-        rk = performance.now()
+    let uE = -1 / 0;
+    const OE = () => {
+        uE = performance.now()
       },
-      Qk = kk => performance.now() - rk < kk
+      pE = EE => performance.now() - uE < EE
   },
-  12502: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      b: () => wk,
-      f: () => Qk
+  12468: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => lE,
+      e: () => pE
     });
-    var rk = jk(11989),
-      Yk = jk(11950);
-    const Qk = kk => (0, Yk.Z)(kk, (0, rk.j)().buttonRepeat),
-      wk = kk => new Yk.c((() => Qk(kk)))
+    var uE = XE(12011),
+      OE = XE(11971);
+    const pE = EE => (0, OE.Y)(EE, (0, uE.i)().buttonRepeat),
+      lE = EE => new OE.e((() => pE(EE)))
   },
-  12001: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      e: () => ck,
-      g: () => Qk,
-      j: () => Tk
+  12028: (EE, mE, XE) => {
+    XE.d(mE, {
+      d: () => DE,
+      g: () => pE,
+      h: () => UE
     });
-    var rk = jk(29),
-      Yk = jk(11989);
-    const Qk = (kk, Rk) => "OpenShop" === kk ? "shop" === Rk : "OpenLobbyLeaderboard" !== kk || "leaderboard" === Rk;
-    let wk = !1;
-    const Tk = kk => {
-        kk !== wk && (wk = kk, rk.l.EA(Yk.e, (0, Yk.j)()))
+    var uE = XE(33),
+      OE = XE(12011);
+    const pE = (EE, mE) => "OpenShop" === EE ? "shop" === mE : "OpenLobbyLeaderboard" !== EE || "leaderboard" === mE;
+    let lE = !1;
+    const UE = EE => {
+        EE !== lE && (lE = EE, uE.n.DI(OE.e, (0, OE.i)()))
       },
-      ck = () => ((kk, Rk) => "shop" === kk && Rk ? "shop" : "leaderboard")((0, Yk.j)().leaderboardButton, wk)
+      DE = () => ((EE, mE) => "shop" === EE && mE ? "shop" : "leaderboard")((0, OE.i)().leaderboardButton, lE)
   },
-  11994: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      A: () => lk,
-      E: () => Ck,
-      F: () => Ek,
-      H: () => Ak,
-      I: () => dk,
-      J: () => yk,
-      N: () => bk,
-      R: () => ak,
-      S: () => Ik,
-      T: () => Lk,
-      X: () => Dk,
-      _: () => Gk,
-      ab: () => Bk,
-      b: () => Xk,
-      db: () => Hk,
-      f: () => Jk,
-      fb: () => Qk,
-      g: () => pk,
-      i: () => wk,
-      jb: () => Sk,
-      l: () => Kk,
-      lb: () => xk,
-      mb: () => nk,
-      n: () => qk,
-      p: () => Zk,
-      t: () => tk,
-      x: () => Uk,
-      y: () => ck,
-      z: () => Tk
+  12021: (EE, mE, XE) => {
+    XE.d(mE, {
+      $: () => AE,
+      B: () => UE,
+      D: () => yE,
+      G: () => cE,
+      I: () => LE,
+      L: () => IE,
+      M: () => TE,
+      P: () => qE,
+      S: () => PE,
+      T: () => zE,
+      X: () => JE,
+      Z: () => eE,
+      b: () => fE,
+      cb: () => ME,
+      eb: () => oE,
+      f: () => gE,
+      fb: () => sE,
+      gb: () => pE,
+      i: () => QE,
+      jb: () => bE,
+      k: () => lE,
+      l: () => jE,
+      mb: () => KE,
+      n: () => HE,
+      nb: () => hE,
+      o: () => RE,
+      s: () => BE,
+      u: () => CE,
+      y: () => DE
     });
-    var rk = jk(11985),
-      Yk = jk(11950);
-    const Qk = {
+    var uE = XE(12004),
+      OE = XE(11971);
+    const pE = {
         min: 25,
         max: 500,
         step: 5
       },
-      wk = {
+      lE = {
         min: 25,
         max: 100,
         step: 5
       },
-      Tk = {
+      UE = {
         min: 0,
         max: .4,
         step: .01
       },
-      ck = {
+      DE = {
         min: 25,
         max: 300,
         step: 5
       },
-      yk = {
+      qE = {
         min: .5,
         max: 6,
         step: .1
       },
-      Uk = (kk, Rk) => {
-        if (!Number.isFinite(kk)) return Rk.min;
-        const jk = Rk.min + Math.round((kk - Rk.min) / Rk.step) * Rk.step,
-          rk = Math.min(Rk.max, Math.max(Rk.min, jk));
-        return Math.round(1e3 * rk) / 1e3
+      CE = (EE, mE) => {
+        if (!Number.isFinite(EE)) return mE.min;
+        const XE = mE.min + Math.round((EE - mE.min) / mE.step) * mE.step,
+          uE = Math.min(mE.max, Math.max(mE.min, XE));
+        return Math.round(1e3 * uE) / 1e3
       },
-      Ak = kk => `${Math.round(kk)}%`,
-      Ck = kk => Ak(100 * kk),
-      Ek = kk => `${kk.toFixed(1)}\xd7`,
-      Gk = [{
+      IE = EE => `${Math.round(EE)}%`,
+      cE = EE => IE(100 * EE),
+      LE = EE => `${EE.toFixed(1)}\xd7`,
+      ME = [{
         value: "auto",
         labelKey: "controller:settingsPromptAuto"
       }, {
@@ -8066,7 +8331,7 @@ export const modules = {
         value: "generic",
         labelKey: "controller:settingsPromptGeneric"
       }],
-      Lk = [{
+      eE = [{
         value: "exponential",
         labelKey: "controller:settingsCurveExponential"
       }, {
@@ -8076,7 +8341,7 @@ export const modules = {
         value: "boost",
         labelKey: "controller:settingsCurveBoost"
       }],
-      Dk = [{
+      AE = [{
         value: "hybrid",
         labelKey: "controller:settingsNavHybrid"
       }, {
@@ -8086,7 +8351,7 @@ export const modules = {
         value: "cursor",
         labelKey: "controller:settingsVirtualCursor"
       }],
-      bk = [{
+      PE = [{
         value: "hybrid",
         labelKey: "controller:settingsNavHybrid"
       }, {
@@ -8096,21 +8361,21 @@ export const modules = {
         value: "cursor",
         labelKey: "controller:settingsVirtualCursor"
       }],
-      Bk = [{
+      oE = [{
         value: "wheel",
         labelKey: "controller:settingsQuickChatWheel"
       }, {
         value: "off",
         labelKey: "controller:settingsQuickChatOff"
       }],
-      Ik = [{
+      JE = [{
         value: "shop",
         labelKey: "controller:settingsLeaderboardButtonShop"
       }, {
         value: "leaderboard",
         labelKey: "controller:settingsLeaderboardButtonLeaderboard"
       }],
-      dk = [{
+      TE = [{
         value: "always",
         labelKey: "controller:settingsGyroAlways"
       }, {
@@ -8120,21 +8385,21 @@ export const modules = {
         value: "button",
         labelKey: "controller:settingsGyroWhileButton"
       }],
-      lk = [{
+      yE = [{
         value: "tapHold",
         labelKey: "controller:settingsEmoteButtonTapHold"
       }, {
         value: "wheel",
         labelKey: "controller:settingsEmoteButtonWheel"
       }],
-      Sk = [{
+      bE = [{
         value: "toggle",
         labelKey: "controller:settingsSneakToggle"
       }, {
         value: "hold",
         labelKey: "controller:settingsSneakHold"
       }],
-      qk = [{
+      HE = [{
         value: "default",
         labelKey: "controller:settingsButtonRepeatDefault"
       }, {
@@ -8144,7 +8409,7 @@ export const modules = {
         value: "off",
         labelKey: "controller:settingsButtonRepeatOff"
       }],
-      nk = [{
+      hE = [{
         value: "short",
         labelKey: "controller:settingsTapHoldShort"
       }, {
@@ -8154,18 +8419,18 @@ export const modules = {
         value: "long",
         labelKey: "controller:settingsTapHoldLong"
       }],
-      Kk = [{
+      jE = [{
         value: "hold",
         labelKey: "controller:settingsAttackHold"
       }, {
         value: "toggle",
         labelKey: "controller:settingsAttackToggle"
       }],
-      ak = {
+      zE = {
         southpaw: "controller:settingsLayoutSouthpaw",
         triggersSwapped: "controller:settingsLayoutTriggersSwapped"
       },
-      pk = {
+      QE = {
         jump: "controller:settingsActionJump",
         sneak: "controller:settingsActionSneak",
         sneakToggle: "controller:settingsActionSneakToggle",
@@ -8211,13 +8476,13 @@ export const modules = {
         keyboardClose: "controller:settingsActionKeyboardClose",
         keyboardChannel: "controller:settingsActionKeyboardChannel"
       },
-      zk = {
+      SE = {
         gameplay: "controller:settingsGroupGameplay",
         menu: "controller:settingsGroupMenus",
         inventory: "controller:settingsGroupInventory",
         keyboard: "controller:settingsGroupKeyboard"
       },
-      Fk = [{
+      iE = [{
         kind: "fixed",
         stick: "move",
         labelKey: "controller:settingsActionMove"
@@ -8226,551 +8491,419 @@ export const modules = {
         stick: "look",
         labelKey: "controller:settingsActionLook"
       }],
-      Hk = rk.c.map((kk => {
+      sE = uE.d.map((EE => {
         let {
-          group: Rk,
-          actions: jk
-        } = kk;
-        const rk = jk.map((kk => ({
+          group: mE,
+          actions: XE
+        } = EE;
+        const uE = XE.map((EE => ({
           kind: "action",
-          action: kk
+          action: EE
         })));
         return {
-          titleKey: zk[Rk],
-          rows: "gameplay" === Rk ? [...Fk, ...rk] : rk
+          titleKey: SE[mE],
+          rows: "gameplay" === mE ? [...iE, ...uE] : uE
         }
       })),
-      Zk = Yk.U.filter((kk => "Home" !== kk)),
-      tk = 1e4;
-    class Xk {
-      constructor(kk) {
-        let Rk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          jk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0;
-        this.cancelButton = kk, this.openButton = Rk, this.accepts = jk, this.startMs = null, this.ignoredUntilMs = new Map, this.cancelDownAtMs = null
+      RE = OE.T.filter((EE => "Home" !== EE)),
+      BE = 1e4;
+    class fE {
+      constructor(EE) {
+        let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0;
+        this.cancelButton = EE, this.openButton = mE, this.accepts = XE, this.startMs = null, this.ignoredUntilMs = new Map, this.cancelDownAtMs = null
       }
-      update(kk, Rk) {
-        var jk;
-        this.updateIgnored(kk, Rk);
-        const rk = Rk - (null !== (jk = this.startMs) && void 0 !== jk ? jk : Rk) >= 250;
-        for (const Yk of Zk)
-          if (Yk !== this.cancelButton && rk && !this.ignoredUntilMs.has(Yk) && kk.wasPressed(Yk) && this.accepts(Yk)) return {
+      update(EE, mE) {
+        var XE;
+        this.updateIgnored(EE, mE);
+        const uE = mE - (null !== (XE = this.startMs) && void 0 !== XE ? XE : mE) >= 250;
+        for (const OE of RE)
+          if (OE !== this.cancelButton && uE && !this.ignoredUntilMs.has(OE) && EE.wasPressed(OE) && this.accepts(OE)) return {
             kind: "bind",
-            button: Yk
+            button: OE
           };
         if (this.ignoredUntilMs.has(this.cancelButton)) return null;
-        if (kk.wasPressed(this.cancelButton)) {
+        if (EE.wasPressed(this.cancelButton)) {
           if (!this.accepts(this.cancelButton)) return {
             kind: "cancel"
           };
-          this.cancelDownAtMs = Rk
+          this.cancelDownAtMs = mE
         }
-        return null === this.cancelDownAtMs ? null : kk.isHeld(this.cancelButton) && Rk - this.cancelDownAtMs >= 700 ? (this.cancelDownAtMs = null, {
+        return null === this.cancelDownAtMs ? null : EE.isHeld(this.cancelButton) && mE - this.cancelDownAtMs >= 700 ? (this.cancelDownAtMs = null, {
           kind: "bind",
           button: this.cancelButton
-        }) : kk.wasReleased(this.cancelButton) ? (this.cancelDownAtMs = null, {
+        }) : EE.wasReleased(this.cancelButton) ? (this.cancelDownAtMs = null, {
           kind: "cancel"
         }) : null
       }
-      getBindHoldProgress(kk) {
-        return null === this.cancelDownAtMs ? 0 : Math.min(1, (kk - this.cancelDownAtMs) / 700)
+      getBindHoldProgress(EE) {
+        return null === this.cancelDownAtMs ? 0 : Math.min(1, (EE - this.cancelDownAtMs) / 700)
       }
-      updateIgnored(kk, Rk) {
+      updateIgnored(EE, mE) {
         if (null === this.startMs) {
-          this.startMs = Rk;
-          for (const Rk of Zk) kk.isDown(Rk) && this.ignoredUntilMs.set(Rk, 1 / 0);
-          this.openButton && !this.ignoredUntilMs.has(this.openButton) && this.ignoredUntilMs.set(this.openButton, Rk + 250)
+          this.startMs = mE;
+          for (const mE of RE) EE.isDown(mE) && this.ignoredUntilMs.set(mE, 1 / 0);
+          this.openButton && !this.ignoredUntilMs.has(this.openButton) && this.ignoredUntilMs.set(this.openButton, mE + 250)
         }
-        for (const [jk, rk] of this.ignoredUntilMs) {
-          const Yk = kk.isDown(jk);
-          rk === 1 / 0 ? Yk || jk !== this.openButton ? Yk || this.ignoredUntilMs.delete(jk) : this.ignoredUntilMs.set(jk, Rk + 250) : Rk >= rk ? this.ignoredUntilMs.delete(jk) : Yk && this.ignoredUntilMs.set(jk, 1 / 0)
+        for (const [XE, uE] of this.ignoredUntilMs) {
+          const OE = EE.isDown(XE);
+          uE === 1 / 0 ? OE || XE !== this.openButton ? OE || this.ignoredUntilMs.delete(XE) : this.ignoredUntilMs.set(XE, mE + 250) : mE >= uE ? this.ignoredUntilMs.delete(XE) : OE && this.ignoredUntilMs.set(XE, 1 / 0)
         }
       }
     }
-    const xk = 6e3;
-    class Jk {
+    const KE = 6e3;
+    class gE {
       constructor() {
         this.downAtMs = null, this.pressesAtMs = []
       }
-      update(kk, Rk) {
+      update(EE, mE) {
         let {
-          pressed: jk,
-          held: rk
-        } = kk;
-        if (jk) {
-          const kk = this.pressesAtMs.at(-1);
-          if (this.pressesAtMs = void 0 !== kk && Rk - kk < 1500 ? [...this.pressesAtMs, Rk] : [Rk], this.pressesAtMs.length >= 3) return 1
+          pressed: XE,
+          held: uE
+        } = EE;
+        if (XE) {
+          const EE = this.pressesAtMs.at(-1);
+          if (this.pressesAtMs = void 0 !== EE && mE - EE < 1500 ? [...this.pressesAtMs, mE] : [mE], this.pressesAtMs.length >= 3) return 1
         }
-        return rk ? (this.downAtMs ??= Rk, Math.min(1, (Rk - this.downAtMs) / 1500)) : (this.downAtMs = null, 0)
+        return uE ? (this.downAtMs ??= mE, Math.min(1, (mE - this.downAtMs) / 1500)) : (this.downAtMs = null, 0)
       }
     }
   },
-  12584: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      b: () => Ek,
-      d: () => Ck,
-      h: () => Yk.o,
-      j: () => Yk.r,
-      n: () => Yk.u,
-      r: () => Yk.y
+  12544: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => LE,
+      d: () => cE,
+      g: () => OE.k,
+      i: () => OE.m,
+      j: () => OE.n,
+      m: () => OE.q
     });
-    var rk = jk(3168),
-      Yk = jk(1618);
-    const Qk = kk => {
-        const Rk = [];
-        let jk = kk;
-        for (; jk && jk !== document.body;) {
-          const kk = getComputedStyle(jk).zIndex;
-          "auto" !== kk && Rk.push(Number(kk) || 0), jk = jk.parentElement
+    var uE = XE(3152),
+      OE = XE(1623);
+    const pE = EE => {
+        const mE = [];
+        let XE = EE;
+        for (; XE && XE !== document.body;) {
+          const EE = getComputedStyle(XE).zIndex;
+          "auto" !== EE && mE.push(Number(EE) || 0), XE = XE.parentElement
         }
-        return Rk.reverse()
+        return mE.reverse()
       },
-      wk = (kk, Rk) => {
-        const jk = ((kk, Rk) => {
-          const jk = Math.max(kk.length, Rk.length);
-          for (let Qk = 0; Qk < jk; Qk++) {
-            var rk, Yk;
-            const jk = (null !== (rk = kk[Qk]) && void 0 !== rk ? rk : 0) - (null !== (Yk = Rk[Qk]) && void 0 !== Yk ? Yk : 0);
-            if (0 !== jk) return jk
+      lE = (EE, mE) => {
+        const XE = ((EE, mE) => {
+          const XE = Math.max(EE.length, mE.length);
+          for (let pE = 0; pE < XE; pE++) {
+            var uE, OE;
+            const XE = (null !== (uE = EE[pE]) && void 0 !== uE ? uE : 0) - (null !== (OE = mE[pE]) && void 0 !== OE ? OE : 0);
+            if (0 !== XE) return XE
           }
           return 0
-        })(Qk(kk), Qk(Rk));
-        if (0 !== jk) return jk > 0;
-        if (kk.contains(Rk)) return !1;
-        if (Rk.contains(kk)) return !0;
-        const rk = kk.compareDocumentPosition(Rk);
-        return !!(rk & Node.DOCUMENT_POSITION_PRECEDING) || !(rk & Node.DOCUMENT_POSITION_FOLLOWING) && null
+        })(pE(EE), pE(mE));
+        if (0 !== XE) return XE > 0;
+        if (EE.contains(mE)) return !1;
+        if (mE.contains(EE)) return !0;
+        const uE = EE.compareDocumentPosition(mE);
+        return !!(uE & Node.DOCUMENT_POSITION_PRECEDING) || !(uE & Node.DOCUMENT_POSITION_FOLLOWING) && null
       },
-      Tk = (kk, Rk) => {
-        var jk;
-        return null !== (jk = wk(kk.root, Rk.root)) && void 0 !== jk ? jk : kk.order > Rk.order
+      UE = (EE, mE) => {
+        var XE;
+        return null !== (XE = lE(EE.root, mE.root)) && void 0 !== XE ? XE : EE.order > mE.order
       },
-      ck = (kk, Rk) => Rk.some((Rk => !Rk.contains(kk) && !kk.contains(Rk) && !0 === wk(Rk, kk)));
-    let yk = null,
-      Uk = null,
-      Ak = -1;
-    const Ck = () => {
-        var kk;
-        const Rk = null === (kk = document.timeline) || void 0 === kk ? void 0 : kk.currentTime,
-          jk = "number" === typeof Rk ? Rk : null;
-        if (null !== jk && jk === Uk && Ak === (0, Yk.e)()) return yk;
-        let Qk = null;
-        const wk = [],
-          Ck = [...document.querySelectorAll("[data-pad-covers]")].filter(rk.v);
-        for (const yk of (0, Yk.i)()) {
-          const kk = yk.getRoot(),
-            Rk = !!kk && (0, rk.v)(kk) && !ck(kk, Ck);
-          if (yk.shown && !Rk && wk.push(yk), yk.shown = Rk, !kk || !Rk) continue;
-          const jk = {
-            layer: yk,
-            root: kk,
-            order: yk.order
+      DE = (EE, mE) => mE.some((mE => !mE.contains(EE) && !EE.contains(mE) && !0 === lE(mE, EE)));
+    let qE = null,
+      CE = null,
+      IE = -1;
+    const cE = () => {
+        var EE;
+        const mE = null === (EE = document.timeline) || void 0 === EE ? void 0 : EE.currentTime,
+          XE = "number" === typeof mE ? mE : null;
+        if (null !== XE && XE === CE && IE === (0, OE.e)()) return qE;
+        let pE = null;
+        const lE = [],
+          cE = [...document.querySelectorAll("[data-pad-covers]")].filter(uE.p);
+        for (const qE of (0, OE.i)()) {
+          const EE = qE.getRoot(),
+            mE = !!EE && (0, uE.p)(EE) && !DE(EE, cE);
+          if (qE.shown && !mE && lE.push(qE), qE.shown = mE, !EE || !mE) continue;
+          const XE = {
+            layer: qE,
+            root: EE,
+            order: qE.order
           };
-          Qk && !Tk(jk, Qk) || (Qk = jk)
+          pE && !UE(XE, pE) || (pE = XE)
         }
-        yk = Qk, Uk = jk, Ak = (0, Yk.e)();
-        for (const rk of wk)(0, Yk.l)(rk);
-        return yk
+        qE = pE, CE = XE, IE = (0, OE.e)();
+        for (const uE of lE)(0, OE.j)(uE);
+        return qE
       },
-      Ek = () => {
-        const kk = Ck();
-        return !(null === kk || void 0 === kk || !kk.layer.close) && (kk.layer.close(), Uk = null, !0)
+      LE = () => {
+        const EE = cE();
+        return !(null === EE || void 0 === EE || !EE.layer.close) && (EE.layer.close(), CE = null, !0)
       }
   },
-  12726: (kk, Rk, jk) => {
-    function rk(kk, Rk) {
-      return 0 === kk.length ? 0 : kk[Math.min(kk.length - 1, Math.floor(Rk * kk.length))]
-    }
-
-    function Yk(kk) {
-      return kk.toFixed(1)
-    }
-    jk.d(Rk, {
-      c: () => Yk,
-      d: () => rk
-    })
-  },
-  12598: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      b: () => Qk,
-      e: () => Yk
+  12558: (EE, mE, XE) => {
+    XE.d(mE, {
+      b: () => pE,
+      d: () => OE
     });
-    var rk = jk(29);
-    const Yk = "localBlockBroken";
+    var uE = XE(33);
+    const OE = "localBlockBroken";
 
-    function Qk() {
+    function pE() {
       return {
-        onPlayerChangeBlock(kk, Rk, jk, Qk, wk, Tk) {
-          "Air" === Tk && rk.l.EA(Yk)
+        onPlayerChangeBlock(EE, mE, XE, pE, lE, UE) {
+          "Air" === UE && uE.n.DI(OE)
         }
       }
     }
   },
-  12577: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      e: () => Yk
+  12535: (EE, mE, XE) => {
+    XE.d(mE, {
+      c: () => OE
     });
-    var rk = jk(1586);
+    var uE = XE(1588);
 
-    function Yk(kk, Rk) {
-      var jk, Yk;
+    function OE(EE, mE) {
+      var XE, OE;
       try {
-        const jk = (0, rk.e)();
-        if ("function" === typeof jk) {
-          const rk = new jk(kk, Rk);
-          if (rk.type === kk) return rk
+        const XE = (0, uE.d)();
+        if ("function" === typeof XE) {
+          const uE = new XE(EE, mE);
+          if (uE.type === EE) return uE
         }
       } catch {}
-      const Qk = document.createEvent("Event");
-      return Qk.initEvent(kk, null !== (jk = null === Rk || void 0 === Rk ? void 0 : Rk.bubbles) && void 0 !== jk && jk, null !== (Yk = null === Rk || void 0 === Rk ? void 0 : Rk.cancelable) && void 0 !== Yk && Yk), Qk
+      const pE = document.createEvent("Event");
+      return pE.initEvent(EE, null !== (XE = null === mE || void 0 === mE ? void 0 : mE.bubbles) && void 0 !== XE && XE, null !== (OE = null === mE || void 0 === mE ? void 0 : mE.cancelable) && void 0 !== OE && OE), pE
     }
   },
-  12784: (kk, Rk, jk) => {
-    jk.d(Rk, {
-      d: () => Yk,
-      e: () => wk,
-      g: () => Tk,
-      h: () => ck
-    });
-    var rk = jk(29);
-    const Yk = "touchSprintChanged";
-    let Qk = !0;
-
-    function wk() {
-      return Qk
-    }
-
-    function Tk(kk) {
-      kk !== Qk && (Qk = kk, rk.l.EA(Yk, kk))
-    }
-
-    function ck(kk, Rk) {
-      return null !== kk && null !== Rk && kk > Rk
-    }
-  },
-  12037: (kk, Rk, jk) => {
-    var rk = {
-      "./nintendo/A.svg": 12042,
-      "./nintendo/B.svg": 12044,
-      "./nintendo/Down.svg": 12049,
-      "./nintendo/Home.svg": 12054,
-      "./nintendo/LB.svg": 12060,
-      "./nintendo/LS.svg": 12069,
-      "./nintendo/LT.svg": 12078,
-      "./nintendo/Left.svg": 12082,
-      "./nintendo/LeftStick.svg": 12088,
-      "./nintendo/Menu.svg": 12092,
-      "./nintendo/RB.svg": 12094,
-      "./nintendo/RS.svg": 12099,
-      "./nintendo/RT.svg": 12103,
-      "./nintendo/Right.svg": 12110,
-      "./nintendo/RightStick.svg": 12116,
-      "./nintendo/Up.svg": 12125,
-      "./nintendo/View.svg": 12127,
-      "./nintendo/X.svg": 12130,
-      "./nintendo/Y.svg": 12134,
-      "./playstation/A.svg": 12142,
-      "./playstation/B.svg": 12146,
-      "./playstation/Down.svg": 12153,
-      "./playstation/Home.svg": 12160,
-      "./playstation/LB.svg": 12169,
-      "./playstation/LS.svg": 12174,
-      "./playstation/LT.svg": 12182,
-      "./playstation/Left.svg": 12190,
-      "./playstation/LeftStick.svg": 12199,
-      "./playstation/Menu.svg": 12208,
-      "./playstation/RB.svg": 12214,
-      "./playstation/RS.svg": 12223,
-      "./playstation/RT.svg": 12229,
-      "./playstation/Right.svg": 12234,
-      "./playstation/RightStick.svg": 12238,
-      "./playstation/Up.svg": 12245,
-      "./playstation/View.svg": 12253,
-      "./playstation/X.svg": 12257,
-      "./playstation/Y.svg": 12259,
-      "./steamdeck/A.svg": 12262,
-      "./steamdeck/B.svg": 12270,
-      "./steamdeck/Down.svg": 12277,
-      "./steamdeck/Home.svg": 12279,
-      "./steamdeck/LB.svg": 12286,
-      "./steamdeck/LS.svg": 12293,
-      "./steamdeck/LT.svg": 12300,
-      "./steamdeck/Left.svg": 12308,
-      "./steamdeck/LeftStick.svg": 12316,
-      "./steamdeck/Menu.svg": 12322,
-      "./steamdeck/RB.svg": 12326,
-      "./steamdeck/RS.svg": 12332,
-      "./steamdeck/RT.svg": 12335,
-      "./steamdeck/Right.svg": 12343,
-      "./steamdeck/RightStick.svg": 12351,
-      "./steamdeck/Up.svg": 12356,
-      "./steamdeck/View.svg": 12364,
-      "./steamdeck/X.svg": 12367,
-      "./steamdeck/Y.svg": 12370,
-      "./xbox/A.svg": 12379,
-      "./xbox/B.svg": 12385,
-      "./xbox/Down.svg": 12392,
-      "./xbox/Home.svg": 12400,
-      "./xbox/LB.svg": 12404,
-      "./xbox/LS.svg": 12407,
-      "./xbox/LT.svg": 12415,
-      "./xbox/Left.svg": 12421,
-      "./xbox/LeftStick.svg": 12426,
-      "./xbox/Menu.svg": 12435,
-      "./xbox/RB.svg": 12442,
-      "./xbox/RS.svg": 12447,
-      "./xbox/RT.svg": 12454,
-      "./xbox/Right.svg": 12463,
-      "./xbox/RightStick.svg": 12469,
-      "./xbox/Up.svg": 12472,
-      "./xbox/View.svg": 12480,
-      "./xbox/X.svg": 12483,
-      "./xbox/Y.svg": 12491
-    };
-
-    function Yk(kk) {
-      var Rk = Qk(kk);
-      return jk(Rk)
-    }
-
-    function Qk(kk) {
-      if (!jk.o(rk, kk)) {
-        var Rk = new Error("Cannot find module '" + kk + "'");
-        throw Rk.code = "MODULE_NOT_FOUND", Rk
-      }
-      return rk[kk]
-    }
-    Yk.keys = function() {
-      return Object.keys(rk)
-    }, Yk.resolve = Qk, kk.exports = Yk, Yk.id = 12037
+  12058: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/A.926fb88933484dfbde14.svg"
   },
-  12042: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/A.926fb88933484dfbde14.svg"
+  12066: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/B.9f5ec099f78f84e44427.svg"
   },
-  12044: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/B.9f5ec099f78f84e44427.svg"
+  12074: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Down.b1852f687e6dd088dc83.svg"
   },
-  12049: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Down.b1852f687e6dd088dc83.svg"
+  12079: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Home.4f2ce08049843c0d68cc.svg"
   },
-  12054: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Home.4f2ce08049843c0d68cc.svg"
+  12085: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/LB.3a20b15927b55d5d8b60.svg"
   },
-  12060: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/LB.3a20b15927b55d5d8b60.svg"
+  12091: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/LS.30b6b373c0d6b7ee1753.svg"
   },
-  12069: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/LS.30b6b373c0d6b7ee1753.svg"
+  12095: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/LT.9fdc5e69011b9d41f50a.svg"
   },
-  12078: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/LT.9fdc5e69011b9d41f50a.svg"
+  12100: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Left.c380211d278e5ad37395.svg"
   },
-  12082: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Left.c380211d278e5ad37395.svg"
+  12103: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
   },
-  12088: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
+  12109: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Menu.c903a662eb685211e52e.svg"
   },
-  12092: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Menu.c903a662eb685211e52e.svg"
+  12117: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/RB.bba470ddb76ceec5d168.svg"
   },
-  12094: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/RB.bba470ddb76ceec5d168.svg"
+  12121: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/RS.faed29b08b9895ac7291.svg"
   },
-  12099: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/RS.faed29b08b9895ac7291.svg"
+  12128: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/RT.e5a9fbcc3c79550111ca.svg"
   },
-  12103: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/RT.e5a9fbcc3c79550111ca.svg"
+  12135: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Right.01eea634de7e4fea174f.svg"
   },
-  12110: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Right.01eea634de7e4fea174f.svg"
+  12140: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
   },
-  12116: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
+  12144: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Up.0c878a914746e22612b1.svg"
   },
-  12125: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Up.0c878a914746e22612b1.svg"
+  12147: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/View.0c9378b5d720a636d50d.svg"
   },
-  12127: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/View.0c9378b5d720a636d50d.svg"
+  12154: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/X.c9377519af94e6dce1d7.svg"
   },
-  12130: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/X.c9377519af94e6dce1d7.svg"
+  12163: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Y.62d8c17731dd2e172426.svg"
   },
-  12134: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Y.62d8c17731dd2e172426.svg"
+  12171: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/A.958a6de9474f8d0c9caf.svg"
   },
-  12142: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/A.958a6de9474f8d0c9caf.svg"
+  12177: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/B.d05958bfa88a1162b47a.svg"
   },
-  12146: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/B.d05958bfa88a1162b47a.svg"
+  12179: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Down.db68fb3980768eb54671.svg"
   },
-  12153: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Down.db68fb3980768eb54671.svg"
+  12183: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Home.4f2ce08049843c0d68cc.svg"
   },
-  12160: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Home.4f2ce08049843c0d68cc.svg"
+  12192: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/LB.37a3c5128c958ec2a0c2.svg"
   },
-  12169: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/LB.37a3c5128c958ec2a0c2.svg"
+  12198: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/LS.15b0cc5bf3f2fe7bbd8b.svg"
   },
-  12174: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/LS.15b0cc5bf3f2fe7bbd8b.svg"
+  12207: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/LT.5412ae5222c69f8c833f.svg"
   },
-  12182: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/LT.5412ae5222c69f8c833f.svg"
+  12214: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Left.4457b2895ce94a5df32e.svg"
   },
-  12190: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Left.4457b2895ce94a5df32e.svg"
+  12223: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
   },
-  12199: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
+  12226: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Menu.1e8427f8133c9d456c53.svg"
   },
-  12208: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Menu.1e8427f8133c9d456c53.svg"
+  12231: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/RB.c96c4aa2590209e930c7.svg"
   },
-  12214: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/RB.c96c4aa2590209e930c7.svg"
+  12240: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/RS.8d70d147cf1ab136e845.svg"
   },
-  12223: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/RS.8d70d147cf1ab136e845.svg"
+  12242: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/RT.1e4691bb5a7c049693df.svg"
   },
-  12229: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/RT.1e4691bb5a7c049693df.svg"
+  12245: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Right.a1e101413040c540b879.svg"
   },
-  12234: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Right.a1e101413040c540b879.svg"
+  12252: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
   },
-  12238: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
+  12255: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Up.7544a65ad4f611a55775.svg"
   },
-  12245: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Up.7544a65ad4f611a55775.svg"
+  12259: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/View.003cae39de89cae0b9d8.svg"
   },
-  12253: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/View.003cae39de89cae0b9d8.svg"
+  12263: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/X.d88b6e62dd8fb4bda32a.svg"
   },
-  12257: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/X.d88b6e62dd8fb4bda32a.svg"
+  12266: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Y.428d3e70775877892f82.svg"
   },
-  12259: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Y.428d3e70775877892f82.svg"
+  12269: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/A.9f5ec099f78f84e44427.svg"
   },
-  12262: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/A.9f5ec099f78f84e44427.svg"
+  12276: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/B.926fb88933484dfbde14.svg"
   },
-  12270: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/B.926fb88933484dfbde14.svg"
+  12280: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Down.b1852f687e6dd088dc83.svg"
   },
-  12277: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Down.b1852f687e6dd088dc83.svg"
+  12286: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Home.ea8b009cfa9562aa644e.svg"
   },
-  12279: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Home.ea8b009cfa9562aa644e.svg"
+  12294: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/LB.f283d355d22fc107d6d6.svg"
   },
-  12286: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/LB.f283d355d22fc107d6d6.svg"
+  12296: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/LS.30b6b373c0d6b7ee1753.svg"
   },
-  12293: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/LS.30b6b373c0d6b7ee1753.svg"
+  12304: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/LT.13e66c122e7ee04bb876.svg"
   },
-  12300: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/LT.13e66c122e7ee04bb876.svg"
+  12307: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Left.c380211d278e5ad37395.svg"
   },
-  12308: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Left.c380211d278e5ad37395.svg"
+  12310: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
   },
-  12316: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
+  12316: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Menu.90fc4e918900eb5062a0.svg"
   },
-  12322: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Menu.90fc4e918900eb5062a0.svg"
+  12323: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/RB.918a7f16dc054d96b6f3.svg"
   },
-  12326: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/RB.918a7f16dc054d96b6f3.svg"
+  12327: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/RS.faed29b08b9895ac7291.svg"
   },
-  12332: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/RS.faed29b08b9895ac7291.svg"
+  12332: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/RT.a0523211130959598bed.svg"
   },
-  12335: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/RT.a0523211130959598bed.svg"
+  12337: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Right.01eea634de7e4fea174f.svg"
   },
-  12343: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Right.01eea634de7e4fea174f.svg"
+  12342: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
   },
-  12351: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
+  12350: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Up.0c878a914746e22612b1.svg"
   },
-  12356: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Up.0c878a914746e22612b1.svg"
+  12352: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/View.0bc952e292c28c3baac2.svg"
   },
-  12364: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/View.0bc952e292c28c3baac2.svg"
+  12359: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/X.62d8c17731dd2e172426.svg"
   },
-  12367: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/X.62d8c17731dd2e172426.svg"
+  12364: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Y.c9377519af94e6dce1d7.svg"
   },
-  12370: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Y.c9377519af94e6dce1d7.svg"
+  12372: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/A.9f5ec099f78f84e44427.svg"
   },
-  12379: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/A.9f5ec099f78f84e44427.svg"
+  12381: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/B.926fb88933484dfbde14.svg"
   },
-  12385: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/B.926fb88933484dfbde14.svg"
+  12385: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Down.b1852f687e6dd088dc83.svg"
   },
-  12392: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Down.b1852f687e6dd088dc83.svg"
+  12387: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Home.8898f76b20962fe52ab7.svg"
   },
-  12400: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Home.8898f76b20962fe52ab7.svg"
+  12389: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/LB.689ba3703ae248f2e4cc.svg"
   },
-  12404: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/LB.689ba3703ae248f2e4cc.svg"
+  12393: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/LS.30b6b373c0d6b7ee1753.svg"
   },
-  12407: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/LS.30b6b373c0d6b7ee1753.svg"
+  12400: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/LT.9c2d10d335ab5c590525.svg"
   },
-  12415: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/LT.9c2d10d335ab5c590525.svg"
+  12405: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Left.c380211d278e5ad37395.svg"
   },
-  12421: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Left.c380211d278e5ad37395.svg"
+  12410: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
   },
-  12426: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
+  12413: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Menu.9e485791ea97009871ca.svg"
   },
-  12435: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Menu.9e485791ea97009871ca.svg"
+  12416: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/RB.7ee5ce48dd551f993f80.svg"
   },
-  12442: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/RB.7ee5ce48dd551f993f80.svg"
+  12424: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/RS.faed29b08b9895ac7291.svg"
   },
-  12447: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/RS.faed29b08b9895ac7291.svg"
+  12427: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/RT.903ecadc55a9e9e00f07.svg"
   },
-  12454: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/RT.903ecadc55a9e9e00f07.svg"
+  12433: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Right.01eea634de7e4fea174f.svg"
   },
-  12463: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Right.01eea634de7e4fea174f.svg"
+  12436: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
   },
-  12469: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
+  12439: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Up.0c878a914746e22612b1.svg"
   },
-  12472: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Up.0c878a914746e22612b1.svg"
+  12448: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/View.3c5eeb34f0413bde4a65.svg"
   },
-  12480: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/View.3c5eeb34f0413bde4a65.svg"
+  12452: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/X.62d8c17731dd2e172426.svg"
   },
-  12483: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/X.62d8c17731dd2e172426.svg"
-  },
-  12491: (kk, Rk, jk) => {
-    kk.exports = jk.p + "static/media/Y.c9377519af94e6dce1d7.svg"
+  12457: (EE, mE, XE) => {
+    EE.exports = XE.p + "static/media/Y.c9377519af94e6dce1d7.svg"
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const EE in modules) Object.freeze(modules[EE]);
