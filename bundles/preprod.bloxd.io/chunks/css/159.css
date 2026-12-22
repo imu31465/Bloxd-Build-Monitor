@@ -6040,20 +6040,110 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
 }
 
 @keyframes newBadgeBounce {
-
-  0%,
-  to {
+  0% {
     transform: translateY(0) scale(1)
   }
 
-  50% {
+  4.1666666667% {
     transform: translateY(-.15rem) scale(1.1)
+  }
+
+  8.3333333333% {
+    transform: translateY(0) scale(1)
+  }
+
+  12.5% {
+    transform: translateY(-.15rem) scale(1.1)
+  }
+
+  16.6666666667% {
+    transform: translateY(0) scale(1)
+  }
+
+  20.8333333333% {
+    transform: translateY(-.15rem) scale(1.1)
+  }
+
+  25% {
+    transform: translateY(0) scale(1)
+  }
+
+  29.1666666667% {
+    transform: translateY(-.15rem) scale(1.1)
+  }
+
+  33.3333333333% {
+    transform: translateY(0) scale(1)
+  }
+
+  37.5% {
+    transform: translateY(-.15rem) scale(1.1)
+  }
+
+  41.6666666667% {
+    transform: translateY(0) scale(1)
+  }
+
+  45.8333333333% {
+    transform: translateY(-.15rem) scale(1.1)
+  }
+
+  50% {
+    transform: translateY(0) scale(1)
+  }
+
+  54.1666666667% {
+    transform: translateY(-.15rem) scale(1.1)
+  }
+
+  58.3333333333% {
+    transform: translateY(0) scale(1)
+  }
+
+  62.5% {
+    transform: translateY(-.15rem) scale(1.1)
+  }
+
+  66.6666666667% {
+    transform: translateY(0) scale(1)
+  }
+
+  70.8333333333% {
+    transform: translateY(-.15rem) scale(1.1)
+  }
+
+  75% {
+    transform: translateY(0) scale(1)
+  }
+
+  79.1666666667% {
+    transform: translateY(-.15rem) scale(1.1)
+  }
+
+  83.3333333333% {
+    transform: translateY(0) scale(1)
+  }
+
+  87.5% {
+    transform: translateY(-.15rem) scale(1.1)
+  }
+
+  91.6666666667% {
+    transform: translateY(0) scale(1)
+  }
+
+  95.8333333333% {
+    transform: translateY(-.15rem) scale(1.1)
+  }
+
+  to {
+    transform: translateY(0) scale(1)
   }
 }
 
 .NewBadge {
   -webkit-text-fill-color: #fff;
-  animation: newBadgeBounce 2s ease-in-out infinite;
+  animation: newBadgeBounce 24s ease-in-out infinite;
   background-color: #e94646;
   color: #fff;
   font-size: .8rem;
@@ -6200,6 +6290,69 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
 
 .StorePortrait .StoreFeaturedBandGrid .StoreCharacterGrid {
   grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+.StoreSkeletonBlock {
+  background-color: #525252
+}
+
+.StoreSkeletonBundle {
+  height: 15.27rem
+}
+
+.StoreSkeletonDeal {
+  align-self: stretch;
+  min-height: 10.57rem
+}
+
+.StoreSkeletonDeal.StoreSkeletonDealTwo {
+  min-height: 19.07rem
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .StoreSkeletonDeal {
+    min-height: 11.08rem
+  }
+
+  .StoreSkeletonDeal.StoreSkeletonDealTwo {
+    min-height: 18.42rem
+  }
+}
+
+.StoreSkeletonRank {
+  box-sizing: content-box;
+  flex-shrink: 0;
+  height: 19rem;
+  padding-bottom: 6px
+}
+
+.StoreSkeletonRank.StoreSkeletonHyperRank {
+  height: 22rem
+}
+
+.StoreSkeletonRank.StoreSkeletonRankHalf {
+  height: auto;
+  min-height: var(--storeCardRow)
+}
+
+.StoreCompact .StoreSkeletonRank:not(.StoreSkeletonRankHalf) {
+  height: 17rem
+}
+
+.StoreCompact .StoreSkeletonRank:not(.StoreSkeletonRankHalf).StoreSkeletonHyperRank {
+  height: 19rem
+}
+
+.StorePortrait .StoreSkeletonRank:not(.StoreSkeletonRankHalf) {
+  height: 22rem
+}
+
+.StorePortrait .StoreSkeletonRank:not(.StoreSkeletonRankHalf).StoreSkeletonHyperRank {
+  height: 27rem
+}
+
+.StorePortrait .StoreSkeletonRankHalf {
+  min-height: 23rem
 }
 
 .StoreSuperRankTile.StoreHyperRankTile {
@@ -6632,27 +6785,18 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
 }
 
 .StoreCharacterCard .StoreCharacterRays {
-  pointer-events: none;
-  z-index: 0
-}
-
-@keyframes spinningRays {
-  to {
-    rotate: 1turn
-  }
-}
-
-.StoreCharacterCard .StoreCharacterRays {
   aspect-ratio: 1;
   background: var(--spinningRays) center/100% 100%;
   left: 50%;
+  pointer-events: none;
   position: absolute;
   top: 40%;
   translate: -50% -50%;
-  width: 170%
+  width: 170%;
+  z-index: 0
 }
 
-@media(prefers-reduced-motion:no-preference) {
+@media(prefers-reduced-motion:no-preference)and (pointer:fine) {
   .StoreCharacterCard .StoreCharacterRays {
     animation-duration: 40s;
     animation-iteration-count: infinite;
@@ -6759,8 +6903,21 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   gap: .2rem .6rem;
   justify-content: center;
   margin-top: .2rem;
+  padding: 0 .4rem;
   position: relative;
   z-index: 3
+}
+
+.StoreCharacterCard .StoreCharacterLink .StoreCharacterTierLine .StoreCharacterAnimatedWords {
+  display: contents
+}
+
+.StoreCharacterCard .StoreCharacterLink .StoreCharacterTierLine .StoreCharacterAnimatedWords.StoreCharacterAnimatedWordsOwnLine {
+  display: flex;
+  flex-basis: 100%;
+  flex-wrap: wrap;
+  gap: .2rem .6rem;
+  justify-content: center
 }
 
 .StoreCharacterCard .StoreCharacterLink .StoreCharacterTierLine .StoreCharacterAnimated {
@@ -6928,6 +7085,10 @@ html[data-app-covered] .WholeAppWrapper .StoreCharacterCard:before {
   font-size: 1.6rem
 }
 
+.StoreCompact .StoreCharacterCard .StoreCharacterLink .StoreCharacterAnimatedWordsOwnLine .StoreCharacterAnimatedIcon {
+  display: none
+}
+
 .StorePortrait .StoreCharacterGrid {
   grid-template-columns: repeat(2, minmax(0, 1fr))
 }
@@ -6937,42 +7098,1005 @@ html[data-app-covered] .WholeAppWrapper .StoreCharacterCard:before {
 }
 
 .StoreTile.StoreMemberCoresTile {
-  --boxEdgeColour: #b3820e;
+  --boxEdgeColour: rgba(63, 210, 242, .5);
+  --boxArt: linear-gradient(110deg, #2a2382, #151241 55%, #171d33);
+  --boxArtOrigin: padding-box;
+  --boxArtPosition: 0 0;
+  --boxArtSize: auto;
+  --boxArtRepeat: repeat;
+  grid-gap: 1.2rem 2.4rem;
   cursor: default;
-  flex-shrink: 0
+  display: grid;
+  flex-shrink: 0;
+  gap: 1.2rem 2.4rem;
+  grid-template-areas: "art steps" "art plans" "art games";
+  grid-template-columns: minmax(12rem, 19rem) minmax(0, 1fr);
+  grid-template-rows: auto auto 1fr;
+  padding: 1.6rem 2rem
 }
 
-.StoreTile.StoreMemberCoresTile .StoreMemberCoresContent {
-  align-items: stretch;
-  gap: max(1rem, 8px)
+.StoreTile.StoreMemberCoresTile[data-off-screen] .MemberCoreClusterCore,
+.StoreTile.StoreMemberCoresTile[data-off-screen] .StoreMemberCoresRays,
+.StoreTile.StoreMemberCoresTile[data-off-screen] .StoreMemberCoresSpark,
+.StoreTile.StoreMemberCoresTile[data-off-screen] .StoreMemberCoresStage:before,
+html[data-app-covered] .WholeAppWrapper .StoreTile.StoreMemberCoresTile .MemberCoreClusterCore,
+html[data-app-covered] .WholeAppWrapper .StoreTile.StoreMemberCoresTile .StoreMemberCoresRays,
+html[data-app-covered] .WholeAppWrapper .StoreTile.StoreMemberCoresTile .StoreMemberCoresSpark,
+html[data-app-covered] .WholeAppWrapper .StoreTile.StoreMemberCoresTile .StoreMemberCoresStage:before {
+  animation-play-state: paused
 }
 
-.StoreTile.StoreMemberCoresTile .StoreMemberCoresHead {
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans+.StoreMemberCoresGames {
+  margin-top: .8rem
+}
+
+.StoreTile.StoreMemberCoresTile.StoreMemberCoresJoinFirst {
+  grid-template-areas: "art steps" "art games" "art plans"
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresSteps {
   align-items: center;
   display: flex;
   flex-wrap: wrap;
-  gap: .6rem 2rem;
-  justify-content: space-between
+  gap: .6rem 1.2rem;
+  grid-area: steps;
+  list-style: none;
+  margin: 0;
+  padding: 0
 }
 
-.StoreTile.StoreMemberCoresTile .StoreMemberCoresPitch {
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresSteps .StoreMemberCoresStep {
+  align-items: center;
+  color: #f6f6f6;
+  display: flex;
+  font-size: max(1.4rem, 13px);
+  font-weight: 800;
+  gap: .6rem;
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresSteps .StoreMemberCoresStep .svg-inline--fa,
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresSteps .StoreMemberCoresStep.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresSteps .StoreMemberCoresStep .svg-inline--fa path:only-of-type,
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresSteps .StoreMemberCoresStep.svg-inline--fa path:only-of-type {
+  stroke: #171d33;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresSteps .StoreMemberCoresStep .CurrencyIcon,
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresSteps .StoreMemberCoresStep svg {
+  color: #65dbf5;
+  flex-shrink: 0;
+  font-size: 1.3em
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresSteps .StoreMemberCoresStep+.StoreMemberCoresStep:before {
+  background-color: rgba(63, 210, 242, .7);
+  content: "";
+  flex-shrink: 0;
+  height: .5rem;
+  margin-right: .6rem;
+  transform: rotate(45deg);
+  width: .5rem
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresGames {
+  display: flex;
+  flex-direction: column;
+  gap: max(.8rem, 8px);
+  grid-area: games;
   min-width: 0
 }
 
-.StoreTile.StoreMemberCoresTile .StoreMemberCoresUnsettled {
-  visibility: hidden
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresGames .StoreMemberCoresGamesTitle {
+  color: #fff;
+  font-size: max(1.4rem, 13px);
+  font-weight: 900;
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresGames .StoreMemberCoresGamesTitle .svg-inline--fa,
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresGames .StoreMemberCoresGamesTitle.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresGames .StoreMemberCoresGamesTitle .svg-inline--fa path:only-of-type,
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresGames .StoreMemberCoresGamesTitle.svg-inline--fa path:only-of-type {
+  stroke: #171d33;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresArt {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  grid-area: art;
+  justify-content: center;
+  min-height: 12rem;
+  min-width: 0
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresStage {
+  --clusterSpan: 10rem;
+  --sparkRise: 3rem;
+  container-type: inline-size;
+  align-items: center;
+  aspect-ratio: 1;
+  contain: layout;
+  display: flex;
+  justify-content: center;
+  max-width: 15rem;
+  position: relative;
+  width: 100%
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresStage:before {
+  background: radial-gradient(closest-side, rgba(63, 210, 242, .5), rgba(63, 210, 242, 0));
+  content: "";
+  inset: 10%;
+  position: absolute
+}
+
+@media(prefers-reduced-motion:no-preference)and (pointer:fine) {
+  .StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresStage:before {
+    animation-duration: 48s;
+    animation-iteration-count: infinite;
+    animation-name: memberCoreGlow;
+    animation-timing-function: ease-in-out
+  }
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresStage .StoreMemberCoresRays {
+  --spinningRays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-100 -100 200 200%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%270.15%27 stop-color=%27rgb%2863,210,242%29%27 stop-opacity=%270.3%27/><stop offset=%271%27 stop-color=%27rgb%2863,210,242%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -100.31L15.69 -99.07Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/></svg>")
+}
+
+@keyframes spinningRays {
+  to {
+    rotate: 1turn
+  }
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresStage .StoreMemberCoresRays {
+  aspect-ratio: 1;
+  background: var(--spinningRays) center/100% 100%;
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  translate: -50% -50%;
+  width: 100%
+}
+
+@media(prefers-reduced-motion:no-preference)and (pointer:fine) {
+  .StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresStage .StoreMemberCoresRays {
+    animation-duration: 40s;
+    animation-iteration-count: infinite;
+    animation-name: spinningRays;
+    animation-timing-function: linear
+  }
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresStage .StoreMemberCoresSparks {
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  position: absolute
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresStage .StoreMemberCoresSparks .StoreMemberCoresSpark {
+  aspect-ratio: 1;
+  background-color: #b2edfa;
+  opacity: .6;
+  position: absolute;
+  rotate: 45deg;
+  width: .8rem
+}
+
+@media(prefers-reduced-motion:no-preference)and (pointer:fine) {
+  .StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresStage .StoreMemberCoresSparks .StoreMemberCoresSpark {
+    animation-duration: 44.8s;
+    animation-iteration-count: infinite;
+    animation-name: memberCoreSpark;
+    animation-timing-function: ease-out
+  }
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresStage .StoreMemberCoresSparks .StoreMemberCoresSpark:first-child {
+  animation-delay: 0s;
+  left: 8%;
+  top: 70%
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresStage .StoreMemberCoresSparks .StoreMemberCoresSpark:nth-child(2) {
+  animation-delay: -.35s;
+  left: 16%;
+  top: 26%
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresStage .StoreMemberCoresSparks .StoreMemberCoresSpark:nth-child(3) {
+  animation-delay: -.7s;
+  left: 30%;
+  top: 90%
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresStage .StoreMemberCoresSparks .StoreMemberCoresSpark:nth-child(4) {
+  animation-delay: -1.05s;
+  left: 50%;
+  top: 20%
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresStage .StoreMemberCoresSparks .StoreMemberCoresSpark:nth-child(5) {
+  animation-delay: -1.4s;
+  left: 70%;
+  top: 92%
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresStage .StoreMemberCoresSparks .StoreMemberCoresSpark:nth-child(6) {
+  animation-delay: -1.75s;
+  left: 86%;
+  top: 22%
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresStage .StoreMemberCoresSparks .StoreMemberCoresSpark:nth-child(7) {
+  animation-delay: -2.1s;
+  left: 92%;
+  top: 62%
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresStage .StoreMemberCoresSparks .StoreMemberCoresSpark:nth-child(8) {
+  animation-delay: -2.45s;
+  left: 6%;
+  top: 44%
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresCaption {
+  align-items: baseline;
+  color: #b2edfa;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: max(1.4rem, 13px);
+  font-weight: 800;
+  gap: 0 .5rem;
+  justify-content: center;
+  text-align: center;
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresCaption .svg-inline--fa,
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresCaption.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresCaption .svg-inline--fa path:only-of-type,
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresCaption.svg-inline--fa path:only-of-type {
+  stroke: #171d33;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresCaption .StoreMemberCoresFree {
+  align-items: baseline;
+  color: #79e0f6;
+  font-size: max(2.4rem, 20px)
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresCaption .StoreMemberCoresFree .CurrencyIcon {
+  align-self: center
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans {
+  display: flex;
+  flex-direction: column;
+  gap: max(.75rem, 8px);
+  grid-area: plans;
+  min-width: 0
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCorePlanActionLabel {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+  max-width: 100%;
+  min-width: 0
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCorePlanRecurring {
+  color: var(--buttonTextColour, #d2d2d2);
+  font-size: max(.6em, 11px);
+  font-weight: 400
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCorePlansNotice {
+  font-size: max(1.1rem, 12px);
+  text-align: left
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCorePlans {
+  grid-gap: max(.6rem, 8px);
+  display: grid;
+  gap: max(.6rem, 8px);
+  grid-template-columns: repeat(8, minmax(0, 1fr))
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCorePlans .MemberCorePlan {
+  background: none;
+  background-color: #3c4b68;
+  border: 3px solid transparent;
+  box-sizing: content-box;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+@media(hover:hover) {
+  .StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCorePlans .MemberCorePlan:not(:disabled):hover {
+    background-color: #394980
+  }
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCorePlans .MemberCorePlan:not(:disabled).pad-focused {
+  background-color: #394980
+}
+
+@media(hover:none) {
+  .StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCorePlans .MemberCorePlan:not(:disabled):active {
+    background-color: #394980
+  }
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCorePlans .MemberCorePlan.Selected {
+  border-color: #ffb914
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCorePlans .MemberCorePlan.Off {
+  background: none;
+  color: #adadad
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCorePlans .MemberCorePlan:disabled {
+  cursor: default
 }
 
 @media(pointer:coarse) {
-  .StoreTile.StoreMemberCoresTile .StoreCta .NewButton .ButtonBody {
+  .StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCorePlans .MemberCorePlan {
     box-sizing: border-box;
     min-height: 44px;
     min-width: 44px
   }
 }
 
-.StorePortrait .StoreTile.StoreMemberCoresTile .StoreMemberCoresContent {
-  gap: .8rem
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCorePlans .MemberCorePlan {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .2rem;
+  justify-content: center;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  padding: .6rem .2rem;
+  text-align: center
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCorePlans .MemberCorePlan .MemberCorePlanCount {
+  color: #ffb914;
+  font-size: max(2.2rem, 20px)
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCorePlans .MemberCorePlan .MemberCorePlanPrice {
+  color: #d2d2d2;
+  font-size: max(1rem, 11px)
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCorePlans .MemberCorePlan .MemberCorePlanPrice .LabelKeepingPriceWholePrice {
+  white-space: normal
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCorePlans .MemberCorePlan.Off .MemberCorePlanCount,
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCorePlans .MemberCorePlan.Off .MemberCorePlanPrice {
+  color: inherit
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCoresSection {
+  display: contents
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCoresSectionTitle {
+  color: #fff;
+  font-size: max(1.4rem, 13px);
+  font-weight: 900;
+  margin: 0;
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCoresSectionTitle .svg-inline--fa,
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCoresSectionTitle.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCoresSectionTitle .svg-inline--fa path:only-of-type,
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCoresSectionTitle.svg-inline--fa path:only-of-type {
+  stroke: #171d33;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCorePlanAction,
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .StoreMemberCoresMine {
+  align-self: flex-start;
+  font-size: max(1.5rem, 14px);
+  font-weight: 800;
+  min-width: min(26rem, 100%)
+}
+
+@media(pointer:coarse) {
+
+  .StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCorePlanAction,
+  .StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .StoreMemberCoresMine {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCorePlanAction .ButtonBody,
+.StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .StoreMemberCoresMine .ButtonBody {
+  white-space: normal
+}
+
+.StoreCompact .StoreTile.StoreMemberCoresTile {
+  gap: 1rem 1.4rem;
+  grid-template-columns: minmax(10rem, 14rem) minmax(0, 1fr);
+  padding: 1rem 1.2rem
+}
+
+.StoreCompact .StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresStage {
+  --clusterSpan: 9rem;
+  --sparkRise: 2.4rem;
+  max-width: 12rem
+}
+
+.StoreCompact .StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCorePlans {
+  grid-template-columns: repeat(4, minmax(0, 1fr))
+}
+
+.StorePortrait .StoreTile.StoreMemberCoresTile {
+  gap: 1rem;
+  grid-template-areas: "steps" "art" "plans" "games";
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto;
+  padding: 1rem
+}
+
+.StorePortrait .StoreTile.StoreMemberCoresTile.StoreMemberCoresJoinFirst {
+  grid-template-areas: "steps" "art" "games" "plans"
+}
+
+.StorePortrait .StoreTile.StoreMemberCoresTile .StoreMemberCoresSteps {
+  align-items: flex-start;
+  flex-direction: column;
+  justify-self: center
+}
+
+.StorePortrait .StoreTile.StoreMemberCoresTile .StoreMemberCoresSteps .StoreMemberCoresStep+.StoreMemberCoresStep:before {
+  display: none
+}
+
+.StorePortrait .StoreTile.StoreMemberCoresTile .StoreMemberCoresArt {
+  min-height: 0
+}
+
+.StorePortrait .StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresStage {
+  --clusterSpan: 6.5rem;
+  --sparkRise: 1.6rem;
+  max-width: 8.5rem
+}
+
+.StorePortrait .StoreTile.StoreMemberCoresTile .StoreMemberCoresArt .StoreMemberCoresStage .StoreMemberCoresSpark {
+  width: .45rem
+}
+
+.StorePortrait .StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCorePlans {
+  grid-template-columns: repeat(4, minmax(0, 1fr))
+}
+
+.StorePortrait .StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .MemberCorePlanAction,
+.StorePortrait .StoreTile.StoreMemberCoresTile .StoreMemberCoresPlans .StoreMemberCoresMine {
+  align-self: stretch
+}
+
+@keyframes memberCoreGlow {
+  0% {
+    opacity: .5;
+    scale: .85
+  }
+
+  6.25% {
+    opacity: 1;
+    scale: 1
+  }
+
+  12.5% {
+    opacity: .5;
+    scale: .85
+  }
+
+  18.75% {
+    opacity: 1;
+    scale: 1
+  }
+
+  25% {
+    opacity: .5;
+    scale: .85
+  }
+
+  31.25% {
+    opacity: 1;
+    scale: 1
+  }
+
+  37.5% {
+    opacity: .5;
+    scale: .85
+  }
+
+  43.75% {
+    opacity: 1;
+    scale: 1
+  }
+
+  50% {
+    opacity: .5;
+    scale: .85
+  }
+
+  56.25% {
+    opacity: 1;
+    scale: 1
+  }
+
+  62.5% {
+    opacity: .5;
+    scale: .85
+  }
+
+  68.75% {
+    opacity: 1;
+    scale: 1
+  }
+
+  75% {
+    opacity: .5;
+    scale: .85
+  }
+
+  81.25% {
+    opacity: 1;
+    scale: 1
+  }
+
+  87.5% {
+    opacity: .5;
+    scale: .85
+  }
+
+  93.75% {
+    opacity: 1;
+    scale: 1
+  }
+
+  to {
+    opacity: .5;
+    scale: .85
+  }
+}
+
+@keyframes memberCoreSpark {
+  0% {
+    opacity: 0;
+    scale: .4;
+    translate: 0 0
+  }
+
+  1.875% {
+    opacity: 1;
+    scale: 1
+  }
+
+  6.24% {
+    opacity: 0;
+    scale: .6;
+    translate: 0 calc(var(--sparkRise)*-1)
+  }
+
+  6.25% {
+    opacity: 0;
+    scale: .4;
+    translate: 0 0
+  }
+
+  8.125% {
+    opacity: 1;
+    scale: 1
+  }
+
+  12.49% {
+    opacity: 0;
+    scale: .6;
+    translate: 0 calc(var(--sparkRise)*-1)
+  }
+
+  12.5% {
+    opacity: 0;
+    scale: .4;
+    translate: 0 0
+  }
+
+  14.375% {
+    opacity: 1;
+    scale: 1
+  }
+
+  18.74% {
+    opacity: 0;
+    scale: .6;
+    translate: 0 calc(var(--sparkRise)*-1)
+  }
+
+  18.75% {
+    opacity: 0;
+    scale: .4;
+    translate: 0 0
+  }
+
+  20.625% {
+    opacity: 1;
+    scale: 1
+  }
+
+  24.99% {
+    opacity: 0;
+    scale: .6;
+    translate: 0 calc(var(--sparkRise)*-1)
+  }
+
+  25% {
+    opacity: 0;
+    scale: .4;
+    translate: 0 0
+  }
+
+  26.875% {
+    opacity: 1;
+    scale: 1
+  }
+
+  31.24% {
+    opacity: 0;
+    scale: .6;
+    translate: 0 calc(var(--sparkRise)*-1)
+  }
+
+  31.25% {
+    opacity: 0;
+    scale: .4;
+    translate: 0 0
+  }
+
+  33.125% {
+    opacity: 1;
+    scale: 1
+  }
+
+  37.49% {
+    opacity: 0;
+    scale: .6;
+    translate: 0 calc(var(--sparkRise)*-1)
+  }
+
+  37.5% {
+    opacity: 0;
+    scale: .4;
+    translate: 0 0
+  }
+
+  39.375% {
+    opacity: 1;
+    scale: 1
+  }
+
+  43.74% {
+    opacity: 0;
+    scale: .6;
+    translate: 0 calc(var(--sparkRise)*-1)
+  }
+
+  43.75% {
+    opacity: 0;
+    scale: .4;
+    translate: 0 0
+  }
+
+  45.625% {
+    opacity: 1;
+    scale: 1
+  }
+
+  49.99% {
+    opacity: 0;
+    scale: .6;
+    translate: 0 calc(var(--sparkRise)*-1)
+  }
+
+  50% {
+    opacity: 0;
+    scale: .4;
+    translate: 0 0
+  }
+
+  51.875% {
+    opacity: 1;
+    scale: 1
+  }
+
+  56.24% {
+    opacity: 0;
+    scale: .6;
+    translate: 0 calc(var(--sparkRise)*-1)
+  }
+
+  56.25% {
+    opacity: 0;
+    scale: .4;
+    translate: 0 0
+  }
+
+  58.125% {
+    opacity: 1;
+    scale: 1
+  }
+
+  62.49% {
+    opacity: 0;
+    scale: .6;
+    translate: 0 calc(var(--sparkRise)*-1)
+  }
+
+  62.5% {
+    opacity: 0;
+    scale: .4;
+    translate: 0 0
+  }
+
+  64.375% {
+    opacity: 1;
+    scale: 1
+  }
+
+  68.74% {
+    opacity: 0;
+    scale: .6;
+    translate: 0 calc(var(--sparkRise)*-1)
+  }
+
+  68.75% {
+    opacity: 0;
+    scale: .4;
+    translate: 0 0
+  }
+
+  70.625% {
+    opacity: 1;
+    scale: 1
+  }
+
+  74.99% {
+    opacity: 0;
+    scale: .6;
+    translate: 0 calc(var(--sparkRise)*-1)
+  }
+
+  75% {
+    opacity: 0;
+    scale: .4;
+    translate: 0 0
+  }
+
+  76.875% {
+    opacity: 1;
+    scale: 1
+  }
+
+  81.24% {
+    opacity: 0;
+    scale: .6;
+    translate: 0 calc(var(--sparkRise)*-1)
+  }
+
+  81.25% {
+    opacity: 0;
+    scale: .4;
+    translate: 0 0
+  }
+
+  83.125% {
+    opacity: 1;
+    scale: 1
+  }
+
+  87.49% {
+    opacity: 0;
+    scale: .6;
+    translate: 0 calc(var(--sparkRise)*-1)
+  }
+
+  87.5% {
+    opacity: 0;
+    scale: .4;
+    translate: 0 0
+  }
+
+  89.375% {
+    opacity: 1;
+    scale: 1
+  }
+
+  93.74% {
+    opacity: 0;
+    scale: .6;
+    translate: 0 calc(var(--sparkRise)*-1)
+  }
+
+  93.75% {
+    opacity: 0;
+    scale: .4;
+    translate: 0 0
+  }
+
+  95.625% {
+    opacity: 1;
+    scale: 1
+  }
+
+  to {
+    opacity: 0;
+    scale: .6;
+    translate: 0 calc(var(--sparkRise)*-1)
+  }
+}
+
+.MemberCoreCluster {
+  --coreSize: min(8rem, calc(var(--clusterSpan)/max(var(--clusterWidest), var(--clusterRows) * 0.8)));
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  position: relative
+}
+
+.MemberCoreCluster .MemberCoreClusterRow {
+  display: flex;
+  gap: calc(var(--coreSize)*.04)
+}
+
+.MemberCoreCluster .MemberCoreClusterRow+.MemberCoreClusterRow {
+  margin-top: calc(var(--coreSize)*-.28)
+}
+
+.MemberCoreCluster .MemberCoreClusterCore {
+  aspect-ratio: 500/555;
+  width: var(--coreSize)
+}
+
+@media(prefers-reduced-motion:no-preference) {
+  .MemberCoreCluster .MemberCoreClusterCore {
+    animation: memberCorePop .4s cubic-bezier(.34, 1.56, .64, 1) calc(var(--coreIndex)*50ms) backwards
+  }
+}
+
+.MemberCoreCluster .MemberCoreClusterCore.MemberCoreClusterCoreDim {
+  opacity: .3
+}
+
+@keyframes memberCorePop {
+  0% {
+    opacity: 0;
+    scale: .3
+  }
+}
+
+.StoreMemberCoresBurst {
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  position: absolute
+}
+
+.StoreMemberCoresBurst:after,
+.StoreMemberCoresBurst:before {
+  content: "";
+  inset: 0;
+  opacity: 0;
+  position: absolute
+}
+
+.StoreMemberCoresBurst:before {
+  background: radial-gradient(closest-side, rgba(178, 237, 250, 0) 50%, #b2edfa 64%, rgba(178, 237, 250, 0) 80%)
+}
+
+.StoreMemberCoresBurst:after {
+  background: radial-gradient(closest-side, #fff, rgba(63, 210, 242, 0) 75%)
+}
+
+.StoreMemberCoresBurst .StoreMemberCoresShard {
+  aspect-ratio: 1;
+  background-color: #b2edfa;
+  left: 50%;
+  margin: -4cqi;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  width: 8cqi
+}
+
+@media(prefers-reduced-motion:no-preference) {
+
+  .StoreMemberCoresBurst:after,
+  .StoreMemberCoresBurst:before {
+    animation: memberCoreBurst var(--burstDuration) cubic-bezier(.2, .8, .3, 1)
+  }
+
+  .StoreMemberCoresBurst .StoreMemberCoresShard {
+    animation: memberCoreShard var(--burstDuration) cubic-bezier(.2, .8, .3, 1)
+  }
+}
+
+@keyframes memberCoreBurst {
+  0% {
+    opacity: 1;
+    scale: .3
+  }
+
+  40% {
+    opacity: 1
+  }
+
+  to {
+    opacity: 0;
+    scale: 1.25
+  }
+}
+
+@keyframes memberCoreShard {
+  0% {
+    opacity: 1;
+    transform: rotate(var(--shardAngle)) translateX(0) rotate(45deg) scale(1)
+  }
+
+  50% {
+    opacity: 1
+  }
+
+  to {
+    opacity: 0;
+    transform: rotate(var(--shardAngle)) translateX(44cqi) rotate(45deg) scale(.4)
+  }
 }
 
 .MemberCoresGameTiles {
@@ -6985,12 +8109,43 @@ html[data-app-covered] .WholeAppWrapper .StoreCharacterCard:before {
   padding: 0
 }
 
-.MemberCoresGameTiles:where(.MemberCoresGameTilesPage) {
+.MemberCoresGameTiles:where(.MemberCoresGameTilesPage, .MemberCoresGameTilesFew) {
   grid-template-columns: repeat(3, minmax(0, 1fr))
+}
+
+@media(orientation:landscape) {
+  .StoreCompact .MemberCoresGameTiles:where(.MemberCoresGameTilesFew) {
+    grid-template-columns: repeat(6, minmax(0, 1fr))
+  }
 }
 
 .MemberCoresGameTiles .MemberCoresGameTile {
   min-width: 0
+}
+
+.MemberCoresGameTiles .MemberCoresGameTile.MemberCoresGameTileLit .MemberCoresGameTileImage {
+  border-color: #ffb914
+}
+
+.MemberCoresGameTiles .MemberCoresGameTile.MemberCoresGameTileLit .MemberCoresGameTileCores {
+  color: #ffb914
+}
+
+@media(prefers-reduced-motion:no-preference) {
+  .MemberCoresGameTiles .MemberCoresGameTile.MemberCoresGameTileLit .MemberCoresGameTileImage .SchematicImageContainer:after {
+    animation: memberCoresGameTileLit .6s ease-out;
+    background-color: #ffb914;
+    content: "";
+    inset: 0;
+    opacity: 0;
+    pointer-events: none;
+    position: absolute
+  }
+
+  .MemberCoresGameTiles .MemberCoresGameTile.MemberCoresGameTileLit .MemberCoresGameTileCores {
+    animation: memberCoresGameTileCoresLit .6s ease-out;
+    transform-origin: right bottom
+  }
 }
 
 .MemberCoresGameTiles .MemberCoresGameTileLink {
@@ -7004,7 +8159,7 @@ html[data-app-covered] .WholeAppWrapper .StoreCharacterCard:before {
 
 @media(hover:hover) {
   .MemberCoresGameTiles .MemberCoresGameTileLink:hover .MemberCoresGameTileImage {
-    border-color: #ffb914
+    border-color: #fff
   }
 
   .MemberCoresGameTiles .MemberCoresGameTileLink:hover .MemberCoresGameTileName {
@@ -7013,7 +8168,7 @@ html[data-app-covered] .WholeAppWrapper .StoreCharacterCard:before {
 }
 
 .MemberCoresGameTiles .MemberCoresGameTileLink.pad-focused .MemberCoresGameTileImage {
-  border-color: #ffb914
+  border-color: #fff
 }
 
 .MemberCoresGameTiles .MemberCoresGameTileLink.pad-focused .MemberCoresGameTileName {
@@ -7022,7 +8177,7 @@ html[data-app-covered] .WholeAppWrapper .StoreCharacterCard:before {
 
 @media(hover:none) {
   .MemberCoresGameTiles .MemberCoresGameTileLink:active .MemberCoresGameTileImage {
-    border-color: #ffb914
+    border-color: #fff
   }
 
   .MemberCoresGameTiles .MemberCoresGameTileLink:active .MemberCoresGameTileName {
@@ -7040,6 +8195,26 @@ html[data-app-covered] .WholeAppWrapper .StoreCharacterCard:before {
   width: 100%
 }
 
+.MemberCoresGameTiles .MemberCoresGameTileCores {
+  align-items: center;
+  background-color: rgba(29, 37, 64, .4);
+  background-color: rgba(23, 29, 51, .6);
+  bottom: 0;
+  color: #fff;
+  display: flex;
+  font-size: 1rem;
+  font-size: 1.4rem;
+  font-weight: 800;
+  gap: .3rem;
+  height: 1.7rem;
+  height: 2.2rem;
+  justify-content: center;
+  min-width: 2rem;
+  padding: 0 .4rem;
+  position: absolute;
+  right: 0
+}
+
 .MemberCoresGameTiles .MemberCoresGameTileName {
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
@@ -7055,13 +8230,21 @@ html[data-app-covered] .WholeAppWrapper .StoreCharacterCard:before {
   white-space: normal
 }
 
+@keyframes memberCoresGameTileLit {
+  0% {
+    opacity: .55
+  }
+}
+
+@keyframes memberCoresGameTileCoresLit {
+  0% {
+    transform: scale(1.35)
+  }
+}
+
 .StorePortrait .MemberCoresGameTiles {
   gap: .8rem;
   grid-template-columns: repeat(2, minmax(0, 1fr))
-}
-
-.StorePortrait .MemberCoresGameTiles .MemberCoresGameTile:nth-child(n+3) {
-  display: none
 }
 
 .StorePortrait .MemberCoresGameTiles .MemberCoresGameTileName {
@@ -7072,10 +8255,6 @@ html[data-app-covered] .WholeAppWrapper .StoreCharacterCard:before {
   .MemberCoresGameTiles {
     gap: .8rem;
     grid-template-columns: repeat(2, minmax(0, 1fr))
-  }
-
-  .MemberCoresGameTiles .MemberCoresGameTile:nth-child(n+3) {
-    display: none
   }
 
   .MemberCoresGameTiles .MemberCoresGameTileName {
@@ -8248,6 +9427,14 @@ html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before
   .SocialMenu {
     --menuPageColumnWidth: 70rem
   }
+}
+
+.SocialMenu {
+  will-change: scroll-position
+}
+
+.SocialMenu.MidScroll>.SocialMenuColumns {
+  pointer-events: none
 }
 
 @media(min-width:600px)and (orientation:landscape)and (min-height:501px) {

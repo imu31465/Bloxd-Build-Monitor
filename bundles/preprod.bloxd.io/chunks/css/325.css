@@ -764,6 +764,39 @@
   }
 }
 
+.WorldSocialLinkRow.WorldSocialLinkRowShares {
+  flex-wrap: wrap
+}
+
+.WorldSocialLinkRow.WorldSocialLinkRowShares .WorldSocialShare {
+  flex: 1 0 100%;
+  font-size: 1.25rem
+}
+
+.WorldSocialLinkRow.WorldSocialLinkRowShares .WorldSocialShare .ButtonBody {
+  align-items: center;
+  display: flex;
+  gap: .4em;
+  justify-content: center;
+  min-height: 3rem
+}
+
+@media(max-height:500px)and (orientation:landscape) {
+  .WorldSocialLinkRow.WorldSocialLinkRowShares {
+    flex-wrap: nowrap
+  }
+
+  .WorldSocialLinkRow.WorldSocialLinkRowShares .WorldSocialShare {
+    flex: 0 0 auto;
+    font-size: 1.1rem
+  }
+
+  .WorldSocialLinkRow.WorldSocialLinkRowShares .WorldSocialShare .ButtonBody {
+    min-height: 0;
+    padding-inline: 1.2em
+  }
+}
+
 .WorldSocialLinkRow .WorldSocialCopy {
   flex-shrink: 0;
   white-space: nowrap

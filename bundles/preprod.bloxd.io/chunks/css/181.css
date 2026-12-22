@@ -212,6 +212,21 @@
   align-self: flex-start
 }
 
+.MemberCoresPage .MemberCoresSection .MemberCorePlanActionLabel {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+  max-width: 100%;
+  min-width: 0
+}
+
+.MemberCoresPage .MemberCoresSection .MemberCorePlanRecurring {
+  color: var(--buttonTextColour, #d2d2d2);
+  font-size: max(.6em, 11px);
+  font-weight: 400
+}
+
 .MemberCoresPage .MemberCoresSection .MemberCorePlansNotice {
   font-size: max(1.1rem, 12px);
   text-align: left
@@ -261,6 +276,11 @@
   border-color: #ffb914
 }
 
+.MemberCoresPage .MemberCoresSection .MemberCorePlans .MemberCorePlan.Off {
+  background: none;
+  color: #adadad
+}
+
 .MemberCoresPage .MemberCoresSection .MemberCorePlans .MemberCorePlan:disabled {
   cursor: default
 }
@@ -299,6 +319,11 @@
   white-space: normal
 }
 
+.MemberCoresPage .MemberCoresSection .MemberCorePlans .MemberCorePlan.Off .MemberCorePlanCount,
+.MemberCoresPage .MemberCoresSection .MemberCorePlans .MemberCorePlan.Off .MemberCorePlanPrice {
+  color: inherit
+}
+
 .MemberCoresPage .MemberCoresSection .MemberCorePlanAction {
   align-self: center;
   font-size: max(1.5rem, 14px);
@@ -327,12 +352,43 @@
   padding: 0
 }
 
-.MemberCoresGameTiles:where(.MemberCoresGameTilesPage) {
+.MemberCoresGameTiles:where(.MemberCoresGameTilesPage, .MemberCoresGameTilesFew) {
   grid-template-columns: repeat(3, minmax(0, 1fr))
+}
+
+@media(orientation:landscape) {
+  .StoreCompact .MemberCoresGameTiles:where(.MemberCoresGameTilesFew) {
+    grid-template-columns: repeat(6, minmax(0, 1fr))
+  }
 }
 
 .MemberCoresGameTiles .MemberCoresGameTile {
   min-width: 0
+}
+
+.MemberCoresGameTiles .MemberCoresGameTile.MemberCoresGameTileLit .MemberCoresGameTileImage {
+  border-color: #ffb914
+}
+
+.MemberCoresGameTiles .MemberCoresGameTile.MemberCoresGameTileLit .MemberCoresGameTileCores {
+  color: #ffb914
+}
+
+@media(prefers-reduced-motion:no-preference) {
+  .MemberCoresGameTiles .MemberCoresGameTile.MemberCoresGameTileLit .MemberCoresGameTileImage .SchematicImageContainer:after {
+    animation: memberCoresGameTileLit .6s ease-out;
+    background-color: #ffb914;
+    content: "";
+    inset: 0;
+    opacity: 0;
+    pointer-events: none;
+    position: absolute
+  }
+
+  .MemberCoresGameTiles .MemberCoresGameTile.MemberCoresGameTileLit .MemberCoresGameTileCores {
+    animation: memberCoresGameTileCoresLit .6s ease-out;
+    transform-origin: right bottom
+  }
 }
 
 .MemberCoresGameTiles .MemberCoresGameTileLink {
@@ -346,7 +402,7 @@
 
 @media(hover:hover) {
   .MemberCoresGameTiles .MemberCoresGameTileLink:hover .MemberCoresGameTileImage {
-    border-color: #ffb914
+    border-color: #fff
   }
 
   .MemberCoresGameTiles .MemberCoresGameTileLink:hover .MemberCoresGameTileName {
@@ -355,7 +411,7 @@
 }
 
 .MemberCoresGameTiles .MemberCoresGameTileLink.pad-focused .MemberCoresGameTileImage {
-  border-color: #ffb914
+  border-color: #fff
 }
 
 .MemberCoresGameTiles .MemberCoresGameTileLink.pad-focused .MemberCoresGameTileName {
@@ -364,7 +420,7 @@
 
 @media(hover:none) {
   .MemberCoresGameTiles .MemberCoresGameTileLink:active .MemberCoresGameTileImage {
-    border-color: #ffb914
+    border-color: #fff
   }
 
   .MemberCoresGameTiles .MemberCoresGameTileLink:active .MemberCoresGameTileName {
@@ -382,6 +438,26 @@
   width: 100%
 }
 
+.MemberCoresGameTiles .MemberCoresGameTileCores {
+  align-items: center;
+  background-color: rgba(29, 37, 64, .4);
+  background-color: rgba(23, 29, 51, .6);
+  bottom: 0;
+  color: #fff;
+  display: flex;
+  font-size: 1rem;
+  font-size: 1.4rem;
+  font-weight: 800;
+  gap: .3rem;
+  height: 1.7rem;
+  height: 2.2rem;
+  justify-content: center;
+  min-width: 2rem;
+  padding: 0 .4rem;
+  position: absolute;
+  right: 0
+}
+
 .MemberCoresGameTiles .MemberCoresGameTileName {
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
@@ -397,13 +473,21 @@
   white-space: normal
 }
 
+@keyframes memberCoresGameTileLit {
+  0% {
+    opacity: .55
+  }
+}
+
+@keyframes memberCoresGameTileCoresLit {
+  0% {
+    transform: scale(1.35)
+  }
+}
+
 .StorePortrait .MemberCoresGameTiles {
   gap: .8rem;
   grid-template-columns: repeat(2, minmax(0, 1fr))
-}
-
-.StorePortrait .MemberCoresGameTiles .MemberCoresGameTile:nth-child(n+3) {
-  display: none
 }
 
 .StorePortrait .MemberCoresGameTiles .MemberCoresGameTileName {
@@ -414,10 +498,6 @@
   .MemberCoresGameTiles {
     gap: .8rem;
     grid-template-columns: repeat(2, minmax(0, 1fr))
-  }
-
-  .MemberCoresGameTiles .MemberCoresGameTile:nth-child(n+3) {
-    display: none
   }
 
   .MemberCoresGameTiles .MemberCoresGameTileName {
