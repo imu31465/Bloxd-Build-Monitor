@@ -11108,6 +11108,24 @@ html[data-app-covered] .WholeAppWrapper .SeasonPassTrack .SeasonPassTrackLabel.S
   }
 }
 
+.SeasonPassTrack .SeasonPassTrackScroller[data-drag-scrolls] {
+  cursor: grab
+}
+
+.SeasonPassTrack .SeasonPassTrackScroller[data-dragging] {
+  cursor: grabbing
+}
+
+.SeasonPassTrack .SeasonPassTrackScroller[data-dragging] .SeasonPassTrackColumnFinal .SeasonPassTrackRoad,
+.SeasonPassTrack .SeasonPassTrackScroller[data-dragging] .SeasonPassTrackColumnFinal .SeasonPassTrackSlot,
+.SeasonPassTrack .SeasonPassTrackScroller[data-dragging] .SeasonPassTrackRow {
+  pointer-events: none
+}
+
+.SeasonPassTrack .SeasonPassTrackScroller[data-dragging] .SeasonPassTrackRow .GoldButton {
+  --boxOffset: 0px
+}
+
 .SeasonPassTrack .SeasonPassTrackRow .SeasonPassTrackUnlockAll {
   align-items: center;
   display: flex;
