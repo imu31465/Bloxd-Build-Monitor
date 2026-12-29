@@ -1,159 +1,194 @@
 export const id = 353;
 export const ids = [353];
 export const modules = {
-  45787: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      RESET_AFTER_PICK_MS: () => cZ,
-      WEBGPU_OFF_RESET_SKIP_VALUES: () => uZ,
-      chromiumMajorOf: () => hZ,
-      pageGpuClass: () => oZ,
-      resetStaleWebGpuOff: () => JZ,
-      scheduleWebGpuOffReset: () => AZ,
-      webGpuOffResetSkip: () => zZ
+  45299: (kk, ek, Ck) => {
+    Ck.r(ek), Ck.d(ek, {
+      AchievementsMenuBody: () => Zk,
+      AchievementsTabCount: () => Uk,
+      AchievementsTabShown: () => nk,
+      default: () => lk
     });
-    var aZ = QZ(481),
-      sZ = QZ(2232),
-      GZ = QZ(957),
-      pZ = QZ(116),
-      yZ = QZ(826),
-      rZ = QZ(796),
-      NZ = QZ(801),
-      gZ = QZ(34),
-      IZ = QZ(781),
-      CZ = QZ(1053),
-      KZ = QZ(1045),
-      vZ = QZ(42254);
-    const uZ = {
-        override: "skip:override",
-        webgl_holdback: "skip:webgl_holdback",
-        ios: "skip:ios",
-        win_old_chromium: "skip:win_old_chromium",
-        intel_gen9: "skip:intel_gen9",
-        old_intel: "skip:old_intel",
-        gpu_class_verdict: "skip:gpu_class_verdict",
-        webgl_family: "skip:webgl_family",
-        vN: "skip:gpu_class",
-        windows_intel_unprobed: "skip:windows_intel_unprobed",
-        windows_qualcomm: "skip:windows_qualcomm",
-        vega_igpu: "skip:vega_igpu",
-        unread: "skip:unread"
+    Ck(42730);
+    var Xk = Ck(62),
+      Sk = Ck(447),
+      Tk = Ck(1369),
+      wk = Ck(1510),
+      ik = Ck(2043),
+      Gk = Ck(45155),
+      Vk = Ck(45151),
+      Yk = Ck(45267),
+      dk = Ck(45280),
+      uk = Ck(45242),
+      Kk = Ck(45283),
+      Qk = Ck(45253),
+      Jk = Ck(42782),
+      Pk = Ck(45302),
+      xk = Ck(39883),
+      ck = Ck(7963),
+      Ak = Ck(1402);
+    const yk = 9;
+
+    function Uk() {
+      var kk, ek;
+      const {
+        t: Ck,
+        selectedLanguage: Xk
+      } = (0, wk.D)(), {
+        claimable: Sk
+      } = (0, Vk.f)(), Tk = (0, Vk.i)(), ik = (0, Jk.usePlayerAchievements)(Tk ? null : Qk.f), Gk = (0, Qk.i)("loaded" === ik.status ? ik.response : null, null), Yk = Tk ? Sk.length : null !== (kk = null === (ek = Gk.snapshot) || void 0 === ek ? void 0 : ek.claimable.length) && void 0 !== kk ? kk : 0, dk = Xk.code;
+      return 0 === Yk ? null : (0, Ak.jsx)("span", {
+        className: "AchievementsTabCount",
+        role: "img",
+        "aria-label": Ck("achievements:toClaim", {
+          count: Yk.toLocaleString(dk)
+        }),
+        children: Yk > yk ? `${yk.toLocaleString(dk)}+` : Yk.toLocaleString(dk)
+      })
+    }
+    const Rk = {
+      claim: async kk => {
+        if (!Gk.achievementClientState.claim(kk)) throw new Error("The claim request wasn't sent");
+        (0, Jk.invalidatePlayerAchievements)()
       },
-      qZ = 134;
+      claimAll: async () => {
+        if (!Gk.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
+        (0, Jk.invalidatePlayerAchievements)()
+      }
+    };
 
-    function zZ(ZZ) {
-      if (ZZ.override()) return "override";
-      if (ZZ.heldBack()) return "webgl_holdback";
-      const fZ = ZZ.os();
-      if ("ios" === fZ) return "ios";
-      if ("windows" === fZ) {
-        const fZ = ZZ.chromiumMajor();
-        if (null !== fZ && fZ <= qZ) return "win_old_chromium"
-      }
-      if (!0 === ZZ.stored(IZ.K)) return "intel_gen9";
-      const QZ = ZZ.stored(IZ.N);
-      if (!0 === QZ || ZZ.oldIntelSeen()) return "old_intel";
-      const aZ = ZZ.stored(IZ.I);
-      if ("string" === typeof aZ || !0 === aZ) return "gpu_class_verdict";
-      if (!0 === ZZ.stored(IZ.Q)) return "webgl_family";
-      const sZ = ZZ.gpuClass();
-      if (null === sZ) return "unknown";
-      if (vZ.h.has(sZ) || "android_qualcomm" === sZ && ZZ.androidApp()) return "vN";
-      if ("windows_intel_unknown" === sZ && !1 !== QZ) return "windows_intel_unprobed";
-      if ("windows" === fZ && ("other" === sZ || "windows_amd" === sZ)) {
-        const fZ = ZZ.gpuNames();
-        if (null === fZ) return "unknown";
-        if ("other" === sZ && "qualcomm" === (0, pZ.normaliseGpuVendor)(fZ.vendor)) return "windows_qualcomm";
-        const QZ = (0, GZ.j)(fZ.renderer);
-        if ("windows_amd" === sZ && void 0 !== QZ && vZ.f.has(QZ)) return "vega_igpu"
-      }
-      return null
+    function lk() {
+      const kk = (0, Vk.f)(),
+        ek = !0 === kk.hidden;
+      (0, Xk.useEffect)((() => {
+        ek && Tk.g.openPage(Sk.q.SETTINGS)
+      }), [ek]);
+      const Ck = (0, Vk.i)(),
+        wk = (0, Kk.g)(),
+        [Gk] = (0, Xk.useState)(Pk.f);
+      (0, Xk.useEffect)((() => {
+        (0, ik.reportAnalyticsClick)({
+          id: "achievements.open_menu"
+        }), (0, Pk.c)()
+      }), []);
+      const Yk = (0, Jk.usePlayerAchievements)(Ck ? null : Qk.f),
+        dk = (0, Qk.i)("loaded" === Yk.status ? Yk.response : null, Qk.c);
+      return Ck || null !== dk.snapshot ? (0, Ak.jsx)(Zk, {
+        snapshot: Ck ? kk : dk.snapshot,
+        canChange: Ck,
+        saveShowcase: Ck ? fk : dk.saveShowcase,
+        claims: Ck ? Rk : dk.claims,
+        friends: wk,
+        openOnKey: Gk
+      }) : "loading" === Yk.status ? (0, Ak.jsx)(ck.c, {}) : (0, Ak.jsx)(pk, {})
     }
 
-    function hZ(ZZ, fZ) {
-      const QZ = null === fZ || void 0 === fZ ? void 0 : fZ.find((ZZ => {
-        let {
-          brand: fZ
-        } = ZZ;
-        return "Chromium" === fZ
-      }));
-      if (void 0 !== QZ) {
-        const ZZ = Number.parseInt(QZ.version, 10);
-        return Number.isFinite(ZZ) ? ZZ : null
-      }
-      if (/\b(Firefox|FxiOS|Edge)\//.test(ZZ)) return null;
-      const aZ = /\bChrome\/(\d+)/.exec(ZZ);
-      return null === aZ ? null : Number.parseInt(aZ[1], 10)
-    }
-
-    function oZ() {
-      var ZZ;
-      const fZ = (0, rZ.n)();
-      return "windows" === (0, pZ.getOperatingSystem)() ? null === fZ ? null : (0, GZ.m)(fZ) : (0, GZ.k)(null !== (ZZ = null === fZ || void 0 === fZ ? void 0 : fZ.vendor) && void 0 !== ZZ ? ZZ : "")
-    }
-    const nZ = 2592e6;
-
-    function JZ() {
-      let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
-          override: () => null !== (0, vZ.X)(),
-          heldBack: () => CZ.g,
-          os: pZ.getOperatingSystem,
-          chromiumMajor: () => {
-            var ZZ;
-            const fZ = null === (ZZ = navigator.userAgentData) || void 0 === ZZ ? void 0 : ZZ.brands;
-            return hZ(navigator.userAgent, fZ)
-          },
-          stored: ZZ => gZ.j.getItem(ZZ),
-          oldIntelSeen: NZ.n,
-          gpuClass: oZ,
-          androidApp: () => "mobileAndroid" === yZ.siteUsed,
-          gpuNames: rZ.n
-        },
-        fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      const QZ = gZ.j.getItem(aZ.Pc);
-      if (null !== QZ) return function(ZZ, fZ) {
-        if ("object" !== typeof ZZ || null === ZZ) return null;
-        const {
-          at: QZ,
-          reset: aZ
-        } = ZZ;
-        if (!0 !== aZ || "number" !== typeof QZ || !Number.isFinite(QZ) || fZ - QZ >= nZ) return null;
-        return `after:${(0,KZ.i)(fZ-QZ)}`
-      }(QZ, fZ);
-      const sZ = !1 === gZ.j.getItem(aZ.Kc) && "nostamp" === (0, KZ.l)(!1, fZ);
-      if (sZ) {
-        let fZ;
-        try {
-          fZ = zZ(ZZ)
-        } catch {
-          fZ = "unread"
-        }
-        if ("unknown" === fZ) return fZ;
-        if (null !== fZ) return uZ[fZ];
-        gZ.j.removeItem(aZ.Kc), (0, KZ.c)()
-      }
-      const GZ = {
-        at: fZ,
-        reset: sZ
-      };
-      return gZ.j.setItem(aZ.Pc, GZ), sZ ? "reset" : null
-    }
-    const cZ = 2e4;
-    let bZ = !1;
-
-    function AZ() {
-      bZ || (bZ = !0, setTimeout((() => {
-        try {
-          const ZZ = JZ();
-          null !== ZZ && (0, sZ.g)({
-            id: "device.webgpu_off_reset",
-            value: ZZ
+    function pk() {
+      const {
+        t: kk
+      } = (0, wk.D)();
+      return (0, Ak.jsx)(xk.b, {
+        className: "AchievementsMenu",
+        children: (0, Ak.jsx)("div", {
+          className: "AchievementsMenuInner",
+          children: (0, Ak.jsx)("div", {
+            className: "AchievementsMenuHeader",
+            children: (0, Ak.jsx)("span", {
+              className: "AchievementsMenuNotice",
+              children: kk("achievements:loadFailed")
+            })
           })
-        } catch (ZZ) {
-          console.error("The WebGPU setting's off reset failed", ZZ)
-        }
-      }), cZ))
+        })
+      })
+    }
+
+    function nk(kk) {
+      let {
+        children: ek
+      } = kk;
+      const {
+        hidden: Ck
+      } = (0, Vk.f)();
+      return !0 === Ck ? null : (0, Ak.jsx)(Ak.Fragment, {
+        children: ek
+      })
+    }
+    async function fk(kk) {
+      if (!Gk.achievementClientState.setShowcase(kk)) throw new Error("The showcase request wasn't sent")
+    }
+
+    function Zk(kk) {
+      let {
+        snapshot: ek,
+        canChange: Ck,
+        saveShowcase: Xk = (Ck ? fk : null),
+        claims: Sk = (Ck ? Rk : null),
+        friends: Tk,
+        openOnKey: ik = null,
+        tabsInMenuBar: Gk = !0
+      } = kk;
+      const {
+        t: Kk
+      } = (0, wk.D)(), Qk = {
+        claims: Sk,
+        saveShowcase: Xk,
+        rarities: (0, Vk.b)(),
+        friends: Tk
+      };
+      return (0, Ak.jsx)(xk.b, {
+        className: "AchievementsMenu",
+        children: (0, Ak.jsxs)("div", {
+          className: "AchievementsMenuInner",
+          children: [(0, Ak.jsxs)("div", {
+            className: "AchievementsMenuHeader",
+            children: [(0, Ak.jsx)(uk.e, {
+              level: ek.level,
+              wide: !0
+            }), Sk && (0, Ak.jsx)(dk.b, {
+              snapshot: ek,
+              claims: Sk,
+              className: "AchievementsMenuClaimAll",
+              failedClassName: "AchievementsMenuNotice"
+            }), !ek.hasRecord && (0, Ak.jsx)("span", {
+              className: "AchievementsMenuNotice",
+              children: Kk("achievements:noRecordYet")
+            }), !Ck && 0 === ek.claimable.length && ek.unclaimed.length > 0 && (0, Ak.jsx)("span", {
+              className: "AchievementsMenuNotice",
+              children: Kk("achievements:readOnly")
+            })]
+          }), (0, Ak.jsx)(Yk.e, {
+            snapshot: ek,
+            context: Qk,
+            openOnKey: ik,
+            tabsInMenuBar: Gk
+          })]
+        })
+      })
+    }
+  },
+  45302: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      c: () => ik,
+      f: () => wk,
+      h: () => Tk
+    });
+    const Xk = 5e3;
+    let Sk = null;
+
+    function Tk(kk) {
+      Sk = {
+        key: kk,
+        atMs: performance.now()
+      }
+    }
+
+    function wk() {
+      return Sk && performance.now() - Sk.atMs < Xk ? Sk.key : null
+    }
+
+    function ik() {
+      Sk = null
     }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const kk in modules) Object.freeze(modules[kk]);

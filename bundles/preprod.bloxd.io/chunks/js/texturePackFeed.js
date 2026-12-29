@@ -1,30 +1,30 @@
-export const id = 78;
-export const ids = [78];
+export const id = 79;
+export const ids = [79];
 export const modules = {
-  55976: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      startPageTexturePackFeed: () => pZ
+  56215: (kk, ek, Ck) => {
+    Ck.r(ek), Ck.d(ek, {
+      startPageTexturePackFeed: () => wk
     });
-    var aZ = QZ(1514),
-      sZ = QZ(34),
-      GZ = QZ(55969);
+    var Xk = Ck(1522),
+      Sk = Ck(34),
+      Tk = Ck(56206);
 
-    function pZ(ZZ, fZ) {
-      const QZ = new GZ.d({
-        store: sZ.g,
-        warn: ZZ,
-        oneShot: fZ,
-        fetchLatest: async ZZ => {
-          const fZ = await fetch(`${aZ.clientSideServerUrls.texturePackUrl}/${ZZ}.json`, {
+    function wk(kk, ek) {
+      const Ck = new Tk.d({
+        store: Sk.d,
+        warn: kk,
+        oneShot: ek,
+        fetchLatest: async kk => {
+          const ek = await fetch(`${Xk.clientSideServerUrls.texturePackUrl}/${kk}.json`, {
             cache: "reload"
           });
-          if (!fZ.ok) throw new Error(`fetching texture pack ${ZZ} answered HTTP ${fZ.status}`);
-          return await fZ.json()
+          if (!ek.ok) throw new Error(`fetching texture pack ${kk} answered HTTP ${ek.status}`);
+          return await ek.json()
         }
       });
-      return (0, GZ.e)(QZ), QZ
+      return (0, Tk.h)(Ck), Ck
     }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const kk in modules) Object.freeze(modules[kk]);

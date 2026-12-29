@@ -1,265 +1,842 @@
 export const id = 321;
-export const ids = [321];
+export const ids = [320, 321];
 export const modules = {
-  42678: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      PartyStripFigures: () => nZ
+  45184: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      e: () => Gk,
+      f: () => ik
     });
-    var aZ = QZ(74),
-      sZ = QZ(7618),
-      GZ = QZ(39895),
-      pZ = QZ(42682),
-      yZ = QZ(42698),
-      rZ = QZ(7610),
-      NZ = QZ(42087),
-      gZ = QZ(42100),
-      IZ = QZ(7615);
+    var Xk = Ck(4981),
+      Sk = Ck(1510),
+      Tk = Ck(42769),
+      wk = Ck(1402);
 
-    function CZ(ZZ) {
-      return (0, NZ.d)(ZZ)
+    function ik(kk) {
+      return `AchievementDifficulty-${kk}`
     }
-    class KZ {
-      constructor(ZZ, fZ, QZ) {
-        this.container = ZZ, this.onDone = QZ, this.keys = void 0, this.shownSince = new Map, this.frame = 0, this.cancelFrame = void 0, this.timeoutIds = [], this.drawnSeen = !1, this.stopped = !1, this.oC = () => {
-          this.frame++;
-          let ZZ = !1,
-            fZ = 0;
-          if (this.keys.forEach(((QZ, aZ) => {
-              var sZ;
-              if (void 0 !== IZ.c.current().still(QZ)) return;
-              fZ++;
-              const GZ = function(ZZ, fZ, QZ) {
-                const aZ = ZZ.getBoundingClientRect(),
-                  sZ = aZ.left + fZ * aZ.width / QZ,
-                  GZ = aZ.left + (fZ + 1) * aZ.width / QZ,
-                  pZ = (sZ + GZ) / 2;
-                let yZ = null;
-                for (const uZ of ZZ.querySelectorAll("canvas")) {
-                  const ZZ = uZ.getBoundingClientRect();
-                  "hidden" === uZ.style.visibility || 0 === ZZ.width || pZ < ZZ.left || pZ >= ZZ.right || (null === yZ || Math.abs(ZZ.left + ZZ.width / 2 - pZ) < Math.abs(yZ.rect.left + yZ.rect.width / 2 - pZ)) && (yZ = {
-                    canvas: uZ,
-                    rect: ZZ
-                  })
-                }
-                if (null === yZ) return null;
-                const {
-                  canvas: rZ,
-                  rect: NZ
-                } = yZ, gZ = rZ.width / NZ.width, IZ = Math.max(NZ.top, aZ.top), CZ = Math.min(NZ.bottom, aZ.bottom), KZ = Math.round((Math.max(NZ.left, sZ) - NZ.left) * gZ), vZ = Math.round((IZ - NZ.top) * gZ);
-                return {
-                  canvas: rZ,
-                  x: KZ,
-                  y: vZ,
-                  width: Math.round((Math.min(NZ.right, GZ) - NZ.left) * gZ) - KZ,
-                  height: Math.round((CZ - NZ.top) * gZ) - vZ
-                }
-              }(this.container, aZ, this.keys.length);
-              if (null === GZ) return void this.shownSince.delete(aZ);
-              const pZ = null !== (sZ = this.shownSince.get(aZ)) && void 0 !== sZ ? sZ : this.frame;
-              if (this.shownSince.set(aZ, pZ), ZZ || this.frame - pZ < 20) return;
-              ZZ = !0;
-              const yZ = (0, gZ.g)(GZ);
-              null !== yZ ? (IZ.c.keep(QZ, yZ), fZ--) : this.shownSince.set(aZ, this.frame)
-            })), 0 === fZ) return this.stop(), void this.onDone();
-          this.cancelFrame = CZ(this.oC)
-        }, this.keys = (0, IZ.b)(fZ), this.endAfter(6e4), this.cancelFrame = CZ(this.oC)
-      }
-      drawn() {
-        this.drawnSeen || this.stopped || (this.drawnSeen = !0, this.endAfter(1e4))
-      }
-      stop() {
-        this.stopped = !0, this.timeoutIds.forEach(clearTimeout), this.cancelFrame()
-      }
-      endAfter(ZZ) {
-        this.timeoutIds.push(setTimeout((() => {
-          this.stop(), this.onDone()
-        }), ZZ))
-      }
-    }
-    var vZ = QZ(4940),
-      uZ = QZ(3354),
-      qZ = QZ(167),
-      zZ = QZ(5367);
 
-    function hZ(ZZ, fZ) {
-      const [QZ, sZ] = (0, aZ.useState)(new Map), GZ = (0, aZ.useRef)(ZZ);
-      GZ.current = ZZ;
-      const pZ = JSON.stringify(ZZ.map((ZZ => ZZ.name)));
-      return (0, aZ.useEffect)((() => {
-        const ZZ = GZ.current.map((ZZ => ZZ.name)).filter((ZZ => "" !== ZZ));
-        if (!fZ || 0 === ZZ.length) return;
-        const QZ = new Set,
-          aZ = (ZZ, fZ) => {
-            const aZ = setTimeout((() => {
-              QZ.delete(aZ), fZ()
-            }), ZZ);
-            QZ.add(aZ)
-          },
-          pZ = ZZ => {
-            aZ(2e4 + 2e4 * Math.random(), (() => {
-              const fZ = GZ.current.find((fZ => fZ.name === ZZ));
-              if (void 0 === fZ) return;
-              if (document.hidden) return void pZ(ZZ);
-              const QZ = (0, qZ.Yb)(function(ZZ) {
-                const fZ = (0, vZ.j)(ZZ.cosmetics.emote);
-                return fZ.length > 0 ? fZ : uZ.f
-              }(fZ));
-              sZ((fZ => new Map(fZ).set(ZZ, QZ))), aZ((0, zZ.e)(QZ) + 250, (() => {
-                sZ((fZ => {
-                  const QZ = new Map(fZ);
-                  return QZ.delete(ZZ), QZ
-                })), pZ(ZZ)
-              }))
-            }))
-          };
-        for (const fZ of ZZ) pZ(fZ);
-        return () => {
-          for (const ZZ of QZ) clearTimeout(ZZ);
-          sZ(new Map)
-        }
-      }), [fZ, pZ]), (0, aZ.useMemo)((() => {
-        if (0 !== QZ.size) return ZZ.map((ZZ => {
-          var fZ;
-          return null !== (fZ = QZ.get(ZZ.name)) && void 0 !== fZ ? fZ : null
-        }))
-      }), [ZZ, QZ])
-    }
-    var oZ = QZ(1395);
-    const nZ = (0, aZ.memo)((function(ZZ) {
+    function Gk(kk) {
       let {
-        people: fZ,
-        onShown: QZ,
-        onStills: NZ
-      } = ZZ;
-      const gZ = (0, aZ.useRef)(null),
-        IZ = (0, aZ.useRef)(QZ);
-      IZ.current = QZ;
-      const CZ = (0, aZ.useRef)(!1),
-        vZ = (0, aZ.useRef)(null),
-        uZ = fZ.map((ZZ => Object.entries((0, sZ.m)(ZZ.cosmetics)))),
-        qZ = JSON.stringify(uZ),
-        zZ = (0, aZ.useMemo)((() => {
-          const ZZ = uZ.map(((ZZ, fZ) => ({
-            cosmetics: ZZ,
-            size: 0 === fZ ? rZ.h : rZ.i,
-            WH: null,
-            animation: pZ.g,
-            lift: rZ.d
-          })));
-          return {
-            figures: ZZ,
-            shown: ZZ.map((() => !0)),
-            onDrawn: () => {
-              var ZZ, fZ;
-              CZ.current = !0, null === (ZZ = vZ.current) || void 0 === ZZ || ZZ.drawn(), null === (fZ = IZ.current) || void 0 === fZ || fZ.call(IZ, !0)
-            }
-          }
-        }), [qZ]),
-        nZ = void 0 !== NZ,
-        JZ = hZ(fZ, !nZ),
-        cZ = (0, aZ.useMemo)((() => void 0 === JZ ? zZ : {
-          ...zZ,
-          emotes: JZ
-        }), [zZ, JZ]);
-      return (0, yZ.e)(gZ, GZ.g, cZ), (0, aZ.useEffect)((() => {
-        var ZZ;
-        CZ.current = !1, null === (ZZ = IZ.current) || void 0 === ZZ || ZZ.call(IZ, !1)
-      }), [zZ]), (0, aZ.useEffect)((() => {
-        if (!nZ) return;
-        const ZZ = new KZ(gZ.current, fZ, NZ);
-        return CZ.current && ZZ.drawn(), vZ.current = ZZ, () => {
-          ZZ.stop(), vZ.current = null
-        }
-      }), [nZ, qZ]), (0, oZ.jsx)("div", {
-        className: "PartyStripFigures",
-        ref: gZ
+        difficulty: ek,
+        labelShown: Ck = !0
+      } = kk;
+      const {
+        t: Gk
+      } = (0, Sk.D)(), Vk = Xk.e.indexOf(ek) + 1;
+      return (0, wk.jsxs)("span", {
+        className: `AchievementDifficultyPips ${ik(ek)}`,
+        children: [(0, wk.jsx)("span", {
+          className: "AchievementDifficultyPipRow",
+          "aria-hidden": !0,
+          children: Xk.e.map(((kk, ek) => (0, wk.jsx)("span", {
+            className: ek < Vk ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
+          }, kk)))
+        }), (0, wk.jsx)("span", {
+          className: Ck ? "AchievementDifficultyLabel" : "VisuallyHidden",
+          children: (0, Tk.o)(Gk, ek)
+        })]
       })
-    }))
-  },
-  42698: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => GZ
-    });
-    var aZ = QZ(74),
-      sZ = QZ(6141);
-
-    function GZ(ZZ, fZ, QZ) {
-      const GZ = (0, aZ.useRef)(null),
-        {
-          width: pZ,
-          height: yZ
-        } = (0, sZ.b)(ZZ);
-      (0, aZ.useEffect)((() => {
-        const QZ = fZ(ZZ.current);
-        return GZ.current = QZ, () => {
-          QZ.close(), GZ.current = null
-        }
-      }), [ZZ, fZ]), (0, aZ.useEffect)((() => {
-        pZ <= 0 || yZ <= 0 || GZ.current.resize(pZ, yZ)
-      }), [pZ, yZ]), (0, aZ.useEffect)((() => {
-        GZ.current.show(QZ)
-      }), [QZ])
     }
   },
-  42682: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => CZ,
-      f: () => IZ,
-      g: () => rZ
+  45172: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      b: () => ik
     });
-    var aZ = QZ(42695),
-      sZ = QZ(42688);
+    var Xk = Ck(1363),
+      Sk = Ck.n(Xk),
+      Tk = Ck(1510),
+      wk = Ck(1402);
 
-    function GZ(ZZ, fZ) {
-      let [QZ, aZ, sZ] = ZZ;
-      return [0, .5, 1].map((ZZ => ({
-        timeFraction: ZZ,
-        rotation: {
-          hG: "catmull-rom-spline",
-          point: [QZ, aZ, sZ + (.5 === ZZ ? fZ : 0)]
-        }
+    function ik(kk) {
+      let {
+        value: ek,
+        target: Ck,
+        compact: Xk = !1
+      } = kk;
+      const {
+        t: ik,
+        selectedLanguage: Gk
+      } = (0, Tk.D)(), Vk = ik("achievements:progress", {
+        value: ek.toLocaleString(Gk.code),
+        target: Ck.toLocaleString(Gk.code)
+      });
+      return (0, wk.jsxs)("div", {
+        className: Sk()("AchievementProgress", {
+          Compact: Xk
+        }),
+        children: [(0, wk.jsx)("div", {
+          className: "AchievementProgressBar",
+          role: "progressbar",
+          "aria-valuemin": 0,
+          "aria-valuemax": Ck,
+          "aria-valuenow": ek,
+          "aria-valuetext": Vk,
+          children: (0, wk.jsx)("div", {
+            className: "AchievementProgressBarFill",
+            style: {
+              width: `${Math.min(100,100*ek/Ck)}%`
+            }
+          })
+        }), (0, wk.jsx)("span", {
+          className: "AchievementProgressLabel",
+          children: Vk
+        })]
+      })
+    }
+  },
+  45210: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      b: () => Vk
+    });
+    var Xk = Ck(1363),
+      Sk = Ck.n(Xk),
+      Tk = Ck(1510),
+      wk = Ck(1917),
+      ik = Ck(42769),
+      Gk = Ck(1402);
+
+    function Vk(kk) {
+      let {
+        rarity: ek,
+        className: Ck
+      } = kk;
+      const {
+        t: Xk,
+        selectedLanguage: Vk
+      } = (0, Tk.D)();
+      return (0, Gk.jsxs)("span", {
+        className: Sk()("AchievementRarityLabel", `AchievementRarity-${ek.tier}`, Ck),
+        children: [(0, Gk.jsx)(wk.c, {
+          name: "gem"
+        }), (0, ik.t)(Xk, Vk.code, ek)]
+      })
+    }
+  },
+  45195: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      A: () => Qk,
+      C: () => Yk,
+      d: () => Kk,
+      h: () => dk,
+      k: () => Pk,
+      o: () => ik,
+      s: () => uk,
+      u: () => xk,
+      v: () => ck,
+      y: () => Jk,
+      z: () => Vk
+    });
+    var Xk = Ck(4981),
+      Sk = Ck(45159),
+      Tk = Ck(45202);
+
+    function wk(kk) {
+      var ek, Ck;
+      const Xk = kk.filter((kk => null !== kk.unlockedAt)),
+        Sk = null !== (ek = Xk.at(-1)) && void 0 !== ek ? ek : kk[0],
+        Tk = null !== (Ck = kk.slice(null === Sk.unlockedAt ? 0 : kk.indexOf(Sk) + 1).find((kk => null === kk.unlockedAt))) && void 0 !== Ck ? Ck : null,
+        wk = Xk.filter((kk => kk.toClaim));
+      return {
+        key: kk[0].key,
+        tiers: kk,
+        face: Sk,
+        next: Tk,
+        toClaim: wk
+      }
+    }
+
+    function ik(kk) {
+      if (0 === kk.toClaim.length) return null;
+      const ek = kk.toClaim.filter((kk => kk.claimableHere)),
+        Ck = ek.length > 0 ? ek : kk.toClaim;
+      let Xk = 0;
+      for (const Sk of Ck) Xk += Sk.xp;
+      return {
+        keys: ek.map((kk => kk.key)),
+        xp: Xk,
+        rewards: (0, Sk.k)(Ck.map((kk => kk.reward))),
+        here: ek.length > 0
+      }
+    }
+
+    function Gk(kk) {
+      let ek = null;
+      for (const Ck of kk.toClaim) Ck.claimableHere && (null === ek || Ck.unlockedAt > ek) && (ek = Ck.unlockedAt);
+      return ek
+    }
+
+    function Vk(kk, ek) {
+      let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      return dk((0, Tk.q)(kk, ek, Ck).filter((kk => !(0, Xk.lb)(kk.definition, Ck))), (0, Xk.ab)(ek))
+    }
+
+    function Yk(kk, ek) {
+      return (0, Xk.fb)(kk, ek).length > 0
+    }
+
+    function dk(kk, ek) {
+      const Ck = new Map(kk.map((kk => [kk.id, kk]))),
+        Xk = new Map;
+      for (const Tk of ek) {
+        const kk = Tk.ids.flatMap((kk => {
+          var ek;
+          return null !== (ek = Ck.get(kk)) && void 0 !== ek ? ek : []
+        }));
+        for (const ek of Tk.ids) Xk.set(ek, kk)
+      }
+      const Sk = [];
+      for (const Tk of kk) {
+        const kk = Xk.get(Tk.id);
+        kk ? kk[0] === Tk && Sk.push(wk(kk)) : Sk.push(wk([Tk]))
+      }
+      return Sk
+    }
+
+    function uk(kk) {
+      let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+      const Ck = kk.scopes.filter((kk => kk !== Xk.ib)),
+        Sk = kk => {
+          if (kk.scope === Xk.ib) return Ck.length;
+          const ek = Ck.indexOf(kk.scope);
+          return -1 === ek ? Ck.length + 1 : ek
+        };
+      return kk.shown.sets.filter((kk => Yk(kk, ek))).sort(((kk, ek) => Sk(kk) - Sk(ek)))
+    }
+
+    function Kk(kk, ek) {
+      return kk.tiers.some((kk => kk.key === ek))
+    }
+
+    function Qk(kk, ek) {
+      var Ck;
+      return null !== (Ck = kk.tiers.find((kk => kk.key === ek))) && void 0 !== Ck ? Ck : kk.face
+    }
+
+    function Jk(kk, ek) {
+      return kk.tiers.filter((kk => kk !== ek))
+    }
+
+    function Pk(kk, ek) {
+      var Ck;
+      return null !== (Ck = kk.find((kk => Kk(kk, ek)))) && void 0 !== Ck ? Ck : null
+    }
+
+    function xk(kk) {
+      var ek, Ck;
+      let Xk = null;
+      for (const wk of kk) {
+        var Sk;
+        const {
+          next: kk
+        } = wk;
+        if (!kk || !(0, Tk.t)(kk)) continue;
+        const ek = null === (Sk = Xk) || void 0 === Sk ? void 0 : Sk.next;
+        (!ek || (0, Tk.f)(kk, ek) < 0) && (Xk = wk)
+      }
+      return null !== (ek = null === (Ck = Xk) || void 0 === Ck ? void 0 : Ck.key) && void 0 !== ek ? ek : null
+    }
+
+    function ck(kk, ek) {
+      var Ck, Xk, Sk, wk, ik;
+      let Vk = null;
+      for (const Tk of ek) {
+        const kk = Gk(Tk);
+        null !== kk && (null === Vk || kk > Vk.at) && (Vk = {
+          key: Tk.key,
+          at: kk
+        })
+      }
+      if (Vk) return Vk.key;
+      const Yk = null === (Ck = ek[0]) || void 0 === Ck ? void 0 : Ck.face.scope,
+        dk = void 0 !== Yk && kk.scopes.includes(Yk) ? xk(ek) : null;
+      if (null !== dk) return dk;
+      const uk = null !== (Xk = null !== (Sk = null !== (wk = ek.find((kk => {
+        let {
+          next: ek
+        } = kk;
+        return null !== ek && (0, Tk.t)(ek)
+      }))) && void 0 !== wk ? wk : ek.find((kk => {
+        let {
+          next: ek
+        } = kk;
+        return null !== ek && !ek.hidden
+      }))) && void 0 !== Sk ? Sk : ek.find((kk => {
+        let {
+          next: ek
+        } = kk;
+        return null !== ek
+      }))) && void 0 !== Xk ? Xk : ek[0];
+      return null !== (ik = null === uk || void 0 === uk ? void 0 : uk.key) && void 0 !== ik ? ik : null
+    }
+  },
+  45151: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      b: () => dk,
+      f: () => Vk,
+      i: () => Kk
+    });
+    var Xk = Ck(62),
+      Sk = Ck(45155);
+
+    function Tk(kk) {
+      let {
+        achRarities: ek
+      } = kk;
+      return new Map(Object.entries(ek).map((kk => {
+        let [ek, {
+          achPercent: Ck,
+          achTier: Xk
+        }] = kk;
+        return [ek, {
+          percent: Ck,
+          tier: Xk
+        }]
       })))
     }
+    var wk = Ck(2058),
+      ik = Ck(1420),
+      Gk = Ck(21);
 
-    function pZ(ZZ, fZ, QZ) {
+    function Vk() {
+      const [kk, ek] = (0, Xk.useState)((() => Sk.achievementClientState.getSnapshot()));
+      return (0, Xk.useEffect)((() => (ek(Sk.achievementClientState.getSnapshot()), Sk.achievementClientState.subscribe((() => {
+        ek(Sk.achievementClientState.getSnapshot())
+      })))), []), kk
+    }
+    const Yk = new class {
+      constructor(kk) {
+        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.fetchRarities = kk, this.now = ek, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
+      }
+      get() {
+        return this.rarities
+      }
+      subscribe(kk) {
+        return this.listeners.add(kk), () => {
+          this.listeners.delete(kk)
+        }
+      }
+      load() {
+        const kk = this.now();
+        this.mocked || this.fetching || null !== this.fetchedAtMs && kk - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = kk, this.fetchRarities().then((kk => {
+          this.mocked || this.set(Tk(kk))
+        }), (kk => {
+          console.error("Failed to load achievement rarities", kk)
+        })).finally((() => {
+          this.fetching = !1
+        })))
+      }
+      setMock(kk) {
+        this.mocked = !0, this.set(Tk(kk))
+      }
+      set(kk) {
+        this.rarities = kk;
+        for (const ek of this.listeners) ek()
+      }
+    }((async () => wk.c.makeSocialApiRequest("/social/get-achievement-rarity", await ik.userContextManager.getCurrentUserContext())));
+
+    function dk() {
+      const [kk, ek] = (0, Xk.useState)((() => Yk.get()));
+      return (0, Xk.useEffect)((() => (Yk.load(), ek(Yk.get()), Yk.subscribe((() => {
+        ek(Yk.get())
+      })))), []), kk
+    }
+    const uk = (0, Xk.createContext)(null);
+
+    function Kk() {
+      const kk = (0, Xk.useContext)(uk),
+        {
+          gameState: ek
+        } = (0, Gk.r)(["gameState"]),
+        {
+          hasRecord: Ck
+        } = Vk();
+      return null !== kk && void 0 !== kk ? kk : "inGame" === ek && Ck
+    }
+  },
+  45188: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      e: () => dk,
+      h: () => Jk,
+      j: () => yk,
+      l: () => ck,
+      o: () => xk,
+      p: () => Pk,
+      q: () => Uk
+    });
+    var Xk = Ck(62),
+      Sk = Ck(4981),
+      Tk = Ck(45195),
+      wk = Ck(42769),
+      ik = Ck(45202);
+    const Gk = 6e4,
+      Vk = 60 * Gk,
+      Yk = 24 * Vk;
+
+    function dk(kk, ek) {
+      const Ck = kk - ek;
+      return Ck <= 0 ? null : Ck >= Yk ? {
+        unit: "days",
+        count: Math.floor(Ck / Yk)
+      } : Ck >= Vk ? {
+        unit: "hours",
+        count: Math.floor(Ck / Vk)
+      } : {
+        unit: "minutes",
+        count: Math.max(1, Math.floor(Ck / Gk))
+      }
+    }
+
+    function uk(kk) {
+      let {
+        retiresAt: ek
+      } = kk;
+      return void 0 === ek ? null : Date.parse(ek)
+    }
+
+    function Kk(kk) {
+      return kk.hidesCountdown ? null : uk(kk)
+    }
+
+    function Qk(kk, ek) {
+      return (0, Sk.lb)(kk, ek) ? null : Kk(kk)
+    }
+
+    function Jk(kk, ek) {
+      let Ck = null;
+      for (const Xk of kk.tiers) {
+        const kk = null === Xk.unlockedAt ? Qk(Xk.definition, ek) : null;
+        null !== kk && (null === Ck || kk < Ck) && (Ck = kk)
+      }
+      return Ck
+    }
+
+    function Pk(kk) {
+      const ek = Object.values(kk.achievements).map((kk => {
+        var ek;
+        return null !== (ek = Kk(kk)) && void 0 !== ek ? ek : Number.NaN
+      }));
+      return ek.length > 0 && !Number.isNaN(ek[0]) && ek.every((kk => kk === ek[0])) ? ek[0] : null
+    }
+
+    function xk(kk) {
+      if (void 0 === kk.retiresAt) return null;
+      const ek = void 0 === kk.addedAt ? Number.NEGATIVE_INFINITY : Date.parse(kk.addedAt);
+      return Math.max(ek, Date.parse(kk.retiresAt) - Yk)
+    }
+
+    function ck(kk, ek, Ck, Xk) {
+      let {
+        definition: Tk,
+        unlockedAt: ik
+      } = Ck;
+      const Gk = null === ik ? Qk(Tk, Xk) : null,
+        Vk = null === Gk ? null : dk(Gk, Xk);
+      if (null !== Vk) return (0, wk.p)(kk, ek, Vk);
+      if (!(0, Sk.lb)(Tk, Xk)) return null;
+      const Yk = xk(Tk);
+      return null === Yk ? kk("achievements:limitedTime") : kk("achievements:limitedTimeOn", {
+        date: (0, wk.h)(ek, Yk)
+      })
+    }
+
+    function Ak(kk, ek, Ck) {
+      const Xk = Object.keys(ek.achievements).filter((kk => (0, Sk.lb)(ek.achievements[kk], Ck))).map((Ck => (0, ik.l)(kk, ek, Ck))).filter((kk => null !== kk.unlockedAt)),
+        wk = Object.keys(ek.counters).map((kk => ({
+          counter: kk,
+          ids: (0, Sk.P)(ek, kk)
+        })));
+      return (0, Tk.h)(Xk, wk)
+    }
+
+    function yk(kk, ek) {
+      const Ck = [],
+        Xk = [];
+      for (const Sk of kk.shown.sets) {
+        const wk = Ak(kk, Sk, ek);
+        0 !== wk.length && ((0, Tk.C)(Sk, ek) ? Ck.push(...wk) : Xk.push({
+          set: Sk,
+          badges: wk
+        }))
+      }
+      return Ck.length > 0 ? [{
+        set: null,
+        badges: Ck
+      }, ...Xk] : Xk
+    }
+
+    function Uk(kk) {
+      const [ek, Ck] = (0, Xk.useState)(Date.now);
+      let Tk = Number.POSITIVE_INFINITY;
+      for (const Xk of kk)
+        for (const kk of Object.values(Xk.achievements)) {
+          const Ck = (0, Sk.lb)(kk, ek) ? null : uk(kk);
+          Tk = Math.min(Tk, null !== Ck && void 0 !== Ck ? Ck : Number.POSITIVE_INFINITY)
+        }
+      return (0, Xk.useEffect)((() => {
+        if (Tk === Number.POSITIVE_INFINITY) return;
+        const kk = setTimeout((() => {
+          Ck(Date.now())
+        }), Math.min(Gk, Tk - ek));
+        return () => {
+          clearTimeout(kk)
+        }
+      }), [ek, Tk]), ek
+    }
+  },
+  45202: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      A: () => nk,
+      d: () => Qk,
+      f: () => lk,
+      i: () => xk,
+      l: () => Kk,
+      p: () => Pk,
+      q: () => Ak,
+      s: () => Jk,
+      t: () => Rk,
+      w: () => yk
+    });
+    var Xk = Ck(145),
+      Sk = Ck(4981),
+      Tk = Ck(4974),
+      wk = Ck(42752),
+      ik = Ck(45130),
+      Gk = Ck(42333),
+      Vk = Ck(4962);
+    const Yk = new Map;
+
+    function dk(kk) {
+      let ek = Yk.get(kk);
+      if (!ek) {
+        ek = new Map;
+        for (const Ck of (0, Sk.ab)(kk)) Ck.ids.forEach(((kk, Xk) => {
+          ek.set(kk, {
+            index: Xk + 1,
+            count: Ck.ids.length
+          })
+        }));
+        Yk.set(kk, ek)
+      }
+      return ek
+    }
+
+    function uk(kk, ek) {
+      var Ck;
+      const Xk = null === (Ck = ek.progress) || void 0 === Ck ? void 0 : Ck.counter;
+      return kk.scope === Sk.ib && void 0 !== Xk && Sk.C.includes(Xk)
+    }
+
+    function Kk(kk, ek, Ck) {
+      var ik, Gk, Vk, Yk;
+      const Kk = ek.achievements[Ck],
+        Qk = (0, Tk.h)(ek.scope, Ck),
+        Jk = Object.hasOwn(kk.unlocks, Qk) ? kk.unlocks[Qk] : null,
+        Pk = kk.unclaimed.includes(Qk),
+        xk = null !== (ik = null === (Gk = Kk.progress) || void 0 === Gk ? void 0 : Gk.target) && void 0 !== ik ? ik : 0,
+        ck = Kk.progress && (0, Tk.h)(ek.scope, Kk.progress.counter),
+        Ak = ck && Object.hasOwn(kk.counters, ck) ? kk.counters[ck] : 0,
+        yk = void 0 !== kk.otherPlayer,
+        Uk = !yk && null === Jk && void 0 !== Kk.progress && xk > 1;
       return {
-        KG: 3200,
-        loop: !0,
-        uG: {
-          Root: {
-            timeline: [0, .5, 1].map((ZZ => ({
-              timeFraction: ZZ,
-              position: {
-                hG: "catmull-rom-spline",
-                point: [0, .5 === ZZ ? .18 : 0, 0]
-              }
-            })))
-          },
-          HeadMesh: {
-            timeline: [0, .25, .75, 1].map((ZZ => ({
-              timeFraction: ZZ,
-              rotation: {
-                hG: "catmull-rom-spline",
-                point: [0, .25 === ZZ ? .12 : .75 === ZZ ? -.12 : 0, 0]
-              }
-            })))
-          },
-          ArmLeftMesh: {
-            timeline: GZ(ZZ, QZ)
-          },
-          ArmRightMesh: {
-            timeline: GZ(fZ, -QZ)
-          }
+        key: Qk,
+        scope: ek.scope,
+        id: Ck,
+        definition: Kk,
+        difficulty: (0, Sk.L)(Kk),
+        xp: (0, Sk.bb)(Kk),
+        unlockedAt: Jk,
+        undated: yk && null !== Jk,
+        toClaim: Pk,
+        claimableHere: Pk && wk.g.isClaimableIn(Qk, kk.rewardScopes),
+        reward: wk.g.getReward(Qk),
+        progress: Uk ? {
+          value: Math.min(Ak, xk),
+          target: xk
+        } : null,
+        tier: null !== (Vk = dk(ek).get(Ck)) && void 0 !== Vk ? Vk : null,
+        hidden: null === Jk && !0 === Kk.secret,
+        meta: uk(ek, Kk),
+        progressLimit: (0, Sk.S)(ek, Kk),
+        companion: null === Jk ? null : null !== (Yk = (0, Xk.e)(kk.companions, Qk)) && void 0 !== Yk ? Yk : null,
+        countsIn: (0, Sk.I)(ek, Ck),
+        countsInMaxPerMinute: (0, Sk.V)(ek, Kk)
+      }
+    }
+
+    function Qk(kk, ek, Ck) {
+      var Sk, Tk;
+      const Vk = (0, Xk.j)();
+      for (const Xk of ek.achUnlocked) Vk[Xk] = 0;
+      return {
+        hasRecord: !0,
+        releasedScopes: Ck,
+        shown: (0, ik.c)(wk.g, Ck).shown,
+        scopes: [],
+        rewardScopes: [],
+        unlocks: Vk,
+        claims: Vk,
+        counters: (0, Xk.j)(),
+        xp: null !== (Sk = kk.achXp) && void 0 !== Sk ? Sk : 0,
+        level: (0, Gk.o)(null !== (Tk = kk.achXp) && void 0 !== Tk ? Tk : 0),
+        unclaimed: [],
+        claimable: [],
+        showcase: kk.achShowcase,
+        creatorGames: [],
+        creatorSet: null,
+        companions: (0, Xk.j)(),
+        otherPlayer: {
+          secrets: ek.achSecrets
         }
       }
     }
-    const yZ = pZ([0, 0, 0], [0, 0, 0], .07),
-      rZ = (0, sZ.c)((0, aZ.e)(yZ), "mobIdle"),
-      NZ = pZ([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      gZ = pZ([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      IZ = (0, sZ.c)((0, aZ.e)(NZ), "gunReady"),
-      CZ = (0, sZ.c)((0, aZ.e)(gZ), "gunAimed")
-  }
+
+    function Jk(kk, ek) {
+      var Ck, Sk, Tk;
+      return null !== (Ck = (0, Xk.e)(null !== (Sk = null === (Tk = kk.otherPlayer) || void 0 === Tk ? void 0 : Tk.secrets) && void 0 !== Sk ? Sk : {}, ek)) && void 0 !== Ck ? Ck : 0
+    }
+
+    function Pk(kk) {
+      const ek = new Map;
+      for (const {
+          definition: Xk
+        }
+        of kk) {
+        var Ck;
+        if (Xk.hint) ek.set(Xk.hint, (null !== (Ck = ek.get(Xk.hint)) && void 0 !== Ck ? Ck : 0) + 1)
+      }
+      return [...ek]
+    }
+
+    function xk(kk, ek) {
+      const Ck = (0, Tk.m)(ek),
+        Xk = Ck && kk.shown.getAchievementSet(Ck.scope);
+      return Xk && Object.hasOwn(Xk.achievements, Ck.name) ? Kk(kk, Xk, Ck.name) : null
+    }
+
+    function ck(kk, ek) {
+      return (0, Vk.e)(ek) || Object.hasOwn(kk.unlocks, ek)
+    }
+
+    function Ak(kk, ek) {
+      let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      return Object.keys(ek.achievements).map((Ck => Kk(kk, ek, Ck))).filter((ek => ck(kk, ek.key) && (!(0, Sk.lb)(ek.definition, Ck) || null !== ek.unlockedAt)))
+    }
+
+    function yk(kk, ek) {
+      let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now(),
+        Xk = 0,
+        wk = 0,
+        ik = 0;
+      const Gk = [];
+      for (const Vk of (0, Sk.fb)(ek, Ck)) {
+        const Ck = (0, Tk.h)(ek.scope, Vk);
+        if (!ck(kk, Ck)) continue;
+        Gk.push(Vk);
+        const Yk = (0, Sk.bb)(ek.achievements[Vk]);
+        ik += Yk, Object.hasOwn(kk.unlocks, Ck) && (Xk++, wk += Object.hasOwn(kk.claims, Ck) ? Yk : 0)
+      }
+      return Xk = Math.min(Gk.length, Xk + Jk(kk, ek.scope)), {
+        scope: ek.scope,
+        unlocked: Xk,
+        total: Gk.length,
+        toClaim: kk.unclaimed.filter((kk => {
+          const Ck = (0, Tk.m)(kk);
+          return (null === Ck || void 0 === Ck ? void 0 : Ck.scope) === ek.scope && Gk.includes(Ck.name)
+        })).length,
+        earnedXp: wk,
+        totalXp: ik,
+        fraction: 0 === Gk.length ? 0 : Xk / Gk.length,
+        mastered: Gk.length > 0 && Xk === Gk.length
+      }
+    }
+
+    function Uk(kk) {
+      return null === kk.progress ? 0 : kk.progress.value / kk.progress.target
+    }
+
+    function Rk(kk) {
+      return null === kk.unlockedAt && !kk.hidden && !(0, Sk.lb)(kk.definition) && null !== kk.progress && kk.progress.value > 0
+    }
+
+    function lk(kk, ek) {
+      return Uk(ek) - Uk(kk) || kk.xp - ek.xp
+    }
+    const pk = [
+      [10, "X"],
+      [9, "IX"],
+      [5, "V"],
+      [4, "IV"],
+      [1, "I"]
+    ];
+
+    function nk(kk) {
+      let ek = kk,
+        Ck = "";
+      for (const [Xk, Sk] of pk)
+        for (; ek >= Xk;) Ck += Sk, ek -= Xk;
+      return Ck
+    }
+  },
+  42782: (kk, ek, Ck) => {
+    Ck.r(ek), Ck.d(ek, {
+      getPlayerAchievementsRequest: () => Uk,
+      invalidatePlayerAchievements: () => Jk,
+      prefetchPlayerAchievements: () => Rk,
+      usePlayerAchievements: () => lk
+    });
+    var Xk = Ck(62),
+      Sk = Ck(2317),
+      Tk = Ck.n(Sk),
+      wk = Ck(417),
+      ik = Ck(435),
+      Gk = Ck(2534),
+      Vk = Ck(2058),
+      Yk = Ck(2341),
+      dk = Ck(2334),
+      uk = Ck(1414);
+    const Kk = new(Tk())({
+        ttl: 6e4,
+        max: 100
+      }),
+      Qk = new Set;
+
+    function Jk() {
+      Kk.clear();
+      for (const kk of Qk) kk()
+    }
+
+    function Pk(kk) {
+      var ek, Ck, Xk;
+      return `${null!==(ek=kk.playerUrlId)&&void 0!==ek?ek:""}|${null!==(Ck=kk.playerLowerCaseName)&&void 0!==Ck?Ck:""}|${null!==(Xk=kk.achScope)&&void 0!==Xk?Xk:""}|${!0===kk.achAll}`
+    }
+    const xk = new Set([420, 435]),
+      ck = new WeakSet;
+    const Ak = 1500;
+
+    function yk(kk, ek) {
+      const Ck = Pk(ek),
+        Xk = Kk.get(Ck);
+      if ((null === Xk || void 0 === Xk ? void 0 : Xk.userContext) === kk) return Xk.response;
+      const Sk = async function(kk, ek) {
+        try {
+          return await kk()
+        } catch (Xk) {
+          var Ck;
+          if (!(Xk instanceof wk.b) || 429 !== Xk.httpCode) throw Xk;
+          if (await (0, ik.P)((0, Yk.h)(Math.max(Ak, null !== (Ck = Xk.retryAfterMs) && void 0 !== Ck ? Ck : 0))), !ek()) throw ck.add(Xk), Xk;
+          return kk()
+        }
+      }((() => Vk.c.makeSocialApiRequest("/social/get-player-achievements", kk, ek)), (() => {
+        var kk;
+        return (null === (kk = Kk.get(Ck)) || void 0 === kk ? void 0 : kk.response) === Sk
+      })).then((kk => function(kk) {
+        var ek, Ck;
+        return null === kk.achView ? kk : {
+          ...kk,
+          achReleasedScopes: null !== (ek = kk.achReleasedScopes) && void 0 !== ek ? ek : [],
+          achOwnAll: null !== (Ck = kk.achOwnAll) && void 0 !== Ck ? Ck : null
+        }
+      }(kk)));
+      return Kk.set(Ck, {
+        userContext: kk,
+        response: Sk
+      }), Sk.catch((kk => {
+        var ek;
+        ! function(kk) {
+          kk instanceof wk.b && xk.has(kk.httpCode) || kk instanceof Error && ck.has(kk) || (0, Gk.reportClientError)("uncaught", kk, `achievements_${(0,dk.g)(kk)}`)
+        }(kk), (null === (ek = Kk.get(Ck)) || void 0 === ek ? void 0 : ek.response) === Sk && Kk.delete(Ck)
+      })), Sk
+    }
+
+    function Uk(kk) {
+      return kk.urlId ? {
+        playerUrlId: kk.urlId
+      } : {
+        playerLowerCaseName: kk.name.toLowerCase()
+      }
+    }
+
+    function Rk(kk, ek) {
+      yk(kk, Uk(ek))
+    }
+
+    function lk(kk) {
+      const {
+        userContext: ek,
+        isUserContextUpdating: Ck
+      } = (0, uk.b)(), Sk = null === kk || void 0 === kk ? void 0 : kk.playerUrlId, Tk = null === kk || void 0 === kk ? void 0 : kk.playerLowerCaseName, wk = null === kk || void 0 === kk ? void 0 : kk.achScope, ik = null === kk || void 0 === kk ? void 0 : kk.achAll, Gk = kk && Pk(kk), [Vk, Yk] = (0, Xk.useState)({
+        key: null,
+        userContext: null,
+        state: {
+          status: "loading"
+        }
+      }), [dk, Kk] = (0, Xk.useState)(0);
+      return (0, Xk.useEffect)((() => {
+        const kk = () => {
+          Kk((kk => kk + 1))
+        };
+        return Qk.add(kk), () => {
+          Qk.delete(kk)
+        }
+      }), []), (0, Xk.useEffect)((() => {
+        if (null === Gk || Ck) return;
+        let kk = !0;
+        return Yk((kk => kk.key === Gk && kk.userContext === ek && "loaded" === kk.state.status ? kk : {
+          key: Gk,
+          userContext: ek,
+          state: {
+            status: "loading"
+          }
+        })), yk(ek, {
+          playerUrlId: Sk,
+          playerLowerCaseName: Tk,
+          achScope: wk,
+          achAll: ik
+        }).then((Ck => {
+          kk && Yk({
+            key: Gk,
+            userContext: ek,
+            state: {
+              status: "loaded",
+              response: Ck
+            }
+          })
+        })).catch((Ck => {
+          console.error("Failed to load player achievements", Ck), kk && Yk({
+            key: Gk,
+            userContext: ek,
+            state: {
+              status: "failed"
+            }
+          })
+        })), () => {
+          kk = !1
+        }
+      }), [Gk, Ck, ek, dk]), Vk.key === Gk ? Vk.state : {
+        status: "loading"
+      }
+    }
+  },
+  43201: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      b: () => Sk,
+      d: () => Xk,
+      e: () => ik
+    });
+    const Xk = "Plugin|Achievements",
+      Sk = 8,
+      Tk = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+
+    function wk(kk) {
+      return "object" === typeof kk && null !== kk && !Array.isArray(kk)
+    }
+
+    function ik(kk) {
+      return wk(kk) && Tk.includes(kk.achKind) ? kk : (console.warn("Ignored a malformed achievements message"), null)
+    }
+  },
+  45176: () => {}
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const kk in modules) Object.freeze(modules[kk]);

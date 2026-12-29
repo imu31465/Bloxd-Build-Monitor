@@ -1,433 +1,431 @@
 export const id = 369;
 export const ids = [369];
 export const modules = {
-  55521: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => NZ
+  55528: (kk, ek, Ck) => {
+    Ck.r(ek), Ck.d(ek, {
+      default: () => nk
     });
-    var aZ = QZ(43968),
-      sZ = QZ(43990),
-      GZ = QZ(43961),
-      pZ = QZ(43977),
-      yZ = QZ(44058);
-    class rZ {
-      constructor(ZZ, fZ, QZ, aZ) {
-        this.name = ZZ, this.worldAxisForNormal = fZ, this.worldAxisForFileX = QZ, this.worldAxisForFileY = aZ
-      }
-    }
-    class NZ {
-      static _NearestPow2Floor(ZZ) {
-        return ZZ <= 1 ? 1 : 1 << Math.floor(Math.log2(ZZ))
-      }
-      static ConvertCubeMapTextureToSphericalPolynomial(ZZ) {
-        if (!ZZ.isCube) return null;
-        ZZ.WfZ()?.qJ().flushFramebuffer();
-        const fZ = ZZ.getSize().width,
-          QZ = ZZ._sphericalPolynomialTargetSize,
-          aZ = QZ > 0 ? this._NearestPow2Floor(QZ) : 0,
-          sZ = !ZZ.noMipmap && !0 === ZZ._texture?.generateMipMaps,
-          GZ = aZ > 0 && aZ < fZ && sZ,
-          pZ = GZ ? Math.max(0, Math.round(Math.log2(fZ / aZ))) : 0,
-          yZ = GZ ? Math.max(1, Math.floor(fZ / Math.pow(2, pZ))) : fZ,
-          rZ = ZZ.readPixels(0, pZ, void 0, !1),
-          NZ = ZZ.readPixels(1, pZ, void 0, !1);
-        let gZ, IZ;
-        ZZ.isRenderTarget ? (gZ = ZZ.readPixels(3, pZ, void 0, !1), IZ = ZZ.readPixels(2, pZ, void 0, !1)) : (gZ = ZZ.readPixels(2, pZ, void 0, !1), IZ = ZZ.readPixels(3, pZ, void 0, !1));
-        const CZ = ZZ.readPixels(4, pZ, void 0, !1),
-          KZ = ZZ.readPixels(5, pZ, void 0, !1),
-          vZ = ZZ.gammaSpace,
-          uZ = aZ > 0 && aZ < fZ && !GZ;
-        return new Promise((ZZ => {
-          Promise.all([NZ, rZ, gZ, IZ, CZ, KZ]).then((QZ => {
-            let [sZ, GZ, pZ, rZ, NZ, gZ] = QZ, IZ = yZ;
-            if (uZ) {
-              const ZZ = 4;
-              sZ = this._DownsampleFace(sZ, fZ, aZ, ZZ), GZ = this._DownsampleFace(GZ, fZ, aZ, ZZ), pZ = this._DownsampleFace(pZ, fZ, aZ, ZZ), rZ = this._DownsampleFace(rZ, fZ, aZ, ZZ), NZ = this._DownsampleFace(NZ, fZ, aZ, ZZ), gZ = this._DownsampleFace(gZ, fZ, aZ, ZZ), IZ = aZ
-            }
-            const CZ = {
-              size: IZ,
-              right: GZ,
-              left: sZ,
-              up: pZ,
-              down: rZ,
-              front: NZ,
-              back: gZ,
-              format: 5,
-              type: sZ instanceof Float32Array ? 1 : 0,
-              gammaSpace: vZ
-            };
-            ZZ(this.ConvertCubeMapToSphericalPolynomial(CZ))
-          }))
-        }))
-      }
-      static _AreaElement(ZZ, fZ) {
-        return Math.atan2(ZZ * fZ, Math.sqrt(ZZ * ZZ + fZ * fZ + 1))
-      }
-      static _DownsampleFace(ZZ, fZ, QZ, aZ) {
-        const sZ = ZZ instanceof Float32Array ? ZZ : Float32Array.from(ZZ),
-          GZ = QZ * QZ * aZ,
-          pZ = new Float32Array(GZ),
-          yZ = fZ / QZ,
-          rZ = 1 / (yZ * yZ);
-        for (let gZ = 0; gZ < QZ; gZ++) {
-          const ZZ = Math.floor(gZ * yZ),
-            GZ = Math.floor((gZ + 1) * yZ);
-          for (let NZ = 0; NZ < QZ; NZ++) {
-            const IZ = Math.floor(NZ * yZ),
-              CZ = Math.floor((NZ + 1) * yZ),
-              KZ = (gZ * QZ + NZ) * aZ;
-            for (let QZ = 0; QZ < aZ; QZ++) {
-              let yZ = 0;
-              for (let pZ = ZZ; pZ < GZ; pZ++)
-                for (let ZZ = IZ; ZZ < CZ; ZZ++) yZ += sZ[(pZ * fZ + ZZ) * aZ + QZ];
-              pZ[KZ + QZ] = yZ * rZ
-            }
-          }
-        }
-        if (ZZ instanceof Float32Array) return pZ;
-        const NZ = new(0, ZZ.constructor)(GZ);
-        for (let gZ = 0; gZ < GZ; gZ++) NZ[gZ] = pZ[gZ] + .5 | 0;
-        return NZ
-      }
-      static ConvertCubeMapToSphericalPolynomial(ZZ) {
-        let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const QZ = fZ > 0 ? this._NearestPow2Floor(fZ) : 0;
-        if (QZ > 0 && ZZ.size > QZ) {
-          const fZ = 5 === ZZ.format ? 4 : 3,
-            aZ = ["right", "left", "up", "down", "front", "back"],
-            sZ = {};
-          for (const GZ of aZ) sZ[GZ] = this._DownsampleFace(ZZ[GZ], ZZ.size, QZ, fZ);
-          ZZ = {
-            ...ZZ,
-            ...sZ,
-            size: QZ
-          }
-        }
-        const aZ = new GZ.d;
-        let rZ = 0;
-        const NZ = 2 / ZZ.size,
-          gZ = NZ,
-          IZ = .5 * NZ,
-          CZ = IZ - 1;
-        for (let GZ = 0; GZ < 6; GZ++) {
-          const fZ = this._FileFaces[GZ],
-            QZ = ZZ[fZ.name];
-          let KZ = CZ;
-          const vZ = 5 === ZZ.format ? 4 : 3;
-          for (let GZ = 0; GZ < ZZ.size; GZ++) {
-            let uZ = CZ;
-            for (let gZ = 0; gZ < ZZ.size; gZ++) {
-              const CZ = fZ.worldAxisForFileX.scale(uZ).add(fZ.worldAxisForFileY.scale(KZ)).add(fZ.worldAxisForNormal);
-              CZ.normalize();
-              const qZ = this._AreaElement(uZ - IZ, KZ - IZ) - this._AreaElement(uZ - IZ, KZ + IZ) - this._AreaElement(uZ + IZ, KZ - IZ) + this._AreaElement(uZ + IZ, KZ + IZ);
-              let zZ = QZ[GZ * ZZ.size * vZ + gZ * vZ + 0],
-                hZ = QZ[GZ * ZZ.size * vZ + gZ * vZ + 1],
-                oZ = QZ[GZ * ZZ.size * vZ + gZ * vZ + 2];
-              isNaN(zZ) && (zZ = 0), isNaN(hZ) && (hZ = 0), isNaN(oZ) && (oZ = 0), 0 === ZZ.type && (zZ /= 255, hZ /= 255, oZ /= 255), ZZ.gammaSpace && (zZ = Math.pow((0, sZ.e)(zZ), pZ.f), hZ = Math.pow((0, sZ.e)(hZ), pZ.f), oZ = Math.pow((0, sZ.e)(oZ), pZ.f));
-              const nZ = this.MAX_HDRI_VALUE;
-              if (this.PRESERVE_CLAMPED_COLORS) {
-                const ZZ = Math.max(zZ, hZ, oZ);
-                if (ZZ > nZ) {
-                  const fZ = nZ / ZZ;
-                  zZ *= fZ, hZ *= fZ, oZ *= fZ
-                }
-              } else zZ = (0, sZ.e)(zZ, 0, nZ), hZ = (0, sZ.e)(hZ, 0, nZ), oZ = (0, sZ.e)(oZ, 0, nZ);
-              const JZ = new yZ.c(zZ, hZ, oZ);
-              aZ.addLight(CZ, JZ, qZ), rZ += qZ, uZ += NZ
-            }
-            KZ += gZ
-          }
-        }
-        const KZ = 6 * (4 * Math.PI) / 6 / rZ;
-        return aZ.scaleInPlace(KZ), aZ.convertIncidentRadianceToIrradiance(), aZ.convertIrradianceToLambertianRadiance(), GZ.f.FromHarmonics(aZ)
-      }
-    }
-    NZ._FileFaces = [new rZ("right", new aZ.l(1, 0, 0), new aZ.l(0, 0, -1), new aZ.l(0, -1, 0)), new rZ("left", new aZ.l(-1, 0, 0), new aZ.l(0, 0, 1), new aZ.l(0, -1, 0)), new rZ("up", new aZ.l(0, 1, 0), new aZ.l(1, 0, 0), new aZ.l(0, 0, 1)), new rZ("down", new aZ.l(0, -1, 0), new aZ.l(1, 0, 0), new aZ.l(0, 0, -1)), new rZ("front", new aZ.l(0, 0, 1), new aZ.l(1, 0, 0), new aZ.l(0, -1, 0)), new rZ("back", new aZ.l(0, 0, -1), new aZ.l(-1, 0, 0), new aZ.l(0, -1, 0))], NZ.MAX_HDRI_VALUE = 4096, NZ.PRESERVE_CLAMPED_COLORS = !1
-  },
-  55518: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      DDSTools: () => vZ
-    });
-    var aZ = QZ(43990),
-      sZ = QZ(43838),
-      GZ = QZ(55521),
-      pZ = QZ(44092);
-    const yZ = 131072,
-      rZ = 131072;
+    var Xk = Ck(62),
+      Sk = Ck(8528),
+      Tk = Ck(2391),
+      wk = Ck(1363),
+      ik = Ck.n(wk),
+      Gk = Ck(2007),
+      Vk = Ck(6025),
+      Yk = Ck(1510),
+      dk = Ck(8504),
+      uk = Ck(8567),
+      Kk = Ck(8513),
+      Qk = Ck(8521),
+      Jk = Ck(1402);
 
-    function NZ(ZZ) {
-      return ZZ.charCodeAt(0) + (ZZ.charCodeAt(1) << 8) + (ZZ.charCodeAt(2) << 16) + (ZZ.charCodeAt(3) << 24)
+    function Pk(kk) {
+      return kk.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
     }
-    const gZ = NZ("DXT1"),
-      IZ = NZ("DXT3"),
-      CZ = NZ("DXT5"),
-      KZ = NZ("DX10");
-    class vZ {
-      static GetDDSInfo(ZZ) {
-        const fZ = new Int32Array(ZZ.buffer, ZZ.byteOffset, 31),
-          QZ = new Int32Array(ZZ.buffer, ZZ.byteOffset, 35);
-        let aZ = 1;
-        fZ[2] & yZ && (aZ = Math.max(1, fZ[7]));
-        const sZ = fZ[21],
-          GZ = sZ === KZ ? QZ[32] : 0;
-        let pZ = 0;
-        switch (sZ) {
-          case 113:
-            pZ = 2;
-            break;
-          case 116:
-            pZ = 1;
-            break;
-          case KZ:
-            if (10 === GZ) {
-              pZ = 2;
-              break
-            }
-            if (2 === GZ) {
-              pZ = 1;
-              break
-            }
+
+    function xk(kk) {
+      const ek = [];
+      for (const Tk of kk.split("\n")) {
+        const kk = Tk.match(/^([ \t]*)([*-]|\d+\.)[ \t]+(.+)$/);
+        kk && ek.push({
+          indent: kk[1].replace(/\t/g, "  ").length,
+          marker: kk[2],
+          content: kk[3]
+        })
+      }
+      let Ck = "";
+      const Xk = [],
+        Sk = "-" !== ek[0].marker ? "ol" : "ul";
+      for (const {
+          indent: Tk,
+          content: wk
         }
-        return {
-          width: fZ[4],
-          height: fZ[3],
-          mipmapCount: aZ,
-          isFourCC: 4 === (4 & fZ[20]),
-          isRGB: 64 === (64 & fZ[20]),
-          isLuminance: (fZ[20] & rZ) === rZ,
-          isCube: 512 === (512 & fZ[28]),
-          isCompressed: sZ === gZ || sZ === IZ || sZ === CZ,
-          dxgiFormat: GZ,
-          textureType: pZ
+        of ek) {
+        for (; Xk.length > 0 && Tk < Xk[Xk.length - 1];) Ck += `</${Sk}></li>`, Xk.pop();
+        (0 === Xk.length || Tk > Xk[Xk.length - 1]) && (Xk.length > 0 && (Ck = Ck.replace(/<\/li>$/, "")), Ck += `<${Sk} class="DocsList">`, Xk.push(Tk)), Ck += `<li class="DocsListItem">${wk}</li>`
+      }
+      for (; Xk.length > 0;) Ck += `</${Sk}>`, Xk.pop(), Xk.length > 0 && (Ck += "</li>");
+      return Ck
+    }
+    dk.b.registerLanguage("javascript", Kk.c), dk.b.registerLanguage("typescript", Qk.e);
+
+    function ck(kk, ek) {
+      const Ck = Pk(kk).replace(/"/g, "&quot;");
+      return `<button type="button" class="DocsCopyButton ${ek}" title="${Ck}" aria-label="${Ck}"><svg class="DocsCopyIcon" viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="8.5" height="8.5"/><path d="M10.5 3.5V1.5H1.5v9h2"/></svg><svg class="DocsCopiedIcon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-7.5"/></svg></button>`
+    }
+
+    function Ak(kk, ek) {
+      const Ck = [],
+        Xk = kk.toLowerCase(),
+        Sk = ek.toLowerCase();
+      let Tk = 0;
+      for (; Tk < kk.length;) {
+        const wk = Xk.indexOf(Sk, Tk);
+        if (-1 === wk) {
+          Ck.push(kk.slice(Tk));
+          break
         }
+        wk > Tk && Ck.push(kk.slice(Tk, wk)), Ck.push((0, Jk.jsx)("mark", {
+          className: "DocsHighlight",
+          children: kk.slice(wk, wk + ek.length)
+        }, wk)), Tk = wk + ek.length
       }
-      static _GetHalfFloatAsFloatRGBAArrayBuffer(ZZ, fZ, QZ, aZ, sZ, GZ) {
-        const yZ = new Float32Array(aZ),
-          rZ = new Uint16Array(sZ, QZ);
-        let NZ = 0;
-        for (let gZ = 0; gZ < fZ; gZ++)
-          for (let fZ = 0; fZ < ZZ; fZ++) {
-            const QZ = 4 * (fZ + gZ * ZZ);
-            yZ[NZ] = (0, pZ.d)(rZ[QZ]), yZ[NZ + 1] = (0, pZ.d)(rZ[QZ + 1]), yZ[NZ + 2] = (0, pZ.d)(rZ[QZ + 2]), vZ.StoreLODInAlphaChannel ? yZ[NZ + 3] = GZ : yZ[NZ + 3] = (0, pZ.d)(rZ[QZ + 3]), NZ += 4
-          }
-        return yZ
-      }
-      static _GetHalfFloatRGBAArrayBuffer(ZZ, fZ, QZ, aZ, sZ, GZ) {
-        if (vZ.StoreLODInAlphaChannel) {
-          const yZ = new Uint16Array(aZ),
-            rZ = new Uint16Array(sZ, QZ);
-          let NZ = 0;
-          for (let QZ = 0; QZ < fZ; QZ++)
-            for (let fZ = 0; fZ < ZZ; fZ++) {
-              const aZ = 4 * (fZ + QZ * ZZ);
-              yZ[NZ] = rZ[aZ], yZ[NZ + 1] = rZ[aZ + 1], yZ[NZ + 2] = rZ[aZ + 2], yZ[NZ + 3] = (0, pZ.f)(GZ), NZ += 4
+      return Ck
+    }
+    var yk = Ck(1917),
+      Uk = Ck(1884),
+      Rk = Ck(39864),
+      lk = Ck(39870);
+    const pk = {
+        clientOptions: {
+          tabStep: "docsClientOptionsTab",
+          tabText: "codeEditor:tutorialClientOptionsTab",
+          pageStep: "docsClientOptions",
+          pageText: "codeEditor:tutorialClientOptions"
+        },
+        apiReference: {
+          tabStep: "docsApiReferenceTab",
+          tabText: "codeEditor:tutorialApiReferenceTab",
+          pageStep: "docsApiReference",
+          pageText: "codeEditor:tutorialApiReference"
+        },
+        callbacks: {
+          tabStep: "docsCallbacksTab",
+          tabText: "codeEditor:tutorialCallbacksTab",
+          pageStep: "docsCallbacks",
+          pageText: "codeEditor:tutorialCallbacks"
+        }
+      },
+      nk = (0, Xk.memo)((function(kk) {
+        var ek, Ck, wk, Kk, Qk, nk, fk;
+        let {
+          popOutDocs: Zk,
+          hideDocs: ak,
+          tutorialEnabled: qk
+        } = kk;
+        const [bk, rk] = (0, Xk.useState)(Sk.d[0].id), Mk = (0, Xk.useRef)(null), jk = (0, Xk.useRef)(null), [Lk, zk] = (0, Xk.useState)(""), [hk, Dk] = (0, Xk.useState)(0), [Ek, sk] = (0, Xk.useState)(null), [Ik, tk] = (0, Xk.useState)(!1), [Wk, Hk] = (0, Xk.useState)(160), vk = (0, Xk.useRef)(!1), mk = (0, Xk.useRef)(null), Ok = (0, Rk.j)("docsOverview"), [gk, Nk] = (0, Xk.useState)(0), Bk = Object.values(pk).some((kk => (null === kk || void 0 === kk ? void 0 : kk.tabStep) === Ok));
+        (0, Xk.useEffect)((() => {
+          Bk && Lk.length > 0 && (zk(""), Nk((kk => kk + 1)))
+        }), [Bk, Lk]);
+        const Fk = Lk.length > 0,
+          ke = (0, Xk.useMemo)((() => function(kk) {
+            if (!kk) return [];
+            const ek = kk.toLowerCase(),
+              Ck = [];
+            for (const Xk of Sk.d) {
+              const kk = Xk.content.toLowerCase();
+              let Sk = 0,
+                Tk = -1,
+                wk = 0,
+                ik = kk.indexOf(ek, wk);
+              for (; - 1 !== ik;) - 1 === Tk && (Tk = ik), Sk++, wk = ik + ek.length, ik = kk.indexOf(ek, wk);
+              if (0 === Sk) continue;
+              const Gk = Math.max(0, Tk - 40),
+                Vk = Math.min(Xk.content.length, Tk + ek.length + 40),
+                Yk = (Gk > 0 ? "..." : "") + Xk.content.slice(Gk, Vk).replace(/\n/g, " ") + (Vk < Xk.content.length ? "..." : "");
+              Ck.push({
+                doc: Xk,
+                matchCount: Sk,
+                snippet: Yk
+              })
             }
-          return yZ
-        }
-        return new Uint16Array(sZ, QZ, aZ)
-      }
-      static _GetFloatRGBAArrayBuffer(ZZ, fZ, QZ, aZ, sZ, GZ) {
-        if (vZ.StoreLODInAlphaChannel) {
-          const pZ = new Float32Array(aZ),
-            yZ = new Float32Array(sZ, QZ);
-          let rZ = 0;
-          for (let QZ = 0; QZ < fZ; QZ++)
-            for (let fZ = 0; fZ < ZZ; fZ++) {
-              const aZ = 4 * (fZ + QZ * ZZ);
-              pZ[rZ] = yZ[aZ], pZ[rZ + 1] = yZ[aZ + 1], pZ[rZ + 2] = yZ[aZ + 2], pZ[rZ + 3] = GZ, rZ += 4
+            return Ck.sort(((kk, ek) => ek.matchCount - kk.matchCount)), Ck
+          }(Lk)), [Lk]),
+          ee = Fk ? null !== (ek = null !== (Ck = null === (wk = ke.find((kk => kk.doc.id === bk))) || void 0 === wk ? void 0 : wk.doc) && void 0 !== Ck ? Ck : null === (Kk = ke[0]) || void 0 === Kk ? void 0 : Kk.doc) && void 0 !== ek ? ek : null : null !== (Qk = Sk.d.find((kk => kk.id === bk))) && void 0 !== Qk ? Qk : Sk.d[0],
+          {
+            t: Ce
+          } = (0, Yk.D)(),
+          Xe = Ce("codeEditor:copySnippet"),
+          Se = (0, Xk.useMemo)((() => ee ? function(kk, ek, Ck, Xk) {
+            let Sk = ek;
+            Sk = Sk.replace(/\r\n/g, "\n");
+            const Tk = [];
+            Sk = Sk.replace(/```(\w*)\n([\s\S]*?)```/g, ((kk, ek, Xk) => {
+              const Sk = Tk.length;
+              let wk = Pk(Xk);
+              try {
+                wk = dk.b.highlight(Xk.trimEnd(), {
+                  language: ek
+                }).value
+              } catch (ik) {
+                console.warn("Could not highlight documentation code block", ik)
+              }
+              return Tk.push(`<div class="DocsCodeBlockRow"><pre class="DocsCodeBlock" data-lang="${ek}"><code>${wk}</code></pre>${ck(Ck,"DocsCopyBlock")}</div>`), `\0PLACEHOLDER_${Sk}\0`
+            })), Sk = Sk.replace(/(`{1,2})([^\n]+?)\1(?!`)/g, ((ek, Xk, Sk) => {
+              const wk = Tk.length,
+                ik = 2 === Xk.length ? Sk.replace(/^ (.*) $/, "$1") : Sk;
+              let Gk = Pk(ik);
+              try {
+                "apiReference" !== kk && "callbacks" !== kk || (Gk = dk.b.highlight(ik.trimEnd().replaceAll("\\|", "|"), {
+                  language: "typescript"
+                }).value)
+              } catch (Vk) {
+                console.warn("Could not highlight documentation snippet", Vk)
+              }
+              return Tk.push(`<span class="DocsInlineCodeRow"><code class="DocsInlineCode">${Gk}</code>${ck(Ck,"DocsCopyInline")}</span>`), `\0PLACEHOLDER_${wk}\0`
+            })), Sk = Pk(Sk), Sk = Sk.replace(/^#### (.+)$/gm, '<h4 class="DocsH4">$1</h4>'), Sk = Sk.replace(/^### (.+)$/gm, '<h3 class="DocsH3">$1</h3>'), Sk = Sk.replace(/^## (.+)$/gm, '<h2 class="DocsH2">$1</h2>'), Sk = Sk.replace(/^# (.+)$/gm, '<h1 class="DocsH1">$1</h1>'), Sk = Sk.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"), Sk = Sk.replace(new RegExp(uk.d.source, "gm"), ((kk, ek, Ck) => `<img class="DocsImage" src="${Ck}" alt="${ek.replace(/"/g,"&quot;")}" loading="lazy">`)), Sk = Sk.replace(/\[([^\]]+)\]\(([^)]+)\)/g, ((kk, ek, Ck) => Ck.startsWith("#") ? `<a class="DocsAnchor" data-id="${Ck}">${ek}</a>` : `<a href="${Ck}" target="_blank" rel="noopener noreferrer">${ek}</a>`)), Sk = Sk.replace(/^(\|.+\|)\n(\|[\s:\-|]+\|)\n((?:\|.+\|\s*\r?\n?)*)/gm, ((kk, ek, Ck, Xk) => `<table class="DocsTable"><thead><tr>${ek.split("|").slice(1,-1).map((kk=>`<th>${kk.trim()}</th>`)).join("")}</tr></thead><tbody>${Xk.trim().split("\n").map((kk=>`<tr>${kk.split("|").slice(1,-1).map((kk=>`<td>${kk.trim()}</td>`)).join("")}</tr>`)).join("")}</tbody></table>`)), Sk = Sk.replace(/(?:^[ \t]*(?:[*-]|\d+\.)[ \t]+.+(?:\n|$))+/gm, xk), Sk = Sk.replace(/\n{2,}/g, "\n<br/>\n");
+            for (let wk = 0; wk < Tk.length; wk++) Sk = Sk.replace(`\0PLACEHOLDER_${wk}\0`, Tk[wk]);
+            if (Xk) {
+              const kk = Pk(Xk).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"),
+                ek = new RegExp(kk, "gi");
+              Sk = Sk.replace(/([^<>]+)(?=<|$)/g, (kk => kk.replace(ek, (kk => `<mark class="DocsHighlight">${kk}</mark>`))))
             }
-          return pZ
-        }
-        return new Float32Array(sZ, QZ, aZ)
-      }
-      static _GetFloatAsHalfFloatRGBAArrayBuffer(ZZ, fZ, QZ, aZ, sZ, GZ) {
-        const yZ = new Uint16Array(aZ),
-          rZ = new Float32Array(sZ, QZ);
-        let NZ = 0;
-        for (let gZ = 0; gZ < fZ; gZ++)
-          for (let fZ = 0; fZ < ZZ; fZ++) yZ[NZ] = (0, pZ.f)(rZ[NZ]), yZ[NZ + 1] = (0, pZ.f)(rZ[NZ + 1]), yZ[NZ + 2] = (0, pZ.f)(rZ[NZ + 2]), vZ.StoreLODInAlphaChannel ? yZ[NZ + 3] = (0, pZ.f)(GZ) : yZ[NZ + 3] = (0, pZ.f)(rZ[NZ + 3]), NZ += 4;
-        return yZ
-      }
-      static _GetFloatAsUIntRGBAArrayBuffer(ZZ, fZ, QZ, sZ, GZ, pZ) {
-        const yZ = new Uint8Array(sZ),
-          rZ = new Float32Array(GZ, QZ);
-        let NZ = 0;
-        for (let gZ = 0; gZ < fZ; gZ++)
-          for (let fZ = 0; fZ < ZZ; fZ++) {
-            const QZ = 4 * (fZ + gZ * ZZ);
-            yZ[NZ] = 255 * (0, aZ.e)(rZ[QZ]), yZ[NZ + 1] = 255 * (0, aZ.e)(rZ[QZ + 1]), yZ[NZ + 2] = 255 * (0, aZ.e)(rZ[QZ + 2]), vZ.StoreLODInAlphaChannel ? yZ[NZ + 3] = pZ : yZ[NZ + 3] = 255 * (0, aZ.e)(rZ[QZ + 3]), NZ += 4
+            return Sk
+          }(ee.id, ee.content, Xe, Fk ? Lk : void 0) : ""), [ee, Xe, Fk, Lk]);
+        (0, Xk.useEffect)((() => {
+          const kk = jk.current;
+          if (!kk) return;
+          const ek = kk => {
+            var ek, Ck, Xk, Sk, Tk;
+            const wk = null === (ek = (Ck = kk.target).closest) || void 0 === ek ? void 0 : ek.call(Ck, ".DocsCopyButton");
+            if (!wk) return;
+            kk.preventDefault(), kk.stopPropagation();
+            const ik = null !== (Xk = null === (Sk = wk.parentElement) || void 0 === Sk || null === (Tk = Sk.querySelector("code")) || void 0 === Tk ? void 0 : Tk.textContent) && void 0 !== Xk ? Xk : "";
+            (0, Vk.k)(ik.trimEnd()).then((() => {
+              wk.classList.add("Copied"), setTimeout((() => {
+                wk.classList.remove("Copied")
+              }), 1500)
+            })).catch((kk => {
+              console.warn("Could not copy documentation code", kk)
+            }))
+          };
+          return kk.addEventListener("click", ek, !0), () => {
+            kk.removeEventListener("click", ek, !0)
           }
-        return yZ
-      }
-      static _GetHalfFloatAsUIntRGBAArrayBuffer(ZZ, fZ, QZ, sZ, GZ, yZ) {
-        const rZ = new Uint8Array(sZ),
-          NZ = new Uint16Array(GZ, QZ);
-        let gZ = 0;
-        for (let IZ = 0; IZ < fZ; IZ++)
-          for (let fZ = 0; fZ < ZZ; fZ++) {
-            const QZ = 4 * (fZ + IZ * ZZ);
-            rZ[gZ] = 255 * (0, aZ.e)((0, pZ.d)(NZ[QZ])), rZ[gZ + 1] = 255 * (0, aZ.e)((0, pZ.d)(NZ[QZ + 1])), rZ[gZ + 2] = 255 * (0, aZ.e)((0, pZ.d)(NZ[QZ + 2])), vZ.StoreLODInAlphaChannel ? rZ[gZ + 3] = yZ : rZ[gZ + 3] = 255 * (0, aZ.e)((0, pZ.d)(NZ[QZ + 3])), gZ += 4
+        }), []);
+        const [oe, Te] = (0, Xk.useState)(0);
+        (0, Xk.useEffect)((() => {
+          if (!Fk || !jk.current) return void Te(0);
+          const kk = jk.current.querySelectorAll(".DocsHighlight").length;
+          Te(kk)
+        }), [Fk, Se]), (0, Xk.useEffect)((() => {
+          if (null === Ek || !jk.current) return;
+          sk(null);
+          const kk = jk.current.querySelectorAll(".DocsHighlight");
+          if (0 === kk.length) return;
+          const ek = Math.min(Ek, kk.length - 1);
+          Dk(ek), kk.forEach((kk => {
+            kk.classList.remove("DocsHighlightActive")
+          })), kk[ek].classList.add("DocsHighlightActive"), kk[ek].scrollIntoView({
+            block: "center",
+            behavior: "smooth"
+          })
+        }), [Ek, Se]);
+        const we = (0, Xk.useCallback)((kk => {
+            if (!jk.current) return;
+            const ek = jk.current.querySelectorAll(".DocsHighlight");
+            if (0 === ek.length) return;
+            const Ck = (hk + kk + ek.length) % ek.length;
+            Dk(Ck), sk(Ck)
+          }), [hk]),
+          ie = (0, Xk.useCallback)((kk => {
+            var ek;
+            const Ck = null === (ek = pk[kk]) || void 0 === ek ? void 0 : ek.tabStep;
+            Ck && Ck === Ok && (0, lk.f)(Ck), kk !== bk ? (tk(!0), rk(kk), Dk(0), jk.current && (jk.current.scrollTop = 0), Fk && sk(0)) : tk(!Ik)
+          }), [Fk, bk, Ik, Ok]),
+          Ge = (0, Xk.useCallback)((kk => {
+            var ek;
+            const Ck = Array.from((null === (ek = jk.current) || void 0 === ek ? void 0 : ek.querySelectorAll(".DocsH2, .DocsH3")) || []).find((ek => {
+              var Ck;
+              return null === (Ck = ek.textContent) || void 0 === Ck ? void 0 : Ck.includes(kk)
+            }));
+            Ck && Ck.scrollIntoView({
+              block: "start",
+              behavior: "smooth"
+            })
+          }), [jk]),
+          Ve = (0, Xk.useCallback)((kk => {
+            var ek, Ck;
+            const Xk = null !== (ek = null === (Ck = Mk.current) || void 0 === Ck ? void 0 : Ck.clientWidth) && void 0 !== ek ? ek : window.innerWidth,
+              Sk = Math.max(120, Xk - 200);
+            return Math.min(Math.max(kk, 120), Sk)
+          }), []),
+          Ye = (0, Xk.useCallback)((() => {
+            var kk;
+            vk.current && (vk.current = !1, null === (kk = Mk.current) || void 0 === kk || kk.classList.remove("DocsSidebarResizing"))
+          }), []),
+          de = (0, Xk.useCallback)((kk => {
+            var ek;
+            kk.preventDefault(), vk.current = !0, null === (ek = Mk.current) || void 0 === ek || ek.classList.add("DocsSidebarResizing")
+          }), []);
+        (0, Xk.useEffect)((() => {
+          const kk = Mk.current,
+            ek = kk => {
+              if (!vk.current || !Mk.current) return;
+              const ek = Mk.current.getBoundingClientRect().left;
+              Hk(Ve(kk.clientX - ek))
+            };
+          return window.addEventListener("mousemove", ek), window.addEventListener("mouseup", Ye), () => {
+            window.removeEventListener("mousemove", ek), window.removeEventListener("mouseup", Ye), null === kk || void 0 === kk || kk.classList.remove("DocsSidebarResizing")
           }
-        return rZ
-      }
-      static _GetRGBAArrayBuffer(ZZ, fZ, QZ, aZ, sZ, GZ, pZ, yZ, rZ) {
-        const NZ = new Uint8Array(aZ),
-          gZ = new Uint8Array(sZ, QZ);
-        let IZ = 0;
-        for (let CZ = 0; CZ < fZ; CZ++)
-          for (let fZ = 0; fZ < ZZ; fZ++) {
-            const QZ = 4 * (fZ + CZ * ZZ);
-            NZ[IZ] = gZ[QZ + GZ], NZ[IZ + 1] = gZ[QZ + pZ], NZ[IZ + 2] = gZ[QZ + yZ], NZ[IZ + 3] = gZ[QZ + rZ], IZ += 4
+        }), [Ve, Ye]);
+        const ue = (0, Xk.useCallback)((kk => {
+          if (kk) {
+            const [ek, Ck] = kk.slice(1).split("-");
+            Ck && (mk.current = {
+              docId: ek,
+              subsection: Ck
+            }), ek && ie(ek)
           }
-        return NZ
-      }
-      static _ExtractLongWordOrder(ZZ) {
-        return 0 === ZZ || 255 === ZZ || -16777216 === ZZ ? 0 : 1 + vZ._ExtractLongWordOrder(ZZ >> 8)
-      }
-      static _GetRGBArrayBuffer(ZZ, fZ, QZ, aZ, sZ, GZ, pZ, yZ) {
-        const rZ = new Uint8Array(aZ),
-          NZ = new Uint8Array(sZ, QZ);
-        let gZ = 0;
-        for (let IZ = 0; IZ < fZ; IZ++)
-          for (let fZ = 0; fZ < ZZ; fZ++) {
-            const QZ = 3 * (fZ + IZ * ZZ);
-            rZ[gZ] = NZ[QZ + GZ], rZ[gZ + 1] = NZ[QZ + pZ], rZ[gZ + 2] = NZ[QZ + yZ], gZ += 3
-          }
-        return rZ
-      }
-      static _GetLuminanceArrayBuffer(ZZ, fZ, QZ, aZ, sZ) {
-        const GZ = new Uint8Array(aZ),
-          pZ = new Uint8Array(sZ, QZ);
-        let yZ = 0;
-        for (let rZ = 0; rZ < fZ; rZ++)
-          for (let fZ = 0; fZ < ZZ; fZ++) {
-            const QZ = fZ + rZ * ZZ;
-            GZ[yZ] = pZ[QZ], yZ++
-          }
-        return GZ
-      }
-      static UploadDDSLevels(ZZ, fZ, QZ, aZ, pZ, rZ) {
-        let NZ = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : -1,
-          uZ = arguments.length > 7 ? arguments[7] : void 0,
-          qZ = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
-          zZ = null;
-        aZ.sphericalPolynomial && (zZ = []);
-        const hZ = !!ZZ.getCaps().s3tc;
-        fZ.generateMipMaps = pZ;
-        const oZ = new Int32Array(QZ.buffer, QZ.byteOffset, 31);
-        let nZ, JZ, cZ, bZ, AZ, WZ, SZ, LZ = 0,
-          eZ = 0,
-          MZ = 1;
-        if (542327876 !== oZ[0]) return void sZ.b.Error("Invalid magic number in DDS header");
-        if (!aZ.isFourCC && !aZ.isRGB && !aZ.isLuminance) return void sZ.b.Error("Unsupported format, must contain a FourCC, RGB or LUMINANCE code");
-        if (aZ.isCompressed && !hZ) return void sZ.b.Error("Compressed textures are not supported on this platform.");
-        let XZ = oZ[22];
-        bZ = oZ[1] + 4;
-        let dZ = !1;
-        if (aZ.isFourCC) switch (nZ = oZ[21], nZ) {
-          case gZ:
-            MZ = 8, eZ = 33777;
-            break;
-          case IZ:
-            MZ = 16, eZ = 33778;
-            break;
-          case CZ:
-            MZ = 16, eZ = 33779;
-            break;
-          case 113:
-            dZ = !0, XZ = 64;
-            break;
-          case 116:
-            dZ = !0, XZ = 128;
-            break;
-          case KZ: {
-            bZ += 20;
-            let ZZ = !1;
-            switch (aZ.dxgiFormat) {
-              case 10:
-                dZ = !0, XZ = 64, ZZ = !0;
-                break;
-              case 2:
-                dZ = !0, XZ = 128, ZZ = !0;
-                break;
-              case 88:
-                aZ.isRGB = !0, aZ.isFourCC = !1, XZ = 32, ZZ = !0
-            }
-            if (ZZ) break
-          }
-          default:
-            return void sZ.b.Error(["Unsupported FourCC code:", (EZ = nZ, String.fromCharCode(255 & EZ, EZ >> 8 & 255, EZ >> 16 & 255, EZ >> 24 & 255))])
-        }
-        var EZ;
-        const tZ = vZ._ExtractLongWordOrder(oZ[23]),
-          iZ = vZ._ExtractLongWordOrder(oZ[24]),
-          HZ = vZ._ExtractLongWordOrder(oZ[25]),
-          PZ = vZ._ExtractLongWordOrder(oZ[26]);
-        dZ && (eZ = ZZ._getRGBABufferInternalSizedFormat(aZ.textureType)), WZ = 1, oZ[2] & yZ && !1 !== pZ && (WZ = Math.max(1, oZ[7]));
-        const UZ = uZ || 0,
-          kZ = ZZ.getCaps();
-        for (let sZ = UZ; sZ < rZ; sZ++) {
-          for (JZ = oZ[4], cZ = oZ[3], SZ = 0; SZ < WZ; ++SZ) {
-            if (-1 === NZ || NZ === SZ) {
-              const GZ = -1 === NZ ? SZ : 0;
-              if (!aZ.isCompressed && aZ.isFourCC) {
-                fZ.format = 5, LZ = JZ * cZ * 4;
-                let aZ = null;
-                if (ZZ._badOS || ZZ._badDesktopOS || !kZ.textureHalfFloat && !kZ.textureFloat) 128 === XZ ? (aZ = vZ._GetFloatAsUIntRGBAArrayBuffer(JZ, cZ, QZ.byteOffset + bZ, LZ, QZ.buffer, GZ), zZ && 0 == GZ && zZ.push(vZ._GetFloatRGBAArrayBuffer(JZ, cZ, QZ.byteOffset + bZ, LZ, QZ.buffer, GZ))) : 64 === XZ && (aZ = vZ._GetHalfFloatAsUIntRGBAArrayBuffer(JZ, cZ, QZ.byteOffset + bZ, LZ, QZ.buffer, GZ), zZ && 0 == GZ && zZ.push(vZ._GetHalfFloatAsFloatRGBAArrayBuffer(JZ, cZ, QZ.byteOffset + bZ, LZ, QZ.buffer, GZ))), fZ.type = 0;
-                else {
-                  const ZZ = kZ.textureFloat && (qZ && kZ.textureFloatLinearFiltering || !qZ),
-                    sZ = kZ.textureHalfFloat && (qZ && kZ.textureHalfFloatLinearFiltering || !qZ),
-                    pZ = (128 === XZ || 64 === XZ && !sZ) && ZZ ? 1 : (64 === XZ || 128 === XZ && !ZZ) && sZ ? 2 : 0;
-                  let yZ, rZ = null;
-                  if (128 === XZ) switch (pZ) {
-                    case 1:
-                      yZ = vZ._GetFloatRGBAArrayBuffer, rZ = null;
-                      break;
-                    case 2:
-                      yZ = vZ._GetFloatAsHalfFloatRGBAArrayBuffer, rZ = vZ._GetFloatRGBAArrayBuffer;
-                      break;
-                    case 0:
-                      yZ = vZ._GetFloatAsUIntRGBAArrayBuffer, rZ = vZ._GetFloatRGBAArrayBuffer
-                  } else switch (pZ) {
-                    case 1:
-                      yZ = vZ._GetHalfFloatAsFloatRGBAArrayBuffer, rZ = null;
-                      break;
-                    case 2:
-                      yZ = vZ._GetHalfFloatRGBAArrayBuffer, rZ = vZ._GetHalfFloatAsFloatRGBAArrayBuffer;
-                      break;
-                    case 0:
-                      yZ = vZ._GetHalfFloatAsUIntRGBAArrayBuffer, rZ = vZ._GetHalfFloatAsFloatRGBAArrayBuffer
+        }), [ie]);
+        (0, Xk.useEffect)((() => {
+          const kk = mk.current;
+          kk && bk === kk.docId && (setTimeout((() => {
+            Ge(kk.subsection)
+          }), 0), mk.current = null)
+        })), (0, Xk.useEffect)((() => {
+          if (!jk.current) return;
+          jk.current.querySelectorAll("a.DocsAnchor").forEach((kk => {
+            kk.addEventListener("click", (ek => {
+              ek.preventDefault(), ue(kk.dataset.id)
+            }))
+          }))
+        }), [bk, ue]);
+        const Ke = Object.values(pk).find((kk => (null === kk || void 0 === kk ? void 0 : kk.pageStep) === Ok));
+        return (0, Jk.jsx)(Rk.h, {
+          tutorial: "docsOverview",
+          step: null !== (nk = null === Ke || void 0 === Ke ? void 0 : Ke.pageStep) && void 0 !== nk ? nk : "docsPanel",
+          text: Ce(null !== (fk = null === Ke || void 0 === Ke ? void 0 : Ke.pageText) && void 0 !== fk ? fk : "codeEditor:tutorialDocsPanel"),
+          enabled: qk,
+          placement: "left",
+          onPrevious: Ke ? void 0 : ak,
+          children: (0, Jk.jsxs)("div", {
+            className: "DocsPanel",
+            ref: Mk,
+            children: [(0, Jk.jsx)("div", {
+              className: "DocsPanelHeader",
+              "data-panel-drag": !0,
+              children: (0, Jk.jsx)("span", {
+                className: "DocsPanelTitle",
+                children: Ce("general:docs")
+              })
+            }), (0, Jk.jsxs)("div", {
+              className: "DocsPanelBody",
+              children: [(0, Jk.jsxs)("div", {
+                className: "DocsSidebar",
+                style: {
+                  width: Wk,
+                  minWidth: Wk,
+                  maxWidth: Wk
+                },
+                children: [(0, Jk.jsx)(Tk.c, {
+                  className: "DocsSearch",
+                  placeholderText: "\ud83d\udd0e Search docs...",
+                  onValueChange: kk => {
+                    zk(kk), Dk(0), sk(0)
                   }
-                  fZ.type = pZ, aZ = yZ(JZ, cZ, QZ.byteOffset + bZ, LZ, QZ.buffer, GZ), zZ && 0 == GZ && zZ.push(rZ ? rZ(JZ, cZ, QZ.byteOffset + bZ, LZ, QZ.buffer, GZ) : aZ)
-                }
-                aZ && ZZ._uploadDataToTextureDirectly(fZ, aZ, sZ, GZ)
-              } else if (aZ.isRGB) fZ.type = 0, 24 === XZ ? (fZ.format = 4, LZ = JZ * cZ * 3, AZ = vZ._GetRGBArrayBuffer(JZ, cZ, QZ.byteOffset + bZ, LZ, QZ.buffer, tZ, iZ, HZ), ZZ._uploadDataToTextureDirectly(fZ, AZ, sZ, GZ)) : (fZ.format = 5, LZ = JZ * cZ * 4, AZ = vZ._GetRGBAArrayBuffer(JZ, cZ, QZ.byteOffset + bZ, LZ, QZ.buffer, tZ, iZ, HZ, PZ), ZZ._uploadDataToTextureDirectly(fZ, AZ, sZ, GZ));
-              else if (aZ.isLuminance) {
-                const aZ = ZZ._getUnpackAlignement(),
-                  pZ = JZ;
-                LZ = Math.floor((JZ + aZ - 1) / aZ) * aZ * (cZ - 1) + pZ, AZ = vZ._GetLuminanceArrayBuffer(JZ, cZ, QZ.byteOffset + bZ, LZ, QZ.buffer), fZ.format = 1, fZ.type = 0, ZZ._uploadDataToTextureDirectly(fZ, AZ, sZ, GZ)
-              } else LZ = Math.max(4, JZ) / 4 * Math.max(4, cZ) / 4 * MZ, AZ = new Uint8Array(QZ.buffer, QZ.byteOffset + bZ, LZ), fZ.type = 0, ZZ._uploadCompressedDataToTextureDirectly(fZ, eZ, JZ, cZ, AZ, sZ, GZ)
-            }
-            bZ += XZ ? JZ * cZ * (XZ / 8) : LZ, JZ *= .5, cZ *= .5, JZ = Math.max(1, JZ), cZ = Math.max(1, cZ)
-          }
-          if (void 0 !== uZ) break
-        }
-        zZ && zZ.length > 0 ? aZ.sphericalPolynomial = GZ.e.ConvertCubeMapToSphericalPolynomial({
-          size: oZ[4],
-          right: zZ[0],
-          left: zZ[1],
-          up: zZ[2],
-          down: zZ[3],
-          front: zZ[4],
-          back: zZ[5],
-          format: 5,
-          type: 1,
-          gammaSpace: !1
-        }) : aZ.sphericalPolynomial = void 0
-      }
-    }
-    vZ.StoreLODInAlphaChannel = !1
+                }, gk), (0, Jk.jsx)("div", {
+                  className: "DocsNavList",
+                  children: Fk ? ke.map((kk => (0, Jk.jsxs)("div", {
+                    className: ik()("DocsNavItem", "SearchResult", {
+                      Active: kk.doc.id === (null === ee || void 0 === ee ? void 0 : ee.id)
+                    }),
+                    "data-pad-focusable": !0,
+                    onClick: () => {
+                      ie(kk.doc.id)
+                    },
+                    children: [(0, Jk.jsxs)("div", {
+                      className: "SearchResultTitle",
+                      children: [kk.doc.title, (0, Jk.jsx)("span", {
+                        className: "SearchResultCount",
+                        children: kk.matchCount
+                      })]
+                    }), (0, Jk.jsx)("div", {
+                      className: "SearchResultSnippet",
+                      children: Ak(kk.snippet, Lk)
+                    })]
+                  }, kk.doc.id))) : Sk.d.map((kk => {
+                    const ek = (0, Jk.jsxs)("div", {
+                        className: ik()("DocsNavItem", {
+                          Active: kk.id === (null === ee || void 0 === ee ? void 0 : ee.id)
+                        }),
+                        "data-pad-focusable": !0,
+                        onClick: () => {
+                          ie(kk.id)
+                        },
+                        children: [(0, Jk.jsx)("span", {
+                          className: "DocsNavItemTitle",
+                          children: kk.title
+                        }), kk.subsections && kk.id === (null === ee || void 0 === ee ? void 0 : ee.id) && Ik && (0, Jk.jsx)("span", {
+                          className: "DocsNavItemSubsectionArrow",
+                          children: (0, Jk.jsx)(yk.c, {
+                            name: "angle-down"
+                          })
+                        }), kk.subsections && (kk.id !== (null === ee || void 0 === ee ? void 0 : ee.id) || !Ik) && (0, Jk.jsx)("span", {
+                          className: "DocsNavItemSubsectionArrow",
+                          children: (0, Jk.jsx)(yk.c, {
+                            name: "angle-up"
+                          })
+                        })]
+                      }),
+                      Ck = pk[kk.id];
+                    return (0, Jk.jsxs)(Xk.Fragment, {
+                      children: [Ck && (0, Jk.jsx)(Rk.h, {
+                        tutorial: "docsOverview",
+                        step: Ck.tabStep,
+                        text: Ce(Ck.tabText),
+                        enabled: qk,
+                        placement: "left",
+                        waitForClick: !0,
+                        children: ek
+                      }), !Ck && ek, Ik && kk.subsections && kk.id === (null === ee || void 0 === ee ? void 0 : ee.id) && kk.subsections.map((kk => (0, Jk.jsx)("div", {
+                        className: "DocsNavItem DocsSubsection",
+                        "data-pad-focusable": !0,
+                        onClick: () => {
+                          Ge(kk)
+                        },
+                        children: kk
+                      }, kk)))]
+                    }, kk.id)
+                  }))
+                }), (0, Jk.jsx)("div", {
+                  className: "DocsSidebarButtonContainer",
+                  children: (0, Jk.jsx)(Uk.g, {
+                    tooltipInner: Ce("codeEditor:popOutDocsTooltip"),
+                    placement: "top",
+                    children: (0, Jk.jsx)(Gk.d, {
+                      className: "DocsSidebarButton",
+                      onClick: Zk,
+                      children: Ce("codeEditor:popOutDocs")
+                    })
+                  })
+                })]
+              }), (0, Jk.jsx)("div", {
+                className: "DocsSidebarResizeHandle",
+                onMouseDown: de
+              }), (0, Jk.jsxs)("div", {
+                className: "DocsContentWrapper",
+                children: [Fk && oe > 0 && (0, Jk.jsxs)("div", {
+                  className: "DocsMatchNav",
+                  children: [(0, Jk.jsxs)("span", {
+                    className: "DocsMatchNavLabel",
+                    children: [hk + 1, " / ", oe]
+                  }), (0, Jk.jsx)("button", {
+                    className: "DocsMatchNavButton",
+                    onClick: () => {
+                      we(-1)
+                    },
+                    children: "\u25b2"
+                  }), (0, Jk.jsx)("button", {
+                    className: "DocsMatchNavButton",
+                    onClick: () => {
+                      we(1)
+                    },
+                    children: "\u25bc"
+                  })]
+                }), (0, Jk.jsx)("div", {
+                  className: "DocsContent",
+                  ref: jk,
+                  dangerouslySetInnerHTML: {
+                    __html: Se
+                  }
+                })]
+              })]
+            })]
+          })
+        })
+      }))
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const kk in modules) Object.freeze(modules[kk]);

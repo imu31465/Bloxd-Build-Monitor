@@ -1,174 +1,289 @@
 export const id = 208;
 export const ids = [208];
 export const modules = {
-  55026: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      compilePagePack: () => gZ,
-      prefetchCompiler: () => rZ,
-      reconcileHint: () => NZ
+  11183: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      e: () => ak,
+      h: () => qk,
+      k: () => nk,
+      n: () => pk
     });
-    var aZ = QZ(10843),
-      sZ = QZ(10893),
-      GZ = QZ(10859),
-      pZ = QZ(10875),
-      yZ = QZ(10884);
+    var Xk = Ck(6484);
+    const Sk = 8,
+      Tk = 3,
+      wk = 1,
+      ik = 2,
+      Gk = 4,
+      Vk = 8,
+      Yk = 16,
+      dk = 32,
+      uk = 64,
+      Kk = 128,
+      Qk = 256,
+      Jk = 512,
+      Pk = 1024,
+      xk = 2048,
+      ck = 4096,
+      Ak = 16384,
+      yk = 32768,
+      Uk = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", Xk.n, Xk.k];
 
-    function rZ() {
-      (0, aZ.loadPageShaderPackCompiler)()
+    function Rk(kk) {
+      if (!kk) return 0;
+      const ek = Uk.indexOf(kk);
+      if (ek <= 0) throw new Error(`"${kk}" is not a shader pack hook function`);
+      return ek
     }
-    async function NZ() {
-      const ZZ = await (0, aZ.loadPageShaderPackCompiler)();
-      await (ZZ ? (0, sZ.reconcileStoredShaderPackHint)(ZZ) : (0, sZ.forgetShaderPackActiveHint)())
+
+    function lk(kk) {
+      if (0 === kk) return null;
+      const ek = Uk[kk];
+      if (void 0 === ek) throw new Error(`${kk} is not a shader pack hook function id`);
+      return ek
     }
-    async function gZ(ZZ) {
-      var fZ;
-      const QZ = await (0, aZ.loadPageShaderPackCompiler)();
-      if (!QZ) return {
-        status: "none"
-      };
-      const rZ = await (0, yZ.withCurrentPreset)(ZZ, QZ);
-      let NZ = null;
-      const gZ = () => NZ ??= QZ.bY((0, sZ.storedShaderPackFiles)(rZ), (0, GZ.shaderPackTextures)()),
-        IZ = await (0, pZ.e)(rZ, QZ, gZ),
-        CZ = (0, sZ.storedPackOutcome)(IZ, QZ);
-      if ("none" === CZ.kind || void 0 !== (null === (fZ = ZZ.validation) || void 0 === fZ ? void 0 : fZ.failedInGame)) return {
-        status: "none"
-      };
-      const KZ = gZ();
-      if ("blocked" === CZ.kind) return {
-        status: "blocked",
-        messageKey: CZ.messageKey,
-        variants: 0 === KZ.errors.length ? KZ.variants : null
-      };
-      if (KZ.errors.length > 0) return console.error("Shader pack failed to compile after passing validation", KZ.errors), {
-        status: "none"
-      };
-      const {
-        name: vZ,
-        keepCircleShadows: uZ
-      } = IZ.manifest, qZ = (0, yZ.shippedPresetOf)(IZ);
+
+    function pk(kk) {
+      const ek = Xk.c.length;
       return {
-        status: "active",
-        pack: {
-          name: vZ,
-          variants: KZ.variants,
-          keepCircleShadows: !0 === uZ,
-          ...qZ && {
-            preset: qZ,
-            presetCopy: IZ
-          }
-        }
+        strict: kk >= ek,
+        program: Xk.c[kk % ek]
       }
+    }
+
+    function nk(kk) {
+      return Number(kk.strict) * Xk.c.length + Xk.c.indexOf(kk.program)
+    }
+
+    function fk(kk) {
+      return "" === kk ? [] : kk.split(" ")
+    }
+
+    function Zk(kk) {
+      if (null === kk) return 0;
+      if (kk === Xk.n) return Qk;
+      if (kk === Xk.k) return Jk;
+      throw new Error(`"${kk}" is not what bloxdSky calls`)
+    }
+
+    function ak(kk) {
+      const ek = {
+        variantFlags: new Uint16Array(Sk),
+        hooks: new Uint8Array(Sk * Tk),
+        moduleCodes: Array(Sk).fill(""),
+        reads: Array(2 * Sk).fill("")
+      };
+      for (const Ck of kk) {
+        const kk = nk(Ck.key),
+          Xk = (kk, ek) => null === Ck.hooks.surface || Ck.reads.fragment.includes(kk) ? 0 : ek;
+        ek.variantFlags[kk] = (Ck.sceneDepth ? wk : 0) | (Ck.movesVertices ? ik : 0) | (Ck.sunShadow ? Gk : 0) | (Ck.airShadow ? Vk : 0) | (Ck.discards ? Yk : 0) | Xk("localPosition", dk) | Xk("enchantSpeed", uk) | Xk("enchantTier", Kk) | Zk(Ck.sky) | (Ck.noise ? Pk : 0) | (Ck.stars ? xk : 0) | (Ck.fogsLast ? ck : 0) | (Ck.texel ? Ak : 0) | (Ck.skyCells ? yk : 0), ek.hooks[kk * Tk] = Rk(Ck.hooks.vertex), ek.hooks[kk * Tk + 1] = Rk(Ck.hooks.surface), ek.hooks[kk * Tk + 2] = Rk(Ck.hooks.light), ek.moduleCodes[kk] = Ck.moduleCode, ek.reads[2 * kk] = Ck.reads.vertex.join(" "), ek.reads[2 * kk + 1] = Ck.reads.fragment.join(" ")
+      }
+      if (kk.some((kk => void 0 !== kk.retryModuleCode))) {
+        const Ck = Array(Sk).fill("");
+        for (const ek of kk) Ck[nk(ek.key)] = ek.retryModuleCode ?? "";
+        ek.moduleCodes.push(...Ck)
+      }
+      return ek
+    }
+
+    function qk(kk) {
+      const {
+        hooks: ek,
+        moduleCodes: Ck,
+        reads: dk
+      } = kk;
+      return Array.from(kk.variantFlags, ((kk, uk) => {
+        const Kk = uk * Tk,
+          Uk = Ck[Sk + uk];
+        return {
+          key: pk(uk),
+          hooks: {
+            vertex: lk(ek[Kk]),
+            surface: lk(ek[Kk + 1]),
+            light: lk(ek[Kk + 2])
+          },
+          moduleCode: Ck[uk],
+          sceneDepth: 0 !== (kk & wk),
+          sunShadow: 0 !== (kk & Gk),
+          airShadow: 0 !== (kk & Vk),
+          movesVertices: 0 !== (kk & ik),
+          discards: 0 !== (kk & Yk),
+          sky: 0 !== (kk & Qk) ? Xk.n : 0 !== (kk & Jk) ? Xk.k : null,
+          noise: 0 !== (kk & Pk),
+          stars: 0 !== (kk & xk),
+          fogsLast: 0 !== (kk & ck),
+          texel: 0 !== (kk & Ak),
+          skyCells: 0 !== (kk & yk),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(Ck[uk]),
+          reads: {
+            vertex: fk(dk[2 * uk]),
+            fragment: fk(dk[2 * uk + 1])
+          },
+          ...Uk ? {
+            retryModuleCode: Uk
+          } : {}
+        }
+      }))
     }
   },
-  10875: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => gZ,
-      e: () => KZ,
-      i: () => IZ
+  42647: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      B: () => Gk,
+      E: () => wk,
+      H: () => Ak,
+      I: () => Pk,
+      J: () => xk,
+      L: () => ck,
+      c: () => Sk,
+      d: () => Xk,
+      e: () => Jk,
+      h: () => Kk,
+      l: () => yk,
+      m: () => Yk,
+      o: () => dk,
+      s: () => Tk,
+      u: () => Vk,
+      x: () => ik
     });
-    var aZ = QZ(6268),
-      sZ = QZ(10884),
-      GZ = QZ(10893),
-      pZ = QZ(10859),
-      yZ = QZ(781);
-    const rZ = 100,
-      NZ = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+    const Xk = 3,
+      Sk = 0,
+      Tk = 1,
+      wk = 2,
+      ik = {
+        uniform: 3,
+        Hu: 4,
+        special: 5,
+        volume: 6,
+        sampler: 7,
+        entities: 8,
+        entityGrids: 9
+      },
+      Gk = 10,
+      Vk = {
+        uniform: 11,
+        cube: 12,
+        sampler: 13,
+        lookup: 22,
+        lookupSampler: 23
+      },
+      Yk = {
+        texture: 14,
+        sampler: 15
+      },
+      dk = 256,
+      uk = "BloxdPackInputs",
+      Kk = "bloxdPackInputs",
+      Qk = [{
+        name: "seconds",
+        type: "f32",
+        offset: 0
+      }, {
+        name: "lit",
+        type: "u32",
+        offset: 4
+      }, {
+        name: "renderOffset",
+        type: "vec3i",
+        offset: 16
+      }, {
+        name: "sunDirection",
+        type: "vec3f",
+        offset: 32
+      }, {
+        name: "eyePosition",
+        type: "vec3f",
+        offset: 48
+      }, {
+        name: "shadowDirection",
+        type: "vec3f",
+        offset: 64
+      }],
+      Jk = 80;
 
-    function gZ(ZZ) {
-      var fZ;
-      const QZ = null !== (fZ = ZZ.warnings) && void 0 !== fZ ? fZ : [],
-        aZ = ZZ.errors.length > 0 && 0 === ZZ.moreErrors && ZZ.errors.every((ZZ => null !== ZZ.file && NZ.some((fZ => ZZ.message.includes(fZ))) && QZ.some((fZ => fZ.file === ZZ.file && fZ.line === ZZ.line))));
-      return aZ ? {
-        forWarnings: aZ,
-        errors: QZ,
-        warnings: []
-      } : {
-        forWarnings: aZ,
-        errors: ZZ.errors,
-        warnings: QZ
-      }
-    }
-
-    function IZ(ZZ, fZ, QZ) {
-      let aZ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, yZ.B)();
-      return CZ(ZZ, ZZ.bY(fZ, (0, pZ.shaderPackTextures)()), QZ, aZ)
-    }
-    async function CZ(ZZ, fZ, QZ, sZ) {
-      if (fZ.errors.length > 0) return vZ(ZZ, fZ.errors, fZ);
-      const GZ = await
-      function(ZZ) {
-        return (0, yZ.b)(ZZ, "validate the shader pack")
-      }(sZ);
-      if (!GZ) return null;
-      if (void 0 !== QZ && (0, aZ.p)(QZ)) return vZ(ZZ, [], fZ);
-      const pZ = await async function(ZZ) {
-        try {
-          return await ZZ.requestDevice()
-        } catch (fZ) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", fZ), null
-        }
-      }(GZ);
-      if (!pZ) return null;
-      let rZ = !1;
-      pZ.lost.then((() => {
-        rZ = !0
-      }));
-      try {
-        const QZ = await Promise.all(fZ.validationModules.map((fZ => async function(ZZ, fZ, QZ) {
-          fZ.pushErrorScope("validation");
-          const aZ = fZ.createShaderModule({
-              code: QZ.code
-            }),
-            sZ = fZ.popErrorScope(),
-            {
-              messages: GZ
-            } = await aZ.getCompilationInfo(),
-            pZ = GZ.filter((ZZ => "error" === ZZ.type)).map((fZ => ZZ.mapValidationMessage(QZ, fZ))),
-            yZ = await sZ;
-          yZ && 0 === pZ.length && pZ.push({
-            file: null,
-            line: 0,
-            message: yZ.message,
-            variants: [QZ.key]
-          });
-          return pZ
-        }(ZZ, pZ, fZ))));
-        return rZ ? null : vZ(ZZ, ZZ.EY(QZ.flat()), fZ)
-      } catch (NZ) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", NZ), null
-      } finally {
-        pZ.destroy()
-      }
-    }
-    async function KZ(ZZ, fZ) {
-      var QZ, aZ;
-      let rZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => fZ.bY((0, GZ.storedShaderPackFiles)(ZZ), (0, pZ.shaderPackTextures)());
-      if (!(0, GZ.shaderPackNeedsCheck)(ZZ, fZ) || (0, GZ.isOtherApiVersion)(ZZ) || null !== (QZ = ZZ.validation) && void 0 !== QZ && QZ.failedInGame) return ZZ;
-      const NZ = await CZ(fZ, rZ(), (0, sZ.shippedPresetOf)(ZZ), (0, yZ.B)());
-      if (!NZ) return ZZ;
-      const gZ = !1 === (null === (aZ = ZZ.validation) || void 0 === aZ ? void 0 : aZ.ok) && !ZZ.validation.fromRecheck,
-        IZ = {
-          ...ZZ,
-          validation: gZ ? NZ : {
-            ...NZ,
-            fromRecheck: !0
-          }
-        };
-      return await (0, GZ.replaceShaderPack)(ZZ, IZ, fZ) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), IZ
+    function Pk() {
+      const kk = Qk.map((kk => {
+          let {
+            name: ek,
+            type: Ck
+          } = kk;
+          return `    ${ek}: ${Ck},\n`
+        })).join(""),
+        ek = `@group(${Xk})`,
+        Ck = Yk;
+      return `struct ${uk} {\n${kk}}\n${ek} @binding(${Sk}) var<uniform> ${Kk}: ${uk};\n${ek} @binding(${Ck.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${ek} @binding(${Ck.sampler}) var bloxdNoiseSampler: sampler;\n`
     }
 
-    function vZ(ZZ, fZ, QZ) {
-      return {
-        headerVersion: (0, GZ.pageShaderPackValidationVersion)(ZZ),
-        ok: 0 === fZ.length,
-        errors: fZ.slice(0, rZ),
-        moreErrors: Math.max(0, fZ.length - rZ),
-        offInStrict: QZ.offInStrict,
-        warnings: QZ.warnings
+    function xk() {
+      const kk = new Uint8Array(dk * dk * 4);
+      for (let ek = 0; ek < kk.length; ek++) {
+        let Ck = ek ^ ek >>> 16;
+        Ck = Math.imul(Ck, 2146121005), Ck ^= Ck >>> 15, Ck = Math.imul(Ck, 2221713035), kk[ek] = (Ck ^ Ck >>> 16) >>> 24
       }
+      return kk
     }
+
+    function ck(kk, ek) {
+      const Ck = new DataView(kk, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, Jk),
+        [Xk, Sk, Tk, wk, ik, Gk] = Qk;
+      Ck.setFloat32(Xk.offset, ek.seconds, !0), Ck.setUint32(Sk.offset, ek.lit ? 1 : 0, !0);
+      for (let Vk = 0; Vk < 3; Vk++) Ck.setInt32(Tk.offset + 4 * Vk, ek.renderOffset[Vk], !0), Ck.setFloat32(wk.offset + 4 * Vk, ek.sunDirection[Vk], !0), Ck.setFloat32(ik.offset + 4 * Vk, ek.eyePosition[Vk], !0), Ck.setFloat32(Gk.offset + 4 * Vk, ek.shadowDirection[Vk], !0)
+    }
+
+    function Ak(kk) {
+      const ek = new Uint32Array(Math.max(1, kk.length));
+      return kk.forEach(((kk, Ck) => {
+        let {
+          id: Xk,
+          rotation: Sk
+        } = kk;
+        ek[Ck] = 65535 & Xk | (3 & Sk) << 16
+      })), ek
+    }
+    const yk = {
+      off: 0,
+      strict: 1,
+      allow: 2
+    }
+  },
+  55265: (kk, ek, Ck) => {
+    Ck.r(ek), Ck.d(ek, {
+      SHADER_PACK_BUILT_IN_PRESETS: () => Sk.c,
+      SHADER_PACK_INPUTS_BINDING: () => wk.c,
+      SHADER_PACK_INPUTS_GROUP: () => wk.d,
+      SHADER_PACK_INPUTS_SIZE: () => wk.e,
+      SHADER_PACK_INPUTS_VAR: () => wk.h,
+      SHADER_PACK_MODES: () => wk.l,
+      SHADER_PACK_NOISE_BINDINGS: () => wk.m,
+      SHADER_PACK_NOISE_SIZE: () => wk.o,
+      SHADER_PACK_PROGRAMS: () => Xk.c,
+      SHADER_PACK_SCENE_DEPTH_BINDING: () => wk.s,
+      SHADER_PACK_SKY_BINDINGS: () => wk.u,
+      SHADER_PACK_SUN_SHADOW_BINDINGS: () => wk.x,
+      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => wk.B,
+      SHADER_PACK_TEXTURES_BINDING: () => wk.E,
+      SKY_ACCESSOR: () => Xk.g,
+      SKY_DEFAULT_ACCESSOR: () => Xk.k,
+      SKY_HOOK: () => Xk.n,
+      builtInPresetId: () => Sk.d,
+      builtInPresetLevers: () => Sk.f,
+      builtInPresetRunsIn: () => Sk.g,
+      encodeTextureLayers: () => wk.H,
+      flattenVariants: () => Tk.e,
+      hasPlantlessTwin: () => Sk.k,
+      isBuiltInPreset: () => Sk.n,
+      isVariantOff: () => Xk.o,
+      packRunsIn: () => Xk.r,
+      pagePackRunsIn: () => Sk.q,
+      shaderPackInputsWgsl: () => wk.I,
+      shaderPackNoiseTexels: () => wk.J,
+      shaderPackVariantKeys: () => Xk.v,
+      variantKeyId: () => Xk.y,
+      writeShaderPackInputs: () => wk.L
+    });
+    var Xk = Ck(6484),
+      Sk = Ck(6481),
+      Tk = Ck(11183),
+      wk = Ck(42647)
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const kk in modules) Object.freeze(modules[kk]);

@@ -3173,11 +3173,16 @@ a {
   --boxBackground: #ffb914;
   --boxRimColour: #ffce5b;
   --boxStripColour: #b3820e;
-  --buttonTextColour: #191202;
-  --buttonTextBorderColour: transparent
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66
 }
 
 .GoldButton.NewButton:focus-visible {
+  outline-color: #191202
+}
+
+.GoldButton.NewButton:focus-visible.DisabledNewButton,
+.GoldButton.NewButton:focus-visible.GemSalientB {
   outline-color: var(--buttonTextColour)
 }
 
@@ -3185,48 +3190,48 @@ a {
   --boxBackground: #3c4b68;
   --boxRimColour: #394980;
   --boxStripColour: #1d2540;
-  --buttonTextColour: #ecedf0;
-  --buttonTextBorderColour: transparent
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66
 }
 
 .BlueButton {
   --boxBackground: #2566be;
   --boxRimColour: #2e80ee;
   --boxStripColour: #205aa7;
-  --buttonTextColour: #eaf2fd;
-  --buttonTextBorderColour: transparent
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66
 }
 
 .HyperButton {
   --boxBackground: #5899f1;
   --boxRimColour: #82b3f5;
   --boxStripColour: #312998;
-  --buttonTextColour: #050d18;
-  --buttonTextBorderColour: transparent
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66
 }
 
 .PurpleButton {
   --boxBackground: #9b39d5;
   --boxRimColour: #a54dd9;
   --boxStripColour: #6d2895;
-  --buttonTextColour: #f5ebfb;
-  --buttonTextBorderColour: transparent
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66
 }
 
 .GreenButton {
   --boxBackground: #1dd06d;
   --boxRimColour: #4ad98a;
   --boxStripColour: #14924c;
-  --buttonTextColour: #03150b;
-  --buttonTextBorderColour: transparent
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66
 }
 
 .RedButton {
   --boxBackground: #e94646;
   --boxRimColour: #ee6f6f;
   --boxStripColour: #d02c2c;
-  --buttonTextColour: #170505;
-  --buttonTextBorderColour: transparent
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66
 }
 
 .RedButton.QuietRedButton {
@@ -3234,7 +3239,8 @@ a {
   --boxBackground: transparent;
   --boxEdgeColour: #d2d2d2;
   --boxRimColour: transparent;
-  --buttonTextColour: #d2d2d2
+  --buttonTextColour: #d2d2d2;
+  --buttonTextBorderColour: transparent
 }
 
 @media(hover:hover) {
@@ -3242,7 +3248,8 @@ a {
     --boxBackground: #e94646;
     --boxRimColour: #ee6f6f;
     --boxStripColour: #d02c2c;
-    --buttonTextColour: #170505;
+    --buttonTextColour: #fff;
+    --buttonTextBorderColour: #2e3a66;
     --buttonRelief: 1;
     --boxEdgeColour: #101010
   }
@@ -3252,7 +3259,8 @@ a {
   --boxBackground: #e94646;
   --boxRimColour: #ee6f6f;
   --boxStripColour: #d02c2c;
-  --buttonTextColour: #170505;
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66;
   --buttonRelief: 1;
   --boxEdgeColour: #101010
 }
@@ -3261,7 +3269,8 @@ a {
   --boxBackground: #e94646;
   --boxRimColour: #ee6f6f;
   --boxStripColour: #d02c2c;
-  --buttonTextColour: #170505;
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66;
   --buttonRelief: 1;
   --boxEdgeColour: #101010
 }
@@ -3270,7 +3279,8 @@ a {
   --boxBackground: #e94646;
   --boxRimColour: #ee6f6f;
   --boxStripColour: #d02c2c;
-  --buttonTextColour: #170505;
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66;
   --buttonRelief: 1;
   --boxEdgeColour: #101010;
   transition: none
@@ -4527,6 +4537,11 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   }
 }
 
+.TopRightIconsContainer .TopRightIcons.UnderInventory {
+  opacity: 0;
+  visibility: hidden
+}
+
 .TopRightIconsContainer .TopRightIcons.TouchInGame {
   --row-icon-box: max(28px, max(44px, 3rem) * var(--hud-menu-scale, 1));
   font-size: calc(var(--row-icon-box)*.66);
@@ -4573,10 +4588,11 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   align-items: flex-end;
   display: flex;
   flex-direction: column;
+  max-width: none;
   pointer-events: none;
   position: absolute;
   right: calc(max(5rem, max(28px, max(44px, 3rem) * var(--hud-menu-scale, 1))) + .75rem);
-  top: calc(var(--InGameHeaderRowsHeight, 2.5rem) + .5rem);
+  top: calc(var(--InGameHeaderRowsHeight, 2.5rem) + .5rem + var(--inventory-ad-height, 0px));
   width: calc(100vw - 1rem - calc(max(5rem, max(28px, max(44px, 3rem) * var(--hud-menu-scale, 1))) + .75rem) - var(--hud-safe-left, var(--notchLeft)) - var(--hud-safe-right, var(--notchRight)))
 }
 
@@ -4584,15 +4600,15 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   margin-bottom: .5rem
 }
 
-.TopRightElements:has(.TopRightIcons.Column) .TopRightAlerts>.NotificationToasts {
+.TopRightElements:has(.TopRightIcons.Column) .TopRightAlerts>.NotificationToasts-inGame {
   margin-top: 0
 }
 
-.TopRightElements:has(.TopRightIcons.Column) .TopRightAlerts>.NotificationToasts .NotificationToast {
+.TopRightElements:has(.TopRightIcons.Column) .TopRightAlerts>.NotificationToasts-inGame .NotificationToast {
   max-width: calc(100vw - 1rem - calc(max(5rem, max(28px, max(44px, 3rem) * var(--hud-menu-scale, 1))) + .75rem) - var(--hud-safe-left, var(--notchLeft)) - var(--hud-safe-right, var(--notchRight)))
 }
 
-.TopRightElements:has(.TopRightIcons.Column) .TopRightAlerts>.NotificationToasts .NotificationToast:not(.NotificationToastMessage) {
+.TopRightElements:has(.TopRightIcons.Column) .TopRightAlerts>.NotificationToasts-inGame .NotificationToast:not(.NotificationToastMessage) {
   min-width: min(300px + 1.5rem + 2px, calc(100vw - 1rem - calc(max(5rem, max(28px, max(44px, 3rem) * var(--hud-menu-scale, 1))) + .75rem) - var(--hud-safe-left, var(--notchLeft)) - var(--hud-safe-right, var(--notchRight))))
 }
 
@@ -9440,6 +9456,10 @@ html[data-app-covered] .WholeAppWrapper .DailyDropBubble .DailyDropBubbleBlock {
   font-size: 1.6rem
 }
 
+.StoreWallet .StoreWalletShort {
+  display: none
+}
+
 .StoreWallet .StoreWalletPlusContainer {
   align-items: center;
   background-color: #c26e92;
@@ -9452,23 +9472,6 @@ html[data-app-covered] .WholeAppWrapper .DailyDropBubble .DailyDropBubbleBlock {
 .StoreWallet .StoreWalletPlusContainer .StoreWalletPlus {
   color: #fff;
   font-size: 1.2rem
-}
-
-.BlueButton.JoinDiscordWorldButton {
-  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66
-}
-
-.BlueButton.JoinDiscordWorldButton .svg-inline--fa,
-.BlueButton.JoinDiscordWorldButton.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.BlueButton.JoinDiscordWorldButton .svg-inline--fa path:only-of-type,
-.BlueButton.JoinDiscordWorldButton.svg-inline--fa path:only-of-type {
-  stroke: #2e3a66;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
 }
 
 .BlueButton.JoinDiscordWorldButton {
@@ -11014,6 +11017,12 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
   flex-shrink: 0;
   font-size: 1.6rem;
   margin-left: auto
+}
+
+.PremiumCurrencyPurchase .PremiumCurrencyPurchaseLeftOver {
+  color: #d2d2d2;
+  font-size: max(1.4rem, 11px);
+  text-align: left
 }
 
 .PremiumCurrencyPurchase .PremiumCurrencyPurchaseNotice {
@@ -12754,7 +12763,8 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   object-fit: contain
 }
 
-.PremiumCurrencyBundle .PremiumCurrencyBundlePile .PremiumCurrencyBundleBonus {
+.PremiumCurrencyBundle .PremiumCurrencyBundlePile .PremiumCurrencyBundleBonus,
+.PremiumCurrencyBundle .PremiumCurrencyBundlePile .PremiumCurrencyBundleDiscount {
   background-color: #1dd06d;
   bottom: 0;
   color: #171d33;
@@ -12763,6 +12773,10 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   padding: .1rem .6rem;
   position: absolute;
   text-shadow: none
+}
+
+.PremiumCurrencyBundle .PremiumCurrencyBundlePile .PremiumCurrencyBundleDiscount {
+  transform: translateY(-125%)
 }
 
 .PremiumCurrencyBundle .PremiumCurrencyBundlePile .PremiumCurrencyBundleHeldBonus {
@@ -13694,11 +13708,17 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   display: flex;
   flex-direction: column;
   font-size: max(1.4rem, 13px);
-  gap: .6rem
+  gap: .6rem;
+  text-align: left
 }
 
 .SubscriptionManage .SubscriptionManageStatus {
   color: #fff
+}
+
+.SubscriptionManage .SubscriptionManageNote {
+  color: #d2d2d2;
+  font-size: max(1.1rem, 12px)
 }
 
 .SubscriptionManage .SubscriptionManageWarning {
@@ -14735,6 +14755,13 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   font-size: 1.1rem;
   height: 2.2rem;
   width: 2.2rem
+}
+
+.DragCover {
+  cursor: grabbing;
+  inset: 0;
+  position: fixed;
+  z-index: 5
 }
 
 .StoreRecipientStrip .StoreRecipientMeMenu {
@@ -15791,6 +15818,17 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   }
 }
 
+.AppUpdateHomeLine {
+  box-sizing: border-box;
+  color: #d2d2d2;
+  font-size: max(1.2rem, 11px);
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+  padding: .4rem .5rem;
+  text-align: center;
+  width: 100%
+}
+
 .SocialBarContainer {
   --collapsed-width: 5rem;
   --docked-width: 19rem;
@@ -15985,6 +16023,17 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 .SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner .SocialBarPeople::-webkit-scrollbar-thumb {
   background-color: #3c4b68;
   border-radius: 0
+}
+
+@media(pointer:coarse) {
+  .SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner .SocialBarPeople {
+    min-height: 12.1rem
+  }
+}
+
+.SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner:has(.AppUpdateHomeLine) .SocialBarPeople {
+  container: socialBarPeople/size;
+  min-height: 8.3rem
 }
 
 .SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner .SocialBarSection {
@@ -16247,6 +16296,14 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   font-size: 1rem
 }
 
+@container socialBarPeople (max-height: 12.1rem) {
+
+  .SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner .SocialBarFriends.SocialBarFriendsEmpty .SocialBarFriendsEmptyMessage .SocialBarFriendsEmptyText,
+  .SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner .SocialBarFriends.SocialBarFriendsEmpty .SocialBarFriendsPlaceholderRow+.SocialBarFriendsPlaceholderRow {
+    display: none
+  }
+}
+
 .SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner .SocialBarFooter {
   box-sizing: border-box;
   flex: 0 0 auto;
@@ -16394,6 +16451,11 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   }
 }
 
+.SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner .SocialBarFooter .AppUpdateHomeLine {
+  font-size: max(1rem, 11px);
+  padding-top: 0
+}
+
 .SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner .SocialBarFooter .HomeLinkButtons {
   padding: 0 .5rem
 }
@@ -16431,19 +16493,6 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   display: flex;
   height: 3.24rem;
   justify-content: center
-}
-
-@media(pointer:coarse) {
-  .OwnProfilePreview .OwnProfilePreviewEditSlot {
-    height: max(3.24rem, 44px);
-    position: relative
-  }
-
-  .OwnProfilePreview .OwnProfilePreviewEditSlot:before {
-    content: "";
-    inset: 0 0 0 min(0px, 100% - 44px);
-    position: absolute
-  }
 }
 
 .OwnProfilePreview .OwnProfilePreviewEdit {
@@ -16497,6 +16546,8 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   box-sizing: content-box;
   box-sizing: border-box;
   color: inherit;
+  color: #adadad;
+  cursor: pointer;
   display: flex;
   flex: none;
   font: inherit;
@@ -16509,23 +16560,8 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   text-align: inherit;
   text-shadow: inherit;
   text-transform: inherit;
+  transition: color .2s, background-color .2s;
   width: calc(max(1.6rem, 24px) + .55rem)
-}
-
-@media(pointer:coarse) {
-  .OwnProfilePreview .OwnProfilePreviewSettingsButton {
-    box-sizing: border-box;
-    justify-content: center;
-    min-height: 44px;
-    min-width: 44px;
-    padding-right: 0
-  }
-}
-
-.OwnProfilePreview .OwnProfilePreviewSettingsButton {
-  color: #adadad;
-  cursor: pointer;
-  transition: color .2s, background-color .2s
 }
 
 @media(hover:hover) {
@@ -16765,6 +16801,484 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   pointer-events: none
 }
 
+@media(pointer:coarse) {
+  .OwnProfilePreview {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(44px, 26%, 4.4rem);
+    padding: 0 1px 1px
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewTop {
+    display: contents
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCardWithEdit {
+    align-items: flex-start;
+    grid-area: 1/1/2/-1;
+    isolation: isolate;
+    margin-inline: -1px;
+    position: relative
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard:before {
+    content: "";
+    inset: 0;
+    position: absolute;
+    z-index: -1
+  }
+}
+
+@media(pointer:coarse)and (hover:hover) {
+  .OwnProfilePreview .OwnProfilePreviewCard:hover {
+    background-color: transparent
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard:hover:before {
+    background-color: rgba(57, 73, 128, .6)
+  }
+}
+
+@media(pointer:coarse) {
+  .OwnProfilePreview .OwnProfilePreviewCard.pad-focused {
+    background-color: transparent
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard.pad-focused:before {
+    background-color: rgba(57, 73, 128, .6)
+  }
+}
+
+@media(pointer:coarse)and (hover:none) {
+  .OwnProfilePreview .OwnProfilePreviewCard:active {
+    background-color: transparent
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard:active:before {
+    background-color: rgba(57, 73, 128, .6)
+  }
+}
+
+@media(pointer:coarse) {
+  .OwnProfilePreview .OwnProfilePreviewCard[data-pressing] {
+    background-color: transparent;
+    transition: none
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard[data-pressing]:before {
+    background-color: #3c4b68
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard:focus-visible {
+    outline: none
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard:focus-visible:after {
+    content: "";
+    inset: 0;
+    outline: 1px auto;
+    outline: 1px auto -webkit-focus-ring-color;
+    pointer-events: none;
+    position: absolute;
+    z-index: 1
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview {
+    align-items: center;
+    height: max(3.6rem, 41px);
+    padding-block: 0;
+    padding-inline: .45rem 0;
+    position: static
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .ProfilePreviewBackground {
+    bottom: auto;
+    height: max(3.6rem, 41px)
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .ProfilePicture {
+    font-size: 1.9rem
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .ProfilePreviewLeft {
+    margin-inline-end: -.2rem
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .ProfilePreviewRight {
+    flex: 0 1 auto;
+    justify-content: center;
+    min-width: 0;
+    padding: 0;
+    padding-inline-start: calc(.3rem + 2px)
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .ProfilePreviewName {
+    font-size: max(max(8px, .75rem), .95rem);
+    line-height: 1.12;
+    overflow: visible
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameWithTags {
+    display: flex;
+    gap: 0;
+    -webkit-mask-image: none;
+    mask-image: none;
+    max-width: 100%;
+    width: auto
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityName {
+    flex: 0 1 auto;
+    min-width: 0;
+    overflow: visible;
+    overflow-wrap: anywhere;
+    text-overflow: clip;
+    white-space: normal
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag {
+    align-items: center;
+    display: flex;
+    font-size: 1em;
+    justify-content: center;
+    margin-inline-end: .12em;
+    overflow: hidden;
+    transform: translateY(-.05em);
+    width: .76em
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag img,
+  .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag svg {
+    display: block;
+    height: .74em;
+    margin: 0;
+    max-width: 100%;
+    width: auto
+  }
+
+  @supports(width:1cqw) {
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .ProfilePreviewName {
+      container-type: normal;
+      --oneLine: calc((var(--nameRoom)*0.99 - 3px)/(var(--nameEm, 1) + var(--badges, 0)*0.88 - 0.12));
+      --twoLines: min(1.1rem, 1.74 * var(--nameRoom)/var(--nameEm, 1), (max(8px, 0.75rem) - 0.99 * var(--nameRoom)/var(--nameEm, 1)) * 999);
+      font-size: clamp(max(8px, .75rem), max(var(--oneLine), var(--twoLines)), 1.35rem)
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityName,
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag {
+      --room: calc(var(--nameRoom)*0.998*99 - 297px - 1em*var(--nameEm, 1)*99 - 0.88em*var(--nth, 99)*99 + 11.88em)
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag {
+      margin-inline-end: clamp(0px, var(--room), .12em);
+      width: clamp(0px, var(--room), .76em)
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag:first-child {
+      --nth: 1
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag:nth-child(2) {
+      --nth: 2
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag:nth-child(3) {
+      --nth: 3
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag:nth-child(4) {
+      --nth: 4
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag:nth-child(5) {
+      --nth: 5
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag:nth-child(6) {
+      --nth: 6
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag:nth-child(7) {
+      --nth: 7
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityNameTag:nth-child(8) {
+      --nth: 8
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityName {
+      max-width: max(.5em*var(--nameEm, 1) + 1.05em, (.99*var(--nameRoom)/var(--nameEm, 1) - max(8px, .75rem))*9999);
+      word-break: break-all
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .TextFromServerEntityName:not(:first-child) {
+      --nth: 1;
+      margin-inline-start: clamp(0px, var(--room), 3px - .12em)
+    }
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .OwnProfilePreviewLoginWarning {
+    margin-inline: 1px calc(-1.6px - max(1.05rem, 9px) - .4rem)
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .OwnProfilePreviewLoginWarning .OwnProfilePreviewLoginWarningIcon {
+    box-sizing: border-box;
+    font-size: 1.05rem;
+    padding: 0;
+    padding-inline-start: calc(.45rem - 1px);
+    width: calc(3.3rem - 1px)
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewCard .OwnProfilePreviewLoginWarning .OwnProfilePreviewLoginWarningText {
+    font-size: .95rem;
+    padding-block: .35rem;
+    padding-inline: calc(.48rem + 2px) 3px
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewEditColumn {
+    --gearReach: clamp(0px, 44px - 3px - clamp(32px, 4rem, 44px), 4px);
+    align-items: center;
+    box-sizing: border-box;
+    flex-direction: row;
+    font-size: max(1.05rem, 9px);
+    height: calc(max(3.6rem, 41px) - var(--gearReach));
+    padding-block: var(--gearReach) 0;
+    padding-inline: .4rem 0;
+    position: relative;
+    width: calc(max(1.05rem, 9px) + .4rem + 2.6px);
+    z-index: 1
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewEditColumn[data-pressing] {
+    background-color: transparent;
+    transition: none
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewEditColumn:before {
+    content: "";
+    inset-block: min(0px, 100% - 44px) 0;
+    inset-inline: min(0px, 100% - 33px) calc(-.5rem - var(--boxEdgeWidth));
+    position: absolute
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewEditSlot {
+    height: auto
+  }
+
+  .OwnProfilePreview.OwnProfilePreviewNoPen .OwnProfilePreviewLoginWarning {
+    margin-inline-end: 1px
+  }
+
+  @supports(width:1cqw) {
+    .OwnProfilePreview {
+      --nameRoom: calc(100cqw - 4.19rem - 4.6px - max(1.05rem, 9px))
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCardWithEdit {
+      container-type: inline-size
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard {
+      flex: 0 1 auto
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewCard .OwnProfilePreviewLoginWarning {
+      margin-inline: 1px calc(1px - 100cqw);
+      width: calc(100cqw - 2px)
+    }
+
+    .OwnProfilePreview .OwnProfilePreviewEditColumn {
+      flex-basis: calc(max(1.05rem, 9px) + 0.4rem + 2.6px);
+      flex-grow: 1;
+      flex-shrink: 0;
+      max-width: 44px
+    }
+
+    .OwnProfilePreview.OwnProfilePreviewNoPen {
+      --nameRoom: calc(100cqw - 3.79rem - 4.6px)
+    }
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewSettingsButton,
+  .OwnProfilePreview .SocialBarWallet {
+    background-color: rgba(60, 75, 104, .75);
+    border-top: 1px solid hsla(0, 0%, 96%, .2);
+    box-sizing: border-box;
+    color: #fff;
+    grid-row: 2;
+    height: clamp(32px, 4rem, 44px)
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewSettingsButton[data-pressing],
+  .OwnProfilePreview .SocialBarWallet[data-pressing] {
+    background-color: #3c4b68;
+    color: #ffb914;
+    filter: brightness(1.3);
+    transition: none
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewSettingsButton {
+    border-inline-start: 1px solid hsla(0, 0%, 96%, .3);
+    font-size: max(1.15rem, 10px);
+    grid-column: 2;
+    justify-content: center;
+    padding: 0;
+    position: relative;
+    width: auto
+  }
+
+  .OwnProfilePreview .SocialBarWallet {
+    align-items: center;
+    grid-column: 1;
+    padding-block: 0;
+    padding-inline: .45rem 4px
+  }
+
+  .OwnProfilePreview .SocialBarWallet .StoreWallet {
+    gap: clamp(4px, .4rem, 6px);
+    min-width: 0
+  }
+
+  .OwnProfilePreview .SocialBarWallet .StoreWallet .PremiumCurrencyAmountBalance {
+    flex: none;
+    font-size: 1.05rem;
+    gap: .2rem;
+    line-height: 1;
+    padding: 0
+  }
+
+  .OwnProfilePreview .SocialBarWallet .StoreWallet .PremiumCurrencyAmountBalance .CurrencyIcon {
+    height: 1.35rem;
+    width: 1.35rem
+  }
+
+  .OwnProfilePreview .SocialBarWallet .StoreWallet .PremiumCurrencyAmountBalance .CurrencyAmountPending {
+    width: 3.15em
+  }
+
+  .OwnProfilePreview .SocialBarWallet .StoreWallet .PremiumCurrencyAmountBalance .CurrencyAmountPending:after {
+    animation: ownProfilePreviewSkeletonPulse 1.5s ease-in-out infinite alternate;
+    background-color: hsla(0, 0%, 96%, .15);
+    content: "";
+    height: .72em;
+    inset: calc(50% - .36em) 0 auto;
+    transform: none
+  }
+}
+
+@media(pointer:coarse)and (prefers-reduced-motion:reduce) {
+  .OwnProfilePreview .SocialBarWallet .StoreWallet .PremiumCurrencyAmountBalance .CurrencyAmountPending:after {
+    animation: none
+  }
+}
+
+@media(pointer:coarse) {
+  .OwnProfilePreview .SocialBarWallet .StoreWallet .StoreWalletAmount {
+    align-items: center;
+    display: flex
+  }
+
+  .OwnProfilePreview .SocialBarWallet .StoreWallet .StoreWalletExact,
+  .OwnProfilePreview .SocialBarWallet .StoreWallet .StoreWalletShort {
+    transform: translateY(.045em)
+  }
+
+  .OwnProfilePreview .SocialBarWallet .StoreWallet .StoreWalletExact:not(:last-child) {
+    font-size: 0;
+    letter-spacing: 0
+  }
+
+  .OwnProfilePreview .SocialBarWallet .StoreWallet .StoreWalletShort {
+    display: block
+  }
+
+  .OwnProfilePreview .SocialBarWallet .StoreWallet .StoreWalletPlusContainer {
+    flex: none;
+    height: max(1.5rem, 12px);
+    width: max(1.5rem, 12px)
+  }
+
+  .OwnProfilePreview .SocialBarWallet .StoreWallet .StoreWalletPlusContainer .StoreWalletPlus {
+    font-size: 1.1rem
+  }
+
+  @supports(width:1cqw) {
+    .OwnProfilePreview .SocialBarWallet .StoreWallet {
+      container-type: inline-size
+    }
+
+    .OwnProfilePreview .SocialBarWallet .StoreWallet .PremiumCurrencyAmountBalance {
+      --amountRoom: calc(100cqw - 3.05rem - clamp(4px, 0.4rem, 6px));
+      font-size: 1.35rem
+    }
+
+    .OwnProfilePreview .SocialBarWallet .StoreWallet .PremiumCurrencyAmountBalance .CurrencyAmountPending {
+      width: min(3.15em, var(--amountRoom))
+    }
+
+    .OwnProfilePreview .SocialBarWallet .StoreWallet .StoreWalletExact,
+    .OwnProfilePreview .SocialBarWallet .StoreWallet .StoreWalletShort {
+      font-size: min(1.35rem, var(--amountRoom)/var(--amountEm))
+    }
+
+    .OwnProfilePreview .SocialBarWallet .StoreWallet .StoreWalletExact:not(:last-child) {
+      --fits: calc((var(--amountRoom) - 10px*var(--amountEm))*999);
+      font-size: clamp(0px, var(--fits), min(1.35rem, var(--amountRoom)/var(--amountEm)));
+      letter-spacing: clamp(0px, var(--fits), .03rem)
+    }
+
+    .OwnProfilePreview .SocialBarWallet .StoreWallet .StoreWalletShort {
+      --exactMissing: calc((10px*var(--exactEm) - var(--amountRoom))*999);
+      font-size: clamp(0px, var(--exactMissing), min(1.35rem, var(--amountRoom)/var(--amountEm)));
+      letter-spacing: clamp(0px, var(--exactMissing), .03rem)
+    }
+  }
+
+  .OwnProfilePreview .OwnProfilePreviewSettingsButton:before {
+    content: "";
+    inset: calc(-1px - clamp(0px, 44px - 3px - clamp(32px, 4rem, 44px), 4px)) 0 calc(-1px + var(--boxStripDepth)*-1 + var(--boxEdgeWidth)*-1);
+    inset-inline-end: calc(-1px - var(--boxEdgeWidth));
+    position: absolute
+  }
+
+  .OwnProfilePreview.OwnProfilePreviewGuest .OwnProfilePreviewSettingsButton:before {
+    top: -1px
+  }
+
+  .OwnProfilePreview.OwnProfilePreviewGuest .OwnProfilePreviewEditColumn {
+    --gearReach: 0px
+  }
+
+  .OwnProfilePreview.OwnProfilePreviewNoWallet .OwnProfilePreviewSettingsButton {
+    border-inline-start: none;
+    grid-column: 1/-1
+  }
+
+  .OwnProfilePreview.OwnProfilePreviewLoading .OwnProfilePreviewSkeletonRow {
+    box-sizing: border-box;
+    gap: calc(.16rem + 2px);
+    height: max(3.6rem, 41px);
+    padding: 0;
+    padding-inline: .53rem 0
+  }
+
+  .OwnProfilePreview.OwnProfilePreviewLoading .OwnProfilePreviewSkeletonAvatar {
+    flex-basis: auto;
+    height: 2.97rem;
+    margin: 0;
+    width: 3.1rem
+  }
+
+  .OwnProfilePreview.OwnProfilePreviewLoading .OwnProfilePreviewSkeletonName {
+    height: 1.512rem;
+    width: 12rem
+  }
+
+  .OwnProfilePreview.OwnProfilePreviewLoading .OwnProfilePreviewSkeletonEdit {
+    height: max(1.05rem, 9px);
+    width: max(1.05rem, 9px)
+  }
+}
+
 @keyframes ownProfilePreviewSkeletonPulse {
   0% {
     opacity: .45
@@ -16792,7 +17306,7 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   gap: .5rem
 }
 
-.PlayWithFriendsButton .PlayWithFriendsButtonCount {
+.PlayWithFriendsButton:not(.NewButton) .PlayWithFriendsButtonCount {
   color: #d2d2d2
 }
 
@@ -20435,20 +20949,6 @@ html[data-app-covered=skipped] .WholeAppWrapper {
   z-index: 17
 }
 
-.RotateScreenPrompt {
-  font-size: min(10rem, 13vw)
-}
-
-.RotateScreenPrompt .ForceRotateIcon {
-  font-size: min(15rem, 20vw);
-  padding-bottom: min(5rem, 6.5vw)
-}
-
-.ForceRotateIcon {
-  font-size: 15rem;
-  padding-bottom: 5rem
-}
-
 .ForceRotateScrollIcon {
   display: flex;
   filter: invert(100%);
@@ -20471,10 +20971,6 @@ html[data-app-covered=skipped] .WholeAppWrapper {
 
 .ForceRotateScrollScreenText {
   font-size: 8rem
-}
-
-.ForceBackgroundExitRotateWrapper {
-  margin-top: 2rem
 }
 
 .ForceRotateBackgroundExit {
@@ -21933,19 +22429,70 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 
 .GameThumbnailDiscoverability {
   align-items: flex-start;
-  background: rgba(23, 29, 51, .75);
   display: flex;
-  flex-direction: column;
   font-family: Consolas, Courier New, monospace;
-  gap: .15rem;
+  gap: .25rem;
+  justify-content: space-between;
   left: 0;
   line-height: 1.2;
-  max-width: 100%;
-  padding: .2rem .35rem .3rem;
   pointer-events: none;
   position: absolute;
   top: 0;
+  width: 100%;
   z-index: 4
+}
+
+.GameThumbnailDiscoverability .GameThumbnailDiscoverabilityScores {
+  align-items: flex-start;
+  background: rgba(23, 29, 51, .75);
+  display: flex;
+  flex-direction: column;
+  gap: .15rem;
+  max-width: 100%;
+  min-width: 0;
+  padding: .2rem .35rem .3rem
+}
+
+.GameThumbnailDiscoverability .GameThumbnailDiscoverabilityPill {
+  align-items: center;
+  background: rgba(23, 29, 51, .85);
+  color: #f6f6f6;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  font-size: .6rem;
+  margin: 1.75rem .25rem 0 0;
+  max-width: 6.5rem;
+  padding: .2rem .3rem .25rem;
+  text-align: center
+}
+
+.GameThumbnailDiscoverability .GameThumbnailDiscoverabilityPill .GameThumbnailDiscoverabilityPillValue {
+  color: #ffb914;
+  font-size: 1rem;
+  font-weight: 700
+}
+
+@container (max-width: 17rem) {
+  .GameThumbnailDiscoverability {
+    flex-direction: column-reverse
+  }
+
+  .GameThumbnailDiscoverability .GameThumbnailDiscoverabilityPill {
+    align-items: baseline;
+    column-gap: .2rem;
+    flex-flow: row wrap;
+    font-size: max(.5rem, 5px);
+    justify-content: center;
+    line-height: 1.1;
+    margin: 0;
+    max-width: none;
+    padding: .1rem .2rem
+  }
+
+  .GameThumbnailDiscoverability .GameThumbnailDiscoverabilityPill .GameThumbnailDiscoverabilityPillValue {
+    font-size: .8rem
+  }
 }
 
 .GameThumbnailDiscoverability .GameThumbnailDiscoverabilityHeadline {
@@ -22327,8 +22874,7 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 .ProfileCardHost .ProfileCard .ProfileCardInfo .ProfileCardActions .ProfileCardPrimaryActions .ProfileCardGiftButton {
   --boxBackground: #f38ab6;
   --boxRimColour: #f38ab6;
-  --boxStripColour: #aa617f;
-  --buttonTextColour: #492937
+  --boxStripColour: #aa617f
 }
 
 .ProfileCardHost .ProfileCard .ProfileCardInfo .ProfileCardActions .ProfileCardSecondaryRow {
@@ -22754,12 +23300,22 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 .NotificationToasts.NotificationToasts-page {
   position: fixed;
   right: calc(1rem + var(--notchRight));
-  top: calc(7rem + var(--notchTop));
+  top: max(7rem + var(--notchTop), var(--toastsClearTop, 0px));
   z-index: 16
 }
 
 .NotificationToasts.NotificationToasts-page.NotificationToastsCornerClear {
-  top: calc(1rem + var(--notchTop))
+  top: max(1rem + var(--notchTop), var(--toastsClearTop, 0px))
+}
+
+html.InventoryAdUnderToasts .NotificationToasts.NotificationToasts-page {
+  top: calc(max(7rem, var(--inventory-ad-height) + .25rem) + var(--notchTop))
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  html.InventoryAdUnderToasts .NotificationToasts.NotificationToasts-page {
+    top: calc(var(--InGameHeaderRowsHeight, 2.5rem) + .75rem + var(--inventory-ad-height) + var(--notchTop))
+  }
 }
 
 .NotificationToasts.NotificationToasts-inGame {
@@ -23105,6 +23661,111 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   .NotificationToasts .NotificationToast.PurchasedToast .PurchasedToastShine:after {
     animation: none
   }
+}
+
+.NotificationToasts .NpsToast .NotificationToastButtons .NotificationToastButton {
+  max-width: 8rem
+}
+
+.NotificationToasts .NpsToast .NotificationToastButtons .NotificationToastButton .ButtonBody {
+  text-align: center;
+  white-space: normal
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup {
+  --popupPadding: 1rem;
+  box-sizing: border-box;
+  max-width: calc(100vw - 2rem - var(--notchLeft) - var(--notchRight));
+  width: calc(574px + 2rem)
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner {
+  --columnGap: 1.25rem;
+  align-items: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: var(--columnGap)
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsQuestionTitle {
+  text-wrap: balance;
+  font-size: max(1.6rem, 16px)
+}
+
+@media(max-width:400px) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsQuestionTitle {
+    padding-left: .75rem
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsScores {
+  grid-gap: 8px 4px;
+  display: grid;
+  gap: 8px 4px;
+  grid-template-columns: repeat(11, minmax(0, 1fr))
+}
+
+@media(max-width:567px), (orientation:portrait)and (max-width:600px) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsScores {
+    grid-template-columns: repeat(6, minmax(0, 1fr))
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsScores .NpsScore {
+  box-sizing: border-box;
+  font-size: max(1.25rem, 16px);
+  height: 44px;
+  min-width: 0
+}
+
+@media(pointer:coarse) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsScores .NpsScore:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsScores .NpsScore .ButtonBody {
+  padding-left: 0;
+  padding-right: 0
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsEnds {
+  color: #d2d2d2;
+  display: flex;
+  font-size: max(1rem, 12px);
+  gap: 1rem;
+  justify-content: space-between;
+  margin-top: .6rem
+}
+
+@media(max-width:567px), (orientation:portrait)and (max-width:600px) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsEnds {
+    padding-right: calc(16.66667% + .66667px)
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsEnds>:last-child {
+  text-align: right
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsEnds>:first-child {
+  text-align: left
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsSuggestions {
+  color: #d2d2d2;
+  font-size: max(1.1rem, 13px)
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsSuggestions .TextLinkButton {
+  font-size: inherit
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NpsPopup .NpsPopupInner .NpsDone {
+  font-size: max(1.4rem, 16px);
+  min-height: 48px
 }
 
 .NotificationToasts.NotificationToasts-inGame .PlayRequestTopBar {
@@ -27093,21 +27754,7 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
   height: 2.4rem;
   justify-content: center;
   min-width: 0;
-  position: relative;
-  text-shadow: -1px -1px 0 #28335a, -1px 0 0 #28335a, -1px 1px 0 #28335a, 0 -1px 0 #28335a, 0 0 0 #28335a, 0 1px 0 #28335a, 1px -1px 0 #28335a, 1px 0 0 #28335a, 1px 1px 0 #28335a
-}
-
-.ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarButton .svg-inline--fa,
-.ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarButton.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarButton .svg-inline--fa path:only-of-type,
-.ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarButton.svg-inline--fa path:only-of-type {
-  stroke: #28335a;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
+  position: relative
 }
 
 @media(pointer:coarse) {
@@ -27230,21 +27877,7 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
 .ClassicHomeActionBar .ClassicHomeActionBarParty .PlayWithFriendsButton {
   font-size: 1.2rem;
   height: 2.4rem;
-  min-height: 0;
-  text-shadow: -1px -1px 0 #28335a, -1px 0 0 #28335a, -1px 1px 0 #28335a, 0 -1px 0 #28335a, 0 0 0 #28335a, 0 1px 0 #28335a, 1px -1px 0 #28335a, 1px 0 0 #28335a, 1px 1px 0 #28335a
-}
-
-.ClassicHomeActionBar .ClassicHomeActionBarParty .PlayWithFriendsButton .svg-inline--fa,
-.ClassicHomeActionBar .ClassicHomeActionBarParty .PlayWithFriendsButton.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.ClassicHomeActionBar .ClassicHomeActionBarParty .PlayWithFriendsButton .svg-inline--fa path:only-of-type,
-.ClassicHomeActionBar .ClassicHomeActionBarParty .PlayWithFriendsButton.svg-inline--fa path:only-of-type {
-  stroke: #28335a;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
+  min-height: 0
 }
 
 @media(pointer:coarse) {

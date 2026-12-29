@@ -1,414 +1,416 @@
 export const id = 164;
-export const ids = [164, 166, 205, 206, 209];
+export const ids = [164, 167, 206];
 export const modules = {
-  8598: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => aZ.h,
-      h: () => sZ,
-      k: () => aZ.q
+  8856: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      b: () => Xk.k,
+      c: () => Sk,
+      e: () => Xk.p
     });
-    var aZ = QZ(8604);
-    const sZ = [!1, !0].flatMap((ZZ => ["terrain", "liquid", "model", "sky"].map((fZ => ({
-      strict: ZZ,
-      program: fZ
+    var Xk = Ck(8863);
+    const Sk = [!1, !0].flatMap((kk => ["terrain", "liquid", "model", "sky"].map((ek => ({
+      strict: kk,
+      program: ek
     })))))
   },
-  10893: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      forgetOwnShaderPack: () => JZ,
-      forgetShaderPackActiveHint: () => tZ,
-      isOtherApiVersion: () => MZ,
-      isShaderPackActive: () => LZ,
-      loadOwnShaderPack: () => nZ,
-      pageShaderPackValidationVersion: () => XZ,
-      reconcileStoredShaderPackHint: () => EZ,
-      removeShaderPack: () => WZ,
-      removeShaderPackIf: () => SZ,
-      replaceShaderPack: () => cZ,
-      restoreOwnShaderPack: () => oZ,
-      saveShaderPack: () => zZ,
-      shaderPackNeedsCheck: () => dZ,
-      storedPackOutcome: () => eZ,
-      storedShaderPackFiles: () => vZ,
-      switchShaderPack: () => hZ,
-      toStoredShaderPack: () => KZ
+  44573: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      b: () => Kk,
+      installListedShaderPack: () => uk
     });
-    var aZ = QZ(8604),
-      sZ = QZ(8598),
-      GZ = QZ(34),
-      pZ = QZ(6268),
-      yZ = QZ(1093),
-      rZ = QZ(6233),
-      NZ = QZ(10897),
-      gZ = QZ(10859);
-    const IZ = "shaderPackOwn";
-    let CZ = null;
-
-    function KZ(ZZ, fZ, QZ) {
-      return {
-        manifest: ZZ.manifest,
-        files: (0, aZ.y)(ZZ.files),
-        validation: fZ,
-        ...QZ && {
-          listing: QZ
-        }
+    var Xk = Ck(11114),
+      Sk = Ck(8863),
+      Tk = Ck(1522),
+      wk = Ck(11167),
+      ik = Ck(8856),
+      Gk = Ck(6455),
+      Vk = Ck(6468),
+      Yk = Ck(11200),
+      dk = Ck(11187);
+    async function uk(kk) {
+      const ek = await (0, wk.loadPageShaderPackCompiler)();
+      if (null === ek) return {
+        kind: "failed",
+        reason: "compiler"
+      };
+      const Ck = await Kk(kk, ek);
+      return "failed" === Ck.kind ? Ck : await (0, Yk.saveShaderPack)(Ck.stored, ek) ? ((0, Gk.h)(), (0, Vk.noteShaderPackPresetV2Changed)(), Ck) : {
+        kind: "failed",
+        reason: "save"
       }
     }
-
-    function vZ(ZZ) {
-      return Object.keys(ZZ.files).map((fZ => ({
-        path: fZ,
-        source: ZZ.files[fZ]
-      })))
-    }
-    let uZ = Promise.resolve();
-
-    function qZ(ZZ) {
-      const fZ = uZ.then(ZZ);
-      return uZ = fZ.catch((() => {})), fZ
-    }
-
-    function zZ(ZZ, fZ) {
-      return qZ((async () => {
-        const QZ = await bZ(ZZ, fZ);
-        return QZ && void 0 === ZZ.preset && await GZ.g.removeItem(IZ), QZ
-      }))
-    }
-
-    function hZ(ZZ, fZ) {
-      return qZ((async () => {
-        const QZ = await (0, NZ.c)(!0);
-        return !(null !== QZ && void 0 === QZ.preset && !await GZ.g.setItem(IZ, QZ)) && (null === ZZ ? (await AZ(), !0) : bZ(ZZ, fZ))
-      }))
-    }
-
-    function oZ(ZZ) {
-      return qZ((async () => {
-        var fZ;
-        const QZ = null !== (fZ = await GZ.g.getItem(IZ)) && void 0 !== fZ ? fZ : null;
-        return null !== QZ && await bZ(QZ, ZZ) ? (await GZ.g.removeItem(IZ), QZ) : null
-      }))
-    }
-    async function nZ() {
-      var ZZ;
-      return null !== (ZZ = await GZ.g.getItem(IZ)) && void 0 !== ZZ ? ZZ : null
-    }
-
-    function JZ() {
-      return qZ((async () => {
-        await GZ.g.removeItem(IZ)
-      }))
-    }
-
-    function cZ(ZZ, fZ, QZ) {
-      return qZ((async () => JSON.stringify(await (0, NZ.c)()) === JSON.stringify(ZZ) && (null === fZ ? (await AZ(), !0) : bZ(fZ, QZ))))
-    }
-    async function bZ(ZZ, fZ) {
-      const QZ = await GZ.g.setItem(NZ.b, ZZ);
-      return QZ && iZ(ZZ, fZ), QZ
-    }
-    async function AZ() {
-      await GZ.g.removeItem(NZ.b), (0, yZ.h)(null)
-    }
-
-    function WZ() {
-      return qZ(AZ)
-    }
-
-    function SZ(ZZ) {
-      return qZ((async () => {
-        const fZ = await (0, NZ.c)(!0);
-        return !(null === fZ || !ZZ(fZ)) && (await AZ(), !0)
-      }))
-    }
-
-    function LZ(ZZ, fZ) {
-      return "active" === eZ(ZZ, fZ).kind
-    }
-
-    function eZ(ZZ, fZ) {
-      var QZ;
-      if (null === ZZ) return {
-        kind: "none",
-        reason: "nothingStored"
-      };
-      if ((0, pZ.j)(ZZ)) return {
-        kind: "active"
-      };
-      if (MZ(ZZ)) return {
-        kind: "none",
-        reason: "otherApiVersion"
-      };
-      if (!1 === (null === (QZ = ZZ.validation) || void 0 === QZ ? void 0 : QZ.ok) && (ZZ.validation.failedInGame || !ZZ.validation.fromRecheck)) return {
-        kind: "none",
-        reason: "failedWhenLoaded"
-      };
-      if (null === fZ) return {
-        kind: "none",
-        reason: "noCompiler"
-      };
-      const aZ = dZ(ZZ, fZ);
-      return !aZ && ZZ.validation.ok ? {
-        kind: "active"
-      } : void 0 !== ZZ.preset ? {
-        kind: "none",
-        reason: "presetOff"
-      } : {
-        kind: "blocked",
-        messageKey: aZ ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
-      }
-    }
-
-    function MZ(ZZ) {
-      return !(0, sZ.k)(ZZ.manifest.apiVersion)
-    }
-
-    function XZ(ZZ) {
-      return CZ ??= ZZ.GV((0, gZ.shaderPackTextures)()), CZ
-    }
-
-    function dZ(ZZ, fZ) {
-      var QZ;
-      return (null === (QZ = ZZ.validation) || void 0 === QZ ? void 0 : QZ.headerVersion) !== XZ(fZ)
-    }
-
-    function EZ(ZZ) {
-      return qZ((async () => {
-        const fZ = await (0, NZ.c)(!0);
-        (null !== ZZ || null !== fZ && null !== (0, pZ.k)(fZ)) && iZ(fZ, ZZ)
-      }))
-    }
-
-    function tZ() {
-      return qZ((async () => {
-        (0, yZ.h)(null)
-      }))
-    }
-
-    function iZ(ZZ, fZ) {
-      null !== ZZ && LZ(ZZ, fZ) && !(0, rZ.shaderPackPresetTestStopsForcing)(ZZ) ? (0, yZ.h)(null !== (0, pZ.k)(ZZ) ? "builtIn" : "active") : (0, yZ.h)(null)
-    }
-  },
-  10897: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      b: () => sZ,
-      c: () => GZ
-    });
-    var aZ = QZ(34);
-    const sZ = "shaderPack";
-    async function GZ() {
-      var ZZ;
-      let fZ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-      return null !== (ZZ = await aZ.g.getItem(sZ, fZ)) && void 0 !== ZZ ? ZZ : null
-    }
-  },
-  10859: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => pZ,
-      shaderPackTextures: () => yZ
-    });
-    var aZ = QZ(8604);
-    let sZ = null,
-      GZ = null;
-
-    function pZ() {
-      return GZ ??= Promise.all([QZ.e(101), QZ.e(177)]).then((() => QZ(44392))).then((ZZ => {
+    async function Kk(kk, ek) {
+      const Ck = await async function(kk) {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: fZ,
-          textureNameToIndex: QZ,
-          textureAnimationData: GZ
-        } = ZZ;
-        return sZ ??= (0, aZ.l)(QZ, GZ, fZ), sZ
-      })), GZ
-    }
-
-    function yZ() {
-      if (null === sZ) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return sZ
-    }
-  },
-  8604: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => yZ,
-      e: () => pZ,
-      h: () => aZ,
-      l: () => uZ,
-      m: () => IZ,
-      q: () => sZ,
-      s: () => GZ,
-      v: () => NZ,
-      y: () => gZ,
-      z: () => CZ
-    });
-    const aZ = 5;
-
-    function sZ(ZZ) {
-      return ZZ === aZ
-    }
-
-    function GZ(ZZ) {
-      return [...ZZ.features]
-    }
-    const pZ = 262144,
-      yZ = 256,
-      rZ = 256;
-
-    function NZ(ZZ) {
-      if ("object" !== typeof ZZ || null === ZZ || Array.isArray(ZZ)) return "The pack has no files.";
-      const fZ = [];
-      for (const [QZ, aZ] of Object.entries(ZZ)) {
-        if ("string" !== typeof aZ) return `${QZ} isn't text.`;
-        fZ.push({
-          path: QZ,
-          source: aZ
+          packId: ek,
+          sourceHash: Ck
+        } = kk;
+        try {
+          const kk = await fetch(`${Tk.clientSideServerUrls.s3Url}/${(0,Xk.Z)(ek,Ck)}`, {
+            headers: {
+              Accept: "application/json"
+            }
+          });
+          if (!kk.ok) return console.error(`Failed to download shader pack ${ek} (${kk.status})`), null;
+          const Sk = await kk.json();
+          return "object" !== typeof Sk || null === Sk ? (console.error(`Shader pack ${ek}'s source isn't an object`), null) : Sk
+        } catch (Sk) {
+          return console.error(`Failed to download shader pack ${ek}`, Sk), null
+        }
+      }(kk);
+      if (null === Ck) return {
+        kind: "failed",
+        reason: "download"
+      };
+      const {
+        apiVersion: wk,
+        keepCircleShadows: Gk
+      } = Ck;
+      if (!(0, ik.e)(wk)) return {
+        kind: "failed",
+        reason: "apiVersion"
+      };
+      const Vk = (0, Sk.w)(Ck.files);
+      if ("string" === typeof Vk) return console.error(`A listed shader pack breaks the pack rules: ${Vk}`), {
+        kind: "failed",
+        reason: "invalid"
+      };
+      const uk = await (0, dk.j)(ek, Vk);
+      if (!1 === (null === uk || void 0 === uk ? void 0 : uk.ok)) return {
+        kind: "failed",
+        reason: "errors"
+      };
+      const Kk = {
+        manifest: (0, Xk.u)(kk, {
+          apiVersion: wk,
+          keepCircleShadows: Gk
+        }),
+        files: Vk
+      };
+      return {
+        kind: "loaded",
+        stored: (0, Yk.toStoredShaderPack)(Kk, uk, {
+          packId: kk.packId,
+          sourceHash: kk.sourceHash
         })
       }
-      return fZ.sort(((ZZ, fZ) => IZ(ZZ.path, fZ.path))),
-        function(ZZ) {
-          if (0 === ZZ.length) return "The pack has no .wgsl files.";
-          if (ZZ.length > yZ) return `The pack has more than ${yZ} .wgsl files.`;
-          const fZ = new Set;
-          for (const {
-              path: QZ
-            }
-            of ZZ) {
-            const ZZ = KZ(QZ);
-            if (null !== ZZ) return ZZ;
-            if (fZ.has(QZ)) return `The pack has two files at ${QZ}.`;
-            fZ.add(QZ)
-          }
-          return CZ(ZZ) > pZ ? `The pack's .wgsl files are over ${pZ/1024} KB in total.` : null
-        }(fZ) ?? fZ
     }
+  },
+  11176: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      b: () => wk,
+      shaderPackTextures: () => ik
+    });
+    var Xk = Ck(8863);
+    let Sk = null,
+      Tk = null;
 
-    function gZ(ZZ) {
-      const fZ = {};
-      for (const QZ of ZZ) fZ[QZ.path] = QZ.source;
-      return fZ
-    }
-
-    function IZ(ZZ, fZ) {
-      return ZZ < fZ ? -1 : ZZ > fZ ? 1 : 0
-    }
-
-    function CZ(ZZ) {
-      const fZ = new TextEncoder;
-      let QZ = 0;
-      for (const {
-          source: aZ
-        }
-        of ZZ) QZ += fZ.encode(aZ).byteLength;
-      return QZ
-    }
-
-    function KZ(ZZ) {
-      if (!ZZ.toLowerCase().endsWith(".wgsl")) return `${ZZ} isn't a .wgsl file.`;
-      if (ZZ.length > rZ) return `A file path is over ${rZ} characters.`;
-      if (ZZ.includes("\\") || /[\u0000-\u001f]/.test(ZZ)) return `${ZZ} isn't a valid file path.`;
-      return ZZ.split("/").some((ZZ => "" === ZZ || "." === ZZ || ".." === ZZ)) ? `${ZZ} isn't a valid file path.` : null
-    }
-    const vZ = /^(.*)\[rot\[([1-4])$/;
-
-    function uZ(ZZ, fZ) {
-      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const aZ = new Map;
-      fZ.forEach(((ZZ, fZ) => {
+    function wk() {
+      return Tk ??= Promise.all([Ck.e(102), Ck.e(178)]).then((() => Ck(44566))).then((kk => {
         let {
-          numAnimStates: QZ,
-          animStartIdx: sZ
-        } = ZZ;
-        for (let GZ = 1; GZ < QZ; GZ++) aZ.set(sZ + GZ - 1, fZ)
-      }));
-      const sZ = Object.entries(ZZ),
-        GZ = new Map;
-      for (const [uZ, qZ] of sZ) {
-        const ZZ = vZ.exec(uZ);
-        "1" === ZZ?.[2] && GZ.set(ZZ[1], qZ + 1)
+          FORMER_BLOCK_IMAGE_NAMES: ek,
+          textureNameToIndex: Ck,
+          textureAnimationData: Tk
+        } = kk;
+        return Sk ??= (0, Xk.m)(Ck, Tk, ek), Sk
+      })), Tk
+    }
+
+    function ik() {
+      if (null === Sk) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return Sk
+    }
+  },
+  11187: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      c: () => Yk,
+      f: () => Kk,
+      j: () => dk
+    });
+    var Xk = Ck(6471),
+      Sk = Ck(11193),
+      Tk = Ck(11200),
+      wk = Ck(11176),
+      ik = Ck(775);
+    const Gk = 100,
+      Vk = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+
+    function Yk(kk) {
+      var ek;
+      const Ck = null !== (ek = kk.warnings) && void 0 !== ek ? ek : [],
+        Xk = kk.errors.length > 0 && 0 === kk.moreErrors && kk.errors.every((kk => null !== kk.file && Vk.some((ek => kk.message.includes(ek))) && Ck.some((ek => ek.file === kk.file && ek.line === kk.line))));
+      return Xk ? {
+        forWarnings: Xk,
+        errors: Ck,
+        warnings: []
+      } : {
+        forWarnings: Xk,
+        errors: kk.errors,
+        warnings: Ck
       }
-      const pZ = ZZ => {
-          const fZ = vZ.exec(ZZ);
-          return fZ && GZ.has(fZ[1]) ? {
-            root: fZ[1],
-            rotation: Number(fZ[2]) - 1
+    }
+
+    function dk(kk, ek, Ck) {
+      let Xk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, ik.z)();
+      return uk(kk, kk.Wm(ek, (0, wk.shaderPackTextures)()), Ck, Xk)
+    }
+    async function uk(kk, ek, Ck, Sk) {
+      if (ek.errors.length > 0) return Qk(kk, ek.errors, ek);
+      const Tk = await
+      function(kk) {
+        return (0, ik.e)(kk, "validate the shader pack")
+      }(Sk);
+      if (!Tk) return null;
+      if (void 0 !== Ck && (0, Xk.v)(Ck)) return Qk(kk, [], ek);
+      const wk = await async function(kk) {
+        try {
+          return await kk.requestDevice()
+        } catch (ek) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", ek), null
+        }
+      }(Tk);
+      if (!wk) return null;
+      let Gk = !1;
+      wk.lost.then((() => {
+        Gk = !0
+      }));
+      try {
+        const Ck = await Promise.all(ek.validationModules.map((ek => async function(kk, ek, Ck) {
+          ek.pushErrorScope("validation");
+          const Xk = ek.createShaderModule({
+              code: Ck.code
+            }),
+            Sk = ek.popErrorScope(),
+            {
+              messages: Tk
+            } = await Xk.getCompilationInfo(),
+            wk = Tk.filter((kk => "error" === kk.type)).map((ek => kk.mapValidationMessage(Ck, ek))),
+            ik = await Sk;
+          ik && 0 === wk.length && wk.push({
+            file: null,
+            line: 0,
+            message: ik.message,
+            variants: [Ck.key]
+          });
+          return wk
+        }(kk, wk, ek))));
+        return Gk ? null : Qk(kk, kk.kN(Ck.flat()), ek)
+      } catch (Vk) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", Vk), null
+      } finally {
+        wk.destroy()
+      }
+    }
+    async function Kk(kk, ek) {
+      var Ck, Xk;
+      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => ek.Wm((0, Tk.storedShaderPackFiles)(kk), (0, wk.shaderPackTextures)());
+      if (!(0, Tk.shaderPackNeedsCheck)(kk, ek) || (0, Tk.isOtherApiVersion)(kk) || null !== (Ck = kk.validation) && void 0 !== Ck && Ck.failedInGame) return kk;
+      const Vk = await uk(ek, Gk(), (0, Sk.shippedPresetOf)(kk), (0, ik.z)());
+      if (!Vk) return kk;
+      const Yk = !1 === (null === (Xk = kk.validation) || void 0 === Xk ? void 0 : Xk.ok) && !kk.validation.fromRecheck,
+        dk = {
+          ...kk,
+          validation: Yk ? Vk : {
+            ...Vk,
+            fromRecheck: !0
+          }
+        };
+      return await (0, Tk.replaceShaderPack)(kk, dk, ek) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), dk
+    }
+
+    function Qk(kk, ek, Ck) {
+      return {
+        headerVersion: (0, Tk.pageShaderPackValidationVersion)(kk),
+        ok: 0 === ek.length,
+        errors: ek.slice(0, Gk),
+        moreErrors: Math.max(0, ek.length - Gk),
+        offInStrict: Ck.offInStrict,
+        warnings: Ck.warnings
+      }
+    }
+  },
+  8863: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      D: () => uk,
+      d: () => ik,
+      h: () => wk,
+      k: () => Xk,
+      m: () => Jk,
+      o: () => dk,
+      p: () => Sk,
+      t: () => Tk,
+      w: () => Vk,
+      z: () => Yk
+    });
+    const Xk = 5;
+
+    function Sk(kk) {
+      return kk === Xk
+    }
+
+    function Tk(kk) {
+      return [...kk.features]
+    }
+    const wk = 262144,
+      ik = 256,
+      Gk = 256;
+
+    function Vk(kk) {
+      if ("object" !== typeof kk || null === kk || Array.isArray(kk)) return "The pack has no files.";
+      const ek = [];
+      for (const [Ck, Xk] of Object.entries(kk)) {
+        if ("string" !== typeof Xk) return `${Ck} isn't text.`;
+        ek.push({
+          path: Ck,
+          source: Xk
+        })
+      }
+      return ek.sort(((kk, ek) => dk(kk.path, ek.path))),
+        function(kk) {
+          if (0 === kk.length) return "The pack has no .wgsl files.";
+          if (kk.length > ik) return `The pack has more than ${ik} .wgsl files.`;
+          const ek = new Set;
+          for (const {
+              path: Ck
+            }
+            of kk) {
+            const kk = Kk(Ck);
+            if (null !== kk) return kk;
+            if (ek.has(Ck)) return `The pack has two files at ${Ck}.`;
+            ek.add(Ck)
+          }
+          return uk(kk) > wk ? `The pack's .wgsl files are over ${wk/1024} KB in total.` : null
+        }(ek) ?? ek
+    }
+
+    function Yk(kk) {
+      const ek = {};
+      for (const Ck of kk) ek[Ck.path] = Ck.source;
+      return ek
+    }
+
+    function dk(kk, ek) {
+      return kk < ek ? -1 : kk > ek ? 1 : 0
+    }
+
+    function uk(kk) {
+      const ek = new TextEncoder;
+      let Ck = 0;
+      for (const {
+          source: Xk
+        }
+        of kk) Ck += ek.encode(Xk).byteLength;
+      return Ck
+    }
+
+    function Kk(kk) {
+      if (!kk.toLowerCase().endsWith(".wgsl")) return `${kk} isn't a .wgsl file.`;
+      if (kk.length > Gk) return `A file path is over ${Gk} characters.`;
+      if (kk.includes("\\") || /[\u0000-\u001f]/.test(kk)) return `${kk} isn't a valid file path.`;
+      return kk.split("/").some((kk => "" === kk || "." === kk || ".." === kk)) ? `${kk} isn't a valid file path.` : null
+    }
+    const Qk = /^(.*)\[rot\[([1-4])$/;
+
+    function Jk(kk, ek) {
+      let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const Xk = new Map;
+      ek.forEach(((kk, ek) => {
+        let {
+          numAnimStates: Ck,
+          animStartIdx: Sk
+        } = kk;
+        for (let Tk = 1; Tk < Ck; Tk++) Xk.set(Sk + Tk - 1, ek)
+      }));
+      const Sk = Object.entries(kk),
+        Tk = new Map;
+      for (const [Jk, Pk] of Sk) {
+        const kk = Qk.exec(Jk);
+        "1" === kk?.[2] && Tk.set(kk[1], Pk + 1)
+      }
+      const wk = kk => {
+          const ek = Qk.exec(kk);
+          return ek && Tk.has(ek[1]) ? {
+            root: ek[1],
+            rotation: Number(ek[2]) - 1
           } : null
         },
-        yZ = new Set(sZ.map((ZZ => {
-          let [fZ] = ZZ;
-          return pZ(fZ)?.root ?? fZ
+        ik = new Set(Sk.map((kk => {
+          let [ek] = kk;
+          return wk(ek)?.root ?? ek
         }))),
-        rZ = (ZZ, QZ) => {
-          const aZ = ZZ.replace(/_?0$/, "");
-          return (fZ[QZ]?.numAnimStates ?? 0) > 1 && !yZ.has(aZ) ? aZ : ZZ
+        Gk = (kk, Ck) => {
+          const Xk = kk.replace(/_?0$/, "");
+          return (ek[Ck]?.numAnimStates ?? 0) > 1 && !ik.has(Xk) ? Xk : kk
         },
-        NZ = new Map;
-      for (const [vZ, uZ] of sZ) NZ.set(uZ, rZ(pZ(vZ)?.root ?? vZ, uZ));
-      const gZ = sZ.reduce(((ZZ, fZ) => {
-          let [, QZ] = fZ;
-          return Math.max(ZZ, QZ + 1)
+        Vk = new Map;
+      for (const [Qk, Jk] of Sk) Vk.set(Jk, Gk(wk(Qk)?.root ?? Qk, Jk));
+      const Yk = Sk.reduce(((kk, ek) => {
+          let [, Ck] = ek;
+          return Math.max(kk, Ck + 1)
         }), 0),
-        IZ = Array.from({
-          length: gZ
-        }, ((ZZ, fZ) => ({
-          id: fZ + 1,
+        dk = Array.from({
+          length: Yk
+        }, ((kk, ek) => ({
+          id: ek + 1,
           rotation: 0
         }))),
-        CZ = new Map,
-        KZ = new Map;
-      for (const [vZ, uZ] of sZ) {
-        const ZZ = pZ(vZ),
-          fZ = aZ.get(uZ);
-        if (void 0 !== fZ) {
-          const QZ = NZ.get(fZ);
-          KZ.set(vZ, {
-            name: vZ,
-            texture: QZ,
+        uk = new Map,
+        Kk = new Map;
+      for (const [Qk, Jk] of Sk) {
+        const kk = wk(Qk),
+          ek = Xk.get(Jk);
+        if (void 0 !== ek) {
+          const Ck = Vk.get(ek);
+          Kk.set(Qk, {
+            name: Qk,
+            texture: Ck,
             kind: "frame"
-          }), ZZ && !KZ.has(ZZ.root) && KZ.set(ZZ.root, {
-            name: ZZ.root,
-            texture: QZ,
+          }), kk && !Kk.has(kk.root) && Kk.set(kk.root, {
+            name: kk.root,
+            texture: Ck,
             kind: "frame"
           });
           continue
         }
-        const QZ = NZ.get(uZ),
-          sZ = ZZ?.root ?? vZ;
-        if (QZ !== sZ && KZ.set(sZ, {
-            name: sZ,
-            texture: QZ,
+        const Ck = Vk.get(Jk),
+          Sk = kk?.root ?? Qk;
+        if (Ck !== Sk && Kk.set(Sk, {
+            name: Sk,
+            texture: Ck,
             kind: "frame"
-          }), ZZ) {
-          const fZ = GZ.get(ZZ.root);
-          IZ[uZ] = {
-            id: fZ,
-            rotation: ZZ.rotation
-          }, CZ.set(QZ, fZ), KZ.set(vZ, {
-            name: vZ,
-            texture: QZ,
+          }), kk) {
+          const ek = Tk.get(kk.root);
+          dk[Jk] = {
+            id: ek,
+            rotation: kk.rotation
+          }, uk.set(Ck, ek), Kk.set(Qk, {
+            name: Qk,
+            texture: Ck,
             kind: "rotation"
           })
-        } else CZ.set(QZ, uZ + 1)
+        } else uk.set(Ck, Jk + 1)
       }
-      for (const vZ of CZ.keys()) KZ.delete(vZ);
-      for (const [vZ, uZ] of QZ) {
-        const ZZ = CZ.get(uZ);
-        void 0 === ZZ || CZ.has(vZ) || (CZ.set(vZ, ZZ), KZ.delete(vZ))
+      for (const Qk of uk.keys()) Kk.delete(Qk);
+      for (const [Qk, Jk] of Ck) {
+        const kk = uk.get(Jk);
+        void 0 === kk || uk.has(Qk) || (uk.set(Qk, kk), Kk.delete(Qk))
       }
       return {
-        named: [...CZ].sort(((ZZ, fZ) => {
-          let [QZ] = ZZ, [aZ] = fZ;
-          return QZ < aZ ? -1 : QZ > aZ ? 1 : 0
-        })).map((ZZ => {
-          let [fZ, QZ] = ZZ;
+        named: [...uk].sort(((kk, ek) => {
+          let [Ck] = kk, [Xk] = ek;
+          return Ck < Xk ? -1 : Ck > Xk ? 1 : 0
+        })).map((kk => {
+          let [ek, Ck] = kk;
           return {
-            name: fZ,
-            id: QZ
+            name: ek,
+            id: Ck
           }
         })),
-        aliases: [...KZ.values()],
-        layers: IZ
+        aliases: [...Kk.values()],
+        layers: dk
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const kk in modules) Object.freeze(modules[kk]);

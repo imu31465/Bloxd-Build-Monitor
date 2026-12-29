@@ -1,289 +1,433 @@
 export const id = 373;
 export const ids = [373];
 export const modules = {
-  55538: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      _BasisTextureLoader: () => hZ
+  55791: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      c: () => Vk
     });
-    var aZ, sZ = QZ(44107),
-      GZ = QZ(43838),
-      pZ = QZ(55546),
-      yZ = QZ(43814);
-
-    function rZ() {
-      const ZZ = 0,
-        fZ = 1,
-        QZ = 2,
-        aZ = 3,
-        sZ = 6,
-        GZ = 8,
-        pZ = 9,
-        yZ = 10,
-        rZ = 14;
-      let NZ = null;
-
-      function gZ(ZZ, fZ, QZ, aZ, sZ) {
-        const GZ = ZZ.getImageTranscodedSizeInBytes(fZ, QZ, aZ);
-        let pZ = new Uint8Array(GZ);
-        if (!ZZ.transcodeImage(pZ, fZ, QZ, aZ, 1, 0)) return null;
-        if (sZ) {
-          pZ = function(ZZ, fZ, QZ, aZ) {
-            const sZ = new Uint16Array(4),
-              GZ = new Uint16Array(QZ * aZ),
-              pZ = QZ / 4,
-              yZ = aZ / 4;
-            for (let rZ = 0; rZ < yZ; rZ++)
-              for (let aZ = 0; aZ < pZ; aZ++) {
-                const yZ = fZ + 8 * (rZ * pZ + aZ);
-                sZ[0] = ZZ[yZ] | ZZ[yZ + 1] << 8, sZ[1] = ZZ[yZ + 2] | ZZ[yZ + 3] << 8, sZ[2] = (2 * (31 & sZ[0]) + 1 * (31 & sZ[1])) / 3 | (2 * (2016 & sZ[0]) + 1 * (2016 & sZ[1])) / 3 & 2016 | (2 * (63488 & sZ[0]) + 1 * (63488 & sZ[1])) / 3 & 63488, sZ[3] = (2 * (31 & sZ[1]) + 1 * (31 & sZ[0])) / 3 | (2 * (2016 & sZ[1]) + 1 * (2016 & sZ[0])) / 3 & 2016 | (2 * (63488 & sZ[1]) + 1 * (63488 & sZ[0])) / 3 & 63488;
-                for (let fZ = 0; fZ < 4; fZ++) {
-                  const pZ = ZZ[yZ + 4 + fZ];
-                  let NZ = (4 * rZ + fZ) * QZ + 4 * aZ;
-                  GZ[NZ++] = sZ[3 & pZ], GZ[NZ++] = sZ[pZ >> 2 & 3], GZ[NZ++] = sZ[pZ >> 4 & 3], GZ[NZ] = sZ[pZ >> 6 & 3]
-                }
-              }
-            return GZ
-          }(pZ, 0, ZZ.getImageWidth(fZ, QZ) + 3 & -4, ZZ.getImageHeight(fZ, QZ) + 3 & -4)
-        }
-        return pZ
-      }
-      onmessage = IZ => {
-        if ("init" === IZ.data.action) {
-          if (IZ.data.url) try {
-            importScripts(IZ.data.url)
-          } catch (CZ) {
-            postMessage({
-              action: "error",
-              error: CZ
-            })
-          }
-          NZ || (NZ = BASIS({
-            wasmBinary: IZ.data.wasmBinary
-          })), null !== NZ && NZ.then((ZZ => {
-            BASIS = ZZ, ZZ.initializeBasis(), postMessage({
-              action: "init"
-            })
-          }))
-        } else if ("transcode" === IZ.data.action) {
-          const NZ = IZ.data.config,
-            CZ = IZ.data.imageData,
-            KZ = new BASIS.BasisFile(CZ),
-            vZ = function(ZZ) {
-              const fZ = ZZ.getHasAlpha(),
-                QZ = ZZ.getNumImages(),
-                aZ = [];
-              for (let sZ = 0; sZ < QZ; sZ++) {
-                const fZ = {
-                    levels: []
-                  },
-                  QZ = ZZ.getNumLevels(sZ);
-                for (let aZ = 0; aZ < QZ; aZ++) {
-                  const QZ = {
-                    width: ZZ.getImageWidth(sZ, aZ),
-                    height: ZZ.getImageHeight(sZ, aZ)
-                  };
-                  fZ.levels.push(QZ)
-                }
-                aZ.push(fZ)
-              }
-              return {
-                hasAlpha: fZ,
-                images: aZ
-              }
-            }(KZ);
-          let uZ = IZ.data.ignoreSupportedFormats ? null : function(NZ, gZ) {
-              let IZ = null;
-              NZ.supportedCompressionFormats && (IZ = NZ.supportedCompressionFormats.astc ? yZ : NZ.supportedCompressionFormats.bc7 ? sZ : NZ.supportedCompressionFormats.s3tc ? gZ.hasAlpha ? aZ : QZ : NZ.supportedCompressionFormats.pvrtc ? gZ.hasAlpha ? pZ : GZ : NZ.supportedCompressionFormats.etc2 ? fZ : NZ.supportedCompressionFormats.etc1 ? ZZ : rZ);
-              return IZ
-            }(IZ.data.config, vZ),
-            qZ = !1;
-          null === uZ && (qZ = !0, uZ = vZ.hasAlpha ? aZ : QZ);
-          let zZ = !0;
-          KZ.startTranscoding() || (zZ = !1);
-          const hZ = [];
-          for (let ZZ = 0; ZZ < vZ.images.length && zZ; ZZ++) {
-            const fZ = vZ.images[ZZ];
-            if (void 0 === NZ.loadSingleImage || NZ.loadSingleImage === ZZ) {
-              let QZ = fZ.levels.length;
-              !1 === NZ.loadMipmapLevels && (QZ = 1);
-              for (let aZ = 0; aZ < QZ; aZ++) {
-                const QZ = fZ.levels[aZ],
-                  sZ = gZ(KZ, ZZ, aZ, uZ, qZ);
-                if (!sZ) {
-                  zZ = !1;
-                  break
-                }
-                QZ.transcodedPixels = sZ, hZ.push(QZ.transcodedPixels.buffer)
-              }
-            }
-          }
-          KZ.close(), KZ.delete(), qZ && (uZ = -1), zZ ? postMessage({
-            action: "transcode",
-            success: zZ,
-            id: IZ.data.id,
-            fileInfo: vZ,
-            format: uZ
-          }, hZ) : postMessage({
-            action: "transcode",
-            success: zZ,
-            id: IZ.data.id
-          })
-        }
-      }
-    }! function(ZZ) {
-      ZZ[ZZ.cTFETC1 = 0] = "cTFETC1", ZZ[ZZ.cTFETC2 = 1] = "cTFETC2", ZZ[ZZ.cTFBC1 = 2] = "cTFBC1", ZZ[ZZ.cTFBC3 = 3] = "cTFBC3", ZZ[ZZ.cTFBC4 = 4] = "cTFBC4", ZZ[ZZ.cTFBC5 = 5] = "cTFBC5", ZZ[ZZ.cTFBC7 = 6] = "cTFBC7", ZZ[ZZ.cTFPVRTC1_4_RGB = 8] = "cTFPVRTC1_4_RGB", ZZ[ZZ.cTFPVRTC1_4_RGBA = 9] = "cTFPVRTC1_4_RGBA", ZZ[ZZ.cTFASTC_4x4 = 10] = "cTFASTC_4x4", ZZ[ZZ.cTFATC_RGB = 11] = "cTFATC_RGB", ZZ[ZZ.cTFATC_RGBA_INTERPOLATED_ALPHA = 12] = "cTFATC_RGBA_INTERPOLATED_ALPHA", ZZ[ZZ.cTFRGBA32 = 13] = "cTFRGBA32", ZZ[ZZ.cTFRGB565 = 14] = "cTFRGB565", ZZ[ZZ.cTFBGR565 = 15] = "cTFBGR565", ZZ[ZZ.cTFRGBA4444 = 16] = "cTFRGBA4444", ZZ[ZZ.cTFFXT1_RGB = 17] = "cTFFXT1_RGB", ZZ[ZZ.cTFPVRTC2_4_RGB = 18] = "cTFPVRTC2_4_RGB", ZZ[ZZ.cTFPVRTC2_4_RGBA = 19] = "cTFPVRTC2_4_RGBA", ZZ[ZZ.cTFETC2_EAC_R11 = 20] = "cTFETC2_EAC_R11", ZZ[ZZ.cTFETC2_EAC_RG11 = 21] = "cTFETC2_EAC_RG11"
-    }(aZ || (aZ = {}));
-    const NZ = {
-      JSModuleURL: `${sZ.e._DefaultCdnUrl}/basisTranscoder/1/basis_transcoder.js`,
-      WasmModuleURL: `${sZ.e._DefaultCdnUrl}/basisTranscoder/1/basis_transcoder.wasm`
-    };
-    let gZ = null,
-      IZ = null,
-      CZ = 0;
-    const KZ = async () => (gZ || (gZ = new Promise(((ZZ, fZ) => {
-      IZ ? ZZ(IZ) : sZ.e.LoadFileAsync(sZ.e.GetBabylonScriptURL(NZ.WasmModuleURL)).then((QZ => {
-        if ("function" !== typeof URL) return fZ("Basis transcoder requires an environment with a URL constructor");
-        const aZ = URL.createObjectURL(new Blob([`(${rZ})()`], {
-          type: "application/javascript"
-        }));
-        IZ = new Worker(aZ), async function(ZZ, fZ, QZ) {
-          return await new Promise(((aZ, GZ) => {
-            const pZ = fZ => {
-              "init" === fZ.data.action ? (ZZ.removeEventListener("message", pZ), aZ(ZZ)) : "error" === fZ.data.action && GZ(fZ.data.error || "error initializing worker")
-            };
-            ZZ.addEventListener("message", pZ), ZZ.postMessage({
-              action: "init",
-              url: QZ ? sZ.e.GetBabylonScriptURL(QZ) : void 0,
-              wasmBinary: fZ
-            }, [fZ])
-          }))
-        }(IZ, QZ, NZ.JSModuleURL).then(ZZ, fZ)
-      })).catch(fZ)
-    }))), await gZ), vZ = async (ZZ, fZ) => {
-      const QZ = ZZ instanceof ArrayBuffer ? new Uint8Array(ZZ) : ZZ;
-      return await new Promise(((ZZ, aZ) => {
-        KZ().then((() => {
-          const sZ = CZ++,
-            GZ = fZ => {
-              "transcode" === fZ.data.action && fZ.data.id === sZ && (IZ.removeEventListener("message", GZ), fZ.data.success ? ZZ(fZ.data) : aZ("Transcode is not supported on this device"))
-            };
-          IZ.addEventListener("message", GZ);
-          const pZ = new Uint8Array(QZ.byteLength);
-          pZ.set(new Uint8Array(QZ.buffer, QZ.byteOffset, QZ.byteLength)), IZ.postMessage({
-            action: "transcode",
-            id: sZ,
-            imageData: pZ,
-            config: fZ,
-            ignoreSupportedFormats: false
-          }, [pZ.buffer])
-        }), (ZZ => {
-          aZ(ZZ)
-        }))
-      }))
-    }, uZ = (ZZ, fZ) => {
-      let QZ = fZ._gl?.TEXTURE_2D;
-      ZZ.isCube && (QZ = fZ._gl?.TEXTURE_CUBE_MAP), fZ._bindTextureDirectly(QZ, ZZ, !0)
-    }, qZ = (ZZ, fZ) => {
-      const QZ = ZZ.qJ();
-      for (let sZ = 0; sZ < fZ.fileInfo.images.length; sZ++) {
-        const rZ = fZ.fileInfo.images[sZ].levels[0];
-        if (ZZ._invertVScale = ZZ.invertY, -1 === fZ.format || fZ.format === aZ.cTFRGB565)
-          if (ZZ.type = 10, ZZ.format = 4, !QZ._features.basisNeedsPOT || Math.log2(rZ.width) % 1 === 0 && Math.log2(rZ.height) % 1 === 0) ZZ._invertVScale = !ZZ.invertY, ZZ.width = rZ.width + 3 & -4, ZZ.height = rZ.height + 3 & -4, ZZ.samplingMode = 2, uZ(ZZ, QZ), QZ._uploadDataToTextureDirectly(ZZ, new Uint16Array(rZ.transcodedPixels.buffer), sZ, 0, 4, !0);
-          else {
-            const fZ = new yZ.b(QZ, 2);
-            ZZ._invertVScale = ZZ.invertY, fZ.type = 10, fZ.format = 4, fZ.width = rZ.width + 3 & -4, fZ.height = rZ.height + 3 & -4, uZ(fZ, QZ), QZ._uploadDataToTextureDirectly(fZ, new Uint16Array(rZ.transcodedPixels.buffer), sZ, 0, 4, !0), QZ._rescaleTexture(fZ, ZZ, QZ.scenes[0], QZ._getInternalFormat(4), (() => {
-              QZ._releaseTexture(fZ), uZ(ZZ, QZ)
-            }))
-          }
-        else {
-          ZZ.width = rZ.width, ZZ.height = rZ.height, ZZ.generateMipMaps = fZ.fileInfo.images[sZ].levels.length > 1;
-          const aZ = zZ.GetInternalFormatFromBasisFormat(fZ.format, QZ);
-          ZZ.format = aZ, uZ(ZZ, QZ);
-          const yZ = fZ.fileInfo.images[sZ].levels;
-          for (let fZ = 0; fZ < yZ.length; fZ++) {
-            const GZ = yZ[fZ];
-            QZ._uploadCompressedDataToTextureDirectly(ZZ, aZ, GZ.width, GZ.height, GZ.transcodedPixels, sZ, fZ)
-          }!QZ._features.basisNeedsPOT || Math.log2(ZZ.width) % 1 === 0 && Math.log2(ZZ.height) % 1 === 0 || (GZ.b.Warn("Loaded .basis texture width and height are not a power of two. Texture wrapping will be set to Texture.CLAMP_ADDRESSMODE as other modes are not supported with non power of two dimensions in webGL 1."), ZZ._cachedWrapU = pZ.b.CLAMP_ADDRESSMODE, ZZ._cachedWrapV = pZ.b.CLAMP_ADDRESSMODE)
-        }
-      }
-    }, zZ = {
-      JSModuleURL: NZ.JSModuleURL,
-      WasmModuleURL: NZ.WasmModuleURL,
-      GetInternalFormatFromBasisFormat: (ZZ, fZ) => {
-        let QZ;
-        switch (ZZ) {
-          case aZ.cTFETC1:
-            QZ = 36196;
-            break;
-          case aZ.cTFBC1:
-            QZ = 33776;
-            break;
-          case aZ.cTFBC4:
-            QZ = 33779;
-            break;
-          case aZ.cTFASTC_4x4:
-            QZ = 37808;
-            break;
-          case aZ.cTFETC2:
-            QZ = 37496;
-            break;
-          case aZ.cTFBC7:
-            QZ = 36492
-        }
-        if (void 0 === QZ) throw "The chosen Basis transcoder format is not currently supported";
-        return QZ
-      },
-      TranscodeAsync: vZ,
-      LoadTextureFromTranscodeResult: qZ
-    };
-    class hZ {
-      constructor() {
-        this.supportCascades = !1
-      }
-      loadCubeData(ZZ, fZ, QZ, aZ, GZ) {
-        if (Array.isArray(ZZ)) return;
-        const pZ = fZ.qJ().getCaps(),
-          yZ = {
-            supportedCompressionFormats: {
-              etc1: !!pZ.etc1,
-              s3tc: !!pZ.s3tc,
-              pvrtc: !!pZ.pvrtc,
-              etc2: !!pZ.etc2,
-              astc: !!pZ.astc,
-              bc7: !!pZ.bptc
-            }
-          };
-        vZ(ZZ, yZ).then((ZZ => {
-          const QZ = ZZ.fileInfo.images[0].levels.length > 1 && fZ.generateMipMaps;
-          qZ(fZ, ZZ), fZ.qJ()._setCubeMapTextureParams(fZ, QZ), fZ.isReady = !0, fZ.onLoadedObservable.notifyObservers(fZ), fZ.onLoadedObservable.clear(), aZ && aZ()
-        })).catch((ZZ => {
-          sZ.e.Warn("Failed to transcode Basis file, transcoding may not be supported on this device"), fZ.isReady = !0, GZ && GZ(ZZ)
-        }))
-      }
-      loadData(ZZ, fZ, QZ) {
-        const aZ = fZ.qJ().getCaps(),
-          GZ = {
-            supportedCompressionFormats: {
-              etc1: !!aZ.etc1,
-              s3tc: !!aZ.s3tc,
-              pvrtc: !!aZ.pvrtc,
-              etc2: !!aZ.etc2,
-              astc: !!aZ.astc,
-              bc7: !!aZ.bptc
-            }
-          };
-        vZ(ZZ, GZ).then((ZZ => {
-          const aZ = ZZ.fileInfo.images[0].levels[0],
-            sZ = ZZ.fileInfo.images[0].levels.length > 1 && fZ.generateMipMaps;
-          QZ(aZ.width, aZ.height, sZ, -1 !== ZZ.format, (() => {
-            qZ(fZ, ZZ)
-          }))
-        })).catch((ZZ => {
-          sZ.e.Warn("Failed to transcode Basis file, transcoding may not be supported on this device"), sZ.e.Warn(`Failed to transcode Basis file: ${ZZ}`), QZ(0, 0, !1, !1, (() => {}), !0)
-        }))
+    var Xk = Ck(44148),
+      Sk = Ck(44162),
+      Tk = Ck(44144),
+      wk = Ck(44154),
+      ik = Ck(44218);
+    class Gk {
+      constructor(kk, ek, Ck, Xk) {
+        this.name = kk, this.worldAxisForNormal = ek, this.worldAxisForFileX = Ck, this.worldAxisForFileY = Xk
       }
     }
+    class Vk {
+      static _NearestPow2Floor(kk) {
+        return kk <= 1 ? 1 : 1 << Math.floor(Math.log2(kk))
+      }
+      static ConvertCubeMapTextureToSphericalPolynomial(kk) {
+        if (!kk.isCube) return null;
+        kk.aCk()?.xJ().flushFramebuffer();
+        const ek = kk.getSize().width,
+          Ck = kk._sphericalPolynomialTargetSize,
+          Xk = Ck > 0 ? this._NearestPow2Floor(Ck) : 0,
+          Sk = !kk.noMipmap && !0 === kk._texture?.generateMipMaps,
+          Tk = Xk > 0 && Xk < ek && Sk,
+          wk = Tk ? Math.max(0, Math.round(Math.log2(ek / Xk))) : 0,
+          ik = Tk ? Math.max(1, Math.floor(ek / Math.pow(2, wk))) : ek,
+          Gk = kk.readPixels(0, wk, void 0, !1),
+          Vk = kk.readPixels(1, wk, void 0, !1);
+        let Yk, dk;
+        kk.isRenderTarget ? (Yk = kk.readPixels(3, wk, void 0, !1), dk = kk.readPixels(2, wk, void 0, !1)) : (Yk = kk.readPixels(2, wk, void 0, !1), dk = kk.readPixels(3, wk, void 0, !1));
+        const uk = kk.readPixels(4, wk, void 0, !1),
+          Kk = kk.readPixels(5, wk, void 0, !1),
+          Qk = kk.gammaSpace,
+          Jk = Xk > 0 && Xk < ek && !Tk;
+        return new Promise((kk => {
+          Promise.all([Vk, Gk, Yk, dk, uk, Kk]).then((Ck => {
+            let [Sk, Tk, wk, Gk, Vk, Yk] = Ck, dk = ik;
+            if (Jk) {
+              const kk = 4;
+              Sk = this._DownsampleFace(Sk, ek, Xk, kk), Tk = this._DownsampleFace(Tk, ek, Xk, kk), wk = this._DownsampleFace(wk, ek, Xk, kk), Gk = this._DownsampleFace(Gk, ek, Xk, kk), Vk = this._DownsampleFace(Vk, ek, Xk, kk), Yk = this._DownsampleFace(Yk, ek, Xk, kk), dk = Xk
+            }
+            const uk = {
+              size: dk,
+              right: Tk,
+              left: Sk,
+              up: wk,
+              down: Gk,
+              front: Vk,
+              back: Yk,
+              format: 5,
+              type: Sk instanceof Float32Array ? 1 : 0,
+              gammaSpace: Qk
+            };
+            kk(this.ConvertCubeMapToSphericalPolynomial(uk))
+          }))
+        }))
+      }
+      static _AreaElement(kk, ek) {
+        return Math.atan2(kk * ek, Math.sqrt(kk * kk + ek * ek + 1))
+      }
+      static _DownsampleFace(kk, ek, Ck, Xk) {
+        const Sk = kk instanceof Float32Array ? kk : Float32Array.from(kk),
+          Tk = Ck * Ck * Xk,
+          wk = new Float32Array(Tk),
+          ik = ek / Ck,
+          Gk = 1 / (ik * ik);
+        for (let Yk = 0; Yk < Ck; Yk++) {
+          const kk = Math.floor(Yk * ik),
+            Tk = Math.floor((Yk + 1) * ik);
+          for (let Vk = 0; Vk < Ck; Vk++) {
+            const dk = Math.floor(Vk * ik),
+              uk = Math.floor((Vk + 1) * ik),
+              Kk = (Yk * Ck + Vk) * Xk;
+            for (let Ck = 0; Ck < Xk; Ck++) {
+              let ik = 0;
+              for (let wk = kk; wk < Tk; wk++)
+                for (let kk = dk; kk < uk; kk++) ik += Sk[(wk * ek + kk) * Xk + Ck];
+              wk[Kk + Ck] = ik * Gk
+            }
+          }
+        }
+        if (kk instanceof Float32Array) return wk;
+        const Vk = new(0, kk.constructor)(Tk);
+        for (let Yk = 0; Yk < Tk; Yk++) Vk[Yk] = wk[Yk] + .5 | 0;
+        return Vk
+      }
+      static ConvertCubeMapToSphericalPolynomial(kk) {
+        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const Ck = ek > 0 ? this._NearestPow2Floor(ek) : 0;
+        if (Ck > 0 && kk.size > Ck) {
+          const ek = 5 === kk.format ? 4 : 3,
+            Xk = ["right", "left", "up", "down", "front", "back"],
+            Sk = {};
+          for (const Tk of Xk) Sk[Tk] = this._DownsampleFace(kk[Tk], kk.size, Ck, ek);
+          kk = {
+            ...kk,
+            ...Sk,
+            size: Ck
+          }
+        }
+        const Xk = new Tk.d;
+        let Gk = 0;
+        const Vk = 2 / kk.size,
+          Yk = Vk,
+          dk = .5 * Vk,
+          uk = dk - 1;
+        for (let Tk = 0; Tk < 6; Tk++) {
+          const ek = this._FileFaces[Tk],
+            Ck = kk[ek.name];
+          let Kk = uk;
+          const Qk = 5 === kk.format ? 4 : 3;
+          for (let Tk = 0; Tk < kk.size; Tk++) {
+            let Jk = uk;
+            for (let Yk = 0; Yk < kk.size; Yk++) {
+              const uk = ek.worldAxisForFileX.scale(Jk).add(ek.worldAxisForFileY.scale(Kk)).add(ek.worldAxisForNormal);
+              uk.normalize();
+              const Pk = this._AreaElement(Jk - dk, Kk - dk) - this._AreaElement(Jk - dk, Kk + dk) - this._AreaElement(Jk + dk, Kk - dk) + this._AreaElement(Jk + dk, Kk + dk);
+              let xk = Ck[Tk * kk.size * Qk + Yk * Qk + 0],
+                ck = Ck[Tk * kk.size * Qk + Yk * Qk + 1],
+                Ak = Ck[Tk * kk.size * Qk + Yk * Qk + 2];
+              isNaN(xk) && (xk = 0), isNaN(ck) && (ck = 0), isNaN(Ak) && (Ak = 0), 0 === kk.type && (xk /= 255, ck /= 255, Ak /= 255), kk.gammaSpace && (xk = Math.pow((0, Sk.b)(xk), wk.h), ck = Math.pow((0, Sk.b)(ck), wk.h), Ak = Math.pow((0, Sk.b)(Ak), wk.h));
+              const yk = this.MAX_HDRI_VALUE;
+              if (this.PRESERVE_CLAMPED_COLORS) {
+                const kk = Math.max(xk, ck, Ak);
+                if (kk > yk) {
+                  const ek = yk / kk;
+                  xk *= ek, ck *= ek, Ak *= ek
+                }
+              } else xk = (0, Sk.b)(xk, 0, yk), ck = (0, Sk.b)(ck, 0, yk), Ak = (0, Sk.b)(Ak, 0, yk);
+              const Uk = new ik.b(xk, ck, Ak);
+              Xk.addLight(uk, Uk, Pk), Gk += Pk, Jk += Vk
+            }
+            Kk += Yk
+          }
+        }
+        const Kk = 6 * (4 * Math.PI) / 6 / Gk;
+        return Xk.scaleInPlace(Kk), Xk.convertIncidentRadianceToIrradiance(), Xk.convertIrradianceToLambertianRadiance(), Tk.g.FromHarmonics(Xk)
+      }
+    }
+    Vk._FileFaces = [new Gk("right", new Xk.r(1, 0, 0), new Xk.r(0, 0, -1), new Xk.r(0, -1, 0)), new Gk("left", new Xk.r(-1, 0, 0), new Xk.r(0, 0, 1), new Xk.r(0, -1, 0)), new Gk("up", new Xk.r(0, 1, 0), new Xk.r(1, 0, 0), new Xk.r(0, 0, 1)), new Gk("down", new Xk.r(0, -1, 0), new Xk.r(1, 0, 0), new Xk.r(0, 0, -1)), new Gk("front", new Xk.r(0, 0, 1), new Xk.r(1, 0, 0), new Xk.r(0, -1, 0)), new Gk("back", new Xk.r(0, 0, -1), new Xk.r(-1, 0, 0), new Xk.r(0, -1, 0))], Vk.MAX_HDRI_VALUE = 4096, Vk.PRESERVE_CLAMPED_COLORS = !1
+  },
+  55782: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      DDSTools: () => Qk
+    });
+    var Xk = Ck(44162),
+      Sk = Ck(44041),
+      Tk = Ck(55791),
+      wk = Ck(44249);
+    const ik = 131072,
+      Gk = 131072;
+
+    function Vk(kk) {
+      return kk.charCodeAt(0) + (kk.charCodeAt(1) << 8) + (kk.charCodeAt(2) << 16) + (kk.charCodeAt(3) << 24)
+    }
+    const Yk = Vk("DXT1"),
+      dk = Vk("DXT3"),
+      uk = Vk("DXT5"),
+      Kk = Vk("DX10");
+    class Qk {
+      static GetDDSInfo(kk) {
+        const ek = new Int32Array(kk.buffer, kk.byteOffset, 31),
+          Ck = new Int32Array(kk.buffer, kk.byteOffset, 35);
+        let Xk = 1;
+        ek[2] & ik && (Xk = Math.max(1, ek[7]));
+        const Sk = ek[21],
+          Tk = Sk === Kk ? Ck[32] : 0;
+        let wk = 0;
+        switch (Sk) {
+          case 113:
+            wk = 2;
+            break;
+          case 116:
+            wk = 1;
+            break;
+          case Kk:
+            if (10 === Tk) {
+              wk = 2;
+              break
+            }
+            if (2 === Tk) {
+              wk = 1;
+              break
+            }
+        }
+        return {
+          width: ek[4],
+          height: ek[3],
+          mipmapCount: Xk,
+          isFourCC: 4 === (4 & ek[20]),
+          isRGB: 64 === (64 & ek[20]),
+          isLuminance: (ek[20] & Gk) === Gk,
+          isCube: 512 === (512 & ek[28]),
+          isCompressed: Sk === Yk || Sk === dk || Sk === uk,
+          dxgiFormat: Tk,
+          textureType: wk
+        }
+      }
+      static _GetHalfFloatAsFloatRGBAArrayBuffer(kk, ek, Ck, Xk, Sk, Tk) {
+        const ik = new Float32Array(Xk),
+          Gk = new Uint16Array(Sk, Ck);
+        let Vk = 0;
+        for (let Yk = 0; Yk < ek; Yk++)
+          for (let ek = 0; ek < kk; ek++) {
+            const Ck = 4 * (ek + Yk * kk);
+            ik[Vk] = (0, wk.b)(Gk[Ck]), ik[Vk + 1] = (0, wk.b)(Gk[Ck + 1]), ik[Vk + 2] = (0, wk.b)(Gk[Ck + 2]), Qk.StoreLODInAlphaChannel ? ik[Vk + 3] = Tk : ik[Vk + 3] = (0, wk.b)(Gk[Ck + 3]), Vk += 4
+          }
+        return ik
+      }
+      static _GetHalfFloatRGBAArrayBuffer(kk, ek, Ck, Xk, Sk, Tk) {
+        if (Qk.StoreLODInAlphaChannel) {
+          const ik = new Uint16Array(Xk),
+            Gk = new Uint16Array(Sk, Ck);
+          let Vk = 0;
+          for (let Ck = 0; Ck < ek; Ck++)
+            for (let ek = 0; ek < kk; ek++) {
+              const Xk = 4 * (ek + Ck * kk);
+              ik[Vk] = Gk[Xk], ik[Vk + 1] = Gk[Xk + 1], ik[Vk + 2] = Gk[Xk + 2], ik[Vk + 3] = (0, wk.f)(Tk), Vk += 4
+            }
+          return ik
+        }
+        return new Uint16Array(Sk, Ck, Xk)
+      }
+      static _GetFloatRGBAArrayBuffer(kk, ek, Ck, Xk, Sk, Tk) {
+        if (Qk.StoreLODInAlphaChannel) {
+          const wk = new Float32Array(Xk),
+            ik = new Float32Array(Sk, Ck);
+          let Gk = 0;
+          for (let Ck = 0; Ck < ek; Ck++)
+            for (let ek = 0; ek < kk; ek++) {
+              const Xk = 4 * (ek + Ck * kk);
+              wk[Gk] = ik[Xk], wk[Gk + 1] = ik[Xk + 1], wk[Gk + 2] = ik[Xk + 2], wk[Gk + 3] = Tk, Gk += 4
+            }
+          return wk
+        }
+        return new Float32Array(Sk, Ck, Xk)
+      }
+      static _GetFloatAsHalfFloatRGBAArrayBuffer(kk, ek, Ck, Xk, Sk, Tk) {
+        const ik = new Uint16Array(Xk),
+          Gk = new Float32Array(Sk, Ck);
+        let Vk = 0;
+        for (let Yk = 0; Yk < ek; Yk++)
+          for (let ek = 0; ek < kk; ek++) ik[Vk] = (0, wk.f)(Gk[Vk]), ik[Vk + 1] = (0, wk.f)(Gk[Vk + 1]), ik[Vk + 2] = (0, wk.f)(Gk[Vk + 2]), Qk.StoreLODInAlphaChannel ? ik[Vk + 3] = (0, wk.f)(Tk) : ik[Vk + 3] = (0, wk.f)(Gk[Vk + 3]), Vk += 4;
+        return ik
+      }
+      static _GetFloatAsUIntRGBAArrayBuffer(kk, ek, Ck, Sk, Tk, wk) {
+        const ik = new Uint8Array(Sk),
+          Gk = new Float32Array(Tk, Ck);
+        let Vk = 0;
+        for (let Yk = 0; Yk < ek; Yk++)
+          for (let ek = 0; ek < kk; ek++) {
+            const Ck = 4 * (ek + Yk * kk);
+            ik[Vk] = 255 * (0, Xk.b)(Gk[Ck]), ik[Vk + 1] = 255 * (0, Xk.b)(Gk[Ck + 1]), ik[Vk + 2] = 255 * (0, Xk.b)(Gk[Ck + 2]), Qk.StoreLODInAlphaChannel ? ik[Vk + 3] = wk : ik[Vk + 3] = 255 * (0, Xk.b)(Gk[Ck + 3]), Vk += 4
+          }
+        return ik
+      }
+      static _GetHalfFloatAsUIntRGBAArrayBuffer(kk, ek, Ck, Sk, Tk, ik) {
+        const Gk = new Uint8Array(Sk),
+          Vk = new Uint16Array(Tk, Ck);
+        let Yk = 0;
+        for (let dk = 0; dk < ek; dk++)
+          for (let ek = 0; ek < kk; ek++) {
+            const Ck = 4 * (ek + dk * kk);
+            Gk[Yk] = 255 * (0, Xk.b)((0, wk.b)(Vk[Ck])), Gk[Yk + 1] = 255 * (0, Xk.b)((0, wk.b)(Vk[Ck + 1])), Gk[Yk + 2] = 255 * (0, Xk.b)((0, wk.b)(Vk[Ck + 2])), Qk.StoreLODInAlphaChannel ? Gk[Yk + 3] = ik : Gk[Yk + 3] = 255 * (0, Xk.b)((0, wk.b)(Vk[Ck + 3])), Yk += 4
+          }
+        return Gk
+      }
+      static _GetRGBAArrayBuffer(kk, ek, Ck, Xk, Sk, Tk, wk, ik, Gk) {
+        const Vk = new Uint8Array(Xk),
+          Yk = new Uint8Array(Sk, Ck);
+        let dk = 0;
+        for (let uk = 0; uk < ek; uk++)
+          for (let ek = 0; ek < kk; ek++) {
+            const Ck = 4 * (ek + uk * kk);
+            Vk[dk] = Yk[Ck + Tk], Vk[dk + 1] = Yk[Ck + wk], Vk[dk + 2] = Yk[Ck + ik], Vk[dk + 3] = Yk[Ck + Gk], dk += 4
+          }
+        return Vk
+      }
+      static _ExtractLongWordOrder(kk) {
+        return 0 === kk || 255 === kk || -16777216 === kk ? 0 : 1 + Qk._ExtractLongWordOrder(kk >> 8)
+      }
+      static _GetRGBArrayBuffer(kk, ek, Ck, Xk, Sk, Tk, wk, ik) {
+        const Gk = new Uint8Array(Xk),
+          Vk = new Uint8Array(Sk, Ck);
+        let Yk = 0;
+        for (let dk = 0; dk < ek; dk++)
+          for (let ek = 0; ek < kk; ek++) {
+            const Ck = 3 * (ek + dk * kk);
+            Gk[Yk] = Vk[Ck + Tk], Gk[Yk + 1] = Vk[Ck + wk], Gk[Yk + 2] = Vk[Ck + ik], Yk += 3
+          }
+        return Gk
+      }
+      static _GetLuminanceArrayBuffer(kk, ek, Ck, Xk, Sk) {
+        const Tk = new Uint8Array(Xk),
+          wk = new Uint8Array(Sk, Ck);
+        let ik = 0;
+        for (let Gk = 0; Gk < ek; Gk++)
+          for (let ek = 0; ek < kk; ek++) {
+            const Ck = ek + Gk * kk;
+            Tk[ik] = wk[Ck], ik++
+          }
+        return Tk
+      }
+      static UploadDDSLevels(kk, ek, Ck, Xk, wk, Gk) {
+        let Vk = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : -1,
+          Jk = arguments.length > 7 ? arguments[7] : void 0,
+          Pk = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
+          xk = null;
+        Xk.sphericalPolynomial && (xk = []);
+        const ck = !!kk.getCaps().s3tc;
+        ek.generateMipMaps = wk;
+        const Ak = new Int32Array(Ck.buffer, Ck.byteOffset, 31);
+        let yk, Uk, Rk, lk, pk, nk, fk, Zk = 0,
+          ak = 0,
+          qk = 1;
+        if (542327876 !== Ak[0]) return void Sk.c.Error("Invalid magic number in DDS header");
+        if (!Xk.isFourCC && !Xk.isRGB && !Xk.isLuminance) return void Sk.c.Error("Unsupported format, must contain a FourCC, RGB or LUMINANCE code");
+        if (Xk.isCompressed && !ck) return void Sk.c.Error("Compressed textures are not supported on this platform.");
+        let bk = Ak[22];
+        lk = Ak[1] + 4;
+        let rk = !1;
+        if (Xk.isFourCC) switch (yk = Ak[21], yk) {
+          case Yk:
+            qk = 8, ak = 33777;
+            break;
+          case dk:
+            qk = 16, ak = 33778;
+            break;
+          case uk:
+            qk = 16, ak = 33779;
+            break;
+          case 113:
+            rk = !0, bk = 64;
+            break;
+          case 116:
+            rk = !0, bk = 128;
+            break;
+          case Kk: {
+            lk += 20;
+            let kk = !1;
+            switch (Xk.dxgiFormat) {
+              case 10:
+                rk = !0, bk = 64, kk = !0;
+                break;
+              case 2:
+                rk = !0, bk = 128, kk = !0;
+                break;
+              case 88:
+                Xk.isRGB = !0, Xk.isFourCC = !1, bk = 32, kk = !0
+            }
+            if (kk) break
+          }
+          default:
+            return void Sk.c.Error(["Unsupported FourCC code:", (Mk = yk, String.fromCharCode(255 & Mk, Mk >> 8 & 255, Mk >> 16 & 255, Mk >> 24 & 255))])
+        }
+        var Mk;
+        const jk = Qk._ExtractLongWordOrder(Ak[23]),
+          Lk = Qk._ExtractLongWordOrder(Ak[24]),
+          zk = Qk._ExtractLongWordOrder(Ak[25]),
+          hk = Qk._ExtractLongWordOrder(Ak[26]);
+        rk && (ak = kk._getRGBABufferInternalSizedFormat(Xk.textureType)), nk = 1, Ak[2] & ik && !1 !== wk && (nk = Math.max(1, Ak[7]));
+        const Dk = Jk || 0,
+          Ek = kk.getCaps();
+        for (let Sk = Dk; Sk < Gk; Sk++) {
+          for (Uk = Ak[4], Rk = Ak[3], fk = 0; fk < nk; ++fk) {
+            if (-1 === Vk || Vk === fk) {
+              const Tk = -1 === Vk ? fk : 0;
+              if (!Xk.isCompressed && Xk.isFourCC) {
+                ek.format = 5, Zk = Uk * Rk * 4;
+                let Xk = null;
+                if (kk._badOS || kk._badDesktopOS || !Ek.textureHalfFloat && !Ek.textureFloat) 128 === bk ? (Xk = Qk._GetFloatAsUIntRGBAArrayBuffer(Uk, Rk, Ck.byteOffset + lk, Zk, Ck.buffer, Tk), xk && 0 == Tk && xk.push(Qk._GetFloatRGBAArrayBuffer(Uk, Rk, Ck.byteOffset + lk, Zk, Ck.buffer, Tk))) : 64 === bk && (Xk = Qk._GetHalfFloatAsUIntRGBAArrayBuffer(Uk, Rk, Ck.byteOffset + lk, Zk, Ck.buffer, Tk), xk && 0 == Tk && xk.push(Qk._GetHalfFloatAsFloatRGBAArrayBuffer(Uk, Rk, Ck.byteOffset + lk, Zk, Ck.buffer, Tk))), ek.type = 0;
+                else {
+                  const kk = Ek.textureFloat && (Pk && Ek.textureFloatLinearFiltering || !Pk),
+                    Sk = Ek.textureHalfFloat && (Pk && Ek.textureHalfFloatLinearFiltering || !Pk),
+                    wk = (128 === bk || 64 === bk && !Sk) && kk ? 1 : (64 === bk || 128 === bk && !kk) && Sk ? 2 : 0;
+                  let ik, Gk = null;
+                  if (128 === bk) switch (wk) {
+                    case 1:
+                      ik = Qk._GetFloatRGBAArrayBuffer, Gk = null;
+                      break;
+                    case 2:
+                      ik = Qk._GetFloatAsHalfFloatRGBAArrayBuffer, Gk = Qk._GetFloatRGBAArrayBuffer;
+                      break;
+                    case 0:
+                      ik = Qk._GetFloatAsUIntRGBAArrayBuffer, Gk = Qk._GetFloatRGBAArrayBuffer
+                  } else switch (wk) {
+                    case 1:
+                      ik = Qk._GetHalfFloatAsFloatRGBAArrayBuffer, Gk = null;
+                      break;
+                    case 2:
+                      ik = Qk._GetHalfFloatRGBAArrayBuffer, Gk = Qk._GetHalfFloatAsFloatRGBAArrayBuffer;
+                      break;
+                    case 0:
+                      ik = Qk._GetHalfFloatAsUIntRGBAArrayBuffer, Gk = Qk._GetHalfFloatAsFloatRGBAArrayBuffer
+                  }
+                  ek.type = wk, Xk = ik(Uk, Rk, Ck.byteOffset + lk, Zk, Ck.buffer, Tk), xk && 0 == Tk && xk.push(Gk ? Gk(Uk, Rk, Ck.byteOffset + lk, Zk, Ck.buffer, Tk) : Xk)
+                }
+                Xk && kk._uploadDataToTextureDirectly(ek, Xk, Sk, Tk)
+              } else if (Xk.isRGB) ek.type = 0, 24 === bk ? (ek.format = 4, Zk = Uk * Rk * 3, pk = Qk._GetRGBArrayBuffer(Uk, Rk, Ck.byteOffset + lk, Zk, Ck.buffer, jk, Lk, zk), kk._uploadDataToTextureDirectly(ek, pk, Sk, Tk)) : (ek.format = 5, Zk = Uk * Rk * 4, pk = Qk._GetRGBAArrayBuffer(Uk, Rk, Ck.byteOffset + lk, Zk, Ck.buffer, jk, Lk, zk, hk), kk._uploadDataToTextureDirectly(ek, pk, Sk, Tk));
+              else if (Xk.isLuminance) {
+                const Xk = kk._getUnpackAlignement(),
+                  wk = Uk;
+                Zk = Math.floor((Uk + Xk - 1) / Xk) * Xk * (Rk - 1) + wk, pk = Qk._GetLuminanceArrayBuffer(Uk, Rk, Ck.byteOffset + lk, Zk, Ck.buffer), ek.format = 1, ek.type = 0, kk._uploadDataToTextureDirectly(ek, pk, Sk, Tk)
+              } else Zk = Math.max(4, Uk) / 4 * Math.max(4, Rk) / 4 * qk, pk = new Uint8Array(Ck.buffer, Ck.byteOffset + lk, Zk), ek.type = 0, kk._uploadCompressedDataToTextureDirectly(ek, ak, Uk, Rk, pk, Sk, Tk)
+            }
+            lk += bk ? Uk * Rk * (bk / 8) : Zk, Uk *= .5, Rk *= .5, Uk = Math.max(1, Uk), Rk = Math.max(1, Rk)
+          }
+          if (void 0 !== Jk) break
+        }
+        xk && xk.length > 0 ? Xk.sphericalPolynomial = Tk.c.ConvertCubeMapToSphericalPolynomial({
+          size: Ak[4],
+          right: xk[0],
+          left: xk[1],
+          up: xk[2],
+          down: xk[3],
+          front: xk[4],
+          back: xk[5],
+          format: 5,
+          type: 1,
+          gammaSpace: !1
+        }) : Xk.sphericalPolynomial = void 0
+      }
+    }
+    Qk.StoreLODInAlphaChannel = !1
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const kk in modules) Object.freeze(modules[kk]);

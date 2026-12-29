@@ -4820,6 +4820,24 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   color: #171d33
 }
 
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopTabs .BedwarsShopTab.BedwarsShopTabDone {
+  color: #fff;
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopTabs .BedwarsShopTab.BedwarsShopTabDone .svg-inline--fa,
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopTabs .BedwarsShopTab.BedwarsShopTabDone.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopTabs .BedwarsShopTab.BedwarsShopTabDone .svg-inline--fa path:only-of-type,
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopTabs .BedwarsShopTab.BedwarsShopTabDone.svg-inline--fa path:only-of-type {
+  stroke: #2e3a66;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
 .BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopTabs .BedwarsShopTab:disabled {
   --boxBackground: #171d33;
   color: #949494;
@@ -5135,7 +5153,21 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
 
 .BedwarsShopHost .BedwarsQuickBuyEditBar .BedwarsQuickBuyEditButton.BedwarsQuickBuyEditDone {
   --boxBackground: #ffb914;
-  color: #171d33
+  color: #fff;
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66
+}
+
+.BedwarsShopHost .BedwarsQuickBuyEditBar .BedwarsQuickBuyEditButton.BedwarsQuickBuyEditDone .svg-inline--fa,
+.BedwarsShopHost .BedwarsQuickBuyEditBar .BedwarsQuickBuyEditButton.BedwarsQuickBuyEditDone.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.BedwarsShopHost .BedwarsQuickBuyEditBar .BedwarsQuickBuyEditButton.BedwarsQuickBuyEditDone .svg-inline--fa path:only-of-type,
+.BedwarsShopHost .BedwarsQuickBuyEditBar .BedwarsQuickBuyEditButton.BedwarsQuickBuyEditDone.svg-inline--fa path:only-of-type {
+  stroke: #2e3a66;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
 }
 
 .BedwarsShopHost .BedwarsEditTile.BedwarsEditTilePinned,
@@ -5747,8 +5779,18 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   margin-bottom: 0
 }
 
-.PauseMenuScroll .PauseMenu .NewBadge {
-  flex-shrink: 0
+.PauseMenuScroll .PauseMenu .PauseMenuBadgedButton .ButtonBody {
+  overflow: visible;
+  position: static
+}
+
+.PauseMenuScroll .PauseMenu .PauseMenuBadgedButton .AchievementsTabCount,
+.PauseMenuScroll .PauseMenu .PauseMenuBadgedButton .NewBadge,
+.PauseMenuScroll .PauseMenu .PauseMenuBadgedButton .StoreMenuDot {
+  pointer-events: none;
+  position: absolute;
+  right: -.35rem;
+  top: -.35rem
 }
 
 .PauseMenuScroll .PauseMenu .PauseMenuIconRowLabelled>.NewButton,
@@ -5881,6 +5923,15 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   }
 }
 
+.PauseMenuHubProfileOpening {
+  align-self: stretch;
+  flex: 1 1;
+  isolation: isolate;
+  min-height: 0;
+  overflow: hidden;
+  position: relative
+}
+
 .PauseMenuScroll.PauseMenuHub .PauseMenuHubBackdrop {
   font-size: 2rem;
   inset: 0;
@@ -5915,8 +5966,7 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
 .PauseMenuScroll.PauseMenuHub .PauseMenuChristmasButton {
   --boxBackground: #b92727;
   --boxRimColour: #e73131;
-  --boxStripColour: #8b1d1d;
-  --buttonTextColour: #fdeaea
+  --boxStripColour: #8b1d1d
 }
 
 .PauseMenuScroll.PauseMenuHub .PauseMenuChristmasButton .ButtonClip {
@@ -7280,6 +7330,7 @@ html[data-app-covered] .WholeAppWrapper .StoreTile.StoreMemberCoresTile .StoreMe
   gap: .4rem;
   grid-area: art;
   justify-content: center;
+  max-height: 32rem;
   min-height: 12rem;
   min-width: 0
 }
@@ -11183,17 +11234,7 @@ html[data-app-covered] .WholeAppWrapper .SeasonPassTrack .SeasonPassTrackLabel.S
   cursor: grab
 }
 
-.SeasonPassTrack .SeasonPassTrackScroller[data-dragging] {
-  cursor: grabbing
-}
-
-.SeasonPassTrack .SeasonPassTrackScroller[data-dragging] .SeasonPassTrackColumnFinal .SeasonPassTrackRoad,
-.SeasonPassTrack .SeasonPassTrackScroller[data-dragging] .SeasonPassTrackColumnFinal .SeasonPassTrackSlot,
-.SeasonPassTrack .SeasonPassTrackScroller[data-dragging] .SeasonPassTrackRow {
-  pointer-events: none
-}
-
-.SeasonPassTrack .SeasonPassTrackScroller[data-dragging] .SeasonPassTrackRow .GoldButton {
+.SeasonPassTrack .SeasonPassTrackScroller[data-dragging] .SeasonPassTrackRow .GoldButton:active {
   --boxOffset: 0px
 }
 
@@ -11857,9 +11898,11 @@ html[data-app-covered] .WholeAppWrapper .SeasonPassTrack .SeasonPassTrackLabel.S
 
 .MatchReplayCard {
   align-items: center;
+  box-sizing: border-box;
   color: #fff;
   display: flex;
   gap: .75rem;
+  max-width: 100%;
   padding: .4rem .6rem .4rem 1rem;
   pointer-events: auto
 }
@@ -11912,9 +11955,4 @@ html[data-app-covered] .WholeAppWrapper .SeasonPassTrack .SeasonPassTrackLabel.S
   justify-content: center;
   padding: .5rem 1rem 2rem;
   width: 100%
-}
-
-.MatchReplayMenuRow .MatchReplayCard {
-  box-sizing: border-box;
-  max-width: 100%
 }

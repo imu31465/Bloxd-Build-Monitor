@@ -1,587 +1,556 @@
 export const id = 274;
 export const ids = [273, 274];
 export const modules = {
-  39697: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => rZ
+  55272: (kk, ek, Ck) => {
+    Ck.r(ek), Ck.d(ek, {
+      CharacterPreview: () => Rk
     });
-    var aZ = QZ(5822),
-      sZ = QZ(1509),
-      GZ = QZ(5876),
-      pZ = QZ(1909),
-      yZ = QZ(1395);
+    var Xk = Ck(1363),
+      Sk = Ck.n(Xk),
+      Tk = Ck(62),
+      wk = Ck(6367),
+      ik = Ck(758),
+      Gk = Ck(5199),
+      Vk = Ck(5027),
+      Yk = Ck(40190),
+      dk = Ck(6318),
+      uk = Ck(116),
+      Kk = Ck(42290),
+      Qk = Ck(5044),
+      Jk = Ck(1644),
+      Pk = Ck(5018),
+      xk = Ck(5035),
+      ck = Ck(39768),
+      Ak = Ck(1402);
 
-    function rZ(ZZ) {
+    function yk(kk, ek, Ck, Xk) {
       let {
-        text: fZ,
-        shareLabel: QZ
-      } = ZZ;
-      const {
-        t: rZ
-      } = (0, sZ.J)(), [NZ, gZ] = (0, GZ.l)(), IZ = void 0 !== QZ && (0, GZ.e)();
-      return (0, yZ.jsxs)("div", {
-        className: "CopyTextRow",
-        children: [(0, yZ.jsx)("div", {
-          className: "CopyTextRowText",
-          children: fZ
-        }), (0, yZ.jsx)(pZ.d, {
-          className: "CopyTextRowButton",
-          onClick: () => {
-            IZ ? (0, GZ.h)(fZ, {
-              useShareSheet: !0,
-              onOutcome: ZZ => {
-                "copied" === ZZ && gZ()
-              }
-            }) : (0, aZ.h)(fZ).then(gZ, (ZZ => {
-              console.error("Failed to copy text:", ZZ)
-            }))
-          },
-          disabled: NZ,
-          children: NZ ? rZ("general:copied") : IZ ? QZ : rZ("general:copy")
-        })]
-      })
+        framing: Sk,
+        owner: Tk
+      } = Ck;
+      try {
+        (0, Jk.logClientErrorFromEveryPage)(ek, {
+          site: "characterPreview",
+          step: kk,
+          framing: Sk,
+          owner: Tk,
+          client: Yk.h.client(),
+          ...null === Xk || void 0 === Xk ? void 0 : Xk()
+        })
+      } catch (wk) {
+        console.warn("Failed to log the character preview's failure", wk)
+      }
     }
-  },
-  40054: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      DevPhoneTestOverlay: () => qZ
-    });
-    var aZ = QZ(74),
-      sZ = QZ(39488),
-      GZ = QZ(867),
-      pZ = QZ(736),
-      yZ = QZ(39697),
-      rZ = QZ(6494),
-      NZ = QZ(1608),
-      gZ = QZ(6542),
-      IZ = QZ(6546),
-      CZ = QZ(1395);
-    const KZ = "DevPhoneTest";
-
-    function vZ() {
-      const [ZZ, fZ] = (0, aZ.useState)((() => {
-        if ((0, IZ.k)(window.location.hostname, (0, gZ.j)())) return window.location.href;
-        const ZZ = (0, gZ.p)();
-        return null !== ZZ ? (0, IZ.q)(window.location.href, ZZ) : void 0
-      }));
-      return (0, aZ.useEffect)((() => {
-        if (void 0 !== ZZ) return;
-        let QZ = !0;
-        return async function() {
-          if ((0, GZ.h)(pZ.c.localDomain)) return pZ.c.localDomain;
-          try {
-            const ZZ = await fetch(GZ.b, {
-                cache: "no-store"
-              }),
-              {
-                addresses: fZ
-              } = await ZZ.json();
-            return Array.isArray(fZ) && "string" === typeof fZ[0] ? fZ[0] : null
-          } catch (ZZ) {
-            return console.warn("The dev server gave no LAN address for the phone link", ZZ), null
-          }
-        }().then((ZZ => {
-          QZ && fZ((0, IZ.l)(window.location.href, ZZ, (0, gZ.j)()))
-        })), () => {
-          QZ = !1
-        }
-      }), [ZZ]), ZZ
-    }
-
-    function uZ(ZZ) {
+    const Uk = new Set;
+    const Rk = (0, Tk.memo)((0, Tk.forwardRef)((function(kk, ek) {
       let {
-        text: fZ
-      } = ZZ;
-      const {
-        data: QZ,
-        size: GZ
-      } = (0, aZ.useMemo)((() => (0, sZ.encode)(fZ, {
-        ecc: "M",
-        border: 4
-      })), [fZ]), pZ = QZ.flatMap(((ZZ, fZ) => ZZ.map(((ZZ, QZ) => ZZ ? `M${QZ} ${fZ}h1v1h-1z` : "")))).join("");
-      return (0, CZ.jsxs)("svg", {
-        className: "DevPhoneTestQr",
-        viewBox: `0 0 ${GZ} ${GZ}`,
-        shapeRendering: "crispEdges",
-        role: "img",
-        "aria-label": fZ,
-        children: [(0, CZ.jsx)("rect", {
-          width: GZ,
-          height: GZ,
-          fill: "white"
-        }), (0, CZ.jsx)("path", {
-          d: pZ,
-          fill: "black"
-        })]
-      })
-    }
-
-    function qZ(ZZ) {
-      let {
-        onDismiss: fZ
-      } = ZZ;
-      const QZ = vZ(),
-        sZ = (0, aZ.useRef)({
-          run: 0,
-          at: -1 / 0
-        });
-      (0, rZ.e)("skipped"), (0, aZ.useEffect)((() => ((0, NZ.u)(KZ, {
-        overridesPause: !0
-      }), () => {
-        (0, NZ.r)(KZ)
-      })), []);
-      return (0, CZ.jsxs)("div", {
-        className: "DevPhoneTestOverlay",
-        children: [(0, CZ.jsxs)("h1", {
-          className: "DevPhoneTestTitle",
-          children: ["Test on your ", (0, CZ.jsx)("span", {
-            onClick: () => {
-              const ZZ = performance.now();
-              sZ.current = {
-                run: (0, IZ.i)(sZ.current.run, sZ.current.at, ZZ),
-                at: ZZ
-              }, sZ.current.run >= IZ.b && ((0, gZ.d)(), fZ())
-            },
-            children: "p"
-          }), "hone"]
-        }), null === QZ && (0, CZ.jsx)("p", {
-          className: "DevPhoneTestBody",
-          children: "Set localDomain in packages/shared/src/localConfigValues.ts to this computer's network address (e.g. 192.168.1.100), or for a build reached through a tunnel, open the link npm run dev:phone-forward prints."
-        }), null !== QZ && void 0 !== QZ && (0, CZ.jsxs)(CZ.Fragment, {
-          children: [(0, CZ.jsx)("p", {
-            className: "DevPhoneTestBody",
-            children: "Scan to open this page."
-          }), (0, CZ.jsx)(uZ, {
-            text: QZ
-          }), (0, CZ.jsx)(yZ.d, {
-            text: QZ,
-            shareLabel: "Send to phone"
-          })]
-        })]
-      })
-    }
-  },
-  39488: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      encode: () => iZ
-    });
-    var aZ = (ZZ => (ZZ[ZZ.Border = -1] = "Border", ZZ[ZZ.Data = 0] = "Data", ZZ[ZZ.Function = 1] = "Function", ZZ[ZZ.Position = 2] = "Position", ZZ[ZZ.Timing = 3] = "Timing", ZZ[ZZ.Alignment = 4] = "Alignment", ZZ))(aZ || {});
-    const sZ = [1, 0],
-      GZ = [2, 3],
-      pZ = [3, 2],
-      yZ = {
-        L: [0, 1],
-        M: sZ,
-        Q: GZ,
-        H: pZ
-      },
-      rZ = /^\d*$/,
-      NZ = /^[A-Z0-9 $%*+./:-]*$/,
-      gZ = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
-      IZ = 1,
-      CZ = 40,
-      KZ = [
-        [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
-        [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24, 24, 28, 28, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28],
-        [-1, 13, 22, 18, 26, 18, 24, 18, 22, 20, 24, 28, 26, 24, 20, 30, 24, 28, 28, 26, 30, 28, 30, 30, 30, 30, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
-        [-1, 17, 28, 22, 16, 22, 28, 26, 26, 24, 28, 24, 28, 22, 24, 24, 30, 28, 28, 26, 28, 30, 24, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
-      ],
-      vZ = [
-        [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12, 12, 12, 13, 14, 15, 16, 17, 18, 19, 19, 20, 21, 22, 24, 25],
-        [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5, 5, 8, 9, 9, 10, 10, 11, 13, 14, 16, 17, 17, 18, 20, 21, 23, 25, 26, 28, 29, 31, 33, 35, 37, 38, 40, 43, 45, 47, 49],
-        [-1, 1, 1, 2, 2, 4, 4, 6, 6, 8, 8, 8, 10, 12, 16, 12, 17, 16, 18, 21, 20, 23, 23, 25, 27, 29, 34, 34, 35, 38, 40, 43, 45, 48, 51, 53, 56, 59, 62, 65, 68],
-        [-1, 1, 1, 2, 4, 4, 4, 5, 6, 8, 8, 11, 11, 16, 16, 18, 16, 19, 21, 25, 25, 25, 34, 30, 32, 35, 37, 40, 42, 45, 48, 51, 54, 57, 60, 63, 66, 70, 74, 77, 81]
-      ];
-    class uZ {
-      constructor(ZZ, fZ, QZ, aZ) {
-        if (this.version = ZZ, this.ecc = fZ, ZZ < IZ || ZZ > CZ) throw new RangeError("Version value out of range");
-        if (aZ < -1 || aZ > 7) throw new RangeError("Mask value out of range");
-        this.size = 4 * ZZ + 17;
-        const sZ = Array.from({
-          length: this.size
-        }).fill(!1);
-        for (let pZ = 0; pZ < this.size; pZ++) this.modules.push(sZ.slice()), this.types.push(sZ.map((() => 0)));
-        this.drawFunctionPatterns();
-        const GZ = this.addEccAndInterleave(QZ);
-        if (this.drawCodewords(GZ), -1 === aZ) {
-          let ZZ = 1e9;
-          for (let fZ = 0; fZ < 8; fZ++) {
-            this.applyMask(fZ), this.drawFormatBits(fZ);
-            const QZ = this.getPenaltyScore();
-            QZ < ZZ && (aZ = fZ, ZZ = QZ), this.applyMask(fZ)
-          }
-        }
-        this.mask = aZ, this.applyMask(aZ), this.drawFormatBits(aZ)
-      }
-      size;
-      mask;
-      modules = [];
-      types = [];
-      getModule(ZZ, fZ) {
-        return ZZ >= 0 && ZZ < this.size && fZ >= 0 && fZ < this.size && this.modules[fZ][ZZ]
-      }
-      drawFunctionPatterns() {
-        for (let QZ = 0; QZ < this.size; QZ++) this.setFunctionModule(6, QZ, QZ % 2 === 0, aZ.Timing), this.setFunctionModule(QZ, 6, QZ % 2 === 0, aZ.Timing);
-        this.drawFinderPattern(3, 3), this.drawFinderPattern(this.size - 4, 3), this.drawFinderPattern(3, this.size - 4);
-        const ZZ = this.getAlignmentPatternPositions(),
-          fZ = ZZ.length;
-        for (let QZ = 0; QZ < fZ; QZ++)
-          for (let aZ = 0; aZ < fZ; aZ++) 0 === QZ && 0 === aZ || 0 === QZ && aZ === fZ - 1 || QZ === fZ - 1 && 0 === aZ || this.drawAlignmentPattern(ZZ[QZ], ZZ[aZ]);
-        this.drawFormatBits(0), this.drawVersion()
-      }
-      drawFormatBits(ZZ) {
-        const fZ = this.ecc[1] << 3 | ZZ;
-        let QZ = fZ;
-        for (let sZ = 0; sZ < 10; sZ++) QZ = QZ << 1 ^ 1335 * (QZ >>> 9);
-        const aZ = 21522 ^ (fZ << 10 | QZ);
-        for (let sZ = 0; sZ <= 5; sZ++) this.setFunctionModule(8, sZ, zZ(aZ, sZ));
-        this.setFunctionModule(8, 7, zZ(aZ, 6)), this.setFunctionModule(8, 8, zZ(aZ, 7)), this.setFunctionModule(7, 8, zZ(aZ, 8));
-        for (let sZ = 9; sZ < 15; sZ++) this.setFunctionModule(14 - sZ, 8, zZ(aZ, sZ));
-        for (let sZ = 0; sZ < 8; sZ++) this.setFunctionModule(this.size - 1 - sZ, 8, zZ(aZ, sZ));
-        for (let sZ = 8; sZ < 15; sZ++) this.setFunctionModule(8, this.size - 15 + sZ, zZ(aZ, sZ));
-        this.setFunctionModule(8, this.size - 8, !0)
-      }
-      drawVersion() {
-        if (this.version < 7) return;
-        let ZZ = this.version;
-        for (let QZ = 0; QZ < 12; QZ++) ZZ = ZZ << 1 ^ 7973 * (ZZ >>> 11);
-        const fZ = this.version << 12 | ZZ;
-        for (let QZ = 0; QZ < 18; QZ++) {
-          const ZZ = zZ(fZ, QZ),
-            aZ = this.size - 11 + QZ % 3,
-            sZ = Math.floor(QZ / 3);
-          this.setFunctionModule(aZ, sZ, ZZ), this.setFunctionModule(sZ, aZ, ZZ)
-        }
-      }
-      drawFinderPattern(ZZ, fZ) {
-        for (let QZ = -4; QZ <= 4; QZ++)
-          for (let sZ = -4; sZ <= 4; sZ++) {
-            const GZ = Math.max(Math.abs(sZ), Math.abs(QZ)),
-              pZ = ZZ + sZ,
-              yZ = fZ + QZ;
-            pZ >= 0 && pZ < this.size && yZ >= 0 && yZ < this.size && this.setFunctionModule(pZ, yZ, 2 !== GZ && 4 !== GZ, aZ.Position)
-          }
-      }
-      drawAlignmentPattern(ZZ, fZ) {
-        for (let QZ = -2; QZ <= 2; QZ++)
-          for (let sZ = -2; sZ <= 2; sZ++) this.setFunctionModule(ZZ + sZ, fZ + QZ, 1 !== Math.max(Math.abs(sZ), Math.abs(QZ)), aZ.Alignment)
-      }
-      setFunctionModule(ZZ, fZ, QZ) {
-        let sZ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : aZ.Function;
-        this.modules[fZ][ZZ] = QZ, this.types[fZ][ZZ] = sZ
-      }
-      addEccAndInterleave(ZZ) {
-        const fZ = this.version,
-          QZ = this.ecc;
-        if (ZZ.length !== dZ(fZ, QZ)) throw new RangeError("Invalid argument");
-        const aZ = vZ[QZ[0]][fZ],
-          sZ = KZ[QZ[0]][fZ],
-          GZ = Math.floor(XZ(fZ) / 8),
-          pZ = aZ - GZ % aZ,
-          yZ = Math.floor(GZ / aZ),
-          rZ = [],
-          NZ = function(ZZ) {
-            if (ZZ < 1 || ZZ > 255) throw new RangeError("Degree out of range");
-            const fZ = [];
-            for (let aZ = 0; aZ < ZZ - 1; aZ++) fZ.push(0);
-            fZ.push(1);
-            let QZ = 1;
-            for (let aZ = 0; aZ < ZZ; aZ++) {
-              for (let ZZ = 0; ZZ < fZ.length; ZZ++) fZ[ZZ] = tZ(fZ[ZZ], QZ), ZZ + 1 < fZ.length && (fZ[ZZ] ^= fZ[ZZ + 1]);
-              QZ = tZ(QZ, 2)
-            }
-            return fZ
-          }(sZ);
-        for (let IZ = 0, CZ = 0; IZ < aZ; IZ++) {
-          const fZ = ZZ.slice(CZ, CZ + yZ - sZ + (IZ < pZ ? 0 : 1));
-          CZ += fZ.length;
-          const QZ = EZ(fZ, NZ);
-          IZ < pZ && fZ.push(0), rZ.push(fZ.concat(QZ))
-        }
-        const gZ = [];
-        for (let IZ = 0; IZ < rZ[0].length; IZ++) rZ.forEach(((ZZ, fZ) => {
-          (IZ !== yZ - sZ || fZ >= pZ) && gZ.push(ZZ[IZ])
-        }));
-        return gZ
-      }
-      drawCodewords(ZZ) {
-        if (ZZ.length !== Math.floor(XZ(this.version) / 8)) throw new RangeError("Invalid argument");
-        let fZ = 0;
-        for (let QZ = this.size - 1; QZ >= 1; QZ -= 2) {
-          6 === QZ && (QZ = 5);
-          for (let aZ = 0; aZ < this.size; aZ++)
-            for (let sZ = 0; sZ < 2; sZ++) {
-              const GZ = QZ - sZ,
-                pZ = 0 === (QZ + 1 & 2) ? this.size - 1 - aZ : aZ;
-              !this.types[pZ][GZ] && fZ < 8 * ZZ.length && (this.modules[pZ][GZ] = zZ(ZZ[fZ >>> 3], 7 - (7 & fZ)), fZ++)
-            }
-        }
-      }
-      applyMask(ZZ) {
-        if (ZZ < 0 || ZZ > 7) throw new RangeError("Mask value out of range");
-        for (let fZ = 0; fZ < this.size; fZ++)
-          for (let QZ = 0; QZ < this.size; QZ++) {
-            let aZ;
-            switch (ZZ) {
-              case 0:
-                aZ = (QZ + fZ) % 2 === 0;
-                break;
-              case 1:
-                aZ = fZ % 2 === 0;
-                break;
-              case 2:
-                aZ = QZ % 3 === 0;
-                break;
-              case 3:
-                aZ = (QZ + fZ) % 3 === 0;
-                break;
-              case 4:
-                aZ = (Math.floor(QZ / 3) + Math.floor(fZ / 2)) % 2 === 0;
-                break;
-              case 5:
-                aZ = QZ * fZ % 2 + QZ * fZ % 3 === 0;
-                break;
-              case 6:
-                aZ = (QZ * fZ % 2 + QZ * fZ % 3) % 2 === 0;
-                break;
-              case 7:
-                aZ = ((QZ + fZ) % 2 + QZ * fZ % 3) % 2 === 0;
-                break;
-              default:
-                throw new Error("Unreachable")
-            }!this.types[fZ][QZ] && aZ && (this.modules[fZ][QZ] = !this.modules[fZ][QZ])
-          }
-      }
-      getPenaltyScore() {
-        let ZZ = 0;
-        for (let aZ = 0; aZ < this.size; aZ++) {
-          let fZ = !1,
-            QZ = 0;
-          const sZ = [0, 0, 0, 0, 0, 0, 0];
-          for (let GZ = 0; GZ < this.size; GZ++) this.modules[aZ][GZ] === fZ ? (QZ++, 5 === QZ ? ZZ += 3 : QZ > 5 && ZZ++) : (this.finderPenaltyAddHistory(QZ, sZ), fZ || (ZZ += 40 * this.finderPenaltyCountPatterns(sZ)), fZ = this.modules[aZ][GZ], QZ = 1);
-          ZZ += 40 * this.finderPenaltyTerminateAndCount(fZ, QZ, sZ)
-        }
-        for (let aZ = 0; aZ < this.size; aZ++) {
-          let fZ = !1,
-            QZ = 0;
-          const sZ = [0, 0, 0, 0, 0, 0, 0];
-          for (let GZ = 0; GZ < this.size; GZ++) this.modules[GZ][aZ] === fZ ? (QZ++, 5 === QZ ? ZZ += 3 : QZ > 5 && ZZ++) : (this.finderPenaltyAddHistory(QZ, sZ), fZ || (ZZ += 40 * this.finderPenaltyCountPatterns(sZ)), fZ = this.modules[GZ][aZ], QZ = 1);
-          ZZ += 40 * this.finderPenaltyTerminateAndCount(fZ, QZ, sZ)
-        }
-        for (let aZ = 0; aZ < this.size - 1; aZ++)
-          for (let fZ = 0; fZ < this.size - 1; fZ++) {
-            const QZ = this.modules[aZ][fZ];
-            QZ === this.modules[aZ][fZ + 1] && QZ === this.modules[aZ + 1][fZ] && QZ === this.modules[aZ + 1][fZ + 1] && (ZZ += 3)
-          }
-        let fZ = 0;
-        for (const aZ of this.modules) fZ = aZ.reduce(((ZZ, fZ) => ZZ + (fZ ? 1 : 0)), fZ);
-        const QZ = this.size * this.size;
-        return ZZ += 10 * (Math.ceil(Math.abs(20 * fZ - 10 * QZ) / QZ) - 1), ZZ
-      }
-      getAlignmentPatternPositions() {
-        if (1 === this.version) return [];
+        onReady: Ck,
+        onDrawn: Xk,
+        onLateDrawn: Jk,
+        onSetupFailed: Rk,
+        owner: lk = "other",
+        framing: pk = "player",
+        forcedCosmetics: nk,
+        QG: fk,
+        emotePlaySeq: Zk,
+        turntableFromYaw: ak = null,
+        openingTurn: qk = 0,
+        nametag: bk,
+        loadingCover: rk = !0,
+        loadingOutfit: Mk,
+        zoom: jk,
+        still: Lk = !1,
+        AS: zk = !1
+      } = kk;
+      const hk = (0, Tk.useRef)(null),
         {
-          const ZZ = Math.floor(this.version / 7) + 2,
-            fZ = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * ZZ - 2)),
-            QZ = [6];
-          for (let aZ = this.size - 7; QZ.length < ZZ; aZ -= fZ) QZ.splice(1, 0, aZ);
-          return QZ
-        }
-      }
-      finderPenaltyCountPatterns(ZZ) {
-        const fZ = ZZ[1],
-          QZ = fZ > 0 && ZZ[2] === fZ && ZZ[3] === 3 * fZ && ZZ[4] === fZ && ZZ[5] === fZ;
-        return (QZ && ZZ[0] >= 4 * fZ && ZZ[6] >= fZ ? 1 : 0) + (QZ && ZZ[6] >= 4 * fZ && ZZ[0] >= fZ ? 1 : 0)
-      }
-      finderPenaltyTerminateAndCount(ZZ, fZ, QZ) {
-        return ZZ && (this.finderPenaltyAddHistory(fZ, QZ), fZ = 0), fZ += this.size, this.finderPenaltyAddHistory(fZ, QZ), this.finderPenaltyCountPatterns(QZ)
-      }
-      finderPenaltyAddHistory(ZZ, fZ) {
-        0 === fZ[0] && (ZZ += this.size), fZ.pop(), fZ.unshift(ZZ)
-      }
-    }
-
-    function qZ(ZZ, fZ, QZ) {
-      if (fZ < 0 || fZ > 31 || ZZ >>> fZ !== 0) throw new RangeError("Value out of range");
-      for (let aZ = fZ - 1; aZ >= 0; aZ--) QZ.push(ZZ >>> aZ & 1)
-    }
-
-    function zZ(ZZ, fZ) {
-      return 0 !== (ZZ >>> fZ & 1)
-    }
-    class hZ {
-      constructor(ZZ, fZ, QZ) {
-        if (this.mode = ZZ, this.numChars = fZ, this.bitData = QZ, fZ < 0) throw new RangeError("Invalid argument");
-        this.bitData = QZ.slice()
-      }
-      getData() {
-        return this.bitData.slice()
-      }
-    }
-    const oZ = [1, 10, 12, 14],
-      nZ = [2, 9, 11, 13],
-      JZ = [4, 8, 16, 16];
-
-    function cZ(ZZ, fZ) {
-      return ZZ[Math.floor((fZ + 7) / 17) + 1]
-    }
-
-    function bZ(ZZ) {
-      const fZ = [];
-      for (const QZ of ZZ) qZ(QZ, 8, fZ);
-      return new hZ(JZ, ZZ.length, fZ)
-    }
-
-    function AZ(ZZ) {
-      if (!SZ(ZZ)) throw new RangeError("String contains non-numeric characters");
-      const fZ = [];
-      for (let QZ = 0; QZ < ZZ.length;) {
-        const aZ = Math.min(ZZ.length - QZ, 3);
-        qZ(Number.parseInt(ZZ.substring(QZ, QZ + aZ), 10), 3 * aZ + 1, fZ), QZ += aZ
-      }
-      return new hZ(oZ, ZZ.length, fZ)
-    }
-
-    function WZ(ZZ) {
-      if (!LZ(ZZ)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
-      const fZ = [];
-      let QZ;
-      for (QZ = 0; QZ + 2 <= ZZ.length; QZ += 2) {
-        let aZ = 45 * gZ.indexOf(ZZ.charAt(QZ));
-        aZ += gZ.indexOf(ZZ.charAt(QZ + 1)), qZ(aZ, 11, fZ)
-      }
-      return QZ < ZZ.length && qZ(gZ.indexOf(ZZ.charAt(QZ)), 6, fZ), new hZ(nZ, ZZ.length, fZ)
-    }
-
-    function SZ(ZZ) {
-      return rZ.test(ZZ)
-    }
-
-    function LZ(ZZ) {
-      return NZ.test(ZZ)
-    }
-
-    function eZ(ZZ, fZ) {
-      let QZ = 0;
-      for (const aZ of ZZ) {
-        const ZZ = cZ(aZ.mode, fZ);
-        if (aZ.numChars >= 1 << ZZ) return Number.POSITIVE_INFINITY;
-        QZ += 4 + ZZ + aZ.bitData.length
-      }
-      return QZ
-    }
-
-    function MZ(ZZ) {
-      ZZ = encodeURI(ZZ);
-      const fZ = [];
-      for (let QZ = 0; QZ < ZZ.length; QZ++) "%" !== ZZ.charAt(QZ) ? fZ.push(ZZ.charCodeAt(QZ)) : (fZ.push(Number.parseInt(ZZ.substring(QZ + 1, QZ + 3), 16)), QZ += 2);
-      return fZ
-    }
-
-    function XZ(ZZ) {
-      if (ZZ < IZ || ZZ > CZ) throw new RangeError("Version number out of range");
-      let fZ = (16 * ZZ + 128) * ZZ + 64;
-      if (ZZ >= 2) {
-        const QZ = Math.floor(ZZ / 7) + 2;
-        fZ -= (25 * QZ - 10) * QZ - 55, ZZ >= 7 && (fZ -= 36)
-      }
-      return fZ
-    }
-
-    function dZ(ZZ, fZ) {
-      return Math.floor(XZ(ZZ) / 8) - KZ[fZ[0]][ZZ] * vZ[fZ[0]][ZZ]
-    }
-
-    function EZ(ZZ, fZ) {
-      const QZ = fZ.map((ZZ => 0));
-      for (const aZ of ZZ) {
-        const ZZ = aZ ^ QZ.shift();
-        QZ.push(0), fZ.forEach(((fZ, aZ) => QZ[aZ] ^= tZ(fZ, ZZ)))
-      }
-      return QZ
-    }
-
-    function tZ(ZZ, fZ) {
-      if (ZZ >>> 8 !== 0 || fZ >>> 8 !== 0) throw new RangeError("Byte out of range");
-      let QZ = 0;
-      for (let aZ = 7; aZ >= 0; aZ--) QZ = QZ << 1 ^ 285 * (QZ >>> 7), QZ ^= (fZ >>> aZ & 1) * ZZ;
-      return QZ
-    }
-
-    function iZ(ZZ, fZ) {
-      const {
-        ecc: QZ = "L",
-        boostEcc: rZ = !1,
-        minVersion: NZ = 1,
-        maxVersion: gZ = 40,
-        maskPattern: KZ = -1,
-        border: vZ = 1
-      } = fZ || {}, zZ = "string" === typeof ZZ ? "" === (hZ = ZZ) ? [] : SZ(hZ) ? [AZ(hZ)] : LZ(hZ) ? [WZ(hZ)] : [bZ(MZ(hZ))] : Array.isArray(ZZ) ? [bZ(ZZ)] : void 0;
-      var hZ;
-      if (!zZ) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof ZZ);
-      const oZ = function(ZZ, fZ) {
-          let QZ, aZ, yZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            rZ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
-            NZ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-            gZ = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-          if (!(IZ <= yZ && yZ <= rZ && rZ <= CZ) || NZ < -1 || NZ > 7) throw new RangeError("Invalid value");
-          for (QZ = yZ;; QZ++) {
-            const sZ = 8 * dZ(QZ, fZ),
-              GZ = eZ(ZZ, QZ);
-            if (GZ <= sZ) {
-              aZ = GZ;
-              break
+          width: Dk,
+          height: Ek
+        } = (0, wk.d)(hk),
+        sk = zk && !(0, uk.isMobile)() && "desktop" === (0, uk.getPlatformType)() ? Kk.d : void 0,
+        Ik = (0, Tk.useRef)(null),
+        tk = (0, Tk.useRef)({}),
+        Wk = (0, Tk.useRef)({}),
+        [Hk, vk] = (0, Tk.useState)(0),
+        mk = (0, Tk.useRef)(0),
+        Ok = Hk > 0,
+        gk = (0, Tk.useRef)(Ck);
+      gk.current = Ck;
+      const Nk = (0, Tk.useRef)(Xk);
+      Nk.current = Xk;
+      const Bk = (0, Tk.useRef)(Jk);
+      Bk.current = Jk;
+      const Fk = (0, Tk.useRef)(Rk);
+      Fk.current = Rk;
+      const ke = (0, Tk.useRef)(null),
+        ee = (0, Tk.useRef)(!1),
+        Ce = (0, Tk.useRef)(bk);
+      Ce.current = bk;
+      const Xe = (0, Tk.useRef)(qk),
+        Se = (0, Tk.useRef)(jk);
+      Se.current = jk;
+      const oe = (0, Tk.useRef)(jk),
+        Te = (0, Tk.useRef)(0),
+        we = (0, Tk.useRef)(!1),
+        [ie, Ge] = (0, Tk.useState)(!0),
+        Ve = (0, Tk.useRef)(!0),
+        Ye = (0, Tk.useCallback)((kk => {
+          Ve.current = kk, Ge(kk)
+        }), []),
+        de = rk && ie,
+        [ue, Ke] = (0, Tk.useState)(de),
+        [Qe, Je] = (0, Tk.useState)(!1);
+      ue !== de && (Ke(de), Je(!de && rk));
+      const Pe = (0, Tk.useCallback)((() => {
+          Je(!1)
+        }), []),
+        [xe, ce] = (0, Tk.useState)(),
+        Ae = Object.keys(tk.current).length > 0 ? tk.current : null !== Mk && void 0 !== Mk ? Mk : {},
+        ye = null !== xe && void 0 !== xe ? xe : (0, xk.t)(Ae, nk),
+        Ue = (0, Tk.useRef)({
+          framing: pk,
+          owner: lk
+        }),
+        Re = (0, Tk.useCallback)((() => {
+          const kk = Ik.current,
+            ek = Boolean(Nk.current) && !ee.current,
+            Ck = Ve.current;
+          if (!kk || !ek && !Ck || !we.current) return;
+          const Xk = {};
+          ke.current = Xk, queueMicrotask((() => {
+            if (ke.current !== Xk) return;
+            Ck && Ik.current === kk && ce((0, xk.t)(tk.current, Wk.current));
+            const Sk = Promise.all(ik.s.map((ek => kk.untilDrawn(ek)))),
+              Tk = Sk.then((() => function(kk) {
+                var ek;
+                const Ck = null === (ek = kk.untilShown) || void 0 === ek ? void 0 : ek.call(kk);
+                return Ck ? new Promise((kk => {
+                  const ek = setTimeout(kk, 1e4);
+                  Ck.finally((() => {
+                    clearTimeout(ek), kk()
+                  }))
+                })) : Promise.resolve()
+              }(kk))).then((() => {
+                var ek;
+                return !(null !== (ek = kk.cantDraw) && void 0 !== ek && ek.call(kk))
+              }), (ek => (console.error("Failed to draw the character preview", ek), Ik.current === kk && ke.current === Xk && kk.isReady() && yk("draw", ek, Ue.current), !1))),
+              wk = new Promise((kk => {
+                setTimeout((() => {
+                  kk("capped")
+                }), 1e4)
+              })),
+              Gk = Sk.then((() => "ended"), (() => "ended"));
+            Promise.race([Gk, wk]).then((kk => "capped" === kk ? kk : Tk)).then((Sk => {
+              if (Ik.current !== kk || ke.current !== Xk) return;
+              Ck && Ve.current && Ye(!1);
+              const wk = Nk.current;
+              ek && !ee.current && wk && (ee.current = !0, "capped" === Sk ? function(kk, ek, Ck, Xk, Sk) {
+                Uk.has(Ck.owner) || (Uk.add(Ck.owner), yk("unfinished", new Error("the character preview hadn't drawn after 10000 ms"), Ck, (() => {
+                  var ek;
+                  return {
+                    ...null === (ek = kk.drawWaitState) || void 0 === ek ? void 0 : ek.call(kk),
+                    ...(0, ck.deviceLogFields)()
+                  }
+                }))), Xk(!1), ek.then((kk => {
+                  kk && Sk()
+                }))
+              }(kk, Tk, Ue.current, wk, (() => {
+                var ek;
+                Ik.current === kk && ke.current === Xk && kk.isReady() && (null === (ek = Bk.current) || void 0 === ek || ek.call(Bk))
+              })) : wk(Sk))
+            }))
+          }))
+        }), [Ye]);
+      return (0, Tk.useImperativeHandle)(ek, (() => {
+        const kk = (kk, ek) => {
+          var Ck;
+          (tk.current[kk] = ek, null !== nk && void 0 !== nk && nk[kk]) || (null === (Ck = Ik.current) || void 0 === Ck || Ck.setCosmetic(kk, ek), Re())
+        };
+        return {
+          updateCosmetic: kk,
+          setAllCosmetics(ek) {
+            for (const Xk of ik.s) {
+              var Ck;
+              kk(Xk, null !== (Ck = ek[Xk]) && void 0 !== Ck ? Ck : (0, Gk.d)(Xk))
             }
-            if (QZ >= rZ) throw new RangeError("Data too long")
+          },
+          isReady() {
+            var kk, ek;
+            return null !== (kk = null === (ek = Ik.current) || void 0 === ek ? void 0 : ek.isReady()) && void 0 !== kk && kk
+          },
+          resetCamera() {
+            var kk;
+            null === (kk = Ik.current) || void 0 === kk || kk.resetCamera()
+          },
+          setOrbit(kk) {
+            var ek;
+            null === (ek = Ik.current) || void 0 === ek || ek.setOrbit(kk)
+          },
+          turnCamera(kk) {
+            var ek;
+            const Ck = Vk.d[pk];
+            null === (ek = Ik.current) || void 0 === ek || ek.setOrbit({
+              ...Ck,
+              yaw: Ck.yaw + kk
+            })
+          },
+          async ensureReadyForCapture(kk) {
+            var ek;
+            await (null === (ek = Ik.current) || void 0 === ek ? void 0 : ek.untilDrawn(kk))
+          },
+          getDevTools() {
+            var kk;
+            return null !== (kk = Ik.current) && void 0 !== kk && kk.isReady() ? Ik.current.dev : null
+          },
+          hideNametag() {
+            var kk;
+            return Te.current++, null === (kk = Ik.current) || void 0 === kk || kk.setNametag(null), () => {
+              var kk, ek;
+              (Te.current--, 0 === Te.current) && (null === (kk = Ik.current) || void 0 === kk || kk.setNametag(null !== (ek = Ce.current) && void 0 !== ek ? ek : null))
+            }
           }
-          for (const IZ of [sZ, GZ, pZ]) gZ && aZ <= 8 * dZ(QZ, IZ) && (fZ = IZ);
-          const KZ = [];
-          for (const sZ of ZZ) {
-            qZ(sZ.mode[0], 4, KZ), qZ(sZ.numChars, cZ(sZ.mode, QZ), KZ);
-            for (const ZZ of sZ.getData()) KZ.push(ZZ)
+        }
+      }), [nk, pk, Re]), (0, Tk.useEffect)((() => {
+        const kk = dk.b.register(lk);
+        let ek = !0;
+        return (() => {
+          const kk = Yk.h.openCharacter(hk.current, pk);
+          Ik.current = kk, Wk.current = {}, vk(0), kk.ready.then((() => {
+            if (ek && Ik.current === kk) {
+              if (mk.current++, vk(mk.current), oe.current = Se.current, void 0 !== Se.current && kk.setZoom(Se.current), 0 !== Xe.current) {
+                const ek = Vk.d[pk];
+                kk.setOrbit({
+                  ...ek,
+                  yaw: ek.yaw + Xe.current
+                })
+              }
+              gk.current()
+            }
+          })).catch((Ck => {
+            var Xk;
+            (console.error("Failed to set up the character preview", Ck), ek && Ik.current === kk) && (Ye(!1), yk("setup", Ck, Ue.current), null === (Xk = Fk.current) || void 0 === Xk || Xk.call(Fk))
+          }))
+        })(), () => {
+          ek = !1, kk();
+          Ik.current.close(), Ik.current = null
+        }
+      }), []), (0, Tk.useEffect)((() => {
+        Ik.current.setStill(Lk)
+      }), [Lk]), (0, Tk.useEffect)((() => {
+        Dk <= 0 || Ek <= 0 || Ik.current.resize(Dk, Ek, sk)
+      }), [Dk, Ek, sk]), (0, Tk.useEffect)((() => {
+        if (!Ok || oe.current === jk) return;
+        oe.current = jk;
+        const kk = Ik.current;
+        void 0 === jk ? (kk.resetCamera(), kk.setOrbit(Vk.d[pk])) : kk.setZoom(jk)
+      }), [jk, Ok, pk]), (0, Tk.useEffect)((() => {
+        if (0 === Hk) return;
+        const kk = Wk.current;
+        for (const ek of ik.s) {
+          const Ck = null === nk || void 0 === nk ? void 0 : nk[ek],
+            Xk = kk[ek];
+          Ck && Ck !== Xk ? Ik.current.setCosmetic(ek, Ck) : !Ck && Xk && tk.current[ek] && Ik.current.setCosmetic(ek, tk.current[ek])
+        }
+        Wk.current = {
+          ...nk
+        }, we.current = !0, Re()
+      }), [nk, Hk, Re]), (0, Tk.useEffect)((() => {
+        Ok && Ik.current.playEmote(null !== fk && void 0 !== fk ? fk : null)
+      }), [fk, Zk, Ok]), (0, Tk.useEffect)((() => {
+        Ok && Ik.current.showScene(zk)
+      }), [zk, Ok]), (0, Tk.useEffect)((() => {
+        Ok && 0 === Te.current && Ik.current.setNametag(null !== bk && void 0 !== bk ? bk : null)
+      }), [bk, Ok]), (0, Tk.useEffect)((() => {
+        if (!Qe) return;
+        const kk = window.setTimeout(Pe, 500);
+        return () => {
+          window.clearTimeout(kk)
+        }
+      }), [Qe, Pe]), (0, Tk.useEffect)((() => {
+        if (!Ok || null === ak || de) return;
+        const kk = Ik.current,
+          {
+            pitch: ek,
+            radius: Ck
+          } = Vk.d[pk];
+        if (kk.setOrbit({
+            yaw: (0, xk.m)(ak),
+            pitch: ek,
+            radius: Ck
+          }), (0, Qk.b)()) return () => {
+          Ik.current === kk && kk.resetCamera()
+        };
+        const Xk = performance.now();
+        let Sk = 0;
+        const Tk = wk => {
+          Ik.current === kk && (kk.setOrbit({
+            yaw: ak + (wk - Xk) / 6e3 * 2 * Math.PI,
+            pitch: ek,
+            radius: Ck
+          }), Sk = requestAnimationFrame(Tk))
+        };
+        return Sk = requestAnimationFrame(Tk), () => {
+          cancelAnimationFrame(Sk), Ik.current === kk && kk.resetCamera()
+        }
+      }), [Ok, ak, de]), (0, Ak.jsx)("div", {
+        className: Sk()("CharCustomisationPreview", {
+          CharCustomisationPreviewLoading: de
+        }),
+        ref: hk,
+        children: (de || Qe) && (0, Ak.jsx)(Pk.h, {
+          framing: pk,
+          turntableFromYaw: ak,
+          openingTurn: Xe.current,
+          zoom: jk,
+          outfit: ye,
+          leaving: !de,
+          onGone: Pe
+        })
+      })
+    })))
+  },
+  39768: (kk, ek, Ck) => {
+    Ck.r(ek), Ck.d(ek, {
+      deviceLogFields: () => wk
+    });
+    var Xk = Ck(3288),
+      Sk = Ck(946);
+
+    function Tk(kk) {
+      return "number" === typeof kk && Number.isFinite(kk) && kk > 0 ? String(kk) : "unknown"
+    }
+
+    function wk() {
+      var kk;
+      return {
+        gpu: null !== (kk = (0, Sk.D)()) && void 0 !== kk ? kk : "unknown",
+        deviceMemory: Tk((0, Xk.v)()),
+        cores: Tk(navigator.hardwareConcurrency)
+      }
+    }
+  },
+  40195: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      b: () => Tk,
+      e: () => Vk
+    });
+    var Xk = Ck(2116),
+      Sk = Ck(5027);
+
+    function Tk(kk) {
+      var ek;
+      return {
+        ...Sk.d.store,
+        yaw: Sk.d.store.yaw + (null !== (ek = Xk.b[kk].previewYaw) && void 0 !== ek ? ek : 0)
+      }
+    }
+
+    function wk(kk, ek) {
+      kk instanceof Promise ? kk.then(ek).catch((kk => {
+        console.error("Couldn't open the preview", kk)
+      })) : ek(kk)
+    }
+    class ik {
+      constructor(kk) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, wk(kk, (kk => {
+          this.closed ? kk.close() : (this.opened = kk, null !== this.size && kk.resize(this.size.width, this.size.height), null !== this.view && kk.show(this.view))
+        }))
+      }
+      show(kk) {
+        var ek;
+        this.view = kk, null === (ek = this.opened) || void 0 === ek || ek.show(kk)
+      }
+      resize(kk, ek) {
+        var Ck;
+        this.size = {
+          width: kk,
+          height: ek
+        }, null === (Ck = this.opened) || void 0 === Ck || Ck.resize(kk, ek)
+      }
+      close() {
+        var kk;
+        this.closed = !0, null === (kk = this.opened) || void 0 === kk || kk.close(), this.opened = null
+      }
+    }
+    class Gk {
+      constructor(kk) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(kk).then((kk => kk.ready)), wk(kk, (kk => {
+          if (this.closed) kk.close();
+          else {
+            this.opened = kk, null !== this.size && kk.resize(...this.size);
+            for (const [ek, Ck] of this.cosmetics) kk.setCosmetic(ek, Ck);
+            null !== this.armour && kk.setArmour(this.armour), this.still && kk.setStill(!0), this.sceneShown && kk.showScene(!0), this.parked && kk.setParked(!0)
           }
-          const vZ = 8 * dZ(QZ, fZ);
-          qZ(0, Math.min(4, vZ - KZ.length), KZ), qZ(0, (8 - KZ.length % 8) % 8, KZ);
-          for (let sZ = 236; KZ.length < vZ; sZ ^= 253) qZ(sZ, 8, KZ);
-          const zZ = Array.from({
-            length: Math.ceil(KZ.length / 8)
-          }, (() => 0));
-          return KZ.forEach(((ZZ, fZ) => zZ[fZ >>> 3] |= ZZ << 7 - (7 & fZ))), new uZ(QZ, fZ, zZ, NZ)
-        }(zZ, yZ[QZ], NZ, gZ, KZ, rZ),
-        nZ = function(ZZ) {
-          let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-          if (!fZ) return ZZ;
-          const {
-            size: QZ
-          } = ZZ, sZ = QZ + 2 * fZ;
-          ZZ.size = sZ, ZZ.data.forEach((ZZ => {
-            for (let QZ = 0; QZ < fZ; QZ++) ZZ.unshift(!1), ZZ.push(!1)
-          }));
-          for (let aZ = 0; aZ < fZ; aZ++) ZZ.data.unshift(Array.from({
-            length: sZ
-          }, (ZZ => !1))), ZZ.data.push(Array.from({
-            length: sZ
-          }, (ZZ => !1)));
-          const GZ = aZ.Border;
-          ZZ.types.forEach((ZZ => {
-            for (let QZ = 0; QZ < fZ; QZ++) ZZ.unshift(GZ), ZZ.push(GZ)
-          }));
-          for (let aZ = 0; aZ < fZ; aZ++) ZZ.types.unshift(Array.from({
-            length: sZ
-          }, (ZZ => GZ))), ZZ.types.push(Array.from({
-            length: sZ
-          }, (ZZ => GZ)));
-          return ZZ
-        }({
-          version: oZ.version,
-          maskPattern: oZ.mask,
-          size: oZ.size,
-          data: oZ.modules,
-          types: oZ.types
-        }, vZ);
-      return fZ?.invert && (nZ.data = nZ.data.map((ZZ => ZZ.map((ZZ => !ZZ))))), fZ?.onEncoded?.(nZ), nZ
+        }))
+      }
+      get dev() {
+        return this.opened.dev
+      }
+      isReady() {
+        var kk, ek;
+        return null !== (kk = null === (ek = this.opened) || void 0 === ek ? void 0 : ek.isReady()) && void 0 !== kk && kk
+      }
+      setCosmetic(kk, ek) {
+        var Ck;
+        this.cosmetics.set(kk, ek), null === (Ck = this.opened) || void 0 === Ck || Ck.setCosmetic(kk, ek)
+      }
+      setNametag(kk) {
+        var ek;
+        null === (ek = this.opened) || void 0 === ek || ek.setNametag(kk)
+      }
+      playEmote(kk) {
+        var ek;
+        null === (ek = this.opened) || void 0 === ek || ek.playEmote(kk)
+      }
+      setArmour(kk) {
+        var ek;
+        this.armour = kk, null === (ek = this.opened) || void 0 === ek || ek.setArmour(kk)
+      }
+      showScene(kk) {
+        var ek;
+        this.sceneShown = kk, null === (ek = this.opened) || void 0 === ek || ek.showScene(kk)
+      }
+      setParked(kk) {
+        var ek;
+        this.parked = kk, null === (ek = this.opened) || void 0 === ek || ek.setParked(kk)
+      }
+      setStill(kk) {
+        var ek;
+        this.still = kk, null === (ek = this.opened) || void 0 === ek || ek.setStill(kk)
+      }
+      setOrbit(kk) {
+        var ek;
+        null === (ek = this.opened) || void 0 === ek || ek.setOrbit(kk)
+      }
+      resetCamera() {
+        var kk;
+        null === (kk = this.opened) || void 0 === kk || kk.resetCamera()
+      }
+      setZoom(kk) {
+        var ek;
+        null === (ek = this.opened) || void 0 === ek || ek.setZoom(kk)
+      }
+      async untilDrawn(kk) {
+        var ek;
+        await this.ready, await (null === (ek = this.opened) || void 0 === ek ? void 0 : ek.untilDrawn(kk))
+      }
+      async untilShown() {
+        var kk, ek;
+        await this.ready, await (null === (kk = this.opened) || void 0 === kk || null === (ek = kk.untilShown) || void 0 === ek ? void 0 : ek.call(kk))
+      }
+      lastShown() {
+        var kk, ek;
+        return null !== (kk = null === (ek = this.opened) || void 0 === ek ? void 0 : ek.lastShown()) && void 0 !== kk ? kk : null
+      }
+      drawWaitState() {
+        var kk, ek, Ck;
+        return null === this.opened ? {
+          opened: "false"
+        } : null !== (kk = null === (ek = (Ck = this.opened).drawWaitState) || void 0 === ek ? void 0 : ek.call(Ck)) && void 0 !== kk ? kk : {}
+      }
+      cantDraw() {
+        var kk, ek, Ck;
+        return null !== (kk = null === (ek = this.opened) || void 0 === ek || null === (Ck = ek.cantDraw) || void 0 === Ck ? void 0 : Ck.call(ek)) && void 0 !== kk && kk
+      }
+      resize() {
+        for (var kk, ek = arguments.length, Ck = new Array(ek), Xk = 0; Xk < ek; Xk++) Ck[Xk] = arguments[Xk];
+        this.size = Ck, null === (kk = this.opened) || void 0 === kk || kk.resize(...Ck)
+      }
+      close() {
+        var kk;
+        this.closed = !0, null === (kk = this.opened) || void 0 === kk || kk.close(), this.opened = null
+      }
+    }
+    const Vk = new class {
+      constructor() {
+        this.host = null, this.makeDefault = null
+      }
+      setHost(kk) {
+        this.host = kk
+      }
+      setDefaultHost(kk) {
+        this.makeDefault = kk
+      }
+      hostNow() {
+        return this.current()
+      }
+      current() {
+        if (null === this.host) {
+          if (null === this.makeDefault) throw new Error("no preview host");
+          this.host = this.makeDefault()
+        }
+        return this.host
+      }
+      openMob(kk) {
+        return new ik(this.current().openMob(kk))
+      }
+      openPet(kk) {
+        return new ik(this.current().openPet(kk))
+      }
+      openMobLineup(kk) {
+        return new ik(this.current().openMobLineup(kk))
+      }
+      client() {
+        return this.current().client
+      }
+      openCharacter(kk, ek) {
+        return new Gk(this.current().openCharacter(kk, ek))
+      }
+    }
+  },
+  40190: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      e: () => Xk.b,
+      f: () => Tk,
+      h: () => Xk.e
+    });
+    var Xk = Ck(40195);
+    class Sk {
+      constructor() {
+        this.client = "wasm"
+      }
+      open(kk) {
+        return Ck.e(234).then((() => Ck(13898))).then((kk => kk.loadWasmPreviews())).then((() => {
+          const ek = Xk.e.hostNow();
+          if (ek === this) throw new Error("the wasm client's previews set no host");
+          return kk(ek)
+        }))
+      }
+      openMob(kk) {
+        return this.open((ek => ek.openMob(kk)))
+      }
+      openPet(kk) {
+        return this.open((ek => ek.openPet(kk)))
+      }
+      openMobLineup(kk) {
+        return this.open((ek => ek.openMobLineup(kk)))
+      }
+      openCharacter(kk, ek) {
+        return this.open((Ck => Ck.openCharacter(kk, ek)))
+      }
+    }
+
+    function Tk(kk) {
+      return Xk.e.openMobLineup(kk)
+    }
+    Xk.e.setDefaultHost((() => new Sk))
+  },
+  42290: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      c: () => Xk,
+      d: () => Sk,
+      f: () => wk
+    });
+    const Xk = 4e5,
+      Sk = 16e5,
+      Tk = 2;
+
+    function wk(kk, ek, Ck) {
+      let [Sk, wk] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [kk, ek], ik = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Xk, Gk = Math.min(Number.isFinite(Ck) && Ck > 0 ? Ck : 1, Tk);
+      const Vk = Math.max(0, Sk, kk) * Math.max(0, wk, ek) * Gk * Gk;
+      return Vk > ik && (Gk *= Math.sqrt(ik / Vk)), [Math.max(1, Math.floor(Math.max(0, kk) * Gk)), Math.max(1, Math.floor(Math.max(0, ek) * Gk))]
     }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const kk in modules) Object.freeze(modules[kk]);

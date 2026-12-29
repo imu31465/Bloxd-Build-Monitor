@@ -1,58 +1,51 @@
 export const id = 220;
 export const ids = [220];
 export const modules = {
-  11024: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      CoolMathGamesSdkAdaptor: () => GZ
+  11322: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      EmptyBannerSdkAdaptor: () => Tk,
+      UnusedBannerSdkAdaptor: () => wk
     });
-    var aZ = QZ(1752),
-      sZ = QZ(1482);
-    class GZ extends aZ.d {
-      constructor() {
-        super(), this.name = "coolmathgames", this.adBreakStartCallback = () => {
-          console.error("adBreakStartCallback not set")
-        }, this.adBreakCompleteCallback = () => {
-          console.error("adBreakCompleteCallback not set")
-        }, document.addEventListener("adBreakStart", this.doAdBreakStart.bind(this)), document.addEventListener("adBreakComplete", this.doAdBreakComplete.bind(this))
+    var Xk = Ck(2474),
+      Sk = Ck(1801);
+    class Tk extends Sk.b {
+      constructor(kk) {
+        super(), this.wrapperDepth = kk, this.name = "emptybanners", this.slots = new WeakMap
       }
-      doAdBreakStart() {
-        this.adBreakStartCallback();
-        const ZZ = document.getElementsByClassName("ads-popup");
-        for (const fZ of ZZ) fZ instanceof HTMLElement && (fZ.style.position = "fixed")
+      renderBanner(kk) {
+        var ek;
+        const Ck = document.getElementById(kk.divId);
+        if (null === Ck) return void console.warn(`AD ${kk.divId}: no slot for the empty box`);
+        this.slots.set(kk, Ck);
+        ! function(kk, ek, Ck) {
+          let {
+            width: Xk,
+            height: Sk
+          } = ek, Tk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+          const wk = document.createElement("iframe");
+          wk.style.cssText = `display:block;width:${Xk}px;height:${Sk}px;border:0`, Ck(wk);
+          let ik = document.createElement("div");
+          ik.append(wk);
+          for (let Gk = 0; Gk < Tk; Gk++) {
+            const kk = document.createElement("div");
+            kk.append(ik), ik = kk
+          }
+          kk.replaceChildren(ik)
+        }(Ck, null !== (ek = "responsive" === kk.dims ? (0, Xk.m)(kk.width, kk.height) : null) && void 0 !== ek ? ek : kk, (kk => {
+          kk.title = "Empty ad place", kk.tabIndex = -1, kk.style.pointerEvents = "none", kk.style.background = "rgba(128, 128, 128, 0.35)"
+        }), this.wrapperDepth)
       }
-      doAdBreakComplete() {
-        this.adBreakCompleteCallback()
+      clearBanner(kk) {
+        var ek;
+        null === (ek = this.slots.get(kk)) || void 0 === ek || ek.replaceChildren()
       }
-      static async setup() {
-        return await (0, sZ.b)("https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"), await (0, sZ.b)("https://www.coolmathgames.com/sites/default/files/cmg-ads.js"), new GZ
+    }
+    class wk extends Sk.b {
+      canShowBloxdAd() {
+        return !1
       }
-      playVideoAd(ZZ, fZ) {
-        this.adBreakStartCallback = () => {
-          console.log("CoolMathGames adBreak Started"), window.adStartSoPause(null, {
-            preventMovement: !0
-          })
-        }, this.adBreakCompleteCallback = () => {
-          console.log("CoolMathGames adBreak Complete"), window.adCompleteSoResume(), ZZ()
-        }, window.hasOwnProperty("cmgAdBreak") && window.cmgAdBreak()
-      }
-      onGameplayStart() {
-        try {
-          window.parent.cmgGameEvent("start")
-        } catch {
-          console.log("Couldn't access cmgGameEvent on parent")
-        }
-      }
-      onGameplayStop() {}
-      onGameEntered() {
-        try {
-          window.parent.cmgGameEvent("start")
-        } catch {
-          console.log("Couldn't access cmgGameEvent on parent")
-        }
-      }
-      onGameExited() {}
     }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const kk in modules) Object.freeze(modules[kk]);

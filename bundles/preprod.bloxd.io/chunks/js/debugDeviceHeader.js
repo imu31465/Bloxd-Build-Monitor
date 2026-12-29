@@ -1,56 +1,56 @@
 export const id = 38;
 export const ids = [38];
 export const modules = {
-  13972: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      clientHintsRead: () => IZ,
-      debugDeviceLines: () => KZ
+  14312: (kk, ek, Ck) => {
+    Ck.r(ek), Ck.d(ek, {
+      clientHintsRead: () => dk,
+      debugDeviceLines: () => Kk
     });
-    var aZ = QZ(2464),
-      sZ = QZ(116),
-      GZ = QZ(826),
-      pZ = QZ(796),
-      yZ = QZ(13979),
-      rZ = QZ(1078),
-      NZ = QZ(13985);
-    let gZ = "pending";
-    const IZ = (0, yZ.c)().then((ZZ => {
-      gZ = ZZ
+    var Xk = Ck(2607),
+      Sk = Ck(116),
+      Tk = Ck(814),
+      wk = Ck(782),
+      ik = Ck(14320),
+      Gk = Ck(1086),
+      Vk = Ck(14322);
+    let Yk = "pending";
+    const dk = (0, ik.c)().then((kk => {
+      Yk = kk
     }));
 
-    function CZ() {
-      const ZZ = (0, pZ.B)(),
-        fZ = null !== ZZ && void 0 !== ZZ ? ZZ : (0, pZ.n)(),
-        QZ = (0, pZ.m)();
-      return [fZ ? `webgl ${fZ.vendor} / ${fZ.renderer} (${ZZ?"the renderer's context":"a probe"})` : "webgl ?", QZ ? `webgpu adapter ${QZ.vendor||"?"}/${QZ.architecture||"?"}` : "webgpu adapter ?"].join("; ")
+    function uk() {
+      const kk = (0, wk.A)(),
+        ek = null !== kk && void 0 !== kk ? kk : (0, wk.o)(),
+        Ck = (0, wk.l)();
+      return [ek ? `webgl ${ek.vendor} / ${ek.renderer} (${kk?"the renderer's context":"a probe"})` : "webgl ?", Ck ? `webgpu adapter ${Ck.vendor||"?"}/${Ck.architecture||"?"}` : "webgpu adapter ?"].join("; ")
     }
 
-    function KZ() {
-      var ZZ, fZ, QZ, pZ, yZ, IZ;
-      const KZ = (0, sZ.getUserAgentDetails)(),
-        vZ = (0, sZ.getOperatingSystem)(),
-        uZ = (0, NZ.j)({
-          os: vZ,
+    function Kk() {
+      var kk, ek, Ck, wk, ik, dk;
+      const Kk = (0, Sk.getUserAgentDetails)(),
+        Qk = (0, Sk.getOperatingSystem)(),
+        Jk = (0, Vk.i)({
+          os: Qk,
           userAgent: navigator.userAgent,
-          agent: KZ,
-          appIosVersion: rZ.l,
-          hintsPlatformVersion: "string" === typeof gZ ? void 0 : gZ.platformVersion
+          agent: Kk,
+          appIosVersion: Gk.o,
+          hintsPlatformVersion: "string" === typeof Yk ? void 0 : Yk.platformVersion
         }),
-        qZ = (0, aZ.r)(navigator.platform, navigator.maxTouchPoints, GZ.siteUsed, (0, sZ.getWebGpuSupported)());
-      return [`os ${vZ} ${uZ}; user agent's ${null!==(ZZ=KZ.os.name)&&void 0!==ZZ?ZZ:"?"} ${null!==(fZ=KZ.os.version)&&void 0!==fZ?fZ:"?"}, platform ${navigator.platform}, touch points ${navigator.maxTouchPoints}, ${(0,sZ.getPlatformType)()}`, `browser ${null!==(QZ=KZ.browser.name)&&void 0!==QZ?QZ:"?"} ${null!==(pZ=KZ.browser.version)&&void 0!==pZ?pZ:"?"}, engine ${null!==(yZ=KZ.engine.name)&&void 0!==yZ?yZ:"?"} ${null!==(IZ=KZ.engine.version)&&void 0!==IZ?IZ:"?"}`, `client hints ${"string"===typeof gZ?gZ:(0,NZ.f)(gZ)}`, `gpu ${CZ()}`, `client ${aZ.q.client} (${aZ.q.reason})`, `surface site ${GZ.siteUsed}, subsite ${GZ.subsiteUsed}${GZ.isIframed?", iframed":""}, device surface ${null!==qZ&&void 0!==qZ?qZ:"none"}`]
+        Pk = (0, Xk.m)(navigator.platform, navigator.maxTouchPoints, Tk.siteUsed, (0, Sk.getWebGpuSupported)());
+      return [`os ${Qk} ${Jk}; user agent's ${null!==(kk=Kk.os.name)&&void 0!==kk?kk:"?"} ${null!==(ek=Kk.os.version)&&void 0!==ek?ek:"?"}, platform ${navigator.platform}, touch points ${navigator.maxTouchPoints}, ${(0,Sk.getPlatformType)()}`, `browser ${null!==(Ck=Kk.browser.name)&&void 0!==Ck?Ck:"?"} ${null!==(wk=Kk.browser.version)&&void 0!==wk?wk:"?"}, engine ${null!==(ik=Kk.engine.name)&&void 0!==ik?ik:"?"} ${null!==(dk=Kk.engine.version)&&void 0!==dk?dk:"?"}`, `client hints ${"string"===typeof Yk?Yk:(0,Vk.g)(Yk)}`, `gpu ${uk()}`, `client ${Xk.l.client} (${Xk.l.reason})`, `surface site ${Tk.siteUsed}, subsite ${Tk.subsiteUsed}${Tk.isIframed?", iframed":""}, device surface ${null!==Pk&&void 0!==Pk?Pk:"none"}`]
     }
   },
-  13985: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => gZ,
-      f: () => IZ,
-      j: () => yZ,
-      l: () => pZ,
-      m: () => rZ
+  14322: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      e: () => Yk,
+      g: () => dk,
+      i: () => ik,
+      m: () => wk,
+      o: () => Gk
     });
-    var aZ = QZ(1065);
-    const sZ = new Set(["NT 10.0", "10", "10.15.7", "10.15"]),
-      GZ = {
+    var Xk = Ck(1075);
+    const Sk = new Set(["NT 10.0", "10", "10.15.7", "10.15"]),
+      Tk = {
         client_hints: "client hints",
         ios_app: "the iOS app's",
         in_app_browser: "the in-app browser's iOS token",
@@ -59,115 +59,115 @@ export const modules = {
         frozen_user_agent: "user agent, which may be frozen"
       };
 
-    function pZ(ZZ) {
-      if ("ios" === ZZ.os) return function(ZZ) {
-        if (null !== ZZ.appIosVersion) return {
-          version: ZZ.appIosVersion,
+    function wk(kk) {
+      if ("ios" === kk.os) return function(kk) {
+        if (null !== kk.appIosVersion) return {
+          version: kk.appIosVersion,
           source: "ios_app"
         };
-        const fZ = (0, aZ.h)(ZZ.userAgent);
-        if (null !== fZ) return {
-          version: fZ,
+        const ek = (0, Xk.e)(kk.userAgent);
+        if (null !== ek) return {
+          version: ek,
           source: "in_app_browser"
         };
         const {
-          browser: QZ,
-          os: sZ
-        } = ZZ.agent;
-        if ("Safari" === QZ.name && QZ.version) return {
-          version: QZ.version,
+          browser: Ck,
+          os: Sk
+        } = kk.agent;
+        if ("Safari" === Ck.name && Ck.version) return {
+          version: Ck.version,
           source: "safari"
         };
-        const GZ = sZ.version;
-        if ("iOS" !== sZ.name || !GZ) return {
+        const Tk = Sk.version;
+        if ("iOS" !== Sk.name || !Tk) return {
           source: "none",
           why: "a desktop user agent"
         };
-        const [pZ, yZ = 0] = GZ.split(".").map(Number);
-        return pZ < 18 || 18 === pZ && yZ < 6 ? {
-          version: GZ,
+        const [wk, ik = 0] = Tk.split(".").map(Number);
+        return wk < 18 || 18 === wk && ik < 6 ? {
+          version: Tk,
           source: "user_agent"
         } : {
           source: "none",
-          why: `the user agent says ${GZ}, frozen from iOS 26`
+          why: `the user agent says ${Tk}, frozen from iOS 26`
         }
-      }(ZZ);
-      const fZ = ZZ.hintsPlatformVersion;
-      if (fZ) return {
-        version: fZ,
+      }(kk);
+      const ek = kk.hintsPlatformVersion;
+      if (ek) return {
+        version: ek,
         source: "client_hints"
       };
-      const QZ = ZZ.agent.os.version;
-      return QZ ? {
-        version: QZ,
-        source: sZ.has(QZ) ? "frozen_user_agent" : "user_agent"
+      const Ck = kk.agent.os.version;
+      return Ck ? {
+        version: Ck,
+        source: Sk.has(Ck) ? "frozen_user_agent" : "user_agent"
       } : {
         source: "none"
       }
     }
 
-    function yZ(ZZ) {
-      const fZ = pZ(ZZ);
-      if ("none" === fZ.source) return fZ.why ? `? (${fZ.why})` : "?";
-      const QZ = "client_hints" === fZ.source && "windows" === ZZ.os ? `${rZ(fZ.version)}, ` : "";
-      return `${fZ.version} (${QZ}${GZ[fZ.source]})`
+    function ik(kk) {
+      const ek = wk(kk);
+      if ("none" === ek.source) return ek.why ? `? (${ek.why})` : "?";
+      const Ck = "client_hints" === ek.source && "windows" === kk.os ? `${Gk(ek.version)}, ` : "";
+      return `${ek.version} (${Ck}${Tk[ek.source]})`
     }
 
-    function rZ(ZZ) {
-      const fZ = parseInt(ZZ, 10);
-      return fZ >= 13 ? "Windows 11" : fZ >= 1 ? "Windows 10" : "Windows 8.1 or older"
+    function Gk(kk) {
+      const ek = parseInt(kk, 10);
+      return ek >= 13 ? "Windows 11" : ek >= 1 ? "Windows 10" : "Windows 8.1 or older"
     }
 
-    function NZ(ZZ) {
-      var fZ;
-      return (null !== (fZ = ZZ.fullVersionList) && void 0 !== fZ ? fZ : []).filter((ZZ => {
+    function Vk(kk) {
+      var ek;
+      return (null !== (ek = kk.fullVersionList) && void 0 !== ek ? ek : []).filter((kk => {
         let {
-          brand: fZ
-        } = ZZ;
-        return !/not.a.brand/i.test(fZ)
+          brand: ek
+        } = kk;
+        return !/not.a.brand/i.test(ek)
       }))
     }
 
-    function gZ(ZZ) {
-      var fZ;
-      const QZ = NZ(ZZ),
-        aZ = null !== (fZ = QZ.find((ZZ => {
+    function Yk(kk) {
+      var ek;
+      const Ck = Vk(kk),
+        Xk = null !== (ek = Ck.find((kk => {
           let {
-            brand: fZ
-          } = ZZ;
-          return "Chromium" !== fZ
-        }))) && void 0 !== fZ ? fZ : QZ[0];
-      return null !== aZ && void 0 !== aZ ? aZ : null
+            brand: ek
+          } = kk;
+          return "Chromium" !== ek
+        }))) && void 0 !== ek ? ek : Ck[0];
+      return null !== Xk && void 0 !== Xk ? Xk : null
     }
 
-    function IZ(ZZ) {
-      const fZ = NZ(ZZ).map((ZZ => {
+    function dk(kk) {
+      const ek = Vk(kk).map((kk => {
         let {
-          brand: fZ,
-          version: QZ
-        } = ZZ;
-        return `${fZ} ${QZ}`
+          brand: ek,
+          version: Ck
+        } = kk;
+        return `${ek} ${Ck}`
       }));
-      return `${ZZ.platform} ${ZZ.platformVersion||"?"}, ${fZ.join(", ")||"?"}, ${ZZ.architecture||"?"} ${ZZ.bitness||"?"}-bit, model ${ZZ.model||"?"}, mobile ${ZZ.mobile}`
+      return `${kk.platform} ${kk.platformVersion||"?"}, ${ek.join(", ")||"?"}, ${kk.architecture||"?"} ${kk.bitness||"?"}-bit, model ${kk.model||"?"}, mobile ${kk.mobile}`
     }
   },
-  13979: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => sZ
+  14320: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      c: () => Sk
     });
-    let aZ = null;
+    let Xk = null;
 
-    function sZ() {
-      return aZ ??= (async () => {
+    function Sk() {
+      return Xk ??= (async () => {
         try {
-          const ZZ = navigator.userAgentData;
-          return void 0 === ZZ ? "none (the browser has none)" : await ZZ.getHighEntropyValues(["platformVersion", "fullVersionList", "architecture", "bitness", "model"])
-        } catch (ZZ) {
-          return `failed (${String(ZZ)})`
+          const kk = navigator.userAgentData;
+          return void 0 === kk ? "none (the browser has none)" : await kk.getHighEntropyValues(["platformVersion", "fullVersionList", "architecture", "bitness", "model"])
+        } catch (kk) {
+          return `failed (${String(kk)})`
         }
-      })(), aZ
+      })(), Xk
     }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const kk in modules) Object.freeze(modules[kk]);

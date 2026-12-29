@@ -1,407 +1,925 @@
 export const id = 145;
-export const ids = [145, 149];
+export const ids = [145, 150];
 export const modules = {
-  39455: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => CZ,
-      h: () => vZ
+  39724: (kk, ek, Ck) => {
+    Ck.r(ek), Ck.d(ek, {
+      CreateCustomLobby: () => rk
     });
-    var aZ = QZ(74),
-      sZ = QZ(1782),
-      GZ = QZ(1509),
-      pZ = QZ(1923),
-      yZ = QZ(6908),
-      rZ = QZ(8501),
-      NZ = QZ(1581),
-      gZ = QZ(1599),
-      IZ = QZ(1395);
+    var Xk = Ck(1579),
+      Sk = (Ck(39726), Ck(8779)),
+      Tk = Ck(62),
+      wk = Ck(2391),
+      ik = Ck(1363),
+      Gk = Ck.n(ik),
+      Vk = Ck(5887),
+      Yk = Ck(1420),
+      dk = Ck(1522),
+      uk = Ck(3259),
+      Kk = Ck(2007),
+      Qk = Ck(39733),
+      Jk = Ck(1510),
+      Pk = Ck(132),
+      xk = Ck(2079),
+      ck = Ck(21),
+      Ak = Ck(2013),
+      yk = Ck(435),
+      Uk = Ck(8756),
+      Rk = Ck(135),
+      lk = Ck(758),
+      pk = Ck(745),
+      nk = Ck(8773),
+      fk = Ck(1917),
+      Zk = Ck(39735),
+      ak = Ck(39739),
+      qk = Ck(1618),
+      bk = Ck(1402);
 
-    function CZ(ZZ) {
+    function rk(kk) {
+      var ek, Ck, ik, rk;
       let {
-        loading: fZ,
-        schematics: QZ,
-        onSchematicPicked: aZ,
-        selectedSchematicIdList: sZ = [],
-        disableAutoExport: rZ
-      } = ZZ;
+        gameNameWithVariation: Mk,
+        close: jk,
+        initialDefaultGamemode: Lk
+      } = kk;
       const {
-        t: NZ
-      } = (0, GZ.J)();
-      return (0, IZ.jsxs)("div", {
+        t: zk
+      } = (0, Jk.D)(), hk = (0, xk.useNavigatePreserveSearch)(), [Dk, Ek] = (0, Tk.useState)("Enter"), [sk, Ik] = (0, Tk.useState)(""), tk = Tk.useRef(null), Wk = null === (ek = Rk.b[Mk]) || void 0 === ek ? void 0 : ek.showWorldsInsteadOfCustomLobbies, Hk = Wk ? 1 : null === (Ck = Rk.b[Mk]) || void 0 === Ck ? void 0 : Ck.customLobbyCustomSchematicLimit, [vk, mk] = (0, Tk.useState)(!Wk);
+      Lk || (Lk = "classic_creative" === Mk || "classic_creativeFlat" === Mk ? "creative" : "classic" === Mk ? "peaceful" : "survival");
+      const Ok = {
+        baseOptions: {
+          gameNameWithVariation: Wk ? "classic" : Mk,
+          name: "",
+          visibility: "unlisted"
+        },
+        listedOptions: {
+          description: "",
+          color: "",
+          emojis: ""
+        },
+        mapOptions: {
+          mapType: "classic_creativeFlat" === Mk ? "flat" : "default",
+          schematicIdList: []
+        },
+        worldOptions: null
+      };
+      Wk && (Ok.worldOptions = {
+        defaultGamemode: Lk,
+        disableProtectors: !1,
+        spawnProtection: !0,
+        disableTpRequests: !1,
+        disableTribeCreation: !1,
+        disableLobbySpawn: !1,
+        voidDeathHeight: -1e4,
+        worldBorder: null,
+        disableFallDamage: !0,
+        disableMobs: !1,
+        disableReplays: !1,
+        worldGenSeed: "",
+        enableSmpMarketplace: !1,
+        enableSurvivalGuns: !1,
+        enableSpawnReset: !1,
+        enableDayNight: !0
+      });
+      const [gk, Nk] = (0, Tk.useState)(Ok), [Bk, Fk] = (0, Tk.useState)(null);
+
+      function ke(kk, ek) {
+        Nk({
+          ...gk,
+          baseOptions: {
+            ...gk.baseOptions,
+            [kk]: ek
+          }
+        })
+      }
+
+      function ee(kk, ek) {
+        Nk({
+          ...gk,
+          listedOptions: {
+            ...gk.listedOptions,
+            [kk]: ek
+          }
+        })
+      }
+
+      function Ce(kk, ek) {
+        Nk({
+          ...gk,
+          worldOptions: {
+            ...gk.worldOptions,
+            [kk]: ek
+          }
+        })
+      }
+
+      function Xe(kk) {
+        Nk({
+          ...gk,
+          mapOptions: {
+            ...gk.mapOptions,
+            ...kk
+          }
+        })
+      }(0, Tk.useEffect)((() => {
+        uk.d.getNewStarterName().then((kk => {
+          Nk((ek => "" !== ek.baseOptions.name ? ek : {
+            ...ek,
+            baseOptions: {
+              ...ek.baseOptions,
+              name: kk
+            }
+          }))
+        })).catch((kk => {
+          console.error("Error getting new starter name:", kk)
+        }))
+      }), []), (0, Tk.useEffect)((() => {
+        "customSchematic" === gk.mapOptions.mapType && null === Bk && (0, Yk.postJsonWithMetricsCookiesAndJsonResponse)(`${dk.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
+          retries: 0,
+          minTimeout: 3e3
+        }).then((kk => {
+          Fk(kk)
+        }))
+      }), [gk.mapOptions.mapType, Bk]);
+      const Se = {
+          tpRequests: {
+            isEnabled: () => !gk.worldOptions.disableTpRequests,
+            HZ: kk => {
+              Ce("disableTpRequests", !kk)
+            }
+          },
+          spawnProtection: {
+            isEnabled: () => gk.worldOptions.spawnProtection,
+            HZ: kk => {
+              Ce("spawnProtection", kk)
+            }
+          },
+          spawnReset: {
+            isEnabled: () => gk.worldOptions.enableSpawnReset,
+            HZ: kk => {
+              Ce("enableSpawnReset", kk)
+            }
+          },
+          smpMarketplace: {
+            isEnabled: () => gk.worldOptions.enableSmpMarketplace,
+            HZ: kk => {
+              Ce("enableSmpMarketplace", kk)
+            }
+          },
+          survivalGuns: {
+            isEnabled: () => gk.worldOptions.enableSurvivalGuns,
+            HZ: kk => {
+              Ce("enableSurvivalGuns", kk)
+            }
+          },
+          fallDamage: {
+            isEnabled: () => !gk.worldOptions.disableFallDamage,
+            HZ: kk => {
+              Ce("disableFallDamage", !kk)
+            }
+          },
+          dayNight: {
+            isEnabled: () => gk.worldOptions.enableDayNight,
+            HZ: kk => {
+              Ce("enableDayNight", kk)
+            }
+          }
+        },
+        oe = "Enter" !== Dk,
+        Te = (0, bk.jsx)(Uk.c, {
+          className: "NameInput",
+          label: "general:name",
+          disabled: "Enter" !== Dk,
+          children: (0, bk.jsx)(wk.c, {
+            domRef: tk,
+            onValueChange: (kk, ek) => {
+              const Ck = (0, pk.db)(kk);
+              ke("name", Ck), tk.current.value = Ck
+            },
+            maxLength: pk.G,
+            defaultValue: gk.baseOptions.name
+          })
+        });
+      return (0, bk.jsxs)("div", {
+        className: Gk()("CreateCustomLobby", {
+          CreateCustomLobbySuccess: "Success" === Dk,
+          AdvancedMode: vk
+        }),
+        children: [(0, bk.jsx)(qk.c, {
+          children: zk(Wk ? "homePage:createWorld" : "homePage:createCustomLobby")
+        }), "Success" === Dk && (0, bk.jsxs)("div", {
+          className: "CreateCustomLobbySuccessOverlay",
+          children: [(0, bk.jsxs)("div", {
+            className: "CreateCustomLobbySuccessTitle FullyFancyText AnimFadeInScaleUp",
+            children: [(0, bk.jsx)(fk.c, {
+              name: "check"
+            }), (0, bk.jsx)(Ak.d, {})]
+          }), (0, bk.jsx)("div", {
+            className: "CreateCustomLobbySuccessButtons AnimFadeInScaleUp",
+            children: (0, bk.jsx)(Kk.i, {
+              padDefaultFocus: !0,
+              onClick: () => {
+                (0, ck.n)("worldCreation"), hk((0, Pk.d)(Mk, gk.baseOptions.name))
+              },
+              children: zk("homePage:joinLobbyName", {
+                lobbyName: gk.baseOptions.name
+              })
+            })
+          })]
+        }), (0, bk.jsx)(ak.b, {
+          locked: oe,
+          children: (0, bk.jsxs)("div", {
+            className: "CreateCustomLobbyFields",
+            children: [!vk && Te, vk && (0, bk.jsxs)("div", {
+              className: "BloxdForm",
+              children: [(0, bk.jsx)("div", {
+                className: "SectionTitle",
+                children: zk("customLobby:generalOptions")
+              }), (0, bk.jsxs)(Xk.e, {
+                level: 2,
+                className: "SectionBody",
+                children: [Te, (0, bk.jsx)(Uk.c, {
+                  label: "customLobby:visibility",
+                  circleInfoText: zk("customLobby:visibilityDescription"),
+                  disabled: "Enter" !== Dk,
+                  children: (0, bk.jsx)(Vk.c, {
+                    options: Sk.p.map((kk => ({
+                      value: kk,
+                      label: Sk.e[kk]
+                    }))),
+                    value: gk.baseOptions.visibility,
+                    onChange: kk => {
+                      ke("visibility", kk.value)
+                    }
+                  })
+                })]
+              })]
+            }), Wk && (0, bk.jsx)(Zk.c, {
+              value: gk.worldOptions.defaultGamemode,
+              onChange: kk => {
+                Ce("defaultGamemode", kk)
+              },
+              showAll: vk,
+              disabled: oe
+            }), (Wk || !(0, yk.L)(Hk) && Hk > 0) && (0, bk.jsx)(Zk.g, {
+              mapTypes: Wk ? Sk.F : Sk.l,
+              value: gk.mapOptions.mapType,
+              onChange: kk => {
+                const ek = {
+                  mapType: kk
+                };
+                "customSchematic" !== kk && (ek.schematicIdList = []), Xe(ek)
+              },
+              showAll: vk,
+              disabled: oe,
+              children: "customSchematic" === gk.mapOptions.mapType && (0, bk.jsxs)(bk.Fragment, {
+                children: [(0, bk.jsxs)("div", {
+                  className: "SchematicListTitle AnimFadeIn",
+                  children: [Wk && zk("customLobby:selectWorldSchematic"), !Wk && zk("customLobby:selectCustomLobbySchematics", {
+                    schematicLimit: Hk
+                  })]
+                }), (0, bk.jsx)("div", {
+                  className: Gk()("SchematicListContainer AnimFadeIn", {
+                    SchematicListContainerDisabled: "Enter" !== Dk
+                  }),
+                  children: (0, bk.jsx)(Qk.e, {
+                    loading: null === Bk,
+                    schematics: null !== Bk && void 0 !== Bk ? Bk : [],
+                    onSchematicPicked: function(kk) {
+                      const ek = gk.mapOptions.schematicIdList;
+                      if (ek.includes(kk.schematicId)) Xe({
+                        schematicIdList: ek.filter((ek => ek !== kk.schematicId))
+                      });
+                      else {
+                        if (Hk && gk.mapOptions.schematicIdList.length >= Hk) return;
+                        Xe({
+                          schematicIdList: [...gk.mapOptions.schematicIdList, kk.schematicId]
+                        })
+                      }
+                    },
+                    selectedSchematicIdList: gk.mapOptions.schematicIdList,
+                    disableAutoExport: !0
+                  })
+                })]
+              })
+            }), vk && (0, bk.jsxs)("div", {
+              className: "BloxdForm",
+              children: [(0, bk.jsx)("div", {
+                className: "SectionTitle",
+                children: zk("customLobby:listedOptions")
+              }), (0, bk.jsxs)(Xk.e, {
+                level: 2,
+                className: "SectionBody",
+                children: [(0, bk.jsx)(Uk.c, {
+                  label: "general:description",
+                  className: "CustomLobbyDescription",
+                  disabled: "Enter" !== Dk,
+                  children: (0, bk.jsx)(wk.c, {
+                    onValueChange: (kk, ek) => {
+                      ee("description", kk)
+                    },
+                    maxLength: 100,
+                    defaultValue: gk.listedOptions.description
+                  })
+                }), (0, bk.jsx)(Uk.c, {
+                  label: "general:color",
+                  circleInfoText: "customLobby:lobbyColorDescription",
+                  disabled: "Enter" !== Dk,
+                  children: (0, bk.jsx)(Xk.e, {
+                    level: 2,
+                    surface: "panel",
+                    className: "OtherInput",
+                    children: (0, bk.jsx)("input", {
+                      type: "color",
+                      value: gk.listedOptions.color,
+                      onChange: kk => {
+                        ee("color", kk.target.value)
+                      }
+                    })
+                  })
+                }), (0, bk.jsx)(Uk.c, {
+                  label: "general:emojis",
+                  circleInfoText: "customLobby:lobbyEmojisDescription",
+                  disabled: "Enter" !== Dk,
+                  children: (0, bk.jsx)(wk.c, {
+                    onValueChange: (kk, ek) => {
+                      ee("emojis", kk)
+                    },
+                    maxLength: 6,
+                    defaultValue: gk.listedOptions.emojis
+                  })
+                })]
+              })]
+            }), vk && Wk && (0, bk.jsxs)("div", {
+              className: "BloxdForm",
+              children: [(0, bk.jsx)("div", {
+                className: "SectionTitle",
+                children: zk("customLobby:advancedOptions")
+              }), (0, bk.jsxs)(Xk.e, {
+                level: 2,
+                className: "SectionBody",
+                children: [(0, bk.jsx)(Uk.c, {
+                  label: "classic:worldGenSeed",
+                  disabled: "Enter" !== Dk,
+                  children: (0, bk.jsx)(wk.c, {
+                    onValueChange: (kk, ek) => {
+                      Ce("worldGenSeed", kk)
+                    },
+                    maxLength: pk.G
+                  })
+                }), (0, bk.jsx)(Uk.c, {
+                  label: "classic:disableProtectors",
+                  disabled: "Enter" !== Dk,
+                  children: (0, bk.jsx)(Uk.b, {
+                    checked: gk.worldOptions.disableProtectors,
+                    setChecked: kk => {
+                      Ce("disableProtectors", kk)
+                    }
+                  })
+                }), (0, bk.jsx)(Uk.c, {
+                  label: "classic:disableTribeCreation",
+                  disabled: "Enter" !== Dk,
+                  children: (0, bk.jsx)(Uk.b, {
+                    checked: gk.worldOptions.disableTribeCreation,
+                    setChecked: kk => {
+                      Ce("disableTribeCreation", kk)
+                    }
+                  })
+                }), (0, bk.jsx)(Uk.c, {
+                  label: "classic:voidDeathHeight",
+                  circleInfoText: "classic:voidDeathHeightDescription",
+                  disabled: "Enter" !== Dk,
+                  children: (0, bk.jsx)("input", {
+                    type: "number",
+                    max: lk.G,
+                    value: null !== (ik = gk.worldOptions.voidDeathHeight) && void 0 !== ik ? ik : "",
+                    onChange: kk => {
+                      const ek = parseInt(kk.target.value);
+                      Ce("voidDeathHeight", isNaN(ek) ? null : ek)
+                    }
+                  })
+                }), (0, bk.jsx)(Uk.c, {
+                  label: "classic:disableLobbySpawn",
+                  disabled: "Enter" !== Dk,
+                  children: (0, bk.jsx)(Uk.b, {
+                    checked: gk.worldOptions.disableLobbySpawn,
+                    setChecked: kk => {
+                      Ce("disableLobbySpawn", kk)
+                    }
+                  })
+                }), (0, bk.jsx)(Uk.c, {
+                  label: "classic:worldBorder",
+                  circleInfoText: "classic:worldBorderDescription",
+                  disabled: "Enter" !== Dk,
+                  children: (0, bk.jsx)("input", {
+                    type: "number",
+                    min: lk.O,
+                    max: lk.J,
+                    value: null !== (rk = gk.worldOptions.worldBorder) && void 0 !== rk ? rk : "",
+                    onChange: kk => {
+                      const ek = parseInt(kk.target.value);
+                      Ce("worldBorder", isNaN(ek) ? null : ek)
+                    }
+                  })
+                }), (0, bk.jsx)(Uk.c, {
+                  label: "classic:disableMobs",
+                  disabled: "Enter" !== Dk,
+                  children: (0, bk.jsx)(Uk.b, {
+                    checked: gk.worldOptions.disableMobs,
+                    setChecked: kk => {
+                      Ce("disableMobs", kk)
+                    }
+                  })
+                }), (0, bk.jsx)(Uk.c, {
+                  label: "classic:disableReplays",
+                  circleInfoText: "classic:disableReplaysDescription",
+                  disabled: "Enter" !== Dk,
+                  children: (0, bk.jsx)(Uk.b, {
+                    checked: !0 === gk.worldOptions.disableReplays,
+                    setChecked: kk => {
+                      Ce("disableReplays", kk)
+                    }
+                  })
+                })]
+              })]
+            }), Wk && (0, bk.jsx)(nk.d, {
+              callbacks: Se,
+              disabled: "Enter" !== Dk,
+              advancedMode: vk
+            })]
+          })
+        }), (0, bk.jsxs)("div", {
+          className: "CreateCustomLobbyFooter",
+          children: [(0, bk.jsx)(Kk.i, {
+            className: "CreateCustomLobbyButton",
+            padDefaultFocus: !0,
+            loading: "Enter" !== Dk,
+            onClick: () => {
+              !async function() {
+                if ("Enter" === Dk) {
+                  Ek("Loading"), Ik("");
+                  try {
+                    await uk.d.createCustomLobby(gk), Ek("Success")
+                  } catch (kk) {
+                    Ik(kk.message), console.error(kk.message), Ek("Enter")
+                  }
+                }
+              }()
+            },
+            children: zk("general:create")
+          }), Wk && (0, bk.jsx)("div", {
+            className: "CreateCustomLobbyAdvancedToggle",
+            "data-pad-ignore": oe || void 0,
+            children: (0, bk.jsx)(Uk.c, {
+              label: "customLobby:showAdvancedOptions",
+              disabled: oe,
+              onLabelClick: () => {
+                mk(!vk)
+              },
+              children: (0, bk.jsx)(Uk.b, {
+                checked: vk,
+                setChecked: mk
+              })
+            })
+          }), sk && (0, bk.jsx)("div", {
+            className: "CreateCustomLobbyError AnimFadeInScaleUp",
+            children: sk
+          })]
+        })]
+      })
+    }
+  },
+  39739: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      b: () => Gk
+    });
+    var Xk = Ck(1363),
+      Sk = Ck.n(Xk),
+      Tk = Ck(62),
+      wk = Ck(2409),
+      ik = Ck(1402);
+
+    function Gk(kk) {
+      let {
+        locked: ek,
+        children: Ck
+      } = kk;
+      const Xk = (0, Tk.useRef)(null),
+        Gk = (0, wk.e)(Xk, "y");
+      return (0, ik.jsx)("div", {
+        ref: Xk,
+        className: Sk()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: Gk.before,
+          CreateCustomLobbyBodyMoreBelow: Gk.after
+        }),
+        "data-pad-ignore": ek || void 0,
+        children: Ck
+      })
+    }
+  },
+  39733: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      e: () => uk,
+      g: () => Qk
+    });
+    var Xk = Ck(62),
+      Sk = Ck(1874),
+      Tk = Ck(1510),
+      wk = Ck(2019),
+      ik = Ck(7146),
+      Gk = Ck(8741),
+      Vk = Ck(1579),
+      Yk = Ck(1618),
+      dk = Ck(1402);
+
+    function uk(kk) {
+      let {
+        loading: ek,
+        schematics: Ck,
+        onSchematicPicked: Xk,
+        selectedSchematicIdList: Sk = [],
+        disableAutoExport: Gk
+      } = kk;
+      const {
+        t: Vk
+      } = (0, Tk.D)();
+      return (0, dk.jsxs)("div", {
         className: "SchematicList",
-        children: [fZ && (0, IZ.jsx)(pZ.d, {}), !fZ && 0 === QZ.length && (0, IZ.jsx)("div", {
+        children: [ek && (0, dk.jsx)(wk.b, {}), !ek && 0 === Ck.length && (0, dk.jsx)("div", {
           className: "NoSchematicsText",
-          children: NZ("worldBuilder:noSavedSchematic")
-        }), !fZ && QZ.map((ZZ => (0, IZ.jsx)(yZ.f, {
+          children: Vk("worldBuilder:noSavedSchematic")
+        }), !ek && Ck.map((kk => (0, dk.jsx)(ik.g, {
           source: {
             type: "schematic",
-            schematic: ZZ
+            schematic: kk
           },
           gameWidth: "25%",
           useLongRatio: !0,
           onClick: () => {
-            aZ(ZZ)
+            Xk(kk)
           },
-          isSelected: sZ.includes(ZZ.schematicId),
+          isSelected: Sk.includes(kk.schematicId),
           hideCcu: !0,
           hideFavourites: !0,
           showPublishedChip: !0,
           hideUnpublishedChip: !0,
-          disabled: ZZ.isAutoExported && rZ,
+          disabled: kk.isAutoExported && Gk,
           disabledReason: "worldBuilder:autoExportDisabled"
-        }, ZZ.schematicId)))]
+        }, kk.schematicId)))]
       })
     }
 
-    function KZ(ZZ) {
+    function Kk(kk) {
       let {
-        ownedSchematics: fZ,
-        currentWorldSchematicId: QZ,
-        onClose: sZ
-      } = ZZ;
+        ownedSchematics: ek,
+        currentWorldSchematicId: Ck,
+        onClose: Sk
+      } = kk;
       const {
-        t: pZ
-      } = (0, GZ.J)(), [yZ, KZ] = (0, aZ.useState)(null);
-      return (0, IZ.jsxs)("div", {
+        t: wk
+      } = (0, Tk.D)(), [ik, Kk] = (0, Xk.useState)(null);
+      return (0, dk.jsxs)("div", {
         className: "SchematicListWindow",
-        children: [null === yZ && (0, IZ.jsxs)(IZ.Fragment, {
-          children: [(0, IZ.jsx)(gZ.d, {
+        children: [null === ik && (0, dk.jsxs)(dk.Fragment, {
+          children: [(0, dk.jsx)(Yk.c, {
             role: "heading",
             "aria-level": 1,
-            children: pZ("worldBuilder:schematicList")
-          }), (0, IZ.jsxs)("div", {
+            children: wk("worldBuilder:schematicList")
+          }), (0, dk.jsxs)("div", {
             className: "SchematicPopupBody",
-            children: [(0, IZ.jsx)("h2", {
+            children: [(0, dk.jsx)("h2", {
               className: "SchematicPopupSubtitle",
-              children: pZ("worldBuilder:clickSchematicForOptions")
-            }), (0, IZ.jsx)(NZ.d, {
+              children: wk("worldBuilder:clickSchematicForOptions")
+            }), (0, dk.jsx)(Vk.e, {
               level: 2,
               className: "SchematicPopupSchematicListContainer",
-              children: (0, IZ.jsx)(CZ, {
+              children: (0, dk.jsx)(uk, {
                 loading: !1,
-                schematics: fZ,
-                onSchematicPicked: ZZ => {
-                  KZ(ZZ)
+                schematics: ek,
+                onSchematicPicked: kk => {
+                  Kk(kk)
                 },
                 disableAutoExport: !1
               })
             })]
           })]
-        }), null !== yZ && (0, IZ.jsx)(rZ.e, {
-          schematic: yZ,
-          inSourceWorld: yZ.schematicId === QZ,
-          onSchematicUpdate: ZZ => {
-            KZ(ZZ)
+        }), null !== ik && (0, dk.jsx)(Gk.h, {
+          schematic: ik,
+          inSourceWorld: ik.schematicId === Ck,
+          onSchematicUpdate: kk => {
+            Kk(kk)
           },
           onClose: () => {
-            KZ(null), sZ()
+            Kk(null), Sk()
           }
         })]
       })
     }
 
-    function vZ(ZZ) {
+    function Qk(kk) {
       let {
-        ownedSchematics: fZ,
-        currentWorldSchematicId: QZ,
-        onClose: aZ
-      } = ZZ;
-      sZ.NotificationProvider.showCustomPopup({
-        body: ZZ => (0, IZ.jsx)(KZ, {
-          ownedSchematics: fZ,
-          currentWorldSchematicId: QZ,
-          onClose: ZZ
+        ownedSchematics: ek,
+        currentWorldSchematicId: Ck,
+        onClose: Xk
+      } = kk;
+      Sk.NotificationProvider.showCustomPopup({
+        body: kk => (0, dk.jsx)(Kk, {
+          ownedSchematics: ek,
+          currentWorldSchematicId: Ck,
+          onClose: kk
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: aZ,
+        onClose: Xk,
         unlockPointerKey: "schematicListPopup"
       })
     }
   },
-  8475: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => CZ
+  8708: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      e: () => uk
     });
-    var aZ = QZ(1360),
-      sZ = QZ.n(aZ),
-      GZ = QZ(1829),
-      pZ = QZ(1923),
-      yZ = QZ(5619),
-      rZ = QZ(826),
-      NZ = QZ(5596),
-      gZ = QZ(6945),
-      IZ = QZ(1395);
+    var Xk = Ck(1363),
+      Sk = Ck.n(Xk),
+      Tk = Ck(1917),
+      wk = Ck(2019),
+      ik = Ck(5812),
+      Gk = Ck(814),
+      Vk = Ck(5784),
+      Yk = Ck(7178),
+      dk = Ck(1402);
 
-    function CZ(ZZ) {
+    function uk(kk) {
       let {
-        game: fZ
-      } = ZZ;
-      const QZ = (0, rZ.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        aZ = (0, NZ.d)(fZ, QZ),
-        CZ = (0, yZ.g)(aZ),
-        KZ = void 0 !== CZ.blurhash;
-      return (0, IZ.jsxs)("div", {
+        game: ek,
+        defer: Ck = !1
+      } = kk;
+      const Xk = (0, Gk.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        uk = (0, Vk.g)(ek, Xk),
+        Kk = (0, ik.e)(uk, {
+          defer: Ck
+        }),
+        Qk = void 0 !== Kk.blurhash;
+      return (0, dk.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [CZ.isLoading && !KZ && (0, IZ.jsx)(pZ.d, {
+        children: [Kk.isLoading && !Qk && (0, dk.jsx)(wk.b, {
           loaderType: "Secondary"
-        }), !CZ.failed && (null !== CZ.src || KZ) && (0, IZ.jsx)("div", {
-          className: sZ()("SchematicImage", gZ.i, {
-            SchematicImageFadeIn: CZ.fadeIn && !KZ
+        }), !Kk.failed && (null !== Kk.src || Qk) && (0, dk.jsx)("div", {
+          className: Sk()("SchematicImage", Yk.j, {
+            SchematicImageFadeIn: Kk.fadeIn && !Qk
           }),
-          style: (0, gZ.e)(CZ),
-          children: (0, IZ.jsx)(gZ.c, {
-            image: CZ
+          style: (0, Yk.h)(Kk),
+          children: (0, dk.jsx)(Yk.d, {
+            image: Kk
           })
-        }), CZ.failed && (0, IZ.jsx)("div", {
+        }), Kk.failed && (0, dk.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, IZ.jsx)(GZ.d, {
+          children: (0, dk.jsx)(Tk.c, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  8587: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      b: () => qZ
+  8851: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      d: () => Pk
     });
-    var aZ = QZ(74),
-      sZ = QZ(1360),
-      GZ = QZ.n(sZ),
-      pZ = QZ(8552),
-      yZ = QZ(1923),
-      rZ = QZ(1509),
-      NZ = QZ(6565),
-      gZ = QZ(6719),
-      IZ = QZ(1829),
-      CZ = QZ(6574),
-      KZ = QZ(8596),
-      vZ = QZ(8610),
-      uZ = QZ(1395);
+    var Xk = Ck(62),
+      Sk = Ck(1363),
+      Tk = Ck.n(Sk),
+      wk = Ck(8803),
+      ik = Ck(2019),
+      Gk = Ck(1510),
+      Vk = Ck(6779),
+      Yk = Ck(6944),
+      dk = Ck(1917),
+      uk = Ck(6782),
+      Kk = Ck(8853),
+      Qk = Ck(8867),
+      Jk = Ck(1402);
 
-    function qZ(ZZ) {
+    function Pk(kk) {
       let {
-        folderName: fZ,
-        onTexturePackUpdated: sZ,
-        disabled: qZ = !1,
-        maxFileSizeMb: zZ,
-        packOwner: hZ
-      } = ZZ;
+        folderName: ek,
+        onTexturePackUpdated: Sk,
+        disabled: Pk = !1,
+        maxFileSizeMb: xk,
+        packOwner: ck
+      } = kk;
       const {
-        t: oZ
-      } = (0, rZ.J)(), [nZ, JZ] = (0, aZ.useState)(!1), [cZ, bZ] = (0, aZ.useState)(null), [AZ, WZ] = (0, aZ.useState)([]), SZ = (0, aZ.useRef)(null);
-      async function LZ(ZZ) {
-        JZ(!0), WZ([]), SZ.current = null;
+        t: Ak
+      } = (0, Gk.D)(), [yk, Uk] = (0, Xk.useState)(!1), [Rk, lk] = (0, Xk.useState)(null), [pk, nk] = (0, Xk.useState)([]), fk = (0, Xk.useRef)(null);
+      async function Zk(kk) {
+        Uk(!0), nk([]), fk.current = null;
         try {
           const {
-            texturePackJson: fZ,
-            warnings: aZ
-          } = await (0, NZ.n)(ZZ);
-          if ("customGame" === hZ && (0, gZ.g)(fZ)) return void bZ(oZ(gZ.b));
-          if (void 0 !== zZ) {
-            const ZZ = JSON.stringify(fZ).length / 1048576;
-            if (ZZ > zZ) return void bZ(oZ("customTexturePack:packTooBig", {
-              size: ZZ.toFixed(1),
-              max: zZ
+            texturePackJson: ek,
+            warnings: Xk
+          } = await (0, Vk.h)(kk);
+          if ("customGame" === ck && (0, Yk.i)(ek)) return void lk(Ak(Yk.b));
+          if (void 0 !== xk) {
+            const kk = JSON.stringify(ek).length / 1048576;
+            if (kk > xk) return void lk(Ak("customTexturePack:packTooBig", {
+              size: kk.toFixed(1),
+              max: xk
             }))
           }
-          bZ(null);
-          const GZ = aZ.map((ZZ => {
+          lk(null);
+          const Tk = Xk.map((kk => {
             let {
-              translationKey: fZ,
-              params: QZ
-            } = ZZ;
-            return (0, KZ.h)(oZ, fZ, QZ)
+              translationKey: ek,
+              params: Ck
+            } = kk;
+            return (0, Kk.i)(Ak, ek, Ck)
           }));
-          WZ(GZ), sZ(fZ), SZ.current = fZ,
-            function(ZZ, fZ) {
-              const aZ = ZZ.modelOverrides;
-              aZ && QZ.e(299).then((() => QZ(40076))).then((QZ => {
+          nk(Tk), Sk(ek), fk.current = ek,
+            function(kk, ek) {
+              const Xk = kk.modelOverrides;
+              Xk && Ck.e(301).then((() => Ck(40378))).then((Ck => {
                 let {
-                  packDisplayName: sZ,
-                  refusedPackModels: GZ,
-                  packModelSummary: pZ
-                } = QZ;
-                const yZ = sZ(ZZ.metaData),
-                  rZ = pZ(yZ, GZ(yZ, aZ, !1));
-                rZ && fZ(rZ)
-              })).catch((ZZ => {
-                console.error("Checking the texture pack's models failed:", ZZ)
+                  packDisplayName: Sk,
+                  refusedPackModels: Tk,
+                  packModelSummary: wk
+                } = Ck;
+                const ik = Sk(kk.metaData),
+                  Gk = wk(ik, Tk(ik, Xk, !1));
+                Gk && ek(Gk)
+              })).catch((kk => {
+                console.error("Checking the texture pack's models failed:", kk)
               }))
-            }(fZ, (ZZ => {
-              SZ.current === fZ && WZ([...GZ, ZZ])
+            }(ek, (kk => {
+              fk.current === ek && nk([...Tk, kk])
             }))
-        } catch (fZ) {
-          if (fZ instanceof CZ.e) {
-            const ZZ = "customTexturePack:invalidPack" !== fZ.translationKey || (0, vZ.e)() ? fZ.translationKey : "customTexturePack:invalidPackZip";
-            bZ((0, KZ.h)(oZ, ZZ, fZ.params))
-          } else console.error("Couldn't read the texture pack", fZ), bZ(oZ("customTexturePack:errorTitle"))
+        } catch (ek) {
+          if (ek instanceof uk.c) {
+            const kk = "customTexturePack:invalidPack" !== ek.translationKey || (0, Qk.f)() ? ek.translationKey : "customTexturePack:invalidPackZip";
+            lk((0, Kk.i)(Ak, kk, ek.params))
+          } else console.error("Couldn't read the texture pack", ek), lk(Ak("customTexturePack:errorTitle"))
         } finally {
-          JZ(!1)
+          Uk(!1)
         }
       }
       const {
-        getRootProps: eZ,
-        getInputProps: MZ,
-        isDragActive: XZ,
-        open: dZ
-      } = (0, pZ.c)({
-        onDrop: LZ,
+        getRootProps: ak,
+        getInputProps: qk,
+        isDragActive: bk,
+        open: rk
+      } = (0, wk.c)({
+        onDrop: Zk,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: qZ
+        disabled: Pk
       });
-      return (0, uZ.jsxs)("div", {
+      return (0, Jk.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, uZ.jsxs)("div", {
+        children: [(0, Jk.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [oZ("settingsMenu:customTextureWarning"), ".", (0, uZ.jsx)("br", {}), oZ("settingsMenu:viewDocumentation"), ":", " ", (0, uZ.jsx)("a", {
+          children: [Ak("settingsMenu:customTextureWarning"), ".", (0, Jk.jsx)("br", {}), Ak("settingsMenu:viewDocumentation"), ":", " ", (0, Jk.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), cZ && (0, uZ.jsxs)("div", {
+        }), Rk && (0, Jk.jsxs)("div", {
           className: "CustomTextureError",
-          children: [oZ("general:error"), ": ", cZ]
-        }), AZ.length > 0 && (0, uZ.jsxs)("div", {
+          children: [Ak("general:error"), ": ", Rk]
+        }), pk.length > 0 && (0, Jk.jsxs)("div", {
           className: "CustomTexturePackWarnings",
-          children: [(0, uZ.jsx)("div", {
-            children: oZ("customTexturePack:loadedWithSkips")
-          }), AZ.map((ZZ => (0, uZ.jsx)("div", {
-            children: ZZ
-          }, ZZ)))]
-        }), (0, uZ.jsxs)("div", {
-          ...eZ({
-            className: GZ()("CustomTextureFolderUpload", {
-              ActiveDrag: XZ,
-              Disabled: qZ
+          children: [(0, Jk.jsx)("div", {
+            children: Ak("customTexturePack:loadedWithSkips")
+          }), pk.map((kk => (0, Jk.jsx)("div", {
+            children: kk
+          }, kk)))]
+        }), (0, Jk.jsxs)("div", {
+          ...ak({
+            className: Tk()("CustomTextureFolderUpload", {
+              ActiveDrag: bk,
+              Disabled: Pk
             })
           }),
-          children: [(0, uZ.jsx)("input", {
-            ...MZ({
+          children: [(0, Jk.jsx)("input", {
+            ...qk({
               webkitdirectory: "true"
             })
-          }), nZ && (0, uZ.jsx)("div", {
+          }), yk && (0, Jk.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, uZ.jsx)(yZ.d, {})
-          }), !nZ && !XZ && fZ && (0, uZ.jsxs)(uZ.Fragment, {
-            children: [(0, uZ.jsx)("div", {
+            children: (0, Jk.jsx)(ik.b, {})
+          }), !yk && !bk && ek && (0, Jk.jsxs)(Jk.Fragment, {
+            children: [(0, Jk.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, uZ.jsx)(IZ.d, {
+              children: (0, Jk.jsx)(dk.c, {
                 name: "folder-image"
               })
-            }), (0, uZ.jsx)("div", {
+            }), (0, Jk.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: fZ
+              children: ek
             })]
-          }), !nZ && (XZ || !fZ) && (0, uZ.jsxs)(uZ.Fragment, {
-            children: [(0, uZ.jsx)("div", {
+          }), !yk && (bk || !ek) && (0, Jk.jsxs)(Jk.Fragment, {
+            children: [(0, Jk.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, uZ.jsx)(IZ.d, {
+              children: (0, Jk.jsx)(dk.c, {
                 name: "up-from-bracket"
               })
-            }), (0, uZ.jsx)("div", {
+            }), (0, Jk.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: oZ((0, vZ.e)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: Ak((0, Qk.f)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !nZ && (0, uZ.jsx)(vZ.c, {
-            disabled: qZ,
-            openFolderPicker: dZ,
-            onFiles: ZZ => {
-              LZ(ZZ)
+          }), !yk && (0, Jk.jsx)(Qk.e, {
+            disabled: Pk,
+            openFolderPicker: rk,
+            onFiles: kk => {
+              Zk(kk)
             }
           })]
         })]
       })
     }
   },
-  8610: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => gZ,
-      e: () => NZ
+  8867: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      e: () => Yk,
+      f: () => Vk
     });
-    var aZ = QZ(74),
-      sZ = QZ(1909),
-      GZ = QZ(1509),
-      pZ = QZ(116),
-      yZ = QZ(6489),
-      rZ = QZ(1395);
+    var Xk = Ck(62),
+      Sk = Ck(2007),
+      Tk = Ck(1510),
+      wk = Ck(116),
+      ik = Ck(6703),
+      Gk = Ck(1402);
 
-    function NZ() {
-      return !(0, pZ.isMobile)()
+    function Vk() {
+      return !(0, wk.isMobile)()
     }
 
-    function gZ(ZZ) {
+    function Yk(kk) {
       let {
-        disabled: fZ,
-        openFolderPicker: QZ,
-        onFiles: pZ
-      } = ZZ;
+        disabled: ek,
+        openFolderPicker: Ck,
+        onFiles: wk
+      } = kk;
       const {
-        t: gZ
-      } = (0, GZ.J)(), IZ = (0, aZ.useRef)(null);
-      return (0, rZ.jsxs)("div", {
+        t: Yk
+      } = (0, Tk.D)(), dk = (0, Xk.useRef)(null);
+      return (0, Gk.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, rZ.jsx)("input", {
-          ref: IZ,
+        children: [(0, Gk.jsx)("input", {
+          ref: dk,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(ZZ) {
-            const fZ = Array.from(ZZ.target.files);
-            ZZ.target.value = "", pZ(fZ)
+          onChange: function(kk) {
+            const ek = Array.from(kk.target.files);
+            kk.target.value = "", wk(ek)
           }
-        }), NZ() && (0, rZ.jsx)(sZ.d, {
-          disabled: fZ,
-          onClick: QZ,
-          children: gZ("general:chooseFolder")
-        }), (0, rZ.jsx)(sZ.d, {
-          disabled: fZ,
+        }), Vk() && (0, Gk.jsx)(Sk.d, {
+          disabled: ek,
+          onClick: Ck,
+          children: Yk("general:chooseFolder")
+        }), (0, Gk.jsx)(Sk.d, {
+          disabled: ek,
           onClick: () => {
-            (0, yZ.d)(IZ.current)
+            (0, ik.g)(dk.current)
           },
-          children: gZ("general:chooseZip")
+          children: Yk("general:chooseZip")
         })]
       })
     }
   },
-  8585: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      b: () => uZ,
-      c: () => qZ
+  8844: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      e: () => Jk,
+      h: () => Pk
     });
-    var aZ = QZ(6565),
-      sZ = QZ(3085),
-      GZ = QZ(74),
-      pZ = QZ(1360),
-      yZ = QZ.n(pZ),
-      rZ = QZ(1581),
-      NZ = QZ(1923),
-      gZ = QZ(6557),
-      IZ = QZ(1782),
-      CZ = QZ(8587),
-      KZ = QZ(8618),
-      vZ = QZ(1395);
+    var Xk = Ck(6779),
+      Sk = Ck(3209),
+      Tk = Ck(62),
+      wk = Ck(1363),
+      ik = Ck.n(wk),
+      Gk = Ck(1579),
+      Vk = Ck(2019),
+      Yk = Ck(6772),
+      dk = Ck(1874),
+      uk = Ck(8851),
+      Kk = Ck(8875),
+      Qk = Ck(1402);
 
-    function uZ() {
-      var ZZ;
-      const [, fZ] = (0, GZ.useReducer)((ZZ => ZZ + 1), 0);
+    function Jk() {
+      var kk;
+      const [, ek] = (0, Tk.useReducer)((kk => kk + 1), 0);
 
-      function QZ(ZZ) {
-        gZ.e.setFromJson(ZZ, "player");
-        const QZ = gZ.e.saveTexturePack(),
-          aZ = gZ.e.toJson();
-        QZ.then((ZZ => {
-          ZZ && (0, KZ.d)(aZ)
-        })), fZ()
+      function Ck(kk) {
+        Yk.c.setFromJson(kk, "player");
+        const Ck = Yk.c.saveTexturePack(),
+          Xk = Yk.c.toJson();
+        Ck.then((kk => {
+          kk && (0, Kk.c)(Xk)
+        })), ek()
       }
-      async function pZ(ZZ) {
-        if (gZ.e.getId() !== ZZ.metaData.id) {
-          if (gZ.e.getId() === sZ.r.CUSTOM && gZ.e.getFromFolderName()) {
-            const ZZ = IZ.NotificationProvider.showPromptPopup({
+      async function wk(kk) {
+        if (Yk.c.getId() !== kk.metaData.id) {
+          if (Yk.c.getId() === Sk.s.CUSTOM && Yk.c.getFromFolderName()) {
+            const kk = dk.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -410,27 +928,27 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await ZZ.getResult()) return
+            if (!0 !== await kk.getResult()) return
           }
-          QZ(ZZ)
+          Ck(kk)
         }
       }
-      const yZ = aZ.e,
-        rZ = [yZ, ...Object.values(sZ.r).filter((ZZ => ZZ !== yZ))];
-      return (0, vZ.jsx)(vZ.Fragment, {
-        children: (0, vZ.jsxs)("div", {
+      const ik = Xk.b,
+        Gk = [ik, ...Object.values(Sk.s).filter((kk => kk !== ik))];
+      return (0, Qk.jsx)(Qk.Fragment, {
+        children: (0, Qk.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, vZ.jsx)("div", {
+          children: [(0, Qk.jsx)("div", {
             className: "TexturePackList",
-            children: rZ.map((ZZ => (0, vZ.jsx)(qZ, {
-              id: ZZ,
-              isSelected: ZZ === gZ.e.getId(),
-              setSelected: pZ
-            }, ZZ)))
-          }), gZ.e.getId() === sZ.r.CUSTOM && (0, vZ.jsx)(CZ.b, {
-            folderName: null !== (ZZ = gZ.e.getFromFolderName()) && void 0 !== ZZ ? ZZ : null,
-            onTexturePackUpdated: function(ZZ) {
-              QZ(ZZ)
+            children: Gk.map((kk => (0, Qk.jsx)(Pk, {
+              id: kk,
+              isSelected: kk === Yk.c.getId(),
+              setSelected: wk
+            }, kk)))
+          }), Yk.c.getId() === Sk.s.CUSTOM && (0, Qk.jsx)(uk.d, {
+            folderName: null !== (kk = Yk.c.getFromFolderName()) && void 0 !== kk ? kk : null,
+            onTexturePackUpdated: function(kk) {
+              Ck(kk)
             },
             packOwner: "player"
           })]
@@ -438,711 +956,301 @@ export const modules = {
       })
     }
 
-    function qZ(ZZ) {
+    function Pk(kk) {
       let {
-        id: fZ,
-        isSelected: QZ,
-        setSelected: pZ,
-        disabled: gZ = !1
-      } = ZZ;
-      const [IZ, CZ] = (0, GZ.useState)(!0), [KZ, uZ] = (0, GZ.useState)(""), [qZ, zZ] = (0, GZ.useState)(""), [hZ, oZ] = (0, GZ.useState)(""), nZ = (0, GZ.useRef)({});
-      return (0, GZ.useEffect)((() => {
-        (0, aZ.k)(fZ).then((ZZ => {
-          var fZ;
-          ZZ && (nZ.current = ZZ, CZ(!1), uZ(nZ.current.metaData.name), zZ(nZ.current.metaData.author), oZ(null !== (fZ = nZ.current.metaData.previewImage) && void 0 !== fZ ? fZ : ""))
-        })).catch((ZZ => {
-          console.warn(`Failed to fetch texture pack ${fZ}`, ZZ)
+        id: ek,
+        isSelected: Ck,
+        setSelected: wk,
+        disabled: Yk = !1
+      } = kk;
+      const [dk, uk] = (0, Tk.useState)(!0), [Kk, Jk] = (0, Tk.useState)(""), [Pk, xk] = (0, Tk.useState)(""), [ck, Ak] = (0, Tk.useState)(""), yk = (0, Tk.useRef)({});
+      return (0, Tk.useEffect)((() => {
+        (0, Xk.f)(ek).then((kk => {
+          var ek;
+          kk && (yk.current = kk, uk(!1), Jk(yk.current.metaData.name), xk(yk.current.metaData.author), Ak(null !== (ek = yk.current.metaData.previewImage) && void 0 !== ek ? ek : ""))
+        })).catch((kk => {
+          console.warn(`Failed to fetch texture pack ${ek}`, kk)
         }))
-      }), [fZ]), (0, vZ.jsxs)(rZ.d, {
+      }), [ek]), (0, Qk.jsxs)(Gk.e, {
         level: 3,
         "data-pad-focusable": !0,
-        "aria-disabled": gZ || void 0,
-        className: yZ()("TexturePack", {
-          Selected: QZ,
-          Custom: fZ === sZ.r.CUSTOM,
-          Disabled: gZ
+        "aria-disabled": Yk || void 0,
+        className: ik()("TexturePack", {
+          Selected: Ck,
+          Custom: ek === Sk.s.CUSTOM,
+          Disabled: Yk
         }),
         onClick: () => {
-          IZ || gZ || pZ(nZ.current)
+          dk || Yk || wk(yk.current)
         },
-        children: [(0, vZ.jsx)("div", {
+        children: [(0, Qk.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: hZ ? `url(${hZ})` : void 0
+            backgroundImage: ck ? `url(${ck})` : void 0
           }
-        }), IZ && (0, vZ.jsx)("div", {
+        }), dk && (0, Qk.jsx)("div", {
           className: "TexturePackName",
-          children: (0, vZ.jsx)(NZ.d, {})
-        }), !IZ && KZ && (0, vZ.jsx)("div", {
+          children: (0, Qk.jsx)(Vk.b, {})
+        }), !dk && Kk && (0, Qk.jsx)("div", {
           className: "TexturePackName",
-          children: KZ
-        }), !IZ && qZ && (0, vZ.jsx)("div", {
+          children: Kk
+        }), !dk && Pk && (0, Qk.jsx)("div", {
           className: "TexturePackAuthor",
-          children: qZ
+          children: Pk
         })]
       })
     }
   },
-  8596: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => yZ,
-      e: () => pZ,
-      h: () => GZ
+  8853: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      b: () => ik,
+      f: () => wk,
+      i: () => Tk
     });
-    var aZ = QZ(8598);
-    const sZ = [ZZ => ZZ.strict ? "strict" : "nonStrict", ZZ => ZZ.program];
+    var Xk = Ck(8856);
+    const Sk = [kk => kk.strict ? "strict" : "nonStrict", kk => kk.program];
 
-    function GZ(ZZ, fZ) {
-      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const aZ = {};
-      for (const sZ in QZ) aZ[sZ] = `\0${sZ}\0`;
-      return ZZ(fZ, aZ).replace(/\0(\w+)\0/g, ((ZZ, fZ) => QZ[fZ]))
+    function Tk(kk, ek) {
+      let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const Xk = {};
+      for (const Sk in Ck) Xk[Sk] = `\0${Sk}\0`;
+      return kk(ek, Xk).replace(/\0(\w+)\0/g, ((kk, ek) => Ck[ek]))
     }
 
-    function pZ(ZZ) {
-      return null === ZZ.file ? null : ZZ.line > 0 ? `${ZZ.file}:${ZZ.line}` : ZZ.file
+    function wk(kk) {
+      return null === kk.file ? null : kk.line > 0 ? `${kk.file}:${kk.line}` : kk.file
     }
 
-    function yZ(ZZ) {
-      const fZ = new Map(ZZ.map((ZZ => [rZ(ZZ).join("."), ZZ])));
-      if (0 === fZ.size) return [];
-      const QZ = gZ([...fZ.values()]);
-      return 0 === QZ[0].length ? [] : QZ
+    function ik(kk) {
+      const ek = new Map(kk.map((kk => [Gk(kk).join("."), kk])));
+      if (0 === ek.size) return [];
+      const Ck = Yk([...ek.values()]);
+      return 0 === Ck[0].length ? [] : Ck
     }
 
-    function rZ(ZZ) {
-      return sZ.map((fZ => fZ(ZZ)))
+    function Gk(kk) {
+      return Sk.map((ek => ek(kk)))
     }
-    const NZ = sZ.map((ZZ => new Set(aZ.h.map(ZZ)).size));
+    const Vk = Sk.map((kk => new Set(Xk.c.map(kk)).size));
 
-    function gZ(ZZ) {
-      const fZ = sZ.map((fZ => new Set(ZZ.map(fZ)))),
-        QZ = fZ.reduce(((ZZ, fZ) => ZZ * fZ.size), 1),
-        aZ = fZ.every(((ZZ, fZ) => 1 === ZZ.size || ZZ.size === NZ[fZ]));
-      if (QZ === ZZ.length && aZ) return [sZ.filter(((ZZ, QZ) => 1 === fZ[QZ].size)).map((fZ => fZ(ZZ[0])))];
-      let GZ = null;
-      for (let pZ = 0; pZ < sZ.length; pZ++) {
-        if (1 === fZ[pZ].size) continue;
-        const QZ = IZ(ZZ, sZ[pZ]).flatMap(gZ);
-        (null === GZ || QZ.length < GZ.length) && (GZ = QZ)
+    function Yk(kk) {
+      const ek = Sk.map((ek => new Set(kk.map(ek)))),
+        Ck = ek.reduce(((kk, ek) => kk * ek.size), 1),
+        Xk = ek.every(((kk, ek) => 1 === kk.size || kk.size === Vk[ek]));
+      if (Ck === kk.length && Xk) return [Sk.filter(((kk, Ck) => 1 === ek[Ck].size)).map((ek => ek(kk[0])))];
+      let Tk = null;
+      for (let wk = 0; wk < Sk.length; wk++) {
+        if (1 === ek[wk].size) continue;
+        const Ck = dk(kk, Sk[wk]).flatMap(Yk);
+        (null === Tk || Ck.length < Tk.length) && (Tk = Ck)
       }
-      return GZ
+      return Tk
     }
 
-    function IZ(ZZ, fZ) {
-      const QZ = new Map;
-      for (const sZ of ZZ) {
-        var aZ;
-        const ZZ = fZ(sZ);
-        QZ.set(ZZ, [...null !== (aZ = QZ.get(ZZ)) && void 0 !== aZ ? aZ : [], sZ])
+    function dk(kk, ek) {
+      const Ck = new Map;
+      for (const Sk of kk) {
+        var Xk;
+        const kk = ek(Sk);
+        Ck.set(kk, [...null !== (Xk = Ck.get(kk)) && void 0 !== Xk ? Xk : [], Sk])
       }
-      return [...QZ.values()]
+      return [...Ck.values()]
     }
   },
-  55492: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      runClientGameMessage: () => kZ
+  39735: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      c: () => Yk,
+      g: () => dk
     });
-    var aZ = QZ(3455),
-      sZ = QZ(164),
-      GZ = QZ(3493),
-      pZ = QZ(1756),
-      yZ = QZ(39455),
-      rZ = QZ(8552),
-      NZ = QZ(1360),
-      gZ = QZ.n(NZ),
-      IZ = QZ(74),
-      CZ = QZ(1782),
-      KZ = QZ(1909),
-      vZ = QZ(167),
-      uZ = QZ(1509),
-      qZ = QZ(1829),
-      zZ = QZ(1581),
-      hZ = QZ(1599),
-      oZ = QZ(1395);
+    var Xk = Ck(1579),
+      Sk = (Ck(62), Ck(1363)),
+      Tk = Ck.n(Sk),
+      wk = Ck(8779),
+      ik = Ck(447),
+      Gk = Ck(1510),
+      Vk = Ck(1402);
 
-    function nZ(ZZ) {
+    function Yk(kk) {
       let {
-        onFilePicked: fZ
-      } = ZZ;
+        value: ek,
+        onChange: Ck,
+        showAll: Sk,
+        disabled: Yk = !1
+      } = kk;
       const {
-        t: QZ
-      } = (0, uZ.J)(), [aZ, sZ] = (0, IZ.useState)(null), {
-        getRootProps: GZ,
-        getInputProps: pZ,
-        isDragActive: yZ
-      } = (0, rZ.c)({
-        onDrop: ZZ => {
-          ZZ.length > 0 && sZ(ZZ[0])
-        },
-        useFsAccessApi: !1
-      }), NZ = aZ && aZ.size > 1024 * vZ.Lc;
-      return (0, oZ.jsxs)("div", {
-        className: "SchematicUploadContainer",
-        children: [(0, oZ.jsxs)("div", {
-          ...GZ({
-            className: gZ()("SchematicUpload", {
-              ActiveDrag: yZ
-            })
-          }),
-          children: [(0, oZ.jsx)("input", {
-            ...pZ({
-              accept: ".bloxdschem"
-            })
-          }), !yZ && aZ ? (0, oZ.jsxs)(oZ.Fragment, {
-            children: [(0, oZ.jsx)("div", {
-              className: gZ()("SchematicUploadIcon", "Active", {
-                TooBig: NZ
-              }),
-              children: (0, oZ.jsx)(qZ.d, {
-                name: "file-lines"
-              })
-            }), (0, oZ.jsx)("div", {
-              className: "SchematicUploadInstructions Active",
-              children: aZ.name
-            })]
-          }) : (0, oZ.jsxs)(oZ.Fragment, {
-            children: [(0, oZ.jsx)("div", {
-              className: "SchematicUploadIcon",
-              children: (0, oZ.jsx)(qZ.d, {
-                name: "up-from-bracket"
-              })
-            }), (0, oZ.jsx)("div", {
-              className: "SchematicUploadInstructions",
-              children: QZ("worldBuilder:dragAFileHere")
-            })]
-          })]
-        }), (0, oZ.jsx)(KZ.k, {
-          disabled: NZ || !aZ,
-          className: "SchematicUploadButton",
-          onClick: () => {
-            !NZ && aZ && fZ(aZ)
-          },
-          children: NZ ? QZ("worldBuilder:fileTooBig", {
-            maxSizeKb: vZ.Lc
-          }) : QZ("worldBuilder:upload")
-        })]
-      })
-    }
-
-    function JZ(ZZ) {
-      let {
-        ownedSchematics: fZ,
-        onClose: QZ,
-        onChosenPreset: aZ,
-        onChosenFile: sZ
-      } = ZZ;
-      const {
-        t: GZ
-      } = (0, uZ.J)();
-      return (0, oZ.jsxs)(oZ.Fragment, {
-        children: [(0, oZ.jsx)(hZ.d, {
-          role: "heading",
-          "aria-level": 1,
-          children: GZ("worldBuilder:loadSchematic")
-        }), (0, oZ.jsxs)("div", {
-          className: "SchematicPopupBody",
-          children: [(0, oZ.jsx)("h2", {
-            className: "SchematicPopupSubtitle",
-            children: GZ("worldBuilder:chooseOneOfYourSchematics")
-          }), (0, oZ.jsx)(zZ.d, {
-            level: 2,
-            className: "SchematicPopupSchematicListContainer",
-            children: (0, oZ.jsx)(yZ.e, {
-              schematics: fZ,
-              onSchematicPicked: ZZ => {
-                aZ(ZZ.schematicId), QZ()
-              },
-              loading: !1,
-              disableAutoExport: !0
-            })
-          }), (0, oZ.jsx)("h2", {
-            className: "SchematicPopupSubtitle",
-            children: GZ("worldBuilder:uploadNewSchematic")
-          }), (0, oZ.jsx)(nZ, {
-            onFilePicked: async ZZ => {
-              try {
-                await sZ(ZZ)
-              } catch (fZ) {
-                console.warn("Schematic upload failed", fZ)
-              } finally {
-                QZ()
-              }
-            }
-          })]
-        })]
-      })
-    }
-    var cZ = QZ(8501),
-      bZ = QZ(2253),
-      AZ = QZ(7242),
-      WZ = QZ(746);
-
-    function SZ(ZZ) {
-      var fZ;
-      let {
-        ownedSchematics: QZ,
-        onClose: aZ,
-        onChosenEdit: sZ,
-        onChosenNew: GZ,
-        onChosenDownload: pZ
-      } = ZZ;
-      const {
-        t: rZ
-      } = (0, uZ.J)(), [NZ, gZ] = (0, IZ.useState)("choose"), [CZ, vZ] = (0, IZ.useState)(null), [qZ, nZ] = (0, IZ.useState)(null);
-      return (0, oZ.jsxs)(oZ.Fragment, {
-        children: [(0, oZ.jsx)(hZ.d, {
-          role: "heading",
-          "aria-level": 1,
-          children: rZ("worldBuilder:saveSchematic")
-        }), (0, oZ.jsxs)("div", {
-          className: "SchematicPopupBody",
-          children: ["choose" === NZ && (0, oZ.jsxs)(oZ.Fragment, {
-            children: [(0, oZ.jsx)("h2", {
-              className: "SchematicPopupSubtitle",
-              children: rZ("worldBuilder:overwriteOneOfYourSchematics")
-            }), (0, oZ.jsx)(zZ.d, {
-              level: 2,
-              className: "SchematicPopupSchematicListContainer",
-              children: (0, oZ.jsx)(yZ.e, {
-                schematics: QZ,
-                onSchematicPicked: ZZ => {
-                  vZ(ZZ.schematicId), nZ("existing"), gZ("save")
-                },
-                loading: !1,
-                disableAutoExport: !1
-              })
-            }), (0, oZ.jsx)("h2", {
-              className: "SchematicPopupSubtitle",
-              children: rZ("general:otherOptions")
-            }), (0, oZ.jsxs)("div", {
-              className: "OtherOptions",
-              children: [(0, oZ.jsx)(KZ.k, {
-                className: "ChooseUploadSchematicButton",
-                onClick: () => {
-                  nZ("new"), gZ("save")
-                },
-                children: rZ("worldBuilder:saveAsNewSchematic")
-              }), (0, oZ.jsx)(KZ.d, {
-                className: "ChooseUploadSchematicButton",
-                onClick: () => {
-                  nZ("file"), gZ("save")
-                },
-                children: rZ("worldBuilder:downloadSchematic")
-              })]
-            })]
-          }), "choose" !== NZ && (0, oZ.jsx)(LZ, {
-            type: qZ,
-            ownedSchematics: QZ,
-            onSubmit: (ZZ, fZ, QZ) => {
-              "file" === qZ ? pZ(fZ, ZZ) : "new" === qZ ? GZ(fZ, QZ, ZZ) : sZ(CZ, fZ, QZ, ZZ), aZ()
-            },
-            onBack: () => {
-              gZ("choose")
-            },
-            prepopName: "existing" === qZ ? null === (fZ = QZ.find((ZZ => ZZ.schematicId === CZ))) || void 0 === fZ ? void 0 : fZ.name : null
-          })]
-        })]
-      })
-    }
-
-    function LZ(ZZ) {
-      let {
-        type: fZ,
-        prepopName: QZ,
-        ownedSchematics: aZ,
-        onSubmit: sZ,
-        onBack: GZ
-      } = ZZ;
-      const {
-        t: pZ
-      } = (0, uZ.J)(), [yZ, rZ] = (0, IZ.useState)(""), [NZ, CZ] = (0, IZ.useState)(""), [vZ, qZ] = (0, IZ.useState)(null), [zZ, hZ] = (0, IZ.useState)(!0), nZ = ZZ => {
-        var sZ;
-        ZZ = null !== (sZ = ZZ) && void 0 !== sZ ? sZ : yZ;
-        const GZ = (0, WZ.nb)(ZZ, "new" === fZ || "existing" === fZ && ZZ !== QZ);
-        return GZ ? (qZ(pZ(GZ.translationKey, GZ.params)), !1) : "new" === fZ && aZ.find((fZ => fZ.name === ZZ)) ? (qZ(pZ("worldBuilder:schematicAlreadyExists")), !1) : (qZ(null), !0)
-      };
-      return (0, oZ.jsxs)("div", {
-        className: "SaveSchematicWindow",
-        children: [(0, oZ.jsx)("h2", {
-          className: "SchematicPopupSubtitle",
-          children: pZ("general:name")
-        }), (0, oZ.jsx)(bZ.e, {
-          className: gZ()("SaveSchematicName", {
-            Error: vZ
-          }),
-          forcedText: QZ,
-          onValueChange: ZZ => {
-            rZ(ZZ), nZ(ZZ)
-          },
-          placeholderText: pZ("worldBuilder:schematicNamePlaceholder"),
-          maxLength: WZ.fb
-        }), (0, oZ.jsx)("h2", {
-          className: gZ()("SaveSchematicError", {
-            Hidden: !vZ
-          }),
-          children: vZ
-        }), (0, oZ.jsx)("h2", {
-          className: gZ()("SchematicPopupSubtitle", {
-            Hidden: "file" === fZ
-          }),
-          children: pZ("general:description")
-        }), (0, oZ.jsx)(bZ.e, {
-          className: gZ()("SaveSchematicDescription", {
-            Hidden: "file" === fZ
-          }),
-          onValueChange: CZ,
-          placeholderText: pZ("worldBuilder:schematicDescriptionPlaceholder"),
-          maxLength: WZ.db,
-          useTextarea: !0
-        }), (0, oZ.jsxs)("div", {
-          className: gZ()("SaveSchematicCheckboxContainer", {
-            WarningBorder: "existing" === fZ
-          }),
-          children: [(0, oZ.jsx)(AZ.c, {
-            checked: zZ,
-            onChange: ZZ => {
-              hZ(ZZ.target.checked)
-            },
-            disabled: !1,
-            className: "SaveSchematicCheckbox"
-          }), (0, oZ.jsx)("h1", {
-            className: "SchematicPopupSubtitle",
-            children: pZ("existing" === fZ ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
-          })]
-        }), "existing" === fZ && (0, oZ.jsx)("div", {
-          className: "SaveSchematicLobbyCodeWarning",
-          children: pZ("worldBuilder:lobbyCodeWarning")
-        }), (0, oZ.jsxs)("div", {
-          className: "SaveSchematicButtons",
-          children: [(0, oZ.jsx)(KZ.k, {
-            className: "SaveSchematicButton",
-            onClick: () => {
-              nZ() && sZ(zZ, yZ, NZ)
-            },
-            children: pZ("file" === fZ ? "general:download" : "general:save")
-          }), (0, oZ.jsx)(KZ.M, {
-            className: "SaveSchematicButton",
-            onClick: GZ,
-            children: pZ("general:cancel")
-          })]
-        })]
-      })
-    }
-    var eZ = QZ(1957),
-      MZ = QZ(1559),
-      XZ = QZ(1428);
-    async function dZ(ZZ) {
-      var fZ;
-      let QZ;
-      try {
-        const fZ = await XZ.userContextManager.getCurrentUserContext();
-        QZ = await eZ.c.makeSocialApiRequest("/social/get-custom-game-live-counts", fZ, {
-          schematicId: ZZ
-        })
-      } catch (GZ) {
-        return console.warn("Couldn't count a custom game's players before saving over it", GZ), !0
-      }
-      if (!((null === (fZ = QZ) || void 0 === fZ ? void 0 : fZ.players) >= 1)) return !0;
-      const aZ = function(ZZ) {
-          let {
-            lobbies: fZ,
-            players: QZ
-          } = ZZ;
-          return fZ > 1 ? "worldBuilder:gameUpdateRestartsLobbies" : QZ > 1 ? "worldBuilder:gameUpdateRestartsOneLobby" : "worldBuilder:gameUpdateRestartsOneLobbyOnePlayer"
-        }(QZ),
-        sZ = (0, uZ.r)(MZ.f.get().getCurrentLanguageCode(), aZ);
-      return !0 === await CZ.NotificationProvider.showPromptPopup({
-        icon: "rocket-launch",
-        title: aZ,
-        textOpts: {
-          title: {
-            lobbies: QZ.lobbies.toLocaleString(sZ),
-            players: QZ.players.toLocaleString(sZ)
-          }
-        },
-        confirmText: "general:save",
-        cancelText: "general:cancel",
-        tone: "destructive",
-        unlockPointerKey: "gameUpdatePrompt",
-        middleScreenPopupContainerClassName: "GameUpdatePrompt"
-      }).getResult()
-    }
-    var EZ = QZ(2637),
-      tZ = QZ(1514),
-      iZ = QZ(2333),
-      HZ = QZ(43028);
-    let PZ = null;
-
-    function UZ(ZZ) {
-      EZ.gameBridge.send("sendChatMessage", {
-        hg: `//export ${ZZ}`,
-        channelName: null
-      })
-    }
-
-    function kZ(ZZ, fZ) {
-      if ("devDownloadJson" !== ZZ) ! function(ZZ, fZ) {
-        const QZ = tZ.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, pZ.e)().websocketUrl);
-        let rZ = !1;
-        const NZ = async (ZZ, fZ) => {
-          if (rZ) return;
-          rZ = !0;
-          const {
-            gameNameWithVariation: aZ,
-            lobbyName: sZ
-          } = (0, pZ.e)(), yZ = {
-            gameNameWithVariation: aZ,
-            lobbyName: sZ
-          };
-          return await (0, XZ.postJsonWithMetricsCookiesAndJsonResponse)(`${QZ}/schematic/${ZZ}`, GZ.n[ZZ].toBuffer({
-            ...yZ,
-            ...fZ
-          }), {
-            retries: 1
-          })
-        };
-        if ("Plugin|WorldBuilder|SaveSchematic" === ZZ) {
-          let ZZ = !1;
-          ! function(ZZ) {
-            let {
-              ownedSchematics: fZ,
-              onChosenDownload: QZ,
-              onChosenEdit: aZ,
-              onChosenNew: sZ,
-              onClose: GZ
-            } = ZZ;
-            CZ.NotificationProvider.showCustomPopup({
-              body: ZZ => (0, oZ.jsx)(SZ, {
-                ownedSchematics: fZ,
-                onChosenDownload: QZ,
-                onChosenEdit: aZ,
-                onChosenNew: sZ,
-                onClose: ZZ
-              }),
-              middleScreenPopupClassName: "SchematicPopup",
-              onClose: GZ,
-              unlockPointerKey: "schematicSaverPopup"
-            })
-          }({
-            ownedSchematics: fZ,
-            onChosenDownload: (ZZ, fZ) => {
-              NZ("download-schematic", {
-                name: ZZ,
-                includeLobbyCode: fZ
-              }).then((fZ => {
-                let {
-                  buffer: {
-                    data: QZ
-                  }
-                } = fZ;
-                const sZ = aZ.BI.from(QZ);
-                (0, iZ.downloadBlob)(new Blob([sZ], {
-                  type: "application/octet-stream"
-                }), `${ZZ}.bloxdschem`)
-              }))
-            },
-            onClose: () => {
-              if (ZZ) return;
-              NZ("cancel", {})
-            },
-            onChosenEdit: (fZ, QZ, aZ, sZ) => {
-              const GZ = {
-                schematicId: fZ,
-                name: QZ,
-                description: aZ,
-                includeLobbyCode: sZ
-              };
-              ZZ = !0, dZ(fZ).then((ZZ => {
-                if (ZZ) NZ("save-to-profile", GZ);
-                else {
-                  NZ("cancel", {})
-                }
-              }))
-            },
-            onChosenNew: (ZZ, fZ, QZ) => {
-              NZ("save-to-profile", {
-                schematicId: null,
-                name: ZZ,
-                description: fZ,
-                includeLobbyCode: QZ
-              })
-            }
-          })
-        } else if ("Plugin|WorldBuilder|LoadSchematic" === ZZ) ! function(ZZ) {
-          let {
-            ownedSchematics: fZ,
-            onChosenFile: QZ,
-            onChosenPreset: aZ,
-            onClose: sZ
-          } = ZZ;
-          CZ.NotificationProvider.showCustomPopup({
-            body: ZZ => (0, oZ.jsx)(JZ, {
-              ownedSchematics: fZ,
-              onChosenFile: QZ,
-              onChosenPreset: aZ,
-              onClose: ZZ
+        t: dk
+      } = (0, Gk.D)();
+      return (0, Vk.jsxs)("div", {
+        className: Tk()("BloxdForm GamemodeForm", {
+          BasicOptions: !Sk
+        }),
+        children: [(0, Vk.jsx)("div", {
+          className: "SectionTitle",
+          children: dk("classic:defaultGamemode")
+        }), (0, Vk.jsx)(Xk.e, {
+          level: 2,
+          className: "SectionBody",
+          children: wk.D.map((kk => Sk || (0, wk.v)(kk) ? (0, Vk.jsx)("button", {
+            type: "button",
+            className: Tk()("WorldGamemode", {
+              Selected: ek === kk
             }),
-            middleScreenPopupClassName: "SchematicPopup",
-            onClose: sZ,
-            unlockPointerKey: "schematicLoaderPopup"
-          })
-        }({
-          ownedSchematics: fZ,
-          onChosenFile: async ZZ => {
-            const fZ = aZ.BI.from(await ZZ.arrayBuffer()),
-              {
-                gameNameWithVariation: sZ,
-                lobbyName: yZ
-              } = (0, pZ.e)();
-            await (0, XZ.postBinaryWithMetricsCookiesAndCustomResponse)(`${QZ}/schematic/upload-schematic`, GZ.n["upload-schematic"].toBuffer({
-              gameNameWithVariation: sZ,
-              lobbyName: yZ,
-              schematic: fZ
-            }), {
-              retries: 1
-            }, XZ.HttpPayloadType.json)
-          },
-          onChosenPreset: ZZ => {
-            NZ("load-from-profile", {
-              schematicId: ZZ
-            })
-          },
-          onClose: () => {
-            NZ("cancel", {})
-          }
-        });
-        else if ("Plugin|WorldBuilder|ListSchematics" === ZZ)(0, yZ.h)({
-          ownedSchematics: Array.isArray(fZ) ? fZ : fZ.schematics,
-          currentWorldSchematicId: Array.isArray(fZ) ? null : fZ.currentWorldSchematicId,
-          onClose: () => {
-            NZ("cancel", {})
-          }
-        });
-        else if ("Plugin|WorldBuilder|ExportWorld" === ZZ) {
-          var gZ;
-          const ZZ = null !== (gZ = fZ.schematic) && void 0 !== gZ ? gZ : fZ;
-          (0, cZ.i)({
-            schematic: ZZ,
-            inSourceWorld: ZZ.schematicId === fZ.currentWorldSchematicId,
-            presetGameCategory: (0, HZ.l)(),
-            onClose: () => {
-              NZ("cancel", {})
-            }
-          })
-        } else if ("Plugin|WorldBuilder|ConfirmGameUpdate" === ZZ) {
-          var IZ;
-          if (!Array.isArray(fZ) || "string" !== typeof fZ[0] || "string" !== typeof fZ[1]) return;
-          const [ZZ, QZ] = fZ;
-          if ((null === (IZ = PZ) || void 0 === IZ ? void 0 : IZ.token) === QZ) return void(null !== PZ.answer && UZ(PZ.answer));
-          const aZ = {
-            token: QZ,
-            answer: null
-          };
-          PZ = aZ, dZ(ZZ).then((ZZ => {
-            aZ.answer = `${ZZ?sZ.p:sZ.o}${QZ}`, UZ(aZ.answer)
-          }))
-        } else console.error(`Unknown plugin message type ${ZZ}`)
-      }(ZZ, fZ);
-      else {
-        const ZZ = JSON.stringify(fZ.data, null, 2);
-        (0, iZ.downloadBlob)(new Blob([ZZ], {
-          type: "application/json"
-        }), fZ.filename)
-      }
+            disabled: Yk,
+            onClick: () => {
+              Ck(kk)
+            },
+            style: {
+              "--background-image": `url(${ik.F[kk]})`
+            },
+            children: ik.C[kk]
+          }, kk) : null))
+        })]
+      })
+    }
+
+    function dk(kk) {
+      let {
+        mapTypes: ek,
+        value: Ck,
+        onChange: Sk,
+        showAll: Yk,
+        disabled: dk = !1,
+        children: uk
+      } = kk;
+      const {
+        t: Kk
+      } = (0, Gk.D)();
+      return (0, Vk.jsxs)("div", {
+        className: Tk()("BloxdForm MapTypeForm", {
+          BasicOptions: !Yk
+        }),
+        children: [(0, Vk.jsx)("div", {
+          className: "SectionTitle",
+          children: Kk("customLobby:mapType")
+        }), (0, Vk.jsx)(Xk.e, {
+          level: 2,
+          className: "SectionBody",
+          children: ek.map((kk => Yk || (0, wk.x)(kk) ? (0, Vk.jsx)("button", {
+            type: "button",
+            className: Tk()("MapType", {
+              Selected: Ck === kk
+            }),
+            disabled: dk,
+            onClick: () => {
+              Sk(kk)
+            },
+            style: {
+              "--background-image": `url(${ik.m[kk]})`
+            },
+            children: ik.l[kk]
+          }, kk) : null))
+        }), uk]
+      })
     }
   },
-  8626: (ZZ, fZ, QZ) => {
-    function aZ(ZZ, fZ) {
-      return pZ(ZZ, fZ)
+  8856: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      b: () => Xk.k,
+      c: () => Sk,
+      e: () => Xk.p
+    });
+    var Xk = Ck(8863);
+    const Sk = [!1, !0].flatMap((kk => ["terrain", "liquid", "model", "sky"].map((ek => ({
+      strict: kk,
+      program: ek
+    })))))
+  },
+  8881: (kk, ek, Ck) => {
+    function Xk(kk, ek) {
+      return wk(kk, ek)
     }
 
-    function sZ(ZZ, fZ) {
-      return pZ(GZ(ZZ), GZ(fZ))
+    function Sk(kk, ek) {
+      return wk(Tk(kk), Tk(ek))
     }
 
-    function GZ(ZZ) {
-      var fZ, QZ, aZ, sZ, GZ;
+    function Tk(kk) {
+      var ek, Ck, Xk, Sk, Tk;
       return {
-        textureOverrides: null !== (fZ = ZZ.textureOverrides) && void 0 !== fZ ? fZ : {},
-        modelOverrides: null !== (QZ = ZZ.modelOverrides) && void 0 !== QZ ? QZ : {},
-        skyBoxes: null !== (aZ = ZZ.skyBoxes) && void 0 !== aZ ? aZ : {},
-        customCss: null !== (sZ = ZZ.customCss) && void 0 !== sZ ? sZ : {
+        textureOverrides: null !== (ek = kk.textureOverrides) && void 0 !== ek ? ek : {},
+        modelOverrides: null !== (Ck = kk.modelOverrides) && void 0 !== Ck ? Ck : {},
+        skyBoxes: null !== (Xk = kk.skyBoxes) && void 0 !== Xk ? Xk : {},
+        customCss: null !== (Sk = kk.customCss) && void 0 !== Sk ? Sk : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (GZ = ZZ.animations) && void 0 !== GZ ? GZ : {}
+        animations: null !== (Tk = kk.animations) && void 0 !== Tk ? Tk : {}
       }
     }
 
-    function pZ(ZZ, fZ) {
-      if (ZZ === fZ) return !0;
-      if ("object" !== typeof ZZ || "object" !== typeof fZ || null === ZZ || null === fZ || Array.isArray(ZZ) !== Array.isArray(fZ)) return !1;
-      const QZ = ZZ,
-        aZ = fZ,
-        sZ = Object.keys(QZ);
-      return sZ.length === Object.keys(aZ).length && sZ.every((ZZ => Object.prototype.hasOwnProperty.call(aZ, ZZ) && pZ(QZ[ZZ], aZ[ZZ])))
+    function wk(kk, ek) {
+      if (kk === ek) return !0;
+      if ("object" !== typeof kk || "object" !== typeof ek || null === kk || null === ek || Array.isArray(kk) !== Array.isArray(ek)) return !1;
+      const Ck = kk,
+        Xk = ek,
+        Sk = Object.keys(Ck);
+      return Sk.length === Object.keys(Xk).length && Sk.every((kk => Object.prototype.hasOwnProperty.call(Xk, kk) && wk(Ck[kk], Xk[kk])))
     }
-    QZ.d(fZ, {
-      d: () => sZ,
-      e: () => aZ
+    Ck.d(ek, {
+      c: () => Sk,
+      f: () => Xk
     })
   },
-  8618: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => pZ,
-      f: () => yZ
+  8875: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      c: () => wk,
+      g: () => ik
     });
-    var aZ = QZ(3085),
-      sZ = QZ(8626);
-    let GZ = null;
+    var Xk = Ck(3209),
+      Sk = Ck(8881);
+    let Tk = null;
 
-    function pZ(ZZ) {
-      GZ = {
-        pack: ZZ.metaData.id === aZ.e ? null : ZZ
+    function wk(kk) {
+      Tk = {
+        pack: kk.metaData.id === Xk.d ? null : kk
       }
     }
 
-    function yZ(ZZ) {
-      return !(null === GZ || !(0, sZ.e)(GZ.pack, ZZ)) && (GZ = null, !0)
+    function ik(kk) {
+      return !(null === Tk || !(0, Sk.f)(Tk.pack, kk)) && (Tk = null, !0)
     }
   },
-  8518: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      B: () => NZ,
-      d: () => pZ,
-      e: () => sZ,
-      g: () => IZ,
-      i: () => CZ,
-      j: () => qZ,
-      m: () => rZ,
-      n: () => aZ,
-      p: () => KZ,
-      q: () => vZ,
-      s: () => uZ,
-      w: () => GZ,
-      x: () => yZ
+  8779: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      A: () => Tk,
+      D: () => ik,
+      F: () => Vk,
+      b: () => wk,
+      e: () => Sk,
+      f: () => dk,
+      h: () => uk,
+      i: () => Pk,
+      l: () => Gk,
+      p: () => Xk,
+      t: () => Kk,
+      v: () => Qk,
+      x: () => Jk
     });
-    const aZ = ["public", "unlisted", "private"],
-      sZ = {
+    const Xk = ["public", "unlisted", "private"],
+      Sk = {
         public: "Public",
         unlisted: "Unlisted",
         private: "Private"
       },
-      GZ = 20,
-      pZ = {
+      Tk = 20,
+      wk = {
         adminLocked: "Lobby was locked by a Bloxd admin.",
         banned: "Banned from lobby.",
         private: "Lobby was locked by owner.",
         notWhitelisted: "Only players on this world's whitelist can join."
       },
-      yZ = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
-      rZ = ["default", "customSchematic"],
-      NZ = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
-      gZ = ["survival", "peaceful", "creative"],
-      IZ = ["default", "flat", "twoDimensions", "skyGrid"],
-      CZ = ["dayNight", "fallDamage", "survivalGuns"],
-      KZ = {
+      ik = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
+      Gk = ["default", "customSchematic"],
+      Vk = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
+      Yk = ["survival", "peaceful", "creative"],
+      dk = ["default", "flat", "twoDimensions", "skyGrid"],
+      uk = ["dayNight", "fallDamage", "survivalGuns"],
+      Kk = {
         defaultGamemode: "survival",
         mapType: "default",
         plugins: {
@@ -1152,65 +1260,248 @@ export const modules = {
         }
       };
 
-    function vZ(ZZ) {
-      return gZ.includes(ZZ)
+    function Qk(kk) {
+      return Yk.includes(kk)
     }
 
-    function uZ(ZZ) {
-      return IZ.includes(ZZ)
+    function Jk(kk) {
+      return dk.includes(kk)
     }
-    const qZ = ["global", "perLobby", "none"]
+    const Pk = ["global", "perLobby", "none"]
   },
-  8564: (ZZ, fZ, QZ) => {
-    var aZ = QZ(8567);
+  8813: (kk, ek, Ck) => {
+    var Xk = Ck(8818);
 
-    function sZ() {}
+    function Sk() {}
 
-    function GZ() {}
-    GZ.resetWarningCache = sZ, ZZ.exports = function() {
-      function ZZ(ZZ, fZ, QZ, sZ, GZ, pZ) {
-        if (pZ !== aZ) {
-          var yZ = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw yZ.name = "Invariant Violation", yZ
+    function Tk() {}
+    Tk.resetWarningCache = Sk, kk.exports = function() {
+      function kk(kk, ek, Ck, Sk, Tk, wk) {
+        if (wk !== Xk) {
+          var ik = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw ik.name = "Invariant Violation", ik
         }
       }
 
-      function fZ() {
-        return ZZ
+      function ek() {
+        return kk
       }
-      ZZ.isRequired = ZZ;
-      var QZ = {
-        array: ZZ,
-        bigint: ZZ,
-        bool: ZZ,
-        func: ZZ,
-        number: ZZ,
-        object: ZZ,
-        string: ZZ,
-        symbol: ZZ,
-        any: ZZ,
-        arrayOf: fZ,
-        element: ZZ,
-        elementType: ZZ,
-        instanceOf: fZ,
-        node: ZZ,
-        objectOf: fZ,
-        oneOf: fZ,
-        oneOfType: fZ,
-        shape: fZ,
-        exact: fZ,
-        checkPropTypes: GZ,
-        resetWarningCache: sZ
+      kk.isRequired = kk;
+      var Ck = {
+        array: kk,
+        bigint: kk,
+        bool: kk,
+        func: kk,
+        number: kk,
+        object: kk,
+        string: kk,
+        symbol: kk,
+        any: kk,
+        arrayOf: ek,
+        element: kk,
+        elementType: kk,
+        instanceOf: ek,
+        node: kk,
+        objectOf: ek,
+        oneOf: ek,
+        oneOfType: ek,
+        shape: ek,
+        exact: ek,
+        checkPropTypes: Tk,
+        resetWarningCache: Sk
       };
-      return QZ.PropTypes = QZ, QZ
+      return Ck.PropTypes = Ck, Ck
     }
   },
-  8558: (ZZ, fZ, QZ) => {
-    ZZ.exports = QZ(8564)()
+  8807: (kk, ek, Ck) => {
+    kk.exports = Ck(8813)()
   },
-  8567: ZZ => {
-    ZZ.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  8818: kk => {
+    kk.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  },
+  39726: () => {},
+  8863: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      D: () => uk,
+      d: () => ik,
+      h: () => wk,
+      k: () => Xk,
+      m: () => Jk,
+      o: () => dk,
+      p: () => Sk,
+      t: () => Tk,
+      w: () => Vk,
+      z: () => Yk
+    });
+    const Xk = 5;
+
+    function Sk(kk) {
+      return kk === Xk
+    }
+
+    function Tk(kk) {
+      return [...kk.features]
+    }
+    const wk = 262144,
+      ik = 256,
+      Gk = 256;
+
+    function Vk(kk) {
+      if ("object" !== typeof kk || null === kk || Array.isArray(kk)) return "The pack has no files.";
+      const ek = [];
+      for (const [Ck, Xk] of Object.entries(kk)) {
+        if ("string" !== typeof Xk) return `${Ck} isn't text.`;
+        ek.push({
+          path: Ck,
+          source: Xk
+        })
+      }
+      return ek.sort(((kk, ek) => dk(kk.path, ek.path))),
+        function(kk) {
+          if (0 === kk.length) return "The pack has no .wgsl files.";
+          if (kk.length > ik) return `The pack has more than ${ik} .wgsl files.`;
+          const ek = new Set;
+          for (const {
+              path: Ck
+            }
+            of kk) {
+            const kk = Kk(Ck);
+            if (null !== kk) return kk;
+            if (ek.has(Ck)) return `The pack has two files at ${Ck}.`;
+            ek.add(Ck)
+          }
+          return uk(kk) > wk ? `The pack's .wgsl files are over ${wk/1024} KB in total.` : null
+        }(ek) ?? ek
+    }
+
+    function Yk(kk) {
+      const ek = {};
+      for (const Ck of kk) ek[Ck.path] = Ck.source;
+      return ek
+    }
+
+    function dk(kk, ek) {
+      return kk < ek ? -1 : kk > ek ? 1 : 0
+    }
+
+    function uk(kk) {
+      const ek = new TextEncoder;
+      let Ck = 0;
+      for (const {
+          source: Xk
+        }
+        of kk) Ck += ek.encode(Xk).byteLength;
+      return Ck
+    }
+
+    function Kk(kk) {
+      if (!kk.toLowerCase().endsWith(".wgsl")) return `${kk} isn't a .wgsl file.`;
+      if (kk.length > Gk) return `A file path is over ${Gk} characters.`;
+      if (kk.includes("\\") || /[\u0000-\u001f]/.test(kk)) return `${kk} isn't a valid file path.`;
+      return kk.split("/").some((kk => "" === kk || "." === kk || ".." === kk)) ? `${kk} isn't a valid file path.` : null
+    }
+    const Qk = /^(.*)\[rot\[([1-4])$/;
+
+    function Jk(kk, ek) {
+      let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const Xk = new Map;
+      ek.forEach(((kk, ek) => {
+        let {
+          numAnimStates: Ck,
+          animStartIdx: Sk
+        } = kk;
+        for (let Tk = 1; Tk < Ck; Tk++) Xk.set(Sk + Tk - 1, ek)
+      }));
+      const Sk = Object.entries(kk),
+        Tk = new Map;
+      for (const [Jk, Pk] of Sk) {
+        const kk = Qk.exec(Jk);
+        "1" === kk?.[2] && Tk.set(kk[1], Pk + 1)
+      }
+      const wk = kk => {
+          const ek = Qk.exec(kk);
+          return ek && Tk.has(ek[1]) ? {
+            root: ek[1],
+            rotation: Number(ek[2]) - 1
+          } : null
+        },
+        ik = new Set(Sk.map((kk => {
+          let [ek] = kk;
+          return wk(ek)?.root ?? ek
+        }))),
+        Gk = (kk, Ck) => {
+          const Xk = kk.replace(/_?0$/, "");
+          return (ek[Ck]?.numAnimStates ?? 0) > 1 && !ik.has(Xk) ? Xk : kk
+        },
+        Vk = new Map;
+      for (const [Qk, Jk] of Sk) Vk.set(Jk, Gk(wk(Qk)?.root ?? Qk, Jk));
+      const Yk = Sk.reduce(((kk, ek) => {
+          let [, Ck] = ek;
+          return Math.max(kk, Ck + 1)
+        }), 0),
+        dk = Array.from({
+          length: Yk
+        }, ((kk, ek) => ({
+          id: ek + 1,
+          rotation: 0
+        }))),
+        uk = new Map,
+        Kk = new Map;
+      for (const [Qk, Jk] of Sk) {
+        const kk = wk(Qk),
+          ek = Xk.get(Jk);
+        if (void 0 !== ek) {
+          const Ck = Vk.get(ek);
+          Kk.set(Qk, {
+            name: Qk,
+            texture: Ck,
+            kind: "frame"
+          }), kk && !Kk.has(kk.root) && Kk.set(kk.root, {
+            name: kk.root,
+            texture: Ck,
+            kind: "frame"
+          });
+          continue
+        }
+        const Ck = Vk.get(Jk),
+          Sk = kk?.root ?? Qk;
+        if (Ck !== Sk && Kk.set(Sk, {
+            name: Sk,
+            texture: Ck,
+            kind: "frame"
+          }), kk) {
+          const ek = Tk.get(kk.root);
+          dk[Jk] = {
+            id: ek,
+            rotation: kk.rotation
+          }, uk.set(Ck, ek), Kk.set(Qk, {
+            name: Qk,
+            texture: Ck,
+            kind: "rotation"
+          })
+        } else uk.set(Ck, Jk + 1)
+      }
+      for (const Qk of uk.keys()) Kk.delete(Qk);
+      for (const [Qk, Jk] of Ck) {
+        const kk = uk.get(Jk);
+        void 0 === kk || uk.has(Qk) || (uk.set(Qk, kk), Kk.delete(Qk))
+      }
+      return {
+        named: [...uk].sort(((kk, ek) => {
+          let [Ck] = kk, [Xk] = ek;
+          return Ck < Xk ? -1 : Ck > Xk ? 1 : 0
+        })).map((kk => {
+          let [ek, Ck] = kk;
+          return {
+            name: ek,
+            id: Ck
+          }
+        })),
+        aliases: [...Kk.values()],
+        layers: dk
+      }
+    }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const kk in modules) Object.freeze(modules[kk]);

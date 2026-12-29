@@ -1,105 +1,112 @@
 export const id = 372;
 export const ids = [372];
 export const modules = {
-  55523: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      _IESTextureLoader: () => yZ
+  55766: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      ensureLocalBloxdTypes: () => xk
     });
-    var aZ = QZ(43990);
+    var Xk = Ck(8575),
+      Sk = Ck(55439),
+      Tk = Ck(55432),
+      wk = Ck(43216),
+      ik = Ck(43222),
+      Gk = Ck(43233);
+    const Vk = JSON.stringify({
+      name: "@bloxd",
+      types: "index.d.ts"
+    }, null, "\t") + "\n";
 
-    function sZ(ZZ) {
-      return ZZ.split(" ").filter((ZZ => "" !== ZZ)).map((ZZ => parseFloat(ZZ)))
+    function Yk(kk) {
+      return kk.replace(/^\//, "")
     }
 
-    function GZ(ZZ, fZ, QZ) {
-      for (; QZ.length !== fZ;) {
-        const fZ = sZ(ZZ.lines[ZZ.index++]);
-        QZ.push(...fZ)
+    function dk(kk) {
+      return Yk((0, ik.r)(kk.name, "")).replace(/\/$/, "")
+    }
+
+    function uk(kk) {
+      return kk.typesVfsPath.slice(kk.typesVfsPath.lastIndexOf("/") + 1)
+    }
+
+    function Kk(kk) {
+      return JSON.stringify({
+        name: kk.specifier,
+        types: uk(kk)
+      }, null, "\t") + "\n"
+    }
+    async function Qk(kk) {
+      let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
+      const Ck = [];
+      for await (const [Xk, Sk] of kk.entries()) {
+        const kk = ek ? `${ek}/${Xk}` : Xk;
+        "directory" !== Sk.kind ? Ck.push(kk) : Ck.push(...await Qk(Sk, kk))
+      }
+      return Ck
+    }
+    async function Jk(kk, ek, Ck) {
+      const Xk = dk(ek),
+        Sk = await (0, Gk.g)(kk, Xk);
+      if (!Sk) return;
+      const Tk = new Set([uk(ek), "package.json"]);
+      if (Ck)
+        for (const Gk of Object.keys(ek.files)) Tk.add(Gk);
+      const wk = await Qk(Sk),
+        ik = new Set;
+      for (const dk of wk) {
+        if (Tk.has(dk)) continue;
+        await (0, Gk.z)(kk, `${Xk}/${dk}`);
+        const ek = dk.split("/");
+        for (let kk = 1; kk < ek.length; kk++) ik.add(ek.slice(0, kk).join("/"))
+      }
+      const Vk = [...ik].sort(((kk, ek) => ek.split("/").length - kk.split("/").length));
+      for (const dk of Vk) try {
+        await (0, Gk.z)(kk, `${Xk}/${dk}`)
+      } catch (Yk) {
+        if (Yk instanceof DOMException && "InvalidModificationError" === Yk.name) continue;
+        throw Yk
       }
     }
 
-    function pZ(ZZ, fZ, QZ) {
-      let sZ = 0,
-        GZ = 0,
-        pZ = 0,
-        yZ = 0,
-        rZ = 0,
-        NZ = 0;
-      for (let aZ = 0; aZ < ZZ.numberOfHorizontalAngles - 1; aZ++)
-        if (QZ < ZZ.horizontalAngles[aZ + 1] || aZ === ZZ.numberOfHorizontalAngles - 2) {
-          GZ = aZ, pZ = ZZ.horizontalAngles[aZ], yZ = ZZ.horizontalAngles[aZ + 1];
-          break
-        } for (let aZ = 0; aZ < ZZ.numberOfVerticalAngles - 1; aZ++)
-        if (fZ < ZZ.verticalAngles[aZ + 1] || aZ === ZZ.numberOfVerticalAngles - 2) {
-          sZ = aZ, rZ = ZZ.verticalAngles[aZ], NZ = ZZ.verticalAngles[aZ + 1];
-          break
-        } const gZ = yZ - pZ,
-        IZ = NZ - rZ;
-      if (0 === IZ) return 0;
-      const CZ = 0 === gZ ? 0 : (QZ - pZ) / gZ,
-        KZ = (fZ - rZ) / IZ,
-        vZ = 0 === gZ ? GZ : GZ + 1,
-        uZ = (0, aZ.g)(ZZ.candelaValues[GZ][sZ], ZZ.candelaValues[vZ][sZ], CZ),
-        qZ = (0, aZ.g)(ZZ.candelaValues[GZ][sZ + 1], ZZ.candelaValues[vZ][sZ + 1], CZ);
-      return (0, aZ.g)(uZ, qZ, KZ)
+    function Pk(kk) {
+      const ek = {
+        "@bloxd": ["./node_modules/@bloxd/index.d.ts"]
+      };
+      for (const Xk of Object.values(wk.f)) ek[Xk.specifier] = [`.${Xk.typesVfsPath}`];
+      const Ck = [];
+      for (const Xk of kk)
+        for (const kk of Object.keys(Xk.files)) Ck.push(Yk((0, ik.r)(Xk.name, kk)));
+      return JSON.stringify({
+        compilerOptions: {
+          allowJs: !0,
+          checkJs: !1,
+          strict: !1,
+          module: "ESNext",
+          moduleResolution: "bundler",
+          target: "ES2015",
+          noEmit: !0,
+          noLib: !0,
+          skipLibCheck: !0,
+          baseUrl: ".",
+          paths: ek
+        },
+        include: ["./**/*.ts", "./**/*.js", "./**/*.d.ts"],
+        files: ["node_modules/@bloxd/globals.d.ts", "node_modules/@bloxd/lib.d.ts", ...Ck]
+      }, null, "\t") + "\n"
     }
-    class yZ {
-      constructor() {
-        this.supportCascades = !1
-      }
-      loadCubeData() {
-        throw ".ies not supported in Cube."
-      }
-      loadData(ZZ, fZ, QZ) {
-        const aZ = function(ZZ) {
-          const fZ = {
-              lines: new TextDecoder("utf-8").decode(ZZ).split("\n"),
-              index: 0
-            },
-            QZ = {
-              version: fZ.lines[0],
-              candelaValues: [],
-              horizontalAngles: [],
-              verticalAngles: [],
-              numberOfHorizontalAngles: 0,
-              numberOfVerticalAngles: 0
-            };
-          for (fZ.index = 1; fZ.lines.length > 0 && !fZ.lines[fZ.index].includes("TILT=");) fZ.index++;
-          fZ.lines[fZ.index].includes("INCLUDE"), fZ.index++;
-          const aZ = sZ(fZ.lines[fZ.index++]);
-          QZ.numberOfLights = aZ[0], QZ.lumensPerLamp = aZ[1], QZ.numberOfVerticalAngles = aZ[3], QZ.numberOfHorizontalAngles = aZ[4], QZ.photometricType = aZ[5], QZ.unitsType = aZ[6], QZ.width = aZ[7], QZ.length = aZ[8], QZ.height = aZ[9], fZ.index++;
-          for (let sZ = 0; sZ < QZ.numberOfHorizontalAngles; sZ++) QZ.candelaValues[sZ] = [];
-          GZ(fZ, QZ.numberOfVerticalAngles, QZ.verticalAngles), GZ(fZ, QZ.numberOfHorizontalAngles, QZ.horizontalAngles);
-          for (let sZ = 0; sZ < QZ.numberOfHorizontalAngles; sZ++) GZ(fZ, QZ.numberOfVerticalAngles, QZ.candelaValues[sZ]);
-          let yZ = -1;
-          for (let sZ = 0; sZ < QZ.numberOfHorizontalAngles; sZ++)
-            for (let ZZ = 0; ZZ < QZ.numberOfVerticalAngles; ZZ++) yZ = Math.max(yZ, QZ.candelaValues[sZ][ZZ]);
-          if (yZ > 0)
-            for (let sZ = 0; sZ < QZ.numberOfHorizontalAngles; sZ++)
-              for (let ZZ = 0; ZZ < QZ.numberOfVerticalAngles; ZZ++) QZ.candelaValues[sZ][ZZ] /= yZ;
-          const rZ = 180,
-            NZ = 360,
-            gZ = new Float32Array(64800),
-            IZ = QZ.horizontalAngles[0],
-            CZ = QZ.horizontalAngles[QZ.numberOfHorizontalAngles - 1];
-          for (let sZ = 0; sZ < 64800; sZ++) {
-            let ZZ = sZ % NZ;
-            const fZ = Math.floor(sZ / NZ);
-            CZ - IZ !== 0 && (ZZ < IZ || ZZ >= CZ) && (ZZ %= 2 * CZ, ZZ > CZ && (ZZ = 2 * CZ - ZZ)), gZ[fZ + ZZ * rZ] = pZ(QZ, fZ, ZZ)
-          }
-          return {
-            width: 180,
-            height: 1,
-            data: gZ
-          }
-        }(new Uint8Array(ZZ.buffer, ZZ.byteOffset, ZZ.byteLength));
-        QZ(aZ.width, aZ.height, !!fZ.useMipMaps, !1, (() => {
-          const ZZ = fZ.qJ();
-          fZ.type = 1, fZ.format = 6, fZ._gammaSpace = !1, ZZ._uploadDataToTextureDirectly(fZ, aZ.data)
-        }))
-      }
+    async function xk(kk) {
+      let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+      const Ck = new Set(ek.map((kk => kk.name))),
+        uk = Object.values(wk.f).flatMap((ek => {
+          const Xk = Yk(ek.typesVfsPath),
+            Sk = `${dk(ek)}/package.json`;
+          return [...Ck.has(ek.name) ? Object.entries(ek.files).map((Ck => {
+            let [Xk, Sk] = Ck;
+            return (0, Gk.H)(kk, Yk((0, ik.r)(ek.name, Xk)), Sk)
+          })) : [], (0, Gk.H)(kk, Xk, ek.types), (0, Gk.H)(kk, Sk, Kk(ek))]
+        }));
+      await Promise.all([(0, Gk.H)(kk, "node_modules/@bloxd/index.d.ts", Xk.default), (0, Gk.H)(kk, "node_modules/@bloxd/globals.d.ts", Tk.b), (0, Gk.H)(kk, "node_modules/@bloxd/lib.d.ts", Sk.b), (0, Gk.H)(kk, "node_modules/@bloxd/package.json", Vk), (0, Gk.H)(kk, "tsconfig.json", Pk(ek)), ...uk]), await Promise.all(Object.values(wk.f).map((ek => Jk(kk, ek, Ck.has(ek.name)))))
     }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const kk in modules) Object.freeze(modules[kk]);

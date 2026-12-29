@@ -96,34 +96,6 @@
   word-break: break-word
 }
 
-.StudioGamePage .StudioGamePageHeader .StudioGamePageHeaderInfo .StudioGamePageTitleRow .StudioGamePageLiveCcu {
-  align-items: center;
-  background-color: #394980;
-  color: #f6f6f6;
-  display: flex;
-  flex-shrink: 0;
-  font-size: .85rem;
-  font-weight: 800;
-  gap: .4rem;
-  padding: .15rem .6rem
-}
-
-.StudioGamePage .StudioGamePageHeader .StudioGamePageHeaderInfo .StudioGamePageTitleRow .StudioGamePageLiveCcu .StudioGamePageLiveCcuDot {
-  animation: StudioGamePageLiveCcuPulse 1.6s ease-in-out infinite;
-  background-color: #1dd06d;
-  height: .45rem;
-  width: .45rem
-}
-
-.StudioGamePage .StudioGamePageHeader .StudioGamePageHeaderInfo .StudioGamePageTitleRow .StudioGamePageLiveCcu.StudioGamePageLiveCcuUnknown {
-  color: #d2d2d2
-}
-
-.StudioGamePage .StudioGamePageHeader .StudioGamePageHeaderInfo .StudioGamePageTitleRow .StudioGamePageLiveCcu.StudioGamePageLiveCcuUnknown .StudioGamePageLiveCcuDot {
-  animation: none;
-  background-color: #838383
-}
-
 .StudioGamePage .StudioGamePageHeader .StudioGamePageHeaderInfo .StudioGamePageTitleRow .StudioGamePageStatusChips {
   align-items: flex-end;
   display: flex;
@@ -267,18 +239,6 @@
 
 .StudioGamePage .StudioGamePageAiHidden {
   display: none
-}
-
-@keyframes StudioGamePageLiveCcuPulse {
-
-  0%,
-  to {
-    opacity: 1
-  }
-
-  50% {
-    opacity: .25
-  }
 }
 
 .StudioOpenedStat {
@@ -3324,6 +3284,46 @@ button.StudioAiStatChip:hover {
 
   50% {
     opacity: .45
+  }
+}
+
+.StudioLiveCcu {
+  align-items: center;
+  background-color: #394980;
+  color: #f6f6f6;
+  display: flex;
+  flex-shrink: 0;
+  font-size: .85rem;
+  font-weight: 800;
+  gap: .4rem;
+  padding: .15rem .6rem
+}
+
+.StudioLiveCcu .StudioLiveCcuDot {
+  animation: StudioLiveCcuPulse 1.6s ease-in-out infinite;
+  background-color: #1dd06d;
+  height: .45rem;
+  width: .45rem
+}
+
+.StudioLiveCcu.StudioLiveCcuUnknown {
+  color: #d2d2d2
+}
+
+.StudioLiveCcu.StudioLiveCcuUnknown .StudioLiveCcuDot {
+  animation: none;
+  background-color: #838383
+}
+
+@keyframes StudioLiveCcuPulse {
+
+  0%,
+  to {
+    opacity: 1
+  }
+
+  50% {
+    opacity: .25
   }
 }
 

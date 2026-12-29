@@ -2,10 +2,10 @@
  "context": {
   "module": "bloxd_wasm_anim_bg",
   "environment": "preprod.bloxd.io",
-  "build": "vulf6.a745cd61",
-  "url": "https://preprod.bloxd.io/static/media/bloxd_wasm_anim_bg.46c26257478e20fbffab.wasm",
-  "sha256": "6496e2359def597aa67f0598f7cff6c46d4d24974702936dac36bfab25870b34",
-  "analyzed_at": "2026-12-27T19:57:35+09:00",
+  "build": "gzjsf9.ce86c1f8",
+  "url": "https://preprod.bloxd.io/static/media/bloxd_wasm_anim_bg.1a9c413e8ae3ef437621.wasm",
+  "sha256": "c2847c50c0e045f375a2bb175de4b996f82cd196b8fc5112878584a23c4de6ba",
+  "analyzed_at": "2026-12-30T00:03:11+09:00",
   "referenced_by": "bloxd-wasm-anim.js"
  },
  "facts": {
@@ -139,36 +139,36 @@
   },
   "imports": [
    {
-    "module": "Bhek",
-    "name": "COuN",
+    "module": "KRkT",
+    "name": "fINv",
     "kind": "func",
     "index": 0,
     "type": "(i32 i32) -> ()"
    },
    {
-    "module": "Bhek",
-    "name": "DgOo",
+    "module": "KRkT",
+    "name": "x4K8",
     "kind": "func",
     "index": 1,
     "type": "(i32) -> ()"
    },
    {
-    "module": "Bhek",
-    "name": "oMp7",
+    "module": "KRkT",
+    "name": "VlPB",
     "kind": "func",
     "index": 2,
     "type": "(i32 i32) -> ()"
    },
    {
-    "module": "Bhek",
-    "name": "SWlt",
+    "module": "KRkT",
+    "name": "WYYg",
     "kind": "func",
     "index": 3,
     "type": "(i32 i32) -> (i32)"
    },
    {
-    "module": "Bhek",
-    "name": "A2x3",
+    "module": "KRkT",
+    "name": "mh40",
     "kind": "func",
     "index": 4,
     "type": "(i32 i32) -> ()"
@@ -176,46 +176,34 @@
   ],
   "exports": [
    {
-    "name": "EOey",
-    "kind": "global",
-    "index": 2,
-    "type": ""
-   },
-   {
-    "name": "IqdL",
+    "name": "xrZj",
     "kind": "func",
     "index": 261,
     "type": "() -> ()"
    },
    {
-    "name": "aSoP",
+    "name": "BKAd",
     "kind": "global",
     "index": 1,
     "type": ""
    },
    {
-    "name": "BTyy",
-    "kind": "func",
-    "index": 222,
-    "type": "(i32 i32) -> (i32)"
+    "name": "QBxc",
+    "kind": "global",
+    "index": 2,
+    "type": ""
    },
    {
-    "name": "iyus",
+    "name": "vhT9",
     "kind": "func",
     "index": 228,
     "type": "(i32 i32 i32) -> (i32 i32)"
    },
    {
-    "name": "p5XO",
+    "name": "h9bS",
     "kind": "func",
-    "index": 223,
-    "type": "(i32 i32 i32 i32) -> (i32)"
-   },
-   {
-    "name": "Dthu",
-    "kind": "func",
-    "index": 237,
-    "type": "(i32 i32 i32) -> ()"
+    "index": 213,
+    "type": "(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)"
    },
    {
     "name": "memory",
@@ -224,16 +212,28 @@
     "type": ""
    },
    {
-    "name": "PqkM",
+    "name": "D7vt",
+    "kind": "func",
+    "index": 222,
+    "type": "(i32 i32) -> (i32)"
+   },
+   {
+    "name": "KEs4",
     "kind": "func",
     "index": 261,
     "type": "() -> ()"
    },
    {
-    "name": "g0Dx",
+    "name": "MJVA",
     "kind": "func",
-    "index": 213,
-    "type": "(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)"
+    "index": 223,
+    "type": "(i32 i32 i32 i32) -> (i32)"
+   },
+   {
+    "name": "eQHC",
+    "kind": "func",
+    "index": 237,
+    "type": "(i32 i32 i32) -> ()"
    }
   ],
   "globals": [
@@ -1223,7 +1223,7 @@
      "bytes": 23
     }
    ],
-   "module_name": "0309b69e592a9109.821",
+   "module_name": "f86f099b7199ad36.821",
    "producers": {}
   },
   "strings": [
@@ -1473,15 +1473,6 @@
  },
  "history": [
   {
-   "build": "bvbs3a.145410a6",
-   "at": "2026-12-12T01:22:35+09:00",
-   "size": 429190,
-   "sha256": "cdc5cd89112831fe",
-   "functions": 258,
-   "exports": 10,
-   "imports": 5
-  },
-  {
    "build": "li2brt.08939313",
    "at": "2026-12-14T23:24:00+09:00",
    "size": 429190,
@@ -1576,6 +1567,15 @@
    "at": "2026-12-27T19:57:35+09:00",
    "size": 429190,
    "sha256": "6496e2359def597a",
+   "functions": 258,
+   "exports": 10,
+   "imports": 5
+  },
+  {
+   "build": "gzjsf9.ce86c1f8",
+   "at": "2026-12-30T00:03:11+09:00",
+   "size": 429190,
+   "sha256": "c2847c50c0e045f3",
    "functions": 258,
    "exports": 10,
    "imports": 5

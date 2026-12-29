@@ -1,124 +1,124 @@
 export const id = 47;
 export const ids = [47];
 export const modules = {
-  8254: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => yZ,
-      e: () => NZ,
-      f: () => rZ
+  8472: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      d: () => ik,
+      g: () => Vk,
+      h: () => Gk
     });
-    var aZ = QZ(74),
-      sZ = QZ(23),
-      GZ = QZ(6823),
-      pZ = QZ(6829);
+    var Xk = Ck(62),
+      Sk = Ck(26),
+      Tk = Ck(7056),
+      wk = Ck(7059);
 
-    function yZ(ZZ, fZ, QZ) {
-      (0, aZ.useLayoutEffect)((() => {
-        const aZ = document.documentElement.classList;
-        return ZZ && (aZ.add("TouchHotbar"), aZ.toggle("TouchHotbarKeysAbove", "above" === fZ), aZ.toggle("TouchHotbarBagOnly", "bagOnly" === fZ), aZ.toggle("TouchHotbarHasBag", QZ)), (0, GZ.j)(), sZ.l.jI(pZ.c), () => {
-          aZ.remove("TouchHotbar", "TouchHotbarKeysAbove", "TouchHotbarBagOnly", "TouchHotbarHasBag"), (0, GZ.j)(), (0, pZ.l)()
+    function ik(kk, ek, Ck) {
+      (0, Xk.useLayoutEffect)((() => {
+        const Xk = document.documentElement.classList;
+        return kk && (Xk.add("TouchHotbar"), Xk.toggle("TouchHotbarKeysAbove", "above" === ek), Xk.toggle("TouchHotbarBagOnly", "bagOnly" === ek), Xk.toggle("TouchHotbarHasBag", Ck)), (0, Tk.g)(), Sk.k.Xd(wk.b), () => {
+          Xk.remove("TouchHotbar", "TouchHotbarKeysAbove", "TouchHotbarBagOnly", "TouchHotbarHasBag"), (0, Tk.g)(), (0, wk.r)()
         }
-      }), [ZZ, fZ, QZ])
+      }), [kk, ek, Ck])
     }
 
-    function rZ(ZZ) {
-      const fZ = ZZ.documentElement.classList;
-      return fZ.contains("TouchHotbar") ? fZ.contains("TouchHotbarKeysAbove") ? "above" : fZ.contains("TouchHotbarBagOnly") ? "bagOnly" : "ends" : null
+    function Gk(kk) {
+      const ek = kk.documentElement.classList;
+      return ek.contains("TouchHotbar") ? ek.contains("TouchHotbarKeysAbove") ? "above" : ek.contains("TouchHotbarBagOnly") ? "bagOnly" : "ends" : null
     }
 
-    function NZ(ZZ, fZ, QZ) {
-      (0, aZ.useLayoutEffect)((() => (document.documentElement.classList.toggle("TouchHotbarHasShop", fZ), sZ.l.jI(pZ.c), () => {
+    function Vk(kk, ek, Ck) {
+      (0, Xk.useLayoutEffect)((() => (document.documentElement.classList.toggle("TouchHotbarHasShop", ek), Sk.k.Xd(wk.b), () => {
         document.documentElement.classList.remove("TouchHotbarHasShop")
-      })), [fZ]), (0, aZ.useLayoutEffect)((() => {
-        const fZ = ZZ.current.closest(".BottomMiddleElements");
-        return fZ.classList.toggle("TouchInventoryOpen", QZ), () => {
-          fZ.classList.remove("TouchInventoryOpen")
+      })), [ek]), (0, Xk.useLayoutEffect)((() => {
+        const ek = kk.current.closest(".BottomMiddleElements");
+        return ek.classList.toggle("TouchInventoryOpen", Ck), () => {
+          ek.classList.remove("TouchInventoryOpen")
         }
-      }), [ZZ, QZ])
+      }), [kk, Ck])
     }
   },
-  8176: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      MAX_LINES: () => gZ,
-      TICK_MS: () => NZ,
-      startHudPlaceDebug: () => vZ
+  8406: (kk, ek, Ck) => {
+    Ck.r(ek), Ck.d(ek, {
+      MAX_LINES: () => Yk,
+      TICK_MS: () => Vk,
+      startHudPlaceDebug: () => Qk
     });
-    var aZ = QZ(20),
-      sZ = QZ(4719),
-      GZ = QZ(8185),
-      pZ = QZ(8251),
-      yZ = QZ(8254),
-      rZ = QZ(2275);
-    const NZ = 500,
-      gZ = 200,
-      IZ = 3;
+    var Xk = Ck(21),
+      Sk = Ck(4924),
+      Tk = Ck(8414),
+      wk = Ck(8467),
+      ik = Ck(8472),
+      Gk = Ck(2417);
+    const Vk = 500,
+      Yk = 200,
+      dk = 3;
 
-    function CZ(ZZ) {
-      const fZ = ZZ.createElement("div");
-      fZ.style.cssText = "position:fixed;top:0;left:0;height:0;width:var(--touch-key-unit);visibility:hidden;pointer-events:none", ZZ.body.appendChild(fZ);
-      const QZ = fZ.getBoundingClientRect().width;
-      return fZ.remove(), QZ
+    function uk(kk) {
+      const ek = kk.createElement("div");
+      ek.style.cssText = "position:fixed;top:0;left:0;height:0;width:var(--touch-key-unit);visibility:hidden;pointer-events:none", kk.body.appendChild(ek);
+      const Ck = ek.getBoundingClientRect().width;
+      return ek.remove(), Ck
     }
 
-    function KZ(ZZ) {
-      const fZ = ZZ.defaultView;
-      if (null === fZ) return null;
-      const QZ = aZ.e.get("deathScreenShown"),
-        rZ = (0, yZ.f)(ZZ),
-        NZ = function(ZZ, fZ) {
-          const QZ = new Map;
-          for (const sZ of ZZ.querySelectorAll(`${GZ.d}, .TouchInventoryKey`)) {
+    function Kk(kk) {
+      const ek = kk.defaultView;
+      if (null === ek) return null;
+      const Ck = Xk.b.get("deathScreenShown"),
+        Gk = (0, ik.h)(kk),
+        Vk = function(kk, ek) {
+          const Ck = new Map;
+          for (const Sk of kk.querySelectorAll(`${Tk.e}, .TouchInventoryKey`)) {
             const {
-              left: ZZ,
-              top: GZ,
-              width: pZ,
-              height: yZ
-            } = sZ.getBoundingClientRect(), rZ = /(?:TouchSlot(\w+)|(Shop|Bag)Key)/.exec(sZ.className);
-            var aZ;
-            pZ > 0 && null !== rZ && "hidden" !== fZ.getComputedStyle(sZ).visibility && QZ.set(null !== (aZ = rZ[1]) && void 0 !== aZ ? aZ : rZ[2], [Math.round(ZZ + pZ / 2), Math.round(GZ + yZ / 2), Math.round(pZ)])
+              left: kk,
+              top: Tk,
+              width: wk,
+              height: ik
+            } = Sk.getBoundingClientRect(), Gk = /(?:TouchSlot(\w+)|(Shop|Bag)Key)/.exec(Sk.className);
+            var Xk;
+            wk > 0 && null !== Gk && "hidden" !== ek.getComputedStyle(Sk).visibility && Ck.set(null !== (Xk = Gk[1]) && void 0 !== Xk ? Xk : Gk[2], [Math.round(kk + wk / 2), Math.round(Tk + ik / 2), Math.round(wk)])
           }
-          return QZ
-        }(ZZ, fZ);
-      if (QZ ? null === rZ && 0 === NZ.size : 0 === NZ.size || null !== ZZ.querySelector(".TouchInventoryOpen")) return null;
+          return Ck
+        }(kk, ek);
+      if (Ck ? null === Gk && 0 === Vk.size : 0 === Vk.size || null !== kk.querySelector(".TouchInventoryOpen")) return null;
       const {
-        innerWidth: gZ,
-        innerHeight: IZ
-      } = fZ;
+        innerWidth: Yk,
+        innerHeight: dk
+      } = ek;
       return {
-        inputs: `win=${gZ}x${IZ} notch=${(0,sZ.U)(aZ.e.get("notchSize"),gZ,IZ).map((ZZ=>Math.round(ZZ))).join(",")} place=${null!==rZ&&void 0!==rZ?rZ:"none"} fits=${(0,pZ.j)(ZZ)} spare=${(0,pZ.f)(ZZ,pZ.d).toFixed(1)} unit=${CZ(ZZ).toFixed(1)} dead=${QZ?"yes":"no"}`,
-        keys: NZ
+        inputs: `win=${Yk}x${dk} notch=${(0,Sk.S)(Xk.b.get("notchSize"),Yk,dk).map((kk=>Math.round(kk))).join(",")} place=${null!==Gk&&void 0!==Gk?Gk:"none"} fits=${(0,wk.g)(kk)} spare=${(0,wk.f)(kk,wk.c).toFixed(1)} unit=${uk(kk).toFixed(1)} dead=${Ck?"yes":"no"}`,
+        keys: Vk
       }
     }
 
-    function vZ() {
-      let ZZ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document,
-        fZ = null;
-      const QZ = new Map;
-      let aZ = 0;
-      const sZ = setInterval((() => {
-        const GZ = KZ(ZZ);
-        if (null === GZ) return;
-        const pZ = [...GZ.keys],
-          yZ = pZ.some((ZZ => {
-            let [fZ, aZ] = ZZ;
-            return function(ZZ, fZ) {
-              return void 0 === ZZ || fZ.some(((fZ, QZ) => Math.abs(fZ - ZZ[QZ]) >= IZ))
-            }(QZ.get(fZ), aZ)
+    function Qk() {
+      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document,
+        ek = null;
+      const Ck = new Map;
+      let Xk = 0;
+      const Sk = setInterval((() => {
+        const Tk = Kk(kk);
+        if (null === Tk) return;
+        const wk = [...Tk.keys],
+          ik = wk.some((kk => {
+            let [ek, Xk] = kk;
+            return function(kk, ek) {
+              return void 0 === kk || ek.some(((ek, Ck) => Math.abs(ek - kk[Ck]) >= dk))
+            }(Ck.get(ek), Xk)
           }));
-        if (GZ.inputs === fZ && !yZ) return;
-        fZ = GZ.inputs;
-        for (const [ZZ, fZ] of pZ) QZ.set(ZZ, fZ);
-        const NZ = pZ.map((ZZ => {
-          let [fZ, QZ] = ZZ;
-          return `${fZ}:${QZ.join(",")}`
+        if (Tk.inputs === ek && !ik) return;
+        ek = Tk.inputs;
+        for (const [kk, ek] of wk) Ck.set(kk, ek);
+        const Vk = wk.map((kk => {
+          let [ek, Ck] = kk;
+          return `${ek}:${Ck.join(",")}`
         }));
-        aZ++, (0, rZ.i)("hudplace", `${GZ.inputs} keys=${NZ.join(" ")||"none"}${aZ===gZ?" (last line this page)":""}`), aZ === gZ && clearInterval(sZ)
-      }), NZ);
+        Xk++, (0, Gk.i)("hudplace", `${Tk.inputs} keys=${Vk.join(" ")||"none"}${Xk===Yk?" (last line this page)":""}`), Xk === Yk && clearInterval(Sk)
+      }), Vk);
       return () => {
-        clearInterval(sZ)
+        clearInterval(Sk)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const kk in modules) Object.freeze(modules[kk]);

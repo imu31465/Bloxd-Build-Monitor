@@ -1,216 +1,216 @@
-export const id = 87;
-export const ids = [87];
+export const id = 88;
+export const ids = [88];
 export const modules = {
-  8598: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => aZ.h,
-      h: () => sZ,
-      k: () => aZ.q
+  8856: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      b: () => Xk.k,
+      c: () => Sk,
+      e: () => Xk.p
     });
-    var aZ = QZ(8604);
-    const sZ = [!1, !0].flatMap((ZZ => ["terrain", "liquid", "model", "sky"].map((fZ => ({
-      strict: ZZ,
-      program: fZ
+    var Xk = Ck(8863);
+    const Sk = [!1, !0].flatMap((kk => ["terrain", "liquid", "model", "sky"].map((ek => ({
+      strict: kk,
+      program: ek
     })))))
   },
-  42771: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      evaluateInGameUi: () => sZ
+  42948: (kk, ek, Ck) => {
+    Ck.r(ek), Ck.d(ek, {
+      evaluateInGameUi: () => Sk
     });
-    const aZ = [() => QZ(42780)];
-    async function sZ(ZZ) {
-      for (const QZ of aZ) await ZZ(), QZ();
-      await ZZ();
-      const fZ = QZ(42784).c;
-      return await ZZ(), {
-        InGameUi: fZ,
-        LobbyLeaderboard: QZ(43242).d,
-        JoinWaitPrewarm: QZ(43261).d
+    const Xk = [() => Ck(42957)];
+    async function Sk(kk) {
+      for (const Ck of Xk) await kk(), Ck();
+      await kk();
+      const ek = Ck(42963).c;
+      return await kk(), {
+        InGameUi: ek,
+        LobbyLeaderboard: Ck(43402).e,
+        JoinWaitPrewarm: Ck(43417).e
       }
     }
   },
-  8604: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      c: () => yZ,
-      e: () => pZ,
-      h: () => aZ,
-      l: () => uZ,
-      m: () => IZ,
-      q: () => sZ,
-      s: () => GZ,
-      v: () => NZ,
-      y: () => gZ,
-      z: () => CZ
+  8863: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      D: () => uk,
+      d: () => ik,
+      h: () => wk,
+      k: () => Xk,
+      m: () => Jk,
+      o: () => dk,
+      p: () => Sk,
+      t: () => Tk,
+      w: () => Vk,
+      z: () => Yk
     });
-    const aZ = 5;
+    const Xk = 5;
 
-    function sZ(ZZ) {
-      return ZZ === aZ
+    function Sk(kk) {
+      return kk === Xk
     }
 
-    function GZ(ZZ) {
-      return [...ZZ.features]
+    function Tk(kk) {
+      return [...kk.features]
     }
-    const pZ = 262144,
-      yZ = 256,
-      rZ = 256;
+    const wk = 262144,
+      ik = 256,
+      Gk = 256;
 
-    function NZ(ZZ) {
-      if ("object" !== typeof ZZ || null === ZZ || Array.isArray(ZZ)) return "The pack has no files.";
-      const fZ = [];
-      for (const [QZ, aZ] of Object.entries(ZZ)) {
-        if ("string" !== typeof aZ) return `${QZ} isn't text.`;
-        fZ.push({
-          path: QZ,
-          source: aZ
+    function Vk(kk) {
+      if ("object" !== typeof kk || null === kk || Array.isArray(kk)) return "The pack has no files.";
+      const ek = [];
+      for (const [Ck, Xk] of Object.entries(kk)) {
+        if ("string" !== typeof Xk) return `${Ck} isn't text.`;
+        ek.push({
+          path: Ck,
+          source: Xk
         })
       }
-      return fZ.sort(((ZZ, fZ) => IZ(ZZ.path, fZ.path))),
-        function(ZZ) {
-          if (0 === ZZ.length) return "The pack has no .wgsl files.";
-          if (ZZ.length > yZ) return `The pack has more than ${yZ} .wgsl files.`;
-          const fZ = new Set;
+      return ek.sort(((kk, ek) => dk(kk.path, ek.path))),
+        function(kk) {
+          if (0 === kk.length) return "The pack has no .wgsl files.";
+          if (kk.length > ik) return `The pack has more than ${ik} .wgsl files.`;
+          const ek = new Set;
           for (const {
-              path: QZ
+              path: Ck
             }
-            of ZZ) {
-            const ZZ = KZ(QZ);
-            if (null !== ZZ) return ZZ;
-            if (fZ.has(QZ)) return `The pack has two files at ${QZ}.`;
-            fZ.add(QZ)
+            of kk) {
+            const kk = Kk(Ck);
+            if (null !== kk) return kk;
+            if (ek.has(Ck)) return `The pack has two files at ${Ck}.`;
+            ek.add(Ck)
           }
-          return CZ(ZZ) > pZ ? `The pack's .wgsl files are over ${pZ/1024} KB in total.` : null
-        }(fZ) ?? fZ
+          return uk(kk) > wk ? `The pack's .wgsl files are over ${wk/1024} KB in total.` : null
+        }(ek) ?? ek
     }
 
-    function gZ(ZZ) {
-      const fZ = {};
-      for (const QZ of ZZ) fZ[QZ.path] = QZ.source;
-      return fZ
+    function Yk(kk) {
+      const ek = {};
+      for (const Ck of kk) ek[Ck.path] = Ck.source;
+      return ek
     }
 
-    function IZ(ZZ, fZ) {
-      return ZZ < fZ ? -1 : ZZ > fZ ? 1 : 0
+    function dk(kk, ek) {
+      return kk < ek ? -1 : kk > ek ? 1 : 0
     }
 
-    function CZ(ZZ) {
-      const fZ = new TextEncoder;
-      let QZ = 0;
+    function uk(kk) {
+      const ek = new TextEncoder;
+      let Ck = 0;
       for (const {
-          source: aZ
+          source: Xk
         }
-        of ZZ) QZ += fZ.encode(aZ).byteLength;
-      return QZ
+        of kk) Ck += ek.encode(Xk).byteLength;
+      return Ck
     }
 
-    function KZ(ZZ) {
-      if (!ZZ.toLowerCase().endsWith(".wgsl")) return `${ZZ} isn't a .wgsl file.`;
-      if (ZZ.length > rZ) return `A file path is over ${rZ} characters.`;
-      if (ZZ.includes("\\") || /[\u0000-\u001f]/.test(ZZ)) return `${ZZ} isn't a valid file path.`;
-      return ZZ.split("/").some((ZZ => "" === ZZ || "." === ZZ || ".." === ZZ)) ? `${ZZ} isn't a valid file path.` : null
+    function Kk(kk) {
+      if (!kk.toLowerCase().endsWith(".wgsl")) return `${kk} isn't a .wgsl file.`;
+      if (kk.length > Gk) return `A file path is over ${Gk} characters.`;
+      if (kk.includes("\\") || /[\u0000-\u001f]/.test(kk)) return `${kk} isn't a valid file path.`;
+      return kk.split("/").some((kk => "" === kk || "." === kk || ".." === kk)) ? `${kk} isn't a valid file path.` : null
     }
-    const vZ = /^(.*)\[rot\[([1-4])$/;
+    const Qk = /^(.*)\[rot\[([1-4])$/;
 
-    function uZ(ZZ, fZ) {
-      let QZ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const aZ = new Map;
-      fZ.forEach(((ZZ, fZ) => {
+    function Jk(kk, ek) {
+      let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const Xk = new Map;
+      ek.forEach(((kk, ek) => {
         let {
-          numAnimStates: QZ,
-          animStartIdx: sZ
-        } = ZZ;
-        for (let GZ = 1; GZ < QZ; GZ++) aZ.set(sZ + GZ - 1, fZ)
+          numAnimStates: Ck,
+          animStartIdx: Sk
+        } = kk;
+        for (let Tk = 1; Tk < Ck; Tk++) Xk.set(Sk + Tk - 1, ek)
       }));
-      const sZ = Object.entries(ZZ),
-        GZ = new Map;
-      for (const [uZ, qZ] of sZ) {
-        const ZZ = vZ.exec(uZ);
-        "1" === ZZ?.[2] && GZ.set(ZZ[1], qZ + 1)
+      const Sk = Object.entries(kk),
+        Tk = new Map;
+      for (const [Jk, Pk] of Sk) {
+        const kk = Qk.exec(Jk);
+        "1" === kk?.[2] && Tk.set(kk[1], Pk + 1)
       }
-      const pZ = ZZ => {
-          const fZ = vZ.exec(ZZ);
-          return fZ && GZ.has(fZ[1]) ? {
-            root: fZ[1],
-            rotation: Number(fZ[2]) - 1
+      const wk = kk => {
+          const ek = Qk.exec(kk);
+          return ek && Tk.has(ek[1]) ? {
+            root: ek[1],
+            rotation: Number(ek[2]) - 1
           } : null
         },
-        yZ = new Set(sZ.map((ZZ => {
-          let [fZ] = ZZ;
-          return pZ(fZ)?.root ?? fZ
+        ik = new Set(Sk.map((kk => {
+          let [ek] = kk;
+          return wk(ek)?.root ?? ek
         }))),
-        rZ = (ZZ, QZ) => {
-          const aZ = ZZ.replace(/_?0$/, "");
-          return (fZ[QZ]?.numAnimStates ?? 0) > 1 && !yZ.has(aZ) ? aZ : ZZ
+        Gk = (kk, Ck) => {
+          const Xk = kk.replace(/_?0$/, "");
+          return (ek[Ck]?.numAnimStates ?? 0) > 1 && !ik.has(Xk) ? Xk : kk
         },
-        NZ = new Map;
-      for (const [vZ, uZ] of sZ) NZ.set(uZ, rZ(pZ(vZ)?.root ?? vZ, uZ));
-      const gZ = sZ.reduce(((ZZ, fZ) => {
-          let [, QZ] = fZ;
-          return Math.max(ZZ, QZ + 1)
+        Vk = new Map;
+      for (const [Qk, Jk] of Sk) Vk.set(Jk, Gk(wk(Qk)?.root ?? Qk, Jk));
+      const Yk = Sk.reduce(((kk, ek) => {
+          let [, Ck] = ek;
+          return Math.max(kk, Ck + 1)
         }), 0),
-        IZ = Array.from({
-          length: gZ
-        }, ((ZZ, fZ) => ({
-          id: fZ + 1,
+        dk = Array.from({
+          length: Yk
+        }, ((kk, ek) => ({
+          id: ek + 1,
           rotation: 0
         }))),
-        CZ = new Map,
-        KZ = new Map;
-      for (const [vZ, uZ] of sZ) {
-        const ZZ = pZ(vZ),
-          fZ = aZ.get(uZ);
-        if (void 0 !== fZ) {
-          const QZ = NZ.get(fZ);
-          KZ.set(vZ, {
-            name: vZ,
-            texture: QZ,
+        uk = new Map,
+        Kk = new Map;
+      for (const [Qk, Jk] of Sk) {
+        const kk = wk(Qk),
+          ek = Xk.get(Jk);
+        if (void 0 !== ek) {
+          const Ck = Vk.get(ek);
+          Kk.set(Qk, {
+            name: Qk,
+            texture: Ck,
             kind: "frame"
-          }), ZZ && !KZ.has(ZZ.root) && KZ.set(ZZ.root, {
-            name: ZZ.root,
-            texture: QZ,
+          }), kk && !Kk.has(kk.root) && Kk.set(kk.root, {
+            name: kk.root,
+            texture: Ck,
             kind: "frame"
           });
           continue
         }
-        const QZ = NZ.get(uZ),
-          sZ = ZZ?.root ?? vZ;
-        if (QZ !== sZ && KZ.set(sZ, {
-            name: sZ,
-            texture: QZ,
+        const Ck = Vk.get(Jk),
+          Sk = kk?.root ?? Qk;
+        if (Ck !== Sk && Kk.set(Sk, {
+            name: Sk,
+            texture: Ck,
             kind: "frame"
-          }), ZZ) {
-          const fZ = GZ.get(ZZ.root);
-          IZ[uZ] = {
-            id: fZ,
-            rotation: ZZ.rotation
-          }, CZ.set(QZ, fZ), KZ.set(vZ, {
-            name: vZ,
-            texture: QZ,
+          }), kk) {
+          const ek = Tk.get(kk.root);
+          dk[Jk] = {
+            id: ek,
+            rotation: kk.rotation
+          }, uk.set(Ck, ek), Kk.set(Qk, {
+            name: Qk,
+            texture: Ck,
             kind: "rotation"
           })
-        } else CZ.set(QZ, uZ + 1)
+        } else uk.set(Ck, Jk + 1)
       }
-      for (const vZ of CZ.keys()) KZ.delete(vZ);
-      for (const [vZ, uZ] of QZ) {
-        const ZZ = CZ.get(uZ);
-        void 0 === ZZ || CZ.has(vZ) || (CZ.set(vZ, ZZ), KZ.delete(vZ))
+      for (const Qk of uk.keys()) Kk.delete(Qk);
+      for (const [Qk, Jk] of Ck) {
+        const kk = uk.get(Jk);
+        void 0 === kk || uk.has(Qk) || (uk.set(Qk, kk), Kk.delete(Qk))
       }
       return {
-        named: [...CZ].sort(((ZZ, fZ) => {
-          let [QZ] = ZZ, [aZ] = fZ;
-          return QZ < aZ ? -1 : QZ > aZ ? 1 : 0
-        })).map((ZZ => {
-          let [fZ, QZ] = ZZ;
+        named: [...uk].sort(((kk, ek) => {
+          let [Ck] = kk, [Xk] = ek;
+          return Ck < Xk ? -1 : Ck > Xk ? 1 : 0
+        })).map((kk => {
+          let [ek, Ck] = kk;
           return {
-            name: fZ,
-            id: QZ
+            name: ek,
+            id: Ck
           }
         })),
-        aliases: [...KZ.values()],
-        layers: IZ
+        aliases: [...Kk.values()],
+        layers: dk
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const kk in modules) Object.freeze(modules[kk]);

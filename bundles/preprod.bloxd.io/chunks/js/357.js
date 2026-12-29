@@ -1,40 +1,68 @@
 export const id = 357;
 export const ids = [357];
 export const modules = {
-  55040: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      checkShaderPackPreset: () => sZ,
-      parseShaderPack: () => GZ
+  46014: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      reportOffGameLoss: () => Qk
     });
-    var aZ = QZ(6246);
+    var Xk = Ck(2554),
+      Sk = Ck(7577),
+      Tk = Ck(7568),
+      wk = Ck(34),
+      ik = Ck(1227),
+      Gk = Ck(6897),
+      Vk = Ck(2534),
+      Yk = Ck(946);
+    const dk = 5,
+      uk = "offGameLosses";
+    const Kk = {
+      rust_webgpu: "WebGPU",
+      rust_webgl2: "WebGL",
+      rust_webgl1: "older WebGL"
+    };
 
-    function sZ(ZZ) {
-      if (!ZZ.has("shaderPackPreset")) return;
-      if (null === (0, aZ.o)(ZZ)) throw new Error(`Unknown shaderPackPreset "${ZZ.get("shaderPackPreset")}" - use ${aZ.c.join(", ")}`);
-      const fZ = (0, aZ.j)(ZZ);
-      if (void 0 !== fZ) throw new Error(`shaderPackPreset= runs its own pack: drop ${fZ}`)
+    function Qk(kk) {
+      var ek;
+      const Ck = (0, ik.u)(),
+        Tk = function() {
+          const kk = wk.g.getItem(uk);
+          return "string" === typeof(null === kk || void 0 === kk ? void 0 : kk.visit) && "number" === typeof kk.losses ? {
+            visit: kk.visit,
+            losses: kk.losses
+          } : null
+        }(),
+        Qk = "lost" === kk.what,
+        Pk = Qk ? Ck : null !== (ek = null === Tk || void 0 === Tk ? void 0 : Tk.visit) && void 0 !== ek ? ek : null;
+      if (null === Pk) return;
+      const xk = ((null === Tk || void 0 === Tk ? void 0 : Tk.visit) === Pk ? Tk.losses : 0) + (Qk ? 1 : 0);
+      if (Qk && wk.g.setItem(uk, {
+          visit: Pk,
+          losses: xk
+        }), xk > dk) return;
+      const ck = Pk === Ck ? null : Pk,
+        Ak = ek => {
+          var Ck;
+          const Xk = {
+            gpuFamily: null !== (Ck = (0, Yk.h)()) && void 0 !== Ck ? Ck : "",
+            lossCause: Jk(kk)
+          };
+          (0, Vk.reportClientError)("render_lost", function(kk) {
+            const ek = null === kk.backend ? "3D graphics" : Kk[kk.backend],
+              Ck = "lost" === kk.what && "hidden" === kk.page ? ", page hidden" : "";
+            return `${ek} ${kk.what} ${"home"===kk.place?"at home":"on the loading screen"}${Ck}${!0===kk.idle?", tab idle":""}${(0,Gk.e)()}${(0,Gk.p)()}`
+          }(kk), `offgame_${kk.place}_${ek}_n${xk}`, !1, 1 / 0, {
+            context: Xk
+          }, ck)
+        };
+      Qk ? Ak("lost") : (0, Xk.d)((() => {
+        Ak(`restored_${(0,Sk.p)(kk.afterMs)}`)
+      }))
     }
 
-    function GZ(ZZ) {
-      var fZ;
-      const QZ = ZZ.get("shaderPackUrl"),
-        sZ = null !== (fZ = ZZ.get("shaderPackMode")) && void 0 !== fZ ? fZ : "strict";
-      if (null === QZ) {
-        if (ZZ.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
-        return null
-      }
-      if ("lite" !== ZZ.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on WebGPU only");
-      if (! function(ZZ) {
-          return "strict" === ZZ || "allow" === ZZ
-        }(sZ)) throw new Error(`Unknown shaderPackMode "${sZ}" - use strict or allow`);
-      const GZ = (0, aZ.m)(ZZ);
-      if (void 0 !== GZ) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${GZ.trim()}`);
-      return {
-        url: QZ,
-        mode: sZ
-      }
+    function Jk(kk) {
+      return "lost" === kk.what && void 0 !== kk.browserMessage ? (0, Tk.o)(!1, kk.browserMessage, "destroyed" === kk.reason) : ""
     }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const kk in modules) Object.freeze(modules[kk]);

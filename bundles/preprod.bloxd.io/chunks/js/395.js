@@ -1,19 +1,68 @@
 export const id = 395;
 export const ids = [395];
 export const modules = {
-  67007: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      postprocessVertexShader: () => pZ
+  56119: (kk, ek, Ck) => {
+    function Xk(kk) {
+      return Math.floor(kk / 8)
+    }
+
+    function Sk(kk) {
+      return 1 << kk % 8
+    }
+    Ck.d(ek, {
+      OptimizeIndices: () => wk
     });
-    var aZ = QZ(43843);
-    const sZ = "postprocessVertexShader",
-      GZ = "attribute vec2 position;uniform vec2 scale;varying vec2 vUV;const vec2 madd=vec2(0.5,0.5);\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvUV=(position*madd+madd)*scale;gl_Position=vec4(position,0.0,1.0);\n#define CUSTOM_VERTEX_MAIN_END\n}";
-    aZ.c.ShadersStore[sZ] || (aZ.c.ShadersStore[sZ] = GZ);
-    const pZ = {
-      name: sZ,
-      shader: GZ
+    class Tk {
+      constructor(kk) {
+        this.size = kk, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
+      }
+      get(kk) {
+        if (kk >= this.size) throw new RangeError("Bit index out of range");
+        const ek = Xk(kk),
+          Ck = Sk(kk);
+        return 0 !== (this._byteArray[ek] & Ck)
+      }
+      set(kk, ek) {
+        if (kk >= this.size) throw new RangeError("Bit index out of range");
+        const Ck = Xk(kk),
+          Tk = Sk(kk);
+        ek ? this._byteArray[Ck] |= Tk : this._byteArray[Ck] &= ~Tk
+      }
+    }
+
+    function wk(kk) {
+      const ek = [],
+        Ck = kk.length / 3;
+      for (let Tk = 0; Tk < Ck; Tk++) ek.push([kk[3 * Tk], kk[3 * Tk + 1], kk[3 * Tk + 2]]);
+      const Xk = new Map;
+      for (let Tk = 0; Tk < ek.length; Tk++) {
+        const kk = ek[Tk];
+        for (const ek of kk) {
+          let kk = Xk.get(ek);
+          kk || Xk.set(ek, kk = []), kk.push(Tk)
+        }
+      }
+      const Sk = new Tk(Ck),
+        wk = [],
+        ik = kk => {
+          const Ck = [kk];
+          for (; Ck.length > 0;) {
+            const kk = Ck.pop();
+            if (!Sk.get(kk)) {
+              Sk.set(kk, !0), wk.push(ek[kk]);
+              for (const Tk of ek[kk]) {
+                const kk = Xk.get(Tk);
+                if (!kk) return;
+                for (const ek of kk) Sk.get(ek) || Ck.push(ek)
+              }
+            }
+          }
+        };
+      for (let Tk = 0; Tk < Ck; Tk++) Sk.get(Tk) || ik(Tk);
+      let Gk = 0;
+      for (const Tk of wk) kk[Gk++] = Tk[0], kk[Gk++] = Tk[1], kk[Gk++] = Tk[2]
     }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const kk in modules) Object.freeze(modules[kk]);

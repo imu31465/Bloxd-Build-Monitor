@@ -1,230 +1,146 @@
 export const id = 306;
 export const ids = [306];
 export const modules = {
-  42114: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      rasterNametag: () => pZ
+  42255: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      d: () => Xk,
+      g: () => Sk,
+      j: () => Tk
     });
-    var aZ = QZ(42120),
-      sZ = QZ(42129),
-      GZ = QZ(42205);
-    async function pZ(ZZ) {
-      var fZ;
-      await GZ.l.load();
-      const QZ = {
-          name: ZZ.name,
-          info: null,
-          colour: null !== (fZ = ZZ.nameColour) && void 0 !== fZ ? fZ : "default",
-          ranks: ZZ.ranks,
-          effects: [],
-          health: null,
-          lg: null,
-          hideNameSeed: null,
-          player: !ZZ.isYou && void 0 === ZZ.relation
-        },
-        pZ = document.createElement("canvas");
-      pZ.getContext("2d", {
-        willReadFrequently: !0
-      });
-      const [yZ, rZ] = (0, sZ.b)((0, sZ.f)(aZ.c.Nametag, QZ), pZ, !0);
-      return 0 === yZ || 0 === rZ ? null : {
-        src: pZ.toDataURL("image/png"),
-        width: yZ,
-        height: rZ
-      }
+    const Xk = 1024,
+      Sk = 1024 * Xk;
+
+    function Tk(kk) {
+      return (kk / Sk).toFixed(1)
     }
   },
-  42078: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      holdPreviewsLow: () => GZ.h,
-      openLiveFigure: () => SZ,
-      pageRenderBackend: () => nZ.C,
-      rasterNametag: () => oZ.rasterNametag,
-      yoursOnly: () => JZ
+  42553: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      d: () => Xk,
+      g: () => Yk,
+      i: () => wk,
+      m: () => Sk,
+      n: () => ik,
+      r: () => Vk
     });
-    var aZ = QZ(4822),
-      sZ = QZ(39895),
-      GZ = QZ(42087),
-      pZ = QZ(42092),
-      yZ = QZ(6099),
-      rZ = QZ(6883);
-    var NZ = QZ(42100),
-      gZ = QZ(42102);
-    const IZ = 16,
-      CZ = 40;
-    let KZ = null;
-
-    function vZ(ZZ, fZ) {
-      let {
-        canvas: QZ,
-        x: aZ,
-        width: sZ
-      } = ZZ;
-      if (0 === sZ || 0 === QZ.height) return null;
-      if (KZ ??= document.createElement("canvas").getContext("2d", {
-          willReadFrequently: !0
-        }), null === KZ) return null;
-      const GZ = KZ.canvas;
-      GZ.height = Math.min(QZ.height, fZ), GZ.width = Math.max(1, Math.round(sZ * GZ.height / QZ.height));
-      const pZ = KZ;
-      return pZ.imageSmoothingQuality = "high", pZ.drawImage(QZ, aZ, 0, sZ, QZ.height, 0, 0, GZ.width, GZ.height), {
-        cols: GZ.width,
-        rows: GZ.height,
-        pixels: pZ.getImageData(0, 0, GZ.width, GZ.height).data
+    class Xk extends Error {
+      constructor() {
+        super(...arguments), this.name = "CoreCorruption"
       }
     }
-    var uZ = QZ(764),
-      qZ = QZ(4940);
-    const zZ = 30,
-      hZ = 1e4;
-    var oZ = QZ(42114),
-      nZ = QZ(42249);
-    const JZ = !1,
-      cZ = (bZ = {
-        joinedAt: GZ.B,
-        playable: GZ.F
-      }, {
-        minGapMs: () => {
-          const ZZ = bZ.joinedAt();
-          return null !== ZZ && AZ() - ZZ >= 1500 && !bZ.playable() ? 1e3 : 250
-        },
-        now: AZ = () => performance.now()
-      });
-    var bZ, AZ;
-    const WZ = pZ.d * rZ.h / rZ.d;
 
-    function SZ(ZZ, fZ, QZ, rZ) {
-      const KZ = sZ.j.openCharacter(ZZ, "player");
-      let oZ = !1,
-        nZ = !1,
-        JZ = null,
-        bZ = {
-          alpha: aZ.c.player.yaw,
-          beta: aZ.c.player.pitch
-        };
-      let AZ = null,
-        SZ = null,
-        LZ = !1;
-      const eZ = ZZ => fZ => {
-          const QZ = () => {
-            (0, GZ.d)((() => {
-              const aZ = KZ.lastShown();
-              oZ || !LZ || "whole" === aZ || ZZ && "capped" === aZ ? fZ() : QZ()
-            }))
-          };
-          QZ()
-        },
-        MZ = async () => {
-          const ZZ = KZ.dev.canvas(),
-            fZ = await (aZ = () => ZZ.isConnected && function(ZZ) {
-              const fZ = vZ((0, NZ.b)(ZZ), IZ);
-              return null !== fZ && (0, gZ.d)(fZ.pixels)
-            }(ZZ), sZ = eZ(!0), GZ = () => !oZ && KZ.isReady(), pZ = cZ, new Promise((ZZ => {
-              let fZ = Number.NEGATIVE_INFINITY;
-              const QZ = () => {
-                sZ((() => {
-                  try {
-                    if (!GZ()) return void ZZ(!1);
-                    const sZ = pZ.now(),
-                      yZ = "function" === typeof pZ.minGapMs ? pZ.minGapMs() : pZ.minGapMs;
-                    if (sZ - fZ >= yZ && (fZ = sZ, aZ())) return void ZZ(!0);
-                    QZ()
-                  } catch (sZ) {
-                    console.warn("[loading-character] couldn't read a figure's frame", sZ), ZZ(!1)
-                  }
-                }))
-              };
-              QZ()
-            })));
-          var aZ, sZ, GZ, pZ;
-          return !fZ || oZ || nZ || (nZ = !0, QZ(!0)), fZ
-        };
-      return KZ.ready.then((() => !oZ && function(ZZ, fZ, QZ) {
-        for (const pZ of uZ.p) {
-          var aZ;
-          ZZ.setCosmetic(pZ, null !== (aZ = fZ.cosmetics[pZ]) && void 0 !== aZ ? aZ : (0, qZ.d)(pZ))
-        }
-        const sZ = Promise.all(uZ.p.map((fZ => ZZ.untilDrawn(fZ)))).then((() => {
-            var fZ;
-            return null === (fZ = ZZ.untilShown) || void 0 === fZ ? void 0 : fZ.call(ZZ)
-          })).then((() => !0)),
-          GZ = new Promise((ZZ => {
-            setTimeout((() => {
-              QZ((() => {
-                ZZ(!1)
-              }))
-            }), hZ)
-          }));
-        return Promise.race([sZ, GZ])
-      }(KZ, fZ, GZ.d))).then((async ZZ => {
-        if (!oZ && KZ.isReady() && (LZ = ZZ, await MZ() && ZZ)) return (0, NZ.c)(KZ.dev.canvas(), (() => !oZ && KZ.isReady()), rZ, zZ, eZ(!1))
-      })).catch((ZZ => {
-        console.warn("[loading-character] a figure couldn't draw", ZZ)
-      })), {
-        resize: (ZZ, fZ) => {
-          const aZ = (0, pZ.k)(ZZ, fZ, window.devicePixelRatio, void 0, WZ),
-            sZ = null !== JZ && (JZ[0] !== aZ[0] || JZ[1] !== aZ[1]);
-          JZ = aZ, KZ.resize(ZZ, fZ, WZ), sZ && nZ && (nZ = !1, QZ(!1), MZ())
-        },
-        turn: (ZZ, fZ) => {
-          !oZ && KZ.isReady() && ((ZZ, fZ) => {
-            bZ = (0, yZ.j)(bZ, ZZ, fZ), KZ.setOrbit({
-              yaw: bZ.alpha,
-              pitch: bZ.beta
-            })
-          })(ZZ, fZ)
-        },
-        readHitMask: () => {
-          var ZZ;
-          null === (ZZ = SZ) || void 0 === ZZ || ZZ();
-          const fZ = ZZ => {
-            SZ = (0, GZ.d)((() => {
-              SZ = null;
-              const QZ = KZ.dev.canvas(),
-                aZ = !oZ && KZ.isReady() && QZ.isConnected ? function(ZZ) {
-                  const fZ = vZ({
-                    canvas: ZZ,
-                    x: 0,
-                    width: ZZ.width
-                  }, CZ);
-                  if (null === fZ || !(0, gZ.d)(fZ.pixels)) return null;
-                  const QZ = new Uint8Array(fZ.cols * fZ.rows);
-                  for (let aZ = 0; aZ < QZ.length; aZ++) QZ[aZ] = 0 !== fZ.pixels[4 * aZ + 3] ? 1 : 0;
-                  return {
-                    cols: fZ.cols,
-                    rows: fZ.rows,
-                    drawn: QZ
-                  }
-                }(QZ) : null;
-              null !== aZ ? AZ = aZ : ZZ > 1 && !oZ && fZ(ZZ - 1)
-            }))
-          };
-          fZ(zZ)
-        },
-        hitMask: () => AZ,
-        close: () => {
-          var ZZ;
-          oZ = !0, null === (ZZ = SZ) || void 0 === ZZ || ZZ(), KZ.close()
-        }
-      }
+    function Sk(kk) {
+      return kk instanceof RangeError && /call stack/i.test(kk.message) || kk instanceof Error && "InternalError" === kk.name && /recursion/i.test(kk.message)
+    }
+    const Tk = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+
+    function wk(kk) {
+      var ek;
+      return kk instanceof WebAssembly.RuntimeError || kk instanceof Xk || Sk(kk) && Tk.test(null !== (ek = kk.stack) && void 0 !== ek ? ek : "")
+    }
+
+    function ik(kk, ek) {
+      if (wk(kk)) throw kk;
+      console.error(ek, kk)
+    }
+
+    function Gk(kk, ek, Ck, Sk, Tk) {
+      if (ek % Sk !== 0 || ek + Ck > kk.byteLength) throw new Xk(`${Tk}: ${Ck} bytes at ${ek}, ${Sk}-aligned, outside ${kk.byteLength} bytes of memory`)
+    }
+
+    function Vk(kk, ek, Ck, Xk, Sk) {
+      return 0 === Ck ? null : (Gk(ek, Ck, Xk * kk.BYTES_PER_ELEMENT, kk.BYTES_PER_ELEMENT, Sk), new kk(ek, Ck, Xk))
+    }
+
+    function Yk(kk, ek, Ck, Xk, Sk) {
+      return 0 === ek ? null : (Gk(kk, ek, Ck, Xk, Sk), new DataView(kk, ek, Ck))
     }
   },
-  42092: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => aZ,
-      h: () => sZ,
-      k: () => pZ
+  42602: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      c: () => Xk,
+      e: () => xk,
+      f: () => Jk,
+      g: () => Pk,
+      k: () => uk,
+      n: () => Kk,
+      o: () => Yk,
+      q: () => dk,
+      r: () => Qk
     });
-    const aZ = 4e5,
-      sZ = 16e5,
-      GZ = 2;
+    class Xk extends Error {
+      constructor(kk) {
+        super(`the join's code did not load: ${kk instanceof Error?kk.message:String(kk)}`, {
+          cause: kk
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === kk || void 0 === kk ? void 0 : kk.request
+      }
+    }
+    let Sk = null,
+      Tk = null,
+      wk = null;
+    const ik = [];
+    let Gk = null;
 
-    function pZ(ZZ, fZ, QZ) {
-      let [sZ, pZ] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [ZZ, fZ], yZ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : aZ, rZ = Math.min(Number.isFinite(QZ) && QZ > 0 ? QZ : 1, GZ);
-      const NZ = Math.max(0, sZ, ZZ) * Math.max(0, pZ, fZ) * rZ * rZ;
-      return NZ > yZ && (rZ *= Math.sqrt(yZ / NZ)), [Math.max(1, Math.floor(Math.max(0, ZZ) * rZ)), Math.max(1, Math.floor(Math.max(0, fZ) * rZ))]
+    function Vk(kk, ek) {
+      try {
+        kk(ek)
+      } catch (Ck) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", Ck)
+      }
+    }
+
+    function Yk() {
+      return Gk
+    }
+
+    function dk(kk) {
+      null === Gk ? ik.push(kk) : Vk(kk, Gk)
+    }
+
+    function uk(kk) {
+      return Sk ??= Promise.all([Ck.e(102), Ck.e(139), Ck.e(227), Ck.e(106), Ck.e(265), Ck.e(308), Ck.e(166), Ck.e(291), Ck.e(136), Ck.e(347), Ck.e(348), Ck.e(312), Ck.e(111), Ck.e(113), Ck.e(290), Ck.e(170), Ck.e(269), Ck.e(60), Ck.e(127), Ck.e(349), Ck.e(335), Ck.e(322), Ck.e(307), Ck.e(82)]).then((() => Ck(46023))).then((ek => {
+        ek.loadAudio(kk), Gk = ek;
+        for (const kk of ik.splice(0)) Vk(kk, ek);
+        return ek
+      })).catch((kk => {
+        throw Sk = null, kk
+      })), Sk
+    }
+    async function Kk(kk, ek) {
+      try {
+        const Ck = await uk(kk);
+        await Ck.loadClientGame(ek)
+      } catch (Ck) {
+        throw new Xk(Ck)
+      }
+    }
+
+    function Qk(kk, ek) {
+      Tk = {
+        running: kk,
+        shell: ek
+      }
+    }
+
+    function Jk() {
+      return wk
+    }
+    async function Pk(kk) {
+      const ek = Tk;
+      if ((null === ek || void 0 === ek ? void 0 : ek.running) !== kk) throw new Error("the core's session has ended");
+      const Ck = await uk(ek.shell.audio).catch((kk => {
+        throw new Xk(kk)
+      }));
+      if (null !== wk) return wk;
+      if (Tk !== ek || kk.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (wk = Ck.startGameHost(kk, ek.shell), null === wk) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return wk
+    }
+
+    function xk() {
+      null !== wk && (null !== Gk ? Gk.endGameHost(wk) : wk.closeGame()), wk = null, Tk = null
     }
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const kk in modules) Object.freeze(modules[kk]);

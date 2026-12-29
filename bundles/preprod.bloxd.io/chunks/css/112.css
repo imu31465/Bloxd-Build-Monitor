@@ -1526,11 +1526,6 @@ html.TouchHotbar:not(.TouchHotbarKeysAbove):not(.HudMove-inventory):not(.HudLock
   font-size: 11px
 }
 
-.Chat.LinesWait.UnderTouchInventory .ChatMessages,
-.Chat.LinesWait.UnderTouchInventory .ChatMessages * {
-  visibility: hidden
-}
-
 .Chat.Chatting>.ChatMessages {
   will-change: scroll-position
 }
@@ -2843,7 +2838,9 @@ html.TouchHotbar .TouchComponentsButtons {
 }
 
 .RightElements .TopRightElements .TopRightAlerts {
-  display: contents
+  display: contents;
+  max-width: calc(100vw - 12rem);
+  width: max-content
 }
 
 .RightElements .TopRightElements .TopRightElementsRight {
@@ -2956,6 +2953,56 @@ html.TouchHotbar .TouchComponentsButtons {
   margin: -.05em .15em
 }
 
+.RightElements .RightInfoDivContainer .RightInfoDiv .RightInfoDivInner[data-ranks] {
+  box-sizing: border-box;
+  max-width: calc(100vw - var(--bedwarsStatusEnd, 72vw) - 4px - var(--hud-inset-right));
+  padding-inline: .5rem
+}
+
+.RightElements .RightInfoDivContainer .RightInfoDiv .RightInfoDivInner[data-ranks] .RightInfoRow[data-rank] {
+  align-items: center;
+  display: flex
+}
+
+.RightElements .RightInfoDivContainer .RightInfoDiv .RightInfoDivInner[data-ranks] .RightInfoRow[data-rank]>.TextFromServer+.TextFromServer {
+  flex: none;
+  margin-left: .25em
+}
+
+.RightElements .RightInfoDivContainer .RightInfoDiv .RightInfoDivInner[data-ranks] .RightInfoRow[data-rank]>.TextFromServer:first-child>.IndividualText {
+  display: block;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+@supports(overflow-x:clip) {
+  .RightElements .RightInfoDivContainer .RightInfoDiv .RightInfoDivInner[data-ranks] .RightInfoRow[data-rank]>.TextFromServer:first-child>.IndividualText {
+    overflow-x: clip
+  }
+}
+
+@supports not (overflow-x:clip) {
+  .RightElements .RightInfoDivContainer .RightInfoDiv .RightInfoDivInner[data-ranks] .RightInfoRow[data-rank]>.TextFromServer:first-child>.IndividualText {
+    overflow-y: hidden
+  }
+}
+
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-no-gaps] .RightInfoRow[data-row=gap],
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-no-lead] .RightInfoRow[data-lead] {
+  display: none
+}
+
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-no-gaps] .TextFromServerGameIcon,
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-no-gaps] .TextFromServerIngameItem {
+  margin: -.225em 0
+}
+
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-no-gaps] .RightInfoRow[data-displaced] .TextFromServerGameIcon,
+.RightElements .RightInfoDivContainer .RightInfoDiv[data-no-gaps] .RightInfoRow[data-displaced] .TextFromServerIngameItem {
+  margin: -.075em .15em
+}
+
 .RightElements .RightInfoDivContainer .RightInfoDiv[data-scrolls] {
   scrollbar-width: none
 }
@@ -2990,6 +3037,50 @@ html.TouchHotbar .TouchComponentsButtons {
 @media(orientation:portrait)and (max-width:600px) {
   :where(html:not(.ChatOpen) .InGameUi) .RightElements:where(:has(.NotificationToasts-inGame>.NotificationToastContainer, .NotificationToasts-inGame>.PlayRequestTopBar, .UiRequests>.UiRequestContainer)) {
     z-index: 4
+  }
+}
+
+.RightElements[data-inventory-open][data-inventory-open],
+.RightElements[data-toasts-over-menu][data-toasts-over-menu] {
+  bottom: calc(var(--right-inset-bottom) - var(--hud-inset-bottom));
+  position: absolute;
+  right: calc(var(--hud-safe-right, var(--notchRight)) - var(--hud-inset-right));
+  top: calc(var(--hud-safe-top, var(--notchTop)) - var(--hud-inset-top));
+  z-index: auto
+}
+
+.RightElements[data-inventory-open][data-inventory-open]>.TopRightElements>.TopRightElementsLeft>.TopRightAlerts>:not(.NotificationToasts),
+.RightElements[data-inventory-open][data-inventory-open]>.TopRightElements>.TopRightElementsLeft>:not(.TopRightAlerts),
+.RightElements[data-inventory-open][data-inventory-open]>.TopRightElements>.TopRightElementsRight,
+.RightElements[data-inventory-open][data-inventory-open]>:not(.TopRightElements),
+.RightElements[data-toasts-over-menu][data-toasts-over-menu]>.TopRightElements>.TopRightElementsLeft>.TopRightAlerts>:not(.NotificationToasts),
+.RightElements[data-toasts-over-menu][data-toasts-over-menu]>.TopRightElements>.TopRightElementsLeft>:not(.TopRightAlerts),
+.RightElements[data-toasts-over-menu][data-toasts-over-menu]>.TopRightElements>.TopRightElementsRight,
+.RightElements[data-toasts-over-menu][data-toasts-over-menu]>:not(.TopRightElements) {
+  z-index: 0
+}
+
+.RightElements[data-toasts-over-menu][data-toasts-over-menu] .TopRightAlerts>.NotificationToasts {
+  z-index: 22
+}
+
+.RightElements[data-inventory-open][data-inventory-open].RightElementsTouchscreen>.TopRightElements>.TopRightElementsLeft>.TopRightAlerts>.UiRequests,
+html.InventoryAdUnderToasts .RightElements[data-inventory-open][data-inventory-open]>.TopRightElements>.TopRightElementsLeft>.TopRightAlerts>.UiRequests {
+  z-index: 16
+}
+
+html.InventoryAdUnderToasts .RightElements .TopRightAlerts {
+  --ad-top: var(--notchTop);
+  align-items: flex-end;
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: calc(var(--ad-top) + var(--inventory-ad-height) + .25rem - var(--hud-safe-top, var(--notchTop)))
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  html.InventoryAdUnderToasts .RightElements .TopRightAlerts {
+    --ad-top: calc(max(var(--notchTop), 0.25rem) + var(--InGameHeaderRowsHeight, 2.5rem) + 0.25rem)
   }
 }
 
@@ -3279,6 +3370,7 @@ html.TouchHotbar .TouchComponentsButtons {
   width: var(--chat-column-width)
 }
 
+.TopLeftElements .InGameHeaderAndChat:has(.Chat.OverTouchInventory),
 .TopLeftElements .InGameHeaderAndChat:has(.ChatIconWrapper),
 html.ChatOpen .TopLeftElements .InGameHeaderAndChat {
   --chat-space-below: 4rem
@@ -3286,6 +3378,7 @@ html.ChatOpen .TopLeftElements .InGameHeaderAndChat {
 
 @media(orientation:portrait)and (max-width:600px) {
 
+  .TopLeftElements .InGameHeaderAndChat:has(.Chat.OverTouchInventory),
   .TopLeftElements .InGameHeaderAndChat:has(.ChatIconWrapper),
   html.ChatOpen .TopLeftElements .InGameHeaderAndChat {
     --chat-space-below: calc(44px + 1rem)
@@ -3296,6 +3389,50 @@ html.ChatOpen .TopLeftElements .InGameHeaderAndChat {
   .TopLeftElements .InGameHeaderAndChat {
     --chat-column-width: calc(var(--hud-viewport-width)*0.7 - var(--hud-inset-left) + var(--hud-auto-inset-left) - var(--hud-inset-right) + var(--hud-auto-inset-right));
     --chat-max-height: 14rem
+  }
+}
+
+.TopLeftElements:has(.Chat.OverTouchInventory) {
+  z-index: 16
+}
+
+.TopLeftElements:has(.Chat.OverTouchInventory),
+.TopLeftElements:has(.Chat.OverTouchInventory) .ChatInputWrapper,
+.TopLeftElements:has(.Chat.OverTouchInventory) .ClickableIndividualText,
+.TopLeftElements:has(.Chat.OverTouchInventory) .InGameHeader,
+.TopLeftElements:has(.Chat.OverTouchInventory) .MessageWrapper {
+  pointer-events: none
+}
+
+.TopLeftElements:has(.Chat.OverTouchInventory) .InGameHeaderAndChat {
+  --chat-max-height: 5rem;
+  margin-top: max(var(--chat-top), var(--notchTop) + var(--inventory-ad-height, 0px) + .25rem - var(--hud-inset-top))
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .TopLeftElements:has(.Chat.OverTouchInventory) .InGameHeaderAndChat {
+    --chat-max-height: min(22rem, 40vh)
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .TopLeftElements:has(.Chat.OverTouchInventory) .Chat {
+    bottom: var(--touch-hotbar-bars-reach, 0);
+    max-height: 5rem;
+    max-width: var(--chat-column-width);
+    position: fixed
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .TopLeftElements:has(.Chat.OverTouchInventory) .ChatMessages {
+    clip-path: inset(calc(100% - 2.5em - 1rem) 0 0)
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .TopLeftElements:has(.Chat.OverTouchInventory) .ChatMessages {
+    clip-path: inset(calc(100% - 2.5em - 1rem) 0 0)
   }
 }
 
@@ -4585,7 +4722,7 @@ html.ChatOpen .TopLeftElements .InGameHeaderAndChat {
   zoom: 1.25
 }
 
-.Killfeed:not(.MeasuringRows)>.IndividualKillWrapper.OverTouchKeys {
+.Killfeed:not(.MeasuringRows)>.IndividualKillWrapper.NoRoom {
   display: none
 }
 
@@ -6507,6 +6644,13 @@ html[data-app-covered] .WholeAppWrapper .WorldSocialPopup .WorldSocialSection .W
   flex-shrink: 1;
   min-height: 0;
   width: 100%
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .EntireInventoryWrapper>.InventoryAdOuter {
+    margin-bottom: auto;
+    max-height: calc(101px + 1.5rem)
+  }
 }
 
 .InventoryWrapper {

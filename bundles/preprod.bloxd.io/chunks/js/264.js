@@ -1,309 +1,244 @@
 export const id = 264;
-export const ids = [264, 265];
+export const ids = [264];
 export const modules = {
-  13991: (ZZ, fZ, QZ) => {
-    QZ.r(fZ), QZ.d(fZ, {
-      openRankBenefitPopup: () => iZ
-    });
-    var aZ = QZ(1360),
-      sZ = QZ.n(aZ),
-      GZ = QZ(74),
-      pZ = QZ(437),
-      yZ = QZ(2021),
-      rZ = QZ(4440),
-      NZ = QZ(5120),
-      gZ = QZ(1937),
-      IZ = QZ(2737),
-      CZ = QZ(5320),
-      KZ = QZ(1509),
-      vZ = QZ(1782),
-      uZ = QZ(1791),
-      qZ = QZ(4513),
-      zZ = QZ(1909),
-      hZ = QZ(1422),
-      oZ = QZ(5739),
-      nZ = QZ(5649),
-      JZ = QZ(2731),
-      cZ = QZ(2838),
-      bZ = QZ(4015),
-      AZ = QZ(5305),
-      WZ = QZ(13999),
-      SZ = QZ(14001),
-      LZ = QZ(2671),
-      eZ = QZ(6049);
-    let MZ = null;
-    var XZ = QZ(1395);
-    let dZ = null;
-    const EZ = 4;
-
-    function tZ(ZZ) {
-      var fZ, QZ;
+  14271: (kk, ek, Ck) => {
+    async function Xk(kk) {
+      const ek = await fetch(kk, {
+        priority: "low"
+      });
+      if (!ek.ok) throw new Error(`Fetching ${kk} failed: HTTP ${ek.status}`);
+      const Ck = ek.body.getReader();
+      for (; !(await Ck.read()).done;);
+    }
+    Ck.d(ek, {
+      d: () => Xk
+    })
+  },
+  14296: (kk, ek, Ck) => {
+    function Xk(kk, ek) {
       let {
-        popup: aZ,
-        placement: gZ,
-        closePopup: vZ
-      } = ZZ;
-      const {
-        t: SZ
-      } = (0, KZ.J)(), {
-        userContext: LZ
-      } = (0, hZ.d)(), eZ = (0, JZ.d)(), MZ = LZ.getPlayerRanks().includes(pZ.d.rank), dZ = (0, GZ.useRef)(MZ), [tZ, iZ] = (0, GZ.useState)(IZ.subscriptionsSold), HZ = eZ && (0, IZ.subscriptionsSold)() && tZ, PZ = null !== (fZ = aZ.noteKey) && void 0 !== fZ ? fZ : eZ ? function(ZZ) {
-        return "homes" !== ZZ.benefit ? null : "rankBenefit:homeLockedTitle" === ZZ.titleKey ? "rankBenefit:homeLockedHint" : ZZ.lapsed ? "rankBenefit:homesOverHint" : "rankBenefit:homesHint"
-      }(aZ) : null, UZ = eZ && (0, yZ.f)(pZ.d.id, Date.now()), kZ = (0, nZ.j)(UZ && HZ), VZ = (0, nZ.g)(eZ), DZ = function(ZZ, fZ) {
-        return null === fZ ? `rankBenefitPopup:${ZZ}` : `rankBenefitPopup:${ZZ}:${fZ}`
-      }(aZ.benefit, gZ), YZ = eZ ? HZ || !UZ ? "cancel" : "content" : "confirm";
-
-      function OZ() {
-        const ZZ = rZ.l.id;
-        (0, WZ.e)(vZ, {
-          productId: ZZ,
-          logIn: (ZZ, fZ) => {
-            (0, bZ.r)(aZ.benefit, DZ), (0, CZ.i)(ZZ, fZ)
-          },
-          source: DZ,
-          doneValue: "self:superRank",
-          pointerKey: "rankBenefitBuy",
-          failedPointerKey: "rankBenefitBuyFailed",
-          onRefused: fZ => {
-            fZ === NZ.d.rankTierNotSold && (0, AZ.e)(ZZ)
-          }
-        })
+        afterJoin: Ck,
+        joining: Xk,
+        idle: Sk,
+        fetchFile: Tk,
+        ik: wk = () => !1
+      } = ek;
+      const ik = ek => {
+        ek >= kk.length || wk() || Ck((() => {
+          Sk((() => {
+            wk() || (Xk() ? ik(ek) : Tk(kk[ek]).catch((() => {})).finally((() => {
+              ik(ek + 1)
+            })))
+          }))
+        }))
+      };
+      ik(0)
+    }
+    Ck.d(ek, {
+      c: () => Xk
+    })
+  },
+  14307: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      d: () => ik,
+      h: () => wk,
+      j: () => Tk,
+      n: () => Sk
+    });
+    class Xk {
+      constructor(kk) {
+        this.maxMs = kk, this.phase = "out", this.enteredAt = 0, this.lastChunkAt = 0, this.timer = void 0, this.waiters = []
       }
-      return (0, GZ.useEffect)((() => {
-        MZ && !dZ.current && vZ(), dZ.current = MZ
-      }), [MZ, vZ]), (0, XZ.jsxs)(uZ.i, {
-        className: "RankBenefitPopup",
-        title: aZ.titleKey,
-        subtitle: eZ ? aZ.textKey : null !== (QZ = aZ.textKeyNoPurchase) && void 0 !== QZ ? QZ : aZ.textKey,
-        textOpts: {
-          title: aZ.params,
-          subtitle: aZ.params
-        },
-        confirm: eZ ? void 0 : {
-          text: "general:ok",
-          onClick: vZ
-        },
-        padStartsOn: YZ,
-        cancel: eZ ? {
-          text: "rankBenefit:notNow",
-          onClick: vZ
-        } : void 0,
-        footer: eZ && (0, XZ.jsx)("button", {
-          type: "button",
-          className: "RankBenefitPopupAllBenefits",
-          onClick: () => {
-            vZ(), (0, bZ.r)(aZ.benefit, DZ)
-          },
-          children: SZ("rankBenefit:seeAllBenefits")
-        }),
-        children: [(0, XZ.jsx)(cZ.e, {
-          className: "RankBenefitPopupLogo"
-        }), aZ.details && (0, XZ.jsx)("ul", {
-          className: sZ()("RankBenefitPopupDetails", {
-            RankBenefitPopupDetailsColumns: aZ.details.length > EZ
-          }),
-          children: aZ.details.map((ZZ => (0, XZ.jsx)("li", {
-            children: ZZ
-          }, ZZ)))
-        }), PZ && (0, XZ.jsx)("p", {
-          className: "RankBenefitPopupNote",
-          children: SZ(PZ, aZ.params)
-        }), eZ && (0, XZ.jsxs)("div", {
-          className: "RankBenefitPopupSubscribe",
-          children: [(0, XZ.jsx)(oZ.b, {
-            onOfferedChange: iZ,
-            gold: !0,
-            source: DZ,
-            inPopup: !0,
-            lapsed: aZ.lapsed,
-            prefetch: !0
-          }), kZ && (0, XZ.jsx)("div", {
-            className: "RankBenefitPopupOneOff",
-            children: (0, XZ.jsx)(nZ.c, {
-              days: rZ.l.product.days,
-              price: rZ.l.price,
-              onClick: OZ
-            })
-          }), UZ && !kZ && (0, XZ.jsx)("div", {
-            className: "StoreCta RankBenefitPopupBuy",
-            children: (0, XZ.jsxs)(zZ.g, {
-              className: sZ()({
-                GemSalientB: VZ
-              }),
-              padDefaultFocus: "content" === YZ,
-              touchPressOn: "pointerup",
-              analyticsClick: {
-                id: "store.buy",
-                value: "superRank"
-              },
-              onClick: OZ,
-              children: [(0, XZ.jsx)("span", {
-                className: "StoreCtaLabel",
-                children: SZ("store:buyDays", {
-                  days: rZ.l.product.days
-                })
-              }), (0, XZ.jsxs)("span", {
-                className: "StoreCtaPrice",
-                children: ["\xb7", (0, XZ.jsx)(qZ.f, {
-                  amount: rZ.l.price
-                })]
-              })]
-            })
-          })]
-        })]
-      })
+      get settled() {
+        return "settled" === this.phase
+      }
+      entered() {
+        "out" === this.phase && this.start()
+      }
+      chunkArrived() {
+        "settling" === this.phase && (this.lastChunkAt = performance.now())
+      }
+      worldReset() {
+        "out" !== this.phase && this.start()
+      }
+      left() {
+        return this.phase = "out", clearTimeout(this.timer), this.timer = void 0, this.waiters.splice(0)
+      }
+      whenSettled(kk) {
+        this.entered(), "settled" === this.phase ? kk() : this.waiters.push(kk)
+      }
+      start() {
+        clearTimeout(this.timer), this.phase = "settling", this.enteredAt = performance.now(), this.lastChunkAt = this.enteredAt, this.arm()
+      }
+      arm() {
+        const kk = Math.min(this.lastChunkAt + 4e3, this.enteredAt + this.maxMs) - performance.now();
+        if (kk > 0) this.timer = setTimeout((() => {
+          this.timer = void 0, this.arm()
+        }), kk);
+        else {
+          this.phase = "settled";
+          for (const kk of this.waiters.splice(0)) try {
+            kk()
+          } catch (ek) {
+            console.error("A wait for the join's chunks failed", ek)
+          }
+        }
+      }
+    }
+    const Sk = new Xk(8e3),
+      Tk = new Xk(6e4);
+
+    function wk() {
+      Sk.chunkArrived(), Tk.chunkArrived()
     }
 
-    function iZ(ZZ) {
-      let fZ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const QZ = function(ZZ, fZ, QZ) {
-        return null !== fZ || ZZ.onlyWhereSold && !QZ() ? void 0 !== ZZ.limitLine && fZ !== ZZ.benefit ? {
-          kind: "line",
-          line: ZZ.limitLine
-        } : {
-          kind: "drop"
-        } : {
-          kind: "open"
+    function ik() {
+      Sk.worldReset(), Tk.worldReset()
+    }
+  },
+  14299: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      e: () => uk,
+      h: () => Kk,
+      k: () => Qk
+    });
+    var Xk = Ck(21),
+      Sk = Ck(1271),
+      Tk = Ck(14307),
+      wk = Ck(26),
+      ik = Ck(931);
+
+    function Gk(kk, ek, Ck) {
+      const Xk = Ck => {
+          (0, Sk.b)(ek(), (() => {
+            "inGame" === ek() ? kk.whenSettled(Ck) : Ck()
+          }))
+        },
+        Tk = wk.k.subscribe("appManagerUpdated|gameState", (ek => {
+          if ("inGame" !== ek)
+            for (const Ck of kk.left()) Xk(Ck);
+          else kk.entered()
+        }));
+      return {
+        wait: {
+          afterJoin: Xk,
+          joining: () => {
+            const Ck = ek();
+            return (0, Sk.d)(Ck) || "inGame" === Ck && !kk.settled
+          },
+          idle: Ck
+        },
+        settledIdle: (kk, ek) => {
+          let Sk = null,
+            Tk = !1;
+          return Xk((() => {
+            Tk || (Sk = Ck(kk, ek))
+          })), () => {
+            var kk;
+            Tk = !0, null === (kk = Sk) || void 0 === kk || kk()
+          }
+        },
+        stop: () => {
+          wk.k.unsubscribe(Tk)
         }
-      }(ZZ, dZ, JZ.b);
-      if ("open" !== QZ.kind) return void("line" === QZ.kind && function(ZZ) {
-        var fZ;
-        eZ.c.addMessage({
-          content: [ZZ]
-        });
-        const QZ = null !== (fZ = LZ.c.get("middleTextLower")) && void 0 !== fZ ? fZ : "";
-        let aZ = QZ;
-        null !== MZ && (clearTimeout(MZ.timer), QZ === MZ.line && (aZ = MZ.replaced)), LZ.c.apply({
-          middleTextLower: ZZ
-        });
-        const sZ = setTimeout((() => {
-          MZ = null, LZ.c.get("middleTextLower") === ZZ && LZ.c.apply({
-            middleTextLower: aZ
-          })
-        }), SZ.g);
-        MZ = {
-          line: ZZ,
-          replaced: aZ,
-          timer: sZ
-        }
-      }(QZ.line));
-      dZ = ZZ.benefit, (0, gZ.reportAnalyticsClick)({
-        id: "rank_benefit.shown",
-        value: ZZ.benefit
-      });
-      vZ.NotificationProvider.showCustomPopup({
-        body: QZ => (0, XZ.jsx)(tZ, {
-          popup: ZZ,
-          placement: fZ,
-          closePopup: QZ
-        }),
-        middleScreenPopupClassName: "RankBenefitPopupPanel",
-        disableExitButton: !0,
-        unlockPointerKey: "rankBenefitPopup"
-      }).getResult().finally((() => {
-        dZ = null
+      }
+    }
+    const Vk = () => Xk.b.get("gameState"),
+      Yk = Gk(Tk.j, Vk, ik.h),
+      dk = Gk(Tk.n, Vk, ik.h),
+      uk = Yk.wait,
+      Kk = dk.wait,
+      Qk = dk.settledIdle
+  },
+  14282: (kk, ek, Ck) => {
+    Ck.d(ek, {
+      d: () => ik,
+      h: () => Gk
+    });
+    var Xk = Ck(14288),
+      Sk = Ck(14271),
+      Tk = Ck(8679),
+      wk = Ck(14296);
+
+    function ik(kk, ek) {
+      return kk.find((kk => {
+        var Ck;
+        const Xk = null === (Ck = /\.([^.]+)$/.exec(kk.split("?", 1)[0])) || void 0 === Ck ? void 0 : Ck[1];
+        return void 0 !== Xk && ek(Xk.toLowerCase())
       }))
     }
-  },
-  13999: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      e: () => gZ
-    });
-    var aZ = QZ(1937),
-      sZ = QZ(1608),
-      GZ = QZ(1782),
-      pZ = QZ(4988),
-      yZ = QZ(5125),
-      rZ = QZ(5313);
-    let NZ = !1;
-
-    function gZ(ZZ, fZ) {
-      NZ ? ZZ() : ((0, sZ.u)(fZ.pointerKey), ZZ(), async function(ZZ) {
-        let {
-          productId: fZ,
-          logIn: QZ,
-          source: gZ,
-          doneValue: IZ,
-          pointerKey: CZ,
-          failedPointerKey: KZ,
-          onRefused: vZ
-        } = ZZ;
-        NZ = !0;
-        try {
-          const ZZ = await (0, yZ.f)(fZ, null, QZ, gZ);
-          if (!ZZ) return;
-          const sZ = await pZ.premiumCurrencyWalletStore.purchase(fZ, null, ZZ, gZ);
-          if (null !== sZ) return null === vZ || void 0 === vZ || vZ(sZ), void GZ.NotificationProvider.showAlertPopup({
-            title: sZ,
-            confirmText: "general:ok",
-            unlockPointerKey: KZ
-          });
-          (0, aZ.reportAnalyticsClick)({
-            id: "store.purchase_done",
-            value: IZ
-          }), (0, rZ.e)(fZ)
-        } finally {
-          NZ = !1, (0, sZ.r)(CZ)
+    const Gk = function(kk) {
+      const ek = new Set,
+        Ck = new Set,
+        Sk = ek => ek.flatMap((ek => {
+          const Ck = ik((0, Xk.q)(ek).src, kk.canPlay);
+          return void 0 === Ck ? [] : [Ck]
+        }));
+      return Tk => {
+        var ik;
+        const Gk = (0, Xk.g)(Tk),
+          Vk = [];
+        ek.has(Gk) || (ek.add(Gk), Vk.push(...Sk((0, Xk.i)(Gk).filter((kk => kk !== Tk)))));
+        const [Yk, dk] = null !== (ik = [...Xk.c].find((kk => {
+          let [, ek] = kk;
+          return ek.includes(Gk)
+        }))) && void 0 !== ik ? ik : [void 0, []];
+        if (void 0 !== Yk && !Ck.has(Yk)) {
+          Ck.add(Yk);
+          for (const kk of dk) ek.has(kk) || (ek.add(kk), Vk.push(...Sk((0, Xk.i)(kk))))
         }
-      }(fZ))
-    }
-  },
-  14001: (ZZ, fZ, QZ) => {
-    QZ.d(fZ, {
-      d: () => rZ,
-      g: () => pZ,
-      h: () => aZ
-    });
-    const aZ = "Plugin|RankBenefits|Popup",
-      sZ = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
-      GZ = 32,
-      pZ = 4e3,
-      yZ = 200;
-
-    function rZ(ZZ) {
-      if ("object" !== typeof ZZ || null === ZZ) return null;
-      const {
-        benefit: fZ,
-        titleKey: QZ,
-        textKey: aZ,
-        params: pZ,
-        lapsed: rZ,
-        textKeyNoPurchase: NZ,
-        details: gZ,
-        noteKey: IZ,
-        onlyWhereSold: CZ,
-        limitLine: KZ
-      } = ZZ;
-      if (vZ = fZ, !sZ.includes(vZ) || "string" !== typeof QZ || "string" !== typeof aZ || "boolean" !== typeof rZ) return null;
-      var vZ;
-      const uZ = {};
-      if ("object" === typeof pZ && null !== pZ)
-        for (const [sZ, GZ] of Object.entries(pZ)) "string" !== typeof GZ && "number" !== typeof GZ || (uZ[sZ] = GZ);
-      const qZ = Array.isArray(gZ) ? gZ.filter((ZZ => "string" === typeof ZZ)).slice(0, GZ) : [];
-      return {
-        benefit: fZ,
-        titleKey: QZ,
-        textKey: aZ,
-        params: uZ,
-        lapsed: rZ,
-        ..."string" === typeof NZ ? {
-          textKeyNoPurchase: NZ
-        } : {},
-        ...qZ.length > 0 ? {
-          details: qZ
-        } : {},
-        ..."string" === typeof IZ ? {
-          noteKey: IZ
-        } : {},
-        ...!0 === CZ ? {
-          onlyWhereSold: CZ
-        } : {},
-        ..."string" === typeof KZ && "" !== KZ ? {
-          limitLine: KZ.slice(0, yZ)
-        } : {}
+        Vk.length > 0 && (0, wk.c)(Vk, kk)
       }
-    }
+    }({
+      ...Ck(14299).e,
+      fetchFile: Sk.d,
+      canPlay: kk => !!Tk.Howler.codecs(kk)
+    })
+  },
+  14263: (kk, ek, Ck) => {
+    Ck.r(ek);
+    var Xk = Ck(1175),
+      Sk = Ck(14271),
+      Tk = Ck(8679),
+      wk = Ck(14273),
+      ik = Ck(931),
+      Gk = Ck(14282),
+      Vk = Ck(7909),
+      Yk = Ck(14288),
+      dk = Ck(2384);
+    let uk = null,
+      Kk = null,
+      Qk = null,
+      Jk = 0;
+
+    function Pk(kk, ek, Ck) {
+      if ("loaded" !== kk.state()) return void(Kk = {
+        volume: ek,
+        inputAt: Ck
+      });
+      if (Kk = null, (0, dk.b)(Ck)) return;
+      const Xk = null !== Qk && kk._playLock ? Qk : kk.play(wk.b);
+      (0, wk.f)(kk, .5 * ek, Xk), Jk = Ck, kk._playLock && Xk !== Qk && kk.once("resume", (() => {
+        (0, dk.b)(Jk) && (0, wk.f)(kk, 0, Xk)
+      })), Qk = kk._playLock ? Xk : null
+    }(0, dk.q)(((kk, ek) => {
+      var Ck;
+      const Sk = uk ??= function() {
+        const kk = new Tk.Howl({
+          src: [...(0, Yk.q)("uiClick").src]
+        });
+        return kk.once("load", (() => {
+          Kk && Pk(kk, Kk.volume, Kk.inputAt)
+        })), kk
+      }();
+      (0, Vk.h)() && "running" !== (null === (Ck = Tk.howlerOutput.ctx) || void 0 === Ck ? void 0 : Ck.state) ? (0, Xk.e)(performance.now(), (() => {
+        Pk(Sk, kk, ek)
+      })) : Pk(Sk, kk, ek)
+    })), (0, ik.h)((() => {
+      const kk = (0, Gk.d)((0, Yk.q)("uiClick").src, (kk => !!Tk.Howler.codecs(kk)));
+      void 0 === kk || uk || (0, Sk.d)(kk).catch((() => {}))
+    }))
   }
 };
 Object.freeze(modules);
-for (const ZZ in modules) Object.freeze(modules[ZZ]);
+for (const kk in modules) Object.freeze(modules[kk]);
